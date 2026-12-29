@@ -3,1583 +3,1583 @@
 ## JT-0065 — Hachimon Tonkō — 8º Portão (Portão da Morte)
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
 **Nome:** Hachimon Tonkō — 8º Portão (Portão da Morte)
-**Custo:** Destrói o próprio coração e consome toda a vida do usuário.
-**Limite:** Resultado fatal inevitável salvo intervenção divina imediata.
-**Descrição:** Liberação total dos limitadores corporais, superando em dezenas de vezes o poder de um Kage.
+**Custo:** Cozinha o próprio coração e torra os músculos por dentro até não sobrar fôlego vivo.
+**Limite:** Fim inevitável de quem acende a trava final, salvo milagre cirúrgico imediato vindo de fora.
+**Descrição:** Rompe de uma vez todas as travas de fôlego e sangue que protegem o corpo, elevando arrancada e força acima de qualquer chefe das Ilhas Shinobi.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":64,"id":"JT-0065","name":"§Nome","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0066 — Yagai (Gai Noturno)
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Fratura ossos e queima o corpo até as cinzas.
-**Limite:** Ataque único final após abrir o Oitavo Portão.
-**Descrição:** Chute voador envolvido em aura vermelha de dragão tão densa que distorce o próprio espaço.
+**Custo:** Quebra ossos das pernas e torra a pele em cinza quente antes mesmo do impacto encerrar.
+**Limite:** Disparo único e derradeiro; só cabe depois que todas as travas vitais do corpo foram abertas.
+**Descrição:** Chute de mergulho envolto em pressão rubra tão compacta que empena o ar como quilha partindo mar grosso.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":65,"id":"JT-0066","name":"Yagai (Gai Noturno)","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0067 — Hirudora (Tigre Diurno)
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Exige o 7º Portão aberto; extrema dor muscular após uso.
-**Limite:** É pressão de ar pura — não pode ser absorvido como Ninjutsu.
-**Descrição:** Soco único que comprime o ar em uma explosão massiva em forma de tigre.
+**Custo:** Pede a penúltima trava corporal aberta e deixa os tendões do braço rasgando de dor por horas.
+**Limite:** Feito só de ar espremido: atravessa selos que sugam chakra porque não carrega energia nenhuma para engolir.
+**Descrição:** Soco reto que prensa o ar da frente num bloco branco brutal, estourando porta de paiol e fileira inteira de escudos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":66,"id":"JT-0067","name":"Hirudora (Tigre Diurno)","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0068 — Asakujaku (Pavão Matinal)
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** 6º Portão ativo; queimação intensa nas mãos.
-**Limite:** Exige proximidade média para atingir múltiplos alvos.
-**Descrição:** Rajada frenética de socos em velocidade tão alta que incendeia o ar por atrito.
+**Custo:** Exige ritmo acima do limite natural dos braços e queima a pele das mãos em bolhas secas.
+**Limite:** Precisa manter distância curta ou média; longe demais o calor dispersa antes de morder o alvo.
+**Descrição:** Saraivada fechada de punhos diretos e cruzados tão veloz que o atrito acende o ar e varre vários rivais à frente.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":67,"id":"JT-0068","name":"Asakujaku (Pavão Matinal)","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0069 — Hakke Rokujūyon Shō (64 Palmas)
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Precisão absoluta combinada ao Olho de Cal Aberto.
-**Limite:** Armaduras físicas muito espessas reduzem o alcance dos tenketsu.
-**Descrição:** Sequência geométrica de 64 golpes que bloqueia os pontos de chakra do adversário.
+**Custo:** Cobra mira exata e fôlego preso junto ao uso contínuo do Olho de Cal Aberto.
+**Limite:** Couraça grossa de ferro ou placa de osso atrapalha o toque limpo nos nós internos de circulação.
+**Descrição:** Sequência geométrica de palmas abertas em cadência crescente que fecha os nós por onde o chakra corre no adversário.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":68,"id":"JT-0069","name":"Hakke Rokujūyon Shō (64 Palmas)","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0070 — Hakkeshō Kaiten (Rotação Celestial)
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Emissão contínua de chakra por todos os poros.
-**Limite:** Deixa o ponto cego vulnerável se executado com atraso.
-**Descrição:** Gira o corpo expelindo chakra em 360° para repelir golpes físicos e projéteis.
+**Custo:** Obriga a soltar chakra por toda a pele sem pausa até o fim do giro, secando a reserva depressa.
+**Limite:** Se começar um piscar atrasado, o ponto cego atrás das costas fica escancarado para golpe baixo.
+**Descrição:** Gira o corpo sobre o calcanhar erguendo uma carapaça redonda de chakra que rebate virotes, lanças e soco direto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":69,"id":"JT-0070","name":"Hakkeshō Kaiten (Rotação Celestial)","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0071 — Omote Renge (Lótus Frontal)
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Exige ao menos o 1º Portão; causa fadiga imediata.
-**Limite:** Se o alvo for clone, o usuário cai vulnerável.
-**Descrição:** Gira o inimigo no ar em alta velocidade e o esmaga contra o solo.
+**Custo:** Puxa a primeira trava física do corpo e deixa costas e ombros pesados no mesmo minuto.
+**Limite:** Se acertar sósia de fumaça ou boneco, o usuário despenca de cara no chão sem guarda nenhuma.
+**Descrição:** Laça o oponente em pleno ar, gira junto na descida e crava ombro e cabeça dele direto contra as tábuas ou a pedra.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":70,"id":"JT-0071","name":"Omote Renge (Lótus Frontal)","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0072 — Jūho Sōshiken (Punhos Gêmeos de Leão)
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Qualquer erro no fluxo desfaz a forma do leão.
-**Descrição:** Reveste os punhos com cabeças de leão de chakra que drenam a energia do alvo no impacto.
+**Limite:** Qualquer tropeço ou quebra de ritmo desmancha a casca das mãos e corta a drenagem na hora.
+**Descrição:** Molda chakra em volta dos punhos como duas pinças famintas que mordem e secam o fôlego energético de quem leva o golpe.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":71,"id":"JT-0072","name":"Jūho Sōshiken (Punhos Gêmeos de Leão)","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"Controle milimétrico de chakra Hyūga.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0073 — Konoha Senpū (Furacão da Folha)
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Previsível contra usuários experientes de Dōjutsu.
-**Descrição:** Chute giratório alto e baixo em sequência rápida.
+**Limite:** Muito fácil de ler contra lutador calejado ou gente que acompanha o movimento pelos olhos.
+**Descrição:** Chute giratório em dois andares: um alto para abrir o queixo e uma rasteira seca logo atrás para levar os tornozelos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":72,"id":"JT-0073","name":"Konoha Senpū (Furacão da Folha)","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"Esforço físico simples.","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0913 — Dança do Lobo
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Estica os ligamentos do joelho e exige banho de água morna e repouso até o dia seguinte.
+**Limite:** Precisa de espaço de três passos para embalar e falha contra quem trava os pés com corrente ou lama funda.
+**Descrição:** Avanço em zigue-zague rasgando a guarda com ombradas curtas antes de morder o flanco do rival com uma joelhada seca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":912,"id":"JT-0913","name":"Dança do Lobo","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0914 — Golpe do Eclipse
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Tira o ar do peito de quem aplica e deixa a coxa inchada por duas jornadas seguidas.
+**Limite:** Só cabe bem de perto; um passo para trás ou um escudo erguido cedo demais corta metade do impacto.
+**Descrição:** Salta sobre a linha da vista usando o próprio tronco como tampa e desce o joelho direto atrás da nuca ou no meio do peito.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":913,"id":"JT-0914","name":"Golpe do Eclipse","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0915 — Dança do Vendaval
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Não fere adversário de couraça pesada; serve só para abrir brecha e desestabilizar pé firme.
+**Descrição:** Troca de base rápida balançando o tronco de lado para escapar de um soco largo e devolver com um tapa de palma no queixo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":914,"id":"JT-0915","name":"Dança do Vendaval","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0916 — Turbilhão do Eclipse
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Piso escorregadio de peixe ou óleo tira o apoio do giro e joga o usuário no chão.
+**Descrição:** Baixa o ombro e gira colado na perna do inimigo para torcer o calcanhar dele e derrubar a guarda inteira de lado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":915,"id":"JT-0916","name":"Turbilhão do Eclipse","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0917 — Rasteira de Espinhos
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Queima a panturrilha e cobra alguns segundos parado para recuperar o equilíbrio.
+**Limite:** Não funciona em combate dentro da água acima da canela nem contra botas reforçadas com chapa de ferro.
+**Descrição:** Varre o tendão de trás dos tornozelos com o peito do pé em ângulo cortado, jogando o rival de costas com impacto seco.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":916,"id":"JT-0917","name":"Rasteira de Espinhos","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0918 — Arco de Chumbo
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Golpe curto e óbvio; qualquer brigão atento segura a canela ou sai do alcance com meio passo.
+**Descrição:** Chute lateral pesado puxado do quadril com a ponta da bota, bom para afastar bêbado ou empurrar tampa de barril.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":917,"id":"JT-0918","name":"Arco de Chumbo","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0919 — Queda do Oeste
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Dói nas costas e nos pulsos; difícil repetir mais de duas vezes na mesma briga sem rasgar o ombro.
+**Limite:** Alvos muito pesados ou agarrados em viga firme não saem do lugar com essa alavanca.
+**Descrição:** Engata os braços na cintura do oponente, levanta acima da cabeça e despenca de joelhos para bater as costas dele nas tábuas.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":918,"id":"JT-0919","name":"Queda do Oeste","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0920 — Presa de Prata
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome fôlego de uma corrida curta e deixa o antebraço marcado de roxo.
+**Limite:** Se a manga ou o cabo escorregar do suor, o encaixe abre e expõe a barriga.
+**Descrição:** Cruza os dois antebraços fechando o pulso armado do rival e torce seco para fora até os dedos soltarem a adaga.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":919,"id":"JT-0920","name":"Presa de Prata","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0921 — Dança do Vazio
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pede controle firme de respiração e deixa as pernas tremendo no fim da sequência.
+**Limite:** Não vale em corredor apertado de escotilha onde não há espaço para fingir o recuo.
+**Descrição:** Simula que perdeu o apoio com um passo frouxo para trás, puxa o golpe inimigo para o nada e volta por baixo das costelas.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":920,"id":"JT-0921","name":"Dança do Vazio","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0922 — Cotovelada do Leão
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Machuca o cotovelo e sobe uma pontada até o ombro se bater direto em osso duro ou ferro.
+**Limite:** Alcance mínimo: exige colar corpo a corpo, onde faca curta costuma cobrar pedágio.
+**Descrição:** Gira o quadril inteiro para dentro e crava a ponta do cotovelo na boca do estômago como ferrão de arpão curto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":921,"id":"JT-0922","name":"Cotovelada do Leão","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0923 — Postura da Cicatriz
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Deixa o lutador parado demais contra ataque vindo pelos flancos ou por baixo.
+**Descrição:** Planta joelhos dobrados e ombros encolhidos para segurar empurrão de multidão e não ceder um palmo de cais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":922,"id":"JT-0923","name":"Postura da Cicatriz","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0924 — Lótus de Chumbo
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Abre cãibra nas coxas e esmaga o fôlego; obriga pausa longa antes de tentar de novo.
+**Limite:** Se o chão abaixo for areia fofa, a batida afunda sem espalhar estrago nenhum.
+**Descrição:** Despeja o peso inteiro de cima para baixo com as duas mãos entrelaçadas, amassando capacete de latão ou clavícula desprotegida.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":923,"id":"JT-0924","name":"Lótus de Chumbo","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0925 — Sequência de Jade
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Para no primeiro braço firme bem posto à frente e exige ritmo limpo para não virar tropeço.
+**Descrição:** Três toques seguidos — costela, queixo e ombro — pensados para empurrar o adversário até bater as costas na parede do beco.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":924,"id":"JT-0925","name":"Sequência de Jade","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0926 — Furacão de Pólvora
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Não passa de uma trombada sem técnica fina; quem desvia de lado derruba o atacante no próprio embalo.
+**Descrição:** Avança girando o ombro com tudo no peito de quem está na frente para abrir caminho até a porta ou a amurada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":925,"id":"JT-0926","name":"Furacão de Pólvora","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0927 — Salto do Vendaval
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cansa rápido as coxas e cobra joelho firme na hora de cair sobre madeira dura.
+**Limite:** Qualquer golpe dado no meio do salto derruba o lutador fora de controle no convés.
+**Descrição:** Impulsiona a si mesmo de uma viga ou barril e cai com os dois calcanhares juntos sobre a guarda erguida do oponente.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":926,"id":"JT-0927","name":"Salto do Vendaval","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0928 — Lótus do Horizonte
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Rasga fibras nas pernas e deixa os braços dormentes por dias inteiros; risco real de quebrar a própria espinha na queda.
+**Limite:** Exige espaço aberto e contato pleno para lançar o alvo; um golpe errado entrega o usuário de costas ao chão.
+**Descrição:** Agarra o rival em corrida máxima, sobe acima do mastro partido e despenca de pé girando o corpo inteiro em um esmagamento brutal.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":927,"id":"JT-0928","name":"Lótus do Horizonte","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0929 — Furacão de Aço
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa o peito sangrando de esforço interno e quebra os dedos dos pés se o alvo segurar firme.
+**Limite:** Só rende perto do centro do giro; quem se mantém três passos fora escapa só com vento na cara.
+**Descrição:** Emenda uma sequência contínua de chutes baixos, médios e altos sem tocar o solo, varrendo madeira, escudo e gente como engrenagem de ferro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":928,"id":"JT-0929","name":"Furacão de Aço","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0930 — Rasteira do Sul
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Fraca contra lutador que antecipa o movimento subindo um único pé.
+**Descrição:** Rasteira rente ao chão que espalha poeira e areia solta nos olhos enquanto tira o pé de apoio do rival.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":929,"id":"JT-0930","name":"Rasteira do Sul","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0931 — Chute de Sangue
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Parte a pele do peito do pé e deixa o tornozelo latejando até o próximo amanhecer.
+**Limite:** Se acertar placa grossa de bronze ou joelho dobrado, o impacto castiga mais quem chutou.
+**Descrição:** Solta um chute direto de sola no centro do rosto com toda a massa do corpo, abrindo corte largo e derrubando a cabeça para trás.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":930,"id":"JT-0931","name":"Chute de Sangue","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0932 — Impulso do Abismo
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Estoura vasos no ombro e tira quase todo o fôlego numa única arrancada.
+**Limite:** Corre em linha reta sem chance de curva: se errar o alvo, bate direto no que estiver atrás.
+**Descrição:** Crava os dedos dos pés na tábua e dispara como bala de corda rebentada, atravessando dois homens numa ombrada brutal.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":931,"id":"JT-0932","name":"Impulso do Abismo","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0933 — Queda da Serpente
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Torce a própria lombar quando o alvo é mais alto e exige fôlego firme para segurar a queda.
+**Limite:** Quem consegue apoiar a mão livre no chão primeiro escapa antes do impacto fechar.
+**Descrição:** Enrosca a própria perna atrás do joelho alheio enquanto puxa a gola para baixo, levando o rival seco de lado até a pedra.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":932,"id":"JT-0933","name":"Queda da Serpente","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0934 — Martelo de Chumbo
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Causa hematoma fundo no antebraço e cansa as costas a ponto de impedir um segundo golpe forte por boa parte do dia.
+**Limite:** É lento demais para pegar duelista ágil sem primeiro cercar a fuga.
+**Descrição:** Desce o punho fechado como marreta de carpinteiro naval bem sobre a costela falsa ou o ombro, trincando osso debaixo de gibão grosso.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":933,"id":"JT-0934","name":"Martelo de Chumbo","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0935 — Salto de Cristal
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa um bom trago de fôlego na subida e cansa os tornozelos em terreno torto.
+**Limite:** Pouca força contra gente armada de escudo alto; serve para furar guarda caída.
+**Descrição:** Salto curto e limpo soltando a ponta do pé no alto do peito ou no queixo antes de cair já em guarda pronta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":934,"id":"JT-0935","name":"Salto de Cristal","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0936 — Sequência da Lua Negra
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra coordenação fina e deixa o quadril dolorido se errar o passo do giro.
+**Limite:** No claro, sem sombra ou breu para esconder a finta, o primeiro golpe entrega o segundo.
+**Descrição:** Um soco reto fingido no olho seguido na mesma respiração por uma canelada curta que entra pelo lado de fora da coxa.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":935,"id":"JT-0936","name":"Sequência da Lua Negra","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0937 — Martelo do Oeste
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Deixa o pulso inchado e a mão formigando até o turno seguinte.
+**Limite:** Fácil de ler se o braço recuar demais atrás do ombro antes da descida.
+**Descrição:** Golpe aberto pesado com a lateral do punho que bate como tora encharcada sobre o antebraço, entorpecendo quem tenta defender.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":936,"id":"JT-0937","name":"Martelo do Oeste","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0938 — Salto do Juramento
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: rasga o fôlego, deixa o ombro da frente dormente por horas e arrisca deslocar a clavícula se acertar de lado.
+**Limite:** Precisa de quatro passos livres para ganhar embalo e falha se o alvo travar o pé ou desviar no último instante.
+**Descrição:** Arrancada de ombro e quadril pensada por arrombadores de doca para estourar antepara de carvalho ou guarda fechada. Quem toma o choque sente o ar sumir do peito e costuma parar do outro lado do convés.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":937,"id":"JT-0938","name":"Salto do Juramento","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0939 — Queda de Aço
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado: exige base firme e puxa bem da panturrilha se repetida várias vezes na mesma briga.
+**Limite:** Só funciona de perto, com o adversário apoiado nas duas pernas, e perde efeito contra quem pula ou levanta o joelho.
+**Descrição:** Varredura baixa de calcanhar que imita a ressaca puxando areia sob a bota. Não derruba montanha, mas tira o equilíbrio de brigão confiado e abre espaço para fechar a conta em seguida.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":938,"id":"JT-0939","name":"Queda de Aço","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0940 — Presa do Vazio
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Depende de pegar manga, gola ou pulso ao alcance do braço; inútil contra oponente escorregadio ou sem roupa firme.
+**Descrição:** Puxão curto e seco usando o peso do quadril como cabrestante, seguido de encosto rápido dos nós dos dedos na saboneteira. Truque honesto de marinheiro para lembrar valentão que gola larga não serve de armadura.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":939,"id":"JT-0940","name":"Presa do Vazio","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0941 — Presa do Sol Poente
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: cobra caro da lombar e dos pulsos, com risco real de pinçar nervo quando o oponente pesa mais que a média.
+**Limite:** Exige abraço fechado na altura do ombro e espaço plano atrás do alvo; trava se houver amurada ou mastro curto.
+**Descrição:** Alavanca diagonal de gola e cintura que vira o corpo inimigo de cabeça para baixo até rachar tabuado. Velhos lutadores de porto juram que o barulho seco lembra quilha batendo em pedra escondida.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":940,"id":"JT-0941","name":"Presa do Sol Poente","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0942 — Finta do Trovão
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Engana só uma ou duas vezes no mesmo duelo; quem lê ombro em vez de rosto responde com jab direto.
+**Descrição:** Tremida curta de ombro esquerdo que faz o oponente erguer a guarda cedo demais, abrindo um tapa de mão aberta no queixo ou na orelha. Serve mais para desconcertar orgulhoso em taverna do que para encerrar guerra.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":941,"id":"JT-0942","name":"Finta do Trovão","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0943 — Chute de Espinhos
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: força tornozelo e tendão de Aquiles na aterrissagem e pede alguns segundos para recuperar o passo.
+**Limite:** Deixa a perna de apoio vulnerável enquanto o golpe desce e não rende nada sob teto baixo ou vigame apertado.
+**Descrição:** Salto curto seguido de pisão reto com a sola inteira no peito do pé, no joelho ou na borda de escudo inimigo. Um calafate bem treinado garante que parece prego grosso entrando em madeira molhada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":942,"id":"JT-0943","name":"Chute de Espinhos","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0944 — Passo do Leão
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: frita as coxas e exige concentração fina no equilíbrio; repetir demais na mesma tarde vira cambaleio.
+**Limite:** Exige chão com um mínimo de atrito e postura baixa constante; areia fofa ou óleo derramado quebram o giro.
+**Descrição:** Coreografia circular de pés que desliza rente às tábuas úmidas enquanto o quadril afunda sob golpes altos. Quem tenta acertar o tronco bate só no vazio e ainda perde as costas antes de entender o passo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":943,"id":"JT-0944","name":"Passo do Leão","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0945 — Queda do Trovão
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: exige fôlego espremido até o talo, trinca cartilagem do joelho e costuma cobrar cama até o fim da semana.
+**Limite:** Apenas um golpe por arrancada, preso a queda vertical curta; se errar, o próprio impacto parte a base e expõe o pescoço.
+**Descrição:** Queda violenta de joelho e antebraço cruzados, empurrada por toda a massa corporal e estalo seco de quadril. Nas rodas mais velhas das Ilhas Shinobi, dizem que já afundou escotilha trancada por dentro com três travas.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":944,"id":"JT-0945","name":"Queda do Trovão","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0946 — Chute de Bronze
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado: consome fôlego comum de combate, embora pese na virilha se sair sem aquecimento.
+**Limite:** Mantém alcance curto de braço e perna; falha se o adversário fechar para cima antes do joelho subir.
+**Descrição:** Empurrão frontal de sola chapada direto sob o esterno, pensado para afastar brutamontes em passarela estreita de píer. Não corta nem quebra osso fácil, mas convence o sujeito a repensar a aproximação com o estômago dobrado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":945,"id":"JT-0946","name":"Chute de Bronze","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0947 — Garra do Lobo
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: exige arrancar parado e torcer o ombro inteiro com precisão; erro de ângulo resulta em estalo feio no cotovelo.
+**Limite:** Exige entrar pelo lado cego em distância mínima; contra dois adversários juntos, vira convite para soco nas costas.
+**Descrição:** Avanço agachado que pesca o braço inimigo por trás do cotovelo, igual bicho entocado em pedra que só sai para morder. Em meio segundo o membro vira alavanca e o dono escolhe entre largar o que segura ou dobrar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":946,"id":"JT-0947","name":"Garra do Lobo","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0948 — Investida do Corvo
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: castiga costelas, ombro e coluna de quem bate quase tanto quanto de quem recebe, deixando tosse seca por dias.
+**Limite:** Linha reta obrigatória e sem curva; se alguém redirecionar o embalo ou erguer obstáculo maciço, a queda é feia.
+**Descrição:** Investida corporal inteira que concentra peso, passo e respiração num único choque de peito aberto, lembrando vaga pesada batendo na boca da barra. Quem tenta segurar só com braço descobre tarde que braço dobra e barra não pede licença.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":947,"id":"JT-0948","name":"Investida do Corvo","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0949 — Furacão do Horizonte
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: torce o tronco além da conta e costuma deixar a barriga queimando e o ouvido zonzo depois da volta dupla.
+**Limite:** Pede círculo livre de dois braços ao redor e chão firme; em convés lotado acerta corda, barril e amigo por engano.
+**Descrição:** Dois giros de quadril colados num chute circular seguido de costas de mão, embalados como molinete que passou do ponto. O primeiro estalo derruba a guarda lateral e o segundo chega antes da cabeça voltar ao eixo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":948,"id":"JT-0949","name":"Furacão do Horizonte","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0950 — Turbilhão do Horizonte
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Funciona apenas contra golpes largos e telegrafados; varredura baixa ou agarrão de cintura anulam o balanço.
+**Descrição:** Ginga curta de joelho e cintura para escorregar para o lado enquanto murro de taverna passa raspando a orelha. Não ganha luta sozinha, mas economiza dente quebrado e compra tempo para pensar se vale ficar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":949,"id":"JT-0950","name":"Turbilhão do Horizonte","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0951 — Impulso de Espinhos
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Pede contato direto com o peito ou ombro e não tem alcance para encarar bastão, faca ou chute longo.
+**Descrição:** Empurrão seco de palma espalmada apoiado no calcanhar traseiro, igual quando alguém segura escada balançando no cais. Afasta encrenqueiro dois passos sem sujar a mão e ainda deixa a guarda pronta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":950,"id":"JT-0951","name":"Impulso de Espinhos","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0952 — Finta do Relâmpago
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: exige freada seca de joelho e arrancada imediata do tronco, cobrando fôlego rápido e panturrilha de ferro.
+**Limite:** Perde graça contra quem não morde finta baixa ou mantém guarda alta colada ao queixo o tempo inteiro.
+**Descrição:** Mergulho falso rumo ao joelho do rival que quica de volta em jab cerrado direto nas costelas flutuantes. Funciona como boia mentirosa na água turva: todo mundo olha para onde afunda e esquece o cabo esticado atrás.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":951,"id":"JT-0952","name":"Finta do Relâmpago","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0953 — Cotovelada de Sangue
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: risco de lascar o osso do antebraço ou rasgar o peitoral se entrar em couraça dura sem encaixe exato.
+**Limite:** Alcance colado ao corpo e direção fixa; agarrão firme no ombro mata toda a potência da girada.
+**Descrição:** Cotovelada giratória fechada que descarrega o peso inteiro numa única junta de costela, como cavilha entrando em viga. Quando acerta no ponto certo, tira o fôlego e o entusiasmo do oponente antes de o corpo tocar o chão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":952,"id":"JT-0953","name":"Cotovelada de Sangue","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0954 — Garra de Espinhos
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Só serve contra pegada desleixada de mão ou punho; não rompe chave técnica nem abraço duplo nas costas.
+**Descrição:** Pinçada veloz com dois dedos na pele fina do punho acompanhada de giro curto para soltar o aperto. Truque simples de estivador para impedir que bêbado rasgue camisa boa ou segure braço na hora errada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":953,"id":"JT-0954","name":"Garra de Espinhos","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0955 — Presa da Fênix
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado: exige pulso solto e chicoteada de ombro; abuso seguido deixa o tendão reclamando até o jantar.
+**Limite:** Pouco peso contra alvo muito parrudo ou parado em base funda; prefere alvos leves e articulações soltas.
+**Descrição:** Estalo lateral de cotovelo e punho que parte sem aviso para acertar queixo, dorso da mão ou haste de arma. Tem o mesmo estalido ingrato de escota solta batendo na canela em tarde de ventania.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":954,"id":"JT-0955","name":"Presa da Fênix","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0956 — Garra de Jade
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: consome quase toda a força de pega do braço e deixa os dedos trêmulos para segurar cabo ou espada logo depois.
+**Limite:** Exige segurar por pelo menos um segundo em distância curtíssima; falha contra braço ensebado ou força muito maior.
+**Descrição:** Trava de antebraço e polegar que prende punho ou mandíbula como torno de carpintaria naval. Quanto mais o inimigo puxa tentando sair, mais o aperto fecha sobre o tendão até ele perder a coragem.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":955,"id":"JT-0956","name":"Garra de Jade","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0957 — Investida do Relâmpago
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Deixa a lateral aberta durante o passo de entrada e não funciona em chão liso demais para segurar a volta.
+**Descrição:** Estocada diagonal curta terminando em palma baixa no flanco, recolhida rápido como remo puxado para fora da onda. Bom para testar a reação do adversário sem entregar a cara num soco aberto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":956,"id":"JT-0957","name":"Investida do Relâmpago","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0958 — Investida do Eclipse
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: descarrega fôlego e força de tronco de uma só vez, podendo rachar costelas do próprio usuário ou apagar a vista na hora.
+**Limite:** Só entrega esse impacto em três passos curtos; passado esse espaço, vira apenas um encontrão cansado e previsível.
+**Descrição:** Choque brutal de peito e antebraços disparado depois de reter a respiração até os músculos tremerem, feito amarra podre estourando sob carga. Arranca porta reforçada das dobradiças e manda até gigante de perna grossa sentado no chão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":957,"id":"JT-0958","name":"Investida do Eclipse","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0959 — Corte de Pólvora
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: força o gume da mão contra osso e exige preparo grosso de pele; sem cuidado, machuca tanto quem corta quanto quem leva.
+**Limite:** Precisa de ângulo limpo no pescoço, clavícula ou antebraço; armadura rígida amortece o golpe e castiga o pulso.
+**Descrição:** Pancada seca de lateral de mão guiada pelo giro completo do quadril, lembrando madeira seca batendo num cunho de ferro. Não rasga carne, mas adormece braço e desliga o senso de direção de quem não esperava.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":958,"id":"JT-0959","name":"Corte de Pólvora","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0960 — Queda da Alvorada
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: a descida dos dois braços esmaga os ombros do próprio lutador e pode trincar os pulsos se bater em aço maciço.
+**Limite:** Lenta para armar e presa ao eixo vertical; passo lateral rápido transforma o golpe em piada perigosa.
+**Descrição:** Marretada dupla de antebraços descendo do alto da cabeça com o peso do tronco solto em queda livre. Treinada contra tábuas grossas de escuna, atravessa guarda cruzada e dobra joelho mesmo sem acertar o alvo de cheio.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":959,"id":"JT-0960","name":"Queda da Alvorada","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0961 — Furacão de Geada
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Não causa estrago de verdade; serve só para cutucar tornozelo, desviar chute fraco ou chutar garrafa para longe.
+**Descrição:** Varredura miúda com o peito do pé para tirar o apoio de quem já está meio torto ou varrer estilhaço do chão. Os aprendizes de Taijutsu treinam isso enquanto limpam o pátio, e o pior é que funciona.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":960,"id":"JT-0961","name":"Furacão de Geada","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0962 — Martelo do Juramento
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: dispara todo o esforço das pernas e da coluna num só punho, deixando o braço inútil por dias e exigindo repouso rígido.
+**Limite:** Exige altura ou salto limpo sobre o alvo e demora a recuperar; qualquer esquiva firme joga o lutador de peito no chão.
+**Descrição:** Punho descendente que cai como marreta de bate-estaca pregando tora no fundo do porto. O estalo racha pedra comum, abre cova no tabuado e não deixa dúvida sobre o motivo de ninguém querer testar se o braço volta inteiro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":961,"id":"JT-0962","name":"Martelo do Juramento","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0963 — Furacão do Trovão
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Não segura golpe pesado nem arma longa; serve melhor contra soco apressado ou mão boba vindo pela frente.
+**Descrição:** Tapa de mão espalmada de um lado para o outro que desvia o braço alheio igual vela frouxa sacudindo na brisa. Ótimo para limpar a visão quando poeira, garrafa ou punho bêbado passam perto demais do nariz.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":962,"id":"JT-0963","name":"Furacão do Trovão","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0964 — Lótus da Maré Alta
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: exige firmeza total de tronco e quadril para girar com outro corpo colado, deixando a respiração curta depois da queda.
+**Limite:** Pede contato frente a frente com espaço livre atrás; se o oponente tiver base baixa demais ou souber cair junto, perde o efeito.
+**Descrição:** Enlace de perna e quadril que amarra os dois braços do inimigo antes de jogá-lo de costas no assoalho como espia passada no cabeço. Quando o sujeito percebe que saiu do chão, o teto já virou piso.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":963,"id":"JT-0964","name":"Lótus da Maré Alta","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0965 — Dança do Leão
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: exige girar sem soltar o ar até o sangue ferver no peito, deixando tendões estirados e tontura forte por dias.
+**Limite:** Impossível frear no meio depois de embalar o primeiro chute; em corredor apertado ou com gente aliada perto, sobra estrago para todos.
+**Descrição:** Sequência giratória de calcanhar, cotovelo e joelho que varre tudo em volta como pau-de-carga solto com o navio jogando no vento. Cada pancada alimenta a próxima até o adversário perder o prumo ou a coragem.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":964,"id":"JT-0965","name":"Dança do Leão","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0966 — Postura de Obsidiana
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: travar o esqueleto inteiro contra choque forte massacra joelhos, calcanhares e coluna, com risco de fissura nos ossos longos.
+**Limite:** Fixa os pés no lugar por completo; ataque pelos flancos, gás ou água que obrigue a correr anula a vantagem.
+**Descrição:** Postura enraizada que tranca tornozelos, joelhos e costelas num bloco só, imitando lastro socado no porão para o casco não virar. Quem investe de cabeça descobre tarde que empurrar pedra viva cobra o próprio ombro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":965,"id":"JT-0966","name":"Postura de Obsidiana","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0967 — Passo do Dragão
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: puxa pesado das panturrilhas e dos glúteos; repetir saltos demais no mesmo dia vira cãibra na hora errada.
+**Limite:** Precisa de piso firme para decolar e espaço livre na lateral; rajada forte ou rede baixa interrompem o arco no ar.
+**Descrição:** Pulo raso e elástico por cima de rasteira que pousa exatamente nas costas ou no ombro cego do adversário, igual peixe-voador vencendo a onda. O difícil não é sair do chão, mas aterrissar pronto para bater.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":966,"id":"JT-0967","name":"Passo do Dragão","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0968 — Cotovelada do Sul
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: exige travar o braço na subida contra o peso inteiro da frente, machucando o antebraço se errar o tempo.
+**Limite:** Curto alcance e guarda inferior exposta enquanto sobe; adversário rápido entra por baixo com facilidade.
+**Descrição:** Subida reta e seca do antebraço na altura do queixo ou do peito, com a rigidez de verga baixa balançando sobre o convés. Não só barra o avanço como empurra o infeliz para trás, direto no rumo da amurada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":967,"id":"JT-0968","name":"Cotovelada do Sul","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0969 — Passo do Norte
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado: mantém as pernas sempre carregadas e gasta fôlego de forma constante durante trocas longas.
+**Limite:** Funciona mal em escada, lama grossa ou deck inclinado demais, onde um passo curto vira escorregão feio.
+**Descrição:** Deslocamento diagonal enxuto que tira o corpo da tábua visada um palmo antes do golpe cair e já devolve no flanco aberto. Não impressiona plateia de longe, mas é o segredo para sair sem olho roxo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":968,"id":"JT-0969","name":"Passo do Norte","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0970 — Lótus de Fumaça
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: suga força de costas, bíceps e abdômen de uma só vez, deixando os braços pesados e trêmulos depois de soltar.
+**Limite:** Obrigatório fechar pelas costas sem oponente armado de faca curta atrás do cinto; dois contra um encerram a brincadeira cedo.
+**Descrição:** Chave giratória colada ao tronco que espreme as costelas até sobrar só o chiado curto no pulmão, feito búzio travado na palma. Serve tanto para apagar brigão teimoso quanto para arrancar confissão de contrabandista.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":969,"id":"JT-0970","name":"Lótus de Fumaça","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0971 — Garra da Alvorada
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado: força bastante os dedos e o antebraço, podendo abrir calo feio contra pano grosso ou corda seca.
+**Limite:** Curta distância e dependência de tecido, correia ou junta ao alcance; inútil contra oponente liso em óleo ou fora de passo.
+**Descrição:** Puxada em gancho com os quatro dedos atrás do joelho ou da gola, herdada dos estivadores que arrastam fardo molhado do cais ao porão. Uma fisgada firme basta para desmontar a base e plantar o sujeito de joelhos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":970,"id":"JT-0971","name":"Garra da Alvorada","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0972 — Queda do Vendaval
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Só rende contra quem corre reto com o peso jogado à frente; adversário cauteloso para cedo e pisa nas costas.
+**Descrição:** Esbarrão baixo de quadril que usa o próprio embalo do valentão para virá-lo por cima das costas, igual caixote caindo da rampa. O trabalho é metade do dono da pressa e metade da gravidade fazendo favor.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":971,"id":"JT-0972","name":"Queda do Vendaval","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0973 — Punho do Vazio
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: joga tranco direto no ombro e no pulso, com risco de inchação se bater de mau jeito em placa de metal.
+**Limite:** Exige plantar os dois pés antes de disparar e cobre só um braço de distância; alvo em fuga foge da linha.
+**Descrição:** Soco reto e curto disparado do centro do peito como malho batendo estopa na fenda do casco. Não faz curva nem avisa antes: entra pela folga da guarda e leva o ar embora junto com o bom humor.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":972,"id":"JT-0973","name":"Punho do Vazio","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0974 — Sequência de Aço
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: exige sete estalos seguidos no limite absoluto do corpo, abrindo nós dos dedos, rasgando fôlego e deixando pernas bambas por dias.
+**Limite:** Precisa encaixar o primeiro toque para manter o ritmo; se alguém cortar a sequência no meio ou recuar no terceiro passo, o resto morre no ar.
+**Descrição:** Série implacável que emenda joelho, palma, cotovelo, calcanhar, queixo, lateral de mão e ombro sem dar pausa nem para piscar. No fim parece que passou uma turma inteira de carpinteiro desmontando barco velho.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":973,"id":"JT-0974","name":"Sequência de Aço","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0975 — Punho do Corvo
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Quase nenhum estrago em gente parruda ou protegida por jaqueta de couro grosso; serve mais para avisar ou distrair.
+**Descrição:** Cutucada seca com o nó dobrado do polegar no ombro ou na clavícula alheia para soltar a guarda e medir a pressa do rival. Velho truque de instrutor de cais para lembrar recruta de manter o queixo baixo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":974,"id":"JT-0975","name":"Punho do Corvo","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0976 — Finta do Horizonte
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: força freada brusca do joelho dianteiro e explosão total da coluna, arriscando estalo feio na coxa se o chão escorregar.
+**Limite:** Depende de o adversário engolir a guarda aberta; contra veterano paciente que não morde isca, deixa o rosto entregue.
+**Descrição:** Avanço largo que simula perder o equilíbrio igual vela enchendo de lado, só para mergulhar sob o contra-ataque e subir um gancho brutal. Quando acerta no queixo, o sujeito apaga antes mesmo de ouvir a risada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":975,"id":"JT-0976","name":"Finta do Horizonte","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0977 — Palma de Chumbo
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: comprime pulso e escápula sob impacto duro; várias repetições seguidas deixam a palma roxa e rígida.
+**Limite:** Pede alinhamento exato do ombro com o quadril; empurrada no meio do golpe faz a mão escorregar sem transferir o peso.
+**Descrição:** Golpe de base da palma lançado como chapa quente saindo da forja naval para afundar escudo de madeira ou peitoral acolchoado. Mesmo quem segura bem o baque sai recuando três passos e tentando lembrar onde largou o fôlego.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":976,"id":"JT-0977","name":"Palma de Chumbo","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0978 — Postura do Falcão
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: sustentar a perna levantada e os olhos presos no tronco inimigo cansa rápido a virilha e a musculatura das costas.
+**Limite:** Fácil de derrubar se vier empurrão alto ou pedra arremessada de fora da visão; funciona melhor em duelo limpo.
+**Descrição:** Guarda estreita com o joelho erguido pronta para ler o menor mexer de ombro, como vigia em gávea procurando sombra de vela no horizonte. Permite interceptar chute com canela firme e responder logo em seguida.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":977,"id":"JT-0978","name":"Postura do Falcão","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0979 — Impacto de Obsidiana
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado: puxa um pouco da articulação do ombro e pede descanso rápido entre uma batida e outra.
+**Limite:** Alcance colado e trajetória de cima para baixo, fácil de bloquear quando o adversário já mantém os cotovelos erguidos.
+**Descrição:** Pancada seca com a parte carnuda do punho caindo curta do ombro até a clavícula ou o pulso inimigo, igual maço pequeno assentando tampa. Não parte casco, mas tira o aperto da mão que segurava adaga ou garrafa.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":978,"id":"JT-0979","name":"Impacto de Obsidiana","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0980 — Arco de Lava
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Exige espaço lateral para balançar a perna e não rende contra caneleira de ferro ou guarda que avance rápido.
+**Descrição:** Canelada baixa em curva mirando a face externa da coxa para deixar o brigão mancando antes da conversa esquentar. Golpe feio de ver e chato de receber, mas resolve corrida curta sem arriscar cabeça.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":979,"id":"JT-0980","name":"Arco de Lava","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0981 — Chute do Lobo
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: torce o quadril de volta em chicote violento, arriscando esticar a coxa ou trincar o próprio calcanhar em bloqueio duro.
+**Limite:** Exige giro completo e terreno estável; um passo para dentro corta o raio do chute e derruba o usuário de lado.
+**Descrição:** Chicoteada de calcanhar lançada com fúria lateral para estourar costela, escudo ou viga podre num único estalo. Quem assiste do cais jura que o golpe parece pancada de tubarão-martelo jogando peixe fora da rede.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":980,"id":"JT-0981","name":"Chute do Lobo","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0982 — Investida do Juramento
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: exige arrancar do chão parado com o tronco inclinado, castigando tornozelos e exigindo calma para parar no fim.
+**Limite:** Segue caminho previsível de poucos passos; qualquer corda baixa ou joelho levantado transforma o avanço em tombo.
+**Descrição:** Arrancada rente ao tabuado fechando o braço diante do rosto para espetar o ombro bem abaixo do maxilar, igual catraia furando marola. Ótima para quebrar a distância contra quem gosta de falar alto mantendo o braço esticado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":981,"id":"JT-0982","name":"Investida do Juramento","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0983 — Chute do Tigre
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: exige anos calejando a canela e gasta energia de perna suficiente para cobrar o passo pelo resto do confronto.
+**Limite:** Vulnerável a agarrão de perna se sair telegrafada e pouco eficaz no aperto colado entre caixas ou barris.
+**Descrição:** Chute circular com a canela dura igual mastro seco depois de anos batendo em corda molhada e madeira de pinho. Não escolhe onde entra: pega no braço levantado e mesmo assim empurra o corpo inteiro para longe.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":982,"id":"JT-0983","name":"Chute do Tigre","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0984 — Palma do Dragão
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: descarrega o estalo inteiro dos ombros e da barriga numa só exalação, deixando o peito doído e os braços trêmulos.
+**Limite:** Precisa de apoio firme dos dois calcanhares ao mesmo tempo; em bote dançando na onda perde metade da empurrada.
+**Descrição:** Empurrão duplo de palmas espalmadas que nasce no giro curto dos quadris e explode como marola grande batendo na pedra do quebra-mar. Faz até sujeito grandalhão perder os pés e deslizar de bunda pelo convés.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":983,"id":"JT-0984","name":"Palma do Dragão","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0985 — Impulso do Juramento
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: exige salto cheio direto do agachamento, esmagando menisco e fôlego se aterrissar torto ou errar o alvo.
+**Limite:** Perde toda a proteção das costas durante o voo; contra mais de um inimigo em volta, sobra castigo garantido na volta.
+**Descrição:** Disparo de corpo inteiro de baixo para cima que crava joelho e ombro no estômago alheio, lembrando dourado saltando fora d'água atrás de isca. Tira o alvo do chão e costuma resolver discussão de uma só viagem.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":984,"id":"JT-0985","name":"Impulso do Juramento","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0986 — Dança do Redemoinho
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Pede cuidado para não rodar demais e ficar de costas; tontura leve atrapalha se repetida sem pausa.
+**Descrição:** Giro simples apoiado na ponta do pé que gira o ombro longe de agarrão desastrado, lembrando catavento mudando de rumo na rajada. Deixa o brigão abraçando vento enquanto o dono da volta recupera a distância.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":985,"id":"JT-0986","name":"Dança do Redemoinho","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0987 — Corte da Serpente
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: estica o antebraço e o pulso ao extremo para achar a fresta; bloqueio duro na lateral pode torcer os dedos.
+**Limite:** Funciona só contra alvos de pescoço ou tendão descoberto; contra gola de ferro ou capa grossa enrolada perde o fio.
+**Descrição:** Golpe enxuto de pulso e gume da mão que escorrega por dentro da guarda alta sem fazer barulho, feito barbatana cortando água parada. Bate uma vez onde dói mais e sai antes da mão inimiga voltar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":986,"id":"JT-0987","name":"Corte da Serpente","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0988 — Turbilhão da Cachoeira
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: torce punhos e ombros juntos enquanto carrega o peso alheio, exigindo fôlego cheio e pausa curta depois.
+**Limite:** Pede agarrar os dois braços ou a cintura em corpo a corpo; escorrega fácil contra adversário suado ou de couro liso.
+**Descrição:** Manobra de braço cruzado que gira o rival pelo próprio eixo como manivela de sarilho subindo ferro molhado. O sujeito dá meia volta sem achar chão e desaba de costas antes mesmo de soltar o xingamento.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":987,"id":"JT-0988","name":"Turbilhão da Cachoeira","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0989 — Postura do Tigre
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: manter pernas dobradas e antebraços rígidos drena as coxas rápido e dificulta perseguir quem recua.
+**Limite:** Serve para absorver pancada de frente, não corrida lateral; golpes de longe ou fumaça obrigam a desmanchar a base.
+**Descrição:** Postura baixa com ombros largos e braços cruzados à frente do tronco, firme feito bigorna molhada no pátio do ferreiro. Aguenta empurrão pesado e faz soco apressado doer mais na mão de quem bateu.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":988,"id":"JT-0989","name":"Postura do Tigre","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0990 — Cotovelada da Lua Negra
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: descer o corpo girando sobre o próprio cotovelo rasga a dorsal, castiga a articulação e costuma arrancar grito de quem aplica.
+**Limite:** Pede entrada colada e alvo parado ou zonzo; um passo atrás transforma a queda em ombro batido direto no chão.
+**Descrição:** Cotovelada giratória de peso morto que cai com ponta seca direto no esterno ou na clavícula, dura feito pontão de madeira velha. Raramente precisa repetir porque um acerto limpo cala até valentão acostumado a apanhar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":989,"id":"JT-0990","name":"Cotovelada da Lua Negra","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0991 — Investida da Raposa
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Não vira luta contra oponente firme ou atento; serve mais para abrir espaço ou empurrar distraído para o lado.
+**Descrição:** Passada enviesada para a lateral seguida de empurrão seco no quadril, imitando caranguejo escapando por fresta de pedra. Golpe feio de manual, mas ótimo para tirar um sujeito teimoso da boca da escada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":990,"id":"JT-0991","name":"Investida da Raposa","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0992 — Punho do Leão
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: descarregar toda a musculatura do ombro num único punho arrisca fraturar metacarpo e deixa o braço inchado até amanhã.
+**Limite:** Exige espaço reto para estender o braço inteiro e chão sem inclinação; desviar por dentro corta toda a força.
+**Descrição:** Direto pesado que gira desde o calcanhar até os nós dos dedos, lembrando casco reforçado empurrando gelo em canal estreito. Mesmo atrás de escudo grosso, o tranco chega nos dentes de quem tentou segurar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":991,"id":"JT-0992","name":"Punho do Leão","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0993 — Salto do Dragão
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: exige salto firme apoiado em obstáculo próximo e cobra forte dos joelhos na hora de voltar às tábuas.
+**Limite:** Só rende onde há amurada, barril ou joelho agachado para tomar impulso; em descampado liso perde o ângulo.
+**Descrição:** Impulso rasante a partir de borda baixa que cruza o ar rápido como atobá pescando perto da onda e acerta a canela na clavícula do rival. Difícil de prever quando o duelo anda travado no chão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":992,"id":"JT-0993","name":"Salto do Dragão","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0994 — Martelo da Serpente
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: o chicote do tronco força a cervical e os punhos juntos, deixando os ombros duros feito madeira verde após o golpe.
+**Limite:** Arco largo e visível de trás da orelha; lutador atento entra rápido na barriga antes da mão descer.
+**Descrição:** Batida de punhos juntos que varre de cima para baixo com a violência de porrete grosso derrubando bêbado no cais velho. Pega na têmpora ou no ombro e tira a força das pernas por um bom pedaço.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":993,"id":"JT-0994","name":"Martelo da Serpente","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0995 — Arco da Tempestade
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Incapaz de quebrar defesa pesada ou parar investida de corpo inteiro; apenas afasta mãos e pedaços de pau leves.
+**Descrição:** Braçada larga de antebraço que limpa o ar na altura do peito como crista de espuma passando sobre rochedo raso. Serve bem para tirar garrafa voadora ou soco mal mirado do caminho do rosto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":994,"id":"JT-0995","name":"Arco da Tempestade","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0996 — Corte do Dragão
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: cruzar perna e antebraço em sentidos opostos exige equilíbrio afiado e força bastante o músculo da virilha.
+**Limite:** Precisa de alvo ereto ao alcance do abraço curto; perde sentido contra adversário agachado ou fora de linha.
+**Descrição:** Golpe duplo que empurra o tronco inimigo para um lado com o antebraço enquanto o calcanhar corta a perna no sentido contrário. Igual tesoura velha travando pano grosso, desmonta até guarda que parecia parede.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":995,"id":"JT-0996","name":"Corte do Dragão","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0997 — Impacto do Céu Aberto
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Faz mais barulho do que estrago; contra sujeito cascudo só esquenta o rosto e desperta raiva dobrada.
+**Descrição:** Tapão de mão cheia que estala na orelha igual saco de farinha caindo da carroça. Bom para encerrar conversa boba de taverna sem quebrar mão nem pagar médico do porto depois.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":996,"id":"JT-0997","name":"Impacto do Céu Aberto","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0998 — Palma de Prata
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Exige atingir o meio da barriga com a guarda aberta; não derruba quem segura corrimão ou dobra o joelho firme.
+**Descrição:** Encontrão curto de palma aberta bem no umbigo para arrancar o ar e recuar encrenqueiro em prancha estreita de embarque. Se o alvo estiver sem cuidado, vai tomar banho de água salobra sem nem pagar passagem.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":997,"id":"JT-0998","name":"Palma de Prata","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-0999 — Chute de Aço
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: estender o quadril no limite arrisca romper fibra posterior da coxa e derruba o próprio fôlego na volta.
+**Limite:** Trajetória reta e sem curva; passo lateral simples deixa a perna esticada no vazio e pronta para ser agarrada.
+**Descrição:** Chute frontal de bota inteira impulsionado pelo quadril como proa abrindo caminho em mar grosso. Entortou muita trava de madeira em convés de pirata e ainda costuma dobrar ao meio quem achou que ia aparar no peito.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":998,"id":"JT-0999","name":"Chute de Aço","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1000 — Dança do Dragão
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado: pede ritmo solto de quadril e panturrilha sem parar, cobrando fôlego regular durante trocas demoradas.
+**Limite:** Enrosca em chão cheio de cabo solto ou entulho baixo; prefere área minimamente limpa para trocar o passo.
+**Descrição:** Sequência de passos curtos que acompanha o balanço do casco enquanto distribui ganchos leves nas costelas e no queixo. Parece dança de festa de porto até o terceiro soco lembrar que a música acabou.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":999,"id":"JT-1000","name":"Dança do Dragão","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1001 — Arco do Juramento
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Curto demais para alcançar quem recua e ineficaz contra escudo lateral levantado até a orelha.
+**Descrição:** Gancho fechado de braço dobrado que faz a curva por fora do antebraço igual anzol pescando boca de peixe desatento. Não exige força absurda: basta acertar o ângulo certo do maxilar para o pescoço virar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1000,"id":"JT-1001","name":"Arco do Juramento","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1002 — Passo das Profundezas
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: mergulhar fundo e subir já batendo queima rápido as pernas e cobra coluna firme para não sair torto.
+**Limite:** Exige leitura clara de golpes altos; joelhada ou chute baixo esperando a descida estragam a entrada na hora.
+**Descrição:** Afundada veloz sob braços estendidos, pesada e fechada feito quem desce com escafandro, já brotando dentro da guarda para bater nas costelas. Quem luta de longe costuma perder o rumo no instante em que some a cabeça do oponente.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1001,"id":"JT-1002","name":"Passo das Profundezas","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1003 — Furacão da Serpente
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: exige torção rápida da lombar e parada seca na volta, cobrando bastante do joelho apoiado.
+**Limite:** Pede giro completo em espaço livre de dois passos; em beco apertado o calcanhar para na parede antes do alvo.
+**Descrição:** Chute de calcanhar em parafuso que encolhe o corpo perto do chão e desdobra de baixo para cima como saca-rolha arrancando rolha velha. Chega por trás da guarda lateral quando o rival jurava estar protegido.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1002,"id":"JT-1003","name":"Furacão da Serpente","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1004 — Passo do Falcão
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: o impulso brutal castiga tornozelos e tendões até sangrar por dentro da bota, deixando caminhar lento por dias.
+**Limite:** Depende de ponto sólido para empurrar os pés; no meio de lamaçal, areia fofa ou alto-mar sem borda, não acontece.
+**Descrição:** Disparo de rebote usando amurada, parede ou pedra para cruzar cinco passos num piscar de olho e chocar o corpo direto no alvo. Quem vê de fora só escuta a madeira estalar e depois o baque seco no lado oposto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1003,"id":"JT-1004","name":"Passo do Falcão","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1005 — Rasteira do Relâmpago
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: golpear baixo com velocidade máxima força muito a virilha e deixa o tornozelo em risco se pegar caneleira de ferro.
+**Limite:** Inútil contra quem mantém o peso recuado ou salta a tempo; exige chegar pelo lado de fora da perna da frente.
+**Descrição:** Chicotada baixa de canela bem atrás da dobra do joelho, igual machadada curta derrubando estaca podre de trapiche. Mesmo guerreiro grandalhão vai de cara nas tábuas quando a perna de apoio simplesmente desiste.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1004,"id":"JT-1005","name":"Rasteira do Relâmpago","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1006 — Turbilhão de Geada — Forma 8
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: girar com joelho e punho em alta pressão estica músculos das costelas e deixa o peito arfando por minutos.
+**Limite:** Só engata se o adversário ficar travado diante da primeira batida; recuo rápido corta o giro no começo.
+**Descrição:** Parafuso corporal de joelhada seguida de soco curto que perfura a guarda bem no centro do peito, feito furador abrindo tampa de barrica selada. A pressão seguida tira o fôlego e empurra a guarda para dentro até estalar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1005,"id":"JT-1006","name":"Turbilhão de Geada — Forma 8","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1007 — Martelo da Serpente — Forma 8
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: erguer e girar o corpo inteiro de um adversário adulto no limite castiga costas, ombros e joelhos até arriscar lesão grave.
+**Limite:** Pede agarrar perto da cintura sem obstáculo na altura do peito; oponente agarrado a mastro ou mais leve demais atrapalha o arco.
+**Descrição:** Arremesso brutal por cima dos dois ombros que projeta o oponente direto no chão ou contra frade de pedra do cais. Dizem no porto que até amarra grossa chora quando vê alguém cair desse jeito sem conseguir esticar o braço.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1006,"id":"JT-1007","name":"Martelo da Serpente — Forma 8","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1008 — Palma de Pólvora — Forma 5
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Estrago mínimo e alcance de meio braço; funciona só para surpreender ou soltar pegada descuidada.
+**Descrição:** Piparote seco com o nó médio dos dedos contra o nariz ou o dorso da mão inimiga, igual estalo de pito acendendo no vento. Arde o bastante para fazer o sujeito piscar e soltar o colarinho por reflexo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1007,"id":"JT-1008","name":"Palma de Pólvora — Forma 5","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1009 — Lótus do Trovão — Forma 3
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: exige segurar pulso e cotovelo sob tensão firme, fatigando antebraço e punho se o rival debater demais.
+**Limite:** Falha diante de força física muito superior ou contra quem consegue rodar o ombro inteiro antes do fecho travar.
+**Descrição:** Trava de pulso e ombro que dobra o braço inimigo atrás das costas com firmeza de nó de balso em corda molhada. Não dá para soltar puxando com raiva — quanto mais o preso se debate, pior fica o aperto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1008,"id":"JT-1009","name":"Lótus do Trovão — Forma 3","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1010 — Martelo de Geada — Forma 7
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: bater a ponta do cotovelo contra escudo ou osso duro trinca cartilagem e deixa o braço inteiro formigando por horas.
+**Limite:** Exige descer de posição ligeiramente mais alta ou sobre alvo dobrado; longe demais vira queda desajeitada para a frente.
+**Descrição:** Cotovelada descendente carregada com todo o tronco solto, caindo fina feito bico de ferro acertando chapa fina. Rompe defesa acima da cabeça e deixa até lutador cascudo vendo estrela no meio do dia.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1009,"id":"JT-1010","name":"Martelo de Geada — Forma 7","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1011 — Martelo do Norte — Forma 7
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: exige fechar os dois punhos para dentro ao mesmo tempo com pressão total no peitoral, doendo no ombro se acertar só de raspão.
+**Limite:** Expõe totalmente o meio do corpo caso o alvo abaixe rápido; funciona mal contra oponente muito mais baixo.
+**Descrição:** Marretada lateral dupla dos dois lados das costelas ou dos ouvidos, barulhenta feito dois tonéis cheios batendo no porão em temporal. Mesmo quando a guarda absorve parte do impacto, a cabeça fica tocando sino.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1010,"id":"JT-1011","name":"Martelo do Norte — Forma 7","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1012 — Postura da Fênix — Forma 5
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado: exige paciência muscular e tensão baixa nas pernas para reagir no instante certo sem endurecer cedo.
+**Limite:** Não pressiona adversário que prefira ficar longe ou jogar objetos; brilha mesmo quando o outro vem para cima.
+**Descrição:** Guarda lateral serena com as mãos soltas na linha da cintura, parecida com espera calma antes de atracar barco em mar picado. Quando o rival se adianta demais, o passo fecha a linha e corta o avanço pela raiz.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1011,"id":"JT-1012","name":"Postura da Fênix — Forma 5","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1013 — Finta da Maré Alta — Forma 4
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: exige soltar o tronco inteiro e travar de novo num piscar de olho, cobrando muito dos oblíquos e joelhos.
+**Limite:** Não engata se o adversário mantiver distância longa ou não reagir ao primeiro engano; gasta fôlego à toa contra defesa parada.
+**Descrição:** Engano de corpo frouxo que imita cabo solto balançando antes de esticar de vez num gancho curto nas costelas. Quando o rival relaxa achando que veio erro de passo, o tronco já voltou travado no meio do flanco.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1012,"id":"JT-1013","name":"Finta da Maré Alta — Forma 4","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1014 — Golpe da Tempestade — Forma 6
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: descarregar os dois braços juntos sobre defesa rígida costuma trincar osso fino do antebraço e esgotar o fôlego.
+**Limite:** Exige distância de encontro direto e mira na guarda cruzada; passo lateral rápido faz o golpe morrer no chão.
+**Descrição:** Descida brutal de antebraço em cunha que abre guarda cruzada como alavanca de calafeto estourando junta de carvalho. Mesmo quando não derruba no primeiro baque, deixa os dois braços do inimigo tremendo e baixos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1013,"id":"JT-1014","name":"Golpe da Tempestade — Forma 6","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1015 — Investida do Sul — Forma 8
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: raspar o joelho e arrancar a todo vapor queima as coxas e arrisca entorse séria no tornozelo traseiro.
+**Limite:** Precisa de corredor limpo e chão úmido ou liso; tábuas cheias de pregos, cordas ou caixotes param o avanço na metade.
+**Descrição:** Arrancada rente ao chão levantando respingo pelas tábuas da tolda até enterrar o ombro na barriga do oponente. Pega de surpresa quem espera luta de pé e costuma jogar o sujeito de costas longe da briga.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1014,"id":"JT-1015","name":"Investida do Sul — Forma 8","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1016 — Impacto de Lava — Forma 6
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado: exige pulso firme e alinhamento exato de cotovelo para não torcer a mão ao acertar em cheio.
+**Limite:** Pouca penetração contra couraça dura ou escudo; rende melhor em costela, ombro e braço estendido.
+**Descrição:** Soco curto e seco disparado quase sem armar, pulando firme debaixo das costelas feito seixo batendo liso na água rasa. Não faz espetáculo, mas quebra o ritmo respiratório de qualquer valentão apressado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1015,"id":"JT-1016","name":"Impacto de Lava — Forma 6","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1017 — Salto de Chumbo — Forma 5
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: despencar de altura com o corpo inteiro esmaga joelhos, ombros e costelas do próprio lutador se o alvo desviar ou segurar.
+**Limite:** Demanda ponto alto para saltar e queda direta; qualquer rede, barra baixa ou desvio firme transforma o salto em fratura certa.
+**Descrição:** Queda maciça de corpo fechado descendo do alto como carga de guindaste quando arrebenta a corrente. Quebra tabuado grosso, racha pedra comum no cais e enterra a vontade de levantar de quem ficar embaixo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1016,"id":"JT-1017","name":"Salto de Chumbo — Forma 5","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1018 — Palma do Redemoinho — Forma 8
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: exige empurrar com toda a cadeia muscular das pernas aos punhos numa só batida, deixando o peito doído e os braços pesados.
+**Limite:** Alcance colado e necessidade de encaixar as duas mãos ao mesmo tempo; esquiva giratória anula toda a pressão.
+**Descrição:** Empurrão concentrado de palmas que multiplica o impulso do quadril como conjunto de roldanas dobrando peso de âncora. Não machuca só onde encosta — faz a caixa torácica inteira ressoar até derrubar o sujeito sentado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1017,"id":"JT-1018","name":"Palma do Redemoinho — Forma 8","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1019 — Presa da Cachoeira — Forma 2
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: segurar pescoço e braço com pressão máxima rasga a musculatura do bíceps e deixa os dedos duros feito graveto depois.
+**Limite:** Exige colar no peito inimigo sem dar espaço para faca curta ou cabeçada; alvo escorregadio exige segurar duas vezes.
+**Descrição:** Enlace pegajoso de gola e cotovelo que gruda feito alcatrão quente antes de puxar a cabeça direto contra o joelho em subida. Quanto mais força o preso faz para levantar, mais funda vai a joelhada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1018,"id":"JT-1019","name":"Presa da Cachoeira — Forma 2","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1020 — Martelo do Trovão — Forma 4
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Elevado: usar o osso do antebraço contra arma ou osso deixa vergões fundos e reduz o vigor do braço pelo resto da briga.
+**Limite:** Precisa de ângulo aberto para o giro do cotovelo; agarrão rente à axila corta a potência antes de começar.
+**Descrição:** Cortada angulada de antebraço e cotovelo que parte base aberta igual enxó de carpinteiro abrindo prancha de pinho. Não serve para carinho: abre espaço na guarda com barulho seco que dá para ouvir da outra doca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1019,"id":"JT-1020","name":"Martelo do Trovão — Forma 4","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1021 — Postura do Corvo — Forma 7
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Defensiva demais para apressar luta curta; contra dois inimigos em ângulos opostos, um dos lados fica sempre nu.
+**Descrição:** Postura folgada de lado com um pé preso atrás e olhos no peito do rival, igual vigia quieto em borda estreita de convés. Economiza fôlego em duelos demorados e dificulta achar alvo fácil para empurrão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1020,"id":"JT-1021","name":"Postura do Corvo — Forma 7","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1022 — Dança de Jade — Forma 5
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado: exige joelhos vivos o tempo todo e cansa a batata da perna depois de muitos minutos subindo e descendo.
+**Limite:** Perde graça quando o espaço força andar de lado ou quando alguém segura o cinto de perto.
+**Descrição:** Cadência leve de calcanhar e ponta de pé feita para brigar em rampa molhada ou escadaria irregular sem perder o centro. Deixa o corpo difícil de acertar e sempre pronto para devolver um golpe de saída.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1021,"id":"JT-1022","name":"Dança de Jade — Forma 5","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1023 — Salto de Cristal — Forma 3
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Altura modesta; não escapa de varredura alta nem de rede jogada aberta sobre o ombro.
+**Descrição:** Saltinho miúdo e seco que tira as duas botas do chão por um instante para escapar de corda esticada ou chute preguiçoso no tornozelo. Coisa de quem não gosta de sujar a barra da calça em chão de porto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1022,"id":"JT-1023","name":"Salto de Cristal — Forma 3","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1024 — Arco do Horizonte — Forma 8
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Alto: embalar o ombro largo consome ar rápido e cobra cuidado da lombar na hora de frear o giro.
+**Limite:** Movimento amplo que anuncia a direção cedo demais se usado sozinho; funciona melhor depois de uma finta curta.
+**Descrição:** Soco em arco pesado que balança o ombro inteiro antes de descer na têmpora ou no flanco, feito pêndulo de relógio grande ganhando embalo. Quando acerta no tempo cheio, dobra até sujeito que vinha andando para cima.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1023,"id":"JT-1024","name":"Arco do Horizonte — Forma 8","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1025 — Punho do Leste — Forma 2
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Incapaz de furar proteção firme ou abalar lutador cascudo; serve mais para testar reflexo e abrir espaço.
+**Descrição:** Dois toques rápidos com a falange dobrada direto no antebraço ou no esterno, secos feito batida em porta de madeira oca. Não derruba ninguém de primeira, mas irrita e costuma arrancar uma reação descuidada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1024,"id":"JT-1025","name":"Punho do Leste — Forma 2","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1026 — Finta de Fumaça — Forma 5
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: torcer coluna e tornozelos no pico da velocidade rasga músculo fino, deixa a visão cheia de pontos pretos e exige parada rígida.
+**Limite:** Requer terreno estável e atenção inimiga presa em frente; areia solta, lama funda ou golpe em área desmancham o truque.
+**Descrição:** Finta brutal de ombro caído que some da linha dos olhos do oponente como bússola girando louca perto de ferro, reaparecendo atrás da orelha para bater seco no maxilar. O rival ainda procura o vulto quando já está deitado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1025,"id":"JT-1026","name":"Finta de Fumaça — Forma 5","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1027 — Corte da Lua Negra — Forma 9
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: rasgar o ar com o pé esticado além da altura do ombro pune a virilha e deixa a perna de apoio frágil a qualquer encontro.
+**Limite:** Pede ângulo limpo lateral e espaço para armar o arco; adversário colado ao corpo mata o chute antes do joelho subir.
+**Descrição:** Chute alto com a beira dura da bota descendo feito esporão afiado atrás da orelha ou nas costelas flutuantes. Arranca a guarda do lugar com um estalo só e costuma deixar o oponente cambaleando de lado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1026,"id":"JT-1027","name":"Corte da Lua Negra — Forma 9","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1028 — Passo de Cinzas — Forma 8
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Lento demais para fugir de perseguição aberta; serve só para aproximar devagar quando o outro ainda não viu bem.
+**Descrição:** Passada chata e silenciosa que escorrega o pé rente ao cascalho ou à lama rasa sem levantar estalo nem poeira. Boa para encurtar distância contra guarda distraído sem acordar o resto do trapiche.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1027,"id":"JT-1028","name":"Passo de Cinzas — Forma 8","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1029 — Palma do Trovão — Forma 9
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Severo: comprimir os dois braços juntos com impacto pleno vibra direto nos ombros e deixa as próprias mãos dormindo por horas.
+**Limite:** Só rende se a cabeça do oponente estiver livre entre as duas mãos; elmo fechado de ferro amortece quase tudo e machuca as palmas.
+**Descrição:** Tapa simultâneo de mãos em concha nos dois ouvidos ao mesmo tempo, alto e cruel feito balde de ferro batendo junto na calha. O estalo dentro da cabeça derruba o senso de prumo na mesma hora.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1028,"id":"JT-1029","name":"Palma do Trovão — Forma 9","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1030 — Investida do Relâmpago — Forma 6
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado: exige arrancar três passos curtos sem perder postura e gasta fôlego leve se repetido sem descanso.
+**Limite:** Previsível contra quem guarda a distância com vara longa ou joga areia na altura do joelho.
+**Descrição:** Avanço ligeiro de três passadas curtas terminando em soco direto na boca do estômago antes de recuar para fora do alcance, ágil feito lancha escapando de marola. Prática para somar estrago sem aceitar troca franca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1029,"id":"JT-1030","name":"Investida do Relâmpago — Forma 6","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1031 — Dança do Vazio — Forma 4
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: manter esquiva, palma, cotovelo e canela no limite sem pausar para puxar ar esvazia o corpo inteiro e derruba por exaustão no fim.
+**Limite:** Não aceita interrupção nem chão escorregadio; basta um único agarrão firme no pulso para desarmar toda a cadência.
+**Descrição:** Saraivada contínua que mistura esquivas, tapas de mão aberta, cotoveladas e bicos de bota num ritmo de faina desesperada em alto-mar. Parece que dez mãos batem ao mesmo tempo até o adversário perder qualquer noção de guarda.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1030,"id":"JT-1031","name":"Dança do Vazio — Forma 4","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1032 — Furacão da Serpente — Forma 8
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Serve só contra estilhaço miúdo, fruta jogada ou soco bem fraco; não segura porrete, lança ou investida séria.
+**Descrição:** Raspada circular do antebraço que limpa o espaço na altura do rosto igual cabo mole chicoteando mosquito no convés. Truque bobo de rotina que evita tomar copo de madeira na testa durante confusão de estalagem.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1031,"id":"JT-1032","name":"Furacão da Serpente — Forma 8","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1033 — Postura de Cinzas — Forma 8
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: absorver pancadas enormes sem recuar um centímetro massacra ossos, músculos do abdômen e pulmões, deixando hematomas fundos por semanas.
+**Limite:** Torna o corpo lento para mudar de lado; inimigos ágeis, gases ou fogo forçam a largar o bloqueio cedo.
+**Descrição:** Fechamento absoluto de braços, queixo, quadris e calcanhares que imita parapeito de granito encarando mar revolto de frente. Aguenta choque capaz de partir carvalho grosso sem ceder espaço, cobrando o preço depois em sangue na boca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1032,"id":"JT-1033","name":"Postura de Cinzas — Forma 8","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1034 — Turbilhão do Dragão — Forma 4
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: três chutes giratórios encadeados na força máxima torcem joelhos e coluna até o limite de romper ligamento.
+**Limite:** Cada giro abre um ponto cego curto atrás da nuca; terreno irregular ou parede próxima quebram o terceiro impacto.
+**Descrição:** Tripla rodada de chutes emendados sem pousar firme entre um e outro, chicoteando como estropo grosso arrastado em rebojo de cais. A primeira varre a guarda, a segunda quebra o apoio e a terceira encerra a discussão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1033,"id":"JT-1034","name":"Turbilhão do Dragão — Forma 4","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1035 — Presa da Cicatriz — Forma 3
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: tracionar o tronco inimigo inteiro até travar ombro e costela rasga os músculos dorsais e esmaga o fôlego de quem segura.
+**Limite:** Exige agarrão perfeito pelo lado e peso suportável pelos quadris; lâmina curta sacada da bota pode interromper a torção.
+**Descrição:** Torção pesada de ombro e costelas que comprime a junta igual torniquete apertando pontal rachado antes de arremessar o corpo no assoalho. Quando o estalo acontece, o oponente não tem mais braço nem coragem para voltar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1034,"id":"JT-1035","name":"Presa da Cicatriz — Forma 3","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1036 — Dança da Maré Alta — Forma 2
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Moderado: alternar puxões de braço e joelhadas pede coordenação limpa e fôlego contínuo sem travar o quadril.
+**Limite:** Exige segurar manga ou pulso em curto espaço; perde força contra oponente de roupa justa ou que bata bem de longe.
+**Descrição:** Vaivém cadenciado de puxão curto seguido de joelhada seca na coxa ou barriga, embalado no compasso de balancim de embarque. Bom para moer o fôlego de valentão grande sem gastar toda a própria reserva.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1035,"id":"JT-1036","name":"Dança da Maré Alta — Forma 2","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1037 — Turbilhão do Abismo — Forma 9
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Extremo: erguer o rival em giro completo e mergulhar de cabeça junto consome o corpo no limite, com risco severo de concussão e tendões rasgados.
+**Limite:** Último recurso em espaço aberto; se alguém soltar o agarre no topo do giro ou puxar o tornozelo, a queda mata o embalo.
+**Descrição:** Enlace giratório total que ergue o adversário e desaba reto sobre o piso com impacto capaz de abrir cratera em quebra-mar de pedra. Sobra poeira, tábuas partidas e dois lutadores igualmente quietos — um desacordado e outro sem ar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1036,"id":"JT-1037","name":"Turbilhão do Abismo — Forma 9","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1038 — Garra do Sul — Forma 6
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Só pega bem se o punho entrar de lado na costela ou no antebraço; armadura grossa transforma o beliscão em carinho irritado.
+**Descrição:** Pinçada seca com indicador, polegar e base da palma, boa para arrancar faca de mão boba ou soltar gola agarrada em briga de trapiche. Nasceu nos becos de peixaria das Ilhas Shinobi, onde ninguém perde tempo armando pose.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1037,"id":"JT-1038","name":"Garra do Sul — Forma 6","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1039 — Dança do Trovão — Forma 10
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Exige piso firme e um metro livre à frente; em areia fofa ou convés escorregadio, o lutador esparrama antes de acertar.
+**Descrição:** Sequência curta de dois pisões falsos seguida de um chute baixo no tornozelo que quebra o equilíbrio do oponente distraído. Recruta aprende no primeiro mês para sair vivo de roda de empurra-empurra no cais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1038,"id":"JT-1039","name":"Dança do Trovão — Forma 10","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1040 — Cotovelada de Âmbar — Forma 5
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Esforço pesado no ombro e no pulmão; repetir antes do braço desinchar abre espaço para luxação feia.
+**Limite:** Funciona só cara a cara, a meio passo de distância; se o alvo recuar meio metro ou prender o quadril, a alavanca morre no ar.
+**Descrição:** Avanço em curva fechada descarregando o cotovelo na linha do esterno com todo o peso do tronco girado de baixo para cima. Quebra tábua de carvalho e tira o fôlego de brutamontes antes que ele ache o botão da gola.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1039,"id":"JT-1040","name":"Cotovelada de Âmbar — Forma 5","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1041 — Cotovelada de Fumaça — Forma 4
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Não alcança além do braço dobrado e perde graça contra quem já está esperando o ombro subir.
+**Descrição:** Cotovelada curta e mal-educada dada de raspão na altura da boca do estômago enquanto o outro ainda abre a guarda. Técnica de corredor estreito, feita para abrir passagem sem derrubar o lampião da parede.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1040,"id":"JT-1041","name":"Cotovelada de Fumaça — Forma 4","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1042 — Palma das Profundezas — Forma 2
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Serve para afastar e ganhar espaço, raramente derruba quem tem base larga ou costas apoiadas na amurada.
+**Descrição:** Golpe reto com a palma espalmada no peito do adversário, jogando o peso dos dois calcanhares num empurrão só. Em briga de taverna, resolve a discussão antes de alguém quebrar a primeira caneca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1041,"id":"JT-1042","name":"Palma das Profundezas — Forma 2","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1043 — Turbilhão do Vazio — Forma 2
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Depende de o alvo avançar de peito aberto; contra lutador paciente ou amarração de pulso, o giro vira convite para queda.
+**Descrição:** Passo cruzado que usa o impulso do próprio atacante para rodá-lo de ombro e soltá-lo de cara no chão de pedra. Aprendizes das docas treinam desviando de sacos de sal pendurados em corda curta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1042,"id":"JT-1043","name":"Turbilhão do Vazio — Forma 2","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1044 — Furacão da Maré Alta — Forma 4
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome reserva bruta das pernas e torra o fôlego; dois usos seguidos deixam as panturrilhas tremendo por horas.
+**Limite:** Pede área aberta de dois passos em volta e pé descalço ou bota de sola dura; corda frouxa ou corrente nos tornozelos encerram a graça.
+**Descrição:** Giro baixo em velocidade absurda que varre canelas e joelhos em leque, voltando do lado contrário antes de o primeiro alvo tocar o tablado. Um estivador habilidoso já limpou metade de uma prancha de embarque inteira com esse truque.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1043,"id":"JT-1044","name":"Furacão da Maré Alta — Forma 4","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1045 — Dança do Horizonte — Forma 6
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desgaste forte de abdômen, joelhos e articulação do quadril; quem força além da conta acorda travado no dia seguinte.
+**Limite:** Exige leitura fina do piso e liberdade total de braços; agarrão firme na cintura interrompe a cadência na hora.
+**Descrição:** Coreografia seca de esquivas rentes ao chão e chutes cruzados que troca o peso de um pé para o outro sem parar de avançar. Em convés balançando sob temporal, o oponente escorrega enquanto o praticante parece andar em estrada seca.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1044,"id":"JT-1045","name":"Dança do Horizonte — Forma 6","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1046 — Lótus do Abismo — Forma 2
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Castigo brutal em tendões, ombros e costelas próprias; depois da queda o corpo cobra dias de cama e emplastro quente.
+**Limite:** Exige agarrar o alvo por um segundo inteiro e saltar alto; se errar a presa ou bater num escudo firme no ar, quem arrebenta no chão é o autor.
+**Descrição:** Arremesso aéreo feroz em que o lutador embrulha o adversário no ar, gira duas vezes e despeja todo o peso sobre o crânio e as escápulas contra o solo. A pancada abre cratera no calçamento do porto e faz o sino da igreja vizinha chiar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1045,"id":"JT-1046","name":"Lótus do Abismo — Forma 2","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1047 — Golpe de Prata — Forma 8
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa fundo dos extensores e do fôlego; três disparos num único embate deixam a coxa dura feito cabo de âncora.
+**Limite:** Viaja apenas em linha reta e a curta distância; se o oponente se esgueirar para o flanco ou travar o calcanhar, perde o impacto todo.
+**Descrição:** Chute de coice desferido com a sola inteira depois de encolher o joelho no peito como mola retida. Perfura barreira de escudo de madeira compensada e manda sujeito armado deslizando até bater no tonel de água.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1046,"id":"JT-1047","name":"Golpe de Prata — Forma 8","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1048 — Dança de Aço — Forma 2
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cansaço alto nos antebraços e nas coxas; pede um instante de respiro entre uma sequência e outra para não falhar no apoio.
+**Limite:** Requer proximidade imediata e alvo de pé; se for segurado pelos punhos ou arrastado para água rasa, o ritmo desaba.
+**Descrição:** Série cadenciada de bicos de cotovelo, joelhadas curtas e tapas de dorso que batem sempre no mesmo lado da guarda até o braço do outro ceder. O som lembra martelo de tanoeiro ajustando aro de barril.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1047,"id":"JT-1048","name":"Dança de Aço — Forma 2","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1049 — Rasteira de Bronze — Forma 6
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Força bastante os ligamentos do joelho de apoio; duas tentativas apressadas seguidas podem torcer o tornozelo do próprio lutador.
+**Limite:** Só alcança altura de canela e perde força se o rival saltar ou estiver firme sobre degrau mais alto.
+**Descrição:** Varredura rasteira com a lateral da canela, disparada enquanto o tronco cai para o lado e a mão oposta busca o calcanhar livre. Derruba guarda pesado como quem tira o calço de um carro de carga na ladeira.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1048,"id":"JT-1049","name":"Rasteira de Bronze — Forma 6","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1050 — Presa do Redemoinho — Forma 8
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consumo médio de fôlego e firmeza nos dedos; apertos prolongados deixam as mãos dormentes e ruins para segurar espada depois.
+**Limite:** Exige contato direto com punho, pescoço ou ombro; inimigo ensaboado, coberto de óleo ou muito maior que o braço escapa fácil.
+**Descrição:** Chave rápida de pulso e ombro que aproveita o giro natural da junta para trancar o adversário contra a própria costela. Quanto mais o preso se debate para sair, mais o nó fecha em cima do cotovelo dele.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1049,"id":"JT-1050","name":"Presa do Redemoinho — Forma 8","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1051 — Postura de Ferro — Forma 8
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Trava a circulação inteira das pernas e rachadura fina pode surgir nos ossos do pé; ao desfazer a postura, o lutador mal consegue caminhar até o cais.
+**Limite:** Impede qualquer avanço rápido enquanto dura; ataque que venha por trás, gás asfixiante ou chão cedendo sob os pés anulam a muralha.
+**Descrição:** Base baixa de joelhos dobrados em ângulo exato que descarrega pancada de canhão direto na rocha abaixo dos calcanhares. Enquanto o fôlego aguenta, o corpo não recua nem meio palmo diante de investida capaz de rachar portão de cais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1050,"id":"JT-1051","name":"Postura de Ferro — Forma 8","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1052 — Arco do Tigre — Forma 5
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige explosão muscular cara e solavanco duro no quadril; repetir demais no mesmo dia cobra rasgo nas fibras das costas.
+**Limite:** Pede corredor limpo para chicotear a perna; qualquer obstáculo entre o alvo e o joelho trava o arco inteiro.
+**Descrição:** Chute lateral em arco comprido que começa frouxo como corda molhada e estala no último palmo com força de verga solta na ventania. O impacto entorta proteção de ferro batido e arrasta a vítima para fora do anel de luta.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1051,"id":"JT-1052","name":"Arco do Tigre — Forma 5","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1053 — Garra das Profundezas — Forma 3
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cansaço elevado nos tendões do antebraço e da mão inteira; deixar o aperto ir longe demais rasga a pele das falanges.
+**Limite:** Só funciona colado no alvo, sem nada entre a palma e o ponto de agarre; lâmina escorregadia ou imobilização de ombro aniquilam a pegada.
+**Descrição:** Pegada seca em gancho com a ponta dos dedos curvados feito concha presa em casco, feita para prender clavícula ou músculo do braço e rasgar equilíbrio. Não é bonita de ver, mas convence valentão barulhento a pedir clemência rapidinho.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1052,"id":"JT-1053","name":"Garra das Profundezas — Forma 3","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1054 — Salto do Trovão — Forma 3
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Pancada pesada nos calcanhares e nos pulmões; três saltos seguidos deixam o joelho reclamando até o pôr do sol.
+**Limite:** Requer teto alto ou céu aberto; em porão baixo ou debaixo de passarela, o único nocauteado é o próprio saltador.
+**Descrição:** Arrancada vertical seguida de mergulho oblíquo com joelho e antebraço à frente, cravando toda a velocidade da descida em cima da guarda erguida. A queda afunda tábuas de convés e joga quem estiver perto para trás com o deslocamento de ar.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1053,"id":"JT-1054","name":"Salto do Trovão — Forma 3","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1055 — Turbilhão de Cristal — Forma 4
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Castigo extremo para coração, joelhos e coluna; após completar a roda inteira, o corpo desaba sem força e leva dias para parar de tremer.
+**Limite:** Precisa de piso firme e espaço circular largo; se uma corrente, pedra ou barra de ferro travar a rotação no meio, o próprio praticante é jogado para fora sem controle.
+**Descrição:** Redemoinho de corpo inteiro com chutes, cotoveladas e palmadas disparados em cadência vertiginosa que forma uma corrente de ar cortante ao redor. Partes de pedra, caixotes e guardas enfileirados voam para todos os cantos do pátio antes que a poeira baixe.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1054,"id":"JT-1055","name":"Turbilhão de Cristal — Forma 4","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1056 — Impacto do Eclipse — Forma 7
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Dano sério nos ossos da mão e exaustão muscular imediata; sem faixa grossa no punho, o risco de fratura no próprio pulso é quase certo.
+**Limite:** Depende de um instante parado para carregar o ombro e do alvo continuar ao alcance do braço; em movimento solto ou com retenção no cotovelo, o disparo vira ar.
+**Descrição:** Cruzado compacto disparado do quadril sem enfeite nenhum, comprimindo toda a alavanca do corpo num único ponto do punho fechado. A onda de choque sacode vidraça distante e faz adversário encouraçado dobrar como folha de zinco.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1055,"id":"JT-1056","name":"Impacto do Eclipse — Forma 7","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1057 — Chute da Neblina — Forma 6
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome energia alta da perna e do fôlego; dois golpes perdidos no vazio já bastam para deixar a virilha ardendo.
+**Limite:** Rende melhor de surpresa em pouca visibilidade ou poeira; contra quem enxerga o apoio do quadril cedo, o movimento fica telegrafado.
+**Descrição:** Chute circular que sai raso, sumindo no meio de fumaça, borrifo de mar ou capa levantada, e só ganha altura a dois palmos do queixo alheio. Serve para encerrar duelos no meio de confusão quando todo mundo ainda pisca por causa da maresia.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1056,"id":"JT-1057","name":"Chute da Neblina — Forma 6","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1058 — Chute da Raposa — Forma 3
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desgaste moderado na panturrilha e no quadril; cabe algumas vezes no mesmo confronto se o praticante dosar o passo.
+**Limite:** Curto alcance e pouca margem para erro em piso liso; se o alvo segurar o peito do pé, derrubar vira questão de um puxão.
+**Descrição:** Chute de bico seco na lateral da coxa ou do joelho dado em meio giro rápido, ideal para atravessar beco estreito ou passarela de madeira. Não faz barulho de trovoada, mas manda o sujeito mancar pelo resto da tarde.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1057,"id":"JT-1058","name":"Chute da Raposa — Forma 3","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1059 — Salto de Jade — Forma 5
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Não carrega força de nocaute; depende de ponto firme para apoiar o pé e perde utilidade se houver vento de lado empurrando o corpo.
+**Descrição:** Salto diagonal econômico que vence cerca, mureta ou pilha de caixote usando só um impulso de ponta de pé. Marujos ágeis usam para fugir de briga pior ou alcançar o cordame sem esperar escada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1058,"id":"JT-1059","name":"Salto de Jade — Forma 5","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1060 — Queda de Fumaça — Forma 5
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desmancha o fôlego e ameaça estalar clavícula e joelhos de uma vez; uma execução inteira cobra preço pesado por dias de imobilidade.
+**Limite:** Exige altitude de salto ou telhado próximo e falha de forma miserável se o oponente se afastar do ponto de queda antes do contato.
+**Descrição:** Queda vertical em bloco com punhos unidos acima da cabeça, caindo como um saco de chumbo solto do mastro principal. O impacto abre rachadura no píer de pedra, desmancha tábuas ao redor e cala a conversa em três quarteirões de porto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1059,"id":"JT-1060","name":"Queda de Fumaça — Forma 5","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1061 — Passo do Falcão — Forma 9
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra caro dos tornozelos e exige fôlego quase inteiro; passar da conta rasga a sola e deixa o lutador mancando após o embate.
+**Limite:** Precisa de trilha contínua de passos e apoio sólido; rede, corrente ou terreno alagado matam a aceleração na primeira passada.
+**Descrição:** Sequência de três arrancadas em zigue-zague que some do campo de visão frontal e encerra com um choque de ombro pelas costas. Quem guarda o portão sente o vento na orelha antes de notar que o chão mudou de dono.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1060,"id":"JT-1061","name":"Passo do Falcão — Forma 9","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1062 — Queda do Corvo — Forma 9
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige firmeza cara na lombar e nas coxas; cair mal com o corpo do adversário cobra recuperação lenta antes de voltar ao passo normal.
+**Limite:** Pede agarre curto na cintura ou nos ombros; rival que solte o peso para baixo ou prenda o pescoço antes do giro evita o tombo.
+**Descrição:** Entrada rápida sob o braço erguido para engatar o quadril e despejar o oponente por cima do ombro numa parábola seca. Ótimo para limpar a entrada da taberna usando o próprio embalo do baderneiro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1061,"id":"JT-1062","name":"Queda do Corvo — Forma 9","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1063 — Finta da Lua Negra — Forma 9
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Funciona uma vez por oponente esperto; se o alvo mantiver o olho no peito em vez de seguir o ombro, a finta não engana ninguém.
+**Descrição:** Passo falso com o joelho torto fingindo recuo para o lado da luz, seguido de um tapa rápido na orelha do lado oposto. Truque barato de porto para passar na frente de cobrador mal-humorado sem gastar o punho.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1062,"id":"JT-1063","name":"Finta da Lua Negra — Forma 9","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1064 — Presa de Espinhos — Forma 5
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Esforço severo nos músculos da palma, dos bíceps e da lombar; insistir após o primeiro aperto deixa os dedos tremendo sem força para fechar o punho.
+**Limite:** Exige agarre curto na nuca, no cinto ou no braço; oponente liso de suor ou que consiga quebrar a linha do cotovelo solta a prensa antes da queda.
+**Descrição:** Agarrão brutal em gancho seguido de um arranco seco para baixo que entorta o tronco inteiro do alvo e o finca contra o joelho erguido. Racha fivela de couro, dobra placa de peitoral e faz valentão de doca esquecer o próprio nome por um minuto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1063,"id":"JT-1064","name":"Presa de Espinhos — Forma 5","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1065 — Lótus de Âmbar — Forma 9
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Risco altíssimo de estourar ligamentos das pernas e rachar costelas no recuo; um disparo só já cobra dias de repouso e sangue frio na veia.
+**Limite:** Precisa de distância de corrida para embalar e contato direto no centro do peito; escudo erguido no tempo certo ou esquiva lateral mandam o autor varado para dentro do cais.
+**Descrição:** Corrida reta seguida de um duplo choque simultâneo de palmas abertas sobre o tórax do inimigo, descarregando um estouro seco que ecoa feito sino de bronze rachado. A pressão derruba fileira de barris cheios atrás do alvo e abre rombo na porta de estaleiro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1064,"id":"JT-1065","name":"Lótus de Âmbar — Forma 9","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1066 — Postura da Tempestade — Forma 9
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasta quase todo o fôlego na sustentação contínua dos joelhos e do tronco; sair da postura cedo demais deixa as panturrilhas presas em cãibra aguda.
+**Limite:** Prende o lutador no lugar onde escolheu fincar os pés; chão alagado, lama funda ou ataque indireto pelas laterais quebram a defesa sem esforço.
+**Descrição:** Base cravada com os ombros fechados e antebraços cruzados em cunha, feita para aparar pancada de maça e devolver o ricochete nos braços de quem bateu. Aguenta até arrebentação de onda cheia sem deixar o sujeito largar a linha do convés.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1065,"id":"JT-1066","name":"Postura da Tempestade — Forma 9","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1067 — Dança de Areia — Forma 4
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consumo severo de equilíbrio e fôlego nas viradas constantes; esticar o ritmo além de alguns passos traz tontura forte e risco de torção feia.
+**Limite:** Exige espaço razoável sem degraus nem cordames baixos; agarre pesado na cintura ou chute no pé de apoio travam a girada na hora.
+**Descrição:** Sucessão imprevisível de passos rasteiros em meia-lua que levanta poeira e cascalho enquanto desfere palmadas, cotoveladas e bicos de calcanhar em ângulos trocados. Ninguém sabe de onde vem a próxima bordoada até já estar sentado no chão contando dente.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1066,"id":"JT-1067","name":"Dança de Areia — Forma 4","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1068 — Salto de Cinzas — Forma 10
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra caro da batata da perna e do fôlego; três investidas na mesma tarde deixam o salto curto e a aterrissagem desajeitada.
+**Limite:** Depende de borda firme ou mureta para apoiar o pé de saída; se o alvo prever a trajetória no ar, interceptar vira serviço fácil.
+**Descrição:** Impulso baixo e rápido quase rente ao chão que cruza o vão entre duas pranchas ou mesas de feira num piscar de olhos, terminando com um empurrão seco de joelho. Serve tanto para encurtar distância quanto para escapar antes que a guarda feche a viela.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1067,"id":"JT-1068","name":"Salto de Cinzas — Forma 10","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1069 — Punho do Eclipse — Forma 10
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desgaste violento no punho, no deltoide e no lado inteiro das costas; sem faixa bem passada nos metacarpos, o impacto pode deslocar dedo na hora.
+**Limite:** É um golpe reto e visível quando arma o ombro; se o inimigo deslizar para fora da linha ou amarrar o cotovelo na subida, a força desperdiça no vazio.
+**Descrição:** Direto brutal desferido com todo o peso do corpo lançado num único eixo, como um mastro caído indo direto ao alvo. O deslocamento de ar arranca pó das vigas do galpão e afunda o inimigo dois palmos para dentro da parede de pedra.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1068,"id":"JT-1069","name":"Punho do Eclipse — Forma 10","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1070 — Martelo de Ferro — Forma 10
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Destrói reservas físicas num golpe só e castiga coluna, punhos e joelhos por igual; depois dele o lutador mal consegue erguer uma caneca cheia.
+**Limite:** Exige um instante para reunir o peso acima da linha do ombro e espaço acima da cabeça; qualquer trava no pulso ou salto para trás deixa o chão quebrado sem vítima.
+**Descrição:** Martelada vertical com os dois antebraços fechados em bloco, despejada em queda livre sobre o ombro ou escudo do adversário. A força estoura calçamento de granito, parte tora de embarcação ao meio e manda o barulho ecoando pelo canal do porto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1069,"id":"JT-1070","name":"Martelo de Ferro — Forma 10","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1071 — Cotovelada de Âmbar — Forma 6
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cansaço alto no tríceps e no giro da cintura; errar o encontro do alvo força a articulação do cotovelo sem motivo.
+**Limite:** Alcance bem curto e ângulo fechado; adversário que lute mantendo a ponta da vara ou do sabre à distância nem chega perto do cotovelo.
+**Descrição:** Cotovelada descendente que cai como cunha seca sobre o antebraço ou a guarda de madeira do rival, partindo a proteção antes de atingir a têmpora. Criada por remadores que precisavam resolver desentendimento com pouco espaço entre os bancos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1070,"id":"JT-1071","name":"Cotovelada de Âmbar — Forma 6","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1072 — Lótus de Lava — Forma 8
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige força alta de peito e abdômen para manter o aperto quente até o final; fôlego perdido no meio deixa a costa toda exposta.
+**Limite:** Pede entrada colada de frente e braços livres; diferença muito grande de altura ou alvo armado com adaga curta complica o fechamento.
+**Descrição:** Envolvimento rápido em volta do tronco do oponente seguido de uma compressão seca com as costelas e uma joelhada curta para arrancar o ar. Tira a gana de briga sem precisar jogar ninguém pela borda do cais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1071,"id":"JT-1072","name":"Lótus de Lava — Forma 8","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1073 — Furacão do Oeste — Forma 8
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consome energia extrema e estica cada tendão das pernas até o limite do rasgo; ao frear o giro, o praticante cai de joelhos ofegando fundo.
+**Limite:** Precisa de convés largo ou praça aberta sem poste no caminho; um único obstáculo rígido ou corrente no meio interrompe a roda de jeito desastroso.
+**Descrição:** Giro contínuo e vertiginoso que encadeia chutes altos, rasantes e chicotes de calcanhar em espiral crescente até puxar poeira e estilhaço de madeira no vácuo ao redor. Quando termina, só sobra parede marcada e gente zonza caída pelos cantos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1072,"id":"JT-1073","name":"Furacão do Oeste — Forma 8","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1074 — Postura da Serpente — Forma 5
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Não segura pancada pesada nem machado; serve apenas para aparar soco simples e desviar empurrão leve antes de dar um passo para o lado.
+**Descrição:** Postura relaxada com os cotovelos rentes às costelas e o peso solto na ponta dos pés, deixando o tronco balançar igual cabo frouxo no vento. Aprendiz usa para cansar brigão ansioso que bate forte demais e olha pouco.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1073,"id":"JT-1074","name":"Postura da Serpente — Forma 5","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1075 — Garra da Fênix — Forma 7
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desgaste moderado nas mãos e no antebraço; funciona algumas vezes no mesmo duelo se houver descanso rápido para abrir os dedos.
+**Limite:** Depende de ponto de agarre firme como manga, gola ou pulso; quem veste couro liso ou luta nu da cintura para cima dá mais trabalho.
+**Descrição:** Entrada rápida com os dedos em gancho que fisga a dobra do pano junto ao cotovelo e puxa o rival de lado para o próprio ombro. Bom para desequilibrar quem vem correndo com pressa demais pelo trapiche.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1074,"id":"JT-1075","name":"Garra da Fênix — Forma 7","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1076 — Queda do Lobo — Forma 2
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Preço físico brutal no ombro, na nuca e no impacto da queda; quem dispara duas vezes no mesmo mês quase sempre sai de tipóia.
+**Limite:** Exige agarrar o inimigo bem acima da cintura e achar vão limpo para girar; se o oponente se prender a viga fixa ou acertar o estômago antes da decolagem, o plano afunda.
+**Descrição:** Agarre explosivo que ergue o alvo do chão num arqueio seco e o lança de costas em alta velocidade direto contra rocha ou laje de porto. O estrondo lembra desmoronamento de paredão na maré vazante e estremece até o cordame dos barcos atracados.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1075,"id":"JT-1076","name":"Queda do Lobo — Forma 2","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1077 — Salto da Serpente — Forma 6
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Puxa bastante das coxas e exige coordenação firme na aterrissagem; cair em piso irregular cobra torção cara no tornozelo.
+**Limite:** Pede corredor curto de impulso e nada pendurado na altura do rosto; quem se abaixa rápido faz o atacante passar voando de graça.
+**Descrição:** Salto sinuoso de lado que muda de direção no meio do arco com um toque de pé na parede ou no mastro, acertando uma joelhada oblíqua na costela. Bom para surpreender guarda que tranca a escada de frente.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1076,"id":"JT-1077","name":"Salto da Serpente — Forma 6","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1078 — Chute da Lua Negra — Forma 4
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Sacrifica boa parte do fôlego e força os ligamentos da virilha; repetir sem intervalo deixa o chute pesado e impreciso.
+**Limite:** Requer ângulo livre para subir a perna acima do peito; teto baixo, barriga cheia de corrente ou aproximação grudada matam a curva do golpe.
+**Descrição:** Chute de cima para baixo que descreve um arco amplo como curva de proa antes de descer o calcanhar com peso de âncora na clavícula ou no elmo do alvo. Abre rachadura na tábua sob os pés de quem tenta segurar o impacto em pé.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1077,"id":"JT-1078","name":"Chute da Lua Negra — Forma 4","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1079 — Garra de Âmbar — Forma 7
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cansaço moderado na pegada e no pulso; segurar demais um alvo pesado deixa a palma ardendo e lenta.
+**Limite:** Exige alcance mínimo de toque; se o rival golpear o punho aberto com bico de bota antes de fechar a mão, a pinça desarma.
+**Descrição:** Aperto rápido com polegar e palma em cima do nervo do braço alheio, forçando a mão do outro a abrir e soltar a garrafa ou o punhal na hora. Técnica comum entre vigilantes de mercado que preferem levar o ladrão inteiro até a cadeia.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1078,"id":"JT-1079","name":"Garra de Âmbar — Forma 7","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1080 — Investida do Eclipse — Forma 3
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Pouca força real e fácil de ler se repetida duas vezes; contra escudo erguido ou passo lateral, o atacante passa reto.
+**Descrição:** Avanço ligeiro de dois passos baixos para encurtar distância e encostar uma ombrada seca na barriga do oponente antes de ele se ajeitar. Boa para começar uma conversa barulhenta sem dar tempo para o outro puxar apito.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1079,"id":"JT-1080","name":"Investida do Eclipse — Forma 3","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1081 — Martelo de Cristal — Forma 3
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Risco alto de fissura no antebraço e estafa imediata dos ombros; após o golpe, manter a mão firme para outra defesa fica penoso.
+**Limite:** Exige espaço acima da cabeça e alvo parado ou recuando em linha reta; esquiva curta faz o lutador descarregar a fúria toda nas tábuas do chão.
+**Descrição:** Descida reta do punho fechado com o corpo dobrando em chicote para somar peso de tronco, ombro e queda inteira num só encontro. A pancada estala como barraca de lona despencando com viga e tudo e amassa proteção grossa de ferro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1080,"id":"JT-1081","name":"Martelo de Cristal — Forma 3","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1082 — Queda de Lava — Forma 5
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exaustão severa nos músculos das costas e tranco duro nos joelhos ao aterrissar; abusar cobra dias caminhando duro.
+**Limite:** Depende de subir ao menos um metro acima do oponente; sem banco, escada, mastro ou salto limpo, não há de onde tirar o embalo.
+**Descrição:** Mergulho inclinado com os dois joelhos recolhidos no peito seguido de um empurrão de bota cravado no centro do escudo ou das costas do adversário. A força arrebenta piso de pedra solta e joga o alvo rolando pela rampa do cais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1081,"id":"JT-1082","name":"Queda de Lava — Forma 5","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1083 — Golpe de Sangue — Forma 4
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cansaço bruto no tórax e microfissura no dorso da mão; sem bandagem apertada, a pancada dói tanto em quem bate quanto em quem leva.
+**Limite:** Curto alcance frontal; se o adversário virar o ombro a tempo ou recuar meio corpo, a palma raspa no tecido sem fazer estrago.
+**Descrição:** Palmada compacta disparada de baixo para cima no meio do esterno depois de meio giro de quadril, feita para atravessar couro reforçado e sacudir os pulmões lá dentro. Derruba brutamontes parado feito estaca e arranca até o último fio de voz.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1082,"id":"JT-1083","name":"Golpe de Sangue — Forma 4","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1084 — Garra da Fênix — Forma 5
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Não quebra ossos nem derruba gente plantada com firmeza; serve mais para abrir brecha na guarda ou desequilibrar quem corre de lado.
+**Descrição:** Gesto curto que engancha a manga, o cinto ou a alça da mochila do adversário e puxa para baixo no exato instante em que ele dá o passo. Ótimo truque de feira para fazer batedor de carteira dar de cara no caixote de sardinhas.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1083,"id":"JT-1084","name":"Garra da Fênix — Forma 5","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1085 — Passo de Cinzas — Forma 4
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desgaste moderado nos tornozelos e na respiração; dá para repetir ao longo da briga se o terreno permitir firmeza.
+**Limite:** Rende pior em lama grossa ou escada quebrada; se o inimigo travar a canela com bastão, o trote morre na passada.
+**Descrição:** Deslocamento alternado em pisadas secas e silenciosas que testa a distância do oponente antes de entregar um soco curto de encontro. Muito usado em patrulhas de trapiche velho onde pisar na tábua errada entrega a posição inteira.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1084,"id":"JT-1085","name":"Passo de Cinzas — Forma 4","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1086 — Investida de Areia — Forma 7
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Só empurra e atrapalha; se o alvo firmar o calcanhar ou meter o antebraço à frente, quem perde o ar primeiro é o apressado.
+**Descrição:** Encontrão simples de ombro baixo dado na cintura do adversário para afastá-lo da porta ou tirar a mira de um tiro apressado. Coisa básica de marinheiro teimoso que não gosta de ficar encurralado no corredor do porão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1085,"id":"JT-1086","name":"Investida de Areia — Forma 7","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1087 — Corte de Pólvora — Forma 8
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Tranco severo no ombro, na clavícula e na palma aberta; quem erra o tempo sente a mão dormente até o fim da vigília.
+**Limite:** Exige um passo completo de carga lateral e alvo dentro da largura do braço; qualquer trava rápida na axila ou recuo diagonal desfaz a pressão.
+**Descrição:** Bofetada de dorso e palma com rotação inteira da cintura que desloca uma parede seca de ar, estalando como vela grande batendo em temporal. Joga adversário contra a murada, arrebenta barricada de barris e deixa a orelha do cais zumbindo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1086,"id":"JT-1087","name":"Corte de Pólvora — Forma 8","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1088 — Passo da Maré Alta — Forma 5
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Esforço extremo no coração e nas panturrilhas; um único arranque desses deixa os pés inchados, sem firmeza nem para subir rampa de embarque.
+**Limite:** Pede corredor desimpedido e piso duro onde as solas consigam morder; óleo no chão, rede armada ou viga cruzada transformam o disparo em acidente caro.
+**Descrição:** Avanço em disparada tão brusca que o vento atrás do praticante vira rajada seca, varrendo chapéus, toldos e barris soltos até alcançar o alvo com um choque de ombro brutal. Abre rombo em fila de guardas como comportas cedendo sobre uma doca baixa.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1087,"id":"JT-1088","name":"Passo da Maré Alta — Forma 5","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1089 — Furacão de Ferro — Forma 6
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desgaste pesado nos ombros, na lombar e nas coxas; repetir duas vezes seguidas sem respirar bem já abre fenda para câimbra violenta.
+**Limite:** Precisa de raio curto livre em volta para armar a alavanca dos braços; corda enrolada no tronco ou agarre na cintura desmontam a rodada.
+**Descrição:** Série giratória de cotoveladas e golpes de antebraço que ganha embalo a cada volta até parecer um sarilho de âncora solto descendo a rampa. Parte bastão de carvalho, derruba escudo de aro reforçado e joga dois rivais de uma vez para trás.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1088,"id":"JT-1089","name":"Furacão de Ferro — Forma 6","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1090 — Martelo de Fumaça — Forma 5
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado de fôlego e firmeza no antebraço; cabe bem em escaramuças demoradas se o lutador souber escolher a hora.
+**Limite:** Alcança apenas o que couber na distância de um passo; inimigo mais alto que protege a nuca com calma segura o baque sem cair.
+**Descrição:** Punho descido em arco curto com o peso solto do ombro, batendo de lado na cabeça ou no trapézio do adversário como rolo de lona molhada. Não faz alarde, mas apaga o juízo de quem vem de cabeça baixa achando que é invencível.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1089,"id":"JT-1090","name":"Martelo de Fumaça — Forma 5","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1091 — Furacão do Juramento — Forma 7
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consumo moderado de perna e respiração; deixar o giro frouxo só gasta energia à toa e abre o flanco.
+**Limite:** Funciona em piso razoável e com um passo de folga lateral; contra alguém grudado no peito, não sobra espaço para completar a meia-volta.
+**Descrição:** Virada seca com os dois braços esticados na altura do peito que empurra dois atacantes ao mesmo tempo ou arremessa um só contra a amurada. O jeito lembra marinheiro segurando timão bravo quando a onda vira o casco de lado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1090,"id":"JT-1091","name":"Furacão do Juramento — Forma 7","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1092 — Corte de Aço — Forma 2
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Esforço moderado nos pulsos e na borda externa das mãos; sem calejar a lateral da palma, cada encontro deixa a mão ardendo feio.
+**Limite:** Efeito limitado contra armadura de chapa dura ou elmo grosso; exige precisão no vão do pescoço, do antebraço ou da junta do joelho.
+**Descrição:** Golpe seco com a quina da mão reta entrando em diagonal onde o músculo junta com o osso, feito para travar braço armado sem sacar lâmina. Deixa a mão do adversário dormente o bastante para o punhal ir direto parar no convés.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1091,"id":"JT-1092","name":"Corte de Aço — Forma 2","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1093 — Investida do Abismo — Forma 4
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cansaço moderado nos ombros e nas coxas; errar o encontro direto contra parede dura cobra uma pancada chata na própria clavícula.
+**Limite:** Corre em linha reta e perde força se o alvo escapar para a esquerda ou travar o pé à frente antes do choque.
+**Descrição:** Empurrão de corpo inteiro partindo de joelhos fletidos, arremessando ombro e antebraço cruzado direto nas costelas de quem barra a porta. Ótimo para atravessar corredor entupido de capanga teimoso sem perder o passo até a rua.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1092,"id":"JT-1093","name":"Investida do Abismo — Forma 4","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1094 — Salto de Bronze — Forma 10
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra caro da impulsão das pernas e machuca o calcanhar na descida; três voos num mesmo dia já deixam os joelhos rangendo.
+**Limite:** Exige espaço acima da cabeça e alvo parado tempo bastante para cair em cima; se o sujeito der um salto lateral, sobra só o baque no tablado.
+**Descrição:** Salto alto a partir de ponto elevado ou impulsão dobrada que cai em diagonal com um joelho e o cotovelo prontos no mesmo eixo. Amassa teto de carroça, desmonta barraca de feira e crava o inimigo de peito aberto no chão.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1093,"id":"JT-1094","name":"Salto de Bronze — Forma 10","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1095 — Chute do Tigre — Forma 3
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Curto e baixo demais para alcançar o tronco; se o alvo levantar o joelho a tempo, o peito do pé bate no osso e dói mais em quem chutou.
+**Descrição:** Chute rápido de ponta de bota na canela ou na borda da coxa, disparado sem tirar o outro pé muito do lugar. Técnica de rua para lembrar sujeito folgado que pisar perto demais da porta da oficina sai caro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1094,"id":"JT-1095","name":"Chute do Tigre — Forma 3","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1096 — Palma do Crepúsculo — Forma 5
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Castigo severo no punho, no peitoral e na respiração; após cravar o choque, o braço inteiro lateja e mal segura peso leve por um tempo.
+**Limite:** Requer um instante firme de planta no chão e distância de meio braço; se o oponente puxar o pulso para cima ou cair rolando, o golpe perde o miolo.
+**Descrição:** Palmada dupla concentrada bem no centro do abdômen com giro brusco de quadril que imprime uma onda seca para dentro da armadura. O estalo lembra ferro de lacre partindo mesa velha, jogando a vítima contra a parede com o ar todo fora do peito.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1095,"id":"JT-1096","name":"Palma do Crepúsculo — Forma 5","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1097 — Presa do Dragão — Forma 4
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Só funciona colado e exige que o oponente mantenha o pulso ou o colarinho exposto; contra quem luta recuado, nem chega a encostar.
+**Descrição:** Pegada básica de dois dedos cruzados que torce a dobra da mão ou o pescoço do casaco para forçar o sujeito a abaixar a cabeça. Qualquer mestre de doca ensina na primeira semana para domar marinheiro bebendo fiado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1096,"id":"JT-1097","name":"Presa do Dragão — Forma 4","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1098 — Lótus do Relâmpago — Forma 9
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Pouca força real e fácil de travar com um passo curto para trás; em chão liso de óleo, o autor pode ir parar de costas sozinho.
+**Descrição:** Pequeno salto com troca rápida de pé que belisca a canela do oponente e já cai fora da linha de resposta. Mais provoca e desmonta o humor do brigão do que resolve a luta, mas abre caminho para fugir rindo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1097,"id":"JT-1098","name":"Lótus do Relâmpago — Forma 9","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1099 — Arco do Oeste — Forma 8
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exaure o corpo inteiro e arrisca rasgar ligamento da coxa e da coluna no arco final; depois de soltar a curva toda, o praticante mal se mantém em pé.
+**Limite:** Exige espaço amplo em volta e piso firme que aguente a tração da bota; corrente no tornozelo ou pilar próximo interrompem a trajetória com estrago feio.
+**Descrição:** Varredura giratória colossal de perna aberta que percorre quase um círculo inteiro no ar, comprimindo tanto vento que racha pedra de cais e entorta trave de galpão. Uma guarda inteira de porto já foi arremessada pro mar por um único arco bem armado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1098,"id":"JT-1099","name":"Arco do Oeste — Forma 8","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1100 — Corte de Aço — Forma 6
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado nos dedos e no antebraço; funciona bem enquanto a mão estiver firme e seca, mas cansa rápido em troca longa.
+**Limite:** Pede mira certeira em ponto macio como pescoço, pulso ou lateral do joelho; contra chapa grossa de ferro só faz barulho.
+**Descrição:** Sequência de dois golpes verticais com a lateral da mão endurecida, primeiro abrindo a guarda pelo alto e depois batendo seco na clavícula. A cadência lembra carpinteiro limpando lasca de tábua até deixar o encaixe reto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1099,"id":"JT-1100","name":"Corte de Aço — Forma 6","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1101 — Dança do Leste — Forma 10
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desgaste elevado nas panturrilhas e na cintura pelo vaivém constante; insistir no embalo sem pausa cobra falta de fôlego pesada.
+**Limite:** Funciona mal em beco estreito ou amarrado por corda; exige liberdade lateral para balançar o eixo do corpo sem raspar em parede.
+**Descrição:** Bailado contínuo de esquivas curtas e joelhadas cruzadas no ritmo de barco adernando na onda grande, sempre saindo do ponto onde o golpe adversário cai. Desgasta qualquer lutador pesado até ele abrir a barriga de puro cansaço.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1100,"id":"JT-1101","name":"Dança do Leste — Forma 10","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1102 — Passo da Serpente — Forma 6
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consumo moderado de fôlego e mobilidade dos quadris; exige joelhos sadios para aguentar o agachamento repentino.
+**Limite:** Pede espaço raso sob a guarda do rival; contra ataque que venha direto de cima para baixo, abaixar demais é pedir para apanhar na nuca.
+**Descrição:** Deslize curvo quase rente ao chão que passa por baixo do braço estendido do inimigo e reaparece atrás da perna de apoio. Ideal para sair de enrascada num corredor cheio de barris sem derrubar carga nenhuma.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1101,"id":"JT-1102","name":"Passo da Serpente — Forma 6","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1103 — Impulso de Fumaça — Forma 6
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Sacrifica fôlego quase inteiro e castiga os músculos posteriores da coxa; depois de disparar, o praticante precisa de um bom minuto parado para voltar ao ritmo.
+**Limite:** Depende de um chute inicial de apoio no chão seco; se o solo ceder, escorregar na água ou houver corda alta atravessada, o impulso perde tudo.
+**Descrição:** Explosão seca de arranque partindo do zero em total silêncio até estourar num soco baixo de encontro antes que a poeira suba atrás dos pés. Deixa marca de sola cravada na madeira e derruba o alvo antes de ele notar que a distância acabou.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1102,"id":"JT-1103","name":"Impulso de Fumaça — Forma 6","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1104 — Postura de Geada — Forma 8
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Defesa parada de curta duração; pancada contínua ou empurrão de duas pessoas juntas fazem a base deslizar para trás.
+**Descrição:** Postura fechada com o queixo escondido atrás dos ombros erguidos e os antebraços paralelos, absorvendo soco apressado sem perder equilíbrio. Coisa simples que impede novato de voar pelo chão quando a tempestade sacode o convés.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1103,"id":"JT-1104","name":"Postura de Geada — Forma 8","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1105 — Passo de Sangue — Forma 4
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado nos tornozelos e na atenção; girar demais em chão irregular pode acabar num escorregão embaraçoso.
+**Limite:** Funciona em combate colado e sem nada preso às pernas; oponente paciente que recue meio passo deixa o pivô sem alvo.
+**Descrição:** Rotação curta sobre a ponta de um pé só que muda o ângulo do corpo num instante e entrega um soco curto de encontro na lateral das costelas. Ótima para trocar de lugar em briga de porão escuro sem perder a referência da escada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1104,"id":"JT-1105","name":"Passo de Sangue — Forma 4","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1106 — Palma de Âmbar — Forma 3
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Esforço pesado no peito e nos pulsos; duas descargas próximas já fazem o antebraço tremer e perder precisão.
+**Limite:** Alcance mínimo de um braço; se o inimigo travar o cotovelo na subida ou amortecer com almofada grossa de escudo, o estrondo perde força.
+**Descrição:** Empurrão de duas palmas unidas que estoura com som oco de barrica estufada partindo as ripas de dentro para fora. Atira sujeito de guarda erguida para trás por vários metros e racha qualquer porta simples de pinho.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1105,"id":"JT-1106","name":"Palma de Âmbar — Forma 3","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1107 — Rasteira de Cristal — Forma 3
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consumo alto na perna de base e no músculo oblíquo; cair de mau jeito depois da passada cobra dor firme no quadril.
+**Limite:** Só alcança tornozelo e panturrilha; quem pular na hora exata ou já estiver recuando em cima de banco escapa inteiro.
+**Descrição:** Varredura veloz e baixa que raspa quase colada ao tablado e corta as duas pernas do rival por trás num único risco seco. Não deixa nem tempo para o sujeito estender as mãos antes de beijar o calçamento de pedra.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1106,"id":"JT-1107","name":"Rasteira de Cristal — Forma 3","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1108 — Palma do Vazio — Forma 4
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado de fôlego e estalo chato no dorso do punho se entrar torto; dosada com calma, aguenta o duelo inteiro.
+**Limite:** Pouco poder contra armadura grossa ou inimigo muito mais pesado; é feita para abrir guarda e afastar, nunca para rachar muro.
+**Descrição:** Palmada rápida disparada direto da cintura com a mão bem aberta, jogando um sopro curto de pressão que empurra o rosto ou o ombro do alvo para o lado. Perfeita para cortar o fôlego de valentão que fala demais antes de bater.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1107,"id":"JT-1108","name":"Palma do Vazio — Forma 4","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1109 — Rasteira do Juramento — Forma 3
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige força alta nas coxas e firmeza no pé plantado; errar o giro em convés molhado cobra uma queda nada elegante.
+**Limite:** Pede distância justa de perna esticada; se o adversário encostar no quadril antes da curva fechar, a alavanca desaparece.
+**Descrição:** Rasteira larga em meia-lua apoiada com uma mão no chão para ganhar alcance extra e varrer o pé mais distante do inimigo. Derruba até carregador de saco de farinha com uma facilidade irritante.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1108,"id":"JT-1109","name":"Rasteira do Juramento — Forma 3","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1110 — Golpe de Obsidiana — Forma 2
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Funciona só se o sapato tiver bico firme e o alvo estiver de guarda baixa; acertar ferro ou rocha dói bem mais nos dedos.
+**Descrição:** Biqueira baixa e maldosa no meio da canela ou no peito do pé alheio, aprendida na fila da estiva onde quem dorme no ponto perde a vez. Rústica, feia e eficiente o suficiente para fazer qualquer um recuar um passo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1109,"id":"JT-1110","name":"Golpe de Obsidiana — Forma 2","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1111 — Martelo de Espinhos — Forma 10
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Força pesada nos antebraços e nos ombros; bater mais de duas vezes em sequência cobra um latejar insistente nas juntas dos dedos.
+**Limite:** Precisa de embalo livre acima do ombro e espaço aberto ao redor; se o alvo segurar o pulso antes da queda, o golpe morre pela metade.
+**Descrição:** Sequência rápida de duas marteladas alternadas com as juntas salientes do punho fechado batendo em pontos diferentes do peito e do ombro. Cada pancada parece espinho duro perfurando tecido grosso, desmanchando postura firme em segundos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1110,"id":"JT-1111","name":"Martelo de Espinhos — Forma 10","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1112 — Passo do Sul — Forma 7
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cansaço severo nas panturrilhas e consumo pesado de fôlego; dois disparos em seguida deixam as pernas sem força para saltar obstáculo.
+**Limite:** Depende de espaço livre para deslocamento lateral; beco entupido, lodo espesso ou amarra no tornozelo cortam a arrancada na raiz.
+**Descrição:** Deslocamento veloz em arco raso que contorna a frente do oponente num sopro e fecha a passada com um choque seco no rim ou na escápula. O movimento imita correnteza lateral puxando o casco para fora da rota sem ninguém ver a onda crescer.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1111,"id":"JT-1112","name":"Passo do Sul — Forma 7","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1113 — Salto do Céu Aberto — Forma 3
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Curto demais para atravessar rua ou muralha; exige apoio firme e cai em desgraça se houver corda baixa na altura da canela.
+**Descrição:** Salto reto de meia altura acompanhado de um chute para baixo com os dois pés juntos, bom para descer em cima de pilha de feno ou fugir de mordida de cão no beco. Qualquer grumete pega o jeito antes da primeira tempestade.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1112,"id":"JT-1113","name":"Salto do Céu Aberto — Forma 3","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1114 — Finta da Fênix — Forma 6
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cansaço alto nas panturrilhas e no giro do quadril; duas enganadas longas seguidas já queimam fôlego que faz falta no fim do embate.
+**Limite:** Funciona pior contra lutador calmo que espera o contato em vez de perseguir o gesto; se o espaço for apertado, a troca de lado não engana ninguém.
+**Descrição:** Sequência veloz em que o praticante ameaça um direto alto no nariz, gira por dentro do braço erguido e despacha uma joelhada seca no flanco oposto. Feita para desmontar guarda teimosa sem precisar medir força bruta de frente.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1113,"id":"JT-1114","name":"Finta da Fênix — Forma 6","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Canônico (Shippūden)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1115 — Martelo da Alvorada — Forma 4
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consumo moderado de ombro e firmeza na mão; dosada entre fintas, dura uma briga inteira de estaleiro sem deixar sequela.
+**Limite:** Alcance curto para baixo e pouca utilidade contra inimigo ágil que recua cedo; se o alvo levantar o joelho, sobra dor no pulso.
+**Descrição:** Soco curto desferido de cima para baixo com a base do punho no peito ou no joelho do oponente para travar seu passo à frente. Lembra pancada seca de cunha segurando roda de carreta na descida do morro.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1114,"id":"JT-1115","name":"Martelo da Alvorada — Forma 4","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1116 — Rasteira do Lobo — Forma 8
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Não derruba ninguém com base pesada nem perna fincada em degrau; exige distância quase colada para tocar o tornozelo.
+**Descrição:** Engate raso com o lado de dentro do pé para puxar o calcanhar do rival distraído enquanto empurra o ombro dele com a palma. Truque rápido de píer que termina com o sujeito sentado em cima dos próprios baldes.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1115,"id":"JT-1116","name":"Rasteira do Lobo — Forma 8","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1117 — Furacão do Leste — Forma 7
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Pede um passo livre dos dois lados e pouca pressa; se alguém segurar o casaco pelas costas, o giro vira comédia grátis.
+**Descrição:** Meia-volta apressada com os cotovelos abertos para espantar dois ou três curiosos que chegam perto demais ao mesmo tempo. Mais abre espaço para correr até o barco do que machuca gente grande.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1116,"id":"JT-1117","name":"Furacão do Leste — Forma 7","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1118 — Impulso de Aço — Forma 2
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Esforço alto nos joelhos e no peitoral; repetir três vezes no mesmo confronto cobra falta de ar e dor nos ombros.
+**Limite:** Exige um ou dois passos de embalo em linha reta; se o chão tiver sebo, corda esticada ou escada, o tranco acaba virado de lado.
+**Descrição:** Investida maciça de tronco inclinado e antebraços erguidos como para-choque, feita para empurrar fila inteira de brigões para fora do convés ou quebrar porta trancada com tranca fina. O alvo sente que levou um encontrão de rebocador no cais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1117,"id":"JT-1118","name":"Impulso de Aço — Forma 2","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1119 — Rasteira da Cicatriz — Forma 6
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Só alcança a altura da canela e falha contra quem salta ou cruza a perna em defesa firme.
+**Descrição:** Varredura rasa com a parte externa da bota enquanto o corpo gira baixo para escapar de um direto acima da cabeça. Serve para cortar o ritmo de adversário apressado e ganhar espaço em viela molhada de chuva.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1118,"id":"JT-1119","name":"Rasteira da Cicatriz — Forma 6","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1120 — Furacão do Abismo — Forma 10
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desgaste alto no abdômen e nas articulações do quadril; esticar a série além de três voltas cobra tontura e perna pesada.
+**Limite:** Precisa de piso duro e espaço limpo em volta; se uma mão firme segurar a nuca no meio da volta, a força vira contra o autor.
+**Descrição:** Série giratória de três chutes em alturas crescentes que começa raspando o tornozelo, sobe para a costela e termina mirando o queixo no último impulso. O efeito suga o ar do meio do círculo e desarma quem tenta esperar atrás da guarda.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1119,"id":"JT-1120","name":"Furacão do Abismo — Forma 10","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1121 — Chute do Tigre — Forma 5
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra caro da coxa, da lombar e do fôlego; dois disparos em cheio seguidos deixam o pé inteiro ardendo dentro da bota.
+**Limite:** Exige apoio firme do pé oposto e espaço curto à frente; agarrão por trás ou queda do tablado encerram o golpe antes do estalo.
+**Descrição:** Coice seco desferido para trás ou para o lado com toda a extensão da perna, sem aviso prévio nem virada comprida do tronco. Arromba baú reforçado, manda brigão atravessando parede de tábua fina e cala provocação feita pelas costas.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1120,"id":"JT-1121","name":"Chute do Tigre — Forma 5","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1122 — Sequência da Neblina — Forma 3
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Cadência curta que para fácil em escudo firme ou braço erguido com calma; depende de o primeiro tapa entrar para abrir caminho ao resto.
+**Descrição:** Combo direto de tapa no ombro, soco curto nas costelas e joelhada morna para lembrar marujo teimoso de respeitar a fila da cozinha. Nada vistoso, mas bem executado fecha a conta sem arranhar o mobiliário.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1121,"id":"JT-1122","name":"Sequência da Neblina — Forma 3","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1123 — Finta da Serpente — Forma 7
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Gasto moderado nos músculos laterais e nos pés; dá para misturar com outros golpes se houver ritmo paciente.
+**Limite:** Perde efeito em terreno apertado onde não cabe passo diagonal; contra quem não morde finta de ombro, sobra só esforço perdido.
+**Descrição:** Jogada dupla que finge abraçar as pernas do rival para forçá-lo a baixar as mãos e, no mesmo respiro, ergue uma cotovelada curta em cheio no queixo. Velho truque de pescador malicioso que adora apostar cerveja em luta de cais.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1122,"id":"JT-1123","name":"Finta da Serpente — Forma 7","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1124 — Garra do Lobo — Forma 8
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Não segura quem é muito mais forte nem quem escorre de óleo; pede pano firme, pulso ou cinto ao alcance imediato.
+**Descrição:** Pegada seca de cinco dedos que trava o pulso ou a manga do oponente para impedir fuga enquanto o outro braço decide o assunto. Coisa comum de vigia noturno acostumado a lidar com batedor apressado.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1123,"id":"JT-1124","name":"Garra do Lobo — Forma 8","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1125 — Impulso de Âmbar — Forma 8
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Destrói reservas num único estouro, deixando costelas doloridas e pernas bambas por dias; soltar duas vezes no mesmo duelo beira loucura física.
+**Limite:** Corre num único eixo reto e pede um tempo curto de concentração antes da arrancada; desvio veloz ou trava no tornozelo fazem o lutador varar um muro sozinho.
+**Descrição:** Disparo de corpo inteiro concentrado num ombro e num punho avançados ao mesmo tempo, rompendo o ar com estrondo de costado de navio estourando na rocha. Vira carroça cheia pelo avesso, parte coluna de pedra e arremessa guarda armado para fora da praça.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1124,"id":"JT-1125","name":"Impulso de Âmbar — Forma 8","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Canônico (Naruto)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1126 — Martelo do Relâmpago — Forma 3
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desgaste moderado no antebraço e no pulso; bater em escudo duro demais sem proteção pode machucar os nós dos dedos.
+**Limite:** Exige distância de um braço dobrado e alvo relativamente parado; se o inimigo inclinar a cabeça ou recuar meio passo, só pega vento.
+**Descrição:** Quebra-queixo seco e veloz partindo de baixo da linha do peito até o maxilar, solto como mola curta de ferro liberada de repente. Simples, barulhento e ótimo para encerrar conversa com sujeito alto que esquece de abaixar o queixo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1125,"id":"JT-1126","name":"Martelo do Relâmpago — Forma 3","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1127 — Arco do Crepúsculo — Forma 6
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cobra caro demais de tendões, joelhos e pulmões; completar o arco exige descanso longo longe de qualquer briga.
+**Limite:** Precisa de espaço circular largo e chão firme; pilastra, corrente ou degrau alto no meio do percurso estragam a curva e derrubam o autor.
+**Descrição:** Chute circular desmedido que envolve quase todo o entorno com um deslocamento de vento denso, capaz de quebrar bancos, barris e fileiras inteiras de tábuas num giro só. Parece maré inteira quebrando de lado sobre um recife baixo.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1126,"id":"JT-1127","name":"Arco do Crepúsculo — Forma 6","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1128 — Dança do Eclipse — Forma 3
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exaustão total do coração e dos músculos da perna inteira; ao fim da série, o corpo trava e o lutador mal consegue ficar de joelhos.
+**Limite:** Requer terreno firme para trocas seguidas de apoio e liberdade completa dos dois braços; rede pesada, lama funda ou golpe na base interrompem a correnteza.
+**Descrição:** Sucessão frenética de palmadas, cotoveladas, giros de tronco e chutes alternados que cresce em ritmo até não dar um instante de ar a quem tenta defender. Em praça aberta, parece ressaca batendo sem folga contra o paredão do porto.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1127,"id":"JT-1128","name":"Dança do Eclipse — Forma 3","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1129 — Lótus de Geada — Forma 2
 `categoria: Taijutsu · rank: D · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank D, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Só funciona se o rival já estiver desequilibrado ou com o braço ao alcance; não segura tranco de alguém pesado vindo em velocidade.
+**Descrição:** Chave curta que prende o pulso do oponente sob a axila e gira o corpo inteiro um quarto de volta para forçar o sujeito ao chão sem quebrar nada. Boa para render estivador teimoso sem perder o braço de trabalho dele.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1128,"id":"JT-1129","name":"Lótus de Geada — Forma 2","category":"Taijutsu","rank":"D","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1130 — Queda da Cachoeira — Forma 10
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Cansaço severo nos joelhos, no abdômen e nos pulsos; cair sem dobrar certo cobra dor nas costas durante a semana inteira.
+**Limite:** Precisa de posição mais alta ou salto franco; teto baixo, cordame atravessado ou golpe no peito no meio do pulo desmontam a descida.
+**Descrição:** Mergulho pesado de cima para baixo usando o calcanhar unido à palma aberta como bloco único contra quem está abaixo. A pancada abre fenda no cais, desmancha proteção erguida e lembra muro de dique cedendo em dia de enxurrada.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1129,"id":"JT-1130","name":"Queda da Cachoeira — Forma 10","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1131 — Dança de Sangue — Forma 3
 `categoria: Taijutsu · rank: SS · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Extremo / Catastrófico (uso restrito a arcos lendários).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank SS, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Leva articulações e pulmões ao limite absoluto; forçar a última volta deixa pele esfolada, braço dormente e fôlego zerado.
+**Limite:** Exige espaço aberto sem obstáculos baixos e apoio sólido nos pés; se alguém travar a passada com corrente ou barra de ferro, a rodada desanda em acidente.
+**Descrição:** Coreografia implacável de avanços curtos e golpes cruzados que sobe em temperatura até os socos deixarem rastro quente de atrito nos tecidos rasgados. Limpa metade de um convés disputado em poucos respiros, sem dar tempo para o inimigo alinhar guarda.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1130,"id":"JT-1131","name":"Dança de Sangue — Forma 3","category":"Taijutsu","rank":"SS","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1132 — Investida do Juramento — Forma 4
 `categoria: Taijutsu · rank: C · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Moderado (consome reserva padrão de combate).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank C, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Consumo moderado de fôlego e firmeza no joelho dianteiro; dosada com cabeça fria, aguenta várias trocas no mesmo encontro.
+**Limite:** Vai sempre em linha reta; quem sair de lado com um passo simples faz o atacante atravessar vazio até encostar na parede.
+**Descrição:** Arrancada frontal curta com o punho à frente e o tronco colado no eixo, feita para furar defesa frouxa e empurrar o alvo contra o canto. Lembra o mastro da proa apontando firme para o vão entre dois recifes.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1131,"id":"JT-1132","name":"Investida do Juramento — Forma 4","category":"Taijutsu","rank":"C","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1133 — Impacto de Fumaça — Forma 10
 `categoria: Taijutsu · rank: A · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Elevado (limita repetições seguidas no mesmo dia).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank A, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Desgaste pesado nos ombros e nas costelas; disparar mais de duas vezes sem pausa deixa o peito queimando e o braço lento.
+**Limite:** Funciona de muito perto, quase ombro com ombro; se o adversário abrir distância antes do encontro, o estouro se perde no ar.
+**Descrição:** Empurrão brusco de cotovelo e palma juntos que solta um baque curto e quente de pressão bem na boca do estômago. O som ecoa oco feito válvula de caldeira abrindo em porão fechado e joga sujeito parrudo sentado a vários passos.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1132,"id":"JT-1133","name":"Impacto de Fumaça — Forma 10","category":"Taijutsu","rank":"A","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1134 — Passo do Tigre — Forma 4
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Não ganha velocidade milagrosa nem serve para esquiva acrobática; é apenas passo firme que evita escorregão bobo.
+**Descrição:** Deslocamento baixo e cadenciado com o calcanhar rente ao tablado, mantendo sempre um pé pronto para segurar o corpo no balanço. O truque mais antigo dos remadores para não levar queda ridícula em noite de maré mexida.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1133,"id":"JT-1134","name":"Passo do Tigre — Forma 4","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Canônico (Boruto)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1135 — Investida do Eclipse — Forma 7
 `categoria: Taijutsu · rank: E · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank E, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Limite:** Curto demais para alcançar alvo distante e fácil de conter com o antebraço à frente.
+**Descrição:** Avanço simples usando as duas mãos para empurrar o peito do oponente com força de quem arremessa banco pesado para fora do caminho. Serve para ganhar um segundo e correr para longe de encrenca maior.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1134,"id":"JT-1135","name":"Investida do Eclipse — Forma 7","category":"Taijutsu","rank":"E","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1136 — Arco de Prata — Forma 9
 `categoria: Taijutsu · rank: S · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Severo (risco real de exaustão física ou dano colateral).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank S, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Exige energia severa na virilha e nos flexores da perna; repetir demais sem cuidado abre risco certo de estiramento grave.
+**Limite:** Pede ângulo alto limpo e alvo ao alcance do arco; corda baixa, pilar próximo ou avanço rápido colado no peito impedem a perna de subir.
+**Descrição:** Chute curvo que varre o ar da lateral até cair em diagonal com a borda dura do calcanhar, abrindo espaço até em armadura firme de ferro batido. Derruba porta de depósito e deixa silêncio imediato onde antes havia gritaria de bando.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1135,"id":"JT-1136","name":"Arco de Prata — Forma 9","category":"Taijutsu","rank":"S","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1137 — Arco das Profundezas — Forma 3
 `categoria: Taijutsu · rank: B · natureza: Sem Elemento · coleção: JUTSUS_CATALOG_3000`
-**Custo:** Alto (exige controle rigoroso e recuperação breve).
-**Limite:** Exige alcance curto ou pressão física; vulnerável a imobilizações.
-**Descrição:** Técnica de Taijutsu (Sem Elemento) classificada como Rank B, catalogada no arquivo das Ilhas Shinobi para uso com custo e contrapeso rígidos.
+**Custo:** Esforço alto na lombar e nas coxas para frear o giro inteiro; após completar a sequência, pede dois passos firmes para recuperar o eixo.
+**Limite:** Exige folga lateral suficiente para dobrar o tronco sem esbarrar em mastro ou mesa; agarre firme na cintura desarma o arco antes da subida.
+**Descrição:** Golpe duplo em curva larga que começa com uma joelhada lateral para dobrar a guarda e fecha com um chute de dorso do pé na costela oposta. Nasceu de lutadores de porto acostumados a contornar pilhas de barris sem perder a linha de ataque.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1136,"id":"JT-1137","name":"Arco das Profundezas — Forma 3","category":"Taijutsu","rank":"B","nature":"Sem Elemento","origin":"Original (Ilhas Shinobi)","cost":"§Custo","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1138 — Golpe do Eclipse — Forma 3
