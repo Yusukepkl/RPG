@@ -1671,8 +1671,8 @@ function fullRereadIntegration() {
   /** Fruta é um objeto que se desenha; o resto aparece pelo efeito descrito no registro. */
   function powerThumb(r) {
     const name = r.name || [r.sub, r.stage].filter(Boolean).join(', ') || r.id;
-    if (/ no mi\b/i.test(name)) return illustrationThumb('item', { name, kind: r.type });
-    return illustrationThumb('poder', { name, look: r.desc || r.description || r.effect || r.summary || [r.category, r.nature, r.systemLabel, r.sub].filter(Boolean).join(', ') });
+    if (/ no mi\b/i.test(name)) return illustrationThumb('item', { id: r.id, name, kind: r.type });
+    return illustrationThumb('poder', { id: r.id, name, look: r.desc || r.description || r.effect || r.summary || [r.category, r.nature, r.systemLabel, r.sub].filter(Boolean).join(', ') });
   }
 
   function renderHub(targetEl) {

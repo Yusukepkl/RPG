@@ -817,7 +817,11 @@ const ENGINE_PROOF = {
   UVP_CODEX: `UVP_CODEX.toggleFavorite('LOC-002'), UVP_CODEX.isFavorite('LOC-002') && UVP_CODEX.listFavorites().includes('LOC-002')`,
   UVP_CODEX_HUB: `UVP_CODEX_HUB.getCategories().length >= 8`,
   // Sem servidor o códex único não busca arquivo: a prova injeta uma entrada e acha por texto (test-codex-unico usa o arquivo de verdade).
-  UVP_CODEX_DADOS: `Object.isFrozen(UVP_CODEX_DADOS) && UVP_CODEX_DADOS.versao === 3 && UVP_CODEX_DADOS.colecoes.ALL_ISLANDS === ALL_ISLANDS && UVP_CODEX_DADOS.colecoes.FRUITS_CATALOG === FRUITS_CATALOG`,
+  UVP_CODEX_DADOS: `Object.isFrozen(UVP_CODEX_DADOS) && UVP_CODEX_DADOS.versao === 4 && UVP_CODEX_DADOS.colecoes.ALL_ISLANDS[0] === ALL_ISLANDS[0] && UVP_CODEX_DADOS.colecoes.ATLAS_NOVAS === ATLAS_NOVAS && UVP_CODEX_DADOS.colecoes.FRUITS_CATALOG === FRUITS_CATALOG`,
+  UVP_CODEX_MUNDO: `UVP_CODEX_MUNDO.hash === UVP_CODEX_DADOS.hash && ALL_ISLANDS.every(i => i.economy && i.currentConflict)`,
+  UVP_CODEX_JUTSUS: `UVP_CODEX_JUTSUS.hash === UVP_CODEX_DADOS.hash && JUTSUS_CATALOG_3000.length === UVP_CODEX_JUTSUS.listas.JUTSUS_CATALOG_3000.length`,
+  UVP_CODEX_LORE: `UVP_CODEX_LORE.hash === UVP_CODEX_DADOS.hash && Object.keys(UVP_CODEX_LORE.lore).every(id => UVP_CODEX_DADOS.lore[id])`,
+  UVP_PACOTES: `UVP_PACOTES.pronto('mundo', 'jutsus', 'lore') && UVP_PACOTES.pronto() && !UVP_PACOTES.pronto('outro')`,
   UVP_CODEX_UNICO: `UVP_CODEX_UNICO.carregarDados(null, [[{ id: 'prova-ilha', nome: 'Ilha da Prova', cat: 'ilhas', arq: 'ilhas/east-blue.md', cultura: '', mar: 'East Blue', texto: 'sal e vento frio de xarelzinho' }]]) >= 1 && UVP_CODEX_UNICO.buscar('xarelzinho')[0].id === 'prova-ilha'`,
   UVP_COMBAT: `UVP_COMBAT.calcEscalationRisk(3).damageRiskPct === 45`,
   UVP_COMBAT_RESOLVER: `UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001' }).result.physicalDamageApplied > 0`,

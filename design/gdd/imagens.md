@@ -9,7 +9,7 @@ Tudo no jogo (personagens, ilhas, itens, cenas, criaturas, poderes, navios e ban
 O selo "Gerar" aparece em cada imagem que falta. Quem a narração apresenta pode ganhar rosto na hora, e o mesmo rosto volta em toda tela.
 
 ## Regras
-1. Ordem de busca: acervo, imagem guardada no aparelho, desenho novo no servidor. Sem nenhuma, fica a silhueta.
+1. Ordem de busca: acervo, imagem guardada no aparelho, desenho novo no servidor. Sem nenhuma, fica a silhueta. Criatura, poder e bandeira são achados pelo código do códex e, sem ele, pelo nome.
 2. Quem já tem ficha visual no acervo é desenhado por ela. Os outros saem dos dados do jogo, sempre com os mesmos traços.
 3. Boato não mostra o rosto do acervo antes do encontro, mas o jogador pode gerar como o imagina.
 4. O nome próprio nunca vai no pedido ao gerador.
