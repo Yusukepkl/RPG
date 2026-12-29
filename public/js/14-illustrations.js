@@ -140,7 +140,9 @@
     const m = subject.data;
     const culture = lookOf(CULTURE_LOOK, m.culture);
     // A primeira frase do registro da ilha descreve o relevo; o resto é história e não se desenha.
-    const land = withoutNames(String(m.background || '').split(/(?<=\.)\s/)[0], subject.name).replace(/^(é|está)\s/i, '').replace(/\.$/, '');
+    // Quem foi desenhado antes de o texto do mundo chegar traz o campo vazio: vale o registro do atlas.
+    const story = m.background || (UVP_SLICES.findIsland(m.code) || {}).background;
+    const land = withoutNames(String(story || '').split(/(?<=\.)\s/)[0], subject.name).replace(/^(é|está)\s/i, '').replace(/\.$/, '');
     const type = { marinha: 'posto naval com torre branca', qg_marinha: 'grande quartel naval branco sobre o porto', sem_lei: 'porto improvisado de tábuas e lona', hostil: 'costa vigiada com paliçadas', aliada: 'porto acolhedor com bandeirolas', qg_faccao: 'casarão fortificado no alto' }[m.islandType];
     return sentence(['Ilha', land && ('com relevo assim: ' + land), type, culture && culture[1]]) + ` Céu e luz: ${SEA_LOOK[m.sea] || SEA_LOOK['East Blue']}.`;
   }
