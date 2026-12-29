@@ -7389,303 +7389,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-xama-trevoguari — Xamã Trevoguari
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Curandeira e guia espiritual das tundras que lê sinais do degelo e ajuda clãs a atravessar invernos sem perder o rebanho.
-**Aparência:** Mulher madura de mantos pesados de lã escura, chifres pequenos costurados nos ombros e bolsa cheia de raízes secas.
+**Papel:** Parteira, benzedeira de friagem e guia de pasto nas costas geladas; fareja o dia em que o gelo da lagoa racha e tira rebanho e barco antes do prejuízo.
+**Aparência:** Mulher atarracada de trança grossa ruivo-grisalha, casacão de couro de foca tingido de ocre, botina de sola pregada e um cesto de turfa seca amarrado nas costas.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Guia espiritual das tundras de Freljord próxima à tradição de Udyr e da Vidente Hyara; orienta pastores da Tribo Avarosana e da Garra do Inverno sem se submeter aos editais de Lissandra.
-**Voz:** Grave e acolhedora, fala devagar junto à fogueira como quem conta histórias antigas que ainda servem hoje. Queima um ramo seco.
-**Fonte:** lor/set5/05FR001
-- "O gelo não odeia ninguém, só testa quem guardou lenha direito. Sente-se e divida o caldo antes da nevasca."
+**Laços:** Respeitada pelos pastores da Tribo Avarosana e também ouvida por chefes da Garra do Inverno quando a nevasca aperta; troca ervas de degelo com Udyr e a Vidente Hyara, ignorando os decretos de Lissandra.
+**Voz:** Curta e caseira, fala com o tom de quem reclama de panela destampada e já emenda um aviso útil. Testa a brasa com a sola da bota.
+**Fonte:** criação do jogo
+- "A crosta do riacho tá fina demais pro trenó hoje. Passa o sal na carne aqui perto do fogo antes que o vento feche a boca da baía."
 
 ## RUN-CRT-xama-mamute — Xamã Mamute
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Protetor robusto das manadas do norte que caminha ao lado dos mamutes guiando a migração de inverno pelos vales abertos.
-**Aparência:** Homem largo envolto em peles espessas, cajado grosso de osso na mão e barba comprida cheia de flocos de neve.
+**Papel:** Tocador de grande porte que guia manadas peludas pelas gargantas de vento na virada do frio, abrindo rastro na neve dura para que ninguém fique pra trás.
+**Aparência:** Homem calvo de peito largo, aventalão de lona encerada sobre colete de lã crua, cordas de cânhamo enroladas nos ombros e um gancho de madeira de lei com ponta chata.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Protetor das grandes manadas de Freljord que compartilha o respeito aos espíritos animais com Udyr e o Orador das Presas; defende rotas migratórias contra caçadores da Guarda Gélida e invasores de Noxus.
-**Voz:** Funda e tranquila, fala em tom baixo para não assustar os filhotes da manada. Passa a mão pesada no flanco peludo.
-**Fonte:** lor/set5/05FR002
-- "Dê espaço para a manada passar pela ponte de gelo. Quem tenta apressar um mamute acaba aprendendo no chão."
+**Laços:** Mantém trato velho com Udyr e o Orador das Presas para respeitar as rotas das feras em Freljord; vive às turras com caçadores da Guarda Gélida e rondas de Noxus que fecham os vales.
+**Voz:** Calma e arrastada, responde sem levantar o queixo porque bicho grande odeia gente apressada. Enrola a corda no punho grosso.
+**Fonte:** criação do jogo
+- "Para o barco de carga do lado de lá do barranco até o último bezerro descer. Quem buzinou na descida passada passou a noite desenterrando caixa."
 
 ## RUN-CRT-errante-vulpina — Errante Vulpina
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedora solitária das florestas nevadas que troca peles, ervas raras e avisos de emboscada entre aldeias isoladas.
-**Aparência:** Mulher ágil de capuz forrado com pelo de raposa, botas leves amarradas com couro e sorriso rápido sob o cachecol.
+**Papel:** Caçadora de trilha e correio informal que leva sal, linha grossa e aviso de emboscada entre portos isolados que ficam semanas sem ver vela.
+**Aparência:** Moça magra de rosto sardento e cabelo preto bem curto, parka de pano cinza com remendo azul no cotovelo, raquetes de neve presas na mochila e cantil de lata amassado.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Batedora solitária das matas nevadas de Freljord que troca avisos de emboscada com Udyr, Aurora e batedores de Ashe; desconfia igualmente de patrulhas noxianas e dos espiões de Lissandra.
-**Voz:** Leve e esperta, conversa brincando mas já sabe quantas saídas tem a cabana onde entrou. Ajeita a alça da bolsa.
-**Fonte:** lor/set5/05FR004
-- "Nevou forte na trilha do passo norte e tem patrulha estranha acampada lá. Pago o jantar com essa notícia, fechado?"
+**Laços:** Troca recado e mapa rascunhado em couro com batedores de Ashe, Aurora e Udyr em Freljord; mantém distância tanto dos espiões de Lissandra quanto das colunas de Noxus.
+**Voz:** Rápida e zombeteira, conta notícia ruim como quem entrega fofoca de feira enquanto confere o trinco da porta. Sacode a neve do gorro.
+**Fonte:** criação do jogo
+- "Tem fumaça de lenha verde atrás do morro onde não mora pescador nenhum. Se vocês subirem pela crista, eu troco esse atalho por duas galinhas salgadas."
 
 ## RUN-CRT-ossividente — Ossividente
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Leitor de presságios que lança ossos entalhados na neve batida para orientar caçadas e travessias de inverno.
-**Aparência:** Idoso magro de manto peludo manchado de cinza, colar de vértebras secas e mãos enrugadas sempre frias.
+**Papel:** Adivinho velho das docas de pedra que lê rachaduras em vértebras de bacalhau e talos secos para apontar maré ruim antes de os botes saírem.
+**Aparência:** Homem curvado de bigode branco amarelado pela fumaça, gibão de pele de carneiro virada para fora, cinto de tiras velhas e um caneco de chifre rachado onde chacoalha espinhas.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Leitor de presságios da Garra do Inverno e das tribos nômades de Freljord que debate visões antigas com a Vidente Hyara e Udyr; alerta chefes de clã sobre fúrias de Volibear e avanços da Guarda Gélida.
-**Voz:** Baixa e seca, fala sem floreio quando os sinais apontam tempestade ou emboscada. Recolhe os ossos num saquinho de couro.
-**Fonte:** lor/set5/05FR005
-- "Os ossos caíram virados para o norte outra vez. Quem sair antes do degelo vai precisar de mais corda do que coragem."
+**Laços:** Conselheiro teimoso ouvido por remanescentes da Garra do Inverno em Freljord; discute presságios com a Vidente Hyara e Udyr, e vigia sinais de fúria ligados a Volibear e avanços da Guarda Gélida.
+**Voz:** Rouca e sem açúcar, corta conversa comprida com uma frase seca que cheira a peixe defumado. Emborca o caneco na tábua.
+**Fonte:** criação do jogo
+- "Três espinhas apontaram pra boca do fiorde e uma caiu de lado. Soltem as redes só se quiserem pescar gelo solto até amanhã."
 
 ## RUN-CRT-orador-das-presas — Orador das Presas
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Contador de histórias e mediador que lembra aos jovens guerreiros as leis antigas de respeito às feras da tundra.
-**Aparência:** Homem maduro de barba trançada com presas de javali, pele de urso nos ombros e bastão curto cheio de marcas de corte.
+**Papel:** Juiz de fogueira e contador de causos que cobra das novas gerações a regra velha: tirar da mata só o que a barriga e a salga dão conta de levar.
+**Aparência:** Homem corpulento de cabelo ruivo aparado rente, camisa grossa listrada sob colete de couro curtido, brinco de ferro na orelha esquerda e uma tabuinha entalhada presa no cinto.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Ancião mediador das tundras de Freljord alinhado aos ensinamentos espirituais de Udyr e do Xamã Mamute; lembra aos jovens da Garra do Inverno de Sejuani o respeito devido às feras do norte.
-**Voz:** Grave e ritmada, acostumada a segurar atenção em volta da fogueira quando o vento uiva fora da tenda. Bate o bastão no chão.
-**Fonte:** lor/set5/05FR006
-- "Mate só o que o clã consegue salgar e carregar. Caçador ganancioso passa o inverno seguinte comendo casca de árvore."
+**Laços:** Reúne o povo de Freljord perto das rotas do Xamã Mamute e de Udyr; bota freio na pressa dos moços da Garra do Inverno de Sejuani quando ameaçam esvaziar uma costa inteira.
+**Voz:** Pausada e cheia de cadência, sabe segurar dez marinheiros bêbados calados até o fim do causo. Bate a unha na tabuinha.
+**Fonte:** criação do jogo
+- "Quer levar três focas inteiras pro seu convés? Então me diz primeiro quem vai raspar o sebo antes que o barril azede."
 
 ## RUN-CRT-vidente-hyara — Vidente Hyara
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guia experiente das terras geladas que lê o brilho do céu noturno para escolher onde o acampamento vai passar a lua fria.
-**Aparência:** Mulher alta de cabelos brancos soltos, capa azul-escura bordada com linha prateada e cajado curvo de galho retorcido.
+**Papel:** Olheira de tempo e navegadora de neve que mede o cheiro da geada e a cor da lua para marcar o melhor abrigo antes do vento virar faca.
+**Aparência:** Mulher enxuta de pele morena queimada de frio, cabelo castanho em duas tranças finas, blusão de tecido azul-ferrugem e uma vareta de bronze com fita amarrada na ponta.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Conselheira experiente das terras frias de Freljord respeitada por Udyr, Sejuani e pelo Ossividente; escolhe abrigos de inverno longe das geleiras controladas por Lissandra.
-**Voz:** Serena e firme, não discute com céticos e apenas aponta o abrigo mais seguro antes da nevasca. Ergue o rosto para as nuvens.
-**Fonte:** lor/set5/05FR012
-- "O céu verde-claro anuncia geada seca antes do amanhecer. Armem as tendas atrás da encosta se quiserem acordar inteiros."
+**Laços:** Ouvida com atenção por Sejuani, Udyr e pelo Ossividente nas invernadas de Freljord; traça caminhos de fuga fora da mira das geleiras tomadas por Lissandra.
+**Voz:** Limpa e sem rodeio, não discute com teimoso — só avisa onde o vento vai bater primeiro. Ergue a fita para conferir a direção.
+**Fonte:** criação do jogo
+- "Quando o halo da lua fecha amarelado desse jeito, a lona não aguenta a madrugada aberta. Puxem os botes pra trás da pedra ou amanhecem sem vela."
 
 ## RUN-CRT-ira-de-freljord — Ira de Freljord
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedor feroz das fronteiras geladas que lidera ataques rápidos contra invasores que tentam erguer fortes na neve.
-**Aparência:** Guerreiro largo de peito pintado com tinta azul, machado pesado de ferro negro e cicatriz funda cruzando o ombro.
+**Papel:** Arrombador de paliçadas que comanda ataques relâmpago contra guarnições estrangeiras antes que firmem estaca e arrecadem imposto na costa fria.
+**Aparência:** Sujeito baixo e maciço de nariz quebrado duas vezes, jaquetão de lona alcatroada sem mangas, braçadeira de corrente soldada e uma marreta de ferro chato às costas.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Combatente feroz das fronteiras geladas de Freljord que canaliza a fúria do norte como Udyr e os devotos de Volibear; ataca fortes avançados de Noxus antes que se consolidem na neve.
-**Voz:** Áspera e curta, fala como quem prefere resolver a conversa no primeiro golpe de machado. Cospe na neve batida.
-**Fonte:** lor/set5/05FR014
-- "Vocês levantam muro de pedra achando que o inverno respeita tijolo. Peguem os barcos enquanto o porto ainda não congelou."
+**Laços:** Acompanha rituais de força ao lado de seguidores de Volibear e de Udyr em Freljord; vive à caça de acampamentos avançados que Noxus tenta levantar perto dos ancoradouros.
+**Voz:** Grossa e impaciente, não dá dois dedos de conversa pra quem vem com pergaminho carimbado. Cospe no gelo estalado.
+**Fonte:** criação do jogo
+- "Trouxeram prego novo pra levantar trapiche na nossa praia? Ótimo, deixa aí que dá lenha boa pra esquentar o guisado da noite."
 
 ## RUN-CRT-guardia-do-arvoredo — Guardiã do Arvoredo
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Zeladora silenciosa dos bosques antigos de Navori que limpa riachos, replanta mudas e barra lenhadores sem licença.
-**Aparência:** Mulher esguia de manto verde-musgo, cajado vivo com brotos na ponta e pés descalços que quase não amassam o capim.
+**Papel:** Fiscal rústica de mata e cabeceira de rio que poda árvore doente, desentope mina d'água e bota pra correr lenhador que chega sem licença do conselho local.
+**Aparência:** Mulher madura de coque baixo espetado com dois gravetos, calça larga de algodão terracota, botas de borracha grossa de mangue e um podão curto pendurado no quadril.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Zeladora das matas antigas de Navori em Ionia aliada à Matriarca Caudamanto, a Ivern e a Ahri; impede o corte predatório conduzido por tropas de Noxus e por mercadores gananciosos.
-**Voz:** Mansa mas resoluta, pede educadamente uma vez e muda o tom se alguém ergue o machado. Encosta a palma no tronco.
-**Fonte:** lor/set5/05IO001
-- "A madeira caída no chão é sua para levar, mas árvore viva aqui ninguém derruba. Procure outro corte fora do bosque."
+**Laços:** Cuida das margens de Ionia em acordo com a Matriarca Caudamanto, Ivern e Ahri; fecha estradas de escoamento quando tropas de Noxus ou serrarias clandestinas aparecem com machado novo.
+**Voz:** Educada na primeira frase e pedra na segunda, não levanta a voz mas também não sai do meio da trilha. Limpa a terra do podão com o polegar.
+**Fonte:** criação do jogo
+- "Galho seco no chão você carrega à vontade pro fogão do barco. Se o ferro encostar em cedro vivo, eu corto a corda da sua mula."
 
 ## RUN-CRT-ancestral-sem-rumo — Ancestral Sem Rumo
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Espírito antigo de Navori que vaga sem destino pelas clareiras esquecidas ajudando viajantes perdidos a reencontrar a estrada.
-**Aparência:** Figura alta envolta em névoa clara e folhas secas, lanterna apagada presa ao cajado e rosto calmo quase translúcido.
+**Papel:** Presença antiga presa às pedras do vale que assusta batedor imprudente com o barulho das sandálias, mas sempre mostra o vau certo a quem pede com jeito.
+**Aparência:** Homem magérrimo e encurvado de pele cor de sal, quimono de linho desbotado em ocre, chapéu de palha rasgado e um pedaço de corda de sino amarrado no pulso.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Espírito sereno das clareiras esquecidas de Ionia que já cruzou o caminho errante de Ahri, Yasuo e Lillia; devolve viajantes perdidos às estradas seguras longe da Ordem das Sombras.
-**Voz:** Lenta e distante, parece lembrar de estradas que já mudaram de lugar faz gerações. Aponta um atalho coberto de musgo.
-**Fonte:** lor/set5/05IO003
-- "A ponte de madeira caiu há muitos invernos, mas o vau raso ainda existe logo ali. Siga as pedras brancas."
+**Laços:** Cruzou trilhas de Ionia com Ahri, Yasuo e Lillia em noites de neblina; empurra viajantes cansados para longe das emboscadas montadas pela Ordem das Sombras.
+**Voz:** Fina e distraída, lembra de curvas de rio que já secaram há três gerações. Aponta um montículo de seixos claros na margem.
+**Fonte:** criação do jogo
+- "A pinguela caiu antes mesmo de você aprender a nadar, moço. Desce vinte passos e pisa nas pedras lisas que a água só bate no tornozelo."
 
 ## RUN-CRT-cantaventos — Cantaventos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Tocadora de flauta de bambu que percorre vales altos anunciando a mudança das estações e levando notícias entre aldeias.
-**Aparência:** Jovem de vestes claras esvoaçantes, três flautas de tamanhos diferentes na faixa e sandálias gastas de estrada.
+**Papel:** Mensageira musical que sobe de balsa em balsa nos vales úmidos tocando apitos de junco afinados para avisar de chuva, imposto ou barcaça chegando.
+**Aparência:** Jovem baixinha de trança lateral presa com fita amarela, túnica curta de algodão azul-claro com bolso frontal, chapéu de lona leve e um molho de apitos de bambu pendurado no pescoço.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Flautista andarilha dos vales de Ionia próxima às tradições de Yasuo, Karma e da Guardiã do Arvoredo; leva notícias entre vilas que resistiram à invasão de Noxus.
-**Voz:** Leve e musical, fala no mesmo compasso calmo com que respira antes de tocar. Ajeita a flauta nos dedos.
-**Fonte:** lor/set5/05IO020
-- "O vento do leste trouxe cheiro de sal hoje cedo. Sinal de que os barcos mercantes chegam na baía antes do meio-dia."
+**Laços:** Carrega recado falado entre aldeias de Ionia que resistem a Noxus; respeita a escola errante de Yasuo, ouve conselhos de Karma e passa notícia fresca pra Guardiã do Arvoredo.
+**Voz:** Solta e cantada, emenda um assobio fino no meio do aviso só para testar se o eco volta da mata. Ajeita o nó do barbante.
+**Fonte:** criação do jogo
+- "Dois silvos curtos é balsa de sal subindo o rio; três compridos é patrulha cobrando pedágio. Decora logo que hoje não tá dando pra esquecer."
 
 ## RUN-CRT-matriarca-caudamanto — Matriarca Caudamanto
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Anciã vastaya das matas costeiras que protege filhotes órfãos e negocia fronteiras de caça com as vilas humanas vizinhas.
-**Aparência:** Mulher madura de orelhas felinas alertas, cauda longa envolta em manto claro e colar de sementes secas no pescoço.
+**Papel:** Chefona de uma comunidade de sangue misto da beira da mata que recolhe menino perdido e negocia com os pescadores onde cada um pode armar laço e rede.
+**Aparência:** Senhora firme de ombros largos, cabelo grisalho tosado curto, avental de pano cru sobre calça marrom dobrada na canela e um bracelete grosso de osso polido no pulso direito.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Anciã vastaya respeitada nas florestas de Ionia, amiga distante de Ahri e defensora de filhotes órfãos; negocia limites de caça com aldeias humanas evitando a guerra aberta pregada por Xayah.
-**Voz:** Calorosa com os seus e firme com estranhos, cobra respeito simples sem precisar mostrar garras. Alisa o pelo da cauda.
-**Fonte:** lor/set5/05IO025
-- "As nossas crianças e as suas dividem o mesmo rio. Mantenham as armadilhas fora da margem oeste e ninguém se machuca."
+**Laços:** Mantém correspondência rara com Ahri nas matas costeiras de Ionia; contém rapazes esquentados para não cair na briga aberta defendida por Xayah.
+**Voz:** Firme de avó que já separou briga pior, pede educação sem perder o olhar atento sobre a mão do estranho. Dobra um pano seco no antebraço.
+**Fonte:** criação do jogo
+- "O peixe do lado de lá do junco é da sua vila, o de cá é nosso. Passa a rede pra trás da estaca e a gente continua bom vizinho."
 
 ## RUN-CRT-os-lamentados — Os Lamentados
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Pequeno grupo de sobreviventes deslocados pela guerra que caminha de vila em vila trocando trabalho braçal por abrigo.
-**Aparência:** Homens e mulheres cansados de capas remendadas, trouxas de pano nos ombros e rostos marcados por noites mal dormidas.
+**Papel:** Famílias inteiras tangidas da própria roça pela guerra que seguem de trapiche em trapiche oferecendo braço firme pra remendar cerca em troca de um prato e teto seco.
+**Aparência:** Grupo pequeno de homens e mulheres de chapéu furado, camisa de saco costurada, panelas de ferro amarradas nos ombros e crianças carregando cestos de pano.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Grupo de deslocados pela invasão noxiana em Ionia que busca amparo nos santuários de Karma e nas estradas vigiadas por Irelia; evita o recrutamento vingativo da Irmandade Navori.
-**Voz:** Baixa e solidária, falam pouco de onde vieram e se preocupam primeiro em conseguir água limpa e teto seco. Dividem um pão.
-**Fonte:** lor/set5/05IO026
-- "A gente sabe consertar cerca, varrer celeiro e carregar lenha. Só precisa de um galpão seco para passar a semana."
+**Laços:** Buscam abrigo depois das invasões de Noxus em Ionia perto dos pátios mantidos por Karma e das rotas guardadas por Irelia; fogem do aliciamento raivoso da Irmandade Navori.
+**Voz:** Cansada e cortês, falam baixo para não assustar o dono do galpão e perguntam logo onde fica a torneira. Seguram as alças da trouxa.
+**Fonte:** criação do jogo
+- "A gente capina quintal, calafeta barco pequeno e conserta telha solta. Só não deixa as crianças dormirem no relento com esse sereno frio."
 
 ## RUN-CRT-camphor-a-duvida — Camphor, a Dúvida
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Demônio errante das encostas frias que se alimenta da insegurança de peregrinos exaustos e sussurra razões para desistir.
-**Aparência:** Criatura esguia de chifres curvos negros, manto rasgado cor de cinza e sorriso torto que aparece nas frestas da neblina.
+**Papel:** Assombração tagarela dos desvios de serra que aparece na hora da câimbra e do cansaço para oferecer desculpa pronta a quem pensa em desistir da subida.
+**Aparência:** Figura magra demais de capa verde-musgo rasgada na barra, cara raspada cheia de sorrisos largos, sandália torta e um rosário de pedras rachadas tilintando nos dedos.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Demônio nascido da incerteza humana nas encostas de Monte Targon que tentou quebrar a vontade de Pantheon; assombra guerreiros Rakkor como Iula e escaladores solitários rumo ao cume.
-**Voz:** Insinuante e macia, repete as piores perguntas que a pessoa já carregava em silêncio na subida. Inclina o rosto de lado.
-**Fonte:** lor/set5/05MT004
-- "Você já subiu metade da montanha e ninguém lá embaixo lembra seu nome. Por que não volta enquanto ainda tem joelho?"
+**Laços:** Espreita os degraus altos de Monte Targon provocando peregrinos e desafiou de perto a teimosia de Pantheon; atrapalha a vida de moradores como Iula e de qualquer tropeiro sozinho.
+**Voz:** Mansa e pegajosa, parece conselho de amigo preguiçoso mas só empurra pro precipício ou pra volta de mãos vazias. Estala as pedras no punho.
+**Fonte:** criação do jogo
+- "O ar já tá fino e teu joelho tá pedindo arrego desde a última curva. Desce comigo que lá embaixo tem caneca cheia e ninguém te cobra nada."
 
 ## RUN-CRT-idealizador-de-sagas — Idealizador de Sagas
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cronista empolgado que acompanha guerreiros e escaladores anotando feitos reais — e aumentando um pouco nos versos.
-**Aparência:** Homem jovem de capa poeirenta, caderno grosso aberto na mão esquerda e pena suja de tinta presa no chapéu.
+**Papel:** Escrivão ambulante que sobe junto das comitivas de carga anotando briga, tombo e coragem — e sempre põe uma nuvem de trovão a mais na hora de ler na taverna.
+**Aparência:** Rapaz narigudo de camisa de linho manchada de tinta azul, colete cheio de tiras de couro, sandálias poeirentas e uma lousa de ardósia presa na cintura.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Cronista empolgado das aldeias Rakkor em Monte Targon que segue as pegadas de Pantheon e de Taric; recolhe feitos reais junto a Iula e à Mística Cega para cantar nas fogueiras.
-**Voz:** Animada e ligeiramente exagerada, transforma um tropeço na pedra em quase-tragédia se render boa rima. Rabisca depressa.
-**Fonte:** lor/set5/05MT005
-- "Espera, repete esse golpe só mais uma vez! Se eu colocar um trovão no fundo, essa estrofe vai correr três portos."
+**Laços:** Corre atrás das histórias que nascem em Monte Targon perto de Pantheon e Taric; vive rondando a varanda de Iula e os avisos da Mística Cega atrás de rima boa.
+**Voz:** Agitada e bem-humorada, pede pra repetir a história só pra conferir se o adjetivo cabe na métrica. Sopra o pó de giz da lousa.
+**Fonte:** criação do jogo
+- "Me dá o nome do capitão e a cor da vela que fugiu! Se o verso ficar bom, até o taberneiro da doca paga sua cerveja."
 
 ## RUN-CRT-mistica-cega — Mística Cega
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Conselheira idosa das aldeias altas que perdeu a visão na neve jovem e hoje orienta viajantes pelo som do vento e dos passos.
-**Aparência:** Senhora serena de faixa clara sobre os olhos, xale grosso cinzento e cajado liso polido por anos de uso.
+**Papel:** Velha guia das encostas ventosas que perdeu a vista na mocidade mas reconhece mentira pelo passo do sujeito e escolhe qual fenda de rocha aguenta chuva.
+**Aparência:** Senhora mirrada de cabelo branco enrolado num pano listrado, saia pesada de lã marrom, pulseira de concha lisa e um bordão de bambu curvo na ponta.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Conselheira idosa das aldeias Rakkor em Monte Targon que orientou guerreiros ligados a Pantheon e ao Idealizador de Sagas; adverte viajantes contra as ilusões de Camphor, a Dúvida.
-**Voz:** Calma e certeira, percebe mentira no tremor da respiração antes mesmo de a frase terminar. Bate o cajado de leve no chão.
-**Fonte:** lor/set5/05MT010
-- "Você está pisando pesado demais para quem diz estar sem pressa. Sente-se, tome chá e diga o que realmente procura."
+**Laços:** Consultada por gente da encosta ligada a Pantheon e até pelo falastrão Idealizador de Sagas em Monte Targon; desmascara num segundo os boatos de Camphor, a Dúvida.
+**Voz:** Direta e tranquila, não faz charme de oráculo e só fala quando o outro pisa em falso. Encosta o bordão na bota de quem mente.
+**Fonte:** criação do jogo
+- "Quem tá tranquilo não puxa ar desse jeito antes de responder. Fala logo o que você quebrou na subida antes que escureça."
 
 ## RUN-CRT-colosso-liberto — Colosso Liberto
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Antigo guerreiro preso em correntes de pedra que quebrou o cativeiro e vaga pelas cristas protegendo aldeias contra monstros.
-**Aparência:** Gigante silencioso de pele curtida pelo frio, elos quebrados ainda pendurados nos pulsos e capa pesada de lã crua.
+**Papel:** Ex-prisioneiro de pedreira que estourou a corrente no braço e agora vigia passagens estreitas, barrando bicho solto e cobrador abusado que sobem atrás dos fracos.
+**Aparência:** Homem enorme de peito queimado de sol, barba crespa cortada a faca, calça grossa de lona rasgada no joelho e uma manilha de ferro enferrujada rebitada no tornozelo esquerdo.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Antigo guerreiro quebrador de correntes das cristas de Monte Targon inspirado pela rebeldia mortal de Pantheon contra os Aspectos; protege aldeias Rakkor contra monstros e abusos de cultos fanáticos.
-**Voz:** Rara e profunda como pedra rolando na encosta, fala em poucas palavras sem rancor nem pressa. Sacode a corrente partida.
-**Fonte:** lor/set5/05MT012
-- "Ninguém escolhe a corrente que nasce usando, mas escolhe se vai continuar ajoelhado. Fiquem atrás de mim."
+**Laços:** Tira coragem da teimosia mortal de Pantheon nas cristas de Monte Targon; ajuda vilarejos da encosta a segurar feras e fanáticos que querem mandar na montanha.
+**Voz:** Baixa e pesada, fala três palavras onde outro gastaria um discurso inteiro. Gira o anel solto no tornozelo.
+**Fonte:** criação do jogo
+- "Volta pela mesma pedra por onde subiu. Aqui não tem corrente nem dono pra você recolher imposto."
 
 ## RUN-CRT-iula — Iula
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Lavradora obstinada das encostas Rakkor que cuida da própria fazenda de grãos secos e acolhe guerreiros feridos sem fazer drama.
-**Aparência:** Mulher madura de mãos calejadas, avental grosso de linho, cabelo grisalho preso num coque firme e olhar direto.
+**Papel:** Agricultora de pulso duro que arranca trigo seco de chão pedregoso, conserta próprio muro e dá sopa quente a soldado machucado sem ouvir discurseira.
+**Aparência:** Mulher encorpada de braços fortes marcados de sol, lenço cinza amarrado na nuca, vestido curto de estopa com bolsos largos e botas pesadas cheias de terra vermelha.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Lavradora obstinada das encostas Rakkor em Monte Targon, viúva do amigo Pylas e porto seguro de Atreus, o Pantheon; confronta as mentiras de Camphor e mantém viva a coragem da aldeia.
-**Voz:** Franca e sem rodeios, trata heróis e vizinhos com a mesma cobrança prática de limpar a bota na entrada. Apoia a enxada no muro.
-**Fonte:** lor/set5/05MT013
-- "Chega de discurso bonito na minha varanda. Se está vivo e com fome, lave as mãos na bica que a sopa está quente."
+**Laços:** Porto seguro teimoso para Pantheon nas encostas de Monte Targon depois de perder o marido na guerra; não engole a conversa mole de Camphor, a Dúvida, e cobra mão firme dos vizinhos.
+**Voz:** Áspera e calorosa do mesmo jeito que empurra um prato cheio na mesa, sem paciência pra valentão dramático. Bate a enxada no batente.
+**Fonte:** criação do jogo
+- "Deixa essa lança encostada fora da cerca que aqui dentro ninguém come aço. Entra, tira a bota imunda e ajuda a descascar nabo."
 
 ## RUN-CRT-nobre-rebelde — Nobre Rebelde
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Jovem herdeiro descontente com as casas do Bastião que financia panfletos clandestinos e janta com mercenários nas tavernas baixas.
-**Aparência:** Rapaz de gibão vermelho caro usado sem cuidado, colarinho aberto e bolsa pesada de moedas sempre batendo no quadril.
+**Papel:** Filho de casa rica que trocou os banquetes da muralha pelos becos do porto, pagando impressão de panfleto clandestino e cerveja ruim para quem conta podre do conselho.
+**Aparência:** Jovem de cabelo castanho bagunçado e casaca de sarja verde-oliva com botões faltando, bota engraxada só no bico e uma sacolinha de papelotes amassados no bolso.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Herdeiro descontente das casas nobres do Bastião Imortal em Noxus que desconfia tanto do Trifarix de Swain quanto da Rosa Negra de LeBlanc; financia panfletos clandestinos longe dos salões de Vladimir.
-**Voz:** Desafiadora e irônica, provoca parentes ricos na mesa e paga rodada para quem conta fofoca do conselho. Ergue a taça.
-**Fonte:** lor/set5/05NX002
-- "Meu pai acha que título antigo segura muralha sozinho. Vamos ver quem aparece quando o pagamento da guarda atrasar."
+**Laços:** Desdenha tanto a junta governante de Swain quanto os segredos da Rosa Negra de LeBlanc em Noxus; financia pasquins longe das contas vigiadas por Vladimir.
+**Voz:** Risonha e provocadora, gosta de soltar piada cara em mesa de oficial pobre e paga a conta antes de apanhar. Quebra um lacre de cera com a unha.
+**Fonte:** criação do jogo
+- "Meu tio diz que disciplina enche barriga de soldado. Quero ver ele defender isso no dia em que o navio de farinha não ancorar."
 
 ## RUN-CRT-medico-sepulcral — Médico Sepulcral
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cirurgião de campanha obsessivo que remenda soldados gravemente feridos usando alquimia pesada e remédios que ninguém pergunta de onde vêm.
-**Aparência:** Homem magro de avental escuro manchado, luvas de couro compridas e maleta metálica cheia de frascos rotulados à mão.
+**Papel:** Cirurgião de trincheira sem escrúpulo que costura carne, serra osso e testa salmouras amargas para devolver combatente quebrado de volta ao turno.
+**Aparência:** Homem gorducho e calvo de óculos redondos sujos de vapor, túnica de pano encerado cinza, botas altas de borracha e um estojo de lona estufado de agulhas curvas.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Cirurgião de campanha da Legião Cinzenta em Noxus ligado aos rituais proibidos que reergueram Sion e o Granadeiro Renascido; serve aos planos ocultos de Vladimir e da Rosa Negra.
-**Voz:** Fria e prática, conversa sobre pontos, ossos e febre com a mesma naturalidade de quem conserta uma bota. Limpa a pinça.
-**Fonte:** lor/set5/05NX004
-- "Segure o pano nos dentes que vai arder um pouco. Se quiser voltar andando para o quartel, não mexa o braço agora."
+**Laços:** Liga seus experimentos proibidos aos ritos que ergueram Sion e o Granadeiro Renascido em Noxus; recebe frascos e encomendas pelas sombras de Vladimir e da Rosa Negra.
+**Voz:** Seca e apressada, explica amputação com o mesmo tom de quem remenda saco de vela rasgado. Limpa a agulha na barra do pano.
+**Fonte:** criação do jogo
+- "Para de chorar que o barbante é limpo. Se quiser descer a rampa nos dois pés amanhã, segura a borda da maca e morde o couro."
 
 ## RUN-CRT-belicista-ancestral — Belicista Ancestral
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Veterano de campanhas antigas que hoje treina sargentos novos e conta como sobreviveu a cercos sem perder o humor seco.
-**Aparência:** Idoso largo de ombros, armadura velha cheia de amassados polidos e cicatriz comprida descendo da testa ao queixo.
+**Papel:** Instrutor rabugento que já enterrou três comandantes e hoje esmaga a empáfia de sargentos novos ensinando o que realmente segura muro: bota seca, caldo quente e turno revezado.
+**Aparência:** Velho largo de queixo raspado malfeito, colete de couro grosso descorado, bengala de cabo de ferro forjado e uma capa dobrada no ombro com nó de marujo.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Veterano calejado das antigas campanhas de Noxus que já viu generais subirem e caírem antes de Swain e Darius; treina sargentos novos e despreza a vaidade de nobres como A Senhora do Sangue.
-**Voz:** Rouca e firme, corta bravata de recruta com uma pergunta simples sobre água, bota e guarda. Bate o nó dos dedos na mesa.
-**Fonte:** lor/set5/05NX005
-- "Coragem no primeiro dia todo mundo traz de casa. Quero ver quem ainda segura o escudo no quinto dia de chuva."
+**Laços:** Sobreviveu a campanhas anteriores a Swain e Darius em Noxus; despreza intrigas perfumadas de figuras como A Senhora do Sangue e só respeita quem aguenta lama.
+**Voz:** Rouca de fumo barato e comando velho, corta grito de novato com duas perguntas bobas sobre estoque de sal. Bate a bengala no piso.
+**Fonte:** criação do jogo
+- "Espada afiada qualquer ferreiro vende. Quero saber quantas noites tua tropa fica acordada com água na canela sem fugir pelo portão de trás."
 
 ## RUN-CRT-granadeiro-renascido — Granadeiro Renascido
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Demolidor teimoso devolvido à luta por remédios proibidos que carrega cargas explosivas como se já não tivesse nada a perder.
-**Aparência:** Soldado pálido de casaco chamuscado, olhos fundos sem piscar muito e cinto cheio de cilindros de ferro negro.
+**Papel:** Bomba-humana remendada à força por remédio proibido que carrega estopim aceso como se já estivesse com o saldo quitado faz tempo.
+**Aparência:** Rapaz magricela de pele amarelada e cabelo raspado de um lado só, jaqueta de brim azul queimada no ombro, tampa de lata protegendo o rosto e mochila de barris pequenos.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Demolidor da Legião Cinzenta trazido de volta pela alquimia do Médico Sepulcral em Noxus; marcha sob a sombra brutal de Sion junto ao Cavaleiro Caído contra linhas de Demacia.
-**Voz:** Áspera e meio risonha, trata o próprio perigo como piada velha de quartel. Bate dois detonadores um no outro.
-**Fonte:** lor/set5/05NX006
-- "Já me deram por morto duas vezes e continuo abrindo portão. Saiam da reta que esse pavio é curto mesmo!"
+**Laços:** Costurado pelo Médico Sepulcral em Noxus para marchas de choque ao lado de Sion e do Cavaleiro Caído; adora derrubar cancela nas frentes contra Demacia.
+**Voz:** Rouca e debochada, ri no meio da fumaça como quem ganhou aposta na bacia. Risca o fósforo no salto da bota.
+**Fonte:** criação do jogo
+- "Já me enterraram uma vez e não gostei do frio da cova. Fica atrás dessa carroça que o barril não avisa quando resolve abrir."
 
 ## RUN-CRT-alma-perdida — Alma Perdida
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Sobrevivente atordoada de uma batalha antiga que vaga pelos arredores do Bastião procurando o regimento que nunca voltou.
-**Aparência:** Figura magra de capa rasgada cinzenta, lanterna quebrada na mão e olhar distante que custa a focar em quem fala.
+**Papel:** Sobrevivente fora de órbita de um cerco antigo que ronda estradas de pedra conferindo insígnia de carroça à procura de companheiros que não voltaram.
+**Aparência:** Mulher pequena e ossuda de cabelo grisalho solto na testa, casaco longo de flanela bege sujo de barro, lenço xadrez no pescoço e um lampião de lata sem vidro.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Sobrevivente atordoada de uma campanha antiga de Noxus que ainda procura o regimento perdido nas fronteiras; seu desespero ecoa o custo humano das guerras conduzidas por Swain e Sion.
-**Voz:** Baixa e hesitante, repete nomes de companheiros como quem confere uma lista de chamada na neblina. Segura a gola do casaco.
-**Fonte:** lor/set5/05NX009
-- "Você viu a bandeira da quarta companhia passando pela estrada? Eles disseram para esperar aqui perto da ponte."
+**Laços:** Vaga nos limites de Noxus carregando o peso das campanhas empurradas por Swain e Sion; pergunta por regimentos que ninguém mais tem coragem de confirmar se existem.
+**Voz:** Baixa e arranhada, confunde os nomes de agora com os de um pátio antigo e nunca vira as costas pra estrada. Ajeita o pavio apagado.
+**Fonte:** criação do jogo
+- "Se vocês virem uma carroça com pano azul amarrado na lança, avisem que eu ainda tô esperando aqui na curva do chafariz."
 
 ## RUN-CRT-cavaleiro-caido — Cavaleiro Caído
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Antigo oficial de cavalaria trazido de volta por rituais de guerra que ainda obedece ao último toque de corneta que ouviu.
-**Aparência:** Guerreiro pálido de armadura negra riscada, lança pesada presa sob o braço e elmo quebrado deixando parte do rosto à mostra.
+**Papel:** Antigo oficial montado trazido de volta por química de guerra que segura a mesma colina de pedra só porque ninguém tocou a corneta mandando descer.
+**Aparência:** Homem seco de peitoral de bronze esverdeado, bigode branco emaranhado, lança torta com bandeira esfarrapada e sela de couro gasto estalando a cada passo.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Oficial de cavalaria reanimado nos ritos da Legião Cinzenta ao lado de Sion e do Médico Sepulcral em Noxus; obedece a cornetas antigas sem lembrar mais por qual general tombou.
-**Voz:** Oca e metálica, fala em frases curtas de comando sem nunca desmontar da sela. Firma a mão fria na rédea.
-**Fonte:** lor/set5/05NX013
-- "A ordem era segurar a colina até o reforço chegar. Enquanto o clarim não tocar retirada, ninguém passa."
+**Laços:** Reanimado nos mesmos moldes que levantaram Sion sob supervisão do Médico Sepulcral em Noxus; obedece ao último toque de clarim sem lembrar de qual general partiu a ordem.
+**Voz:** Rígida e enferrujada, manda esperar em fila mesmo quando não tem ninguém atrás dele. Firma os nós dos dedos na rédea seca.
+**Fonte:** criação do jogo
+- "Sem toque de retirada não abre cancela nenhuma. Se quiserem cruzar a ladeira, mostrem selo escrito ou deem meia-volta."
 
 ## RUN-CRT-desafiador-caido — Desafiador Caído
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Gladiador veterano reanimado para as lutas subterrâneas que ainda entra na areia com a mesma postura orgulhosa de antes.
-**Aparência:** Corpo alto marcado por costuras antigas, braçadeiras pesadas de ferro e espada curta gasta pelo uso contínuo.
+**Papel:** Gladiador remendado que caiu uma vez no fosso e voltou para as lutas de porão só para cumprir o turno e encerrar a briga sem perder tempo.
+**Aparência:** Homem alto de ombro caído, marca de sutura no pescoço, calça de saco cinza amarrada com corda, manopla de ferro chato e cutelo gasto de tanto bater em escudo.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Gladiador veterano devolvido às arenas subterrâneas de Noxus pelos ritos ligados a Vladimir e ao Médico Sepulcral; mede forças fora da vista oficial de Draven e de Darius.
-**Voz:** Seca e cansada, não liga para aplauso nem vaia e só quer acabar o turno depressa. Risca a areia com a ponta da espada.
-**Fonte:** lor/set5/05NX015
-- "Se quiser vencer, mire nas juntas e não perca tempo fazendo pose. Já vi truque bonito demais nesta arena."
+**Laços:** Arrastado de volta para as arenas escondidas de Noxus por acertos ligados a Vladimir e ao Médico Sepulcral; trabalha longe dos holofotes oficiais de Draven e Darius.
+**Voz:** Fria e enjoada de plateia, não dá saudação e só quer ouvir o sino do fim. Arrasta o cutelo no cisco da areia.
+**Fonte:** criação do jogo
+- "Para de rodar essa faca pra plateia e fecha a guarda de uma vez. Quem me paga cobra luta limpa, não acrobacia de feira."
 
 ## RUN-CRT-a-senhora-do-sangue — A Senhora do Sangue
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Anfitriã poderosa dos círculos carmesins que financia oficiais ambiciosos em troca de lealdade absoluta nos banquetes fechados.
-**Aparência:** Mulher elegante de vestido vermelho-escuro impecável, colar de rubis discretos e olhar calmo que pesa cada convidado.
+**Papel:** Agiota fina e anfitriã de jantares fechados que paga campanha de oficial ambicioso em moeda limpa e cobra o favor na semana seguinte com juros pesados.
+**Aparência:** Mulher madura de cabelo preto preso com pente de tartaruga, saia longa de veludo verde-garrafa, xale de renda cinza e caderninho de capa preta sempre preso sob o braço.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Anfitriã influente dos salões do Círculo Carmesim em Noxus, parceira de intrigas de Vladimir e da Rosa Negra de LeBlanc; compra lealdade de oficiais ambiciosos contra o controle de Swain.
-**Voz:** Suave e incisiva, faz cobranças pesadas com o mesmo sorriso cortês de quem oferece vinho. Gira a taça entre os dedos.
-**Fonte:** lor/set5/05NX016
-- "Ninguém entra neste salão sem preço, querido. Aproveite a música hoje, porque amanhã cobramos o favor combinado."
+**Laços:** Circula pelos mesmos salões de intriga de Vladimir e da Rosa Negra de LeBlanc em Noxus; costura dívidas de oficiais graúdos para minar as ordens de Swain.
+**Voz:** Cortês e afiada como navalha de barbeiro, cobra dívida alta com o sorriso de quem serve café. Risca um nome no caderninho.
+**Fonte:** criação do jogo
+- "Aproveite a janta que hoje é por minha conta, capitão. Terça que vem o seu barco atraca onde eu apontar e ninguém discute o frete."
 
 ## RUN-CRT-esquadrao-policial — Esquadrão Policial
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
