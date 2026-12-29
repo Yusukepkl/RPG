@@ -41,7 +41,9 @@ Já está na `main`.
 - Ritmo e consequência, parte 2: caçadores de recompensa e a Marinha alcançam o capitão conforme o cartaz. Quanto maior
   o valor, mais vezes vem gente, mais forte ela é e mais vezes é a Marinha (PR 263).
 - Ritmo e consequência, parte 3: o dia tem manhã, tarde e noite. A hora muda o trabalho que a cena oferece, quem está na
-  rua, quanto um descanso cura e quem vem atrás do cartaz.
+  rua, quanto um descanso cura e quem vem atrás do cartaz (PR 264).
+- As 288 técnicas das 12 culturas: cada caminho ensina as suas, uma por vez, com treino. Elas aparecem na criação, na luta,
+  na ficha do capitão e na narração.
 
 **Saiu**
 - Nada.

@@ -830,7 +830,7 @@ export function bootGameInIsolatedVm(html, options = {}) {
         scripts.push({ filename: rel, code: fs.readFileSync(full, 'utf8') });
         // A VM não baixa nada depois: os pacotes do códex entram junto (soAbertura: só o que a primeira tela recebe).
         if (rel === 'js/00-codex-dados.js' && !options.soAbertura) {
-          ['mundo', 'jutsus', 'lore'].map(p => `js/codex/${p}.js`).forEach(p => scripts.push({ filename: p, code: fs.readFileSync(path.join(publicDir, p), 'utf8') }));
+          fs.readdirSync(path.join(publicDir, 'js/codex')).filter(f => f !== 'textos.js').map(f => `js/codex/${f}`).forEach(p => scripts.push({ filename: p, code: fs.readFileSync(path.join(publicDir, p), 'utf8') }));
         }
       }
     }

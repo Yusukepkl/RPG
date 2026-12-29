@@ -1245,7 +1245,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
    */
   function buildPowerFightOptions(foe, key, ctx) {
     const { cap, sceneNumber } = ctx;
-    const f = window.UVP_POWER_ENGINE.fightChoices(foe.id);
+    const f = window.UVP_POWER_ENGINE.fightChoices(foe.id, sceneNumber);
     const out = [];
     const add = (id, label, prioridade, risco, preco, outcome, extra) => out.push({
       id: `opt-${sceneNumber}-${key}-${id}`, label, rumo: 'Combate de poder', prioridade, risco, preco, outcome, suppliesDelta: -1,
@@ -1257,7 +1257,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       add('tecnica', `Usar ${f.technique.name} contra ${foe.name}`, f.technique.note, 'Gastar o que pode faltar depois', 'Energia do poder', `${cap} para de medir ${foe.name} e solta ${f.technique.name}.`, { powerTechniqueId: f.technique.id });
     }
     if (f.setup && sceneNumber % 2 === 0) {
-      add('guarda', `Abrir a guarda de ${foe.name} com ${f.setup.name}`, 'Fazer o próximo golpe valer mais', 'Dar tempo ao inimigo', 'Energia do poder', `${cap} não tem pressa: primeiro ${f.setup.name}, depois o resto.`, { powerTechniqueId: f.setup.id });
+      const how = { defesa: `Segurar o golpe de ${foe.name} com ${f.setup.name}`, suporte: `Preparar o próximo golpe com ${f.setup.name}`, anulacao: `Calar o poder de ${foe.name} com ${f.setup.name}` };
+      add('guarda', how[f.setup.kind] || `Abrir a guarda de ${foe.name} com ${f.setup.name}`, 'Fazer o próximo golpe valer mais', 'Dar tempo ao inimigo', 'Energia do poder', `${cap} não tem pressa: primeiro ${f.setup.name}, depois o resto.`, { powerTechniqueId: f.setup.id });
     }
     if (f.water) {
       add('agua', `Arrastar ${foe.name} para a água parada do cais`, 'Calar a fruta dele', f.ownFruit ? 'A fruta do capitão se cala junto' : 'Brigar com água pela cintura', 'Roupa encharcada e fôlego curto', `${cap} agarra ${foe.name} pela gola e os dois caem na bacia do cais, onde a água não corre.`, { inWater: true });
@@ -1904,6 +1905,12 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       catch (err) { codexLore = []; }
     }
 
+    // A técnica da cultura que entrou nesta cena vai na frente, com o que se vê e o que ela faz.
+    const said = [opts && opts.actionLabel, opts && opts.actionOutcome, target.title, target.premise].filter(Boolean).join(' ');
+    const last = liveCtx.captain.lastTechnique && window.UVP_POWER_ENGINE.getPowerSheet().lastTechnique;
+    const lore = last && said.includes(last.name) ? window.UVP_POWER_ENGINE.techniqueLore(last.id) : null;
+    if (lore) codexLore = [sanitizeNarrativeOutput(`${lore.name}: ${lore.sign} ${lore.effect}`).slice(0, 600), ...codexLore].slice(0, 4);
+
     const payload = {
       captainName: liveCtx.captain.name,
       affinity: liveCtx.captain.affinity,
@@ -2198,7 +2205,26 @@ function powerMoment() {
   const pe = (typeof window !== 'undefined') ? window.UVP_POWER_ENGINE : null;
   const sheet = pe ? pe.getPowerSheet() : null;
   const sys = sheet ? sheet.systems.find(s => s.id === sheet.affinityId) : null;
-  return sys ? { stage: sys.stage, name: sys.stageName, legend: sheet.birthright } : null;
+  return sys ? { stage: sys.stage, name: sys.stageName, legend: sheet.birthright, learned: sys.techniques.filter(t => t.culture && t.unlocked) } : null;
+}
+
+/** Técnicas da cultura que o capitão aprendeu entre um momento e outro. */
+function newlyLearned(before, after) {
+  return before && after ? after.learned.filter(t => !before.learned.some(x => x.id === t.id)) : [];
+}
+
+/** Uma frase para a técnica da cultura que acabou de sair pela primeira vez ('' quando não houve). */
+function learnedProse(list, scene) {
+  if (!list.length) return '';
+  const t = list[list.length - 1];
+  const lines = [`Depois de tanto repetir o mesmo gesto, sai outro: ${t.name}.`, `Hoje, pela primeira vez, ${t.name} sai inteira.`, `Dezenas de tentativas tortas, e então uma certa: ${t.name}.`, `${t.name}: feio, torto, mas saiu.`];
+  return ` ${window.UVP_NARRATIVE_ENGINE.freshLine(lines.map((text, i) => ({ key: 'tecnica-nova|' + i, text })), scene, { always: true })} ${t.note}`;
+}
+
+/** A primeira frase do que se vê quando a técnica da cultura acontece; descansa antes de voltar. */
+function techniqueSignProse(techId, scene) {
+  const lore = techId ? window.UVP_POWER_ENGINE.techniqueLore(techId) : null;
+  return lore ? window.UVP_NARRATIVE_ENGINE.freshLine([lore.sign.split(/(?<=[.!?])\s+/)[0]], scene) : '';
 }
 
 /** O que a cena conta quando o domínio subiu de estágio ou o dom de nascença despertou. */
@@ -2250,6 +2276,8 @@ function tellFight(res, ea, scene) {
   const notes = [];
   if (r) {
     const dealt = Number(r.totalDamage) || 0;
+    const sign = techniqueSignProse(ea.powerTechniqueId, scene);
+    if (sign) bits.push(sign);
     notes.push(`Combate: ${dealt} de impacto em ${foe}; HP restante ${r.defenderHpAfter}/${r.defenderMaxHp}; fadiga ${r.playerFatigueAfter}%.`);
     const power = powerFightProse(r, foe, scene).trim();
     if (power) bits.push(power);
@@ -2500,7 +2528,7 @@ function advanceScene(label, outcome, meta = {}) {
           lethal: Boolean(ea.lethal)
         });
         if (cRes && cRes.ok && cRes.result) {
-          const told = tellFight(cRes, ea, nextScene);
+          const told = tellFight(cRes, powerFails ? Object.assign({}, ea, { powerTechniqueId: null }) : ea, nextScene);
           resolvedOutcome += told.prose;
           mechNotes.push(...told.notes);
           actionCombatState = told.combatState;
@@ -2648,7 +2676,11 @@ function advanceScene(label, outcome, meta = {}) {
     }
 
     // Virada de poder e dom que desperta entram na prosa da própria cena.
-    resolvedOutcome += powerRiseProse(powerBefore, powerMoment());
+    const powerAfter = powerMoment();
+    resolvedOutcome += powerRiseProse(powerBefore, powerAfter);
+    const learnedNow = newlyLearned(powerBefore, powerAfter);
+    resolvedOutcome += learnedProse(learnedNow, nextScene);
+    learnedNow.forEach(t => mechNotes.push(`Técnica nova: ${t.name} (rank ${t.rank}).`));
 
     // O tempo da cena anda no relógio único: cada tipo de ação gasta horas (ARC1_RULES.hoursByAction);
     // passar da meia-noite vira o dia com todos os passos do mundo. Esperar a maré já andou o relógio.

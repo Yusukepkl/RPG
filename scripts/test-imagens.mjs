@@ -157,6 +157,8 @@ async function fresh(plan, mode = 'auto') {
   await page.send('Page.removeScriptToEvaluateOnNewDocument', { identifier: early.identifier });
   await fakeServer(plan);
   await page.eval(`UVP_A11Y.setImageMode('${mode}'), ${START}, ${MEET}, renderAll(), window.scrollTo(0, 0), 1`);
+  // As técnicas da cultura do capitão chegam antes do primeiro toque: até lá o jogo guarda o toque.
+  await page.eval(`UVP_PACOTES.pedir(cultureTechniquePack(state.captainCanon.powerSheet.affinityId))`);
 }
 
 try {

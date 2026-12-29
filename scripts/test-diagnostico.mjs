@@ -378,6 +378,8 @@ if (wantsBrowser) {
     });
 
     await t('MES-03 o que era ação do jogador continua à mão sem o modo mestre: Local, Navio, facções e Opções', async () => {
+      // As técnicas da cultura do capitão chegam antes do primeiro toque: até lá o jogo guarda o toque.
+      await page.eval(`UVP_PACOTES.pedir(cultureTechniquePack(state.captainCanon.powerSheet.affinityId))`);
       const r = await page.eval(`(() => {
         const has = (tab, sels) => sels.filter(s => !document.querySelector('#tab-' + tab + ' ' + s));
         state.prisonersList = [{ id: 'PR-T', name: 'Ulisses', status: 'Detido' }]; state.meta.shipName = 'Gaivota'; state.factions[0].heat = 3; state.debts = [{ title: 'x', amount: 500, day: 1 }];
