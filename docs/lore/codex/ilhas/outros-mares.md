@@ -1564,71 +1564,71 @@ Códex: `MYS-001`, `EVT-006`
 
 ## RUN-MON-trilha-do-desabamento — Trilha do Desabamento
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Batedores das aldeias altas erguem estacas de aviso e suspendem a passagem quando o cascalho corre.
-**Economia:** Guias contratados para contornar fendas, picaretas curtas e aluguel de mulas firmes na pedra.
-**Conflito atual:** Pedras soltas rolam a cada rajada forte e obrigam peregrinos a escolher entre esperar ou arriscar o salto.
-**História:** A rota perigosa que corta os flancos de Monte Targon nas Ilhas do Céu já derrubou mais mochilas que soldados. Mesmo assim, continua sendo o atalho preferido por quem não quer perder dias contornando o pico.
-**Aparência:** Faixa estreita de seixos claros presa entre barranco íngreme e queda funda cheia de névoa branca.
-**Fonte:** lor/set4/04MT001
+**Autoridade:** Batedores das vilas altas cravam bandeirinha vermelha e cortam a passagem quando o cascalho começa a escorrer.
+**Economia:** Guia pago para desviar de rachadura, picareta curta de ferro e aluguel de mula com casco acostumado à pedra.
+**Conflito atual:** Qualquer rajada mais forte solta laje ladeira abaixo e bota o viajante entre esperar parado ou pular correndo.
+**História:** Esse atalho no flanco de Monte Targon nas Ilhas do Céu já derrubou mais bornal de comida que pirata distraído. Mesmo assim, segue lotado de gente sem paciência para dar a volta comprida pelo lado liso.
+**Aparência:** Corredor fino de pedrisco branco espremido entre um paredão de corte reto e um buraco coberto de névoa.
+**Fonte:** criação do jogo
 
 ## RUN-MON-escadas-espiraladas — Escadas Espiraladas
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Vigiadores voluntários varrem o gelo dos degraus e cobram silêncio perto das curvas fechadas.
-**Economia:** Postos minúsculos de chá quente, bastões de apoio entalhados e conserto de botas gastas.
-**Conflito atual:** Filas apertadas se formam quando o nevoeiro desce e impede grupos de cruzar ao mesmo tempo.
-**História:** Esculpidas em volta de uma agulha vertical de Monte Targon nas Ilhas do Céu, as voltas parecem nunca acabar na subida. Peregrinos deixam fitas amarradas no corrimão para provar que passaram pelo trecho.
-**Aparência:** Caracol de pedra alva rodeando um pilar rochoso, com fitas batendo soltas acima do mar de nuvens.
-**Fonte:** lor/set4/04MT009
+**Autoridade:** Voluntários da vila varrem a geada dos degraus e mandam calar a boca perto das curvas mais apertadas.
+**Economia:** Barraca miúda de chá de casca, cajado entalhado em madeira dura e remendo rápido de sola de bota.
+**Conflito atual:** Quando o nevoeiro encosta na parede, ninguém enxerga quem vem descendo e a fila trava inteira na curva.
+**História:** Talhadas em volta de uma agulha seca de Monte Targon nas Ilhas do Céu, essas voltas fazem a panturrilha chorar antes da metade. Todo viajante amarra uma fita no corrimão só para mostrar que chegou ali sem cair.
+**Aparência:** Espiral de laje alva abraçando um pilar de rocha, cheia de fitas desbotadas batendo no vento sobre as nuvens.
+**Fonte:** criação do jogo
 
 ## RUN-MON-pico-pontestrelado — Pico Pontestrelado
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Observadores do céu mantêm lunetas de latão trancadas e controlam o acesso à pedra central.
-**Economia:** Registro de datas claras de navegação, cartas de vento alto e venda de pequenos prismas de vidro.
-**Conflito atual:** Astrônomos discutem o desvio das constelações sobre a costa enquanto vigias temem maus presságios.
-**História:** Ponta seca de Monte Targon nas Ilhas do Céu onde a visibilidade supera qualquer farol costeiro, o pico guia tanto peregrinos quanto pilotos de altura. Poucos conseguem dormir ali devido ao brilho constante no horizonte.
-**Aparência:** Agulha fina de granito claro cercada por suportes de bronze e ventania limpa sem sinal de chuva.
-**Fonte:** lor/set4/04MT010
+**Autoridade:** Vigiadores do céu guardam lunetas de latão sob chave e só liberam a pedra do meio para quem anota vento.
+**Economia:** Tábua de dias claros para subir vela, mapa de corrente alta e vidrinho de prisma vendido caro.
+**Conflito atual:** Os astrônomos batem boca por causa de estrela fora do ponto enquanto os rondas temem má notícia no mar.
+**História:** A ponta seca de Monte Targon nas Ilhas do Céu enxerga mais longe que qualquer farol de porto e ajuda tanto caminhante quanto piloto de altura. Quase ninguém dorme ali em cima porque o céu brilha forte demais.
+**Aparência:** Ponta fina de granito claro espetada em suportes de bronze, varrida por vento limpo que não traz chuva.
+**Fonte:** criação do jogo
 
 ## RUN-MON-olho-dos-ra-horak — Olho dos Ra-Horak
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Guerreiros solares da ordem guardam o pátio armado e exigem juramento antes de revelar a passagem.
-**Economia:** Treino de escudo, polimento de bronze dourado e provisões secas para vigílias de altitude.
-**Conflito atual:** A desconfiança contra invasores lunares transforma qualquer passo fora da linha num alarme imediato.
-**História:** Posto elevado de vigilância de Monte Targon nas Ilhas do Céu, o mirante domina duas curvas inteiras da encosta. Seus guardas ficam em pé imóvel durante horas, esperando apenas o reflexo metálico de uma espada inimiga.
-**Aparência:** Torre baixa de pedra dourada aberta para o abismo, ornamentada com discos de sol polidos pelo vento.
-**Fonte:** lor/set4/04MT014
+**Autoridade:** Guerreiros de escudo polido seguram o pátio de lança atravessada e cobram juramento antes de apontar a escada.
+**Economia:** Aula seca de escudo, pasta de areia fina para lustrar bronze e farnel salgado para guarda de altitude.
+**Conflito atual:** A paranoia contra batedores noturnos transforma qualquer bota arrastada fora da fila em toque de alarme.
+**História:** Posto alto de vigia em Monte Targon nas Ilhas do Céu, o mirante alcança duas curvas inteiras da ladeira num piscar de olho. A sentinela vira estátua durante horas esperando o clarão metálico de lâmina inimiga.
+**Aparência:** Torre baixa de pedra dourada aberta direto para a queda, cheia de discos de bronze lustrado pelo vento.
+**Fonte:** criação do jogo
 
 ## RUN-MON-poleiro-do-dragao — Poleiro do Dragão
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Nenhum mercador ocupa a borda; apenas rastreadores corajosos medem marcas de garra antes de recuar.
-**Economia:** Venda esporádica de escamas soltas achadas na encosta e escolta para estudiosos cautelosos.
-**Conflito atual:** Nuvens quentes sobem do vale e anunciam retorno de predadores alados para o ninho antigo.
-**História:** Salto rochoso exposto nas alturas de Monte Targon nas Ilhas do Céu, o platô guarda pedras arranhadas e ossadas antigas. Viajantes olham para o céu duas vezes antes de abrir qualquer embrulho brilhante ali.
-**Aparência:** Cornija larga de rocha escura queimada pelo sol, marcas profundas no piso e vento quente girando em círculos.
-**Fonte:** lor/set6/06MT039
+**Autoridade:** Nenhum mascate estica lona ali; só rastreador teimoso mede risco de garra na pedra antes de descer correndo.
+**Economia:** Alguma escama caída achada no barranco e escolta bem paga para curioso que não quer virar almoço.
+**Conflito atual:** Bafo quente subindo da grota avisa que bichos de asa larga voltaram para ajeitar ninho velho.
+**História:** Saliência aberta no alto de Monte Targon nas Ilhas do Céu, a cornija junta pedra riscada e osso branco demais. Quem passa por ali guarda moeda e fivela no bolso para não chamar olho alado.
+**Aparência:** Borda larga de rocha escura queimada pelo sol, sulcos fundos no piso e ar quente rodando devagar.
+**Fonte:** criação do jogo
 
 ## RUN-MON-vortice-mistico — Vórtice Místico
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Eremitas e leitores de nuvem marcam a borda com pedras vermelhas para ninguém cruzar desavisado.
-**Economia:** Pequena venda de mapas de corrente aérea e cordas pesadas para ancoragem de emergência.
-**Conflito atual:** A corrente circular muda de direção de repente e empurra barcos leves para longe do cais seguro.
-**História:** Redemoinho silencioso formado entre os desfiladeiros altos de Monte Targon nas Ilhas do Céu, o ponto virou referência de cautela para toda navegação aérea. Quem domina o giro economiza dias de subida.
-**Aparência:** Funil transparente de nuvens rodando devagar acima de um círculo de rochas gastas pelo atrito constante.
-**Fonte:** lor/set6/06MT047
+**Autoridade:** Eremitas e leitores de nuvem cercam o vão com pedra pintada de vermelho para ninguém avançar de olho fechado.
+**Economia:** Rascunho de corrente de ar e cabo grosso vendido para ancorar casco aéreo em emergência.
+**Conflito atual:** O giro muda de lado sem avisar e joga botes leves para bem longe do porto de cima.
+**História:** Nascido entre dois paredões de Monte Targon nas Ilhas do Céu, esse redemoinho de ar vira lição cara para piloto apressado. Quem acerta o tempo da volta corta dias inteiros na subida.
+**Aparência:** Funil claro de nuvens rodando sem pressa em cima de um círculo de lajes lisas de tanto atrito.
+**Fonte:** criação do jogo
 
 ## RUN-MON-anfitriao-das-escamas-de-nevoa — Anfitrião das Escamas de Névoa
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · tier: A-S · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Cronistas antigos e guardas de mosteiro preservam as placas gravadas e acalmam discussões de peregrinos.
-**Economia:** Encontros perto do braseiro, cópia de lendas marítimas, troca de cartas de vento e venda de incenso seco.
-**Conflito atual:** Cada aldeia vizinha narra um desfecho diferente para o dragão de bruma entalhado na pedra central.
-**História:** Santuário de memória de Monte Targon nas Ilhas do Céu, o monumento guarda avisos sobre criaturas de névoa que vigiam as nuvens baixas. Viajantes param diante das escamas talhadas antes de se lançar às rotas altas.
-**Aparência:** Arco de pedra clara com escamas esculpidas em relevo, coberto de fitas desfiadas e úmido pela bruma constante.
-**Fonte:** lor/set9/09MT002
+**Autoridade:** Cronistas de idade e guardas do abrigo cuidam das placas talhadas e separam briga de viajante teimoso.
+**Economia:** Roda de conversa perto do fogareiro, cópia de relato de maré, troca de carta de vento e resina seca.
+**Conflito atual:** Cada aldeia vizinha inventa um final diferente para a serpente de bruma desenhada na laje do meio.
+**História:** Parada de memória em Monte Targon nas Ilhas do Céu, o arco lembra bichos de neblina que rondam as nuvens baixas. Quem pretende atravessar rota alta para aqui antes de esticar corda.
+**Aparência:** Arco de pedra alva coberto de escamas em relevo, cheio de pano fiapado e molhado de sereno.
+**Fonte:** criação do jogo
 
-**Subcultura:** Monte Targon — Relatos de Nuvem e Guardiões do Pico
-**Clima:** Brisa fria e fina ao entardecer, bancos parados de névoa clara e céu aberto acima da crista
-**Vizinhos e rotas:** Liga as trilhas altas de Nascente Estelar aos mirantes que vigiam as rotas das Ilhas do Céu
-**Rivalidades:** Cronistas de mosteiro disputam com guias da encosta qual versão da criatura avisa bom tempo ou tormenta
+**Subcultura:** Monte Targon — Histórias de Nuvem e Guardiões do Pico
+**Clima:** Brisa fria e cortante no fim da tarde, nuvem baixa parada no piso e céu liso por cima da crista
+**Vizinhos e rotas:** Costura as subidas de Nascente Estelar aos mirantes que vigiam os caminhos das Ilhas do Céu
+**Rivalidades:** Escribas do abrigo brigam com guias da encosta sobre se o bicho entalhado anuncia bonança ou temporal
 
 ## COR-ZNP-triangulo-florian — Triângulo Florian (Mar da Névoa Muda)
 `mar: Grand Line · cultura: Corsários (One Piece) · zona: Zona Perigosa · tier: SS · coleção: CORSARIOS_ZONAS`

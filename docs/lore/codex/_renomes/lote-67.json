@@ -129,6 +129,143 @@
       "nome": "Arcos do Pano Esfiapado",
       "trocar": [],
       "antigo": "O Templo Velado"
+    },
+    "RUN-MON-trilha-do-desabamento": {
+      "nome": "Atalho do Seixo Solto",
+      "trocar": [],
+      "antigo": "Trilha do Desabamento"
+    },
+    "RUN-MON-escadas-espiraladas": {
+      "nome": "Caracol da Agulha Alva",
+      "trocar": [],
+      "antigo": "Escadas Espiraladas"
+    },
+    "RUN-MON-pico-pontestrelado": {
+      "nome": "Espeto do Sextante",
+      "trocar": [],
+      "antigo": "Pico Pontestrelado"
+    },
+    "RUN-MON-olho-dos-ra-horak": {
+      "nome": "Mirante dos Discos de Bronze",
+      "trocar": [
+        "Ra-Horak"
+      ],
+      "antigo": "Olho dos Ra-Horak"
+    },
+    "RUN-MON-poleiro-do-dragao": {
+      "nome": "Cornija das Garras Queimadas",
+      "trocar": [],
+      "antigo": "Poleiro do Dragão"
+    },
+    "RUN-MON-vortice-mistico": {
+      "nome": "Roda-Vento do Desfiladeiro",
+      "trocar": [],
+      "antigo": "Vórtice Místico"
+    },
+    "RUN-MON-anfitriao-das-escamas-de-nevoa": {
+      "nome": "Arco do Peixe-Bruma",
+      "trocar": [],
+      "antigo": "Anfitrião das Escamas de Névoa"
+    },
+    "RUN-ILH-ixaocan-cidadela-de-ixtal": {
+      "nome": "Cidadela das Calhas Verdes",
+      "trocar": [],
+      "antigo": "Ixaocan (Cidadela de Ixtal)"
+    },
+    "RUN-ILH-selvas-elementais-de-ixtal": {
+      "nome": "Matas do Chão Vivo",
+      "trocar": [],
+      "antigo": "Selvas Elementais de Ixtal"
+    },
+    "RUN-ILH-muralha-de-jade": {
+      "nome": "Comporta de Cipó e Pedra",
+      "trocar": [],
+      "antigo": "Muralha de Jade"
+    },
+    "RUN-ILH-aldeia-de-kumungu": {
+      "nome": "Palafitas do Bambu Rouco",
+      "trocar": [
+        "Kumungu"
+      ],
+      "antigo": "Aldeia de Kumungu"
+    },
+    "RUN-ILH-belzhun": {
+      "nome": "Docas de Âmbar e Areia",
+      "trocar": [
+        "Bel'Zhun"
+      ],
+      "antigo": "Bel'Zhun"
+    },
+    "RUN-ILH-nashramae": {
+      "nome": "Porto das Ânforas",
+      "trocar": [
+        "Nashramae"
+      ],
+      "antigo": "Nashramae"
+    },
+    "RUN-ILH-portos-do-deserto-exterior": {
+      "nome": "Ancoradouros da Areia Seca",
+      "trocar": [],
+      "antigo": "Portos do Deserto Exterior"
+    },
+    "RUN-ILH-oasis-de-kalduga": {
+      "nome": "Poços do Barro Frio",
+      "trocar": [
+        "Kalduga"
+      ],
+      "antigo": "Oásis de Kalduga"
+    },
+    "RUN-ILH-plato-do-progresso-piltover": {
+      "nome": "Terraços de Latão e Vidro",
+      "trocar": [],
+      "antigo": "Platô do Progresso (Piltover)"
+    },
+    "RUN-ILH-ponte-do-sol": {
+      "nome": "Ponte dos Arcos Rebitados",
+      "trocar": [],
+      "antigo": "Ponte do Sol"
+    },
+    "RUN-ILH-academia-e-bairros-altos-de-piltover": {
+      "nome": "Colégio das Cúpulas Claras",
+      "trocar": [],
+      "antigo": "Academia e Bairros Altos de Piltover"
+    },
+    "RUN-ILH-fendas-baixas-de-zaun": {
+      "nome": "Becos do Vapor Verde",
+      "trocar": [],
+      "antigo": "Fendas Baixas de Zaun"
+    },
+    "RUN-ILH-calcadao-do-sumidouro": {
+      "nome": "Feira das Lonas Molhadas",
+      "trocar": [],
+      "antigo": "Calçadão do Sumidouro"
+    },
+    "RUN-ILH-galerias-quimtec": {
+      "nome": "Porões das Bombonas",
+      "trocar": [],
+      "antigo": "Galerias Quimtec"
+    },
+    "RUN-ILH-grande-cidade-de-demacia": {
+      "nome": "Muralha do Trigo Branco",
+      "trocar": [],
+      "antigo": "Grande Cidade de Demacia"
+    },
+    "RUN-ILH-porto-de-prata": {
+      "nome": "Bacia da Vela Alva",
+      "trocar": [],
+      "antigo": "Porto de Prata"
+    },
+    "RUN-ILH-alta-prata": {
+      "nome": "Vila dos Moinhos Azuis",
+      "trocar": [],
+      "antigo": "Alta Prata"
+    },
+    "RUN-ILH-fossbarrow": {
+      "nome": "Cerca dos Sinos de Beiral",
+      "trocar": [
+        "Fossbarrow"
+      ],
+      "antigo": "Fossbarrow"
     }
   }
 }

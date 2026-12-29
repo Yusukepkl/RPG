@@ -3329,93 +3329,93 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 
 ## RUN-ILH-plato-do-progresso-piltover — Platô do Progresso (Piltover)
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · tier: C-B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Casas mercantes reúnem votos no conselho enquanto os Guardiões patrulham os portões de bronze.
-**Economia:** Comércio de cristais Hextec, lentes marítimas, registro de patentes e alfaiataria de alto custo.
-**Conflito atual:** Encomendas exigem mais cristais por estação, empurrando dívidas e protestos para os bairros abaixo do canal.
-**História:** Talhado sobre falésias claras voltadas para o West Blue, o platô virou vitrine das oficinas de Piltover. Galeões chegam todos os dias carregando vidro e minério, mas raramente perguntam quem escavou as fendas de baixo.
-**Aparência:** Terraços alvos ligados por viadutos de latão polido, vitrais amplos e céu limpo sobre o canal azul.
-**Fonte:** universe/piltover
+**Autoridade:** Casas ricas acertam voto no conselho enquanto guardas fardados batem bota nos portões de bronze.
+**Economia:** Venda de cristais de carga fina, lente de mira naval, carimbo de invenção e roupa sob medida de preço salgado.
+**Conflito atual:** Encomenda nova pede mais minério a cada estação, jogando dívida e greve para as oficinas lá embaixo do canal.
+**História:** Recortado em falésia branca virada para o West Blue, o platô virou vitrine das casas de engenho de Piltover. Galeões encostam todo dia trazendo vidro e liga metálica, mas quase ninguém desce para ver quem furou a rocha de baixo.
+**Aparência:** Patamares alvos costurados por pontes de latão polido, janelão de vidro largo e céu liso acima do canal.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-ponte-do-sol — Ponte do Sol
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · tier: C · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Esquadrões dos Guardiões de Piltover controlam guaritas, balanças e a passagem sobre os arcos.
-**Economia:** Pedágio de vagões, relógios de bolso vendidos nas arcadas e escolta armada entre os dois lados.
-**Conflito atual:** Sempre que uma barricada trava a revista noturna, manifestantes respondem com gritos e bombas de fumaça.
-**História:** A travessia erguida para unir o comércio rico de Piltover às oficinas de baixo acabou virando fronteira visível no West Blue. Metade dos boatos entre clãs nasce na fila comprida sob os lampiões de gás.
-**Aparência:** Vão largo de ferro rebitado e placas de vidro onde carruagens cruzam acima da névoa cinza do canal.
-**Fonte:** universe/piltover
+**Autoridade:** Esquadrões fardados de Piltover controlam guarita, balança de carga e passagem sobre os arcos.
+**Economia:** Taxa de carroça, relógio de bolso vendido nas arcadas e escolta armada para quem cruza de um lado ao outro.
+**Conflito atual:** Toda vez que uma corrente trava a revista da noite, a fila vira gritaria e bomba de fumaça.
+**História:** Feita para ligar os escritórios ricos de Piltover às forjas de baixo, a ponte virou divisa visível no West Blue. Boa parte da intriga entre famílias nasce esperando liberação debaixo do lampião de gás.
+**Aparência:** Vão comprido de ferro rebitado e chapa de vidro onde carroças cruzam acima do vapor cinza do canal.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-academia-e-bairros-altos-de-piltover — Academia e Bairros Altos de Piltover
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · tier: D-C · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Reitores exigentes e mecenas das casas Ferros e Kiramman aprovam bolsas, oficinas e selos de saída.
-**Economia:** Projetos de relojoaria naval, tratados encadernados em couro e consultoria paga por armadores.
-**Conflito atual:** Protótipos guardados em cofres fechados desaparecem durante a madrugada e reaparecem desmontados nas docas baixas.
-**História:** Reunindo escolas de engenharia e mansões antigas acima do cais de Piltover, o bairro molda boa parte dos instrumentos usados no West Blue. Até aprendiz recém-chegado descobre cedo que um carimbo de família pesa mais que boa ideia.
-**Aparência:** Cúpulas douradas de latão, sebes aparadas com régua e salões altos cheios de pranchetas e globos de cobre.
-**Fonte:** universe/piltover
+**Autoridade:** Reitores chatos e padrinhos de casas antigas liberam bolsa, bancada e selo de viagem.
+**Economia:** Projeto de relógio naval, livro grosso de capa de couro e parecer técnico cobrado caro de armador.
+**Conflito atual:** Aparelho trancado em cofre some de madrugada e aparece em peça solta nos becos do cais de baixo.
+**História:** Misturando escola de engenho e sobrado velho acima do porto de Piltover, o bairro produz metade das bússolas boas do West Blue. Aprendiz novo aprende na primeira semana que sobrenome com brasão fala mais alto que rascunho genial.
+**Aparência:** Cúpulas amarelas de latão, arbusto cortado no esquadro e salas altas lotadas de mesa de desenho e globo de cobre.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-fendas-baixas-de-zaun — Fendas Baixas de Zaun
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · tier: D-B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Quimibarões cobram tributo de calçada enquanto chefes de vizinhança garantem água e conserto em cada beco.
-**Economia:** Triagem de sucata naval, oficina de próteses mecânicas, tonéis de vapor verde e boticas populares.
-**Conflito atual:** Moradores enfrentam cobradores armados sempre que o preço do ar filtrado sobe depois de um acidente químico.
-**História:** Cavadas sob a sombra direta das pontes ricas, as fendas de Zaun abrigam os operários que mantêm o West Blue em movimento. Aqui ninguém desperdiça mola, válvula ou parafuso quebrado jogado da parte alta.
-**Aparência:** Paredões úmidos forrados de passarelas oxidadas, elevadores de corrente e canos de cobre assobiando vapor.
-**Fonte:** universe/zaun
+**Autoridade:** Donos de indústria pesada cobram taxa de esquina enquanto líderes de beco seguram água e conserto.
+**Economia:** Escolha de sucata de convés, oficina de braço mecânico, barril de vapor verde e botica barata.
+**Conflito atual:** Morador encara cobrador armado sempre que o preço do ar limpo dispara depois de vazamento na tubulação.
+**História:** Cavadas debaixo da sombra das pontes caras, as galerias de Zaun juntam quem mantém o West Blue girando sem ganhar placa. Ali não se joga fora mola frouxa, parafuso torto nem lata amassada caída da parte alta.
+**Aparência:** Paredões pingando óleo com passarelas enferrujadas, elevador de corrente e cano de cobre assobiando fumaça.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-calcadao-do-sumidouro — Calçadão do Sumidouro
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · tier: C · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Vendedores de viela, cirurgiões clandestinos e vigias de telhado dividem a ordem por quarteirão.
-**Economia:** Bazar de engrenagens usadas, bebidas ácidas de barril, máscaras de pano grosso e troca de recados.
-**Conflito atual:** Bandos jovens disputam cada escadaria contra cobradores enviados pelos barões da indústria baixa.
-**História:** A rua coberta cresceu como feira permanente nos túneis úmidos de Zaun, recebendo desertores e inventores rejeitados no West Blue. Quem perde dinheiro lá em cima encontra aqui tanto peça rara quanto problema rápido.
-**Aparência:** Corredor coberto por lonas remendadas, clarões verdes em vidros grossos e transeuntes de lenço atado no rosto.
-**Fonte:** universe/zaun
+**Autoridade:** Banca de viela, curandeiro sem diploma e vigia de telhado dividem a paz por quarteirão.
+**Economia:** Feira de engrenagem velha, pinga azeda em tonel, lenço grosso de filtro e troca discreta de recado.
+**Conflito atual:** Turmas novas disputam cada lance de escada contra os cobradores das fábricas de baixo.
+**História:** O corredor coberto virou mercado sem hora para fechar nos túneis úmidos de Zaun, recebendo desertor e inventor barrado no West Blue. Quem torrou o último níquel na parte alta acha aqui peça boa ou confusão barata.
+**Aparência:** Beco tampado por lona remendada, brilho verde dentro de vidro grosso e gente de pano amarrado na boca.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-galerias-quimtec — Galerias Quimtec
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Seguranças particulares trancam as comportas dos laboratórios mantidos pelos barões químicos.
-**Economia:** Refino de reagentes pesados, envase de tanques pressurizados e encomendas discretas de gás naval.
-**Conflito atual:** Vazamentos finos sob os dutos principais espalham tosse e ferrugem pelos porões mais fundos do bairro.
-**História:** Escavadas na rocha escura abaixo do porto de Zaun, as galerias abastecem motores e oficinas clandestinas em todo o West Blue. Poucos trabalhadores sabem o destino final das bombonas seladas que partem na madrugada.
-**Aparência:** Galerias abobadadas cheias de cilindros borbulhantes, manômetros trincados e chaminés despejando neblina amarga.
-**Fonte:** universe/zaun
+**Autoridade:** Seguranças pagos por fora trancam as comportas das caldeiras mantidas pelos donos das fábricas.
+**Economia:** Refino de ácido grosso, carga de cilindro com pressão e encomenda discreta de gás para briga de bordo.
+**Conflito atual:** Furo fino em cano mestre espalha tosse seca e ferrugem pelos porões mais fundos do bairro.
+**História:** Abertas na pedra escura embaixo das docas de Zaun, essas galerias abastecem motores e forjas escondidas por todo o West Blue. Quase nenhum peão sabe onde vão abrir os tonéis lacrados que saem de madrugada.
+**Aparência:** Salões em arco lotados de cilindro borbulhante, relógio de pressão trincado e chaminé cuspindo névoa azeda.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-grande-cidade-de-demacia — Grande Cidade de Demacia
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · tier: C-B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** A Coroa e o conselho das Casas Nobres mantêm leis rígidas sobre armas, estrangeiros e ofícios.
-**Economia:** Aço claro forjado a carvão limpo, colheitas de trigo, selos em pergaminho e blocos de petricita.
-**Conflito atual:** A desconfiança contra magia oculta transforma qualquer boato de faísca num inquérito dentro dos muros.
-**História:** Capital branca de Demacia nas costas firmes do West Blue, a cidade foi levantada sobre pedra que abafa encantos. Seu povo se orgulha de disciplina e pátios varridos, mesmo quando a tensão racha famílias por dentro.
-**Aparência:** Muralhas alvas muito altas, avenidas retas de mármore claro e estátuas polidas sob sol limpo e vento firme.
-**Fonte:** universe/demacia
+**Autoridade:** O trono e a mesa das casas nobres impõem regra dura sobre espada, forasteiro e trabalho de rua.
+**Economia:** Aço claro batido em carvão limpo, saca de trigo, carta selada em cera e pedra branca que trava feitiço.
+**Conflito atual:** O medo de magia escondida faz qualquer estalo de faísca virar interrogatório na praça.
+**História:** Praça branca de Demacia nas costas sólidas do West Blue, ela cresceu sobre pedreira famosa por abafar encanto. Os moradores se gabam de ordem e rua varrida, mesmo com briga velha rachando família atrás da cortina.
+**Aparência:** Muralha alva bem alta, rua reta de pedra clara e estátua lustrada debaixo de sol limpo e vento certo.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-porto-de-prata — Porto de Prata
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · tier: D-C · coleção: RUNETERRA_ILHAS`
-**Autoridade:** O Almirantado demaciano inspeciona manifestos, sela porões e autoriza quem ancora na bacia.
-**Economia:** Estaleiros de casco branco, embarque de sacas de grão, velame naval e taxas de vistoria marítima.
-**Conflito atual:** Patrulhas dobram as rondas no quebra-mar atrás de conjuradores fugidos que tentam embarcar escondidos.
-**História:** Principal porta marítima de Demacia no West Blue, o porto mistura orgulho militar com comércio de mantimentos. Marinheiros forasteiros elogiam a limpeza das docas, mas raramente alongam a conversa perto da guarda.
-**Aparência:** Cais pavimentado de pedra clara, farol estreito e filas de estandartes azuis estalando juntos na brisa.
-**Fonte:** universe/demacia
+**Autoridade:** A capitania local confere cada manifesto, lacra porão e define qual bandeira pode jogar ferro na bacia.
+**Economia:** Estaleiro de casco pintado de branco, embarque de grão seco, pano de vela naval e taxa de inspeção.
+**Conflito atual:** A guarda aperta a ronda no quebra-mar procurando conjurador foragido escondido em carga de farinha.
+**História:** Principal saída marítima de Demacia no West Blue, o porto junta disciplina de quartel com venda de comida seca. Marinheiro de fora elogia cais lavado, mas evita puxar assunto perto de sentinela armado.
+**Aparência:** Píer de pedra limpa, farol esguio e fila de bandeiras azuis batendo juntas na mesma direção.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-alta-prata — Alta Prata
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · tier: C · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Senhores regionais e oficiais da guarnição administram estradas, celeiros e rondas de campo.
-**Economia:** Fardos de lã lavada, lingotes de minério claro, farinha de trigo e armaduras leves para escoltas.
-**Conflito atual:** Saqueadores montados atacam carroças noturnas nos desvios entre as colinas antes do sino bater.
-**História:** Plantada nos platôs altos de Demacia, a vila fortificada abastece as muralhas costeiras do West Blue com comida e recrutas. As tabernas locais fecham cedo porque nenhum oficial aceita porta aberta após o toque.
-**Aparência:** Cidadela baixa de telhas azuis cercada por campos abertos, moinhos girando devagar e marcos de estrada bem cuidados.
-**Fonte:** universe/demacia
+**Autoridade:** Senhores de terra e oficiais da guarnição cuidam de estrada, paiol e ronda de campo.
+**Economia:** Fardo de lã lavada, barra de ferro claro, saca de farinha e cota leve para escolta.
+**Conflito atual:** Bando a cavalo ataca carroça na madrugada nos desvios de morro antes do sino da vigia tocar.
+**História:** Fixada nas colinas altas de Demacia, a cidadela segura as costas do West Blue mandando pão e recruta para o litoral. As bodegas fecham cedo porque capitão nenhum tolera caneca na mesa depois do apito.
+**Aparência:** Vila cercada de telhado azul, campo aberto em volta, moinho girando devagar e marco de estrada pintado.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-fossbarrow — Fossbarrow
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · tier: C · coleção: RUNETERRA_ILHAS`
-**Autoridade:** O conselho da vila divide a vigia com batedores da Vanguarda destacados para a região.
-**Economia:** Extração de pedra calcária, vigas de carvalho seco e conserto de ferraduras e arreios de viagem.
-**Conflito atual:** Barulhos secos saem da mata rala ao anoitecer e deixam cavalos agitados diante dos estábulos trancados.
-**História:** Pequena praça murada nos limites internos de Demacia, Fossbarrow aprendeu a desconfiar do silêncio fora da cerca. Suas famílias guardam sinos em cada travessa para acordar vizinhos quando algo estranho cruza o pasto.
-**Aparência:** Casas agrupadas de alvenaria cinza, ruas estreitas de laje torta e campainhas de bronze penduradas nos beirais.
-**Fonte:** universe/demacia
+**Autoridade:** Os moradores do conselho dividem o posto com patrulheiros de capa azul mandados pela capital.
+**Economia:** Corte de pedra calcária, viga seca de carvalho e oficina de ferradura e arreio de viagem.
+**Conflito atual:** Estalos secos vêm da mata baixa quando escurece e deixam cavalo relinchando atrás da porta trancada.
+**História:** Pequena praça de muro baixo na beira de Demacia, este canto aprendeu cedo a desconfiar de mata muda demais. Cada casa pendura sino de bronze no beiral para acordar a rua inteira se coisa estranha cruzar o pasto.
+**Aparência:** Casinhas de pedra cinza coladas umas nas outras, viela torta de laje e campainha de metal em todo telhado.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-bosques-de-petricita — Bosques de Petricita
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · tier: C-B · coleção: RUNETERRA_ILHAS`
