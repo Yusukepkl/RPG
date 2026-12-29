@@ -32,12 +32,12 @@ opcionais de `combat.fight`.
 
 ## Tasks
 
-- [ ] **1. Regras (02).** `BATTLE_GROUNDS`, `BATTLE_SKIES`, `battleSkies(kind, phase)`, `battleMods(groundId, skies)`, `FOE_STYLES`, `FOE_WEAK_POINTS`,
+- [x] **1. Regras (02).** `BATTLE_GROUNDS`, `BATTLE_SKIES`, `battleSkies(kind, phase)`, `battleMods(groundId, skies)`, `FOE_STYLES`, `FOE_WEAK_POINTS`,
   `BATTLE_GOALS`, `foeNerve(facts)`, `roundSpeed(facts)`, `habitMult(n)`, `breathMult(stamina)`; `tryChance`/`talkChance` viram `tryForce`/`talkForce`
   contra `COMBAT_ROUND.needs`; tipos `combat_guard`, `combat_watch`, `combat_goal`.
-- [ ] **2. Rodada (11).** `resolveTurn` aceita `strikeMult` e `extraBreath`; `battleSetting(foeId)`; `exchange` com fila de turnos, guarda, fôlego,
+- [x] **2. Rodada (11).** `resolveTurn` aceita `strikeMult` e `extraBreath`; `battleSetting(foeId)`; `exchange` com fila de turnos, guarda, fôlego,
   hábito, observar, objetivos, moral, reforço, marcas. ML-01 a ML-10.
-- [ ] **3. Cena (07).** Escolhas novas, frase livre, prosa que cabe em cada lugar, cena final. ML-11, ML-12, ML-13.
-- [ ] **4. Tela (08).** Placar com ordem, lugar e tempo, fôlego, guarda, objetivo, leitura; escolhas de apoio dobradas; marcas no topo da cena.
-- [ ] **5. Navegador.** Uma luta por melhoria em 390 x 844, com captura em `production/qa/evidence/`.
-- [ ] **6. Registro.** ADR, GDD, CHANGELOG, PROGRESSO, hashes, `npm test`, tipos, build, PR.
+- [x] **3. Cena (07).** Escolhas novas, frase livre, prosa que cabe em cada lugar, cena final. ML-11, ML-12, ML-13.
+- [x] **4. Tela (08).** Placar com ordem, lugar e tempo, fôlego, guarda, objetivo, leitura; escolhas de apoio dobradas; marcas no topo da cena.
+- [x] **5. Navegador.** Uma luta por melhoria em 390 x 844, com captura em `production/qa/evidence/`.
+- [x] **6. Registro.** ADR, GDD, CHANGELOG, PROGRESSO, hashes, `npm test`, tipos, build, PR.
