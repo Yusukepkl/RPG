@@ -1,0 +1,466 @@
+[
+  {
+    "id": "bst-02",
+    "nome": "Enguia-Sino de Recife",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/enguia-sino-de-recife.webp"
+  },
+  {
+    "id": "bst-04",
+    "nome": "Baleia de Cinza Quente",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/baleia-de-cinza-quente.webp"
+  },
+  {
+    "id": "bst-06",
+    "nome": "Raia-Vela da Estratosfera",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/raia-vela-da-estratosfera.webp"
+  },
+  {
+    "id": "bst-08",
+    "nome": "Megalodonte de Âncora",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/megalodonte-de-ancora.webp"
+  },
+  {
+    "id": "bst-10",
+    "nome": "Colosso do Moinho de Sal",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/colosso-do-moinho-de-sal.webp"
+  },
+  {
+    "id": "bst-12",
+    "nome": "Noiva de Salmoura",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/noiva-de-salmoura.webp"
+  },
+  {
+    "id": "bst-14",
+    "nome": "Vigia sem Rosto do Farol",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/vigia-sem-rosto-do-farol.webp"
+  },
+  {
+    "id": "bst-16",
+    "nome": "Mariposa das Dívidas",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/mariposa-das-dividas.webp"
+  },
+  {
+    "id": "bst-18",
+    "nome": "Procissão de Lanternas Vazias",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/procissao-de-lanternas-vazias.webp"
+  },
+  {
+    "id": "bst-20",
+    "nome": "Coro dos Afogados do Limiar",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/coro-dos-afogados-do-limiar.webp"
+  },
+  {
+    "id": "bst-22",
+    "nome": "Camaleão de Mercúrio",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/camaleao-de-mercurio.webp"
+  },
+  {
+    "id": "bst-24",
+    "nome": "Urso de Osso Espelho",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/urso-de-osso-espelho.webp"
+  },
+  {
+    "id": "bst-26",
+    "nome": "Vespa-Agulha de Cobalto",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/vespa-agulha-de-cobalto.webp"
+  },
+  {
+    "id": "bst-28",
+    "nome": "Cervo da Aurora Fria",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/cervo-da-aurora-fria.webp"
+  },
+  {
+    "id": "bst-30",
+    "nome": "Anomalia de Pulso Zero",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/anomalia-de-pulso-zero.webp"
+  },
+  {
+    "id": "bst-32",
+    "nome": "Corvo-Escriba de Ferro",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/corvo-escriba-de-ferro.webp"
+  },
+  {
+    "id": "bst-34",
+    "nome": "Salamandra do Grimório Queimado",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/salamandra-do-grimorio-queimado.webp"
+  },
+  {
+    "id": "bst-36",
+    "nome": "Lobo-Tinta de Duas Caudas",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/lobo-tinta-de-duas-caudas.webp"
+  },
+  {
+    "id": "bst-38",
+    "nome": "Besouro-Escudo Dourado",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/besouro-escudo-dourado.webp"
+  },
+  {
+    "id": "bst-40",
+    "nome": "Fênix de Papel Cinzento",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/fenix-de-papel-cinzento.webp"
+  },
+  {
+    "id": "bst-42",
+    "nome": "Drone-Bússola de Maré",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/drone-bussola-de-mare.webp"
+  },
+  {
+    "id": "bst-45",
+    "nome": "Aranha de Cabos Solares",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/aranha-de-cabos-solares.webp"
+  },
+  {
+    "id": "bst-47",
+    "nome": "Kraken de Engrenagens",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/kraken-de-engrenagens.webp"
+  },
+  {
+    "id": "bst-49",
+    "nome": "Guardião da Manopla",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/guardiao-da-manopla.webp"
+  },
+  {
+    "id": "bst-52",
+    "nome": "Caronte de Correntes",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/caronte-de-correntes.webp"
+  },
+  {
+    "id": "bst-54",
+    "nome": "Corvo das Sete Batidas",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/corvo-das-sete-batidas.webp"
+  },
+  {
+    "id": "bst-56",
+    "nome": "Escorpião de Fumaça",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/escorpiao-de-fumaca.webp"
+  },
+  {
+    "id": "bst-58",
+    "nome": "Hiena de Brasa Fria",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/hiena-de-brasa-fria.webp"
+  },
+  {
+    "id": "bst-60",
+    "nome": "Sombra do Portal Fechado",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/sombra-do-portal-fechado.webp"
+  },
+  {
+    "id": "bst-01",
+    "nome": "Leviatã de Maré Alta",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/leviata-de-mare-alta.webp"
+  },
+  {
+    "id": "bst-03",
+    "nome": "Caranguejo-Bastião",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/caranguejo-bastiao.webp"
+  },
+  {
+    "id": "bst-05",
+    "nome": "Serpente de Vidro Salino",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/serpente-de-vidro-salino.webp"
+  },
+  {
+    "id": "bst-07",
+    "nome": "Tartaruga-Relicário",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/tartaruga-relicario.webp"
+  },
+  {
+    "id": "bst-09",
+    "nome": "Polvo Cartógrafo",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/polvo-cartografo.webp"
+  },
+  {
+    "id": "bst-11",
+    "nome": "Espírito Amaldiçoado de Cais",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/espirito-amaldicoado-de-cais.webp"
+  },
+  {
+    "id": "bst-13",
+    "nome": "Cão de Névoa Negra",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/cao-de-nevoa-negra.webp"
+  },
+  {
+    "id": "bst-15",
+    "nome": "Lamento do Porão Selado",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/lamento-do-porao-selado.webp"
+  },
+  {
+    "id": "bst-17",
+    "nome": "Espectro da Lâmina Partida",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/espectro-da-lamina-partida.webp"
+  },
+  {
+    "id": "bst-19",
+    "nome": "Bicho-de-Sombra da Cisterna",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/bicho-de-sombra-da-cisterna.webp"
+  },
+  {
+    "id": "bst-21",
+    "nome": "Lobo Voltaico da Fenda",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/lobo-voltaico-da-fenda.webp"
+  },
+  {
+    "id": "bst-23",
+    "nome": "Falcão de Dupla Íris",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/falcao-de-dupla-iris.webp"
+  },
+  {
+    "id": "bst-25",
+    "nome": "Sanguessuga de Fôlego",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/sanguessuga-de-folego.webp"
+  },
+  {
+    "id": "bst-27",
+    "nome": "Mantis-Espelho de Doca",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/mantis-espelho-de-doca.webp"
+  },
+  {
+    "id": "bst-29",
+    "nome": "Gorila-Sísmico de Ilha",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/gorila-sismico-de-ilha.webp"
+  },
+  {
+    "id": "bst-31",
+    "nome": "Tigre de Pergaminho",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/tigre-de-pergaminho.webp"
+  },
+  {
+    "id": "bst-33",
+    "nome": "Sapo-Fornalha das Nascentes",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/sapo-fornalha-das-nascentes.webp"
+  },
+  {
+    "id": "bst-35",
+    "nome": "Grou de Papel Cortante",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/grou-de-papel-cortante.webp"
+  },
+  {
+    "id": "bst-37",
+    "nome": "Serpente-Runa de Pedra",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/serpente-runa-de-pedra.webp"
+  },
+  {
+    "id": "bst-39",
+    "nome": "Oni de Névoa Vermelha",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/oni-de-nevoa-vermelha.webp"
+  },
+  {
+    "id": "bst-41",
+    "nome": "Autômato de Vigia do Cais",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/automato-de-vigia-do-cais.webp"
+  },
+  {
+    "id": "bst-44",
+    "nome": "Peão de Ferro-Vazio",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/peao-de-ferro-vazio.webp"
+  },
+  {
+    "id": "bst-46",
+    "nome": "Câmara Errante de Eco",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/camara-errante-de-eco.webp"
+  },
+  {
+    "id": "bst-48",
+    "nome": "Sonda do Sol Submerso",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/sonda-do-sol-submerso.webp"
+  },
+  {
+    "id": "bst-51",
+    "nome": "Cinzal do Limiar",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/cinzal-do-limiar.webp"
+  },
+  {
+    "id": "bst-53",
+    "nome": "Salamandra de Obsidiana",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/salamandra-de-obsidiana.webp"
+  },
+  {
+    "id": "bst-55",
+    "nome": "Arauto da Maré Carmesim",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/arauto-da-mare-carmesim.webp"
+  },
+  {
+    "id": "bst-57",
+    "nome": "Sino Vivente de GL-013",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/sino-vivente-de-gl-013.webp"
+  },
+  {
+    "id": "bst-59",
+    "nome": "Tecelão de Votos",
+    "tipo": "criatura",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/criaturas/tecelao-de-votos.webp"
+  }
+]

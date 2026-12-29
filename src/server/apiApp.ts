@@ -8,9 +8,9 @@ import {
   NARRATIVE_MODEL,
   generateAiNarration,
   isGeminiConfigured,
-} from './narrativeService';
-import { isOwnComputer } from './antigravityImages';
-import { generateIllustration, getIllustrationStatus } from './illustrationService';
+} from './narrativeService.js';
+import { isOwnComputer } from './antigravityImages.js';
+import { generateIllustration, getIllustrationStatus } from './illustrationService.js';
 
 const MAX_CACHE_ENTRIES = 160;
 const MAX_TEXT_LENGTH = 800;

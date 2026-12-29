@@ -108,7 +108,7 @@ await t('LUT-04 a vitória aparece na prosa e no título, e o vencido sai da rua
   assert.ok(r.me > 0 && r.me < 90, 'a vitória custa: ' + r.me);
 });
 
-await t('LUT-05 cair custa dinheiro, horas e uma lesão curta, e o jogo segue', () => {
+await t('LUT-05 cair custa dinheiro, horas e uma ferida que dura, e o jogo segue', () => {
   const sb = boot('luta');
   const r = run(sb, `(() => { const b = T.boss(); state.meta.berries = 10000; T.hp('PLAYER'); state.enginesV6.combat.actorVitals.PLAYER.hp = 2;
     const h0 = state.worldDay * 24 + UVP_CLOCK.getMinute() / 60; const s = T.hit(b); const h1 = state.worldDay * 24 + UVP_CLOCK.getMinute() / 60;
@@ -120,7 +120,7 @@ await t('LUT-05 cair custa dinheiro, horas e uma lesão curta, e o jogo segue', 
   assert.ok(r.inj.length && r.inj.every(p => !p));
   assert.ok(/Rui Maré cai/.test(r.title));
   assert.ok(r.opts > 1 && r.c.captainHp > 1);
-  assert.ok(r.lost.some(n => /3\.000 B\$/.test(n)), r.lost.join(' | '));
+  assert.ok(r.lost.some(n => /4\.000 B\$/.test(n)), r.lost.join(' | '));
   assert.equal(r.poor.berries, 0);
   assert.equal(r.poor.fallen.berriesLost, 0);
 });
@@ -402,6 +402,22 @@ if (wantsBrowser) {
         const quote = eng.repairQuote(); eng.repairPart('hull');
         return { player, master, paid: 900000 - state.meta.berries === quote.cost, gain: state.enginesV6.craft.wear.hull - 40 === quote.gain }; })()`);
       assert.deepEqual(r, { player: { ending: false, force: false }, master: { ending: true, force: true }, paid: true, gain: true });
+    });
+
+    await t('TEL-08 o mapa no celular: tocar no mar mostra a regra, a ilha longe dá a próxima parada, e zarpar sai pela rota escolhida', async () => {
+      await page.openGame();
+      const r = await page.eval(`(async () => {
+        const wait = () => new Promise(ok => setTimeout(ok, 150)); const q = (s) => document.querySelector('#atlas-svg-map-card ' + s); const tap = async (s) => { q(s).dispatchEvent(new MouseEvent('click', { bubbles: true })); await wait(); };
+        state.meta.shipName = 'Gaivota'; state.meta.berries = 900000; state.logPose = 'Log Pose'; state.enginesV6.craft.wear.hull = 100; setCurrentIsland('GL-345'); jumpToTab('mundo'); renderMundo(); await wait();
+        const zones = document.querySelectorAll('#atlas-svg-map-card [data-mregion]').length;
+        await tap('[data-mregion="Ilha dos Homens-Peixe"]'); const rule = q('#map-region').innerText;
+        pickOnMap('GL-010'); renderMundo(); await wait(); const block = q('#map-block').dataset.block; const noSail = !q('#map-sail');
+        await tap('[data-next-stop]'); await tap('[data-route="contorno"]'); const target = atlasSvgState.selectedCode; const wide = document.documentElement.scrollWidth;
+        const small = [...document.querySelectorAll('#atlas-svg-map-card svg text')].map(x => x.getBoundingClientRect().height).filter(h => h && h < 11).length;
+        await tap('#map-sail'); const vg = UVP_VOYAGE_ENGINE.getState().active;
+        return { zones, rule: /revestid/.test(rule) && /Falta: Revestimento do casco/.test(rule), block, noSail, route: vg && vg.route, same: vg && vg.toCode === target, sea: Boolean(q('#map-sea-day')), wide, small };
+      })()`);
+      assert.deepEqual(r, { zones: 10, rule: true, block: 'NEEDLE_FAR', noSail: true, route: 'contorno', same: true, sea: true, wide: 390, small: 0 });
     });
 
     await t('ENC-01 a leitura da enciclopédia só é baixada quando se abre, e a falha oferece tentar de novo', async () => {

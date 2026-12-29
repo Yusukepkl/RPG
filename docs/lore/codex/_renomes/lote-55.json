@@ -1,0 +1,205 @@
+{
+  "lote": 55,
+  "nomes": {
+    "RUN-CRT-mercador-clandestino": {
+      "nome": "Estêvão Tranca-Fardo",
+      "trocar": []
+    },
+    "RUN-CRT-xerife-lariette-rose": {
+      "nome": "Alcaide Benedita Ferraz",
+      "trocar": ["Lariette Rose", "Lariette"]
+    },
+    "RUN-CRT-narval-dourado": {
+      "nome": "Espora-de-Cobre",
+      "trocar": []
+    },
+    "RUN-CRT-zap-nadajato": {
+      "nome": "Sarapó-Estalo",
+      "trocar": []
+    },
+    "RUN-CRT-cacadores-de-peixe-jaula": {
+      "nome": "Dupla do Covo Pesado",
+      "trocar": []
+    },
+    "RUN-CRT-artilharia-cascuda": {
+      "nome": "Guaiamu-Obus",
+      "trocar": []
+    },
+    "RUN-CRT-catadores-de-refugo": {
+      "nome": "Pivetes da Vazante",
+      "trocar": []
+    },
+    "RUN-CRT-solista-serena": {
+      "nome": "Nadir da Rabeca Mansa",
+      "trocar": []
+    },
+    "RUN-CRT-capataz-farpada": {
+      "nome": "Encarregada Zilda do Turno",
+      "trocar": []
+    },
+    "RUN-CRT-mergulhador-evasivo": {
+      "nome": "Cícero Quilha-Funda",
+      "trocar": []
+    },
+    "RUN-CRT-carniceiro-farpado": {
+      "nome": "Moisés Serra-Osso",
+      "trocar": []
+    },
+    "RUN-CRT-corsaria-atiradora": {
+      "nome": "Pina Pavio-Curto",
+      "trocar": []
+    },
+    "RUN-CRT-navegadora-nativa": {
+      "nome": "Dona Cida da Ressaca",
+      "trocar": []
+    },
+    "RUN-CRT-texurso-leal": {
+      "nome": "Graxaim-de-Mochila",
+      "trocar": []
+    },
+    "RUN-CRT-guardiao-da-presa-verde": {
+      "nome": "Gervásio Trilha-Firme",
+      "trocar": []
+    },
+    "RUN-CRT-companheiro-chifrideo": {
+      "nome": "Casco-Seco da Serra",
+      "trocar": []
+    },
+    "RUN-CRT-guarda-grisalho": {
+      "nome": "Tadeu Barba-de-Musgo",
+      "trocar": []
+    },
+    "RUN-CRT-genevieve-cordielmo": {
+      "nome": "Inês Carvalheira",
+      "trocar": ["Cordielmo", "Genevieve"]
+    },
+    "RUN-CRT-guerreira-incandescente": {
+      "nome": "Dagna Sem-Manto",
+      "trocar": []
+    },
+    "RUN-CRT-ursine-caminhalma": {
+      "nome": "Halvar da Serra Cinza",
+      "trocar": []
+    },
+    "RUN-CRT-guerreira-impiedosa": {
+      "nome": "Marga Quebra-Proa",
+      "trocar": []
+    },
+    "RUN-CRT-a-colmilhadora": {
+      "nome": "Bocarra da Serra",
+      "trocar": ["Colmilhadora"]
+    },
+    "RUN-CRT-guerreira-lupina": {
+      "nome": "Mila Assobio-Fino",
+      "trocar": []
+    },
+    "RUN-CRT-garras-do-dragao": {
+      "nome": "Palma de Bambu",
+      "trocar": []
+    },
+    "RUN-CRT-escamas-do-dragao": {
+      "nome": "Dorso de Basalto",
+      "trocar": []
+    },
+    "RUN-CRT-olho-do-dragao": {
+      "nome": "Vista de Maré",
+      "trocar": []
+    },
+    "RUN-CRT-chifres-do-dragao": {
+      "nome": "Bastão de Cedro",
+      "trocar": []
+    },
+    "RUN-CRT-o-leviata": {
+      "nome": "O Quebra-Cais",
+      "trocar": []
+    },
+    "RUN-CRT-aurok-chifreluzente": {
+      "nome": "Tarsor Quebra-Tranca",
+      "trocar": ["Chifreluzente", "Aurok"]
+    },
+    "RUN-CRT-demolidora-imperial": {
+      "nome": "Dina Pólvora-Seca",
+      "trocar": []
+    },
+    "RUN-CRT-balista-de-ferro": {
+      "nome": "Bateria de Virolão",
+      "trocar": []
+    },
+    "RUN-CRT-devasta-cidades": {
+      "nome": "Carreta de Morteiro",
+      "trocar": []
+    },
+    "RUN-CRT-montapresa-encouracado": {
+      "nome": "Correio do Queixada",
+      "trocar": []
+    },
+    "RUN-CRT-mecanica-chefe-zevi": {
+      "nome": "Mestra Vera Pinho",
+      "trocar": ["Zevi"]
+    },
+    "RUN-CRT-vigias-da-ronda": {
+      "nome": "Rondantes da Ponte Leste",
+      "trocar": []
+    },
+    "RUN-CRT-investigadora-perspicaz": {
+      "nome": "Perita Júlia Barros",
+      "trocar": []
+    },
+    "RUN-CRT-investigador-veterano": {
+      "nome": "Bento Caieiras",
+      "trocar": []
+    },
+    "RUN-CRT-colecionador-da-nunclareira": {
+      "nome": "Ajunta-Tralha da Restinga",
+      "trocar": []
+    },
+    "RUN-CRT-videira-vigorosa": {
+      "nome": "Sarça do Trapiche",
+      "trocar": []
+    },
+    "RUN-CRT-defensora-arruinada": {
+      "nome": "Vigia sem Rendição",
+      "trocar": []
+    },
+    "RUN-CRT-florimorta-errante": {
+      "nome": "Erva-Chamariz",
+      "trocar": []
+    },
+    "RUN-CRT-sabichao": {
+      "nome": "Nunes do Ábaco Torto",
+      "trocar": []
+    },
+    "RUN-CRT-jack-o-vencedor": {
+      "nome": "Zeca Quebra-Queixo",
+      "trocar": []
+    },
+    "RUN-CRT-radivinha": {
+      "nome": "Cururu da Bacia",
+      "trocar": []
+    },
+    "RUN-CRT-senhor-resmunguejo": {
+      "nome": "Siri-Carranca",
+      "trocar": []
+    },
+    "RUN-CRT-bolheixe-ondulante": {
+      "nome": "Cospe-Sal do Tanque",
+      "trocar": []
+    },
+    "RUN-CRT-vigia-da-dracoguarda": {
+      "nome": "Atalaia da Crista",
+      "trocar": []
+    },
+    "RUN-CRT-capita-arrika": {
+      "nome": "Capitã Raquel Mendonça",
+      "trocar": ["Arrika"]
+    },
+    "RUN-CRT-pesquisador-academico": {
+      "nome": "Naturalista Celina Braga",
+      "trocar": []
+    },
+    "RUN-CRT-tenente-da-dracoguarda": {
+      "nome": "Tenente das Correntes",
+      "trocar": []
+    }
+  }
+}

@@ -14,6 +14,7 @@ export const ARCS_DRIVER = String.raw`(() => {
     const a1 = state.enginesV6.arc1;
     a1.status = 'concluido'; a1.completedDay = state.worldDay;
     state.meta.shipName = 'Maré Alta'; // o arco 1 termina com navio próprio
+    state.logPose = 'Log Pose'; // quem segue a Grand Line leva a agulha
     (p.crew === undefined ? ['combatente', 'navegador', 'medico'] : p.crew).forEach((c, i) => H.join(c, i));
     return st;
   };

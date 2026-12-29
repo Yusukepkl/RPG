@@ -150,8 +150,9 @@ const fakeServer = (plan) => page.eval(`(() => {
 async function fresh(plan, mode = 'auto') {
   await page.openGame();
   await page.eval(`(async () => { localStorage.clear(); const dbs = await indexedDB.databases(); await Promise.all(dbs.map(d => new Promise(done => { const q = indexedDB.deleteDatabase(d.name); q.onsuccess = q.onerror = q.onblocked = done; }))); })()`);
-  // O acervo do teste vale desde o primeiro script: o jogo pode pedir o índice antes do servidor falso entrar.
-  const early = await page.send('Page.addScriptToEvaluateOnNewDocument', { source: `(() => { const real = window.fetch.bind(window); const list = ${JSON.stringify(JSON.stringify(plan.acervo || []))}; window.fetch = (u, i) => (u === '/assets/img/indice.json' ? Promise.resolve(Response.json(JSON.parse(list))) : real(u, i)); })()` });
+  // O acervo e a resposta do servidor de imagens valem desde o primeiro script: o jogo pode perguntar
+  // antes do servidor falso entrar (aí o servidor local, sem chave, dizia "indisponível" e sumia o botão).
+  const early = await page.send('Page.addScriptToEvaluateOnNewDocument', { source: `(() => { const real = window.fetch.bind(window); const list = ${JSON.stringify(JSON.stringify(plan.acervo || []))}; const plan = JSON.parse(${JSON.stringify(JSON.stringify({ available: plan.available, reason: plan.reason, period: plan.period, remaining: plan.remaining, code: plan.code }))}); window.fetch = (u, i) => { if (u === '/assets/img/indice.json') return Promise.resolve(Response.json(JSON.parse(list))); if (u === '/api/ilustracao/status') { if (plan.code && ((i && i.headers) || {})['X-Codigo'] !== plan.code) return Promise.resolve(Response.json({ ok: true, available: false, reason: 'sem-codigo', period: 'mes', remaining: 0 })); return Promise.resolve(Response.json({ ok: true, available: plan.available !== false, reason: plan.reason || '', period: plan.period, dailyLimit: 20, remaining: plan.remaining ?? 20 })); } return real(u, i); }; })()` });
   await page.openGame();
   await page.send('Page.removeScriptToEvaluateOnNewDocument', { identifier: early.identifier });
   await fakeServer(plan);
@@ -353,6 +354,8 @@ try {
 
   await t('NAV-11 o selo "Gerar" cabe em uma linha até na miniatura menor', async () => {
     await fresh({}, 'toque');
+    // O códex pesado só baixa quando a tela pede: aqui ele chega antes, para as abas abrirem na mesma hora.
+    await page.eval("UVP_PACOTES.pedir('jutsus', 'lore')");
     const lines = await page.eval(`(() => { jumpToTab('codex'); document.querySelector('#tab-codex [data-hub-cat="bestiary"]').click();
       const s = getComputedStyle(document.querySelector('#tab-codex .ilu-botao'), '::after');
       return [s.content, s.whiteSpace]; })()`);
@@ -376,6 +379,37 @@ try {
     await page.eval(`(UVP_A11Y.setImageMode('nunca'), 1)`);
     assert.equal(await page.eval(`getComputedStyle(document.querySelector('#tab-jogar .ilu-chamar')).display`), 'none');
     await page.eval(`(UVP_A11Y.setImageMode('toque'), 1)`);
+    assert.deepEqual(page.exceptions, []);
+  });
+
+  await t('NAV-16 criatura, poder e bandeira mostram o acervo pelo código do códex; sem imagem, a silhueta', async () => {
+    const acervo = [
+      { kind: 'criatura', id: 'bst-02', name: 'Nome antigo da enguia', appearance: 'Corpo comprido.', src: '/assets/img/criaturas/enguia-sino-de-recife.webp' },
+      { kind: 'criatura', id: 'bst-01', name: 'Leviatã', appearance: '', src: null },
+      { kind: 'poder', id: 'ESTAGIOS-haki', name: 'Escada', appearance: '', src: '/assets/img/poderes/vontade-adormecida-a-vontade-de-lenda.webp' },
+      { kind: 'bandeira', id: 'TR-001', name: 'Outro nome', appearance: '', src: '/assets/img/poderes/voto-de-vida.webp' }
+    ];
+    const shown = (id) => `[...document.querySelectorAll('${id} img[data-ilu]')].map(i => [i.dataset.ilu.split(':')[0], i.getAttribute('src').startsWith('data:') ? 'silhueta' : i.getAttribute('src').split('/').pop()])`;
+    // A imagem só é procurada quando entra na área visível: a rolagem animada passaria por cima.
+    const see = (sel) => `(document.querySelector('${sel}').scrollIntoView({ behavior: 'instant', block: 'center' }), 1)`;
+    await fresh({ acervo, available: false }, 'toque');
+    await page.eval(`(selectedCrewSheetName = getAllSheetMembers()[0].name, jumpToTab('tripulacao'), 1)`);
+    await page.eval(see('#tab-tripulacao img[data-ilu^="poder:"]'));
+    await until(`${shown('#tab-tripulacao')}.some(x => x[1] === 'vontade-adormecida-a-vontade-de-lenda.webp')`, 'imagem da afinidade na ficha');
+    // O códex pesado só baixa quando a tela pede: aqui ele chega antes, para as abas abrirem na mesma hora.
+    await page.eval("UVP_PACOTES.pedir('jutsus', 'lore')");
+    await page.eval(`(jumpToTab('codex'), document.querySelector('#tab-codex [data-hub-cat="bestiary"], #tab-codex [data-hub-jump="bestiary"]').click(), 1)`);
+    await page.eval(see('#tab-codex img[data-ilu^="criatura:"]'));
+    await until(`${shown('#tab-codex')}.some(x => x[1] === 'enguia-sino-de-recife.webp')`, 'criatura no códex');
+    const beasts = await page.eval(shown('#tab-codex'));
+    assert.equal(beasts.length, 60);
+    assert.deepEqual(beasts.filter(x => x[1] !== 'enguia-sino-de-recife.webp').every(x => x[0] === 'criatura' && x[1] === 'silhueta'), true);
+    await page.eval(`(jumpToTab('mundo'), document.querySelectorAll('#tab-mundo details').forEach(d => { d.open = true; }), 1)`);
+    await page.eval(see('[data-cr="cr-001"] img'));
+    await until(`(() => { const i = document.querySelector('[data-cr="cr-001"] img[data-ilu^="bandeira:"]'); return i && i.getAttribute('src').endsWith('voto-de-vida.webp'); })()`, 'bandeira do bando');
+    assert.match(await page.eval(`document.querySelector('[data-cr="cr-002"] img[data-ilu^="bandeira:"]').getAttribute('src')`), /^data:image\/svg/);
+    await page.eval(`(document.querySelector('[data-cr="cr-001"]').click(), 1)`);
+    assert.equal(await page.eval(`document.querySelectorAll('#modal-overlay [data-ilu-abrir^="bandeira:"]').length`), 1);
     assert.deepEqual(page.exceptions, []);
   });
 
