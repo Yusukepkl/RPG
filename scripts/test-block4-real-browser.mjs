@@ -180,7 +180,7 @@ try {
 
   const bootInfo = await cdp.eval(`(() => ({
     ready: document.readyState,
-    scriptsCount: document.querySelectorAll('script[src^="/js/"]').length,
+    scriptsCount: document.querySelectorAll('script[src^="/js/"]:not([src^="/js/codex/"])').length,
     hasState: typeof state === 'object' && !!state && !!state.meta,
     locksCount: Object.keys((state && state.locks) || {}).length,
     agesLocked: typeof ensureTimeControl === 'function' ? ensureTimeControl().agesLocked : false,
@@ -211,6 +211,8 @@ try {
   // -----------------------------------------------------------------------
   // B4-03: Navegação real pelos pilares, segmentos de Mecânicas e Mesa Mestre
   // -----------------------------------------------------------------------
+  // O códex pesado só baixa quando a tela pede: aqui ele chega antes, para as abas abrirem na mesma hora.
+  await cdp.eval("UVP_PACOTES.pedir('jutsus', 'lore')");
   const navResult = await cdp.eval(`(() => {
     const playerTabs = ['jogar', 'missoes', 'mundo', 'tripulacao', 'codex', 'banco', 'local', 'mecanicas', 'dossie'];
     const tabStats = [];
