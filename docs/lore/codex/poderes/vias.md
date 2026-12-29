@@ -36,193 +36,193 @@
 
 ## VIA-CHK-FOGO — Natureza Fogo
 `coleção: POWER_PATHS`
-**Resumo:** O papel de teste queima na mão. Fôlego quente, pouca paciência e telhados chamuscados no treino.
-**Limite:** Chuva e mar aberto comem metade do calor.
-**Técnica 1 › Nota:** Uma baforada de cinza quente na altura dos olhos.
-**Técnica 2 › Nota:** Brasas pequenas que caem de vários lados.
+**Resumo:** O chakra sobe pela garganta quente feito caldeira de vapor. Quem nasce com esse calor seca a própria caneca só de segurar e vive chamuscando a barra da vela no treino.
+**Limite:** Aguaceiro grosso e vento molhado de alto-mar arrancam metade da força do fogo.
+**Técnica 1 › Nota:** Sopra uma nuvem baixa de cinza quente direto nos olhos do rival.
+**Técnica 2 › Nota:** Espalha fagulhas pequenas por vários ângulos para fechar a saída.
 <!-- dados: {"_col":"POWER_PATHS","_ord":4,"id":"VIA-CHK-FOGO","systemId":"chakra","name":"Natureza Fogo","rarity":"comum","element":"fogo","summary":"§Resumo","limit":"§Limite","uses":["CHK-03"],"techniques":[{"id":"CHK-20","name":"Cinza que Cega","stage":1,"cost":8,"kind":"controle","power":4,"note":"§Técnica 1 › Nota","status":"cego","element":"fogo"},{"id":"CHK-21","name":"Chuva de Brasas","stage":3,"cost":18,"kind":"ataque","power":21,"note":"§Técnica 2 › Nota","element":"fogo"},{"id":"CHK-22","name":"Fornalha Aberta","stage":5,"cost":32,"kind":"ataque","power":30,"note":"O sopro vira parede e a parede anda.","element":"fogo"}],"known":["CAN-ITACHI-UCHIHA","CAN-KONOHAMARU-SARUTOBI","CAN-JIRAIYA"]} -->
 
 ## VIA-CHK-VENTO — Natureza Vento
 `coleção: POWER_PATHS`
-**Resumo:** O papel parte ao meio. Quem tem vento corta sem encostar e aprende cedo a cuidar das velas dos outros.
-**Limite:** Rende pouco em lugar fechado e alimenta fogo inimigo.
-**Técnica 3 › Nota:** O ar gira até a madeira do cais soltar os pregos.
+**Resumo:** Sopro fino que corta barbante de estai sem encostar. No convés, quem domina o ar aprende rápido a não rasgar a vela do próprio barco quando espirra.
+**Limite:** Em porão fechado quase não respira, e ainda por cima assopra fogo alheio para ficar maior.
+**Técnica 3 › Nota:** Faz o ar rodar tão duro que os pregos rangem e pulam da madeira do cais.
 <!-- dados: {"_col":"POWER_PATHS","_ord":5,"id":"VIA-CHK-VENTO","systemId":"chakra","name":"Natureza Vento","rarity":"comum","element":"vento","summary":"§Resumo","limit":"§Limite","uses":["CHK-04"],"techniques":[{"id":"CHK-30","name":"Rajada Curta","stage":1,"cost":8,"kind":"controle","power":4,"note":"Um tapa de ar que tira o pé do chão.","status":"desequilibrado","element":"vento"},{"id":"CHK-31","name":"Foice sem Cabo","stage":4,"cost":24,"kind":"ataque","power":24,"note":"Um corte largo que só se vê na poeira.","element":"vento"},{"id":"CHK-32","name":"Olho do Tufão","stage":5,"cost":32,"kind":"ataque","power":30,"note":"§Técnica 3 › Nota","element":"vento"}],"known":["CAN-NARUTO-UZUMAKI"]} -->
 
 ## VIA-CHK-RAIO — Natureza Raio
 `coleção: POWER_PATHS`
-**Resumo:** O papel enruga. Mão que formiga, golpe curto e cheiro de chuva antes de ela chegar.
-**Limite:** Exige chegar perto; terra firme engole a descarga.
-**Técnica 1 › Nota:** Um choque leve que faz os dedos abrirem.
-**Técnica 3 › Nota:** A nuvem desce até a mão e de lá não volta.
+**Resumo:** Os pelos do braço levantam e cada ferragem solta estalo curto antes mesmo da briga começar. Gente de golpe ligeiro, cheiro de chuva parada e dedo inquieto.
+**Limite:** Exige colar perto do alvo; solo seco e espesso absorve a faísca inteira.
+**Técnica 1 › Nota:** Beliscão elétrico rápido que abre a mão do inimigo e solta a arma.
+**Técnica 3 › Nota:** Puxa a descarga do alto até o punho e solta de uma só vez, sem volta.
 <!-- dados: {"_col":"POWER_PATHS","_ord":6,"id":"VIA-CHK-RAIO","systemId":"chakra","name":"Natureza Raio","rarity":"comum","element":"raio","summary":"§Resumo","limit":"§Limite","uses":["CHK-07"],"techniques":[{"id":"CHK-40","name":"Formigueiro","stage":1,"cost":8,"kind":"controle","power":4,"note":"§Técnica 1 › Nota","status":"desarmado","element":"raio"},{"id":"CHK-41","name":"Agulha de Raio","stage":2,"cost":14,"kind":"ataque","power":16,"note":"Fio de luz da largura de um prego.","element":"raio"},{"id":"CHK-42","name":"Trovão Preso","stage":5,"cost":32,"kind":"ataque","power":30,"note":"§Técnica 3 › Nota","element":"raio"}],"known":["CAN-KAKASHI-HATAKE","CAN-SASUKE-UCHIHA"]} -->
 
 ## VIA-CHK-TERRA — Natureza Terra
 `coleção: POWER_PATHS`
-**Resumo:** O papel esfarela. Gente de pé plantado, que levanta parede antes de levantar a voz.
-**Limite:** Longe de chão firme, no convés ou em alto-mar, quase não tem o que erguer.
-**Técnica 1 › Nota:** Cola a sola no chão e aguenta o empurrão.
+**Resumo:** A palma endurece e a sola da bota cria raiz de pedra. Gente teimosa que ergue mureta antes de soltar palavra em discussão de porto.
+**Limite:** No tabuado de um navio ou sobre o mar aberto, falta chão grosso para moldar.
+**Técnica 1 › Nota:** Trava os calcanhares no piso para engolir empurrão sem recuar um palmo.
 <!-- dados: {"_col":"POWER_PATHS","_ord":7,"id":"VIA-CHK-TERRA","systemId":"chakra","name":"Natureza Terra","rarity":"comum","element":"terra","summary":"§Resumo","limit":"§Limite","uses":["CHK-05"],"techniques":[{"id":"CHK-50","name":"Pé de Pedra","stage":1,"cost":8,"kind":"defesa","power":6,"note":"§Técnica 1 › Nota","element":"terra"},{"id":"CHK-51","name":"Punho de Rochedo","stage":2,"cost":14,"kind":"ataque","power":16,"note":"O braço ganha casca de rocha.","element":"terra"},{"id":"CHK-52","name":"Boca da Terra","stage":3,"cost":20,"kind":"ataque","power":21,"note":"O chão se abre e fecha de uma vez.","element":"terra"},{"id":"CHK-53","name":"Serra que Anda","stage":5,"cost":32,"kind":"ataque","power":30,"note":"Um morro inteiro muda de lugar.","element":"terra"}],"known":["CAN-GAARA","CAN-OROCHIMARU"]} -->
 
 ## VIA-CHK-AGUA — Natureza Água
 `coleção: POWER_PATHS`
-**Resumo:** O papel fica úmido. No mar, quem tem água luta com o quintal inteiro a favor.
-**Limite:** Em terra seca precisa trazer a própria água.
-**Técnica 1 › Nota:** Some dentro de uma névoa que cheira a maré.
-**Técnica 2 › Nota:** Água de qualquer balde, com força de pedra.
+**Resumo:** A pele mantém frescor de maré e o ar ao redor junta gotas grossas. Em briga de bordo ou beira de cais, o oceano inteiro trabalha como reserva grátis.
+**Limite:** No sertão seco ou longe de qualquer bacia, precisa carregar o próprio odre.
+**Técnica 1 › Nota:** Levanta uma névoa salgada e baixa para sumir da vista por alguns segundos.
+**Técnica 2 › Nota:** Esguicha um punhado de balde com peso de pedregulho na cara do alvo.
 <!-- dados: {"_col":"POWER_PATHS","_ord":8,"id":"VIA-CHK-AGUA","systemId":"chakra","name":"Natureza Água","rarity":"comum","element":"agua","summary":"§Resumo","limit":"§Limite","uses":["CHK-06"],"techniques":[{"id":"CHK-60","name":"Névoa Baixa","stage":1,"cost":8,"kind":"mobilidade","power":0,"note":"§Técnica 1 › Nota","element":"agua"},{"id":"CHK-61","name":"Bala de Poça","stage":2,"cost":14,"kind":"ataque","power":16,"note":"§Técnica 2 › Nota","element":"agua"},{"id":"CHK-62","name":"Onda Chamada","stage":5,"cost":32,"kind":"ataque","power":30,"note":"O mar levanta um ombro e empurra.","element":"agua"}],"known":["CAN-ZABUZA-MOMOCHI","CAN-KISAME-HOSHIGAKI","CAN-IRUKA-UMINO"]} -->
 
 ## VIA-CHK-CURA-E-ILUSAO — Mão Fina
 `coleção: POWER_PATHS`
-**Resumo:** Controle em vez de força: fecha ferida, costura músculo e engana os olhos de quem encara demais.
-**Limite:** Dor de verdade ou um amigo atento quebram a ilusão.
-**Técnica 1 › Nota:** Chakra calmo sobre a ferida até o sangue parar.
-**Técnica 3 › Nota:** O alvo jura que a saída fica do outro lado.
-**Técnica 4 › Nota:** Dois dedos no ponto certo e o braço apaga.
-**Técnica 5 › Nota:** O corpo acredita no golpe que os olhos viram.
+**Resumo:** Mais jeito do que força bruta: fecha corte aberto, acerta músculo rasgado e planta engano fino nos olhos de quem demora demais encarando.
+**Limite:** Um beliscão forte, dor aguda ou um parceiro esperto cortando o foco desfaz a mentira.
+**Técnica 1 › Nota:** Passa o fluxo sereno sobre o talho até o sangue engrossar e estancar.
+**Técnica 3 › Nota:** Torce o senso de rumo até o alvo jurar que a rua abre para o lado errado.
+**Técnica 4 › Nota:** Dois dedos no nó exato do nervo e o braço inimigo cai mole.
+**Técnica 5 › Nota:** Engana a vista tão fundo que o próprio corpo reage à pancada falsa.
 <!-- dados: {"_col":"POWER_PATHS","_ord":9,"id":"VIA-CHK-CURA-E-ILUSAO","systemId":"chakra","name":"Mão Fina","rarity":"incomum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"CHK-70","name":"Palma Morna","stage":1,"cost":10,"kind":"cura","power":0,"note":"§Técnica 1 › Nota","heal":12},{"id":"CHK-71","name":"Dois Dedos no Pulso","stage":2,"cost":12,"kind":"ataque","power":15,"note":"Um toque leve, e a mão do outro dorme."},{"id":"CHK-72","name":"Rua Errada","stage":2,"cost":14,"kind":"controle","power":8,"note":"§Técnica 3 › Nota","status":"confuso"},{"id":"CHK-73","name":"Toque nos Nós","stage":3,"cost":18,"kind":"ataque","power":20,"note":"§Técnica 4 › Nota"},{"id":"CHK-74","name":"Teatro de Sombras","stage":5,"cost":30,"kind":"ataque","power":29,"note":"§Técnica 5 › Nota"}],"known":["CAN-HINATA-HYUGA","CAN-SHIKAMARU-NARA","NPC-003"]} -->
 
 ## VIA-CHK-PORTOES — Portões do Corpo
 `coleção: POWER_PATHS`
-**Resumo:** Sem elemento, sem selo, só corpo. Cada porta aberta solta uma força que o corpo guardava por bom motivo.
-**Limite:** Cada porta cobra em músculo; a última cobra a vida.
-**Técnica 1 › Nota:** Treinado tantas vezes que já não pede licença.
-**Técnica 2 › Nota:** O corpo esquece por um minuto que se cansa.
+**Resumo:** Nada de faísca nem truque de dedo: é osso, tendão e fôlego rasgados no limite. Cada trava solta libera a força que o corpo escondia para não se partir.
+**Limite:** Abrir cada freio rasga fibra e junta; soltar o último cobra a vida inteira sem recibo.
+**Técnica 1 › Nota:** Golpe repetido tanta vez no poste que já sai antes de o dono pensar.
+**Técnica 2 › Nota:** Desliga o freio do cansaço por um minuto e joga a dor para depois.
 <!-- dados: {"_col":"POWER_PATHS","_ord":10,"id":"VIA-CHK-PORTOES","systemId":"chakra","name":"Portões do Corpo","rarity":"rara","summary":"§Resumo","limit":"§Limite","uses":[],"without":["CHK-02","CHK-08"],"techniques":[{"id":"CHK-80","name":"Chute Baixo","stage":1,"cost":8,"kind":"ataque","power":12,"note":"§Técnica 1 › Nota"},{"id":"CHK-81","name":"Primeira Porta","stage":2,"cost":12,"kind":"suporte","power":0,"note":"§Técnica 2 › Nota","axesBoost":{"PD":1},"selfDamage":4},{"id":"CHK-82","name":"Queda do Pião","stage":3,"cost":20,"kind":"ataque","power":23,"note":"Agarra, gira e desce de cabeça.","selfDamage":4},{"id":"CHK-83","name":"Porta que Queima","stage":5,"cost":32,"kind":"ataque","power":32,"note":"O suor vira vapor e o ar estala.","selfDamage":10}],"known":["CAN-ROCK-LEE","CAN-MIGHT-GUY"]} -->
 
 ## VIA-CHK-LINHAGEM — Sangue de Clã
 `coleção: POWER_PATHS`
-**Resumo:** Duas naturezas que nasceram misturadas no mesmo sangue. Nos tempos de paz, os vizinhos trancam a porta.
-**Limite:** Chama caçador, e o corpo paga por cada uso longo.
-**Técnica 1 › Nota:** Água e vento viram gelo que devolve o golpe.
-**Técnica 2 › Nota:** Vê o fluxo no corpo do outro como quem vê rio.
+**Resumo:** Duas correntes naturais misturadas no mesmo berço, herança que nasce no sangue e nunca em cartilha. Quando as águas estão calmas, vizinho medroso fecha a janela.
+**Limite:** Atrai olheiro e caçador de recompensa, além de cobrar desgaste pesado em luta comprida.
+**Técnica 1 › Nota:** Junta frio e rajada em lâminas de geada que refletem e devolvem o impacto.
+**Técnica 2 › Nota:** Enxerga o correr do fluxo dentro do rival como se olhasse fundo de rio limpo.
 <!-- dados: {"_col":"POWER_PATHS","_ord":11,"id":"VIA-CHK-LINHAGEM","systemId":"chakra","name":"Sangue de Clã","rarity":"lendaria","element":"agua","summary":"§Resumo","limit":"§Limite","uses":["CHK-12"],"techniques":[{"id":"CHK-90","name":"Espelho de Geada","stage":3,"cost":20,"kind":"ataque","power":23,"note":"§Técnica 1 › Nota","element":"agua"},{"id":"CHK-91","name":"Olho Herdado","stage":4,"cost":20,"kind":"percepcao","power":0,"note":"§Técnica 2 › Nota"},{"id":"CHK-92","name":"Inverno Fechado","stage":5,"cost":32,"kind":"ataque","power":32,"note":"O cais congela de uma ponta à outra.","element":"agua"}],"known":["CAN-HAKU"]} -->
 
 ## VIA-JJK-PUNHO — Punho Amaldiçoado
 `coleção: POWER_PATHS`
-**Resumo:** Nasceu sem técnica própria e fez do corpo a ferramenta. É o caso da maioria, e muita maldição já se arrependeu de rir.
-**Técnica 2 › Nota:** Energia socada na pele até o golpe escorregar.
+**Resumo:** Quem não ganhou dom nenhum de família fez do próprio osso o instrumento. É a regra da maioria, e muita assombração já engoliu o riso ao levar esse soco.
+**Técnica 2 › Nota:** Soca a própria pele com energia firme até o corte inimigo resvalar.
 <!-- dados: {"_col":"POWER_PATHS","_ord":12,"id":"VIA-JJK-PUNHO","systemId":"energia_amaldicoada","name":"Punho Amaldiçoado","rarity":"comum","summary":"§Resumo","limit":"Só alcança o que o braço alcança.","uses":[],"techniques":[{"id":"JJK-20","name":"Punho Atrasado","stage":2,"cost":14,"kind":"ataque","power":17,"note":"O golpe chega e a energia chega depois."},{"id":"JJK-21","name":"Guarda Densa","stage":3,"cost":14,"kind":"defesa","power":12,"note":"§Técnica 2 › Nota"},{"id":"JJK-22","name":"Sequência sem Fôlego","stage":5,"cost":32,"kind":"ataque","power":29,"note":"Um lampejo chama o outro."}],"known":["CAN-YUJI-ITADORI","CAN-AKAZA","CAN-NEZUKO-KAMADO","CAN-NOSFERATU-ZODD"]} -->
 
 ## VIA-JJK-BARREIRA — Mestre de Barreiras
 `coleção: POWER_PATHS`
-**Resumo:** Cortina, selo e limite no chão. Quem levanta barreira escolhe quem entra e quem fica.
-**Limite:** Barreira pede preparo, e quem está dentro divide o risco.
-**Técnica 2 › Nota:** Papel em fila que explode um atrás do outro.
-**Técnica 3 › Nota:** Um círculo pequeno onde nenhuma regra alheia vale.
-**Técnica 4 › Nota:** As paredes invisíveis andam para dentro.
+**Resumo:** Linha de giz, cordão de selo e regra posta no tabuado. Quem fecha o pátio decide quem cruza o vão e quem espera do lado de fora.
+**Limite:** Montar cerca exige preparo e fôlego; ficar trancado dentro também prende quem ergueu.
+**Técnica 2 › Nota:** Tiras coladas em fila que estouram uma atrás da outra como pólvora seca.
+**Técnica 3 › Nota:** Anel miúdo ao redor dos pés onde nenhum feitiço alheio dita regra.
+**Técnica 4 › Nota:** As faces invisíveis apertam para o centro esmagando tudo que ficou dentro.
 <!-- dados: {"_col":"POWER_PATHS","_ord":13,"id":"VIA-JJK-BARREIRA","systemId":"energia_amaldicoada","name":"Mestre de Barreiras","rarity":"comum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"JJK-30","name":"Cortina Rasteira","stage":1,"cost":8,"kind":"mobilidade","power":0,"note":"A rua para de olhar para cá."},{"id":"JJK-31","name":"Parede de Talismãs","stage":2,"cost":14,"kind":"ataque","power":16,"note":"§Técnica 2 › Nota"},{"id":"JJK-32","name":"Domínio Simples","stage":3,"cost":16,"kind":"defesa","power":12,"note":"§Técnica 3 › Nota"},{"id":"JJK-33","name":"Caixa Fechada","stage":5,"cost":32,"kind":"ataque","power":28,"note":"§Técnica 4 › Nota"}],"known":["NPC-009","ANT-05"]} -->
 
 ## VIA-JJK-FERRAMENTA — Ferramenta Maldita
 `coleção: POWER_PATHS`
-**Resumo:** Lâmina, prego ou corrente que bebeu energia por anos. A arma lembra o que o dono esquece.
-**Limite:** Sem a arma na mão, sobra só meio feiticeiro.
-**Técnica 2 › Nota:** Risca no alvo o lugar onde ele vai quebrar.
+**Resumo:** Prego torto, facão ou corrente velha que absorveu rescaldo de energia por anos seguidos. O metal guarda rancor que o dono já esqueceu.
+**Limite:** Perdeu a peça na água ou deixou cair, vira só metade do combatente.
+**Técnica 2 › Nota:** Marca no alvo o risco fino onde a estrutura vai trincar no próximo choque.
 <!-- dados: {"_col":"POWER_PATHS","_ord":14,"id":"VIA-JJK-FERRAMENTA","systemId":"energia_amaldicoada","name":"Ferramenta Maldita","rarity":"comum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"JJK-40","name":"Prego Certeiro","stage":1,"cost":10,"kind":"ataque","power":12,"note":"Fino, torto e cheio de má vontade."},{"id":"JJK-41","name":"Ponto Fraco Marcado","stage":2,"cost":14,"kind":"ataque","power":17,"note":"§Técnica 2 › Nota"},{"id":"JJK-42","name":"Eco no Boneco","stage":4,"cost":22,"kind":"ataque","power":24,"note":"Fere um pedaço e o resto sente."},{"id":"JJK-43","name":"Arma Faminta","stage":5,"cost":32,"kind":"ataque","power":29,"note":"Solta tudo o que a lâmina guardou."}],"known":["CAN-NOBARA-KUGISAKI","CAN-KENTO-NANAMI"]} -->
 
 ## VIA-JJK-SOMBRAS — Sombras Servas
 `coleção: POWER_PATHS`
-**Resumo:** Bichos que moram na sombra do dono e só obedecem a quem já venceram. Cada um que cai não volta igual.
-**Limite:** Servo destruído some para sempre; no escuro total, a sombra se perde.
-**Técnica 1 › Nota:** Dentes que saem do chão ao lado do alvo.
-**Técnica 4 › Nota:** Todas as sombras do cais se levantam juntas.
+**Resumo:** Feras miúdas e grandes que vivem na mancha escura sob a sola do dono e só aceitam rédea depois de vencidas no braço. Bicho perdido não retorna do mesmo jeito.
+**Limite:** Cria abatida desaparece de vez; em breu completo sem luz nenhuma, a mancha se desfaz.
+**Técnica 1 › Nota:** Mandíbulas saem rente ao piso para morder o tornozelo do oponente.
+**Técnica 4 › Nota:** Todas as manchas do trapiche erguem juntas numa investida só.
 <!-- dados: {"_col":"POWER_PATHS","_ord":15,"id":"VIA-JJK-SOMBRAS","systemId":"energia_amaldicoada","name":"Sombras Servas","rarity":"incomum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"JJK-50","name":"Cão de Sombra","stage":1,"cost":10,"kind":"ataque","power":12,"note":"§Técnica 1 › Nota"},{"id":"JJK-51","name":"Mergulho na Sombra","stage":2,"cost":12,"kind":"mobilidade","power":0,"note":"Entra numa sombra e sai em outra."},{"id":"JJK-52","name":"Ave de Tempestade","stage":3,"cost":20,"kind":"ataque","power":22,"note":"Asa larga, trovão miúdo e muita pressa."},{"id":"JJK-53","name":"Manada sem Dono","stage":5,"cost":34,"kind":"ataque","power":30,"note":"§Técnica 4 › Nota"}],"known":["CAN-MEGUMI-FUSHIGURO","CAN-YUTA-OKKOTSU"]} -->
 
 ## VIA-JJK-INATA — Técnica Herdada
 `coleção: POWER_PATHS`
-**Resumo:** Um feitiço gravado no corpo antes do primeiro choro. As famílias grandes contam quantos ainda nascem com um.
-**Limite:** Só faz uma coisa, e quem descobre qual é já sabe como fugir.
+**Resumo:** Um truque pregado no sangue antes mesmo do primeiro choro no berço. Casas ricas de porto contam nos dedos quantos filhos ainda saem marcados com ele.
+**Limite:** Faz sempre a mesma coisa; adversário paciente que descobre a regra já sabe escapar.
 <!-- dados: {"_col":"POWER_PATHS","_ord":16,"id":"VIA-JJK-INATA","systemId":"energia_amaldicoada","name":"Técnica Herdada","rarity":"rara","summary":"§Resumo","limit":"§Limite","uses":["JJK-03","JJK-08"],"techniques":[{"id":"JJK-60","name":"Marca no Sangue","stage":1,"cost":10,"kind":"ataque","power":12,"note":"O feitiço acorda na ponta dos dedos."},{"id":"JJK-61","name":"Feitiço Virado do Avesso","stage":4,"cost":26,"kind":"ataque","power":25,"note":"A mesma técnica, com o sinal trocado."}],"known":["CAN-AOI-TODO","CAN-MAHITO","CAN-SATORU-GOJO","CAN-RYOMEN-SUKUNA","CAN-MUZAN-KIBUTSUJI"]} -->
 
 ## VIA-JJK-ENERGIA-ASPERA — Energia Áspera
 `coleção: POWER_PATHS`
-**Resumo:** A energia dele arranha. Nasce assim, sem escola nem explicação, e nenhuma guarda sabe onde segurar.
-**Limite:** Arranha o dono também: o corpo nunca descansa por inteiro.
-**Técnica 1 › Nota:** A guarda segura o punho, mas não a energia.
-**Técnica 2 › Nota:** A energia estala como corda molhada em poste.
+**Resumo:** A energia dessa gente rasga como areia grossa. Vem de fábrica, sem treino nem receita, e nenhuma defesa comum sabe encaixar a mão sem se cortar.
+**Limite:** Rala por dentro também: quem carrega isso raramente dorme uma noite limpa.
+**Técnica 1 › Nota:** A guarda segura o osso do soco, mas não segura o arranhão da energia.
+**Técnica 2 › Nota:** Estala alto igual corda encharcada batendo contra o mastro no temporal.
 <!-- dados: {"_col":"POWER_PATHS","_ord":17,"id":"VIA-JJK-ENERGIA-ASPERA","systemId":"energia_amaldicoada","name":"Energia Áspera","rarity":"lendaria","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"JJK-70","name":"Lixa","stage":3,"cost":20,"kind":"ataque","power":24,"note":"§Técnica 1 › Nota"},{"id":"JJK-71","name":"Faísca Suja","stage":5,"cost":34,"kind":"ataque","power":31,"note":"§Técnica 2 › Nota","selfDamage":6}],"known":[]} -->
 
 ## VIA-MAN-FOGO — Grimório de Fogo
 `coleção: POWER_PATHS`
-**Resumo:** Páginas que nunca esfriam. Quem carrega um aprende a não guardar o livro perto da vela mestra.
-**Limite:** Chuva grossa abafa; em porão fechado, queima o dono.
+**Resumo:** Folhas encardidas que esquentam a palma só de abrir o fecho. Dono experiente nunca larga o volume perto de barril de pólvora ou vela enrolada.
+**Limite:** Temporal forte abafa a brasa; dentro de porão trancado cozinha quem leu em voz alta.
 <!-- dados: {"_col":"POWER_PATHS","_ord":18,"id":"VIA-MAN-FOGO","systemId":"mana","name":"Grimório de Fogo","rarity":"comum","element":"fogo","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"MAN-20","name":"Página Acesa","stage":2,"cost":12,"kind":"ataque","power":16,"note":"A folha solta vira labareda no caminho.","element":"fogo"},{"id":"MAN-21","name":"Garra de Brasa","stage":3,"cost":18,"kind":"ataque","power":21,"note":"Fogo com forma de pata e peso de porta.","element":"fogo"},{"id":"MAN-22","name":"Leão de Fogo","stage":5,"cost":32,"kind":"ataque","power":30,"note":"O feitiço ruge antes de chegar.","element":"fogo"}],"known":["CAN-MAGNA-SWING","CAN-MEREOLEONA-VERMILLION"]} -->
 
 ## VIA-MAN-AGUA — Grimório de Água
 `coleção: POWER_PATHS`
-**Resumo:** Letras que escorrem e voltam para o lugar. No mar, o livro parece mais grosso.
-**Limite:** Perde força longe de água e no frio que congela a página.
-**Técnica 1 › Nota:** Uma esfera de água que engole o impacto.
-**Técnica 3 › Nota:** Vestida de mar, a onda bate junto com o braço.
+**Resumo:** Tinta que borra, escorre e torna ao mesmo traço. Em mar aberto ou cais alagado, o volume parece pesar o dobro e responder mais rápido.
+**Limite:** Perde vigor longe da maré e trava quando a geada endurece as páginas.
+**Técnica 1 › Nota:** Ergue um globo líquido na frente do peito que amortece o baque.
+**Técnica 3 › Nota:** Veste água em volta do ombro e dispara a onda junto com a pancada.
 <!-- dados: {"_col":"POWER_PATHS","_ord":19,"id":"VIA-MAN-AGUA","systemId":"mana","name":"Grimório de Água","rarity":"comum","element":"agua","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"MAN-30","name":"Bolha de Guarda","stage":1,"cost":8,"kind":"defesa","power":6,"note":"§Técnica 1 › Nota","element":"agua"},{"id":"MAN-31","name":"Lança de Correnteza","stage":3,"cost":18,"kind":"ataque","power":21,"note":"Água fina com pressa de rio.","element":"agua"},{"id":"MAN-32","name":"Armadura da Maré","stage":5,"cost":32,"kind":"ataque","power":29,"note":"§Técnica 3 › Nota","element":"agua"}],"known":["CAN-NOELLE-SILVA"]} -->
 
 ## VIA-MAN-VENTO — Grimório de Vento
 `coleção: POWER_PATHS`
-**Resumo:** O livro vira a página sozinho. Bom para velas, ruim para guardar segredo.
-**Limite:** Feitiço leve: precisa de muitos golpes para derrubar quem é pesado.
-**Técnica 3 › Nota:** Quatro linhas, quatro rajadas, e a última não rima.
+**Resumo:** O caderno vira as folhas por conta própria toda vez que há brecha na janela. Serve bem para encher vela cansada, mas entrega segredo ao vento.
+**Limite:** Cada golpe vem leve; precisa somar várias lufadas para tombar gente pesada.
+**Técnica 3 › Nota:** Quatro frases curtas, quatro cortes de ar, e o último fecha fora do ritmo.
 <!-- dados: {"_col":"POWER_PATHS","_ord":20,"id":"VIA-MAN-VENTO","systemId":"mana","name":"Grimório de Vento","rarity":"comum","element":"vento","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"MAN-40","name":"Passo de Pena","stage":1,"cost":8,"kind":"mobilidade","power":0,"note":"O vento segura o peso por um instante.","element":"vento"},{"id":"MAN-41","name":"Lâmina Crescente","stage":2,"cost":12,"kind":"ataque","power":16,"note":"Um arco de ar que assobia ao sair.","element":"vento"},{"id":"MAN-42","name":"Rajada em Verso","stage":3,"cost":18,"kind":"ataque","power":21,"note":"§Técnica 3 › Nota","element":"vento"},{"id":"MAN-43","name":"Tempestade em Página","stage":5,"cost":32,"kind":"ataque","power":30,"note":"O livro abre e o teto vai embora.","element":"vento"}],"known":["CAN-YUNO"]} -->
 
 ## VIA-MAN-TERRA — Grimório de Terra
 `coleção: POWER_PATHS`
-**Resumo:** Capa pesada, letra funda. O feitiço demora a sair e demora mais ainda a cair.
-**Limite:** Lento, e no convés quase não tem chão para chamar.
-**Técnica 3 › Nota:** Levanta a torre só para derrubar em cima.
+**Resumo:** Encadernação grossa de couro e letra cravada fundo. A mágica custa a levantar do chão, mas depois de solta quase nada segura a queda.
+**Limite:** Abertura lenta demais, e no meio do oceano quase não há solo firme para puxar.
+**Técnica 3 › Nota:** Sobe uma torre de cantaria apenas para tombá-la sobre o alvo.
 <!-- dados: {"_col":"POWER_PATHS","_ord":21,"id":"VIA-MAN-TERRA","systemId":"mana","name":"Grimório de Terra","rarity":"comum","element":"terra","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"MAN-50","name":"Muro de Horta","stage":1,"cost":8,"kind":"defesa","power":6,"note":"Terra batida que sobe até o peito.","element":"terra"},{"id":"MAN-51","name":"Mão de Barro","stage":3,"cost":18,"kind":"ataque","power":21,"note":"Uma mão do tamanho de um bote.","element":"terra"},{"id":"MAN-52","name":"Castelo que Cai","stage":5,"cost":32,"kind":"ataque","power":29,"note":"§Técnica 3 › Nota","element":"terra"}],"known":["CAN-CHARMY-PAPPITSON","NPC-007"]} -->
 
 ## VIA-MAN-RAIO — Grimório de Raio
 `coleção: POWER_PATHS`
-**Resumo:** O livro dá choque em quem não é o dono. O dono ri, e às vezes ri na hora errada.
-**Limite:** Gasta rápido e avisa de longe com o estalo.
-**Técnica 3 › Nota:** O raio cai do céu limpo, onde ninguém esperava.
+**Resumo:** A capa belisca os dedos de qualquer curioso que tentar espiar. O dono costuma rir antes do choque, muitas vezes no minuto mais imprudente.
+**Limite:** Queima a reserva em poucos estalos e denuncia a posição com barulho seco.
+**Técnica 3 › Nota:** Puxa uma chispa direta do céu aberto, onde ninguém armou guarda.
 <!-- dados: {"_col":"POWER_PATHS","_ord":22,"id":"VIA-MAN-RAIO","systemId":"mana","name":"Grimório de Raio","rarity":"incomum","element":"raio","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"MAN-60","name":"Bota de Faísca","stage":1,"cost":8,"kind":"mobilidade","power":0,"note":"O pé chega antes do barulho.","element":"raio"},{"id":"MAN-61","name":"Punho de Trovoada","stage":3,"cost":18,"kind":"ataque","power":22,"note":"Bate, estala e bate outra vez.","element":"raio"},{"id":"MAN-62","name":"Dia sem Nuvem","stage":5,"cost":32,"kind":"ataque","power":30,"note":"§Técnica 3 › Nota","element":"raio"}],"known":["CAN-LUCK-VOLTIA"]} -->
 
 ## VIA-MAN-ATRIBUTO-RARO — Página Rara
 `coleção: POWER_PATHS`
-**Resumo:** Luz, trevas, espaço, tempo ou fio: atributos que os reinos registram por nome e disputam por casamento.
-**Limite:** Ninguém para ensinar, e gente importante de olho no livro.
-**Técnica 1 › Nota:** Uma porta pequena entre dois lugares da mesma rua.
-**Técnica 2 › Nota:** A luz some da lâmina, e a lâmina some junto.
+**Resumo:** Clarão, breu, fenda no espaço, passo do relógio ou linha fina: ofícios fora da tabela que nobres arquivam em cartório e negociam em aliança de família.
+**Limite:** Falta tutor para explicar o básico, e toda casa poderosa espia de longe.
+**Técnica 1 › Nota:** Abre uma passagem estreita entre duas esquinas da mesma rua.
+**Técnica 2 › Nota:** O brilho foge do metal e a lâmina some junto aos olhos do alvo.
 <!-- dados: {"_col":"POWER_PATHS","_ord":23,"id":"VIA-MAN-ATRIBUTO-RARO","systemId":"mana","name":"Página Rara","rarity":"rara","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"MAN-70","name":"Dobra na Página","stage":2,"cost":14,"kind":"mobilidade","power":0,"note":"§Técnica 1 › Nota"},{"id":"MAN-71","name":"Corte Sem Reflexo","stage":3,"cost":20,"kind":"ataque","power":23,"note":"§Técnica 2 › Nota"},{"id":"MAN-72","name":"Instante Guardado","stage":4,"cost":24,"kind":"controle","power":12,"note":"Um segundo do alvo fica preso no papel.","status":"preso"},{"id":"MAN-73","name":"Capítulo Inteiro","stage":5,"cost":34,"kind":"ataque","power":31,"note":"O livro lê a si mesmo até o fim."}],"known":["CAN-FINRAL-ROULACASE","CAN-VANESSA-ENOTECA","CAN-YAMI-SUKEHIRO","CAN-JULIUS-NOVACHRONO"]} -->
 
 ## VIA-MAN-CINCO-FOLHAS — Cinco Folhas
 `coleção: POWER_PATHS`
-**Resumo:** Um livro preto, rasgado, que nenhuma torre quis entregar. Escolhe quem nasceu quase sem mana, e corta a de todos os outros.
-**Limite:** Não ajuda contra pedra, soco e aço; as páginas pesam mais a cada ano.
-**Técnica 1 › Nota:** Ferro velho que apaga o feitiço onde encosta.
+**Resumo:** Volume preto e roído pelo sal que colégio nenhum quis registrar. Escolhe justo quem nasceu seco de mana e apaga os feitiços alheios no encontro.
+**Limite:** Não para pedrada, muque ou aço puro; as folhas ficam mais pesadas com o tempo.
+**Técnica 1 › Nota:** Ferro fosco e feio que desmancha encanto onde o fio encosta.
 <!-- dados: {"_col":"POWER_PATHS","_ord":24,"id":"VIA-MAN-CINCO-FOLHAS","systemId":"mana","name":"Cinco Folhas","rarity":"lendaria","summary":"§Resumo","limit":"§Limite","uses":["MAN-08"],"techniques":[{"id":"MAN-80","name":"Lâmina sem Brilho","stage":3,"cost":18,"kind":"ataque","power":22,"note":"§Técnica 1 › Nota","nullifier":"anti_magia"},{"id":"MAN-81","name":"Página Preta","stage":5,"cost":32,"kind":"ataque","power":31,"note":"Nenhuma magia em volta continua acesa.","nullifier":"anti_magia"}],"known":["CAN-ASTA"]} -->
 
 ## VIA-REI-CORPO-A-CORPO — Lâmina de Combate
 `coleção: POWER_PATHS`
-**Resumo:** O espírito da espada só quer mais aço, mais peso, mais perto. Conversa pouco e gosta de quem não recua.
-**Limite:** Sem truque: contra quem luta de longe, tem de atravessar a distância no peito.
-**Técnica 2 › Nota:** A lâmina muda de forma no meio do corte.
-**Técnica 3 › Nota:** Quanto mais a luta dura, mais a espada pesa.
+**Resumo:** O gume pede apenas mais peso, mais proximidade e menos rodeio. Prefere dono teimoso que entra na linha da pancada sem encolher o ombro.
+**Limite:** Sem truque de distância: para pegar quem atira de longe, precisa cruzar o pátio no peito.
+**Técnica 2 › Nota:** O perfil da espada dobra no meio da descida para enganar a apara.
+**Técnica 3 › Nota:** A cada minuto de troca, o aço parece ganhar mais chumbo no golpe.
 <!-- dados: {"_col":"POWER_PATHS","_ord":25,"id":"VIA-REI-CORPO-A-CORPO","systemId":"reiatsu","name":"Lâmina de Combate","rarity":"comum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"REI-20","name":"Golpe de Peito Aberto","stage":2,"cost":14,"kind":"ataque","power":16,"note":"Troca guarda por peso."},{"id":"REI-21","name":"Fio Dobrado","stage":3,"cost":18,"kind":"ataque","power":21,"note":"§Técnica 2 › Nota"},{"id":"REI-22","name":"Sede de Aço","stage":4,"cost":26,"kind":"ataque","power":25,"note":"§Técnica 3 › Nota"}],"known":["CAN-IKKAKU-MADARAME","CAN-RENJI-ABARAI","CAN-KENPACHI-ZARAKI","CAN-BYAKUYA-KUCHIKI","ANT-04"]} -->
 
 ## VIA-REI-KIDO — Caminho do Kidō
 `coleção: POWER_PATHS`
-**Resumo:** Versos ditos sem gaguejar. Amarra, barreira e estouro, na ordem certa e com a voz firme.
-**Limite:** Verso cortado no meio volta contra quem recita.
-**Técnica 3 › Nota:** Uma coluna clara cai onde o dedo aponta.
-**Técnica 4 › Nota:** A última estrofe, que ninguém recita em casa.
+**Resumo:** Estrofes faladas em fôlego firme, sem engolir sílaba. Tranca, tapume e estouro saem na sequência exata ditada pela dicção de quem recita.
+**Limite:** Corte no meio da frase e o verso rebenta na garganta do próprio declamador.
+**Técnica 3 › Nota:** Um facho reto desaba do alto bem onde o indicador aponta.
+**Técnica 4 › Nota:** O fecho comprido que ninguém treina perto de casa ou barco de madeira.
 <!-- dados: {"_col":"POWER_PATHS","_ord":26,"id":"VIA-REI-KIDO","systemId":"reiatsu","name":"Caminho do Kidō","rarity":"comum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"REI-30","name":"Verso Curto","stage":1,"cost":10,"kind":"ataque","power":12,"note":"Uma faísca branca, dita quase sem voz."},{"id":"REI-31","name":"Verso de Remendo","stage":2,"cost":14,"kind":"cura","power":0,"note":"Luz verde que segura a carne no lugar.","heal":14},{"id":"REI-32","name":"Pilar de Luz","stage":4,"cost":24,"kind":"ataque","power":25,"note":"§Técnica 3 › Nota"},{"id":"REI-33","name":"Verso Sem Fim","stage":5,"cost":34,"kind":"ataque","power":31,"note":"§Técnica 4 › Nota"}],"known":["CAN-YORUICHI-SHIHOIN","CAN-ORIHIME-INOUE","CAN-KISUKE-URAHARA","NPC-008"]} -->
 
 ## VIA-REI-ELEMENTAL — Lâmina Elemental
 `coleção: POWER_PATHS`
-**Resumo:** A espada tem clima próprio. Uns ouvem brasa, outros ouvem neve, e o quarto inteiro sente a temperatura mudar.
-**Limite:** Depende do tempo e do lugar; o próprio frio ou calor castiga a mão.
-**Técnica 1 › Nota:** O corte deixa uma linha branca que não derrete.
-**Técnica 2 › Nota:** O tempo do cais obedece à espada por um golpe.
-**Técnica 3 › Nota:** Chama o espírito, e o mar em volta para.
+**Resumo:** O aço carrega o próprio tempo. Há lâmina que cheira a forja, lâmina que traz geada fina, e toda a cabine sente o ar esfriar ou abafar.
+**Limite:** Sofre com o clima ao redor; o extremo de gelo ou quentura machuca também o punho.
+**Técnica 1 › Nota:** O risco deixa um fio branco no ar que custa a derreter.
+**Técnica 2 › Nota:** O vento do ancoradouro verga ao ritmo do corte por um instante.
+**Técnica 3 › Nota:** Convoca o nome inteiro e a água próxima fica imóvel feito placa.
 <!-- dados: {"_col":"POWER_PATHS","_ord":27,"id":"VIA-REI-ELEMENTAL","systemId":"reiatsu","name":"Lâmina Elemental","rarity":"incomum","element":"agua","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"REI-40","name":"Fio de Geada","stage":2,"cost":14,"kind":"ataque","power":16,"note":"§Técnica 1 › Nota","element":"agua"},{"id":"REI-41","name":"Clima da Lâmina","stage":3,"cost":20,"kind":"ataque","power":22,"note":"§Técnica 2 › Nota","element":"agua"},{"id":"REI-42","name":"Inverno com Nome","stage":4,"cost":26,"kind":"ataque","power":26,"note":"§Técnica 3 › Nota","element":"agua"}],"known":["CAN-RUKIA-KUCHIKI","CAN-TOSHIRO-HITSUGAYA"]} -->
 
 ## VIA-REI-ARQUEIRO — Arco de Espírito
 `coleção: POWER_PATHS`
-**Resumo:** Uma linhagem quase apagada que junta o espírito do ar em vez de gastar o próprio. Os dojôs não falam dela na mesa.
-**Limite:** Em lugar sem vida em volta, não há o que juntar.
-**Técnica 1 › Nota:** Puxa a corda, e a flecha se faz no caminho.
-**Técnica 2 › Nota:** Muitas flechas com um só puxar de corda.
+**Resumo:** Ofício quase extinto que junta o sopro do ar em redor em vez de esgotar o próprio peito. Casas tradicionais evitam pronunciar o nome dessa gente na mesa.
+**Limite:** Em terra morta ou caverna abafada não sobra fôlego solto para puxar.
+**Técnica 1 › Nota:** Estica a corda vazia e o virote toma corpo no meio do trajeto.
+**Técnica 2 › Nota:** Solta dezenas de pontas numa única puxada firme.
 <!-- dados: {"_col":"POWER_PATHS","_ord":28,"id":"VIA-REI-ARQUEIRO","systemId":"reiatsu","name":"Arco de Espírito","rarity":"rara","summary":"§Resumo","limit":"§Limite","uses":[],"without":["REI-03","REI-05","REI-08"],"techniques":[{"id":"REI-50","name":"Flecha de Luz","stage":1,"cost":10,"kind":"ataque","power":13,"note":"§Técnica 1 › Nota"},{"id":"REI-51","name":"Chuva Azul","stage":3,"cost":20,"kind":"ataque","power":22,"note":"§Técnica 2 › Nota"},{"id":"REI-52","name":"Pena que Persegue","stage":4,"cost":26,"kind":"ataque","power":26,"note":"A flecha erra, pensa melhor e volta."},{"id":"REI-53","name":"Corda Estendida","stage":5,"cost":34,"kind":"ataque","power":32,"note":"O arco cresce até caber o horizonte."}],"known":["CAN-URYU-ISHIDA"]} -->
 
 ## VIA-REI-RESERVA — Reserva sem Fundo

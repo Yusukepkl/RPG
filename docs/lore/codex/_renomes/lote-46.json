@@ -198,6 +198,101 @@
     "VIA-HAK-CONQUISTADOR": {
       "nome": "Pulso de Comando",
       "trocar": []
+    },
+    "VIA-CHK-FOGO": {
+      "manter": true
+    },
+    "VIA-CHK-VENTO": {
+      "manter": true
+    },
+    "VIA-CHK-RAIO": {
+      "manter": true
+    },
+    "VIA-CHK-TERRA": {
+      "manter": true
+    },
+    "VIA-CHK-AGUA": {
+      "manter": true
+    },
+    "VIA-CHK-CURA-E-ILUSAO": {
+      "nome": "Agulha e Engodo",
+      "trocar": []
+    },
+    "VIA-CHK-PORTOES": {
+      "nome": "Travas do Músculo",
+      "trocar": []
+    },
+    "VIA-CHK-LINHAGEM": {
+      "nome": "Veia Cruzada",
+      "trocar": []
+    },
+    "VIA-JJK-PUNHO": {
+      "nome": "Punho de Lastro",
+      "trocar": []
+    },
+    "VIA-JJK-BARREIRA": {
+      "nome": "Cerca de Giz",
+      "trocar": []
+    },
+    "VIA-JJK-FERRAMENTA": {
+      "nome": "Ferro de Rescaldo",
+      "trocar": []
+    },
+    "VIA-JJK-SOMBRAS": {
+      "nome": "Matilha do Chão",
+      "trocar": []
+    },
+    "VIA-JJK-INATA": {
+      "nome": "Sinal de Berço",
+      "trocar": []
+    },
+    "VIA-JJK-ENERGIA-ASPERA": {
+      "nome": "Rebarba Viva",
+      "trocar": []
+    },
+    "VIA-MAN-FOGO": {
+      "nome": "Tomo de Fogareiro",
+      "trocar": []
+    },
+    "VIA-MAN-AGUA": {
+      "nome": "Tomo de Aguaceiro",
+      "trocar": []
+    },
+    "VIA-MAN-VENTO": {
+      "nome": "Tomo de Barlavento",
+      "trocar": []
+    },
+    "VIA-MAN-TERRA": {
+      "nome": "Tomo de Cantaria",
+      "trocar": []
+    },
+    "VIA-MAN-RAIO": {
+      "nome": "Tomo de Centelha",
+      "trocar": []
+    },
+    "VIA-MAN-ATRIBUTO-RARO": {
+      "nome": "Ofício Avulso",
+      "trocar": []
+    },
+    "VIA-MAN-CINCO-FOLHAS": {
+      "nome": "Capa de Chumbo",
+      "trocar": []
+    },
+    "VIA-REI-CORPO-A-CORPO": {
+      "nome": "Aço de Bordo",
+      "trocar": []
+    },
+    "VIA-REI-KIDO": {
+      "nome": "Canto de Estrofe",
+      "trocar": []
+    },
+    "VIA-REI-ELEMENTAL": {
+      "nome": "Fio de Estação",
+      "trocar": []
+    },
+    "VIA-REI-ARQUEIRO": {
+      "nome": "Arco de Sopro",
+      "trocar": []
     }
   }
 }
