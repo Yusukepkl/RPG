@@ -57,7 +57,7 @@
 
 ## gl-fator-mutante — Fator Mutante
 `categoria: Poder · coleção: GLOSSARY_EXT_60`
-**Definição:** Desenvolvimento biológico raro sem relação com Akuma no Mi ou multiverso.
+**Definição:** Desenvolvimento biológico raro sem relação com Fruta do Diabo ou multiverso.
 <!-- dados: {"_col":"GLOSSARY_EXT_60","_ord":11,"term":"Fator Mutante","category":"Poder","def":"§Definição"} -->
 
 ## gl-respiracao-de-mare — Respiração de Maré
@@ -85,12 +85,12 @@
 **Definição:** Domínio raro de vontade/presença que só se consolida em arcos avançados (regra travada).
 <!-- dados: {"_col":"GLOSSARY_EXT_60","_ord":16,"term":"Haki (Arco Avançado)","category":"Poder","def":"§Definição"} -->
 
-## gl-convite-shichibukai — Convite Shichibukai
+## gl-convite-shichibukai — Convite de Corsário do Governo
 `categoria: Política · coleção: GLOSSARY_EXT_60`
 **Definição:** Acesso aos 7 assentos exige exclusivamente convite oficial da Marinha por feitos e poder.
 <!-- dados: {"_col":"GLOSSARY_EXT_60","_ord":17,"term":"Convite Shichibukai","category":"Política","def":"§Definição"} -->
 
-## gl-trono-yonkou — Trono Yonkou
+## gl-trono-yonkou — Trono Imperador
 `categoria: Política · coleção: GLOSSARY_EXT_60`
 **Definição:** Disputa entre 4 Imperadores exige proximidade física e vitória real em cena.
 <!-- dados: {"_col":"GLOSSARY_EXT_60","_ord":18,"term":"Trono Yonkou","category":"Política","def":"§Definição"} -->
@@ -117,7 +117,7 @@
 
 ## gl-kairouseki — Kairouseki
 `categoria: Economia · coleção: GLOSSARY_EXT_60`
-**Definição:** Pedra rara do mar que neutraliza usuários de Akuma no Mi em contato físico.
+**Definição:** Pedra rara do mar que neutraliza usuários de Fruta do Diabo em contato físico.
 <!-- dados: {"_col":"GLOSSARY_EXT_60","_ord":23,"term":"Kairouseki","category":"Economia","def":"§Definição"} -->
 
 ## gl-log-pose — Log Pose
@@ -132,7 +132,7 @@
 
 ## gl-corpo-a-corpo — Corpo a Corpo
 `categoria: Combate · coleção: GLOSSARY_EXT_60`
-**Definição:** Base física de qualquer lutador, distinta de Akuma no Mi e de profissões.
+**Definição:** Base física de qualquer lutador, distinta de Fruta do Diabo e de profissões.
 <!-- dados: {"_col":"GLOSSARY_EXT_60","_ord":26,"term":"Corpo a Corpo","category":"Combate","def":"§Definição"} -->
 
 ## gl-eco-de-escolha — Eco de Escolha
@@ -147,7 +147,7 @@
 
 ## gl-selo-de-cera-imperial — Selo de Cera Imperial
 `categoria: Política · coleção: GLOSSARY_EXT_60`
-**Definição:** Marca oficial usada em documentos de alto nível da Mesa Alta dos Sete Portos.
+**Definição:** Marca oficial usada em documentos de alto nível do Governo Mundial.
 <!-- dados: {"_col":"GLOSSARY_EXT_60","_ord":29,"term":"Selo de Cera Imperial","category":"Política","def":"§Definição"} -->
 
 ## gl-cais-velho — Cais Velho

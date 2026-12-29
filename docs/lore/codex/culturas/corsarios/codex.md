@@ -1,11 +1,11 @@
-# Códex de Poder: Corsários dos Mares Indomáveis (Haki e Akuma no Mi)
+# Códex de Poder: Corsários dos Mares Indomáveis (Haki e Fruta do Diabo)
 
 ## Resumo
 - Tradição nativa do oceano, presente em todos os mares, nas Ilhas do Céu e na Ilha dos Homens-Peixe.
-- Reúne dois poderes independentes: **Haki** (vontade espiritual) e **Akuma no Mi** (frutas que alteram o corpo ao preço do nado).
-- `[adaptação]` Na criação, o personagem escolhe 1 Akuma no Mi + 1 afinidade ou só 1 afinidade, nunca duas frutas.
+- Reúne dois poderes independentes: **Haki** (vontade espiritual) e **Fruta do Diabo** (frutas que alteram o corpo ao preço do nado).
+- `[adaptação]` Na criação, o personagem escolhe 1 Fruta do Diabo + 1 afinidade ou só 1 afinidade, nunca duas frutas.
 - Haki divide-se em três cores: **Observação** (sentidos/previsão), **Armamento** (armadura/toque em intangíveis) e **Conquistador** (vontade nata que esmaga espíritos).
-- Akuma no Mi divide-se em **Paramecia** (efeitos variados), **Zoan** (animal, Ancestral, Mítica, Artificial) e **Logia** (elemento natural intangível).
+- Fruta do Diabo divide-se em **Paramecia** (efeitos variados), **Zoan** (animal, Ancestral, Mítica, Artificial) e **Logia** (elemento natural intangível).
 - Assinatura na prosa: ar pesado, joelhos cedendo e metal negro no Haki; corpo impossível e peso de chumbo perto do mar na fruta.
 - `[adaptação]` Haki tem natureza **Espírito** e vence maldições com vantagem; Logia é **Couraça de Mangue-Pedra** e não toca maldição sem Haki.
 - Água parada acima do joelho e **Kairouseki** desligam a fruta em contato direto, mas não desligam Haki de quem não comeu fruta.
@@ -19,7 +19,7 @@ Suas três cores são: **Observação (`Kenbunshoku`)**, sexto sentido para pres
 
 **Na prosa:** ar que pesa de repente, joelhos cedendo sem toque, golpe que dói antes do punho encostar, lâmina escura feito piche e estalo seco de raio negro.
 
-## Visão geral — Akuma no Mi
+## Visão geral — Fruta do Diabo
 São frutos de casca espiralada e gosto intragável que não apodrecem por séculos. Uma única mordida altera o **Fator de Linhagem** para a vida toda — o restante da fruta perde o efeito. Estudiosos sugerem que nascem de desejos antigos de evolução; em resposta, o mar rejeita o usuário e rouba para sempre o nado.
 
 Três famílias: **Paramecia** (altera o corpo, cria substâncias ou mexe com forças e ambiente); **Zoan** (forma base, animal e híbrida, com vontade própria ligada à fera; inclui **Ancestral**, **Mítica** com poderes extras e **Artificial** de alta falha; objetos também podem receber Zoans); e **Logia** (vira e cria um elemento natural, ficando intangível a golpes comuns — exceção para a fruta das trevas, que absorve dor e anula outras frutas ao toque).
@@ -57,7 +57,7 @@ Três famílias: **Paramecia** (altera o corpo, cria substâncias ou mexe com fo
 | **Matar a Observação (`Kenbun-Goroshi`)** | Oculta a própria presença e anula a Visão do Futuro do oponente. | Raríssimo; conhecido apenas em um único Imperador. | SSS |
 | **Nó de Haki** | Armazena descarga de Conquistador num nó de corda para liberar depois. | Registro único antigo; uso único ao desatar. | SSS |
 
-## Técnicas — Akuma no Mi
+## Técnicas — Fruta do Diabo
 `[adaptação]` Ranks de **E a SSS** conforme domínio e família da fruta.
 
 | Técnica | Família | O que faz | Custo e limite | Rank `[adaptação]` |
@@ -70,7 +70,7 @@ Três famílias: **Paramecia** (altera o corpo, cria substâncias ou mexe com fo
 ## Evolução — Estágios, tempo e treino
 A progressão segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md) `[adaptação]`:
 
-| Estágio | Nome `[adaptação]` | Haki | Akuma no Mi | Tempo e treino |
+| Estágio | Nome `[adaptação]` | Haki | Fruta do Diabo | Tempo e treino |
 |---|---|---|---|---|
 | **1** | Desperto | "Vozes" ou endurecimento por reflexo sob choque; não sustenta à vontade. | Efeito básico na mordida, sem controle fino. | Anos de treino comum ou choque de vida ou morte (raríssimos nascem com Observação). |
 | **2** | Treinado | Observação e Armamento conscientes; inclinação para uma cor. | Controla 3 formas (Zoan), elemento (Logia) ou usos diretos (Paramecia). | Meses a dois anos duros sob mestre (Emanuel Borges nota que dois anos mal bastam para o básico). |
@@ -84,12 +84,12 @@ A progressão segue os **5 estágios** do [guia das 12 culturas](/docs/lore/code
 - **Haki de Observação e Armamento:** latentes em todo ser vivo, mas **quase inexistentes nos quatro Blues**, **raros no Paraíso** e **comuns no Novo Mundo**. Na Marinha, todo Vice-Almirante para cima os domina.
 - **Haki do Conquistador:** impossível de aprender por treino; nasce em cerca de **um em cada vários milhões** ("qualidades de rei" e senso de si inabalável; mente instável trava o despertar). Ligado a linhagens sem ser garantido (apenas 1 entre 85 filhos de uma Imperatriz o manifestou).
 - **Graus máximos:** só um punhado infunde o Conquistador; Destruição Interna e Visão do Futuro têm pouquíssimos usuários; Matar a Observação tem apenas um.
-- **Akuma no Mi:** vistas como lenda nos Blues e mais presentes na Grand Line e no Novo Mundo, valendo milhões ou bilhões de `B$`. Existe **uma única cópia** de cada fruta natural por vez (renasce após a morte do usuário).
+- **Fruta do Diabo:** vistas como lenda nos Blues e mais presentes na Grand Line e no Novo Mundo, valendo milhões ou bilhões de `B$`. Existe **uma única cópia** de cada fruta natural por vez (renasce após a morte do usuário).
 - **Limite de uma fruta:** comer uma segunda mata na hora (exceção única e inexplicada: Hélio Barroso, por anomalia corporal própria).
 - **Ordem de raridade:** Paramecia → Zoan comum → Zoan Ancestral → Logia → **Zoan Mítica** (mais rara que Logia). Frutas artificiais (SMILE) têm sucesso de apenas um décimo; o resto perde o nado e fica preso a um sorriso permanente.
-- **Kairouseki:** mineral raríssimo e duro como diamante vindo de terras de artesãos, controlado em massa pela Marinha e pela Mesa Alta dos Sete Portos (celas, algemas, redes e fundos de navios no Calm Belt).
+- **Kairouseki:** mineral raríssimo e duro como diamante vindo de terras de artesãos, controlado em massa pela Marinha e pelo Governo Mundial (celas, algemas, redes e fundos de navios no Calm Belt).
 
-## Quem afeta quem — Haki e Akuma no Mi
+## Quem afeta quem — Haki e Fruta do Diabo
 Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia) `[adaptação]` e à One Piece Wiki:
 
 - **Haki (`Espírito / Vontade`):** toca o imaterial — solidifica o corpo real de **Logias**, **vence maldições e entidades amaldiçoadas com vantagem** `[adaptação]` e mede forças com **Reiatsu**. Haki muito superior resiste ou desfaz efeitos de fruta sobre o próprio corpo; Infusão do Conquistador barra regeneração de imortais. Não desliga a fruta continuamente e cede a força física bruta, velocidade acima da reação ou golpes sem intenção.

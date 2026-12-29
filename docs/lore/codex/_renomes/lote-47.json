@@ -82,11 +82,12 @@
       "antigo": "Engenharia das Conchas Dials"
     },
     "COR-VIA-rokushiki-da-marinha": {
-      "nome": "Doutrina do Fôlego Naval",
+      "nome": "Seis Artes da Marinha",
       "trocar": [
         "Rokushiki"
       ],
-      "antigo": "Seis Artes do Corpo Naval"
+      "antigo": "Doutrina do Fôlego Naval",
+      "genero": "fp"
     },
     "SEL-VIA-fuinjutsu-de-pergaminho": {
       "nome": "Lacre de Papel Impermeável",

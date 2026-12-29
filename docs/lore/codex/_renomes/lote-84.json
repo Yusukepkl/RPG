@@ -1,0 +1,505 @@
+{
+  "lote": 84,
+  "nomes": {
+    "RUN-HAB-rell-investida-absoluta": {
+      "nome": "Galope de Casco Alinhado",
+      "trocar": [],
+      "antigo": "Investida Absoluta (Rell E)"
+    },
+    "RUN-HAB-rell-tempestade-magnetica": {
+      "nome": "Redemoinho de Ferragem",
+      "trocar": [],
+      "antigo": "Tempestade Magnética (Rell R)"
+    },
+    "RUN-HAB-renata-glasc-financiamento": {
+      "nome": "Selo de Cobrança Viva",
+      "trocar": [],
+      "antigo": "Financiamento (Eulália Prates P)"
+    },
+    "RUN-HAB-renata-glasc-negocio-fechado": {
+      "nome": "Tenaz de Arrasto Seco",
+      "trocar": [],
+      "antigo": "Negócio Fechado (Eulália Prates Q)"
+    },
+    "RUN-HAB-renata-glasc-emprestimo": {
+      "nome": "Baforada de Prazo Curto",
+      "trocar": [],
+      "antigo": "Empréstimo (Eulália Prates W)"
+    },
+    "RUN-HAB-renata-glasc-programa-de-fidelidade": {
+      "nome": "Salva de Frascos Gêmeos",
+      "trocar": [],
+      "antigo": "Programa de Fidelidade (Eulália Prates E)"
+    },
+    "RUN-HAB-renata-glasc-apropriacao-agressiva": {
+      "nome": "Bruma de Motim no Convés",
+      "trocar": [],
+      "antigo": "Apropriação Agressiva (Eulália Prates R)"
+    },
+    "RUN-HAB-renekton-dominio-da-ira": {
+      "nome": "Caldeira de Couro Quente",
+      "trocar": [],
+      "antigo": "Domínio da Ira (Renekton P)"
+    },
+    "RUN-HAB-renekton-abater-os-indefesos": {
+      "nome": "Moenda de Cintura Aberta",
+      "trocar": [],
+      "antigo": "Abater os Indefesos (Renekton Q)"
+    },
+    "RUN-HAB-renekton-predador-desumano": {
+      "nome": "Mandíbula de Quebra-Prumo",
+      "trocar": [],
+      "antigo": "Faro de Jacaré de Duna (Renekton W)"
+    },
+    "RUN-HAB-renekton-fatiar-e-picar": {
+      "nome": "Pente de Duna Duplo",
+      "trocar": [],
+      "antigo": "Fatiar e Picar (Renekton E)"
+    },
+    "RUN-HAB-renekton-dominus": {
+      "nome": "Tormenta de Casca Alta",
+      "trocar": [],
+      "antigo": "Dominus (Renekton R)"
+    },
+    "RUN-HAB-rengar-predador-oculto": {
+      "nome": "Emboscada de Capim Molhado",
+      "trocar": [],
+      "antigo": "Predador Oculto (Rengar P)"
+    },
+    "RUN-HAB-rengar-selvageria": {
+      "nome": "Faca de Três Estalos",
+      "trocar": [],
+      "antigo": "Selvageria (Rengar Q)"
+    },
+    "RUN-HAB-rengar-rugido-de-batalha": {
+      "nome": "Uivo de Soltar Amarra",
+      "trocar": [],
+      "antigo": "Rugido de Batalha (Rengar W)"
+    },
+    "RUN-HAB-rengar-boleadeiras": {
+      "nome": "Trava-Perna de Chumbo",
+      "trocar": [],
+      "antigo": "Boleadeiras (Rengar E)"
+    },
+    "RUN-HAB-rengar-furor-da-cacada": {
+      "nome": "Ronda de Pelo Quietinho",
+      "trocar": [],
+      "antigo": "Furor da Caçada (Rengar R)"
+    },
+    "RUN-HAB-riven-lamina-runica": {
+      "nome": "Fio de Caco Aceso",
+      "trocar": [],
+      "antigo": "Lâmina Rúnica (Riven P)"
+    },
+    "RUN-HAB-riven-asas-quebradas": {
+      "nome": "Trinca de Três Passos",
+      "trocar": [],
+      "antigo": "Asas Quebradas (Riven Q)"
+    },
+    "RUN-HAB-riven-explosao-de-ki": {
+      "nome": "Baque de Punho Curto",
+      "trocar": [],
+      "antigo": "Explosão de Ki (Riven W)"
+    },
+    "RUN-HAB-riven-valentia": {
+      "nome": "Esquiva de Casca Verde",
+      "trocar": [],
+      "antigo": "Valentia (Riven E)"
+    },
+    "RUN-HAB-riven-lamina-do-exilio": {
+      "nome": "Montante de Ferro Junto",
+      "trocar": [],
+      "antigo": "Lâmina do Exílio (Riven R)"
+    },
+    "RUN-HAB-rumble-tita-do-ferro-velho": {
+      "nome": "Panela de Pressão Velha",
+      "trocar": [],
+      "antigo": "Titã do Ferro-Velho (Rumble P)"
+    },
+    "RUN-HAB-rumble-cospe-fogo": {
+      "nome": "Maçarico de Boca Torta",
+      "trocar": [],
+      "antigo": "Cospe-Fogo (Rumble Q)"
+    },
+    "RUN-HAB-rumble-escudo-de-sucata": {
+      "nome": "Tapa-Furo de Lata",
+      "trocar": [],
+      "antigo": "Escudo de Sucata (Rumble W)"
+    },
+    "RUN-HAB-rumble-arpao-eletrico": {
+      "nome": "Farpa de Cobre Vivo",
+      "trocar": [],
+      "antigo": "Fisga de Fio Pelado (Rumble E)"
+    },
+    "RUN-HAB-rumble-o-equalizador": {
+      "nome": "Vala de Foguete Raso",
+      "trocar": [],
+      "antigo": "O Equalizador (Rumble R)"
+    },
+    "RUN-HAB-ryze-maestria-arcana": {
+      "nome": "Tatuagem de Poço Cheio",
+      "trocar": [],
+      "antigo": "Maestria Arcana (Ryze P)"
+    },
+    "RUN-HAB-ryze-sobrecarregar": {
+      "nome": "Agulha de Salto Azul",
+      "trocar": [],
+      "antigo": "Sobrecarregar (Ryze Q)"
+    },
+    "RUN-HAB-ryze-prisao-de-runa": {
+      "nome": "Cerca de Letra Quente",
+      "trocar": [],
+      "antigo": "Prisão de Runa (Ryze W)"
+    },
+    "RUN-HAB-ryze-fluxo-de-feitico": {
+      "nome": "Conta de Marca Espalhada",
+      "trocar": [],
+      "antigo": "Fluxo de Feitiço (Ryze E)"
+    },
+    "RUN-HAB-ryze-portal-de-reinos": {
+      "nome": "Anel de Salto Coletivo",
+      "trocar": [],
+      "antigo": "Portal de Reinos (Ryze R)"
+    },
+    "RUN-HAB-samira-impulso-audacioso": {
+      "nome": "Cadência de Galo Atrevido",
+      "trocar": [],
+      "antigo": "Impulso Audacioso (Samira P)"
+    },
+    "RUN-HAB-samira-talento-natural": {
+      "nome": "Bala Curta ou Sabre",
+      "trocar": [],
+      "antigo": "Talento Natural (Samira Q)"
+    },
+    "RUN-HAB-samira-voragem-afiada": {
+      "nome": "Hélice de Aparar Chumbo",
+      "trocar": [],
+      "antigo": "Voragem Afiada (Samira W)"
+    },
+    "RUN-HAB-samira-impeto-indomavel": {
+      "nome": "Risca de Passar Direto",
+      "trocar": [],
+      "antigo": "Ímpeto Indomável (Samira E)"
+    },
+    "RUN-HAB-samira-gatilho-infernal": {
+      "nome": "Ciranda de Chumbo Quente",
+      "trocar": [],
+      "antigo": "Gatilho Infernal (Samira R)"
+    },
+    "RUN-HAB-sejuani-furia-do-norte": {
+      "nome": "Crosta de Geada Bruta",
+      "trocar": [],
+      "antigo": "Urro de Inverno (Sejuani P)"
+    },
+    "RUN-HAB-sejuani-ataque-do-artico": {
+      "nome": "Aríete de Casco Gelado",
+      "trocar": [],
+      "antigo": "Ataque do Ártico (Sejuani Q)"
+    },
+    "RUN-HAB-sejuani-ira-do-inverno": {
+      "nome": "Dupla de Mangual Frio",
+      "trocar": [],
+      "antigo": "Ira do Inverno (Sejuani W)"
+    },
+    "RUN-HAB-sejuani-congelamento-permanente": {
+      "nome": "Carimbo de Gelo Fechado",
+      "trocar": [],
+      "antigo": "Congelamento Permanente (Sejuani E)"
+    },
+    "RUN-HAB-sejuani-prisao-glacial": {
+      "nome": "Tranca de Nevasca Longa",
+      "trocar": [],
+      "antigo": "Prisão Glacial (Sejuani R)"
+    },
+    "RUN-HAB-senna-absolvicao": {
+      "nome": "Colheita de Fumaça Fria",
+      "trocar": [],
+      "antigo": "Absolvição (Senna P)"
+    },
+    "RUN-HAB-senna-escuridao-perfurante": {
+      "nome": "Régua de Luz e Bruma",
+      "trocar": [],
+      "antigo": "Fio de Suga-Fôlego (Senna Q)"
+    },
+    "RUN-HAB-senna-abraco-final": {
+      "nome": "Nó de Bruma Atrasada",
+      "trocar": [],
+      "antigo": "Abraço Final (Senna W)"
+    },
+    "RUN-HAB-senna-maldicao-da-nevoa-negra": {
+      "nome": "Cortina de Nevoeiro Denso",
+      "trocar": [],
+      "antigo": "Maldição da Névoa Negra (Senna E)"
+    },
+    "RUN-HAB-senna-sombra-da-alvorada": {
+      "nome": "Risco de Horizonte Claro",
+      "trocar": [],
+      "antigo": "Geada de Madrugada (Senna R)"
+    },
+    "RUN-HAB-seraphine-presenca-de-palco": {
+      "nome": "Dobra de Coro Pequeno",
+      "trocar": [],
+      "antigo": "Presença de Palco (Seraphine P)"
+    },
+    "RUN-HAB-seraphine-nota-aguda": {
+      "nome": "Estalo de Corda Fina",
+      "trocar": [],
+      "antigo": "Agulha de Vidro e Som (Seraphine Q)"
+    },
+    "RUN-HAB-seraphine-som-envolvente": {
+      "nome": "Cantiga de Passo Solto",
+      "trocar": [],
+      "antigo": "Som Envolvente (Seraphine W)"
+    },
+    "RUN-HAB-seraphine-ritmo-contagiante": {
+      "nome": "Batida de Três Degraus",
+      "trocar": [],
+      "antigo": "Ritmo Contagiante (Seraphine E)"
+    },
+    "RUN-HAB-seraphine-bis": {
+      "nome": "Refrão de Puxar Fila",
+      "trocar": [],
+      "antigo": "Bis (Seraphine R)"
+    },
+    "RUN-HAB-sett-ousadia-da-arena": {
+      "nome": "Par de Punho Calejado",
+      "trocar": [],
+      "antigo": "Ousadia da Arena (Sett P)"
+    },
+    "RUN-HAB-sett-pancadaria": {
+      "nome": "Arremetida de Quebra-Banco",
+      "trocar": [],
+      "antigo": "Pancadaria (Sett Q)"
+    },
+    "RUN-HAB-sett-casca-grossa": {
+      "nome": "Coice de Peito Inchado",
+      "trocar": [],
+      "antigo": "Helena Padilha-Grossa (Sett W)"
+    },
+    "RUN-HAB-sett-quebra-cranio": {
+      "nome": "Abraço de Bater Têmpora",
+      "trocar": [],
+      "antigo": "Dois Socos de Ringue (Sett E)"
+    },
+    "RUN-HAB-sett-hora-do-show": {
+      "nome": "Queda de Mastro Torto",
+      "trocar": [],
+      "antigo": "Hora do Show (Sett R)"
+    },
+    "RUN-HAB-shaco-apunhalar": {
+      "nome": "Risco de Costas Viradas",
+      "trocar": [],
+      "antigo": "Apunhalar (Shaco P)"
+    },
+    "RUN-HAB-shaco-enganar": {
+      "nome": "Estalo de Fumo Alaranjado",
+      "trocar": [],
+      "antigo": "Enganar (Shaco Q)"
+    },
+    "RUN-HAB-shaco-caixinha-surpresa": {
+      "nome": "Tranca de Mola Arisca",
+      "trocar": [],
+      "antigo": "Caixinha-Surpresa (Shaco W)"
+    },
+    "RUN-HAB-shaco-veneno-de-dois-gumes": {
+      "nome": "Bainha de Óleo Amargo",
+      "trocar": [],
+      "antigo": "Veneno de Dois Gumes (Shaco E)"
+    },
+    "RUN-HAB-shaco-alucinacoes": {
+      "nome": "Dobro de Palco Falso",
+      "trocar": [],
+      "antigo": "Alucinações (Shaco R)"
+    },
+    "RUN-HAB-shen-barreira-de-ki": {
+      "nome": "Vela de Resguardo Curto",
+      "trocar": [],
+      "antigo": "Barreira de Ki (Shen P)"
+    },
+    "RUN-HAB-shen-ataque-crepusculo": {
+      "nome": "Recolhe de Fio Reto",
+      "trocar": [],
+      "antigo": "Ataque Crepúsculo (Shen Q)"
+    },
+    "RUN-HAB-shen-refugio-espiritual": {
+      "nome": "Cúpula de Calma Rasa",
+      "trocar": [],
+      "antigo": "Roda de Lanternas Claras (Shen W)"
+    },
+    "RUN-HAB-shen-corrida-das-sombras": {
+      "nome": "Avanço de Puxar Olhar",
+      "trocar": [],
+      "antigo": "Corrida das Sombras (Shen E)"
+    },
+    "RUN-HAB-shen-manter-a-uniao": {
+      "nome": "Ponte de Sopro Longo",
+      "trocar": [],
+      "antigo": "Laço de Fita Trocada (Shen R)"
+    },
+    "RUN-HAB-shyvana-armadura-de-escamas": {
+      "nome": "Casca de Placa Rubra",
+      "trocar": [],
+      "antigo": "Armadura de Escamas (Shyvana P)"
+    },
+    "RUN-HAB-shyvana-golpe-de-brasas": {
+      "nome": "Varredura de Punho Quente",
+      "trocar": [],
+      "antigo": "Golpe de Brasas (Shyvana Q)"
+    },
+    "RUN-HAB-shyvana-egide-infernal": {
+      "nome": "Cinto de Labareda Viva",
+      "trocar": [],
+      "antigo": "Égide Infernal (Shyvana W)"
+    },
+    "RUN-HAB-shyvana-explosao-incandescente": {
+      "nome": "Bola de Fuligem Acesa",
+      "trocar": [],
+      "antigo": "Explosão Incandescente (Shyvana E)"
+    },
+    "RUN-HAB-shyvana-descida-do-dragao": {
+      "nome": "Voo de Casca Escamada",
+      "trocar": [],
+      "antigo": "Descida do Dragão (Shyvana R)"
+    },
+    "RUN-HAB-singed-corrente-de-ar-nociva": {
+      "nome": "Vácuo de Cotovelo Solto",
+      "trocar": [],
+      "antigo": "Corrente de Ar Nociva (Singed P)"
+    },
+    "RUN-HAB-singed-rastro-de-veneno": {
+      "nome": "Fumaceiro de Alambique",
+      "trocar": [],
+      "antigo": "Rastro de Veneno (Singed Q)"
+    },
+    "RUN-HAB-singed-mega-adesivo": {
+      "nome": "Poça de Breu Pegajoso",
+      "trocar": [],
+      "antigo": "Mega Adesivo (Singed W)"
+    },
+    "RUN-HAB-singed-lancar": {
+      "nome": "Balanço de Ombro Virado",
+      "trocar": [],
+      "antigo": "Lançar (Singed E)"
+    },
+    "RUN-HAB-singed-pocao-da-insanidade": {
+      "nome": "Gole de Garrafa Turva",
+      "trocar": [],
+      "antigo": "Poção da Insanidade (Singed R)"
+    },
+    "RUN-HAB-sion-in-gloria-mori": {
+      "nome": "Teimosia de Corpo Frio",
+      "trocar": [],
+      "antigo": "In Gloria Mori (Sion P)"
+    },
+    "RUN-HAB-sion-golpe-demolidor": {
+      "nome": "Machadada de Rachar Prancha",
+      "trocar": [],
+      "antigo": "Golpe Demolidor (Sion Q)"
+    },
+    "RUN-HAB-sion-fornalha-da-alma": {
+      "nome": "Couraça de Cinza Quente",
+      "trocar": [],
+      "antigo": "Fornalha da Alma (Sion W)"
+    },
+    "RUN-HAB-sion-urro-do-assassino": {
+      "nome": "Grito de Chutar Carga",
+      "trocar": [],
+      "antigo": "Berro de Fornalha Rota (Sion E)"
+    },
+    "RUN-HAB-sion-investida-incontrolavel": {
+      "nome": "Disparada de Aríete Cego",
+      "trocar": [],
+      "antigo": "Investida Incontrolável (Sion R)"
+    },
+    "RUN-HAB-sivir-pes-ligeiros": {
+      "nome": "Troca de Passo Ágil",
+      "trocar": [],
+      "antigo": "Pés Ligeiros (Sivir P)"
+    },
+    "RUN-HAB-sivir-lamina-bumerangue": {
+      "nome": "Cruzeta de Retorno Reto",
+      "trocar": [],
+      "antigo": "Arco de Ida e Volta (Sivir Q)"
+    },
+    "RUN-HAB-sivir-ricochete": {
+      "nome": "Repique de Aço em Roda",
+      "trocar": [],
+      "antigo": "Ricochete (Sivir W)"
+    },
+    "RUN-HAB-sivir-escudo-de-feitico": {
+      "nome": "Apara-Feitiço de Latão",
+      "trocar": [],
+      "antigo": "Escudo de Feitiço (Sivir E)"
+    },
+    "RUN-HAB-sivir-na-cacada": {
+      "nome": "Apito de Abordagem Geral",
+      "trocar": [],
+      "antigo": "Na Caçada (Sivir R)"
+    },
+    "RUN-HAB-skarner-linhas-de-vibracao": {
+      "nome": "Três Batidas de Cascalho",
+      "trocar": [],
+      "antigo": "Linhas de Vibração (Skarner P)"
+    },
+    "RUN-HAB-skarner-terra-arrasada-sublevacao": {
+      "nome": "Laje de Arremesso Bruto",
+      "trocar": [],
+      "antigo": "Terra Arrasada/Sublevação (Skarner Q)"
+    },
+    "RUN-HAB-skarner-bastiao-sismico": {
+      "nome": "Soco de Casco em Pedra",
+      "trocar": [],
+      "antigo": "Bastião Sísmico (Skarner W)"
+    },
+    "RUN-HAB-skarner-impacto-de-ixtal": {
+      "nome": "Atropelo de Pedreira",
+      "trocar": [],
+      "antigo": "Impacto de Ixtal (Skarner E)"
+    },
+    "RUN-HAB-skarner-empalar": {
+      "nome": "Fisgada de Três Espetos",
+      "trocar": [],
+      "antigo": "Empalar (Skarner R)"
+    },
+    "RUN-HAB-smolder-treinamento-draconico": {
+      "nome": "Caderno de Fuligem Nova",
+      "trocar": [],
+      "antigo": "Treinamento Dracônico (Smolder P)"
+    },
+    "RUN-HAB-smolder-super-halito-flamejante": {
+      "nome": "Bocarra de Fagulha Crespa",
+      "trocar": [],
+      "antigo": "Super-Hálito Flamejante (Smolder Q)"
+    },
+    "RUN-HAB-smolder-atchim": {
+      "nome": "Gosma de Brasa Espirrada",
+      "trocar": [],
+      "antigo": "Atchim! (Smolder W)"
+    },
+    "RUN-HAB-smolder-voa-voa-voa": {
+      "nome": "Rasante de Asa Miúda",
+      "trocar": [],
+      "antigo": "Voa, Voa, Voa (Smolder E)"
+    },
+    "RUN-HAB-smolder-manheee": {
+      "nome": "Sopro de Guarda Maior",
+      "trocar": [],
+      "antigo": "MANHÊÊÊ! (Smolder R)"
+    },
+    "RUN-HAB-sona-power-chord": {
+      "nome": "Terceiro Toque de Corda",
+      "trocar": [],
+      "antigo": "Power Chord (Sona P)"
+    },
+    "RUN-HAB-sona-hino-do-valor": {
+      "nome": "Dobrada de Nota Azul",
+      "trocar": [],
+      "antigo": "Hino do Valor (Sona Q)"
+    },
+    "RUN-HAB-sona-aria-da-perseveranca": {
+      "nome": "Modinha de Pano Quente",
+      "trocar": [],
+      "antigo": "Ária da Perseverança (Sona W)"
+    }
+  }
+}

@@ -2,304 +2,364 @@
   "lote": 12,
   "nomes": {
     "fruta-plasma-plasma-no-mi-plasma-solar": {
-      "nome": "Fruta da Coroa Queimada",
+      "nome": "Fruta do Plasma Solar",
       "trocar": [],
-      "antigo": "Plasma Plasma no Mi (Plasma Solar)"
+      "antigo": "Fruta da Coroa Queimada",
+      "genero": "f"
     },
     "fruta-haku-haku-no-mi-chama-branca": {
-      "nome": "Baga de Brasa Alva",
+      "nome": "Fruta da Chama Branca",
       "trocar": [],
-      "antigo": "Hanae Tanabe Hanae Tanabe no Mi (Chama Branca)"
+      "antigo": "Baga de Brasa Alva",
+      "genero": "f"
     },
     "fruta-doku-kiri-no-mi-nevoa-toxica": {
-      "nome": "Cabaça de Bafo Salobre",
+      "nome": "Fruta da Névoa Tóxica",
       "trocar": [],
-      "antigo": "Doku-Kiri no Mi (Névoa Tóxica)"
+      "antigo": "Cabaça de Bafo Salobre",
+      "genero": "f"
     },
     "fruta-sekiyu-sekiyu-no-mi-oleo-negro": {
-      "nome": "Figo de Alcatrão Vivo",
+      "nome": "Fruta do Óleo Negro",
       "trocar": [],
-      "antigo": "Sekiyu Sekiyu no Mi (Óleo Negro)"
+      "antigo": "Figo de Alcatrão Vivo",
+      "genero": "f"
     },
     "fruta-sango-sango-no-mi-esporos-de-coral": {
-      "nome": "Pomo de Cal de Recife",
+      "nome": "Fruta dos Esporos de Coral",
       "trocar": [],
-      "antigo": "Sango Sango no Mi (Esporos de Coral)"
+      "antigo": "Pomo de Cal de Recife",
+      "genero": "f"
     },
     "fruta-baku-en-no-mi-polvora-viva": {
-      "nome": "Noz de Estopim Ruivo",
+      "nome": "Fruta da Pólvora Viva",
       "trocar": [],
-      "antigo": "Baku-En no Mi (Pólvora Viva)"
+      "antigo": "Noz de Estopim Ruivo",
+      "genero": "f"
     },
     "fruta-niji-niji-no-mi-luz-refratada": {
-      "nome": "Polpa de Espelho D'Água",
+      "nome": "Fruta da Luz Refratada",
       "trocar": [],
-      "antigo": "Niji Niji no Mi (Luz Refratada)"
+      "antigo": "Polpa de Espelho D'Água",
+      "genero": "f"
     },
     "fruta-kaze-hane-no-mi-ciclone-cortante": {
-      "nome": "Vagem de Vento de Proa",
+      "nome": "Fruta do Ciclone Cortante",
       "trocar": [],
-      "antigo": "Kaze-Hane no Mi (Ciclone Cortante)"
+      "antigo": "Vagem de Vento de Proa",
+      "genero": "f"
     },
     "fruta-mizu-gin-no-mi-agua-mineralizada": {
-      "nome": "Pera de Nascente Doce",
+      "nome": "Fruta da Água Mineralizada",
       "trocar": [],
-      "antigo": "Mizu-Gin no Mi (Água Mineralizada)"
+      "antigo": "Pera de Nascente Doce",
+      "genero": "f"
     },
     "fruta-kaseki-kaseki-no-mi-po-fossil": {
-      "nome": "Caroço de Cascalho Velho",
+      "nome": "Fruta do Pó Fóssil",
       "trocar": [],
-      "antigo": "Kaseki Kaseki no Mi (Pó Fóssil)"
+      "antigo": "Caroço de Cascalho Velho",
+      "genero": "f"
     },
     "fruta-tama-tama-no-mi-ectoplasma": {
-      "nome": "Ameixa de Pavio Frio",
+      "nome": "Fruta do Ectoplasma",
       "trocar": [],
-      "antigo": "Tama Tama no Mi (Ectoplasma)"
+      "antigo": "Ameixa de Pavio Frio",
+      "genero": "f"
     },
     "fruta-gekka-gekka-no-mi-luz-lunar": {
-      "nome": "Cidra de Quarto Minguante",
+      "nome": "Fruta da Luz Lunar",
       "trocar": [],
-      "antigo": "Gekka Gekka no Mi (Luz Lunar)"
+      "antigo": "Cidra de Quarto Minguante",
+      "genero": "f"
     },
     "fruta-nisshoku-nisshoku-no-mi-eclipse": {
-      "nome": "Tâmara de Meio-Dia Cego",
+      "nome": "Fruta do Eclipse",
       "trocar": [],
-      "antigo": "Nisshoku Nisshoku no Mi (Eclipse)"
+      "antigo": "Tâmara de Meio-Dia Cego",
+      "genero": "f"
     },
     "fruta-kazan-kazan-no-mi-escoria-de-magma": {
-      "nome": "Marmelo de Rocha Derretida",
+      "nome": "Fruta da Escória de Magma",
       "trocar": [],
-      "antigo": "Kazan Kazan no Mi (Escória de Magma)"
+      "antigo": "Marmelo de Rocha Derretida",
+      "genero": "f"
     },
     "fruta-suna-kaze-no-mi-tempestade-de-quartzo": {
-      "nome": "Goma de Cascalho Fino",
+      "nome": "Fruta da Tempestade de Quartzo",
       "trocar": [],
-      "antigo": "Suna-Kaze no Mi (Tempestade de Quartzo)"
+      "antigo": "Goma de Cascalho Fino",
+      "genero": "f"
     },
     "fruta-denji-denji-no-mi-pulso-magnetico": {
-      "nome": "Caju de Agulha Louca",
+      "nome": "Fruta do Pulso Magnético",
       "trocar": [],
-      "antigo": "Denji Denji no Mi (Pulso Magnético)"
+      "antigo": "Caju de Agulha Louca",
+      "genero": "f"
     },
     "fruta-onmyo-onmyo-no-mi-tinta-viva": {
-      "nome": "Pitanga de Nanquim Grosso",
+      "nome": "Fruta da Tinta Viva",
       "trocar": [],
-      "antigo": "Onmyo Onmyo no Mi (Tinta Viva)"
+      "antigo": "Pitanga de Nanquim Grosso",
+      "genero": "f"
     },
     "fruta-ame-ame-no-mi-mercurio-doce": {
-      "nome": "Nêspera de Calda Pesada",
+      "nome": "Fruta do Mercúrio Doce",
       "trocar": [],
-      "antigo": "Ame Ame no Mi (Mercúrio Doce)"
+      "antigo": "Nêspera de Calda Pesada",
+      "genero": "f"
     },
     "fruta-kumo-hi-no-mi-nuvem-de-brasas": {
-      "nome": "Fruto do Borralho Quente",
+      "nome": "Fruta da Nuvem de Brasas",
       "trocar": [],
-      "antigo": "Kumo-Hi no Mi (Nuvem de Brasas)"
+      "antigo": "Fruto do Borralho Quente",
+      "genero": "f"
     },
     "fruta-shimo-shimo-no-mi-orvalho-artico": {
-      "nome": "Sorva de Geada Salgada",
+      "nome": "Fruta do Orvalho Ártico",
       "trocar": [],
-      "antigo": "Shimo Shimo no Mi (Orvalho Ártico)"
+      "antigo": "Sorva de Geada Salgada",
+      "genero": "f"
     },
     "fruta-hekireki-hekireki-no-mi-trovao-seco": {
-      "nome": "Jambo de Estalo Curto",
+      "nome": "Fruta do Trovão Seco",
       "trocar": [],
-      "antigo": "Hekireki Hekireki no Mi (Trovão Seco)"
+      "antigo": "Jambo de Estalo Curto",
+      "genero": "f"
     },
     "fruta-zangai-zangai-no-mi-poeira-de-obsidiana": {
-      "nome": "Semente de Lascas Pretas",
+      "nome": "Fruta da Poeira de Obsidiana",
       "trocar": [],
-      "antigo": "Zangai Zangai no Mi (Poeira de Obsidiana)"
+      "antigo": "Semente de Lascas Pretas",
+      "genero": "f"
     },
     "fruta-kagero-kagero-no-mi-miragem-termica": {
-      "nome": "Cacau de Ar Tremido",
+      "nome": "Fruta da Miragem Térmica",
       "trocar": [],
-      "antigo": "Kagero Kagero no Mi (Miragem Térmica)"
+      "antigo": "Cacau de Ar Tremido",
+      "genero": "f"
     },
     "fruta-sabi-sabi-no-mi-ferrugem-viva": {
-      "nome": "Ginja de Azinhavre Cru",
+      "nome": "Fruta da Ferrugem Viva",
       "trocar": [],
-      "antigo": "Sabi Sabi no Mi (Ferrugem Viva)"
+      "antigo": "Ginja de Azinhavre Cru",
+      "genero": "f"
     },
     "fruta-koka-koka-no-mi-carvao-vivo": {
-      "nome": "Pinhão de Fornalha Baixa",
+      "nome": "Fruta do Carvão Vivo",
       "trocar": [],
-      "antigo": "Koka Koka no Mi (Carvão Vivo)"
+      "antigo": "Pinhão de Fornalha Baixa",
+      "genero": "f"
     },
     "fruta-raiden-raiden-no-mi-faisca-ionica": {
-      "nome": "Baga de Arco Curto",
+      "nome": "Fruta da Faísca Iônica",
       "trocar": [],
-      "antigo": "Raiden Raiden no Mi (Faísca Iônica)"
+      "antigo": "Baga de Arco Curto",
+      "genero": "f"
     },
     "fruta-yuki-hi-no-mi-neve-ardente": {
-      "nome": "Fruta do Frio de Brasa",
+      "nome": "Fruta da Neve Ardente",
       "trocar": [],
-      "antigo": "Yuki-Hi no Mi (Neve Ardente)"
+      "antigo": "Fruta do Frio de Brasa",
+      "genero": "f"
     },
     "fruta-sekka-sekka-no-mi-calcario-fluido": {
-      "nome": "Pomo de Massa de Gesso",
+      "nome": "Fruta do Calcário Fluido",
       "trocar": [],
-      "antigo": "Sekka Sekka no Mi (Calcário Fluido)"
+      "antigo": "Pomo de Massa de Gesso",
+      "genero": "f"
     },
     "fruta-shion-shion-no-mi-eter-violeta": {
-      "nome": "Ameixa de Brisa Lilás",
+      "nome": "Fruta do Éter Violeta",
       "trocar": [],
-      "antigo": "Shion Shion no Mi (Éter Violeta)"
+      "antigo": "Ameixa de Brisa Lilás",
+      "genero": "f"
     },
     "fruta-tama-en-no-mi-fogo-fatuo": {
-      "nome": "Figo de Pavio Errante",
+      "nome": "Fruta do Fogo-Fátuo",
       "trocar": [],
-      "antigo": "Tama-En no Mi (Fogo-Fátuo)"
+      "antigo": "Figo de Pavio Errante",
+      "genero": "f"
     },
     "fruta-muku-muku-no-mi-algodao-polvora": {
-      "nome": "Cabaça de Estopa Seca",
+      "nome": "Fruta do Algodão-Pólvora",
       "trocar": [],
-      "antigo": "Muku Muku no Mi (Algodão-Pólvora)"
+      "antigo": "Cabaça de Estopa Seca",
+      "genero": "f"
     },
     "fruta-gouka-gouka-no-mi-forja-estelar": {
-      "nome": "Marmelo de Bigorna Acesa",
+      "nome": "Fruta da Forja Estelar",
       "trocar": [],
-      "antigo": "Gouka Gouka no Mi (Forja Estelar)"
+      "antigo": "Marmelo de Bigorna Acesa",
+      "genero": "f"
     },
     "fruta-hyouryu-hyouryu-no-mi-granizo-negro": {
-      "nome": "Ginja de Saraiva Escura",
+      "nome": "Fruta do Granizo Negro",
       "trocar": [],
-      "antigo": "Hyouryu Hyouryu no Mi (Granizo Negro)"
+      "antigo": "Ginja de Saraiva Escura",
+      "genero": "f"
     },
     "fruta-sumi-hi-no-mi-fuligem-ardente": {
-      "nome": "Azeitona de Chaminé Quente",
+      "nome": "Fruta da Fuligem Ardente",
       "trocar": [],
-      "antigo": "Sumi-Hi no Mi (Fuligem Ardente)"
+      "antigo": "Azeitona de Chaminé Quente",
+      "genero": "f"
     },
     "fruta-kuro-suna-no-mi-areia-ferrica": {
-      "nome": "Noz de Limalha Fina",
+      "nome": "Fruta da Areia Férrica",
       "trocar": [],
-      "antigo": "Kuro-Suna no Mi (Areia Férrica)"
+      "antigo": "Noz de Limalha Fina",
+      "genero": "f"
     },
     "fruta-ao-kiri-no-mi-nevoa-de-cobalto": {
-      "nome": "Polpa de Garoa Azul",
+      "nome": "Fruta da Névoa de Cobalto",
       "trocar": [],
-      "antigo": "Ao-Kiri no Mi (Névoa de Cobalto)"
+      "antigo": "Polpa de Garoa Azul",
+      "genero": "f"
     },
     "fruta-mitsu-mitsu-no-mi-ambar-liquido": {
-      "nome": "Tâmara de Resina Dourada",
+      "nome": "Fruta do Âmbar Líquido",
       "trocar": [],
-      "antigo": "Mitsu Mitsu no Mi (Âmbar Líquido)"
+      "antigo": "Tâmara de Resina Dourada",
+      "genero": "f"
     },
     "fruta-giga-giga-no-mi-silicio-vivo": {
-      "nome": "Caroço de Areia de Vidro",
+      "nome": "Fruta do Silício Vivo",
       "trocar": [],
-      "antigo": "Giga Giga no Mi (Silício Vivo)"
+      "antigo": "Caroço de Areia de Vidro",
+      "genero": "f"
     },
     "fruta-haku-en-no-mi-fumaca-de-prata": {
-      "nome": "Vagem de Bafo Espelhado",
+      "nome": "Fruta da Fumaça de Prata",
       "trocar": [],
-      "antigo": "Hanae Tanabe-En no Mi (Fumaça de Prata)"
+      "antigo": "Vagem de Bafo Espelhado",
+      "genero": "f"
     },
     "fruta-kori-kaze-no-mi-nevasca-negra": {
-      "nome": "Sorva de Vento de Chumbo",
+      "nome": "Fruta da Nevasca Negra",
       "trocar": [],
-      "antigo": "Kori-Kaze no Mi (Nevasca Negra)"
+      "antigo": "Sorva de Vento de Chumbo",
+      "genero": "f"
     },
     "fruta-ryu-en-no-mi-sopro-de-brasa": {
-      "nome": "Caju de Bafejo Seco",
+      "nome": "Fruta do Sopro de Brasa",
       "trocar": [],
-      "antigo": "Ryu-En no Mi (Sopro de Brasa)"
+      "antigo": "Caju de Bafejo Seco",
+      "genero": "f"
     },
     "fruta-shinju-shinju-no-mi-po-de-perola": {
-      "nome": "Semente de Madre Bruta",
+      "nome": "Fruta do Pó de Pérola",
       "trocar": [],
-      "antigo": "Shinju Shinju no Mi (Pó de Pérola)"
+      "antigo": "Semente de Madre Bruta",
+      "genero": "f"
     },
     "fruta-baku-kiri-no-mi-gas-de-choque": {
-      "nome": "Jambo de Bolsão Duro",
+      "nome": "Fruta do Gás de Choque",
       "trocar": [],
-      "antigo": "Baku-Kiri no Mi (Gás de Choque)"
+      "antigo": "Jambo de Bolsão Duro",
+      "genero": "f"
     },
     "fruta-kuro-raiden-no-mi-tempestade-seca": {
-      "nome": "Pitanga de Faísca Muda",
+      "nome": "Fruta da Tempestade Seca",
       "trocar": [],
-      "antigo": "Kuro-Raiden no Mi (Tempestade Seca)"
+      "antigo": "Pitanga de Faísca Muda",
+      "genero": "f"
     },
     "fruta-netsu-netsu-no-mi-onda-de-calor": {
-      "nome": "Cidra de Manto Abafado",
+      "nome": "Fruta da Onda de Calor",
       "trocar": [],
-      "antigo": "Netsu Netsu no Mi (Onda de Calor)"
+      "antigo": "Cidra de Manto Abafado",
+      "genero": "f"
     },
     "fruta-hoshi-kiri-no-mi-bruma-cosmica": {
-      "nome": "Pera de Nevoeiro Claro",
+      "nome": "Fruta da Bruma Cósmica",
       "trocar": [],
-      "antigo": "Hoshi-Kiri no Mi (Bruma Cósmica)"
+      "antigo": "Pera de Nevoeiro Claro",
+      "genero": "f"
     },
     "fruta-kuro-en-no-mi-fumaca-de-basalto": {
-      "nome": "Pinhão de Cinza Grossa",
+      "nome": "Fruta da Fumaça de Basalto",
       "trocar": [],
-      "antigo": "Kuro-En no Mi (Fumaça de Basalto)"
+      "antigo": "Pinhão de Cinza Grossa",
+      "genero": "f"
     },
     "fruta-sui-en-no-mi-vapor-carmesim": {
-      "nome": "Nêspera de Caldeira Rubra",
+      "nome": "Fruta do Vapor Carmesim",
       "trocar": [],
-      "antigo": "Sui-En no Mi (Vapor Carmesim)"
+      "antigo": "Nêspera de Caldeira Rubra",
+      "genero": "f"
     },
     "fruta-shinsei-shinsei-no-mi-centelha-nova": {
-      "nome": "Cacau de Estouro Claro",
+      "nome": "Fruta da Centelha Nova",
       "trocar": [],
-      "antigo": "Shinsei Shinsei no Mi (Centelha Nova)"
+      "antigo": "Cacau de Estouro Claro",
+      "genero": "f"
     },
     "fruta-kuro-kori-no-mi-gelo-abissal": {
-      "nome": "Goma de Laje Fria",
+      "nome": "Fruta do Gelo Abissal",
       "trocar": [],
-      "antigo": "Kuro-Kori no Mi (Gelo Abissal)"
+      "antigo": "Goma de Laje Fria",
+      "genero": "f"
     },
     "fruta-mera-mera-no-mi": {
-      "nome": "Fruta da Labareda Alta",
+      "nome": "Fruta da Chama",
       "trocar": [],
-      "antigo": "Mera Mera no Mi"
+      "antigo": "Fruta da Labareda Alta",
+      "genero": "f"
     },
     "fruta-yami-yami-no-mi": {
-      "nome": "Figo do Poço Cego",
+      "nome": "Fruta da Escuridão",
       "trocar": [],
-      "antigo": "Gerson Betume Gerson Betume no Mi"
+      "antigo": "Figo do Poço Cego",
+      "genero": "f"
     },
     "fruta-pika-pika-no-mi": {
-      "nome": "Cidra do Raio Claro",
+      "nome": "Fruta da Luz",
       "trocar": [],
-      "antigo": "Pika Pika no Mi"
+      "antigo": "Cidra do Raio Claro",
+      "genero": "f"
     },
     "fruta-magu-magu-no-mi": {
-      "nome": "Marmelo da Cratera Viva",
+      "nome": "Fruta do Magma",
       "trocar": [],
-      "antigo": "Magu Magu no Mi"
+      "antigo": "Marmelo da Cratera Viva",
+      "genero": "f"
     },
     "fruta-hie-hie-no-mi": {
-      "nome": "Pomo da Geada Dura",
+      "nome": "Fruta do Gelo",
       "trocar": [],
-      "antigo": "Hie Hie no Mi"
+      "antigo": "Pomo da Geada Dura",
+      "genero": "f"
     },
     "fruta-goro-goro-no-mi": {
-      "nome": "Ameixa do Estouro Azul",
+      "nome": "Fruta do Trovão",
       "trocar": [],
-      "antigo": "Goro Goro no Mi"
+      "antigo": "Ameixa do Estouro Azul",
+      "genero": "f"
     },
     "fruta-suna-suna-no-mi": {
-      "nome": "Tâmara da Duna Seca",
+      "nome": "Fruta da Areia",
       "trocar": [],
-      "antigo": "Suna Suna no Mi"
+      "antigo": "Tâmara da Duna Seca",
+      "genero": "f"
     },
     "fruta-moku-moku-no-mi": {
-      "nome": "Baga do Rolo de Névoa",
+      "nome": "Fruta da Fumaça",
       "trocar": [],
-      "antigo": "Moku Moku no Mi"
+      "antigo": "Baga do Rolo de Névoa",
+      "genero": "f"
     },
     "fruta-gasu-gasu-no-mi": {
-      "nome": "Cabaça do Ar Azougue",
+      "nome": "Fruta do Gás",
       "trocar": [],
-      "antigo": "Gasu Gasu no Mi"
+      "antigo": "Cabaça do Ar Azougue",
+      "genero": "f"
     },
     "fruta-kaze-kaze-no-mi-brisa-cortante": {
-      "nome": "Vagem da Ventania Fina",
+      "nome": "Fruta da Brisa Cortante",
       "trocar": [],
-      "antigo": "Kaze Kaze no Mi (Brisa Cortante)"
+      "antigo": "Vagem da Ventania Fina",
+      "genero": "f"
     },
     "fruta-hoshi-hoshi-no-mi-poeira-estelar": {
       "nome": "Semente do Pó Branco",
@@ -322,9 +382,10 @@
       "antigo": "Suna Suna no Mi (Areia)"
     },
     "fruta-goro-goro-no-mi-relampago": {
-      "nome": "Jambo de Faísca Alta",
+      "nome": "Fruta do Relâmpago",
       "trocar": [],
-      "antigo": "Goro Goro no Mi (Relâmpago)"
+      "antigo": "Jambo de Faísca Alta",
+      "genero": "f"
     },
     "fruta-hie-hie-no-mi-gelo": {
       "nome": "Sorva de Banco Frio",
@@ -347,9 +408,10 @@
       "antigo": "Magu Magu no Mi (Magma)"
     },
     "fruta-numa-numa-no-mi-pantano": {
-      "nome": "Goma de Atola-Bota",
+      "nome": "Fruta do Pântano",
       "trocar": [],
-      "antigo": "Numa Numa no Mi (Pântano)"
+      "antigo": "Goma de Atola-Bota",
+      "genero": "f"
     },
     "fruta-gasu-gasu-no-mi-gas": {
       "nome": "Nêspera de Bafo Vivo",
@@ -357,149 +419,178 @@
       "antigo": "Gasu Gasu no Mi (Gás)"
     },
     "fruta-yuki-yuki-no-mi-neve": {
-      "nome": "Pera de Floco Frio",
+      "nome": "Fruta da Neve",
       "trocar": [],
-      "antigo": "Yuki Yuki no Mi (Neve)"
+      "antigo": "Pera de Floco Frio",
+      "genero": "f"
     },
     "fruta-mori-mori-no-mi-floresta": {
-      "nome": "Caroço de Cipó Bravo",
+      "nome": "Fruta da Floresta",
       "trocar": [],
-      "antigo": "Mori Mori no Mi (Floresta)"
+      "antigo": "Caroço de Cipó Bravo",
+      "genero": "f"
     },
     "fruta-susu-susu-no-mi-fuligem": {
-      "nome": "Cacau de Picumã Preto",
+      "nome": "Fruta da Fuligem",
       "trocar": [],
-      "antigo": "Susu Susu no Mi (Fuligem)"
+      "antigo": "Cacau de Picumã Preto",
+      "genero": "f"
     },
     "fruta-mochi-mochi-no-mi": {
-      "nome": "Polpa da Massa Pesada",
+      "nome": "Fruta do Mochi",
       "trocar": [],
-      "antigo": "Mochi Mochi no Mi"
+      "antigo": "Polpa da Massa Pesada",
+      "genero": "f"
     },
     "fruta-ryuusei-ryuusei-no-mi-meteoro": {
-      "nome": "Baga da Queda Firme",
+      "nome": "Fruta do Meteoro",
       "trocar": [],
-      "antigo": "Ryuusei Ryuusei no Mi (Meteoro)"
+      "antigo": "Baga da Queda Firme",
+      "genero": "f"
     },
     "fruta-setsuna-setsuna-no-mi-instante": {
-      "nome": "Figo do Pisca Curto",
+      "nome": "Fruta do Instante",
       "trocar": [],
-      "antigo": "Setsuna Setsuna no Mi (Instante)"
+      "antigo": "Figo do Pisca Curto",
+      "genero": "f"
     },
     "fruta-inryoku-inryoku-no-mi-atracao": {
-      "nome": "Fruta do Puxo de Cabo",
+      "nome": "Fruta da Atração",
       "trocar": [],
-      "antigo": "Inryoku Inryoku no Mi (Atração)"
+      "antigo": "Fruta do Puxo de Cabo",
+      "genero": "f"
     },
     "fruta-hanryoku-hanryoku-no-mi-repulsao": {
-      "nome": "Pomo do Empurrão Seco",
+      "nome": "Fruta da Repulsão",
       "trocar": [],
-      "antigo": "Hanryoku Hanryoku no Mi (Repulsão)"
+      "antigo": "Pomo do Empurrão Seco",
+      "genero": "f"
     },
     "fruta-kodo-kodo-no-mi-pulso-cardiaco": {
-      "nome": "Ameixa do Tambor de Peito",
+      "nome": "Fruta do Pulso Cardíaco",
       "trocar": [],
-      "antigo": "Kodo Kodo no Mi (Pulso Cardíaco)"
+      "antigo": "Ameixa do Tambor de Peito",
+      "genero": "f"
     },
     "fruta-kyomei-kyomei-no-mi-ressonancia": {
-      "nome": "Cabaça do Eco em Cadeia",
+      "nome": "Fruta da Ressonância",
       "trocar": [],
-      "antigo": "Kyomei Kyomei no Mi (Ressonância)"
+      "antigo": "Cabaça do Eco em Cadeia",
+      "genero": "f"
     },
     "fruta-juuryoku-kaku-no-mi-nucleo-pesado": {
-      "nome": "Noz de Chumbo no Punho",
+      "nome": "Fruta do Núcleo Pesado",
       "trocar": [],
-      "antigo": "Juuryoku-Kaku no Mi (Núcleo Pesado)"
+      "antigo": "Noz de Chumbo no Punho",
+      "genero": "f"
     },
     "fruta-kagaku-kagaku-no-mi-reacao": {
-      "nome": "Marmelo da Palma Quente",
+      "nome": "Fruta da Reação",
       "trocar": [],
-      "antigo": "Kagaku Kagaku no Mi (Reação)"
+      "antigo": "Marmelo da Palma Quente",
+      "genero": "f"
     },
     "fruta-kikan-kikan-no-mi-mola-primordial": {
-      "nome": "Vagem do Tranco Dobrado",
+      "nome": "Fruta da Mola Primordial",
       "trocar": [],
-      "antigo": "Kikan Kikan no Mi (Mola Primordial)"
+      "antigo": "Vagem do Tranco Dobrado",
+      "genero": "f"
     },
     "fruta-kansei-kansei-no-mi-inercia": {
-      "nome": "Cidra do Embalo Reto",
+      "nome": "Fruta da Inércia",
       "trocar": [],
-      "antigo": "Kansei Kansei no Mi (Inércia)"
+      "antigo": "Cidra do Embalo Reto",
+      "genero": "f"
     },
     "fruta-kurai-kurai-no-mi-peso-absoluto": {
-      "nome": "Tâmara do Tombo Grosso",
+      "nome": "Fruta do Peso Absoluto",
       "trocar": [],
-      "antigo": "Kurai Kurai no Mi (Peso Absoluto)"
+      "antigo": "Tâmara do Tombo Grosso",
+      "genero": "f"
     },
     "fruta-mugen-ho-no-mi-eco-de-passo": {
-      "nome": "Semente do Rastro Falso",
+      "nome": "Fruta do Eco de Passo",
       "trocar": [],
-      "antigo": "Mugen-Ho no Mi (Eco de Passo)"
+      "antigo": "Semente do Rastro Falso",
+      "genero": "f"
     },
     "fruta-shinzo-shinzo-no-mi-batida-sismica": {
-      "nome": "Caju do Passo Rachado",
+      "nome": "Fruta da Batida Sísmica",
       "trocar": [],
-      "antigo": "Shinzo Shinzo no Mi (Batida Sísmica)"
+      "antigo": "Caju do Passo Rachado",
+      "genero": "f"
     },
     "fruta-ketsui-ketsui-no-mi-determinacao": {
-      "nome": "Azeitona do Osso Teimoso",
+      "nome": "Fruta da Determinação",
       "trocar": [],
-      "antigo": "Ketsui Ketsui no Mi (Determinação)"
+      "antigo": "Azeitona do Osso Teimoso",
+      "genero": "f"
     },
     "fruta-jiku-jiku-no-mi-eixo": {
-      "nome": "Pitanga do Pião de Ferro",
+      "nome": "Fruta do Eixo",
       "trocar": [],
-      "antigo": "Jiku Jiku no Mi (Eixo)"
+      "antigo": "Pitanga do Pião de Ferro",
+      "genero": "f"
     },
     "fruta-haten-haten-no-mi-ruptura": {
-      "nome": "Jambo de Racha-Tábua",
+      "nome": "Fruta da Ruptura",
       "trocar": [],
-      "antigo": "Haten Haten no Mi (Ruptura)"
+      "antigo": "Jambo de Racha-Tábua",
+      "genero": "f"
     },
     "fruta-shindo-shindo-no-mi-tremor-curto": {
-      "nome": "Pinhão do Baque Raso",
+      "nome": "Fruta do Tremor Curto",
       "trocar": [],
-      "antigo": "Shindo Shindo no Mi (Tremor Curto)"
+      "antigo": "Pinhão do Baque Raso",
+      "genero": "f"
     },
     "fruta-soku-soku-no-mi-aceleracao": {
-      "nome": "Ginja do Fio de Vela",
+      "nome": "Fruta da Aceleração",
       "trocar": [],
-      "antigo": "Soku Soku no Mi (Aceleração)"
+      "antigo": "Ginja do Fio de Vela",
+      "genero": "f"
     },
     "fruta-bogu-bogu-no-mi-couraca-viva": {
-      "nome": "Pera de Casco Fosco",
+      "nome": "Fruta da Couraça Viva",
       "trocar": [],
-      "antigo": "Bogu Bogu no Mi (Couraça Viva)"
+      "antigo": "Pera de Casco Fosco",
+      "genero": "f"
     },
     "fruta-koku-koku-no-mi-marca-do-choque": {
-      "nome": "Goma do Estalo Tardio",
+      "nome": "Fruta da Marca do Choque",
       "trocar": [],
-      "antigo": "Koku Koku no Mi (Marca do Choque)"
+      "antigo": "Goma do Estalo Tardio",
+      "genero": "f"
     },
     "fruta-hansei-hansei-no-mi-espelho-de-forca": {
-      "nome": "Sorva de Troco Cheio",
+      "nome": "Fruta do Espelho de Força",
       "trocar": [],
-      "antigo": "Hansei Hansei no Mi (Espelho de Força)"
+      "antigo": "Sorva de Troco Cheio",
+      "genero": "f"
     },
     "fruta-tetsu-kaku-no-mi-densidade": {
-      "nome": "Caroço de Boia e Âncora",
+      "nome": "Fruta da Densidade",
       "trocar": [],
-      "antigo": "Tetsu-Kaku no Mi (Densidade)"
+      "antigo": "Caroço de Boia e Âncora",
+      "genero": "f"
     },
     "fruta-geki-geki-no-mi-impacto-direto": {
-      "nome": "Nêspera de Fura-Fardo",
+      "nome": "Fruta do Impacto Direto",
       "trocar": [],
-      "antigo": "Geki Geki no Mi (Impacto Direto)"
+      "antigo": "Nêspera de Fura-Fardo",
+      "genero": "f"
     },
     "fruta-kuro-kaku-no-mi-vortice": {
-      "nome": "Cacau do Ralo de Vento",
+      "nome": "Fruta do Vórtice",
       "trocar": [],
-      "antigo": "Kuro-Kaku no Mi (Vórtice)"
+      "antigo": "Cacau do Ralo de Vento",
+      "genero": "f"
     },
     "fruta-nami-nami-no-mi-mare-corporal": {
-      "nome": "Polpa do Balanço de Quilha",
+      "nome": "Fruta da Maré Corporal",
       "trocar": [],
-      "antigo": "Nami Nami no Mi (Maré Corporal)"
+      "antigo": "Polpa do Balanço de Quilha",
+      "genero": "f"
     }
   }
 }
