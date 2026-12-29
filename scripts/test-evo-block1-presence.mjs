@@ -22,6 +22,9 @@ import { findChrome } from './lib/chrome-path.mjs';
 const ROOT = process.cwd();
 const MODULES = [
   'public/js/00-codex-dados.js',
+  'public/js/codex/mundo.js',
+  'public/js/codex/jutsus.js',
+  'public/js/codex/lore.js',
   'public/js/01-state-and-world-catalogs.js',
   'public/js/02-rules-and-power-catalogs.js',
   'public/js/03-rules-authority.js',
@@ -323,6 +326,8 @@ await test('B1-05: [Chromium Real] Aba Local separa fisicamente presentes de rum
     await cdp.send('Runtime.enable');
     await cdp.send('Page.navigate', { url: 'http://localhost:3000/game.html' });
     await new Promise(r => setTimeout(r, 1200));
+    // O códex pesado só baixa quando a tela pede: aqui ele chega antes, para as abas abrirem na mesma hora.
+    await cdp.eval("UVP_PACOTES.pedir('jutsus', 'lore')");
 
     const domCheck = await cdp.eval(`(() => {
       localStorage.clear();

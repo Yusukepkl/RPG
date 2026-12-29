@@ -878,7 +878,8 @@
       const replyDamage = p.reply && def.id === 'PLAYER'
         ? Math.round((COMBAT_FLOW.replyByRank[actorRankFromScores(atk.scores)] || COMBAT_FLOW.replyByRank.E)
           * (1 - COMBAT_FLOW.replySwing + 2 * COMBAT_FLOW.replySwing * detRand('revide|' + atk.id + '|' + v.worldSim.day + '|' + v.combat.turnCount))
-          * (1 + v.combat.playerFatigue * COMBAT_FLOW.replyPerFatigue) * (p.retreating ? COMBAT_FLOW.retreatMult : 1) * armorMult)
+          * (1 + v.combat.playerFatigue * COMBAT_FLOW.replyPerFatigue) * (p.retreating ? COMBAT_FLOW.retreatMult : 1) * armorMult
+          * (1 + (1 - getInjuryPenalty('Capitão', 'resistencia').multiplier) * COMBAT_FLOW.hurtTaken))
         : 0;
       const physicalDamageApplied = (interaction && interaction.touches === false)
         ? 0
@@ -1061,27 +1062,44 @@
   }
 
   /**
-   * O capitão cai (COMBAT_FLOW.defeat): perde parte do dinheiro, ganha uma lesão de poucos dias e acorda
-   * com pouca vida. A história não acaba aqui; quem conta as horas é a cena.
+   * O capitão cai (COMBAT_FLOW.defeat): perde parte do dinheiro, fica ferido por dias e pode perder uma
+   * peça, um tripulante (preso, com resgate) e parte da fama. A história não acaba aqui; quem conta as
+   * horas é a cena. Os sorteios saem da semente da campanha.
    */
   function captainFalls(foeId, tx) {
     const D = COMBAT_FLOW.defeat;
     const v = ensureState();
     const vit = v.combat.actorVitals.PLAYER;
     const purse = Math.max(0, Number(state.meta.berries) || 0);
-    const lost = Math.min(D.berriesLossMax, Math.round(purse * D.berriesLossPct / 100));
+    const lost = Math.round(purse * D.berriesLossPct / 100);
     vit.hp = Math.max(1, Math.round(vit.maxHp * D.wakeHpPct / 100));
     vit.status = 'ativo';
     v.combat.opening = null;
     state.meta.berries = purse - lost;
     const foe = findKnownNpc(foeId);
     const foeName = foe ? foe.name : String(foeId);
-    addInjury('Capitão', D.injury.label, { part: D.injury.part, severity: D.injury.severity, days: D.injury.days, cause: 'COMBAT_DEFEAT' });
+    const salt = 'queda|' + livingSeed() + '|' + String(foeId) + '|' + v.worldSim.day + '|' + v.combat.turnCount;
+    const rnd = npcRng(salt);
+    const who = defenderSide(foeId);
+    const wound = defeatWound(rnd());
+    const gearLost = who.side !== 'civil' && rnd() * 100 < D.stealPct ? stealGear(foeId, rnd(), tx) : null;
+    const taken = (who.side === 'marinha' || who.side === 'cacador') && rnd() * 100 < D.capturePct ? arcsCaptureInDefeat(rnd(), salt, tx) : null;
+    // No mar ninguém de fora viu a queda.
+    const fame = v.voyage.active ? null : fameAfterDefeat(foeName, tx);
     if (foe) npcHistory(foe, v.worldSim.day, 'Derrubou ' + captainDisplayName() + ' numa briga.');
     safeLedger('DERROTA', foeName + ' derrubou o capitão' + (lost ? ': -' + formatBerries(lost) : '') + '.');
     recordCauseSafe('CAPTAIN_DEFEATED', foeName + ' derrubou o capitão', v.worldSim.day, ['PLAYER', String(foeId)], ['UVP_COMBAT_RESOLVER']);
-    if (tx) tx.queueEvent('CAPTAIN_DEFEATED', { foeId: String(foeId), berriesLost: lost, hpAfter: vit.hp }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
-    return { foeId: String(foeId), foeName, berriesLost: lost, hours: D.hours, hpAfter: vit.hp, maxHp: vit.maxHp };
+    if (tx) tx.queueEvent('CAPTAIN_DEFEATED', { foeId: String(foeId), berriesLost: lost, hpAfter: vit.hp, gearLost: gearLost ? gearLost.instId : null, memberTaken: taken ? taken.id : null, bounty: fame ? fame.to : null }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
+    return { foeId: String(foeId), foeName, berriesLost: lost, hours: D.hours, hpAfter: vit.hp, maxHp: vit.maxHp, wound: { label: wound.label, part: wound.part, days: wound.daysRemaining }, gearLost, taken, fame };
+  }
+
+  /** Ferida de quem caiu: uma só. Cair de novo com ela aberta reabre a mesma, com o prazo inteiro. */
+  function defeatWound(roll) {
+    const list = COMBAT_FLOW.defeat.wounds;
+    const open = (state.injuries || []).find(i => i && i.cause === 'COMBAT_DEFEAT' && i.target === 'Capitão' && !i.permanent);
+    const w = (open && list.find(x => x.part === open.part)) || list[Math.min(list.length - 1, Math.floor(roll * list.length))];
+    if (open) state.injuries = state.injuries.filter(i => i !== open);
+    return addInjury('Capitão', w.label, { part: w.part, severity: w.severity, days: w.days, cause: 'COMBAT_DEFEAT' });
   }
 
   /**
@@ -2885,7 +2903,7 @@
       bodies: (typeof POWER_BODY_RULES !== 'undefined') ? POWER_BODY_RULES : {},
       nullifiers: (typeof POWER_NULLIFIERS !== 'undefined') ? POWER_NULLIFIERS : {},
       stages: (typeof POWER_STAGES !== 'undefined') ? POWER_STAGES : [{ stage: 1, label: 'Desperto', xp: 0, energy: 40 }],
-      tuning: (typeof POWER_TUNING !== 'undefined') ? POWER_TUNING : { xpPerTechniqueUse: 6, xpPerTrainingScene: 20, energyRegenPerDay: 35, energyRegenOnRest: 20, axisStepScore: 8, playerAxesBase: { PD: 'D', HT: 'D+', EI: 'C', RV: 'C', IP: 'E+' } }
+      tuning: (typeof POWER_TUNING !== 'undefined') ? POWER_TUNING : { xpPerTechniqueUse: 2, xpPerTrainingScene: 5, energyRegenPerDay: 35, energyRegenOnRest: 20, axisStepScore: 8, playerAxesBase: { PD: 'D', HT: 'D+', EI: 'C', RV: 'C', IP: 'E+' } }
     };
   }
 
@@ -3139,7 +3157,7 @@
         stageLabel: st.label,
         stageName: sysId === 'akuma_no_mi' ? st.label : powerStageName(sysId, st.stage),
         gate: gateView(ps, sysId, st.stage),
-        xp: ps.mastery[sysId],
+        xp: Math.floor(ps.mastery[sysId]),
         nextStageXp: nextSt ? nextSt.xp : null,
         energy: ps.energy[sysId],
         maxEnergy: maxEnergyFor(ps, sysId),
@@ -3153,6 +3171,7 @@
     const pact = ps.pact ? powerPactOf(ps.affinityId) : null;
     return {
       affinityId: ps.affinityId, fruit, pendingFruit, systems, lastTechnique: ps.lastTechnique,
+      trainedToday: Number.isFinite(ps.lastTrainDay) && ps.lastTrainDay === livingDay(),
       path: pathView(ps.path), secondPath: pathView(ps.secondPath),
       birthright: ps.birthrightAwake ? pathView(ps.birthright) : null,
       pact: pact ? { id: pact.id, name: pact.name, price: pact.price, day: ps.pact.day } : null
@@ -3330,7 +3349,8 @@
     const talent = isFruit ? null : POWER_POTENTIAL[ps.potential];
     const mult = isFruit ? ((fruitRank && RANK_RULES.fruitMasteryMult[fruitRank]) || 1) : (talent ? talent.mult : 1);
     const now = Math.max(0, Number(ps.mastery[sysId] || 0));
-    let goal = now + Math.round(amount * mult);
+    // Uma casa decimal: com ganhos pequenos, o talento e o mestre sumiriam no arredondamento.
+    let goal = Math.round((now + amount * mult) * 10) / 10;
     const next = powerData().stages.find(s => s.stage === stageForXp(now).stage + 1);
     if (next && !isFruit && goal >= next.xp && !gateOpen(ps, next.stage)) goal = Math.max(now, next.xp - 1);
     return raiseStage(ps, sysId, goal, tx);
@@ -3432,14 +3452,15 @@
     return tradition && tradition.systemId === ps.affinityId && cultureBond(own) >= R.minCultureBond ? { id: null, name: '' } : null;
   }
 
-  /** Cena de treino: maestria sem gastar energia em combate. Com mestre rende mais e conta para a virada. */
+  /** Cena de treino, uma por dia: maestria sem gastar energia em combate. Com mestre rende mais e conta para a virada. */
   function trainSystem(sysId, reason) {
     const ps = ensurePowerSheet();
     const id = String(sysId || (ps && ps.affinityId) || '').toLowerCase();
     if (!ps || !activeSystemIds(ps).includes(id)) return { ok: false, msg: 'O capitão não tem esse poder.' };
-    const blocked = playerGate('train_power');
+    const blocked = playerGate('train_power', { lastDay: ps.lastTrainDay });
     if (blocked) return blocked;
     return runTx('Treino de poder (' + id + ')', ['UVP_POWER_ENGINE'], (tx) => {
+      ps.lastTrainDay = livingDay();
       const master = id === ps.affinityId ? masterHere() : null;
       const before = stageForXp(ps.mastery[id]).stage;
       const wasHeld = Boolean((gateView(ps, id, before) || {}).held);
@@ -3451,7 +3472,7 @@
       const stage = stageForXp(ps.mastery[id]).stage;
       if (tx) tx.queueEvent('POWER_TRAINED', { systemId: id, stage, reason: String(reason || 'Treino') }, { sourceEngine: 'UVP_POWER_ENGINE' });
       else safeSave();
-      return { ok: true, systemId: id, stage, xp: ps.mastery[id], stageUp: stage > before, master };
+      return { ok: true, systemId: id, stage, xp: Math.floor(ps.mastery[id]), stageUp: stage > before, master };
     });
   }
 
@@ -4958,8 +4979,47 @@
     return pool[Math.floor(detHash('saque-item|' + defenderId + '|' + salt) * pool.length)];
   }
 
-  /** Saque de um derrotado: grava a peça no baú (dentro do turno de combate). */
+  /** Quem derrubou o capitão leva uma peça equipada. Ela fica com essa pessoa até o capitão vencê-la. */
+  function stealGear(foeId, roll, tx) {
+    const g = ensureGear();
+    const worn = Object.keys(g.equipped).filter(s => g.items[g.equipped[s]]).sort();
+    if (!worn.length) return null;
+    const slot = worn[Math.floor(roll * worn.length)];
+    const inst = g.items[g.equipped[slot]];
+    const item = catalogItem(inst.itemId);
+    const key = String(foeId || '').toUpperCase();
+    const name = item ? item.name : 'uma peça';
+    gearRegister(inst, 'Levada por ' + gearLoserName(foeId) + ' depois de uma derrota.');
+    if (!g.stolen || typeof g.stolen !== 'object') g.stolen = {};
+    g.stolen[key] = (g.stolen[key] || []).concat([inst]);
+    delete g.items[inst.instId];
+    g.equipped[slot] = null;
+    gearLog(g, name + ' ficou com ' + gearLoserName(foeId) + '.');
+    if (tx) tx.queueEvent('GEAR_STOLEN', { instId: inst.instId, foeId: key }, { sourceEngine: 'UVP_EQUIPMENT_ENGINE' });
+    return { instId: inst.instId, name };
+  }
+
+  /** O que essa pessoa tinha levado do capitão volta para o baú. */
+  function recoverStolen(foeId) {
+    const g = ensureGear();
+    const key = String(foeId || '').toUpperCase();
+    const list = (g.stolen && g.stolen[key]) || [];
+    if (!list.length) return null;
+    delete g.stolen[key];
+    const back = list.map(inst => {
+      const item = catalogItem(inst.itemId);
+      g.items[inst.instId] = inst;
+      gearRegister(inst, 'Retomada de ' + gearLoserName(foeId) + '.');
+      gearLog(g, (item ? item.name : 'Uma peça') + ' voltou para o baú.');
+      return { instId: inst.instId, itemId: inst.itemId, name: item ? item.name : 'uma peça', rank: inst.rank };
+    });
+    return Object.assign({}, back[0], { name: back.map(x => x.name).join(' e '), returned: true });
+  }
+
+  /** Saque de um derrotado: o que era do capitão volta; senão, grava a peça no baú (dentro do turno de combate). */
   function lootFrom(defenderId, defenderRank, salt) {
+    const back = recoverStolen(defenderId);
+    if (back) return back;
     const item = lootPick(defenderId, defenderRank, salt);
     if (!item) return null;
     const got = acquireItem(item.id, { source: 'saque de ' + gearLoserName(defenderId) });
@@ -6687,6 +6747,7 @@
     if (!L.strawHat || typeof L.strawHat !== 'object') L.strawHat = { done: 0, log: [] };
     if (!Array.isArray(L.strawHat.log)) L.strawHat.log = [];
     if (!L.warlord || typeof L.warlord !== 'object') L.warlord = { status: 'nenhum', seat: null, untilDay: 0, nextOfferDay: 0, sinceDay: null, order: null, nextOrderDay: 0, orderSeq: 0, burned: false };
+    if (!L.pursuit || typeof L.pursuit !== 'object') L.pursuit = { lastDay: 0, count: 0, facId: null, npcId: null };
     ensurePressSlice(L);
     if (oldLog) backfillIslandLog(L);
     return L;
@@ -7816,11 +7877,11 @@
     return poster;
   }
 
-  /** Sobe um cartaz em `steps` passos da faixa do rank; foto errada some com a foto nova. */
-  function raisePoster(p, steps, rank, rnd, day, ceiling, tx) {
+  /** Sobe um cartaz do bando em `steps` passos (`pace`: outra regra de passo); foto errada some com a foto nova. */
+  function raisePoster(p, steps, rank, rnd, day, ceiling, tx, pace) {
     const old = p.valor;
     let val = old;
-    for (let i = 0; i < steps; i++) val = bountyAfterPoster(val, rank, rnd());
+    for (let i = 0; i < steps; i++) val = (pace || playerBountyAfterFeat)(val, rank, rnd());
     if (ceiling !== null && ceiling !== undefined) val = Math.min(val, floorBounty(ceiling));
     if (val <= old) return false;
     p.valorAntigo = old;
@@ -7830,6 +7891,38 @@
     if (p.erro === 'foto') p.erro = null;
     if (tx) tx.queueEvent('BOUNTY_ISSUED', { posterId: p.id, alvo: p.alvo, valor: val, valorAntigo: old, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
     return true;
+  }
+
+  /**
+   * O cais viu o capitão cair: o cartaz perde fameLossPct, sem passar de quem é do bando para baixo nem do
+   * limiar de quem já é da Pior Geração. Sem cartaz ainda, esquece-se um feito guardado.
+   * @returns {{from: number, to: number}|null}
+   */
+  function fameAfterDefeat(foeName, tx) {
+    const L = ensureLiving();
+    const cp = captainPoster(L);
+    if (!cp) { L.pendingFeats = Math.max(0, L.pendingFeats - 1); return null; }
+    if (cp.estado !== 'ativo') return null;
+    const top = posterList(L).filter(p => p !== cp && String(p.alvo).startsWith('crew:')).reduce((m, p) => Math.max(m, Number(p.valor) || 0), 0);
+    const a = arcsState();
+    const named = Boolean(a && a.supernovas && a.supernovas.some(s => s.alvo === cp.alvo));
+    const least = Math.max(BOUNTY_BANDS.E[0], top * DEED_TUNING.captainOverMember, named ? ARC_TUNING.SUPERNOVA_THRESHOLD : 0);
+    const cut = floorBounty(cp.valor * (1 - COMBAT_FLOW.defeat.fameLossPct / 100));
+    const from = cp.valor;
+    // O piso não pode cair no arredondamento.
+    const to = cut >= least ? cut : roundBounty(least) >= least ? roundBounty(least) : roundBounty(least) + (least <= 10000000 ? 100000 : 1000000);
+    if (to >= from) return null;
+    const day = livingDay();
+    cp.valorAntigo = from;
+    cp.valor = to;
+    cp.diaAtualizado = day;
+    const region = pressRegionOf(state.islandCode || null, weatherHere().region);
+    const isl = state.islandCode ? islandByCode(state.islandCode) : null;
+    publishNews({ tipo: 'derrota', region, code: state.islandCode || null, rank: cp.rank, aboutPlayer: true, valor: to, cartazes: [cp.id], envolvidos: ['crew:capitao'],
+      headline: '{capitao} cai em {ilha}, e o cartaz encolhe', subtitulo: 'Quem estava no cais conta que {rival} ficou de pé.', verdade: foeName + ' derrubou ' + captainDisplayName() + '.',
+      fields: playerNewsFields(region, isl ? isl.name : null, { rival: foeName }) });
+    if (tx) tx.queueEvent('BOUNTY_ISSUED', { posterId: cp.id, alvo: cp.alvo, valor: to, valorAntigo: from, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
+    return { from, to };
   }
 
   /**
@@ -8174,6 +8267,52 @@
     return { region, heat, hunt: h ? { fac: h.fac, untilDay: h.untilDay } : null };
   }
 
+  /** Por que ninguém alcança o capitão agora (texto curto) ou null se a rua está livre para quem procura. */
+  function pursuitBlock(L, day) {
+    const v = ensureState();
+    if (!v.arc1 || v.arc1.status !== 'concluido') return 'arco 1';
+    if (v.arcs && v.arcs.phase) return 'arco em cena';
+    if (v.voyage && v.voyage.active) return 'no mar';
+    const poster = captainPoster(L);
+    if (!poster || poster.estado !== 'ativo') return 'sem cartaz';
+    // De cama depois de uma derrota: quem escondeu o capitão ainda esconde.
+    if ((state.injuries || []).some(i => i && i.cause === 'COMBAT_DEFEAT' && day - Number(i.startedDay) < COMBAT_FLOW.defeat.bedDays)) return 'de cama';
+    const band = pursuitBandFor(playerTotalBounty());
+    // O sossego conta da última chegada ou do primeiro dia do cartaz: a notícia leva tempo para virar gente.
+    const since = Math.max(Number(L.pursuit.lastDay) || 0, Number(poster.diaEmissao) || 0);
+    return !band || day - since < band.gapDays ? 'sossego' : null;
+  }
+
+  /**
+   * Caçador de recompensa ou Marinha que alcança o capitão nesta cena (ADR 0016, parte 2). A chance, o lado
+   * e o rank vêm do valor dos cartazes; o calor e a caçada da região somam. A pessoa nasce no gerador de NPCs.
+   * @param {number} sceneNumber entra na semente do sorteio
+   * @returns {null|{npc: object, facId: string, total: number, vitals: object}}
+   */
+  function pursuitArrival(sceneNumber) {
+    return runTx('Quem vem atrás do cartaz', ['UVP_LIVING_WORLD', 'UVP_PROCEDURAL_ENGINE'], (tx) => {
+      ensureLivingWorld();
+      const L = ensureLiving();
+      const day = livingDay();
+      if (pursuitBlock(L, day)) return { ok: true, arrival: null };
+      const total = playerTotalBounty();
+      const here = encounterPressureHere();
+      const rnd = npcRng(npcHash32(livingSeed() + '|perseguicao|' + day + '|' + sceneNumber));
+      const pick = pursuitPick({ total, heat: here.heat, hunt: here.hunt, present: presenceIn(here.region).map(p => p.id) }, rnd(), rnd());
+      if (!pick) return { ok: true, arrival: null };
+      const made = window.UVP_PROCEDURAL_ENGINE.generateLocalNpc({ salt: 'cartaz-' + sceneNumber, forceKind: 'combatente', classId: 'combatente', rankMin: pick.band.ranks[0], rankMax: pick.band.ranks[1] });
+      // Lugar sem porto para chegar: hoje ninguém alcança.
+      if (!made || !made.ok || !made.npc) return { ok: true, arrival: null };
+      const npc = made.npc;
+      npc.role = pursuerRole(pick.facId, npc.rank, npc.gender);
+      npcHistory(npc, day, 'Chegou atrás do cartaz do capitão.');
+      L.pursuit = { lastDay: day, count: L.pursuit.count + 1, facId: pick.facId, npcId: npc.id };
+      tx.queueEvent('BOUNTY_PURSUIT_ARRIVED', { npcId: npc.id, facId: pick.facId, rank: npc.rank, total, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
+      const vit = window.UVP_COMBAT_RESOLVER.getActorVitals(npc.id);
+      return { ok: true, arrival: { npc, facId: pick.facId, total, vitals: { hp: vit.hp, maxHp: vit.maxHp } } };
+    }).arrival || null;
+  }
+
   /**
    * Entrega um preso à Marinha (13.2, ato entregar-procurado): só com o navio no porto e a Marinha
    * presente na região. Paga o cartaz do preso e ele sai da lista. Recusa sem mexer em nada.
@@ -8284,7 +8423,7 @@
       // O valor pode já passar do teto do rank do cartaz: sobe na faixa em que ele está.
       const fits = RANK_TIERS.findIndex(r => BOUNTY_BANDS[r][1] > cp.valor);
       const rank = RANK_TIERS[Math.max(rankIndex(cp.rank), fits < 0 ? RANK_TIERS.length - 1 : fits)];
-      raisePoster(cp, WARLORD_RULES.breakPosterSteps, rank, npcRng('pacto|' + livingSeed() + '|' + day), day, null, tx);
+      raisePoster(cp, WARLORD_RULES.breakPosterSteps, rank, npcRng('pacto|' + livingSeed() + '|' + day), day, null, tx, bountyAfterPoster);
     }
     const seat = w.seat;
     closeWarlordOrder();
@@ -8560,6 +8699,7 @@
     newsNameOf,
     interveneInStep,
     encounterPressureHere,
+    pursuitArrival,
     islandHistory,
     noteIsland: (code, entry) => runTx('Histórico da ilha ' + code, ['UVP_LIVING_WORLD'], () => ({ ok: true, added: Boolean(islandByCode(code)) && writeIslandNote(ensureLiving(), code, Object.assign({ day: livingDay() }, entry)) }), { persist: false }),
     deliverPrisoner,
@@ -9397,11 +9537,13 @@
     const hurt = pickOne([{ name: 'Capitão' }].concat(free), rnd);
     addInjury(hurt.name, 'Queimadura da fuga', { days: T.injuryDays[0] + Math.floor(rnd() * (T.injuryDays[1] - T.injuryDays[0] + 1)), part: 'braço', severity: 'moderada', cause: 'ARC5_ESCAPE' });
     const pool = free.filter(m => !a.supernovas.some(s => s.id === m.id));
-    if (free.length + 1 >= T.captureMinCrew && pool.length && rnd() * 100 < T.capturePct[rel] + hid * ARC_TUNING.hide.capturePct) arcsCapture(a, pickOne(pool, rnd), tx);
-    a.escape = { day: livingDay(), toCode: toCode || null, relation: rel, wear, hurt: hurt.name, storm: Boolean(storm) };
+    const jailed = Boolean(a.captured && a.captured.status === 'preso');
+    let taken = null;
+    if (!jailed && free.length + 1 >= T.captureMinCrew && pool.length && rnd() * 100 < T.capturePct[rel] + hid * ARC_TUNING.hide.capturePct) taken = arcsCapture(a, pickOne(pool, rnd), tx);
+    a.escape = { day: livingDay(), toCode: toCode || null, relation: rel, wear, hurt: hurt.name, storm: Boolean(storm), taken: taken ? taken.id : null };
     const helped = rival && rel === 'aliada' ? rival.name + ' abriu caminho com fogo de cobertura. ' : rival && rel === 'inimiga' ? rival.name + ' mostrou à Marinha por onde o bando ia passar. ' : '';
     const name = hurt.name === 'Capitão' ? captainDisplayName() : hurt.name;
-    const text = helped + (friends ? 'A gente do lugar baixou a corrente do porto para o bando passar. ' : '') + (hid ? 'O bando saiu do esconderijo no escuro. ' : '') + 'O casco abriu, e ' + name + ' saiu com o braço queimado.' + (a.captured ? ' ' + a.captured.name + ' ficou para trás, na mão da Marinha.' : '');
+    const text = helped + (friends ? 'A gente do lugar baixou a corrente do porto para o bando passar. ' : '') + (hid ? 'O bando saiu do esconderijo no escuro. ' : '') + 'O casco abriu, e ' + name + ' saiu com o braço queimado.' + (taken ? ' ' + taken.name + ' ficou para trás, na mão da Marinha.' : '');
     arcsMark(a, 'C7', text, tx, a.milestones.C6.causeId);
     arcsJournal(livingDay(), text);
     a.notes.push(text);
@@ -9431,15 +9573,15 @@
     });
   }
 
-  /** Alguém fica preso: continua no bando e guarda a função até o resgate. */
-  function arcsCapture(a, m, tx) {
-    const seed = arcsSeed(a, 'prisao');
-    const at = arcsPlace(a);
+  /** Alguém fica preso: continua no bando e guarda a função até o resgate. Devolve quem foi, ou null. */
+  function arcsCapture(a, m, tx, salt) {
+    const seed = arcsSeed(a, salt || 'prisao');
+    const at = salt ? { code: state.islandCode || null, region: weatherHere().region } : arcsPlace(a);
     const from = islandPosition(at.code);
-    const inRegion = (r) => islandsOfRegion(r).filter(i => !i.rumorOnly && i.code !== a.stage.code && i.code !== at.code && controllerOf(i.code).fac === 'fac-mar');
+    const inRegion = (r) => islandsOfRegion(r).filter(i => !i.rumorOnly && (!a.stage || i.code !== a.stage.code) && i.code !== at.code && controllerOf(i.code).fac === 'fac-mar');
     let pool = inRegion(at.region);
     if (!pool.length) pool = inRegion('Grand Line');
-    if (!pool.length) return;
+    if (!pool.length) return null;
     const near = pool.slice().sort((x, y) => Math.abs(islandPosition(x.code) - from) - Math.abs(islandPosition(y.code) - from)).slice(0, 5);
     const jail = near[npcHash32(seed) % near.length];
     const day = livingDay();
@@ -9450,6 +9592,19 @@
     if (posterList(ensureLiving()).some(p => p.alvo === 'crew:' + m.id)) setPosterState('crew:' + m.id, 'capturado');
     arcsCause('CREW_CAPTURED', m.name + ' foi preso e levado para ' + jail.name, [String(m.id), jail.code], a.rootCauseId);
     if (tx) tx.queueEvent('CREW_MEMBER_CAPTURED', { memberId: m.id, name: m.name, code: jail.code, day }, { sourceEngine: 'UVP_ARCS' });
+    return { id: m.id, name: m.name, place: jail.name };
+  }
+
+  /**
+   * Marinha ou caçador venceu a luta e leva um tripulante livre. Só com os arcos abertos (é por eles que o
+   * resgate aparece), fora da catástrofe, um preso por vez e sem deixar o capitão sozinho.
+   */
+  function arcsCaptureInDefeat(roll, salt, tx) {
+    const a = arcsState();
+    if (!a || !a.current || a.phase || (a.captured && a.captured.status === 'preso')) return null;
+    const free = arcsFreeCrew();
+    if (free.length < COMBAT_FLOW.defeat.minFreeCrew) return null;
+    return arcsCapture(a, free[Math.floor(roll * free.length)], tx, salt);
   }
 
   function arcsEscape(toCode) {
@@ -9457,7 +9612,7 @@
     if (!a || a.phase !== 'fuga') return { ok: false, msg: 'Não há de que fugir agora.' };
     const r = startVoyage(state.islandCode, toCode, false);
     if (!r || !r.ok) return r || { ok: false, msg: 'O navio não saiu.' };
-    return { ok: true, voyage: r.voyage, prose: 'O bando corta as amarras a facão. A proa aponta para ' + r.voyage.toName + ', com o céu vermelho na popa.', note: 'Fuga: casco -' + a.escape.wear + ', ferimento em ' + a.escape.hurt + '.' + (a.captured ? ' ' + a.captured.name + ' preso em ' + a.captured.place + '.' : '') };
+    return { ok: true, voyage: r.voyage, prose: 'O bando corta as amarras a facão. A proa aponta para ' + r.voyage.toName + ', com o céu vermelho na popa.', note: 'Fuga: casco -' + a.escape.wear + ', ferimento em ' + a.escape.hurt + '.' + (a.captured && a.captured.memberId === a.escape.taken ? ' ' + a.captured.name + ' preso em ' + a.captured.place + '.' : '') };
   }
 
   /** Dias depois: o jornal conta os cartazes, e alguém distribui um papel com outra versão. */

@@ -1,0 +1,219 @@
+{
+  "lote": 56,
+  "nomes": {
+    "RUN-CRT-supressor-petreo": {
+      "nome": "Toco de Basalto",
+      "trocar": []
+    },
+    "RUN-CRT-aquele-que-encara": {
+      "nome": "Pupila da Ravina",
+      "trocar": []
+    },
+    "RUN-CRT-troll-devastadora": {
+      "nome": "Ragna Racha-Tora",
+      "trocar": []
+    },
+    "RUN-CRT-troll-catador": {
+      "nome": "Olav Cata-Fivela",
+      "trocar": []
+    },
+    "RUN-CRT-rostos-dos-ancestrais": {
+      "nome": "Carrancas da Serra",
+      "trocar": []
+    },
+    "RUN-CRT-uzgar-o-anciao": {
+      "nome": "Bramar, o Osso-Largo",
+      "trocar": [
+        "Uzgar"
+      ]
+    },
+    "RUN-CRT-pressagio-dos-ancestrais": {
+      "nome": "Ouvinte da Geada",
+      "trocar": []
+    },
+    "RUN-CRT-guia-feerico": {
+      "nome": "Lica da Lanterna Verde",
+      "trocar": []
+    },
+    "RUN-CRT-trevor-dorminhao": {
+      "nome": "Chico da Rede Torta",
+      "trocar": [
+        "Trevor"
+      ]
+    },
+    "RUN-CRT-jovem-bruxa": {
+      "nome": "Malu da Garrafada",
+      "trocar": []
+    },
+    "RUN-CRT-cuidador-felpudo": {
+      "nome": "Tio Noz-Moscada",
+      "trocar": []
+    },
+    "RUN-CRT-furins-furtivos": {
+      "nome": "Os Quatro de Fivela",
+      "trocar": []
+    },
+    "RUN-CRT-estrelacornio-inexperiente": {
+      "nome": "Potro de Faísca Clara",
+      "trocar": []
+    },
+    "RUN-CRT-arbitro-do-pico": {
+      "nome": "Pesador do Cume",
+      "trocar": []
+    },
+    "RUN-CRT-arauta-dos-dragoes": {
+      "nome": "Mirela do Fogareiro",
+      "trocar": []
+    },
+    "RUN-CRT-esmagador-assustado": {
+      "nome": "Penedo Encolhido",
+      "trocar": []
+    },
+    "RUN-CRT-estrelacornio-resplandecente": {
+      "nome": "Alazão de Farol",
+      "trocar": []
+    },
+    "RUN-CRT-rahvun-a-lanca-da-alvorada": {
+      "nome": "Belmiro, o Arpão de Sol",
+      "trocar": [
+        "Rahvun"
+      ]
+    },
+    "RUN-CRT-escudeira-solari": {
+      "nome": "Sônia do Broquel",
+      "trocar": []
+    },
+    "RUN-CRT-pastora-de-estrelas": {
+      "nome": "Zilda do Rebanho Claro",
+      "trocar": []
+    },
+    "RUN-CRT-contempladora-de-estrelas": {
+      "nome": "Eulália da Balestilha",
+      "trocar": []
+    },
+    "RUN-CRT-vovo-rumul": {
+      "nome": "Seu Firmino do Braseiro",
+      "trocar": [
+        "Rumul"
+      ]
+    },
+    "RUN-CRT-brilhoboleta": {
+      "nome": "Falena de Lamparina",
+      "trocar": []
+    },
+    "RUN-CRT-mentor-das-pedras": {
+      "nome": "Mestre Aprumo",
+      "trocar": []
+    },
+    "RUN-CRT-guardiao-do-sol": {
+      "nome": "Alferes da Arcada Sul",
+      "trocar": []
+    },
+    "RUN-CRT-cygnus-o-cacador-da-lua": {
+      "nome": "Nicanor, o Guia do Escuro",
+      "trocar": [
+        "Cygnus"
+      ]
+    },
+    "RUN-CRT-doadora-de-dadivas": {
+      "nome": "Celina do Cantil",
+      "trocar": []
+    },
+    "RUN-CRT-forjassol-solari": {
+      "nome": "Anselmo da Bigorna Alta",
+      "trocar": []
+    },
+    "RUN-CRT-protetor-vigoroso": {
+      "nome": "Arnaldo Costas-Largas",
+      "trocar": []
+    },
+    "RUN-CRT-faiscologa-avoada": {
+      "nome": "Tânia do Caco Claro",
+      "trocar": []
+    },
+    "RUN-CRT-sonhaluna": {
+      "nome": "Mirna do Luar Seco",
+      "trocar": []
+    },
+    "RUN-CRT-ibex-de-cristal": {
+      "nome": "Carneiro de Sal-Gema",
+      "trocar": []
+    },
+    "RUN-CRT-viajante-tyari": {
+      "nome": "Ramiro das Cartas",
+      "trocar": [
+        "Tyari"
+      ]
+    },
+    "RUN-CRT-lunari-portadora-do-anoitecer": {
+      "nome": "Tereza do Breu Raso",
+      "trocar": []
+    },
+    "RUN-CRT-sacerdotisa-lunari": {
+      "nome": "Noemi do Orvalho Frio",
+      "trocar": []
+    },
+    "RUN-CRT-vidente-da-montanha": {
+      "nome": "Seu Romão do Granizo",
+      "trocar": []
+    },
+    "RUN-CRT-pestinha-estelar": {
+      "nome": "Fuinha de Botão",
+      "trocar": []
+    },
+    "RUN-CRT-guardiao-da-nascente": {
+      "nome": "Nélio da Bica Quente",
+      "trocar": []
+    },
+    "RUN-CRT-peregrinos-da-montanha": {
+      "nome": "Fila do Bordão",
+      "trocar": []
+    },
+    "RUN-CRT-artista-sonhadora": {
+      "nome": "Rina da Brocha",
+      "trocar": []
+    },
+    "RUN-CRT-soldado-solari": {
+      "nome": "Rondante da Guarita Alta",
+      "trocar": []
+    },
+    "RUN-CRT-guardia-crescente": {
+      "nome": "Célia da Hora Ruiva",
+      "trocar": []
+    },
+    "RUN-CRT-cabra-da-montanha": {
+      "nome": "Chifruda do Sal Grosso",
+      "trocar": []
+    },
+    "RUN-CRT-lunari-espreitadora": {
+      "nome": "Sílvia do Cesto de Figo",
+      "trocar": []
+    },
+    "RUN-CRT-sacerdotisa-solari": {
+      "nome": "Beata do Turíbulo",
+      "trocar": []
+    },
+    "RUN-CRT-sombras-celestes": {
+      "nome": "Dupla da Fresta Alta",
+      "trocar": []
+    },
+    "RUN-CRT-a-encruzilhada": {
+      "nome": "Vulto da Bifurcação",
+      "trocar": []
+    },
+    "RUN-CRT-as-presas": {
+      "nome": "Mastim da Neblina",
+      "trocar": []
+    },
+    "RUN-CRT-tecela-de-runas": {
+      "nome": "Marlene do Cinzel",
+      "trocar": []
+    },
+    "RUN-CRT-arrel-a-rastreadora": {
+      "nome": "Cármen, a Fareja-Lama",
+      "trocar": [
+        "Arrel"
+      ]
+    }
+  }
+}

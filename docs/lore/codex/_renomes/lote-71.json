@@ -1,0 +1,505 @@
+{
+  "lote": 71,
+  "nomes": {
+    "RUN-BST-terror-das-mares": {
+      "nome": "Alagadeira de Salmoura",
+      "trocar": [],
+      "antigo": "Terror das Marés"
+    },
+    "RUN-BST-fera-da-casca": {
+      "nome": "Toco-Mordedor",
+      "trocar": [],
+      "antigo": "Fera da Helena Padilha"
+    },
+    "RUN-BST-sapo-espinhoso": {
+      "nome": "Rã-de-Sovela",
+      "trocar": [],
+      "antigo": "Sapo Espinhoso"
+    },
+    "RUN-BST-lagarto-boemio": {
+      "nome": "Calango-de-Rolha",
+      "trocar": [],
+      "antigo": "Lagarto Boêmio"
+    },
+    "RUN-BST-polvo-boxeador": {
+      "nome": "Molenga-de-Porrete",
+      "trocar": [],
+      "antigo": "Polvo Boxeador"
+    },
+    "RUN-BST-dragao-furioso": {
+      "nome": "Soprador de Serra-Ruiva",
+      "trocar": [],
+      "antigo": "Dragão Furioso"
+    },
+    "RUN-BST-kadregrin-o-infernal": {
+      "nome": "Mordaz de Serra-Funda",
+      "trocar": [],
+      "antigo": "Kadregrin, o Infernal"
+    },
+    "RUN-BST-matriarca-vigilante": {
+      "nome": "Choca-de-Bronze",
+      "trocar": [],
+      "antigo": "Matriarca Vigilante"
+    },
+    "RUN-BST-florzinha-de-estimacao": {
+      "nome": "Brotinho-de-Bolso",
+      "trocar": [],
+      "antigo": "Florzinha de Estimação"
+    },
+    "RUN-BST-silfo-saboroso": {
+      "nome": "Asa-de-Canela",
+      "trocar": [],
+      "antigo": "Silfo Saboroso"
+    },
+    "RUN-BST-esquilo-bombado": {
+      "nome": "Lenhador-de-Rabo",
+      "trocar": [],
+      "antigo": "Esquilo Bombado"
+    },
+    "RUN-BST-pix": {
+      "nome": "Pirilampo-de-Pirueta",
+      "trocar": [],
+      "antigo": "Pix!"
+    },
+    "RUN-BST-inviolus-vox": {
+      "nome": "Trombeta-de-Cume",
+      "trocar": [],
+      "antigo": "Inviolus Vox"
+    },
+    "RUN-BST-o-dividemente-infinito": {
+      "nome": "Tranca-Juízo de Platô",
+      "trocar": [],
+      "antigo": "O Dividemente Infinito"
+    },
+    "RUN-BST-protetor-chamabranca": {
+      "nome": "Escama-de-Espuma",
+      "trocar": [],
+      "antigo": "Protetor Chamabranca"
+    },
+    "RUN-BST-poroboleta": {
+      "nome": "Felpudo-de-Cesto",
+      "trocar": [],
+      "antigo": "Poroboleta"
+    },
+    "RUN-BST-marcabrasa-derretida": {
+      "nome": "Costado-de-Fumarola",
+      "trocar": [],
+      "antigo": "Marcabrasa Derretida"
+    },
+    "RUN-BST-dragao-do-eclipse": {
+      "nome": "Asa-de-Dois-Tempos",
+      "trocar": [],
+      "antigo": "Dragão do Eclipse"
+    },
+    "RUN-BST-o-voo": {
+      "nome": "Pio-de-Encosta",
+      "trocar": [],
+      "antigo": "O Voo"
+    },
+    "RUN-BST-basilisqueiro-sanguinario": {
+      "nome": "Aríete-de-Cascalho",
+      "trocar": [],
+      "antigo": "Basilisqueiro Sanguinário"
+    },
+    "RUN-BST-miaudroide": {
+      "nome": "Bigode-de-Latão",
+      "trocar": [],
+      "antigo": "Miaudroide"
+    },
+    "RUN-BST-porobot-recauchutado": {
+      "nome": "Panela-de-Corda",
+      "trocar": [],
+      "antigo": "Porobot Recauchutado"
+    },
+    "RUN-BST-observadora-estigia": {
+      "nome": "Bico-Mudo de Galho-Seco",
+      "trocar": [],
+      "antigo": "Observadora Estígia"
+    },
+    "RUN-BST-barbatelo-rubro": {
+      "nome": "Facão-de-Marola",
+      "trocar": [],
+      "antigo": "Barbatelo Rubro"
+    },
+    "RUN-BST-cardume-de-afianhas": {
+      "nome": "Sardinha-de-Tesoura",
+      "trocar": [],
+      "antigo": "Cardume de Afianhas"
+    },
+    "RUN-BST-peixe-jaula": {
+      "nome": "Arapuca-de-Espinha",
+      "trocar": [],
+      "antigo": "Peixe-jaula"
+    },
+    "RUN-BST-tubarilho": {
+      "nome": "Lixa-de-Trapiche",
+      "trocar": [],
+      "antigo": "Tubarilho"
+    },
+    "RUN-BST-kadregrin-o-destruido": {
+      "nome": "Chifre-Rachado da Serra",
+      "trocar": [],
+      "antigo": "Kadregrin, o Destruído"
+    },
+    "RUN-BST-poro-mitologico": {
+      "nome": "Velho-de-Lã-Alta",
+      "trocar": [],
+      "antigo": "Poro Mitológico"
+    },
+    "RUN-BST-abominavel-guardiao-das-neves": {
+      "nome": "Ombro-de-Geleira",
+      "trocar": [],
+      "antigo": "Abominável Guardião das Neves"
+    },
+    "RUN-BST-matriarca-das-glacipresas": {
+      "nome": "Alva-de-Cerco",
+      "trocar": [],
+      "antigo": "Matriarca das Glacipresas"
+    },
+    "RUN-BST-elemental-da-terra": {
+      "nome": "Barranco-que-Anda",
+      "trocar": [],
+      "antigo": "Elemental da Terra"
+    },
+    "RUN-BST-ignifalco-solari": {
+      "nome": "Gavião-de-Isqueiro",
+      "trocar": [],
+      "antigo": "Ignifalco Solari"
+    },
+    "RUN-BST-fiandeira-estridente": {
+      "nome": "Rabeca-de-Gruta",
+      "trocar": [],
+      "antigo": "Fiandeira Estridente"
+    },
+    "RUN-BST-sangrineo-carmesim": {
+      "nome": "Pingo-de-Ralo",
+      "trocar": [],
+      "antigo": "Sangríneo Carmesim"
+    },
+    "RUN-BST-escamossauro-feroz": {
+      "nome": "Teiú-de-Pedreira",
+      "trocar": [],
+      "antigo": "Escamossauro Feroz"
+    },
+    "RUN-BST-declinio-felino": {
+      "nome": "Gato-de-Enguiço",
+      "trocar": [],
+      "antigo": "Declínio Felino"
+    },
+    "RUN-BST-elnuk-voluntario": {
+      "nome": "Boi-de-Cais",
+      "trocar": [],
+      "antigo": "Elnuk Voluntário"
+    },
+    "RUN-BST-devastadunas-xersai": {
+      "nome": "Quilha-de-Areia",
+      "trocar": [],
+      "antigo": "Devastadunas Xer'Sai"
+    },
+    "RUN-BST-poro-destinado": {
+      "nome": "Fareja-Poço",
+      "trocar": [],
+      "antigo": "Poro Destinado"
+    },
+    "RUN-BST-xerxareth-o-tita-subterraneo": {
+      "nome": "Mói-Cascalho",
+      "trocar": [],
+      "antigo": "Xerxa'reth, o Titã Subterrâneo"
+    },
+    "RUN-BST-evocador-xersai": {
+      "nome": "Buzina-de-Areia",
+      "trocar": [],
+      "antigo": "Evocador Xer'Sai"
+    },
+    "RUN-BST-filhote-xersai": {
+      "nome": "Belisca-Calcanhar",
+      "trocar": [],
+      "antigo": "Filhote Xer'Sai"
+    },
+    "RUN-BST-o-demonio-etereo": {
+      "nome": "Apaga-Pavio",
+      "trocar": [],
+      "antigo": "O Demônio Etéreo"
+    },
+    "RUN-BST-fiandeiro-de-almas": {
+      "nome": "Tarrafa-de-Galho",
+      "trocar": [],
+      "antigo": "Fiandeiro de Almas"
+    },
+    "RUN-BST-raposa-astral": {
+      "nome": "Lume-de-Ponte",
+      "trocar": [],
+      "antigo": "Raposa Astral"
+    },
+    "RUN-BST-escaravelho-marinho": {
+      "nome": "Roe-Breu",
+      "trocar": [],
+      "antigo": "Escaravelho Marinho"
+    },
+    "RUN-BST-dracovibora-rastejante": {
+      "nome": "Chicote-de-Lodo",
+      "trocar": [],
+      "antigo": "Dracovíbora Rastejante"
+    },
+    "RUN-BST-dragao-camavorano": {
+      "nome": "Apodrece-Mastro",
+      "trocar": [],
+      "antigo": "Dragão Camavorano"
+    },
+    "RUN-BST-minidactilo": {
+      "nome": "Furta-Fivela",
+      "trocar": [],
+      "antigo": "Minidáctilo"
+    },
+    "RUN-BST-lagartiquinho": {
+      "nome": "Calango-de-Goiaba",
+      "trocar": [],
+      "antigo": "Lagartiquinho"
+    },
+    "RUN-BST-peixe-arco-iris": {
+      "nome": "Lambari-de-Lantejoula",
+      "trocar": [],
+      "antigo": "Peixe Arco-íris"
+    },
+    "RUN-BST-bibliotecaria-assistente": {
+      "nome": "Pigarro-de-Estante",
+      "trocar": [],
+      "antigo": "Bibliotecária Assistente"
+    },
+    "RUN-BST-lanterninha-reluzente": {
+      "nome": "Candeia-de-Ramo",
+      "trocar": [],
+      "antigo": "Lanterninha Reluzente"
+    },
+    "RUN-BST-pena-rapida": {
+      "nome": "Bico-de-Tinteiro",
+      "trocar": [],
+      "antigo": "Pena Rápida"
+    },
+    "RUN-BST-cogumelhotinho": {
+      "nome": "Chapéu-de-Espirro",
+      "trocar": [],
+      "antigo": "Cogumelhotinho"
+    },
+    "RUN-BST-muda-de-pinstouro": {
+      "nome": "Broto-de-Coice",
+      "trocar": [],
+      "antigo": "Muda de Pinstouro"
+    },
+    "RUN-BST-treno-de-poros": {
+      "nome": "Pareia-de-Ladeira",
+      "trocar": [],
+      "antigo": "Trenó de Poros"
+    },
+    "RUN-BST-silfo-furioso": {
+      "nome": "Zanga-de-Copa",
+      "trocar": [],
+      "antigo": "Silfo Furioso"
+    },
+    "RUN-BST-poro-primitivo": {
+      "nome": "Orelha-de-Toca",
+      "trocar": [],
+      "antigo": "Poro Primitivo"
+    },
+    "RUN-BST-sapo-pintado": {
+      "nome": "Tambor-de-Lagoa",
+      "trocar": [],
+      "antigo": "Sapo Pintado"
+    },
+    "RUN-BST-telescopio-errante": {
+      "nome": "Facho-de-Tripé",
+      "trocar": [],
+      "antigo": "Telescópio Errante"
+    },
+    "RUN-BST-dragao-de-papel": {
+      "nome": "Pipa-de-Navalha",
+      "trocar": [],
+      "antigo": "Dragão de Papel"
+    },
+    "RUN-BST-vovo-feerico": {
+      "nome": "Compadre-de-Oco",
+      "trocar": [],
+      "antigo": "Vovô Feérico"
+    },
+    "RUN-BST-circulo-dos-cogumelos": {
+      "nome": "Roda-de-Riso",
+      "trocar": [],
+      "antigo": "Círculo dos Cogumelos"
+    },
+    "RUN-BST-cervo-de-petricita": {
+      "nome": "Galhada-de-Mármore",
+      "trocar": [],
+      "antigo": "Cervo de Petricita"
+    },
+    "RUN-BST-dragao-da-montanha": {
+      "nome": "Cume-Andante",
+      "trocar": [],
+      "antigo": "Dragão da Montanha"
+    },
+    "RUN-BST-cao-de-petricita": {
+      "nome": "Perdigueiro-de-Cal",
+      "trocar": [],
+      "antigo": "Cão de Petricita"
+    },
+    "RUN-BST-sainen-das-mil-caudas": {
+      "nome": "Leque-de-Cedro",
+      "trocar": [],
+      "antigo": "Sai'nen das Mil Caudas"
+    },
+    "RUN-BST-chamabranca-ferido": {
+      "nome": "Cicatriz-de-Fenda",
+      "trocar": [],
+      "antigo": "Chamabranca Ferido"
+    },
+    "RUN-BST-megapresa": {
+      "nome": "Bigode-de-Marfim",
+      "trocar": [],
+      "antigo": "Megapresa"
+    },
+    "RUN-BST-patriarca-protetor": {
+      "nome": "Trovão-de-Ninho",
+      "trocar": [],
+      "antigo": "Patriarca Protetor"
+    },
+    "RUN-BST-precursor-dos-servos": {
+      "nome": "Faro-de-Fenda-Fria",
+      "trocar": [],
+      "antigo": "Precursor dos Servos"
+    },
+    "RUN-BST-javali-de-caca": {
+      "nome": "Focinho-de-Arado",
+      "trocar": [],
+      "antigo": "Javali de Caça"
+    },
+    "RUN-BST-matilha-de-caes-estelares": {
+      "nome": "Alcateia-de-Cume-Claro",
+      "trocar": [],
+      "antigo": "Matilha de Cães Estelares"
+    },
+    "RUN-BST-lancador-de-feiticos": {
+      "nome": "Borrifa-Fio",
+      "trocar": [],
+      "antigo": "Lançador de Feitiços"
+    },
+    "RUN-BST-yeti-acorrentado": {
+      "nome": "Bruto-de-Grilhão",
+      "trocar": [],
+      "antigo": "Yeti Acorrentado"
+    },
+    "RUN-BST-cao-dragao-obediente": {
+      "nome": "Mastim-de-Batalhão",
+      "trocar": [],
+      "antigo": "Cão-dragão Obediente"
+    },
+    "RUN-BST-aberracao-do-vazio": {
+      "nome": "Troca-Forma de Areal",
+      "trocar": [],
+      "antigo": "Aberração do Vazio"
+    },
+    "RUN-BST-biblioteca-viva": {
+      "nome": "Armário-de-Carreira",
+      "trocar": [],
+      "antigo": "Biblioteca Viva"
+    },
+    "RUN-BST-a-especialista-em-chas": {
+      "nome": "Ferve-Folha de Toco",
+      "trocar": [],
+      "antigo": "A Especialista em Chás"
+    },
+    "RUN-BST-criacao-de-sucata": {
+      "nome": "Chaleira-de-Pernas",
+      "trocar": [],
+      "antigo": "Criação de Sucata"
+    },
+    "RUN-BST-guia-do-reino": {
+      "nome": "Mostra-Atalho",
+      "trocar": [],
+      "antigo": "Guia do Reino"
+    },
+    "RUN-BST-tritao-travesso": {
+      "nome": "Corta-Amarra",
+      "trocar": [],
+      "antigo": "Tritão Travesso"
+    },
+    "RUN-BST-loba-leal": {
+      "nome": "Cinza-de-Cerca",
+      "trocar": [],
+      "antigo": "Loba Leal"
+    },
+    "RUN-BST-capricao-de-confianca": {
+      "nome": "Pastor-de-Topada",
+      "trocar": [],
+      "antigo": "Capricão de Confiança"
+    },
+    "RUN-BST-touro-de-petricita": {
+      "nome": "Chifre-de-Calcário",
+      "trocar": [],
+      "antigo": "Touro de Petricita"
+    },
+    "RUN-BST-poro-emburrado": {
+      "nome": "Cara-Fechada de Fogão",
+      "trocar": [],
+      "antigo": "Poro Emburrado"
+    },
+    "RUN-BST-serpe-serafica": {
+      "nome": "Clara-de-Pináculo",
+      "trocar": [],
+      "antigo": "Serpe Seráfica"
+    },
+    "RUN-BST-protetora-crepuscular": {
+      "nome": "Vigia-de-Cume-Frio",
+      "trocar": [],
+      "antigo": "Protetora Crepuscular"
+    },
+    "RUN-BST-pombo-carmesim": {
+      "nome": "Bico-de-Lacre",
+      "trocar": [],
+      "antigo": "Pombo Carmesim"
+    },
+    "RUN-BST-urdidora-sorrateira": {
+      "nome": "Trama-de-Teto",
+      "trocar": [],
+      "antigo": "Urdidora Sorrateira"
+    },
+    "RUN-BST-gatinho-ardiloso": {
+      "nome": "Bichano-de-Cadeado",
+      "trocar": [],
+      "antigo": "Gatinho Ardiloso"
+    },
+    "RUN-BST-horror-camuflado": {
+      "nome": "Funil-de-Queixada",
+      "trocar": [],
+      "antigo": "Horror Camuflado"
+    },
+    "RUN-BST-espectro-dos-ecos": {
+      "nome": "Eco-de-Atoleiro",
+      "trocar": [],
+      "antigo": "Espectro dos Ecos"
+    },
+    "RUN-BST-fada-das-laminas-esculpida": {
+      "nome": "Lasca-de-Esgrima",
+      "trocar": [],
+      "antigo": "Fada das Lâminas Esculpida"
+    },
+    "RUN-BST-filhote-gelido": {
+      "nome": "Branquinho-de-Berro",
+      "trocar": [],
+      "antigo": "Filhote Gélido"
+    },
+    "RUN-BST-asaluz-real": {
+      "nome": "Poeira-de-Salgueiro",
+      "trocar": [],
+      "antigo": "Asaluz Real"
+    },
+    "RUN-BST-cobra-fascinante": {
+      "nome": "Gola-de-Ouro",
+      "trocar": [],
+      "antigo": "Cobra Fascinante"
+    },
+    "RUN-BST-companheiro-sepulcral": {
+      "nome": "Ossada-de-Lápide",
+      "trocar": [],
+      "antigo": "Companheiro Sepulcral"
+    }
+  }
+}

@@ -7,3962 +7,3962 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 
 ## RUN-FEI-julgamento — Julgamento
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 4 · rank: A · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um espadachim gira o montante pesado num único arco dourado e varre todos os adversários engajados na disputa ao mesmo tempo. Faíscas brancas saltam de escudos rachados, e o vento do corte obriga quem sobrevive a recuar meio passo sobre a poeira.
-**Custo e limite:** Exige resposta rápida com espaço livre para girar o corpo inteiro sem acertar a amurada ou um colega próximo. O esforço rasga o ar nos pulmões e deixa o punho dormente até a troca seguinte, além de não atingir quem ficou fora do alcance direto.
+**Efeito narrativo:** O guerreiro dá um passo plantado e roda o montante pesado num giro amplo que raspa tudo o que entrou na briga ao redor. Faíscas saltam de escudo lascado e a ventania do arco empurra quem aguenta ficar de pé meio passo para trás.
+**Custo e limite:** Pede ação rápida e espaço limpo para rodar o ferro sem acertar mastro nem amigo. O tranco seca o ar do peito e deixa o pulso dormindo por alguns segundos, sem alcançar quem recuou para fora do círculo.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE007
+**Fonte:** criação do jogo
 
 ## RUN-FEI-cota-de-malha — Cota de Malha
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Anéis de aço escovado fecham-se de súbito sobre o gibão de um aliado, tilintando baixo enquanto engrossam o peito e os ombros contra arranhões e cortes rasos. Pequenas lascas de flecha batem e caem no convés sem marcar o couro por baixo.
-**Custo e limite:** Entra num gesto súbito, mas só protege de verdade quem veste peça ajustada ao tronco antes do choque. Golpes esmagadores ainda amassam o metal contra as costelas, e o peso extra cobra fôlego em corridas compridas sobre pranchas molhadas.
+**Efeito narrativo:** Elo por elo, um tecido fino de metal corre sobre a jaqueta de um colega e endurece peito e ombro contra corte raso e estilhaço. Lascas de madeira e ponta fraca batem e escorregam para as tábuas sem ferir o couro.
+**Custo e limite:** Fecha de súbito, mas só rende proteção boa em quem já ajeitou o gibão antes da pancada. Paulada de marreta ainda afunda o aço contra a costela e o peso extra cobra suor dobrado em corrida no convés molhado.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE013
+**Fonte:** criação do jogo
 
 ## RUN-FEI-reforcos — Reforços
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O berrante de bronze ecoa longo e atrai um par de soldados de elmo fechado para dentro da formação, marchando com lanças niveladas e estandarte firme. O som desperta os demais combatentes da mesma guarda, que aprumam o queixo e empurram o escudo com mais força.
-**Custo e limite:** Movimento lento que depende de estrada, cais ou passarela larga para a dupla se alinhar sem atropelar o restante do bando. Convocar tanta gente esvazia a retaguarda imediata e chama a atenção de vigias atentos bem antes do primeiro choque.
+**Efeito narrativo:** Um toque comprido de buzina de latão chama dois soldados de elmo baixo para dentro da linha, passo acertado, lança firme e flâmula em pé. O som levanta o moral de quem já segura a fila e faz todo mundo empurrar o escudo junto.
+**Custo e limite:** Exige fôlego e calma em terreno aberto — cais estreito ou corredor aperta a dupla e embaralha a formação. Puxar reforço esvazia a vigília lá atrás e denuncia a posição bem antes do encontro.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE014
+**Fonte:** criação do jogo
 
 ## RUN-FEI-guerreiro-solitario — Guerreiro Solitário
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Quando apenas um defensor permanece firme à frente sem ninguém ao ombro, o aço na mão parece dobrar de peso e a postura enraíza no chão. O olhar frio seca a hesitação e transforma cada aparo solitário numa pancada capaz de empurrar um pelotão inteiro.
-**Custo e limite:** Súbito no calor do aperto, porém exige solidão absoluta na linha de frente para despertar essa firmeza seca. Basta um aliado dar um passo para dentro do mesmo palmo de chão e o vigor extra se dissipa no instante seguinte.
+**Efeito narrativo:** Quando sobra só um lutador de pé na dianteira sem ombro vizinho, o peso da arma firma na mão e os calcanhares grudam nas tábuas. A calma seca tira qualquer medo da cara e vira cada aparo numa resposta capaz de segurar uma fila inteira.
+**Custo e limite:** Desperta num aperto súbito, mas cobra isolamento limpo na ponta do combate. Basta um colega encostar no mesmo palmo de chão para o vigor extra sumir no ato.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE017
+**Fonte:** criação do jogo
 
 ## RUN-FEI-golpe-radiante — Golpe Radiante
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um clarão branco corre pela folha da espada como sol batendo em espelho e endurece o punho por um breve instante. A finta pega o oponente semicerrando os olhos enquanto a lâmina entra firme na guarda e rebate a resposta com segurança.
-**Custo e limite:** Ação súbita de curta duração que só acompanha um único embate antes de o brilho se apagar na fumaça. Contra quem luta de olhos baixos ou atrás de madeira grossa, o lampejo perde quase toda a surpresa.
+**Efeito narrativo:** Um lampejo claro escorre pelo fio da lâmina feito reflexo de sol em lata polida e endurece a pegada por um piscar. O adversário aperta os olhos na finta enquanto a espada entra firme na guarda alheia.
+**Custo e limite:** Truque rápido e curto que dura apenas uma troca antes de o brilho se perder na fumaça. Contra gente que luta atrás de escudo grosso ou com aba baixa no chapéu, quase não rende vantagem.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE018
+**Fonte:** criação do jogo
 
 ## RUN-FEI-mobilizando — Mobilizando
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tambores secos batem em cadência curta e flâmulas azuis mudam de mastro para organizar mochilas, aljavas e cinturões no banco de reserva. A tropa inteira veste o equipamento com metade do atrapalho e pisa mais leve quando chega a hora de entrar em campo.
-**Custo e limite:** Disparo súbito que alivia o apresto apenas de quem já estava em prontidão na reserva. Não reforça o braço de quem já sangra na linha dianteira e exige voz clara que não seja engolida pelo estrondo de tempestade ou canhão.
+**Efeito narrativo:** Duas batidas secas de caixa e um gesto de bandeira colocam sacolas, cordas e fivelas em ordem para quem espera na reserva. Todo mundo se arma na metade do tempo e entra na linha sem tropeçar em peça solta.
+**Custo e limite:** Arrumação súbita que só vale para quem está de pronto atrás do choque principal. Não alivia braço de ferido na frente e precisa de voz clara para não se perder no berro da maré.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE019
+**Fonte:** criação do jogo
 
 ## RUN-FEI-perseguicao-implacavel — Perseguição Implacável
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O grito de caçada corta a poeira depois da primeira investida, erguendo o queixo dos exaustos e mandando toda a fila retomar o galope sobre os calcanhares do inimigo. Botas batem de novo no assoalho antes que o adversário consiga recompor a respiração.
-**Custo e limite:** Ritmo lento, pois obriga a reagrupar a fila inteira depois do recuo inicial para não atropelar os próprios flancos. Se a perseguição esbarrar numa barricada inteira, o cansaço acumulado cobra pernas trêmulas e escudo baixo pelo resto da refrega.
+**Efeito narrativo:** Um assovio agudo corta a poeira logo depois da primeira carga, levantando o moral da turma cansada e botando a fila inteira para correr atrás do fugitivo outra vez. Os solados batem no convés antes que o rival recupere o fôlego.
+**Custo e limite:** Puxada lenta porque exige alinhar a tropa toda depois do recuo inicial para não atropelar os lados. Se o inimigo firmar atrás de barricada, o cansaço cobra perna pesada até o fim da briga.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE021
+**Fonte:** criação do jogo
 
 ## RUN-FEI-deter — Deter
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Correntes de petricita e algemas douradas saltam da luva de um guarda escolhido e prendem o alvo sob custódia fechada, sumindo com ele do tumulto. Do lado de fora resta apenas o tilintar abafado de elos brancos sempre que o preso força o fecho.
-**Custo e limite:** Execução rápida que amarra a liberdade do cativo à resistência física do próprio carcereiro designado. Se o guarda cair ferido ou se afastar do conflito, o cadeado abre na hora e devolve o oponente furioso ao combate.
+**Efeito narrativo:** Elos brancos de ferro pesado saltam da manopla de um guarda escolhido e trancam o alvo num cadeado fechado fora da roda principal. Só sobra o barulho seco das correntes esticando toda vez que o detido empurra a tranca.
+**Custo e limite:** Manobra rápida que prende o destino do cativo à firmeza do próprio carcereiro. Se o guarda cair no chão ou recuar demais, a argola destrava na hora e solta o preso com raiva dobrada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE025
+**Fonte:** criação do jogo
 
 ## RUN-FEI-combate-individual — Combate Individual
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Dois punhos erguem as lâminas num aceno seco e obrigam a briga ao redor a abrir roda por um instante. Aliado e adversário cruzam ferro ao mesmo tempo frente a frente, sem escudo alheio para aparar nem seta de fora para interferir.
-**Custo e limite:** Troca rápida que não poupa quem desafiou alguém de braço mais pesado ou lâmina mais comprida. O impacto entra nos dois sentidos sem favor, podendo derrubar o próprio aliado se o corte não vier medido.
+**Efeito narrativo:** Dois punhos sobem as armas num sinal seco e forçam o resto da briga a abrir espaço em volta. Colega e oponente cruzam aço cara a cara, sem escudo emprestado para segurar nem flecha de fora atrapalhando.
+**Custo e limite:** Troca rápida e limpa que não dá moleza para quem escolheu alvo mais forte ou mais comprido. O aço morde os dois lados igual e pode estender o próprio parceiro no assoalho se a conta for mal feita.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE026
+**Fonte:** criação do jogo
 
 ## RUN-FEI-en-garde — En Garde
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O metal bate em saudação formal contra o ombro e cada aliado aponta a ponta da espada para um oponente distinto, travando olhares desafiadores. Os adversários se veem puxados para o duelo direto, incapazes de escolher um alvo mais fraco à vontade.
-**Custo e limite:** Reação súbita que só vale para a próxima investida antes que a gritaria quebre a etiqueta do duelo. Se os aliados estiverem em desvantagem numérica ou já debilitados, convidar choque direto apenas apressa a queda da própria linha.
+**Efeito narrativo:** Cada aliado encosta a lâmina no ombro e crava o olhar em um oponente diferente, como capitães que fecham o cais antes da briga. Os rivais perdem a liberdade de escolher alvo fácil e acabam arrastados para o mano a mano.
+**Custo e limite:** Vale só para a próxima investida, antes que a gritaria do convés quebre o desafio. Se o bando estiver em menor número ou sem fôlego, chamar duelo aberto vira atalho para perder a linha inteira.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE027
+**Fonte:** criação do jogo
 
 ## RUN-FEI-barreira-prismatica — Barreira Prismática
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Facetas douradas de luz rígida se encaixam diante do peito como vitral recém-soprado, abafando o estrondo de um golpe pesado numa chuva de estilhaços claros. Por baixo da cúpula momentânea, o combatente sequer perde o apoio do pé.
-**Custo e limite:** Gesto súbito que segura exatamente uma pancada pesada antes de se desfazer no ar com cheiro de pedra morna. Arranhões fracos ou fumaça venenosa bastam para gastar a película à toa, deixando o corpo desprotegido logo depois.
+**Efeito narrativo:** Lâminas claras de luz dura se juntam na frente do peito feito escotilha de vidro grosso. O próximo tranco pesado estala contra o painel, espirra faísca dourada e deixa o pé do combatente plantado na tábua.
+**Custo e limite:** Aguenta exatamente uma pancada bruta antes de se esfarelar com cheiro de cal morna. Cutucão bobo ou nuvem de fumaça azeda queima o painel à toa e deixa as costelas livres logo depois.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE032
+**Fonte:** criação do jogo
 
 ## RUN-FEI-em-memoria — Em Memória
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um juramento sussurrado sobre capacetes vazios convoca um soldado experiente de guarda cerrada para ocupar o lugar de quem tombou no convés. O recém-chegado pisa devagar com capa pesada e espada limpa, pronto para segurar o centro sem alarde.
-**Custo e limite:** Chamado lento que pesa bem menos quando o bando já sofreu baixas frescas na mesma briga. Sem perda recente para honrar, o preparo demora e exige disposição firme para não chegar quando o combate já virou fuga.
+**Efeito narrativo:** Bate-se o nó dos dedos em um chapéu vazio no banco e a chamada puxa um veterano de capa seca para cobrir o posto perdido. Ele sobe sem trombeta, aperta o cinturão e fecha o meio da formação.
+**Custo e limite:** Anda bem mais depressa quando alguém do bando acabou de cair na mesma briga. Sem baixa fresca para cobrar a ronda, o preparo arrasta e pode trazer o reforço tarde demais, já com a retirada em curso.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE033
+**Fonte:** criação do jogo
 
 ## RUN-FEI-por-demacia — Por Demacia!
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A bandeira branca e dourada estala ao vento e o coro de vozes roucas sacode cada peito enfileirado, engrossando braços e endurecendo costas contra o medo. Até os recrutas mais pálidos avançam um palmo à frente sem esperar empurrão.
-**Custo e limite:** Ritmo lento que pede todos de pé e ouvindo o estandarte para surtir vigor na fileira inteira. O calor do grito evapora depois do choque imediato, e quem já estava caído ou isolado fora do som não recebe benefício algum.
+**Efeito narrativo:** O pano alvo estala no topo do mastro e um coro de garganta rasgada corre pela fila, enchendo o braço de todo mundo de embalo novo. Até marujo de primeira viagem empurra o peito um palmo adiante.
+**Custo e limite:** Precisa de todo o bando de pé e ao alcance do grito para engrossar a linha inteira. O calor some logo depois do choque, e quem já tombou ou ficou isolado na popa não ganha nada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE035
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ripostar — Ripostar
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A espada desvia o impacto por trás de um fino painel luminoso e devolve a força do atacante na mesma batida, abrindo um talho mais seco na resposta. O tinido alto faz o adversário arregalar os olhos ao sentir o próprio embalo virar contra si.
-**Custo e limite:** Defesa súbita que exige postura de esgrima e pulso firme no instante exato em que o ferro desce. Se o atacante blefar e guardar o golpe principal para depois, a lâmina brilhante corta o vento e desperdiça a guarda.
+**Efeito narrativo:** O ferro resvala de lado por trás de um brilho raso e devolve o embalo do atacante no mesmo compasso. A ponta volta seca e abre risco fundo, deixando o rival olhando incrédulo para a própria arma.
+**Custo e limite:** Pede postura firme e olho vivo no instante exato em que o golpe desce. Se o adversário fingir o bote e guardar a pancada real, o contra-ataque rasga vento e desperdiça a guarda.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE037
+**Fonte:** criação do jogo
 
 ## RUN-FEI-lado-a-lado — Lado a Lado
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um par de combatentes cola as costas uma na outra, cruzando escudos e cobrindo os pontos cegos com sincronia seca de quem treinou no mesmo pátio. Cada pancada encontra aço dobrado, e os contra-golpes saem em uníssono sobre quem tenta flanquear.
-**Custo e limite:** Ato súbito que só funciona enquanto ambos conseguem se tocar pelo ombro dentro do mesmo palmo de chão. Se uma explosão ou empurrão afastar a dupla, o equilíbrio some e os dois braços cansam rápido.
+**Efeito narrativo:** Dois parceiros colam as costas uma na outra, travam os escudos nas quinas e cobrem os lados cegos sem precisar gritar ordem. Quem avança por fora dá de cara com aço dobrado e resposta simultânea.
+**Custo e limite:** Só rende enquanto os ombros seguem encostados no mesmo palmo de madeira. Um empurrão de barril ou explosão que separe a dupla desmancha o encaixe e cobra o fôlego dos dois de uma vez.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE041
+**Fonte:** criação do jogo
 
 ## RUN-FEI-valor-redobrado — Valor Redobrado
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Ataduras limpas, bálsamo quente e um gole firme recompõem o fôlego de um ferido até fechar talhos e firmar novamente o passo. Ao ficar de pé, o combatente ergue a espada com vigor dobrado e semblante de quem recusou o descanso.
-**Custo e limite:** Cuidado lento que precisa de pausa protegida por outros corpos para não virar alvo parado no chão. Embora devolva vigor pleno ao físico, a tensão acumulada cobra suor frio e fome feroz assim que o tumulto cessa.
+**Efeito narrativo:** Pano fervido, unguento quente e um gole largo de água salobra tiram a palidez do ferido até fechar talho fundo e endireitar a coluna. Ele levanta do caixote com braço descansado e olho aceso de briga.
+**Custo e limite:** Demanda pausa coberta por companheiros, porque cuidar de alguém parado vira alvo fácil no convés. O alívio fecha a carne na hora, mas cobra tremedeira e fome braba assim que o alarme apaga.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE044
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sucessao — Sucessão
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O oficial entrega a flâmula desgastada ao substituto que aguardava na fila de trás, puxando um guerreiro disciplinado diretamente para a linha de frente. A transição limpa mantém o ritmo da guarda sem deixar brecha para pânico no corredor.
-**Custo e limite:** Ordem lenta que convoca apenas um soldado comum da reserva, sem trazer reforço veterano nem truque de guerra. Em corredores apertados ou debaixo de fogo intenso, o novato pode tropeçar antes de fincar o pé no piso.
+**Efeito narrativo:** A flâmula surrada troca de mão e puxa direto da fila de trás um braço disciplinado para tapar o vão da vanguarda. A troca sem gritaria segura o passo da guarda e evita correria boba no corredor.
+**Custo e limite:** Traz apenas um combatente comum da reserva, sem chamar velho lobo do mar nem manobra rara. Debaixo de saraivada ou em escada apertada, o novato pode escorregar antes de firmar a bota.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE047
+**Fonte:** criação do jogo
 
 ## RUN-FEI-purificar — Purificar
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um punhado de pó branco de petricita estala no ar com som de sino fino e dissolve encantamentos, maldições e bênçãos presas a um combatente comum. Sobram apenas o corpo de carne, o pano molhado e o ferro nu sem artifício algum.
-**Custo e limite:** Sopro súbito inútil contra mestres muito fortalecidos ou marcas presas à própria essência de grandes chefes. Também apaga proteções úteis que algum aliado tenha tecido sobre o mesmo alvo por descuido.
+**Efeito narrativo:** Um punhado de pó de cal fina estoura no ar com estalo de moeda e lava encantos, maldições e bênçãos presas a um lutador comum. Sobra só gente de carne e osso, roupa molhada e ferro pelado.
+**Custo e limite:** Não arranca marca presa a veterano graúdo nem desfaz truque enraizado em chefe de bando. Pior: apaga junto qualquer reforço útil que um companheiro tenha jogado no mesmo alvo por descuido.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01DE050
+**Fonte:** criação do jogo
 
 ## RUN-FEI-lampejo-congelado — Lampejo Congelado
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma rajada aguda de agulhas brancas envolve o braço da arma inimiga em crosta áspera de geada, travando dedos e punho por um instante inteiro. Quando o oponente tenta desferir o golpe, o ferro desce frouxo como pedaço de madeira molhada.
-**Custo e limite:** Arrepio súbito que esfria apenas o pulso armado sem imobilizar pernas nem impedir manobra de esquiva. Se o alvo trocar a lâmina para a mão livre ou receber calor de forja perto, o aperto branco derrete antes do esperado.
+**Efeito narrativo:** Agulhas secas de frio agarram o pulso armado do oponente e colam uma casca áspera entre os dedos e o cabo. Quando ele força o corte, a lâmina desce sem peso, feito remo rachado na água.
+**Custo e limite:** Trava somente a mão do ferro, deixando perna e cintura livres para saltar para trás. Quem passa a arma para a outra mão ou se encosta em braseiro quebra a casca antes do esperado.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR001
+**Fonte:** criação do jogo
 
 ## RUN-FEI-elixir-de-ferro — Elixir de Ferro
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O gole amargo de casca de pinheiro fervida com limalha de bogue desce queimando a garganta e engrossa o couro sob a armadura de peles. Pancadas secas resvalam pelas costelas como se batessem em tronco velho e úmido.
-**Custo e limite:** Preparo súbito engolido de uma vez só, mas que azeda o estômago e perde o efeito assim que a troca esfria. Bebidas em excesso entorpecem o paladar e endurecem os tendões no frio da manhã seguinte.
+**Efeito narrativo:** Um gole espesso de casca fervida com limalha desce rasgando a garganta e deixa o couro do corpo duro feito casco encalhado. Pancada seca quica nas costelas com barulho oco de tábua molhada.
+**Custo e limite:** Engole-se de supetão, mas azeda o estômago e escorre junto com o suor quando a troca esfria. Repetir o trago em seguida entorpece a boca e trava o ombro na alvorada seguinte.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-furia-da-batalha — Fúria da Batalha
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 4 · rank: A · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um urro antigo de guerra sobe pelos pulmões do combatente e enche as veias de calor de fogueira em meio à nevasca. O corpo incha de força bruta e empurra lâminas tão pesadas quanto troncos de pinheiro enquanto ignora cortes superficiais.
-**Custo e limite:** Explosão súbita que exige peito são o bastante para aguentar o disparo violento de adrenalina. Terminada a peleja, o tremor toma joelhos e mãos até que uma fogueira inteira devolva o calor perdido.
+**Efeito narrativo:** O berro fundo enche o peito de quentura de fogueira no meio do vento cortante. Os braços estufam, empurram machado pesado como se fosse tábua de pinho e o combatente nem pisca para arranhão raso.
+**Custo e limite:** Exige fôlego inteiro para aguentar o tranco do sangue quente correndo sem freio. Quando o convés silencia, joelho e dedo tremem até a tripulação acender lenha seca para devolver o calor.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR005
+**Fonte:** criação do jogo
 
 ## RUN-FEI-legado-glacinata — Legado Glacinata
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tinta azul-clara de gelo moído risca a testa de um guerreiro e, por ressonância de clã, endurece também os ossos de todos que carregam a mesma marca e arma. O grupo inteiro suporta pancadas que rachariam costelas comuns sem soltar um gemido.
-**Custo e limite:** Rito súbito porém restrito a combatentes do mesmo sangue ou molde de tropa já jurados ao grupo. Um rival pode aproveitar o instante de concentração para derrubar o portador antes que a marca acenda nos demais.
+**Efeito narrativo:** Tinta clara de sal e gelo moído risca a testa de um lutador e ecoa no resto do grupo que carrega o mesmo pano e tipo de arma. A turma inteira aguenta baque capaz de rachar barril sem soltar ai.
+**Custo e limite:** Pega só quem divide o mesmo sangue de tripulação ou o mesmo treino de convés. Um rival ligeiro pode acertar o portador antes da marca secar e cortar o efeito para todo mundo.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR006
+**Fonte:** criação do jogo
 
 ## RUN-FEI-pacto-dos-jurados-de-sangue — Pacto dos Jurados de Sangue
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Palmas cortadas se apertam acima da neve fresca enquanto vapor quente sobe do juramento, firmando os ombros de um par de companheiros contra a punição que vem pela frente. Ambos ganham peito duro e respiração funda para absorver mais castigo.
-**Custo e limite:** Voto súbito que fortalece apenas a resistência física sem acrescentar peso à espada ou à flecha. O talho na mão incomoda no cabo congelado e pode rasgar mais fundo se alguém puxar as rédeas ou o machado com força.
+**Efeito narrativo:** Dois companheiros riscam a palma, apertam o punho em cima da corda salgada e firmam um voto mudo de aguentar porrada juntos. Os ombros engrossam e o fôlego aguenta mais castigo sem dobrar.
+**Custo e limite:** Engrossa apenas a resistência de cada um, sem botar mais peso no facão nem no arpão. O talho na palma arde no cabo frio e rasga mais se o braço torcer de mau jeito.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-catalisador-das-eras — Catalisador das Eras
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma pedra azul de lareira antiga pulsa quente dentro das luvas de couro, fecha arranhões fundos no tronco e abre reserva mais larga de fôlego para encarar invernos longos. O cheiro de turfa queimada lembra a aldeia distante mesmo no convés gelado.
-**Custo e limite:** Gestual súbito que acelera o descanso futuro e recompõe parte do vigor, mas não derruba nenhum inimigo diante dos olhos. O mineral racha em lascas opacas logo após o uso e leva horas para reaquecer outra vez.
+**Efeito narrativo:** Um seixo azul tirado de fornalha velha pulsa quente na luva, fecha corte rasgado no tronco e abre reserva extra de fôlego para travessia comprida. O cheiro de turfa lembra cozinha de porto longe dali.
+**Custo e limite:** Remenda corpo e antecipa descanso, mas não derruba um único inimigo parado na frente. Depois do uso, a pedra racha opaca e leva horas inteiras perto da brasa para voltar a aquecer.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR012
+**Fonte:** criação do jogo
 
 ## RUN-FEI-poritos — Poritos
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Biscoitos temperados com mel e erva de montanha são esfarelados sobre o convés, fazendo cada poro peludo por perto correr, abocanhar as migalhas e estufar o pelo até virar uma bola surpreendentemente teimosa. Os pequenos bichos trombam canelas e bloqueiam chutes com coragem redobrada.
-**Custo e limite:** Ação súbita que só anima esses animais rechonchudos e deixa combatentes humanos apenas com o cheiro doce no nariz. Migalha úmida perde o encanto depressa e um bando distraído por gaivotas nem sequer olha para o inimigo.
+**Efeito narrativo:** Farelos de broa com mel e erva seca caem nas tábuas e chamam cada bolota peluda de mascote que ronda o porão. Os bichinhos engolem tudo, estufam o pelo e trombam canelas com teimosia de cabrito.
+**Custo e limite:** Só alegra os bichos redondos do navio; gente grande fica apenas com cheiro doce no bigode. Migalha ensopada de salmoura perde a graça na hora e gaivota baixa rouba a atenção do bando.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR016
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sopro-invernal — Sopro Invernal
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma baforada larga de nevasca crua varre toda a fileira adversária, estalando gelo nas manoplas até imobilizar cada arma erguida. Quem já estava endurecido pela geada racha como louça fina no meio do vento cortante.
-**Custo e limite:** Sopro lento que pede pulmões enchidos fundo e terreno aberto onde a nuvem alcance toda a frente rival. A exaustão deixa os lábios roxos e o tórax ardendo, enquanto combatentes protegidos atrás de pedra ou lona fechada escapam inteiros.
+**Efeito narrativo:** Um fôlego largo de ar branco varre a fileira inimiga de ponta a ponta e cobre manopla por manopla até travar todo ferro erguido. Quem já tremia de frio racha feito prato de barro batido no vento.
+**Custo e limite:** Pede pulmão cheio e pátio aberto para a nuvem alcançar a linha inteira. Deixa beiço roxo e peito ardendo depois, enquanto inimigos encolhidos atrás de pedra ou lona grossa saem secos.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR019
+**Fonte:** criação do jogo
 
 ## RUN-FEI-avalanche — Avalanche
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um estalo seco no alto solta uma parede de neve compactada e cascalho que rola sobre o campo inteiro, derrubando escudos e soterrando botas até o joelho. A massa branca não escolhe bandeira e machuca tanto o inimigo quanto quem estiver no caminho.
-**Custo e limite:** Manobra lenta dependente de encosta nevada, telhado carregado ou reserva farta de gelo pronto para ceder. O estrondo denuncia a posição de longe e facilmente esmaga os próprios companheiros desprevenidos.
+**Efeito narrativo:** Um estalo lá no alto desprende uma laje grossa de neve e pedra miúda que despenca sobre o trecho inteiro, varrendo escudo e enterrando bota até o joelho. A massa não pergunta bandeira de ninguém.
+**Custo e limite:** Depende de encosta alta, telhado carregado ou monte de gelo pronto para ceder com barulho. O estrondo entrega a emboscada de longe e pode soterrar companheiro distraído no mesmo rolo.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR020
+**Fonte:** criação do jogo
 
 ## RUN-FEI-chamado-da-mae-de-guerra — Chamado da Mãe de Guerra
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O chifre talhado em marfim ruge na direção da geleira e chama o guerreiro mais forte da reserva para a frente sempre que a maré do combate vira. Cada toque arrasta mais um aliado robusto para dentro da refrega sem esperar ordem repetida.
-**Custo e limite:** Convocação lenta de enorme peso físico que seca a garganta e exige um acampamento inteiro abastecido na retaguarda. Basta o berrante rachar ou faltar combatente pronto para virar apenas eco frio no horizonte.
+**Efeito narrativo:** Um berrante talhado em dente de baleia ruge contra a névoa e puxa o lutador mais parrudo da reserva para o convés toda vez que a briga vira de lado. Cada sopro traz reforço pesado sem repetir ordem.
+**Custo e limite:** Seca a garganta e cobra um porão ou acampamento bem abastecido lá atrás. Se o berrante trincar ou acabar a gente pronta na espera, o toque vira só barulho vazio no vento.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR023
+**Fonte:** criação do jogo
 
 ## RUN-FEI-suplica — Súplica
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Ajoelhado sobre o gelo, o fiel sopra um pedido curto entre as mãos em concha e atrai de imediato o olhar do chefe ou campeão jurado à causa. O chamado organiza o plano e puxa o líder certo direto para a dianteira das opções.
-**Custo e limite:** Gesto súbito que exige alguém de patente firme ou laço de sangue já pronto para responder à distância. Não cria força nova nem impede a primeira pancada se o inimigo cortar o silêncio da prece.
+**Efeito narrativo:** Um sinal baixo entre as mãos em concha atravessa o gelo e puxa direto o olho do comandante ou mestre jurado à bandeira. O chamado acerta o plano e traz o chefe certo para o topo das opções.
+**Custo e limite:** Precisa de alguém de pulso firme ou juramento antigo pronto para responder de longe. Não inventa força nova nem segura o primeiro soco se o rival cortar a conversa no grito.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR029
+**Fonte:** criação do jogo
 
 ## RUN-FEI-aco-quebradico — Aço Quebradiço
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um estalo gélido desenha veios finos ao longo da lâmina de um oponente já cansado, esfriando a empunhadura até roubar todo o peso do corte. Quando a espada desce, apenas raspa o couro sem sequer deixar vergão.
-**Custo e limite:** Ato súbito eficiente só contra aço leve ou combatentes de pouco fôlego que já tremem na base. Guerrilheiros mais parrudos quebram a casca branca com o primeiro sacolejo e seguem batendo firme.
+**Efeito narrativo:** Um tralo seco risca veios brancos na lâmina de quem já está esgotado, gelando a empunhadura até tirar todo o peso do corte. Quando o ferro cai, só raspa o colete sem deixar vergão.
+**Custo e limite:** Funciona bem contra aço fino e braço já frouxo de cansaço. Parrudo de pulso largo sacode a casca branca na primeira virada e continua descendo a bordoada normal.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR030
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ventos-rigorosos — Ventos Rigorosos
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Duas faixas de vendaval cortante giram pelo convés e chicoteiam os pulsos de um par de inimigos ao mesmo tempo. Os dedos entorpecem dentro das luvas e o ferro escorrega sem força quando tentam completar a investida.
-**Custo e limite:** Desvio súbito que precisa de corredor de ar limpo entre os dois alvos para os fios gélidos não se perderem no mastro. A rajada não fere a carne e dura somente o bastante para atrapalhar uma única rodada de ataques.
+**Efeito narrativo:** Duas línguas de ar cortante rodam pelo convés e estalam nos pulsos de dois rivais ao mesmo tempo. Os dedos dormentes dentro da luva largam o peso do ferro bem na hora de fechar o ataque.
+**Custo e limite:** Precisa de corredor limpo entre os dois alvos para a ventania não se quebrar no mastro. A rajada não abre corte e dura só o bastante para entortar uma única investida.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR042
+**Fonte:** criação do jogo
 
 ## RUN-FEI-tenha-coragem — Tenha Coragem
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um tapa firme no ombro e o grito de clã arrancam rugido quente de um guerreiro já cortado, transformando o ardor das feridas em fúria muscular e passo mais pesado. O sangue molha a neve enquanto a postura cresce diante do rival.
-**Custo e limite:** Estímulo súbito que só acende quem já suportou impacto fresco e ainda mantém consciência firme. Se o combatente sair intacto da disputa ou tombar desacordado, o brado bate no vazio sem acrescentar nada.
+**Efeito narrativo:** Uma palmada pesada no ombro e um berro de convés acordam o sangue quente de quem já tomou talho. A ardência vira ombro largo, passo duro e disposição ruim de parar na frente.
+**Custo e limite:** Só pega em quem já recebeu pancada fresca e continua firme nas pernas. Se o aliado estiver intacto ou já desacordado na tábua, o grito cai no vazio sem mudar nada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR046
+**Fonte:** criação do jogo
 
 ## RUN-FEI-contos-fantasticos — Contos Fantásticos
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma história exagerada contada perto da brasa assobia no nevoeiro e traz um elnuk peludo trotando de cabeça baixa para reforçar o grupo. Se já houver rebanho bufando pelo local, as feras escutam o chamado e endurecem a couraça juntas.
-**Custo e limite:** Ritmo lento que só rende resposta em trilhas de pasto, vales frios ou conveses acostumados a transportar gado das neves. A montaria desajeitada ignora sutilezas e pode empacar diante de fogo alto ou rampa estreita.
+**Efeito narrativo:** Uma história mentirosa perto da fogueira assobia no nevoeiro e traz um boi lanudo de chifre baixo trotando para reforçar a turma. Se já houver rebanho bufando perto, os bichos engrossam o couro todos juntos.
+**Custo e limite:** Rende melhor em trilha de pasto, vale frio ou porão habituado a levar gado de carga. O bicho desajeitado ignora rodeio e empaca diante de fogo alto ou prancha estreita.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR051
+**Fonte:** criação do jogo
 
 ## RUN-FEI-estracalhar — Estraçalhar
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A bota ferrada desce num chute seco contra a armadura embranquecida pela geada, arrancando lascas duras no choque. Quando o alvo já estava travado pelo frio, o gelo inteiro se parte ao meio e abre ferimento largo sob as placas.
-**Custo e limite:** Golpe lento que pede aproximação franca ou alvo incapaz de erguer a defesa contra o baque frontal. Contra inimigos quentes e secos, o chute rende apenas empurrão rude e gasto de energia.
+**Efeito narrativo:** A bota de ferro desce em chute seco na couraça embranquecida pelo frio e faz lasca dura saltar longe. Se o alvo já estava travado pela geada, a crosta racha ao meio e abre o couro por baixo.
+**Custo e limite:** Pede chegada de frente ou inimigo travado sem jeito de subir a guarda. Em alvo quente e seco, o chute vira só empurrão mal-educado e fôlego jogado fora.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR055
+**Fonte:** criação do jogo
 
 ## RUN-FEI-mentalidade-de-bando — Mentalidade de Bando
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uivos compridos ecoam de ponta a ponta da fila e empurram todos os companheiros ombro a ombro, com ímpeto de manada rasgando neve fofa. As ombradas afundam qualquer escudo mal plantado e espalham quem tenta bloquear a passagem.
-**Custo e limite:** Arranque lento que exige bando reunido antes da corrida para ganhar embalo pesado. Depois do atropelo, os pés derrapam soltos no gelo batido e deixam as costas expostas a quem fugiu para os lados.
+**Efeito narrativo:** Um uivo comprido corre de ponta a ponta da fila e empurra os companheiros ombro a ombro, feito manada descendo rampa escorregadia. A pancada coletiva entorta escudo mal plantado e joga para longe quem tenta travar a passagem.
+**Custo e limite:** Exige juntar o bando antes de disparar para ganhar embalo de verdade. Depois do choque, os pés deslizam soltos no chão batido e deixam as costas abertas a quem pulou para o flanco.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR057
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ritual-de-renovacao — Ritual de Renovação
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um fio de incenso perfumado enrola-se sobre xícaras mornas de chá e acalma hematomas fundos pela embarcação inteira enquanto destrava a mente para o próximo lance. A respiração volta igualada em silêncio e o olhar reencontra calma clara.
-**Custo e limite:** Pausa súbita que só assenta direito onde não há grito nem ferro raspando ao lado da orelha. Restaura fôlego e antecipa manobras, mas não enxota nenhum inimigo já montado no convés.
+**Efeito narrativo:** Fumaça leve de incenso sobe de uma chaleira de barro morna, fecha roxo e arranhão no barco inteiro e desembaraça a cabeça para o lance seguinte. O peito volta ao compasso calmo enquanto o olho lê a próxima manobra.
+**Custo e limite:** Só assenta quando não tem berro nem aço raspando junto da orelha. Restaura fôlego e dá clareza, mas não tira do convés nenhum invasor já com a bota plantada lá dentro.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO001
+**Fonte:** criação do jogo
 
 ## RUN-FEI-vontade-de-ionia — Vontade de Ionia
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um redemoinho de pétalas brancas enrola tornozelos e manto de um combatente em plena briga, puxando o corpo inteiro de volta à borda segura ou para longe do alcance imediato. A poeira assenta vazia onde antes brilhava a lâmina.
-**Custo e limite:** Execução rápida que exige linha de visão desimpedida e vento obediente para erguer o peso do alvo. Afastar alguém não derruba de vez a ameaça, que logo respira fundo na reserva e se prepara para tornar a entrar.
+**Efeito narrativo:** Um redemoinho de folhas brancas enrosca tornozelo e capa de quem está no meio do tumulto e arrasta o sujeito de volta à margem segura. Onde a lâmina brilhava antes sobram só poeira seca e ar vazio.
+**Custo e limite:** Pede vista desimpedida e corrente de ar obediente para suspender o peso do alvo. Afastar alguém não encerra a ameaça: o sujeito respira fundo atrás da linha e se apronta para voltar.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-marca-fatal — Marca Fatal
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um selo rubro rasga o ar entre os oponentes, recolhendo a sentença curta que pesava sobre um espírito aliado e carimbando o mesmo fim frágil na garganta inimiga. A tinta brilha opaca enquanto o companheiro respira inteiro de novo.
-**Custo e limite:** Golpe rápido que só funciona quando já existe alguém condenado à ruína no próprio lado para transferir o peso. Se o adversário anular a escrita no ar ou cair antes da troca, o selo morre nos dedos do lançador.
+**Efeito narrativo:** Um risco encarnado corta o ar entre dois lados, arranca a sentença curta que pesava sobre um companheiro e cola o mesmo fim frágil na garganta de um rival. O aliado toma ar inteiro enquanto a tinta opaca endurece.
+**Custo e limite:** Só dispara se já houver alguém condenado a cair no próprio time para repassar o fardo. Se o adversário desmanchar o traço ou tombar antes da troca, a marca apaga nos dedos de quem lançou.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO003
+**Fonte:** criação do jogo
 
 ## RUN-FEI-pocao-de-vida — Poção de Vida
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um frasco miúdo de porcelana verte caldo morno de salgueiro sobre talhos abertos ou juntas cansadas, devolvendo cor ao rosto pálido e firmeza à madeira lascada do casco. O aroma doce de erva esconde por pouco o cheiro de sal e ferro.
-**Custo e limite:** Gole súbito bom apenas para feridas rasas e fôlego gasto, incapaz de consertar osso partido ou mastro quebrado. Tomar frascos seguidos enjoa o estômago e esgota rapidamente o estoque guardado no baú.
+**Efeito narrativo:** Um golinho de porcelana derrama caldo morno de casca de salgueiro sobre corte aberto ou tábua lascada. A cor volta à cara pálida e o casco para de ranger, enquanto o cheiro doce cobre o sal por um instante.
+**Custo e limite:** Serve só para talho raso e cansaço ligeiro; não emenda osso partido nem mastro rachado. Tomar dois seguidos embrulha o estômago e esvazia num tapa a caixinha de remédio do porão.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-manter-a-uniao — Manter a União
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Fitas trançadas de seda clara cruzam o espaço entre dois companheiros e os puxam para trocar de chão numa piscada. Enquanto as sombras se cruzam no salto, uma película fina de luz espiritual fecha sobre ambos e engole a pancada que vinha.
-**Custo e limite:** Reação súbita que pede ambos de pé em terreno enxuto, sem correnteza ou grade barrando a troca de posição. O escudo dura apenas um único choque direto e deixa quem saltou com joelho torcido em pisos escorregadios.
+**Efeito narrativo:** Duas fitas claras cruzam o convés e fazem dois companheiros trocarem de piso num piscar de olho. No meio do cruzamento, uma película fina fecha em volta de ambos e segura a primeira pancada que vinha cheia.
+**Custo e limite:** Pede chão enxuto e os dois de pé, sem grade nem água correndo no meio do caminho. A proteção aguenta um choque só e cobra joelho virado se a madeira estiver ensopada.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-retorno — Retorno
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um assobio fino de bambu puxa um único aliado pelo ombro num sopro de brisa e o deposita com cuidado atrás da linha de cobertura. Ele cai de cócoras intacto, pronto para limpar a lâmina antes de reaparecer.
-**Custo e limite:** Movimento rápido útil só para socorrer gente do próprio bando, nunca para enxotar invasores. Ao recolher o lutador, abre-se um buraco claro na linha dianteira que o adversário pode aproveitar para avançar.
+**Efeito narrativo:** Um assobio de bambu puxa um único parceiro pelo ombro com rajada curta e o deposita agachado atrás dos barris de abrigo. Ele cai inteiro, sacode a roupa e limpa a arma antes de tornar à briga.
+**Custo e limite:** Só puxa gente da própria tripulação, nunca serve para varrer inimigo do cais. Tirar um corpo da linha abre um claro bem na frente por onde o rival avança rindo.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO011
+**Fonte:** criação do jogo
 
 ## RUN-FEI-disciplinas-gemeas — Disciplinas Gêmeas
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** No mesmo suspiro, o discípulo escolhe entre soltar a palma afiada para rasgar a guarda rival ou fincar o calcanhar na tábua para aguentar tranco pesado sem sair do lugar. A postura limpa não desperdiça um único gesto.
-**Custo e limite:** Ajuste súbito que entrega uma face de cada vez, deixando ou o punho leve demais ou as costelas abertas caso a leitura saia errada. O foco rígido desaparece assim que o impacto se resolve.
+**Efeito narrativo:** No mesmo suspiro o lutador escolhe o lado: solta a palma seca para rasgar guarda ou enterra o calcanhar na tábua para aguentar tranco pesado sem recuar. Não sobra gesto desperdiçado nem postura torta.
+**Custo e limite:** Entrega só uma face por vez; ler errado deixa o punho frouxo ou a costela escancarada. A rigidez se desfaz assim que a primeira pancada se resolve.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO012
+**Fonte:** criação do jogo
 
 ## RUN-FEI-impeto — Ímpeto
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O calcanhar estala na madeira e lança o atacante na frente de qualquer reação, com a lâmina cortando o vento antes que a mão rival alcance o escudo. O impulso dura o piscar de uma vela e garante iniciativa firme.
-**Custo e limite:** Arranque súbito pensado para o primeiro contato, pois deixa as pernas compridas e o equilíbrio precário logo após o corte. Se a guarda do oponente aguentar o susto inicial, o contra-golpe acha espaço aberto.
+**Efeito narrativo:** O calcanhar bate forte na madeira e joga o atacante na frente de todo mundo, com o corte chegando antes de o rival erguer o escudo. Dura um piscar de lamparina, tempo exato de roubar a vez.
+**Custo e limite:** Feito para abrir a disputa, porque depois do bote as pernas ficam compridas e o equilíbrio escapa fácil. Se a defesa inimiga segurar o susto, o revide acha porta aberta.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO018
+**Fonte:** criação do jogo
 
 ## RUN-FEI-fantasma — Fantasma
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um véu úmido de névoa de templo apaga os contornos de quem corre, permitindo deslizar por cordas altas e beiradas estreitas sem ser barrado pela vigia comum. Passos leves só deixam um rastro frio atrás da cortina.
-**Custo e limite:** Disfarce súbito que cai assim que alguém encosta de verdade no ombro ou joga luz forte de perto. Quem vigia do alto ou conhece bem os ruídos da enxárcia ainda consegue fechar a passagem.
+**Efeito narrativo:** Um véu úmido embaça o contorno de quem corre, deixando o sujeito escorregar por cabo alto e passarela estreita sem esbarrar na vista da vigia comum. Atrás da cortina fica só um rastro gelado no ar.
+**Custo e limite:** O disfarce rasga na hora se alguém bater a mão no ombro ou jogar lanterna forte de perto. Quem olha do cesto da gávea ou conhece o rangido do cordame ainda tranca a passagem.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO022
+**Fonte:** criação do jogo
 
 ## RUN-FEI-alvorada-e-crepusculo — Alvorada e Crepúsculo
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tinta clara do amanhecer e breu sereno do anoitecer escorrem sobre um guerreiro escolhido e moldam ao lado dele duas cópias efêmeras idênticas na postura e no corte. O trio avança sincronizado por um instante assombroso antes de os duplos virarem neblina.
-**Custo e limite:** Ritual lento que cobra respiração exata e espaço de sobra para as projeções não esbarrarem em paredes. As figuras copiadas desmancham-se no ar após um único ataque ou qualquer pancada certeira que rasgue o contorno.
+**Efeito narrativo:** Tinta clara e breu de lula escorrem sobre um guerreiro e desenham ao lado dele dois duplos iguais no passo e no jeito de segurar a lâmina. O trio corre junto por um instante e logo desmancha em bruma.
+**Custo e limite:** Cobra fôlego medido e chão largo para as cópias não trombarem em caixote ou parede. Cada projeção some depois de um único golpe ou de qualquer tranco certeiro no contorno.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO024
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sementes-semeadas — Sementes Semeadas
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um punhado de caroços rosados de cerejeira gira dentro da manga e acende vigor silencioso em todos os companheiros que aguardam na reserva. Cada um sente o punho menos tenso e os ombros prontos para entrar mais rijos.
-**Custo e limite:** Gesto súbito voltado apenas a quem ainda está de fora esperando chamada. Não cura arranhões de quem sangra na linha dianteira nem faz brotar força imediata se o confronto já acabar ali.
+**Efeito narrativo:** Caroços secos giram dentro da manga e acendem ânimo quieto em todos que esperam atrás da linha. Cada companheiro na reserva solta o ombro preso e fica com a pegada mais dura para a hora de entrar.
+**Custo e limite:** Alcança só quem aguarda fora do choque; não remenda talho de quem já sangra na proa. Se o entrevero acabar ali mesmo, o gesto vira apenas cheiro de flor seca no vento.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO029
+**Fonte:** criação do jogo
 
 ## RUN-FEI-refugio-espiritual — Refúgio Espiritual
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um círculo de lanternas brancas desce sobre o combatente, detendo a próxima pancada dura enquanto guia cada golpe devolvido para recolher fôlego e aliviar as feridas do bando inteiro. O ar ao redor cheira a chuva de outono e cedro quente.
-**Custo e limite:** Aparo súbito cuja barreira desaparece no primeiro toque inimigo e cuja cura depende de o protegido realmente acertar a resposta. Se o alvo recuar ou ficar travado sem bater, o refúgio se apaga desperdiçado.
+**Efeito narrativo:** Uma roda de lanternas claras paira acima do lutador, engole o próximo baque forte e desvia a força do revide para aliviar os cortes do bando inteiro. Fica no ar cheiro de cedro molhado e chuva calma.
+**Custo e limite:** A barreira se desfaz no primeiro toque inimigo e a melhora só vem se o protegido acertar o contra-ataque. Se recuar ou travar sem bater, as lanternas apagam à toa.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO037
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sombra-distorcida — Sombra Distorcida
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma silhueta de tinta negra salta do assoalho para tomar o lugar de um aliado em perigo, puxando o corpo verdadeiro de volta ao abrigo enquanto a cópia ergue a lâmina pronta para revidar. O contorno falso dura o instante do choque e escorre como fumaça.
-**Custo e limite:** Troca rápida que exige sombra projetada ou pouca luz forte no convés para encaixar a ilusão. Se a técnica for interrompida antes do salto, o alvo original permanece preso exatamente onde estava.
+**Efeito narrativo:** Um borrão de nanquim salta do assoalho para cobrir um parceiro em apuros, puxando o corpo real ao abrigo enquanto a cópia levanta a espada para revidar. Dura só o choque e escorre como fumaça fria.
+**Custo e limite:** Precisa de meia-luz ou vulto marcado no piso para encaixar a troca sem erro. Se o movimento for cortado no meio, o aliado fica cravado exatamente onde apanhava.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO039
+**Fonte:** criação do jogo
 
 ## RUN-FEI-tempestade-de-aco — Tempestade de Aço
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um giro raso da bainha liberta um pequeno ciclone prateado que varre as pernas de quem vinha correndo para cima, erguendo botas do chão e derrubando o atacante de costas nas tábuas. A poeira gira em espiral enquanto o corte perde o rumo.
-**Custo e limite:** Corte rápido que só acerta quem já está em movimento aberto diante da linha de ataque. Contra inimigos plantados à distância ou protegidos em nichos fundos, a ventania morre antes de tocar pele.
+**Efeito narrativo:** Um giro baixo da bainha solta um pião prateado de ar que pega as pernas de quem vinha correndo, tira a bota do piso e vira o sujeito de barriga para cima. A poeira sobe enquanto o corte dele sai torto.
+**Custo e limite:** Só colhe quem já avança em campo aberto na frente da linha. Inimigo fincado longe ou atrás de muro nem sente o vento antes de a rajada morrer.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO046
+**Fonte:** criação do jogo
 
 ## RUN-FEI-irrupcao-sombria — Irrupção Sombria
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Pólvora de tinta preta estoura sobre a peleja e embrulha todos os combatentes engajados num casulo esfumaçado que condena cada corpo a ruir logo após o próximo movimento. Rostos assustados somem por trás do borrão cinza enquanto as armas descem pela última vez.
-**Custo e limite:** Golpe rápido de extremo risco que alcança tanto os rivais quanto os próprios aliados presos na mesma luta corpo a corpo. Em ar aberto sob ventania forte de popa, a tinta se desfaz rápido e pode falhar em marcar os mais ágeis.
+**Efeito narrativo:** Pólvora de fuligem explode sobre o bolo de gente e embrulha todo lutador engajado num manto cinza que manda cada um desabar após o próximo golpe. Cara assustada some na névoa enquanto o ferro desce uma última vez.
+**Custo e limite:** Manobra arriscada demais, pois marca amigo e rival agarrados na mesma briga. Em convés aberto sob rajada forte de popa, a fuligem voa longe e pode errar os mais espertos.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO047
+**Fonte:** criação do jogo
 
 ## RUN-FEI-negacao — Negação
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O sino de bronze ressoa uma única nota seca enquanto a palma aberta parte o ar e desmancha no voo um feitiço ou manobra inimiga antes que encoste em qualquer tábua. Sobram apenas cheiro de papel queimado e poeira caindo quieta.
-**Custo e limite:** Resposta rápida que precisa apanhar a técnica adversária ainda em trânsito antes do impacto. Não interrompe truques instantâneos demais para o ouvido seguir nem segura espada erguida à queima-roupa.
+**Efeito narrativo:** O sino de latão solta uma batida seca enquanto a mão aberta parte o ar e desfaz uma manobra ou feitiço adversário antes que chegue ao alvo. Sobram só cheiro de pavio apagado e poeira parada.
+**Custo e limite:** Tem que pegar o truque ainda voando antes da pancada. Não segura golpe imediato demais para o ouvido seguir nem barra lâmina descendo à queima-roupa.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO049
+**Fonte:** criação do jogo
 
 ## RUN-FEI-perspicacia-das-eras — Perspicácia das Eras
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A lanterna de papel gira acima dos pergaminhos e acende uma anotação antiga escondida entre as tábuas do arquivo, trazendo à mão uma técnica ou truque imprevisto do acervo do templo. O olho lê o traço depressa e já ajusta a postura.
-**Custo e limite:** Inspiração súbita que depende do acaso para revelar algo útil ao aperto do momento. Sem espaço para testar a lição recém-lembrada, uma solução boa para cercos longos pode pouco ajudar contra um soco imediato.
+**Efeito narrativo:** A lamparina gira sobre um maço de papéis velhos e ilumina um rabisco esquecido na beira da margem, trazendo à memória um truque ou solução que ninguém esperava. O olho lê ligeiro e a mão já muda o plano.
+**Custo e limite:** Depende da sorte na hora de pescar algo útil para o sufoco do momento. Sem tempo de testar o achado, ideia boa para cerco longo mal salva de um murro na boca.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO054
+**Fonte:** criação do jogo
 
 ## RUN-FEI-guardiao-de-ki — Guardião de Ki
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um sopro sereno enrola fios dourados de seda espiritual em volta de um aliado que aguarda na retaguarda, preparando defesa para o primeiro baque enquanto clareia a leitura da próxima jogada. O ar fica macio em volta dos ombros dele.
-**Custo e limite:** Preparo súbito que protege somente um companheiro ainda fora da refrega ativa. Se a luta exigir socorrer alguém que já apanha na proa ou o adversário evitar o protegido, o véu aguarda parado sem fazer diferença.
+**Efeito narrativo:** Fios macios de seda envolvem os ombros de um companheiro que aguarda na retaguarda, preparando escudo contra o primeiro impacto e clareando o olhar para a jogada seguinte. O ar ao redor fica morno e leve.
+**Custo e limite:** Protege apenas um aliado ainda fora do bolo principal. Se a urgência pedir acudir quem já leva pancada na frente, a seda espera quieta sem ajudar ninguém.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO055
+**Fonte:** criação do jogo
 
 ## RUN-FEI-dizimar — Dizimar
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O machado denteado desce em giro amplo para rachar portões, muralhas ou o costado do casco inimigo, mandando lascas e pregos voarem sobre quem corre lá dentro. O estrondo oco faz a tripulação adversária olhar para o estrago sob os pés.
-**Custo e limite:** Impacto lento e escancarado que vira a força inteira contra estruturas e a reserva principal do oponente, ignorando pequenos escaramuçadores. A descida pesada deixa a cintura livre para qualquer lâmina ágil que antecipe o balanço.
+**Efeito narrativo:** O machado de dente largo cai em arco aberto para rachar portão, paliçada ou o costado do casco rival, jogando cavaco e prego para cima. O estrondo oco faz a tripulação inteira olhar para o rasgo sob as botas.
+**Custo e limite:** Pancada lenta que foca estrutura e a força principal adversária, ignorando batedor miúdo nos cantos. Deixa a cintura desguarnecida para qualquer faca rápida que perceba o embalo antes.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-golpe-expurgante — Golpe Expurgante
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma alabarda de ferro escuro cruza o convés em varredura rasteira e encerra na hora a briga de qualquer oponente debilitado que já não aguenta levantar escudo com firmeza. O corpo cai sem alarde enquanto o cabo roda de volta ao ombro.
-**Custo e limite:** Golpe rápido mortal apenas contra adversários fracos ou já com o braço abatido pelo cansaço. Um gigante descansado ou de pegada robusta segura a haste no meio do curso e transforma o bote em tropeço.
+**Efeito narrativo:** Uma alabarda de ferro fosco varre baixo sobre o convés e encerra a briga de qualquer rival cansado que já não aguenta erguer escudo direito. O corpo cai sem alarde enquanto o cabo volta ao ombro.
+**Custo e limite:** Só derruba de uma vez adversário fraco ou com braço já moído pelo choque. Um sujeito descansado e largo de peito segura a haste no ar e transforma o bote em tropeço.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-reta-da-morte — Reta da Morte
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Dois machados girando baixo abrem corredor no meio da balbúrdia e garantem passagem franca para um aliado engajado atingir em cheio o inimigo à sua frente. O estrago cai seco entre os elmos antes que alguém consiga levantar a rodela.
-**Custo e limite:** Ação rápida presa a quem já está travado em confronto direto com um adversário no mesmo trecho. Se qualquer um dos envolvidos escapar da linha ou cair antes do encontro, o corte rasga apenas ar e poeira.
+**Efeito narrativo:** Dois machados cruzam rente ao piso para abrir ruela no meio da confusão e dar caminho limpo a um aliado engajado bater cheio no rival à frente. O golpe entra seco antes de qualquer escudo subir.
+**Custo e limite:** Pede um companheiro já travado cara a cara com o oponente no mesmo palmo de chão. Se um dos dois pular fora ou tombar antes, os machados mastigam apenas ar.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX011
+**Fonte:** criação do jogo
 
 ## RUN-FEI-estrategia-decisiva — Estratégia Decisiva
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A manopla apontada derruba um defensor chave de costas na tábua e ao mesmo tempo ruge um comando ríspido que joga fúria nova em todos os aliados na linha de ataque. Os companheiros avançam sem freio sobre a brecha aberta.
-**Custo e limite:** Manobra rápida que precisa de pelo menos um alvo incauto para atordoar e abrir espaço ao berro de guerra. Caso a ordem seja cortada no ar ou o rival mantenha firmeza de rocha, o impulso perde o melhor ângulo.
+**Efeito narrativo:** O dedo apontado acompanha um empurrão que vira um defensor-chave de costas nas tábuas, junto de uma ordem seca que acende a fila de ataque inteira. Os aliados disparam sem freio sobre a porta aberta.
+**Custo e limite:** Exige pelo menos um guarda distraído para derrubar e criar a brecha do grito. Se a ordem se perder no barulho ou o rival fincar pé como pedra, a investida perde o rumo.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX013
+**Fonte:** criação do jogo
 
 ## RUN-FEI-poder — Poder
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tinta escarlate em zigue-zague aquece o antebraço e faz a arma ganhar peso de aríete, pronta para atravessar escudos erguidos e despejar o resto do tranco em quem se esconde atrás. A madeira range sob a pressão brusca.
-**Custo e limite:** Estímulo súbito que só acompanha um único choque antes de a veia acalmar. Não endurece as costelas de quem ataca, deixando o lutador tão vulnerável quanto antes se a resposta vier na mesma altura.
+**Efeito narrativo:** Riscos encarnados aquecem o antebraço e dão à arma peso de viga de aríete, pronta para varar escudo erguido e despejar a sobra do tranco em quem se encolheu atrás. A madeira range sob a pancada.
+**Custo e limite:** Dura um único choque antes que o braço esfrie de volta. Não fecha guarda nem endurece costela, deixando o atacante tão exposto quanto antes se vier revide imediato.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX019
+**Fonte:** criação do jogo
 
 ## RUN-FEI-guilhotina-de-noxus — Guilhotina de Noxus
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O ferro em gancho cai com fúria implacável sobre um rival já ferido para concluir a execução ali mesmo, embalando o executor para erguer a lâmina outra vez caso reste outro alvo sangrando. O cheiro de ferro fresco empapa as botas.
-**Custo e limite:** Ataque rápido completamente ineficaz contra inimigos inteiros que ainda não perderam sangue no combate. Insistir no mesmo braço para repetir o ciclo rasga ombros e atrasa a volta da guarda se alguém apara o primeiro golpe.
+**Efeito narrativo:** O ferro em gancho desce sem pena sobre rival já sangrando para encerrar o serviço ali mesmo e dar embalo ao executor repetir o bote se houver outro ferido por perto. Sobra cheiro de ferro molhado na bota.
+**Custo e limite:** Não faz quase nada contra adversário inteiro que ainda não levou corte. Forçar o mesmo ombro para repetir o golpe cansa o braço e atrasa a defesa se o primeiro bater no aço.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX022
+**Fonte:** criação do jogo
 
 ## RUN-FEI-laco-fraterno — Laço Fraterno
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Braceletes de ferro batem um contra o outro em sinal de arena e firmam um pacto silencioso entre dois parceiros de batalha. Ambos passam a cravar cortes mais fundos lado a lado com precisão brutal de quem divide cada cicatriz.
-**Custo e limite:** Voto súbito que só rende vigor extra ao ataque quando há exatamente uma dupla disponível para selar a promessa. Não fecha feridas nem amortece golpes pesados se um dos dois cair primeiro.
+**Efeito narrativo:** Dois braceletes de ferro batem seco num sinal de rinha e fecham compromisso mudo entre dois parceiros. Ambos passam a empurrar o corte mais fundo, acertando no ritmo de quem já dividiu muita cicatriz.
+**Custo e limite:** Só liga peso extra no ataque quando existe exatamente uma dupla pronta para selar o acordo. Não tapa ferimento nem segura paulada grossa se um dos dois cair antes do choque.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX025
+**Fonte:** criação do jogo
 
 ## RUN-FEI-elixir-da-ira — Elixir da Ira
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma gota rubra e ardida escorre sob a língua, disparando calor imediato até as juntas dos dedos e engrossando o punho para uma única pancada selvagem. Os dentes rangem e o olhar estreita na direção do próximo alvo.
-**Custo e limite:** Mistura súbita cujo efeito evapora rápido junto com o fôlego do golpe principal. O trago amargo queima o estômago e deixa a boca seca pelo resto da travessia.
+**Efeito narrativo:** Uma gota rubra e ardida cai debaixo da língua, sobe o calor direto às juntas e engorda o punho para uma pancada só de puro tranco. O dente range e o olho afina na direção da próxima queixada.
+**Custo e limite:** Passa tão rápido quanto o fôlego do próprio soco. Deixa azia na garganta e boca seca feito bucha de pólvora até o fim da travessia.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX027
+**Fonte:** criação do jogo
 
 ## RUN-FEI-visao — Visão
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O estandarte vermelho estala erguido acima das cabeças — ou mesmo rasgado e arremessado na correria — acendendo fogo nas costas de todos os guerreiros aliados ao redor. Cada lâmina ganha firmeza extra para rasgar a fileira adversária.
-**Custo e limite:** Chama súbita de curta duração que só alcança companheiros atentos dentro do campo imediato. Quando a fumaça fecha demais a vista ou os ânimos já esfriaram após o choque, o trapo voltado para o chão nada resolve.
+**Efeito narrativo:** O pano vermelho estala erguido acima dos elmos — ou mesmo arremessado rasgado na correria — e bota brasa nas costas de todo aliado por perto. Cada lâmina ganha empurrão extra para abrir a linha inimiga.
+**Custo e limite:** Fogo curto que só alcança quem consegue enxergar o sinal na própria área de briga. Quando a fumaça tapa tudo ou o ânimo já esfriou, sacudir trapo molhado não vira nada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX039
+**Fonte:** criação do jogo
 
 ## RUN-FEI-fio-da-lamina — Fio da Lâmina
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma adaga miúda e serrilhada salta direto do punho da manga para riscar bochecha exposta, cortar tendão ou marcar tábua seca com uma beliscada certeira. Pequena, barata e irritante o suficiente para quebrar concentração ou acabar com um ferido.
-**Custo e limite:** Arremesso rápido incapaz de penetrar placa grossa ou derrubar sozinho um bruto sadio. Errar o alvo deixa a faca perdida no convés e reduz o arsenal escondido na roupa.
+**Efeito narrativo:** Uma faquinha serrilhada pula da manga para riscar rosto descoberto, beliscar tendão ou cortar o embalo de um conjurador descuidado. Miúda, barata e irritante na medida para liquidar quem já balança.
+**Custo e limite:** Não vara couro grosso nem para um bruto inteiro sozinha. Se errar, a lâmina some no vão das tábuas e encolhe o arsenal escondido no casaco.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX043
+**Fonte:** criação do jogo
 
 ## RUN-FEI-transfusao — Transfusão
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma agulha fina de vidro pica o braço de um aliado robusto, desviando um gole de vitalidade vermelha para aquecer as veias de outro lutador e transformá-lo num ariete feroz. O doador franze a testa enquanto o parceiro sorri com os ombros largos.
-**Custo e limite:** Troca súbita que sempre cobra sangue real de quem cede o vigor, podendo derrubar o aliado já machucado se o corte sair descuidado. A força recebida desaparece assim que o confronto esfria.
+**Efeito narrativo:** Uma agulha de vidro espeta o braço de um aliado parrudo e puxa um gole de vigor quente para acender as veias do vizinho, transformando o sujeito num aríete de ombro largo. O doador resmunga enquanto o parceiro sorri.
+**Custo e limite:** Cobra sangue de verdade de quem doa, podendo derrubar um companheiro já machucado se o serviço sair torto. O vigor emprestado evapora assim que a troca esfria.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX047
+**Fonte:** criação do jogo
 
 ## RUN-FEI-astucia — Astúcia
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma pedrinha jogada no calcanhar e uma finta curta de ombro tiram um guarda desatento do prumo antes que o restante do ataque chegue. O rival tropeça de lado olhando para o ruído errado enquanto perde a postura de defesa.
-**Custo e limite:** Truque lento que só cola quando há margem para encenar o engano antes do corpo a corpo apertar. Veteranos cascudos ignoram barulho besta e cobram caro pela aproximação atrevida.
+**Efeito narrativo:** Um seixo jogado no calcanhar e uma balançada falsa de ombro arrancam um vigia distraído do lugar antes de o resto do ataque chegar. Ele gira para o lado errado e deixa a guarda inteira torta.
+**Custo e limite:** Pede folga para armar o engano antes de o corpo a corpo fechar de vez. Lobo velho de porto ignora barulho bobo e cobra no lombo quem tenta gracinha de perto.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX049
+**Fonte:** criação do jogo
 
 ## RUN-FEI-lotus-da-morte — Lótus da Morte
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Num salto giratório, um leque de facas finas voa rasante em todas as direções e risca a pele de cada lutador travado no meio da peleja, seja amigo ou inimigo. O tinido metálico parece chuva curta sobre armaduras.
-**Custo e limite:** Disparo rápido indiscriminado que não poupa os próprios companheiros agarrados na mesma briga. Pouco adianta contra quem espera de longe atrás da amurada ou contra guerreiros de cota reforçada.
+**Efeito narrativo:** Num salto giratório, um punhado de navalhas finas sai rasante para todo lado e corta quem estiver agarrado no bolo, sem poupar amigo nem rival. O zumbido parece chuva curta batendo em latão.
+**Custo e limite:** Não escolhe bandeira e risca os próprios companheiros embolados na mesma disputa. Quase não faz cócegas em quem espera de longe atrás da amurada ou veste cota reforçada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX050
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sangue-por-sangue — Sangue por Sangue
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O soldado limpa o filete vermelho do lábio nas costas da manga e faz sinal curto para a retaguarda, convocando imediatamente um companheiro de armas com igual preparo e função para entrar na reserva. O sacrifício local vira reforço pronto.
-**Custo e limite:** Chamado súbito que exige ferir de verdade um aliado firme na disputa antes de trazer o substituto. Se a marca doer demais ou faltar quem aguente o corte, o esforço apenas enfraquece a própria linha.
+**Efeito narrativo:** O marujo passa as costas da manga no lábio cortado e apita para trás, trazendo na hora outro companheiro de mesmo ofício e porte para entrar na reserva. O talho pago no cais vira reforço fresco.
+**Custo e limite:** Exige ferir de verdade um aliado firme antes de puxar a cópia pronta. Se o corte sair fundo demais ou faltar braço que aguente o tranco, o truque só desfalca a linha.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX052
+**Fonte:** criação do jogo
 
 ## RUN-FEI-desafio — Desafio
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A bota de ferro bate contra as tábuas com peso de sentença e esmaga todos os combatentes de braço miúdo em ambos os lados do convés. Ficam de pé apenas os pesados e calejados capazes de encarar o baque sem dobrar os joelhos.
-**Custo e limite:** Execução lenta que exige ao menos um guerreiro muito forte já de pé no próprio lado para sustentar a imposição. Derruba recrutas e ajudantes amigos junto com os inimigos se ninguém os afastar antes.
+**Efeito narrativo:** A bota de ferro bate na madeira feito martelo de leilão e amassa todo combatente miúdo dos dois lados do convés. Só fica de pé quem tem peso nas costas e calo para aguentar o tranco.
+**Custo e limite:** Precisa de pelo menos um parrudo firme no próprio bando para sustentar o peso da chamada. Varre recruta e ajudante amigo junto com os rivais se ninguém os tirar dali antes.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX053
+**Fonte:** criação do jogo
 
 ## RUN-FEI-rugido-intimidante — Rugido Intimidante
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um brado rouco escapa por trás da máscara de ferro e congela na hora todos os inimigos mais fracos espalhados pelo campo oposto. Joelho treme, lança aponta para o chão e o olhar desvia incapaz de sustentar a postura.
-**Custo e limite:** Voz lenta que pede fôlego fundo e eco limpo no pátio para assustar a tropa inimiga inteira. O berro nada faz contra veteranos endurecidos nem cala atiradores que já espreitam de bem longe.
+**Efeito narrativo:** Um berro rouco sai por trás da máscara de ferro e trava no lugar todos os adversários mais fracos da banda oposta. Perna treme, chuço baixa e ninguém sustenta o olho por dois segundos.
+**Custo e limite:** Pede fôlego fundo e pátio aberto para o eco correr pela linha inteira. Não move um fio de barba em veterano cascudo nem alcança atirador abrigado na distância.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX054
+**Fonte:** criação do jogo
 
 ## RUN-FEI-shunpo — Shunpo
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um passo apressado some num rastro de poeira enferrujada, surge ao lado do oponente para cravar um talho seco e puxa a fila inteira de companheiros de volta ao ataque imediato. A névoa avermelhada mal desce antes de o segundo choque começar.
-**Custo e limite:** Manobra lenta na preparação do salto que cobra distância livre entre as fileiras para não esbarrar em cordame nem escada. Errar o alvo escolhido deixa os tornozelos doloridos e a tropa presa em má formação.
+**Efeito narrativo:** O corpo some numa nuvem curta de pó ruivo, reaparece ao lado do alvo para soltar um corte seco e puxa a fila inteira de volta ao ataque imediato. A poeira nem desce e o segundo encontro já começou.
+**Custo e limite:** Cobra preparação demorada no salto e pista livre entre os dois bandos para não esbarrar em escada ou cabo. Errou o pouso, o tornozelo reclama e a tropa fica quebrada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX056
+**Fonte:** criação do jogo
 
 ## RUN-FEI-remexida — Remexida
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** As mãos encaixadas em luvas de couro varrem a bancada entulhada, jogam fora peças tortas ou papéis vencidos e pescam logo abaixo um par de projetos frescos prontos para uso. O tinido de parafusos vira solução limpa em questão de instantes.
-**Custo e limite:** Arrumação súbita que sempre obriga a descartar recursos reais já separados no bolso para alcançar algo novo. Se a mochila estiver quase vazia ou cheia de peças essenciais, o preço de escolher o que vai ao lixo aperta.
+**Efeito narrativo:** As luvas sujas de graxa varrem a bancada cheia, jogam fora parafuso torto e rascunho vencido e tiram logo de baixo duas peças frescas prontas para o turno. A bagunça vira saída limpa num piscar.
+**Custo e limite:** Obriga sempre a descartar tralha útil que já estava separada no bolso para alcançar algo novo. Quando a sacola só guarda coisa essencial, escolher o que vai ao mar dói no bolso.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ001
+**Fonte:** criação do jogo
 
 ## RUN-FEI-barragem-incendiaria — Barragem Incendiária
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A manopla de latão assovia em tonalidade cada vez mais aguda até soltar uma rajada tripla de energia quente em força decrescente: um jato forte para o mais duro, outro mais leve para o flanco e um último beliscão para quem restar perto.
-**Custo e limite:** Disparo lento que acende a manopla inteira e avisa ao campo todo onde a mira está travada antes de partir. O calor exige luva isolante e deixa fumaça branca subindo pelo cano enquanto os três alvos precisam estar visíveis.
+**Efeito narrativo:** A manopla de latão assobia fino até soltar três jatos quentes em queda: o maior para o alvo mais duro, o médio para o flanco e o último peteleco em quem sobrou de pé perto dali.
+**Custo e limite:** O clarão acende o cano inteiro e entrega a mira antes de disparar. Pede luva isolante e os três alvos bem à vista, deixando fumaça branca chiando no pulso depois.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-transmogulador-hextec — Transmogulador Hextec
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O bico de cobre cospe faíscas azuis que entortam ossos, roupas e porte de um combatente comum até copiarem exatamente o formato e o vigor de outro lutador presente. O cheiro de ozônio persiste enquanto os olhos piscam confusos com a nova silhueta.
-**Custo e limite:** Ajuste rápido inútil sobre figuras de liderança blindadas contra distorção de corpo e dependente de um modelo real parado bem à vista. Uma interferência brusca deixa o transformado meio cambaleante por um bom trecho.
+**Efeito narrativo:** O bico de cobre cospe faíscas azuis que entortam altura, roupa e porte de um lutador comum até copiar inteiro outro combatente presente. Sobra cheiro de cobre queimado enquanto os dois lados piscam confusos.
+**Custo e limite:** Não mexe em chefe blindado contra troca de corpo e exige um modelo real parado bem diante do olho. Qualquer esbarrão no jato deixa o copiado bambo por um bom pedaço.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ005
+**Fonte:** criação do jogo
 
 ## RUN-FEI-nuvem-de-cogumelos — Nuvem de Cogumelos
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um bulbo de vidro destampado sopra vapor esverdeado que semeia chapéus miúdos e tóxicos escondidos no meio dos mantimentos e cordames do adversário. Quem remexer na própria reserva mais tarde leva nuvem ácida direto no nariz.
-**Custo e limite:** Espalhamento súbito que não machuca ninguém na mesma hora nem impede o próximo soco frontal. Ventania salgada demais leva os esporos para o mar aberto antes que grudem na madeira seca.
+**Efeito narrativo:** Um vidro destampado sopra poeira esverdeada que esconde fungo amargo nos barris de comida e nas cordas do rival. Quando o sujeito for mexer no próprio estoque depois, leva baforada ardida na cara.
+**Custo e limite:** Não derruba ninguém no momento nem barra o soco que vem pela frente. Ventania salgada demais carrega o pó para a água antes de grudar nas tábuas secas.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-inovacao-nao-licenciada — Inovação Não Licenciada
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Chave inglesa clandestina aperta canos enferrujados e cristais turvos até erguer um tanque-aranha de bronze que avança rangendo sob fumaça espessa de óleo queimado. As patas pesadas amassam caixotes e engolem pancadas comuns sem parar.
-**Custo e limite:** Montagem lenta que exala cheiro forte de lubrificante e atrai qualquer fiscal ou patrulha num raio comprido. Como foi montada fora de padrão, uma pancada certeira nas juntas expostas solta molas para todo lado.
+**Efeito narrativo:** Uma chave clandestina aperta cano enferrujado e cristal turvo até erguer uma aranha de bronze fumacenta que anda rangendo sobre óleo queimado. As patas largas esmagam caixote e seguram pancada comum sem parar.
+**Custo e limite:** Montagem lenta que fede a graxa e chama fiscal de cais a léguas dali. Feita de remendo, uma bordoada certa nas juntas expostas espalha mola pelo piso inteiro.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ014
+**Fonte:** criação do jogo
 
 ## RUN-FEI-faisca-de-genialidade — Faísca de Genialidade
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um estalo azulado salta sobre os óculos de latão enquanto a mente pesca na parede uma ideia brilhante de truque ou engenho novo. Ao mesmo tempo, as válvulas do cinturão giram sozinhas e reabastecem bobinas já gastas.
-**Custo e limite:** Estalo súbito que entrega um projeto improvisado sem garantir que ele sirva para a encrenca exata da frente. A empolgação faz suar as têmporas sob o couro quente e pode deixar notas rabiscadas voarem para o chão.
+**Efeito narrativo:** Um estalo azulado cruza os óculos de latão e traz à cabeça um engenho improvisado enquanto as válvulas do cinto giram sozinhas para recarregar as bobinas gastas. O sorriso sujo de fuligem sai antes da peça.
+**Custo e limite:** Entrega solução de improviso sem prometer que ela sirva para o aperto da frente. O calor nas têmporas faz suar grosso e folha rabiscada costuma escorregar direto na poça.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ016
+**Fonte:** criação do jogo
 
 ## RUN-FEI-mapa-do-sumidouro — Mapa do Sumidouro
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma planta encardida de óleo e fuligem escorrega para o casaco do aliado, apontando grades soltas, tubos de esgoto e dutos secos que passam por baixo da vigia. O combatente escorrega pelas brechas e aparece onde nenhum guarda olha.
-**Custo e limite:** Orientação súbita imprestável em campo aberto sem bueiro, viga alta ou porão por onde sumir. O cheiro ácido das galerias gruda na roupa e atrai cães de faro ou vigias de lanterna curiosos.
+**Efeito narrativo:** Um papel ensebado escorrega para o bolso do aliado com desenho de grade solta, cano seco e galeria baixa que passa por debaixo da vigia. Ele desaparece na fresta e surge onde guarda nenhum estava olhando.
+**Custo e limite:** Não presta em campo aberto sem bueiro, viga ou porão por onde cortar caminho. O cheiro ácido dos dutos gruda na camisa e entrega o sujeito ao faro de cão de porto.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ026
+**Fonte:** criação do jogo
 
 ## RUN-FEI-raio-termogenico — Raio Termogênico
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A bobina de vidro apoiada no ombro bebe toda a pressão disponível no reservatório e cospe um feixe branco escaldante diretamente sobre um único alvo. Quanto mais combustível havia no tanque, mais fundo o clarão derrete armadura e osso.
-**Custo e limite:** Disparo lento que zera de uma vez o depósito inteiro e deixa o tubo chiando vapor sem condição de repetir a dose tão cedo. Qualquer obstáculo de chumbo ou desvio brusco desperdiça o tanque cheio numa parede vazia.
+**Efeito narrativo:** O tubo de vidro no ombro bebe toda a pressão do reservatório de uma vez e cospe um risco branco fervente em cima de um único alvo. Quanto mais ar havia no tanque, mais fundo derrete ferro e madeira.
+**Custo e limite:** Zera a reserva inteira em um tiro só e deixa o cano chiando vapor sem poder repetir tão cedo. Escudo de chumbo ou passo para o lado joga o tanque cheio direto na parede.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ027
+**Fonte:** criação do jogo
 
 ## RUN-FEI-gambiarra — Gambiarra
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Fios de cobre, latas amassadas e molas pulam do saco rasgado quando o lote é atirado no chão, se encaixando em trancos rápidos num robô catador que corre chacoalhando. A sucata segura passagem curta e irrita qualquer patrulha distraída.
-**Custo e limite:** Remendo súbito que só funciona quando o lançador joga fora o monte de peças ou abre mão de algo guardado na bolsa. A carcaça frágil desmonta ao primeiro chute bem dado e só serve para ganhar fôlego breve.
+**Efeito narrativo:** Resto de cobre, lata amassada e mola saltam da bolsa quando o pacote é jogado no chão e se prendem num catador de lata que corre chacoalhando. A sucata segura o beco por pouco tempo e irrita a patrulha.
+**Custo e limite:** Só sai se o lançador jogar fora um punhado de peças ou algo guardado no saco. Desmonta no primeiro bicudo bem dado e serve apenas para comprar um respiro curto.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ028
+**Fonte:** criação do jogo
 
 ## RUN-FEI-choque-de-statikk — Choque de Statikk
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma faísca ciano ramificada salta de um alvo ao outro com estalo seco de ozônio, queimando pontas de dedos e erguendo cabelo na nuca. O mesmo pulso alimenta o visor de latão e entrega leitura clara do próximo recurso disponível.
-**Custo e limite:** Descarga rápida de impacto raso que mal arranha gigantes couraçados de couro grosso. Em conveses encharcados de salmoura, o fio elétrico gosta de pular nos próprios pregos e dar beliscão nos pés da tripulação.
+**Efeito narrativo:** Uma centelha azulada pula de ombro em ombro com estalo seco e cheiro de chuva parada, queimando ponta de dedo e arrepiando a nuca. O mesmo pulso alimenta o visor de latão e aponta o próximo recurso útil.
+**Custo e limite:** Bate raso e quase não marca pele grossa ou casaco de couro grosso. Em tábua molhada de salmoura, o raio adora saltar no prego do piso e dar beliscão no pé da própria turma.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ031
+**Fonte:** criação do jogo
 
 ## RUN-FEI-buscando-a-purrrfeicao — Buscando a Purrrfeição
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Após enfileirar experimentos malucos bem diferentes sem repetir um único molde, o inventor puxa a alavanca central e liberta um colosso felino de latão dourado rugindo vapor. As patas blindadas esmagam caixotes e atravessam escudos como papel.
-**Custo e limite:** Obra lenta que exige um passado inteiro de protótipos variados já testados na mesma disputa para enfim ligar o núcleo. Se faltar repertório prévio ou a pressão cair no meio da alavanca, a máquina nem sequer sai do chão.
+**Efeito narrativo:** Depois de enfileirar engenhocas bem distintas sem repetir molde, o inventor puxa a alavanca grande e solta um gato gigante de bronze a vapor. As patas pesadas moem caixote e varam escudo feito papel molhado.
+**Custo e limite:** Exige um rastro inteiro de protótipos diferentes já testados na mesma disputa para enfim acender a caldeira. Faltou repertório ou caiu a pressão, o trambolho não sai nem do estrado.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ033
+**Fonte:** criação do jogo
 
 ## RUN-FEI-anime-se — Anime-se!
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um sorriso largo atravessa a fuligem enquanto um trambolho qualquer é jogado pela amurada para alimentar o lançador em forma de boca de tubarão. O foguete risca a fumaça em ziguezague e estoura com estilhaço rubro no alvo ou na madeira da proa.
-**Custo e limite:** Disparo rápido que cobra sacrificar um item útil do próprio bolso para acender o pavio. Sem sobra para descartar na pressa, o gatilho clica seco enquanto o adversário aproveita a risada fora de hora.
+**Efeito narrativo:** Entre a fuligem e a risada, qualquer tralha solta vai direto pela boca do cano em formato de cação. O rojão risca a fumaça torta e explode com clarão encarnado no alvo ou no tabuado da proa.
+**Custo e limite:** Cobra queimar um item útil da própria sacola para acender o pavio. Sem sobra à mão na correria, o gatilho clica seco bem na cara do inimigo.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ039
+**Fonte:** criação do jogo
 
 ## RUN-FEI-copias-falsificadas — Cópias Falsificadas
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A prensa manual entintada bate firme e tira duplicatas idênticas de qualquer bilhete, elixir ou peça curta apoiada na mesa, escondendo as réplicas discretamente no meio da reserva. Mais tarde, o mesmo truque surge de novo quando ninguém esperava.
-**Custo e limite:** Truque súbito que só engorda o que vem pela frente sem trazer ajuda imediata para o aperto de agora. Folhas falsificadas demais embaralham a própria busca dentro do baú na hora em que falta calma.
+**Efeito narrativo:** A prensa de mão bate forte e tira cópia idêntica de bilhete, frasco ou peça miúda encostada na mesa, escondendo os duplos no fundo da reserva. Mais tarde, o mesmo truque volta a aparecer quando ninguém espera.
+**Custo e limite:** Só engorda o estoque futuro sem resolver a pancada que vem agora. Entulhar o baú de folha repetida atrasa a busca quando a mão está suada no meio do aperto.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ046
+**Fonte:** criação do jogo
 
 ## RUN-FEI-dia-do-progresso — Dia do Progresso!
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 4 · rank: A · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Fogos dourados explodem sobre as torres do relógio e derramam uma caixa cheia de plantas novas na mão da equipe, todas engraxadas e leves de montar. As engrenagens lubrificadas encurtam o esforço de pôr cada invento para girar.
-**Custo e limite:** Celebração súbita que consome fôlego largo e ilumina o cais inteiro, denunciando onde a tripulação está ancorada. Se os braços já estiverem cheios de planos inacabados, parte da remessa nova cai perdida na água.
+**Efeito narrativo:** Sinalizadores dourados estouram sobre as docas e chove um caixote cheio de planos novos, todos engraxados e leves de montar. As peças bem azeitadas cortam o esforço de botar qualquer invento para rodar.
+**Custo e limite:** Toma fôlego grande e acende o porto inteiro, entregando onde o barco encostou. Se o bando já estiver com os braços lotados de projeto aberto, parte da remessa cai direto na água.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ049
+**Fonte:** criação do jogo
 
 ## RUN-FEI-feitico-do-poder-crescente — Feitiço do Poder Crescente
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Argolas azuis de energia pura envolvem as botas e manoplas de um combatente, erguendo-o do chão com força redobrada para descer por cima das cabeças da vigia comum. Cada movimento deixa círculos luminosos girando pelo ar.
-**Custo e limite:** Impulso súbito que consome muita pressão dos tubos e dura apenas um único mergulho aéreo. Ao perder altura, o pouso duro cobra joelhos dobrados e deixa o alvo vulnerável a quem esperou embaixo.
+**Efeito narrativo:** Argolas azuis de pressão abraçam bota e pulso de um combatente, suspendendo o corpo acima das cabeças para cair mais forte por cima da guarda comum. O salto deixa anéis acesos girando no vento.
+**Custo e limite:** Suga pressão forte dos canos e aguenta só uma descida no ar. Quando a altura acaba, o baque no joelho cobra caro e deixa quem voou vulnerável a quem esperou embaixo.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ050
+**Fonte:** criação do jogo
 
 ## RUN-FEI-disparo-mistico — Disparo Místico
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um crescente azul sai assobiando da braçadeira de metal em linha reta, queimando o ar com cheiro de raio até cravar em peito exposto ou tabuado seco. O estrago é enxuto, confiável e bom para liquidar um ferido distante.
-**Custo e limite:** Tiro rápido que para na primeira placa pesada sem atravessar quem se esconde atrás de barreira firme. Errar a distância curta desperdiça pressão preciosa e expõe o pulso fumegante ao olho de qualquer atirador.
+**Efeito narrativo:** Um arco azul escapa assobiando da braçadeira em linha reta, queimando o ar com cheiro de ferro quente até pegar peito aberto ou madeira seca. Tiro limpo e confiável para derrubar ferido na distância.
+**Custo e limite:** Empaca na primeira chapa grossa sem furar quem se agacha atrás de cobertura firme. Errar de perto gasta ar precioso e deixa o antebraço soltando vapor na vista de qualquer atirador.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ052
+**Fonte:** criação do jogo
 
 ## RUN-FEI-montagem-de-sucata — Montagem de Sucata
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A chave imantada puxa rodas dentadas e rebites soltos do piso para montar um par de autômatos miúdos de lata que saltitam frenéticos atrás dos calcanhares inimigos. Eles atrapalham passadas e entopem o ritmo da investida.
-**Custo e limite:** Ofício lento que precisa de ferro velho ou prego solto ao alcance para erguer a dupla enferrujada. Um único piso de madeira varrida ou golpe amplo espalha todas as peças em parafusos inúteis.
+**Efeito narrativo:** A chave imantada puxa porca, mola e rebite solto do assoalho para armar dois bonequinhos de lata que correm atrás das canelas rivais. A zoeira miúda bagunça o passo e quebra o embalo da carga.
+**Custo e limite:** Pede ferro-velho ou prego caído ao alcance para conseguir erguer a dupla. Uma vassourada de pau duro ou corte largo já espalha tudo em parafuso solto pelo convés.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ057
+**Fonte:** criação do jogo
 
 ## RUN-FEI-vinganca — Vingança
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma lança verde-escura rompe as tábuas apodrecidas exatamente sob o adversário e atravessa armadura e carne num único arranco frio, deixando apenas uma poça de fuligem úmida no lugar. Até veteranos robustos calam a boca quando a ponta sobe.
-**Custo e limite:** Execução rápida porém muito pesada, capaz de esvaziar quase toda a reserva espiritual em um único alvo. Caso o inimigo erga proteção mágica de última hora ou escape do alcance da névoa, o esforço se perde inteiro.
+**Efeito narrativo:** Uma estaca verde-musgo rompe as tábuas úmidas bem debaixo do rival, fura cota e carne num tranco gelado e deixa só uma poça preta no lugar. Até cascudo de boa fama emudece quando a ponta sobe.
+**Custo e limite:** Consome quase toda a reserva espiritual em um alvo só. Se o sujeito erguer resguardo mágico na última hora ou pular para fora do nevoeiro, o gasto vai inteiro para o ralo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI001
+**Fonte:** criação do jogo
 
 ## RUN-FEI-o-tormento — O Tormento
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A névoa gelada varre a praia arrastando os espectros acorrentados dos combatentes mais fortes que já tombaram naquela disputa. As figuras pálidas marcham juntas em carga silenciosa antes de se desfazerem em cinza salgada depois do impacto.
-**Custo e limite:** Chamado lento que suga cada gota de coragem e exige corpos fortes caídos antes para ter quem arrastar de volta. Os vultos erguidos não seguram o chão por muito tempo e evaporam assim que trocam o primeiro choque.
+**Efeito narrativo:** Uma onda gelada lambe a praia arrastando os vultos acorrentados dos lutadores mais duros que já caíram na briga. Todos marcham quietos numa investida única antes de escorrer em cinza salgada após o encontro.
+**Custo e limite:** Seca a coragem de quem chama e só responde se já houver corpos pesados caídos para puxar de volta. Os espectros não guardam terreno e apagam logo depois da primeira pancada.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI003
+**Fonte:** criação do jogo
 
 ## RUN-FEI-possessao — Possessão
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um fio turquesa escorre pela boca de um adversário comum, dobrando punhos e nuca contra a própria bandeira até o corpo marchar às cegas para o lado aliado. Os olhos vidrados tremem enquanto a espada fere antigos colegas.
-**Custo e limite:** Amarra lenta que falha contra comandantes firmes de vontade blindada e dura somente um único choque de trocação. Quando o fio estoura, o dominado recobra o juízo tossindo água salgada e fúria redobrada.
+**Efeito narrativo:** Um fio turquesa entra pela boca de um adversário comum e vira pulso e pescoço contra o próprio estandarte, fazendo o sujeito marchar travado pelo lado aliado. O olho vidrado treme enquanto o facão acerta ex-parceiro.
+**Custo e limite:** Não pega em comandante de cabeça dura e dura apenas um encontro corpo a corpo. Quando o fio arrebenta, o dominado cospe água fria e volta ainda mais furioso.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI006
+**Fonte:** criação do jogo
 
 ## RUN-FEI-reliquia-assombrada — Relíquia Assombrada
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A tampa trincada de uma lanterna de prata escancara e vomita um pequeno cortejo de vultos chorosos que rasgam para frente com unhas frias. Cada espectro avança um trecho curto para atrapalhar escudos antes de sumir no ar úmido.
-**Custo e limite:** Abertura lenta que só libera aparições quebradiças capazes de dar uma única estocada fraca. Vento forte ou chama viva dissolve o grupo ainda no meio do corredor, deixando apenas cheiro de ferro molhado.
+**Efeito narrativo:** A tampa rachada de uma lanterna de prata abre e cospe uma fila de vultos choramingando com dedos gelados. Cada sombra corre curto para travar escudo alheio e logo se desfaz no ar salgado.
+**Custo e limite:** Libera apenas aparições frágeis, boas para uma cutucada só antes de sumir. Vento rijo ou fogo alto desmancha a procissão no meio do corredor e só deixa cheiro de ferro molhado.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI007
+**Fonte:** criação do jogo
 
 ## RUN-FEI-massacre-das-sombras — Massacre das Sombras
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um sopro gélido de trombeta puxa dois cavaleiros fantasmagóricos para fora do nevoeiro ralo, avançando em galope surdo sobre o assoalho com alabardas escuras. Ambos atravessam o alvo numa investida curta e viram cinza no choque.
-**Custo e limite:** Convocação lenta que entrega força fugaz e não segura posição defensiva quando a briga se estende. Em escadarias íngremes ou amuradas baixas, as montarias de fumaça quebram a formação e se perdem rápido.
+**Efeito narrativo:** Um toque baixo de corneta puxa dois montadores de fumaça para fora da bruma, galopando sem som sobre o tabuado com alabarda preta. Eles varam o alvo numa passada só e viram pó no baque.
+**Custo e limite:** Traz apenas força de passagem e não sustenta defesa quando a troca demora. Em escada estreita ou amurada baixa, as montarias se embolam e desaparecem rápido.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-a-ruina — A Ruína
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma cúpula oca de cinza verde-preta engole o convés de proa a popa e varre todos os corpos presentes sem distinguir amigo de inimigo. Quando o redemoinho finalmente cede, restam apenas tábuas geladas e silêncio pesado de naufrágio.
-**Custo e limite:** Catástrofe lenta que sacrifica a própria tripulação exposta se não houver plano pronto para recompor o convés depois. O frio corrosivo deixa as mãos dormentes e exige horas de fogo para secar a madeira encharcada.
+**Efeito narrativo:** Uma abóbada de cinza verde-preta engole o navio de ponta a ponta e varre tudo o que respira sem olhar para camisa ou bandeira. Quando o redemoinho para, sobram tábuas geladas e silêncio pesado de casco vazio.
+**Custo e limite:** Varrida lenta que apaga junto os próprios aliados expostos se não houver plano de recompor a tripulação depois. Deixa mão dormente de frio e pede horas de fogueira para secar o convés.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI015
+**Fonte:** criação do jogo
 
 ## RUN-FEI-a-caixa — A Caixa
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O cadeado da lanterna acorrentada abre num estalo de metal e dispara ganchos espectrais através de todo recém-chegado que pisou em campo desde o início da troca. Os gritos secos ecoam enquanto as correntes recuam pingando névoa.
-**Custo e limite:** Armadilha rápida inútil contra veteranos que já estavam fincados no assoalho antes do momento da abertura. Errar a hora transforma o gasto inteiro num tilintar vazio que apenas alerta os inimigos para recuar.
+**Efeito narrativo:** O cadeado da lanterna velha salta aberto e cospe anzóis espectrais na direção de cada recém-chegado que pisou no chão desde que o choque começou. Os gritos secos ecoam enquanto a corrente volta pingando névoa.
+**Custo e limite:** Não acerta veterano que já estava plantado ali antes de a trava rodar. Errar o tempo transforma todo o gasto num chacoalhar à toa que só manda o rival recuar.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI019
+**Fonte:** criação do jogo
 
 ## RUN-FEI-marca-das-ilhas — Marca das Ilhas
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um carimbo úmido de tinta esverdeada gruda na testa do aliado e incendeia seus braços com vigor desesperado e punho duro feito pedra. A energia é brutal, porém condena o corpo marcado a virar poeira logo após o próximo embate.
-**Custo e limite:** Selo súbito que praticamente entrega a vida do companheiro em troca de uma pancada decisiva. Se o oponente desviar ou bloquear a investida com esperteza, o sacrifício inteiro escorre no ralo.
+**Efeito narrativo:** Um carimbo úmido gruda na testa do companheiro e acende força desesperada nos braços, com punho duro feito pedra de cais. A porrada sai brutal, mas o corpo marcado vira cinza logo após o próximo embate.
+**Custo e limite:** Quase uma assinatura de perda em troca de um golpe decisivo. Se o adversário sair do rumo ou aparar com calma, o sacrifício inteiro escorre para o vão das tábuas.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI022
+**Fonte:** criação do jogo
 
 ## RUN-FEI-atrocidade — Atrocidade
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 4 · rank: A · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O algoz sacrifica um companheiro ainda de pé numa estocada seca e lança toda a força restante daquela alma através do campo direto contra o peito do alvo escolhido ou contra a estrutura inimiga. O impacto esverdeado racha madeira e ossos.
-**Custo e limite:** Ato rápido cruel que mata sem retorno o próprio aliado usado como projétil para vencer a troca. Basta o adversário bloquear o lançamento ou derrubar o sacrificado antes do golpe para deixar o bando mais pobre.
+**Efeito narrativo:** O lançador atravessa um companheiro ainda vivo numa estocada seca e joga toda a força daquele fôlego através do convés contra o peito de um rival ou contra o casco oposto. A massa esverdeada parte prancha e osso.
+**Custo e limite:** Custo cruel que mata sem volta o próprio aliado usado como tiro para virar a briga. Se o inimigo travar o projétil ou derrubar o escolhido antes, o bando só fica menor.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI025
+**Fonte:** criação do jogo
 
 ## RUN-FEI-oferendas-frescas — Oferendas Frescas
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O altar manchado aceita o eco de companheiros que já caíram na refrega e cospe das brumas uma criatura de chifres escuros envolta em vapor gelado. O monstro uiva baixo e entra direto na frente para vingar a fileira.
-**Custo e limite:** Oferenda lenta impossível de completar enquanto não houver perdas recentes bastantes no próprio lado para alimentar a pedra. Um bando intacto só encontra o altar mudo e o tempo desperdiçado na espera.
+**Efeito narrativo:** A laje manchada cobra o rastro de aliados já tombados e cospe da bruma um bicho de chifres escuros pingando frio. A fera solta uivo curto e entra direto na frente para pagar a conta do grupo.
+**Custo e limite:** Fica mudo enquanto não houver baixas bastantes no próprio lado para alimentar o altar. Bando inteiro sem perda recente só gasta tempo esperando pedra seca responder.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI027
+**Fonte:** criação do jogo
 
 ## RUN-FEI-alma-dividida — Alma Dividida
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um anzol pálido engancha o reflexo de um aliado vivo e arranca dele um duplo translúcido que fica de pé rangendo os dentes ao lado do original. O fantasma carrega a mesma arma, mas se desfaz em névoa após um único golpe.
-**Custo e limite:** Corte lento que deixa o modelo original suando frio e sentindo um vazio estranho no peito depois da divisão. A réplica é frágil demais para aguentar defesa longa e cai antes mesmo de piscar se apanhar primeiro.
+**Efeito narrativo:** Um anzol branco fisga o reflexo de um companheiro vivo e puxa dele uma cópia aguada que para ao lado rangendo os dentes. O duplo leva igual ferramenta, mas dissolve em névoa depois de um único golpe.
+**Custo e limite:** Deixa o original suando frio e com buraco ruim no peito após o corte. A sombra é frágil demais para defender e apaga antes de piscar se receber a primeira pancada.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI028
+**Fonte:** criação do jogo
 
 ## RUN-FEI-lamento-fulminante — Lamento Fulminante
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um coro agudo de vozes afogadas atravessa a linha rival inteira, arranhando todos os oponentes de uma vez enquanto drena um sopro morno de alívio para fechar arranhões da própria tripulação e do casco. O ar fica pesado com cheiro de algas podres.
-**Custo e limite:** Lamento rápido que arranha de leve e pouco intimida lutadores encouraçados de ombro largo. O conforto devolvido ao barco é modesto e deixa os ouvidos de todos zumbindo baixo até a poeira baixar.
+**Efeito narrativo:** Um coro fanhoso de vozes afogadas cruza a linha inimiga inteira, arranhando todo rival de passagem enquanto traz um sopro morno para tapar corte da tripulação e rangido do casco. Fica no ar cheiro de sargaço velho.
+**Custo e limite:** Risca de leve e mal faz cócegas em sujeito largo de couraça pesada. O conserto devolvido ao barco é acanhado e deixa o ouvido de todo mundo zumbindo até o barulho parar.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI029
+**Fonte:** criação do jogo
 
 ## RUN-FEI-lanca-negra — Lança Negra
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um dardo de obsidiana fria condensa-se a partir do rancor de um companheiro recém-caído e voa reto contra a garganta de um adversário escolhido. A haste atravessa a névoa sem assobiar até partir armadura média com impacto seco.
-**Custo e limite:** Disparo rápido que depende obrigatoriamente de uma baixa recente no próprio grupo para moldar o ferro escuro. Enquanto todos seguirem de pé no mesmo momento da troca, o rancor não se firma em arma alguma.
+**Efeito narrativo:** Um arpão curto de vidro preto endurece com a raiva de um companheiro caído pouco antes e voa reto para o pescoço do alvo marcado. Corta a névoa em silêncio e quebra armadura média no baque.
+**Custo e limite:** Só se forma quando há baixa fresca no próprio lado para engrossar a ponta. Enquanto o grupo inteiro estiver firme naquela rodada, não brota arma alguma.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI034
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sensacao-rastejante — Sensação Rastejante
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Quando um companheiro tomba e o chão ainda cheira a ferro frio, fios prateados estalam nas frestas da madeira e duas crias de aranha sobem em disparada para cercar a próxima presa.
-**Custo e limite:** Exige preparo demorado fora da troca direta e depende de uma baixa recente por perto; sem cadáver fresco ou casca quebrada para alimentar a teia, os bichos não atendem ao chamado.
+**Efeito narrativo:** Quando um companheiro desaba e a madeira ainda guarda cheiro de ferro, teia fina estala nos vãos e duas aranhas pequenas disparam para cercar o próximo alvo. Elas mordem o tornozelo antes que alguém olhe para baixo.
+**Custo e limite:** Exige preparo demorado fora da pancadaria e pede baixa recente por perto. Sem perda fresca para acordar a fresta, os bichos ficam parados no escuro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI036
+**Fonte:** criação do jogo
 
 ## RUN-FEI-banquete-cruel — Banquete Cruel
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um fio de névoa esverdeada morde o pulso do inimigo, puxa um gole de vigor quente para quem lançou e deixa para trás uma aranha pequena escorrendo sedas úmidas entre as botas dele.
-**Custo e limite:** Sai num gesto ágil no meio do choque, mas um golpe rápido ou barreira fecha a mordida antes do dreno; deixa gosto de cinza na boca e gasta reserva maldita se usado em sequência.
+**Efeito narrativo:** Um fio esverdeado espeta o pulso do inimigo, chupa um gole de vigor para quem lançou e larga uma aranha miúda correndo entre as botas do sujeito. O chão fica colando de seda úmida.
+**Custo e limite:** Sai rápido no meio do choque, mas qualquer aparo ou barreira corta a mordida antes do dreno. Repetir seguido deixa gosto de cinza na boca e suga forte a reserva amaldiçoada.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI040
+**Fonte:** criação do jogo
 
 ## RUN-FEI-absorcao-de-alma — Absorção de Alma
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O conjurador fecha o punho sobre um aliado exausto, arranca dele uma lufada pálida de fôlego em cheiro de mofo e devolve firmeza ao próprio peito ou às tábuas do casco que rangiam.
-**Custo e limite:** Pede ação veloz com margem para o oponente derrubar o alvo antes do ritual fechar; o preço é definitivo e sacrifica de vez um companheiro em campo, sem volta possível.
+**Efeito narrativo:** A mão fecha sobre um aliado já acabado, arranca a última lufada fria com cheiro de mofo e devolve firmeza ao próprio peito ou às tábuas rachadas do navio. Dói olhar, mas segura o casco mais um pouco.
+**Custo e limite:** Dá tempo para o rival abater o alvo antes do fechamento e desperdiçar a manobra inteira. Custa uma vida do próprio grupo sem qualquer chance de puxar de volta.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI045
+**Fonte:** criação do jogo
 
 ## RUN-FEI-chamado-da-nevoa — Chamado da Névoa
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A neblina cinza-esverdeada lambe o convés onde um aliado caiu pouco antes, recolhe ossos e sombra num redemoinho seco e o põe de pé outra vez, já com a guarda erguida.
-**Custo e limite:** Atua no meio da confusão com fôlego contado, mas não permite escolher quem volta se mais de um tombou; a névoa falha sem baixa recente e deixa o ar gelado e pesado nas juntas.
+**Efeito narrativo:** A bruma cinza lambe o piso onde um parceiro tombou pouco antes, recolhe osso e casaco num redemoinho seco e põe o sujeito de pé de novo, já com a guarda alta. Cheira a fundo de poça salgada.
+**Custo e limite:** Não deixa escolher quem volta se mais de um caiu na mesma hora. Sem baixa recente falha na certa, além de esfriar as juntas de quem puxa o nevoeiro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI046
+**Fonte:** criação do jogo
 
 ## RUN-FEI-memorias-evanescentes — Memórias Evanescentes
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Num estalar de dedos, um molde translúcido de fumaça fria copia a silhueta e as manhas de alguém presente na briga, pronto para ser guardado na manga como eco fugaz.
-**Custo e limite:** Acontece antes que qualquer adversário pisque, cobrando pouco esforço, mas o vulto copiado nasce frágil e se desfaz assim que cumpre um ataque ou leva um empurrão mais forte.
+**Efeito narrativo:** Num estalo de dedo, um molde de fumaça copia a cara e os vícios de alguém presente na briga e fica enrolado na manga para uso depois. Surge feito truque de canastra quando o rival menos espera.
+**Custo e limite:** Sai antes de o adversário piscar e cobra pouco esforço na hora. O vulto nascido da cópia é mole demais e desmancha no primeiro empurrão ou após concluir um único ataque.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI047
+**Fonte:** criação do jogo
 
 ## RUN-FEI-vislumbre-do-alem — Vislumbre do Além
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um lampejo azulado atravessa um aliado condenado, apaga sua última faísca e abre frestas breves atrás do véu da névoa, revelando novos caminhos, brechas e saídas para o bando.
-**Custo e limite:** Requer tempo de resposta curto onde um tiro rival pode abater o mesmo alvo e desperdiçar tudo; custa uma vida do próprio lado e gela os dedos de quem puxou a visão.
+**Efeito narrativo:** Um brilho pálido varre um aliado condenado, apaga a última brasa dele e abre fresta atrás do nevoeiro mostrando atalho, falha e recurso novo para o bando inteiro. É ver pela fechadura sem chave.
+**Custo e limite:** No meio do apuro, um tiro inimigo pode derrubar o mesmo alvo antes e estragar o ritual. Paga-se com uma vida da tripulação e dedos roxos de frio.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI049
+**Fonte:** criação do jogo
 
 ## RUN-FEI-despertar-da-ninhada — Despertar da Ninhada
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Duas palmas batem no solo úmido e um ninho inteiro rasga a casca: três crias avançam de uma vez enquanto cada aranha já à espreita engrossa as presas e acelera o passo.
-**Custo e limite:** Demanda calma fora do choque principal e bastante energia amaldiçoada, abrindo espaço para cortes ou chamas em área limparem a ninhada antes que ela alcance a linha inimiga.
+**Efeito narrativo:** Duas palmas batem na tábua molhada e um ninho rasga de baixo: três crias saltam juntas enquanto cada aranha já presente engorda as presas e apressa o trote. O chão inteiro parece mexer.
+**Custo e limite:** Pede folga fora da troca direta e gasto pesado de energia amaldiçoada. Golpe em área ou archote baixo limpa metade da ninhada antes mesmo de ela encostar no rival.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI050
+**Fonte:** criação do jogo
 
 ## RUN-FEI-aperto-dos-mortos-vivos — Aperto dos Mortos-Vivos
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Garras descarnadas e frias brotam sob as tábuas ou da terra rachada, travam os tornozelos do alvo em um abraço áspero e drenam seu calor vital direto de volta ao conjurador.
-**Custo e limite:** Dispara rápido no calor da luta, porém pesa no pulso e esfria o antebraço inteiro; se o rival saltar para fora do alcance ou erguer escudo rúnico, os dedos ossudos fecham no vazio.
+**Efeito narrativo:** Dedos secos de osso saem da madeira podre, travam o tornozelo do oponente num aperto áspero e puxam calor direto para o peito de quem lançou. O susto costuma fazer o sujeito soltar a guarda sozinho.
+**Custo e limite:** Dispara depressa, mas pesa no pulso e esfria o braço inteiro. Se o rival saltar fora do raio ou subir escudo contra feitiço, as garras fecham apenas no vento.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI054
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ta-avisado — Tá Avisado
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um risco de facão no corrimão aponta direto para o inimigo descuidado, marcando cada falha na guarda dele enquanto o olheiro já avisa ao bando qual brecha abre logo depois.
-**Custo e limite:** Precisa de preparo calmo antes do choque e de linha de vista limpa no cais; o alvo sente o recado na hora e pode recuar ou chamar reforço antes da cobrança.
+**Efeito narrativo:** Um talho de facão no corrimão aponta direto para o inimigo distraído e entrega cada brecha dele para o resto da tripulação antes da investida. Até quem estava no leme enxerga onde bater primeiro.
+**Custo e limite:** Exige olho calmo antes da confusão e linha limpa no cais ou convés. O alvo percebe o recado na hora e pode sumir para trás ou chamar reforço antes da cobrança.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW001
+**Fonte:** criação do jogo
 
 ## RUN-FEI-coacao — Coação
 `sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Aproveitando a brecha de um assalto que já sangrou o inimigo, cabos de ferro e ganchos agarram um combatente tonto pelo colarinho e o puxam para o domínio da própria tripulação.
-**Custo e limite:** Exige manobra arrastada e cara, além de exigir dano prévio no casco ou na liderança rival; em troca, qualquer esbarro forte ou contragolpe antes da corda fechar frustra a captura inteira.
+**Efeito narrativo:** Gancho de ferro e cabo alcatroado laçam um marujo abalado depois de um ataque que já abriu ferida no lado rival, arrastando o sujeito para o convés da própria tripulação como refém de trabalho.
+**Custo e limite:** Pede fôlego comprido para armar a roldana e não funciona se o adversário ainda estiver inteiro e alerta; qualquer tranco forte no cabo ou contra-ataque antes de fechar o nó desperdiça a manobra.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW003
+**Fonte:** criação do jogo
 
 ## RUN-FEI-mais-polvora — Mais Pólvora!
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Dois barris estufados de pólvora preta rolam pelas tábuas rangentes com o pavio pronto, engordando o estrago da próxima salva de canhões ou do próximo tiro que cruzar o convés.
-**Custo e limite:** Pede pausa longa para arrastar e amarrar o lastro fora do fogo cruzado; uma faísca qualquer ou um dardo ligeiro detona os barris antes da hora e desperdiça o preparo.
+**Efeito narrativo:** Dois tonéis de pólvora seca descem pelos sarilhos e param atrás da amurada com estopim curto, prontos para dar um tranco bruto na próxima salva de tiros ou descarga de canhão do convés.
+**Custo e limite:** Leva uma pausa fora do tiroteio para ajeitar e calçar os barris sem deixar faísca cair perto; se um virote aceso ou faúlha solta atingir a pilha antes da hora, o preparo vai embora num clarão inútil.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW012
+**Fonte:** criação do jogo
 
 ## RUN-FEI-negociarrr — Negociarrr
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Depois de um sorriso torto, um único disparo seco de pederneira parte da cintura; se o chumbo põe o alvo no chão, o ricochete atravessa o pátio e arranha o comandante ou o casco atrás.
-**Custo e limite:** Demanda tempo de mira fora da troca intensa e só faz estardalhaço de verdade contra quem já anda capengando; contra armadura grossa ou alvo intacto, vira só fumaça cara de pólvora.
+**Efeito narrativo:** Com meio sorriso de cobrador de cais, o atirador saca uma garrucha curta da faixa e dispara uma bala rasa; se derruba o sentinela da frente, o rebote rasga a tábua atrás e machuca quem comanda ou a própria madeira do barco.
+**Custo e limite:** Exige calma para enquadrar a mira antes da confusão apertar e só compensa contra alvo já estropiado; em gibão reforçado ou peito inteiro, não passa de fumaça cara e cheiro de enxofre.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW018
+**Fonte:** criação do jogo
 
 ## RUN-FEI-tiro-de-aviso — Tiro de Aviso
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um estalo quase seco de pistola raspa o mastro ou a porta da cabine adversária, levantando cheiro de enxofre e arrancando um susto que abre passagem para o restante do golpe sujo.
-**Custo e limite:** Sai num piscar sem dar chance de bloqueio, mas causa pouco estrago físico isolado; queima a surpresa em seguida se o capitão rival não tremer nem recuar um palmo.
+**Efeito narrativo:** Uma bala magra atravessa o ar num piscar e lasca o portal da cabine ou a retranca inimiga, deixando nuvem azeda e desconcertando o bando rival para o restante da abordagem entrar rasgando.
+**Custo e limite:** Acontece de estalo, sem dar folga para aparar, mas faz estrago miúdo sozinho; se o timoneiro adversário nem piscar diante da madeira voada, perde a vantagem e ainda denuncia a posição do revólver.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW020
+**Fonte:** criação do jogo
 
 ## RUN-FEI-isca-das-profundezas — Isca das Profundezas
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma boia de latão banhada em óleo de baleia desce pela amurada e bate na água escura, atraindo feras abissais para perto da quilha e facilitando trazê-las à tona na hora certa.
-**Custo e limite:** Acontece em instante súbito e deixa o cheiro forte preso na proa, o que chama atenção indesejada do cais e atrasa se o bando não tiver cordas e arpões prontos para a besta.
+**Efeito narrativo:** Um tamborzinho de lata untado em gordura de caça marinha desce pelo costado e respinga a espuma funda, chamando feras de fossa para rondar a quilha até o bando decidir puxar a rede.
+**Custo e limite:** Solta no ato sem tempo de resposta inimiga, mas impregna o casco com cheiro que atrai curiosos indesejados na doca e não serve para nada se ninguém preparou arpão ou corrente grossa.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW023
+**Fonte:** criação do jogo
 
 ## RUN-FEI-encrenca-em-dobro — Encrenca em Dobro
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Duas moedas quentes voam pela janela da taberna com um assobio curto e trazem dois brigões esfomeados do porto direto para o meio da pancadaria, prontos para comprar briga.
-**Custo e limite:** Precisa de um respiro lento para chamar os caras antes do embate apertar; quem aparece depende de quem tá por perto no cais, sem garantia de lealdade nem de aço bom.
+**Efeito narrativo:** Duas pratas quentes quicam pela fresta da taberna com um apito grave e despacham dois brigões famintos do trapiche direto para o olho da confusão, sedentos por janta paga.
+**Custo e limite:** Requer sossego para chamar o reforço antes que o ferro cante forte demais; quem atende o chamado varia conforme o que sobrou no balcão, sem promessa de lealdade nem de faca afiada.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW024
+**Fonte:** criação do jogo
 
 ## RUN-FEI-lancar-isca — Lançar Isca
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um balde de vísceras e salmoura salpica as botas do inimigo, expondo cada ponto fraco dele enquanto um tubarão de dentes serrilhados rasga a marola direto contra o alvo marcado.
-**Custo e limite:** Requer tempo lento para atirar o engodo e mirar a espuma; o fedor empesteia o próprio convés e o bicho costuma partir primeiro, sem aguentar apanhar de dois lados.
+**Efeito narrativo:** Uma barrica de miúdos e água salgada acerta o peito do oponente, deixando cada falha à vista enquanto um esqualão esfomeado rompe a marola em linha reta para morder quem ficou cheirando a peixe.
+**Custo e limite:** Pede braço livre fora do corpo a corpo para arremessar o engodo no rumo da espuma; deixa o convés empesteado por horas e o predador parte na frente, fraco demais para encarar dois contra-ataques.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW025
+**Fonte:** criação do jogo
 
 ## RUN-FEI-recuperacao — Recuperação
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Num puxão de roldana, caixotes imprestáveis caem ao mar para aliviar a carga e abrir o fundo do porão, de onde sobem cartas secas, cordas novas e munição escondida.
-**Custo e limite:** Opera num estalo que impede o oponente de atrapalhar, mas sacrifica recursos guardados para sempre e esvazia as reservas do barco mais depressa em viagens compridas.
+**Efeito narrativo:** Solta-se a trava do alçapão para despachar caixas úmidas e tralha inútil no fundo do mar, liberando o compartimento onde dormem munição enxuta, cabos novos e ordens dobradas.
+**Custo e limite:** Corre de supetão sem brecha para estorvo rival, só que o que cai na água não volta mais e limpar o lastro sem conta seca as reservas em travessia longa.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW029
+**Fonte:** criação do jogo
 
 ## RUN-FEI-dois-por-um — Dois por Um
 `sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Duas pistolas cospem chumbo quase juntas num estrondo só: se o primeiro impacto derruba o alvo à frente, o segundo disparo varre por cima do corpo e atinge a proa ou o líder atrás.
-**Custo e limite:** Corre veloz no auge da troca, porém cobra fôlego alto da mão firme e muita pólvora seca; se o inimigo sair vivo ou escapar do tiro inicial, o segundo chumbo morre no vazio.
+**Efeito narrativo:** Um par de bacamartes cospe fogo quase em coro: se o primeiro estouro dobra quem tapa a passagem, a segunda carga varre por cima do tombado e morde o casco ou o oficial logo atrás.
+**Custo e limite:** Sai depressa no meio da briga, mas castiga o pulso do atirador e queima pólvora seca sem dó; se o primeiro alvo aguentar firme de pé, o disparo gêmeo passa raspando no nada.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW031
+**Fonte:** criação do jogo
 
 ## RUN-FEI-elo-mental — Elo Mental
 `sistema: haki · escola: Vontade de Sentina · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Após uma sequência inteira de trapaças e disparos combinados, a tripulação acerta a respiração num único olhar e cada marujo bate como um colosso enquanto durar o fôlego da peleja.
-**Custo e limite:** Leva preparo longo demais para um duelo curto e quase não vale a pena se o bando mal mexeu com o convés antes; exige concentração pesada e derruba o ritmo logo depois.
+**Efeito narrativo:** Depois de uma sequência de ardis, foguetes e golpes cruzados, cada tripulante lê o ombro do vizinho num relance só e todos passam a descer o braço com peso de bigorna até o fim da refrega.
+**Custo e limite:** Exige preparação comprida demais para escaramuça curta e rende quase nada quando o bando ainda não agitou o combate; suga a cabeça do líder e derruba a turma inteira em fadiga depois.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW042
+**Fonte:** criação do jogo
 
 ## RUN-FEI-escolha-uma-carta — Escolha uma Carta
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um baralho engordurado desliza pelos dedos do truqueiro: uma carta volta pro fundo da pilha e, na próxima virada de maré, três planos rápidos saem frescos direto para a mão dele.
-**Custo e limite:** Entra num piscar sem brecha de resposta inimiga, mas cobra adiar um recurso útil agora; as cartas que chegam depois escapam do dedo se não forem gastas antes da poeira baixar.
+**Efeito narrativo:** O carteiro empurra uma ideia de volta para o fim do rolo de notas e, na virada seguinte da maré, pesca três planos frescos direto do bolso interno antes de o adversário entender a troca.
+**Custo e limite:** Entra num estalo sem janela de reação, mas força a engavetar um recurso útil na hora; os planos extras se perdem como fumaça se o capitão não os usar antes daquele confronto encerrar.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW043
+**Fonte:** criação do jogo
 
 ## RUN-FEI-rejeitar — Rejeitar
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Com um chute nas ripas podres, lastro e fardos pesados voam pela borda e afundam em bolhas grossas, deixando o barco mais leve e mais perto das águas fundas onde feras se escondem.
-**Custo e limite:** Acontece instantâneo e sem pedir licença, só que não devolve o que desceu pro fundo; jogar carga demais ao mar sem cálculo deixa o convés pelado no meio do cerco.
+**Efeito narrativo:** Um pontapé bem dado manda fardos úmidos e barris vazios pela amurada em jato de bolhas, aliviando o calado e acercando o barco da vala funda onde bicho graúdo gosta de esperar.
+**Custo e limite:** Sai no impulso sem ninguém poder barrar, porém entrega a carga direto para as correntes sem chance de resgate; jogar peso demais ao mar deixa o convés desguarnecido se o cerco apertar.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW044
+**Fonte:** criação do jogo
 
 ## RUN-FEI-chuva-de-disparos — Chuva de Disparos
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Moedas giram no ar enquanto a mão varre o convés com uma rajada espalhada de pólvora e metal, acertando três inimigos distintos entre lascas voadoras e fumaça acre.
-**Custo e limite:** Dispara no embalo rápido e dá chance de alguém abaixar ou erguer barreira antes do chumbo chegar; a mira solta não deixa escolher quem apanha primeiro no meio da multidão.
+**Efeito narrativo:** Um punhado de moedas velhas vai pro ar junto de uma descarga aberta de chumbo picado, riscando três adversários espalhados no convés sob nuvem cinzenta e farpas voando.
+**Custo e limite:** Corre ágil durante o tiroteio, mas dá tempo de alguém se abaixar atrás de barrica ou fechar a tampa do escudo; o espalhamento não obedece ordem e pode errar quem importava mais.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW045
+**Fonte:** criação do jogo
 
 ## RUN-FEI-fugitivo — Fugitivo
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um gancho torto estala a fechadura enferrujada da cela do porto e solta um batedor apressado que foge direto para a briga, devendo um favor de navalha a quem abriu a grade.
-**Custo e limite:** Demanda momento calmo longe dos olheiros da patrulha; o fugitivo é ligeiro na corrida, mas aguenta pouca pancada e entra sem armadura nem arma confiável.
+**Efeito narrativo:** Um grampo torto vence a tranca salgada da carceragem do porto e liberta um batedor magrelo que corre direto para a peleja, pagando a liberdade com faca curta e olho vivo.
+**Custo e limite:** Demanda brecha calma longe dos lanternas da patrulha; o rapaz tem perna rápida, mas aguenta pouco soco e entra de mão quase vazia no choque principal.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW048
+**Fonte:** criação do jogo
 
 ## RUN-FEI-produtos-surrupiados — Produtos Surrupiados
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Enquanto o grito distrai a guarda do cais, uma mão leve escorrega sob a lona alheia e carrega um ou dois itens roubados direto do estoque adversário se o assalto já começou.
-**Custo e limite:** Feito num estalo que o dono só nota tarde demais, rende pouco sem um ataque prévio que bagunce a vigilância e depende sempre da sorte do que caiu dentro da sacola.
+**Efeito narrativo:** Quando um grito falso desvia o olhar da vigia no cais, dedos enxutos escorregam por baixo do encerado inimigo e puxam uma ou duas peças úteis do estoque rival se o ataque já estremeceu a guarda deles.
+**Custo e limite:** Feito num segundo sem o dono sentir a falta, porém murcha sem um golpe anterior que bagunce a fila; o saque nunca escolhe o que vem, trazendo tanto bússola boa quanto sucata seca.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW049
+**Fonte:** criação do jogo
 
 ## RUN-FEI-trapaceiro-brincalhao — Trapaceiro Brincalhão
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um salto de lado acompanhado de respingo de espuma tira um atacante amigo do caminho das lâminas rivais e bagunça a formação oposta, empurrando o bando inteiro para nova investida.
-**Custo e limite:** Exige agilidade no instante exato em que o choque se fecha e deixa o truqueiro exposto ao troco se errar o tempo; sem fôlego guardado, a manobra para pela metade.
+**Efeito narrativo:** Um rolamento rápido no molhado tira um marujo aliado da trajetória do golpe oposto e desarruma o ritmo rival, dando fôlego para a fila inteira retomar o avanço.
+**Custo e limite:** Pede perna fria bem na hora que as espadas quase se tocam e expõe o acrobata ao troco se errar meio passo; sem reserva de gás, a pirueta morre no meio da tábua.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW051
+**Fonte:** criação do jogo
 
 ## RUN-FEI-correnteza — Correnteza
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma onda pesada de água salobra varre o convés por baixo, dobra os joelhos do inimigo e o deixa tonto entre cordas molhadas; se um gigante do fundo marinho estiver por perto, a ressaca arrasta o alvo direto para longe da peleja.
-**Custo e limite:** Sai com rapidez suficiente para responder a um avanço, mas pode ser bloqueada por abrigo firme ou esquiva lateral; sem o respaldo de uma fera das águas profundas, o rival só fica atordoado por pouco tempo.
+**Efeito narrativo:** Uma lambada grossa de água salgada corre pelo tabuado e dobra o joelho do oponente entre cabos encharcados; se houver criatura de fossa apoiando a briga, a onda varre o sujeito inteiro para longe do embate.
+**Custo e limite:** Parte ligeiro para cortar avanço, só que abrigo firme ou salto lateral esquiva do volume d'água; sem uma besta abissal dando força à puxada, deixa o rival apenas desnorteado por um instante.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW054
+**Fonte:** criação do jogo
 
 ## RUN-FEI-saraivada — Saraivada
 `sistema: haki · escola: Vontade de Sentina · estágio: 4 · rank: A · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um canhão entupido de sucata, prego torto e elos de âncora dispara à queima-roupa contra um alvo graúdo, arrancando lascas de casco e armadura enquanto o coice faz sobras do porão voarem ao mar.
-**Custo e limite:** Exige pulso ágil no meio da refrega e descarta material útil do próprio navio para encher o tubo; o estrondo avisa o porto inteiro e deixa o artilheiro com o ombro dormente caso o alvo escape antes da fumaça baixar.
+**Efeito narrativo:** Uma peça de artilharia entupida com prego torto, ferradura e elo quebrado cospe ferro à queima-roupa sobre um alvo graúdo, abrindo rombo em casco ou couraça enquanto restos do depósito voam pela borda.
+**Custo e limite:** Dispara veloz no centro do barraco, mas desperdiça carga própria do barco e berra alto o bastante para acordar o cais inteiro; deixa o artilheiro com o braço zumbindo se o oponente se safar antes da fumaça dissipar.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW059
+**Fonte:** criação do jogo
 
 ## RUN-FEI-par-de-ases — Par de Ases
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Duas cartas limpas saltam da manga seca com um sorriso baixo e acendem a confiança de um companheiro, endurecendo seu braço e seu passo com vigor redobrado se o bando já sangrou o inimigo antes.
-**Custo e limite:** Age em um piscar sem abrir brecha ao rival, mas o truque perde brilho quando lançado no susto antes de qualquer arranhão no lado oposto; o efeito só reforça um único combatente por vez.
+**Efeito narrativo:** Duas fichas de osso estalam na palma do contramestre e aquecem a fibra de um parceiro, endurecendo punho e passada quando a tripulação já arranhou o lado inimigo antes.
+**Custo e limite:** Entra num piscar sem dar chance de bloqueio, mas perde metade da força se lançado no desespero antes de qualquer sangria no adversário; só sustenta um único companheiro por vez.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW061
+**Fonte:** criação do jogo
 
 ## RUN-FEI-truque-de-mao — Truque de Mão
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Aproveitando a hesitação de quem acabou de levar um susto no convés, dedos rápidos deslizam até a cinta alheia e arrancam um preparo, papel ou ferramenta direto da mão do adversário.
-**Custo e limite:** Pede timing lento fora do choque de lâminas e falha de todo se o lado oposto ainda não sofreu dano direto; só furta recurso comum, nunca a peça principal do comandante rival.
+**Efeito narrativo:** Usando o susto de quem ainda ajeita a respiração após levar um baque, dedos ligeiros roçam o cinto rival e arrancam ferramenta, receita ou amuleto comum direto para o bolso próprio.
+**Custo e limite:** Pede tempo fora da esgrima fechada e não leva nada se o adversário ainda estiver inteiro; só puxa item simples de mochila, nunca o trunfo principal do comandante oposto.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW063
+**Fonte:** criação do jogo
 
 ## RUN-FEI-golpe-orquestrado — Golpe Orquestrado
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um toque seco de trompa alinha duas botas na pedra branca: dois combatentes fecham em pinça sobre o mesmo oponente e descem as espadas ao mesmo tempo, sem dar espaço para o escudo girar.
-**Custo e limite:** Funciona veloz no calor do duelo, porém depende de dois aliados inteiros e bem posicionados; se um cair ou for empurrado antes do encontro das lâminas, o impacto perde metade do peso e expõe o outro.
+**Efeito narrativo:** Uma batida curta de sino alinha duas botas na pedra do píer: dois combatentes fecham em tesoura sobre o mesmo rival e baixam as lâminas juntas, sem espaço para o escudo rodar.
+**Custo e limite:** Rende bem em resposta veloz na disputa, mas exige dois parceiros de pé e no ângulo exato; se um tropeçar ou for jogado para trás antes do encontro do aço, a batida perde força e abre a guarda do outro.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set2/02DE001
+**Fonte:** criação do jogo
 
 ## RUN-FEI-investida-anuviante — Investida Anuviante
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A águia real mergulha a favor do sol forte, bate as asas na altura dos olhos do adversário e o obriga a girar a lâmina às cegas para encarar o duelo imediato enquanto a poeira sobe.
-**Custo e limite:** Pede preparação lenta longe do tumulto para soltar o pássaro no ângulo certo; a ave ataca depressa, mas cai fácil diante de virotes rápidos ou golpe em arco depois do primeiro rasante.
+**Efeito narrativo:** Um gavião de cais mergulha contra o brilho do sol, bate as asas rente à cara do rival e obriga o sujeito a girar o ferro às cegas no duelo imediato sob poeira levantada.
+**Custo e limite:** Exige instante calmo longe da roda de pancada para lançar a ave no rumo certo; desce depressa, mas cai fácil se encontrar virote cruzado ou corte largo depois do primeiro bote.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set2/02DE002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-espirito-inflexivel — Espírito Inflexível
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 4 · rank: A · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma claridade dura de petricita envolve o peito de um guerreiro sob juramento, fechando sua postura contra corte, flecha ou veneno até que ele siga de pé mesmo onde qualquer outro cairia.
-**Custo e limite:** Dispara no meio da batalha, mas cobra energia demais e tempo de fôlego antes de selar o voto; um silêncio arcano ou retirada forçada desfaz a blindagem e pode ser respondido antes de firmar.
+**Efeito narrativo:** Uma couraça dura de vontade e pedra branca calça o peito de quem selou juramento em campo, trancando a postura contra talho, seta ou peçonha para ficar de pé onde qualquer outro dobra.
+**Custo e limite:** Fecha rápido durante a briga, mas cobra fôlego fundo demais e uma pausa para cravar o juramento; corte de canalização ou empurrão que force recuo desmonta a blindagem antes de ela firmar.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set2/02DE005
+**Fonte:** criação do jogo
 
 ## RUN-FEI-determinacao-guardia — Determinação Guardiã
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Punhos batem de leve contra os peitorais em coro seco e uma firmeza contida percorre a fila inteira, fazendo couro e aço absorverem raspões e impactos leves durante o entrevero.
-**Custo e limite:** Entra num estalo instantâneo sem dar chance de interrupção, mas dura apenas até a poeira daquele choque baixar; golpe esmagador ou lâmina pesada continua abrindo sangria através da postura.
+**Efeito narrativo:** Punhos socam o couro do peito em compasso seco e uma trava firme corre pela linha inteira, fazendo jaqueta e malha engolirem arranhões e pancadas leves no tumulto.
+**Custo e limite:** Liga de repente sem abrir margem para corte, só que passa assim que a fumaça daquele choque assenta; machado pesado ou porrete grosso continua deixando marca funda pela fenda.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set2/02DE007
+**Fonte:** criação do jogo
 
 ## RUN-FEI-aurora-poreal — Aurora Poreal
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um véu verde e dourado ondula sobre a neve batida e atrai poros peludos de cada toca ao redor, junto de bolinhos quentes com cheiro de manteiga que inflam a coragem do grupo inteiro.
-**Custo e limite:** Aparece rápido sob o céu gelado, porém exige um bom fôlego de frio para reunir tanta companhia peluda e não resolve uma investida direta de imediato sem gente para alimentar e organizar os bichos.
+**Efeito narrativo:** Um rastro esverdeado e âmbar rasga o céu gelado sobre o porto branco e junta bichos peludos das fendas do barranco em torno de fornadas quentes de pão doce com manteiga, levantando o ânimo do bando inteiro.
+**Custo e limite:** Nasce de estalo sob vento cortante, porém gasta fôlego pesado no frio para chamar tanta criatura de toca e não segura carga direta sem braço disponível para repartir comida e alinhar o grupo.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set2/02FR003
+**Fonte:** criação do jogo
 
 ## RUN-FEI-pegando-friagem — Pegando Friagem
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um vento fino e seco atravessa o pátio nevado, cobre a manopla e o antebraço do rival com uma crosta branca de geada que mata a força do golpe e deixa sua guarda frouxa aos olhos de todos.
-**Custo e limite:** Requer preparo lento antes do choque de machados e perde impacto se o adversário tiver fogo, cobertor grosso ou abrigo por perto; o enrijecimento cede rápido quando o sangue volta a correr.
+**Efeito narrativo:** Uma rajada cortante varre a praia pedregosa e fecha uma crosta branca no punho e no cabo da arma do adversário, tirando o peso da pancada dele e expondo a guarda aberta.
+**Custo e limite:** Leva fôlego lento antes de os machados se cruzarem e perde força se houver braseiro, pele grossa ou abrigo seco por perto; o frio cede ligeiro assim que o sujeito esquenta o braço.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set2/02FR004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-furia-do-norte — Fúria do Norte
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um urro áspero solta vapor espesso no ar gelado e faz o corpo de um lutador enrijecer por dentro, engrossando músculos e resistência sob a pele grossa para aguentar o pior choque.
-**Custo e limite:** Sobe em um instante sem aviso prévio, útil para virar uma troca corpo a corpo, porém esgota a quentura do corpo e deixa as costas travadas assim que a fúria abaixa.
+**Efeito narrativo:** Um berro grosso solta nuvem de vapor no ar de serra e trava os ombros de um combatente, enchendo peito e antebraço de dureza para segurar o tranco mais feio da troca.
+**Custo e limite:** Desperta de estalo sem avisar o oponente, ótimo para virar choque curto, porém queima o calor do corpo inteiro e deixa o pescoço duro quando a agitação passa.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set2/02FR007
+**Fonte:** criação do jogo
 
 ## RUN-FEI-despojos-divididos — Despojos Divididos
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Peças de carne seca, peles e canecas mornas circulam entre os combatentes que aguardam na retaguarda, deixando os próximos três guerreiros mais robustos; se o bando já golpeou o inimigo, um reforço já sobe à frente.
-**Custo e limite:** Corre súbito sem dar tempo ao adversário para vetar a divisão, mas o retorno é discreto até que os reforços realmente entrem em campo e custa mantimentos escassos do acampamento.
+**Efeito narrativo:** Fatias de peixe defumado, peles curtidas e canecas de caldo quente passam pelos marujos parados atrás da linha, encorpando os próximos três a entrar; se o bando já feriu o inimigo, um reforço já sobe à proa.
+**Custo e limite:** Roda num piscar sem dar chance de corte rival, mas pouco aparece na cena até os reforços pisarem no convés e desfalca mantimento caro de viagem.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set2/02FR010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-palma-concussiva — Palma Concussiva
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A palma aberta estala seco no esterno do inimigo com um eco de bambu oco, tirando seu ar até os joelhos dobrarem enquanto um monge espiritual desliza da fumaça pronto para segurar a linha.
-**Custo e limite:** Pede entrada rápida no meio do combate, mas pode ser desviada por contra-feitiço antes do toque; quem recebeu o impacto perde apenas o compasso imediato e retoma a espada assim que recupera o fôlego.
+**Efeito narrativo:** A palma limpa bate firme no meio do peito adversário com um estalo seco de taquara, esvaziando o pulmão do sujeito enquanto um discípulo silencioso sai da névoa para segurar o espaço livre.
+**Custo e limite:** Entra rápido na contenda, mas pode ser aparada por contra-feitiço antes do encosto; o rival perde só a batida imediata e volta a firmar a espada assim que puxa ar novo.
 **Sistema base:** reiatsu
-**Fonte:** lor/set2/02IO005
+**Fonte:** criação do jogo
 
 ## RUN-FEI-furia-do-dragao — Fúria do Dragão
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O lutador gira sobre o calcanhar em silêncio absoluto e solta um chute circular flamejante que arremessa o inimigo de costas contra a barricada ou o líder rival, tirando-o da linha de frente.
-**Custo e limite:** Exige preparo lento e postura bem plantada, o que abre flanco claro para quem tenta interromper o giro; se o alvo sumir ou der um passo para fora da linha, o chute explode só no ar quente.
+**Efeito narrativo:** O lutador roda sobre um pé só sem fazer barulho e solta um chute em arco com bafo de brasa que joga o oponente de costas contra o batente ou o líder do outro lado, limpando a frente.
+**Custo e limite:** Pede preparo demorado e base firme no tabuado, abrindo flanco evidente para quem quer travar o giro; se o alvo recuar um passo, o chute estoura apenas no ar quente.
 **Sistema base:** reiatsu
-**Fonte:** lor/set2/02IO007
+**Fonte:** criação do jogo
 
 ## RUN-FEI-onda-sonica — Onda Sônica
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Dois dedos cortam o vento e lançam um anel sibilante que expõe a posição exata do alvo entre a neblina, puxando-o para o duelo aberto e preparando um avanço ressonante logo depois.
-**Custo e limite:** Acontece num estalo súbito sem margem de desvio simples, mas o zunido também denuncia onde está o lutador e o segundo passo da sequência exige manter a distância curta sem interrupção.
+**Efeito narrativo:** Dois dedos riscam o vento salgado e mandam um aro agudo que acusa o ponto exato do rival no meio da cerração, puxando-o para a briga aberta e preparando o avanço logo atrás.
+**Custo e limite:** Sai num estalo sem chance de desvio fácil, mas o tinido entrega também onde está quem lançou e a continuação exige encurtar a distância sem levar corte no caminho.
 **Sistema base:** reiatsu
-**Fonte:** lor/set2/02IO008
+**Fonte:** criação do jogo
 
 ## RUN-FEI-meditacao-profunda — Meditação Profunda
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** As pálpebras descem diante da fumaça fina de incenso enquanto o barulho do pátio some por dentro, trazendo à tona duas técnicas guardadas na memória com clareza afiada e menor peso se outros gestos já fluíram.
-**Custo e limite:** Opera num piscar silencioso, mas sem preparo prévio cobra fôlego pesado da mente e não traz lâmina nem escudo imediato se o inimigo já estiver com a ponta no pescoço.
+**Efeito narrativo:** Os olhos fecham atrás de um fio de fumaça perfumada enquanto a algazarra do convés some dentro do peito, puxando duas manobras guardadas na lembrança com menos cansaço se outros gestos já correram antes.
+**Custo e limite:** Acontece rápido e em silêncio, mas pesa demais na cabeça se feito sem ritmo prévio e não levanta guarda nem aço imediato quando a lâmina rival já está encostada.
 **Sistema base:** reiatsu
-**Fonte:** lor/set2/02IO009
+**Fonte:** criação do jogo
 
 ## RUN-FEI-retirada — Retirada
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Folhas soltas giram em volta de um aliado acuado e o puxam para fora da zona de corte com um puxão macio de seda, abrindo caminho para trazê-lo de volta em posição mais limpa logo adiante.
-**Custo e limite:** Sai rápido sob pressão, mas deixa o posto vago na linha de defesa caso o adversário avance sobre o espaço vazio; o retorno pede um novo gesto antes que o companheiro possa atacar.
+**Efeito narrativo:** Folhas soltas redemoinham em torno de um companheiro encurralado e o deslizam para fora do arco da espada inimiga, deixando caminho limpo para devolvê-lo à peleja num ângulo melhor depois.
+**Custo e limite:** Sai com leveza sob aperto, mas deixa um buraco aberto na parede de defesa caso o adversário avance sobre a vaga; voltar para o convés pede um novo tempo antes do próximo corte.
 **Sistema base:** reiatsu
-**Fonte:** lor/set2/02IO010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-fervor-noxiano — Fervor Noxiano
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um golpe brutal acerta o ombro de um próprio soldado já enraivecido e canaliza a dor direto numa rajada rubra de brasas e ferro negro que cruza o campo inteiro até o alvo escolhido.
-**Custo e limite:** Dispara ágil no aperto da briga, mas cobra sangue real de um aliado na hora; se o inimigo abater esse companheiro primeiro, a brasa morre no peito sem sair do lugar.
+**Efeito narrativo:** Um soco seco estoura no ombro de um companheiro já furioso e transforma aquela dor num jato ruborizado de fagulhas e ferro escuro que cruza o convés direto no alvo escolhido.
+**Custo e limite:** Parte veloz no aperto do combate, só que machuca de verdade um aliado na hora; se o rival derrubar esse marujo antes do disparo, a faísca apaga sem deixar o ombro.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set2/02NX003
+**Fonte:** criação do jogo
 
 ## RUN-FEI-mao-da-morte — Mão da Morte
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um arco escuro rasga o ar com cheiro de óleo queimado, ferindo o defensor à frente enquanto estilhaços quentes passam por cima do ombro dele e acertam o casco ou o comandante atrás.
-**Custo e limite:** Entra rápido no choque aberto, mas encontra barreira limpa se o defensor recuar ou fechar a guarda antes da faísca pegar; o estrago no fundo é curto e exige pressão contínua.
+**Efeito narrativo:** Uma meia-lua escura atravessa o ar cheirando a sebo ardido, corta o bloqueador da frente e deixa lascas incandescentes saltarem sobre o ombro dele para beliscar o casco ou quem comanda atrás.
+**Custo e limite:** Corre ligeiro na troca aberta, porém perde metade do estrago se o defensor recuar ou erguer escudo firme antes do clarão pegar; o dano no fundo só vale com pressão constante.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set2/02NX008
+**Fonte:** criação do jogo
 
 ## RUN-FEI-bando-voraz — Bando Voraz
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um assobio rouco atrai uma nuvem gritando de corvos negros que caem de bico aberto sobre o alvo ferido ou cambaleante, cobrindo o rosto dele de penas e sangue até não restar fôlego.
-**Custo e limite:** Ataca com velocidade e pouco gasto, porém ignora inimigos firmes e intactos; só responde quando alguém já mancou, levou golpe ou ficou atordoado na lama.
+**Efeito narrativo:** Um silvo rouco convoca dúzias de aves negras que caem grasnando sobre o rival já machucado ou cambaleante, enchendo o rosto dele de penas e bicadas até o sujeito baixar a guarda.
+**Custo e limite:** Chega rápido e gasta pouco fôlego, mas ignora completamente quem está inteiro e de passo firme; só responde ao cheiro de ferida, tropeço ou atordoamento na lama.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set2/02NX009
+**Fonte:** criação do jogo
 
 ## RUN-FEI-equipando — Equipando!
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Fivelas de latão estalam e placas azuis ajustadas por pistões se fecham sobre um recruta leve com um jato curto de vapor quente, transformando braços magros em porte de guarda pesado.
-**Custo e limite:** Fecha num piscar quase instantâneo, mas perde utilidade em quem já veste armadura robusta acima desse padrão; o metal quente pesa nos ombros e consome pressão do reservatório.
+**Efeito narrativo:** Correias de latão travam sozinhas e chapas azuladas movidas a vapor abraçam um aprendiz magro, trocando peito de pano por ombro largo de estiva e guarda pesado.
+**Custo e limite:** Encaixa quase num piscar de olhos, só que pouco ajuda quem já traja encouraçamento acima desse porte; o metal quente pesa na corrida e drena pressão do cilindro.
 **Sistema base:** alquimia
-**Fonte:** lor/set2/02PZ003
+**Fonte:** criação do jogo
 
 ## RUN-FEI-quebra-cofres — Quebra-Cofres
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** As válvulas das manoplas de mineração sibilam azul e injetam um tranco extra de pressão no punho de um aliado, soltando estalos secos e deixando o mecanismo aquecido para repetir o empurrão.
-**Custo e limite:** Aciona em instante súbito, só que o calor excessivo desestabiliza o pulso e o disparo extra expira assim que a troca esfria; insistir demais cansa rápido a reserva de energia.
+**Efeito narrativo:** As válvulas do punho mecânico assobiam e empurram pressão extra no soco de um parceiro, soltando estalo metálico e deixando o tubo aquecido para repetir a dose em seguida.
+**Custo e limite:** Dispara no ato sem brecha de trava, mas o superaquecimento treme o pulso e o disparo gêmeo evapora assim que a troca esfria; repetir muito seca logo o frasco.
 **Sistema base:** alquimia
-**Fonte:** lor/set2/02PZ004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-te-peguei — Te peguei!
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A carabina do patrulheiro solta um lampejo azul preciso no fim do beco, cravando um tiro quente na corrida do suspeito assim que a lanterna revela a curva da parede.
-**Custo e limite:** Dispara rápido e cobra menos esforço quando apanhado no embalo certo, mas não atravessa chapa reforçada nem escudo espesso e fica bem mais pesado se preparado fora da hora.
+**Efeito narrativo:** O fuzil do vigia vomita um risco claro no fim da travessa úmida, acertando a corrida do fugitivo bem na hora em que o facho da lanterna mostra a curva do muro.
+**Custo e limite:** Sai ágil e pesa menos quando engatilhado na brecha certa, mas não fura chapa grossa nem tábua dobrada e exige esforço maior quando disparado fora de ritmo.
 **Sistema base:** alquimia
-**Fonte:** lor/set2/02PZ006
+**Fonte:** criação do jogo
 
 ## RUN-FEI-rastro-suspeito — Rastro Suspeito
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Fuligem de cobre, lascas de vidro e uma pegada fresca no paralelepípedo guiam o olhar do inventor, que monta às pressas uma bugiganga simples de latão e cristal para resolver o aperto imediato.
-**Custo e limite:** Sai em um estalo sem permitir interferência rival, mas a peça improvisada sai sem escolha fina e se desmonta sozinha se não for aproveitada antes do fim da cena.
+**Efeito narrativo:** Pó de cobre, caco de vidro e uma sola úmida no cais inspiram o mecânico, que junta latão velho e quartzo num instante para improvisar uma geringonça que resolve o aperto da cena.
+**Custo e limite:** Fica pronta sem deixar o rival interferir, mas nunca dá para escolher a peça com calma e ela solta as porcas sozinha assim que a briga acaba.
 **Sistema base:** alquimia
-**Fonte:** lor/set2/02PZ009
+**Fonte:** criação do jogo
 
 ## RUN-FEI-seiva-magica — Seiva Mágica
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Gotas espessas de seiva luminosa escorrem de um galho ainda vivo apesar da névoa podre, selando arranhões fundos nos aliados e trazendo um respiro verde ao casco encharcado.
-**Custo e limite:** Funciona de modo súbito para segurar uma queda iminente, mas só fecha feridas moderadas sem reverter veneno letal nem repor membros perdidos; o tronco seca por horas depois.
+**Efeito narrativo:** Resina morna e esverdeada escorre de um galho tenaz no meio do nevoeiro salobre, colando cortes médios nos parceiros e dando novo fôlego ao casco molhado.
+**Custo e limite:** Atua num instante para evitar queda boba, mas não limpa peçonha mortal nem reconstrói braço decepado; o ramo fica seco e inútil por longas horas depois.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set2/02SI005
+**Fonte:** criação do jogo
 
 ## RUN-FEI-atirar-mudas — Atirar Mudas
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O conjurador arremessa um broto nodoso de brilho pálido na lama ou entre as tábuas úmidas; na virada seguinte do embate, a casca estala e uma muda furiosa dispara direto no inimigo mais perto.
-**Custo e limite:** Lança-se num piscar quase sem ruído, mas o broto leva um tempo para despertar e pode ser pisado por quem vê a terra mexer; a criatura morre assim que explode ou entrega a mordida inicial.
+**Efeito narrativo:** O arremessador joga uma raiz pequena de brilho pálido no barro ou nas tábuas molhadas; no compasso seguinte da disputa, a casca estala e um broto bravo corre direito para morder o inimigo mais próximo.
+**Custo e limite:** Parte quase sem barulho num piscar, mas demora um instante para acordar e pode virar tapete sob a bota de quem vê a terra levantar; o talo morre logo após a primeira dentada ou estouro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set2/02SI009
+**Fonte:** criação do jogo
 
 ## RUN-FEI-custos-afundados — Custos Afundados
 `sistema: haki · escola: Vontade de Sentina · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Correntes enferrujadas descem sobre um combatente inimigo ou sobre uma construção inteira da doca, arrastando alvo e âncora para o fundo escuro do canal até não sobrar nem espuma na superfície.
-**Custo e limite:** Requer preparo lento demais para o meio da escaramuça e pesa severamente no fôlego da tripulação; basta um desvio ágil, troca de lugar ou quebra de corda antes do mergulho para perder tudo.
+**Efeito narrativo:** Correntes pesadas de ferrugem caem sobre um lutador rival ou uma barraca inteira do trapiche, puxando alvo e ferro direto para o lodo do canal até sobrar só bolha na água.
+**Custo e limite:** Pede tempo demorado demais para a troca quente e pesa feio nas reservas da tripulação; basta esquiva ágil, troca de posto ou corte na amarra antes do mergulho para perder o lance.
 **Sistema base:** haki
-**Fonte:** lor/set3/03BW005
+**Fonte:** criação do jogo
 
 ## RUN-FEI-extorsao — Extorsão
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um safanão bruto joga um marujo aliado contra o caixote do beco para arrancar confissão na marra ou atrair atenção, deixando dois inimigos escancarados sob a luz do lampião para a próxima investida.
-**Custo e limite:** Age instantâneo sem dar chance de aviso, porém machuca o próprio companheiro de verdade no processo; sem um ombro amigo disposto a sangrar e dois rivais na mira, o truque trava na hora.
+**Efeito narrativo:** Um empurrão seco atira um companheiro contra as caixas da viela para chamar a atenção dos vigias, expondo dois adversários sob o facho do lampião para a próxima investida entrar limpa.
+**Custo e limite:** Acontece rápido sem chance de aviso, porém arranha e amassa o próprio parceiro de verdade; sem um ombro amigo para pagar o preço e dois oponentes na mira, o truque morre no cais.
 **Sistema base:** haki
-**Fonte:** lor/set3/03BW009
+**Fonte:** criação do jogo
 
 ## RUN-FEI-rango-no-rio — Rango no Rio
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma bocarra úmida e larga engole um companheiro inteiro no meio da lama do cais, abrigando-o atrás de escamas escorregadias enquanto incorpora o peso e o murro dele até cuspi-lo de volta.
-**Custo e limite:** Exige manobra lenta com espaço livre perto da margem; o protetor fica mais pesado para se mover e, se for derrubado enquanto guarda o aliado na barriga, ambos pagam o preço de uma vez.
+**Efeito narrativo:** Uma goela úmida engole um aliado inteiro no barro da margem, guardando-o atrás de couro escorregadio enquanto toma para si a força da pancada dele até cuspi-lo de volta.
+**Custo e limite:** Pede manobra pausada com espaço livre junto à água; o carregador fica lerdo nos pés e, se levar tombão com o parceiro dentro, os dois saem amassados juntos.
 **Sistema base:** haki
-**Fonte:** lor/set3/03BW010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-macacos-me-mordam — Macacos me Mordam
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O ferrolho de um caixote estourado salta e solta um macaco de pólvora com pavio aceso correndo entre as pernas rivais; se o saque já sangrou o inimigo antes, outro bicho salta na virada seguinte.
-**Custo e limite:** Demanda fôlego calmo fora da briga fechada para soltar a tranca sem quebrar o pavio cedo; os bichos gritam demais, chamam olhares do porto e desaparecem num estouro após um único avanço.
+**Efeito narrativo:** A tranca de uma arca quebrada salta e solta um macaquinho de pólvora com pavio aceso ziguezagueando entre as canelas rivais; se o saque já sangrou o inimigo antes, outro salta no embalo seguinte.
+**Custo e limite:** Precisa de momento calmo fora do choque fechado para abrir a caixa sem estourar o pavio cedo; os bichos fazem barulho demais no porto e viram fuligem depois de um único tranco.
 **Sistema base:** haki
-**Fonte:** lor/set3/03BW014
+**Fonte:** criação do jogo
 
 ## RUN-FEI-barcobum — Barcobum
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um bote carregado de pregos e breu em chamas escorrega pela rampa e bate no casco ou na guarda inimiga, abrindo lascas frescas e espalhando barris extras de pólvora prontos para o próximo estouro.
-**Custo e limite:** Precisa de embalo lento para empurrar a embarcação improvisada em linha reta; se o alvo cair ou sair do caminho antes da trombada, a pólvora se perde em fumaça preta no meio da água.
+**Efeito narrativo:** Um esquife velho abarrotado de pregos e alcatrão aceso escorre pela rampa e bate no costado ou na defesa inimiga, arrancando tábuas e soltando mais barris de pólvora para o estouro que vem depois.
+**Custo e limite:** Exige embalo lento para empurrar o bote reto sem virar antes; se o alvo cair ou sair da reta antes da trombada, a carga queima inútil soltando fumaça preta sobre a água.
 **Sistema base:** haki
-**Fonte:** lor/set3/03BW016
+**Fonte:** criação do jogo
 
 ## RUN-FEI-pandemonio-explosivo — Pandemônio Explosivo
 `sistema: haki · escola: Vontade de Sentina · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Depois de várias investidas bem-sucedidas ao longo da briga, travas inteiras do depósito saltam e uma matilha histérica de macacos incendiários dispara em fila pelos becos direto contra o flanco oposto.
-**Custo e limite:** Consome preparo arrastado e exige histórico pesado de ataques bem feitos antes da festa começar; em começo frio rende pouco e qualquer tempestade ou chuva de dardos apaga a maior parte dos pavios.
+**Efeito narrativo:** Depois de uma série de avanços certeiros durante a briga, as dobradiças do depósito estouram e um bando barulhento de bonecos de pólvora dispara em fila pelos becos contra o flanco oposto.
+**Custo e limite:** Cobra preparo comprido e depende de vários ataques bem acertados antes; se solto no começo frio faz pouco estrago e qualquer pancada de chuva ou saraivada de dardos apaga parte dos pavios.
 **Sistema base:** haki
-**Fonte:** lor/set3/03BW020
+**Fonte:** criação do jogo
 
 ## RUN-FEI-confronto — Confronto
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O aço bate seco na borda do escudo e acerta a mira de um soldado, cravando determinação no olhar dele para avançar e arrastar o inimigo escolhido para um duelo direto sem fuga lateral.
-**Custo e limite:** Sai num estalo súbito antes da troca começar, mas não acrescenta proteção nem força bruta ao braço; forçar duelo contra adversário mais pesado cobra caro no ombro e no fôlego.
+**Efeito narrativo:** O punho bate no aro do escudo e firma os olhos do combatente, empurrando o rival escolhido para um mano a mano seco onde não cabe fugir pelo lado.
+**Custo e limite:** Funciona no estalo antes de o primeiro golpe descer, mas não adiciona couraça nem peso ao braço; chamar um oponente mais forte cobra caro no ombro e no pulmão.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03DE001
+**Fonte:** criação do jogo
 
 ## RUN-FEI-golpe-incansavel — Golpe Incansável
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Guerreiro e adversário medem forças em choque franco de aço e garra; quando o combatente aliado carrega sangue de dragão nas veias, o calor da troca e o cheiro de ferro cicatrizam parte de suas feridas.
-**Custo e limite:** Desliza veloz no meio da peleja e ainda dá brecha para contra-ataque ou esquiva rival; um mortal comum troca pancada de igual para igual sem ganhar cura nenhuma no desfecho.
+**Efeito narrativo:** Lutador e rival cruzam força franca de ferro e garra; se o aliado carrega sangue fervido de fera escamada nas veias, o calor da peleja fecha parte dos arranhões dele logo depois.
+**Custo e limite:** Corre rápido no meio da disputa e ainda abre espaço para defesa ou troco do oponente; um combatente comum troca porrada normal sem recuperar gota de fôlego no fim.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03DE002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-por-aqueles-que-cairam — Por Aqueles Que Caíram
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um estandarte rasgado de batalhas antigas sobe no meio do pátio e chama uma fileira fechada de lanceiros destemidos, entrando com escudos baixos mais depressa quanto maior for o preço já pago em baixas.
-**Custo e limite:** Pede pausa lenta para reagrupar o regimento e sai caríssimo sem mortos do próprio lado para encurtar o chamado; quem responde marcha firme, porém cai como qualquer tropa cercada por magia de área.
+**Efeito narrativo:** Uma flâmula esfarrapada sobe no pátio de pedras e convoca uma linha cerrada de piqueiros que chegam de escudo baixo, tanto mais rápido quanto mais tombados o próprio lado já deixou pelo chão.
+**Custo e limite:** Leva fôlego lento para juntar a tropa e sai caro demais sem baixas prévias para abreviar o caminho; quem chega marcha com coragem, mas tomba como gente comum diante de rajada aberta.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03DE012
+**Fonte:** criação do jogo
 
 ## RUN-FEI-visao-agucada — Visão Aguçada
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O vigia estreita os olhos contra o brilho do mármore branco até enxergar até vultos rápidos e arqueiros escondidos no telhado, reforçando o braço de um aliado para aparar ameaças que outros nem veem.
-**Custo e limite:** Opera em instante súbito sem dar chance de recuo inimigo, mas concentra o ganho num único par de olhos e expira assim que a poeira daquela troca baixa.
+**Efeito narrativo:** O atalaia aperta a vista sob a claridade do paredão e aponta até arqueiro agachado na cumeeira, firmando o pulso de um aliado para aparar emboscada ligeira que os outros nem notaram.
+**Custo e limite:** Entra num estalo sem dar brecha para o rival recuar, mas foca só um par de olhos e perde o efeito assim que a poeira daquele encontro assenta.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03DE014
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sopro-ardente — Sopro Ardente
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O dragão aliado estufa o peito escamado, sente o ar secar e despeja um leque de fogo dourado que atinge com o peso da mandíbula os dois inimigos mais fracos encurralados no fundo da formação.
-**Custo e limite:** Exige preparo lento fora do corpo a corpo imediato e depende inteiramente de um dragão de pé em campo; se o rival abater ou recolher a fera antes do jato, só resta cheiro de fumaça.
+**Efeito narrativo:** A fera alada enche o peito de escamas, seca o ar ao redor e sopra um leque de labareda amarela que castiga com força total os dois adversários mais frágeis presos no fundo.
+**Custo e limite:** Pede preparo demorado fora do entrevero direto e depende de um réptil voador vivo em campo; se o inimigo abater ou afastar o bicho antes da chama sair, sobra só cheiro de cinza.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03DE025
+**Fonte:** criação do jogo
 
 ## RUN-FEI-cantico-dos-trolls — Cântico dos Trolls
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um refrão gutural sacode a neve fresca nos escudos redondos: o companheiro escolhido aguenta mais pancada por trás do couro grosso enquanto o golpe do adversário perde peso e sai torto.
-**Custo e limite:** Irrompe de forma súbita no instante do impacto, mas alcança somente uma dupla de lutadores e passa depressa quando o grito seca no ar gelado.
+**Efeito narrativo:** Um canto grosso sacode a geada dos escudos redondos: o companheiro marcado resiste mais atrás da madeira reforçada enquanto o braço do oponente escorrega sem força.
+**Custo e limite:** Explode de repente bem na batida, mas cobre apenas um par de lutadores e some ligeiro quando o berro se cala no frio.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03FR002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-rugido-revigorante — Rugido Revigorante
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O peito se abre em um brado grave que ecoa entre pinheiros brancos, fecha cortes profundos de um aliado ou das tábuas do abrigo e, para guerreiros experientes, alivia o esforço da próxima grande façanha.
-**Custo e limite:** Consome preparo lento e exige bastante reserva física antes de virar a maré; sem fôlego amadurecido pelo campo de batalha, o brado só cura o corpo sem aliviar o peso do passo seguinte.
+**Efeito narrativo:** Um urro largo bate entre os troncos cobertos de neve, fecha feridas fundas num companheiro ou remenda a emenda do abrigo e, em guerreiros cascudos, deixa a próxima manobra mais leve.
+**Custo e limite:** Consome tempo lento e fôlego pesado antes de inverter a balança; sem corpo calejado no campo antes, só cura o rasgo sem aliviar o passo seguinte.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03FR004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-terremoto-glacial — Terremoto Glacial
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um punho racha um obelisco de gelo azul e espalha tremores secos sob as botas de todos: os inimigos perdem a firmeza dos braços e estilhaços cortantes rasgam aliados e oponentes sem escolher lado.
-**Custo e limite:** Demanda tempo lento para preparar a queda e cobra um esforço tremendo no frio extremo; como o estilhaço corta a todos igualmente, usar com a própria tropa ferida cobra um custo amargo.
+**Efeito narrativo:** Um punho estoura um pilar de gelo azul e manda um tremor seco por baixo das botas de todo mundo: inimigos perdem firmeza no braço e lascas agudas ferem aliados e rivais sem distinção.
+**Custo e limite:** Exige preparo lento e castiga o corpo no frio cortante; como as farpas cortam ambos os lados, soltar isso com a própria fila já machucada deixa um estrago feio em casa.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03FR008
+**Fonte:** criação do jogo
 
 ## RUN-FEI-convocando-a-natureza — Convocando a Natureza
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um sopro seco numa trompa de chifre ecoa pela tundra e convoca a criatura mais pesada e bruta da matilha ou do bando para sair da nevasca e assumir a ponta da expedição.
-**Custo e limite:** Dispara num estalo súbito sem travas de resposta inimiga, mas não traz a fera direto para o meio do golpe; leva preparo para pôr o gigante em posição depois de atendido o chamado.
+**Efeito narrativo:** Um sopro grave numa corneta velha corta o campo branco e chama a criatura mais pesada da matilha para cruzar a nevasca e assumir a dianteira do bando.
+**Custo e limite:** Sai num estalo sem janela de trava inimiga, mas não joga a fera direto dentro do soco; ainda pede tempo e espaço para pôr o bicho na linha depois que ele atende.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03FR018
+**Fonte:** criação do jogo
 
 ## RUN-FEI-vozes-dos-ancestrais — Vozes dos Ancestrais
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 4 · rank: A · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** De joelhos entre pedras cobertas de musgo branco, o xamã escuta murmúrios antigos no vento cortante e amplia o fôlego fundo da expedição, chamando novas forças se um gigante já estiver à vista.
-**Custo e limite:** Age em um instante silencioso, mas sacrifica o ritmo imediato da peleja em troca de reserva futura; quem não segura o cerco enquanto isso paga caro pela aposta no inverno comprido.
+**Efeito narrativo:** De joelhos junto a marcos cheios de líquen, o ancião pesca sussurros no vento frio e alarga o fôlego fundo do bando, trazendo novas peças se uma criatura gigante já estiver firme no pátio.
+**Custo e limite:** Age num segundo calado, porém sacrifica o ritmo imediato da briga em favor de fôlego futuro; quem não aguenta o cerco enquanto isso paga caro pela aposta demorada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03FR019
+**Fonte:** criação do jogo
 
 ## RUN-FEI-feel-the-rush — Feel the Rush
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tambores graves sacodem os fiordes até a neve pular da pedra e dois campeões escolhidos surgem do meio da nevasca, ombros alargados por geada viva e fôlego de colosso prontos para romper qualquer muralha.
-**Custo e limite:** Consome quase toda a energia de guerra e pede um tempo longo antes da marcha, deixando uma brecha enorme para interrupção ou emboscada enquanto o chamado não fecha sobre o campo.
+**Efeito narrativo:** Tambores pesados fazem a neve saltar das pedras enquanto dois guerreiros escolhidos atravessam a ventania, ombros endurecidos por geada grossa e força de muralha para derrubar qualquer tranca.
+**Custo e limite:** Come quase todo o fôlego de guerra e exige longo preparo antes da avançada, abrindo uma janela enorme para emboscada ou corte enquanto o chamamento ainda ecoa no vale.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03FR022
+**Fonte:** criação do jogo
 
 ## RUN-FEI-dadivas-dos-trolls — Dádivas dos Trolls
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Unguento verde de musgo e lasca fria de gelo antigo selam cortes abertos no ombro do guerreiro, engrossando a pele e fazendo a carne ferida se recompor devagar durante o restante da briga.
-**Custo e limite:** Entra num piscar súbito sem chance de corte inimigo, mas o cheiro acre pesa no estômago e a regeneração contínua demora demais contra rajadas concentradas que derrubam antes do corpo reagir.
+**Efeito narrativo:** Um emplastro verde com raspas de gelo fecha talhos abertos no ombro do combatente, encorpando a pele e fazendo o sangue estancar aos poucos durante o resto da confusão.
+**Custo e limite:** Entra rápido sem deixar espaço para corte rival, mas o cheiro amargo revira o estômago e o fechamento devagar não segura rajadas seguidas que derrubam antes de cicatrizar.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03FR025
+**Fonte:** criação do jogo
 
 ## RUN-FEI-volta-ao-lar — Volta ao Lar
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um leque de seda vira o vento em espiral suave de pétalas, recuando ao mesmo tempo um aliado para a retaguarda segura e um inimigo ou estrutura rígida para longe da linha de combate.
-**Custo e limite:** Funciona veloz no calor da disputa, mas exige sacrificar a presença do próprio companheiro na frente; se o inimigo derrubar ou tirar o aliado escolhido antes do giro, a corrente morre vazia.
+**Efeito narrativo:** Um leque largo dobra a brisa em redemoinho fino, recolhendo um aliado para a retaguarda ao mesmo tempo que empurra um oponente ou barricada firme para fora do meio da disputa.
+**Custo e limite:** Acontece ligeiro no calor do duelo, porém obriga a tirar o próprio parceiro da linha; se o inimigo abater ou arrastar esse aliado antes do vento girar, o sopro passa em branco.
 **Sistema base:** reiatsu
-**Fonte:** lor/set3/03IO005
+**Fonte:** criação do jogo
 
 ## RUN-FEI-caprichos — Caprichos!
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Estrelas lilases estouram com riso curto e transformam um inimigo armado em um esquilo minúsculo e assustado, calando armaduras, maldições e encantos enquanto a pelagem durar.
-**Custo e limite:** Salta num instante súbito sem abertura para bloquear, porém falha contra comandantes principais e some assim que o combate vira a esquina, devolvendo o oponente inteiro ao porte original.
+**Efeito narrativo:** Faíscas roxas estalam com uma risada curta e viram um combatente armado num roedor miúdo e arisco, calando malha, maldição e encanto enquanto a pelagem durar.
+**Custo e limite:** Dispara num piscar sem abertura de defesa, mas escorrega em capitães e líderes principais e desfaz assim que a cena vira, devolvendo o oponente inteiro ao tamanho de sempre.
 **Sistema base:** reiatsu
-**Fonte:** lor/set3/03IO008
+**Fonte:** criação do jogo
 
 ## RUN-FEI-determinacao-individual — Determinação Individual
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma expiração larga paralisa até o balanço do bambuzal antes de empurrar ondas de vento claro por todo o vale, varrendo cada outro lutador e abrigo de pé e deixando só um guerreiro escolhido na clareira.
-**Custo e limite:** Exige preparo lento e disciplina mental exaustiva que esgota quase toda a reserva espiritual; além de dar tempo ao rival para responder, limpa também o próprio apoio e deixa o sobrevivente sozinho.
+**Efeito narrativo:** Uma respiração funda imobiliza o capim alto antes de empurrar uma parede de vento limpo por todo o pátio, varrendo qualquer outro lutador ou abrigo e deixando só um escolhido de pé na arena.
+**Custo e limite:** Pede silêncio demorado e controle quase exaustivo que suga a reserva espiritual inteira; além de dar tempo para resposta rival, manda embora o próprio apoio e isola o único sobrevivente.
 **Sistema base:** reiatsu
-**Fonte:** lor/set3/03IO019
+**Fonte:** criação do jogo
 
 ## RUN-FEI-nananinanao — Nananinanão!
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma fita rápida desenhada no ar corta a trajetória de um feitiço pequeno ou truque barato rival, desmanchando-o em faíscas coloridas com um estalo insolente antes de atingir o alvo.
-**Custo e limite:** Responde veloz a ameaças leves, mas cede na hora contra rituais pesados ou manobras súbitas que não atravessam o ar; requer reação atenta e não defende golpes físicos de lâmina.
+**Efeito narrativo:** Um traço veloz de pano no ar desvia um feitiço pequeno ou truque barato do oponente, dissolvendo tudo em fagulhas coloridas com um estalo zombeteiro antes de tocar no alvo.
+**Custo e limite:** Responde rápido a manobras miúdas, mas rompe na hora diante de rituais pesados ou truques súbitos que não cruzam o campo; pede atenção alerta e não para lâmina de ferro.
 **Sistema base:** reiatsu
-**Fonte:** lor/set3/03IO020
+**Fonte:** criação do jogo
 
 ## RUN-FEI-go-get-it — Go Get It
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um giro rápido de seda traz o lutador de volta à cobertura da retaguarda em segurança enquanto uma réplica translúcida de neblina fica na linha de frente para fechar o ataque sem perder ritmo.
-**Custo e limite:** Sai com rapidez no meio da luta, porém a cópia nasce frágil e se apaga no primeiro empurrão ou ao término do avanço; deixar o original seguro fora do choque exige espaço para retomar o passo depois.
+**Efeito narrativo:** Um rodopio de seda devolve o combatente para a cobertura atrás enquanto uma cópia rala de neblina segue na frente para concluir a pancada sem quebrar o embalo da briga.
+**Custo e limite:** Sai ágil no auge da refrega, mas a figura de névoa é fraca e desmancha no primeiro empurrão ou no fim da avançada; guardar o original em segurança pede espaço para voltar depois.
 **Sistema base:** reiatsu
-**Fonte:** lor/set3/03IO022
+**Fonte:** criação do jogo
 
 ## RUN-FEI-punhos-pulsantes — Punhos Pulsantes
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** As faixas no punho brilham em cadência seca e acendem cada junta do braço do lutador, endurecendo o soco imediato e dobrando o compasso de quem já ataca mais depressa que o olho alcança.
-**Custo e limite:** Acende em um estalo súbito sem janela para impedir o movimento, mas cobra firmeza nos tendões e só transforma em golpe duplo quem já domina o primeiro tempo veloz da troca.
+**Efeito narrativo:** As tiras nos pulsos cintilam em batida seca e despertam cada junta do braço do lutador, pesando o primeiro soco e dobrando a cadência de quem já bate rápido demais para o olho seguir.
+**Custo e limite:** Acende de estalo sem brecha para travar o gesto, mas exige tendão firme e só vira golpe duplo em quem já domina o primeiro tempo acelerado.
 **Sistema base:** reiatsu
-**Fonte:** lor/set3/03IO025
+**Fonte:** criação do jogo
 
 ## RUN-FEI-os-ceus-caem — Os Céus Caem
 `sistema: mana · escola: Ordem Solari · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O céu sobre o pico rasga em riscos prateados e despeja meteoros brancos sobre cada inimigo de pé ao mesmo tempo, derretendo pedra sob as botas; dragões ou seres estelares por perto encurtam o esforço da queda.
-**Custo e limite:** Exige preparo lento e quase toda a reserva de mana do conjurador, além de deixar tempo claro para o adversário tentar proteger os seus com barreiras ou interromper o gesto antes do impacto chegar ao solo.
+**Efeito narrativo:** O firmamento sobre a serra racha em riscos prateados e desaba pedras em brasa sobre todo adversário de pé ao mesmo tempo, rachando o chão; répteis alados ou seres da noite ali perto aliviam o peso do gesto.
+**Custo e limite:** Pede preparação demorada e drena quase toda a mana do conjurador, deixando tempo amplo para o rival erguer barreira mágica ou cortar o gesto antes da primeira pedra bater.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ninhada-de-dragao — Ninhada de Dragão
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um brado rouco ecoa nas encostas altas e desperta asas escamadas: tanto traz dois dragões da reserva para o confronto quanto engrossa as garras e o couro de cada dragão aliado já firme na linha de frente.
-**Custo e limite:** Atua de forma súbita sem dar chance de bloqueio rival, porém o retorno cai bastante se o bando não tiver dragões prontos no campo ou nas trilhas próximas para atender ao chamamento.
+**Efeito narrativo:** Um grito áspero ecoa nos desfiladeiros e acorda asas duras: ora puxa duas feras escamadas da reserva para a disputa, ora engrossa couro e garra das que já rondam a frente.
+**Custo e limite:** Funciona no piscar sem chance de corte rival, porém entrega pouco resultado se o bando não tiver répteis alados prontos no campo ou nas encostas vizinhas para atender.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT003
+**Fonte:** criação do jogo
 
 ## RUN-FEI-caminhos-divergentes — Caminhos Divergentes
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma linha fina de luz dourada reparte a neblina da montanha em dois rumos: ou revela um marco antigo guardado no caminho do bando ou estilhaça uma construção inimiga erguida no topo do desfiladeiro.
-**Custo e limite:** Sai rápido no meio da disputa e pode ser barrada por magia rival antes do feixe alcançar o alvo; só serve de verdade onde existam marcos a erguer ou estruturas alheias para derrubar.
+**Efeito narrativo:** Um risco fino de claridade abre a neblina da trilha em duas pontas: tanto desvenda um marco antigo guardado pelo bando quanto trinca uma construção rival plantada no alto do passo.
+**Custo e limite:** Dispara veloz na contenda e pode ser parado por encanto oposto antes de tocar o alvo; só rende de fato onde houver marcos a levantar ou obras inimigas para quebrar.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT005
+**Fonte:** criação do jogo
 
 ## RUN-FEI-desejo — Desejo
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Mãos juntas em prece alta derramam um clarão morno sobre cada ferido do grupo ao mesmo tempo, fechando rasgos fundos e aliviando a exaustão nas pernas de quem já quase tombava na pedra fria.
-**Custo e limite:** Requer momento lento longe do atropelo de espadas para sustentar o brilho inteiro; não resgata quem já caiu morto nem ergue defesa contra o golpe pesado que vier logo em seguida.
+**Efeito narrativo:** Palmas erguidas em voz mansa derramam calor dourado sobre todos os feridos do grupo de uma vez, fechando talhos profundos e aliviando pernas que já dobravam no cascalho frio.
+**Custo e limite:** Pede calma longe do atropelo de espadas para completar o brilho inteiro; não traz quem já morreu de volta nem levanta escudo contra o machado que vem logo atrás.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT008
+**Fonte:** criação do jogo
 
 ## RUN-FEI-desolacao-lunar — Desolação Lunar
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma névoa prateada e gelada apaga as bênçãos, runas e armaduras encantadas de dois oponentes de uma vez; se lançada no embalo do anoitecer, prende o passo deles no lugar para não entrarem na frente do ataque.
-**Custo e limite:** Desce em um piscar súbito sem margem de desvio simples, mas pesa bastante na reserva de mana e some assim que a troca vira; sem o frio da noite, os dois ainda conseguem erguer o escudo.
+**Efeito narrativo:** Uma bruma fria e prateada apaga encantos, bênçãos e proteções de dois rivais de uma só vez; se chamada depois que o sol se põe, ainda cola os calcanhares deles no chão.
+**Custo e limite:** Desce num segundo sem desvio simples, mas cobra caro na reserva de mana e se dissipa na virada do embate; de dia claro, os dois ainda conseguem puxar o escudo.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT013
+**Fonte:** criação do jogo
 
 ## RUN-FEI-contemple-o-infinito — Contemple o Infinito
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O olhar atravessa o ar rarefeito até encontrar poeira de estrelas entre nuvens abertas, condensando na palma um único sinal celeste pronto para virar arma, aliado ou presságio conforme a necessidade.
-**Custo e limite:** Acontece em instante súbito sem atrasar a guarda, porém oferece escolha entre presságios que variam a cada céu e não entrega impacto imediato contra quem já avança com lâmina erguida.
+**Efeito narrativo:** A vista fura o vento seco da altura até catar poeira clara entre as nuvens, fechando na mão um único presságio que pode virar arma, aliado ou aviso conforme o aperto.
+**Custo e limite:** Sai num estalo sem travar a guarda, porém os presságios mudam a cada céu e não resolvem porrada imediata contra quem já corre com lâmina à frente.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT015
+**Fonte:** criação do jogo
 
 ## RUN-FEI-marca-do-mensageiro — Marca do Mensageiro
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um traço luminoso em forma de pata risca a laje da trilha e espalha ecos dourados pelo caminho, multiplicando sinais que atraem cães estelares ligeiros ao longo das próximas escaladas do bando.
-**Custo e limite:** Grava-se de modo súbito e barato, mas não traz proteção nem lâmina na hora do aperto; exige tempo e fôlego depois para recolher os mensageiros que atenderem ao chamado nas alturas.
+**Efeito narrativo:** Um risco aceso em formato de pata grava a laje da trilha e solta ecos claros pelas pedras, juntando avisos que chamam cães velozes do alto nas próximas escaladas do bando.
+**Custo e limite:** Nasce fácil e barato no instante certo, mas não dá defesa nem corte na hora da briga; recolher quem atendeu exige tempo e fôlego depois.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT017
+**Fonte:** criação do jogo
 
 ## RUN-FEI-bastiao — Bastião
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um aro de luz âmbar envolve um companheiro com peso de bronze antigo, fortalecendo sua postura enquanto ergue uma película translúcida capaz de estilhaçar o próximo feitiço ou maldição que vier contra ele.
-**Custo e limite:** Erge-se num estalo súbito para salvar quem já tá na mira, mas a película quebra na primeira faísca hostil e não segura corte de espada, flecha comum nem avanço bruto.
+**Efeito narrativo:** Um círculo quente envolve o aliado com peso firme de bronze, escorando a postura dele e criando uma película fina que estilhaça o próximo feitiço ou praga jogada contra o sujeito.
+**Custo e limite:** Ergue num piscar para salvar quem já caiu na mira, só que a película racha na primeira centelha inimiga e não detém espada, virote comum nem empurrão seco.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT019
+**Fonte:** criação do jogo
 
 ## RUN-FEI-clarao-solar — Clarão Solar
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um pilar fino de sol do meio-dia desaba em silêncio sobre um alvo único e torra pedra ao redor; quando disparado no primeiro clarão do dia, primeiro apaga encantos e proteções para só depois queimar fundo.
-**Custo e limite:** Pede preparo lento sob o céu aberto e consome reserva pesada de mana, oferecendo espaço para o rival recuar ou gastar um escudo mágico antes da coluna de calor bater.
+**Efeito narrativo:** Um feixe reto e silencioso desce do céu sobre um alvo único e torra o cascalho em volta; lançado logo no abrir da manhã, primeiro desfaz encantos e blindagens antes de queimar fundo.
+**Custo e limite:** Requer preparo lento sob céu limpo e pesa bastante na mana, abrindo folga para o adversário saltar de lado ou gastar escudo mágico antes de o calor bater.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT023
+**Fonte:** criação do jogo
 
 ## RUN-FEI-fragmentos-da-montanha — Fragmentos da Montanha
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A palma bate numa veia de quartzo clara na rocha e solta gemas mornas tilintando pelas bolsas da equipe, cada pedra pronta para fechar um arranhão leve ou endurecer o braço de um lutador por vez.
-**Custo e limite:** Demanda uma pausa lenta fora da briga para partir e recolher os estilhaços; quem carrega gemas demais desperdiça as que sobram quando o saco transborda e cada cura individual é modesta.
+**Efeito narrativo:** O punho estala uma fenda de cristal claro no paredão e faz pedras mornas caírem tinindo pelas algibeiras da equipe, cada caco pronto para fechar um arranhão raso ou reforçar o braço de um lutador por vez.
+**Custo e limite:** Pede pausa calma fora do barraco para rachar e recolher os cacos; quem enche o bornal além da conta desperdiça as sobras e cada pedrinha dá só um fôlego modesto.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT025
+**Fonte:** criação do jogo
 
 ## RUN-FEI-lamina-zenite — Lâmina Zênite
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma lança de luz branca se molda no punho e dá ao guerreiro peso firme para atravessar escudos comuns em choque direto; puxada sob a luz do amanhecer, acende o reflexo de outra lâmina pronta para seguir o avanço.
-**Custo e limite:** Exige preparo lento com o alvo livre para receber o toque e perde o segundo reflexo caso seja erguida fora do primeiro movimento da alvorada; não defende o flanco de quem investe.
+**Efeito narrativo:** Uma lança de brilho branco se forma na luva e empresta peso suficiente para rasgar escudos comuns de frente; erguida logo no primeiro clarão do dia, acorda o reflexo de outra haste igual pronta para seguir a corrida.
+**Custo e limite:** Exige preparo lento com o parceiro livre para receber a arma e perde o eco extra fora do primeiro passo da manhã; não cobre as costas de quem avança.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT027
+**Fonte:** criação do jogo
 
 ## RUN-FEI-cascata-livida — Cascata Lívida
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um fio de luar pálido desliza pela armadura de um companheiro, dando mais firmeza e corte rápido ao braço; lançada após o véu da noite cair, também ilumina uma pista ou recurso fresco logo adiante.
-**Custo e limite:** Entra num piscar súbito antes do ferro bater, mas o brilho dura pouco e perde o ganho extra se a equipe usar logo na abertura, antes que o breu realmente ganhe força sobre a cena.
+**Efeito narrativo:** Um risco fino de luz pálida escorre pelo ombro do aliado, engrossando o braço e apressando o passo dele; chamado depois que a escuridão fecha, ainda ilumina um mapa ou ferramenta útil logo adiante.
+**Custo e limite:** Entra num estalo sem dar folga para defesa, mas apaga ligeiro e perde o achado extra quando gasto logo no começo claro da cena.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT035
+**Fonte:** criação do jogo
 
 ## RUN-FEI-bencao-targonense — Bênção Targonense
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Claridade espessa e dourada escorre do ombro ao calcanhar de um guerreiro, assentando nele força dura e resistência sólida como granito da encosta, sem se desfazer quando a poeira assenta.
-**Custo e limite:** Desce de forma súbita sem dar chance de bloqueio rival, mas custa energia alta para um único corpo e cai por terra diante de silêncios rúnicos ou quedas forçadas para longe da briga.
+**Efeito narrativo:** Um banho grosso de luz dourada corre do colarinho até as botas de um lutador, assentando nele peso de rocha e fôlego largo que não desmancham assim que o embate esfria.
+**Custo e limite:** Desce de repente sem espaço para bloqueio rival, mas puxa mana demais para um único corpo e desmorona diante de silêncio arcano ou queda brusca para longe da briga.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT036
+**Fonte:** criação do jogo
 
 ## RUN-FEI-roubo-arcano — Roubo Arcano
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Com sorriso travesso, dedos rápidos pinçam um fiapo solto de um feitiço inimigo ainda ecoando no ar e costuram uma cópia fiel dele para ser devolvida na hora que convier.
-**Custo e limite:** Opera em estalo súbito, porém não cria nada se o adversário só tiver usado aço e força bruta; depende inteiro das magias que o próprio lado oposto resolveu soltar antes.
+**Efeito narrativo:** Com meio sorriso de ladrão de feira, dedos ágeis agarram uma ponta solta do encanto rival ainda no ar e remendam uma cópia pronta para devolver na hora que apertar.
+**Custo e limite:** Sai em estalo súbito, mas vem de mãos abanando se o oponente só usar porrete e lâmina; depende inteiramente da magia que o outro lado decidiu gastar antes.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT042
+**Fonte:** criação do jogo
 
 ## RUN-FEI-protecao-astral — Proteção Astral
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um punhado de luz estelar quente fecha o ferimento aberto no tronco de um aliado enquanto endurece sua resistência de modo duradouro, fazendo o peito aguentar pancadas que antes derrubariam.
-**Custo e limite:** Corre súbito para segurar alguém à beira da queda, mas gasta reserva considerável de mana num único combatente sem acrescentar força de corte nem livrar de venenos ou silêncios arcanos.
+**Efeito narrativo:** Um punhado quente de faíscas claras fecha um corte largo no peito do companheiro e deixa o corpo mais duro por um bom tempo, segurando pancada que antes mandava ao chão.
+**Custo e limite:** Entra de súbito para impedir derrota boba, mas suga muita mana num único aliado sem deixar a arma mais afiada nem limpar peçonha ou mordaça mágica.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT045
+**Fonte:** criação do jogo
 
 ## RUN-FEI-toque-conselheiro — Toque Conselheiro
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Dedos serenos encostam na ferida do braço ou na rachadura da madeira, acalmando a dor mais urgente enquanto abrem clareza para notar o próximo recurso útil na encosta.
-**Custo e limite:** Aplica-se num instante súbito e leve, porém fecha apenas cortes pequenos e não segura investida brutal de quem bate forte demais; serve mais para manter o ritmo vivo do que para virar o duelo.
+**Efeito narrativo:** A palma firme encosta no corte do braço ou na rachadura da tábua, acalmando a fisgada pior enquanto abre olho vivo para enxergar o próximo recurso útil na encosta.
+**Custo e limite:** Acontece rápido e com pouco custo, só que fecha apenas arranhão curto e não segura avanço bruto de martelo; serve mais para manter o fôlego aceso do que para virar o placar.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT051
+**Fonte:** criação do jogo
 
 ## RUN-FEI-bolha-do-soninho — Bolha do Soninho
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma bolha furta-cor flutua devagar até estourar no nariz do rival, deixando-o tonto e de guarda aberta por um bom tempo enquanto uma estrela brilhante nasce na mão do lançador para o próximo tiro.
-**Custo e limite:** Exige preparo lento com mira desimpedida no terreno; a névoa sonolenta não atravessa quem tem olhos atentos ou proteção contra encantos e a estrela gerada ainda pede outra abertura para disparar.
+**Efeito narrativo:** Uma esfera colorida flutua devagar até estourar no queixo do adversário, deixando o sujeito mole e de guarda solta enquanto uma fagulha viva acende na palma do lançador para o próximo tiro.
+**Custo e limite:** Requer preparo pausado com linha livre na frente; a tontura morre diante de olho treinado ou amuleto de vigília e a centelha guardada pede outra brecha para sair.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT074
+**Fonte:** criação do jogo
 
 ## RUN-FEI-luz-matinal — Luz Matinal
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** As nuvens se partem num jorro quente de alvorada que ergue o braço e a resistência de toda a fila aliada; se acendida como abertura do amanhecer, reacende ao mesmo tempo cada juramento solar já presente no grupo.
-**Custo e limite:** Pede pausa lenta para juntar claridade no alto e gasta bastante fôlego; usada fora da primeira brecha do dia, apenas reforça o grupo por pouco tempo sem despertar os votos solares.
+**Efeito narrativo:** As nuvens abrem num banho morno de manhã que levanta o braço e o fôlego da fila inteira; erguida logo no primeiro gesto do amanhecer, reacende juntos todos os votos do sol firmados pelo grupo.
+**Custo e limite:** Pede pausa longa para ajuntar brilho lá em cima e gasta fôlego pesado; feita depois da abertura da manhã, só encorpa o bando por pouco tempo sem despertar juramento nenhum.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT082
+**Fonte:** criação do jogo
 
 ## RUN-FEI-formando-estrelas — Formando Estrelas
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Os braços traçam uma constelação inteira no ar fino do monte, remendando cortes pesados de um aliado ou do próprio casco enquanto puxa do alto uma criatura ou fúria celeste de grande porte.
-**Custo e limite:** Surge de modo súbito sem chance de resposta direta, porém cobra reserva alta de mana e deixa o grupo sem guarda extra se a ameaça celeste escolhida ainda exigir preparo para descer à terra.
+**Efeito narrativo:** Os braços desenham um mapa de pontos brilhantes no ar gelado da serra, tapando rasgos fundos num aliado ou no casco do barco enquanto chamam de cima uma criatura ou fúria grande do céu.
+**Custo e limite:** Aparece num piscar sem brecha para estorvo inimigo, mas drena muita mana e deixa o grupo descoberto se a fera convocada ainda pedir preparo para descer ao chão.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT084
+**Fonte:** criação do jogo
 
 ## RUN-FEI-quietude — Quietude
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um dedo frio encostado nos lábios apaga o brilho de um oponente no ato, calando feitiços presos à roupa, bênçãos de vigor e marcas de arma até que a pressão daquele choque diminua.
-**Custo e limite:** Atua num piscar súbito que desmonta truques preparados em silêncio, mas o efeito é breve e não remove ferro, músculo natural nem tamanho físico de quem continua de pé diante da linha.
+**Efeito narrativo:** Um dedo encostado nos lábios apaga o brilho sobre um rival no ato, calando encantos presos ao casaco, bênçãos de força e marcas de espada até o tranco daquela disputa passar.
+**Custo e limite:** Entra num estalo que desmancha truque escondido, só que dura pouco e não arranca músculo, tamanho nem peso de aço de quem continua em pé.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT085
+**Fonte:** criação do jogo
 
 ## RUN-FEI-constelario-maneirissimo — Constelário Maneiríssimo
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um giz de luz desenha no vazio um mapa torto e brilhante de estrelas ligadas por rabiscos soltos, trazendo para a mão uma criaturinha celeste modesta ou um encanto leve escolhido entre três esboços.
-**Custo e limite:** Aparece num instante súbito e leve, mas só chama truques pequenos sem a força das constelações pesadas; quem precisa de golpe demolidor imediato sai de mãos quase vazias.
+**Efeito narrativo:** Um risco torto de giz claro desenha três figuras no ar escuro, trazendo à palma uma criatura celeste pequena ou um encanto leve escolhido às pressas entre os rascunhos.
+**Custo e limite:** Surge num segundo e pesa pouco, mas só chama miudeza sem a força dos bichos maiores; quem precisa de rombo no casco sai quase de bolso vazio.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT091
+**Fonte:** criação do jogo
 
 ## RUN-FEI-estrela-desviada — Estrela Desviada
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um cometa pequeno e tagarela faz uma curva ampla pela encosta antes de explodir direto no rosto de um inimigo já parado, atordoado ou preso sem fôlego para saltar fora da trajetória.
-**Custo e limite:** Exige preparo lento para puxar o arco aberto no ar e perde o fio por completo contra quem corre livre ou ainda guarda postura firme; basta sair do transe para escapar do impacto.
+**Efeito narrativo:** Uma faísca redonda faz uma volta larga pelo desfiladeiro antes de explodir bem na testa de um oponente já parado, tonto ou preso sem ar para pular de lado.
+**Custo e limite:** Cobra preparo demorado para abrir o arco no ar e erra feio quem corre solto ou mantém base firme; saiu da tontura, fugiu da batida.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT093
+**Fonte:** criação do jogo
 
 ## RUN-FEI-vigor-solar — Vigor Solar
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um raio curto de sol aquece o centro do escudo e corre pelo peito do guerreiro como brasa mansa, firmando ossos cansados para suportar golpes que normalmente o jogariam na poeira.
-**Custo e limite:** Chega em um estalo súbito e barato, porém trata apenas da resistência de um aliado sem acrescentar peso à lâmina nem limpar cortes antigos já abertos na carne.
+**Efeito narrativo:** Um filete de sol morninho bate no centro da tábua do escudo e corre pelo peito do guerreiro como brasa calma, firmando osso cansado para segurar pancada que antes derrubava.
+**Custo e limite:** Chega num piscar barato, mas só sustenta o aguente de um companheiro sem engordar o corte nem costurar ferida já aberta.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT098
+**Fonte:** criação do jogo
 
 ## RUN-FEI-out-of-the-way — Out Of The Way
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um vento limpo de altitude varre a neblina do platô e fixa cada bênção ou postura passageira dos aliados como se fosse pedra lavrada na armadura, enquanto traz um recurso novo direto à mão.
-**Custo e limite:** Pede preparo lento e dispendioso no meio de uma briga apertada, sem curar ferida nem causar estrago direto; se o grupo ainda não estiver fortalecido por encantos, o vento passa sem ter o que firmar.
+**Efeito narrativo:** Uma lufada limpa de cume varre o nevoeiro da pedra e prega cada bênção passageira dos aliados como se fosse rebitada no couro, trazendo ainda um trunfo novo para a mão.
+**Custo e limite:** Demora para formar no aperto da briga, gasta energia cara e não fecha corte nem bate em ninguém; sem encantos já ativos no bando, o sopro passa em branco.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT110
+**Fonte:** criação do jogo
 
 ## RUN-FEI-presentes-do-alem — Presentes do Além
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma bruma prateada repousa sobre a pedra alta e estende cinco armas de luar silenciosas para o conjurador escolher uma na hora: lâmina curva, peso de atordoar, fio de alcance, chama lunar ou elo de chamado.
-**Custo e limite:** Manifesta-se de modo súbito sem interferência rival, mas entrega apenas uma arma por chamado e cada peça lunar cobra preparo posterior para ser realmente empunhada na linha de frente.
+**Efeito narrativo:** Uma neblina prateada deita sobre o lajedo e oferece cinco armas mudas para o lançador pegar uma na hora: sabre torto, maça de tontear, lança comprida, tocha pálida ou sinete de chamado.
+**Custo e limite:** Aparece num estalo sem resposta inimiga, mas entrega só uma peça por vez e cada ferramenta ainda cobra fôlego e espaço antes de entrar na briga de fato.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT215
+**Fonte:** criação do jogo
 
 ## RUN-FEI-osso-estelar — Osso Estelar
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O conjurador ergue uma lasca polida de osso celeste que acende faíscas brancas no ar rarefeito de Targon. O brilho desce em fios finos até os companheiros nascidos das constelações, encorpando garras, pelagens e carapaças estelares mesmo que ainda aguardem fora do choque. É feitiço de devoção silenciosa: basta um assobio curto e a matilha do alto responde mais firme.
-**Custo e limite:** Súbito e imediato, não dá chance para o rival cortar o gesto. Porém, drena mana solar de forma aguda e não entrega força alguma se não houver nenhum ser celeste já visível ou ligado ao conjurador.
+**Efeito narrativo:** O conjurador ergue um pedaço polido de osso branco que solta faíscas secas no ar rarefeito do pico, descendo fios luminosos até os companheiros nascidos das estrelas para engrossar garras, couro e carapaça mesmo de quem espera atrás. Um assobio curto basta para o bando do alto firmar o passo.
+**Custo e limite:** Sai num estalo sem dar brecha para o oponente cortar o gesto, porém drena mana do sol com força e não rende nada se não houver bicho celeste à vista ou preso ao chamado.
 **Sistema base:** mana
-**Fonte:** lor/set3/03MT218
+**Fonte:** criação do jogo
 
 ## RUN-FEI-punho-de-arma — Punho de Arma
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um aço rachado ganha peso quando a palma enluvada aperta o cabo com fúria disciplinada das forjas de Noxus. Faíscas alaranjadas saltam da guarda para o antebraço, endurecem o pulso do aliado e despertam pedaços de lâmina pronta para ser recomposta no chão de batalha. O cheiro de óleo queimado e ferro quente avisa que o próximo golpe vem dobrado.
-**Custo e limite:** Disparo súbito no meio do aperto de mão, sem abertura para resposta adversária. Custa fôlego metálico da couraça e exige arma empunhada; lutar desarmado desperdiça o tranco.
+**Efeito narrativo:** Uma lâmina trincada recupera peso quando a luva aperta a empunhadura com a fúria seca das forjas de Noxus, soltando centelhas alaranjadas que travam o pulso do aliado e juntam estilhaços de ferro no chão. O cheiro de sebo ardido avisa que a próxima descida vem dobrada.
+**Custo e limite:** Aciona de repente no aperto do cabo sem janela para troco rival, mas puxa fôlego da couraça e exige arma na mão; de punho vazio, o calor se perde inteiro.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03NX006
+**Fonte:** criação do jogo
 
 ## RUN-FEI-terra-abrasada — Terra Abrasada
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma barragem de brasas pesadas e estacas incendiárias cai sobre o inimigo já sangrando ou sobre a paliçada que segura a linha. A fumaça escura lambe o terreno enquanto muralhas, torres e vigas estalam até virar carvão quente sob a bota dos invasores. Quem já estava ferido não encontra fôlego para levantar sob o chuvisco de cinza.
-**Custo e limite:** Ritmo rápido que permite ao alvo tentar um escudo ou afastamento antes da chuva de fogo fechar. Consome ferro negro em larga escala e falha contra combatentes ilesos que seguram posição limpa.
+**Efeito narrativo:** Uma salva de brasas gordas e estacas queimando desaba sobre o inimigo já ferido ou sobre a cerca que fecha a linha, estalando vigas e portas até virar carvão quente debaixo das botas. Quem já mancava mal respira sob a cinza espessa.
+**Custo e limite:** Corre rápido e deixa espaço para escudo ou salto lateral antes de o fogo cair; consome reserva alta de ferro negro e faz pouco contra alvo inteiro em posto limpo.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03NX013
+**Fonte:** criação do jogo
 
 ## RUN-FEI-determinacao-afiada — Determinação Afiada
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O guerreiro encosta o dorso da espada no próprio rosto, trinca o maxilar e empurra a hesitação para longe. A lâmina canta num tom seco, os ombros assentam numa base larga e o corpo ignora a primeira estocada que atravessaria a guarda comum. É disciplina bruta de arena: quem recua perde o pão, quem firma o pé atravessa o ferro.
-**Custo e limite:** Ativação súbita que entra antes do impacto sem deixar brecha para bloqueio. Cobra desgaste muscular súbito e termina junto da troca; passado o ímpeto, os hematomas cobram a conta de uma vez.
+**Efeito narrativo:** O soldado encosta as costas do facão na bochecha, fecha o dente e empurra o medo pro fundo: o ferro canta seco, as pernas abrem base larga e o corpo segura a primeira estocada que rasgaria guarda comum. É manha de cais sujo: quem recua perde a vaga, quem planta o pé atravessa o corte.
+**Custo e limite:** Liga de estalo antes da pancada sem dar margem para bloqueio, mas cobra desgaste rápido nos braços e some quando a troca vira; depois do gás, os roxos chegam juntos.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03NX014
+**Fonte:** criação do jogo
 
 ## RUN-FEI-tecnicas-de-sobrevivencia — Técnicas de Sobrevivência
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Entre areia ensanguentada e escudos amassados, o veterano aplica amarrações secas, ervas amargas e um grito de guerra rouco que impede o aliado de desabar por pouco. Mesmo que uma lança rasgue o ombro ou a queda vire a visão, a teimosia noxiana mantém o coração batendo até o fim da rodada de golpes. Sobreviver feio ainda é vencer no fosso.
-**Custo e limite:** Pede ritmo lento, agachando perto do ferido para estancar a sangria enquanto a briga corre ao redor. Não cura rasgo profundo e deixa quem recebeu a técnica preso no limite do desmaio ao encerrar a cena.
+**Efeito narrativo:** Entre cascalho manchado e escudos tortos, o veterano amarra atadura apertada, masca folha amarga e solta um grito rouco que mantém o companheiro de pé por um triz. Mesmo com ombro rasgado ou vista rodando, a teimosia bruta segura o fôlego até o fim da troca. Ganhar feio ainda conta no porto.
+**Custo e limite:** Exige calma agachando ao lado do ferido enquanto a confusão gira em volta; não fecha rasgo profundo e deixa quem recebeu a amarra à beira do desmaio quando a poeira abaixa.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03NX015
+**Fonte:** criação do jogo
 
 ## RUN-FEI-apreender — Apreender
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Pesadas correntes de ferro escurecido correm pelo chão de pedra e enrolam as pernas do alvo num tranco que tira o ar e trava o joelho. O guerreiro aprisionado tomba fora da formação, sem alcance para aparar o avanço inimigo. Se um general noxiano erguer o machado no mesmo pátio, a tropa aproveita o berro e fecha a carga outra vez.
-**Custo e limite:** Execução lenta que exige estender o laço e fincar a âncora antes de puxar, dando tempo para o oponente quebrar os elos. A retomada da investida só vinga com um comandante de peso conduzindo o grito.
+**Efeito narrativo:** Correntes foscas deslizam pelo tabuado de pedra e laçam as canelas do alvo num puxão seco que dobra o joelho dele e o arranca da fila sem alcance para aparar o ataque. Se um capitão de peso erguer o machado no mesmo pátio, a tripulação aproveita o berro e fecha a avançada outra vez.
+**Custo e limite:** Pede manobra lenta para jogar a corrente e travar o gancho antes de puxar, dando chance de o rival rebentar o elo; o segundo empurrão só cola com comandante firme conduzindo o coro.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03NX018
+**Fonte:** criação do jogo
 
 ## RUN-FEI-caca-aos-fracos — Caça aos Fracos
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um uivo áspero atravessa a fumaça e faz os soldados do outro lado conferirem as alças das bolsas e apertarem as lanças sem jeito. O conjurador crava os olhos no ponto mais frágil da trupe rival e força o adversário a largar sua peça mais leve ou descartar um plano menor para não virar presa fácil. O pavor silencioso desmonta a confiança antes da primeira lâmina cruzar.
-**Custo e limite:** Feitiço lento que depende de encarar a linha adversária e ditar a ameaça sem ser interrompido por flechas. Cobra disciplina fria da reserva noxiana e perde impacto contra veteranos sem medo de sangrar.
+**Efeito narrativo:** Um assobio seco atravessa a fumaça e faz a fila inimiga conferir fivela de bolsa e apertar o cabo da lança meio sem jeito. O conjurador crava a vista no elo mais mole do bando rival e força o outro lado a largar sua peça leve ou queimar um plano pequeno antes que a faca vire.
+**Custo e limite:** Pede calma para encarar a linha inimiga sem levar virote no meio da ameaça; drena frieza da reserva e mal arranha veterano acostumado a apanhar quieto.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03NX019
+**Fonte:** criação do jogo
 
 ## RUN-FEI-garras-selvagens — Garras Selvagens
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O lutador ou a fera domesticada dispara em investida baixa, com o pescoço encolhido e o aço ou as unhas raspando o cascalho antes do salto. O golpe rasga a guarda frontal num estalo seco e, se o atacante tiver peso para atropelar, o excesso da pancada arremessa estilhaços e medo direto sobre quem tenta se esconder atrás da linha. Até o escudo mais grosso range sob o impacto.
-**Custo e limite:** Preparo lento porque pede corrida aberta para embalar o salto, expondo o flanco a lanças cravadas no chão. Gasta muito fôlego da forja corporal e desperdiça o efeito se o alvo sair do corredor de ataque.
+**Efeito narrativo:** O brigão ou a fera adestrada dispara rente ao chão, ombro baixo e ferro raspando cascalho antes do bote. O choque arromba a defesa frontal num estalo seco e, quando quem pula tem peso de sobra, a sobra da pancada joga lasca e susto em quem tenta se esconder atrás da linha.
+**Custo e limite:** Leva preparo lento porque precisa de corredor aberto para ganhar embalo, deixando o flanco exposto a lança fincada no chão; queima muito gás e passa batido se o alvo sair da reta.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set3/03NX022
+**Fonte:** criação do jogo
 
 ## RUN-FEI-raio-da-morte-mk-1 — Raio da Morte – Mk 1
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um cano de latão mal parafusado cospe um risco fino de luz azulada com cheiro forte de ozônio e fios derretidos. O feixe chamusca a capa do rival, arranca uma lasca do braço e já deixa a bancada zumbindo para a próxima versão mais potente do protótipo. Quem olha de fora ouve mais estalo de bobina do que explosão verdadeira, mas a queimadura arde direito.
-**Custo e limite:** Ritmo rápido que permite rebater ou desviar antes do disparo atravessar a fumaça. Consome fluido alquímico estável e entrega só uma picada curta; a força maior exige montar e calibrar os modelos seguintes.
+**Efeito narrativo:** Um tubo de latão cheio de parafuso frouxo cospe um fio fino de luz azul com cheiro de ferrugem queimada e fiação torrada. A descarga sapeca o manto do oponente, belisca o antebraço e já deixa a oficina chiando para a próxima peça mais forte. Faz mais estalo de bobina do que buraco de canhão, mas a bolha arde o dia inteiro.
+**Custo e limite:** Sai rápido e dá folga para aparar ou sair da mira antes de o raio cortar a fumaça; gasta fluido alquímico estável e só rende beliscão curto até que modelos mais parrudos sejam calibrados.
 **Sistema base:** alquimia
-**Fonte:** lor/set3/03PZ004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-pos-choque — Pós-choque
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Engrenagens de bronze travam no solo e liberam uma descarga sísmica acompanhada de fumaça amarelada que faz as vidraças de Piltover tremerem inteiras. A onda percorre o calçamento em círculos pesados, derruba barracões, racha pilares de alvenaria ou joga um inimigo direto contra a parede. O estrondo surdo continua ecoando nos ouvidos depois que a poeira baixa.
-**Custo e limite:** Execução lenta porque precisa cravar as hastes de ressonância no piso antes de acionar a alavanca principal. Custa carga química pesada e entrega o plano cedo demais contra quem salta ou recua para o alto.
+**Efeito narrativo:** Cunhas de latão furam o calçamento e soltam um soluço seco de pressão que sobe das galerias de Piltover. A vibração rasteira racha pilares de alvenaria, vira barracas de lona e arremessa quem está de pé contra o muro mais próximo. O chão ainda balança de leve depois que a poeira assentou.
+**Custo e limite:** Manobra lenta: antes de puxar a alavanca, o operador precisa fincar três estacas no piso para direcionar o tranco. Pesa no fôlego da maleta alquímica e erra feio quem larga o solo ou sobe nos telhados.
 **Sistema base:** alquimia
-**Fonte:** lor/set3/03PZ011
+**Fonte:** criação do jogo
 
 ## RUN-FEI-melhoria-iterada — Melhoria Iterada
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O artífice bate a lupa no olho, rabisca três linhas a carvão sobre o esquema de um combatente ou autômato em campo e gira uma chave fina no bolso. Em seguida, uma réplica quase igual sai da bancada de fumaça com placas um pouco mais grossas, parafusos apertados e desempenho afinado. A engenharia não respeita milagre, só versão revisada.
-**Custo e limite:** Ajuste súbito feito sem abrir brecha para sabotagem no instante da cópia. Exige matéria alquímica fresca e um modelo já presente na cena; sem referência clara no pátio, a prancheta fica em branco.
+**Efeito narrativo:** Com lápis de carpinteiro atrás da orelha, o mecânico risca o contorno de um boneco de corda ou de um brigão que já está na briga. Em um instante, sai do cesto uma cópia barata com chapa reforçada e parafuso apertado, pronta para segurar o tranco. Na oficina de cais, quase nada nasce perfeito na primeira fundição.
+**Custo e limite:** Preparo súbito que fecha no ato, sem janela para sabotagem durante o traço. Pede mistura alquímica limpa e um molde vivo ou mecânico à vista; sem alvo de referência no pátio, o risco não vira peça.
 **Sistema base:** alquimia
-**Fonte:** lor/set3/03PZ013
+**Fonte:** criação do jogo
 
 ## RUN-FEI-criacoes-calculadas — Criações Calculadas
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Três moldes metálicos brilham sobre a mesa de vidro azulado, cada um chiando com pistões, faíscas ou canhões estreitos prontos para ganhar corpo. O engenheiro escolhe a peça que casa melhor com o aperto da hora e fecha o circuito com um estalo seco, pondo a engenhoca à disposição no bolso ou no cais. Sempre há uma válvula sobressalente quando o cálculo bate certo.
-**Custo e limite:** Resposta súbita que nasce direto da oficina portátil, sem chance de corte inimigo. Cobra reagente de Piltover e limita a escolha aos projetos pequenos pré-registrados; máquinas colossais continuam fora dessa maleta.
+**Efeito narrativo:** O artífice bate a palma na maleta estanque e abre três bandejas com engrenagens miúdas, molas sob pressão e um tubinho de faísca. Escolhe apenas a peça que resolve o aperto do momento, encaixa o pino e enfia o resto de volta no cinto. Sempre sobra um recurso de bancada para quem faz conta antes da briga.
+**Custo e limite:** Gesto súbito que não abre brecha para corte rival. Consome reagente de Piltover e só alcança miudezas já anotadas no caderno de bordo; guindastes e máquinas grandes não cabem na caixa.
 **Sistema base:** alquimia
-**Fonte:** lor/set3/03PZ014
+**Fonte:** criação do jogo
 
 ## RUN-FEI-improbulador-trivolt — Improbulador Trivolt
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Três canos torcidos giram acima do ombro do inventor e soltam uma descarga tricolor que cruza o beco em ziguezague barulhento. O raio acerta o inimigo com força proporcional às gambiarras testadas antes e, do próprio calor da explosão, um autômato montado às pressas cai fumegante no meio da poeira. Ninguém sabe direito qual parafuso segurou tudo junto, mas funcionou.
-**Custo e limite:** Ritmo lento enquanto os três acumuladores enchem de gás azul e chiado agudo, deixando o inventor vulnerável a investidas curtas. Sem histórico de experimentos prévios na mesma briga, o disparo sai morno.
+**Efeito narrativo:** Três tubos tortos de cobre giram no ombro do inventor e cospem um chicote de faísca verde, azul e laranja que corta o beco em estalos. A pancada engrossa conforme as gambiarras já acesas na briga, e do entulho fumegante cai um boneco de sucata pronto para bater. Ninguém jura qual rebite segurou o tranco, mas o casco aguentou.
+**Custo e limite:** Disparo lento que deixa os reservatórios chiando alto enquanto carregam, dando espaço para uma corrida curta derrubar o operador. Se nenhuma engenhoca entrou em cena antes, o raio sai xoxo e sem fôlego.
 **Sistema base:** alquimia
-**Fonte:** lor/set3/03PZ017
+**Fonte:** criação do jogo
 
 ## RUN-FEI-canhao-de-poros — Canhão de Poros
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um tubo de cobre remendado com fita isolante engole uma peça velha de sucata e cospe fumaça branca com cheiro de biscoito queimado. Do bocal saem dois poros minúsculos com óculos de aviador tortos, quicando felizes pelo ar pronto para incomodar qualquer vigia distraído. A cena parece piada de taverna até os bichinhos grudarem no rosto do atirador.
-**Custo e limite:** Disparo súbito que interrompe a séria tensão do duelo sem dar margem para reação. Pede sacrificar alguma ferramenta ou projeto que estava à mão para alimentar o pavio, além do pequeno tranco alquímico no ombro.
+**Efeito narrativo:** Um funil de latão remendado com pano encerado engole uma sucata qualquer e estoura com cheiro de biscoito torrado. Do bocal saltam duas cuícas felpudas de viseira torta, quicando pelo convés para beliscar canela e atrapalhar a mira de vigia desatento. Todo mundo ri no porto até a primeira dentada no polegar.
+**Custo e limite:** Tiro súbito que corta o ar antes que o rival feche a guarda. Exige queimar uma tralha ou rascunho que estava na mão para encher a câmara, além de um coice leve no ombro.
 **Sistema base:** alquimia
-**Fonte:** lor/set3/03PZ018
+**Fonte:** criação do jogo
 
 ## RUN-FEI-give-it-all — Give It All
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Cabos luminosos esticam entre todos os aliados no pátio, ligando placas, garras e propulsores numa única corrente de energia azul-violeta. A força do mais robusto, a couraça do mais resistente e cada truque especial carregado pelo grupo se espalham por igual até transformar o esquadrão inteiro num pelotão sobrecarregado. O ar vibra com zumbido de turbina no máximo.
-**Custo e limite:** Preparo lento que exige conectar toda a tripulação ao mesmo banco de condensadores antes da chave girar. Drena quase toda a reserva alquímica de uma vez e deixa a formação exposta se um único golpe romper os fios.
+**Efeito narrativo:** Fios de cobre revestido correm pelo convés inteiro e ligam cinto, braçadeira e manopla de cada aliado num único barranco de força. O soco mais pesado, a chapa mais grossa e cada artifício carregado se dividem por igual entre o bando até todo mundo trabalhar no limite. As cordas tremem como se a caldeira fosse abrir o bico.
+**Custo e limite:** Montagem lenta que obriga a manter a tripulação inteira presa ao mesmo cabo antes de virar a chave. Esvazia quase toda a reserva alquímica de uma sentada e deixa a fila torta se alguém cortar a fiação.
 **Sistema base:** alquimia
-**Fonte:** lor/set3/03PZ022
+**Fonte:** criação do jogo
 
 ## RUN-FEI-teste-de-tensao — Teste de Tensão
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O mecânico arranca a trava de segurança de um manômetro rachado, deixando o ponteiro bater vermelho com um assobio agudo de vapor. Duas ideias urgentes ou dispositivos instáveis saltam para a frente ao mesmo tempo, brilhando quentes e prontos para uso imediato antes de queimarem o fusível. É ciência de beco: serve agora ou derrete na bancada.
-**Custo e limite:** Gesto súbito que não abre janela para o inimigo travar a válvula. Obriga a descartar um recurso que já estava separado no bolso, e tudo o que surge sob pressão evapora se não for usado na mesma hora.
+**Efeito narrativo:** O caldeireiro arranca o pino de segurança de um manômetro trincado e deixa o apito de vapor subir até arder nos ouvidos. Duas ideias de emergência ou tralhas apressadas saltam quentes para o colo, prontas para virar o jogo antes de torrar a rosca. É remendo de convés: serve agora ou vai pro fundo do balde.
+**Custo e limite:** Ato súbito que acontece antes de qualquer mão inimiga segurar o registro. Pede largar uma peça útil que sobrava no bolso, e tudo o que nasce no sufoco murcha e vira fumaça se não entrar em uso logo.
 **Sistema base:** alquimia
-**Fonte:** lor/set3/03PZ025
+**Fonte:** criação do jogo
 
 ## RUN-FEI-horror-indescritivel — Horror Indescritível
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Dedos longos de fumaça fria atravessam a penumbra e agarram a nuca do inimigo com um sussurro que cheira a musgo molhado e sepultura aberta. O calafrio arranca vigor vital direto para o conjurador, enquanto a lembrança do susto acorda outro truque nascido no anoitecer das Ilhas das Sombras. Até os valentes olham por cima do ombro depois do toque.
-**Custo e limite:** Ritmo rápido que ainda permite erguer um amuleto de luz ou desviar a cabeça antes do frio fechar na garganta. Exige energia amaldiçoada seca e cobra seu alcance total apenas quando a cena já caiu na escuridão.
+**Efeito narrativo:** Gavinhas de bruma molhada escorrem do rodapé e fecham no pescoço do alvo com cheiro de lodo podre e tábua inchada. O arrepião puxa fôlego quente direto para quem lançou o feitiço e ainda desperta outro truque guardado das Ilhas das Sombras. Depois desse beliscão, até marujo velho dorme de lamparina acesa.
+**Custo e limite:** Golpe rápido que ainda deixa tempo de erguer um amuleto claro ou virar o rosto antes do aperto. Custa energia amaldiçoada seca e só estica o braço inteiro quando a bruma já tomou o convés.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set3/03SI002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sombras-perseguidoras — Sombras Perseguidoras
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Quatro vultos translúcidos deslizam rente ao assoalho encharcado, copiando a postura de combatentes que se aproximam na neblina. O conjurador escolhe um deles e o puxa para fora do véu; um segundo eco pálido surge junto, idêntico no aço e no grito, mas prestes a se desfazer em poeira verde assim que completar o golpe. É emboscada de espelhos podres.
-**Custo e limite:** Evocação súbita sem margem para o rival afastar os ecos antes da escolha. Pede sacrifício contínuo da névoa amaldiçoada e nunca garante corpo duradouro: a cópia esvai-se rápido ao encerrar a investida.
+**Efeito narrativo:** Quatro vultos cinzentos rastejam pela água empoçada copiando a postura de gente que vem pela neblina. O operador pesca um deles para fora da espuma e puxa junto um gêmeo pálido, igual na faca e no grito, só que condenado a virar fumaça verde assim que desce o primeiro corte. É briga de espelho furado.
+**Custo e limite:** Chamado súbito que não abre brecha para varrer o véu antes da escolha. Come energia amaldiçoada firme e nunca deixa o reflexo durar: o clone desmancha no chão mal termina a corrida.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set3/03SI004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-protecao-das-trevas — Proteção das Trevas
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um manto de neblina espessa se enrola nos ombros do próximo aliado que pisar na arena, escondendo a respiração e tingindo a borda do escudo de verde pálido. A película fria endurece o ataque inicial e engole o primeiro feitiço adversário antes que ele raspe a carne ou quebre a linha. O ar em volta do protegido fica parado e silencioso feito lápide.
-**Custo e limite:** Lance súbito que envolve o combatente sem dar tempo de dissipação prévia. Vale só até a primeira magia ser aparada ou a poeira da rodada baixar, deixando um cheiro forte de ferrugem molhada na pele.
+**Efeito narrativo:** Uma dobra de nevoeiro grosso se agarra ao ombro do próximo marujo que entra na roda, abafando o passo e tingindo a borda do escudo de musgo. O pano frio reforça a primeira porrada e engole o primeiro feitiço adversário antes que rasgue o couro ou desmonte a fila. Em volta dele o ar para feito porão fechado.
+**Custo e limite:** Ação súbita que envolve o protegido antes de o rival testar a guarda. Segura somente até aparar a primeira magia ou a poeira baixar, deixando cheiro forte de cravo e ferrugem na pele.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set3/03SI007
+**Fonte:** criação do jogo
 
 ## RUN-FEI-derrocada — Derrocada
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O necromante aponta um companheiro condenado ou já exausto e deixa a Névoa Negra mastigar seu último suspiro em troca de ruína pura. A força arrancada atravessa o terreno como um maremoto verde que tritura um inimigo escolhido ou parte ao meio a fortificação onde ele se escora. Pedra, madeira e osso viram pó fino numa respiração pesada.
-**Custo e limite:** Ritual lento que exige imolar um aliado de verdade antes de direcionar a queda, dando tempo para o inimigo fugir da linha ou cortar o elo. Sem oferta viva ao alcance, o feitiço morre nos dedos frios.
+**Efeito narrativo:** O feiticeiro aponta um comparsa quebrado ou de saída e deixa a bruma fria recolher seu último fôlego como pagamento. A força tomada corre pelo tabuado em vaga esverdeada que esmaga o rival marcado ou parte ao meio o abrigo onde ele se encosta. Pedra, viga e costela cedem num estalo curto.
+**Custo e limite:** Rito lento que exige entregar um aliado real antes de soltar a vaga, abrindo espaço para o oponente escapar da linha ou quebrar o laço. Sem oferta viva por perto, a correnteza morre nos dedos.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set3/03SI008
+**Fonte:** criação do jogo
 
 ## RUN-FEI-passagem-imerecida — Passagem Imerecida
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O eco de uma lanterna de ferro balança sobre o cais enevoado, cobrando pedágio de toda criatura que entrou na briga por atalho, clonagem ou invocação forçada. Correntes esverdeadas sobem do chão úmido e arrastam de volta para o vazio todos os intrusos que não marcharam pelo caminho legítimo. Só fica em pé quem pisou ali por conta própria.
-**Custo e limite:** Ritmo rápido que deixa espaço para magias de anulação cortarem o sinal da lanterna antes da puxada final. Consome grande parcela da energia das Ilhas e não encosta em quem já travava o duelo desde o início.
+**Efeito narrativo:** Um lampião de ferro balança sobre a doca molhada e cobra passagem de todo intruso que apareceu por atalho, cópia ou chamado forçado. Correntes verdes sobem pelas frestas da madeira e puxam de volta para fora do combate quem não chegou marchando no próprio pé. Só permanece firme quem pisou no cais pelo caminho normal.
+**Custo e limite:** Lance rápido que ainda permite cortar o fio do lampião com anulação antes da puxada final. Gasta boa fatia de energia amaldiçoada das Ilhas das Sombras e não incomoda quem abriu a luta desde o começo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set3/03SI012
+**Fonte:** criação do jogo
 
 ## RUN-FEI-nevoas-etereas — Névoas Etéreas
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O nevoeiro que dormia entre as tábuas do convés se levanta de repente, tomando a silhueta esfumaçada de um cavaleiro ou lanceiro sem rosto. A cada aparição, todas as criaturas nascidas da mesma bruma sentem os músculos se firmarem e o passo ficar mais rápido e cortante. O vento cheira a sal podre e aço velho puxado da maré baixa.
-**Custo e limite:** Manifestação súbita que ergue o espectro sem espaço para interrupção no meio do chamado. Drena energia amaldiçoada e perde brilho longe de outros vultos da névoa; sozinha, a figura dura pouco antes de se desfazer.
+**Efeito narrativo:** A bruma parada entre os barris engrossa até virar um lanceiro sem rosto, encharcado de maré baixa. Cada vez que outro vulto desse tipo brota no piso, os irmãos de neblina firmam o ombro e avançam mais secos e ligeiros. Fica no ar aquele gosto de ferro velho e corda apodrecida.
+**Custo e limite:** Invocação súbita que ergue o espectro sem dar espaço para interrupção. Sorve energia amaldiçoada sem folga e rende pouco quando está sozinho; sem mais gente da mesma névoa, escorrega e se dissolve cedo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set3/03SI013
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sombras-invasoras — Sombras Invasoras
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um rasgo frio corre pelos casacos, armas e reservas de toda a tropa, tingindo olhos e bordas de lâmina com o brilho esverdeado das Ilhas das Sombras. Cada combatente que se junta ao bando ganha vigor e agressividade fora do comum, mas também recebe uma sentença curta: viver o auge de um único embate e virar fumaça logo depois. É aposta desesperada para fechar a luta agora.
-**Custo e limite:** Ativação súbita que marca todo o grupo sem dar chance de desfazer o pacto. Embora multiplique a força dos próximos ataques, condena os reforços a desmoronarem após um só avanço, esvaziando a retaguarda inteira.
+**Efeito narrativo:** Um fio verde cruza casacos, punhos e reservas no porão, acendendo olhos e fios de aço com a pressa fria das Ilhas das Sombras. Cada braço que entra na disputa ganha fúria e peso acima do normal, mas também leva sentença curta: brigar um único lance e virar poeira logo atrás. É cartada de quem quer encerrar a conta hoje.
+**Custo e limite:** Disparo súbito que carimba o bando inteiro sem volta depois do estalo. Multiplica o peso das próximas entradas, porém condena os reforços a desabar após um só choque, deixando o convés vazio.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set3/03SI014
+**Fonte:** criação do jogo
 
 ## RUN-FEI-go-hard — Go Hard
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma vibração rítmica e gelada percorre o ar enquanto lâminas de fumaça carmesim drenam o fôlego do alvo e voltam a ecoar na memória do conjurador. A cada nova repetição da mesma estocada espectral, o ritmo cresce em peso até explodir numa onda de varredura que castiga todos os inimigos e abala o próprio abrigo deles. É golpe que promete mais a cada batida.
-**Custo e limite:** Execução lenta que expõe a postura enquanto o conjurador puxa o fio de dreno pelo chão. A primeira investida só belisca; alcançar o estouro total pede repetir a cena várias vezes sem perder o fôlego amaldiçoado.
+**Efeito narrativo:** Um compasso seco bate no convés enquanto lâminas de vapor tinto tiram calor do alvo e ficam guardadas no eco da memória. A cada vez que o golpe volta à cena, a onda pesa mais, até varrer todos os rivais de uma vez e sacudir até o abrigo deles. É música ruim para quem achava que o primeiro risco era pouco.
+**Custo e limite:** Execução lenta que deixa a postura aberta enquanto puxa o dreno pelo chão. A primeira passada mal arranha o couro; chegar no estouro inteiro exige repetir o compasso várias vezes sem secar a reserva amaldiçoada.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set3/03SI016
+**Fonte:** criação do jogo
 
 ## RUN-FEI-gula — Gula
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma mandíbula de névoa voraz engole um servo ou aliado que já carregava uma maldição de despedida no peito. Enquanto o corpo some num estalo úmido, o próprio efeito derradeiro dispara e a bruma cospe em troca uma criatura ainda mais robusta saída das reservas do bando. É banquete cruel onde perder uma peça pequena traz um monstro maior para a mesa.
-**Custo e limite:** Ritmo rápido que permite ao rival atingir o aliado antes do ritual fechá-lo na névoa e arruinar a troca. Exige vítima com despedida ativa para acender o apetite da bruma; sacrificar alguém comum falha sem devolver nada.
+**Efeito narrativo:** Uma boca de bruma úmida engole um aliado que já carregava recado de despedida preso às costelas. Enquanto o sujeito some num estalo molhado, o último efeito dele dispara na hora e a neblina cospe em troca um brutamonte direto da reserva do bando. É comércio de beco: entrega peça miúda e sai com peso-pesado.
+**Custo e limite:** Ação rápida que dá brecha para derrubar o aliado antes que a boca feche e melar o negócio. Só funciona com alguém que leve despedida ativa; engolir marujo comum desperdiça o fôlego e não traz ninguém.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set3/03SI018
+**Fonte:** criação do jogo
 
 ## RUN-FEI-espeto-de-osso — Espeto de Osso
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O combatente recua um passo até a sombra molhada do cais e atravessa o inimigo de baixo para cima com uma ponta de osso serrilhado. Antes mesmo de o sangue tocar as tábuas, o atacante afunda na maré suja e volta para o topo da reserva do bando, fora do alcance de qualquer vingança imediata. É truque sujo das docas de Águas de Sentina.
-**Custo e limite:** Ritmo rápido que deixa breve margem para defesa ou bloqueio enquanto o ferro sai da água. Pede espaço para o aliado mergulhar e sair de cena; sem alguém apto a golpear no pátio, a ponta não voa.
+**Efeito narrativo:** O batedor encosta na sombra fria da estaca e empurra uma ponta de espinha serrilhada de baixo para cima no flanco do rival. Antes de o respingo sujar as pranchas, ele mergulha na água turva e volta para o topo da reserva do bando, longe do revide. Coisa corriqueira nos becos de Águas de Sentina.
+**Custo e limite:** Golpe rápido que ainda aceita escudo ou salto para o lado enquanto o ferro sai da água. Pede espaço livre para o aliado recuar; sem combatente pronto no pátio, a ponta não atravessa.
 **Sistema base:** haki
-**Fonte:** lor/set4/04BW002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-isca-de-sangue — Isca de Sangue
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma caneca furada pinga tripas de peixe e sangue ralo no vão entre as estacas do porto, espalhando cheiro forte de carniça salgada pela correnteza. Logo lá no fundo, barbatanas afiadas sobem rondando o casco e um cardume de mordedores espera pronto para a próxima investida de emboscada. Onde o mar cheira a ferida aberta, ninguém nada tranquilo.
-**Custo e limite:** Gesto súbito e silencioso que cai na água sem dar tempo para o inimigo impedir. Não morde sozinho na mesma hora: só prepara a emboscada na superfície, exigindo vontade firme para segurar a linha.
+**Efeito narrativo:** Uma caneca furada deixa pingar vísceras de peixe e caldo grosso entre as estacas da doca, espalhando cheiro de peixaria velha na correnteza. Logo abaixo da espuma, barbatanas curtas rondam a quilha e um cardume de bicho bravo se apronta para a próxima investida. Onde a água cheira a corte fresco, ninguém põe a mão.
+**Custo e limite:** Gesto súbito e quieto que cai na maré antes de qualquer reação. Não morde no mesmo instante: apenas arma a espera sob o casco e cobra vontade firme para segurar a corda até a hora.
 **Sistema base:** haki
-**Fonte:** lor/set4/04BW004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-a-lista — A Lista
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O caçador abre um caderno encharcado de salmoura, molha o dedo no tinteiro gasto e risca em vermelho o nome do próximo infeliz. A marca expõe o ponto cego do alvo sob a luz amarela dos lampiões e desperta uma investida imediata do bando antes mesmo de o marcado entender o motivo. Nas vielas de Sentina, quem entra na folha não dorme duas noites.
-**Custo e limite:** Ação lenta porque obriga a conferir o registro e apontar o condenado à vista de todos, abrindo janela para fuga ou contra-ataque. A pressão só compensa quando há algum aliado pronto para aproveitar o avanço.
+**Efeito narrativo:** O cobrador abre um livrinho inchado de salmoura, suja o polegar no tinteiro gasto e risca em vermelho o nome do próximo infeliz. A marca escancara a falha do alvo sob o lampião torto e chama investida imediata do bando antes que o coitado vire o pescoço. No cais de Águas de Sentina, entrar naquela folha tira o sono de qualquer um.
+**Custo e limite:** Ritmo lento porque obriga a folhear o registro e apontar o marcado diante de todo mundo, dando brecha para fuga ou corte. Só compensa quando já existe aliado de pé para emendar o soco.
 **Sistema base:** haki
-**Fonte:** lor/set4/04BW006
+**Fonte:** criação do jogo
 
 ## RUN-FEI-riquezas-perdidas — Riquezas Perdidas
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Com um empurrão de bota, o saqueador despeja um baú úmido coberto de cracas sobre o assoalho salgado, soltando moedas oxidadas e cartas do fundo da baía. No meio da sucata esverdeada aparecem dois planos antigos ou achados raros guardados para a próxima jogada. Pagar barato por mapa alagado costuma salvar pescoço em alto-mar.
-**Custo e limite:** Escolha súbita que puxa as peças do baú antes de qualquer mão alheia metida. Cobra vontade afiada para separar o útil do lixo molhado e pede sacrificar o que já sobrava em troca dos segredos do naufrágio.
+**Efeito narrativo:** Um chute de bota despeja um baú verde de cracas no tabuado, rolando moeda oxidada e pergaminho inchado pela sarjeta. No meio do entulho molhado saltam dois planos antigos ou achados guardados, prontos para virar o jogo na próxima parada. Pagar mixaria por mapa alagado já salvou muita quilha no aperto.
+**Custo e limite:** Escolha súbita que puxa as peças do fundo antes de mão alheia metida. Cobra vontade afiada para separar o útil da sucata e obriga a largar o que já sobrava em troca dos restos do naufrágio.
 **Sistema base:** haki
-**Fonte:** lor/set4/04BW008
+**Fonte:** criação do jogo
 
 ## RUN-FEI-arpao-de-monstros — Arpão de Monstros
 `sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O arpoeiro trava o ombro na amurada, mira a mandíbula do bicho ou o peito do bruto inimigo e dispara uma estaca grossa atada a corda de cânhamo. O ferro atravessa escama e gibão num estalo seco que joga o alvo contra os barris do convés. Quem já viu leviatã cair aprende rápido a não subestimar ponta pesada.
-**Custo e limite:** Ritmo rápido que permite ao alvo desviar do cabo ou erguer escudo grosso antes do impacto. O disparo exige fôlego cheio de haki bruto, mas pesa bem menos quando o bando já saqueou ou feriu o convés rival.
+**Efeito narrativo:** O arpoeiro calça o ombro na amurada, mira a goela da criatura ou o peito do bruto rival e larga uma estaca presa a corda encerada. O ferro fura escama e gibão num tranco seco que joga o alvo direto contra os barris. Quem já viu bicho de fundo cair sabe que ponta grossa cala qualquer risada.
+**Custo e limite:** Disparo rápido que ainda deixa o alvo rolar do cabo ou levantar madeira pesada antes da pancada. Exige haki cheio para puxar o gatilho, mas sai bem mais barato quando o bando já arranhou o convés adversário.
 **Sistema base:** haki
-**Fonte:** lor/set4/04BW010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-dados-viciados — Dados Viciados
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Dois cubos de chumbo raspado quicam sobre o barril de rum e param sempre no lado conveniente para quem pagou a mesa. A cada rasgo ou tiro que atinge o abrigo rival durante o resto do confronto, o trapaceiro afana um trunfo, arma ou recado diretamente da bolsa inimiga. O sorriso torto no canto da boca denuncia o golpe antes mesmo da aposta acabar.
-**Custo e limite:** Preparo lento porque exige armar a rolagem sob a vista da taberna e esperar a reação da tripulação. Sem conseguir ferir o posto adversário depois disso, os dados giram à toa sem render saque algum.
+**Efeito narrativo:** Dois cubos de chumbo lixado quicam no tampo do barril e param sempre virados para o bolso de quem bancou a bebida. Cada rasgo ou tiro que atinge o abrigo rival pelo resto da briga rende ao trapaceiro um recado, arma ou trunfo arrancado direto da sacola alheia. O sorriso de canto entrega o roubo antes da mesa fechar.
+**Custo e limite:** Preparo lento porque obriga a armar o lance à vista da taverna e aguentar o murmúrio da rodada. Se ninguém conseguir beliscar o posto adversário depois, o chumbo gira seco e não traz saque nenhum.
 **Sistema base:** haki
-**Fonte:** lor/set4/04BW011
+**Fonte:** criação do jogo
 
 ## RUN-FEI-todos-alinhados — Todos Alinhados
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O artilheiro rola um barril de pólvora barata até o pé do canhão, alinha o pavio molhado com um fósforo aceso e deixa outro casco idêntico já pronto atrás do parapeito. O ar fica pesado de enxofre e espera ansiosa pelo próximo estalo que vai transformar faísca pequena em estrondo de porto inteiro. Até a madeira seca range só de olhar.
-**Custo e limite:** Organização súbita feita num sopro sem espaço para corte rival. O barril não explode por conta própria e desmonta fácil com um sopro ou pedra bem jogada, exigindo escolta atenta até a hora da detonação.
+**Efeito narrativo:** O artilheiro rola uma barrica de pólvora grossa até o pé da caronada, encosta o estopim úmido num tição e deixa outra igual encostada atrás do parapeito. O convés cheira a enxofre enquanto todo mundo aguarda a faísca que transforma estalo pequeno em buraco de cais. Até a madeira seca range sob a espera.
+**Custo e limite:** Arranjo súbito feito num piscar sem brecha para o rival atrapalhar a fila. A barrica não explode sozinha e desmancha fácil com um chute ou pedra certeira, pedindo vigia colado até a hora de riscar.
 **Sistema base:** haki
-**Fonte:** lor/set4/04BW014
+**Fonte:** criação do jogo
 
 ## RUN-FEI-egide-de-ouro — Égide de Ouro
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um estandarte dourado bate no paralelepípedo de mármore branco enquanto uma película polida de proteção envolve o aliado escolhido. A luz limpa rebate a primeira pancada inteira sem amassar a couraça, e a corneta de Demacia ordena que toda a fileira erga as lanças para um novo avanço coordenado. É ordem rígida e escudo reluzente no mesmo compasso.
-**Custo e limite:** Feitiço lento que pede voz clara e postura de guarda fechada no centro do pelotão, dando chance para o inimigo recuar ou desarmar o porta-bandeira. A blindagem dura só até absorver o primeiro baque forte.
+**Efeito narrativo:** O porta-estandarte bate a haste na laje clara e uma película polida de ferro envolve o companheiro apontado. A camada firme rebate a primeira porrada inteira sem amassar a couraça, enquanto o toque de corneta de Demacia põe toda a fileira de lança pronta para avançar de novo. Disciplina seca e escudo reluzente no mesmo compasso.
+**Custo e limite:** Ordem lenta que cobra voz alta e guarda fechada no meio do pelotão, dando chance para o inimigo recuar ou mirar o estandarte. A casca dura somente até absorver o primeiro baque forte.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04DE002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-cataclisma — Cataclisma
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Com um salto pesado que faz poeira branca subir das placas de pedra, o campeão demaciano crava o calcanhar no chão e encerra o oponente escolhido num duelo inevitável. Ninguém mais se mete entre as duas lâminas enquanto o desafiado é obrigado a encarar o choque de frente. O metal canta alto, ecoando na muralha como sentença de campo aberto.
-**Custo e limite:** Investida lenta que telegrafa o salto desde a corrida inicial, permitindo ao adversário preparar contra-medida ou afastar o aliado visado. Pede braço firme de aço e não entrega proteção automática contra o revide.
+**Efeito narrativo:** Num salto pesado que levanta pó da pedra lavrada, o soldado crava as botas no chão e fecha o rival escolhido num círculo sem socorro. Ninguém se mete entre as duas lâminas enquanto o desafiado é obrigado a encarar o ferro olho no olho. A chapa canta alto e ecoa pela muralha feito sentença de pátio.
+**Custo e limite:** Salto lento que avisa o plano desde o primeiro passo da corrida, permitindo ao adversário preparar defesa ou puxar o alvo para longe. Pede braço firme de ferro negro e não dá proteção grátis contra o revide.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04DE003
+**Fonte:** criação do jogo
 
 ## RUN-FEI-destreza-em-campo — Destreza em Campo
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O instrutor corrige a altura do ombro do recruta com a coronha da lança, ajusta o nó da correia e dá dois tapas firmes no elmo de aço. De repente a empunhadura pesa menos, o escudo encaixa melhor no antebraço e o soldado encara a fila adversária com outra postura. Não tem brilho enfeitado: só treino sério virando firmeza real no corpo.
-**Custo e limite:** Execução lenta que precisa de um momento calmo fora do choque imediato para ajustar a guarda do companheiro. Cobra fôlego disciplinado e rende pouco em tropas que já operam sem coordenação ou sob pânico.
+**Efeito narrativo:** O sargento acerta o ombro do novato com a haste da alabarda, aperta a fivela da peitoral e dá duas batidas secas no capacete. Em seguida o braço firma na empunhadura, o escudo para de balançar e o sujeito olha para a fila inimiga com o queixo reto. Sem enfeite nenhum: treino duro que vira pulso firme na hora da bordoada.
+**Custo e limite:** Ajuste lento que pede uma folga longe do primeiro choque para endireitar a guarda do companheiro. Cobra fôlego disciplinado e rende pouco em gente que já está correndo em pânico pelo pátio.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04DE006
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ascensao-de-campanha — Ascensão de Campanha
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Diante dos estandartes sujos de lama, o comandante destaca a insígnia do próprio peito e a prende no ombro do próximo batedor que avançar na fila. O promovido ganha perna solta e faro aguçado para disparar uma primeira investida de reconhecimento sem comprometer o resto da companhia. É confiança conquistada a ferro e poeira de estrada.
-**Custo e limite:** Ordem súbita passada sem brecha para contestação inimiga. Só vale para o combatente seguinte que pisar em campo na mesma cena e perde o efeito se a formação atrasar o avanço até o fim da rodada.
+**Efeito narrativo:** Entre estandartes batidos de chuva, o oficial arranca a chapa de metal do próprio gibão e prende no ombro do próximo batedor que subir na linha. O escolhido ganha passo leve e olhar agudo para puxar uma primeira avançada de sondagem sem expor o grosso da tropa. É cargo ganho na poeira da estrada, não em salão de baile.
+**Custo e limite:** Designação súbita que fecha sem chance para o rival contestar. Serve apenas para o próximo combatente que pisar na arena na mesma cena e esfria se a tropa enrolar para avançar até a virada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04DE012
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sepultamento — Sepultamento
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O chão de Freljord abre uma fenda azulada e cospe uma muralha sólida de gelo negro que engole o adversário antes mesmo de ele largar a arma. O prisioneiro some por completo dentro de um bloco translúcido e pesado, que racha bem devagar sob o vento cortante da estepe. Enquanto o túmulo aguenta firme, o perigo simplesmente deixa de existir na briga.
-**Custo e limite:** Ritmo rápido que deixa breve espaço para magia de proteção impedir o fecho da pedra gelada. Consome ferro negro rígido e não apaga para sempre: quando o bloco se parte depois de longas investidas, o preso volta inteiro.
+**Efeito narrativo:** A terra firme de Freljord racha em veios azuis e cospe um cubo grosso de gelo opaco que engole o adversário antes de a lâmina baixar. O prisioneiro fica travado inteiro lá dentro, enquanto o bloco estala bem devagar sob o vento seco da encosta. Enquanto a casca aguenta, o perigo simplesmente sai da conversa.
+**Custo e limite:** Lance rápido que ainda deixa margem para um amuleto protetor barrar o fecho do bloco. Come ferro negro denso e não dura para sempre: depois de várias pancadas no gelo, o sujeito volta inteiro.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04FR007
+**Fonte:** criação do jogo
 
 ## RUN-FEI-estilhaco-de-gelo — Estilhaço de Gelo
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Lascas pontiagudas de geada saltam do solo branco como vidro estourado e varrem o campo em todas as direções ao mesmo tempo. Ninguém escapa do corte gelado: inimigos, aliados e até o abrigo atrás da linha sentem as agulhas riscando pele, madeira e aço com o mesmo rigor. O ar fica turvo de pó de neve brilhante e gemidos curtos.
-**Custo e limite:** Disparo rápido que pode ser aparado por escudos altos antes de atingir os olhos. Cobra esforço físico seco e não escolhe lado: usar a chuva de lascas perto de companheiros já feridos sai caro demais.
+**Efeito narrativo:** Lascas finas de geada estouram do piso feito garrafa quebrada e voam em leque para todo lado sem perguntar o nome. Inimigos, comparsas e até o abrigo de trás sentem as agulhas picando couro, madeira e chapa com a mesma frieza. O pátio vira uma neblina branca cheia de tosse curta e rasgo raso.
+**Custo e limite:** Arremesso rápido que dá tempo de erguer escudo alto para proteger o rosto. Pesa seco no fôlego e não separa amigo de inimigo: soltar isso perto de tripulação já baleada costuma cobrar caro.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04FR009
+**Fonte:** criação do jogo
 
 ## RUN-FEI-tres-irmas — Três Irmãs
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Três runas antigas giram diante do conjurador em silhueta branca: o sopro que trava o braço rival, a fúria do norte que endurece os ossos e a lápide de gelo que tranca o alvo sob a neve. Cada sinal conta uma parte da rixa antiga entre as matriarcas da tundra, cabendo à voz de comando escolher qual herança desce sobre a luta agora. O vento muda de direção assim que a escolha é feita.
-**Custo e limite:** Decisão súbita e imediata que puxa o segredo das tribos sem chance de corte. A magia escolhida evapora se não for usada logo depois, e continua cobrando sua própria reserva para disparar no campo.
+**Efeito narrativo:** Três sinais talhados em osso branco flutuam diante do guia: o sopro que congela o punho rival, a raiva do inverno que engrossa o couro e a lápide azul que fecha o corpo sob a neve. Cada glifo lembra uma disputa antiga entre clãs da serra fria, e a voz do chefe decide qual herança cai sobre a luta agora. Até o vento para um segundo esperando a escolha.
+**Custo e limite:** Decisão súbita que puxa o segredo da neve sem brecha para corte adversário. A técnica escolhida se apaga se ficar parada no bolso e ainda cobra o próprio fôlego quando entra em ação.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04FR010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sucumba-ao-frio — Sucumba ao Frio
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma rajada branca envolve os dedos e o antebraço do adversário até cobrir o ferro com crosta dura que zera o peso do golpe. Enquanto o alvo tenta soltar os músculos entorpecidos, um bloco pesado de gelo brota do chão ali perto aprisionando um servo adormecido pronto para despertar em breve. A tundra cobra primeiro a força e depois entrega um monstro.
-**Custo e limite:** Golpe súbito que trava o movimento do inimigo sem dar margem para aquecimento prévio. O congelamento passa quando o calor da briga cede e o colosso preso no gelo ainda pede paciência longa até romper a casca.
+**Efeito narrativo:** Um sopro branco agarra os dedos e o pulso do inimigo até forrar o ferro de gelo áspero, tirando todo o peso do ataque. Enquanto o alvo sacode o braço dormente, um pedregulho de geada brota ao lado guardando um brutamonte adormecido para acordar adiante. O frio primeiro tira o soco e depois larga uma encrenca congelada no quintal.
+**Custo e limite:** Golpe súbito que paralisa o avanço rival sem deixar margem para aquecer o aço. O entorpecimento cede quando o calor volta à briga, e o bicho preso no bloco ainda exige espera longa até rachar a casca.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04FR011
+**Fonte:** criação do jogo
 
 ## RUN-FEI-clausura-gelida — Clausura Gélida
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O céu sobre o campo escurece sob nuvens de granizo enquanto uma geleira inteira cai em silêncio de ferro sobre toda a linha adversária. Cada inimigo é engolido pelo próprio caixão de gelo grosso, deixando o campo tomado por fileiras de lápides azuis que rangem no vento. Só resta o sopro branco do conjurador entre as estátuas congeladas.
-**Custo e limite:** Ritual lento e exaustivo que exige erguer ambos os braços durante uma longa respiração exposta à chuva de flechas. Drena quase toda a reserva de ferro glacial e ainda devolve os presos vivos quando o degelo concluir.
+**Efeito narrativo:** O céu baixa carregado de granizo e uma parede maciça de geada tomba quieta sobre toda a fileira adversária. Cada oponente acaba selado no próprio bloco espesso, enchendo o campo de estátuas azuis que rangem no vendaval. No meio da silhueta parada, sobra só o vapor quente da boca de quem fechou a tampa.
+**Custo e limite:** Rito lento e pesado que pede manter os dois braços abertos no meio da saraivada até o gelo cair. Esgota quase todo o ferro glacial do corpo e ainda solta os prisioneiros vivos quando o degelo termina.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04FR012
+**Fonte:** criação do jogo
 
 ## RUN-FEI-resistencia-ao-frio — Resistência ao Frio
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A pele do aliado enrubesce e endurece sob uma película fina de geada limpa enquanto o conjurador puxa mais fôlego do fundo da montanha. A postura fica mais firme contra golpes secos e a reserva energética alarga seu leito para aguentar o restante do inverno na batalha. Nas estepes do norte, quem não engrossa o couro vira estátua antes da aurora.
-**Custo e limite:** Ato súbito que fortalece corpo e reserva sem chance de interrupção inimiga. Não acrescenta corte novo à arma e cobra caro quando disparado cedo, antes que o combatente esteja pronto para segurar o impacto.
+**Efeito narrativo:** A pele do aliado cora e engrossa sob uma película fina de geada limpa enquanto o conjurador puxa mais ar do fundo do peito. A base fica mais firme para aguentar porrada seca e o fôlego de reserva alarga o espaço para encarar o resto da travessia. Nas praias geladas do norte, quem tem casca fina vira lenha antes do meio-dia.
+**Custo e limite:** Reforço súbito que fecha corpo e fôlego sem chance para o inimigo atrapalhar. Não adiciona fio novo à espada e sai caro se gasto cedo, antes de o sujeito precisar mesmo segurar o tranco.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04FR013
+**Fonte:** criação do jogo
 
 ## RUN-FEI-despojos-de-guerra — Despojos de Guerra
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Entre elmos partidos e peles arrancadas da neve pisada, o saqueador levanta um chifre cheio de licor quente e entrega um manto espesso ao companheiro ao lado. O corpo ganha vigor e casca dura para o choque seguinte, ainda mais generoso se o bando já tiver pilhado ou ferido o refúgio rival antes do brinde. A vitória tem gosto de sal, ferro e carne assada.
-**Custo e limite:** Distribuição súbita feita entre gritos de saque sem abrir brecha para o rival atrapalhar. Funciona de jeito modesto numa escaramuça fria, reservando sua força cheia para quando o adversário já sangrou no pátio.
+**Efeito narrativo:** No meio de elmos amassados e peles cheias de lama fria, o veterano ergue um chifre de bebida quente e joga um casacão grosso sobre o companheiro. O corpo ganha fôlego e couro duro para o próximo choque, bem mais cheio se o bando já saqueou ou quebrou o refúgio rival antes do gole. Vitória de mar gelado tem gosto de graxa, sal e brasa.
+**Custo e limite:** Distribuição súbita feita no berro de saque sem brecha para corte inimigo. Rende pouco numa briga fria; o caldo fica grosso mesmo quando o adversário já perdeu sangue no tabuado.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04FR016
+**Fonte:** criação do jogo
 
 ## RUN-FEI-dadiva-ancestral — Dádiva Ancestral
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O xamã bate o cajado de chifre na pedra e uma fumaça prateada sobe buscando os ancestrais que aguardam na fila de trás. O próximo guerreiro a entrar em campo já vem com músculos cheios e fôlego de touro; quando o conjurador alcança plenitude total na arte do norte, a bênção inteira escorre para todos que ainda marcham na retaguarda. É memória viva aquecendo o sangue frio.
-**Custo e limite:** Chamado súbito que não pode ser travado por golpes no instante do toque. Antes de o praticante dominar todo o vigor da montanha, fortalece apenas o combatente mais próximo da linha sem alcançar o restante do bando.
+**Efeito narrativo:** O guia bate o bastão de chifre na pedra e uma fumaça clara corre para trás chamando os guerreiros da reserva. O próximo braço que pisar no pátio já chega com fôlego largo e ombro pesado; quando o praticante domina a montanha por inteiro, a mesma bênção corre por toda a fila que ainda espera para entrar. Memória antiga serve bem quando esquenta o sangue.
+**Custo e limite:** Chamado súbito que não pode ser quebrado durante a batida do cajado. Enquanto o domínio ainda estiver verde, fortalece somente o primeiro sujeito da fila sem alcançar o resto da companhia.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04FR017
+**Fonte:** criação do jogo
 
 ## RUN-FEI-lamina-da-vanguarda — Lâmina da Vanguarda
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O espadachim ioniano ergue dois dedos cobertos por fita de seda e uma revoada de lâminas finas salta das bainhas como andorinhas prateadas. Os fios metálicos cortam o ar em coreografia rápida, obrigando o adversário a correr de lado para não ser perfurado no flanco enquanto a tropa observa a brecha. Cada giro produz um assobio metálico que corta mais que o vento da colina.
-**Custo e limite:** Preparo lento que pede postura equilibrada e concentração no compasso de reiatsu antes de soltar as espadas voadoras. As lâminas se dissipam após o voo único e cobram atenção extrema contra ataques que furam o centro.
+**Efeito narrativo:** O espadachim levanta dois dedos enrolados em fita de pano cru e uma nuvem de lâminas estreitas salta da bainha feito pássaros claros. Os ferros cortam o ar em curva seca, obrigando o adversário a pular de lado para proteger o pescoço enquanto o resto do grupo espia a brecha. Cada giro assobia mais agudo que vento em cordame.
+**Custo e limite:** Preparo lento que cobra equilíbrio limpo e foco total no reiatsu antes de soltar a revoada. As lâminas se desmancham logo após o primeiro voo e deixam o lançador aberto a ataques retos no peito.
 **Sistema base:** reiatsu
-**Fonte:** lor/set4/04IO003
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sincopacao — Sincopação
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** No exato instante em que o golpe adversário cai, duas fitas de pano giram pelo pátio e dois aliados trocam de lugar sem derramar uma gota de suor. Quem estava prestes a levar a pancada pesada aparece ileso do outro lado, enquanto o parceiro pronto para aparar ou contra-atacar surge no caminho do aço. A troca acontece no piscar da pálpebra.
-**Custo e limite:** Desvio súbito que quebra a leitura do rival sem janela para ele corrigir a mira. Exige dois aliados ativos e firmes no mesmo campo; ficar sozinho anula por completo o truque de pés.
+**Efeito narrativo:** Na fração em que o corte desce, duas faixas de tecido chicoteiam pelo pátio e dois aliados trocam de posição sem derramar suor. Quem ia tomar a pancada pesada aparece ileso atrás da fila, enquanto o parceiro pronto para aparar assume o lugar na ponta do ferro. A mudança acaba antes de o olho rival acompanhar.
+**Custo e limite:** Desvio súbito que quebra a mira sem dar tempo de correção. Precisa de dois aliados firmes e soltos na mesma arena; sozinho no convés, o truque de pés simplesmente não existe.
 **Sistema base:** reiatsu
-**Fonte:** lor/set4/04IO007
+**Fonte:** criação do jogo
 
 ## RUN-FEI-danca-desafiadora — Dança Desafiadora
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Com um giro elegante de pulso e manto, o dançarino desvia a força do adversário e o manda de volta para a fila de espera, longe da briga quente. No mesmo compasso, um par de lâminas finas salta pela frente forçando o rival a recolher a guarda antes mesmo de recuperar o passo. É recusa cortês acompanhada de aço na bota.
-**Custo e limite:** Movimento lento que depende de ler o peso do corpo inimigo e abrir espaço para o arremesso de vento, sujeito a corte rápido ou escudo rígido. Tira o alvo só por hora; ele pode voltar inteiro mais tarde.
+**Efeito narrativo:** Com uma torção limpa de pulso e manto, o lutador usa o peso do próprio rival para empurrá-lo de volta ao fim da fila, longe da briga quente. No mesmo embalo, um par de facas leves avança na frente forçando o inimigo a recolher a guarda antes de acertar o passo. É jeito educado de mandar alguém sair da frente com ferro perto do nariz.
+**Custo e limite:** Movimento lento que exige ler o balanço do corpo inimigo antes do empurrão, aceitando corte rápido ou escudo alto para travar. Afasta o alvo apenas por um tempo; ele volta inteiro depois.
 **Sistema base:** reiatsu
-**Fonte:** lor/set4/04IO008
+**Fonte:** criação do jogo
 
 ## RUN-FEI-conduzir-e-seguir — Conduzir e Seguir
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um toque leve no ombro puxa o aliado para trás da cortina de fumaça e bambu, salvando o pelego antes que a espada rival encontre carne. A mesma passada harmoniosa prepara na mão do mestre um dueto perfeito de lâminas prestes a partir para nova investida. Em Ionia, recuar bem ensaiado costuma doer mais no inimigo do que avançar sem juízo.
-**Custo e limite:** Manobra rápida que pode falhar se o rival abater o companheiro antes da retirada completar. Salva um alvo por vez e obriga a repor a presença dele na arena depois, cobrando tempo e ritmo de reiatsu.
+**Efeito narrativo:** Um empurrão firme no ombro esconde o companheiro atrás da neblina de bambu, tirando a pele do alcance da espada adversária. A mesma volta de quadril já deixa na palma um par de lâminas finas prontas para a investida seguinte. Em Ionia, recuar no tempo certo costuma custar mais caro ao inimigo do que correr às cegas.
+**Custo e limite:** Saída rápida que falha se o rival derrubar o aliado antes do puxão fechar. Protege uma cabeça por vez e obriga a trazer o sujeito de volta à roda mais tarde, gastando ritmo de reiatsu.
 **Sistema base:** reiatsu
-**Fonte:** lor/set4/04IO011
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sombras-do-passado — Sombras do Passado
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Todos os combatentes do lado ioniano viram fumaça escura num estalo seco e recuam para a retaguarda, mas suas silhuetas ficam cravadas no mesmo lugar feitas de sombra sólida. As cópias avançam com a mesma postura e o mesmo corte, embora rachem em pó cinza ao fim do ataque. O inimigo golpeia o ar frio enquanto os donos verdadeiros já respiram em segurança.
-**Custo e limite:** Ritmo rápido que ainda pode ser travado por contra-feitiço antes da troca fechar. Retira todos os aliados reais de uma vez, deixando apenas réplicas descartáveis que não seguram defesa longa.
+**Efeito narrativo:** Todos os aliados no pátio somem em nuvem cinza num estalo e recuam em segurança para a retaguarda, mas seus moldes continuam cravados no tabuado feitos de bruma sólida. As cópias avançam repetindo o passo e o corte, porém se desmancham em poeira logo ao fim do ataque. O inimigo rasga ar vazio enquanto os donos verdadeiros já limpam a lâmina.
+**Custo e limite:** Troca rápida que ainda pode ser barrada por anulação antes de o grupo recuar. Puxa todo mundo real de uma vez e deixa no lugar só bonecos descartáveis que não aguentam defesa comprida.
 **Sistema base:** reiatsu
-**Fonte:** lor/set4/04IO012
+**Fonte:** criação do jogo
 
 ## RUN-FEI-epifania-constelada — Epifania Constelada
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O observador de Targon ergue os olhos para uma chuva súbita de pontos prateados que redesenha as trilhas do céu diante da montanha. A visão chama uma presença das estrelas e, se outro ente celeste já vigiar o terreno, apaga quase todas as táticas comuns da mochila para encher a mente com relances puros do infinito estelar. Cada sopro cheira a ar gelado de pico acima das nuvens.
-**Custo e limite:** Clareza súbita sem margem para interferência no meio do olhar para cima. A troca é drástica e irreversível naquele duelo: abandonar planos mundanos para apostar apenas nas constelações cobra mana alto e coragem cega.
+**Efeito narrativo:** O vigia ergue o queixo para um risco de estrelas claras que desenha trilhas novas sobre a serra alta. A leitura atrai uma criatura celeste e, se outro enviado das nuvens já rondar o pátio, varre quase todas as tralhas comuns da mochila para encher a cabeça com sinais crus do firmamento. Cada ar puxado tem gosto de altitude e gelo fino.
+**Custo e limite:** Clareza súbita sem margem para corte rival durante o olhar para cima. A troca não tem volta no mesmo duelo: largar planos terrenos para apostar só nas estrelas cobra mana pesado e teimosia.
 **Sistema base:** mana
-**Fonte:** lor/set4/04MT006
+**Fonte:** criação do jogo
 
 ## RUN-FEI-estrondar-terreno — Estrondar Terreno 
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O conjurador crava os punhos na encosta de pedra de Targon e solta um estalo seco que corre por baixo das botas inimigas. O piso sobe num solavanco bruto, entortando o equilíbrio do alvo e deixando-o tonto fora da linha de choque; quando algum monumento ancestral já ergueu raízes ali perto, a rocha racha em ondas ainda mais duras contra o corpo derrubado.
-**Custo e limite:** Ritmo rápido que deixa espaço para salto ou bloqueio antes da onda alcançar os tornozelos. Custa mana de peso tectônico e só libera o estouro extra onde o campo já recebeu um marco de pedra firme.
+**Efeito narrativo:** O lançador bate os punhos na laje da encosta e manda um tranco surdo por baixo das botas inimigas. A pedra levanta num solavanco bruto, tirando o rumo do alvo e largando o sujeito zonzo longe do choque; quando algum marco antigo já fincou base por perto, o piso abre em rachaduras que castigam quem já tombou.
+**Custo e limite:** Disparo rápido que ainda deixa pular ou firmar escudo antes de o tremor pegar os tornozelos. Cobra mana pesado e só acerta a pancada extra onde já existe pedra antiga plantada no chão.
 **Sistema base:** mana
-**Fonte:** lor/set4/04MT007
+**Fonte:** criação do jogo
 
 ## RUN-FEI-convocacao-do-destino — Convocação do Destino
 `sistema: mana · escola: Ordem Solari · estágio: 4 · rank: A · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um pilar de luz dourada fura as nuvens do cume e cai direto sobre o estandarte do aliado que ainda aguarda na reserva. Os ombros se alargam, o aço ganha brilho ofuscante e o guerreiro absorve um vigor desmedido capaz de partir escudos comuns quando finalmente entrar em combate. É promessa gravada no horizonte de Targon para quem soube esperar sua hora.
-**Custo e limite:** Consagração súbita que envolve o escolhido sem margem para o rival cortar o feixe de luz. Consome quase todo o fôlego solar disponível e só amadurece depois que o aliado marcado pisa no choque principal.
+**Efeito narrativo:** Um feixe grosso de luz clara rasga as nuvens do pico e desce direto sobre o aliado que ainda espera na fila de trás. Os ombros engrossam, o ferro acende sem fumaça e o combatente junta vigor demais até para rachar escudo grosso quando finalmente cruzar a linha. É aposta alta deixada para quem aguenta esperar a hora.
+**Custo e limite:** Consagração súbita que fecha no alvo sem deixar o rival cortar o facho. Come quase toda a reserva solar e só rende resultado de verdade depois que o marcado entra na briga principal.
 **Sistema base:** mana
-**Fonte:** lor/set4/04MT012
+**Fonte:** criação do jogo
 
 ## RUN-FEI-alinhamento-celeste — Alinhamento Celeste
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Por um instante breve, o fio da alvorada e o manto da noite se tocam num anel prateado acima da escarpa. Se for o primeiro gesto sob o sol nascente, o céu entrega uma técnica própria do anoitecer lunari; se o véu escuro já tiver descido, o reverso acontece e surge um rito quente da aurora solari. A montanha nunca separa por completo os dois irmãos celestes.
-**Custo e limite:** Troca súbita que dispara sem chance de interrupção rival. Pede mana equilibrado entre luz e sombra; sem abrir ou fechar o ciclo com outra ação celeste antes, o anel gira sem trazer dádiva nova.
+**Efeito narrativo:** Num instante curto, a primeira claridade do dia e o véu escuro da noite se encostam num aro prateado acima do penhasco. Se for o gesto que abre a manhã, o céu entrega uma técnica fria do círculo da lua; se a noite já desceu, vira do avesso e cai um rito quente da irmandade do sol. Os dois lados da serra nunca largam a mesma balança.
+**Custo e limite:** Troca súbita feita sem espaço para o rival atrapalhar a rotação. Cobra mana dosado entre dia e noite; sem uma ação anterior puxando o pêndulo, o aro gira à toa sem entregar nada.
 **Sistema base:** mana
-**Fonte:** lor/set4/04MT015
+**Fonte:** criação do jogo
 
 ## RUN-FEI-mimica — Mímica
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um espelho fino de fumaça rubra gira nos dedos da espiã noxiana, copiando com perfeição gestual o último truque, ordem ou feitiço que acabou de passar diante dos olhos dela. A réplica brilhante surge pronta para ser lançada antes que a fumaça suma, devolvendo ao adversário a própria estratégia com um sorriso torto da Rosa Negra. Quem mostra a carta duas vezes entrega o pescoço.
-**Custo e limite:** Cópia súbita que nasce na manga sem dar tempo de censura inimiga. Cobra ferro negro bem mais leve quando a fama brutal do bando já pesa na praça, mas a ilusão copiada se desmancha se não for usada logo em seguida.
+**Efeito narrativo:** Uma lâmina fina de vapor tinto roda nos dedos da espiã e copia no ato o último truque, ordem ou feitiço que cruzou o pátio. A imitação acende pronta para uso antes de a fumaça sumir, devolvendo a receita do rival com a ironia seca da Rosa Negra. Quem mostra o mesmo golpe duas vezes entrega o pescoço.
+**Custo e limite:** Cópia súbita que nasce da manga sem dar tempo de travar. Cobra ferro negro bem mais manso quando a fama brutal do bando já pesa na rua, mas derrete se não sair logo da mão.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04NX001
+**Fonte:** criação do jogo
 
 ## RUN-FEI-palavras-sussurradas — Palavras Sussurradas
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Duas sombras de capuz escuro encostam junto à coluna do pátio, trocam meia dúzia de sílabas quase inaudíveis e deslizam cartas lacradas em cera vermelha para o bolso do capitão. A conversa rápida traz duas ideias frescas, rotas de fuga ou ordens escondidas para virar a escaramuça em silêncio. Em Noxus, fofoca bem comprada mata tanto quanto alabarda.
-**Custo e limite:** Troca súbita de recados que corre rápido demais para ser interceptada no meio da fumaça. Consome fôlego modesto se o bando já espalhou reputação pesada nas arenas; sem nome temido na rua, o suborno sai bem mais caro.
+**Efeito narrativo:** Dois sujeitos encapuzados encostam na coluna da travessa, soltam meia dúzia de sílabas rentes à pedra e escorregam bilhetes lacrados para o bolso do chefe. A conversa rápida traz duas ideias quentes, beco de saída ou ordem escondida para virar a briga sem berro. Em Noxus, boato bem pago corta fundo igual lança.
+**Custo e limite:** Troca súbita de cartas que corre rápido demais para alguém pescar no meio da fumaça. Pede fôlego modesto se o bando já espalhou medo nas arenas; sem nome ruim na praça, a língua alheia sai salgada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04NX002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sigilo-de-malicia — Sigilo de Malícia
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma marca carmesim em forma de espinho acende na testa ou no peito do alvo e aperta como ferro em brasa sem precisar tocar a armadura. A pontada fina atravessa couraça comum para beliscar tanto o combatente da frente quanto o abrigo protegido atrás da linha. É aviso curto e malicioso da corte subterrânea de Noxus.
-**Custo e limite:** Disparo rápido que ainda permite cura veloz ou película protetora antes da marca fechar. Cobra esforço bem menor quando o terror do bando já corre de boca em boca, mas entrega impacto seco, incapaz de derrubar sozinho um gigante inteiro.
+**Efeito narrativo:** Um desenho vermelho de espinho acende na testa ou no peito do alvo e belisca feito ponta em brasa mesmo por cima da malha. A picada fina passa por armadura comum para incomodar tanto o brigão da frente quanto o abrigo protegido lá atrás. É lembrança curta da ralé subterrânea de Noxus.
+**Custo e limite:** Lance rápido que ainda deixa tempo de cura leve ou película protetora antes de o sinal fechar. Pesa bem menos quando o pavor do bando já anda nas tavernas, mas sozinho não derruba bruto inteiro.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04NX003
+**Fonte:** criação do jogo
 
 ## RUN-FEI-lamina-espinhosa — Lâmina Espinhosa
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Gavinhas de aço escurecido se enrolam ao longo do gume de um aliado, transformando a espada comum numa serra de pontas vermelhas cheirando a ferrugem quente. O braço sente um peso firme que encorpa a estocada e rasga couro e malha com mais ferocidade durante o avanço imediato. É ferraria suja feita para arrancar vantagem curta na pancadaria.
-**Custo e limite:** Encantamento súbito que reveste o metal sem dar brecha para o rival aparar o começo do efeito. Gasta ferro negro seco e perde o brilho assim que o embate esfria, deixando apenas marcas rasas na lâmina.
+**Efeito narrativo:** Gavinhas de metal escuro sobem pelo gume do aliado e viram uma serra de dentes vermelhos cheirando a forja úmida. O pulso sente o tranco extra que encorpa a estocada e rasga couro e argola com gosto durante o próximo avanço. É serviço bruto de ferreiro feito para arrancar vantagem curta na pancada.
+**Custo e limite:** Encantamento súbito que veste o aço sem deixar o rival cortar o início. Come ferro negro seco e apaga logo que a poeira baixa, largando só riscos rasos ao longo da folha.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04NX009
+**Fonte:** criação do jogo
 
 ## RUN-FEI-negocios-sangrentos — Negócios Sangrentos
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Dois dedos batem sobre o selo de cera escarlate e o guerreiro mais forte do lado noxiano dá um passo curto à frente para cobrar uma dívida antiga a ferro frio. A estocada cruza direta contra o inimigo escolhido sem cerimônia nem arena marcada, resolvendo a pendência antes que o resto da fila entenda quem pagou a conta. O sangue no paralelepípedo assina o recibo.
-**Custo e limite:** Execução rápida que ainda deixa espaço para escudo ou retirada antes do ferro alcançar o pescoço. Exige ao menos um combatente de força bruta comprovada no pátio; tropas leves não conseguem honrar o contrato.
+**Efeito narrativo:** Dois dedos batem no selo vermelho e o guerreiro mais parrudo do bando dá um passo curto para cobrar dívida velha no ferro frio. A estocada vai direto no inimigo escolhido sem cerimônia nem roda formada, fechando a conta antes de o resto da rua entender quem pagou. O respingo na pedra serve de recibo.
+**Custo e limite:** Golpe rápido que ainda aceita escudo ou passo atrás antes do ferro chegar ao queixo. Precisa de ao menos um brigão de peso comprovado no pátio; gente miúda não dá conta do contrato.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04NX015
+**Fonte:** criação do jogo
 
 ## RUN-FEI-a-uniao-faz-a-forca — A União Faz a Força
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um toque grave de tambor de guerra faz o portão da guarnição ranger e despejar no pátio dois saqueadores blindados marchando ombro a ombro. As botas batem juntas no chão empoeirado enquanto os machados gêmeos empurram a linha adiante com a teimosia disciplinada da legião. Quanto mais deles avançam juntos, mais pesado fica o tranco de cada fileira.
-**Custo e limite:** Convocação lenta que entrega o som dos tambores cedo demais e dá tempo ao rival de erguer barricada ou magia em área. Drena bastante ferro negro da reserva e ocupa espaço amplo na frente de batalha.
+**Efeito narrativo:** Três pancadas graves de tambor fazem o portão ranger e despejam na arena dois saqueadores de chapa grossa andando lado a lado. As botas socam juntas o barro seco enquanto os machados duplos empurram a linha com teimosia de quartel. Quanto mais pares chegam no mesmo ritmo, mais pesado vira o encontrão.
+**Custo e limite:** Chamado lento que entrega o barulho do tambor cedo demais e deixa o rival armar barricada ou magia larga. Puxa bom tanto de ferro negro e pede frente aberta no pátio para caber a dupla.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set4/04NX017
+**Fonte:** criação do jogo
 
 ## RUN-FEI-giratempo — Giratempo
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O inventor lança uma granada de latão e engrenagens soltas que quica rindo no chão com um assobio metálico antes de estourar em faíscas azuladas. Um eco rápido de relógio desdobra o choque em duas beliscadas curtas: uma no alvo à frente e outra num segundo combatente ou no abrigo inimigo ali atrás. O cheiro de graxa queimada fica girando no ar enquanto os estilhaços esfriam.
-**Custo e limite:** Arremesso rápido que permite desviar ou anular o estalo antes da mola soltar a carga. Exige descartar alguma peça ou plano sobressalente da bolsa para acionar o detonador e machuca só de raspão alvos encouraçados.
+**Efeito narrativo:** O mecânico arremessa uma bolinha de latão com corda enrolada que quica duas vezes chiando até cuspir faíscas azuis. O tranco se divide em dois beliscões curtos: um pega o rival da frente e o segundo salta no companheiro de trás ou no abrigo da guarnição. Fica cheiro de óleo quente no ar enquanto a chapa esfria.
+**Custo e limite:** Tiro rápido que ainda deixa desviar ou apagar o pavio antes de a mola soltar o dente. Pede largar uma bugiganga ou rascunho que sobrava na bolsa e mal belisca quem veste couraça grossa.
 **Sistema base:** alquimia
-**Fonte:** lor/set4/04PZ003
+**Fonte:** criação do jogo
 
 ## RUN-FEI-artimanha-temporal — Artimanha Temporal
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um monóculo de cristal rachado pisca um brilho azul enquanto o artífice gira a coroa de um relógio de bolso gasto no polegar. Três ecos curtos da própria cena aparecem projetados em fumaça fina, deixando escolher qual passo próximo vem melhor antes de puxar o trunfo correspondente para a mão. É malícia de oficina que dá sempre a impressão de que o dono já sabia da emboscada.
-**Custo e limite:** Previsão de passo súbita que resolve a leitura sem deixar o oponente embaralhar os planos. Não altera golpes já desferidos nem dobra o corpo contra ferimentos; apenas cobra fluido alquímico para ajustar o próximo lance.
+**Efeito narrativo:** O artífice ajusta uma lente trincada no olho e roda o parafuso de um cronômetro velho preso no colete. Três esboços miúdos do passo seguinte sobem em fumaça fina, deixando escolher qual caminho serve melhor antes de puxar a ferramenta certa da mochila. Quem assiste de fora jura que o sujeito já tinha ensaiado aquela briga na véspera.
+**Custo e limite:** Leitura súbita feita antes de o oponente embaralhar o pátio. Não apaga soco já dado nem tapa rasgo aberto na carne; apenas gasta óleo alquímico para acertar o próximo movimento.
 **Sistema base:** alquimia
-**Fonte:** lor/set4/04PZ007
+**Fonte:** criação do jogo
 
 ## RUN-FEI-cronologias-simultaneas — Cronologias Simultâneas
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Engrenagens translúcidas se sobrepõem como engates de relógio gigantesco acima da oficina, projetando três moldes possíveis toda vez que um novo aliado pisa no pátio. Ao acionar a alavanca principal, o engenheiro escolhe qual versão descompassada toma o lugar real do combatente, mantendo o mesmo peso mas trocando armadura, ferramenta e truques. O zumbido contínuo confunde qualquer batedor desatento.
-**Custo e limite:** Preparo lento porque exige calibrar as três projeções antes da primeira troca entrar em cena, deixando a guarda aberta no início. A transformação vale apenas para o primeiro reforço que entra a cada rodada.
+**Efeito narrativo:** Rodas dentadas de vidro fumado giram acima do convés e abrem três projetos diferentes toda vez que um reforço novo pisa no pátio. O operador puxa a alavanca e escolhe qual versão troca o uniforme do recruta, mantendo o mesmo peso de corpo mas virando escudo, arma e truque. O zumbido baixo embaralha o olho de qualquer vigia cansado.
+**Custo e limite:** Regulagem lenta que pede acertar os três eixos antes de entrar o primeiro reforço, deixando o lado aberto no começo. A troca serve apenas para o primeiro aliado que chegar a cada nova leva.
 **Sistema base:** alquimia
-**Fonte:** lor/set4/04PZ010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-jogada-anunciada — Jogada Anunciada
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Com um bastão brilhante apoiado no ombro, o batedor aponta para o horizonte e traça no ar a silhueta exata de uma convergente de ecos de relógio que virá logo adiante. A marca deixa um recurso imediato já pronto na palma da mão enquanto prepara a reserva para o grande ataque sincronizado que pode virar o confronto mais tarde. É bravata de beco apoiada por boa matemática de oficina.
-**Custo e limite:** Sinalização súbita sem margem para o rival borrar o desenho no ar. Não causa dano nenhum na hora em que é traçada e depende de a luta durar o suficiente para o plano anunciado finalmente aparecer.
+**Efeito narrativo:** Apoiando o bastão de medição no ombro, o batedor desenha no ar o trajeto exato de uma salva de relógios que vai cair lá na frente. O sinal já bota uma peça miúda na palma e deixa o compartimento pronto para o comboio de engenhocas capaz de virar a luta mais adiante. É fanfarronice de cais, mas com conta bem fechada.
+**Custo e limite:** Marcação súbita sem margem para o rival apagar o risco. Não fere ninguém na hora em que nasce e depende de a briga render tempo bastante para o ataque combinado chegar.
 **Sistema base:** alquimia
-**Fonte:** lor/set4/04PZ011
+**Fonte:** criação do jogo
 
 ## RUN-FEI-pico-de-producao — Pico de Produção
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Todas as válvulas da caldeira abrem juntas com um urro de vapor branco e a esteira da fábrica dispara peças quentes até esgotar o último frasco de reagente. De dentro da fumaça saem torretas automáticas e autômatos de latão, em tamanho e quantidade proporcionais a toda a carga despejada no forno. O pátio inteiro vira uma oficina barulhenta cheia de canos apontados para a frente.
-**Custo e limite:** Operação lenta que obriga o inventor a ficar atrás do painel enquanto o vapor enche os tubos, sem reserva sobrando depois para se defender. Um único ataque em área pode derrubar várias torretas ainda frias.
+**Efeito narrativo:** Todas as torneiras abrem juntas com um urro de vapor branco e a calha despeja peças incandescentes até secar o último vidro da bancada. Do fumo grosso brotam torretas miúdas e bonecos de latão na medida exata do caldo queimado no forno. Em segundos, o convés inteiro vira estaleiro barulhento com cano virado para o inimigo.
+**Custo e limite:** Montagem lenta que prende o artífice atrás da válvula enquanto a pressão sobe, sobrando quase nada na bolsa para segurar o revide depois. Um só golpe largo derruba várias peças ainda quentes.
 **Sistema base:** alquimia
-**Fonte:** lor/set4/04PZ014
+**Fonte:** criação do jogo
 
 ## RUN-FEI-gloriosa-evolucao — Gloriosa Evolução
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um feixe verde-azulado desce das cúpulas de ferro e cobre cada combatente do bando com fios de metal líquido que substituem tecido gasto por juntas de precisão. Todos passam a trabalhar como máquinas integradas, acumulando força a cada novo protótipo ativado e encurtando o esforço exigido por cada peça ou truque futuro. O ar vibra com o mesmo compasso frio de pistão e aço.
-**Custo e limite:** Transformação lenta e grandiosa que drena quase toda a reserva alquímica de uma vez e deixa o inventor totalmente indefeso durante o ajuste final. Não cura ferimentos antigos nem substitui o valor de segurar o terreno até a mudança engrenar.
+**Efeito narrativo:** Um arco esverdeado cai do teto de ferro e banha cada aliado com filetes de metal líquido que trocam couro gasto por dobradiças justas. O bando inteiro passa a se mexer como peça única de máquina, ganhando peso a cada engenhoca nova ligada e baixando o custo de toda gambiarra seguinte. O pátio bate no mesmo passo seco de pistão.
+**Custo e limite:** Obra lenta e custosa que suga quase toda a reserva alquímica numa pancada só e larga o inventor sem defesa durante o último aperto. Não fecha ferida antiga nem segura a linha até as juntas engatarem.
 **Sistema base:** alquimia
-**Fonte:** lor/set4/04PZ017
+**Fonte:** criação do jogo
 
 ## RUN-FEI-peso-do-julgamento — Peso do Julgamento
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um obelisco dourado emerge da areia com o peso simbólico de uma balança de tribunal antigo e desce seco sobre o ombro do réu apontado. Soldados comuns e feras menores quase viram poeira sob o esmagamento solar, enquanto guerreiros endurecidos por ascensão ou glória suportam a queda com apenas um tranco amargo no peito. As dunas em volta ficam compactadas como mármore.
-**Custo e limite:** Execução lenta que mostra a sombra da pedra descendo antes do impacto, dando chance para defesa ou fuga lateral. Cobra mana concentrado e rende muito menos contra comandantes resistentes ao fogo do sol.
+**Efeito narrativo:** Um bloco de pedra dourada salta da areia feito peso de balança velha e desaba direto nas costas do alvo apontado. Peões comuns e bichos menores viram farelo sob o esmagamento seco, enquanto veteranos de casca grossa aguentam a pancada com um gemido amargo e joelho tremendo. O piso em volta fica liso feito cimento batido.
+**Custo e limite:** Queda lenta que estica a sombra da pedra antes do tranco, deixando espaço para escudo alto ou passo lateral. Exige mana firme e morde pouco quem já carrega resistência forte ao calor do sol.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ataque-sifao — Ataque Sifão
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O guerreiro shurimane ergue a lança cerimonial carregada de luz âmbar e desfere um golpe certeiro no alvo à sua frente. Se a estocada derrubar o inimigo em meio às dunas, um vento quente sobe do corpo vencido e alimenta todos os campeões do bando, encorpando pele, pulso e autoridade mesmo à distância. Cada vitória vira oferenda solar para o próximo embate.
-**Custo e limite:** Preparo lento que pede mira limpa e dá ao oponente a chance de afastar o alvo antes do bote. Sem abater de verdade o inimigo golpeado, o sifão não puxa energia alguma para o restante dos aliados.
+**Efeito narrativo:** O guerreiro ergue a haste de bronze acesa em calor âmbar e fura o peito do oponente bem à sua frente. Quando o golpe derruba de verdade o alvo na areia, um vento quente sobe do tombado e engorda o pulso e a coragem de todos os líderes do bando, mesmo os que estão longe dali. Cada tombo paga combustível para a próxima parada.
+**Custo e limite:** Avanço lento que exige pontaria limpa e deixa o rival afastar o marcado antes da estocada. Se o inimigo sair de pé da pancada, o vento não recolhe fôlego algum para os aliados.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH016
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ritual-de-dominancia — Ritual de Dominância
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O sacerdote crava um cajado de cobre na areia quente e exige um preço imediato: ou a vida de um servo fiel ao lado ou o estilhaço de uma pedra de reserva solar no chão. Em troca, uma rajada pesada de ar ardente varre toda a fileira adversária, sufocando o fôlego dos inimigos e enfraquecendo seus braços até a borda da exaustão. É domínio frio cobrado em suor ou sangue.
-**Custo e limite:** Ritmo rápido que deixa espaço para contra-feitiço interromper a queda da força. Exige aceitar de verdade o sacrifício de um aliado ou de parte da própria fonte de mana; sem oferta, o vento seco não obedece.
+**Efeito narrativo:** O sacerdote bate o bastão de cobre no cascalho quente e cobra pedágio imediato: entrega um servo leal ou parte uma pedra de reserva solar no chão. Em troca, um vento seco de fornalha raspa a linha inimiga inteira, roubando o ar do peito e amolecendo o braço dos adversários. É lei dura cobrada em suor ou vida.
+**Custo e limite:** Rito rápido que ainda aceita anulação antes de o vento pesar nos ombros rivais. Sem pagar de fato o preço, seja um aliado real ou pedaço da reserva de mana, a rajada não levanta do chão.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH018
+**Fonte:** criação do jogo
 
 ## RUN-FEI-alteracao-temporal — Alteração Temporal
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 4 · rank: A · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um aro de areia dourada gira devagar em volta de um aliado, travando a poeira no ar em pura estase dourada. Caso o próximo golpe tente derrubar o protegido, a ampulheta invisível estoura num brilho limpo, estancando todo o estrago e devolvendo o guerreiro inteiro à postura de combate como se a ferida tivesse se perdido entre os grãos. É o refúgio de quem escuta o relógio do deserto.
-**Custo e limite:** Selo súbito que envolve o alvo sem chance de corte inimigo na hora da marca. Consome grande parcela de mana e dispara apenas uma única vez para segurar um golpe fatal; sobreviver à queda exige refazer o preparo do zero.
+**Efeito narrativo:** Um círculo de areia clara roda devagar ao redor do aliado, segurando o pó parado feito vitrine de relojoaria. Se o próximo baque vier para derrubar o protegido, a casca invisível quebra num clarão seco, anula o estrago inteiro e devolve o sujeito firme na guarda, como se o corte tivesse sumido entre os grãos. É seguro de quem conhece o compasso das dunas.
+**Custo e limite:** Proteção súbita que fecha sem dar chance de corte rival durante o selo. Come boa porção de mana e dispara uma única vez contra golpe fatal; escapar vivo de novo exige armar tudo do zero.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH030
+**Fonte:** criação do jogo
 
 ## RUN-FEI-futuro-promissor — Futuro Promissor
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O arquiteto de Shurima projeta duas lentes de bronze polido sobre um monumento erguido no meio das dunas, duplicando a promessa gravada em suas runas solares. Quando a contagem de vento e areia finalmente encerra naquela estrutura, o marco despeja seu despertar em dobro, liberando reforços ou bênçãos multiplicadas de uma só vez. As pedras cantam em uníssono sob o calor do meio-dia.
-**Custo e limite:** Cerimônia lenta que depende de o monumento continuar inteiro até o fim da contagem, expondo o local a sabotagens ou picaretas inimigas. Fora de um terreno com marcos antigos ativos, o feitiço desperdiça toda a preparação.
+**Efeito narrativo:** O mestre de obra de Shurima apoia duas lentes de latão diante de um monumento cravado na areia, dobrando o aviso riscado na pedra. Quando o tempo de sol e vento fecha naquela peça, o marco despeja sua entrega duas vezes seguidas, largando reforço ou bênção repetida de uma sentada só. As lajes zumbem juntas sob o calor forte.
+**Custo e limite:** Cerimônia lenta que depende de o monumento ficar de pé até o relógio virar, convidando picareta e sabotagem rival. Sem marco antigo ativo no terreno, todo o preparo vai direto pro lixo.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH031
+**Fonte:** criação do jogo
 
 ## RUN-FEI-dia-do-pagamento — Dia do Pagamento
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um punhado de moedas de ouro gasto bate na palma do mercenário shurimane, comprando no ato um favor curto ou atalho sujo da feira do deserto. Na troca direta, o beneficiado recebe uma vantagem imediata — mais peso no corte, casco reforçado ou escudo rápido — escolhida de acordo com a pressa da emboscada. No bazar das dunas, tudo tem preço se o ouro cantar alto.
-**Custo e limite:** Acerto súbito que muda o jeito da briga antes do rival perceber o suborno. As vantagens compradas são passageiras e custam nova rodada de energia se o bando quiser segurar o ritmo depois da primeira troca.
+**Efeito narrativo:** Um punhado de cobre gasto cai na palma do batedor e compra na hora um favor rápido ou malandragem de feira do deserto. Na troca direta, o favorecido leva um empurrão curto: mais força na faca, couro mais duro ou escudo de palmo, conforme a pressa do aperto. No mercado de duna, quem paga bem escolhe até a cor do atalho.
+**Custo e limite:** Negócio súbito que vira a briga antes de o oponente cheirar o suborno. Os favores somem depressa e pedem nova rodada de mana caso o bando queira esticar a vantagem.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH035
+**Fonte:** criação do jogo
 
 ## RUN-FEI-terra-desfiada — Terra Desfiada
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Fissuras compridas correm pelo arenito sob o comando do geomante e erguem dois redemoinhos baixos de cascalho solto que escorregam para frente buscando inimigos desprevenidos. Quando alguém pisa perto da fenda aberta, o monte de areia cede e expõe a guarda inteira, enquanto o tremor ainda traz um plano fresco da retaguarda para o conjurador. O solo nunca fica quieto no deserto aberto.
-**Custo e limite:** Abertura súbita que racha o piso sem brecha para o rival segurar a areia. As armadilhas de pedra se desmancham facilmente sob ventanias ou após marcar a primeira vítima, pedindo leitura atenta para não desperdiçar espaço.
+**Efeito narrativo:** Trincas compridas riscam o chão duro e levantam dois montinhos de pedra miúda que deslizam pela areia esperando passo bobo. Quando alguém pisa perto da fenda, o cascalho cede debaixo da bota, abre a guarda inteira e o tremor ainda sopra um plano novo direto para a mão do lançador. Em chão seco, até o terreno dá rasteira.
+**Custo e limite:** Rasgo súbito que parte o piso sem deixar o inimigo segurar o barro. As covas desfazem fácil com ventania ou depois de derrubar a primeira vítima, pedindo olho atento antes de soltar.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH037
+**Fonte:** criação do jogo
 
 ## RUN-FEI-areias-oscilantes — Areias Oscilantes
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um redemoinho dourado engole o pé da duna e cospe estilhaços de arenito afiado direto no alvo escolhido enquanto uma nuvem densa de poeira traz outro recurso oculto sob o chão. O chão se move como água grossa, arrastando o inimigo para fora do equilíbrio ao mesmo tempo em que abre espaço para um novo avanço. O calor e o pó entram na boca e atrapalham até o grito de defesa.
-**Custo e limite:** Ritmo lento que exige bater o cajado na duna e deixar a onda correr, abrindo espaço para o alvo saltar para pedra firme. Cobra fôlego solar considerável e rende pouco sobre plataformas lisas longe da areia solta.
+**Efeito narrativo:** Um funil dourado engole a crista da duna e cospe lascas de arenito direto no alvo enquanto a poeira levanta outro achado escondido sob o chão. A areia vira caldo grosso, arrancando a base do rival ao mesmo tempo em que abre corredor para novo avanço. Grão quente entra no nariz e corta até o berro de alerta.
+**Custo e limite:** Ação lenta que obriga a fincar o cajado na duna até a onda pegar embalo, deixando o alvo correr para pedra dura. Gasta fôlego solar pesado e mal funciona sobre convés ou laje lisa.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH043
+**Fonte:** criação do jogo
 
 ## RUN-FEI-exaustao — Exaustão
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O sol do meio-dia parece dobrar sobre as costas do adversário quando um sopro quente desce do horizonte sem fazer sombra. O braço que segura o machado pesa como chumbo, a respiração encurta num chiado seco e toda a guarda fica aberta para o primeiro companheiro que decidir avançar. Até o mais teimoso sente a vista escurecer sob o bafo do deserto.
-**Custo e limite:** Impacto súbito de calor que castiga o oponente sem deixar janela para procurar água ou sombra. O cansaço duro dura só até a poeira da rodada assentar e perde efeito contra quem já luta em ritmo lento ou recuado.
+**Efeito narrativo:** Parece que o meio-dia inteiro sentou no cangote do rival quando uma rajada quente desce limpa sem desenhar sombra. O braço do machado pesa feito âncora, a garganta seca num assobio curto e a guarda arreia para o primeiro aliado que avançar. Até cabra velha vê estrela escura depois desse abafão.
+**Custo e limite:** Sopro súbito de calor que pesa no inimigo sem tempo para buscar cantil ou tenda. O molejo duro dura pouco e rende menos contra quem já briga recuado em passo cadenciado.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH045
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ritual-de-negacao — Ritual de Negação
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Num gesto seco com a palma aberta, o mago despedaça uma pedra de mana ou sacrifica um aliado próximo para erguer uma cortina de areia silenciosa que abafa todas as magias adversárias voando naquele instante. Faíscas, raios e maldições morrem juntos no ar, reduzidos a pó fino que escorre pelos dedos. É silêncio absoluto comprado caro no meio da tempestade.
-**Custo e limite:** Ritmo rápido que ainda pode ser respondido com novo encantamento caso o rival tenha fôlego sobrando. Obriga a quebrar uma fonte real de mana ou imolar um companheiro de carne e osso; cancelar só feitiços fracos raramente paga o prejuízo.
+**Efeito narrativo:** De palma aberta, o mago trinca uma pedra de mana ou entrega um companheiro ao lado para erguer um muro mudo de areia que engole todos os feitiços adversários no ar. Faísca, raio e praga somem juntos e viram pó morno caindo entre os dedos. Silêncio caro, mas salva o barco no meio da borrasca.
+**Custo e limite:** Resposta rápida que ainda pode levar outro feitiço na sequência se o rival guardar fôlego. Obriga a quebrar fonte real de mana ou sacrificar aliado vivo; apagar só truque fraco não compensa a conta.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH059
+**Fonte:** criação do jogo
 
 ## RUN-FEI-tempo-engarrafado — Tempo Engarrafado
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O guardião do relógio destrava a rolha de um frasco de vidro grosso cheio de areia dourada em suspensão. Ao virar a ampola sobre a mesa, ecos adiantados mostram três caminhos próximos antes de o pó quente escorrer direto para as fendas de um monumento antigo, apressando sua contagem com um clique metálico. Um cheiro seco de bronze aquecido acompanha o avanço das engrenagens.
-**Custo e limite:** Gesto súbito que lê o terreno e acelera a estrutura antes que qualquer rival consiga impedir. Cobra mana moderado e rende pouco quando não existe monumento ativo esperando para acordar no mesmo campo.
+**Efeito narrativo:** O vigia saca a rolha de uma garrafa grossa cheia de grãos claros boiando sem cair. Ao inclinar o gargalo, três cenários curtos riscam o ar antes de o pó escorrer pelas rachaduras de um marco antigo, empurrando sua contagem para a frente com estalo de engrenagem. Sobe cheiro seco de bronze esquentado ao sol.
+**Custo e limite:** Gesto súbito que lê o campo e acelera a pedra antes de qualquer interferência. Cobra mana leve e serve de quase nada quando não existe monumento ativo no pátio esperando para abrir.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH066
+**Fonte:** criação do jogo
 
 ## RUN-FEI-predador-desumano — Predador Desumano
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um rosnado baixo rasga o calor da duna enquanto o aliado ganha ombros tensos, garras prontas e olhar fixo num único alvo marcado. Do outro lado, uma mancha rubra de poeira expõe as costas do inimigo apontado, impedindo qualquer cobertura discreta quando o predador soltar a corrida. É caçada de crocodilo do deserto: cheiro de couro velho e presa cercada.
-**Custo e limite:** Sinal súbito que escolhe presa e caçador sem brecha para fuga imediata. Só dura até o cair daquela investida e perde a vantagem se o rival tiver escudo para aparar o salto direto.
+**Efeito narrativo:** Um ronco grave sai debaixo do calor e o aliado estufa o peito, crava os dedos e trava o olho num único desgraçado apontado. Na mesma hora, uma nuvem vermelha marca as costas do inimigo, acabando com qualquer chance de se esconder atrás de barril quando o salto partir. É caçada de boca aberta: couro velho e presa cercada.
+**Custo e limite:** Sinal súbito que escolhe caçador e alvo sem brecha para escape rápido. Vale só até o fim daquela investida e perde o dente se o rival tiver escudo firme para segurar a trombada.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH069
+**Fonte:** criação do jogo
 
 ## RUN-FEI-indigno — Indigno
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O disco no topo de uma torre de arenito acende um foco branco quase cego e julga a postura do adversário sem dizer uma palavra. Quem não carrega reserva suficiente ou firmeza para encarar o sol imperial é atravessado por um raio dourado que queima armadura e coragem até apagar a figura da linha de combate. O silêncio quente depois do feixe lembra tribunal sem apelação.
-**Custo e limite:** Ação lenta porque exige que o foco do sol carregue sobre o chão, deixando o alvo livre para tentar se esquivar ou gastar proteção antes do veredito. Falha em cheio contra combatentes bem preparados que ainda guardam fôlego cheio.
+**Efeito narrativo:** O disco lá no alto de uma coluna de barro dispara um risco branco de arder a vista e pesa a coragem do oponente sem abrir a boca. Quem anda com fôlego curto ou postura torta toma um facho dourado que torra chapa e vontade até tirar a figura da briga. O silêncio quente depois parece sala de juiz de porto.
+**Custo e limite:** Golpe lento porque obriga o feixe a esquentar sobre o piso, deixando o marcado correr ou erguer proteção antes da pancada. Bate seco em vazio contra quem chega descansado e de reserva cheia.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH070
+**Fonte:** criação do jogo
 
 ## RUN-FEI-decreto-do-imperador — Decreto do Imperador
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A voz do soberano desce das colunas reconstruídas de Shurima como bronze batido e a areia solta do pátio se ergue em fileiras inteiras de soldados dourados. Lança em riste, elmo de chacal ou falcão e passos sem medo avançam juntos na direção da muralha inimiga como se todo o deserto obedecesse a um único dedo levantado. Poeira fina cobre o sol enquanto a falange fecha o cerco.
-**Custo e limite:** Proclamação lenta que anuncia a marcha antes dos guerreiros firmarem os escudos, dando margem para magias de varredura derrubarem a formação inteira. Drena grande volume de mana e os sentinelas de areia desmancham após a primeira investida.
+**Efeito narrativo:** A voz do comandante cai das colunas erguidas de Shurima feito gongo de latão e o chão solto levanta filas inteiras de guerreiros dourados. Lança reta, viseira de bronze liso e passo firme marcham juntos sobre a muralha inimiga como se a duna toda obedecesse ao mesmo apito. A poeira fecha o sol enquanto a fileira encurta o espaço.
+**Custo e limite:** Ordem lenta que anuncia a marcha antes de os escudos travarem, dando tempo para uma varredura derrubar o pelotão inteiro. Suga grande fatia de mana e os bonecos de areia se desfazem após o primeiro choque.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH075
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ampulheta-ancestral — Ampulheta Ancestral
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O ar congela ao redor de um aliado em perigo e a areia sobe em espiral até trancá-lo dentro de uma estátua lisa de estase dourada. Enquanto a casca cristalina permanece de pé no pátio, flechas, raios e maldições deslizam sem tocar quem está guardado ali dentro; passado o aperto, a estátua racha e devolve o combatente pronto outra vez. Parece pausa de relógio em meio ao incêndio.
-**Custo e limite:** Fechamento rápido que ainda permite ao inimigo tentar abater o alvo antes do casulo endurecer. Tira o aliado do combate enquanto a cápsula espera o momento de abrir, deixando um espaço vazio na defesa naquele intervalo.
+**Efeito narrativo:** O vento para ao redor do companheiro em apuro e a areia sobe girando até trancar o corpo inteiro numa estátua lisa de âmbar claro. Enquanto a casca aguenta firme, flecha, faísca e praga escorrem sem riscar quem espera lá dentro; passado o susto, o casco racha e devolve o marujo pronto outra vez. É folga de relógio no meio do incêndio.
+**Custo e limite:** Fecho rápido que ainda deixa o inimigo tentar abater o alvo antes de o vidro endurecer. Tira o aliado do combate enquanto dura o abrigo, deixando um buraco aberto na guarda nesse pedaço.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH076
+**Fonte:** criação do jogo
 
 ## RUN-FEI-areias-videntes — Areias Videntes
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O batedor sopra um punhado de areia prateada contra os olhos do rival enquanto o vento desenha no chão o rastro provável do próximo lance. A poeira fina arde na vista, entorta o balanço do braço inimigo e já entrega ao conjurador a leitura antecipada do passo seguinte. É truque simples de caravana para enganar ladrão no meio da neblina seca.
-**Custo e limite:** Sopro súbito que atrapalha a mira adversária sem deixar espaço para corte prévio. O efeito ofuscante cede rápido junto com a brisa e apenas diminui a força da estocada sem impedir bloqueio ou manobra evasiva.
+**Efeito narrativo:** O guia sopra um punhado de areia fina nos olhos do rival enquanto a brisa risca no chão o rumo provável do próximo golpe. A poeira arde na vista, entorta o balanço do braço inimigo e já avisa ao lançador onde a bota alheia vai pisar. Truque velho de tropeiro para despistar ladrão na estrada seca.
+**Custo e limite:** Sopro súbito que estraga a mira adversária sem deixar brecha para corte antes. Passa junto com a ventania e só reduz a força da estocada, sem travar defesa ou corrida.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH079
+**Fonte:** criação do jogo
 
 ## RUN-FEI-convocacao-do-bando — Convocação do Bando
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Três batidas secas na rocha quente atravessam as galerias debaixo das dunas e trazem um sussurro áspero de garras arrastando cascalho. Um predador subterrâneo já separado recua para o alto da reserva, pronto para emboscar logo adiante, enquanto outras duas feras menores da mesma ninhada respondem ao chamado e ficam prontas para entrar no bote. Até a areia solta vibra sob os pés de quem escuta.
-**Custo e limite:** Chamado súbito que move a ninhada sem brecha para interrupção rival. Obriga a devolver um aliado da mão para preparar o terreno no topo da reserva e depende de outras criaturas furtivas para tirar proveito do coro.
+**Efeito narrativo:** Três socos secos na pedra quente ecoam pelas tocas fundas e trazem um chiado grosso de garras raspando cascalho. Um predador já separado sobe para o alto da reserva, pronto para saltar na hora boa, enquanto dois filhotes da mesma toca respondem ao chamado e aguardam a vez de entrar no bolo. Até a poeira fina pula embaixo da bota.
+**Custo e limite:** Aviso súbito que desloca a ninhada sem chance de interrupção. Obriga a devolver um aliado da mão para o alto da reserva e precisa de outros bichos quietos para o coro valer o custo.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH080
+**Fonte:** criação do jogo
 
 ## RUN-FEI-caminho-ruinoso — Caminho Ruinoso
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Fendas estreitas salpicadas de cinza escura seguem os rastros de alguém já tombado no deserto e soltam uma labareda seca direto no refúgio do oponente. O rastro amargo revela atalhos enterrados entre ossos e ruínas, trazendo ainda um plano fresco para a mão do conjurador. É trilha de quem aprendeu a caminhar onde a morte já limpou a passagem.
-**Custo e limite:** Avanço lento que exibe a fumaça rasteira antes de atingir o posto rival, permitindo reforço ou cura na barreira. A queimadura mais dura depende de o conjurador já ter derrubado algum combatente antes durante a peleja.
+**Efeito narrativo:** Rachaduras estreitas cheias de cinza seguem o rastro de quem já tombou na areia e sopram uma baforada seca direto no abrigo rival. A trilha revela desvios escondidos entre ossos e muros partidos, trazendo ainda um plano fresco para a mão do lançador. Estrada ruim de andar, boa para quem aprendeu a aproveitar o caminho aberto.
+**Custo e limite:** Avanço lento que exibe o fio de fumaça antes de lamber o posto adversário, deixando tempo para remendo ou cura na barreira. A queimadura forte só aparece se alguém já caiu antes na briga.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH082
+**Fonte:** criação do jogo
 
 ## RUN-FEI-pressagio-voraz — Presságio Voraz
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um estalo quase imperceptível na pupila do vidente congela o reflexo das dunas por meia batida de coração. Sem gastar quase nenhum esforço, três possibilidades próximas ganham forma no ar seco para que o bando decida o melhor passo antes de o próximo recurso aparecer. É instinto afiado de quem ouve o deserto estalar antes do desmoronamento.
-**Custo e limite:** Previsão súbita e barata que acontece sem dar chance para o rival travar o olhar. Não causa golpe nem levanta defesa imediata: apenas orienta a escolha da próxima ação sem entregar nada extra na mesma hora.
+**Efeito narrativo:** Um piscar curto do vidente trava o brilho da duna por meio suspiro. Quase sem gastar fôlego, três caminhos próximos tomam forma no ar quente para o bando escolher o passo melhor antes de puxar o próximo recurso. É mania de quem escuta o barranco ranger antes de a encosta descer.
+**Custo e limite:** Leitura súbita e barata que fecha antes de qualquer tentativa de travar o olhar. Não tira sangue nem ergue parede: apenas acerta a escolha da próxima jogada sem entregar bônus imediato.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH083
+**Fonte:** criação do jogo
 
 ## RUN-FEI-chegou-a-hora — Chegou A Hora
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um sino de latão rachado toca no alto da torre de areia e faz todos os ponteiros escondidos em volta da ruína travarem num único estalo sonoro. Ao sinal do toque, peças táticas e reforços adiantados que aguardavam fora do campo saltam para a frente ao mesmo tempo, enchendo o pátio com aço e poeira dourada. A espera demorou, mas a hora bateu sem atraso.
-**Custo e limite:** Disparo súbito que despeja o chamado no instante exato sem janela para censura inimiga. Cobra reserva alta de mana e exige já ter acumulado preparo e marcos ativos; fora do ponto certo, o sino soa vazio.
+**Efeito narrativo:** Um sino de cobre trincado toca no alto da torre seca e trava num único estalo todos os ponteiros escondidos nos muros partidos. Ao eco da pancada, reforços e truques que esperavam fora da roda pulam juntos para o pátio entre aço e poeira clara. A demora valeu: quando o sino chama, ninguém chega atrasado.
+**Custo e limite:** Chamado súbito que solta tudo no instante exato sem janela para o rival travar. Suga reserva pesada de mana e pede marcos e preparos já ativos; fora da hora certa, o sino bate oco.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH092
+**Fonte:** criação do jogo
 
 ## RUN-FEI-pedra-esculpida — Pedra Esculpida
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Com um giro rápido do punho, o escultor levanta placas de arenito claro em volta dos braços e ombros do aliado, engrossando tanto a defesa quanto o soco. Quando algum monumento antigo já firmou pedra no mesmo campo, as placas se fundem com runas douradas e multiplicam ainda mais o peso do golpe. O pó mineral gruda na pele suada como luva de batalha feita sob medida.
-**Custo e limite:** Modelagem súbita que envolve o combatente sem dar tempo de quebrar o barro antes do choque. As placas secam e racham ao fim da rodada, e sem nenhum marco erguido na área a armadura sai fina e modesta.
+**Efeito narrativo:** Num giro curto de punho, o pedreiro ergue cascas de rocha clara sobre ombros e antebraços do aliado, engrossando defesa e pancada de uma vez. Quando um marco antigo já plantou raiz por perto, as placas se soldam com sulcos dourados e pesam ainda mais no soco. O pó mineral gruda na pele suada feito gibão feito na medida.
+**Custo e limite:** Moldagem súbita que fecha no corpo antes de alguém partir o barro. As cascas secam e racham quando o choque esfria, e sem monumento ativo no chão a cobertura sai fina e discreta.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH093
+**Fonte:** criação do jogo
 
 ## RUN-FEI-surja — Surja!
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A ponta da lança bate duas vezes nas lajes rachadas e o pó amarelo obedece num sopro seco, moldando um guerreiro de areia erguido em posição de carga. O soldado traz escudo largo e olhar sem cansaço, pronto para correr direto contra o flanco adversário antes de voltar a ser duna. O ar quente cheira a pedra assada no forno do meio-dia.
-**Custo e limite:** Ergue-se de modo súbito sem deixar o rival cortar o chamado no meio da areia. Consome mana leve e entrega um lutador passageiro que desfaz sozinho após a primeira investida ou defesa firme.
+**Efeito narrativo:** O cabo da lança bate duas vezes nas lajes trincadas e a areia levanta num sopro seco, virando um guerreiro de barro já em posição de corrida. O soldado segura escudo largo e não conhece cansaço, avançando reto contra o lado rival antes de virar montinho outra vez. Sobe cheiro de forno quente sob sol de meio-dia.
+**Custo e limite:** Erguimento súbito sem chance de o inimigo cortar o chamado no meio do pó. Cobra mana enxuto e traz apenas um braço de passagem, que escorre de volta para o chão depois do primeiro encontrão.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH099
+**Fonte:** criação do jogo
 
 ## RUN-FEI-preparacao-cautelosa — Preparação Cautelosa
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O erudito do oásis recolhe três pergaminhos espalhados pela brisa, espreita o rastro do próximo passo à frente e guarda uma cópia dobrada de um truque da bolsa bem no fundo da reserva. Cada movimento parece lento para quem só busca pancadaria, mas garante combustível firme caso a luta se estenda até o entardecer. Disciplina fria vence muita pressa quente.
-**Custo e limite:** Organização súbita feita sem chance de corte inimigo enquanto a mira se ajusta. Não fortalece o braço nem atinge nenhum adversário agora; exige mana limpo apenas para garantir mais fôlego adiante.
+**Efeito narrativo:** O velho escriba junta três folhas soltas na brisa, espreita o rastro da próxima parada e dobra uma cópia de um truque da sacola bem no fundo da reserva. Quem só gosta de braçada acha devagar, mas isso segura o combustível caso a briga espiche até a noite cair. Cabeça fria sempre bate pressa de bêbado.
+**Custo e limite:** Arranjo súbito feito sem abrir brecha para sabotagem enquanto olha o rastro. Não fortalece braço nem fere rival agora; gasta mana limpo somente para garantir fôlego mais na frente.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH100
+**Fonte:** criação do jogo
 
 ## RUN-FEI-fogo-espiritual — Fogo Espiritual
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 4 · rank: A · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um manto circular de chamas pálidas em tom turquesa acende sob toda a linha inimiga, sem queimar couro ou tecido mas pesando de forma sufocante sobre cada músculo. Os adversários perdem força nas estocadas durante toda a troca enquanto a brasa silenciosa continua correndo até chamuscar todo mundo ao encerrar o embate. O calor parece frio na ponta da língua.
-**Custo e limite:** Varredura súbita que toma o terreno inteiro antes que o oponente possa recuar os soldados. Consome mana quase por completo de uma só vez e falha em derrubar de imediato inimigos grandes que aguentam a queimação final.
+**Efeito narrativo:** Um aro de chamas pálidas acende por baixo de toda a fila inimiga, sem sapecar couro nem capa mas pesando feito chumbo em cada músculo. Os adversários batem mais frouxo durante o choque inteiro enquanto o calor frio rói aos poucos até queimar todo mundo no fecho da peleja. Dá um gosto azedo na ponta da língua.
+**Custo e limite:** Varredura súbita que cobre o pátio antes de o oponente recuar os pés. Come quase toda a reserva de mana numa sentada e não derruba logo de cara gigantes que aguentam a queimação até o fim.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH106
+**Fonte:** criação do jogo
 
 ## RUN-FEI-gloria-dos-ascendentes — Glória dos Ascendentes
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um clarão solar rasga o céu como o despertar de um disco de ouro enterrado há eras, banhando cada guerreiro ascendente da tropa em armadura polida e presença de colosso. As vozes ganham eco metálico, as armas dobram de brilho e toda a fila aliada marcha com a certeza de quem acabou de receber a coroa do deserto. Até os estandartes rasgados parecem novos sob a claridade.
-**Custo e limite:** Consagração lenta que ilumina todo o campo enquanto sobe, abrindo brecha para o rival interromper ou eliminar o alvo principal antes da subida fechar. Sem campeões ascendentes presentes ou ligados ao bando, o feitiço não acorda ninguém.
+**Efeito narrativo:** Um feixe quente parte as nuvens como tampa de baú antigo e veste cada campeão solar da tropa em armadura polida de cair o queixo. As vozes ganham eco de gongo, os ferros acendem e toda a linha avança como quem herdou a praça inteira do deserto. Até bandeira rasgada fica com cara nova sob a luz.
+**Custo e limite:** Abençoar lento que ilumina o campo inteiro enquanto sobe, deixando o inimigo mirar o líder antes de o banho fechar. Sem guerreiro solar ligado ao bando, o clarão sobe à toa e não acorda ninguém.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH107
+**Fonte:** criação do jogo
 
 ## RUN-FEI-lamina-bumerangue — Lâmina Bumerangue
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O guerreiro arremessa sua arma em arco largo que corta primeiro o inimigo mais fraco da fila, ricocheteia numa curva raspando a areia e volta para rasgar o mais forte na volta. O zunido metálico atravessa o pátio inteiro em duas passagens rápidas, espalhando poeira e gritos sem exigir que o lançador perca o pé da linha. A empunhadura retorna quente direto na palma calejada.
-**Custo e limite:** Arremesso lento que precisa de ângulo limpo e deixa espaço para o rival retirar um dos alvos do arco ou erguer barreira antes do segundo toque. Exige um aliado de boa força no campo para imprimir peso à curva.
+**Efeito narrativo:** O combatente gira o braço e lança o ferro numa curva larga que corta primeiro o rival mais franzino da fila, raspa a areia e volta direto para ferir o mais parrudo no retorno. O zunido cruza o pátio em duas passadas limpas levantando pó e berro sem tirar o lançador do lugar. A empunhadura cai quente de volta na mão calejada.
+**Custo e limite:** Arremesso lento que cobra espaço livre e deixa margem para puxar um dos alvos fora da curva ou levantar escudo antes do retorno. Pede braço forte no chão para dar peso ao giro.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH108
+**Fonte:** criação do jogo
 
 ## RUN-FEI-areia-movedica — Areia Movediça
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O chão debaixo das botas do adversário amolece de uma vez e suga até a canela num abraço grosso e sufocante que rouba equilíbrio, impulso e qualquer truque especial de salto ou armadura. O inimigo fica lento, vulnerável e incapaz de usar brilho ou agilidade até se arrastar de volta para terra firme. O som de cascalho engolindo couro ecoa baixo no pátio.
-**Custo e limite:** Armadilha súbita que prende o rival no passo sem tempo de anular o afundamento. A lama seca dura só durante o confronto imediato e não causa ferimento direto por si mesma.
+**Efeito narrativo:** O piso embaixo do inimigo amolece de repente e prende até a canela num barro seco que rouba impulso, salto e qualquer graça especial de armadura. O sujeito fica pesado, exposto e sem jeito de usar agilidade ou brilho até se arrastar para terra dura. Só se ouve o ranger da areia engolindo a sola da bota.
+**Custo e limite:** Armadilha súbita que trava a pisada sem dar chance de cortar o afundamento. A lama seca dura apenas durante aquele embate e não abre corte nenhum por conta própria.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH109
+**Fonte:** criação do jogo
 
 ## RUN-FEI-tecepedras — Tecepedras
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O artesão desliza o dedo no chão poeirento e três pequenos moldes de monumentos antigos brotam diante dos olhos como maquetes feitas de arenito brilhante. Ele escolhe a construção que melhor serve ao aperto da hora e fecha a palma, trazendo a planta pronta para ser erguida na arena seguinte. É ofício antigo de quem conversa com pedras antes de mover a montanha.
-**Custo e limite:** Preparo súbito sem abertura para interrupção no meio do desenho. Entrega apenas o molde pronto para uso futuro, ainda cobrando todo o mana e espaço de terreno necessários para erguer a estrutura real depois.
+**Efeito narrativo:** O artesão risca o pó com a ponta do dedo e três miniaturas de marcos antigos sobem feito peças de xadrez de arenito brilhante. Escolhe a obra que casa melhor com o aperto e fecha a mão, trazendo a planta pronta para subir no pátio adiante. Coisa de quem aprendeu a moldar pedra antes de quebrar rochedo.
+**Custo e limite:** Preparo súbito sem abertura para interrupção no meio do risco. Entrega somente a planta dobrada para uso próximo, ainda cobrando todo o mana e chão livre para levantar a construção real depois.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH110
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ira-do-deserto — Ira do Deserto
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma rajada ocre levanta a duna inteira e cospe dois guerreiros de areia dourada já alinhados na frente, enquanto o sopro quente endurece o aço e a postura de todos os sentinelas do mesmo tipo espalhados pelo bando. Escudos brilham com aresta cortante e lanças apontam firmes sob o sol alto. O vento grita como trombeta de guerra velha no meio do cânion.
-**Custo e limite:** Execução lenta que telegrafa a formação enquanto a tempestade junta pó no chão, expondo a tropa a varreduras rápidas. Os novos combatentes ainda são efêmeros e se desmancham em poeira logo após cumprir sua investida.
+**Efeito narrativo:** Uma lufada ocre levanta o topo da duna e deixa dois sentinelas de areia já perfilados na frente, enquanto o calor endurece o bronze e a guarda de todos os irmãos do mesmo molde no bando. Escudos acendem na borda e as pontas apontam juntas sob o sol seco. O vento urra no cânion feito trombeta rachada.
+**Custo e limite:** Execução lenta que entrega a posição enquanto a poeira se junta no chão, convidando varredura rápida. Os dois guerreiros chegam com prazo curto e desabam em grãos depois do primeiro bote.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH114
+**Fonte:** criação do jogo
 
 ## RUN-FEI-areias-despertas — Areias Despertas
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O deserto ronca bem baixo e um leão enorme feito de arenito compactado irrompe da duna num salto pesado, soltando pedregulhos pelo dorso e poeira amarela pelos dentes. A fera avança com fúria de avalanche para atropelar a defesa inimiga, mas só dura o fôlego de um choque antes de voltar a escorrer como cascalho solto. Quem tenta segurá-la na mão paga caro.
-**Custo e limite:** Despertar lento que exige tempo para erguer o corpo de pedra acima do solo, deixando margem para o rival preparar bloqueio ou armadilha. A criatura desaba em areia comum assim que fecha o primeiro ataque.
+**Efeito narrativo:** O chão ronca fundo e um bicho enorme de arenito socado rompe a duna num pulo bruto, cuspindo pedrinhas pelo lombo e pó amarelo entre as presas. A criatura corre feito enxurrada seca para amassar a linha inimiga, mas só dura um choque antes de desmanchar de volta em cascalho solto. Tentar segurar no peito sai caro.
+**Custo e limite:** Chamado lento que pede fôlego para levantar a massa de pedra acima da areia, dando tempo para o rival armar bloqueio ou laço. O bicho desmorona inteiro mal completa a primeira investida.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH118
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ricochete — Ricochete
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A arma em cruz rasga o ar num zumbido irritante e salta cinco vezes de um alvo para o próximo, quicando entre elmos, escudos e vigas do refúgio inimigo ao acaso. Cada beliscão parece pequeno sozinho, mas a sequência barulhenta desgasta guardas fracas, estoura barreiras finas e deixa todo mundo cobrindo o rosto no meio da poeira. O metal canta fino a cada batida.
-**Custo e limite:** Ritmo lento que exige mira inicial limpa e abre janela para cura ou proteção antes que todos os saltos encerrem. Os desvios não obedecem vontade fixa: inimigos encouraçados absorvem boa parte dos toques sem cair.
+**Efeito narrativo:** O ferro em cruz sai zunindo baixo e bate cinco vezes de um lado para o outro, pulando entre elmos, tábuas e pilares do posto rival sem dono certo. Cada toque parece raso sozinho, mas o repique irritante mói guardas frágeis, quebra proteção fina e deixa todo mundo abaixando a cabeça na poeira. A lâmina canta fino a cada estalo.
+**Custo e limite:** Lance lento que exige mira aberta na saída e dá tempo para cura ou escudo antes dos cinco saltos fecharem. Como os desvios escolhem ao acaso, gente encouraçada absorve boa parte sem tombar.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH119
+**Fonte:** criação do jogo
 
 ## RUN-FEI-possibilidades-imaginadas — Possibilidades Imaginadas
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O estudioso bate dois discos de cobre e enxerga o monumento à frente vibrar entre duas escolhas claras: gerar uma cópia passageira de si mesmo na bolsa ou apressar sua contagem interna até mais perto do despertar. Ele gira a chave conforme o vento da luta, mantendo a ruína sempre um passo adiantada sobre a reação inimiga. O eco metálico ressoa baixo entre as colunas.
-**Custo e limite:** Decisão súbita que resolve o ajuste sem chance de sabotagem rival no momento da escolha. Sem nenhum marco construído no terreno para ecoar a batida, o feitiço desperdiça mana inteiro sem trazer retorno algum.
+**Efeito narrativo:** O curioso bate dois pratos de cobre e vê o monumento ali adiante oscilar entre duas saídas claras: soltar uma cópia rápida na sacola ou empurrar a própria contagem até mais perto de acordar. Ele gira a chave conforme o cheiro da briga, mantendo o muro velho um passo à frente do adversário. O som seco ainda vibra nas colunas.
+**Custo e limite:** Ajuste súbito feito sem chance de sabotagem durante a escolha. Sem marco erguido no pátio para devolver a batida, o mana escorre inteiro pelos dedos sem render nadica.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH120
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ritual-de-chamado — Ritual de Chamado
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O invocador risca um sigilo largo no arenito e paga o pedágio com frieza: sacrifica um servo ao alcance ou parte ao meio uma pedra viva de mana para abrir o rastro dourado. Do brilho que sobe direto da rachadura, o chamado puxa um campeão de peso para fora da espera e o coloca à disposição do bando. É barganha dura com as areias antigas de Shurima.
-**Custo e limite:** Cerimônia lenta que deixa o conjurador de joelhos junto à pedra enquanto o rival pode reagir ou cortar o rito. Não tem força de ataque nem escudo próprio; perder um aliado ou fonte de energia pesa fundo se o reforço atrasar.
+**Efeito narrativo:** O invocador risca um arco largo no arenito e paga sem tremer: entrega um servo por perto ou parte ao meio uma pedra de mana viva para abrir o rastro dourado. Da luz que brota da rachadura sai um comandante de peso tirado direto da espera, pronto para assumir o convés. É negócio duro no calor velho de Shurima.
+**Custo e limite:** Cerimônia lenta que deixa o operador de joelhos junto à pedra enquanto o inimigo pode interromper ou atacar. Não machuca nem defende ninguém sozinho; perder aliado ou mana dói fundo se o reforço atrasar.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH121
+**Fonte:** criação do jogo
 
 ## RUN-FEI-golpe-de-arpeu — Golpe de Arpéu
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O gancho de ferro dispara num assovio agudo, crava na coluna alta e puxa o combatente num pêndulo veloz direto contra o inimigo escolhido. A bota e o aço chegam juntos no embalo da corda esticada, derrubando a guarda surpresa enquanto o cabo já recolhe num estalo limpo para longe da retaliação. Em ruelas estreitas de bazar, esse voo torto vira o duelo inteiro.
-**Custo e limite:** Execução lenta porque pede ponto firme para ancorar o gancho antes do salto, dando chance ao alvo de cortar o trajeto ou se afastar. Cobra fôlego bem menor quando o bando já se fortaleceu antes na mesma cena.
+**Efeito narrativo:** O gancho de ferro voa chiando, agarra a viga alta e arremessa o combatente em balanço rápido direto contra o oponente marcado. Bota e lâmina chegam juntas no tranco da corda esticada, derrubando a guarda surpresa enquanto o cabo já recolhe seco para longe do troco. Em beco apertado de feira, um salto torto desses resolve metade da briga.
+**Custo e limite:** Ação lenta porque exige achar ponto firme para cravar o ferro antes de pular, deixando o alvo escapar ou cortar o fio. Cobra bem menos fôlego quando o bando já se reforçou antes na cena.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH131
+**Fonte:** criação do jogo
 
 ## RUN-FEI-a-penitencia — A Penitência
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um tiro curto da pistola relicária de Shurima acende um clarão branco quente sobre o ombro do aliado, engrossando golpe e resistência num piscar firme. Quando um campeão já despertou toda a própria força ao lado, a arma devolve ainda um segundo eco de luz que empurra a lança através da guarda inimiga com força de atropelo. O ar fica com cheiro de incenso limpo e pedra quente.
-**Custo e limite:** Disparo súbito que alcança o parceiro sem deixar espaço para negação inimiga. O aumento de vigor some junto da rodada e o segundo impulso só nasce quando um líder veterano já está presente para sustentar o brilho.
+**Efeito narrativo:** Um estampido seco da pistola antiga de Shurima acende um clarão branco no ombro do aliado, engrossando corte e resistência num piscar. Se um líder já tiver acordado toda a própria força ao lado, o cano devolve ainda um segundo eco luminoso que fura a guarda inimiga feito aríete. Sobe cheiro de incenso limpo e pedra assada.
+**Custo e limite:** Disparo súbito que atinge o companheiro sem abrir brecha para negação adversária. O ganho de fôlego evapora quando a troca esfria e o segundo clarão só nasce perto de capitão veterano pronto.
 **Sistema base:** mana
-**Fonte:** lor/set4/04SH138
+**Fonte:** criação do jogo
 
 ## RUN-FEI-refugio-da-ovelha — Refúgio da Ovelha
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um arco de luz prateada desce sobre o combatente mais castigado do grupo, erguendo ao redor dele um anel silencioso que empurra a Névoa Negra para longe. Lâminas, flechas e maldições batem nesse círculo pálido e resvalam como chuva fria até o fim da troca.
-**Custo e limite:** O rito lento pede respiração firme sob cerco aberto, pois qualquer inimigo percebe o foco antes de a luz fechar. Custa um fardo pesado da energia amaldiçoada e segura apenas o corpo mais ferido, deixando o resto da linha exposto.
+**Efeito narrativo:** Um aro branco de luz fria desce sobre o marujo mais arrebentado do bando e afasta a bruma verde em volta dele como giz riscado no tabuado. Ferro, flecha e praga batem naquela borda quieta e escorregam feito garoa salgada até a briga acalmar.
+**Custo e limite:** Rito lento que cobra fôlego calmo no meio do aperto, pois qualquer inimigo vê o foco acendendo antes do círculo fechar. Pesa fundo na energia amaldiçoada e cobre só o mais ferido, deixando o resto da linha de cara pro vento.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set4/04SI001
+**Fonte:** criação do jogo
 
 ## RUN-FEI-jornada-espiritual — Jornada Espiritual
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Dentes pálidos de lobo fecham-se no fio vital do alvo e o partem num estalo gelado, apenas para a mão alva da ovelha puxá-lo de volta à respiração no instante seguinte. A carne retorna limpa de feitiços, venenos e marcas alheias, ainda tonta pelo cheiro de túmulo.
-**Custo e limite:** Por correr em ritmo rápido, ainda dá margem para o adversário responder com contrafeitiço ou esquiva antes do corte. Gasta reserva severa das sombras e apaga tanto bênçãos quanto feridas antigas, podendo arruinar um preparo aliado se cair na hora errada.
+**Efeito narrativo:** Garras de bruma agarrada puxam o fio de vida do alvo num tranco frio e quase apagam a chama, só para uma boia clara de sal devolvê-lo ao ar no instante seguinte. A carne volta limpa de praga, peçonha e marca alheia, mas ainda tonta e com gosto de água salobra.
+**Custo e limite:** Por correr rápido, ainda deixa o rival responder com contrafeitiço ou desvio antes do puxão. Gasta boa reserva amaldiçoada e limpa tanto maldição quanto reforço amigo, podendo melar um preparo inteiro se errar a hora.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set4/04SI002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-escuridao-adentro — Escuridão Adentro
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma máscara cinzenta encobre o rosto de quem conjura e puxa o crepúsculo para cima do terreno, como vela soprada antes da hora. O conjurador colhe uma pista ou truque novo do breu enquanto desperta o segredo noturno de um companheiro já à espreita.
-**Custo e limite:** A virada súbita acontece num piscar de olhos, sem abrir brecha para interrupção inimiga. Consome um sopro enxuto da maldição, mas só revela o efeito noturno completo quando a cena já caiu em descompasso ou após outra manobra recente.
+**Efeito narrativo:** Um pano cinzento cobre o rosto de quem conjura e empurra o anoitecer por cima do cais feito vela soprada em porão. O operador pescando pistas do breu puxa um truque novo ao mesmo tempo em que desperta a manha noturna de um aliado já escondido.
+**Custo e limite:** Virada súbita feita num piscar, sem brecha para o rival cortar o véu. Cobra um gole enxuto de maldição, mas só entrega a manha completa depois que a luta já entrou em descompasso ou após outra manobra seguida.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set4/04SI011
+**Fonte:** criação do jogo
 
 ## RUN-FEI-cancao-das-ilhas — Canção das Ilhas
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um canto arrastado de lamúria atravessa o ar úmido com cheiro de algas podres e envolve um aliado em névoa verde-azulada. O corpo tocado mete medo nos fracos, morde fundo para sugar vigor do rival e devolvê-lo à própria linha, mas começa a esfarelar em fiapos frios.
-**Custo e limite:** O murmúrio súbito cola no aliado antes que qualquer defesa reaja ao som. A cobrança é cruel: cobra energia amaldiçoada e condena o abençoado a desfazer-se em fumaça logo após o golpe ou no cair da refrega.
+**Efeito narrativo:** Um assovio arrastado atravessa a neblina com cheiro de lodo velho e embrulha um companheiro em vapor esverdeado. O sujeito mete medo em marujo fraco e morde fundo para roubar fôlego do rival pro próprio lado, só que começa a desfazer em fiapo molhado.
+**Custo e limite:** Canto súbito que gruda no aliado antes de qualquer defesa bloquear o som. A conta pesa: drena energia amaldiçoada e condena o abençoado a virar fumaça logo após a mordida ou quando o choque termina.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set4/04SI017
+**Fonte:** criação do jogo
 
 ## RUN-FEI-desespero — Desespero
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A névoa de luto enrosca-se nos pulsos do alvo e o arrasta à força para cravar um golpe brutal contra o ponto mais fraco do próprio bando do conjurador. Antes que o atacante recue a lâmina, garras espectrais o estraçalham no meio da poeira.
-**Custo e limite:** Exige ritmo lento e sangue frio de quem aceita sangrar para limpar o convés. Drena bastante reserva das sombras e deixa a retaguarda quebrada se o golpe sofrido derrubar o que sustentava a defesa.
+**Efeito narrativo:** Fios de bruma fria prendem os pulsos do alvo e o puxam à força para descarregar uma pancada bruta no ponto mais frágil do bando de quem lançou o feitiço. Antes de o inimigo recolher o braço, garras cinzentas o estraçalham no meio da poeira.
+**Custo e limite:** Pede calma lenta e estômago duro para aguentar um rombo próprio visando limpar a proa. Come bastante energia amaldiçoada e quebra a retaguarda inteira se o golpe recebido derrubar o último apoio.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set4/04SI029
+**Fonte:** criação do jogo
 
 ## RUN-FEI-nevoa-fulminante — Névoa Fulminante
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Duas línguas esverdeadas de bruma saem rasgando o chão até se enrolar no peito de dois inimigos distintos ao mesmo tempo. A pele deles murcha sob frio de cripta enquanto o calor roubado escorre de volta para quem comanda a nuvem.
-**Custo e limite:** Pelo passo lento, denuncia o avanço da neblina antes de tocar o alvo e deixa o flanco aberto se o rival bloquear ou recuar. Pesa forte na energia amaldiçoada e perde o fôlego inteiro caso os dois oponentes se abriguem atrás de proteção mágica.
+**Efeito narrativo:** Dois fios espessos de fumaça fria rastejam pelo convés até fechar no peito de dois inimigos ao mesmo tempo. A pele deles encolhe sob frio de porão enquanto o calor arrancado escorre de volta para o dono da nuvem.
+**Custo e limite:** Pelo passo lento, denuncia o caminho da bruma antes de encostar e larga o flanco aberto se o rival erguer bloqueio ou recuar. Pesa forte na energia amaldiçoada e perde o fôlego inteiro caso os dois alvos estejam atrás de proteção mágica.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set4/04SI056
+**Fonte:** criação do jogo
 
 ## RUN-FEI-minimorfo — Minimorfo
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um estalo cor-de-rosa com cheiro de doce e musgo encolhe o colosso inimigo num piscar de olhos, trocando armadura, feitiços e fúria por um bichinho peludo de patas curtas e olhar atordoado. O antigo terror agora só abana as orelhas e solta um guincho irritado.
-**Custo e limite:** Súbito e sem aviso, não dá chance de contra-ataque nem de desvio por escudo mágico comum. Consome boa fatia do mana da clareira e, ainda que corte poderes antigos, deixa de pé uma criatura teimosa que ainda sabe morder.
+**Efeito narrativo:** Um estalo furta-cor com cheiro de figo maduro encolhe o brutamonte inimigo num piscar, trocando couraça, bruxaria e berro por um sagui felpudo de orelha caída e cara de bobo. O terror da rua agora só pia alto e esfrega o focinho.
+**Custo e limite:** Súbito e sem recado, não abre brecha para esquiva nem escudo comum barrar o truque. Consome boa fatia de mana da mata e, mesmo cortando forças antigas, deixa solto um bichinho irritado que ainda belisca.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC001
+**Fonte:** criação do jogo
 
 ## RUN-FEI-tentaculos-sorrateiros — Tentáculos Sorrateiros
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Pontas finas de tentáculos lilases esgueiram-se por frestas do assoalho, fazem cócegas no punho distraído e puxam para longe a ferramenta ou amuleto mais barato à mão. A peça some em borbulhas antes que o dono consiga fechar os dedos.
-**Custo e limite:** A travessura corre em ritmo rápido e pode ser aparada se alguém notar o chão mexer a tempo. Pede pouco mana e nunca arranca o recurso mais caro do adversário, apenas desmonta truques miúdos de apoio.
+**Efeito narrativo:** Pontinhas de tentáculo lilás espiam pelas rachaduras do assoalho, fazem cócegas no pulso distraído e puxam para baixo a ferramenta ou amuleto mais barato à mão. A peça some em borbulha antes que o dono feche os dedos.
+**Custo e limite:** Travessura rápida que pode ser esmagada na bota se alguém notar as tábuas tremerem cedo. Pede pouco mana e nunca arranca o item mais valioso do oponente, apenas desmonta apoios miúdos.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC013
+**Fonte:** criação do jogo
 
 ## RUN-FEI-bomba-saltitante — Bomba Saltitante
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um cilindro de latão chiando salta em tábuas, pedras e escudos, cuspindo chispas alaranjadas até escolher se estoura em dobro num único rival ou respinga brasas em dois pontos vizinhos. A fumaça azeda arde nos olhos e arranca risadinha aguda do lançador.
-**Custo e limite:** Arremesso lento que entrega o trajeto pelos quiques ruidosos e permite que o oponente disperse a formação ou reaja ao pavio. Queima mana moderado e rende pouco estrago contra armaduras pesadas bem fechadas.
+**Efeito narrativo:** Uma lata de latão chiando quica em barris, pedras e escudos cuspindo faísca alaranjada até decidir se estoura em dobro num único alvo ou espalha brasas em dois cantos vizinhos. A fumaça de piche e pimenta arde no olho e arranca riso agudo de quem jogou.
+**Custo e limite:** Arremesso lento que entrega o trajeto no barulho dos saltos e deixa o rival espalhar a roda ou chutar o pavio. Queima mana moderado e rende pouco estrago contra armadura grossa bem fechada.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC021
+**Fonte:** criação do jogo
 
 ## RUN-FEI-caminhos-ocultos — Caminhos Ocultos
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Vaga-lumes de tom âmbar desenham trilhas secretas entre raízes e tábuas rachadas, abrindo passagem curta que ninguém da vigília enxerga. O mago desliza o braço pelo vão iluminado e recolhe dois recursos frescos guardados do outro lado.
-**Custo e limite:** A brecha súbita se fecha assim que o conjurador recolhe o achado, sem deixar resposta inimiga. Normalmente cobra bastante mana da mata, aliviando o desgaste apenas quando o usuário já improvisou outras criações mágicas na mesma cena.
+**Efeito narrativo:** Um risco fino de sal branco acende frestas no assoalho e abre um vão estreito que passa despercebido pela vigília. O conjurador enfia o braço ali dentro e puxa dois suprimentos guardados no escuro do porão.
+**Custo e limite:** A brecha súbita se fecha assim que a mão sai, sem deixar brecha para resposta inimiga. Cobra mana pesado quando armada do zero, mas pesa bem menos se quem conjura já improvisa outras bugigangas mágicas na mesma briga.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC026
+**Fonte:** criação do jogo
 
 ## RUN-FEI-troca-de-amuletos — Troca de Amuletos
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Conchas polidas, botões tortos e berloques brilham sobre o pano estendido enquanto um focinho úmido de lontra espia por trás do bolso alheio. Da barganha salta ou a criaturinha travessa pronta para aprontar, ou um pergaminho leve escolhido de uma trinca curiosa.
-**Custo e limite:** A barganha súbita resolve na hora, antes que o rival feche a bolsa. Pede pouco mana, mas só oferece feitiços simples e nunca garante o truque exato que a enrascada pede.
+**Efeito narrativo:** Tampinhas, dentes de cação e botões de lata tilintam sobre um caixote úmido enquanto um bicho miúdo de cais espia a barganha. O escambo rende ou a criaturinha travessa pronta para aprontar no convés, ou um bilhete de feitiço escolhido entre três opções simples.
+**Custo e limite:** O negócio súbito fecha antes que o rival consiga travar o pano. Gasta pouco mana, só oferece truques miúdos e nunca entrega exatamente a peça que o aperto mais pede.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC040
+**Fonte:** criação do jogo
 
 ## RUN-FEI-shake-de-roxamora — Shake de Roxamora
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um jorro espumoso de fruta roxa banha os ombros de um companheiro magro, enchendo o braço de vigor açucarado e deixando os dentes manchados de violeta. Em um segundo, quem parecia frágil ganha corpo firme para aguentar tranco de frente.
-**Custo e limite:** Gole súbito que não abre janela para corte inimigo antes de o brilho subir à pele. Cobra quase nada de mana, mas a euforia evapora no encerramento da troca e não eleva quem já é maior do que a receita.
+**Efeito narrativo:** Uma caneca grossa de caldo ardido com salmoura e casca de marisco desce pela goela do marujo mais franzino, avermelhando o rosto e estufando o antebraço. Num piscar de olho, quem parecia frágil firma o pé para segurar pancada de frente.
+**Custo e limite:** Gole súbito que não abre fresta para corte inimigo antes de o calor subir à pele. Exige quase nada de mana, mas o vigor seca quando a escaramuça esfria e nem faz diferença em quem já nasceu parrudo.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC042
+**Fonte:** criação do jogo
 
 ## RUN-FEI-cacarecos-preciosos — Cacarecos Preciosos
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O fundo da mochila rasga e despeja engrenagens tortas, frascos rachados, apitos brilhantes e sinos zumbindo por todo o chão do convés. Cada tralha acorda com centelha livre de custo, oferecendo um arsenal maluco e imprevisível para virar o jogo na marra.
-**Custo e limite:** Ritmo lento que exige fôlego largo e esvazia quase toda a reserva de mana numa única sacudida de saco. Quase tudo ali é fugaz e virou cinza assim que a poeira baixa, além de deixar apenas três usos viáveis antes de o caos travar.
+**Efeito narrativo:** O fundo do baú arrebenta e esparrama apitos de lata, garrafas trincadas, anzóis velhos e sinetas estalando por todo o tabuado. Cada tralha acorda carregada de faísca sem gasto extra, oferecendo um monte de improviso maluco para virar o aperto na marra.
+**Custo e limite:** Ritmo lento que pede fôlego largo e raspa quase todo o mana numa única virada de baú. Quase tudo ali vira poeira quando a poeira assenta, e só três peças prestam antes de o resto travar de vez.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC052
+**Fonte:** criação do jogo
 
 ## RUN-FEI-arpao-eletrico — Arpão Elétrico
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um arpão farpado preso a bobinas de cobre dispara com cheiro forte de ozônio e fura a chapa adversária num estalo azulado. O tranco joga o rival contra o parapeito enquanto fagulhas dançam pelos rebites soltos.
-**Custo e limite:** A mira lenta denuncia o carregamento da mola antes do disparo, e quem usa precisa sacrificar uma peça ou recurso da mão para ligar a bateria sem sobrecarregar o mana. Fora desse atalho, o trambolho cobra caro e pesa no braço.
+**Efeito narrativo:** Um gancho farpado preso a fio de cobre pelado dispara chiando cheiro de ferrugem molhada e fura chapa ou couraça num estalo seco. O tranco joga o alvo contra a amurada enquanto fagulhas pulam nos rebites frouxos.
+**Custo e limite:** A armação lenta denuncia a mola esticando antes do disparo, e pede sacrificar uma sucata ou recurso da mão para ligar a carga sem esfolar o mana. Sem esse atalho, o trambolho cobra caro e deixa o ombro moído.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC078
+**Fonte:** criação do jogo
 
 ## RUN-FEI-forca-primitiva — Força Primitiva
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Pelos alaranjados arrepiam, a postura encurva e o aliado solta um rosnado abafado enquanto os punhos engrossam com força antiga da mata. Cada golpe passa a carregar um tranco seco que atravessa escudos e sacode a retaguarda inteira.
-**Custo e limite:** A explosão súbita pega a guarda inimiga de surpresa sem chance de reação mágica imediata. Consome boa porção de mana e deixa o protegido afobado, perdendo elegância quando precisa segurar terreno devagar.
+**Efeito narrativo:** O sangue ferve nas têmporas, o peito estufa e o aliado solta um grunhido rouco de cais enquanto fecha o punho grosso feito remo de carvalho. Cada pancada atravessa tábua grossa e entorta escudo fino sem cerimônia.
+**Custo e limite:** O surto súbito pega a guarda distraída sem chance de resposta imediata. Gasta uma boa talagada de mana e deixa o protegido afobado demais para segurar posto com calma.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC104
+**Fonte:** criação do jogo
 
 ## RUN-FEI-yordles-unidos — Yordles Unidos 
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Flâmulas costuradas de várias costas sobem de uma vez entre botas curtas e capacetes tortos, acompanhadas por apito fino e grito em coro. Quando aliados de terras diferentes dividem o mesmo convés, o ânimo dobra e cada golpe cai com peso redobrado.
-**Custo e limite:** A reunião lenta dá tempo para o adversário tentar romper a fila antes do avanço conjunto. Consome mana alto e perde metade da vibração se a tropa vier toda do mesmo canto, sem mistura de tradições.
+**Efeito narrativo:** Panos costurados de dez docas sobem no mastro de uma vez, ao som de apito de metal e coro fora de tom. Quando tripulantes de cantos diferentes dividem o mesmo convés, o ânimo dobra e cada golpe cai com peso redobrado.
+**Custo e limite:** A convocação lenta dá espaço para o rival cortar a fila antes de o ritmo pegar. Drena mana alto e perde metade da força se o bando inteiro vier da mesma enseada, sem mistura de ofícios.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC111
+**Fonte:** criação do jogo
 
 ## RUN-FEI-tiro-destruidor — Tiro Destruidor
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O canhão de boca larga cospe um projétil rechonchudo com assobio agudo que explode direto no peito do alvo numa bola de fuligem e centelhas quentes. O recuo joga poeira até nos cabelos de quem puxou a alavanca.
-**Custo e limite:** Como disparo lento, entrega o foguete subindo antes do estrondo e deixa margem para proteção de última hora. Cobra mana salgado, ficando bem mais leve apenas quando uma trupe de origens diversas ou uma atiradora veterana já aqueceu o combate.
+**Efeito narrativo:** O morteiro bojudo dá um assobio fino e cospe uma bola pesada de ferro que estoura direto no peito do alvo em nuvem de fuligem e lasca quente. O coice joga poeira até na sobrancelha de quem acendeu a espoleta.
+**Custo e limite:** Por sair lento, entrega a curva do tiro no ar e deixa margem para cobertura apressada. Cobra mana salgado, aliviando só quando gente de praias variadas ou um artilheiro calejado já esquentou a refrega.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC132
+**Fonte:** criação do jogo
 
 ## RUN-FEI-tiro-duplo — Tiro Duplo
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Sob o comando rápido, um aliado dispara ou investe num ângulo limpo contra o inimigo marcado, aproveitando o desequilíbrio do primeiro tranco. Quando carrega sangue ou arte de duas terras diferentes, ele engata um segundo tiro antes que a fumaça abra.
-**Custo e limite:** Rápido e direto, ainda pode ser frustrado se o rival derrubar o atirador ou puxá-lo da mira antes da sequência. Exige mana mediano e só dobra a pancada em combatentes de linhagem ou estilo misto.
+**Efeito narrativo:** Um assobio curto aponta o alvo marcado e o aliado manda chumbo ou aço num ângulo limpo, aproveitando o desequilíbrio do primeiro choque. Se o sujeito domina duas escolas ou traz sangue de dois mares, emenda outra descarga antes da fumaça subir.
+**Custo e limite:** Rápido e seco, mas ainda fracassa se o inimigo derrubar o atirador ou puxar o alvo antes da repetição. Pede mana mediano e só dobra a pancada em combatentes de formação misturada.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC135
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sucateiro — Sucateiro
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um parafuso torto e um retalho de lata voam para dentro de uma pilha barulhenta de sucata que solta fumaça oleosa, chacoalha por dentro e cospe uma invenção mecânica recém-parafusada. Molas estalam enquanto o autômato sacode a poeira pronto para a briga.
-**Custo e limite:** Montagem súbita que nasce pronta sem deixar o rival intervir no encaixe. Gasta mana baixo, mas sempre exige jogar fora um item ou recurso da mão como matéria-prima e deixa a escolha restrita a engrenagens barulhentas.
+**Efeito narrativo:** Um rebite torto e um pedaço de lata voam para dentro de uma pilha de restos de estaleiro que chacoalha, arrota graxa quente e cospe uma engenhoca recém-amarrada de arame. As molas estalam enquanto o trambolho sacode o pó pronto para a briga.
+**Custo e limite:** A montagem súbita nasce pronta sem brecha para sabotagem. Cobra mana enxuto, mas obriga a torrar uma tralha útil da mão como matéria-prima e deixa a escolha presa a apetrechos ruidosos.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC136
+**Fonte:** criação do jogo
 
 ## RUN-FEI-contencao-heroica — Contenção Heroica
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um refrão alegre de tambor e flauta varre o ar com pólen luminoso, firmando os pulsos e endireitando os ombros de dois aliados lado a lado. Os dois ganham fôlego curto para bater mais forte e absorver a próxima pancada sem recuar.
-**Custo e limite:** O coro súbito acende os dois peitos antes que o inimigo recalcule a distância. Drena mana moderado, mas a coragem se esvai junto com o último acorde no encerramento da refrega.
+**Efeito narrativo:** Uma colher bate em panela de ferro no compasso dos remadores, levantando ânimo seco que firma os pulsos de dois companheiros lado a lado. Os dois ganham fôlego curto para bater pesado e aguentar a próxima pancada sem dobrar o joelho.
+**Custo e limite:** O batuque súbito entra antes de o adversário recalcular o passo. Pesa no mana de forma moderada, e a valentia escorre para longe junto com o último toque assim que a troca acaba.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC141
+**Fonte:** criação do jogo
 
 ## RUN-FEI-dardo-venenoso — Dardo Venenoso
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A zarabatana de bambu solta um sopro seco e crava um espinho roxo no alvo escolhido, deixando uma picada leve e um rastro de pó arroxeado no ar. Os esporos invisíveis se grudam nas provisões e mantos do adversário, esperando o próximo movimento para arder.
-**Custo e limite:** O tiro lento obriga o atirador a parar e mirar, denunciando a posição entre os arbustos. Custa pouco mana e fere quase nada de imediato, apostando todo o estrago no veneno adiado.
+**Efeito narrativo:** Um tubo fino cospe um espinho de baiacu seco que belisca a nuca do alvo e deixa grãozinhos cinzentos espalhados nas bolsas e no capote alheio. A peçonha fica quietinha ali dentro, esperando o próximo movimento para arder.
+**Custo e limite:** O disparo lento obriga a parar e mirar, entregando o esconderijo entre cordames e caixas. Custa pouco mana e quase não arranha de saída, apostando tudo no estrago que vem depois.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC164
+**Fonte:** criação do jogo
 
 ## RUN-FEI-graveto-pontudo — Graveto Pontudo
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma varinha afiada cutuca sem piedade a junta da armadura, a canela ou a barriga de quem já está de mau humor, arrancando um ai irritado e uma brecha limpa. Enquanto o alvo baixa os olhos para o arranhão, o autor puxa outro recurso de reserva.
-**Custo e limite:** A espetada rápida pode ser desviada por escudo mágico antes de beliscar a pele. Cobra mana enxuto, mas seu impacto físico é miúdo e serve muito mais para quebrar barreiras frágeis e girar recursos do que para derrubar gigantes.
+**Efeito narrativo:** Uma cavilha fina cutuca sem educação a junta do joelho ou o vão da fivela de alguém já irritado, arrancando um xingo e uma brecha limpa. Enquanto o alvo olha para o arranhão, quem espetou já puxa mais uma reserva do cinto.
+**Custo e limite:** A espetada rápida pode ser barrada por escudo mágico antes de beliscar o couro. Cobra mana barato, mas machuca pouco e serve mais para furar proteção fina e girar tralha do que para tombar grandalhão.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC166
+**Fonte:** criação do jogo
 
 ## RUN-FEI-amizade — Amizade!
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Dois companheiros batem o ombro num sinal combinado e um halo brilhante desce sobre o escolhido conforme a ameaça pede. Pode fechar uma casca dourada contra corte físico ou levantar um véu lilás que desvia o próximo feitiço inimigo.
-**Custo e limite:** A proteção súbita entra na hora certa e impede resposta imediata antes do brilho firmar. Consome mana considerável, dura apenas uma troca e nunca cobre magia e lâmina ao mesmo tempo.
+**Efeito narrativo:** Dois parceiros batem os punhos suados num sinal de doca e um brilho firme abraça quem precisa conforme a ameaça. Pode fechar casca âmbar contra aço ou erguer véu azulado que empurra para longe o próximo feitiço rival.
+**Custo e limite:** A fiança súbita firma na hora certa e corta reação alheia antes de a defesa fechar. Consome mana considerável, dura só uma troca e nunca cobre lâmina e feitiço juntos.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC174
+**Fonte:** criação do jogo
 
 ## RUN-FEI-projetil-errante — Projétil Errante
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um feixe cintilante faz curva travessa no ar como pena levada por vento quente: raspa primeiro a arma de um aliado para afiá-la em definitivo e, num ricochete alegre, estala direto no queixo de um adversário próximo.
-**Custo e limite:** Pelo ritmo rápido, dá tempo de o alvo protegido sair da trajetória ou interceptar a fagulha. Cobra mana baixo, mas entrega apenas um beliscão de dano e depende de existir um companheiro e um rival vivos na mira.
+**Efeito narrativo:** Uma tampinha de cobre encantada faz curva besta no ar como moeda quicando em balcão: raspa primeiro a arma de um aliado para amolá-la de vez e, no ricochete, estala direto no queixo do inimigo mais perto.
+**Custo e limite:** No ritmo rápido, o alvo ainda consegue sair da rota ou abafar a quicada. Gasta pouco mana, mas dá só um beliscão e depende de parceiro e oponente de pé no mesmo convés.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC176
+**Fonte:** criação do jogo
 
 ## RUN-FEI-apressar — Apressar
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um redemoinho de folhas e riso seco empurra qualquer combatente menos robusto para fora da disputa imediata, tirando-o da linha de golpe num piscar de poeira. Serve tanto para salvar um aliado encurralado quanto para expulsar um batedor chato da abordagem.
-**Custo e limite:** O sopro rápido pode perder o efeito se o alvo receber reforço de força antes da ventania chegar. Exige mana modesto e simplesmente falha contra brutamontes cuja pegada supera o limite do truque.
+**Efeito narrativo:** Uma rajada baixa com cheiro de lodo passa nos tornozelos e empurra qualquer combatente mais leve para fora da disputa, arrancando-o da linha de corte num escorregão feio. Vale tanto para salvar aliado encurralado quanto para varrer espião chato da passarela.
+**Custo e limite:** O sopro rápido falha se o alvo firmar o pé com reforço antes de o vento chegar. Cobra mana modesto e nem sacode brutamontes cuja pegada passa do limite do truque.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC180
+**Fonte:** criação do jogo
 
 ## RUN-FEI-postura-da-nuvem — Postura da Nuvem
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um salto leve ergue o aliado sobre nuvens de algodão e vento de colina, deixando seus golpes mais afiados até o cair da troca. Quando o embate esfria, a brisa o puxa inteiro de volta para trás da linha, longe da retaliação.
-**Custo e limite:** A postura súbita entra antes de qualquer corte adversário e evita resposta mágica imediata. Cobra pouco mana, mas o recuo forçado no fecho da rodada também apaga reforços temporários e deixa uma brecha aberta na posição abandonada.
+**Efeito narrativo:** Um impulso seco ergue o aliado sobre o guarda-corpo, afinando o golpe até o fim da escaramuça. Quando a gritaria baixa, o vento puxa o sujeito inteiro de volta para a popa, fora do alcance do revide.
+**Custo e limite:** O salto súbito entra antes de qualquer lâmina inimiga e evita corte mágico imediato. Custa pouco mana, mas o recuo forçado apaga reforços provisórios e deixa um vão aberto no lugar abandonado.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC181
+**Fonte:** criação do jogo
 
 ## RUN-FEI-investida-relampago — Investida Relâmpago
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O companheiro escolhido vira um feixe branco-azulado e recua em zigue-zague para a retaguarda, deixando uma descarga elétrica estalar direto no alvo inimigo. O cheiro de chuva parada e ozônio corta o ar enquanto o relâmpago salta do rastro vazio.
-**Custo e limite:** Por rodar em ritmo rápido, dá margem para o rival abater ou proteger quem recuaria e frustrar o disparo inteiro. Gasta mana comedido, mas cobra sempre a retirada imediata de um aliado útil do centro da briga.
+**Efeito narrativo:** O companheiro escolhido vira um risquinho branco e recua em zigue-zague para a retaguarda, largando uma rabada de faísca salgada na cara do rival. Fica cheiro de chuva seca e arame queimado onde o rastro apaga.
+**Custo e limite:** Por correr em ritmo rápido, dá margem para o inimigo derrubar ou cobrir quem recua e melar o disparo inteiro. Gasta mana comedido, mas sempre tira um braço bom do miolo da briga.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC182
+**Fonte:** criação do jogo
 
 ## RUN-FEI-jogo-das-conchas — Borralho das Conchas
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Três conchas furta-cor giram depressa numa confusão de brilho e cascalho que confunde os olhos da guarda inimiga. Um aliado escapa por trás das sombras para atacar sem ser barrado, enquanto o truque ainda renova o fôlego reservado para feitiços.
-**Custo e limite:** A manobra súbita engata instantaneamente e não abre flanco para interrupção antes de a ilusão fechar. Pede gasto inicial alto de mana para compensar o retorno rápido, mas o disfarce escorregadio dura só até o fim daquela investida.
+**Efeito narrativo:** Três copos amassados giram sobre a tábua numa trapaça de taverna tão veloz que os olhos da guarda perdem o foco e a direção do golpe. Um aliado escorrega por fora sem trava para bater limpo, enquanto o truque devolve fôlego guardado para feitiços.
+**Custo e limite:** A finta súbita engata de estalo e não abre flanco para interrupção. Cobra mana alto na saída para compensar o retorno rápido, mas a ilusão dura só até aquela investida acabar.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC185
+**Fonte:** criação do jogo
 
 ## RUN-FEI-veredito-da-guardia — Veredito da Guardiã
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um martelo colossal desce de lado com tilintar metálico e arremessa o inimigo lá para o alto, além das nuvens do horizonte. Quando a poeira assenta na tábua, o sujeito sumiu da refrega e só volta a aparecer na peleja seguinte, caindo sem aviso.
-**Custo e limite:** A pancada lenta exige preparo visível e entrega a curva do golpe a quem estiver atento para desviar ou bloquear com magia. Drena mana alto e não mata o oponente de vez, apenas empurra o problema para mais adiante.
+**Efeito narrativo:** Uma marreta de calafate exagerada desce de lado num som oco de sino e despacha o adversário por cima da amurada, longe demais para voltar andando. Quando a poeira baixa, o sujeito só reaparece na peleja seguinte, caindo de mau jeito entre barris e cabos.
+**Custo e limite:** A pancada lenta mostra o arco largo a quem presta atenção para desviar ou bloquear com magia. Drena mana alto e não mata ninguém, apenas joga o problema para mais adiante.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC191
+**Fonte:** criação do jogo
 
 ## RUN-FEI-foto-da-galera — Foto da Galera
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um lampejo barulhento de pólvora e lente de vidro estoura no rosto do alvo, deixando manchas roxas piscando na visão e uma queimadura curta no peito. Quanto mais aliados posam lado a lado no mesmo quadro, mais pesado sai o pipoco da explosão.
-**Custo e limite:** O clarão rápido entra no meio da troca e pode ser apagado por defesa mágica ou troca de alvo. Custa pouquíssimo mana, porém arranha quase nada quando o grupo está miúdo e depende de bando cheio para machucar de verdade.
+**Efeito narrativo:** Um saquinho de pólvora seca e caco de vidro estoura na frente do rosto alheio, largando manchas claras na vista e um chamuscado no peito. Quanto mais marujos do bando se apertam lado a lado atrás do disparo, mais pesado sai o tranco.
+**Custo e limite:** O clarão rápido entra no meio da troca e pode ser apagado por defesa mágica ou troca de alvo. Custa pouquíssimo mana, porém faz cócega com grupo miúdo e pede convés cheio para doer de verdade.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC198
+**Fonte:** criação do jogo
 
 ## RUN-FEI-portal-yordle — Portal Yordle
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um rasgo redondo de folhas verdes e pólen dourado abre-se no ar sobre o convés enquanto o conjurador descarta uma tralha à mão. Pelo arco saltam risadas, botas miúdas e um reforço de chapéu torto recém-chegado para entrar na briga.
-**Custo e limite:** A abertura súbita despeja o recruta na hora sem deixar o rival impedir a passagem. Exige descartar um recurso útil como pedágio, gasta mana moderado e só traz gente pequena de bolso leve, sem controle exato sobre quem aparece.
+**Efeito narrativo:** Uma bugiganga some pela fresta de um alçapão que não devia estar ali, rangendo madeira úmida com cheiro de capim molhado. Pelo buraco sobem risada baixa, botina gasta e um reforço miúdo de bolso vazio pronto para a confusão.
+**Custo e limite:** A abertura súbita bota o recruta em pé antes que o rival feche a passagem. Exige descartar um recurso útil como pedágio, gasta mana médio e nunca deixa escolher quem sai dali.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC200
+**Fonte:** criação do jogo
 
 ## RUN-FEI-horizonte-de-eventos — Horizonte de Eventos
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Cinco estacas violetas brotam em círculo no chão e esticam paredes negras de energia que prendem qualquer pé descuidado. O alvo principal e os inimigos mais fracos ao redor congelam no lugar, presos em estalo arroxeado que desmancha a investida.
-**Custo e limite:** A jaula rápida ainda dá brecha para contrafeitiço ou avanço antes de os pilares fecharem. Cobra mana pesado e só imobiliza os menores junto com o escolhido, deixando adversários de força elevada livres fora do foco.
+**Efeito narrativo:** Cinco estacas de ferro enegrecido afundam em roda no tabuado e esticam correntes tensas que travam qualquer tornozelo apressado. O alvo escolhido e os inimigos mais fracos ao redor empacam ali mesmo, engolidos por um estalo duro que mata a corrida.
+**Custo e limite:** A cerca rápida ainda abre brecha para contrafeitiço ou avanço antes de as correntes fecharem. Cobra mana pesado e só prende os menores junto do escolhido, deixando os brutos livres fora da roda.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC205
+**Fonte:** criação do jogo
 
 ## RUN-FEI-investida-heroica — Investida Heroica
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Com ombro firme e grito agudo, um aliado parte como bala contra o inimigo e crava o escudo no estômago alheio. Se o rival aguentar a pancada sem cair no chão, o empurrão o joga tonto contra a parede, incapaz de atacar ou defender.
-**Custo e limite:** O avanço lento exige corredor limpo e denuncia a corrida antes do encontro. Pesa no mana e vira desastre se o alvo inimigo desviar do bote ou contra-atacar com proteção antes do impacto.
+**Efeito narrativo:** De ombro baixo e maxilar travado, um aliado dispara contra o inimigo como proa de casco partindo barril. Se o sujeito aguentar em pé sem cair, bate as costas na antepara e fica zonzo demais para cortar ou aparar.
+**Custo e limite:** A corrida lenta pede passagem limpa e denuncia o bote bem antes do encontro. Pesa no mana e vira vexame se o rival esquivar ou trancar o impacto antes da batida.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC208
+**Fonte:** criação do jogo
 
 ## RUN-FEI-defesa-estressante — Defesa Estressante
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Sob pressão demais, a criatura ou alvo escolhido incha as penas, encolhe a agressividade e vira uma bola teimosa de casca grossa e pata mole. Tanto segura um bruto inimigo reduzindo seu soco quanto blinda um aliado frágil para sobreviver ao pior.
-**Custo e limite:** A reação súbita muda a cena num suspiro, sem chance de defesa mágica prévia. Consome mana intermediário e perde todo o efeito quando a poeira da rodada abaixa, devolvendo o tamanho real ao alvo.
+**Efeito narrativo:** Apertado contra a parede, o alvo encolhe o pescoço, arrepia o pelo ou a barba e vira um torrão teimoso de casca grossa e passo curto. Tanto segura um bruto inimigo murchando a pancada quanto acolchoa um aliado frágil para atravessar o aperto.
+**Custo e limite:** A reação súbita muda o corpo num piscar de olhos, sem chance de defesa mágica prévia. Consome mana intermediário e devolve o tamanho real assim que a poeira da troca abaixa.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC209
+**Fonte:** criação do jogo
 
 ## RUN-FEI-cospe-fogo — Cospe-Fogo
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Duas chaminés enferrujadas cospem línguas laranjas de óleo em brasa por cima do ombro do aliado, aquecendo a arma até o ferro chiar. O próximo golpe em cheio esparrama brasas e fumaça preta que passam por cima da guarda adversária.
-**Custo e limite:** O jato súbito acende o equipamento antes que alguém recue da linha de fogo. Custa mana baixo, porém não reforça a resistência de quem recebe a chama, deixando-o fácil de derrubar numa troca dura.
+**Efeito narrativo:** Duas latinhas furadas cospem óleo quente em brasa por cima do ombro do aliado, esquentando a ponta da arma até o metal chiar. O golpe seguinte joga fumaça oleosa e fagulha viva por cima da guarda adversária.
+**Custo e limite:** O jato súbito esquenta o aço antes que alguém recue da linha de fogo. Gasta pouco mana, mas não engrossa a casca de quem leva a labareda e deixa o sujeito fácil de derrubar numa troca pesada.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC210
+**Fonte:** criação do jogo
 
 ## RUN-FEI-safanao — Safanão
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma pata enorme de pedra e pelos lança um tapa atravessado que estala na bochecha do rival com um berro rouco da mata. O safanão arranca pouco sangue, mas deixa o sujeito girando os olhos, fora do combate até recuperar o prumo.
-**Custo e limite:** Como resposta rápida, pode ser freado por barreira mágica ou retirada súbita do inimigo marcado. Cobra mana razoável e quase não machuca adversários robustos, apostando tudo no tempo roubado do atordoamento.
+**Efeito narrativo:** Uma mão larga envolta em casca de árvore e pano grosso desfere um tapa atravessado que estala no queixo do rival com rugido rouco. Quase não abre ferida, mas deixa o alvo girando os olhos, fora da disputa até achar o prumo.
+**Custo e limite:** A resposta rápida ainda esbarra em barreira mágica ou na retirada súbita do inimigo marcado. Exige mana mediano e mal arranha sujeito parrudo, apostando tudo no tempo roubado do atordoamento.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC213
+**Fonte:** criação do jogo
 
 ## RUN-FEI-bomba-megainfernal — Bomba Megainfernal
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma esfera gigantesca de pólvora rolada às pressas racha o chão em duas ondas seguidas de fogo branco e fuligem áspera. O primeiro estrondo rasga mantos e escudos frágeis; o segundo levanta lascas do convés e castiga todo o bando inimigo novamente.
-**Custo e limite:** Preparo lentíssimo que entrega o pavio chiando e deixa o autor exposto se o rival reagir ou curar a fila entre as explosões. Esvazia grande reserva de mana e pode passar batido por quem segura armadura grossa.
+**Efeito narrativo:** Um tonel estufado de pólvora rola ladeira abaixo e parte as tábuas em duas ondas seguidas de claro alaranjado e cinza grossa. O primeiro tranco rasga lonas e escudos leves; o segundo levanta lascas do convés e castiga o bando inimigo inteiro outra vez.
+**Custo e limite:** Preparo bem lento que denuncia o pavio chiando e deixa o autor exposto se o rival reagir ou remendar a fila entre os estouros. Raspa grande reserva de mana e pode passar leve em couraça muito espessa.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC214
+**Fonte:** criação do jogo
 
 ## RUN-FEI-engenhoca-yordle — Engenhoca Yordle
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma caixa cheia de molas, martelos e alavancas fora de esquadro salta do cinto e decide na hora qual serviço faz: derruba uma construção incômoda em estilhaços ou cospe duas ferramentas e aliados improvisados de costas distantes.
-**Custo e limite:** Exige ritmo lento para armar o trambolho sobre chão firme sem ser atrapalhado. Consome mana salgado e, quando escolhe improvisar aliados, não permite prever se virá reforço pesado ou trapalhada barulhenta.
+**Efeito narrativo:** Um caixote cheio de mola torta, cunha e alavanca salta do cinto e decide no momento qual serviço vai prestar: desmanchar uma barricada chata em pedaços ou cuspir duas ferramentas e ajudantes improvisados trazidos de docas vizinhas.
+**Custo e limite:** Pede ritmo lento para apoiar o trambolho em chão firme sem ninguém empurrar o braço. Cobra mana salgado e, ao optar pelos reforços improvisados, nunca dá garantia se vem braço firme ou confusão barulhenta.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC216
+**Fonte:** criação do jogo
 
 ## RUN-FEI-brotinho-de-silfo — Brotinho de Silfo
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um caule brilhante fura o musgo com estalo doce e abre três folhas que revelam uma fada miúda em gestação. O feitiço escolhe uma delas e lhe concede seiva fresca para chegar mais forte e encorpada ao combate.
-**Custo e limite:** O broto súbito desabrocha num piscar de olhos, livre de cortes adversários. Pede pouquíssimo mana, mas oferece apenas criaturas silvestres escolhidas ao acaso, nunca a tropa exata que o plano pedia.
+**Efeito narrativo:** Um ramo úmido rompe a fresta entre pedras com estalo fresco e desdobra três brotos brilhantes, cada um guardando um bicho miúdo do mato pronto para nascer. O conjurador escolhe um deles e rega com seiva salgada para entrar em cena mais encorpado.
+**Custo e limite:** O broto súbito vinga num piscar de olhos, longe de cortes alheios. Gasta mana baixo, porém oferece somente bichinhos sorteados da encosta, nunca o reforço exato que a enrascada pedia.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC217
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ajuda-feerica — Ajuda Feérica
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um pio baixinho chama uma corujinha-gato faminta para dentro da mochila enquanto pó reluzente escorre pelos bolsos. Todos os espíritos e fadas que ainda esperam na reserva incham o peito, prontos para descer em cena com vigor renovado.
-**Custo e limite:** A bênção súbita age em segredo sem deixar o rival intervir antes da hora. Custa mana moderado e rende bem menos quando o bando não carrega outros aliados feéricos à espreita.
+**Efeito narrativo:** Um assobio baixo no escuro chama uma coruja miúda de pena cinza para dentro da sacola enquanto pó brilhante escorre pelas fivelas. Todos os pequenos espíritos e bichos de apoio que esperam na retaguarda estufam o peito, prontos para saltar com mais fôlego.
+**Custo e limite:** A ajuda súbita chega quieta sem abrir brecha para interrupção rival. Custa mana moderado e rende pouco quando a tripulação não carrega outros espíritos miúdos de reserva.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC218
+**Fonte:** criação do jogo
 
 ## RUN-FEI-trapeira — Trapeira
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O arado de dedos ágeis vasculha rascunhos e rastros do adversário para escolher uma ferramenta ou aliado repetido na pilha alheia. Esporos venenosos e cogumelos minúsculos brotam escondidos em cada cópia daquela peça, aguardando o toque descuidado.
-**Custo e limite:** A armadilha súbita se esconde sem chamar atenção nem permitir resposta imediata. Cobra mana baixo, porém não fere ninguém na hora e pode fracassar por completo caso o inimigo nunca puxe o item contaminado.
+**Efeito narrativo:** Dedos espertos reviram rastros e bilhetes do adversário para apontar uma ferramenta ou ajudante repetido no inventário alheio. Farpas finas de sargaço tóxico nascem grudadas em cada cópia daquela peça, esperando o primeiro toque distraído.
+**Custo e limite:** A armadilha súbita se esconde sem barulho e não dá chance de resposta imediata. Exige mana enxuto, mas não fere na hora e vai pelo ralo se o rival nunca encostar no item contaminado.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC223
+**Fonte:** criação do jogo
 
 ## RUN-FEI-transposicao — Transposição
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um aro de vidro azul envolve um aliado em campo e o puxa para longe num estalo de vento, deixando no chão um lugar vazio que já carrega o embalo da troca. O próximo companheiro de porte igual ou menor desliza para a arena sem cobrar esforço.
-**Custo e limite:** A troca rápida pode ser quebrada se o alvo recuado cair antes do salto ou levar proteção inimiga. Exige mana pesado no preparo e só facilita a entrada de outro reforço naquela mesma rodada.
+**Efeito narrativo:** Um laço de brisa azulada abraça um aliado no convés e o puxa para trás num assobio seco, deixando a marca dele quente no chão para o próximo substituto. O companheiro seguinte de porte igual ou menor entra na vaga sem cobrar quase nenhum esforço.
+**Custo e limite:** A troca rápida falha se o aliado recolhido cair antes do salto ou levar bloqueio inimigo. Exige mana pesado no preparo e só facilita a chegada de outro reforço naquela mesma escaramuça.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC224
+**Fonte:** criação do jogo
 
 ## RUN-FEI-portal-espiritual — Portal Espiritual
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um portal redondo verde-jade gira com cheiro de capim úmido após engolir uma peça jogada fora pelo conjurador. Ventos leves varrem toda a linha aliada de uma ponta à outra, enchendo pulmões, mãos e armas com fôlego novo e duradouro.
-**Custo e limite:** Apesar da resolução súbita, pede pausa fora do choque direto das espadas para abrir o círculo. Cobra mana moderado junto com o descarte obrigatório de um recurso e só brilha quando há vários aliados de pé para sentir a brisa.
+**Efeito narrativo:** Uma escotilha redonda range no ar com cheiro de capim molhado depois de engolir uma tralha descartada pelo conjurador. Vento fresco varre toda a fila aliada de ponta a ponta, limpando o pulmão e firmando mão e arma de forma duradoura.
+**Custo e limite:** Mesmo súbita na hora do clique, pede folga fora do choque direto das lâminas para abrir o arco. Cobra mana moderado junto ao descarte obrigatório de um recurso e só rende bem com bastante gente de pé.
 **Sistema base:** mana
-**Fonte:** lor/set5/05BC230
+**Fonte:** criação do jogo
 
 ## RUN-FEI-mare-violenta — Maré Violenta
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Água salgada brota do chão em crista espumante e chicoteia dois inimigos aleatórios com cheiro de porto sujo e conchas quebradas. O recuo da onda ainda deixa um chamado mais bravo armado nas profundezas para a próxima vez que o mar subir.
-**Custo e limite:** O avanço lento da vaga entrega o barulho antes da molhadeira e permite esquivas ou curas pelo caminho. Drena fôlego de vontade em Águas de Sentina sem dar controle de mira, deixando a força maior reservada para uma onda futura.
+**Efeito narrativo:** Água salgada brota do assoalho em onda suja e chicoteia dois inimigos escolhidos ao acaso com cheiro de porto velho e concha partida. O refluxo deixa uma rebentação ainda mais brava armada por baixo para a próxima subida da maré.
+**Custo e limite:** O avanço lento da vaga entrega o barulho antes da encharcada e abre espaço para esquiva ou socorro no meio da fila. Consome vontade de Águas de Sentina sem dar controle de mira, guardando o pior estrago para mais tarde.
 **Sistema base:** haki
-**Fonte:** lor/set5/05BW003
+**Fonte:** criação do jogo
 
 ## RUN-FEI-vazante — Vazante
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um jato certeiro de água gelada dispara contra um alvo sorteado na linha inimiga ou direto contra o casco adversário, respingando espuma salgada nos rostos. O refluxo deixa uma corrente mansa pronta na mão para a sequência do combate.
-**Custo e limite:** Por correr em ritmo rápido, ainda aceita bloqueio mágico ou saída de mira antes do impacto. Consome vontade modesta, mas não permite escolher exatamente quem leva o jato quando há mais gente no convés.
+**Efeito narrativo:** Um esguicho gelado dispara contra um alvo ao acaso na linha rival ou direto na proa inimiga, lavando os rostos de espuma amarga. A água que retorna deixa um fio de corrente mansa pronto na mão para engatar a sequência.
+**Custo e limite:** Por sair em ritmo rápido, ainda aceita proteção mágica ou saída de linha antes da molhadeira. Gasta vontade modesta, mas nunca garante quem leva o tranco quando há vários corpos no tabuado.
 **Sistema base:** haki
-**Fonte:** lor/set5/05BW006
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ventos-de-guerra — Ventos de Guerra
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um vendaval dourado de asas de pedra varre a armadura de um combatente ferido, fechando cada trinca, rasgo e hematoma até o corpo voltar inteiro. Em seguida, embalado pela rajada, ele e um inimigo avançam num choque direto de lâmina e escudo.
-**Custo e limite:** O sopro lento precisa de arena limpa fora da troca direta e denuncia o duelo iminente a todos. Cobra ferro negro moderado e pode acabar matando o próprio aliado caso o inimigo escolhido bata mais pesado que a armadura aguenta.
+**Efeito narrativo:** Uma rajada seca de pó de pedra varre o corpo de um marujo ferido, fechando arranhão, corte e hematoma até o sujeito parar de mancar. No mesmo embalo, o vento empurra ele e um inimigo de encontro num choque seco de aço contra escudo.
+**Custo e limite:** O preparo lento pede chão limpo fora da troca direta e avisa a todos que o duelo vai começar. Cobra ferro negro moderado e pode derrubar o próprio aliado se o rival bater mais forte que a casca aguenta.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set5/05DE017
+**Fonte:** criação do jogo
 
 ## RUN-FEI-escudo-de-durand — Escudo de Durand
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um véu de petricita branca contorna os ombros de um aliado com o ruído grave de sino de fortaleza, engordando sua carapaça e postura de pedra. Se ele segurar o tranco até a virada seguinte, a casca endurece ainda mais por conta própria.
-**Custo e limite:** A bênção súbita fecha na pele antes que golpes ou feitiços adversários acertem o alvo. Consome reserva média de aço e vontade, sem aumentar a força de corte de quem não luta com o peso do próprio escudo.
+**Efeito narrativo:** Um revestimento grosso de pedra clara abraça os ombros de um companheiro com eco fundo de sino de torre, estufando a postura e engrossando a defesa. Se o sujeito aguentar em pé até o embate seguinte, a crosta aperta ainda mais sozinha.
+**Custo e limite:** A bênção súbita fecha na pele antes de lâmina ou feitiço adversário acertar o alvo. Pede reserva média de ferro negro e vontade, sem melhorar a força de corte de quem não bate usando o peso do escudo.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set5/05DE020
+**Fonte:** criação do jogo
 
 ## RUN-FEI-o-poder-da-vanguarda — O Poder da Vanguarda
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O clarim de guerra ressoa enquanto todo o fôlego disponível do conjurador molda um soldado de armadura prateada, tão grande e firme quanto o esforço gasto para chamá-lo. Quando a investida é total, os veteranos ao lado erguem espadas e crescem junto com o estandarte.
-**Custo e limite:** A convocação lenta esvazia completamente toda a reserva de ferro negro de uma vez e deixa o resto do turno sem defesa para surpresas. Ainda depende de atingir esforço quase máximo para fortalecer o restante da tropa de elite.
+**Efeito narrativo:** O apito de guerra rasga o ar enquanto todo o fôlego disponível molda um guardião de couraça lisa, tão grande quanto o esforço entregue na hora. Quando o empenho bate no teto, os veteranos ao lado erguem o aço e engrossam junto com o estandarte.
+**Custo e limite:** A chamada lenta raspa toda a reserva de ferro negro de uma vez e deixa o resto do embate sem folga para imprevistos. Só levanta o restante da guarda veterana quando o conjurador entrega esforço quase total.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set5/05DE021
+**Fonte:** criação do jogo
 
 ## RUN-FEI-espiritos-libertos — Espíritos Libertos
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uivos de javali, urso, fênix e carneiro misturam-se numa nevasca azul que endurece o corpo dos aliados antes de estourar num tranco seco sobre tudo que pisa o chão. A onda castiga inimigos, aliados e até as tábuas do cais no mesmo instante.
-**Custo e limite:** O rito lento exige fôlego largo e avisa o inimigo enquanto o frio aperta o ar. Cobra pesado na vontade de Freljord e pode derrubar um companheiro já ferido se ele cair antes de a força extra firmar os ossos.
+**Efeito narrativo:** Uivos de feras do frio cortam uma nevasca cerrada que endurece os ossos dos aliados antes de estourar em pancada seca sobre tudo que pisa o chão. A rajada castiga inimigos, companheiros e até a amurada no mesmo instante.
+**Custo e limite:** O rito lento precisa de pulmão largo e denuncia o gelo subindo antes da batida. Pesa fundo na vontade de Freljord e pode derrubar um aliado já machucado se ele ceder antes de a carapaça extra firmar.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set5/05FR015
+**Fonte:** criação do jogo
 
 ## RUN-FEI-convocacao-xamanica — Convocação Xamânica
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tambor de couro bate duas vezes e nuvens de vapor em forma de fera envolvem as mãos do xamã, entregando duas trocas de postura prontas para moldar o corpo da tropa. O frio da tundra estala nos ossos enquanto os espíritos esperam escolha.
-**Custo e limite:** A chamada súbita prepara as bênçãos sem deixar o rival impedir o ritual. Exige uma fatia bem gorda da reserva de ferro negro para deixar as duas posturas gratuitas, obrigando a gastar ritmo calmo depois para aplicá-las.
+**Efeito narrativo:** Duas batidas secas num tambor de couro levantam vapor em forma de bicho nas mãos do conjurador, deixando duas trocas de postura engatilhadas para a tropa. O vento gelado range nos nós dos dedos enquanto os espíritos aguardam ordem.
+**Custo e limite:** A preparação súbita apronta os dons antes de o adversário atrapalhar o rito. Exige uma talagada bem funda de ferro negro para deixar ambas as posturas livres de gasto, obrigando a achar folga calma depois para aplicá-las.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set5/05FR016
+**Fonte:** criação do jogo
 
 ## RUN-FEI-fera-interior — Fera Interior
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um sopro quente sobe da neve sob as botas do combatente e desenha pegadas de urso e javali no gelo batido. Os ombros alargam, o punho fecha com estalo seco e um novo instinto de postura fica à espera na ponta dos dedos.
-**Custo e limite:** A centelha súbita consome fôlego do corpo antes que o frio da estepe aperte de novo, e trocar o jeito de lutar depois exige outra brecha na trocação.
+**Efeito narrativo:** Um bafo quente sobe sob as botas do lutador e desenha marcas de garra e pata pesada na geada do convés. Os ombros abrem, o punho fecha seco e um novo jeito bruto de brigar fica guardado na ponta dos dedos.
+**Custo e limite:** O estalo súbito puxa fôlego do corpo antes que o frio aperte de novo, e virar a postura depois pede outra pausa na trocação.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set5/05FR017
+**Fonte:** criação do jogo
 
 ## RUN-FEI-manto-das-memorias — Manto das Memórias
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um véu de seda espiritual cai sobre um único aliado bem na hora em que flechas de luz e feitiços inimigos fecham o cerco. O disparo atravessa o vulto que só guarda o cheiro da lembrança e se desfaz em folhas secas.
-**Custo e limite:** O gesto rápido só protege quem virou alvo isolado de ataques vindos de fora; golpe largo de varredura ou lâmina cara a cara rasga o tecido sem dó.
+**Efeito narrativo:** Um pano leve de seda cinzenta cai sobre um único companheiro bem na hora em que flechas e feitiços inimigos estreitam o cerco. O tiro varre um vulto vazio que só guarda cheiro de sal antigo e se desmancha em farrapos secos.
+**Custo e limite:** O gesto rápido só cobre quem virou alvo isolado de disparo vindo de fora; golpe largo de varredura ou aço cara a cara rasga o tecido sem pena.
 **Sistema base:** reiatsu
-**Fonte:** lor/set5/05IO002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sete-vidas — Sete Vidas
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O ar chia entre as tábuas da ponte e, no piscar dos olhos, um guardião fronteiriço brota de costas eretas com a alabarda atravessada. A postura felina mede o terreno sem fazer barulho, pronto para segurar o primeiro chute que passar.
-**Custo e limite:** O chamado súbito custa caro na reserva espiritual de Ionia e traz só um vigia para a fileira; se o adversário abrir mais frentes ao mesmo tempo, ele não dá conta de cobrir todas.
+**Efeito narrativo:** O ar chia nas fendas da passarela e, num piscar de olhos, um vigia silencioso brota de costas retas com a lança atravessada. O sujeito mede a distância sem fazer barulho, pronto para travar o primeiro avanço que passar.
+**Custo e limite:** O chamado súbito cobra caro da reserva espiritual de Ionia e bota apenas um sentinela na fileira; se o rival abrir mais de uma brecha ao mesmo tempo, ele não cobre tudo sozinho.
 **Sistema base:** reiatsu
-**Fonte:** lor/set5/05IO006
+**Fonte:** criação do jogo
 
 ## RUN-FEI-encanto — Encanto
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma raposa de cauda alva corta o ar num arco perfumado de cerejeira e puxa um companheiro para longe do perigo antes da pancada cair. Enquanto ele recua, o rastro brilhante deixa um rival desconcertado, com a guarda escancarada para quem quiser avançar.
-**Custo e limite:** O truque súbito não fere o oponente por si só e cobra a retirada imediata de quem está segurando o centro; usar em má hora entrega espaço de graça.
+**Efeito narrativo:** Um rastro branco de seda perfumada corta o ar em arco curto e puxa um parceiro para fora do perigo antes que a pancada desça. Enquanto ele recua, o brilho rápido deixa um oponente torto, com a guarda aberta para quem vier depois.
+**Custo e limite:** O truque súbito não fere ninguém sozinho e cobra a saída imediata de quem segurava o miolo da briga; usado fora de hora, entrega terreno de graça.
 **Sistema base:** reiatsu
-**Fonte:** lor/set5/05IO023
+**Fonte:** criação do jogo
 
 ## RUN-FEI-filhos-da-floresta — Filhos da Floresta
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O vento agita lanternas de papel sob as copas antigas e traz um aliado de volta ao abrigo da mata. Quando a reserva está farta, três vultos translúcidos dos maiores guerreiros que recuaram antes irrompem juntos com presas brilhantes de memória.
-**Custo e limite:** A resposta rápida consome quase todo o vigor acumulado para erguer os três ecos, e eles viram fumaça ao menor término da peleja ou após entregar um só golpe.
+**Efeito narrativo:** A brisa balança lanternas de papel sobre a amurada e puxa um companheiro de volta para o abrigo da popa. Quando a reserva está gorda, três vultos claros dos veteranos que recuaram antes irrompem juntos com lâminas translúcidas de lembrança.
+**Custo e limite:** A manobra rápida raspa quase todo o fôlego acumulado para levantar os três ecos, e eles viram névoa no fim da escaramuça ou depois de soltar um único golpe.
 **Sistema base:** reiatsu
-**Fonte:** lor/set5/05IO024
+**Fonte:** criação do jogo
 
 ## RUN-FEI-juntos-resistimos — Juntos Resistimos
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Dois escudos batem lado a lado e acendem uma faixa dourada quente que sobe do calcário até os antebraços. Os dois lutadores firmam o calcanhar na rocha, ganham fôlego extra e aguentam o tranco sem rachar a formação.
-**Custo e limite:** O impulso súbito dura só durante a investida em curso e exige que a dupla esteja ao alcance da mesma luz; assim que a poeira baixa, o peso volta aos joelhos.
+**Efeito narrativo:** Dois escudos batem lado a lado e acendem uma listra clara que sobe do tabuado até o antebraço. A dupla crava o calcanhar no chão, puxa ar fundo e segura o tranco sem abrir fresta na formação.
+**Custo e limite:** O empurrão súbito vale só durante aquela investida e cobra que os dois fiquem dentro do mesmo alcance; assim que a poeira deita, o cansaço volta aos joelhos.
 **Sistema base:** mana
-**Fonte:** lor/set5/05MT002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-escudo-cometa — Escudo-cometa
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um guerreiro de elmo crinado crava o escudo em brasa celeste, reforça o braço de um companheiro próximo e salta em arco fechado. A borda dourada estala no rosto do oponente, arremessa a cabeça dele para trás e corta sua reação.
-**Custo e limite:** O preparo lento denuncia o salto ainda no ar, dando tempo para o inimigo recuar ou responder antes do choque; se o alvo cair antes, o impulso se perde no chão.
+**Efeito narrativo:** Um lutador de elmo amassado acende a borda do escudo como ferro em brasa, dá um empurrão firme no braço do parceiro vizinho e salta em arco curto. A aba quente estala no rosto rival, joga o queixo dele para trás e trava sua resposta.
+**Custo e limite:** O preparo lento mostra o salto ainda no ar, dando tempo para o inimigo recuar ou cobrir antes da batida; se o alvo cair antes, o impulso se perde na tábua.
 **Sistema base:** mana
-**Fonte:** lor/set5/05MT008
+**Fonte:** criação do jogo
 
 ## RUN-FEI-lacos-de-batalha — Laços de Batalha
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O suor escorre pelo bronze rachado quando dois companheiros entrelaçam os pulsos diante da dúvida que aperta o peito. Um clarão firme atravessa ambos e deixa braços mais pesados, postura inabalável e coragem sobrando para esmagar o próximo bloqueio.
-**Custo e limite:** A bênção súbita exige fôlego alto do monte e deixa quem a conjura sem margem para truques menores na mesma hora; sem dupla viva em campo, metade do esforço vai pelo ralo.
+**Efeito narrativo:** O suor escorre pelo couro gasto quando dois marujos cruzam os pulsos diante do medo que aperta o peito. Um clarão firme corre pelos dois, deixando braço pesado, perna firme e fôlego sobrando para arrebentar o próximo bloqueio.
+**Custo e limite:** A ajuda súbita drena bastante mana e deixa quem conjura sem margem para truques miúdos logo em seguida; sem dupla viva em pé, metade do gasto escapa pelo ralo.
 **Sistema base:** mana
-**Fonte:** lor/set5/05MT009
+**Fonte:** criação do jogo
 
 ## RUN-FEI-encarando-o-impossivel — Encarando o Impossível
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Quando a fila inimiga parece grande demais para a encosta, um único lutador dá um passo à frente sem baixar o queixo. Cada inimigo que sobra do outro lado despeja luz cálida em suas placas até o braço parecer pronto para segurar a avalanche sozinho.
-**Custo e limite:** A chama súbita não entrega nada se a disputa estiver parelha ou em vantagem numérica; apostar tudo num só corpo também deixa a linha exposta caso derrubem o escolhido.
+**Efeito narrativo:** Quando a fila adversária cresce demais para a estreita passarela, um único combatente avança meio passo sem baixar o olhar. Cada rival que sobra do outro lado despeja calor firme no peito dele até o braço parecer pronto para segurar a enxurrada sozinho.
+**Custo e limite:** O lampejo súbito não entrega nada se o número estiver parelho ou a favor; jogar tudo num único corpo também deixa o restante da linha nu se conseguirem derrubar o escolhido.
 **Sistema base:** mana
-**Fonte:** lor/set5/05MT011
+**Fonte:** criação do jogo
 
 ## RUN-FEI-beleza-celestial — Beleza Celestial
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** No alto do pico escuro, o céu se abre num lençol de estrelas afiadas que reflete nas pupilas de dois atacantes ao mesmo tempo. Ambos travam a passada, deixam a lâmina arriar e ficam tontos sob o clarão frio da noite targonense.
-**Custo e limite:** O clarão rápido exige boa reserva de luz para dobrar dois olhares e não arranca um pingo de sangue; quem já está imune ao brilho ou escondido atrás de barreira ignora o efeito.
+**Efeito narrativo:** Um facho branco desce do alto do farol e acerta os olhos de dois atacantes de uma só vez. Ambos perdem o compasso, baixam a lâmina e ficam piscando tontos sob a claridade seca.
+**Custo e limite:** O clarão rápido exige boa reserva de mana para dobrar dois olhares e não arranca um risco de sangue; quem veste viseira fechada ou está atrás de barreira mágica passa direto.
 **Sistema base:** mana
-**Fonte:** lor/set5/05MT014
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sal-e-suturas — Sal e Suturas
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Com cheiro acre de ferro e linha grossa de sapateiro, o operador rasga um plano sobressalente e costura um granadeiro remendado na lama. O morto reerguido já corre com os olhos acesos e o punho inchado de pólvora pronta para explodir.
-**Custo e limite:** A manobra súbita exige sacrificar um recurso já em mãos, e o reforço adicionado ao braço dura pouco antes que as suturas cedam e a criatura perca o fôlego.
+**Efeito narrativo:** Cheiro forte de breu e barbante grosso toma o canto do cais enquanto alguém rasga um bilhete velho e costura um carregador de pólvora no meio da lama. O corpo remendado já levanta de olhos acesos, com o punho estufado e pronto para explodir.
+**Custo e limite:** A manobra súbita cobra sacrificar um recurso já em mãos, e o empurrão no braço dura pouco antes que a linha arrebente e a criatura apague.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set5/05NX003
+**Fonte:** criação do jogo
 
 ## RUN-FEI-urro-do-assassino — Urro do Assassino
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O peito de ferro abre como fornalha e cospe um berro rouco que sacode armaduras, poeira e dentes no chão de pedra. Um recurso é jogado às chamas enquanto a onda de choque derruba sem cerimônia o adversário mais fraco que estiver de pé.
-**Custo e limite:** A investida rápida desperdiça se o alvo já estiver deitado ou se outro inimigo cair antes e mudar quem é o mais frágil; sem material para queimar junto, o urro não sai.
+**Efeito narrativo:** Uma tampa de fornalha escancara e cospe um grito rouco que chacoalha fivela, dente e poeira no tabuado. Um suprimento arde no fogo enquanto o baque seco derruba sem cerimônia o oponente mais frágil que ainda está de pé.
+**Custo e limite:** A resposta rápida vai pelo ralo se o alvo já tombou ou se outro rival cair antes e trocar quem é o mais fraco; sem material para queimar junto, o urro nem sai.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set5/05NX012
+**Fonte:** criação do jogo
 
 ## RUN-FEI-armas-dos-perdidos — Armas dos Perdidos
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um soldado de aço escuro recolhe machado e escudo dos caídos e desce um golpe que racha o chão em torno do alvo. Da fumaça de ferragem amassada surge um quebra-escudos da legião, firme sobre botas pesadas e sedento por romper a próxima muralha.
-**Custo e limite:** O ritual lento suga uma reserva brutal de força bélica e deixa quem comanda de guarda baixa enquanto a peça nova ainda se posiciona no barro ensanguentado.
+**Efeito narrativo:** Um brutamontes junta machado e chapa largada no chão e desce um golpe que abre fenda em torno do inimigo. Da nuvem de ferrugem salta um arrombador de escudo recém-armado, firme nas botas pesadas e pronto para partir a próxima cerca.
+**Custo e limite:** O preparo lento raspa uma fatia pesada de ferro negro e deixa quem comanda de guarda baixa enquanto o novato ainda acha o pé na lama.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set5/05NX014
+**Fonte:** criação do jogo
 
 ## RUN-FEI-pela-gloria — Pela glória!
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Os tambores batem seco e dois duelistas de cicatriz no rosto correm para a frente aos gritos, com alabardas prontas para abrir o peito do maior gigante inimigo. Os dois só pensam em derrubar o alvo de honra, nem que virem estatística logo em seguida.
-**Custo e limite:** A ordem lenta anuncia a corrida bem antes do choque, e os novatos avançam sem qualquer preparo defensivo para segurar um contra-ataque caso sobrevivam.
+**Efeito narrativo:** A caixa de guerra bate seco e dois cabeças-quentes disparam aos berros com gancho e lança voltados para o maior grandalhão inimigo. Só têm olho para derrubar aquele alvo, sem dar a mínima para o que acontece depois.
+**Custo e limite:** A ordem lenta denuncia a corrida bem antes do encontro, e a dupla avança sem nenhuma guarda armada para aguentar o revide se continuar inteira.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set5/05NX019
+**Fonte:** criação do jogo
 
 ## RUN-FEI-informacao-privilegiada — Informação Privilegiada
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Pastas carimbadas e envelopes lacrados deslizam sobre a mesa entre olhares de soslaio no centro de Piltover. Ambos os lados ganham cartas novas e pistas frescas na mesma hora, acelerando o ritmo de uma conversa cheia de blefe e pólvora.
-**Custo e limite:** A troca rápida arma tanto quem puxou o contato quanto o adversário; soltar papel valioso sem ler o momento pode entregar justamente a resposta que o outro esperava.
+**Efeito narrativo:** Envelopes lacrados e listas de carga deslizam sobre o balcão de Piltover entre olhares curtos de desconfiança. Os dois lados pegam papéis frescos e pistas quentes na mesma hora, apressando uma conversa cheia de blefe e pólvora.
+**Custo e limite:** A troca rápida arma tanto quem abriu o contato quanto o adversário; soltar informação cara na hora errada entrega de bandeja justo o que o outro precisava.
 **Sistema base:** alquimia
-**Fonte:** lor/set5/05PZ002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-informacoes-antecipadas — Informações Antecipadas
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Pequenas cápsulas de pólvora e fio de cobre desaparecem sob a prancheta de escolta antes que o rival note o movimento. Cada passo que ele der pelas próximas jogadas corre o risco de estourar um clarão branco na cara e ferir o primeiro soldado desatento.
-**Custo e limite:** A plantação súbita não causa estrago na hora e depende do acaso para detonar na ordem certa; se o oponente encerrar a briga depressa, as bombas ficam mofando sem uso.
+**Efeito narrativo:** Cápsulas miúdas de estalo e arame fino somem sob o tapete do posto antes que o rival desconfie. Cada movimento dele pelas próximas escaramuças corre risco de soltar um clarão na cara e chamuscar o primeiro vigia distraído.
+**Custo e limite:** A armadilha súbita não machuca na hora e depende da sorte para detonar na ordem boa; se o oponente encerrar o serviço depressa, tudo fica mofando sem uso.
 **Sistema base:** alquimia
-**Fonte:** lor/set5/05PZ010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-pacificadora-de-piltover — Pacificadora de Piltover
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um estalo metálico ecoa dos telhados de latão quando o rifle longo crava um tiro limpo no ombro do alvo. Antes da fumaça dissipar no cano, duas armadilhas de clarão já ficam espalhadas no caminho por onde o reforço inimigo terá de passar.
-**Custo e limite:** A rajada rápida resolve um só disparo direto e depende de mira limpa; caso o rival proteja ou retire o alvo no instante seguinte, o tiro se perde, embora o susto fique semeado.
+**Efeito narrativo:** Um estampido fino ecoa da cumeeira de telha molhada e um balote longo fura o ombro do alvo. Antes de a fumaça deixar o cano, duas iscas de clarão já rolaram pelo corredor por onde o reforço rival vai ter de passar.
+**Custo e limite:** A salva rápida vale por um só tiro certeiro e pede linha de visão limpa; se o adversário cobrir ou recolher o alvo no segundo seguinte, o disparo se perde, ainda que o susto fique plantado.
 **Sistema base:** alquimia
-**Fonte:** lor/set5/05PZ013
+**Fonte:** criação do jogo
 
 ## RUN-FEI-golpe-de-misericordia — Golpe de Misericórdia
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um dardo de pressão bate no peito de um seguidor inimigo e o joga longe da praça, engolido pela névoa da burocracia e da perseguição. Para compensar o sumiço repentino, o rival corre para buscar outro recurso e recompor os próprios planos.
-**Custo e limite:** O golpe rápido só despacha subalternos, ignorando líderes veteranos, e cobra caro da oficina de Piltover sem garantir que o oponente não saque uma peça pior logo em seguida.
+**Efeito narrativo:** Uma bucha de pressão acerta o peito de um ajudante rival e o manda para longe da doca, engolido pela papelada e pela caça de Piltover. Para cobrir o buraco aberto, o adversário corre atrás de outro recurso para remontar o plano.
+**Custo e limite:** O aviso rápido só despacha subalternos, sem mexer com capitães calejados, e pesa caro na oficina sem garantir que o rival não puxe uma peça pior logo atrás.
 **Sistema base:** alquimia
-**Fonte:** lor/set5/05PZ016
+**Fonte:** criação do jogo
 
 ## RUN-FEI-vapores-do-sumidouro — Vapores do Sumidouro
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um tubo verde estoura no chão de pedra e cospe fumaça ácida que arde nos olhos e arranca tosse seca do alvo. Quando várias engrenagens e truques já giraram no mesmo entrevero, o vapor engrossa e morde ainda mais fundo na carne.
-**Custo e limite:** O disparo rápido perde potência se for solto a frio sem preparo prévio de recursos; em campo aberto com vento forte, a nuvem rala antes de derrubar casca mais grossa.
+**Efeito narrativo:** Um tubo amassado estoura no calçamento e solta fumaça amarga que arde nas pálpebras e arranca tosse seca do alvo. Quanto mais traquitanas e truques já giraram naquele entrevero, mais grossa fica a nuvem e mais fundo ela morde.
+**Custo e limite:** O jato rápido sai mirrado quando solto a frio sem preparo prévio de tralhas; em convés aberto com vento atravessado, o vapor se dissipa antes de vencer couro mais duro.
 **Sistema base:** alquimia
-**Fonte:** lor/set5/05PZ017
+**Fonte:** criação do jogo
 
 ## RUN-FEI-a-mais-procurada — A Mais Procurada
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Cartazes frescos de recompensa grudam nas paredes úmidas e forçam o alvo escolhido a largar a ferramenta mais simples para dar conta da fuga. Na correria, três pistas e suprimentos novos surgem ao alcance do afetado antes que a guarda chegue.
-**Custo e limite:** O aviso lento pode sair pela culatra se usado no lado errado, e gasta fôlego pesado para montar o teatro; sem cuidado, o rival transforma a pressão em munição fresca.
+**Efeito narrativo:** Cartazes úmidos de recompensa batem nas paredes do beco e obrigam o alvo marcado a largar o apetrecho mais leve para escapar. No meio da correria, três suprimentos e pistas novas aparecem à mão do sujeito antes da ronda apontar na esquina.
+**Custo e limite:** O anúncio lento vira dor de cabeça se mirado no lado errado, além de drenar fôlego pesado para armar o espetáculo; sem cuidado, o rival vira o aperto em munição.
 **Sistema base:** alquimia
-**Fonte:** lor/set5/05PZ019
+**Fonte:** criação do jogo
 
 ## RUN-FEI-emboscada — Emboscada
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O cheiro de óleo quente mal sobe do bueiro e um aliado já ganha tração extra nos calcanhares para rasgar a guarda alheia. Se outros truques chegaram ao cinto há pouco, ele desliza pelos cantos escuros do beco sem que ninguém consiga travar seu passo.
-**Custo e limite:** A vantagem súbita some no fim da corrida e não protege quem recebeu o empurrão contra golpes diretos; isolada, vira só uma finta curta de pouco peso.
+**Efeito narrativo:** O cheiro de graxa mal sobe do bueiro e um aliado já ganha firmeza nos calcanhares para cortar a guarda rival. Se outras traquitanas chegaram à bolsa há pouco, ele escorrega pelos cantos molhados do beco sem que ninguém consiga travar seu salto.
+**Custo e limite:** O empurrão súbito apaga ao fim da corrida e não engrossa a defesa de quem recebeu a vantagem contra pancada franca; sozinho, não passa de uma finta curta.
 **Sistema base:** alquimia
-**Fonte:** lor/set5/05PZ020
+**Fonte:** criação do jogo
 
 ## RUN-FEI-linha-de-montagem — Linha de Montagem
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Apitos de fábrica cortam o vapor branco e duas esteiras empurram operários de forja com chaves inglesas e braços blindados para a frente da oficina. O aço bate no aço em compasso regular enquanto os dois tomam posição ombro a ombro.
-**Custo e limite:** A montagem lenta exige muita pressão acumulada e deixa o comandante exposto durante o arranque das máquinas; se o oponente varrer o pátio antes da saída, o investimento pesa.
+**Efeito narrativo:** Apitos curtos cortam o vapor da caldeira e duas passarelas despejam soldadores de avental grosso e braço reforçado para a frente do pátio. Ferro bate em ferro num ritmo seco enquanto a dupla toma posto ombro a ombro.
+**Custo e limite:** O arranque lento pede pressão acumulada e deixa o responsável vulnerável enquanto as máquinas aquecem; se o oponente limpar o chão antes de saírem, todo o gasto vira sucata.
 **Sistema base:** alquimia
-**Fonte:** lor/set5/05PZ026
+**Fonte:** criação do jogo
 
 ## RUN-FEI-disparo-chocante — Disparo Chocante
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O martelo de mercúrio carrega faíscas azul-claras e dispara um feixe crepitante que parte em dois clarões no meio da rua. Um raio acerta o inimigo marcado ou sua base fortificada enquanto o outro desvia direto contra um segundo alvo próximo.
-**Custo e limite:** A descarga lenta denuncia a mira enquanto as bobinas zumbem e exige espaço limpo para dobrar os impactos; escudos contra magia e retiradas ágeis reduzem o estrago.
+**Efeito narrativo:** Um cano de cobre preso a garrafas de salmoura chia azul até cuspir um raio que racha em dois clarões no meio da rua. Uma ponta bate no inimigo marcado ou no portão dele enquanto a outra desvia seca num segundo alvo vizinho.
+**Custo e limite:** A descarga lenta denuncia a mira enquanto as bobinas zumbem e cobra espaço limpo para dobrar os acertos; barreira contra magia e recuo ágil encolhem bastante o estrago.
 **Sistema base:** alquimia
-**Fonte:** lor/set5/05PZ027
+**Fonte:** criação do jogo
 
 ## RUN-FEI-anomalia-hextec — Anomalia Hextec
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O cristal azulado zumbe no suporte de latão, vira fumaça dourada e reescreve as próprias runas toda vez que um novo ciclo começa. Ninguém sabe de antemão qual obra de peso vai sair daquela instabilidade brilhante até a mão decidir apertar o gatilho.
-**Custo e limite:** O efeito súbito cobra caro pela imprevisibilidade: segurar a peça até encaixar um feitiço útil deixa espaço morto na estratégia, e a forma sorteada nem sempre combina com a briga.
+**Efeito narrativo:** Um frasco cheio de azougue luminoso treme na braçadeira de latão, vira fumaça e troca o desenho da rolha toda vez que uma nova briga vira a página. Ninguém acerta de antemão qual feitiço pesado sai dali até o dedo quebrar o lacre.
+**Custo e limite:** O estalo súbito cobra caro pela incerteza: carregar o vidro esperando uma forma que presta deixa peso morto na bolsa, e a surpresa sorteada nem sempre serve para o aperto.
 **Sistema base:** alquimia
-**Fonte:** lor/set5/05PZ030
+**Fonte:** criação do jogo
 
 ## RUN-FEI-barragem-de-misseis — Barragem de Mísseis
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma bateria de tubos desajustados espirra fumaça e cospe foguetes ziguezagueantes pelos telhados sob protesto do próprio inventor. O projétil maior racha o peito do alvo principal enquanto os estilhaços e foguetes tortos chamuscam todo o bando rival.
-**Custo e limite:** A salva lenta leva tempo para acender cada pavio e entrega chance ampla de resposta antes da queda; quem tiver pele grossa mal sente os estouros laterais fora do centro.
+**Efeito narrativo:** Um caixote cheio de canos tortos espirra faísca e dispara rojões malucos pelos telhados sob xingamento do próprio dono. O maior estoura direto no peito do alvo escolhido enquanto os cacos e fagulhas laterais chamuscam o bando rival inteiro.
+**Custo e limite:** A bateria lenta demora para acender cada pavio e entrega folga ampla para proteção ou fuga antes da queda; quem veste couraça grossa mal sente os estouros de beirada.
 **Sistema base:** alquimia
-**Fonte:** lor/set5/05PZ038
+**Fonte:** criação do jogo
 
 ## RUN-FEI-energia-indomavel — Energia Indomável
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um obelisco aliado estala e implode em arcos azul-elétricos que correm pelas dunas até envolver um guerreiro da vanguarda. A descarga dobra a força nos braços e enrijece o corpo para aguardar o impacto; sem monumento para queimar, a chama sobe bem mais tímida.
-**Custo e limite:** O pico súbito não devolve o marco destruído após o choque, e o vigor ganho evapora assim que a trocação esfria; usá-lo no vazio desperdiça o potencial completo.
+**Efeito narrativo:** Um marco de pedra aliado racha e se desfaz em estalos azulados que correm pelo chão até abraçar um lutador da frente. A carga dobra o peso nos braços e endurece o couro para o choque; sem marco para quebrar, o brilho sobe bem mais tímido.
+**Custo e limite:** O pico súbito não levanta de volta o marco destruído, e o vigor ganho some quando a poeira da troca esfria; solto no vazio, desperdiça o melhor da faísca.
 **Sistema base:** mana
-**Fonte:** lor/set5/05SH004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ritual-arcano — Ritual Arcano
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A areia vítreia levita ao redor de um pilar antigo — ou de uma gema de mana trincada — até ambos virarem pó luminescente. Desse sacrifício salta uma lança elétrica branca que atravessa o peito do oponente escolhido com estrondo seco.
-**Custo e limite:** A conjuração lenta exige destruir uma estrutura do próprio lado ou abrir mão de reserva vital, além de abrir janela clara para o inimigo desviar ou responder.
+**Efeito narrativo:** Cascalho fino sobe em volta de um pilar velho — ou de uma lasca de mana rachada — até virar cinza branca no ar. Do sacrifício nasce uma lança comprida de calor que atravessa o peito do oponente marcado num estalo seco.
+**Custo e limite:** O preparo lento cobra derrubar uma estrutura do próprio lado ou abrir mão de reserva vital, além de abrir janela clara para o inimigo esquivar ou revidar.
 **Sistema base:** mana
-**Fonte:** lor/set5/05SH007
+**Fonte:** criação do jogo
 
 ## RUN-FEI-serventia-da-desolacao — Serventia da Desolação
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 4 · rank: A · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Cinzas douradas rodopiam sobre os escombros e erguem uma estátua de estase dourada marcada com runas do deserto. Cada companheiro tombado e cada monumento partido no entrevero recente fica guardado ali dentro em silêncio até a pedra rachar e libertar ecos exatos.
-**Custo e limite:** O selo súbito exige quase toda a energia de uma expedição inteira e nada resgata se ninguém caiu há pouco; derrubar a estátua ou conter o avanço retarda a libertação.
+**Efeito narrativo:** Cinzas finas rodam sobre os escombros e fecham uma urna de barro clara riscada com marcas antigas. Cada parceiro caído e cada marco partido na escaramuça recente ficam guardados em silêncio até a tampa rachar e devolver ecos fiéis.
+**Custo e limite:** O selo súbito raspa quase todo o mana de uma expedição inteira e nada salva se ninguém tombou há pouco; partir a urna ou segurar o avanço atrasa a saída.
 **Sistema base:** mana
-**Fonte:** lor/set5/05SH018
+**Fonte:** criação do jogo
 
 ## RUN-FEI-constructo-da-desolacao — Constructo da Desolação
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Faíscas turquesa riscam a laje quente e moldam duas possibilidades na poeira: um acólito devoto de túnica queimada pronto para demolição, ou um obelisco pesado que ancora a região. A escolha nasce na hora e fica pronta para descer ao combate.
-**Custo e limite:** A faísca súbita não bota nenhuma peça direto no terreno nem resolve ameaça imediata; ainda será preciso pagar fôlego e tempo depois para erguer o aliado ou o pilar escolhido.
+**Efeito narrativo:** Faíscas secas riscam a laje quente e desenham duas saídas na poeira: um carregador teimoso pronto para pôr abaixo qualquer muro, ou um marco de pedra que firma o terreno. A escolha fica rabiscada na mão, aguardando a hora de descer.
+**Custo e limite:** O rabisco súbito não bota nada de pé na hora nem segura ameaça imediata; depois ainda cobra fôlego e tempo para levantar o ajudante ou o pilar escolhido.
 **Sistema base:** mana
-**Fonte:** lor/set5/05SH020
+**Fonte:** criação do jogo
 
 ## RUN-FEI-duelo-no-deserto — Duelo no Deserto
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Poeira fina gira num círculo estreito entre dois combatentes sob o sol a pino de Shurima. A rajada seca trava os ombros do oponente, alivia o peso da lâmina dele e força o choque frontal com o aliado escolhido em troca de golpes limpa.
-**Custo e limite:** O desafio lento deixa o alvo avisado e aberto para escudos ou retiradas antes do encontro; se o aliado estiver ferido demais, ainda pode cair no embate direto.
+**Efeito narrativo:** Areia grossa gira num círculo apertado entre dois combatentes sob o calor pesado de Shurima. A ventania seca trava o ombro do rival, tira peso da lâmina dele e empurra o choque direto contra o aliado escolhido numa troca franca.
+**Custo e limite:** O desafio lento avisa o alvo com antecedência e deixa margem para escudo ou fuga; se o aliado estiver moído demais, ainda corre risco de cair no encontro.
 **Sistema base:** mana
-**Fonte:** lor/set5/05SH022
+**Fonte:** criação do jogo
 
 ## RUN-FEI-escuridao-perfurante — Escuridão Perfurante
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um facho negro orlado de luz pálida rasga a bruma espessa e atravessa a armadura do inimigo escolhido. A energia drenada recua pelo mesmo feixe até fechar cortes no corpo aliado e devolver fôlego à defesa.
-**Custo e limite:** O disparo lento demanda concentração alta e deixa o lançador imóvel enquanto a linha drena; se o adversário abater ou esconder o alvo antes do acerto, a cura também some.
+**Efeito narrativo:** Um fio espesso de névoa escura com borda pálida corta o ar e fura a couraça do rival escolhido. O fôlego puxado volta pelo mesmo cordão até fechar cortes no corpo de um companheiro e firmar a defesa.
+**Custo e limite:** A puxada lenta exige cabeça quieta e prende o conjurador no lugar enquanto o fio drena; se o inimigo abater ou esconder o alvo antes do toque, a cura se perde junto.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set5/05SI003
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sombra-da-alvorada — Sombra da Alvorada
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Luz alva e névoa escura giram num mesmo corte quando o clarão da aurora atravessa o alvo e apaga sua resistência. O sopro frio que sobra arrasta-se pela fila inimiga inteira e entorpece cada braço armado por um instante longo.
-**Custo e limite:** O golpe lento cobra uma parcela enorme da reserva maldita e permite resposta rápida para salvar o alvo principal; contra tropas sem lâmina ativa, o enfraquecimento coletivo pouco pesa.
+**Efeito narrativo:** Luar frio e bruma fina giram num único talho que atravessa o alvo e apaga sua resistência. A lufada gelada que sobra corre pela fila inimiga inteira e deixa cada pulso armado pesado e lerdo por um bom tempo.
+**Custo e limite:** O golpe lento raspa uma talagada enorme de energia amaldiçoada e dá tempo para reação rápida salvar o alvo principal; contra gente desarmada, o peso coletivo mal conta.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set5/05SI016
+**Fonte:** criação do jogo
 
 ## RUN-FEI-cogumelo-de-proximidade — Cogumelo de Proximidade
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um chapéu roxo salta do mato de Bandópolis e espoca nuvem de esporos ardidos na canela do oponente. Caso outra armadilha ou bênção já tenha disparado no entrevero, o fungo estufa mais e explode numa labareda púrpura bem mais dolorida.
-**Custo e limite:** A detonação lenta denuncia o rastro no ar antes do estalo e fica fraca demais quando disparada a frio; adversários atentos usam o intervalo para proteger quem foi marcado.
+**Efeito narrativo:** Um fungo roxo salta do matagal de Bandópolis e estoura pó ardido na canela do oponente. Se outra armadilha ou bênção já disparou no mesmo entrevero, o chapéu incha mais e espoca um estouro bem mais doído.
+**Custo e limite:** A explosão lenta entrega o rastro antes de bater e sai fraca quando jogada a frio; adversário atento usa o intervalo para cobrir quem foi marcado.
 **Sistema base:** mana
-**Fonte:** lor/set6/06BC030
+**Fonte:** criação do jogo
 
 ## RUN-FEI-solte-a-bomba — Solte a Bomba
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma lata amassada cheia de molas e pólvora cai quicando no pé do inimigo, abre um estalo fumacento no couro e deixa uma bomba improvisada armada ao lado. Mesmo depois da fumaça inicial, o pavio chiando segue chamando atenção sobre o terreno.
-**Custo e limite:** O arremesso lento exige espaço livre na área para largar o artefato e não detona tudo no mesmo instante; inimigos ligeiros escapam do centro antes que o resto da carga estrague a formação.
+**Efeito narrativo:** Uma lata amassada de pólvora e mola cai quicando no pé do inimigo, dá um estalo fumacento no couro e deixa um pavio curto chiando ali ao lado. Mesmo depois da primeira nuvem, a coisa segue ameaçando quem pisa perto.
+**Custo e limite:** O arremesso lento pede chão livre para largar o artefato e não detona toda a carga de uma vez; gente ligeira sai do círculo antes de o resto do estrago alcançar a fila.
 **Sistema base:** mana
-**Fonte:** lor/set6/06BC039
+**Fonte:** criação do jogo
 
 ## RUN-FEI-contapedras-bandopolitano — Contapedras Bandopolitano
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Pedrinhas pintadas correm entre dedos peludos num tabuleiro improvisado e apontam uma de três engenhocas passageiras de Bandópolis: um arpão elétrico, um refrão valente de incentivo ou uma geringonça barulhenta. A escolha estala na hora com brilho yordle.
-**Custo e limite:** O truque súbito traz só uma saída efêmera que desaparece se não for usada logo; decidir errado desperdiça a brecha sem entregar defesa nem impacto direto.
+**Efeito narrativo:** Três búzios riscados giram entre os dedos sobre o banco de madeira e apontam uma de três traquitanas rápidas de Bandópolis: uma fisga de choque curto, uma cantiga seca de incentivo ou uma geringonça barulhenta. A escolha sai na hora, pronta para a confusão.
+**Custo e limite:** O palpite súbito rende apenas uma saída passageira que murcha se não for gasta logo; escolher errado torra a brecha sem dar proteção nem pancada direta.
 **Sistema base:** mana
-**Fonte:** lor/set6/06BC040
+**Fonte:** criação do jogo
 
 ## RUN-FEI-prisao-cosmica — Prisão Cósmica
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um acorde sereno de sino ecoa acima dos arbustos e dispara um orbe dourado que prende o adversário numa aura de luz vibrante enquanto sinos invisíveis ficam espalhados pelo caminho dos aliados. A batida machuca o alvo e trava sua investida com eco prolongado.
-**Custo e limite:** A projeção rápida depende de fôlego limpo e cede caso o inimigo bloqueie o feitiço ou retire a presa; os sinos plantados demoram a render e não salvam quem já caiu.
+**Efeito narrativo:** Uma badalada grave de bronze corta o vento e arremessa uma boia dourada que agarra o rival num nó de luz enquanto sinetas ocultas se espalham pelo caminho dos aliados. A batida castiga o alvo e segura sua investida com zumbido comprido.
+**Custo e limite:** A projeção rápida precisa de fôlego limpo e cai por terra se o inimigo travar o feitiço ou tirar a presa dali; as sinetas demoram a render e não levantam quem já tombou.
 **Sistema base:** mana
-**Fonte:** lor/set6/06BC044
+**Fonte:** criação do jogo
 
 ## RUN-FEI-poeirinha-espirrenta — Poeirinha Espirrenta!
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um saquinho de pó furta-cor rasga no ar e faz todo o grupo espirrar nuvens douradas que inflam músculos e ânimo. Criaturas nascidas por portais ou conjuração absorvem o dobro do pó brilhante e crescem com risada aguda no meio da poeira.
-**Custo e limite:** O espalhar súbito exige fôlego considerável e rende pouco sobre uma formação vazia; fora de tropas conjuradas, o empurrão é modesto e não atravessa escudos mais grossos.
+**Efeito narrativo:** Um punhado de pó prateado estoura no ar e arranca espirro barulhento da tripulação inteira, enchendo ombros e pernas de vigor novo. Criaturas puxadas de fora por portais ou magia absorvem o dobro da pitada e crescem rindo no meio da poeira.
+**Custo e limite:** O espalho súbito cobra bastante mana e rende quase nada com convés vazio; fora de gente conjurada, o reforço é tímido e não rompe escudo pesado.
 **Sistema base:** mana
-**Fonte:** lor/set6/06BC045
+**Fonte:** criação do jogo
 
 ## RUN-FEI-prece-atendida — Prece Atendida
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um cântico grave dos sacerdotes buhru bate contra o casco molhado e faz a água turva borbulhar entre as tábuas. Com entrega curta, brota um tentáculo ágil; se a devoção empenhar reserva pesada, a serpente d'água irrompe enorme e molha todo o convés.
-**Custo e limite:** A reza lenta exige firmeza enquanto o mar responde e expõe o invocador a ataques apressados; pagar o preço cheio seca recursos para qualquer reação seguinte.
+**Efeito narrativo:** Um murmúrio grave de boca de porto bate na borda da embarcação e faz a água escura ferver entre as fendas. Com fôlego curto, sobe um braço de polvo ágil; se o conjurador empenhar vontade pesada, a massa d'água se ergue enorme e encharca o tabuado todo.
+**Custo e limite:** A ladainha lenta pede pé firme enquanto o mar atende e deixa quem canta exposto a bote ligeiro; pagar o preço cheio esvazia a reserva para qualquer reação seguinte.
 **Sistema base:** haki
-**Fonte:** lor/set6/06BW015
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sermao-da-correnteza — Sermão da Correnteza
 `sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma voz trovejante sobrepõe o barulho das ondas e arremessa uma coluna de água salgada que achata o inimigo marcado. O mesmo jato desperta um tentáculo vigoroso no cais e ainda respinga força bruta contra a muralha da base adversária.
-**Custo e limite:** O sermão lento denuncia a direção da onda enquanto cresce no canal e cobra muito fôlego naval; se o rival abrigar o alvo principal, parte da punição escorre pelo ralo.
+**Efeito narrativo:** Um berro rouco abafa o estrondo da rebentação e arremessa um paredão de salmoura que achata o rival marcado. O mesmo tranco acorda um braço marinho no píer e ainda respinga pancada bruta na parede da base inimiga.
+**Custo e limite:** O anúncio lento mostra de que lado a água vem crescendo e drena muito haki naval; se o oponente esconder o alvo principal, parte da punição escorre pelo convés.
 **Sistema base:** haki
-**Fonte:** lor/set6/06BW021
+**Fonte:** criação do jogo
 
 ## RUN-FEI-golpe-de-tentaculo — Golpe de Tentáculo
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** As tábuas do píer estalam quando uma massa verde-escura se ergue da espuma e engrossa o braço mais forte invocado na água. Logo em seguida, o tentáculo chicoteia o oponente escolhido num choque brutal de ventosas e lâminas cruzadas.
-**Custo e limite:** O preparo lento dá espaço para o inimigo recuar ou cortar a investida antes da batida, e o monstro também apanha de volta na troca franca; sem alvo vivo, resta só a criatura erguida.
+**Efeito narrativo:** Os postes do cais rangem quando uma massa esverdeada sobe da espuma e engrossa a criatura mais forte chamada da água. Em seguida, o braço de ventosa chicoteia o inimigo escolhido num choque seco de pancada e ferro.
+**Custo e limite:** A armação lenta deixa tempo para o rival sair de perto ou aparar antes da batida, e o bicho também leva revide no choque; sem alvo vivo, sobra só a criatura erguida.
 **Sistema base:** haki
-**Fonte:** lor/set6/06BW028
+**Fonte:** criação do jogo
 
 ## RUN-FEI-olho-de-nagacaburos — Olho de Nagacáburos
 `sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A névoa marinha se abre em anel verde-ouro com um olhar antigo brilhando sob a maré de Sentina. Um tentáculo irrompe do convés molhado enquanto duas novas alternativas de combate caem depressa ao alcance do capitão, trazendo providência salgada.
-**Custo e limite:** O chamado súbito exige reserva alta para sobreviver à resposta da deusa das marés e deixa o convés apertado se não houver espaço para receber o rebento nem tempo de usar o que chegou.
+**Efeito narrativo:** A maresia se abre num anel verde-ouro enquanto um olho enorme brilha por baixo da água grossa. Um braço de polvo rasga o convés molhado e duas novas saídas de briga saltam depressa à mão de quem comanda, com cheiro de salitre forte.
+**Custo e limite:** O chamado súbito exige fôlego alto para aguentar o tranco do fundo e aperta o espaço se não houver lugar para o rebento nem tempo para aproveitar o que veio.
 **Sistema base:** haki
-**Fonte:** lor/set6/06BW030
+**Fonte:** criação do jogo
 
 ## RUN-FEI-recompensa-rica — Recompensa Rica
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Moedas pesadas chovem sobre o balcão de uma taverna do porto e compram atenção imediata de quem quer lucrar rápido. Entre mercenários, contrabandistas e corsários que se oferecem, o capitão aponta um aliado pronto para pagar na hora.
-**Custo e limite:** O suborno súbito abre opções só dentro do que a bolsa ainda aguenta custear e não coloca ninguém no convés sem novo gasto; em aperto financeiro, sobra apenas conversa fiada.
+**Efeito narrativo:** Moedas grossas caem em monte no balcão da taverna e puxam na hora o olhar de quem vende o braço por dinheiro. Entre brigões, batedores e corsários de beira-cais que levantam a mão, o capitão aponta um contratado para pagar ali mesmo.
+**Custo e limite:** A oferta súbita só abre opções dentro do que a bolsa ainda aguenta e não bota ninguém em pé sem novo gasto; com o bolso vazio, vira apenas conversa fiada.
 **Sistema base:** haki
-**Fonte:** lor/set6/06BW037
+**Fonte:** criação do jogo
 
 ## RUN-FEI-picaretagem — Picaretagem
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Enquanto o rival ainda limpa a poeira de um saque ou confusão no cais, dedos rápidos espiam por baixo do manto dele. Uma cópia de alguma tática comum que ele guardava muda de lado antes que qualquer olho perceba a falta.
-**Custo e limite:** O truque súbito sai bem mais barato depois de um golpe certeiro na base adversária, mas fracassa em copiar poderes de grandes capitães e vira aposta no escuro contra reservas vazias.
+**Efeito narrativo:** Enquanto o rival limpa a poeira depois de um tumulto ou saque no trapiche, mão ligeira escorrega por baixo do casaco dele. Uma cópia de alguma tática comum que ele guardava troca de dono antes de alguém notar o sumiço.
+**Custo e limite:** O golpe súbito sai bem mais em conta logo depois de uma pancada firme na base alheia, mas falha em copiar manobras de capitães grandes e vira tiro no escuro contra bolsa vazia.
 **Sistema base:** haki
-**Fonte:** lor/set6/06BW041
+**Fonte:** criação do jogo
 
 ## RUN-FEI-contapedras-sentinense — Contapedras Sentinense
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Pedras marcadas a faca rolam numa mesa manchada de rum enquanto olhares desconfiados vigiam as mãos de quem blefa. Do jogo sai uma arma passageira: pólvora extra para os canhões, passo esperto de finta ou isca ensanguentada para a baía.
-**Custo e limite:** O lance súbito obriga a usar a escolha depressa antes que o efeito se dissipe no salitre; cair no blefe errado queima fôlego à toa sem ferir nenhum corsário inimigo.
+**Efeito narrativo:** Dados riscados a faca rolam numa tábua melada de rum sob olhares desconfiados de quem confere as mangas. Do palpite sai um trunfo rápido: pólvora a mais pros canhões, finta curta de pé ou isca fresca jogada na baía.
+**Custo e limite:** O lance súbito obriga a usar a escolha antes que o salitre apague o efeito; errar a aposta queima vontade à toa sem arranhar nenhum oponente.
 **Sistema base:** haki
-**Fonte:** lor/set6/06BW043
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sangue-na-agua — Sangue na Água
 `sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um corte pequeno jorra uma gota vermelha na baía escura e faz barbatanas rasgarem a superfície em zigue-zague frenético. O ferimento leve acorda o instinto das feras à espreita e põe toda a tripulação novamente em postura de avanço.
-**Custo e limite:** A investida lenta avisa o cheiro antes da corrida e depende de tropas prontas para morder logo depois; se o grupo já estiver sem fôlego ou disperso, o empurrão se perde na maré.
+**Efeito narrativo:** Um arranhão raso pinga vermelho na baía parada e faz barbatanas cortarem a água em zigue-zague apressado. O cheiro leve acorda os bichos à espreita e coloca a tripulação inteira de volta em postura de bote.
+**Custo e limite:** A investida lenta avisa o cheiro antes da corrida e depende de gente pronta para morder logo atrás; se o grupo estiver quebrado ou espalhado, o empurrão se perde na maré.
 **Sistema base:** haki
-**Fonte:** lor/set6/06BW045
+**Fonte:** criação do jogo
 
 ## RUN-FEI-fascinacao — Fascinação
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um perfume doce e estranho cruza o mármore branco de Demacia e desperta uma carcaça dócil de olhos brilhantes entre as colunas. A criatura surge já afiada com um toque a mais de veneno nas garras, esperando servir de alimento para quem vier depois.
-**Custo e limite:** A invocação súbita deixa uma peça frágil que não segura sozinha um ataque direto; sem um companheiro capaz de absorver sua essência antes da queda, o encanto se apaga rápido.
+**Efeito narrativo:** Um cheiro doce e esquisito passa pelos pilares brancos de Demacia e acorda um bicho manso de casca mole e olhar vidrado. A criatura já surge com uma gota a mais de veneno nas garras, esperando para servir de sustento a quem vier depois.
+**Custo e limite:** O chamado súbito deixa uma peça franzina que não segura nem um chute direto; sem parceiro capaz de puxar o proveito antes da queda, o encanto seca depressa.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6/06DE030
+**Fonte:** criação do jogo
 
 ## RUN-FEI-decreto-real — Decreto Real
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O selo dourado da coroa estala sobre o pergaminho e endireita ombros cansados no pátio de pedra. O comando permite escolher entre reforçar um soldado para desafiar e travar um rival à força, ou trazer um lorde honrado em armadura polida para a linha.
-**Custo e limite:** A ordem súbita exige pulso firme e não oferece as duas benesses juntas; se o escolhido para o reforço já estiver cercado por magia ou veneno, o reforço de coragem não segura tudo.
+**Efeito narrativo:** O lacre de cera estala no papel e apruma os ombros cansados no pátio de pedra. A ordem deixa escolher entre engrossar um combatente para travar um rival à força, ou trazer um guarda-mor de couraça limpa direto para a linha.
+**Custo e limite:** A decisão súbita pede pulso firme e nunca entrega as duas coisas juntas; se o reforçado já estiver preso por magia ou peçonha, a coragem extra não segura tudo.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6/06DE037
+**Fonte:** criação do jogo
 
 ## RUN-FEI-contapedras-demaciano — Contapedras Demaciano
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Pedras claras alinham-se num pano bordado com o emblema da coroa e liberam um recurso efêmero da disciplina militar: barreira prismática contra impacto, algema firme para deter um inimigo ou brado coletivo de ataque pela nação.
-**Custo e limite:** A consulta súbita cobra cuidado porque a técnica puxada some caso não seja aplicada logo; em meio à correria sem preparo prévio, o custo somado pode travar o contra-ataque.
+**Efeito narrativo:** Três placas de osso alinham-se sobre pano dobrado e soltam uma saída passageira da disciplina de caserna: casca de luz contra pancada, corrente curta para travar um inimigo ou brado grosso para empurrar toda a fila.
+**Custo e limite:** A consulta súbita exige pressa porque a técnica some se não for usada logo; em plena correria sem preparo, o custo somado pode travar o contra-ataque.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6/06DE042
+**Fonte:** criação do jogo
 
 ## RUN-FEI-luz-inspiradora — Luz Inspiradora
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um feixe quente e límpido rompe as nuvens cinzentas sobre o pátio de petricita e acende o brasão no peito de cada companheiro. A confiança limpa ergue escudos e reforça braços inteiros com espírito firme que permanece após o brilho baixar.
-**Custo e limite:** O chamado lento entrega o plano antes do choque e rende pouco quando há poucos soldados de pé; inimigos ligeiros aproveitam a pausa para enfraquecer a fila antes do avanço.
+**Efeito narrativo:** Um raio limpo de sol fura as nuvens sobre o pátio de calçada clara e aquece o ferro no peito de cada companheiro. A confiança seca levanta os escudos e deixa os braços firmes mesmo depois de o clarão sumir.
+**Custo e limite:** O aviso lento denuncia o plano antes do choque e rende pouco quando sobra pouca gente de pé; rival ligeiro aproveita a pausa para ferir a fila antes da marcha.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6/06DE045
+**Fonte:** criação do jogo
 
 ## RUN-FEI-pavor-glacial — Pavor Glacial
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma rajada branca trava os tendões do oponente e transforma seu golpe num empurrão morto de frio. Ao mesmo tempo, lobos de presas de geada saem da nevasca em matilha fechada, mais fortes a cada vez que o inverno já mordeu alguém antes.
-**Custo e limite:** O avanço lento dá margem para o alvo esquivar ou responder enquanto o uivo se aproxima; sem inimigos congelados anteriormente, a matilha surge magra e precisa de tempo para assustar.
+**Efeito narrativo:** Uma rajada branca trava os pulsos do adversário e transforma sua estocada num empurrão morto de frio. Ao mesmo tempo, cães de presa gelada saem do vento em matilha cerrada, mais bravos quanto mais vezes o gelo já mordeu alguém antes.
+**Custo e limite:** O avanço lento abre brecha para esquiva ou revide enquanto o uivo cresce; sem gente travada no frio anteriormente, a matilha aparece mirrada e demora a intimidar.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6/06FR029
+**Fonte:** criação do jogo
 
 ## RUN-FEI-gelo-rachado — Gelo Rachado
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um estalo seco corre sob as botas do inimigo e desenha veias azuis no gelo fino ao redor dos tornozelos. O frio não trava na hora: sobe devagar pela perna e endurece ombros e punhos justo no instante seguinte, derrubando o peso do próximo golpe.
-**Custo e limite:** Disparo súbito de aço frio que só pega em cheio se o alvo pisar terreno firme ou molhado; contra quem recua rápido para longe da crosta rachada, o torpor vira apenas arrepio passageiro.
+**Efeito narrativo:** Um estalo fino corre sob as botinas rivais e abre riscos brancos numa poça congelada ao redor do tornozelo. O frio não para na hora: sobe devagar pela canela e endurece o ombro justo no instante seguinte, tirando peso do próximo golpe.
+**Custo e limite:** O disparo súbito só pega firme se o alvo pisa chão molhado ou pedra dura; quem salta rápido para longe do gelo trincado sente apenas um arrepio curto.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6/06FR037
+**Fonte:** criação do jogo
 
 ## RUN-FEI-asas-da-criofenix — Asas da Criofênix
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma rajada de plumas cristalinas rasga o céu inteiro de Freljord e varre o campo numa cortina branca de granizo afiado, derrubando fileiras inteiras de uma só vez. Quando o conjurador já sustenta reserva plena, a mesma neve limpa fecha cortes nos aliados e devolve o fôlego do bando.
-**Custo e limite:** Invocação lenta que deixa os braços abertos enquanto o vento sopra; exige fôlego largo e cobre ambos os lados do convés, machucando quem estiver desabrigado perto da nevasca.
+**Efeito narrativo:** Um vento sudoeste rasga o céu de Freljord e desaba granizo afiado sobre o campo inteiro, tombando fileiras de uma vez. Quando o conjurador mantém reserva cheia, a mesma nevasca seca fecha cortes dos aliados e devolve o fôlego do grupo.
+**Custo e limite:** A chamada lenta mantém os braços abertos enquanto a ventania sopra; raspa fôlego pesado e varre os dois lados do convés, atingindo quem ficou sem abrigo.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6/06FR038
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ferocidade-do-garreroz — Ferocidade do Garreroz
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O companheiro escolhido arqueia as costas, estala ossos e rompe as costuras do casaco enquanto pelos grossos, garras curvas e presas de alfa cobrem o corpo num piscar de olhos. De um batedor comum nasce um predador da tundra capaz de arrebentar escudos na marrada.
-**Custo e limite:** Transformação súbita de pulso alto que exige já haver um aliado de pé para receber o surto; gasta quase todo o gás do ferro no sangue e mantém a ferocidade bruta até a fera cansar.
+**Efeito narrativo:** O companheiro escolhido curva o lombo, estala a espinha e arrebenta o casaco enquanto pelo grosso, pata pesada e chifres curtos cobrem o corpo em segundos. De um vigia comum salta um touro peludo pronto para partir escudo na cabeçada.
+**Custo e limite:** A mudança súbita pede um aliado inteiro de pé para segurar o tranco; suga quase todo o gás do ferro negro e só acalma quando a fera cansa.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6/06FR039
+**Fonte:** criação do jogo
 
 ## RUN-FEI-encenacoes-nefastas — Encenações Nefastas
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma cortina invisível corta o palco e pétalas escuras giram em volta de um combatente já ferido, arrancando o alvo da troca antes que a próxima lâmina chegue. Vale tanto para tirar um aliado por um triz quanto para expulsar um intruso frágil da cena.
-**Custo e limite:** Ato rápido que só engole quem já perdeu firmeza ou sangrou bastante; guerrilheiros inteiros e encouraçados ficam firmes no tabuleiro sem dar bola para o truque teatral.
+**Efeito narrativo:** Um pano grosso cai de lado sobre a briga e folhas secas giram em volta de um combatente já ferido, tirando o alvo dali antes da próxima lâmina. Serve tanto para salvar aliado por um triz quanto para varrer intruso cansado do convés.
+**Custo e limite:** A saída rápida só puxa quem já perdeu firmeza ou sangrou bastante; gente inteira e bem encouraçada ignora o truque e continua plantada no lugar.
 **Sistema base:** reiatsu
-**Fonte:** lor/set6/06IO005
+**Fonte:** criação do jogo
 
 ## RUN-FEI-emboscada-do-dragao — Emboscada do Dragão
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tinta espiritual escorre do ar e toma forma de dois pequenos dragões esmeraldas, com escamas fumegantes e presas curtas, que mergulham de uma vez sem esperar ordem de formação. A investida força a guarda inimiga a gastar braço e atenção fora de hora.
-**Custo e limite:** Ritmo lento que anuncia o desenho no céu antes da mordida; os filhotes de espírito se desfazem logo após o choque, exigindo que a brecha aberta seja aproveitada depressa.
+**Efeito narrativo:** Tinta esverdeada escorre do ar e vira duas serpentes curtas de escama fumacenta, que mergulham juntas sem esperar sinal. O bote repentino obriga a guarda inimiga a gastar braço e olho antes da hora.
+**Custo e limite:** O preparo lento mostra o rabisco no céu antes da mordida; as duas figuras se desmancham logo após o impacto, cobrando pressa para aproveitar a abertura.
 **Sistema base:** reiatsu
-**Fonte:** lor/set6/06IO009
+**Fonte:** criação do jogo
 
 ## RUN-FEI-chamado-dos-kinkou — Chamado dos Kinkou
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O toque seco de madeira oca ecoa entre galhos e telhados, puxando à cena um guardião mascarado de túnica leve — na hora ou justo na virada seguinte do combate. Junto da chegada, um sinal rápido reorganiza as cartas na manga de quem comanda a tropa.
-**Custo e limite:** Chamado lento que precisa de fôlego limpo e silêncio relativo para não falhar; se o santuário ou corredor estiver bloqueado por chamas e barulho, o reforço atrasa.
+**Efeito narrativo:** Duas batidas ocas em bambu seco atravessam o pátio e trazem um vigia de pano no rosto na hora ou na virada seguinte do embate. Junto da chegada, um gesto discreto rearruma os truques que o comandante guarda no bolso.
+**Custo e limite:** O toque lento pede fôlego calmo e algum silêncio para ecoar direito; se o corredor estiver cheio de fumaça e berro, o reforço atrasa.
 **Sistema base:** reiatsu
-**Fonte:** lor/set6/06IO012
+**Fonte:** criação do jogo
 
 ## RUN-FEI-tempestade-de-laminas — Tempestade de Lâminas
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A cada floreio de leque e passo de dança, uma lâmina adicional se solta da manga e acompanha o corte em arco prateado. A coreografia deixa o ar zumbindo com aço suspenso, multiplicando cada avanço futuro numa chuva fina de estocadas.
-**Custo e limite:** Execução lenta que abre a guarda inteira durante o compasso inicial; cobra fôlego constante de espírito e perde força quando o adversário interrompe a cadência da dançarina.
+**Efeito narrativo:** A cada giro de pulso, mais um facão salta da manga e acompanha o corte num arco brilhante. A roda de aço solto deixa o ar chiando e multiplica os próximos avanços numa chuva curta de espetadas.
+**Custo e limite:** A armação lenta deixa a guarda inteira aberta no começo do giro; exige fôlego firme de reiatsu e desanda se o rival cortar a cadência antes do segundo volteio.
 **Sistema base:** reiatsu
-**Fonte:** lor/set6/06IO033
+**Fonte:** criação do jogo
 
 ## RUN-FEI-contapedras-ioniano — Contapedras Ioniano
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Três seixos polidos rodam na palma e brilham em jade suave, entregando à escolha imediata um recuo de teatro, um chá restaurador de folhas ou uma troca sincronizada de posição entre aliados. O truque transforma uma única pedra num leque de saídas limpas.
-**Custo e limite:** Gesto súbito e barato que se desfaz assim que a opção é escolhida; a solução gerada precisa ser usada logo ou vira poeira serena antes do próximo respiro.
+**Efeito narrativo:** Três seixos lisos rolam na palma da mão e acendem em tom de jade, abrindo escolha imediata entre um recuo ligeiro, um gole quente que acalma o corte ou uma troca exata de lugar entre dois companheiros.
+**Custo e limite:** Gesto súbito e barato que se apaga assim que uma opção sai; o recurso puxado precisa servir logo ou vira poeira quieta antes do respiro seguinte.
 **Sistema base:** reiatsu
-**Fonte:** lor/set6/06IO036
+**Fonte:** criação do jogo
 
 ## RUN-FEI-apoio-moral — Apoio Moral
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um halo azulado de aço espiritual envolve o ombro do parceiro na hora exata da pancada, absorvendo o choque brutal sem deixar um arranhão atravessar a pele. O esforço sai bem mais leve quando quem invoca já lutou lado a lado amparando outro companheiro.
-**Custo e limite:** Aparo súbito que quebra depois de segurar um único impacto forte; se o inimigo atacar duas vezes seguidas com ferro leve, o segundo golpe entra direto na carne.
+**Efeito narrativo:** Um aro azulado fecha o ombro do parceiro no segundo exato da batida, engolindo o baque pesado sem deixar arranhão passar para o couro. O gasto cai bastante quando o conjurador já escorou outro companheiro na mesma peleja.
+**Custo e limite:** O amparo súbito trinca depois de segurar um único golpe forte; se o oponente emendar duas estocadas leves seguidas, a segunda entra direto na carne.
 **Sistema base:** reiatsu
-**Fonte:** lor/set6/06IO038
+**Fonte:** criação do jogo
 
 ## RUN-FEI-consulta-celeste — Consulta Celeste
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um feixe branco desce das constelações sobre toda a linha aliada, fechando feridas abertas até a pele voltar inteira. Na sequência, a firmeza de quem aguenta apanhar vira peso bruto nos braços, transformando defensores calejados em martelos de assalto.
-**Custo e limite:** Ritmo lento e caro que expõe a tropa inteira ao céu aberto enquanto o clarão desce; rende pouco para lutadores frágeis e exige disciplina para não desperdiçar a bênção.
+**Efeito narrativo:** Um jato de luz alva desce das estrelas abertas sobre toda a guarnição em pé, fechando rasgo de sabre e queimadura até a carne voltar firme. Em seguida, a têmpera de quem aguenta pancada no costado escorre pros punhos, virando casco rijo em marreta de abordagem.
+**Custo e limite:** Demora para descer e entrega a posição da tripulação inteira debaixo do céu aberto; quase não rende em combatente miúdo de pouca resistência e cobra mana pesada mesmo se quase ninguém tiver apanhado antes.
 **Sistema base:** mana
-**Fonte:** lor/set6/06MT036
+**Fonte:** criação do jogo
 
 ## RUN-FEI-contapedras-targonense — Contapedras Targonense
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Pedras talhadas com signos estelares giram no pulso e acendem a rota pedida: um voto curto de cura ao corpo inteiro, uma estrela saltadora arremessada em arco ou a graça pesada da montanha sobre um escudo. Mesmo sem virar a peça, o conjurador sente o astro gravado nela.
-**Custo e limite:** Sinal súbito de gasto modesto, mas a centelha da constelação esfria depressa se não for gasta na mesma sequência; não concede o feitiço inteiro de graça.
+**Efeito narrativo:** Três pedregulhos riscados a estilete estalam na palma molhada e apontam um caminho curto: um remendo quente pro bando todo, uma fagulha em curva que quica entre escudos ou o lastro da serra descendo sobre uma rodela. Mesmo sem escolher logo, o peso do risco já avisa qual rumo vai abrir.
+**Custo e limite:** Gesto súbito de gasto modesto, só que a faísca esfria num piscar de olhos se você enrolar; ainda exige bancar o fôlego do truque escolhido à parte.
 **Sistema base:** mana
-**Fonte:** lor/set6/06MT043
+**Fonte:** criação do jogo
 
 ## RUN-FEI-trifecta-celestial — Trifecta Celestial
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O céu acima de Targon se abre em três arcos concêntricos de poeira dourada e projeta três presságios distintos: um brilho miúdo para o aperto imediato, uma forma firme para o meio da refrega e um colosso astral para encerrar a disputa.
-**Custo e limite:** Chamada súbita que drena uma parcela pesada de mana de uma só vez; ter os três símbolos diante dos olhos não poupa o esforço de moldar cada um deles na cena.
+**Efeito narrativo:** O céu sobre a serra alta se parte em três arcos de poeira dourada e risca três presságios na água: uma faísca miúda para safar o aperto imediato, uma arma firme para segurar o meio da briga e um colosso de brasa alva para encerrar a contenda. Quem olha para cima vê o convés inteiro claro como meio-dia.
+**Custo e limite:** Chamada súbita que arranca uma fatia pesada de mana de uma só vez; enxergar os três presságios no alto não poupa o esforço nem o gasto de pôr cada um de pé na briga.
 **Sistema base:** mana
-**Fonte:** lor/set6/06MT045
+**Fonte:** criação do jogo
 
 ## RUN-FEI-bencao-de-mikael — Benção de Mikael
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O badalar límpido de um sino de prata corta a poeira e varre o corpo do aliado escolhido, arrancando gelo nos ossos, atordoamento, silêncio e marcas de caça de uma tacada. A postura da vítima se endireita na hora, mais rija e decidida.
-**Custo e limite:** Toque súbito que apaga amarras e malefícios de uma só pessoa, sem fechar ferimentos profundos nem devolver quem já caiu; depende de o som limpo alcançar o ouvido certo.
+**Efeito narrativo:** Um sino de prata bate seco no meio da fumaça e a onda limpa varre um marujo só, arrancando friagem dos ossos, tontura, mordaça e marca de caça de uma tacada. A espinha do sujeito estala de volta no prumo e ele já agarra a corda pronto pro próximo tranco.
+**Custo e limite:** Alívio súbito que só limpa travas e malefícios de uma pessoa por vez, sem costurar talho fundo nem levantar quem já caiu na tábua; se o barulho da peleja engolir a badalada, nada muda.
 **Sistema base:** mana
-**Fonte:** lor/set6/06MT049
+**Fonte:** criação do jogo
 
 ## RUN-FEI-desintegrar — Desintegrar
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma marca incandescente de cinza e brasa se cola à armadura do alvo sem quase doer no instante da marcação. Basta o próximo arranhão, flecha torta ou faísca encostar na fenda para o corpo inteiro desmoronar em fumaça seca e fuligem.
-**Custo e limite:** Feitiço rápido e barato que sozinho não machuca ninguém; se o aliado perder a chance de acertar o segundo toque ou o alvo recuar ileso, a brasa apaga sem estrago.
+**Efeito narrativo:** Um risco quente de cinza e brasa gruda na couraça do sujeito sem quase beliscar na hora. Mas basta o próximo arranhão, lasca de madeira ou estilhaço encostar nessa rachadura para a casca inteira se abrir em fumaça seca e poeira preta.
+**Custo e limite:** Marca rápida e barata em ferro negro que sozinha não arranca uma gota de sangue; se o bando falhar no segundo toque ou o alvo der no pé ileso, a brasa esfria e apaga sem cobrar nada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6/06NX014
+**Fonte:** criação do jogo
 
 ## RUN-FEI-execucao-estrategica — Execução Estratégica
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O comandante crava o bastão na terra e escolhe a ordem do cerco: duas estacas de aço e fumaça imobilizam dois oponentes de uma vez, ou um general da legião marcha pela brecha com estandarte alto para assumir o ritmo da vanguarda.
-**Custo e limite:** Ordem lenta que telegrafa a intenção no campo inteiro; convocar o oficial exige fôlego dobrado e deixa o flanco exposto enquanto as tropas trocam de formação.
+**Efeito narrativo:** O comandante bate o bastão no tabuado e escolhe como apertar o cerco: ou duas estacas de ferro e fumaça pregam dois rivais no lugar de uma só vez, ou um oficial de comando entra pela brecha com flâmula erguida para puxar a fila da abordagem.
+**Custo e limite:** Decreto lento que entrega o plano de longe antes de acontecer; chamar o oficial cobra fôlego dobrado e abre a guarda lateral enquanto a guarnição troca de posto.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6/06NX033
+**Fonte:** criação do jogo
 
 ## RUN-FEI-contapedras-noxiano — Contapedras Noxiano
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** As fichas manchadas de arena tilintam entre dedos calejados e trazem à tona uma de três lições de campanha: afiar o braço e a couraça, girar o machado num duelo veloz ou empunhar a lâmina tomada de quem já tombou no barro.
-**Custo e limite:** Lance súbito que entrega a peça efêmera apenas para o momento imediato; se a briga esfriar ou faltar aço livre na mão, a jogada não deixa reserva para depois.
+**Efeito narrativo:** Três chapas de ferro riscadas batem entre dedos grossos e soltam um conselho bruto de batalha: engrossar o braço e o gibão, rodar a lâmina num assalto rápido ou catar o aço que sobrou na mão de quem acabou de cair na lama.
+**Custo e limite:** Recurso súbito que só vale enquanto a poeira não baixa; se a luta arrefecer ou faltar metal livre para apanhar, a ficha esfria no bolso e vira sucata.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6/06NX037
+**Fonte:** criação do jogo
 
 ## RUN-FEI-convite-discreto — Convite Discreto
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um cartão carimbado desliza por baixo da porta entre vapores verdes e traz um especialista das vielas para o confronto: ou um impostor capaz de copiar postura e truques alheios, ou um arruaceiro de tanque químico pronto para varrer a rua.
-**Custo e limite:** Acerto súbito de baixo gasto que cobra decisão imediata antes de o mensageiro sumir no beco; nenhum dos contratados aceita esperar de graça por muito tempo.
+**Efeito narrativo:** Um envelope com cera verde desliza pela fresta entre vapores de óleo e chama um biscateiro de beco para o serviço: ou um farsante capaz de copiar trejeito e truque alheio, ou um brutamontes de tanque pressurizado louco para limpar o píer na pancada.
+**Custo e limite:** Contrato súbito barato que exige resposta antes de o estafeta sumir na viela; nenhum dos dois aceita esperar de graça e o reforço cobra preço cheio na hora de agir.
 **Sistema base:** alquimia
-**Fonte:** lor/set6/06PZ027
+**Fonte:** criação do jogo
 
 ## RUN-FEI-vitrolex-estridente — Vitrolex Estridente
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 4 · rank: A · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A engenhoca de Zaun gira um disco rachado, cospe faíscas azuladas e berra três acordes desafinados que sacodem vidraças e fones. Cada estalo sonoro cospe no colo do inventor um artefato ou truque novo de pequeno porte pronto para disparar.
-**Custo e limite:** Giro súbito caríssimo e ensurdecedor que denuncia a posição do grupo inteiro pela vizinhança; como o aparelho não tem botão de volume, cada tranco cobra um zumbido demorado no ouvido.
+**Efeito narrativo:** A caixa de engenho de Zaun roda um prato trincado, solta centelha azul e berra três acordes tortos que fazem janela e ouvido vibrarem no casco inteiro. Cada guincho cospe no colo do mecânico um apetrecho novo de bolso, pronto para acender no próximo fôlego.
+**Custo e limite:** Estampido súbito caro em alquimia que denuncia o esconderijo para meia cidade; como não há alavanca de abafar o berro, quem fica perto passa horas ouvindo apito fino no crânio.
 **Sistema base:** alquimia
-**Fonte:** lor/set6/06PZ032
+**Fonte:** criação do jogo
 
 ## RUN-FEI-camuflagem-garimpada — Camuflagem Garimpada
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma manta remendada com placas de latão, vidro fosco e óleo verde se fecha sobre o aliado e entorta a luz ao redor da silhueta. Quem observa de frente vê apenas fumaça torta e parede vazia, permitindo atravessar bloqueios desatentos.
-**Custo e limite:** Artifício súbito de costura frágil que não reforça o corpo nem segura pancada de perto; basta um inimigo atento enxergar através do truque ou acertar uma área ampla para rasgar o disfarce.
+**Efeito narrativo:** Uma colcha de placas de latão, vidro fosco e óleo esverdeado se fecha sobre o parceiro e entorta a claridade em volta do ombro dele. Quem vigia de frente só enxerga parede torta e névoa rala, jeito bom de furar piquete distraído sem levantar poeira.
+**Custo e limite:** Remendo súbito de costura bamba que não engrossa couro nem segura bordoada franca; basta olho vivo farejar o truque ou alguém varrer a área inteira para rasgar o pano.
 **Sistema base:** alquimia
-**Fonte:** lor/set6/06PZ038
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sucata-reaproveitada — Sucata Reaproveitada
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Peças tortas, engrenagens sem dente e planos velhos são atirados na bancada para dar lugar a engenhocas e recrutas mais parrudos tirados do fundo dos depósitos. Em poucos gestos, o lixo de uma oficina vira ferramenta afinada para o serviço.
-**Custo e limite:** Manobra súbita que só entrega resultado se houver material ou plano para sacrificar no ato; sem sucata para descartar, a banca fica vazia e a jogada não anda.
+**Efeito narrativo:** Parafuso espanado, mola quebrada e planta velha voam para o monte de ferro-velho para abrir espaço a ferramentas e mãos mais parrudas vindas do porão. Em duas mexidas, o entulho da oficina vira peça calibrada para segurar a peleja.
+**Custo e limite:** Arranjo súbito que só funciona com material ou plano sobrando para sacrificar na hora; se a bancada estiver limpa, nada sai do galpão e a aposta fica parada.
 **Sistema base:** alquimia
-**Fonte:** lor/set6/06PZ039
+**Fonte:** criação do jogo
 
 ## RUN-FEI-contapedras-piltovense — Contapedras Piltovense
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Peças finas de latão e cristal tilintam no tabuleiro e abrem o repertório da academia: um tremor direto para rachar muralhas, um raio que transforma bicho pequeno em máquina ou uma enxurrada de projetos novos em plena correria.
-**Custo e limite:** Jogada súbita de ajuste cirúrgico, mas cada peça gerada derrete a carga elétrica logo depois do uso; exige precisão para não perder o passo no meio de um experimento.
+**Efeito narrativo:** Três peças leves de latão e quartzo rolam no caixote e acendem a cartilha da oficina: um tranco seco para trincar alvenaria, uma descarga que transforma bicho miúdo em autômato ou um punhado de rascunhos frescos em plena correria.
+**Custo e limite:** Ajuste súbito de pontaria fina, mas cada peça consome a própria carga logo depois do uso; se você demorar para decidir, a mola solta sozinha e o ganho vai pro ralo.
 **Sistema base:** alquimia
-**Fonte:** lor/set6/06PZ043
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sobrecarga — Sobrecarga
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma película violeta se espalha pelos ombros e braços do aliado com cheiro acre de ozônio e poeira do deserto. O golpe seguinte passa direto por cima da defesa inimiga, enquanto uma película refratária envolve a pele para engolir um feitiço hostil.
-**Custo e limite:** Pulso súbito que anuncia força antes da investida; a carcaça mágica desaba no primeiro impacto arcano recebido, deixando o combatente exposto a qualquer segunda tentativa.
+**Efeito narrativo:** Uma película roxa estala pelos ombros do companheiro com cheiro de raio velho e areia quente. A investida seguinte fura guarda fechada como prego em tábua podre, enquanto a casca vidrada engole o primeiro feitiço que vier em resposta.
+**Custo e limite:** Reforço súbito que anuncia a pancada antes da hora; a camada mágica trinca e cai no primeiro tiro arcano recebido, deixando o marujo no osso contra qualquer segunda rajada.
 **Sistema base:** mana
-**Fonte:** lor/set6/06SH011
+**Fonte:** criação do jogo
 
 ## RUN-FEI-exploradora-do-vazio — Exploradora do Vazio
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um dardo afiado de energia roxa serpenteia rente ao chão em busca de carne viva e morde como estilhaço seco. Quando quem dispara já adaptou o corpo às marcas da fenda, o projétil ganha brilho denso e varre até guerreiros bem protegidos.
-**Custo e limite:** Lançamento lento e visível que deixa tempo de sobra para o inimigo erguer escudo ou sair da rota; antes de o usuário maturar suas adaptações, só atravessa alvos secundários.
+**Efeito narrativo:** Um dardo fino de energia arroxeada corre rente às tábuas caçando carne viva e belisca como caco de vidro. Se quem dispara já acostumou o corpo às marcas da fenda, o ferro brilha mais forte e atravessa até gente couraçada até os dentes.
+**Custo e limite:** Disparo lento e escancarado que dá tempo de sobra para erguer escudo ou dar um passo de lado; antes de o corpo amadurecer as marcas, só arranha alvo miúdo.
 **Sistema base:** mana
-**Fonte:** lor/set6/06SH017
+**Fonte:** criação do jogo
 
 ## RUN-FEI-contapedras-shurimane — Contapedras Shurimane
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Três placas de arenito estalam calor seco e despertam uma escolha do deserto: a fúria do predador marcando presa fraca, o peso solene do julgamento esmagando um invasor ou o fogo espiritual que esfria lâminas adversárias.
-**Custo e limite:** Consulta súbita que só permanece gravada na areia durante aquela refrega; desperdiçar a leitura antes do choque reduz as placas a pó amarelo sem valor.
+**Efeito narrativo:** Três cacos de arenito quente estalam na palma e mostram um ofício do areal: a fome do caçador marcando presa fraca, o peso do veredito esmagando quem invade ou a labareda mansa que entorpece ferro inimigo.
+**Custo e limite:** Leitura súbita que só segura a quentura até o fim da briga; se o sujeito vacilar antes de escolher, os cacos viram poeira amarela entre os dedos e somem no vento.
 **Sistema base:** mana
-**Fonte:** lor/set6/06SH042
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ritual-de-passagem — Ritual de Passagem
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O conjurador ajoelha sobre os destroços e empurra areia dourada para dentro das rachaduras, erguendo de novo um obelisco ou monumento que já havia desmoronado na luta. A pedra volta ao prumo ainda quente de magia solar.
-**Custo e limite:** Prece súbita que só desperta estruturas já abatidas no próprio confronto; num terreno onde nada caiu ainda, o rito não encontra pedra nem memória para reconstruir.
+**Efeito narrativo:** O conjurador finca o joelho no entulho, soca areia seca nas fendas e puxa de volta ao prumo um marco ou pilar que já tinha virado cascalho naquele combate. O bloco sobe inteiro, morno de magia solar, como se nunca tivesse tombado.
+**Custo e limite:** Conserto súbito que só enxerga estruturas derrubadas ali mesmo durante a contenda; em campo limpo, onde nada caiu ainda, a areia não acha base nem memória para levantar.
 **Sistema base:** mana
-**Fonte:** lor/set6/06SH048
+**Fonte:** criação do jogo
 
 ## RUN-FEI-chamado-da-gloria — Chamado da Glória
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O sol reflete em disco dourado erguido sobre as dunas e o ar vibra com cornetas distantes de Shurima, convocando uma relíquia do arsenal imperial direto para a mão do conjurador enquanto a areia gira aos seus pés. Adversários protegem os olhos diante do clarão seco e recuam um passo sem saber qual decreto régio cairá sobre o campo.
-**Custo e limite:** Disparo súbito de mana que cobra menos fôlego quando guerreiros ascendidos já pisaram na contenda, mas ainda drena bastante reserva se ativado a frio e revela o brilho do estandarte a quilômetros.
+**Efeito narrativo:** O sol bate num disco polido sobre as dunas e o ar vibra com cornetas distantes de Shurima, trazendo uma relíquia do paiol antigo direto para a mão livre enquanto o pó gira no tornozelo. Rival fecha meio olho diante do reflexo seco e recua um passo esperando a ordem cair.
+**Custo e limite:** Chamado súbito que sai bem mais em conta quando guerreiros consagrados do areal já entraram na briga, mas cobra pesado a frio e entrega a posição do estandarte lá do horizonte.
 **Sistema base:** mana
-**Fonte:** lor/set6/06SH049
+**Fonte:** criação do jogo
 
 ## RUN-FEI-areias-do-tempo — Areias do Tempo
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Grãos dourados sobem do chão contra o vento e cobrem o punho dos inimigos em película áspera que entorpece cada golpe, enquanto uma ampulheta cintilante gira no pulso do conjurador acelerando seus ecos de relógio e abrindo uma previsão de passo imediata. A poeira seca cheira a pedra quente e deixa o pelotão rival batendo no vazio.
-**Custo e limite:** Ação súbita cara em mana para um efeito passageiro que apenas amortece a investida inimiga na mesma refrega, além de deixar a visão do conjurador ofuscada pelo pó brilhante se perder a cadência do ponteiro.
+**Efeito narrativo:** Areia clara sobe contra o vento e gruda nos pulsos do bando inimigo numa crosta grossa que trava cada golpe, enquanto um relógio de vidro gira no braço do conjurador apressando seus passos e abrindo uma brecha de leitura antes da próxima investida. A poeira morna deixa a linha rival batendo no vento.
+**Custo e limite:** Truque súbito salgado em mana para um freio curto que só segura aquela escaramuça; se o conjurador perder o compasso do ponteiro, o pó ofusca a própria vista na pior hora.
 **Sistema base:** mana
-**Fonte:** lor/set6/06SH050
+**Fonte:** criação do jogo
 
 ## RUN-FEI-conduza-a-banda — Conduza a Banda
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma batuta fantasmagórica risca o ar com faísca azulada e traz à tona dois músicos translúcidos de violino e tambor que marcham pela bruma fria das Ilhas das Sombras, soltando notas metálicas que alimentam espíritos rancorosos ao redor. O cheiro de mofo e cera derretida acompanha o cortejo enquanto o oponente hesita diante da dupla pálida.
-**Custo e limite:** Invocação lenta que exige energia amaldiçoada considerável e deixa o maestro parado regendo o compasso por tempo suficiente para sofrer investidas diretas ou ver os músicos desfeitos antes da melodia embalar.
+**Efeito narrativo:** Uma vareta de osso risca o ar com chispa pálida e chama dois músicos transparentes de rabeca e tambor pela cerração das Ilhas das Sombras, soltando notas de lata que engordam espíritos rancorosos por perto. Cheiro de cera derretida e porão úmido toma conta do convés enquanto o inimigo hesita diante da dupla.
+**Custo e limite:** Chamada lenta que pesa na energia amaldiçoada e prende o regente parado marcando o compasso, alvo fácil para levar uma carga direta ou ver os músicos apagados antes da primeira estrofe.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set6/06SI015
+**Fonte:** criação do jogo
 
 ## RUN-FEI-espinho-de-odio — Espinho de Ódio
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Agulhas púrpuras brotam do chão encharcado sob um aliado escolhido, rasgam sua casca com estalo seco e arremessam um espinho afiado direto no peito do adversário, deixando para trás um invólucro trêmulo pronto para alimentar a próxima fúria. O odor doce e enjoativo de névoa corrompida enjoa quem tenta segurar o impacto.
-**Custo e limite:** Golpe rápido de energia amaldiçoada que cobra a queda imediata de um companheiro de bordo e pode desperdiçar tanto o sacrifício quanto o disparo se o alvo inimigo cair ou recuar antes da perfuração.
+**Efeito narrativo:** Ganchos arroxeados varam o assoalho molhado sob um aliado escolhido, abrem sua casca num estalo seco e cospem uma farpa comprida direto no peito do adversário, deixando para trás uma casca fina pronta para servir ao próximo truque. Cheiro adocicado de mofo enjoativo empapuça quem leva o impacto.
+**Custo e limite:** Tiro rápido que cobra a queda imediata de um parceiro de bordo; se o alvo cair antes ou pular fora da reta, o sacrifício vai pelo ralo sem marcar ninguém.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set6/06SI020
+**Fonte:** criação do jogo
 
 ## RUN-FEI-linha-na-agulha — Linha na Agulha
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma tesoura azul-turquesa dispara um fio tenso que atravessa o aliado oferecido e costura o impacto inteiro de sua força direto sobre o inimigo marcado, rompendo armaduras com som de tecido rasgado e bruma escura escapando pela costura. Os rivais levam a mão à gola ao sentir o fio invisível apertar no ar.
-**Custo e limite:** Manobra rápida dependente do vigor do aliado sacrificado em energia amaldiçoada: se alguém abater ou enfraquecer o companheiro antes do arremesso da linha, a costura se desfaz sem causar estrago.
+**Efeito narrativo:** Uma tesoura azulada dispara fio esticado que vara o aliado oferecido e costura o tranco inteiro da força dele no peito do rival marcado, abrindo chapa com barulho de lona rasgada e fumaça rala escapando pelos pontos. Quem assiste leva a mão ao colarinho só de sentir o repuxo no ar.
+**Custo e limite:** Costura rápida que depende do fôlego vivo do parceiro entregue; se alguém abater ou murchar o sujeito antes do fio alcançar o alvo, o laço solta frouxo e não arranca nada.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set6/06SI027
+**Fonte:** criação do jogo
 
 ## RUN-FEI-convite-formal — Convite Formal
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Dois cartões lacrados com cera escura flutuam sobre a névoa azulada, exalando perfume antigo de salão abandonado, e trazem de volta à mão do conjurador as assinaturas espectrais de dois aliados já tombados no combate. A voz cortês do anfitrião ecoa no convés vazio enquanto os adversários vigiam as costas temendo rostos conhecidos.
-**Custo e limite:** Recurso súbito de energia amaldiçoada que de nada serve se ninguém da equipe ainda tombou na luta, além de apenas devolver os ecos à reserva sem colocá-los de pé automaticamente na linha de frente.
+**Efeito narrativo:** Dois sobrescritos fechados em cera seca boiam na neblina azulada, soltando cheiro de sala fechada há décadas, e puxam de volta ao bolso do conjurador os ecos de dois parceiros já derrubados na peleja. Uma voz fina de mordomo ecoa pelo convés molhado enquanto os rivais olham por cima do ombro esperando ver rosto conhecido.
+**Custo e limite:** Truque súbito que vira papel morto se ninguém da tripulação tiver caído ainda; além disso, só recupera os ecos para nova chamada, sem pôr ninguém de pé na linha de frente por conta própria.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set6/06SI030
+**Fonte:** criação do jogo
 
 ## RUN-FEI-contapedras-das-ilhas-das-sombras — Contapedras das Ilhas das Sombras
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Três seixos gravados em osso pálido tilintam sobre a palma molhada e oferecem uma escolha imediata entre a marca fria do túmulo, o passo espectral ou a ruína de pedra e madeira conforme pede o aperto da peleja. Uma lufada com cheiro de algas podres sobe do bolso antes que a pedra escolhida se desfaça em cinza.
-**Custo e limite:** Efeito súbito econômico em energia amaldiçoada, porém entrega apenas uma ferramenta passageira que se dissipa se não for usada logo e ainda exige pagar separadamente o preço da técnica selecionada.
+**Efeito narrativo:** Três seixos lavrados em osso batem na mão úmida e põem três saídas na mesa: a marca gelada de cova, o passo transparente ou a demolição de pedra e prancha conforme aperta a briga. Um bafo de alga estragada sobe do casaco antes de a pedra escolhida esfarelar em cinza.
+**Custo e limite:** Artifício súbito baratinho em energia amaldiçoada, mas entrega apenas um recurso passageiro que evapora se você enrolar e ainda cobra à parte o gasto da técnica escolhida.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set6/06SI037
+**Fonte:** criação do jogo
 
 ## RUN-FEI-retorno-tormentoso — Retorno Tormentoso
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma corrente de neblina escura varre o assoalho, faz os braços dos rivais pesarem como chumbo e arranca da sepultura a cópia translúcida do mais forte aliado caído, de olhos fosforescentes e passos silenciosos sobre as tábuas. O vento gelado cheira a ferro úmido e empurra os oponentes para uma postura defensiva.
-**Custo e limite:** Ritual lento de energia amaldiçoada pesada que expõe o conjurador a contra-ataques durante o chamado e devolve apenas uma sombra efêmera incapaz de permanecer de pé após a própria investida.
+**Efeito narrativo:** Uma rajada espessa varre o convés, pesa nos braços dos inimigos como chumbo molhado e arranca do fundo a sombra translúcida do mais forte aliado já derrubado, com olhos acesos e passo sem barulho sobre as tábuas. Vento de ferro úmido empurra a guarda rival para trás sem pedir licença.
+**Custo e limite:** Chamada lenta e pesada que deixa o conjurador de guarda baixa durante o rito; a figura erguida é apenas um vulto passageiro que se desfaz assim que encerra a própria carga.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set6/06SI040
+**Fonte:** criação do jogo
 
 ## RUN-FEI-vegetacao-rasteira — Vegetação Rasteira
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Raízes pálidas e musgo úmido irrompem das frestas da madeira, enroscam o tornozelo do inimigo e sugam sua vitalidade em filetes verdes que sobem até o conjurador, enquanto folhagens secas e destroços rolam para longe do banco de reserva. O ar fica pesado com aroma de terra revolvida e cipó partido.
-**Custo e limite:** Técnica rápida de energia amaldiçoada que também descarta recursos próprios ao revolver o solo, correndo o risco de jogar fora peças úteis sem drenar o suficiente caso o adversário se livre das gavinhas a tempo.
+**Efeito narrativo:** Cipós pálidos e lodo úmido rompem as frestas do tabuado, prendem o tornozelo do rival e puxam o calor dele em filetes esverdeados até o conjurador, enquanto lascas secas e mantimentos velhos rolam para fora do depósito. Cheiro de terra virada e madeira apodrecida empesta o ar.
+**Custo e limite:** Golpe rápido que também consome material próprio ao revirar o assoalho; há sempre o risco de jogar fora recurso bom sem sugar quase nada se o alvo cortar as gavinhas a tempo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set6/06SI043
+**Fonte:** criação do jogo
 
 ## RUN-FEI-jornada-magica — Jornada Mágica
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um toque oco de sino de latão corta a gritaria e espalha pequenos portais travessos e notas douradas flutuantes ao longo do convés, enchendo o vento com perfume de chá morno e madeira polida de Bandópolis. Os oponentes piscam perdendo a concentração ao acompanhar os círculos brilhantes piscando atrás da própria linha.
-**Custo e limite:** Gesto súbito leve em mana que não fere ninguém diretamente na hora e espalha benefícios incertos, exigindo sorte e paciência até os portais e sinos encontrarem quem os colha no meio da confusão.
+**Efeito narrativo:** Um chocalho de latão toca oco por cima da gritaria e espalha fendas travessas e fagulhas amarelas pelo convés inteiro, enchendo o ar de cheiro de chá morno e tábuas enceradas de Bandópolis. A tripulação rival pisca, perde o compasso e fica vigiando os círculos brilhantes que piscam atrás da própria bota.
+**Custo e limite:** Truque súbito manso em mana que não abre um único arranhão na hora e espalha mimos sem dono certo; exige paciência e sorte até alguém da turma alcançar os sinos no meio do empurra-empurra.
 **Sistema base:** mana
-**Fonte:** lor/set6cde/06BC011
+**Fonte:** criação do jogo
 
 ## RUN-FEI-portalpalooza — Portalpalooza
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma sanfona de luz púrpura e azul estoura no meio da trupe, abrindo um par de portais erráticos à frente e puxando no susto uma surpresa do topo da sacola mágica enquanto confetes de poeira reluzente grudam nas botas. O barulho de campainha e riso agudo faz o inimigo cobrir as orelhas sem saber o que vai saltar dali.
-**Custo e limite:** Manobra súbita exigente em mana que consome o turno inteiro em busca de reforços imprevisíveis, sem garantir defesa imediata se a porta aberta entregar alguém pequeno demais para segurar o impacto.
+**Efeito narrativo:** Uma sanfona de luz violeta estoura no meio do convés, escancara dois rombos no ar à frente e puxa no susto uma surpresa de dentro do saco encantado enquanto farelos reluzentes pregam nas botas. Estalo de guizo e risadinha estridente fazem os rivais tamparem o ouvido sem adivinhar o que salta dali.
+**Custo e limite:** Aposta súbita cara em mana que consome a janela inteira pescando reforços no escuro; não ergue defesa imediata se a brecha cuspir alguém miúdo demais para segurar o tranco.
 **Sistema base:** mana
-**Fonte:** lor/set6cde/06BC017
+**Fonte:** criação do jogo
 
 ## RUN-FEI-placas-confusas — Placas Confusas
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Setas de madeira pintada giram num poste torto, apontando todas em direções trocadas com cheiro de tinta fresca e verniz barato, enquanto um truque rival é devolvido para as mãos do autor ou uma arma presa se estilhaça em lascas. O adversário gira o pescoço desnorteado, sem entender por que o próprio golpe voltou ao começo.
-**Custo e limite:** Interferência rápida de mana que exige escolher entre despachar o feitiço contrário ou desmontar o equipamento alheio, jamais ambos, e ainda precisa de alvo válido já armado para compensar o custo.
+**Efeito narrativo:** Tábuas pintadas rodam num poste bambo apontando pra cada lado errado, rescendendo a tinta fresca e verniz ralo; enquanto isso, ou um feitiço inimigo dá meia-volta pro colo de quem soltou, ou uma arma empunhada vira cavaco. O rival vira o pescoço zonzo sem pescar como o próprio plano deu nó.
+**Custo e limite:** Trapaça rápida de mana que obriga a escolher uma saída só — devolver o feitiço contrário ou quebrar a tralha alheia — e só paga o gasto se já houver alvo armado na hora.
 **Sistema base:** mana
-**Fonte:** lor/set6cde/06BC023
+**Fonte:** criação do jogo
 
 ## RUN-FEI-colecao-ecletica — Coleção Eclética
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Bolsos de lã viram do avesso e despejam uma mistura maluca de sinos dourados, portais faiscantes, cogumelos de esporo ácido e clarões explosivos sobre cada lado do campo, cobrindo o piso com fumaça colorida e cheiro picante de pólvora doce. Quanto mais companheiros cercam o conjurador, maior a bagunça que o rival tenta evitar.
-**Custo e limite:** Feitiço súbito custoso em mana que depende totalmente de haver bando numeroso em campo para render bem; com poucos aliados de pé, quase não planta armadilhas nem surpresas suficientes para virar a briga.
+**Efeito narrativo:** Bolsos remendados viram pelo avesso e despejam uma salada de sinetas, frestas faiscantes, fungos de cheiro ácido e clarões estourados em todo canto da peleja, forrando o tabuado com fumaça colorida e ardor de pólvora doce. Quanto mais gente do bando está de pé, mais armadilhas o inimigo tem de driblar.
+**Custo e limite:** Despejo súbito salgado em mana que só rende bem com convés cheio de companheiros; se sobrar pouca alma de pé ao seu lado, quase não cai truque bastante para bagunçar o rumo.
 **Sistema base:** mana
-**Fonte:** lor/set6cde/06BC032
+**Fonte:** criação do jogo
 
 ## RUN-FEI-o-surto-repentino — O Surto Repentino
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Veias arroxeadas pulsam no frasco quebrado e envolvem um aliado pequeno em uma onda elástica de luz carmesim que faz seus ombros dobrarem de tamanho num piscar de olhos, com estalo de osso esticando e vapor adocicado subindo dos punhos. Quem se preparava para varrer o alvo com um peteleco recua de supetão diante do gigante improvisado.
-**Custo e limite:** Descarga súbita cara em mana quando ninguém da equipe carrega equipamento ritualizado; embora fique bem mais barata sob influência cultista, o inchaço dura apenas o instante da troca antes do corpo murchar.
+**Efeito narrativo:** A rolha salta de um frasco trincado e um vapor vermelho envolve o companheiro mais miúdo, dobrando a largura do ombro dele num estalo seco de cartilagem esticando e cheiro de xarope queimado. Quem ia derrubar o sujeito com um empurrão dá dois passos pra trás diante da parede de músculo improvisada.
+**Custo e limite:** Virada súbita cara em mana quando ninguém do bando empunha arma de pacto; sai bem mais em conta com aço juramentado por perto, mas o inchaço só dura a troca da pancada antes do corpo murchar.
 **Sistema base:** mana
-**Fonte:** lor/set6cde/06BC038
+**Fonte:** criação do jogo
 
 ## RUN-FEI-contos-de-poros — Contos de Poros
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um livro gordo de capa felpuda abre sozinho no ar, soprando flocos de neve e cheiro de biscoito assado enquanto três pequenas criaturas peludas de bigode saltam das páginas ilustradas para a palma do conjurador. Os adversários quase soltam uma risada baixa até ouvir o rosnado fino e sincronizado da ninhada pronta para morder tornozelos.
-**Custo e limite:** Truque súbito econômico em mana que enche a reserva de reforços baratos e imprevisíveis, mas não põe ninguém imediatamente em guarda e pode ocupar espaço demais com criaturinhas frágeis em lutas pesadas.
+**Efeito narrativo:** Um almanaque gordo de capa salgada abre sozinho, solta borrifo de espuma e cheiro de algas secas e deixa saltar três bichos-de-concha ariscos das gravuras direto pro saco do conjurador. Os rivais ensaiam um sorriso torto até ouvir o estalar miúdo das pinças prontas pra morder canela.
+**Custo e limite:** Chamada súbita econômica em mana que abastece o porão com reforços baratos e malucos, mas não bota ninguém em guarda na hora e atravanca o convés com bicho miúdo quando a briga engrossa.
 **Sistema base:** mana
-**Fonte:** lor/set6cde/06BC043
+**Fonte:** criação do jogo
 
 ## RUN-FEI-partilha — Partilha
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Sob o reflexo dourado do Monte Targon, o guerreiro solta o laço de sua relíquia e a arremessa para o ombro do companheiro ao lado, mantendo em si próprio por um instante o brilho residual da arma antes de o novo portador assumir o peso. O tilintar metálico corta o ar frio da serra enquanto o rival perde a mira.
-**Custo e limite:** Ajuste súbito de mana que só funciona se houver aliado já equipado e outro livre para receber o repasse, deixando o primeiro desguarnecido assim que o fulgor passageiro abandona suas mãos.
+**Efeito narrativo:** Sob o brilho alto do Monte Targon, o lutador solta a correia da relíquia e arremessa o objeto pro ombro do parceiro ao lado, guardando em si por um instante o resto do calor dela enquanto o outro pega o tranco. O tilintar metálico corta o vento ralo e atrapalha a pontaria do adversário.
+**Custo e limite:** Passe súbito de mana que só funciona com um parceiro já armado e outro livre pra apanhar o peso; quem passou a relíquia fica de mãos abanando logo que o brilho residual some.
 **Sistema base:** mana
-**Fonte:** lor/set6cde/06BC047
+**Fonte:** criação do jogo
 
 ## RUN-FEI-teste-de-espirito — Teste de Espírito
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um golpe seco no chão faz o marulho verde de Nagakabouros subir em volta do inimigo, expondo seu contorno espiritual como um alvo fácil de arrastar para o duelo aberto, com cheiro salgado de maré forte e algas quentes. Se o oponente sucumbir ainda marcado, um estalo de vontade percorre o convés e abala o moral rival.
-**Custo e limite:** Pressão súbita barata de vontade que precisa ser preparada antes do choque direto e desperdiça o rebote se o inimigo marcado resistir de pé até o fim da contenda sem ceder à investida.
+**Efeito narrativo:** Uma batida seca no tabuado faz um redemoinho verde-marinho rodear a cintura do inimigo, deixando o contorno dele escancarado pra puxar pro duelo franco, com bafo salgado de ressaca quente. Se o alvo tombar ainda marcado, um estalo pesado de vontade atravessa o casco e mexe com o nervo dos rivais.
+**Custo e limite:** Aviso súbito barato de haki que precisa cair antes do choque corpo a corpo; se o sujeito marcado ficar de pé até o fim da escaramuça, o rebote morre sem cobrar ninguém.
 **Sistema base:** haki
-**Fonte:** lor/set6cde/06BW004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-partes-fazem-o-todo — Partes Fazem o Todo
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O artesão de doca arremessa uma ferramenta gasta para o canto da mesa, apanha duas peças frescas entre cordas alcatroadas e, caso tenha descartado uma arma antiga, vê surgir um guerreiro de névoa azulada pronto para empunhar qualquer lâmina disponível. O estalo de fivela e cheiro de óleo de peixe acompanham a troca ágil.
-**Custo e limite:** Operação súbita de vontade que cobra sacrificar um recurso já em mãos antes de saber o que virá na reposição, correndo o risco de perder utilidade se a peça jogada fora não for equipamento.
+**Efeito narrativo:** O calafate joga uma ferramenta gasta num canto do cais, pega duas coisas novas no rolo de cabo alcatroado e, se tiver largado um aço velho, ainda vê brotar uma figura de névoa azulada pronta pra segurar qualquer ferro solto. Estalo de fivela e cheiro de piche fresco marcam a troca ligeira.
+**Custo e limite:** Giro súbito de haki que exige largar alguma tralha já na mão antes de ver o que vem no lugar; se o item descartado não for arma ou couraça, o vulto de névoa não aparece.
 **Sistema base:** haki
-**Fonte:** lor/set6cde/06BW027
+**Fonte:** criação do jogo
 
 ## RUN-FEI-metal-pesado — Metal Pesado
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma corrente enferrujada gira acima da cabeça e desce uma marreta de sucata naval ou pedaço de âncora direto contra o inimigo, despedaçando o escudo ou arma que ele segura em nuvem de faíscas e amassando seu peitoral com estrondo surdo. O cheiro de ferrugem molhada domina o cais enquanto o rival tenta recuperar o fôlego.
-**Custo e limite:** Ataque lento de vontade que deixa o atirador sem cobertura durante o lançamento pesado e perde metade do efeito prático quando usado contra quem luta de mãos vazias sem equipamento para quebrar.
+**Efeito narrativo:** Uma corrente roída de sal gira por cima da cabeça e despeja um pedaço de âncora direto no peito do alvo, rachando escudo ou arma em jato de faísca e amassando o esterno com baque surdo. Cheiro de ferrugem molhada toma o cais enquanto o sujeito caça ar.
+**Custo e limite:** Golpe lento de haki que deixa quem arremessa descoberto durante o embalo; contra quem briga de punho limpo sem aço pra despedaçar, metade da graça vai embora.
 **Sistema base:** haki
-**Fonte:** lor/set6cde/06BW034
+**Fonte:** criação do jogo
 
 ## RUN-FEI-a-onda-infinita — A Onda Infinita
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Espuma escura e salobra irrompe do fundo das águas de Sentina à frente de um arpão profano, enchendo o convés com trovão de arrebentação enquanto a corrente puxa às pressas armas e truques passageiros direto para as mãos do bando. O cheiro de iodo e sangue antigo arrepia a tripulação rival antes do próximo choque.
-**Custo e limite:** Chamado súbito de vontade que custa caro sem aliado já armado sob pacto e só traz recursos efêmeros que evaporam ao encerrar a troca se não houver fôlego extra para aproveitá-los.
+**Efeito narrativo:** Espuma pesada e escura sobe do fundo da baía à frente de um arpão marcado, enchendo o convés com barulho de rebentação enquanto a corrente cospe armas e truques ligeiros pras mãos do bando. Cheiro de sal grosso e ferrugem antiga gela a espinha dos adversários antes do choque.
+**Custo e limite:** Chamada súbita cara de haki quando ninguém traz arma de pacto no cinto; além disso, tudo o que a onda entrega evapora ao fim da troca se faltar fôlego pra usar depressa.
 **Sistema base:** haki
-**Fonte:** lor/set6cde/06BW039
+**Fonte:** criação do jogo
 
 ## RUN-FEI-navio-carregado — Navio Carregado
 `sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um sinalizador risca o nevoeiro e a amurada do convés dispara uma rajada certeira contra o alvo, sacudindo tábuas e estilhaços com cheiro forte de pólvora molhada enquanto ganchos lançados abrem espaço para puxar suprimentos passageiros assim que o fumo abaixar. O inimigo se curva atrás do mastro esperando o próximo tiro.
-**Custo e limite:** Disparo rápido de vontade que cobra esforço salgado e atrasa o prêmio até a próxima abertura da luta; se o tiro for bloqueado ou desviado antes de atingir carne, nada extra chega às mãos.
+**Efeito narrativo:** Um foguete risca a neblina e o costado inteiro cospe bala e estilhaço no alvo, tremendo caverna e tábuas com cheiro de pólvora úmida enquanto ganchos saem voando para puxar mantimento e truque de volta assim que a fumaça abaixa. O rival se encolhe atrás do cabrestante esperando a próxima descarga.
+**Custo e limite:** Descarga rápida exigente em haki que só traz os achados depois que a poeira baixa; se o alvo segurar ou desviar o disparo antes de acertar em cheio, não vem nada no gancho.
 **Sistema base:** haki
-**Fonte:** lor/set6cde/06BW042
+**Fonte:** criação do jogo
 
 ## RUN-FEI-briga-de-peixe — Briga de Peixe
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um estalo de ferro negro marca o desafio à moda brutal: dois guerreiros avançam um contra o outro até os ombros se chocarem em nuvem de poeira e suor, ou o aliado equipado desce sua arma sozinho e a larga caindo na mão livre para evitar o troco. As lâminas tilintam forte sob olhares tensos.
-**Custo e limite:** Investida lenta de ferro negro que exige tempo aberto sem reação imediata, punindo quem escolhe o duelo mútuo contra inimigo mais robusto ou perde o bônus da arma ao soltá-la após o ataque gratuito.
+**Efeito narrativo:** Um estalo de ferro negro puxa duelo sem frescura: ou dois marujos partem um contra o outro até os ombros se arrebentarem em suor e pó, ou o parceiro armado desce a lâmina sozinho e larga o cabo de volta no cinto para escapar do troco. Ferro tilinta forte sob olho desconfiado.
+**Custo e limite:** Chamada lenta de ferro negro que pede campo aberto sem corte imediato; sai caro escolher briga franca contra alvo mais bruto, e largar a arma depois tira a proteção do braço.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06DE017
+**Fonte:** criação do jogo
 
 ## RUN-FEI-condenar — Condenar
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma bandeira branca e dourada cai no chão como veredito, e o aliado apontado fecha a distância em passada firme de aço polido para golpear o réu marcado com precisão de carrasco. O zunido da lâmina limpa corta o silêncio do pátio enquanto os demais inimigos hesitam em cruzar aquela linha.
-**Custo e limite:** Sentença rápida de ferro negro que cobra muito esforço se o bando ainda não pressionou o inimigo antes na mesma troca, e cai por terra se o executor designado cair ou perder o equilíbrio.
+**Efeito narrativo:** Um pano branco e amarelo tomba na prancha como sentença fechada, e o parceiro escolhido encurta o espaço em passada seca para cravar o aço no alvo marcado. O assobio limpo da lâmina corta a algazarra do convés e ninguém do outro lado ousa atravessar o risco.
+**Custo e limite:** Sentença rápida salgada em ferro negro se a tripulação ainda não encurralou o alvo antes na mesma escaramuça; cai inteira por água abaixo se o executor tropeçar ou apagar no meio do salto.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06DE018
+**Fonte:** criação do jogo
 
 ## RUN-FEI-pega-essa — Pega Essa!
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Ao grito seco de aviso, um companheiro lança reforço de guarda ou atira uma arma leve direto no ar para que o aliado a agarre em cheio antes do encontro, firmando punhos e postura sem perder o passo. O cheiro de couro engraxado e aço recém-afiado anima a tropa em meio à poeira.
-**Custo e limite:** Auxílio súbito modesto em ferro negro que entrega proteção curta ou encaixa apenas peça simples da reserva, incapaz de salvar quem já está cercado por golpes pesados demais para uma única arma resolver.
+**Efeito narrativo:** Num berro curto, um marujo reforça a guarda ou joga uma arma curta pelo ar pro companheiro agarrar na corrida antes da batida, travando os pulsos e acertando a base sem quebrar o passo. Cheiro de couro ensebado e ferro recém-amolado levanta o moral da fila.
+**Custo e limite:** Ajuda súbita enxuta em ferro negro que entrega fôlego curto ou só traz ferramenta simples da sacola; não dá conta de tirar do buraco quem já está moído por pancada grande demais.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06DE024
+**Fonte:** criação do jogo
 
 ## RUN-FEI-mitos-icathianos — Mitos Icathianos
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Entre histórias de fogueira contadas em vozes baixas, a névoa de ferro negro molda a miragem de um guerreiro exilado ou o brilho cômico de uma espátula dourada digna de lenda de taverna, pronta para entrar na briga de imediato. O vapor de ensopado temperado mistura-se à poeira metálica do escudo erguido.
-**Custo e limite:** Invocação súbita econômica em ferro negro que oferece escolha curta e provisória: a miragem não aguenta castigo prolongado e o artefato dourado vira piada cara se não houver braço firme para empunhá-lo.
+**Efeito narrativo:** Em meio a histórias de fogueira contadas em voz baixa, a neblina de ferro negro molda a sombra de um combatente fugido ou o brilho engraçado de uma caçarola de bronze batido saída de taverna velha, pronta pra virar porrete na hora. Vapor de ensopado temperado mistura com poeira metálica.
+**Custo e limite:** Chamado súbito baratinho em ferro negro que só dá escolhas curtas e provisórias: a sombra racha depressa sob pancada firme e a panela dourada vira piada cara sem braço bom pra balançar.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06DE026
+**Fonte:** criação do jogo
 
 ## RUN-FEI-silenciar-e-suprimir — Silenciar e Suprimir
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O cajado pesado de petricita desce contra o chão rachando lajes de pedra branca, libera um estalo seco que desintegra a arma ou escudo encantado do alvo e cala todas as bênçãos ativas de um seguidor ao alcance. Faíscas mortas caem no ar com cheiro de poeira calcária enquanto o inimigo olha incrédulo para as mãos nuas.
-**Custo e limite:** Supressão lenta de ferro negro que exige tempo livre para fincar o cajado no solo, apenas desmonta equipamento sem calar campeões maiores e não fere diretamente quem já luta sem encantamentos.
+**Efeito narrativo:** Um porrete pesado de pedra calcária bate nas lajes claras, abre um estouro seco que esfarela a arma ou escudo encantado do rival e apaga qualquer reza ativa num subalterno por perto. Cinza branca cai no ar enquanto o inimigo encara incrédulo os dedos vazios.
+**Custo e limite:** Repressão lenta de ferro negro que precisa de folga para bater a pedra no chão; desarma tralha alheia sem calar chefes de peso e não arranha quem já luta de ferro cru sem encanto.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06DE033
+**Fonte:** criação do jogo
 
 ## RUN-FEI-rugido-de-icathia — Rugido de Icathia
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um brado rouco ecoa como trovão antigo no pátio e materializa duas silhuetas de areia e aço azulado, cada uma agarrando no voo até duas armas leves deixadas em reserva antes de fechar fileira lado a lado. O cheiro de metal quente e poeira do deserto desperta a memória do clã perdido enquanto os oponentes cerram escudos.
-**Custo e limite:** Chamado lento e caro em ferro negro que abre a guarda do conjurador durante o brado e depende de haver equipamentos leves guardados na mão para armar plenamente a dupla convocada.
+**Efeito narrativo:** Um berro rouco rasga o pátio como trovão seco e ergue duas figuras de areia escura e ferro azulado, cada uma pegando no ar até duas armas leves de sobra antes de fechar ombro com ombro. Bafo de chapa quente e pó seco desperta lembrança de banda extinta enquanto os rivais fecham o escudo.
+**Custo e limite:** Chamada lenta e custosa em ferro negro que escancara o flanco durante o berro; se faltar aço leve guardado na sacola, a dupla sobe de mão meio vazia.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06DE039
+**Fonte:** criação do jogo
 
 ## RUN-FEI-possibilidade-tentadora — Possibilidade Tentadora
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Sussurros suaves roçam a nuca do conjurador como lasca quente, revelando quatro caminhos próximos entre armas escondidas e possíveis aliados até que ele escolha exatamente a peça ou combatente que mais alimenta sua fome. O brilho discreto nos olhos anuncia uma ambição perigosa que deixa até os companheiros ao lado desconfiados.
-**Custo e limite:** Sondagem súbita barata em ferro negro que só permite puxar um único seguidor ou equipamento, devolvendo o resto para longe e sem pôr nada em campo antes do próximo movimento.
+**Efeito narrativo:** Um segredo morno belisca a nuca do conjurador e desenha quatro caminhos curtos entre ferro escondido e gente disponível, até ele pinçar só a peça ou marujo que mais serve à ambição da vez. O olhar meio torto avisa até quem está do mesmo lado que a escolha cobra preço.
+**Custo e limite:** Olhadela súbita barata em ferro negro que deixa puxar só um combatente ou uma tralha por vez, empurrando o resto de volta pro escuro sem pôr ninguém em guarda antes do lance seguinte.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06DE040
+**Fonte:** criação do jogo
 
 ## RUN-FEI-a-forca-dos-campeoes — A Força dos Campeões
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Trombetas metálicas estouram sob o céu aberto e uma muralha de luz dourada banha cada guerreiro da formação, alargando ombros, erguendo espadas pesadas e puxando toda a linha para uma nova investida imediata. O chão treme com o passo uníssono enquanto os defensores rivais recuam um palmo em pânico antes mesmo do choque.
-**Custo e limite:** Ordem lenta e caríssima de ferro negro que exige enorme reserva acumulada e fôlego livre fora da troca direta; se o inimigo interromper o canto ou desarmar o bando antes, todo o esforço vai embora.
+**Efeito narrativo:** Cornetas de ferro estouram sob céu aberto e uma chapa de luz dourada recobre cada combatente da linha, alargando peito, erguendo lâmina grossa e empurrando o bando inteiro para uma investida a mais. O tabuado estremece com o passo fechado enquanto os rivais dão ré com o queixo caído.
+**Custo e limite:** Ordem lenta e caríssima de ferro negro que drena quase toda a reserva acumulada e pede espaço livre fora do empurra-empurra; se o inimigo calar o toque ou quebrar a linha antes, o esforço inteiro vaza fora.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06DE041
+**Fonte:** criação do jogo
 
 ## RUN-FEI-fratura — Fratura
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Estalos secos correm pelo gelo verdadeiro no piso e o frio brutal de Freljord abre uma rachadura que ora castiga com farpas todo ser vivo e construção em volta, ora estilhaça apenas o equipamento de um inimigo em lascas congeladas. A geada queima as narinas sem escolher lado nem poupar quem está perto demais.
-**Custo e limite:** Ruptura lenta de ferro negro que obriga o conjurador a decidir entre ferir inclusive a própria tropa em área ou só desmontar uma única arma inimiga, sempre vulnerável a interrupção durante a preparação.
+**Efeito narrativo:** Estalos agudos correm pelo gelo firme do chão e o vento cortante de Freljord abre um risco fundo que ora crava farpas em toda criatura e madeira por perto, ora estilhaça apenas o equipamento de um rival em cacos frios. A geada arde nas narinas sem poupar bandeira nem amigo.
+**Custo e limite:** Quebra lenta de ferro negro que força a escolher entre ferir inclusive a própria gente ou só desmontar uma tralha inimiga, deixando o conjurador vulnerável enquanto prepara a pancada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06FR020
+**Fonte:** criação do jogo
 
 ## RUN-FEI-folego-do-fole — Fôlego do Fole
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um sopro colossal de forja sopra brasas laranja sobre a bigorna invisível, tempera e endurece o armamento de um aliado enquanto varre o campo inteiro com onda de ar escaldante — e logo repete o golpe em segundo sopro rugindo. O cheiro de ferro em brasa e carvão faz adversários tossirem cobrindo o rosto com os braços.
-**Custo e limite:** Manobra lenta e exigente de ferro negro que queima aliados frágeis junto dos inimigos nas duas varreduras térmicas e ainda entrega tempo suficiente para o oponente fortalecer a guarda antes da segunda lufada.
+**Efeito narrativo:** Um fole enorme sopra brasa alaranjada sobre bigorna oculta, esquenta e engrossa o aço de um companheiro enquanto atravessa a área inteira com bafo fervente — e logo repete a soprada num segundo rugido. Cheiro de carvão molhado e ferro em brasa faz o rival tossir cobrindo a cara.
+**Custo e limite:** Assoprada lenta e pesada de ferro negro que sapeca aliado frágil junto com o adversário nas duas passadas e ainda abre tempo pro inimigo erguer pano molhado antes da segunda onda.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06FR022
+**Fonte:** criação do jogo
 
 ## RUN-FEI-dadiva-dos-sangue-da-fornalha — Dádiva dos Sangue da Fornalha
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O calor manso de uma fogueira de clã envolve os ferimentos do bastião, fechando rachaduras com luz âmbar enquanto aquece e reforça cada arma e guerreiro que ainda aguarda na reserva, puxando um deles pronto para o frio lá fora. O aroma de lenha resinosa e caldo quente desfaz o tremor dos punhos cansados.
-**Custo e limite:** Prece súbita pesada em ferro negro que entrega alívio real ao casco e preparo futuro, mas não resolve imediatamente nenhuma ameaça já colada na linha de frente nem fortalece quem já está lutando.
+**Efeito narrativo:** A quentura mansa de fogueira de inverno lambe as rachaduras do casco, fechando rombos com brilho de âmbar enquanto aquece e engrossa cada arma e marujo parado na reserva, trazendo um deles pronto pro gelo lá fora. Cheiro de sopa grossa e pinho acalma os punhos duros de frio.
+**Custo e limite:** Conforto súbito pesado em ferro negro que alivia o costado e prepara gente pro resto da luta, mas não apaga nenhuma ameaça já colada na amurada nem reforça quem já está trocando pancada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06FR032
+**Fonte:** criação do jogo
 
 ## RUN-FEI-o-frio-imperdoavel — O Frio Imperdoável
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Sob o rastro gélido deixado pelo culto de ferro antigo, uma nevasca fina envolve o braço do oponente mais perigoso até cobrir dedos e lâmina de crosta branca dura, zerando a força do impacto — e salta para um segundo alvo quando há aliado equipado. A respiração congela no bigode enquanto os rivais tentam mexer os ombros travados.
-**Custo e limite:** Geada súbita custosa em ferro negro se a tropa não ostentar nenhuma arma consagrada; mesmo replicada, apenas paralisa o peso da pancada nesta mesma refrega sem derrubar ou ferir os inimigos atingidos.
+**Efeito narrativo:** Sob o rastro gelado de uma lâmina selada antiga, uma rajada fina agarra o braço do rival mais bruto e fecha dedos e cabo em gelo duro, zerando o peso da bordoada — e ainda salta pra um segundo sujeito se houver parceiro armado. O bafo congela no beiço enquanto os inimigos tentam soltar o cotovelo.
+**Custo e limite:** Geada súbita cara em ferro negro quando o bando não carrega nenhuma arma de pacto; mesmo dobrada, só tira a força do tranco durante aquela troca sem quebrar osso nem derrubar o alvo.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06FR034
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ao-resgate — Ao Resgate
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um escudo de madeira pesada e runa quente entra na frente do companheiro em apuro, fechando uma cortina firme contra pancadas que quase o dobravam; se o alvo já sangra na neve, sua coragem inflama e ele revida com braço ainda mais pesado. A voz grave de amparo lembra o bando de que ninguém fica sozinho no vento cortante.
-**Custo e limite:** Apoio súbito econômico em ferro negro que perde o bônus ofensivo caso o aliado ainda esteja ileso e dura só enquanto o choque acontece, sem curar as feridas acumuladas depois que a guarda baixa.
+**Efeito narrativo:** Um escudo grosso de madeira e ferro quente entra diante do companheiro apertado, barrando pancadas que quase o dobravam; se o alvo já estiver pingando na neve, o brio sobe e ele devolve com o braço mais pesado. Um grito curto avisa o bando que ninguém fica pra trás no vento.
+**Custo e limite:** Reforço súbito modesto em ferro negro que perde o gás extra se o aliado estiver inteiro e só aguenta enquanto o choque dura, sem fechar nenhum talho depois que a guarda cai.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06FR035
+**Fonte:** criação do jogo
 
 ## RUN-FEI-misticismo-selvagem — Misticismo Selvagem
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tambores graves de chifre ecoam sobre o pinhal congelado, abrindo no gelo uma veia azulada que amplia o fôlego bruto do conjurador e faz emergir da nevasca um Místico Selvagem coberto de peles e talismãs de osso. O cheiro de turfa gelada e pinho verde acompanha a criatura que crava o cajado no solo nevado.
-**Custo e limite:** Ritual lento e custoso em ferro negro que só acrescenta reserva vazia para as próximas etapas da luta e ainda prende o conjurador fora da troca imediata enquanto o espírito caminha para fora da neblina.
+**Efeito narrativo:** Tambores graves de chifre ecoam pelo pinhal duro de geada, rachando o piso numa veia azulada que alarga o fôlego do conjurador e arranca da cerração um Místico Selvagem encoberto por peles e patuás de osso. Cheiro de turfa molhada e pinho frio gruda no ar quando a figura crava o cajado no gelo.
+**Custo e limite:** Reza lenta e cara de ferro negro que só abre reserva vazia pros lances seguintes e deixa o conjurador fora do embate imediato enquanto o espírito sai da neblina.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06FR036
+**Fonte:** criação do jogo
 
 ## RUN-FEI-toque-invernal — Toque Invernal
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma pedra esculpida em gelo puro acende runas celestes na palma, mandando um arrepio vigoroso pelos braços que abre mais espaço vazio para concentrar energia nas próximas investidas; se o conjurador já domina seu auge, ainda puxa às pressas uma carta barata no ar frio. Flocos pequenos giram em silêncio ao redor do punho erguido.
-**Custo e limite:** Aceleração súbita de ferro negro que quase não rende reação imediata na troca atual e desperdiça o ganho de energia extra caso o duelo termine rápido antes de a reserva cheia fazer diferença.
+**Efeito narrativo:** Uma pedra lapidada em geada firme acende riscos azuis na palma e joga um arrepio rijo pelos antebraços, abrindo fôlego extra pras próximas investidas; se quem usa já anda no topo da forma, ainda pesca um truque baratinho perdido no ar seco. Flocos ralos rodam em silêncio em volta do pulso.
+**Custo e limite:** Empurrão súbito de ferro negro que não muda quase nada na troca daquele segundo; se a briga acabar antes do planejado, a folga extra vira fumaça gelada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06FR041
+**Fonte:** criação do jogo
 
 ## RUN-FEI-estilo-wuju — Estilo Wuju
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um passo quase invisível entre folhas secas faz o brilho da lâmina afiar-se com zumbido limpo de aço ioniano, somando força cortante ao próximo golpe de um aliado enquanto traz à mente a postura calma de meditação pronta para a sequência. O vento cheira a bambu úmido e corta uma mecha solta do inimigo antes do choque.
-**Custo e limite:** Ajuste súbito leve de energia espiritual que fortalece só o ataque na refrega imediata sem proteger quem vai bater; a meditação gerada ainda precisa ser paga e executada à parte para render retorno.
+**Efeito narrativo:** Um passo quieto por cima de folhas secas acende o fio da lâmina com assobio limpo, pondo mais peso no próximo corte de um parceiro enquanto traz à cabeça o jeito manso de meditar pro que vier depois. Vento úmido de bambu apara uma mecha solta do rival antes mesmo do choque.
+**Custo e limite:** Acerto súbito levinho de reiatsu que só afia o golpe imediato sem segurar contragolpe; o respiro de meditação que ele prepara ainda cobra fôlego próprio para render fruto.
 **Sistema base:** reiatsu
-**Fonte:** lor/set6cde/06IO013
+**Fonte:** criação do jogo
 
 ## RUN-FEI-isca-fascinante — Isca Fascinante
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma fita de seda vermelha gira no ar acompanhada de sininho leve e sorriso provocador, puxando o olhar e os pés do inimigo exatamente para o duelo que o aliado escolheu; quando o provocador porta uma arma, a distração ainda rende uma ideia nova trazida à mão. O rival avança irritado sem perceber que entrou no ângulo certo.
-**Custo e limite:** Provocação súbita de energia espiritual que não acrescenta força nem armadura contra um bloqueador mais robusto e deixa escapar o bônus extra quando nenhum companheiro empunha equipamento no momento.
+**Efeito narrativo:** Um laço de pano vermelho roda no ar com campainha fina e riso de deboche, puxando o olho e as pernas do rival justo pro mano a mano que o aliado escolheu; se o provocador já segura ferro, a distração ainda rende uma ideia fresca no calor da briga. O oponente avança bufando sem sacar que caiu na armadilha.
+**Custo e limite:** Chamariz súbito de reiatsu que não dá couro nem braço extra contra bloqueio pesado; se ninguém do bando estiver armado naquele momento, a surpresa vai embora.
 **Sistema base:** reiatsu
-**Fonte:** lor/set6cde/06IO028
+**Fonte:** criação do jogo
 
 ## RUN-FEI-alma-indigna — Alma Indigna
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma rajada limpa de folhas e luz prateada arrebenta primeiro os vínculos e armas presas ao alvo, reduzindo-os a estilhaços no chão, e em seguida empurra o inimigo ou marco escolhido de volta ao ponto de partida longe da peleja. O estalo seco de corda partida deixa o oponente sem sua ferramenta e fora de compasso.
-**Custo e limite:** Repulsa rápida de energia espiritual que cobra pesado sem cadência prévia de feitiços encadeados; embora jogue o alvo para longe, não o abate de vez e permite que retorne mais adiante com novo fôlego.
+**Efeito narrativo:** Uma lufada de folhas e clarão prateado parte primeiro cordas e armas coladas no alvo, virando tudo em caco no chão, e depois varre o rival ou marco pra longe da peleja, de volta ao fundo do cais. O estalo seco deixa o sujeito de mão vazia e fora do passo.
+**Custo e limite:** Empurrão rápido de reiatsu bem caro sem uma fieira de truques antes; joga o alvo pra escanteio sem acabar com ele de vez, abrindo chance de voltar com fôlego novo.
 **Sistema base:** reiatsu
-**Fonte:** lor/set6cde/06IO032
+**Fonte:** criação do jogo
 
 ## RUN-FEI-escolha-decisiva — Escolha Decisiva
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Diante das lâminas curvas que sussurram culpa e fúria, o guerreiro decide em fração de instante entre o ímpeto da violência para ferir mais forte ou o peso do sacrifício para resistir melhor — e o eco ritual repete a mesma bênção se alguém já empunha arma sob o pacto. Lágrimas quentes evaporam sobre o punho cerrado no aço.
-**Custo e limite:** Dilema súbito barato em energia espiritual que só entrega aumento modesto sem equipamento em campo e dura apenas durante o embate corrente, cobrando frieza para não escolher o reforço errado sob pressão.
+**Efeito narrativo:** Com duas facas curvas que parecem cochichar culpa e raiva, o combatente escolhe num piscar se aperta o braço pra rasgar mais fundo ou firma o joelho pra aguentar pancada — e o eco do rito repete a dose se alguém já empunha arma sob pacto. Suor quente chia no punho fechado sobre o ferro.
+**Custo e limite:** Escolha súbita enxuta em reiatsu que rende pouco sem aço juramentado em campo e morre assim que aquela troca termina, punindo quem escolhe o lado errado no susto.
 **Sistema base:** reiatsu
-**Fonte:** lor/set6cde/06IO034
+**Fonte:** criação do jogo
 
 ## RUN-FEI-tecnica-dos-ventos-gemeos — Técnica dos Ventos Gêmeos
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Folhas em redemoinho partem-se em duas e desenham a silhueta efêmera de um combatente exatamente igual ao seguidor escolhido, marchando ao lado do conjurador; quando o molde é um inimigo, a brisa fechada atinge seu rosto deixando-o tonto e fora da linha de guarda. O cheiro de chuva fina cobre o som do passo duplo.
-**Custo e limite:** Ilusão lenta de energia espiritual que não copia grandes campeões e produz apenas uma imagem passageira destinada a se desfazer após o próprio choque, deixando o autor exposto enquanto desenha o clone.
+**Efeito narrativo:** Folhas rodopiando racham em duas e levantam o molde passageiro de um subalterno igualzinho ao escolhido, andando rente ao ombro do conjurador; quando copiam um rival, a ventania fechada bate no rosto dele e entorta sua guarda. Cheiro de garoa fina engole o som do passo dobrado.
+**Custo e limite:** Cópia lenta de reiatsu que não imita gente graúda e só entrega um vulto ralo que se apaga depois da primeira carga, expondo o conjurador enquanto a brisa fecha o desenho.
 **Sistema base:** reiatsu
-**Fonte:** lor/set6cde/06IO040
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sentenca-divina — Sentença Divina
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um pilar de fogo branco e dourado despenca do alto do Monte Targon, erguendo em torno de um aliado uma redoma impenetrável que rebate golpes e impede sua queda naquela troca, enquanto as faíscas soltas inflamam as armas de todos os demais companheiros. O cheiro de ozônio e cera quente faz o oponente recuar blindando os olhos.
-**Custo e limite:** Consagração súbita cara em mana que blinda apenas um alvo contra ferimentos e morte imediata, sem evitar que ele seja afastado, calado ou capturado por truques que contornem o dano direto.
+**Efeito narrativo:** Uma coluna de labareda alva e amarela desaba lá do alto do Monte Targon, fechando um aliado numa redoma que rebate golpe e segura a morte naquela refrega, enquanto faíscas acendem as armas de todo o resto da guarnição. Cheiro de cera quente e raio empurra os rivais pra trás de olho apertado.
+**Custo e limite:** Guarda súbita pesada em mana que salva só uma pessoa contra pancada direta; truque que afasta, amordaça ou captura ainda atravessa a proteção sem pedir licença.
 **Sistema base:** mana
-**Fonte:** lor/set6cde/06MT010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-chamas-purificadoras — Chamas Purificadoras
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Labaredas claras e sem fumaça descem sobre dois combatentes que ainda aguardam na reserva, limpando o cansaço dos músculos e gravando vigor duradouro tanto na firmeza das pernas quanto no peso dos braços. O calor doce de resina queimada deixa os olhos atentos antes mesmo de pisarem na linha de frente.
-**Custo e limite:** Preparação súbita de mana que exige paciência: nada muda no corpo de quem já está trocando golpes na arena, e desperdiça parte da graça caso não haja dois aliados esperando na mão.
+**Efeito narrativo:** Chamas limpas, sem fumaça, descem sobre dois marujos esperando na fila do convés, limpando a fadiga das costas e gravando fôlego firme tanto nas pernas quanto no muque. Cheiro morno de resina seca deixa o olhar afiado antes mesmo de pisarem na briga.
+**Custo e limite:** Prece súbita de mana que exige calma: não encosta em quem já está trocando pancada agora e desperdiça metade do efeito se não houver dois parceiros aguardando atrás.
 **Sistema base:** mana
-**Fonte:** lor/set6cde/06MT015
+**Fonte:** criação do jogo
 
 ## RUN-FEI-impacto-celestial — Impacto Celestial
 `sistema: mana · escola: Ordem Solari · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O céu noturno racha em linha azul-prateada e despeja um meteoro radiante sobre o alvo ou monumento escolhido, pulverizando pedra, aço e rastro espiritual em cinza branca enquanto o rebote luminoso fecha parte das avarias do bastião aliado. Um trovão atrasado sacode o peito de quem observa a cratera fumegante.
-**Custo e limite:** Juízo lento e pesadíssimo em mana que exige longos instantes de preparo visível lá no alto, deixando ampla margem para o rival interromper a queda ou responder com força total contra a tropa exposta.
+**Efeito narrativo:** A noite racha num risco azul-claro e larga um pedregulho em brasa direto no alvo ou marco escolhido, moendo rocha, ferro e rastro de espírito em poeira branca enquanto a luz que sobra fecha trinca no casco aliado. O trovão chega atrasado sacudindo a costela de quem espia a cratera.
+**Custo e limite:** Castigo lento e caríssimo de mana que avisa lá do alto muito antes de cair, dando tempo largo pro rival quebrar o preparo ou descontar pesado em cima da tropa aberta.
 **Sistema base:** mana
-**Fonte:** lor/set6cde/06MT034
+**Fonte:** criação do jogo
 
 ## RUN-FEI-selado-em-aco — Selado em Aço
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Runas douradas enrolam o corpo de um aliado pronto a tombar e comprimem sua presença inteira dentro de uma arma forjada em aço corrompido, preservando sua força brutal num objeto que outro guerreiro poderá empunhar depois. O som de sino metálico e o cheiro de ferro frio marcam o sacrifício selado na lâmina.
-**Custo e limite:** Encapsulamento rápido de mana que tira o próprio companheiro de combate na hora; caso o adversário responda antes ou quebre a arma gerada mais tarde, o poder inteiro acumulado naquele corpo se perde.
+**Efeito narrativo:** Riscos dourados enrolam um parceiro prestes a cair e espremem o vulto inteiro dele dentro de uma lâmina pesada de metal manchado, guardando sua força bruta num ferro que outro marujo poderá puxar mais tarde. Estalo seco de sino e cheiro de aço frio selam o arranjo.
+**Custo e limite:** Tranca rápida de mana que tira o companheiro da linha na hora; se alguém cortar o rito ou partir a arma nova depois, toda a força guardada ali evapora sem volta.
 **Sistema base:** mana
-**Fonte:** lor/set6cde/06MT037
+**Fonte:** criação do jogo
 
 ## RUN-FEI-o-involucro-da-vastidao — O Invólucro da Vastidão
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um véu cintilante de poeira estelar condensa-se na palma aberta e envolve o aliado em casca translúcida capaz de absorver e anular o próximo feitiço ou truque inimigo que o mire. O frio silencioso das alturas de Targon acompanha o brilho púrpura enquanto conjuradores rivais hesitam antes de soltar sua magia.
-**Custo e limite:** Escudo súbito custoso em mana quando o grupo não veste nenhum equipamento ritual; mesmo barateado, segura só um único impacto mágico na refrega e nada impede golpes diretos de aço ou punho.
+**Efeito narrativo:** Poeira brilhante junta na mão aberta e veste o parceiro numa película fina que engole e mata o próximo feitiço inimigo que cair nele. A friagem quieta de pico alto acompanha o reflexo arroxeado enquanto os conjuradores do outro lado travam o braço antes de gastar mana.
+**Custo e limite:** Camada súbita cara em mana quando ninguém da turma carrega arma de pacto; mesmo barateada, segura apenas um golpe mágico e deixa aço cru ou soco passarem inteiros.
 **Sistema base:** mana
-**Fonte:** lor/set6cde/06MT040
+**Fonte:** criação do jogo
 
 ## RUN-FEI-bencao-celestial — Bênção Celestial
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Duas penas de luz quente flutuam sem peso desde o alto: uma pousa no ombro de um combatente em campo, engrossando seu porte e brilho no olhar, e a outra desliza direto até um aliado que aguarda na reserva preparando-o para entrar mais firme. O ar ganha cheiro leve de mirra e sol de altitude.
-**Custo e limite:** Graça súbita discreta em mana que eleva o vigor aos poucos sem bloquear um golpe fatal repentino; além disso, desperdiça metade do ganho se não houver aliados tanto em luta quanto aguardando na mão.
+**Efeito narrativo:** Duas plumas mornas descem sem pesar do alto: uma pousa no ombro de quem está na briga, firmando o porte e a vista, e outra escorrega até um companheiro na reserva pra ele já entrar mais rijo. Um cheiro brando de mirra seca corta a maresia.
+**Custo e limite:** Afago súbito de mana que sobe a força devagarinho sem barrar pancada fatal de surpresa; sem alguém lutando e outro esperando na fila ao mesmo tempo, metade da graça vai embora.
 **Sistema base:** mana
-**Fonte:** lor/set6cde/06MT052
+**Fonte:** criação do jogo
 
 ## RUN-FEI-iniciacao-legionaria — Iniciação Legionária
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um sargento bate o punho no peitoral negro e escolhe a ordem certa para a brecha: ora convoca de longe o soldado mais pesado da legião para a mão, ora endurece os músculos de um recruta comum em campo até igualá-lo à linha de choque. O som de marcha disciplinada e cheiro de couro noxiano impõem respeito rápido.
-**Custo e limite:** Manobra súbita de ferro negro que obriga a escolher só um dos dois efeitos: quando puxa reforço, nada protege quem já está exposto; quando infla o recruta, o fôlego extra dura apenas aquela investida.
+**Efeito narrativo:** Um sargento soca o peitoral de ferro batido e baixa uma das duas ordens: ou chama de longe o brutamontes mais pesado da tropa pra fila, ou engrossa os músculos de um marujo novato até ele aguentar a linha de choque. Cheiro de couro graxo e passo certo põem medo no convés.
+**Custo e limite:** Ordem súbita de ferro negro que força escolher um caminho só: puxando reforço, quem está na frente fica descoberto; inflando o novato, a força extra some assim que a carga acaba.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06NX022
+**Fonte:** criação do jogo
 
 ## RUN-FEI-confronto-brutal — Confronto Brutal
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Com um pisão seco de bota ferrada, o lutador arrebenta primeiro a arma ou armadura presa ao oponente em lascas de metal quente e logo puxa os dois corpos para um choque direto de lâmina contra lâmina no centro da poeira. O cheiro de suor, ferro riscado e poeira vermelha toma conta da arena fechada.
-**Custo e limite:** Duelo rápido de ferro negro que expõe o próprio aliado ao contra-ataque inteiro do rival sem escudo extra; se o companheiro escolhido tombar ou recuar antes da troca, a investida se esvai.
+**Efeito narrativo:** Uma botinada ferrada esmigalha a arma ou couraça do oponente em lascas quentes e já puxa os dois corpos pro encontro seco de lâmina no meio da poeira. Bafo de suor, metal riscado e terra seca fecham o espaço ao redor da briga.
+**Custo e limite:** Racha rápido de ferro negro que joga o parceiro no revide inteiro do rival sem nenhum escudo extra; se o companheiro escolhido cair ou recuar antes da pancada, a jogada se desfaz.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06NX027
+**Fonte:** criação do jogo
 
 ## RUN-FEI-portador-furioso — Portador Furioso
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O guerreiro que já carrega arma pesada inclina os ombros com veia saltada no pescoço e dispara um golpe limpo de corte ou estocada direto sobre o inimigo marcado antes que o rival consiga levantar guarda para revidar. O vento deslocado assovia no cabo de ferro e levanta poeira seca entre os combatentes.
-**Custo e limite:** Investida rápida de ferro negro que simplesmente não pode ser disparada se não houver aliado equipado no campo; além disso, fracassa por completo caso o inimigo elimine ou desarme o atacante antes do golpe.
+**Efeito narrativo:** Um lutador carregando ferro pesado abaixa o ombro de pescoço inchado e solta corte limpo no rival marcado antes que o outro tenha tempo de erguer braço pra devolver. O vento assobia no cabo e levanta pó fino entre as botas.
+**Custo e limite:** Golpe rápido de ferro negro que nem sai do lugar sem um aliado já armado em campo; além disso, dá em nada se o inimigo derrubar ou desarmar o atacante antes da lâmina chegar.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06NX034
+**Fonte:** criação do jogo
 
 ## RUN-FEI-banquete-do-regozijo — Banquete do Regozijo
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Taças de latão erguem-se numa sala perfumada por vinho quente e ferro fresco enquanto um aliado cede parte da própria pele para tingir o brinde escarlate, acendendo nos demais combatentes um apetite voraz que endurece cada punho erguido. Os rivais franzem a testa ao ouvir risadas abafadas entre um corte e outro.
-**Custo e limite:** Pacto súbito de ferro negro que fere propositalmente um companheiro para injetar ímpeto nos outros; exige aliado disposto a aguentar o sangramento sem tombar antes da investida coletiva.
+**Efeito narrativo:** Canecas de latão sobem num bafo de vinho quente e ferro fresco enquanto um parceiro corta a própria palma pra tingir o trago vermelho, acendendo no resto do bando uma fome bruta que endurece cada soco. O rival fecha a cara ouvindo risada baixa no meio da troca de golpe.
+**Custo e limite:** Pacto súbito de ferro negro que sangra um amigo de propósito para atiçar os demais; precisa de alguém com fôlego suficiente pra segurar o talho sem apagar antes da carga coletiva.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set6cde/06NX039
+**Fonte:** criação do jogo
 
 ## RUN-FEI-bis — Bis
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A ressonância vibrante de caixas de cobre de Piltover faz o ar tremer num eco limpo que devolve ao conjurador um novo truque enxuto e sem custo de preparo, pronto para emendar na mesma frase musical. O chiado metálico de válvula aliviada desperta olhares inquietos nos oponentes que tentam prever a próxima nota.
-**Custo e limite:** Improviso súbito leve em alquimia que entrega apenas uma fagulha aleatória e passageira; se o conjurador não encontrar brecha ainda nesta troca para usá-la, a reverberação evapora sem deixar rastro.
+**Efeito narrativo:** Caixas de cobre vindas de Piltover zumbem num eco limpo que devolve pro inventor um truque miúdo e enxuto sem taxa de preparo, pronto pra encaixar na mesma sequência. O chiado de válvula solta deixa o oponente atento caçando de onde vem o próximo barulho.
+**Custo e limite:** Remendo súbito levinho de alquimia que solta só uma centelha sorteada e fugaz; se não abrir brecha ainda nessa troca pra acendê-la, o eco apaga sem deixar vestígio.
 **Sistema base:** alquimia
-**Fonte:** lor/set6cde/06PZ006
+**Fonte:** criação do jogo
 
 ## RUN-FEI-arranjo-caustico — Arranjo Cáustico
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Cordas amplificadas por cilindros verdes soltam um acorde estridente que empurra nuvem de vapor ácido e cacos de vidro por toda a formação inimiga, ardendo nos olhos e corroendo fivelas de couro. O ruído agudo reverbera nos tijolos do beco enquanto os rivais levam a manga ao rosto tossindo.
-**Custo e limite:** Descarga rápida de alquimia bem salgada se disparada a seco antes de uma sequência prévia de feitiços; mesmo aliviada pelo ritmo da cena, causa apenas abrasão rasa em oponentes blindados.
+**Efeito narrativo:** Cordas ligadas a bujões verdes berram um acorde azedo que empurra nuvem ácida e cacos de vidro por cima da linha rival, ardendo nos olhos e comendo fivela de couro. O guincho bate nos tijolos do beco enquanto todo mundo puxa a manga pro nariz tossindo.
+**Custo e limite:** Rajada rápida de alquimia que pesa no bolso se sair a seco antes de uma sequência de truques; mesmo aliviada pelo ritmo, só arranha a casca de gente bem blindada.
 **Sistema base:** alquimia
-**Fonte:** lor/set6cde/06PZ009
+**Fonte:** criação do jogo
 
 ## RUN-FEI-nota-aguda — Nota Aguda
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma nota cristalina sai do amplificador dourado, atravessa a fumaça de óleo como agulha azulada e acerta em cheio o alvo escolhido; caso o repertório já tenha variado bastante na briga, o eco ricocheteia fincando uma fisgada menor em outro inimigo próximo. O tinido fica vibrando nos dentes de quem bloqueou perto demais.
-**Custo e limite:** Acorde rápido econômico em alquimia que só duplica seu alcance após vários truques diferentes terem ecoado no confronto; se o alvo cair ou se proteger antes do som chegar, a frase musical se perde.
+**Efeito narrativo:** Um silvo fino salta do cornetim de latão, fura a fumaça de óleo como agulha azul e morde o alvo em cheio; se o repertório já tiver girado bastante naquela briga, a sobra quica e finca beliscão menor em outro inimigo por perto. O zumbido cola nos dentes de quem segurou perto demais.
+**Custo e limite:** Tiro rápido baratinho de alquimia que só pula pro segundo alvo depois de vários truques diferentes terem tocado antes; se o primeiro alvo cair ou desviar, a frase morre no ar.
 **Sistema base:** alquimia
-**Fonte:** lor/set6cde/06PZ018
+**Fonte:** criação do jogo
 
 ## RUN-FEI-solo-de-bateria — Solo de Bateria
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Baquetas disparam em rajada sobre tambores de latão e pistões a vapor, sacudindo fuligem do teto enquanto o compasso frenético traz duas ferramentas novas direto da reserva para as mãos do bando — mais fáceis de manobrar quando a cadência da peleja já pegou embalo. O batimento seco acelera o pulso de toda a tripulação.
-**Custo e limite:** Virada súbita cara em alquimia quando disparada sem preparo rítmico anterior; puxa suprimentos sem ferir nenhum inimigo na hora, podendo deixar o conjurador de guarda aberta diante de avanço direto.
+**Efeito narrativo:** Baquetas disparam sobre latões e válvulas a vapor, sacudindo fuligem do telhado enquanto a batida traz duas tralhas novas da reserva pras mãos do bando — mais leves de girar se a briga já pegou embalo. O compasso curto faz até o pulso de quem apanha acelerar.
+**Custo e limite:** Empurrão súbito caro de alquimia quando solto sem preparo anterior; abastece a mão sem machucar ninguém na hora, podendo deixar o conjurador de rosto aberto para uma investida direta.
 **Sistema base:** alquimia
-**Fonte:** lor/set6cde/06PZ022
+**Fonte:** criação do jogo
 
 ## RUN-FEI-favorita-do-publico — Favorita do Público
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Holofotes de cristal acendem sobre um aliado e o coro de Zaun estoura em palmas, impulsionando sua investida com agilidade cortante para ferir antes que o rival responda — e, embalada pelo fluxo do espetáculo, a multidão ainda atira ao palco um truque inédito pronto para encaixar no combo. O ar cheira a suor, cerveja morna e ozônio.
-**Custo e limite:** Empurrão súbito enxuto em alquimia que reforça apenas o impacto imediato sem oferecer escudo se o inimigo sobreviver ao golpe; a surpresa extra desaparece se nenhum feitiço tiver embalado a cena antes.
+**Efeito narrativo:** Lanternas de vidro acendem em cima de um parceiro e a plateia de Zaun cai na palma, empurrando o golpe dele pra chegar mais cedo que a resposta rival — e, no embalo do show, ainda joga pro convés um truque fresco pra sequência seguinte. Cheiro de cerveja morna e ozônio toma a rua.
+**Custo e limite:** Embalo súbito modesto de alquimia que só apressa a pancada sem dar proteção se o alvo sobreviver; se nada tiver esquentado a cena antes, a surpresa extra não vem.
 **Sistema base:** alquimia
-**Fonte:** lor/set6cde/06PZ029
+**Fonte:** criação do jogo
 
 ## RUN-FEI-hexbliterador — Hexbliterador
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Câmaras de vidro carregam um cilindro azul-elétrico até o assobio do vidro trincar, soltando um feixe espesso que vaporiza pedra, couro e carne numa nuvem branca sem cheiro de cinza — e, quando derruba o alvo, não sobra sequer osso para feitiço de cova aproveitar. Adversários ficam petrificados ao ver o lugar ficar liso e limpo.
-**Custo e limite:** Canhão rápido e dispendioso em alquimia que exige mirar um único alvo firme; se a vítima desviar, erguer proteção mágica ou escapar por teleporte, toda a carga consumida estoura no vazio.
+**Efeito narrativo:** Bujões de cristal enchem um tubo azul até o vidro estalar e cospem um facho grosso que apaga pedra, couro e carne numa nuvem branca sem cheiro de brasa — quando derruba o alvo, não sobra nem osso pra feitiço de cova remexer. O rival trava olhando pro chão liso onde o parceiro estava.
+**Custo e limite:** Canhão rápido salgado de alquimia que pede mira limpa num alvo só; se o sujeito pular fora, levantar bloqueio arcano ou sumir da reta, a carga inteira se perde no vazio.
 **Sistema base:** alquimia
-**Fonte:** lor/set6cde/06PZ034
+**Fonte:** criação do jogo
 
 ## RUN-FEI-a-dissonancia-violenta — A Dissonância Violenta
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um acorde torto de bronze enferrujado rasga o ar com gosto metálico na língua, espetando a têmpora do inimigo em agulhada sonora seca — e, quando há arma consagrada na tropa, a nota rachada ecoa uma segunda vez sobre o mesmo alvo ampliando o estrago. O som faz cães de rua ganirem e guardas tamparem o ouvido.
-**Custo e limite:** Interferência rápida modesta em alquimia que fere pouco isoladamente quando não há aliado equipado sob o pacto, servindo melhor para romper escudos finos ou acabar com alvos já cambaleando.
+**Efeito narrativo:** Uma nota estragada de bronze risca o ouvido com gosto de moeda na língua, espetando a têmpora do rival numa pancada seca — e, se houver arma de pacto no bando, o berro torto bate outra vez no mesmo crânio aumentando o estrago. Cachorro da doca uiva longe e vigia tapa a orelha.
+**Custo e limite:** Picada rápida baratinha de alquimia que mal belisca sozinha sem arma juramentada na tropa, servindo mais pra quebrar escudo fino ou empurrar quem já anda tonto.
 **Sistema base:** alquimia
-**Fonte:** lor/set6cde/06PZ037
+**Fonte:** criação do jogo
 
 ## RUN-FEI-formula — Fórmula
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Lentes de latão giram sobre prancheta rabiscada a giz enquanto o engenheiro fecha a conta do projeto, devolvendo ao reservatório parte da energia de alquimia recém-investida e puxando duas peças exatas da pilha de ferramentas. O estalo seco do ábaco e o cheiro de tinta seca animam a bancada em meio ao tiroteio.
-**Custo e limite:** Cálculo súbito caro na entrada que exige boa reserva disponível para girar antes de devolver o excedente; não contém sozinho o avanço inimigo se as mãos ainda vierem vazias de defesa.
+**Efeito narrativo:** Lentes de latão giram sobre prancheta suja de giz enquanto o engenheiro fecha o cálculo, devolvendo ao reservatório parte da alquimia recém-gasta e puxando duas tralhas exatas do monte de ferramentas. O estalo das contas e o cheiro de tinta animam o porão no meio da confusão.
+**Custo e limite:** Manobra súbita cara de largada que pede reserva cheia pra girar antes de devolver a sobra; sozinha não para braço inimigo se as mãos ainda voltarem sem nada pra defender.
 **Sistema base:** alquimia
-**Fonte:** lor/set6cde/06PZ046
+**Fonte:** criação do jogo
 
 ## RUN-FEI-maldicao-da-tumba — Maldição da Tumba
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um sopro seco de cripta desértica atravessa o campo, antevendo o próximo passo do bando enquanto grava em giz ocre sobre o inimigo a sentença da câmara selada: cada ferimento nele abre em dobro e, se ceder, o corpo inteiro vira poeira fina sem deixar túmulo. O medo de encostar na marca congela os ombros do alvo.
-**Custo e limite:** Presságio súbito de mana que não causa ferida por conta própria e perde força se a equipe não emendar logo um golpe real durante a troca; se o alvo resistir, a poeira dourada se desmancha sem cobrar preço.
+**Efeito narrativo:** Um vento seco de tumba varre o terreno, adianta um palpite do próximo lance da turma e risca com giz ocre a sentença no peito do alvo: todo corte ali abre o dobro e, se o sujeito dobrar, vira pó ralo sem deixar osso. O receio de relar na marca trava o ombro do rival.
+**Custo e limite:** Aviso súbito de mana que sozinho não tira sangue; se o bando não emendar pancada firme logo naquela troca ou o alvo aguentar de pé, a poeira amarela se solta sem cobrar nada.
 **Sistema base:** mana
-**Fonte:** lor/set6cde/06SH033
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ressurreicao-negligente — Ressurreição Negligente
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Areia cinza gira em espiral contra a luz do ocaso e arranca da sepultura o mais temível campeão aliado que já havia tombado, trazendo-o de volta com armadura arranhada, olhos acesos em brasa e respiração áspera que cheira a papiro queimado. O arrepio do retorno descuidado faz até aliados recuarem meio passo.
-**Custo e limite:** Chamado lento e caríssimo em mana se ninguém portar arma ritualizada; deixa o conjurador vulnerável enquanto entoa a ordem e devolve apenas um vazio silente caso nenhum campeão aliado tenha caído antes.
+**Efeito narrativo:** Areia cinzenta roda em redemoinho no fim da tarde e puxa do buraco o guerreiro mais graúdo do bando que já tinha caído, voltando de gibão riscado, olho aceso em brasa e bafo áspero de papel torrado. O jeito torto da volta faz até aliado dar meio passo pro lado.
+**Custo e limite:** Chamada lenta e salgada em mana se ninguém portar arma de pacto; escancara o conjurador enquanto reza e não traz nada além de silêncio se nenhum chefe da turma tombou ainda.
 **Sistema base:** mana
-**Fonte:** lor/set6cde/06SH040
+**Fonte:** criação do jogo
 
 ## RUN-FEI-castigar — Castigar
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O céu sobre as dunas rasga em clarão vertical quase branco que pesa como chumbo dourado sobre a praça inteira, desfazendo em pó todos os seguidores ao alcance — de ambos os lados — enquanto apenas figuras soberanas permanecem de pé no silêncio ardente. O ar fica seco como cinza de forno e sem sombra alguma no chão.
-**Custo e limite:** Decreto lento e devorador de mana que não escolhe bandeira nem poupa a própria tripulação menor, além de oferecer brecha longa para um oponente ágil refugiar ou encerrar o duelo antes da luz desabar.
+**Efeito narrativo:** O céu em cima das dunas rasga num risco quase branco que desce como chumbo quente sobre a praça inteira, desmanchando em pó todo subalterno por perto — dos dois lados — enquanto só os líderes aguentam ficar de pé no silêncio seco. O ar arde como boca de forno e some qualquer sombra do chão.
+**Custo e limite:** Ordem lenta e gulosa em mana que não poupa a própria tropa miúda; ainda abre janela comprida pro rival ágil dar no pé ou acabar a briga antes da claridade cair.
 **Sistema base:** mana
-**Fonte:** lor/set6cde/06SH056
+**Fonte:** criação do jogo
 
 ## RUN-FEI-laminas-dos-caidos — Lâminas dos Caídos
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um fio esverdeado de bruma fria liga o punho do guerreiro às ferragens de sua arma; se ele cair nessa troca, uma Miragem Icathiana surge silenciosa por entre a fumaça pálida, apanha o equipamento quente no ar e segue avançando sem perder o passo. O tilintar do cabo recolhido arrepia quem celebrou a queda cedo demais.
-**Custo e limite:** Garantia súbita leve de energia amaldiçoada que só desperta se o alvo marcado realmente tombar antes de o combate virar a página; sem arma empunhada no momento, a miragem que aparece vem desguarnecida.
+**Efeito narrativo:** Uma linha verde de cerração ata o punho do marujo ao ferro da arma; se ele tombar naquela troca, um vulto de areia escura brota quieto do vapor, agarra a lâmina ainda morna no ar e segue em frente sem perder o passo. O tilintar do aço colhido corta o riso de quem comemorou cedo.
+**Custo e limite:** Seguro súbito barato de energia amaldiçoada que só acorda se o sujeito marcado cair antes da briga virar; se estiver de mão vazia na hora, a sombra surge sem nada pra bater.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set6cde/06SI031
+**Fonte:** criação do jogo
 
 ## RUN-FEI-quietus — Quietus
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma lâmina cinzenta e curta desliza quase sem ruído pela névoa baixa das Ilhas das Sombras, ceifando com um único corte limpo quem já tem corpo frágil ou fôlego curto — ou partindo ao meio a arma presa ao punho do adversário antes que ele perceba. Não sobra grito, só o cheiro frio de chuva em pedra.
-**Custo e limite:** Execução lenta e econômica em energia amaldiçoada que falha completamente diante de lutadores robustos sem equipamento para quebrar, além de deixar tempo livre para o alvo escapar ou ser fortalecido antes da chegada da lâmina.
+**Efeito narrativo:** Uma faca curta e parda corre sem chiado pela cerração baixa das Ilhas das Sombras, ceifando num risco limpo quem já tem corpo miúdo ou fôlego raso — ou partindo ao meio a arma no punho do rival antes que ele note. Não sobra berro, só cheiro frio de garoa em pedra.
+**Custo e limite:** Corte lento e baratinho de energia amaldiçoada que bate no vazio contra sujeito parrudo sem tralha pra quebrar; dá tempo largo pro alvo fugir ou reforçar o corpo antes do aço chegar.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set6cde/06SI032
+**Fonte:** criação do jogo
 
 ## RUN-FEI-devastacao-absoluta — Devastação Absoluta
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um olhar pálido se abre acima da cerração, apagando a cor das velas e dos rostos enquanto varre num único sopro fúnebre toda criatura de ataque modesto em ambos os lados do campo. As armas pequenas caem no barro em baques surdos e o cheiro gelado de cemitério alaga o convés inteiro sem deixar quem segure o passo.
-**Custo e limite:** Varredura lenta que exige reserva imensa de energia amaldiçoada, atinge inclusive os próprios aliados menores e deixa intacto qualquer combatente pesado forte o bastante para atravessar a névoa.
+**Efeito narrativo:** Uma íris branca se abre por cima da neblina, tira a cor de vela e cara enquanto passa uma varredura fria que derruba todo combatente de punho modesto nos dois lados da briga. Armas pequenas batem surdas na lama e o cheiro de sal grosso e cova alaga o convés inteiro.
+**Custo e limite:** Limpeza lenta que engole uma reserva enorme de energia amaldiçoada, leva junto a própria gente miúda e deixa inteiro qualquer grandalhão pesado capaz de aguentar o sopro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set6cde/06SI036
+**Fonte:** criação do jogo
 
 ## RUN-FEI-a-forma-do-medo — A Forma do Medo
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A bruma encharcada fecha sobre um aliado designado, suga sua postura com estalo abafado e remodela o vapor preto em uma Névoa Invasora de contorno impreciso e olhos vazios pronta para avançar sobre a fila adversária. O cheiro de lodo e ferro molhado confunde quem procura reconhecer o antigo companheiro na fumaça.
-**Custo e limite:** Troca rápida e barata de energia amaldiçoada que cobra a perda imediata de um integrante da própria equipe e desaba se o alvo escolhido for eliminado ou protegido antes de a névoa engoli-lo.
+**Efeito narrativo:** A cerração molhada engole um parceiro apontado, chupa o corpo dele num estalo seco e molda o vapor escuro num espectro ralo de contorno torto e olhos vazios pronto pra avançar na fila inimiga. Cheiro de lodo e corrente úmida confunde quem tenta achar o velho rosto na fumaça.
+**Custo e limite:** Troca rápida e barata em energia amaldiçoada que mata na hora o próprio companheiro; se alguém derrubar ou blindar o alvo antes da nuvem fechar, o truque murcha à toa.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set6cde/06SI039
+**Fonte:** criação do jogo
 
 ## RUN-FEI-cisao-animica — Cisão Anímica
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma foice translúcida parte o contorno espiritual de um aliado ao meio, derrubando seu corpo original no assoalho para erguer imediatamente duas réplicas pálidas e efêmeras idênticas a ele, ambas de postura firme e olhar oco voltado para o inimigo. O duplo ruído de botas fantasmagóricas ecoa em descompasso sobre a madeira.
-**Custo e limite:** Cisão lenta de energia amaldiçoada que mata sem retorno o aliado usado como molde, expõe o ritual a interrupções enquanto o corpo se parte e gera cópias frágeis condenadas a sumir após o primeiro choque.
+**Efeito narrativo:** Uma foice transparente racha o contorno de um aliado no meio, joga o corpo verdadeiro no tabuado e ergue duas cópias pálidas e passageiras idênticas a ele, ambas de ombro rijo e olho vazio encarando o rival. Duas batidas de bota fora de tempo ecoam na madeira úmida.
+**Custo e limite:** Rachadura lenta de energia amaldiçoada que sacrifica sem volta o parceiro escolhido, abre brecha pra corte durante o rito e solta dois duplos frágeis que evaporam após o primeiro choque.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set6cde/06SI045
+**Fonte:** criação do jogo
 
 ## RUN-FEI-torta-na-cara — Torta na Cara
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma torta farta de creme brilhante gira assobiando por cima dos escudos e explode bem no rosto do oponente, tirando sua visão com estalo cômico e deixando cheiro de baunilha e açúcar queimado — enquanto o lançador já apanha da bandeja uma Massa Perigosa recheada de surpresa dura para o próximo arremesso. O bando rival mal segura a careta.
-**Custo e limite:** Travessura rápida leve em mana que apenas arranha a guarda de quem enfrenta lutadores mais duros; a segunda massa que aparece ainda exige mais tempo e reserva própria para ser jogada no alvo.
+**Efeito narrativo:** Uma torta cheia de creme grosso gira assobiando por cima dos escudos e explode na fuça do inimigo, tampando a vista com baque mole e cheiro de açúcar torrado — enquanto o atirador já apanha na bandeja uma bola de massa recheada pra segunda arremessada. Até o rival segura o riso feio.
+**Custo e limite:** Molecagem rápida e barata em mana que só arranha quem encara gente grossa; a segunda bolada que cai na mão ainda exige mais fôlego e tempo próprio pra voar.
 **Sistema base:** mana
-**Fonte:** lor/set7/07BC009
+**Fonte:** criação do jogo
 
 ## RUN-FEI-condensar — Condensar
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um sopro lilás com purpurina gira em volta de um seguidor e comprime sua imagem em uma mini-réplica de bolso, minúscula e fácil de carregar entre os dedos, mantendo o jeito travesso do original apesar do tamanho reduzido. O riso fino de Bandópolis ecoa enquanto o rival desconfia de uma cópia que mal chega ao joelho.
-**Custo e limite:** Brincadeira súbita de mana que só fabrica cópia frágil e pequena demais para segurar golpes pesados; além disso, não age sobre campeões maiores nem coloca a criaturinha em campo de imediato.
+**Efeito narrativo:** Um bafo lilás cheio de brilho encolhe a figura de um subalterno numa cópia minúscula de guardar no bolso, facinha de levar entre dois dedos sem perder a marra do original. A risada fina de Bandópolis ecoa enquanto o oponente franze a testa diante do clone que mal bate na canela.
+**Custo e limite:** Truque súbito de mana que só fabrica mini-figura frágil demais pra segurar bordoada bruta; não funciona em chefes graúdos nem bota o boneco de pé na briga na mesma hora.
 **Sistema base:** mana
-**Fonte:** lor/set7/07BC015
+**Fonte:** criação do jogo
 
 ## RUN-FEI-negocio-arriscado — Negócio Arriscado
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma mão calejada crava o punho como maço de chumbo no peito do adversário após cuspir na palma de Águas de Sentina; quando a pancada derruba o devedor de vez, duas moedas pesadas de ouro rolam tinindo direto para o bolso do brigão. O cheiro de charuto barato e água salgada embala o acerto violento.
-**Custo e limite:** Cobrança lenta e cara de vontade que só paga as duas moedas se o golpe realmente derrubar o alvo; contra inimigo duro demais ou salvo por escudo, o tempo exposto rende apenas prejuízo.
+**Efeito narrativo:** Uma mão grossa cospe na palma ao modo de Águas de Sentina e afunda o soco como chumbo no peito do devedor; quando a pancada deita o sujeito de vez, duas moedas pesadas saltam tilintando direto pro bolso do brigão. Cheiro de fumo barato e maresia sela a conta.
+**Custo e limite:** Acerto lento e caro de haki que só devolve as moedas se derrubar mesmo o alvo; diante de sujeito rijo demais ou salvo por escudo, o risco só rende prejuízo.
 **Sistema base:** haki
-**Fonte:** lor/set7/07BW006
+**Fonte:** criação do jogo
 
 ## RUN-FEI-troca-de-soco — Troca de Soco
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Punhos enrolados em pano cru batem ao mesmo tempo no meio da roda fechada, trocando ganchos secos e respirações quentes num duelo de taverna onde nenhum dos dois cai apagado, ambos cambaleando por um fio com lábio cortado e olhos arregalados. A plateia vibra com o barulho de osso raspando sem ver ninguém cair ainda.
-**Custo e limite:** Desafio rápido barato em vontade que fere também o próprio aliado sem finalizar ninguém sozinho; exige ter outro peteleco ou truque pronto depois para realmente derrubar o oponente deixado à beira da lona.
+**Efeito narrativo:** Punhos enrolados em estopa batem juntos no meio da roda, trocando direto e respiração quente num quebra-pau de taberna onde nenhum dos dois apaga, mas ambos ficam cambaleando por um fio de lábio inchado. A turma urra ouvindo osso raspar sem ver ninguém deitado ainda.
+**Custo e limite:** Troca rápida barata de haki que machuca também o próprio amigo sem derrubar ninguém sozinha; pede outro peteleco logo em seguida pra fechar a conta do rival deixado bambando.
 **Sistema base:** haki
-**Fonte:** lor/set7/07BW008
+**Fonte:** criação do jogo
 
 ## RUN-FEI-corrente-farpada — Corrente Farpada
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Elos de ferro dentado arrastam no cais anunciando o cerco tarde demais para fugir, puxando para a próxima abertura do combate dois recursos passageiros presos nos ganchos enquanto o cheiro de salmoura e ferrugem toma o convés. Quem já furou a guarda inimiga antes desliza a corrente com metade do esforço habitual.
-**Custo e limite:** Arrastão súbito salgado em vontade caso nenhum saque ou golpe tenha ferido o bastião rival antes; mesmo barato, só entrega as ferramentas na abertura seguinte e todas evaporam se não forem usadas rapidamente.
+**Efeito narrativo:** Elos de ferro com farpa arrastam na pedra avisando tarde demais pro cerco fugir, pescando pra próxima abertura duas ferramentas ligeiras enganchadas enquanto cheiro de salmoura e ferrugem empesta o cais. Quem já furou a guarda inimiga antes puxa a corrente com metade do suor.
+**Custo e limite:** Arrastão súbito salgado em haki se ninguém abriu brecha no casco rival antes; mesmo aliviado, as tralhas só chegam na abertura seguinte e evaporam depressa se ninguém usar.
 **Sistema base:** haki
-**Fonte:** lor/set7/07BW026
+**Fonte:** criação do jogo
 
 ## RUN-FEI-mandado-de-busca — Mandado de Busca
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um selo oficial de lacre vermelho estampa o ar e, apoiado pela insígnia dos caçadores de magos, obriga um aliado firme a avançar com correntes de petricita para trancafiar em custódia o oponente ou um marco local suspeito. O cheiro de pergaminho e pó de ferro pesa no ambiente enquanto os curiosos abrem passagem.
-**Custo e limite:** Apreensão rápida de ferro negro que exige um aliado realmente robusto para prender combatentes em carne e osso; se esse guarda cair ou for empurrado para longe depois, o detido sai livre e furioso.
+**Efeito narrativo:** Um carimbo vermelho estampa o ar e, apoiado na insígnia da ronda de ferro branco, manda um parceiro firme avançar com correntes de calcário grosso pra trancar em custódia o rival ou um marco suspeito. Cheiro de papel velho e limalha pesa na praça enquanto o povo abre ala.
+**Custo e limite:** Prisão rápida de ferro negro que pede um guarda de ombro largo pra segurar combatente de carne e osso; se esse aliado cair ou voar pra longe depois, o preso sai solto e mordido.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set7/07DE002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-em-formacao — Em Formação!
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O grito curto do capitão faz os calcanhares baterem juntos, o escudo alinhar no ombro e a lâmina subir em ângulo fechado, engrossando tanto o peso do ataque quanto a firmeza do bloqueio de um soldado de Demacia. A poeira assenta sob botas alinhadas enquanto o inimigo vê a brecha desejada sumir.
-**Custo e limite:** Ordem súbita econômica em ferro negro que fortalece apenas um único combatente e dura só durante aquela investida, incapaz de salvar a fileira inteira se o adversário abrir ataque por vários lados.
+**Efeito narrativo:** O berro curto do sargento faz bota bater em bota, escudo travar no ombro e espada subir em ângulo fechado, engrossando tanto o golpe quanto o bloqueio de um soldado de Demacia. A poeira baixa em fileira limpa enquanto o rival vê a fresta que queria sumir.
+**Custo e limite:** Ajuste súbito baratinho de ferro negro que só reforça um combatente por vez e dura aquela investida só; não segura a linha inteira se o inimigo vier por vários flancos.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set7/07DE005
+**Fonte:** criação do jogo
 
 ## RUN-FEI-quebra-cranio — Quebra-Crânio
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Dois punhos dourados descem num estrondo seco de arena clandestina, rachando a postura de dois inimigos ao mesmo tempo até deixá-los cambaleando com os olhos turvos e mão no queixo, enquanto uma moeda brilhante quica e cai limpa na palma aberta do lutador. O suor voa no ar sob o assobio ruidoso da arquibancada.
-**Custo e limite:** Pancada lenta de energia espiritual que deixa o lutador parado preparando o salto duplo e pode falhar se os oponentes se afastarem antes do impacto; além disso, apenas atordoa sem causar ferimento direto.
+**Efeito narrativo:** Dois punhos dourados despencam com estrondo de ringue clandestino, entortando a base de dois rivais de uma vez até ambos cambalearem com vista turva e mão no queixo, enquanto uma moeda gira e cai seca na palma do lutador. Suor voa alto no meio do berreiro da plateia.
+**Custo e limite:** Bordoada lenta de reiatsu que deixa o sujeito parado armando o salto duplo e fura se os alvos recuarem antes da batida; além disso, só deixa tonto sem rasgar carne.
 **Sistema base:** reiatsu
-**Fonte:** lor/set7/07IO007
+**Fonte:** criação do jogo
 
 ## RUN-FEI-apostas-na-mesa — Apostas na Mesa
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Na roda barulhenta da arena de Navori, duas fichas de latão estalam sobre o balcão riscado enquanto um punhado de apostas muda de bolso. O apostador lê a respiração da plateia, puxa trunfos escondidos na manga do quimono e devolve moedas pesadas à própria faixa com sorriso de quem nunca sai no prejuízo.
-**Custo e limite:** Disparo súbito que cabe entre um berro e outro da arquibancada; porém obriga a imobilizar parte da reserva de combate em fichas e expõe o plano se o adversário interromper a rodada antes da virada.
+**Efeito narrativo:** Na roda barulhenta da arena do porto, duas fichas de latão batem na madeira marcada enquanto apostas trocam de mão. O sujeito fareja o fôlego do povo, puxa dois trunfos da manga do gibão e volta moedas pesadas pra faixa com sorriso de quem nunca paga a conta.
+**Custo e limite:** Lance súbito que entra entre dois berros da arquibancada; porém prende parte da reserva em fichas paradas e entrega o jogo se o rival cortar o ritmo antes da virada.
 **Sistema base:** reiatsu
-**Fonte:** lor/set7/07IO017
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ta-fora — Tá Fora!
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um toque seco no ombro e um chute baixo varrem o combatente para fora do tablado de cedro antes que a lâmina rival desça. O companheiro recua rolando entre aplausos, ou o oponente voa para longe das cordas enquanto uma moeda dourada gira no ar e cai tinindo na palma de quem comandou a troca.
-**Custo e limite:** Intervenção rápida no auge da troca; afastar um invasor exige bem mais fôlego espiritual que recolher um aliado, e quem sai do círculo perde qualquer preparo, postura ou encargo carregado até ali.
+**Efeito narrativo:** Um empurrão seco no ombro e uma rasteira jogam o lutador pra fora do tablado antes da lâmina inimiga descer. O amigo rola em segurança entre as palmas, ou o rival voa por cima das cordas enquanto uma moeda gira no ar e cai tinindo na mão de quem mandou sair.
+**Custo e limite:** Saída rápida no meio da troca; mandar invasor voar longe custa bem mais reiatsu que recolher parceiro, e quem larga o círculo perde qualquer postura ou encargo carregado até ali.
 **Sistema base:** reiatsu
-**Fonte:** lor/set7/07IO020
+**Fonte:** criação do jogo
 
 ## RUN-FEI-estrela-cadente — Estrela Cadente
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O céu sobre as encostas de pedra clara rasga em um risco branco e um estilhaço celeste despenca em linha reta. A pedra em brasa esmaga justamente o guerreiro já exposto pela própria investida ou travado pelo choque, levantando poeira prateada e cheiro de ozônio por todo o pátio.
-**Custo e limite:** Conjuração lenta que pede céu aberto e alvo já atordoado ou comprometido no avanço; se o inimigo conseguir se recompor ou sair da mira antes do impacto, o clarão racha só o chão vazio.
+**Efeito narrativo:** O céu em cima da encosta clara racha num risco branco e solta um estilhaço descendo em linha reta. A pedra acesa mói justamente o lutador que já ficou aberto na própria carga ou travado pela pancada, subindo pó prateado e cheiro de raio pelo pátio.
+**Custo e limite:** Chamada lenta que pede céu limpo e alvo já zonzo ou metido fundo no avanço; se o sujeito recobrar o passo ou pular da mira, o clarão só fura terra vazia.
 **Sistema base:** mana
-**Fonte:** lor/set7/07MT001
+**Fonte:** criação do jogo
 
 ## RUN-FEI-manda-ver — Manda Ver
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Com um giro do ombro e um estalo de bota na brita, o duelista joga o manto para trás e avança sem freio, engrossando a guarda enquanto provoca o rival. Quando o bando já abriu sangue na primeira brecha da peleja, o mesmo impulso dobra o ímpeto da investida e empurra o aço com violência extra.
-**Custo e limite:** Arrancada súbita de pouco gasto, fácil de emendar no calor da escaramuça; fora de uma abertura conquistada pelo bando, entrega apenas firmeza passageira antes do suor esfriar.
+**Efeito narrativo:** Num giro de ombro e raspão de bota na pedra, o brigão joga a capa pra trás e sobe sem freio, engrossando a guarda enquanto tira onda do rival. Quando a tripulação já arrancou sangue na primeira brecha, o mesmo arranque dobra o peso do braço e empurra o ferro com maldade extra.
+**Custo e limite:** Investida súbita enxuta em ferro negro, fácil de encaixar no calor do empurra-empurra; fora de uma abertura conquistada pelo bando, só dá firmeza curta antes do suor esfriar.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set7/07NX003
+**Fonte:** criação do jogo
 
 ## RUN-FEI-tiro-estiloso — Tiro Estiloso
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A pistola de pólvora seca cospe uma lasca fina de chumbo sobre o ombro sem que o atirador sequer interrompa a passarela. O projétil belisca a base ou o flanco rival para semear alarde e fumaça acre, enquanto a mão livre já engatilha outra bala quente no tambor pronto para repetir o gracejo.
-**Custo e limite:** Gesto súbito de curto alcance que mais incomoda do que derruba sozinho; para repor o tambor no embalo da luta, o atirador precisa continuar abrindo pressão sem parar para se esconder.
+**Efeito narrativo:** A garrucha seca cospe um caco de chumbo por cima do ombro sem o atirador sequer quebrar o rebolado. O tiro belisca a canela ou o lado do rival só pra semear alvoroço e fumaça azeda, enquanto a outra mão já empurra bala quente no tambor pra repetir a graça.
+**Custo e limite:** Gracejo súbito de tiro curto que mais enche a paciência do que derruba sozinho; pra repor o tambor no embalo, o sujeito tem de manter pressão sem parar pra se entocar.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set7/07NX009
+**Fonte:** criação do jogo
 
 ## RUN-FEI-pirueta — Pirueta
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um salto giratório de lâmina e capa faz o ar assobiar como navalha, soltando um corte raso e um estrondo no ouvido de quem guarda a frente. O alvo perde o eixo com o clarão na vista e vacila de lado, cedendo o corredor central ao som metálico da fivela raspando o paralelepípedo.
-**Custo e limite:** Movimento lento que deixa as costas à mostra durante o giro completo; só sai barato quando o bando já machucou a defesa inimiga antes, e não trava gigantes blindados por muito tempo.
+**Efeito narrativo:** Um pulo rodado de espada e capa faz o ar chiar como navalha, soltando talho raso e estouro seco no ouvido de quem fecha a frente. O rival perde o prumo com o brilho no olho e entorta de lado, abrindo o corredor ao som do ferro raspando a pedra.
+**Custo e limite:** Salto lento que entrega as costas durante o giro inteiro; só sai em conta quando o bando já machucou a defesa antes, e quase não abala grandalhão encouraçado.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set7/07NX014
+**Fonte:** criação do jogo
 
 ## RUN-FEI-pela-culatra — Pela Culatra
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O engenho de latão mal parafusado cospe labareda pelo cano dianteiro e pelo escapamento ao mesmo tempo, varrendo tanto o combatente da frente quanto o reduto atrás dele. Se o artilheiro arremessa sobras de oficina e frascos instáveis dentro da fornalha aberta, o recuo explode em estilhaços azuis ainda mais ferozes.
-**Custo e limite:** Disparo rápido que devora peças úteis e munição reserva para engrossar o estrago; errar o tempo da ignição queima o estoque à toa e deixa o cheiro de cobre chamuscado denunciando a posição.
+**Efeito narrativo:** O cano de latão mal apertado cospe fogo pela frente e pelo respiro de trás ao mesmo tempo, lambendo tanto o sujeito colado quanto o forte atrás dele. Se o artilheiro soca sucata de bancada e frasco instável na fornalha aberta, o coice explode em cacos azuis ainda piores.
+**Custo e limite:** Descarga rápida que queima peças boas e reserva de pólvora pra engrossar a pancada; errar o ponto da faísca desperdiça estoque à toa e ainda entrega o esconderijo com cheiro de cobre torrado.
 **Sistema base:** alquimia
-**Fonte:** lor/set7/07PZ005
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ataque-em-bando — Ataque em Bando
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um assovio agudo vindo do dossel faz a poeira dourada se partir em silhuetas felinas quase transparentes. Cada predador do grupo ganha um duplo translúcido de garras abertas que cruza a clareira num bote conjunto fora do compasso, cercando o adversário por todos os ângulos sob cheiro de areia quente e pelo eriçado.
-**Custo e limite:** Chamado lento que só rende vantagem com feras e caçadores felinos já em posição no campo; os duplos se desfazem em fumaça clara logo após o bote e não aguentam uma contraofensiva organizada.
+**Efeito narrativo:** Um silvo agudo lá de cima parte o pó dourado em vultos felinos quase transparentes. Cada predador da matilha ganha uma sombra de garras abertas que atravessa a clareira num bote torto em grupo, cercando o alvo por todos os lados entre cheiro de areia morna e pelo arrepiado.
+**Custo e limite:** Chamada lenta que só compensa com feras e caçadores felinos já plantados no campo; os duplos viram fumaça clara logo depois do salto e não seguram resposta fechada.
 **Sistema base:** mana
-**Fonte:** lor/set7/07SH008
+**Fonte:** criação do jogo
 
 ## RUN-FEI-erradicacao — Erradicação
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma cortina densa de névoa esverdeada rasteja pelas pedras e engole o campo inteiro sem escolher lado. Qualquer combatente fraco ou acuado, incapaz de segurar a própria lâmina com firmeza, desaba em cinza úmida enquanto a bruma arranca o sopro do peito e apaga até o calor das brasas no chão.
-**Custo e limite:** Ritual lento e indisciplinado que também ceifa os aliados mais frágeis apanhados na área; guerreiros vigorosos e de golpe pesado rompem o manto cinzento sem cair, deixando o conjurador exposto ao troco.
+**Efeito narrativo:** Um lençol grosso de fumaça verde rasteja pela pedra e fecha o campo todo sem escolher camisa. Todo combatente fraco ou encolhido, incapaz de segurar o próprio ferro com braço firme, cai em cinza molhada enquanto a névoa arranca o fôlego e apaga até brasa viva no chão.
+**Custo e limite:** Ritual lento e sem filtro que também derruba aliados miúdos apanhados no meio; marujo forte de braço pesado rasga o pano cinzento de pé e deixa o conjurador aberto pro troco.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set7/07SI001
+**Fonte:** criação do jogo
 
 ## RUN-FEI-colheita-de-almas — Colheita de Almas
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um murmúrio seco corta o ar parado como foice em palha alta e gela a nuca de um único alvo abatido ou de pulso fraco. Um fio pálido se desprende do peito da vítima, arrastando o cheiro de musgo podre e sino rachado enquanto a silhueta perde a cor e tomba sem sequer gritar.
-**Custo e limite:** Praga lenta que falha contra quem sustenta força bruta ou vontade firme; arrancar o sopro de um comandante mais duro cobra bem mais energia amaldiçoada do que ceifar um vigia comum.
+**Efeito narrativo:** Um assobio seco atravessa o tombadilho como lâmina de ferro enferrujado e esfria a espinha de um único oponente já moído ou sem fôlego. Do peito dele escapa uma fita rala de vapor salgado, cheirando a lodo de quilha e sineta quebrada, enquanto o corpo empalidece e dobra no tabuado sem soltar gemido.
+**Custo e limite:** Maldição arrastada que emperra diante de braço firme ou teimosia treinada; arrancar o último alento de um imediato parrudo gasta bem mais energia amaldiçoada do que apagar um vigia meio dormindo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set7/07SI002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-canto-da-sereia — Canto da Sereia
 `sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Por baixo das pranchas podres do cais, uma nota grave e doce vibra na madeira molhada e faz marinheiros velhos taparem os ouvidos com algodão. Uma casca ilusória de espuma sobe da água preta enquanto os novatos e marujos mais humildes do bando estufam o peito, tomados por uma ferocidade febril.
-**Custo e limite:** Canto lento que prende a atenção de quem escuta e cobra caro do fôlego do bando; não fortalece veteranos de alto calibre e anuncia a presença da embarcação para qualquer patrulha nas docas.
+**Efeito narrativo:** Entre as estacas escorregadias do trapiche, uma cantiga rouca e mansa sacode o madeirame úmido e faz marujo calejado socar estopa nos ouvidos. Uma película de espuma barrenta sobe do fundo preto, deixando os grumetes e os braços mais humildes da tripulação de peito estufado e dente trincado, prontos para o entrevero.
+**Custo e limite:** Melodia demorada que segura a atenção de quem puxa o coro e esfarela o fôlego do grupo; não mexe com veterano rodado nem passa despercebida por patrulha de cais.
 **Sistema base:** haki
-**Fonte:** lor/set7b/07BW033
+**Fonte:** criação do jogo
 
 ## RUN-FEI-invocacao-das-mares — Invocação das Marés
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O conjurador crava a bota no convés encharcado e puxa o peso do fundo do mar para cima com um estalo de espuma salgada. Uma chicotada de água turva fustiga o inimigo e, na medida exata do estrago aberto, faz brotar tentáculos rígidos de salmoura que erguem uma parede viva ao lado do navio.
-**Custo e limite:** Golpe rápido de impacto modesto quando usado sozinho sem reforço elemental; em terreno seco ou longe da água, o tentáculo nasce miúdo e cede fácil sob machados ou fogo.
+**Efeito narrativo:** Quem conjura bate o calcanhar na madeira molhada e arranca um punhado de ressaca lá de baixo com estalo de chicote. A água turva açoita o rosto do adversário e, conforme o rombo aberto no alvo, faz brotar braços rijos de salmoura que viram trincheira viva ao lado do casco.
+**Custo e limite:** Resposta rápida de beliscão curto quando dispara seca, sem apoio de outra corrente; longe da praia ou sobre piso rachado de sol, o sargaço erguido sai mirrado e cai no primeiro machado.
 **Sistema base:** haki
-**Fonte:** lor/set7b/07BW043
+**Fonte:** criação do jogo
 
 ## RUN-FEI-brisa-rejuvenescedora — Brisa Rejuvenescedora
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um vento morno cheirando a pétala de cerejeira e chá fresco varre a amurada e apaga o ardor da fumaça nos pulmões. Os arranhões da tripulação acalmam, a mente dos conjuradores clareia de imediato e duas soluções guardadas nos pergaminhos de bordo saltam prontas para a palma da mão.
-**Custo e limite:** Sopro súbito que pede respiro caro da reserva espiritual para trazer alívio e clareza juntos; remenda apenas o desgaste imediato do reduto sem curar fraturas antigas ou reverter golpes mortais.
+**Efeito narrativo:** Uma aragem morna com cheiro de folha de hortelã e água fervida varre a amurada e tira o ardume de pólvora da garganta. Os cortes rasos acalmam, a cabeça da companheirada limpa o nevoeiro e duas saídas guardadas no alforje de bordo vêm parar direto na palma da mão.
+**Custo e limite:** Alívio súbito que cobra caro da reserva espiritual para juntar respiro e lucidez num lance só; fecha apenas desgaste fresco da hora, sem colar osso partido nem desfazer ferida velha.
 **Sistema base:** reiatsu
-**Fonte:** lor/set7b/07IO041
+**Fonte:** criação do jogo
 
 ## RUN-FEI-era-dos-dragoes — Era dos Dragões
 `sistema: mana · escola: Ordem Solari · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O ar rarefeito do pico estremece sob um bramido que sacode estandartes e desprende pedras da encosta. As nuvens se abrem num halo dourado que convoca os dragões mais antigos escondidos nas reservas do bando, preparando cada fera escamada para descer em voo livre sem exigir quase nenhum tributo inicial.
-**Custo e limite:** Chamado monumental de ritmo lento que consome quase toda a reserva disponível de uma vez; se não houver dragões à espreita nas reservas, o clamor celeste se perde no vento frio sem trazer reforço.
+**Efeito narrativo:** A ventania do cume racha sob um urro rouco que balança galhardetes e solta lascas de cascalho pela encosta. O céu abre uma fenda amarelada e chama as feras escamadas guardadas nas retaguardas mais fundas da companhia, fazendo cada uma despencar em rasante livre quase sem pedir pedágio na descida.
+**Custo e limite:** Clamor lento e pesado que engole quase toda a reserva de uma vez; se não restar nenhuma besta alada pronta lá atrás, o grito só espanta gaivota no vento frio.
 **Sistema base:** mana
-**Fonte:** lor/set7b/07MT009
+**Fonte:** criação do jogo
 
 ## RUN-FEI-chamado-cosmico — Chamado Cósmico
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Ao erguer o astrolábio de prata, uma chuva silenciosa de faíscas prateadas escorre pelas encostas e alivia o peso de todas as invocações estelares ligadas ao conjurador. Símbolos gravados no firmamento ficam leves como pena, prontos para responder ao menor sinal antes que o inimigo termine de erguer o escudo.
-**Custo e limite:** Benção súbita que só alivia prodígios celestes já jurados ao invocador; de nada vale quando o combate exige aço comum ou resposta bruta imediata contra um cerco apertado.
+**Efeito narrativo:** Ao levantar o sextante de latão polido, um fiapo de claridade branca corre pelos cabos do mastro e tira o chumbo das invocações do céu presas ao conjurador. Os sinais riscados no firmamento ficam leves como rolha seca e saltam ao primeiro apito, antes que o oponente termine de fechar a guarda.
+**Custo e limite:** Acerto súbito que só alivia prodígios celestes já jurados ao conjurador; não engrossa ferro comum nem segura abordador de machadinha num corredor estreito.
 **Sistema base:** mana
-**Fonte:** lor/set7b/07MT013
+**Fonte:** criação do jogo
 
 ## RUN-FEI-bugigangacao-epica — Bugigangação Épica
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Num estalo de molas soltas, engrenagens de sucata, caldeira chiando e canos remendados se fundem num trambolho fumegante que avança aos trancos pelo pátio. Quanto mais óleo hextec e reserva alquímica o inventor despeja no funil aberto, maior e mais ruidosa fica a carcaça blindada que sai atropelando caixotes.
-**Custo e limite:** Montagem lenta que engole toda a reserva restante de quem a dispara; deixa o engenheiro exausto e sem defesa imediata se o adversário estourar a geringonça antes da primeira investida.
+**Efeito narrativo:** Num estouro de mola velha, correntes soltas, caldeira chiando e canos remendados se engatam num caixote de fumaça que avança aos solavancos pelo pátio. Quanto mais óleo grosso e reserva alquímica o artífice vira no funil destampado, maior e mais barulhenta fica a lata blindada que sai varrendo barris.
+**Custo e limite:** Gambiarra demorada que raspa todo o resto da reserva do inventor; deixa o dono sem respiro e com o peito aberto se alguém furar o bojo antes da primeira trombada.
 **Sistema base:** alquimia
-**Fonte:** lor/set7b/07PZ015
+**Fonte:** criação do jogo
 
 ## RUN-FEI-corrente-divina — Corrente Divina
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma rajada curta de ar limpo rasga a fumaça industrial com cheiro raro de chuva fresca sobre o cobre oxidado. O vento chicoteia um inimigo ou a própria estrutura do reduto adversário e desvia logo em seguida para cortar outro flanco, erguendo poeira e folhas secas na cara da guarda.
-**Custo e limite:** Correnteza lenta de força branda, incapaz de derrubar guerreiros saudáveis por si só; serve melhor para desmanchar escudos finos ou acabar com alvos já cambaleantes antes do choque final.
+**Efeito narrativo:** Um estalo limpo de vento fura a névoa de fuligem trazendo cheiro de temporal longe e cobre oxidado. A lufada chicoteia um rival ou bate na prancha de defesa do posto adversário e logo desvia em curva para raspar outro flanco, jogando cisco seco nos olhos da sentinela.
+**Custo e limite:** Sopro lento e macio demais para dobrar quem está de pé e inteiro; brilha mesmo para quebrar crosta fina de proteção ou empurrar alvo já bambaleando pela beira.
 **Sistema base:** alquimia
-**Fonte:** lor/set7b/07PZ022
+**Fonte:** criação do jogo
 
 ## RUN-FEI-espreitar — Espreitar
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** As folhas secas mal rangem quando os caçadores se agacham no capim alto, escondendo cheiro e brilho de lança. De repente o grupo inteiro assume uma postura tensa de salto, fortalecendo o bote daqueles que já se camuflam no mato para rasgar a guarda rival antes que o grito de alerta saia.
-**Custo e limite:** Preparo súbito voltado a quem já se esconde em emboscada ou espera no matagal; em campo aberto e sem disfarce ativo, rende pouco fôlego e perde força sob clarão ou vento forte.
+**Efeito narrativo:** A relva alta nem pia quando os batedores dobram os joelhos, abafando o cheiro de suor e escondendo a ponta da lança no verde. De um golpe só a patrulha afina a mira para o salto, engrossando o bote daqueles que já se camuflam no mato para partir a guarda antes do alarme.
+**Custo e limite:** Ajeito súbito feito para quem já se entocou em emboscada esperando a hora; em descampado limpo, sob clarão aberto ou ventania forte, rende quase nada.
 **Sistema base:** mana
-**Fonte:** lor/set7b/07SH004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-desbravando-a-selva — Desbravando a Selva
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O batedor afasta cipós espinhosos com o antebraço, cheira a lama escura e marca galhos partidos à altura do peito. A leitura rápida da mata revela pistas frescas de qual fera ou armadilha vive naquela trilha, entregando ao bando uma emboscada pronta para montar na próxima curva fechada.
-**Custo e limite:** Sondagem súbita que só traz opção escondida e preparo de terreno, sem causar ferimento imediato; confiar demais no rastro pode enfiar o explorador de cabeça num covil já ocupado.
+**Efeito narrativo:** O mateiro empurra cipó de espinho com o antebraço, cheira a lama batida e aponta folha amassada na altura da canela. Essa leitura ligeira da mata entrega que tipo de bicho ou laço ronda o trilho, deixando uma cilada pronta para o grupo montar na curva seguinte.
+**Custo e limite:** Farejo súbito que só abre alternativa e ajeita o terreno, sem rasgar ninguém na hora; acreditar demais na pegada fresca pode meter o guia reto numa toca já cheia.
 **Sistema base:** mana
-**Fonte:** lor/set7b/07SH041
+**Fonte:** criação do jogo
 
 ## RUN-FEI-mochila-abarrotada — Mochila Abarrotada
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A lona abarrotada de um escoteiro arrebenta o fecho e despeja uma chuvarada colorida de sinos de latão entre as provisões aliadas e cogumelos salpintados de roxo dentro dos fardos inimigos. A bagunça doce e tóxica multiplica ainda mais na corrida seguinte, deixando outra mochila pronta para repetir o estrago.
-**Custo e limite:** Trapaça súbita cujo efeito só amadurece depois, quando o adversário abre a própria tralha e respira os esporos; de perto não para um avanço furioso nem protege quem carrega o saco rasgado.
+**Efeito narrativo:** A costura do bornal arrebenta e despeja uma enxurrada de chocalhos de latão no meio da ração amiga enquanto rola cogumelos roxos para dentro do saco inimigo. A zoeira misturada com pó ardido cresce ainda mais na travessia seguinte, deixando outra mochila cheia para repetir a peça.
+**Custo e limite:** Arapuca súbita que só azeda depois, quando o rival abre a própria tralha e engole os esporos; cara a cara não barra facão nem protege quem arrasta o pano rasgado.
 **Sistema base:** mana
-**Fonte:** lor/set8/08BC005
+**Fonte:** criação do jogo
 
 ## RUN-FEI-armadilha-acucarada — Armadilha Açucarada
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um cheiro forte de caramelo queimado e mel quente atrai um companheiro menor para uma toca de musgo brilhante. No instante em que o laço rosa fecha, o portal de madeira range, engole o batedor para o fundo da fila e cospe pela porta oposta o próximo aliado de peso que aguardava reserva.
-**Custo e limite:** Truque lento e caro que manda um combatente de volta para longe da peleja e entrega a troca ao acaso da retaguarda; se o reforço que surgir for miúdo demais, o gasto se perde inteiro.
+**Efeito narrativo:** O cheiro doce de melaço queimado no tacho puxa um marujo mais leve para dentro de uma toca forrada de musgo corado. Assim que a fita fecha, o alçapão de tábuas estala, manda o batedor para o fim da fila e cospe pela saída oposta o próximo aliado parrudo que cochilava na reserva.
+**Custo e limite:** Troca lenta e cara que tira gente da briga e entrega o reforço ao acaso do porão; se aparecer alguém mirrado demais no lugar, foi gasto jogado fora.
 **Sistema base:** mana
-**Fonte:** lor/set8/08BC018
+**Fonte:** criação do jogo
 
 ## RUN-FEI-lanche-matinal — Lanche Matinal
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um pássaro gorducho de olhar fixo pousa em silêncio no beiral, inclina a cabeça e dá uma bicada fulminante justamente na peça mais valiosa da bolsa inimiga. Antes que o viajante perceba o furto, o bicho alça voo pelo portal entre risadinhas abafadas, deixando só uma pena torta no chão.
-**Custo e limite:** Ação lenta que não fere ninguém diretamente nem derruba quem já está armado na frente; apenas atrapalha os planos maiores guardados pelo rival, falhando se ele já tiver gasto o melhor recurso.
+**Efeito narrativo:** Uma ave bochechuda de olho redondo desce calada no travessão, torce o pescoço e dá uma bicada certeira bem na peça mais valiosa da sacola rival. Antes que o sujeito note o bolso mais leve, o bicho sobe pelo vão com um cacarejo seco, deixando só uma pena torta no tabuado.
+**Custo e limite:** Voo lento que não arranha ninguém nem segura quem já partiu pro corpo a corpo; apenas desmonta o truque caro que o adversário guardava, e falha de graça se ele já o gastou.
 **Sistema base:** mana
-**Fonte:** lor/set8/08BC020
+**Fonte:** criação do jogo
 
 ## RUN-FEI-troca-furtiva — Troca Furtiva
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Num estalo de folhas e riso fino, um aliado prestes a ser cercado desaparece numa nuvem de pó dourado e retorna em segurança para a linha de trás. No exato lugar dele surge uma coruja-gato eriçada e faminta, bicando o ar e prontinha para atrapalhar o passo de quem vinha correndo.
-**Custo e limite:** Troca rápida que salva um combatente valioso, mas apaga qualquer preparo ou arma temporária presa a ele no recuo; a ave-gato invocada tem corpo leve e cede ao primeiro golpe limpo.
+**Efeito narrativo:** Num estalo de folha seca e risada fina, um companheiro prestes a cair no cerco some num redemoinho de serragem clara e reaparece seguro na retaguarda. No exato palmo onde ele pisava brota uma coruja eriçada e raivosa, batendo o bico para atrapalhar quem vinha embalado.
+**Custo e limite:** Revezamento rápido que livra um lutador precioso, mas derruba qualquer preparo ou ferramenta provisória presa a ele no recuo; a ave deixada pra trás aguenta mal um só tabefe.
 **Sistema base:** mana
-**Fonte:** lor/set8/08BC021
+**Fonte:** criação do jogo
 
 ## RUN-FEI-lamina-sem-forma — Lâmina Sem Forma
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A água contida num cântaro de latão desenrola-se como chicote cristalino que estala na pele do adversário com som de onda quebrando na proa. O talho molhado rasga a postura e arranca fôlego sem derrubar de vez, pois o golpe é calibrado para manter a presa viva e exposta ao riso da caçadora.
-**Custo e limite:** Chicotada súbita incapaz de liquidar o alvo por si mesma, sempre parando um fio antes do fim; serve para abrir ferida e humilhar o inimigo, mas exige outra investida real para encerrar a luta.
+**Efeito narrativo:** Um fio de água salgada sai da bilha de cobre como chicote fino e estala no braço do rival com som de vaga batendo na proa. O talho molhado quebra a postura e arranca ar sem terminar o serviço, calibrado de propósito para deixar a presa inteira e exposta ao deboche.
+**Custo e limite:** Lanhada súbita que jamais derruba um oponente de vez, parando sempre um fio antes do fim; serve para rasgar guarda e cansar o inimigo, mas pede outro golpe de verdade para fechar a conta.
 **Sistema base:** haki
-**Fonte:** lor/set8/08BW002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-enxurrada — Enxurrada
 `sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um jarro entalhado despeja água salgada sobre o piso de pedra e a correnteza se espalha sem parar, umedecendo botas, lâminas e fumaça ao redor. Dali em diante, cada rajada de vento, onda, brasa ou raio conjurado pelo bando chega mais denso e pesado, mordendo a carne do rival com força redobrada.
-**Custo e limite:** Preparação lenta e cara que não machuca ninguém no instante em que molha o campo; se o bando não tiver outras técnicas elementais para encadear logo depois, o dispêndio se perde no vazio.
+**Efeito narrativo:** Uma talha entalhada entorna salmoura no piso de pedra e a lâmina líquida corre sem parar, encharcando bota, cabo e ar ao redor. Daí por diante, toda rajada de vento, vaga, faísca ou brasa lançada pela tripulação chega mais grossa e pesada, mordendo fundo na casca inimiga.
+**Custo e limite:** Abertura lenta e dispendiosa que não fere ninguém enquanto alaga o chão; se faltar truque de mar, vento ou fogo para vir logo atrás, o balde inteiro foi despejado à toa.
 **Sistema base:** haki
-**Fonte:** lor/set8/08BW010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-alegria-eterna — Alegria Eterna
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um chicote d'água turquesa estala no convés e espalha borrifos luminosos sobre toda a companheirada. O riso súbito atravessa o salitre, ergue o moral de quem está sangrando e fecha arranhões recentes enquanto engrossa o peso de cada golpe devolvido na briga.
-**Custo e limite:** Surto súbito que vira o fôlego da equipe num piscar de olhos, mas esgota depressa o verniz eufórico; quando a espuma seca, a fadiga acumulada da refrega volta a pesar inteira nos ombros de todos.
+**Efeito narrativo:** Um laço de espuma azulada estala sobre o convés e joga borrifos gelados na cara da companheirada inteira. O alvoroço levanta quem já sangrava no canto, fecha cortes de superfície e engrossa o braço de cada um para devolver a pancada na mesma moeda.
+**Custo e limite:** Empurrão súbito que vira o jogo num piscar, mas evapora rápido demais; quando a salmoura seca no rosto, o cansaço guardado da luta cai de novo sobre todo mundo.
 **Sistema base:** haki
-**Fonte:** lor/set8/08BW032
+**Fonte:** criação do jogo
 
 ## RUN-FEI-duelo-de-cavalheiros — Duelo de Cavalheiros
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O guerreiro bate o punho contra o escudo branco e intima o rival a cruzar aço sem intromissão alheia. Uma película firme de vigor encorpa a guarda antes da troca franca, permitindo que os dois desfechem estocadas simultâneas em que o aliado aguenta melhor o tranco.
-**Custo e limite:** Resposta rápida que depende de um oponente ao alcance de lâmina e sem interferência de terceiros; se o adversário tombar ou recuar antes do choque, sobra apenas a firmeza extra no braço do desafiante.
+**Efeito narrativo:** O lutador bate com o nó dos dedos na borda da adarga e chama um rival para medir ferro sozinho, sem palpite de vizinho. Uma crosta firme de fôlego endurece o antebraço antes da troca aberta, permitindo golpes simultâneos em que o desafiante aguenta melhor o coice.
+**Custo e limite:** Resposta rápida que pede um adversário à distância de braço e sem gente metendo a colher; se o oponente cair ou pular para trás antes do encontro, sobra só o punho firme.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set8/08DE010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-aprisionamento-magico — Aprisionamento Mágico
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Anéis cinzentos de petricita viva rebentam do chão para amarrar as mãos de um rival enquanto encorpam a proteção de um aliado próximo. Sob o peso moral dos elos que travam os dedos do inimigo, conjurar qualquer feitiço fica custoso e arrastado até que ele desfaça a amarra.
-**Custo e limite:** Rito lento que anuncia a corrente antes de travar os pulsos do alvo, abrindo brecha para corte ou fuga lateral; o incômodo só dura enquanto o preso não despender esforço para quebrar o laço.
+**Efeito narrativo:** Argolas pesadas de cantaria cinzenta rebentam do assoalho para travar os pulsos do inimigo enquanto fecham a carapaça de um companheiro vizinho. Com o frio da pedra travando as juntas do alvo, puxar qualquer feitiço fica arrastado e caro até ele quebrar o nó.
+**Custo e limite:** Ato lento que denuncia a corrente antes do estalo, dando brecha para corte ou pulo de lado; o atraso só dura enquanto o preso não gasta fôlego arrebentando a argola.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set8/08DE020
+**Fonte:** criação do jogo
 
 ## RUN-FEI-golpe-de-garra — Golpe de Garra
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um guincho agudo fende as nuvens sobre as muralhas alvas e anima cada ave de combate ligada ao bando. O asa-de-prata mais próximo mergulha de garras abertas sobre o alvo indicado, acertando um rasante pesado que revigora o ânimo de todas as outras asas da esquadrilha.
-**Custo e limite:** Investida lenta que exige uma ave aliada em voo livre e céu descoberto acima do inimigo; em porões fechados, cavernas ou sob saraivada densa de flechas, a descida perde embalo e força.
+**Efeito narrativo:** Um assobio fino corta a nuvem baixa sobre os mastros e desperta toda ave treinada no bando. O falcão de gávea mais próximo desce de garra esticada no alvo escolhido, acertando um rasante duro que reacende o ânimo do resto da revoada.
+**Custo e limite:** Descida lenta que exige uma ave aliada em voo solto e céu aberto sobre o inimigo; dentro de porão, gruta ou sob chuva de dardo, o mergulho perde embalo e murcha.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set8/08DE027
+**Fonte:** criação do jogo
 
 ## RUN-FEI-emissario-da-tempestade — Emissário da Tempestade
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Nuvens carregadas descem quase até o chão nevado e despejam uma barragem contínua de raios brancos sobre a tundra inteira. Todo combatente comum é lançado longe e queimado pelo estalo elétrico, restando ilesos apenas os aliados colossais cujo couro espesso absorve a tormenta.
-**Custo e limite:** Rito lento e grandioso que cobra fôlego pesado e expõe o conjurador enquanto arma o céu; como a fúria do trovão não escolhe bandeira entre os pequenos, aliados menores sofrem o mesmo açoite.
+**Efeito narrativo:** Nuvem grossa desce quase até o gelo sujo e despeja uma bica sem fim de faíscas brancas pelo descampado. Quem tem corpo comum é jogado longe e chamuscado pelo estalo elétrico, sobrando inteiro apenas o colosso de couro grosso que aguenta a surra do céu.
+**Custo e limite:** Convocação lenta e pesada que raspa o fôlego e deixa o conjurador de flanco exposto enquanto junta nuvem; como o trovão não olha lenço nem bandeira, miúdo aliado apanha igual.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set8/08FR008
+**Fonte:** criação do jogo
 
 ## RUN-FEI-invocacao-do-trovao — Invocação do Trovão
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Num desfiladeiro varrido pelo vento gelado, o xamã derrama oferenda sobre a neve e ergue um glifo incandescente suspenso no ar. A marca crepita como brasa no gelo, anuncia a bênção da tormenta e abre caminho para chamar algo enorme que já ruge atrás da névoa.
-**Custo e limite:** Oferenda lenta que não fere ninguém na hora e exige silêncio suficiente para fixar o selo no passo de montanha; se o adversário derrubar o glifo antes do chamado, perde-se todo o preparo.
+**Efeito narrativo:** Numa garganta de pedra açoitada pelo vento cortante, o rezador vira a tigela na neve e pendura no ar um sinal aceso em brasa branca. A marca estala feito lenha verde no frio, chama a vista da tormenta e abre brecha para trazer algo descomunal que já bufava atrás da cerração.
+**Custo e limite:** Preparo lento que não derruba ninguém na hora e cobra quietação para pregar o sinal no passo estreito; se o rival desmanchar a marca antes do fim, tudo vira fumaça.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set8/08FR012
+**Fonte:** criação do jogo
 
 ## RUN-FEI-confronto-de-gigantes — Confronto de Gigantes
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O solo racha sob o eco de tambores antigos e duas feras imensas irrompem do nevoeiro de Freljord lado a lado. Cada passada afunda rochas, ergue muralhas de gelo estilhaçado e espalha estilhaços de neve enquanto os colossos disputam terreno com o inimigo.
-**Custo e limite:** Ritual lento e exaustivo que só fica mais leve depois de uma longa sequência de ventos, raios e feitiços naturais já soltos no confronto; sem esse preâmbulo climático, quase ninguém suporta puxá-lo.
+**Efeito narrativo:** A crosta do chão estala no compasso de tambor velho e dois bicharocos descomunais saem da cerração de Freljord emparelhados. Cada pisada amassa laje, joga lasca de gelo pro alto e espalha neve grossa enquanto as feras empurram quem ficou na frente.
+**Custo e limite:** Rito lento e estafante que só alivia depois de uma fileira longa de rajadas, trovões e feitiços de clima já soltos na briga; sem esse preparo todo, quase ninguém aguenta chamar.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set8/08FR018
+**Fonte:** criação do jogo
 
 ## RUN-FEI-divisor-de-ceus — Divisor de Céus
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um rasgo fino de relâmpago parte as nuvens sobre o aliado e envolve sua pele numa capa fria de nuvem e estática. Num piscar, os ombros alargam, o fôlego fecha cortes superficiais e o braço ganha firmeza extra para segurar o próximo embate direto.
-**Custo e limite:** Proteção súbita mas passageira, desfeita assim que a escaramuça esfria e o céu fecha outra vez; embora erga vigor e punho na hora H, não barra veneno nem golpes que fujam ao corpo a corpo.
+**Efeito narrativo:** Um risquinho de raio abre o teto cinzento sobre o companheiro e o embrulha num capote gelado de neblina e chiado elétrico. Num estalo os ombros firmam, o respiro estanca arranhão raso e o braço ganha firmeza sobressalente para segurar a trombada seguinte.
+**Custo e limite:** Casaca súbita que vai embora assim que a briga esfria e o céu emenda de novo; embora segure bem o tranco direto, não barra peçonha nem golpe vindo de longe.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set8/08FR019
+**Fonte:** criação do jogo
 
 ## RUN-FEI-emborcar — Emborcar
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma onda em espiral enlaça a cintura do adversário como casco virado pela rebentação e o arremessa de volta à retaguarda, molhado e sem rumo. Além de tirá-lo da linha imediata, a ressaca torna mais difícil e custoso recolocar qualquer reforço novo logo em seguida.
-**Custo e limite:** Manobra lenta que pode ser lida pela curva da água antes do arremesso e funciona melhor longe de correntes secas ou chão firme demais; contra quem se ancora em pedra maciça, só empurra um passo.
+**Efeito narrativo:** Um redemoinho em curva pega a cintura do inimigo igual bote virado na rebentação e o cospe de volta para a retaguarda, encharcado e tonto. Além de tirá-lo da linha da frente, o refluxo trava a entrada de qualquer reforço fresco logo atrás.
+**Custo e limite:** Giro lento que denuncia a direção pela onda antes de pegar o alvo e rala mais em chão seco ou laje rígida; quem finca o pé em rocha viva só recua um palmo.
 **Sistema base:** reiatsu
-**Fonte:** lor/set8/08IO010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-danca-empirea — Dança Empírea
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 5 · rank: S · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Pétalas e lâminas traçam um arco perfeito que desvia o golpe ou feitiço rival no ar, manda um oponente para longe e desperta no alto a figura alada de um espírito guerreiro. O movimento lembra uma cerimônia antiga de memória, virando defesa e contra-ataque num só giro.
-**Custo e limite:** Resposta rápida de exigência extrema que demanda concentração impecável e ampla reserva para sustentar as três partes juntas; qualquer quebra de ritmo derruba o espírito antes do último passo.
+**Efeito narrativo:** Um rodopio de folhas secas e aço rasante risca uma meia-lua no ar, apara o feitiço ou golpe rival em pleno voo, empurra um agressor para trás e desperta acima do convés a silhueta alada de um combatente em espírito. Defesa, despejo e contra-ataque saem num único passo ensaiado.
+**Custo e limite:** Resposta rápida de exigência alta que cobra concentração limpa e reserva gorda para segurar as três partes juntas; qualquer tropeço ou barulho no compasso apaga a visão antes do fecho.
 **Sistema base:** reiatsu
-**Fonte:** lor/set8/08IO021
+**Fonte:** criação do jogo
 
 ## RUN-FEI-escudo-negro — Escudo Negro
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um véu violeta desce sobre o aliado escolhido e fecha o contorno do corpo como casca de vidro escuro capaz de rebater o próximo feitiço que o mire. O amparo vem atrelado a algemas arroxeadas que pesam nos pulsos, impedindo que ele avance até soltar o grilhão.
-**Custo e limite:** Escudo súbito que salva contra maldições e raios imediatos, mas cobra mobilidade; se a luta depender de corrida, salto ou avanço rápido do protegido, o peso das correntes pode virar armadilha.
+**Efeito narrativo:** Uma cortina roxa desce sobre o companheiro escolhido e vira casca de vidro grosso, boa para devolver o próximo feitiço mirado nele. O preço vem nas algemas frias que atam os pulsos e deixam o protegido travado no chão até se livrar da corrente.
+**Custo e limite:** Tampa súbita que salva contra maldição e raio na hora exata, mas come mobilidade; se a briga pedir corrida, esquiva ou avanço ligeiro, o peso dos grilhões vira armadilha.
 **Sistema base:** mana
-**Fonte:** lor/set8/08MT006
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ligacao-das-trevas — Ligação das Trevas
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um orbe de luz roxa dispara em linha reta e explode em correntes finas que prendem os tornozelos do alvo no piso de pedra. O impacto corta o impulso do inimigo na hora, tira-o da ofensiva e ainda deixa os elos enroscados para atrasar sua retomada.
-**Custo e limite:** Disparo rápido que perde efeito contra quem já se solta de amarras mágicas ou atravessa barreiras refletoras; o peso da corrente só prende até o inimigo gastar energia para partir cada elo.
+**Efeito narrativo:** Uma bola de vidro arroxeado voa reta e rebenta em correntes miúdas que amarram os tornozelos do alvo nas tábuas ou na pedra. O tranco corta a corrida inimiga no ato, quebra a investida e ainda deixa o ferro enroscado para atrasar a volta.
+**Custo e limite:** Tiro rápido que resvala em quem já escapa de amarra ou ergue parede espelhada; o laço só segura enquanto o preso não gasta fôlego arrebentando cada elo.
 **Sistema base:** mana
-**Fonte:** lor/set8/08MT023
+**Fonte:** criação do jogo
 
 ## RUN-FEI-fragmento-sismico — Fragmento Sísmico
 `sistema: mana · escola: Ordem Solari · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A encosta estremece e um naco descomunal de rocha viva rola encosta abaixo antes de estilhaçar contra o alvo escolhido. O impacto de pedra maciça parte escudos, amassa armaduras pesadas e abre uma cratera rasa sob os pés de quem tentou segurar a avalancha.
-**Custo e limite:** Lançamento lento e muito pesado para ser erguido sem apoio natural; só fica ágil quando um gigante ou rocha viva já divide o terreno, caso contrário exige fôlego largo e aviso visível.
+**Efeito narrativo:** O morro treme e uma lasca bruta de pedreira despenca pela ladeira até rachar em cima do alvo marcado. A queda amassa chapa de peito, quebra escudo grosso e cava um buraco raso onde alguém tentava firmar o pé.
+**Custo e limite:** Queda lenta e pesada demais para erguer no braço vazio; ganha embalo mesmo quando um colosso ou bloco de pedra viva já divide o terreno, senão gasta fôlego largo e entrega aviso cedo demais.
 **Sistema base:** mana
-**Fonte:** lor/set8/08MT025
+**Fonte:** criação do jogo
 
 ## RUN-FEI-prisao-do-pecador — Prisão do Pecador
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Correntes frias erguem-se do solo em círculo apertado e prendem o rival num torno férreo que aperta cada respiração. Ao mesmo tempo, o aperto reverberante engrossa qualquer outra amarra ou maldição já pendurada no inimigo, dificultando ainda mais se livrar delas.
-**Custo e limite:** Julgamento lento que exige olhar firme e solo firme sob o alvo; inimigos ágeis podem escapar antes que o torno feche ou usar cortes rápidos para quebrar a cadência antes que a dor se espalhe.
+**Efeito narrativo:** Argolas geladas brotam do piso em cerco fechado e espremem o oponente num torno de ferro que encurta o ar no peito. O mesmo aperto reverberante engrossa qualquer outra amarra ou praga já presa ao alvo, deixando a fuga ainda mais amarga.
+**Custo e limite:** Julgamento lento que pede vista clara e chão firme debaixo do inimigo; gente ágil salta fora antes do cerco fechar ou mete corte curto para cortar a cadência antes que a dor espalhe.
 **Sistema base:** mana
-**Fonte:** lor/set8/08MT042
+**Fonte:** criação do jogo
 
 ## RUN-FEI-incendio — Incêndio
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma labareda travessa salta por cima dos escudos e morde direto o abrigo, casco ou base do adversário, espalhando cinzas quentes que demoram a apagar. Cada vez que o fogo volta a ser atiçado no mesmo embate, a língua de brasa sobe mais alta e faminta.
-**Custo e limite:** Chama lenta e modesta no primeiro acendimento que só vira inferno verdadeiro em brigas arrastadas; contra inimigos capazes de avançar antes que o braseiro engrosse, a faísca mal arranha.
+**Efeito narrativo:** Uma língua de fogo passa por cima dos escudos e morde direto a amurada, o abrigo ou o costado rival, largando brasa miúda difícil de abafar. Toda vez que alguém atiça novo fogo naquela mesma escaramuça, a labareda sobe mais alta e gulosa.
+**Custo e limite:** Fagulha lenta e acanhada na primeira chama que só vira fogueira de verdade em peleja demorada; diante de inimigo ligeiro que corta a briga cedo, quase não deixa marca.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set8/08NX011
+**Fonte:** criação do jogo
 
 ## RUN-FEI-indestrutivel — Indestrutível
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um brilho esverdeado de ferro temperado corre pela armadura do aliado e crava sua vontade acima da dor comum. Mesmo que o próximo golpe fatal o derrube no barro, a casca volta a erguer-se quase inteira, ainda atordoada mas recusando permanecer caída.
-**Custo e limite:** Reforço súbito que concede apenas uma segunda chance frágil e desorientada logo após a queda; um segundo ataque limpo antes que o guerreiro recupere a postura encerra a teimosia de vez.
+**Efeito narrativo:** Um traço esverdeado de aço temperado risca a couraça do companheiro e ata a teimosia acima do susto. Mesmo que o próximo talho pesado o derrube no barro, o sujeito põe o joelho de volta em pé, meio zonzo mas teimando em não ficar deitado.
+**Custo e limite:** Reforço súbito que só compra mais uma volta cambaleante logo depois do tombo; um segundo golpe limpo antes da postura firmar acaba com a graça na hora.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set8/08NX028
+**Fonte:** criação do jogo
 
 ## RUN-FEI-pancada-kashuri — Pancada Kashuri
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um golpe amplo de lâmina ou garra varre o ar da fronteira com força bruta de corte baixo. Em quem ainda está intacto, o talho abre fenda funda no ombro ou na guarda; em quem já sangra ou tropeça, a pancada atravessa sem piedade para finalizar o serviço.
-**Custo e limite:** Golpe lento e previsível pelo giro largo do corpo, fácil de aparar com postura fresca; vale mais como execução fria depois que outro ataque já rachou a defesa adversária.
+**Efeito narrativo:** Um arco largo de ferro ou garra crua varre o trecho da divisa com peso de machado de lenha. Em quem segue intacto, rasga brecha funda no ombro ou no broquel; em quem já mancou ou perdeu sangue, atravessa direto para dar ponto final.
+**Custo e limite:** Cutilada lenta e anunciada pelo giro de cintura, simples de aparar com perna descansada; brilha mesmo como arremate frio depois que outra investida já furou a guarda.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set8/08NX029
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ventania-uivante — Ventania Uivante
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O vento corre pelos becos em espiral estreita e chicoteia o oponente com fuligem, areia e pressão de ar comprimido. Quando a rajada sucede outros gestos e feitiços já soltos naquele instante, o funil engrossa com um assobio agudo que dobra o impacto no peito.
-**Custo e limite:** Rajada lenta que rende pouco se lançada isolada no começo da escaramuça; para alcançar toda a fúria do assobio, o conjurador precisa emendar manobras seguidas sem perder o ritmo.
+**Efeito narrativo:** O ar vira redemoinho fino entre as paredes e açoita o inimigo com carvão moído, cascalho e pancada de pressão. Se a rajada entrar na cola de outros gestos e truques disparados naquele mesmo fôlego, o assobio engrossa e dobra o empurrão no peito.
+**Custo e limite:** Lufada lenta que rende mixaria quando solta sozinha na abertura da briga; para tirar o assobio cheio, quem conjura precisa emendar manobras sem quebrar o embalo.
 **Sistema base:** alquimia
-**Fonte:** lor/set8/08PZ002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-olho-da-tempestade — Olho da Tempestade
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Enquanto o temporal ruge ao redor, uma redoma de ar sereno abraça o aliado e limpa a visão em meio à poeira. A calma repentina afia o braço armado para golpes mais firmes e ainda abre o fôlego do grupo para notar novas saídas e recursos à mão.
-**Custo e limite:** Respiro súbito que não levanta parede contra ferro bruto nem fecha feridas abertas; o vigor extra no braço desmancha assim que a redoma silenciosa se desfaz sob o vendaval.
+**Efeito narrativo:** Enquanto o aguaceiro chicoteia lá fora, um bolsão de ar parado cobre o companheiro e varre o cisco da vista. O sossego repentino firma o pulso na arma e ainda limpa a cabeça do grupo para enxergar atalhos e peças à mão.
+**Custo e limite:** Brecha súbita que não ergue tábua contra aço pesado nem fecha corte aberto; o vigor a mais no braço evapora assim que a calma curta cede ao temporal.
 **Sistema base:** alquimia
-**Fonte:** lor/set8/08PZ005
+**Fonte:** criação do jogo
 
 ## RUN-FEI-bando-de-andorinhas — Bando de Andorinhas
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um bando denso de andorinhas azuladas desce em mergulho pelos telhados anunciando temporal próximo. As aves formam uma nuvem ágil que fustiga o campo inimigo, ganha mais vigor conforme outros ventos já sopraram e ainda deixa novas aberturas para manobrar no céu.
-**Custo e limite:** Chamado lento que junta penas e correntes de ar antes da rasante; sem ventanias ou feitiços naturais prévios para encorpar o bando, as aves chegam leves e fáceis de espantar com escudos.
+**Efeito narrativo:** Um enxame apertado de andorinhas azuladas raspa os telhados de ardósia anunciando ventania próxima. As aves viram nuvem arisca sobre a linha rival, engrossando a bicada conforme outros ventos já passaram e abrindo espaço para manobras pelo alto.
+**Custo e limite:** Chamado lento que junta pena e corrente de ar antes do mergulho; sem lufadas ou feitiços de clima prévios dando corpo ao grupo, a revoada chega leve e fácil de espantar com tábua.
 **Sistema base:** alquimia
-**Fonte:** lor/set8/08PZ007
+**Fonte:** criação do jogo
 
 ## RUN-FEI-furacao-divino — Furacão Divino
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um redemoinho translúcido engole o alvo de frente e ainda varre a linha de trás, atingindo o abrigo ou o casco com o resto da pressão. Quando o vento segue um ritmo farto de truques e leituras prévias, o tornado fecha rápido e leve.
-**Custo e limite:** Rajada rápida mas dispendiosa se disparada a seco sem preparo contínuo; em corredores apertados demais para girar o funil, a ponta final da corrente desperdiça parte da força contra as paredes.
+**Efeito narrativo:** Um cone de vento claro traga quem está na proa e ainda despeja o resto da pressão na retaguarda, batendo no abrigo ou no casco atrás. Quando vem embalado por sequência farta de truques e leituras rápidas, o giro fecha leve e veloz.
+**Custo e limite:** Soprada rápida porém cara se sair fria sem preparo contínuo; em corredor estreito demais para o funil rodar inteiro, metade da força morre raspando nas vigas.
 **Sistema base:** alquimia
-**Fonte:** lor/set8/08PZ019
+**Fonte:** criação do jogo
 
 ## RUN-FEI-chamado-do-vendaval — Chamado do Vendaval
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um assobio fino atravessa as chaminés e traz uma única andorinha azul de asas afiadas direto para o poleiro mais alto. A ave espiã mergulha rápida para atrapalhar uma manobra, provocar flanco ou preparar o terreno para feitiços de ar mais pesados.
-**Custo e limite:** Invocação lenta e frágil que cai ao primeiro peteleco bem dado ou rajada contrária; serve muito mais para engatar ventos maiores e distrair sentinelas do que para segurar briga sozinha.
+**Efeito narrativo:** Um silvo fino atravessa os respiradouros e traz uma única andorinha azul de pena rija até a verga mais alta. A bicha mergulha depressa para perturbar uma manobra, provocar flanco ou abrir trilha para correntes de ar mais grossas.
+**Custo e limite:** Invocação lenta e miúda que despenca no primeiro tapa certo ou ventania contra; rende muito mais como isca e engate para ventos maiores do que segurando briga na marra.
 **Sistema base:** alquimia
-**Fonte:** lor/set8/08PZ026
+**Fonte:** criação do jogo
 
 ## RUN-FEI-esconjuro-ancestral — Esconjuro Ancestral
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O conjurador destampa uma tabuleta rachada pela areia seca e solta um murmúrio áspero que desperta arrepio antigo na espinha do rival. A praga de medo não rasga pele, mas trava o passo, seca a garganta e faz cada movimento inimigo custar o dobro de coragem.
-**Custo e limite:** Sussurro súbito que mexe apenas com nervos e vontade; veteranos calmos ou combatentes blindados contra pavor conseguem sacudir a areia da mente e pagar o esforço para seguir andando.
+**Efeito narrativo:** Quem conjura destapa uma placa gasta de barro seco e solta um chiado rouco que corre pela nuca do adversário. A praga não abre ferida, mas amarra o passo, resseca o céu da boca e faz cada movimento rival pedir o dobro de coragem.
+**Custo e limite:** Murmúrio súbito que só bate nos nervos e no ânimo; gente calejada ou firme da cabeça sacode a poeira dos ombros e engole o preço para seguir em frente.
 **Sistema base:** mana
-**Fonte:** lor/set8/08SH009
+**Fonte:** criação do jogo
 
 ## RUN-FEI-reino-da-morte — Reino da Morte
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Brumas de cinza e ferro erguem uma arena desolada que engole todo o terreno em volta, varrendo aliados e inimigos menores num clarão verde. No centro do círculo sobra apenas um campeão desafiado frente a frente com o guerreiro mais forte do lado oposto.
-**Custo e limite:** Cataclismo lento que cobra preço tremendo e não poupa nenhum companheiro que fique no caminho; se o duelista escolhido não vencer seu par ali dentro, a limpeza vira ruína para quem abriu a arena.
+**Efeito narrativo:** Fumaça de braseiro frio e ferro bruto levantam um picadeiro pelado que engole todo o terreno, varrendo aliados e inimigos miúdos num lampejo verde. No meio da cinza sobram só um desafiado e o lutador mais forte do lado contrário, frente a frente.
+**Custo e limite:** Estrago lento que cobra preço absurdo e não poupa companheiro algum parado no raio; se o escolhido não derrubar seu par dentro da roda, a varredura vira derrota certa para quem a abriu.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set8/08SI004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sepultura-marinha — Sepultura Marinha
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um redemoinho escuro abre sob o casco e arrasta suprimentos, cordames e reservas guardadas no fundo do porão direto para a goela abissal. Nada boia de volta na superfície quando a água fecha, minando a reserva inimiga antes mesmo que ela chegue às mãos.
-**Custo e limite:** Feitiço lento que não derruba ninguém no convés de imediato e precisa de águas fundas ou névoa úmida para engolir o lastro; em duelos curtos na areia seca, perde quase todo o efeito.
+**Efeito narrativo:** Um funil escuro abre debaixo da quilha e puxa mantimentos, cabos e reservas entocadas no porão direto para a goela do fundo. Quando a água fecha por cima, nada volta à tona, secando a despensa inimiga antes mesmo que as peças cheguem à mão.
+**Custo e limite:** Giro lento que não tomba ninguém no convés naquela hora e pede água funda ou neblina grossa para engolir a carga; em troca rápida na areia enxuta, quase não rende.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set8/08SI030
+**Fonte:** criação do jogo
 
 ## RUN-FEI-aperto-mortal — Aperto Mortal
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma mão enorme de fumaça verde irrompe do chão rachado, esmaga um lacaio descartável e usa esse preço cruel para fechar as garras no inimigo escolhido. Os dedos espectrais arrastam a vítima até o chão e abrem um buraco seco na guarda adversária.
-**Custo e limite:** Sacrifício rápido que falha se não houver um aliado à mão para pagar o aperto ou se o inimigo derrubar o sacrificado antes do fecho; quem tenta poupar a própria fileira fica sem efeito.
+**Efeito narrativo:** Um punho gigantesco de fumaça esverdeada fura o piso, esmaga um peão descartável e usa esse pedágio azedo para travar os dedos no inimigo marcado. O arranco puxa a vítima pro tabuado e rasga um rombo limpo na formação rival.
+**Custo e limite:** Troca rápida que fracassa se não houver aliado pronto para virar pagamento ou se o rival apagar o sacrificado antes do fecho; quem tenta poupar a própria fileira fica de mão abanando.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set8/08SI041
+**Fonte:** criação do jogo
 
 ## RUN-FEI-manifestacao-monstruosa — Manifestação Monstruosa
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um brilho travesso infla pelos, garras e orelhas de uma criaturinha de Bandópolis até ela virar um bicho agigantado coberto de faíscas e folhas. O salto súbito de porte assusta quem vinha bloqueando despreocupado e vira um tropeço em ameaça real no meio da clareira.
-**Custo e limite:** Truque súbito e estridente que funciona bem para segurar uma investida ou enganar um flanco, mas consome a forma miúda original; se o adversário tiver magia direta que desmonte a ilusão, o susto murcha.
+**Efeito narrativo:** Um clarão travesso estufa pelo, pata e orelha de um bicho miúdo de Bandópolis até ele virar um bicharoco cheio de centelha e mato. O pulo de tamanho espanta quem vinha fechando passagem sem medo e vira um tropeço em ameaça real no meio da clareira.
+**Custo e limite:** Engodo súbito e barulhento que ajuda a travar investida ou lograr um flanco, mas apaga a forma pequenina anterior; magia direta capaz de desmontar ilusão faz o susto murchar no ato.
 **Sistema base:** mana
-**Fonte:** lor/set9/09BC016
+**Fonte:** criação do jogo
 
 ## RUN-FEI-olhar-de-desdem — Olhar de Desdém
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O conjurador revira os olhos com tédio genuíno e sopra uma nuvem cinzenta de desânimo na cara do alvo. O ombro do inimigo cai, o passo arrasta pesado e, aproveitando o vacilo azedo, quem lançou o olhar já pesca outra brecha ou ideia útil para o grupo.
-**Custo e limite:** Desgaste lento que depende de calma para soltar o suspiro sem levar pancada no meio; sozinho mal fere um bruto descansado, servindo mais para amolecer o alvo e renovar opções da retaguarda.
+**Efeito narrativo:** O conjurador entorta o queixo com enfado puro e assopra uma nuvem de preguiça cinza no rosto do alvo. O ombro rival pesa, o passo arrasta e, nesse vacilo azedo, quem atirou o sopro já pesca outra brecha ou ideia fresca para a equipe.
+**Custo e limite:** Enrolação lenta que cobra folga para soltar o suspiro sem levar pancada na boca; sozinha mal arranha um marujo descansado, servindo para amolecer o alvo e girar opções atrás.
 **Sistema base:** mana
-**Fonte:** lor/set9/09BC020
+**Fonte:** criação do jogo
 
 ## RUN-FEI-costumes-dos-mercenarios — Costumes dos Mercenários
 `sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Entre piscadelas cínicas e moeda balançada no bolso, um mercenário cansado do lado oposto vira a casaca no meio da briga. Por um breve fôlego ele aponta a arma contra os antigos colegas, aproveitando a surpresa do cais antes de voltar a pensar só no próprio pescoço.
-**Custo e limite:** Artifício lento que só convence gente ferida, miúda ou mal paga e dura apenas um assalto; comandantes leais, veteranos intactos ou feras sem apego a ouro não cedem à conversa fiada.
+**Efeito narrativo:** Entre piscada marota e moeda batendo no bolso, um contratado cansado da fileira inimiga muda de lado no calor da peleja. Por um fôlego curto ele vira o ferro contra os antigos colegas, surfando no espanto da doca antes de cuidar só do próprio couro.
+**Custo e limite:** Conversa lenta que só dobra gente ferida, miúda ou mal paga e dura um só entrevero; oficial fiel, veterano inteiro ou bicho sem apego a cobre não cai no papo.
 **Sistema base:** haki
-**Fonte:** lor/set9/09BW027
+**Fonte:** criação do jogo
 
 ## RUN-FEI-incandescencia — Incandescência
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um clarão dourado parte do bastão cristalino e rebota de armadura em armadura por toda a formação aliada. Cada bênção, brilho ou sopro de coragem já aceso nos combatentes dobra de intensidade ao mesmo tempo, engrossando lâminas e fechando brechas de defesa bem na hora do choque.
-**Custo e limite:** Explosão rápida que rende pouco sobre tropas secas sem preparo espiritual prévio; quando não há faíscas acesas para multiplicar entre os companheiros, sobra apenas um lampejo bonito no aço.
+**Efeito narrativo:** Um raio amarelo sai da vara de vidro e salta de peitoral em peitoral por toda a linha amiga. Cada estímulo, brilho ou gole de coragem já aceso nos lutadores dobra de peso na mesma hora, reforçando o aço e tampando furo de guarda bem antes do baque.
+**Custo e limite:** Estalo rápido que faz pouco efeito em tropa seca sem preparo prévio; se não houver faísca acesa para multiplicar entre o pessoal, sobra só um lampejo bonitinho no ferro.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set9/09DE030
+**Fonte:** criação do jogo
 
 ## RUN-FEI-fulgor-ascendente — Fulgor Ascendente
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Três ondas seguidas de luz prismática varrem o pátio em cadência crescente, levantando colunas brancas sobre cada aliado enfileirado. O brilho reforça sucessivamente força e fôlego de quem já carrega alguma chama espiritual, transformando uma linha comum em parede radiante.
-**Custo e limite:** Consagração lenta e vistosa que avisa o inimigo antes da terceira onda fechar; em grupos sem bênçãos já plantadas ou dispersos demais para dividir o foco, boa parte da claridade se perde no ar.
+**Efeito narrativo:** Três baforadas de luz clara varrem o terreiro em batida firme, erguendo colunas brancas sobre cada aliado na fila. O clarão vai reforçando vigor e braço de quem já guarda alguma brasa espiritual, virando fila simples em muro reluzente.
+**Custo e limite:** Ritual lento e chamativo que denuncia o plano antes da terceira onda bater; em gente sem bênção anterior ou espalhada demais para caber no foco, metade do clarão se perde à toa.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set9/09DE043
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sorriso-abrasador — Sorriso Abrasador
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Com um meio sorriso confiante que reluz como lata polida ao sol, o guerreiro atiça o batalhão a cercar um único alvo com fúria coordenada. O clarão aquece as pontas de lança e escudos enquanto o grupo fecha o cerco para acertar golpes pesados sem dar espaço ao rival.
-**Custo e limite:** Manobra lenta que exige superioridade de posição ou companheiros prontos para convergir juntos; contra um inimigo que quebre o cerco ou recue além do alcance das armas, a investida morre no vazio.
+**Efeito narrativo:** Com meio sorriso torto que brilha igual tampa de chaleira ao sol, o chefe atiça a companheirada a fechar cerco num único oponente. O calor acende ponta de chuço e rebite de escudo enquanto o grupo aperta o nó para acertar fundo sem dar saída.
+**Custo e limite:** Ação lenta que depende de vantagem de espaço ou gente junta pronta para convergir; diante de alvo que fura o cerco ou foge do alcance do ferro, a pressão evapora.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set9/09DE046
+**Fonte:** criação do jogo
 
 ## RUN-FEI-artefato-esquecido — Artefato Esquecido
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Arrancada de um cofre lacrado dos caçadores de magia, uma estatueta sem rótulo racha ao meio e despeja um cavaleiro feito de arenito galopando à frente da linha. O poeirão erguido pela criatura puxa a atenção inimiga e dá a todos os aliados chance de escolher seu par no duelo.
-**Custo e limite:** Ativação súbita mas cara para ser puxada de um depósito de relíquias sem saber o que mais desperta junto; o corcel de areia se desfaz rápido se enfrentar golpe limpo ou água pesada.
+**Efeito narrativo:** Tirada de um baú selado sem etiqueta, uma peça de barro racha ao meio e solta um cavaleiro feito de arenito galopando à frente da tropa. A poeirama levanta a vista inimiga e abre chance de cada aliado escolher seu par na refrega.
+**Custo e limite:** Abertura súbita e cara para puxar de depósito de quinquilharia sem saber que outra coisa acorda junto; o bicho de areia desmancha cedo contra pancada limpa ou enxurrada.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set9/09DE047
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ceifa-glacial — Ceifa Glacial
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A geada branca sobe pelas raízes como machado invisível, rachando troncos grossos e enrijecendo cascas antigas sob um frio de trincar ferro. Em um aliado resistente, a crosta de gelo reata o fôlego e engrossa a carapaça para suportar pancadas contínuas no inverno.
-**Custo e limite:** Técnica lenta que pesa contra o corpo e rende menos em combatentes franzinos que não aguentam o choque térmico; calor intenso ou brasas coladas à armadura derretem a crosta antes que firme.
+**Efeito narrativo:** A geada grossa sobe feito cunha de machado, trinca tábua velha e endurece casca dura num frio de rachar ferro. No corpo de um aliado parrudo, o casco de gelo segura o respiro e fecha uma proteção firme para aguentar pancada seguida.
+**Custo e limite:** Golpe lento que pesa nas costas e rende pouco em lutador magricela que sofre com o choque frio; labareda perto ou brasa colada na chapa derrete a crosta antes de assentar.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set9/09FR012
+**Fonte:** criação do jogo
 
 ## RUN-FEI-botao-florescente — Botão Florescente
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um pólen morno desabrocha no ar e envolve o alvo escolhido — amigo ou rival — num casulo de pétalas e galhos adormecidos. Quem está lá dentro some da briga para sonhar protegido e só volta à clareira no compasso seguinte, intacto e pronto para agir de novo.
-**Custo e limite:** Feitiço rápido que tanto salva um companheiro de golpe mortal quanto adia uma ameaça; porém o casulo também devolve quem estava lá dentro descansado e com o equipamento desprendido ao chão.
+**Efeito narrativo:** Um pólen quente abre no ar e fecha o alvo — seja amigo ou adversário — num casulo de pétala e cipó dorminhoco. Lá dentro a pessoa sai da briga num sono bem guardado e só reaparece no lance seguinte, inteira e pronta para agir.
+**Custo e limite:** Truque rápido que tanto livra um companheiro da pancada feia quanto empurra um perigo para depois; só que o casulo devolve o ocupante descansado e larga o equipamento dele solto no assoalho.
 **Sistema base:** reiatsu
-**Fonte:** lor/set9/09IO045
+**Fonte:** criação do jogo
 
 ## RUN-FEI-danca-dos-espiritinhos — Dança dos Espiritinhos
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Enquanto um aliado salta para trás fora da linha de fogo, diminutas faíscas da floresta descolam de seus ombros em coreografia leve e voam até outro companheiro. A dança transfere toda a vitalidade e fôlego espiritual acumulados, concentrando a bênção em quem vai segurar o golpe.
-**Custo e limite:** Passo rápido que cobra perder um corpo da frente de batalha para engordar outro; se o primeiro combatente já não carregava nenhum vigor espiritual ou cair antes do salto, a transferência seca.
+**Efeito narrativo:** Enquanto um aliado dá um pulo para trás saindo da mira, vagalumes claros descolam do ombro dele numa ciranda curta e correm para outro camarada. A volta passa todo o vigor e o fôlego espiritual guardados, juntando a força em quem vai segurar a próxima pancada.
+**Custo e limite:** Movimento rápido que cobra tirar um corpo da dianteira para engordar outro; se o primeiro não trazia vigor nenhum ou tombar antes do salto, a transferência morre seca.
 **Sistema base:** reiatsu
-**Fonte:** lor/set9/09IO056
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ventania-de-aco — Ventania de Aço
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um assobio metálico corta a copa das árvores em dupla rajada afiada que derruba a postura do oponente e gira sua cabeça até o chão. Mesmo depois que ele tenta erguer o escudo para a próxima troca, o eco da lâmina de vento torna a atordoá-lo sem deixá-lo entrar na luta.
-**Custo e limite:** Corte rápido que segura apenas um inimigo por vez e pode ser travado por barreiras mágicas ou anulação direta; contra bandos largos, segura o principal atacante sem frear o resto da turma.
+**Efeito narrativo:** Um silvo fino de metal atravessa as cordas do topo em duas rajadas seguidas que derrubam a postura do rival e viram o rosto dele para as tábuas. Mesmo quando tenta levantar o escudo na próxima investida, o eco da lufada volta a tontear e segura a entrada dele na briga.
+**Custo e limite:** Corte rápido que agarra um único oponente e esbarra em barreira de feitiço ou anulação direta; diante de turma grande, segura o valentão da frente sem parar os vizinhos.
 **Sistema base:** reiatsu
-**Fonte:** lor/set9/09IO059
+**Fonte:** criação do jogo
 
 ## RUN-FEI-bencaos-veladas — Bênçãos Veladas
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um manto claro e macio desliza do alto da encosta e repousa sobre os ombros de um viajante cansado, quase como abrigo contra neblina e pedrada. A proteção silenciosa revigora pulso, guarda e espírito de uma vez, segurando quem ainda precisa aguentar o próximo impacto.
-**Custo e limite:** Bênção súbita mas cara para o amparo modesto que entrega perante escudos mais pesados; não limpa veneno instalado no sangue nem impede que o inimigo desloque o protegido da formação.
+**Efeito narrativo:** Um xale claro e macio escorre da encosta acima e assenta nos ombros de um marujo moído, protegendo igual pano seco contra neblina e cascalho. O agasalho quieto reanima pulso, guarda e vontade de uma vez só para aguentar o baque seguinte.
+**Custo e limite:** Acolhida súbita porém cara perto do abrigo curto que entrega contra broquéis mais grossos; não tira peçonha do sangue nem segura empurrão que tire o protegido do lugar.
 **Sistema base:** mana
-**Fonte:** lor/set9/09MT004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-mutacao-anomala — Mutação Anômala
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um jato maluco de vapores violeta e faíscas alquímicas escapa do cilindro aberto, faz aparecer duas corujas-gato esfomeadas do nada e embaralha a carne de toda a equipe. Em um instante grotesco, cada aliado — inclusive as criaturinhas recém-chegadas — vira cópia exata do combatente escolhido.
-**Custo e limite:** Experimento lento, caríssimo e fácil de sair pela culatra se o alvo modelo cair antes da mistura assentar; além disso, apaga habilidades individuais dos outros aliados para repetir um único molde.
+**Efeito narrativo:** Um bafo roxo de caldeirão e centelha alquímica vaza da válvula solta, brota duas corujas esfomeadas do nada e vira do avesso a cara da tropa inteira. Num segundo esquisito, todo aliado — até as aves recém-saídas — copia o jeito e o porte do lutador apontado.
+**Custo e limite:** Experiência lenta, custosa e fácil de desandar se o modelo cair antes do vapor assentar; ainda por cima apaga o talento próprio dos outros companheiros para repetir um molde só.
 **Sistema base:** alquimia
-**Fonte:** lor/set9/09PZ046
+**Fonte:** criação do jogo
 
 ## RUN-FEI-invocacao-dos-solnatas — Invocação dos Solnatas
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um raio dourado ricocheteia no disco de bronze e ilumina exatamente a silhueta do campeão esperado entre os mantos e escudos da retaguarda. Sem perda de tempo, o chamado puxa a peça certa para o alcance imediato das mãos antes que a batalha desande.
-**Custo e limite:** Invocação súbita que organiza a chegada do líder, mas não o coloca lutando de graça no terreno; se o grupo ainda não tiver fôlego ou espaço para sustentá-lo, ele apenas espera pronto.
+**Efeito narrativo:** Um filete amarelo bate no disco de bronze polido e aponta sem erro a cara do chefe esperado no meio dos mantos e escudos lá atrás. Sem enrolação, o sinal traz a peça certa até a ponta dos dedos antes que o combate desande.
+**Custo e limite:** Puxada súbita que só arruma a chegada do comandante, sem jogá-lo de graça na porrada; se faltar espaço ou fôlego para mantê-lo em pé, ele fica apenas esperando sinal.
 **Sistema base:** mana
-**Fonte:** lor/set9/09SH012
+**Fonte:** criação do jogo
 
 ## RUN-FEI-crise-existencial — Crise Existencial
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma nuvem espessa de apatia desce sobre toda a fileira adversária junto de um bocejo arrastado que estraga qualquer discurso de vitória. Braços pesam, olhares perdem brilho e cada inimigo encolhe de ânimo e vigor ao mesmo tempo, até o ponto de os mais frágeis simplesmente desistirem e caírem.
-**Custo e limite:** Praga lenta que perde força quando o oponente quase não tem gente exposta ou quando mantém reforços descansados fora do alcance; contra um único duelista obstinado, pesa bem menos do que numa multidão.
+**Efeito narrativo:** Uma lona grossa de desânimo cai em cima da fila inimiga junto com um bocejo mole que mata qualquer grito de guerra. Braço pesa, olho apaga e cada adversário murcha em vontade e vigor ao mesmo tempo, até os mais fracos sentarem nas tábuas por pura moleza.
+**Custo e limite:** Aborrecimento lento que rende pouco quando o rival tem pouca gente na frente ou guarda reforços frescos fora do cheiro; contra um único duelista cabeça-dura pesa bem menos do que numa multidão.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set9/09SI012
+**Fonte:** criação do jogo
