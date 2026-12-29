@@ -1,0 +1,105 @@
+{
+  "lote": 80,
+  "nomes": {
+    "RUN-HAB-draven-sai-da-frente": {
+      "nome": "Talho de Abrir Convés",
+      "trocar": []
+    },
+    "RUN-HAB-draven-reta-da-morte": {
+      "nome": "Meia-Volta do Ferro",
+      "trocar": []
+    },
+    "RUN-HAB-ekko-ressonancia-revo-z": {
+      "nome": "Tique de Três Batidas",
+      "trocar": []
+    },
+    "RUN-HAB-ekko-giratempo": {
+      "nome": "Roda de Puxa-Cabo",
+      "trocar": []
+    },
+    "RUN-HAB-ekko-convergencia-paralela": {
+      "nome": "Sino de Vapor Preso",
+      "trocar": []
+    },
+    "RUN-HAB-ekko-mergulho-fasico": {
+      "nome": "Pulo de Faísca Curta",
+      "trocar": []
+    },
+    "RUN-HAB-ekko-cronoquebra": {
+      "nome": "Cabo de Volta ao Cais",
+      "trocar": []
+    },
+    "RUN-HAB-elise-aranha-rainha": {
+      "nome": "Ninhada de Porão",
+      "trocar": []
+    },
+    "RUN-HAB-elise-neurotoxina-mordida-venenosa": {
+      "nome": "Peçonha de Duas Faces",
+      "trocar": []
+    },
+    "RUN-HAB-elise-cria-volatil-frenesi-aracnideo": {
+      "nome": "Ova Ardente / Estouro de Quitina",
+      "trocar": []
+    },
+    "RUN-HAB-elise-casulo-rapel": {
+      "nome": "Fio de Prender / Ganchorra de Seda",
+      "trocar": []
+    },
+    "RUN-HAB-elise-forma-de-aranha": {
+      "nome": "Muda de Oito Garras",
+      "trocar": []
+    },
+    "RUN-HAB-evelynn-sombra-demoniaca": {
+      "nome": "Manto de Nevoeiro Frio",
+      "trocar": []
+    },
+    "RUN-HAB-evelynn-espinho-de-odio": {
+      "nome": "Trilha de Espetos",
+      "trocar": []
+    },
+    "RUN-HAB-evelynn-fascinacao": {
+      "nome": "Isca de Sussurro",
+      "trocar": []
+    },
+    "RUN-HAB-evelynn-chicotada": {
+      "nome": "Vergalhada de Cabo Fino",
+      "trocar": []
+    },
+    "RUN-HAB-evelynn-ultima-caricia": {
+      "nome": "Meia-Lua de Despedida",
+      "trocar": []
+    },
+    "RUN-HAB-ezreal-feitico-do-poder-crescente": {
+      "nome": "Pulso de Latão Quente",
+      "trocar": []
+    },
+    "RUN-HAB-ezreal-disparo-mistico": {
+      "nome": "Virote de Descarga Seca",
+      "trocar": []
+    },
+    "RUN-HAB-ezreal-fluxo-essencial": {
+      "nome": "Argola de Troco",
+      "trocar": []
+    },
+    "RUN-HAB-ezreal-translocacao-arcana": {
+      "nome": "Salto de Estalo Azul",
+      "trocar": []
+    },
+    "RUN-HAB-ezreal-barragem-incendiaria": {
+      "nome": "Onda de Braço Aberto",
+      "trocar": []
+    },
+    "RUN-HAB-fiddlesticks-um-espantalho-inofensivo": {
+      "nome": "Boneco de Estopa",
+      "trocar": []
+    },
+    "RUN-HAB-fiddlesticks-aterrorizar": {
+      "nome": "Calafrio de Emboscada",
+      "trocar": []
+    },
+    "RUN-HAB-fiddlesticks-colheita-farta": {
+      "nome": "Fio de Ferrugem Sedenta",
+      "trocar": []
+    }
+  }
+}

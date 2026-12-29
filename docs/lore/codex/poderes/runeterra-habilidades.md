@@ -1008,178 +1008,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-draven-sai-da-frente — Sai da Frente (Draven E)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: Draven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Atira os dois machados lado a lado rasgando uma faixa reta que empurra inimigos para fora da trilha, corta saltos em curso e deixa quem foi atingido arrastando os calcanhares.
-**Custo e limite:** A faixa estreita é simples de desviar em praça aberta, e enquanto as lâminas correm longe as mãos ficam brevemente vazias para responder a um ataque colado.
+**Efeito narrativo:** Arremessa dois machados lado a lado num corredor reto, abrindo ala como proa de bergantim no sargaço; quem cruza a linha leva o empurrão seco, perde o salto no meio do ar e arrasta bota pesada no tabuado.
+**Custo e limite:** A faixa é fina e fácil de fugir em cais largo; enquanto o par de lâminas voa longe, o atirador fica de mão abanando se alguém colar no peito.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Draven#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-draven-reta-da-morte — Reta da Morte (Draven R)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: Draven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Lança um par colossal de machados girando rente ao terreno por longa distância; ao acertar um rival importante ou atingir o limite da rota, as lâminas freiam, giram no eixo e retornam rasgando o mesmo corredor até a mão do dono.
-**Custo e limite:** O corte enfraquece a cada corpo atravessado antes da volta e exige calcular ângulo fino para pegar gente em movimento; oponentes atentos fogem da faixa tanto na ida quanto no retorno.
+**Efeito narrativo:** Manda duas lâminas enormes girando rente ao piso por uma distância de perder de vista; ao morder um rival de peso ou bater no fim do curso, elas travam, viram no eixo e voltam varrendo a mesma trilha até a luva do dono.
+**Custo e limite:** Cada tronco furado tira força da pancada antes da meia-volta, e acertar gente correndo exige olho de artilheiro; quem presta atenção sai da faixa na ida e na volta sem nem rasgar a camisa.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Draven#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ekko-ressonancia-revo-z — Ressonância Revo-Z (Ekko P)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: C · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada pancada do bastão ou truque de engrenagem risca uma marca luminosa de giz azul em volta do oponente; ao fechar a terceira batida seguida, o circuito do relógio de oficina estala, freia a reação do alvo e dá a Ekko um impulso ligeiro pelos becos.
-**Custo e limite:** Logo após estourar o estalo num mesmo corpo, a mola exige pausa curta antes de gravar nova leitura sobre ele; atrasar o ritmo entre golpes apaga as marcas já abertas.
+**Efeito narrativo:** Toda pancada do bastão ou engrenagem risca uma faísca azulada na pele do rival; na terceira batida seguida, o mostrador de bolso estala com cheiro de cobre quente, freia o passo do alvo e dá a Ekko um fôlego rápido para sumir no beco.
+**Custo e limite:** Depois do estouro num mesmo corpo, a mola pede descanso antes de aceitar nova marcação ali; se a sequência esfria entre um golpe e outro, o risco luminoso apaga sem pagar nada.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Ekko#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ekko-giratempo — Giratempo (Ekko Q)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Atira uma engrenagem pesada do relógio que corta o ar em linha reta e, ao alcançar o limite da corda ou esbarrar em alguém, abre em leque luminoso que desacelera o passo ao redor antes de voltar recolhida por um cabo fino ao cinto.
-**Custo e limite:** O retorno só atinge quem insiste em ficar na trilha do recolhimento, permitindo que rivais ágeis escapem para o lado; jogar cedo demais num beco apertado trava a peça no canto e corta a volta.
+**Efeito narrativo:** Joga uma catraca pesada que fura o ar em linha reta e, ao esbarrar em gente ou esticar o limite, abre abas de latão que travam as pernas ao redor antes de voltar puxada por um fio fino de volta ao cinturão.
+**Custo e limite:** A volta só pega quem teima em ficar no trilho do recolhimento, e rivais ligeiros escapam de lado sem esforço; atirar torto em beco estreito prende a engrenagem na esquina e mata o retorno.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Ekko#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ekko-convergencia-paralela — Convergência Paralela (Ekko W)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Arremessa um globo de projeção que desenha a silhueta dos passos ensaiados por Ekko e abre no piso um aro de vapor azulado capaz de travar a corrida de quem entra; se o inventor pula dentro do círculo quando a mola dispara, levanta blindagem clara e imobiliza os rivais ali presos.
-**Custo e limite:** A projeção brilha no chão antes da trava fechar, entregando folga para quem nota o sinal sair da roda; ficar longe do aro na hora do estalo reduz a engenhoca a simples nuvem lenta.
+**Efeito narrativo:** Arremessa uma esfera de vidro que desenha no chão a silhueta apressada de Ekko e solta um aro de vapor azulado que trava corrida; se o rapaz salta para dentro na hora do estalo, levanta couraça clara e imobiliza quem ficou preso ali.
+**Custo e limite:** O desenho acende no assoalho antes da mola fechar, dando aviso suficiente para quem olha onde pisa sair da roda; se Ekko fica do lado de fora na batida final, o aparelho rende só névoa preguiçosa.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Ekko#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ekko-mergulho-fasico — Mergulho Fásico (Ekko E)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Rola curto pelo terreno para escapar de uma lâmina enquanto sobrecarrega o bastão de oficina com faísca azulada; no passo seguinte, salta com rastro luminoso direto contra o alvo selecionado, fechando distância num piscar.
-**Custo e limite:** O rolamento inicial cobre poucos palmos e precisa de piso firme para não escorregar; mergulhar no meio de uma roda fechada logo depois gasta a única folga imediata das pernas.
+**Efeito narrativo:** Dá um rolamento curto para tirar o couro do alcance de uma facada enquanto carrega o bastão de oficina com estalo azul; logo na passada seguinte, salta com rastro elétrico direto no peito do alvo escolhido.
+**Custo e limite:** O giro no chão vence poucos palmos e pede tábua seca para não patinar; mergulhar no meio de uma roda fechada gasta de cara a única escapada rápida das pernas.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Ekko#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ekko-cronoquebra — Cronoquebra (Ekko R)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: A · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um rastro de projeção azul acompanha os passos recentes ensaiados por Ekko e, ao girar a chave do relógio no cinto, um cabo elástico com propulsor Hextec o recolhe até aquele ponto marcado, soltando uma explosão luminosa que empurra perigos para longe e fecha cortes leves com vapor Quimtec.
-**Custo e limite:** A engrenagem só registra um ponto recente da própria corrida e o rastro aceso avisa qualquer vigia para onde o cabo vai puxá-lo; se for amarrado ou atordoado antes de girar a chave, o dispositivo não dispara.
+**Efeito narrativo:** Um vulto azulado marca o trajeto recente de Ekko e, quando ele gira a trava do cinto, um cabo de mola puxa seu corpo de volta àquele ponto, soltando um estouro que afasta perigos e fecha cortes leves com vapor morno de cobre.
+**Custo e limite:** O mecanismo só lembra o último trecho da corrida e o rastro aceso entrega para qualquer vigia o ponto exato da volta; amarrado ou tonto antes de girar a trava, o inventor nem aciona o cabo.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Ekko#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-elise-aranha-rainha — Aranha Rainha (Elise P)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: C · campeão: Elise · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada técnica lançada em forma humana desperta crias dormentes escondidas sob o vestido e a bainha; ao assumir o corpo aracnídeo, a ninhada salta ao piso para cercar o alvo, enquanto cada mordida direta da rainha recompõe parte do próprio fôlego com a seiva venenosa.
-**Custo e limite:** As crias morrem depressa sob golpes em área ou pisões pesados, deixando Elise sem apoio; depender do sustento das mordidas obriga a permanecer colada à presa mesmo em meio à balbúrdia.
+**Efeito narrativo:** Cada técnica lançada de pé na postura de salão acorda filhotes de casca dura escondidos na barra da saia; ao virar criatura de oito patas, a ninhada salta no piso para cercar o alvo enquanto cada ferroada da dona puxa alento para os próprios ossos.
+**Custo e limite:** Os bichinhos tombam fácil com pisão pesado ou golpe largo, deixando Elise sem escolta; viver da cura das mordidas obriga a brigar colada no inimigo mesmo quando o convés pega fogo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Elise#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-elise-neurotoxina-mordida-venenosa — Neurotoxina / Mordida Venenosa (Elise Q)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Elise · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Em postura humana, cospe um dardo de peçonha que fere mais fundo quem ainda está cheio de vigor; já em forma de aranha, salta direto sobre o oponente com as presas abertas, castigando quem já está ferido e mandando toda a ninhada pular atrás da mesma vítima.
-**Custo e limite:** A versão à distância perde impacto contra alvos já desgastados e exige mira desimpedida; a investida aracnídea joga o corpo inteiro dentro do aperto inimigo sem oferecer recuo pronto.
+**Efeito narrativo:** De pé como gente, cospe uma gota amarga que castiga mais fundo quem ainda está cheio de saúde; com oito patas no tabuado, salta de presas abertas sobre quem já sangra e arrasta toda a ninhada atrás do mesmo pescoço.
+**Custo e limite:** O cuspe perde graça contra corpo já surrado e pede mira limpa sem obstáculo na frente; a mordida arremessa a caçadora bem dentro do cerco rival sem deixar corda pronta para recuar.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Elise#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-elise-cria-volatil-frenesi-aracnideo — Cria Volátil / Frenesi Aracnídeo (Elise W)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Elise · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Como mulher, solta uma aranha inchada que corre até o inimigo mais próximo e estoura num clarão ácido — ou salta longe rumo à vítima marcada pela mordida; como aranha, acelera as patas dianteiras e as das crias num ataque furioso que estraçalha escudos e fecha cortes leves.
-**Custo e limite:** A cria explosiva desvia para o primeiro soldado ou caixa viva que cruza o caminho antes do alvo escolhido; já o frenesi pede contato contínuo, perdendo força contra quem abre espaço.
+**Efeito narrativo:** Em porte humano, solta uma ova inchada que corre até o primeiro inimigo e detona num espirro ácido — ou salta longe no alvo mordido; em carapaça aracnídea, acelera patas dianteiras e ninhada num moinho que racha escudos e tampa arranhões.
+**Custo e limite:** A bola viva desvia para o primeiro marujo ou bicho solto que cruza o caminho antes do alvo certo; o frenesi exige contato colado o tempo inteiro e seca rápido se o oponente ganha espaço.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Elise#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-elise-casulo-rapel — Casulo / Rapel (Elise E)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · campeão: Elise · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Em forma humana, dispara um fio pegajoso em linha reta que imobiliza e expõe o primeiro oponente alcançado; como aranha, suspende o corpo por um cabo de seda bem acima do tumulto para escapar de golpes, podendo despencar sobre uma presa abaixo com presas reforçadas.
-**Custo e limite:** O casulo enrosca em qualquer escolta ou criatura que entre na frente do disparo; enquanto pende na teia, Elise não alcança quem foge para longe do círculo marcado sob o teto.
+**Efeito narrativo:** Como mulher, atira um cabo de resina pegajosa que amarra e expõe o primeiro corpo acertado; com oito patas, sobe por um fio grosso bem acima da balbúrdia para escapar de golpes e despenca sobre uma presa lá embaixo com presas prontas.
+**Custo e limite:** O nó pegajoso gruda em qualquer escolta ou bicho que se meta na linha de tiro; pendurada no alto, Elise não alcança ninguém que corra para fora da sombra desenhada sob o teto.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Elise#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-elise-forma-de-aranha — Forma de Aranha (Elise R)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: A · campeão: Elise · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Alterna entre a etiqueta da dama da corte e o corpo encouraçado de oito patas, despertando as crias guardadas para a caça, alongando a passada pelo chão úmido e revestindo cada ferroada com peçonha que fortalece os próprios tecidos.
-**Custo e limite:** A troca de corpo não apaga a exaustão acumulada nem protege contra fogo ou golpes amplos; ficar tempo demais em forma aracnídea afasta o uso da teia à distância e das emboscadas calculadas.
+**Efeito narrativo:** Troca entre os modos finos de dama do cais e o corpo couraçado de oito patas, acordando as crias guardadas para o cerco, ganhando passada ágil em convés molhado e sujando cada arranhão com peçonha que remenda a própria carcaça.
+**Custo e limite:** Mudar de casca não apaga cansaço acumulado nem vira defesa contra fogo ou varredura larga; ficar tempo demais arrastando patas no chão corta o uso do fio à distância e da emboscada fria.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Elise#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-evelynn-sombra-demoniaca — Sombra Demoníaca (Evelynn P)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 1 · rank: A · campeão: Evelynn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Após afastar-se do choque direto, Evelynn derrete a silhueta num manto de névoa escura que a esconde de vigias distantes enquanto remenda ferimentos profundos até recuperar porte suficiente para outra caçada.
-**Custo e limite:** A camuflagem cai se ela encostar num oponente atento, sofrer varredura ampla ou cruzar perto de sentinelas alertas; além disso, a cura para no meio do caminho e deixa cortes antigos abertos.
+**Efeito narrativo:** Longe do tumulto direto, Evelynn derrete a silhueta num nevoeiro ralo que engana olhos distantes enquanto costura feridas fundas até recuperar fôlego para outra investida na calada.
+**Custo e limite:** O disfarce vai para o ralo ao esbarrar em rival atento, levar varredura larga ou passar colada em vigia acordado; a remenda para na metade e deixa cicatriz fresca pedindo cuidado.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Evelynn#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-evelynn-espinho-de-odio — Espinho de Ódio (Evelynn Q)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Evelynn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Arremessa um dardo fino que risca a vítima e acorda três marcas doloridas no alvo; logo em seguida, ergue fileiras de espinhos do chão que cortam os inimigos em linha, perseguindo de preferência quem acabou de levar o dardo inicial.
-**Custo e limite:** O primeiro dardo trava em guardas menores ou obstáculos parados na reta, desperdiçando o foco da sequência; sem essa marca inicial, os espinhos se espalham sem mirar o alvo principal.
+**Efeito narrativo:** Dispara um dardo seco que arranha a presa e deixa três marcas acesas na carne; em seguida, faz brotar do chão carreiras de farpas que cortam em linha reta e perseguem quem acabou de receber o primeiro furo.
+**Custo e limite:** O dardo inicial empaca em guarda menor ou caixa no caminho, desperdiçando a mira da sequência inteira; sem a marca acesa, as farpas se espalham sem escolher o alvo que interessa.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Evelynn#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-evelynn-fascinacao — Fascinação (Evelynn W)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Evelynn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desenha sobre a cabeça da presa uma maldição que amadurece devagar; ao estourar quando completa, o golpe seguinte atrai a vítima tonta em direção à caçadora e racha toda a proteção mágica antes do bote final.
-**Custo e limite:** A marca denuncia de longe a direção de onde vem o perigo e alerta a escolta do alvo; estourar a maldição antes da hora apenas desacelera os passos sem puxar ninguém.
+**Efeito narrativo:** Põe sobre a cabeça do alvo um feitiço de espera que vai esquentando sem pressa; quando fecha o ciclo, o golpe seguinte atrai a vítima zonza na direção de quem a marcou e fura a proteção contra magia antes do bote.
+**Custo e limite:** A marca escancara para o porto inteiro o rumo de onde o perigo vai sair e avisa a escolta; estourar antes da hora rende só bota arrastada, sem puxar ninguém para a armadilha.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Evelynn#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-evelynn-chicotada — Chicotada (Evelynn E)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: S · campeão: Evelynn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Açoita o oponente com gavinhas afiadas que rasgam defesas robustas e dão um arranco rápido nas pernas para recuar; quando sai direto da camuflagem, o açoite também puxa o corpo de Evelynn colado ao alvo.
-**Custo e limite:** O alcance curto obriga a expor a nuca aos guardas vizinhos no exato instante da chicotada; se o rival dá um passo firme atrás de aliados, a caçadora perde o embalo de saída.
+**Efeito narrativo:** Chicoteia o rival com tiras farpadas que abrem armadura grossa e dão um solavanco nas pernas para sair correndo; quando parte direto do nevoeiro, o açoite também arrasta o corpo de Evelynn colado ao oponente.
+**Custo e limite:** O alcance curto vira a nuca de bandeja para os guardas do lado bem na hora da pancada; se o alvo recua atrás de companheiros atentos, a caçadora perde o embalo de retirada.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Evelynn#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-evelynn-ultima-caricia — Última Carícia (Evelynn R)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 5 · rank: SS · campeão: Evelynn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Some do alcance por um piscar enquanto rasga uma meia-lua larga de garras à frente — fatal sobretudo contra presas já cambaleantes — e arremessa o próprio corpo para trás, saindo da roda de retaliação.
-**Custo e limite:** A execução perde força drástica se despejada contra quem ainda está inteiro e firme; o salto de fuga segue sempre uma linha oposta fixa, que um perseguidor esperto pode prever atrás do rastro.
+**Efeito narrativo:** Escapa da vista por um piscar enquanto rasga uma meia-lua larga de garras à frente — cruel sobretudo contra quem já cambaleia — e joga o próprio corpo para trás, longe da roda de revide.
+**Custo e limite:** A pancada perde quase toda a mordida se gasta em quem ainda está inteiro e firme; o pulo de fuga sempre risca a mesma linha oposta, prato feito para perseguidor de olho vivo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Evelynn#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ezreal-feitico-do-poder-crescente — Feitiço do Poder Crescente (Ezreal P)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: D · campeão: Ezreal · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada descarga da manopla que acerta um corpo ou fera realimenta os anéis de latão no pulso, deixando Ezreal cada vez mais rápido para emendar disparos seguidos enquanto a cadência não esfria.
-**Custo e limite:** Erros em sequência ou pausas forçadas para fugir desligam todo o acúmulo de ritmo; a velocidade extra só ajuda quem encontra linha limpa de visão sem sair do alcance.
+**Efeito narrativo:** Cada raio da luva de latão que acerta carne ou fera esquenta as bobinas do pulso, fazendo Ezreal emendar disparos mais rápidos enquanto o ritmo não esfria.
+**Custo e limite:** Tiros perdidos no vazio ou corridas obrigadas para fugir desligam a embalação na hora; a pressa no gatilho só paga a conta com linha limpa de visão e alcance certo.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Ezreal#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ezreal-disparo-mistico — Disparo Místico (Ezreal Q)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Ezreal · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Lança um raio azulado e reto da manopla com impacto seco de virote pesado; quando morde carne ou carapaça, o tranco elétrico acelera na hora o respiro de todas as outras técnicas guardadas no braço.
-**Custo e limite:** O disparo não atravessa ninguém e morre no primeiro escudeiro ou barril solto na frente; depender de acertar esse fio fino para manter o ritmo castiga mãos apressadas em campo acidentado.
+**Efeito narrativo:** Manda um virote azulado e reto da manopla com tranco seco de besta pesada; quando rasga alguém, o recuo elétrico acorda mais depressa todas as outras descargas guardadas no braço.
+**Custo e limite:** O raio não vara ninguém e morre no primeiro escudeiro ou barril atravessado na frente; viver desse fio fino para segurar a cadência cobra caro de mão apressada em terreno sujo.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Ezreal#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ezreal-fluxo-essencial — Fluxo Essencial (Ezreal W)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Ezreal · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Atira um aro dourado que atravessa tropas comuns sem parar e gruda no alvo forte, muralha ou monstro marinho que cruzar; o próximo raio ou soco de Ezreal explode a argola, devolvendo parte do fôlego gasto.
-**Custo e limite:** Sozinho o anel não fere ninguém e brilha escancarado avisando a vítima para recuar; se Ezreal não encaixar o disparo seguinte rápido, a luz murcha sem pagar nem o esforço do lançamento.
+**Efeito narrativo:** Atira uma argola dourada que atravessa marujo comum sem parar e gruda no alvo forte, muralha ou bicho grande que cruzar; o próximo raio ou soco de Ezreal explode o aro e devolve parte do fôlego gasto.
+**Custo e limite:** Sozinha a argola não fura pele e brilha feito farol mandando o alvo sair de perto; se Ezreal demora a encaixar o segundo golpe, a luz apaga sem devolver nem o suor do arremesso.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Ezreal#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ezreal-translocacao-arcana — Translocação Arcana (Ezreal E)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: C · campeão: Ezreal · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha um salto curto através de um lampejo azul que transpassa muros baixos e grades, disparando de imediato uma centelha guiada contra o inimigo mais próximo — dando preferência absoluta a quem carrega a argola brilhante.
-**Custo e limite:** A centelha escolhe sozinha o primeiro rival à vista se não houver marca dourada ativa, podendo acertar o alvo errado; pular para dentro de emboscada deixa o explorador sem escapatória até o fôlego voltar.
+**Efeito narrativo:** Pula curto num clarão azul capaz de vencer mureta baixa e grade, soltando na mesma batida uma centelha que busca o inimigo mais perto — sempre preferindo quem carrega a argola dourada.
+**Custo e limite:** Sem marca brilhante no alvo, a centelha decide sozinha o primeiro rival à vista e às vezes erra o freguês; saltar para dentro de emboscada deixa o viajante sem rota de fuga até o pulso acalmar.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Ezreal#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ezreal-barragem-incendiaria — Barragem Incendiária (Ezreal R)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: B · campeão: Ezreal · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Firma os calcanhares, abre a manopla num arco resplandecente e despeja uma onda colossal de energia azul que varre uma faixa larga através de marés, praças e fortalezas inteiras sem perder alcance.
-**Custo e limite:** A pausa de preparo enquanto ergue o braço anuncia a rota ao longe e deixa Ezreal parado como alvo fácil; tropas comuns e feras pequenas sofrem impacto menor que combatentes de frente.
+**Efeito narrativo:** Crava os calcanhares no tabuado, escancara a manopla acesa e despeja uma onda larga de energia azul que varre uma faixa comprida por cima de marés, praças e fortalezas sem perder alcance.
+**Custo e limite:** O tempo de erguer o braço canta a direção para o porto inteiro e deixa Ezreal parado como pato no chiqueiro; marujo comum e fera miúda sofrem menos impacto que lutador da linha de frente.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Ezreal#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-fiddlesticks-um-espantalho-inofensivo — Um Espantalho Inofensivo (Fiddlesticks P)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 1 · rank: S · campeão: Fiddlesticks · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Planta bonecos ocos de palha idênticos à própria carcaça para vigiar caminhos e expor armadilhas escondidas; quando um intruso se aproxima, a efígie finge atacar ou correr em desespero antes de desabar, enquanto o verdadeiro imóvel confunde olhos descuidados.
-**Custo e limite:** As efígies quebram num único sopro de flecha ou toque suspeito e não causam ferimento real; manter a pose parada para enganar vigias exige terreno escondido longe de qualquer golpe de teste.
+**Efeito narrativo:** Espalha bonecos ocos de estopa iguaizinhos ao próprio esqueleto para vigiar estrada e denunciar arapuca; quando alguém chega perto, o boneco finge bote ou corre em desespero antes de desmanchar, enquanto o verdadeiro imóvel confunde vigia apressado.
+**Custo e limite:** As cópias caem com um único dardo ou cutucada desconfiada e não ferem ninguém; segurar a pose de tralha velha pede canto escondido longe de qualquer golpe de teste.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Fiddlesticks#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-fiddlesticks-aterrorizar — Aterrorizar (Fiddlesticks Q)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: SS · campeão: Fiddlesticks · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sempre que fere um alvo sem ser visto ou fingindo ser um boneco de palha, arranca pânico gelado que faz os inimigos fugirem desgovernados; apontar direto para alguém obriga a fuga imediata, enquanto quem já correu em pânico sofre tranco bruto no peito.
-**Custo e limite:** Aterrorizar exige perder o contato visual antes da emboscada para atingir grupos inteiros; o mesmo corpo recusa entrar em novo surto de medo em seguida, sobrando apenas o golpe seco.
+**Efeito narrativo:** Bater em alguém fora da vista ou fingindo ser boneco de estopa solta um pavor gelado que faz o bando fugir sem rumo; apontar direto para uma presa obriga a corrida imediata, e quem já fugiu em susto leva tranco dobrado no peito.
+**Custo e limite:** Assustar grupos inteiros exige desaparecer antes da emboscada; o mesmo corpo se recusa a entrar em novo surto logo depois, sobrando apenas a pancada seca sem susto.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Fiddlesticks#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-fiddlesticks-colheita-farta — Colheita Farta (Fiddlesticks W)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: SS · campeão: Fiddlesticks · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Crava os dedos retorcidos e puxa fios de ferrugem contra todos os inimigos por perto, sugando vigor contínuo até o puxão final rasgar ainda mais fundo quem já está quase tombando e costurar a própria carcaça.
-**Custo e limite:** O espantalho fica pregado no piso enquanto drena, alvo perfeito para empurrões ou cortes de interrupção; quebrar a ligação cedo demais desperdiça a colheita final e deixa a cura pela metade.
+**Efeito narrativo:** Finca os dedos tortos e estica fios de ferrugem contra quem está por perto, sugando alento sem parar até o puxão final rasgar mais fundo quem já está quase no chão e remendar a própria carcaça.
+**Custo e limite:** A figura fica pregada no chão enquanto drena, prato cheio para empurrão ou corte seco; quebrar os fios cedo desperdiça o tranco final e deixa o remendo pela metade.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Fiddlesticks#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-fiddlesticks-ceifar — Ceifar (Fiddlesticks E)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: SS · campeão: Fiddlesticks · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
