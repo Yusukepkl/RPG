@@ -100,6 +100,106 @@
     "RUN-HAB-viktor-campo-gravitico": {
       "nome": "Grade de Chumbo-Baixo",
       "trocar": []
+    },
+    "RUN-HAB-viktor-raio-hextec": {
+      "nome": "Risco de Garra-Quente",
+      "trocar": []
+    },
+    "RUN-HAB-viktor-tempestade-arcana": {
+      "nome": "Vórtice de Fio-Solto",
+      "trocar": []
+    },
+    "RUN-HAB-vladimir-pacto-vermelho": {
+      "nome": "Troca de Pulso-Rijo",
+      "trocar": []
+    },
+    "RUN-HAB-vladimir-transfusao": {
+      "nome": "Gole de Veia-Puxada",
+      "trocar": []
+    },
+    "RUN-HAB-vladimir-poca-de-sangue": {
+      "nome": "Lagoa de Escarlate-Raso",
+      "trocar": []
+    },
+    "RUN-HAB-vladimir-mare-de-sangue": {
+      "nome": "Leque de Coágulo-Cheio",
+      "trocar": []
+    },
+    "RUN-HAB-vladimir-hemopraga": {
+      "nome": "Febre de Estouro-Tardio",
+      "trocar": []
+    },
+    "RUN-HAB-volibear-a-tempestade-implacavel": {
+      "nome": "Arco de Pelo-Aceso",
+      "trocar": []
+    },
+    "RUN-HAB-volibear-esmagamento-trovejante": {
+      "nome": "Galope de Patada-Seca",
+      "trocar": []
+    },
+    "RUN-HAB-volibear-furia-selvagem": {
+      "nome": "Talho de Dentada-Dupla",
+      "trocar": []
+    },
+    "RUN-HAB-volibear-divisor-de-ceus": {
+      "nome": "Círculo de Trovão-Baixo",
+      "trocar": []
+    },
+    "RUN-HAB-volibear-emissario-da-tempestade": {
+      "nome": "Desaba de Torre-Muda",
+      "trocar": []
+    },
+    "RUN-HAB-warwick-fome-eterna": {
+      "nome": "Rasgo de Cheiro-Fresco",
+      "trocar": []
+    },
+    "RUN-HAB-warwick-presas-da-fera": {
+      "nome": "Trava de Queixo-Colado",
+      "trocar": []
+    },
+    "RUN-HAB-warwick-cacada-sangrenta": {
+      "nome": "Faro de Rastro-Quente",
+      "trocar": []
+    },
+    "RUN-HAB-warwick-uivo-primitivo": {
+      "nome": "Berro de Dorso-Eriçado",
+      "trocar": []
+    },
+    "RUN-HAB-warwick-coercao-infinita": {
+      "nome": "Bote de Reto-Sem-Freio",
+      "trocar": []
+    },
+    "RUN-HAB-xayah-cortes-certeiros": {
+      "nome": "Espeto de Pena-Vazada",
+      "trocar": []
+    },
+    "RUN-HAB-xayah-punhais-duplos": {
+      "nome": "Par de Agulha-Rasa",
+      "trocar": []
+    },
+    "RUN-HAB-xayah-plumagem-mortifera": {
+      "nome": "Rajada de Pluma-Rubra",
+      "trocar": []
+    },
+    "RUN-HAB-xayah-invocadora-das-laminas": {
+      "nome": "Recolho de Fio-Volta",
+      "trocar": []
+    },
+    "RUN-HAB-xayah-tempestade-de-plumas": {
+      "nome": "Leque de Pouso-Armado",
+      "trocar": []
+    },
+    "RUN-HAB-xerath-oscilacao-de-mana": {
+      "nome": "Toque de Carga-Retorno",
+      "trocar": []
+    },
+    "RUN-HAB-xerath-pulso-arcano": {
+      "nome": "Lança de Faísca-Longa",
+      "trocar": []
+    },
+    "RUN-HAB-xerath-olho-da-destruicao": {
+      "nome": "Coluna de Miolo-Aceso",
+      "trocar": []
     }
   }
 }
