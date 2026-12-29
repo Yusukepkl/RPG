@@ -1533,178 +1533,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-hecarim-ataque-devastador — Ataque Devastador (Hecarim E)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: A · campeão: Hecarim · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Hecarim abaixa o capacete, solta um relincho rouco e dispara em galope desabalado deixando rastros de bruma esverdeada. Ao alcançar o alvo escolhido, o salto de cascos dianteiros arremessa o infeliz para trás, abrindo o flanco dele para o bando.
-**Custo e limite:** Uma vez que o cavaleiro se compromete na investida, a rota vira reta demais; quem ergue uma barreira no caminho ou o empurra para o lado desarma o bote.
+**Efeito narrativo:** Hecarim baixa o elmo, solta um relincho rouco e arranca em disparada deixando rastro de vapor verde. Quando alcança a vítima, a pancada dos cascos da frente arremessa o infeliz para trás, abrindo o flanco direto para o bando.
+**Custo e limite:** Depois que embalou a investida, o rumo fica reto demais; quem levanta barreira à frente ou dá empurrão lateral desmonta a carga na hora.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Hecarim#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-hecarim-massacre-das-sombras — Massacre das Sombras (Hecarim R)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: S · campeão: Hecarim · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Hecarim convoca uma tropa de cavaleiros de fumaça verde que galopa lado a lado atravessando paredes baixas e escudos. No instante em que ele crava as patas no destino, o estampido gélido enche os peitos próximos de pânico cego e espalha todo mundo em fuga.
-**Custo e limite:** O bando fantasma corre em linha reta e o medo pega mais forte em quem está perto da queda final; inimigos fora do eixo apenas veem a bruma passar e revidam na volta.
+**Efeito narrativo:** Hecarim chama uma fila de cavaleiros de névoa esverdeada que galopa junto atravessando muretas e escudos. No instante em que os cascos batem no ponto final, o estouro gelado espalha pânico cego e manda todo mundo correr cada um para um lado.
+**Custo e limite:** A tropa fantasma corre sempre na mesma reta e o susto morde forte só em quem cai perto da chegada; quem fica fora da faixa apenas enxerga a bruma passar e devolve o golpe.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Hecarim#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-heimerdinger-afinidade-hextec — Afinidade Hextec (Heimerdinger P)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · campeão: Heimerdinger · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Perto das próprias torretas de latão ou de muralhas sólidas de porto, Heimerdinger ganha passadas elásticas e rápidas, costurando entre engrenagens com leveza incomum. O cheiro de ozônio e óleo quente guia o ritmo das botas dele.
-**Custo e limite:** Longe das peças assentadas ou fora das pedras da fortificação, a pressa desaparece e ele volta ao passo curto de um inventor carregado de ferramentas.
+**Efeito narrativo:** Junto das próprias torretas de latão ou de muralha firme de porto, Heimerdinger ganha passo miúdo e elástico, costurando entre engrenagens com leveza de rato de porão. Cheiro de óleo quente e faísca guia a pressa das botas.
+**Custo e limite:** Afastado das peças montadas ou fora das pedras da fortificação, a agilidade vai embora e ele volta ao caminhar pesado de inventor carregado de ferro.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Heimerdinger#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-heimerdinger-torre-evolutiva-h-28g — Torre Evolutiva H-28G (Heimerdinger Q)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · campeão: Heimerdinger · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O inventor monta em poucos gestos uma torreta de bronze com tripé que gira atrás do alvo mais próximo, disparando rajadas firmes enquanto carrega energia azul para soltar um feixe reto e cortante. O mecanismo responde automaticamente quando Heimerdinger acerta outro invento no alvo.
-**Custo e limite:** A peça fica parada no chão e desmorona com alguns golpes diretos; se o inventor se afastar demais da área, a torreta apaga e silencia.
+**Efeito narrativo:** Em poucos giros de chave, o inventor arma um tripé de bronze que roda atrás do alvo mais próximo, cuspindo tiros curtos enquanto enche um tubo azul para soltar feixe reto e cortante. A peça dispara o feixe direto quando Heimerdinger acerta outra engenhoca na presa.
+**Custo e limite:** A torreta fica chumbada no chão e desaba após algumas marretadas firmes; se o dono sai para longe demais do perímetro, o aparelho desliga e fica mudo.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Heimerdinger#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-heimerdinger-micro-misseis-hextec — Micro-Mísseis Hextec (Heimerdinger W)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · campeão: Heimerdinger · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Heimerdinger libera da mochila um leque de foguetes miúdos e barulhentos cujas trilhas de fumaça branca dobram conforme o ponto mirado. Ele pode concentrar todos no peito de um único rival ou abrir o leque para varrer uma fileira inteira.
-**Custo e limite:** Qualquer obstáculo no meio intercepta os foguetes antes da hora, e quem sobrevive ao primeiro tranco sente o restante do enxame com bem menos força.
+**Efeito narrativo:** Heimerdinger solta da mochila um leque de foguetes miúdos e barulhentos cuja fumaça branca fecha curva no ponto mirado. Dá para juntar a rajada inteira no peito de um só rival ou espalhar o leque para varrer fila larga.
+**Custo e limite:** Qualquer estaca ou marujo no caminho pega os foguetes antes da hora, e quem sobrevive ao primeiro pipoco recebe o resto do enxame com bem menos estragos.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Heimerdinger#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-heimerdinger-granada-de-tempestade-de-eletrons-c — Granada de Tempestade de Elétrons CH-2 (Heimerdinger E)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: C · campeão: Heimerdinger · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ele arremessa uma esfera de cobre faiscante que quica antes de estourar em relâmpagos secos. Quem fica na borda sente o passo pesar pelo choque, mas quem pega o estouro no meio perde completamente o prumo por um instante.
-**Custo e limite:** A parábola no ar é fácil de ler para olhos atentos, deixando um bom intervalo para sair do miolo antes da faísca bater no chão.
+**Efeito narrativo:** Arremessa uma bola de cobre chiando que quica no chão antes de estourar em relâmpago seco. Quem fica na beira arrasta o pé com o choque, mas quem pega o estouro no miolo perde o equilíbrio por um instante.
+**Custo e limite:** A curva no ar é calma e fácil de acompanhar de olho, sobrando folga boa para sair do centro antes da faísca beijar o tabuado.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Heimerdinger#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-heimerdinger-melhoria — MELHORIA!!! (Heimerdinger R)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: B · campeão: Heimerdinger · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Heimerdinger gira a chave azul de alta tensão na mochila e turbina a próxima engenhoca de maneira brutal: ergue uma torre gigante de feixes constantes, solta uma chuva comprida de foguetes em ondas ou arremessa uma esfera quicante que racha o chão em vários estouros elétricos.
-**Custo e limite:** A chave superaquece após um único reforço, exigindo que o inventor escolha bem qual engenhoca turbinar enquanto o restante da bolsa continua comum.
+**Efeito narrativo:** Heimerdinger vira a chave de alta pressão na mochila e turbina a próxima peça sem pena: ergue uma torreta gigante de feixe grosso, despeja chuva comprida de foguetes em ondas ou lança uma esfera quicante que racha o piso em vários estouros.
+**Custo e limite:** A chave esquenta demais depois de um único reforço, obrigando a escolher bem qual truque vale a carga enquanto o resto da sacola trabalha no modo comum.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Heimerdinger#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-hwei-assinatura-do-visionario — Assinatura do Visionário (Hwei P)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 1 · rank: C · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O primeiro feitiço ofensivo de Hwei deixa uma marca de tinta fresca sob as botas do rival; ao ser atingido por outra pincelada pouco depois, o pigmento acende em espiral e detona sob o alvo num clarão multicolorido.
-**Custo e limite:** Um toque isolado nunca fecha a assinatura, então quem sai da mira ou se afasta dos companheiros evita que o estouro respingue em cadeia.
+**Efeito narrativo:** A primeira pincelada ofensiva de Hwei deixa uma mancha de tinta viva sob as solas do oponente; se outro golpe pinta o mesmo alvo logo depois, o pigmento acende em espiral e rebenta num clarão cheio de cor.
+**Custo e limite:** Um toque sozinho jamais dispara a espiral, então quem sai da mira ou se afasta dos parceiros evita que o estouro respingue nos vizinhos.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Hwei#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-hwei-tema-desastre — Tema: Desastre (Hwei Q)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: B · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Hwei molha o pincel em pigmento de brasa para escolher entre três rabiscos de ruína: um globo ardente que estoura em linha reta, um raio vertical erguido à distância contra quem já está abatido ou uma trilha de lava rachando o piso sob os pés.
-**Custo e limite:** A paleta só permite soltar uma pintura de desastre por vez; depois do traço, o pintor precisa girar o pulso e retomar o fôlego antes de misturar outro tema.
+**Efeito narrativo:** Hwei mergulha o pincel em tinta de brasa para escolher entre três rabiscos de estrago: uma bola quente que explode em linha reta, um raio caído de cima lá longe em quem já cambaleia ou uma trilha de lava abrindo o assoalho.
+**Custo e limite:** A prancha só deixa soltar uma pintura de fogo por vez; depois do traço, o pintor precisa virar o pulso e puxar ar antes de abrir outra cor.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Hwei#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-hwei-tema-serenidade — Tema: Serenidade (Hwei W)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: B · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com tintas azuis e prateadas, Hwei esboça amparo imediato: estende uma correnteza d'água veloz para impulsionar aliados, pinta um lago protetor que cobre os ombros do bando ou chama luzes flutuantes para reforçar seus próprios golpes e recuperar vigor.
-**Custo e limite:** As cores serenas mantêm a equipe de pé, mas dividem o mesmo desgaste criativo das pinceladas ofensivas; escolher conforto significa adiar a próxima agressão.
+**Efeito narrativo:** Com anil claro e prata, Hwei pinta alívio imediato: estica uma correnteza que empurra aliados depressa, fecha um lago manso que protege o ombro do bando ou chama luzinhas girando para reforçar seus golpes e puxar fôlego.
+**Custo e limite:** As cores calmas mantêm a turma inteira, mas gastam a mesma mão criativa dos traços de ataque; escolher cuidado adia o próximo golpe bravo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Hwei#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-hwei-tema-tormento — Tema: Tormento (Hwei E)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 3 · rank: B · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Em anil espesso e violeta, o artista projeta angústia em forma física: um semblante feroz que faz o primeiro alvo recuar às pressas, um olho pintado que vigia uma área e prende o passo de quem cruza ali ou mandíbulas de tinta que arrancam inimigos para o meio.
-**Custo e limite:** O olho espera um instante até despertar e o semblante bate no primeiro obstáculo à frente, premiando quem põe uma coluna ou escudo barato entre si e o pincel.
+**Efeito narrativo:** Em tinta escura e violeta, o artista dá corpo ao aperto: uma carranca que empurra o primeiro alvo em fuga, um olho desenhado que vigia o canto e prende quem passa ou mandíbulas de pigmento que puxam rivais para o meio.
+**Custo e limite:** O olho leva um respiro para abrir e a carranca para no primeiro escudo à frente, premiando quem bota poste ou tábua velha entre si e o pincel.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Hwei#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-hwei-desespero-vertiginoso — Desespero Vertiginoso (Hwei R)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 5 · rank: A · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Hwei arremessa um borrão vivo de óleo negro e púrpura que gruda no primeiro corpo e se expande em redemoinho crescente. A mancha afunda o ritmo de quem fica preso dentro dela até o quadro inteiro rebentar em estilhaços de tinta.
-**Custo e limite:** A gota inicial precisa acertar o alvo de frente; se escorregar pelo vazio ou bater em terreno morto, o desespero escorre sem agarrar ninguém, deixando Hwei exausto.
+**Efeito narrativo:** Hwei joga um borrão espesso de óleo roxo que cola no primeiro peito acertado e abre num redemoinho crescente. A mancha afunda o passo de quem fica preso dentro até o quadro todo quebrar em estilhaço de tinta.
+**Custo e limite:** A gota inicial precisa pegar carne de frente; se raspa no vento ou bate em chão vazio, a tinta escorre sem laçar ninguém e deixa Hwei sem gás.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Hwei#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-illaoi-profetisa-de-um-deus-anciao — Profetisa de um Deus Ancião (Illaoi P)
 `sistema: haki · escola: Culto de Nagakabouros · estágio: 1 · rank: B · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** De tempos em tempos, o chamado de Nagakabouros faz brotar um tentáculo espesso verde-água da parede, rocha ou amurada mais próxima de Illaoi. O braço espectral permanece enroscado aguardando o sinal da sacerdotisa para desabar sobre quem desafia o teste.
-**Custo e limite:** Os tentáculos nascem apenas em superfícies sólidas e tombam com dois trancos firmes; longe de paredões e cascos, o terreno aberto enfraquece bastante o culto dela.
+**Efeito narrativo:** De quando em quando, a voz antiga das marés faz brotar um braço espesso cor de espuma na rocha, parede ou amurada mais próxima de Illaoi. O tentáculo espera quieto pelo comando da sacerdotisa para descer sobre quem recusa a prova.
+**Custo e limite:** Só nasce grudado em superfície firme e desmonta com dois trancos bem dados; longe de paredões e cascos de navio, o campo aberto tira metade da força dela.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Illaoi#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-illaoi-golpe-de-tentaculo — Golpe de Tentáculo (Illaoi Q)
 `sistema: haki · escola: Culto de Nagakabouros · estágio: 2 · rank: A · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Illaoi ergue o ídolo de bronze e invoca um enorme tentáculo espectral que chicoteia para a frente numa faixa estreita, esmagando madeira e ossos. Enquanto ela sustenta a fé firme, toda pancada dos demais tentáculos ao redor também ganha mais peso.
-**Custo e limite:** O braço ergue devagar antes de descer em linha reta, permitindo que quem observa o ombro da sacerdotisa deslize para o lado antes da batida.
+**Efeito narrativo:** Illaoi ergue o ídolo de bronze e chama um braço grosso das ondas que chicoteia à frente numa faixa reta, moendo madeira e costela. Enquanto ela sustenta o fervor firme, cada pancada dos outros braços por perto também bate mais duro.
+**Custo e limite:** O tentáculo demora um instante para subir antes de descer reto, dando brecha para quem lê o ombro da sacerdotisa pular de lado a tempo.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Illaoi#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-illaoi-licao-dura — Lição Dura (Illaoi W)
 `sistema: haki · escola: Culto de Nagakabouros · estágio: 2 · rank: A · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A sacerdotisa dá um salto curto com o ídolo sobre a cabeça e arria o bronze contra o peito do inimigo escolhido. O estalo ressoa pelas paredes vizinhas e ordena que cada tentáculo próximo chicoteie ao mesmo tempo sobre a mesma vítima.
-**Custo e limite:** Fora do alcance curto das muralhas ou sem tentáculos armados por perto, a lição vira só uma pancada seca de ídolo com pouco retorno.
+**Efeito narrativo:** A sacerdotisa dá um pulo curto com o bronze alto e desce o ídolo direto no peito do rival escolhido. O estrondo corre pelas paredes vizinhas e manda cada braço armado por ali bater junto na mesma presa.
+**Custo e limite:** Fora do abraço das muralhas ou sem tentáculo já de pé, a pancada vira só batida seca de metal sem acompanhamento nenhum.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Illaoi#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-illaoi-teste-de-espirito — Teste de Espírito (Illaoi E)
 `sistema: haki · escola: Culto de Nagakabouros · estágio: 3 · rank: A · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um chicote dourado salta do ídolo, arranca o espírito do adversário para fora do corpo e o firma diante de Illaoi. Golpear o vulto faz a dor atravessar até a carne real; se o rival fugir longe ou o espírito se desfizer, paredes próximas passam a disparar tentáculos contra ele.
-**Custo e limite:** A corda espiritual para na primeira barreira viva à frente, e um oponente destemido que parta para cima da sacerdotisa encurta rápido a duração do teste.
+**Efeito narrativo:** Um laço dourado dispara do ídolo, arranca o eco espiritual do alvo para fora do corpo e o segura diante de Illaoi. Bater nesse vulto leva a dor até a carne de verdade; se a presa corre longe ou o eco arrebenta, toda parede próxima começa a chicotear atrás dela.
+**Custo e limite:** A corda para na primeira barreira viva na frente, e um briguento corajoso que parta direto na sacerdotisa encurta rápido a duração da prova.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Illaoi#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-illaoi-salto-de-fe — Salto de Fé (Illaoi R)
 `sistema: haki · escola: Culto de Nagakabouros · estágio: 5 · rank: S · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Illaoi salta alto e enterra o ídolo pesado no convés, partindo tábuas e fazendo brotar um tentáculo novo para cada inimigo atingido pelo tremor. Envolvida em fervor, suas línguas espectrais chicoteiam quase sem pausa e com uma rapidez cruel.
-**Custo e limite:** Os tentáculos não conseguem segui-la se o bando inimigo simplesmente recuar alguns passos e esperar a tormenta passar fora da roda de queda.
+**Efeito narrativo:** Illaoi sobe alto e crava o ídolo pesado no tabuado, rachando pranchas e puxando um tentáculo novo para cada inimigo pego no tremor. Cheia de ímpeto, as chicotadas descem quase sem intervalo e com força dobrada.
+**Custo e limite:** Os braços ficam presos no convés e não perseguem ninguém; basta o bando rival recuar uns passos largos para esperar a tempestade passar fora da roda.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Illaoi#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-irelia-fervor-ioniano — Fervor Ioniano (Irelia P)
 `sistema: reiatsu · escola: Dança das Lâminas · estágio: 1 · rank: B · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A cada manobra que raspa num oponente, outra lâmina prateada desperta e orbita mais depressa ao redor de Irelia. Quando o conjunto inteiro zune em harmonia dourada, os cortes saem num ritmo febril e atravessam carne e couro com fúria redobrada.
-**Custo e limite:** Manter as lâminas cantando exige contato constante na luta; um breve intervalo longe dos inimigos faz o brilho dourado apagar e esfria o embalo.
+**Efeito narrativo:** A cada manobra que arranha um adversário, outra lâmina prateada acorda e gira mais ligeiro em volta de Irelia. Quando o conjunto inteiro canta em tom dourado, os cortes voam num ritmo febril que abre couro e carne.
+**Custo e limite:** Segurar as pontas afiadas pede contato constante na briga; uma pausa pequena longe de alvo apaga o brilho dourado e derruba toda a embalação.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Irelia#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-irelia-surto-da-lamina — Surto da Lâmina (Irelia Q)
 `sistema: reiatsu · escola: Dança das Lâminas · estágio: 2 · rank: A · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Irelia desliza num piscar até o alvo, cravando um risco fino de aço que lhe devolve um sopro de vigor. Se o corte derruba a presa ou consome uma marca deixada por outra técnica, ela já gira os calcanhares pronta para saltar no próximo corpo.
-**Custo e limite:** Errar o ritmo e ficar presa sem alvo marcado nem corpo derrubado deixa a dançarina plantada no meio da formação inimiga sem rota de saída.
+**Efeito narrativo:** Irelia risca o ar num piscar até o alvo, cravando um talho limpo que lhe paga um gole de fôlego. Se derruba a presa ou consome a marca de outra manobra, já vira o calcanhar pronta para voar no próximo corpo.
+**Custo e limite:** Errar o compasso e pousar sem alvo marcado nem baixa feita deixa a guerreira plantada bem no meio da turma rival sem corda para voltar.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Irelia#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-irelia-danca-desafiadora — Dança Desafiadora (Irelia W)
 `sistema: reiatsu · escola: Dança das Lâminas · estágio: 2 · rank: A · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Irelia planta as solas no chão e trança as lâminas flutuantes num véu giratório que amortece golpes físicos vindos de qualquer lado. Ao soltar o fôlego, todas as pontas se projetam à frente num único rasgo horizontal cujo impacto cresce conforme o preparo.
-**Custo e limite:** Enquanto segura o véu, ela vira alvo imóvel e vulnerável a encantamentos e empurrões fortes que não perdem efeito contra o escudo de aço.
+**Efeito narrativo:** Irelia crava as solas e trança as lâminas num véu giratório que amortece golpes físicos de qualquer flanco. Ao soltar o ar, todas as pontas voam para frente num corte reto cuja força cresce conforme segurou o preparo.
+**Custo e limite:** Enquanto segura o véu ela vira estátua no chão, alvo fácil para magia e empurrão bruto que passam direto pela rede de aço.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Irelia#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-irelia-dueto-impecavel — Dueto Impecável (Irelia E)
 `sistema: reiatsu · escola: Dança das Lâminas · estágio: 3 · rank: A · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Duas agulhas de metal caem em pontos afastados do campo e se atraem num fio cortante que atravessa o espaço entre elas. Quem fica na costura perde o equilíbrio por um instante e recebe no peito a marca brilhante das lâminas.
-**Custo e limite:** A trajetória entre as duas pontas leva um compasso para fechar, dando tempo de rolar para o lado quando se repara no primeiro prego cravado na terra.
+**Efeito narrativo:** Dois pregos finos caem em pontos separados do tabuado e se puxam num fio cortante que atravessa todo o vão entre eles. Quem fica na linha perde o passo tonto e carrega no peito a marca acesa das lâminas.
+**Custo e limite:** A costura leva um compasso para fechar depois que a primeira ponta bate no piso, deixando tempo bom para rolar de lado.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Irelia#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-irelia-lamina-da-vanguarda — Lâmina da Vanguarda (Irelia R)
 `sistema: reiatsu · escola: Dança das Lâminas · estágio: 5 · rank: S · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Irelia despeja todo o enxame de aço à frente como uma muralha fina que estoura no primeiro encontro e se abre em jaula pontiaguda de lâminas cravadas no piso. Todos os atingidos levam a marca, e atravessar o cerco rasga a pele e amarra as pernas.
-**Custo e limite:** A jaula segura mais por intimidação que por pedra: lutadores pesados ainda conseguem revidar dentro do perímetro se a dançarina errar o primeiro mergulho.
+**Efeito narrativo:** Irelia atira o enxame inteiro de aço à frente feito muralha que arrebenta no primeiro encontro e se abre em cercado pontudo cravado no chão. Quem leva o choque ganha a marca, e cruzar as estacas rasga a pele e amarra a perna.
+**Custo e limite:** O cercado impõe respeito mais no susto do que na grossura: parrudo valente ainda briga ali dentro se a espadachim errar o primeiro mergulho.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Irelia#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ivern-amigo-da-floresta — Amigo da Floresta (Ivern P)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: C · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ivern jamais fere as feras da mata; em vez disso, traça um círculo verde suave em volta da toca e cede um pouco do próprio vigor para conversar com o bicho. Quando a espiral amadurece, ele devolve a criatura em paz e recolhe a oferenda do bosque.
-**Custo e limite:** Cada trato tira uma fatia real do fôlego de Ivern no início, exigindo cuidado com emboscadas enquanto ele se agacha sem pressa perto dos animais.
+**Efeito narrativo:** Ivern nunca ergue mão contra bicho da mata; risca um círculo verde suave em volta da toca e cede parte do próprio fôlego para conversar em paz com a fera. Quando o círculo amadurece, devolve o animal livre e colhe a lembrança do bosque.
+**Custo e limite:** Cada trato come um pedaço honesto da saúde de Ivern logo na largada, pedindo olho vivo contra emboscada enquanto ele fica abaixado ao lado dos bichos.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ivern#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ivern-encantador-de-raizes — Encantador de Raízes (Ivern Q)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O guardião lança uma raiz nodosinha em linha reta que se enrola nos tornozelos do primeiro rival. Aliados que decidam investir contra o alvo preso são puxados num embalo leve de cipó direto até a distância certa da pancada.
-**Custo e limite:** Qualquer bicho pequeno ou estaca na reta intercepta a raiz, e aliados impulsivos podem acabar arrastados demais se aceitarem o puxão numa emboscada.
+**Efeito narrativo:** O mateiro atira uma raiz torta em linha reta que se amarra nos tornozelos do primeiro oponente. Parceiro que quiser cair para cima do alvo preso é puxado num embalo macio de cipó até a distância exata da pancada.
+**Custo e limite:** Qualquer bicho solto ou estaca na reta engole a raiz antes do alvo, e aliado afoito pode parar dentro de armadilha se aceitar o puxão sem pensar.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ivern#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ivern-formacao-de-arbustos — Formação de Arbustos (Ivern W)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ivern toca o solo e ergue na hora uma moita alta de folhagem florida que esconde qualquer aliado lá dentro e clareia a visão por um instante ao redor. Escondido na copa ou perto dela, ele e os companheiros arremessam projéteis envoltos em seiva cortante.
-**Custo e limite:** O arbusto fica preso no mesmo canto e revela onde Ivern pretende preparar a cilada; basta alguém pisar dentro da folhagem para desmanchar o disfarce.
+**Efeito narrativo:** Ivern põe a mão no chão e brota na hora uma moita alta florida que esconde qualquer aliado ali dentro e abre a vista por um sopro ao redor. Escondido na copa ou encostado nela, ele e o bando jogam tiros cobertos de seiva cortante.
+**Custo e limite:** A moita não anda e entrega para o porto inteiro onde Ivern armou a espera; basta um rival entrar na folhagem para desmanchar a graça.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ivern#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ivern-semente-engatilhada — Semente Engatilhada (Ivern E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: B · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`

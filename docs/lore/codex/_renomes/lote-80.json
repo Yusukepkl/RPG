@@ -300,6 +300,106 @@
     "RUN-HAB-hecarim-espirito-do-pavor": {
       "nome": "Aro de Bafo Verde",
       "trocar": []
+    },
+    "RUN-HAB-hecarim-ataque-devastador": {
+      "nome": "Galope de Rachar Linha",
+      "trocar": []
+    },
+    "RUN-HAB-hecarim-massacre-das-sombras": {
+      "nome": "Estouro de Cavalaria Pálida",
+      "trocar": []
+    },
+    "RUN-HAB-heimerdinger-afinidade-hextec": {
+      "nome": "Passo de Oficina Firme",
+      "trocar": []
+    },
+    "RUN-HAB-heimerdinger-torre-evolutiva-h-28g": {
+      "nome": "Tripé de Latão Vigia",
+      "trocar": []
+    },
+    "RUN-HAB-heimerdinger-micro-misseis-hextec": {
+      "nome": "Leque de Foguetes Miúdos",
+      "trocar": []
+    },
+    "RUN-HAB-heimerdinger-granada-de-tempestade-de-eletrons-c": {
+      "nome": "Bola de Cobre Estalante",
+      "trocar": []
+    },
+    "RUN-HAB-heimerdinger-melhoria": {
+      "nome": "Chave de Alta Pressão",
+      "trocar": []
+    },
+    "RUN-HAB-hwei-assinatura-do-visionario": {
+      "nome": "Carimbo de Tinta Viva",
+      "trocar": []
+    },
+    "RUN-HAB-hwei-tema-desastre": {
+      "nome": "Prancha de Brasa e Rachadura",
+      "trocar": []
+    },
+    "RUN-HAB-hwei-tema-serenidade": {
+      "nome": "Prancha de Água Calma",
+      "trocar": []
+    },
+    "RUN-HAB-hwei-tema-tormento": {
+      "nome": "Prancha de Anil Pesado",
+      "trocar": []
+    },
+    "RUN-HAB-hwei-desespero-vertiginoso": {
+      "nome": "Borrão de Óleo Espiral",
+      "trocar": []
+    },
+    "RUN-HAB-illaoi-profetisa-de-um-deus-anciao": {
+      "nome": "Braços da Maré Alta",
+      "trocar": []
+    },
+    "RUN-HAB-illaoi-golpe-de-tentaculo": {
+      "nome": "Chicotada do Ídolo",
+      "trocar": []
+    },
+    "RUN-HAB-illaoi-licao-dura": {
+      "nome": "Batida de Chamar os Braços",
+      "trocar": []
+    },
+    "RUN-HAB-illaoi-teste-de-espirito": {
+      "nome": "Laço de Arrancar o Eco",
+      "trocar": []
+    },
+    "RUN-HAB-illaoi-salto-de-fe": {
+      "nome": "Tombamento da Correnteza",
+      "trocar": []
+    },
+    "RUN-HAB-irelia-fervor-ioniano": {
+      "nome": "Enxame de Pontas Prateadas",
+      "trocar": []
+    },
+    "RUN-HAB-irelia-surto-da-lamina": {
+      "nome": "Voo de Ferro em Cadeia",
+      "trocar": []
+    },
+    "RUN-HAB-irelia-danca-desafiadora": {
+      "nome": "Véu de Lâminas Retesadas",
+      "trocar": []
+    },
+    "RUN-HAB-irelia-dueto-impecavel": {
+      "nome": "Costura de Dois Pregos",
+      "trocar": []
+    },
+    "RUN-HAB-irelia-lamina-da-vanguarda": {
+      "nome": "Cercado de Estacas Finas",
+      "trocar": []
+    },
+    "RUN-HAB-ivern-amigo-da-floresta": {
+      "nome": "Trato de Casca e Toca",
+      "trocar": []
+    },
+    "RUN-HAB-ivern-encantador-de-raizes": {
+      "nome": "Cipó de Puxar Companheiro",
+      "trocar": []
+    },
+    "RUN-HAB-ivern-formacao-de-arbustos": {
+      "nome": "Moita de Folha Cortante",
+      "trocar": []
     }
   }
 }
