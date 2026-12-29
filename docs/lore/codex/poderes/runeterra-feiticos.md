@@ -138,7 +138,7 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 **Sistema base:** ferro_negro
 **Fonte:** criação do jogo
 
-## RUN-FEI-elixir-de-ferro — Trago de Casca Dura
+## RUN-FEI-elixir-de-ferro — Garrafada de Casco-Frio
 `original: sim · sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um gole espesso de casca fervida com limalha desce rasgando a garganta e deixa o couro do corpo duro feito casco encalhado. Pancada seca quica nas costelas com barulho oco de tábua molhada.
 **Custo e limite:** Engole-se de supetão, mas azeda o estômago e escorre junto com o suor quando a troca esfria. Repetir o trago em seguida entorpece a boca e trava o ombro na alvorada seguinte.
@@ -166,7 +166,7 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 **Sistema base:** ferro_negro
 **Fonte:** criação do jogo
 
-## RUN-FEI-catalisador-das-eras — Seixo de Fornalha Azul
+## RUN-FEI-catalisador-das-eras — Pião de Bronze e Sal
 `original: sim · sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Um seixo azul tirado de fornalha velha pulsa quente na luva, fecha corte rasgado no tronco e abre reserva extra de fôlego para travessia comprida. O cheiro de turfa lembra cozinha de porto longe dali.
 **Custo e limite:** Remenda corpo e antecipa descanso, mas não derruba um único inimigo parado na frente. Depois do uso, a pedra racha opaca e leva horas inteiras perto da brasa para voltar a aquecer.
@@ -425,7 +425,7 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 **Sistema base:** ferro_negro
 **Fonte:** criação do jogo
 
-## RUN-FEI-elixir-da-ira — Gota de Pimenta Rubra
+## RUN-FEI-elixir-da-ira — Tônico de Pimenta-de-Cais
 `original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Uma gota rubra e ardida cai debaixo da língua, sobe o calor direto às juntas e engorda o punho para uma pancada só de puro tranco. O dente range e o olho afina na direção da próxima queixada.
 **Custo e limite:** Passa tão rápido quanto o fôlego do próprio soco. Deixa azia na garganta e boca seca feito bucha de pólvora até o fim da travessia.
@@ -1258,7 +1258,7 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 **Sistema base:** mana
 **Fonte:** criação do jogo
 
-## RUN-FEI-desolacao-lunar — Nevoeiro de Chumbo
+## RUN-FEI-desolacao-lunar — Fumaça de Cachimbo Velho
 `original: sim · sistema: mana · escola: Ordem Solari · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
 **Efeito narrativo:** Uma bruma fria e prateada apaga encantos, bênçãos e proteções de dois rivais de uma só vez; se chamada depois que o sol se põe, ainda cola os calcanhares deles no chão.
 **Custo e limite:** Desce num segundo sem desvio simples, mas cobra caro na reserva de mana e se dissipa na virada do embate; de dia claro, os dois ainda conseguem puxar o escudo.

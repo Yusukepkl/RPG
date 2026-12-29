@@ -22,7 +22,7 @@ que já está em andamento no código central.
   como decidido depois do arco 1.
 - **O arco 5 tem resultado fixo, como o arco 1.** Acontece uma catástrofe de que o
   bando não tem culpa. A versão oficial culpa o bando. No clímax, o capitão faz um
-  ato real contra a Mesa Alta dos Sete Portos (a escolha é dele, o tipo de ato varia). Três
+  ato real contra o Governo Mundial (a escolha é dele, o tipo de ato varia). Três
   membros recebem recompensa de Supernova: o capitão, o braço direito e mais um.
 - **A armação é feita com a história real do jogador.** O conspirador não inventa
   provas do nada. Ele pega coisas que o bando fez de verdade nos arcos 3 e 4 e
@@ -178,7 +178,7 @@ acontecem sempre:
 |---|---|---|
 | C1 | A catástrofe acontece. O jogador pode reduzir o custo (salvar gente, tirar civis), mas não impede o evento. | Evento `CATASTROPHE_TRIGGERED` gravado e nó no grafo de causalidade. |
 | C2 | A versão oficial culpa o bando, com manchete máxima. | Manchete no `worldSim` com escopo global; entrada de propaganda no códex. |
-| C3 | No clímax, o capitão faz um ato real contra a Mesa Alta dos Sete Portos, escolhido por ele. | Ação do jogador com tag `ACT_AGAINST_WG`; vira a alcunha (seção 6.5). |
+| C3 | No clímax, o capitão faz um ato real contra o Governo Mundial, escolhido por ele. | Ação do jogador com tag `ACT_AGAINST_WG`; vira a alcunha (seção 6.5). |
 | C4 | Três membros recebem recompensa de Supernova: capitão, braço direito e o terceiro. | Recompensa de cada um acima do limiar (botão `SUPERNOVA_THRESHOLD`, padrão 100 milhões). |
 | C5 | O bando entra na Pior Geração. | `captainCanon.isSupernova = true` e o bando entra em `supernovaCrews` com os 3 nomes. |
 | C6 | As facções reagem. | Nível de caça da Marinha sobe (`pro50BountyResponseTier`); caçadores, portos e rivais mudam de postura. |

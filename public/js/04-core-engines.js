@@ -55,7 +55,7 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
   }
 
   // Autonomous evolution of the 20 advanced systems
-  // Agentes do Selo Sem Letra, bloqueios, mercado negro e guerra de território em advancedSystems são leitura do
+  // Polícia Secreta do Governo, bloqueios, mercado negro e guerra de território em advancedSystems são leitura do
   // mundo vivo (UVP_SLICES.installLiving, Pacote V). Contra-medidas e cartas de destino ainda giram aqui.
   if (state.advancedSystems && state.worldDay % 6 === 0) {
     const as = state.advancedSystems;

@@ -26,6 +26,7 @@
 ## CAN-BUGGY — Félix Palheta
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Carismático · estágio: 2 · rank: C · região: East Blue · coleção: NPC_BANK`
 **Papel:** Pirata fanfarrão de palanque que achaca vila pequena com bandeira espalhafatosa e tiro de festim.
+**Aparência:** Humano de baixa estatura e pele parda avermelhada, cabelo preto encaracolado, bigode fino encerado nas pontas e sobrancelhas arqueadas. Veste casaco mostarda e grená abarrotado de medalhas falsas de lata sobre camisa listrada, calça larga e botas de fivela gasta, batendo uma bengala de latão enfeitada sobre um caixote de madeira no cais pequeno.
 **Voz (lore nova):**
 Rank: C · Região: East Blue · Papel: Pirata fanfarrão de palanque que achaca vila pequena com bandeira espalhafatosa e tiro de festim.
 **Jeito:** Fala gritada, teatral e atropelada; puxa fama, tributo atrasado e qualquer olhar torto.
@@ -39,6 +40,7 @@ Rank: C · Região: East Blue · Papel: Pirata fanfarrão de palanque que achaca
 ## CAN-KURO — Osvaldo Pena
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Lutador · estágio: 0 · rank: C · região: East Blue · coleção: NPC_BANK`
 **Papel:** Ex-pirata disfarçado de caseiro de quinta, tramando golpe em casa rica.
+**Aparência:** Humano esguio de pele clara e postura ereta, cabelo grisalho penteado rente à cabeça, rosto estreito bem barbeado e olhar frio. Usa colete cinza-chumbo fechado sobre camisa branca passada, calça alinhada e luvas pretas de couro impecáveis, conferindo um relógio de parede num corredor silencioso de casa grande.
 **Voz (lore nova):**
 Rank: C · Região: East Blue · Papel: Ex-pirata disfarçado de caseiro de quinta, tramando golpe em casa rica.
 **Jeito:** Fala polida, rente e medida; sempre puxa horário de entrega, tapete limpo e ordem rígida.
@@ -52,6 +54,7 @@ Rank: C · Região: East Blue · Papel: Ex-pirata disfarçado de caseiro de quin
 ## CAN-DON-KRIEG — Baltazar Ferro
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 0 · rank: C · região: East Blue · coleção: NPC_BANK`
 **Papel:** Frota inchada, peito curto; entra em briga coberto de chapas de aço e truque sujo.
+**Aparência:** Humano corpulento de pele bronzeada, cabeça raspada, cicatriz rasa na bochecha esquerda e maxilar quadrado. Veste peitoral de aço rebitado sobre gibão acolchoado de lona escura, botas pesadas e cinto abarrotado de tubos de chumbo com luvas ferradas, diante de tábuas grossas e amarras de um porto ruidoso.
 **Voz (lore nova):**
 Rank: C · Região: East Blue · Papel: Frota inchada, peito curto; entra em briga coberto de chapas de aço e truque sujo.
 **Jeito:** Frases curtas, mandonas e secas; vive contando navio, chapa grossa e quem baixa a cabeça.
@@ -65,6 +68,7 @@ Rank: C · Região: East Blue · Papel: Frota inchada, peito curto; entra em bri
 ## CAN-ARLONG — Ramiro Salema
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 0 · rank: B · região: East Blue · coleção: NPC_BANK`
 **Papel:** Homem-peixe vindo da Ilha dos Homens-Peixe; cobra pedágio pesado numa ilha do East Blue.
+**Aparência:** Coralino alto de tronco largo e pele azul-esverdeada escamada, fendas de guelra junto ao pescoço, dentes serrilhados à mostra e pequenas cracas incrustadas nos antebraços grossos. Usa colete aberto de brim alcatroado sobre calça pesada presa por corda de sisal, raspando o braço com calma ao lado de um posto de pedágio junto ao mar agitado.
 **Voz (lore nova):**
 Rank: B · Região: East Blue (topo) · Papel: Homem-peixe vindo da Ilha dos Homens-Peixe; cobra pedágio pesado numa ilha do East Blue.
 **Jeito:** Fala arrastada com riso pelo nariz; puxa tributo, braço forte e o que cada vila deve.
@@ -78,6 +82,7 @@ Rank: B · Região: East Blue (topo) · Papel: Homem-peixe vindo da Ilha dos Hom
 ## CAN-TASHIGI — Berenice Lacerda
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Espadachim · estágio: 1 · rank: C · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Sargento naval que caça lâminas famosas das mãos de piratas.
+**Aparência:** Humana de porte médio e pele oliva clara, cabelo castanho preso em coque baixo firme, sobrancelhas atentas e óculos redondos de latão pendurados no colarinho. Veste túnica naval azul-escura com botões simples e cinto de couro segurando uma espada de bainha lisa, apertando um caderno surrado sob o braço num pátio de vistoria de doca.
 **Voz (lore nova):**
 Rank: C · Região: Grand Line (entrada) · Papel: Sargento naval que caça lâminas famosas das mãos de piratas.
 **Jeito:** Fala rápida e empolgada que se atropela no fim; puxa têmpera de aço, bainha boa e regra.
@@ -91,6 +96,7 @@ Rank: C · Região: Grand Line (entrada) · Papel: Sargento naval que caça lâm
 ## CAN-SMOKER — Álvaro Trindade
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 3 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Caçador de piratas da Marinha estacionado na boca da Grand Line.
+**Aparência:** Humano alto de ombros largos e pele curtida, cabelo grisalho curto e desalinhado, barba por fazer e vincos fundos em volta dos olhos claros. Usa casacão naval cinza-azulado desabotoado no peito, botas gastas e um bastão com ponteira de ferro apoiado na madeira enquanto masca um palito seco junto a um paredão de pedra respingado de espuma.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Caçador de piratas da Marinha estacionado na boca da Grand Line.
 **Jeito:** Frases curtas, grossas e sem enfeite; puxa lei própria e pé atrás com ordem de cima.
@@ -104,6 +110,7 @@ Rank: A · Região: Grand Line · Papel: Caçador de piratas da Marinha estacion
 ## CAN-CROCODILE — Severino Maltez
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Corsário do governo que compra dívidas inteiras para engolir um arquipélago seco.
+**Aparência:** Humano magro e altivo de pele queimada de sol seco, cabelo castanho-escuro penteado pra trás com fios prateados nas têmporas e queixo fino. Veste terno de linho ocre bem passado sobre colete marrom e botas baixas de camurça, girando uma moeda de cobre dentro de uma caneca vazia sob arcos caiados de uma praça poeirenta.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Corsário do governo que manobra por um arquipélago seco.
 **Jeito:** Frases secas, lentas e calculadas; mede gente pelo que deve, nunca pelo que promete.
@@ -117,6 +124,7 @@ Rank: S · Região: Grand Line · Papel: Corsário do governo que manobra por um
 ## CAN-ENEL — Teobaldo Cordeiro
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Carismático · estágio: 4 · rank: S · região: Ilhas do Céu · coleção: NPC_BANK`
 **Papel:** Autoproclamado senhor de uma ilha alta das nuvens que escuta cada sussurro pelo ar.
+**Aparência:** Alado de Barlavento esguio de pele muito clara, trança loira comprida caída sobre o ombro e par de asas cinza-prata dobradas com cuidado nas costas. Usa túnica solta azul-índigo presa por fivela simples, sandálias trançadas e dois anéis grossos de latão nos dedos, parado numa passarela branca sobre bancos densos de nuvem.
 **Voz (lore nova):**
 Rank: S · Região: Ilhas do Céu · Papel: Se proclama dono de uma ilha das nuvens e escuta tudo o que corre no ar.
 **Jeito:** Fala mansa, arrastada e cheia de tédio; trata trovão e castigo como parte da rotina.
@@ -130,6 +138,7 @@ Rank: S · Região: Ilhas do Céu · Papel: Se proclama dono de uma ilha das nuv
 ## CAN-JINBE — Damião Sarmento
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Timoneiro/Piloto de Tempestade · estágio: 4 · rank: A · região: Ilha dos Homens-Peixe · coleção: NPC_BANK`
 **Papel:** Veterano das lutas de maré e homem-peixe respeitado dos dois lados da grande barreira de pedra.
+**Aparência:** Coralino corpulento de peito em barril e pele cinza-azulada marcada por riscos antigos de coral, barba grisalha curta e guelras largas sob o maxilar firme. Veste jaqueta grossa azul-petróleo de mangas amplas amarrada com cordão trançado e calça dobrada na canela, apoiando as mãos largas na cintura junto a um leme maciço de carvalho.
 **Voz (lore nova):**
 Rank: A · Região: Ilha dos Homens-Peixe · Papel: Mestre das correntes entre os homens-peixe, respeitado nos dois lados da barreira.
 **Jeito:** Fala grave, calma e sem rodeio; lembra dívida antiga, correnteza e gente sem abrigo.
@@ -143,6 +152,7 @@ Rank: A · Região: Ilha dos Homens-Peixe · Papel: Mestre das correntes entre o
 ## CAN-BARTHOLOMEW-KUMA — Hermínio Galvão
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Homem enorme e calado que cumpre ordens do governo por razões que ninguém arranca dele.
+**Aparência:** Gigante das Correntes calado de ossatura imensa e pele parda clara, cabelo castanho bem curto, olhos serenos e feições largas sem sorriso. Veste sobretudo espesso de lã marrom abotoado até a gola, calça escura reforçada e botas de sola grossa, com um barbante encerado enrolado no pulso grosso sob a sombra parada de um mastro alto.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Gigante silencioso preso a ordens do governo por um pacto que ninguém conhece.
 **Jeito:** Pouquíssimas palavras em tom baixo; pergunta sempre pra onde a pessoa iria se pudesse sumir.
@@ -156,6 +166,7 @@ Rank: S · Região: Grand Line · Papel: Gigante silencioso preso a ordens do go
 ## CAN-TRAFALGAR-LAW — Lúcio Alencar
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Médico pirata de fala fria que não dá um passo sem mapa de fuga e plano de prazo curto.
+**Aparência:** Humano alto e magro de pele oliva clara, barba rala aparada, olhos atentos com olheiras leves e cabelo preto sob gorro de tricô escuro. Usa casaco comprido cor de carvão com bolsos internos pra ataduras e calça escura ajustada, limpando um bisturi de cabo de osso num pano dobrado diante de uma mesa de mapas enrolados.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Cirurgião pirata frio que só navega com plano longo e saída reserva.
 **Jeito:** Frases enxutas, irônicas e clínicas; corta conversa mole e exige papel passado na aliança.
@@ -169,6 +180,7 @@ Rank: S · Região: Grand Line · Papel: Cirurgião pirata frio que só navega c
 ## CAN-EUSTASS-KID — Cássio Ventura
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Capitão esquentado que junta sucata magnética no ar e compra briga em cada porto.
+**Aparência:** Humano forte de pele castigada pelo vento, cabelo ruivo-escuro desalinhado amarrado numa tira de pano, sobrancelhas grossas e antebraços riscados por cicatrizes de oficina. Veste colete de couro manchado de ferrugem sobre camisa cinza surrada e botas com biqueira de ferro, parado junto a um monte de correntes velhas num trapiche de sucata.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Capitão briguento que dobra ferro e sucata contra quem cruzar a proa.
 **Jeito:** Voz áspera, provocadora e rindo seco; testa a firmeza dos outros pelo barulho do ferro.
@@ -182,6 +194,7 @@ Rank: S · Região: Grand Line · Papel: Capitão briguento que dobra ferro e su
 ## CAN-MARCO — Gilmar Nogueira
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Médico/Curandeiro Arcano · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Médico de uma ilha isolada do Novo Mundo que fecha feridas usando uma chama clara e teimosa.
+**Aparência:** Humano de porte médio e ombros relaxados, pele clara marcada de sardas, cabelo castanho-arenoso bagunçado, barba de poucos dias e olhar cansado mas franco. Usa camisa de algodão cru com mangas arregaçadas, avental dobrado na cintura e bolsa de ervas secas, empurrando a porta de madeira de um pequeno ambulatório batido pelo vento.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Médico de uma ilha no Novo Mundo cuja chama pálida fecha cortes em segundos.
 **Jeito:** Tom tranquilo, cansado e prático; fala de descanso, bandagem limpa e memória velha.
@@ -195,6 +208,7 @@ Rank: SS · Região: Novo Mundo · Papel: Médico de uma ilha no Novo Mundo cuja
 ## CAN-DRACULE-MIHAWK — Dante Vasconcelos
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Espadachim · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Espadachim solitário tido como o mais fino do mar; mora entre ruínas úmidas longe das rotas.
+**Aparência:** Humano alto e esguio de pele clara, cabelo preto liso caído atrás das orelhas, barba grisalha bem aparada e olhos escuros imóveis. Veste casaco comprido de lã preta com fechos de osso sobre camisa cinza seca e botas altas, segurando uma bainha gasta salpicada de sal e cartas náuticas diante de paredes partidas frente ao mar frio.
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: O maior espadachim deste oceano; vive isolado num castelo de pedra partida.
 **Jeito:** Frases curtas, educadas e afiadas; fala pouco e mede cada gesto alheio pelo equilíbrio.
@@ -208,6 +222,7 @@ Rank: SSS · Região: Novo Mundo · Papel: O maior espadachim deste oceano; vive
 ## CAN-MONKEY-D-GARP — Aníbal Fagundes
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Vice-almirante veterano que vive recusando cadeira alta na capital naval.
+**Aparência:** Humano largo e musculoso de pele curtida pelo sol, cabelo grisalho espesso e curto, maxilar quadrado e nós dos dedos cheios de calos antigos. Usa jaqueta naval azul-escura de colarinho aberto com punhos marcados de sal seco e calça simples presa por cinto largo, fincado firme ao lado de cabeços grossos de amarração num molhe ventoso.
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo (QG da Marinha) · Papel: Vice-almirante teimoso que foge de promoção para ficar no mar.
 **Jeito:** Voz estrondosa, franca e cheia de risada curta; mistura reclamação de escritório com bronca de treino.
@@ -220,6 +235,7 @@ Rank: SSS · Região: Novo Mundo (QG da Marinha) · Papel: Vice-almirante teimos
 
 ## CAN-SHANKS — Rafael Monteiro
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
+**Aparência:** Humano de porte médio e corpo ágil, pele bronzeada de sal, cabelo castanho-ruivo curto com franja solta no vento e cantos dos olhos vincados de riso. Veste camisa folgada de linho gasto sob jaqueta curta de lona marrom e botas baixas, erguendo uma garrafa escura ao lado de um banco vazio numa taverna aberta para o trapiche.
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Grande capitão do Novo Mundo que segura a mão antes da guerra estourar.
 **Jeito:** Fala mansa, leve e boa de rir, até o ar esfriar no meio da frase; preza amigo e paz no mar.
@@ -233,6 +249,7 @@ Rank: SSS · Região: Novo Mundo · Papel: Grande capitão do Novo Mundo que seg
 ## CAN-MONKEY-D-LUFFY — Mateus Fagundes
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Carismático · estágio: 1 · rank: D · região: East Blue · coleção: NPC_BANK`
 **Papel:** Jovem de corpo elástico que junta o próprio bando e mira o posto mais livre do mar.
+**Aparência:** Humano jovem e magro de pele morena clara, cabelo preto rebelde, nariz largo e olhos castanhos vivos sempre virados pro horizonte. Usa colete remendado de lona ocre sobre camisa aberta de algodão, calça escura dobrada até a canela e sandálias de corda, apoiado na amurada de carvalho sentindo a brisa do canal aberto.
 **Voz (lore nova):**
 Rank: D · Região: East Blue (vila de moinhos) · Papel: Ergue o próprio bando do Chapéu de Palha (neutro com o capitão).
 **Jeito:** Frases diretas e apressadas; só para pra ouvir quando cheira comida ou história de ilha.
@@ -246,6 +263,7 @@ Rank: D · Região: East Blue (vila de moinhos) · Papel: Ergue o próprio bando
 ## CAN-RORONOA-ZORO — Tobias Caldas
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Espadachim · estágio: 0 · rank: C · região: East Blue · coleção: NPC_BANK`
 **Papel:** Espadachim de três lâminas detido numa guarnição da Marinha no East Blue.
+**Aparência:** Humano compacto e musculoso de pele parda clara, cabelo castanho-escuro bem aparado, sobrancelha fechada e braços calejados. Veste túnica cinza sem mangas atada com faixa larga de cânhamo onde se prendem três bainhas de madeira escura, apoiando o calcanhar numa caixa de provisões junto ao muro caiado de um pátio naval.
 **Voz (lore nova):**
 Rank: C · Região: East Blue (base da Marinha, preso) · Papel: Espadachim de três lâminas do Chapéu de Palha (neutro).
 **Jeito:** Frases curtas, secas e diretas; fala de peso de ferro, cochilo e cerveja.
@@ -259,6 +277,7 @@ Rank: C · Região: East Blue (base da Marinha, preso) · Papel: Espadachim de t
 ## CAN-NAMI — Lúcia Ribeiro
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Navegador/Meteorologista · estágio: 0 · rank: D · região: East Blue · coleção: NPC_BANK`
 **Papel:** Navegadora astuta e mão-leve que junta moeda para comprar a liberdade da própria vila.
+**Aparência:** Humana esguia de pele clara sardenta, cabelo castanho-claro ondulado preso por faixa de tecido, olhos verdes rápidos e jeito alerta. Veste blusa branca de manga dobrada sob colete de brim cheio de bolsos para instrumentos e calça de lona, mordendo a ponta de um lápis de carvão sobre uma carta dobrada numa bancada de madeira junto ao porto.
 **Voz (lore nova):**
 Rank: D · Região: East Blue (ilha dominada por Ramiro Salema) · Papel: Navegadora do Chapéu de Palha (neutra).
 **Jeito:** Rápida, direta e boa de conta; cobra cada palpite bom sobre chuva e vento.
@@ -272,6 +291,7 @@ Rank: D · Região: East Blue (ilha dominada por Ramiro Salema) · Papel: Navega
 ## CAN-USOPP — Bartolomeu Teles
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Atirador · estágio: 0 · rank: E · região: East Blue · coleção: NPC_BANK`
 **Papel:** Atirador mentiroso de mão boa pra invento que tenta não tremer na hora do tiro.
+**Aparência:** Humano comprido e magro de pele negra, cabelo crespo curto, sobrancelhas muito expressivas e sorriso nervoso de lado. Veste camisa marrom de trabalho com mangas presas, calça simples e bolsa de couro cruzada no peito cheia de cordame fino e bolinhas de chumbo, espiando atrás de barris empilhados num cais calmo.
 **Voz (lore nova):**
 Rank: E · Região: East Blue (vila de Syrup) · Papel: Atirador e inventor do Chapéu de Palha (neutro).
 **Jeito:** Exagera números e feitos sem piscar, mas olha cada nó de corda com cuidado real.
@@ -285,6 +305,7 @@ Rank: E · Região: East Blue (vila de Syrup) · Papel: Atirador e inventor do C
 ## CAN-SANJI — Gael Resende
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Cozinheiro/Combatente · estágio: 0 · rank: C · região: East Blue · coleção: NPC_BANK`
 **Papel:** Cozinheiro que briga só com os pés e não deixa prato voltar frio nem barriga vazia.
+**Aparência:** Humano esguio de pele clara, cabelo castanho liso repartido ao lado longe dos olhos, queixo limpo e postura firme. Usa camisa branca de cozinheiro arregaçada, calça escura bem cortada e pano de prato amarrado na cintura, provando um caldo quente direto da concha de pau perto de panelas de cobre fumegando numa cozinha de bordo.
 **Voz (lore nova):**
 Rank: C · Região: East Blue (restaurante flutuante) · Papel: Cozinheiro e combatente do Chapéu de Palha (neutro).
 **Jeito:** Ágil, educado na mesa e seco fora dela; fala de sal, faca afiada e respeito ao alimento.
@@ -298,6 +319,7 @@ Rank: C · Região: East Blue (restaurante flutuante) · Papel: Cozinheiro e com
 ## CAN-TONY-TONY-CHOPPER — Guto Esteves
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Médico/Boticário · estágio: 1 · rank: D · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Cervo-anão que comeu uma fruta estranha e aprendeu boticaria numa ilha coberta de neve.
+**Aparência:** Cervo-anão pequeno e robusto coberto de pelagem grossa marrom-avermelhada, galhadas curtas sem enfeite, focinho escuro atento e olhos castanhos rápidos. Veste casaco curto de lã cinza com capuz ajustado ao dorso e leva uma maleta de folha-de-flandres recheada de raízes secas sobre os degraus nevados de uma cabana de porto.
 **Voz (lore nova):**
 Rank: D · Região: Grand Line (ilha de inverno) · Papel: Médico do Chapéu de Palha (neutro).
 **Jeito:** Fala rápido quando fica sem jeito e firma a voz na hora de lavar um corte.
@@ -311,6 +333,7 @@ Rank: D · Região: Grand Line (ilha de inverno) · Papel: Médico do Chapéu de
 ## CAN-NICO-ROBIN — Amália Silveira
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Especialista/Arqueólogo · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Arqueóloga perseguida por saber ler tábuas de pedra que o governo manda enterrar.
+**Aparência:** Humana alta e serena de pele clara oliva, cabelo preto comprido caído em trança solta sobre as costas e olhos escuros atentos. Usa casaco azul-ardósia de gola alta sobre saia comprida de linho cru e bolsa de lona pra papel de decalque, tocando com o polegar uma pedra talhada gasta diante de ruínas cobertas de salitre.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line (a serviço de Severino Maltez) · Papel: Arqueóloga do Chapéu de Palha (neutra).
 **Jeito:** Calma, polida e direta; encaixa observações secas sobre ruínas e naufrágios no meio da prosa.
@@ -324,6 +347,7 @@ Rank: B · Região: Grand Line (a serviço de Severino Maltez) · Papel: Arqueó
 ## CAN-FRANKY — Breno Cavalcante
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Carpinteiro Naval/Mestre de Casco · estágio: 0 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Carpinteiro naval com peças de metal no corpo, criado entre os grandes estaleiros.
+**Aparência:** Humano de peito largo e pele curtida, cabelo castanho-escuro curto com marca de óleo na testa e queixo quadrado. Veste avental grosso de lona sobre camiseta canelada e calça reforçada, exibindo juntas de latão e placas de ferro rebitadas nos antebraços e punhos enquanto bate uma chave inglesa nas tábuas de um estaleiro iluminado.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line (cidade de estaleiros) · Papel: Carpinteiro naval do Chapéu de Palha (neutro).
 **Jeito:** Fala alto, entusiasmado e franco; repara em caverna, prego e calafeto antes de olhar pro rosto.
@@ -337,6 +361,7 @@ Rank: B · Região: Grand Line (cidade de estaleiros) · Papel: Carpinteiro nava
 ## CAN-BROOK — Valério Figueiredo
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Músico/Bardo de Guerra · estágio: 2 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Músico e espadachim de ossos secos que tocou sozinho num barco à deriva na neblina.
+**Aparência:** Humano de ossos secos e estatura muito alta, crânio marfim com ralos fios brancos arrepiados e tiras de couro atadas firme em volta dos pulsos ossudos. Usa colete listrado de pescador remendado sobre camisa de lã gasta, capa curta cinzenta e sabre fino no quadril, passando resina nas cordas de um bandolim gasto perto de uma amarra na neblina.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line (navio fantasma na névoa) · Papel: Músico e espadachim do Chapéu de Palha (neutro).
 **Jeito:** Cortês, leve e cheio de ritmo; puxa cantiga velha de porto e gracejo seco.
@@ -350,31 +375,37 @@ Rank: B · Região: Grand Line (navio fantasma na névoa) · Papel: Músico e es
 ## NPC-001 — Dário Mendonça
 `cultura: Corsários (One Piece) · tipo: civil · estágio: 0 · região: East Blue · local: LOC-001 · coleção: NPC_BANK`
 **Papel:** Comerciante de sal e conservas de Sal-Frio.
+**Aparência:** Humano baixote e largo de pele vermelha de sol, bigode espesso já grisalho nas pontas e mãos ressecadas pela salmoura. Usa camisa de algodão amarelada com avental de pano cru, calça grossa dobrada e tamancos de madeira, apoiando uma balança de latão sobre barricas empilhadas num armazém junto ao cais de Sal-Frio.
 <!-- dados: {"_col":"NPC_BANK","_ord":162,"id":"NPC-001","name":"Dário Mendonça","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"comerciante de conservas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":"LOC-001","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","East Blue"]} -->
 
 ## NPC-004 — Marisa Corrêa
 `cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Espadachim · estágio: 2 · rank: C · região: East Blue · local: LOC-001 · coleção: NPC_BANK`
 **Papel:** Tenente da Marinha em Sal-Frio; Haki de Observação começando.
+**Aparência:** Humana esguia e firme de pele negra retinta, cabelo crespo curto bem aparado, maxilar sério e cicatriz fina na sobrancelha direita. Veste farda branca e azul de tenente naval abotoada até o pescoço, cinto com sabre de aço polido e botas engraxadas, observando o movimento do porto sobre uma murada úmida.
 <!-- dados: {"_col":"NPC_BANK","_ord":165,"id":"NPC-004","name":"Marisa Corrêa","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":2,"rank":"C","regionBase":"East Blue","locId":"LOC-001","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","marinha"]} -->
 
 ## NPC-010 — Tomás Nogueira
 `cultura: Corsários (One Piece) · tipo: civil · estágio: 0 · região: Grand Line · local: LOC-005 · coleção: NPC_BANK`
 **Papel:** Cartógrafo renegado de mapas verdadeiros.
+**Aparência:** Humano curvado de meia-idade e pele pálida, barba rala despenteada, óculos de aro torto na ponta do nariz e dedos manchados de nanquim preto. Usa casaco pardo largo cheio de bolsos costurados, cachecol puído e tubo de couro nas costas, desenrolando um mapa úmido sobre uma mesa baixa à luz de vela.
 <!-- dados: {"_col":"NPC_BANK","_ord":171,"id":"NPC-010","name":"Tomás Nogueira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"cartógrafo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-005","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","Grand Line"]} -->
 
 ## CHAR-001 — Caio Valença
 `cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
 **Papel:** Capitão rival em ascensão que cresce junto com o jogador.
+**Aparência:** Humano jovem de ombros fortes e pele morena queimada, cabelo castanho ondulado preso atrás da orelha, queixo erguido e sorriso comedido. Veste jaqueta azul-marinho curta com gola reforçada, camisa cinza por baixo e cinto largo com luneta de latão, apoiando uma bota na amurada sob vento fresco do fim da tarde.
 <!-- dados: {"_col":"NPC_BANK","_ord":176,"id":"CHAR-001","name":"Caio Valença","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","capitao"]} -->
 
 ## ANT-01 — Comodoro Artur Vilela
 `cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Ameaça política da Marinha; a força dele é o cargo.
+**Aparência:** Humano alto de pele clara e postura calculada, cabelos grisalhos alinhados com brilhantina, rosto estreito sem barba e olhos secos. Veste farda impecável azul-escura com galões dourados de comodoro, luvas alvas e pasta grossa de documentos lacrados, parado em frente a um gabinete de pedra com janelas voltadas ao mar.
 <!-- dados: {"_col":"NPC_BANK","_ord":178,"id":"ANT-01","name":"Comodoro Artur Vilela","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":true,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao","marinha"]} -->
 
 ## ORIG-VESPERA — Capitã Vespera
 `cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 2 · rank: C · região: East Blue · coleção: NPC_BANK`
 **Papel:** Capitã dos Corsários da Névoa Maldita; rival em potencial nos Blues.
+**Aparência:** Humana ágil de estatura mediana e pele parda clara, cabelo preto liso cortado na altura do queixo, olhar direto e cicatriz curta no pulso esquerdo. Usa casaco curto verde-escuro com botões de ferro, lenço cinza no pescoço e botas de cano médio, segurando um florete fino num trapiche tomado por neblina baixa.
 <!-- dados: {"_col":"NPC_BANK","_ord":184,"id":"ORIG-VESPERA","name":"Capitã Vespera","aliases":["Capitã Vespera (original)"],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":2,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","capitao"]} -->
 
 ## pessoa-ademar-pacheco — Ademar Pacheco
@@ -389,6 +420,7 @@ ID: a definir; 67 anos; Carpinteiro de botes; Enseada da Bruma Serena (East Blue
 - "Madeira não mente, capitão: se estala seca assim, apodreceu faz meses."
 - "Segura essa plaina direito ou o casco sai torto igual nariz de pirata."
 **Papel:** Carpinteiro de botes; quer passar a oficina à neta.
+**Aparência:** Humano idoso de braços secos mas firmes, pele bronzeada cheia de rugas, cabelo branco ralo sob boina gasta de pano e óculos baixos presos por cordão. Veste camisa cinza de trabalho arregaçada, avental de couro manchado de breu e calça encardida, ajeitando uma plaina de madeira junto ao casco virado na oficina.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":0,"id":"PESSOA-ADEMAR-PACHECO","name":"Ademar Pacheco","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"carpinteiro de botes","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Enseada da Bruma Serena","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":67,"ageGroup":"idoso","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-dora-barreto — Dora Barreto
@@ -403,6 +435,7 @@ ID: a definir; 41 anos; Timoneira de barcaça civil; Ilha de Sal-Frio (East Blue
 - "Sobe essa carga logo que a maré não espera discurso de ninguém."
 - "Sal paga o pão, mas é olho na espuma que traz o barco inteiro."
 **Papel:** Timoneira de barcaça civil; quer comprar vela nova de linho.
+**Aparência:** Humana robusta de meia-idade e pele morena curtida de vento, cabelo castanho crespo amarrado com lenço escuro e nós de sorte no pulso direito. Veste jaqueta curta impermeável amarela desbotada sobre camisa simples de algodão, calça dobrada e botas gastas, encostada no leme de madeira entre sacos claros de sal.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":1,"id":"PESSOA-DORA-BARRETO","name":"Dora Barreto","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"timoneira de barcaça civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":"LOC-001","place":"Ilha de Sal-Frio","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":41,"ageGroup":"adulto","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-nestor-motta — Nestor Motta
@@ -417,6 +450,7 @@ ID: a definir; 10 anos; Ajudante de pomar e cais; Vila do Laranjal (East Blue); 
 - "Meu barquinho já passou daquela boia vermelha sem virar nenhuma vez!"
 - "Se achar um botão dourado no convés, troca por duas laranjas bem doces?"
 **Papel:** Ajudante de pomar e cais; quer montar jangada firme.
+**Aparência:** Humano menino de porte miúdo e pele clara queimada de sol, cabelo castanho arrepiado, joelhos ralados e sorriso banguela alegre. Veste camiseta larga de algodão bege, bermuda azul de brim coberta e sandálias de tira simples, mais chapéu velho grande demais, segurando um barquinho de casca de laranja perto do canal calmo.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":2,"id":"PESSOA-NESTOR-MOTTA","name":"Nestor Motta","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de pomar e cais","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Vila do Laranjal","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-ligia-rezende — Lígia Rezende
@@ -431,6 +465,7 @@ ID: a definir; 34 anos; Revestidora de bolhas; Bolha dos Revestidores de Fundo (
 - "Não encosta espada quente nessa bolha ou você sobe nadando."
 - "Resina boa canta baixo quando seca. Se não ouvir nada, não zarpa."
 **Papel:** Revestidora de bolhas; quer dominar bolha para correntes fundas.
+**Aparência:** Humana firme de ombros largos e pele parda clara, cabelo preto ondulado preso em coque alto com presilha de coral e manchas translúcidas de resina nos dedos. Usa camisa leve de manga dobrada sob macacão impermeável azul-escuro e avental brilhante, segurando um canudo largo de cobre perto de tanques claros dentro da bolha úmida.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":3,"id":"PESSOA-LIGIA-REZENDE","name":"Lígia Rezende","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"revestidora de bolhas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Ilha dos Homens-Peixe","locId":null,"place":"Bolha dos Revestidores de Fundo","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":34,"ageGroup":"adulto","common":true,"tags":["civil","Ilha dos Homens-Peixe"]} -->
 
 ## pessoa-plinio-peixoto — Plínio Peixoto
@@ -445,6 +480,7 @@ ID: a definir; 72 anos; Consertador de Dials; Ilha-Cais do Balão de Seda (Ilhas
 - "Essa concha está rouca porque você guardou molhada."
 - "A água lá de baixo faz mesmo barulho de trovão quando bate na pedra?"
 **Papel:** Consertador de Dials; quer conhecer o Mar Azul antes de morrer.
+**Aparência:** Alado de Barlavento idoso e curvado de pele muito clara enrugada, barba branca curta, pequenas asas brancas gastas recolhidas nas costas e olhos claros brandos. Veste bata creme de tecido macio com bolsos cheios de paninhos e sandálias de corda, inclinado sobre uma varanda ensolarada testando conchas espiraladas junto ao ouvido.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":4,"id":"PESSOA-PLINIO-PEIXOTO","name":"Plínio Peixoto","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"consertador de Dials","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Ilhas do Céu","locId":null,"place":"Ilha-Cais do Balão de Seda","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":72,"ageGroup":"idoso","common":true,"tags":["civil","Ilhas do Céu"]} -->
 
 ## pessoa-cassia-coutinho — Cássia Coutinho
@@ -459,6 +495,7 @@ ID: a definir; 15 anos; Costureira de velas; Enseada da Bruma Serena (East Blue)
 - "Se a vela abriu na costura e não no pano, quem remendou era preguiçoso."
 - "Meu avô acha que só seguro agulha, mas ainda desenho um navio inteiro!"
 **Papel:** Costureira de velas; quer desenhar velas para a Grand Line.
+**Aparência:** Humana adolescente de estatura média e pele parda clara, cabelo preto cacheado preso com fita azul e expressão concentrada. Veste blusa comum branca de manga dobrada, jardineira comprida de lona bege com bolso para tesoura e carretel encerado, e sapatos fechados simples, sentada junto a lonas estendidas no píer arejado.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":5,"id":"PESSOA-CASSIA-COUTINHO","name":"Cássia Coutinho","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"costureira de velas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Enseada da Bruma Serena","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-dirceu-salgado — Dirceu Salgado
@@ -473,6 +510,7 @@ ID: a definir; 29 anos; Vigia de doca; Cidade das Águas e dos Estaleiros (Grand
 - "Seu marinheiro disse que não traz pólvora, mas o pulso dele disparou."
 - "A maré aqui sobe sem aviso. Amarre duplo ou amanheça sem casco."
 **Papel:** Vigia de doca; quer comprar casa longe da água alta.
+**Aparência:** Humano magro e alerta de pele negra clara, cabelo bem curto, barba aparada e postura serena de quem não pisca à toa. Usa capa curta cinzenta contra borrifo sobre suéter de lã escura, calça grossa e botas de sola baixa, carregando uma lanterna fechada e uma caneca de estanho à beira de um canal de pedra.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":6,"id":"PESSOA-DIRCEU-SALGADO","name":"Dirceu Salgado","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vigia de doca","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":1,"rank":"B","gift":"sente quem chega antes de a porta abrir","regionBase":"Grand Line","locId":null,"place":"Cidade das Águas e dos Estaleiros","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":29,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-ivete-borges — Ivete Borges
@@ -487,13 +525,14 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Quem entra na minha cozinha de bota suja lava o convés antes de comer."
 - "No mar você aguenta canhão, mas barriga vazia derruba qualquer valente."
 **Papel:** Cozinheira de cargueiro civil; quer abrir pensão em terra seca.
+**Aparência:** Humana cheia de corpo e pele morena clara, cabelo castanho mesclado de fios brancos preso sob lenço xadrez e rosto franco de quem manda na cozinha. Veste blusa limpa de algodão arregaçada, saia longa prática coberta por avental largo e tamancos firmes, segurando uma colher de pau junto a caixotes e panelas no convés.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":7,"id":"PESSOA-IVETE-BORGES","name":"Ivete Borges","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"cozinheira de cargueiro civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha da Âncora Partida","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":53,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
 
 ## COR-CAN-sabo — Leandro Fonseca
 `original: sim · cultura: Corsários (One Piece) · rank: SS · região: Grand Line · coleção: CORSARIOS_CANON`
 **Cultura e subcultura:** Corsários (One Piece) (Vilarejo dos Moinhos / Portos Insurgentes)
 **Ilha:** Vilarejo dos Moinhos / Portos Insurgentes
-**Facção:** Levante da Corda Solta
+**Facção:** Exército Revolucionário
 **Classe e poder:** Combatente/Estrategista · Logia (chama) + Haki
 **Aparência:** Homem esguio de pele parda, cabelo castanho curto preso por faixa de algodão cru, sardas no nariz e uma argola de bronze na orelha direita. Veste colete de lona verde-musgo sobre camisa de linho arregaçada, calça encardida e botas baixas, carregando um bastão de freixo ferrado sob o braço num molhe de pedra úmida.
 **Voz:** Calmo, educado e prático; fala de rota de fuga, imposto injusto e tranca frouxa.
@@ -622,7 +661,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Cultura e subcultura:** Corsários (One Piece) (Ilha dos Becos / Novo Mundo)
 **Ilha:** Ilha dos Becos / Novo Mundo
 **Facção:** Piratas do Barba Negra
-**Classe e poder:** Capitão/Estrategista · Duas Akuma no Mi + Haki
+**Classe e poder:** Capitão/Estrategista · Duas Fruta do Diabo + Haki
 **Aparência:** Homem troncudo e baixo de pele queimada, cabelo castanho ralo penteado pra trás, bigode espesso em ferradura e olhos miúdos atentos. Veste gibão abotoado de lã verde-escura sobre colete cinza, calça larga e botas manchadas de óleo, apoiando os cotovelos sobre uma pipa de bebida num trapiche cheio de barracas.
 **Voz:** Risada rouca e falsa camaradagem enquanto mede cada bolso do salão.
 **Gesto:** Esfrega as mãos gordas devagar e inclina a orelha pro lado pra não perder fofoca.
@@ -653,7 +692,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 `original: sim · cultura: Corsários (One Piece) · rank: SS · região: Grand Line · coleção: CORSARIOS_CANON`
 **Cultura e subcultura:** Corsários (One Piece) (QG da Marinha / Arquipélago das Resinas)
 **Ilha:** QG da Marinha / Arquipélago das Resinas
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Classe e poder:** Especialista/Duelista · Logia (luz) + Haki
 **Aparência:** Homem alto de pele morena clara, rosto comprido bem barbeado, cabelo preto liso bem repartido e olhar sonolento. Usa farda naval cinza-azulada abotoada até o pescoço com quepe torto e luvas de algodão branco, apoiando o queixo na mão fechada diante de muros caiados sob sol forte.
 **Voz:** Polido, pausado e irônico; elogia o adversário com o mesmo tom que assina ordem de prisão.
@@ -669,7 +708,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 `original: sim · cultura: Corsários (One Piece) · rank: SSS · região: Grand Line · coleção: CORSARIOS_CANON`
 **Cultura e subcultura:** Corsários (One Piece) (QG da Marinha)
 **Ilha:** QG da Marinha
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Classe e poder:** Capitão/Brutamontes · Logia (magma) + Haki
 **Aparência:** Homem maciço de pele parda e ombros duros, cabelo grisalho cortado rente, bigode quadrado e maxilar travado. Usa casaco naval azul-escuro de abotoamento duplo com dragonas discretas de latão e botas engraxadas, mantendo as mãos travadas atrás das costas no pátio de pedra sob céu cinza.
 **Voz:** Ríspido, seco e sem riso; trata hesitação como buraco no casco.
@@ -685,7 +724,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 `original: sim · cultura: Corsários (One Piece) · rank: SS · região: Novo Mundo · coleção: CORSARIOS_CANON`
 **Cultura e subcultura:** Corsários (One Piece) (Rotas do Novo Mundo)
 **Ilha:** Rotas do Novo Mundo
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Classe e poder:** Combatente/Espadachim · Paramecia + Haki
 **Aparência:** Homem corpulento de meia-idade e pele bronzeada, barba cheia grisalha, cabeça meio calva e faixa de linho cru amarrada sobre os olhos fechados. Usa túnica simples azul-acinzentada sob capa curta naval e sandálias trançadas, apoiando a mão numa lâmina embainhada em madeira escura sob chuva fina.
 **Voz:** Brando, modesto e justo; fala usando comparação de dado jogado no balcão e gente comum.
@@ -701,8 +740,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 `original: sim · cultura: Corsários (One Piece) · rank: A · região: East Blue · coleção: CORSARIOS_CANON`
 **Cultura e subcultura:** Corsários (One Piece) (Porto da Última Parada / Bases do East Blue)
 **Ilha:** Porto da Última Parada / Bases do East Blue
-**Facção:** Forte Central da Armada (destacamento livre)
-**Classe e poder:** Combatente/Estrategista · Haki + Doutrina do Fôlego Naval
+**Facção:** Quartel-General da Marinha (destacamento livre)
+**Classe e poder:** Combatente/Estrategista · Haki + Seis Artes da Marinha
 **Aparência:** Jovem de porte médio e pele negra, cabelo crespo aparado bem baixo, rosto aberto e sobrancelhas atentas. Veste camisa branca de trabalho naval de manga dobrada, calça escura e boné simples de lona azul enfiado no cinto, segurando um caderno de ronda num píer ensolarado logo cedo.
 **Voz:** Franco, apressado e valente; pergunta sempre pelos moradores antes do resto.
 **Gesto:** Fecha o caderno contra o peito e endireita os ombros antes de responder.

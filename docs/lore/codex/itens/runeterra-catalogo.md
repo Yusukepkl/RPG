@@ -535,7 +535,7 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 **Custo e limite:** Prende o giro do ombro na hora de lançar cabo ou subir escada, e quase não barra chama nem magia que entra pelas folgas.
 **Fonte:** criação do jogo
 
-## RUN-ITM-catalisador-das-eras — Seixo de Fornalha Azul
+## RUN-ITM-catalisador-das-eras — Pião de Bronze e Sal
 `original: sim · mar: West Blue · sistema: mana · rank: C · tipo: Vigor, Recuperação, Reserva arcana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
 **Origem:** Salões enterrados de Shurima, acertados em bancada por torneiros de Piltover.
 **Aparência:** Pião chato de bronze oxidado com três janelas redondas onde grãos de sal amarelado giram sem parar.
@@ -985,7 +985,7 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 **Custo e limite:** Passa depressa deixando boca seca e dor atrás do olho; virar segundo frasco logo atrás só substitui o efeito sem somar força.
 **Fonte:** criação do jogo
 
-## RUN-ITM-elixir-da-ira — Gota de Pimenta Rubra
+## RUN-ITM-elixir-da-ira — Tônico de Pimenta-de-Cais
 `original: sim · mar: West Blue · sistema: ferro_negro · rank: E · tipo: Consumível, Ataque, Dreno vital, Absorção · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
 **Origem:** Cozinhas de tropa em Noxus e tascas pesadas de Águas de Sentina.
 **Aparência:** Cantil pequeno de estanho amassado cheio de aguardente grossa com pimenta vermelha inteira e lasca de gengibre boiando.
@@ -995,7 +995,7 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 **Custo e limite:** Arranha a garganta que parece brasa, cobra moleza pesada depois que passa e não muda nada em feitiço puro.
 **Fonte:** criação do jogo
 
-## RUN-ITM-elixir-de-ferro — Trago de Casca Dura
+## RUN-ITM-elixir-de-ferro — Garrafada de Casco-Frio
 `original: sim · mar: Grand Line · sistema: ferro_negro · rank: E · tipo: Vigor, Consumível, Mobilidade, Firmeza · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
 **Origem:** Caldeirões de médico de campanha em Noxus e cozinhas de fortaleza em Freljord.
 **Aparência:** Garrafa atarracada de vidro escuro com bico de madeira e caldo cinzento grosso que deixa mancha de ferrugem no bigode.

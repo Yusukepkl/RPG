@@ -3,7 +3,7 @@
 ## IT-0010 — Luva de Caldeira da Inventora (ÚNICA 1/1)
 `tipo: Manopla · tier: A · preço: 150000 · sistema: alquimia · slot: arma · eixo: PD · poder: 10 · coleção: ITEMS_CATALOG`
 **Propriedades:** Manopla de rank A: +10 de dano físico (corpo a corpo); pede estágio 3.
-**História:** Protótipo de manopla de energia de uma inventora errante. Quem a conquistar vira alvo de interesse da Mesa Alta dos Sete Portos.
+**História:** Protótipo de manopla de energia de uma inventora errante. Quem a conquistar vira alvo de interesse do Governo Mundial.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":9,"id":"IT-0010","name":"Luva de Caldeira da Inventora (ÚNICA 1/1)","kind":"Manopla","tier":"A","price":150000,"origin":"LoL / Original","method":"Depende de evento (exclusiva)","owner":"Sem dono · Criadora: Mina Forja-Fina","system":"alquimia","curated":true,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"arma","axis":"PD","power":10,"armor":0,"steps":0,"maxDurability":80,"minStage":3,"islandCode":"NM-069","islandName":"Rocha do Temporal Nebulosa"} -->
 
 ## IT-ALQ-1-APR — Lâmina de prótese transmutada (feitura de aprendiz)

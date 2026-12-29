@@ -8,7 +8,7 @@
 **História:** Nasceu de um estudo teórico sobre dissipação de energia entre culturas distintas; um rascunho falho foi descartado em LOC-012 (MYS-008).
 **Material:** Liga anômala de LOC-004 (ITEM-007) + microcristais de carga de LOC-009 + isolante de resina de LOC-003.
 **Aparência:** Luva articulada de latão escurecido com condutores embutidos no dorso (no estágio conceitual).
-**Função:** Canalizar, amortecer e redirecionar pulsos energéticos curtos sem depender de Akuma no Mi.
+**Função:** Canalizar, amortecer e redirecionar pulsos energéticos curtos sem depender de Fruta do Diabo.
 **Funcionamento:** Absorve impacto cinético/energético em capacitor fino e libera em pulso curto direcional.
 **Capacidades:** Potencial único em arcos avançados (TEC-022), mas nula em campo no Dia 1.
 **Limitações:** Superaquecimento rápido, recarga lenta e falha total se imersa em água salgada profunda.
@@ -16,12 +16,12 @@
 **Raridade (2):** Única (1/1 no mundo inteiro — trava canônica absoluta).
 **Valor econômico:** Inestimável (não existe à venda; geraria guerra silenciosa se vazasse).
 **Condições de utilização:** Calibração exata ao antebraço do usuário + bateria de resina íntegra.
-**Compatibilidade:** Compatível com SYS-007 e SYS-008; não anula Haki nem Akuma no Mi diretamente.
+**Compatibilidade:** Compatível com SYS-007 e SYS-008; não anula Haki nem Fruta do Diabo diretamente.
 **Riscos:** Queimadura elétrica grave em caso de trinca no cristal.
 **Formas de obtenção:** Somente via arco longo junto a CHAR-002, reunindo ITEM-007 e cristais celestes em estágios avançados.
 **Relevância histórica:** Peça central da tensão entre ciência neutra e militarização política (MYS-008).
 **Harmonização canônica:** Trava canônica 1/1 preservada: projeto conceitual futuro iniciado pela mentora Helena Mourão (CHAR-002) e destinado a ser herdado e concluído pela tripulante canônica Mina Forja-Fina (19a, Prodígio da Manopla). Indisponível pronta no Dia 1.
-**Resumo:** Canalizar, amortecer e redirecionar pulsos energéticos curtos sem depender de Akuma no Mi.
+**Resumo:** Canalizar, amortecer e redirecionar pulsos energéticos curtos sem depender de Fruta do Diabo.
 **harmonizationNote:** Trava canônica 1/1 preservada: projeto conceitual futuro iniciado pela mentora Helena Mourão (CHAR-002) e destinado a ser herdado e concluído pela tripulante canônica Mina Forja-Fina (19a, Prodígio da Manopla). Indisponível pronta no Dia 1.
 <!-- dados: {"_col":"DB.items","_ord":0,"id":"ITEM-001","name":"Manopla Arcana de Energia","tag":"Única 1/1 — Projeto Futuro Canônico","rarity":"§Raridade","origin":"§Origem","value":"","fields":{"Origem":"§Origem (2)","História":"§História","Criador":"CHAR-002 (ainda incompleta em agora).","Material":"§Material","Aparência":"§Aparência","Função":"§Função","Funcionamento":"§Funcionamento","Capacidades":"§Capacidades","Limitações":"§Limitações","Durabilidade":"§Durabilidade","Raridade":"§Raridade (2)","Valor econômico":"§Valor econômico","Condições de utilização":"§Condições de utilização","Compatibilidade":"§Compatibilidade","Riscos":"§Riscos","Formas de obtenção":"§Formas de obtenção","Proprietários anteriores":"Nenhum (nunca concluída).","Relevância histórica":"§Relevância histórica","Harmonização canônica":"§Harmonização canônica"},"summary":"§Resumo","uniqueCanonLock":"1/1","availableDay1":false,"harmonizationNote":"§harmonizationNote"} -->
 
@@ -207,26 +207,26 @@
 **Criador:** Falsificadores desconhecidos ligados ao Incidente do Cais de Vidro (há algum tempo).
 **História:** Usado para aplicar golpes em piratas gananciosos desesperados por poder fácil.
 **Material:** Fruta tropical desidratada + tinta mineral + extrato amargo indutor de febre.
-**Aparência:** Quase idêntica a uma Akuma no Mi rara à meia-luz; espirais ligeiramente assimétricas.
+**Aparência:** Quase idêntica a uma Fruta do Diabo rara à meia-luz; espirais ligeiramente assimétricas.
 **Função:** Nenhuma real — causa apenas náusea severa por 12 horas!
 **Limitações:** Facilmente desmascarada por SKL-003 (Auditoria de Relíquias) ou teste de corte.
 **Valor econômico:** Custo 40.000 B$ / revendida por golpes de 5M–80M B$.
 **Riscos:** Violência fatal contra o vendedor se descoberta.
-**Relevância:** Reforça que Akuma no Mi genuínas são raríssimas (MYS-007).
+**Relevância:** Reforça que Fruta do Diabo genuínas são raríssimas (MYS-007).
 **Resumo:** Nenhuma real — causa apenas náusea severa por 12 horas!
 <!-- dados: {"_col":"DB.items","_ord":14,"id":"ITEM-015","name":"Frasco de \"Fruta Pintada\"","tag":"Falsificação do Anel Zero","rarity":"Fraude recorrente.","origin":"§Origem","value":"","fields":{"Origem":"§Origem (2)","Criador":"§Criador","História":"§História","Material":"§Material","Aparência":"§Aparência","Função":"§Função","Limitações":"§Limitações","Durabilidade":"Perecível em 3 semanas.","Raridade":"Fraude recorrente.","Valor econômico":"§Valor econômico","Condições de uso":"Engano puro.","Compatibilidade":"Nenhuma.","Riscos":"§Riscos","Obtenção":"NPC-006 / leilões duvidosos.","Proprietários anteriores":"Vítimas variadas.","Relevância":"§Relevância"},"summary":"§Resumo"} -->
 
-## ITEM-016 — Algema de Ardósia do Fundo
+## ITEM-016 — Algema Curta de Pedra do Mar
 `original: sim · coleção: DB.items`
-**História:** Ardósia escura tirada de trincheira funda e trabalhada sob guarda de estaleiros navais para conter usuários de Akuma no Mi.
+**História:** Ardósia escura tirada de trincheira funda e trabalhada sob guarda de estaleiros navais para conter usuários de Fruta do Diabo.
 **Aparência:** Par curto de algemas cinza-chumbo sem brilho, com pinos rebatidos e chave redonda de três dentes.
-**Função:** Ao tocar a pele de quem carrega Akuma no Mi, corta na hora o efeito do poder e rouba o fôlego do preso.
+**Função:** Ao tocar a pele de quem carrega Fruta do Diabo, corta na hora o efeito do poder e rouba o fôlego do preso.
 **Limitações:** Não segura quem luta só com Haki, chakra, energia de maldição, magia ou dons despertos.
-**Riscos:** O carcereiro que também tem Akuma no Mi sofre Exaustão se encostar na face interna sem luva grossa.
+**Riscos:** O carcereiro que também tem Fruta do Diabo sofre Exaustão se encostar na face interna sem luva grossa.
 **Obtenção:** Contratos altos de escolta naval, apreensões em cais fechado ou tomada direta de prisão.
 **Relevância:** Mostra no ferro que nenhuma arte do mar vence todas as outras.
-**Resumo:** Ao tocar a pele de quem carrega Akuma no Mi, corta na hora o efeito do poder e rouba o fôlego do preso.
-<!-- dados: {"_col":"DB.items","_ord":15,"id":"ITEM-016","name":"Algema de Ardósia do Fundo","tag":"Militar","rarity":"Muito rara / restrita.","origin":"Arsenaís de alto nível da Marinha.","value":"","fields":{"Origem":"Arsenaís de alto nível da Marinha.","Criador":"Forjas governamentais.","História":"§História","Material":"Aço reforçado com liga de pedra do mar.","Aparência":"§Aparência","Função":"§Função","Limitações":"§Limitações","Durabilidade":"Extrema.","Raridade":"Muito rara / restrita.","Valor econômico":"14.000.000 B$ no Mercado Negro.","Condições de uso":"Chave compatível.","Compatibilidade":"Anti-SYS-002.","Riscos":"§Riscos","Obtenção":"§Obtenção","Proprietários anteriores":"Marinha.","Relevância":"§Relevância"},"summary":"§Resumo"} -->
+**Resumo:** Ao tocar a pele de quem carrega Fruta do Diabo, corta na hora o efeito do poder e rouba o fôlego do preso.
+<!-- dados: {"_col":"DB.items","_ord":15,"id":"ITEM-016","name":"Algema Curta de Pedra do Mar","tag":"Militar","rarity":"Muito rara / restrita.","origin":"Arsenaís de alto nível da Marinha.","value":"","fields":{"Origem":"Arsenaís de alto nível da Marinha.","Criador":"Forjas governamentais.","História":"§História","Material":"Aço reforçado com liga de pedra do mar.","Aparência":"§Aparência","Função":"§Função","Limitações":"§Limitações","Durabilidade":"Extrema.","Raridade":"Muito rara / restrita.","Valor econômico":"14.000.000 B$ no Mercado Negro.","Condições de uso":"Chave compatível.","Compatibilidade":"Anti-SYS-002.","Riscos":"§Riscos","Obtenção":"§Obtenção","Proprietários anteriores":"Marinha.","Relevância":"§Relevância"},"summary":"§Resumo"} -->
 
 ## ITEM-017 — Sextante de Precisão Estrela-Dura
 `coleção: DB.items`
@@ -247,7 +247,7 @@
 **Aparência:** Caderno pequeno com metade das folhas chamuscadas e anotações em código.
 **Função:** Chave de leitura para cruzar mapas de LOC-003, LOC-005 e LOC-008.
 **Limitações:** Escrito em cifra antiga — inutilizável sem ajuda de NPC-003 ou NPC-007.
-**Valor econômico:** Inestimável para historiadores e alvo de censura fatal da Mesa Alta dos Sete Portos.
+**Valor econômico:** Inestimável para historiadores e alvo de censura fatal do Governo Mundial.
 **Riscos:** Perseguição imediata por agentes secretos se exposto.
 **Obtenção:** Arco avançado ligando LOC-001, LOC-003 e LOC-008.
 **Resumo:** Chave de leitura para cruzar mapas de LOC-003, LOC-005 e LOC-008.
