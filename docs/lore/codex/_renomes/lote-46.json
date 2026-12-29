@@ -293,6 +293,106 @@
     "VIA-REI-ARQUEIRO": {
       "nome": "Arco de Sopro",
       "trocar": []
+    },
+    "VIA-REI-RESERVA": {
+      "nome": "Caldeira Cheia",
+      "trocar": []
+    },
+    "VIA-NEN-REFORCO": {
+      "nome": "Fibra Dura",
+      "trocar": []
+    },
+    "VIA-NEN-TRANSMUTACAO": {
+      "nome": "Aura de Imitação",
+      "trocar": []
+    },
+    "VIA-NEN-EMISSAO": {
+      "nome": "Sopro Solto",
+      "trocar": []
+    },
+    "VIA-NEN-CONJURACAO": {
+      "nome": "Moldagem Sólida",
+      "trocar": []
+    },
+    "VIA-NEN-MANIPULACAO": {
+      "nome": "Rédea de Aura",
+      "trocar": []
+    },
+    "VIA-NEN-ESPECIALIZACAO": {
+      "nome": "Cláusula Torta",
+      "trocar": []
+    },
+    "VIA-RES-AGUA": {
+      "nome": "Corte de Corrente",
+      "trocar": []
+    },
+    "VIA-RES-TROVAO": {
+      "nome": "Saque de Estalo",
+      "trocar": []
+    },
+    "VIA-RES-CHAMA": {
+      "nome": "Fôlego de Fornalha",
+      "trocar": []
+    },
+    "VIA-RES-VENTO": {
+      "nome": "Risco de Rajada",
+      "trocar": []
+    },
+    "VIA-RES-PEDRA": {
+      "nome": "Finca de Alvenaria",
+      "trocar": []
+    },
+    "VIA-RES-DERIVADO": {
+      "nome": "Ramo de Oficina",
+      "trocar": []
+    },
+    "VIA-RES-SOL": {
+      "nome": "Roda da Manhã",
+      "trocar": []
+    },
+    "VIA-KIX-CASCO": {
+      "nome": "Ofício do Lombo",
+      "trocar": []
+    },
+    "VIA-KIX-GARCA": {
+      "nome": "Mira Seca",
+      "trocar": []
+    },
+    "VIA-KIX-EREMITA": {
+      "nome": "Fôlego de Gruta",
+      "trocar": []
+    },
+    "VIA-KIX-GUERREIRO": {
+      "nome": "Corpo de Rebote",
+      "trocar": []
+    },
+    "VIA-FER-LAMINA-MASSIVA": {
+      "nome": "Chapa de Viga",
+      "trocar": []
+    },
+    "VIA-FER-CACADOR": {
+      "nome": "Trilho de Armadilha",
+      "trocar": []
+    },
+    "VIA-FER-DUELISTA": {
+      "nome": "Esgrima de Soldo",
+      "trocar": []
+    },
+    "VIA-FER-MARCADO": {
+      "nome": "Cicatriz de Vigília",
+      "trocar": []
+    },
+    "VIA-ALQ-ACO-E-PEDRA": {
+      "nome": "Obra de Estiva",
+      "trocar": []
+    },
+    "VIA-ALQ-CHAMA": {
+      "nome": "Sopro de Estopa",
+      "trocar": []
+    },
+    "VIA-ALQ-CORPO-E-ERVAS": {
+      "nome": "Costura de Cal",
+      "trocar": []
     }
   }
 }

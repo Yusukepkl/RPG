@@ -227,171 +227,171 @@
 
 ## VIA-REI-RESERVA — Reserva sem Fundo
 `coleção: POWER_PATHS`
-**Resumo:** Origem misturada, espírito demais para um corpo só. As lamparinas tremem quando ele se irrita.
-**Limite:** Controle nenhum no começo; amigos de espírito fraco passam mal por perto.
-**Técnica 2 › Nota:** A pressão sai da lâmina com forma de lua.
+**Resumo:** Fôlego demais enfiado num único corpo, de herança torta e difícil de domar. Quando o sujeito aperta a mandíbula, até a chama da lamparina do tombadilho entorta.
+**Limite:** No começo derrama força para todo lado sem mirar; marujo de espírito mais fraco tonteia só de ficar na mesma mesa.
+**Técnica 2 › Nota:** A pressão se desprende do aço num arco estreito que corta o vento da popa.
 <!-- dados: {"_col":"POWER_PATHS","_ord":29,"id":"VIA-REI-RESERVA","systemId":"reiatsu","name":"Reserva sem Fundo","rarity":"lendaria","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"REI-60","name":"Pressão Solta","stage":3,"cost":18,"kind":"ataque","power":23,"note":"Nem é golpe: é o peso que escapou."},{"id":"REI-61","name":"Crescente Negra","stage":5,"cost":34,"kind":"ataque","power":33,"note":"§Técnica 2 › Nota"}],"known":["CAN-ICHIGO-KUROSAKI","CAN-SOSUKE-AIZEN"]} -->
 
 ## VIA-NEN-REFORCO — Reforço
 `coleção: POWER_PATHS`
-**Resumo:** A folha afunda ou a água transborda do copo. Gente simples, golpe simples, e uma teimosia que move parede.
-**Técnica 1 › Nota:** Conta em voz alta, e o golpe vem no fim da conta.
+**Resumo:** Quem transforma o próprio corpo em viga dura. Gente de fala direta, golpe sem rodeio e teimosia bastante para empurrar comporta enferrujada no braço.
+**Técnica 1 › Nota:** Dá um aviso em voz alta para fixar o compasso e desce a pancada inteira na última sílaba.
 <!-- dados: {"_col":"POWER_PATHS","_ord":30,"id":"VIA-NEN-REFORCO","systemId":"nen","name":"Reforço","rarity":"comum","summary":"§Resumo","limit":"Pouco alcance e pouca surpresa.","uses":[],"techniques":[{"id":"NEN-20","name":"Punho de Pedra e Papel","stage":2,"cost":12,"kind":"ataque","power":17,"note":"§Técnica 1 › Nota"},{"id":"NEN-21","name":"Corpo que Fecha","stage":3,"cost":14,"kind":"cura","power":0,"note":"A aura empurra a ferida para dentro.","heal":14},{"id":"NEN-22","name":"Um Golpe Só","stage":5,"cost":32,"kind":"ataque","power":29,"note":"Tudo o que tem, uma vez."}],"known":["CAN-GON-FREECSS","CAN-WING","CAN-ISAAC-NETERO"]} -->
 
 ## VIA-NEN-TRANSMUTACAO — Transmutação
 `coleção: POWER_PATHS`
-**Resumo:** A água muda de gosto. A aura imita outra coisa: elástico, faísca, linha, o que a pessoa conhece melhor.
-**Limite:** Funciona melhor colada ao corpo; longe da mão, desmancha.
+**Resumo:** A aura aprende a copiar uma propriedade física que o usuário conhece de cor: aspereza de lixa, cheiro de breu, viscosidade de cola ou beliscão de brasa.
+**Limite:** Segura melhor colada à pele ou à arma; se afastar demais do punho, esfarela no ar.
 <!-- dados: {"_col":"POWER_PATHS","_ord":31,"id":"VIA-NEN-TRANSMUTACAO","systemId":"nen","name":"Transmutação","rarity":"comum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"NEN-30","name":"Aura que Estala","stage":2,"cost":12,"kind":"ataque","power":16,"note":"A aura aprende a morder como fagulha."},{"id":"NEN-31","name":"Aura que Gruda","stage":3,"cost":16,"kind":"controle","power":10,"note":"Cola numa coisa, puxa outra.","status":"preso"},{"id":"NEN-32","name":"Relâmpago nos Nervos","stage":5,"cost":30,"kind":"ataque","power":28,"note":"O corpo obedece antes do pensamento."}],"known":["CAN-KILLUA-ZOLDYCK","CAN-HISOKA-MOROW","CAN-FEITAN-PORTOR","CAN-SILVA-ZOLDYCK","CAN-BISCUIT-KRUEGER"]} -->
 
 ## VIA-NEN-EMISSAO — Emissão
 `coleção: POWER_PATHS`
-**Resumo:** A água muda de cor. A aura larga o corpo sem morrer no caminho, e a briga fica mais larga.
+**Resumo:** Desprende a própria aura do corpo sem deixar o fôlego morrer no meio do caminho, abrindo briga do outro lado do pátio.
 <!-- dados: {"_col":"POWER_PATHS","_ord":32,"id":"VIA-NEN-EMISSAO","systemId":"nen","name":"Emissão","rarity":"comum","summary":"§Resumo","limit":"Cada disparo é aura que não volta.","uses":[],"techniques":[{"id":"NEN-40","name":"Bala de Aura","stage":1,"cost":10,"kind":"ataque","power":12,"note":"Uma esfera do tamanho do punho."},{"id":"NEN-41","name":"Punho Distante","stage":2,"cost":14,"kind":"ataque","power":16,"note":"Soca a mesa aqui, e a dor aparece lá."},{"id":"NEN-42","name":"Canhoneio","stage":5,"cost":32,"kind":"ataque","power":28,"note":"Aura em salva, como navio de linha."}],"known":["CAN-LEORIO-PARADINIGHT"]} -->
 
 ## VIA-NEN-CONJURACAO — Materialização
 `coleção: POWER_PATHS`
-**Resumo:** Aparece sujeira na água. A aura vira coisa de verdade, que tem peso, regra e dono.
-**Limite:** Leva meses para dar forma a uma coisa só, e ela só obedece à própria regra.
-**Técnica 1 › Nota:** Elos que não existiam até agora há pouco.
-**Técnica 2 › Nota:** Corta só o que a regra permite, e corta fundo.
+**Resumo:** Moldagem paciente que condensa aura em utensílio de verdade, com peso real, fecho e obrigação gravada na peça.
+**Limite:** Pede meses de repetição para firmar um objeto só, que depois só responde à própria cláusula.
+**Técnica 1 › Nota:** Puxa elos novos do nada para prender tornozelo ou pulso no chão.
+**Técnica 2 › Nota:** A peça só morde o que a cláusula manda, mas quando morde abre fundo.
 <!-- dados: {"_col":"POWER_PATHS","_ord":33,"id":"VIA-NEN-CONJURACAO","systemId":"nen","name":"Materialização","rarity":"incomum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"NEN-50","name":"Corrente do Nada","stage":2,"cost":14,"kind":"controle","power":9,"note":"§Técnica 1 › Nota","status":"preso"},{"id":"NEN-51","name":"Objeto com Regra","stage":3,"cost":18,"kind":"ataque","power":21,"note":"§Técnica 2 › Nota"},{"id":"NEN-52","name":"Sala Inventada","stage":5,"cost":32,"kind":"ataque","power":28,"note":"Quatro paredes que ninguém construiu."}],"known":["CAN-KURAPIKA"]} -->
 
 ## VIA-NEN-MANIPULACAO — Manipulação
 `coleção: POWER_PATHS`
-**Resumo:** A folha se mexe sozinha. Quem manipula convence objeto, bicho e, com a condição certa, gente.
-**Limite:** Precisa de contato ou de sinal; perdeu a condição, perdeu o controle.
-**Técnica 2 › Nota:** Os talheres da taverna escolhem um lado.
+**Resumo:** Amarra vontade em ferramenta, bicho de criação ou, cumprida a condição combinada, no corpo alheio.
+**Limite:** Exige toque direto ou sinal firmado antes; quebrada a condição, a rédea escapa da mão.
+**Técnica 2 › Nota:** Os garfos e facas do balcão levantam juntos e voam para o mesmo lado.
 <!-- dados: {"_col":"POWER_PATHS","_ord":34,"id":"VIA-NEN-MANIPULACAO","systemId":"nen","name":"Manipulação","rarity":"incomum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"NEN-60","name":"Agulha de Ordem","stage":2,"cost":14,"kind":"controle","power":9,"note":"Uma ordem curta espetada no ombro.","status":"confuso"},{"id":"NEN-61","name":"Enxame de Facas","stage":3,"cost":18,"kind":"ataque","power":21,"note":"§Técnica 2 › Nota"},{"id":"NEN-62","name":"Cordas de Marionete","stage":5,"cost":32,"kind":"ataque","power":28,"note":"O golpe do inimigo acerta o inimigo."}],"known":["ANT-03"]} -->
 
 ## VIA-NEN-ESPECIALIZACAO — Especialização
 `coleção: POWER_PATHS`
-**Resumo:** A água faz algo que ninguém sabe descrever. Vem de família ou de uma noite ruim demais, e nunca de treino.
-**Limite:** Regra estranha, quase sempre com condição cruel.
-**Técnica 2 › Nota:** Usa por instantes o jeito de lutar de outro.
-**Técnica 3 › Nota:** Por um instante, o mundo joga o jogo dele.
+**Resumo:** Manifestação fora de qualquer catálogo, nascida de herança rara ou de trauma que virou o avesso da pessoa; treino comum não fabrica uma igual.
+**Limite:** Quase sempre vem presa a uma exigência estranha que cobra caro para disparar.
+**Técnica 2 › Nota:** Copia por segundos a cadência e a saída de luta de outro combatente.
+**Técnica 3 › Nota:** Vira a mesa inteira obrigando quem está perto a obedecer a uma regra nova.
 <!-- dados: {"_col":"POWER_PATHS","_ord":35,"id":"VIA-NEN-ESPECIALIZACAO","systemId":"nen","name":"Especialização","rarity":"lendaria","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"NEN-70","name":"Condição Impossível","stage":3,"cost":20,"kind":"ataque","power":23,"note":"Só funciona porque não devia funcionar."},{"id":"NEN-71","name":"Página Emprestada","stage":4,"cost":24,"kind":"suporte","power":0,"note":"§Técnica 2 › Nota","axesBoost":{"PD":1,"HT":1}},{"id":"NEN-72","name":"Regra Própria","stage":5,"cost":34,"kind":"ataque","power":31,"note":"§Técnica 3 › Nota"}],"known":["CAN-CHROLLO-LUCILFER","CAN-GING-FREECSS"]} -->
 
 ## VIA-RES-AGUA — Estilo da Água
 `coleção: POWER_PATHS`
-**Resumo:** O primeiro que se ensina na serra: corte que muda de forma sem perder o rumo.
-**Limite:** Flexível em tudo, mais forte em nada, até alguém dominar o fim da lista.
-**Técnica 2 › Nota:** Cada volta corta mais do que a anterior.
-**Técnica 3 › Nota:** Nada em volta se mexe, nem o golpe que vinha.
+**Resumo:** O primeiro método que se passa nas encostas da serra: golpe fluido que dobra a curva no meio do ar sem perder velocidade nem direção.
+**Limite:** Resolve bem qualquer situação, mas não desponta em força bruta até o praticante firmar os passos finais.
+**Técnica 2 › Nota:** Cada volta ganha embalo sobre a anterior, aumentando a fundura do corte.
+**Técnica 3 › Nota:** Amortece a agitação em volta até engolir até o impacto que já estava chegando.
 <!-- dados: {"_col":"POWER_PATHS","_ord":36,"id":"VIA-RES-AGUA","systemId":"respiracao","name":"Estilo da Água","rarity":"comum","element":"agua","summary":"§Resumo","limit":"§Limite","uses":["RES-02"],"techniques":[{"id":"RES-20","name":"Roda d’Água","stage":2,"cost":14,"kind":"ataque","power":16,"note":"O corpo gira, e a lâmina faz o círculo.","element":"agua"},{"id":"RES-21","name":"Correnteza Funda","stage":3,"cost":18,"kind":"ataque","power":20,"note":"§Técnica 2 › Nota","element":"agua"},{"id":"RES-22","name":"Água Parada","stage":4,"cost":22,"kind":"defesa","power":18,"note":"§Técnica 3 › Nota","element":"agua"},{"id":"RES-23","name":"Fim do Rio","stage":5,"cost":32,"kind":"ataque","power":29,"note":"Todas as curvas num corte só.","element":"agua"}],"known":["CAN-SAKONJI-UROKODAKI","CAN-TANJIRO-KAMADO","CAN-GIYU-TOMIOKA"]} -->
 
 ## VIA-RES-TROVAO — Estilo do Trovão
 `coleção: POWER_PATHS`
-**Resumo:** Um passo, um corte, um estalo. Os alunos treinam o primeiro movimento até sonhar com ele.
+**Resumo:** Arranco seco, lâmina de fora e um estrondo atrás. Quem escolhe essa via gasta sola de bota treinando saída curta até acordar suando no susto.
 <!-- dados: {"_col":"POWER_PATHS","_ord":37,"id":"VIA-RES-TROVAO","systemId":"respiracao","name":"Estilo do Trovão","rarity":"comum","element":"raio","summary":"§Resumo","limit":"As pernas quebram antes da espada.","uses":["RES-03"],"techniques":[{"id":"RES-30","name":"Mão no Cabo","stage":1,"cost":10,"kind":"ataque","power":12,"note":"Saca e guarda no mesmo estalo.","element":"raio"},{"id":"RES-31","name":"Seis Passos","stage":3,"cost":18,"kind":"ataque","power":21,"note":"Seis avanços que parecem um.","element":"raio"},{"id":"RES-32","name":"Trovão com Nome","stage":5,"cost":32,"kind":"ataque","power":29,"note":"O som só chega quando já acabou.","element":"raio"}],"known":["CAN-ZENITSU-AGATSUMA","CAN-TENGEN-UZUI"]} -->
 
 ## VIA-RES-CHAMA — Estilo da Chama
 `coleção: POWER_PATHS`
-**Resumo:** Peito aberto e corte largo. Quem escolhe a chama costuma falar alto e comer por três.
-**Limite:** Gasta o fôlego depressa e não sabe recuar.
-**Técnica 3 › Nota:** Investe inteiro, sem guardar nada para a volta.
+**Resumo:** Postura franca, arco largo e corte quente de cima para baixo. Gente que gosta de decidir o embate de frente, sem ficar girando no meio da praça.
+**Limite:** Come o pulmão muito rápido e deixa pouca saída para quem precisava recuar.
+**Técnica 3 › Nota:** Atira o corpo inteiro na investida sem guardar fôlego nenhum para a volta.
 <!-- dados: {"_col":"POWER_PATHS","_ord":38,"id":"VIA-RES-CHAMA","systemId":"respiracao","name":"Estilo da Chama","rarity":"comum","element":"fogo","summary":"§Resumo","limit":"§Limite","uses":["RES-04"],"techniques":[{"id":"RES-40","name":"Fagulha","stage":1,"cost":10,"kind":"ataque","power":12,"note":"Um corte curto que acende a luta.","element":"fogo"},{"id":"RES-41","name":"Ondas de Calor","stage":3,"cost":18,"kind":"ataque","power":21,"note":"O ar treme antes de a lâmina passar.","element":"fogo"},{"id":"RES-42","name":"Tigre de Fogo","stage":5,"cost":32,"kind":"ataque","power":29,"note":"§Técnica 3 › Nota","element":"fogo"}],"known":["CAN-KYOJURO-RENGOKU"]} -->
 
 ## VIA-RES-VENTO — Estilo do Vento
 `coleção: POWER_PATHS`
-**Resumo:** Cortes que se atropelam, poeira alta e pouca conversa. Bom de briga, ruim de vizinho.
-**Limite:** Deixa a guarda aberta entre uma rajada e outra.
+**Resumo:** Sequência cortante que levanta cisco, derruba toldo e mal dá tempo para piscar. Excelente para abrir passagem, péssimo para conversar perto.
+**Limite:** Entre uma lufada e outra a guarda fica aberta por meio segundo perigoso.
 <!-- dados: {"_col":"POWER_PATHS","_ord":39,"id":"VIA-RES-VENTO","systemId":"respiracao","name":"Estilo do Vento","rarity":"comum","element":"vento","summary":"§Resumo","limit":"§Limite","uses":["RES-05"],"techniques":[{"id":"RES-50","name":"Poeira Cortante","stage":1,"cost":10,"kind":"ataque","power":12,"note":"Sobe do chão, junto com a areia.","element":"vento"},{"id":"RES-51","name":"Garras do Vale","stage":2,"cost":14,"kind":"ataque","power":16,"note":"Quatro riscos ao mesmo tempo.","element":"vento"},{"id":"RES-52","name":"Vendaval Negro","stage":5,"cost":32,"kind":"ataque","power":29,"note":"O corte vem de onde o vento quiser.","element":"vento"}],"known":["CAN-INOSUKE-HASHIBIRA"]} -->
 
 ## VIA-RES-PEDRA — Estilo da Pedra
 `coleção: POWER_PATHS`
-**Resumo:** O estilo de quem empurra pedra morro acima antes do café. Poucos corpos aguentam o treino.
-**Limite:** Lento para começar; exige corpo de gigante.
-**Técnica 2 › Nota:** Finca os pés, e a pancada passa como onda em pedra.
+**Resumo:** Disciplina pesada de carregador de cais e pedreira: base baixa, braço inteiro e fôlego de fole. Poucos joelhos aguentam a rotina completa.
+**Limite:** Demora a embalar e pede estatura forte para não tombar no próprio tranco.
+**Técnica 2 › Nota:** Enterra a pisada e devolve o baque como sacudida seca atravessando rocha.
 <!-- dados: {"_col":"POWER_PATHS","_ord":40,"id":"VIA-RES-PEDRA","systemId":"respiracao","name":"Estilo da Pedra","rarity":"incomum","element":"terra","summary":"§Resumo","limit":"§Limite","uses":["RES-06"],"techniques":[{"id":"RES-60","name":"Peso Morto","stage":1,"cost":10,"kind":"ataque","power":13,"note":"Deixa o peso fazer o trabalho.","element":"terra"},{"id":"RES-61","name":"Pés de Raiz","stage":2,"cost":12,"kind":"defesa","power":0,"note":"§Técnica 2 › Nota","element":"terra"},{"id":"RES-62","name":"Pedra que Rola","stage":3,"cost":18,"kind":"ataque","power":20,"note":"Depois que começa, ninguém segura.","element":"terra"},{"id":"RES-63","name":"Montanha Inteira","stage":5,"cost":32,"kind":"ataque","power":29,"note":"O chão sente antes do inimigo.","element":"terra"}],"known":["CAN-GYOMEI-HIMEJIMA","NPC-005"]} -->
 
 ## VIA-RES-DERIVADO — Estilo Derivado
 `coleção: POWER_PATHS`
-**Resumo:** Flor, inseto, névoa: alguém torceu um estilo antigo até caber no próprio corpo.
-**Limite:** Sem mestre além de quem inventou, e cheio de falhas que só ele conhece.
-**Técnica 3 › Nota:** O corte abre depois que a lâmina já passou.
+**Resumo:** Cipó, brasa curta, remo ou sal grosso: alguém entortou um estilo velho até caber na própria cintura e na própria arma.
+**Limite:** Sem escola grande por trás, sobram brechas que só o inventor conhece de perto.
+**Técnica 3 › Nota:** O rasgo só aparece depois que o fio já deixou o espaço vazio.
 <!-- dados: {"_col":"POWER_PATHS","_ord":41,"id":"VIA-RES-DERIVADO","systemId":"respiracao","name":"Estilo Derivado","rarity":"incomum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"RES-70","name":"Ferroada","stage":1,"cost":10,"kind":"ataque","power":12,"note":"A ponta entra e sai antes do sangue."},{"id":"RES-71","name":"Passo de Névoa","stage":2,"cost":12,"kind":"mobilidade","power":0,"note":"Ora devagar, ora não está mais ali."},{"id":"RES-72","name":"Flor Tardia","stage":3,"cost":18,"kind":"ataque","power":21,"note":"§Técnica 3 › Nota"},{"id":"RES-73","name":"Enxame de Pétalas","stage":5,"cost":32,"kind":"ataque","power":29,"note":"Bonito de longe."}],"known":["CAN-KANAO-TSUYURI","CAN-SHINOBU-KOCHO","CAN-MUICHIRO-TOKITO"]} -->
 
 ## VIA-RES-SOL — Dança do Sol
 `coleção: POWER_PATHS`
-**Resumo:** O estilo de onde vieram os outros, escondido numa dança de família que ninguém sabe explicar.
-**Limite:** O corpo que não nasceu para ela para no meio da dança.
-**Técnica 1 › Nota:** A primeira volta da dança, com a lâmina na mão.
-**Técnica 2 › Nota:** Do nascer ao pôr, sem parar para respirar.
+**Resumo:** Giro contínuo guardado como cantiga de trabalho numa ilha alta, quase perdido até ser reposto em prática de lâmina.
+**Limite:** Corpo sem preparo completo trava o coração e a respiração no meio da sequência.
+**Técnica 1 › Nota:** Abre o primeiro arco completo com o ferro alinhado ao ombro.
+**Técnica 2 › Nota:** Emenda um giro atrás do outro sem pausar o fôlego do início ao fim.
 <!-- dados: {"_col":"POWER_PATHS","_ord":42,"id":"VIA-RES-SOL","systemId":"respiracao","name":"Dança do Sol","rarity":"lendaria","element":"fogo","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"RES-80","name":"Passo da Aurora","stage":3,"cost":20,"kind":"ataque","power":23,"note":"§Técnica 1 › Nota","element":"fogo"},{"id":"RES-81","name":"Dança Inteira","stage":5,"cost":34,"kind":"ataque","power":32,"note":"§Técnica 2 › Nota","element":"fogo","selfDamage":6}],"known":[]} -->
 
 ## VIA-KIX-CASCO — Escola do Casco
 `coleção: POWER_PATHS`
-**Resumo:** Entrega leite, ara roça e corre de cachorro com peso nas costas. A luta vem depois, e vem forte.
-**Limite:** Honesta demais: quem conhece a pose já sabe o que vem.
-**Técnica 1 › Nota:** Parece simples porque foi repetido mil manhãs.
+**Resumo:** Rotina bruta de estiva: puxar carga pesada, subir escada de corda e aguentar sol alto antes mesmo de aprender a fechar o punho.
+**Limite:** Postura franca demais; veterano que lê o primeiro movimento já calcula o segundo.
+**Técnica 1 › Nota:** Funciona sem truque porque foi martelado toda manhã até virar reflexo.
 <!-- dados: {"_col":"POWER_PATHS","_ord":43,"id":"VIA-KIX-CASCO","systemId":"ki","name":"Escola do Casco","rarity":"comum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"KIX-20","name":"Punho de Entregador","stage":1,"cost":8,"kind":"ataque","power":12,"note":"§Técnica 1 › Nota"},{"id":"KIX-21","name":"Clarão de Testa","stage":2,"cost":12,"kind":"controle","power":6,"note":"Luz nos olhos na hora do golpe.","status":"cego"},{"id":"KIX-22","name":"Onda de Mãos Juntas","stage":4,"cost":26,"kind":"ataque","power":25,"note":"Junta, segura, solta."}],"known":["CAN-MESTRE-KAME-ROSHI","CAN-YAMCHA","CAN-VIDEL","CAN-KURIRIN"]} -->
 
 ## VIA-KIX-GARCA — Escola da Garça
 `coleção: POWER_PATHS`
-**Resumo:** Voo alto, dedo reto e disciplina de quartel. Ensina primeiro a acertar, depois a ter pena.
-**Limite:** Os golpes grandes tiram anos de quem insiste neles.
-**Técnica 3 › Nota:** Mede o alvo entre os dedos e tira o chão dele.
+**Resumo:** Visão de alto, ponta de dedo rígida e frieza de ronda militar. Treina primeiro a acertar o centro, depois a pensar se devia.
+**Limite:** Os tiros mais pesados desgastam a vida útil dos pulmões e dos tendões.
+**Técnica 3 › Nota:** Enquadra a brecha entre as mãos abertas e afunda o piso em volta do alvo.
 <!-- dados: {"_col":"POWER_PATHS","_ord":44,"id":"VIA-KIX-GARCA","systemId":"ki","name":"Escola da Garça","rarity":"comum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"KIX-30","name":"Dedo Reto","stage":1,"cost":10,"kind":"ataque","power":12,"note":"Um fio de ki fino como agulha."},{"id":"KIX-31","name":"Voo de Vigia","stage":2,"cost":10,"kind":"mobilidade","power":0,"note":"De cima, todo mundo parece devagar."},{"id":"KIX-32","name":"Triângulo no Chão","stage":4,"cost":26,"kind":"ataque","power":26,"note":"§Técnica 3 › Nota","selfDamage":6}],"known":["CAN-TENSHINHAN","ANT-02"]} -->
 
 ## VIA-KIX-EREMITA — Ki de Eremita
 `coleção: POWER_PATHS`
-**Resumo:** Meditação, chá e uma paciência irritante. O ki quase some, e aparece inteiro num instante.
-**Limite:** Uma emoção forte desfaz semanas de silêncio.
-**Técnica 1 › Nota:** O sensor mais atento sente só um passarinho.
+**Resumo:** Pausa longa, respiração contada e paciência de quem vigia farol sem companhia. O ki baixa quase a zero e explode inteiro no instante certo.
+**Limite:** Um ataque de raiva joga fora semanas inteiras de contenção.
+**Técnica 1 › Nota:** Quem rastreia aura sente apenas um sopro pequeno, igual ave parada no galho.
 <!-- dados: {"_col":"POWER_PATHS","_ord":45,"id":"VIA-KIX-EREMITA","systemId":"ki","name":"Ki de Eremita","rarity":"incomum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"KIX-40","name":"Ki Apagado","stage":1,"cost":6,"kind":"mobilidade","power":0,"note":"§Técnica 1 › Nota"},{"id":"KIX-41","name":"Mão Sobre a Ferida","stage":2,"cost":14,"kind":"cura","power":0,"note":"Empresta um pouco do próprio ki.","heal":14},{"id":"KIX-42","name":"Feixe em Espiral","stage":4,"cost":26,"kind":"ataque","power":25,"note":"Demora a juntar e não desvia de nada."}],"known":["CAN-PICCOLO","CAN-GOHAN","NPC-014"]} -->
 
 ## VIA-KIX-GUERREIRO — Sangue de Guerreiro
 `coleção: POWER_PATHS`
-**Resumo:** De uma ilha que já não existe. Apanha, sara e volta mais forte, com fome para uma semana.
-**Limite:** O orgulho briga junto; no calor da luta, esquece quem é amigo.
+**Resumo:** Povo de quebra-mar acostumado a tomar tranco pesado sem largar o posto. Quanto mais amarga a derrota, mais rijo o sujeito volta no dia seguinte.
+**Limite:** O gênio duro fala mais alto no aperto, fazendo o sujeito esquecer quem está do próprio lado.
 <!-- dados: {"_col":"POWER_PATHS","_ord":46,"id":"VIA-KIX-GUERREIRO","systemId":"ki","name":"Sangue de Guerreiro","rarity":"lendaria","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"KIX-50","name":"Volta Mais Forte","stage":3,"cost":18,"kind":"suporte","power":0,"note":"A dor vira degrau.","axesBoost":{"PD":1,"RV":1}},{"id":"KIX-51","name":"Aura Dourada","stage":5,"cost":34,"kind":"ataque","power":33,"note":"O cabelo levanta e o mar abaixa."}],"known":["CAN-VEGETA","CAN-GOKU"]} -->
 
 ## VIA-FER-LAMINA-MASSIVA — Aço Pesado
 `coleção: POWER_PATHS`
-**Resumo:** Uma placa de ferro grande demais para se chamar de espada. O segredo é não ter segredo.
-**Limite:** Cansa os ombros e não perdoa golpe no vazio.
+**Resumo:** Chapa grossa demais para caber na cintura, forjada quase como viga de convés. Não esconde astúcia: derruba pelo tamanho e pelo braço que empurra.
+**Limite:** Destrói o ombro em duelo demorado e cobra caríssimo quando o golpe erra o alvo.
 <!-- dados: {"_col":"POWER_PATHS","_ord":47,"id":"VIA-FER-LAMINA-MASSIVA","systemId":"ferro_negro","name":"Aço Pesado","rarity":"comum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"FER-20","name":"Giro de Cintura","stage":2,"cost":12,"kind":"ataque","power":17,"note":"Quem está em volta que se abaixe."},{"id":"FER-21","name":"Fender Escudo","stage":3,"cost":18,"kind":"ataque","power":21,"note":"Escudo, braço e dono, nessa ordem."},{"id":"FER-22","name":"Ferro sobre Ferro","stage":4,"cost":24,"kind":"ataque","power":25,"note":"Bate até a armadura desistir."}],"known":["CAN-PIPPIN","CAN-GUTS"]} -->
 
 ## VIA-FER-CACADOR — Caçador de Estrada
 `coleção: POWER_PATHS`
-**Resumo:** Virote, armadilha, faca escondida. Sobrevive quem chega ao acampamento primeiro.
-**Limite:** Munição acaba, e terreno aberto não esconde ninguém.
+**Resumo:** Armadilha de corda, ponta de ferro no sapato e virote preparado na véspera. Vence quem escolheu o mato ou o beco antes de a briga começar.
+**Limite:** Estoque de munição seca rápido, e praia aberta sem abrigo entrega tudo.
 <!-- dados: {"_col":"POWER_PATHS","_ord":48,"id":"VIA-FER-CACADOR","systemId":"ferro_negro","name":"Caçador de Estrada","rarity":"comum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"FER-30","name":"Faca de Bota","stage":1,"cost":6,"kind":"ataque","power":14,"note":"A última arma, usada primeiro."},{"id":"FER-31","name":"Laço na Trilha","stage":2,"cost":10,"kind":"controle","power":6,"note":"Corda fina na altura do tornozelo.","status":"preso"},{"id":"FER-32","name":"Virote de Alcatrão","stage":3,"cost":16,"kind":"ataque","power":20,"note":"Gruda, queima e não solta.","element":"fogo"},{"id":"FER-33","name":"Emboscada Fechada","stage":4,"cost":24,"kind":"ataque","power":25,"note":"O desfiladeiro inteiro era armadilha."}],"known":["CAN-JUDEAU","NPC-012"]} -->
 
 ## VIA-FER-DUELISTA — Lâmina de Ofício
 `coleção: POWER_PATHS`
-**Resumo:** Esgrima aprendida em guerra paga. Economiza passo, palavra e, quando pode, gente.
-**Limite:** Contra bicho sem forma humana, metade das lições não serve.
-**Técnica 1 › Nota:** O golpe passa rente e gasta a força no ar.
-**Técnica 3 › Nota:** Luta como se o batalhão ainda estivesse ao lado.
-**Técnica 4 › Nota:** O inimigo olha a bandeira, e é o erro dele.
+**Resumo:** Esgrima prática aprendida sob contrato de guerra. Corta passo sobrando, poupa conversa e procura encerrar a conta no primeiro erro do rival.
+**Limite:** Frente a fera sem postura de gente, metade das defesas não serve para nada.
+**Técnica 1 › Nota:** Desvia um palmo para o lado e deixa o ferro inimigo desperdiçar força no vazio.
+**Técnica 3 › Nota:** Avança no ritmo cerrado de quem cobria flanco junto a outros dez.
+**Técnica 4 › Nota:** Prende os olhos do rival no estandarte erguido enquanto entra pelo lado oposto.
 <!-- dados: {"_col":"POWER_PATHS","_ord":49,"id":"VIA-FER-DUELISTA","systemId":"ferro_negro","name":"Lâmina de Ofício","rarity":"incomum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"FER-40","name":"Desvio Curto","stage":1,"cost":6,"kind":"defesa","power":6,"note":"§Técnica 1 › Nota"},{"id":"FER-41","name":"Ponto na Junta","stage":2,"cost":12,"kind":"ataque","power":16,"note":"Toda armadura tem uma dobra."},{"id":"FER-42","name":"Dança da Companhia","stage":3,"cost":18,"kind":"ataque","power":21,"note":"§Técnica 3 › Nota"},{"id":"FER-43","name":"Golpe de Bandeira","stage":4,"cost":24,"kind":"ataque","power":25,"note":"§Técnica 4 › Nota"}],"known":["CAN-CASCA","CAN-SERPICO","CAN-GRIFFITH"]} -->
 
 ## VIA-FER-MARCADO — Marcado
 `coleção: POWER_PATHS`
-**Resumo:** Uma marca que sangra quando a noite tem companhia. Quem a carrega dorme pouco e acorda armado.
-**Limite:** Atrai o que caça no escuro, e quem anda junto paga também.
-**Técnica 2 › Nota:** O golpe de quem já brigou com coisa pior.
+**Resumo:** Ferrete antigo na pele que esquenta feito brasa quando ameaça noturna ronda por perto. Quem carrega o sinal perde o sono e dorme de bota calçada.
+**Limite:** Atrai bicho e assombração para o mesmo acampamento, pondo em risco quem dorme ao lado.
+**Técnica 2 › Nota:** Golpe seco de quem já apanhou de coisas bem piores antes do amanhecer.
 <!-- dados: {"_col":"POWER_PATHS","_ord":50,"id":"VIA-FER-MARCADO","systemId":"ferro_negro","name":"Marcado","rarity":"rara","summary":"§Resumo","limit":"§Limite","uses":["FER-05"],"techniques":[{"id":"FER-50","name":"Sangue Avisa","stage":1,"cost":6,"kind":"percepcao","power":0,"note":"A marca arde antes de o cachorro latir."},{"id":"FER-51","name":"Sal e Ferro","stage":2,"cost":12,"kind":"ataque","power":16,"note":"§Técnica 2 › Nota","natureOverride":"VITAL"},{"id":"FER-52","name":"Noite em Claro","stage":4,"cost":24,"kind":"ataque","power":25,"note":"Bate até amanhecer.","natureOverride":"VITAL"}],"known":[]} -->
 
 ## VIA-ALQ-ACO-E-PEDRA — Aço e Pedra
 `coleção: POWER_PATHS`
-**Resumo:** Muro, estaca, corrente. O alquimista de obra, que também conserta a ponte depois da briga.
-**Limite:** Precisa do material certo ao alcance da mão.
+**Resumo:** Trilho, pilastra, estaca e corrente erguidos no susto. O ofício do mestre de obra que derruba a ponte de manhã e refaz o arco antes do jantar.
+**Limite:** Sem ferro, pedra ou terra ao alcance dos dedos, a mão trabalha vazia.
 <!-- dados: {"_col":"POWER_PATHS","_ord":51,"id":"VIA-ALQ-ACO-E-PEDRA","systemId":"alquimia","name":"Aço e Pedra","rarity":"comum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"ALQ-20","name":"Punho da Praça","stage":3,"cost":16,"kind":"ataque","power":20,"note":"O calçamento levanta e fecha a mão.","element":"terra"},{"id":"ALQ-21","name":"Corrente do Cais","stage":3,"cost":14,"kind":"controle","power":9,"note":"A âncora vira grilhão.","status":"preso"},{"id":"ALQ-22","name":"Canhão de Entulho","stage":4,"cost":22,"kind":"ataque","power":24,"note":"Refaz o que caiu e devolve com pressa.","element":"terra"}],"known":["CAN-ALPHONSE-ELRIC","CAN-EDWARD-ELRIC","CAN-ALEX-LOUIS-ARMSTRONG","CAN-IZUMI-CURTIS","ORIG-KAIRO"]} -->
 
 ## VIA-ALQ-CHAMA — Alquimia da Chama
 `coleção: POWER_PATHS`
-**Resumo:** Muda o ar e risca a luva. Um estalo de dedos, e a conta chega para a rua inteira.
-**Limite:** Luva molhada não faz faísca; em lugar fechado, falta ar para todos.
+**Resumo:** Mexe na mistura do ar ao redor e risca mecha de estopa seca. Quando a chama dispara, a conta de estrago sobra para o quarteirão inteiro.
+**Limite:** Pavio encharcado falha no pior instante; dentro de cabine fechada, o fogo come o ar de todo mundo.
 <!-- dados: {"_col":"POWER_PATHS","_ord":52,"id":"VIA-ALQ-CHAMA","systemId":"alquimia","name":"Alquimia da Chama","rarity":"incomum","element":"fogo","summary":"§Resumo","limit":"§Limite","uses":["ALQ-05"],"techniques":[{"id":"ALQ-30","name":"Estalo","stage":1,"cost":10,"kind":"ataque","power":13,"note":"Uma faísca no ponto exato.","element":"fogo"},{"id":"ALQ-31","name":"Fio de Fogo","stage":2,"cost":14,"kind":"ataque","power":16,"note":"O fogo segue uma linha que só ele vê.","element":"fogo"},{"id":"ALQ-32","name":"Muro de Labareda","stage":4,"cost":22,"kind":"ataque","power":25,"note":"Ninguém passa, nem a fumaça.","element":"fogo"}],"known":["CAN-ROY-MUSTANG"]} -->
 
 ## VIA-ALQ-CORPO-E-ERVAS — Alquimia de Cura
 `coleção: POWER_PATHS`
-**Resumo:** Vinda de terras do leste: lê o fluxo da terra e devolve ao corpo o que saiu do lugar.
-**Limite:** Só devolve o que ainda está lá; braço perdido continua perdido.
-**Técnica 1 › Nota:** Cinco agulhas, um círculo e uma ferida a menos.
+**Resumo:** Prática de botica de porto distante que lê as linhas do piso para recolocar osso, músculo e veia de volta no eixo certo.
+**Limite:** Só recompõe o que ainda sobrou no corpo; membro decepado continua perdido.
+**Técnica 1 › Nota:** Espeta cinco agulhas em arco, fecha o giz e estanca o corte antes do desmaio.
 <!-- dados: {"_col":"POWER_PATHS","_ord":53,"id":"VIA-ALQ-CORPO-E-ERVAS","systemId":"alquimia","name":"Alquimia de Cura","rarity":"incomum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"ALQ-40","name":"Agulhas no Chão","stage":1,"cost":10,"kind":"cura","power":0,"note":"§Técnica 1 › Nota","heal":14},{"id":"ALQ-41","name":"Pulso da Terra","stage":3,"cost":14,"kind":"percepcao","power":0,"note":"Sente quem pisa no mesmo chão."},{"id":"ALQ-42","name":"Raiz que Puxa","stage":3,"cost":16,"kind":"ataque","power":19,"note":"A terra segura o pé e cobra o tombo.","element":"terra"},{"id":"ALQ-43","name":"Lâmina à Distância","stage":4,"cost":22,"kind":"ataque","power":24,"note":"Risca aqui, corta lá.","element":"terra"}],"known":["CHAR-002"]} -->
 
 ## VIA-ALQ-DESMONTE — Alquimia do Desmonte
