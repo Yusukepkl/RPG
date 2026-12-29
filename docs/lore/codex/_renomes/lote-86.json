@@ -200,6 +200,106 @@
     "RUN-HAB-xerath-olho-da-destruicao": {
       "nome": "Coluna de Miolo-Aceso",
       "trocar": []
+    },
+    "RUN-HAB-xerath-orbe-eletrizante": {
+      "nome": "Esfera de Trava-Distante",
+      "trocar": []
+    },
+    "RUN-HAB-xerath-ritual-arcano": {
+      "nome": "Morteiro de Ancoragem-Azul",
+      "trocar": []
+    },
+    "RUN-HAB-xin-zhao-determinacao": {
+      "nome": "Cadência de Três-Estocadas",
+      "trocar": []
+    },
+    "RUN-HAB-xin-zhao-golpe-de-tres-garras": {
+      "nome": "Trinca de Sobe-Queixo",
+      "trocar": []
+    },
+    "RUN-HAB-xin-zhao-vento-vira-relampago": {
+      "nome": "Varredura e Ponta-Reta",
+      "trocar": []
+    },
+    "RUN-HAB-xin-zhao-investida-audaciosa": {
+      "nome": "Arranco de Desafio-Longo",
+      "trocar": []
+    },
+    "RUN-HAB-xin-zhao-guarda-crescente": {
+      "nome": "Roda de Repulsa-Fechada",
+      "trocar": []
+    },
+    "RUN-HAB-yasuo-estilo-do-errante": {
+      "nome": "Manto de Brisa-Andada",
+      "trocar": []
+    },
+    "RUN-HAB-yasuo-tempestade-de-aco": {
+      "nome": "Estocada de Giro-Seco",
+      "trocar": []
+    },
+    "RUN-HAB-yasuo-parede-de-vento": {
+      "nome": "Tapume de Ventania-Parada",
+      "trocar": []
+    },
+    "RUN-HAB-yasuo-espada-agil": {
+      "nome": "Passagem de Lâmina-Rasteira",
+      "trocar": []
+    },
+    "RUN-HAB-yasuo-ultimo-suspiro": {
+      "nome": "Salto de Tranca-no-Ar",
+      "trocar": []
+    },
+    "RUN-HAB-yone-estilo-do-cacador": {
+      "nome": "Troca de Aço e Rubi",
+      "trocar": []
+    },
+    "RUN-HAB-yone-aco-mortal": {
+      "nome": "Bote de Vendaval-Raso",
+      "trocar": []
+    },
+    "RUN-HAB-yone-fenda-espiritual": {
+      "nome": "Arco de Corte-Coberto",
+      "trocar": []
+    },
+    "RUN-HAB-yone-desatar-da-alma": {
+      "nome": "Saída de Casco-Fincado",
+      "trocar": []
+    },
+    "RUN-HAB-yone-destino-selado": {
+      "nome": "Risco de Fila-Puxada",
+      "trocar": []
+    },
+    "RUN-HAB-yorick-pastor-de-almas": {
+      "nome": "Chamado de Cova-Aberta",
+      "trocar": []
+    },
+    "RUN-HAB-yorick-extrema-uncao": {
+      "nome": "Pazada de Vala-Cheia",
+      "trocar": []
+    },
+    "RUN-HAB-yorick-procissao-sombria": {
+      "nome": "Cerca de Mão-Cinza",
+      "trocar": []
+    },
+    "RUN-HAB-yorick-nevoa-dos-lamentos": {
+      "nome": "Salpico de Bando-Solto",
+      "trocar": []
+    },
+    "RUN-HAB-yorick-louvor-das-ilhas": {
+      "nome": "Escolta da Dama-Pálida",
+      "trocar": []
+    },
+    "RUN-HAB-yunara-voto-as-primeiras-terras": {
+      "nome": "Fagulha de Fresta-Exata",
+      "trocar": []
+    },
+    "RUN-HAB-yunara-cultivacao-do-espirito": {
+      "nome": "Terço de Pulso-Rápido",
+      "trocar": []
+    },
+    "RUN-HAB-yunara-arco-do-julgamento-arco-da-ruina": {
+      "nome": "Conta de Freio e Feixe",
+      "trocar": []
     }
   }
 }

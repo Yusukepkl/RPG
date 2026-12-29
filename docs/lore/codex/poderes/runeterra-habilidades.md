@@ -5558,178 +5558,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-xerath-orbe-eletrizante — Orbe Eletrizante (Xerath E)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: SS · campeão: Xerath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Xerath atira uma esfera instável de luz azul que atordoa o primeiro alvo atingido. Quanto mais chão o orbe cruza antes de bater, mais tempo a descarga deixa a vítima dura e sem reação.
-**Custo e limite:** De perto o choque mal faz piscar, deixando o mago vulnerável a quem pula direto em seu peito; qualquer guarda menor no caminho também segura o orbe.
+**Efeito narrativo:** O conjurador atira uma esfera instável de luz azulada que atordoa o primeiro corpo que encontrar. Quanto mais chão o disparo cruza antes do impacto, mais tempo a descarga deixa a vítima travada sem reação.
+**Custo e limite:** A queima-roupa o choque mal faz piscar, deixando o usuário aberto a quem pula direto no peito; qualquer guarda menor na frente também engole a bola.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Xerath#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-xerath-ritual-arcano — Lança de Cinza Quente (Xerath R)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 5 · rank: SSS · campeão: Xerath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O ser de pedra finca âncoras de energia no solo e se transforma numa bateria viva capaz de chover várias rajadas arqueadas a distâncias enormes. Cada disparo acerta com estrondo uma roda pequena e derruba fugas que já pareciam salvas.
-**Custo e limite:** Enquanto lança a saraivada, Xerath não dá um único passo para o lado e fica indefeso contra assassinos rápidos que o alcancem pelas costas.
+**Efeito narrativo:** O conjurador finca âncoras de energia no chão e vira uma bateria viva capaz de chover várias rajadas em arco a distâncias enormes. Cada disparo explode com estrondo uma roda curta e derruba quem já corria pensando ter fugido.
+**Custo e limite:** Enquanto despeja a saraivada, não dá um único passo para o lado e fica entregue contra quem consegue chegar rápido pelas costas.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Xerath#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-xin-zhao-determinacao — Determinação (Leôncio Vereda P)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: C · campeão: Leôncio Vereda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A cada três golpes firmes ou estocadas compridas da lança, a disciplina demaciana de Leôncio Vereda acerta mais pesado e fecha cortes pequenos na própria pele, sustentando o guerreiro em duelos longos.
-**Custo e limite:** Exige ritmo constante acertando o oponente; se ficar preso à distância levando flecha sem encostar a ponta da arma, o alento não vem.
+**Efeito narrativo:** A cada três golpes firmes ou estocadas compridas da lança, a mão do guerreiro pesa mais fundo e fecha cortes pequenos na própria pele, sustentando o fôlego em duelos compridos.
+**Custo e limite:** Pede ritmo firme acertando alguém; quem fica preso à distância levando flecha sem encostar a ponta da haste não vê o alento voltar.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/XinZhao#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-xin-zhao-golpe-de-tres-garras — Golpe de Três Garras (Leôncio Vereda Q)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Leôncio Vereda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Leôncio Vereda encadeia três golpes ligeiros e brutais com a ponta da lança, encurtando a pausa das outras manobras a cada acerto. O terceiro impacto entra por baixo do queixo e joga o adversário no ar sem defesa.
-**Custo e limite:** Quem recua antes do terceiro golpe escapa ileso da derrubada, forçando o senescal a correr atrás ou perder a abertura.
+**Efeito narrativo:** O lanceiro encadeia três batidas ligeiras e secas com a haste, encurtando a pausa das outras manobras a cada acerto. O terceiro golpe entra por baixo do queixo e ergue o rival no ar sem guarda.
+**Custo e limite:** Quem recua antes da terceira pancada foge ileso da queda, obrigando o atacante a perseguir ou perder o embalo.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/XinZhao#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-xin-zhao-vento-vira-relampago — Vento Vira Relâmpago (Leôncio Vereda W)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Leôncio Vereda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ele abre a guarda com um corte largo em cone à frente e logo dispara uma estocada reta comprida que atravessa inimigos, pesa o passo e desafia quem foi tocado pela ponta.
-**Custo e limite:** A parada curta durante a varredura e o risco reto da estocada deixam a manobra fácil de prever e desviar lateralmente.
+**Efeito narrativo:** A manobra abre espaço com um corte largo em leque à frente e logo emenda uma estocada reta comprida que fura a fila, pesa as pernas e desafia quem foi tocado pela ponta.
+**Custo e limite:** A parada curta durante a varredura e a linha reta da estocada entregam o movimento cedo demais para quem esquiva de lado.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/XinZhao#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-xin-zhao-investida-audaciosa — Investida Audaciosa (Leôncio Vereda E)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · campeão: Leôncio Vereda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O lanceiro dispara em linha reta rumo ao rival — cobrindo um trecho ainda maior se o inimigo estiver desafiado pela ponta da lança —, desacelera todos ao redor na chegada e gira os braços atacando muito mais depressa.
-**Custo e limite:** A investida serve para entrar, mas não oferece caminho fácil de recuo; avançar sem apoio no meio de muitos braços prende o guerreiro lá dentro.
+**Efeito narrativo:** O combatente dispara reto rumo ao alvo — cobrindo distância bem maior se a presa já tiver sido desafiada pela ponta da lança —, desacelera os próximos na chegada e gira os braços atacando bem mais depressa.
+**Custo e limite:** A arrancada serve para entrar, mas não oferece volta simples; pular sem apoio no meio de muitos braços prende o lanceiro no cerco.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/XinZhao#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-xin-zhao-guarda-crescente — Guarda Crescente (Leôncio Vereda R)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: A · campeão: Leôncio Vereda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Leôncio Vereda gira a lança num círculo largo varrendo para longe todo rival que não estava desafiado, enquanto o giro cria uma parede invisível ao redor dele capaz de anular qualquer tiro ou magia disparada de fora da roda.
-**Custo e limite:** Quem já estava desafiado ou consegue cruzar para dentro do círculo continua acertando o senescal normalmente, e só ataques encaixados por ele esticam um pouco o tempo do giro.
+**Efeito narrativo:** Um giro largo da lança varre para fora da roda todo inimigo que não foi desafiado, enquanto o vento da haste ergue uma parede invisível capaz de cortar tiros e feitiços vindos de fora do círculo.
+**Custo e limite:** Quem já estava desafiado ou consegue cruzar para dentro da roda continua acertando normalmente; só golpes encaixados esticam um pouco o giro.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/XinZhao#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yasuo-estilo-do-errante — Estilo do Errante (Yasuo P)
 `sistema: respiracao · escola: Escola do Vento · estágio: 1 · rank: B · campeão: Yasuo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O andar contínuo carrega uma brisa fechada ao redor do pano azul até virar escudo de vento que engole o primeiro golpe; o fio da katana ainda busca frestas com precisão dobrada em cada investida.
-**Custo e limite:** A camada de ar se desfaz logo depois de aparar a pancada e não protege quem fica plantado no chão sem se mover.
+**Efeito narrativo:** O caminhar constante carrega uma brisa fechada ao redor do casaco até virar escudo de ar que engole a primeira pancada; o fio da lâmina curva ainda procura frestas na guarda com precisão dobrada a cada avanço.
+**Custo e limite:** A camada de vento estoura logo depois de aparar um golpe e nunca carrega para quem fica parado feito poste no convés.
 **Sistema base:** respiracao
-**Fonte:** lol-ddragon/16.24.1/Yasuo#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yasuo-tempestade-de-aco — Roda de Bainha Baixa (Yasuo Q)
 `sistema: respiracao · escola: Escola do Vento · estágio: 2 · rank: A · campeão: Yasuo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Yasuo estoca a katana em linha reta e levanta vento nas pontas do corte; no terceiro golpe em sequência, solta um furacão estreito que varre a fila à frente e joga os rivais no ar.
-**Custo e limite:** A lâmina exige empunhadura firme e o redemoinho só carrega se os dois ataques anteriores mantiverem o compasso sem pausa longa.
+**Efeito narrativo:** O espadachim estoca o aço em linha reta e puxa ar nas pontas do talho; na terceira batida em seguida, solta um furacão estreito que varre a fila à frente e suspende os inimigos no ar.
+**Custo e limite:** A lâmina exige pegada firme, e o redemoinho só arma se as duas estocadas anteriores mantiverem o compasso sem pausa longa.
 **Sistema base:** respiracao
-**Fonte:** lol-ddragon/16.24.1/Yasuo#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yasuo-parede-de-vento — Parede de Vento (Yasuo W)
 `sistema: respiracao · escola: Escola do Vento · estágio: 2 · rank: A · campeão: Yasuo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um corte transversal ergue uma muralha densa de ventania que engole flechas, balas, bombas e magias arremessadas no ar.
-**Custo e limite:** A barreira fica parada no ponto onde nasce, deixa passar golpes de corpo a corpo e abre as costas a quem contorna pelas laterais.
+**Efeito narrativo:** Um talho transversal ergue uma cortina grossa de ventania que engole flechas, balas de chumbo, bombas e projéteis de feitiço lançados pelo ar.
+**Custo e limite:** A parede fica pregada onde nasceu, deixa passar pancadas de corpo a corpo e escancara as costas para quem contorna pela lateral.
 **Sistema base:** respiracao
-**Fonte:** lol-ddragon/16.24.1/Yasuo#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yasuo-espada-agil — Espada Ágil (Yasuo E)
 `sistema: respiracao · escola: Escola do Vento · estágio: 3 · rank: A · campeão: Yasuo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Yasuo atravessa um alvo próximo deslizando rente ao piso com a espada cruzada no peito, encurtando terreno e preparando o giro cortante que acompanha a corrida.
-**Custo e limite:** Cada inimigo marcado só serve de apoio uma vez por janela curta, e o espadachim não recua se errar o ritmo da travessia.
+**Efeito narrativo:** O duelista atravessa um rival próximo deslizando rente às tábuas com a lâmina cruzada no peito, encurtando espaço e preparando o corte girado que acompanha a passada.
+**Custo e limite:** Cada adversário marcado só serve de apoio uma vez por janela curta, e quem erra o ritmo da travessia fica sem escape fácil.
 **Sistema base:** respiracao
-**Fonte:** lol-ddragon/16.24.1/Yasuo#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yasuo-ultimo-suspiro — Último Suspiro (Yasuo R)
 `sistema: respiracao · escola: Escola do Vento · estágio: 5 · rank: S · campeão: Yasuo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Quando um adversário é atirado ao alto, Yasuo salta até ele em um riscar de lâmina, segura o alvo suspenso sob uma saraivada de cortes de vento e cai já com o aço mais faminto por frestas.
-**Custo e limite:** Depende de alguém já estar no ar para disparar e deixa o errante exposto sob o ponto onde aterrissa quando a ventania acaba.
+**Efeito narrativo:** Quando um inimigo é jogado para o alto, o espadachim salta até ele num riscar de aço, segura o alvo suspenso sob uma saraivada de cortes de vento e cai com o fio mais afiado contra couraças.
+**Custo e limite:** Exige alguém já fora do chão para disparar e deixa quem atacou exposto exatamente sob o ponto de pouso quando a ventania para.
 **Sistema base:** respiracao
-**Fonte:** lol-ddragon/16.24.1/Yasuo#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yone-estilo-do-cacador — Estilo do Caçador (Yone P)
 `sistema: reiatsu · escola: Caçadores de Azakana · estágio: 1 · rank: B · campeão: Yone · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Yone alterna entre o aço forjado para a carne e a espada rubra de espírito, dividindo a pressão entre ferimento físico e corte espiritual enquanto apura a mira da máscara rachada.
-**Custo e limite:** O ritmo das duas lâminas cobra leitura limpa do alvo, perdendo fio quando o caçador não consegue encadear golpes de perto.
+**Efeito narrativo:** O lutador alterna entre o aço forjado para a carne e uma espada rubra de espírito, repartindo a pressão entre talho comum e corte espiritual enquanto apura a leitura das frestas da guarda.
+**Custo e limite:** A dança das duas lâminas exige contato de perto e perde fio sempre que o combatente não consegue emendar golpes em sequência.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Yone#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yone-aco-mortal — Aço Mortal (Yone Q)
 `sistema: reiatsu · escola: Caçadores de Azakana · estágio: 2 · rank: A · campeão: Yone · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A estocada seca perfura a linha à frente com o aço comum; depois de firmar duas batidas seguidas, Yone se atira junto de uma onda de ar que suspende quem tenta bloquear a passagem.
-**Custo e limite:** A rajada frontal entrega o sentido do avanço por um instante e pune o caçador se o rival desviar para o lado.
+**Efeito narrativo:** A estocada seca fura a linha à frente com a lâmina comum; após encaixar duas batidas seguidas, o espadachim se atira junto de uma rajada de ar que ergue quem tenta barrar a passagem.
+**Custo e limite:** A rajada frontal denuncia a direção do bote por um instante e castiga quem avança caso o rival pule para o lado.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Yone#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yone-fenda-espiritual — Fenda Espiritual (Yone W)
 `sistema: reiatsu · escola: Caçadores de Azakana · estágio: 2 · rank: A · campeão: Yone · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um arco largo da espada rubra rasga o espaço em leque à frente de Yone, cobrando tributo na vitalidade do alvo e puxando uma cobertura protetora que engrossa quanto mais inimigos são tocados.
-**Custo e limite:** Um giro no vazio devolve apenas um sopro fraco de guarda e deixa o torso enfaixado aberto ao contra-ataque.
+**Efeito narrativo:** Um arco largo da lâmina rubra rasga o espaço em leque à frente, cobrando tributo no vigor do alvo e puxando uma película protetora que engrossa quanto mais inimigos forem atingidos.
+**Custo e limite:** Girar no ar sem acertar ninguém devolve só um sopro magro de guarda e deixa o peito escancarado para o troco.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Yone#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yone-desatar-da-alma — Desatar da Alma (Yone E)
 `sistema: reiatsu · escola: Caçadores de Azakana · estágio: 3 · rank: A · campeão: Yone · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Yone abandona o corpo físico por um fôlego curto em forma de espírito veloz, acumulando marcas em cada golpe acertado antes de estalar de volta para trás rasgando a ferida marcada.
-**Custo e limite:** O corpo imóvel fica visível no ponto de saída, obrigando o caçador a encerrar a investida antes de ser cercado no retorno.
+**Efeito narrativo:** O duelista solta o espírito para fora da carne por um fôlego curto, correndo leve e deixando marcas em cada golpe acertado antes de estalar de volta para o corpo rasgando a ferida marcada.
+**Custo e limite:** O casco parado fica à vista no ponto de saída, obrigando o atacante a encerrar o bote antes que cerquem o lugar do retorno.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Yone#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yone-destino-selado — Destino Selado (Yone R)
 `sistema: reiatsu · escola: Caçadores de Azakana · estágio: 5 · rank: S · campeão: Yone · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Num clarão reto, Yone atravessa uma faixa longa de terreno, puxa todos os alcançados para o centro do corte e surge atrás da fila com as duas lâminas cruzadas no ar.
-**Custo e limite:** O aviso luminoso no chão dá fôlego para esquivas laterais, e errar o corredor joga Yone isolado no meio do campo adversário.
+**Efeito narrativo:** Num clarão reto, o guerreiro atravessa uma faixa longa de terreno, puxa todos os alcançados para o meio do talho e surge atrás da fila com as duas lâminas cruzadas no ar.
+**Custo e limite:** O risco luminoso no piso dá fôlego para esquivas laterais, e errar o corredor deixa o atacante sozinho no meio do bando rival.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Yone#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yorick-pastor-de-almas — Pastor de Almas (Yorick P)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: B · campeão: Yorick · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** As sepulturas cavadas ao redor de Yorick guardam ecos da Névoa Negra que ele ergue como Andarilhos da Névoa prontos para marchar em bando mordendo calcanhares.
-**Custo e limite:** Cada serviçal tomba fácil diante de um golpe certeiro e o monge precisa de cadáveres recentes ou covas preparadas para recompor o grupo.
+**Efeito narrativo:** As covas cavadas ao redor guardam restos de névoa fria que o coveiro ergue como serviçais cinzentos prontos para avançar em bando mordendo calcanhares.
+**Custo e limite:** Cada serviçal cai fácil sob uma pancada certeira, e o conjurador depende de corpos recentes ou valas já abertas para recompor a tropa.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Yorick#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yorick-extrema-uncao — Extrema-Unção (Yorick Q)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Yorick · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Yorick baixa a pá pesada com golpe duro que abre uma cova no chão e suga um gole de vigor para si; com três ou quatro sepulturas abertas, ergue os Andarilhos de uma só vez.
-**Custo e limite:** Exige distância de braço para acertar o ferro e perde embalo se o adversário mantiver pressão longe da pá.
+**Efeito narrativo:** Uma pazada pesada desce de cima, abre uma cova no solo e puxa um gole de vigor para quem bateu; com três ou quatro sepulturas abertas por perto, ergue o bando inteiro de uma só vez.
+**Custo e limite:** Exige alcance de braço para acertar o ferro e perde força quando o adversário mantém pressão longe da pá.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Yorick#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yorick-procissao-sombria — Procissão Sombria (Yorick W)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Yorick · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mãos pálidas brotam da terra em círculo e formam um muro estreito de carne cinzenta que prende quem estava dentro sem atrapalhar os passos de aliados.
-**Custo e limite:** A parede rui sob poucos golpes secos e deixa escapar qualquer lutador ágil que consiga saltar ou romper a borda.
+**Efeito narrativo:** Mãos pálidas brotam da terra em círculo e fecham um muro estreito de ossos e barro cinzento que prende quem estava ali dentro sem barrar o passo de aliados.
+**Custo e limite:** A parede desaba sob poucos golpes secos e deixa escapar qualquer lutador ligeiro capaz de saltar ou rasgar a borda.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Yorick#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yorick-nevoa-dos-lamentos — Névoa dos Lamentos (Yorick E)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: A · campeão: Yorick · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O monge arremessa um glóbulo da Névoa Negra que salpica o chão, pesa as pernas dos atingidos, rasga a guarda e faz todos os Andarilhos e a Donzela saltarem furiosos sobre a marca.
-**Custo e limite:** A poça escorre num arco previsível e não rende grande perseguição se o pacote de névoa acertar apenas pedra vazia.
+**Efeito narrativo:** O coveiro arremessa uma bola de névoa fria que respinga no piso, pesa as pernas dos atingidos, fura a guarda e faz todos os serviçais e a aparição escolta saltarem furiosos sobre a marca.
+**Custo e limite:** O lançamento segue um arco lento e fácil de ler, desperdiçando a investida do bando se o respingo cair apenas em pedra vazia.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Yorick#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yorick-louvor-das-ilhas — Louvor das Ilhas (Yorick R)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: S · campeão: Yorick · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Yorick convoca a Donzela da Névoa junto de uma pequena tropa de Andarilhos; ela flutua despejando feixes frios no mesmo alvo do monge e faz brotar novos serviçais do chão.
-**Custo e limite:** Se a Donzela for isolada e abatida, Yorick perde seu maior peso de cerco e volta a depender só da própria pá.
+**Efeito narrativo:** Uma aparição pálida surge flutuando junto de uma pequena tropa de serviçais; ela despeja feixes frios no mesmo alvo do coveiro e faz novas criaturas brotarem do chão.
+**Custo e limite:** Se os inimigos isolarem e derrubarem a aparição, o conjurador perde seu maior peso de cerco e volta a contar apenas com a própria pá.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Yorick#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yunara-voto-as-primeiras-terras — Voto às Primeiras Terras (Yunara P)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: C · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Quando o toque de Yunara acerta em cheia uma fresta crítica da guarda, suas contas soltam uma fagulha serena que atravessa além da proteção comum de couro e metal.
-**Custo e limite:** O brilho espiritual só desperta nos golpes mais precisos, ficando discreto diante de trocas desordenadas ou apressadas.
+**Efeito narrativo:** Quando o golpe encaixa em cheio numa fresta crítica da guarda, as contas da atiradora soltam uma centelha serena que atravessa além da proteção comum de couro e metal.
+**Custo e limite:** A centelha só acende nos acertos mais finos, passando despercebida em trocas apressadas ou desordenadas.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Yunara#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yunara-cultivacao-do-espirito — Cultivação do Espírito (Yunara Q)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: B · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada acerto contínuo enche o pulso de Yunara com energia do mosteiro; ao liberar a reserva, suas mãos disparam em cadência acelerada e espalham estilhaços luminosos contra rivais próximos.
-**Custo e limite:** Se ficar sem atacar por um período longo, a energia acumulada murcha depressa e obriga a sacerdotisa a recomeçar o ciclo.
+**Efeito narrativo:** Cada acerto contínuo carrega o pulso da combatente com calma acumulada; ao soltar a reserva, suas mãos disparam em cadência acelerada e espalham estilhaços claros contra rivais próximos.
+**Custo e limite:** Se ficar sem atacar por um tempo comprido, a carga murcha depressa e obriga a recomeçar o preparo do zero.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Yunara#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yunara-arco-do-julgamento-arco-da-ruina — Arco do Julgamento | Arco da Ruína (Yunara W)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: B · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Yunara lança uma conta giratória que freia perto dos inimigos e se alarga em pulso lento no ponto final; em transe, converte o disparo num feixe reto e veloz que rasga toda a fila e trava o avanço.
-**Custo e limite:** A conta comum pede leitura de trajetória antes de alcançar quem foge, enquanto o feixe revela claramente a posição da atiradora.
+**Efeito narrativo:** Uma conta giratória voa à frente, freia perto dos inimigos e se alarga num pulso lento no ponto final; durante o transe, o disparo vira um feixe reto e veloz que rasga a fila inteira e segura o avanço.
+**Custo e limite:** A conta comum pede leitura de trajetória antes de alcançar quem foge, enquanto o feixe reto entrega de graça a posição de quem atirou.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Yunara#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-yunara-passos-de-kanmei-sombra-intocavel — Passos de Kanmei | Sombra Intocável (Yunara E)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: B · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
