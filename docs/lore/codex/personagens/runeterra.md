@@ -3189,303 +3189,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-yone-o-perseguidor-de-ventos — Yone, o Perseguidor de Ventos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Yone em seus últimos anos vivo em Ionia, quando perseguia o irmão fugitivo Yasuo carregando o peso do dever da escola do vento.
-**Aparência:** Espadachim austero de cabelos pretos presos atrás, vestes azuis e escuras alinhadas, rosto cansado de estrada e duas espadas comuns presas à cintura.
+**Papel:** Espadachim mais velho de Ionia que cruza estradas e ancoradouros seguindo o rastro do irmão fugitivo Yasuo por dívida antiga com a própria escola.
+**Aparência:** Homem maduro de barba rala, cabelo castanho curto salpicado de grisalho, gibão bege de lona náutica gasto sobre calça verde-oliva, chapéu de palha rachado nas costas e facão reto embainhado em couro de arraia junto a uma faca de bordo.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Irmão mais velho de Yasuo e discípulo leal da escola do vento do mestre Souma em Ionia; perseguiu Yasuo por dever antes da tragédia que o levou ao mundo dos azakana.
-**Voz:** Severa, cansada e cheia de dor contida, responde curto quando alguém menciona rumores sobre seu irmão. Mantém a mão firme no cabo sem puxar a lâmina.
-**Fonte:** lor/set1/01IO056
-- "Se viu um espadachim de flauta passando por essa taverna, me diz pra qual porto ele embarcou e não se mete no assunto."
+**Laços:** Irmão mais velho de Yasuo e discípulo disciplinado do Estilo Wuju em Ionia; persegue os rastros do fugitivo de cais em cais em torno de Placidium de Navori, dividido entre o dever de sangue e o peso de ter que enfrentá-lo.
+**Voz:** Baixa, seca e cansada de tanta estrada, corta conversa mole com uma olhada rápida e guarda os dedos longe do cabo enquanto ainda busca resposta.
+**Fonte:** criação do jogo
+- "Se viu um espadachim bêbado de flauta pagar passagem aqui, aponta o cais certo e volta pro teu balcão."
 
 ## RUN-CRT-assassina-das-sombras — Assassina das Sombras
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedora silenciosa da Ordem das Sombras que corre pelos beirais de Ionia recolhendo mensagens inimigas e cortando cordas de alarme antes da invasão.
-**Aparência:** Mulher esguia em couro preto sem brilho, capuz baixo cobrindo a testa, luvas finas e duas adagas curtas escondidas nas mangas.
+**Papel:** Batedora silenciosa da Ordem das Sombras que salta de beiral em beiral para cortar cabos de sino, furtar ordens seladas e travar comboios antes do desembarque.
+**Aparência:** Mulher baixa de ombros estreitos, cabelo ruivo-escuro cortado na nuca, túnica cinza-ardósia com faixa ocre no quadril, sandálias macias de corda, estilete fino de osso e tesoura de aço fosco para arrebentar amarras.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Ordem das Sombras (`chakra`)
-**Laços:** Infiltradora da Ordem das Sombras treinada sob Zed, Kayn e o artesão Ren em Ionia; corta suprimentos de Noxus e escapa da caçada constante de Shen, Kennen e Akali.
-**Voz:** Quase inaudível e sem emoção, fala de missões noturnas como quem confere a fechadura antes de sair de casa. Recua meio passo para a sombra da coluna.
-**Fonte:** lor/set1/01IO057
-- "Os vigias do telhado oeste já dormiram cedo hoje. Se o teu bando for entrar no depósito, vai agora."
+**Laços:** Infiltradora da Ordem das Sombras em Ionia treinada ao lado de Kayn; desvia cargas enviadas de Noxus para Placidium de Navori e vive driblando as patrulhas de Shen, Kennen e Akali pelos telhados.
+**Voz:** Fina e sem pressa, trata vigília de madrugada como quem confere ferrolho antes de deitar e quase sempre escolhe falar já recuando para o canto escuro.
+**Fonte:** criação do jogo
+- "O vigia da escada do píer apagou o lampião pra cochilar. Quem quiser levar a caixa seca, sobe agora ou perde a maré."
 
 ## RUN-CRT-agente-de-apostas-da-arena — Agente de Apostas da Arena
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Yordle esperto das arquibancadas de Noxus que anota apostas de lutadores, empresta moedas com juros altos e some quando o favorito cai cedo demais.
-**Aparência:** Yordle baixinho de colete vinho apertado, pena atrás da orelha, caderno gorduroso cheio de números e bolsa de moedas presa firme no cinto.
+**Papel:** Cambista pequenino das arquibancadas de Noxus que rabisca palpites no giz, empresta moedas com juro salgado e evapora quando a zebra derruba o favorito.
+**Aparência:** Criatura baixinha orelhuda de pelo arenoso, macacão listrado de sarja verde com suspensórios de corda, boné de estivador torto, ardósia pequena pendurada no pescoço e bolsa de couro de cabra presa ao tornozelo.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Yordle oportunista das arquibancadas da Arena dos Desafiantes em Noxus; lucra sobre lutas de Draven, Shiraza e Kato ao lado do Apresentador da Arena e foge de cobradores da Legião.
-**Voz:** Acelerada e malandra de cambista de arena, fala mais rápido que o sino do combate. Molha a ponta do lápis na língua e já abre o caderno na sua frente.
-**Fonte:** lor/set1/01NX003
-- "Três pra um no grandalhão de machado! Bota a moeda na mesa logo que o portão de ferro já tá abrindo!"
+**Laços:** Oportunista vindo pelas trilhas de Bandópolis para as arquibancadas de Bastião Imortal (Noxus); fatura alto nas lutas de Draven ao lado do Apresentador da Arena e some nos becos antes que os cobradores da Legião de Ferro de Noxus fechem a saída.
+**Voz:** Tagarela e apressada como leiloeiro de peixe, esfrega o giz nos dedos enquanto já calcula quanto vai morder do prêmio.
+**Fonte:** criação do jogo
+- "Quatro contra um no grandalhão da esquerda! Põe o cobre na tábua logo porque o sino da grade já tá balançando."
 
 ## RUN-CRT-aristocrata-carmesim — Aristocrata Carmesim
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Nobre fútil da corte de Noxus ligado aos salões de Vladimir que financia festas caras, coleciona fofocas e trata sangue alheio como diversão de tarde.
-**Aparência:** Jovem pálido de casaco vermelho-escuro bordado, gola alta engomada, taça fina na mão e sorriso entediado de quem nunca pegou no pesado.
+**Papel:** Nobre entediado da corte de Noxus que banca jantares caros nos salões reservados de Vladimir, compra mexericos frescos e olha duelos como quem prova vinho.
+**Aparência:** Rapaz robusto de bochechas rosadas, cabelo castanho cacheado bem penteado, paletó azul-petróleo com botões de osso, lenço de renda no punho e binóculo de madrepérola para espiar lutas do alto.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Nobre ocioso do Círculo Carmesim de Vladimir no Bastião Imortal em Noxus; frequenta salões com o Curador Carmesim e a Discípula Carmesim, servindo aos interesses ocultos da Rosa Negra de LeBlanc.
-**Voz:** Afetada, lenta e esnobe, faz pausas dramáticas para olhar as roupas gastas dos marinheiros. Gira o vinho na taça sem nem erguer os olhos direito.
-**Fonte:** lor/set1/01NX005
-- "Que botas horríveis pra entrar num salão desses. Fala rápido o que quer vender antes que o cheiro de peixe pegue nas cortinas."
+**Laços:** Sócio ocioso das reuniões fechadas de Vladimir em Bastião Imortal (Noxus); troca favores e fofocas com o Curador Carmesim e a Discípula Carmesim sem saber direito quais cordas a Rosa Negra de LeBlanc puxa por trás da cortina.
+**Voz:** Arrastada e enjoada, franze o nariz para roupa de viagem cheia de sal e ergue o binóculo sem nem esperar o visitante terminar a frase.
+**Fonte:** criação do jogo
+- "Que casaco salgado pra pisar neste tapete. Diz logo que traste trouxe pra vender antes que o cheiro de convés tome a sala."
 
 ## RUN-CRT-apresentador-da-arena — Apresentador da Arena
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Locutor de voz trovejante das arenas de Noxus que esquenta a plateia antes das lutas, anuncia os nomes dos duelistas e sabe vender drama até em empate.
-**Aparência:** Homem corpulento de capa vermelha chamativa, peito estufado, megafone simples de latão na mão e barba aparada com capricho.
+**Papel:** Locutor de voz trovejante das arquibancadas de Noxus que inflama a multidão, anuncia cada desafiante com exagero de feira e salva até empate sem graça.
+**Aparência:** Homem magricela e comprido de casaca amarelo-mostarda com ombreiras de corda, cartola amassada ornada com pluma de gaivota, costeletas grisalhas enormes e megafone de folha-de-flandres remendado.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Locutor inseparável da Arena dos Desafiantes em Noxus sob o brilho de Draven; eleva a fama do Favorito do Público, de Kato e de Shiraza enquanto lida com apostas do Agente de Apostas da Arena.
-**Voz:** Altíssima, teatral e animada, fala até em mesa de taverna como se houvesse mil pessoas ouvindo na arquibancada. Ergue o megafone de latão e aponta o dedo pro alto.
-**Fonte:** lor/set1/01NX007
-- "Senhoras e senhores do cais! Puxem os bancos que esse capitão chegou com cara de quem não foge de briga boa!"
+**Laços:** Animador oficial dos duelos em Bastião Imortal (Noxus) sob o brilho de Draven; faz propaganda constante para o Favorito do Público e acerta os palpites de última hora junto ao Agente de Apostas da Arena.
+**Voz:** Estrondosa e cheia de floreio de feira, fala até pedindo pão como se mil marujos estivessem debruçados na grade.
+**Fonte:** criação do jogo
+- "Abram ala no cais que o prato do dia chegou! Quem pagar a primeira rodada ganha lugar na fila de frente pra briga!"
 
 ## RUN-CRT-basilisqueiro — Basilisqueiro
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cavaleiro noxiano de patrulha que monta grandes lagartos blindados pelas estradas pedregosas escoltando carroças de ferro e cobrando pedágio imperial.
-**Aparência:** Soldado sujo de poeira em elmo aberto, lança curta na sela, botas reforçadas e um basilisco pesado bufando perto das rodas da carroça.
+**Papel:** Patrulheira montada das estradas de pedra de Noxus que toca lagartos encouraçados para escoltar carroças de ferro e cobrar pedágio dos mercadores.
+**Aparência:** Mulher atarracada de lenço xadrez empoeirado na cabeça, gibão de couro cru cheio de fivelas, aguilhão de ferro na sela e um lagarto chato cinzento bufando perto dos eixos da carroça.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Cavaleiro de patrulha da Legião de Noxus sob as diretrizes do Trifarix de Swain e Darius; escolta comboios no interior noxiano e esmaga emboscadas de rebeldes ou batedores de Demacia.
-**Voz:** Áspera e impaciente, grita por cima do barulho das escamas raspando no chão. Dá um puxão firme na rédea grossa segurando a montaria inquieta.
-**Fonte:** lor/set1/01NX008
-- "Afasta os cavalos da estrada! Meu bicho ainda não comeu hoje e não gosta de dividir espaço com burro assustado."
+**Laços:** Batedora de estrada da Legião de Ferro de Noxus sob as ordens de Swain e Darius em Bastião Imortal (Noxus); mantém o pedágio rodando e fecha rotas contra patrulhas vindas de Demacia.
+**Voz:** Áspera e impaciente, berra por cima do arrastar das placas da montaria enquanto dá estalos secos na rédea.
+**Fonte:** criação do jogo
+- "Encosta essa mula no barranco! Meu lagarto tá em jejum desde o porto e não reparte estrada com carga lenta."
 
 ## RUN-CRT-favorito-do-publico — Favorito do Público
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Gladiador veterano das arenas de Noxus que ganha pão e fama provocando a plateia e derrubando adversários maiores com força bruta e sorriso largo.
-**Aparência:** Homem musculoso de peito cheio de marcas antigas, ombreira única de ferro lascado, cinturão largo de campeão e mãos grossas enfaixadas.
+**Papel:** Gladiador veterano dos pátios de Noxus que sobrevive provocando a plateia, derrubando adversários maiores na força bruta e rindo enquanto recolhe as moedas jogadas no chão.
+**Aparência:** Sujeito careca e baixote de torso largo, tatuagem de âncora rachada na barriga, calção de lona azul preso com corrente de cobre e manoplas de couro cheias de rebite liso.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Gladiador veterano da Arena dos Desafiantes em Noxus que disputa aplausos à sombra de Draven; troca provocações com o Desafiador Minotauro e depende dos anúncios do Apresentador da Arena.
-**Voz:** Alta, vaidosa e bem-humorada, fala metade pro adversário e metade pra quem tá assistindo no bar. Abre os braços pedindo aplauso antes de fechar o punho.
-**Fonte:** lor/set1/01NX009
-- "A plateia pagou pra ver madeira quebrando, não dança bonita! Vem logo que eu tenho outra luta depois do almoço."
+**Laços:** Veterano querido das grades de Bastião Imortal (Noxus) que vive à sombra do espetáculo de Draven; troca empurrões amistosos com o Desafiador Minotauro e rende mais aplauso toda vez que o Apresentador da Arena abre o show.
+**Voz:** Fanfarrona e de riso solto, joga metade da conversa pro rival e a outra metade pro bando que tá apostando no balcão.
+**Fonte:** criação do jogo
+- "Ninguém pagou ingresso pra ver passo ensaiado! Vem de frente logo que o cozinheiro já vai bater o sino do rancho."
 
 ## RUN-CRT-general-da-legiao — General da Legião
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Oficial de campo da Legião de Noxus que comanda pelotões de infantaria nos portos conquistados cuidando de logística, quartéis e punições curtas.
-**Aparência:** Homem maduro de armadura cinza-escura cheia de arranhões, capa vermelha gasta, cabelo grisalho curto e espada curta funcional no cinto.
+**Papel:** Comandante de guarnição da Legião de Ferro de Noxus que toca os portos conquistados com mão firme, cuidando de água potável, escala de ronda e castigos curtos.
+**Aparência:** Homem careca de pele morena, casacão verde-musgo de abas compridas, óculos redondos de ferro pendurados numa fita, prancheta de ardósia sob o braço e sabre reto sem enfeite no cinto.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Comandante de guarnição subordinado ao Trifarix de Jericho Swain e Darius em Noxus; dirige o Veterano da Legião, a Retaguarda e o Saqueador em campanhas contra Demacia e Ionia.
-**Voz:** Reta, cansada e prática, trata invasão e manutenção de cais com o mesmo rigor burocrático. Bate a luva de couro sobre o mapa dobrado na mesa.
-**Fonte:** lor/set1/01NX010
-- "Quero os barris de água embarcados até o meio-dia. Quem atrasar a saída da fragata limpa o convés a viagem inteira."
+**Laços:** Oficial de campo em Bastião Imortal (Noxus) subordinado às campanhas de Swain e Darius; organiza o Veterano da Legião e a linha da Legião de Ferro de Noxus nas incursões que miram portos de Demacia e Ionia.
+**Voz:** Reta e cansada de tanta papelada, trata saque e limpeza de trapiche com a mesma cobrança seca, batendo a prancheta no canto da mesa.
+**Fonte:** criação do jogo
+- "Quero os tonéis de água doce atados no convés antes do repique das seis. Quem atrasar vai esfregar convés até a costa."
 
 ## RUN-CRT-retaguarda-da-legiao — Retaguarda da Legião
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Soldado comum de segunda linha da Legião de Noxus que carrega suprimentos, monta barracas e entra na briga quando a linha da frente abre brecha.
-**Aparência:** Rapaz robusto de capacete simples sem enfeite, túnica escura suada, mochila pesada de lona nas costas e espada curta barata na mão.
+**Papel:** Soldado de segunda linha de Noxus que carrega farinha, arma tendas na lama e segura a brecha quando a frente precisa respirar.
+**Aparência:** Moça troncuda de trança castanha suada, calça de brim encardido, botina pesada de bico gasto, cantil de barro e chuço de madeira reforçado amarrado junto ao saco de ração.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Soldado de apoio da Legião de Noxus que serve sob o General da Legião e escuta conselhos do Veterano da Legião; sustenta linhas de cerco contra forças de Demacia e da Tribo Avarosana.
-**Voz:** Prática e meio reclamona de praça cansado de marcha longa, fala de bota furada e soldo atrasado. Ajeita a alça da mochila pesada soltando um suspiro curto.
-**Fonte:** lor/set1/01NX012
-- "A frente leva a glória e a gente carrega os sacos de farinha — mas se alguém tentar roubar a carroça, leva ferro igual."
+**Laços:** Praça de apoio da Legião de Ferro de Noxus sob as ordens do General da Legião e os conselhos práticos do Veterano da Legião; segura comboios em rotas disputadas contra forças de Demacia e da Tribo Avarosana.
+**Voz:** Direta e meio resmungona de quem caminha com bota furada, reclama do soldo atrasado enquanto aperta a alça do saco de farinha.
+**Fonte:** criação do jogo
+- "Os da frente levam os gritos e a gente leva o peso do trigo. Mas encosta a mão na carroça pra ver se o chuço não fura."
 
 ## RUN-CRT-shiraza-a-lamina — Shiraza, a Lâmina
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Duelista ágil das arenas de Noxus que forma dupla famosa com Kato, confiando na velocidade das próprias lâminas curvas para derrubar gigantes.
-**Aparência:** Mulher atlética de cabelo escuro curto, roupas leves vermelhas e pretas sem armadura pesada, cicatriz fina no ombro e duas espadas curvas afiadas.
+**Papel:** Duelista veloz dos pátios de Noxus que entra sempre em dupla com seu parceiro enorme, confiando em giros curtos e dois cutelos afiados para desmontar guardas.
+**Aparência:** Mulher alta de tranças ruivas presas com argolas de cobre, camisa de linho mostarda arregaçada, calça larga cinza com faixa verde, joelheira de sola grossa e um par de cutelos chatos de estaleiro bem amolados.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Duelista das arenas de Noxus e parceira inseparável de Kato, o Braço, sob o espetáculo de Draven; brilha diante do Apresentador da Arena e mede lâminas contra veteranos da Legião.
-**Voz:** Confiante, rápida e bem-humorada com o parceiro, provoca adversários lentos antes do primeiro corte. Cruza as duas lâminas no peito num clique limpo.
-**Fonte:** lor/set1/01NX014
-- "O Kato segura o bruto e eu corto as cordas. Se piscar durante o giro, acorda olhando pro teto da arena."
+**Laços:** Estrela ágil das arquibancadas de Bastião Imortal (Noxus) e dupla fixa de Kato, o Braço; faz sucesso nos cartazes puxados por Draven e sempre conta com os gritos do Apresentador da Arena para acender a plateia.
+**Voz:** Alegre e provocadora, brinca com o parceiro antes da luta e já avisa onde vai riscar o couro de quem piscar tarde demais.
+**Fonte:** criação do jogo
+- "Meu parceiro segura os dois braços do bruto e eu corto as fivelas. Se piscar no meio do passo, vai acordar contando viga no teto."
 
 ## RUN-CRT-aspirante-a-trifariano — Aspirante a Trifariano
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Recruta jovem de Noxus que treina até sangrar as mãos no pátio do quartel tentando passar nos testes duros da Legião Trifariana.
-**Aparência:** Rapaz magro de armadura emprestada larga nos ombros, hematomas recentes no braço, rosto determinado e lança de treino apoiada no ombro.
+**Papel:** Recruta teimosa de Noxus que treina até abrir calo no pátio tentando garantir vaga na companhia de choque da fortaleza.
+**Aparência:** Moça esguia de nariz descascado de sol, jaleco cinza de treino todo remendado, cordão de nó cego amarrado no pulso e bastão de freixo marcado de pancadas.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Recruta obstinado nos quartéis do Bastião Imortal que busca aprovação da Avaliadora Trifariana para marchar sob o comando de Darius; treina ao lado da Trifariana Ambiciosa e do Veterano da Legião.
-**Voz:** Tensa e esforçada, fala firme demais tentando esconder que ainda tá sem fôlego da última corrida. Limpa o sangue do lábio com as costas da mão.
-**Fonte:** lor/set1/01NX016
-- "Ainda aguento mais uma volta no pátio, instrutor! Não vim da fronteira pra desistir antes da primeira prova."
+**Laços:** Caloura obstinada dos pátios de Bastião Imortal (Noxus) que busca o carimbo da Avaliadora Trifariana para servir sob Darius; treina duro ao lado da Trifariana Ambiciosa e pesca macetes do Veterano da Legião.
+**Voz:** Ofegante e teimosa, fala com voz grossa demais tentando esconder as pernas tremendo depois da corrida.
+**Fonte:** criação do jogo
+- "Ainda tenho fôlego pra outra volta na rampa, instrutor! Não atravessei o canal de bote pra desistir antes da chamada."
 
 ## RUN-CRT-percussionista-da-legiao — Percussionista da Legião
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedor de tambor de marcha da Legião de Noxus que dita o ritmo dos remos e das fileiras de infantaria para que ninguém desacelere na subida.
-**Aparência:** Soldado largo de braços fortes, colete simples escuro, tambor grande de madeira e ferro pendurado na cintura e duas baquetas grossas gastas.
+**Papel:** Batedor de caixa da guarnição de Noxus que acerta o compasso dos remos e da marcha para que nenhum marinheiro ou soldado atrase na subida.
+**Aparência:** Homem velho e seco de ombros ossudos, gorro de lã furado, avental de lona encerada sobre o peito cabeludo, caixa larga de latão e madeira presa por correia diagonal e duas macetas de cabeça de couro.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Tamboreiro das marchas da Legião de Noxus sob o General da Legião e o Capitão Farron; marca o passo do Aríete e da infantaria de Darius nos avanços sobre portos de Demacia e Ionia.
-**Voz:** Forte e cadenciada, fala quase no compasso das batidas de marcha. Dá dois toques secos no couro do tambor testando a afinação no ar úmido.
-**Fonte:** lor/set1/01NX017
-- "Enquanto o couro bater firme, o passo não cai! Acerta a remada no ritmo ou vai ficar pra trás na maré."
+**Laços:** Ritmo vivo das travessias da Legião de Ferro de Noxus sob o General da Legião e o Capitão Farron; dita o passo do Aríete nos avanços de Darius contra portos fortificados de Demacia e Ionia.
+**Voz:** Cadenciada e rouca, mede as palavras quase como quem conta batida seca no couro esticado em dia de garoa.
+**Fonte:** criação do jogo
+- "Acompanha a batida que o remo não trava! Quem errar o tempo nesse banco vai tirar a água do porão sozinho."
 
 ## RUN-CRT-saqueador-da-legiao — Saqueador da Legião
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Soldado de incursão costeira de Noxus especializado em pular primeiro em docas inimigas, abrir armazéns no pé-de-cabra e garantir espólio rápido.
-**Aparência:** Homem sujo de cinza de porto em couro reforçado escuro, bandana presa na testa, machadinha curta num lado e gancho de carga no outro.
+**Papel:** Incursor costeiro de Noxus feito para saltar primeiro nos trapiches inimigos, estourar cadeados no pé-de-cabra e voltar ao escaler com o saque antes do alarme.
+**Aparência:** Homem corcunda de braços compridos, barba ruiva mal aparada, jaqueta de pano grosso cor de ferrugem, saco de serapilheira enrolado no ombro e pé-de-cabra pesado pendurado na fivela.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Incursor costeiro da Legião de Noxus enviado pelo comando de Swain e Darius; atua antes do General da Legião em ataques contra cais de Demacia, Ionia e Águas de Sentina.
-**Voz:** Bruta e apressada, avalia o preço de qualquer mercadoria num olhar só. Bate o gancho de ferro na palma aberta olhando pros caixotes.
-**Fonte:** lor/set1/01NX021
-- "Seda boa, óleo seco e barril de rum — carrega pro bote antes que a guarda local ache a chave do portão!"
+**Laços:** Batedor de cais da Legião de Ferro de Noxus enviado pelas rotas de Swain e Darius antes da chegada do General da Legião; fareja depósitos desguarnecidos em Demacia, Ionia e Águas de Sentina.
+**Voz:** Rápida e cobiçosa, estima o lucro de cada caixa só de bater o olho e testa o peso do pé-de-cabra contra a palma.
+**Fonte:** criação do jogo
+- "Fardo de seda, breu bom e barril lacrado. Joga tudo pro bote antes que o guarda ache onde deixou a chave do galpão."
 
 ## RUN-CRT-kato-o-braco — Kato, o Braço
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Lutador gigantesco das arenas de Noxus e parceiro de Shiraza que aguenta pancada pesada sorrindo enquanto abre brecha para os golpes rápidos da companheira.
-**Aparência:** Homem enorme e largo de pele bronzeada, cabelo raspado, braçadeiras pesadas de ferro gasto nos antebraços e sorriso aberto de quem gosta de luta honesta.
+**Papel:** Lutador gigantesco das arenas de Noxus e parceiro de dupla de uma espadachim ligeira, feito para segurar tranco pesado sorrindo enquanto abre espaço pros cortes da companheira.
+**Aparência:** Homem muito alto de pele clara sardenta, cabelo crespo acaju comprido preso em coque baixo, peitoral de couro de baleia trançado, luvas de corda crua e soco-de-cobre cego no pulso.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Colosso da Arena dos Desafiantes em Noxus e parceiro fiel de Shiraza, a Lâmina; protege a companheira nos combates promovidos por Draven e impõe respeito ao Favorito do Público e ao Desafiador Minotauro.
-**Voz:** Grossa, calma e companheira, fala pouco e deixa o tamanho dos ombros convencer quem tenta furar a fila. Bate um antebraço blindado no outro com barulho surdo.
-**Fonte:** lor/set1/01NX024
-- "Relaxa, Shiraza — eu empurro os três maiores pra parede e você escolhe qual deles cai primeiro."
+**Laços:** Colosso de confiança de Shiraza, a Lâmina nos ringues de Bastião Imortal (Noxus); encara os cartazes tocados por Draven e segura parada dura contra o Favorito do Público e o Desafiador Minotauro.
+**Voz:** Mansa, funda e companheira, quase não precisa gritar porque os ombros já resolvem a fila inteira.
+**Fonte:** criação do jogo
+- "Fica atrás de mim, parceira. Eu empurro esses três pro canto da grade e você escolhe qual deles desaba primeiro."
 
 ## RUN-CRT-trifariano-imprudente — Trifariano Imprudente
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Soldado de choque da Legião Trifariana que se joga de cabeça contra muralhas e barricadas sem ligar pra escudo, contando só com peso e ferocidade.
-**Aparência:** Guerreiro alto de elmo rachado sem viseira, armadura escura cheia de amassados, sem escudo nenhum e uma lança grossa pesada nas duas mãos.
+**Papel:** Guerreira de choque da companhia de ferro de Noxus que parte direto contra barricada sem carregar escudo, apostando tudo no peso da corrida e no braço duro.
+**Aparência:** Mulher atarracada de ombros largos, cicatriz no queixo, peitoral de bronze amassado, cabelo preto raspado dos lados, sem escudo e carregando uma barra maciça de ferro de escotilha nas mãos.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Soldado de choque da Legião Trifariana comandada por Darius em Noxus; abre brechas ao lado do Quebra-escudos Trifariano e do Capitão Farron contra escudos da Vanguarda Destemida de Demacia.
-**Voz:** Exaltada e bruta, ri de quem sugere flanquear em vez de arrombar a porta da frente. Bate a ponta da lança na madeira do trapiche.
-**Fonte:** lor/set1/01NX026
-- "Escudo só serve pra quem planeja recuar! Abre espaço que eu entro pela porta principal mesmo trancada."
+**Laços:** Ponta-de-lança impetuosa das tropas de Darius em Bastião Imortal (Noxus); corre ao lado do Quebra-escudos Trifariano e do Capitão Farron para abrir furo nas linhas da Vanguarda Destemida de Demacia.
+**Voz:** Desafiadora e solta, dá gargalhada curta quando alguém sugere dar a volta pelo beco em vez de derrubar a porta.
+**Fonte:** criação do jogo
+- "Escudo é muleta de quem já entra pensando em fugir! Afasta da frente que essa escotilha sai no primeiro tranco."
 
 ## RUN-CRT-veterano-da-legiao — Veterano da Legião
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cabo velho de guerra de Noxus que sobreviveu a três campanhas e hoje cuida para que os novatos do pelotão não morram por besteira na primeira emboscada.
-**Aparência:** Homem grisalho de rosto marcado por sol e cicatrizes, armadura remendada com tiras de couro novo, cantil amassado e espada curta muito usada.
+**Papel:** Cabo velho de três cercos que voltou inteiro das piores costas e agora impede os calouros de morrerem por vaidade boba no primeiro embarque.
+**Aparência:** Homem barrigudo de pele curtida pelo sal, bigodão caído amarelado de fumo, colete de malha velho sob camisa de xadrez pardo, caneca de lata batendo no quadril e sabre curto gasto.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Cabo calejado da Legião de Noxus que já marchou com Darius em campanhas de Freljord e Ionia; orienta a Retaguarda da Legião e novatos como o Aspirante a Trifariano para sobreviverem ao cerco.
-**Voz:** Rouca, seca e prática, corta bravata de recruta com conselho simples de sobrevivência. Ajeita o capacete velho e aponta a curva escura do cais.
-**Fonte:** lor/set1/01NX029
-- "Abaixa a cabeça quando passar na ponte, garoto. Herói morto não recebe soldo nem bebe cerveja no fim do mês."
+**Laços:** Cabo calejado da Legião de Ferro de Noxus que já navegou com Darius rumo a Freljord e Ionia; dá bronca seca na Retaguarda da Legião e segura a empolgação do Aspirante a Trifariano antes da emboscada.
+**Voz:** Rouca e sem enfeite, corta valentia de recruta com conselho barato de quem já levou estilhaço nas costas.
+**Fonte:** criação do jogo
+- "Abaixa a cabeça naquela ponte de madeira, novato. Herói esticado no cais não cobra soldo nem bebe no domingo."
 
 ## RUN-CRT-discipula-carmesim — Discípula Carmesim
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Jovem aprendiz dos salões escarlates de Noxus que estuda magia de sangue por fascínio e ambição, sem medo de se cortar para provar coragem.
-**Aparência:** Moça pálida de vestido escuro justo com detalhes vermelhos, luvas finas rasgadas nos nós dos dedos e olhar intenso de quem busca atenção dos mestres.
+**Papel:** Jovem aprendiz dos salões escarlates de Noxus que estuda rituais de sangue por ambição própria, topando furar o próprio dedo sem piscar para mostrar firmeza aos mestres.
+**Aparência:** Moça baixa de cabelo castanho crespo preso com grampos de osso, casaca azul-noite de botões de cobre, gola alta de pano bordado, dedais de latão furados e pano limpo dobrado no bolso.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Aprendiz ambiciosa do Círculo Carmesim conduzido por Vladimir em Noxus; estuda ritos de sangue sob o Evocador Carmesim e o Curador Carmesim nos porões ligados à Rosa Negra.
-**Voz:** Animada de um jeito inquieto, ri baixo quando sente dor pequena como se fosse elogio. Passa o dedo num arranhão recente na palma sem desviar o olhar.
-**Fonte:** lor/set1/01NX030
-- "Um corte pequeno abre portas grandes em Noxus. Se você tem medo de manchar a camisa, escolheu a festa errada."
+**Laços:** Discípula inquieta dos encontros reservados de Vladimir em Bastião Imortal (Noxus); anota lições do Evocador Carmesim e passa pelos filtros do Curador Carmesim nos porões rondados pela Rosa Negra.
+**Voz:** Risonha de um jeito meio nervoso, trata picada funda como elogio de prova e torce o dedal entre os dedos enquanto fala.
+**Fonte:** criação do jogo
+- "Quem treme por duas gotas na palma não dura uma noite aqui embaixo. Escolhe logo se vai assistir ou sair."
 
 ## RUN-CRT-trifariana-ambiciosa — Trifariana Ambiciosa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Oficial jovem da Legião Trifariana que busca duelo contra os adversários mais fortes do porto para ganhar promoção rápida diante dos generais.
-**Aparência:** Mulher firme de cabelos presos rentes, armadura negra bem cuidada sem arranhão antigo, capa curta carmesim e machado leve de haste comprida.
+**Papel:** Oficial nova da companhia de ferro de Noxus que procura duelo contra os adversários mais duros do ancoradouro para arrancar promoção antes do próximo inverno.
+**Aparência:** Mulher de pele escura, tranças finas com anéis de latão, cota curta cinza-claro, lenço ocre no pescoço e alabarda curta de cabo de nogueira bem polida.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Oficial jovem da Legião Trifariana de Darius avaliada de perto pela Avaliadora Trifariana em Noxus; busca feitos diante de Swain e disputa espaço contra oficiais experientes como o Capitão Farron.
-**Voz:** Seca, ambiciosa e impaciente, escolhe logo o alvo mais perigoso da sala ignorando capangas menores. Gira o cabo do machado e aponta o queixo pro capitão.
-**Fonte:** lor/set1/01NX031
-- "Não vou perder tempo com teus marinheiros de convés. Chama quem manda nesse barco pra ver se aguenta três golpes."
+**Laços:** Oficial ambiciosa nas fileiras de Darius em Bastião Imortal (Noxus) vigiada de perto pela Avaliadora Trifariana; quer mostrar serviço a Swain e alcançar a fama bruta do Capitão Farron.
+**Voz:** Seca e apressada, ignora peão pequeno e já aponta a ponta da alabarda para quem tem mais patente na sala.
+**Fonte:** criação do jogo
+- "Não vim bater em marinheiro de corda. Chama quem assina o diário desse barco que quero ver se aguenta três giros."
 
 ## RUN-CRT-evocador-carmesim — Evocador Carmesim
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Estudioso de rituais escarlates de Noxus que mantém arquivos de feitiços de sangue em porões fechados e troca pequenos favores proibidos por ouro.
-**Aparência:** Homem magro de casaco longo vinho-escuro, olheiras marcadas, anéis de ferro nos dedos finos e pequeno frasco de vidro escuro preso ao colete.
+**Papel:** Estudioso reservado dos ritos escarlates de Noxus que guarda cadernos velhos em adegas trancadas e negocia pequenos favores proibidos em troca de prata boa.
+**Aparência:** Homem corado e calvo de barriga miúda, avental de couro roxo-escuro sobre camisa branca limpa, lupa de cabo de chifre no pescoço e caderneta de capa costurada com barbante.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Estudioso de magia de sangue fiel a Vladimir no Círculo Carmesim do Bastião Imortal; instrui a Discípula Carmesim e negocia segredos proibidos nas sombras da Rosa Negra de LeBlanc.
-**Voz:** Baixa, polida e um pouco teatral, trata qualquer pacto arriscado como simples negócio entre adultos. Segura o frasco contra a luz da vela conferindo a cor.
-**Fonte:** lor/set1/01NX032
-- "Tudo que vale a pena custa algumas gotas de esforço real. Me diz o que precisa e eu anoto o preço na conta."
+**Laços:** Arquivista fiel aos salões fechados de Vladimir em Bastião Imortal (Noxus); cobra rigor da Discípula Carmesim e mantém trato discreto com a Rosa Negra de LeBlanc longe da rua principal.
+**Voz:** Polida e quieta, fala de favor perigoso com o mesmo tom de merceeiro anotando fiado no caderno.
+**Fonte:** criação do jogo
+- "Toda receita cara cobra um pingado de esforço real. Diz o que precisa que eu fecho a conta na cera."
 
 ## RUN-CRT-avaliadora-trifariana — Avaliadora Trifariana
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Inspetora rigorosa de recrutamento da Legião Trifariana que observa lutas de cais e quartéis escolhendo quem tem fibra para subir de posto.
-**Aparência:** Mulher madura de postura reta, sobretudo escuro militar sobre peitoral liso, cabelo grisalho curto e prancheta de madeira presa ao cinto.
+**Papel:** Inspetora rigorosa de recrutamento em Noxus que vigia brigas de pátio e cais anotando quem segura a linha quando o cansaço aperta.
+**Aparência:** Mulher idosa de coque branco apertado, capa impermeável castanha com bolsos cheios de giz, botas engraxadas e tábua de apontamentos pendurada por corrente de cobre.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Recrutadora severa da Legião Trifariana que responde diretamente aos padrões de Darius e Swain em Noxus; julga a aptidão do Aspirante a Trifariano e da Trifariana Ambiciosa.
-**Voz:** Fria, direta e sem elogio fácil, mede cada golpe como quem confere peso de mercadoria. Faz uma marca curta no papel com carvão sem sorrir.
-**Fonte:** lor/set1/01NX033
-- "Boa base, mas ainda abre o ombro esquerdo quando cansa. Se corrigir isso até sexta, talvez sirva pra nossa guarda."
+**Laços:** Olho crítico da Legião de Ferro de Noxus que reporta a Darius e Swain em Bastião Imortal (Noxus); pesa cada movimento do Aspirante a Trifariano e segura a pressa da Trifariana Ambiciosa.
+**Voz:** Fria e contada, não distribui elogio de graça e risca a tábua com giz curto sem levantar a sobrancelha.
+**Fonte:** criação do jogo
+- "Pés firmes, mas o ombro esquerdo cai quando falta ar. Conserta isso até o fim da semana ou procura outro convés."
 
 ## RUN-CRT-fa-numero-1-do-draven — Fã Número 1 do Draven
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Torcedor fanático das arenas de Noxus que segue Draven de porto em porto usando bigode pintado e vendendo bandeirinhas baratas na arquibancada.
-**Aparência:** Rapaz magro de camisa larga pintada à mão, bigode falso torto colado no rosto, braços cheios de bandeirinhas vermelhas e garganta sempre rouca.
+**Papel:** Torcedor grudento das arquibancadas de Noxus que pega carona de porto em porto atrás do próprio ídolo vendendo galhardetes baratos e atrapalhando quem tenta passar.
+**Aparência:** Sujeito gordinho de óculos de armação grossa, gorro listrado com pompom, avental de pano cru abarrotado de galhardetes amarelos e apito de barro pendurado num barbante.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Torcedor obcecado das arquibancadas da Arena dos Desafiantes em Noxus que venera Draven acima de qualquer general; irrita o Agente de Apostas da Arena e vibra com o Apresentador da Arena.
-**Voz:** Esganiçada, entusiasmada e sem freio, consegue encaixar o nome do ídolo até numa conversa sobre peixe salgado. Agita duas bandeirinhas pequenas quase acertando quem passa.
-**Fonte:** lor/set1/01NX035
-- "Ei, você viu o giro de machado ontem?! Compra uma flâmula aí — é sorte garantida até pra barco furado!"
+**Laços:** Tiete barulhento de Draven em Bastião Imortal (Noxus); tira a paciência do Agente de Apostas da Arena no meio da contagem e acompanha em coro cada berro do Apresentador da Arena.
+**Voz:** Aguda e sem fôlego, enfia o nome do seu herói até em discussão de preço de bacalhau enquanto sacode um punhado de flâmulas.
+**Fonte:** criação do jogo
+- "Leva uma flâmula amarela antes que acabe! Quem pendura isso no mastro não fura o casco nem em banco de areia."
 
 ## RUN-CRT-desafiador-minotauro — Desafiador Minotauro
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Lutador minotauro das arenas de Noxus que entra no ringue por contrato alto testando a coragem de capitães e soldados na base do encontro de ombro.
-**Aparência:** Minotauro alto de pelagem marrom-escura, anel grosso de ferro no nariz, ombreiras presas por correias largas e punhos enormes cheios de calos.
+**Papel:** Guerreiro enorme de chifres das arenas de Noxus que cobra bolsa pesada para testar coragem de capitães e soldados na base da cabeçada e do encontro de ombro.
+**Aparência:** Homem-touro descomunal de pelagem malhada cinza e branca, chifres grossos serrados nas pontas e encapados de latão, canga de madeira velha acolchoada nos ombros e tanga reforçada de lona pesada.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Gladiador minotauro contratado na Arena dos Desafiantes em Noxus; conhece a fama libertária de Alistar entre os seus, mas aceita lutas pagas contra o Favorito do Público e Kato sob os olhos de Draven.
-**Voz:** Grave e bufada, fala curto e desafia quem olha torto para uma queda de braço valendo a rodada da mesa. Abaixa a cabeça mostrando os chifres largos.
-**Fonte:** lor/set1/01NX036
-- "Aposta o barril inteiro ou sai da frente! Eu já derrubei dois vigias desse cais só com o ombro hoje."
+**Laços:** Contratado pesado das lutas em Bastião Imortal (Noxus) sob a vitrine de Draven; respeita de longe os rumores libertários de Alistar, mas não recusa moeda para medir ombro contra o Favorito do Público.
+**Voz:** Roucamente bufada e curta, raspa o casco na pedra e dá opção simples: aposta cheia ou abre caminho.
+**Fonte:** criação do jogo
+- "Ou deixa o barril inteiro na aposta ou sai da minha passagem. Já derrubei dois vigias dessa doca só no ombro hoje."
 
 ## RUN-CRT-granadeiro-da-legiao — Granadeiro da Legião
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Artificieiro da Legião de Noxus que fabrica cargas curtas de pólvora para abrir portões de madeira e assustar cavalaria inimiga nas docas.
-**Aparência:** Homem baixinho de sobrancelhas chamuscadas, avental grosso de couro queimado, cinto cheio de esferas metálicas pequenas e isqueiro de pavio pendurado no pescoço.
+**Papel:** Artífice de pólvora de Noxus que fabrica cargas curtas em botijão de barro para arrombar cancelas de madeira e assustar montarias nas docas.
+**Aparência:** Mulher baixinha e robusta de cabelo espetado preso em lenço amarelo, protetor de ouvido de feltro pendurado no pescoço, cinto de couro cheio de botijõezinhos de barro e isqueiro de pederneira na corrente.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Artífice de pólvora da Legião de Noxus que trabalha em dupla tática com a Sabotadora da Legião; prepara explosivos para as cargas do Capitão Farron contra fortificações de Demacia.
-**Voz:** Agitada e meio surda de tanto estouro perto do ouvido, pede sempre para os outros falarem mais alto. Sacode uma esfera de pólvora perto da orelha checando a carga.
-**Fonte:** lor/set1/01NX037
-- "Fala mais alto que o ouvido esquerdo ainda tá apitando! Só afasta o barril de óleo que eu abro essa tranca já."
+**Laços:** Parceira técnica da Sabotadora da Legião em Bastião Imortal (Noxus); abastece os assaltos frontais do Capitão Farron contra portões fechados de Demacia.
+**Voz:** Agitada e meio surda de tanto estouro perto da cara, pede repetição gritando enquanto sacode uma carga pra ouvir a pólvora.
+**Fonte:** criação do jogo
+- "Grita mais alto que o lado direito só tá zumbindo! Tira esse barril de óleo daqui que eu abro a cancela em dois piscares."
 
 ## RUN-CRT-sabotadora-da-legiao — Sabotadora da Legião
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedora de demolição da Legião de Noxus que se infiltra em portos inimigos à noite para furar barris, soltar amarras e plantar cargas curtas nos guindastes.
-**Aparência:** Mulher ágil de cabelo preso sob gorro escuro, rosto sujo de carvão para não refletir luz, ferramentas finas no cinto e pequeno saco de pólvora seca.
+**Papel:** Batedor silencioso de demolição de Noxus que escorrega para docas inimigas no escuro para furar tonéis, cortar cabos e deixar cargas curtas nos guindastes.
+**Aparência:** Homem franzino e veloz de rosto pintado de ocre e fuligem, blusão cinza cheio de bolso interno, pés enrolados em pano para não ranger na tábua e alicate curvo de aço preso ao cinto.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Agente de infiltração da Legião de Noxus coordenada com o Granadeiro da Legião e espiões de Swain; paralisa guindastes e barcos de Demacia e Ionia antes da chegada da frota de Darius.
-**Voz:** Rápida, baixa e bem-humorada de um jeito seco, adora estragar o plano de guardas confiantes demais. Acende um pavio curto entre os dedos e já olha a escada de fuga.
-**Fonte:** lor/set1/01NX040
-- "Não precisa afundar o navio inteiro pra vencer o cerco — basta quebrar o leme certo na hora da maré cheia."
+**Laços:** Infiltrador ágil em dupla com o Granadeiro da Legião e os batedores de Swain em Bastião Imortal (Noxus); aleija guindastes e barcos de Demacia e Ionia antes da frota de Darius chegar.
+**Voz:** Baixa e sarcástica, ri sem som da confiança de guarda distraído e já mira a corda de saída antes mesmo de acender o pavio.
+**Fonte:** criação do jogo
+- "Pra queimar nau inteira gasta pólvora demais. Corta o leme certo na virada da maré que o próprio mar faz o estrago."
 
 ## RUN-CRT-quebra-escudos-trifariano — Quebra-escudos Trifariano
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Soldado pesado da Legião Trifariana treinado especificamente para rachar escudos de infantaria inimiga com martelo de guerra de cabo longo.
-**Aparência:** Homem largo de ombros enormes em armadura escura gasta, barba curta fechada, luvas reforçadas e uma marreta de aço comprida apoiada no chão.
+**Papel:** Soldado de vanguarda pesada de Noxus treinado para partir escudos de carvalho e barricadas de cais com um malho comprido de ferro.
+**Aparência:** Homem magro porém ossudo e comprido, olhos apertados, couro de lobo-marinho seco nos ombros sobre camisa de lã vermelha-queimada, cinta larga de ferramenta e malho oitavado de cabo de jacarandá.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Infantaria pesada da Legião Trifariana sob Darius em Noxus; marcha lado a lado com o Trifariano Imprudente para estilhaçar a parede de escudos da Vanguarda Destemida de Garen.
-**Voz:** Seca e pesada, fala pouco e mede a espessura da madeira alheia antes de dar o primeiro passo. Gira o cabo da marreta testando o peso nas mãos.
-**Fonte:** lor/set1/01NX041
-- "Escudo bonito esse teu de Demacia. Pena que carvalho seco racha igual quando a marreta pega no meio."
+**Laços:** Linha de choque de Darius em Bastião Imortal (Noxus); marcha ao lado do Trifariano Imprudente para partir a parede de madeira dos escudos de Demacia liderados por Garen.
+**Voz:** Seca e pausada, avalia a grossura da prancha alheia de olho estreito enquanto gira o cabo do malho entre os calos.
+**Fonte:** criação do jogo
+- "Bonito escudo de Demacia, rapaz. Pena que tábua seca racha igualzinho quando o malho acerta no meio da junta."
 
 ## RUN-CRT-ariete — Aríete
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
