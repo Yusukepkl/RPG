@@ -245,178 +245,178 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 
 ## RUN-FEI-mentalidade-de-bando — Mentalidade de Bando
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uivos compridos ecoam de ponta a ponta da fila e empurram todos os companheiros ombro a ombro, com ímpeto de manada rasgando neve fofa. As ombradas afundam qualquer escudo mal plantado e espalham quem tenta bloquear a passagem.
-**Custo e limite:** Arranque lento que exige bando reunido antes da corrida para ganhar embalo pesado. Depois do atropelo, os pés derrapam soltos no gelo batido e deixam as costas expostas a quem fugiu para os lados.
+**Efeito narrativo:** Um uivo comprido corre de ponta a ponta da fila e empurra os companheiros ombro a ombro, feito manada descendo rampa escorregadia. A pancada coletiva entorta escudo mal plantado e joga para longe quem tenta travar a passagem.
+**Custo e limite:** Exige juntar o bando antes de disparar para ganhar embalo de verdade. Depois do choque, os pés deslizam soltos no chão batido e deixam as costas abertas a quem pulou para o flanco.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01FR057
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ritual-de-renovacao — Ritual de Renovação
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um fio de incenso perfumado enrola-se sobre xícaras mornas de chá e acalma hematomas fundos pela embarcação inteira enquanto destrava a mente para o próximo lance. A respiração volta igualada em silêncio e o olhar reencontra calma clara.
-**Custo e limite:** Pausa súbita que só assenta direito onde não há grito nem ferro raspando ao lado da orelha. Restaura fôlego e antecipa manobras, mas não enxota nenhum inimigo já montado no convés.
+**Efeito narrativo:** Fumaça leve de incenso sobe de uma chaleira de barro morna, fecha roxo e arranhão no barco inteiro e desembaraça a cabeça para o lance seguinte. O peito volta ao compasso calmo enquanto o olho lê a próxima manobra.
+**Custo e limite:** Só assenta quando não tem berro nem aço raspando junto da orelha. Restaura fôlego e dá clareza, mas não tira do convés nenhum invasor já com a bota plantada lá dentro.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO001
+**Fonte:** criação do jogo
 
 ## RUN-FEI-vontade-de-ionia — Vontade de Ionia
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um redemoinho de pétalas brancas enrola tornozelos e manto de um combatente em plena briga, puxando o corpo inteiro de volta à borda segura ou para longe do alcance imediato. A poeira assenta vazia onde antes brilhava a lâmina.
-**Custo e limite:** Execução rápida que exige linha de visão desimpedida e vento obediente para erguer o peso do alvo. Afastar alguém não derruba de vez a ameaça, que logo respira fundo na reserva e se prepara para tornar a entrar.
+**Efeito narrativo:** Um redemoinho de folhas brancas enrosca tornozelo e capa de quem está no meio do tumulto e arrasta o sujeito de volta à margem segura. Onde a lâmina brilhava antes sobram só poeira seca e ar vazio.
+**Custo e limite:** Pede vista desimpedida e corrente de ar obediente para suspender o peso do alvo. Afastar alguém não encerra a ameaça: o sujeito respira fundo atrás da linha e se apronta para voltar.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-marca-fatal — Marca Fatal
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um selo rubro rasga o ar entre os oponentes, recolhendo a sentença curta que pesava sobre um espírito aliado e carimbando o mesmo fim frágil na garganta inimiga. A tinta brilha opaca enquanto o companheiro respira inteiro de novo.
-**Custo e limite:** Golpe rápido que só funciona quando já existe alguém condenado à ruína no próprio lado para transferir o peso. Se o adversário anular a escrita no ar ou cair antes da troca, o selo morre nos dedos do lançador.
+**Efeito narrativo:** Um risco encarnado corta o ar entre dois lados, arranca a sentença curta que pesava sobre um companheiro e cola o mesmo fim frágil na garganta de um rival. O aliado toma ar inteiro enquanto a tinta opaca endurece.
+**Custo e limite:** Só dispara se já houver alguém condenado a cair no próprio time para repassar o fardo. Se o adversário desmanchar o traço ou tombar antes da troca, a marca apaga nos dedos de quem lançou.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO003
+**Fonte:** criação do jogo
 
 ## RUN-FEI-pocao-de-vida — Poção de Vida
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um frasco miúdo de porcelana verte caldo morno de salgueiro sobre talhos abertos ou juntas cansadas, devolvendo cor ao rosto pálido e firmeza à madeira lascada do casco. O aroma doce de erva esconde por pouco o cheiro de sal e ferro.
-**Custo e limite:** Gole súbito bom apenas para feridas rasas e fôlego gasto, incapaz de consertar osso partido ou mastro quebrado. Tomar frascos seguidos enjoa o estômago e esgota rapidamente o estoque guardado no baú.
+**Efeito narrativo:** Um golinho de porcelana derrama caldo morno de casca de salgueiro sobre corte aberto ou tábua lascada. A cor volta à cara pálida e o casco para de ranger, enquanto o cheiro doce cobre o sal por um instante.
+**Custo e limite:** Serve só para talho raso e cansaço ligeiro; não emenda osso partido nem mastro rachado. Tomar dois seguidos embrulha o estômago e esvazia num tapa a caixinha de remédio do porão.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-manter-a-uniao — Manter a União
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Fitas trançadas de seda clara cruzam o espaço entre dois companheiros e os puxam para trocar de chão numa piscada. Enquanto as sombras se cruzam no salto, uma película fina de luz espiritual fecha sobre ambos e engole a pancada que vinha.
-**Custo e limite:** Reação súbita que pede ambos de pé em terreno enxuto, sem correnteza ou grade barrando a troca de posição. O escudo dura apenas um único choque direto e deixa quem saltou com joelho torcido em pisos escorregadios.
+**Efeito narrativo:** Duas fitas claras cruzam o convés e fazem dois companheiros trocarem de piso num piscar de olho. No meio do cruzamento, uma película fina fecha em volta de ambos e segura a primeira pancada que vinha cheia.
+**Custo e limite:** Pede chão enxuto e os dois de pé, sem grade nem água correndo no meio do caminho. A proteção aguenta um choque só e cobra joelho virado se a madeira estiver ensopada.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-retorno — Retorno
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um assobio fino de bambu puxa um único aliado pelo ombro num sopro de brisa e o deposita com cuidado atrás da linha de cobertura. Ele cai de cócoras intacto, pronto para limpar a lâmina antes de reaparecer.
-**Custo e limite:** Movimento rápido útil só para socorrer gente do próprio bando, nunca para enxotar invasores. Ao recolher o lutador, abre-se um buraco claro na linha dianteira que o adversário pode aproveitar para avançar.
+**Efeito narrativo:** Um assobio de bambu puxa um único parceiro pelo ombro com rajada curta e o deposita agachado atrás dos barris de abrigo. Ele cai inteiro, sacode a roupa e limpa a arma antes de tornar à briga.
+**Custo e limite:** Só puxa gente da própria tripulação, nunca serve para varrer inimigo do cais. Tirar um corpo da linha abre um claro bem na frente por onde o rival avança rindo.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO011
+**Fonte:** criação do jogo
 
 ## RUN-FEI-disciplinas-gemeas — Disciplinas Gêmeas
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** No mesmo suspiro, o discípulo escolhe entre soltar a palma afiada para rasgar a guarda rival ou fincar o calcanhar na tábua para aguentar tranco pesado sem sair do lugar. A postura limpa não desperdiça um único gesto.
-**Custo e limite:** Ajuste súbito que entrega uma face de cada vez, deixando ou o punho leve demais ou as costelas abertas caso a leitura saia errada. O foco rígido desaparece assim que o impacto se resolve.
+**Efeito narrativo:** No mesmo suspiro o lutador escolhe o lado: solta a palma seca para rasgar guarda ou enterra o calcanhar na tábua para aguentar tranco pesado sem recuar. Não sobra gesto desperdiçado nem postura torta.
+**Custo e limite:** Entrega só uma face por vez; ler errado deixa o punho frouxo ou a costela escancarada. A rigidez se desfaz assim que a primeira pancada se resolve.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO012
+**Fonte:** criação do jogo
 
 ## RUN-FEI-impeto — Ímpeto
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O calcanhar estala na madeira e lança o atacante na frente de qualquer reação, com a lâmina cortando o vento antes que a mão rival alcance o escudo. O impulso dura o piscar de uma vela e garante iniciativa firme.
-**Custo e limite:** Arranque súbito pensado para o primeiro contato, pois deixa as pernas compridas e o equilíbrio precário logo após o corte. Se a guarda do oponente aguentar o susto inicial, o contra-golpe acha espaço aberto.
+**Efeito narrativo:** O calcanhar bate forte na madeira e joga o atacante na frente de todo mundo, com o corte chegando antes de o rival erguer o escudo. Dura um piscar de lamparina, tempo exato de roubar a vez.
+**Custo e limite:** Feito para abrir a disputa, porque depois do bote as pernas ficam compridas e o equilíbrio escapa fácil. Se a defesa inimiga segurar o susto, o revide acha porta aberta.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO018
+**Fonte:** criação do jogo
 
 ## RUN-FEI-fantasma — Fantasma
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um véu úmido de névoa de templo apaga os contornos de quem corre, permitindo deslizar por cordas altas e beiradas estreitas sem ser barrado pela vigia comum. Passos leves só deixam um rastro frio atrás da cortina.
-**Custo e limite:** Disfarce súbito que cai assim que alguém encosta de verdade no ombro ou joga luz forte de perto. Quem vigia do alto ou conhece bem os ruídos da enxárcia ainda consegue fechar a passagem.
+**Efeito narrativo:** Um véu úmido embaça o contorno de quem corre, deixando o sujeito escorregar por cabo alto e passarela estreita sem esbarrar na vista da vigia comum. Atrás da cortina fica só um rastro gelado no ar.
+**Custo e limite:** O disfarce rasga na hora se alguém bater a mão no ombro ou jogar lanterna forte de perto. Quem olha do cesto da gávea ou conhece o rangido do cordame ainda tranca a passagem.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO022
+**Fonte:** criação do jogo
 
 ## RUN-FEI-alvorada-e-crepusculo — Alvorada e Crepúsculo
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tinta clara do amanhecer e breu sereno do anoitecer escorrem sobre um guerreiro escolhido e moldam ao lado dele duas cópias efêmeras idênticas na postura e no corte. O trio avança sincronizado por um instante assombroso antes de os duplos virarem neblina.
-**Custo e limite:** Ritual lento que cobra respiração exata e espaço de sobra para as projeções não esbarrarem em paredes. As figuras copiadas desmancham-se no ar após um único ataque ou qualquer pancada certeira que rasgue o contorno.
+**Efeito narrativo:** Tinta clara e breu de lula escorrem sobre um guerreiro e desenham ao lado dele dois duplos iguais no passo e no jeito de segurar a lâmina. O trio corre junto por um instante e logo desmancha em bruma.
+**Custo e limite:** Cobra fôlego medido e chão largo para as cópias não trombarem em caixote ou parede. Cada projeção some depois de um único golpe ou de qualquer tranco certeiro no contorno.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO024
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sementes-semeadas — Sementes Semeadas
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um punhado de caroços rosados de cerejeira gira dentro da manga e acende vigor silencioso em todos os companheiros que aguardam na reserva. Cada um sente o punho menos tenso e os ombros prontos para entrar mais rijos.
-**Custo e limite:** Gesto súbito voltado apenas a quem ainda está de fora esperando chamada. Não cura arranhões de quem sangra na linha dianteira nem faz brotar força imediata se o confronto já acabar ali.
+**Efeito narrativo:** Caroços secos giram dentro da manga e acendem ânimo quieto em todos que esperam atrás da linha. Cada companheiro na reserva solta o ombro preso e fica com a pegada mais dura para a hora de entrar.
+**Custo e limite:** Alcança só quem aguarda fora do choque; não remenda talho de quem já sangra na proa. Se o entrevero acabar ali mesmo, o gesto vira apenas cheiro de flor seca no vento.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO029
+**Fonte:** criação do jogo
 
 ## RUN-FEI-refugio-espiritual — Refúgio Espiritual
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um círculo de lanternas brancas desce sobre o combatente, detendo a próxima pancada dura enquanto guia cada golpe devolvido para recolher fôlego e aliviar as feridas do bando inteiro. O ar ao redor cheira a chuva de outono e cedro quente.
-**Custo e limite:** Aparo súbito cuja barreira desaparece no primeiro toque inimigo e cuja cura depende de o protegido realmente acertar a resposta. Se o alvo recuar ou ficar travado sem bater, o refúgio se apaga desperdiçado.
+**Efeito narrativo:** Uma roda de lanternas claras paira acima do lutador, engole o próximo baque forte e desvia a força do revide para aliviar os cortes do bando inteiro. Fica no ar cheiro de cedro molhado e chuva calma.
+**Custo e limite:** A barreira se desfaz no primeiro toque inimigo e a melhora só vem se o protegido acertar o contra-ataque. Se recuar ou travar sem bater, as lanternas apagam à toa.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO037
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sombra-distorcida — Sombra Distorcida
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma silhueta de tinta negra salta do assoalho para tomar o lugar de um aliado em perigo, puxando o corpo verdadeiro de volta ao abrigo enquanto a cópia ergue a lâmina pronta para revidar. O contorno falso dura o instante do choque e escorre como fumaça.
-**Custo e limite:** Troca rápida que exige sombra projetada ou pouca luz forte no convés para encaixar a ilusão. Se a técnica for interrompida antes do salto, o alvo original permanece preso exatamente onde estava.
+**Efeito narrativo:** Um borrão de nanquim salta do assoalho para cobrir um parceiro em apuros, puxando o corpo real ao abrigo enquanto a cópia levanta a espada para revidar. Dura só o choque e escorre como fumaça fria.
+**Custo e limite:** Precisa de meia-luz ou vulto marcado no piso para encaixar a troca sem erro. Se o movimento for cortado no meio, o aliado fica cravado exatamente onde apanhava.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO039
+**Fonte:** criação do jogo
 
 ## RUN-FEI-tempestade-de-aco — Tempestade de Aço
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um giro raso da bainha liberta um pequeno ciclone prateado que varre as pernas de quem vinha correndo para cima, erguendo botas do chão e derrubando o atacante de costas nas tábuas. A poeira gira em espiral enquanto o corte perde o rumo.
-**Custo e limite:** Corte rápido que só acerta quem já está em movimento aberto diante da linha de ataque. Contra inimigos plantados à distância ou protegidos em nichos fundos, a ventania morre antes de tocar pele.
+**Efeito narrativo:** Um giro baixo da bainha solta um pião prateado de ar que pega as pernas de quem vinha correndo, tira a bota do piso e vira o sujeito de barriga para cima. A poeira sobe enquanto o corte dele sai torto.
+**Custo e limite:** Só colhe quem já avança em campo aberto na frente da linha. Inimigo fincado longe ou atrás de muro nem sente o vento antes de a rajada morrer.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO046
+**Fonte:** criação do jogo
 
 ## RUN-FEI-irrupcao-sombria — Irrupção Sombria
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Pólvora de tinta preta estoura sobre a peleja e embrulha todos os combatentes engajados num casulo esfumaçado que condena cada corpo a ruir logo após o próximo movimento. Rostos assustados somem por trás do borrão cinza enquanto as armas descem pela última vez.
-**Custo e limite:** Golpe rápido de extremo risco que alcança tanto os rivais quanto os próprios aliados presos na mesma luta corpo a corpo. Em ar aberto sob ventania forte de popa, a tinta se desfaz rápido e pode falhar em marcar os mais ágeis.
+**Efeito narrativo:** Pólvora de fuligem explode sobre o bolo de gente e embrulha todo lutador engajado num manto cinza que manda cada um desabar após o próximo golpe. Cara assustada some na névoa enquanto o ferro desce uma última vez.
+**Custo e limite:** Manobra arriscada demais, pois marca amigo e rival agarrados na mesma briga. Em convés aberto sob rajada forte de popa, a fuligem voa longe e pode errar os mais espertos.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO047
+**Fonte:** criação do jogo
 
 ## RUN-FEI-negacao — Negação
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O sino de bronze ressoa uma única nota seca enquanto a palma aberta parte o ar e desmancha no voo um feitiço ou manobra inimiga antes que encoste em qualquer tábua. Sobram apenas cheiro de papel queimado e poeira caindo quieta.
-**Custo e limite:** Resposta rápida que precisa apanhar a técnica adversária ainda em trânsito antes do impacto. Não interrompe truques instantâneos demais para o ouvido seguir nem segura espada erguida à queima-roupa.
+**Efeito narrativo:** O sino de latão solta uma batida seca enquanto a mão aberta parte o ar e desfaz uma manobra ou feitiço adversário antes que chegue ao alvo. Sobram só cheiro de pavio apagado e poeira parada.
+**Custo e limite:** Tem que pegar o truque ainda voando antes da pancada. Não segura golpe imediato demais para o ouvido seguir nem barra lâmina descendo à queima-roupa.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO049
+**Fonte:** criação do jogo
 
 ## RUN-FEI-perspicacia-das-eras — Perspicácia das Eras
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A lanterna de papel gira acima dos pergaminhos e acende uma anotação antiga escondida entre as tábuas do arquivo, trazendo à mão uma técnica ou truque imprevisto do acervo do templo. O olho lê o traço depressa e já ajusta a postura.
-**Custo e limite:** Inspiração súbita que depende do acaso para revelar algo útil ao aperto do momento. Sem espaço para testar a lição recém-lembrada, uma solução boa para cercos longos pode pouco ajudar contra um soco imediato.
+**Efeito narrativo:** A lamparina gira sobre um maço de papéis velhos e ilumina um rabisco esquecido na beira da margem, trazendo à memória um truque ou solução que ninguém esperava. O olho lê ligeiro e a mão já muda o plano.
+**Custo e limite:** Depende da sorte na hora de pescar algo útil para o sufoco do momento. Sem tempo de testar o achado, ideia boa para cerco longo mal salva de um murro na boca.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO054
+**Fonte:** criação do jogo
 
 ## RUN-FEI-guardiao-de-ki — Guardião de Ki
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um sopro sereno enrola fios dourados de seda espiritual em volta de um aliado que aguarda na retaguarda, preparando defesa para o primeiro baque enquanto clareia a leitura da próxima jogada. O ar fica macio em volta dos ombros dele.
-**Custo e limite:** Preparo súbito que protege somente um companheiro ainda fora da refrega ativa. Se a luta exigir socorrer alguém que já apanha na proa ou o adversário evitar o protegido, o véu aguarda parado sem fazer diferença.
+**Efeito narrativo:** Fios macios de seda envolvem os ombros de um companheiro que aguarda na retaguarda, preparando escudo contra o primeiro impacto e clareando o olhar para a jogada seguinte. O ar ao redor fica morno e leve.
+**Custo e limite:** Protege apenas um aliado ainda fora do bolo principal. Se a urgência pedir acudir quem já leva pancada na frente, a seda espera quieta sem ajudar ninguém.
 **Sistema base:** reiatsu
-**Fonte:** lor/set1/01IO055
+**Fonte:** criação do jogo
 
 ## RUN-FEI-dizimar — Dizimar
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O machado denteado desce em giro amplo para rachar portões, muralhas ou o costado do casco inimigo, mandando lascas e pregos voarem sobre quem corre lá dentro. O estrondo oco faz a tripulação adversária olhar para o estrago sob os pés.
-**Custo e limite:** Impacto lento e escancarado que vira a força inteira contra estruturas e a reserva principal do oponente, ignorando pequenos escaramuçadores. A descida pesada deixa a cintura livre para qualquer lâmina ágil que antecipe o balanço.
+**Efeito narrativo:** O machado de dente largo cai em arco aberto para rachar portão, paliçada ou o costado do casco rival, jogando cavaco e prego para cima. O estrondo oco faz a tripulação inteira olhar para o rasgo sob as botas.
+**Custo e limite:** Pancada lenta que foca estrutura e a força principal adversária, ignorando batedor miúdo nos cantos. Deixa a cintura desguarnecida para qualquer faca rápida que perceba o embalo antes.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX002
+**Fonte:** criação do jogo
 
 ## RUN-FEI-golpe-expurgante — Golpe Expurgante
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma alabarda de ferro escuro cruza o convés em varredura rasteira e encerra na hora a briga de qualquer oponente debilitado que já não aguenta levantar escudo com firmeza. O corpo cai sem alarde enquanto o cabo roda de volta ao ombro.
-**Custo e limite:** Golpe rápido mortal apenas contra adversários fracos ou já com o braço abatido pelo cansaço. Um gigante descansado ou de pegada robusta segura a haste no meio do curso e transforma o bote em tropeço.
+**Efeito narrativo:** Uma alabarda de ferro fosco varre baixo sobre o convés e encerra a briga de qualquer rival cansado que já não aguenta erguer escudo direito. O corpo cai sem alarde enquanto o cabo volta ao ombro.
+**Custo e limite:** Só derruba de uma vez adversário fraco ou com braço já moído pelo choque. Um sujeito descansado e largo de peito segura a haste no ar e transforma o bote em tropeço.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-reta-da-morte — Reta da Morte
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Dois machados girando baixo abrem corredor no meio da balbúrdia e garantem passagem franca para um aliado engajado atingir em cheio o inimigo à sua frente. O estrago cai seco entre os elmos antes que alguém consiga levantar a rodela.
-**Custo e limite:** Ação rápida presa a quem já está travado em confronto direto com um adversário no mesmo trecho. Se qualquer um dos envolvidos escapar da linha ou cair antes do encontro, o corte rasga apenas ar e poeira.
+**Efeito narrativo:** Dois machados cruzam rente ao piso para abrir ruela no meio da confusão e dar caminho limpo a um aliado engajado bater cheio no rival à frente. O golpe entra seco antes de qualquer escudo subir.
+**Custo e limite:** Pede um companheiro já travado cara a cara com o oponente no mesmo palmo de chão. Se um dos dois pular fora ou tombar antes, os machados mastigam apenas ar.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX011
+**Fonte:** criação do jogo
 
 ## RUN-FEI-estrategia-decisiva — Estratégia Decisiva
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A manopla apontada derruba um defensor chave de costas na tábua e ao mesmo tempo ruge um comando ríspido que joga fúria nova em todos os aliados na linha de ataque. Os companheiros avançam sem freio sobre a brecha aberta.
-**Custo e limite:** Manobra rápida que precisa de pelo menos um alvo incauto para atordoar e abrir espaço ao berro de guerra. Caso a ordem seja cortada no ar ou o rival mantenha firmeza de rocha, o impulso perde o melhor ângulo.
+**Efeito narrativo:** O dedo apontado acompanha um empurrão que vira um defensor-chave de costas nas tábuas, junto de uma ordem seca que acende a fila de ataque inteira. Os aliados disparam sem freio sobre a porta aberta.
+**Custo e limite:** Exige pelo menos um guarda distraído para derrubar e criar a brecha do grito. Se a ordem se perder no barulho ou o rival fincar pé como pedra, a investida perde o rumo.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX013
+**Fonte:** criação do jogo
 
 ## RUN-FEI-poder — Poder
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Tinta escarlate em zigue-zague aquece o antebraço e faz a arma ganhar peso de aríete, pronta para atravessar escudos erguidos e despejar o resto do tranco em quem se esconde atrás. A madeira range sob a pressão brusca.
-**Custo e limite:** Estímulo súbito que só acompanha um único choque antes de a veia acalmar. Não endurece as costelas de quem ataca, deixando o lutador tão vulnerável quanto antes se a resposta vier na mesma altura.
+**Efeito narrativo:** Riscos encarnados aquecem o antebraço e dão à arma peso de viga de aríete, pronta para varar escudo erguido e despejar a sobra do tranco em quem se encolheu atrás. A madeira range sob a pancada.
+**Custo e limite:** Dura um único choque antes que o braço esfrie de volta. Não fecha guarda nem endurece costela, deixando o atacante tão exposto quanto antes se vier revide imediato.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX019
+**Fonte:** criação do jogo
 
 ## RUN-FEI-guilhotina-de-noxus — Guilhotina de Noxus
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O ferro em gancho cai com fúria implacável sobre um rival já ferido para concluir a execução ali mesmo, embalando o executor para erguer a lâmina outra vez caso reste outro alvo sangrando. O cheiro de ferro fresco empapa as botas.
-**Custo e limite:** Ataque rápido completamente ineficaz contra inimigos inteiros que ainda não perderam sangue no combate. Insistir no mesmo braço para repetir o ciclo rasga ombros e atrasa a volta da guarda se alguém apara o primeiro golpe.
+**Efeito narrativo:** O ferro em gancho desce sem pena sobre rival já sangrando para encerrar o serviço ali mesmo e dar embalo ao executor repetir o bote se houver outro ferido por perto. Sobra cheiro de ferro molhado na bota.
+**Custo e limite:** Não faz quase nada contra adversário inteiro que ainda não levou corte. Forçar o mesmo ombro para repetir o golpe cansa o braço e atrasa a defesa se o primeiro bater no aço.
 **Sistema base:** ferro_negro
-**Fonte:** lor/set1/01NX022
+**Fonte:** criação do jogo
 
 ## RUN-FEI-laco-fraterno — Laço Fraterno
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: D · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
