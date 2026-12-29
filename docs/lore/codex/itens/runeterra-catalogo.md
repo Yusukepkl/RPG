@@ -2227,253 +2227,253 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 
 ## RUN-ITM-apice-da-tempestade — Ápice da Tempestade
 `mar: West Blue · sistema: mana · rank: B · tipo: Arcano, Comércio, Mobilidade, Quebra arcana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Laboratório de descargas atmosféricas da Academia de Piltover, inspirado em tempestades da costa oeste.
-**Aparência:** Orbe de vidro espesso preso em garras de cobre azulado, cheio de filamentos prateados que crepitam como raios em miniatura.
-**História:** Montado para testar bobinas de vento que se acendem só quando o céu fecha, o artefato escapou do pátio acadêmico e virou peça cara no comércio do West Blue. O zumbido no vidro arrepia pelos do braço antes mesmo da faísca saltar.
-**Quem usa:** Magos de explosão rápida, caçadores de duelos curtos e atiradores arcanos que miram em derrubar o alvo de primeira.
-**Uso:** Atravessa proteções mágicas com descargas agudas e deixa um selo elétrico escondido no alvo após um golpe pesado. Pouco depois, o selo estoura em trovão seco sobre quem ficou por perto e acelera o passo do dono.
-**Custo e limite:** O estouro demora um instante para fechar e pode errar inimigos rápidos que fogem ou ganham escudo na hora certa. A bobina também rouba fôlego se disparada dentro de água salgada até os joelhos.
-**Fonte:** lol-ddragon/16.24.1/item/4646
+**Origem:** Oficina de para-raios nos fundos de uma casa de calafates em Piltover, montada depois que um temporal arrancou três chaminés.
+**Aparência:** Garrafa bojuda de vidro esverdeado presa em aro de estanho cinza, cheia de limalha de latão que flutua parada sempre que o vento vira de travesso.
+**História:** O sujeito queria guardar raio para acender lanterna de doca sem pagar azeite de peixe. A lanterna explodiu o telhado, mas um contrabandista do West Blue achou o vidro bom demais para jogar fora e levou a ideia para os barcos.
+**Quem usa:** Conjuradores apressados, piratas de duelo curto e gente que prefere encerrar a conversa antes de recarregar o fôlego.
+**Uso:** Fura defesas de feitiço com estalo seco e deixa uma carga quieta presa no corpo do alvo depois de uma pancada forte. Em um piscar, a limalha estoura em trovão curto e dá um empurrão extra nos pés de quem segura a garrafa.
+**Custo e limite:** Quem é ligeiro ou se esconde atrás de barreira na hora do estalo escapa do tranco principal. Dentro d'água até o joelho, a garrafa rouba ar do peito de quem dispara e dá choque no próprio braço.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-egide-de-fogo-solar — Égide de Fogo Solar
 `mar: Ilhas do Céu · sistema: mana · rank: B · tipo: Vigor, Armadura, Aura, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Forjas sagradas do Templo Solari, nas encostas altas de Targon voltadas para o nascente.
-**Aparência:** Couraça pesada de ouro queimado e bronze rubro com disco solar aberto no peito, irradiando calor seco em torno da borda.
-**História:** Usada por zeladores que vigiavam trilhas geladas do monte com brasas vivas sob a capa, a armadura virou emblema de quem segura linha sem dar um passo atrás. Exemplares trazidos para as Ilhas do Céu ainda cheiram a ferro quente.
-**Quem usa:** Paladinos solares, guardas de ponte e guerreiros parrudos que gostam de vencer no abraço fechado da trincheira.
-**Uso:** Defende o tronco com placas espessas e aquece o ar imediato ao redor do corpo assim que a briga começa. Quem tenta lutar colado ao portador sai chamuscado pela aura ardente enquanto o metal absorve o atrito.
-**Custo e limite:** Cansa rápido em dias abafados e impede qualquer tentativa de se esconder no escuro por causa do brilho quente no peito. Também castiga aliados colados em corredores estreitos se não mantiverem distância.
-**Fonte:** lol-ddragon/16.24.1/item/3068
+**Origem:** Fornalha de vigia do Templo Solari, aberta no alto da encosta para secar capas encharcadas de neblina.
+**Aparência:** Couraça cinza-chumbo de chapas rebitadas com grelha de cobre no peito e forro grosso de amianto cru que solta bafo quente o dia inteiro.
+**História:** Os vigias de lá usavam essa lata grossa para aguentar noite fria sem acender fogueira. Com o tempo, capitães das Ilhas do Céu perceberam que encostar o peito no sujeito errado resolve a briga mais rápido que discutir no convés.
+**Quem usa:** Guardas de prancha, lutadores parrudos e gente que vence trancando o rival num canto estreito.
+**Uso:** Segura golpe firme no tronco e aquece o ar a um braço de distância enquanto a pancadaria dura. Quem tenta brigar colado sai com a camisa chamuscada e o rosto ardendo como se abrisse forno de padaria.
+**Custo e limite:** Em dia abafado, cozinha o dono por dentro e estraga qualquer plano de se esconder no escuro por causa do brilho alaranjado na grelha. Em corredor apertado, torra até o parceiro que encostar sem querer.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-idolo-proibido — Ídolo Proibido
 `mar: West Blue · sistema: ferro_negro · rank: D · tipo: Reserva arcana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Porão de relíquias confiscadas nos armazéns antigos de Porto de Prata, trazido de ruínas tropicais do sul.
-**Aparência:** Estatueta baixa em pedra verde polida com detalhes de ouro oxidado, representando figura sentada com as mãos abertas em concha.
-**História:** Banida de altares portuários depois que devotos disputaram o controle de seu poder de acalmar sangue, a peça acabou vendida a baixo preço entre curandeiros do West Blue. O toque frio na pedra sempre acalma dedos trêmulos.
-**Quem usa:** Botânicos de bordo, curandeiros itinerantes e protetores que seguram escudos durante longas viagens de mar.
-**Uso:** Afina o fluxo de mana e engorda o poder de curas, orações e barreiras erguidas pelo portador. Funciona como peça discreta que se guarda no bolso e se aperta com os nós dos dedos na hora do aperto.
-**Custo e limite:** Não oferece defesa física própria nem melhora o golpe direto de armas comuns. Carregá-la aberta diante de fanáticos ou autoridades religiosas pode gerar encrenca séria nos cais mais vigiados.
-**Fonte:** lol-ddragon/16.24.1/item/3114
+**Origem:** Depósito de bugigangas apreendidas na alfândega de Porto de Prata, esquecido num caixote de salitre.
+**Aparência:** Chocalho curto feito de casco de tartaruga amarrado em barbante azul, cheio de sementes salgadas que estalam baixinho quando alguém balança o punho.
+**História:** Os fiscais proibiram a peça depois que curandeiros de beco cobraram caro demais para chacoalhá-la em porto agitado. Virou mercadoria barata nas mochilas de quem faz curativo no meio da balança do convés no West Blue.
+**Quem usa:** Enfermeiros de bordo, rezadores de maré e guardiões que precisam manter o grupo em pé sem fazer alarde.
+**Uso:** Acalma o pulso e reforça o alcance de curas, remédios de erva e barreiras erguidas pelo dono. Cabe no bolso da calça e funciona só de apertar o barbante entre os dedos.
+**Custo e limite:** Não apara facada nem aumenta a força de um soco comum. Balançar o chocalho à vista de fiscal religioso em cais cheio costuma render noite no xadrez e multa em moeda seca.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-impeto-cosmico — Ímpeto Cósmico
 `mar: West Blue · sistema: mana · rank: A · tipo: Vigor, Arcano, Mobilidade, Aceleração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Observatório celeste nos terraços altos da Academia de Piltover, gravado com poeira de meteorito azul.
-**Aparência:** Anel-ornamento de ouro claro com três aros giratórios de vidro índigo que orbitam uma estrela lapidada no centro.
-**História:** Construído para marcar o compasso dos ventos noturnos no West Blue, o instrumento surpreendeu os astrônomos ao puxar o passo de quem canalizava feitiços perto dele. Até hoje corre a disputa entre o colégio de Piltover e a biblioteca sobre quem perdeu o protótipo.
-**Quem usa:** Magos inquietos, duelistas de feitiço curto e batedores arcanos que nunca param no mesmo lugar.
-**Uso:** Toda vez que um feitiço acerta um alvo, os aros disparam uma cadência suave que acelera os pés do dono e agiliza o preparo do próximo encantamento. Também engrossa um pouco o fôlego em trocas corridas.
-**Custo e limite:** Exige espaço de movimento para manter a dança; preso numa esquina ou escorregando na lama, o embalo morre depressa. Os aros delicados empenam fácil se levarem pancada direta de ferro.
-**Fonte:** lol-ddragon/16.24.1/item/4629
+**Origem:** Mirante de vento nos telhados altos de Piltover, rabiscado por um navegador que enjoava em terra firme.
+**Aparência:** Disco chato de madrepérola e cobre fosco preso ao cinto por corrente curta, com dois ponteiros finos que estalam como metrônomo.
+**História:** A encomenda era marcar mudança de maré noturna no West Blue, só que os ponteiros começaram a acelerar a perna de quem soltava feitiço por perto. O inventor sumiu com duas caixas do metal e deixou a conta da pensão em aberto.
+**Quem usa:** Duelistas de magia curta, correios de porto e gente inquieta que não aguenta ficar parada no mesmo chão.
+**Uso:** Cada feitiço que acerta um inimigo solta uma batida clara nos ponteiros, agilizando a passada e encurtando a pausa até o próximo truque. Também ajuda a segurar o fôlego quando a perseguição aperta.
+**Custo e limite:** Precisa de convés livre ou rua aberta para render; encurralado entre barris ou afundado em lama, o embalo morre na hora. Uma pancada direta de ferro entorta o disco e estraga a cadência.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-ultimo-sussurro — Último Sussurro
 `mar: West Blue · sistema: ferro_negro · rank: C · tipo: Perfuração, Ataque · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Oficinas de arquearia fina nos becos de ferro de Porto de Prata, inspiradas em arcos noxianos de cerco.
-**Aparência:** Arco recurvo estreito de aço acinzentado com pontas em lâmina curva e corda fina tingida de vermelho seco.
-**História:** Quando guardas de porto passaram a desfilar de peitoral grosso em todo trapiche do West Blue, um armeiro manco limou a empunhadura de um arco velho até a flecha furar rebite como se fosse pano. Virou a peça que encerra discussão em doca vigiada.
-**Quem usa:** Atiradores precisos, caçadores de guarda blindada e espadachins que levam arco curto para abrir brecha.
-**Uso:** Retesa o disparo com pressão seca que deixa a ponta da seta rasgar chapas de ferro e escudos maciços. Não impressiona pelo barulho, mas transforma armadura cara em peso inútil no primeiro tiro limpo.
-**Custo e limite:** O cabo frio cobra muito esforço no dedo e rasga cordas comuns em poucos dias de chuva salgada. Contra inimigos sem couraça que avançam rápido no corpo a corpo, rende menos que uma arma leve.
-**Fonte:** lol-ddragon/16.24.1/item/3035
+**Origem:** Porão de um mestre de balanças nos becos de ferro de Porto de Prata, cansado de ver guarda de couraça rindo de tiro fraco.
+**Aparência:** Arco curto de freixo enegrecido com roldana de latão na ponta, empunhadura de couro gasto e setas quadradas sem pena vistosa.
+**História:** Quando os cobradores de cais começaram a usar peitoral grosso no West Blue, esse velho limou a curva do arco até a seta atravessar rebite feito pano velho. Desde então, ninguém fecha briga de doca gritando atrás de lata cara.
+**Quem usa:** Atiradores pacientes, caçadores de guarda blindada e espadachins que carregam arco curto no ombro para abrir caminho.
+**Uso:** Descarrega o tiro com pressão seca que deixa a ponta quadrada furar chapa de ferro e escudo reforçado. Não faz espalhafato no ar, mas transforma armadura pesada em lata furada no primeiro acerto limpo.
+**Custo e limite:** Cansa o dedo rápido e rebenta corda comum se ficar exposto à garoa salgada. Contra brigão sem armadura que corre direto para o abraço, rende bem menos que uma faca de mão.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-cortador-de-origami — Cortador de Origami
 `mar: Grand Line · sistema: mana · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Ateliê de papelaria encantada nos galhos médios da Árvore-Mãe de Bandópolis.
-**Aparência:** Sabre fino feito de dezenas de dobras geométricas em papel branco endurecido, com vincos dourados brilhantes e punho de barbante azul.
-**História:** Nascido da teimosia de um dobrador yordle que jurou cortar madeira de carvalho sem gastar uma grama de aço, o sabre ganhou fama entre correios da Grand Line. Basta mudar uma dobra na ponta para a folha endurecer mais que lâmina comum.
-**Quem usa:** Yordles artesãos, patrulheiros miúdos e viajantes que preferem carga leve na mochila.
-**Uso:** Corta como navalha quando empunhado com firmeza e pode ser dobrado de volta em um quadrado pequeno para viajar no bolso. A magia da dobradura acompanha a intenção do portador e equilibra o peso conforme o gesto.
-**Custo e limite:** Água de chuva torrencial e fagulhas de brasa estragam a rigidez das dobras em instantes. Se um vinco rasgar na diagonal, a lâmina perde o fio até alguém paciente refazer o padrão inteiro.
-**Fonte:** lor/set6cde/06BC020
+**Origem:** Mesa de vela e papelaria entre os galhos médios da Árvore-Mãe de Bandópolis.
+**Aparência:** Sabre estreito de fibra de palmeira prensada e verniz âmbar, articulado em pinos de osso para dobrar inteiro como leque de bolso.
+**História:** Saiu da birra de um costureiro de velas de Bandópolis que apostou cortar mastro podre sem gastar um gramo de ferro. Acabou virando trunfo favorito de mensageiros da Grand Line que pagam frete por quilo carregado.
+**Quem usa:** Patrulheiros baixinhos, correios de galho e tripulantes que viajam com mochila enxuta.
+**Uso:** Fica duro feito navalha quando travado no punho e dobra de volta em um pacote pequeno para sumir na algibeira. Responde bem à intenção de quem segura, acertando o balanço conforme o gesto.
+**Custo e limite:** Aguaceiro pesado e fagulha de fogão derretem o verniz e amolecem a lâmina em segundos. Se um pino de osso lascar no meio do corte, a folha fecha torta até alguém remendar com paciência.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-o-cajado-darkin — O Cajado Darkin
 `mar: Grand Line · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Raiz retorcida guardada sob vigília na Árvore-Mãe de Bandópolis, longe das trilhas comuns.
-**Aparência:** Cajado torto de madeira escura enlaçada por nervuras de ferro rubro, com um olho fechado de metal na ponta superior.
-**História:** Trata-se da prisão de Baalkux, antigo guerreiro corrompido que tentou devorar o bosque dos yordles antes de ser selado na própria arma. Enquanto dorme entre raízes e fitas de contenção, o cajado murmura promessas baixas para qualquer mago curioso.
-**Quem usa:** Pactuantes imprudentes, guardas que tentam domar relíquias antigas e curiosos atraídos pelo pulso da madeira.
-**Uso:** Mesmo ainda adormecido, engrossa o impacto físico e mágico de quem o segura contra o peito. Se o portador baixa a guarda mental ou aceita o sussurro quente no pulso, a relíquia começa a acordar o ser preso dentro do cerne.
-**Custo e limite:** Cada hora com as mãos no cabo drena a calma e planta rancor contra aliados próximos. Basta um instante de hesitação para o metal tentar dobrar os dedos e tomar o corpo inteiro.
-**Fonte:** lor/set6cde/06BC029
+**Origem:** Vão oco sob a raiz mais funda da Árvore-Mãe de Bandópolis, amarrado com correntes de prata fosca e piche.
+**Aparência:** Bastão retorcido de madeira cinzenta envolvido por tiras de cobre azinhavrado e um bulbo de vidro turvo no topo que lateja devagar.
+**História:** Os antigos de Bandópolis trancaram dentro dessa casca a consciência de um comandante que tentou queimar o bosque inteiro para testar uma fórmula. Mesmo calado sob corda e selo, o bastão vibra quente sempre que alguém de ambição grande passa pela trilha da Grand Line.
+**Quem usa:** Pactuantes teimosos, vigias que vigiam o baú em silêncio e curiosos que acham que conseguem mandar numa madeira velha.
+**Uso:** Ainda fechado, engrossa o golpe físico e carrega feitiços com um tranco que racha tábua de casco. Se o dono afrouxar a cabeça e der ouvido ao pulso no punho, a força dispara, mas a criatura lá dentro começa a acordar.
+**Custo e limite:** Cada vigília com o bastão na mão azeda o humor e planta desconfiança até contra o cozinheiro do barco. Um instante de descuido basta para o cabo dobrar o braço do dono e decidir o alvo sozinho.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-mechpulverizador — Mechpulverizador
 `mar: Grand Line · sistema: mana · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Sucata engenhosa recolhida nas oficinas barulhentas da Árvore-Mãe de Bandópolis.
-**Aparência:** Manopla mecânica enorme cheia de engrenagens expostas, pistão de latão remendado com tinta amarela e punho em formato de martelo quadrado.
-**História:** Criada por pilotos yordles para arrumar máquinas emperradas na base do soco, a peça logo acabou usada para derrubar muros de madeira e afastar monstros da Grand Line. Nenhuma peça de fora combina, mas o barulho impõe respeito na hora.
-**Quem usa:** Mecânicos briguentos, yordles em armaduras improvisadas e combatentes que gostam de esmagar escudos no impacto.
-**Uso:** O pistão dispara um tranco pesado logo após o braço descer, multiplicando a pancada em portas, caixotes e armaduras duras. Também serve como alavanca bruta para levantar vigas caídas em emergência.
-**Custo e limite:** Cospe óleo quente pelo cotovelo quando trabalha seguido e costuma soltar parafuso no pior momento. Em lugar silencioso, o rangido das molas entrega a emboscada a léguas.
-**Fonte:** lor/set6cde/06BC033
+**Origem:** Quintal de sucata e caldeiras furadas aos pés da Árvore-Mãe de Bandópolis.
+**Aparência:** Manopla grossa de chapa de fogão azul-desbotada com mola de carroça presa ao antebraço e batente de ferro cheio de amassados.
+**História:** Feita para destravar comporta emperrada na pancada, logo virou ferramenta de briga em Bandópolis porque afasta bicho graúdo sem precisar de espada. Nenhuma peça combina com a vizinha, mas na Grand Line ninguém ri depois do primeiro estalo.
+**Quem usa:** Mecânicos briguentos, tripulantes de convés e gente que prefere amassar escudo na marra.
+**Uso:** A mola solta um tranco seco logo depois que o braço desce, multiplicando a pancada em porta trancada, caixote e peitoral duro. Serve ainda de alavanca bruta para erguer viga caída em aperto.
+**Custo e limite:** Cospe graxa fervendo pelo cotovelo quando trabalha seguido e gosta de cuspir rebite na hora errada. Em abordagem silenciosa, o rangido da ferragem entrega o dono antes da curva.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-o-arpao-darkin — O Arpão Darkin
 `mar: East Blue · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Fossa abissal próxima às docas de abate de Águas de Sentina, resgatado por mergulhadores cegos de ambição.
-**Aparência:** Arpão colossal de ferro salgado e espinhos rubros curvados, ligado a uma corrente grossa que vibra como nervo vivo.
-**História:** Dentro desse ferro enferrujado dorme Ibaaros, uma entidade antiga que se afogou na fúria das guerras do passado e foi lançada ao fundo do mar do East Blue para nunca mais achar dono. Mesmo coberto de cracas, ele chama o pulso dos pescadores pelo eco no casco.
-**Quem usa:** Arpoeiros desesperados, caçadores de leviatãs e marinheiros que ousam segurar relíquia proibida.
-**Uso:** Repousado no ombro, empresta força descomunal para furar couro de monstro marinho e puxar embarcações menores com um solavanco. A ponta farpada se crava fundo e custa a soltar.
-**Custo e limite:** O ferro bebe o calor do braço até os lábios ficarem roxos e enche a cabeça de sede de carnificina. Quem perde o domínio da própria vontade entrega carne, osso e barco para a vontade presa na haste.
-**Fonte:** lor/set6cde/06BW014
+**Origem:** Fossa de cascos afundados perto dos trapiches de abate de Águas de Sentina, puxado numa rede de arrasto sem dono.
+**Aparência:** Fisga comprida de aço acinzentado cheia de cracas secas, haste torcida de cedro salgado e cabo de linho preto que vive pingando água fria.
+**História:** Os velhos de Águas de Sentina contam que dentro do ferro dorme um arpoeiro antigo que se afogou de raiva e recusou ir embora do East Blue. Mesmo jogado no fundo do porão, o cabo bate contra a madeira toda vez que sente cheiro de baleia ou briga.
+**Quem usa:** Caçadores de bicho grande desesperados, arpoeiros falidos e marinheiros loucos o bastante para puxar relíquia proibida.
+**Uso:** Apoiado no ombro, empresta braço absurdo para furar couro grosso de monstro marinho e rebocar bote pequeno num puxão só. A ponta farpada agarra fundo e exige serrote para arrancar de volta.
+**Custo e limite:** Chupa o calor da mão até os dedos ficarem brancos e enche a cabeça de sede de carnificina. Quem perde o juízo na hora do puxão entrega a própria carne e o leme do barco para o ferro.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-alfanje-irregular — Alfanje Irregular
 `mar: East Blue · sistema: haki · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Ferrarias baratas das vielas alagadas de Águas de Sentina.
-**Aparência:** Sabre curto e largo com gume todo dentado em serra irregular, guarda de latão amassado e cabo de corda manchada de alcatrão.
-**História:** Espalhado por todo o East Blue nos cintos de corsários de terceira viagem, o alfanje virou ferramenta de abordagem porque rasga pano, cabo e couro na mesma passada. Não ganha concurso de beleza, mas paga o almoço depois de um saque limpo.
-**Quem usa:** Bucaneiros de cais, saqueadores rápidos e brigões de doca que lucram com o susto inicial.
-**Uso:** Leve e barato de manejar no aperto da amurada, rende cortes cruéis que empastam e seguram bem quem tenta fugir após o primeiro ferimento. Ainda serve para quebrar travas e abrir baú à força.
-**Custo e limite:** Os dentes prendem fácil em malhas de ferro e costumam quebrar se o dono aparar espada mais grossa de frente. Exige pedra de afiar dedicada ou vira uma serra cega em duas abordagens.
-**Fonte:** lor/set6cde/06BW023
+**Origem:** Ferraria de beira de esgoto nas vielas molhadas de Águas de Sentina.
+**Aparência:** Facão curto de folha grossa recortada em bico torto, cabo de chifre de boi rachado e guarda de ferradura rebatida no martelo.
+**História:** Não há marinheiro duro de grana no East Blue que não tenha carregado um desses na cinta em Águas de Sentina. Rasga cabo, lona e bota na mesma passada e custa menos que dois pratos de peixe frito.
+**Quem usa:** Saqueadores de trapiche, marinheiros de primeira viagem e brigões que contam com o susto na hora de pular a amurada.
+**Uso:** Leve de manejar no aperto entre barris, abre cortes feios que empastam e seguram bem quem tenta fugir. Também serve para forçar tampa de baú e cortar rede enroscada no leme.
+**Custo e limite:** O bico engata fácil em malha de ferro e lasca se bater de frente contra espada mais pesada. Sem pedra de amolar na mochila, vira pedaço de lata cega em duas abordagens.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-olho-da-deusa — Olho da Deusa
 `mar: East Blue · sistema: haki · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Santuários de pedra esculpida pelos fiéis Buhru nas costas úmidas de Águas de Sentina.
-**Aparência:** Amuleto circular pesado em bronze envelhecido e pedra verde, entalhado com espirais de tentáculo cercando uma pupila clara.
-**História:** Inspirado nos símbolos de movimento constante da mãe barbada, o medalhão circula entre capitães do East Blue que respeitam mais o mar que as leis de terra firme. Costuma ser beijado antes de atravessar canal bravo.
-**Quem usa:** Sacerdotes de porto, marujos supersticiosos e lutadores que enfrentam tormenta de peito aberto.
-**Uso:** Reanima a postura de quem se recusa a recuar na maré ruim, ajudando a sustentar peso no braço e clareza na leitura de ondas e golpes. Também serve como senha silenciosa junto a comunidades costeiras antigas.
-**Custo e limite:** Não apara lâmina nem protege contra veneno escondido na comida. Usado por quem vive mentindo ou fugindo de deveres, vira um pingente frio e incômodo no peito.
-**Fonte:** lor/set6cde/06BW040
+**Origem:** Oratórios de maré baixa esculpidos pelos pescadores mais antigos nas costas de Águas de Sentina.
+**Aparência:** Pingente liso de coral branco preso em aro de chumbo batido, pendurado num cordão áspero de fibra de coco salgada.
+**História:** Os velhos de cais em Águas de Sentina beijam esse disco antes de cruzar canal de arrebentação no East Blue. Dizem que não faz milagre de feira, só lembra ao sujeito que onda brava não espera quem fecha o olho com medo.
+**Quem usa:** Timoneiros supersticiosos, padres de porto e lutadores que encaram tormenta sem procurar abrigo.
+**Uso:** Firma a postura de quem se recusa a recuar na maré ruim, ajudando a aguentar tranco no braço e ler com calma o balanço de ondas e golpes. Também vale como sinal de respeito em comunidade costeira antiga.
+**Custo e limite:** Não apara tiro nem salva de peixe estragado na tigela. No pescoço de mentiroso ou de quem vive fugindo da própria palavra, vira só uma pedra gelada batendo no osso.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-a-egide-darkin — A Égide Darkin
 `mar: West Blue · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Cofre enterrado sob as fundações brancas da Grande Cidade de Demacia.
-**Aparência:** Escudo-torre maciço de bronze queimado e fendas em olho vermelho que seguem quem caminha pela sala.
-**História:** A peça aprisiona Joraal, antigo capitão firme e invencível que perdeu a sanidade lutando contra o Vazio antes de ser lacrado no próprio escudo. Os guardas do West Blue o mantêm coberto por mantos de pedra para ninguém ouvir seus gritos de guerra.
-**Quem usa:** Soldados veteranos em pânico extremo ou guardiões jurados que o vigiam sem erguer do chão.
-**Uso:** Segurado na frente do tronco, absorve pancadas brutais e esmaga o ânimo de quem bate contra a superfície vermelha. Enquanto selado, já empresta teimosia quase sobre-humana para ficar de pé.
-**Custo e limite:** A relíquia despeja visões repetidas de massacre na mente de quem toca sua alça, corroendo o sono em poucos dias. Sem pulso mental de ferro, o portador vira casca obediente ao escudo.
-**Fonte:** lor/set6cde/06DE011
+**Origem:** Subsolo fechado de cal e pedra sob as muralhas da Grande Cidade de Demacia.
+**Aparência:** Pavese comprido de carvalho carbonizado forrado de chapa verde-escura, com uma fenda reta no meio por onde vaza bafo morno de ferrugem.
+**História:** Guarda a fúria de um capitão antigo de Demacia que se recusou a morrer no cerco e acabou lacrado na própria tábua de defesa. Os vigias do West Blue cobrem a peça com saco de areia para nenhum aprendiz ouvir as ordens secas que escapam da fenda.
+**Quem usa:** Soldados encurralados sem saída e guardiões pagos só para não deixar ninguém mexer no trinco.
+**Uso:** Encostado na frente do corpo, segura pancadas brutais e quebra o ânimo de quem insiste em bater na madeira. Mesmo quieto, empresta teimosia difícil de explicar para ficar de pé depois de levar tombo.
+**Custo e limite:** Despeja lembranças de massacre na cabeça de quem segura a alça e mata o sono em poucas noites. Sem cabeça firme, o dono vira só um boneco obedecendo às ordens da tábua.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-aco-demaciano — Aço Demaciano
 `mar: West Blue · sistema: ferro_negro · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Altas forjas ordenadas nos pátios militares da Grande Cidade de Demacia.
-**Aparência:** Espada reta de lâmina azul-prateada espelhada, guarda alada limpa e pomo polido sem qualquer enfeite supérfluo.
-**História:** Padrão das tropas que marcham sob bandeira branca e dourada, cada peça sai testada contra blocos de carvalho e escudos de treino antes de ver estrada. Alguns exemplares acabam em mãos mercenárias no West Blue por saque ou deserção.
-**Quem usa:** Cavaleiros disciplinares, espadachins de guarda alta e oficiais que valorizam fio confiável acima de truque.
-**Uso:** Mantém corte honesto e equilíbrio exato entre ataque e parada, ajudando tanto a aparar estocada seca quanto a responder com firmeza. É arma de ofício, fácil de prever na própria mão.
-**Custo e limite:** Não traz faísca mágica nem surpresa escondida contra feitiçaria pesada. A liga exige graxa limpa contra maresia, pois mancha rápido se dorme molhada em porão de navio.
-**Fonte:** lor/set6cde/06DE032
+**Origem:** Oficinas de despacho rápido atrás das casernas da Grande Cidade de Demacia.
+**Aparência:** Espada reta de gume cinza fosco sem nenhum brilho de vaidade, punho de couro marrom enrolado em cruz e pomo liso em disco de ferro.
+**História:** Arma de serviço entregue aos recrutas de Demacia depois de bater três vezes num tronco duro para provar que não entorta. Alguns exemplares aparecem em feiras do West Blue quando alguém foge da fila ou perde o jogo de dados.
+**Quem usa:** Oficiais diretos, espadachins de guarda limpa e mercenários que gostam de ferramenta previsível.
+**Uso:** Entrega corte honesto e peso bem dividido entre punho e ponta, bom tanto para aparar estocada seca quanto para responder de primeira. É lâmina de ofício, fácil de confiar até no escuro.
+**Custo e limite:** Não solta faísca nem truque contra feitiço grosso. Exige pano com sebo contra a maresia, senão amanhece com mancha laranja dormindo no fundo do porão.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-a-lanca-darkin — A Lança Darkin
 `mar: North Blue · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Fenda congelada sob um pico isolado nas Terras Avarosanas, em Freljord.
-**Aparência:** Lança comprida de ponta serrilhada em ferro enegrecido com nervuras rubras que derretem o gelo onde encostam.
-**História:** Ela encerra Anaakca, guerreira implacável cuja vontade sobreviveu séculos enterrada sob neve dura no North Blue. Caçadores que encontram o cabo despontando da geleira juram ouvir passos pesados marchando debaixo da crosta branca.
-**Quem usa:** Guerreiros da tundra tomados por desespero ou guardiões jurados que tentam selá-la de volta.
-**Uso:** Quando erguida, corta vento gelado sem pesar no ombro e multiplica a fúria do avanço em linha reta. A ponta atravessa couraça espessa e ainda puxa calor dos feridos para o metal.
-**Custo e limite:** Quem fecha o punho na haste sente uma fome aguda de caçar e destruir tudo em volta. Se a vontade do dono vacila no frio, a própria lança decide o próximo alvo.
-**Fonte:** lor/set6cde/06FR018
+**Origem:** Fenda azulada de gelo duro sob um desfiladeiro nas Terras Avarosanas, em Freljord.
+**Aparência:** Haste grossa de pinho cinza com ponta triangulada em ferro avermelhado e três tiras de pele de foca endurecidas pelo frio.
+**História:** Dentro desse ferro dorme uma caçadora antiga que sumiu na neve das Terras Avarosanas e virou pesadelo de fogueira em Freljord. Caçadores do North Blue juram que a madeira nunca gela e até pinga água turva quando ninguém olha.
+**Quem usa:** Guerreiros da neve em desespero ou vigias jurados que tentam enterrar a ponta fundo outra vez.
+**Uso:** Empunhada com firmeza, corta ventania gelada sem pesar no ombro e empurra o avanço em linha reta com brutalidade. A ponta rasga couro e couraça grossa enquanto chupa calor de quem sangra perto.
+**Custo e limite:** Enche o peito do dono de fome de caçar qualquer coisa que respire por perto. Se o frio ou o cansaço abalarem a vontade de quem segura, a haste escolhe sozinha em quem cravar.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-porrete-de-osso — Porrete de Osso
 `mar: North Blue · sistema: ferro_negro · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Acampamentos de caça das Terras Avarosanas, em Freljord.
-**Aparência:** Tacape pesado esculpido de um fêmur gigante de besta do gelo, enrolado em couro peludo grosso e presilhas de ferro rústico.
-**História:** Feito para quebrar gelo de rio e espantar ursos famintos no North Blue, o porrete sobreviveu geração após geração passando do guerreiro mais velho ao mais largo de ombros. Nenhum ferreiro gosta de imitar algo que nasce pronto na carcaça.
-**Quem usa:** Caçadores robustos, vigias de trincheira e bárbaros que resolvem briga sem discurso.
-**Uso:** Entrega pancada seca e contundente que amassa elmos, derruba portas geladas e empurra adversários para longe do fogo. Funciona ainda como estaca improvisada para escorar tendas em ventania.
-**Custo e limite:** Pesado demais para braços curtos ou duelos de esgrima rápida em terreno estreito. O osso seco ressoa na mão a cada impacto em pedra e trinca se ficar perto de fornalha acesa.
-**Fonte:** lor/set6cde/06FR024
+**Origem:** Acampamentos de inverno e quebra de gelo nas Terras Avarosanas, em Freljord.
+**Aparência:** Moca pesada de raiz de bétula cheia de nós, reforçada por argolas de ferro torto e lastro de chumbo despejado na ponta.
+**História:** Feita em Freljord para abrir buraco de pesca no rio congelado e espantar urso curioso no acampamento. Passou de tio para sobrinho pelo North Blue porque ferro fino quebra no frio, mas raiz grossa com chumbo aguenta inverno inteiro.
+**Quem usa:** Remadores largos de ombro, caçadores de tundra e brigões que preferem conversa curta.
+**Uso:** Entrega pancada seca que afunda capacete, estoura trinco de porta e joga rival para longe da fogueira. Também quebra o galho como escora de barraca quando o vento aperta.
+**Custo e limite:** Pesa demais para briga rápida de esgrima em passadiço estreito. O tranco volta seco no pulso quando bate em pedra, e o chumbo amolece se alguém encostar na fogueira.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-o-leque-darkin — O Leque Darkin
 `mar: Grand Line · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Ponte antiga entre o mundo dos vivos e a margem espiritual nos arredores do Placidium de Navori, em Ionia.
-**Aparência:** Leque de guerra grande com varetas de bronze escurecido e folhas de aço vermelho que lembram asas dobradas.
-**História:** A relíquia guarda Praa, o Andarilho das Fendas, que um dia caminhou sobre ruínas da Grand Line antes de ser preso nesse objeto delicado. Os monges de Navori recusam tocar no fecho, temendo abrir passagem para o eco que sussurra atrás das varetas.
-**Quem usa:** Místicos curiosos, guardiões de santuário e duelistas que apostam em artefatos perigosos.
-**Uso:** Aberto com estalo curto, empurra ventos cortantes que embaralham o olhar e confundem a distância entre corpo real e reflexo espiritual. Até fechado, serve para desviar adagas e sustentar ritmo preciso.
-**Custo e limite:** Despertar sua vibração rasga a paciência do dono e abre frestas para memórias alheias invadirem a mente. Um único erro de concentração deixa o antigo morador tomar o comando.
-**Fonte:** lor/set6cde/06IO023
+**Origem:** Varanda velha de madeira podre nos fundos do Placidium de Navori, em Ionia.
+**Aparência:** Abano largo de ripas de ferro negro trançadas com lona cinzenta pintada de ondas tortas e um broche de âmbar turvo no pivô.
+**História:** Prende a presença de um andarilho rabugento que atravessava neblinas de Ionia pregando peças cruéis antes de virar adereço de guarda. Monges do Placidium de Navori nem varrem perto da caixa com medo de destravar o pino na Grand Line.
+**Quem usa:** Místicos metidos a espertos, vigias de templo e duelistas que apostam em brinquedo perigoso.
+**Uso:** Aberto num estalo, sopra rajadas secas que embaralham o olho e fazem o rival errar a distância entre corpo e sombra. Fechado, apara punhal e marca bem o tempo da troca.
+**Custo e limite:** Usar o vento dele come a paciência e abre espaço para lembranças estranhas tomarem conta da cabeça. Um segundo de raiva cega entrega o pulso para o antigo morador.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-espada-da-alma — Espada da Alma
 `mar: Grand Line · sistema: reiatsu · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Forjas tranquilas encravadas nos jardins altos do Placidium de Navori.
-**Aparência:** Lâmina curva esguia em aço azulado quase translúcido, guarda simples em nó de seda verde e bainha leve de bambu laqueado.
-**História:** Moldada por artesãos ionianos que batem o metal em silêncio entre uma maré de brisa e outra, a espada responde melhor ao fôlego calmo que ao braço tenso. Na Grand Line, monges errantes a reconhecem pelo brilho discreto ao amanhecer.
-**Quem usa:** Duelistas pacientes, guardas de templo e conjuradores que combinam feitiços curtos com corte ágil.
-**Uso:** Cada encantamento lançado em fluxo contínuo aquece suavemente a lâmina, acrescentando vigor e corte limpo aos ataques seguintes. O peso mínimo favorece passos silenciosos e respostas em cadeia.
-**Custo e limite:** Na mão de quem briga no grito e na pressa, perde o brilho e age como espada fina comum. A folha delgada entorta se bater repetidas vezes contra martelos ou couraças maciças.
-**Fonte:** lor/set6cde/06IO031
+**Origem:** Oficinas calmas perto do açude dos jardins altos do Placidium de Navori.
+**Aparência:** Sabre fino de liga cinza-esverdeada sem guarda larga, cabo liso de cipó trançado e bainha leve de cortiça escura.
+**História:** Feita por ferreiros do Placidium de Navori que param o martelo toda vez que passa ventania forte. Correu pela Grand Line em mãos de escoltas silenciosos porque prefere fôlego calmo em vez de braço duro.
+**Quem usa:** Duelistas pacientes, escoltas discretos e conjuradores que misturam feitiço rápido com corte seco.
+**Uso:** Cada encantamento feito em calma esquenta de leve a folha, dando mais firmeza e corte limpo aos golpes seguintes. O peso pequeno ajuda a andar sem ranger tábua nem tropeçar na troca.
+**Custo e limite:** Na mão de brigão nervoso que grita o tempo inteiro, vira apenas um sabre magro comum. A folha entorta rápido se insistir em bater de frente contra martelo ou peitoral grosso.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-a-magnetita-darkin — A Magnetita Darkin
 `mar: Ilhas do Céu · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Santuário de pedra nua nas encostas altas das Aldeias Rakkor, em Targon.
-**Aparência:** Esfera irregular de metal estelar escurecido envolta por anéis de ferro torcido e fendas por onde escapa poeira luminosa carmesim.
-**História:** Ali ficou selada Horazi, antiga guerreira que os protetores das Ilhas do Céu tentaram apagar trancando-a numa pedra caída das estrelas. O metal, porém, só afiou sua mente e lhe ensinou segredos perigosos sobre gravidade e ruína.
-**Quem usa:** Vigilantes targoneses que temem soltá-la ou buscadores cegos por saber antigo.
-**Uso:** Mesmo quieta no estojo, desvia lascas de ferro e empresta clareza gelada para sentir golpes antes que cheguem. Quando segura com firmeza, puxa força pesada como se a montanha inteira escorasse o braço.
-**Custo e limite:** A pedra sussurra planos frios e antigos que esvaziam qualquer afeto do portador pela própria tripulação. Ceder um palmo à voz metálica significa perder o corpo para Horazi.
-**Fonte:** lor/set6cde/06MT006
+**Origem:** Buraco fundo aberto por pedra caída do céu nas encostas geladas das Ilhas do Céu.
+**Aparência:** Prumo irregular de ferro fosco cheio de furos miúdos, suspenso em três tiras de bronze cinza que chacoalham mesmo sem vento.
+**História:** Guardadores das Ilhas do Céu selaram ali dentro a vontade de uma antiga estrategista que queria governar tudo na base da queda e do peso. Mesmo preso em saco de lona, o ferro puxa prego solto e moeda esquecida pelo convés.
+**Quem usa:** Vigias de altura que preferem nem encostar na caixa ou caçadores de relíquia sem juízo.
+**Uso:** Quieto no cinto, desvia lasca de metal e dá frieza clara para sentir de onde vem o próximo golpe. Segurado com firmeza, engrossa a pegada como se a pedra inteira escorasse o braço.
+**Custo e limite:** Sussurra cálculos gelados que secam qualquer apego pela própria tripulação. Ceder espaço à voz do metal significa entregar mão, olho e consciência para a prisioneira.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-bandas-draconicas — Bandas Dracônicas
 `mar: Ilhas do Céu · sistema: mana · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Oficinas de ouro solar nas Aldeias Rakkor, sob as escarpas do Monte Targon.
-**Aparência:** Par de braçadeiras grossas de bronze dourado com relevos de escamas e brasas azuis presas nas bordas.
-**História:** Forjadas para guerreiros que evocam a chama dos dragões que cruzam os picos das Ilhas do Céu, as faixas permanecem mornas mesmo na neblina gelada. Cada batalha vencida deixa a gravação das escamas mais viva e funda.
-**Quem usa:** Lutadores de frente, guardas de santuário e caçadores que ficam mais bravos no decorrer da campanha.
-**Uso:** A cada inimigo derrubado com firmeza, as bandas esquentam os tendões do antebraço e engordam o vigor e a pegada de quem as veste. A chama interna protege também contra arranhões superficiais.
-**Custo e limite:** O metal aperta o pulso conforme acumula calor, exigindo fôlego forte para não formigar as mãos. Se o dono foge de todo enfrentamento, as peças continuam pesadas e mudas como adorno comum.
-**Fonte:** lor/set6cde/06MT033
+**Origem:** Bancadas de couro quente nas passagens altas do Monte Targon.
+**Aparência:** Par de munhequeiras largas de couro de lagarto marinho reforçadas com rebites de latão queimado e forro de lã crua.
+**História:** Costuradas para escoltas do Monte Targon que cruzam fendas de gelo com carga pesada nos braços. Rodando pelas Ilhas do Céu, ganharam fama porque não racham na geada e ficam sempre mornas depois de boa briga.
+**Quem usa:** Lutadores de frente, guardas de passagem e caçadores que só esquentam o braço depois do primeiro round.
+**Uso:** A cada adversário derrubado de frente, o couro aquece os tendões e firma a pegada e o vigor do dono. O forro também segura bem arranhão de lasca e fagulha solta.
+**Custo e limite:** Aperta o pulso quando esquenta demais e exige fôlego largo para não adormecer os dedos. Em mão de quem foge de toda encrenca, não passa de um par de tiras pesadas.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-a-balista-darkin — A Balista Darkin
 `mar: Grand Line · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Armazém trancado em sete cadeados sob as rampas de artilharia do Bastião Imortal, em Noxus.
-**Aparência:** Besta gigante de cerco em ferro enegrecido e tendões retorcidos, com virote serrilhado avermelhado travado no trilho.
-**História:** Dentro da armação dorme Naganeka de Zuretta, outrora uma besta de guerra colossal cujo espírito foi enjaulado após devastar fortalezas inteiras. Generais da Grand Line a estudam de longe, sabendo que puxar o gatilho pode despertar mais que um tiro.
-**Quem usa:** Artilheiros fanáticos, engenheiros de cerco sem medo ou oficiais que perderam a última esperança.
-**Uso:** Dispara um projétil capaz de partir portões de madeira reforçada e atravessar fileiras inteiras sem perder impulso. O simples peso do arco estremece a mão de quem prepara a corda.
-**Custo e limite:** Exige espaço aberto e tempo para engatilhar entre os tiros, deixando o operador exposto nos flancos. O eco da máquina corrói a paciência até o soldado querer mirar também em quem está ao lado.
-**Fonte:** lor/set6cde/06NX020
+**Origem:** Paiol fechado a cadeado duplo debaixo das rampas de tiro do Bastião, em Noxus.
+**Aparência:** Besta pesada de convés feita em prancha de ferro oxidado, arco duplo de cabo de aço retorcido e trilho seboso para virote grosso.
+**História:** Noxus trancou nessa carcaça o resto de uma criatura de cerco que afundou fortes inteiros antes de virar arma de museu. Capitães da Grand Line chegam perto só para medir o trilho, porque puxar o gatilho acorda mais do que a corda.
+**Quem usa:** Artilheiros teimosos, engenheiros de cerco sem juízo e oficiais dispostos a queimar o último cartucho.
+**Uso:** Cospe um virote que parte portão de carvalho e atravessa duas fileiras sem perder velocidade. Só o estalo do arco já arrepia quem está do outro lado da prancha.
+**Custo e limite:** Precisa de espaço aberto e fôlego de sobra para armar entre os tiros, deixando as costas descobertas. O chiado do ferro azeda a paciência até dar vontade de virar o trilho contra o próprio convés.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-martelos-gloriosos — Martelos Gloriosos
 `mar: Grand Line · sistema: ferro_negro · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Forjas de tropa pesada que abastecem as legiões do Bastião Imortal, em Noxus.
-**Aparência:** Par de marretas curtas de ferro negro com cabeças largas chanfradas, cabos curtos envoltos em couro escarlate e tachas de bronze.
-**História:** Inspiradas nos campeões de arena que recusam espada fina por acharem educação demais para uma guerra, as marretas rodam pela Grand Line em mãos de batedores noxianos. Cada cabeça carrega marcas de escudos afundados.
-**Quem usa:** Soldados de choque, quebradores de escudo e duelistas que vencem empurrando o adversário contra a parede.
-**Uso:** Feitas para golpear em dupla cadência, atravessam bloqueios frágeis e despejam impacto residual direto no ombro de quem tenta se esconder atrás de madeira ou metal. O golpe final derruba fácil.
-**Custo e limite:** O peso curto obriga a entrar muito perto do oponente, sem margem para erro de distância. Em poucos minutos de balanço contínuo, os punhos queimam e exigem ombros treinados.
-**Fonte:** lor/set6cde/06NX026
+**Origem:** Forjas de convés e quartel que atendem o Bastião, em Noxus.
+**Aparência:** Par de marretas curtas de boca chata em ferro martelado cinza, cabos oitavados de nogueira descascada e argola grossa no calcanhar.
+**História:** Nascidas em oficinas de Noxus que acham espada fina perda de tempo contra porta e escudo. Andam pela Grand Line em mãos de arrombadores que usam a mesma ferramenta para pregar cavilha e derrubar vigia.
+**Quem usa:** Soldados de choque, abridores de escudo e brigões que vencem encostando o rival na parede.
+**Uso:** Feitas para bater em dupla batida seca, atravessam defesa mole e jogam o tranco direto no ombro de quem se esconde atrás de tábua ou lata. O último golpe costuma mandar o sujeito para o chão.
+**Custo e limite:** O cabo curto obriga a colar no oponente, sem margem se o rival tiver lança longa. Depois de alguns minutos girando o par, o punho queima e pede braço bem treinado.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-a-harpa-darkin — A Harpa Darkin
 `mar: West Blue · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Galeria fechada sob o Platô do Progresso, em Piltover, comprada por um colecionador que não dormiu mais.
-**Aparência:** Harpa alta em bronze escurecido e veios carmesins, com cordas tensas que parecem fios de sangue cristalizado.
-**História:** Presa ali vive Styraatu, antiga entidade que transforma música em ruína sobre qualquer praça que escute seu acorde. Os fiscais do West Blue cobriram o instrumento com pano grosso de lã para abafar até o ruído da brisa.
-**Quem usa:** Músicos atraídos pelo proibido, vigias que a guardam em caixa trancada e pactuantes desesperados.
-**Uso:** Um simples dedilhar vibra através de madeira e armadura, desconcertando ouvidos e multiplicando a pressão dos golpes aliados. Até silenciosa, o arco metálico serve de arma afiada na urgência.
-**Custo e limite:** Cada acorde cobra serenidade de quem toca e desperta uma saudade violenta de guerra que não pertence ao músico. Basta baixar a guarda da mente para as cordas guiarem os dedos sozinhas.
-**Fonte:** lor/set6cde/06PZ008
+**Origem:** Porão úmido de um comprador teimoso em Piltover que nunca mais pregou o olho inteiro.
+**Aparência:** Bandolim pesado com caixa de ferro enferrujado em forma de casco emborcado, braço de mogno lascado e cordas de arame fino.
+**História:** Dentro da caixa vive uma presença antiga que estraga qualquer praça onde o acorde ecoa. Os vigias do West Blue cobrem o instrumento com pano grosso de estopa para não deixar nem a brisa fazer as cordas vibrarem.
+**Quem usa:** Músicos atraídos pelo proibido, guardas que preferem deixá-lo na mala trancada e pactuantes sem saída.
+**Uso:** Um rasgueado curto atravessa madeira e ferro, bagunçando o ouvido de quem está perto e empurrando a força dos golpes aliados. Mesmo mudo, o braço pesado quebra queixo na urgência.
+**Custo e limite:** Cada acorde consome a calma de quem toca e desperta uma vontade azeda de arrumar guerra com qualquer um. Basta baixar a guarda mental para o arame guiar os dedos sozinho.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-projetos-inspirados — Projetos Inspirados
 `mar: West Blue · sistema: alquimia · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Pranchetas de inventores apressados nas oficinas abertas do Platô do Progresso, em Piltover.
-**Aparência:** Rolo de papel azul cheio de riscos a giz branco, preso a uma régua dobrável de latão e bússola de engrenagens miúdas.
-**História:** Nascido entre estagiários que improvisam peças no meio de uma briga no West Blue, o kit traz esquemas rápidos para adaptar qualquer ferramenta à mão. Quase sempre termina coberto de graxa e marcas de café.
-**Quem usa:** Engenheiros de campo, inventores curiosos e tripulantes que consertam o navio enquanto atiram.
-**Uso:** Permite ajustar armas, reforçar fechos e improvisar suportes práticos em poucos minutos, elevando a eficiência da peça em uso. Também ajuda a ler diagramas alheios com olho clínico.
-**Custo e limite:** O papel rasga em temporal e não substitui forja verdadeira quando uma lâmina parte ao meio. Ideias apressadas costumam soltar fumaça ou quebrar depois da primeira briga pesada.
-**Fonte:** lor/set6cde/06PZ030
+**Origem:** Bancada apinhada de aprendizes em oficinas abertas de Piltover.
+**Aparência:** Caderno encapado em oleado marrom com folhas de papel pardo rabiscadas a carvão, compasso de ponta romba e dois pregos de latão na lombada.
+**História:** Juntado por ajudantes que precisavam consertar arma quebrada no meio do bate-boca no West Blue, o caderno reúne truques de aperto e gambiarra honesta. Raramente sobra uma folha sem mancha de graxa ou caldo de peixe.
+**Quem usa:** Carpinteiros de campo, inventores sem grana e tripulantes que remendam o casco debaixo de tiro.
+**Uso:** Ajuda a ajustar trava, reforçar fecho frouxo e armar apoio improvisado em poucos minutos, deixando a ferramenta mais firme. Também facilita ler desenho alheio sem cair em truque barato.
+**Custo e limite:** Papel pardo vira papa em temporal forte e não substitui forja de verdade quando a lâmina parte no meio. Remendo feito na pressa costuma soltar fumaça depois da primeira pancada séria.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-gatalista-v10 — Gatalista v1.0
 `mar: West Blue · sistema: alquimia · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Bancada clandestina de um engenheiro amante de felinos perto do Platô do Progresso, em Piltover.
-**Aparência:** Pequeno cilindro de latão e vidro com orelhas metálicas pontudas, bigodes de cobre e um núcleo que zumbe em tom azulado.
-**História:** A primeira versão do engenho ganhou fama entre magos de rua do West Blue porque amplifica cada faísca solta sem pedir muita cerimônia. O criador jura que o modelo futuro não vai mais miar quando esquenta.
-**Quem usa:** Alquimistas excêntricos, inventores de beco e conjuradores que jogam rajadas seguidas em combate curto.
-**Uso:** Funciona como amplificador portátil preso ao cinto ou ao pulso, dando um estalo extra a todo feitiço, bomba de faísca ou truque disparado pelo dono. Ajuda especialmente ataques em sequência rápida.
-**Custo e limite:** Não oferece defesa física nenhuma e esquenta contra a barriga se usado sem intervalo. O miado metálico que escapa da válvula estraga qualquer plano de chegar em silêncio.
-**Fonte:** lor/set6cde/06PZ033
+**Origem:** Canto de oficina de um funileiro surdo dos dois ouvidos em Piltover.
+**Aparência:** Pequeno fole de cobre com bocal de lata amassada e válvula de mola que solta um apito agudo de panela toda vez que esquenta.
+**História:** A primeira peça fez sucesso entre fogueteiros e magos de rua no West Blue porque dá um estalo a mais em qualquer faísca. O inventor garante que o próximo modelo não vai acordar o quarteirão inteiro quando trabalha demais.
+**Quem usa:** Alquimistas barulhentos, engenheiros de beco e conjuradores que atiram rajada atrás de rajada.
+**Uso:** Preso ao cinto ou ao pulso, empurra um sopro extra em cada truque, bomba de faísca ou tiro curto disparado pelo dono. Rende bem quando o ataque sai em sequência rápida.
+**Custo e limite:** Não segura golpe físico e esquenta a barriga se passar tempo demais apertado sem descanso. O apito de cobre estraga qualquer tentativa de chegar de mansinho na doca.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-as-carniceiras-darkin — As Carniceiras Darkin
 `mar: Grand Line · sistema: energia_amaldicoada · rank: SS · tipo: Arma Darkin / Especial · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
-**Origem:** Altar saqueado perto da Capital do Disco Solar, em Shurima, escondido por eras de olho curioso.
-**Aparência:** Par de foices curvas serrilhadas presas por correntes curtas de ferro vermelho, com sulcos cheios de resíduo seco escuro.
-**História:** Nelas habita Xolaani, a antiga curandeira de Shurima que dobrou o próprio dom até comandar sangue e carne de guerreiros inteiros. Guardadas na Grand Line sob camadas de areia salgada, ainda pulsam sempre que alguém sangra perto.
-**Quem usa:** Cultistas desvairados, pactuantes de risco ou guardiões jurados que tentam enterrá-las de novo.
-**Uso:** Quando giradas com pulso firme, puxam vitalidade fresca de cada corte aberto e fazem músculos cansados obedecerem além do limite natural. A corrente curta ajuda a fisgar escudos e desarmar rivais.
-**Custo e limite:** O metal sussurra cura falsa enquanto costura a mente do dono ao desejo de controlar tudo pela dor. Basta um momento de raiva para a pessoa perder a própria voz dentro das lâminas.
-**Fonte:** lor/set6cde/06SH004
+**Origem:** Cova raspada num paredão de sal nos limites de Shurima, coberta por pedras soltas para ninguém tropeçar.
+**Aparência:** Par de ganchos curtos de aço chumbado com cabo de osso encerado, ligados por corrente enferrujada que cheira a vinagre e ferrugem.
+**História:** Os mais velhos de Shurima dizem que ali dorme uma antiga curandeira que desandou até virar açougueira de batalha. Guardados na Grand Line debaixo de sacos de sal grosso, os ganchos ainda dão um tranco na corrente quando alguém sangra perto.
+**Quem usa:** Fanáticos sem juízo, pactuantes desesperados e vigias pagos para manter a cova fechada.
+**Uso:** Girados com pulso firme, puxam vigor fresco de cada corte aberto e obrigam músculo cansado a responder além da conta. A corrente curta fisga escudo e arranca arma da mão do rival.
+**Custo e limite:** Sussurra promessa de alívio enquanto costura a cabeça do dono ao gosto de mandar pela dor. Um único ataque de raiva chega para calar a vontade própria de quem segura.
+**Fonte:** criação do jogo
 
 ## RUN-ITM-lamina-pendular — Lâmina Pendular
 `mar: Grand Line · sistema: mana · rank: B · tipo: Equipamento de campo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
