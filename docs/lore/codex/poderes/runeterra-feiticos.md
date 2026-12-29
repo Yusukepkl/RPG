@@ -595,178 +595,178 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 
 ## RUN-FEI-feitico-do-poder-crescente — Feitiço do Poder Crescente
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Argolas azuis de energia pura envolvem as botas e manoplas de um combatente, erguendo-o do chão com força redobrada para descer por cima das cabeças da vigia comum. Cada movimento deixa círculos luminosos girando pelo ar.
-**Custo e limite:** Impulso súbito que consome muita pressão dos tubos e dura apenas um único mergulho aéreo. Ao perder altura, o pouso duro cobra joelhos dobrados e deixa o alvo vulnerável a quem esperou embaixo.
+**Efeito narrativo:** Argolas azuis de pressão abraçam bota e pulso de um combatente, suspendendo o corpo acima das cabeças para cair mais forte por cima da guarda comum. O salto deixa anéis acesos girando no vento.
+**Custo e limite:** Suga pressão forte dos canos e aguenta só uma descida no ar. Quando a altura acaba, o baque no joelho cobra caro e deixa quem voou vulnerável a quem esperou embaixo.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ050
+**Fonte:** criação do jogo
 
 ## RUN-FEI-disparo-mistico — Disparo Místico
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um crescente azul sai assobiando da braçadeira de metal em linha reta, queimando o ar com cheiro de raio até cravar em peito exposto ou tabuado seco. O estrago é enxuto, confiável e bom para liquidar um ferido distante.
-**Custo e limite:** Tiro rápido que para na primeira placa pesada sem atravessar quem se esconde atrás de barreira firme. Errar a distância curta desperdiça pressão preciosa e expõe o pulso fumegante ao olho de qualquer atirador.
+**Efeito narrativo:** Um arco azul escapa assobiando da braçadeira em linha reta, queimando o ar com cheiro de ferro quente até pegar peito aberto ou madeira seca. Tiro limpo e confiável para derrubar ferido na distância.
+**Custo e limite:** Empaca na primeira chapa grossa sem furar quem se agacha atrás de cobertura firme. Errar de perto gasta ar precioso e deixa o antebraço soltando vapor na vista de qualquer atirador.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ052
+**Fonte:** criação do jogo
 
 ## RUN-FEI-montagem-de-sucata — Montagem de Sucata
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A chave imantada puxa rodas dentadas e rebites soltos do piso para montar um par de autômatos miúdos de lata que saltitam frenéticos atrás dos calcanhares inimigos. Eles atrapalham passadas e entopem o ritmo da investida.
-**Custo e limite:** Ofício lento que precisa de ferro velho ou prego solto ao alcance para erguer a dupla enferrujada. Um único piso de madeira varrida ou golpe amplo espalha todas as peças em parafusos inúteis.
+**Efeito narrativo:** A chave imantada puxa porca, mola e rebite solto do assoalho para armar dois bonequinhos de lata que correm atrás das canelas rivais. A zoeira miúda bagunça o passo e quebra o embalo da carga.
+**Custo e limite:** Pede ferro-velho ou prego caído ao alcance para conseguir erguer a dupla. Uma vassourada de pau duro ou corte largo já espalha tudo em parafuso solto pelo convés.
 **Sistema base:** alquimia
-**Fonte:** lor/set1/01PZ057
+**Fonte:** criação do jogo
 
 ## RUN-FEI-vinganca — Vingança
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma lança verde-escura rompe as tábuas apodrecidas exatamente sob o adversário e atravessa armadura e carne num único arranco frio, deixando apenas uma poça de fuligem úmida no lugar. Até veteranos robustos calam a boca quando a ponta sobe.
-**Custo e limite:** Execução rápida porém muito pesada, capaz de esvaziar quase toda a reserva espiritual em um único alvo. Caso o inimigo erga proteção mágica de última hora ou escape do alcance da névoa, o esforço se perde inteiro.
+**Efeito narrativo:** Uma estaca verde-musgo rompe as tábuas úmidas bem debaixo do rival, fura cota e carne num tranco gelado e deixa só uma poça preta no lugar. Até cascudo de boa fama emudece quando a ponta sobe.
+**Custo e limite:** Consome quase toda a reserva espiritual em um alvo só. Se o sujeito erguer resguardo mágico na última hora ou pular para fora do nevoeiro, o gasto vai inteiro para o ralo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI001
+**Fonte:** criação do jogo
 
 ## RUN-FEI-o-tormento — O Tormento
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A névoa gelada varre a praia arrastando os espectros acorrentados dos combatentes mais fortes que já tombaram naquela disputa. As figuras pálidas marcham juntas em carga silenciosa antes de se desfazerem em cinza salgada depois do impacto.
-**Custo e limite:** Chamado lento que suga cada gota de coragem e exige corpos fortes caídos antes para ter quem arrastar de volta. Os vultos erguidos não seguram o chão por muito tempo e evaporam assim que trocam o primeiro choque.
+**Efeito narrativo:** Uma onda gelada lambe a praia arrastando os vultos acorrentados dos lutadores mais duros que já caíram na briga. Todos marcham quietos numa investida única antes de escorrer em cinza salgada após o encontro.
+**Custo e limite:** Seca a coragem de quem chama e só responde se já houver corpos pesados caídos para puxar de volta. Os espectros não guardam terreno e apagam logo depois da primeira pancada.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI003
+**Fonte:** criação do jogo
 
 ## RUN-FEI-possessao — Possessão
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um fio turquesa escorre pela boca de um adversário comum, dobrando punhos e nuca contra a própria bandeira até o corpo marchar às cegas para o lado aliado. Os olhos vidrados tremem enquanto a espada fere antigos colegas.
-**Custo e limite:** Amarra lenta que falha contra comandantes firmes de vontade blindada e dura somente um único choque de trocação. Quando o fio estoura, o dominado recobra o juízo tossindo água salgada e fúria redobrada.
+**Efeito narrativo:** Um fio turquesa entra pela boca de um adversário comum e vira pulso e pescoço contra o próprio estandarte, fazendo o sujeito marchar travado pelo lado aliado. O olho vidrado treme enquanto o facão acerta ex-parceiro.
+**Custo e limite:** Não pega em comandante de cabeça dura e dura apenas um encontro corpo a corpo. Quando o fio arrebenta, o dominado cospe água fria e volta ainda mais furioso.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI006
+**Fonte:** criação do jogo
 
 ## RUN-FEI-reliquia-assombrada — Relíquia Assombrada
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A tampa trincada de uma lanterna de prata escancara e vomita um pequeno cortejo de vultos chorosos que rasgam para frente com unhas frias. Cada espectro avança um trecho curto para atrapalhar escudos antes de sumir no ar úmido.
-**Custo e limite:** Abertura lenta que só libera aparições quebradiças capazes de dar uma única estocada fraca. Vento forte ou chama viva dissolve o grupo ainda no meio do corredor, deixando apenas cheiro de ferro molhado.
+**Efeito narrativo:** A tampa rachada de uma lanterna de prata abre e cospe uma fila de vultos choramingando com dedos gelados. Cada sombra corre curto para travar escudo alheio e logo se desfaz no ar salgado.
+**Custo e limite:** Libera apenas aparições frágeis, boas para uma cutucada só antes de sumir. Vento rijo ou fogo alto desmancha a procissão no meio do corredor e só deixa cheiro de ferro molhado.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI007
+**Fonte:** criação do jogo
 
 ## RUN-FEI-massacre-das-sombras — Massacre das Sombras
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: D · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um sopro gélido de trombeta puxa dois cavaleiros fantasmagóricos para fora do nevoeiro ralo, avançando em galope surdo sobre o assoalho com alabardas escuras. Ambos atravessam o alvo numa investida curta e viram cinza no choque.
-**Custo e limite:** Convocação lenta que entrega força fugaz e não segura posição defensiva quando a briga se estende. Em escadarias íngremes ou amuradas baixas, as montarias de fumaça quebram a formação e se perdem rápido.
+**Efeito narrativo:** Um toque baixo de corneta puxa dois montadores de fumaça para fora da bruma, galopando sem som sobre o tabuado com alabarda preta. Eles varam o alvo numa passada só e viram pó no baque.
+**Custo e limite:** Traz apenas força de passagem e não sustenta defesa quando a troca demora. Em escada estreita ou amurada baixa, as montarias se embolam e desaparecem rápido.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI010
+**Fonte:** criação do jogo
 
 ## RUN-FEI-a-ruina — A Ruína
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: S · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma cúpula oca de cinza verde-preta engole o convés de proa a popa e varre todos os corpos presentes sem distinguir amigo de inimigo. Quando o redemoinho finalmente cede, restam apenas tábuas geladas e silêncio pesado de naufrágio.
-**Custo e limite:** Catástrofe lenta que sacrifica a própria tripulação exposta se não houver plano pronto para recompor o convés depois. O frio corrosivo deixa as mãos dormentes e exige horas de fogo para secar a madeira encharcada.
+**Efeito narrativo:** Uma abóbada de cinza verde-preta engole o navio de ponta a ponta e varre tudo o que respira sem olhar para camisa ou bandeira. Quando o redemoinho para, sobram tábuas geladas e silêncio pesado de casco vazio.
+**Custo e limite:** Varrida lenta que apaga junto os próprios aliados expostos se não houver plano de recompor a tripulação depois. Deixa mão dormente de frio e pede horas de fogueira para secar o convés.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI015
+**Fonte:** criação do jogo
 
 ## RUN-FEI-a-caixa — A Caixa
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O cadeado da lanterna acorrentada abre num estalo de metal e dispara ganchos espectrais através de todo recém-chegado que pisou em campo desde o início da troca. Os gritos secos ecoam enquanto as correntes recuam pingando névoa.
-**Custo e limite:** Armadilha rápida inútil contra veteranos que já estavam fincados no assoalho antes do momento da abertura. Errar a hora transforma o gasto inteiro num tilintar vazio que apenas alerta os inimigos para recuar.
+**Efeito narrativo:** O cadeado da lanterna velha salta aberto e cospe anzóis espectrais na direção de cada recém-chegado que pisou no chão desde que o choque começou. Os gritos secos ecoam enquanto a corrente volta pingando névoa.
+**Custo e limite:** Não acerta veterano que já estava plantado ali antes de a trava rodar. Errar o tempo transforma todo o gasto num chacoalhar à toa que só manda o rival recuar.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI019
+**Fonte:** criação do jogo
 
 ## RUN-FEI-marca-das-ilhas — Marca das Ilhas
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: E · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um carimbo úmido de tinta esverdeada gruda na testa do aliado e incendeia seus braços com vigor desesperado e punho duro feito pedra. A energia é brutal, porém condena o corpo marcado a virar poeira logo após o próximo embate.
-**Custo e limite:** Selo súbito que praticamente entrega a vida do companheiro em troca de uma pancada decisiva. Se o oponente desviar ou bloquear a investida com esperteza, o sacrifício inteiro escorre no ralo.
+**Efeito narrativo:** Um carimbo úmido gruda na testa do companheiro e acende força desesperada nos braços, com punho duro feito pedra de cais. A porrada sai brutal, mas o corpo marcado vira cinza logo após o próximo embate.
+**Custo e limite:** Quase uma assinatura de perda em troca de um golpe decisivo. Se o adversário sair do rumo ou aparar com calma, o sacrifício inteiro escorre para o vão das tábuas.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI022
+**Fonte:** criação do jogo
 
 ## RUN-FEI-atrocidade — Atrocidade
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 4 · rank: A · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O algoz sacrifica um companheiro ainda de pé numa estocada seca e lança toda a força restante daquela alma através do campo direto contra o peito do alvo escolhido ou contra a estrutura inimiga. O impacto esverdeado racha madeira e ossos.
-**Custo e limite:** Ato rápido cruel que mata sem retorno o próprio aliado usado como projétil para vencer a troca. Basta o adversário bloquear o lançamento ou derrubar o sacrificado antes do golpe para deixar o bando mais pobre.
+**Efeito narrativo:** O lançador atravessa um companheiro ainda vivo numa estocada seca e joga toda a força daquele fôlego através do convés contra o peito de um rival ou contra o casco oposto. A massa esverdeada parte prancha e osso.
+**Custo e limite:** Custo cruel que mata sem volta o próprio aliado usado como tiro para virar a briga. Se o inimigo travar o projétil ou derrubar o escolhido antes, o bando só fica menor.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI025
+**Fonte:** criação do jogo
 
 ## RUN-FEI-oferendas-frescas — Oferendas Frescas
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O altar manchado aceita o eco de companheiros que já caíram na refrega e cospe das brumas uma criatura de chifres escuros envolta em vapor gelado. O monstro uiva baixo e entra direto na frente para vingar a fileira.
-**Custo e limite:** Oferenda lenta impossível de completar enquanto não houver perdas recentes bastantes no próprio lado para alimentar a pedra. Um bando intacto só encontra o altar mudo e o tempo desperdiçado na espera.
+**Efeito narrativo:** A laje manchada cobra o rastro de aliados já tombados e cospe da bruma um bicho de chifres escuros pingando frio. A fera solta uivo curto e entra direto na frente para pagar a conta do grupo.
+**Custo e limite:** Fica mudo enquanto não houver baixas bastantes no próprio lado para alimentar o altar. Bando inteiro sem perda recente só gasta tempo esperando pedra seca responder.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI027
+**Fonte:** criação do jogo
 
 ## RUN-FEI-alma-dividida — Alma Dividida
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um anzol pálido engancha o reflexo de um aliado vivo e arranca dele um duplo translúcido que fica de pé rangendo os dentes ao lado do original. O fantasma carrega a mesma arma, mas se desfaz em névoa após um único golpe.
-**Custo e limite:** Corte lento que deixa o modelo original suando frio e sentindo um vazio estranho no peito depois da divisão. A réplica é frágil demais para aguentar defesa longa e cai antes mesmo de piscar se apanhar primeiro.
+**Efeito narrativo:** Um anzol branco fisga o reflexo de um companheiro vivo e puxa dele uma cópia aguada que para ao lado rangendo os dentes. O duplo leva igual ferramenta, mas dissolve em névoa depois de um único golpe.
+**Custo e limite:** Deixa o original suando frio e com buraco ruim no peito após o corte. A sombra é frágil demais para defender e apaga antes de piscar se receber a primeira pancada.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI028
+**Fonte:** criação do jogo
 
 ## RUN-FEI-lamento-fulminante — Lamento Fulminante
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um coro agudo de vozes afogadas atravessa a linha rival inteira, arranhando todos os oponentes de uma vez enquanto drena um sopro morno de alívio para fechar arranhões da própria tripulação e do casco. O ar fica pesado com cheiro de algas podres.
-**Custo e limite:** Lamento rápido que arranha de leve e pouco intimida lutadores encouraçados de ombro largo. O conforto devolvido ao barco é modesto e deixa os ouvidos de todos zumbindo baixo até a poeira baixar.
+**Efeito narrativo:** Um coro fanhoso de vozes afogadas cruza a linha inimiga inteira, arranhando todo rival de passagem enquanto traz um sopro morno para tapar corte da tripulação e rangido do casco. Fica no ar cheiro de sargaço velho.
+**Custo e limite:** Risca de leve e mal faz cócegas em sujeito largo de couraça pesada. O conserto devolvido ao barco é acanhado e deixa o ouvido de todo mundo zumbindo até o barulho parar.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI029
+**Fonte:** criação do jogo
 
 ## RUN-FEI-lanca-negra — Lança Negra
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um dardo de obsidiana fria condensa-se a partir do rancor de um companheiro recém-caído e voa reto contra a garganta de um adversário escolhido. A haste atravessa a névoa sem assobiar até partir armadura média com impacto seco.
-**Custo e limite:** Disparo rápido que depende obrigatoriamente de uma baixa recente no próprio grupo para moldar o ferro escuro. Enquanto todos seguirem de pé no mesmo momento da troca, o rancor não se firma em arma alguma.
+**Efeito narrativo:** Um arpão curto de vidro preto endurece com a raiva de um companheiro caído pouco antes e voa reto para o pescoço do alvo marcado. Corta a névoa em silêncio e quebra armadura média no baque.
+**Custo e limite:** Só se forma quando há baixa fresca no próprio lado para engrossar a ponta. Enquanto o grupo inteiro estiver firme naquela rodada, não brota arma alguma.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI034
+**Fonte:** criação do jogo
 
 ## RUN-FEI-sensacao-rastejante — Sensação Rastejante
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Quando um companheiro tomba e o chão ainda cheira a ferro frio, fios prateados estalam nas frestas da madeira e duas crias de aranha sobem em disparada para cercar a próxima presa.
-**Custo e limite:** Exige preparo demorado fora da troca direta e depende de uma baixa recente por perto; sem cadáver fresco ou casca quebrada para alimentar a teia, os bichos não atendem ao chamado.
+**Efeito narrativo:** Quando um companheiro desaba e a madeira ainda guarda cheiro de ferro, teia fina estala nos vãos e duas aranhas pequenas disparam para cercar o próximo alvo. Elas mordem o tornozelo antes que alguém olhe para baixo.
+**Custo e limite:** Exige preparo demorado fora da pancadaria e pede baixa recente por perto. Sem perda fresca para acordar a fresta, os bichos ficam parados no escuro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI036
+**Fonte:** criação do jogo
 
 ## RUN-FEI-banquete-cruel — Banquete Cruel
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um fio de névoa esverdeada morde o pulso do inimigo, puxa um gole de vigor quente para quem lançou e deixa para trás uma aranha pequena escorrendo sedas úmidas entre as botas dele.
-**Custo e limite:** Sai num gesto ágil no meio do choque, mas um golpe rápido ou barreira fecha a mordida antes do dreno; deixa gosto de cinza na boca e gasta reserva maldita se usado em sequência.
+**Efeito narrativo:** Um fio esverdeado espeta o pulso do inimigo, chupa um gole de vigor para quem lançou e larga uma aranha miúda correndo entre as botas do sujeito. O chão fica colando de seda úmida.
+**Custo e limite:** Sai rápido no meio do choque, mas qualquer aparo ou barreira corta a mordida antes do dreno. Repetir seguido deixa gosto de cinza na boca e suga forte a reserva amaldiçoada.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI040
+**Fonte:** criação do jogo
 
 ## RUN-FEI-absorcao-de-alma — Absorção de Alma
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: E · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** O conjurador fecha o punho sobre um aliado exausto, arranca dele uma lufada pálida de fôlego em cheiro de mofo e devolve firmeza ao próprio peito ou às tábuas do casco que rangiam.
-**Custo e limite:** Pede ação veloz com margem para o oponente derrubar o alvo antes do ritual fechar; o preço é definitivo e sacrifica de vez um companheiro em campo, sem volta possível.
+**Efeito narrativo:** A mão fecha sobre um aliado já acabado, arranca a última lufada fria com cheiro de mofo e devolve firmeza ao próprio peito ou às tábuas rachadas do navio. Dói olhar, mas segura o casco mais um pouco.
+**Custo e limite:** Dá tempo para o rival abater o alvo antes do fechamento e desperdiçar a manobra inteira. Custa uma vida do próprio grupo sem qualquer chance de puxar de volta.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI045
+**Fonte:** criação do jogo
 
 ## RUN-FEI-chamado-da-nevoa — Chamado da Névoa
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** A neblina cinza-esverdeada lambe o convés onde um aliado caiu pouco antes, recolhe ossos e sombra num redemoinho seco e o põe de pé outra vez, já com a guarda erguida.
-**Custo e limite:** Atua no meio da confusão com fôlego contado, mas não permite escolher quem volta se mais de um tombou; a névoa falha sem baixa recente e deixa o ar gelado e pesado nas juntas.
+**Efeito narrativo:** A bruma cinza lambe o piso onde um parceiro tombou pouco antes, recolhe osso e casaco num redemoinho seco e põe o sujeito de pé de novo, já com a guarda alta. Cheira a fundo de poça salgada.
+**Custo e limite:** Não deixa escolher quem volta se mais de um caiu na mesma hora. Sem baixa recente falha na certa, além de esfriar as juntas de quem puxa o nevoeiro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI046
+**Fonte:** criação do jogo
 
 ## RUN-FEI-memorias-evanescentes — Memórias Evanescentes
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Num estalar de dedos, um molde translúcido de fumaça fria copia a silhueta e as manhas de alguém presente na briga, pronto para ser guardado na manga como eco fugaz.
-**Custo e limite:** Acontece antes que qualquer adversário pisque, cobrando pouco esforço, mas o vulto copiado nasce frágil e se desfaz assim que cumpre um ataque ou leva um empurrão mais forte.
+**Efeito narrativo:** Num estalo de dedo, um molde de fumaça copia a cara e os vícios de alguém presente na briga e fica enrolado na manga para uso depois. Surge feito truque de canastra quando o rival menos espera.
+**Custo e limite:** Sai antes de o adversário piscar e cobra pouco esforço na hora. O vulto nascido da cópia é mole demais e desmancha no primeiro empurrão ou após concluir um único ataque.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI047
+**Fonte:** criação do jogo
 
 ## RUN-FEI-vislumbre-do-alem — Vislumbre do Além
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um lampejo azulado atravessa um aliado condenado, apaga sua última faísca e abre frestas breves atrás do véu da névoa, revelando novos caminhos, brechas e saídas para o bando.
-**Custo e limite:** Requer tempo de resposta curto onde um tiro rival pode abater o mesmo alvo e desperdiçar tudo; custa uma vida do próprio lado e gela os dedos de quem puxou a visão.
+**Efeito narrativo:** Um brilho pálido varre um aliado condenado, apaga a última brasa dele e abre fresta atrás do nevoeiro mostrando atalho, falha e recurso novo para o bando inteiro. É ver pela fechadura sem chave.
+**Custo e limite:** No meio do apuro, um tiro inimigo pode derrubar o mesmo alvo antes e estragar o ritual. Paga-se com uma vida da tripulação e dedos roxos de frio.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI049
+**Fonte:** criação do jogo
 
 ## RUN-FEI-despertar-da-ninhada — Despertar da Ninhada
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Duas palmas batem no solo úmido e um ninho inteiro rasga a casca: três crias avançam de uma vez enquanto cada aranha já à espreita engrossa as presas e acelera o passo.
-**Custo e limite:** Demanda calma fora do choque principal e bastante energia amaldiçoada, abrindo espaço para cortes ou chamas em área limparem a ninhada antes que ela alcance a linha inimiga.
+**Efeito narrativo:** Duas palmas batem na tábua molhada e um ninho rasga de baixo: três crias saltam juntas enquanto cada aranha já presente engorda as presas e apressa o trote. O chão inteiro parece mexer.
+**Custo e limite:** Pede folga fora da troca direta e gasto pesado de energia amaldiçoada. Golpe em área ou archote baixo limpa metade da ninhada antes mesmo de ela encostar no rival.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI050
+**Fonte:** criação do jogo
 
 ## RUN-FEI-aperto-dos-mortos-vivos — Aperto dos Mortos-Vivos
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Garras descarnadas e frias brotam sob as tábuas ou da terra rachada, travam os tornozelos do alvo em um abraço áspero e drenam seu calor vital direto de volta ao conjurador.
-**Custo e limite:** Dispara rápido no calor da luta, porém pesa no pulso e esfria o antebraço inteiro; se o rival saltar para fora do alcance ou erguer escudo rúnico, os dedos ossudos fecham no vazio.
+**Efeito narrativo:** Dedos secos de osso saem da madeira podre, travam o tornozelo do oponente num aperto áspero e puxam calor direto para o peito de quem lançou. O susto costuma fazer o sujeito soltar a guarda sozinho.
+**Custo e limite:** Dispara depressa, mas pesa no pulso e esfria o braço inteiro. Se o rival saltar fora do raio ou subir escudo contra feitiço, as garras fecham apenas no vento.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set1/01SI054
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ta-avisado — Tá Avisado
 `sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: E · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um risco de facão no corrimão aponta direto para o inimigo descuidado, marcando cada falha na guarda dele enquanto o olheiro já avisa ao bando qual brecha abre logo depois.
-**Custo e limite:** Precisa de preparo calmo antes do choque e de linha de vista limpa no cais; o alvo sente o recado na hora e pode recuar ou chamar reforço antes da cobrança.
+**Efeito narrativo:** Um talho de facão no corrimão aponta direto para o inimigo distraído e entrega cada brecha dele para o resto da tripulação antes da investida. Até quem estava no leme enxerga onde bater primeiro.
+**Custo e limite:** Exige olho calmo antes da confusão e linha limpa no cais ou convés. O alvo percebe o recado na hora e pode sumir para trás ou chamar reforço antes da cobrança.
 **Sistema base:** haki
-**Fonte:** lor/set2/02BW001
+**Fonte:** criação do jogo
 
 ## RUN-FEI-coacao — Coação
 `sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: B · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
