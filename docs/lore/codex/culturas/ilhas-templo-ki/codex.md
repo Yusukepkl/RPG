@@ -103,7 +103,7 @@ Entre ilhotas de coqueiro, campos floridos de treino e altas torres de pedra aci
 
 Nas roupas predominam quimonos leves laranjas, azuis ou verdes com faixas escuras na cintura, botas flexíveis de pano ou couro, coletes de oficina na Capital do Oeste e túnicas longas brancas nos templos altos. A cozinha é lendária em fartura: montanhas de arroz soltinho, peixe grelhado enorme, macarrão quente em tigela funda, carne assada no espeto, bolinhos no vapor e suco gelado de frutas tropicais.
 
-As sete subculturas reúnem a Escola da Tartaruga, a Escola da Garça, o Templo do Gato acima das nuvens, as aldeias tranquilas do Arquipélago Namek, os campeonatos do Império de Torneios, os clãs guerreiros do leste e a patrulha dos céus, vigiando três zonas perigosas: a Sala do Tempo Branco, o Vale dos Imperadores de Ki e o Atol da Arena Fechada. Na regra do mundo, **Ki** é força vital física e espiritual pura — o **Selo Shinobi** nunca sela Ki.
+As sete subculturas reúnem a Escola da Tartaruga, a Mira Seca, o Templo do Gato acima das nuvens, as aldeias tranquilas do Arquipélago Namek, os campeonatos do Império de Torneios, os clãs guerreiros do leste e a patrulha dos céus, vigiando três zonas perigosas: a Sala do Tempo Branco, o Vale dos Imperadores de Ki e o Atol da Arena Fechada. Na regra do mundo, **Ki** é força vital física e espiritual pura — o **Selo Shinobi** nunca sela Ki.
 
 ## Fontes
 Textos em paráfrase própria, baseados nas páginas oficiais da Dragon Ball Wiki:

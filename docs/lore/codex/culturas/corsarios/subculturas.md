@@ -50,7 +50,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Governo:** Monarquia do Reino Ryugu apoiada pela Guarda Real, com distritos periféricos disputados por conselhos de recife.
 **Costumes:** Revestir todo casco com resina antes de descer, saudar o coral antigo em silêncio e tratar a água como sala comum.
 **Crenças:** Devoção às correntes profundas e à promessa antiga de convívio justo entre quem respira ar e quem respira água.
-**Tribos e grupos:** Mestres de Caratê de Homem-Peixe, sopradores de bolha, artistas de coral e dissidentes amargurados do distrito escuro.
+**Tribos e grupos:** Mestres de Pugilato de Maré Funda, sopradores de bolha, artistas de coral e dissidentes amargurados do distrito escuro.
 **Cidades e portos:** Porto das Bolhas Duplas, Recife do Coral Cantante, Floresta Marinha e Bolha do Mercado das Pérolas Negras.
 **Festas:** Festival das Correntes Mansas, Corrida das Arraias e rito de renovação das árvores de luz.
 **Culinária:** Sashimi de molusco abissal, bolinhos de algas doces, caldo salgado de concha quente e ervas marinhas fermentadas.

@@ -19,7 +19,7 @@
 1. **Mundo único, era única.** Saiu tudo que falava em outro planeta, espaço, Soul Society, "outro universo" ou "Dia 1". O Inferno é um lugar físico sob o Portal (`GL-013`), na Grand Line.
 2. **Tradições pelo nome do jogo.** Cada ilha usa o nome completo da tradição, com a obra entre parênteses: Corsários dos Mares Indomáveis (Haki), Clãs de Selos & Névoa Costeira (Chakra), Conventos de Barreiras & Votos (Energia Amaldiçoada), Reinos de Grimórios & Torres (Mana), Dojôs da Lâmina Espiritual (Reiatsu), Guildas de Caçadores & Contratos (Nen), Serras da Respiração & Forja Solar (Respiração), Ilhas-Templo de Disciplina & Ki (Ki), Fortalezas do Ferro Negro & Sobrevivência (Vontade de Ferro), Oficinas da Troca Equivalente (Alquimia), Atóis dos Despertos & Linhagem Rara (Fator Mutante) e Portos de Detetives & Cartéis Sombrios (Arsenal do Vigilante). Akuma no Mi é à parte e combina com qualquer afinidade.
 3. **Rank dentro da faixa da região** (`REGION_DIFFICULTY`): East Blue E–C; West Blue E–B; North e South Blue D–B; Grand Line B–S; Ilha dos Homens-Peixe B–A; Ilhas do Céu B–SS; Novo Mundo A–SSS; Portal S–SS; Inferno SS–SSS. As exceções que vêm do códex estão em "Pendências".
-4. **Classe/Subclasse.** Toda pessoa com poder tem classe no formato do jogo. A classe Capitão fica só para capitães NPC. Demônios, maldições, apóstolos e homúnculos são entidades, escritos como "— (demônio)" e semelhantes. Caratê de Homem-Peixe e Dials são técnica ou equipamento, não afinidade.
+4. **Classe/Subclasse.** Toda pessoa com poder tem classe no formato do jogo. A classe Capitão fica só para capitães NPC. Demônios, maldições, apóstolos e homúnculos são entidades, escritos como "— (demônio)" e semelhantes. Pugilato de Maré Funda e Dials são técnica ou equipamento, não afinidade.
 5. **Personagens das obras na região de casa** (seção 2 de `personagens-das-obras.md`). Fora dela, só aparecem como boato, lenda ou evento raro com motivo.
 6. **Chapéu de Palha.** As ilhas que recebem um marco do bando avisam qual. O boato depende do marco já ter acontecido; o jogador nunca toma o lugar do Luffy.
 7. **Bandos jovens (`sn-01..10`) não moram em ilha.** Eles são rivais móveis do arco 1 em diante. Onde o Gemini os pôs como chefe local, entrou um NPC novo, e o bando ficou só no boato.
@@ -127,7 +127,7 @@
 | 96 | Ilha da Fornalha do Fogo Frio | Inferno | Respiração | Kagero da Cinza Branca (SS) |  |
 | 97 | Atol dos Afogados Sem Nome (Mar Morto Inferior) | Inferno | Lâmina Espiritual | Almirante-Fantasma Henrique "Vontade-Cega" Albuquerque (SS) |  |
 | 98 | Ilha da Porta da Troca Quebrada | Inferno | Alquimia | Homúnculo Cinza-Zero (SS) |  |
-| 99 | Torre do Grimório de Cinco Folhas Negras | Inferno | Grimórios | Demônio-Mago Malphas das Folhas Negras (SS) |  |
+| 99 | Torre do Grimório de Capa de Chumbo Negras | Inferno | Grimórios | Demônio-Mago Malphas das Folhas Negras (SS) |  |
 | 100 | Núcleo do Abismo Vermelho (O Campanário Submerso) | Inferno | Convergência | Guardião Primordial do Campanário Profundo (SSS) |  |
 
 ---
@@ -153,7 +153,7 @@ Zona de quarentena militar e mística na Grand Line, no limite mais hostil do oc
 Um lugar físico real deste mesmo mundo, escondido sob a fissura única de GL-013 — não existe outro universo nem outra porta de entrada. O céu aqui é uma abóbada escura de rocha rachada cortada por veios de brasa baixa; a neve é cinza fria, as chamas queimam gelando o sangue e a maioria das criaturas tem corpo maldito onde aço comum sem consagração pouco resolve — espírito firme, Haki, Reiatsu, Energia Amaldiçoada ou aço consagrado fazem a diferença entre viver e virar eco no escuro.
 ## O que mudou em relação à base do Gemini
 
-Além das trocas gerais (nomes de tradição, "obra" no lugar de "Dossiê", Dials e Caratê de Homem-Peixe como técnica, classes de entidade), estas ilhas tiveram a história mexida:
+Além das trocas gerais (nomes de tradição, "obra" no lugar de "Dossiê", Dials e Pugilato de Maré Funda como técnica, classes de entidade), estas ilhas tiveram a história mexida:
 
 | Ilha | Mudança |
 |---|---|

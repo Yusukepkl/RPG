@@ -5,1706 +5,1706 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 - Sem números de dano, recarga ou porcentagem.
 - Sem comentário de dados do jogo nas entradas novas.
 
-## RUN-HAB-aatrox-postura-do-arauto-da-morte — Postura do Arauto da Morte (Aatrox P)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 1 · rank: S · campeão: Aatrox · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** De tempos em tempos a lâmina larga de Aatrox ganha brilho de brasa e alcance alongado; a estocada rasga até peito blindado e puxa sangue fresco do rival para fechar os talhos da própria carcaça.
-**Custo e limite:** Só amadurece depois de um intervalo fora do estalo anterior, e acertar gente comum ou tábuas rende pouquíssimo vigor; se a estocada for desviada ou aparada de longe, o peso da espada ainda deixa o ombro dele aberto.
+## RUN-HAB-aatrox-postura-do-arauto-da-morte — Gume de Sangue Bebido
+`original: sim · sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 1 · rank: S · campeão: Aatrox · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** De vez em quando o facão imenso de Aatrox ganha fio aceso em brasa e alcance esticado; o golpe fura até chapa pesada e puxa fôlego quente do inimigo para remendar os cortes do próprio corpo.
+**Custo e limite:** Só volta a amadurecer depois de um respiro longe do estalo anterior, e bater em gente miúda ou caixote rende migalha; se a estocada escorregar no ar ou for aparada longe, o peso do ferro abre o ombro dele inteiro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Aatrox#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-aatrox-a-espada-darkin — A Espada Darkin (Aatrox Q)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: SS · campeão: Aatrox · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aatrox encadeia três batidas pesadas em cadência: primeiro desce a espada em faixa estreita e comprida, depois varre em arco aberto de lado e fecha girando sobre o próprio eixo num círculo curto à frente. Quem pega na ponta ou na borda certa salta do chão com o baque.
-**Custo e limite:** Cada batida prende os pés no assoalho durante o arco inteiro e anuncia o desenho no ar antes de cair; inimigo esperto que cola no peito dele nas primeiras batidas ou foge para fora do último giro escapa da força cheia.
+## RUN-HAB-aatrox-a-espada-darkin — Três Cortes da Quilha Partida
+`original: sim · sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: SS · campeão: Aatrox · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Aatrox embala três descidas pesadas em cadência: primeiro rasga em tira estreita e funda, depois varre largo de travessia e fecha num giro curto sobre o próprio calcanhar bem à frente. Quem entra na ponta certa da lâmina perde o chão com o estrondo.
+**Custo e limite:** Cada batida prega a bota no tabuado durante todo o giro e canta a linha antes de descer; adversário ligeiro que cola no peito dele nas duas primeiras descidas ou pula fora do último círculo escapa da força inteira.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Aatrox#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-aatrox-correntes-infernais — Correntes Infernais (Aatrox W)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: SS · campeão: Aatrox · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ele lança uma corrente escura de ferrugem e brasa que se crava no primeiro inimigo no caminho e desenha uma jaula no chão. Se a vítima não cruzar a borda rápido, os elos fecham e a arrastam de volta pro meio da área.
-**Custo e limite:** Um único escudo de carne, barril ou tropeço na frente bloqueia o disparo no ato; contra rival veloz que dispara para o lado assim que sente o ferro, a amarra arrebenta sem puxar ninguém.
+## RUN-HAB-aatrox-correntes-infernais — Cercado de Ferrugem e Brasa
+`original: sim · sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: SS · campeão: Aatrox · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ele arremessa uma corrente grossa de ferrugem quente que crava no primeiro rival do caminho e risca um quadrado fechado no chão. Se a presa não saltar para fora da risca depressa, os elos se recolhem e puxam o infeliz de volta ao centro.
+**Custo e limite:** Um barril, escudo de madeira ou peão no meio da linha barra o arremesso na hora; gente ágil que dispara de lado assim que ouve o ferro tinir estoura o laço sem sair do lugar.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Aatrox#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-aatrox-avanco-umbral — Avanço Umbral (Aatrox E)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: SS · campeão: Aatrox · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aatrox arranca num salto rasante curto e corrige o ângulo da espada bem no meio do golpe, enfiando a ponta onde o alvo recuava. Enquanto o ferro morde inimigos de carne firme, parte do estrago vira fôlego novo para as feridas dele.
-**Custo e limite:** Não atravessa muralhas grossas e deixa um único fôlego curto entre um salto e outro; se a espada acertar no vazio durante o deslocamento, ele gasta o impulso inteiro cara a cara com o rival.
+## RUN-HAB-aatrox-avanco-umbral — Arranco de Ponta Baixa
+`original: sim · sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: SS · campeão: Aatrox · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Aatrox larga um passo curto e rasante, entortando o ângulo da lâmina bem no meio da passada para cravar a ponta onde o inimigo recuava. Enquanto o ferro morde carne de lutador firme, uma parte da ferida alheia fecha os próprios talhos dele.
+**Custo e limite:** Não pula paredão grosso e pede um respiro curto entre um embalo e outro; se a espada cortar só vento durante o arranco, ele desperdiça o pulo ficando de cara aberta com o oponente.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Aatrox#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-aatrox-aniquilador-de-mundos — Aniquilador de Mundos (Aatrox R)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 5 · rank: SSS · campeão: Aatrox · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aatrox abre as asas rasgadas num grito que espanta qualquer soldado menor ou fera perto, ganha porte, força e passada larga. Cada corte passa a fechar seus ferimentos muito mais depressa, e cada rival derrubado estica o tempo da fúria.
-**Custo e limite:** O rugido chama a atenção de todo o campo e o transforma num alvo impossível de ignorar; se o bando rival recuar sem entregar abates nem deixar a espada beber sangue, as asas murcham deixando o corpo exausto.
+## RUN-HAB-aatrox-aniquilador-de-mundos — Bramido das Asas Rasgadas
+`original: sim · sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 5 · rank: SSS · campeão: Aatrox · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Aatrox escancara as asas esfarrapadas num urro que põe recruta e bicho menor para correr, ganhando estatura, peso e passada comprida. Cada corte passa a fechar seus arranhões bem mais ligeiro, e cada inimigo tombado alonga a fúria.
+**Custo e limite:** O berro vira o olhar do convés inteiro para ele e o deixa fácil de cercar; se a turma rival der meia-volta sem entregar abate nem deixar o aço molhar, as asas fecham e deixam o corpo moído.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Aatrox#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-ahri-furto-de-essencia — Furto de Essência (Ahri P)
-`sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: B · campeão: Ahri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** As pancadas e feitiços certos vão arrancando fiapos pálidos do fôlego inimigo até juntarem uma pequena nuvem ao redor de Ahri; ao encher o punhado ou derrubar alguém pela frente, a névoa corre para dentro dela e remenda cortes leves.
-**Custo e limite:** A cura só fecha quando os fiapos se reúnem por completo e rende bem menos se ela apenas beliscar bicho pequeno; num cerco longo em que ninguém cai por perto, o remendo demora a aparecer.
+## RUN-HAB-ahri-furto-de-essencia — Coleção de Fiapos Pálidos
+`original: sim · sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: B · campeão: Ahri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Os acertos e feitiços certos vão soltando tiras claras de fôlego inimigo até juntarem um punhado perto de Ahri; quando a sacola enche ou alguém tomba por perto, o vapor entra pelo peito dela e fecha arranhões leves.
+**Custo e limite:** O remendo só acontece quando o punhado fecha inteiro e rende quase nada batendo em alvo miúdo; em briga comprida onde ninguém cai no chão, o socorro demora a chegar.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ahri#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-ahri-orbe-da-ilusao — Orbe da Ilusão (Ahri Q)
-`sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: A · campeão: Ahri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ahri arremessa o orbe luminoso em linha reta, acelerando o próprio passo enquanto a esfera corre; na ida ela queima com força arcana, e na volta atravessa de volta até a mão dela rasgando até guarda pesada e aço fechado.
-**Custo e limite:** Se o rival der um passo pro lado antes do retorno, a esfera volta pelo vazio e desperdiça metade da força; lançar sem alinhar a rota ainda gasta reserva preciosa de fôlego mágico.
+## RUN-HAB-ahri-orbe-da-ilusao — Bola de Ida e Volta
+`original: sim · sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: A · campeão: Ahri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ahri joga uma bola luminosa em reta firme, ganhando passo leve enquanto o globo corre; na ida ela arde em magia pura e na volta rasga o ar até a palma dela atravessando até armadura grossa.
+**Custo e limite:** Se o oponente pular pro lado antes do retorno, a esfera volta pelo vazio desperdiçando metade da mordida; soltar sem alinhar a linha ainda come boa reserva de fôlego.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ahri#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-ahri-fogo-de-raposa — Fogo de Raposa (Ahri W)
-`sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: A · campeão: Ahri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Três labaredas azuladas começam a rodar perto dos ombros de Ahri e disparam sozinhas em quem ela acabou de acertar ou atrair, enquanto um sopro leve ergue sua corrida para fugir ou encurtar a brecha.
-**Custo e limite:** As chamas têm alcance curto e se espalham em alvos próximos quando a fila inimiga vem fechada; se ela não marcar quem importa primeiro, o fogo queima o alvo errado.
+## RUN-HAB-ahri-fogo-de-raposa — Trio de Brasas Azuis
+`original: sim · sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: A · campeão: Ahri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Três brasas azuladas ficam girando acima dos ombros de Ahri e disparam sozinhas em quem ela acabou de acertar ou puxar, enquanto um empurrão leve apressa o passo para sair de perto ou encurtar distância.
+**Custo e limite:** As faíscas alcançam curto e se dividem em quem está colado quando a fila rival vem junta; se ela não marcar o alvo certo primeiro, o fogo queima o sujeito errado.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ahri#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-ahri-encanto — Encanto (Ahri E)
-`sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: A · campeão: Ahri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um sopro rosado em forma de coração cruza o convés em linha reta; o primeiro que encosta larga a arma baixa, para de pensar e caminha mole em direção a Ahri, sentindo bem mais fundo cada chama que ela soltar na sequência.
-**Custo e limite:** Qualquer tropa comum ou anteparo colocado na reta absorve o beijo sem efeito nenhum; errar o arremesso tira a maior vantagem da troca e expõe Ahri ao avanço bruto.
+## RUN-HAB-ahri-encanto — Assobio do Passo Mole
+`original: sim · sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: A · campeão: Ahri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Um assobio rosado risca o convés numa linha reta; o primeiro que encosta abaixa a guarda, perde a malícia e caminha mole em direção a Ahri, apanhando bem mais fundo de cada chama solta em seguida.
+**Custo e limite:** Qualquer bicho pequeno, barril ou anteparo na reta engole o sinal sem fazer nada; errar o disparo entrega a melhor carta da troca e deixa Ahri exposta ao avanço bruto.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ahri#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-ahri-impeto-espiritual — Ímpeto Espiritual (Ahri R)
-`sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: S · campeão: Ahri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ahri desliza três vezes como um relâmpago azul em qualquer direção, mandando raios de energia em quem está perto a cada parada; cada inimigo derrubado nessa janela devolve fôlego para mais um salto rasante.
-**Custo e limite:** Entre um salto e outro o corpo precisa pousar firme, dando espaço para ser presa de corrente ou paralisia; gastar todas as passadas dentro da névoa rival sem garantir queda deixa Ahri sem saída.
+## RUN-HAB-ahri-impeto-espiritual — Três Pulos de Raio Claro
+`original: sim · sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: S · campeão: Ahri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ahri desliza três vezes feito risca de raio claro para o lado que escolher, disparando dardos de faísca em quem estiver perto a cada parada; cada oponente tombado nessa corrida devolve fôlego para outro salto curto.
+**Custo e limite:** Entre cada deslize o pé precisa tocar o piso firme, abrindo brecha para laço ou paralisia; torrar todas as passadas no meio da cerração inimiga sem derrubar ninguém deixa Ahri sem escape.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ahri#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-akali-marca-do-assassino — Marca do Assassino (Akali P)
-`sistema: chakra · escola: Ordem Kinkou · estágio: 1 · rank: C · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Quando um arremesso ou corte de Akali acerta o rival, surge um anel fino no chão em volta dele. Cruzar a borda desse risco acende a lâmina curta com fôlego novo, alonga o próximo golpe e devolve parte do ar gasto.
-**Custo e limite:** Obriga Akali a dançar para fora e depois voltar de frente ao alvo, expondo o trajeto a quem antecipa a passada; se a presa recuar rápido demais para fora do círculo, a marca some sem render o golpe reforçado.
+## RUN-HAB-akali-marca-do-assassino — Risco de Chão Aceso
+`original: sim · sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 1 · rank: C · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Sempre que um arremesso ou talho de Akali pega o oponente, um risco redondo acende no piso ao redor dele. Pisar fora dessa borda esquenta a faca curta com vigor fresco, estica o alcance do corte seguinte e recupera um gole de fôlego.
+**Custo e limite:** Força Akali a gingar para longe e voltar direto para cima do alvo, denunciando o caminho para quem lê passada; se o inimigo correr depressa demais fora do risco, o sinal apaga sem pagar nada.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Akali#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-akali-golpe-dos-cinco-pontos — Golpe dos Cinco Pontos (Akali Q)
-`sistema: chakra · escola: Ordem Kinkou · estágio: 2 · rank: B · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Num giro de pulso Akali arremessa um leque fechado de kunais à frente; as lâminas rasgam tudo dentro do cone curto e quem pega exatamente na pontinha extrema sente os joelhos travarem.
-**Custo e limite:** Drena um pedaço gordo da reserva de fôlego em cada uso seguido e quase não alcança inimigos que mantêm distância larga; errar a distância da ponta perde a freada no passo rival.
+## RUN-HAB-akali-golpe-dos-cinco-pontos — Leque de Cinco Ferros
+`original: sim · sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 2 · rank: B · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Num estalo de punho Akali espalha cinco lâminas curtas em leque à frente; o ferro corta tudo dentro do cone pequeno e quem leva justo na pontinha extrema sente os joelhos travarem no chão.
+**Custo e limite:** Chupa boa parte do fôlego em cada arremesso repetido e morre cedo contra quem guarda distância; errar o palmo da borda desperdiça a freada na corrida rival.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Akali#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-akali-protecao-do-crepusculo — Proteção do Crepúsculo (Akali W)
-`sistema: chakra · escola: Ordem Kinkou · estágio: 2 · rank: B · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Akali estoura um frasco de fumaça espessa que se abre em anel pelos pés dos brigões; lá dentro o contorno dela some da vista comum, a passada fica mais leve e o fôlego volta depressa enquanto prepara o próximo rasgo.
-**Custo e limite:** Cada ataque revela a silhueta por um piscar antes de ela afundar de novo, e golpes cegos em área, fogo espalhado ou correntes de luz ainda a acertam em cheio dentro da nuvem.
+## RUN-HAB-akali-protecao-do-crepusculo — Bomba de Breu e Névoa
+`original: sim · sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 2 · rank: B · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Akali quebra um vidro de fumaça preta que abre anel baixo pelos tornozelos dos brigões; ali dentro o vulto dela foge da vista normal, o pé fica leve e o fôlego enche depressa enquanto arma o próximo corte.
+**Custo e limite:** Cada ataque entrega a silhueta por um piscar antes de ela afundar na névoa de novo, e pancada cega de varrer área, fogo solto ou faísca larga ainda pega em cheio lá dentro.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Akali#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-akali-investida-shuriken — Investida Shuriken (Akali E)
-`sistema: chakra · escola: Ordem Kinkou · estágio: 3 · rank: B · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ela dá um mortal para trás atirando uma shuriken reta que crava no primeiro rival ou fica espetada na própria fumaça. Ao puxar a marca, Akali dispara como flecha de encontro ao alvo e crava o chute.
-**Custo e limite:** Se a shuriken parar num alvo menor ou errar o alvo principal, o retorno leva Akali para uma posição ruim; quem fecha o caminho com empurrão ou atordoamento corta o voo dela bem no meio.
+## RUN-HAB-akali-investida-shuriken — Puxada da Estrela de Ferro
+`original: sim · sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 3 · rank: B · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ela vira de costas num salto soltando uma estrela de ferro reta que crava no primeiro adversário ou espeta na própria nuvem de fumaça. Ao repuxar a marca, Akali voa feito seta direto ao ponto e fecha com pancada de bota.
+**Custo e limite:** Se o ferro parar num peão qualquer ou errar o alvo certo, a puxada joga Akali num canto péssimo; quem mete empurrão ou trava no caminho corta o voo bem na metade.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Akali#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-akali-execucao-perfeita — Execução Perfeita (Akali R)
-`sistema: chakra · escola: Ordem Kinkou · estágio: 5 · rank: A · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Akali salta por cima de um oponente num rasgo reto que corta quem atravessa o caminho; depois de uma pausa mínima, arremessa-se de novo em linha aberta, fincando a lâmina mais fundo quanto mais gasto e sangrando estiver o rival.
-**Custo e limite:** O primeiro salto exige um inimigo vivo no alcance para servir de ponto de partida e o intervalo curto antes do segundo avanço permite reação ou fuga; desperdiçar o rasgo final em alvo inteiro perde boa parte da mordida.
+## RUN-HAB-akali-execucao-perfeita — Salto de Dois Talhos
+`original: sim · sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 5 · rank: A · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Akali salta sobre um rival num risco reto que fere todo mundo na travessia; depois de uma piscada curta, arranca de novo em linha aberta fincando o aço mais fundo quanto mais gasto e sangrando estiver o corpo alvo.
+**Custo e limite:** O primeiro pulo exige inimigo vivo perto como apoio e o intervalo antes do segundo avanço deixa brecha para desvio ou contra-golpe; gastar o corte final em alvo inteiro desperdiça metade da força.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Akali#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-akshan-lutando-sujo — Lutando Sujo (Akshan P)
-`sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: C · campeão: Akshan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Após cada disparo da pistola-relíquia, Akshan solta um segundo tiro ligeiro — ou engole o disparo para correr mais solto —, e a cada três acertos seguidos no mesmo peito estoura um clarão que ergue um escudo fino quando atinge gente forte.
-**Custo e limite:** O segundo tiro tem metade da força e interrompê-lo para ganhar corrida abre mão de pressão direta; o escudo fino só aguenta pancada leve e demora um tanto para se recompor depois de gasto.
+## RUN-HAB-akshan-lutando-sujo — Gatilho de Três Estalos
+`original: sim · sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: C · campeão: Akshan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Depois de cada tiro da garrucha antiga, Akshan emenda uma segunda bala rápida — ou aborta o tiro para correr solto —, e a cada três chumbos certos no mesmo alvo explode um lampejo que levanta broquel fino quando pega gente dura.
+**Custo e limite:** O segundo disparo tem metade da mordida e cortá-lo para disparar o passo abre mão de pressão direta; o broquel fino segura só beliscão e demora um bocado para voltar depois de gasto.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Akshan#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-akshan-bumerangue-vingativo — Bumerangue Vingativo (Akshan Q)
-`sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: B · campeão: Akshan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ele joga o bumerangue de lâmina curva que vai longe em linha reta, alargando o percurso cada vez que atravessa mais um corpo, e depois retorna até a mão rasgando quem permaneceu na linha e acelerando sua passada.
-**Custo e limite:** Em corredor vazio o alcance fica curto e fácil de desviar de lado; embora revele quem está no mato, não interrompe ninguém que já está fechando o braço para agarrá-lo.
+## RUN-HAB-akshan-bumerangue-vingativo — Foice de Volta Longa
+`original: sim · sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: B · campeão: Akshan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ele atira uma lâmina curva que vai longe em reta firme, ganhando fôlego extra cada vez que atravessa mais um corpo, e depois gira de volta até a mão cortando quem ficou no caminho e soltando o passo dele.
+**Custo e limite:** Em corredor sem gente o percurso fica curto e simples de sair de lado; ainda que aponte quem se esconde na moita, não trava ninguém que já fechou os braços para segurá-lo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Akshan#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-akshan-rebeldia — Rebeldia (Akshan W)
-`sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: B · campeão: Akshan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Quando um inimigo derruba um companheiro do bando, Akshan lê o rastro deixado pelo assassino pelo terreno. Ao se esgueirar perto de paredes e mato, esconde a própria silhueta e, se derrubar o culpado, puxa de volta o fôlego dos caídos há pouco.
-**Custo e limite:** A camuflagem quebra assim que ele se afasta demais da parede ou deixa alguém chegar colado aos ombros; o socorro aos caídos falha por completo se outro companheiro ou ele mesmo não acabar logo com o assassino marcado.
+## RUN-HAB-akshan-rebeldia — Farejo de Acerto Tardio
+`original: sim · sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: B · campeão: Akshan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Quando um adversário abate um aliado do grupo, Akshan segue a trilha fresca do culpado pelo terreno. Encostado em parede ou capim alto ele apaga a própria silhueta e, derrubando o responsável, puxa de volta o fôlego de quem caiu há pouco.
+**Custo e limite:** A discrição fura se ele desgrudar demais da parede ou deixar alguém colar nos ombros; o resgate dos caídos falha seco se ninguém acabar depressa com o culpado marcado.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Akshan#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-akshan-impulso-heroico — Impulso Heroico (Akshan E)
-`sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · campeão: Akshan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Akshan finca o gancho de corda num muro ou mastro e balança em arco largo, metralhando sem parar o inimigo mais próximo — dando prioridade a quem ele já marcou — enquanto sai da linha reta de ataque.
-**Custo e limite:** Bater o ombro num rival firme ou sofrer um tranco no ar corta o balanço no mesmo instante e derruba Akshan no chão; sem parede, coluna ou escombro perto, a corda nem tem onde prender.
+## RUN-HAB-akshan-impulso-heroico — Balanço de Gancho e Chumbo
+`original: sim · sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · campeão: Akshan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Akshan crava o arpão de corda num poste, viga ou mastro e roda em arco largo, cuspindo chumbo sem parar no adversário mais perto — preferindo quem já tem conta aberta com ele — enquanto sai da mira direta.
+**Custo e limite:** Esbarrar o quadril num rival plantado ou levar pancada no meio do voo corta o balanço e joga Akshan direto no piso; sem coluna, mastro ou pilastra por perto, a corda fica enrolada na mão.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Akshan#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-akshan-punicao — Punição (Akshan R)
-`sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 5 · rank: A · campeão: Akshan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ele trava a mira num só fugitivo e enche o tambor enquanto ainda pode caminhar ou balançar na corda; ao soltar o dedo, descarrega uma fileira inteira de tiros capazes de abater presa já sangrando.
-**Custo e limite:** Uma linha visível avisa o alvo durante toda a mira, deixando o rival correr para trás de mastro, escudeiro, parede ou bicho pequeno que absorve cada disparo no lugar dele.
+## RUN-HAB-akshan-punicao — Mira de Tambor Cheio
+`original: sim · sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 5 · rank: A · campeão: Akshan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ele crava a pontaria num só fujão e engatilha o tambor mesmo andando ou rodando na corda; quando larga o gatilho, despeja uma fieira de chumbo boa para derrubar alvo que já vem sangrando.
+**Custo e limite:** Um risco brilhante entrega a mira inteira durante o preparo, deixando a presa correr para trás de mastro, escudeiro, parede ou bicho miúdo que leva cada bala no lugar.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Akshan#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-alistar-urro-triunfante — Urro Triunfante (Alistar P)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: Alistar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada inimigo empurrado ou jogado no ar esquenta o peito de Alistar até transbordar; então ele solta um mugido rouco que fecha cortes nele e nos companheiros mais próximos.
-**Custo e limite:** Se o combate estiver frio e ninguém for derrubado nem travado por perto, a cura demora demais para encher; o sopro de alívio é curto e não alcança aliado espalhado longe no convés.
+## RUN-HAB-alistar-urro-triunfante — Mugido do Peito Aceso
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: Alistar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cada rival empurrado ou jogado para o alto esquenta o peito de Alistar até encher; aí ele solta um mugido grave que acalma cortes nele mesmo e nos aliados encostados.
+**Custo e limite:** Quando a luta esfria e ninguém é derrubado nem empurrado ali perto, o fôlego demora a juntar; o sopro de alívio é curto e não chega em quem brigou longe no convés.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Alistar#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-alistar-pulverizar — Pulverizar (Alistar Q)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Alistar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Alistar desce os dois punhos fechados no chão e faz a madeira ou a pedra pular ao redor, arremessando todos os vizinhos para o alto antes de caírem atordoados.
-**Custo e limite:** O golpe nasce bem junto dos cascos dele e deixa uma brecha pesada caso o rival já tenha dado passo atrás; errar o salto no meio da briga deixa o gigante plantado à toa.
+## RUN-HAB-alistar-pulverizar — Soco de Tábua Solta
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Alistar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Alistar soca o piso com os dois punhos fechados e faz tábua ou paralelepípedo saltar em volta, mandando quem está perto para o alto antes de cair zonzo no chão.
+**Custo e limite:** O impacto fica preso bem junto dos pés dele e deixa uma folga pesada se o inimigo recuar um palmo; errar o pulo no meio da confusão deixa o grandalhão parado de bobo.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Alistar#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-alistar-cabecada — Cabeçada (Alistar W)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Alistar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Num arranque reto e pesado, o minotauro mete os chifres no peito de um único alvo e o atira longe para trás, limpando a frente de um aliado ou prendendo o rival contra a amurada.
-**Custo e limite:** Sem combinar com outro golpe ou parede logo atrás, a investida às vezes salva o próprio inimigo ao tirá-lo do alcance do bando; quem bloqueia o trajeto no meio quebra a corrida antes do impacto.
+## RUN-HAB-alistar-cabecada — Marretada de Chifre Baixo
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Alistar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Num arranque reto e duro, Alistar encaixa a testa chifruda no peito de um só oponente e o manda longe para trás, limpando a frente de um companheiro ou colando o rival na borda.
+**Custo e limite:** Sem combinar com outro golpe ou parede logo atrás, a pancada às vezes dá carona para o próprio inimigo escapar da roda; quem trava o caminho no meio quebra a corrida antes do baque.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Alistar#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-alistar-atropelar — Atropelar (Alistar E)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: Alistar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Alistar passa a bater os cascos sem parar ao redor, pisoteando todo mundo colado a ele enquanto empurra a passagem por entre corpos. Somados os pisões, o próximo murro dele estoura seco e paralisa a vítima.
-**Custo e limite:** O soco travador tem alcance de braço curto e some se ele ficar longe dos inimigos antes de juntar pisões bastantes; enquanto caminha no meio da turma, ainda apanha de todo lado.
+## RUN-HAB-alistar-atropelar — Pisão de Casco Pesado
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: Alistar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Alistar bate os cascos sem trégua em volta do próprio posto, pisando quem está colado enquanto abre caminho no empurrão. Depois de alguns pisões seguidos, a próxima murraça dele estala seco e deixa o alvo travado.
+**Custo e limite:** O soco paralisante tem alcance curto e evapora se o gigante perder o contato antes de juntar pisão suficiente; enquanto atravessa o bolo de gente, leva pancada de todo lado.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Alistar#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-alistar-vontade-indestrutivel — Vontade Indestrutível (Alistar R)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: Alistar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Num berro que estremece as amarras, Alistar quebra qualquer corrente, medo ou paralisia presa ao corpo e engrossa a própria pele até aguentar aço, chumbo e magia com a teimosia de um casco reforçado.
-**Custo e limite:** Não impede que o empurrem ou fechem a saída com barreiras depois do rugido; se os inimigos simplesmente o ignorarem até a teimosia baixar, o fôlego acaba sem ele ter travado ninguém.
+## RUN-HAB-alistar-vontade-indestrutivel — Couro de Casco Chapeado
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: Alistar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Num berro que faz corda vibrar, Alistar rebenta qualquer amarra, pavor ou travamento no próprio corpo e fecha a pele grossa até segurar lâmina, tiro e feitiço como casco chapeado.
+**Custo e limite:** Não evita empurrão nem parede fechando a passagem depois do grito; se o lado contrário apenas desviar dele até o fôlego acalmar, o esforço acaba sem segurar ninguém.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Alistar#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-ambessa-passo-do-cao-dragao — Passo do Cão-dragão (Ambessa P)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: Ambessa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada vez que Ambessa dispara uma manobra de corrente ou de escudo, o corpo dela embala num passo curto e rápido em qualquer direção, carregando o golpe seguinte com braço mais longo, estalo mais fundo e fôlego recuperado.
-**Custo e limite:** O embalo só dura um instante curto depois de cada técnica e não vence muro grosso ou trincheira funda; se ela pular cegamente para trás de um único golpe sem enxergar o resto do bando, entrega a própria retaguarda.
+## RUN-HAB-ambessa-passo-do-cao-dragao — Embalo de Corrente Solta
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: Ambessa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Toda vez que Ambessa puxa uma manobra de corrente ou fecha guarda, o corpo embala num deslocamento raso para o lado que quiser, carregando o golpe seguinte com mais alcance, pancada funda e fôlego de volta.
+**Custo e limite:** O embalo evapora rápido depois de cada lance e não vence paredão grosso nem vala funda; pular sem olhar para onde o resto da turma rival aperta acaba entregando as costas.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Ambessa#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-ambessa-golpe-ardiloso-pancada-cortante — Golpe Ardiloso / Pancada Cortante (Ambessa Q)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Ambessa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Primeiro Ambessa varre as lâminas de corrente em meia-lua larga diante do peito, mordendo muito mais fundo quem pega exatamente na borda externa do aço. Logo em seguida, ela junta as duas pontas e bate à frente numa linha reta que rasga quem ficou no meio do risco.
-**Custo e limite:** A primeira varredura exige espaço largo para o arco externo valer a pena e a segunda linha é estreita o bastante para um desvio lateral escapar; quem cola nos ombros dela no primeiro giro tira boa parte da mordida.
+## RUN-HAB-ambessa-golpe-ardiloso-pancada-cortante — Varredura e Ponta Reta
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Ambessa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Primeiro Ambessa abre as lâminas de corrente em meia-lua à frente do peito, mordendo muito mais fundo quem pega justo no limite externo do aço. Em seguida junta as duas pontas e bate em linha reta, rasgando quem sobrou no meio.
+**Custo e limite:** O primeiro arco pede folga larga para a ponta morder direito, e o risco reto sai estreito bastante para quem gira de lado escapar; encostar no ombro dela no primeiro giro mata boa parte da força.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Ambessa#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-ambessa-repudio — Repúdio (Ambessa W)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Ambessa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ambessa fecha os braços em guarda erguendo um escudo espesso ao redor da armadura; logo depois arrebenta as correntes no chão ao redor em pancada circular que sai bem mais pesada se ela tiver acabado de segurar um golpe inimigo.
-**Custo e limite:** A blindagem dura bem pouco e o impacto circular tem raio curto em volta dos pés; se o oponente segurar o golpe e esperar o escudo apagar antes de bater, Ambessa perde o reforço da pancada.
+## RUN-HAB-ambessa-repudio — Tranca de Ferro e Coice
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Ambessa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ambessa fecha os braços na frente do rosto levantando uma casca grossa sobre a couraça; logo depois joga as correntes no chão em roda, batendo bem mais forte se acabou de aparar golpe inimigo.
+**Custo e limite:** O amparo dura um piscar e a pancada redonda cobre só o redor imediato das botas; se o oponente segurar a mão até a casca apagar, Ambessa perde o peso extra inteiro do estouro.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Ambessa#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-ambessa-lacerar — Lacerar (Ambessa E)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: Ambessa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ela chicoteia as lâminas presas em correntes bem ao redor da cintura, cortando e pesando as pernas de todos que cercam o posto dela. Se engatar o passo de combate logo em seguida, as correntes giram outra vez fechando o cerco.
-**Custo e limite:** Obriga Ambessa a permanecer colada no centro da briga para acertar os dois giros; qualquer empurrão ou atordoamento entre o primeiro chicote e o passo seguinte corta o ritmo e deixa o segundo giro sem saída.
+## RUN-HAB-ambessa-lacerar — Chicote de Duas Voltas
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: Ambessa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ela roda as lâminas de corrente na altura da cintura, cortando e pesando as canelas de todo mundo encostado no posto dela. Se engatar o embalo logo atrás, o aço roda segunda vez apertando ainda mais o cerco.
+**Custo e limite:** Obriga Ambessa a ficar cravada no miolo da pancadaria para encaixar as duas voltas; um empurrão ou tonteira entre a primeira rodada e o passo corta o ritmo e deixa a segunda sem sair.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Ambessa#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-ambessa-execucao-publica — Execução Pública (Ambessa R)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: Ambessa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ambessa desaparece num traço reto e surge direto nas costas do rival mais distante naquela fila, agarrando o infeliz no ar sem chance de reação; no mesmo salto ela o esmaga de costas contra o chão, atordoando o alvo e abrindo o resto da luta com mais furação nos golpes.
-**Custo e limite:** Um único desvio lateral no instante do arranco faz o salto cair no vazio no meio da tropa adversária; não acerta gente que não esteja na linha escolhida e trava ela mesma no ponto de queda até completar o arremesso.
+## RUN-HAB-ambessa-execucao-publica — Queda da Fila do Fundo
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: Ambessa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ambessa corta o ar em linha reta e aparece bem atrás do rival mais afastado daquela fila, agarrando o sujeito no pulo sem deixar respiro; na queda ela o crava de costas no chão, tonteando o alvo e seguindo a briga com mão mais furiosa.
+**Custo e limite:** Um passo lateral na hora do arranco faz o mergulho cair vazio bem dentro da turma inimiga; não pega quem fugiu da linha reta e prende a própria Ambessa no ponto de pouso até terminar a queda.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Ambessa#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-amumu-toque-amaldicoado — Toque Amaldiçoado (Amumu P)
-`sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: C · campeão: Amumu · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada bofetada, cabeçada ou pancada física de Amumu deixa a marca fria de solidão no peito da vítima, fazendo qualquer feitiço, chama ou choque arcano doer ainda mais fundo enquanto a mancha persistir.
-**Custo e limite:** Por si só a maldição não arranca pedaço de ninguém e dura pouco se ninguém continuar batendo com magia; exige que Amumu consiga se aproximar para encostar no alvo primeiro.
+## RUN-HAB-amumu-toque-amaldicoado — Marca de Frio Úmido
+`original: sim · sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: C · campeão: Amumu · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Qualquer tapa, cabeçada ou empurrão seco de Amumu deixa uma mancha gelada no peito do alvo, fazendo todo feitiço, chama ou choque arcano seguinte doer bem mais enquanto a marca durar.
+**Custo e limite:** Sozinha a praga não tira couro de ninguém e apaga rápido sem ninguém bater com magia atrás; força Amumu a se meter perto o suficiente para encostar primeiro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Amumu#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-amumu-lancar-bandagens — Lançar Bandagens (Amumu Q)
-`sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Amumu · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ele atira uma faixa comprida de linho endurecido que gruda no primeiro inimigo no caminho, trava os braços do alvo por um instante e puxa Amumu inteiro até colar cara a cara. Guarda até duas faixas prontas para corrigir ângulo ou mudar de presa.
-**Custo e limite:** Para no primeiro soldado, caixa ou criatura que entrar na frente da linha, desperdiçando a puxada; ficar sem nenhuma faixa deixa o baixinho lento e incapaz de alcançar quem decide recuar.
+## RUN-HAB-amumu-lancar-bandagens — Arremesso de Atadura Rija
+`original: sim · sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Amumu · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ele dispara uma tira longa de pano duro que gruda no primeiro inimigo na frente, segura os braços do sujeito por um átimo e puxa Amumu inteiro até bater testa com testa. Guarda duas tiras para trocar de alvo ou acertar ângulo.
+**Custo e limite:** Bate no primeiro bicho, barril ou recruta que atravessar a linha, gastando a puxada à toa; ficar sem tira deixa o pequenino devagar demais para pegar quem resolve dar no pé.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Amumu#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-amumu-desespero — Desespero (Amumu W)
-`sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Amumu · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Amumu abre o berreiro e derrama lágrimas amaldiçoadas que formam uma poça larga ao redor dos pés, corroendo o vigor de quem insiste em ficar colado e renovando a maldição em cada vítima encharcada.
-**Custo e limite:** Consome a reserva de mana sem parar enquanto ele chorar e só faz efeito em quem encosta no anel curto perto dele; esquecer o pranto ligado longe da briga seca o fôlego à toa.
+## RUN-HAB-amumu-desespero — Choro de Salmoura Ácida
+`original: sim · sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Amumu · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Amumu abre o chororô e larga lágrimas amargas que formam uma poça larga junto às botas, comendo o fôlego de quem insiste em ficar colado e renovando a mancha fria em todo corpo encharcado.
+**Custo e limite:** Suga reserva de mana o tempo todo enquanto o choro segue aberto e só pega quem pisa no círculo curto perto dele; esquecer ligado longe da confusão seca o fôlego à toa.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Amumu#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-amumu-chilique — Chilique (Amumu E)
-`sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · campeão: Amumu · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** As bandagens embebidas de poeira amortecem golpes físicos diretos o tempo todo; quando ele não aguenta mais, solta um surto seco de birra que joga pedras e pano em círculo contra todos os vizinhos, ficando pronto ainda mais cedo a cada pancada que apanha.
-**Custo e limite:** Pouco ajuda contra rajadas de fogo ou feitiços puros, que passam direto pela crosta de pano; bater os pés em campo vazio sem inimigo colado não serve de nada além de gasto.
+## RUN-HAB-amumu-chilique — Estouro de Birra Seca
+`original: sim · sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · campeão: Amumu · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Os panos velhos cheios de poeira amortecem pancada bruta sem parar; quando a paciência estoura, ele solta uma birra seca atirando pedra e tira em volta contra todo vizinho, aprontando mais depressa a cada soco que leva.
+**Custo e limite:** Quase não segura fogaréu nem feitiço puro, que atravessam a crosta de linho sem dó; espernear longe de inimigo não rende nada além de cansaço.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Amumu#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-amumu-a-maldicao-da-mumia-triste — A Maldição da Múmia Triste (Amumu R)
-`sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: A · campeão: Amumu · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Num estouro de pranto e faixas abertas em leque enorme, Amumu amarra as pernas e braços de todos os inimigos ao redor, impedindo qualquer passo ou golpe normal enquanto carimba todo o grupo com a marca de maldição.
-**Custo e limite:** A vítima ainda pode soltar feitiços ou gritos parados no lugar enquanto os panos não se desfazem; desperdiçar o estouro contra inimigo isolado deixa o bando exposto se reforços chegarem logo depois.
+## RUN-HAB-amumu-a-maldicao-da-mumia-triste — Leque de Pano Travado
+`original: sim · sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: A · campeão: Amumu · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Num rompante de berreiro e faixas abertas em leque enorme, Amumu enlaça perna e braço de todo inimigo por perto, segurando passo e golpe normal enquanto grava a mancha fria em todo mundo.
+**Custo e limite:** Quem fica amarrado ainda consegue soltar grito ou feitiço parado no ponto até o pano soltar; torrar o leque num único alvo deixa o grupo exposto se chegar reforço logo depois.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Amumu#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-anivia-renascimento — Renascimento (Anivia P)
-`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 1 · rank: A · campeão: Anivia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Quando o corpo de gelo de Anivia cede de vez, ela se fecha num ovo grosso de cristais azuis no mesmo ponto em vez de tombar morta. Se a casca aguentar as pancadas até o calor voltar, a ave rompe o gelo com fôlego renovado.
-**Custo e limite:** O ovo não se move, não rebate golpes e vira mais frágil enquanto a pele ainda está fria demais; se os inimigos cercarem o chão e quebrarem a casca depressa, Anivia cai de verdade.
+## RUN-HAB-anivia-renascimento — Casca de Pedra Gélida
+`original: sim · sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 1 · rank: A · campeão: Anivia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Quando o corpo gelado de Anivia entrega os pontos, ela se tranca num ovo grosso de cristal azulado no próprio chão em vez de cair morta. Se a casca resistir até o calor voltar, a ave rompe o gelo com fôlego novo.
+**Custo e limite:** O ovo não anda, não devolve golpe e fica mais quebradiço enquanto o frio aperta demais; se os inimigos juntarem em cima para rachar a casca cedo, Anivia tomba de vez.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Anivia#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-anivia-lampejo-gelado — Lampejo Gelado (Anivia Q)
-`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Anivia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Anivia empurra um bloco redondo de gelo e neblina em linha reta que esfria quem toca pelo caminho; no momento em que ela estala o bico, a esfera explode no ar, rasgando e atordoando todo mundo bem no centro da nuvem.
-**Custo e limite:** O bloco viaja devagar e pode ser evitado por quem tem olho vivo na trajetória; errar o tempo de estourar a esfera desperdiça o atordoamento justo quando o rival já escapou para a borda.
+## RUN-HAB-anivia-lampejo-gelado — Estouro de Geada Solta
+`original: sim · sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Anivia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Anivia manda uma bola de gelo e neblina em linha reta que esfria quem ela raspa no caminho; no instante que ela estala o bico, a bola rebenta no ar, ferindo e tonteando quem ficou bem no miolo.
+**Custo e limite:** O globo escorrega devagar e quem vigia a linha sai de lado sem esforço; errar a hora de estourar joga fora o travamento bem quando a presa já fugiu para a beirada.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Anivia#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-anivia-cristalizar — Cristalizar (Anivia W)
-`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Anivia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A ave ergue uma muralha alta de gelo sólido que fecha becos, corta a retirada de fugitivos ou separa a frente inimiga ao meio, empurrando de lado quem estava em pé bem em cima da fenda.
-**Custo e limite:** A parede barra igualmente aliados sem asas ou gancho e desaparece depois de um trecho curto; erguer no ângulo torto pode trancar um companheiro junto da fera em vez de protegê-lo.
+## RUN-HAB-anivia-cristalizar — Tapume de Gelo Grosso
+`original: sim · sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Anivia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** A ave levanta um paredão alto de gelo duro que tapa viela, barra corrida de fujão ou corta a dianteira inimiga ao meio, jogando de banda quem pisava bem em cima do risco.
+**Custo e limite:** O muro segura do mesmo jeito amigo sem asa ou gancho e derrete após pouco tempo; erguer torto pode fechar um companheiro junto do perigo em vez de dar abrigo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Anivia#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-anivia-congelamento — Congelamento (Anivia E)
-`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 3 · rank: S · campeão: Anivia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ela dispara uma lasca afiada de vento gélido direto num alvo marcado. Em pele seca o corte apenas machuca de leve, mas em quem já está tomado pela geada do lampejo ou da tempestade, o gelo racha o peito bem mais fundo.
-**Custo e limite:** Exige preparo prévio de frio para compensar a espera e tem alcance moderado que obriga Anivia a se aproximar do alvo; se a vítima escapar da geada antes do dardo chegar, o estrago encolhe muito.
+## RUN-HAB-anivia-congelamento — Lasca de Vento Rachador
+`original: sim · sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 3 · rank: S · campeão: Anivia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ela atira um caco pontudo de ar gelado direto no inimigo marcado. Em couro seco o corte é leve, mas em quem já treme com a geada da bola ou da nevasca, a lasca racha o peito bem mais fundo.
+**Custo e limite:** Pede frio armado antes para pagar a espera e obriga Anivia a encurtar distância; se a vítima sair da geada antes do dardo encostar, a mordida murcha.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Anivia#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-anivia-tempestade-glacial — Tempestade Glacial (Anivia R)
-`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 5 · rank: SS · campeão: Anivia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Anivia desata uma nevasca cerrada numa área escolhida que começa tímida e vai crescendo até virar redemoinho denso de gelo, segurando o passo dos inimigos e cobrindo todo mundo lá dentro com geada pronta para rachar.
-**Custo e limite:** Sugadora voraz de mana enquanto permanece aberta, e apaga no ato se um empurrão, silêncio ou atordoamento quebrar a postura dela — ou se a própria ave voar para longe demais da borda.
+## RUN-HAB-anivia-tempestade-glacial — Redemoinho de Saraiva Branca
+`original: sim · sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 5 · rank: SS · campeão: Anivia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Anivia solta uma ventania de saraiva num trecho escolhido que começa mansa e engorda até virar funil fechado de neve, freando a passada dos rivais e enchendo todo mundo lá dentro de geada pronta para trincar.
+**Custo e limite:** Bebe mana sem dó enquanto segue girando e morre na hora se um tranco, silêncio ou tonteira cortar a postura da ave — ou se ela voar longe demais da borda.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Anivia#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-annie-piromania — Piromania (Annie P)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 1 · rank: C · campeão: Annie · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada magia que Annie conclui vai esquentando o ar em volta das mãos dela até a brasa acumular por completo; o próximo fogo que acertar um inimigo estoura em clarão seco e deixa a vítima atordoada.
-**Custo e limite:** A carga fica visível em chamas claras rodando no corpo da menina, avisando o campo inteiro quando o golpe travador tá pronto; segurar o estoque por medo de errar impede que ela solte as demais chamas livremente.
+## RUN-HAB-annie-piromania — Estalo de Brasa Cheia
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 1 · rank: C · campeão: Annie · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cada truque que Annie fecha esquenta o ar junto às palmas dela até o braseiro juntar inteiro; a próxima labareda que bater num adversário estala em clarão seco e trava a vítima zonza no lugar.
+**Custo e limite:** A carga aparece acesa em faíscas girando nos ombros da garota, avisando todo mundo quando o travamento tá pronto; segurar o estoque por receio de errar amarra o resto das chamas dela.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Annie#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-annie-desintegrar — Desintegrar (Annie Q)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: B · campeão: Annie · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Annie lança uma bola compacta de fogo que segue direto o alvo escolhido sem erro de mira; sempre que a chama derruba o alvo na hora, a mana volta inteira para a palma dela e o próximo disparo fica pronto mais rápido.
-**Custo e limite:** O projétil viaja num ritmo constante que dá tempo para um escudo surgir antes do choque; se ela depender demais desse tiro em bicho pequeno para repor energia, fica previsível na aproximação.
+## RUN-HAB-annie-desintegrar — Bola de Brasa Teimosa
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: B · campeão: Annie · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Annie joga um caroço fechado de fogo que persegue direto o alvo apontado sem errar a rota; toda vez que a brasa derruba o inimigo na mesma hora, a mana retorna inteira à mão e o tiro seguinte fica pronto mais cedo.
+**Custo e limite:** A bola segue ritmo estável que dá tempo para levantar escudo antes do estalo; se ela se escorar demais nesse tiro em bicho pequeno para repor fôlego, fica manjada ao avançar.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Annie#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-annie-incinerar — Incinerar (Annie W)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: B · campeão: Annie · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com um empurrão das palmas abertas, Annie varre um cone curto de labaredas que queima todo mundo parado à sua frente de uma só vez, acendendo instantaneamente alvos agrupados em corredor estreito.
-**Custo e limite:** Alcance curto que força a garota a entrar na boca de espadas e lanças longas; erra feio contra quem recua meio passo para trás da linha ou dá a volta pelas costas.
+## RUN-HAB-annie-incinerar — Leque de Fogo Curto
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: B · campeão: Annie · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Com um empurrão das duas palmas abertas, Annie espalha um cone curto de fogo vivo que tosta todo mundo parado à frente de uma vez, acendendo fácil alvos juntos em corredor apertado.
+**Custo e limite:** Alcance curto que empurra a menina para perto demais de espada e chuço comprido; desperdiça feio contra quem recua meio passo fora da linha ou contorna pelas costas.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Annie#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-annie-escudo-fundido — Escudo Fundido (Annie E)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 3 · rank: B · campeão: Annie · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma crosta quente envolve Annie ou um aliado — e também Tibbers quando tá fora — segurando parte da pancada, acelerando a corrida e devolvendo uma língua de fogo em quem ousar bater ou atirar nela.
-**Custo e limite:** A proteção é fina e some depressa diante de pancadas pesadas seguidas; serve bem contra arranhões e tiros miúdos, mas não segura um golpe cheio de frente.
+## RUN-HAB-annie-escudo-fundido — Capa de Fuligem Viva
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 3 · rank: B · campeão: Annie · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Uma película de brasa espessa fecha o corpo de Annie ou de um parceiro de convés — e alcança também o bicho de breu quando ele está de pé. Além de segurar parte da bordoada, apressa os calcanhares e devolve uma lambida de fogo em quem bate ou dispara de perto.
+**Custo e limite:** A camada aguenta pouco castigo seguido e racha num tapa pesado de frente. Funciona para cortar faísca, estilhaço e arranhão de tiroteio curto, mas deixa o peito descoberto contra uma investida cheia.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Annie#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-annie-invocar-tibbers — Invocar: Tibbers (Annie R)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 5 · rank: A · campeão: Annie · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Annie abre o chão num estouro de fogo e desperta Tibbers em corpo enorme de pelo em brasa; o urso esmaga quem estava no ponto da queda, queima quem fica colado e entra em fúria violenta se alguém ferir ou derrubar a dona.
-**Custo e limite:** Fora do impacto inicial, o bicho anda a pé e pode ser atraído para longe ou amarrado longe da troca; sem o estouro da queda acertar gente junta, parte da ameaça se dissolve na perseguição.
+## RUN-HAB-annie-invocar-tibbers — Bicho de Breu em Brasa
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 5 · rank: A · campeão: Annie · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Annie abre uma fenda quente no chão e despeja do clarão um bicho parrudo de breu e estopa acesa. A queda amassa quem estava na roda, a pelagem queima qualquer um que cola no flanco, e o monstro vira fera doida se alguém derrubar ou ferir quem o chamou.
+**Custo e limite:** Passado o tranco da chegada, a criatura precisa andar no passo curto dela e pode ser puxada para longe da briga com isca ou corrente. Se o estouro inicial cair em terra limpa, metade da graça se gasta só perseguindo quem já fugiu.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Annie#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-aphelios-o-assassino-e-a-profetisa — O Assassino e a Profetisa (Aphelios P)
-`sistema: mana · escola: Ordem Lunari · estágio: 1 · rank: B · campeão: Aphelios · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Em silêncio absoluto, Aphelios recebe da irmã Alune cinco armas de pedra lunar em fila — rifle, foice, canhão pesado, lança-chamas e bumerangue de lâmina — empunhando duas por vez enquanto cada tiro gasta a munição própria e gira a fila ao zerar. No treino entre trocas, afia peso, ritmo ou corte das armas.
-**Custo e limite:** Não escolhe livremente qual arma chega da fila e precisa se adaptar ao par que sobrou nas mãos; entrar em choque pesado justo quando a arma ideal tá prestes a secar desarruma o plano inteiro.
+## RUN-HAB-aphelios-o-assassino-e-a-profetisa — Carrossel de Cinco Canos
+`original: sim · sistema: mana · escola: Ordem Lunari · estágio: 1 · rank: B · campeão: Aphelios · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Calado do começo ao fim, Aphelios recebe por um sussurro distante cinco armas de pedra pálida em rodízio: fuzil comprido, foice curta, canhão travador, maçarico largo e disco de lâmina. Ele leva sempre um par nas mãos; cada disparo gasta a carga daquela peça e puxa a próxima da fila quando seca, enquanto o treino entre viagens melhora peso, cadência ou fio.
+**Custo e limite:** Não dá para pinçar a ferramenta que quiser na hora do aperto, e a briga cobra jogo de cintura com o par que caiu no colo. Começar uma abordagem justo quando a arma favorita está nas últimas vira o plano inteiro de cabeça para baixo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Aphelios#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-aphelios-habilidades-da-arma — Habilidades da arma (Aphelios Q)
-`sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: A · campeão: Aphelios · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O disparo muda totalmente conforme a pedra lunar da mão principal: o rifle longo marca e permite tiro distante com a arma reserva; a foice gira curando e acelerando o passo; o canhão trava no chão quem tá marcado; o lança-chamas abre um cone que emenda golpes da reserva; e o bumerangue planta uma torreta fixa.
-**Custo e limite:** Cada efeito consome munição própria além do fôlego arcano e depende diretamente da combinação que está ativa na mão secundária; uma torreta plantada fora de alcance ou um enraizamento sem marca no alvo rende quase nada.
+## RUN-HAB-aphelios-habilidades-da-arma — Gatilho de Duas Mãos
+`original: sim · sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: A · campeão: Aphelios · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cada peça muda o truque conforme a pedra pálida da mão da frente: o fuzil deixa marca e abre tiro longo com a reserva; a foice gira puxando fôlego e ligeireza; o canhão trava no chão quem recebeu tiro; o maçarico varre um cone que engata rajada da outra arma; e o disco finca uma torre quieta no piso.
+**Custo e limite:** O efeito morde tanto a munição própria quanto o fôlego arcano, e quase sempre depende da segunda arma que ficou nas costas. Plantar a torre num canto morto ou tentar travar quem não tem marca gasta bala à toa.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Aphelios#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-aphelios-fase — Fase (Aphelios W)
-`sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: A · campeão: Aphelios · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Num giro seco de pulso, Aphelios troca a arma que segura à frente pela reserva presa às costas, mudando alcance, cadência e tipo de disparo no meio da mesma troca de golpes.
-**Custo e limite:** Não concede nenhuma cura, escudo ou salto de fuga; apenas alterna entre duas armas já gastas, e trocar no impulso pode entregar o tiro errado bem na hora do duelo.
+## RUN-HAB-aphelios-fase — Troca de Bandoleira
+`original: sim · sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: A · campeão: Aphelios · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Com uma torção seca de punho, Aphelios joga a arma ativa para as costas e puxa a reserva direto à frente. Alcance, cadência e tipo de ferimento viram pelo avesso no meio da mesma troca de tiros.
+**Custo e limite:** Não entrega cura, couraça nem passo de fuga. Serve só para alternar o par que já está gasto nas mãos, e girar o ombro no susto bota o cano errado de cara para o inimigo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Aphelios#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-aphelios-sistema-de-ordenacao-de-armas — Sistema de Ordenação de Armas (Aphelios E)
-`sistema: mana · escola: Ordem Lunari · estágio: 3 · rank: A · campeão: Aphelios · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O brilho pálido nos ombros e na lâmina revela sem uma palavra qual é a próxima arma lunar que vai cair da fila assim que a munição da atual acabar, deixando o atirador acertar a ordem das duplas antes da briga começar.
-**Custo e limite:** Não dispara nada, não fere ninguém e não pula a ordem já marcada; se o combate se estender fora do ritmo previsto, ele vai receber exatamente a arma que não queria naquela hora.
+## RUN-HAB-aphelios-sistema-de-ordenacao-de-armas — Brilho de Escala
+`original: sim · sistema: mana · escola: Ordem Lunari · estágio: 3 · rank: A · campeão: Aphelios · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Um risco claro nos ombros e no aço avisa, sem gastar saliva, qual das cinco armas entra no rodízio assim que a peça atual secar. Com essa leitura fria, o atirador acerta a ordem da fila antes mesmo de subir no cais.
+**Custo e limite:** Não dispara, não rasga nada e não pula peça nenhuma da fila já marcada. Quando o tumulto foge do ritmo previsto, ele engole exatamente a arma torta que menos servia para aquela hora.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Aphelios#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-aphelios-vigilia-do-plenilunio — Vigília do Plenilúnio (Aphelios R)
-`sistema: mana · escola: Ordem Lunari · estágio: 5 · rank: S · campeão: Aphelios · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aphelios dispara uma lua de luz prateada que explode ao acertar um rival firme e solta em seguida um ataque reforçado da arma principal sobre todos no clarão — seja marca de longa distância, cura robusta, raízes presas no pé, estouro de fogo em leque ou lâminas rodeando o corpo.
-**Custo e limite:** O projétil lunar viaja em linha reta visível e passa direto se errar inimigo de carne firme, sem estourar em tropa miúda; disparar com a arma errada na mão principal desperdiça quase todo o ganho do momento.
+## RUN-HAB-aphelios-vigilia-do-plenilunio — Sinalizador de Maré Clara
+`original: sim · sistema: mana · escola: Ordem Lunari · estágio: 5 · rank: S · campeão: Aphelios · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Aphelios dispara um projétil redondo de luz clara que estoura no primeiro adversário firme e manda, logo em seguida, um golpe reforçado da arma da frente em todo mundo no clarão — tiro marcado de longe, boa puxada de fôlego, raízes travando botas, labareda em leque ou lâminas girando junto ao corpo.
+**Custo e limite:** O tiro voa reto, acende a rota e ignora gente miúda pelo caminho, passando vazio se errar combatente de carne dura. Soltar essa peça com a arma errada na frente joga no mar quase todo o peso do ataque.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Aphelios#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-ashe-tiro-congelado — Tiro Congelado (Ashe P)
-`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 1 · rank: B · campeão: Ashe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada flecha e feitiço de Ashe cobre o alvo com geada fina que trava o passo e dificulta qualquer fuga. Em quem já carrega esse frio, a seta seguinte morde ainda mais fundo, e os tiros mais certeiros engrossam ainda mais a camada de gelo nas pernas da presa.
-**Custo e limite:** A friagem pesa o andar mas não impede ninguém de responder ao fogo ou usar saltos; sem o primeiro tiro para preparar a pele da vítima, o golpe extra não acontece e a arqueira precisa se manter longe da linha curta.
+## RUN-HAB-ashe-tiro-congelado — Geada de Ponta Seca
+`original: sim · sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 1 · rank: B · campeão: Ashe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Toda seta e truque de Ashe deixa uma camada rala de geada sobre o alvo, pesando as botas de quem pensa em correr. Em corpo já gelado a flecha seguinte belisca mais fundo, e os acertos cheios engrossam a crosta até quase pregar a presa no tabuado.
+**Custo e limite:** O frio trava a passada, mas não amarra braço nem impede ninguém de responder ao tiro ou pular fora. Sem a primeira flecha para preparar a pele, o golpe extra não aparece e a arqueira tem de guardar distância.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ashe#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-ashe-concentracao — Concentração (Ashe Q)
-`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: A · campeão: Ashe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Acertando tiros em sequência, Ashe acumula foco no arco até encher o pulso; ao liberar a postura, dispara rajadas velozes de várias flechas numa só puxada, transformando cada disparo em chuva cerrada de gelo.
-**Custo e limite:** Não liga sem antes construir o foco batendo em alvos vivos, e a concentração se desmancha se ela parar de atirar por muito tempo; durante a rajada o recuo dos braços exige que ela continue quase plantada em boa posição.
+## RUN-HAB-ashe-concentracao — Sarilho de Cinco Setas
+`original: sim · sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: A · campeão: Ashe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Engatando acertos seguidos, Ashe junta firmeza no pulso até o arco vibrar baixo. Quando solta a postura, cada puxada despeja um punhado fechado de setas de uma vez, virando chuva densa e fria sobre o mesmo corredor.
+**Custo e limite:** A postura só acende depois de acertar carne viva em cadência e esfria depressa se ela ficar sem alvo. Durante a rajada, o recuo nos ombros pede pé plantado em terreno limpo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ashe#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-ashe-rajada — Rajada (Ashe W)
-`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: A · campeão: Ashe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ashe estica a corda e solta um leque largo de setas congeladas que varre o corredor à frente, marcando com geada cada inimigo encontrado na abertura e abrindo espaço para segurar grupos inteiros.
-**Custo e limite:** Cada flecha para no primeiro obstáculo, árvore ou soldado no caminho, e ninguém sofre impacto de mais de uma seta no mesmo leque; quem se esconde atrás de tropa fecha a passagem antes de a mira alcançar o alvo real.
+## RUN-HAB-ashe-rajada — Vassoura de Granizo
+`original: sim · sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: A · campeão: Ashe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ashe abre os braços e despeja um leque largo de setas geladas pela frente do convés ou da estrada. Cada inimigo tocado ganha geada nas pernas, segurando o passo de bandos inteiros que tentam fechar espaço.
+**Custo e limite:** Cada seta morre no primeiro barril, escudo ou soldado que atravessa, e ninguém leva duas flechas do mesmo leque. Quem se enfia atrás da linha de frente fecha a janela antes da mira pegar o alvo principal.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ashe#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-ashe-olhar-do-falcao — Olhar do Falcão (Ashe E)
-`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 3 · rank: A · campeão: Ashe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ela liberta um espírito de falcão que cruza grandes distâncias pelo céu, iluminando matas fechadas, esquinas e inimigos escondidos tanto no trajeto quanto no ponto onde para; carrega fôlego para mandar até dois batedores seguidos.
-**Custo e limite:** A ave de gelo não arranha armadura, não empurra e não segura ninguém; soltar o espírito no lado errado deixa o bando no escuro justo quando a emboscada se arma pelas costas.
+## RUN-HAB-ashe-olhar-do-falcao — Batedor de Asa Alva
+`original: sim · sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 3 · rank: A · campeão: Ashe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ela solta um batedor feito de neve fina e pena branca que risca o céu por léguas, clareando mato fechado, beco escuro e trapaceiro agachado tanto na rota quanto no ponto onde para. O pulso guarda fôlego para mandar dois seguidos.
+**Custo e limite:** A ave não risca casco, não empurra e não segura ninguém no lugar. Apontar para o quadrante errado deixa a tripulação de olhos vendados justo quando a emboscada monta atrás da proa.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ashe#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-ashe-flecha-de-cristal-encantada — Flecha de Cristal Encantada (Ashe R)
-`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 5 · rank: S · campeão: Ashe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ashe arma uma seta maciça de cristal puro que cruza todo o campo em linha reta; ao cravar num guerreiro inimigo, congela o infeliz por mais tempo quanto mais longe a flecha voou, espalhando lascas geladas que pesam o passo dos vizinhos.
-**Custo e limite:** Atravessa soldados comuns sem parar, mas não contorna desvios rápidos e some se passar raspando pela lateral; disparada de perto quase não prende o alvo e desperdiça a grande vantagem do tiro longo.
+## RUN-HAB-ashe-flecha-de-cristal-encantada — Virote de Gelo Grosso
+`original: sim · sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 5 · rank: S · campeão: Ashe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ashe encosta uma seta bruta de gelo maciço na corda e varre o horizonte em linha reta. Ao cravar num combatente inimigo, paralisa o infeliz por tanto mais tempo quanto maior a distância percorrida, soltando lascas frias que pesam o passo dos vizinhos.
+**Custo e limite:** Ela cruza tropas fracas sem parar, mas não vira em curva e se perde se raspar na lateral de um desvio ágil. Soltada à queima-roupa quase não segura ninguém e estraga o trunfo do tiro longo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ashe#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-aurelion-sol-criador-cosmico — Criador Cósmico (Aurelion Sol P)
-`sistema: mana · escola: Ordem Solari · estágio: 1 · rank: S · campeão: Aurelion Sol · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada vez que os poderes de Aurelion Sol castigam inimigos, o dragão recolhe poeira estelar para o próprio núcleo. Conforme essa reserva cresce, o sopro queima mais forte, o vórtice engole uma faixa maior e a queda da estrela alarga a cratera.
-**Custo e limite:** No começo da jornada a poeira ainda é escassa e o alcance parece tímido demais perto do tamanho da fera; se a luta terminar depressa ou ele errar feitiços sem colher nada, o arsenal permanece modesto.
+## RUN-HAB-aurelion-sol-criador-cosmico — Fornalha de Fagulhas
+`original: sim · sistema: mana · escola: Ordem Solari · estágio: 1 · rank: S · campeão: Ardukor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Sempre que os golpes de Ardukor castigam inimigos, o dragão junta fagulhas douradas no fundo do peito. Quanto mais essa brasinha engrossa, mais o jato queima, mais o sorvedouro puxa de longe e mais larga fica a cratera da queda.
+**Custo e limite:** No início de uma briga a reserva é rala e o alcance parece acanhado perto do tamanho do bicho. Se o embate acabar cedo ou os ataques errarem sem colher nada, o arsenal segue curto.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/AurelionSol#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-aurelion-sol-sopro-de-luz — Sopro de Luz (Aurelion Sol Q)
-`sistema: mana · escola: Ordem Solari · estágio: 2 · rank: SS · campeão: Aurelion Sol · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aurelion Sol abre a mandíbula e mantém um jato contínuo de fogo estelar na direção escolhida; quando o feixe insiste sem soltar no mesmo inimigo, estouros luminosos rompem a carne mais resistente com vigor crescente.
-**Custo e limite:** Enquanto sopra fora do voo, o corpo comprido fica travado no lugar virando alvo fácil para ganchos e atordoamentos; qualquer corte firme na concentração apaga o feixe e obriga o dragão a recomeçar.
+## RUN-HAB-aurelion-sol-sopro-de-luz — Maçarico do Firmamento
+`original: sim · sistema: mana · escola: Ordem Solari · estágio: 2 · rank: SS · campeão: Ardukor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ardukor escancara a bocarra e sustenta um jato fino de fogo branco para onde vira o pescoço. Quando o feixe insiste sem soltar no mesmo corpo, estouros secos arrebentam couro duro e carapaça com força crescente.
+**Custo e limite:** Fora do voo, o corpão fica pregado no lugar e vira isca boa para arpão, rede ou pancada atordoante. Qualquer corte firme no fôlego apaga o jato e força a começar do zero.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/AurelionSol#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-aurelion-sol-voo-astral — Voo Astral (Aurelion Sol W)
-`sistema: mana · escola: Ordem Solari · estágio: 2 · rank: SS · campeão: Aurelion Sol · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O dragão embala em linha reta atravessando paredões, rochedos e rios como se fossem fumaça, prolongando o alcance e fortalecendo o jato de luz enquanto plana; abater um rival devolve fôlego rápido para levantar voo outra vez.
-**Custo e limite:** A rota desliza num traço fixo previsível que não vira de repente para fugir de emboscada; um travamento no ar derruba a asa no ato e deixa Aurelion Sol colado no meio dos inimigos.
+## RUN-HAB-aurelion-sol-voo-astral — Rumo de Fogo Alto
+`original: sim · sistema: mana · escola: Ordem Solari · estágio: 2 · rank: SS · campeão: Ardukor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** O dragão toma impulso em traço reto por cima de muralhas, penhascos e braços de mar como se não houvesse peso algum. Enquanto desliza no alto, o jato alcança mais longe e morde mais duro; derrubar um rival devolve asa para partir de novo.
+**Custo e limite:** A linha do voo não dobra no meio do caminho para fugir de surpresa. Um travamento pesado no ar derruba o dragão no chão e o entrega cercado bem no meio da tropa inimiga.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/AurelionSol#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-aurelion-sol-singularidade — Singularidade (Aurelion Sol E)
-`sistema: mana · escola: Ordem Solari · estágio: 3 · rank: SS · campeão: Aurelion Sol · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ele rasga o ar num ponto do campo formando um poço gravitacional que puxa lentamente inimigos para o miolo, atrasa quem tenta correr e engole de vez qualquer oponente já enfraquecido que encostar no centro escuro — rendendo mais poeira estelar.
-**Custo e limite:** O arraste é contínuo porém brando perto da borda externa, permitindo que guerreiros velozes escapem com passo firme ou salto curto; abrir o buraco longe da tropa inimiga só consome reserva à toa.
+## RUN-HAB-aurelion-sol-singularidade — Sorvedouro de Cinza Clara
+`original: sim · sistema: mana · escola: Ordem Solari · estágio: 3 · rank: SS · campeão: Ardukor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ele abre um remoinho escuro num ponto do terreno que puxa devagar quem está por perto para o miolo, freando qualquer corrida. Alvos já por um fio que encostam no olho do buraco são tragados de vez e rendem mais fagulha para a fornalha.
+**Custo e limite:** Perto da borda externa o puxão ainda é manso e gente ágil escapa com passo firme ou salto curto. Abrir o buraco longe da formação inimiga queima energia sem colher nada.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/AurelionSol#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-aurelion-sol-estrela-cadente-os-ceus-caem — Estrela Cadente/Os Céus Caem (Aurelion Sol R)
-`sistema: mana · escola: Ordem Solari · estágio: 5 · rank: SSS · campeão: Aurelion Sol · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aurelion Sol despenca uma estrela incandescente sobre a área escolhida, esmagando e atordoando todo mundo abaixo; quando já juntou poeira bastante, convoca um astro colossal que arremessa inimigos ao alto e espalha uma onda quente por enorme extensão.
-**Custo e limite:** O brilho no solo anuncia o ponto de impacto tempo suficiente para gente ligeira sair do miolo antes da pancada; jogar a queda aprimorada em combate disperso desperdiça o maior trunfo do dragão.
+## RUN-HAB-aurelion-sol-estrela-cadente-os-ceus-caem — Queda da Bigorna Branca
+`original: sim · sistema: mana · escola: Ordem Solari · estágio: 5 · rank: SSS · campeão: Ardukor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ardukor despenca uma pedra em brasa branca sobre o trecho escolhido, amassando e deixando zonzo quem estava abaixo. Com a fornalha cheia de fagulha, cai uma massa gigante que joga gente para cima e espalha uma onda de choque por quarteirões inteiros.
+**Custo e limite:** O clarão no chão avisa a queda cedo o bastante para gente esperta pular fora do miolo. Gastar a versão cheia contra dois marujos espalhados desperdiça a maior marreta do dragão.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/AurelionSol#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-aurora-abjuracao-espiritual — Abjuração Espiritual (Aurora P)
-`sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: C · campeão: Aurora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A cada trio seguido de acertos ou feitiços contra o mesmo adversário, Aurora arranca um espírito preso no peito dele, ferindo o alvo, puxando vitalidade para o próprio corpo e ganhando passo leve enquanto desliza entre o mundo visível e o véu.
-**Custo e limite:** Se a troca quebrar antes do terceiro golpe, a marca não vinga e não devolve fôlego nenhum; depender dessa cura em duelo aberto exige permanecer exposta tempo demais para encadear os toques.
+## RUN-HAB-aurora-abjuracao-espiritual — Terceiro Puxão de Bruma
+`original: sim · sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: C · campeão: Aurora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** No terceiro acerto seguido sobre o mesmo adversário, Aurora arranca uma lasca de bruma viva do peito dele. O puxão fere a vítima, devolve fôlego ao próprio corpo e solta uma leveza nos pés que a ajuda a escorregar da mira.
+**Custo e limite:** Se a troca quebrar antes do terceiro toque, o sinal some e não devolve vigor nenhum. Contar com esse alívio em duelo aberto obriga a ficar descoberta tempo demais para fechar a conta.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Aurora#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-aurora-feitico-duplice — Feitiço Dúplice (Aurora Q)
-`sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: B · campeão: Aurora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ela dispara uma rajada maldita em linha reta que crava runas em todos que atravessa; com outro gesto, puxa as maldições de volta para o próprio peito, fatiando mais uma vez quem ficou na linha de retorno — com mais estrago em vítimas já machucadas.
-**Custo e limite:** Se ela se mexer mal entre o disparo e o retorno, a linha volta por cima do vazio sem rasgar o alvo marcado; esquecer de puxar a magia antes que o feitiço apague desperdiça metade do golpe.
+## RUN-HAB-aurora-feitico-duplice — Linha de Vai e Volta
+`original: sim · sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: B · campeão: Aurora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ela despeja uma descarga pálida em linha reta que crava marca em todos que atravessa. Com um segundo puxão de mão, chama as marcas de volta direto para o peito, fatiando de novo quem ficou no corredor — com mordida mais funda em gente já machucada.
+**Custo e limite:** Trocar mal de posição entre o disparo e o retorno faz a volta rasgar o ar vazio sem pegar o alvo. Esquecer de puxar antes de o sinal esfriar joga fora metade do estrago.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Aurora#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-aurora-atraves-do-veu — Através do Véu (Aurora W)
-`sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: B · campeão: Aurora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Num salto curto e ágil, Aurora cruza a fronteira do véu desaparecendo da vista de todos e ganha corrida mais firme por um breve trecho; sempre que ajuda a derrubar um inimigo, a passagem se abre pronta outra vez.
-**Custo e limite:** Atirar ou golpear quebra o sumiço na mesma hora, e áreas de fogo ou rajadas cegas ainda alcançam a silhueta escondida; o salto não vence muralhas grossas nem impede rastreamento por marca prévia.
+## RUN-HAB-aurora-atraves-do-veu — Pulo pela Cerração
+`original: sim · sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: B · campeão: Aurora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Num pulo curto e seco, Aurora some na cerração longe da vista de todo mundo e ganha passada larga por alguns fôlegos. Cada vez que ajuda a derrubar um rival, a brecha se reabre pronta para outro sumiço.
+**Custo e limite:** Atirar ou bater rasga o disfarce na mesma hora, e rajadas de área ou chumbo cego ainda pegam a sombra escondida. O salto não vence parede grossa nem corta marca que já estava presa no corpo.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Aurora#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-aurora-estranheza — Estranheza (Aurora E)
-`sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · campeão: Aurora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aurora abre um rasgo estreito do véu diante dos braços, disparando choque espiritual que arranha e pesa as pernas de quem estava ali; o próprio tranco da abertura joga a maga meio passo para trás.
-**Custo e limite:** A faixa de efeito é estreita e falha fácil contra oponentes que circulam pelas laterais; o recuo automático pode empurrá-la para cima de uma armadilha ou para a borda de um penhasco se ela não checar as costas.
+## RUN-HAB-aurora-estranheza — Estalo de Rebote Frio
+`original: sim · sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · campeão: Aurora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Aurora rasga uma fenda estreita diante dos pulsos e manda um estalo frio que corta e pesa as pernas de quem estava ali. O próprio coice do golpe arremessa a conjuradora meio passo para trás.
+**Custo e limite:** O corredor do estalo é fino e falha fácil contra quem roda pelos flancos. O empurrão automático de volta ainda arrisca jogá-la numa armadilha ou borda de trapiche se ela não olhar as costas.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Aurora#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-aurora-entre-mundos — Entre Mundos (Aurora R)
-`sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: A · campeão: Aurora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com um pulo largo, Aurora traça uma enorme arena de névoa onde ganha leveza de espírito e pode saltar de um lado da borda direto para o lado oposto num piscar; quem tenta atravessar o limite sente o choque e fica com as pernas presas na lentidão.
-**Custo e limite:** Não segura inimigos com saltos altos para fora nem bloqueia tiros lançados de longe; erguer o círculo em campo aberto demais deixa a borda fácil de evitar ou vira armadilha contra a própria maga quando cercada.
+## RUN-HAB-aurora-entre-mundos — Cercado de Névoa Dupla
+`original: sim · sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: A · campeão: Aurora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Com um salto amplo, Aurora risca uma roda larga de neblina espessa onde ganha passo leve e atravessa de um ponto da borda direto para o oposto num piscar. Quem força saída pela parede leva choque e afunda na lentidão.
+**Custo e limite:** Não trava pulo alto para fora nem barra bala disparada de longe. Abrir a roda em pátio largo demais facilita escapar pelos cantos ou vira gaiola contra a própria dona se ela ficar cercada.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Aurora#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-azir-legado-de-shurima — Legado de Shurima (Azir P)
-`sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: A · campeão: Azir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sobre as ruínas de uma torre caída ou bastião destruído, Azir ergue um disco dourado de sol que volta a disparar lanças quentes contra invasores e defende a passagem como sentinela improvisada.
-**Custo e limite:** A estrutura solar vai se desfazendo com o passar da luta e cai bem mais depressa se o imperador se afastar demais ou ficar fora de combate; fora dos restos de muralha antiga não há base onde levantá-la.
+## RUN-HAB-azir-legado-de-shurima — Farol de Pedra Tombada
+`original: sim · sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: A · campeão: Azir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Sobre a base de uma torre tombada ou resto de forte, Azir ergue um disco dourado que passa a cuspir dardos ardentes contra invasores e segura o gargalo como farol de vigia.
+**Custo e limite:** O disco vai perdendo força com o andar da briga e desaba depressa se o soberano sair de perto ou tombar. Sem alicerce de fortificação derrubada por baixo, não há onde levantá-lo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Azir#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-azir-areias-da-conquista — Areias da Conquista (Azir Q)
-`sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: S · campeão: Azir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Erguendo o cajado, Azir ordena que todos os guerreiros de areia em campo avancem em bloco até o ponto escolhido, atravessando de lança em riste cada inimigo na corrida e deixando o passo pesado em todo o trajeto.
-**Custo e limite:** Sem nenhum soldado de pé na areia, o comando não move nada e não cria força própria; espalhar todos os lanceiros em um canto só deixa Azir sem escolta caso alguém pule por trás.
+## RUN-HAB-azir-areias-da-conquista — Corrida da Duna Armada
+`original: sim · sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: S · campeão: Azir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Inclinando o cajado, Azir manda todos os soldados de pó dourado dispararem em bloco até o ponto escolhido. As lanças deitadas furam cada inimigo na corrida e deixam as botas pesadas em quem tenta ficar de pé.
+**Custo e limite:** Sem nenhum soldado armado já de pé, a ordem não move grão algum nem causa ferimento. Jogar toda a escolta para um lado só deixa Azir sem guarda se alguém pular nas costas.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Azir#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-azir-surja — Surja! (Azir W)
-`sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: S · campeão: Azir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um soldado de areia brota do pó armado de lança comprida, mantendo até dois prontos na reserva do imperador. Cada ordem de ataque que Azir aponta faz os guerreiros mais perto estocarem em linha reta, atingindo quem cruza além do alcance do cajado.
-**Custo e limite:** Os bonecos não andam por conta própria nem recebem pancada no lugar do mestre; quando Azir sai de perto demais, eles perdem o fio da ordem e ficam inúteis até desmanchar no chão.
+## RUN-HAB-azir-surja — Sentinela de Pó Dourado
+`original: sim · sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: S · campeão: Azir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Um guerreiro de pó dourado brota do chão armado de lança longa, com fôlego para manter até dois prontos na reserva. Toda ordem de ataque faz os soldados mais perto estocarem reto, furando bem além do alcance do cajado.
+**Custo e limite:** Eles não marcham por vontade própria nem seguram bordoada no lugar do dono. Se Azir se afastar demais, os bonecos perdem o fio da ordem e viram montinho mole no piso.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Azir#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-azir-areias-oscilantes — Areias Oscilantes (Azir E)
-`sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: S · campeão: Azir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Envolvido por um manto rápido de areia protetora, Azir desliza em alta velocidade até a posição de um dos próprios soldados; se bater num rival durante o trajeto, interrompe a corrida com impacto firme e puxa outro guerreiro de areia direto para a reserva.
-**Custo e limite:** Atravessa terreno livre, mas um único inimigo colocado no meio da rota barra o avanço inteiro antes de o imperador alcançar o destino; sem soldado posicionado à frente, não há fuga nenhuma.
+## RUN-HAB-azir-areias-oscilantes — Arrastão de Casca Dourada
+`original: sim · sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: S · campeão: Azir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Coberto por uma casca fina de areia dura, Azir escorrega ligeiro até um dos próprios soldados. Bater num adversário no meio da corrida corta o embalo com um tranco firme e ainda bota outro boneco de lança pronto na reserva.
+**Custo e limite:** A travessia passa livre por terreno seco, mas um único corpo plantado na linha para o avanço inteiro antes do destino. Sem soldado já armado lá na frente, não há pra onde escapar.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Azir#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-azir-decreto-do-imperador — Decreto do Imperador (Azir R)
-`sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 5 · rank: SS · campeão: Azir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Azir convoca uma fileira fechada de soldados de escudo que marcha à frente empurrando rivais para trás no choque inicial; depois do avanço, a falange finca o pé formando muralha firme que impede inimigos de atravessar andando enquanto aliados passam livres.
-**Custo e limite:** Não barra flechas, feitiços nem saltos longos que passem por cima dos escudos; se o comando sair inclinado ou tarde demais, pode empurrar um oponente feroz direto para cima dos companheiros mais frágeis.
+## RUN-HAB-azir-decreto-do-imperador — Paliçada de Escudo Seco
+`original: sim · sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 5 · rank: SS · campeão: Azir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Azir ergue uma fila fechada de escudos que avança em bloco jogando inimigos para trás na batida inicial. Encerrado o empurrão, os homens fincam bota e formam paliçada firme que barra rival andando enquanto deixa parceiro cruzar sem tropicão.
+**Custo e limite:** Não segura flecha, magia nem salto alto que passe por cima da madeira e do bronze. Se sair torto ou atrasado, o empurrão arrisca arremessar um brigão duro direto em cima dos companheiros mais frágeis.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Azir#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-bardo-chamado-do-viajante — Chamado do Viajante (Bardo P)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 1 · rank: S · campeão: Bardo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sinos antigos nascem espalhados pelas estradas e recantos; ao recolher cada um, Bardo ganha corrida leve, repõe mana e fortalece os pequenos espíritos seguidores que saltam nos ataques comuns, ferindo em leque e atrasando inimigos.
-**Custo e limite:** Colher sinos exige deixar o posto e rondar cantos afastados, abrindo brecha onde o bando precisa dele naquela hora; sem espírito pronto na fila, o disparo comum perde quase toda a graça.
+## RUN-HAB-bardo-chamado-do-viajante — Ronda de Campainha Velha
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 1 · rank: S · campeão: Bardo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Sinos gastos brotam por becos, rochas e beiras de estrada; catar cada um dá fôlego nos pés, recarrega mana e engorda os bichinhos quietos que acompanham Bardo, fazendo seus ataques comuns acertarem em leque e travarem a passada rival.
+**Custo e limite:** Ir atrás de sino obriga a largar o posto e passear fora da linha de vista, abrindo buraco onde o bando precisa de cobertura. Sem bichinho pronto na fila, o tiro comum morde quase nada.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Bard#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-bardo-prisao-cosmica — Prisão Cósmica (Bardo Q)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: SS · campeão: Bardo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Bardo solta um feixe de luz estelar que fura até dois alvos na mesma linha: o primeiro sente a lentidão, mas se a ponta ainda cravar num segundo inimigo ou numa parede firme logo atrás, o choque prende todo mundo atingido no lugar.
-**Custo e limite:** Exige ângulo limpo e obstáculo próximo para render mais do que uma freada curta; em campo aberto contra um único adversário solto, o tiro perde metade da força e vira simples atraso.
+## RUN-HAB-bardo-prisao-cosmica — Prego de Luz na Parede
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: SS · campeão: Bardo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Bardo dispara um risco claro de luz que atravessa até dois corpos na mesma reta. O primeiro sente as pernas amarrarem, mas se a ponta ainda bater num segundo adversário ou numa parede firme logo atrás, o clarão trava todo mundo no lugar.
+**Custo e limite:** Sem ângulo limpo nem obstáculo colado atrás da vítima, o disparo vira só um atraso magro. Em pátio aberto contra um único inimigo solto, perde metade da serventia.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Bard#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-bardo-santuario-do-protetor — Santuário do Protetor (Bardo W)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: SS · campeão: Bardo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ele planta no chão uma tigela luminosa de cura que vai amadurecendo com o brilho dourado; o aliado que pisa ali recupera fôlego e ganha arranque veloz nos pés, sendo mais generoso quando o santuário teve calma para encher.
-**Custo e limite:** Se um rival pisar em cima primeiro, destrói a oferta na hora sem deixar rastro; a cura imediata antes de amadurecer é pequena e quase não segura uma investida pesada.
+## RUN-HAB-bardo-santuario-do-protetor — Cuia de Caldo Claro
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: SS · campeão: Bardo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ele larga no piso uma cuia acesa que vai encorpando de calor dourado aos poucos. O parceiro que encosta nela bebe alívio e arranca mais ligeiro, ganhando muito mais fôlego quando a vasilha teve tempo de encher em paz.
+**Custo e limite:** Basta um inimigo pisar por cima para chutar a cuia longe sem sobrar gota. Colher antes da hora rende cura rala demais para segurar briga pesada.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Bard#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-bardo-jornada-magica — Jornada Mágica (Bardo E)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 3 · rank: SS · campeão: Bardo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Tocando qualquer muralha, rocha ou quina grossa, Bardo abre um túnel brilhante de sentido único que atravessa o obstáculo inteiro; o grupo inteiro desliza para o outro lado num sopro mais rápido do que qualquer perseguição.
-**Custo e limite:** Inimigos também conseguem entrar na mesma passagem, embora corram mais devagar dentro dela; furar parede sem olhar o outro lado pode jogar aliados direto no meio de uma emboscada.
+## RUN-HAB-bardo-jornada-magica — Furo de Mão Única
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 3 · rank: SS · campeão: Bardo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Encostando a palma numa muralha, paredão ou quina grossa, Bardo abre um furo luminoso de sentido único que vara a pedra inteira. A tripulação inteira escorrega pelo túnel num sopro mais rápido do que qualquer corrida por fora.
+**Custo e limite:** Adversário também consegue entrar atrás, mesmo deslizando mais devagar dentro da fenda. Abrir túnel sem vigiar o outro lado costuma despejar parceiros de cara numa emboscada armada.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Bard#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-bardo-tempera-do-destino — Têmpera do Destino (Bardo R)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 5 · rank: SSS · campeão: Bardo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Bardo lança um acorde dourado de grande alcance que envolve todo mundo naquela roda — aliados, inimigos, criaturas e até torres — numa casca de ouro parado, deixando todos intocáveis e imóveis até o eco do sino morrer.
-**Custo e limite:** Não faz distinção entre amigo e rival, nem protege contra golpes já engatados se cair um instante atrasado; errar o ponto pode salvar justamente o adversário condenado ou entregar o próprio companheiro cercado.
+## RUN-HAB-bardo-tempera-do-destino — Badalada de Âmbar Parado
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 5 · rank: SSS · campeão: Bardo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Bardo manda longe um acorde largo que banha tudo naquela roda — aliados, rivais, feras e até torres — numa casca de ouro parado. Ninguém se mexe e nada fere ninguém até o zumbido do sino morrer.
+**Custo e limite:** Não escolhe amigo de inimigo e não livra de bordoada já engatada se cair um instante atrasado. Errar a mira pode salvar o alvo condenado ou entregar cercado o próprio companheiro.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Bard#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-belveth-morte-em-lavanda — Morte em Lavanda (Bel'Veth P)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: S · campeão: Bel'Veth · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada rival abatido ou criatura grande derrubada alimenta a imperatriz com estalos lavanda que aceleram permanentemente a batida das asas-lâmina dela. Além disso, sempre que aciona qualquer técnica, os próximos golpes descem num ritmo ainda mais veloz.
-**Custo e limite:** A fome nunca descansa: sem colher abates e monstros grandes pelo campo, o passo das lâminas demora a virar vendaval; a pressa de cada técnica acaba após um par rápido de cortes e obriga novo preparo.
+## RUN-HAB-belveth-morte-em-lavanda — Compasso da Faca Faminta
+`original: sim · sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: S · campeão: Orvessa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cada rival vencido ou bicho graúdo abatido engorda a criatura com estalos violeta que aceleram sem volta o bater das asas de lâmina. De quebra, usar qualquer golpe acelera ainda mais o par de cortes seguinte.
+**Custo e limite:** A pressa só cresce se ela seguir colhendo carne grande pelo caminho; sem abate fresco, as lâminas demoram a embalar. O pico de velocidade de cada golpe dura só duas patadas e cobra novo preparo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Belveth#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-belveth-impulso-do-vazio — Impulso do Vazio (Bel'Veth Q)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: SS · campeão: Bel'Veth · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Bel'Veth rasga o chão em linha reta escolhendo uma de quatro direções diagonais, fatiando todos que atravessam o trajeto com a força inteira de suas garras.
-**Custo e limite:** Cada rumo diagonal precisa repousar por conta própria depois de usado, impedindo que ela avance ou recue sempre pelo mesmo corredor; um empurrão ou trava no meio da passada quebra o fio da fuga.
+## RUN-HAB-belveth-impulso-do-vazio — Corte em Quatro Cantos
+`original: sim · sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: SS · campeão: Orvessa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Orvessa rasga o chão reto em uma de quatro direções diagonais, abrindo talho com a força inteira das garras em quem estiver pela frente.
+**Custo e limite:** Cada rumo diagonal precisa descansar sozinho depois da arrancada, impedindo repetir o mesmo corredor para avançar e recuar. Um empurrão ou trava no meio da passada quebra toda a fuga.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Belveth#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-belveth-acima-e-abaixo — Acima e Abaixo (Bel'Veth W)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: SS · campeão: Bel'Veth · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A cauda chata bate fundo no terreno numa faixa comprida à frente, jogando os inimigos para o alto com choque e lentidão nas pernas. Se acertar um guerreiro de verdade, devolve na mesma hora o impulso na direção daquele alvo.
-**Custo e limite:** A faixa de terra levantada é estreita e falha fácil contra quem dá um passo lateral ao ver a cauda erguida; bater no vazio sem atingir rival firme não destrava nova corrida.
+## RUN-HAB-belveth-acima-e-abaixo — Marretada de Cauda Larga
+`original: sim · sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: SS · campeão: Orvessa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** A cauda larga despenca contra o tabuado numa faixa comprida à frente, atirando inimigos para o alto com tranco e peso nos joelhos. Se morder um combatente firme, libera na hora novo impulso voltado para aquele lado.
+**Custo e limite:** O risco no solo é estreito e erra fácil quem dá meio passo pro lado quando vê a cauda subir. Bater só no chão livre não devolve arrancada alguma.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Belveth#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-belveth-turbilhao-da-realeza — Turbilhão da Realeza (Bel'Veth E)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: SS · campeão: Bel'Veth · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Bel'Veth planta os pés no chão e gira uma tempestade de lâminas à volta do corpo, amortecendo pancadas de fora enquanto suga fôlego de volta a cada rasgo. Os cortes miram sempre o inimigo mais ferido lá dentro, mordendo mais fundo conforme a presa enfraquece.
-**Custo e limite:** Enquanto o redemoinho gira, ela fica imóvel no mesmo ponto à mercê de quem espera do lado de fora ou tenta interrompê-la; empurrão ou atordoamento cancela a tempestade antes da hora.
+## RUN-HAB-belveth-turbilhao-da-realeza — Moenda de Quilha Rasgada
+`original: sim · sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: SS · campeão: Orvessa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Orvessa crava os pés e gira uma roda de lâminas rente ao corpo, engolindo parte das pancadas de fora enquanto chupa fôlego a cada corte. As garras sempre buscam quem está mais sangrando lá dentro, mordendo mais duro conforme a vítima enfraquece.
+**Custo e limite:** Enquanto a moenda gira, ela não sai do quadrado e vira prato feito para quem espera na borda ou prepara golpe travador. Qualquer atordoamento ou empurrão desmonta o giro antes da hora.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Belveth#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-belveth-banquete-eterno — Banquete Eterno (Bel'Veth R)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: SSS · campeão: Bel'Veth · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sempre que cai um rival importante ou besta grande, brota coral lavanda no cadáver; ao devorar esse resto, a criatura explode a área em volta e assume sua forma gigantesca de arraia, ganhando vigor, velocidade, alcance e golpes que ferem mais fundo a cada toque seguido. Quando o coral vem de fera colossal do vazio, tropas caídas viram rêmoras famintas que avançam em enxame.
-**Custo e limite:** A transformação não começa sem coral fresco no chão para consumir, e a nova forma cobra presença na linha de frente para colher mais restos; deixar o relógio interno esgotar sem devorar nada encolhe a imperatriz de volta ao porte comum.
+## RUN-HAB-belveth-banquete-eterno — Muda do Recife Roxo
+`original: sim · sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: SSS · campeão: Orvessa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Quando tomba rival graúdo ou besta pesada, brota um coral roxo sobre os restos; engolir esse pedaço faz a área estourar e abre a forma gigantesca de arraia, com mais couro, perna, alcance e golpes que pesam mais a cada toque seguido. Se o coral vier de fera colossal, os mortos ao redor viram bichinhos famintos que avançam em bando.
+**Custo e limite:** Sem coral fresco caído não existe transformação, e manter a carcaça gigante exige se enfiar na linha da frente atrás de mais comida. Deixar a fome esgotar encolhe a criatura de volta ao porte comum.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Belveth#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-blitzcrank-barreira-de-mana — Barreira de Mana (Blitzcrank P)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · campeão: Blitzcrank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Quando a lataria de Blitzcrank recebe castigo pesado a ponto de ameaçar desmontar o chassi, os circuitos internos erguem sozinhos uma redoma azulada movida pelo que restou de mana no tanque.
-**Custo e limite:** Se a reserva de energia já estiver seca antes do susto, o escudo nasce finíssimo ou nem liga; o disparo automático também demora um longo intervalo para recarregar o acumulador interno.
+## RUN-HAB-blitzcrank-barreira-de-mana — Trava de Casco Fino
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · campeão: Blitzcrank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Quando a lataria de Blitzcrank leva porrada suficiente para ameaçar soltar as chapas, os circuitos internos erguem sozinhos uma redoma azulada alimentada pela mana que ainda sobra no tanque.
+**Custo e limite:** Com o tanque quase seco antes do susto, a casca sai fina feito papel ou nem liga. Depois de disparar uma vez, o acumulador interno pede um descanso comprido até armar de novo.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Blitzcrank#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-blitzcrank-puxao-bionico — Puxão Biônico (Blitzcrank Q)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · campeão: Blitzcrank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O autômato dispara a mão direita presa em cabo de ferro em linha reta; o primeiro infeliz que leva o abraço metálico recebe um choque seco e viaja puxado até encostar no peito de latão de Blitzcrank.
-**Custo e limite:** Qualquer caixa, soldado raso ou escudo vivo no caminho come o gancho no lugar da presa real; errar o arremesso deixa o robô parado e sem ameaça até recolher o braço e esperar novo fôlego.
+## RUN-HAB-blitzcrank-puxao-bionico — Fisgada de Cabo Curto
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · campeão: Blitzcrank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Blitzcrank cospe a mão direita amarrada num cabo grosso em linha reta. O primeiro sujeito que leva o abraço de ferro toma um choque seco e viaja rebocado até dar de cara no peito de latão.
+**Custo e limite:** Barril, escudo humano ou soldado miúdo na frente come o gancho no lugar da presa certa. Errar o tiro deixa o autômato pregado no lugar e sem perigo até recolher a corrente.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Blitzcrank#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-blitzcrank-turbo — Turbo (Blitzcrank W)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · campeão: Blitzcrank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Blitzcrank abre as válvulas de vapor ao máximo, disparando pernas e engrenagens numa arrancada rápida e socando bem mais depressa para alcançar ou abraçar quem tenta correr.
-**Custo e limite:** Assim que o jato quente acaba, o metal pesa nas juntas e o robô fica lerdo por um trecho curto; acionar o turbo sem certeza de fechar a distância facilita a perseguição dos rivais.
+## RUN-HAB-blitzcrank-turbo — Caldeira Aberta
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · campeão: Blitzcrank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Blitzcrank escancara as válvulas de vapor e bota engrenagem e perna para chiar, arrancando em corrida curta e socando bem mais depressa para encostar em quem tenta sumir.
+**Custo e limite:** Acabou o vapor, o chassi esfria pesado e o bicho anda arrastado por uns instantes. Acionar sem chance clara de fechar distância costuma virar banquete para quem persegue.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Blitzcrank#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-blitzcrank-punho-do-poder — Punho do Poder (Blitzcrank E)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: C · campeão: Blitzcrank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Os pistões do antebraço enchem de pressão até soltar fumaça; o próximo soco acerta com força redobrada e arremessa o inimigo reto para o alto, quebrando postura e dando brecha para os aliados fecharem em cima.
-**Custo e limite:** Só vale no alcance curto de um braço estendido e exige encostar direto na vítima; se ninguém puxar a presa ou ela escapulir antes do gancho, a pressão se perde esperando.
+## RUN-HAB-blitzcrank-punho-do-poder — Soco de Pistão Cheio
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: C · campeão: Blitzcrank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Os pistões do antebraço enchem de pressão até soltar fumaça pelas juntas. O próximo soco desce bruto e joga o alvo reto pro alto, quebrando a guarda para os parceiros fecharem em cima.
+**Custo e limite:** Só alcança o comprimento do braço e pede encostar na barriga da vítima. Se ninguém puxar a presa ou ela escapar antes, a pressão toda se perde esperando.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Blitzcrank#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-blitzcrank-campo-estatico — Campo Estático (Blitzcrank R)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: B · campeão: Blitzcrank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** As bobinas de Blitzcrank deixam marcas de faísca nos rivais golpeados que estalam logo depois com raio curto. Ao liberar toda a carga acumulada, uma onda elétrica varre ao redor rasgando escudos na hora, castigando quem está perto e silenciando feitiços alheios.
-**Custo e limite:** Obriga o robô a mergulhar colado no meio da troca para alcançar vários corpos; silenciar um rival não impede que ele dê meia-volta na corrida ou responda com golpes de espada.
+## RUN-HAB-blitzcrank-campo-estatico — Curto de Bobina Solta
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: B · campeão: Blitzcrank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** As bobinas de Blitzcrank deixam faíscas agarradas nos alvos batidos que estalam logo em seguida. Quando solta a carga cheia, uma onda elétrica varre a roda rasgando escudos na hora, castigando quem está colado e calando magias.
+**Custo e limite:** Obriga a enfiar a lata no miolo da pancadaria para atingir mais de um corpo. Deixar o rival mudo não impede que ele dê meia-volta na corrida ou responda com cutelo.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Blitzcrank#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-brand-labareda — Labareda (Brand P)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 1 · rank: A · campeão: Brand · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Todo feitiço de Brand deixa o inimigo ardendo devagar e devolve um gole de mana caso a vítima caia em brasa. Quando três chamas se juntam no mesmo peito, uma runa vermelha alarga no chão ao redor e explode logo depois, cozinhando todo mundo dentro da roda.
-**Custo e limite:** Precisa encadear acertos em sequência no mesmo alvo antes que o fogo antigo apague; o círculo riscado no solo avisa claramente o estouro e dá margem para rivais ágeis espalharem a fila.
+## RUN-HAB-brand-labareda — Trio de Brasas na Pele
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 1 · rank: A · campeão: Brand · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cada golpe de Brand deixa a pele da vítima ardendo devagar e devolve um gole de mana se o alvo cair em brasa. Três marcas juntadas no mesmo peito desenham um círculo vermelho no chão que estoura cozinhando todo mundo na roda.
+**Custo e limite:** É preciso emendar acertos no mesmo corpo antes da primeira fagulha apagar. O risco aceso no piso entrega o aviso claro do estouro e dá folga para gente ligeira se espalhar.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Brand#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-brand-cauterizar — Cauterizar (Brand Q)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: S · campeão: Brand · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Brand arremessa uma bola rápida de fogo reto à frente que queima o primeiro corpo acertado; se a vítima já carrega a brasa da passiva na pele, a pancada fecha as pernas e atordoa o infeliz na hora.
-**Custo e limite:** Para no primeiro soldado ou parede viva na trajetória, sem atravessar fila; em alvo seco sem fogo prévio o feitiço apenas chamusca sem segurar ninguém.
+## RUN-HAB-brand-cauterizar — Tição de Choque Seco
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: S · campeão: Brand · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Brand arremessa uma bola firme de fogo em linha reta que chamusca o primeiro sujeito tocado. Se o infeliz já carrega a brasa anterior no corpo, o choque fecha as pernas e o deixa zonzo na hora.
+**Custo e limite:** Morre no primeiro soldado ou anteparo na trajetória, sem furar fila nenhuma. Contra quem ainda está frio e seco, o feitiço só queima um pouco sem prender ninguém.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Brand#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-brand-pilar-de-chamas — Pilar de Chamas (Brand W)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: S · campeão: Brand · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ele marca um retalho de chão que, após um instante breve de fumaça e clarão, jorra uma coluna alta de labaredas. Inimigos já chamuscados pela brasa anterior sentem a queimadura morder muito mais fundo.
-**Custo e limite:** A fenda acesa antes da erupção entrega o ponto exato do ataque, deixando adversários atentos escaparem com um passo vivo; gastar sem preparo de fogo tira parte do peso do pilar.
+## RUN-HAB-brand-pilar-de-chamas — Chaminé de Piche Vivo
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: S · campeão: Brand · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** O incendiário risca um pedaço do chão e, depois de um respiro de fumaça, faz brotar uma coluna grossa de labareda. Quem já está chamuscado sente a queimadura abrir ferida bem mais feia.
+**Custo e limite:** A rachadura brilhando avisa exatamente onde o fogo vai subir, deixando rival esperto sair da roda com um salto lateral. Disparar sem brasa preparada no alvo desperdiça boa parte do peso.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Brand#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-brand-conflagracao — Conflagração (Brand E)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 3 · rank: S · campeão: Brand · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Brand estala os dedos e incendeia um inimigo escolhido sem chance de erro de mira; a labareda ainda salta para quem estiver perto, abrindo uma roda bem maior se a vítima principal já estivesse ardendo.
-**Custo e limite:** Tem alcance modesto que obriga o mago de fogo a chegar perto demais de guerreiros de carga; espalhar as chamas contra um alvo isolado sem companheiros vizinhos rende apenas um susto simples.
+## RUN-HAB-brand-conflagracao — Estalo de Pólvora Seca
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 3 · rank: S · campeão: Brand · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Brand estala os dedos e bota fogo em quem estiver na mira sem risco de errar tiro. A chama ainda pula pros vizinhos colados, varrendo uma roda bem mais larga quando a vítima principal já vinha ardendo.
+**Custo e limite:** O alcance é curto e força o conjurador a chegar perto demais de gente armada de machado. Jogar em alguém sozinho longe da turma rende apenas um susto magro.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Brand#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-brand-piroclasma — Piroclasma (Brand R)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 5 · rank: SS · campeão: Brand · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um globo furioso de magma salta de alvo em alvo entre inimigos agrupados — e chega a quicar no próprio Brand para manter a cadeia viva — castigando cada um e travando o passo de quem já carrega brasa no corpo.
-**Custo e limite:** Em duelo aberto contra uma única pessoa sem outros corpos por perto, a bola quase não acha onde quicar e perde metade da fúria; ficar longe demais do próprio fogo mata a corrente no meio.
+## RUN-HAB-brand-piroclasma — Bala de Brasa Saltadora
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 5 · rank: SS · campeão: Brand · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Uma bola furiosa de brasa líquida sai quicando de corpo em corpo no meio dos inimigos juntados — e às vezes bate até no próprio Brand para manter a cadeia viva — mordendo fundo e pesando as pernas de quem já arde.
+**Custo e limite:** Em duelo de um contra um sem ninguém perto, a bola quase não acha onde rebater e perde metade da raiva. Afastar demais da roda também mata a sequência no meio do caminho.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Brand#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-braum-golpes-concussivos — Golpes Concussivos (Braum P)
-`sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: C · campeão: Braum · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um soco de Braum ou a mordida do escudo abre a primeira rachadura de gelo no peito da presa; a partir daí, cada golpe físico de um aliado vai fechando a marca até travar a vítima inteira num estalo congelante que deixa a pele ainda sensível ao frio por um instante.
-**Custo e limite:** Sozinho o grandalhão leva mais tempo para completar a trava sem a ajuda dos braços do bando; depois de congelar uma vez, a mesma vítima aguenta um intervalo sem poder ser travada pela marca outra vez.
+## RUN-HAB-braum-golpes-concussivos — Tranca de Quatro Pancadas
+`original: sim · sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: C · campeão: Braum · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Um soco de Braum ou a quina do escudo abre a primeira fenda de gelo na presa. A partir dali, cada pancada física dos parceiros fecha mais a marca até trancar o sujeito inteiro num estalo gelado, deixando a pele ainda fria por uns momentos.
+**Custo e limite:** Sozinho o grandalhão leva mais tempo para fechar a tranca sem os braços do resto da tripulação. Depois de congelado uma vez, o mesmo alvo aguenta um bom intervalo sem poder travar de novo.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Braum#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-braum-mordida-do-inverno — Mordida do Inverno (Braum Q)
-`sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: B · campeão: Braum · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Braum finca o porta-cofre gigante na frente e dispara um carneiro de gelo em linha reta que freia com peso o primeiro inimigo acertado e já carimba a primeira fenda concussiva.
-**Custo e limite:** Não atravessa tropa nem muralha para alcançar quem fica escondido atrás da linha de frente; se errar o traço reto, o escudo só abre frio no vazio.
+## RUN-HAB-braum-mordida-do-inverno — Aríete de Porta Gelada
+`original: sim · sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: B · campeão: Braum · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Braum planta o portão de ferro diante do peito e cospe um aríete de gelo reto que freia com peso o primeiro inimigo na linha e já risca a primeira fenda da tranca.
+**Custo e limite:** Não vara tropa nem obstáculo para acertar quem se esconde na fileira de trás. Errar o risco reto só abre um sopro frio no ar livre.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Braum#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-braum-eu-te-protejo — Eu te Protejo (Braum W)
-`sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: B · campeão: Braum · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Num salto robusto e ligeiro, Braum se interpõe direto entre um aliado e o lado de onde vem o perigo, endurecendo a própria pele e a defesa do companheiro durante o aperto.
-**Custo e limite:** Precisa de um aliado ou soldado amigo por perto para ter onde pular; não serve como fuga solitária em campo vazio e às vezes leva o protetor direto para o meio de uma chuva de golpes.
+## RUN-HAB-braum-eu-te-protejo — Salto de Ombro Largo
+`original: sim · sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: B · campeão: Braum · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Num pulo pesado mas ligeiro, Braum se enfia bem entre um parceiro e o rumo do perigo, engrossando a própria pele e a guarda do companheiro enquanto o aperto dura.
+**Custo e limite:** Exige um aliado ou soldado amigo por perto para ter onde pular. Não serve de fuga sozinho em convés deserto e pode jogar o protetor direto debaixo de uma chuva de chumbo.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Braum#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-braum-inquebravel — Inquebrável (Braum E)
-`sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · campeão: Braum · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Erguendo a porta pesada de ferro numa direção escolhida, Braum engole inteira a primeira rajada que bate no escudo e amortece todas as seguintes vindas daquele lado, aparando tiros destinados aos amigos atrás dele enquanto continua caminhando rápido.
-**Custo e limite:** A blindagem só fecha um lado do corpo e não detém golpes nas costas nem o veneno de atordoamentos que ainda acertam o próprio portador; girar no ângulo errado deixa os companheiros descobertos.
+## RUN-HAB-braum-inquebravel — Biombo de Porta Travada
+`original: sim · sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · campeão: Braum · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Braum vira o portão de ferro grosso para o lado escolhido, engole inteira a primeira rajada que bate na chapa e amortece todas as seguintes vindas daquele rumo, aparando chumbo feito para os parceiros atrás enquanto segue andando firme.
+**Custo e limite:** A blindagem cobre só um flanco e não barra golpe pelas costas nem tira o efeito de venenos e atordoamentos que atravessam para o dono. Virar o escudo no ângulo torto deixa a tripulação descoberta.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Braum#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-braum-fissura-glacial — Fissura Glacial (Braum R)
-`sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: A · campeão: Braum · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Braum bate a base do escudo contra o chão rasgando uma fenda comprida de gelo que arremessa inimigos para o alto — mais forte em quem está perto dele — e deixa uma trilha serrilhada que desacelera qualquer invasor que tente cruzar.
-**Custo e limite:** O avanço da rachadura tem um tempo visível que deixa gente ligeira escapar para os cantos; jogar a fissura num beco sem aliados atrás para aproveitar a trava desperdiça o empurrão inteiro.
+## RUN-HAB-braum-fissura-glacial — Vala de Gelo Rachado
+`original: sim · sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: A · campeão: Braum · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Braum bate a base do portão contra o convés ou estrada e rasga uma vala comprida de gelo. O choque joga inimigos para o alto — mais forte em quem está colado no começo — e deixa o piso serrilhado travando a passada de quem tenta cruzar.
+**Custo e limite:** A rachadura avança num tempo visível que deixa gente esperta pular para os lados. Abrir a fenda em beco fechado sem parceiros atrás para aproveitar a trava desperdiça o empurrão.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Braum#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-briar-maldicao-carmesim — Maldição Carmesim (Briar P)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: C · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Briar não fecha cortes em descanso parado: em troca, suas dentadas e golpes abrem sangramentos que drenam o inimigo e devolvem vitalidade à própria fera, além de fazer qualquer cura render ainda mais quando o corpo dela está castigado.
-**Custo e limite:** Longe da briga ela não recupera nada sozinha e sofre mais ao apanhar sem alvo para morder; quem consegue segurar distância e impedir o contato seca a vampira sem deixá-la se alimentar.
+## RUN-HAB-briar-maldicao-carmesim — Gula de Ferida Aberta
+`original: sim · sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: C · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Briar não fecha arranhão descansando de braço cruzado. Em troca, seus cortes e dentadas abrem sangramento que morde o rival e puxa fôlego de volta para o corpo, além de fazer qualquer alívio render mais fundo quanto mais castigada ela está.
+**Custo e limite:** Longe da briga ela não recompõe nada sozinha e sofre pesado quando apanha sem ter carne perto para morder. Quem mantém distância e nega o contato seca a criatura sem deixá-la se alimentar.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Briar#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-briar-vertigem — Vertigem (Briar Q)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: B · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ela salta direto em cima de um inimigo com cabeçada rápida que atordoa e racha a armadura física da vítima, redirecionando imediatamente a sede do frenesi para aquele alvo novo — ou até usando um aliado como apoio para mudar de direção.
-**Custo e limite:** O pulo alcança curta distância e não garante fuga livre se não houver companheiro atrás para servir de trampolim; bater em alvo imune a trava entrega Briar colada num risco desnecessário.
+## RUN-HAB-briar-vertigem — Testada de Choque Curto
+`original: sim · sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: B · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ela pula em cima de um alvo com cabeçada seca que atordoa e trinca a defesa física, virando na hora a fúria do corpo inteiro para aquela presa nova — ou usando até um parceiro como apoio para saltar fora de aperto.
+**Custo e limite:** O salto é curto e não salva de cerco se não houver companheiro atrás servindo de degrau. Jogar a cabeça contra alvo que não trava entrega Briar colada num risco sem retorno.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Briar#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-briar-frenesi-sanguinario-ataque-faminto — Frenesi Sanguinário/Ataque Faminto (Briar W)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: B · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Briar quebra a trava do pelourinho num salto voraz e cai em frenesi cego, correndo e golpeando mais rápido contra o rival mais próximo em área; no meio da fome, pode cravar uma mordida faminta que rasga mais fundo carne já ferida e cura o próprio corpo com o sangue arrancado.
-**Custo e limite:** Enquanto a fúria dura ela perde o leme e persegue sem parar até o alvo morrer ou o surto acabar, entrando fácil em emboscadas e torres inimigas; perder a mordida faminta cedo demais deixa a vampira sem fôlego na volta.
+## RUN-HAB-briar-frenesi-sanguinario-ataque-faminto — Quebra de Gargalheira
+`original: sim · sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: B · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Briar arrebenta a trava dos ombros num bote ansioso e cai em correria cega, batendo cada vez mais ligeiro no inimigo mais perto. No auge da fome, engata uma mordida funda que castiga mais feio carne já aberta e enche o próprio peito com o vigor arrancado.
+**Custo e limite:** Enquanto o surto corre ela larga o leme e persegue sem dó até a presa cair ou a fúria passar, invadindo fácil emboscadas e torres inimigas. Gastar a mordida cedo demais deixa a volta sem alívio.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Briar#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-briar-grito-arrepiante — Grito Arrepiante (Briar E)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: B · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Briar puxa as amarras de volta quebrando o frenesi na mesma hora, fecha a guarda aguentando bem menos pancada e bebe fôlego enquanto segura o berro. Ao soltar o grito, empurra todos os inimigos à frente, pesa o passo deles e esmaga contra paredes quem for jogado na pedra.
-**Custo e limite:** Fica parada no mesmo ponto durante o preparo do uivo, incapaz de perseguir quem corre para o lado de fora do cone; se ninguém bater na parede, o choque apenas afasta e atrasa sem prender.
+## RUN-HAB-briar-grito-arrepiante — Berro de Freio Seco
+`original: sim · sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: B · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Briar puxa as correntes no peito cortando o surto na mesma hora, fecha a guarda para segurar boa parte das pancadas e respira fôlego enquanto segura o grito. Ao soltar o berro, empurra todo mundo na frente, pesa as botas e amassa contra a parede quem bater na pedra.
+**Custo e limite:** Ela fica pregada no mesmo ladrilho enquanto enche o pulmão, sem poder seguir quem sai pela borda do leque. Se ninguém encontrar muro atrás, o empurrão apenas afasta e atrapalha sem prender.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Briar#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-briar-morte-certa — Morte Certa (Briar R)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: A · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ela chuta o cristal rubro do próprio pelourinho rasgando uma distância enorme em linha reta; ao cravar num guerreiro inimigo, espalha pavor nos curiosos ao redor e voa direto até a vítima marcada, entrando num frenesi blindado que fortalece couro, corrida e sede até o desfecho.
-**Custo e limite:** O projétil viaja reto anunciando a chegada com som agudo e passa direto se a mira errar o alvo; acertar a linha de trás inimiga no lugar errado joga Briar sozinha no meio do bando inteiro sem saída fácil.
+## RUN-HAB-briar-morte-certa — Arremesso de Rubi Vivo
+`original: sim · sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: A · campeão: Briar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ela chuta a pedra vermelha do próprio grilhão rasgando uma distância enorme em linha reta. Quando crava num combatente inimigo, espalha pânico nos vizinhos e voa direto até a vítima marcada, caindo em surto blindado que reforça couro, corrida e apetite até o fim.
+**Custo e limite:** A pedra assobia alto anunciando a linha reta e se perde se a mira raspar fora. Acertar o fundo da formação inimiga no momento torto despeja Briar sozinha no meio do bando inteiro.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Briar#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-caitlyn-bem-na-mira — Bem na Mira (Caitlyn P)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: D · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Caitlyn conta cada disparo do rifle e, ao completar a sequência ou ver um alvo preso em armadilha ou rede, alinha a luneta para soltar uma bala cirúrgica que dobra o impacto em ponto exposto. Atirar escondida em matagal ou atrás de parapeito encurta o ajuste do olho.
-**Custo e limite:** Exige ritmo firme de disparos e linha de visão limpa; fumaça densa, troca corpo a corpo ou um empurrão no cano quebram a conta da mira e obrigam a xerife a recomeçar do zero.
+## RUN-HAB-caitlyn-bem-na-mira — Bala de Conta Fechada
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: D · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Caitlyn conta cada estampido do fuzil e, ao fechar a conta ou enxergar alguém preso em ratoeira ou rede, acerta o olho na luneta para soltar bala certeira que dobra o estrago num ponto aberto. Atirar abaixada em matagal ou atrás de parapeito encurta a contagem.
+**Custo e limite:** Pede cadência limpa e visão aberta do alvo. Fumaça grossa, briga de faca colada ou um tranco no cano zeram a conta inteira e obrigam a recomeçar do primeiro tiro.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Caitlyn#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-caitlyn-pacificadora-de-piltover — Pacificadora de Piltover (Caitlyn Q)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Apoia a coronha firme no ombro, engatilha o cartucho largo e dispara um projétil perfurante em linha reta que se abre em lâminas de ar após acertar o primeiro obstáculo, varrendo uma fila inteira. Alvos detidos por armadilha ou rede levam o impacto cheio mesmo atrás de outros corpos.
-**Custo e limite:** O recuo bruto pede travar os pés durante o preparo, entregando a linha de tiro para quem corre pelos flancos; fora de armadilha, o estrago afina assim que o projétil atravessa o primeiro alvo.
+## RUN-HAB-caitlyn-pacificadora-de-piltover — Tiro de Espoleta Larga
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Apoia firme a coronha no ombro, engatilha cartucho largo e dispara bala perfurante reta que se abre em abas de ar depois do primeiro impacto, varrendo a fila atrás. Quem está detido em ratoeira ou rede leva o peso cheio mesmo atrás de outros corpos.
+**Custo e limite:** O tranco pesado exige plantar as botas no preparo e entrega a linha de mira a quem corre pelos flancos. Fora de armadilha, o ferimento afina assim que a bala atravessa o primeiro sujeito.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Caitlyn#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-caitlyn-armadilha-mecanica-yordle — Armadilha Mecânica Yordle (Caitlyn W)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Crava no piso uma armadilha de mandíbulas de latão com um bolinho por isca que fecha num estalo metálico sobre a perna de quem pisar. O alvo fica imobilizado no lugar e exposto mesmo em beco escuro, abrindo janela imediata para um tiro de luneta de longa distância.
-**Custo e limite:** A mola demora um instante para armar depois de lançada e o brilho da isca trai o disfarce para quem repara no chão; o cinto carrega poucas peças por vez e não trava quem salta por cima.
+## RUN-HAB-caitlyn-armadilha-mecanica-yordle — Ratoeira de Bolinho Doce
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Crava no tabuado ou calçamento uma ratoeira de mandíbulas de latão com bolinho doce por isca que fecha com estalo seco na canela de quem pisa. A vítima fica presa no chão e bem visível mesmo em beco escuro, abrindo tiro certeiro de longa distância.
+**Custo e limite:** A mola pede um respiro curto depois de armada e o doce entrega o truque a quem olha por onde anda. O cinto leva poucas peças de uma vez e não segura quem salta por cima.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Caitlyn#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-caitlyn-rede-calibre-90 — Rede Calibre 90 (Caitlyn E)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: C · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara uma rede pesada com ganchos que prende e arrasta o passo do perseguidor à frente, enquanto o tranco seco da espingarda joga Caitlyn para trás. O recuo cria espaço na hora e ainda engatilha a próxima mira precisa contra quem ficou enroscado nos cabos.
-**Custo e limite:** A malha alcança curta distância e engancha no primeiro mastro, caixa ou muro no caminho; disparar de costas para beirada de cais ou beco estreito arrisca jogar a xerife contra a parede ou na água.
+## RUN-HAB-caitlyn-rede-calibre-90 — Malha de Recuo Seco
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: C · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Atira uma malha grossa com ganchos que amarra e atrasa o perseguidor à frente, enquanto o coice seco da arma joga Caitlyn para trás. O salto cria distância na hora e já deixa armada a bala certeira contra quem ficou embolado nos cabos.
+**Custo e limite:** A corda alcança pouco e engata no primeiro mastro, caixote ou paredão no meio da rota. Puxar o gatilho de costas para beirada de píer arrisca arremessar a atiradora na pedra ou direto na água.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Caitlyn#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-caitlyn-as-na-manga — Ás na Manga (Caitlyn R)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: B · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dobra o joelho, acopla a luneta reforçada e trava um risco luminoso no peito do alvo escolhido, acompanhando sua fuga por telhados e canais até soltar um tiro único e veloz que rasga o ar reto até o alvo.
-**Custo e limite:** Obriga a atiradora a permanecer parada durante todo o travamento e anuncia o alvo com um feixe visível; qualquer aliado mais robusto que entre na linha de tiro intercepta a bala antes dela.
+## RUN-HAB-caitlyn-as-na-manga — Fio de Chumbo Riscado
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: B · campeão: Caitlyn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Abaixa o joelho, encaixa a luneta reforçada e risca um fio claro no peito da presa escolhida, acompanhando sua fuga por telhado e beco até despejar um único tiro ligeiro que rasga reto até o alvo.
+**Custo e limite:** Exige ficar imóvel durante todo o ajuste e denuncia quem vai apanhar com um raio bem visível. Qualquer parceiro parrudo do alvo que pule na frente segura a bala no próprio peito.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Caitlyn#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-camille-defesa-adaptativa — Defesa Adaptativa (Camille P)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: B · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ao chutar um oponente com as pernas de lâmina, o núcleo Hextec no peito de Camille lê a forma como o rival ataca e levanta uma carapaça translúcida feita para aparar impacto bruto ou descarga arcana, conforme o perigo dominante.
-**Custo e limite:** A blindagem segura apenas um tipo de ameaça por vez e pede folga antes de recalibrar as válvulas; se dois adversários de estilos opostos acertam juntos, o flanco descoberto sente o estrago inteiro.
+## RUN-HAB-camille-defesa-adaptativa — Blindagem de Um Lado
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: B · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ao chutar um adversário com as pernas de lâmina, o núcleo no peito de Camille lê o jeito como o rival bate e levanta uma casca fina voltada contra pancada seca ou descarga arcana, conforme o perigo maior.
+**Custo e limite:** A blindagem segura só um tipo de golpe por vez e pede folga até reajustar as válvulas. Quando dois inimigos de estilos opostos acertam juntos, o lado descoberto paga a conta cheia.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Camille#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-camille-protocolo-de-precisao — Protocolo de Precisão (Camille Q)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: A · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aplica um corte seco com a lâmina da perna que acelera sua passada e prepara um segundo chute; se aguardar o núcleo das juntas chiar num tom agudo antes do golpe final, a lâmina desce com precisão cirúrgica e atravessa placas reforçadas.
-**Custo e limite:** Exige frieza de ritmo e alcance de contato; apressar o segundo golpe perde o corte perfurante, e quem afasta Camille com empurrão ou corrente desperdiça o carregamento inteiro da perna.
+## RUN-HAB-camille-protocolo-de-precisao — Tesoura de Dois Tempos
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: A · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Aplica corte limpo com a lâmina da perna que apressa a passada e prepara um segundo chute. Se esperar as juntas chiarem alto antes da volta, a lâmina desce certeira e vara placa reforçada como manteiga.
+**Custo e limite:** Cobra sangue-frio no compasso e contato curto. Apressar o segundo chute desperdiça o corte perfurante, e quem afasta Camille no empurrão ou corrente joga fora o carregamento inteiro.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Camille#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-camille-varredura-tatica — Varredura Tática (Camille W)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: A · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre a perna metálica num arco largo à frente que corta o ar em leque; quem cai na faixa externa leva um rasgo fundo, perde firmeza nos joelhos e cede vitalidade que o circuito suga de volta para fechar feridas na carne de Camille.
-**Custo e limite:** Durante a varredura ela não engata outro golpe e a parte interna do arco mal arranha; lutadores atentos colam no tronco da agente para anular o corte fundo e barrar a recuperação.
+## RUN-HAB-camille-varredura-tatica — Meia-Lua de Borda Viva
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: A · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Abre a perna de aço num leque largo que varre o ar à frente. Quem fica na faixa de fora leva rasgo fundo, perde firmeza nos joelhos e ainda cede vigor que o circuito puxa de volta para fechar feridas em Camille.
+**Custo e limite:** Enquanto gira a perna não engata outro ataque, e a parte de dentro do arco mal belisca. Duelista esperto cola no tronco dela para fugir do corte fundo e cortar a recuperação.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Camille#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-camille-disparo-de-gancho — Disparo de Gancho (Camille E)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: A · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Arremessa cabos de aço dos quadris contra parede, coluna ou mastro e puxa o próprio corpo até o alto; dali salta em linha reta contra o inimigo, derrubando e atordoando no choque enquanto as pernas aceleram os chutes seguintes.
-**Custo e limite:** Depende de ancoragem firme por perto, perdendo serventia em praia rasa ou convés vazio; a trajetória reta do salto avisa onde ela vai cair e expõe o peito a bloqueios no meio do ar.
+## RUN-HAB-camille-disparo-de-gancho — Pêndulo de Estai Firme
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: A · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Dispara cabos de aço dos quadris contra parede, coluna ou mastro e puxa o corpo até lá; dali salta reto no rival, derrubando e deixando zonzo no choque enquanto as pernas apressam os chutes seguintes.
+**Custo e limite:** Depende de ponto firme para ancorar, perdendo graça em praia aberta ou convés liso. A linha reta do pulo avisa onde ela cai e expõe o peito a bloqueios no ar.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Camille#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-camille-ultimato-hextec — Ultimato Hextec (Camille R)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: S · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Salta por cima do alvo selecionado, empurra os demais para fora com uma onda de pressão e fecha no chão uma jaula poligonal de luz Hextec intransponível, dentro da qual cada corte das pernas pesa ainda mais contra o prisioneiro.
-**Custo e limite:** A gaiola também prende Camille àquela arena e se desfaz no instante em que ela cruza a linha; isolar o rival errado no meio de reforços transforma o cerco particular em emboscada.
+## RUN-HAB-camille-ultimato-hextec — Ringue de Arame Claro
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: S · campeão: Camille · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Salta sobre o inimigo escolhido, joga os outros longe com um tranco de ar e fecha no chão uma gaiola poligonal de arame claro que ninguém atravessa. Dentro dela, cada corte de Camille pesa ainda mais contra o prisioneiro.
+**Custo e limite:** A cerca prende a própria dona também e desmonta na hora se ela cruzar o risco. Isolar o sujeito errado no meio de reforço vira a armadilha contra quem abriu a jaula.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Camille#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-cassiopeia-graca-serpentina — Graça Serpentina (Cassiopeia P)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 1 · rank: C · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A cauda longa e escamosa desliza pelo chão sem tropeço nem peso de perna humana, ganhando velocidade a cada vez que Cassiopeia afina o controle sobre o próprio veneno. Como o corpo termina em anéis de serpente, bota alguma encaixa ou serve nela.
-**Custo e limite:** A ausência de pés impede usar calçados encantados e a fricção das escamas denuncia o rastro em pedra seca ou madeira oca; degraus íngremes e cordas verticais atrasam sua subida.
+## RUN-HAB-cassiopeia-graca-serpentina — Rastro de Escama Solta
+`original: sim · sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 1 · rank: C · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** A cauda comprida de escama corre pelo piso sem tropeço nem peso de perna humana, ficando mais veloz conforme Cassiopeia domina o próprio veneno. Como o corpo acaba em anéis, bota alguma serve nela.
+**Custo e limite:** Sem pés não dá para calçar peça encantada, e o atrito das escamas entrega o caminho em pedra seca ou madeira oca. Escada íngreme e cabo vertical atrasam bastante a subida.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Cassiopeia#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-cassiopeia-explosao-venenosa — Explosão Venenosa (Cassiopeia Q)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 2 · rank: B · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Faz brotar sob os pés do oponente uma golfada de vapor verde-ácido que arde na pele e deixa um rastro tóxico no sangue; ao sentir a peçonha pegar, Cassiopeia desliza com pressa redobrada para circular o alvo ou recuar.
-**Custo e limite:** O borbulhar no piso avisa por um instante antes da nuvem subir, permitindo que quem tenha reflexo curto escape da área; errar o jato também corta o embalo da fuga.
+## RUN-HAB-cassiopeia-explosao-venenosa — Bolha de Peçonha Quente
+`original: sim · sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 2 · rank: B · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Faz borbulhar sob as botas do rival uma baforada verde-ácida que arde na pele e deixa veneno correndo no sangue. Sentindo o veneno pegar, Cassiopeia escorrega bem mais depressa para rodar a presa ou recuar.
+**Custo e limite:** O chiado no chão denuncia um respiro antes de a bolha subir, dando margem para gente de reflexo curto saltar fora. Errar a poça também corta o embalo da corrida.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Cassiopeia#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-cassiopeia-miasma — Miasma (Cassiopeia W)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 2 · rank: B · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cospe uma faixa curva de névoa venenosa que se gruda no calçamento, sufoca pulmões, pesa os tornozelos e impede o inimigo de arrancar, saltar ou atravessar o espaço com manobras bruscas enquanto pisar no lodo verde.
-**Custo e limite:** A gosma exige distância mínima para se espalhar e deixa uma folga segura bem junto à cauda da nobre; rajada forte de vento no cais rasga a névoa e encurta sua duração.
+## RUN-HAB-cassiopeia-miasma — Poça de Bafo Verde
+`original: sim · sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 2 · rank: B · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cospe uma faixa curva de vapor verde que gruda no chão, aperta o peito, pesa os tornozelos e impede o inimigo de arrancar, saltar ou atravessar o espaço com manobra brusca enquanto pisar na poça.
+**Custo e limite:** O lodo precisa de distância mínima para espalhar e deixa uma folga segura bem junto à cauda. Ventania forte no cais rasga a névoa e encurta depressa a duração.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Cassiopeia#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-cassiopeia-presas-duplas — Presas Duplas (Cassiopeia E)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 3 · rank: B · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara em cadência rápida presas espectrais esverdeadas direto no peito do alvo; quando a vítima já arde em veneno, cada cravada rasga bem mais fundo e drena vigor de volta para sustentar a serpente.
-**Custo e limite:** Queima mana num ritmo feroz se for disparada contra corpos limpos de veneno, além de exigir linha de visão curta e contínua sem escudos ou paredes aparando as presas no trajeto.
+## RUN-HAB-cassiopeia-presas-duplas — Bote de Dente Fino
+`original: sim · sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 3 · rank: B · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Dispara em cadência apertada presas claras esverdeadas direto no peito da presa. Se a vítima já arde em veneno, cada cravada rasga bem mais fundo e puxa fôlego de volta para sustentar a serpente.
+**Custo e limite:** Bebe mana sem dó se disparada contra quem está limpo de veneno. Pede ainda linha de visão curta e seguida, sem escudo ou parede aparando o caminho.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Cassiopeia#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-cassiopeia-olhar-petrificador — Olhar Petrificador (Cassiopeia R)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 5 · rank: A · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Escancara a mandíbula e solta um clarão dourado das pupilas em leque largo; quem encara o olhar de frente vira estátua de pedra fria por instantes sufocantes, enquanto quem desvia o rosto apenas trava os músculos e perde o passo.
-**Custo e limite:** O sibilo agudo que precede a luz entrega a deixa certa para o oponente girar os calcanhares; pegar só as costas de um guerreiro desperta apenas lentidão curta e gasta o trunfo da noxiana.
+## RUN-HAB-cassiopeia-olhar-petrificador — Candeia de Pedra Fria
+`original: sim · sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 5 · rank: A · campeão: Cassiopeia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Escancara a boca e joga um clarão dourado das pupilas em leque largo. Quem encara de frente vira pedra fria por instantes sufocantes; quem vira o rosto apenas endurece os músculos e perde o passo.
+**Custo e limite:** O chiado seco antes da luz entrega a hora certa de virar as costas. Pegar só a nuca do inimigo rende lentidão curta e desperdiça o maior trunfo da serpente.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Cassiopeia#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-chogath-carnivoro — Carnívoro (Cho'Gath P)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: S · campeão: Cho'Gath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sempre que abate e devora uma criatura, recruta ou fera menor pelo caminho, a carapaça de Cho'Gath aproveita a carne fresca e o calor roubado para soldar fendas nas placas e renovar o fôlego corrompido.
-**Custo e limite:** Sem vítimas abatidas por perto para alimentar a bocarra, a recomposição cessa por completo; cercado por oponentes disciplinados que recuam feridos sem cair, o monstro sangra em aberto.
+## RUN-HAB-chogath-carnivoro — Remendo de Carne Fresca
+`original: sim · sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: S · campeão: Bulgor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cada vez que derruba e engole uma criatura, recruta ou bicho menor, a carapaça de Bulgor aproveita a carne fresca e o calor roubado para fechar rachaduras nas placas e recuperar o fôlego.
+**Custo e limite:** Sem presa abatida por perto para encher a boca, o remendo para na hora. Diante de gente cuidadosa que recua ferida sem tombar, o monstro sangra em aberto.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Chogath#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-chogath-ruptura — Ruptura (Cho'Gath Q)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: SS · campeão: Cho'Gath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pateia o terreno e faz o chão rachar em anel antes de cuspirem espinhos negros e arroxeados do subsolo, lançando inimigos pelo ar e deixando as pernas pesadas e arrastadas quando caem de volta.
-**Custo e limite:** A poeira fina e o tremor violeta sob as botas avisam onde os espinhos vão brotar; quem mantém olho vivo no piso dá um passo fora da roda e evita o arremesso.
+## RUN-HAB-chogath-ruptura — Broto de Espinho Torto
+`original: sim · sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: SS · campeão: Bulgor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Bate as patas no chão e racha o piso em roda antes de fazer brotar espinhos grossos e roxos do subsolo, atirando inimigos para o alto e deixando as botas pesadas quando caem.
+**Custo e limite:** A poeira fina e o tremor violeta debaixo dos pés anunciam onde as pontas vão subir. Quem vigia o terreno dá um passo fora da roda e foge do tranco.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Chogath#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-chogath-grito-selvagem — Grito Selvagem (Cho'Gath W)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: SS · campeão: Cho'Gath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Estufa a carapaça e solta um rugido áspero e abafado em leque aberto que sacode o ar, rasga os ouvidos e emudece conjurações e ordens faladas de quem está logo à frente por um instante.
-**Custo e limite:** O predador precisa plantar as patas no lugar para encher o peito e urrar reto; quem se esgueira pelas costas escapa do cone curto e ainda encontra o flanco parado.
+## RUN-HAB-chogath-grito-selvagem — Trombeta de Fome Rouca
+`original: sim · sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: SS · campeão: Bulgor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Estufa o peito e solta um berro grosso e rouco em leque aberto que chacoalha o ar, castiga os ouvidos e emudece conjurações e ordens gritadas de quem estava à frente.
+**Custo e limite:** O predador tem de cravar as patas para encher o fôlego e berrar reto. Quem roda pelas costas foge do cone curto e pega o flanco parado.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Chogath#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-chogath-espinhos-vorpais — Espinhos Vorpais (Cho'Gath E)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: SS · campeão: Cho'Gath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada patada arranca das costas uma fileira de espinhos serrilhados que rasgam o ar em linha e cortam todos os corpos enfileirados atrás do alvo principal, pesando a marcha dos feridos com força maior conforme o corpo cresce.
-**Custo e limite:** As placas expelem apenas poucos disparos seguidos antes de precisarem recompor a fileira óssea; fora do alcance curto das garras o golpe perde sentido e deixa a criatura tentando encurtar terreno.
+## RUN-HAB-chogath-espinhos-vorpais — Cerca de Ponta Óssea
+`original: sim · sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: SS · campeão: Bulgor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cada patada faz saltar do lombo uma fila de espinhos serrilhados que riscam o ar em linha reta, cortando todos que vêm atrás do alvo da frente e pesando a passada dos feridos cada vez mais conforme o bicho engorda.
+**Custo e limite:** As placas expelem só poucos disparos antes de precisarem refazer a fileira de osso. Fora do alcance curto das garras, o truque não pega ninguém e obriga a fera a fechar terreno na marra.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Chogath#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-chogath-banquete — Banquete (Cho'Gath R)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: SSS · campeão: Cho'Gath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Avança a mandíbula escancarada para tragar um rival enfraquecido ou qualquer bicho menor num bote que atravessa escudos e armaduras sem piedade; cada refeição aumenta a altura, o peso e a espessura das placas quitinosas.
-**Custo e limite:** A mordida exige distância colada ao focinho, forçando o gigante a alcançar presas ágeis; além disso, quanto maior fica a massa do monstro, mais fácil é acertá-lo e mais difícil passar por becos e conveses.
+## RUN-HAB-chogath-banquete — Engolida de Casco Cheio
+`original: sim · sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: SSS · campeão: Bulgor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Avança a bocarra aberta para engolir de uma vez um rival por um fio ou qualquer bicho menor, passando por cima de escudo e placa sem cerimônia. Cada refeição aumenta altura, peso e grossura da casca.
+**Custo e limite:** A mordida cobra distância colada no focinho, forçando o gigante a alcançar gente ligeira. E quanto maior a carcaça fica, mais fácil vira acertá-la e mais apertado fica passar em beco ou convés.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Chogath#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-corki-municao-hextec — Munição Hextec (Corki P)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: E · campeão: Corki · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Corki abastece o girocóptero com cartuchos duplos que misturam chumbo quente e faísca Hextec, fazendo cada rajada comum morder couro grosso e placas arcanas com a mesma facilidade barulhenta.
-**Custo e limite:** A mistura cara pede manutenção miúda nos injetores sempre que a aeronave pousa; borrifos de água salgada na fiação elétrica fazem o motor engasgar e cospem disparos sem força.
+## RUN-HAB-corki-municao-hextec — Chumbo de Faísca Dupla
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: E · campeão: Corki · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Corki carrega o aparelho voador com cartuchos duplos que juntam chumbo quente e faísca elétrica, fazendo cada rajada comum furar couro grosso e chapa encantada com o mesmo barulho feio.
+**Custo e limite:** A mistura sai cara e pede ajuste de graxa nos bicos sempre que a nave toca terra. Maresia salgada na fiação faz o motor engasgar e cospe bala sem força.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Corki#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-corki-bomba-de-fosforo — Bomba de Fósforo (Corki Q)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: D · campeão: Corki · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Lança do cockpit um obus gorducho que estoura numa nuvem clara de fósforo branco e fogo químico, queimando quem fica no ponto atingido e denunciando figuras escondidas na fumaça ou na sombra por alguns instantes.
-**Custo e limite:** O arco alto do disparo corta o céu devagar e desenha sombra larga antes da queda, dando tempo para combatentes rápidos saírem da área antes do estouro acender tudo.
+## RUN-HAB-corki-bomba-de-fosforo — Fogueira de Lata Branca
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: D · campeão: Corki · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Despeja da cabine um barrilzinho gorducho que estoura numa nuvem alva de pó quente e clarão químico, queimando quem fica no miolo e entregando quem se esconde na fumaça ou na sombra por uns instantes.
+**Custo e limite:** O arco alto viaja devagar e desenha sombra larga no chão antes de cair, dando tempo de sobra para gente esperta pular fora antes do estouro acender.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Corki#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-corki-valquiria — Valquíria (Corki W)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: D · campeão: Corki · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Puxa o acelerador até o batente e rasga o espaço em voo rasante, deixando pelo caminho uma trilha de fogo alaranjado que lambe tábuas e calçamento e queima quem ousa seguir na esteira da aeronave.
-**Custo e limite:** Bebe combustível com vontade e trava o aparelho numa reta rígida durante toda a arrancada; rajadas laterais ou cabos de mastro altos demais ameaçam virar a hélice na descida.
+## RUN-HAB-corki-valquiria — Rasante de Esteira Quente
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: D · campeão: Corki · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Empurra a alavanca até o talo e risca o ar em rasante baixo, largando na esteira uma faixa de fogo alaranjado que lambe tábuas e pedra e tosta quem ousa correr atrás.
+**Custo e limite:** Bebe óleo com sede e prende a nave numa reta dura durante o rasante inteiro. Vento de través ou cabo de mastro alto demais ameaça virar a hélice na baixada.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Corki#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-corki-metralhadora — Metralhadora (Corki E)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: D · campeão: Corki · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aciona o cano giratório sob o nariz do girocóptero, despejando um leque contínuo de balas quentes que martelam escudos, arrancam rebites de armadura e lascam pedra enquanto o piloto mantém o bico apontado.
-**Custo e limite:** Só varre o cone exato onde o nariz aponta, obrigando Corki a encarar o perigo de frente; o aquecimento contínuo obriga pausas regulares para não fundir o tambor da cinta.
+## RUN-HAB-corki-metralhadora — Catraca de Bico Quente
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: D · campeão: Corki · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Liga o tambor giratório sob o nariz do aparelho, cuspindo um leque seguido de chumbo quente que martela escudo, arranca rebite de couraça e lasca pedra enquanto o bico segue apontado.
+**Custo e limite:** Só varre o cone bem diante da frente, forçando Corki a encarar o risco de peito aberto. Calor acumulado obriga pausa regular para não derreter o cano.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Corki#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-corki-barragem-de-misseis — Barragem de Mísseis (Corki R)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: C · campeão: Corki · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cospe da barriga do avião foguetes compridos que explodem em pequeno clarão ao primeiro esbarrão; após uma sequência de tiros comuns, o trilho prepara um foguete graúdo de ponta vermelha com alcance e estampido bem maiores.
-**Custo e limite:** O compartimento sob as asas comporta poucas ogivas armadas por vez e qualquer muro ou escudo erguido na frente estoura o foguete antes da hora, jogando fora o tiro mais pesado.
+## RUN-HAB-corki-barragem-de-misseis — Roquete de Ponta Rubra
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: C · campeão: Corki · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Solta por baixo da fuselagem roquetes finos que estouram num pequeno clarão no primeiro esbarrão. Passada uma leva de disparos comuns, o trilho arma um roquete gordo de ponta vermelha que alcança mais longe e abre estouro bem maior.
+**Custo e limite:** O suporte sob as asas carrega poucas peças prontas de cada vez. Qualquer muro ou escudo enfiado na frente estoura o roquete antes da hora e joga fora a peça mais pesada.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Corki#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-darius-hemorragia — Hemorragia (Darius P)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: B · campeão: Darius · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada golpe do machado abre talhos fundos que continuam sangrando mesmo quando o rival recua para respirar. Ao acumular cortes seguidos no mesmo corpo ou derrubá-lo com a execução final, a fúria da Legião sobe pelos braços de Darius, engrossando cada batida e espalhando o sangramento a qualquer vizinho.
-**Custo e limite:** Exige troca longa e colada ao alvo para empilhar feridas até o limite; duelistas que batem e saem fora de alcance esfriam o embalo antes da lâmina aquecer de verdade.
+## RUN-HAB-darius-hemorragia — Goteira de Ferro Quente
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: B · campeão: Darius · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cada descida do machado abre talho fundo que segue pingando sangue mesmo quando a vítima recua para tomar ar. Ao juntar cortes seguidos no mesmo corpo ou derrubá-lo no golpe de cima, a fervura sobe pelos braços de Darius, engrossando cada batida e espalhando o sangramento a qualquer vizinho.
+**Custo e limite:** Cobra briga comprida e colada para empilhar corte até o topo. Esgrimista que belisca e sai de alcance esfria o braço antes de o aço pegar calor de verdade.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Darius#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-darius-dizimar — Dizimar (Darius Q)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: A · campeão: Darius · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Gira o machado pesado num arco redondo ao redor da cintura, rasgando com a ponta larga todos os corpos na borda externa; cada alvo atingido pelo aço abre sangramento novo e devolve fôlego vigoroso ao ombro do general.
-**Custo e limite:** Enquanto prepara o giro o corpo entrega a abertura clara; quem dá um passo à frente e cola no cabo de madeira leva apenas pancada seca, sem sangramento nem fôlego recuperado.
+## RUN-HAB-darius-dizimar — Roda de Fio Aberto
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: A · campeão: Darius · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Roda o machado pesado num círculo completo pela altura da cintura, rasgando com a ponta larga todos os corpos na borda de fora. Cada alvo pego pelo fio ganha sangramento fresco e devolve bom fôlego ao ombro do guerreiro.
+**Custo e limite:** O preparo do giro abre a guarda para todo mundo ver. Quem avança um passo e cola no cabo de madeira leva só porrada seca, sem sangramento nem fôlego de volta.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Darius#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-darius-ataque-mutilador — Ataque Mutilador (Darius W)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: A · campeão: Darius · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abaixa a lâmina num golpe curto e brutal focado nos tendões e coxas do inimigo, abrindo corte extra e travando a passada por um respiro; se o golpe abate uma presa enfraquecida, o braço volta livre para repetir a batida.
-**Custo e limite:** Funciona apenas na distância do punho e anuncia a intenção quando o ombro esquerdo desce antes da pancada; escudos baixos firmes ou recuo seco deixam o machado varrer o vazio.
+## RUN-HAB-darius-ataque-mutilador — Talho de Jarrete Seco
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: A · campeão: Darius · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Desce o ferro num corte curto e ruim mirando coxa e tendão, rasgando carne e travando a corrida por um fôlego. Se o golpe apaga uma presa já por um fio, o braço volta livre para repetir a pancada.
+**Custo e limite:** Só vale na largura de um braço e avisa cedo quando o ombro esquerdo afunda antes do golpe. Escudo baixo firme ou pulo seco para trás faz a lâmina cortar vento.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Darius#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-darius-apreender — Apreender (Darius E)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: A · campeão: Darius · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Lança o gancho recurvo do machado por cima de escudos erguidos e arrasta os oponentes à frente direto para o peito com um tranco que quebra a postura; o treino com o ferro ainda ensina o general a achar brechas em couraças pesadas.
-**Custo e limite:** O alcance do gancho é curto e pede pés cravados no piso; puxar um grupo fechado de uma vez ou um lutador mais rápido de curta distância joga Darius cercado sem rota de saída.
+## RUN-HAB-darius-apreender — Garra de Quebra-Linha
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: A · campeão: Darius · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Joga a ponta curva do machado por cima de escudo erguido e arrasta quem está à frente direto para o peito num tranco que quebra postura; o costume com o ferro ainda mostra ao guerreiro onde ceder placa grossa.
+**Custo e limite:** O alcance da curva é curto e pede bota fincada no piso. Arrastar um bando inteiro de uma vez ou um brigão mais rápido joga Darius cercado sem rota de saída.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Darius#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-darius-guilhotina-de-noxus — Guilhotina de Noxus (Darius R)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: S · campeão: Darius · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Salta com o machado erguido sobre o alvo escolhido e desce o fio verticalmente para partir osso e placa sem poupar armadura, batendo com fúria crescente conforme o corpo já sangra pelos cortes anteriores; se a execução derruba a vítima, a adrenalina reacende o braço para golpear outra vez.
-**Custo e limite:** Desperdiça vigor pesado quando desferida cedo contra quem ainda está inteiro e de guarda alta; qualquer golpe que interrompa o salto ou proteja a vítima rouba o momento decisivo.
+## RUN-HAB-darius-guilhotina-de-noxus — Cutelo de Queda Reta
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: S · campeão: Darius · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Pula com o machado erguido e desce o fio reto para rachar osso e couraça sem poupar defesa, mordendo mais duro quanto mais o corpo já sangra pelos talhos de antes. Se a queda mata a vítima, o sangue quente reacende o braço para golpear outra vez.
+**Custo e limite:** Queima fôlego à toa se cair cedo em quem ainda está inteiro e de guarda levantada. Qualquer empurrão no ar ou proteção na vítima mata a chance do momento.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Darius#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-diana-espada-de-prata-lunar — Espada de Prata Lunar (Diana P)
-`sistema: mana · escola: Ordem Lunari · estágio: 1 · rank: B · campeão: Diana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada técnica usada acelera os braços de Diana enquanto a espada curva recolhe clarão prateado; a cada poucos cortes consecutivos, a lâmina estoura numa meia-lua luminosa que varre os inimigos próximos em leque curto.
-**Custo e limite:** Pede sequência firme de golpes colados para manter o aço brilhando; paradas forçadas para aparar tiros ou perseguir alguém que corre apagam o carregamento antes da varredura sair.
+## RUN-HAB-diana-espada-de-prata-lunar — Terceiro Arco de Prata
+`original: sim · sistema: mana · escola: Ordem Lunari · estágio: 1 · rank: B · campeão: Diana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cada golpe usado acelera os punhos de Diana enquanto a lâmina curva recolhe um brilho pálido. A cada poucos cortes seguidos, o aço estoura em meia-lua clara varrendo quem está perto em leque curto.
+**Custo e limite:** Exige sequência apertada e corpo colado para não apagar a carga. Parar para desviar de tiro ou correr atrás de fujão esfria a espada antes de a varredura sair.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Diana#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-diana-golpe-crescente — Golpe Crescente (Diana Q)
-`sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: A · campeão: Diana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Despeja uma lâmina curva de luz prateada que viaja pelo lado direito rasgando todos os corpos no caminho e pinta os feridos com um brilho pálido de luar que denuncia a posição mesmo em noite fechada.
-**Custo e limite:** A curva rígida deixa o flanco esquerdo descoberto e previsível para espadachins atentos; errar a marca luminosa também tira da guerreira o atalho de avançar uma segunda vez.
+## RUN-HAB-diana-golpe-crescente — Foice de Brilho Torto
+`original: sim · sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: A · campeão: Diana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Arremessa uma faixa curva de luz clara pelo flanco direito que rasga todos os corpos na rota e pinta os feridos com um brilho branco fácil de ver até no breu.
+**Custo e limite:** A curva presa no mesmo lado deixa a esquerda livre e previsível para duelista atento. Errar a marca clara ainda tira da guerreira o atalho de avançar outra vez.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Diana#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-diana-cascata-livida — Cascata Lívida (Diana W)
-`sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: A · campeão: Diana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Conjura esferas de fogo lunar que orbitam seu tronco e estouram ao tocar nos adversários, levantando uma camada protetora prateada sobre a armadura; quando a última esfera detona, o escudo luminoso ganha reforço imediato.
-**Custo e limite:** As esferas exigem contato bem perto da guarda para estourar, forçando Diana a mergulhar no aperto; contra arqueiros que mantêm folga, o manto esfria e desaparece sem cobrar troco.
+## RUN-HAB-diana-cascata-livida — Rosário de Bolha Fria
+`original: sim · sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: A · campeão: Diana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Levanta três esferas de fogo frio rodando junto ao peito de Diana que estouram ao esbarrar em rival e erguem uma película prateada na armadura; quando a última esfera estoura, a proteção engrossa de novo.
+**Custo e limite:** As bolas pedem contato bem perto para detonar, obrigando a mergulhar no aperto. Contra atirador que segura distância, o brilho esfria e some sem devolver nada.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Diana#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-diana-zenite-lunar — Zênite Lunar (Diana E)
-`sistema: mana · escola: Ordem Lunari · estágio: 3 · rank: A · campeão: Diana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Arremessa o corpo num risco prateado até o oponente escolhido, ferindo no choque seco; se o alvo ainda carrega a marca luminosa da espada crescente, o impulso se renova na hora e libera novo bote contra outra vítima marcada.
-**Custo e limite:** A investida sempre termina colada no meio da guarda rival sem deixar marcha ré pronta; pular sobre alguém sem brilho lunar esgota o fôlego e isola Diana longe do apoio.
+## RUN-HAB-diana-zenite-lunar — Estocada de Risco Branco
+`original: sim · sistema: mana · escola: Ordem Lunari · estágio: 3 · rank: A · campeão: Diana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Atira o corpo num risco claro até o adversário escolhido, cortando no choque seco. Se o alvo ainda carrega a pintura branca do corte curvo, o embalo volta na hora para saltar em outra presa marcada.
+**Custo e limite:** A arrancada acaba sempre colada dentro da guarda inimiga, sem marcha ré pronta. Pular em alguém limpo de brilho queima o fôlego e isola Diana longe dos parceiros.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Diana#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-diana-colapso-minguante — Colapso Minguante (Diana R)
-`sistema: mana · escola: Ordem Lunari · estágio: 5 · rank: S · campeão: Diana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Puxa os inimigos ao redor para o próprio centro com um repuxo frio que desacelera as pernas e, um respiro depois, faz um feixe espesso de luar desabar sobre o aglomerado com impacto maior para cada corpo arrastado.
-**Custo e limite:** Obriga a guerreira a sustentar o centro do tumulto até a queda da luz; adversários ágeis que escapam da roda antes do estrondo esvaziam boa parte da pancada final.
+## RUN-HAB-diana-colapso-minguante — Puxada da Maré Pálida
+`original: sim · sistema: mana · escola: Ordem Lunari · estágio: 5 · rank: S · campeão: Diana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Puxa todos os rivais da roda para perto com um arrasto frio que pesa nas pernas e, um respiro depois, faz um jato largo de luz branca cair sobre o bolo, batendo mais forte para cada corpo arrastado junto.
+**Custo e limite:** Obriga a guerreira a segurar o miolo da confusão até a luz desabar. Gente ágil que escapa da roda antes do estrondo esvazia boa parte do golpe final.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Diana#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-dr-mundo-vai-para-onde-quer — Vai Para Onde Quer (Dr. Mundo P)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: C · campeão: Dr. Mundo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A casca química de Mundo ignora o primeiro empurrão, corda ou golpe atordoante que tentaria prendê-lo, derrubando no piso uma cápsula arroxeada de soro enquanto suas veias seguem fechando cortes sozinhas; apanhar a cápsula renova vigor e prepara nova resistência.
-**Custo e limite:** Cada trava repelida rasga parte do próprio corpo ao soltar a cápsula no chão; se um oponente ligeiro pisar no frasco antes dele recolher, esmaga o remédio e corta o alívio.
+## RUN-HAB-dr-mundo-vai-para-onde-quer — Bucha de Garrafa Roxa
+`original: sim · sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: C · campeão: Doutor Remendo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** A casca grossa do brutamontes ignora o primeiro empurrão, corda ou golpe atordoante, soltando no chão uma garrafa roxa de soro enquanto as veias seguem fechando cortes por conta própria. Recolher a garrafa devolve vigor e arma nova resistência.
+**Custo e limite:** Cada trava rebatida rasga um pedaço da própria carne ao cuspir o frasco no piso. Se um rival ligeiro pisar na garrafa antes dele, quebra o remédio e corta o alívio.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/DrMundo#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-dr-mundo-serra-infectada — Serra Infectada (Dr. Mundo Q)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: B · campeão: Dr. Mundo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Arremessa reto um cutelo serrilhado e encardido que atravessa o ar girando, abre talho proporcional à robustez do alvo e trava o passo da vítima; quando a lâmina morde carne, Mundo devolve parte do vigor gasto no esforço.
-**Custo e limite:** Arremessar no vazio drena fôlego à toa, e o cutelo trava na primeira caixa, parede ou soldado menor que entre na linha reta antes do alvo maior.
+## RUN-HAB-dr-mundo-serra-infectada — Cutelo de Dente Sujo
+`original: sim · sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: B · campeão: Doutor Remendo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Joga reto um cutelo serrilhado encardido que viaja girando, abre talho proporcional à carcaça da presa e prende o passo dela. Quando o dente morde carne, o grandalhão recupera parte do fôlego gasto no arremesso.
+**Custo e limite:** Atirar no nada consome vigor à toa, e o cutelo trava na primeira caixa, parede ou soldado miúdo que cruze a linha antes do alvo de verdade.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/DrMundo#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-dr-mundo-choquinho-cardiaco — Choquinho Cardíaco (Dr. Mundo W)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: B · campeão: Dr. Mundo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aciona fios químicos e dispara corrente elétrica ao redor do tronco, chamuscando quem chega perto enquanto guarda parte dos golpes recebidos; ao encerrar o circuito com um estouro, devolve vigor proporcional ao castigo aguentado — maior se atingir rivais colados.
-**Custo e limite:** Manter o choque ligado consome fôlego contínuo e exige abraçar o tumulto até o estouro final; descarregar o pulso no ar desperdiça todo o retorno esperado.
+## RUN-HAB-dr-mundo-choquinho-cardiaco — Tranco de Peito Aceso
+`original: sim · sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: B · campeão: Doutor Remendo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Liga fios de cobre sujo que correm descarga ao redor do peito, chamuscando quem chega perto enquanto guarda fração das pancadas levadas. Ao cortar a corrente num estouro, devolve vigor conforme o castigo engolido — ainda mais se acertar rival colado.
+**Custo e limite:** Manter o choque aceso queima fôlego contínuo e pede abraçar a bagunça até o estouro final. Soltar a descarga no ar limpo desperdiça todo o retorno.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/DrMundo#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-dr-mundo-traumatismo — Traumatismo (Dr. Mundo E)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: B · campeão: Dr. Mundo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desce uma pancada descomunal com a maleta médica pesada, ganhando mais brutalidade conforme acumula ferimentos; quando o baque derruba uma presa ou recruta, o corpo voa para trás atropelando todos que estiverem atrás na mesma fila.
-**Custo e limite:** O alcance curto da maleta obriga o gigante a alcançar o rival no braço com a guarda escancarada; se a vítima aguentar de pé sem cair, o arremesso em linha não dispara.
+## RUN-HAB-dr-mundo-traumatismo — Maletada de Arremesso
+`original: sim · sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: B · campeão: Doutor Remendo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Desce uma porrada bruta com a maleta pesada de ferramentas, ficando mais dura quanto mais ferimentos o gigante já junta. Quando o baque derruba uma presa ou soldado, o corpo voa para trás atropelando quem vier atrás na fila.
+**Custo e limite:** A maleta só alcança de perto e abre o peito inteiro no golpe. Se a vítima ficar de pé depois da pancada, o empurrão em linha não acontece.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/DrMundo#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-dr-mundo-dosagem-maxima — Dosagem Máxima (Dr. Mundo R)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: A · campeão: Dr. Mundo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Estoura frascos de Quimtec direto na veia, inchando ombros e pernas, acelerando a corrida e fechando cortes fundos à vista em ritmo absurdo enquanto cada soco ou pancada de maleta ganha força bruta.
-**Custo e limite:** A overdose química derruba o corpo em cansaço pesado ao terminar e transforma Mundo num alvo gigantesco que atrai todo veneno, chama ou ferro feito para travar regeneração.
+## RUN-HAB-dr-mundo-dosagem-maxima — Golada de Soro Cheio
+`original: sim · sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: A · campeão: Doutor Remendo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Quebra frascos de soro roxo direto na veia, inchando ombros e pernas, acelerando a passada e fechando cortes fundos à vista em ritmo doido enquanto cada soco e maletada bate mais forte.
+**Custo e limite:** Quando o efeito passa, o cansaço desaba em cima do corpo e o grandalhão vira alvo enorme para veneno, brasa ou lâmina feita para travar cura.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/DrMundo#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-draven-league-of-draven — League of Draven (Draven P)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: Draven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada machado aparado no ar ou recruta derrubado sem quebrar o ritmo infla o ego de Draven e conquista o grito da arquibancada; quando enfim abate um rival importante, embolsa moedas extras proporcionais ao tamanho do espetáculo.
-**Custo e limite:** Cair derrotado ou deixar o combate esfriar derruba boa parte da adoração reunida, empurrando o carrasco a arriscar jogadas vistosas mesmo quando o bom senso pediria cautela.
+## RUN-HAB-draven-league-of-draven — Bolsa da Arquibancada
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: Draven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cada machado apanhado no ar ou soldado derrubado sem quebrar o ritmo infla a prosápia de Draven e arranca grito da plateia. Quando enfim apaga um rival graúdo, embolsa moedas a mais conforme o tamanho do barulho.
+**Custo e limite:** Tombar ou deixar o combate esfriar derruba metade da fama junta, empurrando o brigão a arriscar malabarismo vistoso mesmo quando o juízo mandaria segurar.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Draven#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-draven-revolucao-do-machado — Revolução do Machado (Draven Q)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Draven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Roda um dos machados curvos até o fio assobiar antes do lançamento; após morder o oponente, a arma ricocheteia alto no ar acompanhando a direção da passada de Draven e desenha o ponto exato para ser apanhada em corrida.
-**Custo e limite:** A marca no chão também denuncia para os inimigos onde o carrasco precisa pisar em seguida; segurar dois machados no ar obriga atenção constante ao piso e abre brecha para emboscada no ponto de pouso.
+## RUN-HAB-draven-revolucao-do-machado — Bate e Volta de Machado
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Draven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Gira um dos machados curvos até o fio assobiar antes de soltar. Depois de morder o inimigo, o cabo volta alto no ar acompanhando o rumo em que Draven anda e risca no piso onde precisa parar para apanhar em corrida.
+**Custo e limite:** A marca no chão entrega de graça ao rival onde o showman vai pisar. Manter dois machados voando cobra olho pregado no solo e abre espaço para emboscada bem no pouso.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Draven#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-draven-adrenalina — Adrenalina (Draven W)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Draven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Solta o fôlego, gira os ombros e dispara numa corrida explosiva que acelera o ritmo de arremesso dos machados; cada lâmina giratória aparada de volta no ar reacende o sangue e libera nova arrancada.
-**Custo e limite:** Torra a resistência com rapidez quando ativada sem apanhar o machado de volta, e o embalo dura poucos passos; quem força Draven a perder a captura desliga o ritmo na hora.
+## RUN-HAB-draven-adrenalina — Arranco de Palco Quente
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Draven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Solta o ar, gira os ombros e arranca em corrida quente que apressa o ritmo dos arremessos de Draven. Cada lâmina giratória pega de volta no ar reacende o sangue e libera outro arranco.
+**Custo e limite:** Seca a resistência depressa se acionada sem pegar machado de volta, e a arrancada morre em poucos passos. Quem força o erro na captura desliga o ritmo na hora.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Draven#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-draven-sai-da-frente — Sai da Frente (Draven E)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: Draven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Atira os dois machados lado a lado rasgando uma faixa reta que empurra inimigos para fora da trilha, corta saltos em curso e deixa quem foi atingido arrastando os calcanhares.
-**Custo e limite:** A faixa estreita é simples de desviar em praça aberta, e enquanto as lâminas correm longe as mãos ficam brevemente vazias para responder a um ataque colado.
+## RUN-HAB-draven-sai-da-frente — Talho de Abrir Convés
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: Draven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Arremessa dois machados lado a lado num corredor reto, abrindo ala como proa de bergantim no sargaço; quem cruza a linha leva o empurrão seco, perde o salto no meio do ar e arrasta bota pesada no tabuado.
+**Custo e limite:** A faixa é fina e fácil de fugir em cais largo; enquanto o par de lâminas voa longe, o atirador fica de mão abanando se alguém colar no peito.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Draven#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-draven-reta-da-morte — Reta da Morte (Draven R)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: Draven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Lança um par colossal de machados girando rente ao terreno por longa distância; ao acertar um rival importante ou atingir o limite da rota, as lâminas freiam, giram no eixo e retornam rasgando o mesmo corredor até a mão do dono.
-**Custo e limite:** O corte enfraquece a cada corpo atravessado antes da volta e exige calcular ângulo fino para pegar gente em movimento; oponentes atentos fogem da faixa tanto na ida quanto no retorno.
+## RUN-HAB-draven-reta-da-morte — Meia-Volta do Ferro
+`original: sim · sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: Draven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Manda duas lâminas enormes girando rente ao piso por uma distância de perder de vista; ao morder um rival de peso ou bater no fim do curso, elas travam, viram no eixo e voltam varrendo a mesma trilha até a luva do dono.
+**Custo e limite:** Cada tronco furado tira força da pancada antes da meia-volta, e acertar gente correndo exige olho de artilheiro; quem presta atenção sai da faixa na ida e na volta sem nem rasgar a camisa.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Draven#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-ekko-ressonancia-revo-z — Ressonância Revo-Z (Ekko P)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: C · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada pancada do bastão ou truque de engrenagem risca uma marca luminosa de giz azul em volta do oponente; ao fechar a terceira batida seguida, o circuito do relógio de oficina estala, freia a reação do alvo e dá a Ekko um impulso ligeiro pelos becos.
-**Custo e limite:** Logo após estourar o estalo num mesmo corpo, a mola exige pausa curta antes de gravar nova leitura sobre ele; atrasar o ritmo entre golpes apaga as marcas já abertas.
+## RUN-HAB-ekko-ressonancia-revo-z — Tique de Três Batidas
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: C · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Toda pancada do bastão ou engrenagem risca uma faísca azulada na pele do rival; na terceira batida seguida, o mostrador de bolso estala com cheiro de cobre quente, freia o passo do alvo e dá a Ekko um fôlego rápido para sumir no beco.
+**Custo e limite:** Depois do estouro num mesmo corpo, a mola pede descanso antes de aceitar nova marcação ali; se a sequência esfria entre um golpe e outro, o risco luminoso apaga sem pagar nada.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Ekko#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-ekko-giratempo — Giratempo (Ekko Q)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Atira uma engrenagem pesada do relógio que corta o ar em linha reta e, ao alcançar o limite da corda ou esbarrar em alguém, abre em leque luminoso que desacelera o passo ao redor antes de voltar recolhida por um cabo fino ao cinto.
-**Custo e limite:** O retorno só atinge quem insiste em ficar na trilha do recolhimento, permitindo que rivais ágeis escapem para o lado; jogar cedo demais num beco apertado trava a peça no canto e corta a volta.
+## RUN-HAB-ekko-giratempo — Roda de Puxa-Cabo
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Joga uma catraca pesada que fura o ar em linha reta e, ao esbarrar em gente ou esticar o limite, abre abas de latão que travam as pernas ao redor antes de voltar puxada por um fio fino de volta ao cinturão.
+**Custo e limite:** A volta só pega quem teima em ficar no trilho do recolhimento, e rivais ligeiros escapam de lado sem esforço; atirar torto em beco estreito prende a engrenagem na esquina e mata o retorno.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Ekko#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-ekko-convergencia-paralela — Convergência Paralela (Ekko W)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Arremessa um globo de projeção que desenha a silhueta dos passos ensaiados por Ekko e abre no piso um aro de vapor azulado capaz de travar a corrida de quem entra; se o inventor pula dentro do círculo quando a mola dispara, levanta blindagem clara e imobiliza os rivais ali presos.
-**Custo e limite:** A projeção brilha no chão antes da trava fechar, entregando folga para quem nota o sinal sair da roda; ficar longe do aro na hora do estalo reduz a engenhoca a simples nuvem lenta.
+## RUN-HAB-ekko-convergencia-paralela — Sino de Vapor Preso
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Arremessa uma esfera de vidro que desenha no chão a silhueta apressada de Ekko e solta um aro de vapor azulado que trava corrida; se o rapaz salta para dentro na hora do estalo, levanta couraça clara e imobiliza quem ficou preso ali.
+**Custo e limite:** O desenho acende no assoalho antes da mola fechar, dando aviso suficiente para quem olha onde pisa sair da roda; se Ekko fica do lado de fora na batida final, o aparelho rende só névoa preguiçosa.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Ekko#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-ekko-mergulho-fasico — Mergulho Fásico (Ekko E)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Rola curto pelo terreno para escapar de uma lâmina enquanto sobrecarrega o bastão de oficina com faísca azulada; no passo seguinte, salta com rastro luminoso direto contra o alvo selecionado, fechando distância num piscar.
-**Custo e limite:** O rolamento inicial cobre poucos palmos e precisa de piso firme para não escorregar; mergulhar no meio de uma roda fechada logo depois gasta a única folga imediata das pernas.
+## RUN-HAB-ekko-mergulho-fasico — Pulo de Faísca Curta
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Dá um rolamento curto para tirar o couro do alcance de uma facada enquanto carrega o bastão de oficina com estalo azul; logo na passada seguinte, salta com rastro elétrico direto no peito do alvo escolhido.
+**Custo e limite:** O giro no chão vence poucos palmos e pede tábua seca para não patinar; mergulhar no meio de uma roda fechada gasta de cara a única escapada rápida das pernas.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Ekko#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-ekko-cronoquebra — Cronoquebra (Ekko R)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: A · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um rastro de projeção azul acompanha os passos recentes ensaiados por Ekko e, ao girar a chave do relógio no cinto, um cabo elástico com propulsor Hextec o recolhe até aquele ponto marcado, soltando uma explosão luminosa que empurra perigos para longe e fecha cortes leves com vapor Quimtec.
-**Custo e limite:** A engrenagem só registra um ponto recente da própria corrida e o rastro aceso avisa qualquer vigia para onde o cabo vai puxá-lo; se for amarrado ou atordoado antes de girar a chave, o dispositivo não dispara.
+## RUN-HAB-ekko-cronoquebra — Cabo de Volta ao Cais
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: A · campeão: Ekko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Um vulto azulado marca o trajeto recente de Ekko e, quando ele gira a trava do cinto, um cabo de mola puxa seu corpo de volta àquele ponto, soltando um estouro que afasta perigos e fecha cortes leves com vapor morno de cobre.
+**Custo e limite:** O mecanismo só lembra o último trecho da corrida e o rastro aceso entrega para qualquer vigia o ponto exato da volta; amarrado ou tonto antes de girar a trava, o inventor nem aciona o cabo.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Ekko#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-elise-aranha-rainha — Aranha Rainha (Elise P)
-`sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: C · campeão: Elise · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada técnica lançada em forma humana desperta crias dormentes escondidas sob o vestido e a bainha; ao assumir o corpo aracnídeo, a ninhada salta ao piso para cercar o alvo, enquanto cada mordida direta da rainha recompõe parte do próprio fôlego com a seiva venenosa.
-**Custo e limite:** As crias morrem depressa sob golpes em área ou pisões pesados, deixando Elise sem apoio; depender do sustento das mordidas obriga a permanecer colada à presa mesmo em meio à balbúrdia.
+## RUN-HAB-elise-aranha-rainha — Ninhada de Porão
+`original: sim · sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: C · campeão: Elise · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cada técnica lançada de pé na postura de salão acorda filhotes de casca dura escondidos na barra da saia; ao virar criatura de oito patas, a ninhada salta no piso para cercar o alvo enquanto cada ferroada da dona puxa alento para os próprios ossos.
+**Custo e limite:** Os bichinhos tombam fácil com pisão pesado ou golpe largo, deixando Elise sem escolta; viver da cura das mordidas obriga a brigar colada no inimigo mesmo quando o convés pega fogo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Elise#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-elise-neurotoxina-mordida-venenosa — Neurotoxina / Mordida Venenosa (Elise Q)
-`sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Elise · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Em postura humana, cospe um dardo de peçonha que fere mais fundo quem ainda está cheio de vigor; já em forma de aranha, salta direto sobre o oponente com as presas abertas, castigando quem já está ferido e mandando toda a ninhada pular atrás da mesma vítima.
-**Custo e limite:** A versão à distância perde impacto contra alvos já desgastados e exige mira desimpedida; a investida aracnídea joga o corpo inteiro dentro do aperto inimigo sem oferecer recuo pronto.
+## RUN-HAB-elise-neurotoxina-mordida-venenosa — Peçonha de Duas Faces
+`original: sim · sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Elise · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** De pé como gente, cospe uma gota amarga que castiga mais fundo quem ainda está cheio de saúde; com oito patas no tabuado, salta de presas abertas sobre quem já sangra e arrasta toda a ninhada atrás do mesmo pescoço.
+**Custo e limite:** O cuspe perde graça contra corpo já surrado e pede mira limpa sem obstáculo na frente; a mordida arremessa a caçadora bem dentro do cerco rival sem deixar corda pronta para recuar.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Elise#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-elise-cria-volatil-frenesi-aracnideo — Cria Volátil / Frenesi Aracnídeo (Elise W)
-`sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Elise · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Como mulher, solta uma aranha inchada que corre até o inimigo mais próximo e estoura num clarão ácido — ou salta longe rumo à vítima marcada pela mordida; como aranha, acelera as patas dianteiras e as das crias num ataque furioso que estraçalha escudos e fecha cortes leves.
-**Custo e limite:** A cria explosiva desvia para o primeiro soldado ou caixa viva que cruza o caminho antes do alvo escolhido; já o frenesi pede contato contínuo, perdendo força contra quem abre espaço.
+## RUN-HAB-elise-cria-volatil-frenesi-aracnideo — Ova Ardente / Estouro de Quitina
+`original: sim · sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Elise · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Em porte humano, solta uma ova inchada que corre até o primeiro inimigo e detona num espirro ácido — ou salta longe no alvo mordido; em carapaça aracnídea, acelera patas dianteiras e ninhada num moinho que racha escudos e tampa arranhões.
+**Custo e limite:** A bola viva desvia para o primeiro marujo ou bicho solto que cruza o caminho antes do alvo certo; o frenesi exige contato colado o tempo inteiro e seca rápido se o oponente ganha espaço.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Elise#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-elise-casulo-rapel — Casulo / Rapel (Elise E)
-`sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · campeão: Elise · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Em forma humana, dispara um fio pegajoso em linha reta que imobiliza e expõe o primeiro oponente alcançado; como aranha, suspende o corpo por um cabo de seda bem acima do tumulto para escapar de golpes, podendo despencar sobre uma presa abaixo com presas reforçadas.
-**Custo e limite:** O casulo enrosca em qualquer escolta ou criatura que entre na frente do disparo; enquanto pende na teia, Elise não alcança quem foge para longe do círculo marcado sob o teto.
+## RUN-HAB-elise-casulo-rapel — Fio de Prender / Ganchorra de Seda
+`original: sim · sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: B · campeão: Elise · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Como mulher, atira um cabo de resina pegajosa que amarra e expõe o primeiro corpo acertado; com oito patas, sobe por um fio grosso bem acima da balbúrdia para escapar de golpes e despenca sobre uma presa lá embaixo com presas prontas.
+**Custo e limite:** O nó pegajoso gruda em qualquer escolta ou bicho que se meta na linha de tiro; pendurada no alto, Elise não alcança ninguém que corra para fora da sombra desenhada sob o teto.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Elise#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-elise-forma-de-aranha — Forma de Aranha (Elise R)
-`sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: A · campeão: Elise · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Alterna entre a etiqueta da dama da corte e o corpo encouraçado de oito patas, despertando as crias guardadas para a caça, alongando a passada pelo chão úmido e revestindo cada ferroada com peçonha que fortalece os próprios tecidos.
-**Custo e limite:** A troca de corpo não apaga a exaustão acumulada nem protege contra fogo ou golpes amplos; ficar tempo demais em forma aracnídea afasta o uso da teia à distância e das emboscadas calculadas.
+## RUN-HAB-elise-forma-de-aranha — Muda de Oito Garras
+`original: sim · sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: A · campeão: Elise · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Troca entre os modos finos de dama do cais e o corpo couraçado de oito patas, acordando as crias guardadas para o cerco, ganhando passada ágil em convés molhado e sujando cada arranhão com peçonha que remenda a própria carcaça.
+**Custo e limite:** Mudar de casca não apaga cansaço acumulado nem vira defesa contra fogo ou varredura larga; ficar tempo demais arrastando patas no chão corta o uso do fio à distância e da emboscada fria.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Elise#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-evelynn-sombra-demoniaca — Sombra Demoníaca (Evelynn P)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 1 · rank: A · campeão: Evelynn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Após afastar-se do choque direto, Evelynn derrete a silhueta num manto de névoa escura que a esconde de vigias distantes enquanto remenda ferimentos profundos até recuperar porte suficiente para outra caçada.
-**Custo e limite:** A camuflagem cai se ela encostar num oponente atento, sofrer varredura ampla ou cruzar perto de sentinelas alertas; além disso, a cura para no meio do caminho e deixa cortes antigos abertos.
+## RUN-HAB-evelynn-sombra-demoniaca — Manto de Nevoeiro Frio
+`original: sim · sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 1 · rank: A · campeão: Evelynn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Longe do tumulto direto, Evelynn derrete a silhueta num nevoeiro ralo que engana olhos distantes enquanto costura feridas fundas até recuperar fôlego para outra investida na calada.
+**Custo e limite:** O disfarce vai para o ralo ao esbarrar em rival atento, levar varredura larga ou passar colada em vigia acordado; a remenda para na metade e deixa cicatriz fresca pedindo cuidado.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Evelynn#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-evelynn-espinho-de-odio — Espinho de Ódio (Evelynn Q)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Evelynn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Arremessa um dardo fino que risca a vítima e acorda três marcas doloridas no alvo; logo em seguida, ergue fileiras de espinhos do chão que cortam os inimigos em linha, perseguindo de preferência quem acabou de levar o dardo inicial.
-**Custo e limite:** O primeiro dardo trava em guardas menores ou obstáculos parados na reta, desperdiçando o foco da sequência; sem essa marca inicial, os espinhos se espalham sem mirar o alvo principal.
+## RUN-HAB-evelynn-espinho-de-odio — Trilha de Espetos
+`original: sim · sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Evelynn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Dispara um dardo seco que arranha a presa e deixa três marcas acesas na carne; em seguida, faz brotar do chão carreiras de farpas que cortam em linha reta e perseguem quem acabou de receber o primeiro furo.
+**Custo e limite:** O dardo inicial empaca em guarda menor ou caixa no caminho, desperdiçando a mira da sequência inteira; sem a marca acesa, as farpas se espalham sem escolher o alvo que interessa.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Evelynn#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-evelynn-fascinacao — Fascinação (Evelynn W)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Evelynn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desenha sobre a cabeça da presa uma maldição que amadurece devagar; ao estourar quando completa, o golpe seguinte atrai a vítima tonta em direção à caçadora e racha toda a proteção mágica antes do bote final.
-**Custo e limite:** A marca denuncia de longe a direção de onde vem o perigo e alerta a escolta do alvo; estourar a maldição antes da hora apenas desacelera os passos sem puxar ninguém.
+## RUN-HAB-evelynn-fascinacao — Isca de Sussurro
+`original: sim · sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Evelynn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Põe sobre a cabeça do alvo um feitiço de espera que vai esquentando sem pressa; quando fecha o ciclo, o golpe seguinte atrai a vítima zonza na direção de quem a marcou e fura a proteção contra magia antes do bote.
+**Custo e limite:** A marca escancara para o porto inteiro o rumo de onde o perigo vai sair e avisa a escolta; estourar antes da hora rende só bota arrastada, sem puxar ninguém para a armadilha.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Evelynn#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-evelynn-chicotada — Chicotada (Evelynn E)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: S · campeão: Evelynn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Açoita o oponente com gavinhas afiadas que rasgam defesas robustas e dão um arranco rápido nas pernas para recuar; quando sai direto da camuflagem, o açoite também puxa o corpo de Evelynn colado ao alvo.
-**Custo e limite:** O alcance curto obriga a expor a nuca aos guardas vizinhos no exato instante da chicotada; se o rival dá um passo firme atrás de aliados, a caçadora perde o embalo de saída.
+## RUN-HAB-evelynn-chicotada — Vergalhada de Cabo Fino
+`original: sim · sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: S · campeão: Evelynn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Chicoteia o rival com tiras farpadas que abrem armadura grossa e dão um solavanco nas pernas para sair correndo; quando parte direto do nevoeiro, o açoite também arrasta o corpo de Evelynn colado ao oponente.
+**Custo e limite:** O alcance curto vira a nuca de bandeja para os guardas do lado bem na hora da pancada; se o alvo recua atrás de companheiros atentos, a caçadora perde o embalo de retirada.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Evelynn#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-evelynn-ultima-caricia — Última Carícia (Evelynn R)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 5 · rank: SS · campeão: Evelynn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Some do alcance por um piscar enquanto rasga uma meia-lua larga de garras à frente — fatal sobretudo contra presas já cambaleantes — e arremessa o próprio corpo para trás, saindo da roda de retaliação.
-**Custo e limite:** A execução perde força drástica se despejada contra quem ainda está inteiro e firme; o salto de fuga segue sempre uma linha oposta fixa, que um perseguidor esperto pode prever atrás do rastro.
+## RUN-HAB-evelynn-ultima-caricia — Meia-Lua de Despedida
+`original: sim · sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 5 · rank: SS · campeão: Evelynn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Escapa da vista por um piscar enquanto rasga uma meia-lua larga de garras à frente — cruel sobretudo contra quem já cambaleia — e joga o próprio corpo para trás, longe da roda de revide.
+**Custo e limite:** A pancada perde quase toda a mordida se gasta em quem ainda está inteiro e firme; o pulo de fuga sempre risca a mesma linha oposta, prato feito para perseguidor de olho vivo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Evelynn#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-ezreal-feitico-do-poder-crescente — Feitiço do Poder Crescente (Ezreal P)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: D · campeão: Ezreal · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada descarga da manopla que acerta um corpo ou fera realimenta os anéis de latão no pulso, deixando Ezreal cada vez mais rápido para emendar disparos seguidos enquanto a cadência não esfria.
-**Custo e limite:** Erros em sequência ou pausas forçadas para fugir desligam todo o acúmulo de ritmo; a velocidade extra só ajuda quem encontra linha limpa de visão sem sair do alcance.
+## RUN-HAB-ezreal-feitico-do-poder-crescente — Pulso de Latão Quente
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: D · campeão: Ezreal · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cada raio da luva de latão que acerta carne ou fera esquenta as bobinas do pulso, fazendo Ezreal emendar disparos mais rápidos enquanto o ritmo não esfria.
+**Custo e limite:** Tiros perdidos no vazio ou corridas obrigadas para fugir desligam a embalação na hora; a pressa no gatilho só paga a conta com linha limpa de visão e alcance certo.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Ezreal#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-ezreal-disparo-mistico — Disparo Místico (Ezreal Q)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Ezreal · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Lança um raio azulado e reto da manopla com impacto seco de virote pesado; quando morde carne ou carapaça, o tranco elétrico acelera na hora o respiro de todas as outras técnicas guardadas no braço.
-**Custo e limite:** O disparo não atravessa ninguém e morre no primeiro escudeiro ou barril solto na frente; depender de acertar esse fio fino para manter o ritmo castiga mãos apressadas em campo acidentado.
+## RUN-HAB-ezreal-disparo-mistico — Virote de Descarga Seca
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Ezreal · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Manda um virote azulado e reto da manopla com tranco seco de besta pesada; quando rasga alguém, o recuo elétrico acorda mais depressa todas as outras descargas guardadas no braço.
+**Custo e limite:** O raio não vara ninguém e morre no primeiro escudeiro ou barril atravessado na frente; viver desse fio fino para segurar a cadência cobra caro de mão apressada em terreno sujo.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Ezreal#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-ezreal-fluxo-essencial — Fluxo Essencial (Ezreal W)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Ezreal · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Atira um aro dourado que atravessa tropas comuns sem parar e gruda no alvo forte, muralha ou monstro marinho que cruzar; o próximo raio ou soco de Ezreal explode a argola, devolvendo parte do fôlego gasto.
-**Custo e limite:** Sozinho o anel não fere ninguém e brilha escancarado avisando a vítima para recuar; se Ezreal não encaixar o disparo seguinte rápido, a luz murcha sem pagar nem o esforço do lançamento.
+## RUN-HAB-ezreal-fluxo-essencial — Argola de Troco
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Ezreal · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Atira uma argola dourada que atravessa marujo comum sem parar e gruda no alvo forte, muralha ou bicho grande que cruzar; o próximo raio ou soco de Ezreal explode o aro e devolve parte do fôlego gasto.
+**Custo e limite:** Sozinha a argola não fura pele e brilha feito farol mandando o alvo sair de perto; se Ezreal demora a encaixar o segundo golpe, a luz apaga sem devolver nem o suor do arremesso.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Ezreal#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-ezreal-translocacao-arcana — Translocação Arcana (Ezreal E)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: C · campeão: Ezreal · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fecha um salto curto através de um lampejo azul que transpassa muros baixos e grades, disparando de imediato uma centelha guiada contra o inimigo mais próximo — dando preferência absoluta a quem carrega a argola brilhante.
-**Custo e limite:** A centelha escolhe sozinha o primeiro rival à vista se não houver marca dourada ativa, podendo acertar o alvo errado; pular para dentro de emboscada deixa o explorador sem escapatória até o fôlego voltar.
+## RUN-HAB-ezreal-translocacao-arcana — Salto de Estalo Azul
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: C · campeão: Ezreal · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Pula curto num clarão azul capaz de vencer mureta baixa e grade, soltando na mesma batida uma centelha que busca o inimigo mais perto — sempre preferindo quem carrega a argola dourada.
+**Custo e limite:** Sem marca brilhante no alvo, a centelha decide sozinha o primeiro rival à vista e às vezes erra o freguês; saltar para dentro de emboscada deixa o viajante sem rota de fuga até o pulso acalmar.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Ezreal#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-ezreal-barragem-incendiaria — Barragem Incendiária (Ezreal R)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: B · campeão: Ezreal · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Firma os calcanhares, abre a manopla num arco resplandecente e despeja uma onda colossal de energia azul que varre uma faixa larga através de marés, praças e fortalezas inteiras sem perder alcance.
-**Custo e limite:** A pausa de preparo enquanto ergue o braço anuncia a rota ao longe e deixa Ezreal parado como alvo fácil; tropas comuns e feras pequenas sofrem impacto menor que combatentes de frente.
+## RUN-HAB-ezreal-barragem-incendiaria — Onda de Braço Aberto
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: B · campeão: Ezreal · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Crava os calcanhares no tabuado, escancara a manopla acesa e despeja uma onda larga de energia azul que varre uma faixa comprida por cima de marés, praças e fortalezas sem perder alcance.
+**Custo e limite:** O tempo de erguer o braço canta a direção para o porto inteiro e deixa Ezreal parado como pato no chiqueiro; marujo comum e fera miúda sofrem menos impacto que lutador da linha de frente.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Ezreal#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-fiddlesticks-um-espantalho-inofensivo — Um Espantalho Inofensivo (Fiddlesticks P)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 1 · rank: S · campeão: Fiddlesticks · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Planta bonecos ocos de palha idênticos à própria carcaça para vigiar caminhos e expor armadilhas escondidas; quando um intruso se aproxima, a efígie finge atacar ou correr em desespero antes de desabar, enquanto o verdadeiro imóvel confunde olhos descuidados.
-**Custo e limite:** As efígies quebram num único sopro de flecha ou toque suspeito e não causam ferimento real; manter a pose parada para enganar vigias exige terreno escondido longe de qualquer golpe de teste.
+## RUN-HAB-fiddlesticks-um-espantalho-inofensivo — Boneco de Estopa
+`original: sim · sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 1 · rank: S · campeão: Fiddlesticks · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Espalha bonecos ocos de estopa iguaizinhos ao próprio esqueleto para vigiar estrada e denunciar arapuca; quando alguém chega perto, o boneco finge bote ou corre em desespero antes de desmanchar, enquanto o verdadeiro imóvel confunde vigia apressado.
+**Custo e limite:** As cópias caem com um único dardo ou cutucada desconfiada e não ferem ninguém; segurar a pose de tralha velha pede canto escondido longe de qualquer golpe de teste.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Fiddlesticks#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-fiddlesticks-aterrorizar — Aterrorizar (Fiddlesticks Q)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: SS · campeão: Fiddlesticks · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sempre que fere um alvo sem ser visto ou fingindo ser um boneco de palha, arranca pânico gelado que faz os inimigos fugirem desgovernados; apontar direto para alguém obriga a fuga imediata, enquanto quem já correu em pânico sofre tranco bruto no peito.
-**Custo e limite:** Aterrorizar exige perder o contato visual antes da emboscada para atingir grupos inteiros; o mesmo corpo recusa entrar em novo surto de medo em seguida, sobrando apenas o golpe seco.
+## RUN-HAB-fiddlesticks-aterrorizar — Calafrio de Emboscada
+`original: sim · sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: SS · campeão: Fiddlesticks · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Bater em alguém fora da vista ou fingindo ser boneco de estopa solta um pavor gelado que faz o bando fugir sem rumo; apontar direto para uma presa obriga a corrida imediata, e quem já fugiu em susto leva tranco dobrado no peito.
+**Custo e limite:** Assustar grupos inteiros exige desaparecer antes da emboscada; o mesmo corpo se recusa a entrar em novo surto logo depois, sobrando apenas a pancada seca sem susto.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Fiddlesticks#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-fiddlesticks-colheita-farta — Colheita Farta (Fiddlesticks W)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: SS · campeão: Fiddlesticks · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Crava os dedos retorcidos e puxa fios de ferrugem contra todos os inimigos por perto, sugando vigor contínuo até o puxão final rasgar ainda mais fundo quem já está quase tombando e costurar a própria carcaça.
-**Custo e limite:** O espantalho fica pregado no piso enquanto drena, alvo perfeito para empurrões ou cortes de interrupção; quebrar a ligação cedo demais desperdiça a colheita final e deixa a cura pela metade.
+## RUN-HAB-fiddlesticks-colheita-farta — Fio de Ferrugem Sedenta
+`original: sim · sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: SS · campeão: Fiddlesticks · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Finca os dedos tortos e estica fios de ferrugem contra quem está por perto, sugando alento sem parar até o puxão final rasgar mais fundo quem já está quase no chão e remendar a própria carcaça.
+**Custo e limite:** A figura fica pregada no chão enquanto drena, prato cheio para empurrão ou corte seco; quebrar os fios cedo desperdiça o tranco final e deixa o remendo pela metade.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Fiddlesticks#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-fiddlesticks-ceifar — Ceifar (Fiddlesticks E)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: SS · campeão: Fiddlesticks · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Varre seco com a foice enferrujada numa meia-lua adiante que rasga a carne e trava os passos de quem ocupa o arco; quem é apanhado bem no miolo da lâmina perde a voz e não consegue entoar técnica alguma por um instante.
-**Custo e limite:** O fio de silêncio é estreito e castiga apenas o centro exato do corte; combatentes atentos pisam na borda externa ou recuam antes da descida da foice para responder sem mudez.
+## RUN-HAB-fiddlesticks-ceifar — Gadanha de Calar Voz
+`original: sim · sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: SS · campeão: Fiddlesticks · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Passa a foice enferrujada numa meia-lua curta que rasga roupa e carne enquanto amarra as botas de quem pisa no arco; quem leva o meio exato da lâmina perde a fala e engasga qualquer técnica por um instante.
+**Custo e limite:** A faixa muda é estreita e só pega no miolo certinho do corte; lutador ligeiro escorrega pela beirada ou pula para trás antes da descida para rebater sem perder a voz.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Fiddlesticks#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-fiddlesticks-tempestade-de-corvos — Tempestade de Corvos (Fiddlesticks R)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 5 · rank: SSS · campeão: Fiddlesticks · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Raspa as juntas de ferro fora de vista chamando um bando inquieto e, num salto repentino, surge no meio da multidão cercado por um redemoinho negro de bicos e penas que estraçalha todos que continuam dentro do círculo.
-**Custo e limite:** A preparação imóvel anuncia um ranger metálico que vigias alertas ouvem atrás da moita ou do muro; ser interrompido durante o chamado desmonta a emboscada inteira antes do pulo.
+## RUN-HAB-fiddlesticks-tempestade-de-corvos — Nuvem de Bico e Lata
+`original: sim · sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 5 · rank: SSS · campeão: Fiddlesticks · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Esconde o corpo e esfrega as dobradiças de lata para chamar um bando agitado; num salto súbito, despenca no meio da multidão dentro de um redemoinho de penas escuras e bicos que pica sem dó quem insiste em ficar ali.
+**Custo e limite:** O rangido de ferro antes do pulo denuncia a cilada para quem tem ouvido fino atrás da moita ou do muro; cortar o chamado no meio desmonta o salto inteiro antes da decolagem.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Fiddlesticks#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-fiora-danca-da-duelista — Dança da Duelista (Fiora P)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: C · campeão: Fiora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Lê a postura de cada oponente à frente e enxerga um flanco mal protegido que muda de lado após cada ferimento; perfurar aquele ponto exato rasga qualquer couraça de aço, recompõe o fôlego e acende passada ligeira nos pés.
-**Custo e limite:** Força a esgrimista a rodar em torno do rival atrás do lado exposto; inimigos espertos colam as costas em paredes ou pilares para esconder o ponto fraco longe da ponta do florete.
+## RUN-HAB-fiora-danca-da-duelista — Olho de Fresta Aberta
+`original: sim · sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: C · campeão: Fiora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Espreita a guarda de cada rival à frente e enxerga sempre uma fresta aberta que muda de lado após cada ferida; espetar justo aquele ponto fura placa grossa, puxa fôlego de volta e solta passo ligeiro nos calcanhares.
+**Custo e limite:** Exige girar sem parar em torno do oponente caçando o lado ruim; adversário vivido gruda as costas em parede ou mastro para esconder o ponto aberto longe da ponta do florete.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Fiora#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-fiora-estocada — Estocada (Fiora Q)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Fiora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Arranca num passo longo de esgrima e estica o florete direto contra o ponto fraco mais próximo, torre ou alvo vulnerável; acertar a estocada corta pela metade o cansaço antes de repetir o bote.
-**Custo e limite:** O avanço escolhe sozinho a brecha ao alcance sem atravessar barricadas densas; errar o golpe no vazio tira a agilidade imediata e entrega a lateral desprotegida para contra-ataque.
+## RUN-HAB-fiora-estocada — Agulhada de Passo Longo
+`original: sim · sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Fiora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Estica a passada numa arrancada seca de esgrima e manda a ponta direto na fresta mais próxima, barricada ou alvo descuidado; quando o ferro morde, corta pela metade a espera até o próximo bote.
+**Custo e limite:** A estocada escolhe sozinha a brecha ao alcance sem passar por muro grosso; errar o vento tira o alívio imediato e deixa o flanco escancarado para troco de graça.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Fiora#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-fiora-ripostar — Ripostar (Fiora W)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Fiora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Planta os pés numa guarda rígida que apara golpes, lâminas e magias lançadas durante um breve respiro, devolvendo em seguida uma estocada que retarda passo e braço inimigo; se desviou uma trava ou atordoamento, paralisa o agressor inteiro.
-**Custo e limite:** A duelista congela no lugar durante a parada e não pode corrigir o ângulo da resposta; disparar cedo ou tarde demais queima a defesa única e deixa o tronco aberto.
+## RUN-HAB-fiora-ripostar — Trava de Ferro Seco
+`original: sim · sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Fiora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Trava as botas numa parada dura capaz de segurar aço, pedrada e feitiço por um sopro curto, devolvendo na saída uma espetada que pesa o braço e as pernas do rival; se desviou trava ou pancada de tontear, paralisa o agressor inteiro.
+**Custo e limite:** Durante a defesa o corpo vira estátua e não vira o ângulo da resposta; puxar a guarda fora do compasso queima o único truque defensivo e deixa o peito servido.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Fiora#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-fiora-esgrima — Esgrima (Fiora E)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · campeão: Fiora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Firma o pulso para desferir dois cortes seguidos em alta cadência: o primeiro rasga as pernas e atrapalha a corrida da presa, enquanto o segundo entra cravado com precisão certeira na fresta da armadura.
-**Custo e limite:** Pede distância de florete limpa para completar os dois tempos sem tropeço; inimigos que recuam após o primeiro toque escapam do golpe certeiro e desperdiçam a sequência preparada.
+## RUN-HAB-fiora-esgrima — Dobradinha de Punho
+`original: sim · sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · campeão: Fiora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Acerta o pulso para soltar dois cortes em disparada: o primeiro abre a perna e atrapalha a corrida da presa, e o segundo entra medido justo na junta fraca da couraça.
+**Custo e limite:** Demanda alcance limpo de florete para encaixar os dois tempos sem tropeço; quem recua meio passo depois do primeiro arranhão escapa da furada certeira e estraga a dobradinha.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Fiora#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-fiora-desafio-grandioso — Desafio Grandioso (Fiora R)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: A · campeão: Fiora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desafia um único combatente e expõe quatro ângulos vulneráveis ao redor de sua guarda inteira, ganhando leveza nas botas enquanto o duelo dura; perfurar todas as frestas ou abater o alvo abre um círculo revigorante que cura Fiora e aliados próximos.
-**Custo e limite:** Obriga a rodear completamente o inimigo mesmo em meio à escolta hostil; se o rival fugir longe ou conseguir negar o último flanco com ajuda da parede, a cura coletiva nunca desabrocha.
+## RUN-HAB-fiora-desafio-grandioso — Roda dos Quatro Cantos
+`original: sim · sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: A · campeão: Fiora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Marca um único oponente e abre quatro ângulos fracos ao redor da guarda dele, ganhando sola leve enquanto o mano a mano dura; espetar os quatro lados ou derrubar o rival ergue um círculo que recompõe o fôlego de Fiora e dos companheiros próximos.
+**Custo e limite:** Pede rodar o corpo inteiro em volta da presa mesmo cercada por escolta; se o alvo foge longe ou tranca o último flanco numa pilastra, o alívio coletivo não acende nunca.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Fiora#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-fizz-lutador-ligeiro — Lutador Ligeiro (Fizz P)
-`sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · campeão: Fizz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Escorrega liso por entre pernas, escudos e tropas fechadas sem nunca ficar engarrafado no meio do convés, enquanto a pele salgada e ágil amortece parte de cada arranhão ou golpe leve recebido.
-**Custo e limite:** A fluidez não salva de pancadas pesadas nem de correntes que travam o corpo inteiro; em passarelas estreitas contra quem fecha toda a largura com área larga, não sobra fresta limpa para deslizar.
+## RUN-HAB-fizz-lutador-ligeiro — Corpo de Enguia Lisa
+`original: sim · sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: D · campeão: Fizz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Costura liso entre pernas, escudos e marujada fechada sem jamais engarrafar no convés, enquanto o couro salgado e flexível amortece parte dos cortes rasos e raspões do tumulto.
+**Custo e limite:** A ginga não segura marretada cheia nem corrente que trava o tronco; em passarela estreita fechada por ataque largo, não sobra nem fresta para deslizar.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Fizz#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-fizz-ataque-do-ourico — Ataque do Ouriço (Fizz Q)
-`sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · campeão: Fizz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Atravessa a guarda do oponente num risco reto com o tridente em riste, carregando no choque o veneno marinho das pontas e saindo já atrás das costas da presa para fugir da resposta frontal.
-**Custo e limite:** O avanço sempre percorre a mesma distância fixa e acaba no meio de quem protege a retaguarda; se o alvo pula para o lado no instante da arrancada, o bote atravessa o vazio.
+## RUN-HAB-fizz-ataque-do-ourico — Arpão de Passagem
+`original: sim · sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · campeão: Fizz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Fura a guarda rival num risco reto com as pontas do tridente à frente, levando a ardência salgada no choque e saindo já nas costas da vítima fora da resposta frontal.
+**Custo e limite:** A distância percorrida é sempre a mesma e costuma terminar bem no colo da retaguarda inimiga; se o alvo pula de lado na hora do arranque, o tridente fura só ar salgado.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Fizz#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-fizz-tridente-da-pedra-do-mar — Tridente da Pedra do Mar (Fizz W)
-`sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · campeão: Fizz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** As farpas rasgam a carne com salmoura ardente que continua machucando depois do toque; ao ativar o ferro, a próxima estocada morde fundo e ganha fôlego extra quando derruba tropas menores, devolvendo vigor e mantendo as pontas carregadas.
-**Custo e limite:** Exige colar o corpo no alcance curto do cabo para manter a pressão constante; quem usa empurrão ou distância seca apaga o brilho salgado antes da próxima estocada.
+## RUN-HAB-fizz-tridente-da-pedra-do-mar — Salmoura nas Farpas
+`original: sim · sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: C · campeão: Fizz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** As farpas abrem ferida ardida de salmoura que continua beliscando depois do toque; ao carregar o ferro, a próxima estocada afunda mais e devolve vigor quando derruba soldado menor, mantendo a ponta viva.
+**Custo e limite:** Obriga a brigar colado no alcance curto do cabo para sustentar a pressão; empurrão seco ou passo longo para trás apaga o brilho salgado antes do segundo furo.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Fizz#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-fizz-brincalhao-trapaceiro — Brincalhão / Trapaceiro (Fizz E)
-`sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: C · campeão: Fizz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Salta no alto do tridente equilibrado acima do perigo, ficando fora do alcance de tiros e feitiços por um instante; se cair direto do poste, explode numa onda larga que desacelera todos em volta, ou pode pular mais uma vez longe para despistar.
-**Custo e limite:** O segundo salto encurta a área do impacto e perde a onda que trava as pernas dos rivais; gastar a acrobacia cedo deixa o trapaceiro sem defesa aérea se a emboscada apertar no pouso.
+## RUN-HAB-fizz-brincalhao-trapaceiro — Pirueta de Vareta
+`original: sim · sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: C · campeão: Fizz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Equilibra o corpo no alto do tridente bem acima do perigo, escapando de tiros e feitiços por um instante; cair direto do poste espalha onda larga que trava as pernas em volta, ou dá para dar segundo pulo mais longe e despistar.
+**Custo e limite:** O segundo salto encolhe a área da queda e perde o tranco que arrasta o passo rival; gastar a pirueta cedo demais deixa o acrobata sem defesa aérea se a emboscada aperta no pouso.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Fizz#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-fizz-lancar-isca — Lançar Isca (Fizz R)
-`sistema: haki · escola: Vontade de Sentina · estágio: 5 · rank: B · campeão: Fizz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Arremessa um peixe de isca que atravessa guardas comuns e gruda no primeiro combatente forte acertado; quanto maior o trajeto da isca, maior o tubarão que arromba o piso por baixo, jogando os inimigos ao ar e travando quem fica por perto.
-**Custo e limite:** De perto a isca atrai só um bicho pequeno e fácil de conter, perdendo o tamanho assustador do ataque longo; o aviso sonoro e o círculo na água dão folga para quem corre do centro antes da mordida.
+## RUN-HAB-fizz-lancar-isca — Chamariz de Tubarão
+`original: sim · sistema: haki · escola: Vontade de Sentina · estágio: 5 · rank: B · campeão: Fizz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Atira um peixe miúdo que ignora escolta fraca e gruda no primeiro lutador de peso acertado; quanto mais longe a isca voa, maior o tubarão que arromba o piso por baixo, jogando os inimigos para o alto e segurando quem fica por perto.
+**Custo e limite:** Jogada à queima-roupa a isca puxa só um bicho pequeno e manso, sem metade do susto da longa distância; o barulho e o aro desenhado na água dão folga para quem corre do centro antes da abocanhada.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Fizz#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-galio-esmagada-colossal — Esmagada Colossal (Galio P)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: B · campeão: Galio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Periodicamente o punho pesado de petricita acende e Galio soca o chão com uma onda de choque que sacode todos ao redor da vítima; cada técnica sua que acerta inimigos fortes adianta a volta desse braço carregado.
-**Custo e limite:** A batida de área anuncia-se no brilho branco das pedras no punho e acontece em cadência lenta quando o colosso luta sozinho; longe de rivais que troquem golpe, o reforço tarda a retornar.
+## RUN-HAB-galio-esmagada-colossal — Soco de Pedra Branca
+`original: sim · sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: B · campeão: Galio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** De tempos em tempos a pedra branca no punho acende e Galio soca o chão abrindo uma onda pesada que chacoalha todos em volta da vítima; cada técnica sua que acerta rival forte encurta a espera por esse braço carregado.
+**Custo e limite:** O brilho claro avisa a pancada de longe e volta devagar quando o gigante anda sem trocação; longe de quem aceite pancada, o punho demora uma eternidade para acender.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Galio#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-galio-ventos-de-guerra — Ventos de Guerra (Galio Q)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: A · campeão: Galio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Bate as asas de pedra lançando duas rajadas curvas que se encontram à frente num redemoinho espesso de vento e pó branco, moendo sobretudo adversários robustos que insistem em ficar dentro do funil.
-**Custo e limite:** O encontro das rajadas acontece sempre à distância fixa na frente do peito; inimigos ágeis recuam fora da borda ou avançam direto no colo de Galio antes do furacão se fechar.
+## RUN-HAB-galio-ventos-de-guerra — Tromba de Asa Batida
+`original: sim · sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: A · campeão: Galio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Bate as asas de cantaria soltando duas rajadas curvas que se chocam adiante num redemoinho grosso de vento e pó branco, ralando mais fundo lutadores parrudos que insistem em morar dentro do funil.
+**Custo e limite:** O encontro das rajadas cai sempre no mesmo ponto à frente do peito; gente ágil sai fora da borda ou corre direto para baixo do queixo de Galio antes do furacão fechar.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Galio#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-galio-escudo-de-durand — Escudo de Durand (Galio W)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: A · campeão: Galio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sustenta uma camada natural de petricita contra feitiços hostis; ao segurar os braços junto ao tronco, o colosso desacelera para absorver golpes com força e, ao soltar, dispara um berro provocante que puxa todos por perto a golpeá-lo.
-**Custo e limite:** A pose fechada deixa a caminhada pesada e permite que atiradores escapem da roda antes do grito; interrupções bruscas que quebrem a postura cortam o alcance inteiro da provocação.
+## RUN-HAB-galio-escudo-de-durand — Muralha de Chamar Briga
+`original: sim · sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: A · campeão: Galio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Mantém uma casca de pedra branca que bebe parte dos feitiços inimigos; segurando os braços perto do peito, fica mais lento para engolir pancada firme e, ao soltar, solta um berro que obriga todo mundo ali perto a vir bater nele.
+**Custo e limite:** Fechar a guarda amarra as passadas e deixa atirador escapar da roda antes do grito; pancada forte que quebre a postura zera de vez o alcance da provocação.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Galio#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-galio-soco-justiceiro — Soco Justiceiro (Galio E)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: A · campeão: Galio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recua um passo largo para tomar embalo e dispara num soco baixo de pedra, varrendo o piso até atingir um adversário forte e lançá-lo para o alto num estrondo seco.
-**Custo e limite:** O passinho para trás telegrafa a direção da investida e não atravessa paredes grossas; tropas menores ficam pelo caminho, mas qualquer rival forte parado à frente estanca a corrida na hora.
+## RUN-HAB-galio-soco-justiceiro — Recuo de Aríete
+`original: sim · sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: A · campeão: Galio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Dá um passo largo para trás tomando fôlego e dispara num soco baixo de rocha, varrendo o piso até trombar no primeiro rival de peso e jogá-lo para o alto num estalo seco.
+**Custo e limite:** O recuo inicial entrega a linha inteira da investida e não atravessa paredão grosso; marujo pequeno voa pro lado, mas qualquer lutador firme parado no eixo trava a corrida na hora.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Galio#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-galio-entrada-heroica — Entrada Heroica (Galio R)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: S · campeão: Galio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Escolhe um aliado sob aperto em outra ponta do campo, veste o companheiro e os vizinhos com blindagem branca contra feitiços e salta do céu num mergulho retumbante que arremessa ao alto todos os rivais próximos do ponto de queda.
-**Custo e limite:** A descida leva instantes demorados com o círculo desenhado no chão, entregando tempo para a oposição recuar ou derrubar o alvo antes da chegada; além disso, o salto só funciona onde existe um aliado em pé.
+## RUN-HAB-galio-entrada-heroica — Queda de Âncora Viva
+`original: sim · sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: S · campeão: Galio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Mira um companheiro em aperto lá longe, veste ele e os vizinhos com manto branco que segura magia e despenca do céu num tranco surdo que atira para o alto todo rival perto do pouso.
+**Custo e limite:** A descida demora com o círculo bem visível no assoalho, dando margem para o bando adversário fugir ou derrubar o aliado antes da chegada; sem companheiro de pé para mirar, o salto nem acontece.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Galio#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-gangplank-julgamento-de-fogo — Julgamento de Fogo (Gangplank P)
-`sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: B · campeão: Gangplank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Embebeda o sabre em breu incandescente para que a próxima cutilada ateie brasa que atravessa qualquer couraça de ferro e acelere a própria corrida pelo convés; detonar um barril de pólvora reacende a chama na lâmina sem esperar.
-**Custo e limite:** Sem barris por perto ou pausas para acender o fio, o corte ardente aparece de forma espaçada; contra alvos que atiram longe e não aceitam troca de espada, a brasa quase não toca carne.
+## RUN-HAB-gangplank-julgamento-de-fogo — Sabre de Breu Aceso
+`original: sim · sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: B · campeão: Gangplank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Passa o sabre no breu aceso para que a próxima cutilada cole brasa que atravessa couraça grossa e ainda embale a corrida pelo convés; estourar uma barrica de pólvora reacende o fio sem esperar.
+**Custo e limite:** Sem barrica armada ou pausa curta para avivar a lâmina, a queimadura volta devagar; contra quem atira longe e corre de espadada, o breu quase não acha camisa para acender.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Gangplank#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-gangplank-negociarrr — Negociarrr (Gangplank Q)
-`sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: A · campeão: Gangplank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Puxa a garrucha pesada do cinto e dispara um tiro seco com impacto de espadada direta; abater tropas ou estourar inimigos com essa bala rende moedas extras e serpentes de prata para melhorar o navio fundeado.
-**Custo e limite:** O disparo gasta fôlego rápido se usado sem critério e prende o capitão por um instante na mira; em briga apertada, cada tiro usado na coleta de moedas deixa o oponente principal sem resposta.
+## RUN-HAB-gangplank-negociarrr — Tiro de Pedir Troco
+`original: sim · sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: A · campeão: Gangplank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Saca a garrucha pesada e solta um chumbo seco com força de corte direto; liquidar marujo ou inimigo nessa bala pinga moedas a mais e fichas de prata para equipar o navio ancorado.
+**Custo e limite:** Disparar à toa seca rápido o fôlego e prende o braço por um instante na mira; em briga apertada, cada tiro gasto catando troco deixa o rival principal sem troco nenhum.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Gangplank#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-gangplank-remover-escorbuto — Remover Escorbuto (Gangplank W)
-`sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: A · campeão: Gangplank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Morde um pedaço grosso de cítrico salgado e cospe as sementes, limpando num só trago venenos, grilhões, encantos, pânicos e amarras enquanto estanca feridas com vigor maior quanto pior estiver o castigo.
-**Custo e limite:** Mastigar a fruta pede pausa breve no uso das mãos e consome boa parte do fôlego disponível; comer cedo com saúde quase cheia joga fora o alívio que salvaria a pele sob cerco pesado.
+## RUN-HAB-gangplank-remover-escorbuto — Lima de Quebra-Trava
+`original: sim · sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: A · campeão: Gangplank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Morde uma talhada grossa de lima salgada e cospe os caroços, lavando num só gole venenos, amarras, encantos, sustos e correntes enquanto tapa feridas com vigor maior quanto mais feio está o estrago.
+**Custo e limite:** Mastigar a fruta ocupa a boca e uma das mãos e cobra boa fatia do fôlego; comer de bucho quase intacto desperdiça o remédio que salvaria o couro num aperto bravo.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Gangplank#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-gangplank-barril-de-polvora — Barril de Pólvora (Gangplank E)
-`sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: A · campeão: Gangplank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Planta barris atarracados de pólvora negra cujo pavio queima devagar até o ponto certo de estouro; furá-los com tiro ou sabre explode uma onda escaldante que fura armadura grossa, freia passos e acende em cadeia cada barril vizinho.
-**Custo e limite:** O pavio demora a armar e qualquer inimigo ligeiro pode quebrar o barril com um toque antes da detonação; errar o compasso do estouro transforma armadilha cara em madeira partida de graça.
+## RUN-HAB-gangplank-barril-de-polvora — Barrica de Pavio Curto
+`original: sim · sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: A · campeão: Gangplank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Planta barricas barrigudas de pólvora preta cujo pavio arde devagar até armar; acertar tiro ou sabre nelas estoura onda quente que rasga armadura, segura bota e acende em fila toda barrica vizinha.
+**Custo e limite:** O pavio demora a ficar no ponto e qualquer inimigo esperto estraçalha a madeira num toque antes do estouro; errar o compasso transforma armadilha cara em lenha molhada.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Gangplank#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-gangplank-barragem-de-canhao — Barragem de Canhão (Gangplank R)
-`sistema: haki · escola: Vontade de Sentina · estágio: 5 · rank: S · campeão: Gangplank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara um sinalizador que manda o navio ancorado fora da vista despejar uma chuva cadenciada de balas de ferro sobre uma grande faixa distante, prendendo os pés de quem atravessa o círculo; serpentes de prata aprimoram tiro central, ritmo ou vento aliado.
-**Custo e limite:** A área fica clara sob a sombra das balas e quem corre pelas bordas escapa sem levar a saraivada inteira; dentro de cavernas ou sem visão segura do alvo, o desperdício de munição cobra caro.
+## RUN-HAB-gangplank-barragem-de-canhao — Sinalizador de Salva
+`original: sim · sistema: haki · escola: Vontade de Sentina · estágio: 5 · rank: S · campeão: Gangplank · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Atira um sinalizador no alto e o casco fundeado fora da vista despeja uma chuva cadenciada de balas de ferro sobre uma faixa larga, travando quem atravessa o círculo; fichas de prata melhoram o tiro central, a cadência ou o vento aliado.
+**Custo e limite:** O desenho da salva entrega a área inteira e quem corre pela beirada passa sem sentir o grosso da saraivada; debaixo de rocha ou sem vista limpa, é só pólvora jogada fora.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Gangplank#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-garen-perseveranca — Perseverança (Garen P)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: C · campeão: Garen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Após escapar sem levar golpes de combatentes fortes ou feras pesadas por alguns passos, Garen acerta a respiração sob o aço da couraça e fecha cortes contínuos com vigor firme.
-**Custo e limite:** Qualquer flechada perdida ou toque venenoso de rival interrompe a recomposição imediatamente; a couraça fecha hematomas fora da linha de fogo, mas não salva quem mergulha direto em emboscadas sem recuar.
+## RUN-HAB-garen-perseveranca — Respiro de Couraça
+`original: sim · sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: C · campeão: Garen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Longe de pancada forte ou garra pesada por alguns instantes, Garen acerta o peito dentro da couraça e vai fechando cortes e arranhões num passo constante.
+**Custo e limite:** Qualquer flecha perdida ou raspão envenenado corta o conserto na hora; o fôlego remenda ferida fora da linha de fogo, mas não salva quem mergulha de cabeça em cerco sem saber recuar.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Garen#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-garen-acerto-decisivo — Acerto Decisivo (Garen Q)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Garen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sacode as pernas livrando-se de amarras que reduzem o passo, dispara numa corrida decidida com a espada acima da cabeça e desce o golpe pesado para abalar o crânio e calar técnicas inimigas por um momento.
-**Custo e limite:** Não quebra travas completas nem paralisias, servindo apenas contra lentidão nas botas; a corrida em linha reta expõe o cavaleiro a tiros longos e avisa exatamente quando o silêncio vai cair.
+## RUN-HAB-garen-acerto-decisivo — Cutelada de Calar Boca
+`original: sim · sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Garen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Sacode as botas largando amarras que atrapalham o passo, arranca numa corrida firme de espadão erguido e desce uma pancada seca que chacoalha o juízo e cala técnicas rivais por um momento.
+**Custo e limite:** Não rompe corrente inteira nem paralisia, servindo só contra lentidão nas pernas; correr em linha reta escancara o peito para atirador atento e canta na certa a hora do corte.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Garen#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-garen-coragem — Coragem (Garen W)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Garen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada inimigo ou soldado derrubado engrossa a resistência natural da armadura com o tempo; ao acionar a guarda, um escudo breve segura pancadas e reduz drasticamente a duração de empurrões ou atordoamentos.
-**Custo e limite:** A proteção firme dura poucos batimentos de coração e pede leitura precisa antes do impacto mais grosso; acioná-la contra golpes menores deixa Garen desprotegido quando a verdadeira carga chega.
+## RUN-HAB-garen-coragem — Casca de Veterano
+`original: sim · sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Garen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cada rival ou escolta derrubado engrossa a resistência natural da placa; ao fechar a guarda, um escudo curto amortece porradas pesadas e encurta bastante empurrões ou atordoamentos.
+**Custo e limite:** A carcaça dura só poucos respiros e pede olho vivo antes do baque grosso; queimar a defesa contra golpe bobo deixa Garen pelado quando a martelada de verdade desce.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Garen#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-garen-julgamento — Julgamento (Garen E)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · campeão: Garen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Gira o corpo maciço como um pião de aço com a espada estendida em volta, fatiando todos que o cercam várias vezes; o alvo mais próximo recebe o fio cheio e tem a couraça gasta após voltas repetidas.
-**Custo e limite:** O giro reduz a capacidade de reagir com outros golpes enquanto a lâmina roda e não alcança quem foge para longe; contra oponentes móveis que empurram para trás, Garen roda sozinho no vazio.
+## RUN-HAB-garen-julgamento — Peneira de Espadão
+`original: sim · sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · campeão: Garen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Roda o tronco pesado com a espada estendida feito pá de moinho, retalhando quem fecha o cerco ao redor; o alvo mais colado sente o fio cheio e perde rigidez na couraça depois de várias voltas.
+**Custo e limite:** Enquanto gira, não consegue emendar outro golpe e não alcança quem abre distância; diante de rival ligeiro que empurra para longe, Garen vira pião rodando no vento.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Garen#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-garen-justica-demaciana — Justiça Demaciana (Garen R)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: A · campeão: Garen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue o braço apontando um rival já surrado e faz desabar sobre ele uma espada colossal de aço claro que rasga blindagem sem cerimônia e golpeia tanto mais brutal quanto menos fôlego resta à presa.
-**Custo e limite:** A lâmina cai apenas sobre um corpo escolhido e pede proximidade firme para cravar o veredito; despejada cedo contra quem ainda guarda vigor pleno, deixa a vítima de pé e queima o trunfo inteiro.
+## RUN-HAB-garen-justica-demaciana — Descida do Cutelo Claro
+`original: sim · sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: A · campeão: Garen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Aponta o braço para um oponente já moído de apanhar e faz desabar sobre ele um cutelo enorme de aço claro que atravessa blindagem sem pedir licença e pesa ainda mais conforme falta fôlego à vítima.
+**Custo e limite:** Só cai em cima de um único corpo e cobra proximidade segura para cravar a sentença; soltar cedo contra alguém inteiro deixa a presa de pé e joga fora a melhor carta.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Garen#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-gnar-furia-genetica — Fúria Genética (Gnar P)
-`sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: D · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada golpe trocado aquece o sangue do pequeno caçador até a raiva transbordar: então ele cresce numa fera peluda gigantesca com ossos grossos, alcance bruto e fôlego ampliado, voltando ao porte miúdo cansado quando o surto esfria.
-**Custo e limite:** A transformação dispara quando a fúria enche e não espera a hora ideal do bando; em forma gigante o passo pesa e, logo após encolher, o corpo recusa acumular raiva nova por um período curto.
+## RUN-HAB-gnar-furia-genetica — Sangue Subindo ao Topo
+`original: sim · sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: D · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cada troca de pancada esquenta o sangue do caçador miúdo até a raiva derramar: o corpo estica numa fera peluda de ossos grossos, braço longo e couro duro, voltando ao tamanho pequeno e esbaforido quando a fervura passa.
+**Custo e limite:** A virada dispara assim que o sangue ferve, sem esperar a hora boa da briga; gigante ele caminha pesado, e ao murchar de volta recusa juntar raiva nova por um trecho curto.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Gnar#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-gnar-bumerangue-pedregulho — Bumerangue / Pedregulho (Gnar Q)
-`sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: C · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pequeno, atira um bumerangue de osso que fere, desacelera e curva de volta para a mão apanhá-lo mais rápido; gigante, arranca um pedregulho enorme do chão e lança reto, podendo catar a pedra caída para atirar outra logo.
-**Custo e limite:** Perder o retorno do osso ou deixar o rochedo longe atrás das costas alonga bastante o intervalo até o próximo arremesso; em corredores apinhados, tropas menores travam o impacto antes do alvo desejado.
+## RUN-HAB-gnar-bumerangue-pedregulho — Osso de Ida e Volta / Matacão
+`original: sim · sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: C · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Pequeno, atira um osso curvo que fere, arrasta a bota e volta rodando para a mão apanhar mais cedo; grandalhão, arranca um matacão do chão e manda reto, podendo recolher a pedra caída para outro lançamento rápido.
+**Custo e limite:** Perder a volta do osso ou largar a rocha longe demais atrás das costas estica bastante a espera; em passarela cheia, marujo menor segura a pancada antes do alvo que importa.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Gnar#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-gnar-hiperativo-safanao — Hiperativo / Safanão (Gnar W)
-`sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: C · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Na forma miúda, cada terceira pancada ou bumerangue estoura energia feroz sob a pele e acende corrida leve nos pés; como gigante, ergue as patas dianteiras e despeja um safanão em faixa reta que deixa inimigos tontos.
-**Custo e limite:** Pequeno exige manter três toques seguidos no mesmo rival sem perder a cadência; já o safanão gigante ergue os braços por um momento visível, dando brecha para espadachins rolarem para fora da trilha.
+## RUN-HAB-gnar-hiperativo-safanao — Pique de Três / Tapão de Tronco
+`original: sim · sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: C · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** No porte miúdo, cada terceiro golpe ou arremesso estoura ímpeto quente nos músculos e embala corrida ligeira; gigante, levanta as duas patas e baixa um tapão numa faixa reta que deixa o alvo vendo estrelas.
+**Custo e limite:** Pequeno depende de cravar três toques sem quebrar a cadência no mesmo oponente; já o tapão gigante levanta os braços à mostra, dando folga para quem se joga para fora do eixo.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Gnar#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-gnar-pirueta-encontrao — Pirueta / Encontrão (Gnar E)
-`sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: C · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pequeno, salta em pirueta leve que quica mais longe se tocar cabeça, barril ou aliado no meio do voo — disparando a transformação já no ar se a raiva bater no topo; gigante, avança num encontrão pesado que estremece a área de queda.
-**Custo e limite:** A pirueta perde o segundo salto se errar o apoio, e o encontrão enorme é lento para corrigir rota; cair dentro de uma roda fechada logo após encolher deixa a criatura pequena cercada sem couro grosso.
+## RUN-HAB-gnar-pirueta-encontrao — Quique Leve / Trombada de Rocha
+`original: sim · sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: C · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Pequeno, dá um salto ágil que quica mais longe ao pisar em cabeça, barrica ou companheiro no caminho — virando fera já no ar se a raiva bater no talo; gigante, atira o corpanzil num encontrão que balança o chão inteiro.
+**Custo e limite:** Errar o apoio corta o segundo quique e o encontrão enorme não vira rota no meio do voo; aterrissar no centro do cerco logo na hora de encolher deixa o miúdo sem couro grosso para aguentar.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Gnar#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-gnar-gnar — GNAR! (Gnar R)
-`sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: B · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Apenas em forma gigante, abre os braços peludos e arremessa todos os inimigos por perto numa mesma direção escolhida; quem bate com as costas em parede, tronco ou amurada sofre choque brutal e cai tonto no chão.
-**Custo e limite:** Em praça aberta longe de obstáculos sólidos, o empurrão só joga os rivais adiante sem atordoar de verdade; esperar demais fora da transformação desperdiça a janela e reduz tudo a rosnado curto.
+## RUN-HAB-gnar-gnar — Arrasto até a Amurada
+`original: sim · sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: B · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Só enquanto gigante, abre os braços compridos e joga todo mundo por perto na direção escolhida; quem bate as costas em parede, tronco ou amurada de navio leva tranco pesado e desaba zonzo no tabuado.
+**Custo e limite:** Em praça aberta sem madeira ou rocha para esbarrar, o empurrão só espalha os rivais sem tontear direito; enrolar fora da forma grande gasta a janela e vira apenas berro rouco.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Gnar#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-gragas-happy-hour — Happy Hour (Gragas P)
-`sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: D · campeão: Gragas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sempre que apronta uma manobra com o tonel, Gragas vira um gole fundo da mistura gelada de Freljord. O calor alcoólico aquece o peito, estanca escoriações leves e devolve o fôlego no meio da briga.
-**Custo e limite:** O barril não rende milagre seguido; depois do gole, o estômago e o próprio casco pedem um bom respiro antes que outra talagada surta efeito.
+## RUN-HAB-gragas-happy-hour — Talagada de Intervalo
+`original: sim · sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: D · campeão: Gragas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Depois de armar qualquer travessura com o tonel, Gragas entorna um gole fundo de bebida gelada de Freljord. O calor desce pelo peito, fecha arranhão raso e levanta o ânimo bem no meio da baderna.
+**Custo e limite:** Nem barril cheio faz milagre seguido; após cada golada, a barriga e as tábuas do tonel cobram um respiro bom antes do próximo trago render efeito.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Gragas#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-gragas-jogar-o-barril — Jogar o Barril (Gragas Q)
-`sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · campeão: Gragas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Gragas rola o tonel cheio até o trecho escolhido, onde o líquido começa a ferver e estufar as aduelas de madeira. Estourado às pressas ele já empapa e arrasta o passo de quem tá perto; se fermentar até a tampa ranger, explode em espuma grossa que castiga o grupo e trava ainda mais as pernas.
-**Custo e limite:** Quem repara no tonel inchando no chão desvia a tempo da poça, e o cheiro forte de cerveja derramada deixa claro onde Gragas quer fechar a rua.
+## RUN-HAB-gragas-jogar-o-barril — Tonel de Fermentar
+`original: sim · sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · campeão: Gragas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Gragas rola o tonel até o canto escolhido, onde o líquido borbulha e estufa os aros de ferro. Aberto cedo já ensopa e segura as pernas de quem está por perto; deixando fermentar até o tampo chiar, estoura espuma grossa que castiga o bando e trava bem mais o passo.
+**Custo e limite:** Quem nota o casco inchando no assoalho escapa fora da poça a tempo, e o cheiro azedo de cevada entrega de cara onde Gragas quer interditar a rua.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Gragas#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-gragas-furia-da-bebedeira — Fúria da Bebedeira (Gragas W)
-`sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · campeão: Gragas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O cervejeiro inclina o barril sobre os ombros e sorve um trago longo que amortece parte das pancadas enquanto o rosto fica vermelho. Em seguida, o próximo encontro desce com um golpe de tonel pesado que esmaga o alvo e respinga impacto nos vizinhos.
-**Custo e limite:** Durante a golada ele anda devagar e sem guarda no rosto; quem segura um empurrão certeiro ou espera a fervura baixar escapa do tranco pesado.
+## RUN-HAB-gragas-furia-da-bebedeira — Gole de Couro Grosso
+`original: sim · sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · campeão: Gragas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** O tonel sobe ao ombro para um trago comprido que amortece parte das porradas enquanto as bochechas esquentam. Logo depois, a próxima pancada cai com a barriga da pipa cheia, moendo o alvo e sacudindo quem encosta ao lado.
+**Custo e limite:** Enquanto engole o gole ele caminha mole e com o queixo aberto; empurrão na hora certa ou esperar a fervura esfriar tira o peso da batida.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Gragas#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-gragas-barrigada — Barrigada (Gragas E)
-`sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: C · campeão: Gragas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Gragas firma as botas e dispara de barriga estufada como um aríete de carne e madeira. Ao trombar no primeiro obstáculo, projeta o rival para trás e sacode todo mundo comprimido ao lado com um tranco de tirar o ar.
-**Custo e limite:** O primeiro corpo ou escombro no caminho interrompe a arrancada inteira, então um tanque bem plantado segura o choque antes que ele alcance quem está atrás.
+## RUN-HAB-gragas-barrigada — Pançada de Aríete
+`original: sim · sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: C · campeão: Gragas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Gragas firma o salto das botas e dispara de barriga para frente feito aríete de pipa e carne. Ao trombar no primeiro sujeito, joga o alvo para trás e sacode todo mundo prensado junto com um tranco de esvaziar o pulmão.
+**Custo e limite:** Qualquer corpo parrudo ou caixote atravessado segura a arrancada toda, deixando um escudo bem plantado engolir o baque antes da retaguarda.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Gragas#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-gragas-barril-explosivo — Barril Explosivo (Gragas R)
-`sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: B · campeão: Gragas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com os dois braços, Gragas lança seu tonel de guerra num arco alto até o coração do bando rival. No impacto, a tampa salta e o estouro de bebida e estilhaços arremessa todo mundo para longe do centro da cratera, desmontando qualquer formação cerrada.
-**Custo e limite:** O voo alto dá margem pra quem olha pro céu tentar rolar fora da zona de queda, e um arremesso torto pode jogar o inimigo justo pro abrigo dos aliados dele.
+## RUN-HAB-gragas-barril-explosivo — Estouro de Adega
+`original: sim · sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: B · campeão: Gragas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Com os dois braços, Gragas joga o tonel de reserva num arco alto direto no miolo do bando inimigo. Ao bater, a tampa voa e o estouro de bebida e estilhaço empurra todo mundo longe do centro, abrindo qualquer formação fechada.
+**Custo e limite:** O voo alto deixa quem vigia o céu rolar fora da marca de queda, e mira torta pode até empurrar o freguês para o colo seguro dos aliados dele.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Gragas#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-graves-nova-destino — Nova Destino (Graves P)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: D · campeão: Graves · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A espingarda Destino cospe um leque largo de chumbo grosso que rasga tudo à queima-roupa e chega a empurrar alvos mais leves quando os balins acertam em cheio. A coronha pesada treme no ombro e deixa cheiro de pólvora preta no ar.
-**Custo e limite:** O tambor carrega apenas dois cartuchos antes de obrigar Graves a abrir o cano e municiar de novo; além disso, troncos, caixotes ou o primeiro corpo na frente seguram a chumbada inteira.
+## RUN-HAB-graves-nova-destino — Bacamarte de Dois Tiros
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: D · campeão: Graves · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** O bacamarte pesado cospe um leque aberto de chumbo grosso que rasga tudo de perto e ainda joga alvo leve para trás quando os balins batem cheios. A coronha soca o ombro e espalha fumaça azeda de pólvora.
+**Custo e limite:** Só cabem dois cartuchos no cano antes de Graves precisar abrir a trava e municiar outra vez; tronco, barril ou o primeiro peito na frente engolem a chumbada inteira.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Graves#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-graves-fim-da-linha — Fim da Linha (Graves Q)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Graves · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Graves dispara uma carga de pólvora que corre rente ao chão em linha reta e arma duas pontas laterais ao fim do percurso. Pouco depois o rastilho estoura de ponta a ponta, mas se bater direto numa parede sólida a explosão volta sem demora e varre o corredor inteiro.
-**Custo e limite:** Em campo aberto há uma pausa curta antes do estouro que permite pular para o lado, e o clarão denuncia a mira antes mesmo da fumaça subir.
+## RUN-HAB-graves-fim-da-linha — Rastilho de Rebote
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Graves · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Graves solta uma carga de pólvora que corre rente ao assoalho e arma duas pontas para os lados no fim do caminho. Pouco depois o rastilho explode de ponta a ponta — e se bater em parede firme, volta na hora varrendo o corredor inteiro.
+**Custo e limite:** Em cais aberto sobra uma pausa curta antes do pipoco para pular de lado, e o clarão denuncia a mira antes da fumaça subir.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Graves#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-graves-cortina-de-fumaca — Cortina de Fumaça (Graves W)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Graves · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Graves arremessa uma lata de piche e pólvora úmida que arrebenta num anel espesso de neblina negra. Quem fica lá dentro perde de vista tudo além do próprio braço, sente o peito arder e anda tropeçando na saída.
-**Custo e limite:** A nuvem cobre só um pedaço estreito da rua e não segura quem dá um passo largo pra fora do aro, enquanto a lata voa em curva visível pelo ar.
+## RUN-HAB-graves-cortina-de-fumaca — Lata de Piche Úmido
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Graves · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Graves joga uma lata de piche e pólvora molhada que rebenta num aro espesso de fumaceira preta. Quem fica ali dentro não enxerga um palmo à frente, arde a garganta e sai tropeçando.
+**Custo e limite:** A nuvem tampa apenas um trecho estreito da viela e não amarra quem dá passo largo para fora, além de a lata descrever arco fácil de acompanhar pelo ar.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Graves#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-graves-saque-rapido — Saque Rápido (Graves E)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: C · campeão: Graves · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Num deslize lateral de bota, Graves sai da linha de tiro ao mesmo tempo em que empurra um cartucho novo direto pra culatra. Cada avanço firme no meio da troca enrijece a postura dele contra pancadas de perto.
-**Custo e limite:** A arrancada cobre pouca distância e concentra firmeza apenas contra aço e soco frontal, deixando o peito vulnerável a feitiços pesados e ataques vindos de longe.
+## RUN-HAB-graves-saque-rapido — Deslize de Municiar
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: C · campeão: Graves · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Num deslize curto de lado, Graves sai da mira inimiga enquanto soca um cartucho novo na culatra. Cada avanço teimoso no meio da trocação endurece a postura contra aço e pancada de perto.
+**Custo e limite:** O arranco vence poucos palmos e firma o couro só contra porrada e corte frontal, deixando o peito macio para magia pesada e bala vinda de longe.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Graves#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-graves-efeito-colateral — Efeito Colateral (Graves R)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: B · campeão: Graves · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Graves encaixa um cartucho colossal de demolição e puxa o gatilho, jogando o próprio corpo para trás com o coice brutal. O projétil explode ao atingir o primeiro alvo ou no fim da corrida e abre um leque ardente de estilhaços que varre quem estiver escondido atrás.
-**Custo e limite:** O tranco do coice o afasta da briga e pode até colocá-lo mal posicionado, além de o tiro único passar direto se o alvo der um passo esperto para a lateral.
+## RUN-HAB-graves-efeito-colateral — Coice de Demolição
+`original: sim · sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: B · campeão: Graves · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Graves enfia um cartucho de quebrar convés e puxa o gatilho, sendo jogado para trás pelo coice bruto. A carga estoura no primeiro corpo ou no fim da linha e abre um leque de estilhaço ardente atrás do alvo.
+**Custo e limite:** O tranco joga o atirador para trás e pode colocá-lo em canto ruim; além disso, o tiro único passa direto se o rival escorrega meio passo para o lado.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Graves#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-gwen-mil-retalhos — Mil Retalhos (Gwen P)
-`sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 1 · rank: C · campeão: Gwen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada estocada das tesouras gigantes ou picada de agulha de Gwen deixa um brilho azul-pálido que desfia o vigor até de adversários encouraçados. Parte dessa costura espiritual volta para o corpo de pano e linha dela, fechando arranhões durante a troca.
-**Custo e limite:** Sem acertar golpes seguidos em carne viva, o fio não puxa nada de volta e ela sente o cansaço rápido contra quem mantém distância.
+## RUN-HAB-gwen-mil-retalhos — Pesponto de Puxar Fôlego
+`original: sim · sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 1 · rank: C · campeão: Gwen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cada corte das tesouras enormes ou picada de agulha de Gwen deixa um brilho azulado que desfia o fôlego até de rival encouraçado. Parte dessa linha espiritual retorna para o corpo costurado dela, fechando arranhão enquanto briga.
+**Custo e limite:** Longe de carne viva para cortar seguido, o fio volta vazio e o cansaço bate ligeiro diante de quem segura distância.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Gwen#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-gwen-corte-e-recorte — Corte e Recorte (Gwen Q)
-`sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 2 · rank: B · campeão: Gwen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Gwen bate as lâminas em sequência veloz num cone curto à sua frente, multiplicando as tesouradas conforme acumula embalo dos golpes anteriores. A costura exata no meio da faixa rasga armadura pesada e solta fagulhas de névoa azul.
-**Custo e limite:** Ela precisa plantar os pés para abrir e fechar a tesoura, o que dá brecha para um inimigo ágil escorregar pra fora do eixo central onde o corte dói de verdade.
+## RUN-HAB-gwen-corte-e-recorte — Tesourada de Miolo
+`original: sim · sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 2 · rank: B · campeão: Gwen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Gwen bate as lâminas em sequência num cone curto à frente, aumentando o número de tesouradas quanto mais ritmo juntou antes. A costura reta no meio da faixa morde placa grossa e espalha fagulha clara.
+**Custo e limite:** Precisa cravar os pés para abrir e fechar o ferro, dando brecha para oponente ligeiro sair do eixo central onde o corte pesa de verdade.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Gwen#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-gwen-nevoa-sagrada — Névoa Sagrada (Gwen W)
-`sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 2 · rank: B · campeão: Gwen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma cúpula redonda de névoa luminosa se fecha em torno da costureira, enrijecendo suas defesas e aparando setas, tiros e encantamentos arremessados do lado de fora. Quando Gwen dá o primeiro passo para longe da borda, o domo inteiro desliza atrás dela.
-**Custo e limite:** Qualquer lutador que cruze a cortina e entre no círculo toca nela sem obstáculo, e a proteção acompanha o deslocamento dela apenas uma vez antes de se desfazer.
+## RUN-HAB-gwen-nevoa-sagrada — Redoma de Linha Fina
+`original: sim · sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 2 · rank: B · campeão: Gwen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Uma cúpula clara de neblina sobe em volta da costureira, endurecendo a guarda e desviando flecha, bala e feitiço vindos de fora. Quando Gwen dá o primeiro passo para fora da borda, o domo escorrega junto atrás dela.
+**Custo e limite:** Qualquer briguento que entre no círculo encosta nela sem empecilho, e a cúpula só acompanha a caminhada uma vez antes de sumir no ar.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Gwen#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-gwen-avanco-afiado — Avanço Afiado (Gwen E)
-`sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 3 · rank: B · campeão: Gwen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Gwen dispara sobre um fio tenso de costura, embalando o giro das mãos para cortar mais depressa e alongar o alcance das duas metades da tesoura. O tecido estala baixo a cada estocada curta.
-**Custo e limite:** O salto é modesto e exige voltar ao corpo a corpo rápido; se errar a aproximação e não alcançar nenhum alvo, a cadência esfria logo.
+## RUN-HAB-gwen-avanco-afiado — Corrida de Carretel
+`original: sim · sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 3 · rank: B · campeão: Gwen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Gwen escorrega sobre um fio esticado, acelerando o pulso para bater a tesoura mais depressa e esticar o alcance das duas pontas. O tecido assobia baixo a cada estocada curta.
+**Custo e limite:** O deslocamento é curto e pede retorno imediato ao combate colado; errar a distância e não raspar em ninguém esfria logo a cadência.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Gwen#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-gwen-ponto-cruz — Ponto-Cruz (Gwen R)
-`sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 5 · rank: A · campeão: Gwen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Gwen ergue o pulso e dispara agulhas compridas de luz pálida em três levas crescentes: primeiro uma, depois um leque estreito e por fim uma saraivada densa. As pontas atravessam filas inteiras, travam os calcanhares de quem é espetado e ainda puxam vigor de volta para ela.
-**Custo e limite:** Para soltar a leva seguinte ela precisa manter o ritmo acertando golpes entre uma rajada e outra; errar o alinhamento fino joga fora as pontas num terreno vazio.
+## RUN-HAB-gwen-ponto-cruz — Saraivada de Agulhas
+`original: sim · sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 5 · rank: A · campeão: Gwen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Gwen levanta a mão e manda agulhas longas de brilho pálido em três levas maiores: primeiro uma, depois um leque fino e por fim um chuveiro fechado. As pontas varam fila inteira, pesam as botas acertadas e ainda devolvem vigor para ela.
+**Custo e limite:** Para liberar a leva seguinte precisa manter a pressão acertando golpe entre uma rajada e outra; torto na mira, joga o feixe de ferro no piso vazio.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Gwen#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-hecarim-caminho-da-guerra — Caminho da Guerra (Hecarim P)
-`sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: B · campeão: Hecarim · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O metal frio da alabarda de Hecarim absorve o embalo da própria galopada. Quanto mais rápidos os cascos batem no chão e levantam lama cinzenta, mais pesado e cortante desce o fio da lâmina espectral.
-**Custo e limite:** Enquanto está parado, preso em corrente ou arrastando os cascos no barro espesso, o golpe perde toda aquela fúria de carga.
+## RUN-HAB-hecarim-caminho-da-guerra — Embalo de Casco Frio
+`original: sim · sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: B · campeão: Hecarim · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** O ferro gelado da alabarda de Hecarim guarda o embalo da própria galopada. Quanto mais forte os cascos batem no chão levantando barro cinza, mais pesado desce o fio da lâmina.
+**Custo e limite:** Parado, amarrado em corrente ou patinando na lama grossa, o braço perde toda a vantagem da corrida.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Hecarim#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-hecarim-enfurecido — Enfurecido (Hecarim Q)
-`sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Hecarim · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O cavaleiro semeia pavor girando a alabarda num arco raso e sibilante ao redor dos flancos. Cada corte que acha carne acelera o ritmo do pulso seguinte e deixa o aço ainda mais voraz em brigas demoradas.
-**Custo e limite:** O arco alcança apenas quem encosta nos cascos; se o inimigo se afastar por um instante, a fúria acumulada desmancha no ar.
+## RUN-HAB-hecarim-enfurecido — Alabarda de Roda Curta
+`original: sim · sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Hecarim · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** O cavaleiro rueda a alabarda num arco baixo e chiante em torno dos flancos. Cada corte que morde carne apressa o pulso seguinte e deixa o ferro mais voraz em peleja comprida.
+**Custo e limite:** O aço alcança só quem encosta nos cascos; se o rival descola um instante, o embalo acumulado escapa sem deixar rastro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Hecarim#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-hecarim-espirito-do-pavor — Espírito do Pavor (Hecarim W)
-`sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Hecarim · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma névoa verde-escura gira em torno da carapaça de Hecarim, mordendo a pele dos oponentes presos dentro do círculo e engrossando a resistência da armadura. O tormento de quem apanha ali dentro alimenta o fôlego do próprio cavaleiro.
-**Custo e limite:** O manto só dura um trecho curto da investida e quase não rende sustento se o bando inimigo se abrir e negar alvo perto do anel.
+## RUN-HAB-hecarim-espirito-do-pavor — Aro de Bafo Verde
+`original: sim · sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Hecarim · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Um vapor esverdeado roda ao redor da carapaça de Hecarim, beliscando a pele de quem fica dentro do aro e engrossando o ferro da armadura. O suor de quem apanha ali alimenta o alento do próprio cavaleiro.
+**Custo e limite:** O manto segura só um trecho curto da carga e quase não rende sustento se o bando se abre e foge para longe do círculo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Hecarim#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-hecarim-ataque-devastador — Ataque Devastador (Hecarim E)
-`sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: A · campeão: Hecarim · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Hecarim abaixa o capacete, solta um relincho rouco e dispara em galope desabalado deixando rastros de bruma esverdeada. Ao alcançar o alvo escolhido, o salto de cascos dianteiros arremessa o infeliz para trás, abrindo o flanco dele para o bando.
-**Custo e limite:** Uma vez que o cavaleiro se compromete na investida, a rota vira reta demais; quem ergue uma barreira no caminho ou o empurra para o lado desarma o bote.
+## RUN-HAB-hecarim-ataque-devastador — Galope de Rachar Linha
+`original: sim · sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: A · campeão: Hecarim · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Hecarim baixa o elmo, solta um relincho rouco e arranca em disparada deixando rastro de vapor verde. Quando alcança a vítima, a pancada dos cascos da frente arremessa o infeliz para trás, abrindo o flanco direto para o bando.
+**Custo e limite:** Depois que embalou a investida, o rumo fica reto demais; quem levanta barreira à frente ou dá empurrão lateral desmonta a carga na hora.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Hecarim#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-hecarim-massacre-das-sombras — Massacre das Sombras (Hecarim R)
-`sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: S · campeão: Hecarim · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Hecarim convoca uma tropa de cavaleiros de fumaça verde que galopa lado a lado atravessando paredes baixas e escudos. No instante em que ele crava as patas no destino, o estampido gélido enche os peitos próximos de pânico cego e espalha todo mundo em fuga.
-**Custo e limite:** O bando fantasma corre em linha reta e o medo pega mais forte em quem está perto da queda final; inimigos fora do eixo apenas veem a bruma passar e revidam na volta.
+## RUN-HAB-hecarim-massacre-das-sombras — Estouro de Cavalaria Pálida
+`original: sim · sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: S · campeão: Hecarim · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Hecarim chama uma fila de cavaleiros de névoa esverdeada que galopa junto atravessando muretas e escudos. No instante em que os cascos batem no ponto final, o estouro gelado espalha pânico cego e manda todo mundo correr cada um para um lado.
+**Custo e limite:** A tropa fantasma corre sempre na mesma reta e o susto morde forte só em quem cai perto da chegada; quem fica fora da faixa apenas enxerga a bruma passar e devolve o golpe.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Hecarim#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-heimerdinger-afinidade-hextec — Afinidade Hextec (Heimerdinger P)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · campeão: Heimerdinger · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Perto das próprias torretas de latão ou de muralhas sólidas de porto, Heimerdinger ganha passadas elásticas e rápidas, costurando entre engrenagens com leveza incomum. O cheiro de ozônio e óleo quente guia o ritmo das botas dele.
-**Custo e limite:** Longe das peças assentadas ou fora das pedras da fortificação, a pressa desaparece e ele volta ao passo curto de um inventor carregado de ferramentas.
+## RUN-HAB-heimerdinger-afinidade-hextec — Passo de Oficina Firme
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: D · campeão: Heimerdinger · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Junto das próprias torretas de latão ou de muralha firme de porto, Heimerdinger ganha passo miúdo e elástico, costurando entre engrenagens com leveza de rato de porão. Cheiro de óleo quente e faísca guia a pressa das botas.
+**Custo e limite:** Afastado das peças montadas ou fora das pedras da fortificação, a agilidade vai embora e ele volta ao caminhar pesado de inventor carregado de ferro.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Heimerdinger#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-heimerdinger-torre-evolutiva-h-28g — Torre Evolutiva H-28G (Heimerdinger Q)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · campeão: Heimerdinger · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O inventor monta em poucos gestos uma torreta de bronze com tripé que gira atrás do alvo mais próximo, disparando rajadas firmes enquanto carrega energia azul para soltar um feixe reto e cortante. O mecanismo responde automaticamente quando Heimerdinger acerta outro invento no alvo.
-**Custo e limite:** A peça fica parada no chão e desmorona com alguns golpes diretos; se o inventor se afastar demais da área, a torreta apaga e silencia.
+## RUN-HAB-heimerdinger-torre-evolutiva-h-28g — Tripé de Latão Vigia
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · campeão: Heimerdinger · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Em poucos giros de chave, o inventor arma um tripé de bronze que roda atrás do alvo mais próximo, cuspindo tiros curtos enquanto enche um tubo azul para soltar feixe reto e cortante. A peça dispara o feixe direto quando Heimerdinger acerta outra engenhoca na presa.
+**Custo e limite:** A torreta fica chumbada no chão e desaba após algumas marretadas firmes; se o dono sai para longe demais do perímetro, o aparelho desliga e fica mudo.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Heimerdinger#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-heimerdinger-micro-misseis-hextec — Micro-Mísseis Hextec (Heimerdinger W)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · campeão: Heimerdinger · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Heimerdinger libera da mochila um leque de foguetes miúdos e barulhentos cujas trilhas de fumaça branca dobram conforme o ponto mirado. Ele pode concentrar todos no peito de um único rival ou abrir o leque para varrer uma fileira inteira.
-**Custo e limite:** Qualquer obstáculo no meio intercepta os foguetes antes da hora, e quem sobrevive ao primeiro tranco sente o restante do enxame com bem menos força.
+## RUN-HAB-heimerdinger-micro-misseis-hextec — Leque de Foguetes Miúdos
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: C · campeão: Heimerdinger · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Heimerdinger solta da mochila um leque de foguetes miúdos e barulhentos cuja fumaça branca fecha curva no ponto mirado. Dá para juntar a rajada inteira no peito de um só rival ou espalhar o leque para varrer fila larga.
+**Custo e limite:** Qualquer estaca ou marujo no caminho pega os foguetes antes da hora, e quem sobrevive ao primeiro pipoco recebe o resto do enxame com bem menos estragos.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Heimerdinger#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-heimerdinger-granada-de-tempestade-de-eletrons-c — Granada de Tempestade de Elétrons CH-2 (Heimerdinger E)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: C · campeão: Heimerdinger · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ele arremessa uma esfera de cobre faiscante que quica antes de estourar em relâmpagos secos. Quem fica na borda sente o passo pesar pelo choque, mas quem pega o estouro no meio perde completamente o prumo por um instante.
-**Custo e limite:** A parábola no ar é fácil de ler para olhos atentos, deixando um bom intervalo para sair do miolo antes da faísca bater no chão.
+## RUN-HAB-heimerdinger-granada-de-tempestade-de-eletrons-c — Bola de Cobre Estalante
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: C · campeão: Heimerdinger · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Arremessa uma bola de cobre chiando que quica no chão antes de estourar em relâmpago seco. Quem fica na beira arrasta o pé com o choque, mas quem pega o estouro no miolo perde o equilíbrio por um instante.
+**Custo e limite:** A curva no ar é calma e fácil de acompanhar de olho, sobrando folga boa para sair do centro antes da faísca beijar o tabuado.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Heimerdinger#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-heimerdinger-melhoria — MELHORIA!!! (Heimerdinger R)
-`sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: B · campeão: Heimerdinger · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Heimerdinger gira a chave azul de alta tensão na mochila e turbina a próxima engenhoca de maneira brutal: ergue uma torre gigante de feixes constantes, solta uma chuva comprida de foguetes em ondas ou arremessa uma esfera quicante que racha o chão em vários estouros elétricos.
-**Custo e limite:** A chave superaquece após um único reforço, exigindo que o inventor escolha bem qual engenhoca turbinar enquanto o restante da bolsa continua comum.
+## RUN-HAB-heimerdinger-melhoria — Chave de Alta Pressão
+`original: sim · sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: B · campeão: Heimerdinger · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Heimerdinger vira a chave de alta pressão na mochila e turbina a próxima peça sem pena: ergue uma torreta gigante de feixe grosso, despeja chuva comprida de foguetes em ondas ou lança uma esfera quicante que racha o piso em vários estouros.
+**Custo e limite:** A chave esquenta demais depois de um único reforço, obrigando a escolher bem qual truque vale a carga enquanto o resto da sacola trabalha no modo comum.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Heimerdinger#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-hwei-assinatura-do-visionario — Assinatura do Visionário (Hwei P)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 1 · rank: C · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O primeiro feitiço ofensivo de Hwei deixa uma marca de tinta fresca sob as botas do rival; ao ser atingido por outra pincelada pouco depois, o pigmento acende em espiral e detona sob o alvo num clarão multicolorido.
-**Custo e limite:** Um toque isolado nunca fecha a assinatura, então quem sai da mira ou se afasta dos companheiros evita que o estouro respingue em cadeia.
+## RUN-HAB-hwei-assinatura-do-visionario — Carimbo de Tinta Viva
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 1 · rank: C · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** A primeira pincelada ofensiva de Hwei deixa uma mancha de tinta viva sob as solas do oponente; se outro golpe pinta o mesmo alvo logo depois, o pigmento acende em espiral e rebenta num clarão cheio de cor.
+**Custo e limite:** Um toque sozinho jamais dispara a espiral, então quem sai da mira ou se afasta dos parceiros evita que o estouro respingue nos vizinhos.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Hwei#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-hwei-tema-desastre — Tema: Desastre (Hwei Q)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: B · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Hwei molha o pincel em pigmento de brasa para escolher entre três rabiscos de ruína: um globo ardente que estoura em linha reta, um raio vertical erguido à distância contra quem já está abatido ou uma trilha de lava rachando o piso sob os pés.
-**Custo e limite:** A paleta só permite soltar uma pintura de desastre por vez; depois do traço, o pintor precisa girar o pulso e retomar o fôlego antes de misturar outro tema.
+## RUN-HAB-hwei-tema-desastre — Prancha de Brasa e Rachadura
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: B · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Hwei mergulha o pincel em tinta de brasa para escolher entre três rabiscos de estrago: uma bola quente que explode em linha reta, um raio caído de cima lá longe em quem já cambaleia ou uma trilha de lava abrindo o assoalho.
+**Custo e limite:** A prancha só deixa soltar uma pintura de fogo por vez; depois do traço, o pintor precisa virar o pulso e puxar ar antes de abrir outra cor.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Hwei#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-hwei-tema-serenidade — Tema: Serenidade (Hwei W)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: B · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com tintas azuis e prateadas, Hwei esboça amparo imediato: estende uma correnteza d'água veloz para impulsionar aliados, pinta um lago protetor que cobre os ombros do bando ou chama luzes flutuantes para reforçar seus próprios golpes e recuperar vigor.
-**Custo e limite:** As cores serenas mantêm a equipe de pé, mas dividem o mesmo desgaste criativo das pinceladas ofensivas; escolher conforto significa adiar a próxima agressão.
+## RUN-HAB-hwei-tema-serenidade — Prancha de Água Calma
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: B · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Com anil claro e prata, Hwei pinta alívio imediato: estica uma correnteza que empurra aliados depressa, fecha um lago manso que protege o ombro do bando ou chama luzinhas girando para reforçar seus golpes e puxar fôlego.
+**Custo e limite:** As cores calmas mantêm a turma inteira, mas gastam a mesma mão criativa dos traços de ataque; escolher cuidado adia o próximo golpe bravo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Hwei#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-hwei-tema-tormento — Tema: Tormento (Hwei E)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 3 · rank: B · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Em anil espesso e violeta, o artista projeta angústia em forma física: um semblante feroz que faz o primeiro alvo recuar às pressas, um olho pintado que vigia uma área e prende o passo de quem cruza ali ou mandíbulas de tinta que arrancam inimigos para o meio.
-**Custo e limite:** O olho espera um instante até despertar e o semblante bate no primeiro obstáculo à frente, premiando quem põe uma coluna ou escudo barato entre si e o pincel.
+## RUN-HAB-hwei-tema-tormento — Prancha de Anil Pesado
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 3 · rank: B · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Em tinta escura e violeta, o artista dá corpo ao aperto: uma carranca que empurra o primeiro alvo em fuga, um olho desenhado que vigia o canto e prende quem passa ou mandíbulas de pigmento que puxam rivais para o meio.
+**Custo e limite:** O olho leva um respiro para abrir e a carranca para no primeiro escudo à frente, premiando quem bota poste ou tábua velha entre si e o pincel.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Hwei#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-hwei-desespero-vertiginoso — Desespero Vertiginoso (Hwei R)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 5 · rank: A · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Hwei arremessa um borrão vivo de óleo negro e púrpura que gruda no primeiro corpo e se expande em redemoinho crescente. A mancha afunda o ritmo de quem fica preso dentro dela até o quadro inteiro rebentar em estilhaços de tinta.
-**Custo e limite:** A gota inicial precisa acertar o alvo de frente; se escorregar pelo vazio ou bater em terreno morto, o desespero escorre sem agarrar ninguém, deixando Hwei exausto.
+## RUN-HAB-hwei-desespero-vertiginoso — Borrão de Óleo Espiral
+`original: sim · sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 5 · rank: A · campeão: Hwei · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Hwei joga um borrão espesso de óleo roxo que cola no primeiro peito acertado e abre num redemoinho crescente. A mancha afunda o passo de quem fica preso dentro até o quadro todo quebrar em estilhaço de tinta.
+**Custo e limite:** A gota inicial precisa pegar carne de frente; se raspa no vento ou bate em chão vazio, a tinta escorre sem laçar ninguém e deixa Hwei sem gás.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Hwei#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-illaoi-profetisa-de-um-deus-anciao — Profetisa de um Deus Ancião (Illaoi P)
-`sistema: haki · escola: Culto de Nagakabouros · estágio: 1 · rank: B · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** De tempos em tempos, o chamado de Nagakabouros faz brotar um tentáculo espesso verde-água da parede, rocha ou amurada mais próxima de Illaoi. O braço espectral permanece enroscado aguardando o sinal da sacerdotisa para desabar sobre quem desafia o teste.
-**Custo e limite:** Os tentáculos nascem apenas em superfícies sólidas e tombam com dois trancos firmes; longe de paredões e cascos, o terreno aberto enfraquece bastante o culto dela.
+## RUN-HAB-illaoi-profetisa-de-um-deus-anciao — Braços da Maré Alta
+`original: sim · sistema: haki · escola: Culto de Nagakabouros · estágio: 1 · rank: B · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** De quando em quando, a voz antiga das marés faz brotar um braço espesso cor de espuma na rocha, parede ou amurada mais próxima de Illaoi. O tentáculo espera quieto pelo comando da sacerdotisa para descer sobre quem recusa a prova.
+**Custo e limite:** Só nasce grudado em superfície firme e desmonta com dois trancos bem dados; longe de paredões e cascos de navio, o campo aberto tira metade da força dela.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Illaoi#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-illaoi-golpe-de-tentaculo — Golpe de Tentáculo (Illaoi Q)
-`sistema: haki · escola: Culto de Nagakabouros · estágio: 2 · rank: A · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Illaoi ergue o ídolo de bronze e invoca um enorme tentáculo espectral que chicoteia para a frente numa faixa estreita, esmagando madeira e ossos. Enquanto ela sustenta a fé firme, toda pancada dos demais tentáculos ao redor também ganha mais peso.
-**Custo e limite:** O braço ergue devagar antes de descer em linha reta, permitindo que quem observa o ombro da sacerdotisa deslize para o lado antes da batida.
+## RUN-HAB-illaoi-golpe-de-tentaculo — Chicotada do Ídolo
+`original: sim · sistema: haki · escola: Culto de Nagakabouros · estágio: 2 · rank: A · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Illaoi ergue o ídolo de bronze e chama um braço grosso das ondas que chicoteia à frente numa faixa reta, moendo madeira e costela. Enquanto ela sustenta o fervor firme, cada pancada dos outros braços por perto também bate mais duro.
+**Custo e limite:** O tentáculo demora um instante para subir antes de descer reto, dando brecha para quem lê o ombro da sacerdotisa pular de lado a tempo.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Illaoi#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-illaoi-licao-dura — Lição Dura (Illaoi W)
-`sistema: haki · escola: Culto de Nagakabouros · estágio: 2 · rank: A · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A sacerdotisa dá um salto curto com o ídolo sobre a cabeça e arria o bronze contra o peito do inimigo escolhido. O estalo ressoa pelas paredes vizinhas e ordena que cada tentáculo próximo chicoteie ao mesmo tempo sobre a mesma vítima.
-**Custo e limite:** Fora do alcance curto das muralhas ou sem tentáculos armados por perto, a lição vira só uma pancada seca de ídolo com pouco retorno.
+## RUN-HAB-illaoi-licao-dura — Batida de Chamar os Braços
+`original: sim · sistema: haki · escola: Culto de Nagakabouros · estágio: 2 · rank: A · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** A sacerdotisa dá um pulo curto com o bronze alto e desce o ídolo direto no peito do rival escolhido. O estrondo corre pelas paredes vizinhas e manda cada braço armado por ali bater junto na mesma presa.
+**Custo e limite:** Fora do abraço das muralhas ou sem tentáculo já de pé, a pancada vira só batida seca de metal sem acompanhamento nenhum.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Illaoi#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-illaoi-teste-de-espirito — Teste de Espírito (Illaoi E)
-`sistema: haki · escola: Culto de Nagakabouros · estágio: 3 · rank: A · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um chicote dourado salta do ídolo, arranca o espírito do adversário para fora do corpo e o firma diante de Illaoi. Golpear o vulto faz a dor atravessar até a carne real; se o rival fugir longe ou o espírito se desfizer, paredes próximas passam a disparar tentáculos contra ele.
-**Custo e limite:** A corda espiritual para na primeira barreira viva à frente, e um oponente destemido que parta para cima da sacerdotisa encurta rápido a duração do teste.
+## RUN-HAB-illaoi-teste-de-espirito — Laço de Arrancar o Eco
+`original: sim · sistema: haki · escola: Culto de Nagakabouros · estágio: 3 · rank: A · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Um laço dourado dispara do ídolo, arranca o eco espiritual do alvo para fora do corpo e o segura diante de Illaoi. Bater nesse vulto leva a dor até a carne de verdade; se a presa corre longe ou o eco arrebenta, toda parede próxima começa a chicotear atrás dela.
+**Custo e limite:** A corda para na primeira barreira viva na frente, e um briguento corajoso que parta direto na sacerdotisa encurta rápido a duração da prova.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Illaoi#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-illaoi-salto-de-fe — Salto de Fé (Illaoi R)
-`sistema: haki · escola: Culto de Nagakabouros · estágio: 5 · rank: S · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Illaoi salta alto e enterra o ídolo pesado no convés, partindo tábuas e fazendo brotar um tentáculo novo para cada inimigo atingido pelo tremor. Envolvida em fervor, suas línguas espectrais chicoteiam quase sem pausa e com uma rapidez cruel.
-**Custo e limite:** Os tentáculos não conseguem segui-la se o bando inimigo simplesmente recuar alguns passos e esperar a tormenta passar fora da roda de queda.
+## RUN-HAB-illaoi-salto-de-fe — Tombamento da Correnteza
+`original: sim · sistema: haki · escola: Culto de Nagakabouros · estágio: 5 · rank: S · campeão: Illaoi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Illaoi sobe alto e crava o ídolo pesado no tabuado, rachando pranchas e puxando um tentáculo novo para cada inimigo pego no tremor. Cheia de ímpeto, as chicotadas descem quase sem intervalo e com força dobrada.
+**Custo e limite:** Os braços ficam presos no convés e não perseguem ninguém; basta o bando rival recuar uns passos largos para esperar a tempestade passar fora da roda.
 **Sistema base:** haki
-**Fonte:** lol-ddragon/16.24.1/Illaoi#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-irelia-fervor-ioniano — Fervor Ioniano (Irelia P)
-`sistema: reiatsu · escola: Dança das Lâminas · estágio: 1 · rank: B · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A cada manobra que raspa num oponente, outra lâmina prateada desperta e orbita mais depressa ao redor de Irelia. Quando o conjunto inteiro zune em harmonia dourada, os cortes saem num ritmo febril e atravessam carne e couro com fúria redobrada.
-**Custo e limite:** Manter as lâminas cantando exige contato constante na luta; um breve intervalo longe dos inimigos faz o brilho dourado apagar e esfria o embalo.
+## RUN-HAB-irelia-fervor-ioniano — Enxame de Pontas Prateadas
+`original: sim · sistema: reiatsu · escola: Dança das Lâminas · estágio: 1 · rank: B · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** A cada manobra que arranha um adversário, outra lâmina prateada acorda e gira mais ligeiro em volta de Irelia. Quando o conjunto inteiro canta em tom dourado, os cortes voam num ritmo febril que abre couro e carne.
+**Custo e limite:** Segurar as pontas afiadas pede contato constante na briga; uma pausa pequena longe de alvo apaga o brilho dourado e derruba toda a embalação.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Irelia#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-irelia-surto-da-lamina — Surto da Lâmina (Irelia Q)
-`sistema: reiatsu · escola: Dança das Lâminas · estágio: 2 · rank: A · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Irelia desliza num piscar até o alvo, cravando um risco fino de aço que lhe devolve um sopro de vigor. Se o corte derruba a presa ou consome uma marca deixada por outra técnica, ela já gira os calcanhares pronta para saltar no próximo corpo.
-**Custo e limite:** Errar o ritmo e ficar presa sem alvo marcado nem corpo derrubado deixa a dançarina plantada no meio da formação inimiga sem rota de saída.
+## RUN-HAB-irelia-surto-da-lamina — Voo de Ferro em Cadeia
+`original: sim · sistema: reiatsu · escola: Dança das Lâminas · estágio: 2 · rank: A · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Irelia risca o ar num piscar até o alvo, cravando um talho limpo que lhe paga um gole de fôlego. Se derruba a presa ou consome a marca de outra manobra, já vira o calcanhar pronta para voar no próximo corpo.
+**Custo e limite:** Errar o compasso e pousar sem alvo marcado nem baixa feita deixa a guerreira plantada bem no meio da turma rival sem corda para voltar.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Irelia#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-irelia-danca-desafiadora — Dança Desafiadora (Irelia W)
-`sistema: reiatsu · escola: Dança das Lâminas · estágio: 2 · rank: A · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Irelia planta as solas no chão e trança as lâminas flutuantes num véu giratório que amortece golpes físicos vindos de qualquer lado. Ao soltar o fôlego, todas as pontas se projetam à frente num único rasgo horizontal cujo impacto cresce conforme o preparo.
-**Custo e limite:** Enquanto segura o véu, ela vira alvo imóvel e vulnerável a encantamentos e empurrões fortes que não perdem efeito contra o escudo de aço.
+## RUN-HAB-irelia-danca-desafiadora — Véu de Lâminas Retesadas
+`original: sim · sistema: reiatsu · escola: Dança das Lâminas · estágio: 2 · rank: A · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Irelia crava as solas e trança as lâminas num véu giratório que amortece golpes físicos de qualquer flanco. Ao soltar o ar, todas as pontas voam para frente num corte reto cuja força cresce conforme segurou o preparo.
+**Custo e limite:** Enquanto segura o véu ela vira estátua no chão, alvo fácil para magia e empurrão bruto que passam direto pela rede de aço.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Irelia#W
+**Fonte:** criação do jogo
 
-## RUN-HAB-irelia-dueto-impecavel — Dueto Impecável (Irelia E)
-`sistema: reiatsu · escola: Dança das Lâminas · estágio: 3 · rank: A · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Duas agulhas de metal caem em pontos afastados do campo e se atraem num fio cortante que atravessa o espaço entre elas. Quem fica na costura perde o equilíbrio por um instante e recebe no peito a marca brilhante das lâminas.
-**Custo e limite:** A trajetória entre as duas pontas leva um compasso para fechar, dando tempo de rolar para o lado quando se repara no primeiro prego cravado na terra.
+## RUN-HAB-irelia-dueto-impecavel — Costura de Dois Pregos
+`original: sim · sistema: reiatsu · escola: Dança das Lâminas · estágio: 3 · rank: A · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Dois pregos finos caem em pontos separados do tabuado e se puxam num fio cortante que atravessa todo o vão entre eles. Quem fica na linha perde o passo tonto e carrega no peito a marca acesa das lâminas.
+**Custo e limite:** A costura leva um compasso para fechar depois que a primeira ponta bate no piso, deixando tempo bom para rolar de lado.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Irelia#E
+**Fonte:** criação do jogo
 
-## RUN-HAB-irelia-lamina-da-vanguarda — Lâmina da Vanguarda (Irelia R)
-`sistema: reiatsu · escola: Dança das Lâminas · estágio: 5 · rank: S · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Irelia despeja todo o enxame de aço à frente como uma muralha fina que estoura no primeiro encontro e se abre em jaula pontiaguda de lâminas cravadas no piso. Todos os atingidos levam a marca, e atravessar o cerco rasga a pele e amarra as pernas.
-**Custo e limite:** A jaula segura mais por intimidação que por pedra: lutadores pesados ainda conseguem revidar dentro do perímetro se a dançarina errar o primeiro mergulho.
+## RUN-HAB-irelia-lamina-da-vanguarda — Cercado de Estacas Finas
+`original: sim · sistema: reiatsu · escola: Dança das Lâminas · estágio: 5 · rank: S · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Irelia atira o enxame inteiro de aço à frente feito muralha que arrebenta no primeiro encontro e se abre em cercado pontudo cravado no chão. Quem leva o choque ganha a marca, e cruzar as estacas rasga a pele e amarra a perna.
+**Custo e limite:** O cercado impõe respeito mais no susto do que na grossura: parrudo valente ainda briga ali dentro se a espadachim errar o primeiro mergulho.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Irelia#R
+**Fonte:** criação do jogo
 
-## RUN-HAB-ivern-amigo-da-floresta — Amigo da Floresta (Ivern P)
-`sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: C · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ivern jamais fere as feras da mata; em vez disso, traça um círculo verde suave em volta da toca e cede um pouco do próprio vigor para conversar com o bicho. Quando a espiral amadurece, ele devolve a criatura em paz e recolhe a oferenda do bosque.
-**Custo e limite:** Cada trato tira uma fatia real do fôlego de Ivern no início, exigindo cuidado com emboscadas enquanto ele se agacha sem pressa perto dos animais.
+## RUN-HAB-ivern-amigo-da-floresta — Trato de Casca e Toca
+`original: sim · sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: C · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ivern nunca ergue mão contra bicho da mata; risca um círculo verde suave em volta da toca e cede parte do próprio fôlego para conversar em paz com a fera. Quando o círculo amadurece, devolve o animal livre e colhe a lembrança do bosque.
+**Custo e limite:** Cada trato come um pedaço honesto da saúde de Ivern logo na largada, pedindo olho vivo contra emboscada enquanto ele fica abaixado ao lado dos bichos.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ivern#P
+**Fonte:** criação do jogo
 
-## RUN-HAB-ivern-encantador-de-raizes — Encantador de Raízes (Ivern Q)
-`sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O guardião lança uma raiz nodosinha em linha reta que se enrola nos tornozelos do primeiro rival. Aliados que decidam investir contra o alvo preso são puxados num embalo leve de cipó direto até a distância certa da pancada.
-**Custo e limite:** Qualquer bicho pequeno ou estaca na reta intercepta a raiz, e aliados impulsivos podem acabar arrastados demais se aceitarem o puxão numa emboscada.
+## RUN-HAB-ivern-encantador-de-raizes — Cipó de Puxar Companheiro
+`original: sim · sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** O mateiro atira uma raiz torta em linha reta que se amarra nos tornozelos do primeiro oponente. Parceiro que quiser cair para cima do alvo preso é puxado num embalo macio de cipó até a distância exata da pancada.
+**Custo e limite:** Qualquer bicho solto ou estaca na reta engole a raiz antes do alvo, e aliado afoito pode parar dentro de armadilha se aceitar o puxão sem pensar.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ivern#Q
+**Fonte:** criação do jogo
 
-## RUN-HAB-ivern-formacao-de-arbustos — Formação de Arbustos (Ivern W)
-`sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ivern toca o solo e ergue na hora uma moita alta de folhagem florida que esconde qualquer aliado lá dentro e clareia a visão por um instante ao redor. Escondido na copa ou perto dela, ele e os companheiros arremessam projéteis envoltos em seiva cortante.
-**Custo e limite:** O arbusto fica preso no mesmo canto e revela onde Ivern pretende preparar a cilada; basta alguém pisar dentro da folhagem para desmanchar o disfarce.
+## RUN-HAB-ivern-formacao-de-arbustos — Moita de Folha Cortante
+`original: sim · sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Ivern põe a mão no chão e brota na hora uma moita alta florida que esconde qualquer aliado ali dentro e abre a vista por um sopro ao redor. Escondido na copa ou encostado nela, ele e o bando jogam tiros cobertos de seiva cortante.
+**Custo e limite:** A moita não anda e entrega para o porto inteiro onde Ivern armou a espera; basta um rival entrar na folhagem para desmanchar a graça.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ivern#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ivern-semente-engatilhada — Semente Engatilhada (Ivern E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: B · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
@@ -1727,21 +1727,21 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Janna#P
 
-## RUN-HAB-janna-ventania-uivante — Ventania Uivante (Janna Q)
+## RUN-HAB-janna-ventania-uivante — Assobio de Beco Estreito (Janna Q)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Janna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Janna enrola um pequeno redemoinho branco sobre as tábuas que engorda e assobia mais alto enquanto acumula ar. Quando solto, o tornado varre uma reta larga, levanta poeira e arremessa todo o grupo inimigo para cima com força crescente.
 **Custo e limite:** Segurar o redemoinho para ficar mais longo exige antecipar o caminho do rival e entrega uma faixa clara por onde o vento vai passar.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Janna#Q
 
-## RUN-HAB-janna-zefiro — Zéfiro (Janna W)
+## RUN-HAB-janna-zefiro — Botas de Alísio (Janna W)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Janna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Um passarinho de vento flutua junto ao ombro de Janna, tornando seus passos leves a ponto de deslizar por entre multidões apertadas. Ao apontar o cajado, o espírito mergulha na testa do inimigo e pesa seus movimentos como chumbo.
 **Custo e limite:** Assim que o pássaro sai em disparada, Janna perde a leveza nos pés e fica bem mais fácil de alcançar até a ave se recompuser no ombro.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Janna#W
 
-## RUN-HAB-janna-olho-da-tempestade — Olho da Tempestade (Janna E)
+## RUN-HAB-janna-olho-da-tempestade — Bonança de Vão de Vela (Janna E)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 3 · rank: S · campeão: Janna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Janna envolve um companheiro ou até mesmo uma torre de defesa em anéis transparentes de vendaval que absorvem pancadas pesadas. Enquanto o vento protege os ombros, o braço protegido desce cada ataque com empurrão extra da tormenta.
 **Custo e limite:** A película aguenta menos em trocas longas e desaparece depressa se o alvo protegido evitar o combate direto e desperdiçar o vigor da rajada.
@@ -1755,36 +1755,36 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Janna#R
 
-## RUN-HAB-jarvan-iv-cadencia-marcial — Cadência Marcial (Jarvan IV P)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: C · campeão: Jarvan IV · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-jarvan-iv-cadencia-marcial — Cadência Marcial (Domício Barreto P)
+`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: C · campeão: Domício Barreto · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** A primeira estocada de Jarvan em cada oponente sai com peso de aríete, aproveitando o vigor inteiro do adversário para abrir uma fenda dolorida na defesa.
 **Custo e limite:** O baque extra só volta a funcionar no mesmo rival depois que ele respira um compasso inteiro, obrigando o príncipe a alternar alvos para aproveitar o ritmo.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/JarvanIV#P
 
-## RUN-HAB-jarvan-iv-ataque-do-dragao — Ataque do Dragão (Jarvan IV Q)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Jarvan IV · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-jarvan-iv-ataque-do-dragao — Ataque do Dragão (Domício Barreto Q)
+`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Domício Barreto · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Jarvan dispara a ponta da lança numa reta curta que fura armaduras grossas. Quando o metal toca o estandarte fincado à frente, ele se puxa até a bandeira num arranco brutal e joga pelos ares quem atravessa o corredor.
 **Custo e limite:** Sem bandeira por perto a estocada perde o impulso de avanço, e errar a linha do estandarte deixa o príncipe parado onde o adversário espera o contra-ataque.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/JarvanIV#Q
 
-## RUN-HAB-jarvan-iv-egide-de-ouro — Égide de Ouro (Jarvan IV W)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Jarvan IV · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-jarvan-iv-egide-de-ouro — Bandeira de Chapa Limpa (Domício Barreto W)
+`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Domício Barreto · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Um manto dourado envolve o peito do príncipe enquanto uma onda curta pesa as botas de quem está em volta. Quanto mais rivais se amontoam junto dele, mais grossa fica a proteção que absorve as pancadas.
 **Custo e limite:** Em duelos isolados contra alguém afastado, a couraça sai bem fina e dura pouco antes de desaparecer.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/JarvanIV#W
 
-## RUN-HAB-jarvan-iv-estandarte-demaciano — Estandarte Demaciano (Jarvan IV E)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · campeão: Jarvan IV · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-jarvan-iv-estandarte-demaciano — Estandarte Demaciano (Domício Barreto E)
+`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · campeão: Domício Barreto · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Jarvan arremessa sua bandeira de aço sobre o trecho escolhido, ferindo quem fica sob a haste e incendiando o pulso dos aliados vizinhos para que golpeiem com mais pressa. O tecido ainda serve de gancho para a investida da lança.
 **Custo e limite:** A bandeira permanece presa onde caiu; se a briga escorregar para longe do mastro, o bando perde o embalo e Jarvan fica sem âncora de avanço.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/JarvanIV#E
 
-## RUN-HAB-jarvan-iv-cataclisma — Cataclisma (Jarvan IV R)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: A · campeão: Jarvan IV · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-jarvan-iv-cataclisma — Cataclisma (Domício Barreto R)
+`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: A · campeão: Domício Barreto · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O príncipe salta sobre a presa e crava o salto no piso, rachando a rocha até erguer um muralhão em círculo ao redor dos dois. Se decidir encerrar o cerco mais cedo, um gesto desfaz a pedra e libera a passagem.
 **Custo e limite:** O aro prende tanto aliados mal colocados quanto rivais, e adversários ágeis ainda conseguem saltar ou deslizar para fora da parede antes do fecho completo.
 **Sistema base:** ferro_negro
@@ -1832,7 +1832,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Jayce#P
 
-## RUN-HAB-jayce-aos-ceus-disparo-chocante — Aos Céus! / Disparo Chocante (Jayce Q)
+## RUN-HAB-jayce-aos-ceus-disparo-chocante — Aos Céus! / Arco de Garfo Duplo (Jayce Q)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Jayce · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** No martelo, Jayce voa até o alvo e afunda a cabeça de metal no chão, retardando quem está colado. No canhão, lança um globo elétrico reto que estoura ao tocar o alvo ou cruza o portão acelerador ficando mais veloz, longo e devastador.
 **Custo e limite:** O globo do canhão explode no primeiro soldado na frente, e o salto do martelo prende Jayce no meio do tumulto caso os aliados fiquem para trás.
@@ -1895,7 +1895,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Jhin#R
 
-## RUN-HAB-jinx-anime-se — Anime-se! (Jinx P)
+## RUN-HAB-jinx-anime-se — Rojão de Boca de Cação (Jinx P)
 `sistema: arsenal_vigilante · escola: Alquimia Quimtec de Zaun · estágio: 1 · rank: C · campeão: Jinx · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Toda vez que Jinx ajuda a derrubar um rival, uma estrutura ou uma fera colossal, a adrenalina dispara em suas veias: os pés voam pelo piso e as armas cuspem chumbo em velocidade maníaca.
 **Custo e limite:** Sem queda recente para alimentar a euforia, a garota volta a depender do passo comum e vira alvo fácil se ficar colada na linha de frente.
@@ -1916,7 +1916,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Jinx#W
 
-## RUN-HAB-jinx-mordidinha-flamejante — Mordidinha Flamejante! (Jinx E)
+## RUN-HAB-jinx-mordidinha-flamejante — Caranguejos de Faísca! (Jinx E)
 `sistema: arsenal_vigilante · escola: Alquimia Quimtec de Zaun · estágio: 3 · rank: B · campeão: Jinx · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Jinx atira três granadas com mandíbulas metálicas em fileira no chão; ao armarem, abocanham os tornozelos de quem tentar atravessar, travando a corrida antes de explodir em faíscas e fumaça.
 **Custo e limite:** As peças levam um instante para travar os dentes no solo e somem sem morder ninguém se o oponente simplesmente contornar a fileira.
@@ -1930,79 +1930,79 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Jinx#R
 
-## RUN-HAB-ksante-instinto-valente — Instinto Valente (K'Sante P)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: K'Sante · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Os golpes das técnicas de K'Sante deixam uma rachadura luminosa sobre o rival por um breve tempo. Acertar o alvo marcado com pancada direta estoura o selo abrindo fenda profunda, ainda mais feroz quando ele abandona a guarda pesada.
+## RUN-HAB-ksante-instinto-valente — Instinto Valente (Tarek Mansur P)
+`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: Tarek Mansur · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Os golpes das técnicas de Tarek Mansur deixam uma rachadura luminosa sobre o rival por um breve tempo. Acertar o alvo marcado com pancada direta estoura o selo abrindo fenda profunda, ainda mais feroz quando ele abandona a guarda pesada.
 **Custo e limite:** A marca some se o adversário mantiver distância por um instante, exigindo pressão constante para transformar o sinal em estrago.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/KSante#P
 
-## RUN-HAB-ksante-golpes-de-ntofo — Golpes de Ntofo (K'Sante Q)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: K'Sante · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** K'Sante esmaga as tonfas de pedra à frente numa faixa curta, rachando o solo e atrasando quem fica na borda. Depois de encaixar duas batidas seguidas, a próxima levanta uma onda que puxa os inimigos direto contra seu peito.
+## RUN-HAB-ksante-golpes-de-ntofo — Golpes de Ntofo (Tarek Mansur Q)
+`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Tarek Mansur · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Tarek Mansur esmaga as tonfas de pedra à frente numa faixa curta, rachando o solo e atrasando quem fica na borda. Depois de encaixar duas batidas seguidas, a próxima levanta uma onda que puxa os inimigos direto contra seu peito.
 **Custo e limite:** Errar o ritmo ou esperar demais esfria a sequência inteira, obrigando o guerreiro a recomeçar as batidas antes de ganhar o puxão.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/KSante#Q
 
-## RUN-HAB-ksante-criador-de-caminhos — Criador de Caminhos (K'Sante W)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: K'Sante · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-ksante-criador-de-caminhos — Criador de Caminhos (Tarek Mansur W)
+`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Tarek Mansur · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O guerreiro fecha os ntofós diante do corpo, absorvendo boa parte das pancadas enquanto resiste a qualquer empurrão. Ao soltar o fôlego, dispara como aríete em linha reta, arrastando e atordoando quem bloqueia a passagem.
 **Custo e limite:** Enquanto segura a defesa ele praticamente não sai do lugar e precisa escolher a reta exata antes da arrancada, sem conseguir curvar no meio do trajeto.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/KSante#W
 
-## RUN-HAB-ksante-passo-forte — Passo Forte (K'Sante E)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: K'Sante · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** K'Sante dá um arranco veloz cobrindo os ombros com um escudo de pedra erguida pelo impacto. Quando salta em direção a um aliado, o passo alcança mais longe e ainda veste o companheiro com a mesma proteção.
+## RUN-HAB-ksante-passo-forte — Passo Forte (Tarek Mansur E)
+`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: Tarek Mansur · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Tarek Mansur dá um arranco veloz cobrindo os ombros com um escudo de pedra erguida pelo impacto. Quando salta em direção a um aliado, o passo alcança mais longe e ainda veste o companheiro com a mesma proteção.
 **Custo e limite:** Sozinho ele não cruza muros espessos com esse avanço curto, dependendo da postura de combate ou de um parceiro bem colocado para ganhar fôlego.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/KSante#E
 
-## RUN-HAB-ksante-forma-irrestrita — Forma Irrestrita (K'Sante R)
-`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: K'Sante · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** K'Sante estilhaça as tonfas em lâminas leves, agarra um adversário e o arremessa longe — atravessando até paredes grossas se houver pedra atrás. Isolado no duelo, sacrifica parte da própria couraça em troca de golpes vorazes, passo frenético e cortes rápidos.
+## RUN-HAB-ksante-forma-irrestrita — Forma Irrestrita (Tarek Mansur R)
+`sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: Tarek Mansur · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Tarek Mansur estilhaça as tonfas em lâminas leves, agarra um adversário e o arremessa longe — atravessando até paredes grossas se houver pedra atrás. Isolado no duelo, sacrifica parte da própria couraça em troca de golpes vorazes, passo frenético e cortes rápidos.
 **Custo e limite:** Ficar sem a casca defensiva torna o guerreiro frágil fora do um contra um; se errar o arremesso para o meio do bando rival, não sobra fôlego para sair inteiro.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/KSante#R
 
-## RUN-HAB-kaisa-segunda-pele — Segunda Pele (Kai'Sa P)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: B · campeão: Kai'Sa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada tiro ou ferrão de Kai'Sa crava uma cicatriz de plasma violáceo no rival; quando o corpo acumula cinco marcas, o tecido arrebenta em corrosão brutal contra feridos. Conforme a caçadora se adapta ao ritmo da batalha, as três técnicas principais ganham mutações próprias.
-**Custo e limite:** As marcas precisam ser fechadas rápido antes que esfriem, e um oponente que evita imobilizações dos aliados de Kai'Sa atrasa bastante o estouro.
+## RUN-HAB-kaisa-segunda-pele — Segunda Pele (Najla Dantas P)
+`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: B · campeão: Najla Dantas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cada tiro ou ferrão de Najla Dantas crava uma cicatriz de plasma violáceo no rival; quando o corpo acumula cinco marcas, o tecido arrebenta em corrosão brutal contra feridos. Conforme a caçadora se adapta ao ritmo da batalha, as três técnicas principais ganham mutações próprias.
+**Custo e limite:** As marcas precisam ser fechadas rápido antes que esfriem, e um oponente que evita imobilizações dos aliados de Najla Dantas atrasa bastante o estouro.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Kaisa#P
 
-## RUN-HAB-kaisa-chuva-icathiana — Chuva Icathiana (Kai'Sa Q)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: A · campeão: Kai'Sa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-kaisa-chuva-icathiana — Chuva Icathiana (Najla Dantas Q)
+`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: A · campeão: Najla Dantas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** As placas do ombro se abrem e cuspem uma revoada de mísseis guiados divididos entre todos os inimigos próximos. Se apenas uma presa estiver no círculo, o enxame inteiro converge sobre ela num bombardeio concentrado.
 **Custo e limite:** No meio de uma onda de soldados, os projéteis se espalham e perdem muito impacto contra o verdadeiro alvo.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Kaisa#Q
 
-## RUN-HAB-kaisa-exploradora-do-vazio — Exploradora do Vazio (Kai'Sa W)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: A · campeão: Kai'Sa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Kai'Sa dispara um jato fino e longuíssimo de plasma roxo que revela o alvo atingido e empilha cicatrizes no peito dele. Com a carapaça evoluída, o feixe marca ainda mais fundo e deixa a caçadora pronta para disparar outro logo em seguida se acertar um rival principal.
+## RUN-HAB-kaisa-exploradora-do-vazio — Agulha de Fenda Rasteira (Najla Dantas W)
+`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: A · campeão: Najla Dantas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Najla Dantas dispara um jato fino e longuíssimo de plasma roxo que revela o alvo atingido e empilha cicatrizes no peito dele. Com a carapaça evoluída, o feixe marca ainda mais fundo e deixa a caçadora pronta para disparar outro logo em seguida se acertar um rival principal.
 **Custo e limite:** Um bicho ou escudo barato na trajetória engole o feixe inteiro, anulando tanto a marca quanto a chance de repetir o disparo.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Kaisa#W
 
-## RUN-HAB-kaisa-sobrecarga — Sobrecarga (Kai'Sa E)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: A · campeão: Kai'Sa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A carapaça aquece e dispara as pernas de Kai'Sa em corrida acelerada por um instante, devolvendo-a ao duelo com os braços zumbindo em ritmo vertiginoso. Depois de evoluir a armadura, o arranque também a oculta da vista por um piscar.
+## RUN-HAB-kaisa-sobrecarga — Sobrecarga (Najla Dantas E)
+`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: A · campeão: Najla Dantas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** A carapaça aquece e dispara as pernas de Najla Dantas em corrida acelerada por um instante, devolvendo-a ao duelo com os braços zumbindo em ritmo vertiginoso. Depois de evoluir a armadura, o arranque também a oculta da vista por um piscar.
 **Custo e limite:** Durante a disparada ela não consegue atirar uma única flecha de plasma, precisando usar o impulso para se reposicionar em vez de fugir cega.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Kaisa#E
 
-## RUN-HAB-kaisa-instinto-assassino — Instinto Assassino (Kai'Sa R)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: S · campeão: Kai'Sa · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sobre qualquer adversário já riscado pelo plasma, Kai'Sa atravessa grande distância em linha quase instantânea até o lado escolhido e aterrissa envolta em um escudo resistente para concluir a caçada.
+## RUN-HAB-kaisa-instinto-assassino — Instinto Assassino (Najla Dantas R)
+`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: S · campeão: Najla Dantas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Sobre qualquer adversário já riscado pelo plasma, Najla Dantas atravessa grande distância em linha quase instantânea até o lado escolhido e aterrissa envolta em um escudo resistente para concluir a caçada.
 **Custo e limite:** Sem marca acesa ninguém serve de destino para o mergulho, e cair atrás da linha inimiga sem rota de fuga transforma o escudo em mera sobrevida.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Kaisa#R
 
 ## RUN-HAB-kalista-aprumo-marcial — Aprumo Marcial (Kalista P)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 1 · rank: B · campeão: Kalista · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada arremesso de lança embala um salto curto de Kalista na direção que quiser, emendando ataque e esquiva numa dança contínua. Ela também porta a Lança Negra para selar juramento de guerra com um companheiro escolhido.
+**Efeito narrativo:** Cada arremesso de lança embala um salto curto de Kalista na direção que quiser, emendando ataque e esquiva numa dança contínua. Ela também porta a Arpão de Vidro Preto para selar juramento de guerra com um companheiro escolhido.
 **Custo e limite:** Pés pesados ou ventos que seguram o passo encurtam o tamanho do salto, e cancelar a investida no meio do gesto não devolve o movimento.
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Kalista#P
@@ -2036,35 +2036,35 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Fonte:** lol-ddragon/16.24.1/Kalista#R
 
 ## RUN-HAB-karma-impeto-ardente — Ímpeto Ardente (Karma P)
-`sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: B · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: B · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Cada golpe ou magia de Karma que encontra adversários principais aviva os dragões gêmeos em suas costas, abreviando o intervalo necessário até o próximo cântico do Mantra.
 **Custo e limite:** Afastar-se da troca ou bater apenas em soldados comuns deixa a roda parada e empurra o cântico para mais tarde.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Karma#P
 
 ## RUN-HAB-karma-chama-interior — Chama Interior (Karma Q)
-`sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: A · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: A · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Uma esfera esmeralda explode ao encostar no primeiro alvo, ferindo e desacelerando todos na roda. Banhada pelo Mantra, ela cria um chão rachado em lentidão que detona outra vez com violência muito maior.
 **Custo e limite:** O projétil estoura no primeiro obstáculo à frente, e o trecho vibrante do Mantra dá tempo de escapar da explosão maior para quem reage depressa.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Karma#Q
 
 ## RUN-HAB-karma-decisao-absorta — Decisão Absorta (Karma W)
-`sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: A · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: A · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Karma estica um laço dourado até o inimigo próximo; se a corda aguentar até o fim sem se partir pela distância, prende os pés da presa no solo. Unida ao Mantra, a técnica ainda costura as feridas da própria Karma ao abrir e ao fechar o vínculo.
 **Custo e limite:** Um inimigo veloz quebra o cordão correndo para longe e anula tanto a amarra quanto a cura final.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Karma#W
 
 ## RUN-HAB-karma-inspiracao — Inspiração (Karma E)
-`sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: A · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: A · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Um manto translúcido envolve um aliado, engolindo pancadas e acelerando seus calcanhares. Reforçada pelo Mantra, a bênção vira uma onda coletiva que veste o protegido principal com barreira espessa e ainda ampara o bando inteiro ao redor.
 **Custo e limite:** A película aguenta menos fora de formação cerrada; companheiros espalhados demais ficam de fora da onda protetora.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Karma#E
 
 ## RUN-HAB-karma-mantra — Mantra (Karma R)
-`sistema: reiatsu · escola: Estilo Wuju · estágio: 5 · rank: S · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 5 · rank: S · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Karma canaliza a força ancestral nas costas e eleva sua próxima técnica básica a uma forma muito mais ampla, alternando entre estouro em roda, cura de sobrevivência ou amparo para toda a tripulação.
 **Custo e limite:** O cântico não faz estrago sozinho e exige escolha certa: desperdiçá-lo numa magia fora de hora deixa o grupo sem resposta na virada do combate.
 **Sistema base:** reiatsu
@@ -2168,7 +2168,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Katarina#E
 
-## RUN-HAB-katarina-lotus-da-morte — Lótus da Morte (Katarina R)
+## RUN-HAB-katarina-lotus-da-morte — Chuva de Navalha Cega (Katarina R)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: Katarina · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Crava os calcanhares e roda feito pião escarlate, cuspindo um leque frenético de facas nos alvos mais próximos enquanto deixa cortes que atrapalham qualquer tentativa de curar as feridas. O ar vira um borrão de capas e faísca de aço.
 **Custo e limite:** Prende Katarina ao mesmo pedaço de piso durante todo o giro; empurrão, atordoamento ou passo para fora do círculo desmontam o turbilhão.
@@ -2189,7 +2189,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Kayle#Q
 
-## RUN-HAB-kayle-bencao-celestial — Bênção Celestial (Kayle W)
+## RUN-HAB-kayle-bencao-celestial — Duas Penas de Sol (Kayle W)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 2 · rank: SS · campeão: Kayle · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Derrama fogo manso de ouro sobre si mesma e um companheiro próximo ao mesmo tempo, fechando rasgos recentes e empurrando leveza para as pernas dos dois. O calor cheira a cera benta e pedra aquecida ao meio-dia.
 **Custo e limite:** Pede proximidade suficiente para unir as duas silhuetas sob o feixe e consome bastante mana, deixando as espadas mais tímidas logo depois.
@@ -2203,113 +2203,113 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Kayle#E
 
-## RUN-HAB-kayle-sentenca-divina — Sentença Divina (Kayle R)
+## RUN-HAB-kayle-sentenca-divina — Cúpula de Fogo Branco (Kayle R)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 5 · rank: SSS · campeão: Kayle · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ergue um halo ressonante de luz branca sobre si ou sobre um aliado, negando todo golpe durante o instante de glória enquanto espadas celestes se reúnem acima e despencam em círculo queimando o chão ao redor.
 **Custo e limite:** A proteção passa depressa e cobra muito da reserva; inimigos atentos recuam da chuva dourada e voltam a apertar assim que ela termina.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Kayle#R
 
-## RUN-HAB-kayn-a-foice-darkin — A Foice Darkin (Kayn P)
-`sistema: chakra · escola: Ordem das Sombras · estágio: 1 · rank: B · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-kayn-a-foice-darkin — Ceifador do Cabo Febril (Kayn P)
+`sistema: chakra · escola: Pacto-do-Breu · estágio: 1 · rank: B · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Kayn disputa o próprio pulso com Rhaast, a foice viva presa às mãos: combater alvos ágeis nutre a astúcia do assassino das sombras em emboscadas súbitas, enquanto bater em corpos duros alimenta o demônio que bebe vigor dos cortes.
 **Custo e limite:** Enquanto nenhum dos dois vence a queda de braço, o lutador carrega metade de cada força e vacila se forçar combate no terreno errado.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Kayn#P
 
 ## RUN-HAB-kayn-corte-ceifador — Corte Ceifador (Kayn Q)
-`sistema: chakra · escola: Ordem das Sombras · estágio: 2 · rank: A · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: chakra · escola: Pacto-do-Breu · estágio: 2 · rank: A · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Arranca para a frente em investida baixa e gira imediatamente a foice larga ao redor dos calcanhares, rasgando carne e madeira em dois tempos contínuos. O cabo longo limpa um semicírculo inteiro de uma só respiração.
 **Custo e limite:** O avanço curto joga Kayn dentro da roda adversária; se o rival dá um passo lateral no instante certo, foge do segundo arco.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Kayn#Q
 
 ## RUN-HAB-kayn-alcance-da-lamina — Alcance da Lâmina (Kayn W)
-`sistema: chakra · escola: Ordem das Sombras · estágio: 2 · rank: A · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: chakra · escola: Pacto-do-Breu · estágio: 2 · rank: A · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Risca a crescente da foice numa faixa estreita à frente, abrindo talho fundo e atrasando passos; tomado pelas sombras ele segue andando enquanto um vulto faz o corte, e dominado por Rhaast ergue os alvos pelo ar no impacto.
 **Custo e limite:** Fora da forma das sombras, Kayn precisa plantar os pés ao erguer a lâmina, entregando o ângulo exato para quem vigia seu ombro.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Kayn#W
 
 ## RUN-HAB-kayn-passo-das-sombras — Passo das Sombras (Kayn E)
-`sistema: chakra · escola: Ordem das Sombras · estágio: 3 · rank: A · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: chakra · escola: Pacto-do-Breu · estágio: 3 · rank: A · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Afunda o corpo na penumbra da alvenaria para atravessar paredes, amuradas e rochas sólidas feito fumaça viva, remendando cortes leves enquanto escorrega pelos vãos invisíveis da fortaleza ou do convés fechado.
 **Custo e limite:** Qualquer golpe certeiro devolve peso à carne e encurta a travessia; em campo limpo sem muro por perto, a forma se desfaz quase na hora.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Kayn#E
 
 ## RUN-HAB-kayn-transgressao-do-umbral — Transgressão do Umbral (Kayn R)
-`sistema: chakra · escola: Ordem das Sombras · estágio: 5 · rank: S · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: chakra · escola: Pacto-do-Breu · estágio: 5 · rank: S · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Escorrega para dentro de um rival já arranhado pelo seu ferro, viajando oculto sob a pele alheia até rasgar a saída com a foice aberta ou sugar vida farta para si quando Rhaast governa o braço.
 **Custo e limite:** Exige ter tirado sangue do alvo instantes antes; se o hospedeiro corre para o meio dos companheiros, Kayn salta direto numa emboscada.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Kayn#R
 
 ## RUN-HAB-kennen-marca-da-tormenta — Marca da Tormenta (Kennen P)
-`sistema: chakra · escola: Ordem Kinkou · estágio: 1 · rank: C · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 1 · rank: C · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Cada impacto carregado de Kennen cola uma faísca azulada na roupa do oponente; somadas as marcas no mesmo peito, um estalo forte trava músculos e articulações no lugar enquanto devolve fôlego rápido ao pequeno mestre.
 **Custo e limite:** Quem recua para longe e espera a eletricidade escorrer para a terra apaga o sinal antes que a descarga paralise a guarda.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Kennen#P
 
 ## RUN-HAB-kennen-shuriken-trovejante — Shuriken Trovejante (Kennen Q)
-`sistema: chakra · escola: Ordem Kinkou · estágio: 2 · rank: B · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 2 · rank: B · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Dispara uma estrela metálica zunindo em linha reta, encharcada de raio seco, que crava no primeiro ombro alcançado e acende uma fagulha estática sob o tecido. O silvo corta o vento antes mesmo de o brilho chegar.
 **Custo e limite:** Qualquer caixa, marujo ou escudo interposto absorve a estrela inteira, protegendo quem fica alinhado atrás da barreira.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Kennen#Q
 
 ## RUN-HAB-kennen-surto-eletrico — Surto Elétrico (Kennen W)
-`sistema: chakra · escola: Ordem Kinkou · estágio: 2 · rank: B · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 2 · rank: B · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Impregna cada arremesso recorrente com carga extra e, quando libera o surto, chicoteia arcos de relâmpago do próprio casaco para atingir de uma vez todos os oponentes já salpicados pelas faíscas da tempestade.
 **Custo e limite:** Disparado contra quem não traz sinal elétrico algum, o pulso cai no chão sem morder, exigindo preparação prévia com estrela ou investida.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Kennen#W
 
-## RUN-HAB-kennen-investida-relampago — Investida Relâmpago (Kennen E)
-`sistema: chakra · escola: Ordem Kinkou · estágio: 3 · rank: B · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-kennen-investida-relampago — Rabada de Enguia-Branca (Kennen E)
+`sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 3 · rank: B · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Encolhe o corpo num novelo de faíscas brancas que desliza pelo meio das tropas eletrizando cada perna raspada, e desfaz a bola logo depois lançando golpes acelerados com cheiro de ferro chovido.
 **Custo e limite:** Enquanto corre embrulhado no raio, não consegue mirar estrelas nem aparar pancadas, perdendo embalo se um tranco seguro travar sua rota.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Kennen#E
 
 ## RUN-HAB-kennen-turbilhao-cortante — Turbilhão Cortante (Kennen R)
-`sistema: chakra · escola: Ordem Kinkou · estágio: 5 · rank: A · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 5 · rank: A · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Convoca uma gaiola giratória de relâmpagos em volta do próprio corpo, endurecendo a postura enquanto raios sucessivos castigam todo inimigo dentro do aro e acumulam travas elétricas sobre o grupo inteiro.
 **Custo e limite:** A tempestade anda colada aos pés de Kennen e consome grande esforço; adversários ágeis recuam para fora do círculo e esperam a nuvem passar.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Kennen#R
 
-## RUN-HAB-khazix-ameaca-invisivel — Ameaça Invisível (Kha'Zix P)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: B · campeão: Kha'Zix · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sempre que fica fora da vista inimiga atrás de arbustos, caixas ou fumaça lavanda, as garras de quitina de Kha'Zix escurecem com peçonha da fenda roxa; o próximo talho abre ferida mais funda e deixa as pernas da presa pesadas.
+## RUN-HAB-khazix-ameaca-invisivel — Ameaça Invisível (Raspal das Fendas P)
+`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: B · campeão: Raspal das Fendas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Sempre que fica fora da vista inimiga atrás de arbustos, caixas ou fumaça lavanda, as garras de quitina de Raspal das Fendas escurecem com peçonha da fenda roxa; o próximo talho abre ferida mais funda e deixa as pernas da presa pesadas.
 **Custo e limite:** A carga venenosa some assim que o caçador permanece exposto à luz aberta, onde lanternas e vigias atentos negam qualquer emboscada.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Khazix#P
 
-## RUN-HAB-khazix-sabor-de-medo — Sabor de Medo (Kha'Zix Q)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: A · campeão: Kha'Zix · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-khazix-sabor-de-medo — Sabor de Medo (Raspal das Fendas Q)
+`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: A · campeão: Raspal das Fendas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Rasga o alvo de perto com as foices articuladas dos braços; quando a presa está isolada longe de aliados, a fenda roxa vibra na carapaça e multiplica a fúria do corte contra couraça e tendão. Com evolução, as garras crescem e atacam em cadência mais rápida.
 **Custo e limite:** Perde grande parte do terror contra inimigos que lutam ombro a ombro; metido no meio de um grupo compacto, o rasgo apenas arranha.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Khazix#Q
 
-## RUN-HAB-khazix-espinho-do-vazio — Farpa de Olhar Torto (Kha'Zix W)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: A · campeão: Kha'Zix · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-khazix-espinho-do-vazio — Farpa de Olhar Torto (Raspal das Fendas W)
+`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: A · campeão: Raspal das Fendas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Cospe espinhos quitinosos do lombo que estouram numa poça acre de energia da fenda, arrastando passos e ferindo quem cruza o jato enquanto costuram rachaduras na carapaça se ele estiver perto da explosão. Evoluído, dispara um leque triplo que revela alvos arredios.
 **Custo e limite:** O primeiro tronco ou marinheiro no caminho segura o espinho inteiro, e atirar de muito longe nega ao inseto o efeito de remendo.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Khazix#W
 
-## RUN-HAB-khazix-pulo — Pulo (Kha'Zix E)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: A · campeão: Kha'Zix · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-khazix-pulo — Pulo (Raspal das Fendas E)
+`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: A · campeão: Raspal das Fendas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Dobra as patas traseiras e salta num arco largo por cima de rochas, amuradas ou mastros caídos para desabar com garras abertas sobre o alvo. As asas evoluídas alongam o voo e permitem novo salto imediato após derrubar uma presa.
 **Custo e limite:** Atira o corpo sem rede direto no ponto de queda; travado no ar ou com o solo escorregadio, vira presa fácil diante de lanças prontas.
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Khazix#E
 
-## RUN-HAB-khazix-massacre-do-vazio — Massacre do Vazio (Kha'Zix R)
-`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: S · campeão: Kha'Zix · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-khazix-massacre-do-vazio — Massacre do Vazio (Raspal das Fendas R)
+`sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: S · campeão: Raspal das Fendas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Apaga a silhueta em estalo violeta para correr camuflado pelo meio da briga, rearmando a peçonha das garras entre cada aparição e adaptando o próprio corpo com mutações de carapaça, asas ou espinhos.
 **Custo e limite:** A camuflagem dura um piscar e se desfaz diante de chamas largas, golpes em varredura ou esbarrão acidental contra um ombro rival.
 **Sistema base:** fator_mutante
@@ -2343,7 +2343,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Kindred#E
 
-## RUN-HAB-kindred-refugio-da-ovelha — Refúgio da Ovelha (Kindred R)
+## RUN-HAB-kindred-refugio-da-ovelha — Círculo de Sal e Cal (Kindred R)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 5 · rank: SSS · campeão: Kindred · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Abate o solo com um círculo prateado onde ninguém — amigo ou rival — pode cruzar para a morte; ferimentos param à beira do fim até a luz apagar e devolver alívio súbito a todos que ficaram dentro da roda.
 **Custo e limite:** Poupa adversários com a mesma teimosia que salva aliados, podendo manter de pé o capitão inimigo para virar a briga quando a calma termina.
@@ -2385,106 +2385,106 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Kled#R
 
-## RUN-HAB-kogmaw-surpresa-icathiana — Surpresa Icathiana (Kog'Maw P)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: B · campeão: Kog'Maw · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-kogmaw-surpresa-icathiana — Surpresa Icathiana (Papo-Ácido P)
+`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: B · campeão: Papo-Ácido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Mesmo abatido, o bicho nascido da fenda roxa continua correndo em disparada enquanto a barriga acende com brilho ácido de lavanda, buscando encostar nos matadores antes de rebentar em gosma corrosiva que ignora qualquer couraça.
 **Custo e limite:** Não salva a própria carcaça depois da queda, e inimigos com perna leve atravessam o raio antes do estouro derradeiro.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/KogMaw#P
 
-## RUN-HAB-kogmaw-cusparada-caustica — Cusparada Cáustica (Kog'Maw Q)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: A · campeão: Kog'Maw · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-kogmaw-cusparada-caustica — Cusparada Cáustica (Papo-Ácido Q)
+`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: A · campeão: Papo-Ácido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Cospe uma bola ácida amarelada e roxa em linha reta que derrete chapas de ferro e enfraquece proteções mágicas no primeiro corpo molhado, enquanto a mandíbula mantém ritmo natural mais veloz de disparo.
 **Custo e limite:** Para na primeira guarda, escudo ou barril colocado na frente e passa batido se o adversário der passo curto de lado.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/KogMaw#Q
 
-## RUN-HAB-kogmaw-barragem-bio-arcana — Barragem Bio-Arcana (Kog'Maw W)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: A · campeão: Kog'Maw · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-kogmaw-barragem-bio-arcana — Barragem Bio-Arcana (Papo-Ácido W)
+`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: A · campeão: Papo-Ácido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Infla as glândulas do pescoço para cuspir jatos ácidos a distâncias muito maiores, corroendo carne dura e monstros avantajados em proporção ao próprio tamanho deles enquanto a boca pinga vapor roxo.
 **Custo e limite:** O corpo molenga fica indefeso quando para para arremessar e, assim que o pescoço murcha, o alcance encolhe drasticamente.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/KogMaw#W
 
-## RUN-HAB-kogmaw-gosma-do-vazio — Gosma do Vazio (Kog'Maw E)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: A · campeão: Kog'Maw · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-kogmaw-gosma-do-vazio — Gosma do Vazio (Papo-Ácido E)
+`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: A · campeão: Papo-Ácido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Vomita uma massa viscosa da maré lavanda que rola pelo convés deixando uma trilha pegajosa de lodo roxo; quem respinga ou pisa ali sente os músculos arderem e as botas afundarem feito piche.
 **Custo e limite:** Gasta bile farta e não oferece salto nem escudo caso um atacante dê a volta pela borda seca para fechar a distância.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/KogMaw#E
 
-## RUN-HAB-kogmaw-artilharia-viva — Artilharia Viva (Kog'Maw R)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: S · campeão: Kog'Maw · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-kogmaw-artilharia-viva — Artilharia Viva (Papo-Ácido R)
+`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: S · campeão: Papo-Ácido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ergue o focinho ao céu e despacha bombas vivas de ácido por cima de muros e barricadas, manchando quem se esconde na queda e devorando ainda mais ferozmente inimigos já combalidos e sangrando.
 **Custo e limite:** Cada disparo seguido bebe mais fundo das entranhas ácidas, e o círculo sombreado no chão avisa cedo o bastante para rolar para longe.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/KogMaw#R
 
 ## RUN-HAB-leblanc-imagem-espelho — Imagem-Espelho (LeBlanc P)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 1 · rank: B · campeão: LeBlanc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 1 · rank: B · campeão: LeBlanc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Quando um golpe pesado a leva perto da queda, LeBlanc apaga no ar por um átimo e ressurge dobrada em duas figuras iguais, fazendo o reflexo caminhar e driblar olhares para desperdiçar tiros e estocadas.
 **Custo e limite:** A cópia não fere ninguém e treme sob golpe largo; adversários atentos distinguem o verdadeiro corpo pelo rastro de ferimentos.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Leblanc#P
 
-## RUN-HAB-leblanc-sigilo-de-malicia — Sigilo de Malícia (LeBlanc Q)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 2 · rank: A · campeão: LeBlanc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-leblanc-sigilo-de-malicia — Ferro de Espinho Ardente (LeBlanc Q)
+`sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 2 · rank: A · campeão: LeBlanc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Dispara um orbe dourado com brilho de rosa seca que estala no ombro do rival e desenha um selo aceso sobre a roupa; qualquer truque disparado logo depois rebenta a marca em explosão dolorida.
 **Custo e limite:** Sozinha a esfera belisca pouco e exige emendar outro movimento imediato, senão a marca escorre e se apaga sem estourar.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Leblanc#Q
 
 ## RUN-HAB-leblanc-distorcao — Distorção (LeBlanc W)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 2 · rank: A · campeão: LeBlanc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 2 · rank: A · campeão: LeBlanc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Salta num piscar luminoso para golpear o chão com um anel ilusório, deixando um selo brilhante para trás onde pode voltar em estalo caso decida sumir do aperto logo em seguida.
 **Custo e limite:** Lutadores pacientes costumam vigiar justamente a marca deixada no ponto de partida, transformando o retorno num bote armado.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Leblanc#W
 
 ## RUN-HAB-leblanc-correntes-etereas — Correntes Etéreas (LeBlanc E)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 3 · rank: A · campeão: LeBlanc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 3 · rank: A · campeão: LeBlanc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Chicoteia uma corrente reluzente que se agarra ao torso inimigo e acende no ar entre os dois; se LeBlanc mantiver o elo esticado sem afastar demais, os anéis apertam e travam os tornozelos da presa.
 **Custo e limite:** O fio arrebenta limpo quando o rival foge do raio esticado ou quando outro corpo cruza na frente para engolir o gancho.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Leblanc#E
 
 ## RUN-HAB-leblanc-mimica — Mímica (LeBlanc R)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 5 · rank: S · campeão: LeBlanc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 5 · rank: S · campeão: LeBlanc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Repete a última arte conjurada num eco mais agudo e veloz — selo mais cruel, salto mais pesado ou corrente mais firme — embaralhando a cabeça de duelistas acostumados a ler um único movimento.
 **Custo e limite:** Só consegue imitar o feitiço usado logo antes; errar a ordem do baile desperdiça o trunfo maior num truque fora de lugar.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Leblanc#R
 
-## RUN-HAB-lee-sin-agitacao — Agitação (Lee Sin P)
-`sistema: ki · escola: Monges de Shojin · estágio: 1 · rank: B · campeão: Lee Sin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada técnica dos punhos ou pernas acende a respiração de Lee Sin; os próximos socos saem em cadência dobrada e devolvem fôlego direto ao peito do monge.
+## RUN-HAB-lee-sin-agitacao — Agitação (Kazuo Morita P)
+`sistema: ki · escola: Monges de Shojin · estágio: 1 · rank: B · campeão: Kazuo Morita · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Cada técnica dos punhos ou pernas acende a respiração de Kazuo Morita; os próximos socos saem em cadência dobrada e devolvem fôlego direto ao peito do monge.
 **Custo e limite:** A cadência exige encaixar golpes limpos em alguém de carne e osso; golpear o ar ou ficar preso longe da briga esfria a chama.
 **Sistema base:** ki
 **Fonte:** lol-ddragon/16.24.1/LeeSin#P
 
-## RUN-HAB-lee-sin-onda-sonica-ataque-ressonante — Onda Sônica / Ataque Ressonante (Lee Sin Q)
-`sistema: ki · escola: Monges de Shojin · estágio: 2 · rank: A · campeão: Lee Sin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-lee-sin-onda-sonica-ataque-ressonante — Anel de Assobio / Ataque Ressonante (Kazuo Morita Q)
+`sistema: ki · escola: Monges de Shojin · estágio: 2 · rank: A · campeão: Kazuo Morita · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Solta um disparo de ar comprimido que denuncia quem espreita no escuro e cola um eco vibrando no peito; num segundo gesto, o monge atravessa o vão como flecha e atinge mais forte se o alvo já sangra.
 **Custo e limite:** Um escudo de madeira ou recruta na frente segura a onda antes do alvo certo, e voar sem olhar arrasta o monge direto para uma roda hostil.
 **Sistema base:** ki
 **Fonte:** lol-ddragon/16.24.1/LeeSin#Q
 
-## RUN-HAB-lee-sin-proteger-vontade-de-ferro — Proteger / Vontade de Ferro (Lee Sin W)
-`sistema: ki · escola: Monges de Shojin · estágio: 2 · rank: A · campeão: Lee Sin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-lee-sin-proteger-vontade-de-ferro — Proteger / Vontade de Ferro (Kazuo Morita W)
+`sistema: ki · escola: Monges de Shojin · estágio: 2 · rank: A · campeão: Kazuo Morita · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Avança de salto até um companheiro, bandeira ou estaca fincada no chão, envolvendo a si e ao aliado em manto de ki; logo depois, endurece os músculos para transformar pancadas em vigor recuperado.
 **Custo e limite:** Sem um ponto de apoio onde agarrar o embalo, o deslocamento vira passo curto e deixa as costas abertas contra flechas rápidas.
 **Sistema base:** ki
 **Fonte:** lol-ddragon/16.24.1/LeeSin#W
 
-## RUN-HAB-lee-sin-tempestade-mutilar — Tempestade / Mutilar (Lee Sin E)
-`sistema: ki · escola: Monges de Shojin · estágio: 3 · rank: A · campeão: Lee Sin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-lee-sin-tempestade-mutilar — Tempestade / Mutilar (Kazuo Morita E)
+`sistema: ki · escola: Monges de Shojin · estágio: 3 · rank: A · campeão: Kazuo Morita · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Martela a sola do pé contra o piso e espalha um tremor curto que fere e delata inimigos ocultos ao redor; um giro rápido de braços fecha a sequência deixando os tornozelos deles travados e pesados.
 **Custo e limite:** Precisa de piso firme bem perto da multidão, pois o baque não alcança atiradores empoleirados nem atravessa fendas largas.
 **Sistema base:** ki
 **Fonte:** lol-ddragon/16.24.1/LeeSin#E
 
-## RUN-HAB-lee-sin-furia-do-dragao — Fúria do Dragão (Lee Sin R)
-`sistema: ki · escola: Monges de Shojin · estágio: 5 · rank: S · campeão: Lee Sin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-lee-sin-furia-do-dragao — Roda de Calcanhar Quente (Kazuo Morita R)
+`sistema: ki · escola: Monges de Shojin · estágio: 5 · rank: S · campeão: Kazuo Morita · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Gira o quadril num chute giratório seco que despacha o oponente para trás feito aríete humano, derrubando e machucando todos os aliados dele amontoados pelo caminho.
 **Custo e limite:** Exige colar o ombro no peito da vítima antes do golpe; errar o ângulo salva um rival perigoso empurrando-o para longe da espada amiga.
 **Sistema base:** ki
@@ -2511,7 +2511,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Leona#W
 
-## RUN-HAB-leona-lamina-zenite — Lâmina Zênite (Leona E)
+## RUN-HAB-leona-lamina-zenite — Pique de Sol Alto (Leona E)
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: A · campeão: Leona · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Estica uma lança de sol puro atravessando quem estiver alinhado à frente, prendendo os calcanhares do último atingido enquanto puxa Leona direto às costas dele.
 **Custo e limite:** Um lance curto demais falha no ar, e atravessar toda a fila inimiga costuma jogar a guerreira longe da própria retaguarda.
@@ -2567,7 +2567,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Lissandra#P
 
-## RUN-HAB-lissandra-estilhaco-de-gelo — Estilhaço de Gelo (Lissandra Q)
+## RUN-HAB-lissandra-estilhaco-de-gelo — Saraivada de Vidro Branco (Lissandra Q)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Lissandra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Arremessa uma lança de geada dura que estala no primeiro alvo e vomita lascas pontudas em cone para trás, travando o passo do primeiro atingido e ferindo quem se esconde na fila.
 **Custo e limite:** As lascas traseiras não diminuem o passo como a lança frontal, e a ponta perde força contra adversários muito afastados da barricada.
@@ -2631,35 +2631,35 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Fonte:** lol-ddragon/16.24.1/Locke#R
 
 ## RUN-HAB-lucian-disparo-iluminado — Disparo Iluminado (Lucian P)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 1 · rank: C · campeão: Lucian · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 1 · rank: C · campeão: Lucian · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Logo após cada manobra, Lucian engatilha as pistolas gêmeas para disparar dois tiros de luz em rajada rápida; quando um aliado o cura, protege ou prende o inimigo, suas próximas balas ganham mordida ardente de vigília.
 **Custo e limite:** O segundo projétil do par morde mais fraco que o primeiro e o ritmo desanda quando precisa correr para longe sem aliados por perto.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Lucian#P
 
 ## RUN-HAB-lucian-luz-perfurante — Luz Perfurante (Lucian Q)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 2 · rank: B · campeão: Lucian · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 2 · rank: B · campeão: Lucian · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Trava o alvo no cano e estoura um feixe fino e cegante que vara tanto o primeiro peito quanto cada rival alinhado atrás dele na mesma direção.
 **Custo e limite:** O disparo demora um piscar para sair do cano, abrindo janela para quem dá passo lateral sair limpo da linha reta.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Lucian#Q
 
 ## RUN-HAB-lucian-chama-ardente — Chama Ardente (Lucian W)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 2 · rank: B · campeão: Lucian · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 2 · rank: B · campeão: Lucian · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Lança uma estrela branca que explode em cruz ao tocar obstáculo ou limite de alcance, gravando clarão nos atingidos; sempre que Lucian ou um companheiro acerta quem brilha, as botas do atirador disparam em corrida leve.
 **Custo e limite:** O clarão quase não arranha armadura espessa e perde todo o brilho caso nenhum golpe seja encaixado depois na vítima marcada.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Lucian#W
 
-## RUN-HAB-lucian-perseguicao-implacavel — Perseguição Implacável (Lucian E)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 3 · rank: B · campeão: Lucian · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-lucian-perseguicao-implacavel — Batida-de-Encalço (Lucian E)
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 3 · rank: B · campeão: Lucian · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Escorrega de lado num deslize limpo sobre poeira ou tábuas molhadas, encurtando a distância com as duas armas já erguidas; cada par de tiros luminosos encurta a espera até o próximo deslize.
 **Custo e limite:** Pular cedo demais no meio de lanças ou escudos gasta a única rota rápida de saída contra investidas fechadas.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Lucian#E
 
 ## RUN-HAB-lucian-o-expurgo — O Expurgo (Lucian R)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 5 · rank: A · campeão: Lucian · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 5 · rank: A · campeão: Lucian · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Avança caminhando ou recuando enquanto despeja uma torrente contínua de projéteis dourados das pistolas relíquia em linha reta, varrendo monstros e barricadas inteiras.
 **Custo e limite:** O primeiro recruta de escudo firme engole a chuva inteira no lugar do capitão atrás, e a direção da rajada não dobra para acompanhar fugas laterais.
 **Sistema base:** arsenal_vigilante
@@ -2686,7 +2686,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Lulu#W
 
-## RUN-HAB-lulu-socorro-pix — Socorro, Pix! (Lulu E)
+## RUN-HAB-lulu-socorro-pix — Socorro, Pirilampo-de-Pirueta (Lulu E)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: B · campeão: Lulu · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Envia Pix disparado até um companheiro para envolvê-lo em bolha reluzente e atirar de lá, ou solta o silfo em cima de um inimigo para picá-lo de faísca e mantê-lo visível no mato.
 **Custo e limite:** Enquanto o silfo faz escolta distante no corpo de outro, Lulu fica desacompanhada de sua mira dupla e com metade do encanto à mão.
@@ -2714,7 +2714,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Lux#Q
 
-## RUN-HAB-lux-barreira-prismatica — Barreira Prismática (Lux W)
+## RUN-HAB-lux-barreira-prismatica — Escotilha de Sol Firme (Lux W)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 2 · rank: B · campeão: Lux · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Lança o bastão refletor em arco reto e o recolhe de volta para a mão, envolvendo todos os aliados tocados na ida e na volta com escudos claros superpostos.
 **Custo e limite:** A proteção depende de manter o grupo alinhado no trajeto do bastão; quem foge para o lado volta a apanhar sem cobertura.
@@ -2742,7 +2742,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Malphite#P
 
-## RUN-HAB-malphite-fragmento-sismico — Fragmento Sísmico (Malphite Q)
+## RUN-HAB-malphite-fragmento-sismico — Desabamento de Laje Crua (Malphite Q)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 2 · rank: S · campeão: Malphite · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Arranca uma lasca pesada de rocha do chão e a faz rolar reta até bater no peito do alvo, roubando a pressa dos passos dele para embalar o próprio gigante.
 **Custo e limite:** A lasca não atravessa outros alvos no rumo pretendido e não segura golpes que já estejam caindo sobre a carapaça de pedra.
@@ -2756,7 +2756,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Malphite#W
 
-## RUN-HAB-malphite-estrondar-terreno — Estrondar Terreno (Malphite E)
+## RUN-HAB-malphite-estrondar-terreno — Coice de Escarpa (Malphite E)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 3 · rank: S · campeão: Malphite · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Crava ambas as manoplas de rocha no piso e dispara rachaduras em leque curto, sacudindo ombros inimigos até deixarem espadas e remos balançando lentos e tortos.
 **Custo e limite:** Pouco adianta contra feiticeiros que atiram de longe sem erguer lâmina, além de deixar rastro visível em piso macio ou convés fino.
@@ -2805,7 +2805,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Malzahar#R
 
-## RUN-HAB-maokai-seiva-magica — Seiva Mágica (Maokai P)
+## RUN-HAB-maokai-seiva-magica — Gota de Casca Viva (Maokai P)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: B · campeão: Maokai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** De tempos em tempos a casca do ente encharca os punhos com seiva pura, e o golpe seguinte devolve parte do vigor ao tronco rachado enquanto estoura com força contra o adversário. Sempre que ele dispara suas raízes ou leva feitiço alheio de perto, essa maré interna volta mais depressa para as veias de madeira.
 **Custo e limite:** A cura exige encostar num alvo de fato, não servindo se o oponente mantiver distância ou cortar o braço no ar com desvio limpo. Feridas antigas abertas sem pausa de combate drenam o tronco mais rápido do que a seiva consegue tampar.
@@ -2826,7 +2826,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Maokai#W
 
-## RUN-HAB-maokai-atirar-mudas — Atirar Mudas (Maokai E)
+## RUN-HAB-maokai-atirar-mudas — Semente de Briga (Maokai E)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: A · campeão: Maokai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ele lança um broto vivo que fica vigiando em silêncio e sai correndo atrás do primeiro invasor que pisa perto, estourando em lascas ácidas que travam a passada. Quando arremessado dentro de moita fechada ou vegetação alta, o broto arde com energia esverdeada, dura muito mais tempo e queima o corpo alheio com veneno pegajoso.
 **Custo e limite:** Em pedra limpa ou convés pelado a muda murcha depressa e causa estalo bem mais tímido, fácil de despistar correndo em linha reta. Jogar brotos em sequência para encher o terreno seca a reserva rapidamente e deixa o caminho de volta descoberto.
@@ -2840,36 +2840,36 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Maokai#R
 
-## RUN-HAB-master-yi-ataque-duplo — Ataque duplo (Master Yi P)
-`sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: B · campeão: Master Yi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-master-yi-ataque-duplo — Ataque duplo (Tetsuro Kanda P)
+`sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: B · campeão: Tetsuro Kanda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Após encadear cortes seguidos com a lâmina de sete olhos, o espadachim solta um golpe gêmeo quase instantâneo, emendando o segundo fio antes mesmo do pulso inimigo recuar. Essa cadência afiada acelera o ritmo de sua respiração espiritual e mantém a pressão sufocante em duelos curtos.
 **Custo e limite:** A técnica depende de permanecer em troca constante sem ficar parado nem perder o alvo de vista. Caso um adversário rompa o compasso com empurrão ou distância, a contagem do pulso se desfaz e ele precisa recomeçar a série do zero.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/MasterYi#P
 
-## RUN-HAB-master-yi-ataque-alpha — Ataque Alpha (Master Yi Q)
-`sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: A · campeão: Master Yi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-master-yi-ataque-alpha — Ataque Alpha (Tetsuro Kanda Q)
+`sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: A · campeão: Tetsuro Kanda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Yi dissolve o próprio vulto num clarão metálico e salta sem ser atingido de um inimigo para outro, retalhando vários corpos em torno do alvo marcado ou insistindo na mesma vítima isolada. No fim do rasgo, escolhe exatamente de qual flanco vai reaparecer, já colado com a guarda pronta e cada corte comum encurtando a espera do próximo salto.
 **Custo e limite:** Quem conhece o truque guarda o contra-golpe para o instante exato em que o corpo volta a pesar no chão. Errar a direção de saída ou disparar o avanço antes de checar armadilhas ao redor joga o espadachim direto na boca de uma imobilização.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/MasterYi#Q
 
-## RUN-HAB-master-yi-meditar — Meditar (Master Yi W)
-`sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: A · campeão: Master Yi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-master-yi-meditar — Meditar (Tetsuro Kanda W)
+`sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: A · campeão: Tetsuro Kanda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ajoelhado com o punho firme no peito e o aço erguido, ele fecha os olhos e acalma a corrente espiritual para suturar cortes enquanto absorve pancadas pesadas sem quebrar os ossos. No primeiro instante da postura o escudo mental absorve um baque brutal com folga, aliviando aos poucos caso prolongue a vigília.
 **Custo e limite:** Ficar plantado no mesmo ponto transforma o guerreiro em alvo imóvel para quem pode atirar de longe, cercar seus lados ou quebrar a postura com tranco violento. Interrompida cedo, a respiração cessa a cura e deixa o corpo exposto a retaliação imediata.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/MasterYi#W
 
-## RUN-HAB-master-yi-estilo-wuju — Estilo Wuju (Master Yi E)
-`sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: A · campeão: Master Yi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-master-yi-estilo-wuju — Respiro de Aço Liso (Tetsuro Kanda E)
+`sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: A · campeão: Tetsuro Kanda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** A lâmina canta baixo ao concentrar o espírito no fio, fazendo cada talhada cortar couraça, malha e escudo reforçado sem perder o corte na chapa. Durante o breve transe do estilo, até o guerreiro mais blindado sente o ferro abrir caminho limpo pela guarda.
 **Custo e limite:** Terminada a rajada curta, o metal volta a esbarrar normalmente em placas grossas até o espírito recuperar o prumo. Manter a lâmina energizada exige proximidade real, e qualquer fuga veloz ou empurrão desperdiça precioso fôlego espiritual.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/MasterYi#E
 
-## RUN-HAB-master-yi-highlander — Highlander (Master Yi R)
-`sistema: reiatsu · escola: Estilo Wuju · estágio: 5 · rank: S · campeão: Master Yi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-master-yi-highlander — Highlander (Tetsuro Kanda R)
+`sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 5 · rank: S · campeão: Tetsuro Kanda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Os pensamentos do mestre se calcinam em pureza cortante: pernas atravessam lama, gelo ou corda arrastada sem perder o embalo, enquanto o braço gira a espada num borrão de aço incansável. Cada adversário abatido durante o transe reacende a energia e prolonga a corrida mortal com os outros golpes prontos de novo.
 **Custo e limite:** Apesar de ignorar lentidões, ele ainda sofre imobilizações rígidas, correntes e cegueira que cortam o embalo no auge do salto. Sem conseguir derrubar alguém depressa, o ardor apaga e cobra fadiga amarga no pescoço e nos antebraços.
 **Sistema base:** reiatsu
@@ -2945,36 +2945,36 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Milio#R
 
-## RUN-HAB-miss-fortune-batida-do-amor — Batida do Amor (Miss Fortune P)
-`sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: C · campeão: Miss Fortune · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-miss-fortune-batida-do-amor — Batida do Amor (Brígida Ferraz P)
+`sistema: haki · escola: Vontade de Sentina · estágio: 1 · rank: C · campeão: Brígida Ferraz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O primeiro tiro que Sarah planta em cada rosto novo detona com coice dobrado de vontade e pólvora bem socada, arrancando lascas grossas do peitoral ou da prancha atrás. Esse estalo incentiva a capitã a alternar a mira entre alvos frescos em vez de insistir cegamente no mesmo alvo marcado.
 **Custo e limite:** Quando ela fica presa em duelo solitário contra um único oponente robusto, o coice especial não se renova até mirar em outra peça ou marujo pelo caminho. Falhar na leitura da troca desperdiça a cadência mais forte das pistolas.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/MissFortune#P
 
-## RUN-HAB-miss-fortune-dois-por-um — Dois por Um (Miss Fortune Q)
-`sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: B · campeão: Miss Fortune · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-miss-fortune-dois-por-um — Chumbo em Fila (Brígida Ferraz Q)
+`sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: B · campeão: Brígida Ferraz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Um disparo pesado fura o primeiro alvo e ricocheteia num ângulo limpo direto contra o sujeito distraído logo atrás, muitas vezes pegando em cheio quem pensava estar coberto. Caso o primeiro impacto derrube quem serviu de anteparo, a bala segue envenenada pelo embalo e morde o próximo com violência redobrada.
 **Custo e limite:** O truque exige alinhamento razoável entre dois corpos, não surtindo efeito extra contra um adversário completamente sozinho em campo aberto. Rivais espertos aprendem logo a quebrar a fila e forçar a atiradora a errar o ângulo da tabela.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/MissFortune#Q
 
-## RUN-HAB-miss-fortune-desfilando — Desfilando (Miss Fortune W)
-`sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: B · campeão: Miss Fortune · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-miss-fortune-desfilando — Desfilando (Brígida Ferraz W)
+`sistema: haki · escola: Vontade de Sentina · estágio: 2 · rank: B · campeão: Brígida Ferraz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Quando ninguém encosta nela, Sarah pisa no convés com passadas leves e velozes, cruzando becos e cais sem perder o compasso; ao puxar o gatilho para brigar, seu porte endurece e os braços despejam tiros em cadência frenética. Trocar de alvo com a marca do amor abrevia o intervalo para retomar esse ritmo quente.
 **Custo e limite:** Qualquer arranhão ou estilhaço vindo de longe quebra na hora a leveza da corrida, obrigando-a a se virar na ponta dos pés sem escape veloz. Depender demais dessa aceleração torna emboscadas em espaço estreito perigosamente caras.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/MissFortune#W
 
-## RUN-HAB-miss-fortune-chuva-de-disparos — Chuva de Disparos (Miss Fortune E)
-`sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: B · campeão: Miss Fortune · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-miss-fortune-chuva-de-disparos — Vassourada de Metralha (Brígida Ferraz E)
+`sistema: haki · escola: Vontade de Sentina · estágio: 3 · rank: B · campeão: Brígida Ferraz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ela dispara cargas para o alto que estouram em nuvem metálica e despejam um chuveiro contínuo de chumbo quente sobre o trecho escolhido, castigando quem cruza a poça e prendendo as botas na lama de balas. Serve tanto para abrir caminho antes de um avanço quanto para travar quem foge por passarela estreita.
 **Custo e limite:** O chuveiro cobra pólvora e fôlego salgados caso seja jogado longe só para assustar curiosos. Se a atiradora desperdiçar a cortina sem alinhar o grupo, o inimigo simplesmente dá a volta e a encontra sem cobertura contra uma corrida direta.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/MissFortune#E
 
-## RUN-HAB-miss-fortune-metendo-bala — Metendo Bala (Miss Fortune R)
-`sistema: haki · escola: Vontade de Sentina · estágio: 5 · rank: A · campeão: Miss Fortune · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-miss-fortune-metendo-bala — Metendo Bala (Brígida Ferraz R)
+`sistema: haki · escola: Vontade de Sentina · estágio: 5 · rank: A · campeão: Brígida Ferraz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Fincando os calcanhares nas tábuas e apontando Choque e Pavor à frente, a caçadora despeja leque após leque de rajadas trovejantes que varrem uma faixa larga do campo de combate. O bombardeio fura fileiras juntas e transforma qualquer corredor fechado num moedor implacável de madeira e ferro.
 **Custo e limite:** Durante a saraivada ela fica cravada no mesmo lugar, de costas vulneráveis e incapaz de girar o corpo caso um assassino entre pelo flanco. Uma única investida de interrupção cala os canos na hora e desperdiça todo o preparo da chuva de chumbo.
 **Sistema base:** haki
@@ -3036,14 +3036,14 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Mordekaiser#W
 
-## RUN-HAB-mordekaiser-aperto-mortal — Aperto Mortal (Mordekaiser E)
+## RUN-HAB-mordekaiser-aperto-mortal — Garra de Troca Seca (Mordekaiser E)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: SS · campeão: Mordekaiser · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Mesmo em repouso sua brutalidade espiritual abre frestas nas couraças inimigas; ao fechar o punho, uma garra esquelética gigantesca rasga o piso ao longo de uma linha e arrasta todo rival apanhado pelo caminho até colá-lo diante da maça. Serve tanto para puxar atiradores escondidos quanto para empurrar invasores para longe das costas.
 **Custo e limite:** A fenda anuncia o puxão no chão com clareza suficiente para quem tem reflexo limpo dar um passo de lado e escapar ileso. Desperdiçada no vazio, tira do colosso seu único meio confiável de alcançar quem luta correndo de longe.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Mordekaiser#E
 
-## RUN-HAB-mordekaiser-reino-da-morte — Reino da Morte (Mordekaiser R)
+## RUN-HAB-mordekaiser-reino-da-morte — Roda de Cinza e Ferro (Mordekaiser R)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: SSS · campeão: Mordekaiser · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O senhor de ferro arrasta um único adversário para dentro de um cerco cinzento de muralhas espirituais e ferrugem fria, isolado do convés e dos aliados neste mesmo mundo para um acerto solitário. Ali dentro ele suga parte da força, do fôlego e da guarda do rival — conservando o quinhão roubado até o vencido se reerguer caso vença o duelo.
 **Custo e limite:** Limpezas profundas de espírito ou itens capazes de quebrar grilhões soltam a presa antes do tempo, e puxar um oponente ágil em terreno cheio de colunas pode deixar o próprio Mordekaiser preso sem alcançá-lo. O feitiço drena grande quinhão de energia e também tira o colosso do resto da briga.
@@ -3057,7 +3057,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Morgana#P
 
-## RUN-HAB-morgana-ligacao-das-trevas — Ligação das Trevas (Morgana Q)
+## RUN-HAB-morgana-ligacao-das-trevas — Cadeado de Vidro Roxo (Morgana Q)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 2 · rank: SS · campeão: Morgana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ela arremessa uma esfera densa de chamas violetas que estoura no primeiro peito que cruza e chumba as botas do alvo no chão por um período sufocante. Preso nessa amarra pesada, o rival continua podendo atirar ou golpear ao alcance, mas perde qualquer chance de andar ou desviar do que cai por cima.
 **Custo e limite:** A bola voa devagar em linha reta e estoura no primeiro barril, marinheiro ou criatura que entrar na frente da mira. Errar o disparo deixa Morgana sem proteção clara contra quem avança direto sobre suas asas.
@@ -3071,7 +3071,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Morgana#W
 
-## RUN-HAB-morgana-escudo-negro — Escudo Negro (Morgana E)
+## RUN-HAB-morgana-escudo-negro — Redoma de Chumbo Violeta (Morgana E)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 3 · rank: SS · campeão: Morgana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Uma cúpula escura e translúcida envolve a si mesma ou um aliado próximo, engolindo feitiços, raios e chamas enquanto impede que correntes, atordoamentos, empurrões ou encantos tenham efeito sobre o protegido. Enquanto a casca resistir, até o golpe mais sujo de paralisia escorrega sem prender.
 **Custo e limite:** A proteção ignora lâminas nuas, flechas comuns e socos diretos, deixando o corpo apanhar normalmente de quem bate com aço puro. Se um feitiço forte estourar a cúpula de uma só vez, a imunidade a travas desaparece no mesmo instante.
@@ -3148,7 +3148,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Nami#E
 
-## RUN-HAB-nami-mare-violenta — Maré Violenta (Nami R)
+## RUN-HAB-nami-mare-violenta — Rebento de Água Suja (Nami R)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: B · campeão: Nami · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ao erguer o cajado das marés, uma muralha colossal de espuma avança em faixa larga pelo terreno inteiro, arremessando inimigos para cima, atrasando brutalmente quem é arrastado e dobrando o impulso das botas dos aliados que correm no rastro dela. Quanto mais longe viaja a onda, mais pesada fica a ressaca nos pés alheios.
 **Custo e limite:** Por rolar num passo firme e visível de longe, inimigos atentos conseguem correr pela diagonal ou erguer paredes que quebram projéteis antes do choque. Disparada sem olhar o ângulo de fuga, a água passa batido e cobra grande fôlego do mar.
@@ -3162,7 +3162,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Nasus#P
 
-## RUN-HAB-nasus-ataque-sifao — Ataque Sifão (Nasus Q)
+## RUN-HAB-nasus-ataque-sifao — Lança do Sopro Recolhido (Nasus Q)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: S · campeão: Nasus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** A próxima descida da alabarda cai com peso esmagador de túmulo antigo — e cada criatura ou adversário abatido por esse golpe engrossa para sempre a força oculta da lâmina crescente, tornando abates de inimigos graúdos especialmente nutritivos para o aço.
 **Custo e limite:** Antes de acumular muitas vitórias em combate paciente, a pancada dói bem menos do que parece e cobra tempo precioso contra quem pressiona cedo. Alvo nenhum para perto deixa o guardião sem chance de nutrir a própria arma.
@@ -3176,7 +3176,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Nasus#W
 
-## RUN-HAB-nasus-fogo-espiritual — Fogo Espiritual (Nasus E)
+## RUN-HAB-nasus-fogo-espiritual — Brasa de Sal Azul (Nasus E)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: S · campeão: Nasus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Um disco largo de areia ardente e luz solar brota debaixo dos inimigos, queimando solas e descascando placas de armadura de quem permanece sobre o círculo. Abre espaço rápido em corredores cheios e prepara a blindagem alheia para sofrer sob a alabarda.
 **Custo e limite:** O desenho gasta bastante mana se repetido para afugentar bandos inteiros sem compromisso real de choque. Inimigos espertos abandonam a poça cinzenta depressa, escapando tanto do ardor contínuo quanto da perda de proteção.
@@ -3295,14 +3295,14 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** fator_mutante
 **Fonte:** lol-ddragon/16.24.1/Nidalee#R
 
-## RUN-HAB-nilah-alegria-eterna — Alegria Eterna (Nilah P)
+## RUN-HAB-nilah-alegria-eterna — Gargalhada de Salmoura (Nilah P)
 `sistema: haki · escola: Culto de Nagakabouros · estágio: 1 · rank: B · campeão: Nilah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O sorriso inabalável de Nilah faz toda cura ou proteção cedida por um companheiro render muito mais firmeza sobre o próprio corpo. Lutando ombro a ombro com um parceiro ao abater alvos, os dois também apuram juntos a leitura da briga em ritmo acelerado.
 **Custo e limite:** Quando age totalmente isolada sem nenhum aliado para amparar ou partilhar o ritmo, esse bônus deixa de render frutos. Depende de manter companhia constante mesmo no meio de batalhas caóticas.
 **Sistema base:** haki
 **Fonte:** lol-ddragon/16.24.1/Nilah#P
 
-## RUN-HAB-nilah-lamina-sem-forma — Lâmina Sem Forma (Nilah Q)
+## RUN-HAB-nilah-lamina-sem-forma — Chicotada de Meia-Quilha (Nilah Q)
 `sistema: haki · escola: Culto de Nagakabouros · estágio: 2 · rank: A · campeão: Nilah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Um estalo do chicote líquido rasga em linha reta, estendendo por um instante o alcance de seus açoites em arcos largos que respingam longe. Seu domínio sobre a corrente ainda fura placas de armadura e transforma excesso de cura em escudo aguado sobre o peito.
 **Custo e limite:** Mesmo com o chicote alongado, ela ainda precisa permanecer mais perto do perigo do que atiradores de arco longo ou pistola. Se o estalo errar o primeiro corte, o alcance estendido não desperta e deixa a abordagem encurtada.
@@ -3344,14 +3344,14 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Nocturne#Q
 
-## RUN-HAB-nocturne-protecao-das-trevas — Proteção das Trevas (Nocturne W)
+## RUN-HAB-nocturne-protecao-das-trevas — Capote de Bruma Salgada (Nocturne W)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: A · campeão: Nocturne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Mesmo apagada, a habilidade acelera a cadência das lâminas curvas; quando desperta, envolve o corpo numa película negra fina que engole por inteiro o próximo feitiço hostil lançado contra ele. Toda vez que a película devora uma magia, os cortes de Nocturne disparam em ritmo enfurecido.
 **Custo e limite:** A película aguenta apenas um único feitiço e some rápido caso o rival saiba esperar o momento exato de quebrá-la com truque barato. Ataques secos de lâmina ou pólvora passam por ela sem hesitar.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Nocturne#W
 
-## RUN-HAB-nocturne-horror-indescritivel — Horror Indescritível (Nocturne E)
+## RUN-HAB-nocturne-horror-indescritivel — Mão de Maré Fria (Nocturne E)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: A · campeão: Nocturne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Um fio gelado de angústia liga as garras ao peito do alvo, raspando os nervos até a mente rachar. Caso a vítima não consiga rasgar distância antes de o laço apertar de vez, o terror cega sua razão e a faz fugir tonta sem poder reagir.
 **Custo e limite:** O fio se rompe na hora se o inimigo usar salto, empurrão ou corrida firme para escapar do raio curto da ligadura. Até que o medo feche completamente, Nocturne precisa manter o passo grudado e aguentar o troco direto.
@@ -3365,36 +3365,36 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Nocturne#R
 
-## RUN-HAB-nunu-e-willump-chamado-de-freljord — Chamado de Freljord (Nunu e Willump P)
-`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 1 · rank: D · campeão: Nunu e Willump · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-nunu-e-willump-chamado-de-freljord — Chamado de Freljord (Bino e Gurgel P)
+`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 1 · rank: D · campeão: Bino e Gurgel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Fustigar inimigos rijos ou feras grandes acorda o brio gelado de Willump, acelerando as garras do yeti e o ritmo do companheiro mais ligeiro ao lado enquanto respinga frio nos corpos colados perto da pancada. Até uma briga demorada ganha embalo quando o monstro solta o rugido.
 **Custo e limite:** Sem bater em alvos robustos ou monstros, o brio não desperta e deixa a dupla bem menos rápida nas trocas. Se os aliados ficarem afastados demais, apenas o próprio yeti colhe o ritmo extra.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Nunu#P
 
-## RUN-HAB-nunu-e-willump-consumir — Consumir (Nunu e Willump Q)
-`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: C · campeão: Nunu e Willump · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-nunu-e-willump-consumir — Consumir (Bino e Gurgel Q)
+`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: C · campeão: Bino e Gurgel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Willump escancara a mandíbula e abocanha ferozmente um inimigo ou criatura, arrancando vigor da mordida para fechar hematomas profundos na pelagem branca. O alívio fica ainda mais gordo quando ele morde já machucado ou devora um monstro de sangue quente.
 **Custo e limite:** A abocanhada exige distância de braço esticado e oferece bem menos estrago contra combatentes ágeis que evitam o abraço. Ser impedido de morder por corte de cura reduz boa parte da teimosia que mantém a dupla viva.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Nunu#Q
 
-## RUN-HAB-nunu-e-willump-a-maior-bola-de-neve-de-todas — A Maior Bola de Neve de Todas! (Nunu e Willump W)
-`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: C · campeão: Nunu e Willump · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-nunu-e-willump-a-maior-bola-de-neve-de-todas — A Maior Bola de Neve de Todas! (Bino e Gurgel W)
+`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: C · campeão: Bino e Gurgel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Nunu empurra uma bola de neve minúscula que engorda a olhos vistos enquanto Willump corre atrás embalado, ganhando peso e pressa a cada volta. Ao bater numa presa ou mureta — ou seguir rolando solta se ele a largar — a massa explode lançando os rivais para o alto.
 **Custo e limite:** O tamanho descomunal dificulta curvas fechadas em becos ou corredores cheios de colunas e deixa fácil ouvir a descida de longe. Um único encontrão lateral ou obstáculo estreito estoura a bola antes de alcançar quem foge atrás.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Nunu#W
 
-## RUN-HAB-nunu-e-willump-rajada-de-bolas-de-neve — Rajada de Bolas de Neve (Nunu e Willump E)
-`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 3 · rank: C · campeão: Nunu e Willump · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-nunu-e-willump-rajada-de-bolas-de-neve — Rajada de Bolas de Neve (Bino e Gurgel E)
+`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 3 · rank: C · campeão: Bino e Gurgel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Do ombro do yeti, o menino despeja punhados seguidos de neve socada que travam as botas dos inimigos à frente. Em seguida Willump crava uma onda de geada no piso que imobiliza por completo quem ficou coberto pelo frio ainda por perto.
 **Custo e limite:** Os disparos alcançam curta distância e exigem que Willump fique colado no alvo até o estalo final da geada acontecer. Se a vítima escapar com salto rápido antes do congelamento fechar, sai apenas molhada e irritada.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Nunu#E
 
-## RUN-HAB-nunu-e-willump-zero-absoluto — Zero Absoluto (Nunu e Willump R)
-`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 5 · rank: B · campeão: Nunu e Willump · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-nunu-e-willump-zero-absoluto — Zero Absoluto (Bino e Gurgel R)
+`sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 5 · rank: B · campeão: Bino e Gurgel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Agarrando o próprio pelo sob uma crosta de gelo protetor, Willump puxa todo o calor de uma roda larga ao redor, prendendo o passo de quem tenta sair enquanto carrega uma nevasca devastadora. Quanto mais fundo o frio suga, maior a detonação — embora cortar o canto antes dispare um estouro mais modesto.
 **Custo e limite:** Enquanto concentra o gelo a dupla fica imóvel como estátua, e qualquer empurrão, atordoamento ou silêncio arrebenta o preparo na metade. Em campo aberto contra gente com passos ligeiros, poucos ficam parados até o estouro pleno.
 **Sistema base:** mana
@@ -3484,7 +3484,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Ornn#Q
 
-## RUN-HAB-ornn-folego-do-fole — Fôlego do Fole (Ornn W)
+## RUN-HAB-ornn-folego-do-fole — Duas Bufadas de Carvão (Ornn W)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Ornn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ornn avança inabalável a qualquer empurrão ou amarra enquanto sopra um manto grosso de labareda da fornalha, deixando os inimigos atingidos marcados pela fragilidade. A próxima martelada pesada do gigante — ou qualquer empurrão aliado — estilhaça essa crosta e lança o alvo longe com força extra.
 **Custo e limite:** O passo firme durante o sopro é lento demais para perseguir quem corre lateralmente para fora do cone quente. Terminada a baforada, o ferreiro perde a proteção contra travas e fica vulnerável a ser cercado.
@@ -3561,14 +3561,14 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Poppy#W
 
-## RUN-HAB-poppy-investida-heroica — Investida Heroica (Poppy E)
+## RUN-HAB-poppy-investida-heroica — Ombrada de Proa Seca (Poppy E)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · campeão: Poppy · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Poppy dispara em trombada frontal, agarra o alvo com o ombro e arrasta o sujeito para longe no caminho escolhido. Se o choque empurrar o infeliz contra parede, mastro ou rocha, a batida seca atordoa na hora e deixa a guarda escancarada.
 **Custo e limite:** Em campo aberto, sem obstáculo próximo, o empurrão só desloca o rival sem imobilizar ninguém. Avançar errado também joga Poppy no meio do bando adversário.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Poppy#E
 
-## RUN-HAB-poppy-veredito-da-guardia — Veredito da Guardiã (Poppy R)
+## RUN-HAB-poppy-veredito-da-guardia — Marretada de Meia-Légua (Poppy R)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: A · campeão: Poppy · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Poppy gira o martelo junto ao solo carregando o golpe: num toque rápido, arremessa inimigos para o alto logo ali na frente; segurando o giro, solta uma onda gigante que manda o bando inteiro voando longe na direção da base deles.
 **Custo e limite:** Enquanto carrega o giro, a yordle anda devagar e fica vulnerável a interrupções que anulam o disparo. Um empurrão mal calculado salva o adversário ferido e tira o alvo do alcance dos aliados.
@@ -3582,7 +3582,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** nen
 **Fonte:** lol-ddragon/16.24.1/Pyke#P
 
-## RUN-HAB-pyke-espeto-de-osso — Espeto de Osso (Pyke Q)
+## RUN-HAB-pyke-espeto-de-osso — Estaca de Mandíbula (Pyke Q)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 2 · rank: B · campeão: Pyke · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Com uma estocada seca, Pyke perfura quem está colado à frente e corta a passada do sujeito; se girar a corda e carregar o braço, arremessa o arpão de osso para fisgar o primeiro corpo e puxá-lo na direção do estripador.
 **Custo e limite:** Segurar o arpão desacelera os pés e entrega o ângulo do disparo, permitindo que o alvo recue atrás de cobertura. O gancho também morre no primeiro obstáculo sólido ou servo no meio da linha.
@@ -3646,35 +3646,35 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Fonte:** lol-ddragon/16.24.1/Qiyana#R
 
 ## RUN-HAB-quinn-rapina — Rapina (Quinn P)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 1 · rank: D · campeão: Quinn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 1 · rank: D · campeão: Quinn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Valor sobrevoa o campo de batalha e marca alvos próximos com um grito agudo que denuncia o ponto fraco no ombro ou no flanco. A próxima flechada de Quinn contra o marcado fere fundo e ainda apressa os passos e o ritmo da besta.
 **Custo e limite:** A ave alterna sozinha o foco entre oponentes ou espera técnicas da caçadora para remarcar quem interessa. Quando vários inimigos colam juntos, fica fácil perder o disparo no alvo errado.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Quinn#P
 
-## RUN-HAB-quinn-investida-anuviante — Investida Anuviante (Quinn Q)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 2 · rank: C · campeão: Quinn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-quinn-investida-anuviante — Rasante ao Sol (Quinn Q)
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 2 · rank: C · campeão: Quinn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Quinn ordena que Valor dispare em rasante retilíneo e estoure penas e poeira no primeiro adversário acertado. O alvo e quem estiver colado levam uma estocada seca, ficam quase cegos por instantes e ganham a marca da presa.
 **Custo e limite:** A investida trava no primeiro obstáculo vivo no caminho, permitindo que alguém mais robusto absorva o voo no lugar do atirador inimigo. Errar o rasante deixa Quinn exposta a ataques diretos.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Quinn#Q
 
 ## RUN-HAB-quinn-sentidos-apurados — Sentidos Apurados (Quinn W)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 2 · rank: C · campeão: Quinn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 2 · rank: C · campeão: Quinn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Quando ativa o chamado, Valor ergue voo bem alto e abre o terreno ao redor revelando matas fechadas, becos escuros e armadilhas ocultas. De modo contínuo, acertar presas marcadas sempre embala os pés e o gatilho da caçadora.
 **Custo e limite:** A leitura aérea não alcança quem some por invisibilidade mágica e demora para repetir o reconhecimento. Além disso, não entrega proteção física se uma emboscada já estiver em cima dela.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Quinn#W
 
 ## RUN-HAB-quinn-salto — Salto (Quinn E)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 3 · rank: C · campeão: Quinn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 3 · rank: C · campeão: Quinn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Quinn dispara contra o adversário, crava os calcanhares no peito dele para brecar sua corrida e quica para trás pousando na distância exata da besta. O tranco empurra o alvo um passo, deixa tudo lento e já pinta a marca de Valor.
 **Custo e limite:** Por sempre saltar na reta entre ela e o alvo, qualquer rival astuto antecipa o ponto de pouso e arma um golpe ali. No meio do arco, um empurrão ou atordoamento corta o recuo ao meio.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Quinn#E
 
 ## RUN-HAB-quinn-retaguarda-do-inimigo — Retaguarda do Inimigo (Quinn R)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 5 · rank: B · campeão: Quinn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 5 · rank: B · campeão: Quinn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Após breve fôlego de preparo, Valor agarra Quinn pelos ombros e dispara pelos ares cruzando rotas inteiras em velocidade impressionante. Ao encerrar o voo ou disparar a besta, a dupla mergulha num chuveiro de flechas que atinge todos ao redor e marca o alvo.
 **Custo e limite:** O preparo inicial se quebra se Quinn sofrer pancada direta ou atordoamento, forçando a recomeçar a decolagem. Em pleno ar, um simples arranhão inimigo derruba a formação e cobra fôlego alto.
 **Sistema base:** arsenal_vigilante
@@ -3750,37 +3750,37 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Rammus#R
 
-## RUN-HAB-reksai-furia-dos-xersai — Fúria dos Xer'Sai (Rek'Sai P)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: B · campeão: Rek'Sai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mordidas e patadas alimentam uma cólera surda no interior da rainha xer'sai. Ao mergulhar sob a areia com esse calor acumulado, Rek'Sai consome a fúria aos poucos para fechar rasgaduras e recompor a carapaça.
+## RUN-HAB-reksai-furia-dos-xersai — Fúria dos Serrão-de-Túnel (Serrilha-do-Baixio P)
+`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: B · campeão: Serrilha-do-Baixio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Mordidas e patadas alimentam uma cólera surda no interior da rainha xer'sai. Ao mergulhar sob a areia com esse calor acumulado, Serrilha-do-Baixio consome a fúria aos poucos para fechar rasgaduras e recompor a carapaça.
 **Custo e limite:** A regeneração só funciona escondida no subsolo e para assim que a fúria seca. Voltar à superfície antes da hora interrompe a cura e desperdiça o embalo conquistado.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/RekSai#P
 
-## RUN-HAB-reksai-ira-da-rainha-sondar-presas — Ira da Rainha / Sondar Presas (Rek'Sai Q)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: A · campeão: Rek'Sai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Em pé, Rek'Sai emenda três varreduras violentas de garras que dilaceram tudo ao redor. Escavada na terra, cospe uma rajada de areia carregada do Vazio em linha reta que revela o contorno da presa escondida e acorda sua caçada.
+## RUN-HAB-reksai-ira-da-rainha-sondar-presas — Ira da Rainha / Sondar Presas (Serrilha-do-Baixio Q)
+`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: A · campeão: Serrilha-do-Baixio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Em pé, Serrilha-do-Baixio emenda três varreduras violentas de garras que dilaceram tudo ao redor. Escavada na terra, cospe uma rajada de areia carregada do Vazio em linha reta que revela o contorno da presa escondida e acorda sua caçada.
 **Custo e limite:** No chão, o alcance das garras é curto; no subsolo, o disparo para no primeiro obstáculo sólido que encontrar. Errar a rajada subterrânea deixa a rainha cega para o paradeiro exato do alvo.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/RekSai#Q
 
-## RUN-HAB-reksai-escavar-emergir — Escavar / Emergir (Rek'Sai W)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: A · campeão: Rek'Sai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Rek'Sai afunda no piso e corre mais depressa sob a terra, trocando os olhos por sensores que sentem cada passo ou tremor alheio nas redondezas. Quando rompe a superfície outra vez, arremessa inimigos próximos pelos ares com um solavanco brutal.
+## RUN-HAB-reksai-escavar-emergir — Escavar / Emergir (Serrilha-do-Baixio W)
+`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: A · campeão: Serrilha-do-Baixio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Serrilha-do-Baixio afunda no piso e corre mais depressa sob a terra, trocando os olhos por sensores que sentem cada passo ou tremor alheio nas redondezas. Quando rompe a superfície outra vez, arremessa inimigos próximos pelos ares com um solavanco brutal.
 **Custo e limite:** Enquanto anda enterrada, enxerga pouco além do próprio focinho e não consegue desferir mordidas comuns. Quem fica completamente imóvel escapa dos tremores até a criatura emergir às cegas.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/RekSai#W
 
-## RUN-HAB-reksai-mordida-feroz-tunel — Mordida Feroz / Túnel (Rek'Sai E)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: A · campeão: Rek'Sai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-reksai-mordida-feroz-tunel — Mordida Feroz / Túnel (Serrilha-do-Baixio E)
+`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: A · campeão: Serrilha-do-Baixio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Acima do solo, a xer'sai crava as mandíbulas com força brutal, mordendo ainda mais fundo quando a fúria transborda. Debaixo da areia, abre um túnel comprido de duas bocas que ela reutiliza sempre que quiser cruzar muros ou cortar caminho.
 **Custo e limite:** Sem fúria cheia, a mordida perde seu corte implacável. Os túneis ficam visíveis na superfície e qualquer inimigo pode pisar em cima de uma entrada para desmoronar a passagem inteira.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/RekSai#E
 
-## RUN-HAB-reksai-investida-do-vazio — Investida do Vazio (Rek'Sai R)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: S · campeão: Rek'Sai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Todo adversário ferido recentemente pela rainha ganha o cheiro da presa marcada. Ao uivar, Rek'Sai desaparece no chão longe do perigo e irrompe direto contra o alvo marcado, rasgando com violência maior quanto mais debilitado ele estiver.
+## RUN-HAB-reksai-investida-do-vazio — Investida do Vazio (Serrilha-do-Baixio R)
+`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: S · campeão: Serrilha-do-Baixio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Todo adversário ferido recentemente pela rainha ganha o cheiro da presa marcada. Ao uivar, Serrilha-do-Baixio desaparece no chão longe do perigo e irrompe direto contra o alvo marcado, rasgando com violência maior quanto mais debilitado ele estiver.
 **Custo e limite:** Precisa tocar o inimigo antes para abrir a marca e não consegue trocar de alvo depois do mergulho. Se a vítima se afastar com teleporte ou escapar do cerco, o bote aterrissa em emboscada.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/RekSai#R
@@ -3820,36 +3820,36 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Rell#R
 
-## RUN-HAB-renata-glasc-financiamento — Financiamento (Renata Glasc P)
-`sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 1 · rank: C · campeão: Renata Glasc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-renata-glasc-financiamento — Financiamento (Eulália Prates P)
+`sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 1 · rank: C · campeão: Eulália Prates · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Cada disparo da pistola de Renata deixa uma marca de cobrança no adversário atingido. Se um companheiro ferir logo em seguida o mesmo alvo, a conta vence de uma vez e estoura em dor extra, liberando o braço para marcar o próximo.
 **Custo e limite:** Sozinha, a baronesa não fecha a cobrança e perde o trunfo principal da passiva. Exige troca coordenada com aliados atentos para aproveitar cada selo antes que suma.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Renata#P
 
-## RUN-HAB-renata-glasc-negocio-fechado — Negócio Fechado (Renata Glasc Q)
-`sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: B · campeão: Renata Glasc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-renata-glasc-negocio-fechado — Negócio Fechado (Eulália Prates Q)
+`sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: B · campeão: Eulália Prates · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O braço mecânico dispara uma pinça alquímica que prende os pés do primeiro inimigo na linha. Num segundo gesto, Renata joga o sujeito preso para o lado desejado, esbarrando em quem estiver por perto para derrubar e atordoar o grupo.
 **Custo e limite:** Segurando alguém na pinça, Renata caminha mais devagar e não pode atirar com a pistola comum. O disparo inicial morre no primeiro corpo, bloqueando tentativas contra quem fica atrás.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Renata#Q
 
-## RUN-HAB-renata-glasc-emprestimo — Empréstimo (Renata Glasc W)
-`sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: B · campeão: Renata Glasc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-renata-glasc-emprestimo — Empréstimo (Eulália Prates W)
+`sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: B · campeão: Eulália Prates · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Um vapor químico envolve Renata ou um aliado, apressando os passos e o ritmo de ataque na direção dos rivais. Se o beneficiado cair enquanto dura o acordo, volta de pé por instantes queimando o resto da vida — e se derrubar um inimigo, quita a dívida e sobrevive.
 **Custo e limite:** Caso ninguém caia dentro desse prazo apertado, o aliado tomba do mesmo jeito logo depois do surto. A técnica demora para aprontar novamente e exige escolha cirúrgica de quem vale o empréstimo.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Renata#W
 
-## RUN-HAB-renata-glasc-programa-de-fidelidade — Programa de Fidelidade (Renata Glasc E)
-`sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 3 · rank: B · campeão: Renata Glasc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-renata-glasc-programa-de-fidelidade — Programa de Fidelidade (Eulália Prates E)
+`sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 3 · rank: B · campeão: Eulália Prates · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Renata lança um par de foguetes quimtecs que soltam aura protetora em volta dela, blindam companheiros atravessados e ainda machucam e travam inimigos na trajetória. Ao alcançar o fim do curso, as cápsulas explodem repetindo o duplo efeito.
 **Custo e limite:** Os foguetes avançam em linha estreita e exigem cuidado para acertar aliados e rivais ao mesmo tempo. Um escudo leve não segura investidas brutas caso o oponente passe por fora da explosão.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Renata#E
 
-## RUN-HAB-renata-glasc-apropriacao-agressiva — Apropriação Agressiva (Renata Glasc R)
-`sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 5 · rank: A · campeão: Renata Glasc · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-renata-glasc-apropriacao-agressiva — Apropriação Agressiva (Eulália Prates R)
+`sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 5 · rank: A · campeão: Eulália Prates · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O decantador libera uma onda larga de névoa rosada que varre o corredor à frente. Todo rival que respira o gás perde a razão e entra em fúria cega, atacando mais depressa quem estiver mais perto — priorizando os próprios companheiros de bando.
 **Custo e limite:** A nuvem rasteja devagar e se denuncia cedo, dando margem para grupos atentos se espalharem ou levantarem barreiras que anulam projéteis. Quem foge da névoa escapa sem virar arma contra os seus.
 **Sistema base:** alquimia
@@ -3869,7 +3869,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Renekton#Q
 
-## RUN-HAB-renekton-predador-desumano — Predador Desumano (Renekton W)
+## RUN-HAB-renekton-predador-desumano — Faro de Jacaré de Duna (Renekton W)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: S · campeão: Renekton · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O próximo golpe de Renekton desce em pancada dupla seca que atordoa o adversário no lugar. Encharcado de ira, o crocodilo desfere três golpes ferozes seguidos, estilhaça qualquer escudo erguido antes de ferir e prolonga o transe do alvo.
 **Custo e limite:** Durante a sequência de golpes, o próprio açougueiro fica quase preso no lugar sem conseguir acompanhar uma fuga súbita. Atordoar errado desperdiça a fúria inteira num único alvo resistente.
@@ -3981,7 +3981,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Rumble#W
 
-## RUN-HAB-rumble-arpao-eletrico — Arpão Elétrico (Rumble E)
+## RUN-HAB-rumble-arpao-eletrico — Fisga de Fio Pelado (Rumble E)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 3 · rank: C · campeão: Rumble · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Tristy dispara dois arpões energizados em sequência que prendem o passo dos inimigos acertados e enfraquecem a resistência contra chamas e feitiços. Na faixa quente, cada cabo descarrega choque mais agudo e trava ainda mais.
 **Custo e limite:** Cada arpão morre no primeiro corpo sólido da linha, exigindo pontaria limpa em corredores cheios. Depende de manter munição guardada para emendar os dois tiros.
@@ -3996,35 +3996,35 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Fonte:** lol-ddragon/16.24.1/Rumble#R
 
 ## RUN-HAB-ryze-maestria-arcana — Maestria Arcana (Ryze P)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 1 · rank: A · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 1 · rank: A · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** As runas tatuadas no corpo de Ryze ligam seu repertório ao tamanho da própria reserva arcana. Quanto mais vigor mágico o escriba acumula, mais fortes se tornam seus feitiços — e cada arte lançada engrossa ainda mais essa fonte.
 **Custo e limite:** Sem reservas fartas ou artefatos de fôlego, os feitiços perdem boa parte da mordida natural. Esvaziar o corpo rápido demais deixa Ryze quase indefeso até recompor as inscrições.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Ryze#P
 
 ## RUN-HAB-ryze-sobrecarregar — Sobrecarregar (Ryze Q)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: S · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: S · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ryze atira um projétil azulado em linha reta que salta em cadeia para alvos vizinhos já marcados com fluxo rúnico. Encadeando duas outras técnicas antes do disparo, consome as runas carregadas para disparar em corrida leve.
 **Custo e limite:** O disparo para no primeiro obstáculo vivo sem atravessar escudos de infantaria caso não haja marca acesa. Depende inteiramente do compasso preciso das outras duas runas para render.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Ryze#Q
 
 ## RUN-HAB-ryze-prisao-de-runa — Prisão de Runa (Ryze W)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: S · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: S · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Um laço de inscrições arcanas aperta instantaneamente o adversário escolhido, travando o passo quase por completo. Se o alvo já estiver vibrando com fluxo, a gaiola aperta ainda mais forte e enraíza os pés no piso.
 **Custo e limite:** O alcance da prisão obriga o escriba a ficar perigosamente perto de guerreiros brutais e investidas diretas. Sem preparar o fluxo antes, o controle apenas desacelera sem parar ataques.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Ryze#W
 
 ## RUN-HAB-ryze-fluxo-de-feitico — Fluxo de Feitiço (Ryze E)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 3 · rank: S · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 3 · rank: S · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ryze arremessa uma esfera de instabilidade arcana que espalha marcas azuis para quem cerca o alvo atingido. Essa faísca prepara o terreno para prisões sólidas e rajadas elétricas saltando entre todo o bando.
 **Custo e limite:** O alcance curto expõe o mago a contra-ataques rápidos enquanto ele empilha marcas na frente inimiga. Contra alvos solitários longe de companheiros, a propagação não tem para onde pular.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Ryze#E
 
 ## RUN-HAB-ryze-portal-de-reinos — Portal de Reinos (Ryze R)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 5 · rank: SS · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 5 · rank: SS · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ryze traça no piso um círculo rúnico brilhante que leva um breve compasso para fechar. Ao concluir o traçado, todos os aliados dentro do anel desaparecem num clarão azul e reaparecem juntos num ponto distante escolhido pelo escriba.
 **Custo e limite:** Enraizar, atordoar ou empurrar Ryze para fora da marca cancela a travessia inteira sem devolver a energia gasta. Inimigos também veem o destino acender e costumam preparar emboscada na chegada.
 **Sistema base:** mana
@@ -4065,7 +4065,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Samira#R
 
-## RUN-HAB-sejuani-furia-do-norte — Fúria do Norte (Sejuani P)
+## RUN-HAB-sejuani-furia-do-norte — Urro de Inverno (Sejuani P)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: B · campeão: Sejuani · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Longe de pancadas por um momento breve, uma couraça de gelo verdadeiro recobre Sejuani e seu javali Bristle, amortecendo o primeiro choque e impedindo lentidão. Além disso, o golpe seguinte dela estilhaça quem estiver congelado com força brutal.
 **Custo e limite:** Qualquer arranhão contínuo de longe impede a armadura glacial de fechar novamente. Depois de quebrada num instante, a mãe de guerra depende apenas do couro grosso até sair de alcance.
@@ -4101,35 +4101,35 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Fonte:** lol-ddragon/16.24.1/Sejuani#R
 
 ## RUN-HAB-senna-absolvicao — Absolvição (Senna P)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 1 · rank: C · campeão: Senna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 1 · rank: C · campeão: Senna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O canhão relicário de Senna dispara pesado e lento, arrancando fios de névoa das quedas e das duplas de tiros acertadas no mesmo alvo. Cada espectro recolhido alarga o alcance da arma, endurece o coice e afia a pontaria.
 **Custo e limite:** Entre um disparo e outro, a cadência baixa prende o corpo num passo travado que pede bom posicionamento. Por não ganhar vigor extra enquanto o canhão evolui, Senna cai depressa se alcançada.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Senna#P
 
-## RUN-HAB-senna-escuridao-perfurante — Escuridão Perfurante (Senna Q)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 2 · rank: B · campeão: Senna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-senna-escuridao-perfurante — Fio de Suga-Fôlego (Senna Q)
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 2 · rank: B · campeão: Senna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Senna descarrega um feixe fino de luz e névoa através de qualquer aliado, rival ou obstáculo escolhido à frente. Quem veste o mesmo estandarte fecha feridas com o brilho; os adversários alinhados sofrem o corte e têm a passada travada.
 **Custo e limite:** O tiro precisa de um apoio físico ou criatura para alinhar o eixo e não dispara no vazio absoluto. Se a equipe se espalhar demais, o feixe atinge menos alvos do que poderia.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Senna#Q
 
 ## RUN-HAB-senna-abraco-final — Abraço Final (Senna W)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 2 · rank: B · campeão: Senna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 2 · rank: B · campeão: Senna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** A sentinela lança uma esfera densa de névoa escura que gruda no primeiro corpo ou criatura acertada. Pouco depois, a maldição explode em anel amplo e enraíza no piso tanto a vítima quanto quem ficou colado ao lado dela.
 **Custo e limite:** O atraso antes da explosão permite que inimigos alertas se afastem dos colegas marcados. O projétil também esbarra em alvos menores antes de chegar ao combatente de trás.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Senna#W
 
 ## RUN-HAB-senna-maldicao-da-nevoa-negra — Maldição da Névoa Negra (Senna E)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 3 · rank: B · campeão: Senna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 3 · rank: B · campeão: Senna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Senna desfaz a própria forma numa nuvem errante de bruma que apressa os passos dela e oculta companheiros dentro da cortina. Quem sai da névoa aparece de longe apenas como aparição vaga sem rosto nem identidade clara.
 **Custo e limite:** A nuvem denuncia onde o grupo se esconde, atraindo explosões às cegas para o meio da mancha. Aproximar demais ou desferir um golpe quebra o disfarce na hora.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Senna#E
 
-## RUN-HAB-senna-sombra-da-alvorada — Sombra da Alvorada (Senna R)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 5 · rank: A · campeão: Senna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-senna-sombra-da-alvorada — Geada de Madrugada (Senna R)
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 5 · rank: A · campeão: Senna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Senna ergue o canhão para o horizonte e dispara um raio duplo colossal que atravessa o campo inteiro. A faixa larga de luz blinda todo aliado tocado com escudo firme, enquanto o núcleo estreito fere fundo os rivais no centro da linha.
 **Custo e limite:** O tempo de carga entrega a direção do disparo bem antes da luz cruzar o terreno, permitindo que adversários saiam do miolo. Acertar fora da faixa central rende só proteção sem castigar ninguém.
 **Sistema base:** arsenal_vigilante
@@ -4142,7 +4142,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Seraphine#P
 
-## RUN-HAB-seraphine-nota-aguda — Nota Aguda (Seraphine Q)
+## RUN-HAB-seraphine-nota-aguda — Agulha de Vidro e Som (Seraphine Q)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: D · campeão: Seraphine · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Seraphine projeta um timbre cristalino no ponto marcado que se abre em anel sonoro ao tocar o chão. A vibração corta mais fundo em inimigos já castigados e ajuda a varrer filas inteiras rapidamente.
 **Custo e limite:** O círculo abre com atraso perceptível, deixando rivais velozes escaparem antes do estouro completo. Contra lutadores ainda ilesos, a nota funciona apenas como desgaste contínuo.
@@ -4191,7 +4191,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** ki
 **Fonte:** lol-ddragon/16.24.1/Sett#W
 
-## RUN-HAB-sett-quebra-cranio — Quebra-Crânio (Sett E)
+## RUN-HAB-sett-quebra-cranio — Dois Socos de Ringue (Sett E)
 `sistema: ki · escola: Pugilistas de Arena de Noxus e Ionia · estágio: 3 · rank: B · campeão: Sett · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Sett escancara os braços para ambos os lados e arranca quem estiver nos flancos, arremessando todo mundo contra o centro num choque seco. Se conseguir agarrar inimigos dos dois lados ao mesmo tempo, as cabeças batem e atordoam na hora.
 **Custo e limite:** Puxando só de um lado, o golpe apenas arrasta e freia o sujeito sem imobilizar ninguém. Exige medir bem o alcance curto para não puxar o vazio entre duas fileiras.
@@ -4241,35 +4241,35 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Fonte:** lol-ddragon/16.24.1/Shaco#R
 
 ## RUN-HAB-shen-barreira-de-ki — Barreira de Ki (Shen P)
-`sistema: chakra · escola: Ordem Kinkou · estágio: 1 · rank: B · campeão: Shen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 1 · rank: B · campeão: Shen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Condensa uma película serena de energia ao redor da armadura toda vez que aciona outra técnica, reduzindo pancadas diretas e voltando mais cedo quando atrapalha o plano rival.
 **Custo e limite:** Não cobre ataques seguidos sem intervalo, exigindo disciplina para alternar manobras espirituais no momento certo da troca.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Shen#P
 
 ## RUN-HAB-shen-ataque-crepusculo — Ataque Crepúsculo (Shen Q)
-`sistema: chakra · escola: Ordem Kinkou · estágio: 2 · rank: A · campeão: Shen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 2 · rank: A · campeão: Shen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Puxa sua espada espiritual de volta ao punho; se a lâmina rasga o adversário na volta, freia a retirada dele e energiza o trio de cortes seguintes com fio implacável.
 **Custo e limite:** Fica bem mais brando se a espada não atravessar ninguém no retorno, deixando a pressão de Shen presa ao alcance curto da mão.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Shen#Q
 
-## RUN-HAB-shen-refugio-espiritual — Refúgio Espiritual (Shen W)
-`sistema: chakra · escola: Ordem Kinkou · estágio: 2 · rank: A · campeão: Shen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-shen-refugio-espiritual — Roda de Lanternas Claras (Shen W)
+`sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 2 · rank: A · campeão: Shen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ergue uma redoma translúcida em volta da lâmina espiritual que engole golpes básicos de fora para dentro, protegendo Shen e qualquer companheiro abrigado ali.
 **Custo e limite:** Dura um respiro e nada barra contra feitiços ou pancadas de área, forçando saída rápida se a briga sair do círculo.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Shen#W
 
 ## RUN-HAB-shen-corrida-das-sombras — Corrida das Sombras (Shen E)
-`sistema: chakra · escola: Ordem Kinkou · estágio: 3 · rank: A · campeão: Shen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 3 · rank: A · campeão: Shen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Arranca em investida rasteira cortando obstáculos e inimigos, provoca os atingidos para que virem a lâmina contra o próprio peito e recompõe energia a cada golpe encaixado.
 **Custo e limite:** Errar o alinhamento larga Shen no meio da formação alheia sem saída imediata, pagando caro contra atiradores afastados.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Shen#E
 
-## RUN-HAB-shen-manter-a-uniao — Manter a União (Shen R)
-`sistema: chakra · escola: Ordem Kinkou · estágio: 5 · rank: S · campeão: Shen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-shen-manter-a-uniao — Laço de Fita Trocada (Shen R)
+`sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 5 · rank: S · campeão: Shen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Envolve um companheiro distante num escudo espiritual espesso enquanto medita imóvel, para depois surgir colado ao protegido atravessando o campo inteiro.
 **Custo e limite:** Qualquer empurrão ou atordoamento corta o transe antes do salto, deixando o aliado com o escudo já gasto e Shen preso longe.
 **Sistema base:** chakra
@@ -4366,7 +4366,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Sion#W
 
-## RUN-HAB-sion-urro-do-assassino — Urro do Assassino (Sion E)
+## RUN-HAB-sion-urro-do-assassino — Berro de Fornalha Rota (Sion E)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: A · campeão: Sion · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Solta um berro grosso que arremessa tropa ou criatura à frente como aríete de carne, atrasando o passo e rachando a blindagem de todos no caminho.
 **Custo e limite:** Sem nada pequeno à frente para chutar longe, o grito perde alcance e só alcança quem já está perto demais.
@@ -4387,7 +4387,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Sivir#P
 
-## RUN-HAB-sivir-lamina-bumerangue — Lâmina Bumerangue (Sivir Q)
+## RUN-HAB-sivir-lamina-bumerangue — Arco de Ida e Volta (Sivir Q)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: B · campeão: Sivir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Lança a lâmina cruciforme girando em linha reta para rasgar todos os inimigos na ida e cortar novamente na volta até encaixar na mão.
 **Custo e limite:** Atravessar vários corpos amortece o corte nos últimos da fila, e um passo lateral simples escapa tanto da ida quanto do retorno.
@@ -4555,36 +4555,36 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Soraka#R
 
-## RUN-HAB-swain-bando-voraz — Bando Voraz (Swain P)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 1 · rank: A · campeão: Swain · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-swain-bando-voraz — Nuvem de Bico Preto (Swain P)
+`sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 1 · rank: A · campeão: Swain · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Corvos recolhem fragmentos da alma dos rivais abatidos ou presos por manobras, restaurando vigor e engordando para sempre a resistência física de Swain.
 **Custo e limite:** Exige combate ativo com alvos derrubados ou marcados; em duelos curtos sem quedas, a colheita mal altera a pele.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Swain#P
 
-## RUN-HAB-swain-mao-da-morte — Mão da Morte (Swain Q)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 2 · rank: S · campeão: Swain · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-swain-mao-da-morte — Foice de Óleo Queimado (Swain Q)
+`sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 2 · rank: S · campeão: Swain · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Estende o braço demoníaco para disparar cinco raios escarlates em leque curto que varrem tropas e castigam com peso redobrado quem encosta de perto.
 **Custo e limite:** Abre demais à distância e perde força se o inimigo ficar longe dos raios centrais da descarga elétrica.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Swain#Q
 
 ## RUN-HAB-swain-visao-do-imperio — Visão do Império (Swain W)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 2 · rank: S · campeão: Swain · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 2 · rank: S · campeão: Swain · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Abre um olho demoníaco muito longe que vigia arbustos e corredores, antes de fechar em estouro que retarda quem fica e arranca fragmentos de alma.
 **Custo e limite:** A pupila demora para piscar no chão, deixando qualquer rival atento caminhar tranquilamente para fora da mira vermelha.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Swain#W
 
 ## RUN-HAB-swain-nuncamova — Nuncamova (Swain E)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 3 · rank: S · campeão: Swain · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 3 · rank: S · campeão: Swain · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Atira uma garra escarlate que rasga em linha reta e volta fechando o punho, enraizando quem estiver no retorno e permitindo puxar o preso para perto.
 **Custo e limite:** Se o oponente recua junto com a volta da onda ou se esconde atrás de tropa na hora do estouro, foge sem ser agarrado.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Swain#E
 
 ## RUN-HAB-swain-ascensao-demoniaca — Ascensão Demoníaca (Swain R)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 5 · rank: SS · campeão: Swain · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 5 · rank: SS · campeão: Swain · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Desdobra asas infernais e suga vigor contínuo de todos os rivais em volta enquanto estiver colado neles, disparando explosões de fogo demoníaco para desacelerá-los sem desfazer a forma.
 **Custo e limite:** A transformação seca depressa se ninguém permanecer ao redor do alcance do dreno, forçando Swain a perseguir alvos ágeis.
 **Sistema base:** mana
@@ -4626,70 +4626,70 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Fonte:** lol-ddragon/16.24.1/Sylas#R
 
 ## RUN-HAB-syndra-transcender — Transcender (Syndra P)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 1 · rank: A · campeão: Syndra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 1 · rank: A · campeão: Syndra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Recolhe lascas de ira ao machucar rivais em sequência e evoluir na luta, recuperando mana e liberando versões mais cruéis de cada feitiço até o ápice.
 **Custo e limite:** Começa comedida até reunir estilhaços suficientes, exigindo pressão cuidadosa sem desperdiçar energia no vazio.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Syndra#P
 
 ## RUN-HAB-syndra-esfera-negra — Esfera Negra (Syndra Q)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: S · campeão: Syndra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: S · campeão: Syndra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Materializa um orbe escuro pulsante sobre o ponto escolhido que estoura na aparição e permanece flutuando pronto para empurrões ou arremessos; evoluída, guarda duas conjurações.
 **Custo e limite:** Cada orbe leva um breve pulso para formar, dando chance de escapada lateral para oponentes atentos ao brilho no chão.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Syndra#Q
 
 ## RUN-HAB-syndra-forca-de-vontade — Força de Vontade (Syndra W)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: S · campeão: Syndra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: S · campeão: Syndra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Agarra um orbe próprio ou criatura menor com a mente e os arremessa em arco esmagando e retardando quem apanha; aprimorada, atravessa parte da defesa inimiga.
 **Custo e limite:** Sem esfera pronta ou criatura por perto, não acha munição imediata e prende o ritmo de Syndra até invocar nova base.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Syndra#W
 
 ## RUN-HAB-syndra-dispersar-os-fracos — Dispersar os Fracos (Syndra E)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 3 · rank: S · campeão: Syndra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 3 · rank: S · campeão: Syndra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Empurra ar em leque para repelir quem chega perto e arremessar orbes escuros como balaços que atordoam na hora; transcendente, alarga a onda e ainda atrasa os pés.
 **Custo e limite:** Se errar o alinhamento entre o alvo e a esfera no chão, apenas afasta um pouco o agressor sem prendê-lo no lugar.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Syndra#E
 
 ## RUN-HAB-syndra-poder-irrestrito — Poder Irrestrito (Syndra R)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 5 · rank: SS · campeão: Syndra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 5 · rank: SS · campeão: Syndra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ergue todos os orbes que orbitam seu manto mais os caídos por perto e dispara uma saraivada implacável contra um único alvo; no auge, finaliza quem já definha.
 **Custo e limite:** Escudos de proteção ou invulnerabilidade engolem a descarga inteira, deixando Syndra exposta enquanto forma novas esferas.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Syndra#R
 
-## RUN-HAB-tahm-kench-um-gosto-adquirido — Um Gosto Adquirido (Tahm Kench P)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 1 · rank: A · campeão: Tahm Kench · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-tahm-kench-um-gosto-adquirido — Um Gosto Adquirido (Compadre Papa-Dívida P)
+`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 1 · rank: A · campeão: Compadre Papa-Dívida · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Cada lambida ou pancada do corpo corpulento engorda o vigor dos golpes e deixa uma marca de fome que cresce até três toques para abrir manobras cruéis.
 **Custo e limite:** Sem tempo para empilhar as três marcas seguidas, o alvo foge antes de liberar o atordoamento e a devoração.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/TahmKench#P
 
-## RUN-HAB-tahm-kench-lingua-chicote — Língua-chicote (Tahm Kench Q)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Tahm Kench · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-tahm-kench-lingua-chicote — Língua-chicote (Compadre Papa-Dívida Q)
+`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Compadre Papa-Dívida · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Estica a língua pegajosa para estalar no primeiro inimigo, desacelerando e sugando fôlego; com três marcas cheias, paralisa o alvo e consome a fome.
 **Custo e limite:** Qualquer tropa ou obstáculo na frente bloqueia o estalo comprido, impedindo que alcance quem se esconde atrás da fila.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/TahmKench#Q
 
-## RUN-HAB-tahm-kench-mergulho-abissal — Mergulho Abissal (Tahm Kench W)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Tahm Kench · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-tahm-kench-mergulho-abissal — Mergulho Abissal (Compadre Papa-Dívida W)
+`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Compadre Papa-Dívida · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Afunda no lodo por um momento e irrompe em outro ponto próximo mesmo cruzando muros, jogando para o alto qualquer adversário pego na subida.
 **Custo e limite:** A borbulha escura no destino avisa de longe onde o demônio vai subir, e golpes que interrompem o preparo abortam o salto.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/TahmKench#W
 
-## RUN-HAB-tahm-kench-pele-grossa — Pele Grossa (Tahm Kench E)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: S · campeão: Tahm Kench · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-tahm-kench-pele-grossa — Pele Grossa (Compadre Papa-Dívida E)
+`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: S · campeão: Compadre Papa-Dívida · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Parte das pancadas recebidas vira uma reserva acinzentada sob a pele que regenera devagar fora da briga ou vira um escudo espesso instantâneo quando ativada.
 **Custo e limite:** O escudo evapora depressa se estourado fora de hora, e ferimentos constantes impedem a cicatrização passiva da reserva.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/TahmKench#E
 
-## RUN-HAB-tahm-kench-devorar — Devorar (Tahm Kench R)
-`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 5 · rank: SS · campeão: Tahm Kench · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-tahm-kench-devorar — Devorar (Compadre Papa-Dívida R)
+`sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 5 · rank: SS · campeão: Compadre Papa-Dívida · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Engole por instantes um companheiro para tirá-lo do perigo envolto em escudo ao cuspir, ou traga um inimigo já marcado com três toques para sufocá-lo lá dentro.
 **Custo e limite:** Carregar o alvo pesado atrasa muito o andar do demônio, facilitando ser cercado antes de encontrar abrigo ou aliado.
 **Sistema base:** energia_amaldicoada
@@ -4716,7 +4716,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Taliyah#W
 
-## RUN-HAB-taliyah-terra-desfiada — Terra Desfiada (Taliyah E)
+## RUN-HAB-taliyah-terra-desfiada — Valas de Cascalho Solto (Taliyah E)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · campeão: Taliyah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Semeia fileiras de estilhaços minerais que atrasam o passo; se alguém avança, salta ou é jogado por cima das pedras, os fragmentos detonam atordoando na hora.
 **Custo e limite:** Alvos que apenas caminham com cautela fora da corrida evitam as detonações extras e passam sem perder a consciência.
@@ -4863,7 +4863,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Thresh#E
 
-## RUN-HAB-thresh-a-caixa — A Caixa (Thresh R)
+## RUN-HAB-thresh-a-caixa — Cadeado de Anzol Velho (Thresh R)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: S · campeão: Thresh · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ergue cinco paredes espectrais em pentágono ao redor de si; quem esbarra num dos muros quebra a barreira, leva forte castigo e caminha quase arrastado.
 **Custo e limite:** Após a primeira parede ruir, as demais causam menos estrago e já não seguram quem passa sem se importar com a lentidão.
@@ -4898,7 +4898,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Tristana#E
 
-## RUN-HAB-tristana-tiro-destruidor — Tiro Destruidor (Tristana R)
+## RUN-HAB-tristana-tiro-destruidor — Cuspe de Morteiro Curto (Tristana R)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: B · campeão: Tristana · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Empurra no canhão uma bala descomunal que arremessa o inimigo longe para trás e varre junto quem estiver colado ao impacto.
 **Custo e limite:** Um disparo apressado pode jogar o alvo fugitivo em segurança atrás da parede aliada em vez de mantê-lo ao alcance.
@@ -4940,7 +4940,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Trundle#R
 
-## RUN-HAB-tryndamere-furia-da-batalha — Fúria da Batalha (Tryndamere P)
+## RUN-HAB-tryndamere-furia-da-batalha — Fornalha de Peito Aberto (Tryndamere P)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: B · campeão: Tryndamere · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Cada talho trocado com a espada larga e cada baixa na fila fazem as veias do braço de Tryndamere ferverem em brasa vermelha. Quanto mais alta sobe a raiva acumulada no peito, mais vezes o fio acerta um golpe devastador capaz de partir escudo ao meio.
 **Custo e limite:** Longe da briga a fervura esfria depressa, e um guerreiro que começa o choque de cabeça fria ainda bate como um homem comum.
@@ -4975,36 +4975,36 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/Tryndamere#R
 
-## RUN-HAB-twisted-fate-dados-viciados — Dados Viciados (Twisted Fate P)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: D · campeão: Twisted Fate · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-twisted-fate-dados-viciados — Osso de Chumbo Torto (Silvino Três-de-Paus P)
+`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: D · campeão: Silvino Três-de-Paus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Sempre que um capanga ou monstro cai sob a mira do trapaceiro, um par de dados de osso quica silencioso dentro do bolso do casaco. O resultado nunca sai honesto e faz tinir mais moedas extras na bolsa do que o saque justo pagaria.
-**Custo e limite:** Não afia lâmina nem tapa ferimento no meio da pancadaria; a sorte viciada só rende bolso cheio se Twisted Fate sobreviver para gastar.
+**Custo e limite:** Não afia lâmina nem tapa ferimento no meio da pancadaria; a sorte viciada só rende bolso cheio se Silvino Três-de-Paus sobreviver para gastar.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/TwistedFate#P
 
-## RUN-HAB-twisted-fate-curingas — Curingas (Twisted Fate Q)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Twisted Fate · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-twisted-fate-curingas — Curingas (Silvino Três-de-Paus Q)
+`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Silvino Três-de-Paus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Com um estalar preguiçoso de pulso, ele abre um leque e lança três cartas douradas que zunem pelo ar em linhas divergentes. Cada lâmina de papel encantado atravessa tudo que encontra pela frente sem perder embalo nem desviar com o vento.
 **Custo e limite:** Os vãos entre uma carta e outra ficam largos lá na ponta, deixando alvo ágil escapar dando só um passo de lado.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/TwistedFate#Q
 
-## RUN-HAB-twisted-fate-escolha-uma-carta — Escolha uma Carta (Twisted Fate W)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Twisted Fate · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-twisted-fate-escolha-uma-carta — Baralho na Manga (Silvino Três-de-Paus W)
+`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Silvino Três-de-Paus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O baralho flutua sobre a cartola piscando entre azul, vermelho e dourado até o apostador cravar o dedo na cor certa para o próximo arremesso. A azul devolve vigor à mão, a vermelha estoura atrasando um grupo inteiro e a dourada cola o rival tonto no chão.
 **Custo e limite:** Errar o tempo da puxada na pressa do aperto entrega a carta errada bem na hora em que o brigão já encostou no pescoço.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/TwistedFate#W
 
-## RUN-HAB-twisted-fate-baralho-marcado — Baralho Marcado (Twisted Fate E)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: C · campeão: Twisted Fate · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-twisted-fate-baralho-marcado — Baralho Marcado (Silvino Três-de-Paus E)
+`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: C · campeão: Silvino Três-de-Paus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** A mão do malandro escorrega entre as mangas tão depressa que cada disparo sai mais ligeiro que o anterior. Quando chega na quarta arremessada seguida, um clarão fino corre pelo fio da carta e morde o alvo mais fundo do que as outras.
 **Custo e limite:** O truque exige manter uma sequência limpa de lançamentos; quem interrompe o carteado e obriga o trapaceiro a correr perde a contagem.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/TwistedFate#E
 
-## RUN-HAB-twisted-fate-destino — Destino (Twisted Fate R)
-`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: B · campeão: Twisted Fate · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-twisted-fate-destino — Destino (Silvino Três-de-Paus R)
+`sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: B · campeão: Silvino Três-de-Paus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Um olho aberto de cartas acende por cima de todo inimigo escondido nas redondezas, rasgando neblina e cortina de fumaça. No embalo seguinte, o trapaceiro desaparece num redemoinho de naipes para ressurgir em qualquer ponto distante que consiga avistar na mente.
 **Custo e limite:** A chegada demora um instante anunciada por uma pilha de cartas girando no chão, o que convida emboscada pronta; quem atordoa antes do salto cancela a fuga inteira.
 **Sistema base:** arsenal_vigilante
@@ -5151,35 +5151,35 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Fonte:** lol-ddragon/16.24.1/Varus#R
 
 ## RUN-HAB-vayne-cacadora-noturna — Caçadora Noturna (Vayne P)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 1 · rank: C · campeão: Vayne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 1 · rank: C · campeão: Vayne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Basta Vayne cravar os olhos num inimigo que recua para a postura dela inclinar para a frente e o passo ganhar uma pressa fria de caça. A distância encurta sem barulho enquanto a besta pesada já gira pronta para o próximo tiro.
 **Custo e limite:** O impulso some se ela se afastar do rastro ou virar o rosto para fugir; perseguir com essa cegueira também facilita cair em emboscada.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Vayne#P
 
 ## RUN-HAB-vayne-rolamento — Rolamento (Vayne Q)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 2 · rank: B · campeão: Vayne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 2 · rank: B · campeão: Vayne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** A caçadora gira o corpo rente ao chão num salto seco para o lado, escapando da trajetória reta de um corte ou flecha enquanto engatilha a besta em pleno giro. O próximo disparo sai ainda mais afiado depois da cambalhota.
 **Custo e limite:** O rolamento é curto e não atravessa paredes nem cercas altas; se rolar para o canto errado, acaba colada num brigão que só queria vê-la mais perto.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Vayne#Q
 
 ## RUN-HAB-vayne-dardos-de-prata — Dardos de Prata (Vayne W)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 2 · rank: B · campeão: Vayne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 2 · rank: B · campeão: Vayne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Dois tiros consecutivos riscam anéis prateados em volta do alvo; o terceiro disparo acerta com uma precisão cirúrgica que atravessa couraça grossa e carne dura sem pedir licença. Quanto mais encorpado o oponente, mais fundo dói a prata.
 **Custo e limite:** Trocar de alvo antes de completar a trinca apaga toda a contagem, obrigando a caçadora a recomeçar do zero contra outro corpo.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Vayne#W
 
 ## RUN-HAB-vayne-condenar — Condenar (Vayne E)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 3 · rank: B · campeão: Vayne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 3 · rank: B · campeão: Vayne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Vayne saca a besta pesada das costas e dispara um virote maciço que arremessa o inimigo para trás num impacto seco. Se o corpo voar de encontro a parede, mastro ou rocha, a flecha prega o alvo ali atordoado por completo.
 **Custo e limite:** Em campo aberto, sem pedra ou muro por perto, o disparo apenas afasta o brigão e às vezes até ajuda o inimigo a escapar vivo.
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Vayne#E
 
 ## RUN-HAB-vayne-hora-final — Hora Final (Vayne R)
-`sistema: arsenal_vigilante · escola: Sentinelas da Luz e Caçadores de Feras · estágio: 5 · rank: A · campeão: Vayne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 5 · rank: A · campeão: Vayne · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ela baixa o capuz, destrava o arco maior e entra numa caçada sem piedade onde cada disparo morde mais fundo e a corrida atrás de presas fica feroz. Durante o clímax dessa caça, cada rolamento esconde sua silhueta por um breve instante na penumbra.
 **Custo e limite:** Um feitiço de área ou clarão bem colocado acerta mesmo quem não aparece aos olhos; a postura também pede manter o avanço agressivo antes que o fôlego da caçada esfrie.
 **Sistema base:** arsenal_vigilante
@@ -5206,7 +5206,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Veigar#W
 
-## RUN-HAB-veigar-horizonte-de-eventos — Horizonte de Eventos (Veigar E)
+## RUN-HAB-veigar-horizonte-de-eventos — Curral de Corrente-Baixa (Veigar E)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: A · campeão: Veigar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O yordle risca o ar e levanta um anel de pilares torcidos que fecham uma gaiola redonda ao redor dos rivais. Quem encosta na borda estalando ou tenta cruzar com salto apressado para travado no ato, atordoado contra o contorno.
 **Custo e limite:** Quem fica sossegado no miolo do círculo ainda pode atacar e desviar dos golpes que caem ali dentro; além disso, o anel nasce com uma breve demora que permite sair antes de fechar.
@@ -5220,37 +5220,37 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Veigar#R
 
-## RUN-HAB-velkoz-desconstrucao-organica — Desconstrução Orgânica (Vel'Koz P)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: A · campeão: Vel'Koz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-velkoz-desconstrucao-organica — Desconstrução Orgânica (Prumo-Que-Mede P)
+`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: A · campeão: Prumo-Que-Mede · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O olho flutuante mede ângulos e fraquezas a cada toque de plasma ou fissura no chão, desenhando anéis geométricos sobre o corpo estudado. Na terceira marca seguida, o esquema se fecha e a carne da vítima cede sem nenhuma defesa física ou mágica aguentar.
 **Custo e limite:** Se o alvo escapar por tempo demais sem levar outro toque, os cálculos somem da superfície e o exame inteiro precisa recomeçar.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Velkoz#P
 
-## RUN-HAB-velkoz-fissao-plasmatica — Fissão Plasmática (Vel'Koz Q)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: S · campeão: Vel'Koz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Vel'Koz dispara um dardo roxo que avança em linha reta até o olho comandar a ruptura, partindo o projétil em dois feixes menores que saem em ângulo reto. Quem leva o choque sente as pernas endurecerem sob o frio da descarga.
+## RUN-HAB-velkoz-fissao-plasmatica — Fissão Plasmática (Prumo-Que-Mede Q)
+`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: S · campeão: Prumo-Que-Mede · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Prumo-Que-Mede dispara um dardo roxo que avança em linha reta até o olho comandar a ruptura, partindo o projétil em dois feixes menores que saem em ângulo reto. Quem leva o choque sente as pernas endurecerem sob o frio da descarga.
 **Custo e limite:** Os raios divididos seguem retas exatas e param no primeiro corpo que esbarra neles; quem calcula bem a diagonal se esconde atrás de um obstáculo simples.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Velkoz#Q
 
-## RUN-HAB-velkoz-fenda-do-vazio — Fenda do Vazio (Vel'Koz W)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: S · campeão: Vel'Koz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-velkoz-fenda-do-vazio — Fenda do Vazio (Prumo-Que-Mede W)
+`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: S · campeão: Prumo-Que-Mede · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Um rasgo fino e vibrante abre na superfície do chão em linha reta, queimando quem cruza a beirada no primeiro estalo. Um compasso depois, a cicatriz inteira detona de volta com ainda mais força ao longo do mesmo traço.
 **Custo e limite:** O segundo estouro só machuca quem continua dormindo sobre a linha já aberta; o rasgo também não segura ninguém que queira sair correndo para o lado.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Velkoz#W
 
-## RUN-HAB-velkoz-ruptura-tectonica — Ruptura Tectônica (Vel'Koz E)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: S · campeão: Vel'Koz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-velkoz-ruptura-tectonica — Ruptura Tectônica (Prumo-Que-Mede E)
+`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: S · campeão: Prumo-Que-Mede · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O olho projeta um foco roxo no terreno que explode de baixo para cima logo depois, jogando os inimigos no ar com o tranco. Quem já estava colado perto demais da criatura ainda é empurrado para trás num sobressalto.
 **Custo e limite:** A área de erupção é estreita e anunciada no chão, facilitando a fuga de quem presta atenção nos pés.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Velkoz#E
 
-## RUN-HAB-velkoz-raio-desintegrador-de-formas-de-vida — Raio Desintegrador de Formas de Vida (Vel'Koz R)
-`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: SS · campeão: Vel'Koz · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Vel'Koz finca os tentáculos no ar e vomita um feixe grosso e contínuo de energia pura do centro do olho, varrendo devagar quem tenta escapar. O raio atrasa o passo dos atingidos e derrete completamente qualquer corpo que já tenha sido analisado.
+## RUN-HAB-velkoz-raio-desintegrador-de-formas-de-vida — Raio Desintegrador de Formas de Vida (Prumo-Que-Mede R)
+`sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: SS · campeão: Prumo-Que-Mede · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Prumo-Que-Mede finca os tentáculos no ar e vomita um feixe grosso e contínuo de energia pura do centro do olho, varrendo devagar quem tenta escapar. O raio atrasa o passo dos atingidos e derrete completamente qualquer corpo que já tenha sido analisado.
 **Custo e limite:** Fica travado no mesmo lugar enquanto despeja o feixe e gira devagar; um ataque vindo pelas costas ou um empurrão firme interrompe o experimento na hora.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Velkoz#R
@@ -5325,14 +5325,14 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** arsenal_vigilante
 **Fonte:** lol-ddragon/16.24.1/Vi#R
 
-## RUN-HAB-viego-dominacao-monarquica — Dominação Monárquica (Viego P)
+## RUN-HAB-viego-dominacao-monarquica — Ajoelhador de Duna Monárquica (Viego P)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: C · campeão: Viego · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Quando um inimigo tomba na briga, o espírito torturado deixa um espectro parado sobre o chão que Viego pode vestir como armadura de névoa. Ele recupera vigor ao entrar na casca, ganha acesso às técnicas comuns do derrotado e conserva o próprio golpe final de espada.
 **Custo e limite:** Enquanto veste o espectro, fica preso à fragilidade ou lentidão daquele corpo e tem poucos instantes antes de a névoa dissolver; se não sair a tempo ou escolher presa ruim, cai junto.
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Viego#P
 
-## RUN-HAB-viego-espada-do-rei-destruido — Espada do Rei Destruído (Viego Q)
+## RUN-HAB-viego-espada-do-rei-destruido — Espada de Sal-e-Rancor (Viego Q)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: B · campeão: Viego · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O montante verde-água rasga em estocada comprida e perfurante, marcando quem é atravessado pela névoa fina da lâmina. No golpe seguinte, a mão do rei desce em dose dupla sugando fôlego da vítima mesmo quando ela carrega armadura grossa.
 **Custo e limite:** A estocada reta é estreita e exige alinhar a ponta com precisão; inimigo que permanece fora do fio não alimenta o corte duplo.
@@ -5360,7 +5360,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** energia_amaldicoada
 **Fonte:** lol-ddragon/16.24.1/Viego#R
 
-## RUN-HAB-viktor-gloriosa-evolucao — Gloriosa Evolução (Viktor P)
+## RUN-HAB-viktor-gloriosa-evolucao — Forja de Corpo Unido (Viktor P)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: B · campeão: Viktor · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Cada inimigo derrubado rende fragmentos hextec luminosos que se fundem ao cajado e ao braço mecânico de Viktor. Ao juntar bastante estilhaço, ele melhora uma de suas invenções de forma definitiva até coroar a própria tempestade com energia arcana completa.
 **Custo e limite:** No início, sem fragmentos recolhidos, todas as engenhocas operam no modo básico; o inventor precisa sobreviver e abater alvos para ver cada salto de eficácia.
@@ -5396,35 +5396,35 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Fonte:** lol-ddragon/16.24.1/Viktor#R
 
 ## RUN-HAB-vladimir-pacto-vermelho — Pacto Vermelho (Vladimir P)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 1 · rank: A · campeão: Vladimir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 1 · rank: A · campeão: Vladimir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** A alquimia antiga do sangue liga carne e feitiço num ciclo contínuo: quanto mais vigor corre no corpo de Vladimir, mais pesada sai cada magia vermelha; e quanto mais fundo cresce sua magia, mais rijo e resistente fica o próprio peito.
 **Custo e limite:** Os dois lados não se multiplicam ao infinito entre si, impedindo que um só truque vire fortaleza sem o nobre investir sangue em briga longa.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Vladimir#P
 
-## RUN-HAB-vladimir-transfusao — Transfusão (Vladimir Q)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 2 · rank: S · campeão: Vladimir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-vladimir-transfusao — Sangria de Empréstimo (Vladimir Q)
+`sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 2 · rank: S · campeão: Vladimir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Vladimir ergue a mão pálida e arranca um fio grosso de sangue vivo do inimigo para fechar os próprios cortes sem precisar tocar na arma. A cada duas drenagens completas, a terceira ferve em ímpeto carmesim, acelerando o passo e dobrando a fúria do gole.
 **Custo e limite:** O aviso vermelho em volta dele denuncia quando o gole forte vai chegar; se a vítima recuar um pouco até a fúria passar, o feitiço murcha de volta ao ritmo comum.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Vladimir#Q
 
 ## RUN-HAB-vladimir-poca-de-sangue — Poça de Sangue (Vladimir W)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 2 · rank: S · campeão: Vladimir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 2 · rank: S · campeão: Vladimir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O hemomante se desfaz numa poça escarlate colada ao assoalho, deslizando livre por baixo de espadas, tiros e ganchos enquanto atrasa e sorve o calor de quem caminha por cima. Ao emergir, já está fora do alcance do cerco.
 **Custo e limite:** Mergulhar na poça cobra uma fatia gorda do próprio sangue do nobre; feitiços que já estavam agarrados no corpo antes do mergulho continuam ardendo mesmo debaixo da superfície.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Vladimir#W
 
 ## RUN-HAB-vladimir-mare-de-sangue — Maré de Sangue (Vladimir E)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 3 · rank: S · campeão: Vladimir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 3 · rank: S · campeão: Vladimir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ele infla uma reserva escura de sangue ao redor da capa, pagando do próprio pulso para soltar logo depois dezenas de dardos líquidos que ferem em círculo e prendem a corrida de quem apanhar a carga cheia.
 **Custo e limite:** Segurar a pressão demais pesa os passos de Vladimir e rasga sua vitalidade mesmo que ninguém acerte nele; um escudo ou guarda firme no caminho bloqueia os jatos antes de alcançarem a retaguarda.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Vladimir#E
 
 ## RUN-HAB-vladimir-hemopraga — Hemopraga (Vladimir R)
-`sistema: mana · escola: Hemomancia e Rosa Negra · estágio: 5 · rank: SS · campeão: Vladimir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 5 · rank: SS · campeão: Vladimir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Uma mancha escarlate se espalha num instante sob os pés da roda inteira, fragilizando a carne dos infectados contra cada golpe seguinte. Poucos compassos depois, o veneno ferve e detona dentro de cada vítima, devolvendo sangue fresco em ondas ao peito do nobre.
 **Custo e limite:** A cura só volta depois do atraso da explosão; se alguém derrubar o hemomante ou fugir para longe antes do estouro, o investimento não devolve um único gole.
 **Sistema base:** mana
@@ -5451,21 +5451,21 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Volibear#W
 
-## RUN-HAB-volibear-divisor-de-ceus — Divisor de Céus (Volibear E)
+## RUN-HAB-volibear-divisor-de-ceus — Manto de Estática e Nuvem (Volibear E)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 3 · rank: S · campeão: Volibear · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ele ruge para as nuvens marcando um círculo de runas azuis no chão; instantes depois, um relâmpago grosso desaba atrasando quem está dentro. Se o próprio Volibear ficar parado no meio da descarga, envolve o corpo numa couraça elétrica.
 **Custo e limite:** As runas piscam bem antes do raio cair, facilitando a saída de quem presta atenção; fora do círculo, o urso não ganha escudo nenhum.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Volibear#E
 
-## RUN-HAB-volibear-emissario-da-tempestade — Emissário da Tempestade (Volibear R)
+## RUN-HAB-volibear-emissario-da-tempestade — Aguaceiro de Raios Brancos (Volibear R)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 5 · rank: SS · campeão: Volibear · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Volibear salta alto enquanto o corpo incha em estatura de montanha, despencando com um trovão que racha a terra, desacelera os inimigos ao redor e endurece a pele dele. O clarão do pouso desliga torres e defesas fixas de disparo dentro da área por um breve período.
 **Custo e limite:** Só esmaga com força total quem ficar bem embaixo da barriga na queda; depois que as torres voltam a roncar, continuar debaixo delas cobra um preço alto.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Volibear#R
 
-## RUN-HAB-warwick-fome-eterna — Fome Eterna (Warwick P)
+## RUN-HAB-warwick-fome-eterna — Cutelo de Não-Larga (Warwick P)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: C · campeão: Warwick · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** As garras químicas de Warwick ardem sempre que rasgam carne, e o cheiro do próprio sangue acende ainda mais a sede da fera. Quanto mais ferido ele fica, mais rápido cada mordida fecha seus rasgos e mantém o lobo de pé.
 **Custo e limite:** Se for imobilizado ou afastado sem conseguir tocar em ninguém, o remédio químico seca na veia e o corpo continua sangrando.
@@ -5563,44 +5563,44 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Xerath#E
 
-## RUN-HAB-xerath-ritual-arcano — Ritual Arcano (Xerath R)
+## RUN-HAB-xerath-ritual-arcano — Lança de Cinza Quente (Xerath R)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 5 · rank: SSS · campeão: Xerath · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O ser de pedra finca âncoras de energia no solo e se transforma numa bateria viva capaz de chover várias rajadas arqueadas a distâncias enormes. Cada disparo acerta com estrondo uma roda pequena e derruba fugas que já pareciam salvas.
 **Custo e limite:** Enquanto lança a saraivada, Xerath não dá um único passo para o lado e fica indefeso contra assassinos rápidos que o alcancem pelas costas.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Xerath#R
 
-## RUN-HAB-xin-zhao-determinacao — Determinação (Xin Zhao P)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: C · campeão: Xin Zhao · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A cada três golpes firmes ou estocadas compridas da lança, a disciplina demaciana de Xin Zhao acerta mais pesado e fecha cortes pequenos na própria pele, sustentando o guerreiro em duelos longos.
+## RUN-HAB-xin-zhao-determinacao — Determinação (Leôncio Vereda P)
+`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: C · campeão: Leôncio Vereda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** A cada três golpes firmes ou estocadas compridas da lança, a disciplina demaciana de Leôncio Vereda acerta mais pesado e fecha cortes pequenos na própria pele, sustentando o guerreiro em duelos longos.
 **Custo e limite:** Exige ritmo constante acertando o oponente; se ficar preso à distância levando flecha sem encostar a ponta da arma, o alento não vem.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/XinZhao#P
 
-## RUN-HAB-xin-zhao-golpe-de-tres-garras — Golpe de Três Garras (Xin Zhao Q)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Xin Zhao · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Xin Zhao encadeia três golpes ligeiros e brutais com a ponta da lança, encurtando a pausa das outras manobras a cada acerto. O terceiro impacto entra por baixo do queixo e joga o adversário no ar sem defesa.
+## RUN-HAB-xin-zhao-golpe-de-tres-garras — Golpe de Três Garras (Leôncio Vereda Q)
+`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Leôncio Vereda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Leôncio Vereda encadeia três golpes ligeiros e brutais com a ponta da lança, encurtando a pausa das outras manobras a cada acerto. O terceiro impacto entra por baixo do queixo e joga o adversário no ar sem defesa.
 **Custo e limite:** Quem recua antes do terceiro golpe escapa ileso da derrubada, forçando o senescal a correr atrás ou perder a abertura.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/XinZhao#Q
 
-## RUN-HAB-xin-zhao-vento-vira-relampago — Vento Vira Relâmpago (Xin Zhao W)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Xin Zhao · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-xin-zhao-vento-vira-relampago — Vento Vira Relâmpago (Leôncio Vereda W)
+`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Leôncio Vereda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ele abre a guarda com um corte largo em cone à frente e logo dispara uma estocada reta comprida que atravessa inimigos, pesa o passo e desafia quem foi tocado pela ponta.
 **Custo e limite:** A parada curta durante a varredura e o risco reto da estocada deixam a manobra fácil de prever e desviar lateralmente.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/XinZhao#W
 
-## RUN-HAB-xin-zhao-investida-audaciosa — Investida Audaciosa (Xin Zhao E)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · campeão: Xin Zhao · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-xin-zhao-investida-audaciosa — Investida Audaciosa (Leôncio Vereda E)
+`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · campeão: Leôncio Vereda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O lanceiro dispara em linha reta rumo ao rival — cobrindo um trecho ainda maior se o inimigo estiver desafiado pela ponta da lança —, desacelera todos ao redor na chegada e gira os braços atacando muito mais depressa.
 **Custo e limite:** A investida serve para entrar, mas não oferece caminho fácil de recuo; avançar sem apoio no meio de muitos braços prende o guerreiro lá dentro.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/XinZhao#E
 
-## RUN-HAB-xin-zhao-guarda-crescente — Guarda Crescente (Xin Zhao R)
-`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: A · campeão: Xin Zhao · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Xin Zhao gira a lança num círculo largo varrendo para longe todo rival que não estava desafiado, enquanto o giro cria uma parede invisível ao redor dele capaz de anular qualquer tiro ou magia disparada de fora da roda.
+## RUN-HAB-xin-zhao-guarda-crescente — Guarda Crescente (Leôncio Vereda R)
+`sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: A · campeão: Leôncio Vereda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+**Efeito narrativo:** Leôncio Vereda gira a lança num círculo largo varrendo para longe todo rival que não estava desafiado, enquanto o giro cria uma parede invisível ao redor dele capaz de anular qualquer tiro ou magia disparada de fora da roda.
 **Custo e limite:** Quem já estava desafiado ou consegue cruzar para dentro do círculo continua acertando o senescal normalmente, e só ataques encaixados por ele esticam um pouco o tempo do giro.
 **Sistema base:** ferro_negro
 **Fonte:** lol-ddragon/16.24.1/XinZhao#R
@@ -5612,7 +5612,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** respiracao
 **Fonte:** lol-ddragon/16.24.1/Yasuo#P
 
-## RUN-HAB-yasuo-tempestade-de-aco — Tempestade de Aço (Yasuo Q)
+## RUN-HAB-yasuo-tempestade-de-aco — Roda de Bainha Baixa (Yasuo Q)
 `sistema: respiracao · escola: Escola do Vento · estágio: 2 · rank: A · campeão: Yasuo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Yasuo estoca a katana em linha reta e levanta vento nas pontas do corte; no terceiro golpe em sequência, solta um furacão estreito que varre a fila à frente e joga os rivais no ar.
 **Custo e limite:** A lâmina exige empunhadura firme e o redemoinho só carrega se os dois ataques anteriores mantiverem o compasso sem pausa longa.
@@ -5711,35 +5711,35 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Fonte:** lol-ddragon/16.24.1/Yorick#R
 
 ## RUN-HAB-yunara-voto-as-primeiras-terras — Voto às Primeiras Terras (Yunara P)
-`sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: C · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: C · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Quando o toque de Yunara acerta em cheia uma fresta crítica da guarda, suas contas soltam uma fagulha serena que atravessa além da proteção comum de couro e metal.
 **Custo e limite:** O brilho espiritual só desperta nos golpes mais precisos, ficando discreto diante de trocas desordenadas ou apressadas.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Yunara#P
 
 ## RUN-HAB-yunara-cultivacao-do-espirito — Cultivação do Espírito (Yunara Q)
-`sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: B · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: B · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Cada acerto contínuo enche o pulso de Yunara com energia do mosteiro; ao liberar a reserva, suas mãos disparam em cadência acelerada e espalham estilhaços luminosos contra rivais próximos.
 **Custo e limite:** Se ficar sem atacar por um período longo, a energia acumulada murcha depressa e obriga a sacerdotisa a recomeçar o ciclo.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Yunara#Q
 
 ## RUN-HAB-yunara-arco-do-julgamento-arco-da-ruina — Arco do Julgamento | Arco da Ruína (Yunara W)
-`sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: B · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: B · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Yunara lança uma conta giratória que freia perto dos inimigos e se alarga em pulso lento no ponto final; em transe, converte o disparo num feixe reto e veloz que rasga toda a fila e trava o avanço.
 **Custo e limite:** A conta comum pede leitura de trajetória antes de alcançar quem foge, enquanto o feixe revela claramente a posição da atiradora.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Yunara#W
 
 ## RUN-HAB-yunara-passos-de-kanmei-sombra-intocavel — Passos de Kanmei | Sombra Intocável (Yunara E)
-`sistema: reiatsu · escola: Estilo Wuju · estágio: 3 · rank: B · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: B · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** A sacerdotisa escorrega leve entre obstáculos ganhando fôlego veloz, sobretudo ao avançar contra um adversário; em transe, troca a corrida por uma arrancada curta e firme em qualquer direção.
 **Custo e limite:** O impulso normal perde força depressa depois do arranque e deixa pouca saída caso seja cortado por armadilhas no solo.
 **Sistema base:** reiatsu
 **Fonte:** lol-ddragon/16.24.1/Yunara#E
 
 ## RUN-HAB-yunara-transcendencia-do-eu — Transcendência do Eu (Yunara R)
-`sistema: reiatsu · escola: Estilo Wuju · estágio: 5 · rank: A · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 5 · rank: A · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Yunara entra num estado elevado de devoção em que a aura espiritual já acende inteira sem precisar de preparo, trocando a conta lenta pelo feixe da ruína e os passos leves pela arrancada veloz.
 **Custo e limite:** O transe dura pouco e, quando a luz arrefece, a sacerdotisa volta à cadência paciente sob pena de cair sem fôlego.
 **Sistema base:** reiatsu
@@ -5752,7 +5752,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Yuumi#P
 
-## RUN-HAB-yuumi-projetil-errante — Projétil Errante (Yuumi Q)
+## RUN-HAB-yuumi-projetil-errante — Ricochete de Tampinha (Yuumi Q)
 `sistema: mana · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: D · campeão: Yuumi · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Uma centelha redonda salta das páginas e pode ser guiada no ar enquanto Yuumi vai no ombro do parceiro; após ganhar fôlego em voo, estoura com peso que freia a corrida do alvo e entrega força extra nos golpes do parceiro favorito.
 **Custo e limite:** Bate em qualquer guarda ou obstáculo no trajeto e perde o impacto reforçado se acertar rápido demais sem fazer curva.
@@ -5851,35 +5851,35 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Fonte:** lol-ddragon/16.24.1/Zac#R
 
 ## RUN-HAB-zed-desprezo-pelos-fracos — Desprezo pelos Fracos (Zed P)
-`sistema: chakra · escola: Ordem das Sombras · estágio: 1 · rank: B · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: chakra · escola: Pacto-do-Breu · estágio: 1 · rank: B · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Diante de um adversário já exausto e machucado, as lâminas de pulso de Zed afundam ainda mais fundo no primeiro golpe direto.
 **Custo e limite:** O corte extra precisa de fôlego entre uma investida e outra sobre o mesmo oponente e não surte efeito em quem está inteiro.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Zed#P
 
 ## RUN-HAB-zed-shuriken-laminado — Shuriken Laminado (Zed Q)
-`sistema: chakra · escola: Ordem das Sombras · estágio: 2 · rank: A · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: chakra · escola: Pacto-do-Breu · estágio: 2 · rank: A · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Zed atira uma estrela giratória que atravessa a linha inteira perdendo fio após o primeiro alvo; cada cópia de sombra erguida por perto dispara uma segunda estrela no mesmo compasso.
 **Custo e limite:** Acerto preciso cobra mira limpa, pois uma tropa ou pilastra na frente amortece o corte destinado ao rival de trás.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Zed#Q
 
 ## RUN-HAB-zed-sombra-viva — Sombra Viva (Zed W)
-`sistema: chakra · escola: Ordem das Sombras · estágio: 2 · rank: A · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: chakra · escola: Pacto-do-Breu · estágio: 2 · rank: A · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Uma silhueta escura desliza à frente copiando fielmente cada arremesso e giro de Zed, permitindo ainda que o ninja troque de lugar com ela num piscar de olhos.
 **Custo e limite:** A cópia se desfaz depressa e, uma vez gasta na fuga ou na troca, deixa Zed sem saída rápida se o cerco fechar.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Zed#W
 
 ## RUN-HAB-zed-corte-sombrio — Corte Sombrio (Zed E)
-`sistema: chakra · escola: Ordem das Sombras · estágio: 3 · rank: A · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: chakra · escola: Pacto-do-Breu · estágio: 3 · rank: A · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** As lâminas dos punhos descrevem um giro curto e raso ao redor da cintura; quando repetido por uma sombra viva, o corte também pesa as pernas de quem tenta fugir.
 **Custo e limite:** Sozinho o giro mal alcança um passo à frente e quase não atrapalha o passo do rival sem uma sombra bem posta.
 **Sistema base:** chakra
 **Fonte:** lol-ddragon/16.24.1/Zed#E
 
-## RUN-HAB-zed-marca-fatal — Marca Fatal (Zed R)
-`sistema: chakra · escola: Ordem das Sombras · estágio: 5 · rank: S · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-zed-marca-fatal — Carimbo de Pena Trocada (Zed R)
+`sistema: chakra · escola: Pacto-do-Breu · estágio: 5 · rank: S · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Zed desaparece por um instante, surge atrás do alvo deixando uma sombra para trás e crava um selo mortal no peito; logo depois, a marca detona ampliando cada corte desferido nesse intervalo.
 **Custo e limite:** Se o oponente se trancar em proteção ou interromper a sequência logo após o salto, a detonação final fecha com bem menos estrago.
 **Sistema base:** chakra
@@ -5927,7 +5927,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Ziggs#P
 
-## RUN-HAB-ziggs-bomba-saltitante — Bomba Saltitante (Ziggs Q)
+## RUN-HAB-ziggs-bomba-saltitante — Lata de Quique Quente (Ziggs Q)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: C · campeão: Ziggs · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ziggs arremessa uma esfera de pólvora que quica até duas vezes no piso e detona assim que encosta em um rival ou fecha o último salto.
 **Custo e limite:** Os quiques altos permitem que um alvo ágil passe por baixo do arco ou desvie antes do estouro final.
@@ -5941,50 +5941,50 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Ziggs#W
 
-## RUN-HAB-ziggs-campo-minado-de-hexplosivos — Campo Minado de Hexplosivos (Ziggs E)
+## RUN-HAB-ziggs-campo-minado-de-hexplosivos — Pasto das Crateras Tortas (Ziggs E)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 3 · rank: C · campeão: Ziggs · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Um punhado de minas miúdas se espalha pelo convés ou calçada, explodindo em pipocos coloridos que queimam a sola e freiam o passo de quem pisa nelas.
 **Custo e limite:** Alvos cautelosos contornam a mancha inteira e as minas apagam sozinhas depois de um curto período sem gatilho.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Ziggs#E
 
-## RUN-HAB-ziggs-bomba-megainfernal — Bomba Megainfernal (Ziggs R)
+## RUN-HAB-ziggs-bomba-megainfernal — Tonel de Duplo Estouro (Ziggs R)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 5 · rank: B · campeão: Ziggs · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O yordle arremessa uma bomba gigantesca bem alto sobre telhados e mares; o impacto abre uma cratera de fogo e fumaça com força máxima bem no centro do clarão.
 **Custo e limite:** O assobio e o círculo largo no chão avisam a queda a tempo de muitos correrem para as bordas mais fracas.
 **Sistema base:** alquimia
 **Fonte:** lol-ddragon/16.24.1/Ziggs#R
 
-## RUN-HAB-zilean-tempo-engarrafado — Tempo Engarrafado (Zilean P)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 1 · rank: A · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-zilean-tempo-engarrafado — Ampola de Areia Rápida (Zilean P)
+`sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 1 · rank: A · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O relógio metálico nas costas de Zilean armazena clarões de ensinamento acumulado; o ancião derrama essa luz engarrafada num companheiro para apressar o amadurecimento dele diante da luta.
 **Custo e limite:** Zilean precisa ficar imóvel perto do aliado durante a transferência e não pode repor a reserva até que mais experiência se junte no frasco.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Zilean#P
 
 ## RUN-HAB-zilean-bomba-relogio — Bomba-relógio (Zilean Q)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: S · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: S · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Uma esfera de engrenagens e ecos de relógio gruda no primeiro corpo ou no piso, marcando batidas rápidas antes de estourar; lançar outra esfera no mesmo alvo detona a primeira na hora e atordoa os rivais ao redor.
 **Custo e limite:** O aviso sonoro dá margem para espalhar a formação antes do estouro, e errar o grude desperdiça o atordoamento da dupla.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Zilean#Q
 
 ## RUN-HAB-zilean-retroceder — Retroceder (Zilean W)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 2 · rank: S · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: S · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Um giro seco das engrenagens nas costas acelera o compasso do próprio fôlego arcano, encurtando a espera para armar outra esfera explosiva ou outra distorção de passo logo em seguida.
 **Custo e limite:** A técnica não alcança a proteção de estase nem cura feridas, servindo apenas para reativar os truques menores sob alto gasto de fôlego.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Zilean#W
 
 ## RUN-HAB-zilean-distorcao-no-tempo — Distorção no Tempo (Zilean E)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 3 · rank: S · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+`sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 3 · rank: S · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ecos do pêndulo envolvem o alvo escolhido: em um aliado, a passada fica leve e disparada; em um adversário, o ar engrossa nos tornozelos e arrasta a corrida.
 **Custo e limite:** Age sobre apenas uma pessoa por vez e não segura golpes que já estejam no ar ou saltos disparados de longe.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Zilean#E
 
-## RUN-HAB-zilean-alteracao-temporal — Alteração Temporal (Zilean R)
-`sistema: mana · escola: Arcanismo das Runas Globais · estágio: 5 · rank: SS · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
+## RUN-HAB-zilean-alteracao-temporal — Aro da Segunda Chance (Zilean R)
+`sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 5 · rank: SS · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Runas luminosas circundam Zilean ou um companheiro sob pressentimento de perigo; se um golpe fatal acertar enquanto o sinal brilha, uma estase dourada de sopro segura a queda e põe o protegido de pé outra vez.
 **Custo e limite:** O selo apaga se o adversário simplesmente parar de bater até o brilho ceder, deixando o protegido à mercê da rodada seguinte.
 **Sistema base:** mana
@@ -5997,21 +5997,21 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Zoe#P
 
-## RUN-HAB-zoe-estrela-desviada — Estrela Desviada! (Zoe Q)
+## RUN-HAB-zoe-estrela-desviada — Pedra de Curva Longa! (Zoe Q)
 `sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: SS · campeão: Zoe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Zoe arremessa uma estrela pequena para o lado e a redireciona em curva para frente; quanto maior a distância percorrida no ar, mais pesado fica o estrondo na chegada.
 **Custo e limite:** Detona no primeiro obstáculo que cruzar a trajetória e perde quase toda a força se lançada à queima-roupa.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Zoe#Q
 
-## RUN-HAB-zoe-roubo-arcano — Roubo Arcano (Zoe W)
+## RUN-HAB-zoe-roubo-arcano — Pinça de Feitiço (Zoe W)
 `sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: SS · campeão: Zoe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Fragmentos caídos de feitiços alheios ficam cintilando no chão para Zoe recolher e imitar de graça; ao usar um caco, três bolhas estelares orbitam a garota acertando por conta própria enquanto ela corre veloz.
 **Custo e limite:** Depende da sorte do que cai pelo campo e obriga Zoe a se expor para apanhar cada caco brilhante antes que apague.
 **Sistema base:** mana
 **Fonte:** lol-ddragon/16.24.1/Zoe#W
 
-## RUN-HAB-zoe-bolha-do-soninho — Bolha do Soninho (Zoe E)
+## RUN-HAB-zoe-bolha-do-soninho — Bola de Modorra (Zoe E)
 `sistema: mana · escola: Ordem Lunari · estágio: 3 · rank: SS · campeão: Zoe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** A bolha doce cruza o chão — e se estica ainda mais ao atravessar uma parede — deixando o alvo sonolento até adormecer no lugar; o primeiro golpe que acorda o dorminhoco morde com impacto dobrado.
 **Custo e limite:** Se errar o arremesso, vira uma poça visível fácil de contornar; além disso, qualquer arranhão fraco desperta o rival cedo demais.

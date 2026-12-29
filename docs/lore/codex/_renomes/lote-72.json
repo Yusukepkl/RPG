@@ -1,0 +1,576 @@
+{
+  "lote": 72,
+  "nomes": {
+    "RUN-BST-felpudinhos-ferozes": {
+      "nome": "Texugos-de-Pua",
+      "trocar": [
+        "Felpudinhos"
+      ],
+      "antigo": "Felpudinhos Ferozes"
+    },
+    "RUN-BST-estudioso-do-portal": {
+      "nome": "Tico-de-Bússola",
+      "trocar": [],
+      "antigo": "Estudioso do Portal"
+    },
+    "RUN-BST-falcoleao-cristado": {
+      "nome": "Carcará-de-Crina",
+      "trocar": [
+        "Falcoleão"
+      ],
+      "antigo": "Falcoleão Cristado"
+    },
+    "RUN-BST-garrafiada-gelida": {
+      "nome": "Roncador-da-Tundra",
+      "trocar": [
+        "Garrafiada"
+      ],
+      "antigo": "Garrafiada Gélida"
+    },
+    "RUN-BST-sauriano-glacial": {
+      "nome": "Teiú-de-Fenda",
+      "trocar": [],
+      "antigo": "Sauriano Glacial"
+    },
+    "RUN-BST-trovoado-cristalino": {
+      "nome": "Carneiro-de-Bobina",
+      "trocar": [],
+      "antigo": "Trovoado Cristalino"
+    },
+    "RUN-BST-courosseo-de-tres-caudas": {
+      "nome": "Chicote-de-Laje",
+      "trocar": [
+        "Courósseo"
+      ],
+      "antigo": "Courósseo de Três Caudas"
+    },
+    "RUN-BST-anura-e-froop": {
+      "nome": "Bochecha e Parafuso",
+      "trocar": [
+        "Anura",
+        "Froop"
+      ],
+      "antigo": "Anura e Froop"
+    },
+    "RUN-BST-filhote-pakaa": {
+      "nome": "Pinta-de-Oásis",
+      "trocar": [
+        "Pakaa"
+      ],
+      "antigo": "Filhote Pakaa"
+    },
+    "RUN-BST-aurora-alucinati": {
+      "nome": "Mariposa-de-Vitral",
+      "trocar": [
+        "Alucinati"
+      ],
+      "antigo": "Aurora Alucinati"
+    },
+    "RUN-BST-aracnideo-necrotico": {
+      "nome": "Aranha-de-Fossa",
+      "trocar": [],
+      "antigo": "Aracnídeo Necrótico"
+    },
+    "RUN-BST-caranguejeira-fiandeira": {
+      "nome": "Aranha-de-Caniço",
+      "trocar": [],
+      "antigo": "Caranguejeira Fiandeira"
+    },
+    "RUN-BST-portia-a-peculiar": {
+      "nome": "Zabelê, a Revirada",
+      "trocar": [
+        "Portia"
+      ],
+      "antigo": "Portia, a Peculiar"
+    },
+    "RUN-BST-sefirsa-flagelo-das-profundezas": {
+      "nome": "Murçala, Espinho-da-Quilha",
+      "trocar": [
+        "Sefirsa"
+      ],
+      "antigo": "Sefirsa, Flagelo das Profundezas"
+    },
+    "RUN-BST-dragao-das-nuvens": {
+      "nome": "Dragão-de-Barlavento",
+      "trocar": [],
+      "antigo": "Dragão das Nuvens"
+    },
+    "RUN-BST-alatis-o-imponente": {
+      "nome": "Garbo, o Peito-de-Latão",
+      "trocar": [
+        "Alatis"
+      ],
+      "antigo": "Alatis, o Imponente"
+    },
+    "RUN-BST-rhond-a-serpente-de-magma": {
+      "nome": "Sifão, a Víbora-de-Forno",
+      "trocar": [
+        "Rhond"
+      ],
+      "antigo": "Rhond, a Serpente de Magma"
+    },
+    "RUN-BST-cao-das-neves-yadulskiano": {
+      "nome": "Perdigueiro-de-Geleira",
+      "trocar": [
+        "Yadulskiano",
+        "Yadulski"
+      ],
+      "antigo": "Cão das Neves Yadulskiano"
+    },
+    "RUN-BST-boadir-do-gelo-preto": {
+      "nome": "Cobalto, o Bico-de-Vidro",
+      "trocar": [
+        "Boadir"
+      ],
+      "antigo": "Boadir do Gelo Preto"
+    },
+    "RUN-BST-dragao-do-oceano": {
+      "nome": "Dragão-de-Ressaca",
+      "trocar": [],
+      "antigo": "Dragão do Oceano"
+    },
+    "RUN-BST-heisho-concha-do-mundo": {
+      "nome": "Tucum, a Ilha-de-Casco",
+      "trocar": [
+        "Heisho"
+      ],
+      "antigo": "Heisho, Concha do Mundo"
+    },
+    "RUN-BST-arauto-da-convergencia-celestial": {
+      "nome": "Faroleiro-das-Alturas",
+      "trocar": [],
+      "antigo": "Arauto da Convergência Celestial"
+    },
+    "RUN-BST-dragao-das-gemas-docil": {
+      "nome": "Serpe-de-Drusa",
+      "trocar": [],
+      "antigo": "Dragão das Gemas Dócil"
+    },
+    "RUN-BST-cospe-fogo-enfurecido": {
+      "nome": "Papo-de-Fornalha",
+      "trocar": [],
+      "antigo": "Cospe-Fogo Enfurecido"
+    },
+    "RUN-BST-reptilio-farpado": {
+      "nome": "Lagarto-de-Anzol",
+      "trocar": [],
+      "antigo": "Reptílio Farpado"
+    },
+    "RUN-BST-prototipo-de-porobot": {
+      "nome": "Bolinha-de-Corda",
+      "trocar": [
+        "Porobot"
+      ],
+      "antigo": "Protótipo de Porobot"
+    },
+    "RUN-BST-dragao-quimtec": {
+      "nome": "Dragão-do-Destilado",
+      "trocar": [],
+      "antigo": "Dragão Quimtec"
+    },
+    "RUN-BST-hordamante-cornifero": {
+      "nome": "Dragão-de-Tumba-Seca",
+      "trocar": [
+        "Hordamante"
+      ],
+      "antigo": "Hordamante Cornífero"
+    },
+    "RUN-BST-erastin-o-desonrado": {
+      "nome": "Casmurro, o Asa-Rota",
+      "trocar": [
+        "Erastin"
+      ],
+      "antigo": "Erastin, o Desonrado"
+    },
+    "RUN-BST-poro-ultrafofuxo": {
+      "nome": "Tonel-de-Lã",
+      "trocar": [
+        "Ultrafofuxo"
+      ],
+      "antigo": "Poro Ultrafofuxo"
+    },
+    "RUN-BST-barao-nashor": {
+      "nome": "Zambujal, a Torre-da-Fossa",
+      "trocar": [
+        "Na'Shor"
+      ],
+      "antigo": "Barão Na'Shor"
+    },
+    "RUN-BST-arauto-do-vale": {
+      "nome": "Aríete-de-Carapaça",
+      "trocar": [],
+      "antigo": "Arauto do Vale"
+    },
+    "RUN-BST-vastilarvas": {
+      "nome": "Brocas-de-Cais",
+      "trocar": [
+        "Vastilarvas"
+      ],
+      "antigo": "Vastilarvas"
+    },
+    "RUN-BST-atakhan": {
+      "nome": "Carcavelos, o Feitor-da-Chacina",
+      "trocar": [
+        "Atakhan"
+      ],
+      "antigo": "Atakhan"
+    },
+    "RUN-BST-dragao-infernal": {
+      "nome": "Dragão-de-Carvão-Vivo",
+      "trocar": [],
+      "antigo": "Dragão Infernal"
+    },
+    "RUN-BST-dragao-hextec": {
+      "nome": "Dragão-de-Dínamo",
+      "trocar": [],
+      "antigo": "Dragão Hextec"
+    },
+    "RUN-BST-rubrivira-buff-vermelho": {
+      "nome": "Tronco-de-Brasa",
+      "trocar": [
+        "Rubrivira"
+      ],
+      "antigo": "Rubrivira (Buff Vermelho)"
+    },
+    "RUN-BST-azupora-buff-azul": {
+      "nome": "Bate-Pedra-de-Nascente",
+      "trocar": [
+        "Azuporã"
+      ],
+      "antigo": "Curió-de-Crista (Buff Azul)"
+    },
+    "RUN-BST-aronguejo": {
+      "nome": "Siri-de-Bonança",
+      "trocar": [
+        "Aronguejo"
+      ],
+      "antigo": "Aronguejo"
+    },
+    "RUN-BST-grompe": {
+      "nome": "Cururu-de-Bolha",
+      "trocar": [
+        "Grompe"
+      ],
+      "antigo": "Grompe"
+    },
+    "RUN-BST-lobos-trevosos": {
+      "nome": "Alcateia-de-Duas-Guelas",
+      "trocar": [],
+      "antigo": "Lobos Trevosos"
+    },
+    "RUN-BST-acuaminas": {
+      "nome": "Emas-de-Serrilha",
+      "trocar": [
+        "Acuâminas"
+      ],
+      "antigo": "Acuâminas"
+    },
+    "RUN-BST-krugues": {
+      "nome": "Cascudos-de-Cascalho",
+      "trocar": [
+        "Krugues"
+      ],
+      "antigo": "Krugues"
+    },
+    "RUN-BST-jaull-peixe-tubarao-de-sentina": {
+      "nome": "Tubarão-de-Bile-Verde",
+      "trocar": [
+        "Jaull-Peixe",
+        "Jaull"
+      ],
+      "antigo": "Jaull-Peixe (Tubarão de Sentina)"
+    },
+    "RUN-BST-serpente-navalha": {
+      "nome": "Enguia-de-Serra-Fina",
+      "trocar": [],
+      "antigo": "Serpente-Navalha"
+    },
+    "RUN-BST-basilisco-de-noxus": {
+      "nome": "Trotador-de-Cascalho",
+      "trocar": [],
+      "antigo": "Basilisco de Noxus"
+    },
+    "RUN-BST-baleia-da-morte-de-freljord": {
+      "nome": "Racha-Banquisa",
+      "trocar": [],
+      "antigo": "Baleia-da-Morte de Freljord"
+    },
+    "RUN-BST-xersai-subterraneo": {
+      "nome": "Serrão-de-Túnel",
+      "trocar": [
+        "Xer'Sai"
+      ],
+      "antigo": "Xer'Sai Subterrâneo"
+    },
+    "RUN-BST-voidling-cria-do-vazio": {
+      "nome": "Traça-de-Fenda",
+      "trocar": [
+        "Voidling"
+      ],
+      "antigo": "Voidling (Cria do Vazio)"
+    },
+    "RUN-BST-baleia-bufalo-de-ixtal": {
+      "nome": "Manatim-de-Chifre",
+      "trocar": [],
+      "antigo": "Baleia-Búfalo de Ixtal"
+    },
+    "RUN-BST-gargolita-de-petricita": {
+      "nome": "Carranca-de-Cal",
+      "trocar": [
+        "Gargolita"
+      ],
+      "antigo": "Gargolita de Petricita"
+    },
+    "RUN-BST-dragao-boi-de-camavor": {
+      "nome": "Dragão-Canga-do-Mar",
+      "trocar": [],
+      "antigo": "Dragão-Boi de Camavor"
+    },
+    "RUN-BST-poro-rei-errante-das-neves": {
+      "nome": "Pachorra, o Bigode-de-Seda",
+      "trocar": [
+        "Poro-Rei"
+      ],
+      "antigo": "Poro-Rei Errante das Neves"
+    },
+    "RUN-FAC-vanguarda-destemida-de-demacia": {
+      "nome": "Escolta-de-Alabarda",
+      "trocar": [],
+      "antigo": "Vanguarda Destemida de Demacia"
+    },
+    "RUN-FAC-ordem-dos-cacadores-de-magos": {
+      "nome": "Ronda-do-Ferrolho",
+      "trocar": [],
+      "antigo": "Ordem dos Caçadores de Magos"
+    },
+    "RUN-FAC-trifarix-de-noxus": {
+      "nome": "Mesa-dos-Três-Ferros",
+      "trocar": [],
+      "antigo": "Trifarix de Noxus"
+    },
+    "RUN-FAC-rosa-negra": {
+      "nome": "Loja-do-Cravo-Seco",
+      "trocar": [],
+      "antigo": "Rosa Negra"
+    },
+    "RUN-FAC-ordem-kinkou": {
+      "nome": "Mosteiro-do-Prumo",
+      "trocar": [],
+      "antigo": "Ordem Kinkou"
+    },
+    "RUN-FAC-ordem-das-sombras": {
+      "nome": "Pacto-do-Breu",
+      "trocar": [],
+      "antigo": "Ordem das Sombras"
+    },
+    "RUN-FAC-irmandade-navori": {
+      "nome": "Liga-da-Maré-Livre",
+      "trocar": [],
+      "antigo": "Irmandade Navori"
+    },
+    "RUN-FAC-ordem-wuju": {
+      "nome": "Mosteiro-do-Corte-Único",
+      "trocar": [],
+      "antigo": "Ordem Wuju"
+    },
+    "RUN-FAC-tribo-avarosana": {
+      "nome": "Clã-da-Lareira-Aberta",
+      "trocar": [],
+      "antigo": "Tribo Avarosana"
+    },
+    "RUN-FAC-garra-do-inverno": {
+      "nome": "Tropa-do-Cutelo-Frio",
+      "trocar": [],
+      "antigo": "Garra do Inverno"
+    },
+    "RUN-FAC-guarda-gelida": {
+      "nome": "Guarnição-da-Laje-Cega",
+      "trocar": [],
+      "antigo": "Guarda Gélida"
+    },
+    "RUN-FAC-clas-de-piltover-e-guardioes": {
+      "nome": "Casas-da-Ponte-Alta",
+      "trocar": [],
+      "antigo": "Clãs de Piltover e Guardiões"
+    },
+    "RUN-FAC-quimibaroes-de-zaun": {
+      "nome": "Cartel-da-Caldeira",
+      "trocar": [
+        "Quimibarões"
+      ],
+      "antigo": "Quimibarões de Zaun"
+    },
+    "RUN-FAC-fogolumes-de-zaun": {
+      "nome": "Turma-da-Claraboia",
+      "trocar": [
+        "Fogolumes"
+      ],
+      "antigo": "Fogolumes de Zaun"
+    },
+    "RUN-FAC-ordem-solar-de-shurima": {
+      "nome": "Corte-do-Meio-Dia",
+      "trocar": [],
+      "antigo": "Ordem Solar de Shurima"
+    },
+    "RUN-FAC-povo-livre-de-nazumah": {
+      "nome": "Liga-da-Cisterna-Livre",
+      "trocar": [],
+      "antigo": "Povo Livre de Nazumah"
+    },
+    "RUN-FAC-sacerdocios-solari": {
+      "nome": "Congregação-do-Facho",
+      "trocar": [],
+      "antigo": "Sacerdócios Solari"
+    },
+    "RUN-FAC-resistencia-lunari": {
+      "nome": "Seguidores-da-Lâmpada-Fria",
+      "trocar": [],
+      "antigo": "Resistência Lunari"
+    },
+    "RUN-FAC-sentinelas-da-luz": {
+      "nome": "Patrulha-da-Lanterna-Branca",
+      "trocar": [],
+      "antigo": "Sentinelas da Luz"
+    },
+    "RUN-FAC-sacerdotes-de-nagakabouros-buhru": {
+      "nome": "Culto-da-Corrente-Forte",
+      "trocar": [],
+      "antigo": "Sacerdotes de Nagakabouros (Buhru)"
+    },
+    "RUN-FAC-yun-tal-de-ixtal": {
+      "nome": "Junta-do-Muro-Verde",
+      "trocar": [],
+      "antigo": "Yun Tal de Ixtal"
+    },
+    "RUN-FAC-conselho-dos-yordles-de-bandopolis": {
+      "nome": "Concílio-das-Fechaduras",
+      "trocar": [],
+      "antigo": "Conselho dos Yordles de Bandópolis"
+    },
+    "RUN-FAC-culto-de-malzahar-e-horda-do-vazio": {
+      "nome": "Ordem-da-Goela-Aberta",
+      "trocar": [],
+      "antigo": "Culto de Malzahar e Horda do Vazio"
+    },
+    "RUN-FAC-vigilia-da-fenda-de-icathia": {
+      "nome": "Guarda-do-Quebra-Mar",
+      "trocar": [],
+      "antigo": "Vigília da Fenda de Icathia"
+    },
+    "RUN-TRP-bando-de-miss-fortune-o-sereia": {
+      "nome": "Bando da Maré-de-Chumbo",
+      "trocar": [],
+      "antigo": "Bando de Brígida Ferraz (O Sereia)"
+    },
+    "RUN-TRP-frota-de-gangplank-o-mortifero": {
+      "nome": "Armada do Tonel-de-Estopim",
+      "trocar": [],
+      "antigo": "Frota de Gangplank (O Mortífero)"
+    },
+    "RUN-TRP-tripulacao-de-jack-o-rei-das-aguas": {
+      "nome": "Turma do Tablado-Salgado",
+      "trocar": [],
+      "antigo": "Tripulação de Jack (O Rei das Águas)"
+    },
+    "RUN-TRP-tubaroes-de-cais-bando-de-graves-e-twisted-fate": {
+      "nome": "Sócios do Baralho-de-Chumbo",
+      "trocar": [],
+      "antigo": "Tubarões de Cais (Bando de Graves e Silvino Três-de-Paus)"
+    },
+    "RUN-TRP-armada-do-bastiao-frota-de-noxus": {
+      "nome": "Esquadra do Casco-de-Bigorna",
+      "trocar": [],
+      "antigo": "Armada do Bastião (Frota de Noxus)"
+    },
+    "RUN-TRP-esquadra-de-prata-armada-de-demacia": {
+      "nome": "Flotilha da Lança-de-Cal",
+      "trocar": [],
+      "antigo": "Esquadra de Prata (Armada de Demacia)"
+    },
+    "RUN-TRP-corsarios-de-prata-frota-de-ionia": {
+      "nome": "Barqueiros da Garça-de-Vela",
+      "trocar": [],
+      "antigo": "Corsários de Prata (Frota de Ionia)"
+    },
+    "RUN-TRP-guarda-costa-hextec-frota-de-piltover": {
+      "nome": "Patrulha do Bico-de-Mercúrio",
+      "trocar": [],
+      "antigo": "Guarda-Costa Hextec (Frota de Piltover)"
+    },
+    "RUN-TRP-barcacas-de-quimtec-bando-de-renata-glasc": {
+      "nome": "Gôndolas da Válvula-Cega",
+      "trocar": [],
+      "antigo": "Barcaças de Quimtec (Bando de Eulália Prates)"
+    },
+    "RUN-TRP-dracares-avarosanos-frota-de-freljord": {
+      "nome": "Dracares do Remo-de-Freixo",
+      "trocar": [],
+      "antigo": "Dracares Avarosanos (Frota de Freljord)"
+    },
+    "RUN-TRP-invasores-da-garra-do-inverno": {
+      "nome": "Corsários da Proa-de-Cutelo",
+      "trocar": [],
+      "antigo": "Invasores da Garra do Inverno"
+    },
+    "RUN-TRP-navio-dos-sentinelas-barco-de-lucian-e-senna": {
+      "nome": "Tripulação do Lampião-de-Alva",
+      "trocar": [],
+      "antigo": "Navio dos Sentinelas (Barco de Lucian e Senna)"
+    },
+    "RUN-TRP-armada-da-nevoa-negra-frota-de-viego": {
+      "nome": "Esquadra da Quilha-de-Salitre",
+      "trocar": [],
+      "antigo": "Armada da Névoa Negra (Frota de Viego)"
+    },
+    "RUN-TRP-bando-do-tubarao-fantasma-cacadores-de-pyke": {
+      "nome": "Cobradores do Caderno-de-Arpão",
+      "trocar": [],
+      "antigo": "Bando do Tubarão-Fantasma (Caçadores de Pyke)"
+    },
+    "RUN-FEI-julgamento": {
+      "nome": "Varredura-de-Aro",
+      "trocar": [],
+      "antigo": "Julgamento"
+    },
+    "RUN-FEI-cota-de-malha": {
+      "nome": "Trança-de-Aro",
+      "trocar": [],
+      "antigo": "Cota de Malha"
+    },
+    "RUN-FEI-reforcos": {
+      "nome": "Toque-de-Ronda",
+      "trocar": [],
+      "antigo": "Reforços"
+    },
+    "RUN-FEI-guerreiro-solitario": {
+      "nome": "Último-na-Prancha",
+      "trocar": [],
+      "antigo": "Guerreiro Solitário"
+    },
+    "RUN-FEI-golpe-radiante": {
+      "nome": "Espelho-de-Ponta",
+      "trocar": [],
+      "antigo": "Golpe Radiante"
+    },
+    "RUN-FEI-mobilizando": {
+      "nome": "Prontidão-de-Porão",
+      "trocar": [],
+      "antigo": "Mobilizando"
+    },
+    "RUN-FEI-perseguicao-implacavel": {
+      "nome": "Batida-de-Encalço",
+      "trocar": [],
+      "antigo": "Perseguição Implacável"
+    },
+    "RUN-FEI-deter": {
+      "nome": "Ferro-de-Porão",
+      "trocar": [],
+      "antigo": "Deter"
+    },
+    "RUN-FEI-combate-individual": {
+      "nome": "Tira-Teima-de-Convés",
+      "trocar": [],
+      "antigo": "Combate Individual"
+    }
+  }
+}

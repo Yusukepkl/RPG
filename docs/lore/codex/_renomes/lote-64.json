@@ -1,0 +1,255 @@
+{
+  "lote": 64,
+  "nomes": {
+    "RUN-CRT-crupie-honesto": {
+      "nome": "Zilda Mão-Limpa",
+      "trocar": [],
+      "antigo": "Crupiê Honesto"
+    },
+    "RUN-CRT-dancarina-dos-chakrans": {
+      "nome": "Naiara Fio-de-Roda",
+      "trocar": [],
+      "antigo": "Dançarina dos Chakrans"
+    },
+    "RUN-CRT-pioneiro-erudito": {
+      "nome": "Estêvão da Prumada",
+      "trocar": [],
+      "antigo": "Pioneiro Erudito"
+    },
+    "RUN-CRT-aliado-dos-dragoes": {
+      "nome": "Bento Escama-Mansa",
+      "trocar": [],
+      "antigo": "Aliado dos Dragões"
+    },
+    "RUN-CRT-inquisidor-dos-cacadores-de-magos": {
+      "nome": "Arnaldo Selo-Duro",
+      "trocar": [],
+      "antigo": "Inquisidor dos Caçadores de Magos"
+    },
+    "RUN-CRT-o-martim-pescador": {
+      "nome": "O Mergulhão-de-Canal",
+      "trocar": [],
+      "antigo": "O Martim-Pescador"
+    },
+    "RUN-CRT-profetisa-de-valhir": {
+      "nome": "Helga Estalo-de-Gelo",
+      "trocar": [],
+      "antigo": "Profetisa de Valhir"
+    },
+    "RUN-CRT-ursine-berserker": {
+      "nome": "Torvald Casca-de-Foca",
+      "trocar": [],
+      "antigo": "Ursine Berserker"
+    },
+    "RUN-CRT-caprina-chamabrasas": {
+      "nome": "Astrid Brasa-Seca",
+      "trocar": [],
+      "antigo": "Caprina Chamabrasas"
+    },
+    "RUN-CRT-berserker-vinculamina": {
+      "nome": "Gunnar Cabo-Atado",
+      "trocar": [],
+      "antigo": "Berserker Vinculâmina"
+    },
+    "RUN-CRT-adnere-o-confiavel": {
+      "nome": "Kenji da Bolsa-Seca",
+      "trocar": [],
+      "antigo": "Adnere, o Confiável"
+    },
+    "RUN-CRT-espiritos-maritimos-saltitantes": {
+      "nome": "Saltadores da Rebenta",
+      "trocar": [],
+      "antigo": "Espíritos Marítimos Saltitantes"
+    },
+    "RUN-CRT-mihira-aspecto-ascendente": {
+      "nome": "Zafira, Juíza das Nuvens",
+      "trocar": [],
+      "antigo": "Celestina da Balança Fria, Aspecto Ascendente"
+    },
+    "RUN-CRT-protetor-velado": {
+      "nome": "Bram da Ladeira-Muda",
+      "trocar": [],
+      "antigo": "Protetor Velado"
+    },
+    "RUN-CRT-lisa-e-dolly": {
+      "nome": "Mara e Lã-Torta",
+      "trocar": [],
+      "antigo": "Lisa e Dolly"
+    },
+    "RUN-CRT-conjurador-do-olho-rubi": {
+      "nome": "Óscar Prisma-Roxo",
+      "trocar": [],
+      "antigo": "Conjurador do Olho-Rubi"
+    },
+    "RUN-CRT-adorante-de-dragoes-ottrani": {
+      "nome": "Davi Escuta-Voo",
+      "trocar": [],
+      "antigo": "Adorante de Dragões Ottrani"
+    },
+    "RUN-CRT-conjurador-acorrentado": {
+      "nome": "Ciro Ferro-Solto",
+      "trocar": [],
+      "antigo": "Conjurador Acorrentado"
+    },
+    "RUN-CRT-lorde-mallat": {
+      "nome": "Dom Otávio Chapa-Alta",
+      "trocar": [],
+      "antigo": "Lorde Mallat"
+    },
+    "RUN-CRT-obtentor-armado": {
+      "nome": "Rômulo Pena-Seca",
+      "trocar": [],
+      "antigo": "Obtentor Armado"
+    },
+    "RUN-CRT-diretora-telsi": {
+      "nome": "Regente Nora Passo-Rijo",
+      "trocar": [],
+      "antigo": "Diretora Telsi"
+    },
+    "RUN-CRT-legionario-de-ferro": {
+      "nome": "Piqueiro de Lastro",
+      "trocar": [],
+      "antigo": "Legionário de Ferro"
+    },
+    "RUN-CRT-revena-terebrado": {
+      "nome": "Aríete-de-Casco",
+      "trocar": [],
+      "antigo": "Revenã Terebrado"
+    },
+    "RUN-CRT-iascylla-acrostolio-das-profundezas": {
+      "nome": "Galena, Carranca do Estreito",
+      "trocar": [],
+      "antigo": "Iascylla, Acrostólio das Profundezas"
+    },
+    "RUN-CRT-maryam-a-protetora-do-templo": {
+      "nome": "Dalva do Farol-Baixo",
+      "trocar": [],
+      "antigo": "Maryam, a Protetora do Templo"
+    },
+    "RUN-CRT-marinheiro-ventonato": {
+      "nome": "Caio Fareja-Brisa",
+      "trocar": [],
+      "antigo": "Marinheiro Ventonato"
+    },
+    "RUN-CRT-eolinuvem-glorioso": {
+      "nome": "Arraia da Brisa-Alta",
+      "trocar": [],
+      "antigo": "Eolinuvem Glorioso"
+    },
+    "RUN-CRT-peixeiro-picareta": {
+      "nome": "Juca Balança-Manca",
+      "trocar": [],
+      "antigo": "Peixeiro Picareta"
+    },
+    "RUN-CRT-bocarra-dunesco": {
+      "nome": "Mandíbula de Cascalho",
+      "trocar": [],
+      "antigo": "Bocarra-Dunesco"
+    },
+    "RUN-CRT-general-das-dunas": {
+      "nome": "Comandante de Areia-Rasa",
+      "trocar": [],
+      "antigo": "General das Dunas"
+    },
+    "RUN-CRT-defensores-do-disco-solar": {
+      "nome": "Ronda da Cisterna",
+      "trocar": [],
+      "antigo": "Defensores do Disco Solar"
+    },
+    "RUN-CRT-barbara-a-cacadora-de-reliquias": {
+      "nome": "Ivete Quebra-Lacre",
+      "trocar": [],
+      "antigo": "Barbara, a Caçadora de Relíquias"
+    },
+    "RUN-CRT-espectros-agrilhoados": {
+      "nome": "Cadeias da Rampa-Fria",
+      "trocar": [],
+      "antigo": "Espectros Agrilhoados"
+    },
+    "RUN-CRT-legiao-dos-desgarrados": {
+      "nome": "Companhia Sem-Bandeira",
+      "trocar": [],
+      "antigo": "Legião dos Desgarrados"
+    },
+    "RUN-CRT-amalgama-de-ritos-vis": {
+      "nome": "Entulho de Reza-Torta",
+      "trocar": [],
+      "antigo": "Amálgama de Ritos Vis"
+    },
+    "RUN-CRT-espectrografo": {
+      "nome": "Breno da Lente-Salgada",
+      "trocar": [],
+      "antigo": "Espectrógrafo"
+    },
+    "RUN-CRT-sinuoso-solitario": {
+      "nome": "Espicho da Maré-Vazia",
+      "trocar": [],
+      "antigo": "Sinuoso Solitário"
+    },
+    "RUN-CRT-cultista-do-aperto-mortal": {
+      "nome": "Devoto do Gancho-Rente",
+      "trocar": [],
+      "antigo": "Cultista do Aperto Mortal"
+    },
+    "RUN-CRT-caniferrus-espectral": {
+      "nome": "Sabujo de Craca-e-Ferro",
+      "trocar": [],
+      "antigo": "Caniferrus Espectral"
+    },
+    "RUN-CRT-tio-milty": {
+      "nome": "Tio Quirino",
+      "trocar": [],
+      "antigo": "Tio Milty"
+    },
+    "RUN-CRT-presente-grotesco": {
+      "nome": "Baú Espirra-Tinta",
+      "trocar": [],
+      "antigo": "Presente Grotesco"
+    },
+    "RUN-CRT-sossega-o-facho": {
+      "nome": "Zé Fecha-Janela",
+      "trocar": [],
+      "antigo": "Sossega o Facho"
+    },
+    "RUN-CRT-prefeito-bombadao": {
+      "nome": "Regedor Braço-de-Tonel",
+      "trocar": [],
+      "antigo": "Prefeito Bombadão"
+    },
+    "RUN-CRT-espiritos-melancolicos": {
+      "nome": "Suspiros da Calha",
+      "trocar": [],
+      "antigo": "Espíritos Melancólicos"
+    },
+    "RUN-CRT-sombra": {
+      "nome": "Nódoa de Parede",
+      "trocar": [],
+      "antigo": "Sombra"
+    },
+    "RUN-CRT-devoto-dedicado": {
+      "nome": "Amaro Varre-Degrau",
+      "trocar": [],
+      "antigo": "Devoto Dedicado"
+    },
+    "RUN-CRT-luminispirito": {
+      "nome": "Pisca-Guia",
+      "trocar": [],
+      "antigo": "Luminispírito"
+    },
+    "RUN-CRT-jarro-plumaluz": {
+      "nome": "Moringa da Claridade",
+      "trocar": [],
+      "antigo": "Jarro Plumaluz"
+    },
+    "RUN-CRT-espiritinhos": {
+      "nome": "Lumezinhos de Canteiro",
+      "trocar": [],
+      "antigo": "Espiritinhos"
+    },
+    "RUN-CRT-espiritos-arboreos": {
+      "nome": "Troncos do Pomar-Velho",
+      "trocar": [],
+      "antigo": "Espíritos Arbóreos"
+    }
+  }
+}

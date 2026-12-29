@@ -35,7 +35,7 @@ A **Zanpakutō** nasce de uma lâmina em branco (**Lâmina Branca de Novato**) c
 |---|---|---|---|
 | **Pressão de Presença** | Intimida, atordoa, paralisa pelo olhar ou causa dor fantasma em quem tem Reiatsu menor. | Não funciona contra vontade ou pressão equivalente; denuncia posição. | E–SS |
 | **Endurecer com Reiatsu** | Usa a própria pressão como escudo corporal, repelindo cortes fracos. | Desaba se o medo ou a dúvida derrubam o foco espiritual. | D–S |
-| **Esgrima (`Zanjutsu`)** | Corte com lâmina selada transferindo Reiatsu pelo fio, capaz de ferir espíritos. | Depende de sintonia com a lâmina; ferro comum não carrega pressão igual. | E–SS |
+| **Esgrima (`Esgrima de Fio Acordado`)** | Corte com lâmina selada transferindo Reiatsu pelo fio, capaz de ferir espíritos. | Depende de sintonia com a lâmina; ferro comum não carrega pressão igual. | E–SS |
 | **Passo Relâmpago (`Shunpo`)** | Deslocamento instantâneo em rajadas curtas. | Pede leitura de terreno e cobra fôlego rápido em sequências longas. | D–SS |
 | **Combate Corporal (`Hakuda`)** | Golpes sem arma reforçados por pressão espiritual (no topo, combinados a Kidō como *Shunkō*). | Curto alcance; arriscado contra lâminas liberadas. | D–S |
 

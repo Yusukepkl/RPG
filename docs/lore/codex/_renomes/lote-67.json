@@ -1,0 +1,531 @@
+{
+  "lote": 67,
+  "nomes": {
+    "RUN-ILH-ruinas-de-camavor": {
+      "nome": "Porto da Coroa Rachada",
+      "trocar": [],
+      "antigo": "Ruínas de Camavor"
+    },
+    "RUN-ILH-ilhas-de-kathkan": {
+      "nome": "Ilhas de Cravo e Tambor",
+      "trocar": [
+        "Kathkan"
+      ],
+      "antigo": "Ilhas de Kathkan"
+    },
+    "RUN-ILH-santuarios-das-runas-globais": {
+      "nome": "Anel dos Pinos Selados",
+      "trocar": [],
+      "antigo": "Santuários das Runas Globais"
+    },
+    "RUN-ILH-campos-de-batalha-darkin": {
+      "nome": "Praia das Espadas Fincadas",
+      "trocar": [],
+      "antigo": "Campos de Batalha Darkin"
+    },
+    "RUN-ILH-borda-de-icathia-mar-de-lavanda": {
+      "nome": "Restinga da Espuma Púrpura",
+      "trocar": [],
+      "antigo": "Borda de Icathia (Mar de Lavanda)"
+    },
+    "RUN-ILH-cidadela-de-ferro-de-mordekaiser": {
+      "nome": "Fortim da Bigorna Muda",
+      "trocar": [],
+      "antigo": "Cidadela de Ferro de Mordekaiser"
+    },
+    "RUN-ILH-vale-das-arvores-palidas-arena-de-aatrox": {
+      "nome": "Garganta dos Troncos Calcinados",
+      "trocar": [],
+      "antigo": "Vale das Árvores Pálidas (Arena de Aatrox)"
+    },
+    "RUN-ILH-aldeias-rakkor-encosta-de-targon": {
+      "nome": "Terraços da Cabra Alta",
+      "trocar": [
+        "Rakkor"
+      ],
+      "antigo": "Aldeias Rakkor (Encosta de Targon)"
+    },
+    "RUN-ILH-templo-solari": {
+      "nome": "Pátio do Espelho Ardente",
+      "trocar": [],
+      "antigo": "Templo Solari"
+    },
+    "RUN-ILH-santuarios-lunari": {
+      "nome": "Grutas da Prata Calada",
+      "trocar": [],
+      "antigo": "Santuários Lunari"
+    },
+    "RUN-ILH-escadaria-da-escalada": {
+      "nome": "Subida do Fôlego Curto",
+      "trocar": [],
+      "antigo": "Escadaria da Escalada"
+    },
+    "RUN-ILH-cume-dos-aspectos": {
+      "nome": "Mesa dos Quatro Ventos",
+      "trocar": [],
+      "antigo": "Cume dos Aspectos"
+    },
+    "RUN-ILH-recife-dos-marai-abismo-da-pedra-da-lua": {
+      "nome": "Baixio das Cúpulas de Nácar",
+      "trocar": [],
+      "antigo": "Recife dos Marai (Abismo da Pedra da Lua)"
+    },
+    "RUN-VZ-001": {
+      "nome": "Boca do Caldo Violeta",
+      "trocar": [],
+      "antigo": "Fenda de Icathia (Cratera da Areia Roxa)"
+    },
+    "RUN-VZ-002": {
+      "nome": "Farol do Pavio Velho",
+      "trocar": [],
+      "antigo": "Bastião de Jax (Contenção Leste)"
+    },
+    "RUN-VZ-003": {
+      "nome": "Dique dos Filtros Secos",
+      "trocar": [],
+      "antigo": "Muralha de Kassadin (Contenção Norte)"
+    },
+    "RUN-VZ-004": {
+      "nome": "Girau das Lanternas Baixas",
+      "trocar": [],
+      "antigo": "Posto de Najla Dantas (Contenção Subterrânea)"
+    },
+    "RUN-VZ-005": {
+      "nome": "Campanário do Pêndulo Parado",
+      "trocar": [],
+      "antigo": "Torre do Eco de Zilean (Vigia Temporal)"
+    },
+    "RUN-VZ-006": {
+      "nome": "Bacia das Docas de Salmoura",
+      "trocar": [],
+      "antigo": "Mar de Lavanda de Orvessa"
+    },
+    "RUN-VZ-007": {
+      "nome": "Ravina dos Panfletos Rasgados",
+      "trocar": [],
+      "antigo": "Desfiladeiro de Malzahar (Culto do Vazio)"
+    },
+    "RUN-VZ-008": {
+      "nome": "Cais das Três Cordas",
+      "trocar": [],
+      "antigo": "Vigília do Limiar (Quarentena Conjunta)"
+    },
+    "RUN-VZ-009": {
+      "nome": "Lagoa Sem Horizonte",
+      "trocar": [],
+      "antigo": "O Abismo do Vazio"
+    },
+    "RUN-MON-nascente-estelar": {
+      "nome": "Bica do Musgo Branco",
+      "trocar": [],
+      "antigo": "Nascente Estelar"
+    },
+    "RUN-MON-topo-do-targon": {
+      "nome": "Crista das Estacas Gastas",
+      "trocar": [],
+      "antigo": "Topo do Targon"
+    },
+    "RUN-MON-o-templo-velado": {
+      "nome": "Arcos do Pano Esfiapado",
+      "trocar": [],
+      "antigo": "O Templo Velado"
+    },
+    "RUN-MON-trilha-do-desabamento": {
+      "nome": "Atalho do Seixo Solto",
+      "trocar": [],
+      "antigo": "Trilha do Desabamento"
+    },
+    "RUN-MON-escadas-espiraladas": {
+      "nome": "Caracol da Agulha Alva",
+      "trocar": [],
+      "antigo": "Escadas Espiraladas"
+    },
+    "RUN-MON-pico-pontestrelado": {
+      "nome": "Espeto do Sextante",
+      "trocar": [],
+      "antigo": "Pico Pontestrelado"
+    },
+    "RUN-MON-olho-dos-ra-horak": {
+      "nome": "Mirante dos Discos de Bronze",
+      "trocar": [
+        "Ra-Horak"
+      ],
+      "antigo": "Olho dos Ra-Horak"
+    },
+    "RUN-MON-poleiro-do-dragao": {
+      "nome": "Cornija das Garras Queimadas",
+      "trocar": [],
+      "antigo": "Poleiro do Dragão"
+    },
+    "RUN-MON-vortice-mistico": {
+      "nome": "Roda-Vento do Desfiladeiro",
+      "trocar": [],
+      "antigo": "Vórtice Místico"
+    },
+    "RUN-MON-anfitriao-das-escamas-de-nevoa": {
+      "nome": "Arco do Peixe-Bruma",
+      "trocar": [],
+      "antigo": "Anfitrião das Escamas de Névoa"
+    },
+    "RUN-ILH-ixaocan-cidadela-de-ixtal": {
+      "nome": "Cidadela das Calhas Verdes",
+      "trocar": [],
+      "antigo": "Ixaocan (Cidadela de Ixtal)"
+    },
+    "RUN-ILH-selvas-elementais-de-ixtal": {
+      "nome": "Matas do Chão Vivo",
+      "trocar": [],
+      "antigo": "Selvas Elementais de Ixtal"
+    },
+    "RUN-ILH-muralha-de-jade": {
+      "nome": "Comporta de Cipó e Pedra",
+      "trocar": [],
+      "antigo": "Muralha de Jade"
+    },
+    "RUN-ILH-aldeia-de-kumungu": {
+      "nome": "Palafitas do Bambu Rouco",
+      "trocar": [
+        "Kumungu"
+      ],
+      "antigo": "Aldeia de Kumungu"
+    },
+    "RUN-ILH-belzhun": {
+      "nome": "Docas de Âmbar e Areia",
+      "trocar": [
+        "Bel'Zhun"
+      ],
+      "antigo": "Bel'Zhun"
+    },
+    "RUN-ILH-nashramae": {
+      "nome": "Porto das Ânforas",
+      "trocar": [
+        "Nashramae"
+      ],
+      "antigo": "Nashramae"
+    },
+    "RUN-ILH-portos-do-deserto-exterior": {
+      "nome": "Ancoradouros da Areia Seca",
+      "trocar": [],
+      "antigo": "Portos do Deserto Exterior"
+    },
+    "RUN-ILH-oasis-de-kalduga": {
+      "nome": "Poços do Barro Frio",
+      "trocar": [
+        "Kalduga"
+      ],
+      "antigo": "Oásis de Kalduga"
+    },
+    "RUN-ILH-plato-do-progresso-piltover": {
+      "nome": "Terraços de Latão e Vidro",
+      "trocar": [],
+      "antigo": "Platô do Progresso (Piltover)"
+    },
+    "RUN-ILH-ponte-do-sol": {
+      "nome": "Ponte dos Arcos Rebitados",
+      "trocar": [],
+      "antigo": "Ponte do Sol"
+    },
+    "RUN-ILH-academia-e-bairros-altos-de-piltover": {
+      "nome": "Colégio das Cúpulas Claras",
+      "trocar": [],
+      "antigo": "Academia e Bairros Altos de Piltover"
+    },
+    "RUN-ILH-fendas-baixas-de-zaun": {
+      "nome": "Becos do Vapor Verde",
+      "trocar": [],
+      "antigo": "Fendas Baixas de Zaun"
+    },
+    "RUN-ILH-calcadao-do-sumidouro": {
+      "nome": "Feira das Lonas Molhadas",
+      "trocar": [],
+      "antigo": "Calçadão do Sumidouro"
+    },
+    "RUN-ILH-galerias-quimtec": {
+      "nome": "Porões das Bombonas",
+      "trocar": [],
+      "antigo": "Galerias Quimtec"
+    },
+    "RUN-ILH-grande-cidade-de-demacia": {
+      "nome": "Muralha do Trigo Branco",
+      "trocar": [],
+      "antigo": "Grande Cidade de Demacia"
+    },
+    "RUN-ILH-porto-de-prata": {
+      "nome": "Bacia da Vela Alva",
+      "trocar": [],
+      "antigo": "Porto de Prata"
+    },
+    "RUN-ILH-alta-prata": {
+      "nome": "Vila dos Moinhos Azuis",
+      "trocar": [],
+      "antigo": "Alta Prata"
+    },
+    "RUN-ILH-fossbarrow": {
+      "nome": "Cerca dos Sinos de Beiral",
+      "trocar": [
+        "Fossbarrow"
+      ],
+      "antigo": "Fossbarrow"
+    },
+    "RUN-ILH-bosques-de-petricita": {
+      "nome": "Mata das Árvores de Cal",
+      "trocar": [],
+      "antigo": "Bosques de Petricita"
+    },
+    "RUN-ILH-jardim-da-lembranca-santuario-da-luz": {
+      "nome": "Pátio das Flores Brancas",
+      "trocar": [],
+      "antigo": "Jardim da Lembrança (Santuário da Luz)"
+    },
+    "RUN-MON-a-grande-praca": {
+      "nome": "Esplanada dos Editais",
+      "trocar": [],
+      "antigo": "A Grande Praça"
+    },
+    "RUN-MON-a-universidade-de-piltover": {
+      "nome": "Casa dos Relógios de Vidro",
+      "trocar": [],
+      "antigo": "A Universidade de Piltover"
+    },
+    "RUN-MON-fundicao-de-nucleos-hex": {
+      "nome": "Fundição do Óleo Azul",
+      "trocar": [],
+      "antigo": "Fundição de Núcleos Hex"
+    },
+    "RUN-MON-a-forja-do-amanha": {
+      "nome": "Bigornas de Cobre Escovado",
+      "trocar": [],
+      "antigo": "A Forja do Amanhã"
+    },
+    "RUN-MON-pilar-de-petricita": {
+      "nome": "Marco da Pedra Surda",
+      "trocar": [],
+      "antigo": "Pilar de Petricita"
+    },
+    "RUN-MON-bar-do-beco": {
+      "nome": "Balcão da Chave Tortinha",
+      "trocar": [],
+      "antigo": "Bar do Beco"
+    },
+    "RUN-MON-altar-a-uniao": {
+      "nome": "Mesa da Escolta Mútua",
+      "trocar": [],
+      "antigo": "Altar à União"
+    },
+    "RUN-MON-monumento-do-sumidouro": {
+      "nome": "Boca do Fosso Morno",
+      "trocar": [],
+      "antigo": "Monumento do Sumidouro"
+    },
+    "RUN-MON-templo-afundado": {
+      "nome": "Colunas do Limo Verde",
+      "trocar": [],
+      "antigo": "Templo Afundado"
+    },
+    "RUN-MON-a-luz-de-demacia": {
+      "nome": "Braseiro do Desfiladeiro",
+      "trocar": [],
+      "antigo": "A Luz de Demacia"
+    },
+    "RUN-MON-o-salao-de-petricita": {
+      "nome": "Tribunal da Cal Fria",
+      "trocar": [],
+      "antigo": "O Salão de Petricita"
+    },
+    "RUN-MON-a-prece-da-luz-de-velas": {
+      "nome": "Muro dos Pavios Baixos",
+      "trocar": [],
+      "antigo": "A Prece da Luz de Velas"
+    },
+    "RUN-REL-runas-globais": {
+      "nome": "Lascas de Chumbo Vivo",
+      "trocar": [],
+      "antigo": "Runas Globais"
+    },
+    "RUN-REL-pedra-da-lua-dos-marai": {
+      "nome": "Seixo da Maré Clara",
+      "trocar": [],
+      "antigo": "Pedra da Lua dos Marai"
+    },
+    "RUN-REL-calice-da-eternidade-helia": {
+      "nome": "Taça da Cinza Molhada",
+      "trocar": [],
+      "antigo": "Cálice da Eternidade (Helia)"
+    },
+    "RUN-REL-armadura-de-petricita-real": {
+      "nome": "Couraça de Cal Polida",
+      "trocar": [],
+      "antigo": "Armadura de Petricita Real"
+    },
+    "RUN-REL-coracao-de-gelo-verdadeiro": {
+      "nome": "Miolo de Geada Dura",
+      "trocar": [],
+      "antigo": "Coração de Gelo Verdadeiro"
+    },
+    "RUN-REL-disco-solar-de-shurima": {
+      "nome": "Roda do Sol Seco",
+      "trocar": [],
+      "antigo": "Disco Solar de Shurima"
+    },
+    "RUN-REL-cristal-brackern-hextec-bruto": {
+      "nome": "Quartzo que Zune",
+      "trocar": [
+        "Brackern"
+      ],
+      "antigo": "Cristal Brackern (Hextec Bruto)"
+    },
+    "RUN-REL-lampada-de-icathia-fogo-eterno": {
+      "nome": "Lanterna do Fogo Teimoso",
+      "trocar": [],
+      "antigo": "Lâmpada de Icathia (Fogo Eterno)"
+    },
+    "RUN-REL-lanterna-das-almas-de-thresh": {
+      "nome": "Gaiola de Ferro Verde",
+      "trocar": [],
+      "antigo": "Lanterna das Almas de Thresh"
+    },
+    "RUN-REL-manto-do-andarilho-bardo": {
+      "nome": "Capa da Corrente Muda",
+      "trocar": [],
+      "antigo": "Manto do Andarilho (Bardo)"
+    },
+    "RUN-REL-sino-de-nagakabouros": {
+      "nome": "Badalo do Mar Aberto",
+      "trocar": [],
+      "antigo": "Sino de Nagakabouros"
+    },
+    "RUN-REL-yuntal-de-ixaocan": {
+      "nome": "Broche de Jade das Calhas",
+      "trocar": [
+        "Yuntal"
+      ],
+      "antigo": "Yuntal de Ixaocan"
+    },
+    "RUN-REL-chave-dos-portais-de-bandopolis": {
+      "nome": "Gazua do Galho Torto",
+      "trocar": [],
+      "antigo": "Chave dos Portais de Bandópolis"
+    },
+    "RUN-REL-espada-do-rei-destruido-lamina-de-camavor": {
+      "nome": "Sabre do Rei Afogado",
+      "trocar": [],
+      "antigo": "Espada do Rei Destruído (Lâmina de Camavor)"
+    },
+    "RUN-ITM-a-coletora": {
+      "nome": "Garrucha do Último Troco",
+      "trocar": [],
+      "antigo": "A Coletora"
+    },
+    "RUN-ITM-abatedora": {
+      "nome": "Foicinha de Soldo Curto",
+      "trocar": [],
+      "antigo": "Abatedora"
+    },
+    "RUN-ITM-acerto-de-contas-de-atma": {
+      "nome": "Alabarda do Casco Duro",
+      "trocar": [
+        "Atma"
+      ],
+      "antigo": "Acerto de Contas de Atma"
+    },
+    "RUN-ITM-adaga": {
+      "nome": "Faquinha de Cabo Encerado",
+      "trocar": [],
+      "antigo": "Adaga"
+    },
+    "RUN-ITM-adaga-oscilante-navori": {
+      "nome": "Lâminas de Assobio Fino",
+      "trocar": [],
+      "antigo": "Adaga Oscilante Navori"
+    },
+    "RUN-ITM-aljava-vespertina": {
+      "nome": "Aljava de Rebite Curvo",
+      "trocar": [],
+      "antigo": "Aljava Vespertina"
+    },
+    "RUN-ITM-alteracao-vidente": {
+      "nome": "Luneta do Olho de Vidro",
+      "trocar": [],
+      "antigo": "Alteração Vidente"
+    },
+    "RUN-ITM-alternador-hextec": {
+      "nome": "Carretel de Faísca Azul",
+      "trocar": [],
+      "antigo": "Alternador Hextec"
+    },
+    "RUN-ITM-ampulheta-de-zhonya": {
+      "nome": "Ampulheta de Areia Teimosa",
+      "trocar": [
+        "Zhonya"
+      ],
+      "antigo": "Ampulheta de Zhonya"
+    },
+    "RUN-ITM-amuleto-da-fada": {
+      "nome": "Pingente de Folha Clara",
+      "trocar": [],
+      "antigo": "Amuleto da Fada"
+    },
+    "RUN-ITM-anel-de-doran": {
+      "nome": "Anel da Bigorna Simples",
+      "trocar": [],
+      "antigo": "Anel de Doran"
+    },
+    "RUN-ITM-anjo-guardiao": {
+      "nome": "Peitoral da Segunda Chance",
+      "trocar": [],
+      "antigo": "Anjo Guardião"
+    },
+    "RUN-ITM-aproximacao-invernal": {
+      "nome": "Couraça de Geada Nova",
+      "trocar": [],
+      "antigo": "Aproximação Invernal"
+    },
+    "RUN-ITM-arco-recurvo": {
+      "nome": "Arco de Chifre Dobrado",
+      "trocar": [],
+      "antigo": "Arco Recurvo"
+    },
+    "RUN-ITM-arco-de-doran": {
+      "nome": "Arco de Freixo do Aprendiz",
+      "trocar": [],
+      "antigo": "Arco de Doran"
+    },
+    "RUN-ITM-arco-do-axioma": {
+      "nome": "Meia-Lua do Corte Seco",
+      "trocar": [],
+      "antigo": "Arco do Axioma"
+    },
+    "RUN-ITM-arco-escudo-imortal": {
+      "nome": "Besta do Broquel Vermelho",
+      "trocar": [],
+      "antigo": "Arco-escudo Imortal"
+    },
+    "RUN-ITM-armadura-sangrenta-do-suserano": {
+      "nome": "Peitoral de Forro Vermelho",
+      "trocar": [],
+      "antigo": "Armadura Sangrenta do Suserano"
+    },
+    "RUN-ITM-armadura-de-espinhos": {
+      "nome": "Couraça de Prego Virado",
+      "trocar": [],
+      "antigo": "Armadura de Espinhos"
+    },
+    "RUN-ITM-armadura-de-warmog": {
+      "nome": "Casca de Musgo Quente",
+      "trocar": [
+        "Warmog"
+      ],
+      "antigo": "Armadura de Warmog"
+    },
+    "RUN-ITM-armaguarda-despedacada": {
+      "nome": "Braçadeira da Gema Rachada",
+      "trocar": [],
+      "antigo": "Armaguarda Despedaçada"
+    },
+    "RUN-ITM-armaguarda-da-cacadora": {
+      "nome": "Braçadeira de Âmbar Fechado",
+      "trocar": [],
+      "antigo": "Armaguarda da Caçadora"
+    }
+  }
+}

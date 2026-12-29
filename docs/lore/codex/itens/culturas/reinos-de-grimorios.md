@@ -297,11 +297,11 @@
 **Aparência:** Volume grosso de capa azul-escura com cantos de bronze gastos e fita marcadora vermelha.
 **Fonte:** adaptacao/reinos-de-grimorios
 
-## GRI-ITM-18 — Fivela de Cinco Folhas Partida
+## GRI-ITM-18 — Fivela de Capa de Chumbo Partida
 `tipo: artefato · sistema: mana · rank: S · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_ITENS`
 **Tipo:** artefato
 **Sistema:** mana
-**Origem:** Torre do Grimório de Cinco Folhas Negras
+**Origem:** Torre do Grimório de Capa de Chumbo Negras
 **Quem usa:** Rastreadores e colecionadores.
 **Feito por:** Origem esquecida
 **Efeito:** Lembrança rara de antigos pactos que permite sentir proximidade de magia proibida.

@@ -291,7 +291,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Pico dos Guerreiros do Sul
 **Facção:** Oficinas do Casco Dobrável
-**Via e sistema:** Controle de Ki Oculto / Artes do Bastão e Luta Livre (ki)
+**Via e sistema:** Freio de Rastro Vital / Jogo de Vara e Giro (ki)
 **Voz:** Tom educado e apressado de quem trouxe recado duro lá do norte e não quer depender de sorte.
 **Gesto:** Testa o fecho da bainha na cintura e confere as duas saídas do cais antes de conversar.
 **Objetivo:** Segurar os portos do sul contra sobras de guerras velhas antes que ganhem fôlego.
@@ -304,7 +304,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Montanha Paozu (Vales Verdes)
 **Facção:** Escola da Tartaruga
-**Via e sistema:** Artes do Bastão e Luta Livre (ki)
+**Via e sistema:** Jogo de Vara e Giro (ki)
 **Voz:** Fala rápida e firme de dona de casa que bota estudo, panela quente e horário acima de qualquer briga.
 **Gesto:** Põe as mãos no avental e aponta com a colher de pau para a hora da janta.
 **Objetivo:** Criar os filhos com paz no prato e livro aberto, longe da bagunça de porto.
@@ -317,7 +317,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Ilha Kame do Coqueiro
 **Facção:** Corsários da Areia Quente
-**Via e sistema:** Controle de Ki Oculto (ki)
+**Via e sistema:** Freio de Rastro Vital (ki)
 **Voz:** Dupla oposta: um bicho fiel de piado manso ao lado de um resmungão covarde de humor seco.
 **Gesto:** Enquanto o papagaio pousa baixo no poleiro de ombro, o guaxinim esconde um bolinho dentro da manga.
 **Objetivo:** Acompanhar os amigos antigos sem sobrar no meio de tiroteio feio.
@@ -330,7 +330,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Base de Muriti (Pilar Alto)
 **Facção:** Vigias do Telhado do Vento
-**Via e sistema:** Artes do Bastão e Luta Livre (ki)
+**Via e sistema:** Jogo de Vara e Giro (ki)
 **Voz:** Reclama de subir escada, mas saca o corte exato na hora em que todo mundo trava.
 **Gesto:** Mastiga charque seco apoiado no cutelo largo e solta um suspiro comprido.
 **Objetivo:** Encher a barriga, tirar soneca no posto alto e fugir de duelo bobo.
@@ -343,7 +343,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Base de Muriti (Pilar Alto)
 **Facção:** Vigias do Telhado do Vento
-**Via e sistema:** Controle de Ki Oculto (ki)
+**Via e sistema:** Freio de Rastro Vital (ki)
 **Voz:** Fala mansa e esperta de velho que testa a paciência do visitante antes de ajudar.
 **Gesto:** Ajeita os óculos de arame na ponta do focinho e remexe um bolso cheio de ervas amargas.
 **Objetivo:** Guardar as raízes raras de recuperação e só ensinar quem aguenta a subida inteira.
@@ -356,7 +356,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Arquipélago Namek Verde
 **Facção:** Vigias do Telhado do Vento
-**Via e sistema:** Estilo Namek de Vigor e Cura (ki)
+**Via e sistema:** Método do Estiramento Verde (ki)
 **Voz:** Voz calma e atenta de quem amadureceu cedo cuidando de ferido e de santuário alto.
 **Gesto:** Apoia as mãos no bornal de ervas secas enquanto escuta o vento dobrar as folhas.
 **Objetivo:** Proteger as receitas antigas de cura e a calma da sua ilha verde.
@@ -369,7 +369,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Torre do Vazio e do Templo Celeste
 **Facção:** Vigias do Telhado do Vento
-**Via e sistema:** Estilo Namek de Vigor e Cura (ki)
+**Via e sistema:** Método do Estiramento Verde (ki)
 **Voz:** Voz baixa e fatigada de guardião velho que vigia o horizonte sem desistir da gente lá embaixo.
 **Gesto:** Toca o sino de cobre gasto na cinta e observa a barra de nuvem fechar o mar.
 **Objetivo:** Manter o equilíbrio entre o alto da torre e os portos que vivem debaixo da chuva.
@@ -382,7 +382,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Ilha dos Androides de Ferro
 **Facção:** Oficinas do Casco Dobrável
-**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Via e sistema:** Forja de Lastro Pesado (ki)
 **Voz:** Seca, direta e prática; não perde tempo com ameaça e cobra acordo em moeda limpa.
 **Gesto:** Bota a mão no bolso da jaqueta de lona e espera o preço sair inteiro antes de piscar.
 **Objetivo:** Manter a casa tranquila com a família sem aceitar ordem de capitão nenhum.
@@ -395,7 +395,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Ilha dos Androides de Ferro
 **Facção:** Junta do Coqueiral Fundo
-**Via e sistema:** Controle de Ki Oculto (ki)
+**Via e sistema:** Freio de Rastro Vital (ki)
 **Voz:** Fala tranquila e meio irônica de guarda-costas do mato que tem pavio curto com caçador ilegal.
 **Gesto:** Bate de leve no cantil de ferro no cinto enquanto olha quem pisou fora da trilha.
 **Objetivo:** Deixar a mata da ilha livre de ladrão e longe dos boatos de taverna.
@@ -408,7 +408,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Ilha dos Androides de Ferro
 **Facção:** Sem bando
-**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Via e sistema:** Forja de Lastro Pesado (ki)
 **Voz:** Grave e mansa feito sino fundo, sempre reparando em ninho, chuva e planta nova.
 **Gesto:** Abre a mão enorme devagar com umas sementes de girassol na palma pra chamar ave perto.
 **Objetivo:** Defender a paz da floresta e só erguer o braço quando não há outro jeito.
@@ -421,7 +421,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Vale dos Imperadores de Ki
 **Facção:** Frota do Dízimo Branco
-**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Via e sistema:** Forja de Lastro Pesado (ki)
 **Voz:** Educado até o osso e podre de soberba; agradece devagar enquanto manda queimar o cais.
 **Gesto:** Alisa um botão de prata da casaca com a luva cinza sem levantar a voz.
 **Objetivo:** Dobrar cada porto do leste de volta ao tributo da própria armada.
@@ -434,7 +434,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Atol da Arena Fechada
 **Facção:** Sem bando
-**Via e sistema:** Escola Kame de Ondas / Estilo Namek de Vigor e Cura (ki)
+**Via e sistema:** Palma de Onda Direta / Método do Estiramento Verde (ki)
 **Voz:** Fala empolada e segura de ator de palco, doido para exibir a própria força na frente de plateia.
 **Gesto:** Bate as palmas enfaixadas de bronze devagar no meio do tablado vazio e abre um sorriso largo.
 **Objetivo:** Provar que foi montado sem defeito derrubando os melhores nomes num único ringue.
@@ -447,7 +447,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Arena do Torneio Mundial
 **Facção:** Sem bando
-**Via e sistema:** Estilo Namek de Vigor e Cura (ki)
+**Via e sistema:** Método do Estiramento Verde (ki)
 **Voz:** Riso bobo e fofo que vira berraria num segundo se alguém bate em amigo ou toma rapadura.
 **Gesto:** Balança a cabeça gordinha rindo enquanto esconde um pedaço de pão doce no bolso do macacão.
 **Objetivo:** Comer doce de feira em paz e brincar na praça perto de quem trata ele bem.
@@ -460,7 +460,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Pico dos Guerreiros do Sul
 **Facção:** Clãs Guerreiros das Encostas do Leste
-**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Via e sistema:** Forja de Lastro Pesado (ki)
 **Voz:** Grita rouco e ri da cara de quem pesa menos, confiando demais no tamanho do próprio punho.
 **Gesto:** Puxa o cinturão de fivela pesada e avança pesado feito barca fora de rumo.
 **Objetivo:** Derrubar o primeiro que aparecer para ganhar moral com os chefões da serra.
@@ -473,7 +473,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Pico dos Guerreiros do Sul
 **Facção:** Clãs Guerreiros das Encostas do Leste
-**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Via e sistema:** Forja de Lastro Pesado (ki)
 **Voz:** Zomba de boca torta antes de pisar no tablado, tentando ganhar a briga só no grito.
 **Gesto:** Saca uma luneta curta de bolso para medir a postura do bando antes de falar alto.
 **Objetivo:** Puxar braço forte para sobreviver às rixas sangrentas da encosta leste.
@@ -486,7 +486,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Pico dos Guerreiros do Sul
 **Facção:** Clãs Guerreiros das Encostas do Leste
-**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Via e sistema:** Forja de Lastro Pesado (ki)
 **Voz:** Frases curtas e grossas de quem carregou pedra demais e cansou de engolir ordem de capitão covarde.
 **Gesto:** Dobra o bracelete de corda no pulso esquerdo até estalar antes de cuspir no cascalho e olhar o horizonte.
 **Objetivo:** Arrancar o próprio bando das encostas do alcance da frota antes que não sobre pedra sobre pedra.
@@ -499,7 +499,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Montanha Paozu (Vales Verdes)
 **Facção:** Escola da Tartaruga
-**Via e sistema:** Escola Kame de Ondas (ki)
+**Via e sistema:** Palma de Onda Direta (ki)
 **Voz:** Fala ligeira e risonha de menino que troca treino sério por corrida de bote no riacho sem pensar duas vezes.
 **Gesto:** Ajeita o suspensório de couro caído no ombro e balança os pés no cais antes de sair correndo.
 **Objetivo:** Acompanhar o irmão pelas ilhas vizinhas e aprender a segurar o fôlego no ar sem cair na copa das árvores.
@@ -512,7 +512,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Cratera do Punho do Céu
 **Facção:** Sem bando
-**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Via e sistema:** Forja de Lastro Pesado (ki)
 **Voz:** Fala mansa e devagar quando a praia tá quieta; só vira berro de tempestade quando sente cheiro de emboscada.
 **Gesto:** Enrola os dedos enormes na barra do colete de lã e desvia o olho para o barranco quando alguém sobe a voz.
 **Objetivo:** Achar um canto de pedra e vento onde ninguém venha puxar corda nem cobrar briga de graça.
@@ -584,8 +584,8 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 `mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · papel: original · ilha: Porto do Sino Dourado · coleção: KI_PERSONAGENS`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Porto do Sino Dourado
-**Facção:** Escola da Garça
-**Via e sistema:** Escola Garça do Ar (ki)
+**Facção:** Mira Seca
+**Via e sistema:** Prática do Pouso Alto (ki)
 **Voz:** Toca o sino dourado ao nascer do sol e cobra postura reta sem exceção.
 **Aparência:** Homem magro de pele oliva, cabeça raspada, sobrancelhas grossas sérias, túnica verde-escura limpa com faixa preta e bastão curto apoiado junto a degraus largos de pedra clara.
 **Fonte:** adaptacao/ilhas-templo-ki
@@ -605,7 +605,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Montanha Paozu (Vales Verdes)
 **Facção:** Sem bando
-**Via e sistema:** Artes do Bastão e Luta Livre (ki)
+**Via e sistema:** Jogo de Vara e Giro (ki)
 **Voz:** Conhece cada trilha verde e sabe evitar ninho de dinossauro sem disparar golpe.
 **Aparência:** Homem alto de pele bronzeada, barba escura curta, colete de couro marrom sobre camisa clara e olhar atento, apoiando bastão simples no ombro junto a riacho limpo na mata.
 **Fonte:** adaptacao/ilhas-templo-ki
@@ -615,7 +615,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Ilhota do Casco de Tartaruga
 **Facção:** Escola da Tartaruga
-**Via e sistema:** Escola Kame de Ondas (ki)
+**Via e sistema:** Palma de Onda Direta (ki)
 **Voz:** Corre na praia de casco nas costas rindo mesmo quando o fôlego acaba cedo.
 **Aparência:** Jovem atlética de pele retinta, cabelos crespos curtos em duas maria-chiquinhas, quimono laranja simples com faixa azul escura e sorriso cansado sob sol aberto da praia clara.
 **Fonte:** adaptacao/ilhas-templo-ki
@@ -655,7 +655,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Ilha dos Androides de Ferro
 **Facção:** Sem bando
-**Via e sistema:** Controle de Ki Oculto (ki)
+**Via e sistema:** Freio de Rastro Vital (ki)
 **Voz:** Vigia as trilhas da reserva espantando caçadores de bicho raro com um olhar seco.
 **Aparência:** Mulher forte de pele clara, cabelos castanho-avermelhados em trança longa, camisa verde-oliva prática com cinturão de ferramentas e botas altas de trilha diante de mata fechada úmida.
 **Fonte:** adaptacao/ilhas-templo-ki
@@ -685,7 +685,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Arquipélago Namek Verde
 **Facção:** Junta do Coqueiral Fundo
-**Via e sistema:** Estilo Namek de Vigor e Cura (ki)
+**Via e sistema:** Método do Estiramento Verde (ki)
 **Voz:** Cava covas fundas para brotos novos cantando baixo para agradecer a água limpa.
 **Aparência:** Figura alta calma de pele verde clara, antenas finas curvas, túnica branca simples sem enfeites e pá leve de madeira apoiada no chão junto a lagoa cristalina.
 **Fonte:** adaptacao/ilhas-templo-ki
@@ -695,7 +695,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Arquipélago Namek Verde
 **Facção:** Junta do Coqueiral Fundo
-**Via e sistema:** Estilo Namek de Vigor e Cura (ki)
+**Via e sistema:** Método do Estiramento Verde (ki)
 **Voz:** Mistura resinas suaves para acalmar febres depois de tormentas pesadas no recife.
 **Aparência:** Ancião sereno de pele verde enrugada, pequenas antenas finas na testa, capa clara leve sobre ombros estreitos e mãos longas segurando vaso branco simples diante de árvore jovem.
 **Fonte:** adaptacao/ilhas-templo-ki
@@ -705,7 +705,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Atol da Arena Fechada
 **Facção:** Sem bando
-**Via e sistema:** Controle de Ki Oculto (ki)
+**Via e sistema:** Freio de Rastro Vital (ki)
 **Voz:** Checa as boias e rachaduras antigas antes que barcos leves encostem perto demais.
 **Aparência:** Homem forte de pele retinta, cabeça raspada brilhante, colete azul escuro sobre camiseta clara e binóculo preso ao pescoço junto a paredão cinzento rachado sob céu claro.
 **Fonte:** adaptacao/ilhas-templo-ki
@@ -715,7 +715,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Sala do Tempo Branco
 **Facção:** Vigias do Telhado do Vento
-**Via e sistema:** Escola Garça do Ar (ki)
+**Via e sistema:** Prática do Pouso Alto (ki)
 **Voz:** Avisa cada visitante para amarrar corda na entrada antes da neblina branca fechar.
 **Aparência:** Mulher serena de pele clara, cabelos pretos em coque liso, túnica branca longa com faixa dourada discreta e rolo fino de corda em mãos sobre laje clara.
 **Fonte:** adaptacao/ilhas-templo-ki
@@ -725,7 +725,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Mirante das Pedras Flutuantes
 **Facção:** Patrulha da Nuvem Dourada
-**Via e sistema:** Controle de Ki Oculto (ki)
+**Via e sistema:** Freio de Rastro Vital (ki)
 **Voz:** Mede vento seco acima das chuvas e conhece cada corrente até o templo alto.
 **Aparência:** Homem magro de pele bronzeada, barba branca rala, turbante claro simples sobre túnica bege larga e bastão liso apoiado diante de nuvens brancas baixas e horizonte limpo.
 **Fonte:** adaptacao/ilhas-templo-ki
@@ -765,7 +765,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Pico dos Guerreiros do Sul
 **Facção:** Clãs Guerreiros das Encostas do Leste
-**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Via e sistema:** Forja de Lastro Pesado (ki)
 **Voz:** Alerta barcos lentos sobre duelos nas falésias mas nunca nega desafio limpo.
 **Aparência:** Homem alto musculoso de pele bronzeada, cabelos pretos curtos espetados, armadura leve escura de ombro aberto com faixa vermelha e luvas gastas diante de rocha avermelhada.
 **Fonte:** adaptacao/ilhas-templo-ki
@@ -775,7 +775,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Cratera do Punho do Céu
 **Facção:** Sem bando
-**Via e sistema:** Treino de Carga e Gravidade (ki)
+**Via e sistema:** Forja de Lastro Pesado (ki)
 **Voz:** Fugiu da frota fria e vive agora consertando botes longe das grandes bandeiras.
 **Aparência:** Homem forte de pele oliva, cicatriz fina sobre sobrancelha, cabelo escuro comprido preso atrás e camisa cinza simples gasta apoiado junto a bote e rocha avermelhada.
 **Fonte:** adaptacao/ilhas-templo-ki
@@ -785,7 +785,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Vale dos Imperadores de Ki
 **Facção:** Patrulha da Nuvem Dourada
-**Via e sistema:** Controle de Ki Oculto (ki)
+**Via e sistema:** Freio de Rastro Vital (ki)
 **Voz:** Rastreia sobras de tropa renegada ocultando o próprio rastro entre crateras secas.
 **Aparência:** Mulher atlética de pele parda, cabelos pretos curtos sob lenço areia, capa leve marrom e cantil grosso preso ao cinto diante de céu claro seco sobre crateras.
 **Fonte:** adaptacao/ilhas-templo-ki
@@ -795,7 +795,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Vale dos Imperadores de Ki
 **Facção:** Sem bando
-**Via e sistema:** Escola Garça do Ar (ki)
+**Via e sistema:** Prática do Pouso Alto (ki)
 **Voz:** Manda cobrir o rosto antes do vento trazer poeira faiscante sobre o abrigo.
 **Aparência:** Homem maduro de pele curtida pelo sol, bigode grosso escuro, casaco reforçado cáqui com gola alta e pano cinza no pescoço junto a paredão seco poeirento.
 **Fonte:** adaptacao/ilhas-templo-ki

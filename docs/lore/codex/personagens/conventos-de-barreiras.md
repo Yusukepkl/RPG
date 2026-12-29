@@ -338,7 +338,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Mosteiro do Véu Branco)
 **Ilha:** Mosteiro do Véu Branco
 **Facção:** Mosteiro Costeiro de Tókio
-**Classe e poder:** Especialista/Controle · Fala Amaldiçoada
+**Classe e poder:** Especialista/Controle · Ordem de Garganta Fechada
 **Aparência:** Rapaz baixo e robusto de pele bronzeada, cabelo castanho-escuro cacheado curto e olhos castanhos vivos, usando uma máscara de pano azul-marinho lisa amarrada atrás da cabeça sobre camisa larga de pescador e cordão fino com apito de madeira no pescoço, encostado num muro de sal seco.
 **Voz:** Fala apenas com termos soltos de cabo, vento e maré para não disparar a própria voz por acidente.
 **Gesto:** Dá dois toques leves no apito de madeira e assente com o queixo.
@@ -530,7 +530,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Mosteiro do Véu Branco)
 **Ilha:** Mosteiro do Véu Branco
 **Facção:** Mosteiro Costeiro de Tókio
-**Classe e poder:** Médico/Suporte · Cura Reversa
+**Classe e poder:** Médico/Suporte · Inversão de Pulso e Sutura
 **Aparência:** Mulher robusta de meia-idade, pele morena queimada de sol, cabelo preto curto com alguns fios brancos e óculos de leitura pendurados por cordão no pescoço. Veste avental de lona crua manchado de iodo sobre blusa verde-oliva de mangas dobradas, anotando num bloco perto de prateleiras de ervas secas e jarros de vinagre.
 **Voz:** Seca, bem-humorada na azedume e sem paciência pra choro; fala rápido enquanto dá ponto.
 **Gesto:** Empurra os óculos pro peito e aponta o banco de madeira sem levantar a cabeça.

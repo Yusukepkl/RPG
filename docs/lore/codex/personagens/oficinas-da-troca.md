@@ -310,7 +310,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Fortaleza de Briggs
 **Facção:** Guarnição da Encosta Dura
-**Via e sistema:** Alquimia de Terra e Aço (alquimia)
+**Via e sistema:** Moldagem de Pedra e Verga (alquimia)
 **Voz:** Frases secas de quem testa marinheiro novo pela forma como segura o remo no vento gelado.
 **Gesto:** Bate o cabo do machado curto na bota suja de neve e encara quem fala mole sem desviar.
 **Objetivo:** Segurar a muralha do norte inteira e deixar bem longe qualquer intriga de salão seco da capital.
@@ -323,7 +323,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Cais de Xing (Oriente)
 **Facção:** Casa da Seda do Leste
-**Via e sistema:** Alcahestria das Correntes do Solo (alquimia)
+**Via e sistema:** Traço de Terra e Alívio (alquimia)
 **Voz:** Mistura riso folgado de quem pede mais um prato com faro ligeiro de herdeiro que já contou todas as facas da sala.
 **Gesto:** Limpa os dedos na ponta do gibão verde-água e pisca em cumprimento antes de mudar de lado da mesa.
 **Objetivo:** Voltar ao oriente com acordo firme e gente aliada que dê respiro pros clãs pequenos.
@@ -336,7 +336,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Cais de Xing (Oriente)
 **Facção:** Casa da Seda do Leste
-**Via e sistema:** Prótese de Catraca e Latão e Engenharia de Latão (alquimia)
+**Via e sistema:** Ajuste de Mola e Encaixe (alquimia)
 **Voz:** Poucas sílabas duras de guarda que mede a sala inteira antes de deixar o herdeiro puxar a cadeira.
 **Gesto:** Ajeita a braçadeira de latão no antebraço esquerdo e desliza o lenço azul-petróleo até o nariz.
 **Objetivo:** Levar o senhor de volta ao cais de casa vivo, inteiro e sem dever favor pra pirata de fora.
@@ -349,7 +349,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Cais de Xing (Oriente)
 **Facção:** Casa da Seda do Leste
-**Via e sistema:** Alcahestria das Correntes do Solo (alquimia)
+**Via e sistema:** Traço de Terra e Alívio (alquimia)
 **Voz:** Tom alegre e teimoso de menina que sonha alto, mas conhece remédio de erva e caminho de beira-mar melhor que muito marmanjo.
 **Gesto:** Prende a franja com a presilha de osso enquanto dá um pedacinho de fruta seca pro macaco-de-bolso no ombro.
 **Objetivo:** Garantir comida, navio próprio e respeito pro clã pequeno lá do oriente sem precisar derrubar muro nenhum.
@@ -362,7 +362,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório de East City
 **Facção:** Central (Cais do Comando)
-**Via e sistema:** Síntese e Estudos de Quimera (alquimia)
+**Via e sistema:** Enxerto de Carne Proibido (alquimia)
 **Voz:** Educado demais, voz baixa e úmida de quem sempre acha uma desculpa comprida pra não olhar de frente.
 **Gesto:** Enrosca o cordão da lupa de relojoeiro no dedo sujo de tinta verde enquanto arruma os papéis com pressa.
 **Objetivo:** Segurar a patente e a casa de alvenaria limpa custe o que custar a quem dorme sob o mesmo teto.
@@ -375,7 +375,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório Cinco do Subsolo
 **Facção:** Central (Cais do Comando)
-**Via e sistema:** Alquimia de Desmonte Rápido (alquimia)
+**Via e sistema:** Quebra de Emenda Curta (alquimia)
 **Voz:** Cortesia limpa de corretor de seguros falando de explosão como se comentasse o preço da laranja.
 **Gesto:** Abotoa devagar as luvas de pelica vinho e alinha o punho do sobretudo antes de dar o primeiro passo no corredor.
 **Objetivo:** Testar até onde vai a fibra de quem enche a boca pra falar de honra quando o chão começa a ceder.
@@ -388,7 +388,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Túneis do Círculo Nacional
 **Facção:** Roda do Vidro Quebrado
-**Via e sistema:** Síntese e Estudos de Quimera (alquimia)
+**Via e sistema:** Enxerto de Carne Proibido (alquimia)
 **Voz:** Riso azedo e piada fora de hora de quem finge não se importar com quem tem casa e bando de verdade.
 **Gesto:** Dobra a ponta do lenço xadrez no dedo e apoia o ombro torto no batente esperando alguém perder a paciência.
 **Objetivo:** Plantar intriga entre trapiches vizinhos para manter o plano do subsolo girando sem atraso.
@@ -401,7 +401,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório Cinco do Subsolo
 **Facção:** Roda do Vidro Quebrado
-**Via e sistema:** Alquimia de Desmonte Rápido (alquimia)
+**Via e sistema:** Quebra de Emenda Curta (alquimia)
 **Voz:** Voz macia e curta de cobradora que nunca precisa repetir o preço duas vezes pra fechar a conversa.
 **Gesto:** Passa o dedo pelo cinto fino de latão sem levantar o queixo e devolve o silêncio até o outro se entregar.
 **Objetivo:** Cumprir os recados quietos do subsolo e apagar qualquer rastro que suba até a rua de cima.
@@ -414,7 +414,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Túneis do Círculo Nacional
 **Facção:** Roda do Vidro Quebrado
-**Via e sistema:** Síntese e Estudos de Quimera (alquimia)
+**Via e sistema:** Enxerto de Carne Proibido (alquimia)
 **Voz:** Fala mole e satisfeita de menino grande que mede qualquer conversa pelo cheiro da panela próxima.
 **Gesto:** Bate a caneca de folha no quadril esperando sinal e lambe uma migalha do bigode antes de rir.
 **Objetivo:** Andar junto dos colegas dos túneis e nunca ficar longe de uma caldeirada cheia.
@@ -427,7 +427,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Túneis do Círculo Nacional
 **Facção:** Roda do Vidro Quebrado
-**Via e sistema:** Alquimia de Terra e Aço (alquimia)
+**Via e sistema:** Moldagem de Pedra e Verga (alquimia)
 **Voz:** Resmungo grosso e cansado de carregador de cais reclamando que até piscar dá trabalho demais.
 **Gesto:** Escora a marreta de cunha no vão do tijolo e solta um bocejo longo antes de arrastar os pés.
 **Objetivo:** Acabar logo a escavação do porão pra finalmente deitar em paz no escuro fresco.
@@ -440,7 +440,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Central (Cais do Comando)
 **Facção:** Roda do Vidro Quebrado
-**Via e sistema:** Alquimia de Desmonte Rápido (alquimia)
+**Via e sistema:** Quebra de Emenda Curta (alquimia)
 **Voz:** Voz mansa e educada de menino de colégio que responde pergunta difícil rápido demais, sem piscar.
 **Gesto:** Gira a aba do boné de pano marinho no colo enquanto acompanha cada passo dos adultos pela sala.
 **Objetivo:** Seguir como o menino quieto da capital e ouvir quem fala demais fora de hora.
@@ -453,7 +453,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Portão da Verdade do Abismo
 **Facção:** Roda do Vidro Quebrado
-**Via e sistema:** Alquimia de Terra e Aço (alquimia)
+**Via e sistema:** Moldagem de Pedra e Verga (alquimia)
 **Voz:** Fala seca e baixa de quem se acha dono do próprio mar, mas fecha a cara quando lembram que também respira ar comum.
 **Gesto:** Passa o dedo lento pela pedra lisa da poltrona enquanto deixa quem entrou esperar de pé sem cadeira.
 **Objetivo:** Romper a última trava do pacto de troca mesmo que o porto inteiro abaixo vire cinza e entulho.
@@ -466,7 +466,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Ishval (Ruínas Secas)
 **Facção:** Povo da Pedra Queimada
-**Via e sistema:** Alcahestria das Correntes do Solo (alquimia)
+**Via e sistema:** Traço de Terra e Alívio (alquimia)
 **Voz:** Voz mansa e carregada de culpa de médico cansado que prefere costurar ferida em silêncio a dar desculpa.
 **Gesto:** Enrola a atadura seca na mão antes de checar a febre do doente sem cobrar moeda.
 **Objetivo:** Gastar o resto do ofício só remendando família das ruínas e pagando a conta de anos ruins.
@@ -492,7 +492,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Central (Cais do Comando)
 **Facção:** Nau do Comando Central
-**Via e sistema:** Prótese de Catraca e Latão e Engenharia de Latão (alquimia)
+**Via e sistema:** Ajuste de Mola e Encaixe (alquimia)
 **Voz:** Resmungo bem-humorado de imediato cansado de assinar guia, mas que não arreda o pé quando a corda estoura.
 **Gesto:** Bate o cachimbo apagado na palma da mão e abre espaço no caixote pro visitante sentar.
 **Objetivo:** Dar cobertura pros velhos companheiros do comando e tocar uma venda limpa perto da doca.
@@ -505,7 +505,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Central (Cais do Comando)
 **Facção:** Quartel do Cais de Ferro
-**Via e sistema:** Alquimia de Terra e Aço (alquimia)
+**Via e sistema:** Moldagem de Pedra e Verga (alquimia)
 **Voz:** Fala quieta e certinha de quem guarda cada horário de barca e cada carga errada na ponta da língua.
 **Gesto:** Passa a unha no canto da prancheta de ferro presa no pulso antes de confirmar um nome.
 **Objetivo:** Manter os livros verdadeiros a salvo pra impedir que conversa mentirosa volte a mandar no cais.
@@ -518,7 +518,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Central (Cais do Comando)
 **Facção:** Quartel do Cais de Ferro
-**Via e sistema:** Prótese de Catraca e Latão e Engenharia de Latão (alquimia)
+**Via e sistema:** Ajuste de Mola e Encaixe (alquimia)
 **Voz:** Tom reto e honesto de oficial que já recusou papel sujo e não baixa a vista pra patente nenhuma.
 **Gesto:** Ajeita o botão dourado da manga e cruza o olhar direto antes de soltar a resposta curta.
 **Objetivo:** Trabalhar direito na linha de frente pra gente da doca voltar a confiar num uniforme.
@@ -531,7 +531,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Resemble (Vila do Ferro)
 **Facção:** Vilas e Campos de Resemble
-**Via e sistema:** Alquimia de Terra e Aço (alquimia)
+**Via e sistema:** Moldagem de Pedra e Verga (alquimia)
 **Voz:** Fala pouca, grave e mansa; resolve quase toda discussão só encostando o ombro largo no balcão.
 **Gesto:** Apoia dois sacos de sal nos braços como se fossem travesseiro e acena devagar com o queixo.
 **Objetivo:** Segurar o movimento da vila e ficar bem longe da gritaria da capital, junto de quem ama.
@@ -554,7 +554,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Rush Valley (Oficinas)
 **Facção:** Banca da Junta de Bronze
-**Via e sistema:** Prótese de Catraca e Latão e Engenharia de Latão (alquimia)
+**Via e sistema:** Ajuste de Mola e Encaixe (alquimia)
 **Voz:** Aperta parafusos finos com ouvido treinado ouvindo qualquer folga no latão.
 **Aparência:** Rapaz robusto de pele parda, cabelos escuros curtos com bandana azul na testa, macacão manchado de graxa e chave inglesa brilhante junto a bancada metálica.
 **Fonte:** adaptacao/oficinas-da-troca
@@ -584,7 +584,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Rush Valley (Oficinas)
 **Facção:** Banca da Junta de Bronze
-**Via e sistema:** Prótese de Catraca e Latão e Engenharia de Latão (alquimia)
+**Via e sistema:** Ajuste de Mola e Encaixe (alquimia)
 **Voz:** Anota medidas de mola num caderno oleado rindo das apostas da feira.
 **Aparência:** Jovem esperta de pele retinta, tranças curtas presas por fita laranja, óculos de solda apoiados na testa e cronômetro simples em mãos sobre mesa cheia de peças.
 **Fonte:** adaptacao/oficinas-da-troca
@@ -624,7 +624,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório de East City
 **Facção:** Quartel do Cais de Ferro
-**Via e sistema:** Alquimia de Terra e Aço (alquimia)
+**Via e sistema:** Moldagem de Pedra e Verga (alquimia)
 **Voz:** Cataloga livros antigos em silêncio separando o que é útil do que deve ficar trancado.
 **Aparência:** Mulher calma de pele parda, cabelos pretos lisos na altura do queixo, casaco bege sobre blusa escura e caderno fechado diante de estantes altas.
 **Fonte:** adaptacao/oficinas-da-troca
@@ -654,7 +654,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Ilha de Yock (Campo de Treino)
 **Facção:** Sem bando
-**Via e sistema:** Alquimia de Terra e Aço (alquimia)
+**Via e sistema:** Moldagem de Pedra e Verga (alquimia)
 **Voz:** Mostra a aprendizes teimosos como acender fogo seco mesmo com vento úmido.
 **Aparência:** Homem magro de pele curtida, barba rala castanha, jaqueta verde simples com bolsos e pedras lisas de riacho junto a fogueira baixa.
 **Fonte:** adaptacao/oficinas-da-troca
@@ -674,7 +674,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Ishval (Ruínas Secas)
 **Facção:** Povo da Pedra Queimada
-**Via e sistema:** Alquimia de Terra e Aço (alquimia)
+**Via e sistema:** Moldagem de Pedra e Verga (alquimia)
 **Voz:** Ergue paredes firmes ao lado de vizinhos usando mais calma que giz azul.
 **Aparência:** Homem alto de pele bronzeada, cabelo grisalho curto, túnica clara larga contra pó seco e colher de pedreiro junto a poço antigo de pedra.
 **Fonte:** adaptacao/oficinas-da-troca
@@ -714,7 +714,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Cais de Xing (Oriente)
 **Facção:** Casa da Seda do Leste
-**Via e sistema:** Alcahestria das Correntes do Solo (alquimia)
+**Via e sistema:** Traço de Terra e Alívio (alquimia)
 **Voz:** Coloca agulhas leves e papéis riscados sem pressa para acalmar febres difíceis.
 **Aparência:** Mulher graciosa de pele clara, cabelos pretos presos em coque com fita dourada, túnica leve azul clara e pequeno estojo de papel dobrado.
 **Fonte:** adaptacao/oficinas-da-troca
@@ -734,7 +734,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Mina do Vapor Vermelho
 **Facção:** Guarnição da Encosta Dura
-**Via e sistema:** Prótese de Catraca e Latão e Engenharia de Latão (alquimia)
+**Via e sistema:** Ajuste de Mola e Encaixe (alquimia)
 **Voz:** Ouve chiado de válvula torta no meio do barulho e para o turno sem hesitar.
 **Aparência:** Homem largo de pele rosada pelo frio, barba castanha fechada, casaco cinza grosso com luvas pesadas e chave metálica junto a tubo quente.
 **Fonte:** adaptacao/oficinas-da-troca
@@ -744,7 +744,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Túneis do Círculo Nacional
 **Facção:** Patrulha do Norte de Briggs
-**Via e sistema:** Alquimia de Terra e Aço (alquimia)
+**Via e sistema:** Moldagem de Pedra e Verga (alquimia)
 **Voz:** Escora vigas com precisão fria sabendo quanto peso aguenta antes do gelo abrir.
 **Aparência:** Mulher firme de pele clara, cabelos castanhos curtos sob gorro escuro, jaqueta grossa acolchoada e lanterna firme em galeria úmida.
 **Fonte:** adaptacao/oficinas-da-troca
@@ -784,7 +784,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório Cinco do Subsolo
 **Facção:** Quartel do Cais de Ferro
-**Via e sistema:** Alquimia de Desmonte Rápido (alquimia)
+**Via e sistema:** Quebra de Emenda Curta (alquimia)
 **Voz:** Testa o chão com vara comprida antes de qualquer passo dentro do subsolo escuro.
 **Aparência:** Mulher ágil de pele retinta, cabelos crespos curtos, uniforme azul escuro reforçado com botas altas e lanterna baixa diante de porta metálica.
 **Fonte:** adaptacao/oficinas-da-troca
@@ -794,7 +794,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório Cinco do Subsolo
 **Facção:** Quartel do Cais de Ferro
-**Via e sistema:** Alquimia de Terra e Aço (alquimia)
+**Via e sistema:** Moldagem de Pedra e Verga (alquimia)
 **Voz:** Verifica fechos antigos anotando cada marca estranha em dois cadernos diferentes.
 **Aparência:** Homem alto de pele clara, cabelos escuros curtos bem alinhados, sobretudo azul sobre uniforme formal e luvas claras em corredor frio.
 **Fonte:** adaptacao/oficinas-da-troca
@@ -804,7 +804,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Recife da Troca Proibida
 **Facção:** Sem bando
-**Via e sistema:** Alcahestria das Correntes do Solo (alquimia)
+**Via e sistema:** Traço de Terra e Alívio (alquimia)
 **Voz:** Sabe onde as ondas escondem pedras avermelhadas e recusa levar gananciosos.
 **Aparência:** Mulher experiente de pele parda, cabelos castanhos curtos com lenço escuro, capa impermeável cinza e remo firme diante de névoa salgada.
 **Fonte:** adaptacao/oficinas-da-troca
@@ -814,7 +814,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Ilha da Porta da Troca Quebrada
 **Facção:** Sem bando
-**Via e sistema:** Alquimia de Terra e Aço (alquimia)
+**Via e sistema:** Moldagem de Pedra e Verga (alquimia)
 **Voz:** Estuda estilhaços brancos sem forçar reação sabendo respeitar limite antigo.
 **Aparência:** Rapaz esguio de pele clara, óculos redondos de proteção, jaleco bege gasto com bolsos fundos e frasco vazio junto a arco partido.
 **Fonte:** adaptacao/oficinas-da-troca
@@ -824,7 +824,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Portão da Verdade do Abismo
 **Facção:** Casa da Seda do Leste
-**Via e sistema:** Alcahestria das Correntes do Solo (alquimia)
+**Via e sistema:** Traço de Terra e Alívio (alquimia)
 **Voz:** Lembra cada pesquisador ansioso de que nada ali aceita pagamento em moeda.
 **Aparência:** Mulher serena de pele clara, cabelos pretos longos presos atrás, túnica branca longa de viagem com faixa dourada diante de entrada clara.
 **Fonte:** adaptacao/oficinas-da-troca

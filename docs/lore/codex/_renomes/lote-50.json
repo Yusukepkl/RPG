@@ -1,0 +1,259 @@
+{
+  "lote": 50,
+  "nomes": {
+    "RUN-CAM-pantheon": {
+      "nome": "Beltrão Chão-Firme",
+      "trocar": [
+        "Atreus"
+      ],
+      "antigo": "Pantheon"
+    },
+    "RUN-CAM-poppy": {
+      "nome": "Quitéria Cabo-Longo",
+      "trocar": [],
+      "antigo": "Poppy"
+    },
+    "RUN-CAM-pyke": {
+      "nome": "Misael Cabo-Podre",
+      "trocar": [],
+      "antigo": "Pyke"
+    },
+    "RUN-CAM-qiyana": {
+      "nome": "Nairá Dez-Marcos",
+      "trocar": [],
+      "antigo": "Qiyana"
+    },
+    "RUN-CAM-quinn": {
+      "nome": "Berenice Gavião-Raso",
+      "trocar": [],
+      "antigo": "Quinn"
+    },
+    "RUN-CAM-rakan": {
+      "nome": "Cássio Ginga-Solta",
+      "trocar": [],
+      "antigo": "Rakan"
+    },
+    "RUN-CAM-rammus": {
+      "nome": "Casco-Mudo",
+      "trocar": [],
+      "antigo": "Rammus"
+    },
+    "RUN-CAM-reksai": {
+      "nome": "Serrilha-do-Baixio",
+      "trocar": [],
+      "antigo": "Rek'Sai"
+    },
+    "RUN-CAM-rell": {
+      "nome": "Raíssa Vergalhão",
+      "trocar": [],
+      "antigo": "Rell"
+    },
+    "RUN-CAM-renata-glasc": {
+      "nome": "Eulália Prates",
+      "trocar": [],
+      "antigo": "Renata Glasc"
+    },
+    "RUN-CAM-renekton": {
+      "nome": "Mandu Fossa-Seca",
+      "trocar": [],
+      "antigo": "Renekton"
+    },
+    "RUN-CAM-rengar": {
+      "nome": "Juvêncio Pata-Torta",
+      "trocar": [],
+      "antigo": "Rengar"
+    },
+    "RUN-CAM-riven": {
+      "nome": "Helena Aço-Roto",
+      "trocar": [],
+      "antigo": "Riven"
+    },
+    "RUN-CAM-rumble": {
+      "nome": "Neco Caldeira",
+      "trocar": [],
+      "antigo": "Rumble"
+    },
+    "RUN-CAM-ryze": {
+      "nome": "Benedito Tranca-Selo",
+      "trocar": [],
+      "antigo": "Ryze"
+    },
+    "RUN-CAM-samira": {
+      "nome": "Salma Paga-Dobro",
+      "trocar": [],
+      "antigo": "Samira"
+    },
+    "RUN-CAM-sejuani": {
+      "nome": "Sigrid Lombo-Duro",
+      "trocar": [],
+      "antigo": "Sejuani"
+    },
+    "RUN-CAM-senna": {
+      "nome": "Marilda Pedra-Clara",
+      "trocar": [],
+      "antigo": "Senna"
+    },
+    "RUN-CAM-seraphine": {
+      "nome": "Clarice Canta-Ponte",
+      "trocar": [],
+      "antigo": "Seraphine"
+    },
+    "RUN-CAM-sett": {
+      "nome": "Reginaldo Mão-de-Pilão",
+      "trocar": [],
+      "antigo": "Sett"
+    },
+    "RUN-CAM-shaco": {
+      "nome": "Mané-de-Mola",
+      "trocar": [],
+      "antigo": "Shaco"
+    },
+    "RUN-CAM-shen": {
+      "nome": "Haruki Fio-de-Cinza",
+      "trocar": [],
+      "antigo": "Shen"
+    },
+    "RUN-CAM-shyvana": {
+      "nome": "Elza Escama-Seca",
+      "trocar": [],
+      "antigo": "Shyvana"
+    },
+    "RUN-CAM-singed": {
+      "nome": "Galdino Rolha-Fria",
+      "trocar": [],
+      "antigo": "Singed"
+    },
+    "RUN-CAM-sion": {
+      "nome": "Euzébio Viga-Dura",
+      "trocar": [],
+      "antigo": "Sion"
+    },
+    "RUN-CAM-sivir": {
+      "nome": "Zenaide Conta-Certa",
+      "trocar": [],
+      "antigo": "Sivir"
+    },
+    "RUN-CAM-skarner": {
+      "nome": "Laje-Que-Ouve",
+      "trocar": [],
+      "antigo": "Skarner"
+    },
+    "RUN-CAM-smolder": {
+      "nome": "Tição-Miúdo",
+      "trocar": [],
+      "antigo": "Smolder"
+    },
+    "RUN-CAM-sona": {
+      "nome": "Amélia Corda-Mansa",
+      "trocar": [],
+      "antigo": "Sona"
+    },
+    "RUN-CAM-soraka": {
+      "nome": "Noêmia Pano-Limpo",
+      "trocar": [],
+      "antigo": "Soraka"
+    },
+    "RUN-CAM-swain": {
+      "nome": "Bráulio Três-Passos",
+      "trocar": [
+        "Jericho Swain"
+      ],
+      "antigo": "Swain"
+    },
+    "RUN-CAM-sylas": {
+      "nome": "Nicanor Elo-Solto",
+      "trocar": [],
+      "antigo": "Sylas"
+    },
+    "RUN-CAM-syndra": {
+      "nome": "Keiko Sem-Cerca",
+      "trocar": [],
+      "antigo": "Syndra"
+    },
+    "RUN-CAM-tahm-kench": {
+      "nome": "Compadre Papa-Dívida",
+      "trocar": [],
+      "antigo": "Tahm Kench"
+    },
+    "RUN-CAM-taliyah": {
+      "nome": "Jamila Trama-Pedra",
+      "trocar": [],
+      "antigo": "Taliyah"
+    },
+    "RUN-CAM-talon": {
+      "nome": "Fábio Risca-Telha",
+      "trocar": [],
+      "antigo": "Talon"
+    },
+    "RUN-CAM-taric": {
+      "nome": "Estêvão Flor-de-Rocha",
+      "trocar": [],
+      "antigo": "Taric"
+    },
+    "RUN-CAM-teemo": {
+      "nome": "Pipo Folha-Seca",
+      "trocar": [],
+      "antigo": "Teemo"
+    },
+    "RUN-CAM-thresh": {
+      "nome": "Isidoro Gancho-Velho",
+      "trocar": [],
+      "antigo": "Thresh"
+    },
+    "RUN-CAM-tristana": {
+      "nome": "Dora Estopim",
+      "trocar": [],
+      "antigo": "Tristana"
+    },
+    "RUN-CAM-trundle": {
+      "nome": "Gurgel Dente-Torto",
+      "trocar": [],
+      "antigo": "Trundle"
+    },
+    "RUN-CAM-tryndamere": {
+      "nome": "Ademar Braço-Duro",
+      "trocar": [],
+      "antigo": "Tryndamere"
+    },
+    "RUN-CAM-twisted-fate": {
+      "nome": "Silvino Três-de-Paus",
+      "trocar": [],
+      "antigo": "Twisted Fate"
+    },
+    "RUN-CAM-twitch": {
+      "nome": "Dindo Lata-Velha",
+      "trocar": [],
+      "antigo": "Twitch"
+    },
+    "RUN-CAM-udyr": {
+      "nome": "Amadeu Quatro-Fôlegos",
+      "trocar": [],
+      "antigo": "Udyr"
+    },
+    "RUN-CAM-urgot": {
+      "nome": "Onofre Seis-Garras",
+      "trocar": [],
+      "antigo": "Urgot"
+    },
+    "RUN-CAM-varus": {
+      "nome": "Noboru Corda-Dupla",
+      "trocar": [],
+      "antigo": "Varus"
+    },
+    "RUN-CAM-vayne": {
+      "nome": "Denise Prata-Curta",
+      "trocar": [],
+      "antigo": "Vayne"
+    },
+    "RUN-CAM-veigar": {
+      "nome": "Dudu Susto-Grande",
+      "trocar": [],
+      "antigo": "Veigar"
+    },
+    "RUN-CAM-velkoz": {
+      "nome": "Prumo-Que-Mede",
+      "trocar": [],
+      "antigo": "Vel'Koz"
+    }
+  }
+}

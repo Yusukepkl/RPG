@@ -80,7 +80,7 @@
 ## RUN-TRAD-runeterra — Runeterra (League of Legends)
 `cultura: Runeterra (League of Legends) · coleção: ISLAND_TRADITIONS`
 **flavor:** Arquipélagos de contraste extremo: pedra branca contra magia, oficinas a vapor e cais piratas sob o olhar distante das Ilhas do Céu e do Vazio.
-**Autoridade:** Conselhos locais por região (Trifarix em Noxus, Casas de Demacia, Clãs de Piltover, Quimibarões de Zaun, capitães em Águas de Sentina, Yun Tal em Ixtal).
+**Autoridade:** Conselhos locais por região (Trifarix em Noxus, Casas de Demacia, Clãs de Piltover, Cartel-da-Caldeira, capitães em Águas de Sentina, Yun Tal em Ixtal).
 **Economia:** Cristais Hextec, aço de petricita, runas, pesca de monstros marinhos e escolta naval.
 **Conflito:** A disputa entre reinos vizinhos e a pressão crescente da Névoa Negra e da Fenda do Vazio.
-**Onde vive:** Águas de Sentina (East Blue), Demacia/Piltover/Zaun (West Blue), Freljord (North Blue), Ixtal e costa sul de Shurima (South Blue), Ionia/Noxus/Shurima/Bandópolis/Ilhas das Sombras (Grand Line), Targon (Ilhas do Céu), Recife dos Marai (Ilha dos Homens-Peixe), Camavor e Portal do Vazio (Novo Mundo).
+**Onde vive:** Águas de Sentina (East Blue), Demacia/Piltover/Zaun (West Blue), Freljord (North Blue), Ixtal e costa sul de Shurima (South Blue), Ionia/Noxus/Shurima/Bandópolis/Ilhas das Sombras (Grand Line), Targon (Ilhas do Céu), Recife dos Marai (Ilha dos Homens-Peixe), Camavor e Cratera da Areia Roxa (Novo Mundo).

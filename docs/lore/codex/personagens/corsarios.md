@@ -702,7 +702,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Cultura e subcultura:** Corsários (One Piece) (Porto da Última Parada / Bases do East Blue)
 **Ilha:** Porto da Última Parada / Bases do East Blue
 **Facção:** Forte Central da Armada (destacamento livre)
-**Classe e poder:** Combatente/Estrategista · Haki + Rokushiki
+**Classe e poder:** Combatente/Estrategista · Haki + Doutrina do Fôlego Naval
 **Aparência:** Jovem de porte médio e pele negra, cabelo crespo aparado bem baixo, rosto aberto e sobrancelhas atentas. Veste camisa branca de trabalho naval de manga dobrada, calça escura e boné simples de lona azul enfiado no cinto, segurando um caderno de ronda num píer ensolarado logo cedo.
 **Voz:** Franco, apressado e valente; pergunta sempre pelos moradores antes do resto.
 **Gesto:** Fecha o caderno contra o peito e endireita os ombros antes de responder.

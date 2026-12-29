@@ -12,7 +12,7 @@ Lista de conferência gerada a partir das fontes oficiais em português (`pt_BR`
 |---|---|---|
 | Subculturas | 14 | `culturas/runeterra/subculturas.md` |
 | Ilhas e locais principais | 74 | `ilhas/*.md` |
-| Portal do Vazio e contenção | 9 | `ilhas/outros-mares.md` |
+| Cratera da Areia Roxa e contenção | 9 | `ilhas/outros-mares.md` |
 | Monumentos das cartas (LoR) | 81 | `ilhas/*.md` |
 | Escolas e vias | 34 | `poderes/vias.md` |
 | Estágios por tradição | 12 | `poderes/estagios-por-cultura.md` |
@@ -48,186 +48,186 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-SUB-aguas-de-sentina` — **Águas de Sentina** (East Blue) · fonte: `universe/pt_BR/region/bilgewater`
 - `RUN-SUB-ixtal` — **Ixtal** (South Blue) · fonte: `universe/pt_BR/region/ixtal`
 - `RUN-SUB-bandopolis` — **Bandópolis** (Grand Line) · fonte: `universe/pt_BR/region/bandle-city`
-- `RUN-SUB-o-vazio` — **O Vazio** (Portal do Vazio) · fonte: `universe/pt_BR/region/void`
+- `RUN-SUB-o-vazio` — **O Vazio** (Cratera da Areia Roxa) · fonte: `universe/pt_BR/region/void`
 - `RUN-SUB-errantes-e-reinos-antigos` — **Errantes e Reinos Antigos** (Novo Mundo) · fonte: `universe/pt_BR/champions (unaffiliated)`
 
 ## Ilhas e locais principais (74)
-- `RUN-ILH-arquipelago-das-ilhas-da-serpente` — **Arquipélago das Ilhas da Serpente** (East Blue · C-B) · fonte: `universe/bilgewater`
-- `RUN-ILH-porto-de-aguas-de-sentina` — **Porto de Águas de Sentina** (East Blue · D-B) · fonte: `universe/bilgewater`
-- `RUN-ILH-baia-da-matanca` — **Baía da Matança** (East Blue · C) · fonte: `universe/bilgewater`
-- `RUN-ILH-docas-do-matadouro` — **Docas do Matadouro** (East Blue · D-C) · fonte: `universe/bilgewater`
-- `RUN-ILH-ilha-da-chama-azul-buhru` — **Ilha da Chama Azul (Buhru)** (East Blue · C-B) · fonte: `universe/bilgewater`
-- `RUN-ILH-baia-do-sussurro` — **Baía do Sussurro** (East Blue · E-D) · fonte: `lor/bilgewater`
-- `RUN-ILH-taverna-do-peixe-podre` — **Taverna do Peixe Podre** (East Blue · D) · fonte: `universe/bilgewater`
-- `RUN-ILH-cais-de-bandopolis-portal-oriental` — **Cais de Bandópolis (Portal Oriental)** (East Blue · D) · fonte: `adaptação marítima`
-- `RUN-ILH-plato-do-progresso-piltover` — **Platô do Progresso (Piltover)** (West Blue · C-B) · fonte: `universe/piltover`
-- `RUN-ILH-ponte-do-sol` — **Ponte do Sol** (West Blue · C) · fonte: `universe/piltover`
-- `RUN-ILH-academia-e-bairros-altos-de-piltover` — **Academia e Bairros Altos de Piltover** (West Blue · D-C) · fonte: `universe/piltover`
-- `RUN-ILH-fendas-baixas-de-zaun` — **Fendas Baixas de Zaun** (West Blue · D-B) · fonte: `universe/zaun`
-- `RUN-ILH-calcadao-do-sumidouro` — **Calçadão do Sumidouro** (West Blue · C) · fonte: `universe/zaun`
-- `RUN-ILH-galerias-quimtec` — **Galerias Quimtec** (West Blue · B) · fonte: `universe/zaun`
-- `RUN-ILH-grande-cidade-de-demacia` — **Grande Cidade de Demacia** (West Blue · C-B) · fonte: `universe/demacia`
-- `RUN-ILH-porto-de-prata` — **Porto de Prata** (West Blue · D-C) · fonte: `universe/demacia`
-- `RUN-ILH-alta-prata` — **Alta Prata** (West Blue · C) · fonte: `universe/demacia`
-- `RUN-ILH-fossbarrow` — **Fossbarrow** (West Blue · C) · fonte: `universe/demacia`
-- `RUN-ILH-bosques-de-petricita` — **Bosques de Petricita** (West Blue · C-B) · fonte: `universe/demacia`
-- `RUN-ILH-jardim-da-lembranca-santuario-da-luz` — **Jardim da Lembrança (Santuário da Luz)** (West Blue · B) · fonte: `universe/demacia`
+- `RUN-ILH-arquipelago-das-ilhas-da-serpente` — **Arquipélago dos Cascos Virados** (East Blue · C-B) · fonte: `universe/bilgewater`
+- `RUN-ILH-porto-de-aguas-de-sentina` — **Porto do Lastro Velho** (East Blue · D-B) · fonte: `universe/bilgewater`
+- `RUN-ILH-baia-da-matanca` — **Baía do Gancho Curvo** (East Blue · C) · fonte: `universe/bilgewater`
+- `RUN-ILH-docas-do-matadouro` — **Docas da Graxa Negra** (East Blue · D-C) · fonte: `universe/bilgewater`
+- `RUN-ILH-ilha-da-chama-azul-buhru` — **Ilha do Braseiro de Sal** (East Blue · C-B) · fonte: `universe/bilgewater`
+- `RUN-ILH-baia-do-sussurro` — **Baía da Areia Oca** (East Blue · E-D) · fonte: `lor/bilgewater`
+- `RUN-ILH-taverna-do-peixe-podre` — **Taverna do Bote Furado** (East Blue · D) · fonte: `universe/bilgewater`
+- `RUN-ILH-cais-de-bandopolis-portal-oriental` — **Cais das Estacas Azuis** (East Blue · D) · fonte: `adaptação marítima`
+- `RUN-ILH-plato-do-progresso-piltover` — **Terraços de Latão e Vidro** (West Blue · C-B) · fonte: `universe/piltover`
+- `RUN-ILH-ponte-do-sol` — **Ponte dos Arcos Rebitados** (West Blue · C) · fonte: `universe/piltover`
+- `RUN-ILH-academia-e-bairros-altos-de-piltover` — **Colégio das Cúpulas Claras** (West Blue · D-C) · fonte: `universe/piltover`
+- `RUN-ILH-fendas-baixas-de-zaun` — **Becos do Vapor Verde** (West Blue · D-B) · fonte: `universe/zaun`
+- `RUN-ILH-calcadao-do-sumidouro` — **Feira das Lonas Molhadas** (West Blue · C) · fonte: `universe/zaun`
+- `RUN-ILH-galerias-quimtec` — **Porões das Bombonas** (West Blue · B) · fonte: `universe/zaun`
+- `RUN-ILH-grande-cidade-de-demacia` — **Muralha do Trigo Branco** (West Blue · C-B) · fonte: `universe/demacia`
+- `RUN-ILH-porto-de-prata` — **Bacia da Vela Alva** (West Blue · D-C) · fonte: `universe/demacia`
+- `RUN-ILH-alta-prata` — **Vila dos Moinhos Azuis** (West Blue · C) · fonte: `universe/demacia`
+- `RUN-ILH-fossbarrow` — **Cerca dos Sinos de Beiral** (West Blue · C) · fonte: `universe/demacia`
+- `RUN-ILH-bosques-de-petricita` — **Mata das Árvores de Cal** (West Blue · C-B) · fonte: `universe/demacia`
+- `RUN-ILH-jardim-da-lembranca-santuario-da-luz` — **Pátio das Flores Brancas** (West Blue · B) · fonte: `universe/demacia`
 - `RUN-ILH-rakelstake` — **Rakelstake** (North Blue · C-B) · fonte: `universe/freljord`
-- `RUN-ILH-terras-avarosanas` — **Terras Avarosanas** (North Blue · C-B) · fonte: `universe/freljord`
-- `RUN-ILH-territorio-da-garra-do-inverno` — **Território da Garra do Inverno** (North Blue · B) · fonte: `universe/freljord`
-- `RUN-ILH-cidadela-da-guarda-gelida` — **Cidadela da Guarda Gélida** (North Blue · B-A) · fonte: `universe/freljord`
-- `RUN-ILH-abismo-dos-lamentos` — **Abismo dos Lamentos** (North Blue · B-A) · fonte: `universe/freljord`
-- `RUN-ILH-lareira-lar-de-ornn` — **Lareira-Lar de Ornn** (North Blue · B) · fonte: `universe/freljord`
-- `RUN-ILH-posto-naval-noxiano-de-freljord` — **Posto Naval Noxiano de Freljord** (North Blue · C) · fonte: `universe/noxus`
-- `RUN-ILH-arquipelago-dos-yetis` — **Arquipélago dos Yetis** (North Blue · B) · fonte: `lor/freljord`
-- `RUN-ILH-ixaocan-cidadela-de-ixtal` — **Ixaocan (Cidadela de Ixtal)** (South Blue · C-B) · fonte: `universe/ixtal`
-- `RUN-ILH-selvas-elementais-de-ixtal` — **Selvas Elementais de Ixtal** (South Blue · C-B) · fonte: `universe/ixtal`
-- `RUN-ILH-muralha-de-jade` — **Muralha de Jade** (South Blue · B) · fonte: `universe/ixtal`
-- `RUN-ILH-aldeia-de-kumungu` — **Aldeia de Kumungu** (South Blue · D-C) · fonte: `universe/ixtal`
-- `RUN-ILH-belzhun` — **Bel'Zhun** (South Blue · C-B) · fonte: `universe/shurima`
-- `RUN-ILH-nashramae` — **Nashramae** (South Blue · C) · fonte: `universe/shurima`
-- `RUN-ILH-portos-do-deserto-exterior` — **Portos do Deserto Exterior** (South Blue · D-C) · fonte: `universe/shurima`
-- `RUN-ILH-oasis-de-kalduga` — **Oásis de Kalduga** (South Blue · D) · fonte: `universe/shurima`
-- `RUN-ILH-placidium-de-navori` — **Placidium de Navori** (Grand Line · B-A) · fonte: `universe/ionia`
-- `RUN-ILH-mosteiro-de-hirana` — **Mosteiro de Hirana** (Grand Line · A) · fonte: `universe/ionia`
-- `RUN-ILH-templo-kinkou` — **Templo Kinkou** (Grand Line · A) · fonte: `universe/ionia`
-- `RUN-ILH-fortaleza-da-ordem-das-sombras` — **Fortaleza da Ordem das Sombras** (Grand Line · A-S) · fonte: `universe/ionia`
-- `RUN-ILH-porto-de-wehle` — **Porto de Weh'le** (Grand Line · B) · fonte: `universe/ionia`
-- `RUN-ILH-vila-de-wuju` — **Vila de Wuju** (Grand Line · B) · fonte: `universe/ionia`
-- `RUN-ILH-santuario-de-shojin` — **Santuário de Shojin** (Grand Line · A) · fonte: `universe/ionia`
-- `RUN-ILH-florestas-vastaya-de-ionia` — **Florestas Vastaya de Ionia** (Grand Line · B-A) · fonte: `universe/ionia`
-- `RUN-ILH-ilha-de-qaelin` — **Ilha de Qaelin** (Grand Line · B) · fonte: `universe/ionia`
-- `RUN-ILH-bastiao-imortal-noxus` — **Bastião Imortal (Noxus)** (Grand Line · A-S) · fonte: `universe/noxus`
+- `RUN-ILH-terras-avarosanas` — **Campos das Tendas Azuis** (North Blue · C-B) · fonte: `universe/freljord`
+- `RUN-ILH-territorio-da-garra-do-inverno` — **Encostas do Machado Seco** (North Blue · B) · fonte: `universe/freljord`
+- `RUN-ILH-cidadela-da-guarda-gelida` — **Forte do Paredão Serrado** (North Blue · B-A) · fonte: `universe/freljord`
+- `RUN-ILH-abismo-dos-lamentos` — **Ponte do Vento Agudo** (North Blue · B-A) · fonte: `universe/freljord`
+- `RUN-ILH-lareira-lar-de-ornn` — **Gruta do Basalto Quente** (North Blue · B) · fonte: `universe/freljord`
+- `RUN-ILH-posto-naval-noxiano-de-freljord` — **Molhe da Chaminé Preta** (North Blue · C) · fonte: `universe/noxus`
+- `RUN-ILH-arquipelago-dos-yetis` — **Ilhotas da Neve Redonda** (North Blue · B) · fonte: `lor/freljord`
+- `RUN-ILH-ixaocan-cidadela-de-ixtal` — **Cidadela das Calhas Verdes** (South Blue · C-B) · fonte: `universe/ixtal`
+- `RUN-ILH-selvas-elementais-de-ixtal` — **Matas do Chão Vivo** (South Blue · C-B) · fonte: `universe/ixtal`
+- `RUN-ILH-muralha-de-jade` — **Comporta de Cipó e Pedra** (South Blue · B) · fonte: `universe/ixtal`
+- `RUN-ILH-aldeia-de-kumungu` — **Palafitas do Bambu Rouco** (South Blue · D-C) · fonte: `universe/ixtal`
+- `RUN-ILH-belzhun` — **Docas de Âmbar e Areia** (South Blue · C-B) · fonte: `universe/shurima`
+- `RUN-ILH-nashramae` — **Porto das Ânforas** (South Blue · C) · fonte: `universe/shurima`
+- `RUN-ILH-portos-do-deserto-exterior` — **Ancoradouros da Areia Seca** (South Blue · D-C) · fonte: `universe/shurima`
+- `RUN-ILH-oasis-de-kalduga` — **Poços do Barro Frio** (South Blue · D) · fonte: `universe/shurima`
+- `RUN-ILH-placidium-de-navori` — **Pátio das Pontes Rubras** (Grand Line · B-A) · fonte: `universe/ionia`
+- `RUN-ILH-mosteiro-de-hirana` — **Mosteiro dos Sinos de Barro** (Grand Line · A) · fonte: `universe/ionia`
+- `RUN-ILH-templo-kinkou` — **Templo do Lago Cinza** (Grand Line · A) · fonte: `universe/ionia`
+- `RUN-ILH-fortaleza-da-ordem-das-sombras` — **Cidadela da Bruma Baixa** (Grand Line · A-S) · fonte: `universe/ionia`
+- `RUN-ILH-porto-de-wehle` — **Porto das Barcas Pintadas** (Grand Line · B) · fonte: `universe/ionia`
+- `RUN-ILH-vila-de-wuju` — **Vila do Cabo Limpo** (Grand Line · B) · fonte: `universe/ionia`
+- `RUN-ILH-santuario-de-shojin` — **Santuário do Tambor Largo** (Grand Line · A) · fonte: `universe/ionia`
+- `RUN-ILH-florestas-vastaya-de-ionia` — **Matas do Musgo Azul** (Grand Line · B-A) · fonte: `universe/ionia`
+- `RUN-ILH-ilha-de-qaelin` — **Ilha da Angra Fina** (Grand Line · B) · fonte: `universe/ionia`
+- `RUN-ILH-bastiao-imortal-noxus` — **Bastião do Aço Grosso** (Grand Line · A-S) · fonte: `universe/noxus`
 - `RUN-ILH-rokrund` — **Rokrund** (Grand Line · B) · fonte: `universe/noxus`
 - `RUN-ILH-basilich` — **Basilich** (Grand Line · B-A) · fonte: `universe/noxus`
-- `RUN-ILH-arena-dos-desafiantes-noxus` — **Arena dos Desafiantes (Noxus)** (Grand Line · A) · fonte: `universe/noxus`
+- `RUN-ILH-arena-dos-desafiantes-noxus` — **Roda de Laje Rubra** (Grand Line · A) · fonte: `universe/noxus`
 - `RUN-ILH-dregbourne` — **Dregbourne** (Grand Line · B) · fonte: `universe/noxus`
-- `RUN-ILH-capital-do-disco-solar-shurima` — **Capital do Disco Solar (Shurima)** (Grand Line · A-S) · fonte: `universe/shurima`
+- `RUN-ILH-capital-do-disco-solar-shurima` — **Capital do Canal Dourado** (Grand Line · A-S) · fonte: `universe/shurima`
 - `RUN-ILH-nazumah` — **Nazumah** (Grand Line · A) · fonte: `universe/shurima`
 - `RUN-ILH-vekaura` — **Vekaura** (Grand Line · B) · fonte: `universe/shurima`
-- `RUN-ILH-tumulo-dos-imperadores` — **Túmulo dos Imperadores** (Grand Line · S) · fonte: `universe/shurima`
-- `RUN-ILH-rammus-vazio-dunas-espinhosas` — **Rammus-Vazio (Dunas Espinhosas)** (Grand Line · B) · fonte: `universe/shurima`
-- `RUN-ILH-clareira-dos-portais-de-bandopolis` — **Clareira dos Portais de Bandópolis** (Grand Line · B-A) · fonte: `universe/bandle-city`
-- `RUN-ILH-arvore-mae-de-bandopolis` — **Árvore-Mãe de Bandópolis** (Grand Line · A) · fonte: `universe/bandle-city`
-- `RUN-ILH-helia-arruinada-ilhas-das-sombras` — **Helia Arruinada (Ilhas das Sombras)** (Grand Line · A-S) · fonte: `universe/shadow-isles`
-- `RUN-ILH-floresta-retorcida-de-maokai` — **Floresta Retorcida de Maokai** (Grand Line · A) · fonte: `universe/shadow-isles`
-- `RUN-ILH-criptas-do-guardiao-das-correntes` — **Criptas do Guardião das Correntes** (Grand Line · A-S) · fonte: `universe/shadow-isles`
-- `RUN-ILH-costa-da-nevoa-negra` — **Costa da Névoa Negra** (Grand Line · B-A) · fonte: `universe/shadow-isles`
-- `RUN-ILH-ruinas-de-camavor` — **Ruínas de Camavor** (Novo Mundo · S-SS) · fonte: `universe/shadow-isles`
-- `RUN-ILH-ilhas-de-kathkan` — **Ilhas de Kathkan** (Novo Mundo · A-S) · fonte: `universe/nilah`
-- `RUN-ILH-santuarios-das-runas-globais` — **Santuários das Runas Globais** (Novo Mundo · SS) · fonte: `universe/ryze`
-- `RUN-ILH-campos-de-batalha-darkin` — **Campos de Batalha Darkin** (Novo Mundo · S-SS) · fonte: `universe/aatrox`
-- `RUN-ILH-borda-de-icathia-mar-de-lavanda` — **Borda de Icathia (Mar de Lavanda)** (Novo Mundo · SS) · fonte: `universe/void`
-- `RUN-ILH-cidadela-de-ferro-de-mordekaiser` — **Cidadela de Ferro de Mordekaiser** (Novo Mundo · SS-SSS) · fonte: `universe/mordekaiser`
-- `RUN-ILH-vale-das-arvores-palidas-arena-de-aatrox` — **Vale das Árvores Pálidas (Arena de Aatrox)** (Novo Mundo · SS) · fonte: `universe/aatrox`
-- `RUN-ILH-aldeias-rakkor-encosta-de-targon` — **Aldeias Rakkor (Encosta de Targon)** (Ilhas do Céu · B) · fonte: `universe/mount-targon`
-- `RUN-ILH-templo-solari` — **Templo Solari** (Ilhas do Céu · A) · fonte: `universe/mount-targon`
-- `RUN-ILH-santuarios-lunari` — **Santuários Lunari** (Ilhas do Céu · A) · fonte: `universe/mount-targon`
-- `RUN-ILH-escadaria-da-escalada` — **Escadaria da Escalada** (Ilhas do Céu · A-S) · fonte: `universe/mount-targon`
-- `RUN-ILH-cume-dos-aspectos` — **Cume dos Aspectos** (Ilhas do Céu · SS) · fonte: `universe/mount-targon`
-- `RUN-ILH-recife-dos-marai-abismo-da-pedra-da-lua` — **Recife dos Marai (Abismo da Pedra da Lua)** (Ilha dos Homens-Peixe · B-A) · fonte: `universe/nami`
+- `RUN-ILH-tumulo-dos-imperadores` — **Sepulcro da Areia Vermelha** (Grand Line · S) · fonte: `universe/shurima`
+- `RUN-ILH-rammus-vazio-dunas-espinhosas` — **Planalto do Cascalho Vivo** (Grand Line · B) · fonte: `universe/shurima`
+- `RUN-ILH-clareira-dos-portais-de-bandopolis` — **Bosque das Placas Tortas** (Grand Line · B-A) · fonte: `universe/bandle-city`
+- `RUN-ILH-arvore-mae-de-bandopolis` — **Figueira das Oficinas** (Grand Line · A) · fonte: `universe/bandle-city`
+- `RUN-ILH-helia-arruinada-ilhas-das-sombras` — **Cidade do Mármore Frio** (Grand Line · A-S) · fonte: `universe/shadow-isles`
+- `RUN-ILH-floresta-retorcida-de-maokai` — **Mata do Broto Verde** (Grand Line · A) · fonte: `universe/shadow-isles`
+- `RUN-ILH-criptas-do-guardiao-das-correntes` — **Galerias dos Elos Parados** (Grand Line · A-S) · fonte: `universe/shadow-isles`
+- `RUN-ILH-costa-da-nevoa-negra` — **Costa do Cascalho Mudo** (Grand Line · B-A) · fonte: `universe/shadow-isles`
+- `RUN-ILH-ruinas-de-camavor` — **Porto da Coroa Rachada** (Novo Mundo · S-SS) · fonte: `universe/shadow-isles`
+- `RUN-ILH-ilhas-de-kathkan` — **Ilhas de Cravo e Tambor** (Novo Mundo · A-S) · fonte: `universe/nilah`
+- `RUN-ILH-santuarios-das-runas-globais` — **Anel dos Pinos Selados** (Novo Mundo · SS) · fonte: `universe/ryze`
+- `RUN-ILH-campos-de-batalha-darkin` — **Praia das Espadas Fincadas** (Novo Mundo · S-SS) · fonte: `universe/aatrox`
+- `RUN-ILH-borda-de-icathia-mar-de-lavanda` — **Restinga da Espuma Púrpura** (Novo Mundo · SS) · fonte: `universe/void`
+- `RUN-ILH-cidadela-de-ferro-de-mordekaiser` — **Fortim da Bigorna Muda** (Novo Mundo · SS-SSS) · fonte: `universe/mordekaiser`
+- `RUN-ILH-vale-das-arvores-palidas-arena-de-aatrox` — **Garganta dos Troncos Calcinados** (Novo Mundo · SS) · fonte: `universe/aatrox`
+- `RUN-ILH-aldeias-rakkor-encosta-de-targon` — **Terraços da Cabra Alta** (Ilhas do Céu · B) · fonte: `universe/mount-targon`
+- `RUN-ILH-templo-solari` — **Pátio do Espelho Ardente** (Ilhas do Céu · A) · fonte: `universe/mount-targon`
+- `RUN-ILH-santuarios-lunari` — **Grutas da Prata Calada** (Ilhas do Céu · A) · fonte: `universe/mount-targon`
+- `RUN-ILH-escadaria-da-escalada` — **Subida do Fôlego Curto** (Ilhas do Céu · A-S) · fonte: `universe/mount-targon`
+- `RUN-ILH-cume-dos-aspectos` — **Mesa dos Quatro Ventos** (Ilhas do Céu · SS) · fonte: `universe/mount-targon`
+- `RUN-ILH-recife-dos-marai-abismo-da-pedra-da-lua` — **Baixio das Cúpulas de Nácar** (Ilha dos Homens-Peixe · B-A) · fonte: `universe/nami`
 
-## Portal do Vazio e ilhas de contenção (9)
-- `RUN-VZ-001` — **Fenda de Icathia (Portal do Vazio)** (Portal do Vazio · SSS) · fonte: `universe/void`
-- `RUN-VZ-002` — **Bastião de Jax (Contenção Leste)** (Portal do Vazio · SS) · fonte: `universe/jax`
-- `RUN-VZ-003` — **Muralha de Kassadin (Contenção Norte)** (Portal do Vazio · SS) · fonte: `universe/kassadin`
-- `RUN-VZ-004` — **Posto de Kai'Sa (Contenção Subterrânea)** (Portal do Vazio · SS) · fonte: `universe/kaisa`
-- `RUN-VZ-005` — **Torre do Eco de Zilean (Vigia Temporal)** (Portal do Vazio · SS) · fonte: `universe/zilean`
-- `RUN-VZ-006` — **Mar de Lavanda de Bel'Veth** (Portal do Vazio · SSS) · fonte: `universe/belveth`
-- `RUN-VZ-007` — **Desfiladeiro de Malzahar (Culto do Vazio)** (Portal do Vazio · SS) · fonte: `universe/malzahar`
-- `RUN-VZ-008` — **Vigília do Limiar (Quarentena Conjunta)** (Portal do Vazio · S-SS) · fonte: `adaptação marítima`
-- `RUN-VZ-009` — **O Abismo do Vazio** (O Vazio · SSS) · fonte: `universe/void`
+## Cratera da Areia Roxa e ilhas de contenção (9)
+- `RUN-VZ-001` — **Boca do Caldo Violeta** (Cratera da Areia Roxa · SSS) · fonte: `universe/void`
+- `RUN-VZ-002` — **Farol do Pavio Velho** (Cratera da Areia Roxa · SS) · fonte: `universe/jax`
+- `RUN-VZ-003` — **Dique dos Filtros Secos** (Cratera da Areia Roxa · SS) · fonte: `universe/kassadin`
+- `RUN-VZ-004` — **Girau das Lanternas Baixas** (Cratera da Areia Roxa · SS) · fonte: `universe/kaisa`
+- `RUN-VZ-005` — **Campanário do Pêndulo Parado** (Cratera da Areia Roxa · SS) · fonte: `universe/zilean`
+- `RUN-VZ-006` — **Bacia das Docas de Salmoura** (Cratera da Areia Roxa · SSS) · fonte: `universe/belveth`
+- `RUN-VZ-007` — **Ravina dos Panfletos Rasgados** (Cratera da Areia Roxa · SS) · fonte: `universe/malzahar`
+- `RUN-VZ-008` — **Cais das Três Cordas** (Cratera da Areia Roxa · S-SS) · fonte: `adaptação marítima`
+- `RUN-VZ-009` — **Lagoa Sem Horizonte** (O Vazio · SSS) · fonte: `universe/void`
 
 ## Monumentos de Legends of Runeterra (81)
-- `RUN-MON-docas-da-matanca` — **Docas da Matança** (bilgewater) · fonte: `lor/set3/03BW001`
-- `RUN-MON-a-grande-praca` — **A Grande Praça** (demacia) · fonte: `lor/set3/03DE010`
-- `RUN-MON-o-abismo-uivante` — **O Abismo Uivante** (freljord) · fonte: `lor/set3/03FR009`
-- `RUN-MON-o-lar-das-cicatrizes` — **O Lar das Cicatrizes** (freljord) · fonte: `lor/set3/03FR020`
-- `RUN-MON-monasterio-de-hirana` — **Monastério de Hirana** (ionia) · fonte: `lor/set3/03IO006`
-- `RUN-MON-nascente-estelar` — **Nascente Estelar** (mount-targon) · fonte: `lor/set3/03MT052`
-- `RUN-MON-topo-do-targon` — **Topo do Targon** (mount-targon) · fonte: `lor/set3/03MT064`
-- `RUN-MON-o-templo-velado` — **O Templo Velado** (mount-targon) · fonte: `lor/set3/03MT219`
-- `RUN-MON-arena-de-noxkraya` — **Arena de Noxkraya** (noxus) · fonte: `lor/set3/03NX004`
-- `RUN-MON-a-universidade-de-piltover` — **A Universidade de Piltover** (piltover-zaun) · fonte: `lor/set3/03PZ001`
-- `RUN-MON-fundicao-de-nucleos-hex` — **Fundição de Núcleos Hex** (piltover-zaun) · fonte: `lor/set3/03PZ020`
-- `RUN-MON-criptas-de-helia` — **Criptas de Helia** (shadow-isles) · fonte: `lor/set3/03SI009`
-- `RUN-MON-baia-do-estripador` — **Baía do Estripador** (bilgewater) · fonte: `lor/set4/04BW009`
-- `RUN-MON-angra-do-ladrao` — **Angra do Ladrão** (bilgewater) · fonte: `lor/set4/04BW013`
-- `RUN-MON-servo-congelado` — **Servo Congelado** (freljord) · fonte: `lor/set4/04FR001`
-- `RUN-MON-ravina-arruinada` — **Ravina Arruinada** (freljord) · fonte: `lor/set4/04FR014`
-- `RUN-MON-trilha-do-desabamento` — **Trilha do Desabamento** (mount-targon) · fonte: `lor/set4/04MT001`
-- `RUN-MON-escadas-espiraladas` — **Escadas Espiraladas** (mount-targon) · fonte: `lor/set4/04MT009`
-- `RUN-MON-pico-pontestrelado` — **Pico Pontestrelado** (mount-targon) · fonte: `lor/set4/04MT010`
-- `RUN-MON-olho-dos-ra-horak` — **Olho dos Ra-Horak** (mount-targon) · fonte: `lor/set4/04MT014`
-- `RUN-MON-preservario` — **Preservário** (shurima) · fonte: `lor/set4/04SH013`
-- `RUN-MON-pinaculo-de-sal` — **Pináculo de Sal** (shurima) · fonte: `lor/set4/04SH024`
-- `RUN-MON-preparativos-ancestrais` — **Preparativos Ancestrais** (shurima) · fonte: `lor/set4/04SH028`
-- `RUN-MON-pedregurso-hibernado` — **Pedregurso Hibernado** (shurima) · fonte: `lor/set4/04SH042`
-- `RUN-MON-sacrario-interior` — **Sacrário Interior** (shurima) · fonte: `lor/set4/04SH048`
-- `RUN-MON-palanque-do-imperador` — **Palanque do Imperador** (shurima) · fonte: `lor/set4/04SH051`
-- `RUN-MON-disco-solar-soterrado` — **Disco Solar Soterrado** (shurima) · fonte: `lor/set4/04SH062`
-- `RUN-MON-tumba-arenosa` — **Tumba Arenosa** (shurima) · fonte: `lor/set4/04SH105`
-- `RUN-MON-o-arvoredo-retorcido` — **O Arvoredo Retorcido** (shadow-isles) · fonte: `lor/set4/04SI018`
-- `RUN-MON-campo-minado-de-hexplosivos` — **Campo Minado de Hexplosivos** (bandle-city) · fonte: `lor/set5/05BC027`
-- `RUN-MON-a-arvore-de-bandopolis` — **A Árvore de Bandópolis** (bandle-city) · fonte: `lor/set5/05BC194`
-- `RUN-MON-muda-de-salgueiro-divino` — **Muda de Salgueiro Divino** (ionia) · fonte: `lor/set5/05IO021`
-- `RUN-MON-a-forja-do-amanha` — **A Forja do Amanhã** (piltover-zaun) · fonte: `lor/set5/05PZ021`
-- `RUN-MON-obelisco-do-poder` — **Obelisco do Poder** (shurima) · fonte: `lor/set5/05SH003`
-- `RUN-MON-altar-erguido` — **Altar Erguido** (shurima) · fonte: `lor/set5/05SH012`
-- `RUN-MON-catalogo-de-arrependimentos` — **Catálogo de Arrependimentos** (shadow-isles) · fonte: `lor/set5/05SI014`
-- `RUN-MON-a-arvore-de-papel` — **A Árvore de Papel** (bandle-city) · fonte: `lor/set6/06BC035`
-- `RUN-MON-pilar-de-petricita` — **Pilar de Petricita** (demacia) · fonte: `lor/set6/06DE035`
-- `RUN-MON-monte-da-ventania` — **Monte da Ventania** (ionia) · fonte: `lor/set6/06IO010`
-- `RUN-MON-poleiro-do-dragao` — **Poleiro do Dragão** (mount-targon) · fonte: `lor/set6/06MT039`
-- `RUN-MON-vortice-mistico` — **Vórtice Místico** (mount-targon) · fonte: `lor/set6/06MT047`
-- `RUN-MON-conservatorio-floricorvus` — **Conservatório Floricorvus** (noxus) · fonte: `lor/set6/06NX028`
-- `RUN-MON-a-botica-cinzenta` — **A Botica Cinzenta** (noxus) · fonte: `lor/set6/06NX029`
-- `RUN-MON-treinamento-trifariano` — **Treinamento Trifariano** (noxus) · fonte: `lor/set6/06NX040`
-- `RUN-MON-cripta-da-renovacao` — **Cripta da Renovação** (shurima) · fonte: `lor/set6/06SH036`
-- `RUN-MON-tumba-assombrada` — **Tumba Assombrada** (shadow-isles) · fonte: `lor/set6/06SI033`
-- `RUN-MON-rebimbocas-da-sucatita` — **Rebimbocas da Sucatita** (bandle-city) · fonte: `lor/set6cde/06BC041`
-- `RUN-MON-forja-de-ornn` — **Forja de Ornn** (freljord) · fonte: `lor/set6cde/06FR005`
-- `RUN-MON-vale-da-nevoa` — **Vale da Névoa** (ionia) · fonte: `lor/set6cde/06IO030`
-- `RUN-MON-a-chama-sombria` — **A Chama Sombria** (ionia) · fonte: `lor/set6cde/06IO037`
-- `RUN-MON-bar-do-beco` — **Bar do Beco** (piltover-zaun) · fonte: `lor/set6cde/06PZ040`
-- `RUN-MON-portal-do-vazio` — **Portal do Vazio** (shurima) · fonte: `lor/set6cde/06SH028`
-- `RUN-MON-arsenal-enterrado` — **Arsenal Enterrado** (shurima) · fonte: `lor/set6cde/06SH032`
-- `RUN-MON-o-altar-de-sangue` — **O Altar de Sangue** (shurima) · fonte: `lor/set6cde/06SH035`
-- `RUN-MON-relicario-do-acolito` — **Relicário do Acólito** (shurima) · fonte: `lor/set6cde/06SH046`
-- `RUN-MON-saguao-opulento` — **Saguão Opulento** (shadow-isles) · fonte: `lor/set6cde/06SI014`
-- `RUN-MON-altar-a-uniao` — **Altar à União** (demacia) · fonte: `lor/set7/07DE008`
-- `RUN-MON-o-covil-do-vigarista` — **O Covil do Vigarista** (bilgewater) · fonte: `lor/set7b/07BW035`
-- `RUN-MON-templo-ao-gelo-verdadeiro` — **Templo ao Gelo Verdadeiro** (freljord) · fonte: `lor/set7b/07FR011`
-- `RUN-MON-salao-de-banquetes-carmesim` — **Salão de Banquetes Carmesim** (noxus) · fonte: `lor/set7b/07NX034`
-- `RUN-MON-monumento-do-sumidouro` — **Monumento do Sumidouro** (piltover-zaun) · fonte: `lor/set7b/07PZ013`
+- `RUN-MON-docas-da-matanca` — **Docas da Corrente Grossa** (bilgewater) · fonte: `lor/set3/03BW001`
+- `RUN-MON-a-grande-praca` — **Esplanada dos Editais** (demacia) · fonte: `lor/set3/03DE010`
+- `RUN-MON-o-abismo-uivante` — **A Fenda das Estacas de Gelo** (freljord) · fonte: `lor/set3/03FR009`
+- `RUN-MON-o-lar-das-cicatrizes` — **O Salão dos Escudos Lascados** (freljord) · fonte: `lor/set3/03FR020`
+- `RUN-MON-monasterio-de-hirana` — **Retiro da Escada Úmida** (ionia) · fonte: `lor/set3/03IO006`
+- `RUN-MON-nascente-estelar` — **Bica do Musgo Branco** (mount-targon) · fonte: `lor/set3/03MT052`
+- `RUN-MON-topo-do-targon` — **Crista das Estacas Gastas** (mount-targon) · fonte: `lor/set3/03MT064`
+- `RUN-MON-o-templo-velado` — **Arcos do Pano Esfiapado** (mount-targon) · fonte: `lor/set3/03MT219`
+- `RUN-MON-arena-de-noxkraya` — **Fosso das Tochas Altas** (noxus) · fonte: `lor/set3/03NX004`
+- `RUN-MON-a-universidade-de-piltover` — **Casa dos Relógios de Vidro** (piltover-zaun) · fonte: `lor/set3/03PZ001`
+- `RUN-MON-fundicao-de-nucleos-hex` — **Fundição do Óleo Azul** (piltover-zaun) · fonte: `lor/set3/03PZ020`
+- `RUN-MON-criptas-de-helia` — **Cofres do Limo Verde** (shadow-isles) · fonte: `lor/set3/03SI009`
+- `RUN-MON-baia-do-estripador` — **Baía da Proa Apagada** (bilgewater) · fonte: `lor/set4/04BW009`
+- `RUN-MON-angra-do-ladrao` — **Angra da Maré Fechada** (bilgewater) · fonte: `lor/set4/04BW013`
+- `RUN-MON-servo-congelado` — **Maciço da Fita Congelada** (freljord) · fonte: `lor/set4/04FR001`
+- `RUN-MON-ravina-arruinada` — **Garganta do Quartzo Solto** (freljord) · fonte: `lor/set4/04FR014`
+- `RUN-MON-trilha-do-desabamento` — **Atalho do Seixo Solto** (mount-targon) · fonte: `lor/set4/04MT001`
+- `RUN-MON-escadas-espiraladas` — **Caracol da Agulha Alva** (mount-targon) · fonte: `lor/set4/04MT009`
+- `RUN-MON-pico-pontestrelado` — **Espeto do Sextante** (mount-targon) · fonte: `lor/set4/04MT010`
+- `RUN-MON-olho-dos-ra-horak` — **Mirante dos Discos de Bronze** (mount-targon) · fonte: `lor/set4/04MT014`
+- `RUN-MON-preservario` — **Celeiro do Barro Fresco** (shurima) · fonte: `lor/set4/04SH013`
+- `RUN-MON-pinaculo-de-sal` — **Morro da Crosta Branca** (shurima) · fonte: `lor/set4/04SH024`
+- `RUN-MON-preparativos-ancestrais` — **Canteiro dos Blocos Claros** (shurima) · fonte: `lor/set4/04SH028`
+- `RUN-MON-pedregurso-hibernado` — **Colina do Dorso de Laje** (shurima) · fonte: `lor/set4/04SH042`
+- `RUN-MON-sacrario-interior` — **Sala da Pedra Polida** (shurima) · fonte: `lor/set4/04SH048`
+- `RUN-MON-palanque-do-imperador` — **Estrado das Flâmulas** (shurima) · fonte: `lor/set4/04SH051`
+- `RUN-MON-disco-solar-soterrado` — **Roda de Pedra Soterrada** (shurima) · fonte: `lor/set4/04SH062`
+- `RUN-MON-tumba-arenosa` — **Fenda dos Degraus Gastos** (shurima) · fonte: `lor/set4/04SH105`
+- `RUN-MON-o-arvoredo-retorcido` — **O Bosque do Osso Seco** (shadow-isles) · fonte: `lor/set4/04SI018`
+- `RUN-MON-campo-minado-de-hexplosivos` — **Pasto das Crateras Tortas** (bandle-city) · fonte: `lor/set5/05BC027`
+- `RUN-MON-a-arvore-de-bandopolis` — **A Copa das Portinhas** (bandle-city) · fonte: `lor/set5/05BC194`
+- `RUN-MON-muda-de-salgueiro-divino` — **Broto das Duas Águas** (ionia) · fonte: `lor/set5/05IO021`
+- `RUN-MON-a-forja-do-amanha` — **Bigornas de Cobre Escovado** (piltover-zaun) · fonte: `lor/set5/05PZ021`
+- `RUN-MON-obelisco-do-poder` — **Agulha dos Riscos Fundos** (shurima) · fonte: `lor/set5/05SH003`
+- `RUN-MON-altar-erguido` — **Platô dos Jarros Vazios** (shurima) · fonte: `lor/set5/05SH012`
+- `RUN-MON-catalogo-de-arrependimentos` — **Pátio das Cartas Molhadas** (shadow-isles) · fonte: `lor/set5/05SI014`
+- `RUN-MON-a-arvore-de-papel` — **A Copa de Dobradura** (bandle-city) · fonte: `lor/set6/06BC035`
+- `RUN-MON-pilar-de-petricita` — **Marco da Pedra Surda** (demacia) · fonte: `lor/set6/06DE035`
+- `RUN-MON-monte-da-ventania` — **Crista da Relva Deitada** (ionia) · fonte: `lor/set6/06IO010`
+- `RUN-MON-poleiro-do-dragao` — **Cornija das Garras Queimadas** (mount-targon) · fonte: `lor/set6/06MT039`
+- `RUN-MON-vortice-mistico` — **Roda-Vento do Desfiladeiro** (mount-targon) · fonte: `lor/set6/06MT047`
+- `RUN-MON-conservatorio-floricorvus` — **Estufa das Pétalas Rubras** (noxus) · fonte: `lor/set6/06NX028`
+- `RUN-MON-a-botica-cinzenta` — **A Casa dos Frascos Opacos** (noxus) · fonte: `lor/set6/06NX029`
+- `RUN-MON-treinamento-trifariano` — **Quadra dos Bonecos Lascados** (noxus) · fonte: `lor/set6/06NX040`
+- `RUN-MON-cripta-da-renovacao` — **Cisterna do Fio Claro** (shurima) · fonte: `lor/set6/06SH036`
+- `RUN-MON-tumba-assombrada` — **Mausoléu do Portão Caído** (shadow-isles) · fonte: `lor/set6/06SI033`
+- `RUN-MON-rebimbocas-da-sucatita` — **Barracão das Rodas Tortas** (bandle-city) · fonte: `lor/set6cde/06BC041`
+- `RUN-MON-forja-de-ornn` — **Oficina das Chaminés Baixas** (freljord) · fonte: `lor/set6cde/06FR005`
+- `RUN-MON-vale-da-nevoa` — **Dobra do Vapor Branco** (ionia) · fonte: `lor/set6cde/06IO030`
+- `RUN-MON-a-chama-sombria` — **A Taça de Fuligem** (ionia) · fonte: `lor/set6cde/06IO037`
+- `RUN-MON-bar-do-beco` — **Balcão da Chave Tortinha** (piltover-zaun) · fonte: `lor/set6cde/06PZ040`
+- `RUN-MON-portal-do-vazio` — **Cratera da Areia Roxa** (shurima) · fonte: `lor/set6cde/06SH028`
+- `RUN-MON-arsenal-enterrado` — **Paiol de Bronze Velho** (shurima) · fonte: `lor/set6cde/06SH032`
+- `RUN-MON-o-altar-de-sangue` — **A Laje do Óxido Rubro** (shurima) · fonte: `lor/set6cde/06SH035`
+- `RUN-MON-relicario-do-acolito` — **Capela do Cedro Lacrado** (shurima) · fonte: `lor/set6cde/06SH046`
+- `RUN-MON-saguao-opulento` — **Salão das Taças de Cinza** (shadow-isles) · fonte: `lor/set6cde/06SI014`
+- `RUN-MON-altar-a-uniao` — **Mesa da Escolta Mútua** (demacia) · fonte: `lor/set7/07DE008`
+- `RUN-MON-o-covil-do-vigarista` — **O Sobrado da Dívida** (bilgewater) · fonte: `lor/set7b/07BW035`
+- `RUN-MON-templo-ao-gelo-verdadeiro` — **Santuário da Geada Dura** (freljord) · fonte: `lor/set7b/07FR011`
+- `RUN-MON-salao-de-banquetes-carmesim` — **Casa do Veludo Rubro** (noxus) · fonte: `lor/set7b/07NX034`
+- `RUN-MON-monumento-do-sumidouro` — **Boca do Fosso Morno** (piltover-zaun) · fonte: `lor/set7b/07PZ013`
 - `RUN-MON-arapuca` — **Arapuca** (shurima) · fonte: `lor/set7b/07SH011`
-- `RUN-MON-vale-da-imitacao` — **Vale da Imitação** (shurima) · fonte: `lor/set7b/07SH046`
-- `RUN-MON-pinaculo-coralino-marai` — **Pináculo Coralino Marai** (bilgewater) · fonte: `lor/set8/08BW036`
-- `RUN-MON-templo-afundado` — **Templo Afundado** (piltover-zaun) · fonte: `lor/set8/08PZ009`
-- `RUN-MON-limiar-cinzento` — **Limiar Cinzento** (shadow-isles) · fonte: `lor/set8/08SI036`
-- `RUN-MON-a-reuniao-de-familia` — **A Reunião de Família** (bandle-city) · fonte: `lor/set9/09BC012`
-- `RUN-MON-dadiva-alada` — **Dádiva Alada** (bandle-city) · fonte: `lor/set9/09BC013`
-- `RUN-MON-a-campea-da-arena` — **A Campeã da Arena** (bilgewater) · fonte: `lor/set9/09BW022`
-- `RUN-MON-a-luz-de-demacia` — **A Luz de Demacia** (demacia) · fonte: `lor/set9/09DE039`
-- `RUN-MON-o-salao-de-petricita` — **O Salão de Petricita** (demacia) · fonte: `lor/set9/09DE041`
-- `RUN-MON-desfile-de-poros` — **Desfile de Poros** (freljord) · fonte: `lor/set9/09FR009`
-- `RUN-MON-a-colheita-das-gotas-de-orvalho` — **A Colheita das Gotas de Orvalho** (ionia) · fonte: `lor/set9/09IO049`
-- `RUN-MON-o-caminho-da-raiz` — **O Caminho da Raiz** (ionia) · fonte: `lor/set9/09IO051`
-- `RUN-MON-o-coracao-da-arvore` — **O Coração da Árvore** (ionia) · fonte: `lor/set9/09IO058`
-- `RUN-MON-anfitriao-das-escamas-de-nevoa` — **Anfitrião das Escamas de Névoa** (mount-targon) · fonte: `lor/set9/09MT002`
-- `RUN-MON-o-maioral-da-arena` — **O Maioral da Arena** (noxus) · fonte: `lor/set9/09NX025`
-- `RUN-MON-a-prece-da-luz-de-velas` — **A Prece da Luz de Velas** (piltover-zaun) · fonte: `lor/set9/09PZ044`
-- `RUN-MON-o-exercito-do-imperador` — **O Exército do Imperador** (shurima) · fonte: `lor/set9/09SH009`
-- `RUN-MON-a-conquista-de-ferro` — **A Conquista de Ferro** (shadow-isles) · fonte: `lor/set9/09SI013`
-- `RUN-MON-o-belo-desastre` — **O Belo Desastre** (shadow-isles) · fonte: `lor/set9/09SI015`
+- `RUN-MON-vale-da-imitacao` — **Bacia dos Espelhos Claros** (shurima) · fonte: `lor/set7b/07SH046`
+- `RUN-MON-pinaculo-coralino-marai` — **Pináculo da Concha Clara** (bilgewater) · fonte: `lor/set8/08BW036`
+- `RUN-MON-templo-afundado` — **Colunas do Limo Verde** (piltover-zaun) · fonte: `lor/set8/08PZ009`
+- `RUN-MON-limiar-cinzento` — **Ponte das Lanternas Brancas** (shadow-isles) · fonte: `lor/set8/08SI036`
+- `RUN-MON-a-reuniao-de-familia` — **A Praça das Bandeirolas** (bandle-city) · fonte: `lor/set9/09BC012`
+- `RUN-MON-dadiva-alada` — **Poleiro de Cipó Claro** (bandle-city) · fonte: `lor/set9/09BC013`
+- `RUN-MON-a-campea-da-arena` — **A Coluna da Mão Pesada** (bilgewater) · fonte: `lor/set9/09BW022`
+- `RUN-MON-a-luz-de-demacia` — **Braseiro do Desfiladeiro** (demacia) · fonte: `lor/set9/09DE039`
+- `RUN-MON-o-salao-de-petricita` — **Tribunal da Cal Fria** (demacia) · fonte: `lor/set9/09DE041`
+- `RUN-MON-desfile-de-poros` — **Festa dos Carneiros de Neve** (freljord) · fonte: `lor/set9/09FR009`
+- `RUN-MON-a-colheita-das-gotas-de-orvalho` — **Terraço das Taças de Bambu** (ionia) · fonte: `lor/set9/09IO049`
+- `RUN-MON-o-caminho-da-raiz` — **A Passarela das Samambaias** (ionia) · fonte: `lor/set9/09IO051`
+- `RUN-MON-o-coracao-da-arvore` — **A Clareira das Velas Rosas** (ionia) · fonte: `lor/set9/09IO058`
+- `RUN-MON-anfitriao-das-escamas-de-nevoa` — **Arco do Peixe-Bruma** (mount-targon) · fonte: `lor/set9/09MT002`
+- `RUN-MON-o-maioral-da-arena` — **O Pedestal de Ferro Batido** (noxus) · fonte: `lor/set9/09NX025`
+- `RUN-MON-a-prece-da-luz-de-velas` — **Muro dos Pavios Baixos** (piltover-zaun) · fonte: `lor/set9/09PZ044`
+- `RUN-MON-o-exercito-do-imperador` — **A Parada de Arenito** (shurima) · fonte: `lor/set9/09SH009`
+- `RUN-MON-a-conquista-de-ferro` — **O Baluarte da Lama Cinza** (shadow-isles) · fonte: `lor/set9/09SI013`
+- `RUN-MON-o-belo-desastre` — **O Mural das Fitas Pálidas** (shadow-isles) · fonte: `lor/set9/09SI015`
 
 ## Escolas e vias (34)
 - `RUN-VIA-vontade-de-sentina` — **Vontade de Sentina** (haki · Águas de Sentina) · fonte: `universe/runeterra`
 - `RUN-VIA-culto-de-nagakabouros` — **Culto de Nagakabouros** (haki · Águas de Sentina) · fonte: `universe/runeterra`
-- `RUN-VIA-ordem-kinkou` — **Ordem Kinkou** (chakra · Ionia) · fonte: `universe/runeterra`
-- `RUN-VIA-ordem-das-sombras` — **Ordem das Sombras** (chakra · Ionia) · fonte: `universe/runeterra`
+- `RUN-VIA-ordem-kinkou` — **Mosteiro-do-Prumo** (chakra · Ionia) · fonte: `universe/runeterra`
+- `RUN-VIA-ordem-das-sombras` — **Pacto-do-Breu** (chakra · Ionia) · fonte: `universe/runeterra`
 - `RUN-VIA-selos-de-barreira-de-ionia` — **Selos de Barreira de Ionia** (chakra · Ionia) · fonte: `universe/runeterra`
-- `RUN-VIA-estilo-wuju` — **Estilo Wuju** (reiatsu · Ionia) · fonte: `universe/runeterra`
+- `RUN-VIA-estilo-wuju` — **Respiro de Aço Liso** (reiatsu · Ionia) · fonte: `universe/runeterra`
 - `RUN-VIA-cacadores-de-azakana` — **Caçadores de Azakana** (reiatsu · Ionia) · fonte: `universe/runeterra`
 - `RUN-VIA-danca-das-laminas` — **Dança das Lâminas** (reiatsu · Ionia) · fonte: `universe/runeterra`
 - `RUN-VIA-escola-do-vento` — **Escola do Vento** (respiracao · Ionia) · fonte: `universe/runeterra`
@@ -235,14 +235,14 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-VIA-andarilhos-espirituais-de-freljord` — **Andarilhos Espirituais de Freljord** (ki · Freljord) · fonte: `universe/runeterra`
 - `RUN-VIA-pugilistas-de-arena-de-noxus-e-ionia` — **Pugilistas de Arena de Noxus e Ionia** (ki · Noxus) · fonte: `universe/runeterra`
 - `RUN-VIA-magia-de-petricita-e-luz-de-demacia` — **Magia de Petricita e Luz de Demacia** (mana · Demacia) · fonte: `universe/runeterra`
-- `RUN-VIA-arcanismo-das-runas-globais` — **Arcanismo das Runas Globais** (mana · Errantes e Reinos Antigos) · fonte: `universe/runeterra`
+- `RUN-VIA-arcanismo-das-runas-globais` — **Arcanismo das Lascas de Chumbo Vivo** (mana · Errantes e Reinos Antigos) · fonte: `universe/runeterra`
 - `RUN-VIA-axiomas-elementais-de-ixtal` — **Axiomas Elementais de Ixtal** (mana · Ixtal) · fonte: `universe/runeterra`
 - `RUN-VIA-magia-solar-e-ascensao-de-shurima` — **Magia Solar e Ascensão de Shurima** (mana · Shurima) · fonte: `universe/runeterra`
 - `RUN-VIA-ordem-solari` — **Ordem Solari** (mana · Monte Targon) · fonte: `universe/runeterra`
 - `RUN-VIA-ordem-lunari` — **Ordem Lunari** (mana · Monte Targon) · fonte: `universe/runeterra`
 - `RUN-VIA-glamour-e-portais-de-bandopolis` — **Glamour e Portais de Bandópolis** (mana · Bandópolis) · fonte: `universe/runeterra`
 - `RUN-VIA-gelo-verdadeiro-e-semideuses` — **Gelo Verdadeiro e Semideuses** (mana · Freljord) · fonte: `universe/runeterra`
-- `RUN-VIA-hemomancia-e-rosa-negra` — **Hemomancia e Rosa Negra** (mana · Noxus) · fonte: `universe/runeterra`
+- `RUN-VIA-hemomancia-e-rosa-negra` — **Hemomancia e Loja-do-Cravo-Seco** (mana · Noxus) · fonte: `universe/runeterra`
 - `RUN-VIA-nevoa-negra-e-ruina` — **Névoa Negra e Ruína** (energia_amaldicoada · Ilhas das Sombras) · fonte: `universe/runeterra`
 - `RUN-VIA-culto-e-corrupcao-do-vazio` — **Culto e Corrupção do Vazio** (energia_amaldicoada · O Vazio) · fonte: `universe/runeterra`
 - `RUN-VIA-pactos-darkin-e-demonios-primordiais` — **Pactos Darkin e Demônios Primordiais** (energia_amaldicoada · Errantes e Reinos Antigos) · fonte: `universe/runeterra`
@@ -251,7 +251,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-VIA-clas-de-guerra-de-freljord` — **Clãs de Guerra de Freljord** (ferro_negro · Freljord) · fonte: `universe/runeterra`
 - `RUN-VIA-engenharia-hextec-de-piltover` — **Engenharia Hextec de Piltover** (alquimia · Piltover) · fonte: `universe/runeterra`
 - `RUN-VIA-alquimia-quimtec-de-zaun` — **Alquimia Quimtec de Zaun** (alquimia · Zaun) · fonte: `universe/runeterra`
-- `RUN-VIA-sentinelas-da-luz-e-cacadores-de-feras` — **Sentinelas da Luz e Caçadores de Feras** (arsenal_vigilante · Demacia) · fonte: `universe/runeterra`
+- `RUN-VIA-sentinelas-da-luz-e-cacadores-de-feras` — **Patrulha-da-Lanterna-Branca e Caçadores de Feras** (arsenal_vigilante · Demacia) · fonte: `universe/runeterra`
 - `RUN-VIA-tiro-de-precisao-e-pistoleiros-de-sentina` — **Tiro de Precisão e Pistoleiros de Sentina** (arsenal_vigilante · Piltover) · fonte: `universe/runeterra`
 - `RUN-VIA-linhagem-vastaya` — **Linhagem Vastaya** (fator_mutante · Ionia) · fonte: `universe/runeterra`
 - `RUN-VIA-mutacao-quimtec-e-simbiose-do-vazio` — **Mutação Quimtec e Simbiose do Vazio** (fator_mutante · Zaun) · fonte: `universe/runeterra`
@@ -259,11 +259,11 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 
 ## Estágios por tradição (12)
 - `RUN-EST-sentina` — **Águas de Sentina e Nagakabouros** (estágios 1-5) · fonte: `adaptação/runeterra`
-- `RUN-EST-ionia-kinkou` — **Kinkou e Ordem das Sombras** (estágios 1-5) · fonte: `adaptação/runeterra`
+- `RUN-EST-ionia-kinkou` — **Kinkou e Pacto-do-Breu** (estágios 1-5) · fonte: `adaptação/runeterra`
 - `RUN-EST-ionia-laminas` — **Wuju, Vento e Lâminas de Ionia** (estágios 1-5) · fonte: `adaptação/runeterra`
 - `RUN-EST-ionia-shojin` — **Monges de Shojin e Andarilhos Espirituais** (estágios 1-5) · fonte: `adaptação/runeterra`
 - `RUN-EST-demacia` — **Demacia: Luz, Petricita e Guarda Destemida** (estágios 1-5) · fonte: `adaptação/runeterra`
-- `RUN-EST-noxus` — **Noxus: Legião e Rosa Negra** (estágios 1-5) · fonte: `adaptação/runeterra`
+- `RUN-EST-noxus` — **Noxus: Legião e Loja-do-Cravo-Seco** (estágios 1-5) · fonte: `adaptação/runeterra`
 - `RUN-EST-freljord` — **Freljord: Gelo Verdadeiro e Clãs** (estágios 1-5) · fonte: `adaptação/runeterra`
 - `RUN-EST-piltover-zaun` — **Piltover e Zaun: Hextec e Quimtec** (estágios 1-5) · fonte: `adaptação/runeterra`
 - `RUN-EST-shurima-ixtal` — **Shurima e Ixtal: Sol e Axiomas** (estágios 1-5) · fonte: `adaptação/runeterra`
@@ -283,11 +283,11 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-CAM-annie` — **Annie** (unaffiliated) · fonte: `lol-ddragon/16.24.1/Annie`
 - `RUN-CAM-aphelios` — **Aphelios** (mount-targon) · fonte: `lol-ddragon/16.24.1/Aphelios`
 - `RUN-CAM-ashe` — **Ashe** (freljord) · fonte: `lol-ddragon/16.24.1/Ashe`
-- `RUN-CAM-aurelion-sol` — **Aurelion Sol** (unaffiliated) · fonte: `lol-ddragon/16.24.1/AurelionSol`
+- `RUN-CAM-aurelion-sol` — **Ardukor** (unaffiliated) · fonte: `lol-ddragon/16.24.1/AurelionSol`
 - `RUN-CAM-aurora` — **Aurora** (freljord) · fonte: `lol-ddragon/16.24.1/Aurora`
 - `RUN-CAM-azir` — **Azir** (shurima) · fonte: `lol-ddragon/16.24.1/Azir`
 - `RUN-CAM-bardo` — **Bardo** (unaffiliated) · fonte: `lol-ddragon/16.24.1/Bard`
-- `RUN-CAM-belveth` — **Bel'Veth** (void) · fonte: `lol-ddragon/16.24.1/Belveth`
+- `RUN-CAM-belveth` — **Orvessa** (void) · fonte: `lol-ddragon/16.24.1/Belveth`
 - `RUN-CAM-blitzcrank` — **Blitzcrank** (zaun) · fonte: `lol-ddragon/16.24.1/Blitzcrank`
 - `RUN-CAM-brand` — **Brand** (unaffiliated) · fonte: `lol-ddragon/16.24.1/Brand`
 - `RUN-CAM-braum` — **Braum** (freljord) · fonte: `lol-ddragon/16.24.1/Braum`
@@ -295,11 +295,11 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-CAM-caitlyn` — **Caitlyn** (piltover) · fonte: `lol-ddragon/16.24.1/Caitlyn`
 - `RUN-CAM-camille` — **Camille** (piltover) · fonte: `lol-ddragon/16.24.1/Camille`
 - `RUN-CAM-cassiopeia` — **Cassiopeia** (noxus) · fonte: `lol-ddragon/16.24.1/Cassiopeia`
-- `RUN-CAM-chogath` — **Cho'Gath** (void) · fonte: `lol-ddragon/16.24.1/Chogath`
+- `RUN-CAM-chogath` — **Bulgor** (void) · fonte: `lol-ddragon/16.24.1/Chogath`
 - `RUN-CAM-corki` — **Corki** (bandle-city) · fonte: `lol-ddragon/16.24.1/Corki`
 - `RUN-CAM-darius` — **Darius** (noxus) · fonte: `lol-ddragon/16.24.1/Darius`
 - `RUN-CAM-diana` — **Diana** (mount-targon) · fonte: `lol-ddragon/16.24.1/Diana`
-- `RUN-CAM-dr-mundo` — **Dr. Mundo** (zaun) · fonte: `lol-ddragon/16.24.1/DrMundo`
+- `RUN-CAM-dr-mundo` — **Doutor Remendo** (zaun) · fonte: `lol-ddragon/16.24.1/DrMundo`
 - `RUN-CAM-draven` — **Draven** (noxus) · fonte: `lol-ddragon/16.24.1/Draven`
 - `RUN-CAM-ekko` — **Ekko** (zaun) · fonte: `lol-ddragon/16.24.1/Ekko`
 - `RUN-CAM-elise` — **Elise** (shadow-isles) · fonte: `lol-ddragon/16.24.1/Elise`
@@ -322,13 +322,13 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-CAM-irelia` — **Irelia** (ionia) · fonte: `lol-ddragon/16.24.1/Irelia`
 - `RUN-CAM-ivern` — **Ivern** (ionia) · fonte: `lol-ddragon/16.24.1/Ivern`
 - `RUN-CAM-janna` — **Janna** (zaun) · fonte: `lol-ddragon/16.24.1/Janna`
-- `RUN-CAM-jarvan-iv` — **Jarvan IV** (demacia) · fonte: `lol-ddragon/16.24.1/JarvanIV`
+- `RUN-CAM-jarvan-iv` — **Domício Barreto** (demacia) · fonte: `lol-ddragon/16.24.1/JarvanIV`
 - `RUN-CAM-jax` — **Jax** (unaffiliated) · fonte: `lol-ddragon/16.24.1/Jax`
 - `RUN-CAM-jayce` — **Jayce** (piltover) · fonte: `lol-ddragon/16.24.1/Jayce`
 - `RUN-CAM-jhin` — **Jhin** (ionia) · fonte: `lol-ddragon/16.24.1/Jhin`
 - `RUN-CAM-jinx` — **Jinx** (zaun) · fonte: `lol-ddragon/16.24.1/Jinx`
-- `RUN-CAM-ksante` — **K'Sante** (shurima) · fonte: `lol-ddragon/16.24.1/KSante`
-- `RUN-CAM-kaisa` — **Kai'Sa** (void) · fonte: `lol-ddragon/16.24.1/Kaisa`
+- `RUN-CAM-ksante` — **Tarek Mansur** (shurima) · fonte: `lol-ddragon/16.24.1/KSante`
+- `RUN-CAM-kaisa` — **Najla Dantas** (void) · fonte: `lol-ddragon/16.24.1/Kaisa`
 - `RUN-CAM-kalista` — **Kalista** (shadow-isles) · fonte: `lol-ddragon/16.24.1/Kalista`
 - `RUN-CAM-karma` — **Karma** (ionia) · fonte: `lol-ddragon/16.24.1/Karma`
 - `RUN-CAM-karthus` — **Karthus** (shadow-isles) · fonte: `lol-ddragon/16.24.1/Karthus`
@@ -337,12 +337,12 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-CAM-kayle` — **Kayle** (demacia) · fonte: `lol-ddragon/16.24.1/Kayle`
 - `RUN-CAM-kayn` — **Kayn** (ionia) · fonte: `lol-ddragon/16.24.1/Kayn`
 - `RUN-CAM-kennen` — **Kennen** (ionia) · fonte: `lol-ddragon/16.24.1/Kennen`
-- `RUN-CAM-khazix` — **Kha'Zix** (void) · fonte: `lol-ddragon/16.24.1/Khazix`
+- `RUN-CAM-khazix` — **Raspal das Fendas** (void) · fonte: `lol-ddragon/16.24.1/Khazix`
 - `RUN-CAM-kindred` — **Kindred** (unaffiliated) · fonte: `lol-ddragon/16.24.1/Kindred`
 - `RUN-CAM-kled` — **Kled** (noxus) · fonte: `lol-ddragon/16.24.1/Kled`
-- `RUN-CAM-kogmaw` — **Kog'Maw** (void) · fonte: `lol-ddragon/16.24.1/KogMaw`
+- `RUN-CAM-kogmaw` — **Papo-Ácido** (void) · fonte: `lol-ddragon/16.24.1/KogMaw`
 - `RUN-CAM-leblanc` — **LeBlanc** (noxus) · fonte: `lol-ddragon/16.24.1/Leblanc`
-- `RUN-CAM-lee-sin` — **Lee Sin** (ionia) · fonte: `lol-ddragon/16.24.1/LeeSin`
+- `RUN-CAM-lee-sin` — **Kazuo Morita** (ionia) · fonte: `lol-ddragon/16.24.1/LeeSin`
 - `RUN-CAM-leona` — **Leona** (mount-targon) · fonte: `lol-ddragon/16.24.1/Leona`
 - `RUN-CAM-lillia` — **Lillia** (ionia) · fonte: `lol-ddragon/16.24.1/Lillia`
 - `RUN-CAM-lissandra` — **Lissandra** (freljord) · fonte: `lol-ddragon/16.24.1/Lissandra`
@@ -353,10 +353,10 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-CAM-malphite` — **Malphite** (ixtal) · fonte: `lol-ddragon/16.24.1/Malphite`
 - `RUN-CAM-malzahar` — **Malzahar** (void) · fonte: `lol-ddragon/16.24.1/Malzahar`
 - `RUN-CAM-maokai` — **Maokai** (shadow-isles) · fonte: `lol-ddragon/16.24.1/Maokai`
-- `RUN-CAM-master-yi` — **Master Yi** (ionia) · fonte: `lol-ddragon/16.24.1/MasterYi`
+- `RUN-CAM-master-yi` — **Tetsuro Kanda** (ionia) · fonte: `lol-ddragon/16.24.1/MasterYi`
 - `RUN-CAM-mel` — **Mel** (noxus) · fonte: `lol-ddragon/16.24.1/Mel`
 - `RUN-CAM-milio` — **Milio** (ixtal) · fonte: `lol-ddragon/16.24.1/Milio`
-- `RUN-CAM-miss-fortune` — **Miss Fortune** (bilgewater) · fonte: `lol-ddragon/16.24.1/MissFortune`
+- `RUN-CAM-miss-fortune` — **Brígida Ferraz** (bilgewater) · fonte: `lol-ddragon/16.24.1/MissFortune`
 - `RUN-CAM-wukong` — **Wukong** (ionia) · fonte: `lol-ddragon/16.24.1/MonkeyKing`
 - `RUN-CAM-mordekaiser` — **Mordekaiser** (noxus) · fonte: `lol-ddragon/16.24.1/Mordekaiser`
 - `RUN-CAM-morgana` — **Morgana** (demacia) · fonte: `lol-ddragon/16.24.1/Morgana`
@@ -368,7 +368,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-CAM-nidalee` — **Nidalee** (ixtal) · fonte: `lol-ddragon/16.24.1/Nidalee`
 - `RUN-CAM-nilah` — **Nilah** (bilgewater) · fonte: `lol-ddragon/16.24.1/Nilah`
 - `RUN-CAM-nocturne` — **Nocturne** (unaffiliated) · fonte: `lol-ddragon/16.24.1/Nocturne`
-- `RUN-CAM-nunu-e-willump` — **Nunu e Willump** (freljord) · fonte: `lol-ddragon/16.24.1/Nunu`
+- `RUN-CAM-nunu-e-willump` — **Bino e Gurgel** (freljord) · fonte: `lol-ddragon/16.24.1/Nunu`
 - `RUN-CAM-olaf` — **Olaf** (freljord) · fonte: `lol-ddragon/16.24.1/Olaf`
 - `RUN-CAM-orianna` — **Orianna** (piltover) · fonte: `lol-ddragon/16.24.1/Orianna`
 - `RUN-CAM-ornn` — **Ornn** (freljord) · fonte: `lol-ddragon/16.24.1/Ornn`
@@ -379,9 +379,9 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-CAM-quinn` — **Quinn** (demacia) · fonte: `lol-ddragon/16.24.1/Quinn`
 - `RUN-CAM-rakan` — **Rakan** (ionia) · fonte: `lol-ddragon/16.24.1/Rakan`
 - `RUN-CAM-rammus` — **Rammus** (shurima) · fonte: `lol-ddragon/16.24.1/Rammus`
-- `RUN-CAM-reksai` — **Rek'Sai** (void) · fonte: `lol-ddragon/16.24.1/RekSai`
+- `RUN-CAM-reksai` — **Serrilha-do-Baixio** (void) · fonte: `lol-ddragon/16.24.1/RekSai`
 - `RUN-CAM-rell` — **Rell** (noxus) · fonte: `lol-ddragon/16.24.1/Rell`
-- `RUN-CAM-renata-glasc` — **Renata Glasc** (zaun) · fonte: `lol-ddragon/16.24.1/Renata`
+- `RUN-CAM-renata-glasc` — **Eulália Prates** (zaun) · fonte: `lol-ddragon/16.24.1/Renata`
 - `RUN-CAM-renekton` — **Renekton** (shurima) · fonte: `lol-ddragon/16.24.1/Renekton`
 - `RUN-CAM-rengar` — **Rengar** (ixtal) · fonte: `lol-ddragon/16.24.1/Rengar`
 - `RUN-CAM-riven` — **Riven** (noxus) · fonte: `lol-ddragon/16.24.1/Riven`
@@ -405,7 +405,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-CAM-swain` — **Swain** (noxus) · fonte: `lol-ddragon/16.24.1/Swain`
 - `RUN-CAM-sylas` — **Sylas** (demacia) · fonte: `lol-ddragon/16.24.1/Sylas`
 - `RUN-CAM-syndra` — **Syndra** (ionia) · fonte: `lol-ddragon/16.24.1/Syndra`
-- `RUN-CAM-tahm-kench` — **Tahm Kench** (unaffiliated) · fonte: `lol-ddragon/16.24.1/TahmKench`
+- `RUN-CAM-tahm-kench` — **Compadre Papa-Dívida** (unaffiliated) · fonte: `lol-ddragon/16.24.1/TahmKench`
 - `RUN-CAM-taliyah` — **Taliyah** (shurima) · fonte: `lol-ddragon/16.24.1/Taliyah`
 - `RUN-CAM-talon` — **Talon** (noxus) · fonte: `lol-ddragon/16.24.1/Talon`
 - `RUN-CAM-taric` — **Taric** (mount-targon) · fonte: `lol-ddragon/16.24.1/Taric`
@@ -414,14 +414,14 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-CAM-tristana` — **Tristana** (bandle-city) · fonte: `lol-ddragon/16.24.1/Tristana`
 - `RUN-CAM-trundle` — **Trundle** (freljord) · fonte: `lol-ddragon/16.24.1/Trundle`
 - `RUN-CAM-tryndamere` — **Tryndamere** (freljord) · fonte: `lol-ddragon/16.24.1/Tryndamere`
-- `RUN-CAM-twisted-fate` — **Twisted Fate** (bilgewater) · fonte: `lol-ddragon/16.24.1/TwistedFate`
+- `RUN-CAM-twisted-fate` — **Silvino Três-de-Paus** (bilgewater) · fonte: `lol-ddragon/16.24.1/TwistedFate`
 - `RUN-CAM-twitch` — **Twitch** (zaun) · fonte: `lol-ddragon/16.24.1/Twitch`
 - `RUN-CAM-udyr` — **Udyr** (freljord) · fonte: `lol-ddragon/16.24.1/Udyr`
 - `RUN-CAM-urgot` — **Urgot** (zaun) · fonte: `lol-ddragon/16.24.1/Urgot`
 - `RUN-CAM-varus` — **Varus** (ionia) · fonte: `lol-ddragon/16.24.1/Varus`
 - `RUN-CAM-vayne` — **Vayne** (demacia) · fonte: `lol-ddragon/16.24.1/Vayne`
 - `RUN-CAM-veigar` — **Veigar** (bandle-city) · fonte: `lol-ddragon/16.24.1/Veigar`
-- `RUN-CAM-velkoz` — **Vel'Koz** (void) · fonte: `lol-ddragon/16.24.1/Velkoz`
+- `RUN-CAM-velkoz` — **Prumo-Que-Mede** (void) · fonte: `lol-ddragon/16.24.1/Velkoz`
 - `RUN-CAM-vex` — **Vex** (shadow-isles) · fonte: `lol-ddragon/16.24.1/Vex`
 - `RUN-CAM-vi` — **Vi** (piltover) · fonte: `lol-ddragon/16.24.1/Vi`
 - `RUN-CAM-viego` — **Viego** (shadow-isles) · fonte: `lol-ddragon/16.24.1/Viego`
@@ -431,7 +431,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-CAM-warwick` — **Warwick** (zaun) · fonte: `lol-ddragon/16.24.1/Warwick`
 - `RUN-CAM-xayah` — **Xayah** (ionia) · fonte: `lol-ddragon/16.24.1/Xayah`
 - `RUN-CAM-xerath` — **Xerath** (shurima) · fonte: `lol-ddragon/16.24.1/Xerath`
-- `RUN-CAM-xin-zhao` — **Xin Zhao** (demacia) · fonte: `lol-ddragon/16.24.1/XinZhao`
+- `RUN-CAM-xin-zhao` — **Leôncio Vereda** (demacia) · fonte: `lol-ddragon/16.24.1/XinZhao`
 - `RUN-CAM-yasuo` — **Yasuo** (ionia) · fonte: `lol-ddragon/16.24.1/Yasuo`
 - `RUN-CAM-yone` — **Yone** (ionia) · fonte: `lol-ddragon/16.24.1/Yone`
 - `RUN-CAM-yorick` — **Yorick** (shadow-isles) · fonte: `lol-ddragon/16.24.1/Yorick`
@@ -447,695 +447,695 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-CAM-zyra` — **Zyra** (ixtal) · fonte: `lol-ddragon/16.24.1/Zyra`
 - `RUN-CAM-norra` — **Norra** (bandle-city) · fonte: `universe/pt_BR/champion/norra`
 - `RUN-CAM-jack` — **Jack** (bilgewater) · fonte: `lor/set7/07BW002`
-- `RUN-CAM-o-rei-poro` — **O Rei Poro** (freljord) · fonte: `lor/set7b/07FR001`
-- `RUN-CAM-dragao-anciao` — **Dragão Ancião** (errantes) · fonte: `lor/set8/08RU001`
-- `RUN-CAM-lux-iluminada` — **Lux: Iluminada** (demacia) · fonte: `lor/set9/09DE001`
+- `RUN-CAM-o-rei-poro` — **O Rei Bolota** (freljord) · fonte: `lor/set7b/07FR001`
+- `RUN-CAM-dragao-anciao` — **Brasa-Velha** (errantes) · fonte: `lor/set8/08RU001`
+- `RUN-CAM-lux-iluminada` — **Clarissa Alvor** (demacia) · fonte: `lor/set9/09DE001`
 
 ## Personagens das cartas de LoR (685)
-- `RUN-CRT-porta-estandarte-da-vanguarda` — **Porta-Estandarte da Vanguarda** (demacia) · fonte: `lor/set1/01DE001`
-- `RUN-CRT-tianna-stemmaguarda` — **Tianna Stemmaguarda** (demacia) · fonte: `lor/set1/01DE002`
-- `RUN-CRT-espadeiro-dos-laurent` — **Espadeiro dos Laurent** (demacia) · fonte: `lor/set1/01DE003`
-- `RUN-CRT-vanguarda-de-rapinas-prateadas` — **Vanguarda de Rapinas Prateadas** (demacia) · fonte: `lor/set1/01DE004`
-- `RUN-CRT-sargento-da-vanguarda` — **Sargento da Vanguarda** (demacia) · fonte: `lor/set1/01DE006`
-- `RUN-CRT-protetora-aciaria` — **Protetora Aciária** (demacia) · fonte: `lor/set1/01DE009`
-- `RUN-CRT-lanceiro-de-rapina` — **Lanceiro de Rapina** (demacia) · fonte: `lor/set1/01DE010`
-- `RUN-CRT-protegido-dos-laurent` — **Protegido dos Laurent** (demacia) · fonte: `lor/set1/01DE011`
-- `RUN-CRT-guardia-radiante` — **Guardiã Radiante** (demacia) · fonte: `lor/set1/01DE015`
-- `RUN-CRT-defensora-da-vanguarda` — **Defensora da Vanguarda** (demacia) · fonte: `lor/set1/01DE020`
-- `RUN-CRT-investigadora-dos-cacadores-de-magos` — **Investigadora dos Caçadores de Magos** (demacia) · fonte: `lor/set1/01DE023`
-- `RUN-CRT-tutor-dos-cacadores-de-magos` — **Tutor dos Caçadores de Magos** (demacia) · fonte: `lor/set1/01DE024`
-- `RUN-CRT-cavalaria-da-vanguarda` — **Cavalaria da Vanguarda** (demacia) · fonte: `lor/set1/01DE028`
-- `RUN-CRT-oradores-da-alvorada` — **Oradores da Alvorada** (demacia) · fonte: `lor/set1/01DE031`
-- `RUN-CRT-ferreiro-de-batalha` — **Ferreiro de Batalha** (demacia) · fonte: `lor/set1/01DE034`
-- `RUN-CRT-escudeira-da-vanguarda` — **Escudeira da Vanguarda** (demacia) · fonte: `lor/set1/01DE036`
-- `RUN-CRT-senna-sentinela-da-luz` — **Senna, Sentinela da Luz** (demacia) · fonte: `lor/set1/01DE038`
-- `RUN-CRT-cithria-de-campinuvem` — **Cithria de Campinuvem** (demacia) · fonte: `lor/set1/01DE039`
-- `RUN-CRT-doutrinador-dos-cacadores-de-magos` — **Doutrinador dos Caçadores de Magos** (demacia) · fonte: `lor/set1/01DE040`
-- `RUN-CRT-chefs-de-guerra` — **Chefs de Guerra** (demacia) · fonte: `lor/set1/01DE043`
-- `RUN-CRT-vigia-da-vanguarda` — **Vigia da Vanguarda** (demacia) · fonte: `lor/set1/01DE046`
-- `RUN-CRT-instigador-dos-cacadores-de-magos` — **Instigador dos Caçadores de Magos** (demacia) · fonte: `lor/set1/01DE048`
-- `RUN-CRT-cithria-a-audaciosa` — **Cithria, a Audaciosa** (demacia) · fonte: `lor/set1/01DE051`
-- `RUN-CRT-formacao-aciaria` — **Formação Aciária** (demacia) · fonte: `lor/set1/01DE052`
-- `RUN-CRT-cavaleiro-dos-laurent` — **Cavaleiro dos Laurent** (demacia) · fonte: `lor/set1/01DE053`
-- `RUN-CRT-redentora-da-vanguarda` — **Redentora da Vanguarda** (demacia) · fonte: `lor/set1/01DE054`
-- `RUN-CRT-duelista-dos-laurent` — **Duelista dos Laurent** (demacia) · fonte: `lor/set1/01DE055`
-- `RUN-CRT-primeira-espada-da-vanguarda` — **Primeira-Espada da Vanguarda** (demacia) · fonte: `lor/set1/01DE056`
-- `RUN-CRT-vigilante-avarosiano` — **Vigilante Avarosiano** (freljord) · fonte: `lor/set1/01FR003`
-- `RUN-CRT-bjerg-balbuciador` — **Bjerg Balbuciador** (freljord) · fonte: `lor/set1/01FR007`
-- `RUN-CRT-arqueiro-do-vale-de-gelo` — **Arqueiro do Vale de Gelo** (freljord) · fonte: `lor/set1/01FR011`
-- `RUN-CRT-vrynna-mae-das-cicatrizes` — **Vrynna, Mãe das Cicatrizes** (freljord) · fonte: `lor/set1/01FR013`
-- `RUN-CRT-tarkaz-o-desgarrado` — **Tarkaz, o Desgarrado** (freljord) · fonte: `lor/set1/01FR021`
-- `RUN-CRT-pastor-de-poros` — **Pastor de Poros** (freljord) · fonte: `lor/set1/01FR025`
-- `RUN-CRT-vidente-constelado` — **Vidente Constelado** (freljord) · fonte: `lor/set1/01FR032`
-- `RUN-CRT-pedras-destinadas` — **Pedras Destinadas** (freljord) · fonte: `lor/set1/01FR033`
-- `RUN-CRT-aqueles-que-perduram` — **Aqueles que Perduram** (freljord) · fonte: `lor/set1/01FR034`
-- `RUN-CRT-rapinadora-incolume` — **Rapinadora Incólume** (freljord) · fonte: `lor/set1/01FR035`
-- `RUN-CRT-atirador-avarosiano` — **Atirador Avarosiano** (freljord) · fonte: `lor/set1/01FR036`
-- `RUN-CRT-batedores-avarosianos` — **Batedores Avarosianos** (freljord) · fonte: `lor/set1/01FR037`
-- `RUN-CRT-xama-das-glacipresas` — **Xamã das Glacipresas** (freljord) · fonte: `lor/set1/01FR040`
-- `RUN-CRT-guarda-termestre-avarosiano` — **Guarda Termestre Avarosiano ** (freljord) · fonte: `lor/set1/01FR041`
-- `RUN-CRT-steffen-tano-das-cicatrizes` — **Steffen, Tano das Cicatrizes** (freljord) · fonte: `lor/set1/01FR045`
-- `RUN-CRT-mistico-selvagem` — **Místico Selvagem** (freljord) · fonte: `lor/set1/01FR047`
-- `RUN-CRT-armadilheiro-avarosiano` — **Armadilheiro Avarosiano** (freljord) · fonte: `lor/set1/01FR048`
-- `RUN-CRT-taverneiro-gentil` — **Taverneiro Gentil** (freljord) · fonte: `lor/set1/01FR050`
-- `RUN-CRT-aquela-que-vaga` — **Aquela que Vaga** (freljord) · fonte: `lor/set1/01FR052`
-- `RUN-CRT-rapinadora-cicatrizela` — **Rapinadora Cicatrizela** (freljord) · fonte: `lor/set1/01FR054`
-- `RUN-CRT-dupla-da-clareira-verdejante` — **Dupla da Clareira Verdejante** (ionia) · fonte: `lor/set1/01IO006`
-- `RUN-CRT-ren-lamina-sombria` — **Ren Lâmina Sombria** (ionia) · fonte: `lor/set1/01IO007`
-- `RUN-CRT-fada-das-laminas` — **Fada das Lâminas** (ionia) · fonte: `lor/set1/01IO008`
-- `RUN-CRT-anciao-da-clareira-verdejante` — **Ancião da Clareira Verdejante** (ionia) · fonte: `lor/set1/01IO014`
-- `RUN-CRT-batedor-navori` — **Batedor Navori** (ionia) · fonte: `lor/set1/01IO017`
-- `RUN-CRT-defensora-da-clareira-verdejante` — **Defensora da Clareira Verdejante** (ionia) · fonte: `lor/set1/01IO019`
-- `RUN-CRT-guardia-das-mascaras` — **Guardiã das Máscaras** (ionia) · fonte: `lor/set1/01IO020`
-- `RUN-CRT-cria-do-vento` — **Cria do Vento** (ionia) · fonte: `lor/set1/01IO021`
-- `RUN-CRT-protetora-adornada` — **Protetora Adornada** (ionia) · fonte: `lor/set1/01IO023`
-- `RUN-CRT-mentor-inspirador` — **Mentor Inspirador** (ionia) · fonte: `lor/set1/01IO026`
-- `RUN-CRT-vidente-taciturna` — **Vidente Taciturna** (ionia) · fonte: `lor/set1/01IO027`
-- `RUN-CRT-sorvedor-de-nuvens` — **Sorvedor de Nuvens** (ionia) · fonte: `lor/set1/01IO031`
-- `RUN-CRT-minah-pes-ligeiros` — **Minah Pés Ligeiros** (ionia) · fonte: `lor/set1/01IO033`
-- `RUN-CRT-vigia-da-clareira-verdejante` — **Vigia da Clareira Verdejante** (ionia) · fonte: `lor/set1/01IO036`
-- `RUN-CRT-monja-solitaria` — **Monja Solitária** (ionia) · fonte: `lor/set1/01IO038`
-- `RUN-CRT-lamina-vital-kinkou` — **Lâmina Vital Kinkou** (ionia) · fonte: `lor/set1/01IO040`
-- `RUN-CRT-aluno-em-treinamento` — **Aluno em Treinamento** (ionia) · fonte: `lor/set1/01IO042`
-- `RUN-CRT-moldador-de-rios` — **Moldador de Rios** (ionia) · fonte: `lor/set1/01IO043`
-- `RUN-CRT-conspirador-navori` — **Conspirador Navori** (ionia) · fonte: `lor/set1/01IO044`
-- `RUN-CRT-arauto-da-primavera` — **Arauto da Primavera** (ionia) · fonte: `lor/set1/01IO045`
+- `RUN-CRT-porta-estandarte-da-vanguarda` — **Bandeiro da Frente** (demacia) · fonte: `lor/set1/01DE001`
+- `RUN-CRT-tianna-stemmaguarda` — **Adelaide Monteiro** (demacia) · fonte: `lor/set1/01DE002`
+- `RUN-CRT-espadeiro-dos-laurent` — **Cuteleiro de Duelo** (demacia) · fonte: `lor/set1/01DE003`
+- `RUN-CRT-vanguarda-de-rapinas-prateadas` — **Patrulha de Gaviões** (demacia) · fonte: `lor/set1/01DE004`
+- `RUN-CRT-sargento-da-vanguarda` — **Sargento de Pátio** (demacia) · fonte: `lor/set1/01DE006`
+- `RUN-CRT-protetora-aciaria` — **Rebitadeira de Escudo** (demacia) · fonte: `lor/set1/01DE009`
+- `RUN-CRT-lanceiro-de-rapina` — **Lanceiro de Penhasco** (demacia) · fonte: `lor/set1/01DE010`
+- `RUN-CRT-protegido-dos-laurent` — **Pupilo de Florete** (demacia) · fonte: `lor/set1/01DE011`
+- `RUN-CRT-guardia-radiante` — **Escolta de Lanterna** (demacia) · fonte: `lor/set1/01DE015`
+- `RUN-CRT-defensora-da-vanguarda` — **Segura-Portão** (demacia) · fonte: `lor/set1/01DE020`
+- `RUN-CRT-investigadora-dos-cacadores-de-magos` — **Inspetora de Feitiço** (demacia) · fonte: `lor/set1/01DE023`
+- `RUN-CRT-tutor-dos-cacadores-de-magos` — **Preceptor de Busca** (demacia) · fonte: `lor/set1/01DE024`
+- `RUN-CRT-cavalaria-da-vanguarda` — **Tropa de Sela Alta** (demacia) · fonte: `lor/set1/01DE028`
+- `RUN-CRT-oradores-da-alvorada` — **Pregoeiros da Manhã** (demacia) · fonte: `lor/set1/01DE031`
+- `RUN-CRT-ferreiro-de-batalha` — **Marteleiro de Estrada** (demacia) · fonte: `lor/set1/01DE034`
+- `RUN-CRT-escudeira-da-vanguarda` — **Ajudante de Armeira** (demacia) · fonte: `lor/set1/01DE036`
+- `RUN-CRT-senna-sentinela-da-luz` — **Júlia Bessa, Faroleira** (demacia) · fonte: `lor/set1/01DE038`
+- `RUN-CRT-cithria-de-campinuvem` — **Tábata de Várzea Clara** (demacia) · fonte: `lor/set1/01DE039`
+- `RUN-CRT-doutrinador-dos-cacadores-de-magos` — **Cartorário da Busca** (demacia) · fonte: `lor/set1/01DE040`
+- `RUN-CRT-chefs-de-guerra` — **Rancheiros do Cais** (demacia) · fonte: `lor/set1/01DE043`
+- `RUN-CRT-vigia-da-vanguarda` — **Olheiro de Torreta** (demacia) · fonte: `lor/set1/01DE046`
+- `RUN-CRT-instigador-dos-cacadores-de-magos` — **Berrador de Calçada** (demacia) · fonte: `lor/set1/01DE048`
+- `RUN-CRT-cithria-a-audaciosa` — **Branca do Mastro Alto** (demacia) · fonte: `lor/set1/01DE051`
+- `RUN-CRT-formacao-aciaria` — **Muralha de Alabardas** (demacia) · fonte: `lor/set1/01DE052`
+- `RUN-CRT-cavaleiro-dos-laurent` — **Escolta da Casa Pederneira** (demacia) · fonte: `lor/set1/01DE053`
+- `RUN-CRT-redentora-da-vanguarda` — **Costureira de Fileira** (demacia) · fonte: `lor/set1/01DE054`
+- `RUN-CRT-duelista-dos-laurent` — **Florete da Doca Alta** (demacia) · fonte: `lor/set1/01DE055`
+- `RUN-CRT-primeira-espada-da-vanguarda` — **Mestre-de-Pátio Balteu** (demacia) · fonte: `lor/set1/01DE056`
+- `RUN-CRT-vigilante-avarosiano` — **Espia de Passo Branco** (freljord) · fonte: `lor/set1/01FR003`
+- `RUN-CRT-bjerg-balbuciador` — **Haldor do Trinca de Poça Gelada** (freljord) · fonte: `lor/set1/01FR007`
+- `RUN-CRT-arqueiro-do-vale-de-gelo` — **Besteiro da Baía Ruiva** (freljord) · fonte: `lor/set1/01FR011`
+- `RUN-CRT-vrynna-mae-das-cicatrizes` — **Astrid Quebra-Casco** (freljord) · fonte: `lor/set1/01FR013`
+- `RUN-CRT-tarkaz-o-desgarrado` — **Grimur Sem-Estandarte** (freljord) · fonte: `lor/set1/01FR021`
+- `RUN-CRT-pastor-de-poros` — **Tosa-Fina das Colinas** (freljord) · fonte: `lor/set1/01FR025`
+- `RUN-CRT-vidente-constelado` — **Ledor de Sextante Frio** (freljord) · fonte: `lor/set1/01FR032`
+- `RUN-CRT-pedras-destinadas` — **Ergue-Marcos da Encosta** (freljord) · fonte: `lor/set1/01FR033`
+- `RUN-CRT-aqueles-que-perduram` — **Andarilhos de Basalto** (freljord) · fonte: `lor/set1/01FR034`
+- `RUN-CRT-rapinadora-incolume` — **Bate-Ferro do Fiorde** (freljord) · fonte: `lor/set1/01FR035`
+- `RUN-CRT-atirador-avarosiano` — **Corta-Driça do Norte** (freljord) · fonte: `lor/set1/01FR036`
+- `RUN-CRT-batedores-avarosianos` — **Rastreadores da Maré Rasa** (freljord) · fonte: `lor/set1/01FR037`
+- `RUN-CRT-xama-das-glacipresas` — **Erveira do Dente-Alvo** (freljord) · fonte: `lor/set1/01FR040`
+- `RUN-CRT-guarda-termestre-avarosiano` — **Cabo de Fornalha e Portão ** (freljord) · fonte: `lor/set1/01FR041`
+- `RUN-CRT-steffen-tano-das-cicatrizes` — **Torvald dos Oito Nós** (freljord) · fonte: `lor/set1/01FR045`
+- `RUN-CRT-mistico-selvagem` — **Ermitão da Turfa Úmida** (freljord) · fonte: `lor/set1/01FR047`
+- `RUN-CRT-armadilheiro-avarosiano` — **Esticador de Cabo Morto** (freljord) · fonte: `lor/set1/01FR048`
+- `RUN-CRT-taverneiro-gentil` — **Bodegueiro do Caldeirão** (freljord) · fonte: `lor/set1/01FR050`
+- `RUN-CRT-aquela-que-vaga` — **A Serra Que Caminha** (freljord) · fonte: `lor/set1/01FR052`
+- `RUN-CRT-rapinadora-cicatrizela` — **Signe Ponta-de-Gelo** (freljord) · fonte: `lor/set1/01FR054`
+- `RUN-CRT-dupla-da-clareira-verdejante` — **Gêmeos do Bambual Seco** (ionia) · fonte: `lor/set1/01IO006`
+- `RUN-CRT-ren-lamina-sombria` — **Laqueador de Tinta Preta** (ionia) · fonte: `lor/set1/01IO007`
+- `RUN-CRT-fada-das-laminas` — **Mariposa de Verniz Claro** (ionia) · fonte: `lor/set1/01IO008`
+- `RUN-CRT-anciao-da-clareira-verdejante` — **Guardião do Cedro Torto** (ionia) · fonte: `lor/set1/01IO014`
+- `RUN-CRT-batedor-navori` — **Recadeiro do Telhado Baixo** (ionia) · fonte: `lor/set1/01IO017`
+- `RUN-CRT-defensora-da-clareira-verdejante` — **Vigília da Picada Verde** (ionia) · fonte: `lor/set1/01IO019`
+- `RUN-CRT-guardia-das-mascaras` — **Talhadora de Rostos Ocos** (ionia) · fonte: `lor/set1/01IO020`
+- `RUN-CRT-cria-do-vento` — **Aprendiz de Biruta Fina** (ionia) · fonte: `lor/set1/01IO021`
+- `RUN-CRT-protetora-adornada` — **Porteira dos Degraus Altos** (ionia) · fonte: `lor/set1/01IO023`
+- `RUN-CRT-mentor-inspirador` — **Tio da Vassoura Curta** (ionia) · fonte: `lor/set1/01IO026`
+- `RUN-CRT-vidente-taciturna` — **Calada da Ponte de Cedro** (ionia) · fonte: `lor/set1/01IO027`
+- `RUN-CRT-sorvedor-de-nuvens` — **Carregador de Raiz de Névoa** (ionia) · fonte: `lor/set1/01IO031`
+- `RUN-CRT-minah-pes-ligeiros` — **Soraia Salto-de-Cais** (ionia) · fonte: `lor/set1/01IO033`
+- `RUN-CRT-vigia-da-clareira-verdejante` — **Apitador de Copa Alta** (ionia) · fonte: `lor/set1/01IO036`
+- `RUN-CRT-monja-solitaria` — **Andarilha de Sandália Crua** (ionia) · fonte: `lor/set1/01IO038`
+- `RUN-CRT-lamina-vital-kinkou` — **Ponta-Fina de Seda Escura** (ionia) · fonte: `lor/set1/01IO040`
+- `RUN-CRT-aluno-em-treinamento` — **Vassoureiro do Pátio Sul** (ionia) · fonte: `lor/set1/01IO042`
+- `RUN-CRT-moldador-de-rios` — **Prático de Eclusa Mansa** (ionia) · fonte: `lor/set1/01IO043`
+- `RUN-CRT-conspirador-navori` — **Corretor de Porão Seco** (ionia) · fonte: `lor/set1/01IO044`
+- `RUN-CRT-arauto-da-primavera` — **Estafeta das Sementes** (ionia) · fonte: `lor/set1/01IO045`
 - `RUN-CRT-yusari` — **Yusari** (ionia) · fonte: `lor/set1/01IO048`
-- `RUN-CRT-desbravadora-kinkou` — **Desbravadora Kinkou** (ionia) · fonte: `lor/set1/01IO050`
-- `RUN-CRT-salteador-navori` — **Salteador Navori** (ionia) · fonte: `lor/set1/01IO052`
-- `RUN-CRT-evocador-esmeralda` — **Evocador Esmeralda** (ionia) · fonte: `lor/set1/01IO053`
-- `RUN-CRT-yone-o-perseguidor-de-ventos` — **Yone, o Perseguidor de Ventos** (ionia) · fonte: `lor/set1/01IO056`
-- `RUN-CRT-assassina-das-sombras` — **Assassina das Sombras** (ionia) · fonte: `lor/set1/01IO057`
-- `RUN-CRT-agente-de-apostas-da-arena` — **Agente de Apostas da Arena** (noxus) · fonte: `lor/set1/01NX003`
-- `RUN-CRT-aristocrata-carmesim` — **Aristocrata Carmesim** (noxus) · fonte: `lor/set1/01NX005`
-- `RUN-CRT-apresentador-da-arena` — **Apresentador da Arena** (noxus) · fonte: `lor/set1/01NX007`
+- `RUN-CRT-desbravadora-kinkou` — **Mateira do Junco Fundo** (ionia) · fonte: `lor/set1/01IO050`
+- `RUN-CRT-salteador-navori` — **Fura-Saco da Curva Seca** (ionia) · fonte: `lor/set1/01IO052`
+- `RUN-CRT-evocador-esmeralda` — **Boticário de Folha Verde** (ionia) · fonte: `lor/set1/01IO053`
+- `RUN-CRT-yone-o-perseguidor-de-ventos` — **Tadao da Encosta Seca** (ionia) · fonte: `lor/set1/01IO056`
+- `RUN-CRT-assassina-das-sombras` — **Agulha de Breu** (ionia) · fonte: `lor/set1/01IO057`
+- `RUN-CRT-agente-de-apostas-da-arena` — **Tico do Juro Curto** (noxus) · fonte: `lor/set1/01NX003`
+- `RUN-CRT-aristocrata-carmesim` — **Gaspar do Broche Frio** (noxus) · fonte: `lor/set1/01NX005`
+- `RUN-CRT-apresentador-da-arena` — **Garganta de Latão** (noxus) · fonte: `lor/set1/01NX007`
 - `RUN-CRT-basilisqueiro` — **Basilisqueiro** (noxus) · fonte: `lor/set1/01NX008`
-- `RUN-CRT-favorito-do-publico` — **Favorito do Público** (noxus) · fonte: `lor/set1/01NX009`
-- `RUN-CRT-general-da-legiao` — **General da Legião** (noxus) · fonte: `lor/set1/01NX010`
-- `RUN-CRT-retaguarda-da-legiao` — **Retaguarda da Legião** (noxus) · fonte: `lor/set1/01NX012`
-- `RUN-CRT-shiraza-a-lamina` — **Shiraza, a Lâmina** (noxus) · fonte: `lor/set1/01NX014`
-- `RUN-CRT-aspirante-a-trifariano` — **Aspirante a Trifariano** (noxus) · fonte: `lor/set1/01NX016`
-- `RUN-CRT-percussionista-da-legiao` — **Percussionista da Legião** (noxus) · fonte: `lor/set1/01NX017`
-- `RUN-CRT-saqueador-da-legiao` — **Saqueador da Legião** (noxus) · fonte: `lor/set1/01NX021`
-- `RUN-CRT-kato-o-braco` — **Kato, o Braço** (noxus) · fonte: `lor/set1/01NX024`
-- `RUN-CRT-trifariano-imprudente` — **Trifariano Imprudente** (noxus) · fonte: `lor/set1/01NX026`
-- `RUN-CRT-veterano-da-legiao` — **Veterano da Legião** (noxus) · fonte: `lor/set1/01NX029`
-- `RUN-CRT-discipula-carmesim` — **Discípula Carmesim** (noxus) · fonte: `lor/set1/01NX030`
-- `RUN-CRT-trifariana-ambiciosa` — **Trifariana Ambiciosa** (noxus) · fonte: `lor/set1/01NX031`
-- `RUN-CRT-evocador-carmesim` — **Evocador Carmesim** (noxus) · fonte: `lor/set1/01NX032`
-- `RUN-CRT-avaliadora-trifariana` — **Avaliadora Trifariana** (noxus) · fonte: `lor/set1/01NX033`
-- `RUN-CRT-fa-numero-1-do-draven` — **Fã Número 1 do Draven** (noxus) · fonte: `lor/set1/01NX035`
-- `RUN-CRT-desafiador-minotauro` — **Desafiador Minotauro** (noxus) · fonte: `lor/set1/01NX036`
-- `RUN-CRT-granadeiro-da-legiao` — **Granadeiro da Legião** (noxus) · fonte: `lor/set1/01NX037`
-- `RUN-CRT-sabotadora-da-legiao` — **Sabotadora da Legião** (noxus) · fonte: `lor/set1/01NX040`
-- `RUN-CRT-quebra-escudos-trifariano` — **Quebra-escudos Trifariano** (noxus) · fonte: `lor/set1/01NX041`
+- `RUN-CRT-favorito-do-publico` — **Rufino do Fosso** (noxus) · fonte: `lor/set1/01NX009`
+- `RUN-CRT-general-da-legiao` — **Brigadeiro de Caserna** (noxus) · fonte: `lor/set1/01NX010`
+- `RUN-CRT-retaguarda-da-legiao` — **Praça da Carreta** (noxus) · fonte: `lor/set1/01NX012`
+- `RUN-CRT-shiraza-a-lamina` — **Naiara, a Navalha** (noxus) · fonte: `lor/set1/01NX014`
+- `RUN-CRT-aspirante-a-trifariano` — **Recruta do Alvo Quebrado** (noxus) · fonte: `lor/set1/01NX016`
+- `RUN-CRT-percussionista-da-legiao` — **Marcador de Remada** (noxus) · fonte: `lor/set1/01NX017`
+- `RUN-CRT-saqueador-da-legiao` — **Arrombador de Armazém** (noxus) · fonte: `lor/set1/01NX021`
+- `RUN-CRT-kato-o-braco` — **Bento, o Quebra-Mar** (noxus) · fonte: `lor/set1/01NX024`
+- `RUN-CRT-trifariano-imprudente` — **Cabeça-Dura da Muralha** (noxus) · fonte: `lor/set1/01NX026`
+- `RUN-CRT-veterano-da-legiao` — **Cabo de Três Cercos** (noxus) · fonte: `lor/set1/01NX029`
+- `RUN-CRT-discipula-carmesim` — **Aprendiz do Fio Rubro** (noxus) · fonte: `lor/set1/01NX030`
+- `RUN-CRT-trifariana-ambiciosa` — **Desafiante de Divisa** (noxus) · fonte: `lor/set1/01NX031`
+- `RUN-CRT-evocador-carmesim` — **Escrivão da Cera Rubra** (noxus) · fonte: `lor/set1/01NX032`
+- `RUN-CRT-avaliadora-trifariana` — **Aferidora do Pátio** (noxus) · fonte: `lor/set1/01NX033`
+- `RUN-CRT-fa-numero-1-do-draven` — **Grude da Arquibancada** (noxus) · fonte: `lor/set1/01NX035`
+- `RUN-CRT-desafiador-minotauro` — **Chifre-de-Bigorna** (noxus) · fonte: `lor/set1/01NX036`
+- `RUN-CRT-granadeiro-da-legiao` — **Estoura-Tranca** (noxus) · fonte: `lor/set1/01NX037`
+- `RUN-CRT-sabotadora-da-legiao` — **Fura-Barris da Maré** (noxus) · fonte: `lor/set1/01NX040`
+- `RUN-CRT-quebra-escudos-trifariano` — **Racha-Tábua da Frente** (noxus) · fonte: `lor/set1/01NX041`
 - `RUN-CRT-ariete` — **Aríete** (noxus) · fonte: `lor/set1/01NX044`
-- `RUN-CRT-desafiador-selvagem` — **Desafiador Selvagem** (noxus) · fonte: `lor/set1/01NX045`
-- `RUN-CRT-vigia-aracnidea` — **Vigia Aracnídea** (noxus) · fonte: `lor/set1/01NX046`
-- `RUN-CRT-curador-carmesim` — **Curador Carmesim** (noxus) · fonte: `lor/set1/01NX048`
-- `RUN-CRT-capitao-farron` — **Capitão Farron** (noxus) · fonte: `lor/set1/01NX051`
-- `RUN-CRT-barman-do-beco` — **Barman do Beco** (piltover-zaun) · fonte: `lor/set1/01PZ002`
-- `RUN-CRT-guardiao-da-praca` — **Guardião da Praça** (piltover-zaun) · fonte: `lor/set1/01PZ006`
-- `RUN-CRT-carro-alegorico` — **Carro Alegórico** (piltover-zaun) · fonte: `lor/set1/01PZ007`
-- `RUN-CRT-aeronauta-amador` — **Aeronauta Amador** (piltover-zaun) · fonte: `lor/set1/01PZ009`
-- `RUN-CRT-mordidinha-flamejante` — **Mordidinha Flamejante!** (piltover-zaun) · fonte: `lor/set1/01PZ012`
-- `RUN-CRT-experimentador-aprimorado` — **Experimentador Aprimorado** (piltover-zaun) · fonte: `lor/set1/01PZ013`
-- `RUN-CRT-vendedor-de-barris-usados` — **Vendedor de Barris Usados** (piltover-zaun) · fonte: `lor/set1/01PZ017`
-- `RUN-CRT-prodigio-da-academia` — **Prodígio da Academia** (piltover-zaun) · fonte: `lor/set1/01PZ018`
-- `RUN-CRT-aprendiz-dedicado` — **Aprendiz Dedicado** (piltover-zaun) · fonte: `lor/set1/01PZ019`
-- `RUN-CRT-capangas-de-midenstokke` — **Capangas de Midenstokke** (piltover-zaun) · fonte: `lor/set1/01PZ021`
-- `RUN-CRT-professor-von-yipp` — **Professor Von Yipp** (piltover-zaun) · fonte: `lor/set1/01PZ023`
-- `RUN-CRT-volticista-instavel` — **Volticista Instável** (piltover-zaun) · fonte: `lor/set1/01PZ024`
-- `RUN-CRT-comerciante-de-cogumelos` — **Comerciante de Cogumelos** (piltover-zaun) · fonte: `lor/set1/01PZ025`
-- `RUN-CRT-benfeitor-ilustre` — **Benfeitor Ilustre** (piltover-zaun) · fonte: `lor/set1/01PZ029`
-- `RUN-CRT-individuo-suspeito` — **Indivíduo Suspeito** (piltover-zaun) · fonte: `lor/set1/01PZ030`
-- `RUN-CRT-catador-do-sumidouro` — **Catador do Sumidouro** (piltover-zaun) · fonte: `lor/set1/01PZ034`
-- `RUN-CRT-jae-medarda` — **Jae Medarda** (piltover-zaun) · fonte: `lor/set1/01PZ035`
-- `RUN-CRT-draga-do-sumidouro` — **Draga do Sumidouro** (piltover-zaun) · fonte: `lor/set1/01PZ038`
-- `RUN-CRT-marinheira-intrepida` — **Marinheira Intrépida** (piltover-zaun) · fonte: `lor/set1/01PZ042`
-- `RUN-CRT-ladrao-quimiopunk` — **Ladrão Quimiopunk** (piltover-zaun) · fonte: `lor/set1/01PZ043`
-- `RUN-CRT-detonador-quimiopunk` — **Detonador Quimiopunk** (piltover-zaun) · fonte: `lor/set1/01PZ044`
-- `RUN-CRT-pedinte-zaunita` — **Pedinte Zaunita** (piltover-zaun) · fonte: `lor/set1/01PZ045`
-- `RUN-CRT-barril-caustico` — **Barril Cáustico** (piltover-zaun) · fonte: `lor/set1/01PZ047`
-- `RUN-CRT-corina-veraza` — **Corina Veraza** (piltover-zaun) · fonte: `lor/set1/01PZ048`
-- `RUN-CRT-malucanica` — **Malucânica** (piltover-zaun) · fonte: `lor/set1/01PZ051`
-- `RUN-CRT-bando-de-raxinins` — **Bando de Raxinins** (piltover-zaun) · fonte: `lor/set1/01PZ053`
-- `RUN-CRT-bombardeiro-novato` — **Bombardeiro Novato** (piltover-zaun) · fonte: `lor/set1/01PZ054`
-- `RUN-CRT-academica-astuta` — **Acadêmica Astuta** (piltover-zaun) · fonte: `lor/set1/01PZ055`
-- `RUN-CRT-raxinim-grandona` — **Raxinim Grandona** (piltover-zaun) · fonte: `lor/set1/01PZ058`
-- `RUN-CRT-esmagobo-dourado` — **Esmagobô Dourado** (piltover-zaun) · fonte: `lor/set1/01PZ059`
-- `RUN-CRT-perdicao-das-aguas-sombrias` — **Perdição das Águas Sombrias** (shadow-isles) · fonte: `lor/set1/01SI004`
+- `RUN-CRT-desafiador-selvagem` — **Tira-Teima da Fronteira** (noxus) · fonte: `lor/set1/01NX045`
+- `RUN-CRT-vigia-aracnidea` — **Escuta-de-Teia** (noxus) · fonte: `lor/set1/01NX046`
+- `RUN-CRT-curador-carmesim` — **Zeladora das Taças** (noxus) · fonte: `lor/set1/01NX048`
+- `RUN-CRT-capitao-farron` — **Capitão Torquato** (noxus) · fonte: `lor/set1/01NX051`
+- `RUN-CRT-barman-do-beco` — **Balconista da Brecha** (piltover-zaun) · fonte: `lor/set1/01PZ002`
+- `RUN-CRT-guardiao-da-praca` — **Rondante das Pontes** (piltover-zaun) · fonte: `lor/set1/01PZ006`
+- `RUN-CRT-carro-alegorico` — **Charanga de Rodas** (piltover-zaun) · fonte: `lor/set1/01PZ007`
+- `RUN-CRT-aeronauta-amador` — **Saltadora de Penhasco** (piltover-zaun) · fonte: `lor/set1/01PZ009`
+- `RUN-CRT-mordidinha-flamejante` — **Caranguejos de Faísca!** (piltover-zaun) · fonte: `lor/set1/01PZ012`
+- `RUN-CRT-experimentador-aprimorado` — **Cobaia de Si Mesmo** (piltover-zaun) · fonte: `lor/set1/01PZ013`
+- `RUN-CRT-vendedor-de-barris-usados` — **Mascate de Tambores** (piltover-zaun) · fonte: `lor/set1/01PZ017`
+- `RUN-CRT-prodigio-da-academia` — **Bolsista de Oficina** (piltover-zaun) · fonte: `lor/set1/01PZ018`
+- `RUN-CRT-aprendiz-dedicado` — **Ajudante de Bancada** (piltover-zaun) · fonte: `lor/set1/01PZ019`
+- `RUN-CRT-capangas-de-midenstokke` — **Trio da Catraca** (piltover-zaun) · fonte: `lor/set1/01PZ021`
+- `RUN-CRT-professor-von-yipp` — **Doutor Bigode-Branco** (piltover-zaun) · fonte: `lor/set1/01PZ023`
+- `RUN-CRT-volticista-instavel` — **Eletricista do Estalo** (piltover-zaun) · fonte: `lor/set1/01PZ024`
+- `RUN-CRT-comerciante-de-cogumelos` — **Feirante de Esporos** (piltover-zaun) · fonte: `lor/set1/01PZ025`
+- `RUN-CRT-benfeitor-ilustre` — **Sócia das Placas** (piltover-zaun) · fonte: `lor/set1/01PZ029`
+- `RUN-CRT-individuo-suspeito` — **Vendedor de Casaco Largo** (piltover-zaun) · fonte: `lor/set1/01PZ030`
+- `RUN-CRT-catador-do-sumidouro` — **Catadora da Vala Funda** (piltover-zaun) · fonte: `lor/set1/01PZ034`
+- `RUN-CRT-jae-medarda` — **Breno Passa-Porto** (piltover-zaun) · fonte: `lor/set1/01PZ035`
+- `RUN-CRT-draga-do-sumidouro` — **Operadora de Garra-Funda** (piltover-zaun) · fonte: `lor/set1/01PZ038`
+- `RUN-CRT-marinheira-intrepida` — **Fura-Neblina do Canal** (piltover-zaun) · fonte: `lor/set1/01PZ042`
+- `RUN-CRT-ladrao-quimiopunk` — **Sobe-Cano das Galerias** (piltover-zaun) · fonte: `lor/set1/01PZ043`
+- `RUN-CRT-detonador-quimiopunk` — **Sandro Maçarico** (piltover-zaun) · fonte: `lor/set1/01PZ044`
+- `RUN-CRT-pedinte-zaunita` — **Tião da Escadaria** (piltover-zaun) · fonte: `lor/set1/01PZ045`
+- `RUN-CRT-barril-caustico` — **Tambor de Soda Brava** (piltover-zaun) · fonte: `lor/set1/01PZ047`
+- `RUN-CRT-corina-veraza` — **Nádia Alvarenga** (piltover-zaun) · fonte: `lor/set1/01PZ048`
+- `RUN-CRT-malucanica` — **Dália Catraca** (piltover-zaun) · fonte: `lor/set1/01PZ051`
+- `RUN-CRT-bando-de-raxinins` — **Turma dos Quatis da Doca** (piltover-zaun) · fonte: `lor/set1/01PZ053`
+- `RUN-CRT-bombardeiro-novato` — **Tomé Carrega-Estopa** (piltover-zaun) · fonte: `lor/set1/01PZ054`
+- `RUN-CRT-academica-astuta` — **Inês do Compasso** (piltover-zaun) · fonte: `lor/set1/01PZ055`
+- `RUN-CRT-raxinim-grandona` — **Zuca do Quati de Cobre** (piltover-zaun) · fonte: `lor/set1/01PZ058`
+- `RUN-CRT-esmagobo-dourado` — **Bate-Estaca de Latão** (piltover-zaun) · fonte: `lor/set1/01PZ059`
+- `RUN-CRT-perdicao-das-aguas-sombrias` — **Sinal do Recife Morto** (shadow-isles) · fonte: `lor/set1/01SI004`
 - `RUN-CRT-crustageist` — **Crustageist** (shadow-isles) · fonte: `lor/set1/01SI005`
-- `RUN-CRT-espiritos-agitados` — **Espíritos Agitados** (shadow-isles) · fonte: `lor/set1/01SI009`
-- `RUN-CRT-acougueiro-voraz` — **Açougueiro Voraz** (shadow-isles) · fonte: `lor/set1/01SI011`
-- `RUN-CRT-pescador-distraido` — **Pescador Distraído** (shadow-isles) · fonte: `lor/set1/01SI012`
-- `RUN-CRT-evocadora-de-espectros` — **Evocadora de Espectros** (shadow-isles) · fonte: `lor/set1/01SI016`
-- `RUN-CRT-escriba-das-lamentacoes` — **Escriba das Lamentações** (shadow-isles) · fonte: `lor/set1/01SI018`
-- `RUN-CRT-o-reacendedor` — **O Reacendedor** (shadow-isles) · fonte: `lor/set1/01SI020`
-- `RUN-CRT-carruagem-de-tubaroes` — **Carruagem de Tubarões** (shadow-isles) · fonte: `lor/set1/01SI021`
-- `RUN-CRT-pastora-de-almas` — **Pastora de Almas** (shadow-isles) · fonte: `lor/set1/01SI023`
-- `RUN-CRT-presa-do-guardiao` — **Presa do Guardião** (shadow-isles) · fonte: `lor/set1/01SI026`
-- `RUN-CRT-precursor-de-ferro` — **Precursor de Ferro** (shadow-isles) · fonte: `lor/set1/01SI031`
-- `RUN-CRT-cronista-da-ruina` — **Cronista da Ruína** (shadow-isles) · fonte: `lor/set1/01SI032`
-- `RUN-CRT-comandante-ledros` — **Comandante Ledros** (shadow-isles) · fonte: `lor/set1/01SI033`
-- `RUN-CRT-rhasa-o-ruptor` — **Rhasa, o Ruptor** (shadow-isles) · fonte: `lor/set1/01SI035`
-- `RUN-CRT-fantasma-travessa` — **Fantasma Travessa** (shadow-isles) · fonte: `lor/set1/01SI038`
-- `RUN-CRT-o-imortal` — **O Imortal** (shadow-isles) · fonte: `lor/set1/01SI041`
-- `RUN-CRT-aristocrata-azarado` — **Aristocrata Azarado** (shadow-isles) · fonte: `lor/set1/01SI043`
-- `RUN-CRT-matrona-espectral` — **Matrona Espectral** (shadow-isles) · fonte: `lor/set1/01SI044`
-- `RUN-CRT-guardiao-amaldicoado` — **Guardião Amaldiçoado** (shadow-isles) · fonte: `lor/set1/01SI048`
-- `RUN-CRT-prodigio-atormentado` — **Prodígio Atormentado** (shadow-isles) · fonte: `lor/set1/01SI051`
+- `RUN-CRT-espiritos-agitados` — **Vizinhos da Neblina** (shadow-isles) · fonte: `lor/set1/01SI009`
+- `RUN-CRT-acougueiro-voraz` — **Rói-Ossos do Muro** (shadow-isles) · fonte: `lor/set1/01SI011`
+- `RUN-CRT-pescador-distraido` — **Velho Amaro do Píer** (shadow-isles) · fonte: `lor/set1/01SI012`
+- `RUN-CRT-evocadora-de-espectros` — **Sineira dos Afogados** (shadow-isles) · fonte: `lor/set1/01SI016`
+- `RUN-CRT-escriba-das-lamentacoes` — **Notário da Maré Fria** (shadow-isles) · fonte: `lor/set1/01SI018`
+- `RUN-CRT-o-reacendedor` — **O Forjador de Restos** (shadow-isles) · fonte: `lor/set1/01SI020`
+- `RUN-CRT-carruagem-de-tubaroes` — **Parelha de Cações** (shadow-isles) · fonte: `lor/set1/01SI021`
+- `RUN-CRT-pastora-de-almas` — **Faroleira dos Perdidos** (shadow-isles) · fonte: `lor/set1/01SI023`
+- `RUN-CRT-presa-do-guardiao` — **Escapado da Algema** (shadow-isles) · fonte: `lor/set1/01SI026`
+- `RUN-CRT-precursor-de-ferro` — **Rondante do Portão** (shadow-isles) · fonte: `lor/set1/01SI031`
+- `RUN-CRT-cronista-da-ruina` — **Relator da Neblina** (shadow-isles) · fonte: `lor/set1/01SI032`
+- `RUN-CRT-comandante-ledros` — **Marechal Damasceno** (shadow-isles) · fonte: `lor/set1/01SI033`
+- `RUN-CRT-rhasa-o-ruptor` — **Carniz, o Parte-Proa** (shadow-isles) · fonte: `lor/set1/01SI035`
+- `RUN-CRT-fantasma-travessa` — **Moleca da Gávea** (shadow-isles) · fonte: `lor/set1/01SI038`
+- `RUN-CRT-o-imortal` — **O Cabeça-Dura da Praia** (shadow-isles) · fonte: `lor/set1/01SI041`
+- `RUN-CRT-aristocrata-azarado` — **Cavalheiro de Mala Vazia** (shadow-isles) · fonte: `lor/set1/01SI043`
+- `RUN-CRT-matrona-espectral` — **Governanta do Salão Frio** (shadow-isles) · fonte: `lor/set1/01SI044`
+- `RUN-CRT-guardiao-amaldicoado` — **Chaveiro do Portão Torto** (shadow-isles) · fonte: `lor/set1/01SI048`
+- `RUN-CRT-prodigio-atormentado` — **Estudante do Terceiro Selo** (shadow-isles) · fonte: `lor/set1/01SI051`
 - `RUN-CRT-devora-almas` — **Devora-Almas** (shadow-isles) · fonte: `lor/set1/01SI055`
-- `RUN-CRT-mensageiro-etereo` — **Mensageiro Etéreo** (shadow-isles) · fonte: `lor/set1/01SI058`
-- `RUN-CRT-o-apavorador` — **O Apavorador** (bilgewater) · fonte: `lor/set2/02BW002`
-- `RUN-CRT-ajudante-do-apavorador` — **Ajudante do Apavorador** (bilgewater) · fonte: `lor/set2/02BW004`
-- `RUN-CRT-assassina-de-aluguel` — **Assassina de Aluguel** (bilgewater) · fonte: `lor/set2/02BW005`
-- `RUN-CRT-magico-mistificador` — **Mágico Mistificador** (bilgewater) · fonte: `lor/set2/02BW006`
-- `RUN-CRT-apostadora-audaciosa` — **Apostadora Audaciosa** (bilgewater) · fonte: `lor/set2/02BW007`
+- `RUN-CRT-mensageiro-etereo` — **Estafeta da Costa Fria** (shadow-isles) · fonte: `lor/set1/01SI058`
+- `RUN-CRT-o-apavorador` — **O Casco-de-Fornalha** (bilgewater) · fonte: `lor/set2/02BW002`
+- `RUN-CRT-ajudante-do-apavorador` — **Carregador de Paiol** (bilgewater) · fonte: `lor/set2/02BW004`
+- `RUN-CRT-assassina-de-aluguel` — **Pistoleira da Dívida Fechada** (bilgewater) · fonte: `lor/set2/02BW005`
+- `RUN-CRT-magico-mistificador` — **Embusteiro da Boina** (bilgewater) · fonte: `lor/set2/02BW006`
+- `RUN-CRT-apostadora-audaciosa` — **Sônia Dobra-Aposta** (bilgewater) · fonte: `lor/set2/02BW007`
 - `RUN-CRT-suboficial` — **Suboficial** (bilgewater) · fonte: `lor/set2/02BW008`
-- `RUN-CRT-malandro-da-sinuca` — **Malandro da Sinuca** (bilgewater) · fonte: `lor/set2/02BW009`
-- `RUN-CRT-yordle-vigarista` — **Yordle Vigarista** (bilgewater) · fonte: `lor/set2/02BW011`
-- `RUN-CRT-degoladora-a-espreita` — **Degoladora à Espreita** (bilgewater) · fonte: `lor/set2/02BW013`
-- `RUN-CRT-criaturas-coralinas` — **Criaturas Coralinas** (bilgewater) · fonte: `lor/set2/02BW014`
-- `RUN-CRT-a-sereia` — **A Sereia** (bilgewater) · fonte: `lor/set2/02BW015`
-- `RUN-CRT-cassinobo` — **Cassinobô** (bilgewater) · fonte: `lor/set2/02BW016`
-- `RUN-CRT-caixeiro-citrico` — **Caixeiro Cítrico** (bilgewater) · fonte: `lor/set2/02BW017`
+- `RUN-CRT-malandro-da-sinuca` — **Zeca do Giz Azul** (bilgewater) · fonte: `lor/set2/02BW009`
+- `RUN-CRT-yordle-vigarista` — **Fininho do Mapa Falso** (bilgewater) · fonte: `lor/set2/02BW011`
+- `RUN-CRT-degoladora-a-espreita` — **Cobradora de Capa Oleada** (bilgewater) · fonte: `lor/set2/02BW013`
+- `RUN-CRT-criaturas-coralinas` — **Miúdos de Recife** (bilgewater) · fonte: `lor/set2/02BW014`
+- `RUN-CRT-a-sereia` — **A Vela-de-Coral** (bilgewater) · fonte: `lor/set2/02BW015`
+- `RUN-CRT-cassinobo` — **Engole-Soldo de Três Rolos** (bilgewater) · fonte: `lor/set2/02BW016`
+- `RUN-CRT-caixeiro-citrico` — **Sebastião da Laranja** (bilgewater) · fonte: `lor/set2/02BW017`
 - `RUN-CRT-bolhurso` — **Bolhurso** (bilgewater) · fonte: `lor/set2/02BW019`
-- `RUN-CRT-cacador-de-escamaminas` — **Caçador de Escamâminas** (bilgewater) · fonte: `lor/set2/02BW021`
-- `RUN-CRT-frota-cacadora` — **Frota Caçadora** (bilgewater) · fonte: `lor/set2/02BW027`
-- `RUN-CRT-rex-correnteza` — **Rex Correnteza** (bilgewater) · fonte: `lor/set2/02BW028`
-- `RUN-CRT-mercador-clandestino` — **Mercador Clandestino** (bilgewater) · fonte: `lor/set2/02BW033`
-- `RUN-CRT-xerife-lariette-rose` — **Xerife Lariette Rose** (bilgewater) · fonte: `lor/set2/02BW035`
-- `RUN-CRT-narval-dourado` — **Narval Dourado** (bilgewater) · fonte: `lor/set2/02BW036`
-- `RUN-CRT-zap-nadajato` — **Zap Nadajato** (bilgewater) · fonte: `lor/set2/02BW038`
-- `RUN-CRT-cacadores-de-peixe-jaula` — **Caçadores de Peixe-Jaula** (bilgewater) · fonte: `lor/set2/02BW039`
-- `RUN-CRT-artilharia-cascuda` — **Artilharia Cascuda** (bilgewater) · fonte: `lor/set2/02BW040`
-- `RUN-CRT-catadores-de-refugo` — **Catadores de Refugo** (bilgewater) · fonte: `lor/set2/02BW047`
-- `RUN-CRT-solista-serena` — **Solista Serena** (bilgewater) · fonte: `lor/set2/02BW050`
-- `RUN-CRT-capataz-farpada` — **Capataz Farpada** (bilgewater) · fonte: `lor/set2/02BW055`
-- `RUN-CRT-mergulhador-evasivo` — **Mergulhador Evasivo** (bilgewater) · fonte: `lor/set2/02BW057`
-- `RUN-CRT-carniceiro-farpado` — **Carniceiro Farpado** (bilgewater) · fonte: `lor/set2/02BW058`
-- `RUN-CRT-corsaria-atiradora` — **Corsária Atiradora** (bilgewater) · fonte: `lor/set2/02BW060`
-- `RUN-CRT-navegadora-nativa` — **Navegadora Nativa** (bilgewater) · fonte: `lor/set2/02BW062`
-- `RUN-CRT-texurso-leal` — **Texurso Leal** (demacia) · fonte: `lor/set2/02DE003`
-- `RUN-CRT-guardiao-da-presa-verde` — **Guardião da Presa Verde** (demacia) · fonte: `lor/set2/02DE004`
-- `RUN-CRT-companheiro-chifrideo` — **Companheiro Chifrídeo** (demacia) · fonte: `lor/set2/02DE008`
-- `RUN-CRT-guarda-grisalho` — **Guarda Grisalho** (demacia) · fonte: `lor/set2/02DE009`
-- `RUN-CRT-genevieve-cordielmo` — **Genevieve Cordielmo** (demacia) · fonte: `lor/set2/02DE010`
-- `RUN-CRT-guerreira-incandescente` — **Guerreira Incandescente** (freljord) · fonte: `lor/set2/02FR001`
-- `RUN-CRT-ursine-caminhalma` — **Ursine Caminhalma** (freljord) · fonte: `lor/set2/02FR005`
-- `RUN-CRT-guerreira-impiedosa` — **Guerreira Impiedosa** (freljord) · fonte: `lor/set2/02FR006`
-- `RUN-CRT-a-colmilhadora` — **A Colmilhadora** (freljord) · fonte: `lor/set2/02FR008`
-- `RUN-CRT-guerreira-lupina` — **Guerreira Lupina** (freljord) · fonte: `lor/set2/02FR009`
-- `RUN-CRT-garras-do-dragao` — **Garras do Dragão** (ionia) · fonte: `lor/set2/02IO001`
-- `RUN-CRT-escamas-do-dragao` — **Escamas do Dragão** (ionia) · fonte: `lor/set2/02IO002`
-- `RUN-CRT-olho-do-dragao` — **Olho do Dragão** (ionia) · fonte: `lor/set2/02IO003`
-- `RUN-CRT-chifres-do-dragao` — **Chifres do Dragão** (ionia) · fonte: `lor/set2/02IO004`
-- `RUN-CRT-o-leviata` — **O Leviatã** (noxus) · fonte: `lor/set2/02NX001`
-- `RUN-CRT-aurok-chifreluzente` — **Aurok Chifreluzente** (noxus) · fonte: `lor/set2/02NX002`
-- `RUN-CRT-demolidora-imperial` — **Demolidora Imperial** (noxus) · fonte: `lor/set2/02NX004`
-- `RUN-CRT-balista-de-ferro` — **Balista de Ferro** (noxus) · fonte: `lor/set2/02NX005`
+- `RUN-CRT-cacador-de-escamaminas` — **Arpoador de Couro Salgado** (bilgewater) · fonte: `lor/set2/02BW021`
+- `RUN-CRT-frota-cacadora` — **Flotilha de Cerco** (bilgewater) · fonte: `lor/set2/02BW027`
+- `RUN-CRT-rex-correnteza` — **Mordedor de Seis Bocas** (bilgewater) · fonte: `lor/set2/02BW028`
+- `RUN-CRT-mercador-clandestino` — **Estêvão Tranca-Fardo** (bilgewater) · fonte: `lor/set2/02BW033`
+- `RUN-CRT-xerife-lariette-rose` — **Alcaide Benedita Ferraz** (bilgewater) · fonte: `lor/set2/02BW035`
+- `RUN-CRT-narval-dourado` — **Espora-de-Cobre** (bilgewater) · fonte: `lor/set2/02BW036`
+- `RUN-CRT-zap-nadajato` — **Sarapó-Estalo** (bilgewater) · fonte: `lor/set2/02BW038`
+- `RUN-CRT-cacadores-de-peixe-jaula` — **Dupla do Covo Pesado** (bilgewater) · fonte: `lor/set2/02BW039`
+- `RUN-CRT-artilharia-cascuda` — **Guaiamu-Obus** (bilgewater) · fonte: `lor/set2/02BW040`
+- `RUN-CRT-catadores-de-refugo` — **Pivetes da Vazante** (bilgewater) · fonte: `lor/set2/02BW047`
+- `RUN-CRT-solista-serena` — **Nadir da Rabeca Mansa** (bilgewater) · fonte: `lor/set2/02BW050`
+- `RUN-CRT-capataz-farpada` — **Encarregada Zilda do Turno** (bilgewater) · fonte: `lor/set2/02BW055`
+- `RUN-CRT-mergulhador-evasivo` — **Cícero Quilha-Funda** (bilgewater) · fonte: `lor/set2/02BW057`
+- `RUN-CRT-carniceiro-farpado` — **Moisés Serra-Osso** (bilgewater) · fonte: `lor/set2/02BW058`
+- `RUN-CRT-corsaria-atiradora` — **Pina Pavio-Curto** (bilgewater) · fonte: `lor/set2/02BW060`
+- `RUN-CRT-navegadora-nativa` — **Dona Cida da Ressaca** (bilgewater) · fonte: `lor/set2/02BW062`
+- `RUN-CRT-texurso-leal` — **Graxaim-de-Mochila** (demacia) · fonte: `lor/set2/02DE003`
+- `RUN-CRT-guardiao-da-presa-verde` — **Gervásio Trilha-Firme** (demacia) · fonte: `lor/set2/02DE004`
+- `RUN-CRT-companheiro-chifrideo` — **Casco-Seco da Serra** (demacia) · fonte: `lor/set2/02DE008`
+- `RUN-CRT-guarda-grisalho` — **Tadeu Barba-de-Musgo** (demacia) · fonte: `lor/set2/02DE009`
+- `RUN-CRT-genevieve-cordielmo` — **Inês Carvalheira** (demacia) · fonte: `lor/set2/02DE010`
+- `RUN-CRT-guerreira-incandescente` — **Dagna Sem-Manto** (freljord) · fonte: `lor/set2/02FR001`
+- `RUN-CRT-ursine-caminhalma` — **Halvar da Serra Cinza** (freljord) · fonte: `lor/set2/02FR005`
+- `RUN-CRT-guerreira-impiedosa` — **Marga Quebra-Proa** (freljord) · fonte: `lor/set2/02FR006`
+- `RUN-CRT-a-colmilhadora` — **Bocarra da Serra** (freljord) · fonte: `lor/set2/02FR008`
+- `RUN-CRT-guerreira-lupina` — **Mila Assobio-Fino** (freljord) · fonte: `lor/set2/02FR009`
+- `RUN-CRT-garras-do-dragao` — **Palma de Bambu** (ionia) · fonte: `lor/set2/02IO001`
+- `RUN-CRT-escamas-do-dragao` — **Dorso de Basalto** (ionia) · fonte: `lor/set2/02IO002`
+- `RUN-CRT-olho-do-dragao` — **Vista de Maré** (ionia) · fonte: `lor/set2/02IO003`
+- `RUN-CRT-chifres-do-dragao` — **Bastão de Cedro** (ionia) · fonte: `lor/set2/02IO004`
+- `RUN-CRT-o-leviata` — **O Quebra-Cais** (noxus) · fonte: `lor/set2/02NX001`
+- `RUN-CRT-aurok-chifreluzente` — **Tarsor Quebra-Tranca** (noxus) · fonte: `lor/set2/02NX002`
+- `RUN-CRT-demolidora-imperial` — **Dina Pólvora-Seca** (noxus) · fonte: `lor/set2/02NX004`
+- `RUN-CRT-balista-de-ferro` — **Bateria de Virolão** (noxus) · fonte: `lor/set2/02NX005`
 - `RUN-CRT-devasta-cidades` — **Devasta-Cidades** (noxus) · fonte: `lor/set2/02NX006`
-- `RUN-CRT-montapresa-encouracado` — **Montapresa Encouraçado** (noxus) · fonte: `lor/set2/02NX010`
-- `RUN-CRT-mecanica-chefe-zevi` — **Mecânica Chefe Zevi** (piltover-zaun) · fonte: `lor/set2/02PZ002`
-- `RUN-CRT-vigias-da-ronda` — **Vigias da Ronda** (piltover-zaun) · fonte: `lor/set2/02PZ005`
-- `RUN-CRT-investigadora-perspicaz` — **Investigadora Perspicaz** (piltover-zaun) · fonte: `lor/set2/02PZ007`
-- `RUN-CRT-investigador-veterano` — **Investigador Veterano** (piltover-zaun) · fonte: `lor/set2/02PZ010`
-- `RUN-CRT-colecionador-da-nunclareira` — **Colecionador da Nunclareira** (shadow-isles) · fonte: `lor/set2/02SI001`
-- `RUN-CRT-videira-vigorosa` — **Videira Vigorosa** (shadow-isles) · fonte: `lor/set2/02SI002`
-- `RUN-CRT-defensora-arruinada` — **Defensora Arruinada** (shadow-isles) · fonte: `lor/set2/02SI004`
-- `RUN-CRT-florimorta-errante` — **Florimorta Errante** (shadow-isles) · fonte: `lor/set2/02SI010`
-- `RUN-CRT-sabichao` — **Sabichão** (bilgewater) · fonte: `lor/set3/03BW003`
-- `RUN-CRT-jack-o-vencedor` — **Jack, o Vencedor** (bilgewater) · fonte: `lor/set3/03BW006`
-- `RUN-CRT-radivinha` — **Rãdivinha** (bilgewater) · fonte: `lor/set3/03BW008`
-- `RUN-CRT-senhor-resmunguejo` — **Senhor Resmunguejo** (bilgewater) · fonte: `lor/set3/03BW015`
-- `RUN-CRT-bolheixe-ondulante` — **Bolheixe Ondulante** (bilgewater) · fonte: `lor/set3/03BW017`
-- `RUN-CRT-vigia-da-dracoguarda` — **Vigia da Dracoguarda** (demacia) · fonte: `lor/set3/03DE003`
-- `RUN-CRT-capita-arrika` — **Capitã Arrika** (demacia) · fonte: `lor/set3/03DE004`
-- `RUN-CRT-pesquisador-academico` — **Pesquisador Acadêmico** (demacia) · fonte: `lor/set3/03DE005`
-- `RUN-CRT-tenente-da-dracoguarda` — **Tenente da Dracoguarda** (demacia) · fonte: `lor/set3/03DE008`
-- `RUN-CRT-supressor-petreo` — **Supressor Pétreo** (demacia) · fonte: `lor/set3/03DE015`
-- `RUN-CRT-aquele-que-encara` — **Aquele que Encara** (freljord) · fonte: `lor/set3/03FR003`
-- `RUN-CRT-troll-devastadora` — **Troll Devastadora** (freljord) · fonte: `lor/set3/03FR005`
-- `RUN-CRT-troll-catador` — **Troll Catador** (freljord) · fonte: `lor/set3/03FR007`
-- `RUN-CRT-rostos-dos-ancestrais` — **Rostos dos Ancestrais** (freljord) · fonte: `lor/set3/03FR010`
-- `RUN-CRT-uzgar-o-anciao` — **Uzgar, o Ancião** (freljord) · fonte: `lor/set3/03FR011`
-- `RUN-CRT-pressagio-dos-ancestrais` — **Presságio dos Ancestrais** (freljord) · fonte: `lor/set3/03FR017`
-- `RUN-CRT-guia-feerico` — **Guia Feérico** (ionia) · fonte: `lor/set3/03IO003`
-- `RUN-CRT-trevor-dorminhao` — **Trevor Dorminhão** (ionia) · fonte: `lor/set3/03IO007`
-- `RUN-CRT-jovem-bruxa` — **Jovem Bruxa** (ionia) · fonte: `lor/set3/03IO010`
-- `RUN-CRT-cuidador-felpudo` — **Cuidador Felpudo** (ionia) · fonte: `lor/set3/03IO018`
-- `RUN-CRT-furins-furtivos` — **Furins Furtivos** (mount-targon) · fonte: `lor/set3/03MT001`
-- `RUN-CRT-estrelacornio-inexperiente` — **Estrelacórnio Inexperiente** (mount-targon) · fonte: `lor/set3/03MT007`
-- `RUN-CRT-arbitro-do-pico` — **Árbitro do Pico** (mount-targon) · fonte: `lor/set3/03MT012`
-- `RUN-CRT-arauta-dos-dragoes` — **Arauta dos Dragões** (mount-targon) · fonte: `lor/set3/03MT014`
-- `RUN-CRT-esmagador-assustado` — **Esmagador Assustado** (mount-targon) · fonte: `lor/set3/03MT016`
-- `RUN-CRT-estrelacornio-resplandecente` — **Estrelacórnio Resplandecente** (mount-targon) · fonte: `lor/set3/03MT020`
-- `RUN-CRT-rahvun-a-lanca-da-alvorada` — **Rahvun, a Lança da Alvorada** (mount-targon) · fonte: `lor/set3/03MT026`
-- `RUN-CRT-escudeira-solari` — **Escudeira Solari** (mount-targon) · fonte: `lor/set3/03MT028`
-- `RUN-CRT-pastora-de-estrelas` — **Pastora de Estrelas** (mount-targon) · fonte: `lor/set3/03MT029`
-- `RUN-CRT-contempladora-de-estrelas` — **Contempladora de Estrelas** (mount-targon) · fonte: `lor/set3/03MT030`
-- `RUN-CRT-vovo-rumul` — **Vovô Rumul** (mount-targon) · fonte: `lor/set3/03MT033`
+- `RUN-CRT-montapresa-encouracado` — **Correio do Queixada** (noxus) · fonte: `lor/set2/02NX010`
+- `RUN-CRT-mecanica-chefe-zevi` — **Mestra Vera Pinho** (piltover-zaun) · fonte: `lor/set2/02PZ002`
+- `RUN-CRT-vigias-da-ronda` — **Rondantes da Ponte Leste** (piltover-zaun) · fonte: `lor/set2/02PZ005`
+- `RUN-CRT-investigadora-perspicaz` — **Perita Júlia Barros** (piltover-zaun) · fonte: `lor/set2/02PZ007`
+- `RUN-CRT-investigador-veterano` — **Bento Caieiras** (piltover-zaun) · fonte: `lor/set2/02PZ010`
+- `RUN-CRT-colecionador-da-nunclareira` — **Ajunta-Tralha da Restinga** (shadow-isles) · fonte: `lor/set2/02SI001`
+- `RUN-CRT-videira-vigorosa` — **Sarça do Trapiche** (shadow-isles) · fonte: `lor/set2/02SI002`
+- `RUN-CRT-defensora-arruinada` — **Vigia sem Rendição** (shadow-isles) · fonte: `lor/set2/02SI004`
+- `RUN-CRT-florimorta-errante` — **Erva-Chamariz** (shadow-isles) · fonte: `lor/set2/02SI010`
+- `RUN-CRT-sabichao` — **Nunes do Ábaco Torto** (bilgewater) · fonte: `lor/set3/03BW003`
+- `RUN-CRT-jack-o-vencedor` — **Zeca Quebra-Queixo** (bilgewater) · fonte: `lor/set3/03BW006`
+- `RUN-CRT-radivinha` — **Cururu da Bacia** (bilgewater) · fonte: `lor/set3/03BW008`
+- `RUN-CRT-senhor-resmunguejo` — **Siri-Carranca** (bilgewater) · fonte: `lor/set3/03BW015`
+- `RUN-CRT-bolheixe-ondulante` — **Cospe-Sal do Tanque** (bilgewater) · fonte: `lor/set3/03BW017`
+- `RUN-CRT-vigia-da-dracoguarda` — **Atalaia da Crista** (demacia) · fonte: `lor/set3/03DE003`
+- `RUN-CRT-capita-arrika` — **Capitã Raquel Mendonça** (demacia) · fonte: `lor/set3/03DE004`
+- `RUN-CRT-pesquisador-academico` — **Naturalista Celina Braga** (demacia) · fonte: `lor/set3/03DE005`
+- `RUN-CRT-tenente-da-dracoguarda` — **Tenente das Correntes** (demacia) · fonte: `lor/set3/03DE008`
+- `RUN-CRT-supressor-petreo` — **Toco de Basalto** (demacia) · fonte: `lor/set3/03DE015`
+- `RUN-CRT-aquele-que-encara` — **Pupila da Ravina** (freljord) · fonte: `lor/set3/03FR003`
+- `RUN-CRT-troll-devastadora` — **Ragna Racha-Tora** (freljord) · fonte: `lor/set3/03FR005`
+- `RUN-CRT-troll-catador` — **Olav Cata-Fivela** (freljord) · fonte: `lor/set3/03FR007`
+- `RUN-CRT-rostos-dos-ancestrais` — **Carrancas da Serra** (freljord) · fonte: `lor/set3/03FR010`
+- `RUN-CRT-uzgar-o-anciao` — **Bramar, o Osso-Largo** (freljord) · fonte: `lor/set3/03FR011`
+- `RUN-CRT-pressagio-dos-ancestrais` — **Ouvinte da Geada** (freljord) · fonte: `lor/set3/03FR017`
+- `RUN-CRT-guia-feerico` — **Lica da Lanterna Verde** (ionia) · fonte: `lor/set3/03IO003`
+- `RUN-CRT-trevor-dorminhao` — **Chico da Rede Torta** (ionia) · fonte: `lor/set3/03IO007`
+- `RUN-CRT-jovem-bruxa` — **Malu da Garrafada** (ionia) · fonte: `lor/set3/03IO010`
+- `RUN-CRT-cuidador-felpudo` — **Tio Noz-Moscada** (ionia) · fonte: `lor/set3/03IO018`
+- `RUN-CRT-furins-furtivos` — **Os Quatro de Fivela** (mount-targon) · fonte: `lor/set3/03MT001`
+- `RUN-CRT-estrelacornio-inexperiente` — **Potro de Faísca Clara** (mount-targon) · fonte: `lor/set3/03MT007`
+- `RUN-CRT-arbitro-do-pico` — **Pesador do Cume** (mount-targon) · fonte: `lor/set3/03MT012`
+- `RUN-CRT-arauta-dos-dragoes` — **Mirela do Fogareiro** (mount-targon) · fonte: `lor/set3/03MT014`
+- `RUN-CRT-esmagador-assustado` — **Penedo Encolhido** (mount-targon) · fonte: `lor/set3/03MT016`
+- `RUN-CRT-estrelacornio-resplandecente` — **Alazão de Farol** (mount-targon) · fonte: `lor/set3/03MT020`
+- `RUN-CRT-rahvun-a-lanca-da-alvorada` — **Belmiro, o Arpão de Sol** (mount-targon) · fonte: `lor/set3/03MT026`
+- `RUN-CRT-escudeira-solari` — **Sônia do Broquel** (mount-targon) · fonte: `lor/set3/03MT028`
+- `RUN-CRT-pastora-de-estrelas` — **Zilda do Rebanho Claro** (mount-targon) · fonte: `lor/set3/03MT029`
+- `RUN-CRT-contempladora-de-estrelas` — **Eulália da Balestilha** (mount-targon) · fonte: `lor/set3/03MT030`
+- `RUN-CRT-vovo-rumul` — **Seu Firmino do Braseiro** (mount-targon) · fonte: `lor/set3/03MT033`
 - `RUN-CRT-brilhoboleta` — **Brilhoboleta** (mount-targon) · fonte: `lor/set3/03MT040`
-- `RUN-CRT-mentor-das-pedras` — **Mentor das Pedras** (mount-targon) · fonte: `lor/set3/03MT041`
-- `RUN-CRT-guardiao-do-sol` — **Guardião do Sol** (mount-targon) · fonte: `lor/set3/03MT044`
-- `RUN-CRT-cygnus-o-cacador-da-lua` — **Cygnus, o Caçador da Lua** (mount-targon) · fonte: `lor/set3/03MT047`
-- `RUN-CRT-doadora-de-dadivas` — **Doadora de Dádivas** (mount-targon) · fonte: `lor/set3/03MT048`
-- `RUN-CRT-forjassol-solari` — **Forjassol Solari** (mount-targon) · fonte: `lor/set3/03MT057`
-- `RUN-CRT-protetor-vigoroso` — **Protetor Vigoroso** (mount-targon) · fonte: `lor/set3/03MT060`
-- `RUN-CRT-faiscologa-avoada` — **Faiscóloga Avoada** (mount-targon) · fonte: `lor/set3/03MT062`
+- `RUN-CRT-mentor-das-pedras` — **Mestre Aprumo** (mount-targon) · fonte: `lor/set3/03MT041`
+- `RUN-CRT-guardiao-do-sol` — **Alferes da Arcada Sul** (mount-targon) · fonte: `lor/set3/03MT044`
+- `RUN-CRT-cygnus-o-cacador-da-lua` — **Nicanor, o Guia do Escuro** (mount-targon) · fonte: `lor/set3/03MT047`
+- `RUN-CRT-doadora-de-dadivas` — **Celina do Cantil** (mount-targon) · fonte: `lor/set3/03MT048`
+- `RUN-CRT-forjassol-solari` — **Anselmo da Bigorna Alta** (mount-targon) · fonte: `lor/set3/03MT057`
+- `RUN-CRT-protetor-vigoroso` — **Arnaldo Costas-Largas** (mount-targon) · fonte: `lor/set3/03MT060`
+- `RUN-CRT-faiscologa-avoada` — **Tânia do Caco Claro** (mount-targon) · fonte: `lor/set3/03MT062`
 - `RUN-CRT-sonhaluna` — **Sonhaluna** (mount-targon) · fonte: `lor/set3/03MT063`
-- `RUN-CRT-ibex-de-cristal` — **Íbex de Cristal** (mount-targon) · fonte: `lor/set3/03MT067`
-- `RUN-CRT-viajante-tyari` — **Viajante Tyari** (mount-targon) · fonte: `lor/set3/03MT071`
-- `RUN-CRT-lunari-portadora-do-anoitecer` — **Lunari Portadora do Anoitecer** (mount-targon) · fonte: `lor/set3/03MT073`
-- `RUN-CRT-sacerdotisa-lunari` — **Sacerdotisa Lunari** (mount-targon) · fonte: `lor/set3/03MT075`
-- `RUN-CRT-vidente-da-montanha` — **Vidente da Montanha** (mount-targon) · fonte: `lor/set3/03MT076`
-- `RUN-CRT-pestinha-estelar` — **Pestinha Estelar** (mount-targon) · fonte: `lor/set3/03MT079`
-- `RUN-CRT-guardiao-da-nascente` — **Guardião da Nascente** (mount-targon) · fonte: `lor/set3/03MT080`
-- `RUN-CRT-peregrinos-da-montanha` — **Peregrinos da Montanha** (mount-targon) · fonte: `lor/set3/03MT081`
-- `RUN-CRT-artista-sonhadora` — **Artista Sonhadora** (mount-targon) · fonte: `lor/set3/03MT086`
-- `RUN-CRT-soldado-solari` — **Soldado Solari** (mount-targon) · fonte: `lor/set3/03MT088`
-- `RUN-CRT-guardia-crescente` — **Guardiã Crescente** (mount-targon) · fonte: `lor/set3/03MT089`
-- `RUN-CRT-cabra-da-montanha` — **Cabra da Montanha** (mount-targon) · fonte: `lor/set3/03MT092`
-- `RUN-CRT-lunari-espreitadora` — **Lunari Espreitadora** (mount-targon) · fonte: `lor/set3/03MT094`
-- `RUN-CRT-sacerdotisa-solari` — **Sacerdotisa Solari** (mount-targon) · fonte: `lor/set3/03MT096`
-- `RUN-CRT-sombras-celestes` — **Sombras Celestes** (mount-targon) · fonte: `lor/set3/03MT216`
-- `RUN-CRT-a-encruzilhada` — **A Encruzilhada** (mount-targon) · fonte: `lor/set3/03MT220`
-- `RUN-CRT-as-presas` — **As Presas** (mount-targon) · fonte: `lor/set3/03MT221`
-- `RUN-CRT-tecela-de-runas` — **Tecelã de Runas** (noxus) · fonte: `lor/set3/03NX001`
-- `RUN-CRT-arrel-a-rastreadora` — **Arrel, a Rastreadora** (noxus) · fonte: `lor/set3/03NX002`
-- `RUN-CRT-escudeiro-da-lamina` — **Escudeiro da Lâmina** (noxus) · fonte: `lor/set3/03NX003`
-- `RUN-CRT-cacadora-brutal` — **Caçadora Brutal** (noxus) · fonte: `lor/set3/03NX005`
-- `RUN-CRT-cavaleira-colerica` — **Cavaleira Colérica** (noxus) · fonte: `lor/set3/03NX009`
-- `RUN-CRT-balisticobo` — **Balísticobô** (piltover-zaun) · fonte: `lor/set3/03PZ005`
-- `RUN-CRT-mimica-mecanizada` — **Mímica Mecanizada** (piltover-zaun) · fonte: `lor/set3/03PZ010`
-- `RUN-CRT-equipaniaco-armado` — **Equipaníaco Armado** (piltover-zaun) · fonte: `lor/set3/03PZ012`
-- `RUN-CRT-espreitador-eternebroso` — **Espreitador Eternebroso** (shadow-isles) · fonte: `lor/set3/03SI001`
+- `RUN-CRT-ibex-de-cristal` — **Carneiro de Sal-Gema** (mount-targon) · fonte: `lor/set3/03MT067`
+- `RUN-CRT-viajante-tyari` — **Ramiro das Cartas** (mount-targon) · fonte: `lor/set3/03MT071`
+- `RUN-CRT-lunari-portadora-do-anoitecer` — **Tereza do Breu Raso** (mount-targon) · fonte: `lor/set3/03MT073`
+- `RUN-CRT-sacerdotisa-lunari` — **Noemi do Orvalho Frio** (mount-targon) · fonte: `lor/set3/03MT075`
+- `RUN-CRT-vidente-da-montanha` — **Seu Romão do Granizo** (mount-targon) · fonte: `lor/set3/03MT076`
+- `RUN-CRT-pestinha-estelar` — **Fuinha de Botão** (mount-targon) · fonte: `lor/set3/03MT079`
+- `RUN-CRT-guardiao-da-nascente` — **Nélio da Bica Quente** (mount-targon) · fonte: `lor/set3/03MT080`
+- `RUN-CRT-peregrinos-da-montanha` — **Fila do Bordão** (mount-targon) · fonte: `lor/set3/03MT081`
+- `RUN-CRT-artista-sonhadora` — **Rina da Brocha** (mount-targon) · fonte: `lor/set3/03MT086`
+- `RUN-CRT-soldado-solari` — **Rondante da Guarita Alta** (mount-targon) · fonte: `lor/set3/03MT088`
+- `RUN-CRT-guardia-crescente` — **Célia da Hora Ruiva** (mount-targon) · fonte: `lor/set3/03MT089`
+- `RUN-CRT-cabra-da-montanha` — **Chifruda do Sal Grosso** (mount-targon) · fonte: `lor/set3/03MT092`
+- `RUN-CRT-lunari-espreitadora` — **Sílvia do Cesto de Figo** (mount-targon) · fonte: `lor/set3/03MT094`
+- `RUN-CRT-sacerdotisa-solari` — **Beata do Turíbulo** (mount-targon) · fonte: `lor/set3/03MT096`
+- `RUN-CRT-sombras-celestes` — **Dupla da Fresta Alta** (mount-targon) · fonte: `lor/set3/03MT216`
+- `RUN-CRT-a-encruzilhada` — **Vulto da Bifurcação** (mount-targon) · fonte: `lor/set3/03MT220`
+- `RUN-CRT-as-presas` — **Mastim da Neblina** (mount-targon) · fonte: `lor/set3/03MT221`
+- `RUN-CRT-tecela-de-runas` — **Marlene do Cinzel** (noxus) · fonte: `lor/set3/03NX001`
+- `RUN-CRT-arrel-a-rastreadora` — **Cármen, a Fareja-Lama** (noxus) · fonte: `lor/set3/03NX002`
+- `RUN-CRT-escudeiro-da-lamina` — **Gino Pedra-Seca** (noxus) · fonte: `lor/set3/03NX003`
+- `RUN-CRT-cacadora-brutal` — **Brígida Corta-Trilha** (noxus) · fonte: `lor/set3/03NX005`
+- `RUN-CRT-cavaleira-colerica` — **Nádia Casco-Duro** (noxus) · fonte: `lor/set3/03NX009`
+- `RUN-CRT-balisticobo` — **Caldeira Boca-de-Tiro** (piltover-zaun) · fonte: `lor/set3/03PZ005`
+- `RUN-CRT-mimica-mecanizada` — **Vânia Mão-de-Dobra** (piltover-zaun) · fonte: `lor/set3/03PZ010`
+- `RUN-CRT-equipaniaco-armado` — **Tonho Chave-de-Grifa** (piltover-zaun) · fonte: `lor/set3/03PZ012`
+- `RUN-CRT-espreitador-eternebroso` — **Enguiço de Estiva** (shadow-isles) · fonte: `lor/set3/03SI001`
 - `RUN-CRT-assombrofera` — **Assombrofera** (shadow-isles) · fonte: `lor/set3/03SI006`
-- `RUN-CRT-cavaleiro-do-crepusculo` — **Cavaleiro do Crepúsculo** (shadow-isles) · fonte: `lor/set3/03SI010`
-- `RUN-CRT-observador-inoportuno` — **Observador Inoportuno** (shadow-isles) · fonte: `lor/set3/03SI015`
-- `RUN-CRT-rex-destruido` — **Rex Destruído** (bilgewater) · fonte: `lor/set4/04BW016`
-- `RUN-CRT-lorde-honroso` — **Lorde Honroso** (demacia) · fonte: `lor/set4/04DE001`
-- `RUN-CRT-rastreadora-fervente` — **Rastreadora Fervente** (demacia) · fonte: `lor/set4/04DE004`
-- `RUN-CRT-cithria-dama-das-nuvens` — **Cithria, Dama das Nuvens** (demacia) · fonte: `lor/set4/04DE005`
-- `RUN-CRT-escudeira-penitente` — **Escudeira Penitente** (demacia) · fonte: `lor/set4/04DE007`
-- `RUN-CRT-cavaleiro-galante` — **Cavaleiro Galante** (demacia) · fonte: `lor/set4/04DE009`
-- `RUN-CRT-rei-jarvan-iii` — **Rei Jarvan III** (demacia) · fonte: `lor/set4/04DE010`
-- `RUN-CRT-petricornio-imponente` — **Petricórnio Imponente** (demacia) · fonte: `lor/set4/04DE013`
-- `RUN-CRT-lanchinho-de-dragao` — **Lanchinho de Dragão** (demacia) · fonte: `lor/set4/04DE014`
-- `RUN-CRT-esquadrilha-de-rapina` — **Esquadrilha de Rapina** (demacia) · fonte: `lor/set4/04DE015`
-- `RUN-CRT-dracoguarda-destruido` — **Dracoguarda Destruído** (demacia) · fonte: `lor/set4/04DE020`
-- `RUN-CRT-inquisidor-draklorn` — **Inquisidor Draklorn** (freljord) · fonte: `lor/set4/04FR006`
-- `RUN-CRT-musicos-de-batalha` — **Músicos de Batalha** (ionia) · fonte: `lor/set4/04IO001`
-- `RUN-CRT-zinneia-crescendo-de-aco` — **Zinneia, Crescendo de Aço** (ionia) · fonte: `lor/set4/04IO002`
-- `RUN-CRT-lamina-florescente` — **Lâmina Florescente** (ionia) · fonte: `lor/set4/04IO004`
-- `RUN-CRT-defensor-costeiro` — **Defensor Costeiro** (ionia) · fonte: `lor/set4/04IO006`
-- `RUN-CRT-dancarina-das-fitas` — **Dançarina das Fitas** (ionia) · fonte: `lor/set4/04IO009`
-- `RUN-CRT-protetor-sagrado` — **Protetor Sagrado** (ionia) · fonte: `lor/set4/04IO013`
-- `RUN-CRT-aprendiz-das-sombras` — **Aprendiz das Sombras** (ionia) · fonte: `lor/set4/04IO014`
-- `RUN-CRT-gotinha-dancante` — **Gotinha Dançante** (ionia) · fonte: `lor/set4/04IO015`
-- `RUN-CRT-cardume-disperso` — **Cardume Disperso** (ionia) · fonte: `lor/set4/04IO020`
+- `RUN-CRT-cavaleiro-do-crepusculo` — **Rondante da Catraca** (shadow-isles) · fonte: `lor/set3/03SI010`
+- `RUN-CRT-observador-inoportuno` — **Fofoqueiro de Escotilha** (shadow-isles) · fonte: `lor/set3/03SI015`
+- `RUN-CRT-rex-destruido` — **Cação de Caldeira** (bilgewater) · fonte: `lor/set4/04BW016`
+- `RUN-CRT-lorde-honroso` — **Heitor Sola-Reta** (demacia) · fonte: `lor/set4/04DE001`
+- `RUN-CRT-rastreadora-fervente` — **Lívia Bota-de-Lama** (demacia) · fonte: `lor/set4/04DE004`
+- `RUN-CRT-cithria-dama-das-nuvens` — **Teresa Voo-Largo** (demacia) · fonte: `lor/set4/04DE005`
+- `RUN-CRT-escudeira-penitente` — **Marta Turno-Frio** (demacia) · fonte: `lor/set4/04DE007`
+- `RUN-CRT-cavaleiro-galante` — **Otávio Peito-Aberto** (demacia) · fonte: `lor/set4/04DE009`
+- `RUN-CRT-rei-jarvan-iii` — **Dom Gaspar da Serra** (demacia) · fonte: `lor/set4/04DE010`
+- `RUN-CRT-petricornio-imponente` — **Gavião-de-Fardo** (demacia) · fonte: `lor/set4/04DE013`
+- `RUN-CRT-lanchinho-de-dragao` — **Carneiro Toca-Sino** (demacia) · fonte: `lor/set4/04DE014`
+- `RUN-CRT-esquadrilha-de-rapina` — **Turma do Poleiro-Alto** (demacia) · fonte: `lor/set4/04DE015`
+- `RUN-CRT-dracoguarda-destruido` — **Lanceiro de Cumeeira** (demacia) · fonte: `lor/set4/04DE020`
+- `RUN-CRT-inquisidor-draklorn` — **Vitorino Tranca-Paiol** (freljord) · fonte: `lor/set4/04FR006`
+- `RUN-CRT-musicos-de-batalha` — **Batuque da Ponte** (ionia) · fonte: `lor/set4/04IO001`
+- `RUN-CRT-zinneia-crescendo-de-aco` — **Soraia Compasso-Fino** (ionia) · fonte: `lor/set4/04IO002`
+- `RUN-CRT-lamina-florescente` — **Rute Poda-Fina** (ionia) · fonte: `lor/set4/04IO004`
+- `RUN-CRT-defensor-costeiro` — **Hélio Sopra-Búzio** (ionia) · fonte: `lor/set4/04IO006`
+- `RUN-CRT-dancarina-das-fitas` — **Tânia Giro-de-Telha** (ionia) · fonte: `lor/set4/04IO009`
+- `RUN-CRT-protetor-sagrado` — **Anselmo Zela-Fonte** (ionia) · fonte: `lor/set4/04IO013`
+- `RUN-CRT-aprendiz-das-sombras` — **Renato Telha-Muda** (ionia) · fonte: `lor/set4/04IO014`
+- `RUN-CRT-gotinha-dancante` — **Bolinha de Cacimba** (ionia) · fonte: `lor/set4/04IO015`
+- `RUN-CRT-cardume-disperso` — **Piabas de Farol** (ionia) · fonte: `lor/set4/04IO020`
 - `RUN-CRT-quebra-pedras` — **Quebra-pedras** (mount-targon) · fonte: `lor/set4/04MT002`
-- `RUN-CRT-azupora` — **Azuporã** (mount-targon) · fonte: `lor/set4/04MT004`
+- `RUN-CRT-azupora` — **Curió-de-Crista** (mount-targon) · fonte: `lor/set4/04MT004`
 - `RUN-CRT-lasquinha` — **Lasquinha** (mount-targon) · fonte: `lor/set4/04MT005`
-- `RUN-CRT-ibex-amedrontado` — **Íbex Amedrontado** (mount-targon) · fonte: `lor/set4/04MT018`
-- `RUN-CRT-espia-da-rosa-negra` — **Espiã da Rosa Negra** (noxus) · fonte: `lor/set4/04NX006`
-- `RUN-CRT-atakhan-emissario-da-devastacao` — **Atakhan, Emissário da Devastação** (noxus) · fonte: `lor/set4/04NX007`
-- `RUN-CRT-estrategista-indomavel` — **Estrategista Indomável** (noxus) · fonte: `lor/set4/04NX008`
-- `RUN-CRT-espinho-da-rosa` — **Espinho da Rosa** (noxus) · fonte: `lor/set4/04NX010`
-- `RUN-CRT-desafiador-emerito` — **Desafiador Emérito** (noxus) · fonte: `lor/set4/04NX021`
-- `RUN-CRT-desafiadora-destruida` — **Desafiadora Destruída** (noxus) · fonte: `lor/set4/04NX022`
-- `RUN-CRT-skatista-sagaz` — **Skatista Sagaz** (piltover-zaun) · fonte: `lor/set4/04PZ004`
-- `RUN-CRT-chireano-do-sumidouro` — **Chireano do Sumidouro** (piltover-zaun) · fonte: `lor/set4/04PZ005`
-- `RUN-CRT-perfeccionista-pratica` — **Perfeccionista Prática** (piltover-zaun) · fonte: `lor/set4/04PZ012`
-- `RUN-CRT-adaptatron-3000` — **Adaptatron 3000** (piltover-zaun) · fonte: `lor/set4/04PZ015`
-- `RUN-CRT-bumbuino` — **Bumbuíno** (piltover-zaun) · fonte: `lor/set4/04PZ016`
-- `RUN-CRT-trocobo-defeituoso` — **Trocobô Defeituoso** (piltover-zaun) · fonte: `lor/set4/04PZ020`
-- `RUN-CRT-aprendiz-de-cronomante` — **Aprendiz de Cronomante** (shurima) · fonte: `lor/set4/04SH001`
-- `RUN-CRT-ceifeiro-baccai` — **Ceifeiro Baccai** (shurima) · fonte: `lor/set4/04SH002`
-- `RUN-CRT-saqueador-sanguinario` — **Saqueador Sanguinário** (shurima) · fonte: `lor/set4/04SH005`
-- `RUN-CRT-baccai-enfurecido` — **Baccai Enfurecido** (shurima) · fonte: `lor/set4/04SH009`
-- `RUN-CRT-pesquisadoras-de-xenotipo` — **Pesquisadoras de Xenótipo** (shurima) · fonte: `lor/set4/04SH011`
-- `RUN-CRT-hierofante-consagrado` — **Hierofante Consagrado** (shurima) · fonte: `lor/set4/04SH012`
-- `RUN-CRT-raz-sanguescama` — **Raz Sanguescama** (shurima) · fonte: `lor/set4/04SH015`
-- `RUN-CRT-khahiri-o-regressado` — **Khahiri, o Regressado** (shurima) · fonte: `lor/set4/04SH021`
-- `RUN-CRT-vigilante-das-dunas` — **Vigilante das Dunas** (shurima) · fonte: `lor/set4/04SH026`
-- `RUN-CRT-trituradora-impiedosa` — **Trituradora Impiedosa** (shurima) · fonte: `lor/set4/04SH032`
-- `RUN-CRT-a-mao-do-relogio` — **A Mão do Relógio** (shurima) · fonte: `lor/set4/04SH034`
-- `RUN-CRT-saltador-de-pedras` — **Saltador de Pedras** (shurima) · fonte: `lor/set4/04SH038`
-- `RUN-CRT-vigilante-do-sai` — **Vigilante do Sai** (shurima) · fonte: `lor/set4/04SH041`
-- `RUN-CRT-curador-mecanizado` — **Curador Mecanizado** (shurima) · fonte: `lor/set4/04SH044`
-- `RUN-CRT-quimera-de-arenito` — **Quimera de Arenito** (shurima) · fonte: `lor/set4/04SH046`
-- `RUN-CRT-cacadora-de-tesouros` — **Caçadora de Tesouros** (shurima) · fonte: `lor/set4/04SH054`
-- `RUN-CRT-exploradora-das-ruinas` — **Exploradora das Ruínas** (shurima) · fonte: `lor/set4/04SH055`
+- `RUN-CRT-ibex-amedrontado` — **Cabrito Casco-Tonto** (mount-targon) · fonte: `lor/set4/04MT018`
+- `RUN-CRT-espia-da-rosa-negra` — **Odete Lacre-Baixo** (noxus) · fonte: `lor/set4/04NX006`
+- `RUN-CRT-atakhan-emissario-da-devastacao` — **Bramor, Bicho do Cadeado** (noxus) · fonte: `lor/set4/04NX007`
+- `RUN-CRT-estrategista-indomavel` — **Regina Carta-Seca** (noxus) · fonte: `lor/set4/04NX008`
+- `RUN-CRT-espinho-da-rosa` — **Ivo Recado-Frio** (noxus) · fonte: `lor/set4/04NX010`
+- `RUN-CRT-desafiador-emerito` — **Valdir Areia-Velha** (noxus) · fonte: `lor/set4/04NX021`
+- `RUN-CRT-desafiadora-destruida` — **Dulce Círculo-Quebrado** (noxus) · fonte: `lor/set4/04NX022`
+- `RUN-CRT-skatista-sagaz` — **Davi Roda-de-Cobre** (piltover-zaun) · fonte: `lor/set4/04PZ004`
+- `RUN-CRT-chireano-do-sumidouro` — **Orelhudo de Bueiro** (piltover-zaun) · fonte: `lor/set4/04PZ005`
+- `RUN-CRT-perfeccionista-pratica` — **Denise Paquímetro-Fino** (piltover-zaun) · fonte: `lor/set4/04PZ012`
+- `RUN-CRT-adaptatron-3000` — **Trocão de Três Braços** (piltover-zaun) · fonte: `lor/set4/04PZ015`
+- `RUN-CRT-bumbuino` — **Saguizinho de Pavio** (piltover-zaun) · fonte: `lor/set4/04PZ016`
+- `RUN-CRT-trocobo-defeituoso` — **Baleiro Troca-Peça** (piltover-zaun) · fonte: `lor/set4/04PZ020`
+- `RUN-CRT-aprendiz-de-cronomante` — **Nabil Hora-de-Areia** (shurima) · fonte: `lor/set4/04SH001`
+- `RUN-CRT-ceifeiro-baccai` — **Foiceiro de Cova-Seca** (shurima) · fonte: `lor/set4/04SH002`
+- `RUN-CRT-saqueador-sanguinario` — **Ramiro Fura-Odre** (shurima) · fonte: `lor/set4/04SH005`
+- `RUN-CRT-baccai-enfurecido` — **Escaldado das Dunas** (shurima) · fonte: `lor/set4/04SH009`
+- `RUN-CRT-pesquisadoras-de-xenotipo` — **Cadernistas da Areia** (shurima) · fonte: `lor/set4/04SH011`
+- `RUN-CRT-hierofante-consagrado` — **Oficiante do Meio-Dia** (shurima) · fonte: `lor/set4/04SH012`
+- `RUN-CRT-raz-sanguescama` — **Tarim Dente-de-Cobre** (shurima) · fonte: `lor/set4/04SH015`
+- `RUN-CRT-khahiri-o-regressado` — **Fadel da Volta Longa** (shurima) · fonte: `lor/set4/04SH021`
+- `RUN-CRT-vigilante-das-dunas` — **Atalaia do Poço** (shurima) · fonte: `lor/set4/04SH026`
+- `RUN-CRT-trituradora-impiedosa` — **Rachadora de Cânion** (shurima) · fonte: `lor/set4/04SH032`
+- `RUN-CRT-a-mao-do-relogio` — **Catraca de Latão** (shurima) · fonte: `lor/set4/04SH034`
+- `RUN-CRT-saltador-de-pedras` — **Corredor de Cornija** (shurima) · fonte: `lor/set4/04SH038`
+- `RUN-CRT-vigilante-do-sai` — **Batedor de Chão Oco** (shurima) · fonte: `lor/set4/04SH041`
+- `RUN-CRT-curador-mecanizado` — **Caldeireiro do Oásis** (shurima) · fonte: `lor/set4/04SH044`
+- `RUN-CRT-quimera-de-arenito` — **Mastim de Cal e Vapor** (shurima) · fonte: `lor/set4/04SH046`
+- `RUN-CRT-cacadora-de-tesouros` — **Garimpeira de Beco** (shurima) · fonte: `lor/set4/04SH054`
+- `RUN-CRT-exploradora-das-ruinas` — **Escovadora de Laje** (shurima) · fonte: `lor/set4/04SH055`
 - `RUN-CRT-barganhadora` — **Barganhadora** (shurima) · fonte: `lor/set4/04SH056`
-- `RUN-CRT-marechal-inspiradora` — **Marechal Inspiradora** (shurima) · fonte: `lor/set4/04SH057`
-- `RUN-CRT-artifice-das-areias` — **Artífice das Areias** (shurima) · fonte: `lor/set4/04SH058`
+- `RUN-CRT-marechal-inspiradora` — **Sargenta da Ventania** (shurima) · fonte: `lor/set4/04SH057`
+- `RUN-CRT-artifice-das-areias` — **Oleiro de Trincheira** (shurima) · fonte: `lor/set4/04SH058`
 - `RUN-CRT-profetisa` — **Profetisa** (shurima) · fonte: `lor/set4/04SH072`
-- `RUN-CRT-voz-dos-reerguidos` — **Voz dos Reerguidos** (shurima) · fonte: `lor/set4/04SH077`
-- `RUN-CRT-fiandeira-baccai` — **Fiandeira Baccai** (shurima) · fonte: `lor/set4/04SH081`
-- `RUN-CRT-naturalista-do-deserto` — **Naturalista do Deserto** (shurima) · fonte: `lor/set4/04SH089`
-- `RUN-CRT-khahiri-o-aluno` — **Khahiri, o Aluno** (shurima) · fonte: `lor/set4/04SH091`
-- `RUN-CRT-guardia-do-sacrario` — **Guardiã do Sacrário** (shurima) · fonte: `lor/set4/04SH097`
-- `RUN-CRT-conselheiros-devotos` — **Conselheiros Devotos** (shurima) · fonte: `lor/set4/04SH101`
-- `RUN-CRT-embaixadora-dourada` — **Embaixadora Dourada** (shurima) · fonte: `lor/set4/04SH102`
-- `RUN-CRT-cacadora-implacavel` — **Caçadora Implacável** (shurima) · fonte: `lor/set4/04SH103`
+- `RUN-CRT-voz-dos-reerguidos` — **Pregoeiro dos Canais** (shurima) · fonte: `lor/set4/04SH077`
+- `RUN-CRT-fiandeira-baccai` — **Trançadeira da Gruta** (shurima) · fonte: `lor/set4/04SH081`
+- `RUN-CRT-naturalista-do-deserto` — **Ervanário do Chapadão** (shurima) · fonte: `lor/set4/04SH089`
+- `RUN-CRT-khahiri-o-aluno` — **Fadel, o Copista** (shurima) · fonte: `lor/set4/04SH091`
+- `RUN-CRT-guardia-do-sacrario` — **Chaveira das Câmaras** (shurima) · fonte: `lor/set4/04SH097`
+- `RUN-CRT-conselheiros-devotos` — **Meirinhos da Cisterna** (shurima) · fonte: `lor/set4/04SH101`
+- `RUN-CRT-embaixadora-dourada` — **Comissária das Tâmaras** (shurima) · fonte: `lor/set4/04SH102`
+- `RUN-CRT-cacadora-implacavel` — **Rastreadora de Frete** (shurima) · fonte: `lor/set4/04SH103`
 - `RUN-CRT-preservacionista` — **Preservacionista** (shurima) · fonte: `lor/set4/04SH104`
-- `RUN-CRT-larapia-de-vekaura` — **Larápia de Vekaura** (shurima) · fonte: `lor/set4/04SH125`
-- `RUN-CRT-errante-de-vekaura` — **Errante de Vekaura** (shurima) · fonte: `lor/set4/04SH128`
-- `RUN-CRT-brutamontes-de-vekaura` — **Brutamontes de Vekaura** (shurima) · fonte: `lor/set4/04SH129`
-- `RUN-CRT-enxame-ruidoso` — **Enxame Ruidoso** (shurima) · fonte: `lor/set4/04SH137`
-- `RUN-CRT-icone-decadente` — **Ícone Decadente** (shadow-isles) · fonte: `lor/set4/04SI003`
-- `RUN-CRT-as-asas-e-a-onda` — **As Asas e a Onda** (shadow-isles) · fonte: `lor/set4/04SI004`
-- `RUN-CRT-mae-mascarada` — **Mãe Mascarada** (shadow-isles) · fonte: `lor/set4/04SI013`
-- `RUN-CRT-parasita-espiritual` — **Parasita Espiritual ** (shadow-isles) · fonte: `lor/set4/04SI016`
-- `RUN-CRT-hidravinha-intrusa` — **Hidravinha Intrusa** (shadow-isles) · fonte: `lor/set4/04SI053`
-- `RUN-CRT-soldada-camavorana` — **Soldada Camavorana** (shadow-isles) · fonte: `lor/set4/04SI054`
+- `RUN-CRT-larapia-de-vekaura` — **Agarra-Bolsa do Telhado** (shurima) · fonte: `lor/set4/04SH125`
+- `RUN-CRT-errante-de-vekaura` — **Guia de Atalho Seco** (shurima) · fonte: `lor/set4/04SH128`
+- `RUN-CRT-brutamontes-de-vekaura` — **Parrudo do Bazar** (shurima) · fonte: `lor/set4/04SH129`
+- `RUN-CRT-enxame-ruidoso` — **Zoada de Asa Dura** (shurima) · fonte: `lor/set4/04SH137`
+- `RUN-CRT-icone-decadente` — **Fidalgo de Renda Podre** (shadow-isles) · fonte: `lor/set4/04SI003`
+- `RUN-CRT-as-asas-e-a-onda` — **As Duas Vozes do Recife** (shadow-isles) · fonte: `lor/set4/04SI004`
+- `RUN-CRT-mae-mascarada` — **Ama do Rosto de Gesso** (shadow-isles) · fonte: `lor/set4/04SI013`
+- `RUN-CRT-parasita-espiritual` — **Lapa de Calafrio ** (shadow-isles) · fonte: `lor/set4/04SI016`
+- `RUN-CRT-hidravinha-intrusa` — **Cipó de Agarre** (shadow-isles) · fonte: `lor/set4/04SI053`
+- `RUN-CRT-soldada-camavorana` — **Sentinela sem Muralha** (shadow-isles) · fonte: `lor/set4/04SI054`
 - `RUN-CRT-arirolvo` — **Arirolvo** (bandle-city) · fonte: `lor/set5/05BC004`
-- `RUN-CRT-donzelas-das-algas` — **Donzelas das Algas** (bandle-city) · fonte: `lor/set5/05BC005`
-- `RUN-CRT-o-arsenal` — **O Arsenal** (bandle-city) · fonte: `lor/set5/05BC006`
-- `RUN-CRT-empilhadores-de-pedras` — **Empilhadores de Pedras** (bandle-city) · fonte: `lor/set5/05BC007`
-- `RUN-CRT-treinador-de-tubaroes` — **Treinador de Tubarões** (bandle-city) · fonte: `lor/set5/05BC010`
-- `RUN-CRT-cavaleiro-pomposo` — **Cavaleiro Pomposo** (bandle-city) · fonte: `lor/set5/05BC018`
+- `RUN-CRT-donzelas-das-algas` — **Trio da Tigela Verde** (bandle-city) · fonte: `lor/set5/05BC005`
+- `RUN-CRT-o-arsenal` — **O Balaio de Ferro** (bandle-city) · fonte: `lor/set5/05BC006`
+- `RUN-CRT-empilhadores-de-pedras` — **Dupla do Calhau Torto** (bandle-city) · fonte: `lor/set5/05BC007`
+- `RUN-CRT-treinador-de-tubaroes` — **Amansador de Cação** (bandle-city) · fonte: `lor/set5/05BC010`
+- `RUN-CRT-cavaleiro-pomposo` — **Ginete do Bode Enfeitado** (bandle-city) · fonte: `lor/set5/05BC018`
 - `RUN-CRT-peximboi` — **Peximboi** (bandle-city) · fonte: `lor/set5/05BC023`
-- `RUN-CRT-granadeiro-bronco` — **Granadeiro Bronco** (bandle-city) · fonte: `lor/set5/05BC039`
-- `RUN-CRT-punho-de-trovao` — **Punho de Trovão** (bandle-city) · fonte: `lor/set5/05BC046`
+- `RUN-CRT-granadeiro-bronco` — **Fogueteiro de Quintal** (bandle-city) · fonte: `lor/set5/05BC039`
+- `RUN-CRT-punho-de-trovao` — **Faísca do Tablado** (bandle-city) · fonte: `lor/set5/05BC046`
 - `RUN-CRT-conquiliologista` — **Conquiliologista** (bandle-city) · fonte: `lor/set5/05BC049`
-- `RUN-CRT-benemona` — **Benêmona** (bandle-city) · fonte: `lor/set5/05BC050`
-- `RUN-CRT-monja-dos-ventos` — **Monja dos Ventos** (bandle-city) · fonte: `lor/set5/05BC056`
-- `RUN-CRT-alfaiate-esnobe` — **Alfaiate Esnobe** (bandle-city) · fonte: `lor/set5/05BC057`
-- `RUN-CRT-guerreira-do-tornado` — **Guerreira do Tornado** (bandle-city) · fonte: `lor/set5/05BC063`
-- `RUN-CRT-yordle-palestrinha` — **Yordle Palestrinha** (bandle-city) · fonte: `lor/set5/05BC069`
-- `RUN-CRT-ava-dedicada` — **Ava Dedicada** (bandle-city) · fonte: `lor/set5/05BC070`
-- `RUN-CRT-quimica-criativa` — **Química Criativa** (bandle-city) · fonte: `lor/set5/05BC073`
+- `RUN-CRT-benemona` — **Pompom da Clareira** (bandle-city) · fonte: `lor/set5/05BC050`
+- `RUN-CRT-monja-dos-ventos` — **Eremita das Fitas** (bandle-city) · fonte: `lor/set5/05BC056`
+- `RUN-CRT-alfaiate-esnobe` — **Tesoura de Nariz Alto** (bandle-city) · fonte: `lor/set5/05BC057`
+- `RUN-CRT-guerreira-do-tornado` — **Bela Brisalta** (bandle-city) · fonte: `lor/set5/05BC063`
+- `RUN-CRT-yordle-palestrinha` — **Amadeu Palpite** (bandle-city) · fonte: `lor/set5/05BC069`
+- `RUN-CRT-ava-dedicada` — **Tainá Fita-Verde** (bandle-city) · fonte: `lor/set5/05BC070`
+- `RUN-CRT-quimica-criativa` — **Bia Resina** (bandle-city) · fonte: `lor/set5/05BC073`
 - `RUN-CRT-chio` — **Chio** (bandle-city) · fonte: `lor/set5/05BC084`
-- `RUN-CRT-sentinato-arruaceiro` — **Sentinato Arruaceiro** (bandle-city) · fonte: `lor/set5/05BC085`
-- `RUN-CRT-promoter-da-arena` — **Promoter da Arena** (bandle-city) · fonte: `lor/set5/05BC091`
-- `RUN-CRT-acolito-bulboscuro` — **Acólito Bulboscuro** (bandle-city) · fonte: `lor/set5/05BC094`
-- `RUN-CRT-tenor-do-terror` — **Tenor do Terror** (bandle-city) · fonte: `lor/set5/05BC096`
-- `RUN-CRT-catalisador-desequilibrado` — **Catalisador Desequilibrado** (bandle-city) · fonte: `lor/set5/05BC098`
-- `RUN-CRT-escoteiro-bombado` — **Escoteiro Bombado** (bandle-city) · fonte: `lor/set5/05BC099`
-- `RUN-CRT-feiticeiro-fastidioso` — **Feiticeiro Fastidioso** (bandle-city) · fonte: `lor/set5/05BC102`
-- `RUN-CRT-fuzinusculos` — **Fuzinúsculos** (bandle-city) · fonte: `lor/set5/05BC105`
+- `RUN-CRT-sentinato-arruaceiro` — **Tonico Caneca-Torta** (bandle-city) · fonte: `lor/set5/05BC085`
+- `RUN-CRT-promoter-da-arena` — **Gervásio Pregão** (bandle-city) · fonte: `lor/set5/05BC091`
+- `RUN-CRT-acolito-bulboscuro` — **Justino Orvalho** (bandle-city) · fonte: `lor/set5/05BC094`
+- `RUN-CRT-tenor-do-terror` — **Serafim Goela-Alta** (bandle-city) · fonte: `lor/set5/05BC096`
+- `RUN-CRT-catalisador-desequilibrado` — **Mirela Curto-Fio** (bandle-city) · fonte: `lor/set5/05BC098`
+- `RUN-CRT-escoteiro-bombado` — **Valdemar Fardo-Duro** (bandle-city) · fonte: `lor/set5/05BC099`
+- `RUN-CRT-feiticeiro-fastidioso` — **Isidoro Mata-Borrão** (bandle-city) · fonte: `lor/set5/05BC102`
+- `RUN-CRT-fuzinusculos` — **Bateria de Caroço** (bandle-city) · fonte: `lor/set5/05BC105`
 - `RUN-CRT-resmunguesma` — **Resmunguesma** (bandle-city) · fonte: `lor/set5/05BC106`
-- `RUN-CRT-yordle-explorador` — **Yordle Explorador** (bandle-city) · fonte: `lor/set5/05BC108`
-- `RUN-CRT-alpinista-erudito` — **Alpinista Erudito** (bandle-city) · fonte: `lor/set5/05BC110`
-- `RUN-CRT-prefeito-de-bandopolis` — **Prefeito de Bandópolis** (bandle-city) · fonte: `lor/set5/05BC116`
+- `RUN-CRT-yordle-explorador` — **Gaspar Enseada** (bandle-city) · fonte: `lor/set5/05BC108`
+- `RUN-CRT-alpinista-erudito` — **Juvenal Cascalho** (bandle-city) · fonte: `lor/set5/05BC110`
+- `RUN-CRT-prefeito-de-bandopolis` — **Aureliano Carimbo** (bandle-city) · fonte: `lor/set5/05BC116`
 - `RUN-CRT-tropa` — **Tropa** (bandle-city) · fonte: `lor/set5/05BC119`
-- `RUN-CRT-capitao-yordle` — **Capitão Yordle** (bandle-city) · fonte: `lor/set5/05BC120`
-- `RUN-CRT-yordle-novato` — **Yordle Novato** (bandle-city) · fonte: `lor/set5/05BC122`
-- `RUN-CRT-rissu-a-tempestade-silenciosa` — **Rissu, a Tempestade Silenciosa** (bandle-city) · fonte: `lor/set5/05BC127`
-- `RUN-CRT-mandante-da-arena` — **Mandante da Arena** (bandle-city) · fonte: `lor/set5/05BC129`
-- `RUN-CRT-chapa-quente` — **Chapa Quente** (bandle-city) · fonte: `lor/set5/05BC130`
+- `RUN-CRT-capitao-yordle` — **Silvana Baixio** (bandle-city) · fonte: `lor/set5/05BC120`
+- `RUN-CRT-yordle-novato` — **Lino Balde-Novo** (bandle-city) · fonte: `lor/set5/05BC122`
+- `RUN-CRT-rissu-a-tempestade-silenciosa` — **Meire Passo-Mudo** (bandle-city) · fonte: `lor/set5/05BC127`
+- `RUN-CRT-mandante-da-arena` — **Iracema do Gongo** (bandle-city) · fonte: `lor/set5/05BC129`
+- `RUN-CRT-chapa-quente` — **Nicanor do Fole** (bandle-city) · fonte: `lor/set5/05BC130`
 - `RUN-CRT-gambiarreiros` — **Gambiarreiros** (bandle-city) · fonte: `lor/set5/05BC138`
-- `RUN-CRT-escudeira-yordle` — **Escudeira Yordle** (bandle-city) · fonte: `lor/set5/05BC145`
-- `RUN-CRT-pintora-de-bandopolis` — **Pintora de Bandópolis** (bandle-city) · fonte: `lor/set5/05BC146`
-- `RUN-CRT-maga-dos-espelhos` — **Maga dos Espelhos** (bandle-city) · fonte: `lor/set5/05BC151`
-- `RUN-CRT-viajantes-aborrecidos` — **Viajantes Aborrecidos** (bandle-city) · fonte: `lor/set5/05BC152`
-- `RUN-CRT-monge-da-brasa` — **Monge da Brasa** (bandle-city) · fonte: `lor/set5/05BC155`
-- `RUN-CRT-lider-nakotak` — **Líder Nakotak** (bandle-city) · fonte: `lor/set5/05BC162`
-- `RUN-CRT-soldada-de-bandopolis` — **Soldada de Bandópolis** (bandle-city) · fonte: `lor/set5/05BC167`
-- `RUN-CRT-desbravador-yordle` — **Desbravador Yordle** (bandle-city) · fonte: `lor/set5/05BC179`
-- `RUN-CRT-bardos-barulhentos` — **Bardos Barulhentos** (bandle-city) · fonte: `lor/set5/05BC184`
-- `RUN-CRT-conchianos-curiosos` — **Conchianos Curiosos** (bandle-city) · fonte: `lor/set5/05BC188`
-- `RUN-CRT-mechapresentador-da-arena` — **Mechapresentador da Arena** (bandle-city) · fonte: `lor/set5/05BC190`
-- `RUN-CRT-gemeos-bombardeiros` — **Gêmeos Bombardeiros** (bandle-city) · fonte: `lor/set5/05BC192`
-- `RUN-CRT-inspetor-de-seguranca` — **Inspetor de Segurança** (bandle-city) · fonte: `lor/set5/05BC212`
-- `RUN-CRT-ferreiro-yordle` — **Ferreiro Yordle** (bandle-city) · fonte: `lor/set5/05BC235`
-- `RUN-CRT-vigia-marai` — **Vigia Marai** (bilgewater) · fonte: `lor/set5/05BW001`
-- `RUN-CRT-aventureiro-saltareias` — **Aventureiro Saltareias** (bilgewater) · fonte: `lor/set5/05BW002`
-- `RUN-CRT-avatar-das-mares` — **Avatar das Marés** (bilgewater) · fonte: `lor/set5/05BW004`
-- `RUN-CRT-guarda-abissal` — **Guarda Abissal** (bilgewater) · fonte: `lor/set5/05BW008`
-- `RUN-CRT-grande-mae-marai` — **Grande Mãe Marai** (bilgewater) · fonte: `lor/set5/05BW010`
-- `RUN-CRT-almirante-shelly` — **Almirante Shelly** (bilgewater) · fonte: `lor/set5/05BW011`
-- `RUN-CRT-cantora-marai` — **Cantora Marai** (bilgewater) · fonte: `lor/set5/05BW013`
-- `RUN-CRT-gorlith-o-inescalavel` — **Gorlith, o Inescalável** (demacia) · fonte: `lor/set5/05DE003`
-- `RUN-CRT-escultora-de-durand` — **Escultora de Durand** (demacia) · fonte: `lor/set5/05DE010`
-- `RUN-CRT-asalonga-de-petricita` — **Asalonga de Petricita** (demacia) · fonte: `lor/set5/05DE012`
-- `RUN-CRT-pupila-de-durand` — **Pupila de Durand** (demacia) · fonte: `lor/set5/05DE014`
-- `RUN-CRT-arquiteto-de-durand` — **Arquiteto de Durand** (demacia) · fonte: `lor/set5/05DE019`
-- `RUN-CRT-xama-trevoguari` — **Xamã Trevoguari** (freljord) · fonte: `lor/set5/05FR001`
-- `RUN-CRT-xama-mamute` — **Xamã Mamute** (freljord) · fonte: `lor/set5/05FR002`
-- `RUN-CRT-errante-vulpina` — **Errante Vulpina** (freljord) · fonte: `lor/set5/05FR004`
+- `RUN-CRT-escudeira-yordle` — **Soraia Broquel** (bandle-city) · fonte: `lor/set5/05BC145`
+- `RUN-CRT-pintora-de-bandopolis` — **Zuleica Ocre** (bandle-city) · fonte: `lor/set5/05BC146`
+- `RUN-CRT-maga-dos-espelhos` — **Lavínia do Azougue** (bandle-city) · fonte: `lor/set5/05BC151`
+- `RUN-CRT-viajantes-aborrecidos` — **Orestes e Mafalda** (bandle-city) · fonte: `lor/set5/05BC152`
+- `RUN-CRT-monge-da-brasa` — **Tibúrcio Borralho** (bandle-city) · fonte: `lor/set5/05BC155`
+- `RUN-CRT-lider-nakotak` — **Aldo da Geada** (bandle-city) · fonte: `lor/set5/05BC162`
+- `RUN-CRT-soldada-de-bandopolis` — **Heloísa Passarela** (bandle-city) · fonte: `lor/set5/05BC167`
+- `RUN-CRT-desbravador-yordle` — **Jairo do Cipó** (bandle-city) · fonte: `lor/set5/05BC179`
+- `RUN-CRT-bardos-barulhentos` — **Trio Fole-Solto** (bandle-city) · fonte: `lor/set5/05BC184`
+- `RUN-CRT-conchianos-curiosos` — **Os Dois de Búzio** (bandle-city) · fonte: `lor/set5/05BC188`
+- `RUN-CRT-mechapresentador-da-arena` — **Corneta-Três** (bandle-city) · fonte: `lor/set5/05BC190`
+- `RUN-CRT-gemeos-bombardeiros` — **Nico e Nando Estopim** (bandle-city) · fonte: `lor/set5/05BC192`
+- `RUN-CRT-inspetor-de-seguranca` — **Prudêncio Prancheta** (bandle-city) · fonte: `lor/set5/05BC212`
+- `RUN-CRT-ferreiro-yordle` — **Eulálio Marreta** (bandle-city) · fonte: `lor/set5/05BC235`
+- `RUN-CRT-vigia-marai` — **Maitê Quebra-Onda** (bilgewater) · fonte: `lor/set5/05BW001`
+- `RUN-CRT-aventureiro-saltareias` — **Dário Praia-Seca** (bilgewater) · fonte: `lor/set5/05BW002`
+- `RUN-CRT-avatar-das-mares` — **Miriam da Bonança** (bilgewater) · fonte: `lor/set5/05BW004`
+- `RUN-CRT-guarda-abissal` — **Válter Carapaça** (bilgewater) · fonte: `lor/set5/05BW008`
+- `RUN-CRT-grande-mae-marai` — **Jurema do Coral** (bilgewater) · fonte: `lor/set5/05BW010`
+- `RUN-CRT-almirante-shelly` — **Patrão Casco-Largo** (bilgewater) · fonte: `lor/set5/05BW011`
+- `RUN-CRT-cantora-marai` — **Noemi do Rochedo** (bilgewater) · fonte: `lor/set5/05BW013`
+- `RUN-CRT-gorlith-o-inescalavel` — **Muralhão de Cal** (demacia) · fonte: `lor/set5/05DE003`
+- `RUN-CRT-escultora-de-durand` — **Alzira da Cantaria** (demacia) · fonte: `lor/set5/05DE010`
+- `RUN-CRT-asalonga-de-petricita` — **Gralha de Cornija** (demacia) · fonte: `lor/set5/05DE012`
+- `RUN-CRT-pupila-de-durand` — **Rebeca Esquadro** (demacia) · fonte: `lor/set5/05DE014`
+- `RUN-CRT-arquiteto-de-durand` — **Sizenando do Prumo** (demacia) · fonte: `lor/set5/05DE019`
+- `RUN-CRT-xama-trevoguari` — **Ragni Turfa-Mansa** (freljord) · fonte: `lor/set5/05FR001`
+- `RUN-CRT-xama-mamute` — **Torben Pata-Larga** (freljord) · fonte: `lor/set5/05FR002`
+- `RUN-CRT-errante-vulpina` — **Kelda Passo-Rente** (freljord) · fonte: `lor/set5/05FR004`
 - `RUN-CRT-ossividente` — **Ossividente** (freljord) · fonte: `lor/set5/05FR005`
-- `RUN-CRT-orador-das-presas` — **Orador das Presas** (freljord) · fonte: `lor/set5/05FR006`
-- `RUN-CRT-vidente-hyara` — **Vidente Hyara** (freljord) · fonte: `lor/set5/05FR012`
-- `RUN-CRT-ira-de-freljord` — **Ira de Freljord** (freljord) · fonte: `lor/set5/05FR014`
-- `RUN-CRT-guardia-do-arvoredo` — **Guardiã do Arvoredo** (ionia) · fonte: `lor/set5/05IO001`
-- `RUN-CRT-ancestral-sem-rumo` — **Ancestral Sem Rumo** (ionia) · fonte: `lor/set5/05IO003`
+- `RUN-CRT-orador-das-presas` — **Arne Conta-Rastro** (freljord) · fonte: `lor/set5/05FR006`
+- `RUN-CRT-vidente-hyara` — **Maren Lua-Turva** (freljord) · fonte: `lor/set5/05FR012`
+- `RUN-CRT-ira-de-freljord` — **Kjell Quebra-Estaca** (freljord) · fonte: `lor/set5/05FR014`
+- `RUN-CRT-guardia-do-arvoredo` — **Kiyomi Guarda-Cedro** (ionia) · fonte: `lor/set5/05IO001`
+- `RUN-CRT-ancestral-sem-rumo` — **Tadao Sem Pouso** (ionia) · fonte: `lor/set5/05IO003`
 - `RUN-CRT-cantaventos` — **Cantaventos** (ionia) · fonte: `lor/set5/05IO020`
-- `RUN-CRT-matriarca-caudamanto` — **Matriarca Caudamanto** (ionia) · fonte: `lor/set5/05IO025`
-- `RUN-CRT-os-lamentados` — **Os Lamentados** (ionia) · fonte: `lor/set5/05IO026`
-- `RUN-CRT-camphor-a-duvida` — **Camphor, a Dúvida** (mount-targon) · fonte: `lor/set5/05MT004`
-- `RUN-CRT-idealizador-de-sagas` — **Idealizador de Sagas** (mount-targon) · fonte: `lor/set5/05MT005`
-- `RUN-CRT-mistica-cega` — **Mística Cega** (mount-targon) · fonte: `lor/set5/05MT010`
-- `RUN-CRT-colosso-liberto` — **Colosso Liberto** (mount-targon) · fonte: `lor/set5/05MT012`
+- `RUN-CRT-matriarca-caudamanto` — **Avó Tomoe, Guarda-Rio** (ionia) · fonte: `lor/set5/05IO025`
+- `RUN-CRT-os-lamentados` — **Retirantes da Serra Baixa** (ionia) · fonte: `lor/set5/05IO026`
+- `RUN-CRT-camphor-a-duvida` — **Calisto, o Engana-Trilha** (mount-targon) · fonte: `lor/set5/05MT004`
+- `RUN-CRT-idealizador-de-sagas` — **Nicanor Verso-Torto** (mount-targon) · fonte: `lor/set5/05MT005`
+- `RUN-CRT-mistica-cega` — **Sabina Escuta-Vento** (mount-targon) · fonte: `lor/set5/05MT010`
+- `RUN-CRT-colosso-liberto` — **Dalmácio Elo-Partido** (mount-targon) · fonte: `lor/set5/05MT012`
 - `RUN-CRT-iula` — **Iula** (mount-targon) · fonte: `lor/set5/05MT013`
-- `RUN-CRT-nobre-rebelde` — **Nobre Rebelde** (noxus) · fonte: `lor/set5/05NX002`
-- `RUN-CRT-medico-sepulcral` — **Médico Sepulcral** (noxus) · fonte: `lor/set5/05NX004`
-- `RUN-CRT-belicista-ancestral` — **Belicista Ancestral** (noxus) · fonte: `lor/set5/05NX005`
-- `RUN-CRT-granadeiro-renascido` — **Granadeiro Renascido** (noxus) · fonte: `lor/set5/05NX006`
-- `RUN-CRT-alma-perdida` — **Alma Perdida** (noxus) · fonte: `lor/set5/05NX009`
-- `RUN-CRT-cavaleiro-caido` — **Cavaleiro Caído** (noxus) · fonte: `lor/set5/05NX013`
-- `RUN-CRT-desafiador-caido` — **Desafiador Caído** (noxus) · fonte: `lor/set5/05NX015`
-- `RUN-CRT-a-senhora-do-sangue` — **A Senhora do Sangue** (noxus) · fonte: `lor/set5/05NX016`
-- `RUN-CRT-esquadrao-policial` — **Esquadrão Policial** (piltover-zaun) · fonte: `lor/set5/05PZ004`
-- `RUN-CRT-policial-infiltrado` — **Policial Infiltrado** (piltover-zaun) · fonte: `lor/set5/05PZ009`
-- `RUN-CRT-arquivista-da-delegacia` — **Arquivista da Delegacia** (piltover-zaun) · fonte: `lor/set5/05PZ012`
-- `RUN-CRT-corina-mestra-do-crime` — **Corina, Mestra do Crime** (piltover-zaun) · fonte: `lor/set5/05PZ014`
-- `RUN-CRT-motoqueira-da-justica` — **Motoqueira da Justiça** (piltover-zaun) · fonte: `lor/set5/05PZ015`
-- `RUN-CRT-financista-dos-ferros` — **Financista dos Ferros** (piltover-zaun) · fonte: `lor/set5/05PZ024`
-- `RUN-CRT-chefe-da-forja` — **Chefe da Forja** (piltover-zaun) · fonte: `lor/set5/05PZ025`
-- `RUN-CRT-cruza-ceu-dos-ferros` — **Cruza-céu dos Ferros** (piltover-zaun) · fonte: `lor/set5/05PZ028`
-- `RUN-CRT-portador-hextec` — **Portador Hextec** (piltover-zaun) · fonte: `lor/set5/05PZ029`
-- `RUN-CRT-albus-ferros` — **Albus Ferros** (piltover-zaun) · fonte: `lor/set5/05PZ031`
-- `RUN-CRT-raxinim-fedorento` — **Raxinim Fedorento** (piltover-zaun) · fonte: `lor/set5/05PZ035`
-- `RUN-CRT-errante-das-ruinas` — **Errante das Ruínas** (shurima) · fonte: `lor/set5/05SH002`
-- `RUN-CRT-devoto-eterno` — **Devoto Eterno** (shurima) · fonte: `lor/set5/05SH011`
-- `RUN-CRT-vidente-das-areias` — **Vidente das Areias** (shurima) · fonte: `lor/set5/05SH015`
-- `RUN-CRT-acolito-ruinoso` — **Acólito Ruinoso** (shurima) · fonte: `lor/set5/05SH016`
-- `RUN-CRT-arauta-do-mago` — **Arauta do Mago** (shurima) · fonte: `lor/set5/05SH017`
-- `RUN-CRT-vigilante-das-ilhas` — **Vigilante das Ilhas** (shadow-isles) · fonte: `lor/set5/05SI004`
-- `RUN-CRT-sentinela-ixtalense` — **Sentinela Ixtalense** (shadow-isles) · fonte: `lor/set5/05SI008`
-- `RUN-CRT-dess-e-ada` — **Dess e Ada** (shadow-isles) · fonte: `lor/set5/05SI010`
-- `RUN-CRT-sentinela-prodigio` — **Sentinela Prodígio** (shadow-isles) · fonte: `lor/set5/05SI011`
-- `RUN-CRT-sentinela-solari` — **Sentinela Solari** (shadow-isles) · fonte: `lor/set5/05SI012`
-- `RUN-CRT-guardioes-da-nevoa` — **Guardiões da Névoa** (shadow-isles) · fonte: `lor/set5/05SI013`
-- `RUN-CRT-sentinela-buhru` — **Sentinela Buhru** (shadow-isles) · fonte: `lor/set5/05SI015`
-- `RUN-CRT-byrdo-tocante-de-sinos` — **Byrdo, Tocante de Sinos** (bandle-city) · fonte: `lor/set6/06BC026`
-- `RUN-CRT-maduli-guarda-do-portao` — **Maduli, Guarda do Portão** (bandle-city) · fonte: `lor/set6/06BC031`
-- `RUN-CRT-paparo-o-grande` — **Paparo, o Grande** (bandle-city) · fonte: `lor/set6/06BC036`
-- `RUN-CRT-idolo-vigilante` — **Ídolo Vigilante** (bilgewater) · fonte: `lor/set6/06BW007`
-- `RUN-CRT-lider-buhru` — **Líder Buhru** (bilgewater) · fonte: `lor/set6/06BW009`
-- `RUN-CRT-nagacaburos` — **Nagacáburos** (bilgewater) · fonte: `lor/set6/06BW011`
-- `RUN-CRT-vigia-buhru` — **Vigia Buhru** (bilgewater) · fonte: `lor/set6/06BW016`
+- `RUN-CRT-nobre-rebelde` — **Otávio Lacre-Quebrado** (noxus) · fonte: `lor/set5/05NX002`
+- `RUN-CRT-medico-sepulcral` — **Belchior Remenda-Osso** (noxus) · fonte: `lor/set5/05NX004`
+- `RUN-CRT-belicista-ancestral` — **Sargento Durval Bota-Velha** (noxus) · fonte: `lor/set5/05NX005`
+- `RUN-CRT-granadeiro-renascido` — **Tadeu Estopim-Rouco** (noxus) · fonte: `lor/set5/05NX006`
+- `RUN-CRT-alma-perdida` — **Amália Quarta-Fila** (noxus) · fonte: `lor/set5/05NX009`
+- `RUN-CRT-cavaleiro-caido` — **Alferes Roque da Encosta** (noxus) · fonte: `lor/set5/05NX013`
+- `RUN-CRT-desafiador-caido` — **Gorgônio Risca-Areia** (noxus) · fonte: `lor/set5/05NX015`
+- `RUN-CRT-a-senhora-do-sangue` — **Madama Rosália Conta-Alta** (noxus) · fonte: `lor/set5/05NX016`
+- `RUN-CRT-esquadrao-policial` — **Ronda do Apito Seco** (piltover-zaun) · fonte: `lor/set5/05PZ004`
+- `RUN-CRT-policial-infiltrado` — **Nélson Taveira** (piltover-zaun) · fonte: `lor/set5/05PZ009`
+- `RUN-CRT-arquivista-da-delegacia` — **Ester Barbosa** (piltover-zaun) · fonte: `lor/set5/05PZ012`
+- `RUN-CRT-corina-mestra-do-crime` — **Hermina Flor-de-Estufa** (piltover-zaun) · fonte: `lor/set5/05PZ014`
+- `RUN-CRT-motoqueira-da-justica` — **Olívia Trinca-Rampa** (piltover-zaun) · fonte: `lor/set5/05PZ015`
+- `RUN-CRT-financista-dos-ferros` — **Horácio Varejão** (piltover-zaun) · fonte: `lor/set5/05PZ024`
+- `RUN-CRT-chefe-da-forja` — **Mestre Bento Chaminé** (piltover-zaun) · fonte: `lor/set5/05PZ025`
+- `RUN-CRT-cruza-ceu-dos-ferros` — **Téo Fio-Tenso** (piltover-zaun) · fonte: `lor/set5/05PZ028`
+- `RUN-CRT-portador-hextec` — **Anselmo Trava-Cobre** (piltover-zaun) · fonte: `lor/set5/05PZ029`
+- `RUN-CRT-albus-ferros` — **Conselheiro Tobias Valente** (piltover-zaun) · fonte: `lor/set5/05PZ031`
+- `RUN-CRT-raxinim-fedorento` — **Gambá-de-Bueiro Listrado** (piltover-zaun) · fonte: `lor/set5/05PZ035`
+- `RUN-CRT-errante-das-ruinas` — **Mussa Cantil-Gasto** (shurima) · fonte: `lor/set5/05SH002`
+- `RUN-CRT-devoto-eterno` — **Qasim Pavio-Firme** (shurima) · fonte: `lor/set5/05SH011`
+- `RUN-CRT-vidente-das-areias` — **Salma Peneira-Fina** (shurima) · fonte: `lor/set5/05SH015`
+- `RUN-CRT-acolito-ruinoso` — **Hamid Caco-Cinza** (shurima) · fonte: `lor/set5/05SH016`
+- `RUN-CRT-arauta-do-mago` — **Farida Voz-de-Cisterna** (shurima) · fonte: `lor/set5/05SH017`
+- `RUN-CRT-vigilante-das-ilhas` — **Lúcia Farol-Salgado** (shadow-isles) · fonte: `lor/set5/05SI004`
+- `RUN-CRT-sentinela-ixtalense` — **Itzá Corte-Claro** (shadow-isles) · fonte: `lor/set5/05SI008`
+- `RUN-CRT-dess-e-ada` — **Mira e Jussara** (shadow-isles) · fonte: `lor/set5/05SI010`
+- `RUN-CRT-sentinela-prodigio` — **Rita Salta-Telhado** (shadow-isles) · fonte: `lor/set5/05SI011`
+- `RUN-CRT-sentinela-solari` — **Afonso Broquel-Quente** (shadow-isles) · fonte: `lor/set5/05SI012`
+- `RUN-CRT-guardioes-da-nevoa` — **Pelotão do Cais Fechado** (shadow-isles) · fonte: `lor/set5/05SI013`
+- `RUN-CRT-sentinela-buhru` — **Cora Sino-de-Cais** (shadow-isles) · fonte: `lor/set5/05SI015`
+- `RUN-CRT-byrdo-tocante-de-sinos` — **Pim Badalo-Miúdo** (bandle-city) · fonte: `lor/set6/06BC026`
+- `RUN-CRT-maduli-guarda-do-portao` — **Bóris Tranca-Arco** (bandle-city) · fonte: `lor/set6/06BC031`
+- `RUN-CRT-paparo-o-grande` — **Bento Farnelo, o do Tacho** (bandle-city) · fonte: `lor/set6/06BC036`
+- `RUN-CRT-idolo-vigilante` — **Carranca do Vigia** (bilgewater) · fonte: `lor/set6/06BW007`
+- `RUN-CRT-lider-buhru` — **Jandira das Sete Escadas** (bilgewater) · fonte: `lor/set6/06BW009`
+- `RUN-CRT-nagacaburos` — **Mão-de-Fundo, a Serpente Viva** (bilgewater) · fonte: `lor/set6/06BW011`
+- `RUN-CRT-vigia-buhru` — **Guardião de Cesto e Sal** (bilgewater) · fonte: `lor/set6/06BW016`
 - `RUN-CRT-steem` — **Steem** (bilgewater) · fonte: `lor/set6/06BW018`
-- `RUN-CRT-a-voz-do-mar` — **A Voz do Mar** (bilgewater) · fonte: `lor/set6/06BW035`
-- `RUN-CRT-rato-do-cais` — **Rato do Cais** (bilgewater) · fonte: `lor/set6/06BW036`
-- `RUN-CRT-lorde-eldred-lider-dos-cacadores-de-magos` — **Lorde Eldred, Líder dos Caçadores de Magos** (demacia) · fonte: `lor/set6/06DE038`
-- `RUN-CRT-revna-a-guardia-mitologica` — **Revna, a Guardiã Mitológica** (freljord) · fonte: `lor/set6/06FR028`
-- `RUN-CRT-a-contrarregra` — **A Contrarregra** (ionia) · fonte: `lor/set6/06IO003`
-- `RUN-CRT-a-criadora` — **A Criadora** (ionia) · fonte: `lor/set6/06IO004`
-- `RUN-CRT-estudante-kinkou` — **Estudante Kinkou** (ionia) · fonte: `lor/set6/06IO035`
-- `RUN-CRT-esmus-sopro-do-mundo` — **Esmus, Sopro do Mundo** (mount-targon) · fonte: `lor/set6/06MT029`
-- `RUN-CRT-a-luz-sinuosa` — **A Luz Sinuosa** (mount-targon) · fonte: `lor/set6/06MT038`
-- `RUN-CRT-estrelacornio-solari` — **Estrelacórnio Solari** (mount-targon) · fonte: `lor/set6/06MT044`
-- `RUN-CRT-a-monitora` — **A Monitora** (noxus) · fonte: `lor/set6/06NX008`
-- `RUN-CRT-cinzento-em-cativeiro` — **Cinzento em Cativeiro** (noxus) · fonte: `lor/set6/06NX009`
-- `RUN-CRT-estudante-manalma` — **Estudante Manalma** (noxus) · fonte: `lor/set6/06NX015`
-- `RUN-CRT-lorde-jubalarga` — **Lorde Jubalarga** (noxus) · fonte: `lor/set6/06NX024`
-- `RUN-CRT-desertor-da-legiao` — **Desertor da Legião** (noxus) · fonte: `lor/set6/06NX030`
+- `RUN-CRT-a-voz-do-mar` — **Escutadeira dos Baixios** (bilgewater) · fonte: `lor/set6/06BW035`
+- `RUN-CRT-rato-do-cais` — **Pingo da Bóia** (bilgewater) · fonte: `lor/set6/06BW036`
+- `RUN-CRT-lorde-eldred-lider-dos-cacadores-de-magos` — **Intendente Breno Valadares** (demacia) · fonte: `lor/set6/06DE038`
+- `RUN-CRT-revna-a-guardia-mitologica` — **Ingra das Talhas de Pinho** (freljord) · fonte: `lor/set6/06FR028`
+- `RUN-CRT-a-contrarregra` — **Encarregada da Ribalta** (ionia) · fonte: `lor/set6/06IO003`
+- `RUN-CRT-a-criadora` — **A Bonequeira do Verniz** (ionia) · fonte: `lor/set6/06IO004`
+- `RUN-CRT-estudante-kinkou` — **Novata da Esteira** (ionia) · fonte: `lor/set6/06IO035`
+- `RUN-CRT-esmus-sopro-do-mundo` — **Soprador dos Altos** (mount-targon) · fonte: `lor/set6/06MT029`
+- `RUN-CRT-a-luz-sinuosa` — **Gamo da Neblina Clara** (mount-targon) · fonte: `lor/set6/06MT038`
+- `RUN-CRT-estrelacornio-solari` — **Potro do Braseiro** (mount-targon) · fonte: `lor/set6/06MT044`
+- `RUN-CRT-a-monitora` — **A Bedel da Campainha** (noxus) · fonte: `lor/set6/06NX008`
+- `RUN-CRT-cinzento-em-cativeiro` — **Pelame da Barra** (noxus) · fonte: `lor/set6/06NX009`
+- `RUN-CRT-estudante-manalma` — **Calouro do Pavio** (noxus) · fonte: `lor/set6/06NX015`
+- `RUN-CRT-lorde-jubalarga` — **Dom Ramiro do Espeto** (noxus) · fonte: `lor/set6/06NX024`
+- `RUN-CRT-desertor-da-legiao` — **Fugitivo da Bota Furada** (noxus) · fonte: `lor/set6/06NX030`
 - `RUN-CRT-solidao` — **Solidão** (piltover-zaun) · fonte: `lor/set6/06PZ025`
-- `RUN-CRT-imperfeccionista-maligna` — **Imperfeccionista Maligna** (piltover-zaun) · fonte: `lor/set6/06PZ042`
-- `RUN-CRT-voidling` — **Voidling** (shurima) · fonte: `lor/set6/06SH007`
-- `RUN-CRT-ancia-belvethiana` — **Anciã Belvethiana** (shurima) · fonte: `lor/set6/06SH008`
-- `RUN-CRT-detonadora-do-vazio` — **Detonadora do Vazio** (shurima) · fonte: `lor/set6/06SH010`
-- `RUN-CRT-arauto-do-enxame` — **Arauto do Enxame** (shurima) · fonte: `lor/set6/06SH016`
-- `RUN-CRT-dominacao` — **Dominação** (shurima) · fonte: `lor/set6/06SH034`
-- `RUN-CRT-definharra-baccai` — **Definharra Baccai** (shurima) · fonte: `lor/set6/06SH037`
-- `RUN-CRT-eternas-dancarinas` — **Eternas Dançarinas** (shadow-isles) · fonte: `lor/set6/06SI013`
-- `RUN-CRT-anfitriao-animado` — **Anfitrião Animado** (shadow-isles) · fonte: `lor/set6/06SI016`
+- `RUN-CRT-imperfeccionista-maligna` — **Mestre da Gambiarra** (piltover-zaun) · fonte: `lor/set6/06PZ042`
+- `RUN-CRT-voidling` — **Traça-de-Fenda** (shurima) · fonte: `lor/set6/06SH007`
+- `RUN-CRT-ancia-belvethiana` — **Casca-Polida** (shurima) · fonte: `lor/set6/06SH008`
+- `RUN-CRT-detonadora-do-vazio` — **Estourador de Brecha** (shurima) · fonte: `lor/set6/06SH010`
+- `RUN-CRT-arauto-do-enxame` — **Mariposa-do-Rastro** (shurima) · fonte: `lor/set6/06SH016`
+- `RUN-CRT-dominacao` — **Ajoelhador de Duna** (shurima) · fonte: `lor/set6/06SH034`
+- `RUN-CRT-definharra-baccai` — **Zelador de Cisterna** (shurima) · fonte: `lor/set6/06SH037`
+- `RUN-CRT-eternas-dancarinas` — **Dupla da Ciranda Fria** (shadow-isles) · fonte: `lor/set6/06SI013`
+- `RUN-CRT-anfitriao-animado` — **Porteiro do Brinde Seco** (shadow-isles) · fonte: `lor/set6/06SI016`
 - `RUN-CRT-vora` — **Vora** (shadow-isles) · fonte: `lor/set6/06SI018`
 - `RUN-CRT-sultur` — **Sultur** (shadow-isles) · fonte: `lor/set6/06SI019`
-- `RUN-CRT-amante-espectral` — **Amante Espectral** (shadow-isles) · fonte: `lor/set6/06SI022`
-- `RUN-CRT-regente-das-nevoas` — **Regente das Névoas** (shadow-isles) · fonte: `lor/set6/06SI026`
-- `RUN-CRT-mordomo-espectral` — **Mordomo Espectral** (shadow-isles) · fonte: `lor/set6/06SI028`
-- `RUN-CRT-cultista-florente` — **Cultista Florente** (bandle-city) · fonte: `lor/set6cde/06BC028`
-- `RUN-CRT-metamorfos-curiosos` — **Metamorfos Curiosos** (bandle-city) · fonte: `lor/set6cde/06BC042`
-- `RUN-CRT-atiradora-de-bananas` — **Atiradora de Bananas** (bandle-city) · fonte: `lor/set6cde/06BC051`
-- `RUN-CRT-cultista-buhru` — **Cultista Buhru** (bilgewater) · fonte: `lor/set6cde/06BW026`
-- `RUN-CRT-naufrago-piltovense` — **Náufrago Piltovense** (bilgewater) · fonte: `lor/set6cde/06BW029`
-- `RUN-CRT-marai-arteira` — **Marai Arteira** (bilgewater) · fonte: `lor/set6cde/06BW047`
-- `RUN-CRT-cozinheiro-de-combate` — **Cozinheiro de Combate** (demacia) · fonte: `lor/set6cde/06DE006`
-- `RUN-CRT-desertora-dos-cavaleiros-patrulheiros` — **Desertora dos Cavaleiros-Patrulheiros** (demacia) · fonte: `lor/set6cde/06DE010`
-- `RUN-CRT-cacadora-viuva` — **Caçadora Viúva** (demacia) · fonte: `lor/set6cde/06DE019`
-- `RUN-CRT-recruta-benevolente` — **Recruta Benevolente** (demacia) · fonte: `lor/set6cde/06DE025`
-- `RUN-CRT-cavaleiro-patrulheiro-zeloso` — **Cavaleiro-Patrulheiro Zeloso** (demacia) · fonte: `lor/set6cde/06DE027`
-- `RUN-CRT-harpia-maldissangue` — **Harpia Maldissangue** (demacia) · fonte: `lor/set6cde/06DE028`
-- `RUN-CRT-elkin-inabalavel` — **Elkin Inabalável** (demacia) · fonte: `lor/set6cde/06DE029`
-- `RUN-CRT-texurso-seguranca` — **Texurso Segurança** (demacia) · fonte: `lor/set6cde/06DE048`
-- `RUN-CRT-ferreira-aprendiz` — **Ferreira Aprendiz** (freljord) · fonte: `lor/set6cde/06FR004`
-- `RUN-CRT-reparador-sangue-da-fornalha` — **Reparador Sangue da Fornalha** (freljord) · fonte: `lor/set6cde/06FR008`
-- `RUN-CRT-ferreiro-perito` — **Ferreiro Perito** (freljord) · fonte: `lor/set6cde/06FR009`
-- `RUN-CRT-artesa-aprimorada` — **Artesã Aprimorada** (freljord) · fonte: `lor/set6cde/06FR012`
-- `RUN-CRT-cultista-do-vale-de-gelo` — **Cultista do Vale de Gelo** (freljord) · fonte: `lor/set6cde/06FR017`
-- `RUN-CRT-colosso-forjado` — **Colosso Forjado** (freljord) · fonte: `lor/set6cde/06FR023`
-- `RUN-CRT-lesmamute-felpudo` — **Lesmamute Felpudo** (freljord) · fonte: `lor/set6cde/06FR027`
-- `RUN-CRT-vigia-das-tribos` — **Vigia das Tribos** (freljord) · fonte: `lor/set6cde/06FR040`
-- `RUN-CRT-discipula-de-doran` — **Discípula de Doran** (ionia) · fonte: `lor/set6cde/06IO001`
-- `RUN-CRT-jun-a-prodigio` — **Jun, a Prodígio** (ionia) · fonte: `lor/set6cde/06IO011`
-- `RUN-CRT-discipulo-vastayes` — **Discípulo Vastayês** (ionia) · fonte: `lor/set6cde/06IO014`
-- `RUN-CRT-a-testemunha` — **A Testemunha** (ionia) · fonte: `lor/set6cde/06IO015`
-- `RUN-CRT-evocadora-de-dragoes` — **Evocadora de Dragões** (ionia) · fonte: `lor/set6cde/06IO016`
-- `RUN-CRT-fanatico-da-lamina-sombria` — **Fanático da Lâmina Sombria** (ionia) · fonte: `lor/set6cde/06IO025`
-- `RUN-CRT-o-espirito-do-wuju` — **O Espírito do Wuju** (ionia) · fonte: `lor/set6cde/06IO029`
-- `RUN-CRT-caudalonga-navori` — **Caudalonga Navori** (ionia) · fonte: `lor/set6cde/06IO039`
-- `RUN-CRT-melodia-celeste` — **Melodia Celeste** (ionia) · fonte: `lor/set6cde/06IO044`
-- `RUN-CRT-pastor-errante` — **Pastor Errante** (mount-targon) · fonte: `lor/set6cde/06MT004`
-- `RUN-CRT-mensageiro-alado` — **Mensageiro Alado** (mount-targon) · fonte: `lor/set6cde/06MT016`
-- `RUN-CRT-clerigo-divino` — **Clérigo Divino** (mount-targon) · fonte: `lor/set6cde/06MT017`
-- `RUN-CRT-guardiao-da-lei` — **Guardião da Lei** (mount-targon) · fonte: `lor/set6cde/06MT018`
-- `RUN-CRT-mihira-o-aspecto-da-justica` — **Mihira, o Aspecto da Justiça** (mount-targon) · fonte: `lor/set6cde/06MT031`
-- `RUN-CRT-cultista-lunari` — **Cultista Lunari** (mount-targon) · fonte: `lor/set6cde/06MT032`
-- `RUN-CRT-xolaani-a-tecela-de-sangue` — **Xolaani, a Tecelã de Sangue** (mount-targon) · fonte: `lor/set6cde/06MT035`
-- `RUN-CRT-artesa-generosa` — **Artesã Generosa** (mount-targon) · fonte: `lor/set6cde/06MT053`
-- `RUN-CRT-desertor-noxiano` — **Desertor Noxiano** (noxus) · fonte: `lor/set6cde/06NX019`
-- `RUN-CRT-pescadora-ioniana` — **Pescadora Ioniana** (noxus) · fonte: `lor/set6cde/06NX023`
-- `RUN-CRT-escudeiro-runico` — **Escudeiro Rúnico** (noxus) · fonte: `lor/set6cde/06NX036`
-- `RUN-CRT-cultista-ambicioso` — **Cultista Ambicioso** (piltover-zaun) · fonte: `lor/set6cde/06PZ007`
+- `RUN-CRT-amante-espectral` — **Espera da Sacada** (shadow-isles) · fonte: `lor/set6/06SI022`
+- `RUN-CRT-regente-das-nevoas` — **Maestro das Cordas Rotas** (shadow-isles) · fonte: `lor/set6/06SI026`
+- `RUN-CRT-mordomo-espectral` — **Valete da Copa Fria** (shadow-isles) · fonte: `lor/set6/06SI028`
+- `RUN-CRT-cultista-florente` — **Cuidadora dos Espinhos** (bandle-city) · fonte: `lor/set6cde/06BC028`
+- `RUN-CRT-metamorfos-curiosos` — **Imitadores da Clareira** (bandle-city) · fonte: `lor/set6cde/06BC042`
+- `RUN-CRT-atiradora-de-bananas` — **Jandaia da Fruta Verde** (bandle-city) · fonte: `lor/set6cde/06BC051`
+- `RUN-CRT-cultista-buhru` — **Apóstata das Âncoras** (bilgewater) · fonte: `lor/set6cde/06BW026`
+- `RUN-CRT-naufrago-piltovense` — **Ajustador Encalhado** (bilgewater) · fonte: `lor/set6cde/06BW029`
+- `RUN-CRT-marai-arteira` — **Malandra das Bóias** (bilgewater) · fonte: `lor/set6cde/06BW047`
+- `RUN-CRT-cozinheiro-de-combate` — **Rancheiro da Marmita** (demacia) · fonte: `lor/set6cde/06DE006`
+- `RUN-CRT-desertora-dos-cavaleiros-patrulheiros` — **Exilada do Capote** (demacia) · fonte: `lor/set6cde/06DE010`
+- `RUN-CRT-cacadora-viuva` — **Vigia das Fazendas** (demacia) · fonte: `lor/set6cde/06DE019`
+- `RUN-CRT-recruta-benevolente` — **Pracinha do Cantil** (demacia) · fonte: `lor/set6cde/06DE025`
+- `RUN-CRT-cavaleiro-patrulheiro-zeloso` — **Rondeiro do Caderno** (demacia) · fonte: `lor/set6cde/06DE027`
+- `RUN-CRT-harpia-maldissangue` — **Carcará do Desfiladeiro** (demacia) · fonte: `lor/set6cde/06DE028`
+- `RUN-CRT-elkin-inabalavel` — **Firmino do Posto** (demacia) · fonte: `lor/set6cde/06DE029`
+- `RUN-CRT-texurso-seguranca` — **Lombeiro da Ponte** (demacia) · fonte: `lor/set6cde/06DE048`
+- `RUN-CRT-ferreira-aprendiz` — **Nádia do Fole Curto** (freljord) · fonte: `lor/set6cde/06FR004`
+- `RUN-CRT-reparador-sangue-da-fornalha` — **Raimundo Rebiteiro** (freljord) · fonte: `lor/set6cde/06FR008`
+- `RUN-CRT-ferreiro-perito` — **Oswaldo Bigorna Seca** (freljord) · fonte: `lor/set6cde/06FR009`
+- `RUN-CRT-artesa-aprimorada` — **Sílvia Cunha de Gelo** (freljord) · fonte: `lor/set6cde/06FR012`
+- `RUN-CRT-cultista-do-vale-de-gelo` — **Clodoaldo Cava-Fenda** (freljord) · fonte: `lor/set6cde/06FR017`
+- `RUN-CRT-colosso-forjado` — **Paredão de Brasa** (freljord) · fonte: `lor/set6cde/06FR023`
+- `RUN-CRT-lesmamute-felpudo` — **Pachorra Felpuda** (freljord) · fonte: `lor/set6cde/06FR027`
+- `RUN-CRT-vigia-das-tribos` — **Jovino da Buzina Alta** (freljord) · fonte: `lor/set6cde/06FR040`
+- `RUN-CRT-discipula-de-doran` — **Harumi de Cinzel Fino** (ionia) · fonte: `lor/set6cde/06IO001`
+- `RUN-CRT-jun-a-prodigio` — **Soraia Quebra-Bambu** (ionia) · fonte: `lor/set6cde/06IO011`
+- `RUN-CRT-discipulo-vastayes` — **Toshio das Copas** (ionia) · fonte: `lor/set6cde/06IO014`
+- `RUN-CRT-a-testemunha` — **Fumiko da Lanterna Baixa** (ionia) · fonte: `lor/set6cde/06IO015`
+- `RUN-CRT-evocadora-de-dragoes` — **Keiko Tambor de Chuva** (ionia) · fonte: `lor/set6cde/06IO016`
+- `RUN-CRT-fanatico-da-lamina-sombria` — **Kenjiro Fio Quebrado** (ionia) · fonte: `lor/set6cde/06IO025`
+- `RUN-CRT-o-espirito-do-wuju` — **Vulto do Pátio Raso** (ionia) · fonte: `lor/set6cde/06IO029`
+- `RUN-CRT-caudalonga-navori` — **Gato-Espanador do Pomar** (ionia) · fonte: `lor/set6cde/06IO039`
+- `RUN-CRT-melodia-celeste` — **Garça de Dois Sinos** (ionia) · fonte: `lor/set6cde/06IO044`
+- `RUN-CRT-pastor-errante` — **Cosme das Cabras** (mount-targon) · fonte: `lor/set6cde/06MT004`
+- `RUN-CRT-mensageiro-alado` — **Carteiro das Nuvens Altas** (mount-targon) · fonte: `lor/set6cde/06MT016`
+- `RUN-CRT-clerigo-divino` — **Frei Damião da Tala** (mount-targon) · fonte: `lor/set6cde/06MT017`
+- `RUN-CRT-guardiao-da-lei` — **Juiz Severino da Cerca** (mount-targon) · fonte: `lor/set6cde/06MT018`
+- `RUN-CRT-mihira-o-aspecto-da-justica` — **Celestina da Balança Fria** (mount-targon) · fonte: `lor/set6cde/06MT031`
+- `RUN-CRT-cultista-lunari` — **Lázaro da Gruta Úmida** (mount-targon) · fonte: `lor/set6cde/06MT032`
+- `RUN-CRT-xolaani-a-tecela-de-sangue` — **Marisela Teia de Sutura** (mount-targon) · fonte: `lor/set6cde/06MT035`
+- `RUN-CRT-artesa-generosa` — **Cida Ponto Duplo** (mount-targon) · fonte: `lor/set6cde/06MT053`
+- `RUN-CRT-desertor-noxiano` — **Célio Sem Brasão** (noxus) · fonte: `lor/set6cde/06NX019`
+- `RUN-CRT-pescadora-ioniana` — **Margarida do Remo Estreito** (noxus) · fonte: `lor/set6cde/06NX023`
+- `RUN-CRT-escudeiro-runico` — **Juca das Placas** (noxus) · fonte: `lor/set6cde/06NX036`
+- `RUN-CRT-cultista-ambicioso` — **Américo Caldeira Suja** (piltover-zaun) · fonte: `lor/set6cde/06PZ007`
 - `RUN-CRT-acusticista` — **Acusticista** (piltover-zaun) · fonte: `lor/set6cde/06PZ010`
-- `RUN-CRT-presidente-do-fa-clube` — **Presidente do Fã-clube** (piltover-zaun) · fonte: `lor/set6cde/06PZ014`
-- `RUN-CRT-seguranca-zaunita` — **Segurança Zaunita** (piltover-zaun) · fonte: `lor/set6cde/06PZ019`
-- `RUN-CRT-bolota-o-hextecnico` — **Bolota, o Hextécnico** (piltover-zaun) · fonte: `lor/set6cde/06PZ020`
-- `RUN-CRT-a-diva-de-zaun` — **A Diva de Zaun** (piltover-zaun) · fonte: `lor/set6cde/06PZ036`
-- `RUN-CRT-baccai-esquecido` — **Baccai Esquecido** (shurima) · fonte: `lor/set6cde/06SH005`
-- `RUN-CRT-pastora-de-pedregursos` — **Pastora de Pedregursos** (shurima) · fonte: `lor/set6cde/06SH051`
-- `RUN-CRT-sacerdotisa-da-luz-do-deserto` — **Sacerdotisa da Luz do Deserto** (shurima) · fonte: `lor/set6cde/06SH055`
-- `RUN-CRT-fireth-a-ceifadora-das-areias` — **Fireth, a Ceifadora das Areias** (shadow-isles) · fonte: `lor/set6cde/06SI003`
-- `RUN-CRT-guardia-da-caixa` — **Guardiã da Caixa** (shadow-isles) · fonte: `lor/set6cde/06SI006`
-- `RUN-CRT-prodigio-redimido` — **Prodígio Redimido** (shadow-isles) · fonte: `lor/set6cde/06SI038`
-- `RUN-CRT-vigilante-do-vale-enluarado` — **Vigilante do Vale Enluarado** (shadow-isles) · fonte: `lor/set6cde/06SI041`
-- `RUN-CRT-cavaleiro-imortal` — **Cavaleiro Imortal** (shadow-isles) · fonte: `lor/set6cde/06SI042`
-- `RUN-CRT-vigilante-determinado` — **Vigilante Determinado** (shadow-isles) · fonte: `lor/set6cde/06SI046`
-- `RUN-CRT-produtor-perfido` — **Produtor Pérfido** (bilgewater) · fonte: `lor/set7/07BW001`
+- `RUN-CRT-presidente-do-fa-clube` — **Júlia dos Broches** (piltover-zaun) · fonte: `lor/set6cde/06PZ014`
+- `RUN-CRT-seguranca-zaunita` — **Tonhão da Porta Baixa** (piltover-zaun) · fonte: `lor/set6cde/06PZ019`
+- `RUN-CRT-bolota-o-hextecnico` — **Tiquinho Chave de Boca** (piltover-zaun) · fonte: `lor/set6cde/06PZ020`
+- `RUN-CRT-a-diva-de-zaun` — **Iracema Voz de Latão** (piltover-zaun) · fonte: `lor/set6cde/06PZ036`
+- `RUN-CRT-baccai-esquecido` — **Despertado da Laje Quebrada** (shurima) · fonte: `lor/set6cde/06SH005`
+- `RUN-CRT-pastora-de-pedregursos` — **Tereza Urso de Casco** (shurima) · fonte: `lor/set6cde/06SH051`
+- `RUN-CRT-sacerdotisa-da-luz-do-deserto` — **Naiara do Jarro Frio** (shurima) · fonte: `lor/set6cde/06SH055`
+- `RUN-CRT-fireth-a-ceifadora-das-areias` — **Salomé Foice de Recife** (shadow-isles) · fonte: `lor/set6cde/06SI003`
+- `RUN-CRT-guardia-da-caixa` — **Eulália do Cofre Lacrado** (shadow-isles) · fonte: `lor/set6cde/06SI006`
+- `RUN-CRT-prodigio-redimido` — **Caio Lanterna Firme** (shadow-isles) · fonte: `lor/set6cde/06SI038`
+- `RUN-CRT-vigilante-do-vale-enluarado` — **Ismael do Sal Grosso** (shadow-isles) · fonte: `lor/set6cde/06SI041`
+- `RUN-CRT-cavaleiro-imortal` — **Alferes Placa Gasta** (shadow-isles) · fonte: `lor/set6cde/06SI042`
+- `RUN-CRT-vigilante-determinado` — **Baltazar do Farol Rachado** (shadow-isles) · fonte: `lor/set6cde/06SI046`
+- `RUN-CRT-produtor-perfido` — **Gerson Desconta-Taxa** (bilgewater) · fonte: `lor/set7/07BW001`
 - `RUN-CRT-trombadinha` — **Trombadinha** (bilgewater) · fonte: `lor/set7/07BW003`
-- `RUN-CRT-a-corte-do-rei` — **A Corte do Rei** (bilgewater) · fonte: `lor/set7/07BW004`
+- `RUN-CRT-a-corte-do-rei` — **Roda da Mesa Viciada** (bilgewater) · fonte: `lor/set7/07BW004`
 - `RUN-CRT-anjinho` — **Anjinho** (bilgewater) · fonte: `lor/set7/07BW013`
-- `RUN-CRT-pablo-cinco-socos` — **Pablo Cinco-Socos** (bilgewater) · fonte: `lor/set7/07BW014`
-- `RUN-CRT-babs-delirante` — **Babs Delirante** (bilgewater) · fonte: `lor/set7/07BW018`
-- `RUN-CRT-corsaria-ousada` — **Corsária Ousada** (bilgewater) · fonte: `lor/set7/07BW021`
+- `RUN-CRT-pablo-cinco-socos` — **Aristeu Conta-Golpe** (bilgewater) · fonte: `lor/set7/07BW014`
+- `RUN-CRT-babs-delirante` — **Neide do Bilhete** (bilgewater) · fonte: `lor/set7/07BW018`
+- `RUN-CRT-corsaria-ousada` — **Valéria Solta-Amarra** (bilgewater) · fonte: `lor/set7/07BW021`
 - `RUN-CRT-inferna` — **Inferna** (bilgewater) · fonte: `lor/set7/07BW025`
-- `RUN-CRT-pai-furia` — **Pai Fúria** (bilgewater) · fonte: `lor/set7/07BW027`
+- `RUN-CRT-pai-furia` — **Seu Gervásio Quebra-Corda** (bilgewater) · fonte: `lor/set7/07BW027`
 - `RUN-CRT-nukkle` — **Nukkle** (bilgewater) · fonte: `lor/set7/07BW040`
-- `RUN-CRT-bastiao-de-servos` — **Bastião de Servos** (freljord) · fonte: `lor/set7/07FR005`
-- `RUN-CRT-ferreira-inovadora` — **Ferreira Inovadora** (freljord) · fonte: `lor/set7/07FR009`
-- `RUN-CRT-contadora-cuidadosa` — **Contadora Cuidadosa** (ionia) · fonte: `lor/set7/07IO009`
-- `RUN-CRT-seguranca-temporario` — **Segurança Temporário** (ionia) · fonte: `lor/set7/07IO012`
-- `RUN-CRT-profissional-da-arena` — **Profissional da Arena** (ionia) · fonte: `lor/set7/07IO013`
-- `RUN-CRT-mestre-bingwen-o-analista` — **Mestre Bingwen, o Analista** (ionia) · fonte: `lor/set7/07IO014`
-- `RUN-CRT-mixologista-cativante` — **Mixologista Cativante** (ionia) · fonte: `lor/set7/07IO019`
+- `RUN-CRT-bastiao-de-servos` — **Quatro Tábuas da Baía Cinzenta** (freljord) · fonte: `lor/set7/07FR005`
+- `RUN-CRT-ferreira-inovadora` — **Tilda Bigorna-Rasa** (freljord) · fonte: `lor/set7/07FR009`
+- `RUN-CRT-contadora-cuidadosa` — **Dona Sumire do Talão** (ionia) · fonte: `lor/set7/07IO009`
+- `RUN-CRT-seguranca-temporario` — **Miro da Soleira** (ionia) · fonte: `lor/set7/07IO012`
+- `RUN-CRT-profissional-da-arena` — **Lauro do Gongo** (ionia) · fonte: `lor/set7/07IO013`
+- `RUN-CRT-mestre-bingwen-o-analista` — **Mestre Teodoro, o Prumo** (ionia) · fonte: `lor/set7/07IO014`
+- `RUN-CRT-mixologista-cativante` — **Nando Casca-de-Cidra** (ionia) · fonte: `lor/set7/07IO019`
 - `RUN-CRT-veterano` — **Veterano** (ionia) · fonte: `lor/set7/07IO023`
-- `RUN-CRT-filhote-cosmico` — **Filhote Cósmico** (mount-targon) · fonte: `lor/set7/07MT003`
-- `RUN-CRT-estudioso-imolado` — **Estudioso Imolado** (mount-targon) · fonte: `lor/set7/07MT007`
-- `RUN-CRT-demolidora-destemida` — **Demolidora Destemida** (noxus) · fonte: `lor/set7/07NX001`
-- `RUN-CRT-artifice-astuta` — **Artífice Astuta** (noxus) · fonte: `lor/set7/07NX004`
-- `RUN-CRT-capita-indari` — **Capitã Indari** (noxus) · fonte: `lor/set7/07NX005`
-- `RUN-CRT-cavalheiro-cortes` — **Cavalheiro Cortês** (noxus) · fonte: `lor/set7/07NX006`
-- `RUN-CRT-elegancia-afiada` — **Elegância Afiada** (noxus) · fonte: `lor/set7/07NX008`
-- `RUN-CRT-a-dama-saqueadora` — **A Dama Saqueadora** (noxus) · fonte: `lor/set7/07NX015`
-- `RUN-CRT-relologi-aprimorado` — **Relologi Aprimorado** (piltover-zaun) · fonte: `lor/set7/07PZ009`
-- `RUN-CRT-comerciante-de-bombas-de-clarao` — **Comerciante de Bombas de Clarão** (piltover-zaun) · fonte: `lor/set7/07PZ017`
-- `RUN-CRT-guardiao-do-segredo` — **Guardião do Segredo** (shurima) · fonte: `lor/set7/07SH018`
-- `RUN-CRT-general-das-areias-caidas` — **General das Areias Caídas** (shurima) · fonte: `lor/set7/07SH023`
-- `RUN-CRT-senhor-catatreco` — **Senhor Catatreco** (bandle-city) · fonte: `lor/set7b/07BC020`
-- `RUN-CRT-grinzo-o-principe-dragao` — **Grinzo, o Príncipe Dragão** (bilgewater) · fonte: `lor/set7b/07BW039`
-- `RUN-CRT-cacador-do-conves` — **Caçador do Convés** (bilgewater) · fonte: `lor/set7b/07BW042`
-- `RUN-CRT-cacador-de-magos-novato` — **Caçador de Magos Novato** (demacia) · fonte: `lor/set7b/07DE011`
-- `RUN-CRT-sargento-fiscalizador` — **Sargento Fiscalizador** (demacia) · fonte: `lor/set7b/07DE014`
-- `RUN-CRT-balen-o-benevolente` — **Balen, o Benevolente** (demacia) · fonte: `lor/set7b/07DE016`
-- `RUN-CRT-ingvar-a-jovem` — **Ingvar, a Jovem** (freljord) · fonte: `lor/set7b/07FR015`
-- `RUN-CRT-oraculo-que-tudo-ve` — **Oráculo Que Tudo Vê** (ionia) · fonte: `lor/set7b/07IO043`
+- `RUN-CRT-filhote-cosmico` — **Lume-de-Crista** (mount-targon) · fonte: `lor/set7/07MT003`
+- `RUN-CRT-estudioso-imolado` — **Anísio Dedo-de-Cinza** (mount-targon) · fonte: `lor/set7/07MT007`
+- `RUN-CRT-demolidora-destemida` — **Marta Estopim-Curto** (noxus) · fonte: `lor/set7/07NX001`
+- `RUN-CRT-artifice-astuta` — **Olívia Cano-Fosco** (noxus) · fonte: `lor/set7/07NX004`
+- `RUN-CRT-capita-indari` — **Capitã Valéria Ferrão** (noxus) · fonte: `lor/set7/07NX005`
+- `RUN-CRT-cavalheiro-cortes` — **Heitor Lenço-de-Seda** (noxus) · fonte: `lor/set7/07NX006`
+- `RUN-CRT-elegancia-afiada` — **Clarissa Gola-Limpa** (noxus) · fonte: `lor/set7/07NX008`
+- `RUN-CRT-a-dama-saqueadora` — **Isabela Meia-Carga** (noxus) · fonte: `lor/set7/07NX015`
+- `RUN-CRT-relologi-aprimorado` — **Araponga de Latão** (piltover-zaun) · fonte: `lor/set7/07PZ009`
+- `RUN-CRT-comerciante-de-bombas-de-clarao` — **Simeão Pólvora-Branca** (piltover-zaun) · fonte: `lor/set7/07PZ017`
+- `RUN-CRT-guardiao-do-segredo` — **Jaber da Tranca** (shurima) · fonte: `lor/set7/07SH018`
+- `RUN-CRT-general-das-areias-caidas` — **Comandante Faris da Cisterna** (shurima) · fonte: `lor/set7/07SH023`
+- `RUN-CRT-senhor-catatreco` — **Tio Prego-Torto** (bandle-city) · fonte: `lor/set7b/07BC020`
+- `RUN-CRT-grinzo-o-principe-dragao` — **Dom Gaspar da Espuma** (bilgewater) · fonte: `lor/set7b/07BW039`
+- `RUN-CRT-cacador-do-conves` — **Clemente Fisga-Torta** (bilgewater) · fonte: `lor/set7b/07BW042`
+- `RUN-CRT-cacador-de-magos-novato` — **Elias Tinteiro-Fresco** (demacia) · fonte: `lor/set7b/07DE011`
+- `RUN-CRT-sargento-fiscalizador` — **Sargento Damião Trava-Baú** (demacia) · fonte: `lor/set7b/07DE014`
+- `RUN-CRT-balen-o-benevolente` — **Seu Juvenal Porta-Aberta** (demacia) · fonte: `lor/set7b/07DE016`
+- `RUN-CRT-ingvar-a-jovem` — **Signe Pé-de-Geada** (freljord) · fonte: `lor/set7b/07FR015`
+- `RUN-CRT-oraculo-que-tudo-ve` — **Dona Fumiko da Lagoa** (ionia) · fonte: `lor/set7b/07IO043`
 - `RUN-CRT-airis` — **Airis** (ionia) · fonte: `lor/set7b/07IO049`
-- `RUN-CRT-amantes-desafortunados` — **Amantes Desafortunados** (mount-targon) · fonte: `lor/set7b/07MT006`
-- `RUN-CRT-capitao-kalrix` — **Capitão Kalrix** (noxus) · fonte: `lor/set7b/07NX028`
-- `RUN-CRT-lagartuagem-quimtec` — **Lagartuagem Quimtec** (piltover-zaun) · fonte: `lor/set7b/07PZ019`
-- `RUN-CRT-furtivista-de-dirigivel` — **Furtivista de Dirigível** (shurima) · fonte: `lor/set7b/07SH003`
-- `RUN-CRT-magnata-magnanimo` — **Magnata Magnânimo** (shurima) · fonte: `lor/set7b/07SH005`
-- `RUN-CRT-vingador-vastayes` — **Vingador Vastayês** (shurima) · fonte: `lor/set7b/07SH009`
-- `RUN-CRT-soldado-adaptavel` — **Soldado Adaptável** (shurima) · fonte: `lor/set7b/07SH039`
-- `RUN-CRT-porcourico` — **Porcouriço** (shurima) · fonte: `lor/set7b/07SH040`
-- `RUN-CRT-parofante-grandioso` — **Parofante Grandioso** (shurima) · fonte: `lor/set7b/07SH043`
-- `RUN-CRT-espectreva-proliferante` — **Espectreva Proliferante** (shadow-isles) · fonte: `lor/set7b/07SI013`
-- `RUN-CRT-skip-o-rei-do-recife` — **Skip, o "Rei do Recife"** (bandle-city) · fonte: `lor/set8/08BC002`
-- `RUN-CRT-pioneira-dos-portais` — **Pioneira dos Portais** (bandle-city) · fonte: `lor/set8/08BC006`
-- `RUN-CRT-timoneiro-experiente` — **Timoneiro Experiente** (bilgewater) · fonte: `lor/set8/08BW009`
-- `RUN-CRT-o-dancarino-das-mares` — **O Dançarino das Marés** (bilgewater) · fonte: `lor/set8/08BW015`
-- `RUN-CRT-vikrash-o-exuberante` — **Vikrash, o Exuberante** (bilgewater) · fonte: `lor/set8/08BW023`
-- `RUN-CRT-mestre-vigia` — **Mestre Vigia** (bilgewater) · fonte: `lor/set8/08BW025`
-- `RUN-CRT-devoto-do-desafio` — **Devoto do Desafio** (bilgewater) · fonte: `lor/set8/08BW026`
+- `RUN-CRT-amantes-desafortunados` — **Paco e Serena da Encosta** (mount-targon) · fonte: `lor/set7b/07MT006`
+- `RUN-CRT-capitao-kalrix` — **Capitão Otávio Lastro-Seco** (noxus) · fonte: `lor/set7b/07NX028`
+- `RUN-CRT-lagartuagem-quimtec` — **Calango-de-Caldeira** (piltover-zaun) · fonte: `lor/set7b/07PZ019`
+- `RUN-CRT-furtivista-de-dirigivel` — **Fábio Cabo-Solto** (shurima) · fonte: `lor/set7b/07SH003`
+- `RUN-CRT-magnata-magnanimo` — **Hafiz da Tâmara Fria** (shurima) · fonte: `lor/set7b/07SH005`
+- `RUN-CRT-vingador-vastayes` — **Ramiro Orelha-Partida** (shurima) · fonte: `lor/set7b/07SH009`
+- `RUN-CRT-soldado-adaptavel` — **Naim da Duna** (shurima) · fonte: `lor/set7b/07SH039`
+- `RUN-CRT-porcourico` — **Tatu-de-Espeto** (shurima) · fonte: `lor/set7b/07SH040`
+- `RUN-CRT-parofante-grandioso` — **Tromba-de-Chumbo** (shurima) · fonte: `lor/set7b/07SH043`
+- `RUN-CRT-espectreva-proliferante` — **Bando-de-Fuligem** (shadow-isles) · fonte: `lor/set7b/07SI013`
+- `RUN-CRT-skip-o-rei-do-recife` — **Sapo-Boi do Pedágio** (bandle-city) · fonte: `lor/set8/08BC002`
+- `RUN-CRT-pioneira-dos-portais` — **Bila Corda-Firme** (bandle-city) · fonte: `lor/set8/08BC006`
+- `RUN-CRT-timoneiro-experiente` — **Seu Álvaro Meia-Água** (bilgewater) · fonte: `lor/set8/08BW009`
+- `RUN-CRT-o-dancarino-das-mares` — **Vítor Pé-de-Balanço** (bilgewater) · fonte: `lor/set8/08BW015`
+- `RUN-CRT-vikrash-o-exuberante` — **Lázaro Botão-de-Ouro** (bilgewater) · fonte: `lor/set8/08BW023`
+- `RUN-CRT-mestre-vigia` — **Sebastião da Gávea** (bilgewater) · fonte: `lor/set8/08BW025`
+- `RUN-CRT-devoto-do-desafio` — **Tonho Braço-de-Ferro** (bilgewater) · fonte: `lor/set8/08BW026`
 - `RUN-CRT-polvaventureiro` — **Polvaventureiro** (bilgewater) · fonte: `lor/set8/08BW028`
-- `RUN-CRT-crupie-honesto` — **Crupiê Honesto** (bilgewater) · fonte: `lor/set8/08BW037`
-- `RUN-CRT-dancarina-dos-chakrans` — **Dançarina dos Chakrans** (bilgewater) · fonte: `lor/set8/08BW038`
-- `RUN-CRT-pioneiro-erudito` — **Pioneiro Erudito** (demacia) · fonte: `lor/set8/08DE006`
-- `RUN-CRT-aliado-dos-dragoes` — **Aliado dos Dragões** (demacia) · fonte: `lor/set8/08DE013`
-- `RUN-CRT-inquisidor-dos-cacadores-de-magos` — **Inquisidor dos Caçadores de Magos** (demacia) · fonte: `lor/set8/08DE017`
-- `RUN-CRT-o-martim-pescador` — **O Martim-Pescador** (demacia) · fonte: `lor/set8/08DE022`
-- `RUN-CRT-profetisa-de-valhir` — **Profetisa de Valhir** (freljord) · fonte: `lor/set8/08FR002`
-- `RUN-CRT-ursine-berserker` — **Ursine Berserker** (freljord) · fonte: `lor/set8/08FR003`
-- `RUN-CRT-caprina-chamabrasas` — **Caprina Chamabrasas** (freljord) · fonte: `lor/set8/08FR011`
-- `RUN-CRT-berserker-vinculamina` — **Berserker Vinculâmina** (freljord) · fonte: `lor/set8/08FR033`
-- `RUN-CRT-adnere-o-confiavel` — **Adnere, o Confiável** (ionia) · fonte: `lor/set8/08IO019`
-- `RUN-CRT-espiritos-maritimos-saltitantes` — **Espíritos Marítimos Saltitantes** (ionia) · fonte: `lor/set8/08IO023`
-- `RUN-CRT-mihira-aspecto-ascendente` — **Mihira, Aspecto Ascendente** (mount-targon) · fonte: `lor/set8/08MT005`
-- `RUN-CRT-protetor-velado` — **Protetor Velado** (mount-targon) · fonte: `lor/set8/08MT009`
-- `RUN-CRT-lisa-e-dolly` — **Lisa e Dolly** (mount-targon) · fonte: `lor/set8/08MT015`
-- `RUN-CRT-conjurador-do-olho-rubi` — **Conjurador do Olho-Rubi** (mount-targon) · fonte: `lor/set8/08MT024`
-- `RUN-CRT-adorante-de-dragoes-ottrani` — **Adorante de Dragões Ottrani** (mount-targon) · fonte: `lor/set8/08MT031`
-- `RUN-CRT-conjurador-acorrentado` — **Conjurador Acorrentado** (mount-targon) · fonte: `lor/set8/08MT045`
-- `RUN-CRT-lorde-mallat` — **Lorde Mallat** (noxus) · fonte: `lor/set8/08NX009`
-- `RUN-CRT-obtentor-armado` — **Obtentor Armado** (noxus) · fonte: `lor/set8/08NX012`
-- `RUN-CRT-diretora-telsi` — **Diretora Telsi** (noxus) · fonte: `lor/set8/08NX014`
-- `RUN-CRT-legionario-de-ferro` — **Legionário de Ferro** (noxus) · fonte: `lor/set8/08NX024`
-- `RUN-CRT-revena-terebrado` — **Revenã Terebrado** (noxus) · fonte: `lor/set8/08NX025`
-- `RUN-CRT-iascylla-acrostolio-das-profundezas` — **Iascylla, Acrostólio das Profundezas** (piltover-zaun) · fonte: `lor/set8/08PZ006`
-- `RUN-CRT-maryam-a-protetora-do-templo` — **Maryam, a Protetora do Templo** (piltover-zaun) · fonte: `lor/set8/08PZ008`
-- `RUN-CRT-marinheiro-ventonato` — **Marinheiro Ventonato** (piltover-zaun) · fonte: `lor/set8/08PZ018`
-- `RUN-CRT-eolinuvem-glorioso` — **Eolinuvem Glorioso** (piltover-zaun) · fonte: `lor/set8/08PZ020`
-- `RUN-CRT-peixeiro-picareta` — **Peixeiro Picareta** (piltover-zaun) · fonte: `lor/set8/08PZ024`
+- `RUN-CRT-crupie-honesto` — **Zilda Mão-Limpa** (bilgewater) · fonte: `lor/set8/08BW037`
+- `RUN-CRT-dancarina-dos-chakrans` — **Naiara Fio-de-Roda** (bilgewater) · fonte: `lor/set8/08BW038`
+- `RUN-CRT-pioneiro-erudito` — **Estêvão da Prumada** (demacia) · fonte: `lor/set8/08DE006`
+- `RUN-CRT-aliado-dos-dragoes` — **Bento Escama-Mansa** (demacia) · fonte: `lor/set8/08DE013`
+- `RUN-CRT-inquisidor-dos-cacadores-de-magos` — **Arnaldo Selo-Duro** (demacia) · fonte: `lor/set8/08DE017`
+- `RUN-CRT-o-martim-pescador` — **O Mergulhão-de-Canal** (demacia) · fonte: `lor/set8/08DE022`
+- `RUN-CRT-profetisa-de-valhir` — **Helga Estalo-de-Gelo** (freljord) · fonte: `lor/set8/08FR002`
+- `RUN-CRT-ursine-berserker` — **Torvald Casca-de-Foca** (freljord) · fonte: `lor/set8/08FR003`
+- `RUN-CRT-caprina-chamabrasas` — **Astrid Brasa-Seca** (freljord) · fonte: `lor/set8/08FR011`
+- `RUN-CRT-berserker-vinculamina` — **Gunnar Cabo-Atado** (freljord) · fonte: `lor/set8/08FR033`
+- `RUN-CRT-adnere-o-confiavel` — **Kenji da Bolsa-Seca** (ionia) · fonte: `lor/set8/08IO019`
+- `RUN-CRT-espiritos-maritimos-saltitantes` — **Saltadores da Rebenta** (ionia) · fonte: `lor/set8/08IO023`
+- `RUN-CRT-mihira-aspecto-ascendente` — **Zafira, Juíza das Nuvens** (mount-targon) · fonte: `lor/set8/08MT005`
+- `RUN-CRT-protetor-velado` — **Bram da Ladeira-Muda** (mount-targon) · fonte: `lor/set8/08MT009`
+- `RUN-CRT-lisa-e-dolly` — **Mara e Lã-Torta** (mount-targon) · fonte: `lor/set8/08MT015`
+- `RUN-CRT-conjurador-do-olho-rubi` — **Óscar Prisma-Roxo** (mount-targon) · fonte: `lor/set8/08MT024`
+- `RUN-CRT-adorante-de-dragoes-ottrani` — **Davi Escuta-Voo** (mount-targon) · fonte: `lor/set8/08MT031`
+- `RUN-CRT-conjurador-acorrentado` — **Ciro Ferro-Solto** (mount-targon) · fonte: `lor/set8/08MT045`
+- `RUN-CRT-lorde-mallat` — **Dom Otávio Chapa-Alta** (noxus) · fonte: `lor/set8/08NX009`
+- `RUN-CRT-obtentor-armado` — **Rômulo Pena-Seca** (noxus) · fonte: `lor/set8/08NX012`
+- `RUN-CRT-diretora-telsi` — **Regente Nora Passo-Rijo** (noxus) · fonte: `lor/set8/08NX014`
+- `RUN-CRT-legionario-de-ferro` — **Piqueiro de Lastro** (noxus) · fonte: `lor/set8/08NX024`
+- `RUN-CRT-revena-terebrado` — **Aríete-de-Casco** (noxus) · fonte: `lor/set8/08NX025`
+- `RUN-CRT-iascylla-acrostolio-das-profundezas` — **Galena, Carranca do Estreito** (piltover-zaun) · fonte: `lor/set8/08PZ006`
+- `RUN-CRT-maryam-a-protetora-do-templo` — **Dalva do Farol-Baixo** (piltover-zaun) · fonte: `lor/set8/08PZ008`
+- `RUN-CRT-marinheiro-ventonato` — **Caio Fareja-Brisa** (piltover-zaun) · fonte: `lor/set8/08PZ018`
+- `RUN-CRT-eolinuvem-glorioso` — **Arraia da Brisa-Alta** (piltover-zaun) · fonte: `lor/set8/08PZ020`
+- `RUN-CRT-peixeiro-picareta` — **Juca Balança-Manca** (piltover-zaun) · fonte: `lor/set8/08PZ024`
 - `RUN-CRT-bocarra-dunesco` — **Bocarra-Dunesco** (shurima) · fonte: `lor/set8/08SH002`
-- `RUN-CRT-general-das-dunas` — **General das Dunas** (shurima) · fonte: `lor/set8/08SH004`
-- `RUN-CRT-defensores-do-disco-solar` — **Defensores do Disco Solar** (shurima) · fonte: `lor/set8/08SH005`
-- `RUN-CRT-barbara-a-cacadora-de-reliquias` — **Barbara, a Caçadora de Relíquias** (shurima) · fonte: `lor/set8/08SH012`
-- `RUN-CRT-espectros-agrilhoados` — **Espectros Agrilhoados** (shadow-isles) · fonte: `lor/set8/08SI003`
-- `RUN-CRT-legiao-dos-desgarrados` — **Legião dos Desgarrados** (shadow-isles) · fonte: `lor/set8/08SI007`
-- `RUN-CRT-amalgama-de-ritos-vis` — **Amálgama de Ritos Vis** (shadow-isles) · fonte: `lor/set8/08SI015`
-- `RUN-CRT-espectrografo` — **Espectrógrafo** (shadow-isles) · fonte: `lor/set8/08SI018`
-- `RUN-CRT-sinuoso-solitario` — **Sinuoso Solitário** (shadow-isles) · fonte: `lor/set8/08SI021`
-- `RUN-CRT-cultista-do-aperto-mortal` — **Cultista do Aperto Mortal** (shadow-isles) · fonte: `lor/set8/08SI026`
-- `RUN-CRT-caniferrus-espectral` — **Caniferrus Espectral** (shadow-isles) · fonte: `lor/set8/08SI037`
-- `RUN-CRT-tio-milty` — **Tio Milty** (bandle-city) · fonte: `lor/set9/09BC002`
-- `RUN-CRT-presente-grotesco` — **Presente Grotesco** (bandle-city) · fonte: `lor/set9/09BC003`
-- `RUN-CRT-sossega-o-facho` — **Sossega o Facho** (bandle-city) · fonte: `lor/set9/09BC004`
-- `RUN-CRT-prefeito-bombadao` — **Prefeito Bombadão** (bandle-city) · fonte: `lor/set9/09BC006`
-- `RUN-CRT-espiritos-melancolicos` — **Espíritos Melancólicos** (bandle-city) · fonte: `lor/set9/09BC011`
+- `RUN-CRT-general-das-dunas` — **Comandante de Areia-Rasa** (shurima) · fonte: `lor/set8/08SH004`
+- `RUN-CRT-defensores-do-disco-solar` — **Ronda da Cisterna** (shurima) · fonte: `lor/set8/08SH005`
+- `RUN-CRT-barbara-a-cacadora-de-reliquias` — **Ivete Quebra-Lacre** (shurima) · fonte: `lor/set8/08SH012`
+- `RUN-CRT-espectros-agrilhoados` — **Cadeias da Rampa-Fria** (shadow-isles) · fonte: `lor/set8/08SI003`
+- `RUN-CRT-legiao-dos-desgarrados` — **Companhia Sem-Bandeira** (shadow-isles) · fonte: `lor/set8/08SI007`
+- `RUN-CRT-amalgama-de-ritos-vis` — **Entulho de Reza-Torta** (shadow-isles) · fonte: `lor/set8/08SI015`
+- `RUN-CRT-espectrografo` — **Breno da Lente-Salgada** (shadow-isles) · fonte: `lor/set8/08SI018`
+- `RUN-CRT-sinuoso-solitario` — **Espicho da Maré-Vazia** (shadow-isles) · fonte: `lor/set8/08SI021`
+- `RUN-CRT-cultista-do-aperto-mortal` — **Devoto do Gancho-Rente** (shadow-isles) · fonte: `lor/set8/08SI026`
+- `RUN-CRT-caniferrus-espectral` — **Sabujo de Craca-e-Ferro** (shadow-isles) · fonte: `lor/set8/08SI037`
+- `RUN-CRT-tio-milty` — **Tio Quirino** (bandle-city) · fonte: `lor/set9/09BC002`
+- `RUN-CRT-presente-grotesco` — **Baú Espirra-Tinta** (bandle-city) · fonte: `lor/set9/09BC003`
+- `RUN-CRT-sossega-o-facho` — **Zé Fecha-Janela** (bandle-city) · fonte: `lor/set9/09BC004`
+- `RUN-CRT-prefeito-bombadao` — **Regedor Braço-de-Tonel** (bandle-city) · fonte: `lor/set9/09BC006`
+- `RUN-CRT-espiritos-melancolicos` — **Suspiros da Calha** (bandle-city) · fonte: `lor/set9/09BC011`
 - `RUN-CRT-sombra` — **Sombra** (bandle-city) · fonte: `lor/set9/09BC018`
-- `RUN-CRT-devoto-dedicado` — **Devoto Dedicado** (bilgewater) · fonte: `lor/set9/09BW028`
-- `RUN-CRT-luminispirito` — **Luminispírito** (demacia) · fonte: `lor/set9/09DE029`
-- `RUN-CRT-jarro-plumaluz` — **Jarro Plumaluz** (demacia) · fonte: `lor/set9/09DE031`
+- `RUN-CRT-devoto-dedicado` — **Amaro Varre-Degrau** (bilgewater) · fonte: `lor/set9/09BW028`
+- `RUN-CRT-luminispirito` — **Pisca-Guia** (demacia) · fonte: `lor/set9/09DE029`
+- `RUN-CRT-jarro-plumaluz` — **Moringa da Claridade** (demacia) · fonte: `lor/set9/09DE031`
 - `RUN-CRT-espiritinhos` — **Espiritinhos** (demacia) · fonte: `lor/set9/09DE033`
-- `RUN-CRT-espiritos-arboreos` — **Espíritos Arbóreos** (demacia) · fonte: `lor/set9/09DE036`
-- `RUN-CRT-cacador-de-magos-estrambolico` — **Caçador de Magos Estrambólico** (demacia) · fonte: `lor/set9/09DE040`
-- `RUN-CRT-alina-sonhaluz` — **Alina Sonhaluz** (demacia) · fonte: `lor/set9/09DE045`
-- `RUN-CRT-brynhir-cantotrovejante` — **Brynhir Cantotrovejante** (freljord) · fonte: `lor/set9/09FR014`
-- `RUN-CRT-jardineira-ophelis` — **Jardineira Ophelis** (ionia) · fonte: `lor/set9/09IO046`
-- `RUN-CRT-mae-espirito` — **Mãe-Espírito** (ionia) · fonte: `lor/set9/09IO048`
-- `RUN-CRT-dona-raiz` — **Dona Raiz** (ionia) · fonte: `lor/set9/09IO053`
-- `RUN-CRT-fadinha-floral` — **Fadinha Floral** (ionia) · fonte: `lor/set9/09IO055`
-- `RUN-CRT-sonhadora-da-cancao-draconica` — **Sonhadora da Canção Dracônica** (mount-targon) · fonte: `lor/set9/09MT005`
-- `RUN-CRT-domador-de-yetis` — **Domador de Yetis** (noxus) · fonte: `lor/set9/09NX032`
-- `RUN-CRT-cartografia-alada` — **Cartografia Alada** (piltover-zaun) · fonte: `lor/set9/09PZ045`
-- `RUN-CRT-reconstrutora-do-imperio` — **Reconstrutora do Império** (shurima) · fonte: `lor/set9/09SH010`
-- `RUN-CRT-tristalio` — **Tristálio** (shadow-isles) · fonte: `lor/set9/09SI014`
+- `RUN-CRT-espiritos-arboreos` — **Troncos do Pomar-Velho** (demacia) · fonte: `lor/set9/09DE036`
+- `RUN-CRT-cacador-de-magos-estrambolico` — **Ademar Sonda-Frouxa** (demacia) · fonte: `lor/set9/09DE040`
+- `RUN-CRT-alina-sonhaluz` — **Clarice Pavio-Mansinho** (demacia) · fonte: `lor/set9/09DE045`
+- `RUN-CRT-brynhir-cantotrovejante` — **Dagmar Voz-de-Muralha** (freljord) · fonte: `lor/set9/09FR014`
+- `RUN-CRT-jardineira-ophelis` — **Hanae Canteiro-Baixo** (ionia) · fonte: `lor/set9/09IO046`
+- `RUN-CRT-mae-espirito` — **Dama da Bica Verde** (ionia) · fonte: `lor/set9/09IO048`
+- `RUN-CRT-dona-raiz` — **Vó Kasumi do Pilão** (ionia) · fonte: `lor/set9/09IO053`
+- `RUN-CRT-fadinha-floral` — **Bisca do Pólen** (ionia) · fonte: `lor/set9/09IO055`
+- `RUN-CRT-sonhadora-da-cancao-draconica` — **Selma da Corda Fina** (mount-targon) · fonte: `lor/set9/09MT005`
+- `RUN-CRT-domador-de-yetis` — **Galdino Laço-Rijo** (noxus) · fonte: `lor/set9/09NX032`
+- `RUN-CRT-cartografia-alada` — **Tereza Vela-de-Prumo** (piltover-zaun) · fonte: `lor/set9/09PZ045`
+- `RUN-CRT-reconstrutora-do-imperio` — **Zainab Pedra-Seca** (shurima) · fonte: `lor/set9/09SH010`
+- `RUN-CRT-tristalio` — **Pingo de Garoa** (shadow-isles) · fonte: `lor/set9/09SI014`
 - `RUN-CRT-kharox` — **Kharox** (shadow-isles) · fonte: `lor/set9/09SI017`
 
 ## Personagens originais (36)
@@ -1143,11 +1143,11 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-ORI-tadeu-alvorada` — **Tadeu Alvorada** (Demacia · D) · fonte: `original (adaptação)`
 - `RUN-ORI-helena-cordeiro` — **Helena Cordeiro** (Demacia · E) · fonte: `original (adaptação)`
 - `RUN-ORI-severo-lamina-rubra` — **Severo Lâmina-Rubra** (Noxus · B) · fonte: `original (adaptação)`
-- `RUN-ORI-vanda-de-rokrund` — **Vanda de Rokrund** (Noxus · C) · fonte: `original (adaptação)`
+- `RUN-ORI-vanda-de-rokrund` — **Vanda Cinzel-Frio** (Noxus · C) · fonte: `original (adaptação)`
 - `RUN-ORI-dario-da-garca-preta` — **Dário da Garça Preta** (Noxus · D) · fonte: `original (adaptação)`
-- `RUN-ORI-kaelen-vento-calmo` — **Kaelen Vento-Calmo** (Ionia · B) · fonte: `original (adaptação)`
-- `RUN-ORI-yumi-das-folhas-de-sal` — **Yumi das Folhas de Sal** (Ionia · C) · fonte: `original (adaptação)`
-- `RUN-ORI-soren-tranca-de-sino` — **Soren Trança-de-Sino** (Ionia · D) · fonte: `original (adaptação)`
+- `RUN-ORI-kaelen-vento-calmo` — **Kenji Rema-Manso** (Ionia · B) · fonte: `original (adaptação)`
+- `RUN-ORI-yumi-das-folhas-de-sal` — **Soraia Nó-de-Junco** (Ionia · C) · fonte: `original (adaptação)`
+- `RUN-ORI-soren-tranca-de-sino` — **Bira Tigela-Morna** (Ionia · D) · fonte: `original (adaptação)`
 - `RUN-ORI-bjorn-quebra-gelo` — **Bjorn Quebra-Gelo** (Freljord · B) · fonte: `original (adaptação)`
 - `RUN-ORI-astrid-da-foice-branca` — **Astrid da Foice Branca** (Freljord · C) · fonte: `original (adaptação)`
 - `RUN-ORI-tarek-dente-de-foca` — **Tarek Dente-de-Foca** (Freljord · D) · fonte: `original (adaptação)`
@@ -1157,10 +1157,10 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-ORI-ze-do-vapor-verde` — **Zé do Vapor Verde** (Zaun · C) · fonte: `original (adaptação)`
 - `RUN-ORI-nivea-lata-velha` — **Nívea Lata-Velha** (Zaun · D) · fonte: `original (adaptação)`
 - `RUN-ORI-beto-garganta-de-cobre` — **Beto Garganta-de-Cobre** (Zaun · B) · fonte: `original (adaptação)`
-- `RUN-ORI-amira-da-cisterna-dourada` — **Amira da Cisterna Dourada** (Shurima · C) · fonte: `original (adaptação)`
+- `RUN-ORI-amira-da-cisterna-dourada` — **Salma da Cisterna Funda** (Shurima · C) · fonte: `original (adaptação)`
 - `RUN-ORI-khalid-guia-de-duna` — **Khalid Guia-de-Duna** (Shurima · B) · fonte: `original (adaptação)`
-- `RUN-ORI-samir-sombra-de-palmeira` — **Samir Sombra-de-Palmeira** (Shurima · D) · fonte: `original (adaptação)`
-- `RUN-ORI-liria-da-brasa-solar` — **Líria da Brasa Solar** (Monte Targon · B) · fonte: `original (adaptação)`
+- `RUN-ORI-samir-sombra-de-palmeira` — **Tariq da Varanda Fresca** (Shurima · D) · fonte: `original (adaptação)`
+- `RUN-ORI-liria-da-brasa-solar` — **Nadira do Braseiro Alto** (Monte Targon · B) · fonte: `original (adaptação)`
 - `RUN-ORI-ciro-do-arco-prateado` — **Ciro do Arco Prateado** (Monte Targon · A) · fonte: `original (adaptação)`
 - `RUN-ORI-maelo-do-degrau-frio` — **Maelo do Degrau Frio** (Monte Targon · C) · fonte: `original (adaptação)`
 - `RUN-ORI-ines-da-lanterna-apagada` — **Inês da Lanterna Apagada** (Ilhas das Sombras · A) · fonte: `original (adaptação)`
@@ -1170,468 +1170,468 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-ORI-bento-dente-de-ouro` — **Bento Dente-de-Ouro** (Águas de Sentina · E) · fonte: `original (adaptação)`
 - `RUN-ORI-iara-da-muralha-verde` — **Iara da Muralha Verde** (Ixtal · B) · fonte: `original (adaptação)`
 - `RUN-ORI-jairo-folha-de-pedra` — **Jairo Folha-de-Pedra** (Ixtal · C) · fonte: `original (adaptação)`
-- `RUN-ORI-pipa-do-chapeu-de-cogumelo` — **Pipa do Chapéu de Cogumelo** (Bandópolis · C) · fonte: `original (adaptação)`
+- `RUN-ORI-pipa-do-chapeu-de-cogumelo` — **Fani da Sacola de Noz** (Bandópolis · C) · fonte: `original (adaptação)`
 - `RUN-ORI-tico-da-bussola-torta` — **Tico da Bússola Torta** (Bandópolis · D) · fonte: `original (adaptação)`
 - `RUN-ORI-sargento-veridiana-do-limiar` — **Sargento Veridiana do Limiar** (O Vazio · SS) · fonte: `original (adaptação)`
 - `RUN-ORI-ibrahim-olho-de-sal` — **Ibrahim Olho-de-Sal** (O Vazio · S) · fonte: `original (adaptação)`
-- `RUN-ORI-nora-sem-patente` — **Nora Sem-Patente** (Errantes e Reinos Antigos · S) · fonte: `original (adaptação)`
+- `RUN-ORI-nora-sem-patente` — **Dalva Sem-Patente** (Errantes e Reinos Antigos · S) · fonte: `original (adaptação)`
 
 ## Bestiário (191)
-- `RUN-BST-plumageiro-rastreador` — **Plumageiro Rastreador** (demacia) · fonte: `lor/set1/01DE029`
-- `RUN-BST-precursora-de-rapina` — **Precursora de Rapina** (demacia) · fonte: `lor/set1/01DE030`
-- `RUN-BST-poro-valente` — **Poro Valente** (demacia) · fonte: `lor/set1/01DE049`
-- `RUN-BST-poro-solitario` — **Poro Solitário** (freljord) · fonte: `lor/set1/01FR008`
-- `RUN-BST-filhote-de-yeti` — **Filhote de Yeti** (freljord) · fonte: `lor/set1/01FR014`
-- `RUN-BST-tropa-de-elnuks` — **Tropa de Elnuks** (freljord) · fonte: `lor/set1/01FR017`
-- `RUN-BST-lobo-das-glacipresas` — **Lobo das Glacipresas** (freljord) · fonte: `lor/set1/01FR018`
-- `RUN-BST-falcao-dos-pressagios` — **Falcão dos Presságios** (freljord) · fonte: `lor/set1/01FR022`
-- `RUN-BST-garreroz-alfa` — **Garreroz Alfa** (freljord) · fonte: `lor/set1/01FR026`
-- `RUN-BST-elnuk-bovino` — **Elnuk Bovino** (freljord) · fonte: `lor/set1/01FR027`
-- `RUN-BST-yeti-ancestral` — **Yeti Ancestral** (freljord) · fonte: `lor/set1/01FR031`
-- `RUN-BST-coracao-da-fofuteia` — **Coração da Fofuteia** (freljord) · fonte: `lor/set1/01FR043`
-- `RUN-BST-lobo-espreitador` — **Lobo Espreitador** (freljord) · fonte: `lor/set1/01FR049`
-- `RUN-BST-poro-poderoso` — **Poro Poderoso** (freljord) · fonte: `lor/set1/01FR053`
-- `RUN-BST-yeti-gelido` — **Yeti Gélido** (freljord) · fonte: `lor/set1/01FR056`
-- `RUN-BST-poro-parrudo` — **Poro Parrudo** (ionia) · fonte: `lor/set1/01IO005`
-- `RUN-BST-demonio-da-sombra` — **Demônio da Sombra** (ionia) · fonte: `lor/set1/01IO013`
-- `RUN-BST-sabio-do-zefiro` — **Sábio do Zéfiro** (ionia) · fonte: `lor/set1/01IO016`
+- `RUN-BST-plumageiro-rastreador` — **Saracura de Bico Curvo** (demacia) · fonte: `lor/set1/01DE029`
+- `RUN-BST-precursora-de-rapina` — **Gavião de Penhasco Claro** (demacia) · fonte: `lor/set1/01DE030`
+- `RUN-BST-poro-valente` — **Ouriço-de-Lã Fardado** (demacia) · fonte: `lor/set1/01DE049`
+- `RUN-BST-poro-solitario` — **Lontra-de-Neve Solta** (freljord) · fonte: `lor/set1/01FR008`
+- `RUN-BST-filhote-de-yeti` — **Filhote de Gigante-da-Lapa** (freljord) · fonte: `lor/set1/01FR014`
+- `RUN-BST-tropa-de-elnuks` — **Manada de Boi-da-Neve** (freljord) · fonte: `lor/set1/01FR017`
+- `RUN-BST-lobo-das-glacipresas` — **Lobo-Serrado de Geada** (freljord) · fonte: `lor/set1/01FR018`
+- `RUN-BST-falcao-dos-pressagios` — **Peneira-da-Neve** (freljord) · fonte: `lor/set1/01FR022`
+- `RUN-BST-garreroz-alfa` — **Quebra-Tora de Geada** (freljord) · fonte: `lor/set1/01FR026`
+- `RUN-BST-elnuk-bovino` — **Boi-Lã de Trenó** (freljord) · fonte: `lor/set1/01FR027`
+- `RUN-BST-yeti-ancestral` — **Velho Gigante-da-Lapa** (freljord) · fonte: `lor/set1/01FR031`
+- `RUN-BST-coracao-da-fofuteia` — **Novelo de Lontra-de-Neve** (freljord) · fonte: `lor/set1/01FR043`
+- `RUN-BST-lobo-espreitador` — **Lobo Ronda-Fogueira** (freljord) · fonte: `lor/set1/01FR049`
+- `RUN-BST-poro-poderoso` — **Bode-Anão do Norte** (freljord) · fonte: `lor/set1/01FR053`
+- `RUN-BST-yeti-gelido` — **Gigante-da-Lapa Branco** (freljord) · fonte: `lor/set1/01FR056`
+- `RUN-BST-poro-parrudo` — **Lontrinha de Pátio** (ionia) · fonte: `lor/set1/01IO005`
+- `RUN-BST-demonio-da-sombra` — **Puxa-Capa de Raiz** (ionia) · fonte: `lor/set1/01IO013`
+- `RUN-BST-sabio-do-zefiro` — **Mocho-de-Bambu** (ionia) · fonte: `lor/set1/01IO016`
 - `RUN-BST-escamossauro` — **Escamossauro** (ionia) · fonte: `lor/set1/01IO028`
-- `RUN-BST-o-empireo` — **O Empíreo** (ionia) · fonte: `lor/set1/01IO030`
-- `RUN-BST-cria-preciosa` — **Cria Preciosa** (noxus) · fonte: `lor/set1/01NX015`
-- `RUN-BST-anfitria-aracnidea` — **Anfitriã Aracnídea** (noxus) · fonte: `lor/set1/01NX023`
-- `RUN-BST-poro-carinhoso` — **Poro Carinhoso** (noxus) · fonte: `lor/set1/01NX034`
-- `RUN-BST-aranha-domestica` — **Aranha Doméstica** (noxus) · fonte: `lor/set1/01NX055`
-- `RUN-BST-robo-de-montagem` — **Robô de Montagem** (piltover-zaun) · fonte: `lor/set1/01PZ003`
-- `RUN-BST-poro-audacioso` — **Poro Audacioso** (piltover-zaun) · fonte: `lor/set1/01PZ020`
-- `RUN-BST-espectro-da-nevoa` — **Espectro da Névoa** (shadow-isles) · fonte: `lor/set1/01SI014`
-- `RUN-BST-poro-sinistro` — **Poro Sinistro** (shadow-isles) · fonte: `lor/set1/01SI037`
-- `RUN-BST-terror-aracnideo` — **Terror Aracnídeo** (shadow-isles) · fonte: `lor/set1/01SI039`
-- `RUN-BST-predadora-desenfreada` — **Predadora Desenfreada** (shadow-isles) · fonte: `lor/set1/01SI056`
-- `RUN-BST-crocolito-ancestral` — **Crocólito Ancestral** (shadow-isles) · fonte: `lor/set1/01SI057`
-- `RUN-BST-poro-saqueador` — **Poro Saqueador** (bilgewater) · fonte: `lor/set2/02BW010`
-- `RUN-BST-colecionadora-de-naufragios` — **Colecionadora de Naufrágios** (bilgewater) · fonte: `lor/set2/02BW030`
-- `RUN-BST-estatua-de-macaco` — **Estátua de Macaco** (bilgewater) · fonte: `lor/set2/02BW034`
-- `RUN-BST-olho-abissal` — **Olho Abissal** (bilgewater) · fonte: `lor/set2/02BW037`
-- `RUN-BST-a-fera-submarina` — **A Fera Submarina** (bilgewater) · fonte: `lor/set2/02BW041`
-- `RUN-BST-devorador-das-profundezas` — **Devorador das Profundezas** (bilgewater) · fonte: `lor/set2/02BW056`
+- `RUN-BST-o-empireo` — **Serpe-de-Fumaça Clara** (ionia) · fonte: `lor/set1/01IO030`
+- `RUN-BST-cria-preciosa` — **Aranha-de-Bota Fina** (noxus) · fonte: `lor/set1/01NX015`
+- `RUN-BST-anfitria-aracnidea` — **Mãe-de-Saco Branca** (noxus) · fonte: `lor/set1/01NX023`
+- `RUN-BST-poro-carinhoso` — **Cão-de-Lã de Guarita** (noxus) · fonte: `lor/set1/01NX034`
+- `RUN-BST-aranha-domestica` — **Aranha-de-Caibro** (noxus) · fonte: `lor/set1/01NX055`
+- `RUN-BST-robo-de-montagem` — **Estivador de Lata** (piltover-zaun) · fonte: `lor/set1/01PZ003`
+- `RUN-BST-poro-audacioso` — **Furão-de-Oficina** (piltover-zaun) · fonte: `lor/set1/01PZ020`
+- `RUN-BST-espectro-da-nevoa` — **Puxa-Remo de Brejo** (shadow-isles) · fonte: `lor/set1/01SI014`
+- `RUN-BST-poro-sinistro` — **Gambá-de-Musgo** (shadow-isles) · fonte: `lor/set1/01SI037`
+- `RUN-BST-terror-aracnideo` — **Patuda-de-Brejo** (shadow-isles) · fonte: `lor/set1/01SI039`
+- `RUN-BST-predadora-desenfreada` — **Caranguejeira-de-Estiva** (shadow-isles) · fonte: `lor/set1/01SI056`
+- `RUN-BST-crocolito-ancestral` — **Jacaré-de-Laje** (shadow-isles) · fonte: `lor/set1/01SI057`
+- `RUN-BST-poro-saqueador` — **Sagui-de-Porão** (bilgewater) · fonte: `lor/set2/02BW010`
+- `RUN-BST-colecionadora-de-naufragios` — **Casco-Andante de Âncora** (bilgewater) · fonte: `lor/set2/02BW030`
+- `RUN-BST-estatua-de-macaco` — **Sapo-de-Pavio** (bilgewater) · fonte: `lor/set2/02BW034`
+- `RUN-BST-olho-abissal` — **Enguia-de-Lanterna** (bilgewater) · fonte: `lor/set2/02BW037`
+- `RUN-BST-a-fera-submarina` — **Cação-de-Sino** (bilgewater) · fonte: `lor/set2/02BW041`
+- `RUN-BST-devorador-das-profundezas` — **Boca-de-Chalupa** (bilgewater) · fonte: `lor/set2/02BW056`
 - `RUN-BST-submiaurino` — **Submiaurino** (piltover-zaun) · fonte: `lor/set2/02PZ001`
-- `RUN-BST-terror-das-mares` — **Terror das Marés** (shadow-isles) · fonte: `lor/set2/02SI003`
-- `RUN-BST-fera-da-casca` — **Fera da Helena Padilha** (shadow-isles) · fonte: `lor/set2/02SI006`
-- `RUN-BST-sapo-espinhoso` — **Sapo Espinhoso** (shadow-isles) · fonte: `lor/set2/02SI007`
-- `RUN-BST-lagarto-boemio` — **Lagarto Boêmio** (bilgewater) · fonte: `lor/set3/03BW002`
-- `RUN-BST-polvo-boxeador` — **Polvo Boxeador** (bilgewater) · fonte: `lor/set3/03BW007`
-- `RUN-BST-dragao-furioso` — **Dragão Furioso** (demacia) · fonte: `lor/set3/03DE006`
-- `RUN-BST-kadregrin-o-infernal` — **Kadregrin, o Infernal** (demacia) · fonte: `lor/set3/03DE007`
-- `RUN-BST-matriarca-vigilante` — **Matriarca Vigilante** (demacia) · fonte: `lor/set3/03DE013`
-- `RUN-BST-florzinha-de-estimacao` — **Florzinha de Estimação** (ionia) · fonte: `lor/set3/03IO001`
-- `RUN-BST-silfo-saboroso` — **Silfo Saboroso** (ionia) · fonte: `lor/set3/03IO009`
-- `RUN-BST-esquilo-bombado` — **Esquilo Bombado** (ionia) · fonte: `lor/set3/03IO011`
-- `RUN-BST-pix` — **Pix!** (ionia) · fonte: `lor/set3/03IO017`
-- `RUN-BST-inviolus-vox` — **Inviolus Vox** (mount-targon) · fonte: `lor/set3/03MT006`
-- `RUN-BST-o-dividemente-infinito` — **O Dividemente Infinito** (mount-targon) · fonte: `lor/set3/03MT021`
-- `RUN-BST-protetor-chamabranca` — **Protetor Chamabranca** (mount-targon) · fonte: `lor/set3/03MT038`
+- `RUN-BST-terror-das-mares` — **Alagadeira de Salmoura** (shadow-isles) · fonte: `lor/set2/02SI003`
+- `RUN-BST-fera-da-casca` — **Toco-Mordedor** (shadow-isles) · fonte: `lor/set2/02SI006`
+- `RUN-BST-sapo-espinhoso` — **Rã-de-Sovela** (shadow-isles) · fonte: `lor/set2/02SI007`
+- `RUN-BST-lagarto-boemio` — **Calango-de-Rolha** (bilgewater) · fonte: `lor/set3/03BW002`
+- `RUN-BST-polvo-boxeador` — **Molenga-de-Porrete** (bilgewater) · fonte: `lor/set3/03BW007`
+- `RUN-BST-dragao-furioso` — **Soprador de Serra-Ruiva** (demacia) · fonte: `lor/set3/03DE006`
+- `RUN-BST-kadregrin-o-infernal` — **Mordaz de Serra-Funda** (demacia) · fonte: `lor/set3/03DE007`
+- `RUN-BST-matriarca-vigilante` — **Choca-de-Bronze** (demacia) · fonte: `lor/set3/03DE013`
+- `RUN-BST-florzinha-de-estimacao` — **Brotinho-de-Bolso** (ionia) · fonte: `lor/set3/03IO001`
+- `RUN-BST-silfo-saboroso` — **Asa-de-Canela** (ionia) · fonte: `lor/set3/03IO009`
+- `RUN-BST-esquilo-bombado` — **Lenhador-de-Rabo** (ionia) · fonte: `lor/set3/03IO011`
+- `RUN-BST-pix` — **Pirilampo-de-Pirueta** (ionia) · fonte: `lor/set3/03IO017`
+- `RUN-BST-inviolus-vox` — **Trombeta-de-Cume** (mount-targon) · fonte: `lor/set3/03MT006`
+- `RUN-BST-o-dividemente-infinito` — **Tranca-Juízo de Platô** (mount-targon) · fonte: `lor/set3/03MT021`
+- `RUN-BST-protetor-chamabranca` — **Escama-de-Espuma** (mount-targon) · fonte: `lor/set3/03MT038`
 - `RUN-BST-poroboleta` — **Poroboleta** (mount-targon) · fonte: `lor/set3/03MT039`
-- `RUN-BST-marcabrasa-derretida` — **Marcabrasa Derretida** (mount-targon) · fonte: `lor/set3/03MT072`
-- `RUN-BST-dragao-do-eclipse` — **Dragão do Eclipse** (mount-targon) · fonte: `lor/set3/03MT100`
-- `RUN-BST-o-voo` — **O Voo** (mount-targon) · fonte: `lor/set3/03MT214`
-- `RUN-BST-basilisqueiro-sanguinario` — **Basilisqueiro Sanguinário** (noxus) · fonte: `lor/set3/03NX017`
+- `RUN-BST-marcabrasa-derretida` — **Costado-de-Fumarola** (mount-targon) · fonte: `lor/set3/03MT072`
+- `RUN-BST-dragao-do-eclipse` — **Asa-de-Dois-Tempos** (mount-targon) · fonte: `lor/set3/03MT100`
+- `RUN-BST-o-voo` — **Pio-de-Encosta** (mount-targon) · fonte: `lor/set3/03MT214`
+- `RUN-BST-basilisqueiro-sanguinario` — **Aríete-de-Cascalho** (noxus) · fonte: `lor/set3/03NX017`
 - `RUN-BST-miaudroide` — **Miaudroide** (piltover-zaun) · fonte: `lor/set3/03PZ002`
-- `RUN-BST-porobot-recauchutado` — **Porobot Recauchutado** (piltover-zaun) · fonte: `lor/set3/03PZ019`
-- `RUN-BST-observadora-estigia` — **Observadora Estígia** (shadow-isles) · fonte: `lor/set3/03SI003`
-- `RUN-BST-barbatelo-rubro` — **Barbatelo Rubro** (bilgewater) · fonte: `lor/set4/04BW001`
-- `RUN-BST-cardume-de-afianhas` — **Cardume de Afianhas** (bilgewater) · fonte: `lor/set4/04BW003`
+- `RUN-BST-porobot-recauchutado` — **Panela-de-Corda** (piltover-zaun) · fonte: `lor/set3/03PZ019`
+- `RUN-BST-observadora-estigia` — **Bico-Mudo de Galho-Seco** (shadow-isles) · fonte: `lor/set3/03SI003`
+- `RUN-BST-barbatelo-rubro` — **Facão-de-Marola** (bilgewater) · fonte: `lor/set4/04BW001`
+- `RUN-BST-cardume-de-afianhas` — **Sardinha-de-Tesoura** (bilgewater) · fonte: `lor/set4/04BW003`
 - `RUN-BST-peixe-jaula` — **Peixe-jaula** (bilgewater) · fonte: `lor/set4/04BW007`
 - `RUN-BST-tubarilho` — **Tubarilho** (bilgewater) · fonte: `lor/set4/04BW015`
-- `RUN-BST-kadregrin-o-destruido` — **Kadregrin, o Destruído** (demacia) · fonte: `lor/set4/04DE016`
-- `RUN-BST-poro-mitologico` — **Poro Mitológico** (freljord) · fonte: `lor/set4/04FR015`
-- `RUN-BST-abominavel-guardiao-das-neves` — **Abominável Guardião das Neves** (freljord) · fonte: `lor/set4/04FR018`
-- `RUN-BST-matriarca-das-glacipresas` — **Matriarca das Glacipresas** (freljord) · fonte: `lor/set4/04FR019`
-- `RUN-BST-elemental-da-terra` — **Elemental da Terra** (mount-targon) · fonte: `lor/set4/04MT003`
-- `RUN-BST-ignifalco-solari` — **Ignifalco Solari** (mount-targon) · fonte: `lor/set4/04MT013`
-- `RUN-BST-fiandeira-estridente` — **Fiandeira Estridente** (noxus) · fonte: `lor/set4/04NX016`
-- `RUN-BST-sangrineo-carmesim` — **Sangríneo Carmesim ** (noxus) · fonte: `lor/set4/04NX018`
-- `RUN-BST-escamossauro-feroz` — **Escamossauro Feroz** (noxus) · fonte: `lor/set4/04NX019`
-- `RUN-BST-declinio-felino` — **Declínio Felino** (piltover-zaun) · fonte: `lor/set4/04PZ002`
-- `RUN-BST-elnuk-voluntario` — **Elnuk Voluntário** (piltover-zaun) · fonte: `lor/set4/04PZ013`
-- `RUN-BST-devastadunas-xersai` — **Devastadunas Xer'Sai** (shurima) · fonte: `lor/set4/04SH022`
-- `RUN-BST-poro-destinado` — **Poro Destinado** (shurima) · fonte: `lor/set4/04SH049`
-- `RUN-BST-xerxareth-o-tita-subterraneo` — **Xerxa'reth, o Titã Subterrâneo** (shurima) · fonte: `lor/set4/04SH065`
-- `RUN-BST-evocador-xersai` — **Evocador Xer'Sai** (shurima) · fonte: `lor/set4/04SH068`
-- `RUN-BST-filhote-xersai` — **Filhote Xer'Sai** (shurima) · fonte: `lor/set4/04SH074`
-- `RUN-BST-o-demonio-etereo` — **O Demônio Etéreo** (shadow-isles) · fonte: `lor/set4/04SI007`
-- `RUN-BST-fiandeiro-de-almas` — **Fiandeiro de Almas** (shadow-isles) · fonte: `lor/set4/04SI009`
-- `RUN-BST-raposa-astral` — **Raposa Astral** (shadow-isles) · fonte: `lor/set4/04SI012`
-- `RUN-BST-escaravelho-marinho` — **Escaravelho Marinho** (shadow-isles) · fonte: `lor/set4/04SI015`
-- `RUN-BST-dracovibora-rastejante` — **Dracovíbora Rastejante** (shadow-isles) · fonte: `lor/set4/04SI021`
-- `RUN-BST-dragao-camavorano` — **Dragão Camavorano** (shadow-isles) · fonte: `lor/set4/04SI028`
-- `RUN-BST-minidactilo` — **Minidáctilo** (bandle-city) · fonte: `lor/set5/05BC014`
+- `RUN-BST-kadregrin-o-destruido` — **Chifre-Rachado da Serra** (demacia) · fonte: `lor/set4/04DE016`
+- `RUN-BST-poro-mitologico` — **Velho-de-Lã-Alta** (freljord) · fonte: `lor/set4/04FR015`
+- `RUN-BST-abominavel-guardiao-das-neves` — **Ombro-de-Geleira** (freljord) · fonte: `lor/set4/04FR018`
+- `RUN-BST-matriarca-das-glacipresas` — **Alva-de-Cerco** (freljord) · fonte: `lor/set4/04FR019`
+- `RUN-BST-elemental-da-terra` — **Barranco-que-Anda** (mount-targon) · fonte: `lor/set4/04MT003`
+- `RUN-BST-ignifalco-solari` — **Gavião-de-Isqueiro** (mount-targon) · fonte: `lor/set4/04MT013`
+- `RUN-BST-fiandeira-estridente` — **Rabeca-de-Gruta** (noxus) · fonte: `lor/set4/04NX016`
+- `RUN-BST-sangrineo-carmesim` — **Pingo-de-Ralo ** (noxus) · fonte: `lor/set4/04NX018`
+- `RUN-BST-escamossauro-feroz` — **Teiú-de-Pedreira** (noxus) · fonte: `lor/set4/04NX019`
+- `RUN-BST-declinio-felino` — **Gato-de-Enguiço** (piltover-zaun) · fonte: `lor/set4/04PZ002`
+- `RUN-BST-elnuk-voluntario` — **Boi-de-Cais** (piltover-zaun) · fonte: `lor/set4/04PZ013`
+- `RUN-BST-devastadunas-xersai` — **Quilha-de-Areia** (shurima) · fonte: `lor/set4/04SH022`
+- `RUN-BST-poro-destinado` — **Fareja-Poço** (shurima) · fonte: `lor/set4/04SH049`
+- `RUN-BST-xerxareth-o-tita-subterraneo` — **Mói-Cascalho** (shurima) · fonte: `lor/set4/04SH065`
+- `RUN-BST-evocador-xersai` — **Buzina-de-Areia** (shurima) · fonte: `lor/set4/04SH068`
+- `RUN-BST-filhote-xersai` — **Belisca-Calcanhar** (shurima) · fonte: `lor/set4/04SH074`
+- `RUN-BST-o-demonio-etereo` — **Apaga-Pavio** (shadow-isles) · fonte: `lor/set4/04SI007`
+- `RUN-BST-fiandeiro-de-almas` — **Tarrafa-de-Galho** (shadow-isles) · fonte: `lor/set4/04SI009`
+- `RUN-BST-raposa-astral` — **Lume-de-Ponte** (shadow-isles) · fonte: `lor/set4/04SI012`
+- `RUN-BST-escaravelho-marinho` — **Roe-Breu** (shadow-isles) · fonte: `lor/set4/04SI015`
+- `RUN-BST-dracovibora-rastejante` — **Chicote-de-Lodo** (shadow-isles) · fonte: `lor/set4/04SI021`
+- `RUN-BST-dragao-camavorano` — **Apodrece-Mastro** (shadow-isles) · fonte: `lor/set4/04SI028`
+- `RUN-BST-minidactilo` — **Furta-Fivela** (bandle-city) · fonte: `lor/set5/05BC014`
 - `RUN-BST-lagartiquinho` — **Lagartiquinho** (bandle-city) · fonte: `lor/set5/05BC015`
-- `RUN-BST-peixe-arco-iris` — **Peixe Arco-íris** (bandle-city) · fonte: `lor/set5/05BC019`
-- `RUN-BST-bibliotecaria-assistente` — **Bibliotecária Assistente** (bandle-city) · fonte: `lor/set5/05BC020`
-- `RUN-BST-lanterninha-reluzente` — **Lanterninha Reluzente** (bandle-city) · fonte: `lor/set5/05BC032`
-- `RUN-BST-pena-rapida` — **Pena Rápida** (bandle-city) · fonte: `lor/set5/05BC066`
+- `RUN-BST-peixe-arco-iris` — **Lambari-de-Lantejoula** (bandle-city) · fonte: `lor/set5/05BC019`
+- `RUN-BST-bibliotecaria-assistente` — **Pigarro-de-Estante** (bandle-city) · fonte: `lor/set5/05BC020`
+- `RUN-BST-lanterninha-reluzente` — **Candeia-de-Ramo** (bandle-city) · fonte: `lor/set5/05BC032`
+- `RUN-BST-pena-rapida` — **Bico-de-Tinteiro** (bandle-city) · fonte: `lor/set5/05BC066`
 - `RUN-BST-cogumelhotinho` — **Cogumelhotinho** (bandle-city) · fonte: `lor/set5/05BC100`
-- `RUN-BST-muda-de-pinstouro` — **Muda de Pinstouro** (bandle-city) · fonte: `lor/set5/05BC112`
-- `RUN-BST-treno-de-poros` — **Trenó de Poros** (bandle-city) · fonte: `lor/set5/05BC140`
-- `RUN-BST-silfo-furioso` — **Silfo Furioso** (bandle-city) · fonte: `lor/set5/05BC148`
-- `RUN-BST-poro-primitivo` — **Poro Primitivo** (bandle-city) · fonte: `lor/set5/05BC160`
-- `RUN-BST-sapo-pintado` — **Sapo Pintado** (bandle-city) · fonte: `lor/set5/05BC168`
-- `RUN-BST-telescopio-errante` — **Telescópio Errante** (bandle-city) · fonte: `lor/set5/05BC175`
-- `RUN-BST-dragao-de-papel` — **Dragão de Papel** (bandle-city) · fonte: `lor/set5/05BC177`
-- `RUN-BST-vovo-feerico` — **Vovô Feérico** (bandle-city) · fonte: `lor/set5/05BC183`
-- `RUN-BST-circulo-dos-cogumelos` — **Círculo dos Cogumelos** (bandle-city) · fonte: `lor/set5/05BC221`
-- `RUN-BST-cervo-de-petricita` — **Cervo de Petricita** (demacia) · fonte: `lor/set5/05DE013`
-- `RUN-BST-dragao-da-montanha` — **Dragão da Montanha** (demacia) · fonte: `lor/set5/05DE015`
-- `RUN-BST-cao-de-petricita` — **Cão de Petricita** (demacia) · fonte: `lor/set5/05DE018`
-- `RUN-BST-sainen-das-mil-caudas` — **Sai'nen das Mil Caudas** (ionia) · fonte: `lor/set5/05IO007`
-- `RUN-BST-chamabranca-ferido` — **Chamabranca Ferido** (mount-targon) · fonte: `lor/set5/05MT006`
+- `RUN-BST-muda-de-pinstouro` — **Broto-de-Coice** (bandle-city) · fonte: `lor/set5/05BC112`
+- `RUN-BST-treno-de-poros` — **Pareia-de-Ladeira** (bandle-city) · fonte: `lor/set5/05BC140`
+- `RUN-BST-silfo-furioso` — **Zanga-de-Copa** (bandle-city) · fonte: `lor/set5/05BC148`
+- `RUN-BST-poro-primitivo` — **Orelha-de-Toca** (bandle-city) · fonte: `lor/set5/05BC160`
+- `RUN-BST-sapo-pintado` — **Tambor-de-Lagoa** (bandle-city) · fonte: `lor/set5/05BC168`
+- `RUN-BST-telescopio-errante` — **Facho-de-Tripé** (bandle-city) · fonte: `lor/set5/05BC175`
+- `RUN-BST-dragao-de-papel` — **Pipa-de-Navalha** (bandle-city) · fonte: `lor/set5/05BC177`
+- `RUN-BST-vovo-feerico` — **Compadre-de-Oco** (bandle-city) · fonte: `lor/set5/05BC183`
+- `RUN-BST-circulo-dos-cogumelos` — **Roda-de-Riso** (bandle-city) · fonte: `lor/set5/05BC221`
+- `RUN-BST-cervo-de-petricita` — **Galhada-de-Mármore** (demacia) · fonte: `lor/set5/05DE013`
+- `RUN-BST-dragao-da-montanha` — **Cume-Andante** (demacia) · fonte: `lor/set5/05DE015`
+- `RUN-BST-cao-de-petricita` — **Perdigueiro-de-Cal** (demacia) · fonte: `lor/set5/05DE018`
+- `RUN-BST-sainen-das-mil-caudas` — **Leque-de-Cedro** (ionia) · fonte: `lor/set5/05IO007`
+- `RUN-BST-chamabranca-ferido` — **Cicatriz-de-Fenda** (mount-targon) · fonte: `lor/set5/05MT006`
 - `RUN-BST-megapresa` — **Megapresa** (bilgewater) · fonte: `lor/set6/06BW038`
-- `RUN-BST-patriarca-protetor` — **Patriarca Protetor** (demacia) · fonte: `lor/set6/06DE036`
-- `RUN-BST-precursor-dos-servos` — **Precursor dos Servos** (freljord) · fonte: `lor/set6/06FR030`
-- `RUN-BST-javali-de-caca` — **Javali de Caça** (freljord) · fonte: `lor/set6/06FR033`
-- `RUN-BST-matilha-de-caes-estelares` — **Matilha de Cães Estelares** (mount-targon) · fonte: `lor/set6/06MT041`
-- `RUN-BST-lancador-de-feiticos` — **Lançador de Feitiços** (noxus) · fonte: `lor/set6/06NX013`
-- `RUN-BST-yeti-acorrentado` — **Yeti Acorrentado** (noxus) · fonte: `lor/set6/06NX031`
-- `RUN-BST-cao-dragao-obediente` — **Cão-dragão Obediente** (noxus) · fonte: `lor/set6/06NX032`
-- `RUN-BST-aberracao-do-vazio` — **Aberração do Vazio** (shurima) · fonte: `lor/set6/06SH014`
-- `RUN-BST-biblioteca-viva` — **Biblioteca Viva** (bandle-city) · fonte: `lor/set6cde/06BC016`
-- `RUN-BST-a-especialista-em-chas` — **A Especialista em Chás** (bandle-city) · fonte: `lor/set6cde/06BC019`
-- `RUN-BST-criacao-de-sucata` — **Criação de Sucata** (bandle-city) · fonte: `lor/set6cde/06BC021`
-- `RUN-BST-guia-do-reino` — **Guia do Reino** (bandle-city) · fonte: `lor/set6cde/06BC024`
-- `RUN-BST-tritao-travesso` — **Tritão Travesso** (bilgewater) · fonte: `lor/set6cde/06BW044`
-- `RUN-BST-loba-leal` — **Loba Leal** (demacia) · fonte: `lor/set6cde/06DE034`
-- `RUN-BST-capricao-de-confianca` — **Capricão de Confiança** (demacia) · fonte: `lor/set6cde/06DE043`
-- `RUN-BST-touro-de-petricita` — **Touro de Petricita** (demacia) · fonte: `lor/set6cde/06DE044`
-- `RUN-BST-poro-emburrado` — **Poro Emburrado** (freljord) · fonte: `lor/set6cde/06FR021`
-- `RUN-BST-serpe-serafica` — **Serpe Seráfica** (mount-targon) · fonte: `lor/set6cde/06MT007`
-- `RUN-BST-protetora-crepuscular` — **Protetora Crepuscular** (mount-targon) · fonte: `lor/set6cde/06MT042`
-- `RUN-BST-pombo-carmesim` — **Pombo Carmesim** (noxus) · fonte: `lor/set6cde/06NX041`
-- `RUN-BST-urdidora-sorrateira` — **Urdidora Sorrateira** (noxus) · fonte: `lor/set6cde/06NX044`
-- `RUN-BST-gatinho-ardiloso` — **Gatinho Ardiloso** (piltover-zaun) · fonte: `lor/set6cde/06PZ041`
-- `RUN-BST-horror-camuflado` — **Horror Camuflado** (shurima) · fonte: `lor/set6cde/06SH021`
-- `RUN-BST-espectro-dos-ecos` — **Espectro dos Ecos** (shadow-isles) · fonte: `lor/set6cde/06SI034`
-- `RUN-BST-fada-das-laminas-esculpida` — **Fada das Lâminas Esculpida** (bandle-city) · fonte: `lor/set7/07BC005`
-- `RUN-BST-filhote-gelido` — **Filhote Gélido** (freljord) · fonte: `lor/set7/07FR008`
-- `RUN-BST-asaluz-real` — **Asaluz Real** (ionia) · fonte: `lor/set7/07IO046`
-- `RUN-BST-cobra-fascinante` — **Cobra Fascinante** (ionia) · fonte: `lor/set7/07IO047`
-- `RUN-BST-companheiro-sepulcral` — **Companheiro Sepulcral** (shadow-isles) · fonte: `lor/set7/07SI007`
-- `RUN-BST-felpudinhos-ferozes` — **Felpudinhos Ferozes** (bandle-city) · fonte: `lor/set7b/07BC011`
-- `RUN-BST-estudioso-do-portal` — **Estudioso do Portal** (bandle-city) · fonte: `lor/set7b/07BC018`
-- `RUN-BST-falcoleao-cristado` — **Falcoleão Cristado** (demacia) · fonte: `lor/set7b/07DE015`
-- `RUN-BST-garrafiada-gelida` — **Garrafiada Gélida** (freljord) · fonte: `lor/set7b/07FR010`
-- `RUN-BST-sauriano-glacial` — **Sauriano Glacial** (freljord) · fonte: `lor/set7b/07FR016`
-- `RUN-BST-trovoado-cristalino` — **Trovoado Cristalino** (freljord) · fonte: `lor/set7b/07FR017`
-- `RUN-BST-courosseo-de-tres-caudas` — **Courósseo de Três Caudas** (noxus) · fonte: `lor/set7b/07NX033`
-- `RUN-BST-anura-e-froop` — **Anura e Froop** (piltover-zaun) · fonte: `lor/set7b/07PZ021`
-- `RUN-BST-filhote-pakaa` — **Filhote Pakaa** (shurima) · fonte: `lor/set7b/07SH038`
-- `RUN-BST-aurora-alucinati` — **Aurora Alucinati** (shurima) · fonte: `lor/set7b/07SH044`
-- `RUN-BST-aracnideo-necrotico` — **Aracnídeo Necrótico** (shadow-isles) · fonte: `lor/set7b/07SI010`
-- `RUN-BST-caranguejeira-fiandeira` — **Caranguejeira Fiandeira** (shadow-isles) · fonte: `lor/set7b/07SI012`
-- `RUN-BST-portia-a-peculiar` — **Portia, a Peculiar** (bandle-city) · fonte: `lor/set8/08BC004`
-- `RUN-BST-sefirsa-flagelo-das-profundezas` — **Sefirsa, Flagelo das Profundezas** (bilgewater) · fonte: `lor/set8/08BW031`
-- `RUN-BST-dragao-das-nuvens` — **Dragão das Nuvens** (demacia) · fonte: `lor/set8/08DE025`
-- `RUN-BST-alatis-o-imponente` — **Alatis, o Imponente** (demacia) · fonte: `lor/set8/08DE026`
-- `RUN-BST-rhond-a-serpente-de-magma` — **Rhond, a Serpente de Magma** (freljord) · fonte: `lor/set8/08FR015`
-- `RUN-BST-cao-das-neves-yadulskiano` — **Cão das Neves Yadulskiano** (freljord) · fonte: `lor/set8/08FR024`
-- `RUN-BST-boadir-do-gelo-preto` — **Boadir do Gelo Preto** (freljord) · fonte: `lor/set8/08FR030`
-- `RUN-BST-dragao-do-oceano` — **Dragão do Oceano** (ionia) · fonte: `lor/set8/08IO012`
-- `RUN-BST-heisho-concha-do-mundo` — **Heisho, Concha do Mundo** (ionia) · fonte: `lor/set8/08IO014`
-- `RUN-BST-arauto-da-convergencia-celestial` — **Arauto da Convergência Celestial** (mount-targon) · fonte: `lor/set8/08MT027`
-- `RUN-BST-dragao-das-gemas-docil` — **Dragão das Gemas Dócil** (mount-targon) · fonte: `lor/set8/08MT030`
-- `RUN-BST-cospe-fogo-enfurecido` — **Cospe-Fogo Enfurecido** (noxus) · fonte: `lor/set8/08NX003`
-- `RUN-BST-reptilio-farpado` — **Reptílio Farpado** (noxus) · fonte: `lor/set8/08NX019`
-- `RUN-BST-prototipo-de-porobot` — **Protótipo de Porobot** (piltover-zaun) · fonte: `lor/set8/08PZ025`
-- `RUN-BST-dragao-quimtec` — **Dragão Quimtec** (piltover-zaun) · fonte: `lor/set8/08PZ028`
-- `RUN-BST-hordamante-cornifero` — **Hordamante Cornífero** (shurima) · fonte: `lor/set8/08SH014`
-- `RUN-BST-erastin-o-desonrado` — **Erastin, o Desonrado** (shadow-isles) · fonte: `lor/set8/08SI040`
-- `RUN-BST-poro-ultrafofuxo` — **Poro Ultrafofuxo** (freljord) · fonte: `lor/set9/09FR010`
-- `RUN-BST-barao-nashor` — **Barão Na'Shor** (void) · fonte: `lol/epic-monster`
-- `RUN-BST-arauto-do-vale` — **Arauto do Vale** (void) · fonte: `lol/epic-monster`
-- `RUN-BST-vastilarvas` — **Vastilarvas** (void) · fonte: `lol/epic-monster`
-- `RUN-BST-atakhan` — **Atakhan** (noxus) · fonte: `lol/epic-monster`
-- `RUN-BST-dragao-infernal` — **Dragão Infernal** (errantes) · fonte: `lol/elemental-drake`
-- `RUN-BST-dragao-hextec` — **Dragão Hextec** (piltover-zaun) · fonte: `lol/elemental-drake`
-- `RUN-BST-rubrivira-buff-vermelho` — **Rubrivira (Buff Vermelho)** (ixtal) · fonte: `lol/jungle-monster`
-- `RUN-BST-azupora-buff-azul` — **Azuporã (Buff Azul)** (ixtal) · fonte: `lol/jungle-monster`
-- `RUN-BST-aronguejo` — **Aronguejo** (errantes) · fonte: `lol/jungle-monster`
-- `RUN-BST-grompe` — **Grompe** (shadow-isles) · fonte: `lol/jungle-monster`
-- `RUN-BST-lobos-trevosos` — **Lobos Trevosos** (ionia) · fonte: `lol/jungle-monster`
-- `RUN-BST-acuaminas` — **Acuâminas** (ixtal) · fonte: `lol/jungle-monster`
-- `RUN-BST-krugues` — **Krugues** (shurima) · fonte: `lol/jungle-monster`
-- `RUN-BST-jaull-peixe-tubarao-de-sentina` — **Jaull-Peixe (Tubarão de Sentina)** (bilgewater) · fonte: `universe/bilgewater`
+- `RUN-BST-patriarca-protetor` — **Trovão-de-Ninho** (demacia) · fonte: `lor/set6/06DE036`
+- `RUN-BST-precursor-dos-servos` — **Faro-de-Fenda-Fria** (freljord) · fonte: `lor/set6/06FR030`
+- `RUN-BST-javali-de-caca` — **Focinho-de-Arado** (freljord) · fonte: `lor/set6/06FR033`
+- `RUN-BST-matilha-de-caes-estelares` — **Alcateia-de-Cume-Claro** (mount-targon) · fonte: `lor/set6/06MT041`
+- `RUN-BST-lancador-de-feiticos` — **Borrifa-Fio** (noxus) · fonte: `lor/set6/06NX013`
+- `RUN-BST-yeti-acorrentado` — **Bruto-de-Grilhão** (noxus) · fonte: `lor/set6/06NX031`
+- `RUN-BST-cao-dragao-obediente` — **Mastim-de-Batalhão** (noxus) · fonte: `lor/set6/06NX032`
+- `RUN-BST-aberracao-do-vazio` — **Troca-Forma de Areal** (shurima) · fonte: `lor/set6/06SH014`
+- `RUN-BST-biblioteca-viva` — **Armário-de-Carreira** (bandle-city) · fonte: `lor/set6cde/06BC016`
+- `RUN-BST-a-especialista-em-chas` — **Ferve-Folha de Toco** (bandle-city) · fonte: `lor/set6cde/06BC019`
+- `RUN-BST-criacao-de-sucata` — **Chaleira-de-Pernas** (bandle-city) · fonte: `lor/set6cde/06BC021`
+- `RUN-BST-guia-do-reino` — **Mostra-Atalho** (bandle-city) · fonte: `lor/set6cde/06BC024`
+- `RUN-BST-tritao-travesso` — **Corta-Amarra** (bilgewater) · fonte: `lor/set6cde/06BW044`
+- `RUN-BST-loba-leal` — **Cinza-de-Cerca** (demacia) · fonte: `lor/set6cde/06DE034`
+- `RUN-BST-capricao-de-confianca` — **Pastor-de-Topada** (demacia) · fonte: `lor/set6cde/06DE043`
+- `RUN-BST-touro-de-petricita` — **Chifre-de-Calcário** (demacia) · fonte: `lor/set6cde/06DE044`
+- `RUN-BST-poro-emburrado` — **Cara-Fechada de Fogão** (freljord) · fonte: `lor/set6cde/06FR021`
+- `RUN-BST-serpe-serafica` — **Clara-de-Pináculo** (mount-targon) · fonte: `lor/set6cde/06MT007`
+- `RUN-BST-protetora-crepuscular` — **Vigia-de-Cume-Frio** (mount-targon) · fonte: `lor/set6cde/06MT042`
+- `RUN-BST-pombo-carmesim` — **Bico-de-Lacre** (noxus) · fonte: `lor/set6cde/06NX041`
+- `RUN-BST-urdidora-sorrateira` — **Trama-de-Teto** (noxus) · fonte: `lor/set6cde/06NX044`
+- `RUN-BST-gatinho-ardiloso` — **Bichano-de-Cadeado** (piltover-zaun) · fonte: `lor/set6cde/06PZ041`
+- `RUN-BST-horror-camuflado` — **Funil-de-Queixada** (shurima) · fonte: `lor/set6cde/06SH021`
+- `RUN-BST-espectro-dos-ecos` — **Eco-de-Atoleiro** (shadow-isles) · fonte: `lor/set6cde/06SI034`
+- `RUN-BST-fada-das-laminas-esculpida` — **Lasca-de-Esgrima** (bandle-city) · fonte: `lor/set7/07BC005`
+- `RUN-BST-filhote-gelido` — **Branquinho-de-Berro** (freljord) · fonte: `lor/set7/07FR008`
+- `RUN-BST-asaluz-real` — **Poeira-de-Salgueiro** (ionia) · fonte: `lor/set7/07IO046`
+- `RUN-BST-cobra-fascinante` — **Gola-de-Ouro** (ionia) · fonte: `lor/set7/07IO047`
+- `RUN-BST-companheiro-sepulcral` — **Ossada-de-Lápide** (shadow-isles) · fonte: `lor/set7/07SI007`
+- `RUN-BST-felpudinhos-ferozes` — **Texugos-de-Pua** (bandle-city) · fonte: `lor/set7b/07BC011`
+- `RUN-BST-estudioso-do-portal` — **Tico-de-Bússola** (bandle-city) · fonte: `lor/set7b/07BC018`
+- `RUN-BST-falcoleao-cristado` — **Carcará-de-Crina** (demacia) · fonte: `lor/set7b/07DE015`
+- `RUN-BST-garrafiada-gelida` — **Roncador-da-Tundra** (freljord) · fonte: `lor/set7b/07FR010`
+- `RUN-BST-sauriano-glacial` — **Teiú-de-Fenda** (freljord) · fonte: `lor/set7b/07FR016`
+- `RUN-BST-trovoado-cristalino` — **Carneiro-de-Bobina** (freljord) · fonte: `lor/set7b/07FR017`
+- `RUN-BST-courosseo-de-tres-caudas` — **Chicote-de-Laje** (noxus) · fonte: `lor/set7b/07NX033`
+- `RUN-BST-anura-e-froop` — **Bochecha e Parafuso** (piltover-zaun) · fonte: `lor/set7b/07PZ021`
+- `RUN-BST-filhote-pakaa` — **Pinta-de-Oásis** (shurima) · fonte: `lor/set7b/07SH038`
+- `RUN-BST-aurora-alucinati` — **Mariposa-de-Vitral** (shurima) · fonte: `lor/set7b/07SH044`
+- `RUN-BST-aracnideo-necrotico` — **Aranha-de-Fossa** (shadow-isles) · fonte: `lor/set7b/07SI010`
+- `RUN-BST-caranguejeira-fiandeira` — **Aranha-de-Caniço** (shadow-isles) · fonte: `lor/set7b/07SI012`
+- `RUN-BST-portia-a-peculiar` — **Zabelê, a Revirada** (bandle-city) · fonte: `lor/set8/08BC004`
+- `RUN-BST-sefirsa-flagelo-das-profundezas` — **Murçala, Espinho-da-Quilha** (bilgewater) · fonte: `lor/set8/08BW031`
+- `RUN-BST-dragao-das-nuvens` — **Dragão-de-Barlavento** (demacia) · fonte: `lor/set8/08DE025`
+- `RUN-BST-alatis-o-imponente` — **Garbo, o Peito-de-Latão** (demacia) · fonte: `lor/set8/08DE026`
+- `RUN-BST-rhond-a-serpente-de-magma` — **Sifão, a Víbora-de-Forno** (freljord) · fonte: `lor/set8/08FR015`
+- `RUN-BST-cao-das-neves-yadulskiano` — **Perdigueiro-de-Geleira** (freljord) · fonte: `lor/set8/08FR024`
+- `RUN-BST-boadir-do-gelo-preto` — **Cobalto, o Bico-de-Vidro** (freljord) · fonte: `lor/set8/08FR030`
+- `RUN-BST-dragao-do-oceano` — **Dragão-de-Ressaca** (ionia) · fonte: `lor/set8/08IO012`
+- `RUN-BST-heisho-concha-do-mundo` — **Tucum, a Ilha-de-Casco** (ionia) · fonte: `lor/set8/08IO014`
+- `RUN-BST-arauto-da-convergencia-celestial` — **Faroleiro-das-Alturas** (mount-targon) · fonte: `lor/set8/08MT027`
+- `RUN-BST-dragao-das-gemas-docil` — **Serpe-de-Drusa** (mount-targon) · fonte: `lor/set8/08MT030`
+- `RUN-BST-cospe-fogo-enfurecido` — **Papo-de-Fornalha** (noxus) · fonte: `lor/set8/08NX003`
+- `RUN-BST-reptilio-farpado` — **Lagarto-de-Anzol** (noxus) · fonte: `lor/set8/08NX019`
+- `RUN-BST-prototipo-de-porobot` — **Bolinha-de-Corda** (piltover-zaun) · fonte: `lor/set8/08PZ025`
+- `RUN-BST-dragao-quimtec` — **Dragão-do-Destilado** (piltover-zaun) · fonte: `lor/set8/08PZ028`
+- `RUN-BST-hordamante-cornifero` — **Dragão-de-Tumba-Seca** (shurima) · fonte: `lor/set8/08SH014`
+- `RUN-BST-erastin-o-desonrado` — **Casmurro, o Asa-Rota** (shadow-isles) · fonte: `lor/set8/08SI040`
+- `RUN-BST-poro-ultrafofuxo` — **Tonel-de-Lã** (freljord) · fonte: `lor/set9/09FR010`
+- `RUN-BST-barao-nashor` — **Zambujal, a Torre-da-Fossa** (void) · fonte: `lol/epic-monster`
+- `RUN-BST-arauto-do-vale` — **Aríete-de-Carapaça** (void) · fonte: `lol/epic-monster`
+- `RUN-BST-vastilarvas` — **Brocas-de-Cais** (void) · fonte: `lol/epic-monster`
+- `RUN-BST-atakhan` — **Carcavelos, o Feitor-da-Chacina** (noxus) · fonte: `lol/epic-monster`
+- `RUN-BST-dragao-infernal` — **Dragão-de-Carvão-Vivo** (errantes) · fonte: `lol/elemental-drake`
+- `RUN-BST-dragao-hextec` — **Dragão-de-Dínamo** (piltover-zaun) · fonte: `lol/elemental-drake`
+- `RUN-BST-rubrivira-buff-vermelho` — **Tronco-de-Brasa** (ixtal) · fonte: `lol/jungle-monster`
+- `RUN-BST-azupora-buff-azul` — **Bate-Pedra-de-Nascente** (ixtal) · fonte: `lol/jungle-monster`
+- `RUN-BST-aronguejo` — **Siri-de-Bonança** (errantes) · fonte: `lol/jungle-monster`
+- `RUN-BST-grompe` — **Cururu-de-Bolha** (shadow-isles) · fonte: `lol/jungle-monster`
+- `RUN-BST-lobos-trevosos` — **Alcateia-de-Duas-Guelas** (ionia) · fonte: `lol/jungle-monster`
+- `RUN-BST-acuaminas` — **Emas-de-Serrilha** (ixtal) · fonte: `lol/jungle-monster`
+- `RUN-BST-krugues` — **Cascudos-de-Cascalho** (shurima) · fonte: `lol/jungle-monster`
+- `RUN-BST-jaull-peixe-tubarao-de-sentina` — **Tubarão-de-Bile-Verde** (bilgewater) · fonte: `universe/bilgewater`
 - `RUN-BST-serpente-navalha` — **Serpente-Navalha** (bilgewater) · fonte: `universe/bilgewater`
-- `RUN-BST-basilisco-de-noxus` — **Basilisco de Noxus** (noxus) · fonte: `universe/noxus`
-- `RUN-BST-baleia-da-morte-de-freljord` — **Baleia-da-Morte de Freljord** (freljord) · fonte: `universe/freljord`
-- `RUN-BST-xersai-subterraneo` — **Xer'Sai Subterrâneo** (void) · fonte: `universe/void`
-- `RUN-BST-voidling-cria-do-vazio` — **Voidling (Cria do Vazio)** (void) · fonte: `universe/void`
-- `RUN-BST-baleia-bufalo-de-ixtal` — **Baleia-Búfalo de Ixtal** (ixtal) · fonte: `universe/ixtal`
-- `RUN-BST-gargolita-de-petricita` — **Gargolita de Petricita** (demacia) · fonte: `universe/demacia`
-- `RUN-BST-dragao-boi-de-camavor` — **Dragão-Boi de Camavor** (errantes) · fonte: `universe/shadow-isles`
-- `RUN-BST-poro-rei-errante-das-neves` — **Poro-Rei Errante das Neves** (freljord) · fonte: `lor/freljord`
+- `RUN-BST-basilisco-de-noxus` — **Trotador-de-Cascalho** (noxus) · fonte: `universe/noxus`
+- `RUN-BST-baleia-da-morte-de-freljord` — **Racha-Banquisa** (freljord) · fonte: `universe/freljord`
+- `RUN-BST-xersai-subterraneo` — **Serrão-de-Túnel** (void) · fonte: `universe/void`
+- `RUN-BST-voidling-cria-do-vazio` — **Traça-de-Fenda** (void) · fonte: `universe/void`
+- `RUN-BST-baleia-bufalo-de-ixtal` — **Manatim-de-Chifre** (ixtal) · fonte: `universe/ixtal`
+- `RUN-BST-gargolita-de-petricita` — **Carranca-de-Cal** (demacia) · fonte: `universe/demacia`
+- `RUN-BST-dragao-boi-de-camavor` — **Dragão-Canga-do-Mar** (errantes) · fonte: `universe/shadow-isles`
+- `RUN-BST-poro-rei-errante-das-neves` — **Pachorra, o Bigode-de-Seda** (freljord) · fonte: `lor/freljord`
 
 ## Habilidades de campeões (865)
-- `RUN-HAB-aatrox-postura-do-arauto-da-morte` — **Postura do Arauto da Morte (Aatrox P)** (Aatrox P) · fonte: `lol-ddragon/16.24.1/Aatrox#P`
-- `RUN-HAB-aatrox-a-espada-darkin` — **A Espada Darkin (Aatrox Q)** (Aatrox Q) · fonte: `lol-ddragon/16.24.1/Aatrox#Q`
-- `RUN-HAB-aatrox-correntes-infernais` — **Correntes Infernais (Aatrox W)** (Aatrox W) · fonte: `lol-ddragon/16.24.1/Aatrox#W`
-- `RUN-HAB-aatrox-avanco-umbral` — **Avanço Umbral (Aatrox E)** (Aatrox E) · fonte: `lol-ddragon/16.24.1/Aatrox#E`
-- `RUN-HAB-aatrox-aniquilador-de-mundos` — **Aniquilador de Mundos (Aatrox R)** (Aatrox R) · fonte: `lol-ddragon/16.24.1/Aatrox#R`
-- `RUN-HAB-ahri-furto-de-essencia` — **Furto de Essência (Ahri P)** (Ahri P) · fonte: `lol-ddragon/16.24.1/Ahri#P`
-- `RUN-HAB-ahri-orbe-da-ilusao` — **Orbe da Ilusão (Ahri Q)** (Ahri Q) · fonte: `lol-ddragon/16.24.1/Ahri#Q`
-- `RUN-HAB-ahri-fogo-de-raposa` — **Fogo de Raposa (Ahri W)** (Ahri W) · fonte: `lol-ddragon/16.24.1/Ahri#W`
-- `RUN-HAB-ahri-encanto` — **Encanto (Ahri E)** (Ahri E) · fonte: `lol-ddragon/16.24.1/Ahri#E`
-- `RUN-HAB-ahri-impeto-espiritual` — **Ímpeto Espiritual (Ahri R)** (Ahri R) · fonte: `lol-ddragon/16.24.1/Ahri#R`
-- `RUN-HAB-akali-marca-do-assassino` — **Marca do Assassino (Akali P)** (Akali P) · fonte: `lol-ddragon/16.24.1/Akali#P`
-- `RUN-HAB-akali-golpe-dos-cinco-pontos` — **Golpe dos Cinco Pontos (Akali Q)** (Akali Q) · fonte: `lol-ddragon/16.24.1/Akali#Q`
-- `RUN-HAB-akali-protecao-do-crepusculo` — **Proteção do Crepúsculo (Akali W)** (Akali W) · fonte: `lol-ddragon/16.24.1/Akali#W`
-- `RUN-HAB-akali-investida-shuriken` — **Investida Shuriken (Akali E)** (Akali E) · fonte: `lol-ddragon/16.24.1/Akali#E`
-- `RUN-HAB-akali-execucao-perfeita` — **Execução Perfeita (Akali R)** (Akali R) · fonte: `lol-ddragon/16.24.1/Akali#R`
-- `RUN-HAB-akshan-lutando-sujo` — **Lutando Sujo (Akshan P)** (Akshan P) · fonte: `lol-ddragon/16.24.1/Akshan#P`
-- `RUN-HAB-akshan-bumerangue-vingativo` — **Bumerangue Vingativo (Akshan Q)** (Akshan Q) · fonte: `lol-ddragon/16.24.1/Akshan#Q`
-- `RUN-HAB-akshan-rebeldia` — **Rebeldia (Akshan W)** (Akshan W) · fonte: `lol-ddragon/16.24.1/Akshan#W`
-- `RUN-HAB-akshan-impulso-heroico` — **Impulso Heroico (Akshan E)** (Akshan E) · fonte: `lol-ddragon/16.24.1/Akshan#E`
-- `RUN-HAB-akshan-punicao` — **Punição (Akshan R)** (Akshan R) · fonte: `lol-ddragon/16.24.1/Akshan#R`
-- `RUN-HAB-alistar-urro-triunfante` — **Urro Triunfante (Alistar P)** (Alistar P) · fonte: `lol-ddragon/16.24.1/Alistar#P`
-- `RUN-HAB-alistar-pulverizar` — **Pulverizar (Alistar Q)** (Alistar Q) · fonte: `lol-ddragon/16.24.1/Alistar#Q`
-- `RUN-HAB-alistar-cabecada` — **Cabeçada (Alistar W)** (Alistar W) · fonte: `lol-ddragon/16.24.1/Alistar#W`
-- `RUN-HAB-alistar-atropelar` — **Atropelar (Alistar E)** (Alistar E) · fonte: `lol-ddragon/16.24.1/Alistar#E`
-- `RUN-HAB-alistar-vontade-indestrutivel` — **Vontade Indestrutível (Alistar R)** (Alistar R) · fonte: `lol-ddragon/16.24.1/Alistar#R`
-- `RUN-HAB-ambessa-passo-do-cao-dragao` — **Passo do Cão-dragão (Ambessa P)** (Ambessa P) · fonte: `lol-ddragon/16.24.1/Ambessa#P`
-- `RUN-HAB-ambessa-golpe-ardiloso-pancada-cortante` — **Golpe Ardiloso / Pancada Cortante (Ambessa Q)** (Ambessa Q) · fonte: `lol-ddragon/16.24.1/Ambessa#Q`
-- `RUN-HAB-ambessa-repudio` — **Repúdio (Ambessa W)** (Ambessa W) · fonte: `lol-ddragon/16.24.1/Ambessa#W`
-- `RUN-HAB-ambessa-lacerar` — **Lacerar (Ambessa E)** (Ambessa E) · fonte: `lol-ddragon/16.24.1/Ambessa#E`
-- `RUN-HAB-ambessa-execucao-publica` — **Execução Pública (Ambessa R)** (Ambessa R) · fonte: `lol-ddragon/16.24.1/Ambessa#R`
-- `RUN-HAB-amumu-toque-amaldicoado` — **Toque Amaldiçoado (Amumu P)** (Amumu P) · fonte: `lol-ddragon/16.24.1/Amumu#P`
-- `RUN-HAB-amumu-lancar-bandagens` — **Lançar Bandagens (Amumu Q)** (Amumu Q) · fonte: `lol-ddragon/16.24.1/Amumu#Q`
-- `RUN-HAB-amumu-desespero` — **Desespero (Amumu W)** (Amumu W) · fonte: `lol-ddragon/16.24.1/Amumu#W`
-- `RUN-HAB-amumu-chilique` — **Chilique (Amumu E)** (Amumu E) · fonte: `lol-ddragon/16.24.1/Amumu#E`
-- `RUN-HAB-amumu-a-maldicao-da-mumia-triste` — **A Maldição da Múmia Triste (Amumu R)** (Amumu R) · fonte: `lol-ddragon/16.24.1/Amumu#R`
-- `RUN-HAB-anivia-renascimento` — **Renascimento (Anivia P)** (Anivia P) · fonte: `lol-ddragon/16.24.1/Anivia#P`
-- `RUN-HAB-anivia-lampejo-gelado` — **Lampejo Gelado (Anivia Q)** (Anivia Q) · fonte: `lol-ddragon/16.24.1/Anivia#Q`
-- `RUN-HAB-anivia-cristalizar` — **Cristalizar (Anivia W)** (Anivia W) · fonte: `lol-ddragon/16.24.1/Anivia#W`
-- `RUN-HAB-anivia-congelamento` — **Congelamento (Anivia E)** (Anivia E) · fonte: `lol-ddragon/16.24.1/Anivia#E`
-- `RUN-HAB-anivia-tempestade-glacial` — **Tempestade Glacial (Anivia R)** (Anivia R) · fonte: `lol-ddragon/16.24.1/Anivia#R`
-- `RUN-HAB-annie-piromania` — **Piromania (Annie P)** (Annie P) · fonte: `lol-ddragon/16.24.1/Annie#P`
-- `RUN-HAB-annie-desintegrar` — **Desintegrar (Annie Q)** (Annie Q) · fonte: `lol-ddragon/16.24.1/Annie#Q`
-- `RUN-HAB-annie-incinerar` — **Incinerar (Annie W)** (Annie W) · fonte: `lol-ddragon/16.24.1/Annie#W`
-- `RUN-HAB-annie-escudo-fundido` — **Escudo Fundido (Annie E)** (Annie E) · fonte: `lol-ddragon/16.24.1/Annie#E`
-- `RUN-HAB-annie-invocar-tibbers` — **Invocar: Tibbers (Annie R)** (Annie R) · fonte: `lol-ddragon/16.24.1/Annie#R`
-- `RUN-HAB-aphelios-o-assassino-e-a-profetisa` — **O Assassino e a Profetisa (Aphelios P)** (Aphelios P) · fonte: `lol-ddragon/16.24.1/Aphelios#P`
-- `RUN-HAB-aphelios-habilidades-da-arma` — **Habilidades da arma (Aphelios Q)** (Aphelios Q) · fonte: `lol-ddragon/16.24.1/Aphelios#Q`
-- `RUN-HAB-aphelios-fase` — **Fase (Aphelios W)** (Aphelios W) · fonte: `lol-ddragon/16.24.1/Aphelios#W`
-- `RUN-HAB-aphelios-sistema-de-ordenacao-de-armas` — **Sistema de Ordenação de Armas (Aphelios E)** (Aphelios E) · fonte: `lol-ddragon/16.24.1/Aphelios#E`
-- `RUN-HAB-aphelios-vigilia-do-plenilunio` — **Vigília do Plenilúnio (Aphelios R)** (Aphelios R) · fonte: `lol-ddragon/16.24.1/Aphelios#R`
-- `RUN-HAB-ashe-tiro-congelado` — **Tiro Congelado (Ashe P)** (Ashe P) · fonte: `lol-ddragon/16.24.1/Ashe#P`
-- `RUN-HAB-ashe-concentracao` — **Concentração (Ashe Q)** (Ashe Q) · fonte: `lol-ddragon/16.24.1/Ashe#Q`
-- `RUN-HAB-ashe-rajada` — **Rajada (Ashe W)** (Ashe W) · fonte: `lol-ddragon/16.24.1/Ashe#W`
-- `RUN-HAB-ashe-olhar-do-falcao` — **Olhar do Falcão (Ashe E)** (Ashe E) · fonte: `lol-ddragon/16.24.1/Ashe#E`
-- `RUN-HAB-ashe-flecha-de-cristal-encantada` — **Flecha de Cristal Encantada (Ashe R)** (Ashe R) · fonte: `lol-ddragon/16.24.1/Ashe#R`
-- `RUN-HAB-aurelion-sol-criador-cosmico` — **Criador Cósmico (Aurelion Sol P)** (Aurelion Sol P) · fonte: `lol-ddragon/16.24.1/AurelionSol#P`
-- `RUN-HAB-aurelion-sol-sopro-de-luz` — **Sopro de Luz (Aurelion Sol Q)** (Aurelion Sol Q) · fonte: `lol-ddragon/16.24.1/AurelionSol#Q`
-- `RUN-HAB-aurelion-sol-voo-astral` — **Voo Astral (Aurelion Sol W)** (Aurelion Sol W) · fonte: `lol-ddragon/16.24.1/AurelionSol#W`
-- `RUN-HAB-aurelion-sol-singularidade` — **Singularidade (Aurelion Sol E)** (Aurelion Sol E) · fonte: `lol-ddragon/16.24.1/AurelionSol#E`
-- `RUN-HAB-aurelion-sol-estrela-cadente-os-ceus-caem` — **Estrela Cadente/Os Céus Caem (Aurelion Sol R)** (Aurelion Sol R) · fonte: `lol-ddragon/16.24.1/AurelionSol#R`
-- `RUN-HAB-aurora-abjuracao-espiritual` — **Abjuração Espiritual (Aurora P)** (Aurora P) · fonte: `lol-ddragon/16.24.1/Aurora#P`
-- `RUN-HAB-aurora-feitico-duplice` — **Feitiço Dúplice (Aurora Q)** (Aurora Q) · fonte: `lol-ddragon/16.24.1/Aurora#Q`
-- `RUN-HAB-aurora-atraves-do-veu` — **Através do Véu (Aurora W)** (Aurora W) · fonte: `lol-ddragon/16.24.1/Aurora#W`
-- `RUN-HAB-aurora-estranheza` — **Estranheza (Aurora E)** (Aurora E) · fonte: `lol-ddragon/16.24.1/Aurora#E`
-- `RUN-HAB-aurora-entre-mundos` — **Entre Mundos (Aurora R)** (Aurora R) · fonte: `lol-ddragon/16.24.1/Aurora#R`
-- `RUN-HAB-azir-legado-de-shurima` — **Legado de Shurima (Azir P)** (Azir P) · fonte: `lol-ddragon/16.24.1/Azir#P`
-- `RUN-HAB-azir-areias-da-conquista` — **Areias da Conquista (Azir Q)** (Azir Q) · fonte: `lol-ddragon/16.24.1/Azir#Q`
-- `RUN-HAB-azir-surja` — **Surja! (Azir W)** (Azir W) · fonte: `lol-ddragon/16.24.1/Azir#W`
-- `RUN-HAB-azir-areias-oscilantes` — **Areias Oscilantes (Azir E)** (Azir E) · fonte: `lol-ddragon/16.24.1/Azir#E`
-- `RUN-HAB-azir-decreto-do-imperador` — **Decreto do Imperador (Azir R)** (Azir R) · fonte: `lol-ddragon/16.24.1/Azir#R`
-- `RUN-HAB-bardo-chamado-do-viajante` — **Chamado do Viajante (Bardo P)** (Bardo P) · fonte: `lol-ddragon/16.24.1/Bard#P`
-- `RUN-HAB-bardo-prisao-cosmica` — **Prisão Cósmica (Bardo Q)** (Bardo Q) · fonte: `lol-ddragon/16.24.1/Bard#Q`
-- `RUN-HAB-bardo-santuario-do-protetor` — **Santuário do Protetor (Bardo W)** (Bardo W) · fonte: `lol-ddragon/16.24.1/Bard#W`
-- `RUN-HAB-bardo-jornada-magica` — **Jornada Mágica (Bardo E)** (Bardo E) · fonte: `lol-ddragon/16.24.1/Bard#E`
-- `RUN-HAB-bardo-tempera-do-destino` — **Têmpera do Destino (Bardo R)** (Bardo R) · fonte: `lol-ddragon/16.24.1/Bard#R`
-- `RUN-HAB-belveth-morte-em-lavanda` — **Morte em Lavanda (Bel'Veth P)** (Bel'Veth P) · fonte: `lol-ddragon/16.24.1/Belveth#P`
-- `RUN-HAB-belveth-impulso-do-vazio` — **Impulso do Vazio (Bel'Veth Q)** (Bel'Veth Q) · fonte: `lol-ddragon/16.24.1/Belveth#Q`
-- `RUN-HAB-belveth-acima-e-abaixo` — **Acima e Abaixo (Bel'Veth W)** (Bel'Veth W) · fonte: `lol-ddragon/16.24.1/Belveth#W`
-- `RUN-HAB-belveth-turbilhao-da-realeza` — **Turbilhão da Realeza (Bel'Veth E)** (Bel'Veth E) · fonte: `lol-ddragon/16.24.1/Belveth#E`
-- `RUN-HAB-belveth-banquete-eterno` — **Banquete Eterno (Bel'Veth R)** (Bel'Veth R) · fonte: `lol-ddragon/16.24.1/Belveth#R`
-- `RUN-HAB-blitzcrank-barreira-de-mana` — **Barreira de Mana (Blitzcrank P)** (Blitzcrank P) · fonte: `lol-ddragon/16.24.1/Blitzcrank#P`
-- `RUN-HAB-blitzcrank-puxao-bionico` — **Puxão Biônico (Blitzcrank Q)** (Blitzcrank Q) · fonte: `lol-ddragon/16.24.1/Blitzcrank#Q`
-- `RUN-HAB-blitzcrank-turbo` — **Turbo (Blitzcrank W)** (Blitzcrank W) · fonte: `lol-ddragon/16.24.1/Blitzcrank#W`
-- `RUN-HAB-blitzcrank-punho-do-poder` — **Punho do Poder (Blitzcrank E)** (Blitzcrank E) · fonte: `lol-ddragon/16.24.1/Blitzcrank#E`
-- `RUN-HAB-blitzcrank-campo-estatico` — **Campo Estático (Blitzcrank R)** (Blitzcrank R) · fonte: `lol-ddragon/16.24.1/Blitzcrank#R`
-- `RUN-HAB-brand-labareda` — **Labareda (Brand P)** (Brand P) · fonte: `lol-ddragon/16.24.1/Brand#P`
-- `RUN-HAB-brand-cauterizar` — **Cauterizar (Brand Q)** (Brand Q) · fonte: `lol-ddragon/16.24.1/Brand#Q`
-- `RUN-HAB-brand-pilar-de-chamas` — **Pilar de Chamas (Brand W)** (Brand W) · fonte: `lol-ddragon/16.24.1/Brand#W`
-- `RUN-HAB-brand-conflagracao` — **Conflagração (Brand E)** (Brand E) · fonte: `lol-ddragon/16.24.1/Brand#E`
-- `RUN-HAB-brand-piroclasma` — **Piroclasma (Brand R)** (Brand R) · fonte: `lol-ddragon/16.24.1/Brand#R`
-- `RUN-HAB-braum-golpes-concussivos` — **Golpes Concussivos (Braum P)** (Braum P) · fonte: `lol-ddragon/16.24.1/Braum#P`
-- `RUN-HAB-braum-mordida-do-inverno` — **Mordida do Inverno (Braum Q)** (Braum Q) · fonte: `lol-ddragon/16.24.1/Braum#Q`
-- `RUN-HAB-braum-eu-te-protejo` — **Eu te Protejo (Braum W)** (Braum W) · fonte: `lol-ddragon/16.24.1/Braum#W`
-- `RUN-HAB-braum-inquebravel` — **Inquebrável (Braum E)** (Braum E) · fonte: `lol-ddragon/16.24.1/Braum#E`
-- `RUN-HAB-braum-fissura-glacial` — **Fissura Glacial (Braum R)** (Braum R) · fonte: `lol-ddragon/16.24.1/Braum#R`
-- `RUN-HAB-briar-maldicao-carmesim` — **Maldição Carmesim (Briar P)** (Briar P) · fonte: `lol-ddragon/16.24.1/Briar#P`
-- `RUN-HAB-briar-vertigem` — **Vertigem (Briar Q)** (Briar Q) · fonte: `lol-ddragon/16.24.1/Briar#Q`
-- `RUN-HAB-briar-frenesi-sanguinario-ataque-faminto` — **Frenesi Sanguinário/Ataque Faminto (Briar W)** (Briar W) · fonte: `lol-ddragon/16.24.1/Briar#W`
-- `RUN-HAB-briar-grito-arrepiante` — **Grito Arrepiante (Briar E)** (Briar E) · fonte: `lol-ddragon/16.24.1/Briar#E`
-- `RUN-HAB-briar-morte-certa` — **Morte Certa (Briar R)** (Briar R) · fonte: `lol-ddragon/16.24.1/Briar#R`
-- `RUN-HAB-caitlyn-bem-na-mira` — **Bem na Mira (Caitlyn P)** (Caitlyn P) · fonte: `lol-ddragon/16.24.1/Caitlyn#P`
-- `RUN-HAB-caitlyn-pacificadora-de-piltover` — **Pacificadora de Piltover (Caitlyn Q)** (Caitlyn Q) · fonte: `lol-ddragon/16.24.1/Caitlyn#Q`
-- `RUN-HAB-caitlyn-armadilha-mecanica-yordle` — **Armadilha Mecânica Yordle (Caitlyn W)** (Caitlyn W) · fonte: `lol-ddragon/16.24.1/Caitlyn#W`
-- `RUN-HAB-caitlyn-rede-calibre-90` — **Rede Calibre 90 (Caitlyn E)** (Caitlyn E) · fonte: `lol-ddragon/16.24.1/Caitlyn#E`
-- `RUN-HAB-caitlyn-as-na-manga` — **Ás na Manga (Caitlyn R)** (Caitlyn R) · fonte: `lol-ddragon/16.24.1/Caitlyn#R`
-- `RUN-HAB-camille-defesa-adaptativa` — **Defesa Adaptativa (Camille P)** (Camille P) · fonte: `lol-ddragon/16.24.1/Camille#P`
-- `RUN-HAB-camille-protocolo-de-precisao` — **Protocolo de Precisão (Camille Q)** (Camille Q) · fonte: `lol-ddragon/16.24.1/Camille#Q`
-- `RUN-HAB-camille-varredura-tatica` — **Varredura Tática (Camille W)** (Camille W) · fonte: `lol-ddragon/16.24.1/Camille#W`
-- `RUN-HAB-camille-disparo-de-gancho` — **Disparo de Gancho (Camille E)** (Camille E) · fonte: `lol-ddragon/16.24.1/Camille#E`
-- `RUN-HAB-camille-ultimato-hextec` — **Ultimato Hextec (Camille R)** (Camille R) · fonte: `lol-ddragon/16.24.1/Camille#R`
-- `RUN-HAB-cassiopeia-graca-serpentina` — **Graça Serpentina (Cassiopeia P)** (Cassiopeia P) · fonte: `lol-ddragon/16.24.1/Cassiopeia#P`
-- `RUN-HAB-cassiopeia-explosao-venenosa` — **Explosão Venenosa (Cassiopeia Q)** (Cassiopeia Q) · fonte: `lol-ddragon/16.24.1/Cassiopeia#Q`
-- `RUN-HAB-cassiopeia-miasma` — **Miasma (Cassiopeia W)** (Cassiopeia W) · fonte: `lol-ddragon/16.24.1/Cassiopeia#W`
-- `RUN-HAB-cassiopeia-presas-duplas` — **Presas Duplas (Cassiopeia E)** (Cassiopeia E) · fonte: `lol-ddragon/16.24.1/Cassiopeia#E`
-- `RUN-HAB-cassiopeia-olhar-petrificador` — **Olhar Petrificador (Cassiopeia R)** (Cassiopeia R) · fonte: `lol-ddragon/16.24.1/Cassiopeia#R`
-- `RUN-HAB-chogath-carnivoro` — **Carnívoro (Cho'Gath P)** (Cho'Gath P) · fonte: `lol-ddragon/16.24.1/Chogath#P`
-- `RUN-HAB-chogath-ruptura` — **Ruptura (Cho'Gath Q)** (Cho'Gath Q) · fonte: `lol-ddragon/16.24.1/Chogath#Q`
-- `RUN-HAB-chogath-grito-selvagem` — **Grito Selvagem (Cho'Gath W)** (Cho'Gath W) · fonte: `lol-ddragon/16.24.1/Chogath#W`
-- `RUN-HAB-chogath-espinhos-vorpais` — **Espinhos Vorpais (Cho'Gath E)** (Cho'Gath E) · fonte: `lol-ddragon/16.24.1/Chogath#E`
-- `RUN-HAB-chogath-banquete` — **Banquete (Cho'Gath R)** (Cho'Gath R) · fonte: `lol-ddragon/16.24.1/Chogath#R`
-- `RUN-HAB-corki-municao-hextec` — **Munição Hextec (Corki P)** (Corki P) · fonte: `lol-ddragon/16.24.1/Corki#P`
-- `RUN-HAB-corki-bomba-de-fosforo` — **Bomba de Fósforo (Corki Q)** (Corki Q) · fonte: `lol-ddragon/16.24.1/Corki#Q`
-- `RUN-HAB-corki-valquiria` — **Valquíria (Corki W)** (Corki W) · fonte: `lol-ddragon/16.24.1/Corki#W`
-- `RUN-HAB-corki-metralhadora` — **Metralhadora (Corki E)** (Corki E) · fonte: `lol-ddragon/16.24.1/Corki#E`
-- `RUN-HAB-corki-barragem-de-misseis` — **Barragem de Mísseis (Corki R)** (Corki R) · fonte: `lol-ddragon/16.24.1/Corki#R`
-- `RUN-HAB-darius-hemorragia` — **Hemorragia (Darius P)** (Darius P) · fonte: `lol-ddragon/16.24.1/Darius#P`
-- `RUN-HAB-darius-dizimar` — **Dizimar (Darius Q)** (Darius Q) · fonte: `lol-ddragon/16.24.1/Darius#Q`
-- `RUN-HAB-darius-ataque-mutilador` — **Ataque Mutilador (Darius W)** (Darius W) · fonte: `lol-ddragon/16.24.1/Darius#W`
-- `RUN-HAB-darius-apreender` — **Apreender (Darius E)** (Darius E) · fonte: `lol-ddragon/16.24.1/Darius#E`
-- `RUN-HAB-darius-guilhotina-de-noxus` — **Guilhotina de Noxus (Darius R)** (Darius R) · fonte: `lol-ddragon/16.24.1/Darius#R`
-- `RUN-HAB-diana-espada-de-prata-lunar` — **Espada de Prata Lunar (Diana P)** (Diana P) · fonte: `lol-ddragon/16.24.1/Diana#P`
-- `RUN-HAB-diana-golpe-crescente` — **Golpe Crescente (Diana Q)** (Diana Q) · fonte: `lol-ddragon/16.24.1/Diana#Q`
-- `RUN-HAB-diana-cascata-livida` — **Cascata Lívida (Diana W)** (Diana W) · fonte: `lol-ddragon/16.24.1/Diana#W`
-- `RUN-HAB-diana-zenite-lunar` — **Zênite Lunar (Diana E)** (Diana E) · fonte: `lol-ddragon/16.24.1/Diana#E`
-- `RUN-HAB-diana-colapso-minguante` — **Colapso Minguante (Diana R)** (Diana R) · fonte: `lol-ddragon/16.24.1/Diana#R`
-- `RUN-HAB-dr-mundo-vai-para-onde-quer` — **Vai Para Onde Quer (Dr. Mundo P)** (Dr. Mundo P) · fonte: `lol-ddragon/16.24.1/DrMundo#P`
-- `RUN-HAB-dr-mundo-serra-infectada` — **Serra Infectada (Dr. Mundo Q)** (Dr. Mundo Q) · fonte: `lol-ddragon/16.24.1/DrMundo#Q`
-- `RUN-HAB-dr-mundo-choquinho-cardiaco` — **Choquinho Cardíaco (Dr. Mundo W)** (Dr. Mundo W) · fonte: `lol-ddragon/16.24.1/DrMundo#W`
-- `RUN-HAB-dr-mundo-traumatismo` — **Traumatismo (Dr. Mundo E)** (Dr. Mundo E) · fonte: `lol-ddragon/16.24.1/DrMundo#E`
-- `RUN-HAB-dr-mundo-dosagem-maxima` — **Dosagem Máxima (Dr. Mundo R)** (Dr. Mundo R) · fonte: `lol-ddragon/16.24.1/DrMundo#R`
-- `RUN-HAB-draven-league-of-draven` — **League of Draven (Draven P)** (Draven P) · fonte: `lol-ddragon/16.24.1/Draven#P`
-- `RUN-HAB-draven-revolucao-do-machado` — **Revolução do Machado (Draven Q)** (Draven Q) · fonte: `lol-ddragon/16.24.1/Draven#Q`
-- `RUN-HAB-draven-adrenalina` — **Adrenalina (Draven W)** (Draven W) · fonte: `lol-ddragon/16.24.1/Draven#W`
-- `RUN-HAB-draven-sai-da-frente` — **Sai da Frente (Draven E)** (Draven E) · fonte: `lol-ddragon/16.24.1/Draven#E`
-- `RUN-HAB-draven-reta-da-morte` — **Reta da Morte (Draven R)** (Draven R) · fonte: `lol-ddragon/16.24.1/Draven#R`
-- `RUN-HAB-ekko-ressonancia-revo-z` — **Ressonância Revo-Z (Ekko P)** (Ekko P) · fonte: `lol-ddragon/16.24.1/Ekko#P`
-- `RUN-HAB-ekko-giratempo` — **Giratempo (Ekko Q)** (Ekko Q) · fonte: `lol-ddragon/16.24.1/Ekko#Q`
-- `RUN-HAB-ekko-convergencia-paralela` — **Convergência Paralela (Ekko W)** (Ekko W) · fonte: `lol-ddragon/16.24.1/Ekko#W`
-- `RUN-HAB-ekko-mergulho-fasico` — **Mergulho Fásico (Ekko E)** (Ekko E) · fonte: `lol-ddragon/16.24.1/Ekko#E`
-- `RUN-HAB-ekko-cronoquebra` — **Cronoquebra (Ekko R)** (Ekko R) · fonte: `lol-ddragon/16.24.1/Ekko#R`
-- `RUN-HAB-elise-aranha-rainha` — **Aranha Rainha (Elise P)** (Elise P) · fonte: `lol-ddragon/16.24.1/Elise#P`
-- `RUN-HAB-elise-neurotoxina-mordida-venenosa` — **Neurotoxina / Mordida Venenosa (Elise Q)** (Elise Q) · fonte: `lol-ddragon/16.24.1/Elise#Q`
-- `RUN-HAB-elise-cria-volatil-frenesi-aracnideo` — **Cria Volátil / Frenesi Aracnídeo (Elise W)** (Elise W) · fonte: `lol-ddragon/16.24.1/Elise#W`
-- `RUN-HAB-elise-casulo-rapel` — **Casulo / Rapel (Elise E)** (Elise E) · fonte: `lol-ddragon/16.24.1/Elise#E`
-- `RUN-HAB-elise-forma-de-aranha` — **Forma de Aranha (Elise R)** (Elise R) · fonte: `lol-ddragon/16.24.1/Elise#R`
-- `RUN-HAB-evelynn-sombra-demoniaca` — **Sombra Demoníaca (Evelynn P)** (Evelynn P) · fonte: `lol-ddragon/16.24.1/Evelynn#P`
-- `RUN-HAB-evelynn-espinho-de-odio` — **Espinho de Ódio (Evelynn Q)** (Evelynn Q) · fonte: `lol-ddragon/16.24.1/Evelynn#Q`
-- `RUN-HAB-evelynn-fascinacao` — **Fascinação (Evelynn W)** (Evelynn W) · fonte: `lol-ddragon/16.24.1/Evelynn#W`
-- `RUN-HAB-evelynn-chicotada` — **Chicotada (Evelynn E)** (Evelynn E) · fonte: `lol-ddragon/16.24.1/Evelynn#E`
-- `RUN-HAB-evelynn-ultima-caricia` — **Última Carícia (Evelynn R)** (Evelynn R) · fonte: `lol-ddragon/16.24.1/Evelynn#R`
-- `RUN-HAB-ezreal-feitico-do-poder-crescente` — **Feitiço do Poder Crescente (Ezreal P)** (Ezreal P) · fonte: `lol-ddragon/16.24.1/Ezreal#P`
-- `RUN-HAB-ezreal-disparo-mistico` — **Disparo Místico (Ezreal Q)** (Ezreal Q) · fonte: `lol-ddragon/16.24.1/Ezreal#Q`
-- `RUN-HAB-ezreal-fluxo-essencial` — **Fluxo Essencial (Ezreal W)** (Ezreal W) · fonte: `lol-ddragon/16.24.1/Ezreal#W`
-- `RUN-HAB-ezreal-translocacao-arcana` — **Translocação Arcana (Ezreal E)** (Ezreal E) · fonte: `lol-ddragon/16.24.1/Ezreal#E`
-- `RUN-HAB-ezreal-barragem-incendiaria` — **Barragem Incendiária (Ezreal R)** (Ezreal R) · fonte: `lol-ddragon/16.24.1/Ezreal#R`
-- `RUN-HAB-fiddlesticks-um-espantalho-inofensivo` — **Um Espantalho Inofensivo (Fiddlesticks P)** (Fiddlesticks P) · fonte: `lol-ddragon/16.24.1/Fiddlesticks#P`
-- `RUN-HAB-fiddlesticks-aterrorizar` — **Aterrorizar (Fiddlesticks Q)** (Fiddlesticks Q) · fonte: `lol-ddragon/16.24.1/Fiddlesticks#Q`
-- `RUN-HAB-fiddlesticks-colheita-farta` — **Colheita Farta (Fiddlesticks W)** (Fiddlesticks W) · fonte: `lol-ddragon/16.24.1/Fiddlesticks#W`
-- `RUN-HAB-fiddlesticks-ceifar` — **Ceifar (Fiddlesticks E)** (Fiddlesticks E) · fonte: `lol-ddragon/16.24.1/Fiddlesticks#E`
-- `RUN-HAB-fiddlesticks-tempestade-de-corvos` — **Tempestade de Corvos (Fiddlesticks R)** (Fiddlesticks R) · fonte: `lol-ddragon/16.24.1/Fiddlesticks#R`
-- `RUN-HAB-fiora-danca-da-duelista` — **Dança da Duelista (Fiora P)** (Fiora P) · fonte: `lol-ddragon/16.24.1/Fiora#P`
-- `RUN-HAB-fiora-estocada` — **Estocada (Fiora Q)** (Fiora Q) · fonte: `lol-ddragon/16.24.1/Fiora#Q`
-- `RUN-HAB-fiora-ripostar` — **Ripostar (Fiora W)** (Fiora W) · fonte: `lol-ddragon/16.24.1/Fiora#W`
-- `RUN-HAB-fiora-esgrima` — **Esgrima (Fiora E)** (Fiora E) · fonte: `lol-ddragon/16.24.1/Fiora#E`
-- `RUN-HAB-fiora-desafio-grandioso` — **Desafio Grandioso (Fiora R)** (Fiora R) · fonte: `lol-ddragon/16.24.1/Fiora#R`
-- `RUN-HAB-fizz-lutador-ligeiro` — **Lutador Ligeiro (Fizz P)** (Fizz P) · fonte: `lol-ddragon/16.24.1/Fizz#P`
-- `RUN-HAB-fizz-ataque-do-ourico` — **Ataque do Ouriço (Fizz Q)** (Fizz Q) · fonte: `lol-ddragon/16.24.1/Fizz#Q`
-- `RUN-HAB-fizz-tridente-da-pedra-do-mar` — **Tridente da Pedra do Mar (Fizz W)** (Fizz W) · fonte: `lol-ddragon/16.24.1/Fizz#W`
-- `RUN-HAB-fizz-brincalhao-trapaceiro` — **Brincalhão / Trapaceiro (Fizz E)** (Fizz E) · fonte: `lol-ddragon/16.24.1/Fizz#E`
-- `RUN-HAB-fizz-lancar-isca` — **Lançar Isca (Fizz R)** (Fizz R) · fonte: `lol-ddragon/16.24.1/Fizz#R`
-- `RUN-HAB-galio-esmagada-colossal` — **Esmagada Colossal (Galio P)** (Galio P) · fonte: `lol-ddragon/16.24.1/Galio#P`
-- `RUN-HAB-galio-ventos-de-guerra` — **Ventos de Guerra (Galio Q)** (Galio Q) · fonte: `lol-ddragon/16.24.1/Galio#Q`
-- `RUN-HAB-galio-escudo-de-durand` — **Escudo de Durand (Galio W)** (Galio W) · fonte: `lol-ddragon/16.24.1/Galio#W`
-- `RUN-HAB-galio-soco-justiceiro` — **Soco Justiceiro (Galio E)** (Galio E) · fonte: `lol-ddragon/16.24.1/Galio#E`
-- `RUN-HAB-galio-entrada-heroica` — **Entrada Heroica (Galio R)** (Galio R) · fonte: `lol-ddragon/16.24.1/Galio#R`
-- `RUN-HAB-gangplank-julgamento-de-fogo` — **Julgamento de Fogo (Gangplank P)** (Gangplank P) · fonte: `lol-ddragon/16.24.1/Gangplank#P`
-- `RUN-HAB-gangplank-negociarrr` — **Negociarrr (Gangplank Q)** (Gangplank Q) · fonte: `lol-ddragon/16.24.1/Gangplank#Q`
-- `RUN-HAB-gangplank-remover-escorbuto` — **Remover Escorbuto (Gangplank W)** (Gangplank W) · fonte: `lol-ddragon/16.24.1/Gangplank#W`
-- `RUN-HAB-gangplank-barril-de-polvora` — **Barril de Pólvora (Gangplank E)** (Gangplank E) · fonte: `lol-ddragon/16.24.1/Gangplank#E`
-- `RUN-HAB-gangplank-barragem-de-canhao` — **Barragem de Canhão (Gangplank R)** (Gangplank R) · fonte: `lol-ddragon/16.24.1/Gangplank#R`
-- `RUN-HAB-garen-perseveranca` — **Perseverança (Garen P)** (Garen P) · fonte: `lol-ddragon/16.24.1/Garen#P`
-- `RUN-HAB-garen-acerto-decisivo` — **Acerto Decisivo (Garen Q)** (Garen Q) · fonte: `lol-ddragon/16.24.1/Garen#Q`
-- `RUN-HAB-garen-coragem` — **Coragem (Garen W)** (Garen W) · fonte: `lol-ddragon/16.24.1/Garen#W`
-- `RUN-HAB-garen-julgamento` — **Julgamento (Garen E)** (Garen E) · fonte: `lol-ddragon/16.24.1/Garen#E`
-- `RUN-HAB-garen-justica-demaciana` — **Justiça Demaciana (Garen R)** (Garen R) · fonte: `lol-ddragon/16.24.1/Garen#R`
-- `RUN-HAB-gnar-furia-genetica` — **Fúria Genética (Gnar P)** (Gnar P) · fonte: `lol-ddragon/16.24.1/Gnar#P`
-- `RUN-HAB-gnar-bumerangue-pedregulho` — **Bumerangue / Pedregulho (Gnar Q)** (Gnar Q) · fonte: `lol-ddragon/16.24.1/Gnar#Q`
-- `RUN-HAB-gnar-hiperativo-safanao` — **Hiperativo / Safanão (Gnar W)** (Gnar W) · fonte: `lol-ddragon/16.24.1/Gnar#W`
-- `RUN-HAB-gnar-pirueta-encontrao` — **Pirueta / Encontrão (Gnar E)** (Gnar E) · fonte: `lol-ddragon/16.24.1/Gnar#E`
-- `RUN-HAB-gnar-gnar` — **GNAR! (Gnar R)** (Gnar R) · fonte: `lol-ddragon/16.24.1/Gnar#R`
-- `RUN-HAB-gragas-happy-hour` — **Happy Hour (Gragas P)** (Gragas P) · fonte: `lol-ddragon/16.24.1/Gragas#P`
-- `RUN-HAB-gragas-jogar-o-barril` — **Jogar o Barril (Gragas Q)** (Gragas Q) · fonte: `lol-ddragon/16.24.1/Gragas#Q`
-- `RUN-HAB-gragas-furia-da-bebedeira` — **Fúria da Bebedeira (Gragas W)** (Gragas W) · fonte: `lol-ddragon/16.24.1/Gragas#W`
-- `RUN-HAB-gragas-barrigada` — **Barrigada (Gragas E)** (Gragas E) · fonte: `lol-ddragon/16.24.1/Gragas#E`
-- `RUN-HAB-gragas-barril-explosivo` — **Barril Explosivo (Gragas R)** (Gragas R) · fonte: `lol-ddragon/16.24.1/Gragas#R`
-- `RUN-HAB-graves-nova-destino` — **Nova Destino (Graves P)** (Graves P) · fonte: `lol-ddragon/16.24.1/Graves#P`
-- `RUN-HAB-graves-fim-da-linha` — **Fim da Linha (Graves Q)** (Graves Q) · fonte: `lol-ddragon/16.24.1/Graves#Q`
-- `RUN-HAB-graves-cortina-de-fumaca` — **Cortina de Fumaça (Graves W)** (Graves W) · fonte: `lol-ddragon/16.24.1/Graves#W`
-- `RUN-HAB-graves-saque-rapido` — **Saque Rápido (Graves E)** (Graves E) · fonte: `lol-ddragon/16.24.1/Graves#E`
-- `RUN-HAB-graves-efeito-colateral` — **Efeito Colateral (Graves R)** (Graves R) · fonte: `lol-ddragon/16.24.1/Graves#R`
-- `RUN-HAB-gwen-mil-retalhos` — **Mil Retalhos (Gwen P)** (Gwen P) · fonte: `lol-ddragon/16.24.1/Gwen#P`
-- `RUN-HAB-gwen-corte-e-recorte` — **Corte e Recorte (Gwen Q)** (Gwen Q) · fonte: `lol-ddragon/16.24.1/Gwen#Q`
-- `RUN-HAB-gwen-nevoa-sagrada` — **Névoa Sagrada (Gwen W)** (Gwen W) · fonte: `lol-ddragon/16.24.1/Gwen#W`
-- `RUN-HAB-gwen-avanco-afiado` — **Avanço Afiado (Gwen E)** (Gwen E) · fonte: `lol-ddragon/16.24.1/Gwen#E`
-- `RUN-HAB-gwen-ponto-cruz` — **Ponto-Cruz (Gwen R)** (Gwen R) · fonte: `lol-ddragon/16.24.1/Gwen#R`
-- `RUN-HAB-hecarim-caminho-da-guerra` — **Caminho da Guerra (Hecarim P)** (Hecarim P) · fonte: `lol-ddragon/16.24.1/Hecarim#P`
-- `RUN-HAB-hecarim-enfurecido` — **Enfurecido (Hecarim Q)** (Hecarim Q) · fonte: `lol-ddragon/16.24.1/Hecarim#Q`
-- `RUN-HAB-hecarim-espirito-do-pavor` — **Espírito do Pavor (Hecarim W)** (Hecarim W) · fonte: `lol-ddragon/16.24.1/Hecarim#W`
-- `RUN-HAB-hecarim-ataque-devastador` — **Ataque Devastador (Hecarim E)** (Hecarim E) · fonte: `lol-ddragon/16.24.1/Hecarim#E`
-- `RUN-HAB-hecarim-massacre-das-sombras` — **Massacre das Sombras (Hecarim R)** (Hecarim R) · fonte: `lol-ddragon/16.24.1/Hecarim#R`
-- `RUN-HAB-heimerdinger-afinidade-hextec` — **Afinidade Hextec (Heimerdinger P)** (Heimerdinger P) · fonte: `lol-ddragon/16.24.1/Heimerdinger#P`
-- `RUN-HAB-heimerdinger-torre-evolutiva-h-28g` — **Torre Evolutiva H-28G (Heimerdinger Q)** (Heimerdinger Q) · fonte: `lol-ddragon/16.24.1/Heimerdinger#Q`
-- `RUN-HAB-heimerdinger-micro-misseis-hextec` — **Micro-Mísseis Hextec (Heimerdinger W)** (Heimerdinger W) · fonte: `lol-ddragon/16.24.1/Heimerdinger#W`
-- `RUN-HAB-heimerdinger-granada-de-tempestade-de-eletrons-c` — **Granada de Tempestade de Elétrons CH-2 (Heimerdinger E)** (Heimerdinger E) · fonte: `lol-ddragon/16.24.1/Heimerdinger#E`
-- `RUN-HAB-heimerdinger-melhoria` — **MELHORIA!!! (Heimerdinger R)** (Heimerdinger R) · fonte: `lol-ddragon/16.24.1/Heimerdinger#R`
-- `RUN-HAB-hwei-assinatura-do-visionario` — **Assinatura do Visionário (Hwei P)** (Hwei P) · fonte: `lol-ddragon/16.24.1/Hwei#P`
-- `RUN-HAB-hwei-tema-desastre` — **Tema: Desastre (Hwei Q)** (Hwei Q) · fonte: `lol-ddragon/16.24.1/Hwei#Q`
-- `RUN-HAB-hwei-tema-serenidade` — **Tema: Serenidade (Hwei W)** (Hwei W) · fonte: `lol-ddragon/16.24.1/Hwei#W`
-- `RUN-HAB-hwei-tema-tormento` — **Tema: Tormento (Hwei E)** (Hwei E) · fonte: `lol-ddragon/16.24.1/Hwei#E`
-- `RUN-HAB-hwei-desespero-vertiginoso` — **Desespero Vertiginoso (Hwei R)** (Hwei R) · fonte: `lol-ddragon/16.24.1/Hwei#R`
-- `RUN-HAB-illaoi-profetisa-de-um-deus-anciao` — **Profetisa de um Deus Ancião (Illaoi P)** (Illaoi P) · fonte: `lol-ddragon/16.24.1/Illaoi#P`
-- `RUN-HAB-illaoi-golpe-de-tentaculo` — **Golpe de Tentáculo (Illaoi Q)** (Illaoi Q) · fonte: `lol-ddragon/16.24.1/Illaoi#Q`
-- `RUN-HAB-illaoi-licao-dura` — **Lição Dura (Illaoi W)** (Illaoi W) · fonte: `lol-ddragon/16.24.1/Illaoi#W`
-- `RUN-HAB-illaoi-teste-de-espirito` — **Teste de Espírito (Illaoi E)** (Illaoi E) · fonte: `lol-ddragon/16.24.1/Illaoi#E`
-- `RUN-HAB-illaoi-salto-de-fe` — **Salto de Fé (Illaoi R)** (Illaoi R) · fonte: `lol-ddragon/16.24.1/Illaoi#R`
-- `RUN-HAB-irelia-fervor-ioniano` — **Fervor Ioniano (Irelia P)** (Irelia P) · fonte: `lol-ddragon/16.24.1/Irelia#P`
-- `RUN-HAB-irelia-surto-da-lamina` — **Surto da Lâmina (Irelia Q)** (Irelia Q) · fonte: `lol-ddragon/16.24.1/Irelia#Q`
-- `RUN-HAB-irelia-danca-desafiadora` — **Dança Desafiadora (Irelia W)** (Irelia W) · fonte: `lol-ddragon/16.24.1/Irelia#W`
-- `RUN-HAB-irelia-dueto-impecavel` — **Dueto Impecável (Irelia E)** (Irelia E) · fonte: `lol-ddragon/16.24.1/Irelia#E`
-- `RUN-HAB-irelia-lamina-da-vanguarda` — **Lâmina da Vanguarda (Irelia R)** (Irelia R) · fonte: `lol-ddragon/16.24.1/Irelia#R`
-- `RUN-HAB-ivern-amigo-da-floresta` — **Amigo da Floresta (Ivern P)** (Ivern P) · fonte: `lol-ddragon/16.24.1/Ivern#P`
-- `RUN-HAB-ivern-encantador-de-raizes` — **Encantador de Raízes (Ivern Q)** (Ivern Q) · fonte: `lol-ddragon/16.24.1/Ivern#Q`
-- `RUN-HAB-ivern-formacao-de-arbustos` — **Formação de Arbustos (Ivern W)** (Ivern W) · fonte: `lol-ddragon/16.24.1/Ivern#W`
+- `RUN-HAB-aatrox-postura-do-arauto-da-morte` — **Gume de Sangue Bebido** (Aatrox P) · fonte: `lol-ddragon/16.24.1/Aatrox#P`
+- `RUN-HAB-aatrox-a-espada-darkin` — **Três Cortes da Quilha Partida** (Aatrox Q) · fonte: `lol-ddragon/16.24.1/Aatrox#Q`
+- `RUN-HAB-aatrox-correntes-infernais` — **Cercado de Ferrugem e Brasa** (Aatrox W) · fonte: `lol-ddragon/16.24.1/Aatrox#W`
+- `RUN-HAB-aatrox-avanco-umbral` — **Arranco de Ponta Baixa** (Aatrox E) · fonte: `lol-ddragon/16.24.1/Aatrox#E`
+- `RUN-HAB-aatrox-aniquilador-de-mundos` — **Bramido das Asas Rasgadas** (Aatrox R) · fonte: `lol-ddragon/16.24.1/Aatrox#R`
+- `RUN-HAB-ahri-furto-de-essencia` — **Coleção de Fiapos Pálidos** (Ahri P) · fonte: `lol-ddragon/16.24.1/Ahri#P`
+- `RUN-HAB-ahri-orbe-da-ilusao` — **Bola de Ida e Volta** (Ahri Q) · fonte: `lol-ddragon/16.24.1/Ahri#Q`
+- `RUN-HAB-ahri-fogo-de-raposa` — **Trio de Brasas Azuis** (Ahri W) · fonte: `lol-ddragon/16.24.1/Ahri#W`
+- `RUN-HAB-ahri-encanto` — **Assobio do Passo Mole** (Ahri E) · fonte: `lol-ddragon/16.24.1/Ahri#E`
+- `RUN-HAB-ahri-impeto-espiritual` — **Três Pulos de Raio Claro** (Ahri R) · fonte: `lol-ddragon/16.24.1/Ahri#R`
+- `RUN-HAB-akali-marca-do-assassino` — **Risco de Chão Aceso** (Akali P) · fonte: `lol-ddragon/16.24.1/Akali#P`
+- `RUN-HAB-akali-golpe-dos-cinco-pontos` — **Leque de Cinco Ferros** (Akali Q) · fonte: `lol-ddragon/16.24.1/Akali#Q`
+- `RUN-HAB-akali-protecao-do-crepusculo` — **Bomba de Breu e Névoa** (Akali W) · fonte: `lol-ddragon/16.24.1/Akali#W`
+- `RUN-HAB-akali-investida-shuriken` — **Puxada da Estrela de Ferro** (Akali E) · fonte: `lol-ddragon/16.24.1/Akali#E`
+- `RUN-HAB-akali-execucao-perfeita` — **Salto de Dois Talhos** (Akali R) · fonte: `lol-ddragon/16.24.1/Akali#R`
+- `RUN-HAB-akshan-lutando-sujo` — **Gatilho de Três Estalos** (Akshan P) · fonte: `lol-ddragon/16.24.1/Akshan#P`
+- `RUN-HAB-akshan-bumerangue-vingativo` — **Foice de Volta Longa** (Akshan Q) · fonte: `lol-ddragon/16.24.1/Akshan#Q`
+- `RUN-HAB-akshan-rebeldia` — **Farejo de Acerto Tardio** (Akshan W) · fonte: `lol-ddragon/16.24.1/Akshan#W`
+- `RUN-HAB-akshan-impulso-heroico` — **Balanço de Gancho e Chumbo** (Akshan E) · fonte: `lol-ddragon/16.24.1/Akshan#E`
+- `RUN-HAB-akshan-punicao` — **Mira de Tambor Cheio** (Akshan R) · fonte: `lol-ddragon/16.24.1/Akshan#R`
+- `RUN-HAB-alistar-urro-triunfante` — **Mugido do Peito Aceso** (Alistar P) · fonte: `lol-ddragon/16.24.1/Alistar#P`
+- `RUN-HAB-alistar-pulverizar` — **Soco de Tábua Solta** (Alistar Q) · fonte: `lol-ddragon/16.24.1/Alistar#Q`
+- `RUN-HAB-alistar-cabecada` — **Marretada de Chifre Baixo** (Alistar W) · fonte: `lol-ddragon/16.24.1/Alistar#W`
+- `RUN-HAB-alistar-atropelar` — **Pisão de Casco Pesado** (Alistar E) · fonte: `lol-ddragon/16.24.1/Alistar#E`
+- `RUN-HAB-alistar-vontade-indestrutivel` — **Couro de Casco Chapeado** (Alistar R) · fonte: `lol-ddragon/16.24.1/Alistar#R`
+- `RUN-HAB-ambessa-passo-do-cao-dragao` — **Embalo de Corrente Solta** (Ambessa P) · fonte: `lol-ddragon/16.24.1/Ambessa#P`
+- `RUN-HAB-ambessa-golpe-ardiloso-pancada-cortante` — **Varredura e Ponta Reta** (Ambessa Q) · fonte: `lol-ddragon/16.24.1/Ambessa#Q`
+- `RUN-HAB-ambessa-repudio` — **Tranca de Ferro e Coice** (Ambessa W) · fonte: `lol-ddragon/16.24.1/Ambessa#W`
+- `RUN-HAB-ambessa-lacerar` — **Chicote de Duas Voltas** (Ambessa E) · fonte: `lol-ddragon/16.24.1/Ambessa#E`
+- `RUN-HAB-ambessa-execucao-publica` — **Queda da Fila do Fundo** (Ambessa R) · fonte: `lol-ddragon/16.24.1/Ambessa#R`
+- `RUN-HAB-amumu-toque-amaldicoado` — **Marca de Frio Úmido** (Amumu P) · fonte: `lol-ddragon/16.24.1/Amumu#P`
+- `RUN-HAB-amumu-lancar-bandagens` — **Arremesso de Atadura Rija** (Amumu Q) · fonte: `lol-ddragon/16.24.1/Amumu#Q`
+- `RUN-HAB-amumu-desespero` — **Choro de Salmoura Ácida** (Amumu W) · fonte: `lol-ddragon/16.24.1/Amumu#W`
+- `RUN-HAB-amumu-chilique` — **Estouro de Birra Seca** (Amumu E) · fonte: `lol-ddragon/16.24.1/Amumu#E`
+- `RUN-HAB-amumu-a-maldicao-da-mumia-triste` — **Leque de Pano Travado** (Amumu R) · fonte: `lol-ddragon/16.24.1/Amumu#R`
+- `RUN-HAB-anivia-renascimento` — **Casca de Pedra Gélida** (Anivia P) · fonte: `lol-ddragon/16.24.1/Anivia#P`
+- `RUN-HAB-anivia-lampejo-gelado` — **Estouro de Geada Solta** (Anivia Q) · fonte: `lol-ddragon/16.24.1/Anivia#Q`
+- `RUN-HAB-anivia-cristalizar` — **Tapume de Gelo Grosso** (Anivia W) · fonte: `lol-ddragon/16.24.1/Anivia#W`
+- `RUN-HAB-anivia-congelamento` — **Lasca de Vento Rachador** (Anivia E) · fonte: `lol-ddragon/16.24.1/Anivia#E`
+- `RUN-HAB-anivia-tempestade-glacial` — **Redemoinho de Saraiva Branca** (Anivia R) · fonte: `lol-ddragon/16.24.1/Anivia#R`
+- `RUN-HAB-annie-piromania` — **Estalo de Brasa Cheia** (Annie P) · fonte: `lol-ddragon/16.24.1/Annie#P`
+- `RUN-HAB-annie-desintegrar` — **Bola de Brasa Teimosa** (Annie Q) · fonte: `lol-ddragon/16.24.1/Annie#Q`
+- `RUN-HAB-annie-incinerar` — **Leque de Fogo Curto** (Annie W) · fonte: `lol-ddragon/16.24.1/Annie#W`
+- `RUN-HAB-annie-escudo-fundido` — **Capa de Fuligem Viva** (Annie E) · fonte: `lol-ddragon/16.24.1/Annie#E`
+- `RUN-HAB-annie-invocar-tibbers` — **Bicho de Breu em Brasa** (Annie R) · fonte: `lol-ddragon/16.24.1/Annie#R`
+- `RUN-HAB-aphelios-o-assassino-e-a-profetisa` — **Carrossel de Cinco Canos** (Aphelios P) · fonte: `lol-ddragon/16.24.1/Aphelios#P`
+- `RUN-HAB-aphelios-habilidades-da-arma` — **Gatilho de Duas Mãos** (Aphelios Q) · fonte: `lol-ddragon/16.24.1/Aphelios#Q`
+- `RUN-HAB-aphelios-fase` — **Troca de Bandoleira** (Aphelios W) · fonte: `lol-ddragon/16.24.1/Aphelios#W`
+- `RUN-HAB-aphelios-sistema-de-ordenacao-de-armas` — **Brilho de Escala** (Aphelios E) · fonte: `lol-ddragon/16.24.1/Aphelios#E`
+- `RUN-HAB-aphelios-vigilia-do-plenilunio` — **Sinalizador de Maré Clara** (Aphelios R) · fonte: `lol-ddragon/16.24.1/Aphelios#R`
+- `RUN-HAB-ashe-tiro-congelado` — **Geada de Ponta Seca** (Ashe P) · fonte: `lol-ddragon/16.24.1/Ashe#P`
+- `RUN-HAB-ashe-concentracao` — **Sarilho de Cinco Setas** (Ashe Q) · fonte: `lol-ddragon/16.24.1/Ashe#Q`
+- `RUN-HAB-ashe-rajada` — **Vassoura de Granizo** (Ashe W) · fonte: `lol-ddragon/16.24.1/Ashe#W`
+- `RUN-HAB-ashe-olhar-do-falcao` — **Batedor de Asa Alva** (Ashe E) · fonte: `lol-ddragon/16.24.1/Ashe#E`
+- `RUN-HAB-ashe-flecha-de-cristal-encantada` — **Virote de Gelo Grosso** (Ashe R) · fonte: `lol-ddragon/16.24.1/Ashe#R`
+- `RUN-HAB-aurelion-sol-criador-cosmico` — **Fornalha de Fagulhas** (Ardukor P) · fonte: `lol-ddragon/16.24.1/AurelionSol#P`
+- `RUN-HAB-aurelion-sol-sopro-de-luz` — **Maçarico do Firmamento** (Ardukor Q) · fonte: `lol-ddragon/16.24.1/AurelionSol#Q`
+- `RUN-HAB-aurelion-sol-voo-astral` — **Rumo de Fogo Alto** (Ardukor W) · fonte: `lol-ddragon/16.24.1/AurelionSol#W`
+- `RUN-HAB-aurelion-sol-singularidade` — **Sorvedouro de Cinza Clara** (Ardukor E) · fonte: `lol-ddragon/16.24.1/AurelionSol#E`
+- `RUN-HAB-aurelion-sol-estrela-cadente-os-ceus-caem` — **Queda da Bigorna Branca** (Ardukor R) · fonte: `lol-ddragon/16.24.1/AurelionSol#R`
+- `RUN-HAB-aurora-abjuracao-espiritual` — **Terceiro Puxão de Bruma** (Aurora P) · fonte: `lol-ddragon/16.24.1/Aurora#P`
+- `RUN-HAB-aurora-feitico-duplice` — **Linha de Vai e Volta** (Aurora Q) · fonte: `lol-ddragon/16.24.1/Aurora#Q`
+- `RUN-HAB-aurora-atraves-do-veu` — **Pulo pela Cerração** (Aurora W) · fonte: `lol-ddragon/16.24.1/Aurora#W`
+- `RUN-HAB-aurora-estranheza` — **Estalo de Rebote Frio** (Aurora E) · fonte: `lol-ddragon/16.24.1/Aurora#E`
+- `RUN-HAB-aurora-entre-mundos` — **Cercado de Névoa Dupla** (Aurora R) · fonte: `lol-ddragon/16.24.1/Aurora#R`
+- `RUN-HAB-azir-legado-de-shurima` — **Farol de Pedra Tombada** (Azir P) · fonte: `lol-ddragon/16.24.1/Azir#P`
+- `RUN-HAB-azir-areias-da-conquista` — **Corrida da Duna Armada** (Azir Q) · fonte: `lol-ddragon/16.24.1/Azir#Q`
+- `RUN-HAB-azir-surja` — **Sentinela de Pó Dourado** (Azir W) · fonte: `lol-ddragon/16.24.1/Azir#W`
+- `RUN-HAB-azir-areias-oscilantes` — **Arrastão de Casca Dourada** (Azir E) · fonte: `lol-ddragon/16.24.1/Azir#E`
+- `RUN-HAB-azir-decreto-do-imperador` — **Paliçada de Escudo Seco** (Azir R) · fonte: `lol-ddragon/16.24.1/Azir#R`
+- `RUN-HAB-bardo-chamado-do-viajante` — **Ronda de Campainha Velha** (Bardo P) · fonte: `lol-ddragon/16.24.1/Bard#P`
+- `RUN-HAB-bardo-prisao-cosmica` — **Prego de Luz na Parede** (Bardo Q) · fonte: `lol-ddragon/16.24.1/Bard#Q`
+- `RUN-HAB-bardo-santuario-do-protetor` — **Cuia de Caldo Claro** (Bardo W) · fonte: `lol-ddragon/16.24.1/Bard#W`
+- `RUN-HAB-bardo-jornada-magica` — **Furo de Mão Única** (Bardo E) · fonte: `lol-ddragon/16.24.1/Bard#E`
+- `RUN-HAB-bardo-tempera-do-destino` — **Badalada de Âmbar Parado** (Bardo R) · fonte: `lol-ddragon/16.24.1/Bard#R`
+- `RUN-HAB-belveth-morte-em-lavanda` — **Compasso da Faca Faminta** (Orvessa P) · fonte: `lol-ddragon/16.24.1/Belveth#P`
+- `RUN-HAB-belveth-impulso-do-vazio` — **Corte em Quatro Cantos** (Orvessa Q) · fonte: `lol-ddragon/16.24.1/Belveth#Q`
+- `RUN-HAB-belveth-acima-e-abaixo` — **Marretada de Cauda Larga** (Orvessa W) · fonte: `lol-ddragon/16.24.1/Belveth#W`
+- `RUN-HAB-belveth-turbilhao-da-realeza` — **Moenda de Quilha Rasgada** (Orvessa E) · fonte: `lol-ddragon/16.24.1/Belveth#E`
+- `RUN-HAB-belveth-banquete-eterno` — **Muda do Recife Roxo** (Orvessa R) · fonte: `lol-ddragon/16.24.1/Belveth#R`
+- `RUN-HAB-blitzcrank-barreira-de-mana` — **Trava de Casco Fino** (Blitzcrank P) · fonte: `lol-ddragon/16.24.1/Blitzcrank#P`
+- `RUN-HAB-blitzcrank-puxao-bionico` — **Fisgada de Cabo Curto** (Blitzcrank Q) · fonte: `lol-ddragon/16.24.1/Blitzcrank#Q`
+- `RUN-HAB-blitzcrank-turbo` — **Caldeira Aberta** (Blitzcrank W) · fonte: `lol-ddragon/16.24.1/Blitzcrank#W`
+- `RUN-HAB-blitzcrank-punho-do-poder` — **Soco de Pistão Cheio** (Blitzcrank E) · fonte: `lol-ddragon/16.24.1/Blitzcrank#E`
+- `RUN-HAB-blitzcrank-campo-estatico` — **Curto de Bobina Solta** (Blitzcrank R) · fonte: `lol-ddragon/16.24.1/Blitzcrank#R`
+- `RUN-HAB-brand-labareda` — **Trio de Brasas na Pele** (Brand P) · fonte: `lol-ddragon/16.24.1/Brand#P`
+- `RUN-HAB-brand-cauterizar` — **Tição de Choque Seco** (Brand Q) · fonte: `lol-ddragon/16.24.1/Brand#Q`
+- `RUN-HAB-brand-pilar-de-chamas` — **Chaminé de Piche Vivo** (Brand W) · fonte: `lol-ddragon/16.24.1/Brand#W`
+- `RUN-HAB-brand-conflagracao` — **Estalo de Pólvora Seca** (Brand E) · fonte: `lol-ddragon/16.24.1/Brand#E`
+- `RUN-HAB-brand-piroclasma` — **Bala de Brasa Saltadora** (Brand R) · fonte: `lol-ddragon/16.24.1/Brand#R`
+- `RUN-HAB-braum-golpes-concussivos` — **Tranca de Quatro Pancadas** (Braum P) · fonte: `lol-ddragon/16.24.1/Braum#P`
+- `RUN-HAB-braum-mordida-do-inverno` — **Aríete de Porta Gelada** (Braum Q) · fonte: `lol-ddragon/16.24.1/Braum#Q`
+- `RUN-HAB-braum-eu-te-protejo` — **Salto de Ombro Largo** (Braum W) · fonte: `lol-ddragon/16.24.1/Braum#W`
+- `RUN-HAB-braum-inquebravel` — **Biombo de Porta Travada** (Braum E) · fonte: `lol-ddragon/16.24.1/Braum#E`
+- `RUN-HAB-braum-fissura-glacial` — **Vala de Gelo Rachado** (Braum R) · fonte: `lol-ddragon/16.24.1/Braum#R`
+- `RUN-HAB-briar-maldicao-carmesim` — **Gula de Ferida Aberta** (Briar P) · fonte: `lol-ddragon/16.24.1/Briar#P`
+- `RUN-HAB-briar-vertigem` — **Testada de Choque Curto** (Briar Q) · fonte: `lol-ddragon/16.24.1/Briar#Q`
+- `RUN-HAB-briar-frenesi-sanguinario-ataque-faminto` — **Quebra de Gargalheira** (Briar W) · fonte: `lol-ddragon/16.24.1/Briar#W`
+- `RUN-HAB-briar-grito-arrepiante` — **Berro de Freio Seco** (Briar E) · fonte: `lol-ddragon/16.24.1/Briar#E`
+- `RUN-HAB-briar-morte-certa` — **Arremesso de Rubi Vivo** (Briar R) · fonte: `lol-ddragon/16.24.1/Briar#R`
+- `RUN-HAB-caitlyn-bem-na-mira` — **Bala de Conta Fechada** (Caitlyn P) · fonte: `lol-ddragon/16.24.1/Caitlyn#P`
+- `RUN-HAB-caitlyn-pacificadora-de-piltover` — **Tiro de Espoleta Larga** (Caitlyn Q) · fonte: `lol-ddragon/16.24.1/Caitlyn#Q`
+- `RUN-HAB-caitlyn-armadilha-mecanica-yordle` — **Ratoeira de Bolinho Doce** (Caitlyn W) · fonte: `lol-ddragon/16.24.1/Caitlyn#W`
+- `RUN-HAB-caitlyn-rede-calibre-90` — **Malha de Recuo Seco** (Caitlyn E) · fonte: `lol-ddragon/16.24.1/Caitlyn#E`
+- `RUN-HAB-caitlyn-as-na-manga` — **Fio de Chumbo Riscado** (Caitlyn R) · fonte: `lol-ddragon/16.24.1/Caitlyn#R`
+- `RUN-HAB-camille-defesa-adaptativa` — **Blindagem de Um Lado** (Camille P) · fonte: `lol-ddragon/16.24.1/Camille#P`
+- `RUN-HAB-camille-protocolo-de-precisao` — **Tesoura de Dois Tempos** (Camille Q) · fonte: `lol-ddragon/16.24.1/Camille#Q`
+- `RUN-HAB-camille-varredura-tatica` — **Meia-Lua de Borda Viva** (Camille W) · fonte: `lol-ddragon/16.24.1/Camille#W`
+- `RUN-HAB-camille-disparo-de-gancho` — **Pêndulo de Estai Firme** (Camille E) · fonte: `lol-ddragon/16.24.1/Camille#E`
+- `RUN-HAB-camille-ultimato-hextec` — **Ringue de Arame Claro** (Camille R) · fonte: `lol-ddragon/16.24.1/Camille#R`
+- `RUN-HAB-cassiopeia-graca-serpentina` — **Rastro de Escama Solta** (Cassiopeia P) · fonte: `lol-ddragon/16.24.1/Cassiopeia#P`
+- `RUN-HAB-cassiopeia-explosao-venenosa` — **Bolha de Peçonha Quente** (Cassiopeia Q) · fonte: `lol-ddragon/16.24.1/Cassiopeia#Q`
+- `RUN-HAB-cassiopeia-miasma` — **Poça de Bafo Verde** (Cassiopeia W) · fonte: `lol-ddragon/16.24.1/Cassiopeia#W`
+- `RUN-HAB-cassiopeia-presas-duplas` — **Bote de Dente Fino** (Cassiopeia E) · fonte: `lol-ddragon/16.24.1/Cassiopeia#E`
+- `RUN-HAB-cassiopeia-olhar-petrificador` — **Candeia de Pedra Fria** (Cassiopeia R) · fonte: `lol-ddragon/16.24.1/Cassiopeia#R`
+- `RUN-HAB-chogath-carnivoro` — **Remendo de Carne Fresca** (Bulgor P) · fonte: `lol-ddragon/16.24.1/Chogath#P`
+- `RUN-HAB-chogath-ruptura` — **Broto de Espinho Torto** (Bulgor Q) · fonte: `lol-ddragon/16.24.1/Chogath#Q`
+- `RUN-HAB-chogath-grito-selvagem` — **Trombeta de Fome Rouca** (Bulgor W) · fonte: `lol-ddragon/16.24.1/Chogath#W`
+- `RUN-HAB-chogath-espinhos-vorpais` — **Cerca de Ponta Óssea** (Bulgor E) · fonte: `lol-ddragon/16.24.1/Chogath#E`
+- `RUN-HAB-chogath-banquete` — **Engolida de Casco Cheio** (Bulgor R) · fonte: `lol-ddragon/16.24.1/Chogath#R`
+- `RUN-HAB-corki-municao-hextec` — **Chumbo de Faísca Dupla** (Corki P) · fonte: `lol-ddragon/16.24.1/Corki#P`
+- `RUN-HAB-corki-bomba-de-fosforo` — **Fogueira de Lata Branca** (Corki Q) · fonte: `lol-ddragon/16.24.1/Corki#Q`
+- `RUN-HAB-corki-valquiria` — **Rasante de Esteira Quente** (Corki W) · fonte: `lol-ddragon/16.24.1/Corki#W`
+- `RUN-HAB-corki-metralhadora` — **Catraca de Bico Quente** (Corki E) · fonte: `lol-ddragon/16.24.1/Corki#E`
+- `RUN-HAB-corki-barragem-de-misseis` — **Roquete de Ponta Rubra** (Corki R) · fonte: `lol-ddragon/16.24.1/Corki#R`
+- `RUN-HAB-darius-hemorragia` — **Goteira de Ferro Quente** (Darius P) · fonte: `lol-ddragon/16.24.1/Darius#P`
+- `RUN-HAB-darius-dizimar` — **Roda de Fio Aberto** (Darius Q) · fonte: `lol-ddragon/16.24.1/Darius#Q`
+- `RUN-HAB-darius-ataque-mutilador` — **Talho de Jarrete Seco** (Darius W) · fonte: `lol-ddragon/16.24.1/Darius#W`
+- `RUN-HAB-darius-apreender` — **Garra de Quebra-Linha** (Darius E) · fonte: `lol-ddragon/16.24.1/Darius#E`
+- `RUN-HAB-darius-guilhotina-de-noxus` — **Cutelo de Queda Reta** (Darius R) · fonte: `lol-ddragon/16.24.1/Darius#R`
+- `RUN-HAB-diana-espada-de-prata-lunar` — **Terceiro Arco de Prata** (Diana P) · fonte: `lol-ddragon/16.24.1/Diana#P`
+- `RUN-HAB-diana-golpe-crescente` — **Foice de Brilho Torto** (Diana Q) · fonte: `lol-ddragon/16.24.1/Diana#Q`
+- `RUN-HAB-diana-cascata-livida` — **Rosário de Bolha Fria** (Diana W) · fonte: `lol-ddragon/16.24.1/Diana#W`
+- `RUN-HAB-diana-zenite-lunar` — **Estocada de Risco Branco** (Diana E) · fonte: `lol-ddragon/16.24.1/Diana#E`
+- `RUN-HAB-diana-colapso-minguante` — **Puxada da Maré Pálida** (Diana R) · fonte: `lol-ddragon/16.24.1/Diana#R`
+- `RUN-HAB-dr-mundo-vai-para-onde-quer` — **Bucha de Garrafa Roxa** (Doutor Remendo P) · fonte: `lol-ddragon/16.24.1/DrMundo#P`
+- `RUN-HAB-dr-mundo-serra-infectada` — **Cutelo de Dente Sujo** (Doutor Remendo Q) · fonte: `lol-ddragon/16.24.1/DrMundo#Q`
+- `RUN-HAB-dr-mundo-choquinho-cardiaco` — **Tranco de Peito Aceso** (Doutor Remendo W) · fonte: `lol-ddragon/16.24.1/DrMundo#W`
+- `RUN-HAB-dr-mundo-traumatismo` — **Maletada de Arremesso** (Doutor Remendo E) · fonte: `lol-ddragon/16.24.1/DrMundo#E`
+- `RUN-HAB-dr-mundo-dosagem-maxima` — **Golada de Soro Cheio** (Doutor Remendo R) · fonte: `lol-ddragon/16.24.1/DrMundo#R`
+- `RUN-HAB-draven-league-of-draven` — **Bolsa da Arquibancada** (Draven P) · fonte: `lol-ddragon/16.24.1/Draven#P`
+- `RUN-HAB-draven-revolucao-do-machado` — **Bate e Volta de Machado** (Draven Q) · fonte: `lol-ddragon/16.24.1/Draven#Q`
+- `RUN-HAB-draven-adrenalina` — **Arranco de Palco Quente** (Draven W) · fonte: `lol-ddragon/16.24.1/Draven#W`
+- `RUN-HAB-draven-sai-da-frente` — **Talho de Abrir Convés** (Draven E) · fonte: `lol-ddragon/16.24.1/Draven#E`
+- `RUN-HAB-draven-reta-da-morte` — **Meia-Volta do Ferro** (Draven R) · fonte: `lol-ddragon/16.24.1/Draven#R`
+- `RUN-HAB-ekko-ressonancia-revo-z` — **Tique de Três Batidas** (Ekko P) · fonte: `lol-ddragon/16.24.1/Ekko#P`
+- `RUN-HAB-ekko-giratempo` — **Roda de Puxa-Cabo** (Ekko Q) · fonte: `lol-ddragon/16.24.1/Ekko#Q`
+- `RUN-HAB-ekko-convergencia-paralela` — **Sino de Vapor Preso** (Ekko W) · fonte: `lol-ddragon/16.24.1/Ekko#W`
+- `RUN-HAB-ekko-mergulho-fasico` — **Pulo de Faísca Curta** (Ekko E) · fonte: `lol-ddragon/16.24.1/Ekko#E`
+- `RUN-HAB-ekko-cronoquebra` — **Cabo de Volta ao Cais** (Ekko R) · fonte: `lol-ddragon/16.24.1/Ekko#R`
+- `RUN-HAB-elise-aranha-rainha` — **Ninhada de Porão** (Elise P) · fonte: `lol-ddragon/16.24.1/Elise#P`
+- `RUN-HAB-elise-neurotoxina-mordida-venenosa` — **Peçonha de Duas Faces** (Elise Q) · fonte: `lol-ddragon/16.24.1/Elise#Q`
+- `RUN-HAB-elise-cria-volatil-frenesi-aracnideo` — **Ova Ardente / Estouro de Quitina** (Elise W) · fonte: `lol-ddragon/16.24.1/Elise#W`
+- `RUN-HAB-elise-casulo-rapel` — **Fio de Prender / Ganchorra de Seda** (Elise E) · fonte: `lol-ddragon/16.24.1/Elise#E`
+- `RUN-HAB-elise-forma-de-aranha` — **Muda de Oito Garras** (Elise R) · fonte: `lol-ddragon/16.24.1/Elise#R`
+- `RUN-HAB-evelynn-sombra-demoniaca` — **Manto de Nevoeiro Frio** (Evelynn P) · fonte: `lol-ddragon/16.24.1/Evelynn#P`
+- `RUN-HAB-evelynn-espinho-de-odio` — **Trilha de Espetos** (Evelynn Q) · fonte: `lol-ddragon/16.24.1/Evelynn#Q`
+- `RUN-HAB-evelynn-fascinacao` — **Isca de Sussurro** (Evelynn W) · fonte: `lol-ddragon/16.24.1/Evelynn#W`
+- `RUN-HAB-evelynn-chicotada` — **Vergalhada de Cabo Fino** (Evelynn E) · fonte: `lol-ddragon/16.24.1/Evelynn#E`
+- `RUN-HAB-evelynn-ultima-caricia` — **Meia-Lua de Despedida** (Evelynn R) · fonte: `lol-ddragon/16.24.1/Evelynn#R`
+- `RUN-HAB-ezreal-feitico-do-poder-crescente` — **Pulso de Latão Quente** (Ezreal P) · fonte: `lol-ddragon/16.24.1/Ezreal#P`
+- `RUN-HAB-ezreal-disparo-mistico` — **Virote de Descarga Seca** (Ezreal Q) · fonte: `lol-ddragon/16.24.1/Ezreal#Q`
+- `RUN-HAB-ezreal-fluxo-essencial` — **Argola de Troco** (Ezreal W) · fonte: `lol-ddragon/16.24.1/Ezreal#W`
+- `RUN-HAB-ezreal-translocacao-arcana` — **Salto de Estalo Azul** (Ezreal E) · fonte: `lol-ddragon/16.24.1/Ezreal#E`
+- `RUN-HAB-ezreal-barragem-incendiaria` — **Onda de Braço Aberto** (Ezreal R) · fonte: `lol-ddragon/16.24.1/Ezreal#R`
+- `RUN-HAB-fiddlesticks-um-espantalho-inofensivo` — **Boneco de Estopa** (Fiddlesticks P) · fonte: `lol-ddragon/16.24.1/Fiddlesticks#P`
+- `RUN-HAB-fiddlesticks-aterrorizar` — **Calafrio de Emboscada** (Fiddlesticks Q) · fonte: `lol-ddragon/16.24.1/Fiddlesticks#Q`
+- `RUN-HAB-fiddlesticks-colheita-farta` — **Fio de Ferrugem Sedenta** (Fiddlesticks W) · fonte: `lol-ddragon/16.24.1/Fiddlesticks#W`
+- `RUN-HAB-fiddlesticks-ceifar` — **Gadanha de Calar Voz** (Fiddlesticks E) · fonte: `lol-ddragon/16.24.1/Fiddlesticks#E`
+- `RUN-HAB-fiddlesticks-tempestade-de-corvos` — **Nuvem de Bico e Lata** (Fiddlesticks R) · fonte: `lol-ddragon/16.24.1/Fiddlesticks#R`
+- `RUN-HAB-fiora-danca-da-duelista` — **Olho de Fresta Aberta** (Fiora P) · fonte: `lol-ddragon/16.24.1/Fiora#P`
+- `RUN-HAB-fiora-estocada` — **Agulhada de Passo Longo** (Fiora Q) · fonte: `lol-ddragon/16.24.1/Fiora#Q`
+- `RUN-HAB-fiora-ripostar` — **Trava de Ferro Seco** (Fiora W) · fonte: `lol-ddragon/16.24.1/Fiora#W`
+- `RUN-HAB-fiora-esgrima` — **Dobradinha de Punho** (Fiora E) · fonte: `lol-ddragon/16.24.1/Fiora#E`
+- `RUN-HAB-fiora-desafio-grandioso` — **Roda dos Quatro Cantos** (Fiora R) · fonte: `lol-ddragon/16.24.1/Fiora#R`
+- `RUN-HAB-fizz-lutador-ligeiro` — **Corpo de Enguia Lisa** (Fizz P) · fonte: `lol-ddragon/16.24.1/Fizz#P`
+- `RUN-HAB-fizz-ataque-do-ourico` — **Arpão de Passagem** (Fizz Q) · fonte: `lol-ddragon/16.24.1/Fizz#Q`
+- `RUN-HAB-fizz-tridente-da-pedra-do-mar` — **Salmoura nas Farpas** (Fizz W) · fonte: `lol-ddragon/16.24.1/Fizz#W`
+- `RUN-HAB-fizz-brincalhao-trapaceiro` — **Pirueta de Vareta** (Fizz E) · fonte: `lol-ddragon/16.24.1/Fizz#E`
+- `RUN-HAB-fizz-lancar-isca` — **Chamariz de Tubarão** (Fizz R) · fonte: `lol-ddragon/16.24.1/Fizz#R`
+- `RUN-HAB-galio-esmagada-colossal` — **Soco de Pedra Branca** (Galio P) · fonte: `lol-ddragon/16.24.1/Galio#P`
+- `RUN-HAB-galio-ventos-de-guerra` — **Tromba de Asa Batida** (Galio Q) · fonte: `lol-ddragon/16.24.1/Galio#Q`
+- `RUN-HAB-galio-escudo-de-durand` — **Muralha de Chamar Briga** (Galio W) · fonte: `lol-ddragon/16.24.1/Galio#W`
+- `RUN-HAB-galio-soco-justiceiro` — **Recuo de Aríete** (Galio E) · fonte: `lol-ddragon/16.24.1/Galio#E`
+- `RUN-HAB-galio-entrada-heroica` — **Queda de Âncora Viva** (Galio R) · fonte: `lol-ddragon/16.24.1/Galio#R`
+- `RUN-HAB-gangplank-julgamento-de-fogo` — **Sabre de Breu Aceso** (Gangplank P) · fonte: `lol-ddragon/16.24.1/Gangplank#P`
+- `RUN-HAB-gangplank-negociarrr` — **Tiro de Pedir Troco** (Gangplank Q) · fonte: `lol-ddragon/16.24.1/Gangplank#Q`
+- `RUN-HAB-gangplank-remover-escorbuto` — **Lima de Quebra-Trava** (Gangplank W) · fonte: `lol-ddragon/16.24.1/Gangplank#W`
+- `RUN-HAB-gangplank-barril-de-polvora` — **Barrica de Pavio Curto** (Gangplank E) · fonte: `lol-ddragon/16.24.1/Gangplank#E`
+- `RUN-HAB-gangplank-barragem-de-canhao` — **Sinalizador de Salva** (Gangplank R) · fonte: `lol-ddragon/16.24.1/Gangplank#R`
+- `RUN-HAB-garen-perseveranca` — **Respiro de Couraça** (Garen P) · fonte: `lol-ddragon/16.24.1/Garen#P`
+- `RUN-HAB-garen-acerto-decisivo` — **Cutelada de Calar Boca** (Garen Q) · fonte: `lol-ddragon/16.24.1/Garen#Q`
+- `RUN-HAB-garen-coragem` — **Casca de Veterano** (Garen W) · fonte: `lol-ddragon/16.24.1/Garen#W`
+- `RUN-HAB-garen-julgamento` — **Peneira de Espadão** (Garen E) · fonte: `lol-ddragon/16.24.1/Garen#E`
+- `RUN-HAB-garen-justica-demaciana` — **Descida do Cutelo Claro** (Garen R) · fonte: `lol-ddragon/16.24.1/Garen#R`
+- `RUN-HAB-gnar-furia-genetica` — **Sangue Subindo ao Topo** (Gnar P) · fonte: `lol-ddragon/16.24.1/Gnar#P`
+- `RUN-HAB-gnar-bumerangue-pedregulho` — **Osso de Ida e Volta / Matacão** (Gnar Q) · fonte: `lol-ddragon/16.24.1/Gnar#Q`
+- `RUN-HAB-gnar-hiperativo-safanao` — **Pique de Três / Tapão de Tronco** (Gnar W) · fonte: `lol-ddragon/16.24.1/Gnar#W`
+- `RUN-HAB-gnar-pirueta-encontrao` — **Quique Leve / Trombada de Rocha** (Gnar E) · fonte: `lol-ddragon/16.24.1/Gnar#E`
+- `RUN-HAB-gnar-gnar` — **Arrasto até a Amurada** (Gnar R) · fonte: `lol-ddragon/16.24.1/Gnar#R`
+- `RUN-HAB-gragas-happy-hour` — **Talagada de Intervalo** (Gragas P) · fonte: `lol-ddragon/16.24.1/Gragas#P`
+- `RUN-HAB-gragas-jogar-o-barril` — **Tonel de Fermentar** (Gragas Q) · fonte: `lol-ddragon/16.24.1/Gragas#Q`
+- `RUN-HAB-gragas-furia-da-bebedeira` — **Gole de Couro Grosso** (Gragas W) · fonte: `lol-ddragon/16.24.1/Gragas#W`
+- `RUN-HAB-gragas-barrigada` — **Pançada de Aríete** (Gragas E) · fonte: `lol-ddragon/16.24.1/Gragas#E`
+- `RUN-HAB-gragas-barril-explosivo` — **Estouro de Adega** (Gragas R) · fonte: `lol-ddragon/16.24.1/Gragas#R`
+- `RUN-HAB-graves-nova-destino` — **Bacamarte de Dois Tiros** (Graves P) · fonte: `lol-ddragon/16.24.1/Graves#P`
+- `RUN-HAB-graves-fim-da-linha` — **Rastilho de Rebote** (Graves Q) · fonte: `lol-ddragon/16.24.1/Graves#Q`
+- `RUN-HAB-graves-cortina-de-fumaca` — **Lata de Piche Úmido** (Graves W) · fonte: `lol-ddragon/16.24.1/Graves#W`
+- `RUN-HAB-graves-saque-rapido` — **Deslize de Municiar** (Graves E) · fonte: `lol-ddragon/16.24.1/Graves#E`
+- `RUN-HAB-graves-efeito-colateral` — **Coice de Demolição** (Graves R) · fonte: `lol-ddragon/16.24.1/Graves#R`
+- `RUN-HAB-gwen-mil-retalhos` — **Pesponto de Puxar Fôlego** (Gwen P) · fonte: `lol-ddragon/16.24.1/Gwen#P`
+- `RUN-HAB-gwen-corte-e-recorte` — **Tesourada de Miolo** (Gwen Q) · fonte: `lol-ddragon/16.24.1/Gwen#Q`
+- `RUN-HAB-gwen-nevoa-sagrada` — **Redoma de Linha Fina** (Gwen W) · fonte: `lol-ddragon/16.24.1/Gwen#W`
+- `RUN-HAB-gwen-avanco-afiado` — **Corrida de Carretel** (Gwen E) · fonte: `lol-ddragon/16.24.1/Gwen#E`
+- `RUN-HAB-gwen-ponto-cruz` — **Saraivada de Agulhas** (Gwen R) · fonte: `lol-ddragon/16.24.1/Gwen#R`
+- `RUN-HAB-hecarim-caminho-da-guerra` — **Embalo de Casco Frio** (Hecarim P) · fonte: `lol-ddragon/16.24.1/Hecarim#P`
+- `RUN-HAB-hecarim-enfurecido` — **Alabarda de Roda Curta** (Hecarim Q) · fonte: `lol-ddragon/16.24.1/Hecarim#Q`
+- `RUN-HAB-hecarim-espirito-do-pavor` — **Aro de Bafo Verde** (Hecarim W) · fonte: `lol-ddragon/16.24.1/Hecarim#W`
+- `RUN-HAB-hecarim-ataque-devastador` — **Galope de Rachar Linha** (Hecarim E) · fonte: `lol-ddragon/16.24.1/Hecarim#E`
+- `RUN-HAB-hecarim-massacre-das-sombras` — **Estouro de Cavalaria Pálida** (Hecarim R) · fonte: `lol-ddragon/16.24.1/Hecarim#R`
+- `RUN-HAB-heimerdinger-afinidade-hextec` — **Passo de Oficina Firme** (Heimerdinger P) · fonte: `lol-ddragon/16.24.1/Heimerdinger#P`
+- `RUN-HAB-heimerdinger-torre-evolutiva-h-28g` — **Tripé de Latão Vigia** (Heimerdinger Q) · fonte: `lol-ddragon/16.24.1/Heimerdinger#Q`
+- `RUN-HAB-heimerdinger-micro-misseis-hextec` — **Leque de Foguetes Miúdos** (Heimerdinger W) · fonte: `lol-ddragon/16.24.1/Heimerdinger#W`
+- `RUN-HAB-heimerdinger-granada-de-tempestade-de-eletrons-c` — **Bola de Cobre Estalante** (Heimerdinger E) · fonte: `lol-ddragon/16.24.1/Heimerdinger#E`
+- `RUN-HAB-heimerdinger-melhoria` — **Chave de Alta Pressão** (Heimerdinger R) · fonte: `lol-ddragon/16.24.1/Heimerdinger#R`
+- `RUN-HAB-hwei-assinatura-do-visionario` — **Carimbo de Tinta Viva** (Hwei P) · fonte: `lol-ddragon/16.24.1/Hwei#P`
+- `RUN-HAB-hwei-tema-desastre` — **Prancha de Brasa e Rachadura** (Hwei Q) · fonte: `lol-ddragon/16.24.1/Hwei#Q`
+- `RUN-HAB-hwei-tema-serenidade` — **Prancha de Água Calma** (Hwei W) · fonte: `lol-ddragon/16.24.1/Hwei#W`
+- `RUN-HAB-hwei-tema-tormento` — **Prancha de Anil Pesado** (Hwei E) · fonte: `lol-ddragon/16.24.1/Hwei#E`
+- `RUN-HAB-hwei-desespero-vertiginoso` — **Borrão de Óleo Espiral** (Hwei R) · fonte: `lol-ddragon/16.24.1/Hwei#R`
+- `RUN-HAB-illaoi-profetisa-de-um-deus-anciao` — **Braços da Maré Alta** (Illaoi P) · fonte: `lol-ddragon/16.24.1/Illaoi#P`
+- `RUN-HAB-illaoi-golpe-de-tentaculo` — **Chicotada do Ídolo** (Illaoi Q) · fonte: `lol-ddragon/16.24.1/Illaoi#Q`
+- `RUN-HAB-illaoi-licao-dura` — **Batida de Chamar os Braços** (Illaoi W) · fonte: `lol-ddragon/16.24.1/Illaoi#W`
+- `RUN-HAB-illaoi-teste-de-espirito` — **Laço de Arrancar o Eco** (Illaoi E) · fonte: `lol-ddragon/16.24.1/Illaoi#E`
+- `RUN-HAB-illaoi-salto-de-fe` — **Tombamento da Correnteza** (Illaoi R) · fonte: `lol-ddragon/16.24.1/Illaoi#R`
+- `RUN-HAB-irelia-fervor-ioniano` — **Enxame de Pontas Prateadas** (Irelia P) · fonte: `lol-ddragon/16.24.1/Irelia#P`
+- `RUN-HAB-irelia-surto-da-lamina` — **Voo de Ferro em Cadeia** (Irelia Q) · fonte: `lol-ddragon/16.24.1/Irelia#Q`
+- `RUN-HAB-irelia-danca-desafiadora` — **Véu de Lâminas Retesadas** (Irelia W) · fonte: `lol-ddragon/16.24.1/Irelia#W`
+- `RUN-HAB-irelia-dueto-impecavel` — **Costura de Dois Pregos** (Irelia E) · fonte: `lol-ddragon/16.24.1/Irelia#E`
+- `RUN-HAB-irelia-lamina-da-vanguarda` — **Cercado de Estacas Finas** (Irelia R) · fonte: `lol-ddragon/16.24.1/Irelia#R`
+- `RUN-HAB-ivern-amigo-da-floresta` — **Trato de Casca e Toca** (Ivern P) · fonte: `lol-ddragon/16.24.1/Ivern#P`
+- `RUN-HAB-ivern-encantador-de-raizes` — **Cipó de Puxar Companheiro** (Ivern Q) · fonte: `lol-ddragon/16.24.1/Ivern#Q`
+- `RUN-HAB-ivern-formacao-de-arbustos` — **Moita de Folha Cortante** (Ivern W) · fonte: `lol-ddragon/16.24.1/Ivern#W`
 - `RUN-HAB-ivern-semente-engatilhada` — **Semente Engatilhada (Ivern E)** (Ivern E) · fonte: `lol-ddragon/16.24.1/Ivern#E`
 - `RUN-HAB-ivern-margarida` — **Margarida! (Ivern R)** (Ivern R) · fonte: `lol-ddragon/16.24.1/Ivern#R`
 - `RUN-HAB-janna-brisa-de-impulso` — **Brisa de Impulso (Janna P)** (Janna P) · fonte: `lol-ddragon/16.24.1/Janna#P`
-- `RUN-HAB-janna-ventania-uivante` — **Ventania Uivante (Janna Q)** (Janna Q) · fonte: `lol-ddragon/16.24.1/Janna#Q`
-- `RUN-HAB-janna-zefiro` — **Zéfiro (Janna W)** (Janna W) · fonte: `lol-ddragon/16.24.1/Janna#W`
-- `RUN-HAB-janna-olho-da-tempestade` — **Olho da Tempestade (Janna E)** (Janna E) · fonte: `lol-ddragon/16.24.1/Janna#E`
+- `RUN-HAB-janna-ventania-uivante` — **Assobio de Beco Estreito (Janna Q)** (Janna Q) · fonte: `lol-ddragon/16.24.1/Janna#Q`
+- `RUN-HAB-janna-zefiro` — **Botas de Alísio (Janna W)** (Janna W) · fonte: `lol-ddragon/16.24.1/Janna#W`
+- `RUN-HAB-janna-olho-da-tempestade` — **Bonança de Vão de Vela (Janna E)** (Janna E) · fonte: `lol-ddragon/16.24.1/Janna#E`
 - `RUN-HAB-janna-moncao` — **Monção (Janna R)** (Janna R) · fonte: `lol-ddragon/16.24.1/Janna#R`
-- `RUN-HAB-jarvan-iv-cadencia-marcial` — **Cadência Marcial (Jarvan IV P)** (Jarvan IV P) · fonte: `lol-ddragon/16.24.1/JarvanIV#P`
-- `RUN-HAB-jarvan-iv-ataque-do-dragao` — **Ataque do Dragão (Jarvan IV Q)** (Jarvan IV Q) · fonte: `lol-ddragon/16.24.1/JarvanIV#Q`
-- `RUN-HAB-jarvan-iv-egide-de-ouro` — **Égide de Ouro (Jarvan IV W)** (Jarvan IV W) · fonte: `lol-ddragon/16.24.1/JarvanIV#W`
-- `RUN-HAB-jarvan-iv-estandarte-demaciano` — **Estandarte Demaciano (Jarvan IV E)** (Jarvan IV E) · fonte: `lol-ddragon/16.24.1/JarvanIV#E`
-- `RUN-HAB-jarvan-iv-cataclisma` — **Cataclisma (Jarvan IV R)** (Jarvan IV R) · fonte: `lol-ddragon/16.24.1/JarvanIV#R`
+- `RUN-HAB-jarvan-iv-cadencia-marcial` — **Cadência Marcial (Domício Barreto P)** (Domício Barreto P) · fonte: `lol-ddragon/16.24.1/JarvanIV#P`
+- `RUN-HAB-jarvan-iv-ataque-do-dragao` — **Ataque do Dragão (Domício Barreto Q)** (Domício Barreto Q) · fonte: `lol-ddragon/16.24.1/JarvanIV#Q`
+- `RUN-HAB-jarvan-iv-egide-de-ouro` — **Bandeira de Chapa Limpa (Domício Barreto W)** (Domício Barreto W) · fonte: `lol-ddragon/16.24.1/JarvanIV#W`
+- `RUN-HAB-jarvan-iv-estandarte-demaciano` — **Estandarte Demaciano (Domício Barreto E)** (Domício Barreto E) · fonte: `lol-ddragon/16.24.1/JarvanIV#E`
+- `RUN-HAB-jarvan-iv-cataclisma` — **Cataclisma (Domício Barreto R)** (Domício Barreto R) · fonte: `lol-ddragon/16.24.1/JarvanIV#R`
 - `RUN-HAB-jax-investida-implacavel` — **Investida Implacável (Jax P)** (Jax P) · fonte: `lol-ddragon/16.24.1/Jax#P`
 - `RUN-HAB-jax-salto-atacante` — **Salto Atacante (Jax Q)** (Jax Q) · fonte: `lol-ddragon/16.24.1/Jax#Q`
 - `RUN-HAB-jax-energizar` — **Energizar (Jax W)** (Jax W) · fonte: `lol-ddragon/16.24.1/Jax#W`
 - `RUN-HAB-jax-contra-ataque` — **Contra-Ataque (Jax E)** (Jax E) · fonte: `lol-ddragon/16.24.1/Jax#E`
 - `RUN-HAB-jax-grao-mestre-de-armas` — **Grão-Mestre de Armas (Jax R)** (Jax R) · fonte: `lol-ddragon/16.24.1/Jax#R`
 - `RUN-HAB-jayce-capacitor-hextec` — **Capacitor Hextec (Jayce P)** (Jayce P) · fonte: `lol-ddragon/16.24.1/Jayce#P`
-- `RUN-HAB-jayce-aos-ceus-disparo-chocante` — **Aos Céus! / Disparo Chocante (Jayce Q)** (Jayce Q) · fonte: `lol-ddragon/16.24.1/Jayce#Q`
+- `RUN-HAB-jayce-aos-ceus-disparo-chocante` — **Aos Céus! / Arco de Garfo Duplo (Jayce Q)** (Jayce Q) · fonte: `lol-ddragon/16.24.1/Jayce#Q`
 - `RUN-HAB-jayce-campo-eletrico-hipercarga` — **Campo Elétrico / Hipercarga (Jayce W)** (Jayce W) · fonte: `lol-ddragon/16.24.1/Jayce#W`
 - `RUN-HAB-jayce-golpe-trovejante-portao-acelerador` — **Golpe Trovejante / Portão Acelerador (Jayce E)** (Jayce E) · fonte: `lol-ddragon/16.24.1/Jayce#E`
 - `RUN-HAB-jayce-canhao-de-mercurio-martelo-de-mercurio` — **Canhão de Mercúrio / Martelo de Mercúrio (Jayce R)** (Jayce R) · fonte: `lol-ddragon/16.24.1/Jayce#R`
@@ -1640,21 +1640,21 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-jhin-florescer-mortal` — **Florescer Mortal (Jhin W)** (Jhin W) · fonte: `lol-ddragon/16.24.1/Jhin#W`
 - `RUN-HAB-jhin-audiencia-cativa` — **Audiência Cativa (Jhin E)** (Jhin E) · fonte: `lol-ddragon/16.24.1/Jhin#E`
 - `RUN-HAB-jhin-aclamacao` — **Aclamação (Jhin R)** (Jhin R) · fonte: `lol-ddragon/16.24.1/Jhin#R`
-- `RUN-HAB-jinx-anime-se` — **Anime-se! (Jinx P)** (Jinx P) · fonte: `lol-ddragon/16.24.1/Jinx#P`
+- `RUN-HAB-jinx-anime-se` — **Rojão de Boca de Cação (Jinx P)** (Jinx P) · fonte: `lol-ddragon/16.24.1/Jinx#P`
 - `RUN-HAB-jinx-trocando` — **Trocando! (Jinx Q)** (Jinx Q) · fonte: `lol-ddragon/16.24.1/Jinx#Q`
 - `RUN-HAB-jinx-zap` — **Zap! (Jinx W)** (Jinx W) · fonte: `lol-ddragon/16.24.1/Jinx#W`
-- `RUN-HAB-jinx-mordidinha-flamejante` — **Mordidinha Flamejante! (Jinx E)** (Jinx E) · fonte: `lol-ddragon/16.24.1/Jinx#E`
+- `RUN-HAB-jinx-mordidinha-flamejante` — **Caranguejos de Faísca! (Jinx E)** (Jinx E) · fonte: `lol-ddragon/16.24.1/Jinx#E`
 - `RUN-HAB-jinx-super-mega-missil-da-morte` — **Super Mega Míssil da Morte! (Jinx R)** (Jinx R) · fonte: `lol-ddragon/16.24.1/Jinx#R`
-- `RUN-HAB-ksante-instinto-valente` — **Instinto Valente (K'Sante P)** (K'Sante P) · fonte: `lol-ddragon/16.24.1/KSante#P`
-- `RUN-HAB-ksante-golpes-de-ntofo` — **Golpes de Ntofo (K'Sante Q)** (K'Sante Q) · fonte: `lol-ddragon/16.24.1/KSante#Q`
-- `RUN-HAB-ksante-criador-de-caminhos` — **Criador de Caminhos (K'Sante W)** (K'Sante W) · fonte: `lol-ddragon/16.24.1/KSante#W`
-- `RUN-HAB-ksante-passo-forte` — **Passo Forte (K'Sante E)** (K'Sante E) · fonte: `lol-ddragon/16.24.1/KSante#E`
-- `RUN-HAB-ksante-forma-irrestrita` — **Forma Irrestrita (K'Sante R)** (K'Sante R) · fonte: `lol-ddragon/16.24.1/KSante#R`
-- `RUN-HAB-kaisa-segunda-pele` — **Segunda Pele (Kai'Sa P)** (Kai'Sa P) · fonte: `lol-ddragon/16.24.1/Kaisa#P`
-- `RUN-HAB-kaisa-chuva-icathiana` — **Chuva Icathiana (Kai'Sa Q)** (Kai'Sa Q) · fonte: `lol-ddragon/16.24.1/Kaisa#Q`
-- `RUN-HAB-kaisa-exploradora-do-vazio` — **Exploradora do Vazio (Kai'Sa W)** (Kai'Sa W) · fonte: `lol-ddragon/16.24.1/Kaisa#W`
-- `RUN-HAB-kaisa-sobrecarga` — **Sobrecarga (Kai'Sa E)** (Kai'Sa E) · fonte: `lol-ddragon/16.24.1/Kaisa#E`
-- `RUN-HAB-kaisa-instinto-assassino` — **Instinto Assassino (Kai'Sa R)** (Kai'Sa R) · fonte: `lol-ddragon/16.24.1/Kaisa#R`
+- `RUN-HAB-ksante-instinto-valente` — **Instinto Valente (Tarek Mansur P)** (Tarek Mansur P) · fonte: `lol-ddragon/16.24.1/KSante#P`
+- `RUN-HAB-ksante-golpes-de-ntofo` — **Golpes de Ntofo (Tarek Mansur Q)** (Tarek Mansur Q) · fonte: `lol-ddragon/16.24.1/KSante#Q`
+- `RUN-HAB-ksante-criador-de-caminhos` — **Criador de Caminhos (Tarek Mansur W)** (Tarek Mansur W) · fonte: `lol-ddragon/16.24.1/KSante#W`
+- `RUN-HAB-ksante-passo-forte` — **Passo Forte (Tarek Mansur E)** (Tarek Mansur E) · fonte: `lol-ddragon/16.24.1/KSante#E`
+- `RUN-HAB-ksante-forma-irrestrita` — **Forma Irrestrita (Tarek Mansur R)** (Tarek Mansur R) · fonte: `lol-ddragon/16.24.1/KSante#R`
+- `RUN-HAB-kaisa-segunda-pele` — **Segunda Pele (Najla Dantas P)** (Najla Dantas P) · fonte: `lol-ddragon/16.24.1/Kaisa#P`
+- `RUN-HAB-kaisa-chuva-icathiana` — **Chuva Icathiana (Najla Dantas Q)** (Najla Dantas Q) · fonte: `lol-ddragon/16.24.1/Kaisa#Q`
+- `RUN-HAB-kaisa-exploradora-do-vazio` — **Agulha de Fenda Rasteira (Najla Dantas W)** (Najla Dantas W) · fonte: `lol-ddragon/16.24.1/Kaisa#W`
+- `RUN-HAB-kaisa-sobrecarga` — **Sobrecarga (Najla Dantas E)** (Najla Dantas E) · fonte: `lol-ddragon/16.24.1/Kaisa#E`
+- `RUN-HAB-kaisa-instinto-assassino` — **Instinto Assassino (Najla Dantas R)** (Najla Dantas R) · fonte: `lol-ddragon/16.24.1/Kaisa#R`
 - `RUN-HAB-kalista-aprumo-marcial` — **Aprumo Marcial (Kalista P)** (Kalista P) · fonte: `lol-ddragon/16.24.1/Kalista#P`
 - `RUN-HAB-kalista-perfurar` — **Perfurar (Kalista Q)** (Kalista Q) · fonte: `lol-ddragon/16.24.1/Kalista#Q`
 - `RUN-HAB-kalista-vigia` — **Vigia (Kalista W)** (Kalista W) · fonte: `lol-ddragon/16.24.1/Kalista#W`
@@ -1679,13 +1679,13 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-katarina-lamina-saltitante` — **Lâmina Saltitante (Katarina Q)** (Katarina Q) · fonte: `lol-ddragon/16.24.1/Katarina#Q`
 - `RUN-HAB-katarina-preparacao` — **Preparação (Katarina W)** (Katarina W) · fonte: `lol-ddragon/16.24.1/Katarina#W`
 - `RUN-HAB-katarina-shunpo` — **Shunpo (Katarina E)** (Katarina E) · fonte: `lol-ddragon/16.24.1/Katarina#E`
-- `RUN-HAB-katarina-lotus-da-morte` — **Lótus da Morte (Katarina R)** (Katarina R) · fonte: `lol-ddragon/16.24.1/Katarina#R`
+- `RUN-HAB-katarina-lotus-da-morte` — **Chuva de Navalha Cega (Katarina R)** (Katarina R) · fonte: `lol-ddragon/16.24.1/Katarina#R`
 - `RUN-HAB-kayle-ascensao-divina` — **Ascensão Divina (Kayle P)** (Kayle P) · fonte: `lol-ddragon/16.24.1/Kayle#P`
 - `RUN-HAB-kayle-explosao-radiante` — **Explosão Radiante (Kayle Q)** (Kayle Q) · fonte: `lol-ddragon/16.24.1/Kayle#Q`
-- `RUN-HAB-kayle-bencao-celestial` — **Bênção Celestial (Kayle W)** (Kayle W) · fonte: `lol-ddragon/16.24.1/Kayle#W`
+- `RUN-HAB-kayle-bencao-celestial` — **Duas Penas de Sol (Kayle W)** (Kayle W) · fonte: `lol-ddragon/16.24.1/Kayle#W`
 - `RUN-HAB-kayle-lamina-de-fogo-estelar` — **Lâmina de Fogo Estelar (Kayle E)** (Kayle E) · fonte: `lol-ddragon/16.24.1/Kayle#E`
-- `RUN-HAB-kayle-sentenca-divina` — **Sentença Divina (Kayle R)** (Kayle R) · fonte: `lol-ddragon/16.24.1/Kayle#R`
-- `RUN-HAB-kayn-a-foice-darkin` — **A Foice Darkin (Kayn P)** (Kayn P) · fonte: `lol-ddragon/16.24.1/Kayn#P`
+- `RUN-HAB-kayle-sentenca-divina` — **Cúpula de Fogo Branco (Kayle R)** (Kayle R) · fonte: `lol-ddragon/16.24.1/Kayle#R`
+- `RUN-HAB-kayn-a-foice-darkin` — **Ceifador do Cabo Febril (Kayn P)** (Kayn P) · fonte: `lol-ddragon/16.24.1/Kayn#P`
 - `RUN-HAB-kayn-corte-ceifador` — **Corte Ceifador (Kayn Q)** (Kayn Q) · fonte: `lol-ddragon/16.24.1/Kayn#Q`
 - `RUN-HAB-kayn-alcance-da-lamina` — **Alcance da Lâmina (Kayn W)** (Kayn W) · fonte: `lol-ddragon/16.24.1/Kayn#W`
 - `RUN-HAB-kayn-passo-das-sombras` — **Passo das Sombras (Kayn E)** (Kayn E) · fonte: `lol-ddragon/16.24.1/Kayn#E`
@@ -1693,42 +1693,42 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-kennen-marca-da-tormenta` — **Marca da Tormenta (Kennen P)** (Kennen P) · fonte: `lol-ddragon/16.24.1/Kennen#P`
 - `RUN-HAB-kennen-shuriken-trovejante` — **Shuriken Trovejante (Kennen Q)** (Kennen Q) · fonte: `lol-ddragon/16.24.1/Kennen#Q`
 - `RUN-HAB-kennen-surto-eletrico` — **Surto Elétrico (Kennen W)** (Kennen W) · fonte: `lol-ddragon/16.24.1/Kennen#W`
-- `RUN-HAB-kennen-investida-relampago` — **Investida Relâmpago (Kennen E)** (Kennen E) · fonte: `lol-ddragon/16.24.1/Kennen#E`
+- `RUN-HAB-kennen-investida-relampago` — **Rabada de Enguia-Branca (Kennen E)** (Kennen E) · fonte: `lol-ddragon/16.24.1/Kennen#E`
 - `RUN-HAB-kennen-turbilhao-cortante` — **Turbilhão Cortante (Kennen R)** (Kennen R) · fonte: `lol-ddragon/16.24.1/Kennen#R`
-- `RUN-HAB-khazix-ameaca-invisivel` — **Ameaça Invisível (Kha'Zix P)** (Kha'Zix P) · fonte: `lol-ddragon/16.24.1/Khazix#P`
-- `RUN-HAB-khazix-sabor-de-medo` — **Sabor de Medo (Kha'Zix Q)** (Kha'Zix Q) · fonte: `lol-ddragon/16.24.1/Khazix#Q`
-- `RUN-HAB-khazix-espinho-do-vazio` — **Farpa de Olhar Torto (Kha'Zix W)** (Kha'Zix W) · fonte: `lol-ddragon/16.24.1/Khazix#W`
-- `RUN-HAB-khazix-pulo` — **Pulo (Kha'Zix E)** (Kha'Zix E) · fonte: `lol-ddragon/16.24.1/Khazix#E`
-- `RUN-HAB-khazix-massacre-do-vazio` — **Massacre do Vazio (Kha'Zix R)** (Kha'Zix R) · fonte: `lol-ddragon/16.24.1/Khazix#R`
+- `RUN-HAB-khazix-ameaca-invisivel` — **Ameaça Invisível (Raspal das Fendas P)** (Raspal das Fendas P) · fonte: `lol-ddragon/16.24.1/Khazix#P`
+- `RUN-HAB-khazix-sabor-de-medo` — **Sabor de Medo (Raspal das Fendas Q)** (Raspal das Fendas Q) · fonte: `lol-ddragon/16.24.1/Khazix#Q`
+- `RUN-HAB-khazix-espinho-do-vazio` — **Farpa de Olhar Torto (Raspal das Fendas W)** (Raspal das Fendas W) · fonte: `lol-ddragon/16.24.1/Khazix#W`
+- `RUN-HAB-khazix-pulo` — **Pulo (Raspal das Fendas E)** (Raspal das Fendas E) · fonte: `lol-ddragon/16.24.1/Khazix#E`
+- `RUN-HAB-khazix-massacre-do-vazio` — **Massacre do Vazio (Raspal das Fendas R)** (Raspal das Fendas R) · fonte: `lol-ddragon/16.24.1/Khazix#R`
 - `RUN-HAB-kindred-marca-familiar` — **Marca Familiar (Kindred P)** (Kindred P) · fonte: `lol-ddragon/16.24.1/Kindred#P`
 - `RUN-HAB-kindred-danca-de-flechas` — **Dança de Flechas (Kindred Q)** (Kindred Q) · fonte: `lol-ddragon/16.24.1/Kindred#Q`
 - `RUN-HAB-kindred-frenesi-do-lobo` — **Frenesi do Lobo (Kindred W)** (Kindred W) · fonte: `lol-ddragon/16.24.1/Kindred#W`
 - `RUN-HAB-kindred-pesar-crescente` — **Pesar Crescente (Kindred E)** (Kindred E) · fonte: `lol-ddragon/16.24.1/Kindred#E`
-- `RUN-HAB-kindred-refugio-da-ovelha` — **Refúgio da Ovelha (Kindred R)** (Kindred R) · fonte: `lol-ddragon/16.24.1/Kindred#R`
+- `RUN-HAB-kindred-refugio-da-ovelha` — **Círculo de Sal e Cal (Kindred R)** (Kindred R) · fonte: `lol-ddragon/16.24.1/Kindred#R`
 - `RUN-HAB-kled-skaarl-a-lagarto-covarde` — **Skaarl, a Lagarto Covarde (Kled P)** (Kled P) · fonte: `lol-ddragon/16.24.1/Kled#P`
 - `RUN-HAB-kled-armadilha-na-corda` — **Armadilha na Corda (Kled Q)** (Kled Q) · fonte: `lol-ddragon/16.24.1/Kled#Q`
 - `RUN-HAB-kled-tendencias-violentas` — **Tendências Violentas (Kled W)** (Kled W) · fonte: `lol-ddragon/16.24.1/Kled#W`
 - `RUN-HAB-kled-justar` — **Justar (Kled E)** (Kled E) · fonte: `lol-ddragon/16.24.1/Kled#E`
 - `RUN-HAB-kled-avancaaaaaaar` — **Avançaaaaaaar!!! (Kled R)** (Kled R) · fonte: `lol-ddragon/16.24.1/Kled#R`
-- `RUN-HAB-kogmaw-surpresa-icathiana` — **Surpresa Icathiana (Kog'Maw P)** (Kog'Maw P) · fonte: `lol-ddragon/16.24.1/KogMaw#P`
-- `RUN-HAB-kogmaw-cusparada-caustica` — **Cusparada Cáustica (Kog'Maw Q)** (Kog'Maw Q) · fonte: `lol-ddragon/16.24.1/KogMaw#Q`
-- `RUN-HAB-kogmaw-barragem-bio-arcana` — **Barragem Bio-Arcana (Kog'Maw W)** (Kog'Maw W) · fonte: `lol-ddragon/16.24.1/KogMaw#W`
-- `RUN-HAB-kogmaw-gosma-do-vazio` — **Gosma do Vazio (Kog'Maw E)** (Kog'Maw E) · fonte: `lol-ddragon/16.24.1/KogMaw#E`
-- `RUN-HAB-kogmaw-artilharia-viva` — **Artilharia Viva (Kog'Maw R)** (Kog'Maw R) · fonte: `lol-ddragon/16.24.1/KogMaw#R`
+- `RUN-HAB-kogmaw-surpresa-icathiana` — **Surpresa Icathiana (Papo-Ácido P)** (Papo-Ácido P) · fonte: `lol-ddragon/16.24.1/KogMaw#P`
+- `RUN-HAB-kogmaw-cusparada-caustica` — **Cusparada Cáustica (Papo-Ácido Q)** (Papo-Ácido Q) · fonte: `lol-ddragon/16.24.1/KogMaw#Q`
+- `RUN-HAB-kogmaw-barragem-bio-arcana` — **Barragem Bio-Arcana (Papo-Ácido W)** (Papo-Ácido W) · fonte: `lol-ddragon/16.24.1/KogMaw#W`
+- `RUN-HAB-kogmaw-gosma-do-vazio` — **Gosma do Vazio (Papo-Ácido E)** (Papo-Ácido E) · fonte: `lol-ddragon/16.24.1/KogMaw#E`
+- `RUN-HAB-kogmaw-artilharia-viva` — **Artilharia Viva (Papo-Ácido R)** (Papo-Ácido R) · fonte: `lol-ddragon/16.24.1/KogMaw#R`
 - `RUN-HAB-leblanc-imagem-espelho` — **Imagem-Espelho (LeBlanc P)** (LeBlanc P) · fonte: `lol-ddragon/16.24.1/Leblanc#P`
-- `RUN-HAB-leblanc-sigilo-de-malicia` — **Sigilo de Malícia (LeBlanc Q)** (LeBlanc Q) · fonte: `lol-ddragon/16.24.1/Leblanc#Q`
+- `RUN-HAB-leblanc-sigilo-de-malicia` — **Ferro de Espinho Ardente (LeBlanc Q)** (LeBlanc Q) · fonte: `lol-ddragon/16.24.1/Leblanc#Q`
 - `RUN-HAB-leblanc-distorcao` — **Distorção (LeBlanc W)** (LeBlanc W) · fonte: `lol-ddragon/16.24.1/Leblanc#W`
 - `RUN-HAB-leblanc-correntes-etereas` — **Correntes Etéreas (LeBlanc E)** (LeBlanc E) · fonte: `lol-ddragon/16.24.1/Leblanc#E`
 - `RUN-HAB-leblanc-mimica` — **Mímica (LeBlanc R)** (LeBlanc R) · fonte: `lol-ddragon/16.24.1/Leblanc#R`
-- `RUN-HAB-lee-sin-agitacao` — **Agitação (Lee Sin P)** (Lee Sin P) · fonte: `lol-ddragon/16.24.1/LeeSin#P`
-- `RUN-HAB-lee-sin-onda-sonica-ataque-ressonante` — **Onda Sônica / Ataque Ressonante (Lee Sin Q)** (Lee Sin Q) · fonte: `lol-ddragon/16.24.1/LeeSin#Q`
-- `RUN-HAB-lee-sin-proteger-vontade-de-ferro` — **Proteger / Vontade de Ferro (Lee Sin W)** (Lee Sin W) · fonte: `lol-ddragon/16.24.1/LeeSin#W`
-- `RUN-HAB-lee-sin-tempestade-mutilar` — **Tempestade / Mutilar (Lee Sin E)** (Lee Sin E) · fonte: `lol-ddragon/16.24.1/LeeSin#E`
-- `RUN-HAB-lee-sin-furia-do-dragao` — **Fúria do Dragão (Lee Sin R)** (Lee Sin R) · fonte: `lol-ddragon/16.24.1/LeeSin#R`
+- `RUN-HAB-lee-sin-agitacao` — **Agitação (Kazuo Morita P)** (Kazuo Morita P) · fonte: `lol-ddragon/16.24.1/LeeSin#P`
+- `RUN-HAB-lee-sin-onda-sonica-ataque-ressonante` — **Anel de Assobio / Ataque Ressonante (Kazuo Morita Q)** (Kazuo Morita Q) · fonte: `lol-ddragon/16.24.1/LeeSin#Q`
+- `RUN-HAB-lee-sin-proteger-vontade-de-ferro` — **Proteger / Vontade de Ferro (Kazuo Morita W)** (Kazuo Morita W) · fonte: `lol-ddragon/16.24.1/LeeSin#W`
+- `RUN-HAB-lee-sin-tempestade-mutilar` — **Tempestade / Mutilar (Kazuo Morita E)** (Kazuo Morita E) · fonte: `lol-ddragon/16.24.1/LeeSin#E`
+- `RUN-HAB-lee-sin-furia-do-dragao` — **Roda de Calcanhar Quente (Kazuo Morita R)** (Kazuo Morita R) · fonte: `lol-ddragon/16.24.1/LeeSin#R`
 - `RUN-HAB-leona-luz-do-sol` — **Luz do Sol (Leona P)** (Leona P) · fonte: `lol-ddragon/16.24.1/Leona#P`
 - `RUN-HAB-leona-protecao-da-aurora` — **Proteção da Aurora (Leona Q)** (Leona Q) · fonte: `lol-ddragon/16.24.1/Leona#Q`
 - `RUN-HAB-leona-eclipse` — **Eclipse (Leona W)** (Leona W) · fonte: `lol-ddragon/16.24.1/Leona#W`
-- `RUN-HAB-leona-lamina-zenite` — **Lâmina Zênite (Leona E)** (Leona E) · fonte: `lol-ddragon/16.24.1/Leona#E`
+- `RUN-HAB-leona-lamina-zenite` — **Pique de Sol Alto (Leona E)** (Leona E) · fonte: `lol-ddragon/16.24.1/Leona#E`
 - `RUN-HAB-leona-labareda-solar` — **Labareda Solar (Leona R)** (Leona R) · fonte: `lol-ddragon/16.24.1/Leona#R`
 - `RUN-HAB-lillia-ramo-onirico` — **Ramo Onírico (Lillia P)** (Lillia P) · fonte: `lol-ddragon/16.24.1/Lillia#P`
 - `RUN-HAB-lillia-golpes-florescentes` — **Golpes Florescentes (Lillia Q)** (Lillia Q) · fonte: `lol-ddragon/16.24.1/Lillia#Q`
@@ -1736,7 +1736,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-lillia-semente-espiral` — **Semente Espiral (Lillia E)** (Lillia E) · fonte: `lol-ddragon/16.24.1/Lillia#E`
 - `RUN-HAB-lillia-cadencia-de-ninar` — **Cadência de Ninar (Lillia R)** (Lillia R) · fonte: `lol-ddragon/16.24.1/Lillia#R`
 - `RUN-HAB-lissandra-submissao-glacinata` — **Submissão Glacinata (Lissandra P)** (Lissandra P) · fonte: `lol-ddragon/16.24.1/Lissandra#P`
-- `RUN-HAB-lissandra-estilhaco-de-gelo` — **Estilhaço de Gelo (Lissandra Q)** (Lissandra Q) · fonte: `lol-ddragon/16.24.1/Lissandra#Q`
+- `RUN-HAB-lissandra-estilhaco-de-gelo` — **Saraivada de Vidro Branco (Lissandra Q)** (Lissandra Q) · fonte: `lol-ddragon/16.24.1/Lissandra#Q`
 - `RUN-HAB-lissandra-circulo-artico` — **Círculo Ártico (Lissandra W)** (Lissandra W) · fonte: `lol-ddragon/16.24.1/Lissandra#W`
 - `RUN-HAB-lissandra-caminho-glacial` — **Caminho Glacial (Lissandra E)** (Lissandra E) · fonte: `lol-ddragon/16.24.1/Lissandra#E`
 - `RUN-HAB-lissandra-tumulo-congelado` — **Túmulo Congelado (Lissandra R)** (Lissandra R) · fonte: `lol-ddragon/16.24.1/Lissandra#R`
@@ -1748,38 +1748,38 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-lucian-disparo-iluminado` — **Disparo Iluminado (Lucian P)** (Lucian P) · fonte: `lol-ddragon/16.24.1/Lucian#P`
 - `RUN-HAB-lucian-luz-perfurante` — **Luz Perfurante (Lucian Q)** (Lucian Q) · fonte: `lol-ddragon/16.24.1/Lucian#Q`
 - `RUN-HAB-lucian-chama-ardente` — **Chama Ardente (Lucian W)** (Lucian W) · fonte: `lol-ddragon/16.24.1/Lucian#W`
-- `RUN-HAB-lucian-perseguicao-implacavel` — **Perseguição Implacável (Lucian E)** (Lucian E) · fonte: `lol-ddragon/16.24.1/Lucian#E`
+- `RUN-HAB-lucian-perseguicao-implacavel` — **Batida-de-Encalço (Lucian E)** (Lucian E) · fonte: `lol-ddragon/16.24.1/Lucian#E`
 - `RUN-HAB-lucian-o-expurgo` — **O Expurgo (Lucian R)** (Lucian R) · fonte: `lol-ddragon/16.24.1/Lucian#R`
 - `RUN-HAB-lulu-pix-o-silfo-companheiro` — **Pix, o Silfo Companheiro (Lulu P)** (Lulu P) · fonte: `lol-ddragon/16.24.1/Lulu#P`
 - `RUN-HAB-lulu-lanca-purpurina` — **Lança-Purpurina (Lulu Q)** (Lulu Q) · fonte: `lol-ddragon/16.24.1/Lulu#Q`
 - `RUN-HAB-lulu-caprichos` — **Caprichos (Lulu W)** (Lulu W) · fonte: `lol-ddragon/16.24.1/Lulu#W`
-- `RUN-HAB-lulu-socorro-pix` — **Socorro, Pix! (Lulu E)** (Lulu E) · fonte: `lol-ddragon/16.24.1/Lulu#E`
+- `RUN-HAB-lulu-socorro-pix` — **Socorro, Pirilampo-de-Pirueta (Lulu E)** (Lulu E) · fonte: `lol-ddragon/16.24.1/Lulu#E`
 - `RUN-HAB-lulu-crescimento-virente` — **Crescimento Virente (Lulu R)** (Lulu R) · fonte: `lol-ddragon/16.24.1/Lulu#R`
 - `RUN-HAB-lux-iluminacao` — **Iluminação (Lux P)** (Lux P) · fonte: `lol-ddragon/16.24.1/Lux#P`
 - `RUN-HAB-lux-ligacao-da-luz` — **Ligação da Luz (Lux Q)** (Lux Q) · fonte: `lol-ddragon/16.24.1/Lux#Q`
-- `RUN-HAB-lux-barreira-prismatica` — **Barreira Prismática (Lux W)** (Lux W) · fonte: `lol-ddragon/16.24.1/Lux#W`
+- `RUN-HAB-lux-barreira-prismatica` — **Escotilha de Sol Firme (Lux W)** (Lux W) · fonte: `lol-ddragon/16.24.1/Lux#W`
 - `RUN-HAB-lux-singularidade-lucente` — **Singularidade Lucente (Lux E)** (Lux E) · fonte: `lol-ddragon/16.24.1/Lux#E`
 - `RUN-HAB-lux-centelha-final` — **Centelha Final (Lux R)** (Lux R) · fonte: `lol-ddragon/16.24.1/Lux#R`
 - `RUN-HAB-malphite-escudo-de-granito` — **Escudo de Granito (Malphite P)** (Malphite P) · fonte: `lol-ddragon/16.24.1/Malphite#P`
-- `RUN-HAB-malphite-fragmento-sismico` — **Fragmento Sísmico (Malphite Q)** (Malphite Q) · fonte: `lol-ddragon/16.24.1/Malphite#Q`
+- `RUN-HAB-malphite-fragmento-sismico` — **Desabamento de Laje Crua (Malphite Q)** (Malphite Q) · fonte: `lol-ddragon/16.24.1/Malphite#Q`
 - `RUN-HAB-malphite-trovoada` — **Trovoada (Malphite W)** (Malphite W) · fonte: `lol-ddragon/16.24.1/Malphite#W`
-- `RUN-HAB-malphite-estrondar-terreno` — **Estrondar Terreno (Malphite E)** (Malphite E) · fonte: `lol-ddragon/16.24.1/Malphite#E`
+- `RUN-HAB-malphite-estrondar-terreno` — **Coice de Escarpa (Malphite E)** (Malphite E) · fonte: `lol-ddragon/16.24.1/Malphite#E`
 - `RUN-HAB-malphite-forca-incontrolavel` — **Força Incontrolável (Malphite R)** (Malphite R) · fonte: `lol-ddragon/16.24.1/Malphite#R`
 - `RUN-HAB-malzahar-oscilacao-do-vazio` — **Oscilação do Vazio (Malzahar P)** (Malzahar P) · fonte: `lol-ddragon/16.24.1/Malzahar#P`
 - `RUN-HAB-malzahar-chamado-do-vazio` — **Chamado do Vazio (Malzahar Q)** (Malzahar Q) · fonte: `lol-ddragon/16.24.1/Malzahar#Q`
 - `RUN-HAB-malzahar-enxame-do-vazio` — **Enxame do Vazio (Malzahar W)** (Malzahar W) · fonte: `lol-ddragon/16.24.1/Malzahar#W`
 - `RUN-HAB-malzahar-visoes-maleficas` — **Visões Maléficas (Malzahar E)** (Malzahar E) · fonte: `lol-ddragon/16.24.1/Malzahar#E`
 - `RUN-HAB-malzahar-aperto-infero` — **Aperto Ínfero (Malzahar R)** (Malzahar R) · fonte: `lol-ddragon/16.24.1/Malzahar#R`
-- `RUN-HAB-maokai-seiva-magica` — **Seiva Mágica (Maokai P)** (Maokai P) · fonte: `lol-ddragon/16.24.1/Maokai#P`
+- `RUN-HAB-maokai-seiva-magica` — **Gota de Casca Viva (Maokai P)** (Maokai P) · fonte: `lol-ddragon/16.24.1/Maokai#P`
 - `RUN-HAB-maokai-esmagamento-espinhoso` — **Esmagamento Espinhoso (Maokai Q)** (Maokai Q) · fonte: `lol-ddragon/16.24.1/Maokai#Q`
 - `RUN-HAB-maokai-avanco-retorcido` — **Avanço Retorcido (Maokai W)** (Maokai W) · fonte: `lol-ddragon/16.24.1/Maokai#W`
-- `RUN-HAB-maokai-atirar-mudas` — **Atirar Mudas (Maokai E)** (Maokai E) · fonte: `lol-ddragon/16.24.1/Maokai#E`
+- `RUN-HAB-maokai-atirar-mudas` — **Semente de Briga (Maokai E)** (Maokai E) · fonte: `lol-ddragon/16.24.1/Maokai#E`
 - `RUN-HAB-maokai-garras-da-natureza` — **Garras da Natureza (Maokai R)** (Maokai R) · fonte: `lol-ddragon/16.24.1/Maokai#R`
-- `RUN-HAB-master-yi-ataque-duplo` — **Ataque duplo (Master Yi P)** (Master Yi P) · fonte: `lol-ddragon/16.24.1/MasterYi#P`
-- `RUN-HAB-master-yi-ataque-alpha` — **Ataque Alpha (Master Yi Q)** (Master Yi Q) · fonte: `lol-ddragon/16.24.1/MasterYi#Q`
-- `RUN-HAB-master-yi-meditar` — **Meditar (Master Yi W)** (Master Yi W) · fonte: `lol-ddragon/16.24.1/MasterYi#W`
-- `RUN-HAB-master-yi-estilo-wuju` — **Estilo Wuju (Master Yi E)** (Master Yi E) · fonte: `lol-ddragon/16.24.1/MasterYi#E`
-- `RUN-HAB-master-yi-highlander` — **Highlander (Master Yi R)** (Master Yi R) · fonte: `lol-ddragon/16.24.1/MasterYi#R`
+- `RUN-HAB-master-yi-ataque-duplo` — **Ataque duplo (Tetsuro Kanda P)** (Tetsuro Kanda P) · fonte: `lol-ddragon/16.24.1/MasterYi#P`
+- `RUN-HAB-master-yi-ataque-alpha` — **Ataque Alpha (Tetsuro Kanda Q)** (Tetsuro Kanda Q) · fonte: `lol-ddragon/16.24.1/MasterYi#Q`
+- `RUN-HAB-master-yi-meditar` — **Meditar (Tetsuro Kanda W)** (Tetsuro Kanda W) · fonte: `lol-ddragon/16.24.1/MasterYi#W`
+- `RUN-HAB-master-yi-estilo-wuju` — **Respiro de Aço Liso (Tetsuro Kanda E)** (Tetsuro Kanda E) · fonte: `lol-ddragon/16.24.1/MasterYi#E`
+- `RUN-HAB-master-yi-highlander` — **Highlander (Tetsuro Kanda R)** (Tetsuro Kanda R) · fonte: `lol-ddragon/16.24.1/MasterYi#R`
 - `RUN-HAB-mel-esplendor-calcinante` — **Esplendor Calcinante (Mel P)** (Mel P) · fonte: `lol-ddragon/16.24.1/Mel#P`
 - `RUN-HAB-mel-barragem-radiante` — **Barragem Radiante (Mel Q)** (Mel Q) · fonte: `lol-ddragon/16.24.1/Mel#Q`
 - `RUN-HAB-mel-refutacao` — **Refutação (Mel W)** (Mel W) · fonte: `lol-ddragon/16.24.1/Mel#W`
@@ -1790,11 +1790,11 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-milio-fogueira-aconchegante` — **Fogueira Aconchegante (Milio W)** (Milio W) · fonte: `lol-ddragon/16.24.1/Milio#W`
 - `RUN-HAB-milio-abracos-quentinhos` — **Abraços Quentinhos (Milio E)** (Milio E) · fonte: `lol-ddragon/16.24.1/Milio#E`
 - `RUN-HAB-milio-sopro-de-vida` — **Sopro de Vida (Milio R)** (Milio R) · fonte: `lol-ddragon/16.24.1/Milio#R`
-- `RUN-HAB-miss-fortune-batida-do-amor` — **Batida do Amor (Miss Fortune P)** (Miss Fortune P) · fonte: `lol-ddragon/16.24.1/MissFortune#P`
-- `RUN-HAB-miss-fortune-dois-por-um` — **Dois por Um (Miss Fortune Q)** (Miss Fortune Q) · fonte: `lol-ddragon/16.24.1/MissFortune#Q`
-- `RUN-HAB-miss-fortune-desfilando` — **Desfilando (Miss Fortune W)** (Miss Fortune W) · fonte: `lol-ddragon/16.24.1/MissFortune#W`
-- `RUN-HAB-miss-fortune-chuva-de-disparos` — **Chuva de Disparos (Miss Fortune E)** (Miss Fortune E) · fonte: `lol-ddragon/16.24.1/MissFortune#E`
-- `RUN-HAB-miss-fortune-metendo-bala` — **Metendo Bala (Miss Fortune R)** (Miss Fortune R) · fonte: `lol-ddragon/16.24.1/MissFortune#R`
+- `RUN-HAB-miss-fortune-batida-do-amor` — **Batida do Amor (Brígida Ferraz P)** (Brígida Ferraz P) · fonte: `lol-ddragon/16.24.1/MissFortune#P`
+- `RUN-HAB-miss-fortune-dois-por-um` — **Chumbo em Fila (Brígida Ferraz Q)** (Brígida Ferraz Q) · fonte: `lol-ddragon/16.24.1/MissFortune#Q`
+- `RUN-HAB-miss-fortune-desfilando` — **Desfilando (Brígida Ferraz W)** (Brígida Ferraz W) · fonte: `lol-ddragon/16.24.1/MissFortune#W`
+- `RUN-HAB-miss-fortune-chuva-de-disparos` — **Vassourada de Metralha (Brígida Ferraz E)** (Brígida Ferraz E) · fonte: `lol-ddragon/16.24.1/MissFortune#E`
+- `RUN-HAB-miss-fortune-metendo-bala` — **Metendo Bala (Brígida Ferraz R)** (Brígida Ferraz R) · fonte: `lol-ddragon/16.24.1/MissFortune#R`
 - `RUN-HAB-wukong-pele-de-pedra` — **Pele de Pedra (Wukong P)** (Wukong P) · fonte: `lol-ddragon/16.24.1/MonkeyKing#P`
 - `RUN-HAB-wukong-golpe-destruidor` — **Golpe Destruidor (Wukong Q)** (Wukong Q) · fonte: `lol-ddragon/16.24.1/MonkeyKing#Q`
 - `RUN-HAB-wukong-guerreiro-trapaceiro` — **Guerreiro Trapaceiro (Wukong W)** (Wukong W) · fonte: `lol-ddragon/16.24.1/MonkeyKing#W`
@@ -1803,12 +1803,12 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-mordekaiser-ascensao-das-trevas` — **Ascensão das Trevas (Mordekaiser P)** (Mordekaiser P) · fonte: `lol-ddragon/16.24.1/Mordekaiser#P`
 - `RUN-HAB-mordekaiser-obliterar` — **Obliterar (Mordekaiser Q)** (Mordekaiser Q) · fonte: `lol-ddragon/16.24.1/Mordekaiser#Q`
 - `RUN-HAB-mordekaiser-indestrutivel` — **Indestrutível (Mordekaiser W)** (Mordekaiser W) · fonte: `lol-ddragon/16.24.1/Mordekaiser#W`
-- `RUN-HAB-mordekaiser-aperto-mortal` — **Aperto Mortal (Mordekaiser E)** (Mordekaiser E) · fonte: `lol-ddragon/16.24.1/Mordekaiser#E`
-- `RUN-HAB-mordekaiser-reino-da-morte` — **Reino da Morte (Mordekaiser R)** (Mordekaiser R) · fonte: `lol-ddragon/16.24.1/Mordekaiser#R`
+- `RUN-HAB-mordekaiser-aperto-mortal` — **Garra de Troca Seca (Mordekaiser E)** (Mordekaiser E) · fonte: `lol-ddragon/16.24.1/Mordekaiser#E`
+- `RUN-HAB-mordekaiser-reino-da-morte` — **Roda de Cinza e Ferro (Mordekaiser R)** (Mordekaiser R) · fonte: `lol-ddragon/16.24.1/Mordekaiser#R`
 - `RUN-HAB-morgana-sifao-da-alma` — **Sifão da Alma (Morgana P)** (Morgana P) · fonte: `lol-ddragon/16.24.1/Morgana#P`
-- `RUN-HAB-morgana-ligacao-das-trevas` — **Ligação das Trevas (Morgana Q)** (Morgana Q) · fonte: `lol-ddragon/16.24.1/Morgana#Q`
+- `RUN-HAB-morgana-ligacao-das-trevas` — **Cadeado de Vidro Roxo (Morgana Q)** (Morgana Q) · fonte: `lol-ddragon/16.24.1/Morgana#Q`
 - `RUN-HAB-morgana-sombra-atormentada` — **Sombra Atormentada (Morgana W)** (Morgana W) · fonte: `lol-ddragon/16.24.1/Morgana#W`
-- `RUN-HAB-morgana-escudo-negro` — **Escudo Negro (Morgana E)** (Morgana E) · fonte: `lol-ddragon/16.24.1/Morgana#E`
+- `RUN-HAB-morgana-escudo-negro` — **Redoma de Chumbo Violeta (Morgana E)** (Morgana E) · fonte: `lol-ddragon/16.24.1/Morgana#E`
 - `RUN-HAB-morgana-grilhoes-da-alma` — **Grilhões da Alma (Morgana R)** (Morgana R) · fonte: `lol-ddragon/16.24.1/Morgana#R`
 - `RUN-HAB-naafiri-em-maior-numero` — **Em Maior Número (Naafiri P)** (Naafiri P) · fonte: `lol-ddragon/16.24.1/Naafiri#P`
 - `RUN-HAB-naafiri-adagas-darkin` — **Adagas Darkin (Naafiri Q)** (Naafiri Q) · fonte: `lol-ddragon/16.24.1/Naafiri#Q`
@@ -1819,11 +1819,11 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-nami-prisao-aquatica` — **Prisão Aquática (Nami Q)** (Nami Q) · fonte: `lol-ddragon/16.24.1/Nami#Q`
 - `RUN-HAB-nami-vazante-e-fluxo` — **Vazante e Fluxo (Nami W)** (Nami W) · fonte: `lol-ddragon/16.24.1/Nami#W`
 - `RUN-HAB-nami-bencao-da-conjuradora` — **Bênção da Conjuradora (Nami E)** (Nami E) · fonte: `lol-ddragon/16.24.1/Nami#E`
-- `RUN-HAB-nami-mare-violenta` — **Maré Violenta (Nami R)** (Nami R) · fonte: `lol-ddragon/16.24.1/Nami#R`
+- `RUN-HAB-nami-mare-violenta` — **Rebento de Água Suja (Nami R)** (Nami R) · fonte: `lol-ddragon/16.24.1/Nami#R`
 - `RUN-HAB-nasus-devorador-de-almas` — **Devorador de Almas (Nasus P)** (Nasus P) · fonte: `lol-ddragon/16.24.1/Nasus#P`
-- `RUN-HAB-nasus-ataque-sifao` — **Ataque Sifão (Nasus Q)** (Nasus Q) · fonte: `lol-ddragon/16.24.1/Nasus#Q`
+- `RUN-HAB-nasus-ataque-sifao` — **Lança do Sopro Recolhido (Nasus Q)** (Nasus Q) · fonte: `lol-ddragon/16.24.1/Nasus#Q`
 - `RUN-HAB-nasus-murchar` — **Murchar (Nasus W)** (Nasus W) · fonte: `lol-ddragon/16.24.1/Nasus#W`
-- `RUN-HAB-nasus-fogo-espiritual` — **Fogo Espiritual (Nasus E)** (Nasus E) · fonte: `lol-ddragon/16.24.1/Nasus#E`
+- `RUN-HAB-nasus-fogo-espiritual` — **Brasa de Sal Azul (Nasus E)** (Nasus E) · fonte: `lol-ddragon/16.24.1/Nasus#E`
 - `RUN-HAB-nasus-furia-das-areias` — **Fúria das Areias (Nasus R)** (Nasus R) · fonte: `lol-ddragon/16.24.1/Nasus#R`
 - `RUN-HAB-nautilus-ancora-impactante` — **Âncora Impactante (Nautilus P)** (Nautilus P) · fonte: `lol-ddragon/16.24.1/Nautilus#P`
 - `RUN-HAB-nautilus-lancar-ancora` — **Lançar Âncora (Nautilus Q)** (Nautilus Q) · fonte: `lol-ddragon/16.24.1/Nautilus#Q`
@@ -1840,21 +1840,21 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-nidalee-arapuca-investida` — **Arapuca / Investida (Nidalee W)** (Nidalee W) · fonte: `lol-ddragon/16.24.1/Nidalee#W`
 - `RUN-HAB-nidalee-impeto-selvagem-patada` — **Ímpeto Selvagem / Patada (Nidalee E)** (Nidalee E) · fonte: `lol-ddragon/16.24.1/Nidalee#E`
 - `RUN-HAB-nidalee-aspecto-do-puma` — **Aspecto do Puma (Nidalee R)** (Nidalee R) · fonte: `lol-ddragon/16.24.1/Nidalee#R`
-- `RUN-HAB-nilah-alegria-eterna` — **Alegria Eterna (Nilah P)** (Nilah P) · fonte: `lol-ddragon/16.24.1/Nilah#P`
-- `RUN-HAB-nilah-lamina-sem-forma` — **Lâmina Sem Forma (Nilah Q)** (Nilah Q) · fonte: `lol-ddragon/16.24.1/Nilah#Q`
+- `RUN-HAB-nilah-alegria-eterna` — **Gargalhada de Salmoura (Nilah P)** (Nilah P) · fonte: `lol-ddragon/16.24.1/Nilah#P`
+- `RUN-HAB-nilah-lamina-sem-forma` — **Chicotada de Meia-Quilha (Nilah Q)** (Nilah Q) · fonte: `lol-ddragon/16.24.1/Nilah#Q`
 - `RUN-HAB-nilah-veu-jubiloso` — **Véu Jubiloso (Nilah W)** (Nilah W) · fonte: `lol-ddragon/16.24.1/Nilah#W`
 - `RUN-HAB-nilah-turbilhao` — **Turbilhão (Nilah E)** (Nilah E) · fonte: `lol-ddragon/16.24.1/Nilah#E`
 - `RUN-HAB-nilah-apoteose` — **Apoteose (Nilah R)** (Nilah R) · fonte: `lol-ddragon/16.24.1/Nilah#R`
 - `RUN-HAB-nocturne-laminas-sombrias` — **Lâminas Sombrias (Nocturne P)** (Nocturne P) · fonte: `lol-ddragon/16.24.1/Nocturne#P`
 - `RUN-HAB-nocturne-portador-do-anoitecer` — **Portador do Anoitecer (Nocturne Q)** (Nocturne Q) · fonte: `lol-ddragon/16.24.1/Nocturne#Q`
-- `RUN-HAB-nocturne-protecao-das-trevas` — **Proteção das Trevas (Nocturne W)** (Nocturne W) · fonte: `lol-ddragon/16.24.1/Nocturne#W`
-- `RUN-HAB-nocturne-horror-indescritivel` — **Horror Indescritível (Nocturne E)** (Nocturne E) · fonte: `lol-ddragon/16.24.1/Nocturne#E`
+- `RUN-HAB-nocturne-protecao-das-trevas` — **Capote de Bruma Salgada (Nocturne W)** (Nocturne W) · fonte: `lol-ddragon/16.24.1/Nocturne#W`
+- `RUN-HAB-nocturne-horror-indescritivel` — **Mão de Maré Fria (Nocturne E)** (Nocturne E) · fonte: `lol-ddragon/16.24.1/Nocturne#E`
 - `RUN-HAB-nocturne-paranoia` — **Paranoia (Nocturne R)** (Nocturne R) · fonte: `lol-ddragon/16.24.1/Nocturne#R`
-- `RUN-HAB-nunu-e-willump-chamado-de-freljord` — **Chamado de Freljord (Nunu e Willump P)** (Nunu e Willump P) · fonte: `lol-ddragon/16.24.1/Nunu#P`
-- `RUN-HAB-nunu-e-willump-consumir` — **Consumir (Nunu e Willump Q)** (Nunu e Willump Q) · fonte: `lol-ddragon/16.24.1/Nunu#Q`
-- `RUN-HAB-nunu-e-willump-a-maior-bola-de-neve-de-todas` — **A Maior Bola de Neve de Todas! (Nunu e Willump W)** (Nunu e Willump W) · fonte: `lol-ddragon/16.24.1/Nunu#W`
-- `RUN-HAB-nunu-e-willump-rajada-de-bolas-de-neve` — **Rajada de Bolas de Neve (Nunu e Willump E)** (Nunu e Willump E) · fonte: `lol-ddragon/16.24.1/Nunu#E`
-- `RUN-HAB-nunu-e-willump-zero-absoluto` — **Zero Absoluto (Nunu e Willump R)** (Nunu e Willump R) · fonte: `lol-ddragon/16.24.1/Nunu#R`
+- `RUN-HAB-nunu-e-willump-chamado-de-freljord` — **Chamado de Freljord (Bino e Gurgel P)** (Bino e Gurgel P) · fonte: `lol-ddragon/16.24.1/Nunu#P`
+- `RUN-HAB-nunu-e-willump-consumir` — **Consumir (Bino e Gurgel Q)** (Bino e Gurgel Q) · fonte: `lol-ddragon/16.24.1/Nunu#Q`
+- `RUN-HAB-nunu-e-willump-a-maior-bola-de-neve-de-todas` — **A Maior Bola de Neve de Todas! (Bino e Gurgel W)** (Bino e Gurgel W) · fonte: `lol-ddragon/16.24.1/Nunu#W`
+- `RUN-HAB-nunu-e-willump-rajada-de-bolas-de-neve` — **Rajada de Bolas de Neve (Bino e Gurgel E)** (Bino e Gurgel E) · fonte: `lol-ddragon/16.24.1/Nunu#E`
+- `RUN-HAB-nunu-e-willump-zero-absoluto` — **Zero Absoluto (Bino e Gurgel R)** (Bino e Gurgel R) · fonte: `lol-ddragon/16.24.1/Nunu#R`
 - `RUN-HAB-olaf-furia-berserker` — **Fúria Berserker (Olaf P)** (Olaf P) · fonte: `lol-ddragon/16.24.1/Olaf#P`
 - `RUN-HAB-olaf-ressaca` — **Ressaca (Olaf Q)** (Olaf Q) · fonte: `lol-ddragon/16.24.1/Olaf#Q`
 - `RUN-HAB-olaf-duro-na-queda` — **Duro na Queda (Olaf W)** (Olaf W) · fonte: `lol-ddragon/16.24.1/Olaf#W`
@@ -1867,7 +1867,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-orianna-comando-onda-de-choque` — **Comando: Onda de Choque (Orianna R)** (Orianna R) · fonte: `lol-ddragon/16.24.1/Orianna#R`
 - `RUN-HAB-ornn-forja-viva` — **Forja Viva (Ornn P)** (Ornn P) · fonte: `lol-ddragon/16.24.1/Ornn#P`
 - `RUN-HAB-ornn-ruptura-vulcanica` — **Ruptura Vulcânica (Ornn Q)** (Ornn Q) · fonte: `lol-ddragon/16.24.1/Ornn#Q`
-- `RUN-HAB-ornn-folego-do-fole` — **Fôlego do Fole (Ornn W)** (Ornn W) · fonte: `lol-ddragon/16.24.1/Ornn#W`
+- `RUN-HAB-ornn-folego-do-fole` — **Duas Bufadas de Carvão (Ornn W)** (Ornn W) · fonte: `lol-ddragon/16.24.1/Ornn#W`
 - `RUN-HAB-ornn-investida-calcinante` — **Investida Calcinante (Ornn E)** (Ornn E) · fonte: `lol-ddragon/16.24.1/Ornn#E`
 - `RUN-HAB-ornn-chamado-do-deus-da-forja` — **Chamado do Deus da Forja (Ornn R)** (Ornn R) · fonte: `lol-ddragon/16.24.1/Ornn#R`
 - `RUN-HAB-pantheon-determinacao-mortal` — **Determinação Mortal (Pantheon P)** (Pantheon P) · fonte: `lol-ddragon/16.24.1/Pantheon#P`
@@ -1878,10 +1878,10 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-poppy-embaixadora-de-ferro` — **Embaixadora de Ferro (Poppy P)** (Poppy P) · fonte: `lol-ddragon/16.24.1/Poppy#P`
 - `RUN-HAB-poppy-choque-do-martelo` — **Choque do Martelo (Poppy Q)** (Poppy Q) · fonte: `lol-ddragon/16.24.1/Poppy#Q`
 - `RUN-HAB-poppy-presenca-inabalavel` — **Presença Inabalável (Poppy W)** (Poppy W) · fonte: `lol-ddragon/16.24.1/Poppy#W`
-- `RUN-HAB-poppy-investida-heroica` — **Investida Heroica (Poppy E)** (Poppy E) · fonte: `lol-ddragon/16.24.1/Poppy#E`
-- `RUN-HAB-poppy-veredito-da-guardia` — **Veredito da Guardiã (Poppy R)** (Poppy R) · fonte: `lol-ddragon/16.24.1/Poppy#R`
+- `RUN-HAB-poppy-investida-heroica` — **Ombrada de Proa Seca (Poppy E)** (Poppy E) · fonte: `lol-ddragon/16.24.1/Poppy#E`
+- `RUN-HAB-poppy-veredito-da-guardia` — **Marretada de Meia-Légua (Poppy R)** (Poppy R) · fonte: `lol-ddragon/16.24.1/Poppy#R`
 - `RUN-HAB-pyke-dadiva-dos-afogados` — **Dádiva dos Afogados (Pyke P)** (Pyke P) · fonte: `lol-ddragon/16.24.1/Pyke#P`
-- `RUN-HAB-pyke-espeto-de-osso` — **Espeto de Osso (Pyke Q)** (Pyke Q) · fonte: `lol-ddragon/16.24.1/Pyke#Q`
+- `RUN-HAB-pyke-espeto-de-osso` — **Estaca de Mandíbula (Pyke Q)** (Pyke Q) · fonte: `lol-ddragon/16.24.1/Pyke#Q`
 - `RUN-HAB-pyke-mergulho-fantasma` — **Mergulho Fantasma (Pyke W)** (Pyke W) · fonte: `lol-ddragon/16.24.1/Pyke#W`
 - `RUN-HAB-pyke-ressaca-espectral` — **Ressaca Espectral (Pyke E)** (Pyke E) · fonte: `lol-ddragon/16.24.1/Pyke#E`
 - `RUN-HAB-pyke-morte-das-profundezas` — **Morte das Profundezas (Pyke R)** (Pyke R) · fonte: `lol-ddragon/16.24.1/Pyke#R`
@@ -1891,7 +1891,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-qiyana-audacia` — **Audácia (Qiyana E)** (Qiyana E) · fonte: `lol-ddragon/16.24.1/Qiyana#E`
 - `RUN-HAB-qiyana-suprema-demonstracao-de-talento` — **Suprema Demonstração de Talento (Qiyana R)** (Qiyana R) · fonte: `lol-ddragon/16.24.1/Qiyana#R`
 - `RUN-HAB-quinn-rapina` — **Rapina (Quinn P)** (Quinn P) · fonte: `lol-ddragon/16.24.1/Quinn#P`
-- `RUN-HAB-quinn-investida-anuviante` — **Investida Anuviante (Quinn Q)** (Quinn Q) · fonte: `lol-ddragon/16.24.1/Quinn#Q`
+- `RUN-HAB-quinn-investida-anuviante` — **Rasante ao Sol (Quinn Q)** (Quinn Q) · fonte: `lol-ddragon/16.24.1/Quinn#Q`
 - `RUN-HAB-quinn-sentidos-apurados` — **Sentidos Apurados (Quinn W)** (Quinn W) · fonte: `lol-ddragon/16.24.1/Quinn#W`
 - `RUN-HAB-quinn-salto` — **Salto (Quinn E)** (Quinn E) · fonte: `lol-ddragon/16.24.1/Quinn#E`
 - `RUN-HAB-quinn-retaguarda-do-inimigo` — **Retaguarda do Inimigo (Quinn R)** (Quinn R) · fonte: `lol-ddragon/16.24.1/Quinn#R`
@@ -1905,24 +1905,24 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-rammus-bola-curva-defensiva` — **Bola Curva Defensiva (Rammus W)** (Rammus W) · fonte: `lol-ddragon/16.24.1/Rammus#W`
 - `RUN-HAB-rammus-provocacao-enlouquecedora` — **Provocação Enlouquecedora (Rammus E)** (Rammus E) · fonte: `lol-ddragon/16.24.1/Rammus#E`
 - `RUN-HAB-rammus-colisao-ascendente` — **Colisão Ascendente (Rammus R)** (Rammus R) · fonte: `lol-ddragon/16.24.1/Rammus#R`
-- `RUN-HAB-reksai-furia-dos-xersai` — **Fúria dos Xer'Sai (Rek'Sai P)** (Rek'Sai P) · fonte: `lol-ddragon/16.24.1/RekSai#P`
-- `RUN-HAB-reksai-ira-da-rainha-sondar-presas` — **Ira da Rainha / Sondar Presas (Rek'Sai Q)** (Rek'Sai Q) · fonte: `lol-ddragon/16.24.1/RekSai#Q`
-- `RUN-HAB-reksai-escavar-emergir` — **Escavar / Emergir (Rek'Sai W)** (Rek'Sai W) · fonte: `lol-ddragon/16.24.1/RekSai#W`
-- `RUN-HAB-reksai-mordida-feroz-tunel` — **Mordida Feroz / Túnel (Rek'Sai E)** (Rek'Sai E) · fonte: `lol-ddragon/16.24.1/RekSai#E`
-- `RUN-HAB-reksai-investida-do-vazio` — **Investida do Vazio (Rek'Sai R)** (Rek'Sai R) · fonte: `lol-ddragon/16.24.1/RekSai#R`
+- `RUN-HAB-reksai-furia-dos-xersai` — **Fúria dos Serrão-de-Túnel (Serrilha-do-Baixio P)** (Serrilha-do-Baixio P) · fonte: `lol-ddragon/16.24.1/RekSai#P`
+- `RUN-HAB-reksai-ira-da-rainha-sondar-presas` — **Ira da Rainha / Sondar Presas (Serrilha-do-Baixio Q)** (Serrilha-do-Baixio Q) · fonte: `lol-ddragon/16.24.1/RekSai#Q`
+- `RUN-HAB-reksai-escavar-emergir` — **Escavar / Emergir (Serrilha-do-Baixio W)** (Serrilha-do-Baixio W) · fonte: `lol-ddragon/16.24.1/RekSai#W`
+- `RUN-HAB-reksai-mordida-feroz-tunel` — **Mordida Feroz / Túnel (Serrilha-do-Baixio E)** (Serrilha-do-Baixio E) · fonte: `lol-ddragon/16.24.1/RekSai#E`
+- `RUN-HAB-reksai-investida-do-vazio` — **Investida do Vazio (Serrilha-do-Baixio R)** (Serrilha-do-Baixio R) · fonte: `lol-ddragon/16.24.1/RekSai#R`
 - `RUN-HAB-rell-a-ferro-e-fogo` — **A Ferro e Fogo (Rell P)** (Rell P) · fonte: `lol-ddragon/16.24.1/Rell#P`
 - `RUN-HAB-rell-golpe-estilhacador` — **Golpe Estilhaçador (Rell Q)** (Rell Q) · fonte: `lol-ddragon/16.24.1/Rell#Q`
 - `RUN-HAB-rell-ferromante-queda-esmagadora` — **Ferromante: Queda Esmagadora (Rell W)** (Rell W) · fonte: `lol-ddragon/16.24.1/Rell#W`
 - `RUN-HAB-rell-investida-absoluta` — **Investida Absoluta (Rell E)** (Rell E) · fonte: `lol-ddragon/16.24.1/Rell#E`
 - `RUN-HAB-rell-tempestade-magnetica` — **Tempestade Magnética (Rell R)** (Rell R) · fonte: `lol-ddragon/16.24.1/Rell#R`
-- `RUN-HAB-renata-glasc-financiamento` — **Financiamento (Renata Glasc P)** (Renata Glasc P) · fonte: `lol-ddragon/16.24.1/Renata#P`
-- `RUN-HAB-renata-glasc-negocio-fechado` — **Negócio Fechado (Renata Glasc Q)** (Renata Glasc Q) · fonte: `lol-ddragon/16.24.1/Renata#Q`
-- `RUN-HAB-renata-glasc-emprestimo` — **Empréstimo (Renata Glasc W)** (Renata Glasc W) · fonte: `lol-ddragon/16.24.1/Renata#W`
-- `RUN-HAB-renata-glasc-programa-de-fidelidade` — **Programa de Fidelidade (Renata Glasc E)** (Renata Glasc E) · fonte: `lol-ddragon/16.24.1/Renata#E`
-- `RUN-HAB-renata-glasc-apropriacao-agressiva` — **Apropriação Agressiva (Renata Glasc R)** (Renata Glasc R) · fonte: `lol-ddragon/16.24.1/Renata#R`
+- `RUN-HAB-renata-glasc-financiamento` — **Financiamento (Eulália Prates P)** (Eulália Prates P) · fonte: `lol-ddragon/16.24.1/Renata#P`
+- `RUN-HAB-renata-glasc-negocio-fechado` — **Negócio Fechado (Eulália Prates Q)** (Eulália Prates Q) · fonte: `lol-ddragon/16.24.1/Renata#Q`
+- `RUN-HAB-renata-glasc-emprestimo` — **Empréstimo (Eulália Prates W)** (Eulália Prates W) · fonte: `lol-ddragon/16.24.1/Renata#W`
+- `RUN-HAB-renata-glasc-programa-de-fidelidade` — **Programa de Fidelidade (Eulália Prates E)** (Eulália Prates E) · fonte: `lol-ddragon/16.24.1/Renata#E`
+- `RUN-HAB-renata-glasc-apropriacao-agressiva` — **Apropriação Agressiva (Eulália Prates R)** (Eulália Prates R) · fonte: `lol-ddragon/16.24.1/Renata#R`
 - `RUN-HAB-renekton-dominio-da-ira` — **Domínio da Ira (Renekton P)** (Renekton P) · fonte: `lol-ddragon/16.24.1/Renekton#P`
 - `RUN-HAB-renekton-abater-os-indefesos` — **Abater os Indefesos (Renekton Q)** (Renekton Q) · fonte: `lol-ddragon/16.24.1/Renekton#Q`
-- `RUN-HAB-renekton-predador-desumano` — **Predador Desumano (Renekton W)** (Renekton W) · fonte: `lol-ddragon/16.24.1/Renekton#W`
+- `RUN-HAB-renekton-predador-desumano` — **Faro de Jacaré de Duna (Renekton W)** (Renekton W) · fonte: `lol-ddragon/16.24.1/Renekton#W`
 - `RUN-HAB-renekton-fatiar-e-picar` — **Fatiar e Picar (Renekton E)** (Renekton E) · fonte: `lol-ddragon/16.24.1/Renekton#E`
 - `RUN-HAB-renekton-dominus` — **Dominus (Renekton R)** (Renekton R) · fonte: `lol-ddragon/16.24.1/Renekton#R`
 - `RUN-HAB-rengar-predador-oculto` — **Predador Oculto (Rengar P)** (Rengar P) · fonte: `lol-ddragon/16.24.1/Rengar#P`
@@ -1938,7 +1938,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-rumble-tita-do-ferro-velho` — **Titã do Ferro-Velho (Rumble P)** (Rumble P) · fonte: `lol-ddragon/16.24.1/Rumble#P`
 - `RUN-HAB-rumble-cospe-fogo` — **Cospe-Fogo (Rumble Q)** (Rumble Q) · fonte: `lol-ddragon/16.24.1/Rumble#Q`
 - `RUN-HAB-rumble-escudo-de-sucata` — **Escudo de Sucata (Rumble W)** (Rumble W) · fonte: `lol-ddragon/16.24.1/Rumble#W`
-- `RUN-HAB-rumble-arpao-eletrico` — **Arpão Elétrico (Rumble E)** (Rumble E) · fonte: `lol-ddragon/16.24.1/Rumble#E`
+- `RUN-HAB-rumble-arpao-eletrico` — **Fisga de Fio Pelado (Rumble E)** (Rumble E) · fonte: `lol-ddragon/16.24.1/Rumble#E`
 - `RUN-HAB-rumble-o-equalizador` — **O Equalizador (Rumble R)** (Rumble R) · fonte: `lol-ddragon/16.24.1/Rumble#R`
 - `RUN-HAB-ryze-maestria-arcana` — **Maestria Arcana (Ryze P)** (Ryze P) · fonte: `lol-ddragon/16.24.1/Ryze#P`
 - `RUN-HAB-ryze-sobrecarregar` — **Sobrecarregar (Ryze Q)** (Ryze Q) · fonte: `lol-ddragon/16.24.1/Ryze#Q`
@@ -1950,25 +1950,25 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-samira-voragem-afiada` — **Voragem Afiada (Samira W)** (Samira W) · fonte: `lol-ddragon/16.24.1/Samira#W`
 - `RUN-HAB-samira-impeto-indomavel` — **Ímpeto Indomável (Samira E)** (Samira E) · fonte: `lol-ddragon/16.24.1/Samira#E`
 - `RUN-HAB-samira-gatilho-infernal` — **Gatilho Infernal (Samira R)** (Samira R) · fonte: `lol-ddragon/16.24.1/Samira#R`
-- `RUN-HAB-sejuani-furia-do-norte` — **Fúria do Norte (Sejuani P)** (Sejuani P) · fonte: `lol-ddragon/16.24.1/Sejuani#P`
+- `RUN-HAB-sejuani-furia-do-norte` — **Urro de Inverno (Sejuani P)** (Sejuani P) · fonte: `lol-ddragon/16.24.1/Sejuani#P`
 - `RUN-HAB-sejuani-ataque-do-artico` — **Ataque do Ártico (Sejuani Q)** (Sejuani Q) · fonte: `lol-ddragon/16.24.1/Sejuani#Q`
 - `RUN-HAB-sejuani-ira-do-inverno` — **Ira do Inverno (Sejuani W)** (Sejuani W) · fonte: `lol-ddragon/16.24.1/Sejuani#W`
 - `RUN-HAB-sejuani-congelamento-permanente` — **Congelamento Permanente (Sejuani E)** (Sejuani E) · fonte: `lol-ddragon/16.24.1/Sejuani#E`
 - `RUN-HAB-sejuani-prisao-glacial` — **Prisão Glacial (Sejuani R)** (Sejuani R) · fonte: `lol-ddragon/16.24.1/Sejuani#R`
 - `RUN-HAB-senna-absolvicao` — **Absolvição (Senna P)** (Senna P) · fonte: `lol-ddragon/16.24.1/Senna#P`
-- `RUN-HAB-senna-escuridao-perfurante` — **Escuridão Perfurante (Senna Q)** (Senna Q) · fonte: `lol-ddragon/16.24.1/Senna#Q`
+- `RUN-HAB-senna-escuridao-perfurante` — **Fio de Suga-Fôlego (Senna Q)** (Senna Q) · fonte: `lol-ddragon/16.24.1/Senna#Q`
 - `RUN-HAB-senna-abraco-final` — **Abraço Final (Senna W)** (Senna W) · fonte: `lol-ddragon/16.24.1/Senna#W`
 - `RUN-HAB-senna-maldicao-da-nevoa-negra` — **Maldição da Névoa Negra (Senna E)** (Senna E) · fonte: `lol-ddragon/16.24.1/Senna#E`
-- `RUN-HAB-senna-sombra-da-alvorada` — **Sombra da Alvorada (Senna R)** (Senna R) · fonte: `lol-ddragon/16.24.1/Senna#R`
+- `RUN-HAB-senna-sombra-da-alvorada` — **Geada de Madrugada (Senna R)** (Senna R) · fonte: `lol-ddragon/16.24.1/Senna#R`
 - `RUN-HAB-seraphine-presenca-de-palco` — **Presença de Palco (Seraphine P)** (Seraphine P) · fonte: `lol-ddragon/16.24.1/Seraphine#P`
-- `RUN-HAB-seraphine-nota-aguda` — **Nota Aguda (Seraphine Q)** (Seraphine Q) · fonte: `lol-ddragon/16.24.1/Seraphine#Q`
+- `RUN-HAB-seraphine-nota-aguda` — **Agulha de Vidro e Som (Seraphine Q)** (Seraphine Q) · fonte: `lol-ddragon/16.24.1/Seraphine#Q`
 - `RUN-HAB-seraphine-som-envolvente` — **Som Envolvente (Seraphine W)** (Seraphine W) · fonte: `lol-ddragon/16.24.1/Seraphine#W`
 - `RUN-HAB-seraphine-ritmo-contagiante` — **Ritmo Contagiante (Seraphine E)** (Seraphine E) · fonte: `lol-ddragon/16.24.1/Seraphine#E`
 - `RUN-HAB-seraphine-bis` — **Bis (Seraphine R)** (Seraphine R) · fonte: `lol-ddragon/16.24.1/Seraphine#R`
 - `RUN-HAB-sett-ousadia-da-arena` — **Ousadia da Arena (Sett P)** (Sett P) · fonte: `lol-ddragon/16.24.1/Sett#P`
 - `RUN-HAB-sett-pancadaria` — **Pancadaria (Sett Q)** (Sett Q) · fonte: `lol-ddragon/16.24.1/Sett#Q`
 - `RUN-HAB-sett-casca-grossa` — **Helena Padilha-Grossa (Sett W)** (Sett W) · fonte: `lol-ddragon/16.24.1/Sett#W`
-- `RUN-HAB-sett-quebra-cranio` — **Quebra-Crânio (Sett E)** (Sett E) · fonte: `lol-ddragon/16.24.1/Sett#E`
+- `RUN-HAB-sett-quebra-cranio` — **Dois Socos de Ringue (Sett E)** (Sett E) · fonte: `lol-ddragon/16.24.1/Sett#E`
 - `RUN-HAB-sett-hora-do-show` — **Hora do Show (Sett R)** (Sett R) · fonte: `lol-ddragon/16.24.1/Sett#R`
 - `RUN-HAB-shaco-apunhalar` — **Apunhalar (Shaco P)** (Shaco P) · fonte: `lol-ddragon/16.24.1/Shaco#P`
 - `RUN-HAB-shaco-enganar` — **Enganar (Shaco Q)** (Shaco Q) · fonte: `lol-ddragon/16.24.1/Shaco#Q`
@@ -1977,9 +1977,9 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-shaco-alucinacoes` — **Alucinações (Shaco R)** (Shaco R) · fonte: `lol-ddragon/16.24.1/Shaco#R`
 - `RUN-HAB-shen-barreira-de-ki` — **Barreira de Ki (Shen P)** (Shen P) · fonte: `lol-ddragon/16.24.1/Shen#P`
 - `RUN-HAB-shen-ataque-crepusculo` — **Ataque Crepúsculo (Shen Q)** (Shen Q) · fonte: `lol-ddragon/16.24.1/Shen#Q`
-- `RUN-HAB-shen-refugio-espiritual` — **Refúgio Espiritual (Shen W)** (Shen W) · fonte: `lol-ddragon/16.24.1/Shen#W`
+- `RUN-HAB-shen-refugio-espiritual` — **Roda de Lanternas Claras (Shen W)** (Shen W) · fonte: `lol-ddragon/16.24.1/Shen#W`
 - `RUN-HAB-shen-corrida-das-sombras` — **Corrida das Sombras (Shen E)** (Shen E) · fonte: `lol-ddragon/16.24.1/Shen#E`
-- `RUN-HAB-shen-manter-a-uniao` — **Manter a União (Shen R)** (Shen R) · fonte: `lol-ddragon/16.24.1/Shen#R`
+- `RUN-HAB-shen-manter-a-uniao` — **Laço de Fita Trocada (Shen R)** (Shen R) · fonte: `lol-ddragon/16.24.1/Shen#R`
 - `RUN-HAB-shyvana-armadura-de-escamas` — **Armadura de Escamas (Shyvana P)** (Shyvana P) · fonte: `lol-ddragon/16.24.1/Shyvana#P`
 - `RUN-HAB-shyvana-golpe-de-brasas` — **Golpe de Brasas (Shyvana Q)** (Shyvana Q) · fonte: `lol-ddragon/16.24.1/Shyvana#Q`
 - `RUN-HAB-shyvana-egide-infernal` — **Égide Infernal (Shyvana W)** (Shyvana W) · fonte: `lol-ddragon/16.24.1/Shyvana#W`
@@ -1993,10 +1993,10 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-sion-in-gloria-mori` — **In Gloria Mori (Sion P)** (Sion P) · fonte: `lol-ddragon/16.24.1/Sion#P`
 - `RUN-HAB-sion-golpe-demolidor` — **Golpe Demolidor (Sion Q)** (Sion Q) · fonte: `lol-ddragon/16.24.1/Sion#Q`
 - `RUN-HAB-sion-fornalha-da-alma` — **Fornalha da Alma (Sion W)** (Sion W) · fonte: `lol-ddragon/16.24.1/Sion#W`
-- `RUN-HAB-sion-urro-do-assassino` — **Urro do Assassino (Sion E)** (Sion E) · fonte: `lol-ddragon/16.24.1/Sion#E`
+- `RUN-HAB-sion-urro-do-assassino` — **Berro de Fornalha Rota (Sion E)** (Sion E) · fonte: `lol-ddragon/16.24.1/Sion#E`
 - `RUN-HAB-sion-investida-incontrolavel` — **Investida Incontrolável (Sion R)** (Sion R) · fonte: `lol-ddragon/16.24.1/Sion#R`
 - `RUN-HAB-sivir-pes-ligeiros` — **Pés Ligeiros (Sivir P)** (Sivir P) · fonte: `lol-ddragon/16.24.1/Sivir#P`
-- `RUN-HAB-sivir-lamina-bumerangue` — **Lâmina Bumerangue (Sivir Q)** (Sivir Q) · fonte: `lol-ddragon/16.24.1/Sivir#Q`
+- `RUN-HAB-sivir-lamina-bumerangue` — **Arco de Ida e Volta (Sivir Q)** (Sivir Q) · fonte: `lol-ddragon/16.24.1/Sivir#Q`
 - `RUN-HAB-sivir-ricochete` — **Ricochete (Sivir W)** (Sivir W) · fonte: `lol-ddragon/16.24.1/Sivir#W`
 - `RUN-HAB-sivir-escudo-de-feitico` — **Escudo de Feitiço (Sivir E)** (Sivir E) · fonte: `lol-ddragon/16.24.1/Sivir#E`
 - `RUN-HAB-sivir-na-cacada` — **Na Caçada (Sivir R)** (Sivir R) · fonte: `lol-ddragon/16.24.1/Sivir#R`
@@ -2020,8 +2020,8 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-soraka-infusao-astral` — **Infusão Astral (Soraka W)** (Soraka W) · fonte: `lol-ddragon/16.24.1/Soraka#W`
 - `RUN-HAB-soraka-equinocio` — **Equinócio (Soraka E)** (Soraka E) · fonte: `lol-ddragon/16.24.1/Soraka#E`
 - `RUN-HAB-soraka-desejo` — **Desejo (Soraka R)** (Soraka R) · fonte: `lol-ddragon/16.24.1/Soraka#R`
-- `RUN-HAB-swain-bando-voraz` — **Bando Voraz (Swain P)** (Swain P) · fonte: `lol-ddragon/16.24.1/Swain#P`
-- `RUN-HAB-swain-mao-da-morte` — **Mão da Morte (Swain Q)** (Swain Q) · fonte: `lol-ddragon/16.24.1/Swain#Q`
+- `RUN-HAB-swain-bando-voraz` — **Nuvem de Bico Preto (Swain P)** (Swain P) · fonte: `lol-ddragon/16.24.1/Swain#P`
+- `RUN-HAB-swain-mao-da-morte` — **Foice de Óleo Queimado (Swain Q)** (Swain Q) · fonte: `lol-ddragon/16.24.1/Swain#Q`
 - `RUN-HAB-swain-visao-do-imperio` — **Visão do Império (Swain W)** (Swain W) · fonte: `lol-ddragon/16.24.1/Swain#W`
 - `RUN-HAB-swain-nuncamova` — **Nuncamova (Swain E)** (Swain E) · fonte: `lol-ddragon/16.24.1/Swain#E`
 - `RUN-HAB-swain-ascensao-demoniaca` — **Ascensão Demoníaca (Swain R)** (Swain R) · fonte: `lol-ddragon/16.24.1/Swain#R`
@@ -2035,15 +2035,15 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-syndra-forca-de-vontade` — **Força de Vontade (Syndra W)** (Syndra W) · fonte: `lol-ddragon/16.24.1/Syndra#W`
 - `RUN-HAB-syndra-dispersar-os-fracos` — **Dispersar os Fracos (Syndra E)** (Syndra E) · fonte: `lol-ddragon/16.24.1/Syndra#E`
 - `RUN-HAB-syndra-poder-irrestrito` — **Poder Irrestrito (Syndra R)** (Syndra R) · fonte: `lol-ddragon/16.24.1/Syndra#R`
-- `RUN-HAB-tahm-kench-um-gosto-adquirido` — **Um Gosto Adquirido (Tahm Kench P)** (Tahm Kench P) · fonte: `lol-ddragon/16.24.1/TahmKench#P`
-- `RUN-HAB-tahm-kench-lingua-chicote` — **Língua-chicote (Tahm Kench Q)** (Tahm Kench Q) · fonte: `lol-ddragon/16.24.1/TahmKench#Q`
-- `RUN-HAB-tahm-kench-mergulho-abissal` — **Mergulho Abissal (Tahm Kench W)** (Tahm Kench W) · fonte: `lol-ddragon/16.24.1/TahmKench#W`
-- `RUN-HAB-tahm-kench-pele-grossa` — **Pele Grossa (Tahm Kench E)** (Tahm Kench E) · fonte: `lol-ddragon/16.24.1/TahmKench#E`
-- `RUN-HAB-tahm-kench-devorar` — **Devorar (Tahm Kench R)** (Tahm Kench R) · fonte: `lol-ddragon/16.24.1/TahmKench#R`
+- `RUN-HAB-tahm-kench-um-gosto-adquirido` — **Um Gosto Adquirido (Compadre Papa-Dívida P)** (Compadre Papa-Dívida P) · fonte: `lol-ddragon/16.24.1/TahmKench#P`
+- `RUN-HAB-tahm-kench-lingua-chicote` — **Língua-chicote (Compadre Papa-Dívida Q)** (Compadre Papa-Dívida Q) · fonte: `lol-ddragon/16.24.1/TahmKench#Q`
+- `RUN-HAB-tahm-kench-mergulho-abissal` — **Mergulho Abissal (Compadre Papa-Dívida W)** (Compadre Papa-Dívida W) · fonte: `lol-ddragon/16.24.1/TahmKench#W`
+- `RUN-HAB-tahm-kench-pele-grossa` — **Pele Grossa (Compadre Papa-Dívida E)** (Compadre Papa-Dívida E) · fonte: `lol-ddragon/16.24.1/TahmKench#E`
+- `RUN-HAB-tahm-kench-devorar` — **Devorar (Compadre Papa-Dívida R)** (Compadre Papa-Dívida R) · fonte: `lol-ddragon/16.24.1/TahmKench#R`
 - `RUN-HAB-taliyah-deslizar-em-pedras` — **Deslizar em Pedras (Taliyah P)** (Taliyah P) · fonte: `lol-ddragon/16.24.1/Taliyah#P`
 - `RUN-HAB-taliyah-voleio-entrelacado` — **Voleio Entrelaçado (Taliyah Q)** (Taliyah Q) · fonte: `lol-ddragon/16.24.1/Taliyah#Q`
 - `RUN-HAB-taliyah-empurrao-sismico` — **Empurrão Sísmico (Taliyah W)** (Taliyah W) · fonte: `lol-ddragon/16.24.1/Taliyah#W`
-- `RUN-HAB-taliyah-terra-desfiada` — **Terra Desfiada (Taliyah E)** (Taliyah E) · fonte: `lol-ddragon/16.24.1/Taliyah#E`
+- `RUN-HAB-taliyah-terra-desfiada` — **Valas de Cascalho Solto (Taliyah E)** (Taliyah E) · fonte: `lol-ddragon/16.24.1/Taliyah#E`
 - `RUN-HAB-taliyah-muro-da-tecela` — **Muro da Tecelã (Taliyah R)** (Taliyah R) · fonte: `lol-ddragon/16.24.1/Taliyah#R`
 - `RUN-HAB-talon-limiar-da-lamina` — **Limiar da Lâmina (Talon P)** (Talon P) · fonte: `lol-ddragon/16.24.1/Talon#P`
 - `RUN-HAB-talon-diplomacia-noxiana` — **Diplomacia Noxiana (Talon Q)** (Talon Q) · fonte: `lol-ddragon/16.24.1/Talon#Q`
@@ -2064,27 +2064,27 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-thresh-sentenca` — **Sentença (Thresh Q)** (Thresh Q) · fonte: `lol-ddragon/16.24.1/Thresh#Q`
 - `RUN-HAB-thresh-passagem-sombria` — **Passagem Sombria (Thresh W)** (Thresh W) · fonte: `lol-ddragon/16.24.1/Thresh#W`
 - `RUN-HAB-thresh-esfolar` — **Esfolar (Thresh E)** (Thresh E) · fonte: `lol-ddragon/16.24.1/Thresh#E`
-- `RUN-HAB-thresh-a-caixa` — **A Caixa (Thresh R)** (Thresh R) · fonte: `lol-ddragon/16.24.1/Thresh#R`
+- `RUN-HAB-thresh-a-caixa` — **Cadeado de Anzol Velho (Thresh R)** (Thresh R) · fonte: `lol-ddragon/16.24.1/Thresh#R`
 - `RUN-HAB-tristana-tiro-certeiro` — **Tiro Certeiro (Tristana P)** (Tristana P) · fonte: `lol-ddragon/16.24.1/Tristana#P`
 - `RUN-HAB-tristana-tiro-rapido` — **Tiro Rápido (Tristana Q)** (Tristana Q) · fonte: `lol-ddragon/16.24.1/Tristana#Q`
 - `RUN-HAB-tristana-salto-foguete` — **Salto-foguete (Tristana W)** (Tristana W) · fonte: `lol-ddragon/16.24.1/Tristana#W`
 - `RUN-HAB-tristana-carga-explosiva` — **Carga Explosiva (Tristana E)** (Tristana E) · fonte: `lol-ddragon/16.24.1/Tristana#E`
-- `RUN-HAB-tristana-tiro-destruidor` — **Tiro Destruidor (Tristana R)** (Tristana R) · fonte: `lol-ddragon/16.24.1/Tristana#R`
+- `RUN-HAB-tristana-tiro-destruidor` — **Cuspe de Morteiro Curto (Tristana R)** (Tristana R) · fonte: `lol-ddragon/16.24.1/Tristana#R`
 - `RUN-HAB-trundle-tributo-do-rei` — **Tributo do Rei (Trundle P)** (Trundle P) · fonte: `lol-ddragon/16.24.1/Trundle#P`
 - `RUN-HAB-trundle-mordida` — **Mordida (Trundle Q)** (Trundle Q) · fonte: `lol-ddragon/16.24.1/Trundle#Q`
 - `RUN-HAB-trundle-dominio-congelado` — **Domínio Congelado (Trundle W)** (Trundle W) · fonte: `lol-ddragon/16.24.1/Trundle#W`
 - `RUN-HAB-trundle-pilar-de-gelo` — **Pilar de Gelo (Trundle E)** (Trundle E) · fonte: `lol-ddragon/16.24.1/Trundle#E`
 - `RUN-HAB-trundle-subjugar` — **Subjugar (Trundle R)** (Trundle R) · fonte: `lol-ddragon/16.24.1/Trundle#R`
-- `RUN-HAB-tryndamere-furia-da-batalha` — **Fúria da Batalha (Tryndamere P)** (Tryndamere P) · fonte: `lol-ddragon/16.24.1/Tryndamere#P`
+- `RUN-HAB-tryndamere-furia-da-batalha` — **Fornalha de Peito Aberto (Tryndamere P)** (Tryndamere P) · fonte: `lol-ddragon/16.24.1/Tryndamere#P`
 - `RUN-HAB-tryndamere-sanguinario` — **Sanguinário (Tryndamere Q)** (Tryndamere Q) · fonte: `lol-ddragon/16.24.1/Tryndamere#Q`
 - `RUN-HAB-tryndamere-grito-zombador` — **Grito Zombador (Tryndamere W)** (Tryndamere W) · fonte: `lol-ddragon/16.24.1/Tryndamere#W`
 - `RUN-HAB-tryndamere-corte-giratorio` — **Corte Giratório (Tryndamere E)** (Tryndamere E) · fonte: `lol-ddragon/16.24.1/Tryndamere#E`
 - `RUN-HAB-tryndamere-furia-sem-fim` — **Fúria Sem Fim (Tryndamere R)** (Tryndamere R) · fonte: `lol-ddragon/16.24.1/Tryndamere#R`
-- `RUN-HAB-twisted-fate-dados-viciados` — **Dados Viciados (Twisted Fate P)** (Twisted Fate P) · fonte: `lol-ddragon/16.24.1/TwistedFate#P`
-- `RUN-HAB-twisted-fate-curingas` — **Curingas (Twisted Fate Q)** (Twisted Fate Q) · fonte: `lol-ddragon/16.24.1/TwistedFate#Q`
-- `RUN-HAB-twisted-fate-escolha-uma-carta` — **Escolha uma Carta (Twisted Fate W)** (Twisted Fate W) · fonte: `lol-ddragon/16.24.1/TwistedFate#W`
-- `RUN-HAB-twisted-fate-baralho-marcado` — **Baralho Marcado (Twisted Fate E)** (Twisted Fate E) · fonte: `lol-ddragon/16.24.1/TwistedFate#E`
-- `RUN-HAB-twisted-fate-destino` — **Destino (Twisted Fate R)** (Twisted Fate R) · fonte: `lol-ddragon/16.24.1/TwistedFate#R`
+- `RUN-HAB-twisted-fate-dados-viciados` — **Osso de Chumbo Torto (Silvino Três-de-Paus P)** (Silvino Três-de-Paus P) · fonte: `lol-ddragon/16.24.1/TwistedFate#P`
+- `RUN-HAB-twisted-fate-curingas` — **Curingas (Silvino Três-de-Paus Q)** (Silvino Três-de-Paus Q) · fonte: `lol-ddragon/16.24.1/TwistedFate#Q`
+- `RUN-HAB-twisted-fate-escolha-uma-carta` — **Baralho na Manga (Silvino Três-de-Paus W)** (Silvino Três-de-Paus W) · fonte: `lol-ddragon/16.24.1/TwistedFate#W`
+- `RUN-HAB-twisted-fate-baralho-marcado` — **Baralho Marcado (Silvino Três-de-Paus E)** (Silvino Três-de-Paus E) · fonte: `lol-ddragon/16.24.1/TwistedFate#E`
+- `RUN-HAB-twisted-fate-destino` — **Destino (Silvino Três-de-Paus R)** (Silvino Três-de-Paus R) · fonte: `lol-ddragon/16.24.1/TwistedFate#R`
 - `RUN-HAB-twitch-veneno-mortal` — **Veneno Mortal (Twitch P)** (Twitch P) · fonte: `lol-ddragon/16.24.1/Twitch#P`
 - `RUN-HAB-twitch-emboscada` — **Emboscada (Twitch Q)** (Twitch Q) · fonte: `lol-ddragon/16.24.1/Twitch#Q`
 - `RUN-HAB-twitch-tonel-de-veneno` — **Tonel de Veneno (Twitch W)** (Twitch W) · fonte: `lol-ddragon/16.24.1/Twitch#W`
@@ -2113,13 +2113,13 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-veigar-poder-maligno-fenomenal` — **Poder Maligno Fenomenal (Veigar P)** (Veigar P) · fonte: `lol-ddragon/16.24.1/Veigar#P`
 - `RUN-HAB-veigar-golpe-maligno` — **Golpe Maligno (Veigar Q)** (Veigar Q) · fonte: `lol-ddragon/16.24.1/Veigar#Q`
 - `RUN-HAB-veigar-materia-escura` — **Matéria Escura (Veigar W)** (Veigar W) · fonte: `lol-ddragon/16.24.1/Veigar#W`
-- `RUN-HAB-veigar-horizonte-de-eventos` — **Horizonte de Eventos (Veigar E)** (Veigar E) · fonte: `lol-ddragon/16.24.1/Veigar#E`
+- `RUN-HAB-veigar-horizonte-de-eventos` — **Curral de Corrente-Baixa (Veigar E)** (Veigar E) · fonte: `lol-ddragon/16.24.1/Veigar#E`
 - `RUN-HAB-veigar-explosao-primordial` — **Explosão Primordial (Veigar R)** (Veigar R) · fonte: `lol-ddragon/16.24.1/Veigar#R`
-- `RUN-HAB-velkoz-desconstrucao-organica` — **Desconstrução Orgânica (Vel'Koz P)** (Vel'Koz P) · fonte: `lol-ddragon/16.24.1/Velkoz#P`
-- `RUN-HAB-velkoz-fissao-plasmatica` — **Fissão Plasmática (Vel'Koz Q)** (Vel'Koz Q) · fonte: `lol-ddragon/16.24.1/Velkoz#Q`
-- `RUN-HAB-velkoz-fenda-do-vazio` — **Fenda do Vazio (Vel'Koz W)** (Vel'Koz W) · fonte: `lol-ddragon/16.24.1/Velkoz#W`
-- `RUN-HAB-velkoz-ruptura-tectonica` — **Ruptura Tectônica (Vel'Koz E)** (Vel'Koz E) · fonte: `lol-ddragon/16.24.1/Velkoz#E`
-- `RUN-HAB-velkoz-raio-desintegrador-de-formas-de-vida` — **Raio Desintegrador de Formas de Vida (Vel'Koz R)** (Vel'Koz R) · fonte: `lol-ddragon/16.24.1/Velkoz#R`
+- `RUN-HAB-velkoz-desconstrucao-organica` — **Desconstrução Orgânica (Prumo-Que-Mede P)** (Prumo-Que-Mede P) · fonte: `lol-ddragon/16.24.1/Velkoz#P`
+- `RUN-HAB-velkoz-fissao-plasmatica` — **Fissão Plasmática (Prumo-Que-Mede Q)** (Prumo-Que-Mede Q) · fonte: `lol-ddragon/16.24.1/Velkoz#Q`
+- `RUN-HAB-velkoz-fenda-do-vazio` — **Fenda do Vazio (Prumo-Que-Mede W)** (Prumo-Que-Mede W) · fonte: `lol-ddragon/16.24.1/Velkoz#W`
+- `RUN-HAB-velkoz-ruptura-tectonica` — **Ruptura Tectônica (Prumo-Que-Mede E)** (Prumo-Que-Mede E) · fonte: `lol-ddragon/16.24.1/Velkoz#E`
+- `RUN-HAB-velkoz-raio-desintegrador-de-formas-de-vida` — **Raio Desintegrador de Formas de Vida (Prumo-Que-Mede R)** (Prumo-Que-Mede R) · fonte: `lol-ddragon/16.24.1/Velkoz#R`
 - `RUN-HAB-vex-destruicao-e-escuridao` — **Destruição e Escuridão (Vex P)** (Vex P) · fonte: `lol-ddragon/16.24.1/Vex#P`
 - `RUN-HAB-vex-rajada-mistral` — **Rajada Mistral (Vex Q)** (Vex Q) · fonte: `lol-ddragon/16.24.1/Vex#Q`
 - `RUN-HAB-vex-espaco-pessoal` — **Espaço Pessoal (Vex W)** (Vex W) · fonte: `lol-ddragon/16.24.1/Vex#W`
@@ -2130,27 +2130,27 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-vi-pancada-certeira` — **Pancada Certeira (Vi W)** (Vi W) · fonte: `lol-ddragon/16.24.1/Vi#W`
 - `RUN-HAB-vi-forca-implacavel` — **Força Implacável (Vi E)** (Vi E) · fonte: `lol-ddragon/16.24.1/Vi#E`
 - `RUN-HAB-vi-saque-e-enterrada` — **Saque e Enterrada (Vi R)** (Vi R) · fonte: `lol-ddragon/16.24.1/Vi#R`
-- `RUN-HAB-viego-dominacao-monarquica` — **Dominação Monárquica (Viego P)** (Viego P) · fonte: `lol-ddragon/16.24.1/Viego#P`
-- `RUN-HAB-viego-espada-do-rei-destruido` — **Espada do Rei Destruído (Viego Q)** (Viego Q) · fonte: `lol-ddragon/16.24.1/Viego#Q`
+- `RUN-HAB-viego-dominacao-monarquica` — **Ajoelhador de Duna Monárquica (Viego P)** (Viego P) · fonte: `lol-ddragon/16.24.1/Viego#P`
+- `RUN-HAB-viego-espada-do-rei-destruido` — **Espada de Sal-e-Rancor (Viego Q)** (Viego Q) · fonte: `lol-ddragon/16.24.1/Viego#Q`
 - `RUN-HAB-viego-posse-espectral` — **Posse Espectral (Viego W)** (Viego W) · fonte: `lol-ddragon/16.24.1/Viego#W`
 - `RUN-HAB-viego-dominio-atormentado` — **Domínio Atormentado (Viego E)** (Viego E) · fonte: `lol-ddragon/16.24.1/Viego#E`
 - `RUN-HAB-viego-destruidor-de-coracoes` — **Destruidor de Corações (Viego R)** (Viego R) · fonte: `lol-ddragon/16.24.1/Viego#R`
-- `RUN-HAB-viktor-gloriosa-evolucao` — **Gloriosa Evolução (Viktor P)** (Viktor P) · fonte: `lol-ddragon/16.24.1/Viktor#P`
+- `RUN-HAB-viktor-gloriosa-evolucao` — **Forja de Corpo Unido (Viktor P)** (Viktor P) · fonte: `lol-ddragon/16.24.1/Viktor#P`
 - `RUN-HAB-viktor-poder-do-sifao` — **Poder do Sifão (Viktor Q)** (Viktor Q) · fonte: `lol-ddragon/16.24.1/Viktor#Q`
 - `RUN-HAB-viktor-campo-gravitico` — **Campo Gravítico (Viktor W)** (Viktor W) · fonte: `lol-ddragon/16.24.1/Viktor#W`
 - `RUN-HAB-viktor-raio-hextec` — **Raio Hextec (Viktor E)** (Viktor E) · fonte: `lol-ddragon/16.24.1/Viktor#E`
 - `RUN-HAB-viktor-tempestade-arcana` — **Tempestade Arcana (Viktor R)** (Viktor R) · fonte: `lol-ddragon/16.24.1/Viktor#R`
 - `RUN-HAB-vladimir-pacto-vermelho` — **Pacto Vermelho (Vladimir P)** (Vladimir P) · fonte: `lol-ddragon/16.24.1/Vladimir#P`
-- `RUN-HAB-vladimir-transfusao` — **Transfusão (Vladimir Q)** (Vladimir Q) · fonte: `lol-ddragon/16.24.1/Vladimir#Q`
+- `RUN-HAB-vladimir-transfusao` — **Sangria de Empréstimo (Vladimir Q)** (Vladimir Q) · fonte: `lol-ddragon/16.24.1/Vladimir#Q`
 - `RUN-HAB-vladimir-poca-de-sangue` — **Poça de Sangue (Vladimir W)** (Vladimir W) · fonte: `lol-ddragon/16.24.1/Vladimir#W`
 - `RUN-HAB-vladimir-mare-de-sangue` — **Maré de Sangue (Vladimir E)** (Vladimir E) · fonte: `lol-ddragon/16.24.1/Vladimir#E`
 - `RUN-HAB-vladimir-hemopraga` — **Hemopraga (Vladimir R)** (Vladimir R) · fonte: `lol-ddragon/16.24.1/Vladimir#R`
 - `RUN-HAB-volibear-a-tempestade-implacavel` — **A Tempestade Implacável (Volibear P)** (Volibear P) · fonte: `lol-ddragon/16.24.1/Volibear#P`
 - `RUN-HAB-volibear-esmagamento-trovejante` — **Esmagamento Trovejante (Volibear Q)** (Volibear Q) · fonte: `lol-ddragon/16.24.1/Volibear#Q`
 - `RUN-HAB-volibear-furia-selvagem` — **Fúria Selvagem (Volibear W)** (Volibear W) · fonte: `lol-ddragon/16.24.1/Volibear#W`
-- `RUN-HAB-volibear-divisor-de-ceus` — **Divisor de Céus (Volibear E)** (Volibear E) · fonte: `lol-ddragon/16.24.1/Volibear#E`
-- `RUN-HAB-volibear-emissario-da-tempestade` — **Emissário da Tempestade (Volibear R)** (Volibear R) · fonte: `lol-ddragon/16.24.1/Volibear#R`
-- `RUN-HAB-warwick-fome-eterna` — **Fome Eterna (Warwick P)** (Warwick P) · fonte: `lol-ddragon/16.24.1/Warwick#P`
+- `RUN-HAB-volibear-divisor-de-ceus` — **Manto de Estática e Nuvem (Volibear E)** (Volibear E) · fonte: `lol-ddragon/16.24.1/Volibear#E`
+- `RUN-HAB-volibear-emissario-da-tempestade` — **Aguaceiro de Raios Brancos (Volibear R)** (Volibear R) · fonte: `lol-ddragon/16.24.1/Volibear#R`
+- `RUN-HAB-warwick-fome-eterna` — **Cutelo de Não-Larga (Warwick P)** (Warwick P) · fonte: `lol-ddragon/16.24.1/Warwick#P`
 - `RUN-HAB-warwick-presas-da-fera` — **Presas da Fera (Warwick Q)** (Warwick Q) · fonte: `lol-ddragon/16.24.1/Warwick#Q`
 - `RUN-HAB-warwick-cacada-sangrenta` — **Caçada Sangrenta (Warwick W)** (Warwick W) · fonte: `lol-ddragon/16.24.1/Warwick#W`
 - `RUN-HAB-warwick-uivo-primitivo` — **Uivo Primitivo (Warwick E)** (Warwick E) · fonte: `lol-ddragon/16.24.1/Warwick#E`
@@ -2164,14 +2164,14 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-xerath-pulso-arcano` — **Pulso Arcano (Xerath Q)** (Xerath Q) · fonte: `lol-ddragon/16.24.1/Xerath#Q`
 - `RUN-HAB-xerath-olho-da-destruicao` — **Olho da Destruição (Xerath W)** (Xerath W) · fonte: `lol-ddragon/16.24.1/Xerath#W`
 - `RUN-HAB-xerath-orbe-eletrizante` — **Orbe Eletrizante (Xerath E)** (Xerath E) · fonte: `lol-ddragon/16.24.1/Xerath#E`
-- `RUN-HAB-xerath-ritual-arcano` — **Ritual Arcano (Xerath R)** (Xerath R) · fonte: `lol-ddragon/16.24.1/Xerath#R`
-- `RUN-HAB-xin-zhao-determinacao` — **Determinação (Xin Zhao P)** (Xin Zhao P) · fonte: `lol-ddragon/16.24.1/XinZhao#P`
-- `RUN-HAB-xin-zhao-golpe-de-tres-garras` — **Golpe de Três Garras (Xin Zhao Q)** (Xin Zhao Q) · fonte: `lol-ddragon/16.24.1/XinZhao#Q`
-- `RUN-HAB-xin-zhao-vento-vira-relampago` — **Vento Vira Relâmpago (Xin Zhao W)** (Xin Zhao W) · fonte: `lol-ddragon/16.24.1/XinZhao#W`
-- `RUN-HAB-xin-zhao-investida-audaciosa` — **Investida Audaciosa (Xin Zhao E)** (Xin Zhao E) · fonte: `lol-ddragon/16.24.1/XinZhao#E`
-- `RUN-HAB-xin-zhao-guarda-crescente` — **Guarda Crescente (Xin Zhao R)** (Xin Zhao R) · fonte: `lol-ddragon/16.24.1/XinZhao#R`
+- `RUN-HAB-xerath-ritual-arcano` — **Lança de Cinza Quente (Xerath R)** (Xerath R) · fonte: `lol-ddragon/16.24.1/Xerath#R`
+- `RUN-HAB-xin-zhao-determinacao` — **Determinação (Leôncio Vereda P)** (Leôncio Vereda P) · fonte: `lol-ddragon/16.24.1/XinZhao#P`
+- `RUN-HAB-xin-zhao-golpe-de-tres-garras` — **Golpe de Três Garras (Leôncio Vereda Q)** (Leôncio Vereda Q) · fonte: `lol-ddragon/16.24.1/XinZhao#Q`
+- `RUN-HAB-xin-zhao-vento-vira-relampago` — **Vento Vira Relâmpago (Leôncio Vereda W)** (Leôncio Vereda W) · fonte: `lol-ddragon/16.24.1/XinZhao#W`
+- `RUN-HAB-xin-zhao-investida-audaciosa` — **Investida Audaciosa (Leôncio Vereda E)** (Leôncio Vereda E) · fonte: `lol-ddragon/16.24.1/XinZhao#E`
+- `RUN-HAB-xin-zhao-guarda-crescente` — **Guarda Crescente (Leôncio Vereda R)** (Leôncio Vereda R) · fonte: `lol-ddragon/16.24.1/XinZhao#R`
 - `RUN-HAB-yasuo-estilo-do-errante` — **Estilo do Errante (Yasuo P)** (Yasuo P) · fonte: `lol-ddragon/16.24.1/Yasuo#P`
-- `RUN-HAB-yasuo-tempestade-de-aco` — **Tempestade de Aço (Yasuo Q)** (Yasuo Q) · fonte: `lol-ddragon/16.24.1/Yasuo#Q`
+- `RUN-HAB-yasuo-tempestade-de-aco` — **Roda de Bainha Baixa (Yasuo Q)** (Yasuo Q) · fonte: `lol-ddragon/16.24.1/Yasuo#Q`
 - `RUN-HAB-yasuo-parede-de-vento` — **Parede de Vento (Yasuo W)** (Yasuo W) · fonte: `lol-ddragon/16.24.1/Yasuo#W`
 - `RUN-HAB-yasuo-espada-agil` — **Espada Ágil (Yasuo E)** (Yasuo E) · fonte: `lol-ddragon/16.24.1/Yasuo#E`
 - `RUN-HAB-yasuo-ultimo-suspiro` — **Último Suspiro (Yasuo R)** (Yasuo R) · fonte: `lol-ddragon/16.24.1/Yasuo#R`
@@ -2191,7 +2191,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-yunara-passos-de-kanmei-sombra-intocavel` — **Passos de Kanmei | Sombra Intocável (Yunara E)** (Yunara E) · fonte: `lol-ddragon/16.24.1/Yunara#E`
 - `RUN-HAB-yunara-transcendencia-do-eu` — **Transcendência do Eu (Yunara R)** (Yunara R) · fonte: `lol-ddragon/16.24.1/Yunara#R`
 - `RUN-HAB-yuumi-amizade-felina` — **Amizade Felina (Yuumi P)** (Yuumi P) · fonte: `lol-ddragon/16.24.1/Yuumi#P`
-- `RUN-HAB-yuumi-projetil-errante` — **Projétil Errante (Yuumi Q)** (Yuumi Q) · fonte: `lol-ddragon/16.24.1/Yuumi#Q`
+- `RUN-HAB-yuumi-projetil-errante` — **Ricochete de Tampinha (Yuumi Q)** (Yuumi Q) · fonte: `lol-ddragon/16.24.1/Yuumi#Q`
 - `RUN-HAB-yuumi-voce-e-eu` — **Você e Eu! (Yuumi W)** (Yuumi W) · fonte: `lol-ddragon/16.24.1/Yuumi#W`
 - `RUN-HAB-yuumi-frenetica` — **Frenética (Yuumi E)** (Yuumi E) · fonte: `lol-ddragon/16.24.1/Yuumi#E`
 - `RUN-HAB-yuumi-capitulo-final` — **Capítulo Final (Yuumi R)** (Yuumi R) · fonte: `lol-ddragon/16.24.1/Yuumi#R`
@@ -2209,26 +2209,26 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-HAB-zed-shuriken-laminado` — **Shuriken Laminado (Zed Q)** (Zed Q) · fonte: `lol-ddragon/16.24.1/Zed#Q`
 - `RUN-HAB-zed-sombra-viva` — **Sombra Viva (Zed W)** (Zed W) · fonte: `lol-ddragon/16.24.1/Zed#W`
 - `RUN-HAB-zed-corte-sombrio` — **Corte Sombrio (Zed E)** (Zed E) · fonte: `lol-ddragon/16.24.1/Zed#E`
-- `RUN-HAB-zed-marca-fatal` — **Marca Fatal (Zed R)** (Zed R) · fonte: `lol-ddragon/16.24.1/Zed#R`
+- `RUN-HAB-zed-marca-fatal` — **Carimbo de Pena Trocada (Zed R)** (Zed R) · fonte: `lol-ddragon/16.24.1/Zed#R`
 - `RUN-HAB-zeri-bateria-viva` — **Bateria Viva (Zeri P)** (Zeri P) · fonte: `lol-ddragon/16.24.1/Zeri#P`
 - `RUN-HAB-zeri-rajada-reluzente` — **Rajada Reluzente (Zeri Q)** (Zeri Q) · fonte: `lol-ddragon/16.24.1/Zeri#Q`
 - `RUN-HAB-zeri-laser-de-ultrachoque` — **Laser de Ultrachoque (Zeri W)** (Zeri W) · fonte: `lol-ddragon/16.24.1/Zeri#W`
 - `RUN-HAB-zeri-faisca-acelerada` — **Faísca Acelerada (Zeri E)** (Zeri E) · fonte: `lol-ddragon/16.24.1/Zeri#E`
 - `RUN-HAB-zeri-impacto-eletrizante` — **Impacto Eletrizante (Zeri R)** (Zeri R) · fonte: `lol-ddragon/16.24.1/Zeri#R`
 - `RUN-HAB-ziggs-pavio-curto` — **Pavio Curto (Ziggs P)** (Ziggs P) · fonte: `lol-ddragon/16.24.1/Ziggs#P`
-- `RUN-HAB-ziggs-bomba-saltitante` — **Bomba Saltitante (Ziggs Q)** (Ziggs Q) · fonte: `lol-ddragon/16.24.1/Ziggs#Q`
+- `RUN-HAB-ziggs-bomba-saltitante` — **Lata de Quique Quente (Ziggs Q)** (Ziggs Q) · fonte: `lol-ddragon/16.24.1/Ziggs#Q`
 - `RUN-HAB-ziggs-carga-concentrada` — **Carga Concentrada (Ziggs W)** (Ziggs W) · fonte: `lol-ddragon/16.24.1/Ziggs#W`
-- `RUN-HAB-ziggs-campo-minado-de-hexplosivos` — **Campo Minado de Hexplosivos (Ziggs E)** (Ziggs E) · fonte: `lol-ddragon/16.24.1/Ziggs#E`
-- `RUN-HAB-ziggs-bomba-megainfernal` — **Bomba Megainfernal (Ziggs R)** (Ziggs R) · fonte: `lol-ddragon/16.24.1/Ziggs#R`
-- `RUN-HAB-zilean-tempo-engarrafado` — **Tempo Engarrafado (Zilean P)** (Zilean P) · fonte: `lol-ddragon/16.24.1/Zilean#P`
+- `RUN-HAB-ziggs-campo-minado-de-hexplosivos` — **Pasto das Crateras Tortas (Ziggs E)** (Ziggs E) · fonte: `lol-ddragon/16.24.1/Ziggs#E`
+- `RUN-HAB-ziggs-bomba-megainfernal` — **Tonel de Duplo Estouro (Ziggs R)** (Ziggs R) · fonte: `lol-ddragon/16.24.1/Ziggs#R`
+- `RUN-HAB-zilean-tempo-engarrafado` — **Ampola de Areia Rápida (Zilean P)** (Zilean P) · fonte: `lol-ddragon/16.24.1/Zilean#P`
 - `RUN-HAB-zilean-bomba-relogio` — **Bomba-relógio (Zilean Q)** (Zilean Q) · fonte: `lol-ddragon/16.24.1/Zilean#Q`
 - `RUN-HAB-zilean-retroceder` — **Retroceder (Zilean W)** (Zilean W) · fonte: `lol-ddragon/16.24.1/Zilean#W`
 - `RUN-HAB-zilean-distorcao-no-tempo` — **Distorção no Tempo (Zilean E)** (Zilean E) · fonte: `lol-ddragon/16.24.1/Zilean#E`
-- `RUN-HAB-zilean-alteracao-temporal` — **Alteração Temporal (Zilean R)** (Zilean R) · fonte: `lol-ddragon/16.24.1/Zilean#R`
+- `RUN-HAB-zilean-alteracao-temporal` — **Aro da Segunda Chance (Zilean R)** (Zilean R) · fonte: `lol-ddragon/16.24.1/Zilean#R`
 - `RUN-HAB-zoe-brililim` — **Brililim! (Zoe P)** (Zoe P) · fonte: `lol-ddragon/16.24.1/Zoe#P`
-- `RUN-HAB-zoe-estrela-desviada` — **Estrela Desviada! (Zoe Q)** (Zoe Q) · fonte: `lol-ddragon/16.24.1/Zoe#Q`
-- `RUN-HAB-zoe-roubo-arcano` — **Roubo Arcano (Zoe W)** (Zoe W) · fonte: `lol-ddragon/16.24.1/Zoe#W`
-- `RUN-HAB-zoe-bolha-do-soninho` — **Bolha do Soninho (Zoe E)** (Zoe E) · fonte: `lol-ddragon/16.24.1/Zoe#E`
+- `RUN-HAB-zoe-estrela-desviada` — **Pedra de Curva Longa! (Zoe Q)** (Zoe Q) · fonte: `lol-ddragon/16.24.1/Zoe#Q`
+- `RUN-HAB-zoe-roubo-arcano` — **Pinça de Feitiço (Zoe W)** (Zoe W) · fonte: `lol-ddragon/16.24.1/Zoe#W`
+- `RUN-HAB-zoe-bolha-do-soninho` — **Bola de Modorra (Zoe E)** (Zoe E) · fonte: `lol-ddragon/16.24.1/Zoe#E`
 - `RUN-HAB-zoe-salto-dimensional` — **Salto Dimensional (Zoe R)** (Zoe R) · fonte: `lol-ddragon/16.24.1/Zoe#R`
 - `RUN-HAB-zyra-jardim-de-espinhos` — **Jardim de Espinhos (Zyra P)** (Zyra P) · fonte: `lol-ddragon/16.24.1/Zyra#P`
 - `RUN-HAB-zyra-farpas-mortais` — **Farpas Mortais (Zyra Q)** (Zyra Q) · fonte: `lol-ddragon/16.24.1/Zyra#Q`
@@ -2238,938 +2238,938 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 
 ## Feitiços de Legends of Runeterra (566)
 - `RUN-FEI-julgamento` — **Julgamento** (demacia) · fonte: `lor/set1/01DE007`
-- `RUN-FEI-cota-de-malha` — **Cota de Malha** (demacia) · fonte: `lor/set1/01DE013`
+- `RUN-FEI-cota-de-malha` — **Trança-de-Aro** (demacia) · fonte: `lor/set1/01DE013`
 - `RUN-FEI-reforcos` — **Reforços** (demacia) · fonte: `lor/set1/01DE014`
-- `RUN-FEI-guerreiro-solitario` — **Guerreiro Solitário** (demacia) · fonte: `lor/set1/01DE017`
-- `RUN-FEI-golpe-radiante` — **Golpe Radiante** (demacia) · fonte: `lor/set1/01DE018`
+- `RUN-FEI-guerreiro-solitario` — **Último-na-Prancha** (demacia) · fonte: `lor/set1/01DE017`
+- `RUN-FEI-golpe-radiante` — **Espelho-de-Ponta** (demacia) · fonte: `lor/set1/01DE018`
 - `RUN-FEI-mobilizando` — **Mobilizando** (demacia) · fonte: `lor/set1/01DE019`
-- `RUN-FEI-perseguicao-implacavel` — **Perseguição Implacável** (demacia) · fonte: `lor/set1/01DE021`
+- `RUN-FEI-perseguicao-implacavel` — **Batida-de-Encalço** (demacia) · fonte: `lor/set1/01DE021`
 - `RUN-FEI-deter` — **Deter** (demacia) · fonte: `lor/set1/01DE025`
-- `RUN-FEI-combate-individual` — **Combate Individual** (demacia) · fonte: `lor/set1/01DE026`
-- `RUN-FEI-en-garde` — **En Garde** (demacia) · fonte: `lor/set1/01DE027`
-- `RUN-FEI-barreira-prismatica` — **Barreira Prismática** (demacia) · fonte: `lor/set1/01DE032`
-- `RUN-FEI-em-memoria` — **Em Memória** (demacia) · fonte: `lor/set1/01DE033`
-- `RUN-FEI-por-demacia` — **Por Demacia!** (demacia) · fonte: `lor/set1/01DE035`
+- `RUN-FEI-combate-individual` — **Tira-Teima-de-Convés** (demacia) · fonte: `lor/set1/01DE026`
+- `RUN-FEI-en-garde` — **Toque de Ponta Alta** (demacia) · fonte: `lor/set1/01DE027`
+- `RUN-FEI-barreira-prismatica` — **Escotilha de Sol Firme** (demacia) · fonte: `lor/set1/01DE032`
+- `RUN-FEI-em-memoria` — **Ronda do Posto Vazio** (demacia) · fonte: `lor/set1/01DE033`
+- `RUN-FEI-por-demacia` — **Alçada do Estandarte Claro** (demacia) · fonte: `lor/set1/01DE035`
 - `RUN-FEI-ripostar` — **Ripostar** (demacia) · fonte: `lor/set1/01DE037`
-- `RUN-FEI-lado-a-lado` — **Lado a Lado** (demacia) · fonte: `lor/set1/01DE041`
-- `RUN-FEI-valor-redobrado` — **Valor Redobrado** (demacia) · fonte: `lor/set1/01DE044`
+- `RUN-FEI-lado-a-lado` — **Costas de Parede Dupla** (demacia) · fonte: `lor/set1/01DE041`
+- `RUN-FEI-valor-redobrado` — **Atadura de Fôlego Cheio** (demacia) · fonte: `lor/set1/01DE044`
 - `RUN-FEI-sucessao` — **Sucessão** (demacia) · fonte: `lor/set1/01DE047`
 - `RUN-FEI-purificar` — **Purificar** (demacia) · fonte: `lor/set1/01DE050`
-- `RUN-FEI-lampejo-congelado` — **Lampejo Congelado** (freljord) · fonte: `lor/set1/01FR001`
-- `RUN-FEI-elixir-de-ferro` — **Elixir de Ferro** (freljord) · fonte: `lor/set1/01FR004`
-- `RUN-FEI-furia-da-batalha` — **Fúria da Batalha** (freljord) · fonte: `lor/set1/01FR005`
-- `RUN-FEI-legado-glacinata` — **Legado Glacinata** (freljord) · fonte: `lor/set1/01FR006`
-- `RUN-FEI-pacto-dos-jurados-de-sangue` — **Pacto dos Jurados de Sangue** (freljord) · fonte: `lor/set1/01FR010`
-- `RUN-FEI-catalisador-das-eras` — **Catalisador das Eras** (freljord) · fonte: `lor/set1/01FR012`
+- `RUN-FEI-lampejo-congelado` — **Crosta de Punho Preso** (freljord) · fonte: `lor/set1/01FR001`
+- `RUN-FEI-elixir-de-ferro` — **Trago de Casca Dura** (freljord) · fonte: `lor/set1/01FR004`
+- `RUN-FEI-furia-da-batalha` — **Fornalha de Peito Aberto** (freljord) · fonte: `lor/set1/01FR005`
+- `RUN-FEI-legado-glacinata` — **Giz de Sal na Testa** (freljord) · fonte: `lor/set1/01FR006`
+- `RUN-FEI-pacto-dos-jurados-de-sangue` — **Nó de Palma Riscada** (freljord) · fonte: `lor/set1/01FR010`
+- `RUN-FEI-catalisador-das-eras` — **Seixo de Fornalha Azul** (freljord) · fonte: `lor/set1/01FR012`
 - `RUN-FEI-poritos` — **Poritos** (freljord) · fonte: `lor/set1/01FR016`
-- `RUN-FEI-sopro-invernal` — **Sopro Invernal** (freljord) · fonte: `lor/set1/01FR019`
+- `RUN-FEI-sopro-invernal` — **Baforada de Mar Branco** (freljord) · fonte: `lor/set1/01FR019`
 - `RUN-FEI-avalanche` — **Avalanche** (freljord) · fonte: `lor/set1/01FR020`
-- `RUN-FEI-chamado-da-mae-de-guerra` — **Chamado da Mãe de Guerra** (freljord) · fonte: `lor/set1/01FR023`
+- `RUN-FEI-chamado-da-mae-de-guerra` — **Corneta de Dente de Baleia** (freljord) · fonte: `lor/set1/01FR023`
 - `RUN-FEI-suplica` — **Súplica** (freljord) · fonte: `lor/set1/01FR029`
-- `RUN-FEI-aco-quebradico` — **Aço Quebradiço** (freljord) · fonte: `lor/set1/01FR030`
-- `RUN-FEI-ventos-rigorosos` — **Ventos Rigorosos** (freljord) · fonte: `lor/set1/01FR042`
-- `RUN-FEI-tenha-coragem` — **Tenha Coragem** (freljord) · fonte: `lor/set1/01FR046`
-- `RUN-FEI-contos-fantasticos` — **Contos Fantásticos** (freljord) · fonte: `lor/set1/01FR051`
-- `RUN-FEI-estracalhar` — **Estraçalhar** (freljord) · fonte: `lor/set1/01FR055`
-- `RUN-FEI-mentalidade-de-bando` — **Mentalidade de Bando** (freljord) · fonte: `lor/set1/01FR057`
-- `RUN-FEI-ritual-de-renovacao` — **Ritual de Renovação** (ionia) · fonte: `lor/set1/01IO001`
-- `RUN-FEI-vontade-de-ionia` — **Vontade de Ionia** (ionia) · fonte: `lor/set1/01IO002`
-- `RUN-FEI-marca-fatal` — **Marca Fatal** (ionia) · fonte: `lor/set1/01IO003`
-- `RUN-FEI-pocao-de-vida` — **Poção de Vida** (ionia) · fonte: `lor/set1/01IO004`
-- `RUN-FEI-manter-a-uniao` — **Manter a União** (ionia) · fonte: `lor/set1/01IO010`
+- `RUN-FEI-aco-quebradico` — **Mordida de Ferro Frouxo** (freljord) · fonte: `lor/set1/01FR030`
+- `RUN-FEI-ventos-rigorosos` — **Tesoura de Rajada Dupla** (freljord) · fonte: `lor/set1/01FR042`
+- `RUN-FEI-tenha-coragem` — **Tapa de Espora Quente** (freljord) · fonte: `lor/set1/01FR046`
+- `RUN-FEI-contos-fantasticos` — **Assobio de Boi Lanudo** (freljord) · fonte: `lor/set1/01FR051`
+- `RUN-FEI-estracalhar` — **Bico de Quebra-Crosta** (freljord) · fonte: `lor/set1/01FR055`
+- `RUN-FEI-mentalidade-de-bando` — **Carga de Ombro Fechado** (freljord) · fonte: `lor/set1/01FR057`
+- `RUN-FEI-ritual-de-renovacao` — **Bule de Incenso Sereno** (ionia) · fonte: `lor/set1/01IO001`
+- `RUN-FEI-vontade-de-ionia` — **Giro de Folha Branca** (ionia) · fonte: `lor/set1/01IO002`
+- `RUN-FEI-marca-fatal` — **Carimbo de Pena Trocada** (ionia) · fonte: `lor/set1/01IO003`
+- `RUN-FEI-pocao-de-vida` — **Garrafinha de Salgueiro** (ionia) · fonte: `lor/set1/01IO004`
+- `RUN-FEI-manter-a-uniao` — **Laço de Fita Trocada** (ionia) · fonte: `lor/set1/01IO010`
 - `RUN-FEI-retorno` — **Retorno** (ionia) · fonte: `lor/set1/01IO011`
-- `RUN-FEI-disciplinas-gemeas` — **Disciplinas Gêmeas** (ionia) · fonte: `lor/set1/01IO012`
+- `RUN-FEI-disciplinas-gemeas` — **Balança de Duas Guardas** (ionia) · fonte: `lor/set1/01IO012`
 - `RUN-FEI-impeto` — **Ímpeto** (ionia) · fonte: `lor/set1/01IO018`
 - `RUN-FEI-fantasma` — **Fantasma** (ionia) · fonte: `lor/set1/01IO022`
-- `RUN-FEI-alvorada-e-crepusculo` — **Alvorada e Crepúsculo** (ionia) · fonte: `lor/set1/01IO024`
-- `RUN-FEI-sementes-semeadas` — **Sementes Semeadas** (ionia) · fonte: `lor/set1/01IO029`
-- `RUN-FEI-refugio-espiritual` — **Refúgio Espiritual** (ionia) · fonte: `lor/set1/01IO037`
-- `RUN-FEI-sombra-distorcida` — **Sombra Distorcida** (ionia) · fonte: `lor/set1/01IO039`
-- `RUN-FEI-tempestade-de-aco` — **Tempestade de Aço** (ionia) · fonte: `lor/set1/01IO046`
-- `RUN-FEI-irrupcao-sombria` — **Irrupção Sombria** (ionia) · fonte: `lor/set1/01IO047`
+- `RUN-FEI-alvorada-e-crepusculo` — **Trio de Tinta e Bruma** (ionia) · fonte: `lor/set1/01IO024`
+- `RUN-FEI-sementes-semeadas` — **Punhado de Caroço Quente** (ionia) · fonte: `lor/set1/01IO029`
+- `RUN-FEI-refugio-espiritual` — **Roda de Lanternas Claras** (ionia) · fonte: `lor/set1/01IO037`
+- `RUN-FEI-sombra-distorcida` — **Vulto de Nanquim Vivo** (ionia) · fonte: `lor/set1/01IO039`
+- `RUN-FEI-tempestade-de-aco` — **Roda de Bainha Baixa** (ionia) · fonte: `lor/set1/01IO046`
+- `RUN-FEI-irrupcao-sombria` — **Estouro de Fuligem Preta** (ionia) · fonte: `lor/set1/01IO047`
 - `RUN-FEI-negacao` — **Negação** (ionia) · fonte: `lor/set1/01IO049`
-- `RUN-FEI-perspicacia-das-eras` — **Perspicácia das Eras** (ionia) · fonte: `lor/set1/01IO054`
-- `RUN-FEI-guardiao-de-ki` — **Guardião de Ki** (ionia) · fonte: `lor/set1/01IO055`
+- `RUN-FEI-perspicacia-das-eras` — **Faísca de Papel Velho** (ionia) · fonte: `lor/set1/01IO054`
+- `RUN-FEI-guardiao-de-ki` — **Casulo de Seda de Popa** (ionia) · fonte: `lor/set1/01IO055`
 - `RUN-FEI-dizimar` — **Dizimar** (noxus) · fonte: `lor/set1/01NX002`
-- `RUN-FEI-golpe-expurgante` — **Golpe Expurgante** (noxus) · fonte: `lor/set1/01NX004`
-- `RUN-FEI-reta-da-morte` — **Reta da Morte** (noxus) · fonte: `lor/set1/01NX011`
-- `RUN-FEI-estrategia-decisiva` — **Estratégia Decisiva** (noxus) · fonte: `lor/set1/01NX013`
+- `RUN-FEI-golpe-expurgante` — **Ceifa de Cabo Curto** (noxus) · fonte: `lor/set1/01NX004`
+- `RUN-FEI-reta-da-morte` — **Corredor de Dois Fios** (noxus) · fonte: `lor/set1/01NX011`
+- `RUN-FEI-estrategia-decisiva` — **Ordem de Furo Aberto** (noxus) · fonte: `lor/set1/01NX013`
 - `RUN-FEI-poder` — **Poder** (noxus) · fonte: `lor/set1/01NX019`
-- `RUN-FEI-guilhotina-de-noxus` — **Guilhotina de Noxus** (noxus) · fonte: `lor/set1/01NX022`
-- `RUN-FEI-laco-fraterno` — **Laço Fraterno** (noxus) · fonte: `lor/set1/01NX025`
-- `RUN-FEI-elixir-da-ira` — **Elixir da Ira** (noxus) · fonte: `lor/set1/01NX027`
+- `RUN-FEI-guilhotina-de-noxus` — **Gancho de Volta Dupla** (noxus) · fonte: `lor/set1/01NX022`
+- `RUN-FEI-laco-fraterno` — **Batida de Argola Gêmea** (noxus) · fonte: `lor/set1/01NX025`
+- `RUN-FEI-elixir-da-ira` — **Gota de Pimenta Rubra** (noxus) · fonte: `lor/set1/01NX027`
 - `RUN-FEI-visao` — **Visão** (noxus) · fonte: `lor/set1/01NX039`
-- `RUN-FEI-fio-da-lamina` — **Fio da Lâmina** (noxus) · fonte: `lor/set1/01NX043`
-- `RUN-FEI-transfusao` — **Transfusão** (noxus) · fonte: `lor/set1/01NX047`
+- `RUN-FEI-fio-da-lamina` — **Agulha de Manga Curta** (noxus) · fonte: `lor/set1/01NX043`
+- `RUN-FEI-transfusao` — **Sangria de Empréstimo** (noxus) · fonte: `lor/set1/01NX047`
 - `RUN-FEI-astucia` — **Astúcia** (noxus) · fonte: `lor/set1/01NX049`
-- `RUN-FEI-lotus-da-morte` — **Lótus da Morte** (noxus) · fonte: `lor/set1/01NX050`
-- `RUN-FEI-sangue-por-sangue` — **Sangue por Sangue** (noxus) · fonte: `lor/set1/01NX052`
+- `RUN-FEI-lotus-da-morte` — **Chuva de Navalha Cega** (noxus) · fonte: `lor/set1/01NX050`
+- `RUN-FEI-sangue-por-sangue` — **Ficha de Corte Pago** (noxus) · fonte: `lor/set1/01NX052`
 - `RUN-FEI-desafio` — **Desafio** (noxus) · fonte: `lor/set1/01NX053`
-- `RUN-FEI-rugido-intimidante` — **Rugido Intimidante** (noxus) · fonte: `lor/set1/01NX054`
+- `RUN-FEI-rugido-intimidante` — **Berro de Carranca Fria** (noxus) · fonte: `lor/set1/01NX054`
 - `RUN-FEI-shunpo` — **Shunpo** (noxus) · fonte: `lor/set1/01NX056`
 - `RUN-FEI-remexida` — **Remexida** (piltover-zaun) · fonte: `lor/set1/01PZ001`
-- `RUN-FEI-barragem-incendiaria` — **Barragem Incendiária** (piltover-zaun) · fonte: `lor/set1/01PZ004`
-- `RUN-FEI-transmogulador-hextec` — **Transmogulador Hextec** (piltover-zaun) · fonte: `lor/set1/01PZ005`
-- `RUN-FEI-nuvem-de-cogumelos` — **Nuvem de Cogumelos** (piltover-zaun) · fonte: `lor/set1/01PZ010`
-- `RUN-FEI-inovacao-nao-licenciada` — **Inovação Não Licenciada** (piltover-zaun) · fonte: `lor/set1/01PZ014`
-- `RUN-FEI-faisca-de-genialidade` — **Faísca de Genialidade** (piltover-zaun) · fonte: `lor/set1/01PZ016`
-- `RUN-FEI-mapa-do-sumidouro` — **Mapa do Sumidouro** (piltover-zaun) · fonte: `lor/set1/01PZ026`
-- `RUN-FEI-raio-termogenico` — **Raio Termogênico** (piltover-zaun) · fonte: `lor/set1/01PZ027`
+- `RUN-FEI-barragem-incendiaria` — **Descarga de Três Calibres** (piltover-zaun) · fonte: `lor/set1/01PZ004`
+- `RUN-FEI-transmogulador-hextec` — **Fole de Troca-Molde** (piltover-zaun) · fonte: `lor/set1/01PZ005`
+- `RUN-FEI-nuvem-de-cogumelos` — **Sopro de Mofo Amargo** (piltover-zaun) · fonte: `lor/set1/01PZ010`
+- `RUN-FEI-inovacao-nao-licenciada` — **Aranha de Caldeira Torta** (piltover-zaun) · fonte: `lor/set1/01PZ014`
+- `RUN-FEI-faisca-de-genialidade` — **Estalo de Válvula Nova** (piltover-zaun) · fonte: `lor/set1/01PZ016`
+- `RUN-FEI-mapa-do-sumidouro` — **Rascunho de Bueiro Seco** (piltover-zaun) · fonte: `lor/set1/01PZ026`
+- `RUN-FEI-raio-termogenico` — **Descarga de Tanque Seco** (piltover-zaun) · fonte: `lor/set1/01PZ027`
 - `RUN-FEI-gambiarra` — **Gambiarra** (piltover-zaun) · fonte: `lor/set1/01PZ028`
-- `RUN-FEI-choque-de-statikk` — **Choque de Statikk** (piltover-zaun) · fonte: `lor/set1/01PZ031`
-- `RUN-FEI-buscando-a-purrrfeicao` — **Buscando a Purrrfeição** (piltover-zaun) · fonte: `lor/set1/01PZ033`
-- `RUN-FEI-anime-se` — **Anime-se!** (piltover-zaun) · fonte: `lor/set1/01PZ039`
-- `RUN-FEI-copias-falsificadas` — **Cópias Falsificadas** (piltover-zaun) · fonte: `lor/set1/01PZ046`
-- `RUN-FEI-dia-do-progresso` — **Dia do Progresso!** (piltover-zaun) · fonte: `lor/set1/01PZ049`
-- `RUN-FEI-feitico-do-poder-crescente` — **Feitiço do Poder Crescente** (piltover-zaun) · fonte: `lor/set1/01PZ050`
-- `RUN-FEI-disparo-mistico` — **Disparo Místico** (piltover-zaun) · fonte: `lor/set1/01PZ052`
-- `RUN-FEI-montagem-de-sucata` — **Montagem de Sucata** (piltover-zaun) · fonte: `lor/set1/01PZ057`
+- `RUN-FEI-choque-de-statikk` — **Arco de Bobina Salgada** (piltover-zaun) · fonte: `lor/set1/01PZ031`
+- `RUN-FEI-buscando-a-purrrfeicao` — **Gato de Bronze a Vapor** (piltover-zaun) · fonte: `lor/set1/01PZ033`
+- `RUN-FEI-anime-se` — **Rojão de Boca de Cação** (piltover-zaun) · fonte: `lor/set1/01PZ039`
+- `RUN-FEI-copias-falsificadas` — **Prensa de Folha Gêmea** (piltover-zaun) · fonte: `lor/set1/01PZ046`
+- `RUN-FEI-dia-do-progresso` — **Sinalizador de Obra Nova** (piltover-zaun) · fonte: `lor/set1/01PZ049`
+- `RUN-FEI-feitico-do-poder-crescente` — **Aros de Salto Alto** (piltover-zaun) · fonte: `lor/set1/01PZ050`
+- `RUN-FEI-disparo-mistico` — **Meia-Lua de Pulso Quente** (piltover-zaun) · fonte: `lor/set1/01PZ052`
+- `RUN-FEI-montagem-de-sucata` — **Dupla de Rebite Vivo** (piltover-zaun) · fonte: `lor/set1/01PZ057`
 - `RUN-FEI-vinganca` — **Vingança** (shadow-isles) · fonte: `lor/set1/01SI001`
-- `RUN-FEI-o-tormento` — **O Tormento** (shadow-isles) · fonte: `lor/set1/01SI003`
-- `RUN-FEI-possessao` — **Possessão** (shadow-isles) · fonte: `lor/set1/01SI006`
-- `RUN-FEI-reliquia-assombrada` — **Relíquia Assombrada** (shadow-isles) · fonte: `lor/set1/01SI007`
-- `RUN-FEI-massacre-das-sombras` — **Massacre das Sombras** (shadow-isles) · fonte: `lor/set1/01SI010`
-- `RUN-FEI-a-ruina` — **A Ruína** (shadow-isles) · fonte: `lor/set1/01SI015`
-- `RUN-FEI-a-caixa` — **A Caixa** (shadow-isles) · fonte: `lor/set1/01SI019`
-- `RUN-FEI-marca-das-ilhas` — **Marca das Ilhas** (shadow-isles) · fonte: `lor/set1/01SI022`
+- `RUN-FEI-o-tormento` — **Procissão da Maré Morta** (shadow-isles) · fonte: `lor/set1/01SI003`
+- `RUN-FEI-possessao` — **Rédea de Fio Turquesa** (shadow-isles) · fonte: `lor/set1/01SI006`
+- `RUN-FEI-reliquia-assombrada` — **Bico de Lanterna Rachada** (shadow-isles) · fonte: `lor/set1/01SI007`
+- `RUN-FEI-massacre-das-sombras` — **Parelha de Galope Frio** (shadow-isles) · fonte: `lor/set1/01SI010`
+- `RUN-FEI-a-ruina` — **Varrida de Cinza Gelada** (shadow-isles) · fonte: `lor/set1/01SI015`
+- `RUN-FEI-a-caixa` — **Cadeado de Anzol Velho** (shadow-isles) · fonte: `lor/set1/01SI019`
+- `RUN-FEI-marca-das-ilhas` — **Selo de Último Fôlego** (shadow-isles) · fonte: `lor/set1/01SI022`
 - `RUN-FEI-atrocidade` — **Atrocidade** (shadow-isles) · fonte: `lor/set1/01SI025`
-- `RUN-FEI-oferendas-frescas` — **Oferendas Frescas** (shadow-isles) · fonte: `lor/set1/01SI027`
-- `RUN-FEI-alma-dividida` — **Alma Dividida** (shadow-isles) · fonte: `lor/set1/01SI028`
-- `RUN-FEI-lamento-fulminante` — **Lamento Fulminante** (shadow-isles) · fonte: `lor/set1/01SI029`
-- `RUN-FEI-lanca-negra` — **Lança Negra** (shadow-isles) · fonte: `lor/set1/01SI034`
-- `RUN-FEI-sensacao-rastejante` — **Sensação Rastejante** (shadow-isles) · fonte: `lor/set1/01SI036`
-- `RUN-FEI-banquete-cruel` — **Banquete Cruel** (shadow-isles) · fonte: `lor/set1/01SI040`
-- `RUN-FEI-absorcao-de-alma` — **Absorção de Alma** (shadow-isles) · fonte: `lor/set1/01SI045`
-- `RUN-FEI-chamado-da-nevoa` — **Chamado da Névoa** (shadow-isles) · fonte: `lor/set1/01SI046`
-- `RUN-FEI-memorias-evanescentes` — **Memórias Evanescentes** (shadow-isles) · fonte: `lor/set1/01SI047`
-- `RUN-FEI-vislumbre-do-alem` — **Vislumbre do Além** (shadow-isles) · fonte: `lor/set1/01SI049`
-- `RUN-FEI-despertar-da-ninhada` — **Despertar da Ninhada** (shadow-isles) · fonte: `lor/set1/01SI050`
-- `RUN-FEI-aperto-dos-mortos-vivos` — **Aperto dos Mortos-Vivos** (shadow-isles) · fonte: `lor/set1/01SI054`
-- `RUN-FEI-ta-avisado` — **Tá Avisado** (bilgewater) · fonte: `lor/set2/02BW001`
-- `RUN-FEI-coacao` — **Coação** (bilgewater) · fonte: `lor/set2/02BW003`
-- `RUN-FEI-mais-polvora` — **Mais Pólvora!** (bilgewater) · fonte: `lor/set2/02BW012`
+- `RUN-FEI-oferendas-frescas` — **Pedra do Chifre Gelado** (shadow-isles) · fonte: `lor/set1/01SI027`
+- `RUN-FEI-alma-dividida` — **Isca de Reflexo Pálido** (shadow-isles) · fonte: `lor/set1/01SI028`
+- `RUN-FEI-lamento-fulminante` — **Cantoria de Boca d'Água** (shadow-isles) · fonte: `lor/set1/01SI029`
+- `RUN-FEI-lanca-negra` — **Arpão de Vidro Preto** (shadow-isles) · fonte: `lor/set1/01SI034`
+- `RUN-FEI-sensacao-rastejante` — **Fresta de Pernas Finas** (shadow-isles) · fonte: `lor/set1/01SI036`
+- `RUN-FEI-banquete-cruel` — **Picada de Seda Verde** (shadow-isles) · fonte: `lor/set1/01SI040`
+- `RUN-FEI-absorcao-de-alma` — **Gole de Último Suspiro** (shadow-isles) · fonte: `lor/set1/01SI045`
+- `RUN-FEI-chamado-da-nevoa` — **Redemoinho de Puxa-Vulto** (shadow-isles) · fonte: `lor/set1/01SI046`
+- `RUN-FEI-memorias-evanescentes` — **Molde de Fumaça Curta** (shadow-isles) · fonte: `lor/set1/01SI047`
+- `RUN-FEI-vislumbre-do-alem` — **Espia de Vela Apagada** (shadow-isles) · fonte: `lor/set1/01SI049`
+- `RUN-FEI-despertar-da-ninhada` — **Choque de Ninho Aberto** (shadow-isles) · fonte: `lor/set1/01SI050`
+- `RUN-FEI-aperto-dos-mortos-vivos` — **Unheira de Tábua Podre** (shadow-isles) · fonte: `lor/set1/01SI054`
+- `RUN-FEI-ta-avisado` — **Risco no Corrimão** (bilgewater) · fonte: `lor/set2/02BW001`
+- `RUN-FEI-coacao` — **Puxão de Bordo** (bilgewater) · fonte: `lor/set2/02BW003`
+- `RUN-FEI-mais-polvora` — **Carga Dobrada no Paiol** (bilgewater) · fonte: `lor/set2/02BW012`
 - `RUN-FEI-negociarrr` — **Negociarrr** (bilgewater) · fonte: `lor/set2/02BW018`
-- `RUN-FEI-tiro-de-aviso` — **Tiro de Aviso** (bilgewater) · fonte: `lor/set2/02BW020`
-- `RUN-FEI-isca-das-profundezas` — **Isca das Profundezas** (bilgewater) · fonte: `lor/set2/02BW023`
-- `RUN-FEI-encrenca-em-dobro` — **Encrenca em Dobro** (bilgewater) · fonte: `lor/set2/02BW024`
-- `RUN-FEI-lancar-isca` — **Lançar Isca** (bilgewater) · fonte: `lor/set2/02BW025`
+- `RUN-FEI-tiro-de-aviso` — **Estalo na Amurada** (bilgewater) · fonte: `lor/set2/02BW020`
+- `RUN-FEI-isca-das-profundezas` — **Boiar de Banha** (bilgewater) · fonte: `lor/set2/02BW023`
+- `RUN-FEI-encrenca-em-dobro` — **Assobio de Beco** (bilgewater) · fonte: `lor/set2/02BW024`
+- `RUN-FEI-lancar-isca` — **Banho de Salmoura** (bilgewater) · fonte: `lor/set2/02BW025`
 - `RUN-FEI-recuperacao` — **Recuperação** (bilgewater) · fonte: `lor/set2/02BW029`
-- `RUN-FEI-dois-por-um` — **Dois por Um** (bilgewater) · fonte: `lor/set2/02BW031`
-- `RUN-FEI-elo-mental` — **Elo Mental** (bilgewater) · fonte: `lor/set2/02BW042`
-- `RUN-FEI-escolha-uma-carta` — **Escolha uma Carta** (bilgewater) · fonte: `lor/set2/02BW043`
+- `RUN-FEI-dois-por-um` — **Chumbo em Fila** (bilgewater) · fonte: `lor/set2/02BW031`
+- `RUN-FEI-elo-mental` — **Cadência de Convés** (bilgewater) · fonte: `lor/set2/02BW042`
+- `RUN-FEI-escolha-uma-carta` — **Baralho na Manga** (bilgewater) · fonte: `lor/set2/02BW043`
 - `RUN-FEI-rejeitar` — **Rejeitar** (bilgewater) · fonte: `lor/set2/02BW044`
-- `RUN-FEI-chuva-de-disparos` — **Chuva de Disparos** (bilgewater) · fonte: `lor/set2/02BW045`
+- `RUN-FEI-chuva-de-disparos` — **Vassourada de Metralha** (bilgewater) · fonte: `lor/set2/02BW045`
 - `RUN-FEI-fugitivo` — **Fugitivo** (bilgewater) · fonte: `lor/set2/02BW048`
-- `RUN-FEI-produtos-surrupiados` — **Produtos Surrupiados** (bilgewater) · fonte: `lor/set2/02BW049`
-- `RUN-FEI-trapaceiro-brincalhao` — **Trapaceiro Brincalhão** (bilgewater) · fonte: `lor/set2/02BW051`
+- `RUN-FEI-produtos-surrupiados` — **Mão na Lona** (bilgewater) · fonte: `lor/set2/02BW049`
+- `RUN-FEI-trapaceiro-brincalhao` — **Finta de Espuma** (bilgewater) · fonte: `lor/set2/02BW051`
 - `RUN-FEI-correnteza` — **Correnteza** (bilgewater) · fonte: `lor/set2/02BW054`
 - `RUN-FEI-saraivada` — **Saraivada** (bilgewater) · fonte: `lor/set2/02BW059`
-- `RUN-FEI-par-de-ases` — **Par de Ases** (bilgewater) · fonte: `lor/set2/02BW061`
-- `RUN-FEI-truque-de-mao` — **Truque de Mão** (bilgewater) · fonte: `lor/set2/02BW063`
-- `RUN-FEI-golpe-orquestrado` — **Golpe Orquestrado** (demacia) · fonte: `lor/set2/02DE001`
-- `RUN-FEI-investida-anuviante` — **Investida Anuviante** (demacia) · fonte: `lor/set2/02DE002`
-- `RUN-FEI-espirito-inflexivel` — **Espírito Inflexível** (demacia) · fonte: `lor/set2/02DE005`
-- `RUN-FEI-determinacao-guardia` — **Determinação Guardiã** (demacia) · fonte: `lor/set2/02DE007`
-- `RUN-FEI-aurora-poreal` — **Aurora Poreal** (freljord) · fonte: `lor/set2/02FR003`
-- `RUN-FEI-pegando-friagem` — **Pegando Friagem** (freljord) · fonte: `lor/set2/02FR004`
-- `RUN-FEI-furia-do-norte` — **Fúria do Norte** (freljord) · fonte: `lor/set2/02FR007`
-- `RUN-FEI-despojos-divididos` — **Despojos Divididos** (freljord) · fonte: `lor/set2/02FR010`
-- `RUN-FEI-palma-concussiva` — **Palma Concussiva** (ionia) · fonte: `lor/set2/02IO005`
-- `RUN-FEI-furia-do-dragao` — **Fúria do Dragão** (ionia) · fonte: `lor/set2/02IO007`
-- `RUN-FEI-onda-sonica` — **Onda Sônica** (ionia) · fonte: `lor/set2/02IO008`
-- `RUN-FEI-meditacao-profunda` — **Meditação Profunda** (ionia) · fonte: `lor/set2/02IO009`
+- `RUN-FEI-par-de-ases` — **Dobra de Coragem** (bilgewater) · fonte: `lor/set2/02BW061`
+- `RUN-FEI-truque-de-mao` — **Bater de Cinta** (bilgewater) · fonte: `lor/set2/02BW063`
+- `RUN-FEI-golpe-orquestrado` — **Pinça de Calçado** (demacia) · fonte: `lor/set2/02DE001`
+- `RUN-FEI-investida-anuviante` — **Rasante ao Sol** (demacia) · fonte: `lor/set2/02DE002`
+- `RUN-FEI-espirito-inflexivel` — **Voto de Casco Fechado** (demacia) · fonte: `lor/set2/02DE005`
+- `RUN-FEI-determinacao-guardia` — **Batida de Peitoral** (demacia) · fonte: `lor/set2/02DE007`
+- `RUN-FEI-aurora-poreal` — **Véu da Fornada** (freljord) · fonte: `lor/set2/02FR003`
+- `RUN-FEI-pegando-friagem` — **Mão de Geada** (freljord) · fonte: `lor/set2/02FR004`
+- `RUN-FEI-furia-do-norte` — **Urro de Inverno** (freljord) · fonte: `lor/set2/02FR007`
+- `RUN-FEI-despojos-divididos` — **Ração da Retaguarda** (freljord) · fonte: `lor/set2/02FR010`
+- `RUN-FEI-palma-concussiva` — **Tapa de Bambu Oco** (ionia) · fonte: `lor/set2/02IO005`
+- `RUN-FEI-furia-do-dragao` — **Roda de Calcanhar Quente** (ionia) · fonte: `lor/set2/02IO007`
+- `RUN-FEI-onda-sonica` — **Anel de Assobio** (ionia) · fonte: `lor/set2/02IO008`
+- `RUN-FEI-meditacao-profunda` — **Fôlego de Incenso** (ionia) · fonte: `lor/set2/02IO009`
 - `RUN-FEI-retirada` — **Retirada** (ionia) · fonte: `lor/set2/02IO010`
-- `RUN-FEI-fervor-noxiano` — **Fervor Noxiano** (noxus) · fonte: `lor/set2/02NX003`
-- `RUN-FEI-mao-da-morte` — **Mão da Morte** (noxus) · fonte: `lor/set2/02NX008`
-- `RUN-FEI-bando-voraz` — **Bando Voraz** (noxus) · fonte: `lor/set2/02NX009`
-- `RUN-FEI-equipando` — **Equipando!** (piltover-zaun) · fonte: `lor/set2/02PZ003`
+- `RUN-FEI-fervor-noxiano` — **Brasa de Chicote** (noxus) · fonte: `lor/set2/02NX003`
+- `RUN-FEI-mao-da-morte` — **Foice de Óleo Queimado** (noxus) · fonte: `lor/set2/02NX008`
+- `RUN-FEI-bando-voraz` — **Nuvem de Bico Preto** (noxus) · fonte: `lor/set2/02NX009`
+- `RUN-FEI-equipando` — **Chapa de Pistão** (piltover-zaun) · fonte: `lor/set2/02PZ003`
 - `RUN-FEI-quebra-cofres` — **Quebra-Cofres** (piltover-zaun) · fonte: `lor/set2/02PZ004`
-- `RUN-FEI-te-peguei` — **Te peguei!** (piltover-zaun) · fonte: `lor/set2/02PZ006`
-- `RUN-FEI-rastro-suspeito` — **Rastro Suspeito** (piltover-zaun) · fonte: `lor/set2/02PZ009`
-- `RUN-FEI-seiva-magica` — **Seiva Mágica** (shadow-isles) · fonte: `lor/set2/02SI005`
-- `RUN-FEI-atirar-mudas` — **Atirar Mudas** (shadow-isles) · fonte: `lor/set2/02SI009`
-- `RUN-FEI-custos-afundados` — **Custos Afundados** (bilgewater) · fonte: `lor/set3/03BW005`
+- `RUN-FEI-te-peguei` — **Lampejo de Beco** (piltover-zaun) · fonte: `lor/set2/02PZ006`
+- `RUN-FEI-rastro-suspeito` — **Engenhoca de Cais** (piltover-zaun) · fonte: `lor/set2/02PZ009`
+- `RUN-FEI-seiva-magica` — **Gota de Casca Viva** (shadow-isles) · fonte: `lor/set2/02SI005`
+- `RUN-FEI-atirar-mudas` — **Semente de Briga** (shadow-isles) · fonte: `lor/set2/02SI009`
+- `RUN-FEI-custos-afundados` — **Ancoradouro Fundo** (bilgewater) · fonte: `lor/set3/03BW005`
 - `RUN-FEI-extorsao` — **Extorsão** (bilgewater) · fonte: `lor/set3/03BW009`
-- `RUN-FEI-rango-no-rio` — **Rango no Rio** (bilgewater) · fonte: `lor/set3/03BW010`
-- `RUN-FEI-macacos-me-mordam` — **Macacos me Mordam** (bilgewater) · fonte: `lor/set3/03BW014`
+- `RUN-FEI-rango-no-rio` — **Barriga de Escama** (bilgewater) · fonte: `lor/set3/03BW010`
+- `RUN-FEI-macacos-me-mordam` — **Bicho de Estopim** (bilgewater) · fonte: `lor/set3/03BW014`
 - `RUN-FEI-barcobum` — **Barcobum** (bilgewater) · fonte: `lor/set3/03BW016`
-- `RUN-FEI-pandemonio-explosivo` — **Pandemônio Explosivo** (bilgewater) · fonte: `lor/set3/03BW020`
+- `RUN-FEI-pandemonio-explosivo` — **Debandada de Pavio** (bilgewater) · fonte: `lor/set3/03BW020`
 - `RUN-FEI-confronto` — **Confronto** (demacia) · fonte: `lor/set3/03DE001`
-- `RUN-FEI-golpe-incansavel` — **Golpe Incansável** (demacia) · fonte: `lor/set3/03DE002`
-- `RUN-FEI-por-aqueles-que-cairam` — **Por Aqueles Que Caíram** (demacia) · fonte: `lor/set3/03DE012`
-- `RUN-FEI-visao-agucada` — **Visão Aguçada** (demacia) · fonte: `lor/set3/03DE014`
-- `RUN-FEI-sopro-ardente` — **Sopro Ardente** (demacia) · fonte: `lor/set3/03DE025`
-- `RUN-FEI-cantico-dos-trolls` — **Cântico dos Trolls** (freljord) · fonte: `lor/set3/03FR002`
-- `RUN-FEI-rugido-revigorante` — **Rugido Revigorante** (freljord) · fonte: `lor/set3/03FR004`
-- `RUN-FEI-terremoto-glacial` — **Terremoto Glacial** (freljord) · fonte: `lor/set3/03FR008`
-- `RUN-FEI-convocando-a-natureza` — **Convocando a Natureza** (freljord) · fonte: `lor/set3/03FR018`
-- `RUN-FEI-vozes-dos-ancestrais` — **Vozes dos Ancestrais** (freljord) · fonte: `lor/set3/03FR019`
-- `RUN-FEI-feel-the-rush` — **Feel the Rush** (freljord) · fonte: `lor/set3/03FR022`
-- `RUN-FEI-dadivas-dos-trolls` — **Dádivas dos Trolls** (freljord) · fonte: `lor/set3/03FR025`
-- `RUN-FEI-volta-ao-lar` — **Volta ao Lar** (ionia) · fonte: `lor/set3/03IO005`
-- `RUN-FEI-caprichos` — **Caprichos!** (ionia) · fonte: `lor/set3/03IO008`
-- `RUN-FEI-determinacao-individual` — **Determinação Individual** (ionia) · fonte: `lor/set3/03IO019`
-- `RUN-FEI-nananinanao` — **Nananinanão!** (ionia) · fonte: `lor/set3/03IO020`
-- `RUN-FEI-go-get-it` — **Go Get It** (ionia) · fonte: `lor/set3/03IO022`
-- `RUN-FEI-punhos-pulsantes` — **Punhos Pulsantes** (ionia) · fonte: `lor/set3/03IO025`
-- `RUN-FEI-os-ceus-caem` — **Os Céus Caem** (mount-targon) · fonte: `lor/set3/03MT002`
-- `RUN-FEI-ninhada-de-dragao` — **Ninhada de Dragão** (mount-targon) · fonte: `lor/set3/03MT003`
-- `RUN-FEI-caminhos-divergentes` — **Caminhos Divergentes** (mount-targon) · fonte: `lor/set3/03MT005`
+- `RUN-FEI-golpe-incansavel` — **Choque de Aço Quente** (demacia) · fonte: `lor/set3/03DE002`
+- `RUN-FEI-por-aqueles-que-cairam` — **Chamado do Estandarte Roto** (demacia) · fonte: `lor/set3/03DE012`
+- `RUN-FEI-visao-agucada` — **Olho de Vigia** (demacia) · fonte: `lor/set3/03DE014`
+- `RUN-FEI-sopro-ardente` — **Bafo de Braseiro Alto** (demacia) · fonte: `lor/set3/03DE025`
+- `RUN-FEI-cantico-dos-trolls` — **Coro de Cascalho** (freljord) · fonte: `lor/set3/03FR002`
+- `RUN-FEI-rugido-revigorante` — **Bramido de Pinhal** (freljord) · fonte: `lor/set3/03FR004`
+- `RUN-FEI-terremoto-glacial` — **Racha da Geleira** (freljord) · fonte: `lor/set3/03FR008`
+- `RUN-FEI-convocando-a-natureza` — **Buzina de Chifre** (freljord) · fonte: `lor/set3/03FR018`
+- `RUN-FEI-vozes-dos-ancestrais` — **Escuta de Musgo Branco** (freljord) · fonte: `lor/set3/03FR019`
+- `RUN-FEI-feel-the-rush` — **Marcha dos Dois Fiordes** (freljord) · fonte: `lor/set3/03FR022`
+- `RUN-FEI-dadivas-dos-trolls` — **Pasta de Musgo Frio** (freljord) · fonte: `lor/set3/03FR025`
+- `RUN-FEI-volta-ao-lar` — **Leque de Pétala** (ionia) · fonte: `lor/set3/03IO005`
+- `RUN-FEI-caprichos` — **Troça do Esquilo** (ionia) · fonte: `lor/set3/03IO008`
+- `RUN-FEI-determinacao-individual` — **Clareira do Soprar Único** (ionia) · fonte: `lor/set3/03IO019`
+- `RUN-FEI-nananinanao` — **Fita de Desdém** (ionia) · fonte: `lor/set3/03IO020`
+- `RUN-FEI-go-get-it` — **Sombra de Pano** (ionia) · fonte: `lor/set3/03IO022`
+- `RUN-FEI-punhos-pulsantes` — **Atadura de Compasso** (ionia) · fonte: `lor/set3/03IO025`
+- `RUN-FEI-os-ceus-caem` — **Chuva de Calhaus Brancos** (mount-targon) · fonte: `lor/set3/03MT002`
+- `RUN-FEI-ninhada-de-dragao` — **Assobio da Encosta** (mount-targon) · fonte: `lor/set3/03MT003`
+- `RUN-FEI-caminhos-divergentes` — **Fio de Ouro na Serra** (mount-targon) · fonte: `lor/set3/03MT005`
 - `RUN-FEI-desejo` — **Desejo** (mount-targon) · fonte: `lor/set3/03MT008`
-- `RUN-FEI-desolacao-lunar` — **Desolação Lunar** (mount-targon) · fonte: `lor/set3/03MT013`
-- `RUN-FEI-contemple-o-infinito` — **Contemple o Infinito** (mount-targon) · fonte: `lor/set3/03MT015`
-- `RUN-FEI-marca-do-mensageiro` — **Marca do Mensageiro** (mount-targon) · fonte: `lor/set3/03MT017`
+- `RUN-FEI-desolacao-lunar` — **Nevoeiro de Chumbo** (mount-targon) · fonte: `lor/set3/03MT013`
+- `RUN-FEI-contemple-o-infinito` — **Sinal do Ar Fino** (mount-targon) · fonte: `lor/set3/03MT015`
+- `RUN-FEI-marca-do-mensageiro` — **Pegada de Latão** (mount-targon) · fonte: `lor/set3/03MT017`
 - `RUN-FEI-bastiao` — **Bastião** (mount-targon) · fonte: `lor/set3/03MT019`
-- `RUN-FEI-clarao-solar` — **Clarão Solar** (mount-targon) · fonte: `lor/set3/03MT023`
-- `RUN-FEI-fragmentos-da-montanha` — **Fragmentos da Montanha** (mount-targon) · fonte: `lor/set3/03MT025`
-- `RUN-FEI-lamina-zenite` — **Lâmina Zênite** (mount-targon) · fonte: `lor/set3/03MT027`
-- `RUN-FEI-cascata-livida` — **Cascata Lívida** (mount-targon) · fonte: `lor/set3/03MT035`
-- `RUN-FEI-bencao-targonense` — **Bênção Targonense** (mount-targon) · fonte: `lor/set3/03MT036`
-- `RUN-FEI-roubo-arcano` — **Roubo Arcano** (mount-targon) · fonte: `lor/set3/03MT042`
-- `RUN-FEI-protecao-astral` — **Proteção Astral** (mount-targon) · fonte: `lor/set3/03MT045`
-- `RUN-FEI-toque-conselheiro` — **Toque Conselheiro** (mount-targon) · fonte: `lor/set3/03MT051`
-- `RUN-FEI-bolha-do-soninho` — **Bolha do Soninho** (mount-targon) · fonte: `lor/set3/03MT074`
-- `RUN-FEI-luz-matinal` — **Luz Matinal** (mount-targon) · fonte: `lor/set3/03MT082`
-- `RUN-FEI-formando-estrelas` — **Formando Estrelas** (mount-targon) · fonte: `lor/set3/03MT084`
+- `RUN-FEI-clarao-solar` — **Coluna do Meio-Dia** (mount-targon) · fonte: `lor/set3/03MT023`
+- `RUN-FEI-fragmentos-da-montanha` — **Lascas de Quartzo Morno** (mount-targon) · fonte: `lor/set3/03MT025`
+- `RUN-FEI-lamina-zenite` — **Pique de Sol Alto** (mount-targon) · fonte: `lor/set3/03MT027`
+- `RUN-FEI-cascata-livida` — **Fio de Prata Noturna** (mount-targon) · fonte: `lor/set3/03MT035`
+- `RUN-FEI-bencao-targonense` — **Lastro de Granito Claro** (mount-targon) · fonte: `lor/set3/03MT036`
+- `RUN-FEI-roubo-arcano` — **Pinça de Feitiço** (mount-targon) · fonte: `lor/set3/03MT042`
+- `RUN-FEI-protecao-astral` — **Bandagem de Estrelas** (mount-targon) · fonte: `lor/set3/03MT045`
+- `RUN-FEI-toque-conselheiro` — **Mão de Guia** (mount-targon) · fonte: `lor/set3/03MT051`
+- `RUN-FEI-bolha-do-soninho` — **Bola de Modorra** (mount-targon) · fonte: `lor/set3/03MT074`
+- `RUN-FEI-luz-matinal` — **Claridade da Barra** (mount-targon) · fonte: `lor/set3/03MT082`
+- `RUN-FEI-formando-estrelas` — **Risco de Astrolábio** (mount-targon) · fonte: `lor/set3/03MT084`
 - `RUN-FEI-quietude` — **Quietude** (mount-targon) · fonte: `lor/set3/03MT085`
-- `RUN-FEI-constelario-maneirissimo` — **Constelário Maneiríssimo** (mount-targon) · fonte: `lor/set3/03MT091`
-- `RUN-FEI-estrela-desviada` — **Estrela Desviada** (mount-targon) · fonte: `lor/set3/03MT093`
-- `RUN-FEI-vigor-solar` — **Vigor Solar** (mount-targon) · fonte: `lor/set3/03MT098`
-- `RUN-FEI-out-of-the-way` — **Out Of The Way** (mount-targon) · fonte: `lor/set3/03MT110`
-- `RUN-FEI-presentes-do-alem` — **Presentes do Além** (mount-targon) · fonte: `lor/set3/03MT215`
-- `RUN-FEI-osso-estelar` — **Osso Estelar** (mount-targon) · fonte: `lor/set3/03MT218`
-- `RUN-FEI-punho-de-arma` — **Punho de Arma** (noxus) · fonte: `lor/set3/03NX006`
-- `RUN-FEI-terra-abrasada` — **Terra Abrasada** (noxus) · fonte: `lor/set3/03NX013`
-- `RUN-FEI-determinacao-afiada` — **Determinação Afiada** (noxus) · fonte: `lor/set3/03NX014`
-- `RUN-FEI-tecnicas-de-sobrevivencia` — **Técnicas de Sobrevivência** (noxus) · fonte: `lor/set3/03NX015`
+- `RUN-FEI-constelario-maneirissimo` — **Rabisco de Céu** (mount-targon) · fonte: `lor/set3/03MT091`
+- `RUN-FEI-estrela-desviada` — **Pedra de Curva Longa** (mount-targon) · fonte: `lor/set3/03MT093`
+- `RUN-FEI-vigor-solar` — **Quentura de Escudo** (mount-targon) · fonte: `lor/set3/03MT098`
+- `RUN-FEI-out-of-the-way` — **Vento que Crava** (mount-targon) · fonte: `lor/set3/03MT110`
+- `RUN-FEI-presentes-do-alem` — **Mesa de Cinco Luas** (mount-targon) · fonte: `lor/set3/03MT215`
+- `RUN-FEI-osso-estelar` — **Lasca de Marfim Claro** (mount-targon) · fonte: `lor/set3/03MT218`
+- `RUN-FEI-punho-de-arma` — **Aperto de Cabo Quente** (noxus) · fonte: `lor/set3/03NX006`
+- `RUN-FEI-terra-abrasada` — **Chuva de Estaca Acesa** (noxus) · fonte: `lor/set3/03NX013`
+- `RUN-FEI-determinacao-afiada` — **Lâmina no Queixo** (noxus) · fonte: `lor/set3/03NX014`
+- `RUN-FEI-tecnicas-de-sobrevivencia` — **Nó de Pano Seco** (noxus) · fonte: `lor/set3/03NX015`
 - `RUN-FEI-apreender` — **Apreender** (noxus) · fonte: `lor/set3/03NX018`
-- `RUN-FEI-caca-aos-fracos` — **Caça aos Fracos** (noxus) · fonte: `lor/set3/03NX019`
-- `RUN-FEI-garras-selvagens` — **Garras Selvagens** (noxus) · fonte: `lor/set3/03NX022`
-- `RUN-FEI-raio-da-morte-mk-1` — **Raio da Morte – Mk 1** (piltover-zaun) · fonte: `lor/set3/03PZ004`
-- `RUN-FEI-pos-choque` — **Pós-choque** (piltover-zaun) · fonte: `lor/set3/03PZ011`
-- `RUN-FEI-melhoria-iterada` — **Melhoria Iterada** (piltover-zaun) · fonte: `lor/set3/03PZ013`
-- `RUN-FEI-criacoes-calculadas` — **Criações Calculadas** (piltover-zaun) · fonte: `lor/set3/03PZ014`
-- `RUN-FEI-improbulador-trivolt` — **Improbulador Trivolt** (piltover-zaun) · fonte: `lor/set3/03PZ017`
-- `RUN-FEI-canhao-de-poros` — **Canhão de Poros** (piltover-zaun) · fonte: `lor/set3/03PZ018`
-- `RUN-FEI-give-it-all` — **Give It All** (piltover-zaun) · fonte: `lor/set3/03PZ022`
-- `RUN-FEI-teste-de-tensao` — **Teste de Tensão** (piltover-zaun) · fonte: `lor/set3/03PZ025`
-- `RUN-FEI-horror-indescritivel` — **Horror Indescritível** (shadow-isles) · fonte: `lor/set3/03SI002`
-- `RUN-FEI-sombras-perseguidoras` — **Sombras Perseguidoras** (shadow-isles) · fonte: `lor/set3/03SI004`
-- `RUN-FEI-protecao-das-trevas` — **Proteção das Trevas** (shadow-isles) · fonte: `lor/set3/03SI007`
+- `RUN-FEI-caca-aos-fracos` — **Olho no Mais Magro** (noxus) · fonte: `lor/set3/03NX019`
+- `RUN-FEI-garras-selvagens` — **Arremetida de Unha Baixa** (noxus) · fonte: `lor/set3/03NX022`
+- `RUN-FEI-raio-da-morte-mk-1` — **Faísca de Cobre Curto** (piltover-zaun) · fonte: `lor/set3/03PZ004`
+- `RUN-FEI-pos-choque` — **Marretada de Pistão** (piltover-zaun) · fonte: `lor/set3/03PZ011`
+- `RUN-FEI-melhoria-iterada` — **Gabarito de Remendo** (piltover-zaun) · fonte: `lor/set3/03PZ013`
+- `RUN-FEI-criacoes-calculadas` — **Três Gavetas de Bronze** (piltover-zaun) · fonte: `lor/set3/03PZ014`
+- `RUN-FEI-improbulador-trivolt` — **Maçarico de Três Bicos** (piltover-zaun) · fonte: `lor/set3/03PZ017`
+- `RUN-FEI-canhao-de-poros` — **Trombone de Cuícas** (piltover-zaun) · fonte: `lor/set3/03PZ018`
+- `RUN-FEI-give-it-all` — **Rede de Dínamo Comum** (piltover-zaun) · fonte: `lor/set3/03PZ022`
+- `RUN-FEI-teste-de-tensao` — **Válvula no Vermelho** (piltover-zaun) · fonte: `lor/set3/03PZ025`
+- `RUN-FEI-horror-indescritivel` — **Mão de Maré Fria** (shadow-isles) · fonte: `lor/set3/03SI002`
+- `RUN-FEI-sombras-perseguidoras` — **Quatro Ecos no Lodo** (shadow-isles) · fonte: `lor/set3/03SI004`
+- `RUN-FEI-protecao-das-trevas` — **Capote de Bruma Salgada** (shadow-isles) · fonte: `lor/set3/03SI007`
 - `RUN-FEI-derrocada` — **Derrocada** (shadow-isles) · fonte: `lor/set3/03SI008`
-- `RUN-FEI-passagem-imerecida` — **Passagem Imerecida** (shadow-isles) · fonte: `lor/set3/03SI012`
-- `RUN-FEI-nevoas-etereas` — **Névoas Etéreas** (shadow-isles) · fonte: `lor/set3/03SI013`
-- `RUN-FEI-sombras-invasoras` — **Sombras Invasoras** (shadow-isles) · fonte: `lor/set3/03SI014`
-- `RUN-FEI-go-hard` — **Go Hard** (shadow-isles) · fonte: `lor/set3/03SI016`
+- `RUN-FEI-passagem-imerecida` — **Pedágio do Lampião Enferrujado** (shadow-isles) · fonte: `lor/set3/03SI012`
+- `RUN-FEI-nevoas-etereas` — **Vigília de Espuma Verde** (shadow-isles) · fonte: `lor/set3/03SI013`
+- `RUN-FEI-sombras-invasoras` — **Pacto da Única Bordada** (shadow-isles) · fonte: `lor/set3/03SI014`
+- `RUN-FEI-go-hard` — **Cadência de Sangria** (shadow-isles) · fonte: `lor/set3/03SI016`
 - `RUN-FEI-gula` — **Gula** (shadow-isles) · fonte: `lor/set3/03SI018`
-- `RUN-FEI-espeto-de-osso` — **Espeto de Osso** (bilgewater) · fonte: `lor/set4/04BW002`
-- `RUN-FEI-isca-de-sangue` — **Isca de Sangue** (bilgewater) · fonte: `lor/set4/04BW004`
-- `RUN-FEI-a-lista` — **A Lista** (bilgewater) · fonte: `lor/set4/04BW006`
-- `RUN-FEI-riquezas-perdidas` — **Riquezas Perdidas** (bilgewater) · fonte: `lor/set4/04BW008`
-- `RUN-FEI-arpao-de-monstros` — **Arpão de Monstros** (bilgewater) · fonte: `lor/set4/04BW010`
-- `RUN-FEI-dados-viciados` — **Dados Viciados** (bilgewater) · fonte: `lor/set4/04BW011`
-- `RUN-FEI-todos-alinhados` — **Todos Alinhados** (bilgewater) · fonte: `lor/set4/04BW014`
-- `RUN-FEI-egide-de-ouro` — **Égide de Ouro** (demacia) · fonte: `lor/set4/04DE002`
+- `RUN-FEI-espeto-de-osso` — **Estaca de Mandíbula** (bilgewater) · fonte: `lor/set4/04BW002`
+- `RUN-FEI-isca-de-sangue` — **Caneca de Tripa Rala** (bilgewater) · fonte: `lor/set4/04BW004`
+- `RUN-FEI-a-lista` — **Caderno do Nome Riscado** (bilgewater) · fonte: `lor/set4/04BW006`
+- `RUN-FEI-riquezas-perdidas` — **Caixote de Maré Morta** (bilgewater) · fonte: `lor/set4/04BW008`
+- `RUN-FEI-arpao-de-monstros` — **Trava-Mandíbula de Ferro** (bilgewater) · fonte: `lor/set4/04BW010`
+- `RUN-FEI-dados-viciados` — **Osso de Chumbo Torto** (bilgewater) · fonte: `lor/set4/04BW011`
+- `RUN-FEI-todos-alinhados` — **Barril no Pavio Curto** (bilgewater) · fonte: `lor/set4/04BW014`
+- `RUN-FEI-egide-de-ouro` — **Bandeira de Chapa Limpa** (demacia) · fonte: `lor/set4/04DE002`
 - `RUN-FEI-cataclisma` — **Cataclisma** (demacia) · fonte: `lor/set4/04DE003`
-- `RUN-FEI-destreza-em-campo` — **Destreza em Campo** (demacia) · fonte: `lor/set4/04DE006`
-- `RUN-FEI-ascensao-de-campanha` — **Ascensão de Campanha** (demacia) · fonte: `lor/set4/04DE012`
+- `RUN-FEI-destreza-em-campo` — **Aperto de Correia** (demacia) · fonte: `lor/set4/04DE006`
+- `RUN-FEI-ascensao-de-campanha` — **Divisa de Lama Fresca** (demacia) · fonte: `lor/set4/04DE012`
 - `RUN-FEI-sepultamento` — **Sepultamento** (freljord) · fonte: `lor/set4/04FR007`
-- `RUN-FEI-estilhaco-de-gelo` — **Estilhaço de Gelo** (freljord) · fonte: `lor/set4/04FR009`
-- `RUN-FEI-tres-irmas` — **Três Irmãs** (freljord) · fonte: `lor/set4/04FR010`
-- `RUN-FEI-sucumba-ao-frio` — **Sucumba ao Frio** (freljord) · fonte: `lor/set4/04FR011`
-- `RUN-FEI-clausura-gelida` — **Clausura Gélida** (freljord) · fonte: `lor/set4/04FR012`
-- `RUN-FEI-resistencia-ao-frio` — **Resistência ao Frio** (freljord) · fonte: `lor/set4/04FR013`
-- `RUN-FEI-despojos-de-guerra` — **Despojos de Guerra** (freljord) · fonte: `lor/set4/04FR016`
-- `RUN-FEI-dadiva-ancestral` — **Dádiva Ancestral** (freljord) · fonte: `lor/set4/04FR017`
-- `RUN-FEI-lamina-da-vanguarda` — **Lâmina da Vanguarda** (ionia) · fonte: `lor/set4/04IO003`
-- `RUN-FEI-sincopacao` — **Sincopação** (ionia) · fonte: `lor/set4/04IO007`
-- `RUN-FEI-danca-desafiadora` — **Dança Desafiadora** (ionia) · fonte: `lor/set4/04IO008`
-- `RUN-FEI-conduzir-e-seguir` — **Conduzir e Seguir** (ionia) · fonte: `lor/set4/04IO011`
-- `RUN-FEI-sombras-do-passado` — **Sombras do Passado** (ionia) · fonte: `lor/set4/04IO012`
-- `RUN-FEI-epifania-constelada` — **Epifania Constelada** (mount-targon) · fonte: `lor/set4/04MT006`
-- `RUN-FEI-estrondar-terreno` — **Estrondar Terreno ** (mount-targon) · fonte: `lor/set4/04MT007`
-- `RUN-FEI-convocacao-do-destino` — **Convocação do Destino** (mount-targon) · fonte: `lor/set4/04MT012`
-- `RUN-FEI-alinhamento-celeste` — **Alinhamento Celeste** (mount-targon) · fonte: `lor/set4/04MT015`
+- `RUN-FEI-estilhaco-de-gelo` — **Saraivada de Vidro Branco** (freljord) · fonte: `lor/set4/04FR009`
+- `RUN-FEI-tres-irmas` — **Três Marcas da Tundra** (freljord) · fonte: `lor/set4/04FR010`
+- `RUN-FEI-sucumba-ao-frio` — **Crosta que Trava o Punho** (freljord) · fonte: `lor/set4/04FR011`
+- `RUN-FEI-clausura-gelida` — **Inverno de Caixões Azuis** (freljord) · fonte: `lor/set4/04FR012`
+- `RUN-FEI-resistencia-ao-frio` — **Couro de Vento Norte** (freljord) · fonte: `lor/set4/04FR013`
+- `RUN-FEI-despojos-de-guerra` — **Brinde no Chifre Rachado** (freljord) · fonte: `lor/set4/04FR016`
+- `RUN-FEI-dadiva-ancestral` — **Bafo dos Velhos de Osso** (freljord) · fonte: `lor/set4/04FR017`
+- `RUN-FEI-lamina-da-vanguarda` — **Revoada de Andorinhas de Aço** (ionia) · fonte: `lor/set4/04IO003`
+- `RUN-FEI-sincopacao` — **Troca de Sapatos no Ar** (ionia) · fonte: `lor/set4/04IO007`
+- `RUN-FEI-danca-desafiadora` — **Giro da Recusa Cortante** (ionia) · fonte: `lor/set4/04IO008`
+- `RUN-FEI-conduzir-e-seguir` — **Passo de Bambu Quebrado** (ionia) · fonte: `lor/set4/04IO011`
+- `RUN-FEI-sombras-do-passado` — **Tropa de Fumaça em Pé** (ionia) · fonte: `lor/set4/04IO012`
+- `RUN-FEI-epifania-constelada` — **Vigília do Céu Aberto** (mount-targon) · fonte: `lor/set4/04MT006`
+- `RUN-FEI-estrondar-terreno` — **Coice de Escarpa ** (mount-targon) · fonte: `lor/set4/04MT007`
+- `RUN-FEI-convocacao-do-destino` — **Coluna de Meio-Dia** (mount-targon) · fonte: `lor/set4/04MT012`
+- `RUN-FEI-alinhamento-celeste` — **Roda de Alvorada e Luar** (mount-targon) · fonte: `lor/set4/04MT015`
 - `RUN-FEI-mimica` — **Mímica** (noxus) · fonte: `lor/set4/04NX001`
-- `RUN-FEI-palavras-sussurradas` — **Palavras Sussurradas** (noxus) · fonte: `lor/set4/04NX002`
-- `RUN-FEI-sigilo-de-malicia` — **Sigilo de Malícia** (noxus) · fonte: `lor/set4/04NX003`
-- `RUN-FEI-lamina-espinhosa` — **Lâmina Espinhosa** (noxus) · fonte: `lor/set4/04NX009`
-- `RUN-FEI-negocios-sangrentos` — **Negócios Sangrentos** (noxus) · fonte: `lor/set4/04NX015`
-- `RUN-FEI-a-uniao-faz-a-forca` — **A União Faz a Força** (noxus) · fonte: `lor/set4/04NX017`
+- `RUN-FEI-palavras-sussurradas` — **Recado de Muro Baixo** (noxus) · fonte: `lor/set4/04NX002`
+- `RUN-FEI-sigilo-de-malicia` — **Ferro de Espinho Ardente** (noxus) · fonte: `lor/set4/04NX003`
+- `RUN-FEI-lamina-espinhosa` — **Serra de Ferrugem Quente** (noxus) · fonte: `lor/set4/04NX009`
+- `RUN-FEI-negocios-sangrentos` — **Quitação de Cera Carmesim** (noxus) · fonte: `lor/set4/04NX015`
+- `RUN-FEI-a-uniao-faz-a-forca` — **Marcha dos Dois Machados** (noxus) · fonte: `lor/set4/04NX017`
 - `RUN-FEI-giratempo` — **Giratempo** (piltover-zaun) · fonte: `lor/set4/04PZ003`
-- `RUN-FEI-artimanha-temporal` — **Artimanha Temporal** (piltover-zaun) · fonte: `lor/set4/04PZ007`
-- `RUN-FEI-cronologias-simultaneas` — **Cronologias Simultâneas** (piltover-zaun) · fonte: `lor/set4/04PZ010`
-- `RUN-FEI-jogada-anunciada` — **Jogada Anunciada** (piltover-zaun) · fonte: `lor/set4/04PZ011`
-- `RUN-FEI-pico-de-producao` — **Pico de Produção** (piltover-zaun) · fonte: `lor/set4/04PZ014`
-- `RUN-FEI-gloriosa-evolucao` — **Gloriosa Evolução** (piltover-zaun) · fonte: `lor/set4/04PZ017`
-- `RUN-FEI-peso-do-julgamento` — **Peso do Julgamento** (shurima) · fonte: `lor/set4/04SH004`
-- `RUN-FEI-ataque-sifao` — **Ataque Sifão** (shurima) · fonte: `lor/set4/04SH016`
-- `RUN-FEI-ritual-de-dominancia` — **Ritual de Dominância** (shurima) · fonte: `lor/set4/04SH018`
-- `RUN-FEI-alteracao-temporal` — **Alteração Temporal** (shurima) · fonte: `lor/set4/04SH030`
-- `RUN-FEI-futuro-promissor` — **Futuro Promissor** (shurima) · fonte: `lor/set4/04SH031`
-- `RUN-FEI-dia-do-pagamento` — **Dia do Pagamento** (shurima) · fonte: `lor/set4/04SH035`
-- `RUN-FEI-terra-desfiada` — **Terra Desfiada** (shurima) · fonte: `lor/set4/04SH037`
-- `RUN-FEI-areias-oscilantes` — **Areias Oscilantes** (shurima) · fonte: `lor/set4/04SH043`
+- `RUN-FEI-artimanha-temporal` — **Lupa de Três Riscos** (piltover-zaun) · fonte: `lor/set4/04PZ007`
+- `RUN-FEI-cronologias-simultaneas` — **Banca de Três Moldes** (piltover-zaun) · fonte: `lor/set4/04PZ010`
+- `RUN-FEI-jogada-anunciada` — **Risco de Giz no Horizonte** (piltover-zaun) · fonte: `lor/set4/04PZ011`
+- `RUN-FEI-pico-de-producao` — **Caldeira no Talo** (piltover-zaun) · fonte: `lor/set4/04PZ014`
+- `RUN-FEI-gloriosa-evolucao` — **Forja de Corpo Unido** (piltover-zaun) · fonte: `lor/set4/04PZ017`
+- `RUN-FEI-peso-do-julgamento` — **Prumo de Arenito Quente** (shurima) · fonte: `lor/set4/04SH004`
+- `RUN-FEI-ataque-sifao` — **Lança do Sopro Recolhido** (shurima) · fonte: `lor/set4/04SH016`
+- `RUN-FEI-ritual-de-dominancia` — **Tributo de Areia e Sopro** (shurima) · fonte: `lor/set4/04SH018`
+- `RUN-FEI-alteracao-temporal` — **Aro da Segunda Chance** (shurima) · fonte: `lor/set4/04SH030`
+- `RUN-FEI-futuro-promissor` — **Espelhos de Colheita Dupla** (shurima) · fonte: `lor/set4/04SH031`
+- `RUN-FEI-dia-do-pagamento` — **Troco de Bazar Seco** (shurima) · fonte: `lor/set4/04SH035`
+- `RUN-FEI-terra-desfiada` — **Valas de Cascalho Solto** (shurima) · fonte: `lor/set4/04SH037`
+- `RUN-FEI-areias-oscilantes` — **Maremoto de Pó Quente** (shurima) · fonte: `lor/set4/04SH043`
 - `RUN-FEI-exaustao` — **Exaustão** (shurima) · fonte: `lor/set4/04SH045`
-- `RUN-FEI-ritual-de-negacao` — **Ritual de Negação** (shurima) · fonte: `lor/set4/04SH059`
-- `RUN-FEI-tempo-engarrafado` — **Tempo Engarrafado** (shurima) · fonte: `lor/set4/04SH066`
-- `RUN-FEI-predador-desumano` — **Predador Desumano** (shurima) · fonte: `lor/set4/04SH069`
+- `RUN-FEI-ritual-de-negacao` — **Cortina que Cala Magia** (shurima) · fonte: `lor/set4/04SH059`
+- `RUN-FEI-tempo-engarrafado` — **Ampola de Areia Rápida** (shurima) · fonte: `lor/set4/04SH066`
+- `RUN-FEI-predador-desumano` — **Faro de Jacaré de Duna** (shurima) · fonte: `lor/set4/04SH069`
 - `RUN-FEI-indigno` — **Indigno** (shurima) · fonte: `lor/set4/04SH070`
-- `RUN-FEI-decreto-do-imperador` — **Decreto do Imperador** (shurima) · fonte: `lor/set4/04SH075`
-- `RUN-FEI-ampulheta-ancestral` — **Ampulheta Ancestral** (shurima) · fonte: `lor/set4/04SH076`
-- `RUN-FEI-areias-videntes` — **Areias Videntes** (shurima) · fonte: `lor/set4/04SH079`
-- `RUN-FEI-convocacao-do-bando` — **Convocação do Bando** (shurima) · fonte: `lor/set4/04SH080`
-- `RUN-FEI-caminho-ruinoso` — **Caminho Ruinoso** (shurima) · fonte: `lor/set4/04SH082`
-- `RUN-FEI-pressagio-voraz` — **Presságio Voraz** (shurima) · fonte: `lor/set4/04SH083`
-- `RUN-FEI-chegou-a-hora` — **Chegou A Hora** (shurima) · fonte: `lor/set4/04SH092`
-- `RUN-FEI-pedra-esculpida` — **Pedra Esculpida** (shurima) · fonte: `lor/set4/04SH093`
-- `RUN-FEI-surja` — **Surja!** (shurima) · fonte: `lor/set4/04SH099`
-- `RUN-FEI-preparacao-cautelosa` — **Preparação Cautelosa** (shurima) · fonte: `lor/set4/04SH100`
-- `RUN-FEI-fogo-espiritual` — **Fogo Espiritual** (shurima) · fonte: `lor/set4/04SH106`
-- `RUN-FEI-gloria-dos-ascendentes` — **Glória dos Ascendentes** (shurima) · fonte: `lor/set4/04SH107`
-- `RUN-FEI-lamina-bumerangue` — **Lâmina Bumerangue** (shurima) · fonte: `lor/set4/04SH108`
-- `RUN-FEI-areia-movedica` — **Areia Movediça** (shurima) · fonte: `lor/set4/04SH109`
+- `RUN-FEI-decreto-do-imperador` — **Falange de Areia Batida** (shurima) · fonte: `lor/set4/04SH075`
+- `RUN-FEI-ampulheta-ancestral` — **Casulo de Vidro Amarelo** (shurima) · fonte: `lor/set4/04SH076`
+- `RUN-FEI-areias-videntes` — **Punhado de Pó Prateado** (shurima) · fonte: `lor/set4/04SH079`
+- `RUN-FEI-convocacao-do-bando` — **Batida na Laje Oca** (shurima) · fonte: `lor/set4/04SH080`
+- `RUN-FEI-caminho-ruinoso` — **Atalho das Pedras Caídas** (shurima) · fonte: `lor/set4/04SH082`
+- `RUN-FEI-pressagio-voraz` — **Estalo na Pupila Seca** (shurima) · fonte: `lor/set4/04SH083`
+- `RUN-FEI-chegou-a-hora` — **Badalada do Sol Alto** (shurima) · fonte: `lor/set4/04SH092`
+- `RUN-FEI-pedra-esculpida` — **Luvas de Arenito Mole** (shurima) · fonte: `lor/set4/04SH093`
+- `RUN-FEI-surja` — **Sentinela de Pó Amarelo** (shurima) · fonte: `lor/set4/04SH099`
+- `RUN-FEI-preparacao-cautelosa` — **Caderno do Oásis Seco** (shurima) · fonte: `lor/set4/04SH100`
+- `RUN-FEI-fogo-espiritual` — **Brasa de Sal Azul** (shurima) · fonte: `lor/set4/04SH106`
+- `RUN-FEI-gloria-dos-ascendentes` — **Clarão da Coroa de Ouro** (shurima) · fonte: `lor/set4/04SH107`
+- `RUN-FEI-lamina-bumerangue` — **Arco de Ida e Volta** (shurima) · fonte: `lor/set4/04SH108`
+- `RUN-FEI-areia-movedica` — **Caldo de Cascalho Fundo** (shurima) · fonte: `lor/set4/04SH109`
 - `RUN-FEI-tecepedras` — **Tecepedras** (shurima) · fonte: `lor/set4/04SH110`
-- `RUN-FEI-ira-do-deserto` — **Ira do Deserto** (shurima) · fonte: `lor/set4/04SH114`
-- `RUN-FEI-areias-despertas` — **Areias Despertas** (shurima) · fonte: `lor/set4/04SH118`
+- `RUN-FEI-ira-do-deserto` — **Vendaval de Duas Lanças** (shurima) · fonte: `lor/set4/04SH114`
+- `RUN-FEI-areias-despertas` — **Fera de Barro Batido** (shurima) · fonte: `lor/set4/04SH118`
 - `RUN-FEI-ricochete` — **Ricochete** (shurima) · fonte: `lor/set4/04SH119`
-- `RUN-FEI-possibilidades-imaginadas` — **Possibilidades Imaginadas** (shurima) · fonte: `lor/set4/04SH120`
-- `RUN-FEI-ritual-de-chamado` — **Ritual de Chamado** (shurima) · fonte: `lor/set4/04SH121`
-- `RUN-FEI-golpe-de-arpeu` — **Golpe de Arpéu** (shurima) · fonte: `lor/set4/04SH131`
-- `RUN-FEI-a-penitencia` — **A Penitência** (shurima) · fonte: `lor/set4/04SH138`
-- `RUN-FEI-refugio-da-ovelha` — **Refúgio da Ovelha** (shadow-isles) · fonte: `lor/set4/04SI001`
-- `RUN-FEI-jornada-espiritual` — **Jornada Espiritual** (shadow-isles) · fonte: `lor/set4/04SI002`
-- `RUN-FEI-escuridao-adentro` — **Escuridão Adentro** (shadow-isles) · fonte: `lor/set4/04SI011`
-- `RUN-FEI-cancao-das-ilhas` — **Canção das Ilhas** (shadow-isles) · fonte: `lor/set4/04SI017`
+- `RUN-FEI-possibilidades-imaginadas` — **Dois Discos na Pedra** (shurima) · fonte: `lor/set4/04SH120`
+- `RUN-FEI-ritual-de-chamado` — **Pedágio da Fenda Dourada** (shurima) · fonte: `lor/set4/04SH121`
+- `RUN-FEI-golpe-de-arpeu` — **Pêndulo de Garateia** (shurima) · fonte: `lor/set4/04SH131`
+- `RUN-FEI-a-penitencia` — **Tiro de Relíquia Clara** (shurima) · fonte: `lor/set4/04SH138`
+- `RUN-FEI-refugio-da-ovelha` — **Círculo de Sal e Cal** (shadow-isles) · fonte: `lor/set4/04SI001`
+- `RUN-FEI-jornada-espiritual` — **Mordida de Âncora e Resgate** (shadow-isles) · fonte: `lor/set4/04SI002`
+- `RUN-FEI-escuridao-adentro` — **Máscara de Crepúsculo Molhado** (shadow-isles) · fonte: `lor/set4/04SI011`
+- `RUN-FEI-cancao-das-ilhas` — **Cantiga de Alga Podre** (shadow-isles) · fonte: `lor/set4/04SI017`
 - `RUN-FEI-desespero` — **Desespero** (shadow-isles) · fonte: `lor/set4/04SI029`
-- `RUN-FEI-nevoa-fulminante` — **Névoa Fulminante** (shadow-isles) · fonte: `lor/set4/04SI056`
+- `RUN-FEI-nevoa-fulminante` — **Duas Línguas de Maré Verde** (shadow-isles) · fonte: `lor/set4/04SI056`
 - `RUN-FEI-minimorfo` — **Minimorfo** (bandle-city) · fonte: `lor/set5/05BC001`
-- `RUN-FEI-tentaculos-sorrateiros` — **Tentáculos Sorrateiros** (bandle-city) · fonte: `lor/set5/05BC013`
-- `RUN-FEI-bomba-saltitante` — **Bomba Saltitante** (bandle-city) · fonte: `lor/set5/05BC021`
-- `RUN-FEI-caminhos-ocultos` — **Caminhos Ocultos** (bandle-city) · fonte: `lor/set5/05BC026`
-- `RUN-FEI-troca-de-amuletos` — **Troca de Amuletos** (bandle-city) · fonte: `lor/set5/05BC040`
-- `RUN-FEI-shake-de-roxamora` — **Shake de Roxamora** (bandle-city) · fonte: `lor/set5/05BC042`
-- `RUN-FEI-cacarecos-preciosos` — **Cacarecos Preciosos** (bandle-city) · fonte: `lor/set5/05BC052`
-- `RUN-FEI-arpao-eletrico` — **Arpão Elétrico** (bandle-city) · fonte: `lor/set5/05BC078`
-- `RUN-FEI-forca-primitiva` — **Força Primitiva** (bandle-city) · fonte: `lor/set5/05BC104`
-- `RUN-FEI-yordles-unidos` — **Yordles Unidos ** (bandle-city) · fonte: `lor/set5/05BC111`
-- `RUN-FEI-tiro-destruidor` — **Tiro Destruidor** (bandle-city) · fonte: `lor/set5/05BC132`
-- `RUN-FEI-tiro-duplo` — **Tiro Duplo** (bandle-city) · fonte: `lor/set5/05BC135`
+- `RUN-FEI-tentaculos-sorrateiros` — **Braços de Fresta Roxa** (bandle-city) · fonte: `lor/set5/05BC013`
+- `RUN-FEI-bomba-saltitante` — **Lata de Quique Quente** (bandle-city) · fonte: `lor/set5/05BC021`
+- `RUN-FEI-caminhos-ocultos` — **Fresta de Contrabando** (bandle-city) · fonte: `lor/set5/05BC026`
+- `RUN-FEI-troca-de-amuletos` — **Rolo de Cais Molhado** (bandle-city) · fonte: `lor/set5/05BC040`
+- `RUN-FEI-shake-de-roxamora` — **Trago de Casca-Grossa** (bandle-city) · fonte: `lor/set5/05BC042`
+- `RUN-FEI-cacarecos-preciosos` — **Despejo do Baú Velho** (bandle-city) · fonte: `lor/set5/05BC052`
+- `RUN-FEI-arpao-eletrico` — **Fisga de Fio Pelado** (bandle-city) · fonte: `lor/set5/05BC078`
+- `RUN-FEI-forca-primitiva` — **Fúria de Casco-Rijo** (bandle-city) · fonte: `lor/set5/05BC104`
+- `RUN-FEI-yordles-unidos` — **Bandeirada de Quatro Ventos ** (bandle-city) · fonte: `lor/set5/05BC111`
+- `RUN-FEI-tiro-destruidor` — **Cuspe de Morteiro Curto** (bandle-city) · fonte: `lor/set5/05BC132`
+- `RUN-FEI-tiro-duplo` — **Repique de Dois Ares** (bandle-city) · fonte: `lor/set5/05BC135`
 - `RUN-FEI-sucateiro` — **Sucateiro** (bandle-city) · fonte: `lor/set5/05BC136`
-- `RUN-FEI-contencao-heroica` — **Contenção Heroica** (bandle-city) · fonte: `lor/set5/05BC141`
-- `RUN-FEI-dardo-venenoso` — **Dardo Venenoso** (bandle-city) · fonte: `lor/set5/05BC164`
-- `RUN-FEI-graveto-pontudo` — **Graveto Pontudo** (bandle-city) · fonte: `lor/set5/05BC166`
-- `RUN-FEI-amizade` — **Amizade!** (bandle-city) · fonte: `lor/set5/05BC174`
-- `RUN-FEI-projetil-errante` — **Projétil Errante** (bandle-city) · fonte: `lor/set5/05BC176`
+- `RUN-FEI-contencao-heroica` — **Compasso de Remo Firme** (bandle-city) · fonte: `lor/set5/05BC141`
+- `RUN-FEI-dardo-venenoso` — **Espinho de Baiacu** (bandle-city) · fonte: `lor/set5/05BC164`
+- `RUN-FEI-graveto-pontudo` — **Espetada de Cavilha** (bandle-city) · fonte: `lor/set5/05BC166`
+- `RUN-FEI-amizade` — **Fiança de Companheiro** (bandle-city) · fonte: `lor/set5/05BC174`
+- `RUN-FEI-projetil-errante` — **Ricochete de Tampinha** (bandle-city) · fonte: `lor/set5/05BC176`
 - `RUN-FEI-apressar` — **Apressar** (bandle-city) · fonte: `lor/set5/05BC180`
-- `RUN-FEI-postura-da-nuvem` — **Postura da Nuvem** (bandle-city) · fonte: `lor/set5/05BC181`
-- `RUN-FEI-investida-relampago` — **Investida Relâmpago** (bandle-city) · fonte: `lor/set5/05BC182`
-- `RUN-FEI-jogo-das-conchas` — **Borralho das Conchas** (bandle-city) · fonte: `lor/set5/05BC185`
-- `RUN-FEI-veredito-da-guardia` — **Veredito da Guardiã** (bandle-city) · fonte: `lor/set5/05BC191`
-- `RUN-FEI-foto-da-galera` — **Foto da Galera** (bandle-city) · fonte: `lor/set5/05BC198`
-- `RUN-FEI-portal-yordle` — **Portal Yordle** (bandle-city) · fonte: `lor/set5/05BC200`
-- `RUN-FEI-horizonte-de-eventos` — **Horizonte de Eventos** (bandle-city) · fonte: `lor/set5/05BC205`
-- `RUN-FEI-investida-heroica` — **Investida Heroica** (bandle-city) · fonte: `lor/set5/05BC208`
-- `RUN-FEI-defesa-estressante` — **Defesa Estressante** (bandle-city) · fonte: `lor/set5/05BC209`
+- `RUN-FEI-postura-da-nuvem` — **Bote de Gaivota Rasa** (bandle-city) · fonte: `lor/set5/05BC181`
+- `RUN-FEI-investida-relampago` — **Rabada de Enguia-Branca** (bandle-city) · fonte: `lor/set5/05BC182`
+- `RUN-FEI-jogo-das-conchas` — **Copinhos de Taverna** (bandle-city) · fonte: `lor/set5/05BC185`
+- `RUN-FEI-veredito-da-guardia` — **Marretada de Meia-Légua** (bandle-city) · fonte: `lor/set5/05BC191`
+- `RUN-FEI-foto-da-galera` — **Clarão de Bando Cheio** (bandle-city) · fonte: `lor/set5/05BC198`
+- `RUN-FEI-portal-yordle` — **Escotilha de Clandestino** (bandle-city) · fonte: `lor/set5/05BC200`
+- `RUN-FEI-horizonte-de-eventos` — **Curral de Corrente-Baixa** (bandle-city) · fonte: `lor/set5/05BC205`
+- `RUN-FEI-investida-heroica` — **Ombrada de Proa Seca** (bandle-city) · fonte: `lor/set5/05BC208`
+- `RUN-FEI-defesa-estressante` — **Encolhida de Casco-Falso** (bandle-city) · fonte: `lor/set5/05BC209`
 - `RUN-FEI-cospe-fogo` — **Cospe-Fogo** (bandle-city) · fonte: `lor/set5/05BC210`
 - `RUN-FEI-safanao` — **Safanão** (bandle-city) · fonte: `lor/set5/05BC213`
-- `RUN-FEI-bomba-megainfernal` — **Bomba Megainfernal** (bandle-city) · fonte: `lor/set5/05BC214`
-- `RUN-FEI-engenhoca-yordle` — **Engenhoca Yordle** (bandle-city) · fonte: `lor/set5/05BC216`
-- `RUN-FEI-brotinho-de-silfo` — **Brotinho de Silfo** (bandle-city) · fonte: `lor/set5/05BC217`
-- `RUN-FEI-ajuda-feerica` — **Ajuda Feérica** (bandle-city) · fonte: `lor/set5/05BC218`
+- `RUN-FEI-bomba-megainfernal` — **Tonel de Duplo Estouro** (bandle-city) · fonte: `lor/set5/05BC214`
+- `RUN-FEI-engenhoca-yordle` — **Caixote de Calafate Doido** (bandle-city) · fonte: `lor/set5/05BC216`
+- `RUN-FEI-brotinho-de-silfo` — **Muda de Orvalho Salgado** (bandle-city) · fonte: `lor/set5/05BC217`
+- `RUN-FEI-ajuda-feerica` — **Assobio de Coruja-Mansa** (bandle-city) · fonte: `lor/set5/05BC218`
 - `RUN-FEI-trapeira` — **Trapeira** (bandle-city) · fonte: `lor/set5/05BC223`
-- `RUN-FEI-transposicao` — **Transposição** (bandle-city) · fonte: `lor/set5/05BC224`
-- `RUN-FEI-portal-espiritual` — **Portal Espiritual** (bandle-city) · fonte: `lor/set5/05BC230`
-- `RUN-FEI-mare-violenta` — **Maré Violenta** (bilgewater) · fonte: `lor/set5/05BW003`
+- `RUN-FEI-transposicao` — **Passa-Fundo de Cabine** (bandle-city) · fonte: `lor/set5/05BC224`
+- `RUN-FEI-portal-espiritual` — **Sopro de Convés Limpo** (bandle-city) · fonte: `lor/set5/05BC230`
+- `RUN-FEI-mare-violenta` — **Rebento de Água Suja** (bilgewater) · fonte: `lor/set5/05BW003`
 - `RUN-FEI-vazante` — **Vazante** (bilgewater) · fonte: `lor/set5/05BW006`
-- `RUN-FEI-ventos-de-guerra` — **Ventos de Guerra** (demacia) · fonte: `lor/set5/05DE017`
-- `RUN-FEI-escudo-de-durand` — **Escudo de Durand** (demacia) · fonte: `lor/set5/05DE020`
-- `RUN-FEI-o-poder-da-vanguarda` — **O Poder da Vanguarda** (demacia) · fonte: `lor/set5/05DE021`
-- `RUN-FEI-espiritos-libertos` — **Espíritos Libertos** (freljord) · fonte: `lor/set5/05FR015`
-- `RUN-FEI-convocacao-xamanica` — **Convocação Xamânica** (freljord) · fonte: `lor/set5/05FR016`
-- `RUN-FEI-fera-interior` — **Fera Interior** (freljord) · fonte: `lor/set5/05FR017`
-- `RUN-FEI-manto-das-memorias` — **Manto das Memórias** (ionia) · fonte: `lor/set5/05IO002`
-- `RUN-FEI-sete-vidas` — **Sete Vidas** (ionia) · fonte: `lor/set5/05IO006`
+- `RUN-FEI-ventos-de-guerra` — **Vendaval de Tira-Dúvida** (demacia) · fonte: `lor/set5/05DE017`
+- `RUN-FEI-escudo-de-durand` — **Casca de Muro Velho** (demacia) · fonte: `lor/set5/05DE020`
+- `RUN-FEI-o-poder-da-vanguarda` — **Tributo da Ponta de Lança** (demacia) · fonte: `lor/set5/05DE021`
+- `RUN-FEI-espiritos-libertos` — **Nevoeiro de Quebra-Ossos** (freljord) · fonte: `lor/set5/05FR015`
+- `RUN-FEI-convocacao-xamanica` — **Toque Duplo de Couro** (freljord) · fonte: `lor/set5/05FR016`
+- `RUN-FEI-fera-interior` — **Faro de Lobo-Marinho** (freljord) · fonte: `lor/set5/05FR017`
+- `RUN-FEI-manto-das-memorias` — **Pano de Bruma Fina** (ionia) · fonte: `lor/set5/05IO002`
+- `RUN-FEI-sete-vidas` — **Sentinela de Beira-Cais** (ionia) · fonte: `lor/set5/05IO006`
 - `RUN-FEI-encanto` — **Encanto** (ionia) · fonte: `lor/set5/05IO023`
-- `RUN-FEI-filhos-da-floresta` — **Filhos da Floresta** (ionia) · fonte: `lor/set5/05IO024`
-- `RUN-FEI-juntos-resistimos` — **Juntos Resistimos** (mount-targon) · fonte: `lor/set5/05MT002`
+- `RUN-FEI-filhos-da-floresta` — **Ronda de Três Ecos** (ionia) · fonte: `lor/set5/05IO024`
+- `RUN-FEI-juntos-resistimos` — **Parede de Dois Ombros** (mount-targon) · fonte: `lor/set5/05MT002`
 - `RUN-FEI-escudo-cometa` — **Escudo-cometa** (mount-targon) · fonte: `lor/set5/05MT008`
-- `RUN-FEI-lacos-de-batalha` — **Laços de Batalha** (mount-targon) · fonte: `lor/set5/05MT009`
-- `RUN-FEI-encarando-o-impossivel` — **Encarando o Impossível** (mount-targon) · fonte: `lor/set5/05MT011`
-- `RUN-FEI-beleza-celestial` — **Beleza Celestial** (mount-targon) · fonte: `lor/set5/05MT014`
-- `RUN-FEI-sal-e-suturas` — **Sal e Suturas** (noxus) · fonte: `lor/set5/05NX003`
-- `RUN-FEI-urro-do-assassino` — **Urro do Assassino** (noxus) · fonte: `lor/set5/05NX012`
-- `RUN-FEI-armas-dos-perdidos` — **Armas dos Perdidos** (noxus) · fonte: `lor/set5/05NX014`
-- `RUN-FEI-pela-gloria` — **Pela glória!** (noxus) · fonte: `lor/set5/05NX019`
-- `RUN-FEI-informacao-privilegiada` — **Informação Privilegiada** (piltover-zaun) · fonte: `lor/set5/05PZ002`
-- `RUN-FEI-informacoes-antecipadas` — **Informações Antecipadas** (piltover-zaun) · fonte: `lor/set5/05PZ010`
-- `RUN-FEI-pacificadora-de-piltover` — **Pacificadora de Piltover** (piltover-zaun) · fonte: `lor/set5/05PZ013`
-- `RUN-FEI-golpe-de-misericordia` — **Golpe de Misericórdia** (piltover-zaun) · fonte: `lor/set5/05PZ016`
-- `RUN-FEI-vapores-do-sumidouro` — **Vapores do Sumidouro** (piltover-zaun) · fonte: `lor/set5/05PZ017`
-- `RUN-FEI-a-mais-procurada` — **A Mais Procurada** (piltover-zaun) · fonte: `lor/set5/05PZ019`
+- `RUN-FEI-lacos-de-batalha` — **Nó de Pulso Firme** (mount-targon) · fonte: `lor/set5/05MT009`
+- `RUN-FEI-encarando-o-impossivel` — **Firmeza Contra o Bando** (mount-targon) · fonte: `lor/set5/05MT011`
+- `RUN-FEI-beleza-celestial` — **Cegueira de Farol Alto** (mount-targon) · fonte: `lor/set5/05MT014`
+- `RUN-FEI-sal-e-suturas` — **Costura de Pólvora Fria** (noxus) · fonte: `lor/set5/05NX003`
+- `RUN-FEI-urro-do-assassino` — **Berro de Fornalha Rota** (noxus) · fonte: `lor/set5/05NX012`
+- `RUN-FEI-armas-dos-perdidos` — **Saque da Trincheira Seca** (noxus) · fonte: `lor/set5/05NX014`
+- `RUN-FEI-pela-gloria` — **Corrida do Cabeça-Quente** (noxus) · fonte: `lor/set5/05NX019`
+- `RUN-FEI-informacao-privilegiada` — **Papelada de Dois Lados** (piltover-zaun) · fonte: `lor/set5/05PZ002`
+- `RUN-FEI-informacoes-antecipadas` — **Isca de Estalo Cego** (piltover-zaun) · fonte: `lor/set5/05PZ010`
+- `RUN-FEI-pacificadora-de-piltover` — **Balote de Telhado Alto** (piltover-zaun) · fonte: `lor/set5/05PZ013`
+- `RUN-FEI-golpe-de-misericordia` — **Ordem de Despejo Seco** (piltover-zaun) · fonte: `lor/set5/05PZ016`
+- `RUN-FEI-vapores-do-sumidouro` — **Fumaça de Caldeira Baixa** (piltover-zaun) · fonte: `lor/set5/05PZ017`
+- `RUN-FEI-a-mais-procurada` — **Cartaz de Beira-Beco** (piltover-zaun) · fonte: `lor/set5/05PZ019`
 - `RUN-FEI-emboscada` — **Emboscada** (piltover-zaun) · fonte: `lor/set5/05PZ020`
-- `RUN-FEI-linha-de-montagem` — **Linha de Montagem** (piltover-zaun) · fonte: `lor/set5/05PZ026`
-- `RUN-FEI-disparo-chocante` — **Disparo Chocante** (piltover-zaun) · fonte: `lor/set5/05PZ027`
-- `RUN-FEI-anomalia-hextec` — **Anomalia Hextec** (piltover-zaun) · fonte: `lor/set5/05PZ030`
-- `RUN-FEI-barragem-de-misseis` — **Barragem de Mísseis** (piltover-zaun) · fonte: `lor/set5/05PZ038`
-- `RUN-FEI-energia-indomavel` — **Energia Indomável** (shurima) · fonte: `lor/set5/05SH004`
-- `RUN-FEI-ritual-arcano` — **Ritual Arcano** (shurima) · fonte: `lor/set5/05SH007`
-- `RUN-FEI-serventia-da-desolacao` — **Serventia da Desolação** (shurima) · fonte: `lor/set5/05SH018`
-- `RUN-FEI-constructo-da-desolacao` — **Constructo da Desolação** (shurima) · fonte: `lor/set5/05SH020`
-- `RUN-FEI-duelo-no-deserto` — **Duelo no Deserto** (shurima) · fonte: `lor/set5/05SH022`
-- `RUN-FEI-escuridao-perfurante` — **Escuridão Perfurante** (shadow-isles) · fonte: `lor/set5/05SI003`
-- `RUN-FEI-sombra-da-alvorada` — **Sombra da Alvorada** (shadow-isles) · fonte: `lor/set5/05SI016`
-- `RUN-FEI-cogumelo-de-proximidade` — **Cogumelo de Proximidade** (bandle-city) · fonte: `lor/set6/06BC030`
-- `RUN-FEI-solte-a-bomba` — **Solte a Bomba** (bandle-city) · fonte: `lor/set6/06BC039`
-- `RUN-FEI-contapedras-bandopolitano` — **Contapedras Bandopolitano** (bandle-city) · fonte: `lor/set6/06BC040`
-- `RUN-FEI-prisao-cosmica` — **Prisão Cósmica** (bandle-city) · fonte: `lor/set6/06BC044`
-- `RUN-FEI-poeirinha-espirrenta` — **Poeirinha Espirrenta!** (bandle-city) · fonte: `lor/set6/06BC045`
-- `RUN-FEI-prece-atendida` — **Prece Atendida** (bilgewater) · fonte: `lor/set6/06BW015`
-- `RUN-FEI-sermao-da-correnteza` — **Sermão da Correnteza** (bilgewater) · fonte: `lor/set6/06BW021`
-- `RUN-FEI-golpe-de-tentaculo` — **Golpe de Tentáculo** (bilgewater) · fonte: `lor/set6/06BW028`
-- `RUN-FEI-olho-de-nagacaburos` — **Olho de Nagacáburos** (bilgewater) · fonte: `lor/set6/06BW030`
-- `RUN-FEI-recompensa-rica` — **Recompensa Rica** (bilgewater) · fonte: `lor/set6/06BW037`
+- `RUN-FEI-linha-de-montagem` — **Dupla de Forja Quente** (piltover-zaun) · fonte: `lor/set5/05PZ026`
+- `RUN-FEI-disparo-chocante` — **Arco de Garfo Duplo** (piltover-zaun) · fonte: `lor/set5/05PZ027`
+- `RUN-FEI-anomalia-hextec` — **Frasco de Azougue Doido** (piltover-zaun) · fonte: `lor/set5/05PZ030`
+- `RUN-FEI-barragem-de-misseis` — **Chuva de Rojão Torto** (piltover-zaun) · fonte: `lor/set5/05PZ038`
+- `RUN-FEI-energia-indomavel` — **Estouro de Marco Velho** (shurima) · fonte: `lor/set5/05SH004`
+- `RUN-FEI-ritual-arcano` — **Lança de Cinza Quente** (shurima) · fonte: `lor/set5/05SH007`
+- `RUN-FEI-serventia-da-desolacao` — **Urna de Reconstrução** (shurima) · fonte: `lor/set5/05SH018`
+- `RUN-FEI-constructo-da-desolacao` — **Rabisco de Poeira Viva** (shurima) · fonte: `lor/set5/05SH020`
+- `RUN-FEI-duelo-no-deserto` — **Círculo de Cascalho Seco** (shurima) · fonte: `lor/set5/05SH022`
+- `RUN-FEI-escuridao-perfurante` — **Fio de Suga-Fôlego** (shadow-isles) · fonte: `lor/set5/05SI003`
+- `RUN-FEI-sombra-da-alvorada` — **Geada de Madrugada** (shadow-isles) · fonte: `lor/set5/05SI016`
+- `RUN-FEI-cogumelo-de-proximidade` — **Bolinha de Esporo Brabo** (bandle-city) · fonte: `lor/set6/06BC030`
+- `RUN-FEI-solte-a-bomba` — **Lata de Pavio Curto** (bandle-city) · fonte: `lor/set6/06BC039`
+- `RUN-FEI-contapedras-bandopolitano` — **Búzio de Três Apostas** (bandle-city) · fonte: `lor/set6/06BC040`
+- `RUN-FEI-prisao-cosmica` — **Badalada de Âncora Presa** (bandle-city) · fonte: `lor/set6/06BC044`
+- `RUN-FEI-poeirinha-espirrenta` — **Pitada de Sal-de-Prata** (bandle-city) · fonte: `lor/set6/06BC045`
+- `RUN-FEI-prece-atendida` — **Ladainha de Água Funda** (bilgewater) · fonte: `lor/set6/06BW015`
+- `RUN-FEI-sermao-da-correnteza` — **Berro da Boca de Barra** (bilgewater) · fonte: `lor/set6/06BW021`
+- `RUN-FEI-golpe-de-tentaculo` — **Chicotada de Ventosa** (bilgewater) · fonte: `lor/set6/06BW028`
+- `RUN-FEI-olho-de-nagacaburos` — **Olho da Maré Grossa** (bilgewater) · fonte: `lor/set6/06BW030`
+- `RUN-FEI-recompensa-rica` — **Punhado de Mesa Farta** (bilgewater) · fonte: `lor/set6/06BW037`
 - `RUN-FEI-picaretagem` — **Picaretagem** (bilgewater) · fonte: `lor/set6/06BW041`
-- `RUN-FEI-contapedras-sentinense` — **Contapedras Sentinense** (bilgewater) · fonte: `lor/set6/06BW043`
-- `RUN-FEI-sangue-na-agua` — **Sangue na Água** (bilgewater) · fonte: `lor/set6/06BW045`
-- `RUN-FEI-fascinacao` — **Fascinação** (demacia) · fonte: `lor/set6/06DE030`
-- `RUN-FEI-decreto-real` — **Decreto Real** (demacia) · fonte: `lor/set6/06DE037`
-- `RUN-FEI-contapedras-demaciano` — **Contapedras Demaciano** (demacia) · fonte: `lor/set6/06DE042`
-- `RUN-FEI-luz-inspiradora` — **Luz Inspiradora** (demacia) · fonte: `lor/set6/06DE045`
-- `RUN-FEI-pavor-glacial` — **Pavor Glacial** (freljord) · fonte: `lor/set6/06FR029`
-- `RUN-FEI-gelo-rachado` — **Gelo Rachado** (freljord) · fonte: `lor/set6/06FR037`
-- `RUN-FEI-asas-da-criofenix` — **Asas da Criofênix** (freljord) · fonte: `lor/set6/06FR038`
-- `RUN-FEI-ferocidade-do-garreroz` — **Ferocidade do Garreroz** (freljord) · fonte: `lor/set6/06FR039`
-- `RUN-FEI-encenacoes-nefastas` — **Encenações Nefastas** (ionia) · fonte: `lor/set6/06IO005`
-- `RUN-FEI-emboscada-do-dragao` — **Emboscada do Dragão** (ionia) · fonte: `lor/set6/06IO009`
-- `RUN-FEI-chamado-dos-kinkou` — **Chamado dos Kinkou** (ionia) · fonte: `lor/set6/06IO012`
-- `RUN-FEI-tempestade-de-laminas` — **Tempestade de Lâminas** (ionia) · fonte: `lor/set6/06IO033`
-- `RUN-FEI-contapedras-ioniano` — **Contapedras Ioniano** (ionia) · fonte: `lor/set6/06IO036`
-- `RUN-FEI-apoio-moral` — **Apoio Moral** (ionia) · fonte: `lor/set6/06IO038`
-- `RUN-FEI-consulta-celeste` — **Consulta Celeste** (mount-targon) · fonte: `lor/set6/06MT036`
-- `RUN-FEI-contapedras-targonense` — **Contapedras Targonense** (mount-targon) · fonte: `lor/set6/06MT043`
-- `RUN-FEI-trifecta-celestial` — **Trifecta Celestial** (mount-targon) · fonte: `lor/set6/06MT045`
-- `RUN-FEI-bencao-de-mikael` — **Benção de Mikael** (mount-targon) · fonte: `lor/set6/06MT049`
+- `RUN-FEI-contapedras-sentinense` — **Dado Riscado de Docas** (bilgewater) · fonte: `lor/set6/06BW043`
+- `RUN-FEI-sangue-na-agua` — **Isca de Rastro Quente** (bilgewater) · fonte: `lor/set6/06BW045`
+- `RUN-FEI-fascinacao` — **Chamariz de Casca Mole** (demacia) · fonte: `lor/set6/06DE030`
+- `RUN-FEI-decreto-real` — **Selo de Guarda-Mor** (demacia) · fonte: `lor/set6/06DE037`
+- `RUN-FEI-contapedras-demaciano` — **Tabuinha de Juramento** (demacia) · fonte: `lor/set6/06DE042`
+- `RUN-FEI-luz-inspiradora` — **Alvorada de Pátio Limpo** (demacia) · fonte: `lor/set6/06DE045`
+- `RUN-FEI-pavor-glacial` — **Uivo de Calafrio Branco** (freljord) · fonte: `lor/set6/06FR029`
+- `RUN-FEI-gelo-rachado` — **Trinca de Poça Gelada** (freljord) · fonte: `lor/set6/06FR037`
+- `RUN-FEI-asas-da-criofenix` — **Sudoeste de Granizo Fino** (freljord) · fonte: `lor/set6/06FR038`
+- `RUN-FEI-ferocidade-do-garreroz` — **Couro de Boi-da-Neve** (freljord) · fonte: `lor/set6/06FR039`
+- `RUN-FEI-encenacoes-nefastas` — **Saída de Pano Fechado** (ionia) · fonte: `lor/set6/06IO005`
+- `RUN-FEI-emboscada-do-dragao` — **Par de Serpentes de Tinta** (ionia) · fonte: `lor/set6/06IO009`
+- `RUN-FEI-chamado-dos-kinkou` — **Batida de Oco de Bambu** (ionia) · fonte: `lor/set6/06IO012`
+- `RUN-FEI-tempestade-de-laminas` — **Roda de Facas Soltas** (ionia) · fonte: `lor/set6/06IO033`
+- `RUN-FEI-contapedras-ioniano` — **Trinca de Seixo Verde** (ionia) · fonte: `lor/set6/06IO036`
+- `RUN-FEI-apoio-moral` — **Escora de Ombro Amigo** (ionia) · fonte: `lor/set6/06IO038`
+- `RUN-FEI-consulta-celeste` — **Clarão de Convés Inteiro** (mount-targon) · fonte: `lor/set6/06MT036`
+- `RUN-FEI-contapedras-targonense` — **Bússola de Três Pedras** (mount-targon) · fonte: `lor/set6/06MT043`
+- `RUN-FEI-trifecta-celestial` — **Três Rumos do Sextante** (mount-targon) · fonte: `lor/set6/06MT045`
+- `RUN-FEI-bencao-de-mikael` — **Badalada de Cais Limpo** (mount-targon) · fonte: `lor/set6/06MT049`
 - `RUN-FEI-desintegrar` — **Desintegrar** (noxus) · fonte: `lor/set6/06NX014`
-- `RUN-FEI-execucao-estrategica` — **Execução Estratégica** (noxus) · fonte: `lor/set6/06NX033`
-- `RUN-FEI-contapedras-noxiano` — **Contapedras Noxiano** (noxus) · fonte: `lor/set6/06NX037`
-- `RUN-FEI-convite-discreto` — **Convite Discreto** (piltover-zaun) · fonte: `lor/set6/06PZ027`
-- `RUN-FEI-vitrolex-estridente` — **Vitrolex Estridente** (piltover-zaun) · fonte: `lor/set6/06PZ032`
-- `RUN-FEI-camuflagem-garimpada` — **Camuflagem Garimpada** (piltover-zaun) · fonte: `lor/set6/06PZ038`
-- `RUN-FEI-sucata-reaproveitada` — **Sucata Reaproveitada** (piltover-zaun) · fonte: `lor/set6/06PZ039`
-- `RUN-FEI-contapedras-piltovense` — **Contapedras Piltovense** (piltover-zaun) · fonte: `lor/set6/06PZ043`
+- `RUN-FEI-execucao-estrategica` — **Ordem de Convés Fechado** (noxus) · fonte: `lor/set6/06NX033`
+- `RUN-FEI-contapedras-noxiano` — **Fichas de Trincheira** (noxus) · fonte: `lor/set6/06NX037`
+- `RUN-FEI-convite-discreto` — **Recado por Baixo da Porta** (piltover-zaun) · fonte: `lor/set6/06PZ027`
+- `RUN-FEI-vitrolex-estridente` — **Vitrola de Lata Rachada** (piltover-zaun) · fonte: `lor/set6/06PZ032`
+- `RUN-FEI-camuflagem-garimpada` — **Lona de Desvio** (piltover-zaun) · fonte: `lor/set6/06PZ038`
+- `RUN-FEI-sucata-reaproveitada` — **Desmanche de Bancada** (piltover-zaun) · fonte: `lor/set6/06PZ039`
+- `RUN-FEI-contapedras-piltovense` — **Dado de Engrenagem** (piltover-zaun) · fonte: `lor/set6/06PZ043`
 - `RUN-FEI-sobrecarga` — **Sobrecarga** (shurima) · fonte: `lor/set6/06SH011`
-- `RUN-FEI-exploradora-do-vazio` — **Exploradora do Vazio** (shurima) · fonte: `lor/set6/06SH017`
-- `RUN-FEI-contapedras-shurimane` — **Contapedras Shurimane** (shurima) · fonte: `lor/set6/06SH042`
-- `RUN-FEI-ritual-de-passagem` — **Ritual de Passagem** (shurima) · fonte: `lor/set6/06SH048`
-- `RUN-FEI-chamado-da-gloria` — **Chamado da Glória** (shurima) · fonte: `lor/set6/06SH049`
-- `RUN-FEI-areias-do-tempo` — **Areias do Tempo** (shurima) · fonte: `lor/set6/06SH050`
-- `RUN-FEI-conduza-a-banda` — **Conduza a Banda** (shadow-isles) · fonte: `lor/set6/06SI015`
-- `RUN-FEI-espinho-de-odio` — **Espinho de Ódio** (shadow-isles) · fonte: `lor/set6/06SI020`
-- `RUN-FEI-linha-na-agulha` — **Linha na Agulha** (shadow-isles) · fonte: `lor/set6/06SI027`
-- `RUN-FEI-convite-formal` — **Convite Formal** (shadow-isles) · fonte: `lor/set6/06SI030`
-- `RUN-FEI-contapedras-das-ilhas-das-sombras` — **Contapedras das Ilhas das Sombras** (shadow-isles) · fonte: `lor/set6/06SI037`
-- `RUN-FEI-retorno-tormentoso` — **Retorno Tormentoso** (shadow-isles) · fonte: `lor/set6/06SI040`
-- `RUN-FEI-vegetacao-rasteira` — **Vegetação Rasteira** (shadow-isles) · fonte: `lor/set6/06SI043`
-- `RUN-FEI-jornada-magica` — **Jornada Mágica** (bandle-city) · fonte: `lor/set6cde/06BC011`
+- `RUN-FEI-exploradora-do-vazio` — **Agulha de Fenda Rasteira** (shurima) · fonte: `lor/set6/06SH017`
+- `RUN-FEI-contapedras-shurimane` — **Lascas do Deserto Velho** (shurima) · fonte: `lor/set6/06SH042`
+- `RUN-FEI-ritual-de-passagem` — **Pedra Reerguida** (shurima) · fonte: `lor/set6/06SH048`
+- `RUN-FEI-chamado-da-gloria` — **Toque do Estandarte de Areia** (shurima) · fonte: `lor/set6/06SH049`
+- `RUN-FEI-areias-do-tempo` — **Pó de Ampulheta Torta** (shurima) · fonte: `lor/set6/06SH050`
+- `RUN-FEI-conduza-a-banda` — **Fanfarra de Cera Fria** (shadow-isles) · fonte: `lor/set6/06SI015`
+- `RUN-FEI-espinho-de-odio` — **Farpa de Sacrifício** (shadow-isles) · fonte: `lor/set6/06SI020`
+- `RUN-FEI-linha-na-agulha` — **Pesponto de Chumbo** (shadow-isles) · fonte: `lor/set6/06SI027`
+- `RUN-FEI-convite-formal` — **Cartões de Lacre Preto** (shadow-isles) · fonte: `lor/set6/06SI030`
+- `RUN-FEI-contapedras-das-ilhas-das-sombras` — **Seixos de Maré Morta** (shadow-isles) · fonte: `lor/set6/06SI037`
+- `RUN-FEI-retorno-tormentoso` — **Maré de Volta Fria** (shadow-isles) · fonte: `lor/set6/06SI040`
+- `RUN-FEI-vegetacao-rasteira` — **Raiz de Porão Podre** (shadow-isles) · fonte: `lor/set6/06SI043`
+- `RUN-FEI-jornada-magica` — **Sino das Frestas Douradas** (bandle-city) · fonte: `lor/set6cde/06BC011`
 - `RUN-FEI-portalpalooza` — **Portalpalooza** (bandle-city) · fonte: `lor/set6cde/06BC017`
-- `RUN-FEI-placas-confusas` — **Placas Confusas** (bandle-city) · fonte: `lor/set6cde/06BC023`
-- `RUN-FEI-colecao-ecletica` — **Coleção Eclética** (bandle-city) · fonte: `lor/set6cde/06BC032`
-- `RUN-FEI-o-surto-repentino` — **O Surto Repentino** (bandle-city) · fonte: `lor/set6cde/06BC038`
-- `RUN-FEI-contos-de-poros` — **Contos de Poros** (bandle-city) · fonte: `lor/set6cde/06BC043`
+- `RUN-FEI-placas-confusas` — **Mastro de Setas Tortas** (bandle-city) · fonte: `lor/set6cde/06BC023`
+- `RUN-FEI-colecao-ecletica` — **Saco Virado de Bagunça** (bandle-city) · fonte: `lor/set6cde/06BC032`
+- `RUN-FEI-o-surto-repentino` — **Gole de Esticar Costela** (bandle-city) · fonte: `lor/set6cde/06BC038`
+- `RUN-FEI-contos-de-poros` — **Caderno dos Três Marujos-de-Casca** (bandle-city) · fonte: `lor/set6cde/06BC043`
 - `RUN-FEI-partilha` — **Partilha** (mount-targon) · fonte: `lor/set6cde/06BC047`
-- `RUN-FEI-teste-de-espirito` — **Teste de Espírito** (bilgewater) · fonte: `lor/set6cde/06BW004`
-- `RUN-FEI-partes-fazem-o-todo` — **Partes Fazem o Todo** (bilgewater) · fonte: `lor/set6cde/06BW027`
-- `RUN-FEI-metal-pesado` — **Metal Pesado** (bilgewater) · fonte: `lor/set6cde/06BW034`
-- `RUN-FEI-a-onda-infinita` — **A Onda Infinita** (bilgewater) · fonte: `lor/set6cde/06BW039`
-- `RUN-FEI-navio-carregado` — **Navio Carregado** (bilgewater) · fonte: `lor/set6cde/06BW042`
-- `RUN-FEI-briga-de-peixe` — **Briga de Peixe** (demacia) · fonte: `lor/set6cde/06DE017`
+- `RUN-FEI-teste-de-espirito` — **Cobra d'Água no Calcanhar** (bilgewater) · fonte: `lor/set6cde/06BW004`
+- `RUN-FEI-partes-fazem-o-todo` — **Descarte da Banca de Cordas** (bilgewater) · fonte: `lor/set6cde/06BW027`
+- `RUN-FEI-metal-pesado` — **Marreta de Âncora Solta** (bilgewater) · fonte: `lor/set6cde/06BW034`
+- `RUN-FEI-a-onda-infinita` — **Ressaca do Arpão Velho** (bilgewater) · fonte: `lor/set6cde/06BW039`
+- `RUN-FEI-navio-carregado` — **Salva de Amurada Cheia** (bilgewater) · fonte: `lor/set6cde/06BW042`
+- `RUN-FEI-briga-de-peixe` — **Racha de Docas** (demacia) · fonte: `lor/set6cde/06DE017`
 - `RUN-FEI-condenar` — **Condenar** (demacia) · fonte: `lor/set6cde/06DE018`
-- `RUN-FEI-pega-essa` — **Pega Essa!** (demacia) · fonte: `lor/set6cde/06DE024`
-- `RUN-FEI-mitos-icathianos` — **Mitos Icathianos** (demacia) · fonte: `lor/set6cde/06DE026`
-- `RUN-FEI-silenciar-e-suprimir` — **Silenciar e Suprimir** (demacia) · fonte: `lor/set6cde/06DE033`
-- `RUN-FEI-rugido-de-icathia` — **Rugido de Icathia** (demacia) · fonte: `lor/set6cde/06DE039`
-- `RUN-FEI-possibilidade-tentadora` — **Possibilidade Tentadora** (demacia) · fonte: `lor/set6cde/06DE040`
-- `RUN-FEI-a-forca-dos-campeoes` — **A Força dos Campeões** (demacia) · fonte: `lor/set6cde/06DE041`
+- `RUN-FEI-pega-essa` — **Tralha no Voo!** (demacia) · fonte: `lor/set6cde/06DE024`
+- `RUN-FEI-mitos-icathianos` — **Causos da Terra Queimada** (demacia) · fonte: `lor/set6cde/06DE026`
+- `RUN-FEI-silenciar-e-suprimir` — **Martelo de Cal e Silêncio** (demacia) · fonte: `lor/set6cde/06DE033`
+- `RUN-FEI-rugido-de-icathia` — **Urro das Dunas Partidas** (demacia) · fonte: `lor/set6cde/06DE039`
+- `RUN-FEI-possibilidade-tentadora` — **Cochicho de Quatro Atalhos** (demacia) · fonte: `lor/set6cde/06DE040`
+- `RUN-FEI-a-forca-dos-campeoes` — **Marcha de Convés Inteiro** (demacia) · fonte: `lor/set6cde/06DE041`
 - `RUN-FEI-fratura` — **Fratura** (freljord) · fonte: `lor/set6cde/06FR020`
-- `RUN-FEI-folego-do-fole` — **Fôlego do Fole** (freljord) · fonte: `lor/set6cde/06FR022`
-- `RUN-FEI-dadiva-dos-sangue-da-fornalha` — **Dádiva dos Sangue da Fornalha** (freljord) · fonte: `lor/set6cde/06FR032`
-- `RUN-FEI-o-frio-imperdoavel` — **O Frio Imperdoável** (freljord) · fonte: `lor/set6cde/06FR034`
-- `RUN-FEI-ao-resgate` — **Ao Resgate** (freljord) · fonte: `lor/set6cde/06FR035`
-- `RUN-FEI-misticismo-selvagem` — **Misticismo Selvagem** (freljord) · fonte: `lor/set6cde/06FR036`
-- `RUN-FEI-toque-invernal` — **Toque Invernal** (freljord) · fonte: `lor/set6cde/06FR041`
-- `RUN-FEI-estilo-wuju` — **Estilo Wuju** (ionia) · fonte: `lor/set6cde/06IO013`
-- `RUN-FEI-isca-fascinante` — **Isca Fascinante** (ionia) · fonte: `lor/set6cde/06IO028`
-- `RUN-FEI-alma-indigna` — **Alma Indigna** (ionia) · fonte: `lor/set6cde/06IO032`
-- `RUN-FEI-escolha-decisiva` — **Escolha Decisiva** (ionia) · fonte: `lor/set6cde/06IO034`
-- `RUN-FEI-tecnica-dos-ventos-gemeos` — **Técnica dos Ventos Gêmeos** (ionia) · fonte: `lor/set6cde/06IO040`
-- `RUN-FEI-sentenca-divina` — **Sentença Divina** (mount-targon) · fonte: `lor/set6cde/06MT010`
-- `RUN-FEI-chamas-purificadoras` — **Chamas Purificadoras** (mount-targon) · fonte: `lor/set6cde/06MT015`
-- `RUN-FEI-impacto-celestial` — **Impacto Celestial** (mount-targon) · fonte: `lor/set6cde/06MT034`
-- `RUN-FEI-selado-em-aco` — **Selado em Aço** (mount-targon) · fonte: `lor/set6cde/06MT037`
-- `RUN-FEI-o-involucro-da-vastidao` — **O Invólucro da Vastidão** (mount-targon) · fonte: `lor/set6cde/06MT040`
-- `RUN-FEI-bencao-celestial` — **Bênção Celestial** (mount-targon) · fonte: `lor/set6cde/06MT052`
-- `RUN-FEI-iniciacao-legionaria` — **Iniciação Legionária** (noxus) · fonte: `lor/set6cde/06NX022`
-- `RUN-FEI-confronto-brutal` — **Confronto Brutal** (noxus) · fonte: `lor/set6cde/06NX027`
-- `RUN-FEI-portador-furioso` — **Portador Furioso** (noxus) · fonte: `lor/set6cde/06NX034`
-- `RUN-FEI-banquete-do-regozijo` — **Banquete do Regozijo** (noxus) · fonte: `lor/set6cde/06NX039`
+- `RUN-FEI-folego-do-fole` — **Duas Bufadas de Carvão** (freljord) · fonte: `lor/set6cde/06FR022`
+- `RUN-FEI-dadiva-dos-sangue-da-fornalha` — **Calor de Lenha Resina** (freljord) · fonte: `lor/set6cde/06FR032`
+- `RUN-FEI-o-frio-imperdoavel` — **Crosta de Vento Branco** (freljord) · fonte: `lor/set6cde/06FR034`
+- `RUN-FEI-ao-resgate` — **Prancha na Frente** (freljord) · fonte: `lor/set6cde/06FR035`
+- `RUN-FEI-misticismo-selvagem` — **Chamado do Chifre da Neve** (freljord) · fonte: `lor/set6cde/06FR036`
+- `RUN-FEI-toque-invernal` — **Calafrio de Reserva** (freljord) · fonte: `lor/set6cde/06FR041`
+- `RUN-FEI-estilo-wuju` — **Respiro de Aço Liso** (ionia) · fonte: `lor/set6cde/06IO013`
+- `RUN-FEI-isca-fascinante` — **Fita de Seda no Nariz** (ionia) · fonte: `lor/set6cde/06IO028`
+- `RUN-FEI-alma-indigna` — **Ventania de Expulso** (ionia) · fonte: `lor/set6cde/06IO032`
+- `RUN-FEI-escolha-decisiva` — **Balança de Duas Lâminas** (ionia) · fonte: `lor/set6cde/06IO034`
+- `RUN-FEI-tecnica-dos-ventos-gemeos` — **Duplo de Folha Molhada** (ionia) · fonte: `lor/set6cde/06IO040`
+- `RUN-FEI-sentenca-divina` — **Cúpula de Fogo Branco** (mount-targon) · fonte: `lor/set6cde/06MT010`
+- `RUN-FEI-chamas-purificadoras` — **Braseiro de Reserva** (mount-targon) · fonte: `lor/set6cde/06MT015`
+- `RUN-FEI-impacto-celestial` — **Queda de Estrela Fria** (mount-targon) · fonte: `lor/set6cde/06MT034`
+- `RUN-FEI-selado-em-aco` — **Bainha de Carne e Runa** (mount-targon) · fonte: `lor/set6cde/06MT037`
+- `RUN-FEI-o-involucro-da-vastidao` — **Casca de Poeira Alta** (mount-targon) · fonte: `lor/set6cde/06MT040`
+- `RUN-FEI-bencao-celestial` — **Duas Penas de Sol** (mount-targon) · fonte: `lor/set6cde/06MT052`
+- `RUN-FEI-iniciacao-legionaria` — **Carimbo de Recruta** (noxus) · fonte: `lor/set6cde/06NX022`
+- `RUN-FEI-confronto-brutal` — **Pisão de Ferro-Contra-Ferro** (noxus) · fonte: `lor/set6cde/06NX027`
+- `RUN-FEI-portador-furioso` — **Estocada de Braço Armado** (noxus) · fonte: `lor/set6cde/06NX034`
+- `RUN-FEI-banquete-do-regozijo` — **Brinde de Sangue Salgado** (noxus) · fonte: `lor/set6cde/06NX039`
 - `RUN-FEI-bis` — **Bis** (piltover-zaun) · fonte: `lor/set6cde/06PZ006`
-- `RUN-FEI-arranjo-caustico` — **Arranjo Cáustico** (piltover-zaun) · fonte: `lor/set6cde/06PZ009`
-- `RUN-FEI-nota-aguda` — **Nota Aguda** (piltover-zaun) · fonte: `lor/set6cde/06PZ018`
-- `RUN-FEI-solo-de-bateria` — **Solo de Bateria** (piltover-zaun) · fonte: `lor/set6cde/06PZ022`
-- `RUN-FEI-favorita-do-publico` — **Favorita do Público** (piltover-zaun) · fonte: `lor/set6cde/06PZ029`
+- `RUN-FEI-arranjo-caustico` — **Acorde de Ácido Fino** (piltover-zaun) · fonte: `lor/set6cde/06PZ009`
+- `RUN-FEI-nota-aguda` — **Agulha de Vidro e Som** (piltover-zaun) · fonte: `lor/set6cde/06PZ018`
+- `RUN-FEI-solo-de-bateria` — **Rufar de Pistão Velho** (piltover-zaun) · fonte: `lor/set6cde/06PZ022`
+- `RUN-FEI-favorita-do-publico` — **Assobio da Galeria** (piltover-zaun) · fonte: `lor/set6cde/06PZ029`
 - `RUN-FEI-hexbliterador` — **Hexbliterador** (piltover-zaun) · fonte: `lor/set6cde/06PZ034`
-- `RUN-FEI-a-dissonancia-violenta` — **A Dissonância Violenta** (piltover-zaun) · fonte: `lor/set6cde/06PZ037`
+- `RUN-FEI-a-dissonancia-violenta` — **Rasgo de Bronze Torto** (piltover-zaun) · fonte: `lor/set6cde/06PZ037`
 - `RUN-FEI-formula` — **Fórmula** (piltover-zaun) · fonte: `lor/set6cde/06PZ046`
-- `RUN-FEI-maldicao-da-tumba` — **Maldição da Tumba** (shurima) · fonte: `lor/set6cde/06SH033`
-- `RUN-FEI-ressurreicao-negligente` — **Ressurreição Negligente** (shurima) · fonte: `lor/set6cde/06SH040`
+- `RUN-FEI-maldicao-da-tumba` — **Giz de Cova Aberta** (shurima) · fonte: `lor/set6cde/06SH033`
+- `RUN-FEI-ressurreicao-negligente` — **Volta pela Poeira Errada** (shurima) · fonte: `lor/set6cde/06SH040`
 - `RUN-FEI-castigar` — **Castigar** (shurima) · fonte: `lor/set6cde/06SH056`
-- `RUN-FEI-laminas-dos-caidos` — **Lâminas dos Caídos** (shadow-isles) · fonte: `lor/set6cde/06SI031`
+- `RUN-FEI-laminas-dos-caidos` — **Fio de Herança Fria** (shadow-isles) · fonte: `lor/set6cde/06SI031`
 - `RUN-FEI-quietus` — **Quietus** (shadow-isles) · fonte: `lor/set6cde/06SI032`
-- `RUN-FEI-devastacao-absoluta` — **Devastação Absoluta** (shadow-isles) · fonte: `lor/set6cde/06SI036`
-- `RUN-FEI-a-forma-do-medo` — **A Forma do Medo** (shadow-isles) · fonte: `lor/set6cde/06SI039`
-- `RUN-FEI-cisao-animica` — **Cisão Anímica** (shadow-isles) · fonte: `lor/set6cde/06SI045`
-- `RUN-FEI-torta-na-cara` — **Torta na Cara** (bandle-city) · fonte: `lor/set7/07BC009`
+- `RUN-FEI-devastacao-absoluta` — **Olho Pálido de Baixa-Mar** (shadow-isles) · fonte: `lor/set6cde/06SI036`
+- `RUN-FEI-a-forma-do-medo` — **Fumaça com Cara de Gente** (shadow-isles) · fonte: `lor/set6cde/06SI039`
+- `RUN-FEI-cisao-animica` — **Duplo de Foice Partida** (shadow-isles) · fonte: `lor/set6cde/06SI045`
+- `RUN-FEI-torta-na-cara` — **Pratada de Creme Duro** (bandle-city) · fonte: `lor/set7/07BC009`
 - `RUN-FEI-condensar` — **Condensar** (bandle-city) · fonte: `lor/set7/07BC015`
-- `RUN-FEI-negocio-arriscado` — **Negócio Arriscado** (bilgewater) · fonte: `lor/set7/07BW006`
-- `RUN-FEI-troca-de-soco` — **Troca de Soco** (bilgewater) · fonte: `lor/set7/07BW008`
-- `RUN-FEI-corrente-farpada` — **Corrente Farpada** (bilgewater) · fonte: `lor/set7/07BW026`
-- `RUN-FEI-mandado-de-busca` — **Mandado de Busca** (demacia) · fonte: `lor/set7/07DE002`
-- `RUN-FEI-em-formacao` — **Em Formação!** (demacia) · fonte: `lor/set7/07DE005`
-- `RUN-FEI-quebra-cranio` — **Quebra-Crânio** (ionia) · fonte: `lor/set7/07IO007`
-- `RUN-FEI-apostas-na-mesa` — **Apostas na Mesa** (ionia) · fonte: `lor/set7/07IO017`
-- `RUN-FEI-ta-fora` — **Tá Fora!** (ionia) · fonte: `lor/set7/07IO020`
-- `RUN-FEI-estrela-cadente` — **Estrela Cadente** (mount-targon) · fonte: `lor/set7/07MT001`
-- `RUN-FEI-manda-ver` — **Manda Ver** (noxus) · fonte: `lor/set7/07NX003`
-- `RUN-FEI-tiro-estiloso` — **Tiro Estiloso** (noxus) · fonte: `lor/set7/07NX009`
+- `RUN-FEI-negocio-arriscado` — **Cobrança de Punho Fechado** (bilgewater) · fonte: `lor/set7/07BW006`
+- `RUN-FEI-troca-de-soco` — **Roda de Queixo Aberto** (bilgewater) · fonte: `lor/set7/07BW008`
+- `RUN-FEI-corrente-farpada` — **Arrastão de Elo Dentado** (bilgewater) · fonte: `lor/set7/07BW026`
+- `RUN-FEI-mandado-de-busca` — **Ordem de Cadeia Fria** (demacia) · fonte: `lor/set7/07DE002`
+- `RUN-FEI-em-formacao` — **Calcanhar Unido!** (demacia) · fonte: `lor/set7/07DE005`
+- `RUN-FEI-quebra-cranio` — **Dois Socos de Ringue** (ionia) · fonte: `lor/set7/07IO007`
+- `RUN-FEI-apostas-na-mesa` — **Ficha no Balcão Riscado** (ionia) · fonte: `lor/set7/07IO017`
+- `RUN-FEI-ta-fora` — **Chute da Roda!** (ionia) · fonte: `lor/set7/07IO020`
+- `RUN-FEI-estrela-cadente` — **Lasca Quente do Céu** (mount-targon) · fonte: `lor/set7/07MT001`
+- `RUN-FEI-manda-ver` — **Ombro pra Frente** (noxus) · fonte: `lor/set7/07NX003`
+- `RUN-FEI-tiro-estiloso` — **Pisca-Pisca de Pólvora** (noxus) · fonte: `lor/set7/07NX009`
 - `RUN-FEI-pirueta` — **Pirueta** (noxus) · fonte: `lor/set7/07NX014`
-- `RUN-FEI-pela-culatra` — **Pela Culatra** (piltover-zaun) · fonte: `lor/set7/07PZ005`
-- `RUN-FEI-ataque-em-bando` — **Ataque em Bando** (shurima) · fonte: `lor/set7/07SH008`
-- `RUN-FEI-erradicacao` — **Erradicação** (shadow-isles) · fonte: `lor/set7/07SI001`
-- `RUN-FEI-colheita-de-almas` — **Colheita de Almas** (shadow-isles) · fonte: `lor/set7/07SI002`
-- `RUN-FEI-canto-da-sereia` — **Canto da Sereia** (bilgewater) · fonte: `lor/set7b/07BW033`
-- `RUN-FEI-invocacao-das-mares` — **Invocação das Marés** (bilgewater) · fonte: `lor/set7b/07BW043`
-- `RUN-FEI-brisa-rejuvenescedora` — **Brisa Rejuvenescedora** (ionia) · fonte: `lor/set7b/07IO041`
-- `RUN-FEI-era-dos-dragoes` — **Era dos Dragões** (mount-targon) · fonte: `lor/set7b/07MT009`
-- `RUN-FEI-chamado-cosmico` — **Chamado Cósmico** (mount-targon) · fonte: `lor/set7b/07MT013`
-- `RUN-FEI-bugigangacao-epica` — **Bugigangação Épica** (piltover-zaun) · fonte: `lor/set7b/07PZ015`
-- `RUN-FEI-corrente-divina` — **Corrente Divina** (piltover-zaun) · fonte: `lor/set7b/07PZ022`
+- `RUN-FEI-pela-culatra` — **Tiro de Dois Bocais** (piltover-zaun) · fonte: `lor/set7/07PZ005`
+- `RUN-FEI-ataque-em-bando` — **Bote de Dois Focinhos** (shurima) · fonte: `lor/set7/07SH008`
+- `RUN-FEI-erradicacao` — **Rasteira de Lodo Verde** (shadow-isles) · fonte: `lor/set7/07SI001`
+- `RUN-FEI-colheita-de-almas` — **Ceifa do Sopro Apagado** (shadow-isles) · fonte: `lor/set7/07SI002`
+- `RUN-FEI-canto-da-sereia` — **Toada da Espuma Quente** (bilgewater) · fonte: `lor/set7b/07BW033`
+- `RUN-FEI-invocacao-das-mares` — **Sargaço de Rebentação** (bilgewater) · fonte: `lor/set7b/07BW043`
+- `RUN-FEI-brisa-rejuvenescedora` — **Sopro de Chá e Orvalho** (ionia) · fonte: `lor/set7b/07IO041`
+- `RUN-FEI-era-dos-dragoes` — **Rebate das Escamas Antigas** (mount-targon) · fonte: `lor/set7b/07MT009`
+- `RUN-FEI-chamado-cosmico` — **Peso Leve do Astrolábio** (mount-targon) · fonte: `lor/set7b/07MT013`
+- `RUN-FEI-bugigangacao-epica` — **Geringonça de Caldeira Aberta** (piltover-zaun) · fonte: `lor/set7b/07PZ015`
+- `RUN-FEI-corrente-divina` — **Zunido de Cobre e Vento** (piltover-zaun) · fonte: `lor/set7b/07PZ022`
 - `RUN-FEI-espreitar` — **Espreitar** (shurima) · fonte: `lor/set7b/07SH004`
-- `RUN-FEI-desbravando-a-selva` — **Desbravando a Selva** (shurima) · fonte: `lor/set7b/07SH041`
-- `RUN-FEI-mochila-abarrotada` — **Mochila Abarrotada** (bandle-city) · fonte: `lor/set8/08BC005`
-- `RUN-FEI-armadilha-acucarada` — **Armadilha Açucarada** (bandle-city) · fonte: `lor/set8/08BC018`
-- `RUN-FEI-lanche-matinal` — **Lanche Matinal** (bandle-city) · fonte: `lor/set8/08BC020`
-- `RUN-FEI-troca-furtiva` — **Troca Furtiva** (bandle-city) · fonte: `lor/set8/08BC021`
-- `RUN-FEI-lamina-sem-forma` — **Lâmina Sem Forma** (bilgewater) · fonte: `lor/set8/08BW002`
+- `RUN-FEI-desbravando-a-selva` — **Rastro de Cipó Partido** (shurima) · fonte: `lor/set7b/07SH041`
+- `RUN-FEI-mochila-abarrotada` — **Fardo de Esporos e Latão** (bandle-city) · fonte: `lor/set8/08BC005`
+- `RUN-FEI-armadilha-acucarada` — **Laço de Mel e Alçapão** (bandle-city) · fonte: `lor/set8/08BC018`
+- `RUN-FEI-lanche-matinal` — **Bicada de Ladrão-de-Bordo** (bandle-city) · fonte: `lor/set8/08BC020`
+- `RUN-FEI-troca-furtiva` — **Manobra da Coruja de Escora** (bandle-city) · fonte: `lor/set8/08BC021`
+- `RUN-FEI-lamina-sem-forma` — **Chicotada de Meia-Quilha** (bilgewater) · fonte: `lor/set8/08BW002`
 - `RUN-FEI-enxurrada` — **Enxurrada** (bilgewater) · fonte: `lor/set8/08BW010`
-- `RUN-FEI-alegria-eterna` — **Alegria Eterna** (bilgewater) · fonte: `lor/set8/08BW032`
-- `RUN-FEI-duelo-de-cavalheiros` — **Duelo de Cavalheiros** (demacia) · fonte: `lor/set8/08DE010`
-- `RUN-FEI-aprisionamento-magico` — **Aprisionamento Mágico** (demacia) · fonte: `lor/set8/08DE020`
-- `RUN-FEI-golpe-de-garra` — **Golpe de Garra** (demacia) · fonte: `lor/set8/08DE027`
-- `RUN-FEI-emissario-da-tempestade` — **Emissário da Tempestade** (freljord) · fonte: `lor/set8/08FR008`
-- `RUN-FEI-invocacao-do-trovao` — **Invocação do Trovão** (freljord) · fonte: `lor/set8/08FR012`
-- `RUN-FEI-confronto-de-gigantes` — **Confronto de Gigantes** (freljord) · fonte: `lor/set8/08FR018`
-- `RUN-FEI-divisor-de-ceus` — **Divisor de Céus** (freljord) · fonte: `lor/set8/08FR019`
+- `RUN-FEI-alegria-eterna` — **Gargalhada de Salmoura** (bilgewater) · fonte: `lor/set8/08BW032`
+- `RUN-FEI-duelo-de-cavalheiros` — **Acerto no Convés Limpo** (demacia) · fonte: `lor/set8/08DE010`
+- `RUN-FEI-aprisionamento-magico` — **Grilhão de Cantaria Fria** (demacia) · fonte: `lor/set8/08DE020`
+- `RUN-FEI-golpe-de-garra` — **Rasante do Bando de Gávea** (demacia) · fonte: `lor/set8/08DE027`
+- `RUN-FEI-emissario-da-tempestade` — **Aguaceiro de Raios Brancos** (freljord) · fonte: `lor/set8/08FR008`
+- `RUN-FEI-invocacao-do-trovao` — **Oferenda da Brasa no Gelo** (freljord) · fonte: `lor/set8/08FR012`
+- `RUN-FEI-confronto-de-gigantes` — **Chamado dos Dois Cascos** (freljord) · fonte: `lor/set8/08FR018`
+- `RUN-FEI-divisor-de-ceus` — **Manto de Estática e Nuvem** (freljord) · fonte: `lor/set8/08FR019`
 - `RUN-FEI-emborcar` — **Emborcar** (ionia) · fonte: `lor/set8/08IO010`
-- `RUN-FEI-danca-empirea` — **Dança Empírea** (ionia) · fonte: `lor/set8/08IO021`
-- `RUN-FEI-escudo-negro` — **Escudo Negro** (mount-targon) · fonte: `lor/set8/08MT006`
-- `RUN-FEI-ligacao-das-trevas` — **Ligação das Trevas** (mount-targon) · fonte: `lor/set8/08MT023`
-- `RUN-FEI-fragmento-sismico` — **Fragmento Sísmico** (mount-targon) · fonte: `lor/set8/08MT025`
-- `RUN-FEI-prisao-do-pecador` — **Prisão do Pecador** (mount-targon) · fonte: `lor/set8/08MT042`
+- `RUN-FEI-danca-empirea` — **Giro das Pétalas de Aço** (ionia) · fonte: `lor/set8/08IO021`
+- `RUN-FEI-escudo-negro` — **Redoma de Chumbo Violeta** (mount-targon) · fonte: `lor/set8/08MT006`
+- `RUN-FEI-ligacao-das-trevas` — **Cadeado de Vidro Roxo** (mount-targon) · fonte: `lor/set8/08MT023`
+- `RUN-FEI-fragmento-sismico` — **Desabamento de Laje Crua** (mount-targon) · fonte: `lor/set8/08MT025`
+- `RUN-FEI-prisao-do-pecador` — **Aperto de Argola Fria** (mount-targon) · fonte: `lor/set8/08MT042`
 - `RUN-FEI-incendio` — **Incêndio** (noxus) · fonte: `lor/set8/08NX011`
 - `RUN-FEI-indestrutivel` — **Indestrutível** (noxus) · fonte: `lor/set8/08NX028`
-- `RUN-FEI-pancada-kashuri` — **Pancada Kashuri** (noxus) · fonte: `lor/set8/08NX029`
-- `RUN-FEI-ventania-uivante` — **Ventania Uivante** (piltover-zaun) · fonte: `lor/set8/08PZ002`
-- `RUN-FEI-olho-da-tempestade` — **Olho da Tempestade** (piltover-zaun) · fonte: `lor/set8/08PZ005`
-- `RUN-FEI-bando-de-andorinhas` — **Bando de Andorinhas** (piltover-zaun) · fonte: `lor/set8/08PZ007`
-- `RUN-FEI-furacao-divino` — **Furacão Divino** (piltover-zaun) · fonte: `lor/set8/08PZ019`
-- `RUN-FEI-chamado-do-vendaval` — **Chamado do Vendaval** (piltover-zaun) · fonte: `lor/set8/08PZ026`
-- `RUN-FEI-esconjuro-ancestral` — **Esconjuro Ancestral** (shurima) · fonte: `lor/set8/08SH009`
-- `RUN-FEI-reino-da-morte` — **Reino da Morte** (shadow-isles) · fonte: `lor/set8/08SI004`
-- `RUN-FEI-sepultura-marinha` — **Sepultura Marinha** (shadow-isles) · fonte: `lor/set8/08SI030`
-- `RUN-FEI-aperto-mortal` — **Aperto Mortal** (shadow-isles) · fonte: `lor/set8/08SI041`
-- `RUN-FEI-manifestacao-monstruosa` — **Manifestação Monstruosa** (bandle-city) · fonte: `lor/set9/09BC016`
-- `RUN-FEI-olhar-de-desdem` — **Olhar de Desdém** (bandle-city) · fonte: `lor/set9/09BC020`
-- `RUN-FEI-costumes-dos-mercenarios` — **Costumes dos Mercenários** (bilgewater) · fonte: `lor/set9/09BW027`
-- `RUN-FEI-incandescencia` — **Incandescência** (demacia) · fonte: `lor/set9/09DE030`
-- `RUN-FEI-fulgor-ascendente` — **Fulgor Ascendente** (demacia) · fonte: `lor/set9/09DE043`
-- `RUN-FEI-sorriso-abrasador` — **Sorriso Abrasador** (demacia) · fonte: `lor/set9/09DE046`
-- `RUN-FEI-artefato-esquecido` — **Artefato Esquecido** (demacia) · fonte: `lor/set9/09DE047`
-- `RUN-FEI-ceifa-glacial` — **Ceifa Glacial** (freljord) · fonte: `lor/set9/09FR012`
-- `RUN-FEI-botao-florescente` — **Botão Florescente** (ionia) · fonte: `lor/set9/09IO045`
-- `RUN-FEI-danca-dos-espiritinhos` — **Dança dos Espiritinhos** (ionia) · fonte: `lor/set9/09IO056`
-- `RUN-FEI-ventania-de-aco` — **Ventania de Aço** (ionia) · fonte: `lor/set9/09IO059`
-- `RUN-FEI-bencaos-veladas` — **Bênçãos Veladas** (mount-targon) · fonte: `lor/set9/09MT004`
-- `RUN-FEI-mutacao-anomala` — **Mutação Anômala** (piltover-zaun) · fonte: `lor/set9/09PZ046`
-- `RUN-FEI-invocacao-dos-solnatas` — **Invocação dos Solnatas** (shurima) · fonte: `lor/set9/09SH012`
-- `RUN-FEI-crise-existencial` — **Crise Existencial** (shadow-isles) · fonte: `lor/set9/09SI012`
+- `RUN-FEI-pancada-kashuri` — **Ceifa de Fronteira Dura** (noxus) · fonte: `lor/set8/08NX029`
+- `RUN-FEI-ventania-uivante` — **Assobio de Beco Estreito** (piltover-zaun) · fonte: `lor/set8/08PZ002`
+- `RUN-FEI-olho-da-tempestade` — **Bonança de Vão de Vela** (piltover-zaun) · fonte: `lor/set8/08PZ005`
+- `RUN-FEI-bando-de-andorinhas` — **Revoada de Pipa Azul** (piltover-zaun) · fonte: `lor/set8/08PZ007`
+- `RUN-FEI-furacao-divino` — **Pião de Vento e Lastro** (piltover-zaun) · fonte: `lor/set8/08PZ019`
+- `RUN-FEI-chamado-do-vendaval` — **Pio da Andorinha de Cais** (piltover-zaun) · fonte: `lor/set8/08PZ026`
+- `RUN-FEI-esconjuro-ancestral` — **Sopro da Lousa de Areia** (shurima) · fonte: `lor/set8/08SH009`
+- `RUN-FEI-reino-da-morte` — **Roda de Cinza e Ferro** (shadow-isles) · fonte: `lor/set8/08SI004`
+- `RUN-FEI-sepultura-marinha` — **Trago de Quilha Perdida** (shadow-isles) · fonte: `lor/set8/08SI030`
+- `RUN-FEI-aperto-mortal` — **Garra de Troca Seca** (shadow-isles) · fonte: `lor/set8/08SI041`
+- `RUN-FEI-manifestacao-monstruosa` — **Surto de Pelo e Fagulha** (bandle-city) · fonte: `lor/set9/09BC016`
+- `RUN-FEI-olhar-de-desdem` — **Bocejo de Pó Cinzento** (bandle-city) · fonte: `lor/set9/09BC020`
+- `RUN-FEI-costumes-dos-mercenarios` — **Piscadela de Soldo Curto** (bilgewater) · fonte: `lor/set9/09BW027`
+- `RUN-FEI-incandescencia` — **Rebote de Latão Aceso** (demacia) · fonte: `lor/set9/09DE030`
+- `RUN-FEI-fulgor-ascendente` — **Três Vagas de Clarão** (demacia) · fonte: `lor/set9/09DE043`
+- `RUN-FEI-sorriso-abrasador` — **Ordem de Cerco Quente** (demacia) · fonte: `lor/set9/09DE046`
+- `RUN-FEI-artefato-esquecido` — **Estatueta do Cofre Mudo** (demacia) · fonte: `lor/set9/09DE047`
+- `RUN-FEI-ceifa-glacial` — **Casca de Geada Grossa** (freljord) · fonte: `lor/set9/09FR012`
+- `RUN-FEI-botao-florescente` — **Casulo de Pólen Morno** (ionia) · fonte: `lor/set9/09IO045`
+- `RUN-FEI-danca-dos-espiritinhos` — **Repasse de Faísca Verde** (ionia) · fonte: `lor/set9/09IO056`
+- `RUN-FEI-ventania-de-aco` — **Duplo Estalo de Barlavento** (ionia) · fonte: `lor/set9/09IO059`
+- `RUN-FEI-bencaos-veladas` — **Coberta de Lã Clara** (mount-targon) · fonte: `lor/set9/09MT004`
+- `RUN-FEI-mutacao-anomala` — **Entorno do Molde Torto** (piltover-zaun) · fonte: `lor/set9/09PZ046`
+- `RUN-FEI-invocacao-dos-solnatas` — **Reflexo do Disco de Bronze** (shurima) · fonte: `lor/set9/09SH012`
+- `RUN-FEI-crise-existencial` — **Bocejo da Tripulação Caída** (shadow-isles) · fonte: `lor/set9/09SI012`
 
 ## Itens e equipamentos (284)
-- `RUN-ITM-a-coletora` — **A Coletora** (lol) · fonte: `lol-ddragon/16.24.1/item/6676`
+- `RUN-ITM-a-coletora` — **Garrucha do Último Troco** (lol) · fonte: `lol-ddragon/16.24.1/item/6676`
 - `RUN-ITM-abatedora` — **Abatedora** (lol) · fonte: `lol-ddragon/16.24.1/item/1083`
-- `RUN-ITM-acerto-de-contas-de-atma` — **Acerto de Contas de Atma** (lol) · fonte: `lol-ddragon/16.24.1/item/663039`
+- `RUN-ITM-acerto-de-contas-de-atma` — **Alabarda do Casco Duro** (lol) · fonte: `lol-ddragon/16.24.1/item/663039`
 - `RUN-ITM-adaga` — **Adaga** (lol) · fonte: `lol-ddragon/16.24.1/item/1042`
-- `RUN-ITM-adaga-oscilante-navori` — **Adaga Oscilante Navori** (lol) · fonte: `lol-ddragon/16.24.1/item/6675`
-- `RUN-ITM-aljava-vespertina` — **Aljava Vespertina** (lol) · fonte: `lol-ddragon/16.24.1/item/6670`
-- `RUN-ITM-alteracao-vidente` — **Alteração Vidente** (lol) · fonte: `lol-ddragon/16.24.1/item/3363`
-- `RUN-ITM-alternador-hextec` — **Alternador Hextec** (lol) · fonte: `lol-ddragon/16.24.1/item/3145`
-- `RUN-ITM-ampulheta-de-zhonya` — **Ampulheta de Zhonya** (lol) · fonte: `lol-ddragon/16.24.1/item/3157`
-- `RUN-ITM-amuleto-da-fada` — **Amuleto da Fada** (lol) · fonte: `lol-ddragon/16.24.1/item/1004`
-- `RUN-ITM-anel-de-doran` — **Anel de Doran** (lol) · fonte: `lol-ddragon/16.24.1/item/1056`
-- `RUN-ITM-anjo-guardiao` — **Anjo Guardião** (lol) · fonte: `lol-ddragon/16.24.1/item/3026`
-- `RUN-ITM-aproximacao-invernal` — **Aproximação Invernal** (lol) · fonte: `lol-ddragon/16.24.1/item/3119`
-- `RUN-ITM-arco-recurvo` — **Arco Recurvo** (lol) · fonte: `lol-ddragon/16.24.1/item/1043`
-- `RUN-ITM-arco-de-doran` — **Arco de Doran** (lol) · fonte: `lol-ddragon/16.24.1/item/1086`
-- `RUN-ITM-arco-do-axioma` — **Arco do Axioma** (lol) · fonte: `lol-ddragon/16.24.1/item/6696`
-- `RUN-ITM-arco-escudo-imortal` — **Arco-escudo Imortal** (lol) · fonte: `lol-ddragon/16.24.1/item/6673`
-- `RUN-ITM-armadura-sangrenta-do-suserano` — **Armadura Sangrenta do Suserano** (lol) · fonte: `lol-ddragon/16.24.1/item/2501`
-- `RUN-ITM-armadura-de-espinhos` — **Armadura de Espinhos** (lol) · fonte: `lol-ddragon/16.24.1/item/3075`
-- `RUN-ITM-armadura-de-warmog` — **Armadura de Warmog** (lol) · fonte: `lol-ddragon/16.24.1/item/3083`
-- `RUN-ITM-armaguarda-despedacada` — **Armaguarda Despedaçada** (lol) · fonte: `lol-ddragon/16.24.1/item/2421`
-- `RUN-ITM-armaguarda-da-cacadora` — **Armaguarda da Caçadora** (lol) · fonte: `lol-ddragon/16.24.1/item/2420`
-- `RUN-ITM-atlas-mundial` — **Atlas Mundial** (lol) · fonte: `lol-ddragon/16.24.1/item/3865`
-- `RUN-ITM-auronucleo` — **Auronúcleo** (lol) · fonte: `lol-ddragon/16.24.1/item/326621`
-- `RUN-ITM-aurora-e-crepusculo` — **Aurora e Crepúsculo** (lol) · fonte: `lol-ddragon/16.24.1/item/2510`
-- `RUN-ITM-bandana-de-mercurio` — **Bandana de Mercúrio** (lol) · fonte: `lol-ddragon/16.24.1/item/3140`
+- `RUN-ITM-adaga-oscilante-navori` — **Lâminas de Assobio Fino** (lol) · fonte: `lol-ddragon/16.24.1/item/6675`
+- `RUN-ITM-aljava-vespertina` — **Aljava de Rebite Curvo** (lol) · fonte: `lol-ddragon/16.24.1/item/6670`
+- `RUN-ITM-alteracao-vidente` — **Luneta do Olho de Vidro** (lol) · fonte: `lol-ddragon/16.24.1/item/3363`
+- `RUN-ITM-alternador-hextec` — **Carretel de Faísca Azul** (lol) · fonte: `lol-ddragon/16.24.1/item/3145`
+- `RUN-ITM-ampulheta-de-zhonya` — **Ampulheta de Areia Teimosa** (lol) · fonte: `lol-ddragon/16.24.1/item/3157`
+- `RUN-ITM-amuleto-da-fada` — **Pingente de Folha Clara** (lol) · fonte: `lol-ddragon/16.24.1/item/1004`
+- `RUN-ITM-anel-de-doran` — **Anel da Bigorna Simples** (lol) · fonte: `lol-ddragon/16.24.1/item/1056`
+- `RUN-ITM-anjo-guardiao` — **Peitoral da Segunda Chance** (lol) · fonte: `lol-ddragon/16.24.1/item/3026`
+- `RUN-ITM-aproximacao-invernal` — **Couraça de Geada Nova** (lol) · fonte: `lol-ddragon/16.24.1/item/3119`
+- `RUN-ITM-arco-recurvo` — **Arco de Chifre Dobrado** (lol) · fonte: `lol-ddragon/16.24.1/item/1043`
+- `RUN-ITM-arco-de-doran` — **Arco de Freixo do Aprendiz** (lol) · fonte: `lol-ddragon/16.24.1/item/1086`
+- `RUN-ITM-arco-do-axioma` — **Meia-Lua do Corte Seco** (lol) · fonte: `lol-ddragon/16.24.1/item/6696`
+- `RUN-ITM-arco-escudo-imortal` — **Besta do Broquel Vermelho** (lol) · fonte: `lol-ddragon/16.24.1/item/6673`
+- `RUN-ITM-armadura-sangrenta-do-suserano` — **Peitoral de Forro Vermelho** (lol) · fonte: `lol-ddragon/16.24.1/item/2501`
+- `RUN-ITM-armadura-de-espinhos` — **Couraça de Prego Virado** (lol) · fonte: `lol-ddragon/16.24.1/item/3075`
+- `RUN-ITM-armadura-de-warmog` — **Casca de Musgo Quente** (lol) · fonte: `lol-ddragon/16.24.1/item/3083`
+- `RUN-ITM-armaguarda-despedacada` — **Braçadeira da Gema Rachada** (lol) · fonte: `lol-ddragon/16.24.1/item/2421`
+- `RUN-ITM-armaguarda-da-cacadora` — **Braçadeira de Âmbar Fechado** (lol) · fonte: `lol-ddragon/16.24.1/item/2420`
+- `RUN-ITM-atlas-mundial` — **Almanaque de Sondagem** (lol) · fonte: `lol-ddragon/16.24.1/item/3865`
+- `RUN-ITM-auronucleo` — **Candeia de Cobre-Sal** (lol) · fonte: `lol-ddragon/16.24.1/item/326621`
+- `RUN-ITM-aurora-e-crepusculo` — **Sabre de Preia e Vazante** (lol) · fonte: `lol-ddragon/16.24.1/item/2510`
+- `RUN-ITM-bandana-de-mercurio` — **Colar de Sal-Amargo** (lol) · fonte: `lol-ddragon/16.24.1/item/3140`
 - `RUN-ITM-bandocanos` — **Bandocanos** (lol) · fonte: `lol-ddragon/16.24.1/item/2524`
-- `RUN-ITM-barreira-verdejante` — **Barreira Verdejante** (lol) · fonte: `lol-ddragon/16.24.1/item/4632`
-- `RUN-ITM-bastao-desnecessariamente-grande` — **Bastão Desnecessariamente Grande** (lol) · fonte: `lol-ddragon/16.24.1/item/1058`
-- `RUN-ITM-bastao-das-eras` — **Bastão das Eras** (lol) · fonte: `lol-ddragon/16.24.1/item/326657`
-- `RUN-ITM-berrante-do-guardiao` — **Berrante do Guardião** (lol) · fonte: `lol-ddragon/16.24.1/item/2051`
+- `RUN-ITM-barreira-verdejante` — **Fivela de Líquen-Vivo** (lol) · fonte: `lol-ddragon/16.24.1/item/4632`
+- `RUN-ITM-bastao-desnecessariamente-grande` — **Vara de Quebra-Mar** (lol) · fonte: `lol-ddragon/16.24.1/item/1058`
+- `RUN-ITM-bastao-das-eras` — **Bordão de Viga-Mestra** (lol) · fonte: `lol-ddragon/16.24.1/item/326657`
+- `RUN-ITM-berrante-do-guardiao` — **Búzio de Guarita** (lol) · fonte: `lol-ddragon/16.24.1/item/2051`
 - `RUN-ITM-botas` — **Botas** (lol) · fonte: `lol-ddragon/16.24.1/item/1001`
-- `RUN-ITM-botas-galvanizadas-de-aco` — **Botas Galvanizadas de Aço** (lol) · fonte: `lol-ddragon/16.24.1/item/3047`
-- `RUN-ITM-botas-ionianas-da-lucidez` — **Botas Ionianas da Lucidez** (lol) · fonte: `lol-ddragon/16.24.1/item/3158`
-- `RUN-ITM-botas-da-rapidez` — **Botas da Rapidez** (lol) · fonte: `lol-ddragon/16.24.1/item/3009`
-- `RUN-ITM-brasa-de-bami` — **Brasa de Bami** (lol) · fonte: `lol-ddragon/16.24.1/item/6660`
-- `RUN-ITM-bracadeira-cristalina` — **Braçadeira Cristalina** (lol) · fonte: `lol-ddragon/16.24.1/item/3801`
-- `RUN-ITM-broquel-glacial` — **Broquel Glacial** (lol) · fonte: `lol-ddragon/16.24.1/item/3024`
-- `RUN-ITM-broto-de-esmagamusgo` — **Broto de Esmagamusgo** (lol) · fonte: `lol-ddragon/16.24.1/item/1103`
+- `RUN-ITM-botas-galvanizadas-de-aco` — **Borzeguins de Chapa-Dura** (lol) · fonte: `lol-ddragon/16.24.1/item/3047`
+- `RUN-ITM-botas-ionianas-da-lucidez` — **Botins de Voga-Leve** (lol) · fonte: `lol-ddragon/16.24.1/item/3158`
+- `RUN-ITM-botas-da-rapidez` — **Alpercatas de Estafeta** (lol) · fonte: `lol-ddragon/16.24.1/item/3009`
+- `RUN-ITM-brasa-de-bami` — **Carvão de Calafate** (lol) · fonte: `lol-ddragon/16.24.1/item/6660`
+- `RUN-ITM-bracadeira-cristalina` — **Bracelete de Sílica-Verde** (lol) · fonte: `lol-ddragon/16.24.1/item/3801`
+- `RUN-ITM-broquel-glacial` — **Targa de Águas-Frias** (lol) · fonte: `lol-ddragon/16.24.1/item/3024`
+- `RUN-ITM-broto-de-esmagamusgo` — **Caracol-de-Turfa** (lol) · fonte: `lol-ddragon/16.24.1/item/1103`
 - `RUN-ITM-brutalizador` — **Brutalizador** (lol) · fonte: `lol-ddragon/16.24.1/item/2020`
-- `RUN-ITM-bencao-de-mikael` — **Bênção de Mikael** (lol) · fonte: `lol-ddragon/16.24.1/item/3222`
-- `RUN-ITM-cajado-aquafluxo` — **Cajado Aquafluxo** (lol) · fonte: `lol-ddragon/16.24.1/item/326616`
-- `RUN-ITM-cajado-do-arcanjo` — **Cajado do Arcanjo** (lol) · fonte: `lol-ddragon/16.24.1/item/3003`
-- `RUN-ITM-cajado-do-vazio` — **Cajado do Vazio** (lol) · fonte: `lol-ddragon/16.24.1/item/3135`
-- `RUN-ITM-caminho-imortal` — **Caminho Imortal** (lol) · fonte: `lol-ddragon/16.24.1/item/3168`
-- `RUN-ITM-canhao-fumegante` — **Canhão Fumegante** (lol) · fonte: `lol-ddragon/16.24.1/item/3094`
-- `RUN-ITM-cancao-de-sangue` — **Canção de Sangue** (lol) · fonte: `lol-ddragon/16.24.1/item/3877`
-- `RUN-ITM-capa-negatron` — **Capa Negatron** (lol) · fonte: `lol-ddragon/16.24.1/item/1057`
-- `RUN-ITM-capa-da-agilidade` — **Capa da Agilidade** (lol) · fonte: `lol-ddragon/16.24.1/item/1018`
-- `RUN-ITM-capuz-da-morte-de-rabadon` — **Capuz da Morte de Rabadon** (lol) · fonte: `lol-ddragon/16.24.1/item/3089`
-- `RUN-ITM-capuz-do-espectro` — **Capuz do Espectro** (lol) · fonte: `lol-ddragon/16.24.1/item/3211`
-- `RUN-ITM-capitulo-perdido` — **Capítulo Perdido** (lol) · fonte: `lol-ddragon/16.24.1/item/3802`
-- `RUN-ITM-carapaca-do-vigia` — **Carapaça do Vigia** (lol) · fonte: `lol-ddragon/16.24.1/item/3082`
-- `RUN-ITM-catalisador-das-eras` — **Catalisador das Eras** (lol) · fonte: `lol-ddragon/16.24.1/item/3803`
-- `RUN-ITM-cetro-vampirico` — **Cetro Vampírico** (lol) · fonte: `lol-ddragon/16.24.1/item/1053`
-- `RUN-ITM-cetro-de-cristal-de-rylai` — **Cetro de Cristal de Rylai** (lol) · fonte: `lol-ddragon/16.24.1/item/3116`
-- `RUN-ITM-chama-sombria` — **Chama Sombria** (lol) · fonte: `lol-ddragon/16.24.1/item/4645`
-- `RUN-ITM-chamado-do-carrasco` — **Chamado do Carrasco** (lol) · fonte: `lol-ddragon/16.24.1/item/3123`
-- `RUN-ITM-chuva-de-canivete` — **Chuva de Canivete** (lol) · fonte: `lol-ddragon/16.24.1/item/3095`
-- `RUN-ITM-cicloespada-voltaica` — **Cicloespada Voltaica** (lol) · fonte: `lol-ddragon/16.24.1/item/6699`
-- `RUN-ITM-cimitarra-mercurial` — **Cimitarra Mercurial** (lol) · fonte: `lol-ddragon/16.24.1/item/3139`
-- `RUN-ITM-cintilacao-eterea` — **Cintilação Etérea** (lol) · fonte: `lol-ddragon/16.24.1/item/3113`
-- `RUN-ITM-cinto-do-gigante` — **Cinto do Gigante** (lol) · fonte: `lol-ddragon/16.24.1/item/1011`
-- `RUN-ITM-cinzas-do-destino` — **Cinzas do Destino** (lol) · fonte: `lol-ddragon/16.24.1/item/2508`
-- `RUN-ITM-colete-espinhoso` — **Colete Espinhoso** (lol) · fonte: `lol-ddragon/16.24.1/item/3076`
-- `RUN-ITM-colhedor-de-essencia` — **Colhedor de Essência** (lol) · fonte: `lol-ddragon/16.24.1/item/3508`
+- `RUN-ITM-bencao-de-mikael` — **Sininho de Vigília-Mansa** (lol) · fonte: `lol-ddragon/16.24.1/item/3222`
+- `RUN-ITM-cajado-aquafluxo` — **Haste de Nascente-Salgada** (lol) · fonte: `lol-ddragon/16.24.1/item/326616`
+- `RUN-ITM-cajado-do-arcanjo` — **Báculo de Farol-Seco** (lol) · fonte: `lol-ddragon/16.24.1/item/3003`
+- `RUN-ITM-cajado-do-vazio` — **Fuso de Rasga-Véu** (lol) · fonte: `lol-ddragon/16.24.1/item/3135`
+- `RUN-ITM-caminho-imortal` — **Botins de Fôlego-Longo** (lol) · fonte: `lol-ddragon/16.24.1/item/3168`
+- `RUN-ITM-canhao-fumegante` — **Trombone de Vapor-Seco** (lol) · fonte: `lol-ddragon/16.24.1/item/3094`
+- `RUN-ITM-cancao-de-sangue` — **Cutelo de Marca-Alvo** (lol) · fonte: `lol-ddragon/16.24.1/item/3877`
+- `RUN-ITM-capa-negatron` — **Poncho de Lã-Chumbo** (lol) · fonte: `lol-ddragon/16.24.1/item/1057`
+- `RUN-ITM-capa-da-agilidade` — **Xale de Ombro-Solto** (lol) · fonte: `lol-ddragon/16.24.1/item/1018`
+- `RUN-ITM-capuz-da-morte-de-rabadon` — **Barrete de Sete Costuras** (lol) · fonte: `lol-ddragon/16.24.1/item/3089`
+- `RUN-ITM-capuz-do-espectro` — **Cachicol de Bruma-Salgada** (lol) · fonte: `lol-ddragon/16.24.1/item/3211`
+- `RUN-ITM-capitulo-perdido` — **Fólio de Quatro Dobras** (lol) · fonte: `lol-ddragon/16.24.1/item/3802`
+- `RUN-ITM-carapaca-do-vigia` — **Colete de Escotilha** (lol) · fonte: `lol-ddragon/16.24.1/item/3082`
+- `RUN-ITM-catalisador-das-eras` — **Seixo de Fornalha Azul** (lol) · fonte: `lol-ddragon/16.24.1/item/3803`
+- `RUN-ITM-cetro-vampirico` — **Gancho de Suga-Fôlego** (lol) · fonte: `lol-ddragon/16.24.1/item/1053`
+- `RUN-ITM-cetro-de-cristal-de-rylai` — **Haste de Granizo-Seco** (lol) · fonte: `lol-ddragon/16.24.1/item/3116`
+- `RUN-ITM-chama-sombria` — **Lanterna de Fogo-Sal** (lol) · fonte: `lol-ddragon/16.24.1/item/4645`
+- `RUN-ITM-chamado-do-carrasco` — **Faca de Raspa-Osso** (lol) · fonte: `lol-ddragon/16.24.1/item/3123`
+- `RUN-ITM-chuva-de-canivete` — **Espadim de Cobre-Vivo** (lol) · fonte: `lol-ddragon/16.24.1/item/3095`
+- `RUN-ITM-cicloespada-voltaica` — **Terçado de Estalo-Rápido** (lol) · fonte: `lol-ddragon/16.24.1/item/6699`
+- `RUN-ITM-cimitarra-mercurial` — **Alfanje de Prumo-Livre** (lol) · fonte: `lol-ddragon/16.24.1/item/3139`
+- `RUN-ITM-cintilacao-eterea` — **Frasco de Fagulha-Mansa** (lol) · fonte: `lol-ddragon/16.24.1/item/3113`
+- `RUN-ITM-cinto-do-gigante` — **Cinta de Boca-de-Porão** (lol) · fonte: `lol-ddragon/16.24.1/item/1011`
+- `RUN-ITM-cinzas-do-destino` — **Botija de Cinza-Brava** (lol) · fonte: `lol-ddragon/16.24.1/item/2508`
+- `RUN-ITM-colete-espinhoso` — **Gibão de Prego-Virado** (lol) · fonte: `lol-ddragon/16.24.1/item/3076`
+- `RUN-ITM-colhedor-de-essencia` — **Chuço de Puxa-Fôlego** (lol) · fonte: `lol-ddragon/16.24.1/item/3508`
 - `RUN-ITM-comecarne` — **Comecarne** (lol) · fonte: `lol-ddragon/16.24.1/item/667112`
 - `RUN-ITM-concretizador` — **Concretizador** (lol) · fonte: `lol-ddragon/16.24.1/item/2522`
-- `RUN-ITM-convergencia-de-zeke` — **Convergência de Zeke** (lol) · fonte: `lol-ddragon/16.24.1/item/3050`
-- `RUN-ITM-coracao-congelado` — **Coração Congelado** (lol) · fonte: `lol-ddragon/16.24.1/item/3110`
-- `RUN-ITM-coracao-de-aco` — **Coração de Aço** (lol) · fonte: `lol-ddragon/16.24.1/item/3084`
-- `RUN-ITM-coroa-da-rainha-despedacada` — **Coroa da Rainha Despedaçada** (lol) · fonte: `lol-ddragon/16.24.1/item/664644`
-- `RUN-ITM-coroa-do-rei-demoniaco` — **Coroa do Rei Demoníaco** (lol) · fonte: `lol-ddragon/16.24.1/item/663056`
-- `RUN-ITM-cota-de-malha` — **Cota de Malha** (lol) · fonte: `lol-ddragon/16.24.1/item/1031`
-- `RUN-ITM-couraca-lunar-alada` — **Couraça Lunar Alada** (lol) · fonte: `lol-ddragon/16.24.1/item/3066`
-- `RUN-ITM-couraca-protoplasmatica` — **Couraça Protoplasmática** (lol) · fonte: `lol-ddragon/16.24.1/item/2525`
-- `RUN-ITM-couraca-de-pano` — **Couraça de Pano** (lol) · fonte: `lol-ddragon/16.24.1/item/1029`
-- `RUN-ITM-couraca-do-defunto` — **Couraça do Defunto** (lol) · fonte: `lol-ddragon/16.24.1/item/3742`
-- `RUN-ITM-cria-de-andabrisas` — **Cria de Andabrisas** (lol) · fonte: `lol-ddragon/16.24.1/item/1102`
+- `RUN-ITM-convergencia-de-zeke` — **Couraça de Borrasca-Fria** (lol) · fonte: `lol-ddragon/16.24.1/item/3050`
+- `RUN-ITM-coracao-congelado` — **Couraça de Gelo-Rijo** (lol) · fonte: `lol-ddragon/16.24.1/item/3110`
+- `RUN-ITM-coracao-de-aco` — **Fornalha de Bombordo** (lol) · fonte: `lol-ddragon/16.24.1/item/3084`
+- `RUN-ITM-coroa-da-rainha-despedacada` — **Aro de Naufrágio** (lol) · fonte: `lol-ddragon/16.24.1/item/664644`
+- `RUN-ITM-coroa-do-rei-demoniaco` — **Coroa de Aposta-Alta** (lol) · fonte: `lol-ddragon/16.24.1/item/663056`
+- `RUN-ITM-cota-de-malha` — **Trança-de-Aro** (lol) · fonte: `lol-ddragon/16.24.1/item/1031`
+- `RUN-ITM-couraca-lunar-alada` — **Corselete de Vigia-Solto** (lol) · fonte: `lol-ddragon/16.24.1/item/3066`
+- `RUN-ITM-couraca-protoplasmatica` — **Colete de Goma-Verde** (lol) · fonte: `lol-ddragon/16.24.1/item/2525`
+- `RUN-ITM-couraca-de-pano` — **Gibão de Estopa-Grossa** (lol) · fonte: `lol-ddragon/16.24.1/item/1029`
+- `RUN-ITM-couraca-do-defunto` — **Couraça de Mastro-Podre** (lol) · fonte: `lol-ddragon/16.24.1/item/3742`
+- `RUN-ITM-cria-de-andabrisas` — **Doninha-de-Bolina** (lol) · fonte: `lol-ddragon/16.24.1/item/1102`
 - `RUN-ITM-criafendas` — **Criafendas** (lol) · fonte: `lol-ddragon/16.24.1/item/4633`
 - `RUN-ITM-criassonhos` — **Criassonhos** (lol) · fonte: `lol-ddragon/16.24.1/item/3870`
 - `RUN-ITM-criptoflora` — **Criptoflora** (lol) · fonte: `lol-ddragon/16.24.1/item/3137`
-- `RUN-ITM-cristal-de-rubi` — **Cristal de Rubi** (lol) · fonte: `lol-ddragon/16.24.1/item/1028`
-- `RUN-ITM-cristal-de-safira` — **Cristal de Safira** (lol) · fonte: `lol-ddragon/16.24.1/item/1027`
+- `RUN-ITM-cristal-de-rubi` — **Pedra de Sangue-Morno** (lol) · fonte: `lol-ddragon/16.24.1/item/1028`
+- `RUN-ITM-cristal-de-safira` — **Lasca de Maré-Funda** (lol) · fonte: `lol-ddragon/16.24.1/item/1027`
 - `RUN-ITM-crueldade` — **Crueldade** (lol) · fonte: `lol-ddragon/16.24.1/item/667109`
-- `RUN-ITM-cutelo-negro` — **Cutelo Negro** (lol) · fonte: `lol-ddragon/16.24.1/item/3071`
-- `RUN-ITM-ceu-dividido` — **Céu Dividido** (lol) · fonte: `lol-ddragon/16.24.1/item/6610`
-- `RUN-ITM-codex-demoniaco` — **Códex Demoníaco** (lol) · fonte: `lol-ddragon/16.24.1/item/3108`
-- `RUN-ITM-danca-da-morte` — **Dança da Morte** (lol) · fonte: `lol-ddragon/16.24.1/item/6333`
-- `RUN-ITM-dancarina-fantasma` — **Dançarina Fantasma** (lol) · fonte: `lol-ddragon/16.24.1/item/3046`
-- `RUN-ITM-dardos-de-caca-demonios` — **Dardos de Caça-Demônios** (lol) · fonte: `lol-ddragon/16.24.1/item/2512`
-- `RUN-ITM-dente-de-nashor` — **Dente de Na'Shor** (lol) · fonte: `lol-ddragon/16.24.1/item/3115`
-- `RUN-ITM-desespero-eterno` — **Desespero Eterno** (lol) · fonte: `lol-ddragon/16.24.1/item/2502`
+- `RUN-ITM-cutelo-negro` — **Cutelo de Racha-Couraça** (lol) · fonte: `lol-ddragon/16.24.1/item/3071`
+- `RUN-ITM-ceu-dividido` — **Montante de Talho-Firme** (lol) · fonte: `lol-ddragon/16.24.1/item/6610`
+- `RUN-ITM-codex-demoniaco` — **Manual de Sobra-Quente** (lol) · fonte: `lol-ddragon/16.24.1/item/3108`
+- `RUN-ITM-danca-da-morte` — **Facão de Dívida-Curta** (lol) · fonte: `lol-ddragon/16.24.1/item/6333`
+- `RUN-ITM-dancarina-fantasma` — **Gêmeas de Corta-Voga** (lol) · fonte: `lol-ddragon/16.24.1/item/3046`
+- `RUN-ITM-dardos-de-caca-demonios` — **Virotes de Caça-Fina** (lol) · fonte: `lol-ddragon/16.24.1/item/2512`
+- `RUN-ITM-dente-de-nashor` — **Adaga de Espinha-Salgada** (lol) · fonte: `lol-ddragon/16.24.1/item/3115`
+- `RUN-ITM-desespero-eterno` — **Armadura de Cais-Fechado** (lol) · fonte: `lol-ddragon/16.24.1/item/2502`
 - `RUN-ITM-eclipse` — **Eclipse** (lol) · fonte: `lol-ddragon/16.24.1/item/6692`
-- `RUN-ITM-eco-de-luden` — **Eco de Luden** (lol) · fonte: `lol-ddragon/16.24.1/item/6655`
-- `RUN-ITM-ecos-de-helia` — **Ecos de Helia** (lol) · fonte: `lol-ddragon/16.24.1/item/326620`
-- `RUN-ITM-efigie-do-espantalho` — **Efígie do Espantalho** (lol) · fonte: `lol-ddragon/16.24.1/item/3330`
-- `RUN-ITM-elixir-da-feiticaria` — **Elixir da Feitiçaria** (lol) · fonte: `lol-ddragon/16.24.1/item/2139`
-- `RUN-ITM-elixir-da-ira` — **Elixir da Ira** (lol) · fonte: `lol-ddragon/16.24.1/item/2140`
-- `RUN-ITM-elixir-de-ferro` — **Elixir de Ferro** (lol) · fonte: `lol-ddragon/16.24.1/item/2138`
-- `RUN-ITM-elmo-de-doran` — **Elmo de Doran** (lol) · fonte: `lol-ddragon/16.24.1/item/1120`
-- `RUN-ITM-escudo-de-doran` — **Escudo de Doran** (lol) · fonte: `lol-ddragon/16.24.1/item/1054`
-- `RUN-ITM-escudo-de-rocha-fundida` — **Escudo de Rocha Fundida** (lol) · fonte: `lol-ddragon/16.24.1/item/663058`
-- `RUN-ITM-esmagadores-acorrentados` — **Esmagadores Acorrentados** (lol) · fonte: `lol-ddragon/16.24.1/item/3173`
-- `RUN-ITM-espada-g-p-c` — **Espada G. p. C.** (lol) · fonte: `lol-ddragon/16.24.1/item/1038`
+- `RUN-ITM-eco-de-luden` — **Bacamarte de Eco-Fino** (lol) · fonte: `lol-ddragon/16.24.1/item/6655`
+- `RUN-ITM-ecos-de-helia` — **Caneca de Resgate-Seco** (lol) · fonte: `lol-ddragon/16.24.1/item/326620`
+- `RUN-ITM-efigie-do-espantalho` — **Manequim de Vigia-Falsa** (lol) · fonte: `lol-ddragon/16.24.1/item/3330`
+- `RUN-ITM-elixir-da-feiticaria` — **Garrafada de Sal-Aceso** (lol) · fonte: `lol-ddragon/16.24.1/item/2139`
+- `RUN-ITM-elixir-da-ira` — **Gota de Pimenta Rubra** (lol) · fonte: `lol-ddragon/16.24.1/item/2140`
+- `RUN-ITM-elixir-de-ferro` — **Trago de Casca Dura** (lol) · fonte: `lol-ddragon/16.24.1/item/2138`
+- `RUN-ITM-elmo-de-doran` — **Capacete de Tanoeiro** (lol) · fonte: `lol-ddragon/16.24.1/item/1120`
+- `RUN-ITM-escudo-de-doran` — **Rodela de Pipa-Velha** (lol) · fonte: `lol-ddragon/16.24.1/item/1054`
+- `RUN-ITM-escudo-de-rocha-fundida` — **Escudo de Pedra-de-Forno** (lol) · fonte: `lol-ddragon/16.24.1/item/663058`
+- `RUN-ITM-esmagadores-acorrentados` — **Botas de Cais-Firme** (lol) · fonte: `lol-ddragon/16.24.1/item/3173`
+- `RUN-ITM-espada-g-p-c` — **Espadão de Estaleiro** (lol) · fonte: `lol-ddragon/16.24.1/item/1038`
 - `RUN-ITM-espada-longa` — **Espada Longa** (lol) · fonte: `lol-ddragon/16.24.1/item/1036`
-- `RUN-ITM-espada-da-alvorada-florescente` — **Espada da Alvorada Florescente** (lol) · fonte: `lol-ddragon/16.24.1/item/664011`
-- `RUN-ITM-espada-do-divino` — **Espada do Divino** (lol) · fonte: `lol-ddragon/16.24.1/item/663060`
-- `RUN-ITM-espada-do-rei-destruido` — **Espada do Rei Destruído** (lol) · fonte: `lol-ddragon/16.24.1/item/3153`
-- `RUN-ITM-espelho-de-bandopolis` — **Espelho de Bandópolis** (lol) · fonte: `lol-ddragon/16.24.1/item/4642`
-- `RUN-ITM-estilingue-do-patrulheiro` — **Estilingue do Patrulheiro** (lol) · fonte: `lol-ddragon/16.24.1/item/3144`
-- `RUN-ITM-explocinturao-hextec` — **Explocinturão Hextec** (lol) · fonte: `lol-ddragon/16.24.1/item/3152`
-- `RUN-ITM-faca-de-statikk` — **Faca de Statikk** (lol) · fonte: `lol-ddragon/16.24.1/item/3087`
+- `RUN-ITM-espada-da-alvorada-florescente` — **Espadim de Flor-de-Sal** (lol) · fonte: `lol-ddragon/16.24.1/item/664011`
+- `RUN-ITM-espada-do-divino` — **Estilete de Sol-Raso** (lol) · fonte: `lol-ddragon/16.24.1/item/663060`
+- `RUN-ITM-espada-do-rei-destruido` — **Espada de Sal-e-Rancor** (lol) · fonte: `lol-ddragon/16.24.1/item/3153`
+- `RUN-ITM-espelho-de-bandopolis` — **Vidro de Maré-Clara** (lol) · fonte: `lol-ddragon/16.24.1/item/4642`
+- `RUN-ITM-estilingue-do-patrulheiro` — **Funda de Verga-Torta** (lol) · fonte: `lol-ddragon/16.24.1/item/3144`
+- `RUN-ITM-explocinturao-hextec` — **Cinturão de Arranco-Quente** (lol) · fonte: `lol-ddragon/16.24.1/item/3152`
+- `RUN-ITM-faca-de-statikk` — **Navalha de Raio-Curto** (lol) · fonte: `lol-ddragon/16.24.1/item/3087`
 - `RUN-ITM-fago` — **Fago** (lol) · fonte: `lol-ddragon/16.24.1/item/3044`
-- `RUN-ITM-filhote-de-garrabrasa` — **Filhote de Garrabrasa** (lol) · fonte: `lol-ddragon/16.24.1/item/1101`
-- `RUN-ITM-flechatroz-de-yun-tal` — **Flechatroz de Yun Tal** (lol) · fonte: `lol-ddragon/16.24.1/item/3032`
-- `RUN-ITM-foco-do-horizonte` — **Foco do Horizonte** (lol) · fonte: `lol-ddragon/16.24.1/item/4628`
-- `RUN-ITM-fome-eterna` — **Fome Eterna** (lol) · fonte: `lol-ddragon/16.24.1/item/2517`
-- `RUN-ITM-forca-da-natureza` — **Força da Natureza** (lol) · fonte: `lol-ddragon/16.24.1/item/4401`
-- `RUN-ITM-forca-da-trindade` — **Força da Trindade** (lol) · fonte: `lol-ddragon/16.24.1/item/3078`
+- `RUN-ITM-filhote-de-garrabrasa` — **Lagarto-de-Borralho** (lol) · fonte: `lol-ddragon/16.24.1/item/1101`
+- `RUN-ITM-flechatroz-de-yun-tal` — **Flechas de Pássaro-Bravo** (lol) · fonte: `lol-ddragon/16.24.1/item/3032`
+- `RUN-ITM-foco-do-horizonte` — **Mira de Olho-Longo** (lol) · fonte: `lol-ddragon/16.24.1/item/4628`
+- `RUN-ITM-fome-eterna` — **Cutelo de Não-Larga** (lol) · fonte: `lol-ddragon/16.24.1/item/2517`
+- `RUN-ITM-forca-da-natureza` — **Couraça de Mangue-Pedra** (lol) · fonte: `lol-ddragon/16.24.1/item/4401`
+- `RUN-ITM-forca-da-trindade` — **Trinca de Ouro-Fosco** (lol) · fonte: `lol-ddragon/16.24.1/item/3078`
 - `RUN-ITM-fulgor` — **Fulgor** (lol) · fonte: `lol-ddragon/16.24.1/item/3057`
-- `RUN-ITM-furacao-de-runaan` — **Furacão de Runaan** (lol) · fonte: `lol-ddragon/16.24.1/item/3085`
-- `RUN-ITM-gema-ardente` — **Gema Ardente** (lol) · fonte: `lol-ddragon/16.24.1/item/3067`
-- `RUN-ITM-glaive-sombria` — **Glaive Sombria** (lol) · fonte: `lol-ddragon/16.24.1/item/3179`
-- `RUN-ITM-grevas-belicas` — **Grevas Bélicas** (lol) · fonte: `lol-ddragon/16.24.1/item/3172`
-- `RUN-ITM-grevas-vorazes` — **Grevas Vorazes** (lol) · fonte: `lol-ddragon/16.24.1/item/3008`
-- `RUN-ITM-grevas-do-berserker` — **Grevas do Berserker** (lol) · fonte: `lol-ddragon/16.24.1/item/3006`
-- `RUN-ITM-gume-do-infinito` — **Gume do Infinito** (lol) · fonte: `lol-ddragon/16.24.1/item/3031`
+- `RUN-ITM-furacao-de-runaan` — **Arco de Varre-Convés** (lol) · fonte: `lol-ddragon/16.24.1/item/3085`
+- `RUN-ITM-gema-ardente` — **Âmbar de Braseiro** (lol) · fonte: `lol-ddragon/16.24.1/item/3067`
+- `RUN-ITM-glaive-sombria` — **Pique de Breu** (lol) · fonte: `lol-ddragon/16.24.1/item/3179`
+- `RUN-ITM-grevas-belicas` — **Botinas de Rebote** (lol) · fonte: `lol-ddragon/16.24.1/item/3172`
+- `RUN-ITM-grevas-vorazes` — **Botas de Craca** (lol) · fonte: `lol-ddragon/16.24.1/item/3008`
+- `RUN-ITM-grevas-do-berserker` — **Borzeguins de Arranco** (lol) · fonte: `lol-ddragon/16.24.1/item/3006`
+- `RUN-ITM-gume-do-infinito` — **Espadão do Meridiano** (lol) · fonte: `lol-ddragon/16.24.1/item/3031`
 - `RUN-ITM-hexdrinker` — **Hexdrinker** (lol) · fonte: `lol-ddragon/16.24.1/item/3155`
-- `RUN-ITM-hexoplaca-experimental` — **Hexoplaca Experimental** (lol) · fonte: `lol-ddragon/16.24.1/item/3073`
-- `RUN-ITM-hexotica-c44` — **Hexótica C44** (lol) · fonte: `lol-ddragon/16.24.1/item/2523`
-- `RUN-ITM-hidra-profana` — **Hidra Profana** (lol) · fonte: `lol-ddragon/16.24.1/item/6698`
-- `RUN-ITM-hidra-raivosa` — **Hidra Raivosa** (lol) · fonte: `lol-ddragon/16.24.1/item/3074`
-- `RUN-ITM-hidra-titanica` — **Hidra Titânica** (lol) · fonte: `lol-ddragon/16.24.1/item/3748`
-- `RUN-ITM-hino-belico-de-shurelya` — **Hino Bélico de Shurelya** (lol) · fonte: `lol-ddragon/16.24.1/item/2065`
-- `RUN-ITM-hubris` — **Húbris** (lol) · fonte: `lol-ddragon/16.24.1/item/6697`
-- `RUN-ITM-invadominio-de-zazzak` — **Invadomínio de Zaz'Zak** (lol) · fonte: `lol-ddragon/16.24.1/item/3871`
-- `RUN-ITM-jaksho-o-inconstante` — **Jak'Sho, o Inconstante** (lol) · fonte: `lol-ddragon/16.24.1/item/6665`
-- `RUN-ITM-joia-da-ruina` — **Joia da Ruína** (lol) · fonte: `lol-ddragon/16.24.1/item/4630`
-- `RUN-ITM-juramento-do-cavaleiro` — **Juramento do Cavaleiro** (lol) · fonte: `lol-ddragon/16.24.1/item/3109`
-- `RUN-ITM-lacre-sombrio` — **Lacre Sombrio** (lol) · fonte: `lol-ddragon/16.24.1/item/1082`
-- `RUN-ITM-ladrao-de-almas-de-mejai` — **Ladrão de Almas de Mejai** (lol) · fonte: `lol-ddragon/16.24.1/item/3041`
-- `RUN-ITM-lanca-negra-da-kalista` — **Lança Negra da Kalista** (lol) · fonte: `lol-ddragon/16.24.1/item/3599`
-- `RUN-ITM-lanca-de-shojin` — **Lança de Shojin** (lol) · fonte: `lol-ddragon/16.24.1/item/3161`
-- `RUN-ITM-lembrancas-do-lorde-dominik` — **Lembranças do Lorde Dominik** (lol) · fonte: `lol-ddragon/16.24.1/item/3036`
-- `RUN-ITM-lembrete-mortal` — **Lembrete Mortal** (lol) · fonte: `lol-ddragon/16.24.1/item/3033`
-- `RUN-ITM-lente-do-oraculo` — **Lente do Oráculo** (lol) · fonte: `lol-ddragon/16.24.1/item/3364`
-- `RUN-ITM-limiar-da-noite` — **Limiar da Noite** (lol) · fonte: `lol-ddragon/16.24.1/item/3814`
-- `RUN-ITM-limite-da-razao` — **Limite da Razão** (lol) · fonte: `lol-ddragon/16.24.1/item/3091`
-- `RUN-ITM-lucidez-escarlate` — **Lucidez Escarlate** (lol) · fonte: `lol-ddragon/16.24.1/item/3171`
-- `RUN-ITM-lagrima-da-deusa` — **Lágrima da Deusa** (lol) · fonte: `lol-ddragon/16.24.1/item/3070`
-- `RUN-ITM-lamina-fantasma-de-youmuu` — **Lâmina Fantasma de Youmuu** (lol) · fonte: `lol-ddragon/16.24.1/item/3142`
-- `RUN-ITM-lamina-da-furia-de-guinsoo` — **Lâmina da Fúria de Guinsoo** (lol) · fonte: `lol-ddragon/16.24.1/item/3124`
-- `RUN-ITM-lamina-de-doran` — **Lâmina de Doran** (lol) · fonte: `lol-ddragon/16.24.1/item/1055`
-- `RUN-ITM-lamina-do-apostador` — **Lâmina do Apostador** (lol) · fonte: `lol-ddragon/16.24.1/item/667101`
-- `RUN-ITM-lamina-do-guardiao` — **Lâmina do Guardião** (lol) · fonte: `lol-ddragon/16.24.1/item/3177`
-- `RUN-ITM-machado-termestre` — **Machado Termestre** (lol) · fonte: `lol-ddragon/16.24.1/item/3051`
-- `RUN-ITM-maldicao-sanguinaria` — **Maldição Sanguinária** (lol) · fonte: `lol-ddragon/16.24.1/item/8010`
-- `RUN-ITM-malevolencia` — **Malevolência** (lol) · fonte: `lol-ddragon/16.24.1/item/3118`
+- `RUN-ITM-hexoplaca-experimental` — **Peitoral de Manômetro** (lol) · fonte: `lol-ddragon/16.24.1/item/3073`
+- `RUN-ITM-hexotica-c44` — **Visor de Alidade** (lol) · fonte: `lol-ddragon/16.24.1/item/2523`
+- `RUN-ITM-hidra-profana` — **Alabarda de Dois Bicos** (lol) · fonte: `lol-ddragon/16.24.1/item/6698`
+- `RUN-ITM-hidra-raivosa` — **Acha de Varredura** (lol) · fonte: `lol-ddragon/16.24.1/item/3074`
+- `RUN-ITM-hidra-titanica` — **Acha de Estaleiro** (lol) · fonte: `lol-ddragon/16.24.1/item/3748`
+- `RUN-ITM-hino-belico-de-shurelya` — **Trompa de Voga** (lol) · fonte: `lol-ddragon/16.24.1/item/2065`
+- `RUN-ITM-hubris` — **Punhal de Entalhe** (lol) · fonte: `lol-ddragon/16.24.1/item/6697`
+- `RUN-ITM-invadominio-de-zazzak` — **Gancho de Fossa** (lol) · fonte: `lol-ddragon/16.24.1/item/3871`
+- `RUN-ITM-jaksho-o-inconstante` — **Couraça de Muda-Casca** (lol) · fonte: `lol-ddragon/16.24.1/item/6665`
+- `RUN-ITM-joia-da-ruina` — **Prisma de Fissura** (lol) · fonte: `lol-ddragon/16.24.1/item/4630`
+- `RUN-ITM-juramento-do-cavaleiro` — **Tarjas de Dois-Nós** (lol) · fonte: `lol-ddragon/16.24.1/item/3109`
+- `RUN-ITM-lacre-sombrio` — **Sinete de Aposta** (lol) · fonte: `lol-ddragon/16.24.1/item/1082`
+- `RUN-ITM-ladrao-de-almas-de-mejai` — **Tomo do Cobrador** (lol) · fonte: `lol-ddragon/16.24.1/item/3041`
+- `RUN-ITM-lanca-negra-da-kalista` — **Zagaia de Desforra** (lol) · fonte: `lol-ddragon/16.24.1/item/3599`
+- `RUN-ITM-lanca-de-shojin` — **Lança de Cadência** (lol) · fonte: `lol-ddragon/16.24.1/item/3161`
+- `RUN-ITM-lembrancas-do-lorde-dominik` — **Arbalete de Tombadilho** (lol) · fonte: `lol-ddragon/16.24.1/item/3036`
+- `RUN-ITM-lembrete-mortal` — **Cutelo de Salitre** (lol) · fonte: `lol-ddragon/16.24.1/item/3033`
+- `RUN-ITM-lente-do-oraculo` — **Candeia de Varredura** (lol) · fonte: `lol-ddragon/16.24.1/item/3364`
+- `RUN-ITM-limiar-da-noite` — **Capote de Cerração** (lol) · fonte: `lol-ddragon/16.24.1/item/3814`
+- `RUN-ITM-limite-da-razao` — **Sabre de Assobio** (lol) · fonte: `lol-ddragon/16.24.1/item/3091`
+- `RUN-ITM-lucidez-escarlate` — **Botas de Estafeta** (lol) · fonte: `lol-ddragon/16.24.1/item/3171`
+- `RUN-ITM-lagrima-da-deusa` — **Gota de Sereno** (lol) · fonte: `lol-ddragon/16.24.1/item/3070`
+- `RUN-ITM-lamina-fantasma-de-youmuu` — **Sabre de Barlavento** (lol) · fonte: `lol-ddragon/16.24.1/item/3142`
+- `RUN-ITM-lamina-da-furia-de-guinsoo` — **Foice de Fornalha** (lol) · fonte: `lol-ddragon/16.24.1/item/3124`
+- `RUN-ITM-lamina-de-doran` — **Cutelo de Conscrito** (lol) · fonte: `lol-ddragon/16.24.1/item/1055`
+- `RUN-ITM-lamina-do-apostador` — **Sabre de Cartada** (lol) · fonte: `lol-ddragon/16.24.1/item/667101`
+- `RUN-ITM-lamina-do-guardiao` — **Espada de Guarita** (lol) · fonte: `lol-ddragon/16.24.1/item/3177`
+- `RUN-ITM-machado-termestre` — **Machadinha de Enxárcia** (lol) · fonte: `lol-ddragon/16.24.1/item/3051`
+- `RUN-ITM-maldicao-sanguinaria` — **Breviário de Azinhavre** (lol) · fonte: `lol-ddragon/16.24.1/item/8010`
+- `RUN-ITM-malevolencia` — **Cajado de Vitríolo** (lol) · fonte: `lol-ddragon/16.24.1/item/3118`
 - `RUN-ITM-manamune` — **Manamune** (lol) · fonte: `lol-ddragon/16.24.1/item/3004`
-- `RUN-ITM-mandato-imperial` — **Mandato Imperial** (lol) · fonte: `lol-ddragon/16.24.1/item/324005`
-- `RUN-ITM-mandibula-de-malmortius` — **Mandíbula de Malmortius** (lol) · fonte: `lol-ddragon/16.24.1/item/3156`
-- `RUN-ITM-manopla-dos-glacinatas` — **Manopla dos Glacinatas** (lol) · fonte: `lol-ddragon/16.24.1/item/6662`
-- `RUN-ITM-manto-anula-magia` — **Manto Anula-Magia** (lol) · fonte: `lol-ddragon/16.24.1/item/1033`
-- `RUN-ITM-manto-da-noite-estrelada` — **Manto da Noite Estrelada** (lol) · fonte: `lol-ddragon/16.24.1/item/663059`
-- `RUN-ITM-marcha-celere` — **Marcha Célere** (lol) · fonte: `lol-ddragon/16.24.1/item/3170`
-- `RUN-ITM-martelo-de-guerra-de-caulfield` — **Martelo de Guerra de Caulfield** (lol) · fonte: `lol-ddragon/16.24.1/item/3133`
-- `RUN-ITM-martelo-do-guardiao` — **Martelo do Guardião** (lol) · fonte: `lol-ddragon/16.24.1/item/3184`
-- `RUN-ITM-mata-craquens` — **Mata-Cráquens** (lol) · fonte: `lol-ddragon/16.24.1/item/6672`
-- `RUN-ITM-medalhao-dos-solari-de-ferro` — **Medalhão dos Solari de Ferro** (lol) · fonte: `lol-ddragon/16.24.1/item/3190`
-- `RUN-ITM-mobilizacao-blindada` — **Mobilização Blindada** (lol) · fonte: `lol-ddragon/16.24.1/item/3174`
+- `RUN-ITM-mandato-imperial` — **Flâmula de Sinal** (lol) · fonte: `lol-ddragon/16.24.1/item/324005`
+- `RUN-ITM-mandibula-de-malmortius` — **Montante de Quebra-Lume** (lol) · fonte: `lol-ddragon/16.24.1/item/3156`
+- `RUN-ITM-manopla-dos-glacinatas` — **Manopla de Granizo** (lol) · fonte: `lol-ddragon/16.24.1/item/6662`
+- `RUN-ITM-manto-anula-magia` — **Capa de Fio-de-Estanho** (lol) · fonte: `lol-ddragon/16.24.1/item/1033`
+- `RUN-ITM-manto-da-noite-estrelada` — **Sobretudo de Mica** (lol) · fonte: `lol-ddragon/16.24.1/item/663059`
+- `RUN-ITM-marcha-celere` — **Botinas de Vento-Largo** (lol) · fonte: `lol-ddragon/16.24.1/item/3170`
+- `RUN-ITM-martelo-de-guerra-de-caulfield` — **Martelo de Calafate** (lol) · fonte: `lol-ddragon/16.24.1/item/3133`
+- `RUN-ITM-martelo-do-guardiao` — **Malho de Comporta** (lol) · fonte: `lol-ddragon/16.24.1/item/3184`
+- `RUN-ITM-mata-craquens` — **Balestra de Três Farpos** (lol) · fonte: `lol-ddragon/16.24.1/item/6672`
+- `RUN-ITM-medalhao-dos-solari-de-ferro` — **Disco de Meio-Dia** (lol) · fonte: `lol-ddragon/16.24.1/item/3190`
+- `RUN-ITM-mobilizacao-blindada` — **Grevas de Tombadilho** (lol) · fonte: `lol-ddragon/16.24.1/item/3174`
 - `RUN-ITM-morellonomicon` — **Morellonomicon** (lol) · fonte: `lol-ddragon/16.24.1/item/3165`
-- `RUN-ITM-mascara-abissal` — **Máscara Abissal** (lol) · fonte: `lol-ddragon/16.24.1/item/328020`
-- `RUN-ITM-mascara-assustadora` — **Máscara Assustadora** (lol) · fonte: `lol-ddragon/16.24.1/item/3147`
-- `RUN-ITM-oposicao-celestial` — **Oposição Celestial** (lol) · fonte: `lol-ddragon/16.24.1/item/3869`
-- `RUN-ITM-orbe-do-guardiao` — **Orbe do Guardião** (lol) · fonte: `lol-ddragon/16.24.1/item/3112`
-- `RUN-ITM-orbe-do-oblivio` — **Orbe do Oblívio** (lol) · fonte: `lol-ddragon/16.24.1/item/3916`
-- `RUN-ITM-particula-brilhante` — **Partícula Brilhante** (lol) · fonte: `lol-ddragon/16.24.1/item/2022`
-- `RUN-ITM-passos-de-mercurio` — **Passos de Mercúrio** (lol) · fonte: `lol-ddragon/16.24.1/item/3111`
-- `RUN-ITM-perdicao-de-lich` — **Perdição de Lich** (lol) · fonte: `lol-ddragon/16.24.1/item/3100`
+- `RUN-ITM-mascara-abissal` — **Elmo de Carranca** (lol) · fonte: `lol-ddragon/16.24.1/item/328020`
+- `RUN-ITM-mascara-assustadora` — **Face de Esmalte** (lol) · fonte: `lol-ddragon/16.24.1/item/3147`
+- `RUN-ITM-oposicao-celestial` — **Astrolábio de Alabastro** (lol) · fonte: `lol-ddragon/16.24.1/item/3869`
+- `RUN-ITM-orbe-do-guardiao` — **Farol de Mão** (lol) · fonte: `lol-ddragon/16.24.1/item/3112`
+- `RUN-ITM-orbe-do-oblivio` — **Pomo de Verdete** (lol) · fonte: `lol-ddragon/16.24.1/item/3916`
+- `RUN-ITM-particula-brilhante` — **Gema de Pulso** (lol) · fonte: `lol-ddragon/16.24.1/item/2022`
+- `RUN-ITM-passos-de-mercurio` — **Botas de Contra-Nó** (lol) · fonte: `lol-ddragon/16.24.1/item/3111`
+- `RUN-ITM-perdicao-de-lich` — **Alfanje de Descarga** (lol) · fonte: `lol-ddragon/16.24.1/item/3100`
 - `RUN-ITM-picareta` — **Picareta** (lol) · fonte: `lol-ddragon/16.24.1/item/1037`
-- `RUN-ITM-pistola-laminar-hextec` — **Pistola Laminar Hextec** (lol) · fonte: `lol-ddragon/16.24.1/item/3146`
-- `RUN-ITM-placa-gargolitica` — **Placa Gargolítica** (lol) · fonte: `lol-ddragon/16.24.1/item/663193`
-- `RUN-ITM-pocao-com-refil` — **Poção com Refil** (lol) · fonte: `lol-ddragon/16.24.1/item/2031`
-- `RUN-ITM-pocao-de-vida` — **Poção de Vida** (lol) · fonte: `lol-ddragon/16.24.1/item/2003`
-- `RUN-ITM-presa-da-serpente` — **Presa da Serpente** (lol) · fonte: `lol-ddragon/16.24.1/item/6695`
-- `RUN-ITM-pressagio-de-randuin` — **Presságio de Randuin** (lol) · fonte: `lol-ddragon/16.24.1/item/3143`
-- `RUN-ITM-punhal-serrilhado` — **Punhal Serrilhado** (lol) · fonte: `lol-ddragon/16.24.1/item/3134`
-- `RUN-ITM-perola-do-rejuvenescimento` — **Pérola do Rejuvenescimento** (lol) · fonte: `lol-ddragon/16.24.1/item/1006`
-- `RUN-ITM-quebra-bastiao` — **Quebra-Bastião** (lol) · fonte: `lol-ddragon/16.24.1/item/2520`
+- `RUN-ITM-pistola-laminar-hextec` — **Garrucha de Cutelo** (lol) · fonte: `lol-ddragon/16.24.1/item/3146`
+- `RUN-ITM-placa-gargolitica` — **Peitoral de Cantaria** (lol) · fonte: `lol-ddragon/16.24.1/item/663193`
+- `RUN-ITM-pocao-com-refil` — **Cantil de Tônico** (lol) · fonte: `lol-ddragon/16.24.1/item/2031`
+- `RUN-ITM-pocao-de-vida` — **Garrafinha de Salgueiro** (lol) · fonte: `lol-ddragon/16.24.1/item/2003`
+- `RUN-ITM-presa-da-serpente` — **Faca de Rasga-Selo** (lol) · fonte: `lol-ddragon/16.24.1/item/6695`
+- `RUN-ITM-pressagio-de-randuin` — **Pavês de Quebra-Mar** (lol) · fonte: `lol-ddragon/16.24.1/item/3143`
+- `RUN-ITM-punhal-serrilhado` — **Faca de Borda-Dentada** (lol) · fonte: `lol-ddragon/16.24.1/item/3134`
+- `RUN-ITM-perola-do-rejuvenescimento` — **Conta de Ostra-Morna** (lol) · fonte: `lol-ddragon/16.24.1/item/1006`
+- `RUN-ITM-quebra-bastiao` — **Lança de Arrombo** (lol) · fonte: `lol-ddragon/16.24.1/item/2520`
 - `RUN-ITM-quebracascos` — **Quebracascos** (lol) · fonte: `lol-ddragon/16.24.1/item/3181`
 - `RUN-ITM-quebrapassos` — **Quebrapassos** (lol) · fonte: `lol-ddragon/16.24.1/item/6631`
-- `RUN-ITM-rancor-de-serylda` — **Rancor de Serylda** (lol) · fonte: `lol-ddragon/16.24.1/item/6694`
+- `RUN-ITM-rancor-de-serylda` — **Arbalete de Vento-Frio** (lol) · fonte: `lol-ddragon/16.24.1/item/6694`
 - `RUN-ITM-redencao` — **Redenção** (lol) · fonte: `lol-ddragon/16.24.1/item/3107`
-- `RUN-ITM-regenerador-de-pedra-lunar` — **Regenerador de Pedra Lunar** (lol) · fonte: `lol-ddragon/16.24.1/item/326617`
-- `RUN-ITM-resplendor-vazio` — **Resplendor Vazio** (lol) · fonte: `lol-ddragon/16.24.1/item/6664`
+- `RUN-ITM-regenerador-de-pedra-lunar` — **Cajado de Madrepérola** (lol) · fonte: `lol-ddragon/16.24.1/item/326617`
+- `RUN-ITM-resplendor-vazio` — **Peitoral de Fumarola** (lol) · fonte: `lol-ddragon/16.24.1/item/6664`
 - `RUN-ITM-retriz` — **Retriz** (lol) · fonte: `lol-ddragon/16.24.1/item/6690`
-- `RUN-ITM-rookern-lamurico` — **Rookern Lamúrico** (lol) · fonte: `lol-ddragon/16.24.1/item/2504`
-- `RUN-ITM-sapatos-enfeiticados` — **Sapatos Enfeitiçados** (lol) · fonte: `lol-ddragon/16.24.1/item/3175`
-- `RUN-ITM-sapatos-do-feiticeiro` — **Sapatos do Feiticeiro** (lol) · fonte: `lol-ddragon/16.24.1/item/3020`
-- `RUN-ITM-sedenta-por-sangue` — **Sedenta por Sangue** (lol) · fonte: `lol-ddragon/16.24.1/item/3072`
-- `RUN-ITM-semblante-espiritual` — **Semblante Espiritual** (lol) · fonte: `lol-ddragon/16.24.1/item/3065`
-- `RUN-ITM-sentinela-invisivel` — **Sentinela Invisível** (lol) · fonte: `lol-ddragon/16.24.1/item/3340`
-- `RUN-ITM-sentinela-de-controle` — **Sentinela de Controle** (lol) · fonte: `lol-ddragon/16.24.1/item/2055`
-- `RUN-ITM-serrespada-quimiopunk` — **Serrespada Quimiopunk** (lol) · fonte: `lol-ddragon/16.24.1/item/6609`
-- `RUN-ITM-sigilo-de-aco` — **Sigilo de Aço** (lol) · fonte: `lol-ddragon/16.24.1/item/2019`
-- `RUN-ITM-sinal-de-sterak` — **Sinal de Sterak** (lol) · fonte: `lol-ddragon/16.24.1/item/3053`
-- `RUN-ITM-suco-de-chapeu` — **Suco de Chapéu** (lol) · fonte: `lol-ddragon/16.24.1/item/2141`
-- `RUN-ITM-talisma-da-ascensao-de-veigar` — **Talismã da Ascensão de Veigar** (lol) · fonte: `lol-ddragon/16.24.1/item/663064`
+- `RUN-ITM-rookern-lamurico` — **Peitoral de Lousa-Surda** (lol) · fonte: `lol-ddragon/16.24.1/item/2504`
+- `RUN-ITM-sapatos-enfeiticados` — **Botinas de Fio-de-Cobre** (lol) · fonte: `lol-ddragon/16.24.1/item/3175`
+- `RUN-ITM-sapatos-do-feiticeiro` — **Sapatos de Escriba** (lol) · fonte: `lol-ddragon/16.24.1/item/3020`
+- `RUN-ITM-sedenta-por-sangue` — **Alfanje de Sanguessuga** (lol) · fonte: `lol-ddragon/16.24.1/item/3072`
+- `RUN-ITM-semblante-espiritual` — **Couraça de Limo-Verde** (lol) · fonte: `lol-ddragon/16.24.1/item/3065`
+- `RUN-ITM-sentinela-invisivel` — **Pino de Espreita** (lol) · fonte: `lol-ddragon/16.24.1/item/3340`
+- `RUN-ITM-sentinela-de-controle` — **Baliza de Enxofre** (lol) · fonte: `lol-ddragon/16.24.1/item/2055`
+- `RUN-ITM-serrespada-quimiopunk` — **Serrote de Caldeira** (lol) · fonte: `lol-ddragon/16.24.1/item/6609`
+- `RUN-ITM-sigilo-de-aco` — **Braçal de Patrulha** (lol) · fonte: `lol-ddragon/16.24.1/item/2019`
+- `RUN-ITM-sinal-de-sterak` — **Manopla de Casco-Forte** (lol) · fonte: `lol-ddragon/16.24.1/item/3053`
+- `RUN-ITM-suco-de-chapeu` — **Xarope de Lona-Velha** (lol) · fonte: `lol-ddragon/16.24.1/item/2141`
+- `RUN-ITM-talisma-da-ascensao-de-veigar` — **Pingente de Capricho** (lol) · fonte: `lol-ddragon/16.24.1/item/663064`
 - `RUN-ITM-terminus` — **Terminus** (lol) · fonte: `lol-ddragon/16.24.1/item/3302`
 - `RUN-ITM-tiamat` — **Tiamat** (lol) · fonte: `lol-ddragon/16.24.1/item/3077`
-- `RUN-ITM-tiara-sussurrante` — **Tiara Sussurrante** (lol) · fonte: `lol-ddragon/16.24.1/item/2526`
-- `RUN-ITM-tocha-de-chamas-negras` — **Tocha de Chamas Negras** (lol) · fonte: `lol-ddragon/16.24.1/item/2503`
-- `RUN-ITM-tomo-amplificador` — **Tomo Amplificador** (lol) · fonte: `lol-ddragon/16.24.1/item/1052`
-- `RUN-ITM-tormento-de-liandry` — **Tormento de Liandry** (lol) · fonte: `lol-ddragon/16.24.1/item/6653`
-- `RUN-ITM-treno-do-solsticio` — **Trenó do Solstício** (lol) · fonte: `lol-ddragon/16.24.1/item/3876`
+- `RUN-ITM-tiara-sussurrante` — **Arco de Diapasão** (lol) · fonte: `lol-ddragon/16.24.1/item/2526`
+- `RUN-ITM-tocha-de-chamas-negras` — **Tocha de Breu-Roxo** (lol) · fonte: `lol-ddragon/16.24.1/item/2503`
+- `RUN-ITM-tomo-amplificador` — **Caderno de Risco-Fino** (lol) · fonte: `lol-ddragon/16.24.1/item/1052`
+- `RUN-ITM-tormento-de-liandry` — **Carranca de Brasa** (lol) · fonte: `lol-ddragon/16.24.1/item/6653`
+- `RUN-ITM-treno-do-solsticio` — **Sino de Patim** (lol) · fonte: `lol-ddragon/16.24.1/item/3876`
 - `RUN-ITM-tunelizador` — **Tunelizador** (lol) · fonte: `lol-ddragon/16.24.1/item/2021`
-- `RUN-ITM-turibulo-ardente` — **Turíbulo Ardente** (lol) · fonte: `lol-ddragon/16.24.1/item/323504`
-- `RUN-ITM-varinha-explosiva` — **Varinha Explosiva** (lol) · fonte: `lol-ddragon/16.24.1/item/1026`
-- `RUN-ITM-veu-da-banshee` — **Véu da Banshee** (lol) · fonte: `lol-ddragon/16.24.1/item/3102`
+- `RUN-ITM-turibulo-ardente` — **Braseiro de Corrente** (lol) · fonte: `lol-ddragon/16.24.1/item/323504`
+- `RUN-ITM-varinha-explosiva` — **Vara de Pederneira** (lol) · fonte: `lol-ddragon/16.24.1/item/1026`
+- `RUN-ITM-veu-da-banshee` — **Gargantilha de Sal-Frio** (lol) · fonte: `lol-ddragon/16.24.1/item/3102`
 - `RUN-ITM-zelo` — **Zelo** (lol) · fonte: `lol-ddragon/16.24.1/item/3086`
-- `RUN-ITM-zefiro` — **Zéfiro** (lol) · fonte: `lol-ddragon/16.24.1/item/663172`
-- `RUN-ITM-apice-da-tempestade` — **Ápice da Tempestade** (lol) · fonte: `lol-ddragon/16.24.1/item/4646`
-- `RUN-ITM-egide-de-fogo-solar` — **Égide de Fogo Solar** (lol) · fonte: `lol-ddragon/16.24.1/item/3068`
-- `RUN-ITM-idolo-proibido` — **Ídolo Proibido** (lol) · fonte: `lol-ddragon/16.24.1/item/3114`
-- `RUN-ITM-impeto-cosmico` — **Ímpeto Cósmico** (lol) · fonte: `lol-ddragon/16.24.1/item/4629`
-- `RUN-ITM-ultimo-sussurro` — **Último Sussurro** (lol) · fonte: `lol-ddragon/16.24.1/item/3035`
-- `RUN-ITM-cortador-de-origami` — **Cortador de Origami** (lor-eq) · fonte: `lor/set6cde/06BC020`
-- `RUN-ITM-o-cajado-darkin` — **O Cajado Darkin** (lor-eq) · fonte: `lor/set6cde/06BC029`
+- `RUN-ITM-zefiro` — **Botas de Alísio** (lol) · fonte: `lol-ddragon/16.24.1/item/663172`
+- `RUN-ITM-apice-da-tempestade` — **Garrafa de Faísca Tardia** (lol) · fonte: `lol-ddragon/16.24.1/item/4646`
+- `RUN-ITM-egide-de-fogo-solar` — **Couraça de Brasa Branca** (lol) · fonte: `lol-ddragon/16.24.1/item/3068`
+- `RUN-ITM-idolo-proibido` — **Chocalho de Ossos Salgados** (lol) · fonte: `lol-ddragon/16.24.1/item/3114`
+- `RUN-ITM-impeto-cosmico` — **Astrolábio de Passada Curta** (lol) · fonte: `lol-ddragon/16.24.1/item/4629`
+- `RUN-ITM-ultimo-sussurro` — **Arco Fura-Rebite** (lol) · fonte: `lol-ddragon/16.24.1/item/3035`
+- `RUN-ITM-cortador-de-origami` — **Sabre de Papiro Seco** (lor-eq) · fonte: `lor/set6cde/06BC020`
+- `RUN-ITM-o-cajado-darkin` — **Bastão da Raiz Fervida** (lor-eq) · fonte: `lor/set6cde/06BC029`
 - `RUN-ITM-mechpulverizador` — **Mechpulverizador** (lor-eq) · fonte: `lor/set6cde/06BC033`
-- `RUN-ITM-o-arpao-darkin` — **O Arpão Darkin** (lor-eq) · fonte: `lor/set6cde/06BW014`
-- `RUN-ITM-alfanje-irregular` — **Alfanje Irregular** (lor-eq) · fonte: `lor/set6cde/06BW023`
-- `RUN-ITM-olho-da-deusa` — **Olho da Deusa** (lor-eq) · fonte: `lor/set6cde/06BW040`
-- `RUN-ITM-a-egide-darkin` — **A Égide Darkin** (lor-eq) · fonte: `lor/set6cde/06DE011`
-- `RUN-ITM-aco-demaciano` — **Aço Demaciano** (lor-eq) · fonte: `lor/set6cde/06DE032`
-- `RUN-ITM-a-lanca-darkin` — **A Lança Darkin** (lor-eq) · fonte: `lor/set6cde/06FR018`
-- `RUN-ITM-porrete-de-osso` — **Porrete de Osso** (lor-eq) · fonte: `lor/set6cde/06FR024`
-- `RUN-ITM-o-leque-darkin` — **O Leque Darkin** (lor-eq) · fonte: `lor/set6cde/06IO023`
-- `RUN-ITM-espada-da-alma` — **Espada da Alma** (lor-eq) · fonte: `lor/set6cde/06IO031`
-- `RUN-ITM-a-magnetita-darkin` — **A Magnetita Darkin** (lor-eq) · fonte: `lor/set6cde/06MT006`
-- `RUN-ITM-bandas-draconicas` — **Bandas Dracônicas** (lor-eq) · fonte: `lor/set6cde/06MT033`
-- `RUN-ITM-a-balista-darkin` — **A Balista Darkin** (lor-eq) · fonte: `lor/set6cde/06NX020`
-- `RUN-ITM-martelos-gloriosos` — **Martelos Gloriosos** (lor-eq) · fonte: `lor/set6cde/06NX026`
-- `RUN-ITM-a-harpa-darkin` — **A Harpa Darkin** (lor-eq) · fonte: `lor/set6cde/06PZ008`
-- `RUN-ITM-projetos-inspirados` — **Projetos Inspirados** (lor-eq) · fonte: `lor/set6cde/06PZ030`
-- `RUN-ITM-gatalista-v10` — **Gatalista v1.0** (lor-eq) · fonte: `lor/set6cde/06PZ033`
-- `RUN-ITM-as-carniceiras-darkin` — **As Carniceiras Darkin** (lor-eq) · fonte: `lor/set6cde/06SH004`
-- `RUN-ITM-lamina-pendular` — **Lâmina Pendular** (lor-eq) · fonte: `lor/set6cde/06SH038`
-- `RUN-ITM-a-alabarda-darkin` — **A Alabarda Darkin** (lor-eq) · fonte: `lor/set6cde/06SI007`
-- `RUN-ITM-lanca-malefica` — **Lança Maléfica** (lor-eq) · fonte: `lor/set6cde/06SI029`
-- `RUN-ITM-socrustaceo` — **Socrustáceo** (lor-eq) · fonte: `lor/set7/07BW041`
-- `RUN-ITM-chave-de-retornancia` — **Chave de Retornância** (lor-eq) · fonte: `lor/set7b/07BC016`
-- `RUN-ITM-tomo-corvino` — **Tomo Corvino** (lor-eq) · fonte: `lor/set7b/07NX032`
-- `RUN-ITM-tesouras-sagradas` — **Tesouras Sagradas** (lor-eq) · fonte: `lor/set7b/07SI004`
-- `RUN-ITM-arreio-adequado` — **Arreio Adequado** (lor-eq) · fonte: `lor/set8/08FR028`
-- `RUN-ITM-oculos-suspeitos` — **Óculos Suspeitos** (lor-eq) · fonte: `lor/set8/08PZ031`
-- `RUN-ITM-machado-de-guerra-deteriorado` — **Machado de Guerra Deteriorado** (lor-eq) · fonte: `lor/set9/09NX033`
-- `RUN-ITM-o-cajado-darkin-2` — **O Cajado Darkin** (lor-eq-especial) · fonte: `lor/set6cde/06BC029T3`
-- `RUN-ITM-o-arpao-darkin-2` — **O Arpão Darkin** (lor-eq-especial) · fonte: `lor/set6cde/06BW014T3`
-- `RUN-ITM-a-egide-darkin-2` — **A Égide Darkin** (lor-eq-especial) · fonte: `lor/set6cde/06DE011T4`
-- `RUN-ITM-espatula-dourada` — **Espátula Dourada** (lor-eq-especial) · fonte: `lor/set6cde/06DE026T3`
-- `RUN-ITM-a-lanca-darkin-2` — **A Lança Darkin** (lor-eq-especial) · fonte: `lor/set6cde/06FR018T3`
-- `RUN-ITM-o-leque-darkin-2` — **O Leque Darkin** (lor-eq-especial) · fonte: `lor/set6cde/06IO023T3`
-- `RUN-ITM-a-magnetita-darkin-2` — **A Magnetita Darkin** (lor-eq-especial) · fonte: `lor/set6cde/06MT006T3`
-- `RUN-ITM-forma-corrompida` — **Forma Corrompida** (lor-eq-especial) · fonte: `lor/set6cde/06MT037T1`
-- `RUN-ITM-a-balista-darkin-2` — **A Balista Darkin** (lor-eq-especial) · fonte: `lor/set6cde/06NX020T5`
-- `RUN-ITM-a-harpa-darkin-2` — **A Harpa Darkin** (lor-eq-especial) · fonte: `lor/set6cde/06PZ008T3`
-- `RUN-ITM-foice-sombria` — **Foice Sombria** (lor-eq-especial) · fonte: `lor/set6cde/06RU005T10`
-- `RUN-ITM-foice-corrompida` — **Foice Corrompida** (lor-eq-especial) · fonte: `lor/set6cde/06RU005T11`
-- `RUN-ITM-a-foice-darkin` — **A Foice Darkin** (lor-eq-especial) · fonte: `lor/set6cde/06RU005T3`
-- `RUN-ITM-a-chama-de-icathia` — **A Chama de Icathia** (lor-eq-especial) · fonte: `lor/set6cde/06RU008T6`
-- `RUN-ITM-o-arco-darkin` — **O Arco Darkin** (lor-eq-especial) · fonte: `lor/set6cde/06RU009T7`
-- `RUN-ITM-faz-tudo-5000` — **Faz-Tudo 5.000** (lor-eq-especial) · fonte: `lor/set6cde/06RU010`
-- `RUN-ITM-caldeirao-da-dor` — **Caldeirão da Dor** (lor-eq-especial) · fonte: `lor/set6cde/06RU012`
-- `RUN-ITM-a-espada-darkin` — **A Espada Darkin** (lor-eq-especial) · fonte: `lor/set6cde/06RU026T1`
-- `RUN-ITM-amuleto-das-areias` — **Amuleto das Areias** (lor-eq-especial) · fonte: `lor/set6cde/06RU028`
+- `RUN-ITM-o-arpao-darkin` — **Fisga de Quilha Podre** (lor-eq) · fonte: `lor/set6cde/06BW014`
+- `RUN-ITM-alfanje-irregular` — **Facão de Doca Velha** (lor-eq) · fonte: `lor/set6cde/06BW023`
+- `RUN-ITM-olho-da-deusa` — **Pingente de Estopa e Coral** (lor-eq) · fonte: `lor/set6cde/06BW040`
+- `RUN-ITM-a-egide-darkin` — **Pavese do Casco Roto** (lor-eq) · fonte: `lor/set6cde/06DE011`
+- `RUN-ITM-aco-demaciano` — **Espada de Regra Limpa** (lor-eq) · fonte: `lor/set6cde/06DE032`
+- `RUN-ITM-a-lanca-darkin` — **Chuzo da Geada Ruim** (lor-eq) · fonte: `lor/set6cde/06FR018`
+- `RUN-ITM-porrete-de-osso` — **Moca de Quebra-Gelo** (lor-eq) · fonte: `lor/set6cde/06FR024`
+- `RUN-ITM-o-leque-darkin` — **Abano de Seda Seca** (lor-eq) · fonte: `lor/set6cde/06IO023`
+- `RUN-ITM-espada-da-alma` — **Sabre de Água Mansa** (lor-eq) · fonte: `lor/set6cde/06IO031`
+- `RUN-ITM-a-magnetita-darkin` — **Prumo da Nuvem Torta** (lor-eq) · fonte: `lor/set6cde/06MT006`
+- `RUN-ITM-bandas-draconicas` — **Munhequeiras de Casco Quente** (lor-eq) · fonte: `lor/set6cde/06MT033`
+- `RUN-ITM-a-balista-darkin` — **Engenho de Virote Seco** (lor-eq) · fonte: `lor/set6cde/06NX020`
+- `RUN-ITM-martelos-gloriosos` — **Par de Bate-Cavilha** (lor-eq) · fonte: `lor/set6cde/06NX026`
+- `RUN-ITM-a-harpa-darkin` — **Bandolim de Fundo Preto** (lor-eq) · fonte: `lor/set6cde/06PZ008`
+- `RUN-ITM-projetos-inspirados` — **Caderno de Rascunho Molhado** (lor-eq) · fonte: `lor/set6cde/06PZ030`
+- `RUN-ITM-gatalista-v10` — **Apito de Latão Chiante** (lor-eq) · fonte: `lor/set6cde/06PZ033`
+- `RUN-ITM-as-carniceiras-darkin` — **Ganchos de Abate Salgado** (lor-eq) · fonte: `lor/set6cde/06SH004`
+- `RUN-ITM-lamina-pendular` — **Podão de Contrapeso** (lor-eq) · fonte: `lor/set6cde/06SH038`
+- `RUN-ITM-a-alabarda-darkin` — **Pique do Charco Branco** (lor-eq) · fonte: `lor/set6cde/06SI007`
+- `RUN-ITM-lanca-malefica` — **Chuço da Praia Cinza** (lor-eq) · fonte: `lor/set6cde/06SI029`
+- `RUN-ITM-socrustaceo` — **Soqueira de Siri Velho** (lor-eq) · fonte: `lor/set7/07BW041`
+- `RUN-ITM-chave-de-retornancia` — **Chave de Estai Volta-Mão** (lor-eq) · fonte: `lor/set7b/07BC016`
+- `RUN-ITM-tomo-corvino` — **Almanaque de Vela Negra** (lor-eq) · fonte: `lor/set7b/07NX032`
+- `RUN-ITM-tesouras-sagradas` — **Tesourão de Vela Clara** (lor-eq) · fonte: `lor/set7b/07SI004`
+- `RUN-ITM-arreio-adequado` — **Peitoral de Cabo Grosso** (lor-eq) · fonte: `lor/set8/08FR028`
+- `RUN-ITM-oculos-suspeitos` — **Luneta de Cara Torta** (lor-eq) · fonte: `lor/set8/08PZ031`
+- `RUN-ITM-machado-de-guerra-deteriorado` — **Cutelo de Ferrugem Alta** (lor-eq) · fonte: `lor/set9/09NX033`
+- `RUN-ITM-o-cajado-darkin-2` — **Bastão da Raiz Fervida** (lor-eq-especial) · fonte: `lor/set6cde/06BC029T3`
+- `RUN-ITM-o-arpao-darkin-2` — **Fisga de Quilha Podre** (lor-eq-especial) · fonte: `lor/set6cde/06BW014T3`
+- `RUN-ITM-a-egide-darkin-2` — **Pavese do Casco Roto** (lor-eq-especial) · fonte: `lor/set6cde/06DE011T4`
+- `RUN-ITM-espatula-dourada` — **Escumadeira do Almirante** (lor-eq-especial) · fonte: `lor/set6cde/06DE026T3`
+- `RUN-ITM-a-lanca-darkin-2` — **Chuzo da Geada Ruim** (lor-eq-especial) · fonte: `lor/set6cde/06FR018T3`
+- `RUN-ITM-o-leque-darkin-2` — **Abano de Seda Seca** (lor-eq-especial) · fonte: `lor/set6cde/06IO023T3`
+- `RUN-ITM-a-magnetita-darkin-2` — **Prumo da Nuvem Torta** (lor-eq-especial) · fonte: `lor/set6cde/06MT006T3`
+- `RUN-ITM-forma-corrompida` — **Couraça de Crosta Quente** (lor-eq-especial) · fonte: `lor/set6cde/06MT037T1`
+- `RUN-ITM-a-balista-darkin-2` — **Engenho de Virote Seco** (lor-eq-especial) · fonte: `lor/set6cde/06NX020T5`
+- `RUN-ITM-a-harpa-darkin-2` — **Bandolim de Fundo Preto** (lor-eq-especial) · fonte: `lor/set6cde/06PZ008T3`
+- `RUN-ITM-foice-sombria` — **Foice de Gume Calado** (lor-eq-especial) · fonte: `lor/set6cde/06RU005T10`
+- `RUN-ITM-foice-corrompida` — **Foice de Cabo Febril** (lor-eq-especial) · fonte: `lor/set6cde/06RU005T11`
+- `RUN-ITM-a-foice-darkin` — **Ceifador do Cabo Febril** (lor-eq-especial) · fonte: `lor/set6cde/06RU005T3`
+- `RUN-ITM-a-chama-de-icathia` — **Lampião de Cais Morto** (lor-eq-especial) · fonte: `lor/set6cde/06RU008T6`
+- `RUN-ITM-o-arco-darkin` — **Arco da Corda Partida** (lor-eq-especial) · fonte: `lor/set6cde/06RU009T7`
+- `RUN-ITM-faz-tudo-5000` — **Trambique de Convés** (lor-eq-especial) · fonte: `lor/set6cde/06RU010`
+- `RUN-ITM-caldeirao-da-dor` — **Panela de Boca Larga** (lor-eq-especial) · fonte: `lor/set6cde/06RU012`
+- `RUN-ITM-a-espada-darkin` — **Montante da Asa Queimada** (lor-eq-especial) · fonte: `lor/set6cde/06RU026T1`
+- `RUN-ITM-amuleto-das-areias` — **Ampulheta de Barro Vermelho** (lor-eq-especial) · fonte: `lor/set6cde/06RU028`
 - `RUN-ITM-peixada` — **Peixada** (lor-eq-especial) · fonte: `lor/set6cde/06RU029`
-- `RUN-ITM-rastelo-renovado` — **Rastelo Renovado** (lor-eq-especial) · fonte: `lor/set6cde/06RU030`
-- `RUN-ITM-autoridade-do-pastoreio` — **Autoridade do Pastoreio** (lor-eq-especial) · fonte: `lor/set6cde/06RU031`
-- `RUN-ITM-molinete-de-combate` — **Molinete de Combate** (lor-eq-especial) · fonte: `lor/set6cde/06RU033`
-- `RUN-ITM-frigideira-da-dor` — **Frigideira da Dor** (lor-eq-especial) · fonte: `lor/set6cde/06RU034`
-- `RUN-ITM-as-carniceiras-darkin-2` — **As Carniceiras Darkin** (lor-eq-especial) · fonte: `lor/set6cde/06SH004T4`
-- `RUN-ITM-tesouro-das-areias` — **Tesouro das Areias** (lor-eq-especial) · fonte: `lor/set6cde/06SH031`
-- `RUN-ITM-a-alabarda-darkin-2` — **A Alabarda Darkin** (lor-eq-especial) · fonte: `lor/set6cde/06SI007T4`
+- `RUN-ITM-rastelo-renovado` — **Forcado de Beira de Muro** (lor-eq-especial) · fonte: `lor/set6cde/06RU030`
+- `RUN-ITM-autoridade-do-pastoreio` — **Cajado de Chocalho Grosso** (lor-eq-especial) · fonte: `lor/set6cde/06RU031`
+- `RUN-ITM-molinete-de-combate` — **Vara de Fisgar Trapaceiro** (lor-eq-especial) · fonte: `lor/set6cde/06RU033`
+- `RUN-ITM-frigideira-da-dor` — **Frigideira de Calafate** (lor-eq-especial) · fonte: `lor/set6cde/06RU034`
+- `RUN-ITM-as-carniceiras-darkin-2` — **Ganchos de Abate Salgado** (lor-eq-especial) · fonte: `lor/set6cde/06SH004T4`
+- `RUN-ITM-tesouro-das-areias` — **Adaga de Duna Velha** (lor-eq-especial) · fonte: `lor/set6cde/06SH031`
+- `RUN-ITM-a-alabarda-darkin-2` — **Pique do Charco Branco** (lor-eq-especial) · fonte: `lor/set6cde/06SI007T4`
 
 ## Relíquias icônicas (14)
-- `RUN-REL-runas-globais` — **Runas Globais** (Novo Mundo) · fonte: `universe/ryze`
-- `RUN-REL-pedra-da-lua-dos-marai` — **Pedra da Lua dos Marai** (Ilha dos Homens-Peixe) · fonte: `universe/nami`
-- `RUN-REL-calice-da-eternidade-helia` — **Cálice da Eternidade (Helia)** (Grand Line) · fonte: `universe/shadow-isles`
-- `RUN-REL-armadura-de-petricita-real` — **Armadura de Petricita Real** (West Blue) · fonte: `universe/demacia`
-- `RUN-REL-coracao-de-gelo-verdadeiro` — **Coração de Gelo Verdadeiro** (North Blue) · fonte: `universe/freljord`
-- `RUN-REL-disco-solar-de-shurima` — **Disco Solar de Shurima** (Grand Line) · fonte: `universe/shurima`
-- `RUN-REL-cristal-brackern-hextec-bruto` — **Cristal Brackern (Hextec Bruto)** (West Blue) · fonte: `universe/piltover`
-- `RUN-REL-lampada-de-icathia-fogo-eterno` — **Lâmpada de Icathia (Fogo Eterno)** (Portal do Vazio) · fonte: `universe/jax`
-- `RUN-REL-lanterna-das-almas-de-thresh` — **Lanterna das Almas de Thresh** (Grand Line) · fonte: `universe/thresh`
-- `RUN-REL-manto-do-andarilho-bardo` — **Manto do Andarilho (Bardo)** (Ilhas do Céu) · fonte: `universe/bard`
-- `RUN-REL-sino-de-nagakabouros` — **Sino de Nagakabouros** (East Blue) · fonte: `universe/illaoi`
-- `RUN-REL-yuntal-de-ixaocan` — **Yuntal de Ixaocan** (South Blue) · fonte: `universe/ixtal`
-- `RUN-REL-chave-dos-portais-de-bandopolis` — **Chave dos Portais de Bandópolis** (Grand Line) · fonte: `universe/bandle-city`
-- `RUN-REL-espada-do-rei-destruido-lamina-de-camavor` — **Espada do Rei Destruído (Lâmina de Camavor)** (Novo Mundo) · fonte: `universe/viego`
+- `RUN-REL-runas-globais` — **Lascas de Chumbo Vivo** (Novo Mundo) · fonte: `universe/ryze`
+- `RUN-REL-pedra-da-lua-dos-marai` — **Seixo da Maré Clara** (Ilha dos Homens-Peixe) · fonte: `universe/nami`
+- `RUN-REL-calice-da-eternidade-helia` — **Taça da Cinza Molhada** (Grand Line) · fonte: `universe/shadow-isles`
+- `RUN-REL-armadura-de-petricita-real` — **Couraça de Cal Polida** (West Blue) · fonte: `universe/demacia`
+- `RUN-REL-coracao-de-gelo-verdadeiro` — **Miolo de Geada Dura** (North Blue) · fonte: `universe/freljord`
+- `RUN-REL-disco-solar-de-shurima` — **Roda do Sol Seco** (Grand Line) · fonte: `universe/shurima`
+- `RUN-REL-cristal-brackern-hextec-bruto` — **Quartzo que Zune** (West Blue) · fonte: `universe/piltover`
+- `RUN-REL-lampada-de-icathia-fogo-eterno` — **Lanterna do Fogo Teimoso** (Cratera da Areia Roxa) · fonte: `universe/jax`
+- `RUN-REL-lanterna-das-almas-de-thresh` — **Gaiola de Ferro Verde** (Grand Line) · fonte: `universe/thresh`
+- `RUN-REL-manto-do-andarilho-bardo` — **Capa da Corrente Muda** (Ilhas do Céu) · fonte: `universe/bard`
+- `RUN-REL-sino-de-nagakabouros` — **Badalo do Mar Aberto** (East Blue) · fonte: `universe/illaoi`
+- `RUN-REL-yuntal-de-ixaocan` — **Broche de Jade das Calhas** (South Blue) · fonte: `universe/ixtal`
+- `RUN-REL-chave-dos-portais-de-bandopolis` — **Gazua do Galho Torto** (Grand Line) · fonte: `universe/bandle-city`
+- `RUN-REL-espada-do-rei-destruido-lamina-de-camavor` — **Sabre do Rei Afogado** (Novo Mundo) · fonte: `universe/viego`
 
 ## Facções (24)
-- `RUN-FAC-vanguarda-destemida-de-demacia` — **Vanguarda Destemida de Demacia** (West Blue) · fonte: `universe/demacia`
-- `RUN-FAC-ordem-dos-cacadores-de-magos` — **Ordem dos Caçadores de Magos** (West Blue) · fonte: `universe/demacia`
-- `RUN-FAC-trifarix-de-noxus` — **Trifarix de Noxus** (Grand Line) · fonte: `universe/noxus`
-- `RUN-FAC-rosa-negra` — **Rosa Negra** (Grand Line) · fonte: `universe/noxus`
-- `RUN-FAC-ordem-kinkou` — **Ordem Kinkou** (Grand Line) · fonte: `universe/ionia`
-- `RUN-FAC-ordem-das-sombras` — **Ordem das Sombras** (Grand Line) · fonte: `universe/ionia`
-- `RUN-FAC-irmandade-navori` — **Irmandade Navori** (Grand Line) · fonte: `universe/ionia`
-- `RUN-FAC-ordem-wuju` — **Ordem Wuju** (Grand Line) · fonte: `universe/ionia`
-- `RUN-FAC-tribo-avarosana` — **Tribo Avarosana** (North Blue) · fonte: `universe/freljord`
-- `RUN-FAC-garra-do-inverno` — **Garra do Inverno** (North Blue) · fonte: `North Blue`
-- `RUN-FAC-guarda-gelida` — **Guarda Gélida** (North Blue) · fonte: `universe/freljord`
-- `RUN-FAC-clas-de-piltover-e-guardioes` — **Clãs de Piltover e Guardiões** (West Blue) · fonte: `universe/piltover`
-- `RUN-FAC-quimibaroes-de-zaun` — **Quimibarões de Zaun** (West Blue) · fonte: `universe/zaun`
-- `RUN-FAC-fogolumes-de-zaun` — **Fogolumes de Zaun** (West Blue) · fonte: `universe/zaun`
-- `RUN-FAC-ordem-solar-de-shurima` — **Ordem Solar de Shurima** (Grand Line) · fonte: `universe/shurima`
-- `RUN-FAC-povo-livre-de-nazumah` — **Povo Livre de Nazumah** (Grand Line) · fonte: `universe/ksante`
-- `RUN-FAC-sacerdocios-solari` — **Sacerdócios Solari** (Ilhas do Céu) · fonte: `universe/mount-targon`
-- `RUN-FAC-resistencia-lunari` — **Resistência Lunari** (Ilhas do Céu) · fonte: `universe/mount-targon`
-- `RUN-FAC-sentinelas-da-luz` — **Sentinelas da Luz** (West Blue) · fonte: `universe/sentinelsoflight`
-- `RUN-FAC-sacerdotes-de-nagakabouros-buhru` — **Sacerdotes de Nagakabouros (Buhru)** (East Blue) · fonte: `universe/bilgewater`
-- `RUN-FAC-yun-tal-de-ixtal` — **Yun Tal de Ixtal** (South Blue) · fonte: `universe/ixtal`
-- `RUN-FAC-conselho-dos-yordles-de-bandopolis` — **Conselho dos Yordles de Bandópolis** (Grand Line) · fonte: `universe/bandle-city`
-- `RUN-FAC-culto-de-malzahar-e-horda-do-vazio` — **Culto de Malzahar e Horda do Vazio** (Portal do Vazio) · fonte: `universe/void`
-- `RUN-FAC-vigilia-da-fenda-de-icathia` — **Vigília da Fenda de Icathia** (Portal do Vazio) · fonte: `adaptação marítima`
+- `RUN-FAC-vanguarda-destemida-de-demacia` — **Escolta-de-Alabarda** (West Blue) · fonte: `universe/demacia`
+- `RUN-FAC-ordem-dos-cacadores-de-magos` — **Ronda-do-Ferrolho** (West Blue) · fonte: `universe/demacia`
+- `RUN-FAC-trifarix-de-noxus` — **Mesa-dos-Três-Ferros** (Grand Line) · fonte: `universe/noxus`
+- `RUN-FAC-rosa-negra` — **Loja-do-Cravo-Seco** (Grand Line) · fonte: `universe/noxus`
+- `RUN-FAC-ordem-kinkou` — **Mosteiro-do-Prumo** (Grand Line) · fonte: `universe/ionia`
+- `RUN-FAC-ordem-das-sombras` — **Pacto-do-Breu** (Grand Line) · fonte: `universe/ionia`
+- `RUN-FAC-irmandade-navori` — **Liga-da-Maré-Livre** (Grand Line) · fonte: `universe/ionia`
+- `RUN-FAC-ordem-wuju` — **Mosteiro-do-Corte-Único** (Grand Line) · fonte: `universe/ionia`
+- `RUN-FAC-tribo-avarosana` — **Clã-da-Lareira-Aberta** (North Blue) · fonte: `universe/freljord`
+- `RUN-FAC-garra-do-inverno` — **Tropa-do-Cutelo-Frio** (North Blue) · fonte: `North Blue`
+- `RUN-FAC-guarda-gelida` — **Guarnição-da-Laje-Cega** (North Blue) · fonte: `universe/freljord`
+- `RUN-FAC-clas-de-piltover-e-guardioes` — **Casas-da-Ponte-Alta** (West Blue) · fonte: `universe/piltover`
+- `RUN-FAC-quimibaroes-de-zaun` — **Cartel-da-Caldeira** (West Blue) · fonte: `universe/zaun`
+- `RUN-FAC-fogolumes-de-zaun` — **Turma-da-Claraboia** (West Blue) · fonte: `universe/zaun`
+- `RUN-FAC-ordem-solar-de-shurima` — **Corte-do-Meio-Dia** (Grand Line) · fonte: `universe/shurima`
+- `RUN-FAC-povo-livre-de-nazumah` — **Liga-da-Cisterna-Livre** (Grand Line) · fonte: `universe/ksante`
+- `RUN-FAC-sacerdocios-solari` — **Congregação-do-Facho** (Ilhas do Céu) · fonte: `universe/mount-targon`
+- `RUN-FAC-resistencia-lunari` — **Seguidores-da-Lâmpada-Fria** (Ilhas do Céu) · fonte: `universe/mount-targon`
+- `RUN-FAC-sentinelas-da-luz` — **Patrulha-da-Lanterna-Branca** (West Blue) · fonte: `universe/sentinelsoflight`
+- `RUN-FAC-sacerdotes-de-nagakabouros-buhru` — **Culto-da-Corrente-Forte** (East Blue) · fonte: `universe/bilgewater`
+- `RUN-FAC-yun-tal-de-ixtal` — **Junta-do-Muro-Verde** (South Blue) · fonte: `universe/ixtal`
+- `RUN-FAC-conselho-dos-yordles-de-bandopolis` — **Concílio-das-Fechaduras** (Grand Line) · fonte: `universe/bandle-city`
+- `RUN-FAC-culto-de-malzahar-e-horda-do-vazio` — **Ordem-da-Goela-Aberta** (Cratera da Areia Roxa) · fonte: `universe/void`
+- `RUN-FAC-vigilia-da-fenda-de-icathia` — **Guarda-do-Quebra-Mar** (Cratera da Areia Roxa) · fonte: `adaptação marítima`
 
 ## Tripulações e frotas (14)
-- `RUN-TRP-bando-de-miss-fortune-o-sereia` — **Bando de Miss Fortune (O Sereia)** (East Blue · Miss Fortune) · fonte: `universe/lor`
-- `RUN-TRP-frota-de-gangplank-o-mortifero` — **Frota de Gangplank (O Mortífero)** (East Blue · Gangplank) · fonte: `universe/lor`
-- `RUN-TRP-tripulacao-de-jack-o-rei-das-aguas` — **Tripulação de Jack (O Rei das Águas)** (East Blue · Jack) · fonte: `universe/lor`
-- `RUN-TRP-tubaroes-de-cais-bando-de-graves-e-twisted-fate` — **Tubarões de Cais (Bando de Graves e Twisted Fate)** (East Blue · Graves / Twisted Fate) · fonte: `universe/lor`
-- `RUN-TRP-armada-do-bastiao-frota-de-noxus` — **Armada do Bastião (Frota de Noxus)** (Grand Line · Swain / Ambessa) · fonte: `universe/lor`
-- `RUN-TRP-esquadra-de-prata-armada-de-demacia` — **Esquadra de Prata (Armada de Demacia)** (West Blue · Jarvan IV / Garen) · fonte: `universe/lor`
-- `RUN-TRP-corsarios-de-prata-frota-de-ionia` — **Corsários de Prata (Frota de Ionia)** (Grand Line · Irelia / Karma) · fonte: `universe/lor`
-- `RUN-TRP-guarda-costa-hextec-frota-de-piltover` — **Guarda-Costa Hextec (Frota de Piltover)** (West Blue · Caitlyn / Jayce) · fonte: `universe/lor`
-- `RUN-TRP-barcacas-de-quimtec-bando-de-renata-glasc` — **Barcaças de Quimtec (Bando de Renata Glasc)** (West Blue · Renata Glasc) · fonte: `universe/lor`
-- `RUN-TRP-dracares-avarosanos-frota-de-freljord` — **Dracares Avarosanos (Frota de Freljord)** (North Blue · Ashe / Braum) · fonte: `universe/lor`
-- `RUN-TRP-invasores-da-garra-do-inverno` — **Invasores da Garra do Inverno** (North Blue · Sejuani / Olaf) · fonte: `universe/lor`
-- `RUN-TRP-navio-dos-sentinelas-barco-de-lucian-e-senna` — **Navio dos Sentinelas (Barco de Lucian e Senna)** (Grand Line · Lucian / Senna) · fonte: `universe/lor`
-- `RUN-TRP-armada-da-nevoa-negra-frota-de-viego` — **Armada da Névoa Negra (Frota de Viego)** (Grand Line · Viego / Hecarim) · fonte: `universe/lor`
-- `RUN-TRP-bando-do-tubarao-fantasma-cacadores-de-pyke` — **Bando do Tubarão-Fantasma (Caçadores de Pyke)** (East Blue · Pyke) · fonte: `universe/lor`
+- `RUN-TRP-bando-de-miss-fortune-o-sereia` — **Bando da Maré-de-Chumbo** (East Blue · Brígida Ferraz) · fonte: `universe/lor`
+- `RUN-TRP-frota-de-gangplank-o-mortifero` — **Armada do Tonel-de-Estopim** (East Blue · Gangplank) · fonte: `universe/lor`
+- `RUN-TRP-tripulacao-de-jack-o-rei-das-aguas` — **Turma do Tablado-Salgado** (East Blue · Jack) · fonte: `universe/lor`
+- `RUN-TRP-tubaroes-de-cais-bando-de-graves-e-twisted-fate` — **Sócios do Baralho-de-Chumbo** (East Blue · Graves / Silvino Três-de-Paus) · fonte: `universe/lor`
+- `RUN-TRP-armada-do-bastiao-frota-de-noxus` — **Esquadra do Casco-de-Bigorna** (Grand Line · Swain / Ambessa) · fonte: `universe/lor`
+- `RUN-TRP-esquadra-de-prata-armada-de-demacia` — **Flotilha da Lança-de-Cal** (West Blue · Domício Barreto / Garen) · fonte: `universe/lor`
+- `RUN-TRP-corsarios-de-prata-frota-de-ionia` — **Barqueiros da Garça-de-Vela** (Grand Line · Irelia / Karma) · fonte: `universe/lor`
+- `RUN-TRP-guarda-costa-hextec-frota-de-piltover` — **Patrulha do Bico-de-Mercúrio** (West Blue · Caitlyn / Jayce) · fonte: `universe/lor`
+- `RUN-TRP-barcacas-de-quimtec-bando-de-renata-glasc` — **Gôndolas da Válvula-Cega** (West Blue · Eulália Prates) · fonte: `universe/lor`
+- `RUN-TRP-dracares-avarosanos-frota-de-freljord` — **Dracares do Remo-de-Freixo** (North Blue · Ashe / Braum) · fonte: `universe/lor`
+- `RUN-TRP-invasores-da-garra-do-inverno` — **Corsários da Proa-de-Cutelo** (North Blue · Sejuani / Olaf) · fonte: `universe/lor`
+- `RUN-TRP-navio-dos-sentinelas-barco-de-lucian-e-senna` — **Tripulação do Lampião-de-Alva** (Grand Line · Lucian / Senna) · fonte: `universe/lor`
+- `RUN-TRP-armada-da-nevoa-negra-frota-de-viego` — **Esquadra da Quilha-de-Salitre** (Grand Line · Viego / Hecarim) · fonte: `universe/lor`
+- `RUN-TRP-bando-do-tubarao-fantasma-cacadores-de-pyke` — **Cobradores do Caderno-de-Arpão** (East Blue · Pyke) · fonte: `universe/lor`
 
 ## Marcos históricos (15)
 - `RUN-MAR-a-guerra-das-runas-no-mar-aberto` — **A Guerra das Runas no Mar Aberto** (Novo Mundo) · fonte: `universe/cronologia`
 - `RUN-MAR-a-queda-de-helia-e-a-nevoa-negra` — **A Queda de Helia e a Névoa Negra** (Grand Line) · fonte: `universe/cronologia`
-- `RUN-MAR-a-queda-de-icathia-e-a-abertura-do-vazio` — **A Queda de Icathia e a Abertura do Vazio** (Portal do Vazio) · fonte: `universe/cronologia`
+- `RUN-MAR-a-queda-de-icathia-e-a-abertura-do-vazio` — **A Queda de Urro das Dunas Partidas e a Abertura do Vazio** (Cratera da Areia Roxa) · fonte: `universe/cronologia`
 - `RUN-MAR-o-retorno-do-disco-solar` — **O Retorno do Disco Solar** (Grand Line) · fonte: `universe/cronologia`
 - `RUN-MAR-a-guerra-dos-darkin` — **A Guerra dos Darkin** (Novo Mundo) · fonte: `universe/cronologia`
 - `RUN-MAR-a-revolta-dos-magos-em-demacia` — **A Revolta dos Magos em Demacia** (West Blue) · fonte: `universe/cronologia`
 - `RUN-MAR-o-massacre-e-a-virada-de-ionia` — **O Massacre e a Virada de Ionia** (Grand Line) · fonte: `universe/cronologia`
 - `RUN-MAR-a-quebra-do-cais-de-gangplank` — **A Quebra do Cais de Gangplank** (East Blue) · fonte: `universe/cronologia`
 - `RUN-MAR-o-dia-do-progresso-e-o-rasgo-de-zaun` — **O Dia do Progresso e o Rasgo de Zaun** (West Blue) · fonte: `universe/cronologia`
-- `RUN-MAR-a-alianca-das-tres-irmas-do-gelo` — **A Aliança das Três Irmãs do Gelo** (North Blue) · fonte: `universe/cronologia`
+- `RUN-MAR-a-alianca-das-tres-irmas-do-gelo` — **A Aliança das Três Marcas da Tundra do Gelo** (North Blue) · fonte: `universe/cronologia`
 - `RUN-MAR-o-eclipse-dividido-de-targon` — **O Eclipse Dividido de Targon** (Ilhas do Céu) · fonte: `universe/cronologia`
-- `RUN-MAR-a-muralha-de-jade-em-alerta` — **A Muralha de Jade em Alerta** (South Blue) · fonte: `universe/cronologia`
+- `RUN-MAR-a-muralha-de-jade-em-alerta` — **A Comporta de Cipó e Pedra em Alerta** (South Blue) · fonte: `universe/cronologia`
 - `RUN-MAR-a-festa-dos-portais-de-bandopolis` — **A Festa dos Portais de Bandópolis** (Grand Line) · fonte: `universe/cronologia`
-- `RUN-MAR-o-avanco-do-mar-de-lavanda` — **O Avanço do Mar de Lavanda** (Portal do Vazio) · fonte: `universe/cronologia`
+- `RUN-MAR-o-avanco-do-mar-de-lavanda` — **O Avanço do Mar de Lavanda** (Cratera da Areia Roxa) · fonte: `universe/cronologia`
 - `RUN-MAR-a-reconquista-de-camavor` — **A Reconquista de Camavor** (Novo Mundo) · fonte: `universe/cronologia`
 
 ## Eventos, encontros, festas e invasões do Vazio (24)
 - `RUN-EV-01` — **Duelista sem bainha no trapiche (Yasuo e Yone)** (Grand Line · encontro) · fonte: `universe/adaptação`
 - `RUN-EV-02` — **Lista de nomes molhada no cais (Pyke)** (East Blue · encontro) · fonte: `universe/adaptação`
 - `RUN-EV-03` — **Pó azul na ponte de aço (Jinx e Vi)** (West Blue · encontro) · fonte: `universe/adaptação`
-- `RUN-EV-04` — **Dívida no jogo de dados (Twisted Fate e Graves)** (East Blue · encontro) · fonte: `universe/adaptação`
+- `RUN-EV-04` — **Dívida no jogo de dados (Silvino Três-de-Paus e Graves)** (East Blue · encontro) · fonte: `universe/adaptação`
 - `RUN-EV-05` — **Reunião fechada no Bastião (Swain e LeBlanc)** (Grand Line · encontro) · fonte: `universe/adaptação`
 - `RUN-EV-06` — **Gelo que não derrete ao meio-dia (Lissandra e Ashe)** (North Blue · encontro) · fonte: `universe/adaptação`
 - `RUN-EV-07` — **Sombra que anda fora do passo (Zed e Shen)** (Grand Line · encontro) · fonte: `universe/adaptação`
@@ -3178,11 +3178,11 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-EV-10` — **Tocha solar e vela lunar na escada (Leona e Diana)** (Ilhas do Céu · encontro) · fonte: `universe/adaptação`
 - `RUN-EV-11` — **Criança escondendo faíscas (Lux e Sylas)** (West Blue · encontro) · fonte: `universe/adaptação`
 - `RUN-EV-12` — **Fugitiva da selva de jade (Qiyana e Neeko)** (South Blue · encontro) · fonte: `universe/adaptação`
-- `RUN-EV-13` — **Invasão da Fenda: enchente roxa na quarentena** (Portal do Vazio · invasao-vazio) · fonte: `universe/adaptação`
-- `RUN-EV-14` — **Invasão da Fenda: cascos que cantam em silêncio** (Portal do Vazio · invasao-vazio) · fonte: `universe/adaptação`
-- `RUN-EV-15` — **Invasão da Fenda: cardume de cascas vazias** (Portal do Vazio · invasao-vazio) · fonte: `universe/adaptação`
-- `RUN-EV-16` — **Invasão da Fenda: o olho que olha da água** (Portal do Vazio · invasao-vazio) · fonte: `universe/adaptação`
-- `RUN-EV-17` — **Invasão da Fenda: o pregador da maré lavanda** (Portal do Vazio · invasao-vazio) · fonte: `universe/adaptação`
+- `RUN-EV-13` — **Invasão da Fenda: enchente roxa na quarentena** (Cratera da Areia Roxa · invasao-vazio) · fonte: `universe/adaptação`
+- `RUN-EV-14` — **Invasão da Fenda: cascos que cantam em silêncio** (Cratera da Areia Roxa · invasao-vazio) · fonte: `universe/adaptação`
+- `RUN-EV-15` — **Invasão da Fenda: cardume de cascas vazias** (Cratera da Areia Roxa · invasao-vazio) · fonte: `universe/adaptação`
+- `RUN-EV-16` — **Invasão da Fenda: o olho que olha da água** (Cratera da Areia Roxa · invasao-vazio) · fonte: `universe/adaptação`
+- `RUN-EV-17` — **Invasão da Fenda: o pregador da maré lavanda** (Cratera da Areia Roxa · invasao-vazio) · fonte: `universe/adaptação`
 - `RUN-EV-18` — **Festa da Colheita Branca em Demacia** (West Blue · festa) · fonte: `universe/adaptação`
 - `RUN-EV-19` — **Feira da Faca e do Sal em Sentina** (East Blue · festa) · fonte: `universe/adaptação`
 - `RUN-EV-20` — **Vigília das Flores Flutuantes em Ionia** (Grand Line · festa) · fonte: `universe/adaptação`
@@ -3196,30 +3196,30 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-LND-quad-lux` — **Lux (5 edições)** (West Blue) · fonte: `universe/comic/lux`
 - `RUN-LND-quad-zed` — **Zed (6 edições)** (Grand Line) · fonte: `universe/comic/zed`
 - `RUN-LND-quad-darius` — **Darius: Sangue de Noxus** (Grand Line) · fonte: `universe/comic/darius`
-- `RUN-LND-quad-mf` — **Miss Fortune: A Sorte Sorri** (East Blue) · fonte: `universe/comic/missfortune`
+- `RUN-LND-quad-mf` — **Brígida Ferraz: A Sorte Sorri** (East Blue) · fonte: `universe/comic/missfortune`
 - `RUN-LND-quad-nami` — **Nami: No Abismo** (Ilha dos Homens-Peixe) · fonte: `universe/comic/nami`
 - `RUN-LND-quad-ryze` — **Ryze: As Terras em Chamas** (Novo Mundo) · fonte: `universe/comic/ryze`
 - `RUN-LND-quad-varus` — **Varus: Almas Gêmeas e Vingança (2 edições)** (Grand Line) · fonte: `universe/comic/varus`
 - `RUN-LND-quad-jinx-ziggs` — **Ziggs e Jinx: Pintando o Sete** (West Blue) · fonte: `universe/comic/jinx-ziggs`
-- `RUN-LND-quad-sentinelas` — **Sentinelas da Luz: Coração Inabalável (6 edições)** (Grand Line) · fonte: `universe/comic/sentinelsoflight`
+- `RUN-LND-quad-sentinelas` — **Patrulha-da-Lanterna-Branca: Coração Inabalável (6 edições)** (Grand Line) · fonte: `universe/comic/sentinelsoflight`
 - `RUN-LND-quad-katarina` — **Katarina (quadrinho oficial)** (Grand Line) · fonte: `hq-oficial/katarina`
 - `RUN-LND-nov-garen` — **Garen: Primeiro Escudo (novela oficial)** (West Blue) · fonte: `novela-oficial/garen`
 
 ## Mistérios e arcos dos contos (15)
 - `RUN-MYS-01` — **O preço do silêncio nas masmorras de Demacia** (West Blue) · fonte: `universe/stories/demacia`
-- `RUN-MYS-02` — **Os três rostos da Rosa Negra em Noxus** (Grand Line) · fonte: `universe/stories/noxus`
-- `RUN-MYS-03` — **A máscara rachada de Khada Jhin** (Grand Line) · fonte: `universe/stories/ionia`
-- `RUN-MYS-04` — **O que dorme sob o Abismo dos Lamentos** (North Blue) · fonte: `universe/stories/freljord`
+- `RUN-MYS-02` — **Os três rostos da Loja-do-Cravo-Seco em Noxus** (Grand Line) · fonte: `universe/stories/noxus`
+- `RUN-MYS-03` — **A máscara rachada de Soraio Terada** (Grand Line) · fonte: `universe/stories/ionia`
+- `RUN-MYS-04` — **O que dorme sob o Ponte do Vento Agudo** (North Blue) · fonte: `universe/stories/freljord`
 - `RUN-MYS-05` — **A origem dos cristais que alimentam Piltover** (West Blue) · fonte: `universe/stories/piltover`
 - `RUN-MYS-06` — **Os laboratórios escondidos nas galerias de Zaun** (West Blue) · fonte: `universe/stories/zaun`
 - `RUN-MYS-07` — **O sarcófago do usurpador sob o Disco Solar** (Grand Line) · fonte: `universe/stories/shurima`
 - `RUN-MYS-08` — **O segredo da Coroa dos Aspectos no Cume** (Ilhas do Céu) · fonte: `universe/stories/targon`
 - `RUN-MYS-09` — **A verdade sobre a Ruína de Helia** (Grand Line) · fonte: `universe/stories/shadow-isles`
 - `RUN-MYS-10` — **O afogamento e o retorno de Pyke** (East Blue) · fonte: `universe/stories/bilgewater`
-- `RUN-MYS-11` — **A mentira que sustenta a Muralha de Jade** (South Blue) · fonte: `universe/stories/ixtal`
+- `RUN-MYS-11` — **A mentira que sustenta a Comporta de Cipó e Pedra** (South Blue) · fonte: `universe/stories/ixtal`
 - `RUN-MYS-12` — **Para onde vão os portais fechados de Bandópolis** (Grand Line) · fonte: `universe/stories/bandle-city`
-- `RUN-MYS-13` — **A rainha de lavanda e o que quer devorar o mar** (Portal do Vazio) · fonte: `universe/stories/void`
-- `RUN-MYS-14` — **As cinco Runas Globais escondidas pelos oceanos** (Novo Mundo) · fonte: `universe/stories/ryze`
+- `RUN-MYS-13` — **A rainha de lavanda e o que quer devorar o mar** (Cratera da Areia Roxa) · fonte: `universe/stories/void`
+- `RUN-MYS-14` — **As cinco Lascas de Chumbo Vivo escondidas pelos oceanos** (Novo Mundo) · fonte: `universe/stories/ryze`
 - `RUN-MYS-15` — **A teia de sangue dos Darkin aprisionados** (Novo Mundo) · fonte: `universe/stories/darkin`
 
 ## Laços com as 12 culturas atuais (12)
@@ -3322,7 +3322,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - A Lâmina Milenar (`/pt_br/story/kayn-color-story`)
 - Filho de Ur (`/pt_br/story/urgot-color-story`)
 - Uma Última Tentativa (`/pt_br/story/graves-color-story`)
-- Sangue na Água (`/pt_br/story/gangplank-color-story`)
+- Isca de Rastro Quente (`/pt_br/story/gangplank-color-story`)
 - Em Dobro (`/pt_br/story/twistedfate-color-story`)
 - O Homem com a Bengala de Aço (`/pt_br/story/jhin-color-story`)
 - As Lendas Perdidas de Ornn (`/pt_br/story/tales-of-ornn`)
@@ -3336,7 +3336,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - Os Princípios da Força (`/pt_br/story/trifarian-legion`)
 - A Trama da Pólvora Negra (`/pt_br/story/swain-color-story`)
 - A Garota que Voltou (`/pt_br/story/kaisa-color-story`)
-- Onde Um Dia Esteve Icathia (`/pt_br/story/where-icathia-once-stood`)
+- Onde Um Dia Esteve Urro das Dunas Partidas (`/pt_br/story/where-icathia-once-stood`)
 - Caminho para a Ruína (`/pt_br/story/the-road-to-ruin-story`)
 - As Manchas de um Nome (`/pt_br/story/irelia-color-story`)
 - Confissões de uma Espada Quebrada: Parte I (`/pt_br/story/confessions-of-a-broken-blade-act-1-story`)
@@ -3350,7 +3350,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - Crepúsculo dos Deuses (`/pt_br/story/twilight-of-the-gods`)
 - A Lagoa dos Sonhos (`/pt_br/story/the-dreaming-pool`)
 - Das Cinzas (`/pt_br/story/from-the-ashes`)
-- Saindo de Weh'le (`/pt_br/story/akali-color-story`)
+- Saindo de Porto das Barcas Pintadas (`/pt_br/story/akali-color-story`)
 - O Olho no Abismo (`/pt_br/story/the-eye-in-the-abyss`)
 - Abaixo de Zero (`/pt_br/story/nunu-color-story`)
 - Corações congelados (`/pt_br/story/frozen-hearts`)
@@ -3367,7 +3367,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - Convocação para a Festa do Pijama (`/pt_br/story/pajama-party`)
 - Nos Confins do Mundo (`/pt_br/story/at-the-edge-of-the-world`)
 - Sangue Humano (`/pt_br/story/nidalee-color-story`)
-- O monstro do posto avançado de Kalduga (`/pt_br/story/neeko-color-story`)
+- O monstro do posto avançado de Poços do Barro Frio (`/pt_br/story/neeko-color-story`)
 - No Meio do Caminho entre as Estrelas e a Terra (`/pt_br/story/soraka-color-story`)
 - Coração Demaciano (`/pt_br/story/demacian-heart`)
 - Julgamento das Máscaras (`/pt_br/story/trial-of-the-masks`)
@@ -3388,7 +3388,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - A Estrada de Espinverno (`/pt_br/story/darius-color-story`)
 - A Maior Pesca de Todas (`/pt_br/story/yuumi-color-story`)
 - O Treco Sussurrante (`/pt_br/story/the-whispering-doodad`)
-- Espinhos da Rosa Negra (`/pt_br/story/leblanc-color-story`)
+- Espinhos da Loja-do-Cravo-Seco (`/pt_br/story/leblanc-color-story`)
 - Carvão Fumegante (`/pt_br/story/tryndamere-color-story`)
 - O Reinado Final (`/pt_br/story/mordekaiser-color-story`)
 - Digna de Governar (`/pt_br/story/qiyana-color-story`)
@@ -3414,7 +3414,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - Perene (`/pt_br/story/perennial`)
 - Sem Tempo (`/pt_br/story/out-of-time`)
 - Sororidade da Guerra, Parte I: Velhas Feridas (`/pt_br/story/sisterhood-of-war-i`)
-- Emissário da Tempestade (`/pt_br/story/volibear-color-story`)
+- Aguaceiro de Raios Brancos (`/pt_br/story/volibear-color-story`)
 - Monstruosidade (`/pt_br/story/kaisa-monstrous-story`)
 - A Lenda dos Observadores Congelados (`/pt_br/story/legend-of-the-frozen-watchers`)
 - Lixo Shurimane (`/pt_br/story/rumble-color-story`)

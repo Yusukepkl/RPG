@@ -3294,145 +3294,145 @@ Códex: `MYS-004`, `ITEM-018`
 **Discordância:** Os baleeiros dizem que o fiorde pertence a quem enfrenta o gelo; os corsários lembram que sem o dinheiro deles o guincho enferrujaria.
 **Ditado local:** "No Fiorde, quem não paga o guincho sai remando."
 
-## RUN-ILH-rakelstake — Rakelstake
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Clãs mercantes do litoral norte negociam vagas no gelo e cobram escolta contra piratas da geada.
-**Economia:** Peles curadas em gordura, óleo de foca para lamparina, barras de ferro frio e vigas de pinheiro denso.
-**Conflito atual:** Barqueiros brigam pelas últimas faixas de água aberta antes que a baía trave inteira na nevasca.
-**História:** Ancoradouro principal das trocas de Freljord no North Blue, o vilarejo cresceu com madeira trazida de longe e gordura derretida no cais. Todo capitão sabe que discutir com mercador de Rakelstake custa carvão caro na saída.
-**Aparência:** Docas de tábua grossa espremida entre paredões azulados de gelo, com braseiros altos ardendo na areia escura.
-**Fonte:** universe/freljord
+## RUN-ILH-rakelstake — Porto do Pinho Escuro
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-B · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Clãs mercantes do norte negociam vaga no gelo aberto e cobram escolta armada contra ladrão da costa.
+**Economia:** Pele curtida em gordura, óleo de foca para candeia, barra de ferro gelado e viga pesada de pinheiro.
+**Conflito atual:** Barqueiros se empurram pelas últimas faixas de mar sem placa antes que a baía tranque inteira na nevasca.
+**História:** Principal parada de troca de Freljord no North Blue, a vila cresceu com tora trazida de longe e gordura fervida na areia. Capitão experiente sabe que regatear feio aqui encarece o saco de carvão na partida.
+**Aparência:** Trapiche de prancha grossa prensado entre paredões azulados de gelo, com fogueiras altas na areia preta.
+**Fonte:** criação do jogo
 
-## RUN-ILH-terras-avarosanas — Terras Avarosanas
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Os conselhos avarosanos partilham comida, mantêm pacto de abrigo e julgam disputas sem sangue frio.
-**Economia:** Aveia rústica de inverno, carne seca ao vento, ferraduras simples e pouso quente para caravanas cansadas.
-**Conflito atual:** A estação comprida seca os celeiros enquanto bandos armados avançam pelas encostas atrás de gado.
-**História:** As tendas espalhadas entre vales abertos marcam o esforço avarosano para unir clãs de Freljord nas bordas geladas do North Blue. Viajantes famintos sempre encontram sopa rala ali, contanto que ajudem a rachar lenha.
-**Aparência:** Planície branca batida pelo vento cheia de tendas largas de pele costurada e panos azul-claros esticados.
-**Fonte:** universe/freljord
+## RUN-ILH-terras-avarosanas — Campos das Tendas Azuis
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-B · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Conselhos dos acampamentos repartem comida, seguram acordo de abrigo e julgam rixa sem pressa.
+**Economia:** Aveia grossa de inverno, carne seca no vento, ferradura simples e pouso quente para tropa cansada.
+**Conflito atual:** A estiagem branca esvazia paióis enquanto bandos armados rondam as encostas atrás de rebanho.
+**História:** Os ranchos abertos pelos vales mostram a tentativa dos clãs de Freljord de viver em paz no gelo do North Blue. Quem aparece faminto sempre recebe sopa rala, desde que pegue no machado para rachar lenha.
+**Aparência:** Planície branca batida de vento, coalhada de tendas largas de couro e pano azul claro esticado.
+**Fonte:** criação do jogo
 
-## RUN-ILH-territorio-da-garra-do-inverno — Território da Garra do Inverno
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Chefes de guerra da Garra impõem respeito pela força do machado e pela partilha rápida do saque.
-**Economia:** Couro duro de javali selvagem, lâminas pesadas de caça e cargas tomadas em ataques de surpresa.
-**Conflito atual:** Sempre que uma expedição retorna sem comida, novos desafiantes cobram o assento do líder diante da fogueira.
-**História:** O trecho áspero onde a Garra do Inverno acampa no North Blue nunca criou cais de pedra nem arquivo de dívida. Para os clãs de Freljord que seguem essa bandeira, conforto amolece o braço e convida invasor.
-**Aparência:** Paliçadas móveis de madeira queimada, fumaça grossa correndo baixa e trilhas pisadas sobre encostas secas.
-**Fonte:** universe/freljord
+## RUN-ILH-territorio-da-garra-do-inverno — Encostas do Machado Seco
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Chefes de bando da Tropa-do-Cutelo-Frio mandam na força do braço e na divisão imediata de tudo que chega.
+**Economia:** Couro grosso de porco-do-mato, lâmina pesada de caça e carga arrancada em ataque de surpresa.
+**Conflito atual:** Toda vez que uma incursão volta de mãos abanando, um desafiante novo cobra a cadeira perto da brasa.
+**História:** O canto áspero onde a Tropa-do-Cutelo-Frio levanta cerca no North Blue nunca quis cais de pedra nem livro de dívida. Para os grupos de Freljord que seguem essa vida, conforto amolece o ombro e chama invasor.
+**Aparência:** Estacas móveis de tora chamuscada, fumaça densa rente ao chão e rastro pisado em encosta seca.
+**Fonte:** criação do jogo
 
-## RUN-ILH-cidadela-da-guarda-gelida — Cidadela da Guarda Gélida
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B-A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Videntes de gelo antigo e guardiões silenciosos vigiam os corredores e negam entrada a mercadores comuns.
-**Economia:** Relíquias geladas retiradas de galerias, lascas de pedra negra e rondas severas em volta das fendas.
-**Conflito atual:** Abalos graves sobem das caves profundas e nenhuma liderança aceita explicar aos camponeses o que se mexe ali.
-**História:** Talhada no coração da geleira para manter os segredos frios de Freljord longe dos barcos curiosos do North Blue, a fortaleza assusta até capitão veterano. Quem encosta no portão ouve apenas o estalo lento do gelo crescendo.
-**Aparência:** Muralha serrilhada escavada no próprio paredão glacial sob céu cinza que nunca entrega sol quente.
-**Fonte:** universe/freljord
+## RUN-ILH-cidadela-da-guarda-gelida — Forte do Paredão Serrado
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B-A · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Videntes do gelo velho e guardas calados vigiam os corredores e mandam mercador comum dar meia-volta.
+**Economia:** Achado gelado tirado de túnel, lasca de pedra preta e ronda dura em volta das rachaduras.
+**Conflito atual:** Estrondos fundos sobem do porão e chefe nenhum explica aos moradores o que se mexe lá embaixo.
+**História:** Talhada dentro da geleira para esconder os casos gelados de Freljord longe dos barcos curiosos do North Blue, a fortaleza assusta até contramestre calejado. Quem encosta no portão só escuta o gelo estalando.
+**Aparência:** Muralha dentada cavada direto no paredão de gelo sob céu cinza que mal mostra sol morno.
+**Fonte:** criação do jogo
 
-## RUN-ILH-abismo-dos-lamentos — Abismo dos Lamentos
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B-A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Nenhuma vila ocupa as cabeceiras; apenas vigias silenciosos mantêm fogos baixos e proíbem acampamento.
-**Economia:** Rota evitada por comércio; apenas cargas de escolta militar ou mensageiros urgentes cruzam o vão.
-**Conflito atual:** Fissuras novas atravessam o tabuleiro de pedra e soltam lufadas cortantes de baixo para cima.
-**História:** O vão estreito lembra guerras antigas de Freljord que marcaram a fronteira norte do North Blue para sempre. O vento que sobe entre os arcos produz uivos agudos, fazendo marujos dizerem que a ponte cobra silêncio de quem passa.
-**Aparência:** Ponte estreita e rachada sobre garganta escura, tomada por redemoinhos de névoa branca e estátuas desgastadas.
-**Fonte:** universe/freljord
+## RUN-ILH-abismo-dos-lamentos — Ponte do Vento Agudo
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B-A · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Morador nenhum constrói casa nas pontas; só vigias quietos acendem brasa baixa e proíbem barraca.
+**Economia:** Passagem evitada por comboio de comércio; só carga escoltada ou mensageiro com pressa atravessa.
+**Conflito atual:** Trincas novas cortam o piso de pedra e soltam rajada afiada subindo do buraco.
+**História:** A fenda estreita guarda lembrança das guerras antigas de Freljord que riscaram a ponta do North Blue. O vento sobe pelos arcos soltando assobio comprido, e marujo jura que a ponte cobra silêncio.
+**Aparência:** Ponte fina e lascada sobre garganta escura, tomada por redemoinho de neve e estátua comida.
+**Fonte:** criação do jogo
 
-## RUN-ILH-lareira-lar-de-ornn — Lareira-Lar de Ornn
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Ferreiros eremitas e poucos discípulos pacientes controlam as passagens e mandam embora curiosos barulhentos.
-**Economia:** Têmpera rara de machados, martelos equilibrados, bigornas vulcanizadas e conserto de ferragem grossa.
-**Conflito atual:** Aventureiros teimosos sobem a trilha atrás de armas fáceis e atrapalham o trabalho silencioso da montanha.
-**História:** Escondida num cone vulcânico em meio às neves de Freljord no North Blue, a caverna une calor de rocha derretida e vento polar. Dizem nos portos que uma única peça saída dali dura mais que três invernos de guerra.
-**Aparência:** Salão aberto em basalto negro cercado por neve dura, onde fios calmos de lava deslizam por calhas de pedra.
-**Fonte:** universe/freljord
+## RUN-ILH-lareira-lar-de-ornn — Gruta do Basalto Quente
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Ferreiros quietos e poucos aprendizes pacientes controlam a trilha e despacham curioso barulhento.
+**Economia:** Têmpera rara de machado, martelo bem equilibrado, bigorna pesada e concerto de ferragem de convés.
+**Conflito atual:** Forasteiro teimoso sobe a pedra atrás de arma fácil e atrapalha o trabalho calado do monte.
+**História:** Oculta numa boca de vulcão no meio das neves de Freljord no North Blue, a gruta junta pedra derretida e vento de geleira. Corre conversa nos cais que uma peça saída daqui aguenta três invernos de pancada.
+**Aparência:** Salão aberto em pedra preta cercado de neve dura, com fios calmos de lava em calha talhada.
+**Fonte:** criação do jogo
 
-## RUN-ILH-posto-naval-noxiano-de-freljord — Posto Naval Noxiano de Freljord
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: C · coleção: RUNETERRA_ILHAS`
-**Autoridade:** O comandante da flotilha noxiana mantém disciplina férrea no píer e pune qualquer desobediência na hora.
-**Economia:** Depósito de carvão e carne salgada, remessas de ferro bruto e alistamento pressionado de marujos soltos.
-**Conflito atual:** Placas de gelo prendem as quilhas perto do molhe enquanto batedores locais atacam carroças na encosta.
-**História:** Avançada armada de Noxus enfiada no litoral de Freljord no North Blue, a base existe para segurar rotas de ferro e testar tropas no frio. Desertores costumam trocar a bandeira carmesim por abrigo avarosano assim que a neblina cai.
-**Aparência:** Cerca alta de troncos enegrecidos, guinchos de ferro manchado de neve e chaminés soprando fumaça preta.
-**Fonte:** universe/noxus
+## RUN-ILH-posto-naval-noxiano-de-freljord — Molhe da Chaminé Preta
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: C · coleção: RUNETERRA_ILHAS`
+**Autoridade:** O comandante da flotilha de Noxus impõe rédea curta no píer e pune desobediência antes de esfriar.
+**Economia:** Pilha de carvão e barril salgado, remessa de ferro em barra e alistamento forçado de marujo avulso.
+**Conflito atual:** Placas de gelo prendem as quilhas perto do molhe enquanto caçadores da ilha atacam carroça na encosta.
+**História:** Ponta armada de Noxus fincada na beirada de Freljord no North Blue, serve para segurar frete de ferro e testar soldado no frio. Desertor costuma largar a bandeira vermelha assim que a névoa tampa a vista.
+**Aparência:** Paliçada alta de tora escura, guincho de ferro coberto de geada e chaminé cuspindo fumaça preta.
+**Fonte:** criação do jogo
 
-## RUN-ILH-arquipelago-dos-yetis — Arquipélago dos Yetis
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Grupos nômades e pastores distantes acordam trilhas entre si para manter rebanhos fora das fendas fundas.
-**Economia:** Lã espessa penteada à mão, raízes resistentes ao gelo e mapas simples marcando cavernas secas.
-**Conflito atual:** Caçadores estrangeiros cruzam os estreitos atrás de troféus de pelo e despertam fúria nas tocas fundas.
-**História:** Formado por domos de neve unidos na maré gelada de Freljord no North Blue, o arquipélago só aceita barcos de casco reforçado. Guias locais respeitam as criaturas peludas que rondam os cumes e evitam buzinar perto das encostas.
-**Aparência:** Ilhas baixas arredondadas por neve funda, interligadas por pontes naturais de gelo espesso e estacas de sinal.
-**Fonte:** lor/freljord
+## RUN-ILH-arquipelago-dos-yetis — Ilhotas da Neve Redonda
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: B · coleção: RUNETERRA_ILHAS`
+**Autoridade:** Grupos soltos e pastores afastados combinam trilha entre si para deixar o gado longe das fendas.
+**Economia:** Lã grossa penteada na mão, raiz dura que aguenta geada e risco de mapa marcando caverna seca.
+**Conflito atual:** Caçador de fora corta o estreito atrás de pele rara e acaba irritando bicho grande nas tocas.
+**História:** Feito de morros redondos de neve na maré fria de Freljord no North Blue, o arquipélago só aceita casco reforçado. Guia de lá respeita os bichos peludos dos altos e proíbe buzina perto do paredão.
+**Aparência:** Ilhotas baixas cobertas de neve funda, ligadas por pontes grossas de gelo e estaca de aviso.
+**Fonte:** criação do jogo
 
-## RUN-MON-o-abismo-uivante — O Abismo Uivante
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Sentinelas da passagem vigiam os portões quebrados e alertam caravanas sobre rajadas repentinas.
-**Economia:** Raro abrigo de pedra contra nevasca, estoque de óleo quente e troca apressada de peles gastas.
-**Conflito atual:** Fendas rasas no piso obrigam grupos rivais a disputar o lado mais largo da ponte sob ventania.
-**História:** Trecho célebre da fronteira gelada de Freljord no North Blue, o despenhadeiro serve de referência para qualquer batedor perdido no branco. Um único passo fora da marca de pedra pode jogar bagagem inteira no vazio.
-**Aparência:** Paredes de gelo azulado cortadas por degraus antigos, ventos erguendo poeira branca e arcos gastos pelo frio.
-**Fonte:** lor/set3/03FR009
+## RUN-MON-o-abismo-uivante — A Fenda das Estacas de Gelo
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+**Autoridade:** Vigias da passagem guardam os portões lascados e berram aviso quando a rajada muda de lado.
+**Economia:** Abrigo raro de pedra contra nevasca, lata de óleo quente e troca rápida de pele rasgada.
+**Conflito atual:** Fendas rasas no chão empurram caravanas rivais para o único canto largo da ponte.
+**História:** Ponto famoso da beirada gelada de Freljord no North Blue, serve de baliza para batedor cego no branco. Um passo fora do marco de pedra joga bagagem inteira lá embaixo.
+**Aparência:** Paredes de gelo azul cortadas por degraus gastos, poeira branca no ar e arcos roídos pelo frio.
+**Fonte:** criação do jogo
 
-## RUN-MON-o-lar-das-cicatrizes — O Lar das Cicatrizes
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Anciões feridos em batalha governam o círculo de pedras e recebem viajantes conforme a coragem mostrada.
-**Economia:** Pomadas de erva amarga, costuras de couro grosso e abrigo curto mediante troca de lenha seca.
-**Conflito atual:** Jovens guerreiros discutem se o lugar ainda aceita forasteiros ou se deve trancar a entrada de inverno.
-**História:** Ergueu-se entre as falésias de Freljord como abrigo de veteranos que deixaram guerra aberta no North Blue. Toda viga da casa exibe cortes antigos que os moradores contam com riso seco ao redor do fogo.
-**Aparência:** Salão baixo de troncos nodosos enterrado parcialmente na neve, com escudos lascados pendurados na fachada.
-**Fonte:** lor/set3/03FR020
+## RUN-MON-o-lar-das-cicatrizes — O Salão dos Escudos Lascados
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+**Autoridade:** Veteranos marcados em briga governam a roda de pedra e escolhem hóspede pela firmeza do rosto.
+**Economia:** Pomada de erva amarga, costura de couro grosso e teto curto em troca de lenha seca.
+**Conflito atual:** Gente nova discute se a porta segue aberta para forasteiro ou se fecha antes da nevasca.
+**História:** Erguido nos barrancos de Freljord como abrigo de quem largou a guerra no North Blue. Toda viga do teto tem talho antigo contado com riso seco na frente da lareira.
+**Aparência:** Casa baixa de tronco cheio de nó meio afundada na neve, com escudo lascado pendurado fora.
+**Fonte:** criação do jogo
 
-## RUN-MON-servo-congelado — Servo Congelado
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Escribas de gelo e guardiões de sinal monitoram as rachaduras do bloco sem permitir fogueiras próximas.
-**Economia:** Velas de gordura seladas, cópias de avisos para os portos e vigília paga pelos clãs costeiros.
-**Conflito atual:** A espera por sinais de degelo deixa viajantes tensos e patrulhas desconfiadas de qualquer martelada.
-**História:** Num vale escondido de Freljord no North Blue, uma figura gigantesca presa no gelo serve de relógio silencioso de estação. Se o estalo na base aumenta, os clãs sabem que o caminho até o mar precisa ser reforçado.
-**Aparência:** Maciço translúcido recortado no penhasco branco, cercado por marcos de osso e fitas congeladas no vento.
-**Fonte:** lor/set4/04FR001
+## RUN-MON-servo-congelado — Maciço da Fita Congelada
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+**Autoridade:** Anotadores do gelo e vigias de sinal medem as trincas da parede sem deixar fogueira chegar perto.
+**Economia:** Vela de sebo lacrada, aviso copiado para os portos e turno de ronda pago pelos clãs da costa.
+**Conflito atual:** Espera por qualquer sinal de degelo deixa viajante tenso e ronda cismada com martelada.
+**História:** Num vale recolhido de Freljord no North Blue, um vulto enorme preso no bloco faz papel de relógio do inverno. Se a base estala alto, os clãs já sabem que é hora de reforçar o caminho até o mar.
+**Aparência:** Parede meio transparente cavada no penhasco branco, cercada de estaca de osso e pano duro de geada.
+**Fonte:** criação do jogo
 
-## RUN-MON-ravina-arruinada — Ravina Arruinada
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Vigiadores de clãs vizinhos repartem os turnos na borda norte e fecham trilhas quando há desabamento.
-**Economia:** Coleta cautelosa de lascas de quartzo, cordas trançadas e mapas de fenda atualizados por batedores.
-**Conflito atual:** Blocos soltos despencam depois de cada nevasca, forçando caravanas a pagar caro por novo atalho.
-**História:** Fenda larga aberta nas encostas de Freljord no North Blue, a ravina guarda restos de antigas torres caídas na disputa entre tribos. Viajantes escutam ecos curtos e evitam gritar enquanto descem as cordas.
-**Aparência:** Talho escuro na rocha branca cheio de ruínas tombadas, estalactites compridas e fumaça fria de neve soprada.
-**Fonte:** lor/set4/04FR014
+## RUN-MON-ravina-arruinada — Garganta do Quartzo Solto
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+**Autoridade:** Rondantes de clãs vizinhos dividem o turno da beira norte e trancam trilha quando cai pedra.
+**Economia:** Apanha cuidadosa de lasca de quartzo, corda trançada e mapa de fenda atualizado por guia.
+**Conflito atual:** Laje solta rola depois de cada nevasca e força caravana a pagar caro por outro desvio.
+**História:** Rasgo largo nas encostas de Freljord no North Blue, guarda resto de torre derrubada em rixa antiga. Quem desce na corda fala baixo por causa do eco curto da parede.
+**Aparência:** Fenda escura na rocha branca cheia de muro caído, pingente de gelo comprido e pó de neve voando.
+**Fonte:** criação do jogo
 
-## RUN-MON-forja-de-ornn — Forja de Ornn
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Mestres marteleiros e zeladores de brasa barram qualquer comprador impaciente ou sem metal adequado.
-**Economia:** Reforço de lâminas pesadas, fundição de dobradiças navais e troca de carvão puro por serviço de têmpera.
-**Conflito atual:** Mercadores discutem a fila do ferro bom enquanto boatos de sabotagem rondam os foles externos.
-**História:** Ponto de trabalho quente ligado à tradição artesanal de Freljord no North Blue, a oficina resiste ao frio extremo sem apagar o forno. Quem entra sem respeito pelo silêncio da bigorna sai empurrado para a neve.
-**Aparência:** Chaminés atarracadas de pedra vulcânica, bigornas marcadas a martelo e faíscas laranja contra muros brancos.
-**Fonte:** lor/set6cde/06FR005
+## RUN-MON-forja-de-ornn — Oficina das Chaminés Baixas
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+**Autoridade:** Mestres marteleiros e vigias de brasa despacham qualquer comprador apressado ou de metal ruim.
+**Economia:** Reforço de lâmina grossa, fundição de dobradiça de barco e troca de carvão limpo por têmpera.
+**Conflito atual:** Mascates brigam pelo turno do ferro bom enquanto falam em sabotagem nos foles lá fora.
+**História:** Oficina quente firme na tradição de trabalho de Freljord no North Blue, atravessa o pior frio sem apagar a brasa. Quem fala alto perto da bigorna acaba do lado de fora na neve.
+**Aparência:** Chaminés baixas de pedra preta, bigorna marcada de pancada e faísca laranja contra muro branco.
+**Fonte:** criação do jogo
 
-## RUN-MON-templo-ao-gelo-verdadeiro — Templo ao Gelo Verdadeiro
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Sacerdotes de voz baixa e sentinelas de lança fria guardam as entradas e contam quem se ajoelha no pátio.
-**Economia:** Ritos de juramento antes da travessia polar, unguentos contra queimadura de frio e guarda de amuletos.
-**Conflito atual:** Aproxima-se a estação mais dura e aumenta o atrito entre peregrinos rivais disputando bênção de passagem.
-**História:** Santuário discreto de Freljord erguido onde o gelo nunca amolece, o lugar recebe capitães do North Blue que buscam firmeza antes de mares piores. Poucos suportam o ar cortante calma bastante para copiar todas as inscrições.
-**Aparência:** Colunas pálidas brilhando em azul denso, braseiros apagados cobertos de geada e lajes lisas como espelho.
-**Fonte:** lor/set7b/07FR011
+## RUN-MON-templo-ao-gelo-verdadeiro — Santuário da Geada Dura
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+**Autoridade:** Sacerdotes calados e guardas de lança fria vigiam a porta e contam quem pisa no terraço.
+**Economia:** Juramento curto antes de viagem polar, pomada contra frio queimado e guarda de amuleto.
+**Conflito atual:** A chegada do mês mais gelado aumenta o atrito entre peregrinos disputando a primeira bênção.
+**História:** Recanto discreto de Freljord fincado onde a geada nunca amolece, atende capitão do North Blue atrás de coragem antes de mar pior. Quase ninguém aguenta o vento parado tempo bastante para copiar os riscos.
+**Aparência:** Colunas pálidas de brilho azulado, bacias apagadas cheias de gelo e piso liso feito espelho.
+**Fonte:** criação do jogo
 
-## RUN-MON-desfile-de-poros — Desfile de Poros
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
-**Autoridade:** Anciões das aldeias e contadores de histórias abrem o caminho nos campos e impedem caça às criaturas.
-**Economia:** Feira de biscoitos quentes, fitas coloridas, peles simples e canções cantadas em volta de fogueiras baixas.
-**Conflito atual:** Cada clã inventa um final diferente para a velha narrativa do bando peludo que salvou uma caravana perdida.
-**História:** Festa popular nascida nos vales de Freljord no North Blue, a caminhada marca o alívio quando o vento mais cruel dá trégua. Crianças e marujos rabiscam risos na neve enquanto os animais redondos cruzam a ladeira sem medo.
-**Aparência:** Trilha enfeitada com bandeirinhas desbotadas, pedras entalhadas com pequenos chifres e bolotas fofas correndo na bruma.
-**Fonte:** lor/set9/09FR009
+## RUN-MON-desfile-de-poros — Festa dos Carneiros de Neve
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C-A · tipo: monumento · coleção: RUNETERRA_MONUMENTOS`
+**Autoridade:** Velhos das aldeias e cantadores abrem a trilha pelos campos e proíbem qualquer laço contra o rebanho.
+**Economia:** Biscoito quente na banca, fita colorida, pele simples e cantoria em volta de fogueira baixa.
+**Conflito atual:** Cada família emenda um final novo para o causo do rebanho branco que guiou um trenó perdido na nevasca.
+**História:** Festa animada dos vales de Freljord no North Blue, a caminhada festeja a hora em que o vento brabo dá folga. Criança e marujo desenham na neve enquanto carneiros de pelo grosso cruzam a ladeira sem susto.
+**Aparência:** Estrada enfeitada de fitas desbotadas, pedras riscadas com cascos e carneiros brancos passando na neblina.
+**Fonte:** criação do jogo
 
 **Subcultura:** Freljord — Festas de Vale e Trilha Segura
-**Clima:** Frio seco sobre gelo azul, vento uivante nas encostas e raras manhãs limpas de sol pálido
-**Vizinhos e rotas:** Caminho curto entre as pastagens das Terras Avarosanas e o ancoradouro movimentado de Rakelstake
-**Rivalidades:** Pescadores e pastores discutem quem fornece o biscoito mais cheiroso antes da travessia anual dos bichos
+**Clima:** Frio seco sobre gelo azul, vento assobiando na encosta e raras manhãs limpas de sol baixo
+**Vizinhos e rotas:** Liga rápido as pastagens das Campos das Tendas Azuis ao trapiche movimentado de Rakelstake
+**Rivalidades:** Pescador e pastor brigam para saber quem assa o biscoito mais cheiroso antes da travessia do rebanho
 
 
 ## SEL-ILH-vila-da-folha-oculta — Vila da Folha Oculta (Enseada dos Cedros)

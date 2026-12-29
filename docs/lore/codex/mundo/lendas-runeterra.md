@@ -28,9 +28,9 @@ Adaptação em texto próprio de todas as séries canônicas de quadrinhos e nov
 **Fonte:** universe/comic/darius
 [mestre] **Lore confirmada:** O custo da lealdade absoluta cobra até a memória da própria casa quando a guerra chega ao porto.
 
-## RUN-LND-quad-mf — Miss Fortune: A Sorte Sorri
+## RUN-LND-quad-mf — Brígida Ferraz: A Sorte Sorri
 `mar: East Blue · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_LENDAS`
-**Rumor:** Nas Docas do Matadouro, uma capitã ruiva sobe de caçadora a senhora instável das tavernas.
+**Rumor:** Nas Docas da Graxa Negra, uma capitã ruiva sobe de caçadora a senhora instável das tavernas.
 **Fonte:** universe/comic/missfortune
 [mestre] **Lore confirmada:** O plano para derrubar Gangplank não acabou quando o navio ardeu — a vingança deixou o porto ainda mais rachado.
 
@@ -44,7 +44,7 @@ Adaptação em texto próprio de todas as séries canônicas de quadrinhos e nov
 `mar: Novo Mundo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_LENDAS`
 **Rumor:** Um viajante azul carrega um pergaminho proibido e evita que um velho conhecido queime mais um arquipélago.
 **Fonte:** universe/comic/ryze
-[mestre] **Lore confirmada:** As Runas Globais não perdoam quem tenta usá-las para curar a própria dor — mesmo quando a intenção parece boa.
+[mestre] **Lore confirmada:** As Lascas de Chumbo Vivo não perdoam quem tenta usá-las para curar a própria dor — mesmo quando a intenção parece boa.
 
 ## RUN-LND-quad-varus — Varus: Almas Gêmeas e Vingança (2 edições)
 `mar: Grand Line · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_LENDAS`
@@ -58,7 +58,7 @@ Adaptação em texto próprio de todas as séries canônicas de quadrinhos e nov
 **Fonte:** universe/comic/jinx-ziggs
 [mestre] **Lore confirmada:** A amizade nasce de risada e pólvora, mas deixa metade das pontes precisando de reforma urgente.
 
-## RUN-LND-quad-sentinelas — Sentinelas da Luz: Coração Inabalável (6 edições)
+## RUN-LND-quad-sentinelas — Patrulha-da-Lanterna-Branca: Coração Inabalável (6 edições)
 `mar: Grand Line · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_LENDAS`
 **Rumor:** Uma ordem pequena busca lanternas e aliados antes que a Névoa Negra engula mais um porto.
 **Fonte:** universe/comic/sentinelsoflight
@@ -68,7 +68,7 @@ Adaptação em texto próprio de todas as séries canônicas de quadrinhos e nov
 `mar: Grand Line · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_LENDAS`
 **Rumor:** Nas vielas de Noxus, uma duelista precisa descobrir quem vendeu o próprio sangue para os inimigos do império.
 **Fonte:** hq-oficial/katarina
-[mestre] **Lore confirmada:** A intriga leva direto às disputas silenciosas entre os salões do Trifarix e a Rosa Negra.
+[mestre] **Lore confirmada:** A intriga leva direto às disputas silenciosas entre os salões do Trifarix e a Loja-do-Cravo-Seco.
 
 ## RUN-LND-nov-garen — Garen: Primeiro Escudo (novela oficial)
 `mar: West Blue · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_LENDAS`

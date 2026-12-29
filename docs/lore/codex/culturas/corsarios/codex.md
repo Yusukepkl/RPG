@@ -7,7 +7,7 @@
 - Haki divide-se em três cores: **Observação** (sentidos/previsão), **Armamento** (armadura/toque em intangíveis) e **Conquistador** (vontade nata que esmaga espíritos).
 - Akuma no Mi divide-se em **Paramecia** (efeitos variados), **Zoan** (animal, Ancestral, Mítica, Artificial) e **Logia** (elemento natural intangível).
 - Assinatura na prosa: ar pesado, joelhos cedendo e metal negro no Haki; corpo impossível e peso de chumbo perto do mar na fruta.
-- `[adaptação]` Haki tem natureza **Espírito** e vence maldições com vantagem; Logia é **Força da Natureza** e não toca maldição sem Haki.
+- `[adaptação]` Haki tem natureza **Espírito** e vence maldições com vantagem; Logia é **Couraça de Mangue-Pedra** e não toca maldição sem Haki.
 - Água parada acima do joelho e **Kairouseki** desligam a fruta em contato direto, mas não desligam Haki de quem não comeu fruta.
 - Haki é quase ausente nos Blues, raro no Paraíso e comum no Novo Mundo; Conquistador nasce em um entre vários milhões.
 - O bando do Chapéu de Palha existe como força neutra neste mar; o jogador nunca ocupa o lugar do Luffy.
@@ -93,7 +93,7 @@ A progressão segue os **5 estágios** do [guia das 12 culturas](/docs/lore/code
 Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia) `[adaptação]` e à One Piece Wiki:
 
 - **Haki (`Espírito / Vontade`):** toca o imaterial — solidifica o corpo real de **Logias**, **vence maldições e entidades amaldiçoadas com vantagem** `[adaptação]` e mede forças com **Reiatsu**. Haki muito superior resiste ou desfaz efeitos de fruta sobre o próprio corpo; Infusão do Conquistador barra regeneração de imortais. Não desliga a fruta continuamente e cede a força física bruta, velocidade acima da reação ou golpes sem intenção.
-- **Logia (`Força da Natureza`):** imune a golpes físicos comuns e aço não consagrado; segue o ciclo elemental (`Fogo > Vento > Raio > Terra > Água > Fogo`) contra Chakra elemental `[adaptação]`. **Não toca maldições** sem revestir com Haki `[adaptação]`. Vulnerável a Haki/Reiatsu e à fraqueza física do próprio elemento.
+- **Logia (`Couraça de Mangue-Pedra`):** imune a golpes físicos comuns e aço não consagrado; segue o ciclo elemental (`Fogo > Vento > Raio > Terra > Água > Fogo`) contra Chakra elemental `[adaptação]`. **Não toca maldições** sem revestir com Haki `[adaptação]`. Vulnerável a Haki/Reiatsu e à fraqueza física do próprio elemento.
 - **Paramecia (`Matéria` `[adaptação]`):** altera matéria ou ambiente (o Despertar pode pressionar até defensores de Haki forte), mas não cria vida verdadeira nem toca maldição sem Haki ou efeito espiritual específico.
 - **Zoan (`Biológico` `[adaptação]`):** inscrita no corpo; **nenhuma técnica de anulação de energia** (Anti-Magia, Selo Shinobi, Zetsu) a desliga — apenas Kairouseki ou água parada enfraquecem e drenam o usuário. **Haki do Conquistador não desfaz transformação Zoan:** pode derrubar ou atordoar a pessoa, mas não desliga a forma.
 - **Anulações:** **água parada** (a partir do joelho; chuva e água corrente não afetam) e **Kairouseki** (contato contínuo) desligam a fruta e drenam vigor (enfraquecendo também o Haki de quem comeu fruta), mas **não** afetam Haki puro, Chakra, Mana, Nen, Ki, Respiração ou Fator Mutante `[adaptação]`. A **Fruta das Trevas** anula outra fruta ao toque direto.

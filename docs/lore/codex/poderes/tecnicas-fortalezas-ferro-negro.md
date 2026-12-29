@@ -4,7 +4,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 
 
 ## FER-TEC-01 — Corte Pesado de Ombro
-`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Aço Pesado de Campo · estágio: 1 · rank: D · coleção: FERRO_TECNICAS`
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Chapa de Viga de Campo · estágio: 1 · rank: D · coleção: FERRO_TECNICAS`
 **Efeito:** Desce uma lâmina grossa usando o tranco do tronco para partir barricada de pinho, tampo de barril ou escudo remendado a menos de um braço de distância. A pancada não pede agilidade fina: pede pés plantados na prancha e alavanca bruta do quadril até o punho. Em abordagem apertada, rasga a primeira defesa improvisada e abre passagem estreita pro resto da fila.
 **Custo e limite:** A inércia do ferro puxa o ombro pro chão e deixa o flanco descoberto por dois respiros lentos após o baque. Em tábua molhada ou corredor estreito onde o cabo esbarra nas vigas, o golpe perde o embalo antes de alcançar o alvo.
 **Contramedida:** Esquivar meio passo pro lado de fora antes da descida transforma o peso da peça em atraso fatal contra o atacante. Um espeto curto ou golpe baixo na cintura pega o espadachim ainda tentando erguer a ponta do tabuado.
@@ -13,7 +13,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-02 — Varredura Ampla de Campo
-`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Aço Pesado de Campo · estágio: 3 · rank: B · coleção: FERRO_TECNICAS`
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Chapa de Viga de Campo · estágio: 3 · rank: B · coleção: FERRO_TECNICAS`
 **Efeito:** Firma o calcanhar nas tábuas e gira o corpo inteiro carregando a chapa larga num arco baixo que cobre quase a largura de um convés médio. O balanço empurra quatro ou cinco abordadores de uma vez para a amurada, partindo cabos de lança e quebrando o ritmo da investida inimiga no cais. Mesmo quem apara de lado acaba arrastado alguns palmos para trás pela pancada bruta da lâmina.
 **Custo e limite:** A manobra castiga as costas e queima a fúria muscular num ritmo pesado quando repetida sem respiro. Em porão apertado ou perto da própria tripulação, o arco sem distinção ameaça derrubar aliados e entortar cordas vitais do mastro.
 **Contramedida:** Rente ao assoalho ou agarrado às costas antes da volta completar, o rival foge do trecho mais violento do giro. Atirar rede de peso sobre a ponta da espada também trava o balanço e joga o atacante fora do eixo.
@@ -22,7 +22,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-03 — Impacto Quebra-Couraça
-`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Aço Pesado de Campo · estágio: 4 · rank: A · coleção: FERRO_TECNICAS`
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Chapa de Viga de Campo · estágio: 4 · rank: A · coleção: FERRO_TECNICAS`
 **Efeito:** Ergue a espada acima da nuca, junta o peso morto da armadura e desce um golpe reto capaz de dobrar peitoral batido, rachar escudos de bordo e afundar a tampa de uma escotilha grossa. O impacto atravessa o ferro sem depender de corte limpo, derrubando soldados encouraçados ou entortando a amurada de uma chalupa encostada. Numa disputa de grupo sobre o cais, quebra a espinha de quem segurava a frente inteira atrás de chapa dupla.
 **Custo e limite:** Cobra ambos os punhos firmes e assoalho sólido sob as botas; um salto fora de tempo ou tranco no mar picado parte o ritmo e esgota os braços na hora. Se o ferro afundar na madeira velha, arrancar a peça custa segundos preciosos sob chuva de setas.
 **Contramedida:** Pular em diagonal para o lado vazio faz a descida morder a viga errada e prende o atacante atrás do próprio cabo. Disparar estilhaço ou forçar lodo escorregadio sob o calcanhar desmonta a base antes do golpe cair.
@@ -31,7 +31,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-04 — Investida da Armadura Negra
-`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Aço Pesado de Campo · estágio: 5 · rank: SS · coleção: FERRO_TECNICAS`
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Chapa de Viga de Campo · estágio: 5 · rank: SS · coleção: FERRO_TECNICAS`
 **Efeito:** Despertando a fúria cega dentro da couraça pesada, o guerreiro ignora fraturas, sangramento e fadiga para carregar aço colossal em arranco seco capaz de cruzar um convés grande num piscar de olhos. Cada pancada estraçalha vigas de proa, entorta canhões de ferro fundido e arremessa esquadras inteiras borda afora antes que a frota inimiga entenda a velocidade da carga. Num embate naval decisivo, segura sozinho uma abordagem perdida e vira a maré contra adversários que pareciam imbatíveis.
 **Custo e limite:** A carapaça força articulações e ossos além do que a carne suporta, deixando rachaduras reais e incapacidade de parar enquanto a fúria queima. Depois que o transe arrefece, o usuário mal sustenta o próprio peso por dias inteiros e perde discernimento para poupar quem cruza a frente.
 **Contramedida:** Encarar a carga peito a peito leva à ruína certa; a saída é abrir espaço, derrubar mastros no trajeto e deixar o excesso de violência moer o próprio corpo do atacante. Cercar com armadilhas baixas e manter embarcações distantes esgota a investida longe da tripulação.
@@ -148,7 +148,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-17 — Brisa Guia da Floresta
-`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Bruxaria Serena da Floresta · estágio: 2 · rank: C · coleção: FERRO_TECNICAS`
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Reza de Giz e Raiz · estágio: 2 · rank: C · coleção: FERRO_TECNICAS`
 **Efeito:** Sentindo a correnteza do vento entre mastros e cabos, a praticante sopra um comando suave que organiza o ar próximo e indica o caminho seguro através de neblina densa ou banco de areia raso. O barco inteiro ganha alguns instantes de rumo confiável sem depender de farol apagado nem gastar lanternas que denunciam a proa. Em travessia costeira à noite, evita encalhes tolos e antecipa de onde vêm as velas escondidas no breu.
 **Custo e limite:** A escuta exige cabeça quieta longe de gritaria, disparos ou pancadas de remo desordenadas no casco. Vento violento demais ou tempestade aberta embaralha as correntes finas e cala o aviso antes da curva.
 **Contramedida:** Estourar tambores, sinos ou pólvora seca na distância quebra o foco delicado e cega a leitura do rumo. Forçar fumaça espessa com cheiro forte também confunde o movimento natural da brisa ao redor do leme.
@@ -157,7 +157,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-18 — Muralha de Raízes Úmidas
-`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Bruxaria Serena da Floresta · estágio: 3 · rank: A · coleção: FERRO_TECNICAS`
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Reza de Giz e Raiz · estágio: 3 · rank: A · coleção: FERRO_TECNICAS`
 **Efeito:** Batendo a palma no chão ou sobre vigas grossas de carvalho, a conjuradora desperta uma trama viva de cipós e raízes grossas que brotam num instante na largura de um corredor ou proa de navio. A barreira elástica segura pedras lançadas, freadas de fera pesada e investidas de espada por tempo bastante para reposicionar a tripulação ou trancar uma rampa. No meio de abordagem desesperada, transforma um vão aberto em trincheira improvisada que segura o primeiro choque bruto.
 **Custo e limite:** Só ergue defesa onde há terra úmida, fresta vegetal ou madeira natural próxima; convés revestido inteiramente de chapa seca ou laje de pedra lisa nega o broto. Sustentar tanta matéria viva consome vigor rápido e deixa os dedos dormentes logo após o esforço.
 **Contramedida:** Chamas altas, óleo aceso ou tochas arremessadas secam a seiva e abrem buraco quente na parede em poucos instantes. Golpes contínuos de machado largo também racham a trama antes que ela feche outra vez.
@@ -166,7 +166,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-19 — Vento Cortante de Folhas
-`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Bruxaria Serena da Floresta · estágio: 4 · rank: S · coleção: FERRO_TECNICAS`
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Reza de Giz e Raiz · estágio: 4 · rank: S · coleção: FERRO_TECNICAS`
 **Efeito:** Reunindo correnteza limpa com um giro firme do cajado, a usuária dispara uma lufada larga cheia de folhas afiadas que varre pátio, trapiche ou convés inteiro de uma borda à outra. A rajada expulsa fumaça tóxica, apaga brasas soltas e empurra grupos armados vários passos para trás enquanto rasga lonas finas e velas mal amarradas. Em defesa de vila portuária ou combate naval apertado, afasta enxames e quebra formações de ataque antes que alcancem os feridos.
 **Custo e limite:** Pede postura centrada e gasto alto de vigor interior, deixando o corpo trêmulo e a respiração rasa quando o vento fecha. Dentro de caverna fechada ou porão apertado, a rajada volta sobre quem lançou e castiga as próprias costas.
 **Contramedida:** Agachar atrás de muralha maciça, escotilha trancada ou porão de pedra deixa o pior da força passar por cima até o fôlego acabar. Atirar frentes pesadas de fogo ou atacar o flanco antes do giro se armar quebra a correnteza na origem.
@@ -175,7 +175,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-20 — Círculo Maior de Serenidade
-`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Bruxaria Serena da Floresta · estágio: 5 · rank: SS · coleção: FERRO_TECNICAS`
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Reza de Giz e Raiz · estágio: 5 · rank: SS · coleção: FERRO_TECNICAS`
 **Efeito:** Desenhando um traço amplo de terra e brisa que envolve o convés inteiro e parte do mar em volta, a mestra derrama sua vontade para acalmar aguaceiros violentos, desfazer redemoinhos próximos e devolver lucidez a aliados presos em fúria cega. Numa batalha naval à beira do naufrágio, a técnica segura o casco inteiro contra a tempestade e interrompe a perda de controle da própria linha de frente, virando a sorte do combate coletivo. Poucas ações trazem silêncio tão decisivo quando tudo à volta range prestes a quebrar.
 **Custo e limite:** O esforço drena o corpo quase inteiro e deixa a conjuradora fraca, tonta e indefesa durante longos minutos depois que a calma fecha. Um único verso cortado ou pisada de inimigo sobre a borda desfaz o círculo inteiro antes da hora.
 **Contramedida:** Disparar projétil de longe ou investir com lança para quebrar o traço antes que a fala final feche impede o efeito de nascer. Pressionar sem pausa contra os protetores ao redor força o abandono da cerimônia no meio do caminho.
@@ -184,7 +184,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-21 — Salto Duplo de Corda
-`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Lâminas Curvas e Névoa Kushan · estágio: 2 · rank: C · coleção: FERRO_TECNICAS`
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Sabres Tortos de Areia · estágio: 2 · rank: C · coleção: FERRO_TECNICAS`
 **Efeito:** O batedor usa um empurrão seco no pé contra mastro, verga ou cabo esticado e vira o corpo no ar para cair quase mudo bem atrás do adversário. A troca rápida vence pilhas de caixotes, atravessa o vão entre duas pranchas e desmantela a guarda de quem olhava só pra frente. Em abordagem noturna ou luta entre telhados do porto, dá a primeira pancada sempre fora do campo de vista.
 **Custo e limite:** Exige apoio firme acima da cintura; cabine baixa, praça aberta ou lona ensopada de óleo roubam o impulso e derrubam o saltador sem jeito. Repetir o truque sem descansar queima os joelhos e entrega a rota óbvia pro vigia atento.
 **Contramedida:** Cobrir o ângulo de cima com lança armada ou esticar corda seca entre mastros quebra o movimento bem no meio do voo. Ficar de costas para antepara lisa também impede a queda surpresa pela retaguarda.
@@ -193,7 +193,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-22 — Bomba Seca de Fumaça
-`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Lâminas Curvas e Névoa Kushan · estágio: 2 · rank: C · coleção: FERRO_TECNICAS`
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Sabres Tortos de Areia · estágio: 2 · rank: C · coleção: FERRO_TECNICAS`
 **Efeito:** Quebrando uma cápsula leve de cerâmica contra a tábua, o espião ergue na mesma batida uma nuvem cinzenta fechada que engole becos estreitos, passagens de cais ou a entrada de uma escotilha. A cortina corta a visão imediata por poucos fôlegos, permitindo recolher um aliado ferido, trocar de convés ou preparar uma saída silenciosa sob cerco. Não fere ninguém de frente, mas vira a vantagem sempre para quem decorou cada degrau antes da névoa subir.
 **Custo e limite:** Brisa forte de mar aberto ou chuvarada constante varre a fumaça depressa demais e deixa o usuário exposto no meio do recuo. Quebrar a bolsa perto demais do próprio rosto arde os olhos e atrapalha quem soltou o pó.
 **Contramedida:** Segurar posição firme de escudo baixo e esperar o vento abrir a cortina evita cair cego numa emboscada montada. Cobrir o nariz com pano molhado e ouvir o passo na madeira ajuda a ler quem tentou escorregar pela borda.
@@ -202,7 +202,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-23 — Giro de Lâminas Curvas
-`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Lâminas Curvas e Névoa Kushan · estágio: 3 · rank: A · coleção: FERRO_TECNICAS`
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Sabres Tortos de Areia · estágio: 3 · rank: A · coleção: FERRO_TECNICAS`
 **Efeito:** Com dois aços finos e curvados girando em compasso fechado, o guerreiro desvia estocadas frontais com a borda traseira enquanto risca pescoço, pulso e flanco no mesmo embalo. O ritmo contínuo confunde espadachins acostumados a golpes retos, desmontando até duplas bem treinadas que atacam juntas em cima da prancha. Em disputa apertada de convés, transforma defesa em contra-ataque fulminante antes que o rival recupere a guarda.
 **Custo e limite:** Lâminas leves sofrem para atravessar couraças grossas de ferro batido e podem trincar se apararem machado colossal de frente. O movimento cobra pulsos livres e espaço lateral; agarrão fechado ou queda sobre destroços interrompe o giro inteiro.
 **Contramedida:** Encarar a dança com golpe pesado vindo fora da linha, escudada dura ou empurrão de lança longa quebra o compasso das curvas. Atirar areia nos olhos ou travar um dos cabos com gancho tira metade da força do atacante.
@@ -211,7 +211,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Fonte:** berserk.fandom.com/wiki/Berserk
 
 ## FER-TEC-24 — Emaranhado de Névoa Negra
-`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Lâminas Curvas e Névoa Kushan · estágio: 5 · rank: SS · coleção: FERRO_TECNICAS`
+`sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · escola: Sabres Tortos de Areia · estágio: 5 · rank: SS · coleção: FERRO_TECNICAS`
 **Efeito:** Um pelotão inteiro sincroniza cápsulas de fumo escuro e sinais mudos para fechar um porto grande, trecho de enseada ou convés de galeão sob penumbra espessa que não cede nem com tocha comum. Dentro da nuvem fechada, cada guerreiro opera em silêncio absoluto para separar capitães, cortar adriças e eliminar sentinelas um por vez antes que o bando inimigo se ache no breu. Quando executado no pico de uma batalha naval, desmonta tripulações superiores inteiras pelo medo de atacar o próprio companheiro.
 **Custo e limite:** A armadilha desmorona se um único aliado gritar, errar o compasso ou tropeçar em cabo solto, entregando a posição de todos ao mesmo tempo. Preparar tanta mistura seca consome estoque raro e exige noites inteiras de treino conjunto para não ferir a própria linha.
 **Contramedida:** Acender fogueiras altas em fila ou quebrar barris de óleo em chama ao redor do perímetro expulsa o breu e devolve silhuetas claras aos defensores. Manter as costas encostadas em roda fechada de lanças também impede que o adversário isole um alvo de cada vez.

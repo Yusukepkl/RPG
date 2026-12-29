@@ -1,0 +1,265 @@
+{
+  "lote": 63,
+  "nomes": {
+    "RUN-CRT-inferna": {
+      "nome": "Zélia Maçarico",
+      "trocar": [],
+      "antigo": "Inferna"
+    },
+    "RUN-CRT-pai-furia": {
+      "nome": "Seu Gervásio Quebra-Corda",
+      "trocar": [],
+      "antigo": "Pai Fúria"
+    },
+    "RUN-CRT-nukkle": {
+      "nome": "Beto Rolha",
+      "trocar": [],
+      "antigo": "Nukkle"
+    },
+    "RUN-CRT-bastiao-de-servos": {
+      "nome": "Quatro Tábuas da Baía Cinzenta",
+      "trocar": [],
+      "antigo": "Bastião de Servos"
+    },
+    "RUN-CRT-ferreira-inovadora": {
+      "nome": "Tilda Bigorna-Rasa",
+      "trocar": [],
+      "antigo": "Ferreira Inovadora"
+    },
+    "RUN-CRT-contadora-cuidadosa": {
+      "nome": "Dona Sumire do Talão",
+      "trocar": [],
+      "antigo": "Contadora Cuidadosa"
+    },
+    "RUN-CRT-seguranca-temporario": {
+      "nome": "Miro da Soleira",
+      "trocar": [],
+      "antigo": "Segurança Temporário"
+    },
+    "RUN-CRT-profissional-da-arena": {
+      "nome": "Lauro do Gongo",
+      "trocar": [],
+      "antigo": "Profissional da Arena"
+    },
+    "RUN-CRT-mestre-bingwen-o-analista": {
+      "nome": "Mestre Teodoro, o Prumo",
+      "trocar": [
+        "Mestre Bingwen"
+      ],
+      "antigo": "Mestre Bingwen, o Analista"
+    },
+    "RUN-CRT-mixologista-cativante": {
+      "nome": "Nando Casca-de-Cidra",
+      "trocar": [],
+      "antigo": "Mixologista Cativante"
+    },
+    "RUN-CRT-veterano": {
+      "nome": "Belchior da Atadura",
+      "trocar": [],
+      "antigo": "Veterano"
+    },
+    "RUN-CRT-filhote-cosmico": {
+      "nome": "Lume-de-Crista",
+      "trocar": [],
+      "antigo": "Filhote Cósmico"
+    },
+    "RUN-CRT-estudioso-imolado": {
+      "nome": "Anísio Dedo-de-Cinza",
+      "trocar": [],
+      "antigo": "Estudioso Imolado"
+    },
+    "RUN-CRT-demolidora-destemida": {
+      "nome": "Marta Estopim-Curto",
+      "trocar": [],
+      "antigo": "Demolidora Destemida"
+    },
+    "RUN-CRT-artifice-astuta": {
+      "nome": "Olívia Cano-Fosco",
+      "trocar": [],
+      "antigo": "Artífice Astuta"
+    },
+    "RUN-CRT-capita-indari": {
+      "nome": "Capitã Valéria Ferrão",
+      "trocar": [
+        "capitã Indari"
+      ],
+      "antigo": "Capitã Indari"
+    },
+    "RUN-CRT-cavalheiro-cortes": {
+      "nome": "Heitor Lenço-de-Seda",
+      "trocar": [],
+      "antigo": "Cavalheiro Cortês"
+    },
+    "RUN-CRT-elegancia-afiada": {
+      "nome": "Clarissa Gola-Limpa",
+      "trocar": [],
+      "antigo": "Elegância Afiada"
+    },
+    "RUN-CRT-a-dama-saqueadora": {
+      "nome": "Isabela Meia-Carga",
+      "trocar": [],
+      "antigo": "A Dama Saqueadora"
+    },
+    "RUN-CRT-relologi-aprimorado": {
+      "nome": "Araponga de Latão",
+      "trocar": [],
+      "antigo": "Relologi Aprimorado"
+    },
+    "RUN-CRT-comerciante-de-bombas-de-clarao": {
+      "nome": "Simeão Pólvora-Branca",
+      "trocar": [],
+      "antigo": "Comerciante de Bombas de Clarão"
+    },
+    "RUN-CRT-guardiao-do-segredo": {
+      "nome": "Jaber da Tranca",
+      "trocar": [],
+      "antigo": "Guardião do Segredo"
+    },
+    "RUN-CRT-general-das-areias-caidas": {
+      "nome": "Comandante Faris da Cisterna",
+      "trocar": [],
+      "antigo": "General das Areias Caídas"
+    },
+    "RUN-CRT-senhor-catatreco": {
+      "nome": "Tio Prego-Torto",
+      "trocar": [],
+      "antigo": "Senhor Catatreco"
+    },
+    "RUN-CRT-grinzo-o-principe-dragao": {
+      "nome": "Dom Gaspar da Espuma",
+      "trocar": [],
+      "antigo": "Grinzo, o Príncipe Dragão"
+    },
+    "RUN-CRT-cacador-do-conves": {
+      "nome": "Clemente Fisga-Torta",
+      "trocar": [],
+      "antigo": "Caçador do Convés"
+    },
+    "RUN-CRT-cacador-de-magos-novato": {
+      "nome": "Elias Tinteiro-Fresco",
+      "trocar": [],
+      "antigo": "Caçador de Magos Novato"
+    },
+    "RUN-CRT-sargento-fiscalizador": {
+      "nome": "Sargento Damião Trava-Baú",
+      "trocar": [],
+      "antigo": "Sargento Fiscalizador"
+    },
+    "RUN-CRT-balen-o-benevolente": {
+      "nome": "Seu Juvenal Porta-Aberta",
+      "trocar": [
+        "Balen"
+      ],
+      "antigo": "Balen, o Benevolente"
+    },
+    "RUN-CRT-ingvar-a-jovem": {
+      "nome": "Signe Pé-de-Geada",
+      "trocar": [],
+      "antigo": "Ingvar, a Jovem"
+    },
+    "RUN-CRT-oraculo-que-tudo-ve": {
+      "nome": "Dona Fumiko da Lagoa",
+      "trocar": [],
+      "antigo": "Oráculo Que Tudo Vê"
+    },
+    "RUN-CRT-airis": {
+      "nome": "Keiko Folha-Mansa",
+      "trocar": [],
+      "antigo": "Airis"
+    },
+    "RUN-CRT-amantes-desafortunados": {
+      "nome": "Paco e Serena da Encosta",
+      "trocar": [],
+      "antigo": "Amantes Desafortunados"
+    },
+    "RUN-CRT-capitao-kalrix": {
+      "nome": "Capitão Otávio Lastro-Seco",
+      "trocar": [],
+      "antigo": "Capitão Kalrix"
+    },
+    "RUN-CRT-lagartuagem-quimtec": {
+      "nome": "Calango-de-Caldeira",
+      "trocar": [],
+      "antigo": "Lagartuagem Quimtec"
+    },
+    "RUN-CRT-furtivista-de-dirigivel": {
+      "nome": "Fábio Cabo-Solto",
+      "trocar": [],
+      "antigo": "Furtivista de Dirigível"
+    },
+    "RUN-CRT-magnata-magnanimo": {
+      "nome": "Hafiz da Tâmara Fria",
+      "trocar": [],
+      "antigo": "Magnata Magnânimo"
+    },
+    "RUN-CRT-vingador-vastayes": {
+      "nome": "Ramiro Orelha-Partida",
+      "trocar": [],
+      "antigo": "Vingador Vastayês"
+    },
+    "RUN-CRT-soldado-adaptavel": {
+      "nome": "Naim da Duna",
+      "trocar": [],
+      "antigo": "Soldado Adaptável"
+    },
+    "RUN-CRT-porcourico": {
+      "nome": "Tatu-de-Espeto",
+      "trocar": [],
+      "antigo": "Porcouriço"
+    },
+    "RUN-CRT-parofante-grandioso": {
+      "nome": "Tromba-de-Chumbo",
+      "trocar": [],
+      "antigo": "Parofante Grandioso"
+    },
+    "RUN-CRT-espectreva-proliferante": {
+      "nome": "Bando-de-Fuligem",
+      "trocar": [],
+      "antigo": "Espectreva Proliferante"
+    },
+    "RUN-CRT-skip-o-rei-do-recife": {
+      "nome": "Sapo-Boi do Pedágio",
+      "trocar": [],
+      "antigo": "Skip, o \"Rei do Recife\""
+    },
+    "RUN-CRT-pioneira-dos-portais": {
+      "nome": "Bila Corda-Firme",
+      "trocar": [],
+      "antigo": "Pioneira dos Portais"
+    },
+    "RUN-CRT-timoneiro-experiente": {
+      "nome": "Seu Álvaro Meia-Água",
+      "trocar": [],
+      "antigo": "Timoneiro Experiente"
+    },
+    "RUN-CRT-o-dancarino-das-mares": {
+      "nome": "Vítor Pé-de-Balanço",
+      "trocar": [
+        "Dançarino das Marés"
+      ],
+      "antigo": "O Dançarino das Marés"
+    },
+    "RUN-CRT-vikrash-o-exuberante": {
+      "nome": "Lázaro Botão-de-Ouro",
+      "trocar": [
+        "Vikrash"
+      ],
+      "antigo": "Vikrash, o Exuberante"
+    },
+    "RUN-CRT-mestre-vigia": {
+      "nome": "Sebastião da Gávea",
+      "trocar": [],
+      "antigo": "Mestre Vigia"
+    },
+    "RUN-CRT-devoto-do-desafio": {
+      "nome": "Tonho Braço-de-Ferro",
+      "trocar": [],
+      "antigo": "Devoto do Desafio"
+    },
+    "RUN-CRT-polvaventureiro": {
+      "nome": "Choco de Sete-Nós",
+      "trocar": [],
+      "antigo": "Polvaventureiro"
+    }
+  }
+}

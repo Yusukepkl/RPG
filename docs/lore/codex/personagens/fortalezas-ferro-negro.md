@@ -300,7 +300,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Ilha de Skellig (Clareira Clara)
 **Facção:** Sitiantes da Clareira Branda
-**Via e sistema:** Bruxaria Serena da Floresta (ferro_negro)
+**Via e sistema:** Reza de Giz e Raiz (ferro_negro)
 **Voz:** Educada, séria e com vocabulário maior que o tamanho; perde a postura e gagueja quando recebe elogio sincero.
 **Gesto:** Empurra os óculos de aro fino, fecha o caderno encadernado em lona e limpa a manga de cinza.
 **Objetivo:** Honrar o ensino da mestra acalmando ressaca ruim e mantendo o grupo inteiro longe de febre e surto.
@@ -313,7 +313,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Ilha de Skellig (Clareira Clara)
 **Facção:** Sitiantes da Clareira Branda
-**Via e sistema:** Bruxaria Serena da Floresta (ferro_negro)
+**Via e sistema:** Reza de Giz e Raiz (ferro_negro)
 **Voz:** Língua rápida e humor leve de batedor de cozinha; corta qualquer silêncio azedo no acampamento antes que vire briga.
 **Gesto:** Pousa na borda da caneca de lata batendo as asas transparentes devagar e sacode pó de pinha no ar.
 **Objetivo:** Manter os companheiros de viagem inteiros e rindo nem que o porto só tenha chuva e sopa fria.
@@ -391,7 +391,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cais dos Apóstolos (Fronteira)
 **Facção:** Gente do Leme Dobrado
-**Via e sistema:** Lâminas Curvas e Névoa Kushan (ferro_negro)
+**Via e sistema:** Sabres Tortos de Areia (ferro_negro)
 **Voz:** Seca, orgulhosa e econômica; respeita adversário de mão limpa e ignora falastrão de doca.
 **Gesto:** Aperta a tira de pano no pulso esquerdo enquanto pesa o cabo de uma faca curva sem levantar o queixo.
 **Objetivo:** Segurar a autonomia do próprio clã longe de patrões que tratam gente como munição barata.
@@ -404,7 +404,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cais dos Apóstolos (Fronteira)
 **Facção:** Gente do Leme Dobrado
-**Via e sistema:** Lâminas Curvas e Névoa Kushan (ferro_negro)
+**Via e sistema:** Sabres Tortos de Areia (ferro_negro)
 **Voz:** Rouca, calma e cortante; fala como dono do porto que deixa o vento trabalhar antes de levantar a mão.
 **Gesto:** Bate o anel pesado de ferro na lateral da cadeira e aguarda o silêncio dos oficiais.
 **Objetivo:** Submeter os portos do oeste e quebrar o braço da Santa Sé nas rotas de sal e pólvora.
@@ -417,7 +417,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Fortaleza do Falcão de Gelo
 **Facção:** Regimento do Passo Frio
-**Via e sistema:** Aço Pesado de Campo (ferro_negro)
+**Via e sistema:** Chapa de Viga de Campo (ferro_negro)
 **Voz:** Roncada, direita e educada no combate; prefere pancada de frente e despreza armadilha de beco.
 **Gesto:** Crava a ponta da clava de ferro na pedra do pátio e espera o adversário endireitar a postura.
 **Objetivo:** Segurar a muralha da nova fortaleza sem perder o código duro de duelo limpo.
@@ -456,7 +456,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cais dos Apóstolos (Fronteira)
 **Facção:** Regimento do Passo Frio
-**Via e sistema:** Lâminas Curvas e Névoa Kushan (ferro_negro)
+**Via e sistema:** Sabres Tortos de Areia (ferro_negro)
 **Voz:** Sussurro leve e debochado saindo debaixo da gola alta; fala de derrota dos outros como se lesse fofoca de porto.
 **Gesto:** Dobra os punhos dentro das mangas largas e inclina a cabeça devagar escutando atrás da parede.
 **Objetivo:** Acompanhar de perto a queda de gente vaidosa sem prometer fidelidade eterna a bandeira alguma.
@@ -469,7 +469,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cidadela da Mão Escura
 **Facção:** Sem bando
-**Via e sistema:** Bruxaria Serena da Floresta (ferro_negro)
+**Via e sistema:** Reza de Giz e Raiz (ferro_negro)
 **Voz:** Arrastada, fria e zombeteira; olha capitão desesperado como quem assiste aposta ruim de taberna.
 **Gesto:** Gira um anel de ferro preto no dedo médio e apoia o cotovelo na coluna lascada.
 **Objetivo:** Observar os atritos humanos na beira do Portal sem sujar a bainha na briga alheia.
@@ -482,7 +482,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Abismo da Convicção
 **Facção:** Sem bando
-**Via e sistema:** Aço Pesado de Campo (ferro_negro)
+**Via e sistema:** Chapa de Viga de Campo (ferro_negro)
 **Voz:** Gargalhada rouca e provocação barata; crueldade sem plano que põe até companheiro em alerta.
 **Gesto:** Bate o nó dos dedos numa corrente curta enrolada no antebraço e cospe perto do portão.
 **Objetivo:** Empurrar toda regra pro chão e viver só de força bruta enquanto o corpo aguentar.
@@ -495,7 +495,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Ilha de Skellig (Clareira Clara)
 **Facção:** Sitiantes da Clareira Branda
-**Via e sistema:** Bruxaria Serena da Floresta (ferro_negro)
+**Via e sistema:** Reza de Giz e Raiz (ferro_negro)
 **Voz:** Calma, doce e certeira de avó parteira; enxerga medo por baixo de bravata e não desperdiça bronca.
 **Gesto:** Tira uma folha seca do ombro da aprendiz e serve chá amargo numa tigela rachada.
 **Objetivo:** Passar adiante cada receita e cuidado da floresta antes que o inverno dela feche de vez.
@@ -648,7 +648,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Baía das Espadas Enterradas
 **Facção:** Companhia Negra do Mar
-**Via e sistema:** Aço Pesado de Campo (ferro_negro)
+**Via e sistema:** Chapa de Viga de Campo (ferro_negro)
 **Voz:** Espanta ladrões de sucata longe do memorial sem erguer voz nem arma à toa.
 **Aparência:** Homem alto de pele retinta, cabelo raspado, cicatriz discreta na testa, capa cinzenta gasta sobre couraça simples diante de encosta fria cheia de espadas fincadas.
 **Fonte:** adaptacao/fortalezas-ferro-negro
@@ -718,7 +718,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Ilha de Skellig (Clareira Clara)
 **Facção:** Sitiantes da Clareira Branda
-**Via e sistema:** Bruxaria Serena da Floresta (ferro_negro)
+**Via e sistema:** Reza de Giz e Raiz (ferro_negro)
 **Voz:** Varre folhas limpas no círculo e estuda ervas em silêncio paciente.
 **Aparência:** Jovem de pele morena clara, cabelos escuros lisos sob chapéu largo cinza, túnica verde suave bem fechada e caderno fino junto a árvore enorme.
 **Fonte:** adaptacao/fortalezas-ferro-negro
@@ -748,7 +748,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cais dos Apóstolos (Fronteira)
 **Facção:** Gente do Leme Dobrado
-**Via e sistema:** Lâminas Curvas e Névoa Kushan (ferro_negro)
+**Via e sistema:** Sabres Tortos de Areia (ferro_negro)
 **Voz:** Escuta passos na pedra molhada sem precisar levantar a lanterna.
 **Aparência:** Homem ágil de pele morena escura, turbante cinza enrolado firme, manto escuro amplo de viagem e cabo curvo aparecendo na cintura sob neblina.
 **Fonte:** adaptacao/fortalezas-ferro-negro
@@ -778,7 +778,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Eclipse do Lago Rubro
 **Facção:** Companhia Negra do Mar
-**Via e sistema:** Aço Pesado de Campo (ferro_negro)
+**Via e sistema:** Chapa de Viga de Campo (ferro_negro)
 **Voz:** Mantém calma muda e luz baixa quando o vento morre sobre o lago parado.
 **Aparência:** Homem experiente de pele curtida, barba branca rala, casaco impermeável preto fechado até o queixo e mão firme na bússola antiga sob névoa baixa.
 **Fonte:** adaptacao/fortalezas-ferro-negro

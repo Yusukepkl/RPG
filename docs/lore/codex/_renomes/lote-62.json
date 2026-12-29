@@ -1,0 +1,263 @@
+{
+  "lote": 62,
+  "nomes": {
+    "RUN-CRT-ferreira-aprendiz": {
+      "nome": "Nádia do Fole Curto",
+      "trocar": [],
+      "antigo": "Ferreira Aprendiz"
+    },
+    "RUN-CRT-reparador-sangue-da-fornalha": {
+      "nome": "Raimundo Rebiteiro",
+      "trocar": [],
+      "antigo": "Reparador Sangue da Fornalha"
+    },
+    "RUN-CRT-ferreiro-perito": {
+      "nome": "Oswaldo Bigorna Seca",
+      "trocar": [],
+      "antigo": "Ferreiro Perito"
+    },
+    "RUN-CRT-artesa-aprimorada": {
+      "nome": "Sílvia Cunha de Gelo",
+      "trocar": [],
+      "antigo": "Artesã Aprimorada"
+    },
+    "RUN-CRT-cultista-do-vale-de-gelo": {
+      "nome": "Clodoaldo Cava-Fenda",
+      "trocar": [],
+      "antigo": "Cultista do Vale de Gelo"
+    },
+    "RUN-CRT-colosso-forjado": {
+      "nome": "Paredão de Brasa",
+      "trocar": [],
+      "antigo": "Colosso Forjado"
+    },
+    "RUN-CRT-lesmamute-felpudo": {
+      "nome": "Pachorra Felpuda",
+      "trocar": [],
+      "antigo": "Lesmamute Felpudo"
+    },
+    "RUN-CRT-vigia-das-tribos": {
+      "nome": "Jovino da Buzina Alta",
+      "trocar": [],
+      "antigo": "Vigia das Tribos"
+    },
+    "RUN-CRT-discipula-de-doran": {
+      "nome": "Harumi de Cinzel Fino",
+      "trocar": [],
+      "antigo": "Discípula de Doran"
+    },
+    "RUN-CRT-jun-a-prodigio": {
+      "nome": "Soraia Quebra-Bambu",
+      "trocar": [],
+      "antigo": "Jun, a Prodígio"
+    },
+    "RUN-CRT-discipulo-vastayes": {
+      "nome": "Toshio das Copas",
+      "trocar": [],
+      "antigo": "Discípulo Vastayês"
+    },
+    "RUN-CRT-a-testemunha": {
+      "nome": "Fumiko da Lanterna Baixa",
+      "trocar": [],
+      "antigo": "A Testemunha"
+    },
+    "RUN-CRT-evocadora-de-dragoes": {
+      "nome": "Keiko Tambor de Chuva",
+      "trocar": [],
+      "antigo": "Evocadora de Dragões"
+    },
+    "RUN-CRT-fanatico-da-lamina-sombria": {
+      "nome": "Kenjiro Fio Quebrado",
+      "trocar": [],
+      "antigo": "Fanático da Lâmina Sombria"
+    },
+    "RUN-CRT-o-espirito-do-wuju": {
+      "nome": "Vulto do Pátio Raso",
+      "trocar": [],
+      "antigo": "O Espírito do Wuju"
+    },
+    "RUN-CRT-caudalonga-navori": {
+      "nome": "Gato-Espanador do Pomar",
+      "trocar": [],
+      "antigo": "Caudalonga Navori"
+    },
+    "RUN-CRT-melodia-celeste": {
+      "nome": "Garça de Dois Sinos",
+      "trocar": [],
+      "antigo": "Melodia Celeste"
+    },
+    "RUN-CRT-pastor-errante": {
+      "nome": "Cosme das Cabras",
+      "trocar": [],
+      "antigo": "Pastor Errante"
+    },
+    "RUN-CRT-mensageiro-alado": {
+      "nome": "Carteiro das Nuvens Altas",
+      "trocar": [],
+      "antigo": "Mensageiro Alado"
+    },
+    "RUN-CRT-clerigo-divino": {
+      "nome": "Frei Damião da Tala",
+      "trocar": [],
+      "antigo": "Clérigo Divino"
+    },
+    "RUN-CRT-guardiao-da-lei": {
+      "nome": "Juiz Severino da Cerca",
+      "trocar": [],
+      "antigo": "Guardião da Lei"
+    },
+    "RUN-CRT-mihira-o-aspecto-da-justica": {
+      "nome": "Celestina da Balança Fria",
+      "trocar": [
+        "Mihira"
+      ],
+      "antigo": "Mihira, o Aspecto da Justiça"
+    },
+    "RUN-CRT-cultista-lunari": {
+      "nome": "Lázaro da Gruta Úmida",
+      "trocar": [],
+      "antigo": "Cultista Lunari"
+    },
+    "RUN-CRT-xolaani-a-tecela-de-sangue": {
+      "nome": "Marisela Teia de Sutura",
+      "trocar": [
+        "Xolaani"
+      ],
+      "antigo": "Xolaani, a Tecelã de Sangue"
+    },
+    "RUN-CRT-artesa-generosa": {
+      "nome": "Cida Ponto Duplo",
+      "trocar": [],
+      "antigo": "Artesã Generosa"
+    },
+    "RUN-CRT-desertor-noxiano": {
+      "nome": "Célio Sem Brasão",
+      "trocar": [],
+      "antigo": "Desertor Noxiano"
+    },
+    "RUN-CRT-pescadora-ioniana": {
+      "nome": "Margarida do Remo Estreito",
+      "trocar": [],
+      "antigo": "Pescadora Ioniana"
+    },
+    "RUN-CRT-escudeiro-runico": {
+      "nome": "Juca das Placas",
+      "trocar": [],
+      "antigo": "Escudeiro Rúnico"
+    },
+    "RUN-CRT-cultista-ambicioso": {
+      "nome": "Américo Caldeira Suja",
+      "trocar": [],
+      "antigo": "Cultista Ambicioso"
+    },
+    "RUN-CRT-acusticista": {
+      "nome": "Beto das Cornetas",
+      "trocar": [],
+      "antigo": "Acusticista"
+    },
+    "RUN-CRT-presidente-do-fa-clube": {
+      "nome": "Júlia dos Broches",
+      "trocar": [],
+      "antigo": "Presidente do Fã-clube"
+    },
+    "RUN-CRT-seguranca-zaunita": {
+      "nome": "Tonhão da Porta Baixa",
+      "trocar": [],
+      "antigo": "Segurança Zaunita"
+    },
+    "RUN-CRT-bolota-o-hextecnico": {
+      "nome": "Tiquinho Chave de Boca",
+      "trocar": [],
+      "antigo": "Bolota, o Hextécnico"
+    },
+    "RUN-CRT-a-diva-de-zaun": {
+      "nome": "Iracema Voz de Latão",
+      "trocar": [
+        "Diva de Zaun"
+      ],
+      "antigo": "A Diva de Zaun"
+    },
+    "RUN-CRT-baccai-esquecido": {
+      "nome": "Despertado da Laje Quebrada",
+      "trocar": [],
+      "antigo": "Baccai Esquecido"
+    },
+    "RUN-CRT-pastora-de-pedregursos": {
+      "nome": "Tereza Urso de Casco",
+      "trocar": [],
+      "antigo": "Pastora de Pedregursos"
+    },
+    "RUN-CRT-sacerdotisa-da-luz-do-deserto": {
+      "nome": "Naiara do Jarro Frio",
+      "trocar": [],
+      "antigo": "Sacerdotisa da Luz do Deserto"
+    },
+    "RUN-CRT-fireth-a-ceifadora-das-areias": {
+      "nome": "Salomé Foice de Recife",
+      "trocar": [],
+      "antigo": "Fireth, a Ceifadora das Areias"
+    },
+    "RUN-CRT-guardia-da-caixa": {
+      "nome": "Eulália do Cofre Lacrado",
+      "trocar": [],
+      "antigo": "Guardiã da Caixa"
+    },
+    "RUN-CRT-prodigio-redimido": {
+      "nome": "Caio Lanterna Firme",
+      "trocar": [],
+      "antigo": "Prodígio Redimido"
+    },
+    "RUN-CRT-vigilante-do-vale-enluarado": {
+      "nome": "Ismael do Sal Grosso",
+      "trocar": [],
+      "antigo": "Vigilante do Vale Enluarado"
+    },
+    "RUN-CRT-cavaleiro-imortal": {
+      "nome": "Alferes Placa Gasta",
+      "trocar": [],
+      "antigo": "Cavaleiro Imortal"
+    },
+    "RUN-CRT-vigilante-determinado": {
+      "nome": "Baltazar do Farol Rachado",
+      "trocar": [],
+      "antigo": "Vigilante Determinado"
+    },
+    "RUN-CRT-produtor-perfido": {
+      "nome": "Gerson Desconta-Taxa",
+      "trocar": [],
+      "antigo": "Produtor Pérfido"
+    },
+    "RUN-CRT-trombadinha": {
+      "nome": "Chico Dedo Leve",
+      "trocar": [],
+      "antigo": "Trombadinha"
+    },
+    "RUN-CRT-a-corte-do-rei": {
+      "nome": "Roda da Mesa Viciada",
+      "trocar": [],
+      "antigo": "A Corte do Rei"
+    },
+    "RUN-CRT-anjinho": {
+      "nome": "Meiguice do Porão",
+      "trocar": [],
+      "antigo": "Anjinho"
+    },
+    "RUN-CRT-pablo-cinco-socos": {
+      "nome": "Aristeu Conta-Golpe",
+      "trocar": [
+        "Pablo"
+      ],
+      "antigo": "Pablo Cinco-Socos"
+    },
+    "RUN-CRT-babs-delirante": {
+      "nome": "Neide do Bilhete",
+      "trocar": [],
+      "antigo": "Babs Delirante"
+    },
+    "RUN-CRT-corsaria-ousada": {
+      "nome": "Valéria Solta-Amarra",
+      "trocar": [],
+      "antigo": "Corsária Ousada"
+    }
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "lote": 61,
+  "nomes": {
+    "RUN-CRT-paparo-o-grande": {
+      "nome": "Bento Farnelo, o do Tacho",
+      "trocar": [
+        "Paparo"
+      ],
+      "antigo": "Paparo, o Grande"
+    },
+    "RUN-CRT-idolo-vigilante": {
+      "nome": "Carranca do Vigia",
+      "trocar": [],
+      "antigo": "Ídolo Vigilante"
+    },
+    "RUN-CRT-lider-buhru": {
+      "nome": "Jandira das Sete Escadas",
+      "trocar": [],
+      "antigo": "Líder Buhru"
+    },
+    "RUN-CRT-nagacaburos": {
+      "nome": "Mão-de-Fundo, a Serpente Viva",
+      "trocar": [],
+      "antigo": "Nagacáburos"
+    },
+    "RUN-CRT-vigia-buhru": {
+      "nome": "Guardião de Cesto e Sal",
+      "trocar": [],
+      "antigo": "Vigia Buhru"
+    },
+    "RUN-CRT-steem": {
+      "nome": "Nilo Seda-Molhada",
+      "trocar": [],
+      "antigo": "Steem"
+    },
+    "RUN-CRT-a-voz-do-mar": {
+      "nome": "Escutadeira dos Baixios",
+      "trocar": [],
+      "antigo": "A Voz do Mar"
+    },
+    "RUN-CRT-rato-do-cais": {
+      "nome": "Pingo da Bóia",
+      "trocar": [],
+      "antigo": "Rato do Cais"
+    },
+    "RUN-CRT-lorde-eldred-lider-dos-cacadores-de-magos": {
+      "nome": "Intendente Breno Valadares",
+      "trocar": [
+        "Lorde Eldred",
+        "Eldred"
+      ],
+      "antigo": "Lorde Eldred, Líder dos Caçadores de Magos"
+    },
+    "RUN-CRT-revna-a-guardia-mitologica": {
+      "nome": "Ingra das Talhas de Pinho",
+      "trocar": [
+        "Revna"
+      ],
+      "antigo": "Revna, a Guardiã Mitológica"
+    },
+    "RUN-CRT-a-contrarregra": {
+      "nome": "Encarregada da Ribalta",
+      "trocar": [],
+      "antigo": "A Contrarregra"
+    },
+    "RUN-CRT-a-criadora": {
+      "nome": "A Bonequeira do Verniz",
+      "trocar": [],
+      "antigo": "A Criadora"
+    },
+    "RUN-CRT-estudante-kinkou": {
+      "nome": "Novata da Esteira",
+      "trocar": [],
+      "antigo": "Estudante Kinkou"
+    },
+    "RUN-CRT-esmus-sopro-do-mundo": {
+      "nome": "Soprador dos Altos",
+      "trocar": [
+        "Esmus"
+      ],
+      "antigo": "Esmus, Sopro do Mundo"
+    },
+    "RUN-CRT-a-luz-sinuosa": {
+      "nome": "Gamo da Neblina Clara",
+      "trocar": [],
+      "antigo": "A Luz Sinuosa"
+    },
+    "RUN-CRT-estrelacornio-solari": {
+      "nome": "Potro do Braseiro",
+      "trocar": [],
+      "antigo": "Estrelacórnio Solari"
+    },
+    "RUN-CRT-a-monitora": {
+      "nome": "A Bedel da Campainha",
+      "trocar": [],
+      "antigo": "A Monitora"
+    },
+    "RUN-CRT-cinzento-em-cativeiro": {
+      "nome": "Pelame da Barra",
+      "trocar": [],
+      "antigo": "Cinzento em Cativeiro"
+    },
+    "RUN-CRT-estudante-manalma": {
+      "nome": "Calouro do Pavio",
+      "trocar": [],
+      "antigo": "Estudante Manalma"
+    },
+    "RUN-CRT-lorde-jubalarga": {
+      "nome": "Dom Ramiro do Espeto",
+      "trocar": [
+        "Lorde Jubalarga",
+        "Jubalarga"
+      ],
+      "antigo": "Lorde Jubalarga"
+    },
+    "RUN-CRT-desertor-da-legiao": {
+      "nome": "Fugitivo da Bota Furada",
+      "trocar": [],
+      "antigo": "Desertor da Legião"
+    },
+    "RUN-CRT-solidao": {
+      "nome": "Assombro do Parapeito",
+      "trocar": [],
+      "antigo": "Solidão"
+    },
+    "RUN-CRT-imperfeccionista-maligna": {
+      "nome": "Mestre da Gambiarra",
+      "trocar": [],
+      "antigo": "Imperfeccionista Maligna"
+    },
+    "RUN-CRT-voidling": {
+      "nome": "Mordedor de Brecha",
+      "trocar": [],
+      "antigo": "Voidling"
+    },
+    "RUN-CRT-ancia-belvethiana": {
+      "nome": "Casca-Polida",
+      "trocar": [],
+      "antigo": "Anciã Belvethiana"
+    },
+    "RUN-CRT-detonadora-do-vazio": {
+      "nome": "Estourador de Brecha",
+      "trocar": [],
+      "antigo": "Detonadora do Vazio"
+    },
+    "RUN-CRT-arauto-do-enxame": {
+      "nome": "Mariposa-do-Rastro",
+      "trocar": [],
+      "antigo": "Arauto do Enxame"
+    },
+    "RUN-CRT-dominacao": {
+      "nome": "Ajoelhador de Duna",
+      "trocar": [],
+      "antigo": "Dominação"
+    },
+    "RUN-CRT-definharra-baccai": {
+      "nome": "Zelador de Cisterna",
+      "trocar": [],
+      "antigo": "Definharra Baccai"
+    },
+    "RUN-CRT-eternas-dancarinas": {
+      "nome": "Dupla da Ciranda Fria",
+      "trocar": [],
+      "antigo": "Eternas Dançarinas"
+    },
+    "RUN-CRT-anfitriao-animado": {
+      "nome": "Porteiro do Brinde Seco",
+      "trocar": [],
+      "antigo": "Anfitrião Animado"
+    },
+    "RUN-CRT-vora": {
+      "nome": "Vanda do Cochicho",
+      "trocar": [],
+      "antigo": "Vora"
+    },
+    "RUN-CRT-sultur": {
+      "nome": "Custódio da Tranca",
+      "trocar": [],
+      "antigo": "Sultur"
+    },
+    "RUN-CRT-amante-espectral": {
+      "nome": "Espera da Sacada",
+      "trocar": [],
+      "antigo": "Amante Espectral"
+    },
+    "RUN-CRT-regente-das-nevoas": {
+      "nome": "Maestro das Cordas Rotas",
+      "trocar": [],
+      "antigo": "Regente das Névoas"
+    },
+    "RUN-CRT-mordomo-espectral": {
+      "nome": "Valete da Copa Fria",
+      "trocar": [],
+      "antigo": "Mordomo Espectral"
+    },
+    "RUN-CRT-cultista-florente": {
+      "nome": "Cuidadora dos Espinhos",
+      "trocar": [],
+      "antigo": "Cultista Florente"
+    },
+    "RUN-CRT-metamorfos-curiosos": {
+      "nome": "Imitadores da Clareira",
+      "trocar": [],
+      "antigo": "Metamorfos Curiosos"
+    },
+    "RUN-CRT-atiradora-de-bananas": {
+      "nome": "Jandaia da Fruta Verde",
+      "trocar": [],
+      "antigo": "Atiradora de Bananas"
+    },
+    "RUN-CRT-cultista-buhru": {
+      "nome": "Apóstata das Âncoras",
+      "trocar": [],
+      "antigo": "Cultista Buhru"
+    },
+    "RUN-CRT-naufrago-piltovense": {
+      "nome": "Ajustador Encalhado",
+      "trocar": [],
+      "antigo": "Náufrago Piltovense"
+    },
+    "RUN-CRT-marai-arteira": {
+      "nome": "Malandra das Bóias",
+      "trocar": [],
+      "antigo": "Marai Arteira"
+    },
+    "RUN-CRT-cozinheiro-de-combate": {
+      "nome": "Rancheiro da Marmita",
+      "trocar": [],
+      "antigo": "Cozinheiro de Combate"
+    },
+    "RUN-CRT-desertora-dos-cavaleiros-patrulheiros": {
+      "nome": "Exilada do Capote",
+      "trocar": [],
+      "antigo": "Desertora dos Cavaleiros-Patrulheiros"
+    },
+    "RUN-CRT-cacadora-viuva": {
+      "nome": "Vigia das Fazendas",
+      "trocar": [],
+      "antigo": "Caçadora Viúva"
+    },
+    "RUN-CRT-recruta-benevolente": {
+      "nome": "Pracinha do Cantil",
+      "trocar": [],
+      "antigo": "Recruta Benevolente"
+    },
+    "RUN-CRT-cavaleiro-patrulheiro-zeloso": {
+      "nome": "Rondeiro do Caderno",
+      "trocar": [],
+      "antigo": "Cavaleiro-Patrulheiro Zeloso"
+    },
+    "RUN-CRT-harpia-maldissangue": {
+      "nome": "Carcará do Desfiladeiro",
+      "trocar": [],
+      "antigo": "Harpia Maldissangue"
+    },
+    "RUN-CRT-elkin-inabalavel": {
+      "nome": "Firmino do Posto",
+      "trocar": [
+        "Elkin"
+      ],
+      "antigo": "Elkin Inabalável"
+    },
+    "RUN-CRT-texurso-seguranca": {
+      "nome": "Lombeiro da Ponte",
+      "trocar": [],
+      "antigo": "Texurso Segurança"
+    }
+  }
+}

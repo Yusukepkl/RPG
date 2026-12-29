@@ -173,11 +173,11 @@
 [mestre] **Lore confirmada:** Anomalia magnética perto de recifes com restos de maldição.
 <!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":16,"id":"mys-17","title":"O Barco que Volta da Névoa","sea":"Grand Line","eraRef":"era-03","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
-## mys-18 — A Lista Omissa de Akuma no Mi
+## mys-18 — Caderno do Nome Riscado Omissa de Akuma no Mi
 `mar: Novo Mundo · era: era-06 · coleção: MYSTERIES_SEED_18`
 **Rumor:** Alguns poderes nunca constam em nenhum livro oficial.
 [mestre] **Lore confirmada:** Explica frutas raríssimas que reaparecem fora dos leilões oficiais.
-<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":17,"id":"mys-18","title":"A Lista Omissa de Akuma no Mi","sea":"Novo Mundo","eraRef":"era-06","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
+<!-- dados: {"_col":"MYSTERIES_SEED_18","_ord":17,"id":"mys-18","title":"Caderno do Nome Riscado Omissa de Akuma no Mi","sea":"Novo Mundo","eraRef":"era-06","progress":0,"rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## PROP-01 — A Ilha-Portal da Fenda Rubra (GL-013) é apenas um vulcão instável sem
 `coleção: DB.propaganda`
