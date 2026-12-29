@@ -4,13 +4,14 @@
  *   node scripts/build-game-assets.mjs          grava public/css, public/fonts e public/vendor
  *   node scripts/build-game-assets.mjs --check  não grava; falha se algum arquivo estiver velho
  *
- * Rode sempre que uma tela ganhar uma classe nova do Tailwind. O Tailwind lê o texto dos
+ * Rode sempre que uma tela ganhar uma classe nova do Tailwind ou um ícone novo. O Tailwind lê o texto dos
  * arquivos: classe montada em pedaços (`bg-${cor}-500`) não é vista; escreva-a inteira.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
+import { build } from 'esbuild';
 import { GAME_TAILWIND_THEME } from './lib/game-tailwind-theme.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -57,6 +58,28 @@ async function buildTailwindCss() {
   return '/* Gerado por scripts/build-game-assets.mjs. Não edite à mão. */\n' + result.css;
 }
 
+/**
+ * Os ícones Lucide que as telas usam, com o mesmo `lucide.createIcons()` da biblioteca. A biblioteca inteira tem 1.700
+ * ícones e entrava na abertura do jogo. Vale o nome escrito inteiro: `data-lucide="nome"` ou `icon: 'nome'`.
+ * @returns {Promise<string>}
+ */
+async function buildIcons() {
+  const jsDir = path.join(ROOT, 'public/js');
+  const code = [path.join(ROOT, 'public/game.html'), ...fs.readdirSync(jsDir).filter(f => f.endsWith('.js') && !f.startsWith('00-')).map(f => path.join(jsDir, f))]
+    .map(f => fs.readFileSync(f, 'utf8')).join('\n');
+  const names = [...new Set([...code.matchAll(/data-lucide="([a-z0-9-]+)"|\bicon: *'([a-z0-9-]+)'/g)].map(m => m[1] || m[2]))].sort();
+  const varOf = (name) => name.replace(/(^|-)([a-z0-9])/g, (_, _dash, c) => c.toUpperCase());
+  const all = require('lucide').icons;
+  const missing = names.filter(n => !all[varOf(n)]);
+  if (missing.length) throw new Error('ícones que não existem no Lucide: ' + missing.join(', '));
+  const list = names.map(varOf).join(', ');
+  const out = await build({
+    stdin: { contents: `import { createIcons, ${list} } from 'lucide';\nconst icons = { ${list} };\nwindow.lucide = { icons, createIcons: (options) => createIcons({ icons, ...options }) };`, resolveDir: ROOT },
+    bundle: true, minify: true, format: 'iife', target: 'safari15', write: false, legalComments: 'none'
+  });
+  return '/* Gerado por scripts/build-game-assets.mjs: só os ícones Lucide que o jogo usa. Não edite à mão. */\n' + out.outputFiles[0].text;
+}
+
 /** @returns {Map<string, Buffer>} caminho dentro de public/ e conteúdo de cada arquivo */
 async function buildAssets() {
   const out = new Map();
@@ -87,8 +110,7 @@ async function buildAssets() {
   }
   const lucide = packageDir('lucide');
   licenses.push('## Ícones Lucide', '', fs.readFileSync(path.join(lucide, 'LICENSE'), 'utf8').trim(), '');
-  const icons = fs.readFileSync(path.join(lucide, 'dist/umd/lucide.min.js'), 'utf8').replace(/\n?\/\/# sourceMappingURL=.*\s*$/, '\n');
-  out.set('vendor/lucide.min.js', Buffer.from(icons));
+  out.set('vendor/lucide.min.js', Buffer.from(await buildIcons()));
   out.set('vendor/LICENCAS.md', Buffer.from(licenses.join('\n')));
   return out;
 }
