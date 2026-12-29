@@ -125,6 +125,131 @@
       "nome": "Sardinha-de-Tesoura",
       "trocar": [],
       "antigo": "Cardume de Afianhas"
+    },
+    "RUN-BST-peixe-jaula": {
+      "nome": "Arapuca-de-Espinha",
+      "trocar": [],
+      "antigo": "Peixe-jaula"
+    },
+    "RUN-BST-tubarilho": {
+      "nome": "Lixa-de-Trapiche",
+      "trocar": [],
+      "antigo": "Tubarilho"
+    },
+    "RUN-BST-kadregrin-o-destruido": {
+      "nome": "Chifre-Rachado da Serra",
+      "trocar": [],
+      "antigo": "Kadregrin, o Destruído"
+    },
+    "RUN-BST-poro-mitologico": {
+      "nome": "Velho-de-Lã-Alta",
+      "trocar": [],
+      "antigo": "Poro Mitológico"
+    },
+    "RUN-BST-abominavel-guardiao-das-neves": {
+      "nome": "Ombro-de-Geleira",
+      "trocar": [],
+      "antigo": "Abominável Guardião das Neves"
+    },
+    "RUN-BST-matriarca-das-glacipresas": {
+      "nome": "Alva-de-Cerco",
+      "trocar": [],
+      "antigo": "Matriarca das Glacipresas"
+    },
+    "RUN-BST-elemental-da-terra": {
+      "nome": "Barranco-que-Anda",
+      "trocar": [],
+      "antigo": "Elemental da Terra"
+    },
+    "RUN-BST-ignifalco-solari": {
+      "nome": "Gavião-de-Isqueiro",
+      "trocar": [],
+      "antigo": "Ignifalco Solari"
+    },
+    "RUN-BST-fiandeira-estridente": {
+      "nome": "Rabeca-de-Gruta",
+      "trocar": [],
+      "antigo": "Fiandeira Estridente"
+    },
+    "RUN-BST-sangrineo-carmesim": {
+      "nome": "Pingo-de-Ralo",
+      "trocar": [],
+      "antigo": "Sangríneo Carmesim"
+    },
+    "RUN-BST-escamossauro-feroz": {
+      "nome": "Teiú-de-Pedreira",
+      "trocar": [],
+      "antigo": "Escamossauro Feroz"
+    },
+    "RUN-BST-declinio-felino": {
+      "nome": "Gato-de-Enguiço",
+      "trocar": [],
+      "antigo": "Declínio Felino"
+    },
+    "RUN-BST-elnuk-voluntario": {
+      "nome": "Boi-de-Cais",
+      "trocar": [],
+      "antigo": "Elnuk Voluntário"
+    },
+    "RUN-BST-devastadunas-xersai": {
+      "nome": "Quilha-de-Areia",
+      "trocar": [],
+      "antigo": "Devastadunas Xer'Sai"
+    },
+    "RUN-BST-poro-destinado": {
+      "nome": "Fareja-Poço",
+      "trocar": [],
+      "antigo": "Poro Destinado"
+    },
+    "RUN-BST-xerxareth-o-tita-subterraneo": {
+      "nome": "Mói-Cascalho",
+      "trocar": [],
+      "antigo": "Xerxa'reth, o Titã Subterrâneo"
+    },
+    "RUN-BST-evocador-xersai": {
+      "nome": "Buzina-de-Areia",
+      "trocar": [],
+      "antigo": "Evocador Xer'Sai"
+    },
+    "RUN-BST-filhote-xersai": {
+      "nome": "Belisca-Calcanhar",
+      "trocar": [],
+      "antigo": "Filhote Xer'Sai"
+    },
+    "RUN-BST-o-demonio-etereo": {
+      "nome": "Apaga-Pavio",
+      "trocar": [],
+      "antigo": "O Demônio Etéreo"
+    },
+    "RUN-BST-fiandeiro-de-almas": {
+      "nome": "Tarrafa-de-Galho",
+      "trocar": [],
+      "antigo": "Fiandeiro de Almas"
+    },
+    "RUN-BST-raposa-astral": {
+      "nome": "Lume-de-Ponte",
+      "trocar": [],
+      "antigo": "Raposa Astral"
+    },
+    "RUN-BST-escaravelho-marinho": {
+      "nome": "Roe-Breu",
+      "trocar": [],
+      "antigo": "Escaravelho Marinho"
+    },
+    "RUN-BST-dracovibora-rastejante": {
+      "nome": "Chicote-de-Lodo",
+      "trocar": [],
+      "antigo": "Dracovíbora Rastejante"
+    },
+    "RUN-BST-dragao-camavorano": {
+      "nome": "Apodrece-Mastro",
+      "trocar": [],
+      "antigo": "Dragão Camavorano"
+    },
+    "RUN-BST-minidactilo": {
+      "nome": "Furta-Fivela",
+      "trocar": [],
+      "antigo": "Minidáctilo"
     }
   }
 }
