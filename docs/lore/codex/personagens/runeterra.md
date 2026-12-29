@@ -2283,309 +2283,309 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CAM-o-rei-poro — O Rei Poro
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Soberano redondo e peludo das neves de Freljord que lidera bandos inteiros de poros atrás de biscoitos quentes e protege viajantes perdidos na nevasca.
-**Aparência:** Poro colossal de pelo branco fofo e bigode comprido enrolado, coroa dourada pequena inclinada entre dois chifrinhos e língua rosada pendurada em sorriso contente.
+**Papel:** Bola peluda gigantesca que governa as matas geladas de Freljord arrastando bandos miúdos atrás de biscoito quente e guiando viajante perdido na neve.
+**Aparência:** Criatura redonda cor de caramelo claro do tamanho de uma pipa de rum, bigodes cinzentos caídos, tampão de lata amassado entre duas orelhas moles e nariz gelado brilhando de manteiga.
 **Ilha:** Arquipélago dos Yetis
-**Facção:** Rei das neves
+**Facção:** Monarca fofo do gelo
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Soberano redondo e peludo dos poros nas neves de Freljord; querido por Braum, Nunu e Willump e pelos pastores da Tribo Avarosana, guia cardumes de poros atrás de biscoitos e frustra saqueadores distraídos da Garra do Inverno.
-**Voz:** Não fala línguas humanas; responde com ronronados graves e assopros contentes enquanto poros menores traduzem pulando em volta. Balança a coroa e fareja bolsos atrás de biscoito.
-**Fonte:** lor/set7b/07FR001
-- "(Um ronronado fundo sacode a neve das botas enquanto dez poros miúdos cercam o saco de biscoito do cozinheiro.)"
-- "(O rei ergue o bigode contente, solta um sopro morno que afasta o vento frio e aceita um petisco da palma aberta.)"
+**Laços:** Soberano redondo dos bichinhos felpudos de Freljord; paparicado por Braum, Nunu e Willump e pelos pastores da Tribo Avarosana, atrapalha emboscadas distraídas da Garra do Inverno quando fareja massa assada.
+**Voz:** Não articula palavra humana; responde com ronronado grosso e bufo morno enquanto dez bolotinhas pulam traduzindo em coro. Balança a lata na cabeça e fareja o avental alheio.
+**Fonte:** criação do jogo
+- "(Um ronronado largo sacode a geada das tábuas enquanto um bando peludo sitia o saco de bolacha do cozinheiro.)"
+- "(A criatura ergue o bigode contente, sopra um bafo morno que corta o vento frio e aceita um petisco da palma aberta.)"
 
 ## RUN-CAM-dragao-anciao — Dragão Ancião
 `mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SSS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Dragão soberano de eras antigas que dorme nos picos remotos e desce apenas quando guerras grandes demais ameaçam quebrar o equilíbrio do céu e do mar.
-**Aparência:** Dragão imenso de escamas cinza-douradas riscadas por séculos de tempestade, chifres longos curvos como coroa natural e brasas antigas acendendo lentas na garganta.
+**Papel:** Fera alada de eras passadas que tira soneca nas serras remotas e só desce ao estreito quando disputas grandes demais ameaçam estourar céu e maré.
+**Aparência:** Lagarto alado descomunal de placas verde-ferrugem tomadas de craca seca, crista baixa serrilhada sem chifres curvos, asas rasgadas como vela gasta e vapor morno nos cantos da boca.
 **Ilha:** Vale das Árvores Pálidas (Arena de Aatrox)
-**Facção:** Fera soberana antiga
+**Facção:** Soberano antigo das nuvens
 **Escola e sistema:** Arcanismo das Runas Globais (`mana`)
-**Laços:** Dragão primordial das grandes rotas de Runeterra que paira acima das disputas mortais; reverenciado em silêncio por dragões jovens como Smolder e observado com cautela por Shyvana, Aurelion Sol e pelos generais de Demacia e Noxus.
-**Voz:** Lenta, profunda e calma como maré funda, faz o ar pesar no peito de qualquer tripulação antes de soltar uma única frase. Abre as asas largas cobrindo metade do porto de sombra.
-**Fonte:** lor/set8/08RU001
-- "Tantas bandeiras erguidas no mesmo estreito e nenhuma dura mais que duas estações. Me diz por que não devo apagar todas hoje."
-- "Não desci da montanha pra disputar ouro de baú. Só vim lembrar aos pequenos quem ainda manda no céu."
+**Laços:** Paira muito acima das guerras costeiras perto do Vale das Árvores Pálidas (Arena de Aatrox); reverenciado em silêncio por Smolder e vigiado com cautela por Shyvana, Aurelion Sol e pelos comandos de Demacia e Noxus.
+**Voz:** Devagar, funda e pesada como ressaca na pedra, faz a tripulação prender o ar antes mesmo de abrir a mandíbula. Estica as asas rasgadas jogando sombra sobre metade da doca.
+**Fonte:** criação do jogo
+- "Tanto pano hasteado no mesmo canal e nenhum dura duas monções. Diz logo por que não apago todas as velas hoje."
+- "Não desci da serra atrás de baú de moeda. Vim só lembrar quem ainda dita o vento acima desse mastro."
 
 ## RUN-CAM-lux-iluminada — Lux: Iluminada
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Lux em sua fase mais serena e decidida em Demacia, quando deixa de esconder o próprio dom e assume em campo aberto a defesa de magos e civis sem medo.
-**Aparência:** Jovem nobre de cabelos loiros luminosos soltos ao vento, manto branco e dourado impecável sem disfarce e cajado claro irradiando calor firme mesmo sob céu nublado.
+**Papel:** Nobre madura e decidida de Demacia que parou de esconder o próprio dom e passou a defender magos e gente comum às claras no meio da praça.
+**Aparência:** Mulher de trança espessa castanho-avermelhada presa no alto, casaca curta azul-marinho e cobre sobre camisa de linho branco, botas empoeiradas e lanterna prismática na ponta de haste escura.
 **Ilha:** Alta Prata
-**Facção:** Casa Crownguard (Demacia)
+**Facção:** Casa nobre reformista de Alta Prata
 **Escola e sistema:** Magia de Petricita e Luz de Demacia (`mana`)
-**Laços:** Luxanna Stemmaguarda em sua postura aberta de liderança em Alta Prata e Terbisia; conta com o apoio silencioso de Garen e de Galio, desafia a autoridade rígida de Tianna Stemmaguarda e dos Caçadores de Magos e disputa corações contra a revolta de Sylas.
-**Voz:** Clara, madura e sem hesitação, troca o receio antigo por firmeza tranquila que acalma quem está cercado. Ergue o cajado alto abrindo um clarão limpo acima da praça.
-**Fonte:** lor/set9/09DE001
-- "Chega de pedir desculpa por quem eu sou. Se querem discutir o futuro de Demacia, vamos falar à luz do dia."
-- "O medo só cresce enquanto a gente se esconde no porão. Fica ao meu lado que o caminho daqui pra frente tá claro."
+**Laços:** Assume postura aberta em Alta Prata e por toda Demacia; conta com respaldo discreto de Garen e de Galio, confronta a linha dura de Tianna Stemmaguarda e disputa a confiança do povo frente à revolta de Sylas.
+**Voz:** Firme, aberta e sem gaguejar, trocou o susto de antes por uma calma que segura tumulto em praça cheia. Ergue a lanterna no alto espalhando clarão quente na garoa.
+**Fonte:** criação do jogo
+- "Acabou a hora de pedir desculpa pelo que nasci sabendo fazer. Querem discutir o futuro de Demacia? Falem no sol."
+- "Susto só engorda enquanto a gente se esconde no sótão. Fica ao meu lado que o rumo até o cais tá claro."
 
 
 # Personagens das cartas de Legends of Runeterra
 
 ## RUN-CRT-porta-estandarte-da-vanguarda — Porta-Estandarte da Vanguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Soldado da Vanguarda de Demacia encarregado de carregar a bandeira pesada do pelotão nas marchas e manter a fileira alinhada no cais.
-**Aparência:** Homem de ombros calejados em cota de malha sob tabardo azul gasto, botas empoeiradas e uma haste comprida de madeira segurando o estandarte dobrado.
+**Papel:** Soldado da linha de Demacia encarregado de carregar o pano pesado do pelotão em marcha e manter o grupo alinhado mesmo debaixo de temporal no trapiche.
+**Aparência:** Soldado de queixo quadrado com barba castanha curta, peitoral de couro cozido sob capa de lã ocre, faixa de pano no punho esquerdo e mastro de freixo com bandeira enrolada em fivela.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Soldado da Vanguarda Destemida sob o comando direto de Garen na Grande Cidade de Demacia; marcha ao lado do Sargento da Vanguarda e de Cithria, mantendo a linha fechada contra avanços da Legião de Noxus.
-**Voz:** Rouca de tanto gritar passo em marcha, fala sempre conferindo se a tropa não ficou para trás. Crava a ponta da haste no assoalho e limpa o suor da testa.
-**Fonte:** lor/set1/01DE001
-- "Pano molhado pesa o dobro no braço, mas enquanto a bandeira tá de pé ninguém do pelotão perde o rumo."
+**Laços:** Serve na infantaria de Demacia sob comando de Garen; marcha ao lado do Sargento da Vanguarda segurando o passo da tropa contra incursões vindas de Noxus.
+**Voz:** Rouca de gritar ritmo no vento, checa duas vezes se ninguém ficou para trás na ladeira. Bate a base do mastro na pedra seca enxugando a sobrancelha.
+**Fonte:** criação do jogo
+- "Bandeira encharcada dobra o peso no braço, mas enquanto o mastro fica em pé ninguém da fila perde a estrada."
 
 ## RUN-CRT-tianna-stemmaguarda — Tianna Stemmaguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Marechal severa da Casa Stemmaguarda que controla nomeações, portões e alianças políticas na Grande Cidade de Demacia com pulso de ferro.
-**Aparência:** Mulher alta de cabelos escuros presos em coque rígido, capa branca impecável sobre armadura escura polida e olhar duro de quem não aceita atraso.
+**Papel:** Marechal rígida da Grande Cidade de Demacia que carimba nomeações, tranca portões e cobra obediência seca nos corredores da capital.
+**Aparência:** Senhora enxuta de cabelo grisalho cortado na orelha, casaco abotoado de sarja chumbo com ombreiras de bronze opaco, luvas de pelica vinho e carimbo de ferro no bolso do peito.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Alta Marechal da Casa Stemmaguarda em Demacia, tia de Garen e Lux e esposa de Eldred, chefe dos Caçadores de Magos; conselheira rígida de Jarvan IV, desconfia da Casa Laurent de Fiora e pressiona contra qualquer folga a magos e rebeldes de Sylas.
-**Voz:** Seca, formal e cortante, trata qualquer desvio de protocolo como risco direto à coroa. Bate dois dedos sobre a mesa de despachos sem levantar a voz.
-**Fonte:** lor/set1/01DE002
-- "Ordem assinada pela minha casa não vira debate de taverna. Cumpre o despacho ou devolve o distintivo hoje."
+**Laços:** Conselheira dura de Jarvan IV na Grande Cidade de Demacia e tia de Garen; olha de lado para a casa duelista de Fiora e pressiona contra qualquer folga aos rebeldes de Sylas.
+**Voz:** Rente, formal e cortante, trata improviso de porto como falha direta na corrente de comando. Tamborila dois dedos sobre o despacho fechado sem erguer o queixo.
+**Fonte:** criação do jogo
+- "Decreto com meu selo não vira roda de conversa na taverna. Cumpre a ordem ou larga a farda no balcão hoje."
 
 ## RUN-CRT-espadeiro-dos-laurent — Espadeiro dos Laurent
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Artesão de lâminas finas a serviço da Casa Laurent que afia floretes, ajusta guardas e reclama quando nobres jovens voltam com o fio lascado.
-**Aparência:** Homem magro de avental de couro manchado de óleo, óculos pequenos na ponta do nariz, mãos finas cheias de pequenos cortes e um pano de polir no bolso.
+**Papel:** Cuteleiro veterano a serviço da nobreza de Demacia que afia floretes, equilibra punhos e reclama toda vez que duelista novo volta com a lâmina lascada.
+**Aparência:** Velho corcunda de bigode grisalho sujo de lima, jaqueta de brim azul com mangas dobradas, monóculo de joalheiro no pescoço e pedra de amolar amarrada ao cinto de lona.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Artesão veterano da oficina particular da Casa Laurent na Grande Cidade de Demacia; ajusta floretes para Fiora e para o Protegido dos Laurent, reclamando da impaciência de nobres jovens que desafiam veteranos da Vanguarda.
-**Voz:** Meticulosa e rabugenta, julga o caráter de qualquer duelista pelo estado da espada que entrega na bancada. Passa a unha de leve na lâmina conferindo o fio.
-**Fonte:** lor/set1/01DE003
-- "Florete bom não foi feito pra abrir caixa de vinho. Traz a peça inteira da próxima vez ou paga o dobro do conserto."
+**Laços:** Cuida das espadas finas na oficina da Grande Cidade de Demacia; regula o fio dos floretes de Fiora e não perdoa os descuidos do Protegido dos Laurent nos treinos.
+**Voz:** Ranzinza e detalhista, julga caráter pelo estado do punho entregue no balcão. Corre a unha de leve na ponta para testar se a lâmina canta.
+**Fonte:** criação do jogo
+- "Florete leve não nasceu pra abrir tampa de barrica. Volta com a peça inteira ou paga o dobro pra eu desamassar."
 
 ## RUN-CRT-vanguarda-de-rapinas-prateadas — Vanguarda de Rapinas Prateadas
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Esquadrão montado em aves grandes de Demacia que patrulha penhascos, avisa sobre barcos suspeitos e desce em rasante quando o alarme toca.
-**Aparência:** Batedores em armadura leve azul-clara, luvas grossas de couro até o cotovelo e grandes rapinas de penas cinzentas empoleiradas perto das selas.
+**Papel:** Grupo de vigias aéreos de Demacia montados em aves costeiras que rodam penhascos, contam velas suspeitas e avisam o cais antes que o bote encoste.
+**Aparência:** Batedores de gibão marrom encerado contra maresia, toucas de couro com alça no queixo, mangas de sisal trançado e aves malhadas empoleiradas em travessas de carvalho.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Esquadrão de cavaleiros de rapina da guarda costeira de Demacia que opera em coordenação com Quinn e Valor; reporta avistamentos de frotas noxianas e contrabandistas ao comando de Garen e Jarvan IV.
-**Voz:** Curta e acostumada a gritar contra o vento alto, troca sinais rápidos antes de dar recado completo. Ajusta a correia do peitoral e assovia baixo para a ave.
-**Fonte:** lor/set1/01DE004
-- "Vimos duas velas sem bandeira dobrando a ponta norte. O cais tem vinte minutos pra fechar a corrente."
+**Laços:** Opera em parceria com Quinn nas patrulhas altas de Demacia; repassa cada sinal de barco sem bandeira para os comandos de Garen e Jarvan IV.
+**Voz:** Rápida e feita para vencer o vento da falésia, economiza sílaba antes de apontar a barra. Ajusta a alça do gibão e assovia baixo para a ave.
+**Fonte:** criação do jogo
+- "Duas velas cinzas contornaram o recife do norte agora pouco. Fecha a corrente do cais antes de o sino bater vinte."
 
 ## RUN-CRT-sargento-da-vanguarda — Sargento da Vanguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Suboficial experiente da guarda de Demacia que treina recrutas no pátio, confere rações e segura o nervosismo da fila antes da revista.
-**Aparência:** Homem maduro de bigode aparado, elmo debaixo do braço, cinto cheio de anotações molhadas e cicatriz velha no queixo.
+**Papel:** Suboficial calejado dos pátios de Demacia que puxa fila de recruta, confere cantil e segura o nervoso da turma antes da ronda começar.
+**Aparência:** Mulher parruda de cabelo grisalho raspado bem curto, casaca verde-oliva com galão de latão no ombro, caderneta de capa de óleo presa por cordão e apito de lata no peito.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Instrutor calejado dos pátios da Vanguarda Destemida sob a liderança de Garen; formou recrutas como Cithria de Campinuvem e a Escudeira da Vanguarda, mantendo a disciplina dos pelotões nas marchas até a fronteira de Noxus.
-**Voz:** Firme, impaciente e protetora no fundo, ralha com recruta distraído mas divide o próprio cantil na ronda fria. Dá um toque seco na fivela do cinto.
-**Fonte:** lor/set1/01DE006
-- "Endireita esse escudo, menino! A chuva já tá molhando a bota e a patrulha ainda nem chegou no trapiche."
+**Laços:** Treina recrutas nos pátios da Grande Cidade de Demacia sob Garen; formou gente dedicada como Cithria de Campinuvem e a Escudeira da Vanguarda para marchas contra Noxus.
+**Voz:** Firme, impaciente e camarada por baixo da bronca, reparte o próprio pão com quem atravessa a madrugada na chuva. Bate a lateral do apito na fivela.
+**Fonte:** criação do jogo
+- "Acerta esse escudo na altura do ombro, novato! A garoa já entrou na bota e a gente nem dobrou o trapiche."
 
 ## RUN-CRT-protetora-aciaria — Protetora Aciária
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ferreira-soldado de Demacia que forja placas extras para escudos de infantaria e entra na barricada quando falta gente na porta oeste.
-**Aparência:** Mulher forte de trança grossa presa atrás, avental pesado sobre cota curta, braços marcados de cinza e martelo curto preso à cintura.
+**Papel:** Ferreira de campanha de Demacia que rebita chapa extra nos escudos da tropa e fecha buraco na barricada quando falta gente na porta.
+**Aparência:** Jovem forte de cabelo crespo preso num pano estampado, jaleco de raspa crua com bolsos de rebite, antebraços salpicados de fagulha e tenaz curva enfiada no passador da calça.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Ferreira-soldado das forjas militares da Grande Cidade de Demacia; trabalha lado a lado com o Ferreiro de Batalha consertando escudos da Vanguarda Destemida de Garen e fechando brechas nas muralhas contra ataques de Noxus.
-**Voz:** Franca e prática, fala de rebite frouxo com a mesma seriedade de quem fala de invasão. Bate com o nó dos dedos numa chapa de aço testando o som.
-**Fonte:** lor/set1/01DE009
-- "Esse escudo tá com o rebite folgado — deixa aqui dez minutos que eu aperto antes do teu turno começar."
+**Laços:** Trabalha nas oficinas de guerra da Grande Cidade de Demacia ao lado do Ferreiro de Batalha; reforça placas para a tropa de Garen aguentar escaramuças contra Noxus.
+**Voz:** Direta e prática, trata pino solto com o mesmo zelo de quem vigia portão aberto. Dá um peteleco na chapa de aço conferindo se vibra.
+**Fonte:** criação do jogo
+- "Teu escudo tá chacoalhando mais que janela velha — larga dez minutos na bancada que eu aperto antes do turno virar."
 
 ## RUN-CRT-lanceiro-de-rapina — Lanceiro de Rapina
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cavaleiro aéreo jovem da guarda costeira de Demacia que carrega lança comprida de madeira leve para interceptar contrabandistas nas falésias.
-**Aparência:** Rapaz magro de capa curta presa no ombro, óculos de vento no capacete e lança fina apoiada ao lado da sela de couro.
+**Papel:** Batedor aéreo jovem da costa de Demacia que cruza as falésias levando chuço leve de madeira para barrar bote contrabandista no raso.
+**Aparência:** Rapaz moreno de rosto sardento, lenço comprido de lã mostarda no pescoço, capacete aberto de bronze leve e chuço fino atado ao estribo de corda.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Jovem batedor aéreo integrado à Vanguarda de Rapinas Prateadas em Demacia; segue as rotas de patrulha traçadas por Quinn nas falésias costeiras para interceptar barcos suspeitos e mensageiros de Sylas.
-**Voz:** Ansiosa e animada, fala rápido demais quando conta a própria ronda como se ainda quisesse provar serviço. Checa a ponta da lança com o polegar.
-**Fonte:** lor/set1/01DE010
-- "Se o vento firmar pro sul eu cruzo a enseada num rasante só e já trago o nome daquele barco."
+**Laços:** Voa com a Vanguarda de Rapinas Prateadas em Demacia; segue as rotas costeiras passadas por Quinn atrás de barcos sem bandeira e recados de Sylas.
+**Voz:** Afobada e animada, conta a própria ronda atropelando vírgula para mostrar serviço rápido. Testa a ponta do chuço com a ponta do dedão.
+**Fonte:** criação do jogo
+- "Se essa rajada firmar pro sul eu corto a baía numa descida só e trago até o cheiro do porão daquele bote."
 
 ## RUN-CRT-protegido-dos-laurent — Protegido dos Laurent
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Aprendiz de esgrima bancado pela Casa Laurent que passa o dia treinando estocada no pátio de pedra sonhando com o primeiro duelo oficial.
-**Aparência:** Jovem de camisa branca suada sob colete azul, florete de treino sem ponta na mão direita e joelho esquerdo arranhado de escorregão.
+**Papel:** Aprendiz de esgrima bancado por uma casa nobre de Demacia que vive no pátio treinando estocada e sonhando com o primeiro duelo valendo nome.
+**Aparência:** Moço alto de cabelo ondulado castanho caído na testa, túnica bege acolchoada com fivela lateral, luva de raspa na mão boa e sabre de treino com guarda de couro.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Discípulo ambicioso mantido pela Casa Laurent em Demacia; treina sob o rigor implacável de Fiora, escuta broncas do Espadeiro dos Laurent e sonha em vencer um duelo formal diante dos nobres da capital.
-**Voz:** Orgulhosa e um pouco afobada, tenta imitar a postura seca dos duelistas mais velhos mas entrega a pressa no tom. Endireita o colarinho e ergue o queixo.
-**Fonte:** lor/set1/01DE011
-- "Não me chama de novato na frente dos convidados! Semana passada eu já arranquei o florete do instrutor duas vezes."
+**Laços:** Aprende sob o rigor de Fiora na Grande Cidade de Demacia e vive ouvindo puxão de orelha do Espadeiro dos Laurent enquanto treina para estrear nos salões.
+**Voz:** Empinada e um tanto afobada, tenta soar frio feito veterano mas denuncia a pressa na primeira sílaba. Puxa a fivela da túnica e estufa o peito.
+**Fonte:** criação do jogo
+- "Para de me chamar de aprendiz na frente da plateia! Na semana passada já tirei o florete do mestre duas vezes."
 
 ## RUN-CRT-guardia-radiante — Guardiã Radiante
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Veterana da guarda de Demacia que patrulha estradas escuras protegendo comboios de feridos e viajantes perdidos fora das muralhas.
-**Aparência:** Mulher alta de cabelos curtos claros, manto branco sujo de lama na barra, espada reta limpa e lanterna de latão presa ao peito.
+**Papel:** Veterana das rondas noturnas de Demacia que acompanha carroça de ferido e viajante sem lanterna pelas estradas de lama fora dos muros.
+**Aparência:** Veterana atarracada de cabelo preto em coque baixo, capa encerada cor de telha até o joelho, facão largo de guarda simples e farolete de querosene pendurado no ombro.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Veterana da guarda de estradas de Demacia dedicada a escoltar feridos e aldeões nos arredores de Fossbarrow; apoia a vigília de Garen contra incursões noxianas e mantém distância da brutalidade dos Caçadores de Magos.
-**Voz:** Calma e resoluta, acalma civil assustado sem esconder o tamanho do risco na estrada. Ergue a lanterna alta para iluminar a curva do caminho.
-**Fonte:** lor/set1/01DE015
-- "Fica junto da carroça e não olha pro mato. Enquanto eu tiver fôlego, ninguém toca nos feridos daqui."
+**Laços:** Patrulha os arredores de Fossbarrow e as estradas até a Grande Cidade de Demacia; apoia a guarda firme de Garen sem aprovar o excesso de quem caça magos no susto.
+**Voz:** Tranquila e teimosa, acalma passageiro trêmulo sem mentir sobre o perigo do mato. Levanta o farolete acima do chapéu clareando a curva enlameada.
+**Fonte:** criação do jogo
+- "Não desgruda da roda da carroça e esquece o barulho da mata. Enquanto eu andar de pé, ninguém encosta nos feridos."
 
 ## RUN-CRT-defensora-da-vanguarda — Defensora da Vanguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Soldado de linha de frente de Demacia especializada em segurar portões estreitos com escudo grande durante tumultos e cercos curtos.
-**Aparência:** Mulher robusta de rosto sardento, cicatriz fina na sobrancelha, elmo aberto e escudo retangular alto cheio de marcas de flecha.
+**Papel:** Soldada pesada da guarda de Demacia escalada para travar beco e portão estreito com escudo grande durante tumulto de feira ou cerco curto.
+**Aparência:** Soldada larga de nariz chato e cabelo castanho raspado nas laterais, couraça de tábuas com chapa de ferro e escudo redondo de carvalho cheio de tachas foscas.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Infantaria pesada da Vanguarda Destemida comandada por Garen em Demacia; segura portões ao lado do Porta-Estandarte da Vanguarda e de Cithria, barrando avanços da Legião Trifariana e tumultos incitados por Sylas.
-**Voz:** Baixa, teimosa e bem-humorada de um jeito seco, brinca com o peso do escudo para acalmar quem divide a guarita. Crava a borda do escudo na pedra.
-**Fonte:** lor/set1/01DE020
-- "Pode empurrar à vontade — eu almocei bem hoje e esse portão não abre antes da troca de guarda."
+**Laços:** Segura a primeira linha da guarda de Garen na Grande Cidade de Demacia ao lado do Porta-Estandarte da Vanguarda para conter tumultos ligados a Sylas.
+**Voz:** Baixa, zombeteira e teimosa, mede a força da multidão rindo do próprio joelho duro. Firma a borda do carvalho entre duas pedras da calçada.
+**Fonte:** criação do jogo
+- "Pode fazer fila pra empurrar — comi prato cheio hoje e esse portão não cede um palmo antes da troca de turno."
 
 ## RUN-CRT-investigadora-dos-cacadores-de-magos — Investigadora dos Caçadores de Magos
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Agente dos Caçadores de Magos que vasculha registros de carga, cartas e casas suspeitas em Demacia atrás de qualquer traço de magia proibida.
-**Aparência:** Mulher magra de capa cinza fechada até o pescoço, luvas escuras, caderneta fina e um pequeno fragmento de petricita pendurado no cinto.
+**Papel:** Agente fiscal da Ordem dos Caçadores de Magos que abre fardo no cais, checa carta lacrada e fareja qualquer traço de feitiço escondido em Demacia.
+**Aparência:** Senhora magra de óculos redondos sem aro, casaco de tweed marrom com botões de chifre, bolsa transversal rachada e pêndulo de pedra branca pálida escondido na lapela.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Agente de campo da Ordem dos Caçadores de Magos chefiada por Eldred e apoiada por Tianna Stemmaguarda; vasculha casas em Demacia atrás de fugitivos ligados a Sylas e desconfia dos segredos de Lux e da Casa Buvelle.
-**Voz:** Educada de um jeito frio que faz qualquer comerciante suar, faz a mesma pergunta duas vezes mudando só uma palavra. Folheia o caderno sem olhar para o rosto de quem responde.
-**Fonte:** lor/set1/01DE023
-- "Engraçado você dizer que essa caixa veio vazia de Ionia, porque a pedra no meu cinto acabou de esquentar."
+**Laços:** Atua pela Ordem dos Caçadores de Magos com respaldo de Tianna Stemmaguarda na Grande Cidade de Demacia; rastreia mercadoria saída de Ionia e fugitivos ligados a Sylas.
+**Voz:** Polida num jeito gélido que faz estivador enxugar a mão na calça, refaz a mesma pergunta mudando só a vírgula. Vira a folha da caderneta sem piscar.
+**Fonte:** criação do jogo
+- "Curioso você jurar que essa caixa de Ionia só trouxe sal seco, porque a pedra no meu bolso acabou de aquecer."
 
 ## RUN-CRT-tutor-dos-cacadores-de-magos — Tutor dos Caçadores de Magos
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Instrutor veterano que ensina jovens recrutas dos Caçadores de Magos a reconhecer runas escondidas, amuletos falsos e nervosismo de testemunha.
-**Aparência:** Homem grisalho de rosto magro, casaco cinzento rígido sem enfeite, corrente curta de petricita no pulso e postura sempre ereta.
+**Papel:** Preceptor veterano da Ordem dos Caçadores de Magos que ensina novato a pescar selo falso, amuleto de fundo duplo e gagueira de testemunha em Demacia.
+**Aparência:** Homem baixo de óculos grossos e barba branca em ponta, colete abotoado de sarja cáqui, relógio de bolso em cordão preto e régua de ferro batido sob o braço.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Veterano da Ordem dos Caçadores de Magos em Demacia que prepara agentes jovens sob a doutrina de Eldred; treina a Investigadora e o Doutrinador para farejar magia escondida e caçar seguidores de Sylas.
-**Voz:** Seca e professoral, corrige cada passo dos alunos como se estivesse dando aula dentro de um quartel. Aponta a bancada com uma vareta de madeira lisa.
-**Fonte:** lor/set1/01DE024
-- "Quem só procura faísca no ar deixa o contrabandista passar pela frente. Olha pra mão que treme, não pro chapéu."
+**Laços:** Forma recrutas rígidos na Ordem dos Caçadores de Magos em Demacia; exige rigor de Veterano nos interrogatórios montados contra simpatizantes de Sylas.
+**Voz:** Rente e professoral, corrige o jeito de segurar a prancheta como quem corrige guarda de espada. Bate a régua de ferro na bancada sem erguer o tom.
+**Fonte:** criação do jogo
+- "Quem só olha pro céu procurando faísca deixa o contrabando passar debaixo do cotovelo. Repara no dedo que treme."
 
 ## RUN-CRT-cavalaria-da-vanguarda — Cavalaria da Vanguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Companhia de cavaleiros comuns de Demacia que escolta caravanas de grãos, fecha estradas alagadas e corre recados urgentes entre portos.
-**Aparência:** Soldados em selas altas com capas azuis molhadas de garoa, lanças curtas presas aos estribos e cavalos grandes bufando vapor no frio.
+**Papel:** Pelotão montado comum de Demacia que escolta carroça de grão, cruza estrada alagada e leva aviso urgente de uma enseada para a outra.
+**Aparência:** Cavaleiros em ponchos cinzentos encerados contra chuva, chapéus de aba caída com presilha de couro, alabardas curtas nas garupas e montarias castanhas sujas de barro.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Companhia montada de Demacia subordinada ao comando de Jarvan IV e Garen; escolta comboios de suprimentos entre Alta Prata e a Grande Cidade e responde depressa a ataques noxianos na fronteira.
-**Voz:** Acelerada e prática, falam quase sem desmontar porque a patrulha ainda tem metade da costa para rodar. Dão um puxão leve na rédea para segurar o cavalo.
-**Fonte:** lor/set1/01DE028
-- "Desocupa o meio da ponte, pessoal! Temos carga de farinha atrás e ordem pra chegar antes do portão fechar."
+**Laços:** Patrulha as vias entre Alta Prata e a Grande Cidade de Demacia sob as ordens de Jarvan IV e Garen, garantindo comboios em alerta de fronteira.
+**Voz:** Acelerada e enxuta, entregam o aviso quase sem parar a montaria porque falta meia légua de subida. Puxam curto a rédea freando na beira da ponte.
+**Fonte:** criação do jogo
+- "Abre espaço na prancha da ponte! Temos farinha seca aqui atrás e ordem pra cruzar antes que o sino tranque o portão."
 
 ## RUN-CRT-oradores-da-alvorada — Oradores da Alvorada
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Grupo de pregadores civis e guardas devotos de Demacia que canta hinos matinais na praça e incentiva moradores a se voluntariar na defesa local.
-**Aparência:** Homens e mulheres de túnicas brancas simples sobre botas gastas, carregando sinetas pequenas e estandartes claros de pano grosso.
+**Papel:** Coro de vizinhos e guardas devotos de Demacia que bate tambor cedo na praça e chama voluntário para encher saco de areia e vigiar o dique.
+**Aparência:** Vizinhos voluntários de avental de estopa ou casaco de domingo, tambores de aro gasto no pescoço e bandeirolas amarelas atadas em cabos de vassoura.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Pregadores cívicos das praças da Grande Cidade de Demacia que exaltam o exemplo da Vanguarda Destemida e da família real de Jarvan IV; incentivam voluntários a se alistar e olham com temor para a revolta de Sylas.
-**Voz:** Forte e ritmada, acostumada a falar em praça cheia sem perder o fôlego. Tocam uma sineta clara chamando quem passa apressado pela calçada.
-**Fonte:** lor/set1/01DE031
-- "O dia clareou e a muralha continua inteira. Quem puder carregar um saco de areia pro dique, a fila começa aqui."
+**Laços:** Reúnem moradores nas praças da Grande Cidade de Demacia em louvor à firmeza de Jarvan IV enquanto vigiam com receio os boatos da revolta de Sylas.
+**Voz:** Forte e ritmada, acostumada a cobrir burburinho de feira sem perder o fôlego. Batem três vezes no tambor chamando quem passa apressado.
+**Fonte:** criação do jogo
+- "O céu abriu e o dique segue firme. Quem aguentar carregar dois sacos pro cais pode entrar na fila da pá agora."
 
 ## RUN-CRT-ferreiro-de-batalha — Ferreiro de Batalha
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ferreiro de campanha que acompanha os pelotões de Demacia numa carroça com fole portátil desamassando elmos e trocando ferraduras no meio da estrada.
-**Aparência:** Homem largo de braços queimados de brasa, barba curta cheia de fuligem, avental grosso rachado e tenaz comprida pendurada no quadril.
+**Papel:** Marteleiro de carroça que acompanha as tropas de Demacia no barro desamassando elmo, soldando aro e trocando ferradura no acostamento.
+**Aparência:** Sujeito grisalho de rosto liso e sobrancelhas chamuscadas, suspensório largo de couro sobre camisa sem mangas, luva grossa só na direita e bigorna presa na carroça atrás.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Artesão de campanha que acompanha a Vanguarda Destemida de Garen e a Cavalaria da Vanguarda nas marchas de Demacia; troca ferraduras e reforça lâminas ao lado da Protetora Aciária antes dos choques contra Noxus.
-**Voz:** Grossa e bem-humorada, reclama que soldado novo trata armadura pior que panela velha. Enxuga a testa com o antebraço escuro de carvão.
-**Fonte:** lor/set1/01DE034
-- "Se você continuar bloqueando machado com o ombro desse jeito, da próxima vez eu soldo uma tampa de barril aí."
+**Laços:** Segue a Cavalaria da Vanguarda e os pelotões de Garen por Demacia; divide fole e brasa com a Protetora Aciária nos reparos antes dos choques contra Noxus.
+**Voz:** Grossa e resmungona de oficina, jura que tropa nova maltrata metal pior que frigideira emprestada. Limpa a testa no ombro suado sem largar o malho.
+**Fonte:** criação do jogo
+- "Mais uma pancada aparada com a ombreira desse jeito e eu rebito uma tampa de panela direto no teu casaco."
 
 ## RUN-CRT-escudeira-da-vanguarda — Escudeira da Vanguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Jovem escudeira que cuida das armas, limpa armaduras, prepara café cedo no acampamento e sonha em ganhar o próprio escudo da Vanguarda.
-**Aparência:** Moça baixa de cabelo castanho preso às pressas, túnica cinza larga demais nos ombros e braços cheios de correias, bainhas e panos de óleo.
+**Papel:** Garota ajudante que areia aço, passa graxa em correia, esquenta café ralo cedo e espera a chance de segurar o próprio escudo na tropa.
+**Aparência:** Menina sardenta de maria-chiquinha desalinhada, macacão de lona cinza-azul dobrado nas barras, avental cheio de latas de graxa e balde de estopa balançando no braço.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Aprendiz dedicada sob as ordens do Sargento da Vanguarda na Grande Cidade de Demacia; admira Cithria de Campinuvem e Garen, cuidando do aço e das provisões do pelotão antes das revistas militares.
-**Voz:** Esforçada, rápida e um pouco tímida, anota cada recado para não trocar o equipamento de nenhum soldado. Ajeita um elmo pesado sob o braço quase derrubando a cantimplora.
-**Fonte:** lor/set1/01DE036
-- "Tô indo, sargento! Só falta engraxar a bota do terceiro pelotão e eu já levo as lanças pro pátio."
+**Laços:** Corre para atender o Sargento da Vanguarda na Grande Cidade de Demacia; espelha-se na coragem de Cithria de Campinuvem e no exemplo de Garen antes de cada revista.
+**Voz:** Afoita, educada e meio acanhada, repete os recados baixinho para não trocar bainha de ninguém. Abraça um elmo maior que a cabeça equilibrando a lata de café.
+**Fonte:** criação do jogo
+- "Já chego, chefe! Só falta passar pano na bota do terceiro banco e eu já desço com as lanças pro pátio."
 
 ## RUN-CRT-senna-sentinela-da-luz — Senna, Sentinela da Luz
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Senna em seus primeiros anos como Sentinela da Luz ao lado de Lucian, caçando espectros soltos nas costas de Demacia antes da prisão na lanterna.
-**Aparência:** Mulher jovem de olhar vivo, cabelo trançado curto, capa branca limpa de viagem e uma pistola relíquia de pedra clara segura com firmeza.
+**Papel:** Jovem caçadora de neblina em seus primeiros anos nos Sentinelas da Luz ao lado de Lucian, vigiando trapiches de Demacia contra espectros do mar.
+**Aparência:** Moça atlética de cabelo escuro cacheado sob lenço amarelo, jaqueta de lona crua com gola alta, cinto largo de cartucheiras secas e bacamarte curto de pedra alva polida.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Parceira inseparável e esposa de Lucian nos anos iniciais dos Sentinelas da Luz nas costas de Demacia; caçava espectros da Névoa Negra guiados por Thresh e Viego ao lado de mentores antigos como Urias antes de cair na lanterna.
-**Voz:** Ágil, decidida e mais leve do que nos anos depois da névoa, faz piada curta para quebrar a tensão antes do tiro. Gira a trava da arma relíquia checando a luz.
-**Fonte:** lor/set1/01DE038
-- "Fica de olho naquela janela quebrada que eu cubro o cais. Se sair fumaça fria dali, ninguém espera convite."
+**Laços:** Divide turno e vida com Lucian nos Sentinelas da Luz pela costa de Demacia; persegue rastros de Thresh e Viego muito antes da captura que mudaria Senna.
+**Voz:** Ligeira, segura e de riso fácil antes do disparo, quebra o gelo do cais com piada seca. Trava a escorva do bacamarte conferindo o brilho branco.
+**Fonte:** criação do jogo
+- "Olha aquela fresta no telheiro enquanto eu fecho a ponta do cais. Se vazar fumaça fria ali, não espera licença."
 
 ## RUN-CRT-cithria-de-campinuvem — Cithria de Campinuvem
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Recruta recém-chegada da vila de Campinuvem que entrou na guarda de Demacia cheia de vontade de aprender e ainda se assusta com o tamanho da capital.
-**Aparência:** Garota jovem de rosto aberto, cabelo castanho curto sob elmo novo brilhando demais, cota bem ajustada e espada curta limpa na cintura.
+**Papel:** Recruta recém-saída do interior que entrou para a guarda de Demacia cheia de gás e ainda torce o pescoço medindo o tamanho dos arcos da capital.
+**Aparência:** Garota espigada de duas tranças finas nos ombros, gibão de couro novo ainda duro nas costuras, capuz de lã dobrado no pescoço e bordão de ferro curto na cinta.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Jovem soldado vinda da aldeia de Campinuvem que ingressou na Vanguarda Destemida sob o olhar do Sargento da Vanguarda e de Garen; conquistou o respeito de Jarvan IV e inspira recrutas como a Escudeira da Vanguarda.
-**Voz:** Sincera, educada e cheia de entusiasmo de primeiro turno, pergunta tudo com medo de errar o passo. Endireita os ombros e bate continência certinha.
-**Fonte:** lor/set1/01DE039
-- "Cheguei ontem de Campinuvem, senhor! Se precisar de alguém pra vigiar o cais na chuva, pode botar meu nome."
+**Laços:** Treina sob o olhar rigoroso do Sargento da Vanguarda e de Garen na Grande Cidade de Demacia; já chama atenção de Jarvan IV e serve de norte para a Escudeira da Vanguarda.
+**Voz:** Aberta, polida e cheia de pressa de estreia, pergunta o nome de cada corda com medo de pisar errado. Puxa os ombros para trás batendo continência certinha.
+**Fonte:** criação do jogo
+- "Cheguei do interior ontem cedo, senhor! Faltando gente pro turno da chuva no cais, pode pôr meu nome no topo."
 
 ## RUN-CRT-doutrinador-dos-cacadores-de-magos — Doutrinador dos Caçadores de Magos
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Oficial de escritório dos Caçadores de Magos que redige editais de busca, interroga vizinhos e cobra denúncias nos bairros pobres de Demacia.
-**Aparência:** Homem magro de túnica cinza abotoada até o queixo, cabelo lambido para trás, pena de tinta manchando os dedos e selo de cera pesada na pasta.
+**Papel:** Escrivão dos Caçadores de Magos que passa o dia preenchendo mandado, pressionando vizinho no balcão e recolhendo fofoca assinada em Demacia.
+**Aparência:** Homem barrigudo de bigode ralinho, camisa de linho manchada de tinta azul sob mangas de proteção pretas, viseira verde de escrevente e pastas presas com barbante vermelho.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Escrivão e interrogador da Ordem dos Caçadores de Magos sob o comando de Eldred em Demacia; coordena editais com a Investigadora e o Instigador, espalhando vigilância contra magos suspeitos e simpatizantes de Sylas.
-**Voz:** Monótona e insistente, repete artigos de lei como se a vida no porto coubesse toda num formulário. Carimba uma folha seca antes mesmo de ouvir a explicação.
-**Fonte:** lor/set1/01DE040
-- "Quem não deve nada não fecha a cortina quando a patrulha passa. Assina aqui que viu tudo quieto ontem à noite."
+**Laços:** Atua no escritório da Ordem dos Caçadores de Magos na Grande Cidade de Demacia; empilha autos contra qualquer morador suspeito de acobertar aliados de Sylas.
+**Voz:** Rente e enfadonha, lê parágrafo de portaria como se tempestade no cais esperasse carimbo. Bate o sinete na folha seca antes mesmo de você terminar a frase.
+**Fonte:** criação do jogo
+- "Quem não esconde nada não apaga o lampião quando a ronda dobra a esquina. Assina aqui que não viu movimento ontem."
 
 ## RUN-CRT-chefs-de-guerra — Chefs de Guerra
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cozinheiros de campanha da guarda de Demacia que tocam panelões de sopa grossa no cais e mantêm o humor da tropa de pé no frio.
-**Aparência:** Dupla robusta de aventais manchados de caldo, gorros brancos tortos, conchas de ferro enormes e facas de corte presas em cintos de pano.
+**Papel:** Cozinheiros de turno pesado em Demacia que equilibram caldeirão de sopa grossa no cais e seguram o ânimo do pelotão nas madrugadas molhadas.
+**Aparência:** Trio risonho de panos amarrados na testa, camisas arregaçadas cheias de farinha, colheres de pau grandes feito remo e aventais de lona azul com faca de pão no laço.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Cozinheiros militares ligados aos acampamentos da Vanguarda Destemida de Garen e de Jarvan IV; garantem ração quente para a Cavalaria da Vanguarda e para recrutas como Cithria nas vigílias frias de Demacia.
-**Voz:** Mandona e carinhosa ao mesmo tempo, tratam general e recruta igual quando o assunto é fila da comida. Batem a concha na borda do caldeirão chamando o turno.
-**Fonte:** lor/set1/01DE043
-- "Larga o escudo no canto e lava essa mão antes de pegar o pão! Ninguém segura muralha de barriga vazia."
+**Laços:** Mantêm fogão aceso para a Cavalaria da Vanguarda e as tropas de Garen e Jarvan IV nos acampamentos frios de Demacia.
+**Voz:** Mandona e acolhedora sem distinção, dá bronca em oficial do mesmo jeito que em novato se alguém fura fila. Batem a colher no ferro chamando a rodada.
+**Fonte:** criação do jogo
+- "Encosta esse escudo na parede e lava a mão antes de pegar tigela! Ninguém aguenta ronda longa só de vento frio."
 
 ## RUN-CRT-vigia-da-vanguarda — Vigia da Vanguarda
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Sentinela de torre costeira de Demacia que passa a madrugada contando lanternas no horizonte e tocando o sino quando algum casco encosta sem aviso.
-**Aparência:** Soldado magro enrolado em capa grossa de lã azul, olhos cansados de vigília, luneta simples de latão no pescoço e caneca de chá frio na guarita.
+**Papel:** Atalaia das torretas costeiras de Demacia que vira a noite contando farol aceso na barra e puxa o sino assim que algum casco entra sem bandeira.
+**Aparência:** Velhinho seco de touca de lã marrom puxada até as orelhas, capa xadrez encardida sobre colete acolchoado, canudo de cobre com lente trincada e garrafa de barro na prateleira.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Sentinela das torres costeiras de Demacia que trabalha em sintonia com a Vanguarda de Rapinas Prateadas e com Quinn; aciona o sino da guarnição de Garen sempre que avista navios noxianos ou embarcações sem bandeira.
-**Voz:** Baixa e atenta, acostumada a falar pouco para não perder o som das ondas batendo na pedra. Aponta a luneta para a barra antes de responder.
-**Fonte:** lor/set1/01DE046
-- "Aquele bote tá remando sem lanterna há dez minutos. Chama o cabo antes que eles encostem atrás do armazém."
+**Laços:** Troca sinal de sino com a Vanguarda de Rapinas Prateadas e Quinn nas falésias de Demacia; reporta cada movimento estranho direto aos postos de Garen.
+**Voz:** Calma e econômica, poupa saliva para não perder o som de remo raspando na pedra embaixo da torre. Aponta o canudo para o canal antes de falar.
+**Fonte:** criação do jogo
+- "Tem bote deslizando sem lanterna atrás do quebra-mar há dez minutos. Acorda o cabo antes que encostem no trapiche."
 
 ## RUN-CRT-instigador-dos-cacadores-de-magos — Instigador dos Caçadores de Magos
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Agitador pago pelos Caçadores de Magos que circula nas feiras de Demacia espalhando desconfiança contra forasteiros e apontando vizinhos diferentes.
-**Aparência:** Homem inquieto de casaco escuro curto, botas sujas de mercado, panfletos dobrados no bolso e olhar rápido procurando quem reage primeiro.
+**Papel:** Agitador de feira pago em Demacia para espalhar intriga contra forasteiros, culpar vizinho calado e jogar medo no meio da barraca de peixe.
+**Aparência:** Sujeito inquieto de colete xadrez vinho sem botão de cima, chapéu de feltro surrado inclinado na testa, maço de panfletos num elástico e caixote vazio de peixe usado como palanque.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Informante pago pelos Caçadores de Magos de Eldred nas feiras da Grande Cidade de Demacia; trabalha nas sombras para o Doutrinador denunciando vizinhos suspeitos de esconder magia ou ajudar fugitivos de Sylas.
-**Voz:** Alta e teatral de vendedor de praça, transforma qualquer acidente de porto em culpa de magia escondida. Sobe num caixote vazio e agita um papel dobrado.
-**Fonte:** lor/set1/01DE048
-- "O poço secou ontem e hoje aparece barco estranho no cais — abre o olho, vizinho, que coincidência não existe!"
+**Laços:** Circula pelas feiras da Grande Cidade de Demacia jogando culpa em forasteiros e inflamando suspeita sobre qualquer ajuda aos seguidores de Sylas.
+**Voz:** Aguda e teatral de mascate, transforma barril tombado em complô de primeira página. Sobe no caixote rangendo e sacode um volante sujo.
+**Fonte:** criação do jogo
+- "A bomba do poço travou ontem e hoje amanheceu barco sem nome no porto — abre o olho, freguês, que acaso não cola!"
 
 ## RUN-CRT-cithria-a-audaciosa — Cithria, a Audaciosa
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
