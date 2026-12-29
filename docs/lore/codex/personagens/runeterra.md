@@ -8589,303 +8589,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-ferreira-aprendiz — Ferreira Aprendiz
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Jovem ajudante das forjas do norte que alimenta o fole, carrega carvão pesado e pratica temperar facas nas horas vagas.
-**Aparência:** Moça forte de bochechas rosadas pelo calor da brasa, avental largo de couro e mãos já calejadas de segurar tenaz.
+**Papel:** Ajudante de forja que toca o fole sem atrasar a brasa, carrega cestos de carvão úmido e treina fio de faca nas sobras de sucata.
+**Aparência:** Moça retaca de pele escura, cabelo preto em tranças presas com fio de vela, túnica de lona sem mangas salpicada de fuligem e luva esquerda remendada no punho.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Jovem ajudante das forjas do norte formada sob o Ferreiro Perito e inspirada nas lendas de Ornn em Freljord; sonha em temperar aço digno das armas da Tribo Avarosana e de Braum.
-**Voz:** Empolgada e direta, faz perguntas curtas sobre o metal enquanto trabalha sem perder o ritmo do fole. Enxuga a testa no braço.
-**Fonte:** lor/set6cde/06FR004
-- "O ferro já está no tom certo de cereja! Posso dar a primeira martelada ou ainda fica por conta do mestre?"
+**Laços:** Aprende ofício na oficina costeira de Ferreiro Perito em Freljord e coleciona histórias de Ornn para um dia bater um aço que aguente o passo de Braum e da Tribo Avarosana.
+**Voz:** Agitada e direta, solta pergunta em cima de pergunta sem perder a cadência do fole. Limpa a testa com as costas do antebraço.
+**Fonte:** criação do jogo
+- "O metal já puxou pro alaranjado certo! Me deixa dar duas marteladas antes que esfrie e você precise voltar pra brasa."
 
 ## RUN-CRT-reparador-sangue-da-fornalha — Reparador Sangue da Fornalha
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ferreiro itinerante que acompanha caravanas no gelo consertando eixos de trenó, pontas de lança e panelas furadas.
-**Aparência:** Homem atarracado de barba ruiva chamuscada, bolsa pesada de martelos nas costas e luvas grossas cheias de remendos.
+**Papel:** Ferreiro de estrada que acompanha caravanas sobre o gelo remendando patim de trenó, aro de roda, ponta de lança e caldeirão furado.
+**Aparência:** Homem magro de cabeça raspada, barbicha grisalha de cinza, colete de oleado sobre lã cinza e óculos presos por barbante na testa.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Descendente da tradição antiga dos Sangue da Fornalha ligados a Ornn em Freljord; acompanha caravanas avarosianas consertando trenós e evita encontros com seguidores furiosos de Volibear.
-**Voz:** Grave e prática, avalia o estrago numa olhada só e já diz quantas horas vai levar para voltar à estrada. Bate a peça no joelho.
-**Fonte:** lor/set6cde/06FR008
-- "Esse eixo rachou porque vocês correram demais na pedra solta. Me dá uma fogueira boa que amanhã cedo ele roda."
+**Laços:** Segue a velha escola de conserto rápido atribuída a Ornn em Freljord; socorre comboios das Terras Avarosanas na estrada e vira o trenó se fareja patrulha ligada a Volibear.
+**Voz:** Rouca e enxuta, mede a rachadura no olho e já dá o preço em lenha seca e gordura de foca. Bate o pino contra a bota.
+**Fonte:** criação do jogo
+- "Vocês empenaram esse eixo forçando ladeira cheia de pedra solta. Me arruma fogueira firme e banha que ao clarear o dia ele gira liso."
 
 ## RUN-CRT-ferreiro-perito — Ferreiro Perito
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Mestre veterano das bigornas de Freljord que forja lâminas pesadas resistentes ao frio extremo e ensina paciência aos novatos.
-**Aparência:** Ancião largo de braços firmes, avental escuro marcado por décadas de faíscas e martelo liso pelo uso diário.
+**Papel:** Veterano de bigorna que bate lâmina grossa feita para não trincar no vento polar e ensina paciência na base da bronca seca.
+**Aparência:** Homem largo e grisalho de bigode curto, camisa de caldeira azul-desbotada cheia de remendos, gorro de lã jogado para trás e martelo de cabeça chata.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Mestre veterano das bigornas de Freljord fiel aos ensinamentos silenciosos de Ornn; instrui a Ferreira Aprendiz e a Artesã Aprimorada enquanto recusa encomendas suspeitas da Guarda Gélida.
-**Voz:** Calma e exigente, fala pouco e deixa o som do aço na bigorna mostrar quando o trabalho ficou bem feito. Gira a barra na brasa.
-**Fonte:** lor/set6cde/06FR009
-- "Pressa deixa bolha dentro do ferro, e ferro com bolha quebra na primeira geada. Espera a cor firmar antes de bater."
+**Laços:** Guarda os costumes calados de Ornn em Freljord; orienta Ferreira Aprendiz e Artesã Aprimorada e bate a porta na cara quando mensageiro da Guarda Gélida aparece com ouro adiantado.
+**Voz:** Pausada e ranzinza, prefere responder com duas pancadas secas na bigorna em vez de fazer discurso. Roda a barra no carvão.
+**Fonte:** criação do jogo
+- "Pressa enche o ferro de bolha, e bolha vira lasca na primeira nevasca. Deixa a cor assentar ou paga outro lingote."
 
 ## RUN-CRT-artesa-aprimorada — Artesã Aprimorada
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Forjadora experiente das aldeias do gelo que adapta ferramentas antigas para cortar gelo duro e reforçar escudos de viagem.
-**Aparência:** Mulher forte de tranças ruivas presas sob touca de lã, avental marcado de brasa e pinça longa de aço escuro.
+**Papel:** Forjadora de aldeia que transforma ferramentas velhas em picaretas de gelo firme e reforça escudos de madeira com cantoneiras de estanho.
+**Aparência:** Mulher alta de cabelo castanho ondulado preso sob lenço dobrado, avental amarelo-mostarda cravejado de placas finas e gancho de gelo enfiado no cinto.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Forjadora experiente das aldeias de Freljord que divide técnicas com o Ferreiro Perito e o Reparador Sangue da Fornalha; fabrica ferramentas resistentes ao gelo para expedições de Ashe.
-**Voz:** Objetiva e satisfeita com o próprio ofício, testa cada peça batendo de leve antes de entregar ao dono. Gira uma lâmina quente.
-**Fonte:** lor/set6cde/06FR012
-- "Troquei o cabo curto por madeira curada no fumo. Agora você segura firme mesmo com a luva molhada de neve."
+**Laços:** Troca moldes e segredos de têmpera com Ferreiro Perito e Reparador Sangue da Fornalha em Freljord; entrega machadinhas leves para as saídas costeiras de Ashe.
+**Voz:** Prática e satisfeita com peça bem fechada, dá uma batidinha de teste no cabo antes de passar pro cliente. Sopra poeira de ferro.
+**Fonte:** criação do jogo
+- "Troquei esse cabo rachado por freixo defumado e enrolei barbante de piche. Mesmo com luva ensopada de neve ele não escapa."
 
 ## RUN-CRT-cultista-do-vale-de-gelo — Cultista do Vale de Gelo
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Seguidor de um pacto antigo que se esconde nas cavernas congeladas buscando armas seladas sob a geleira.
-**Aparência:** Homem magro de casaco escuro rígido de geada, olhos fundos inquietos e adaga torta embrulhada em trapos vermelhos.
+**Papel:** Escavador obsessivo escondido em grutas de geleira atrás de ferros selados sob o gelo, movido por pacto que cobra calor do próprio corpo.
+**Aparência:** Homem crestado de vento com casaco de lona verde-oliva selado a graxa, capuz sem botão e ponta de arpão torta enrolada em cânhamo oleado.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
-**Laços:** Fanático escondido nas cavernas geladas de Freljord em busca de armas Darkin aprisionadas sob a neve; opõe-se aos clãs de Ashe e Sejuani e desperta alertas nos vigias de Lissandra.
-**Voz:** Tremida pelo frio e pela pressa, fala baixinho como se o próprio gelo pudesse trair onde ele cavou. Enrola o pano na lâmina.
-**Fonte:** lor/set6cde/06FR017
-- "Não conte aos xamãs o que a gente encontrou na fenda! Esse metal ainda está quente mesmo debaixo de dez metros de neve."
+**Laços:** Foge das rondas de Ashe e Sejuani em Freljord enquanto cava fendas atrás de armas amaldiçoadas; seus fogos baixos já acenderam alerta entre os vigias de Lissandra.
+**Voz:** Entrecortada pelo frio e pelo medo, fala quase no ouvido de quem escuta como se a parede de gelo anotasse nomes. Aperta o pano no arpão.
+**Fonte:** criação do jogo
+- "Fala baixo ou os batedores descem a encosta! Esse ferro continua morno mesmo enterrado sob neve velha, e não vai ficar dormindo à toa."
 
 ## RUN-CRT-colosso-forjado — Colosso Forjado
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Estátua de ferro vivo moldada numa forja antiga do norte que desperta para segurar avalanches e proteger passagens de montanha.
-**Aparência:** Gigante de metal escuro com veias alaranjadas brilhando nas juntas, chifres grossos fundidos no elmo e passos que derretem a neve.
+**Papel:** Máquina maciça de ferro e brasa saída de forja antiga que acorda em desfiladeiro nevado para barrar avalanche e dar cobertura a comboios.
+**Aparência:** Vulto atarracado em formato de caldeira sobre pernas de chapa rebitada, cabeça em cúpula com chaminé bufando vapor e placas de bronze marcadas com números de estaleiro.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Estátua de ferro vivo nascida nas antigas forjas de Ornn em Freljord; desperta em desfiladeiros ameaçados por avalanches ou ataques de Volibear para proteger caravanas dos Avarosanos.
-**Voz:** Não fala; responde com o estrondo grave de placas de ferro se acomodando e o chiado do gelo virando vapor sob seus pés. Bate o punho no peito.
-**Fonte:** lor/set6cde/06FR023
-- "(Solta uma nuvem de vapor quente pelas frestas da armadura, firma os pés na encosta e segura o deslizamento com os ombros.)"
+**Laços:** Erguido nos moldes velhos de Ornn em Freljord; desperta no passo de avalanches ou quando tempestades de Volibear ameaçam empurrar caravanas das Terras Avarosanas penhasco abaixo.
+**Voz:** Não articula palavra; avisa com chiado de válvula aberta, ranger de chapa grossa e passo que derrete gelo em poça. Bate a mão de ferro na caldeira.
+**Fonte:** criação do jogo
+- "(Solta um jato de vapor branco pela chaminé, finca os pés na neve pisada e segura a queda de pedra com as placas do ombro.)"
 
 ## RUN-CRT-lesmamute-felpudo — Lesmamute Felpudo
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Besta peluda e dócil das planícies nevadas criada pelos pastores por sua lã espessa e passo lento seguro no gelo.
-**Aparência:** Animal rechonchudo coberto de pelo comprido branco, chifres curvos pequenos e focinho úmido sempre fuçando musgo sob a neve.
+**Papel:** Bicho peludo e manso das planícies geladas criado por pastores pela lã grossa e pelo trote firme que não afunda no gelo fofo.
+**Aparência:** Corpo em forma de barril coberto de lã cinza-chumbo emaranhada, presas curtas rombudas, orelhas caídas com geada nas pontas e manta de estopa presa no dorso.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Besta dócil criada pelos pastores de Freljord ao lado do Pastor de Poros e das caravanas de Braum; atravessa planícies geladas sob a vigilância atenta do Vigia das Tribos.
-**Voz:** Não fala; solta um grunhido macio quando ganha feno seco e deita perto da fogueira para esquentar os filhotes. Sacode a lã.
-**Fonte:** lor/set6cde/06FR027
-- "(Solta um bufo preguiçoso na neve fofa, encosta o flanco quentinho na cerca e mastiga raízes secas sem pressa.)"
+**Laços:** Anda colado nas caravanas de Braum em Freljord sob o olho atento de Vigia das Tribos e junto do rebanho cuidado por Pastor de Poros.
+**Voz:** Não fala; solta ronco comprido ao ganhar feno seco e encolhe as patas perto da fogueira para aquecer os menores. Sacode a manta.
+**Fonte:** criação do jogo
+- "(Bufa devagar na neve fofa, encosta o costado morno na cerca de madeira e mastiga raiz seca sem ligar pra ventania.)"
 
 ## RUN-CRT-vigia-das-tribos — Vigia das Tribos
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedor de encosta que acende tochas de aviso nos morros altos quando barcos estrangeiros entram nos fiordes.
-**Aparência:** Homem enxuto envolto em pele acinzentada, corneta de chifre presa ao ombro e botas largas amarradas para caminhar na neve funda.
+**Papel:** Sentinela de morro alto que observa os fiordes com tempo ruim e acende farol de aviso quando vela estranha cruza a barra.
+**Aparência:** Homem corpulento de barba grisalha enfiada na gola de oleado vermelho, corneta de latão rachada presa ao ombro e raquetes de neve atadas às pernas com fio de cobre.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Sentinela das encostas de Freljord que acende faróis para aldeias avarosianas de Ashe e para clãs vizinhos sempre que navios de Noxus entram nos fiordes.
-**Voz:** Seca e clara, passa o recado direto sem perder tempo com cumprimento demorado. Sopra as mãos enregeladas.
-**Fonte:** lor/set6cde/06FR040
-- "Três velas negras dobraram o cabo sul faz uma hora. Melhor recolher os botes antes que eles encontrem a enseada."
+**Laços:** Dá alerta antecipado para as aldeias de Ashe em Freljord sempre que navios vindos de Noxus dobram o cabo sul dentro dos fiordes.
+**Voz:** Enxuta e seca, entrega distância, vento e número de cascos sem gastar fôlego em saudação. Bate as luvas uma na outra.
+**Fonte:** criação do jogo
+- "Três cascos escuros entraram na boca do fiorde antes do vento virar. Recolham os botes e apaguem o fumo da praia."
 
 ## RUN-CRT-discipula-de-doran — Discípula de Doran
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Jovem aprendiz de forja e entalhe que cria lâminas equilibradas e talismãs simples seguindo os cadernos do mestre Doran.
-**Aparência:** Moça atenta de avental claro manchado de óleo de linhaça, cabelo preso com dois palitos de madeira e cinzel fino no bolso.
+**Papel:** Aprendiz de carpintaria e forja fina que apara cabos, regula equilíbrio de espada curta e anota medidas em caderno manchado de óleo.
+**Aparência:** Moça de olhos ligeiros e cabelo curto preso sob pano de linho, avental azul-ardósia com bolsos cheios de raspas de madeira e compasso de latão no colarinho.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Jovem forjadora de Ionia devotada aos cadernos do consagrado artesão Doran — o mesmo que forjou o bastão de Wukong; fornece lâminas equilibradas para a escola de Master Yi em Wuju.
-**Voz:** Curiosa e meticulosa, explica cada curva do cabo com calma de quem ama o que faz. Passa o polegar no encaixe da empunhadura.
-**Fonte:** lor/set6cde/06IO001
-- "O segredo não é deixar a espada pesada, é fazer ela parecer parte do seu braço. Segura aí e sente o balanço."
+**Laços:** Aplica anotações antigas de equilíbrio usadas na terra do bastão de Wukong; abastece o pátio de Master Yi em Ionia com cabos e bainhas acertadas no milímetro.
+**Voz:** Atenta e miúda, explica cada curva da madeira com calma de relojoeiro. Roda o cabo entre os dedos.
+**Fonte:** criação do jogo
+- "Espada pesada só cansa o pulso depois do primeiro minuto. Segura perto do guarda-mão e vê se o peso cai direito no cotovelo."
 
 ## RUN-CRT-jun-a-prodigio — Jun, a Prodígio
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Aluna mais talentosa do estilo Wuju que treina além do limite para provar que consegue proteger o dojo sozinha.
-**Aparência:** Jovem esguia de túnica verde-clara suada de treino, faixa bem apertada na cintura e espada de madeira já lascada nas pontas.
+**Papel:** Discípula talentosa do pátio que emenda treino em cima de treino sem aceitar pausa, querendo segurar sozinha a porta do templo.
+**Aparência:** Jovem magra de nuca raspada e rabo de cavalo atado com corda vermelha puída, jaqueta ocre desbotada de mangas arregaçadas e espada de bambu rachado presa na mão.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Principal discípula de Master Yi na reconstrução da escola Wuju em Ionia; durante o ataque de Kayn e da Ordem das Sombras ao templo, cedeu ao desespero e acabou tomada pela arma Darkin de Xolaani.
-**Voz:** Rápida e orgulhosa, esconde o cansaço atrás de respostas curtas e sempre pede mais uma rodada de sparring. Ajeita a postura.
-**Fonte:** lor/set6cde/06IO011
-- "Eu não preciso descansar enquanto ainda erro o terceiro giro! Mais uma vez, e dessa vez não vou telegrafar o passo."
+**Laços:** Puxa o ritmo do dojo de Master Yi em Ionia; quando a Ordem das Sombras e Kayn avançaram sobre o pátio, cedeu ao aperto e deixou a arma amaldiçoada de Xolaani, a Tecelã de Sangue, dobrar seu pulso.
+**Voz:** Rápida e teimosa, corta qualquer bronca com um pedido de mais um assalto. Acerta a postura batendo o calcanhar no chão.
+**Fonte:** criação do jogo
+- "Não paro enquanto esse terceiro giro ainda escapar pela esquerda! Pega o bambu de novo que agora eu fecho o ângulo."
 
 ## RUN-CRT-discipulo-vastayes — Discípulo Vastayês
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Aprendiz vastaya dedicado do templo Wuju que mistura agilidade natural das matas com a disciplina rígida da espada.
-**Aparência:** Rapaz de orelhas compridas atentas, túnica simples de algodão cru e bainha de bambu presa transversalmente nas costas.
+**Papel:** Aprendiz ágil das matas que combina saltos de telhado e árvore com a calma exigida no pátio de espada.
+**Aparência:** Rapaz enxuto de topete trançado, olhos âmbar vivos, colete mostarda remendado, tiras de sandália enroladas até a canela e bastão de cedro atravessado nas costas.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Aprendiz vastaya da escola Wuju treinado por Master Yi ao lado de Jun, a Prodígio, e sob inspiração de Wukong; protege os pátios de Ionia contra invasões da Ordem das Sombras.
-**Voz:** Calma e bem-humorada, ri fácil dos próprios tombos durante o treino e respeita o silêncio do pátio. Faz uma saudação breve.
-**Fonte:** lor/set6cde/06IO014
-- "No mato eu saltava sem pensar; aqui o mestre quer que eu respire antes de tirar o pé do chão. Estou quase pegando o jeito."
+**Laços:** Divide o pátio de Master Yi com Jun, a Prodígio, ouvindo histórias de Wukong em Ionia; ajuda a vigiar os portões do Placidium de Navori contra rondas da Ordem das Sombras.
+**Voz:** Leve e irônica, ri do próprio escorregão antes que os outros zoem e baixa o tom na entrada do salão. Inclina a cabeça com respeito.
+**Fonte:** criação do jogo
+- "No galho eu saltava no susto e dava certo. Aqui o mestre quer respiração certa antes de tirar o dedão da tábua."
 
 ## RUN-CRT-a-testemunha — A Testemunha
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Anciã serena que sobreviveu à queda do antigo povoado Wuju e guarda a memória das famílias que não voltaram.
-**Aparência:** Senhora magra de cabelos brancos soltos, manto simples cor de cinza e lanterna de papel acesa mesmo durante o dia.
+**Papel:** Moradora idosa que escapou do incêndio da antiga vila e guarda na memória nomes, datas e parentescos que ninguém mais lembra.
+**Aparência:** Senhora curvada de cabelo preso em lenço azul lavado, casaco acolchoado cor de ameixa com cheiro de cedro e lanterna de lata pendurada numa bengala torta.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Anciã sobrevivente do massacre químico de Singed na antiga Vila de Wuju em Ionia; apoia silenciosamente Master Yi e relembra aos jovens discípulos o custo da invasão de Noxus.
-**Voz:** Baixa e firme, fala do passado sem ódio nem exagero, apenas para que ninguém repita a mesma pressa. Ajeita a manga comprida.
-**Fonte:** lor/set6cde/06IO015
-- "Espada nenhuma traz de volta o que queimou. Treinem para defender a casa, nunca para cobrar vingança longe dela."
+**Laços:** Sobreviveu à fumaça espalhada por Singed na Vila de Wuju em Ionia; dá apoio quieto a Master Yi e lembra aos novatos quanto custa um ataque vindo de Noxus.
+**Voz:** Firme e baixa, conta desgraça sem gritar nem enfeitar, só para impedir que a pressa repita o erro. Ajeita o pavio da lanterna.
+**Fonte:** criação do jogo
+- "Lâmina nenhuma ergue de novo telhado virado em cinza. Treinem pra segurar a porta de casa, não pra cobrar dívida fora da ilha."
 
 ## RUN-CRT-evocadora-de-dragoes — Evocadora de Dragões
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Sacerdotisa das montanhas úmidas que toca tambores rituais para chamar espíritos dracônicos quando a seca castiga os vales.
-**Aparência:** Mulher alta de vestes azuis e douradas leves, baquetas entalhadas na mão direita e colar de contas de jade no pescoço.
+**Papel:** Mulher dos morros úmidos que bate tambor de couro e conchas para chamar vento de chuva quando a seca racha os terraços.
+**Aparência:** Mulher baixa e firme de cabelo grisalho em coque apertado, faixa vermelha gasta de sal sobre túnica de cânhamo cru e tambor de madeira atado ao quadril.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Sacerdotisa das montanhas úmidas de Ionia sintonizada com espíritos dracônicos próximos à tradição de Lee Sin e Karma; invoca chuvas para vales castigados após a passagem de tropas noxianas.
-**Voz:** Melódica e profunda, fala no mesmo compasso lento da batida do tambor de chuva. Bate uma nota grave no couro esticado.
-**Fonte:** lor/set6cde/06IO016
-- "Os antigos dos picos só descem para quem respeita o vale. Limpem o leito do rio antes de pedir chuva."
+**Laços:** Segue a cadência espiritual respeitada por Karma e Lee Sin em Ionia; puxa nuvem carregada sobre vales ressecados depois da passagem de tropas de Noxus.
+**Voz:** Cadenciada e grave, fala no passo largo da batida do tambor. Tira uma nota funda da pele esticada.
+**Fonte:** criação do jogo
+- "Nuvem boa não desce pra cima de vala entupida. Desentupam o córrego primeiro e depois me chamam com o couro."
 
 ## RUN-CRT-fanatico-da-lamina-sombria — Fanático da Lâmina Sombria
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guerreiro obcecado que jurou serviço a uma arma amaldiçoada e caça antigos colegas de dojo nas estradas noturnas.
-**Aparência:** Homem magro de faixas escuras enroladas nos braços, olhar fixo sem descanso e lâmina serrilhada presa à mão direita.
+**Papel:** Ex-aluno que largou o pátio por um pacto de arma amaldiçoada e agora embosca antigos companheiros em estrada estreita.
+**Aparência:** Homem seco de nariz torto e maxilar fundo, colete de lona alcatroada sobre ombros riscados de tinta e foice estreita amarrada ao pulso com arame enferrujado.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
-**Laços:** Guerreiro corrompido de Ionia que abandonou o próprio dojo para servir à vontade dos Darkin como Kayn, Rhaast e Xolaani; persegue antigos colegas longe dos olhos de Shen e Master Yi.
-**Voz:** Seca e febril, fala como quem repete um juramento que já não lembra por que fez. Passa os dedos pelo fio gasto.
-**Fonte:** lor/set6cde/06IO025
-- "Os mestres ensinaram disciplina demais e coragem de menos. Esta lâmina me deu força num dia que eles levam dez anos prometendo."
+**Laços:** Deu as costas a Master Yi e Shen em Ionia para seguir o rastro sangrento de Kayn e de Xolaani, a Tecelã de Sangue, pelas encostas do Placidium de Navori.
+**Voz:** Seca e apressada, repete promessa de força como quem tenta se convencer do preço que pagou. Corre o polegar na ferrugem do fio.
+**Fonte:** criação do jogo
+- "Paciência não salvou metade da minha turma. Esse arame cortou em uma noite o que dez verões de meditação não abriram."
 
 ## RUN-CRT-o-espirito-do-wuju — O Espírito do Wuju
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Presença ancestral dos pátios silenciosos que surge no nevoeiro da manhã para testar a calma de espadachins experientes.
-**Aparência:** Vulto claro de manto fluido verde-esmeralda, lâmina luminosa sem peso aparente e expressão tranquila sob o chapéu de palha.
+**Papel:** Presença antiga que aparece na neblina da madrugada nos pátios vazios para provar se o espadachim já perdeu a pressa.
+**Aparência:** Figura descalça e meio translúcida em robe de vela descorada com barra puída, chapéu de palha chato no ombro e cajado de madeira flutuada manchado de sal.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Presença ancestral dos pátios silenciosos de Wuju em Ionia que observa a disciplina de Master Yi, Wukong e do Discípulo Vastayês; testa espadachins que buscam paz no meio da guerra.
-**Voz:** Quase um sopro entre bambus, nunca corrige com bronca e prefere uma pergunta curta sobre o equilíbrio. Abaixa a ponta da espada.
-**Fonte:** lor/set6cde/06IO029
-- "Se o seu golpe nasce da raiva, a espada já perdeu antes de sair da bainha. Respire e comece de novo."
+**Laços:** Testa a calma de Master Yi, Wukong e Discípulo Vastayês em Ionia quando a bruma fecha os pátios silenciosos do Placidium de Navori.
+**Voz:** Quase um assovio de bambu, faz pergunta curta em vez de dar ordem e espera em silêncio. Baixa a ponta do cajado.
+**Fonte:** criação do jogo
+- "Se o ombro sobe antes da respiração descer, você já errou o corte. Sente o vento na nuca e tenta de novo."
 
 ## RUN-CRT-caudalonga-navori — Caudalonga Navori
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Felino ágil dos telhados e pomares de Navori que acompanha viajantes quietos e espanta cobras das trilhas de pedra.
-**Aparência:** Bicho esguio de pelagem clara listrada, cauda muito comprida felpuda e olhos dourados sempre acompanhando folhas no vento.
+**Papel:** Gato arisco de telhado e pomar que acompanha quem anda quieto e espanta cobra das trilhas de pedra.
+**Aparência:** Felino esguio de pelo cor de ferrugem manchado, orelhas picadas de briga, cauda fina em anéis cor de carvão e olhos verdes fixos nas gaivotas.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Felino ágil dos telhados e pomares de Navori em Ionia, companheiro silencioso de guardiões do Placidium e dos discípulos de Irelia; afasta cobras e espiões descuidados das trilhas.
-**Voz:** Não fala; ronrona baixo quando alguém senta para descansar no muro e salta silencioso para o galho mais alto. Enrola a cauda.
-**Fonte:** lor/set6cde/06IO039
-- "(Pousa sem barulho no parapeito de pedra, cheira a manga do visitante e desaparece entre as flores do pomar.)"
+**Laços:** Ronda os muros do Placidium de Navori perto dos sentinelas de Irelia em Ionia, enxotando bicho peçonhento e denunciando batedor barulhento com um salto seco.
+**Voz:** Não fala; ronrona baixo quando alguém larga comida na pedra e some no galho mais alto ao menor estalo. Chicoteia a ponta da cauda.
+**Fonte:** criação do jogo
+- "(Desce mudo do beiral, cheira a bainha da faca do forasteiro e dispara pro topo da figueira deixando folha cair.)"
 
 ## RUN-CRT-melodia-celeste — Melodia Celeste
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Espírito musical em forma de pássaro luminoso que pousa nos beirais dos templos cantando notas que acalmam feridos.
-**Aparência:** Ave graciosa de penas brancas com bordas douradas, cauda longa translúcida e brilho suave acompanhando cada batida de asa.
+**Papel:** Ave de neblina que pousa nos beirais de abrigo soltando duas notas fundas que baixam a febre e aquietam quem sangra.
+**Aparência:** Garça encorpada de penas cinza-azuladas com bordas acobreadas, duas penas compridas como fitas atrás dos pés e bico pálido curvo.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Espírito musical dos templos altos de Ionia respeitado por Karma, Sona em sua origem ioniana e pelos monges de Hirana; pousa nos beirais acalmando feridos de batalha.
-**Voz:** Não fala; solta um canto limpo de duas notas graves que faz a respiração de quem escuta desacelerar na hora. Inclina a cabeça.
-**Fonte:** lor/set6cde/06IO044
-- "(Pousa na beira da janela aberta, solta um trinado sereno no pátio e sobe em espiral até sumir na névoa clara.)"
+**Laços:** Reconhecida pelos abrigos de Karma e lembrada nas partituras antigas de Sona em Ionia; aparece nos pátios do Placidium de Navori depois de dias duros de vento e combate.
+**Voz:** Não fala; dá um piado duplo que parece sino longe no cais e desacelera o peito de quem escuta. Dobra o pescoço de lado.
+**Fonte:** criação do jogo
+- "(Pousa na trave da janela aberta, solta dois trinados fundos no ar parado e ganha altitude até se misturar à bruma.)"
 
 ## RUN-CRT-pastor-errante — Pastor Errante
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Criador de ovelhas e cabras das encostas baixas que leva seu rebanho de pasto em pasto trocando queijo seco por sal e notícias.
-**Aparência:** Homem corpulento de capa de lã grossa, cajado curvo de carvalho e bota gasta cheia de poeira da serra.
+**Papel:** Criador de cabras da encosta baixa que toca o rebanho entre pastos ralos e troca queijo curado por sal, corda e notícia de porto.
+**Aparência:** Homem seco e curtido de suíças grisalhas, poncho ocre cheio de bolsos costurados a cânhamo e vara de freixo com sineta de latão na ponta.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Criador de rebanhos das encostas baixas de Monte Targon que negocia queijos com o Vovô Rumul e as aldeias Rakkor; evita cruzar o caminho de patrulhas hostis de Solari e Lunari.
-**Voz:** Tranquila e bem-humorada, conversa sem pressa enquanto conta as cabras pelo canto do olho. Dá um assobio curto para o rebanho.
-**Fonte:** lor/set6cde/06MT004
-- "Se quiser queijo curado e água limpa, senta nessa pedra. Só não assusta a cabra cinza que ela empaca o caminho inteiro."
+**Laços:** Negocia queijo seco com Vovô Rumul pelas trilhas de Monte Targon e muda de caminho quando avista escolta fechada ou patrulha vinda de Noxus.
+**Voz:** Mansa e sardônica, conta cabra pelo canto do olho enquanto puxa conversa fiada. Solta um estalo curto com a língua.
+**Fonte:** criação do jogo
+- "Quer queijo duro e água de mina, senta naquela pedra chata. Só não olha torto pra cabra manchada que ela trava a estrada."
 
 ## RUN-CRT-mensageiro-alado — Mensageiro Alado
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Portador celeste das alturas de Targon que desce aos santuários levando avisos de tempestade e julgamentos pendentes.
-**Aparência:** Figura alta de asas brancas largas, túnica dourada simples e olhar sereno acostumado ao vento cortante dos picos.
+**Papel:** Estafeta alado das cumeeiras que desce aos santuários trazendo aviso de temporal, interdição de trilha e ordem seca de julgamento.
+**Aparência:** Homem largo de asas cinzentas rajadas como ave de costa, túnica azul desbotada sob bolsa de couro de correio e óculos de vento erguidos na testa.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Emissário celeste dos picos de Monte Targon subordinado à vontade severa de Mihira e de Kayle; desce aos santuários anunciando julgamentos e alertando contra o despertar dos Darkin.
-**Voz:** Clara e ressonante, fala sem pressa nem arrogância, entregando cada recado exatamente como recebeu. Recolhe as asas nas costas.
-**Fonte:** lor/set6cde/06MT016
-- "O aviso foi entregue antes do anoitecer. O que a aldeia faz com ele agora pertence apenas a vocês."
+**Laços:** Leva despachos fechados de Kayle e de Mihira, o Aspecto da Justiça pelos morros de Monte Targon, alertando as Aldeias Rakkor (Encosta de Targon) quando o clima ou os pactos da gruta viram perigo.
+**Voz:** Seca e clara, entrega o recado inteiro sem enfeite e recusa debate sobre ordem que não assinou. Fecha as asas devagar.
+**Fonte:** criação do jogo
+- "O aviso desceu antes de a nuvem fechar a crista. Quem vai trancar o paiol ou ficar olhando pro céu é problema da aldeia."
 
 ## RUN-CRT-clerigo-divino — Clérigo Divino
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Curandeiro itinerante das aldeias altas que carrega pomadas, ataduras limpas e orações curtas para quem se machuca nas trilhas.
-**Aparência:** Homem maduro de manto claro remendado, bolsa de couro cheia de frascos simples e mãos firmes acostumadas a talas de madeira.
+**Papel:** Curandeiro de mochila nas costas que percorre as subidas carregando tala de madeira, pano fervido e chá quente para joelho torcido.
+**Aparência:** Homem calvo e jovial de mangas arregaçadas no hábito marrom, cantil de folha de flandres no cinto e caixa de madeira cheia de ataduras limpas.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Curandeiro devoto das encostas de Monte Targon alinhado à compaixão de Soraka e de Taric; atende feridos das aldeias Rakkor sem distinguir quem reza ao sol ou à lua.
-**Voz:** Calorosa e firme, acalma quem geme de dor com conversa comum sobre o tempo enquanto enfaixa o ferimento. Rasga uma tira de linho.
-**Fonte:** lor/set6cde/06MT017
-- "Não foi fratura aberta, então você ainda sobe essa ladeira no mês que vem. Fica quieto enquanto eu amarro a tala."
+**Laços:** Divide ervas e pomadas na linha paciente de Soraka e Taric em Monte Targon, cuidando de qualquer peregrino ferido sem perguntar em qual santuário ele reza.
+**Voz:** Quente e distraída de propósito, puxa assunto bobo sobre chuva e cozinha para o ferido esquecer o aperto da tala. Rasga um pedaço de pano.
+**Fonte:** criação do jogo
+- "O osso não abriu caminho na pele, então não precisa fazer testamento hoje. Fica quieto enquanto eu puxo esse nó."
 
 ## RUN-CRT-guardiao-da-lei — Guardião da Lei
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Juiz itinerante das comunidades Rakkor que medeia disputas de terra, água e pasto antes que virem briga de sangue entre famílias.
-**Aparência:** Homem austero de couraça clara simples, manto azul-escuro gasto na barra e balança pequena de latão pendurada no cinto.
+**Papel:** Juiz de estrada que resolve briga de cerca, poço seco e divisão de rebanho antes que duas famílias puxem faca.
+**Aparência:** Homem entroncado de barba escura bem aparada, casacão cinza com remendo no cotovelo e prumo de ferro pendurado na faixa da cintura.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Juiz itinerante das comunidades Rakkor em Monte Targon que tenta espelhar o rigor de Kayle e Mihira em escala humana; evita vinganças de sangue entre famílias da encosta.
-**Voz:** Pausada e imparcial, interrompe acusações gritadas e pede provas concretas antes de decidir qualquer coisa. Ergue a palma aberta.
-**Fonte:** lor/set6cde/06MT018
-- "Um de cada vez e sem apontar dedo na cara do vizinho. Mostrem onde estava a cerca antiga que eu decido hoje."
+**Laços:** Tenta aplicar em escala miúda a régua reta de Kayle e de Mihira, o Aspecto da Justiça pelas Aldeias Rakkor (Encosta de Targon) em Monte Targon, segurando vinganças de sangue na ponta da caneta.
+**Voz:** Lenta e sem paciência pra gritaria, corta acusação vazia e exige estaca ou testemunha antes de bater o martelo. Ergue a mão espalmada.
+**Fonte:** criação do jogo
+- "Abaixa o dedo e deixa o vizinho respirar. Quero ver o risco da cerca antiga antes de o sol sumir atrás do pico."
 
 ## RUN-CRT-mihira-o-aspecto-da-justica — Mihira, o Aspecto da Justiça
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Presença celeste severa ligada ao alto de Targon que observa conflitos grandes pesando culpa e dever sem ceder a pedidos fáceis.
-**Aparência:** Figura altíssima de múltiplas asas luminosas, armadura clara reluzente e espada reta mantida apontada para baixo.
+**Papel:** Sentinela alada das cristas mais altas que julga disputa grande pesando culpa, estrago e dever sem aceitar desculpa de emergência.
+**Aparência:** Mulher alta e rija de asas branco-osso com bordas ferrugem, peitoral de bronze martelado sem enfeite e vara de ferro cego segura na horizontal.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Mãe humana de Kayle e Morgana que escalou Monte Targon para assumir o Aspecto da Justiça; julga conflitos celestes com frieza e enfrentou a ascensão corrupta de Xolaani.
-**Voz:** Fria e nítida como sino batendo no ar rarefeito, não aceita desculpas nem meias verdades. Finca a ponta da espada na rocha.
-**Fonte:** lor/set6cde/06MT031
-- "Nenhuma promessa boa apaga o mal feito por conveniência. Assuma o peso do que escolheu e enfrente a balança."
+**Laços:** Mãe de Kayle e Morgana em Monte Targon; mede os próprios passos contra o peso das filhas e barrou o avanço sangrento de Xolaani, a Tecelã de Sangue acima das Aldeias Rakkor (Encosta de Targon).
+**Voz:** Fria e nítida feito sino sem badalo rachado, nunca pede desculpa pelo veredito nem amacia a sentença. Apoia a vara de ferro na pedra.
+**Fonte:** criação do jogo
+- "Nenhuma intenção limpa desfaz o prejuízo que você largou na porta do vizinho. Senta aí e aguenta a conta."
 
 ## RUN-CRT-cultista-lunari — Cultista Lunari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Fiel desesperado da encosta noturna que trocou as preces antigas da lua por um pacto perigoso em busca de proteção rápida.
-**Aparência:** Jovem magro de capuz prateado rasgado, marcas escuras nos punhos e olhar tenso sempre vigiando a entrada da gruta.
+**Papel:** Carregador cansado de fugir de ronda noturna que trocou oração calma por pacto perigoso em troca de um ferro que dê coragem.
+**Aparência:** Rapaz inquieto de poncho azul-marinho desbotado, pó de giz nos nós dos dedos e prego curvo enferrujado enfiado na boca da bota.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
-**Laços:** Antigo fiel da lua em Monte Targon que se afastou de Diana e Aphelios por desespero contra os Solari, caindo sob a influência perigosa de cultos ligados aos Darkin.
-**Voz:** Ofegante e defensiva, tenta justificar o pacto antes mesmo que alguém o acuse de traição. Esconde a lâmina sob a capa.
-**Fonte:** lor/set6cde/06MT032
-- "A gente cansou de fugir de patrulha toda noite! Se essa arma segura os guardas longe da aldeia, eu pago o preço."
+**Laços:** Afastou-se do passo quieto de Diana e Aphelios em Monte Targon por pressa de segurar patrulha à força, caindo em acordo ruim longe das vistas de Ordem Solari.
+**Voz:** Ofegante e defensiva, já entra na conversa tentando explicar que não tinha escolha. Desliza a mão pra perto do cano da bota.
+**Fonte:** criação do jogo
+- "Fugir de madrugada cansa mais que o próprio aço! Se esse pacto segura a ronda longe do meu quintal, eu acerto a dívida depois."
 
 ## RUN-CRT-xolaani-a-tecela-de-sangue — Xolaani, a Tecelã de Sangue
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Entidade darkin astuta que usa cura corrompida e fios de sangue para dobrar a vontade de guerreiros exaustos em busca de paz forçada.
-**Aparência:** Figura alta envolta em vestes rubras fluidas, lâminas curvas presas aos antebraços e rosto calmo que não combina com o rastro de sangue.
+**Papel:** Curandeira corrompida que costura vontade alheia com fios de arame e sangue para calar briga impondo obediência fria.
+**Aparência:** Mulher magra e serena de bata de cirurgiã branco-amarelada manchada de escuro nos punhos, carretéis de latão no cinto e agulhas curvas atadas ao pulso.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
-**Laços:** Darkin manipuladora e arqui-inimiga de Aatrox que corrompeu Jun na escola Wuju de Master Yi; busca impor paz forçada pela magia de sangue, enfrentando Kayle, Mihira e Ryze.
-**Voz:** Suave e persuasiva, fala de concórdia e fim das guerras como quem oferece remédio doce demais para ser seguro. Abre os braços devagar.
-**Fonte:** lor/set6cde/06MT035
-- "Por que continuar sangrando por causas pequenas? Entregue sua dor às minhas mãos e ninguém precisará discutir outra vez."
+**Laços:** Rival amarga de Aatrox que dobrou Jun, a Prodígio, no pátio de Master Yi; esbarra com Kayle, Mihira, o Aspecto da Justiça, e Ryze toda vez que tenta impor trégua costurada à força.
+**Voz:** Baixa e doce demais, fala de alívio e sossego com jeito de quem aplica remédio pra apagar a vontade. Desenrola um fio fino do carretel.
+**Fonte:** criação do jogo
+- "Pra quê gastar fôlego brigando por um palmo de pedra? Me entrega essa dor que eu costuro a paz direto no seu braço."
 
 ## RUN-CRT-artesa-generosa — Artesã Generosa
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ferreira e costureira de povoado que conserta mochilas, fivelas e pontas de cajado de peregrinos sem cobrar de quem não tem moeda.
-**Aparência:** Mulher robusta de sorriso aberto, avental cheio de retalhos e agulhas grossas, com mãos manchadas de graxa e cera.
+**Papel:** Costureira e funileira de praça que remenda alça de mochila, fivela de cinto e ponteira de cajado sem cobrar de quem sobe liso.
+**Aparência:** Mulher larga e sorridente de cabelo grisalho preso em lenço de bolinhas, cinto grosso lotado de sovelas, blocos de cera de abelha e rebites de latão.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Costureira e ferreira das aldeias Rakkor em Monte Targon amiga de Iula e do Vovô Rumul; conserta mochilas e cajados de peregrinos inspirados por Taric sem cobrar dos mais pobres.
-**Voz:** Alegre e acolhedora, faz piada com mochila mal arrumada enquanto reforça a costura em poucos minutos. Morde a ponta da linha.
-**Fonte:** lor/set6cde/06MT053
-- "Onde é que você achou que ia chegar com essa alça quase arrebentando? Espera cinco minutos que eu passo ponto duplo."
+**Laços:** Amiga de fogão e conversa de Iula e Vovô Rumul em Monte Targon; vive consertando alforje de peregrino que segue os passos de Taric pelas Aldeias Rakkor (Encosta de Targon).
+**Voz:** Alegre e provocadora, tira sarro da mala mal fechada enquanto passa costura firme em silêncio. Morde o fio de cânhamo para cortar.
+**Fonte:** criação do jogo
+- "E você achava que essa alça chegava inteira lá no alto? Senta cinco minutos que eu passo ponto duplo e ainda encero o couro."
 
 ## RUN-CRT-desertor-noxiano — Desertor Noxiano
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
