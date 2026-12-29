@@ -1883,178 +1883,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-jhin-audiencia-cativa — Audiência Cativa (Jhin E)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: B · campeão: Jhin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O atirador oculta uma flor de lótus no piso que desabrocha ao sentir passos, prendendo o invasor num redemoinho lento antes de detonar em pétalas cortantes. Sempre que Jhin abate um adversário principal, outra flor nasce sob o corpo caído.
-**Custo e limite:** A explosão demora a fechar depois do clique inicial, permitindo que qualquer caminhante atento saia do círculo antes da flor arrebentar.
+**Efeito narrativo:** O atirador esconde no tabuado uma armadilha em forma de roseta que gira assim que sente passo em cima, travando o intruso numa lentidão arrastada antes de explodir em lascas. Sempre que um adversário principal tomba diante do tiro, outra roseta brota sob o corpo.
+**Custo e limite:** O pavio demora um bom suspiro depois do estalo inicial, então caminhante atento larga o círculo antes que o meio rebente.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Jhin#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jhin-aclamacao — Aclamação (Jhin R)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: A · campeão: Jhin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Jhin finca o joelho, acopla o cano longo ao ombro e abre um leque vasto de visão para disparar quatro tiros retilíneos de alcance impressionante. Os três primeiros retardam o avanço inimigo, e a quarta bala cai como sentença esmagadora em feridos.
-**Custo e limite:** Enquanto apresenta o espetáculo, o atirador fica completamente cravado no chão com as costas desprotegidas contra quem flanquear por trás.
+**Efeito narrativo:** O franco-atirador dobra o joelho, encaixa o cano comprido no ombro e abre um leque largo para disparar quatro tiros retos de distância absurda. Os três primeiros travam a corrida do alvo, e o quarto cai como pancada dobrada em quem já está machucado.
+**Custo e limite:** Durante os disparos ele fica pregado no piso sem poder virar as costas, presa fácil para quem flanquear pelo canto cego.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Jhin#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jinx-anime-se — Rojão de Boca de Cação (Jinx P)
 `sistema: arsenal_vigilante · escola: Alquimia Quimtec de Zaun · estágio: 1 · rank: C · campeão: Jinx · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Toda vez que Jinx ajuda a derrubar um rival, uma estrutura ou uma fera colossal, a adrenalina dispara em suas veias: os pés voam pelo piso e as armas cuspem chumbo em velocidade maníaca.
-**Custo e limite:** Sem queda recente para alimentar a euforia, a garota volta a depender do passo comum e vira alvo fácil se ficar colada na linha de frente.
+**Efeito narrativo:** Toda vez que a atiradora ajuda a botar abaixo um rival, uma defesa ou um bicho graúdo, o sangue sobe feito pólvora acesa: os pés disparam pelo convés e o gatilho cospe chumbo num frenesi descontrolado.
+**Custo e limite:** Sem queda fresca para acender a pressa, volta ao passo comum e vira alvo mole se parar colada na briga.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Jinx#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jinx-trocando — Trocando! (Jinx Q)
 `sistema: arsenal_vigilante · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: B · campeão: Jinx · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Jinx alterna o ombro entre a metralhadora Pow-Pow, que engata ritmo frenético disparo após disparo de perto, e o lançador Fishbones, cujos foguetes alcançam longe e explodem em roda ao redor da vítima.
-**Custo e limite:** Os foguetes do Fishbones devoram a reserva depressa e perdem a cadência rápida da metralhadora se ela insistir neles o tempo todo.
+**Efeito narrativo:** A combatente alterna o ombro entre a metralhadora de canos curtos, que acelera tiro após tiro de perto, e o morteiro leve de foguetes, cujo projétil vai bem mais longe e estoura em círculo ao redor da presa.
+**Custo e limite:** Os foguetes secam a reserva num piscar e cobram cadência bem mais lenta que a catraca curta quando usados sem parar.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Jinx#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jinx-zap — Zap! (Jinx W)
 `sistema: arsenal_vigilante · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: B · campeão: Jinx · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com um sorriso torto, Jinx saca a pistola de choques e manda uma faísca fina em linha reta que revela, sacode e pesa os passos do primeiro alvo atingido. Quanto mais embalado o gatilho dela, mais depressa sai o disparo.
-**Custo e limite:** Qualquer tropa ou obstáculo na frente absorve o feixe inteiro, e a demora curta para apontar entrega o traço luminoso antes da saída.
+**Efeito narrativo:** Sacando a pistola de choque, a atiradora manda um risco fino de faísca em linha reta que delata, sacode e pesa o andar do primeiro alvo atingido. Quanto mais quente está o ritmo dos tiros dela, mais seco sai o estalo.
+**Custo e limite:** Qualquer bucha de canhão ou pilastra na reta engole o feixe inteiro, e a piscada antes do disparo avisa exatamente onde o risco vai passar.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Jinx#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jinx-mordidinha-flamejante — Caranguejos de Faísca! (Jinx E)
 `sistema: arsenal_vigilante · escola: Alquimia Quimtec de Zaun · estágio: 3 · rank: B · campeão: Jinx · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Jinx atira três granadas com mandíbulas metálicas em fileira no chão; ao armarem, abocanham os tornozelos de quem tentar atravessar, travando a corrida antes de explodir em faíscas e fumaça.
-**Custo e limite:** As peças levam um instante para travar os dentes no solo e somem sem morder ninguém se o oponente simplesmente contornar a fileira.
+**Efeito narrativo:** Três engenhocas de mandíbula dentada caem enfileiradas no chão; assim que travam as molas, mordem o tornozelo de quem cruza por cima, segurando a corrida antes de explodir em faísca e fumaça preta.
+**Custo e limite:** Levam um tempo curto para armar os dentes depois da queda e viram sucata inútil se o oponente der a volta na fileira.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Jinx#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jinx-super-mega-missil-da-morte — Super Mega Míssil da Morte! (Jinx R)
 `sistema: arsenal_vigilante · escola: Alquimia Quimtec de Zaun · estágio: 5 · rank: A · campeão: Jinx · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Jinx apoia o lançador gigante e despacha um foguete pintado com sorriso demente que corta o horizonte ganhando força durante o voo. No impacto contra o primeiro rival principal, a explosão pune em dobro quem já sangra.
-**Custo e limite:** À queima-roupa o míssil ainda não acelerou e fere muito menos, além de cruzar o céu deixando um rastro berrante fácil de desviar de longe.
+**Efeito narrativo:** O lançador de ombro cospe um foguete pintado de boca aberta que corta o horizonte e ganha embalo a cada metro voado. Ao bater no primeiro rival graúdo, o estouro cobra pedágio pesado de quem já sangra.
+**Custo e limite:** Disparado de perto demais, quase não ganhou velocidade e arranha pouco — fora o rastro gritante no céu que entrega a rota a léguas.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Jinx#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ksante-instinto-valente — Instinto Valente (Tarek Mansur P)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: Tarek Mansur · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Os golpes das técnicas de Tarek Mansur deixam uma rachadura luminosa sobre o rival por um breve tempo. Acertar o alvo marcado com pancada direta estoura o selo abrindo fenda profunda, ainda mais feroz quando ele abandona a guarda pesada.
-**Custo e limite:** A marca some se o adversário mantiver distância por um instante, exigindo pressão constante para transformar o sinal em estrago.
+**Efeito narrativo:** As pancadas das técnicas abrem uma fenda acesa no peito do rival por alguns instantes. Encaixar golpe direto no ponto marcado estoura o sinal e rasga fundo, batendo ainda mais feio quando o lutador larga a guarda fechada.
+**Custo e limite:** Se o adversário mantiver distância por um instante a rachadura apaga, obrigando quem bate a ficar em cima para cobrar o preço.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/KSante#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ksante-golpes-de-ntofo — Golpes de Ntofo (Tarek Mansur Q)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Tarek Mansur · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Tarek Mansur esmaga as tonfas de pedra à frente numa faixa curta, rachando o solo e atrasando quem fica na borda. Depois de encaixar duas batidas seguidas, a próxima levanta uma onda que puxa os inimigos direto contra seu peito.
-**Custo e limite:** Errar o ritmo ou esperar demais esfria a sequência inteira, obrigando o guerreiro a recomeçar as batidas antes de ganhar o puxão.
+**Efeito narrativo:** O guerreiro bate as duas armas pesadas de pedra à frente numa faixa curta, rachando o chão e atrasando quem encosta na borda. Encaixando duas batidas seguidas, a terceira ergue uma onda que puxa os inimigos direto contra o peito.
+**Custo e limite:** Errar o compasso ou demorar demais esfria a série inteira, forçando a começar as marretadas do zero antes do puxão.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/KSante#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ksante-criador-de-caminhos — Criador de Caminhos (Tarek Mansur W)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Tarek Mansur · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O guerreiro fecha os ntofós diante do corpo, absorvendo boa parte das pancadas enquanto resiste a qualquer empurrão. Ao soltar o fôlego, dispara como aríete em linha reta, arrastando e atordoando quem bloqueia a passagem.
-**Custo e limite:** Enquanto segura a defesa ele praticamente não sai do lugar e precisa escolher a reta exata antes da arrancada, sem conseguir curvar no meio do trajeto.
+**Efeito narrativo:** Fechando as travas de pedra diante do tronco, o combatente segura boa parte do castigo e firma as botas contra empurrão. Quando solta o ar, parte reto feito aríete, arrastando e deixando zonzo quem travar a passagem.
+**Custo e limite:** Enquanto fecha a guarda quase não anda e tem de mirar a reta antes de partir, sem jeito de virar no meio da arrancada.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/KSante#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ksante-passo-forte — Passo Forte (Tarek Mansur E)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: Tarek Mansur · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Tarek Mansur dá um arranco veloz cobrindo os ombros com um escudo de pedra erguida pelo impacto. Quando salta em direção a um aliado, o passo alcança mais longe e ainda veste o companheiro com a mesma proteção.
-**Custo e limite:** Sozinho ele não cruza muros espessos com esse avanço curto, dependendo da postura de combate ou de um parceiro bem colocado para ganhar fôlego.
+**Efeito narrativo:** Um arranco veloz ergue lascas de escudo nos ombros durante a corrida. Se o salto mirar um companheiro de equipe, vai mais longe e ainda veste o parceiro com a mesma chapa protetora.
+**Custo e limite:** Sem ajuda de postura ou de aliado bem posto, o avanço curto não cruza muro grosso nem salva quem ficou ilhado.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/KSante#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ksante-forma-irrestrita — Forma Irrestrita (Tarek Mansur R)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: Tarek Mansur · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Tarek Mansur estilhaça as tonfas em lâminas leves, agarra um adversário e o arremessa longe — atravessando até paredes grossas se houver pedra atrás. Isolado no duelo, sacrifica parte da própria couraça em troca de golpes vorazes, passo frenético e cortes rápidos.
-**Custo e limite:** Ficar sem a casca defensiva torna o guerreiro frágil fora do um contra um; se errar o arremesso para o meio do bando rival, não sobra fôlego para sair inteiro.
+**Efeito narrativo:** As travas pesadas se partem em duas lâminas leves; o lutador agarra o alvo e arremessa longe — atravessando até paredão se tiver rocha atrás. No mano a mano, troca metade da própria casca por cortes furiosos e pé bem mais solto.
+**Custo e limite:** Despido da couraça, apanha feio fora do duelo isolado; errar o arremesso e cair no meio da turma inimiga quase nunca tem volta.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/KSante#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kaisa-segunda-pele — Segunda Pele (Najla Dantas P)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 1 · rank: B · campeão: Najla Dantas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada tiro ou ferrão de Najla Dantas crava uma cicatriz de plasma violáceo no rival; quando o corpo acumula cinco marcas, o tecido arrebenta em corrosão brutal contra feridos. Conforme a caçadora se adapta ao ritmo da batalha, as três técnicas principais ganham mutações próprias.
-**Custo e limite:** As marcas precisam ser fechadas rápido antes que esfriem, e um oponente que evita imobilizações dos aliados de Najla Dantas atrasa bastante o estouro.
+**Efeito narrativo:** Cada tiro ou ferrão gruda uma pinta roxa corrosiva no rival; juntando cinco na mesma carne, o veneno estoura de uma vez abrindo rombo em quem já sangra. Conforme o corpo se molda ao ritmo da briga, as três técnicas centrais evoluem por conta própria.
+**Custo e limite:** As pintas apagam rápido se não forem fechadas logo, e adversário que escapa de agarrões dos aliados atrasa bastante o estouro.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Kaisa#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kaisa-chuva-icathiana — Chuva Icathiana (Najla Dantas Q)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: A · campeão: Najla Dantas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** As placas do ombro se abrem e cuspem uma revoada de mísseis guiados divididos entre todos os inimigos próximos. Se apenas uma presa estiver no círculo, o enxame inteiro converge sobre ela num bombardeio concentrado.
-**Custo e limite:** No meio de uma onda de soldados, os projéteis se espalham e perdem muito impacto contra o verdadeiro alvo.
+**Efeito narrativo:** As placas dos ombros se abrem e soltam uma revoada de dardos que perseguem todos os inimigos por perto. Se sobrar só uma presa na roda, a enxurrada inteira despenca no mesmo corpo.
+**Custo e limite:** No meio de uma multidão de peões, os tiros se espalham entre todos e chegam bem mais fracos no alvo que interessa.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Kaisa#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kaisa-exploradora-do-vazio — Agulha de Fenda Rasteira (Najla Dantas W)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 2 · rank: A · campeão: Najla Dantas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Najla Dantas dispara um jato fino e longuíssimo de plasma roxo que revela o alvo atingido e empilha cicatrizes no peito dele. Com a carapaça evoluída, o feixe marca ainda mais fundo e deixa a caçadora pronta para disparar outro logo em seguida se acertar um rival principal.
-**Custo e limite:** Um bicho ou escudo barato na trajetória engole o feixe inteiro, anulando tanto a marca quanto a chance de repetir o disparo.
+**Efeito narrativo:** Um feixe fino e comprido de luz roxa denuncia onde o inimigo se esconde e gruda marcas no tronco. Com a casca madura, risca ainda mais fundo e prepara outro disparo bem mais cedo se acertar um adversário principal.
+**Custo e limite:** Qualquer bicho ou barricada de madeira na frente engole o feixe inteiro e corta fora tanto a marca quanto a chance de repetir.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Kaisa#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kaisa-sobrecarga — Sobrecarga (Najla Dantas E)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 3 · rank: A · campeão: Najla Dantas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A carapaça aquece e dispara as pernas de Najla Dantas em corrida acelerada por um instante, devolvendo-a ao duelo com os braços zumbindo em ritmo vertiginoso. Depois de evoluir a armadura, o arranque também a oculta da vista por um piscar.
-**Custo e limite:** Durante a disparada ela não consegue atirar uma única flecha de plasma, precisando usar o impulso para se reposicionar em vez de fugir cega.
+**Efeito narrativo:** A carapaça esquenta e joga as pernas numa corrida curta, voltando logo em seguida ao duelo com os braços zumbindo em ritmo alto. Depois de amadurecida, a disparada ainda esconde o corpo da vista por um piscar.
+**Custo e limite:** Durante o embalo não sai um único disparo, obrigando a usar a pressa para achar ângulo melhor em vez de fugir às cegas.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Kaisa#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kaisa-instinto-assassino — Instinto Assassino (Najla Dantas R)
 `sistema: fator_mutante · escola: Mutação Quimtec e Simbiose do Vazio · estágio: 5 · rank: S · campeão: Najla Dantas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sobre qualquer adversário já riscado pelo plasma, Najla Dantas atravessa grande distância em linha quase instantânea até o lado escolhido e aterrissa envolta em um escudo resistente para concluir a caçada.
-**Custo e limite:** Sem marca acesa ninguém serve de destino para o mergulho, e cair atrás da linha inimiga sem rota de fuga transforma o escudo em mera sobrevida.
+**Efeito narrativo:** Contra qualquer rival já riscado pelas pintas roxas, o caçador atravessa longa distância quase sem dar tempo de olhar, aparecendo do lado escolhido coberto por um escudo firme para fechar a caçada.
+**Custo e limite:** Sem marca acesa ninguém vira ponto de salto, e cair atrás da fila inimiga sem saída transforma o escudo num fôlego curto demais.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Kaisa#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kalista-aprumo-marcial — Aprumo Marcial (Kalista P)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 1 · rank: B · campeão: Kalista · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada arremesso de lança embala um salto curto de Kalista na direção que quiser, emendando ataque e esquiva numa dança contínua. Ela também porta a Arpão de Vidro Preto para selar juramento de guerra com um companheiro escolhido.
-**Custo e limite:** Pés pesados ou ventos que seguram o passo encurtam o tamanho do salto, e cancelar a investida no meio do gesto não devolve o movimento.
+**Efeito narrativo:** Cada lança atirada dá embalo para um pulinho na direção escolhida, costurando ataque e esquiva numa ginga sem parada. Quem domina o ofício também leva o Arpão de Vidro Preto para selar voto de luta com um parceiro.
+**Custo e limite:** Pés pesados ou ventania que segura a passada encurtam o pulo, e abortar o gesto no meio não devolve o movimento perdido.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Kalista#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kalista-perfurar — Perfurar (Kalista Q)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 2 · rank: A · campeão: Kalista · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Kalista atira uma lança rápida e fina que rasga o ar em linha reta. Quando o ferro atravessa e derruba o primeiro alvo, continua o voo carregando todas as lanças já cravadas na vítima para dentro do próximo corpo.
-**Custo e limite:** Se a ponta parar num adversário resistente sem derrubá-lo, o projétil morre ali mesmo sem estender a fileira de espetos.
+**Efeito narrativo:** O braço arremessa uma haste leve e fina que vara o ar numa reta seca. Se o ferro derrubar o primeiro corpo no caminho, continua o voo arrastando consigo todas as hastes já cravadas na vítima para dentro do próximo alvo.
+**Custo e limite:** Se a ponta espetar alguém duro o bastante para seguir de pé, para ali mesmo sem emendar a fila.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Kalista#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kalista-vigia — Vigia (Kalista W)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 2 · rank: A · campeão: Kalista · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma alma de olhos pálidos parte em patrulha e avisa com um guincho se avistar inimigos escondidos na mata. Quando Kalista e o aliado jurado acertam o mesmo rival em sequência, o voto arranca uma fatia pesada do vigor da presa.
-**Custo e limite:** O espírito vigia apenas a rota traçada e se desfaz com facilidade sob golpes diretos; longe do parceiro jurado, a força do pacto se cala.
+**Efeito narrativo:** Um vulto pálido parte em ronda e dá um guincho se encontrar gente escondida na mata ou atrás do muro. Quando quem lançou e o aliado do voto batem no mesmo rival logo em seguida, o pacto arranca um pedaço graúdo de fôlego da presa.
+**Custo e limite:** O vigia patrulha só a faixa traçada e desmonta sob poucas pancadas; longe do parceiro jurado, a cobrança do voto fica muda.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Kalista#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kalista-lacerar — Lacerar (Kalista E)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 3 · rank: A · campeão: Kalista · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Todas as lanças espetadas na carne permanecem visíveis até Kalista fechar o punho e arrancá-las de uma só vez, dilacerando o corpo e pesando as pernas do rival. Se o rasgo derrubar alguém, o esforço zera na hora para puxar de novo.
-**Custo e limite:** Puxar cedo demais com poucas hastes cravadas desperdiça o ritmo da caçada e deixa a guerreira esperando antes de tentar outro arranque.
+**Efeito narrativo:** As hastes espetadas na carne continuam fincadas até o punho fechar e arrancá-las todas juntas, abrindo o corte e amarrando as pernas do rival. Derrubar alguém no puxão limpa a fadiga na hora para esticar outra vez.
+**Custo e limite:** Puxar cedo com pouca lança espetada desperdiça o ritmo e deixa o atacante de mãos vazias esperando novo ciclo.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Kalista#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kalista-chamado-do-destino — Chamado do Destino (Kalista R)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 5 · rank: S · campeão: Kalista · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Kalista recolhe o aliado jurado para junto de seu próprio espírito, tirando-o de golpes fatais por um momento. Logo depois o parceiro escolhe para onde voar e cai como cometa, erguendo e empurrando todos os rivais ao redor.
-**Custo e limite:** O juramento falha se o companheiro estiver longe demais da visão de Kalista, e um arremesso imprudente pode atirar o aliado sozinho no meio do cerco.
+**Efeito narrativo:** Quem firmou o voto recolhe o aliado jurado para junto do peito, salvando o parceiro de golpes mortais por um suspiro. Logo em seguida o companheiro aponta o rumo e mergulha como bala, jogando pelos ares quem estiver ao redor da queda.
+**Custo e limite:** O chamado falha se o parceiro sumir além do alcance de vista, e apontar mal joga o amigo sozinho dentro da boca do cerco.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Kalista#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-karma-impeto-ardente — Ímpeto Ardente (Karma P)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: B · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada golpe ou magia de Karma que encontra adversários principais aviva os dragões gêmeos em suas costas, abreviando o intervalo necessário até o próximo cântico do Mantra.
-**Custo e limite:** Afastar-se da troca ou bater apenas em soldados comuns deixa a roda parada e empurra o cântico para mais tarde.
+**Efeito narrativo:** Cada pancada ou magia encaixada em adversário principal acende os arcos duplos às costas do conjurador, encurtando a espera até poder soltar o próximo cântico dobrado.
+**Custo e limite:** Ficar longe da troca ou acertar apenas peões comuns deixa a roda quieta e empurra o próximo fôlego maior para depois.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Karma#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-karma-chama-interior — Chama Interior (Karma Q)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: A · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma esfera esmeralda explode ao encostar no primeiro alvo, ferindo e desacelerando todos na roda. Banhada pelo Mantra, ela cria um chão rachado em lentidão que detona outra vez com violência muito maior.
-**Custo e limite:** O projétil estoura no primeiro obstáculo à frente, e o trecho vibrante do Mantra dá tempo de escapar da explosão maior para quem reage depressa.
+**Efeito narrativo:** Uma bola cor de jade explode ao tocar o primeiro alvo, ferindo e travando quem anda por perto. Impulsionada pelo cântico dobrado, risca o chão em círculo lento que explode de novo com bem mais estrago.
+**Custo e limite:** Para no primeiro obstáculo à frente, e o trecho marcado pelo segundo estouro dá tempo de escapar para quem tira o pé depressa.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Karma#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-karma-decisao-absorta — Decisão Absorta (Karma W)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: A · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Karma estica um laço dourado até o inimigo próximo; se a corda aguentar até o fim sem se partir pela distância, prende os pés da presa no solo. Unida ao Mantra, a técnica ainda costura as feridas da própria Karma ao abrir e ao fechar o vínculo.
-**Custo e limite:** Um inimigo veloz quebra o cordão correndo para longe e anula tanto a amarra quanto a cura final.
+**Efeito narrativo:** Um cordão dourado se estica até o rival próximo; se aguentar até o fim sem partir pela distância, amarra as botas da presa no piso. Sob o cântico dobrado, ainda fecha feridas de quem lançou tanto ao abrir quanto ao fechar o laço.
+**Custo e limite:** Oponente ligeiro arrebenta a corda correndo para fora do raio e mata de uma vez a amarra e a cura final.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Karma#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-karma-inspiracao — Inspiração (Karma E)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: A · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
