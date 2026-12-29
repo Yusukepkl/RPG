@@ -4,6 +4,7 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 import {acervoIndexPlugin} from './src/server/acervoIndex';
+import {minifyGamePlugin} from './src/server/minifyGame';
 
 export default defineConfig(() => {
   return {
@@ -11,6 +12,7 @@ export default defineConfig(() => {
       react(),
       tailwindcss(),
       acervoIndexPlugin(path.resolve(__dirname, 'public')),
+      minifyGamePlugin(path.resolve(__dirname, 'dist')),
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.

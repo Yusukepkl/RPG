@@ -52,7 +52,7 @@ function indice() {
 function noCodigo(nome) {
   try {
     const out = execFileSync('git', ['grep', '-l', '-w', '-F', nome, '--', 'src', 'public/js', 'server.ts',
-      ':!public/js/00-codex-dados.js', ':!public/js/codex/textos.js'], { cwd: RAIZ, encoding: 'utf8' });
+      ':!public/js/00-codex-dados.js', ':!public/js/codex/'], { cwd: RAIZ, encoding: 'utf8' });
     return out.trim().split('\n').filter(Boolean);
   } catch { return []; }
 }
@@ -82,7 +82,7 @@ function arquivosCodigo() {
   const anda = (d) => { for (const n of fs.readdirSync(d, { withFileTypes: true })) {
     const p = path.join(d, n.name);
     if (n.isDirectory()) anda(p);
-    else if (/\.(js|ts|mjs)$/.test(n.name) && !/00-codex-dados\.js$|codex[\/]textos\.js$/.test(p)) out.push(p);
+    else if (/\.(js|ts|mjs)$/.test(n.name) && !/00-codex-dados\.js$|codex[\/][a-z]+\.js$/.test(p)) out.push(p);
   } };
   for (const d of ['public/js', 'src']) anda(path.join(RAIZ, d));
   if (fs.existsSync(path.join(RAIZ, 'server.ts'))) out.push(path.join(RAIZ, 'server.ts'));

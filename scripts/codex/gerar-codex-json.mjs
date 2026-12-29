@@ -1,10 +1,11 @@
 #!/usr/bin/env node
 // Gera os dados que o jogo lê a partir do códex único (docs/lore/codex).
 // Uso (na raiz do repositório): node scripts/codex/gerar-codex-json.mjs [--check]   (ou: npm run codex)
-// Saída, em dois arquivos:
-// - public/js/00-codex-dados.js (window.UVP_CODEX_DADOS): o que o jogo precisa para abrir.
+// Saída, em cinco arquivos:
+// - public/js/00-codex-dados.js (window.UVP_CODEX_DADOS): só o que a primeira tela precisa para abrir.
+// - public/js/codex/mundo.js, jutsus.js e lore.js: os pacotes de PACOTES, que o jogo baixa depois (UVP_PACOTES, em 01).
 // - public/js/codex/textos.js (window.UVP_CODEX_TEXTOS): a leitura da enciclopédia (Runeterra, as 12 culturas e o
-//   índice de tudo). O jogo só baixa este quando alguém abre a enciclopédia ou quando a IA vai narrar.
+//   índice de tudo). O jogo só baixa este quando alguém abre a enciclopédia ou pede a prosa da IA.
 // Com --check, só confere se as saídas estão em dia com docs/lore/codex (sai com 1 se não estiver).
 //
 // Como o códex é lido:
@@ -15,15 +16,28 @@
 // - Qualquer outra linha da entrada é lore livre (voz, história, acréscimos do Gemini).
 // - Linha que começa com [mestre] é só do mestre. Arquivos com "_" na frente, README.md e guias/
 //   são referência: ficam fora dos dados do jogo.
+// - As ilhas do Atlas e das culturas (sem "dados") viram a coleção ATLAS_NOVAS: ver ilhas-do-mapa.mjs.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { culturaSlug, slug, CULTURAS, MARES } from './comum.mjs';
+import { montarIlhasDoMapa, lerTabela, gravarTabela, ehIlhaDoMapa } from './ilhas-do-mapa.mjs';
 
 const ROOT = process.cwd();
 const SRC = path.join(ROOT, 'docs', 'lore', 'codex');
 const OUT = path.join(ROOT, 'public', 'js', '00-codex-dados.js');
-const OUT_TEXTOS = path.join(ROOT, 'public', 'js', 'codex', 'textos.js');
+const OUT_PASTA = path.join(ROOT, 'public', 'js', 'codex');
+const TEXTO_DE_ILHA = ['economy', 'currentConflict', 'background', 'rumorHook'];
+/**
+ * O que sai da abertura. `campos`: textos longos que ficam vazios em 00-codex-dados.js e vão em colunas, na mesma ordem
+ * da coleção. `listas`: coleções inteiras. Campo que a abertura do jogo lê (ex.: authority, que diz quem manda na ilha)
+ * não pode entrar aqui: scripts/test-primeira-tela.mjs confere.
+ */
+export const PACOTES = {
+  mundo: { janela: 'UVP_CODEX_MUNDO', campos: { ALL_ISLANDS: TEXTO_DE_ILHA, ATLAS_NOVAS: TEXTO_DE_ILHA, LIVING_CREWS_600: ['background', 'memberHistory'] } },
+  jutsus: { janela: 'UVP_CODEX_JUTSUS', listas: ['JUTSUS_CATALOG_3000'] },
+  lore: { janela: 'UVP_CODEX_LORE', lore: true }
+};
 // Marcos das culturas contam o fim antes de acontecer: quem conta ao jogador é o motor (UVP_CULTURE_ENGINE).
 const SO_MESTRE = [/^mundo\/arcos-2-a-5/, /^misterios\/segredos/, /^culturas\/[^/]+\/marcos/];
 const culturaNome = (s) => (CULTURAS.find(c => c[0] === s) || [])[2] || '';
@@ -104,8 +118,9 @@ export function lerCodex() {
       const prosa = new Map();
       const pub = []; const gm = [];
       let primeira = true;
+      let cab = '';
       for (const l of resto) {
-        if (primeira && /^`[^`]+`$/.test(l.trim())) { primeira = false; continue; }
+        if (primeira && /^`[^`]+`$/.test(l.trim())) { primeira = false; cab = l.trim(); continue; }
         if (l.trim()) primeira = false;
         const pm = l.match(/^(\[mestre\] )?\*\*(.+?):\*\* (.*)$/);
         if (pm && ph.has(pm[2]) && !prosa.has(pm[2])) { prosa.set(pm[2], pm[3]); continue; }
@@ -133,6 +148,8 @@ export function lerCodex() {
         const e = { id, nome, cat, arq: rel, cultura: ctx.cultura, mar: ctx.mar, texto: textoLivre };
         if (textoMestre) e.mestre = textoMestre;
         if (b.nota) e.nota = true;
+        // A linha de leitura (mar, cultura, rank) só serve para montar o mapa: não vai para o jogo.
+        if (ehIlhaDoMapa(id)) Object.defineProperty(e, 'cab', { value: cab });
         textos.push(e);
       }
     }
@@ -143,34 +160,75 @@ export function lerCodex() {
   return { colecoes, lore, loreMestre, textos, entradas, referencias, problemas };
 }
 
-export function gerar() {
+/**
+ * Lista de fichas em colunas: { campo: [valor de cada ficha] }, sem repetir o nome dos campos em cada ficha.
+ * Ficha sem o campo leva null; campo de `vazios` leva '' no lugar da coluna (o texto vem no pacote).
+ */
+function emColunas(col, lista, vazios) {
+  const campos = [...new Set(lista.flatMap(o => Object.keys(o)))];
+  if (lista.some(o => Object.values(o).includes(null))) throw new Error(`${col}: campo com null não cabe em colunas`);
+  return Object.fromEntries(campos.map(c => [c, vazios.includes(c) ? '' : lista.map(o => (c in o ? o[c] : null))]));
+}
+
+/** Separa a abertura dos pacotes. Quem junta de volta é UVP_PACOTES (01), sem perder nem mudar nada. */
+export function separar({ colecoes, lore }) {
+  const abertura = { colecoes: { ...colecoes }, colunas: {}, lore };
+  const pacotes = {};
+  for (const [nome, regra] of Object.entries(PACOTES)) {
+    const p = pacotes[nome] = {};
+    for (const [col, campos] of Object.entries(regra.campos || {})) {
+      p.campos = p.campos || {};
+      p.campos[col] = Object.fromEntries(campos.map(c => [c, colecoes[col].map(o => o[c])]));
+      abertura.colunas[col] = emColunas(col, colecoes[col], campos);
+      delete abertura.colecoes[col];
+    }
+    for (const col of regra.listas || []) {
+      p.listas = p.listas || {};
+      p.listas[col] = colecoes[col];
+      abertura.colecoes[col] = [];
+    }
+    if (regra.lore) { p.lore = lore; abertura.lore = {}; }
+  }
+  return { abertura, pacotes };
+}
+
+export function gerar({ darCodigos = false } = {}) {
   const d = lerCodex();
+  const mapa = montarIlhasDoMapa(d, lerTabela(ROOT));
+  d.problemas.push(...mapa.problemas);
+  if (mapa.novas.length && !darCodigos) d.problemas.push(`ilhas novas sem código no mapa (rode npm run codex): ${mapa.novas.join(', ')}`);
+  d.colecoes.ATLAS_NOVAS = mapa.ilhas;
   if (d.problemas.length) { const err = new Error('Problemas no códex:\n- ' + d.problemas.slice(0, 40).join('\n- ')); err.problemas = d.problemas; throw err; }
   const corpo = { colecoes: d.colecoes, lore: d.lore, loreMestre: d.loreMestre, textos: d.textos, entradas: d.entradas, referencias: d.referencias };
-  // O hash é do códex inteiro e vai nos dois arquivos: o jogo recusa um par de versões diferentes.
+  // O hash é do códex inteiro e vai em todos os arquivos: o jogo recusa pacote de outra versão.
   const hash = crypto.createHash('sha256').update(JSON.stringify(corpo)).digest('hex').slice(0, 16);
-  const base = JSON.stringify({ colecoes: d.colecoes, lore: d.lore, referencias: d.referencias });
+  const { abertura, pacotes } = separar(d);
+  const base = JSON.stringify({ ...abertura, referencias: d.referencias });
   const leitura = JSON.stringify({ hash, loreMestre: d.loreMestre, entradas: d.entradas, textos: d.textos });
   const contagem = Object.fromEntries(Object.entries(d.colecoes).map(([k, v]) => [k, v.length]));
   const aviso = '// Gerado por scripts/codex/gerar-codex-json.mjs a partir de docs/lore/codex. Não edite à mão: edite o códex e rode npm run codex.\n';
-  const js = aviso + `window.UVP_CODEX_DADOS = Object.freeze(Object.assign(${base}, { versao: 3, hash: '${hash}' }));\n`;
+  // JSON.parse de um texto: o Safari lê bem mais rápido do que o mesmo dado escrito como objeto.
+  const js = aviso + `window.UVP_CODEX_DADOS = Object.freeze(Object.assign(JSON.parse(${JSON.stringify(base)}), { versao: 4, hash: '${hash}' }));\n`;
   const jsTextos = aviso + `window.UVP_CODEX_TEXTOS = Object.freeze(${leitura});\n`;
-  return { js, jsTextos, hash, contagem, total: d.entradas.length + d.textos.length };
+  const pasta = { 'textos.js': jsTextos };
+  for (const [nome, p] of Object.entries(pacotes)) pasta[nome + '.js'] = aviso + `window.${PACOTES[nome].janela} = JSON.parse(${JSON.stringify(JSON.stringify({ hash, ...p }))});\n`;
+  return { js, pasta, hash, contagem, tabela: mapa.tabela, novas: mapa.novas, total: d.entradas.length + d.textos.length };
 }
 
 function main() {
   let r;
-  try { r = gerar(); } catch (e) { console.error(e.message); process.exit(1); }
+  try { r = gerar({ darCodigos: !process.argv.includes('--check') }); } catch (e) { console.error(e.message); process.exit(1); }
   if (process.argv.includes('--check')) {
     const ler = (f) => (fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '');
-    if (ler(OUT) !== r.js || ler(OUT_TEXTOS) !== r.jsTextos) { console.error('Códex fora de dia: rode npm run codex (node scripts/codex/gerar-codex-json.mjs)'); process.exit(1); }
+    if (ler(OUT) !== r.js || Object.entries(r.pasta).some(([f, t]) => ler(path.join(OUT_PASTA, f)) !== t)) { console.error('Códex fora de dia: rode npm run codex (node scripts/codex/gerar-codex-json.mjs)'); process.exit(1); }
     console.log(`Códex em dia: ${r.total} entradas, hash ${r.hash}`);
     return;
   }
+  if (r.novas.length) gravarTabela(ROOT, r.tabela);
   fs.writeFileSync(OUT, r.js);
-  fs.mkdirSync(path.dirname(OUT_TEXTOS), { recursive: true });
-  fs.writeFileSync(OUT_TEXTOS, r.jsTextos);
-  console.log(JSON.stringify({ total: r.total, hash: r.hash, bytes: Buffer.byteLength(r.js), bytesTextos: Buffer.byteLength(r.jsTextos), colecoes: r.contagem }));
+  fs.mkdirSync(OUT_PASTA, { recursive: true });
+  for (const [f, t] of Object.entries(r.pasta)) fs.writeFileSync(path.join(OUT_PASTA, f), t);
+  console.log(JSON.stringify({ total: r.total, hash: r.hash, bytes: Buffer.byteLength(r.js), bytesPasta: Object.fromEntries(Object.entries(r.pasta).map(([f, t]) => [f, Buffer.byteLength(t)])), colecoes: r.contagem }));
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) main();

@@ -254,7 +254,7 @@ t('ARCS-05: arcos livres nunca trocam as opções nem travam a viagem', () => {
   const r = run(bootArcs(), `(() => {
     H.start('t05'); const out = [];
     ['EB-001', 'GL-010', 'GL-230'].forEach(c => { if (c !== 'EB-001') H.go(c); for (let i = 0; i < 4; i++) { H.scene(); out.push(H.beats().replace); } });
-    const v = UVP_VOYAGE_ENGINE.startVoyage(state.islandCode, 'GL-020');
+    const v = UVP_VOYAGE_ENGINE.startVoyage(state.islandCode, 'GL-240');
     return { out, sail: v.ok, msg: v.msg, back: H.A().current };
   })()`);
   assert.ok(r.out.every(x => x === false));
