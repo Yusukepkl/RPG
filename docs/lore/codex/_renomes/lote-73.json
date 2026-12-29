@@ -1,0 +1,30 @@
+{
+  "lote": 73,
+  "nomes": {
+    "RUN-FEI-en-garde": { "nome": "Toque de Ponta Alta", "trocar": [] },
+    "RUN-FEI-barreira-prismatica": { "nome": "Escotilha de Sol Firme", "trocar": [] },
+    "RUN-FEI-em-memoria": { "nome": "Ronda do Posto Vazio", "trocar": [] },
+    "RUN-FEI-por-demacia": { "nome": "Alçada do Estandarte Claro", "trocar": [] },
+    "RUN-FEI-ripostar": { "nome": "Troco de Guarda Seca", "trocar": [] },
+    "RUN-FEI-lado-a-lado": { "nome": "Costas de Parede Dupla", "trocar": [] },
+    "RUN-FEI-valor-redobrado": { "nome": "Atadura de Fôlego Cheio", "trocar": [] },
+    "RUN-FEI-sucessao": { "nome": "Passagem de Galhardete", "trocar": [] },
+    "RUN-FEI-purificar": { "nome": "Sopro de Cal Branca", "trocar": [] },
+    "RUN-FEI-lampejo-congelado": { "nome": "Crosta de Punho Preso", "trocar": [] },
+    "RUN-FEI-elixir-de-ferro": { "nome": "Trago de Casca Dura", "trocar": [] },
+    "RUN-FEI-furia-da-batalha": { "nome": "Fornalha de Peito Aberto", "trocar": [] },
+    "RUN-FEI-legado-glacinata": { "nome": "Giz de Sal na Testa", "trocar": [] },
+    "RUN-FEI-pacto-dos-jurados-de-sangue": { "nome": "Nó de Palma Riscada", "trocar": [] },
+    "RUN-FEI-catalisador-das-eras": { "nome": "Seixo de Fornalha Azul", "trocar": [] },
+    "RUN-FEI-poritos": { "nome": "Broinha de Mel da Proa", "trocar": [] },
+    "RUN-FEI-sopro-invernal": { "nome": "Baforada de Mar Branco", "trocar": [] },
+    "RUN-FEI-avalanche": { "nome": "Queda de Laje Branca", "trocar": [] },
+    "RUN-FEI-chamado-da-mae-de-guerra": { "nome": "Corneta de Dente de Baleia", "trocar": [] },
+    "RUN-FEI-suplica": { "nome": "Aceno para o Timão", "trocar": [] },
+    "RUN-FEI-aco-quebradico": { "nome": "Mordida de Ferro Frouxo", "trocar": [] },
+    "RUN-FEI-ventos-rigorosos": { "nome": "Tesoura de Rajada Dupla", "trocar": [] },
+    "RUN-FEI-tenha-coragem": { "nome": "Tapa de Espora Quente", "trocar": [] },
+    "RUN-FEI-contos-fantasticos": { "nome": "Assobio de Boi Lanudo", "trocar": [] },
+    "RUN-FEI-estracalhar": { "nome": "Bico de Quebra-Crosta", "trocar": [] }
+  }
+}
