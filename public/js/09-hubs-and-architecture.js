@@ -1827,9 +1827,9 @@
     const isl = typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS.find(i => i.code === code) : null;
     if (!isl) return null;
     const fields = {};
-    [['Cultura', isl.culture], ['Tipo', isl.islandType], ['Rank', isl.tier], ['Região', isl.region], ['Autoridade', isl.authority], ['Economia', isl.economy], ['Conflito', isl.currentConflict], ['Fundo', isl.background], ['Boato', isl.rumorHook]]
+    [['Cultura', isl.people || isl.culture], ['Onde fica', isl.sub], ['Tipo', isl.islandType], ['Rank', isl.tier], ['Região', isl.region], ['Autoridade', isl.authority], ['Economia', isl.economy], ['Conflito', isl.currentConflict], ['Fundo', isl.background], ['Boato', isl.rumorHook]]
       .forEach(([k, v]) => { if (v) fields[k] = v; });
-    return { _kind: 'ILHA', id: isl.code, name: isl.name, sea: isl.sea, fields };
+    return { _kind: 'ILHA', id: isl.code, ref: isl.ref, name: isl.name, sea: isl.sea, fields };
   }
   /** Botão "Ver ilha" do atlas: abre a ficha da ilha com a lore do códex. */
   function openIslandModal(code) { openEntityModal(code); }
@@ -1925,7 +1925,7 @@
 
     const pic = entityPicture(ent);
     bodyHtml = '<div class="mb-3">' + illustrationButton(pic.kind, pic.data, ILLUSTRATION_WIDE.includes(pic.kind) ? 'w-full aspect-video max-h-56 rounded-lg border border-slate-700 object-cover' : 'w-32 h-32 rounded-lg border border-slate-700 object-cover', { wide: ILLUSTRATION_WIDE.includes(pic.kind) }) + '</div>' + bodyHtml;
-    bodyHtml += codexLoreHtml(ent.id);
+    bodyHtml += codexLoreHtml(ent.ref || ent.id);
 
     const wrap = document.createElement('div');
     wrap.id = 'uvp-exp-modal-root';
@@ -3042,7 +3042,7 @@
       id: 'mundo',
       label: 'Mundo',
       icon: 'map',
-      desc: 'Atlas, 2.200 ilhas, rotas e facções vivas',
+      desc: 'Mapa, ' + ISLANDS_TOTAL.toLocaleString('pt-BR') + ' ilhas, rotas e facções vivas',
       defaultTab: 'mundo',
       subtabs: [
         { tab: 'mundo', label: 'Atlas, Ilhas e Facções' }
@@ -3202,7 +3202,7 @@
       if (!ok) issues.push(name + ': ' + dups + ' duplicados, ' + missing + ' sem ID');
     };
 
-    checkUnique('Ilhas (2.200)', typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS : null, x => x && x.code);
+    checkUnique('Ilhas do atlas', typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS : null, x => x && x.code);
     checkUnique('Itens (catálogo)', typeof ITEMS_CATALOG !== 'undefined' ? ITEMS_CATALOG : null, x => x && x.id);
     checkUnique('Banco de NPCs', typeof NPC_BANK !== 'undefined' ? NPC_BANK : null, x => x && x.id);
     checkUnique('Frutas', typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG : null, x => x && x.name);

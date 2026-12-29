@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-23T14:45:31.541Z",
-  "sourceHtmlSha256": "e0c69bb0e0abb4202f659e2738afe764a741f4d6ebc4a8160ae26527624807a9",
+  "capturedAt": "2026-12-29T01:06:00.516Z",
+  "sourceHtmlSha256": "69d87a5c053528634b394f11b1e073114967f87662d36d79d2ff57aeb1e54956",
   "characterization": {
     "locksCount": 60,
     "locksKeys": [
@@ -66,7 +66,7 @@
       "worldAliveNoPlotArmor"
     ],
     "agesLocked": true,
-    "islandsCount": 2213,
+    "islandsCount": 2482,
     "sampleIslands": [
       {
         "code": "EB-001",
@@ -238,7 +238,7 @@
       },
       {
         "id": "power_systems_12",
-        "count": 119
+        "count": 354
       }
     ],
     "openOptsCount": 3,
