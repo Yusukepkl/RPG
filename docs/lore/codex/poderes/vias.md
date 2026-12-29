@@ -27,12 +27,12 @@
 **Técnica 4 › Nota:** As duas frentes atingem no mesmo batimento, sem alarde nem aviso prévio.
 <!-- dados: {"_col":"POWER_PATHS","_ord":2,"id":"VIA-HAK-DUAS-CORES","systemId":"haki","name":"Escuta Blindada","rarity":"incomum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"HAK-40","name":"Escuta Armada","stage":1,"cost":10,"kind":"ataque","power":12,"note":"§Técnica 1 › Nota"},{"id":"HAK-41","name":"Guarda de Quem Ouve","stage":2,"cost":12,"kind":"defesa","power":10,"note":"O braço negro já está onde o golpe vem."},{"id":"HAK-42","name":"Corte Medido","stage":3,"cost":20,"kind":"ataque","power":22,"note":"Nenhuma força sobra, nenhuma falta."},{"id":"HAK-43","name":"Mar Calmo","stage":5,"cost":30,"kind":"ataque","power":30,"note":"§Técnica 4 › Nota"}],"known":["CAN-DRACULE-MIHAWK","ORIG-VESPERA"]} -->
 
-## VIA-HAK-CONQUISTADOR — Pulso de Comando
+## VIA-HAK-CONQUISTADOR — Haki do Rei
 `original: sim · coleção: POWER_PATHS`
 **Resumo:** Não sai de apostila nem de dojô. Desponta em raro sujeito que não abaixa a cabeça diante de ninguém, dobrando o ar da sala sem erguer a mão.
 **Limite:** Hesitação trava o efeito; sem rédea curta, a pressão varre até o convés dos aliados mais fracos.
 **Técnica 1 › Nota:** Crava os olhos no sujeito e os dedos dele largam o cabo sozinhos.
-<!-- dados: {"_col":"POWER_PATHS","_ord":3,"id":"VIA-HAK-CONQUISTADOR","systemId":"haki","name":"Pulso de Comando","rarity":"lendaria","summary":"§Resumo","limit":"§Limite","uses":["HAK-05","HAK-09"],"techniques":[{"id":"HAK-50","name":"Peso do Olhar","stage":3,"cost":16,"kind":"controle","power":8,"note":"§Técnica 1 › Nota","status":"hesitante"},{"id":"HAK-51","name":"Céu Rachado","stage":4,"cost":26,"kind":"ataque","power":26,"note":"A pressão desce junto com o golpe."}],"known":["CAN-SHANKS","CAN-EUSTASS-KID","ANT-01"]} -->
+<!-- dados: {"_col":"POWER_PATHS","_ord":3,"id":"VIA-HAK-CONQUISTADOR","systemId":"haki","name":"Haki do Rei","rarity":"lendaria","summary":"§Resumo","limit":"§Limite","uses":["HAK-05","HAK-09"],"techniques":[{"id":"HAK-50","name":"Peso do Olhar","stage":3,"cost":16,"kind":"controle","power":8,"note":"§Técnica 1 › Nota","status":"hesitante"},{"id":"HAK-51","name":"Céu Rachado","stage":4,"cost":26,"kind":"ataque","power":26,"note":"A pressão desce junto com o golpe."}],"known":["CAN-SHANKS","CAN-EUSTASS-KID","ANT-01"]} -->
 
 ## VIA-CHK-FOGO — Natureza Fogo
 `original: sim · coleção: POWER_PATHS`
@@ -751,7 +751,7 @@
 **Quem usa:** Torneiros das nuvens, atiradores inventivos e sucateiros de porto alto.
 **Fonte:** criação do jogo
 
-## COR-VIA-rokushiki-da-marinha — Doutrina do Fôlego Naval
+## COR-VIA-rokushiki-da-marinha — Seis Artes da Marinha
 `original: sim · sistema: haki · cultura: Corsários (One Piece) · raridade: rara · coleção: CORSARIOS_VIAS`
 **Resumo:** Rotina bruta de alojamento que transforma canela e ombro em ferramenta: arrancada seca, ar cortado no chute, pele rija e apoio no vazio.
 **Limite:** Machuca tendão antes da meia-idade; sem Haki firme, bate no vazio contra corpo intangível ou pressão mais alta.

@@ -3375,13 +3375,13 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Marca visível:** As placas de latão nas entradas das estalagens ainda lembram que dívida de sangue fica do lado de fora.
 **Discordância:** Uns dizem que a Bastilha é o único porto civilizado do Novo Mundo; outros juram que é só onde os tubarões descansam entre caçadas.
 **Ditado local:** "Na Bastilha, paga adiantado e dorme de olho meio aberto."
-[mestre] **secretHook:** Um dos galeões fundidos na base da muralha contém um cofre de chumbo com registros originais sobre o verdadeiro custo de um assento Shichibukai (MYS-006).
-[mestre] **Segredos locais:** Um dos galeões fundidos na base da muralha contém um cofre de chumbo com registros originais sobre o verdadeiro custo de um assento Shichibukai (MYS-006).
+[mestre] **secretHook:** Um dos galeões fundidos na base da muralha contém um cofre de chumbo com registros originais sobre o verdadeiro custo de um assento Corsário do Governo (MYS-006).
+[mestre] **Segredos locais:** Um dos galeões fundidos na base da muralha contém um cofre de chumbo com registros originais sobre o verdadeiro custo de um assento Corsário do Governo (MYS-006).
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":2212,"id":2213,"code":"NM-401","name":"Bastilha de Escória","sea":"Novo Mundo","culture":"Guildas de Caçadores (Hunter x Hunter)","danger":8,"tier":"S","region":"Novo Mundo","specialZone":"Superfície","tradition":"nen","rumorOnly":false,"islandType":"hostil","stance":"hostil","authority":"Marechal de doca da bastilha","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato","locId":"LOC-010"} -->
 
 ## LOC-010 — Bastilha de Escória
 `mar: Novo Mundo · tier: S · região: Novo Mundo · tradição: Guildas de Caçadores (Hunter x Hunter) · coleção: DB.locations`
-**Localização:** Fronteira de atrito no Novo Mundo entre dois territórios contestados (zona de transição para poder Yonkou).
+**Localização:** Fronteira de atrito no Novo Mundo entre dois territórios contestados (zona de transição para poder Imperador).
 **Dimensões aproximadas:** 28 km × 17 km, cercada por recifes de vidro vulcânico.
 **Clima:** Instável e extremo — manhãs escaldantes alternando com chuvas de cinza morna.
 **Geografia:** Fortaleza portuária erguida sobre restos de navios afundados e concreto vulcânico escuro.
@@ -3404,11 +3404,11 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **Comércio:** Reparos caros, víveres a preço inflacionado (6.5x), armas pesadas e notícias frescas do Novo Mundo.
 **Atividades ilegais:** Apostas de vida e morte em arenas fechadas, tráfico de mapas adulterados e leilões discretos.
 **Problemas sociais:** Violência recorrente, escassez de remédios de qualidade e inflação brutal para quem não tem patrono.
-**Conflitos internos:** Disputa entre facções que desejam se aliar a um Yonkou e aquelas que lucram mais mantendo a neutralidade armada.
+**Conflitos internos:** Disputa entre facções que desejam se aliar a um Imperador e aquelas que lucram mais mantendo a neutralidade armada.
 **Ameaças externas:** Incursões de frotas da Pior Geração e ataques de teste de grandes potências.
 **História da região:** Erguida em outrora sobre o cemitério de uma batalha naval gigantesca da tempo das bandeiras.
 **Personagens relevantes:** ORG-008 e visitantes de alto tier em trânsito.
-[mestre] **Segredos locais:** Um dos galeões fundidos na base da muralha contém um cofre de chumbo com registros originais sobre o verdadeiro custo de um assento Shichibukai (MYS-006).
+[mestre] **Segredos locais:** Um dos galeões fundidos na base da muralha contém um cofre de chumbo com registros originais sobre o verdadeiro custo de um assento Corsário do Governo (MYS-006).
 **Locais de interesse:** Muralha dos Sete Cascos, Doca do Fio Vermelho, Taverna do Albatroz e Arena de Ferro Molhado.
 **Possíveis acontecimentos narrativos:** Quebra temporária do cessar-fogo; oferta de contrato suicida; duelo entre dois rivais em evolução.
 **Resumo:** Fortaleza portuária erguida sobre restos de navios afundados e concreto vulcânico escuro.
@@ -3416,7 +3416,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 **population:** ~42.000 habitantes (mercenários, ferreiros de guerra, desertores e corretores).
 **culture:** Lei do respeito prático — fama falsa não dura uma noite no cais.
 **authorities:** Marechal de Doca Vítor Andrade (ver VOL10 / antagonista indireto).
-[mestre] **Gancho secreto:** Um dos galeões fundidos na base da muralha contém um cofre de chumbo com registros originais sobre o verdadeiro custo de um assento Shichibukai (MYS-006).
+[mestre] **Gancho secreto:** Um dos galeões fundidos na base da muralha contém um cofre de chumbo com registros originais sobre o verdadeiro custo de um assento Corsário do Governo (MYS-006).
 <!-- dados: {"_col":"DB.locations","_ord":9,"id":"LOC-010","name":"Bastilha de Escória","sea":"Novo Mundo","tier":"S","meta":"Novo Mundo · Tier S","fields":{"Nome":"Bastilha de Escória","Localização":"§Localização","Dimensões aproximadas":"§Dimensões aproximadas","Clima":"§Clima","Geografia":"§Geografia","Ecossistema":"§Ecossistema","Fauna":"§Fauna","Flora":"§Flora","Recursos naturais":"§Recursos naturais","Recursos econômicos":"§Recursos econômicos","População":"§População","Civilização predominante":"§Civilização predominante","Cultura":"§Cultura","Costumes":"§Costumes","Arquitetura":"§Arquitetura","Religião":"§Religião","Idiomas / particularidades linguísticas":"§Idiomas / particularidades linguísticas","Estrutura política":"§Estrutura política","Governo":"Zona armada de cessar-fogo comercial.","Autoridades":"§Autoridades","Forças militares":"§Forças militares","Organizações presentes":"§Organizações presentes","Comércio":"§Comércio","Atividades ilegais":"§Atividades ilegais","Problemas sociais":"§Problemas sociais","Conflitos internos":"§Conflitos internos","Ameaças externas":"§Ameaças externas","História da região":"§História da região","Personagens relevantes":"§Personagens relevantes","Segredos locais":"§Segredos locais","Locais de interesse":"§Locais de interesse","Possíveis acontecimentos narrativos":"§Possíveis acontecimentos narrativos"},"summary":"§Resumo","climate":"§climate","population":"§population","culture":"§culture","authorities":"§authorities","risks":"","secretHook":"§Gancho secreto","linkedLore":"","region":"Novo Mundo","tradition":"Guildas de Caçadores (Hunter x Hunter)"} -->
 
 ## atlas-ilha-da-fenix-azul-vale-das-cinzas-quentes — Ilha da Fênix Azul (Vale das Cinzas Quentes)
@@ -3426,7 +3426,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 
 **Aparência.** Colinas verdes cercam uma cachoeira clara que cai dentro de um vale escondido atrás de paredões de basalto escuro, onde casas simples de madeira soltam fumaça doce de fogão à lenha. Pequenas chamas azuladas sem calor queimam em lanternas de pedra nas entradas da vila.
 
-**Poder dominante.** Corsários dos Mares Indomáveis (Akuma no Mi Zoan Mítica raríssima e Haki de alto nível). O vale só continua em paz no meio do Novo Mundo porque um médico veterano guarda a passagem estreita com fogo azul que fecha ferida e derruba saqueador.
+**Poder dominante.** Corsários dos Mares Indomáveis (Fruta do Diabo Zoan Mítica raríssima e Haki de alto nível). O vale só continua em paz no meio do Novo Mundo porque um médico veterano guarda a passagem estreita com fogo azul que fecha ferida e derruba saqueador.
 
 **Quem manda.** Os moradores decidem a rotina agrícola em assembleia simples; quem garante que nenhum bando pirata transforme a vila em cinza é Marco, que atende na clínica de madeira no fim da rua.
 
@@ -3436,7 +3436,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 2. **Lucas**, carregador de água da cachoeira. Quer consertar a ponte de corda antes das chuvas de monção. Segredo: avistou um navio negro rondando fora da névoa da barra por duas noites seguidas.
 3. **Bianca**, costureira de velas. Quer receber notícias do irmão marinheiro que sumiu numa patrulha no Novo Mundo. Segredo: esconde no baú uma bússola três-agulhas deixada por um viajante ferido meses atrás.
 
-**Com poder.** **Marco (obra: One Piece)** · Médico/Combatente · Akuma no Mi Zoan Mítica da Fênix (estágio 5, regeneração em chamas azuis, voo e cura limitada em aliados) + Haki · rank SS. Veterano tranquilo de sorriso cansado que prefere curar ferida a começar guerra; quando alguém ameaça o vale, segura frotas inteiras no ar sem perder a calma.
+**Com poder.** **Marco (obra: One Piece)** · Médico/Combatente · Fruta do Diabo Zoan Mítica da Fênix (estágio 5, regeneração em chamas azuis, voo e cura limitada em aliados) + Haki · rank SS. Veterano tranquilo de sorriso cansado que prefere curar ferida a começar guerra; quando alguém ameaça o vale, segura frotas inteiras no ar sem perder a calma.
 
 **Conflito.** Um bando saqueador descobriu a entrada atrás da cachoeira e exige metade da colheita e os suprimentos médicos da clínica enquanto Marco está atendendo uma emergência na outra ponta do vale. Segurar a entrada da ponte até o reforço chegar evita saque e ganha respeito profundo do médico, mas custa sangue num confronto contra piratas experientes do Novo Mundo; deixar os saqueadores levarem parte das caixas poupa a tripulação, mas condena o posto médico a passar o inverno sem remédio.
 

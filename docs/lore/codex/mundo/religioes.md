@@ -21,7 +21,7 @@
 ## REL-4 — Filosofia do Grimório Aberto
 `região: Reinos de Grimório (Grand Line) · coleção: DB.religions`
 **Doutrina:** O conhecimento trancado apodrece em tirania; todo feitiço deve ter preço claro e cópia auditável.
-**Conflito:** Disputas acirradas contra a Mesa Alta dos Sete Portos sobre censura de livros antigos.
+**Conflito:** Disputas acirradas contra o Governo Mundial sobre censura de livros antigos.
 <!-- dados: {"_col":"DB.religions","_ord":3,"name":"Filosofia do Grimório Aberto","region":"Reinos de Grimório (Grand Line)","doctrine":"§Doutrina","conflict":"§Conflito"} -->
 
 ## REL-5 — Pacto do Sangue Mutável

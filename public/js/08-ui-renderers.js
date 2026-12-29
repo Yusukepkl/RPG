@@ -185,7 +185,7 @@ function renderWorstGenerationCard() {
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div class="min-w-0">
           <h3 class="font-display text-base font-bold text-amber-200">A Pior Geração</h3>
-          <p class="text-[11px] text-slate-300">${wg.player ? 'O Governo pôs o seu bando nesta lista.' : 'Ninguém começa aqui. Um bando entra pelo que faz contra a Mesa Alta dos Sete Portos.'}</p>
+          <p class="text-[11px] text-slate-300">${wg.player ? 'O Governo pôs o seu bando nesta lista.' : 'Ninguém começa aqui. Um bando entra pelo que faz contra o Governo Mundial.'}</p>
         </div>
         <span class="pill bg-amber-500/20 text-amber-200">${total} tripulações</span>
       </div>
