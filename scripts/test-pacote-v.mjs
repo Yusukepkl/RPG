@@ -862,7 +862,7 @@ t('V4-04', 'Vitória sobre a Marinha com testemunha: Morgans e Governo contam di
   assert.equal(r.ok, true);
   assert.equal(r.witnessed, true);
   const morgans = r.news.find(n => n.fonte === 'Jornal do Morgans');
-  const gov = r.news.find(n => n.fonte === 'Mesa Alta dos Sete Portos');
+  const gov = r.news.find(n => n.fonte === 'Governo Mundial');
   assert.ok(morgans && gov, 'duas versões');
   assert.equal(morgans.vies, 'exagera');
   assert.equal(gov.vies, 'encobre');

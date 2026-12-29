@@ -3014,7 +3014,7 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 **Atividades ilegais:** Leilões subterrâneos no Anel Zero (armas raras, mapas rasgados e boatos de frutas falsificadas).
 **Problemas sociais:** Endividamento predatório de estivadores e desigualdade brutal entre os anéis altos e as docas alagadiças.
 **Conflitos internos:** Disputa entre bancos tradicionais e novos financiadores que lucram com seguro de navios piratas.
-**Ameaças externas:** Pressão da Mesa Alta dos Sete Portos por listas de correntistas e infiltração de espiões de Yonkou.
+**Ameaças externas:** Pressão do Governo Mundial por listas de correntistas e infiltração de espiões de Imperador.
 **História da região:** Em em antigos tratados, sediou o tratado que padronizou o B$. Em há algum tempo, abrigou o infame Incidente do Cais de Vidro.
 **Personagens relevantes:** NPC-002 (Verena Lacerda), NPC-006 (Kiko Ferraz, leiloeiro clandestino) e CHAR-001 (quando em trânsito comercial).
 [mestre] **Segredos locais:** O cofre central guarda um livro-caixa provando que um alto oficial naval financia piratas para justificar aumento de orçamento militar (MYS-005).

@@ -45,7 +45,7 @@
 ## leg-08 — O Arquivo Apagado de Nove Ilhas
 `mar: North Blue · era: era-05 · coleção: LEGENDS_MYTHS_30`
 **Rumor:** Nove nomes somem juntos de todos os almanaques antigos.
-[mestre] **Lore confirmada:** Registros sobre linhagens mutantes despertadas após tempestades elétricas foram recolhidos sob sigilo pela Mesa Alta dos Sete Portos.
+[mestre] **Lore confirmada:** Registros sobre linhagens mutantes despertadas após tempestades elétricas foram recolhidos sob sigilo pelo Governo Mundial.
 <!-- dados: {"_col":"LEGENDS_MYTHS_30","_ord":7,"id":"leg-08","title":"O Arquivo Apagado de Nove Ilhas","sea":"North Blue","eraRef":"era-05","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## leg-09 — A Lâmina que Recusou a Coroa
@@ -91,7 +91,7 @@
 
 ## leg-16 — A Primeira Carta de Corso
 `mar: South Blue · era: era-06 · coleção: LEGENDS_MYTHS_30`
-**Rumor:** Antes do sistema Shichibukai, um único pirata negociou trégua.
+**Rumor:** Antes do sistema dos Corsários do Governo, um único pirata negociou trégua.
 [mestre] **Lore confirmada:** Precedente jurídico usado séculos depois para formalizar o convite oficial da Marinha aos sete assentos.
 <!-- dados: {"_col":"LEGENDS_MYTHS_30","_ord":15,"id":"leg-16","title":"A Primeira Carta de Corso","sea":"South Blue","eraRef":"era-06","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
@@ -133,7 +133,7 @@
 
 ## leg-23 — A Semente de Ferro
 `mar: Novo Mundo · era: era-05 · coleção: LEGENDS_MYTHS_30`
-**Rumor:** Um minério raro que vibra perto de Akuma no Mi.
+**Rumor:** Um minério raro que vibra perto de Fruta do Diabo.
 [mestre] **Lore confirmada:** Rumor recorrente entre ferreiros do submundo, ainda sem comprovação laboratorial oficial.
 <!-- dados: {"_col":"LEGENDS_MYTHS_30","_ord":22,"id":"leg-23","title":"A Semente de Ferro","sea":"Novo Mundo","eraRef":"era-05","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 

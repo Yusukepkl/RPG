@@ -14,7 +14,7 @@
 
 ## GL-001 — Canal do Temporal Eterno
 `mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · perigo: 6 · tier: B · região: Grand Line · zona: Superfície · tradição: nen · tipo de ilha: qg_marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** O Forte Central da Armada fecha o canal com canhões de muralha, e o almirante de plantão assina cada salvo-conduto antes do casco entrar.
+**Autoridade:** O Quartel-General da Marinha fecha o canal com canhões de muralha, e o almirante de plantão assina cada salvo-conduto antes do casco entrar.
 **Economia:** Caçadores vendem cabeças no mural, leiloeiros empurram relíquias de naufrágio e corretores cobram caro por rota que atravesse o temporal.
 **Conflito atual:** A tempestade permanente entupiu o canal de destroços, e as docas pararam porque o piche importado não chega há várias marés.
 **História:** O canal corta uma garganta de basalto onde o vento nunca amaina, e todo casco precisa de rebocador local para não bater nas paredes. A Marinha ergueu o quartel sobre o antigo ninho de caçadores, que ainda cobram taxa de quem quer o mural de recompensas. Quem mora aqui aprende cedo a ler o céu, porque a chuva cai de lado mesmo com o sol alto.
@@ -842,7 +842,7 @@ Códex: `ORG-004`, `NPC-012`, `LOC-007`, `MYS-001`, `EVT-006`, `ITEM-003`, `ITEM
 
 ## GL-098 — Garganta de Ferro Pacífica
 `mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · perigo: 7 · tier: A · região: Grand Line · zona: Superfície · tradição: energia_amaldicoada · tipo de ilha: qg_marinha · postura: vigilante · coleção: ALL_ISLANDS`
-**Autoridade:** O Forte Central da Armada fecha a garganta de ferro com canhão e revista, e o sacerdote local só entra com escolta da tropa.
+**Autoridade:** O Quartel-General da Marinha fecha a garganta de ferro com canhão e revista, e o sacerdote local só entra com escolta da tropa.
 **Conflito atual:** Uma maldição nasceu de uma briga recente na garganta, e a Marinha fechou o vão enquanto as barreiras dos becos ainda rachavam.
 **História:** A garganta é um corte de ferro e pedra, com quartel no alto e becos de talismã embaixo. As cartas oficiais omitem este corte, e o prático da Marinha cobra a entrada como se fosse favor. O sacerdote local confere o talismã da entrada, e a farda da tropa pesa no mesmo vão.
 **Boato:** Os soldados da garganta dizem que, de noite, o ferro das muralhas fica frio demais, como se algo passasse por dentro da pedra.
@@ -3540,7 +3540,7 @@ Códex: `ITEM-008`, `NPC-014`, `LOC-009`, `EVT-008`, `ITEM-012`
 **Comércio:** Mapas corrigidos, tintas raras, óculos de precisão, manuais técnicos e cópias de tratados.
 **Atividades ilegais:** Roubo de páginas arrancadas de grimórios antigos e falsificação de selos de autenticidade.
 **Problemas sociais:** Atraso no envio de comida na maré baixa e discriminação sutil contra moradores da base.
-**Conflitos internos:** Debates ferozes sobre entregar ou não cópias da Guerra dos Cem Selos a diplomatas da Mesa Alta dos Sete Portos.
+**Conflitos internos:** Debates ferozes sobre entregar ou não cópias da Guerra dos Cem Selos a diplomatas do Governo Mundial.
 **Ameaças externas:** Espiões que desejam incendiar ou sabotar os elevadores hidráulicos para isolar o topo.
 **História da região:** Erguida entre outrora e outrora por sobreviventes da Guerra dos Cem Selos que juraram nunca mais deixar a história ser apagada.
 **Personagens relevantes:** NPC-007 (Beatriz Alencar) e NPC-010 (Tomás Nogueira, cartógrafo renegado).
@@ -3594,7 +3594,7 @@ Códex: `ITEM-008`, `NPC-014`, `LOC-009`, `EVT-008`, `ITEM-012`
 ## LOC-007 — Cidadela da Fenda Rubra
 `mar: Grand Line · tier: S–SS · região: Portal do Inferno · tradição: Fortalezas do Ferro Negro (Berserk) · coleção: DB.locations`
 **Nome:** Cidadela da Fenda Rubra (expansão direta da canônica GL-013 — Ilha-Portal da Fenda Rubra)
-**Localização:** Ponto isolado da Grand Line fora das rotas comerciais oficiais, marcada como "vulcão instável" nos mapas da Mesa Alta dos Sete Portos.
+**Localização:** Ponto isolado da Grand Line fora das rotas comerciais oficiais, marcada como "vulcão instável" nos mapas do Governo Mundial.
 **Dimensões aproximadas:** 11 km × 11 km em cratera cercada por recifes de obsidiana.
 **Clima:** Árido quente, céu avermelhado ao entardecer e rajadas secas carregando cinza escura.
 **Geografia:** Cone truncado de obsidiana e basalto; no centro, uma fenda vertical de luz rubra pulsante selada por anéis de ferro negro.
@@ -3709,7 +3709,7 @@ Chapéu de Palha: Marco 6 (a cidade da execução). Depois dele, Álvaro Trindad
 
 **Aparência.** Muralhas de pedra clara cercam a última grande cidade antes da Montanha Reversa, na entrada da Grand Line, onde relâmpagos caem em mar calmo e barcos de todos os Blues fazem fila pra comprar Log Pose. A praça do porto tem um palanque de madeira antiga e patrulhas da Marinha dobradas em cada esquina.
 
-**Poder dominante.** Corsários dos Mares Indomáveis (One Piece — Akuma no Mi Logia e Haki da Marinha). É o funil onde todo bando novato tenta se abastecer antes de subir a Montanha Reversa, virando campo de caça fixo pra oficiais pesados da Marinha.
+**Poder dominante.** Corsários dos Mares Indomáveis (One Piece — Fruta do Diabo Logia e Haki da Marinha). É o funil onde todo bando novato tenta se abastecer antes de subir a Montanha Reversa, virando campo de caça fixo pra oficiais pesados da Marinha.
 
 **Quem manda.** O Quartel da Marinha manda com mão de ferro no cais; o prefeito civil só cuida de licença de loja e recolhe multa de quem quebra janela em briga de pirata.
 
@@ -3719,7 +3719,7 @@ Chapéu de Palha: Marco 6 (a cidade da execução). Depois dele, Álvaro Trindad
 2. **Sônia**, dona de estalagem do beco. Quer manter o teto inteiro durante as tempestades súbitas que arrancam telha toda semana. Segredo: tem uma passagem pela cisterna que liga os fundos da casa direto ao trapiche velho.
 3. **Caetano**, ferreiro de espadas. Quer reconhecer uma lâmina de linhagem famosa antes de morrer. Segredo: vendeu sem saber uma espada rara por preço comum semana passada e agora tá sendo interrogado por uma sargento de óculos.
 
-**Com poder.** **Álvaro Trindade (obra: One Piece)** · Capitão/Combatente · Akuma no Mi Logia (fumaça, estágio 3) + Haki · rank A. Caçador incansável da Marinha que não liga pra condecoração nem pra política de superior; se travar o olho num pirata, persegue até o fundo do mar.
+**Com poder.** **Álvaro Trindade (obra: One Piece)** · Capitão/Combatente · Fruta do Diabo Logia (fumaça, estágio 3) + Haki · rank A. Caçador incansável da Marinha que não liga pra condecoração nem pra política de superior; se travar o olho num pirata, persegue até o fundo do mar.
 
 **Conflito.** Uma tempestade magnética atrasou a carga dos Log Poses em um dia inteiro bem quando o quartel fechou a saída da baía pra caçar dois bandos recém-chegados. Furar o cerco exige passar pela fumaça sólida e por arma com ponta de kairouseki; ficar escondido na cidade custa suborno alto e risco de delação.
 
@@ -3910,7 +3910,7 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 
 **Aparência.** Árvores gigantescas emergem do mar formando dezenas de bosques numerados onde bolhas gigantes de resina sobem do chão e estouram no ar salgado. Entre casas de leilão, bares de piratas e oficinas de revestimento de casco, cada esquina mistura riqueza indecente com patrulha pronta pra atirar.
 
-**Poder dominante.** Corsários dos Mares Indomáveis (One Piece — Akuma no Mi, Haki e revestimento submarino) no maior cruzamento das 12 tradições antes da Red Line. Todo navio que quer descer à Ilha dos Homens-Peixe precisa parar dias aqui pra revestir o casco com resina, juntando piratas, caçadores, nobres e Marinha no mesmo chão.
+**Poder dominante.** Corsários dos Mares Indomáveis (One Piece — Fruta do Diabo, Haki e revestimento submarino) no maior cruzamento das 12 tradições antes da Red Line. Todo navio que quer descer à Ilha dos Homens-Peixe precisa parar dias aqui pra revestir o casco com resina, juntando piratas, caçadores, nobres e Marinha no mesmo chão.
 
 **Quem manda.** A Marinha patrulha os bosques oficiais perto dos nobres; nos bosques sem lei dos fundos, mandam os revestidores de casco, corretores de informação e os capitães mais fortes ancorados na semana.
 
@@ -3920,7 +3920,7 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 2. **Vera**, garçonete de bar nos bosques sem lei. Quer manter o balcão inteiro quando dois bandos rivais sentam no mesmo salão. Segredo: vende aviso adiantado de batida da Marinha pra quem deixa gorjeta gorda.
 3. **Lino**, guia de bolha-bicicleta. Quer juntar berries pra sair dos bosques baixos antes da próxima confusão com nobre. Segredo: viu um mercenário solitário de espada gigante embarcar carga de ferro negro no bosque 42 sem falar uma palavra.
 
-**Com poder.** **Lúcio Alencar (obra: One Piece)** · Capitão/Médico · Akuma no Mi Paramecia (estágio 4, sala cirúrgica) + Haki · rank S. Cirurgião frio de plano longo; ajuda ou corta conforme o tabuleiro dele, e nunca entra numa briga sem saber exatamente o que vai ganhar no fim.
+**Com poder.** **Lúcio Alencar (obra: One Piece)** · Capitão/Médico · Fruta do Diabo Paramecia (estágio 4, sala cirúrgica) + Haki · rank S. Cirurgião frio de plano longo; ajuda ou corta conforme o tabuleiro dele, e nunca entra numa briga sem saber exatamente o que vai ganhar no fim.
 
 **Conflito.** A fila de revestimento tá travada por cinco dias porque um capitão violento tomou o estaleiro de resina à força enquanto agentes do governo fecham as pontes do bosque central. Pagar revestidor clandestino arrisca o casco estourar no fundo do mar; peitar o estaleiro puxa briga com gente de rank S bem na porta da Marinha.
 

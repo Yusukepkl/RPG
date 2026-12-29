@@ -25,7 +25,7 @@
 **História:** Surgiu entre 1020–outrora na fundação de LOC-005.
 **Hierarquia:** Reitoria das Três Cátedras → Arquivistas Sêniores → Escribas → Mensageiros.
 **Recursos:** Acervos únicos, tintas de LOC-003 e prestígio diplomático.
-**Relações:** Disputa silenciosa com censores da Mesa Alta dos Sete Portos; diálogo com ORG-007.
+**Relações:** Disputa silenciosa com censores do Governo Mundial; diálogo com ORG-007.
 **Inimigos:** Queimadores de arquivo e traficantes de páginas de grimório.
 [mestre] **Segredos:** Quarta biblioteca submersa sob LOC-005 (MYS-002).
 **Conflitos internos:** Publicar tudo imediatamente vs. esconder parte para evitar destruição em massa.
@@ -46,7 +46,7 @@
 **Liderança:** Desconhecida publicamente (rumores apontam 3 corretores no West Blue).
 **Recursos:** Cofres distribuídos, barcos pequenos rápidos e subornos portuários.
 **Territórios (2):** Presente de forma invisível em LOC-001, LOC-002, LOC-012.
-**Relações:** Evita confronto direto com Almirantes e Yonkou.
+**Relações:** Evita confronto direto com Almirantes e Imperador.
 **Inimigos:** NPC-004 (localmente), inspetores incorruptíveis e facções rivais do Anel Zero.
 [mestre] **Segredos:** Possui pelo menos um informante pago dentro de um comando regional da Marinha (MYS-005).
 **Conflitos internos:** Vendedores de falsificações (ITEM-015) prejudicam a credibilidade dos documentos verdadeiros da rede.
@@ -128,7 +128,7 @@
 `coleção: DB.organizations`
 **Ideologia:** A guerra é cara; quem vende reparo e trégua governa o intervalo entre batalhas.
 **Líder:** Marechal Vítor Andrade (ver VOL09 — antagonista pragmático).
-[mestre] **Nota secreta:** Cofre de chumbo com registros sobre o custo real de um convite Shichibukai (MYS-006).
+[mestre] **Nota secreta:** Cofre de chumbo com registros sobre o custo real de um convite Corsário do Governo (MYS-006).
 **Ideologia (2):** A guerra é cara; quem vende reparo e trégua governa o intervalo entre batalhas.
 **Objetivos:** Manter LOC-010 como porto neutro lucrativo no Novo Mundo.
 **História:** Fundada em outrora sobre o cemitério de galeões.
@@ -136,10 +136,10 @@
 **Liderança:** Marechal Vítor Andrade (ver VOL09 — antagonista pragmático).
 **Recursos:** 1.200 mercenários, sucata pesada e estoque de víveres inflacionados (6.5x).
 **Influência política:** Alta em fronteiras contestadas do Novo Mundo (A-).
-**Relações:** Joga todos os Yonkou e Supernovas uns contra os outros com equilíbrio calculado.
+**Relações:** Joga todos os Imperadores e Supernovas uns contra os outros com equilíbrio calculado.
 **Inimigos:** Qualquer bando que viole o cessar-fogo das docas.
-[mestre] **Segredos:** Cofre de chumbo com registros sobre o custo real de um convite Shichibukai (MYS-006).
-**Conflitos internos:** Facção pró-aliança Yonkou vs. facção pró-neutralidade armada.
+[mestre] **Segredos:** Cofre de chumbo com registros sobre o custo real de um convite Corsário do Governo (MYS-006).
+**Conflitos internos:** Facção pró-aliança Imperador vs. facção pró-neutralidade armada.
 **Métodos:** Contratos de proteção, corte imediato de água doce para infratores e leilão de informações.
 **Planos futuros:** Sobreviver à onda de Supernovas de agora sem ser engolida por nenhum imperador.
 <!-- dados: {"_col":"DB.organizations","_ord":7,"id":"ORG-008","name":"Companhia do Albatroz Negro","ideology":"§Ideologia","leader":"§Líder","territories":"LOC-010.","econPower":"Alto (A).","milPower":"Alto (A).","secretNote":"§Nota secreta","fields":{"Ideologia":"§Ideologia (2)","Objetivos":"§Objetivos","História":"§História","Hierarquia":"§Hierarquia","Liderança":"§Liderança","Recursos":"§Recursos","Territórios":"LOC-010.","Poder econômico":"Alto (A).","Poder militar":"Alto (A).","Influência política":"§Influência política","Relações":"§Relações","Inimigos":"§Inimigos","Aliados":"Fornecedores oportunistas.","Segredos":"§Segredos","Conflitos internos":"§Conflitos internos","Métodos":"§Métodos","Planos futuros":"§Planos futuros"}} -->
@@ -208,7 +208,7 @@
 **Símbolo:** Espiral de tinta vermelha dividida por lâmina curta.
 **Doutrina pública:** Preservar pergaminhos antigos, executar escoltas silenciosas e conter técnicas perigosas em ilhas nebulosas.
 **Tensão oculta:** Disputa interna entre o ramo tradicional (isolacionista) e discípulos que desejam vender conhecimento para enfrentar a nova era.
-**rivals:** Ordens do Grimório e colecionadores da Mesa Alta dos Sete Portos.
+**rivals:** Ordens do Grimório e colecionadores do Governo Mundial.
 <!-- dados: {"_col":"FACTION_CHRONICLES","_ord":2,"_k":"Ordem dos Selos Ocultos","_v":{"name":"Ordem dos Selos Ocultos","founded":"Tempos antigos de clãs e cinzas","symbol":"§Símbolo","publicDoctrine":"§Doutrina pública","hiddenTension":"§Tensão oculta","rivals":"§rivals"}} -->
 
 ## faccao-convento-das-maldicoes — Convento das Maldições
@@ -229,7 +229,7 @@
 
 ## faccao-refugio-dos-despertos — Refúgio dos Despertos
 `coleção: FACTION_CHRONICLES`
-**Doutrina pública:** Proteger pessoas nascidas com fator mutante ou despertares raros sem Akuma no Mi, mantendo sigilo absoluto.
+**Doutrina pública:** Proteger pessoas nascidas com fator mutante ou despertares raros sem Fruta do Diabo, mantendo sigilo absoluto.
 **Tensão oculta:** Divididos entre permanecer invisíveis ou apoiar vigílias portuárias abertas contra abusos de senhores de ilha.
 **rivals:** Arquivos secretos de caça e organizações do submundo.
 <!-- dados: {"_col":"FACTION_CHRONICLES","_ord":5,"_k":"Refúgio dos Despertos","_v":{"name":"Refúgio dos Despertos","founded":"Tempos das vigílias ocultas","symbol":"Olho semicerrado sobre onda prateada.","publicDoctrine":"§Doutrina pública","hiddenTension":"§Tensão oculta","rivals":"§rivals"}} -->

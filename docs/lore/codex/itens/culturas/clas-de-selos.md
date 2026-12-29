@@ -71,7 +71,7 @@
 ## Selo Shinobi de Lacração em Bronze
 **Ficha:** Relíquia · Rank S · Arquipélago da Vila do Sol Selado (Novo Mundo)
 **Histórico:** Fundido por seladores antigos do Sol Selado para conter prisioneiros em travessias; sumiu após disputa de clãs.
-**Uso/Custo/Limite/Contra:** Sela reserva de chakra ou contém maldição ao pressionar com tinta fresca no alvo imóvel; exige preparo, contato e esforço alto; não afeta Haki, mana, Nen, Ki nem Akuma no Mi; contramedida é impedir contato ou rasgar a tinta úmida.
+**Uso/Custo/Limite/Contra:** Sela reserva de chakra ou contém maldição ao pressionar com tinta fresca no alvo imóvel; exige preparo, contato e esforço alto; não afeta Haki, mana, Nen, Ki nem Fruta do Diabo; contramedida é impedir contato ou rasgar a tinta úmida.
 **Falsificação:** Cópias de latão esquentam demais e têm o traço central invertido.
 **Quem procura:** Escribas antigos do Sol Selado e colecionadores do Novo Mundo.
 **Descrição:** "Um sinete pesado de bronze escuro gravado com linhas fechadas e gastas pelo uso. Quando molhado em tinta fresca, o metal vibra de leve contra a palma."

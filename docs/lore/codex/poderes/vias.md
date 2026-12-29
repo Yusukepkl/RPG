@@ -27,12 +27,12 @@
 **Técnica 4 › Nota:** As duas frentes atingem no mesmo batimento, sem alarde nem aviso prévio.
 <!-- dados: {"_col":"POWER_PATHS","_ord":2,"id":"VIA-HAK-DUAS-CORES","systemId":"haki","name":"Escuta Blindada","rarity":"incomum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"HAK-40","name":"Escuta Armada","stage":1,"cost":10,"kind":"ataque","power":12,"note":"§Técnica 1 › Nota"},{"id":"HAK-41","name":"Guarda de Quem Ouve","stage":2,"cost":12,"kind":"defesa","power":10,"note":"O braço negro já está onde o golpe vem."},{"id":"HAK-42","name":"Corte Medido","stage":3,"cost":20,"kind":"ataque","power":22,"note":"Nenhuma força sobra, nenhuma falta."},{"id":"HAK-43","name":"Mar Calmo","stage":5,"cost":30,"kind":"ataque","power":30,"note":"§Técnica 4 › Nota"}],"known":["CAN-DRACULE-MIHAWK","ORIG-VESPERA"]} -->
 
-## VIA-HAK-CONQUISTADOR — Pulso de Comando
+## VIA-HAK-CONQUISTADOR — Haki do Rei
 `original: sim · coleção: POWER_PATHS`
 **Resumo:** Não sai de apostila nem de dojô. Desponta em raro sujeito que não abaixa a cabeça diante de ninguém, dobrando o ar da sala sem erguer a mão.
 **Limite:** Hesitação trava o efeito; sem rédea curta, a pressão varre até o convés dos aliados mais fracos.
 **Técnica 1 › Nota:** Crava os olhos no sujeito e os dedos dele largam o cabo sozinhos.
-<!-- dados: {"_col":"POWER_PATHS","_ord":3,"id":"VIA-HAK-CONQUISTADOR","systemId":"haki","name":"Pulso de Comando","rarity":"lendaria","summary":"§Resumo","limit":"§Limite","uses":["HAK-05","HAK-09"],"techniques":[{"id":"HAK-50","name":"Peso do Olhar","stage":3,"cost":16,"kind":"controle","power":8,"note":"§Técnica 1 › Nota","status":"hesitante"},{"id":"HAK-51","name":"Céu Rachado","stage":4,"cost":26,"kind":"ataque","power":26,"note":"A pressão desce junto com o golpe."}],"known":["CAN-SHANKS","CAN-EUSTASS-KID","ANT-01"]} -->
+<!-- dados: {"_col":"POWER_PATHS","_ord":3,"id":"VIA-HAK-CONQUISTADOR","systemId":"haki","name":"Haki do Rei","rarity":"lendaria","summary":"§Resumo","limit":"§Limite","uses":["HAK-05","HAK-09"],"techniques":[{"id":"HAK-50","name":"Peso do Olhar","stage":3,"cost":16,"kind":"controle","power":8,"note":"§Técnica 1 › Nota","status":"hesitante"},{"id":"HAK-51","name":"Céu Rachado","stage":4,"cost":26,"kind":"ataque","power":26,"note":"A pressão desce junto com o golpe."}],"known":["CAN-SHANKS","CAN-EUSTASS-KID","ANT-01"]} -->
 
 ## VIA-CHK-FOGO — Natureza Fogo
 `original: sim · coleção: POWER_PATHS`
@@ -480,241 +480,241 @@
 
 ## RUN-VIA-vontade-de-sentina — Vontade de Sentina
 `sistema: haki · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · raridade: comum · coleção: RUNETERRA_VIAS`
-**Resumo:** Grito firme no convés, mão segura no leme e postura de quem não recua nem sob tiro.
-**Limite:** Exige coragem real sob risco; arrogância vazia quebra no primeiro golpe sério.
+**Resumo:** Voz firme no tombadilho, pulso duro no leme e postura de quem segura a borda mesmo com tiro comendo as velas.
+**Limite:** Pede coragem de verdade diante do risco; peito estufado sem lastro desaba no primeiro soco sério.
 **Sistema base:** haki
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-culto-de-nagakabouros — Culto de Nagakabouros
 `sistema: haki · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · raridade: rara · coleção: RUNETERRA_VIAS`
-**Resumo:** Devoção viva à serpente do movimento: a vontade empurra o corpo e o espírito em prova direta.
-**Limite:** Não aceita covardia nem estagnação; quem para de lutar perde a bênção na hora.
+**Resumo:** Fé prática na corrente que nunca para: a vontade empurra músculo e fôlego para provar valor sem fugir da marola.
+**Limite:** Não perdoa covardia nem acomodação; quem trava por medo perde o embalo e a força do rito no ato.
 **Sistema base:** haki
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-ordem-kinkou — Mosteiro-do-Prumo
 `sistema: chakra · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Disciplina de equilíbrio, passos silenciosos, selos de contenção e lâminas curtas de vigília.
-**Limite:** Proíbe agir por vingança pessoal; dúvida divide o foco entre o corpo e o espírito.
+**Resumo:** Doutrina de equilíbrio, passo sem rangido nas tábuas, selos de contenção e lâminas curtas de guarda costeira ou mosteiro.
+**Limite:** Veda agir por rixa pessoal; qualquer dúvida divide o foco entre o corpo e o selo.
 **Sistema base:** chakra
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-ordem-das-sombras — Pacto-do-Breu
 `sistema: chakra · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: rara · coleção: RUNETERRA_VIAS`
-**Resumo:** Domínio da tinta e da sombra própria para avançar, cercar e golpear sem deixar rastro.
-**Limite:** Consome vigor rápido e isola o praticante da luz e da própria confiança.
+**Resumo:** Uso de tinta grossa e da própria projeção no chão para avançar, cercar e riscar o alvo sem deixar pegada no convés.
+**Limite:** Suga fôlego rápido e empurra o praticante para longe da luz do porto e até da confiança dos colegas.
 **Sistema base:** chakra
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-selos-de-barreira-de-ionia — Selos de Barreira de Ionia
 `sistema: chakra · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Fios de papel e traços em madeira que seguram invasões e acalmam áreas feridas.
-**Limite:** Leva tempo para riscar e cede diante de força bruta ou corrosão do Vazio.
+**Resumo:** Tiras de papel encerado e traços a carvão em madeira que travam invasão de bando e sossegam convés castigado.
+**Limite:** Pede tempo para riscar direito e cede quando leva porrada bruta ou corrosão de fenda roxa.
 **Sistema base:** chakra
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-estilo-wuju — Respiro de Aço Liso
 `sistema: reiatsu · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: rara · coleção: RUNETERRA_VIAS`
-**Resumo:** Escuta calma do espírito na lâmina, golpes precisos e aceleração súbita sem alarde.
-**Limite:** Um instante de raiva desmancha a postura e abre a guarda por completo.
+**Resumo:** Escuta serena do espírito no aço, corte limpo e arranco súbito sem alarde nem careta.
+**Limite:** Um lapso de raiva entorta a postura e escancara a guarda inteira.
 **Sistema base:** reiatsu
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-cacadores-de-azakana — Caçadores de Azakana
 `sistema: reiatsu · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: rara · coleção: RUNETERRA_VIAS`
-**Resumo:** Técnica de ler medo e culpa para caçar espíritos menores e selá-los em lâminas gêmeas.
-**Limite:** O caçador que não encara o próprio medo vira alvo fácil da próxima máscara.
+**Resumo:** Ofício de farejar culpa e medo para perseguir espectros miúdos e trancá-los em duas facas.
+**Limite:** Quem evita encarar o próprio pavor acaba servido de prato para a próxima máscara que cruzar a baía.
 **Sistema base:** reiatsu
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-danca-das-laminas — Dança das Lâminas
 `sistema: reiatsu · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Controle fluido de múltiplas facas flutuantes guiadas pelo ritmo dos braços e do quadril.
-**Limite:** Exige espaço aberto e concentração firme; perder o compasso deixa todas as lâminas paradas.
+**Resumo:** Governo leve de várias lâminas soltas no ar, guiadas pelo jogo de ombro, braço e quadril.
+**Limite:** Exige convés largo e cabeça fria; se o compasso quebra, todas as facas empacam de uma vez.
 **Sistema base:** reiatsu
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-escola-do-vento — Escola do Vento
 `sistema: respiracao · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: rara · coleção: RUNETERRA_VIAS`
-**Resumo:** Respiração solta e passos leves que transformam o ar em barreira contra tiros e em corte seco.
-**Limite:** Em porão fechado ou nevoeiro pesado, o fôlego encurta e o arco perde força.
+**Resumo:** Respiração solta e pé ligeiro que transformam a rajada em parede contra chumbo e em golpe seco de ar.
+**Limite:** Em porão abafado ou cerração grossa, o fôlego encurta e o arco perde metade da mordida.
 **Sistema base:** respiracao
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-monges-de-shojin — Monges de Shojin
 `sistema: ki · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Treino de corpo, equilíbrio e golpes de palma fechada que atravessam armadura com impacto seco.
-**Limite:** Pede disciplina diária; lesão no tronco ou nas costelas corta metade da potência.
+**Resumo:** Treino diário de chão firme e batidas de mão fechada que atravessam chapa e escudo com tranco curto.
+**Limite:** Cobra suor todo santo dia; costela trincada ou dor no peito corta metade do empurrão.
 **Sistema base:** ki
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-andarilhos-espirituais-de-freljord — Andarilhos Espirituais de Freljord
 `sistema: ki · cultura: Runeterra (League of Legends) · subcultura: Freljord · raridade: rara · coleção: RUNETERRA_VIAS`
-**Resumo:** Escuta dos antigos espíritos da neve — carneiro, urso, javali e fênix — em posturas mutáveis.
-**Limite:** Alternar espíritos rápido demais deixa o corpo febril e a cabeça cheia de ruído.
+**Resumo:** Escuta dos bichos antigos da neve — carneiro, urso, javali e ave de brasa — trocando de postura conforme o aperto.
+**Limite:** Virar de espírito sem respiro deixa o corpo ardendo em febre e a cabeça zunindo feito mastro em tempestade.
 **Sistema base:** ki
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-pugilistas-de-arena-de-noxus-e-ionia — Pugilistas de Arena de Noxus e Ionia
 `sistema: ki · cultura: Runeterra (League of Legends) · subcultura: Noxus · raridade: comum · coleção: RUNETERRA_VIAS`
-**Resumo:** Troca direta de socos pesados, jogo de ombro e resistência à dor sob aplauso hostil.
-**Limite:** Alcance curto e quase nenhuma defesa contra ataques à distância ou magia alta.
+**Resumo:** Troca direta de jab e cruzado, jogo de ombro e couro grosso para aguentar porrada sob vaia de cais.
+**Limite:** Alcança só quem cabe no braço e sofre demais contra tiro longo ou truque arcano.
 **Sistema base:** ki
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-magia-de-petricita-e-luz-de-demacia — Magia de Petricita e Luz de Demacia
 `sistema: mana · cultura: Runeterra (League of Legends) · subcultura: Demacia · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Canalização de clarões concentrados e escudos brancos erguidos mesmo sob vigilância.
-**Limite:** Exige estudo escondido ou licença rara; atrai patrulha em toda cidade demaciana.
+**Resumo:** Feixes claros concentrados e escudos alvos levantados na marra, mesmo sob olhares atravessados de guarda portuária.
+**Limite:** Exige estudo escondido ou salvo-conduto raro; acender demais chama patrulha em qualquer cais rígido.
 **Sistema base:** mana
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-arcanismo-das-runas-globais — Arcanismo das Lascas de Chumbo Vivo
 `sistema: mana · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · raridade: rara · coleção: RUNETERRA_VIAS`
-**Resumo:** Leitura e transporte de feitiços antigos ligados a marcas de pedra que moldam o mar e a terra.
-**Limite:** Cada erro pode rachar uma ilha inteira; o peso mental consome décadas de sono.
+**Resumo:** Leitura e transporte de sinais velhos gravados em placa de pedra, capazes de moldar costa, maré e recife.
+**Limite:** Um traço torto pode rachar uma ilha inteira; o peso na cabeça rouba noites e mais noites de sono.
 **Sistema base:** mana
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-axiomas-elementais-de-ixtal — Axiomas Elementais de Ixtal
 `sistema: mana · cultura: Runeterra (League of Legends) · subcultura: Ixtal · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Cálculo preciso de água, pedra, vento e fogo guiado por moldes geométricos de jade.
-**Limite:** Fora da selva e sem foco geométrico, o cálculo atrasa sob emboscada rápida.
+**Resumo:** Conta exata de água, pedra, brisa e fogo feita com moldes geométricos talhados em jade.
+**Limite:** Longe da mata úmida e sem régua de jade à mão, o cálculo atrasa numa emboscada de rua.
 **Sistema base:** mana
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-magia-solar-e-ascensao-de-shurima — Magia Solar e Ascensão de Shurima
 `sistema: mana · cultura: Runeterra (League of Legends) · subcultura: Shurima · raridade: rara · coleção: RUNETERRA_VIAS`
-**Resumo:** Uso do calor solar, da areia viva e de pactos antigos ligados ao Disco Solar.
-**Limite:** Em noite longa, chuva fria ou fundo do mar, a reserva encolhe drasticamente.
+**Resumo:** Trato de calor do sol a pino, areia obediente e juramentos antigos selados em discos de ouro.
+**Limite:** Em noite comprida, temporal gelado ou no fundo do mar, a reserva seca depressa.
 **Sistema base:** mana
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-ordem-solari — Ordem Solari
 `sistema: mana · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Escudo de ferro polido, lâmina aquecida e feixes curtos de luz solar para quebrar cercos.
-**Limite:** Rende pouco dentro de grutas fundas e fecha a mente para outras tradições.
+**Resumo:** Escudo polido feito espelho, ferro morno e feixes curtos de claridade usados para romper cerco fechado.
+**Limite:** Rende pouco no escuro de grutas fundas e fecha o ouvido do praticante para qualquer escola vizinha.
 **Sistema base:** mana
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-ordem-lunari — Ordem Lunari
 `sistema: mana · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Armas pálidas, feitiços discretos e passos silenciosos guiados pelas fases da lua.
-**Limite:** Perseguida abertamente pelos Solari; exige esconderijo constante e sigilo de nome.
+**Resumo:** Armas claras, feitiços discretos e passos macios regulados pelas fases da lua em noites de maré baixa.
+**Limite:** Vive na mira das ordens solares rivais; obriga esconderijo fixo e nome trocado a cada porto.
 **Sistema base:** mana
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-glamour-e-portais-de-bandopolis — Glamour e Portais de Bandópolis
 `sistema: mana · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · raridade: rara · coleção: RUNETERRA_VIAS`
-**Resumo:** Truques de forma, ilusão bem-humorada e atalhos curtos por frestas de árvore e neblina.
-**Limite:** Funciona mal em mente fria e disciplinada; portal aberto errado traz visita indesejada.
+**Resumo:** Troça de forma, ilusão bem-humorada e atalhos curtos por oco de tronco, fresta de muro e neblina de baía.
+**Limite:** Engasga contra gente fria e metódica; abrir fresta sem cuidado traz hóspede que ninguém convidou.
 **Sistema base:** mana
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-gelo-verdadeiro-e-semideuses — Gelo Verdadeiro e Semideuses
 `sistema: mana · cultura: Runeterra (League of Legends) · subcultura: Freljord · raridade: rara · coleção: RUNETERRA_VIAS`
-**Resumo:** Controle de geada antiga, forja quente de montanha ou tempestade branca herdada do norte.
-**Limite:** Frio extremo pesa nas juntas até de veteranos; fogo sagrado ou forja rival desequilibra.
+**Resumo:** Domínio de geada antiga, brasa de montanha e vendaval branco herdado dos portos mais frios.
+**Limite:** O frio duro trava juntas até de veterano; fogo consagrado ou forja rival quebra o ritmo.
 **Sistema base:** mana
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-hemomancia-e-rosa-negra — Hemomancia e Loja-do-Cravo-Seco
 `sistema: mana · cultura: Runeterra (League of Legends) · subcultura: Noxus · raridade: rara · coleção: RUNETERRA_VIAS`
-**Resumo:** Feitiçaria de salão fechado envolvendo ilusões, pactos de sangue e redes de espionagem.
-**Limite:** Cada feitiço cobra preço físico visível ou uma dívida difícil de pagar depois.
+**Resumo:** Feitiçaria de sala trancada que mistura disfarce, pactos de veia aberta e redes de mexerico entre salões.
+**Limite:** Todo favor deixa marca visível no corpo ou uma dívida ruim de quitar depois.
 **Sistema base:** mana
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-nevoa-negra-e-ruina — Névoa Negra e Ruína
 `sistema: energia_amaldicoada · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · raridade: rara · coleção: RUNETERRA_VIAS`
-**Resumo:** Uso de bruma fria, correntes espectrais e dor velha para erguer servos e apagar luzes.
-**Limite:** Recua diante de luz dos Sentinelas, sal benzido, aço consagrado e Haki maduro.
+**Resumo:** Bruma gelada, correntes de ferro velho e lamento antigo para erguer servos pálidos e apagar lampião de proa.
+**Limite:** Recua diante de lanterna alva das rondas costeiras, sal benzido, aço consagrado e Haki maduro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-culto-e-corrupcao-do-vazio — Culto e Corrupção do Vazio
 `sistema: energia_amaldicoada · cultura: Runeterra (League of Legends) · subcultura: O Vazio · raridade: rara · coleção: RUNETERRA_VIAS`
-**Resumo:** Desgaste constante que devora magia, nome e casco, abrindo frestas de silêncio roxo.
-**Limite:** Deixa rastro fácil de detectar e consome aos poucos a vontade de quem abusa dele.
+**Resumo:** Desgaste teimoso que mastiga encanto, nome e casco de barco, abrindo rachaduras de silêncio arroxeado.
+**Limite:** Deixa trilha fácil de farejar e vai comendo, aos poucos, o juízo de quem exagera na dose.
 **Sistema base:** energia_amaldicoada
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-pactos-darkin-e-demonios-primordiais — Pactos Darkin e Demônios Primordiais
 `sistema: energia_amaldicoada · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · raridade: rara · coleção: RUNETERRA_VIAS`
-**Resumo:** Lâminas vivas cheias de sede e entidades que se alimentam de medo, agonia ou segredo.
-**Limite:** O preço é perder a própria voz e entregar o corpo se baixar a guarda.
+**Resumo:** Lâminas vivas cheias de sede e tratos com entidades que jantam medo, remorso ou segredo de porão.
+**Limite:** Piscou, perdeu a própria voz e entregou o braço e o corpo ao ferro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-guarda-destemida-e-aco-de-demacia — Guarda Destemida e Aço de Demacia
 `sistema: ferro_negro · cultura: Runeterra (League of Legends) · subcultura: Demacia · raridade: comum · coleção: RUNETERRA_VIAS`
-**Resumo:** Formação de escudo fechado, espada reta de aço branco e uso disciplinado de petricita.
-**Limite:** Previsível contra emboscada rápida; rígido demais em abordagens de corda e mar agitado.
+**Resumo:** Escudo em linha cerrada, lâmina reta de aço alvo e disciplina de quartel com pedra que abafa magia.
+**Limite:** Fica fácil de ler em emboscada ligeira e duro demais na hora de escalar corda ou brigar em convés balançando.
 **Sistema base:** ferro_negro
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-legiao-de-ferro-de-noxus — Legião de Ferro de Noxus
 `sistema: ferro_negro · cultura: Runeterra (League of Legends) · subcultura: Noxus · raridade: comum · coleção: RUNETERRA_VIAS`
-**Resumo:** Machados largos, armaduras pesadas e marcha implacável que empurra o inimigo sem pausa.
-**Limite:** Desgasta rápido em terreno alagado ou caldeirão de lama e despreza recuo tático.
+**Resumo:** Machados largos, chapas pesadas e avanço sem fresta que empurra o rival até a beira do cais.
+**Limite:** Pesa um chumbo em mangue ou terra encharcada e torce o nariz para qualquer recuo tático.
 **Sistema base:** ferro_negro
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-clas-de-guerra-de-freljord — Clãs de Guerra de Freljord
 `sistema: ferro_negro · cultura: Runeterra (League of Legends) · subcultura: Freljord · raridade: comum · coleção: RUNETERRA_VIAS`
-**Resumo:** Resistência ao gelo, investimento de ombro, arremesso de machado e caça em grupo.
-**Limite:** Pouco preparo contra venenos sutis e armas de longo alcance em mar calmo.
+**Resumo:** Couro duro para o vento gelado, encontrão de ombro, machado de arremesso e caçada fechada em turma.
+**Limite:** Descuida de veneno discreto e sente falta de resposta contra tiro comprido em mar liso.
 **Sistema base:** ferro_negro
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-engenharia-hextec-de-piltover — Engenharia Hextec de Piltover
 `sistema: alquimia · cultura: Runeterra (League of Legends) · subcultura: Piltover · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Ferramentas de latão, lentes e motores movidos a cristal raro para disparo, defesa ou salto.
-**Limite:** Peça quebrada pede oficina limpa e cristal caro; umidade salgada oxida rápido.
+**Resumo:** Aparelhos de latão, lentes finas e motores a cristal raro para disparo limpo, escudo curto ou pulo de cais.
+**Limite:** Engrenagem rachada pede bancada seca e cristal salgado; maresia enferruja a peça num piscar de olhos.
 **Sistema base:** alquimia
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-alquimia-quimtec-de-zaun — Alquimia Quimtec de Zaun
 `sistema: alquimia · cultura: Runeterra (League of Legends) · subcultura: Zaun · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Frascos de vapor verde, próteses de pressão e misturas de rua que empurram o corpo além do limite.
-**Limite:** Gera tosse crônica, vício químico e risco real de vazamento dentro do porão.
+**Resumo:** Garrafas de vapor esverdeado, próteses de válvula e caldos de beco que esticam músculo e reflexo além da conta.
+**Limite:** Cobra tosse teimosa, apego ao frasco e risco de estourar o tonel no meio do alojamento.
 **Sistema base:** alquimia
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-sentinelas-da-luz-e-cacadores-de-feras — Patrulha-da-Lanterna-Branca e Caçadores de Feras
 `sistema: arsenal_vigilante · cultura: Runeterra (League of Legends) · subcultura: Demacia · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Armas de pedra clara, bestas curtas e táticas noturnas contra mortos-vivos e monstros.
-**Limite:** Pouco eficaz em batalha naval aberta com canhões pesados; munição fina é rara.
+**Resumo:** Armas de pedra clara, bestas de ombro curto e vigília noturna feita para caçar assombração e bicho de recife.
+**Limite:** Pouco fôlego em briga aberta de canhão pesado; munição fina custa caro e some fácil.
 **Sistema base:** arsenal_vigilante
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-tiro-de-precisao-e-pistoleiros-de-sentina — Tiro de Precisão e Pistoleiros de Sentina
 `sistema: arsenal_vigilante · cultura: Runeterra (League of Legends) · subcultura: Piltover · raridade: comum · coleção: RUNETERRA_VIAS`
-**Resumo:** Pistolas duplas, rifles longos, cartas marcadas e leitura calma de distância e vento.
-**Limite:** Pólvora molhada mata metade do arsenal; luta de perto exige jogo rápido de pernas.
+**Resumo:** Pistola dupla, espingarda comprida, baralho riscado e leitura calma de vento, balanço de casco e distância.
+**Limite:** Pólvora encharcada estraga metade do serviço; briga de perto exige pé ligeiro e saída boa.
 **Sistema base:** arsenal_vigilante
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-linhagem-vastaya — Linhagem Vastaya
 `sistema: fator_mutante · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Sentidos aguçados, saltos leves, charme natural e ligação sensível com a magia do entorno.
-**Limite:** Sofre forte em ilhas secas, cidades cheias de fumaça ou ambientes corrompidos.
+**Resumo:** Ouvido fino, salto miúdo, conversa mansa e laço estreito com o clima e a seiva da ilha ao redor.
+**Limite:** Definha em atol seco, doca tomada por fumaça de carvão ou costa estragada por praga.
 **Sistema base:** fator_mutante
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-mutacao-quimtec-e-simbiose-do-vazio — Mutação Quimtec e Simbiose do Vazio
 `sistema: fator_mutante · cultura: Runeterra (League of Legends) · subcultura: Zaun · raridade: rara · coleção: RUNETERRA_VIAS`
-**Resumo:** Corpo alterado por tanques químicos ou casca viva do Vazio capaz de regenerar e se adaptar.
-**Limite:** Desperta medo imediato em qualquer porto civil e cobra fome constante do corpo.
+**Resumo:** Corpo remendado por tina química ou couraça viva de fenda capaz de fechar rasgo e mudar de casca.
+**Limite:** Acende pavor na hora em qualquer porto civil e cobra fome de baleia de quem carrega o enxerto.
 **Sistema base:** fator_mutante
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-votos-de-caca-e-recompensa — Votos de Caça e Recompensa
 `sistema: nen · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Contratos claros, marcas pessoais e disciplina de caçador que cresce quando há um alvo nomeado.
-**Limite:** Sem alvo firme ou quebrando a própria regra, o voto pesa de volta contra quem jurou.
+**Resumo:** Cartaz pregado, marca pessoal e disciplina de caçador que engrossa quando há um único alvo com nome e preço.
+**Limite:** Sem alvo certo ou quebrando o próprio juramento, o peso do voto vira contra quem prometeu.
 **Sistema base:** nen
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## COR-VIA-luta-dos-pes-negros — Dança de Sola Quente
 `original: sim · sistema: haki · cultura: Corsários (One Piece) · raridade: comum · coleção: CORSARIOS_VIAS`
@@ -751,7 +751,7 @@
 **Quem usa:** Torneiros das nuvens, atiradores inventivos e sucateiros de porto alto.
 **Fonte:** criação do jogo
 
-## COR-VIA-rokushiki-da-marinha — Doutrina do Fôlego Naval
+## COR-VIA-rokushiki-da-marinha — Seis Artes da Marinha
 `original: sim · sistema: haki · cultura: Corsários (One Piece) · raridade: rara · coleção: CORSARIOS_VIAS`
 **Resumo:** Rotina bruta de alojamento que transforma canela e ombro em ferramenta: arrancada seca, ar cortado no chute, pele rija e apoio no vazio.
 **Limite:** Machuca tendão antes da meia-idade; sem Haki firme, bate no vazio contra corpo intangível ou pressão mais alta.

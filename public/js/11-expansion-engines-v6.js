@@ -868,7 +868,9 @@
       // Corpo que o golpe não toca (Logia sem Haki, maldição sem espírito) não recebe dano físico.
       // Combatentes, atiradores e inventores do bando abrem espaço e cobrem o capitão (teto em CREW_CLASS_TUNING).
       const crewMods = (atk.id === 'PLAYER' && window.UVP_CREW_ENGINE) ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
-      const crewSupportMult = 1 + (crewMods ? crewMods.crewSupportPct : 0) / 100;
+      // Na rodada, quem está no bando age por si (planCrew): o apoio não conta duas vezes.
+      const crewSupport = crewMods && !p.crewActs ? crewMods.crewSupportPct : 0;
+      const crewSupportMult = 1 + crewSupport / 100;
       // Arma do capitão soma dano físico; a defesa do capitão corta o físico que ele recebe (ITEM_TUNING).
       const atkGear = atk.id === 'PLAYER' ? getGearBoost() : null;
       const defGear = def.id === 'PLAYER' ? getGearBoost() : null;
@@ -876,14 +878,14 @@
       const armorMult = defGear ? armorDamageMult(defGear.armor) : 1;
       // Quem responde ao capitão sempre pesa: o piso vem do rank, varia a cada golpe e cresce com o cansaço dele.
       const replyDamage = p.reply && def.id === 'PLAYER'
-        ? Math.round((COMBAT_FLOW.replyByRank[actorRankFromScores(atk.scores)] || COMBAT_FLOW.replyByRank.E)
-          * (1 - COMBAT_FLOW.replySwing + 2 * COMBAT_FLOW.replySwing * detRand('revide|' + atk.id + '|' + v.worldSim.day + '|' + v.combat.turnCount))
-          * (1 + v.combat.playerFatigue * COMBAT_FLOW.replyPerFatigue) * (p.retreating ? COMBAT_FLOW.retreatMult : 1) * armorMult
-          * (1 + (1 - getInjuryPenalty('Capitão', 'resistencia').multiplier) * COMBAT_FLOW.hurtTaken))
+        ? Math.max(1, Math.round((COMBAT_FLOW.replyByRank[actorRankFromScores(atk.scores)] || COMBAT_FLOW.replyByRank.E)
+          * (1 - COMBAT_FLOW.replySwing + 2 * COMBAT_FLOW.replySwing * npcRng('revide|' + livingSeed() + '|' + atk.id + '|' + v.worldSim.day + '|' + v.combat.turnCount)())
+          * (1 + v.combat.playerFatigue * COMBAT_FLOW.replyPerFatigue) * (p.retreating ? COMBAT_FLOW.retreatMult : 1) * (Number(p.replyMult) || 1) * armorMult
+          * (1 + (1 - getInjuryPenalty('Capitão', 'resistencia').multiplier) * COMBAT_FLOW.hurtTaken)))
         : 0;
       const physicalDamageApplied = (interaction && interaction.touches === false)
         ? 0
-        : Math.max(replyDamage, p.retreating ? 1 : 0) || Math.max(4, Math.round((12 + (rawOffense - rawDefense) * 0.45 - fatiguePenalty + weaponPower) * injuryPenalty.forca * crewSupportMult * armorMult * openingBefore));
+        : replyDamage || Math.max(4, Math.round((12 + (rawOffense - rawDefense) * 0.45 - fatiguePenalty + weaponPower) * injuryPenalty.forca * crewSupportMult * armorMult * openingBefore));
 
       // Weapon wear reflects real physical clash (inventor a bordo cuida das armas)
       if (window.UVP_CRAFT_ENGINE) window.UVP_CRAFT_ENGINE.applyWear('weapons', Math.max(1, Math.round(2 * (crewMods ? crewMods.weaponWearMult : 1))));
@@ -953,30 +955,11 @@
       const defVital = v.combat.actorVitals[def.id];
       const hpBefore = defVital.hp;
       defVital.hp = Math.max(0, defVital.hp - totalDamage);
-      let defenderDefeated = false;
-      let defenderKilled = false;
-      if (defVital.hp === 0) {
-        defenderDefeated = true;
-        defVital.status = p.lethal ? 'morto' : 'derrotado';
-        if (v.npcs && v.npcs[def.id]) {
-          if (!Array.isArray(v.npcs[def.id].defeats)) v.npcs[def.id].defeats = [];
-          v.npcs[def.id].defeats.unshift({ day: v.worldSim.day, by: atk.id, lethal: Boolean(p.lethal) });
-          v.npcs[def.id].lastAction = (p.lethal ? 'Abatido' : 'Derrotado') + ' em combate por ' + atk.id + ' no Dia ' + v.worldSim.day + '.';
-          if (!p.lethal) { v.npcs[def.id].status = 'recuperação'; v.npcs[def.id].recoverUntil = v.worldSim.day + 3; }
-        }
-        // Gente do dossiê também some da rua por uns dias depois de apanhar.
-        const fallenRec = def.id !== 'PLAYER' && !p.lethal ? findKnownNpc(def.id) : null;
-        if (fallenRec) fallenRec.beatenUntil = v.worldSim.day + COMBAT_FLOW.beatenDays;
-        if (p.lethal && def.id !== 'PLAYER' && window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.executeNpcDeath === 'function') {
-          const deathRes = window.UVP_CAUSALITY_ENGINE.executeNpcDeath({
-            npcId: def.id,
-            killerId: atk.id,
-            causeText: 'Abatido em combate (' + (tech ? tech.name : 'golpe letal') + ')',
-            worldDay: v.worldSim.day
-          });
-          defenderKilled = Boolean(deathRes && deathRes.ok);
-        }
-      }
+      const defenderDefeated = defVital.hp === 0;
+      const down = defenderDefeated
+        ? markFallen(def.id, atk.id, { lethal: Boolean(p.lethal), how: tech ? tech.name : 'golpe letal' })
+        : { killed: false };
+      const defenderKilled = down.killed;
       // Virada de poder: derrubar alguém forte numa luta em que o poder entrou.
       if (defenderDefeated && byPlayer) {
         const ps = ensurePowerSheet();
@@ -984,16 +967,10 @@
         const withPower = powerUse || v.combat.history.slice(0, 12).some(h => h.defenderId === def.id && h.powerSystemId);
         if (gate && withPower && rankIndex(actorRankFromScores(def.scores)) >= rankIndex(gate.minRank)) noteFeat(ps, 'vitoria', tx);
       }
-      // Arco 1: vencer o antagonista local é um marco (a cena decide o que vem depois).
-      if (defenderDefeated && atk.id === 'PLAYER') arc1OnDefeat(def.id, Boolean(p.lethal), tx);
-      // Consequência (Pacote V, etapa 4): a vitória do capitão vira ato do bando (quem viu, facções, cartaz, jornal).
-      if (atk.id === 'PLAYER' && def.id !== 'PLAYER') { applyDeedToRelation(def.id, 'golpe'); if (defenderDefeated) applyDeedToRelation(def.id, 'derrota'); }
-      const deed = (defenderDefeated && atk.id === 'PLAYER' && def.id !== 'PLAYER') ? deedFromDefeat(def.id, actorRankFromScores(def.scores), p, tx) : null;
-      if (defenderDefeated && atk.id === 'PLAYER' && def.id !== 'PLAYER') seatFromDefeat(def.id, tx);
-      // Saque: o capitão pode tirar uma peça de quem derrotou (rank abaixo do derrotado, teto da região).
-      const loot = (defenderDefeated && atk.id === 'PLAYER' && def.id !== 'PLAYER')
-        ? lootFrom(def.id, actorRankFromScores(def.scores), v.worldSim.day + '|' + (v.combat.turnCount + 1))
-        : null;
+      if (byPlayer && def.id !== 'PLAYER') applyDeedToRelation(def.id, 'golpe');
+      const won = defenderDefeated && byPlayer && def.id !== 'PLAYER' ? crewWins(def.id, actorRankFromScores(def.scores), p, tx) : { deed: null, loot: null };
+      const deed = won.deed;
+      const loot = won.loot;
 
       v.combat.turnCount += 1;
       const record = {
@@ -1027,7 +1004,7 @@
         undoPhysicalAttempted: false,
         interactionRule,
         newInjury,
-        crewSupportPct: crewMods ? crewMods.crewSupportPct : 0,
+        crewSupportPct: crewSupport,
         gear: {
           attacker: atk.id === 'PLAYER' ? getGearBoost().pieces : null,
           defender: def.id === 'PLAYER' ? getGearBoost().pieces : null,
@@ -1053,12 +1030,51 @@
     });
   }
 
+  /** Alguém chegou a zero: a queda fica no corpo, na cabeça e na rua dele. Vale para os dois lados da luta. */
+  function markFallen(defId, atkId, opts) {
+    const v = ensureState();
+    const lethal = Boolean(opts.lethal);
+    v.combat.actorVitals[defId].status = lethal ? 'morto' : 'derrotado';
+    if (v.npcs && v.npcs[defId]) {
+      if (!Array.isArray(v.npcs[defId].defeats)) v.npcs[defId].defeats = [];
+      v.npcs[defId].defeats.unshift({ day: v.worldSim.day, by: atkId, lethal });
+      v.npcs[defId].lastAction = (lethal ? 'Abatido' : 'Derrotado') + ' em combate por ' + atkId + ' no Dia ' + v.worldSim.day + '.';
+    }
+    if (defId === 'PLAYER') return { killed: false };
+    if (!lethal) { leavesStreet(defId); return { killed: false }; }
+    const death = window.UVP_CAUSALITY_ENGINE.executeNpcDeath({ npcId: defId, killerId: atkId, causeText: 'Abatido em combate (' + opts.how + ')', worldDay: v.worldSim.day });
+    return { killed: Boolean(death && death.ok) };
+  }
+
+  /** Quem perdeu, se rendeu ou foi pago passa uns dias longe da rua (COMBAT_FLOW.beatenDays). */
+  function leavesStreet(actorId) {
+    const v = ensureState();
+    const brain = v.npcs ? v.npcs[actorId] : null;
+    if (brain) { brain.status = 'recuperação'; brain.recoverUntil = v.worldSim.day + COMBAT_FLOW.beatenDays; }
+    const rec = findKnownNpc(actorId);
+    if (rec) rec.beatenUntil = v.worldSim.day + COMBAT_FLOW.beatenDays;
+  }
+
+  /**
+   * O bando venceu, por golpe do capitão, de um tripulante ou por rendição: marco do arco 1, relação, ato
+   * público (quem viu, facções, cartaz, jornal), assento e saque. Acontece uma vez por luta.
+   * @param {{lethal?: boolean, memberId?: string|null, yielded?: boolean}} p memberId = quem deu o último golpe
+   */
+  function crewWins(foeId, foeRank, p, tx) {
+    const v = ensureState();
+    arc1OnDefeat(foeId, Boolean(p.lethal), tx);
+    if (!p.yielded) applyDeedToRelation(foeId, 'derrota');
+    const deed = deedFromDefeat(foeId, foeRank, p, tx);
+    seatFromDefeat(foeId, tx);
+    return { deed, loot: lootFrom(foeId, foeRank, v.worldSim.day + '|' + (v.combat.turnCount + 1)) };
+  }
+
   /** Golpe de quem enfrenta o capitão, com o poder que ele tem no dossiê. */
-  function foeStrikes(foeId, retreating) {
+  function foeStrikes(foeId, retreating, replyMult) {
     const prof = defenderProfile(foeId);
     const own = prof ? prof.systems.find(x => x !== 'akuma_no_mi') || prof.systems[0] : null;
     const sys = Object.keys(LEGACY_SYS_TO_POWER).find(k => own && LEGACY_SYS_TO_POWER[k] === own) || 'SYS-008';
-    return resolveTurn({ attackerId: foeId, defenderId: 'PLAYER', techniqueId: 'TEC-001', attackerSystem: sys, reply: true, retreating: Boolean(retreating) });
+    return resolveTurn({ attackerId: foeId, defenderId: 'PLAYER', techniqueId: 'TEC-001', attackerSystem: sys, reply: true, retreating: Boolean(retreating), replyMult: replyMult || 1 });
   }
 
   /**
@@ -1102,40 +1118,352 @@
     return addInjury('Capitão', w.label, { part: w.part, severity: w.severity, days: w.days, cause: 'COMBAT_DEFEAT' });
   }
 
+  // --- A rodada: capitão, bando e inimigo agem juntos (COMBAT_ROUND) ---
+
+  /** A luta em andamento com esta pessoa, só leitura (null = a rodada que vem é a primeira). */
+  function fightWith(foeId) {
+    const f = ensureState().combat.fight;
+    const scene = Number(state.meta.sceneNumber) || 0;
+    return f && f.foeId === String(foeId).toUpperCase() && scene - f.scene <= 1 ? f : null;
+  }
+
+  /** Abre ou continua a luta. Save antigo não tem este campo: ele nasce aqui. */
+  function openFight(foeId) {
+    const f = fightWith(foeId) || { foeId, scene: 0, round: 0, order: null, deaf: [], said: {}, tried: {}, heals: 0, heart: 0, hurt: [], out: {}, lines: [] };
+    f.scene = Number(state.meta.sceneNumber) || 0;
+    f.round += 1;
+    ensureState().combat.fight = f;
+    return f;
+  }
+
+  const hpPct = (vit) => (Number(vit.hp) / Math.max(1, Number(vit.maxHp))) * 100;
+
+  /** Quem do bando ainda está nesta luta. */
+  function standingCrew(fight) {
+    return arcsFreeCrew().filter(m => memberWeight(m) > 0 && !(fight && fight.out[m.id]));
+  }
+
+  /** Ordem gritada no meio da luta: quem é teimoso ou está de mal com o capitão pode não obedecer. */
+  function giveOrder(fight, order, rnd) {
+    const O = COMBAT_ROUND.crew.obey;
+    const cap = captainDisplayName();
+    fight.order = order;
+    fight.deaf = standingCrew(fight).filter(m => rnd() * 100 >= O.base + (O.temperament[crewTemperament(m).id] || 0) + O.perTension * crewRelationOf(cap, m.name).tension).map(m => m.id);
+    fight.deaf.forEach(id => { const m = state.crew.find(x => x.id === id); touchCrewRelation(cap, m.name, { tension: O.defianceTension, note: crewTemperament(m).disagree }); });
+    return { kind: 'ordem', order, ok: fight.deaf.length < standingCrew(fight).length, deaf: fight.deaf.slice() };
+  }
+
   /**
-   * Uma troca de golpes de cena: o capitão bate e, se o outro ficou de pé e com a guarda fechada, leva a
-   * resposta. Tudo numa transação só.
-   * @param {object} input o mesmo de resolveTurn, com o capitão atacando
-   * @returns {{ok: boolean, result?: object, reply?: object|null, fallen?: object|null, msg?: string}}
+   * O que cada tripulante decide, sozinho, com a luta como ela está no começo da rodada. Ninguém age aqui.
+   * @returns {Array<{m: object, act: string, why: string, defies: boolean, rank: string, part: string}>}
    */
-  function exchange(input) {
-    const p = Object.assign({}, input, { attackerId: 'PLAYER' });
-    return runTx('Troca de golpes', ['UVP_COMBAT_RESOLVER'], (tx) => {
-      getActorVitals('PLAYER');
-      const hit = resolveTurn(p);
-      if (!hit || !hit.ok) return hit || { ok: false, msg: 'O golpe não saiu.' };
-      const r = hit.result;
-      if (r.defenderDefeated || r.openedGuard) return { ok: true, result: r, reply: null, fallen: null };
-      const back = foeStrikes(r.defenderId, false);
-      const reply = back && back.ok ? back.result : null;
-      return { ok: true, result: r, reply, fallen: reply && reply.defenderDefeated ? captainFalls(r.defenderId, tx) : null };
+  function planCrew(fight, foeRank, fleeing, rnd) {
+    const C = COMBAT_ROUND.crew;
+    const prof = defenderProfile(fight.foeId);
+    const me = getActorVitals('PLAYER');
+    const foe = getActorVitals(fight.foeId);
+    const morale = state.crewMorale ? Number(state.crewMorale.morale) || 0 : 50;
+    let healsLeft = C.healsPerFight - fight.heals;
+    return standingCrew(fight).map(m => {
+      const cls = memberClass(m);
+      const sub = findCrewClass(cls.subclass);
+      const temper = crewTemperament(m);
+      const part = crewRoundPart(cls.classId, sub ? sub.id : '');
+      const rank = arcsMemberRank(m);
+      const deaf = fight.deaf.includes(m.id);
+      const order = deaf ? null : fight.order;
+      const plan = (act, why) => ({ m, act, why, defies: Boolean(deaf && fight.order), rank, part });
+      const rolls = [rnd(), rnd(), rnd()];
+      if ((Number.isFinite(Number(m.stamina)) ? Number(m.stamina) : 100) < C.restBelow) return plan('hesitar', 'Não sobrou fôlego.');
+      const dread = crewDread({ part, temperament: temper.id, rankGap: rankIndex(foeRank) - rankIndex(rank), hurt: fight.hurt.includes(m.id) || memberWeight(m) < 1, captainLow: hpPct(me) < COMBAT_ROUND.lowPct, foeLow: hpPct(foe) < COMBAT_ROUND.lowPct, fallen: Object.keys(fight.out).length, morale, heart: fight.heart, order });
+      if (order === 'recuar') return plan('recuar', 'O capitão mandou.');
+      if (rolls[0] * 100 < dread) return dread >= C.fear.runAt && rolls[1] * 100 < C.fear.runPct ? plan('fugir', 'O medo ganhou.') : plan('hesitar', 'Medo.');
+      if (order === 'proteger') return plan('cobrir', 'O capitão mandou.');
+      if (fleeing) return plan('recuar', 'O capitão está saindo.');
+      const reaches = !(prof && ['intangivel', 'maldito'].includes(prof.body));
+      if (order === 'avancar' && part !== 'cura' && reaches) return plan('golpe', 'O capitão mandou.');
+      const act = crewRoundChoice({ part, temperament: temper.id, captainPct: hpPct(me), healsLeft, reaches }, rolls[2]);
+      if (act === 'tratar') healsLeft -= 1;
+      return plan(act, deaf ? 'Ouviu a ordem e fez outra coisa.' : '');
     });
   }
 
-  /** O capitão não bate: ou recua (o outro acerta mal, de longe) ou perde a vez tentando outra coisa. */
-  function takeBlow(foeId, retreating) {
-    const blocked = playerGate(retreating ? 'combat_retreat' : 'combat_turn');
+  /** O bando age: golpes, curas, ânimo e medo. Devolve os atos e, se alguém do bando derrubou o inimigo, quem foi. */
+  function crewActsNow(fight, plans, foeRank, rnd) {
+    const C = COMBAT_ROUND.crew;
+    const v = ensureState();
+    const foe = v.combat.actorVitals[fight.foeId];
+    const me = v.combat.actorVitals.PLAYER;
+    const place = placeNow();
+    const words = { foe: fighterName(fight.foeId), cap: captainDisplayName() };
+    let room = Math.max(1, Math.round(foe.maxHp * C.capPct / 100));
+    let finisher = null;
+    const acts = [];
+    for (const p of plans) {
+      if (finisher) break;
+      const def = CREW_ROUND_ACTS[p.act];
+      const fits = def.lines.filter(x => placeFits(x, place));
+      const lines = fits.length ? fits : def.lines;
+      // A mesma frase não volta enquanto houver outra para o mesmo ato.
+      const unsaid = lines.filter(x => !(fight.lines || []).includes(x));
+      const picked = pickOne(unsaid.length ? unsaid : lines, rnd);
+      fight.lines = (fight.lines || []).filter(x => unsaid.length || !lines.includes(x)).concat(picked);
+      const line = picked.replace('{foe}', words.foe).replace('{cap}', words.cap);
+      const rec = { memberId: p.m.id, who: p.m.name, act: p.act, line, why: p.why, defies: p.defies, damage: 0, healed: 0 };
+      if (p.act === 'golpe') {
+        const raw = C.strikeByRank[p.rank] * (p.part === 'frente' ? C.front : C.other) * memberWeight(p.m) * (1 - C.swing + 2 * C.swing * rnd())
+          * rankClashMult(p.rank, foeRank) * (p.why === 'O capitão mandou.' ? C.orderedMult : 1);
+        rec.damage = Math.min(room, foe.hp, Math.max(1, Math.round(raw)));
+        room -= rec.damage;
+        foe.hp -= rec.damage;
+        if (rec.damage > 0 && foe.hp === 0) finisher = p.m;
+      } else if (p.act === 'tratar') {
+        const before = me.hp;
+        me.hp = clamp(before + Math.round(me.maxHp * C.healPct / 100 * memberWeight(p.m)), 0, me.maxHp);
+        rec.healed = me.hp - before;
+        fight.heals += 1;
+      } else if (p.act === 'animar') fight.heart = Math.min(C.cheerMax, fight.heart + C.cheer);
+      else if (p.act === 'fugir') fight.out[p.m.id] = 'fugiu';
+      if (!['hesitar', 'recuar', 'fugir'].includes(p.act)) p.m.stamina = clamp((Number.isFinite(Number(p.m.stamina)) ? Number(p.m.stamina) : 100) - C.stamina, 0, 100);
+      acts.push(rec);
+    }
+    return { acts, finisher };
+  }
+
+  /** O golpe do inimigo pegou num tripulante: ferida de dias, e quem se machuca feio sai da luta. */
+  function woundMember(fight, m, foeRank, rnd) {
+    const again = fight.hurt.includes(m.id);
+    const bad = again || rankIndex(foeRank) > rankIndex(arcsMemberRank(m));
+    const wound = addInjury(m.name, bad ? 'Golpe feio na briga' : 'Corte de briga', { part: pickOne(['braço', 'costelas', 'perna'], rnd), severity: bad ? 'grave' : 'moderada', cause: 'COMBAT_CREW_HIT' });
+    if (!again) fight.hurt.push(m.id);
+    if (bad) fight.out[m.id] = 'caido';
+    return { memberId: m.id, name: m.name, bad, days: wound.daysRemaining, part: wound.part };
+  }
+
+  /**
+   * O inimigo age: escolhe entre o capitão e quem do bando se expôs. Quem protege o capitão corta o golpe e
+   * pode levar o resto dele.
+   * @returns {{reply: object|null, wounded: object|null}}
+   */
+  function foeAnswers(fight, crewActs, foeRank, opts, rnd) {
+    const R = COMBAT_ROUND;
+    const did = (act) => crewActs.filter(a => a.act === act);
+    const exposed = crewActs.filter(a => ['golpe', 'distrair', 'tratar', 'animar'].includes(a.act));
+    const covers = did('cobrir');
+    const memberOf = (a) => state.crew.find(m => m.id === a.memberId);
+    if (!opts.onlyCaptain && !covers.length && exposed.length && rnd() * 100 < R.foe.aimCrewPct) {
+      // Quem bateu chama mais atenção do que quem ajudou.
+      const pool = exposed.concat(did('golpe'));
+      return { reply: null, wounded: woundMember(fight, memberOf(pickOne(pool, rnd)), foeRank, rnd) };
+    }
+    const guard = Math.max(R.crew.minGuardMult, (covers.length ? R.crew.coverMult : 1) * Math.pow(R.crew.distractMult, did('distrair').length));
+    const back = foeStrikes(fight.foeId, opts.retreating, opts.mult * guard);
+    if (!back || !back.ok) throw new Error((back && back.msg) || 'O inimigo não agiu.');
+    const wounded = covers.length && rnd() * 100 < R.foe.coverHitPct ? woundMember(fight, memberOf(pickOne(covers, rnd)), foeRank, rnd) : null;
+    return { reply: back.result, wounded };
+  }
+
+  /** O chefe do cais do arco 1 tem o próprio preço (UVP_ARC1.dealWithAntagonist). */
+  function isPortBoss(foeId) {
+    const a = arc1State();
+    return Boolean(a && a.antagonist && !a.milestones.antagonista && String(a.antagonist.npcId).toUpperCase() === String(foeId).toUpperCase());
+  }
+
+  /** Quanto esta pessoa pede para parar a briga. Caçador faz a conta pelo cartaz. */
+  function trucePrice(foeId, foeRank) {
+    const N = COMBAT_ROUND.talk.negociar;
+    const poster = defenderSide(foeId).side === 'cacador' ? captainPoster(ensureLiving()) : null;
+    const byPoster = poster && poster.estado === 'ativo' ? Number(poster.valor) * N.hunterPosterPct / 100 : 0;
+    return Math.max(100, Math.round(Math.max(getScaledPrice(N.priceByRank[foeRank] || N.priceByRank.E), byPoster) / 100) * 100);
+  }
+
+  /**
+   * Conversa no meio da luta. Provocar põe o inimigo em cima do capitão e abre a guarda dele; rendição e
+   * acordo acabam com a luta.
+   * @returns {{kind: string, ok: boolean, price?: number}}
+   */
+  function talkInFight(fight, kind, foe, foeRank, rnd) {
+    const mine = getActorAxes('PLAYER').scores;
+    const side = defenderSide(fight.foeId).side;
+    const said = Number(fight.said[kind]) || 0;
+    fight.said[kind] = said + 1;
+    const chance = talkChance(kind, {
+      said, side, foeHurt: 1 - hpPct(getActorVitals(fight.foeId)) / 100, standing: standingCrew(fight).length,
+      wit: mine.EI + mine.IP - foe.scores.EI - foe.scores.IP, rankOver: rankIndex(actorRankFromScores(mine)) - rankIndex(foeRank)
+    });
+    const ok = rnd() * 100 < chance;
+    if (kind !== 'negociar') return { kind, ok };
+    const price = trucePrice(fight.foeId, foeRank);
+    if (ok) {
+      state.meta.berries -= price;
+      safeLedger('ACORDO', 'Trégua com ' + fighterName(fight.foeId) + ': -' + formatBerries(price) + '.');
+    }
+    return { kind, ok, price };
+  }
+
+  function fighterName(actorId) {
+    const rec = findKnownNpc(actorId);
+    const ent = rec ? null : getEntityReadOnly(actorId);
+    return (rec && rec.name) || (ent && ent.name) || String(actorId);
+  }
+
+  /** O que fugir custa agora, sem cobrar nada. */
+  function flightPrice(foeId) {
+    const F = COMBAT_ROUND.flee;
+    const fight = fightWith(foeId);
+    const side = defenderSide(foeId).side;
+    const down = fight && fight.order !== 'recuar' ? arcsFreeCrew().filter(m => fight.out[m.id] === 'caido') : [];
+    if (down.length && (side === 'marinha' || side === 'cacador') && arcsCanCapture()) return { kind: 'gente', memberId: down[0].id, name: down[0].name };
+    const purse = Number(state.meta.berries) || 0;
+    if (purse >= F.minPurse) return { kind: 'bolsa', berries: Math.round(purse * F.pursePct / 100) };
+    const g = ensureGear();
+    return Object.keys(g.equipped).some(slot => g.items[g.equipped[slot]]) ? { kind: 'peca' } : { kind: 'nome' };
+  }
+
+  /** Cobra a fuga: alguém, dinheiro ou uma peça fica para trás, e quem viu conta. */
+  function payFlight(foeId, tx, rnd) {
+    const v = ensureState();
+    const price = flightPrice(foeId);
+    const out = { kind: price.kind, berriesLost: 0, taken: null, gearLost: null, fame: null };
+    if (price.kind === 'gente') out.taken = arcsCapture(arcsState(), state.crew.find(m => m.id === price.memberId), tx, 'fuga|' + livingSeed() + '|' + foeId + '|' + v.worldSim.day + '|' + v.combat.turnCount);
+    if (price.kind === 'bolsa') { out.berriesLost = price.berries; state.meta.berries -= price.berries; safeLedger('FUGA', 'Bolsa largada na fuga: -' + formatBerries(price.berries) + '.'); }
+    if (price.kind === 'peca') out.gearLost = stealGear(foeId, rnd(), tx);
+    if (!v.voyage.active) out.fame = fameAfterDefeat(fighterName(foeId), tx, true);
+    const foe = findKnownNpc(foeId);
+    if (foe) npcHistory(foe, v.worldSim.day, 'Viu ' + captainDisplayName() + ' fugir de uma briga.');
+    recordCauseSafe('CAPTAIN_FLED', captainDisplayName() + ' fugiu de ' + fighterName(foeId), v.worldSim.day, ['PLAYER', foeId], ['UVP_COMBAT_RESOLVER']);
+    if (tx) tx.queueEvent('CAPTAIN_FLED', { foeId, kind: out.kind, berriesLost: out.berriesLost, memberTaken: out.taken ? out.taken.id : null, gearLost: out.gearLost ? out.gearLost.instId : null, bounty: out.fame ? out.fame.to : null }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
+    return out;
+  }
+
+  /**
+   * O que o capitão pode dizer, usar e pagar nesta luta. Só leitura, para as escolhas da cena e para a ação livre.
+   * @returns {{crew: number, boss: boolean, foePct: number, captainPct: number, price: number, canPay: boolean, items: Array<{instId: string, name: string, restores: string}>, flight: object}}
+   */
+  function roundChoices(foeId) {
+    const id = String(foeId || '').toUpperCase();
+    const price = trucePrice(id, actorRankFromScores(getActorAxes(id).scores));
+    const g = ensureGear();
+    const items = Object.keys(g.items).map(instId => ({ instId, item: catalogItem(g.items[instId].itemId) })).filter(x => x.item && x.item.slot === 'consumivel')
+      .map(x => ({ instId: x.instId, name: x.item.name, restores: x.item.restores }));
+    const fight = fightWith(id);
+    return { crew: standingCrew(fight).length, someoneDown: Boolean(fight && fight.hurt.length), order: fight ? fight.order : null, boss: isPortBoss(id), foePct: hpPct(getActorVitals(id)), captainPct: hpPct(getActorVitals('PLAYER')), price, canPay: (Number(state.meta.berries) || 0) >= price, items, flight: flightPrice(id) };
+  }
+
+  /** Como cada pessoa do bando está na luta, para o placar da cena. */
+  function crewInFight(fight, acts) {
+    return arcsFreeCrew().concat((state.crew || []).filter(m => m.captured && fight.out[m.id])).map(m => {
+      const a = acts.find(x => x.memberId === m.id);
+      const how = m.captured ? 'preso' : fight.out[m.id] || (fight.hurt.includes(m.id) ? 'ferido' : a && a.act === 'hesitar' ? 'medo' : a && a.act === 'recuar' ? 'longe' : 'luta');
+      return { name: m.name, how };
+    });
+  }
+
+  /**
+   * Uma rodada de luta. O jogador escolhe só pelo capitão; o bando e o inimigo decidem com a luta como ela
+   * está no começo da rodada, e o motor resolve tudo numa transação. Quem cai antes de agir não age; guarda
+   * aberta tira o golpe do inimigo.
+   * @param {object} input defenderId e act: 'golpe' (padrão, com os campos de resolveTurn), 'tentar' {tryKind,
+   *   strike}, 'falar' {talk, order}, 'item' {instId}, 'fugir' ou 'parado'
+   * @returns {{ok: boolean, act: string, result: object|null, reply: object|null, fallen: object|null, crew: object[], crewState: object[],
+   *   wounded: object|null, talk: object|null, attempt: object|null, item: object|null, flight: object|null, finisher: string|null,
+   *   loot: object|null, foe: object, foeLost: number, ended: string|null, msg?: string}} ended: vitoria, rendicao, acordo, derrota, recuo
+   */
+  function exchange(input) {
+    const p = Object.assign({ act: 'golpe' }, input, { attackerId: 'PLAYER', crewActs: true });
+    const foeId = String(p.defenderId || 'NPC-004').toUpperCase();
+    const blocked = playerGate(p.act === 'fugir' ? 'combat_retreat' : 'combat_turn');
     if (blocked) return blocked;
-    return runTx(retreating ? 'Recuo do capitão' : 'Vez perdida na luta', ['UVP_COMBAT_RESOLVER'], (tx) => {
+    if (p.act === 'falar' && p.talk === 'negociar') {
+      const c = roundChoices(foeId);
+      if (c.boss) return { ok: false, msg: 'Quem manda no cais tem o próprio preço.' };
+      if (!c.canPay) return { ok: false, msg: fighterName(foeId) + ' quer ' + formatBerries(c.price) + ', e a bolsa tem ' + formatBerries(state.meta.berries) + '.' };
+    }
+    return runTx('Rodada de luta', ['UVP_COMBAT_RESOLVER', 'UVP_CREW_ENGINE'], (tx) => {
       const v = ensureState();
-      const id = String(foeId || '').toUpperCase();
-      const open = v.combat.opening && v.combat.opening.targetId === id;
-      v.combat.opening = null;
       getActorVitals('PLAYER');
-      // Guarda aberta deixa sair sem levar nada.
-      const back = open ? null : foeStrikes(id, retreating);
-      const reply = back && back.ok ? back.result : null;
-      return { ok: true, result: null, reply, foe: getActorVitals(id), fallen: reply && reply.defenderDefeated ? captainFalls(id, tx) : null };
+      const foeBefore = getActorVitals(foeId).hp;
+      const foe = getActorAxes(foeId);
+      const foeRank = actorRankFromScores(foe.scores);
+      const fight = openFight(foeId);
+      const rnd = npcRng('rodada|' + livingSeed() + '|' + foeId + '|' + v.worldSim.day + '|' + fight.scene + '|' + fight.round + '|' + v.combat.turnCount);
+      const fleeing = p.act === 'fugir';
+      const out = { ok: true, act: p.act, result: null, reply: null, fallen: null, crew: [], wounded: null, talk: null, attempt: null, item: null, flight: null, finisher: null, loot: null, ended: null };
+      // Só o golpe aproveita a guarda aberta; qualquer outra coisa gasta a brecha, e o inimigo não bate nela.
+      let foeOpen = p.act !== 'golpe' && Boolean(v.combat.opening && v.combat.opening.targetId === foeId);
+      let nextOpening = null;
+      let replyMult = 1;
+      let onlyCaptain = fleeing;
+
+      // 1. O capitão fala antes de todos decidirem: a ordem vale já nesta rodada.
+      if (p.act === 'falar') {
+        out.talk = p.talk === 'ordem' ? giveOrder(fight, p.order, rnd) : talkInFight(fight, p.talk, foe, foeRank, rnd);
+        if (out.talk.ok && p.talk === 'provocar') { onlyCaptain = true; replyMult = COMBAT_ROUND.talk.provocar.replyMult; nextOpening = COMBAT_ROUND.talk.provocar.opening; }
+        if (out.talk.ok && p.talk === 'render') out.ended = 'rendicao';
+        if (out.talk.ok && p.talk === 'negociar') out.ended = 'acordo';
+      }
+      const plans = out.ended ? [] : planCrew(fight, foeRank, fleeing, rnd);
+
+      // 2. O capitão age.
+      if (p.act === 'tentar') {
+        const T = COMBAT_ROUND.tryOut;
+        const K = T.kinds[p.tryKind];
+        if (!K) return { ok: false, msg: 'Tentativa desconhecida: ' + p.tryKind };
+        const tried = Number(fight.tried[p.tryKind]) || 0;
+        const ok = rnd() * 100 < tryChance(p.tryKind, getActorAxes('PLAYER').scores, foe.scores, v.combat.playerFatigue, tried);
+        fight.tried[p.tryKind] = tried + 1;
+        v.combat.playerFatigue = clamp(v.combat.playerFatigue + T.fatigue, 0, 100);
+        out.attempt = { kind: p.tryKind, ok, strike: Boolean(p.strike) };
+        replyMult = ok ? K.replyMult || 1 : K.failMult || T.failMult;
+        if (ok && p.tryKind !== 'esquiva') foeOpen = true;
+        if (ok && !p.strike) nextOpening = K.opening;
+      } else if (p.act === 'item') {
+        out.item = useConsumable(p.instId);
+        if (!out.item.ok) return out.item;
+      }
+      const strikes = p.act === 'golpe' || (out.attempt && out.attempt.ok && p.strike);
+      if (strikes) {
+        const hit = resolveTurn(Object.assign({}, p, { defenderId: foeId, surprise: Boolean(p.surprise || out.attempt) }));
+        if (!hit || !hit.ok) return hit || { ok: false, msg: 'O golpe não saiu.' };
+        out.result = hit.result;
+        out.loot = hit.result.gear.loot;
+        if (hit.result.openedGuard) foeOpen = true;
+        if (hit.result.defenderDefeated) out.ended = 'vitoria';
+      } else v.combat.opening = null;
+
+      // 3. O bando age. Quem do bando derruba o inimigo leva o nome no jornal.
+      if (!out.ended) {
+        const did = crewActsNow(fight, plans, foeRank, rnd);
+        out.crew = did.acts;
+        if (did.finisher) {
+          out.ended = 'vitoria';
+          out.finisher = did.finisher.name;
+          markFallen(foeId, did.finisher.id, { lethal: false });
+          out.loot = crewWins(foeId, foeRank, { memberId: did.finisher.id }, tx).loot;
+        }
+      }
+      if (out.ended === 'rendicao') { leavesStreet(foeId); out.loot = crewWins(foeId, foeRank, { yielded: true }, tx).loot; }
+      if (out.ended === 'acordo') leavesStreet(foeId);
+      const foeRec = out.ended === 'rendicao' || out.ended === 'acordo' ? findKnownNpc(foeId) : null;
+      if (foeRec) npcHistory(foeRec, v.worldSim.day, out.ended === 'acordo' ? 'Recebeu de ' + captainDisplayName() + ' para largar a briga.' : 'Largou a arma diante de ' + captainDisplayName() + '.');
+
+      // 4. O inimigo age, se ainda está de pé e de guarda fechada.
+      if (!out.ended && !foeOpen) {
+        const ans = foeAnswers(fight, out.crew, foeRank, { onlyCaptain, retreating: fleeing, mult: replyMult }, rnd);
+        out.reply = ans.reply;
+        out.wounded = ans.wounded;
+        if (out.reply && out.reply.defenderDefeated) { out.ended = 'derrota'; out.fallen = captainFalls(foeId, tx); }
+      }
+      if (fleeing && !out.ended) { out.ended = 'recuo'; out.flight = payFlight(foeId, tx, rnd); }
+      if (nextOpening && !out.ended) v.combat.opening = { targetId: foeId, mult: nextOpening };
+
+      out.foe = getActorVitals(foeId);
+      out.foeLost = Math.max(0, foeBefore - out.foe.hp);
+      out.opened = Boolean(v.combat.opening);
+      out.crewState = crewInFight(fight, out.crew);
+      if (out.ended) { v.combat.fight = null; v.combat.opening = null; }
+      if (tx) tx.queueEvent('COMBAT_ROUND_RESOLVED', { foeId, act: p.act, round: fight.round, ended: out.ended }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
+      return out;
     });
   }
 
@@ -1201,7 +1529,7 @@
     getActorVitals,
     resolveTurn,
     exchange,
-    takeBlow,
+    roundChoices,
     canFace,
     isBeaten,
     restPlayer,
@@ -6984,7 +7312,7 @@
     return sh ? sh.nome : String(id);
   }
 
-  /** "a Marinha", "os Capitães de Carta Corrida", "o bando X", "a autoridade local". */
+  /** "a Marinha", "os Corsários do Governo", "o bando X", "a autoridade local". */
   function theActor(id, seat) {
     if (id === 'local') return 'a autoridade local';
     if (id === 'livre') return 'o povo da ilha';
@@ -6994,7 +7322,7 @@
     if (!sh) return String(id);
     return sh.art ? sh.art + ' ' + sh.nome : sh.nome.charAt(0).toLowerCase() + sh.nome.slice(1);
   }
-  /** "da Marinha", "dos Capitães de Carta Corrida", "do bando X". */
+  /** "da Marinha", "dos Corsários do Governo", "do bando X". */
   function ofActor(id, seat) {
     const t = theActor(id, seat);
     const m = /^(o|a|os|as) (.*)$/.exec(t);
@@ -7764,7 +8092,7 @@
     const island = s.island || (isl ? isl.name : null);
     const fonte = JOURNAL_MODELS.fontes[s.fonte] ? s.fonte : (tipo.fontePreferida || reg.fonte || 'Jornal do Morgans');
     const vies = JOURNAL_MODELS.vieses.includes(s.vies) ? s.vies : JOURNAL_MODELS.fontes[fonte].viesPadrao;
-    const gov = fonte === 'Mesa Alta dos Sete Portos' || fonte === 'QG da Marinha';
+    const gov = fonte === 'Governo Mundial' || fonte === 'QG da Marinha';
     const fields = Object.assign({ ilha: island || region, mar: region }, s.fields || {});
     const id = 'NEWS-D' + String(L.newsSeq + 1).padStart(4, '0');
     const tpl = s.headline || pickTemplate(tipo.manchetes, fields, id + '|h');
@@ -7940,11 +8268,11 @@
   }
 
   /**
-   * O cais viu o capitão cair: o cartaz perde fameLossPct, sem passar de quem é do bando para baixo nem do
+   * O cais viu o capitão cair (ou fugir, que custa menos): o cartaz perde fameLossPct, sem passar de quem é do bando para baixo nem do
    * limiar de quem já é da Pior Geração. Sem cartaz ainda, esquece-se um feito guardado.
    * @returns {{from: number, to: number}|null}
    */
-  function fameAfterDefeat(foeName, tx) {
+  function fameAfterDefeat(foeName, tx, fled) {
     const L = ensureLiving();
     const cp = captainPoster(L);
     if (!cp) { L.pendingFeats = Math.max(0, L.pendingFeats - 1); return null; }
@@ -7953,7 +8281,7 @@
     const a = arcsState();
     const named = Boolean(a && a.supernovas && a.supernovas.some(s => s.alvo === cp.alvo));
     const least = Math.max(BOUNTY_BANDS.E[0], top * DEED_TUNING.captainOverMember, named ? ARC_TUNING.SUPERNOVA_THRESHOLD : 0);
-    const cut = floorBounty(cp.valor * (1 - COMBAT_FLOW.defeat.fameLossPct / 100));
+    const cut = floorBounty(cp.valor * (1 - (fled ? COMBAT_ROUND.flee : COMBAT_FLOW.defeat).fameLossPct / 100));
     const from = cp.valor;
     // O piso não pode cair no arredondamento.
     const to = cut >= least ? cut : roundBounty(least) >= least ? roundBounty(least) : roundBounty(least) + (least <= 10000000 ? 100000 : 1000000);
@@ -7965,7 +8293,9 @@
     const region = pressRegionOf(state.islandCode || null, weatherHere().region);
     const isl = state.islandCode ? islandByCode(state.islandCode) : null;
     publishNews({ tipo: 'derrota', region, code: state.islandCode || null, rank: cp.rank, aboutPlayer: true, valor: to, cartazes: [cp.id], envolvidos: ['crew:capitao'],
-      headline: '{capitao} cai em {ilha}, e o cartaz encolhe', subtitulo: 'Quem estava no cais conta que {rival} ficou de pé.', verdade: foeName + ' derrubou ' + captainDisplayName() + '.',
+      headline: fled ? '{capitao} foge em {ilha}, e o cartaz encolhe' : '{capitao} cai em {ilha}, e o cartaz encolhe',
+      subtitulo: fled ? 'Quem estava no cais conta que {rival} nem precisou correr.' : 'Quem estava no cais conta que {rival} ficou de pé.',
+      verdade: fled ? captainDisplayName() + ' fugiu de ' + foeName + '.' : foeName + ' derrubou ' + captainDisplayName() + '.',
       fields: playerNewsFields(region, isl ? isl.name : null, { rival: foeName }) });
     if (tx) tx.queueEvent('BOUNTY_ISSUED', { posterId: cp.id, alvo: cp.alvo, valor: to, valorAntigo: from, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
     return { from, to };
@@ -8060,7 +8390,7 @@
         // A mesma derrota da Marinha sai de dois jeitos: o Morgans exagera, o Governo encobre (seção 6).
         const m = publishNews(Object.assign({}, base, { fonte: 'Jornal do Morgans' }));
         const govTpl = pickTemplate(DEED_TUNING.governmentLines[deed.kind] || DEED_TUNING.governmentLines[def.tipo], fields, deed.id + '|gov');
-        const g = govTpl ? publishNews(Object.assign({}, base, { fonte: 'Mesa Alta dos Sete Portos', headline: govTpl, subtitulo: 'O Governo pede que civis denunciem qualquer navio sem bandeira registrada.' })) : null;
+        const g = govTpl ? publishNews(Object.assign({}, base, { fonte: 'Governo Mundial', headline: govTpl, subtitulo: 'O Governo pede que civis denunciem qualquer navio sem bandeira registrada.' })) : null;
         deed.news = [m, g].filter(Boolean).map(n => n.id);
       } else {
         const n = publishNews(base);
@@ -8389,7 +8719,7 @@
     });
   }
 
-  // ---- Assentos: convite dos Capitães de Carta Corrida e o trono de um Imperador ----
+  // ---- Assentos: convite dos Corsários do Governo e o trono de um Imperador ----
 
   function warlordSlice() {
     return ensureLiving().warlord;
@@ -8520,7 +8850,7 @@
         if (state.crewMorale) state.crewMorale.loyalty = clamp((Number(state.crewMorale.loyalty) || 0) - WARLORD_RULES.loyaltyCost, 0, 100);
         recordDeedBody({ kind: 'aceitar-pacto', key: 'pacto', rank: 'S' }, tx);
         publishNews({ tipo: 'shichibukai', region, code: state.islandCode, rank: 'S', aboutPlayer: true, envolvidos: ['crew:capitao'], fields: playerNewsFields(region, newsNameOf(state.islandCode) || region, { faccao: name }) });
-        seatChanged('shichibukai', s.seat, name, name + ' vira Capitão de Carta Corrida', tx);
+        seatChanged('shichibukai', s.seat, name, name + ' vira Corsário do Governo', tx);
         return { ok: true, choice, prose: def.after, note: 'Assento ' + s.seat + ' dos Corsários. Cartazes suspensos. A lealdade do bando caiu.' };
       }
       if (choice === 'recusar') {
@@ -8645,7 +8975,7 @@
     }
     const seats = seatsView(day);
     if (seats.emperorSeat) lines.push('O capitão é um dos quatro Imperadores do Novo Mundo.');
-    else if (seats.status === 'pacto') lines.push('O capitão é Capitão de Carta Corrida: não é caçado, mas recebe ordens' + (seats.order ? '; agora mandaram caçar ' + seats.order.name : '') + '.');
+    else if (seats.status === 'pacto') lines.push('O capitão é Corsário do Governo: não é caçado, mas recebe ordens' + (seats.order ? '; agora mandaram caçar ' + seats.order.name : '') + '.');
     const bl = blockadeOn(region, day);
     if (bl) lines.push('Há bloqueio em ' + region + ' (' + (sheetOf(bl.fac) ? sheetOf(bl.fac).nome : 'uma facção') + ').');
     const alone = window.UVP_CREW_ENGINE.actsOfScene(Number(state.meta.sceneNumber) || 1).filter(a => a.actId !== 'descansar')[0];
@@ -9363,7 +9693,7 @@
     if (a.prep.length) locals.filter(n => n !== fallen).slice(0, 3).forEach(n => { a.savedIds.push(n.id); adjustNpcRelation(n.id, 2, 'O bando avisou antes da tragédia de ' + st.name + '.'); });
 
     // C2: a manchete já estava pronta. As provas são fatos reais, lidos ao contrário.
-    const news = publishNews({ tipo: 'catastrofe-culpa', code: st.code, fonte: 'Mesa Alta dos Sete Portos', headline: arcText(t.official, f), subtitulo: a.proofs.length ? a.proofs[0].proof : 'O Governo diz que tem provas.', fields: playerNewsFields(st.region, st.name), rank: 'SS', fama: 4, aboutPlayer: true, envolvidos: ['crew:capitao', c.npcId], verdade: 'A versão oficial sobre ' + st.name + ' tem buracos.' });
+    const news = publishNews({ tipo: 'catastrofe-culpa', code: st.code, fonte: 'Governo Mundial', headline: arcText(t.official, f), subtitulo: a.proofs.length ? a.proofs[0].proof : 'O Governo diz que tem provas.', fields: playerNewsFields(st.region, st.name), rank: 'SS', fama: 4, aboutPlayer: true, envolvidos: ['crew:capitao', c.npcId], verdade: 'A versão oficial sobre ' + st.name + ' tem buracos.' });
     // A notícia do lugar em si é do mundo, não do bando.
     publishNews({ tipo: 'clima-desastre', code: st.code, fonte: 'Folha do porto', headline: st.name + ' amanhece em ruínas', subtitulo: 'Barcos vizinhos levam água e pano: ' + t.debris + '.', severity: 8, fama: 3, verdade: t.label + ' em ' + st.name + '.' });
     a.culpaNewsId = news ? news.id : null;
@@ -9428,7 +9758,7 @@
       a.holds = (Number(a.holds) || 0) + 1;
       if (a.holds < ARC_TUNING.holdsToAct) return { ok: true, acted: false, prose: 'O capitão vira as costas para o oficial e vai ver quem do bando está machucado. O oficial manda chamar mais gente.', note: 'O bando não respondeu ao Governo.' };
       const prose = arcsDoAct(a, 'silencio', tx);
-      return { ok: true, acted: true, prose: prose + (a.pendingThird ? '' : ' ' + arcsDeclaredLine(a)), note: 'Ato contra a Mesa Alta dos Sete Portos: desobedeceu à ordem de rendição.' };
+      return { ok: true, acted: true, prose: prose + (a.pendingThird ? '' : ' ' + arcsDeclaredLine(a)), note: 'Ato contra o Governo Mundial: desobedeceu à ordem de rendição.' };
     });
   }
 
@@ -9443,7 +9773,7 @@
         if (!fight || !fight.ok) return { ok: false, msg: (fight && fight.msg) || 'O capitão não alcança ' + a.conspirator.name + '.' };
       }
       const prose = arcsDoAct(a, actId, tx);
-      return { ok: true, prose: prose + (a.pendingThird ? ' No cais, os fotógrafos do Governo ainda não sabem quem pôr no terceiro cartaz.' : ' ' + arcsDeclaredLine(a)), note: fight ? 'Choque com ' + a.conspirator.name + ': fadiga ' + fight.result.playerFatigueAfter + '%.' : 'Ato contra a Mesa Alta dos Sete Portos.', nickname: a.nickname };
+      return { ok: true, prose: prose + (a.pendingThird ? ' No cais, os fotógrafos do Governo ainda não sabem quem pôr no terceiro cartaz.' : ' ' + arcsDeclaredLine(a)), note: fight ? 'Choque com ' + a.conspirator.name + ': fadiga ' + fight.result.playerFatigueAfter + '%.' : 'Ato contra o Governo Mundial.', nickname: a.nickname };
     });
   }
   function arcsDeclaredLine(a) { return a.nickname ? 'Os cartazes saem na mesma noite: o Governo agora chama o capitão de ' + a.nickname + '.' : ''; }
@@ -9646,11 +9976,15 @@
    * resgate aparece), fora da catástrofe, um preso por vez e sem deixar o capitão sozinho.
    */
   function arcsCaptureInDefeat(roll, salt, tx) {
-    const a = arcsState();
-    if (!a || !a.current || a.phase || (a.captured && a.captured.status === 'preso')) return null;
     const free = arcsFreeCrew();
-    if (free.length < COMBAT_FLOW.defeat.minFreeCrew) return null;
-    return arcsCapture(a, free[Math.floor(roll * free.length)], tx, salt);
+    if (!arcsCanCapture() || free.length < COMBAT_FLOW.defeat.minFreeCrew) return null;
+    return arcsCapture(arcsState(), free[Math.floor(roll * free.length)], tx, salt);
+  }
+
+  /** Dá para alguém do bando ser preso agora e ter resgate depois? */
+  function arcsCanCapture() {
+    const a = arcsState();
+    return Boolean(a && a.current && !a.phase && !(a.captured && a.captured.status === 'preso'));
   }
 
   function arcsEscape(toCode) {
