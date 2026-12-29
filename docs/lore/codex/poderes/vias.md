@@ -977,178 +977,178 @@
 
 ## SER-VIA-respiracao-do-trovao — Respiração do Trovão
 `sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: incomum · coleção: SERRAS_VIAS`
-**Resumo:** Explosão muscular veloz nas pernas levando a saques relâmpago em linha reta.
-**Limite:** Cobra extremo esforço nas coxas e tornozelos se repetido demais.
+**Resumo:** Estouro seco de panturrilha e coxa que atira o corpo inteiro em linha reta para sacar e guardar o ferro no mesmo respiro.
+**Limite:** Repetiu além da conta, o tornozelo incha e a perna trava antes de acabar o confronto.
 **Quem usa:** Filipe Corisco.
-**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Thunder_Breathing
+**Fonte:** criação do jogo
 
 ## SER-VIA-respiracao-da-chama — Respiração da Chama
 `sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: incomum · coleção: SERRAS_VIAS`
-**Resumo:** Cortes ascendentes e frontais cheios de impulso ardente quebrando defesas firmes.
-**Limite:** Abre brechas nos flancos se o usuário perde o ritmo do fôlego.
+**Resumo:** Talhos subindo do quadril e avanços cheios de brasa que racham escudo firme e empurram a linha inimiga para trás.
+**Limite:** Um fôlego fora do compasso abre o flanco inteiro para qualquer resposta lateral.
 **Quem usa:** Gonçalo Lareira.
-**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Flame_Breathing
+**Fonte:** criação do jogo
 
 ## SER-VIA-respiracao-da-nevoa — Respiração da Névoa
 `sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: rara · coleção: SERRAS_VIAS`
-**Resumo:** Alterna passos lentos e arranques curtos enganando o olhar do adversário.
-**Limite:** Pede roupas largas e controle muito calmo da postura em terreno variado.
+**Resumo:** Alterna arrasto devagar com tranco curto de repente, fazendo a mira do rival escorregar no ar feito barco na cerração.
+**Limite:** Pede pano largo que embaralha o contorno e cabeça bem serena mesmo em terreno irregular.
 **Quem usa:** Saulo Garoa.
-**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Mist_Breathing
+**Fonte:** criação do jogo
 
 ## SER-VIA-respiracao-do-inseto — Respiração do Inseto
 `sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: rara · coleção: SERRAS_VIAS`
-**Resumo:** Substitui corte pesado por estocadas velozes aplicando doses medidas de glicínia.
-**Limite:** Ineficaz contra inimigos que neutralizam veneno antes de circular.
+**Resumo:** Troca o golpe largo por picadas rápidas de ponta fina, injetando dose exata de extrato amargo de glicínia.
+**Limite:** Bate em muro contra inimigo que limpa peçonha do sangue antes de ela dar a volta.
 **Quem usa:** Emília Malva.
-**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Insect_Breathing
+**Fonte:** criação do jogo
 
 ## SER-VIA-respiracao-da-pedra — Respiração da Pedra
 `sistema: respiracao · cultura: Serras da Respiração (Demon Slayer) · raridade: rara · coleção: SERRAS_VIAS`
-**Resumo:** Firmeza total nos joelhos e uso de machado e bola com corrente para quebrar armaduras.
-**Limite:** Exige porte robusto e domínio absoluto de ritmo respiratório contínuo.
+**Resumo:** Joelho pregado no piso feito pilha de cantaria, girando machado e bola de corrente para moer couraça grossa.
+**Limite:** Cobra carcaça larga e compasso de peito que não falha nem sob chuva ou lama.
 **Quem usa:** Benedito Sino.
-**Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Stone_Breathing
+**Fonte:** criação do jogo
 
 ## TKI-VIA-escola-kame-ondas — Escola Kame de Ondas
 `sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: comum · coleção: KI_VIAS`
-**Resumo:** Reúne o próprio Ki nas palmas e o libera em rajadas lineares de impacto limpo.
-**Limite:** Cansa os pulmões se disparado sem ritmo calmo de postura.
+**Resumo:** Ajeita o próprio Ki entre as palmas e empurra o feixe reto à frente, limpo como bala de canhão sem fumaça.
+**Limite:** Sem base bem calçada e peito cheio, o pulmão arriado cobra caro já no segundo disparo.
 **Quem usa:** Léo Castilho, Sabino Calixto, Tito Gandra e Danilo Castilho.
-**Fonte:** dragonball.fandom.com/wiki/Turtle_School
+**Fonte:** criação do jogo
 
 ## TKI-VIA-escola-garca-ar — Escola Garça do Ar
 `sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: incomum · coleção: KI_VIAS`
-**Resumo:** Prioriza leveza aérea, disparos finos de precisão e leitura fria de fraquezas.
-**Limite:** Exige concentração firme sob vento forte em campo aberto.
-**Quem usa:** Aldo Seixas e antigos alunos.
-**Fonte:** dragonball.fandom.com/wiki/Crane_School
+**Resumo:** Põe o foco em corpo leve no alto, tiros finos de agulha e olho frio que acha junta solta antes do ataque.
+**Limite:** Rajada cruzada em céu aberto entorta a pontaria e exige nervos de ferro.
+**Quem usa:** Aldo Seixas e ex-discípulos do retiro alto.
+**Fonte:** criação do jogo
 
 ## TKI-VIA-estilo-namek-regenerar — Estilo Namek de Vigor e Cura
 `sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: rara · coleção: KI_VIAS`
-**Resumo:** Canaliza reservas internas para alongar alcance, estancar feridas leves e resistir.
-**Limite:** Recuperar membros machucados drena quase toda a energia de uma vez.
+**Resumo:** Puxa reserva funda do peito para esticar alcance do braço, fechar arranhão e segurar castigo sem arregar.
+**Limite:** Remendar membro partido esgota quase todo o Ki numa só tacada.
 **Quem usa:** Zaren, Jorel e Omir.
-**Fonte:** dragonball.fandom.com/wiki/Namekians
+**Fonte:** criação do jogo
 
 ## TKI-VIA-controle-de-ki-oculto — Controle de Ki Oculto
 `sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: incomum · coleção: KI_VIAS`
-**Resumo:** Reduz ou esconde a própria assinatura vital para evitar ser sentido de longe.
-**Limite:** Exige disciplina constante; raiva súbita denuncia a posição na hora.
+**Resumo:** Encolhe o próprio rastro de vida até virar pedra muda, passando longe do faro de vigias à distância.
+**Limite:** Basta um acesso de raiva ou susto bobo para denunciar a posição inteira no mapa.
 **Quem usa:** Artur Mesquita, Zaren e Tito Gandra.
-**Fonte:** dragonball.fandom.com/wiki/Ki_Control
+**Fonte:** criação do jogo
 
 ## TKI-VIA-artes-do-bastao — Artes do Bastão e Luta Livre
 `sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: comum · coleção: KI_VIAS`
-**Resumo:** Combina acrobacias, esquiva ágil e uso preciso de bastão de madeira reforçada.
-**Limite:** Alcance depende do equipamento e sofre contra rajadas pesadas.
-**Quem usa:** Léo Castilho jovem, Guto Salgueiro e Débora Balbino.
-**Fonte:** dragonball.fandom.com/wiki/Power_Pole
+**Resumo:** Mistura cambalhota curta, esquiva limpa e giros secos com vara de madeira tratada para manter espaço seguro.
+**Limite:** Fica preso ao tamanho do pau na mão e apanha feio de rajada pesada de longe.
+**Quem usa:** Léo Castilho na juventude, Guto Salgueiro e Débora Balbino.
+**Fonte:** criação do jogo
 
 ## TKI-VIA-combate-por-gravidade — Treino de Carga e Gravidade
 `sistema: ki · cultura: Ilhas-Templo de Ki (Dragon Ball) · raridade: rara · coleção: KI_VIAS`
-**Resumo:** Endurece ossos e reflexos usando pesos extremos até romper limites físicos antigos.
-**Limite:** Sem descanso e comida farta, causa lesão grave antes do resultado.
+**Resumo:** Empilha lastro absurdo no ombro até os ossos e reflexos acharem jeito novo de ficar de pé sob peso brutal.
+**Limite:** Treinar sem prato cheio e sono comprido quebra joelho antes de render qualquer ganho.
 **Quem usa:** Vasco Caires, Léo Castilho e Amaro Castilho.
-**Fonte:** dragonball.fandom.com/wiki/Gravity_Training
+**Fonte:** criação do jogo
 
 ## FER-VIA-aco-pesado-de-campo — Aço Pesado de Campo
 `sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: comum · coleção: FERRO_VIAS`
-**Resumo:** Empunha lâminas muito largas usando impulso corporal inteiro para partir escudos e barreiras.
-**Limite:** Exige força bruta e cansa rápido ombros em lutas longas.
-**Quem usa:** Roque Valente e veteranos de cerco.
-**Fonte:** berserk.fandom.com/wiki/Dragonslayer
+**Resumo:** Balança prancha de ferro usando o peso do corpo inteiro para partir escudo de carvalho e paliçada de um golpe só.
+**Limite:** Exige lombo largo e derruba os ombros depois de algumas viradas seguidas em briga comprida.
+**Quem usa:** Roque Valente e veteranos de muro.
+**Fonte:** criação do jogo
 
 ## FER-VIA-balestra-e-canhao — Balestra e Mecanismos de Cerco
 `sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: incomum · coleção: FERRO_VIAS`
-**Resumo:** Combina tiro preciso de besta curta, pólvora contida e próteses mecânicas em emboscadas.
-**Limite:** Depende de recarga seca; chuva forte atrapalha pólvora exposta.
-**Quem usa:** Roque Valente, Simão Gouveia e artilheiros.
-**Fonte:** berserk.fandom.com/wiki/Repeater_Crossbow
+**Resumo:** Junta besta de repetição, pólvora socada em cápsula curta e braço de mola para virar emboscada num piscar.
+**Limite:** Se a carga umedecer na garoa salgada, a peça vira peso morto pendurado no punho.
+**Quem usa:** Roque Valente, Simão Gouveia e artilheiros de forte.
+**Fonte:** criação do jogo
 
 ## FER-VIA-guarda-de-cavalaria — Guarda de Cavalaria e Lança
 `sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: comum · coleção: FERRO_VIAS`
-**Resumo:** Coordena escudo firme, estandarte e investida alinhada para quebrar frentes inimigas.
-**Limite:** Perde agilidade em becos estreitos ou conveses lotados.
-**Quem usa:** Vítor Alcântara, Helena Padilha, Hermann Voigt e cavaleiros.
-**Fonte:** berserk.fandom.com/wiki/Midland
+**Resumo:** Alinha broquel fechado, bandeira de companhia e arrancada reta para arrebentar fileira antes de o inimigo respirar.
+**Limite:** Perde fôlego em travessa estreita, escadaria de trapiche ou convés abarrotado de caixa.
+**Quem usa:** Vítor Alcântara, Helena Padilha, Hermann Voigt e cavaleiros de fortaleza.
+**Fonte:** criação do jogo
 
 ## FER-VIA-sal-e-prece-contra-sombra — Sal e Ritos Contra Sombra
 `sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: incomum · coleção: FERRO_VIAS`
-**Resumo:** Usa círculos simples de sal, preces curtas e lanternas firmes para acalmar medo noturno.
-**Limite:** Não substitui aço contra adversário físico nem impede flechas.
-**Quem usa:** Beatriz Montalvo e monges atentos.
-**Fonte:** berserk.fandom.com/wiki/Holy_See
+**Resumo:** Risca anel grosso de sal marinho, repete ladainha curta e segura lamparina acesa para acalmar pavor no escuro.
+**Limite:** Não para virote de besta nem substitui ferro quando o agressor tem carne e osso.
+**Quem usa:** Beatriz Montalvo e sentinelas de capela.
+**Fonte:** criação do jogo
 
 ## FER-VIA-bruxaria-da-floresta — Bruxaria Serena da Floresta
 `sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: rara · coleção: FERRO_VIAS`
-**Resumo:** Reúne paciência, selos de giz e afinidade natural com vento, água e raízes da ilha.
-**Limite:** Exige calma absoluta e tempo de preparo fora do caos direto.
-**Quem usa:** Olívia Siqueira e Flora.
-**Fonte:** berserk.fandom.com/wiki/Magic
+**Resumo:** Casa silêncio comprido, traços de giz em casca seca e trato respeitoso com brisa, mina d'água e raiz velha.
+**Limite:** Não vinga no meio da gritaria de abordagem; pede calma longa e chão sossegado.
+**Quem usa:** Olívia Siqueira e anciãs de mata fechada.
+**Fonte:** criação do jogo
 
 ## FER-VIA-arma-kushan-curva — Lâminas Curvas e Névoa Kushan
 `sistema: ferro_negro · cultura: Fortalezas do Ferro Negro (Berserk) · raridade: incomum · coleção: FERRO_VIAS`
-**Resumo:** Une acrobacias silenciosas, armas curvas gêmeas e bombas simples de fumaça seca.
-**Limite:** Vulnerável a golpes pesados diretos em espaço aberto sem fuga.
-**Quem usa:** Tariq Nadim e batedores Kushan.
-**Fonte:** berserk.fandom.com/wiki/Tariq Nadim
+**Resumo:** Emenda saltos mudos, duas lâminas tortas de giro curto e bolinhas de pó seco que fecham a vista do adversário.
+**Limite:** Fica sem jeito em campo raso quando uma pancada pesada chega de frente sem parede para recuar.
+**Quem usa:** Tariq Nadim e batedores das dunas.
+**Fonte:** criação do jogo
 
 ## OFI-VIA-automail-e-mecanica — Prótese de Catraca e Latão e Engenharia de Latão
 `sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: comum · coleção: OFICINAS_VIAS`
-**Resumo:** Integra próteses mecânicas resistentes, molas e ajustes rápidos para combate e ofício.
-**Limite:** Enferruja na maresia e trava no frio extremo sem óleo apropriado.
+**Resumo:** Acopla junta de latão, cabo de aço e mola bem regulada ao próprio corpo para aguentar tranco de oficina e briga de rua.
+**Limite:** Maresia come a engrenagem em semanas e geada trava o cotovelo sem banho diário de óleo.
 **Quem usa:** Natan Vilela, Elaine Ferraz e Qiu Yan.
-**Fonte:** fma.fandom.com/wiki/Prótese de Catraca e Latão
+**Fonte:** criação do jogo
 
 ## OFI-VIA-alcahestria-de-corrente — Alcahestria das Correntes do Solo
 `sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: incomum · coleção: OFICINAS_VIAS`
-**Resumo:** Usa marcas leves de papel para mover energia natural do chão em cura e defesa à distância.
-**Limite:** Depende de calma mental e piso firme sem interferência severa.
-**Quem usa:** Hua Min e mestres de Xing.
-**Fonte:** fma.fandom.com/wiki/Alkahestry
+**Resumo:** Espalha papéis riscados para puxar o pulso natural da terra em alívio de ferida e defesa limpa mesmo de longe.
+**Limite:** Pede cabeça quieta e chão contínuo; convés solto ou balanço bruto atrapalham a leitura.
+**Quem usa:** Hua Min e curandeiros do continente seco.
+**Fonte:** criação do jogo
 
 ## OFI-VIA-alquimia-de-chama — Alquimia de Chama e Ar
 `sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: rara · coleção: OFICINAS_VIAS`
-**Resumo:** Manipula oxigênio seco com luva de faísca criando labaredas direcionadas com precisão.
-**Limite:** Inútil em chuva forte ou umidade alta que apague a fagulha.
+**Resumo:** Estala luva de riscar faísca e afina o ar seco à frente até erguer corredor de fogo direto no ponto marcado.
+**Limite:** Basta garoa grossa ou porão ensopado para apagar a centelha antes do estalo.
 **Quem usa:** Rui Breda.
-**Fonte:** fma.fandom.com/wiki/Flame_Alchemy
+**Fonte:** criação do jogo
 
 ## OFI-VIA-alquimia-de-deconstrucao — Alquimia de Desmonte Rápido
 `sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: incomum · coleção: OFICINAS_VIAS`
-**Resumo:** Interrompe a transmutação no meio separando pedra, ferro ou tecido em instantes.
-**Limite:** Exige contato direto firme e conhecimento da composição do alvo.
+**Resumo:** Corta o ciclo no instante da quebra para separar pedra, chapa ou pano numa palmada só.
+**Limite:** Precisa encostar firme no alvo e saber direito de que material ele foi montado.
 **Quem usa:** Samir Haddad e Vicente Lemos.
-**Fonte:** fma.fandom.com/wiki/Samir Haddad
+**Fonte:** criação do jogo
 
 ## OFI-VIA-alquimia-de-terra-ferro — Alquimia de Terra e Aço
 `sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: comum · coleção: OFICINAS_VIAS`
-**Resumo:** Reorganiza pedras, tijolos e barras de metal criando escudos, pontes ou lanças curtas.
-**Limite:** Só funciona com matéria já presente no chão ou no próprio equipamento.
-**Quem usa:** Edward, Pietro Vilela e Alcino Alencar.
-**Fonte:** fma.fandom.com/wiki/Alchemy
+**Resumo:** Vira tijolo, calçada e vergalhão de ferro do avesso para erguer muro, rampa ou estaca curta no meio da praça.
+**Limite:** Só mexe com o que já repousa debaixo da bota ou pendurado no próprio cinto.
+**Quem usa:** Natan Vilela, Pietro Vilela e Alcino Alencar.
+**Fonte:** criação do jogo
 
 ## OFI-VIA-quimera-e-sintese — Síntese e Estudos de Quimera
 `sistema: alquimia · cultura: Oficinas da Troca (Fullmetal Alchemist) · raridade: rara · coleção: OFICINAS_VIAS`
-**Resumo:** Pesquisa proibições de mistura biológica buscando resistência e sentidos aguçados.
-**Limite:** Carrega custo ético e risco extremo de instabilidade sem preparo longo.
-**Quem usa:** Pesquisadores renegados e antigos experimentos.
-**Fonte:** fma.fandom.com/wiki/Chimera
+**Resumo:** Estuda cruzamentos proibidos de carne e osso atrás de fôlego maior, pele dura e sentidos de bicho bravo.
+**Limite:** Paga conta moral pesada e arrisca colapso feio sem anos de caderno e sala limpa.
+**Quem usa:** Desertores de oficina e cirurgiões clandestinos.
+**Fonte:** criação do jogo
 
 ## ATO-VIA-telepatia-e-mente — Telepatia e Controle Mental
 `sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: rara · coleção: DESPERTOS_VIAS`
-**Resumo:** Lê emoções, troca mensagens silenciosas e ergue barreiras psíquicas para proteger aliados.
-**Limite:** Esgota a mente depressa; vontade férrea e capacetes isolantes bloqueiam o contato.
+**Resumo:** Fareja humor alheio, passa bilhete sem abrir a boca e fecha comporta na cabeça para segurar aliado sob ataque.
+**Limite:** Drena o juízo rápido; gente teimosa e elmo de chapa isolada barram a ligação.
 **Quem usa:** Afonso Medeiros, Verônica Paes, Cláudia Diniz e Soraya Brandão.
-**Fonte:** x-men.fandom.com/wiki/Telepathy
+**Fonte:** criação do jogo
 
 ## ATO-VIA-controle-climatico — Controle Climático e Ventos
 `sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: rara · coleção: DESPERTOS_VIAS`
-**Resumo:** Altera correntes de ar, neblina, chuva e descargas elétricas em céu aberto.
-**Limite:** Perde escala em ambientes fechados e cobra fôlego real sob tempestade pesada.
-**Quem usa:** Tempestade e navegadores raros.
-**Fonte:** x-men.fandom.com/wiki/Weather_Manipulation
+**Resumo:** Puxa rajada de leste, fecha neblina no cais, derrama temporal e chama faísca das nuvens em céu aberto.
+**Limite:** Encolhe feio em galpão fechado e cobra o ar inteiro dos pulmões numa borrasca grande.
+**Quem usa:** Iara Fontes e práticos raros de tempestade.
+**Fonte:** criação do jogo
 
 ## ATO-VIA-magnetismo-e-metal — Magnetismo e Moldagem de Ferro
 `sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: rara · coleção: DESPERTOS_VIAS`
