@@ -4683,178 +4683,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-tahm-kench-pele-grossa — Pele Grossa (Compadre Papa-Dívida E)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: S · campeão: Compadre Papa-Dívida · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Parte das pancadas recebidas vira uma reserva acinzentada sob a pele que regenera devagar fora da briga ou vira um escudo espesso instantâneo quando ativada.
-**Custo e limite:** O escudo evapora depressa se estourado fora de hora, e ferimentos constantes impedem a cicatrização passiva da reserva.
+**Efeito narrativo:** Boa parte das pancadas recebidas vira uma reserva grossa sob o couro que fecha ferida aos poucos fora da briga ou estoura de uma vez em couraça branca quando acionada.
+**Custo e limite:** A casca seca ligeiro se for levantada fora de hora, e porrada sem trégua impede a reserva de recuperar a pele.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/TahmKench#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-tahm-kench-devorar — Devorar (Compadre Papa-Dívida R)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 5 · rank: SS · campeão: Compadre Papa-Dívida · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Engole por instantes um companheiro para tirá-lo do perigo envolto em escudo ao cuspir, ou traga um inimigo já marcado com três toques para sufocá-lo lá dentro.
-**Custo e limite:** Carregar o alvo pesado atrasa muito o andar do demônio, facilitando ser cercado antes de encontrar abrigo ou aliado.
+**Efeito narrativo:** Engole num trago um aliado para arrancá-lo do perigo e cuspi-lo coberto de escudo, ou traga um inimigo já marcado com três toques para mastigar sem dó lá dentro.
+**Custo e limite:** Carregar o peso no bucho trava o andar do bruto, deixando tudo mais fácil para quem quer cercá-lo antes de chegar a um canto seguro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/TahmKench#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-taliyah-deslizar-em-pedras — Deslizar em Pedras (Taliyah P)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: C · campeão: Taliyah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Junta lascas de pedra sob os pés ao correr perto de paredes e encostas, surfando com leveza e rapidez entre os caminhos estreitos da ilha.
-**Custo e limite:** Qualquer golpe recebido desmancha a prancha de rocha e deixa Taliyah correndo normalmente até sair do aperto.
+**Efeito narrativo:** Empilha lascas chatas sob as botas sempre que corre junto a muralha, barranco ou costado, deslizando ligeiro pelos atalhos estreitos da ilha.
+**Custo e limite:** Um tranco simples quebra a prancha de rocha e devolve quem usa ao trote comum até sair do alcance do batedor.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Taliyah#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-taliyah-voleio-entrelacado — Voleio Entrelaçado (Taliyah Q)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: B · campeão: Taliyah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Arremessa cinco lajes em rajada enquanto anda deixando solo trabalhado atrás; conjurar de novo nesse trecho consome a terra para lançar um pedregulho maior que retarda.
-**Custo e limite:** Atira sempre na direção fixada no início da sequência, perdendo impacto se o oponente cruzar de lado ou usar tropas como escudo.
+**Efeito narrativo:** Atira cinco lajes seguidas enquanto caminha, deixando o piso revolvido atrás; repetir no mesmo trecho consome a terra solta para arremessar uma pedra grande que atrasa a corrida.
+**Custo e limite:** A rajada sai travada na linha inicial, perdendo acerto se o adversário der passo lateral ou puser escoltas na frente como barreira.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Taliyah#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-taliyah-empurrao-sismico — Empurrão Sísmico (Taliyah W)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: B · campeão: Taliyah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Marca um pedaço do chão e o faz erupcionar em rampa de pedra, arremessando quem pisar na direção escolhida por Taliyah.
-**Custo e limite:** O tremor avisa antes do estouro, permitindo desvio rápido de alvos espertos quando não há lentidão preparando a armadilha.
+**Efeito narrativo:** Risca um trecho do chão e levanta uma rampa súbita de pedra que arremessa quem está ali na direção escolhida pelo conjurador.
+**Custo e limite:** O chão treme antes de subir, dando aviso limpo para gente esperta pular fora quando não há nada segurando os pés.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Taliyah#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-taliyah-terra-desfiada — Valas de Cascalho Solto (Taliyah E)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · campeão: Taliyah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Semeia fileiras de estilhaços minerais que atrasam o passo; se alguém avança, salta ou é jogado por cima das pedras, os fragmentos detonam atordoando na hora.
-**Custo e limite:** Alvos que apenas caminham com cautela fora da corrida evitam as detonações extras e passam sem perder a consciência.
+**Efeito narrativo:** Espalha fileiras de cacos afiados que atrasam o passo; quem tenta disparar, saltar ou voar empurrado por cima detona as lascas e fica tonto na hora.
+**Custo e limite:** Quem tem paciência e atravessa sem correr evita os estouros e passa sem cair atordoado.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Taliyah#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-taliyah-muro-da-tecela — Muro da Tecelã (Taliyah R)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 5 · rank: A · campeão: Taliyah · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue uma muralha sinuosa de pedra que atravessa grandes distâncias fechando rotas e surfando no topo até o destino escolhido ou para saltar fora no caminho.
-**Custo e limite:** Um simples arranhão ou golpe enquanto desliza derruba Taliyah da crista, e o paredão também pode trancar aliados mal posicionados.
+**Efeito narrativo:** Levanta um paredão comprido e torto que corta estradas e praias ao meio, permitindo surfar pela crista até a ponta ou pular fora no meio do percurso.
+**Custo e limite:** Um arranhão durante a travessia já derruba o conjurador lá de cima, e a parede mal colocada também tranca aliados para o lado errado.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Taliyah#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-talon-limiar-da-lamina — Limiar da Lâmina (Talon P)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: Talon · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Acumula marcas de corte com lâminas e adagas lançadas; no terceiro risco seguido, um ataque corpo a corpo rasga a ferida em hemorragia feroz que segue pingando.
-**Custo e limite:** Exige aproximação final para estourar as marcas, perdendo a sangria caso o alvo mantenha distância após os primeiros arranhões.
+**Efeito narrativo:** Cada lâmina encaixada ou adaga jogada deixa um risco na carne; no terceiro sinal, um golpe de perto rasga tudo de uma vez e abre sangria teimosa.
+**Custo e limite:** Exige colar no corpo para estourar a conta; se o alvo fugir longe depois dos primeiros riscos, a ferida não abre.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Talon#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-talon-diplomacia-noxiana — Diplomacia Noxiana (Talon Q)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Talon · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Salta sobre o adversário à meia distância para cravar a lâmina ou desfere golpe certeiro de perto; abater o alvo com o bote fecha parte dos ferimentos próprios.
-**Custo e limite:** Avançar de frente sem garantia de abate larga Talon no colo dos escoltas inimigos sem manobra rápida de volta.
+**Efeito narrativo:** Salta à meia distância para cravar a faca ou entra pesado de perto; derrubar a presa com esse bote fecha parte dos cortes de quem atacou.
+**Custo e limite:** Saltar sem certeza de derrubar joga o atacante no meio dos escoltas sem saída rápida de volta.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Talon#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-talon-ancinho — Ancinho (Talon W)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Talon · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Atira um leque de três facas que rasgam a ida e, após breve pausa no chão, voltam retalhando e travando as pernas de quem não saiu da linha.
-**Custo e limite:** A pausa no fim do arremesso permite desviar lateralmente do retorno, deixando a ferida pela metade sem lentidão.
+**Efeito narrativo:** Joga três facas abertas em leque que raspam na ida e, após uma parada breve, voltam rasgando e segurando as canelas de quem não saiu da linha.
+**Custo e limite:** A parada no fundo entrega o desenho da volta, deixando o alvo escapar do retorno e do atraso com um passo curto de lado.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Talon#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-talon-caminho-do-assassino — Caminho do Assassino (Talon E)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: Talon · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Apoia uma mão em muros, pedregulhos ou barricadas e salta por cima em arco silencioso para emboscar pelos telhados ou fugir de cercos fechados.
-**Custo e limite:** Cada obstáculo já usado fica gasto por longo tempo, obrigando Talon a decorar rotas alternativas em toda fuga.
+**Efeito narrativo:** Bate uma mão na mureta, pedra ou cerca e vira o corpo por cima sem barulho para cair em telhado, viela ou atrás de um cerco.
+**Custo e limite:** Cada obstáculo pulado fica marcado e sem serventia por bom tempo, forçando o fugitivo a decorar atalho diferente a cada corrida.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Talon#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-talon-ataque-das-sombras — Ataque das Sombras (Talon R)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: Talon · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Espalha um anel de lâminas ao redor enquanto some de vista e dispara na corrida; ao atacar ou terminar a camuflagem, todas as facas convergem de volta sobre o alvo.
-**Custo e limite:** Golpes em área ou pó revelador denunciam sua silhueta na hora, e errar o instante do bote desperdiça o choque das facas.
+**Efeito narrativo:** Solta uma roda de lâminas em volta enquanto some da vista e ganha passo ligeiro; ao golpear ou terminar o sumiço, todas as facas fecham de volta no mesmo alvo.
+**Custo e limite:** Ataques em área ou pó revelador apontam o vulto na hora, e errar o instante do bote joga fora o encontro das lâminas.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Talon#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-taric-bravata — Bravata (Taric P)
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: A · campeão: Taric · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Após cada feitiço ou cura, os próximos dois golpes do martelo aceleram com luz estelar, encurtando a espera das demais técnicas e renovando cargas de cura.
-**Custo e limite:** Precisa encaixar marteladas em corpo a corpo para manter o ciclo vivo; lutas paradas contra atiradores secam sua cadência.
+**Efeito narrativo:** Depois de cada feitiço ou cura, as duas próximas marretadas saem rápidas e com brilho duro, acelerando o retorno das técnicas e enchendo cargas de alívio.
+**Custo e limite:** Depende de trocar pancada de perto para girar o ritmo; perseguir atiradores à distância seca a cadência num instante.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Taric#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-taric-fulgor-estelar — Fulgor Estelar (Taric Q)
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: S · campeão: Taric · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Estoura um pulso cristalino que fecha ferimentos de Taric e dos companheiros vizinhos, crescendo tanto mais quanto mais cargas forem reunidas pelas marteladas.
-**Custo e limite:** Suga a energia mágica rápido demais se conjurado sem pausa, deixando Taric exausto no meio da troca prolongada.
+**Efeito narrativo:** Estoura um brilho seco que fecha ferimentos do conjurador e dos aliados encostados, ficando mais forte quanto mais cargas tenham sido juntadas nas marretadas.
+**Custo e limite:** Repetir sem descanso suga a reserva mágica rápido demais, deixando o defensor cansado no meio da briga longa.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Taric#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-taric-bastiao — Bastião (Taric W)
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: S · campeão: Taric · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Amarra um aliado num laço de cristal que engorda sua blindagem, envolve ambos com escudo temporário e replica todas as técnicas de Taric a partir dos dois corpos.
-**Custo e limite:** Afastar demais rompe o reflexo luminoso, exigindo sintonia fina de passo para não desperdiçar o eco das proteções.
+**Efeito narrativo:** Liga um aliado por fio claro que reforça a couraça dele, envolve ambos em escudo passageiro e faz toda técnica sair espelhada dos dois lados.
+**Custo e limite:** Separar demais corta o reflexo do fio, cobrando passo combinado para não desperdiçar o segundo golpe.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Taric#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-taric-deslumbrar — Deslumbrar (Taric E)
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: S · campeão: Taric · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Projeta dois feixes brilhantes — um saindo de si e outro do aliado vinculado — que, após rápido clarão de aviso, paralisam quem fica na faixa luminosa.
-**Custo e limite:** A faixa estreita e o breve brilho denunciam o trajeto, exigindo boa coordenação com a corrida do companheiro ligado.
+**Efeito narrativo:** Dispara duas faixas de luz — uma do próprio corpo e outra do parceiro ligado — que piscam rápido antes de travar os joelhos de quem ficou no caminho.
+**Custo e limite:** O aviso curto e a faixa fina denunciam a direção; sem o parceiro correndo bem alinhado, é fácil fugir do feixe.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Taric#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-taric-resplendor-cosmico — Resplendor Cósmico (Taric R)
 `sistema: mana · escola: Ordem Solari · estágio: 5 · rank: SS · campeão: Taric · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Invoca raios do céu sobre si e o protegido vinculado que descem devagar até cobrir todos em volta numa couraça invulnerável contra cortes e magias.
-**Custo e limite:** Se a equipe recua ou cai antes da luz tocar o chão, o preparo inteiro chega tarde e desperdiça a grande defesa.
+**Efeito narrativo:** Puxa pilares claros do céu sobre si e o parceiro ligado que descem devagar até blindar todo aliado perto numa casca que ignora corte e feitiço.
+**Custo e limite:** Se a turma corre ou cai antes de a luz alcançar o tabuado, a defesa chega tarde e desperdiça o melhor trunfo do grupo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Taric#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-teemo-tecnicas-de-guerrilha — Técnicas de Guerrilha (Teemo P)
 `sistema: arsenal_vigilante · escola: Glamour e Portais de Bandópolis · estágio: 1 · rank: E · campeão: Teemo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Permanece imóvel até se misturar completamente ao ambiente, sumindo do olhar; no mato alto até caminha oculto e salta da emboscada atirando dardos em rajada frenética.
-**Custo e limite:** Qualquer golpe que o empurre fora da moita ou passo fora da vegetação desfaz a camuflagem e entrega o pequeno batedor.
+**Efeito narrativo:** Fica parado até se confundir com pedra ou madeira e sumir da vista; dentro do mato alto consegue até caminhar oculto e sair cuspindo dardos em ritmo apressado.
+**Custo e limite:** Qualquer empurrão para fora da moita ou passo em chão aberto rasga o disfarce e entrega o batedor de bandeja.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Teemo#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-teemo-dardo-ofuscante — Dardo Ofuscante (Teemo Q)
 `sistema: arsenal_vigilante · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: D · campeão: Teemo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sopra uma flecha venenosa pela zarabatana que inflama os olhos do alvo e cega seus golpes físicos diretos por um curto momento.
-**Custo e limite:** Pouco adianta contra feiticeiros que atacam por conjuração, e escudos de feitiço anulam a cegueira logo na ponta.
+**Efeito narrativo:** Assopra uma flecha fina pelo tubo que arde na vista do adversário e faz seus golpes diretos errarem o alvo por um instante curto.
+**Custo e limite:** Quase não incomoda quem depende de feitiço à distância, e barreiras mágicas secam a cegueira logo no toque.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Teemo#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-teemo-mover-depressa — Mover Depressa (Teemo W)
 `sistema: arsenal_vigilante · escola: Glamour e Portais de Bandópolis · estágio: 2 · rank: D · campeão: Teemo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Trota mais ligeiro fora do perigo e dá uma disparada extra quando acionada, driblando flechas e ganhando espaço para armar emboscadas pelo caminho.
-**Custo e limite:** Uma única pancada derruba o embalo passivo e deixa suas pernas curtas vulneráveis caso não escape a tempo.
+**Efeito narrativo:** Ganha trote mais leve quando está fora de confusão e aciona uma disparada curta para driblar flecha e escolher novo canto de emboscada.
+**Custo e limite:** Uma única pancada corta o embalo da caminhada e deixa o fujão curto de perna se não abrir espaço rápido.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Teemo#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-teemo-tiro-toxico — Tiro Tóxico (Teemo E)
 `sistema: arsenal_vigilante · escola: Glamour e Portais de Bandópolis · estágio: 3 · rank: D · campeão: Teemo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Unta cada dardo disparado com peçonha persistente que arde no sangue do atingido por vários instantes depois do primeiro furo.
-**Custo e limite:** Trabalha devagar demais para impedir um choque frontal, exigindo várias picadas espaçadas até o veneno cobrar o preço.
+**Efeito narrativo:** Molha cada ponta disparada num caldo amargo que continua ardendo debaixo da pele por vários momentos depois da primeira fisgada.
+**Custo e limite:** Age devagar demais para segurar choque de frente, pedindo várias picadas seguidas até a peçonha pesar.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Teemo#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-teemo-armadilha-venenosa — Armadilha Venenosa (Teemo R)
 `sistema: arsenal_vigilante · escola: Glamour e Portais de Bandópolis · estágio: 5 · rank: C · campeão: Teemo · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Planta cogumelos camuflados que quicam sobre outros fungos já no chão e estouram ao menor pisão, espalhando nuvem tóxica lenta e revelando quem pisa.
-**Custo e limite:** Lentes de varredura ou cautela pela trilha desarmam as minas facilmente, gastando o estoque que demora a crescer de novo.
+**Efeito narrativo:** Planta fungos escondidos na trilha que até quicam sobre outros já postos e explodem no pisão, soltando fumaça lenta que entrega quem passou.
+**Custo e limite:** Varredura cuidadosa ou olho atento no caminho desarma as minas antes da hora e gasta um estoque que demora a brotar de novo.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Teemo#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-thresh-condenacao — Condenação (Thresh P)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: B · campeão: Thresh · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recolhe almas brilhantes deixadas por mortos pelo campo, engrossando a própria couraça e carregando energia fúnebre dentro dos elos e da lanterna.
-**Custo e limite:** A armadura não cresce sozinha com o tempo; se Thresh não sair para buscar os espíritos, sua pele continua macia demais.
+**Efeito narrativo:** Cata centelhas frias deixadas por quem tomba na briga, endurecendo aos poucos o próprio couro e carregando peso extra no gancho e no lampião.
+**Custo e limite:** Nada engorda sozinho com o tempo; quem não sai para buscar as centelhas continua com casca fina demais.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Thresh#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-thresh-sentenca — Sentença (Thresh Q)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Thresh · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Gira e arremessa a corrente de gancho para prender o primeiro alvo por dois puxões curtos, podendo se atirar até o infeliz logo em seguida.
-**Custo e limite:** O giro antes do lançamento avisa a direção ao rival, e qualquer tropa à frente intercepta a fisgada sem dificuldade.
+**Efeito narrativo:** Roda e joga a corrente de gancho para fisgar o primeiro corpo à frente por dois trancos curtos, podendo se atirar direto até o preso em seguida.
+**Custo e limite:** O giro antes do lançamento entrega a mira, e qualquer guarda ou caixote na frente trava o anzol antes do alvo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Thresh#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-thresh-passagem-sombria — Passagem Sombria (Thresh W)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Thresh · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Atira a lanterna acesa num ponto próximo, cobrindo o companheiro com escudo pálido e permitindo que ele agarre a corrente para voar até Thresh.
-**Custo e limite:** Inimigos espertos pisam ou plantam bandeiras bem em cima do lampião para impedir que o aliado consiga alcançar o resgate.
+**Efeito narrativo:** Atira um lampião aceso num canto próximo para cobrir o aliado com escudo pálido e deixá-lo segurar a corrente e voar de volta até quem lançou.
+**Custo e limite:** Adversários espertos pisam ou plantam estaca bem em cima do lampião para travar o resgate.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Thresh#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-thresh-esfolar — Esfolar (Thresh E)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: A · campeão: Thresh · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
