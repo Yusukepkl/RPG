@@ -100,6 +100,104 @@
     "JT-1262": {
       "nome": "Dobra do Fantasma",
       "trocar": []
+    },
+    "JT-1263": {
+      "nome": "Trança de Salto Curto",
+      "trocar": []
+    },
+    "JT-1264": {
+      "nome": "Avalanche de Dez Punhos",
+      "trocar": []
+    },
+    "JT-1265": {
+      "nome": "Joelhada de Caldeira",
+      "trocar": []
+    },
+    "JT-1266": {
+      "nome": "Ventania de Convés",
+      "trocar": []
+    },
+    "JT-1267": {
+      "nome": "Testada de Proa",
+      "trocar": []
+    },
+    "JT-1268": {
+      "nome": "Sino de Ferro",
+      "trocar": []
+    },
+    "JT-1269": {
+      "nome": "Punho do Fole",
+      "trocar": []
+    },
+    "JT-1270": {
+      "nome": "Alavanca de Escápula",
+      "trocar": []
+    },
+    "JT-1271": {
+      "nome": "Pulo de Trapiche",
+      "trocar": []
+    },
+    "JT-1272": {
+      "nome": "Deslize de Brisa",
+      "trocar": []
+    },
+    "JT-1273": {
+      "nome": "Baque de Calcanhar",
+      "trocar": []
+    },
+    "JT-1274": {
+      "nome": "Base de Lastro",
+      "trocar": []
+    },
+    "JT-1275": {
+      "nome": "Rasante de Cascalho",
+      "trocar": []
+    },
+    "JT-1276": {
+      "nome": "Queda de Arpão",
+      "trocar": []
+    },
+    "JT-1277": {
+      "nome": "Tombamento de Quilha",
+      "trocar": []
+    },
+    "JT-1278": {
+      "nome": "Queixada de Nó",
+      "trocar": []
+    },
+    "JT-1279": {
+      "nome": "Batedor de Barril",
+      "trocar": []
+    },
+    "JT-1280": {
+      "nome": "Valsa do Espigão",
+      "trocar": []
+    },
+    "JT-1281": {
+      "nome": "Direto de Bigorna",
+      "trocar": []
+    },
+    "JT-1282": {
+      "nome": "Desvio de Enguia",
+      "trocar": []
+    },
+    "JT-1283": {
+      "nome": "Tromba de Rebote",
+      "trocar": []
+    },
+    "VIA-HAK-OBSERVACAO": {
+      "manter": true
+    },
+    "VIA-HAK-ARMAMENTO": {
+      "manter": true
+    },
+    "VIA-HAK-DUAS-CORES": {
+      "nome": "Escuta Blindada",
+      "trocar": []
+    },
+    "VIA-HAK-CONQUISTADOR": {
+      "nome": "Pulso de Comando",
+      "trocar": []
     }
   }
 }

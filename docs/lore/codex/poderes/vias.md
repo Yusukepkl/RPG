@@ -2,36 +2,36 @@
 
 ## VIA-HAK-OBSERVACAO — Observação
 `coleção: POWER_PATHS`
-**Resumo:** Quem ouve antes de ver. O mar fica cheio de vozes, e cada voz diz para onde vai o próximo golpe.
-**Limite:** Raiva e susto fecham os ouvidos; golpe sem intenção passa despercebido.
-**Técnica 1 › Nota:** Conta quem está no nevoeiro pelo peso da intenção.
-**Técnica 2 › Nota:** O corpo sai do lugar enquanto o braço do outro ainda sobe.
-**Técnica 3 › Nota:** Acerta no instante em que a intenção do alvo muda.
-**Técnica 4 › Nota:** Esconde a própria intenção e bate de dentro do silêncio.
+**Resumo:** Ouvir o convés antes de o pé ranger. O ar carrega a pressa de cada intenção, entregando de onde vem o próximo soco ou virote.
+**Limite:** Susto, cólera ou cabeça cheia fecham essa escuta; quem ataca no impulso cego, sem mirar, passa fora da leitura.
+**Técnica 1 › Nota:** No nevoeiro fechado, conta quantos respiram perto pelo peso da vontade alheia.
+**Técnica 2 › Nota:** O ombro escorrega para o lado enquanto o braço inimigo ainda termina de subir.
+**Técnica 3 › Nota:** Encaixa a resposta na fração exata em que o alvo muda de ideia.
+**Técnica 4 › Nota:** Abafa o próprio rastro e bate sem deixar pista nenhuma no ar.
 <!-- dados: {"_col":"POWER_PATHS","_ord":0,"id":"VIA-HAK-OBSERVACAO","systemId":"haki","name":"Observação","rarity":"comum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"HAK-20","name":"Vozes na Bruma","stage":1,"cost":6,"kind":"percepcao","power":0,"note":"§Técnica 1 › Nota"},{"id":"HAK-21","name":"Passo Antes do Golpe","stage":2,"cost":10,"kind":"mobilidade","power":0,"note":"§Técnica 2 › Nota"},{"id":"HAK-22","name":"Contra-Voz","stage":3,"cost":18,"kind":"ataque","power":21,"note":"§Técnica 3 › Nota"},{"id":"HAK-23","name":"Mar sem Vozes","stage":5,"cost":28,"kind":"ataque","power":28,"note":"§Técnica 4 › Nota"}],"known":["CAN-JINBE"]} -->
 
 ## VIA-HAK-ARMAMENTO — Armamento
 `coleção: POWER_PATHS`
-**Resumo:** A vontade vestida como couraça. Punho, lâmina ou bala ficam mais duros do que o medo de quem segura.
-**Limite:** Gasta depressa; armadura mal medida quebra e demora a voltar.
-**Técnica 1 › Nota:** Endurece só o ponto onde o golpe vai cair.
-**Técnica 2 › Nota:** A lâmina escurece inteira e não perde o fio.
-**Técnica 3 › Nota:** A dureza corre pelo corpo atrás do golpe.
+**Resumo:** Vestir a própria vontade como chapa de ferro. Punho, espada ou munição ficam rijos o bastante para aguentar o tranco sem ceder.
+**Limite:** Drena o fôlego ligeiro; couraça posta no desespero trinca fácil e leva tempo para subir outra vez.
+**Técnica 1 › Nota:** Fecha a dureza apenas no ponto onde a pancada vai bater.
+**Técnica 2 › Nota:** Reveste o aço inteiro de ponta a cabo para o fio não perder mordida.
+**Técnica 3 › Nota:** Faz o reforço escorrer pelo braço e ombro acompanhando o peso do ataque.
 <!-- dados: {"_col":"POWER_PATHS","_ord":1,"id":"VIA-HAK-ARMAMENTO","systemId":"haki","name":"Armamento","rarity":"comum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"HAK-30","name":"Helena Padilha de Vontade","stage":1,"cost":8,"kind":"defesa","power":6,"note":"§Técnica 1 › Nota"},{"id":"HAK-31","name":"Arma Negra","stage":2,"cost":14,"kind":"ataque","power":15,"note":"§Técnica 2 › Nota"},{"id":"HAK-32","name":"Couraça Corrida","stage":3,"cost":16,"kind":"defesa","power":12,"note":"§Técnica 3 › Nota"},{"id":"HAK-33","name":"Bigorna","stage":5,"cost":30,"kind":"ataque","power":31,"note":"Todo o peso da vontade num punho só."}],"known":["CAN-TASHIGI","CAN-SMOKER","CAN-MONKEY-D-GARP","CAN-TRAFALGAR-LAW","CAN-MARCO","NPC-004","CHAR-001"]} -->
 
 ## VIA-HAK-DUAS-CORES — Duas Cores
 `coleção: POWER_PATHS`
-**Resumo:** Ouvir e endurecer com a mesma respiração. Pouca gente tem paciência para treinar as duas metades por igual.
-**Limite:** Demora mais para brilhar: quem divide o treino divide o fôlego.
-**Técnica 1 › Nota:** Sente a brecha e endurece o golpe na mesma hora.
-**Técnica 4 › Nota:** As duas vontades batem juntas, sem onda nem aviso.
+**Resumo:** Escutar a intenção e enrijecer o braço no mesmo compasso. Gente apressada larga uma ponta para correr com a outra.
+**Limite:** Cobra paciência dupla: repartir o treino entre ouvido e couraça atrasa o auge nas duas frentes.
+**Técnica 1 › Nota:** Lê a falha na guarda e endurece o punho na mesma respiração.
+**Técnica 4 › Nota:** As duas frentes atingem no mesmo batimento, sem alarde nem aviso prévio.
 <!-- dados: {"_col":"POWER_PATHS","_ord":2,"id":"VIA-HAK-DUAS-CORES","systemId":"haki","name":"Duas Cores","rarity":"incomum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"HAK-40","name":"Escuta Armada","stage":1,"cost":10,"kind":"ataque","power":12,"note":"§Técnica 1 › Nota"},{"id":"HAK-41","name":"Guarda de Quem Ouve","stage":2,"cost":12,"kind":"defesa","power":10,"note":"O braço negro já está onde o golpe vem."},{"id":"HAK-42","name":"Corte Medido","stage":3,"cost":20,"kind":"ataque","power":22,"note":"Nenhuma força sobra, nenhuma falta."},{"id":"HAK-43","name":"Mar Calmo","stage":5,"cost":30,"kind":"ataque","power":30,"note":"§Técnica 4 › Nota"}],"known":["CAN-DRACULE-MIHAWK","ORIG-VESPERA"]} -->
 
 ## VIA-HAK-CONQUISTADOR — Vontade de Rei
 `coleção: POWER_PATHS`
-**Resumo:** Não se aprende. Nasce com um punhado de gente em cada geração, e aparece quando alguém se recusa a dobrar o joelho.
-**Limite:** Mente dividida trava a pressão; perto do bando, quem perde o controle derruba os amigos.
-**Técnica 1 › Nota:** Encara, e a mão do outro esquece a arma.
+**Resumo:** Não sai de apostila nem de dojô. Desponta em raro sujeito que não abaixa a cabeça diante de ninguém, dobrando o ar da sala sem erguer a mão.
+**Limite:** Hesitação trava o efeito; sem rédea curta, a pressão varre até o convés dos aliados mais fracos.
+**Técnica 1 › Nota:** Crava os olhos no sujeito e os dedos dele largam o cabo sozinhos.
 <!-- dados: {"_col":"POWER_PATHS","_ord":3,"id":"VIA-HAK-CONQUISTADOR","systemId":"haki","name":"Vontade de Rei","rarity":"lendaria","summary":"§Resumo","limit":"§Limite","uses":["HAK-05","HAK-09"],"techniques":[{"id":"HAK-50","name":"Peso do Olhar","stage":3,"cost":16,"kind":"controle","power":8,"note":"§Técnica 1 › Nota","status":"hesitante"},{"id":"HAK-51","name":"Céu Rachado","stage":4,"cost":26,"kind":"ataque","power":26,"note":"A pressão desce junto com o golpe."}],"known":["CAN-SHANKS","CAN-EUSTASS-KID","ANT-01"]} -->
 
 ## VIA-CHK-FOGO — Natureza Fogo
