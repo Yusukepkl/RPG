@@ -37,7 +37,9 @@ Já está na `main`.
 - Este histórico de atualizações.
 - Primeira tela leve: a abertura baixa menos da metade, e o resto do códex vem depois ou só quando a tela pede (PR 259).
 - Ritmo e consequência, parte 1: poder e cartaz sobem bem mais devagar, e perder uma luta custa dinheiro, ferida de dias,
-  às vezes uma peça ou um tripulante preso, e fama.
+  às vezes uma peça ou um tripulante preso, e fama (PR 262).
+- Ritmo e consequência, parte 2: caçadores de recompensa e a Marinha alcançam o capitão conforme o cartaz. Quanto maior
+  o valor, mais vezes vem gente, mais forte ela é e mais vezes é a Marinha.
 
 **Saiu**
 - Nada.

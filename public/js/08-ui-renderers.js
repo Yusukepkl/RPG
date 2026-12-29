@@ -234,7 +234,7 @@ function fightCardHtml(f) {
   };
   const RESULTS = { vitoria: 'Vitória', derrota: 'O capitão caiu', recuo: 'O capitão recuou' };
   return `<div id="cena-luta" class="p-3 rounded-lg bg-slate-950/80 border border-rose-500/40 space-y-2">
-    <div class="text-xs font-bold text-rose-200">${esc(f.active ? `Luta, rodada ${f.round}` : RESULTS[f.result] || 'Fim da luta')}</div>
+    <div class="text-xs font-bold text-rose-200">${esc(f.active ? (f.round ? `Luta, rodada ${f.round}` : 'Luta à vista') : RESULTS[f.result] || 'Fim da luta')}</div>
     ${bar(state.meta.captainName || 'Capitão', f.captainHp, f.captainMaxHp, f.taken, 'bg-emerald-500')}
     ${bar(f.enemy, f.foeHp, f.foeMaxHp, f.dealt, 'bg-rose-500')}
   </div>`;
@@ -491,7 +491,7 @@ function renderJogar() {
     .concat(hasOwnShip() ? [['Casco', `${state.meta.hull}%`], ['Comida', `${state.meta.supplies}%`]] : [])
     .concat(state.meta.totalBounty > 0 ? [['Cartaz', fmtBerries(state.meta.totalBounty)]] : []);
   const notes = Array.isArray(s.mechanicalNotes) ? s.mechanicalNotes : [];
-  const fight = s.combatState && s.combatState.round ? s.combatState : null;
+  const fight = s.combatState && (s.combatState.round || s.combatState.active) ? s.combatState : null;
   const shownOptions = fight && fight.active ? s.options : s.options.slice(0, OPTIONS_AT_ONCE);
   const moreOptions = s.options.slice(shownOptions.length);
   const optionHtml = (o) => `

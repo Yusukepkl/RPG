@@ -166,6 +166,7 @@
     CULTURE_BOND_CHANGED: ev('UVP_CULTURE_ENGINE', ['culture', 'before', 'after', 'reason', 'day'], [], 'O laço do bando com uma cultura mudou.'),
     NEWS_EDITION_DELIVERED: ev('UVP_LIVING_WORLD', ['edition', 'day', 'region', 'items', 'leadId'], [], 'Uma edição do jornal chegou ao navio (até 6 notícias, metade do mundo).'),
     DEED_RECORDED: ev('UVP_LIVING_WORLD', ['id', 'kind', 'code', 'region', 'witnessed', 'day'], [], 'Ato do bando do jogador registrado (só vira consequência quando alguém viu).'),
+    BOUNTY_PURSUIT_ARRIVED: ev('UVP_LIVING_WORLD', ['npcId', 'facId', 'rank', 'total', 'day'], [], 'Um caçador de recompensa ou a Marinha alcançou o capitão por causa do cartaz.'),
     BOUNTY_ISSUED: ev('UVP_LIVING_WORLD', ['posterId', 'alvo', 'valor', 'valorAntigo', 'day'], [], 'Cartaz BNT emitido ou valor novo de cartaz do bando do jogador.'),
     ISLAND_CHANGED: ev('UVP_NARRATOR', ['code', 'locId', 'name', 'sea'], ['UVP_VECTOR_MEMORY'], 'O navio chegou a outra ilha do atlas.'),
     ISLAND_DESTROYED: ev('UVP_CAUSALITY_ENGINE', ['locId', 'day'], ['UVP_WORLD_SYNC', 'UVP_LOCATION_PRESENCE_ENGINE', 'UVP_PROCEDURAL_ENGINE', 'UVP_VECTOR_MEMORY'], 'Ilha destruída (destino interditado).'),

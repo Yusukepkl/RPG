@@ -5553,6 +5553,68 @@ function encounterPressurePick(ctx, roll) {
 }
 
 /**
+ * Quem vem atrás do cartaz do capitão (ADR 0016, parte 2). Cada faixa do valor do bando diz a chance por
+ * cena, os dias de sossego entre duas chegadas, a parte de caçadores (o resto é Marinha) e o rank de quem
+ * vem. Calor da facção na região e caçada declarada somam na chance e pesam no lado.
+ */
+const PURSUIT = freezeDeep({
+  bands: [
+    { min: 1, scenePct: 2, gapDays: 10, hunterPct: 70, ranks: ['E', 'D'] },
+    { min: 10000000, scenePct: 3, gapDays: 8, hunterPct: 65, ranks: ['D', 'C'] },
+    { min: 30000000, scenePct: 5, gapDays: 6, hunterPct: 55, ranks: ['C', 'B'] },
+    { min: 100000000, scenePct: 8, gapDays: 5, hunterPct: 45, ranks: ['B', 'A'] },
+    { min: 500000000, scenePct: 12, gapDays: 4, hunterPct: 35, ranks: ['A', 'S'] },
+    { min: 1500000000, scenePct: 16, gapDays: 3, hunterPct: 30, ranks: ['S', 'SS'] }
+  ],
+  heatPct: 1,
+  huntPct: 6,
+  /** Quanto cada ponto de calor, e uma caçada, puxam o sorteio para o lado daquela facção. */
+  heatWeight: 10,
+  huntWeight: 60,
+  marineRoles: {
+    E: { m: 'Soldado da Marinha', f: 'Soldado da Marinha' }, D: { m: 'Sargento da Marinha', f: 'Sargento da Marinha' },
+    C: { m: 'Tenente da Marinha', f: 'Tenente da Marinha' }, B: { m: 'Capitão da Marinha', f: 'Capitã da Marinha' },
+    A: { m: 'Comodoro da Marinha', f: 'Comodoro da Marinha' }, S: { m: 'Vice-almirante da Marinha', f: 'Vice-almirante da Marinha' }
+  },
+  hunterRole: { m: 'Caçador de recompensa', f: 'Caçadora de recompensa' }
+});
+
+/** Faixa de perseguição do valor somado dos cartazes do bando (null = ninguém procura). */
+function pursuitBandFor(total) {
+  const b = Number(total) || 0;
+  return PURSUIT.bands.filter(x => b >= x.min).pop() || null;
+}
+
+/**
+ * Alguém chega atrás do cartaz nesta cena? (função pura)
+ * @param {{total: number, heat?: Object<string, number>, hunt?: (null|{fac: string}), present: string[]}} ctx
+ *   present: ids das facções que têm gente na região (fac-mar, fac-hun)
+ * @param {number} roll 0–1, a chance de alguém chegar
+ * @param {number} sideRoll 0–1, quem é
+ * @returns {null|{facId: string, band: object, pct: number}}
+ */
+function pursuitPick(ctx, roll, sideRoll) {
+  const c = ctx || {};
+  const band = pursuitBandFor(c.total);
+  const sides = ['fac-hun', 'fac-mar'].filter(id => (c.present || []).includes(id));
+  if (!band || !sides.length) return null;
+  const heatOf = (id) => Math.max(0, Number((c.heat || {})[id]) || 0);
+  const hunted = (id) => Boolean(c.hunt && c.hunt.fac === id);
+  const pct = band.scenePct + sides.reduce((s, id) => s + heatOf(id) * PURSUIT.heatPct + (hunted(id) ? PURSUIT.huntPct : 0), 0);
+  if (Number(roll) * 100 >= pct) return null;
+  const weights = sides.map(id => (id === 'fac-hun' ? band.hunterPct : 100 - band.hunterPct) + heatOf(id) * PURSUIT.heatWeight + (hunted(id) ? PURSUIT.huntWeight : 0));
+  const x = Number(sideRoll) * weights.reduce((s, w) => s + w, 0);
+  return { facId: sides.length > 1 && x >= weights[0] ? sides[1] : sides[0], band, pct };
+}
+
+/** Posto ou ofício de quem veio, pelo lado, rank e gênero. */
+function pursuerRole(facId, rank, gender) {
+  const g = gender === 'f' ? 'f' : 'm';
+  if (facId === 'fac-hun') return PURSUIT.hunterRole[g];
+  return (PURSUIT.marineRoles[rank] || PURSUIT.marineRoles[rankIndex(rank) > rankIndex('S') ? 'S' : 'E'])[g];
+}
+
+/**
  * Quanto a Marinha paga por um preso entregue (faccoes-e-bandos 13.2, ato entregar-procurado).
  * Cartaz conhecido paga o valor dele; sem cartaz, o piso da faixa do rank. Civil não é procurado.
  * @param {{bounty?: number, rank?: string, civil?: boolean}} p

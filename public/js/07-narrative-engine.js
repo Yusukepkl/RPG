@@ -1304,7 +1304,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const say = (list, always) => freshLine(list, sceneNumber, { always, rest: 3 });
     const act = (key, label, rumo, prioridade, risco, preco, outcome, engineAction) => ({ id: `opt-${sceneNumber}-luta-${key}`, label, rumo, prioridade, risco, preco, outcome, engineAction });
     const out = [act('golpe',
-      say([`Partir para cima de ${foe.name} de novo`, `Encurtar a distância e bater em ${foe.name}`, `Esperar o erro de ${foe.name} e bater no erro`, `Bater em ${foe.name} onde já dói`], true),
+      say(fight.round
+        ? [`Partir para cima de ${foe.name} de novo`, `Encurtar a distância e bater em ${foe.name}`, `Esperar o erro de ${foe.name} e bater no erro`, `Bater em ${foe.name} onde já dói`]
+        : [`Bater primeiro em ${foe.name}`, `Deixar ${foe.name} vir e responder no soco`, `Encurtar a distância e bater em ${foe.name}`], true),
       'Combate Real', 'Acabar com isso', power.steelTouches ? `${foe.name} vai responder` : STEEL_FAILS, 'Fôlego e sangue',
       say([`${cap} não dá tempo para ${foe.name} se arrumar.`, `${cap} entra por baixo da guarda.`, `${cap} finge que vai por um lado e vai pelo outro.`, `${cap} firma o pé e solta o braço.`], true),
       { type: 'combat', defenderId: foe.id, defenderName: foe.name, techniqueId: 'TEC-001' }), ...power.options];
@@ -1400,8 +1402,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     } else if (moment) {
       openingText = [moved, pickOf(moment.images)].filter(Boolean).join(' ');
     } else if (fight) {
-      // A troca de golpes abre a cena; no meio dela, só uma imagem de briga.
-      openingText = [moved, fightOn ? fresh(BEAT_IMAGES.combate) : ''].filter(Boolean).join(' ');
+      // A troca de golpes abre a cena; no meio dela, só uma imagem de briga. Antes do primeiro golpe, nenhuma.
+      openingText = [moved, fightOn && fight.round ? fresh(BEAT_IMAGES.combate) : ''].filter(Boolean).join(' ');
     } else {
       const image = fresh(BEAT_IMAGES[directorBeat] || BEAT_IMAGES.exploracao);
       // Mar virando manda na abertura; senão o clima da cena e a imagem do momento.
@@ -2272,7 +2274,7 @@ function tellFight(res, ea, scene) {
       result,
       defenderId: ea.defenderId,
       enemy: ea.defenderName || ea.defenderId,
-      round: same ? (Number(before.round) || 1) + 1 : 1,
+      round: same ? (Number(before.round) || 0) + 1 : 1,
       foeHp: other.hp, foeMaxHp: other.maxHp, captainHp: me.hp, captainMaxHp: me.maxHp,
       dealt: r ? Number(r.totalDamage) || 0 : 0, taken: back ? Number(back.totalDamage) || 0 : 0,
       openedGuard: Boolean(r && r.openedGuard),
@@ -2280,6 +2282,34 @@ function tellFight(res, ea, scene) {
       cover: 'Docas e barricadas',
       bodyCost: `Fadiga ${state.enginesV6.combat.playerFatigue}%${newInjury ? ' · Ferimento: ' + newInjury : ''}`,
       escapePrice: 'Um golpe na saída'
+    }
+  };
+}
+
+/** Alguém chega atrás do cartaz: a cena abre a luta com quem veio, e a primeira escolha é do capitão. */
+function tellPursuit(arrival, scene) {
+  const cap = state.meta.captainName || 'O capitão';
+  const foe = arrival.npc.name;
+  const role = arrival.npc.role.charAt(0).toLowerCase() + arrival.npc.role.slice(1);
+  const say = (list, key) => window.UVP_NARRATIVE_ENGINE.freshLine(list.map((text, i) => ({ key: key + i, text })), scene, { always: true, rest: 6 });
+  const heavy = rankIndex(arrival.npc.rank) >= rankIndex('B');
+  const prose = arrival.facId === 'fac-hun'
+    ? heavy
+      ? say([`A rua esvazia sem ninguém mandar. ${foe}, ${role}, desdobra o cartaz com o rosto de ${cap}, confere e guarda no bolso.`, `${foe} estava ali fazia dois dias, comendo devagar e olhando a porta. É ${role}, e acabou de achar ${cap}.`], 'cartaz-cacador-forte|')
+      : say([`Alguém segura um cartaz ao lado do rosto de ${cap} e compara. ${foe}, ${role}, gostou do que viu.`, `${foe} atravessa a rua com uma corda no ombro. É ${role}, e já escolheu o que comprar com o dinheiro.`, `Um assobio curto, e ${foe} fecha a saída do beco. É ${role}, e o cartaz de ${cap} aparece dobrado no cinto.`], 'cartaz-cacador|')
+    : heavy
+      ? say([`Um navio de vela branca fundeia sem salvas. ${foe}, ${role}, desce por último e anda direto até ${cap}.`, `Os sinos do porto param no meio. ${foe}, ${role}, deixa a tropa no cais e vem sem escolta.`], 'cartaz-marinha-forte|')
+      : say([`Botas em passo certo na madeira do cais. ${foe}, ${role}, aponta para ${cap} e manda a patrulha fechar a rua.`, `${foe}, ${role}, lê o nome de ${cap} em voz alta, para o porto inteiro ouvir. Depois tira o casaco.`, `Um apito, depois outro, mais perto. ${foe}, ${role}, dobra a esquina com o cartaz de ${cap} na mão.`], 'cartaz-marinha|');
+  const me = window.UVP_COMBAT_RESOLVER.getActorVitals('PLAYER');
+  return {
+    prose: ' ' + prose,
+    note: `Atrás do cartaz de ${cap} (bando vale ${arrival.total.toLocaleString('pt-BR')} B$): ${foe}, ${role}, rank ${arrival.npc.rank}.`,
+    combatState: {
+      active: true, result: 'luta', defenderId: arrival.npc.id, enemy: foe, round: 0,
+      foeHp: arrival.vitals.hp, foeMaxHp: arrival.vitals.maxHp, captainHp: me.hp, captainMaxHp: me.maxHp,
+      dealt: 0, taken: 0, openedGuard: false,
+      position: 'Frente a frente', cover: 'Docas e barricadas',
+      bodyCost: `Fadiga ${state.enginesV6.combat.playerFatigue}%`, escapePrice: 'Um golpe na saída'
     }
   };
 }
@@ -2607,6 +2637,16 @@ function advanceScene(label, outcome, meta = {}) {
     if (typeof window !== 'undefined' && window.UVP_NPC_ENGINE) window.UVP_NPC_ENGINE.sceneTick(nextScene);
     // As culturas: evento de porto ou festa que começa ou termina.
     if (typeof window !== 'undefined' && window.UVP_CULTURE_ENGINE) window.UVP_CULTURE_ENGINE.sceneTick(nextScene);
+    // O cartaz traz gente: caçador ou Marinha alcança o capitão, se a cena não foi já uma luta.
+    if (typeof window !== 'undefined' && window.UVP_LIVING_WORLD && !actionCombatState) {
+      const arrival = window.UVP_LIVING_WORLD.pursuitArrival(nextScene);
+      if (arrival) {
+        const told = tellPursuit(arrival, nextScene);
+        resolvedOutcome += told.prose;
+        mechNotes.unshift(told.note);
+        actionCombatState = told.combatState;
+      }
+    }
 
     // O tempo da cena é a frente do dia na região do navio (weatherViewFor, Pacote V): a cena não o troca.
     if (state.survivalState) {

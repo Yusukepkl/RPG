@@ -26,3 +26,18 @@
 - Teste que treina mais de uma vez avança um dia entre os treinos.
 - O cartaz pode descer. `BOUNTY_ISSUED` sai com valor menor que o antigo nesse caso.
 - Testes: `scripts/test-ritmo.mjs` (RIT_ONLY=ID).
+
+## Parte 2: quem vem atrás do cartaz
+
+7. **Um sorteio por cena, no fim de `advanceScene`** (07), depois do relógio e dos diretores. A tabela `PURSUIT` e as contas
+   puras (`pursuitBandFor`, `pursuitPick`, `pursuerRole`) ficam em 02; `UVP_LIVING_WORLD.pursuitArrival` (11) confere se a rua
+   está livre, sorteia pela semente da campanha e grava `living.pursuit`. A luta aberta é a mesma `combatState` de sempre.
+8. **Nada de motor novo.** O calor e a caçada vêm de `encounterPressureHere`, a pessoa vem de `generateLocalNpc` e o ofício
+   dela é o que `defenderSide` já reconhece. Vencer conta como ato, e perder pode prender alguém do bando, como na parte 1.
+9. **O cartaz fura o teto da região.** `rankMin` acima do teto do mar traz gente mais forte que a do lugar. É a exceção
+   combinada: a pessoa veio de fora por causa do valor.
+10. **Quem não é alcançado:** sem cartaz ativo (pacto de Corsário suspende), no mar, no arco 1, com um arco em cena, nos dias
+    de cama depois de uma derrota, numa cena que já teve luta e durante o sossego da faixa. O sossego conta da última chegada
+    ou do dia do cartaz, então save antigo não ganha uma luta por abrir.
+
+Evento novo: `BOUNTY_PURSUIT_ARRIVED`. Testes RIT-12 a RIT-17.
