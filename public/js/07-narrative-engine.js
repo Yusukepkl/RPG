@@ -606,13 +606,15 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     derrota: ["Da próxima vez eu começo.", "Tô vivo. Tem gente que apostou contra.", "Me lembra de não fazer isso de novo. Não assim."],
     recuo: ["Hoje não.", "Perna boa também ganha briga.", "Eu volto. E volto descansado."],
     rendicao: ["Então acabou. Pode levantar.", "Vai embora andando. Já é mais do que muita gente consegue.", "Ninguém precisa cair hoje."],
+    fuga_inimigo: ["Deixa ir. Já entendeu.", "Correr também é resposta.", "Se voltar, volta com mais medo."],
+    objetivo: ["Era isso. O resto não importa.", "Feito. Agora ninguém para.", "Ganhar é sair com o que se veio buscar."],
     acordo: ["Conta de novo, se quiser. Tá tudo aí.", "Dinheiro volta. Dente, não.", "Sai barato. Não conta pra ninguém."]
   };
-  const FIGHT_EMOTIONS = { luta: 'Aço contra aço', vitoria: 'De pé', derrota: 'No chão', recuo: 'Saída', rendicao: 'Mãos abertas', acordo: 'Trégua' };
+  const FIGHT_EMOTIONS = { luta: 'Aço contra aço', vitoria: 'De pé', derrota: 'No chão', recuo: 'Saída', rendicao: 'Mãos abertas', acordo: 'Trégua', fuga_inimigo: 'Rua livre', objetivo: 'Feito' };
 
   function fightTitle(fight, cap) {
     const foe = fight.enemy;
-    return { luta: `Frente a frente com ${foe}`, vitoria: `${foe} cai`, derrota: `${cap} cai`, recuo: `Longe de ${foe}`, rendicao: `${foe} larga a arma`, acordo: `Trégua com ${foe}` }[fight.result];
+    return { luta: `Frente a frente com ${foe}`, vitoria: `${foe} cai`, derrota: `${cap} cai`, recuo: `Longe de ${foe}`, rendicao: `${foe} larga a arma`, acordo: `Trégua com ${foe}`, fuga_inimigo: `${foe} foge`, objetivo: { salvar: `${fight.goal && fight.goal.who} está a salvo`, carga: 'A carga muda de mãos', porta: 'A passagem aguentou', lider: `${foe} perde a própria gente` }[fight.goal && fight.goal.id] || 'Feito' }[fight.result];
   }
 
   /** Uma frase de imagem por ritmo do diretor (guia, seção 4). */
@@ -621,6 +623,22 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     politica: ['O mestre do porto sorri com a boca e conta moeda com os olhos.', 'Na taverna, as conversas baixam meio tom quando o bando entra.', 'Dois guardas fingem não olhar. Olham.', 'Dois mercadores apertam as mãos e limpam a palma na calça logo depois.', 'O escrivão risca um nome da lista e vira o papel para baixo.', 'Alguém paga a conta de uma mesa que ainda não pediu nada.'],
     combate: ['O chão do cais tá molhado e escorrega pior que qualquer golpe.', 'Alguém derruba um lampião, e o óleo acende a ponta de uma rede.', 'A primeira lâmina pega no corrimão e arranca lasca.', 'As portas da rua fecham uma a uma, e o ferrolho faz mais barulho que a gente.', 'Um banco voa pela janela antes de alguém gritar.', 'Tem um dente no chão, e ninguém parou para ver de quem é.'],
     respiro: ['O ensopado tem mais sal que peixe, e ninguém reclama.', 'Alguém afina um violão no convés e ri do próprio erro.', 'A roupa estendida pinga devagar no assoalho.', 'Alguém ronca dentro de um barril vazio, e apostam quanto tempo dura.', 'Uma bota seca ao sol, sozinha, e a outra ninguém sabe onde foi parar.', 'O café queimou de novo, e a caneca passa de mão em mão assim mesmo.']
+  };
+
+  /** Imagem de briga onde não há cais: o porto fica com BEAT_IMAGES.combate. */
+  const GROUND_IMAGES = {
+    conves: ['O convés inclina, e todo mundo dá o mesmo passo sem querer.', 'Um balde solto atravessa o convés e volta.', 'A madeira range embaixo dos dois, e nenhum dos dois olha.', 'Alguém segura o sino para ele não bater sozinho.'],
+    mata: ['Um bando de pássaros sobe de uma vez e leva o silêncio junto.', 'As folhas ainda balançam onde ninguém está mais.', 'O chão de folha seca avisa cada passo.', 'Um bicho pequeno atravessa no meio dos dois e não pede licença.'],
+    ruina: ['Poeira velha desce do teto a cada passo.', 'O eco devolve o golpe um segundo depois.', 'Um rosto de pedra sem nariz assiste a tudo.', 'O chão antigo afunda um dedo e aguenta.']
+  };
+  /** O tempo e a hora no meio da briga (BATTLE_SKIES). */
+  const SKY_IMAGES = {
+    chuva: ['A chuva entra no olho dos dois lados.', 'O chão virou lama, e a lama não escolhe lado.', 'A roupa molhada pesa, e o pé escorrega antes de firmar.'],
+    vento: ['O vento leva metade de cada grito.', 'Uma rajada empurra os dois para o mesmo lado.', 'Com esse vento, ninguém ouve ninguém.'],
+    neblina: ['A neblina fecha, e por um instante cada um luta com um vulto.', 'Na neblina, quem fala entrega onde está.', 'O vulto da esquerda não era ninguém.'],
+    frio: ['O ar sai branco da boca de todo mundo.', 'Os dedos demoram a fechar, de tanto frio.'],
+    calor: ['O suor arde no olho, e ninguém tem mão livre para limpar.', 'O calor cansa antes do golpe.'],
+    noite: ['No escuro, o som do passo vale mais que o olho.', 'A noite esconde a mão até ela chegar.', 'Só dá para ver o brilho da lâmina, e só quando ela já vem.']
   };
 
   /** Frases de lugar por região (guia, "Tom por região"). */
@@ -856,7 +874,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       : { locationId: currentLocId, sea: startingSea, local: 0, global: 0, worldAwarenessPct: 0 };
 
     const legacyInjuries = Array.isArray(s.injuries)
-      ? s.injuries.map(i => {
+      // A pancada em quem estava só passando é do dossiê dessa pessoa, não do corpo do bando.
+      ? s.injuries.filter(i => !(i && i.cause === 'COMBAT_BYSTANDER')).map(i => {
         if (typeof i === 'string') return i;
         const base = i.name || i.label || '';
         if (!base || i.permanent || typeof i.daysRemaining !== 'number') return base;
@@ -1323,15 +1342,22 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     return { gente: `${flight.name} fica para trás, e o nome do capitão pesa menos`, bolsa: `Largar ${formatBerries(flight.berries)}, e o nome pesa menos`, peca: 'Largar uma peça do corpo, e o nome pesa menos', nome: 'O cais viu quem saiu primeiro' }[flight.kind];
   }
 
+  /** Texto de um objetivo de luta (BATTLE_GOALS) com os nomes no lugar. */
+  function goalText(goal, field, foeName) {
+    return BATTLE_GOALS[goal.id][field].replace(/\{who\}/g, goal.who ? goal.who.name : '').replace(/\{foe\}/g, foeName);
+  }
+
   /**
-   * O resto da rodada além do golpe: usar o que está no baú, falar com o inimigo e mandar no bando. Uma
-   * escolha de cada tipo, a que mais serve agora; o resto cabe na ação livre.
+   * O resto da rodada além do golpe: ler o inimigo, usar o lugar ou o que está no baú, falar e mandar no bando. Uma
+   * escolha de cada tipo, a que mais serve agora; o resto cabe na ação livre. Todas ficam dobradas em "Mais escolhas" (fold).
    */
-  function buildRoundOptions(foe, fight, ctx, act) {
-    const { cap, bribe } = ctx;
-    const c = window.UVP_COMBAT_RESOLVER.roundChoices(foe.id);
+  function buildRoundOptions(foe, fight, ctx, act, c) {
+    const { cap, bribe, sceneNumber } = ctx;
     const with_ = (type, extra) => Object.assign({ type, defenderId: foe.id, defenderName: foe.name }, extra);
     const out = [];
+    if (!c.sight.weak) out.push(act('observar', c.sight.style ? `Procurar o ponto fraco de ${foe.name}` : `Observar como ${foe.name} luta`, 'Leitura', c.sight.style ? 'Achar onde dói' : 'Saber o que vem na próxima rodada', 'Quem olha não bate', 'A vez do capitão', `${cap} para de bater e começa a olhar.`, with_('combat_watch')));
+    const prop = c.props[sceneNumber % Math.max(1, c.props.length)];
+    if (prop) out.push(act('lugar', prop.label.replace('{foe}', foe.name), 'Usar o lugar', { abre: 'Abrir a guarda', fere: 'Machucar sem encostar', cobre: 'Sair da frente do golpe' }[prop.effect], 'Só dá para usar uma vez', 'A vez do capitão', `${cap} olha em volta antes de olhar para ${foe.name}.`, with_('combat_try', { tryKind: 'ambiente', prop: prop.id, strike: false })));
     const item = c.items.find(x => x.restores === (c.captainPct < 70 ? 'hp' : 'energy'));
     if (item) out.push(act('item', `Usar ${item.name}`, 'Item', item.restores === 'hp' ? 'Recuperar vida' : 'Recuperar a energia do poder', 'Perder a vez de bater', 'O item some depois do uso', `${cap} enfia a mão no bolso sem tirar os olhos de ${foe.name}.`, with_('combat_item', { instId: item.instId })));
     if (c.crew) {
@@ -1341,31 +1367,48 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         out.push(act('ordem', how[0], 'Ordem ao bando', how[1], how[2], 'A vez do capitão', how[3], with_('combat_talk', { talk: 'ordem', order })));
       }
     }
-    if (c.foePct <= 50) out.push(act('render', `Pedir que ${foe.name} largue a arma`, 'Conversa', 'Acabar sem mais sangue', 'Quem fala não bate', 'A vez do capitão', `${cap} para a um passo de ${foe.name}. "Já deu. Larga isso."`, with_('combat_talk', { talk: 'render' })));
-    else if (!fight.openedGuard) out.push(act('provocar', `Provocar ${foe.name} até a raiva atrapalhar`, 'Conversa', 'Abrir a guarda e tirar o bando da mira', 'O golpe vem com mais força', 'A vez do capitão', `${cap} ri alto, para o cais inteiro ouvir.`, with_('combat_talk', { talk: 'provocar' })));
-    if (!bribe && !c.boss && c.canPay) out.push(act('negociar', `Oferecer dinheiro para ${foe.name} parar`, 'Conversa', 'Sair sem cair', 'Pode ouvir um não e um soco', formatBerries(c.price), `${cap} levanta uma mão e, com a outra, mostra a bolsa.`, with_('combat_talk', { talk: 'negociar' })));
-    return out;
+    // Só vira escolha a conversa que o capitão vê que pode dar certo; a frase escrita tenta qualquer uma.
+    if (c.works.render) out.push(act('render', `Pedir que ${foe.name} largue a arma`, 'Conversa', 'Acabar sem mais sangue', 'Quem fala não bate', 'A vez do capitão', `${cap} para a um passo de ${foe.name}. "Já deu. Larga isso."`, with_('combat_talk', { talk: 'render' })));
+    else if (c.works.provocar && !fight.openedGuard) out.push(act('provocar', `Provocar ${foe.name} até a raiva atrapalhar`, 'Conversa', 'Abrir a guarda e tirar o bando da mira', 'O golpe vem com mais força', 'A vez do capitão', c.ground === 'porto' ? `${cap} ri alto, para o cais inteiro ouvir.` : `${cap} ri alto, sem pressa nenhuma.`, with_('combat_talk', { talk: 'provocar' })));
+    if (!bribe && !c.boss && c.canPay && c.works.negociar) out.push(act('negociar', `Oferecer dinheiro para ${foe.name} parar`, 'Conversa', 'Sair sem cair', 'Fica fama de quem paga para sair', formatBerries(c.price), `${cap} levanta uma mão e, com a outra, mostra a bolsa.`, with_('combat_talk', { talk: 'negociar' })));
+    return out.map(o => Object.assign(o, { fold: true }));
   }
 
-  /** No meio da briga só existe a briga: bater, usar o que se tem, falar, mandar no bando, comprar a saída ou recuar. */
+  /** O que o capitão ganha ao se defender agora, dito antes: a guarda aguenta, está para quebrar ou não sobe. */
+  function guardRisk(c, foeName) {
+    if (c.captainOpen) return 'A guarda está aberta e só segura metade';
+    if (c.guard <= COMBAT_ROUND.guard.onCaptain.golpe) return 'Mais um golpe quebra a guarda';
+    return c.sight.next === 'forte' ? `${foeName} vem forte, e a guarda sente` : 'Defender sempre quebra a guarda';
+  }
+
+  /** No meio da briga só existe a briga: bater, defender, cumprir o que se veio fazer, usar o que se tem, falar, comprar a saída ou recuar. */
   function buildFightOptions(fight, ctx) {
     const { cap, sceneNumber, bribe } = ctx;
     const foe = { id: fight.defenderId, name: fight.enemy };
+    const c = window.UVP_COMBAT_RESOLVER.roundChoices(foe.id);
     const power = buildPowerFightOptions(foe, 'luta', ctx);
-    const say = (list, always) => freshLine(list, sceneNumber, { always, rest: 3 });
+    const say = (list, always) => { const fits = list.filter(x => groundFits(x, c.ground)); return freshLine(fits.length ? fits : list, sceneNumber, { always, rest: 3 }); };
     const act = (key, label, rumo, prioridade, risco, preco, outcome, engineAction) => ({ id: `opt-${sceneNumber}-luta-${key}`, label, rumo, prioridade, risco, preco, outcome, engineAction });
+    const to = (type, extra) => Object.assign({ type, defenderId: foe.id, defenderName: foe.name }, extra);
+    const answer = c.captainOpen ? 'A guarda do capitão está aberta, e a resposta entra inteira' : c.sight.next ? `${foe.name} ${FOE_TURN_TEXT[c.sight.next]}` : `${foe.name} vai responder`;
     const out = [act('golpe',
       say(fight.round
         ? [`Partir para cima de ${foe.name} de novo`, `Encurtar a distância e bater em ${foe.name}`, `Esperar o erro de ${foe.name} e bater no erro`, `Bater em ${foe.name} onde já dói`]
         : [`Bater primeiro em ${foe.name}`, `Deixar ${foe.name} vir e responder no soco`, `Encurtar a distância e bater em ${foe.name}`], true),
-      'Combate Real', 'Acabar com isso', power.steelTouches ? `${foe.name} vai responder` : STEEL_FAILS, 'Fôlego e sangue',
+      'Combate Real', 'Acabar com isso', power.steelTouches ? answer : STEEL_FAILS, c.canHeavy ? 'Fôlego e sangue' : 'O pouco fôlego que sobra',
       say([`${cap} não dá tempo para ${foe.name} se arrumar.`, `${cap} entra por baixo da guarda.`, `${cap} finge que vai por um lado e vai pelo outro.`, `${cap} firma o pé e solta o braço.`], true),
-      { type: 'combat', defenderId: foe.id, defenderName: foe.name, techniqueId: 'TEC-001' }), ...power.options];
-    out.push(...buildRoundOptions(foe, fight, ctx, act));
+      to('combat', { techniqueId: 'TEC-001' })), ...power.options];
+    if (c.canHeavy && power.steelTouches) out.push(act('forte', `Soltar um golpe forte em ${foe.name}`, 'Combate Real', 'Quebrar guarda e osso', 'Sai mais devagar que o comum', 'Muito fôlego',
+      say([`${cap} puxa o braço até onde ele vai e um pouco mais.`, `${cap} põe o peso do corpo inteiro no golpe.`, `${cap} respira fundo e bate para derrubar.`], true), to('combat', { techniqueId: 'TEC-001', heavy: true })));
+    if (c.canPursueGoal) out.push(act('objetivo', goalText(c.goal, 'act', foe.name), 'Objetivo', goalText(c.goal, 'title', foe.name), goalText(c.goal, 'risk', foe.name), 'A vez de bater',
+      { salvar: `${cap} vira as costas para ${foe.name} e vai atrás de ${c.goal.who && c.goal.who.name}.`, carga: `${cap} mete a mão na carga em vez de meter a mão em ${foe.name}.`, porta: `${cap} planta os pés e não sai dali.`, lider: `${cap} abre caminho no ombro, de olho só em ${foe.name}.` }[c.goal.id], to('combat_goal')));
+    out.push(act('defesa', 'Erguer a guarda e aguentar o golpe', 'Defesa', 'Recuperar fôlego', guardRisk(c, foe.name), 'A vez de bater',
+      say([`${cap} fecha os braços e espera.`, `${cap} deixa ${foe.name} vir, de guarda alta.`, `${cap} segura o ar e protege a cabeça.`], true), to('combat_guard')));
+    out.push(...buildRoundOptions(foe, fight, ctx, act, c));
     if (bribe) out.push(act('acordo', `Parar a briga e pagar para ${foe.name} ir embora`, 'Acordo', 'Acabar com isso hoje', 'Quem paga uma vez fica conhecido por pagar', `${Number(bribe.price).toLocaleString('pt-BR')} B$`, `${cap} baixa a guarda e põe um saco de moedas no chão, entre os dois.`, { type: 'arc_antagonist', way: 'acordo' }));
-    out.push(act('recuar', `Recuar e deixar ${foe.name} para outro dia`, 'Recuo', 'Sair de pé', fight.openedGuard ? 'Pouco: a guarda de lá está aberta' : 'Um golpe na saída', flightText(window.UVP_COMBAT_RESOLVER.roundChoices(foe.id).flight),
+    out.push(act('recuar', `Recuar e deixar ${foe.name} para outro dia`, 'Recuo', 'Sair de pé', fight.openedGuard ? 'Pouco: a guarda de lá está aberta' : 'Um golpe na saída', flightText(c.flight),
       say([`${cap} recua sem dar as costas, passo por passo.`, `${cap} derruba uma pilha de caixas no caminho e sai por trás dela.`, `${cap} escolhe a rua mais estreita e some nela.`], true),
-      { type: 'combat_retreat', defenderId: foe.id, defenderName: foe.name }));
+      to('combat_retreat')));
     return out;
   }
 
@@ -1403,7 +1446,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const activeInjuries = (liveCtx && liveCtx.injuries) || [];
     // A ferida de uma derrota dura dias, mas só os primeiros prendem ao descanso: depois a briga volta, com o corpo ruim.
     const oldAche = (state.injuries || []).some(i => i && i.cause === 'COMBAT_DEFEAT' && Number(state.worldDay) - Number(i.startedDay) >= COMBAT_FLOW.defeat.bedDays);
-    const bedridden = activeInjuries.length > (oldAche ? 1 : 0);
+    // Marca leve de luta dói, mas não prende ninguém à cama.
+    const marked = (state.injuries || []).some(i => i && i.cause === 'COMBAT_MARK');
+    const bedridden = activeInjuries.length > (oldAche ? 1 : 0) + (marked ? 1 : 0);
     const localRep = (liveCtx && liveCtx.reputation) ? liveCtx.reputation.local : 0;
 
     // Arcos 2 a 5: na crise e na fuga a cena inteira é aquilo; fora delas, o diretor só acrescenta convites.
@@ -1438,7 +1483,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     // Só entra frase que cabe no lugar: nada de taverna em alto-mar nem de convés para quem não tem navio.
     const place = { atSea: voyageActive, ship: hasOwnShip(state) };
     const hour = parseInt(state.sceneTimeHour, 10);
-    const fresh = (list, opts) => freshLine((list || []).filter(x => { const t = typeof x === 'string' ? x : x && x.text; return placeFits(t, place) && hourFits(t, hour); }), sceneNumber, opts);
+    const fresh = (list, opts) => freshLine((list || []).filter(x => { const t = typeof x === 'string' ? x : x && x.text; return placeFits(t, place) && hourFits(t, hour) && (!fight || groundFits(t, fight.ground)); }), sceneNumber, opts);
     // A virada da parte do dia aparece uma vez, na cena em que acontece.
     const partBefore = state.currentScene && state.currentScene.dayPart;
     const turnLine = !calm || !partBefore || partBefore === part.id ? '' : fresh(PART_TURN_LINES[part.id].map((text, i) => ({ key: `virada-${part.id}-${i}`, text })));
@@ -1461,7 +1506,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       openingText = [moved, pickOf(moment.images)].filter(Boolean).join(' ');
     } else if (fight) {
       // A troca de golpes abre a cena; no meio dela, só uma imagem de briga. Antes do primeiro golpe, nenhuma.
-      openingText = [moved, fightOn && fight.round ? fresh(BEAT_IMAGES.combate) : ''].filter(Boolean).join(' ');
+      const sky = (fight.skies || []).flatMap(k => SKY_IMAGES[k] || []);
+      openingText = [moved, fightOn && fight.round ? (sceneNumber % 2 ? fresh(sky) : '') || fresh(GROUND_IMAGES[fight.ground] || BEAT_IMAGES.combate) : ''].filter(Boolean).join(' ');
     } else {
       const image = fresh(BEAT_IMAGES[directorBeat] || BEAT_IMAGES.exploracao);
       // Mar virando manda na abertura; senão o clima da cena e a imagem do momento.
@@ -1484,6 +1530,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         text: `"${capSpeech}"`
       }
     ];
+
+    // A última rodada fecha com a cena de como tudo acabou e do que ficou. A IA não troca este parágrafo.
+    if (fight && !fightOn && fight.closing) paragraphs.push({ speaker: 'Narrador', emotion: 'Cena final', text: fight.closing });
 
     if (sideCrew && calm) {
       // Falas por função (classe), nunca por nome fixo: qualquer tripulante que a narração trouxer serve.
@@ -1589,7 +1638,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     };
     if (cultAfter) cultSay('O que ficou', 'cultura-fim|' + cultAfter.key, cultAfter.text);
     if (cultMark) cultSay('O assunto da ilha', 'cultura-marco|' + cultMark.key, cultMark.sign);
-    if (cultEvent) cultSay(cultEvent.scope === 'festa' ? 'Festa no porto' : 'No porto', 'cultura-evento|' + cultEvent.id + '|' + worldDay, cultEvent.sign);
+    if (cultEvent) cultSay(cultEvent.scope === 'festa' ? 'Festa no porto' : 'No porto', 'cultura-evento|' + cultEvent.id, cultEvent.sign);
 
     const pactHere = people && window.UVP_POWER_ENGINE ? window.UVP_POWER_ENGINE.pactOffer(sceneNumber) : null;
     if (pactHere) paragraphs.push({ speaker: 'Narrador', emotion: 'Uma oferta', text: pactHere.offer });
@@ -1628,14 +1677,16 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       });
     } else if (fightNpc && (directorBeat === 'combate' || !bedridden)) {
       const power = buildPowerFightOptions(fightNpc, 'a', { cap, sceneNumber });
+      const set = window.UVP_COMBAT_RESOLVER.battleSetting(fightNpc.id);
+      const goalLine = set.goal ? goalText(set.goal, 'title', fightNpc.name) : '';
       options.push({
         id: `opt-${sceneNumber}-a`,
-        label: `Encarar ${fightNpc.name} em confronto direto nas docas de ${loc}`,
+        label: `Encarar ${fightNpc.name} ${{ porto: `em confronto direto nas docas de ${loc}`, conves: 'no convés do próprio navio', mata: 'na trilha da mata, longe do cais', ruina: `nas ruínas de ${loc}` }[set.ground]}`,
         rumo: 'Combate Real',
-        prioridade: `Confronto com ${fightNpc.name}`,
-        risco: power.steelTouches ? 'Fadiga física, dano real e escalada de reputação local' : STEEL_FAILS,
+        prioridade: goalLine || `Confronto com ${fightNpc.name}`,
+        risco: goalLine ? `${goalLine}: a luta não é só bater` : power.steelTouches ? 'Fadiga física, dano real e escalada de reputação local' : STEEL_FAILS,
         preco: 'Desgaste corporal e atenção da guarnição',
-        outcome: `${cap} avança contra ${fightNpc.name} sem recuar, e o cais inteiro para pra olhar.`,
+        outcome: set.ground === 'porto' ? `${cap} avança contra ${fightNpc.name} sem recuar, e o cais inteiro para pra olhar.` : `${cap} acha ${fightNpc.name} ${BATTLE_GROUNDS[set.ground].at} e avança sem recuar.`,
         suppliesDelta: -1,
         engineAction: { type: 'combat', defenderId: fightNpc.id, defenderName: fightNpc.name, techniqueId: 'TEC-001' }
       });
@@ -2079,10 +2130,21 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
   /** O que se pode tentar numa briga sem ser golpe, conversa nem fuga. O corpo decide, na ordem conferida. */
   const FIGHT_TRIES = [
-    ['esquiva', /\b(esquiv|desvi|bloque|aparo|aparar|defend|me protej|me proteg|me abaix|me escond|levant\w* a guarda|fech\w* a guarda)\w*/],
+    ['esquiva', /\b(esquiv|desvi|me abaix|me escond)\w*/],
     ['engano', /\b(fin[gj]|engan|distrai|distra|blef|finta|truque|disfarc)\w*/],
     ['ambiente', /\b(areia|terra|barril|barris|caixas?|caixote|cordas?|redes?|lampiao|lampioes|lanternas?|mesas?|bancos?|cadeiras?|garrafas?|pedras?|oleo|baldes?|cortinas?|escadas?|telhado|mastro|varal|carroca|joga|jogo|jogar|arremess\w*|atir[ao]r? (?:um|uma|o|a)|empurr\w*|rasteira|tropec\w*|pul[ao]r?|salt[ao]r?|escal\w*)\b/]
   ];
+  /** Defesa parada, golpe com tudo e leitura do inimigo, na frase do capitão. */
+  const GUARD_WORDS = /\b(bloque\w*|apar(?:o|ar|ando)|defend\w*|defes\w*|me protej\w*|me proteg\w*|(?:levant|ergu|erg|fech|sub)\w* a guarda|guarda alta|aguent\w* o golpe)\b/;
+  const HEAVY_WORDS = /\b(golpe forte|golpe pesado|soco forte|com tudo|toda (?:a )?(?:minha )?forca|bem forte|com forca)\b/;
+  const WATCH_WORDS = /\b(observ\w*|estud\w*|analis\w*|repar\w*|ponto fraco|prest\w* atencao|(?:leio|ler) (?:o|os|a) (?:golpe|movimento|jeito|luta)\w*)\b/;
+  /** Como a frase cita o objetivo da luta. */
+  const GOAL_WORDS = {
+    salvar: /\b(salv|resgat|socorr)\w*|\b(?:tir|pux|lev|busc|alcanc)\w* .*\b(?:daqui|dali|pra fora|para fora|da briga)\b/,
+    carga: /\b(carga|mercadoria|encomenda)\b/,
+    porta: /\b(porta|passagem)\b|\bsegur\w* (?:a|o) (?:saida|rua|caminho|cais)\b/,
+    lider: /\b(?:abr\w*|limp\w*) caminho\b|\b(capangas?|comparsas?|gente del[ea]|homens del[ea])\b/
+  };
   const ORDER_WORDS = [
     ['recuar', /\b(recu|afast|volt|sai|fuj|fug|corr|escond)\w*/],
     ['proteger', /\b(proteg|protej|cobr|cubr|defend|escud|segur|fech)\w*/],
@@ -2117,20 +2179,28 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       return does('combat_talk', { talk: 'negociar' });
     }
     if (/\b(provoc|xing|insult|zomb|deboch|ofend|irrit|desafi|cacoo|cacoar)\w*/.test(said)) return does('combat_talk', { talk: 'provocar' });
+    const goalNamed = c.goal && c.goal.who && wordsOf(c.goal.who.name).some(w => words.includes(w));
+    if (c.canPursueGoal && (goalNamed || GOAL_WORDS[c.goal.id].test(said))) return viaOption(options.find(o => typeOf(o) === 'combat_goal') || { outcome: `${cap} tenta: "${quote}".`, engineAction: Object.assign({ type: 'combat_goal' }, foe) });
+    if (WATCH_WORDS.test(said)) return does('combat_watch');
     const item = c.items.map(i => ({ i, hits: optionHits({ label: i.name }, words) })).sort((a, b) => b.hits - a.hits)[0];
     const wantsItem = /\b(item|pocao|remedio|tonico|curativo|bandagem|frasco|bebo|beber)\b/.test(said);
     if (wantsItem || (item && item.hits && /\b(us|tom|com|beb|abr)\w*/.test(said))) return item ? does('combat_item', { instId: item.i.instId }) : { ok: false, ask: 'O baú não tem nada que sirva no meio de uma briga.' };
 
-    const attempt = FIGHT_TRIES.find(i => i[1].test(said));
+    // A coisa citada vale pelo que ela é neste lugar; o que não existe aqui vira uma tentativa comum.
+    const prop = c.props.find(x => x.re.test(said));
+    const attempt = prop ? ['ambiente'] : FIGHT_TRIES.find(i => i[1].test(said));
     const leaves = givesUp || /\b(recu|fug|fuj|escap|retir)\w*/.test(said) || (!attempt && !attack && /\b(corr|sair|saio)\w*/.test(said));
     if (leaves) return viaOption(options.find(o => typeOf(o) === 'combat_retreat'));
-    const named = best(options.filter(o => typeOf(o) !== 'combat_retreat'));
+    if (!attempt && GUARD_WORDS.test(said)) return does('combat_guard');
+    const heavy = HEAVY_WORDS.test(said) && options.find(o => o.engineAction && o.engineAction.heavy);
+    if (heavy && !attempt) return viaOption(heavy);
+    const named = best(options.filter(o => typeOf(o) !== 'combat_retreat' && !(o.engineAction && o.engineAction.heavy)));
     const power = options.find(o => o.engineAction && o.engineAction.powerTechniqueId);
     if (power && /\b(poder|tecnica|haki|fruta|jutsu)\b/.test(said)) return viaOption(power);
     const nameWords = wordsOf(fight.enemy);
     if (named && optionHits(named.o, words.filter(w => !nameWords.includes(w))) >= 2) return viaOption(named.o);
-    if (attempt) return does('combat_try', { tryKind: attempt[0], strike: attack && attempt[0] !== 'esquiva' });
-    if (attack) return viaOption(options.find(o => typeOf(o) === 'combat' && !o.engineAction.powerTechniqueId) || options[0]);
+    if (attempt) return does('combat_try', Object.assign({ tryKind: attempt[0], strike: attack && attempt[0] !== 'esquiva' }, prop ? { prop: prop.id } : null));
+    if (attack) return viaOption(options.find(o => typeOf(o) === 'combat' && !o.engineAction.powerTechniqueId && !o.engineAction.heavy) || options[0]);
     return act(`${cap} tenta outra coisa no meio da briga: "${quote}". ${fight.enemy} não espera.`, Object.assign({ type: 'combat_stall' }, foe));
   }
 
@@ -2350,10 +2420,19 @@ const CREW_TELL_ORDER = Object.freeze(['fugir', 'cobrir', 'tratar', 'golpe', 'an
 /** Item, tentativa ou conversa do capitão, em prosa sem número ('' quando ele só bateu, saiu ou perdeu a vez). */
 function captainActProse(res, foe, cap, say) {
   if (res.item) return say([`O gosto é ruim, e o efeito chega antes de ${foe}.`, `${cap} engole de uma vez e joga o vidro longe.`], { key: 'luta-item|' });
+  if (res.act === 'guarda') {
+    return res.broke.captain ? '' : say([`${cap} fecha a guarda e deixa o corpo descansar atrás dela.`, `De guarda alta, ${cap} respira pelo nariz e conta até o próximo golpe.`, `${cap} não bate: segura, e recupera o ar.`, `${cap} encolhe o corpo atrás dos braços e deixa o fôlego voltar.`, `Um passo curto para trás, os cotovelos juntos, e ${cap} espera.`], { key: 'luta-guarda|' });
+  }
+  if (res.act === 'observar') {
+    const known = res.sight.weak ? say([`${cap} repara: ${foe} ${res.sight.weak}.`, `Agora dá para ver. ${foe} ${res.sight.weak}.`], { key: 'luta-fraqueza|' })
+      : say([`${cap} pega o jeito: ${foe} ${res.sight.style}.`, `Tem um ritmo ali. ${foe} ${res.sight.style}.`, `Depois de um tempo, ${cap} já adivinha: ${foe} ${res.sight.style}.`], { key: 'luta-ritmo|' });
+    return res.sight.style ? known : say([`${cap} olha com calma, mas quase nada se deixa ver.`, `Mal dá para ver a mão de ${foe}. ${cap} aperta os olhos e espera mais um pouco.`], { key: 'luta-olha|' });
+  }
   if (res.attempt) {
-    const { kind, ok } = res.attempt;
+    const { kind, ok, prop } = res.attempt;
+    if (prop && ok) return BATTLE_GROUNDS[res.ground].props.find(x => x.id === prop).tell.replace(/\{foe\}/g, foe);
     const lines = {
-      ambiente: { sim: [`Dá certo: ${foe} perde o rumo por um instante.`, `${foe} contava com um inimigo, não com o lugar inteiro.`], nao: [`Não dá certo. ${foe} já viu esse truque em outro porto.`, `Passa longe, e ${foe} nem pisca.`] },
+      ambiente: { sim: [`Dá certo: ${foe} perde o rumo por um instante.`, `${foe} contava com um inimigo, não com o lugar inteiro.`], nao: [`Não dá certo. ${foe} já viu esse truque em outro lugar.`, `Passa longe, e ${foe} nem pisca.`] },
       engano: { sim: [`${foe} acredita, e olha para onde não devia.`, `${foe} fecha o lado errado.`], nao: [`${foe} não compra.`, `${foe} espera a mentira acabar e vem assim mesmo.`] },
       esquiva: { sim: [`${cap} lê o ombro de ${foe} e já está em outro lugar.`, `A maior parte do golpe encontra o ar.`], nao: [`${cap} escolhe o lado errado.`, `A guarda sobe tarde.`] }
     }[kind][ok ? 'sim' : 'nao'];
@@ -2363,27 +2442,115 @@ function captainActProse(res, foe, cap, say) {
   const { kind, ok, order } = res.talk;
   if (kind === 'ordem') {
     const deaf = res.talk.deaf.map(id => state.crew.find(m => m.id === id).name);
-    const heard = { avancar: 'O bando avança junto.', proteger: 'O bando fecha em volta do capitão.', recuar: 'O bando sai do alcance, de costas para a parede e de olho na rua.' }[order];
+    const heard = { avancar: 'O bando avança junto.', proteger: 'O bando fecha em volta do capitão.', recuar: 'O bando sai do alcance e fica de olho.' }[order];
     return [ok ? heard : 'A ordem se perde no barulho.', deaf.length ? `${deaf[0]} ouviu e fez que não.` : ''].filter(Boolean).join(' ');
   }
   const lines = {
-    provocar: { sim: [`${foe} fica da cor de camarão e esquece que tem mais gente na rua.`, `A piada acerta onde nenhum soco tinha acertado. ${foe} vem cego.`], nao: [`${foe} já ouviu coisa pior da própria mãe.`, `Ninguém ri. ${foe} muito menos.`] },
+    provocar: { sim: [`${foe} fica da cor de camarão e esquece que tem mais gente na rua.`, `A piada acerta onde nenhum soco tinha acertado. ${foe} vem cego.`, `Alguém ri lá atrás. Foi o que faltava para ${foe} perder a cabeça.`, `${foe} abre a boca para responder, não acha a resposta e vem no lugar dela.`], nao: [`${foe} já ouviu coisa pior da própria mãe.`, `Ninguém ri. ${foe} muito menos.`] },
     render: { sim: [`${foe} olha a própria mão tremer, olha a saída, e larga a arma. O barulho dela no chão encerra o assunto.`, `Demora. Depois ${foe} abre os dedos, e a arma cai.`], nao: [`${foe} cospe no chão. É a resposta.`, `"Vem tomar", diz ${foe}, e firma o pé.`] },
     negociar: { sim: [`${foe} pesa a bolsa na mão, pesa a própria dor, e escolhe a bolsa.`, `${foe} conta as moedas duas vezes e vai embora sem olhar para trás.`], nao: [`${foe} olha a bolsa e balança a cabeça.`, `"Eu pego isso depois", diz ${foe}.`] }
   }[kind][ok ? 'sim' : 'nao'];
   return say(lines, { key: `luta-fala-${kind}-${ok ? 's' : 'n'}|` });
 }
 
+/** O que o capitão fez pelo objetivo da luta, e o que se perdeu dele. */
+function goalProse(res, foe, cap, say) {
+  const g = res.goal;
+  const bits = [];
+  const who = g && g.who ? g.who.name : '';
+  if (g && res.round === 1 && !res.ended) {
+    bits.push(...{
+      salvar: [say([`${who} ficou no meio dos dois e não acha por onde sair.`, `Encolhido entre os dois lados, ${who} não consegue sair dali sem ajuda.`], { key: 'alvo-salvar|' })],
+      carga: [say([`Atrás de ${foe}, a carga espera quem chegar primeiro.`, `${foe} briga de costas para a carga, e não é por acaso.`], { key: 'alvo-carga|' })],
+      porta: [],
+      lider: [say([`${foe} não veio sem companhia, e a companhia fica na frente.`, `Entre ${cap} e ${foe} tem gente demais, e toda ela olha para ${foe} antes de se mexer.`], { key: 'alvo-lider|' })]
+    }[g.id]);
+  }
+  if (res.goalStep && !res.ended) {
+    bits.push(say({
+      salvar: [`${cap} alcança ${who} e se põe na frente.`, `${cap} segura ${who} pelo braço. Falta o caminho de volta.`],
+      carga: [`${cap} já tem as mãos na carga. Falta sair com ela.`, `A carga é pesada, e ${cap} não larga.`],
+      porta: [`A passagem aguenta, e mais alguém do bando sai por ela.`, `Ninguém passa por ${cap}.`],
+      lider: [`A gente de ${foe} abre, e agora dá para ver ${foe} inteiro.`, `Um empurrão, um tropeço, e o caminho até ${foe} fica livre.`]
+    }[g.id], { key: 'alvo-passo-' + g.id + '|' }));
+  }
+  if (res.goalEnd && !res.goalEnd.won && !res.ended) {
+    bits.push(say(g.id === 'salvar' ? [`Tarde demais: ${who} leva a pancada que era de outra pessoa e sai dali se arrastando.`, `${who} não esperou ajuda. Tentou sair sozinho e pagou por isso.`] : [`Enquanto os dois brigavam, alguém levou a carga embora.`, `Quando ${cap} olha de novo, a carga não está mais lá.`], { key: 'alvo-perdido-' + g.id + '|' }));
+  }
+  return bits.filter(Boolean).join(' ');
+}
+
+/** O que o inimigo fez da vez dele quando não foi bater. */
+function foeTurnProse(res, foe, cap, say) {
+  if (res.foeTurn === 'chamar') return say([`${foe} enfia dois dedos na boca e assobia. De longe, alguém responde.`, `${foe} recua um passo e grita por ajuda.`], { key: 'inimigo-chama|' });
+  if (res.foeTurn === 'fugir') return say([`${foe} olha para ${cap}, olha para a saída, e escolhe a saída.`, `${foe} joga o que tem na mão no rosto de ${cap} e corre.`], { key: 'inimigo-foge|' });
+  if (res.foeTurn === 'render' && !res.talk) return say([`${foe} abre a mão antes de alguém pedir, e a arma cai.`, `"Chega", diz ${foe}, e se ajoelha devagar.`], { key: 'inimigo-rende|' });
+  if (res.foeTurn === 'aberto' && !res.ended) return say([`${foe} tenta responder e não encontra o próprio equilíbrio.`, `A vez de ${foe} passa em branco.`, `${foe} ainda está se arrumando quando a chance já foi.`, `${foe} ergue a mão para bater e precisa dela para não cair.`, `Por um momento, ${foe} só consegue ficar de pé.`], { key: 'inimigo-aberto|' });
+  return '';
+}
+
+/**
+ * A cena final: como a luta terminou e o que ficou, contado só com fatos do motor e sem número.
+ * @returns {string} '' enquanto a luta não acaba
+ */
+function closingScene(res, foe, cap, say) {
+  if (!res.ended) return '';
+  const near = BATTLE_GROUNDS[res.ground].near;
+  const who = res.goalEnd && res.goalEnd.who ? res.goalEnd.who.name : '';
+  const how = {
+    vitoria: res.finisher ? [`A briga acaba ${near}, com ${foe} no chão e ${res.finisher} ainda sem acreditar no próprio braço.`] : [`A briga acaba ${near}: ${foe} no chão, ${cap} de pé, e ninguém com pressa de falar.`, `Quando o barulho para, ${near}, quem está de pé é ${cap}.`],
+    rendicao: [`A arma de ${foe} fica onde caiu, ${near}. ${foe} vai embora sem ela.`, `Acaba sem último golpe. ${foe} sai de cabeça baixa, e ${cap} deixa sair.`],
+    acordo: [`Acaba em conta feita. ${foe} vai para um lado com a bolsa, ${cap} vai para o outro com os dentes.`, `Ninguém ganhou, e os dois sabem. ${foe} some primeiro, contando moeda.`],
+    fuga_inimigo: [`O passo de ${foe} some ao longe, e ${near} sobra só a respiração de ${cap}.`, `${foe} não volta para buscar o que deixou cair. ${cap} espera mais um pouco, por via das dúvidas.`],
+    objetivo: { salvar: [`${foe} ainda está de pé, e já não importa: ${who} está longe dali.`], carga: [`${foe} grita de longe. ${cap} não solta a carga nem para responder.`], porta: [`O último do bando passa. Só então ${cap} sai da frente, e ${foe} fica olhando uma passagem vazia.`], lider: [`${foe} dobra o joelho, e a gente dele larga tudo e se espalha. Ninguém queria brigar sem ter quem mandasse.`] }[res.goal && res.goal.id],
+    recuo: [`Atrás de ${cap}, os passos diminuem até sobrar só um par, e depois nenhum.`, `${cap} só para quando não escuta mais ${foe}.`],
+    derrota: [`${foe} venceu, e vai contar isso do jeito que quiser.`, `Ficou o gosto de ferro na boca, e o nome de ${foe}, que ${cap} não vai esquecer.`]
+  }[res.ended];
+  const goalWon = res.goalEnd && res.goalEnd.won && res.ended !== 'objetivo';
+  const goal = !res.goalEnd ? '' : res.goalEnd.id === 'salvar'
+    ? res.goalEnd.won ? say([`${who} volta só para apertar a mão de ${cap}, e não acha o que dizer.`, `${who} vai contar essa história por muito tempo, e vai contar direito.`], { key: 'fim-salvo|' }) : say([`${who} saiu machucado, e não olha para ${cap} quando passa.`], { key: 'fim-perdido|' })
+    : res.goalEnd.id === 'carga' && goalWon ? 'A carga agora é do bando.' : '';
+  const jailed = ((res.flight || res.fallen || {}).taken || {}).name;
+  const hurt = res.hurtCrew.find(n => n !== jailed);
+  const crew = hurt ? say([`${hurt} enrola um pano no corte e diz que não foi nada.`, `Alguém ajuda ${hurt} a sentar.`], { key: 'fim-bando|' }) : '';
+  const breath = res.breath < COMBAT_ROUND.breath.shortAt + 15;
+  const body = res.fallen ? '' : res.mark
+    ? say([`A dor chega depois da briga, como sempre: ${res.mark.label.toLowerCase()}, e isso vai junto para amanhã.`, `Agora que parou, o corpo avisa: ${res.mark.label.toLowerCase()}.`], { key: 'fim-marca|' })
+    : breath ? say([`O fôlego de ${cap} ainda não voltou, e vai demorar.`, `${cap} apoia as mãos nos joelhos e fica assim um tempo.`], { key: 'fim-folego|' }) : '';
+  const sky = { chuva: 'A chuva já lava o chão.', neblina: 'A neblina fecha de novo onde os dois estavam.', noite: 'O escuro volta a ser só escuro.', vento: 'O vento leva o que sobrou do barulho.', calor: 'O calor continua, como se nada fosse.', frio: 'O frio volta a doer, agora que ninguém se mexe.' }[res.skies[0]] || '';
+  return [say(how, { key: 'fim-' + res.ended + '|' }), goal, crew, body, sky].filter(Boolean).join(' ');
+}
+
+/**
+ * O que o placar mostra da luta além da vida: lugar, tempo, fôlego, guarda, objetivo, leitura do inimigo e ordem das vezes.
+ * @param {object} x resultado da rodada (exchange) ou o que o capitão vê antes dela (roundChoices): os campos têm o mesmo nome
+ * @param {string} foe nome do inimigo; @param {Array<object>} order as vezes da rodada que passou
+ */
+function fightView(x, foe, order) {
+  const g = x.goal && !x.goal.lost ? x.goal : null;
+  const put = (t) => t.replace(/\{who\}/g, g.who ? g.who.name : '').replace(/\{foe\}/g, foe);
+  return {
+    ground: x.ground, skies: x.skies.slice(), breath: Math.round(x.breath), guard: Math.max(0, Math.round(x.guard)), captainOpen: Boolean(x.captainOpen),
+    goal: g ? { id: g.id, title: put(BATTLE_GOALS[g.id].title), who: g.who ? g.who.name : '', step: Math.min(g.step, g.need), need: g.need, left: g.limit ? Math.max(0, g.limit - (Number(x.round) || 0)) : 0, lose: put(BATTLE_GOALS[g.id].lose), done: Boolean(g.done) } : null,
+    sight: Object.assign({}, x.sight), order
+  };
+}
+
 /**
  * Conta uma rodada de luta (UVP_COMBAT_RESOLVER.exchange) como uma cena só: capitão, bando e inimigo no mesmo
- * parágrafo, sem número. As notas levam os números, e combatState leva a luta para a tela e a próxima cena.
+ * parágrafo, sem número, na ordem em que agiram. As notas levam os números, e combatState leva a luta para a tela e a próxima cena.
  * Só lê o resultado.
  * @returns {{prose: string, notes: string[], combatState: object}}
  */
 function tellFight(res, ea, scene) {
   const cap = state.meta.captainName || 'O capitão';
   const foe = ea.defenderName || String(ea.defenderId);
-  const say = (list, opts) => window.UVP_NARRATIVE_ENGINE.freshLine(list.map((text, i) => ({ key: opts.key + i, text })), scene, { always: true, rest: 4 });
+  // Só entra frase que cabe onde a luta está: ninguém cai no cais no meio da mata.
+  const say = (list, opts) => {
+    const all = list.map((text, i) => ({ key: opts.key + i, text }));
+    const fits = all.filter(x => groundFits(x.text, res.ground));
+    return window.UVP_NARRATIVE_ENGINE.freshLine(fits.length ? fits : all, scene, { always: true });
+  };
   const r = res.result;
   const back = res.reply;
   const me = window.UVP_COMBAT_RESOLVER.getActorVitals('PLAYER');
@@ -2391,87 +2558,126 @@ function tellFight(res, ea, scene) {
   const retreat = res.act === 'fugir';
   const result = res.ended || 'luta';
   const won = result === 'vitoria';
-  const bits = [captainActProse(res, foe, cap, say)];
+  const capBits = [captainActProse(res, foe, cap, say)];
+  const foeBits = [];
+  const endBits = [];
   const notes = [];
   if (res.talk && res.talk.kind === 'negociar') notes.push(res.talk.ok ? `Trégua com ${foe}: -${res.talk.price.toLocaleString('pt-BR')} B$.` : `${foe} recusou ${res.talk.price.toLocaleString('pt-BR')} B$.`);
+  if (res.talk && res.talk.kind !== 'ordem') notes.push(`Conversa: força ${res.talk.force} de ${COMBAT_ROUND.needs} pedidos.`);
+  if (res.attempt) notes.push(`Tentativa: força ${res.attempt.force} de ${COMBAT_ROUND.needs} pedidos${res.attempt.damage ? `; ${res.attempt.damage} de impacto em ${foe}` : ''}.`);
   if (res.item) notes.push(`Item usado: +${res.item.restored} de ${{ hp: 'vida', stamina: 'fôlego' }[res.item.restores] || 'energia'}.`);
   if (r) {
     const dealt = Number(r.totalDamage) || 0;
     const sign = techniqueSignProse(ea.powerTechniqueId, scene);
-    if (sign) bits.push(sign);
+    if (sign) capBits.push(sign);
     notes.push(`Combate: ${dealt} de impacto em ${foe}; HP restante ${r.defenderHpAfter}/${r.defenderMaxHp}; fadiga ${r.playerFatigueAfter}%.`);
+    if (res.habit.mult < 1) notes.push(`${foe} já conhece esse golpe: rende ${Math.round(res.habit.mult * 100)}%.`);
     const power = powerFightProse(r, foe, scene).trim();
-    if (power) bits.push(power);
+    if (power) capBits.push(power);
+    if (res.outOfBreath) capBits.push(say([`${cap} quer bater com tudo, mas o ar não vem, e sai um golpe comum.`, `O braço de ${cap} sobe pesado e desce leve.`], { key: 'luta-sem-ar|' }));
     if (!r.defenderDefeated && !power) {
-      bits.push(dealt >= r.defenderMaxHp * 0.15
-        ? say([`O golpe entra, e ${foe} dá dois passos para trás.`, `A guarda de ${foe} cede um palmo, e é por ali que o golpe passa.`, `${foe} sente, e quem está em volta também.`, `O golpe pega em cheio, e ${foe} cospe um dente no chão.`], { key: 'luta-forte|' })
-        : say([`O golpe pega ${foe} de raspão.`, `${foe} apara com o antebraço e range os dentes.`, `Os dois se chocam, e ${foe} cede só meio passo.`, `Entra, mas fraco. ${foe} já viu coisa pior.`], { key: 'luta-fraco|' }));
+      capBits.push(res.broke.foe && res.heavy ? say([`O golpe vem com o corpo inteiro atrás e passa por dentro da guarda de ${foe}.`, `${foe} defende. Não adianta: a guarda se parte no meio.`], { key: 'luta-quebra|' })
+        : res.habit.mult < 1 ? say([`${foe} já conhece esse golpe e tira metade dele no caminho.`, `De novo o mesmo golpe, e dessa vez ${foe} estava esperando.`, `${foe} apara quase sem olhar. Já decorou.`], { key: 'luta-habito|' })
+          : dealt >= r.defenderMaxHp * 0.15
+            ? say([`O golpe entra, e ${foe} dá dois passos para trás.`, `A guarda de ${foe} cede um palmo, e é por ali que o golpe passa.`, `${foe} sente, e quem está em volta também.`, `O golpe pega em cheio, e ${foe} cospe um dente no chão.`], { key: 'luta-forte|' })
+            : say([`O golpe pega ${foe} de raspão.`, `${foe} apara com o antebraço e range os dentes.`, `Os dois se chocam, e ${foe} cede só meio passo.`, `Entra, mas fraco. ${foe} já viu coisa pior.`], { key: 'luta-fraco|' }));
     }
+    if (res.shortBreath && !res.outOfBreath) notes.push('Sem fôlego: o golpe perde força até descansar.');
   }
+  if (res.broke.foe) notes.push(`Guarda de ${foe} quebrada: o próximo golpe entra melhor.`);
+  const goal = goalProse(res, foe, cap, say);
+  if (goal) capBits.push(goal);
   // O bando: os dois atos que mais contam. Os outros ficam no cartão da tripulação.
   const seen = res.crew.filter(a => CREW_TELL_ORDER.includes(a.act)).sort((a, b) => CREW_TELL_ORDER.indexOf(a.act) - CREW_TELL_ORDER.indexOf(b.act)).slice(0, 2);
-  if (seen.length) bits.push(seen.length === 1 ? `${seen[0].who} ${seen[0].line}.` : `${seen[0].who} ${seen[0].line}. Ao mesmo tempo, ${seen[1].who} ${seen[1].line}.`);
+  const crewLine = (list) => !list.length ? '' : list.length === 1 ? `${list[0].who} ${list[0].line}.` : `${list[0].who} ${list[0].line}. Ao mesmo tempo, ${list[1].who} ${list[1].line}.`;
   const counted = res.crew.filter(a => a.damage || a.healed).map(a => `${a.who} ${a.damage ? 'bateu ' + a.damage : 'curou ' + a.healed}`);
   if (counted.length) notes.push(`Bando: ${counted.join(', ')}; HP de ${foe} ${other.hp}/${other.maxHp}.`);
   if (won) {
     const boss = state.enginesV6.arc1 && state.enginesV6.arc1.antagonist;
-    bits.push(res.finisher ? say([`O último golpe é de ${res.finisher}. ${foe} cai, e ninguém corre para ajudar.`, `Quem termina é ${res.finisher}. ${foe} vai ao chão ainda procurando de onde veio.`], { key: 'luta-bando-vence|' })
+    endBits.push(res.finisher ? say([`O último golpe é de ${res.finisher}. ${foe} cai, e ninguém corre para ajudar.`, `Quem termina é ${res.finisher}. ${foe} vai ao chão ainda procurando de onde veio.`], { key: 'luta-bando-vence|' })
       : ea.lethal
         ? say([`${foe} cai e não levanta mais. O cais fica quieto do jeito errado.`, `Acaba ali. Alguém tira o chapéu, e ninguém olha ${cap} nos olhos.`], { key: 'luta-morte|' })
         : say([`${foe} procura apoio no ar, não acha e cai. Dessa vez não levanta.`, `O último golpe resolve a conversa. ${foe} fica no chão, e o cais solta o ar que prendia.`, `${foe} cai de joelhos, depois de lado. ${cap} continua de pé, e isso basta.`], { key: 'luta-vitoria|' }));
-    if (boss && !ea.lethal && String(boss.npcId).toUpperCase() === String(ea.defenderId).toUpperCase()) bits.push(`Antes da noite, um bote leva ${foe} para longe. O cofre ficou.`);
+    if (boss && !ea.lethal && String(boss.npcId).toUpperCase() === String(ea.defenderId).toUpperCase()) endBits.push(`Antes da noite, um bote leva ${foe} para longe. O cofre ficou.`);
     notes.push(`Vitória sobre ${foe}${res.finisher ? ', pela mão de ' + res.finisher : ''}.`);
   }
   if (result === 'rendicao') notes.push(`${foe} se rendeu.`);
+  if (result === 'fuga_inimigo') notes.push(`${foe} fugiu da luta.`);
+  if (res.goalEnd) {
+    const done = { salvar: `${res.goalEnd.who ? res.goalEnd.who.name : ''} a salvo`, carga: `carga tomada${res.goalEnd.berries ? `, +${res.goalEnd.berries.toLocaleString('pt-BR')} B$` : ''}`, porta: 'o bando saiu', lider: 'a gente dele largou a luta' }[res.goalEnd.id];
+    const lost = { salvar: `${res.goalEnd.who ? res.goalEnd.who.name : ''} saiu com ferida`, carga: 'a carga se foi', porta: 'a passagem ficou para trás', lider: 'a gente dele continua de pé' }[res.goalEnd.id];
+    notes.push(`Objetivo ${res.goalEnd.won ? 'cumprido: ' + done : 'perdido: ' + lost}.`);
+  }
   if (res.loot && res.loot.name) notes.push(`${res.loot.returned ? 'De volta das mãos de' : 'Tomado de'} ${foe}: ${res.loot.name}.`);
+  const turned = foeTurnProse(res, foe, cap, say);
+  if (turned) foeBits.push(turned);
   if (back) {
     notes.push(`Revide de ${foe}: ${back.totalDamage} de impacto; vida de ${cap} ${res.fallen ? 0 : me.hp}/${me.maxHp}.`);
-    bits.push(retreat
+    foeBits.push(retreat
       ? say([`${foe} ainda acerta um golpe de despedida.`, `${cap} sai, mas leva um golpe nas costelas pelo caminho.`, `${foe} alcança uma vez antes de a rua ficar comprida demais.`], { key: 'luta-saida|' })
-      : say([`${foe} devolve na mesma moeda, e ${cap} sente gosto de ferro na boca.`, `A resposta de ${foe} vem rápida e acha as costelas de ${cap}.`, `${foe} gira o corpo e acerta o ombro de ${cap}.`, `Um chute de ${foe} tira o ar de ${cap}.`, `${foe} não espera a vez: o golpe já estava a caminho.`, `${cap} vê a mão de ${foe} chegar e não dá tempo de sair.`], { key: 'luta-revide|' }));
+      : res.broke.captain ? say([`${cap} defende mais um, e a guarda não aguenta: os braços abrem, e o peito fica à mostra.`, `De tanto apanhar no mesmo lugar, a guarda de ${cap} se desmancha.`], { key: 'luta-guarda-quebra|' })
+        : res.act === 'guarda' || (res.act === 'objetivo' && res.goal.id === 'porta') ? say([`O golpe de ${foe} morre quase todo na guarda.`, `${foe} bate, e o som é de quem bateu em porta fechada.`, `${foe} acha braço onde queria achar costela.`, `O golpe de ${foe} para no antebraço de ${cap} e não passa dali.`, `${cap} engole o golpe de ${foe} com os ombros e continua de pé.`], { key: 'luta-segura|' })
+          : res.foeTurn === 'forte' ? say([`${foe} junta força desde o calcanhar, e o golpe tira ${cap} do chão.`, `O golpe de ${foe} vem de longe e chega inteiro.`, `${foe} põe tudo num golpe só, e ${cap} sente até o dente.`], { key: 'luta-revide-forte|' })
+            : res.foeTurn === 'guarda' ? say([`${foe} fecha a guarda e só estica o braço para manter distância.`, `De guarda fechada, ${foe} devolve um golpe curto.`, `${foe} encolhe os ombros, cobre o rosto e cutuca de longe.`, `${foe} se fecha e gira devagar, sem dar o lado.`, `${foe} não arrisca: guarda alta, e um golpe só para constar.`], { key: 'luta-revide-guarda|' })
+              : say([`${foe} devolve na mesma moeda, e ${cap} sente gosto de ferro na boca.`, `A resposta de ${foe} vem rápida e acha as costelas de ${cap}.`, `${foe} gira o corpo e acerta o ombro de ${cap}.`, `Um chute de ${foe} tira o ar de ${cap}.`, `${foe} não espera a vez: o golpe já estava a caminho.`, `${cap} vê a mão de ${foe} chegar e não dá tempo de sair.`], { key: 'luta-revide|' }));
+    if (res.broke.captain) notes.push(`Guarda de ${cap} quebrada: na próxima rodada, o golpe entra inteiro.`);
   } else if (retreat) {
-    bits.push(`${foe} fica para trás, gritando alguma coisa que o vento não entrega.`);
+    foeBits.push(`${foe} fica para trás, gritando alguma coisa que ninguém para para ouvir.`);
   }
   if (res.wounded) {
     const w = res.wounded;
     notes.push(`${w.name}: ferida ${w.bad ? 'grave' : 'moderada'} (${w.part}), ${w.days} dias${w.bad ? '; fora desta luta' : ''}.`);
-    bits.push(w.bad
+    foeBits.push(w.bad
       ? say([`O golpe de ${foe} acha ${w.name}, que vai ao chão e fica.`, `${w.name} leva o que era para outra pessoa e não consegue mais ficar de pé.`], { key: 'bando-caido|' })
       : say([`${foe} muda de alvo no meio do caminho, e ${w.name} aperta o corte com a mão.`, `Sobra para ${w.name}, que range os dentes e continua ali.`], { key: 'bando-corte|' }));
   }
+  if (res.helpCame) {
+    endBits.push(say([`O reforço de ${foe} chega correndo, e agora são mais mãos do mesmo lado.`, `Quem ${foe} chamou acaba de chegar, e não veio olhar.`], { key: 'inimigo-reforco|' }));
+    notes.push(`Reforço de ${foe}: os golpes dele batem mais forte.`);
+  }
   if (res.flight) {
     const f = res.flight;
-    if (f.taken) { bits.push(`${f.taken.name} não levanta a tempo. Da esquina ainda dá para ver as algemas.`); notes.push(`Preso na fuga: ${f.taken.name}, levado para ${f.taken.place}. Dá para resgatar.`); }
-    if (f.berriesLost) { bits.push(say([`A bolsa arrebenta no caminho, e ${cap} não volta para catar as moedas.`, `${cap} joga um punhado de moedas para trás, e metade da rua se abaixa na frente de ${foe}.`], { key: 'fuga-bolsa|' })); notes.push(`Fuga: -${f.berriesLost.toLocaleString('pt-BR')} B$.`); }
-    if (f.gearLost) { bits.push(`${f.gearLost.name} fica no chão, do lado de ${foe}. ${cap} olha uma vez e continua correndo.`); notes.push(`${foe} ficou com: ${f.gearLost.name}. Volta para o baú se ${cap} vencer essa pessoa.`); }
-    if (f.fame) { bits.push(say([`Antes da noite, o porto já conta a história do jeito pior.`, `No mural, alguém corrige o preço de ${cap}. Para menos.`], { key: 'fuga-fama|' })); notes.push(`Cartaz de ${cap}: de ${f.fame.from.toLocaleString('pt-BR')} para ${f.fame.to.toLocaleString('pt-BR')} B$.`); }
+    if (f.taken) { endBits.push(say([`${f.taken.name} não levanta a tempo. Da esquina ainda dá para ver as algemas.`, `${f.taken.name} não levanta a tempo, e as algemas fecham antes de alguém voltar.`], { key: 'fuga-preso|' })); notes.push(`Preso na fuga: ${f.taken.name}, levado para ${f.taken.place}. Dá para resgatar.`); }
+    if (f.berriesLost) { endBits.push(say([`A bolsa arrebenta no caminho, e ${cap} não volta para catar as moedas.`, `${cap} joga um punhado de moedas para trás, e metade da rua se abaixa na frente de ${foe}.`], { key: 'fuga-bolsa|' })); notes.push(`Fuga: -${f.berriesLost.toLocaleString('pt-BR')} B$.`); }
+    if (f.gearLost) { endBits.push(`${f.gearLost.name} fica no chão, do lado de ${foe}. ${cap} olha uma vez e continua correndo.`); notes.push(`${foe} ficou com: ${f.gearLost.name}. Volta para o baú se ${cap} vencer essa pessoa.`); }
+    if (f.fame) { endBits.push(say([`Antes da noite, o porto já conta a história do jeito pior.`, `No mural, alguém corrige o preço de ${cap}. Para menos.`], { key: 'fuga-fama|' })); notes.push(`Cartaz de ${cap}: de ${f.fame.from.toLocaleString('pt-BR')} para ${f.fame.to.toLocaleString('pt-BR')} B$.`); }
   }
+  if (res.mark) notes.push(`Marca da luta: ${res.mark.label.toLowerCase()} (${res.mark.severity}), ${res.mark.days} dia(s).`);
   if (res.fallen) {
     const f = res.fallen;
     notes.push(`Derrota: ${f.berriesLost ? '-' + f.berriesLost.toLocaleString('pt-BR') + ' B$, ' : ''}${f.wound.label.toLowerCase()} por ${f.wound.days} dias, ${f.hours} horas desacordado; vida ${f.hpAfter}/${f.maxHp}.`);
     if (f.gearLost) notes.push(`${foe} levou: ${f.gearLost.name}. Volta para o baú se ${cap} vencer essa pessoa.`);
     if (f.taken) notes.push(`Preso: ${f.taken.name}, levado para ${f.taken.place}. Dá para resgatar.`);
     if (f.fame) notes.push(`Cartaz de ${cap}: de ${f.fame.from.toLocaleString('pt-BR')} para ${f.fame.to.toLocaleString('pt-BR')} B$.`);
-    bits.push(say([`As pernas de ${cap} param de obedecer, e a última coisa que dá para ver é ${foe} de pé.`, `O chão chega antes da mão. ${foe} olha de cima e vai embora sem pressa.`], { key: 'luta-queda|' }));
-    bits.push(`Horas depois, ${cap} abre um olho só, atrás de uma pilha de redes, com o corpo inteiro reclamando${f.berriesLost ? ' e a bolsa mais leve' : ''}.`);
-    bits.push(f.wound.part === 'braço'
+    endBits.push(say([`As pernas de ${cap} param de obedecer, e a última coisa que dá para ver é ${foe} de pé.`, `O chão chega antes da mão. ${foe} olha de cima e vai embora sem pressa.`], { key: 'luta-queda|' }));
+    endBits.push(`Horas depois, ${cap} abre um olho só, ${res.ground === 'porto' ? 'atrás de uma pilha de redes' : 'no mesmo lugar em que caiu'}, com o corpo inteiro reclamando${f.berriesLost ? ' e a bolsa mais leve' : ''}.`);
+    endBits.push(f.wound.part === 'braço'
       ? say([`O braço não obedece. Alguém arranja uma tala e um pano, e ${cap} aprende a fazer tudo com a outra mão.`, `${cap} tenta fechar a mão e não consegue. Isso não passa com uma noite de sono.`], { key: 'queda-braco|' })
       : say([`Respirar fundo dói. Rir dói mais. Quem enfaixa ${cap} avisa que isso leva tempo.`, `Uma costela saiu do lugar, e ${cap} descobre que até amarrar a bota virou serviço.`], { key: 'queda-costela|' }));
-    if (f.gearLost) bits.push(say([`No lugar de ${f.gearLost.name}, só ficou a marca da correia. ${foe} levou.`, `${cap} procura ${f.gearLost.name} no escuro e não acha. ${foe} saiu daqui com o que não era de lá.`], { key: 'queda-peca|' }));
-    if (f.taken) bits.push(say([`Falta gente na conta. ${f.taken.name} ficou para segurar a rua e saiu dela de algemas, a caminho de ${f.taken.place}.`, `Ninguém quer ser o primeiro a contar: levaram ${f.taken.name} para ${f.taken.place}.`], { key: 'queda-preso|' }));
-    if (f.fame) bits.push(say([`No mural do porto, alguém já riscou o preço de ${cap} e escreveu outro, menor.`, `O cais inteiro viu, e o nome de ${cap} pesa menos na boca dos outros.`], { key: 'queda-fama|' }));
+    if (f.gearLost) endBits.push(say([`No lugar de ${f.gearLost.name}, só ficou a marca da correia. ${foe} levou.`, `${cap} procura ${f.gearLost.name} no escuro e não acha. ${foe} saiu daqui com o que não era de lá.`], { key: 'queda-peca|' }));
+    if (f.taken) endBits.push(say([`Falta gente na conta. ${f.taken.name} ficou para segurar a rua e saiu dela de algemas, a caminho de ${f.taken.place}.`, `Ninguém quer ser o primeiro a contar: levaram ${f.taken.name} para ${f.taken.place}.`], { key: 'queda-preso|' }));
+    if (f.fame) endBits.push(say([`No mural do porto, alguém já riscou o preço de ${cap} e escreveu outro, menor.`, `O cais inteiro viu, e o nome de ${cap} pesa menos na boca dos outros.`, `A notícia da queda anda mais depressa que ${cap}, e o nome volta menor.`], { key: 'queda-fama|' }));
   } else if (result === 'luta' && me.hp < me.maxHp * 0.35) {
-    bits.push(say([`${cap} já respira pela boca e pisa torto.`, `O sangue entra no olho de ${cap}, e o cais fica meio vermelho.`, `As mãos de ${cap} tremem. ${foe} reparou.`], { key: 'luta-mal|' }));
+    endBits.push(say([`${cap} já respira pela boca e pisa torto.`, `O sangue entra no olho de ${cap}, e o cais fica meio vermelho.`, `As mãos de ${cap} tremem. ${foe} reparou.`], { key: 'luta-mal|' }));
   } else if (result === 'luta' && other.hp < other.maxHp * 0.35) {
-    bits.push(say([`${foe} está de pé por teimosia.`, `${foe} troca a mão da arma. A outra já não fecha.`, `${foe} olha para a saída, e todo mundo vê.`], { key: 'luta-quase|' }));
+    endBits.push(say([`${foe} está de pé por teimosia.`, `${foe} troca a mão da arma. A outra já não fecha.`, `${foe} olha para a saída, e todo mundo vê.`], { key: 'luta-quase|' }));
   }
+  // Quem é mais rápido aparece primeiro, como aconteceu.
+  const at = (kind) => res.order.findIndex(t => t.kind === kind);
+  const foeFirst = foeBits.length > 0 && !retreat && at('inimigo') < at('capitao');
+  if (foeFirst && back) foeBits.unshift(say([`${foe} é mais rápido.`, `${foe} chega antes.`, `Antes de ${cap} se mexer, ${foe} já se mexeu.`], { key: 'luta-antes|' }));
+  // Quem do bando agiu antes do inimigo aparece antes dele: ninguém cai e depois corre.
+  const beforeFoe = (a) => res.order.findIndex(t => t.kind === 'bando' && t.who === a.who) < at('inimigo');
+  const bits = foeFirst ? [crewLine(seen.filter(beforeFoe)), ...foeBits, ...capBits, crewLine(seen.filter(a => !beforeFoe(a))), ...endBits]
+    : won ? [...capBits, ...foeBits, crewLine(seen), ...endBits] : [...capBits, crewLine(seen), ...foeBits, ...endBits];
   const before = state.currentScene && state.currentScene.combatState;
   const same = Boolean(before && before.active && String(before.defenderId || '').toUpperCase() === String(ea.defenderId).toUpperCase());
   const newInjury = (back && back.newInjury) || (r && r.newInjury) || '';
+  const view = fightView(res, foe, res.order);
   return {
     prose: ' ' + bits.filter(Boolean).join(' '),
     notes,
-    combatState: {
+    combatState: Object.assign({
       active: result === 'luta',
       result,
       defenderId: ea.defenderId,
@@ -2481,11 +2687,12 @@ function tellFight(res, ea, scene) {
       dealt: res.foeLost, taken: back ? Number(back.totalDamage) || 0 : 0,
       openedGuard: res.opened,
       crew: res.crewState, crewActs: res.crew.map(a => crewRoundCard(a)),
+      closing: closingScene(res, foe, cap, say),
       position: won ? 'Alvo derrotado' : result === 'luta' ? 'Em engajamento direto' : 'Fora de alcance',
-      cover: 'Docas e barricadas',
+      cover: BATTLE_GROUNDS[res.ground].near,
       bodyCost: `Fadiga ${state.enginesV6.combat.playerFatigue}%${newInjury ? ' · Ferimento: ' + newInjury : ''}`,
       escapePrice: 'Um golpe na saída e algo para trás'
-    }
+    }, view)
   };
 }
 
@@ -2504,13 +2711,17 @@ function tellPursuit(arrival, scene) {
       ? say([`Um navio de vela branca fundeia sem salvas. ${foe}, ${role}, desce por último e anda direto até ${cap}.`, `Os sinos do porto param no meio. ${foe}, ${role}, deixa a tropa no cais e vem sem escolta.`], 'cartaz-marinha-forte|')
       : say([`Botas em passo certo na madeira do cais. ${foe}, ${role}, aponta para ${cap} e manda a patrulha fechar a rua.`, `${foe}, ${role}, lê o nome de ${cap} em voz alta, para o porto inteiro ouvir. Depois tira o casaco.`, `Um apito, depois outro, mais perto. ${foe}, ${role}, dobra a esquina com o cartaz de ${cap} na mão.`], 'cartaz-marinha|');
   const me = window.UVP_COMBAT_RESOLVER.getActorVitals('PLAYER');
+  const choices = window.UVP_COMBAT_RESOLVER.roundChoices(arrival.npc.id);
+  const door = choices.goal && choices.goal.id === 'porta'
+    ? ' ' + say([`Atrás de ${cap}, o bando procura a saída. Alguém precisa segurar a passagem.`, `A saída é estreita, e o bando ainda não passou. ${cap} fica na frente dela.`], 'cartaz-porta|') : '';
   return {
-    prose: ' ' + prose,
+    prose: ' ' + prose + door,
     note: `Atrás do cartaz de ${cap} (bando vale ${arrival.total.toLocaleString('pt-BR')} B$): ${foe}, ${role}, rank ${arrival.npc.rank}.`,
     combatState: {
       active: true, result: 'luta', defenderId: arrival.npc.id, enemy: foe, round: 0,
       foeHp: arrival.vitals.hp, foeMaxHp: arrival.vitals.maxHp, captainHp: me.hp, captainMaxHp: me.maxHp,
       dealt: 0, taken: 0, openedGuard: false,
+      ...fightView(choices, foe, []),
       position: 'Frente a frente', cover: 'Docas e barricadas',
       bodyCost: `Fadiga ${state.enginesV6.combat.playerFatigue}%`, escapePrice: 'Um golpe na saída'
     }
@@ -2604,7 +2815,7 @@ const ARCS_SCENE_ACTIONS = {
 };
 
 /** Tipo da ação de cena → o que o capitão faz na rodada (UVP_COMBAT_RESOLVER.exchange). */
-const ROUND_ACTS = Object.freeze({ combat: 'golpe', combat_retreat: 'fugir', combat_stall: 'parado', combat_talk: 'falar', combat_try: 'tentar', combat_item: 'item' });
+const ROUND_ACTS = Object.freeze({ combat: 'golpe', combat_retreat: 'fugir', combat_stall: 'parado', combat_talk: 'falar', combat_try: 'tentar', combat_guard: 'guarda', combat_watch: 'observar', combat_goal: 'objetivo', combat_item: 'item' });
 
 function advanceScene(label, outcome, meta = {}) {
   // Guarda contra clique em cena obsoleta (double-click / race de UI)
@@ -2909,7 +3120,7 @@ function advanceScene(label, outcome, meta = {}) {
         snap,
         fight: actionCombatState
       });
-      if (state.currentScene) state.currentScene.mechanicalNotes = mechNotes.slice(0, 8);
+      if (state.currentScene) state.currentScene.mechanicalNotes = mechNotes.slice(0, 12);
     } else {
       const paragraphs = [
         { speaker: 'Narrador', emotion: 'calma', text: `${state.meta.weather} sobre ${state.meta.location}. ${resolvedOutcome}` },
@@ -2929,7 +3140,7 @@ function advanceScene(label, outcome, meta = {}) {
         arcPoint: (state.arc && state.arc.activePoint) || 1,
         premise: resolvedOutcome,
         paragraphs,
-        mechanicalNotes: mechNotes.slice(0, 8),
+        mechanicalNotes: mechNotes.slice(0, 12),
         autonomousActions: crewActsForScene(nextScene),
         crewAction: crewActionLine(nextScene),
         options,

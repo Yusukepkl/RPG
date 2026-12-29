@@ -85,7 +85,7 @@ await t('LUT-03 a luta segue na cena seguinte, só com opções de luta, e a tel
   const r = run(sb, `(() => { const b = T.boss(); T.hit(b); const s = T.pick(state.currentScene.options[0]);
     return { round: s.combatState.round, types: s.options.map(o => o.engineAction && o.engineAction.type), title: s.title, name: b.name, n: s.paragraphs.length }; })()`);
   assert.equal(r.round, 2);
-  assert.ok(r.types.every(x => ['combat', 'combat_talk', 'combat_item', 'combat_retreat', 'arc_antagonist'].includes(x)), r.types.join());
+  assert.ok(r.types.every(x => ['combat', 'combat_talk', 'combat_item', 'combat_retreat', 'combat_guard', 'combat_watch', 'combat_goal', 'combat_try', 'arc_antagonist'].includes(x)), r.types.join());
   assert.ok(r.types.includes('combat_retreat'));
   assert.ok(r.title.includes(r.name.slice(0, 8)), r.title);
   assert.ok(r.n <= 3, 'cena curta no meio da briga');

@@ -754,7 +754,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
 
 /** Tipo da ação de cena (engineAction.type) → regra em ACTION_RULES. */
 const SCENE_ACTION_RULES = Object.freeze({
-  combat: 'combat_turn', combat_retreat: 'combat_retreat', combat_stall: 'combat_turn', combat_talk: 'combat_turn', combat_try: 'combat_turn', combat_item: 'use_consumable', recruit: 'recruit_member', social: 'social_act', clue: 'collect_clue', rest_respiro: 'rest', tavern_round: 'social_act',
+  combat: 'combat_turn', combat_retreat: 'combat_retreat', combat_stall: 'combat_turn', combat_talk: 'combat_turn', combat_try: 'combat_turn', combat_guard: 'combat_turn', combat_watch: 'combat_turn', combat_goal: 'combat_turn', combat_item: 'use_consumable', recruit: 'recruit_member', social: 'social_act', clue: 'collect_clue', rest_respiro: 'rest', tavern_round: 'social_act',
   voyage_day: 'voyage_day', seek_companion: 'procedural_place', faction_step: 'faction_step',
   arc_rival_act: 'rival_act', arc_treasure: 'claim_treasure', arc_wait_tide: 'wait_tide', arc_depart: 'arc_depart',
   arc_voyage: 'arc_act', arc_contract: 'arc_act', arc_member_deed: 'arc_act', arc_prep: 'arc_act', arc_climax: 'arc_act',
@@ -2465,7 +2465,16 @@ const COMBAT_FLOW = Object.freeze({
  *   o que segura; healPct = vida que o médico devolve, healsPerFight vezes; cover/distract = quanto cortam do
  *   golpe no capitão.
  * foe: aimCrewPct = chance de o golpe ir para alguém do bando; coverHitPct = de pegar em quem protege.
- * talk: chance de cada conversa, antes dos fatos da luta. tryOut: ação livre. flee: o preço de fugir.
+ * needs: conversa e ação livre do capitão não têm sorteio (LOCK-04): a força da tentativa chega nesta marca ou não.
+ * talk: força de cada conversa, antes dos fatos da luta. tryOut: ação livre. flee: o preço de fugir.
+ * breath: fôlego do capitão e do inimigo. Golpe comum do capitão custa o de sempre (resolveTurn); o forte custa heavyExtra a mais.
+ *   Abaixo de shortAt o golpe perde força; abaixo de emptyAt não há golpe forte.
+ * guard: guarda de cada lado, de 0 a full. Quem defende leva blockMult do golpe e gasta a guarda; no zero ela quebra, e quem defendia
+ *   fica aberto na rodada seguinte (openMult).
+ * habit: quanto vale o mesmo golpe repetido (1ª vez, 2ª, 3ª...). Variar faz o inimigo esquecer.
+ * foeTurn: força de cada jeito de o inimigo usar a vez. speed: quem age primeiro (roundSpeed).
+ * nerve: moral do inimigo (foeNerve) e os pontos em que ele chama gente, foge ou larga a arma.
+ * watch: leitura que cada observação rende. marks: o que a luta deixa no corpo do capitão, pela parte da vida que ele perdeu nela.
  */
 const COMBAT_ROUND = Object.freeze({
   crew: Object.freeze({
@@ -2481,14 +2490,38 @@ const COMBAT_ROUND = Object.freeze({
   }),
   foe: Object.freeze({ aimCrewPct: 30, coverHitPct: 35 }),
   lowPct: 35,
+  needs: 50,
+  breath: Object.freeze({
+    heavyMult: 1.5, heavyExtra: 14, heavyFatigue: 6, shortAt: 20, shortMult: 0.8, emptyAt: 6, emptyMult: 0.6,
+    act: Object.freeze({ guarda: 18, observar: 10, falar: 6, parado: 10, item: 4, objetivo: -4, tentar: -6 }),
+    foe: Object.freeze({ golpe: -10, forte: -26, guarda: 16, chamar: 10, fugir: 0, render: 0 }), foePerRound: 3
+  }),
+  guard: Object.freeze({ full: 100, blockMult: 0.4, brokenMult: 0.8, openMult: 1.35, recover: 30, afterBreak: 60,
+    onCaptain: Object.freeze({ golpe: 34, forte: 60, guarda: 15 }), onFoe: Object.freeze({ golpe: 40, forte: 100, tecnica: 60, bando: 8 }), foeBlockMult: 0.6 }),
+  habit: Object.freeze({ mult: Object.freeze([1, 1, 0.95, 0.9, 0.85]), tryStep: -12 }),
+  foeTurn: Object.freeze({ golpe: 1, forte: 1.4, guarda: 0.5, maxMult: 2, helpedMult: 1.25, watchedMult: 0.85 }),
+  speed: Object.freeze({
+    byRank: Object.freeze({ E: 18, D: 34, C: 50, B: 58, A: 68, S: 75, SS: 84, SSS: 97 }),
+    act: Object.freeze({ golpe: 0, tecnica: -4, forte: -15, tentar: 10, item: 5, observar: 0, objetivo: 5, parado: 0, distrair: 25, tratar: 0, animar: 0, hesitar: -10, recuar: 0, fugir: 10, chamar: 0, render: 0 }),
+    front: 6, temperament: Object.freeze({ impulsivo: 8, prudente: -5 }), shortBreath: -8, first: 200
+  }),
+  nerve: Object.freeze({
+    bySide: Object.freeze({ marinha: 75, cacador: 60, civil: 45, outro: 60 }), perRank: 4, perHurt: -55, perMember: -2, captainLow: 15, helped: 20, perBreak: -10,
+    callBelow: 48, callHurt: 0.3, callRounds: 2, leaveBelow: 6, yieldHurt: 0.8
+  }),
+  watch: Object.freeze({ base: 1, sharp: 1, pattern: 1, weak: 3, weakMult: 1.15 }),
+  marks: Object.freeze([
+    Object.freeze({ fromPct: 60, severity: 'moderada', labels: Object.freeze({ perna: 'Perna machucada', 'braço': 'Braço dolorido', costelas: 'Costelas batidas' }) }),
+    Object.freeze({ fromPct: 25, severity: 'leve', labels: Object.freeze({ perna: 'Perna roxa', 'braço': 'Braço roxo', costelas: 'Roxo nas costelas' }) })
+  ]),
   talk: Object.freeze({
-    provocar: Object.freeze({ base: 55, perWit: 0.25, repeat: -15, min: 10, max: 85, replyMult: 1.15, opening: 1.25 }),
+    provocar: Object.freeze({ base: 60, perWit: 0.25, repeat: -15, min: 10, max: 85, replyMult: 1.15, opening: 1.25 }),
     render: Object.freeze({ base: -45, perHurt: 110, perRank: 8, perMember: 3, maxCrew: 12, marine: -20, repeat: -10, min: 0, max: 85, freshAbovePct: 60, freshMax: 5 }),
     negociar: Object.freeze({ bySide: Object.freeze({ cacador: 60, civil: 60, outro: 45, marinha: 8 }), perHurt: 25, repeat: -20, min: 3, max: 85,
       priceByRank: Object.freeze({ E: 800, D: 1500, C: 4000, B: 12000, A: 40000, S: 150000, SS: 500000, SSS: 2000000 }), hunterPosterPct: 2 })
   }),
   tryOut: Object.freeze({
-    base: 50, perAxis: 0.6, perFatigue: -0.15, repeat: -12, min: 10, max: 85, fatigue: 6, failMult: 1.1,
+    base: 50, perAxis: 0.6, perFatigue: -0.15, min: 10, max: 95, fatigue: 6, failMult: 1.1, propBonus: 20,
     kinds: Object.freeze({
       ambiente: Object.freeze({ axes: Object.freeze(['HT', 'EI']), opening: 1.35 }),
       engano: Object.freeze({ axes: Object.freeze(['EI', 'IP']), opening: 1.35 }),
@@ -2533,25 +2566,180 @@ function crewRoundChoice(f, roll) {
   return f.part === 'frente' || roll < 0.4 ? 'golpe' : 'distrair';
 }
 
-/** Chance (0 a 100) de uma conversa no meio da luta. foeHurt vai de 0 (inteiro) a 1 (no fim). Conta pura. */
-function talkChance(kind, f) {
+/** Força (0 a 100) de uma conversa no meio da luta; vale quando chega a COMBAT_ROUND.needs. foeHurt vai de 0 (inteiro) a 1. Conta pura. */
+function talkForce(kind, f) {
   const T = COMBAT_ROUND.talk[kind];
   if (!T) return 0;
   const again = T.repeat * f.said;
-  const n = kind === 'provocar' ? T.base + T.perWit * f.wit + again
+  const n = kind === 'provocar' ? T.base + T.perWit * f.wit + (f.place || 0) + again
     : kind === 'render' ? T.base + T.perHurt * f.foeHurt + T.perRank * f.rankOver + Math.min(T.maxCrew, T.perMember * f.standing) + (f.side === 'marinha' ? T.marine : 0) + again
       : (T.bySide[f.side] || T.bySide.outro) + T.perHurt * f.foeHurt + again;
   const max = kind === 'render' && (1 - f.foeHurt) * 100 > T.freshAbovePct ? T.freshMax : T.max;
   return Math.max(T.min, Math.min(max, Math.round(n)));
 }
 
-/** Chance (0 a 100) de uma ação livre dar certo: eixos do capitão contra os do inimigo, cansaço e repetição. */
-function tryChance(kind, mine, theirs, fatigue, tried) {
+/**
+ * Força (0 a 100) de uma ação livre; vale quando chega a COMBAT_ROUND.needs. Eixos do capitão contra os do inimigo,
+ * cansaço, repetição e o que o lugar, o tempo e a leitura do inimigo somam. Conta pura.
+ */
+function tryForce(kind, mine, theirs, fatigue, repeated, place) {
   const T = COMBAT_ROUND.tryOut;
   const axes = T.kinds[kind].axes;
   const gap = axes.reduce((s, k) => s + (Number(mine[k]) || 0) - (Number(theirs[k]) || 0), 0) / axes.length;
-  return Math.max(T.min, Math.min(T.max, Math.round(T.base + T.perAxis * gap + T.perFatigue * fatigue + T.repeat * tried)));
+  return Math.max(T.min, Math.min(T.max, Math.round(T.base + T.perAxis * gap + T.perFatigue * fatigue + COMBAT_ROUND.habit.tryStep * repeated + (place || 0))));
 }
+
+/** Quanto vale um golpe que o inimigo já viu `seen` vezes nesta luta. */
+function habitMult(seen) {
+  const list = COMBAT_ROUND.habit.mult;
+  return list[Math.min(list.length - 1, Math.max(0, Math.floor(Number(seen) || 0)))];
+}
+
+/** Força do golpe pelo fôlego que sobra (0 a 100). */
+function breathMult(breath) {
+  const B = COMBAT_ROUND.breath;
+  return breath < B.emptyAt ? B.emptyMult : breath < B.shortAt ? B.shortMult : 1;
+}
+
+/**
+ * Velocidade de alguém nesta rodada: quem tem mais age antes. Conta pura.
+ * @param {{base: number, act: string, legs?: number, breath?: number, extra?: number}} f legs = 1 inteiro, menos com ferida na perna
+ */
+function roundSpeed(f) {
+  const S = COMBAT_ROUND.speed;
+  return Math.max(1, Math.round(f.base * (f.legs === undefined ? 1 : f.legs) + (S.act[f.act] || 0) + (f.breath < COMBAT_ROUND.breath.shortAt ? S.shortBreath : 0) + (f.extra || 0)));
+}
+
+/**
+ * Moral do inimigo (0 a 100) com a luta como ela está. Conta pura.
+ * @param {{side: string, rankOver: number, hurt: number, crew: number, captainLow: boolean, helped: boolean, breaks: number}} f
+ *   rankOver = ranks do inimigo acima do capitão; breaks = vezes que a guarda dele quebrou
+ */
+function foeNerve(f) {
+  const N = COMBAT_ROUND.nerve;
+  const n = (N.bySide[f.side] || N.bySide.outro) + N.perRank * f.rankOver + N.perHurt * f.hurt + N.perMember * f.crew
+    + (f.captainLow ? N.captainLow : 0) + (f.helped ? N.helped : 0) + N.perBreak * f.breaks;
+  return Math.max(0, Math.min(100, Math.round(n)));
+}
+
+/** Jeitos de lutar: a ordem em que o inimigo usa golpe, golpe forte e guarda. Observar mostra o próximo. */
+const FOE_STYLES = Object.freeze({
+  insistente: Object.freeze({ label: 'bate, bate e solta o braço', turns: Object.freeze(['golpe', 'golpe', 'forte']) }),
+  paciente: Object.freeze({ label: 'bate, espera e volta pesado', turns: Object.freeze(['golpe', 'guarda', 'forte']) }),
+  cauteloso: Object.freeze({ label: 'guarda entre um golpe e outro', turns: Object.freeze(['golpe', 'guarda', 'golpe', 'forte']) })
+});
+
+/** O que o inimigo prepara, para quem já o leu. {foe} = inimigo. */
+const FOE_TURN_TEXT = Object.freeze({
+  golpe: 'vem com um golpe comum', forte: 'vem com um golpe forte', guarda: 'vai fechar a guarda', chamar: 'vai chamar reforço', fugir: 'procura a saída', render: 'está para largar a arma'
+});
+
+/** Pontos fracos que observar revela. Todo golpe rende mais; cada um ainda facilita uma coisa. */
+const FOE_WEAK_POINTS = Object.freeze({
+  perna: Object.freeze({ label: 'pisa torto de uma perna', gain: 'age mais tarde', speed: -12 }),
+  punho: Object.freeze({ label: 'segura a arma com a mão cansada', gain: 'bate mais fraco', hit: 0.85 }),
+  olho: Object.freeze({ label: 'enxerga mal de um lado', gain: 'cai fácil em engano', engano: 12 })
+});
+
+/**
+ * Lugares de luta. mods: ambiente, engano e esquiva somam na ação livre; voz soma na conversa e na ordem; mine e foe multiplicam o golpe de
+ * cada lado; crew multiplica o golpe do bando; flee multiplica o golpe da saída; breath soma no custo de cada golpe do capitão.
+ * at/near: o lugar dentro de uma frase. hint: o que muda, para o placar. bans: palavras que não cabem ali.
+ * props: coisas do lugar que se usam uma vez. effect 'abre' (abre a guarda), 'fere' (hurtPct da vida do inimigo) ou 'cobre' (o golpe quase não entra).
+ */
+const BATTLE_GROUNDS = Object.freeze({
+  porto: Object.freeze({
+    label: 'Porto', at: 'nas docas', near: 'entre as caixas do cais', hint: 'coisa solta para usar, e plateia para ouvir',
+    mods: Object.freeze({ ambiente: 5, voz: 5 }),
+    bans: /(^|[^\p{L}])(conv[ée]s|amurada|gurup[ée]s|retranca|cip[óo]s?|galhos?|folhas?|ru[íi]nas?|colunas?)(?![\p{L}])/iu,
+    props: Object.freeze([
+      Object.freeze({ id: 'caixas', label: 'Derrubar a pilha de caixas em cima de {foe}', re: /\b(caixas?|caixotes?|barril|barris|pilha)\b/, effect: 'fere', hurtPct: 8, tell: 'A pilha de caixas desce inteira, e {foe} some embaixo dela por um instante.' }),
+      Object.freeze({ id: 'rede', label: 'Jogar uma rede de pesca em {foe}', re: /\bredes?\b/, effect: 'abre', tell: 'A rede abre no ar e fecha em {foe}, com cheiro de peixe e tudo.' }),
+      Object.freeze({ id: 'carroca', label: 'Brigar por trás de uma carroça parada', re: /\bcarrocas?\b/, effect: 'cobre', tell: 'A carroça fica entre os dois, e {foe} acerta mais madeira do que gente.' })
+    ])
+  }),
+  conves: Object.freeze({
+    label: 'Convés', at: 'no convés', near: 'no convés que balança', hint: 'chão que balança: esquivar é pior, usar o lugar é melhor, e sair custa mais',
+    mods: Object.freeze({ esquiva: -6, ambiente: 8, flee: 1.25 }),
+    bans: /(^|[^\p{L}])(cais|docas?|ruas?|esquinas?|becos?|tavernas?|carro[çc]as?|cip[óo]s?|galhos?|ru[íi]nas?|colunas?|muros?|portas? da rua|janelas?|parede)(?![\p{L}])/iu,
+    props: Object.freeze([
+      Object.freeze({ id: 'retranca', label: 'Soltar a retranca na altura de {foe}', re: /\b(retranca|verga|mastro|vela)\b/, effect: 'fere', hurtPct: 8, tell: 'A retranca varre o convés e pega {foe} no meio do peito.' }),
+      Object.freeze({ id: 'cabo', label: 'Puxar o cabo debaixo dos pés de {foe}', re: /\b(cabos?|cordas?|amarras?)\b/, effect: 'abre', tell: 'O cabo estica, o pé de {foe} vai junto, e o resto dele fica para trás.' }),
+      Object.freeze({ id: 'bote', label: 'Brigar por trás do bote virado', re: /\bbotes?\b/, effect: 'cobre', tell: 'O bote virado leva a pior, e {foe} perde tempo dando a volta.' })
+    ])
+  }),
+  mata: Object.freeze({
+    label: 'Mata', at: 'na trilha da mata', near: 'entre as árvores', hint: 'tronco para se esconder: esquivar e sair é mais fácil, e o bando se atrapalha',
+    mods: Object.freeze({ esquiva: 10, engano: 4, crew: 0.8, flee: 0.6 }),
+    bans: /(^|[^\p{L}])(cais|docas?|ruas?|esquinas?|becos?|tavernas?|carro[çc]as?|caixas?|caixotes?|barr(?:il|is)|redes?|conv[ée]s|amurada|portos?|portas?|janelas?|corrim[ãa]o|lampi[ãa]o|banco|parede|muros?|ru[íi]nas?|colunas?)(?![\p{L}])/iu,
+    props: Object.freeze([
+      Object.freeze({ id: 'galho', label: 'Soltar um galho dobrado em {foe}', re: /\b(galhos?|tronco|arvores?)\b/, effect: 'fere', hurtPct: 8, tell: 'O galho dobra, solta e acha {foe} na altura do rosto.' }),
+      Object.freeze({ id: 'cipo', label: 'Esticar um cipó no caminho de {foe}', re: /\b(cipos?|raiz|raizes)\b/, effect: 'abre', tell: 'O cipó sobe do chão na hora certa, e {foe} descobre a mata com o queixo.' }),
+      Object.freeze({ id: 'moita', label: 'Sumir na moita e voltar por outro lado', re: /\b(moitas?|mato|folhas?|folhagem)\b/, effect: 'cobre', tell: 'As folhas fecham, e {foe} bate em verde.' })
+    ])
+  }),
+  ruina: Object.freeze({
+    label: 'Ruína', at: 'nas ruínas', near: 'entre as paredes caídas', hint: 'canto escuro para enganar, e chão ruim para esquivar',
+    mods: Object.freeze({ engano: 10, ambiente: 5, esquiva: -4 }),
+    bans: /(^|[^\p{L}])(cais|docas?|ruas?|esquinas?|becos?|tavernas?|carro[çc]as?|caixas?|caixotes?|barr(?:il|is)|redes?|conv[ée]s|amurada|portos?|portas?|janelas?|corrim[ãa]o|lampi[ãa]o|banco|cip[óo]s?|galhos?)(?![\p{L}])/iu,
+    props: Object.freeze([
+      Object.freeze({ id: 'coluna', label: 'Empurrar a coluna rachada em cima de {foe}', re: /\b(colunas?|parede|estatuas?|muro)\b/, effect: 'fere', hurtPct: 8, tell: 'A coluna pensa um pouco e cai, e {foe} não pensa rápido o bastante.' }),
+      Object.freeze({ id: 'laje', label: 'Atrair {foe} para a laje solta', re: /\b(lajes?|piso|buraco)\b/, effect: 'abre', tell: 'A laje cede um palmo, e o palmo basta para {foe} abrir os braços.' }),
+      Object.freeze({ id: 'arco', label: 'Brigar por trás do arco de pedra', re: /\b(arcos?|pedras?|entulho)\b/, effect: 'cobre', tell: 'A pedra velha aguenta mais um golpe, e {foe} sacode a mão.' })
+    ])
+  })
+});
+
+/** Tempo e hora na luta: os mesmos campos de BATTLE_GROUNDS.mods. slowWatch = observar rende menos. */
+const BATTLE_SKIES = Object.freeze({
+  chuva: Object.freeze({ label: 'Chuva', hint: 'chão liso: esquivar é pior, usar a lama é melhor', mods: Object.freeze({ esquiva: -8, ambiente: 8, mine: 0.95, foe: 0.95 }) }),
+  vento: Object.freeze({ label: 'Vento', hint: 'a voz não chega, e o bando se desencontra', mods: Object.freeze({ voz: -10, crew: 0.9 }) }),
+  neblina: Object.freeze({ label: 'Neblina', hint: 'enganar, esquivar e sair é mais fácil; observar demora', mods: Object.freeze({ esquiva: 8, engano: 10, crew: 0.85, flee: 0.6, slowWatch: true }) }),
+  frio: Object.freeze({ label: 'Frio', hint: 'cada golpe custa mais fôlego', mods: Object.freeze({ breath: 3 }) }),
+  calor: Object.freeze({ label: 'Calor', hint: 'cada golpe custa mais fôlego', mods: Object.freeze({ breath: 4 }) }),
+  noite: Object.freeze({ label: 'Noite', hint: 'enganar e sair é mais fácil; observar demora', mods: Object.freeze({ engano: 8, flee: 0.75, slowWatch: true }) })
+});
+/** Frente do tempo (WEATHER_KINDS) → o que ela põe na luta. */
+const SKIES_BY_WEATHER = Object.freeze({ chuva: ['chuva'], tempestade: ['chuva', 'vento'], ciclone: ['chuva', 'vento'], nevoeiro: ['neblina'], nevasca: ['frio', 'vento'], vento_proa: ['vento'], anomalia: ['vento'], cinzas: ['calor', 'neblina'] });
+
+/** O tempo e a hora que pesam na luta. Conta pura. @returns {string[]} chaves de BATTLE_SKIES */
+function battleSkies(weatherKind, phase) {
+  const dark = phase === 'noite' || phase === 'madrugada';
+  const hot = (weatherKind === 'ceu_aberto' && phase === 'tarde') || (weatherKind === 'calmaria' && !dark);
+  return (SKIES_BY_WEATHER[weatherKind] || []).concat(hot ? ['calor'] : [], dark ? ['noite'] : []);
+}
+
+/** Lugar, tempo e hora somados num só conjunto de pesos. Conta pura. */
+function battleMods(groundId, skies) {
+  const out = { ambiente: 0, engano: 0, esquiva: 0, voz: 0, breath: 0, mine: 1, foe: 1, crew: 1, flee: 1, slowWatch: false };
+  [BATTLE_GROUNDS[groundId] || BATTLE_GROUNDS.porto].concat((skies || []).map(id => BATTLE_SKIES[id])).filter(Boolean).forEach(({ mods }) => {
+    ['ambiente', 'engano', 'esquiva', 'voz', 'breath'].forEach(k => { out[k] += mods[k] || 0; });
+    ['mine', 'foe', 'crew', 'flee'].forEach(k => { out[k] *= mods[k] || 1; });
+    out.slowWatch = out.slowWatch || Boolean(mods.slowWatch);
+  });
+  return out;
+}
+
+/** A frase cabe neste lugar de luta? */
+function groundFits(text, groundId) {
+  const g = BATTLE_GROUNDS[groundId];
+  return !g || !g.bans.test(String(text || ''));
+}
+
+/**
+ * Lutas que se vencem fazendo outra coisa. weight: peso no sorteio do mundo, que decide na primeira vista se a luta tem objetivo
+ * (plain = luta comum). need: passos. limit: rodadas até o objetivo se perder (0 = não se perde). act: a escolha; {who} = quem precisa de ajuda.
+ * porta: segura quem defende; lider: aberto o caminho, o resto larga tudo quando o líder cai a leaderPct da vida.
+ */
+const BATTLE_GOALS = Object.freeze({
+  plain: 65,
+  salvar: Object.freeze({ weight: 12, need: 2, limit: 5, title: 'Tirar {who} do meio da briga', act: 'Alcançar {who} e abrir caminho para fora', risk: '{foe} aproveita quem está de mãos ocupadas', lose: 'demorar demais, e {who} se machuca' }),
+  carga: Object.freeze({ weight: 12, need: 2, limit: 6, title: 'Sair com a carga que {foe} guarda', act: 'Agarrar a carga e procurar a saída', risk: '{foe} aproveita quem está de mãos ocupadas', lose: 'demorar demais, e levam a carga embora', prizeByRank: Object.freeze({ E: 500, D: 900, C: 2000, B: 6000, A: 20000, S: 70000, SS: 200000, SSS: 700000 }) }),
+  porta: Object.freeze({ weight: 0, need: 3, limit: 0, title: 'Segurar a passagem até o bando sair', act: 'Plantar o pé e segurar a passagem', risk: 'Defender demais quebra a guarda', lose: '' }),
+  lider: Object.freeze({ weight: 11, need: 1, limit: 0, title: 'Derrubar {foe}, e o resto larga tudo', act: 'Abrir caminho entre a gente de {foe}', risk: 'É muita mão para pouco espaço', lose: '', wallMult: 0.6, leaderPct: 40 }),
+  /** Quem vem atrás do cartaz e encontra o capitão com o bando: peso de segurar a passagem. */
+  pursuitDoor: 35
+});
 
 /** O que se vê cada tripulante fazer na rodada. {foe} = inimigo, {cap} = capitão. */
 const CREW_ROUND_ACTS = Object.freeze({
@@ -4122,7 +4310,7 @@ const ARC1_RULES = Object.freeze({
   }),
   /** Horas que cada tipo de ação gasta no relógio (o dia vira à meia-noite pelo relógio único). */
   hoursByAction: Object.freeze({
-    default: 3, combat: 1, combat_retreat: 1, combat_stall: 1, combat_talk: 1, combat_try: 1, combat_item: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
+    default: 3, combat: 1, combat_retreat: 1, combat_stall: 1, combat_talk: 1, combat_try: 1, combat_guard: 1, combat_watch: 1, combat_goal: 1, combat_item: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
     rest_respiro: 8, tavern_round: 3, voyage_day: 24, arc_rival: 2, arc_antagonist: 4, arc_treasure: 2, arc_depart: 1, faction_step: 2,
     arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_hold: 1, arc_hide: 24, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
     train_power: 4, second_path: 4, seal_pact: 1, heal_power: 1, collect_material: 3, scout_place: 4,
