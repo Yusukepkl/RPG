@@ -3934,102 +3934,102 @@ Chapéu de Palha: Marco 15 (o arquipélago dos mangues). Depois dele, Kuma separ
 
 ## RUN-ILH-placidium-de-navori — Placidium de Navori
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Anciões das províncias e defensores locais discutem cada decreto no terraço aberto sobre a baía.
-**Economia:** Folhas finas de chá verde, papel de seda prensado, madeira esculpida e escolas de ofício.
-**Conflito atual:** Conselheiros racham entre manter a trégua de colheita ou armar barcas contra invasores.
-**História:** No centro verde da presença de Ionia na Grand Line, o santuário cívico reúne famílias de várias ilhas para selar acordos. As marcas da última invasão ainda aparecem em vigas trocadas às pressas, mas a praça continua cheia de estudantes.
-**Aparência:** Jardins escalonados pela encosta, pontes laqueadas de vermelho e telhados curvos abrindo sob sol limpo.
-**Fonte:** universe/ionia
+**Autoridade:** Anciões das vilas costeiras e guardas do pátio debatem cada acordo nas varandas abertas acima da enseada.
+**Economia:** Chá verde de folha miúda, papel fino prensado na água, marcenaria entalhada e oficinas onde se aprende ofício com calma.
+**Conflito atual:** As bancadas se dividem entre segurar a trégua da safra ou armar barcas de escolta contra quem ameaça o estreito.
+**História:** Ponto de encontro das famílias de Ionia na Grand Line, o terraço reúne delegações de várias ilhas para selar pactos de passagem. Vigas novas mostram remendos da última guerra, mas os estudantes seguem cruzando a praça todo dia.
+**Aparência:** Jardins em degraus pela encosta, pontes pintadas de vermelho vivo e beirais curvos se abrindo sob céu lavado.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-mosteiro-de-hirana — Mosteiro de Hirana
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Monges arquivistas guardam as salas superiores e revistam quem pede leitura dos rolos antigos.
-**Economia:** Cópias caligrafadas, tinturas de ervas calmantes e hospedagem modesta para viajantes feridos.
-**Conflito atual:** Espiões fingem voto de peregrino para furtar registros antigos escondidos atrás do altar de madeira.
-**História:** Afastado do barulho dos portos de Ionia na Grand Line, o mosteiro virou refúgio para gente cansada de tempestade e guerra. Seus monges falam pouco, servem sopa morna e nunca deixam estrangeiro dormir perto do arquivo.
-**Aparência:** Torre estreita de cedro escuro envolta em bambuzal fechado e sinos de barro balançando com a brisa.
-**Fonte:** universe/ionia
+**Autoridade:** Monges guardiões do arquivo trancam as salas altas e revistam até o forro da capa de quem pede para ler os cadernos velhos.
+**Economia:** Cópia feita a pincel, garrafada de erva calmante e cama dura para viajante que desce do barco com febre ou corte.
+**Conflito atual:** Espiões fingem voto de silêncio para copiar listas de rota guardadas atrás do altar de madeira.
+**História:** Longe da gritaria dos cais de Ionia na Grand Line, a casa virou abrigo de quem fugiu de tempestade e emboscada. Os monges falam pouco, servem caldo morno e nunca deixam forasteiro dormir perto do armário de papéis.
+**Aparência:** Torre fina de cedro escuro escondida no meio de um bambuzal denso, com sinos de barro batendo devagar no vento.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-templo-kinkou — Templo Kinkou
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** A tríade encarregada do equilíbrio decide rondas espirituais e repreende qualquer excesso de força.
-**Economia:** Varetas de incenso suave, ervas secas, talismãs de vedação e patrulha contra espíritos perturbados.
-**Conflito atual:** Discípulos mais jovens acham a cautela tradicional lenta demais diante de ameaças vindas de fora.
-**História:** Ponto de equilíbrio entre as matas e as águas de Ionia na Grand Line, o templo instrui guardiões a ouvir antes de sacar lâmina. As pedras do lago guardam sinais que mudam quando um espírito atravessa a divisa.
-**Aparência:** Pavilhões quietos apoiados em blocos cinzentos sobre um espelho d'água cheio de carpas lentas.
-**Fonte:** universe/ionia
+**Autoridade:** Três zeladores do equilíbrio distribuem as rondas pela mata e repreendem aprendiz que quer resolver tudo no grito ou no corte.
+**Economia:** Vareta de incenso leve, folha seca para defumação, selo pintado em papel e patrulha contra assombração inquieta.
+**Conflito atual:** Os alunos mais novos reclamam que a paciência dos velhos demora demais quando aparece ameaça rondando o canal.
+**História:** Erguido entre mata fechada e água mansa em Ionia na Grand Line, o templo ensina vigias a escutar a ilha antes de sacar ferro. As lajes da lagoa mostram marcas finas que mudam de cor quando algo de fora cruza a margem.
+**Aparência:** Pavilhões baixos apoiados em blocos cinzentos sobre um espelho d'água cheio de peixes laranjas lentos.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-fortaleza-da-ordem-das-sombras — Fortaleza da Ordem das Sombras
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: A-S · coleção: RUNETERRA_ILHAS`
-**Autoridade:** O Mestre da Ordem comanda acólitos disciplinados e cobra obediência imediata nos pátios fechados.
-**Economia:** Tinta mineral escura, treinamento de corte rápido e contratos rígidos de proteção costeira.
-**Conflito atual:** O atrito aberto contra a Ordem Kinkou se soma às patrulhas de Noxus rondando os canais próximos.
-**História:** Ergueu-se entre neblina fria quando guerreiros de Ionia romperam a moderação antiga para conter invasores na Grand Line. Ali o respeito se conquista em silêncio absoluto e cicatriz bem fechada.
-**Aparência:** Muros baixos de basalto negro cercados por bruma fina que abafa até o eco das botas no pátio.
-**Fonte:** universe/ionia
+**Autoridade:** O comandante do pátio impõe disciplina calada aos acólitos e cobra obediência seca antes mesmo do nascer do sol.
+**Economia:** Tinta preta de pedra moída, treino duro de lâmina curta e contrato fechado de guarda para comboios de costa.
+**Conflito atual:** A rixa aberta com a Ordem Kinkou se mistura ao medo de ver patrulhas de Noxus testando o calado dos estreitos vizinhos.
+**História:** Nasceu no meio da garoa fria quando guerreiros de Ionia romperam a moderação dos antigos templos para rebater ataques na Grand Line. Ali ninguém ganha respeito no discurso: só no silêncio firme e no corte limpo.
+**Aparência:** Muralha baixa de basalto preto tomada por névoa fina que abafa até o estalo das botas no cascalho.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-porto-de-wehle — Porto de Weh'le
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Um conselho de mercadores costeiros e pilotos de balsa organiza filas, taxas e socorro de maré.
-**Economia:** Fardos de seda clara, peixe defumado em vara, cerâmica azulada e travessias entre ilhotas próximas.
-**Conflito atual:** Moradores antigos resmungam contra soldados estrangeiros que alugam pousadas inteiras e elevam preços.
-**História:** Aberto como escoadouro calmo das colinas de Ionia na Grand Line, o porto vive de barganha mansa e barco pintado à mão. Quem chega de viagem longa costuma recuperar o fôlego entre o cheiro de gengibre e madeira molhada.
-**Aparência:** Enseada em meia-lua cheia de barcas coloridas, lanternas baixas avermelhadas e telhados agarrados ao morro.
-**Fonte:** universe/ionia
+**Autoridade:** Um conselho de mascates de praia e mestres de balsa acerta as filas de atracação, as taxas e o bote de socorro na virada do tempo.
+**Economia:** Fardo de seda clara, peixe defumado no espeto, tigela de barro azulado e travessia curta entre as ilhotas vizinhas.
+**Conflito atual:** Famílias antigas reclamam de soldados de fora que fecham hospedarias inteiras e dobram o preço da refeição.
+**História:** Escoadouro tranquilo das serras de Ionia na Grand Line, o cais prosperou à base de conversa mansa e barco pintado à mão. Quem desce de travessia bruta recupera o fôlego entre cheiro de gengibre fresco e corda molhada.
+**Aparência:** Enseada em meia-lua coalhada de canoas coloridas, lanternas baixas avermelhadas e telhados agarrados no morro.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-vila-de-wuju — Vila de Wuju
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Poucos sobreviventes e velhos mestres da lâmina decidem quem entra nos pátios de reconstrução.
-**Economia:** Afiação cuidadosa de espadas, chá colhido na encosta e conserto leve de bainhas e cabos.
-**Conflito atual:** A lembrança do ataque tóxico deixou feridas fundas e medo real de ver navios de guerra na barra.
-**História:** Outrora celebrada pela esgrima paciente de Ionia na Grand Line, a aldeia agora renasce devagar entre muros lascados. Cada pedra erguida de novo lembra tanto o orgulho da escola quanto o custo da confiança ingênua.
-**Aparência:** Casas humildes de madeira clara brotando entre pinheiros jovens sobre fundações antigas de pedra gasta.
-**Fonte:** universe/ionia
+**Autoridade:** Poucos veteranos sobreviventes e dois velhos armeiros decidem quem cruza o portão dos pátios de reconstrução.
+**Economia:** Afiação cuidadosa de folha de espada, chá de encosta colhido cedo e conserto fino de bainha e empunhadura.
+**Conflito atual:** A cicatriz deixada por um ataque de fumaça venenosa ainda assusta o povo sempre que vela estranha surge na barra.
+**História:** Famosa pela esgrima paciente cultivada em Ionia na Grand Line, a aldeia se reergue devagar sobre muros lascados. Cada pedra assentada lembra tanto o orgulho da escola antiga quanto o preço alto de abaixar a guarda.
+**Aparência:** Casas simples de tábua clara entre pinheiros jovens, firmadas sobre alicerces antigos de pedra já gasta.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-santuario-de-shojin — Santuário de Shojin
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Monges mestres do fôlego e do corpo regulam a rotina do pátio e barram brigas de vaidade.
-**Economia:** Ajuste de ossos quebrados, treino rigoroso de postura e nascentes limpas distribuídas por calha.
-**Conflito atual:** O fluxo crescente de feridos vindos de outros canais sobrecarrega os alojamentos mais antigos.
-**História:** Encravado no topo de escadarias quietas de Ionia na Grand Line, o recinto acolhe quem precisa aprender firmeza sem ferro na mão. Os tambores largos marcam tanto o começo do treino quanto o fim da ronda noturna.
-**Aparência:** Pátio aberto de lajes claras expostas ao vento, com tambores enormes guardados sob beiral de madeira.
-**Fonte:** universe/ionia
+**Autoridade:** Mestres de postura e fôlego regem o pátio aberto e mandam embora quem só sobe a ladeira atrás de briga de vaidade.
+**Economia:** Endireitamento de osso quebrado, treino firme de equilíbrio e água pura da serra descida por calha de bambu.
+**Conflito atual:** A fila de feridos vindos de canais vizinhos cresce sem parar e já aperta os quartos mais velhos da encosta.
+**História:** No alto de degraus quietos de Ionia na Grand Line, a casa acolhe quem precisa firmar o passo sem encostar em espada. Os tambores largos marcam o início da prática da manhã e a hora de fechar o portão à noite.
+**Aparência:** Terreiro aberto de lajes claras batidas pelo vento, com tambores enormes guardados debaixo de beiral largo.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-florestas-vastaya-de-ionia — Florestas Vastaya de Ionia
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B-A · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Tribos vastaya independentes protegem as clareiras e fecham trilhas para quem carrega machado.
-**Economia:** Raízes medicinais raras, penas iridescentes, resinas perfumadas e escoltas de mata paga em favor.
-**Conflito atual:** Lenhadores externos avançam pelos vales enquanto fontes naturais secam e perdem vigor espiritual.
-**História:** Coração selvagem de Ionia na Grand Line, a floresta muda de caminho para quem entra sem pedir licença aos moradores. As clareiras mais antigas ainda guardam acordos firmados antes do primeiro cais comercial.
-**Aparência:** Troncos descomunais retorcidos pela umidade, tapete espesso de musgo e vagalumes azulados subindo ao pôr do sol.
-**Fonte:** universe/ionia
+**Autoridade:** Clãs nativos da mata defendem as clareiras mais fundas e trancam a picada de quem aparece com machado na cintura.
+**Economia:** Raiz amarga para febre, pena brilhante, resina cheirosa e escolta pela trilha paga em favor devido.
+**Conflito atual:** Cortadores de madeira de fora empurram os acampamentos rio acima enquanto nascentes antigas secam sem motivo claro.
+**História:** Miolo fechado de Ionia na Grand Line, a mata confunde o rastro de quem entra sem combinar com os moradores antigos. As clareiras guardam juramentos trocados muito antes do primeiro armazém de porto abrir as portas.
+**Aparência:** Troncos largos retorcidos pela umidade, chão grosso de musgo verde e pontos azulados de insetos subindo ao anoitecer.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-ilha-de-qaelin — Ilha de Qaelin
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Conselhos das pequenas aldeias dividem os campos de cultivo e regulam a pesca na barra estreita.
-**Economia:** Salinas rasas, arroz de encosta, madeira encurvada para remo e cabotagem entre arquipélagos.
-**Conflito atual:** Vestígios de um antigo acampamento armado acendem disputas entre famílias que reclamam a mesma enseada.
-**História:** Pedra alta e verde nas margens de Ionia na Grand Line, a ilha sempre viveu mais de rede cheia do que de guerra aberta. Mesmo assim, suas velhas estacas escondem cicatrizes deixadas por frotas que passaram ali.
-**Aparência:** Encostas íngremes cortadas por angra estreita, barcos repousando na areia molhada e neblina baixa.
-**Fonte:** universe/ionia
+**Autoridade:** Conselhos das duas aldeias repartem as faixas de roça e combinam os dias de pesca na barra estreita.
+**Economia:** Salina rasa, arroz plantado em degrau, madeira torta para remo e transporte miúdo entre ilhas vizinhas.
+**Conflito atual:** Restos de um antigo acampamento armado atiçam discórdia entre famílias que juram ter direito sobre a mesma praia.
+**História:** Morro alto e verde na borda de Ionia na Grand Line, a ilha sempre dependeu mais de rede cheia do que de guerra. Mesmo assim, suas estacas podres ainda trazem marcas deixadas por frotas que passaram por ali.
+**Aparência:** Encostas íngremes cortadas por angra fina, botes descansando na areia escura e neblina parada nos morros.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-bastiao-imortal-noxus — Bastião Imortal (Noxus)
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: A-S · coleção: RUNETERRA_ILHAS`
-**Autoridade:** O Conselho Trifarix governa com punho firme, cobrando lealdade militar acima de berço ou nome.
-**Economia:** Fundição de aço escuro, construção de galés armadas, silos de trigo e tributos de portos vizinhos.
-**Conflito atual:** Disputas fechadas nos corredores subterrâneos fermentam desconfiança entre generais e enviados da praça.
-**História:** Capital militar de Noxus cravada na rota mais dura da Grand Line, o bastião cresceu ao redor de uma cidadela ainda mais velha. Suas docas nunca param de despejar recrutas, carvão e carretas de escudo novo.
-**Aparência:** Fortaleza enorme de blocos pretos angulosos sob estandartes vermelhos rasgados pelo vento forte.
-**Fonte:** universe/noxus
+**Autoridade:** Um conselho de três comandantes governa na base da ordem seca, colocando mérito de serviço acima de berço ou sobrenome.
+**Economia:** Fundição de ferro escuro, casco blindado de galé, depósito de trigo e tributo cobrado de cada cais vizinho.
+**Conflito atual:** Brigas discretas nos porões de pedra alimentam desconfiança entre chefes de tropa e emissários da praça.
+**História:** Praça forte central de Noxus cravada no trecho mais duro da Grand Line, o forte cresceu ao redor de uma cidadela antiga. As docas trabalham sem folga vomitando recruta novo, carvão em saco e carroça de escudo.
+**Aparência:** Fortaleza quadrada de blocos pretos cortados em quina viva, sob panos vermelhos puídos pelo vento do mar.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-rokrund — Rokrund
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B · coleção: RUNETERRA_ILHAS`
-**Autoridade:** Um governador militar e mestres das forjas pesadas impõem turnos severos ao redor dos altos-fornos.
-**Economia:** Minério ferroso bruto, machados de cerco, cabos metálicos torcidos e carroças de eixo grosso.
-**Conflito atual:** Longas campanhas consomem o estoque de carvão limpo e atrasam entregas para as frotas costeiras.
-**História:** Base industrial de Noxus plantada sobre ravinas secas da Grand Line, Rokrund nunca dorme com o fole frio. Os ferreiros dizem que quem aguenta uma estação ali não reclama de calor em nenhum outro porto.
-**Aparência:** Muralhas grossas de ferro opaco viradas para fendas cheias de fumaça cinza e clarão de forno.
-**Fonte:** universe/noxus
+**Autoridade:** Um comandante de guarnição e os mestres de forno impõem turnos pesados ao lado das bicas de ferro derretido.
+**Economia:** Minério em pedra bruta, machado de cerco, cabo de aço torcido e eixo reforçado para carreta pesada.
+**Conflito atual:** Frotas famintas por metal drenam o estoque de carvão bom e atrasam as entregas do cais.
+**História:** Quintal de forja de Noxus fincado nas fendas secas da Grand Line, este lugar nunca deixa o fole esfriar. Ferreiro antigo costuma brincar que quem aguenta um verão aqui não reclama de sol em porto nenhum.
+**Aparência:** Muros grossos de ferro sem brilho olhando para ravinas cheias de fumaça cinza e clarão laranja de brasa.
+**Fonte:** criação do jogo
 
 ## RUN-ILH-basilich — Basilich
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B-A · coleção: RUNETERRA_ILHAS`
