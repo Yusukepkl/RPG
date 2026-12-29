@@ -1,0 +1,130 @@
+{
+  "lote": 84,
+  "nomes": {
+    "RUN-HAB-rell-investida-absoluta": {
+      "nome": "Galope de Casco Alinhado",
+      "trocar": [],
+      "antigo": "Investida Absoluta (Rell E)"
+    },
+    "RUN-HAB-rell-tempestade-magnetica": {
+      "nome": "Redemoinho de Ferragem",
+      "trocar": [],
+      "antigo": "Tempestade Magnética (Rell R)"
+    },
+    "RUN-HAB-renata-glasc-financiamento": {
+      "nome": "Selo de Cobrança Viva",
+      "trocar": [],
+      "antigo": "Financiamento (Eulália Prates P)"
+    },
+    "RUN-HAB-renata-glasc-negocio-fechado": {
+      "nome": "Tenaz de Arrasto Seco",
+      "trocar": [],
+      "antigo": "Negócio Fechado (Eulália Prates Q)"
+    },
+    "RUN-HAB-renata-glasc-emprestimo": {
+      "nome": "Baforada de Prazo Curto",
+      "trocar": [],
+      "antigo": "Empréstimo (Eulália Prates W)"
+    },
+    "RUN-HAB-renata-glasc-programa-de-fidelidade": {
+      "nome": "Salva de Frascos Gêmeos",
+      "trocar": [],
+      "antigo": "Programa de Fidelidade (Eulália Prates E)"
+    },
+    "RUN-HAB-renata-glasc-apropriacao-agressiva": {
+      "nome": "Bruma de Motim no Convés",
+      "trocar": [],
+      "antigo": "Apropriação Agressiva (Eulália Prates R)"
+    },
+    "RUN-HAB-renekton-dominio-da-ira": {
+      "nome": "Caldeira de Couro Quente",
+      "trocar": [],
+      "antigo": "Domínio da Ira (Renekton P)"
+    },
+    "RUN-HAB-renekton-abater-os-indefesos": {
+      "nome": "Moenda de Cintura Aberta",
+      "trocar": [],
+      "antigo": "Abater os Indefesos (Renekton Q)"
+    },
+    "RUN-HAB-renekton-predador-desumano": {
+      "nome": "Mandíbula de Quebra-Prumo",
+      "trocar": [],
+      "antigo": "Faro de Jacaré de Duna (Renekton W)"
+    },
+    "RUN-HAB-renekton-fatiar-e-picar": {
+      "nome": "Pente de Duna Duplo",
+      "trocar": [],
+      "antigo": "Fatiar e Picar (Renekton E)"
+    },
+    "RUN-HAB-renekton-dominus": {
+      "nome": "Tormenta de Casca Alta",
+      "trocar": [],
+      "antigo": "Dominus (Renekton R)"
+    },
+    "RUN-HAB-rengar-predador-oculto": {
+      "nome": "Emboscada de Capim Molhado",
+      "trocar": [],
+      "antigo": "Predador Oculto (Rengar P)"
+    },
+    "RUN-HAB-rengar-selvageria": {
+      "nome": "Faca de Três Estalos",
+      "trocar": [],
+      "antigo": "Selvageria (Rengar Q)"
+    },
+    "RUN-HAB-rengar-rugido-de-batalha": {
+      "nome": "Uivo de Soltar Amarra",
+      "trocar": [],
+      "antigo": "Rugido de Batalha (Rengar W)"
+    },
+    "RUN-HAB-rengar-boleadeiras": {
+      "nome": "Trava-Perna de Chumbo",
+      "trocar": [],
+      "antigo": "Boleadeiras (Rengar E)"
+    },
+    "RUN-HAB-rengar-furor-da-cacada": {
+      "nome": "Ronda de Pelo Quietinho",
+      "trocar": [],
+      "antigo": "Furor da Caçada (Rengar R)"
+    },
+    "RUN-HAB-riven-lamina-runica": {
+      "nome": "Fio de Caco Aceso",
+      "trocar": [],
+      "antigo": "Lâmina Rúnica (Riven P)"
+    },
+    "RUN-HAB-riven-asas-quebradas": {
+      "nome": "Trinca de Três Passos",
+      "trocar": [],
+      "antigo": "Asas Quebradas (Riven Q)"
+    },
+    "RUN-HAB-riven-explosao-de-ki": {
+      "nome": "Baque de Punho Curto",
+      "trocar": [],
+      "antigo": "Explosão de Ki (Riven W)"
+    },
+    "RUN-HAB-riven-valentia": {
+      "nome": "Esquiva de Casca Verde",
+      "trocar": [],
+      "antigo": "Valentia (Riven E)"
+    },
+    "RUN-HAB-riven-lamina-do-exilio": {
+      "nome": "Montante de Ferro Junto",
+      "trocar": [],
+      "antigo": "Lâmina do Exílio (Riven R)"
+    },
+    "RUN-HAB-rumble-tita-do-ferro-velho": {
+      "nome": "Panela de Pressão Velha",
+      "trocar": [],
+      "antigo": "Titã do Ferro-Velho (Rumble P)"
+    },
+    "RUN-HAB-rumble-cospe-fogo": {
+      "nome": "Maçarico de Boca Torta",
+      "trocar": [],
+      "antigo": "Cospe-Fogo (Rumble Q)"
+    },
+    "RUN-HAB-rumble-escudo-de-sucata": {
+      "nome": "Tapa-Furo de Lata",
+      "trocar": [],
+      "antigo": "Escudo de Sucata (Rumble W)"
+    }
+  }
+}
