@@ -100,6 +100,106 @@
     "RUN-HAB-azir-surja": {
       "nome": "Sentinela de Pó Dourado",
       "trocar": []
+    },
+    "RUN-HAB-azir-areias-oscilantes": {
+      "nome": "Arrastão de Casca Dourada",
+      "trocar": []
+    },
+    "RUN-HAB-azir-decreto-do-imperador": {
+      "nome": "Paliçada de Escudo Seco",
+      "trocar": []
+    },
+    "RUN-HAB-bardo-chamado-do-viajante": {
+      "nome": "Ronda de Campainha Velha",
+      "trocar": []
+    },
+    "RUN-HAB-bardo-prisao-cosmica": {
+      "nome": "Prego de Luz na Parede",
+      "trocar": []
+    },
+    "RUN-HAB-bardo-santuario-do-protetor": {
+      "nome": "Cuia de Caldo Claro",
+      "trocar": []
+    },
+    "RUN-HAB-bardo-jornada-magica": {
+      "nome": "Furo de Mão Única",
+      "trocar": []
+    },
+    "RUN-HAB-bardo-tempera-do-destino": {
+      "nome": "Badalada de Âmbar Parado",
+      "trocar": []
+    },
+    "RUN-HAB-belveth-morte-em-lavanda": {
+      "nome": "Compasso da Faca Faminta",
+      "trocar": []
+    },
+    "RUN-HAB-belveth-impulso-do-vazio": {
+      "nome": "Corte em Quatro Cantos",
+      "trocar": []
+    },
+    "RUN-HAB-belveth-acima-e-abaixo": {
+      "nome": "Marretada de Cauda Larga",
+      "trocar": []
+    },
+    "RUN-HAB-belveth-turbilhao-da-realeza": {
+      "nome": "Moenda de Quilha Rasgada",
+      "trocar": []
+    },
+    "RUN-HAB-belveth-banquete-eterno": {
+      "nome": "Muda do Recife Roxo",
+      "trocar": []
+    },
+    "RUN-HAB-blitzcrank-barreira-de-mana": {
+      "nome": "Trava de Casco Fino",
+      "trocar": []
+    },
+    "RUN-HAB-blitzcrank-puxao-bionico": {
+      "nome": "Fisgada de Cabo Curto",
+      "trocar": []
+    },
+    "RUN-HAB-blitzcrank-turbo": {
+      "nome": "Caldeira Aberta",
+      "trocar": []
+    },
+    "RUN-HAB-blitzcrank-punho-do-poder": {
+      "nome": "Soco de Pistão Cheio",
+      "trocar": []
+    },
+    "RUN-HAB-blitzcrank-campo-estatico": {
+      "nome": "Curto de Bobina Solta",
+      "trocar": []
+    },
+    "RUN-HAB-brand-labareda": {
+      "nome": "Trio de Brasas na Pele",
+      "trocar": []
+    },
+    "RUN-HAB-brand-cauterizar": {
+      "nome": "Tição de Choque Seco",
+      "trocar": []
+    },
+    "RUN-HAB-brand-pilar-de-chamas": {
+      "nome": "Chaminé de Piche Vivo",
+      "trocar": []
+    },
+    "RUN-HAB-brand-conflagracao": {
+      "nome": "Estalo de Pólvora Seca",
+      "trocar": []
+    },
+    "RUN-HAB-brand-piroclasma": {
+      "nome": "Bala de Brasa Saltadora",
+      "trocar": []
+    },
+    "RUN-HAB-braum-golpes-concussivos": {
+      "nome": "Tranca de Quatro Pancadas",
+      "trocar": []
+    },
+    "RUN-HAB-braum-mordida-do-inverno": {
+      "nome": "Aríete de Porta Gelada",
+      "trocar": []
+    },
+    "RUN-HAB-braum-eu-te-protejo": {
+      "nome": "Salto de Ombro Largo",
+      "trocar": []
     }
   }
 }
