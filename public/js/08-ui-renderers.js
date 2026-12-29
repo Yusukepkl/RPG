@@ -248,11 +248,14 @@ function fightCardHtml(f) {
     return `<div><div class="flex justify-between gap-2 text-xs"><strong class="text-slate-100">${esc(name)}</strong><span class="tabular-nums text-slate-300">${Number(hp)}/${Number(max)}${lost > 0 ? ` <span class="text-rose-300">−${Number(lost)}</span>` : ''}</span></div>
       <div class="h-2 rounded-full bg-slate-800 overflow-hidden" role="meter" aria-label="Vida de ${esc(name)}" aria-valuemin="0" aria-valuemax="${Number(max)}" aria-valuenow="${Number(hp)}"><div class="h-full ${color}" style="width:${pct}%"></div></div></div>`;
   };
-  const RESULTS = { vitoria: 'Vitória', derrota: 'O capitão caiu', recuo: 'O capitão recuou' };
+  const RESULTS = { vitoria: 'Vitória', derrota: 'O capitão caiu', recuo: 'O capitão recuou', rendicao: 'O inimigo se rendeu', acordo: 'Trégua paga' };
+  const HOW = { luta: ['na luta', 'text-emerald-200'], longe: ['longe', 'text-slate-300'], medo: ['com medo', 'text-amber-200'], ferido: ['com ferida', 'text-amber-200'], caido: ['no chão', 'text-rose-200'], fugiu: ['fugiu', 'text-rose-200'], preso: ['preso', 'text-rose-200'] };
+  const crew = Array.isArray(f.crew) ? f.crew : [];
   return `<div id="cena-luta" class="p-3 rounded-lg bg-slate-950/80 border border-rose-500/40 space-y-2">
     <div class="text-xs font-bold text-rose-200">${esc(f.active ? (f.round ? `Luta, rodada ${f.round}` : 'Luta à vista') : RESULTS[f.result] || 'Fim da luta')}</div>
     ${bar(state.meta.captainName || 'Capitão', f.captainHp, f.captainMaxHp, f.taken, 'bg-emerald-500')}
     ${bar(f.enemy, f.foeHp, f.foeMaxHp, f.dealt, 'bg-rose-500')}
+    ${crew.length ? `<ul id="cena-luta-bando" aria-label="O bando na luta" class="flex flex-wrap gap-1.5 text-xs">${crew.map(m => `<li class="pill bg-slate-950/80 border-slate-700 text-slate-300">${esc(m.name)}: <strong class="${(HOW[m.how] || HOW.luta)[1]}">${(HOW[m.how] || HOW.luta)[0]}</strong></li>`).join('')}</ul>` : ''}
   </div>`;
 }
 
@@ -562,7 +565,7 @@ function renderJogar() {
         </div>
         <div class="pt-2 border-t border-slate-800 space-y-2">
           <label for="free-move-input" class="block text-xs font-semibold text-amber-200">Ou escreva o que o capitão faz</label>
-          <textarea id="free-move-input" maxlength="240" rows="2" aria-describedby="free-move-ask" placeholder="${fight && fight.active ? 'Ex.: recuo até o beco' : 'Ex.: pergunto ao estivador sobre o farol'}" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100"></textarea>
+          <textarea id="free-move-input" maxlength="240" rows="2" aria-describedby="free-move-ask" placeholder="${fight && fight.active ? 'Ex.: jogo areia nos olhos dele e bato' : 'Ex.: pergunto ao estivador sobre o farol'}" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100"></textarea>
           <p id="free-move-ask" role="status" class="text-xs text-amber-200 empty:hidden"></p>
           <button id="btn-submit-free-move" class="w-full py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">Fazer isso</button>
         </div>
@@ -2573,7 +2576,7 @@ function crewActsCardHtml(scene) {
   const empty = (state.crew || []).some(c => c && c.alive !== false)
     ? 'Ninguém agiu sozinho nesta cena: estavam com as tarefas do capitão ou sem fôlego.'
     : '';
-  if (!crew.length && !world.length && !empty) return '';
+  if (!crew.length && !world.length && (!empty || scene.closeUp)) return '';
   return `<div id="crew-acts-card" class="card p-4 space-y-2 lg:col-span-2 lg:self-start">
           ${crew.length || empty ? '<h2 class="text-xs font-bold uppercase tracking-wider text-emerald-300">A tripulação agiu por conta própria</h2>' : ''}
           ${crew.length ? `<div class="grid sm:grid-cols-2 gap-2">${crew.map(crewActHtml).join('')}</div>` : empty ? `<div class="text-xs text-slate-400">${esc(empty)}</div>` : ''}

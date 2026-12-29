@@ -754,7 +754,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
 
 /** Tipo da ação de cena (engineAction.type) → regra em ACTION_RULES. */
 const SCENE_ACTION_RULES = Object.freeze({
-  combat: 'combat_turn', combat_retreat: 'combat_retreat', combat_stall: 'combat_turn', recruit: 'recruit_member', social: 'social_act', clue: 'collect_clue', rest_respiro: 'rest', tavern_round: 'social_act',
+  combat: 'combat_turn', combat_retreat: 'combat_retreat', combat_stall: 'combat_turn', combat_talk: 'combat_turn', combat_try: 'combat_turn', combat_item: 'use_consumable', recruit: 'recruit_member', social: 'social_act', clue: 'collect_clue', rest_respiro: 'rest', tavern_round: 'social_act',
   voyage_day: 'voyage_day', seek_companion: 'procedural_place', faction_step: 'faction_step',
   arc_rival_act: 'rival_act', arc_treasure: 'claim_treasure', arc_wait_tide: 'wait_tide', arc_depart: 'arc_depart',
   arc_voyage: 'arc_act', arc_contract: 'arc_act', arc_member_deed: 'arc_act', arc_prep: 'arc_act', arc_climax: 'arc_act',
@@ -2458,6 +2458,114 @@ const COMBAT_FLOW = Object.freeze({
 });
 
 /**
+ * A rodada de luta (UVP_COMBAT_RESOLVER.exchange): capitão, bando e inimigo decidem juntos, e o motor resolve
+ * de uma vez. O jogador só escolhe pelo capitão.
+ * crew: cada tripulante age sozinho. strikeByRank = golpe pelo rank dele; front/other = peso de quem é de
+ *   briga e de quem não é; capPct = teto do bando por rodada, em % da vida do inimigo; fear = o que assusta e
+ *   o que segura; healPct = vida que o médico devolve, healsPerFight vezes; cover/distract = quanto cortam do
+ *   golpe no capitão.
+ * foe: aimCrewPct = chance de o golpe ir para alguém do bando; coverHitPct = de pegar em quem protege.
+ * talk: chance de cada conversa, antes dos fatos da luta. tryOut: ação livre. flee: o preço de fugir.
+ */
+const COMBAT_ROUND = Object.freeze({
+  crew: Object.freeze({
+    strikeByRank: Object.freeze({ E: 2, D: 3, C: 5, B: 7, A: 10, S: 14, SS: 19, SSS: 25 }),
+    swing: 0.25, front: 1, other: 0.5, orderedMult: 1.3, capPct: 14,
+    stamina: 8, restBelow: 15,
+    healPct: 6, healsPerFight: 2, healBelowPct: 60,
+    coverMult: 0.6, distractMult: 0.85, minGuardMult: 0.5,
+    cheer: 8, cheerMax: 24,
+    fear: Object.freeze({ base: 15, perRank: 12, hurt: 25, captainLow: 15, perFallen: 10, front: -15, foeLow: -20, ordered: -10, perMorale: -0.3, runAt: 70, runPct: 35, max: 90,
+      temperament: Object.freeze({ prudente: 10, impulsivo: -20, generoso: -5, orgulhoso: -10, curioso: 0, leal: -15, reservado: 5, brincalhao: 5 }) }),
+    obey: Object.freeze({ base: 80, perTension: -0.5, defianceTension: 3, temperament: Object.freeze({ leal: 20, prudente: 5, impulsivo: -20, orgulhoso: -15 }) })
+  }),
+  foe: Object.freeze({ aimCrewPct: 30, coverHitPct: 35 }),
+  lowPct: 35,
+  talk: Object.freeze({
+    provocar: Object.freeze({ base: 55, perWit: 0.25, repeat: -15, min: 10, max: 85, replyMult: 1.15, opening: 1.25 }),
+    render: Object.freeze({ base: -45, perHurt: 110, perRank: 8, perMember: 3, maxCrew: 12, marine: -20, repeat: -10, min: 0, max: 85, freshAbovePct: 60, freshMax: 5 }),
+    negociar: Object.freeze({ bySide: Object.freeze({ cacador: 60, civil: 60, outro: 45, marinha: 8 }), perHurt: 25, repeat: -20, min: 3, max: 85,
+      priceByRank: Object.freeze({ E: 800, D: 1500, C: 4000, B: 12000, A: 40000, S: 150000, SS: 500000, SSS: 2000000 }), hunterPosterPct: 2 })
+  }),
+  tryOut: Object.freeze({
+    base: 50, perAxis: 0.6, perFatigue: -0.15, repeat: -12, min: 10, max: 85, fatigue: 6, failMult: 1.1,
+    kinds: Object.freeze({
+      ambiente: Object.freeze({ axes: Object.freeze(['HT', 'EI']), opening: 1.35 }),
+      engano: Object.freeze({ axes: Object.freeze(['EI', 'IP']), opening: 1.35 }),
+      esquiva: Object.freeze({ axes: Object.freeze(['HT', 'RV']), opening: 1.15, replyMult: 0.35, failMult: 0.85 })
+    })
+  }),
+  flee: Object.freeze({ pursePct: 15, minPurse: 100, fameLossPct: 5 })
+});
+
+/** O que um tripulante sabe fazer numa briga, pela classe e pela subclasse. */
+function crewRoundPart(classId, subClassId) {
+  const front = [classId, subClassId].some(id => CREW_CLASSES.some(c => c.id === id && c.combatant));
+  return front ? 'frente' : classId === 'medico' ? 'cura' : classId === 'musico' ? 'voz' : 'apoio';
+}
+
+/**
+ * O medo de um tripulante nesta rodada, de 0 a COMBAT_ROUND.crew.fear.max. Conta pura.
+ * @param {{part: string, temperament: string, rankGap: number, hurt: boolean, captainLow: boolean, foeLow: boolean, fallen: number, morale: number, heart: number, order: string|null}} f
+ *   rankGap = quantos ranks o inimigo está acima dele; heart = ânimo que o músico já deu
+ * @returns {number}
+ */
+function crewDread(f) {
+  const F = COMBAT_ROUND.crew.fear;
+  const n = F.base + F.perRank * Math.max(0, f.rankGap) + (f.hurt ? F.hurt : 0) + (f.captainLow ? F.captainLow : 0) + F.perFallen * f.fallen
+    + (f.part === 'frente' ? F.front : 0) + (f.foeLow ? F.foeLow : 0) + (f.order === 'avancar' ? F.ordered : 0)
+    + F.perMorale * (f.morale - 50) + (F.temperament[f.temperament] || 0) - f.heart;
+  return Math.max(0, Math.min(F.max, Math.round(n)));
+}
+
+/**
+ * O que o tripulante escolhe fazer sozinho, já passado o medo. Conta pura.
+ * @param {{part: string, temperament: string, captainPct: number, healsLeft: number, reaches: boolean}} f
+ *   reaches = o golpe dele encosta neste inimigo
+ * @param {number} roll 0 a 1
+ * @returns {'golpe'|'cobrir'|'distrair'|'tratar'|'animar'}
+ */
+function crewRoundChoice(f, roll) {
+  if (f.part === 'cura') return f.healsLeft > 0 && f.captainPct < COMBAT_ROUND.crew.healBelowPct ? 'tratar' : 'distrair';
+  if (f.part === 'voz') return roll < 0.5 ? 'animar' : 'distrair';
+  if (f.captainPct < COMBAT_ROUND.lowPct && ['leal', 'generoso', 'prudente'].includes(f.temperament)) return 'cobrir';
+  if (!f.reaches) return 'distrair';
+  return f.part === 'frente' || roll < 0.4 ? 'golpe' : 'distrair';
+}
+
+/** Chance (0 a 100) de uma conversa no meio da luta. foeHurt vai de 0 (inteiro) a 1 (no fim). Conta pura. */
+function talkChance(kind, f) {
+  const T = COMBAT_ROUND.talk[kind];
+  if (!T) return 0;
+  const again = T.repeat * f.said;
+  const n = kind === 'provocar' ? T.base + T.perWit * f.wit + again
+    : kind === 'render' ? T.base + T.perHurt * f.foeHurt + T.perRank * f.rankOver + Math.min(T.maxCrew, T.perMember * f.standing) + (f.side === 'marinha' ? T.marine : 0) + again
+      : (T.bySide[f.side] || T.bySide.outro) + T.perHurt * f.foeHurt + again;
+  const max = kind === 'render' && (1 - f.foeHurt) * 100 > T.freshAbovePct ? T.freshMax : T.max;
+  return Math.max(T.min, Math.min(max, Math.round(n)));
+}
+
+/** Chance (0 a 100) de uma ação livre dar certo: eixos do capitão contra os do inimigo, cansaço e repetição. */
+function tryChance(kind, mine, theirs, fatigue, tried) {
+  const T = COMBAT_ROUND.tryOut;
+  const axes = T.kinds[kind].axes;
+  const gap = axes.reduce((s, k) => s + (Number(mine[k]) || 0) - (Number(theirs[k]) || 0), 0) / axes.length;
+  return Math.max(T.min, Math.min(T.max, Math.round(T.base + T.perAxis * gap + T.perFatigue * fatigue + T.repeat * tried)));
+}
+
+/** O que se vê cada tripulante fazer na rodada. {foe} = inimigo, {cap} = capitão. */
+const CREW_ROUND_ACTS = Object.freeze({
+  golpe: Object.freeze({ mark: 'Ataque', lines: Object.freeze(['acerta {foe} pelo lado que ninguém olhava', 'entra na briga sem pedir licença e bate em {foe}', 'faz {foe} dividir a atenção e cobra por isso', 'acha uma brecha e bate em {foe} antes de ela fechar']) }),
+  cobrir: Object.freeze({ mark: 'Proteção', lines: Object.freeze(['se mete entre {foe} e {cap}', 'fecha a passagem com o corpo, e {foe} precisa dar a volta', 'puxa {cap} pela gola no segundo certo']) }),
+  distrair: Object.freeze({ mark: 'Distração', lines: Object.freeze(['grita e atira o que tem na mão, e {foe} vira o rosto', 'dá a volta por trás e obriga {foe} a contar gente', 'chuta uma caixa no caminho de {foe}']) }),
+  tratar: Object.freeze({ mark: 'Cuidado', lines: Object.freeze(['aperta um pano no corte de {cap} entre um golpe e outro', 'amarra o braço de {cap} com três voltas e um nó, sem parar de andar']) }),
+  animar: Object.freeze({ mark: 'Ânimo', lines: Object.freeze(['puxa uma cantiga no meio do barulho, e o bando respira junto', 'bate o ritmo na madeira, e quem ia recuar fica']) }),
+  hesitar: Object.freeze({ mark: 'Medo', lines: Object.freeze(['olha para {foe} e não sai do lugar', 'levanta a mão e não completa o gesto', 'dá um passo para trás e finge que era de propósito']) }),
+  fugir: Object.freeze({ mark: 'Medo', lines: Object.freeze(['larga tudo e corre para a rua de trás', 'some no meio de quem assistia']) }),
+  recuar: Object.freeze({ mark: 'Recuo', lines: Object.freeze(['sai do alcance de {foe} e espera', 'recua sem dar as costas']) })
+});
+
+/**
  * Navio e passagem (UVP_VOYAGE_ENGINE). O capitão começa sem navio: até ter um, viaja como passageiro
  * dentro do próprio mar, pagando por dia ou trabalhando no convés (workFatigue a mais por dia).
  * O barco do chefe do cais vem com o tesouro do arco 1 (bossHull); antes disso, dá para comprar um usado.
@@ -4014,7 +4122,7 @@ const ARC1_RULES = Object.freeze({
   }),
   /** Horas que cada tipo de ação gasta no relógio (o dia vira à meia-noite pelo relógio único). */
   hoursByAction: Object.freeze({
-    default: 3, combat: 1, combat_retreat: 1, combat_stall: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
+    default: 3, combat: 1, combat_retreat: 1, combat_stall: 1, combat_talk: 1, combat_try: 1, combat_item: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
     rest_respiro: 8, tavern_round: 3, voyage_day: 24, arc_rival: 2, arc_antagonist: 4, arc_treasure: 2, arc_depart: 1, faction_step: 2,
     arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_hold: 1, arc_hide: 24, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
     train_power: 4, second_path: 4, seal_pact: 1, heal_power: 1, collect_material: 3, scout_place: 4,
