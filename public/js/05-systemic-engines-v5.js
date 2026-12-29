@@ -147,6 +147,12 @@
     }
   }
 
+  /** Reparo de emergência pelo preço do dia no porto (economia viva, Pacote V). @returns {number} */
+  function emergencyRepairCost() {
+    const mult = window.UVP_ECON_ENGINE ? (window.UVP_ECON_ENGINE.getIslandEconomy() || {}).effectiveMult || 1 : 1;
+    return Math.round(2000 * mult);
+  }
+
   function executeNavalAction(kind) {
     const e = ensureState();
     if (!e) return { ok: false, msg: 'Estado ausente' };
@@ -154,9 +160,7 @@
     if (blocked) return blocked;
     return runSysTx('Ação naval (' + kind + ')', ['UVP_SYSTEMIC_ENGINES', 'UVP_CRAFT_ENGINE'], (tx) => {
       if (kind === 'repair') {
-        // Reparo de emergência pelo preço do dia no porto (economia viva, Pacote V).
-        const mult = window.UVP_ECON_ENGINE ? (window.UVP_ECON_ENGINE.getIslandEconomy() || {}).effectiveMult || 1 : 1;
-        const cost = Math.round(2000 * mult);
+        const cost = emergencyRepairCost();
         if ((state.meta.berries || 0) < cost) return { ok: false, msg: 'Saldo insuficiente (exige ' + cost.toLocaleString('pt-BR') + ' B$).' };
         state.meta.berries -= cost;
         // Casco tem um dono só (enginesV6.craft.wear.hull); meta.hull é espelho dele.
@@ -173,18 +177,6 @@
       else if (typeof saveState === 'function') saveState();
       return { ok: true, msg: e.naval.lastManeuver };
     });
-  }
-
-  /**
-   * Abastecimento no porto: quem vende é o mercado da ilha (UVP_ECON_ENGINE), pelo preço do dia e
-   * pelo estoque que o porto tem (economia viva, Pacote V).
-   * @param {'water'|'supplies'} kind
-   */
-  function executeTradeAction(kind) {
-    const e = ensureState();
-    if (!e) return { ok: false, msg: 'Estado ausente' };
-    if (!window.UVP_ECON_ENGINE) return { ok: false, msg: 'Mercado indisponível.' };
-    return window.UVP_ECON_ENGINE.buyProvisions([kind === 'water' ? 'water' : 'supplies'], false);
   }
 
   function negotiateFactionAction(facIdx) {
@@ -230,7 +222,7 @@
     stepOnScene,
     stepOnWorldPulse,
     executeNavalAction,
-    executeTradeAction,
+    emergencyRepairCost,
     negotiateFactionAction,
     getCompactBrief,
   });
