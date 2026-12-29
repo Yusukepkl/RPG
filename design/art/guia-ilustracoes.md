@@ -67,7 +67,12 @@ Entregue em WebP: até 60 KB o quadrado e até 120 KB a ilha.
   Não use imagem oficial como referência, não refaça cena conhecida e não ponha logotipo.
 - **Se o gerador recusar um personagem**, não tente contornar. Deixe `arquivo: null` e siga.
 - **Crianças e adolescentes:** roupa comum, pose do dia a dia, sem ferimento.
-- Sem nudez, sem pose sensual, sem sangue explícito.
+- Sem nudez, sem sangue explícito.
+- **Charme** (pedido do Jhon em 2026-12-29): alguns personagens ganham um toque mais sexy, estilo ecchi leve.
+  Só quem tem idade adulta declarada no códex e parece claramente adulto no desenho, e só onde combina com o
+  personagem (dançarina, capitã sedutora, nobre vaidoso), para homens e mulheres. Pode roupa mais justa ou decotada,
+  pose confiante e charme. Nunca nudez, roupa transparente, lingerie, foco em partes do corpo ou pose sexual, e nunca
+  em criança, adolescente ou idade não dita. A fila marca essas entradas com `charme: true`.
 - Não use foto nem rosto de pessoa real.
 - Sem imagem pronta, o jogo mostra a silhueta da classe.
 
