@@ -13,7 +13,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
     "aparencia": "Coruja grande cinza-marrom com rosto claro em arco pousada silenciosa sobre parapeito molhado de pedra, ao lado de sino pequeno para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/coruja-de-mascara.webp"
   },
   {
     "id": "DET-BST-cao-policial-neblina",
@@ -21,7 +21,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
     "aparencia": "Cão forte preto de pelo espesso parado atento sob chuva leve em doca de pedra, perto de balde pequeno de madeira indicando porte. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/cao-de-ronda-da-neblina.webp"
   },
   {
     "id": "DET-BST-crocodilo-do-esgoto",
@@ -29,7 +29,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
     "aparencia": "Réptil grande de escamas escuras pesadas apoiado quieto na margem rasa de canal frio sob arco de pedra, ao lado de bota velha para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/crocodilo-do-esgoto.webp"
   },
   {
     "id": "DET-BST-planta-carnivora-hera",
@@ -37,7 +37,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
     "aparencia": "Planta grande de folhas verde-escuras espessas e gavinhas curvas crescendo dentro de estufa molhada, ao lado de vaso comum para referência de tamanho. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/trepadeira-mordedora.webp"
   },
   {
     "id": "DET-BST-corvo-da-taverna-constantine",
@@ -45,7 +45,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
     "aparencia": "Corvo preto lustroso de olhar esperto pousado sobre placa antiga de ferro sob garoa fina, junto a xícara pequena caída para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/corvo-dos-becos-de-soho.webp"
   },
   {
     "id": "DET-BST-rato-da-doca-bludhaven",
@@ -53,7 +53,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
     "aparencia": "Roedor robusto cinza áspero apoiado atento sobre caixa molhada perto de barris escuros, ao lado de chave inglesa curta indicando tamanho. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/rato-grande-de-doca.webp"
   },
   {
     "id": "DET-BST-lobo-de-nanda-parbat",
@@ -61,7 +61,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
     "aparencia": "Lobo alto de pelagem clara espessa parado sereno em degrau nevado de montanha, perto de bastão simples de madeira para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/lobo-branco-de-mosteiro.webp"
   },
   {
     "id": "DET-BST-cobra-do-poco-lazaro",
@@ -69,7 +69,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
     "aparencia": "Serpente ágil de escamas verde-escuras brilhantes enrolada em rocha úmida junto a vapor claro, ao lado de frasco pequeno indicando porte. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/cobra-verde-do-poco.webp"
   },
   {
     "id": "DET-BST-gargula-de-pedra-viva",
@@ -77,7 +77,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
     "aparencia": "Escultura alta cinza riscada de musgo e chuva pousada firme em beiral escuro sob nuvens baixas, perto de lamparina pequena para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/gargula-de-pedra-guardia.webp"
   },
   {
     "id": "DET-BST-peixe-cego-canal",
@@ -85,7 +85,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
     "aparencia": "Peixe claro fino quase translúcido nadando em poça escura quieta sob ponte baixa de pedra, ao lado de moeda simples indicando tamanho. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/peixe-cego-de-canal-fundo.webp"
   },
   {
     "id": "DET-BST-mariposa-da-lanterna",
@@ -93,6 +93,6 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/portos-de-detetives.md",
     "aparencia": "Mariposa grande dourada clara com manchas cinzentas pousada sobre vidro úmido de poste a gás, junto a chave pequena para escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/mariposa-de-lampiao.webp"
   }
 ]

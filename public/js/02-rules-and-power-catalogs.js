@@ -689,6 +689,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   naval_inspection: { label: 'Passar pela inspeção do porto', port: true },
   repair_ship: { label: 'Reparar o navio', port: true, ship: true },
   buy_boat: { label: 'Comprar um barco', port: true },
+  buy_nav_gear: { label: 'Comprar instrumento de navegação', port: true },
   buy_item: { label: 'Comprar equipamento', port: true },
   sell_item: { label: 'Vender equipamento', port: true },
   repair_item: { label: 'Reparar equipamento', port: true },
@@ -707,7 +708,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   combat_turn: { label: 'Lutar' },
   combat_retreat: { label: 'Recuar de uma luta' },
   rest: { label: 'Descansar' },
-  train_power: { label: 'Treinar poder' },
+  train_power: { label: 'Treinar poder', once: 'dia' },
   eat_fruit: { label: 'Comer a Akuma no Mi' },
   learn_second_path: { label: 'Aprender uma segunda via' },
   seal_pact: { label: 'Selar um pacto' },
@@ -747,7 +748,8 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   arc_act: { label: 'Agir no arco' },
   // Procedural
   procedural_place: { label: 'Procurar gente e serviço na ilha', island: true },
-  procedural_event: { label: 'Provocar um encontro ou achado' }
+  procedural_event: { label: 'Provocar um encontro ou achado' },
+  explore_part: { label: 'Explorar um lugar da ilha', port: true, island: true }
 }).map(([id, rule]) => [id, Object.freeze(rule)])));
 
 /** Tipo da ação de cena (engineAction.type) → regra em ACTION_RULES. */
@@ -759,7 +761,7 @@ const SCENE_ACTION_RULES = Object.freeze({
   train_power: 'train_power', second_path: 'learn_second_path', seal_pact: 'seal_pact', heal_power: 'heal_power', collect_material: 'collect_material', scout_place: 'procedural_place',
   give_word: 'give_word', mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat', warlord_pact: 'warlord_pact',
   culture_act: 'culture_act', culture_event: 'culture_event',
-  buy_boat: 'buy_boat', set_sail: 'set_sail', provisions: 'buy_provisions',
+  explore_part: 'explore_part', buy_nav_gear: 'buy_nav_gear', buy_boat: 'buy_boat', set_sail: 'set_sail', provisions: 'buy_provisions',
   arc_antagonist: 'antagonist_deal', arc_hold: 'arc_act', arc_hide: 'arc_act',
   arc_third: 'arc_act', arc_escape: 'arc_act', arc_rescue: 'arc_act', arc_truth: 'arc_act'
 });
@@ -1388,6 +1390,50 @@ function visitNextPlaceOnIsland(m) {
   return next;
 }
 
+/**
+ * Partes da ilha longe do cais: ruína, gruta e vila escondida. Cada uma custa dias e mantimentos, e só se
+ * explora uma vez. `finds` diz o que ela rende (UVP_VOYAGE_ENGINE.explorePart paga pelos motores que já existem).
+ * hours: 24 a 72 (UVP_WORLD_SIM.advanceHours). berries: faixa antes do ajuste de preço do mar.
+ */
+const ISLAND_PART_KINDS = Object.freeze({
+  ruina: Object.freeze({
+    label: 'Ruína', days: 2, suppliesPerDay: 4, finds: 'peca', berries: Object.freeze([3000, 9000]), hint: 'Dá para achar peça antiga e moeda velha.',
+    names: Object.freeze(['Torre sem Telhado', 'Muralha Engolida', 'Templo Afundado', 'Forte dos Degraus Partidos', 'Aqueduto Quebrado', 'Salão das Colunas Caídas']),
+    go: 'O mato fecha atrás de quem passa, e as pedras começam a ter canto reto.',
+    after: 'No segundo dia, uma laje cede e mostra o que ninguém vinha buscar há muito tempo.'
+  }),
+  gruta: Object.freeze({
+    label: 'Gruta', days: 1, suppliesPerDay: 3, finds: 'agua', berries: Object.freeze([4000, 12000]), hint: 'Dá para encher o barril e tirar o que a maré guardou.',
+    names: Object.freeze(['Gruta da Maré Baixa', 'Boca do Eco', 'Gruta dos Morcegos Brancos', 'Fenda da Água Doce', 'Gruta do Teto Azul', 'Garganta Fria']),
+    go: 'A entrada só aparece quando a água desce, e a lanterna mal alcança a parede do outro lado.',
+    after: 'No fundo corre água doce, e a areia guarda o que muito naufrágio trouxe.'
+  }),
+  vila: Object.freeze({
+    label: 'Vila escondida', days: 3, suppliesPerDay: 3, finds: 'gente', berries: Object.freeze([0, 0]), hint: 'Dá para conhecer gente que não aparece no porto.',
+    names: Object.freeze(['Vila do Fim da Trilha', 'Aldeia das Portas Baixas', 'Vila das Lanternas Apagadas', 'Povoado do Vale Fechado', 'Aldeia do Poço Fundo', 'Vila dos Telhados de Folha']),
+    go: 'A trilha some duas vezes, e na terceira há fumaça de cozinha no meio das árvores.',
+    after: 'A porta demora a abrir. Quando abre, alguém já pôs mais um prato na mesa.'
+  })
+});
+
+/**
+ * As partes de uma ilha (1 a 3), sempre as mesmas para a mesma ilha (função pura).
+ * @param {{code: string}} isl
+ * @returns {Array<{id: string, kind: string, label: string, name: string, days: number, supplies: number, hint: string}>}
+ */
+function islandParts(isl) {
+  if (!isl || !isl.code) return [];
+  const h = _hashPlaceSeed('partes|' + isl.code);
+  const kinds = Object.keys(ISLAND_PART_KINDS);
+  const count = 1 + h % 3;
+  const first = Math.floor(h / 3) % 3;
+  return Array.from({ length: count }, (_, i) => {
+    const kind = kinds[(first + i) % 3];
+    const k = ISLAND_PART_KINDS[kind];
+    return { id: kind, kind, label: k.label, name: k.names[_hashPlaceSeed(kind + '|' + isl.code) % k.names.length], days: k.days, supplies: k.days * k.suppliesPerDay, hint: k.hint };
+  });
+}
+
 let tripSubTab = 'fichas';
 let tripSearchQ = '';
 let tripRelFilterPerson = 'todas';
@@ -1464,6 +1510,11 @@ const CREW_CLASS_COUNTERS = Object.freeze({
   especialista: 'Problema fora do assunto que ele estudou.'
 });
 
+/** Imagem de uma afinidade: a escada de estágios dela no códex, que toda afinidade tem. */
+function affinityPicture(sys) {
+  return { kind: 'poder', data: { id: 'ESTAGIOS-' + sys.id, name: sys.label, look: sys.summary } };
+}
+
 /**
  * Habilidades de um tripulante com origem, custo, limite, contramedida e o que falta para crescer.
  * O ofício vem da classe e do treino; o poder, da afinidade dele. Só leitura.
@@ -1496,6 +1547,7 @@ function crewMemberSkills(m) {
       name: sys.label + (path ? ' · ' + path.name : ''), kind: 'Afinidade', status: stage ? 'Estágio ' + stage.stage + ' · ' + powerStageName(sys.id, stage.stage) : 'Afinidade revelada',
       origin: 'Tradição do mundo: ' + sys.universe,
       domain: techs.map(t => t.name).join(', ') || sys.summary,
+      picture: affinityPicture(sys),
       cost: 'Gasta ' + sys.resource + '.', limit: (path ? path.limit + ' ' : '') + sys.weakness, counter: powerCounterText(sys.id, null),
       toEvolve: stage && stage.stage < POWER_STAGES.length ? 'Cresce com a história dele, até ' + powerStageName(sys.id, stage.stage + 1) + '.' : stage ? 'Estágio máximo.' : 'Mostra mais quando lutar ao lado do capitão.',
       now: eng.memberWeight(m) > 0 ? 'Ativo' : 'Fora de serviço'
@@ -1519,11 +1571,12 @@ function captainSheetSkills() {
     counter: powerCounterText(sy.id, sheet.fruit ? sheet.fruit.type : null),
     toEvolve: (sy.nextStageXp ? 'Maestria ' + sy.xp + '/' + sy.nextStageXp + ' para o próximo estágio.' : 'Estágio máximo.')
       + (sy.gate ? ' ' + sy.gate.text + (sy.gate.held ? ' Treino teimoso também abre essa porta, só que devagar.' : '') : ''),
+    picture: sy.id === 'akuma_no_mi' ? { kind: 'item', data: { name: (sheet.fruit && sheet.fruit.name) || sy.label, kind: 'Akuma no Mi' } } : affinityPicture(POWER_SYSTEMS_12.find(x => x.id === sy.id)),
     now: 'Ativo'
   }));
   if (sheet && sheet.pact) {
     const pact = powerPactOf(sheet.affinityId);
-    skills.push({ name: sheet.pact.name, kind: 'Pacto', status: 'Selado', origin: 'Aceito no dia ' + sheet.pact.day + ', quando não havia mais o que perder.', domain: pathTechniques(pact).map(t => t.name).join(', '), cost: 'Uma parte da reserva de energia, para sempre.', limit: sheet.pact.price, counter: '', toEvolve: 'Pacto não cresce. Ele cobra.', now: 'Ativo' });
+    skills.push({ name: sheet.pact.name, picture: { kind: 'poder', data: { id: pact.id, name: pact.name, look: pact.offer } }, kind: 'Pacto', status: 'Selado', origin: 'Aceito no dia ' + sheet.pact.day + ', quando não havia mais o que perder.', domain: pathTechniques(pact).map(t => t.name).join(', '), cost: 'Uma parte da reserva de energia, para sempre.', limit: sheet.pact.price, counter: '', toEvolve: 'Pacto não cresce. Ele cobra.', now: 'Ativo' });
   }
   skills.push({ name: 'Combate Corpo a Corpo', kind: 'Técnica', status: 'Em formação', origin: 'Treino e briga de convés.', domain: 'Base física, separada dos poderes.', cost: 'Fôlego e desgaste físico.', limit: 'Cansaço e lesões reduzem a força.', counter: 'Corpo intangível e entidade amaldiçoada não sentem o punho.', toEvolve: 'Refinar a luta em cena.', now: 'Ativo' });
   return skills;
@@ -2370,7 +2423,12 @@ const COMBAT_RECOVERY_TUNING = Object.freeze({
  * replyPerFatigue por ponto de fadiga do capitão. retreatMult: o golpe em quem já está saindo pega pior.
  * restHpPct: vida que um respiro devolve.
  * beatenDays: dias que quem perdeu para o capitão passa longe da rua.
+ * hurtTaken: quanto a resistência ferida aumenta o golpe que entra (0,5 = metade da penalidade).
  * defeat: o preço de cair. Nunca encerra a campanha.
+ *   wounds: a ferida sorteada (uma só; cair de novo reabre a mesma). bedDays: dias em que ela prende o
+ *   capitão ao descanso; depois disso ele volta a brigar, ferido. stealPct: chance de quem venceu levar uma
+ *   peça equipada (volta ao vencer essa pessoa). capturePct: chance de Marinha ou caçador levar um tripulante
+ *   livre (há resgate); só com minFreeCrew livres. fameLossPct: quanto o cartaz cai se alguém viu.
  */
 const COMBAT_FLOW = Object.freeze({
   replyByRank: Object.freeze({ E: 5, D: 7, C: 10, B: 14, A: 20, S: 28, SS: 38, SSS: 50 }),
@@ -2379,12 +2437,20 @@ const COMBAT_FLOW = Object.freeze({
   retreatMult: 0.6,
   restHpPct: 25,
   beatenDays: 3,
+  hurtTaken: 0.5,
   defeat: Object.freeze({
     wakeHpPct: 30,
     hours: 8,
-    berriesLossPct: 30,
-    berriesLossMax: 50000,
-    injury: Object.freeze({ label: 'Surra mal curada', part: 'tronco', severity: 'moderada', days: 2 })
+    berriesLossPct: 40,
+    wounds: Object.freeze([
+      Object.freeze({ label: 'Braço quebrado', part: 'braço', severity: 'grave', days: 10 }),
+      Object.freeze({ label: 'Costela quebrada', part: 'costelas', severity: 'grave', days: 10 })
+    ]),
+    bedDays: 2,
+    stealPct: 35,
+    capturePct: 35,
+    minFreeCrew: 2,
+    fameLossPct: 10
   })
 });
 
@@ -2653,9 +2719,10 @@ function applyRankScaleToCatalogs(extraFruitLists) {
   return out;
 }
 
+/** Domínio lento de propósito: um treino por dia (ACTION_RULES.train_power), poucos pontos por uso. */
 const POWER_TUNING = Object.freeze({
-  xpPerTechniqueUse: 6,
-  xpPerTrainingScene: 20,
+  xpPerTechniqueUse: 2,
+  xpPerTrainingScene: 5,
   energyRegenPerDay: 35,
   energyRegenOnRest: 20,
   axisStepScore: 8,
@@ -2737,9 +2804,9 @@ const POWER_BIRTHRIGHT = Object.freeze({ chance: 0.004, awakensAt: 3 });
  * energia; mestre = treinar com quem sabe; solo = treinos já no limite (sempre abre, só que devagar).
  */
 const POWER_GATES = Object.freeze({
-  3: Object.freeze({ feats: Object.freeze(['vitoria']), minRank: 'C', solo: 3 }),
-  4: Object.freeze({ feats: Object.freeze(['limite', 'mestre']), minRank: 'B', solo: 5 }),
-  5: Object.freeze({ feats: Object.freeze(['vitoria']), minRank: 'A', solo: 8 })
+  3: Object.freeze({ feats: Object.freeze(['vitoria']), minRank: 'C', solo: 6 }),
+  4: Object.freeze({ feats: Object.freeze(['limite', 'mestre']), minRank: 'B', solo: 10 }),
+  5: Object.freeze({ feats: Object.freeze(['vitoria']), minRank: 'A', solo: 16 })
 });
 
 /** Treino com mestre: quem conta e quanto rende. */
@@ -4471,6 +4538,27 @@ function bountyAfterPoster(current, rank, r) {
   return roundBounty(Math.max(cur + 100000, Math.min(Math.max(band[1], cur), floor + step)));
 }
 
+/**
+ * Ritmo do cartaz do bando do jogador, mais lento que o do mundo: stepPct = passo dentro da faixa;
+ * gapPct = quanto da distância até a faixa do feito ele anda, em vez de saltar para o piso dela.
+ */
+const PLAYER_POSTER_PACE = freezeDeep({ stepPct: [2, 5], gapPct: [10, 20] });
+/**
+ * Novo valor do cartaz do bando do jogador depois de um feito público. O primeiro cartaz segue a regra do mundo.
+ * @param {number} current valor atual
+ * @param {string} rank rank do feito
+ * @param {number} r 0..1 (semente)
+ */
+function playerBountyAfterFeat(current, rank, r) {
+  const cur = Math.max(0, Number(current) || 0);
+  if (!cur) return bountyAfterPoster(0, rank, r);
+  const band = BOUNTY_BANDS[String(rank || 'E').toUpperCase()] || BOUNTY_BANDS.E;
+  const [lo, hi] = cur < band[0] ? PLAYER_POSTER_PACE.gapPct : PLAYER_POSTER_PACE.stepPct;
+  const pct = (lo + (hi - lo) * (Number(r) || 0)) / 100;
+  const next = cur < band[0] ? cur + (band[0] - cur) * pct : Math.min(Math.max(band[1], cur), cur + (band[1] - band[0]) * pct);
+  return roundBounty(Math.max(cur + 100000, next));
+}
+
 /** Atraso de notícia entre regiões (seção 14.4): mesma região 1 dia, Blues entre si 3, senão estimateNewsDelayDays. */
 function newsDelayBetweenRegions(from, to) {
   if (from === to) return 1;
@@ -4482,6 +4570,11 @@ function newsDelayBetweenRegions(from, to) {
   const order = { 'East Blue': 0, 'Grand Line': 1, 'Novo Mundo': 2 };
   const d = Math.abs(order[seaOf(from)] - order[seaOf(to)]);
   return d === 0 ? 1 : d === 1 ? 4 : 9;
+}
+
+/** Ilhas do atlas de base. O que se sorteia pela semente da campanha usa estas: ilha nova não muda a história de um save. */
+function baseIslandsOfRegion(region) {
+  return islandsOfRegion(region).filter(i => !i.ref);
 }
 
 /** Ilhas do atlas por região (só leitura; calculado uma vez). */
@@ -4515,7 +4608,7 @@ function buildStrawHatSchedule(seedKey) {
       day += span[0] + Math.floor(rnd() * (span[1] - span[0] + 1));
       if (prev.n === 18) day += T.trainingDays;
     }
-    const isl = islandsOfRegion(m.region);
+    const isl = baseIslandsOfRegion(m.region);
     const code = isl.length ? isl[npcHash32('chapeu-ilha|' + String(seedKey || 'uvp') + '|' + m.n) % isl.length].code : null;
     return { n: m.n, title: m.title, region: m.region, outcome: m.outcome, day, code };
   });
@@ -4806,7 +4899,7 @@ const DEED_TUNING = freezeDeep({
   enemyShare: 0.25,
   /** Reputação do mar (memória social) com o boato: parte do povo da ilha. */
   seaShare: 0.45,
-  /** Passos de cartaz por feito público, dentro da faixa do rank do evento (bountyAfterPoster). */
+  /** Passos de cartaz por feito público, dentro da faixa do rank do evento (playerBountyAfterFeat). */
   stepsPerFeat: 1,
   /** Chance (pela semente) do primeiro cartaz sair com erro da Marinha (7.4). */
   posterErrorPct: 25,
@@ -5460,6 +5553,68 @@ function encounterPressurePick(ctx, roll) {
 }
 
 /**
+ * Quem vem atrás do cartaz do capitão (ADR 0016, parte 2). Cada faixa do valor do bando diz a chance por
+ * cena, os dias de sossego entre duas chegadas, a parte de caçadores (o resto é Marinha) e o rank de quem
+ * vem. Calor da facção na região e caçada declarada somam na chance e pesam no lado.
+ */
+const PURSUIT = freezeDeep({
+  bands: [
+    { min: 1, scenePct: 2, gapDays: 10, hunterPct: 70, ranks: ['E', 'D'] },
+    { min: 10000000, scenePct: 3, gapDays: 8, hunterPct: 65, ranks: ['D', 'C'] },
+    { min: 30000000, scenePct: 5, gapDays: 6, hunterPct: 55, ranks: ['C', 'B'] },
+    { min: 100000000, scenePct: 8, gapDays: 5, hunterPct: 45, ranks: ['B', 'A'] },
+    { min: 500000000, scenePct: 12, gapDays: 4, hunterPct: 35, ranks: ['A', 'S'] },
+    { min: 1500000000, scenePct: 16, gapDays: 3, hunterPct: 30, ranks: ['S', 'SS'] }
+  ],
+  heatPct: 1,
+  huntPct: 6,
+  /** Quanto cada ponto de calor, e uma caçada, puxam o sorteio para o lado daquela facção. */
+  heatWeight: 10,
+  huntWeight: 60,
+  marineRoles: {
+    E: { m: 'Soldado da Marinha', f: 'Soldado da Marinha' }, D: { m: 'Sargento da Marinha', f: 'Sargento da Marinha' },
+    C: { m: 'Tenente da Marinha', f: 'Tenente da Marinha' }, B: { m: 'Capitão da Marinha', f: 'Capitã da Marinha' },
+    A: { m: 'Comodoro da Marinha', f: 'Comodoro da Marinha' }, S: { m: 'Vice-almirante da Marinha', f: 'Vice-almirante da Marinha' }
+  },
+  hunterRole: { m: 'Caçador de recompensa', f: 'Caçadora de recompensa' }
+});
+
+/** Faixa de perseguição do valor somado dos cartazes do bando (null = ninguém procura). */
+function pursuitBandFor(total) {
+  const b = Number(total) || 0;
+  return PURSUIT.bands.filter(x => b >= x.min).pop() || null;
+}
+
+/**
+ * Alguém chega atrás do cartaz nesta cena? (função pura)
+ * @param {{total: number, heat?: Object<string, number>, hunt?: (null|{fac: string}), present: string[]}} ctx
+ *   present: ids das facções que têm gente na região (fac-mar, fac-hun)
+ * @param {number} roll 0–1, a chance de alguém chegar
+ * @param {number} sideRoll 0–1, quem é
+ * @returns {null|{facId: string, band: object, pct: number}}
+ */
+function pursuitPick(ctx, roll, sideRoll) {
+  const c = ctx || {};
+  const band = pursuitBandFor(c.total);
+  const sides = ['fac-hun', 'fac-mar'].filter(id => (c.present || []).includes(id));
+  if (!band || !sides.length) return null;
+  const heatOf = (id) => Math.max(0, Number((c.heat || {})[id]) || 0);
+  const hunted = (id) => Boolean(c.hunt && c.hunt.fac === id);
+  const pct = band.scenePct + sides.reduce((s, id) => s + heatOf(id) * PURSUIT.heatPct + (hunted(id) ? PURSUIT.huntPct : 0), 0);
+  if (Number(roll) * 100 >= pct) return null;
+  const weights = sides.map(id => (id === 'fac-hun' ? band.hunterPct : 100 - band.hunterPct) + heatOf(id) * PURSUIT.heatWeight + (hunted(id) ? PURSUIT.huntWeight : 0));
+  const x = Number(sideRoll) * weights.reduce((s, w) => s + w, 0);
+  return { facId: sides.length > 1 && x >= weights[0] ? sides[1] : sides[0], band, pct };
+}
+
+/** Posto ou ofício de quem veio, pelo lado, rank e gênero. */
+function pursuerRole(facId, rank, gender) {
+  const g = gender === 'f' ? 'f' : 'm';
+  if (facId === 'fac-hun') return PURSUIT.hunterRole[g];
+  return (PURSUIT.marineRoles[rank] || PURSUIT.marineRoles[rankIndex(rank) > rankIndex('S') ? 'S' : 'E'])[g];
+}
+
+/**
  * Quanto a Marinha paga por um preso entregue (faccoes-e-bandos 13.2, ato entregar-procurado).
  * Cartaz conhecido paga o valor dele; sem cartaz, o piso da faixa do rank. Civil não é procurado.
  * @param {{bounty?: number, rank?: string, civil?: boolean}} p
@@ -5808,14 +5963,14 @@ function arcText(tpl, fields) {
   return String(tpl || '').replace(/\{(\w+)\}/g, (m, k) => (f[k] === undefined || f[k] === null ? '' : String(f[k])));
 }
 
-/** Número da ilha dentro do mar (GL-390 → 390). */
+/** Lugar da ilha dentro do mar pelo código (GL-390 → 390; ilha nova do códex usa o `pos` dela). */
 function islandPosition(code) {
-  return Number(String(code || '').split('-')[1]) || 0;
+  return atlasPos(UVP_SLICES.findIsland(String(code || '')) || { code });
 }
 
 /** A ilha é do arquipélago de passagem? (não conta ilha que ainda é só boato) */
 function isPassageIsland(isl) {
-  if (!isl || !/^GL-/.test(String(isl.code)) || isl.rumorOnly) return false;
+  if (!isl || !/^GL-/.test(String(isl.code)) || isl.rumorOnly || regionOfPlace(isl) !== 'Grand Line') return false;
   const p = islandPosition(isl.code);
   return p >= ARC_TUNING.passagePos[0] && p <= ARC_TUNING.passagePos[1];
 }
@@ -5828,7 +5983,7 @@ function clashesWithStrawHat(code, day, seed) {
 /** Palco da catástrofe (S4-b): uma ilha da passagem pela semente, nunca a do marco 15. */
 function pickPassageStage(seed) {
   const avoid = strawHatSchedule(seed).filter(m => m.n === ARC_TUNING.strawHatMilestone).map(m => m.code);
-  const pool = islandsOfRegion('Grand Line').filter(i => isPassageIsland(i) && !avoid.includes(i.code));
+  const pool = baseIslandsOfRegion('Grand Line').filter(i => isPassageIsland(i) && !avoid.includes(i.code));
   return pool.length ? pool[npcHash32('arco5-palco|' + seed) % pool.length] : null;
 }
 
@@ -6091,7 +6246,7 @@ function buildCultureSchedule(seedKey) {
   return CULTURE_MILESTONES.map(m => {
     const slot = (m.n - 1) * order.length + order.indexOf(m.culture);
     const h = npcHash32('cultura-marco|' + seedKey + '|' + m.key);
-    const all = islandsOfRegion(m.region).filter(i => !i.rumorOnly);
+    const all = baseIslandsOfRegion(m.region).filter(i => !i.rumorOnly);
     const free = all.filter(i => !taken.has(i.code));
     const own = free.filter(i => cultureIndexOf(i) === m.culture);
     // Primeiro as ilhas da própria cultura; região de uma ilha só (Portal, Inferno) usa a que tem.
