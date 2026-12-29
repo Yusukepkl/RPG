@@ -222,8 +222,6 @@ async function checkAiNarrator() {
   } catch (e) { aiNarratorOnline = false; }
   const btn = document.getElementById('btn-ai-enrich-scene');
   if (btn) btn.hidden = !aiNarratorOnline;
-  // A IA escreve com trechos da enciclopédia: só quem tem a IA ligada baixa a leitura sem abrir o códex.
-  if (aiNarratorOnline) window.UVP_CODEX_UNICO.carregar();
   return aiNarratorOnline;
 }
 
@@ -4290,7 +4288,28 @@ function watchScreenText() {
     tabs.forEach(tab => { foldTab(tab); trimLongLists(tab); });
   }).observe(document.body, { childList: true, subtree: true });
 }
+/** Telas que mostram um pacote do códex que a abertura não traz: ele é baixado quando a tela abre. */
+const TAB_PACOTES = Object.freeze({
+  poderes: ['jutsus'], codex: ['jutsus', 'lore'], dossie: ['lore'], banco: ['jutsus'], mecanicas: ['jutsus'], mesa: ['jutsus']
+});
+
+/** Enquanto o pacote de uma tela não chega (ou se não chegou, com o botão de tentar de novo). */
+function waitForTabPackages(tab, packs) {
+  const el = document.getElementById('tab-' + tab);
+  const show = (inner) => { if (el) el.innerHTML = `<div class="card p-4 text-center text-sm text-slate-300 space-y-2" role="status">${inner}</div>`; };
+  show('<p>Abrindo…</p>');
+  UVP_PACOTES.pedir(...packs).then(ok => {
+    if (_uvpGetActiveTab() !== tab) { _uvpDirtyTabs.add(tab); return; }
+    if (ok) { _uvpRenderTabById(tab); if (window.lucide) lucide.createIcons(); return; }
+    show('<p>Esta tela não chegou. Veja a conexão e tente de novo.</p><button type="button" class="uvp-hub-btn" data-tab-retry>Tentar de novo</button>');
+    const again = el && el.querySelector('[data-tab-retry]');
+    if (again) again.addEventListener('click', () => _uvpRenderTabById(tab));
+  });
+}
+
 function _uvpRenderTab(tab) {
+  const packs = TAB_PACOTES[tab];
+  if (packs && !UVP_PACOTES.pronto(...packs)) return waitForTabPackages(tab, packs);
   switch (tab) {
     case 'jogar': return renderJogar();
     case 'missoes': return renderMissoes();
