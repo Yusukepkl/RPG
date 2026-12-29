@@ -134,7 +134,7 @@ function worstGenerationCrewHtml(sc, mine) {
       <div class="flex items-start justify-between gap-2">
         <div class="min-w-0">
           <strong class="text-amber-100 text-sm">${esc(sc.name)}</strong>${mine ? ' <span class="pill !py-0 !px-1.5 !text-[10px] bg-amber-500/20 text-amber-100">seu bando</span>' : ''}
-          <div class="text-[11px] text-slate-300">${esc(sc.sea)} · Navio: ${esc(sc.ship)} · ${sc.hasFruit ? 'Possui Akuma no Mi' : 'Sem Akuma no Mi'}</div>
+          <div class="text-[11px] text-slate-300">${esc(sc.sea)} · Navio: ${esc(sc.ship)} · ${sc.hasFruit ? 'Possui Fruta do Diabo' : 'Sem Fruta do Diabo'}</div>
         </div>
         <span class="pill !py-0 !px-1.5 !text-[10px] bg-violet-500/20 text-violet-200 tabular-nums shrink-0">${sc.supernovas.length} ${sc.supernovas.length === 1 ? 'nome' : 'nomes'}${mine ? '' : ' · ' + sc.progressPct + '%'}</span>
       </div>
@@ -342,7 +342,7 @@ function renderJogar() {
         </fieldset>
 
         ${withFruit ? `
-        ${fold('fruta', 'Akuma no Mi', pickedFruit ? pickedFruit.name : 'Escolha uma', `
+        ${fold('fruta', 'Fruta do Diabo', pickedFruit ? pickedFruit.name : 'Escolha uma', `
           <div class="flex flex-wrap items-center justify-between gap-2">
             <p class="text-slate-400">O capitão só a encontra no fim do primeiro arco. Até lá, luta com a afinidade.</p>
             <button id="btn-reroll-mythic" type="button" class="px-2.5 py-1 rounded-lg bg-violet-500/20 border border-violet-400/50 text-violet-200 text-[10px] font-semibold">↻ Sortear de novo</button>
@@ -1213,10 +1213,10 @@ function renderMundo() {
     <div class="grid lg:grid-cols-3 gap-4">
       <div class="card p-4 space-y-2 lg:col-span-2">
         <div class="flex flex-wrap items-center justify-between gap-x-3">
-          <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Shichibukai (7 assentos)</h3>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Corsários do Governo (7 assentos)</h3>
           <span class="text-[10px] text-amber-300/90">O jornal conta quando um assento muda de dono</span>
         </div>
-        <div class="p-2 rounded bg-slate-950/80 border border-amber-500/30 text-[10px] text-slate-300"><strong class="text-amber-200">Cargo não se pega à distância.</strong> O trono de um <strong>Yonkou</strong> muda para quem o vence de perto. O assento de <strong>Shichibukai</strong> vem por <strong>convite do Governo</strong>, para quem tem feitos, fama e poder depois do arco 5.</div>
+        <div class="p-2 rounded bg-slate-950/80 border border-amber-500/30 text-[10px] text-slate-300"><strong class="text-amber-200">Cargo não se pega à distância.</strong> O trono de um <strong>Imperador</strong> muda para quem o vence de perto. O assento de <strong>Corsários do Governo</strong> vem por <strong>convite do Governo</strong>, para quem tem feitos, fama e poder depois do arco 5.</div>
         ${playerSeatHtml()}
         <div class="grid sm:grid-cols-2 gap-2 text-xs">
           ${(state.shichibukai || []).map(sh => `
@@ -1233,7 +1233,7 @@ function renderMundo() {
 
       <div class="space-y-4">
         <div class="card p-4 space-y-2">
-          <h3 class="text-xs font-bold uppercase tracking-wider text-rose-300">Yonkou (4 Imperadores · SSS)</h3>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-rose-300">Imperadores (4 · SSS)</h3>
           <div class="space-y-1.5 text-xs">
             ${(state.yonkou || []).map(y => `
               <div class="p-2 rounded bg-slate-900 border border-slate-800 flex items-center justify-between gap-2">
@@ -1336,8 +1336,8 @@ function renderMundo() {
       </div>
     `);
   }));
-  // sh-btn removido: Shichibukai exige convite oficial da Marinha (feitos, fama e poder).
-  // yk-btn removido: Yonkou exige proximidade física, vitória real e coerência com a história.
+  // sh-btn removido: Corsários do Governo exige convite oficial da Marinha (feitos, fama e poder).
+  // yk-btn removido: Imperador exige proximidade física, vitória real e coerência com a história.
   // Controles de sorteio e avanço foram removidos da visão do jogador — somente o Narrador dita o mundo.
   let atlasHost = el.querySelector('#mundo-atlas-host');
   if (!atlasHost) {
@@ -1399,9 +1399,9 @@ function renderBanco() {
       <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-1.5 text-[11px] text-slate-300">
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Ilhas</span><strong class="text-amber-200">${totalIslands.toLocaleString('pt-BR')}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Tripulações</span><strong class="text-amber-200">${(state.otherCrews || []).length}</strong></div>
-        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Shichibukai</span><strong class="text-sky-200">${shichibukaiCount}</strong></div>
-        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Yonkou / Alm.</span><strong class="text-sky-200">${yonkouCount} / ${admiralsCount}</strong></div>
-        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Akuma no Mi</span><strong class="text-violet-200">${(state.fruits || []).length}</strong></div>
+        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Corsários do Governo</span><strong class="text-sky-200">${shichibukaiCount}</strong></div>
+        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Imperadores / Alm.</span><strong class="text-sky-200">${yonkouCount} / ${admiralsCount}</strong></div>
+        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Fruta do Diabo</span><strong class="text-violet-200">${(state.fruits || []).length}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Pessoas conhecidas</span><strong class="text-emerald-200">${(state.npcs || []).filter(n => n && n.status !== 'rumor').length}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Itens Códex</span><strong class="text-amber-200">${typeof ITEMS_CATALOG !== 'undefined' ? ITEMS_CATALOG.length.toLocaleString('pt-BR') : 0}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Bestiário</span><strong class="text-rose-200">${(state.bestiary || []).length}</strong></div>
@@ -1554,7 +1554,7 @@ function wireSavesPanel(root, redraw) {
       `## NPCs & Figuras (${state.npcs.length})`,
       ...state.npcs.map(n => `- ${n.name} [${n.tier || 'D'}] (${n.relation || 'neutro'}, ${n.alive === false ? 'morto' : 'vivo'}) — ${n.culture}`),
       '',
-      `## Akuma no Mi em Circulação (${(state.fruits || []).length})`,
+      `## Frutas do Diabo em Circulação (${(state.fruits || []).length})`,
       ...(state.fruits || []).map(f => `- ${f.name} [${f.tier || 'C'}] (${f.type}, ${f.sea}, ${f.status})`),
       '',
       `## Diário (${state.journal.length})`,
@@ -2261,10 +2261,10 @@ function renderDossie() {
       const bg = enrichBg('item', x);
       return { kind: 'Itens', title: x.item, subtitle: `${x.kind || 'Item'} · Qtd ${x.qty || 1}`, powers: x.traits || '—', background: (bg && bg.loreSummary) || x.background || 'Procedência registrada.', bgMeta: bg, historyLog: x.historyLog || [] };
     } })),
-    ...(state.fruits || []).map(fr => ({ kind: 'Akuma no Mi', build: () => {
-      const x = ensureItemProfile({ ...fr }, fr.name, `Akuma no Mi (${fr.type || 'Rara'})`);
+    ...(state.fruits || []).map(fr => ({ kind: 'Fruta do Diabo', build: () => {
+      const x = ensureItemProfile({ ...fr }, fr.name, `Fruta do Diabo (${fr.type || 'Rara'})`);
       const bg = enrichBg('fruit', x);
-      return { kind: 'Akuma no Mi', title: x.name, subtitle: `${x.type || 'Rara'} · Rank ${x.tier || 'B'}`, powers: x.traits || '—', background: (bg && bg.loreSummary) || x.background || 'Lenda registrada.', bgMeta: bg, historyLog: x.historyLog || [] };
+      return { kind: 'Fruta do Diabo', title: x.name, subtitle: `${x.type || 'Rara'} · Rank ${x.tier || 'B'}`, powers: x.traits || '—', background: (bg && bg.loreSummary) || x.background || 'Lenda registrada.', bgMeta: bg, historyLog: x.historyLog || [] };
     } }))
   ];
 
@@ -2299,7 +2299,7 @@ function renderDossie() {
             <button id="${prefix}-next" type="button" ${page >= pages ? 'disabled' : ''} class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 disabled:opacity-40">Próxima</button>
           </div>`;
   const knownCount = npcCards.filter(c => c.known).length;
-  const cats = Object.keys(npcFilters).concat(['Itens', 'Akuma no Mi']);
+  const cats = Object.keys(npcFilters).concat(['Itens', 'Fruta do Diabo']);
 
   el.innerHTML = `
     <div class="card p-4 sm:p-5 space-y-3 border-amber-500/35">

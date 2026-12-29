@@ -401,9 +401,9 @@ function createEmptyState() {
       { name: 'Fera Blindada da Névoa (rumor)', sea: 'West Blue', tier: 'A', weakness: 'Mira em articulação e distância', seen: false }
     ],
     glossary: [
-      { term: 'Akuma no Mi', def: 'Frutas raras que concedem poder ao custo de perder a capacidade de nadar e fraqueza a Kairouseki.' },
+      { term: 'Fruta do Diabo', def: 'Frutas raras que concedem poder ao custo de perder a capacidade de nadar e fraqueza à Pedra do Mar.' },
       { term: 'Log Pose', def: 'Bússola magnética indispensável para navegar na Grand Line e no Novo Mundo.' },
-      { term: 'Kairouseki', def: 'Pedra do mar que anula usuários de Akuma no Mi em contato físico.' },
+      { term: 'Pedra do Mar', def: 'Pedra que anula usuários de Fruta do Diabo em contato físico.' },
       { term: 'Selo Shinobi (Naruto)', def: 'Ofício raro de certas ilhas deste mesmo mundo; exige aprendizado e fôlego.' },
       { term: 'Voto Amaldiçoado (Jujutsu)', def: 'Pacto com restrição real em troca de desempenho maior.' },
       { term: 'Grimório (Black Clover)', def: 'Livro antigo vinculado à cultura de arquipélagos isolados.' },
@@ -420,7 +420,7 @@ function createEmptyState() {
     survivalState: { water: 85, rations: 80, weather: 'Céu Aberto', stormRisk: 15, log: ['Suprimentos de convés conferidos no início da campanha.'] },
     advancedSystems: {
       // 1-7: Culturas & Poderes
-      fruitMastery: { name: 'Despertar & Maestria de Akuma no Mi', group: 'Culturas & Poderes', status: 'ativo', detail: 'Estágios lentos de domínio com custo físico real.' },
+      fruitMastery: { name: 'Despertar & Maestria da Fruta do Diabo', group: 'Culturas & Poderes', status: 'ativo', detail: 'Estágios lentos de domínio com custo físico real.' },
       specialWeapons: { name: 'Armas Especiais & Forja (E–SSS)', group: 'Culturas & Poderes', status: 'ativo', count: 2, detail: 'Meitō, aço escuro comum e ferramentas amaldiçoadas com peso e manutenção.' },
       shinobiSeals: { name: 'Selos & Técnicas Shinobi (Naruto)', group: 'Culturas & Poderes', status: 'ativo', detail: 'Exige mestre ou pergaminho raro; consome fôlego.' },
       cursedVows: { name: 'Energia Amaldiçoada, Votos & Barreiras (Jujutsu)', group: 'Culturas & Poderes', status: 'ativo', detail: 'Pactos com preço real e áreas fechadas em portos.' },
@@ -487,13 +487,13 @@ function createEmptyState() {
       { item: 'Munição e ferro', price: 140, trend: 'estável' }
     ],
     fruits: [
-      { id: 'fr-1', name: 'Gomu Gomu / Fruta Elástica (rumor)', type: 'Paramecia', tier: 'A', status: 'em circulação', owner: 'Desconhecido', sea: 'East Blue', cost: 'Perda de nado; fraqueza ao mar e Kairouseki', rumorNote: 'Boatos vagos em portos antigos.' },
+      { id: 'fr-1', name: 'Fruta da Borracha (rumor)', type: 'Paramecia', tier: 'A', status: 'em circulação', owner: 'Desconhecido', sea: 'East Blue', cost: 'Perda de nado; fraqueza ao mar e Pedra do Mar', rumorNote: 'Boatos vagos em portos antigos.' },
       { id: 'fr-2', name: 'Mera Mera / Fruta das Chamas (rumor)', type: 'Logia', tier: 'S', status: 'rumor', owner: 'Desconhecido', sea: 'Grand Line', cost: 'Perda de nado; exposição extrema se descoberta', rumorNote: 'Caçadores comentam rastro de fogo em rotas fechadas.' },
       { id: 'fr-3', name: 'Ope Ope / Fruta Cirúrgica (rumor)', type: 'Paramecia', tier: 'SSS', status: 'rumor', owner: 'Desconhecido', sea: 'North Blue', cost: 'Consumo brutal de estamina e perda de nado', rumorNote: 'Procurada por facções e mercado clandestino.' },
       { id: 'fr-4', name: 'Hie Hie / Fruta do Gelo (rumor)', type: 'Logia', tier: 'SS', status: 'rumor', owner: 'Desconhecido', sea: 'Grand Line', cost: 'Perda de nado; alto interesse do Governo Mundial', rumorNote: 'Sem confirmação recente nos Blues.' },
       { id: 'fr-5', name: 'Zoan do Lobo das Cinzas (original)', type: 'Zoan', tier: 'B', status: 'em circulação', owner: 'Desconhecido', sea: 'West Blue', cost: 'Instinto agressivo sob cansaço e perda de nado', rumorNote: 'Mencionada em leilão discreto fora do alcance da Marinha.' },
       { id: 'fr-6', name: 'Selo / Fruta da Tranca (original)', type: 'Paramecia', tier: 'C', status: 'rumor', owner: 'Desconhecido', sea: 'South Blue', cost: 'Exige contato físico e perda de nado', rumorNote: 'Ligada a rumores de ilhas com cultura de selos.' },
-      { id: 'fr-7', name: 'Fruta da Névoa Sombria (original)', type: 'Logia', tier: 'S', status: 'rumor', owner: 'Desconhecido', sea: 'Novo Mundo', cost: 'Perda de nado; vulnerabilidade a vento forte e Kairouseki', rumorNote: 'Lenda distante de navegadores.' },
+      { id: 'fr-7', name: 'Fruta da Névoa Sombria (original)', type: 'Logia', tier: 'S', status: 'rumor', owner: 'Desconhecido', sea: 'Novo Mundo', cost: 'Perda de nado; vulnerabilidade a vento forte e Pedra do Mar', rumorNote: 'Lenda distante de navegadores.' },
       { id: 'fr-8', name: 'Zoan Mítica da Garça de Ferro (original)', type: 'Zoan Mítica', tier: 'SS', status: 'rumor', owner: 'Desconhecido', sea: 'Novo Mundo', cost: 'Custo severo no corpo e perda de nado', rumorNote: 'Apenas rumor de taverna.' }
     ],
     rareEvents: [],
@@ -3005,7 +3005,7 @@ function proQuickSearch(query) {
   const push = (kind, title, tab) => { if (hits.length < 25) hits.push({ kind, title, tab }); };
   (typeof ALL_ISLANDS !== 'undefined' ? ALL_ISLANDS : []).filter(i => (i.name + ' ' + (i.sea || '')).toLowerCase().includes(q)).slice(0, 6).forEach(i => push('Ilha', `${i.name} (${i.sea})`, 'mundo'));
   (state && Array.isArray(state.npcs) ? state.npcs : []).filter(c => c && String(c.name || '').toLowerCase().includes(q)).slice(0, 6).forEach(c => push(c.status === 'rumor' ? 'Boato' : 'Pessoa', c.name, 'dossie'));
-  (typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG : []).filter(f => f.name.toLowerCase().includes(q)).slice(0, 4).forEach(f => push('Akuma no Mi', f.name, 'codex'));
+  (typeof FRUITS_CATALOG !== 'undefined' ? FRUITS_CATALOG : []).filter(f => f.name.toLowerCase().includes(q)).slice(0, 4).forEach(f => push('Fruta do Diabo', f.name, 'codex'));
   (typeof JUTSUS_CATALOG_3000 !== 'undefined' ? JUTSUS_CATALOG_3000 : []).filter(j => (j.name + ' ' + j.category + ' ' + j.nature).toLowerCase().includes(q)).slice(0, 4).forEach(j => push('Jutsu', `${j.name} (${j.category} · ${j.rank})`, 'codex'));
   (typeof JUJUTSU_CATALOG !== 'undefined' ? JUJUTSU_CATALOG : []).filter(j => (j.name + ' ' + j.category + ' ' + j.grade).toLowerCase().includes(q)).slice(0, 4).forEach(j => push('Jujutsu Kaisen', `${j.name} (${j.category} · ${j.grade})`, 'codex'));
   (typeof UNIVERSAL_POWERS_4 !== 'undefined' ? UNIVERSAL_POWERS_4 : []).filter(p => (p.system + ' ' + p.sub + ' ' + p.stage).toLowerCase().includes(q)).slice(0, 4).forEach(p => push(p.system, `${p.stage} (${p.sub})`, 'codex'));
