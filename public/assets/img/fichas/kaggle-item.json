@@ -3206,5 +3206,13 @@
     "fonte": "kaggle",
     "aparencia": "",
     "arquivo": "assets/img/itens/sino-de-cinza-baixa-tec-perdida-2.webp"
+  },
+  {
+    "id": "ITEM-016",
+    "nome": "Algema Curta de Pedra do Mar",
+    "tipo": "item",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/itens/algema-de-kairouseki-curto.webp"
   }
 ]

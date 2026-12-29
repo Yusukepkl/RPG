@@ -342,5 +342,21 @@
     "fonte": "kaggle",
     "aparencia": "",
     "arquivo": "assets/img/poderes/disciplina-e-controle-do-gene.webp"
+  },
+  {
+    "id": "JJ-001",
+    "nome": "Vão que Não Encosta",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/ilimitado-infinito.webp"
+  },
+  {
+    "id": "JJ-002",
+    "nome": "Puxão do Redemoinho Seco",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/lapso-da-tecnica-azul.webp"
   }
 ]

@@ -5,7 +5,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/atois-dos-despertos.md",
     "aparencia": "Autômato alto metálico antigo cinza-azulado parado imóvel entre rochas geladas costeiras com pequeno farol âmbar frontal, ao lado de âncora caída para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real. Ambiente natural amplo e proporção visível ao lado.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/sentinela-caca-ferro.webp"
   },
   {
     "id": "ATO-BST-dinossauro-terra-selvagem",
