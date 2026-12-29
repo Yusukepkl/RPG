@@ -1,0 +1,255 @@
+{
+  "lote": 57,
+  "nomes": {
+    "RUN-CRT-escudeiro-da-lamina": {
+      "nome": "Gino Pedra-Seca",
+      "trocar": [],
+      "antigo": "Escudeiro da Lâmina"
+    },
+    "RUN-CRT-cacadora-brutal": {
+      "nome": "Brígida Corta-Trilha",
+      "trocar": [],
+      "antigo": "Caçadora Brutal"
+    },
+    "RUN-CRT-cavaleira-colerica": {
+      "nome": "Nádia Casco-Duro",
+      "trocar": [],
+      "antigo": "Cavaleira Colérica"
+    },
+    "RUN-CRT-balisticobo": {
+      "nome": "Caldeira Boca-de-Tiro",
+      "trocar": [],
+      "antigo": "Balísticobô"
+    },
+    "RUN-CRT-mimica-mecanizada": {
+      "nome": "Vânia Mão-de-Dobra",
+      "trocar": [],
+      "antigo": "Mímica Mecanizada"
+    },
+    "RUN-CRT-equipaniaco-armado": {
+      "nome": "Tonho Chave-de-Grifa",
+      "trocar": [],
+      "antigo": "Equipaníaco Armado"
+    },
+    "RUN-CRT-espreitador-eternebroso": {
+      "nome": "Enguiço de Estiva",
+      "trocar": [],
+      "antigo": "Espreitador Eternebroso"
+    },
+    "RUN-CRT-assombrofera": {
+      "nome": "Mastim de Salobra",
+      "trocar": [],
+      "antigo": "Assombrofera"
+    },
+    "RUN-CRT-cavaleiro-do-crepusculo": {
+      "nome": "Rondante da Catraca",
+      "trocar": [],
+      "antigo": "Cavaleiro do Crepúsculo"
+    },
+    "RUN-CRT-observador-inoportuno": {
+      "nome": "Fofoqueiro de Escotilha",
+      "trocar": [],
+      "antigo": "Observador Inoportuno"
+    },
+    "RUN-CRT-rex-destruido": {
+      "nome": "Cação de Caldeira",
+      "trocar": [],
+      "antigo": "Rex Destruído"
+    },
+    "RUN-CRT-lorde-honroso": {
+      "nome": "Heitor Sola-Reta",
+      "trocar": [],
+      "antigo": "Lorde Honroso"
+    },
+    "RUN-CRT-rastreadora-fervente": {
+      "nome": "Lívia Bota-de-Lama",
+      "trocar": [],
+      "antigo": "Rastreadora Fervente"
+    },
+    "RUN-CRT-cithria-dama-das-nuvens": {
+      "nome": "Teresa Voo-Largo",
+      "trocar": [],
+      "antigo": "Cithria, Dama das Nuvens"
+    },
+    "RUN-CRT-escudeira-penitente": {
+      "nome": "Marta Turno-Frio",
+      "trocar": [],
+      "antigo": "Escudeira Penitente"
+    },
+    "RUN-CRT-cavaleiro-galante": {
+      "nome": "Otávio Peito-Aberto",
+      "trocar": [],
+      "antigo": "Cavaleiro Galante"
+    },
+    "RUN-CRT-rei-jarvan-iii": {
+      "nome": "Dom Gaspar da Serra",
+      "trocar": [],
+      "antigo": "Rei Jarvan III"
+    },
+    "RUN-CRT-petricornio-imponente": {
+      "nome": "Gavião-de-Fardo",
+      "trocar": [],
+      "antigo": "Petricórnio Imponente"
+    },
+    "RUN-CRT-lanchinho-de-dragao": {
+      "nome": "Carneiro Toca-Sino",
+      "trocar": [],
+      "antigo": "Lanchinho de Dragão"
+    },
+    "RUN-CRT-esquadrilha-de-rapina": {
+      "nome": "Turma do Poleiro-Alto",
+      "trocar": [],
+      "antigo": "Esquadrilha de Rapina"
+    },
+    "RUN-CRT-dracoguarda-destruido": {
+      "nome": "Lanceiro de Cumeeira",
+      "trocar": [],
+      "antigo": "Dracoguarda Destruído"
+    },
+    "RUN-CRT-inquisidor-draklorn": {
+      "nome": "Vitorino Tranca-Paiol",
+      "trocar": [],
+      "antigo": "Inquisidor Draklorn"
+    },
+    "RUN-CRT-musicos-de-batalha": {
+      "nome": "Batuque da Ponte",
+      "trocar": [],
+      "antigo": "Músicos de Batalha"
+    },
+    "RUN-CRT-zinneia-crescendo-de-aco": {
+      "nome": "Soraia Compasso-Fino",
+      "trocar": [],
+      "antigo": "Zinneia, Crescendo de Aço"
+    },
+    "RUN-CRT-lamina-florescente": {
+      "nome": "Rute Poda-Fina",
+      "trocar": [],
+      "antigo": "Lâmina Florescente"
+    },
+    "RUN-CRT-defensor-costeiro": {
+      "nome": "Hélio Sopra-Búzio",
+      "trocar": [],
+      "antigo": "Defensor Costeiro"
+    },
+    "RUN-CRT-dancarina-das-fitas": {
+      "nome": "Tânia Giro-de-Telha",
+      "trocar": [],
+      "antigo": "Dançarina das Fitas"
+    },
+    "RUN-CRT-protetor-sagrado": {
+      "nome": "Anselmo Zela-Fonte",
+      "trocar": [],
+      "antigo": "Protetor Sagrado"
+    },
+    "RUN-CRT-aprendiz-das-sombras": {
+      "nome": "Renato Telha-Muda",
+      "trocar": [],
+      "antigo": "Aprendiz das Sombras"
+    },
+    "RUN-CRT-gotinha-dancante": {
+      "nome": "Bolinha de Cacimba",
+      "trocar": [],
+      "antigo": "Gotinha Dançante"
+    },
+    "RUN-CRT-cardume-disperso": {
+      "nome": "Piabas de Farol",
+      "trocar": [],
+      "antigo": "Cardume Disperso"
+    },
+    "RUN-CRT-quebra-pedras": {
+      "nome": "Braz Racha-Laje",
+      "trocar": [],
+      "antigo": "Quebra-pedras"
+    },
+    "RUN-CRT-azupora": {
+      "nome": "Curió-de-Crista",
+      "trocar": [],
+      "antigo": "Azuporã"
+    },
+    "RUN-CRT-lasquinha": {
+      "nome": "Seixinho Rola-Morro",
+      "trocar": [],
+      "antigo": "Lasquinha"
+    },
+    "RUN-CRT-ibex-amedrontado": {
+      "nome": "Cabrito Casco-Tonto",
+      "trocar": [],
+      "antigo": "Íbex Amedrontado"
+    },
+    "RUN-CRT-espia-da-rosa-negra": {
+      "nome": "Odete Lacre-Baixo",
+      "trocar": [],
+      "antigo": "Espiã da Rosa Negra"
+    },
+    "RUN-CRT-atakhan-emissario-da-devastacao": {
+      "nome": "Bramor, Bicho do Cadeado",
+      "trocar": [],
+      "antigo": "Atakhan, Emissário da Devastação"
+    },
+    "RUN-CRT-estrategista-indomavel": {
+      "nome": "Regina Carta-Seca",
+      "trocar": [],
+      "antigo": "Estrategista Indomável"
+    },
+    "RUN-CRT-espinho-da-rosa": {
+      "nome": "Ivo Recado-Frio",
+      "trocar": [],
+      "antigo": "Espinho da Rosa"
+    },
+    "RUN-CRT-desafiador-emerito": {
+      "nome": "Valdir Areia-Velha",
+      "trocar": [],
+      "antigo": "Desafiador Emérito"
+    },
+    "RUN-CRT-desafiadora-destruida": {
+      "nome": "Dulce Círculo-Quebrado",
+      "trocar": [],
+      "antigo": "Desafiadora Destruída"
+    },
+    "RUN-CRT-skatista-sagaz": {
+      "nome": "Davi Roda-de-Cobre",
+      "trocar": [],
+      "antigo": "Skatista Sagaz"
+    },
+    "RUN-CRT-chireano-do-sumidouro": {
+      "nome": "Orelhudo de Bueiro",
+      "trocar": [],
+      "antigo": "Chireano do Sumidouro"
+    },
+    "RUN-CRT-perfeccionista-pratica": {
+      "nome": "Denise Paquímetro-Fino",
+      "trocar": [],
+      "antigo": "Perfeccionista Prática"
+    },
+    "RUN-CRT-adaptatron-3000": {
+      "nome": "Trocão de Três Braços",
+      "trocar": [],
+      "antigo": "Adaptatron 3000"
+    },
+    "RUN-CRT-bumbuino": {
+      "nome": "Saguizinho de Pavio",
+      "trocar": [],
+      "antigo": "Bumbuíno"
+    },
+    "RUN-CRT-trocobo-defeituoso": {
+      "nome": "Baleiro Troca-Peça",
+      "trocar": [],
+      "antigo": "Trocobô Defeituoso"
+    },
+    "RUN-CRT-aprendiz-de-cronomante": {
+      "nome": "Nabil Hora-de-Areia",
+      "trocar": [],
+      "antigo": "Aprendiz de Cronomante"
+    },
+    "RUN-CRT-ceifeiro-baccai": {
+      "nome": "Foiceiro de Cova-Seca",
+      "trocar": [],
+      "antigo": "Ceifeiro Baccai"
+    },
+    "RUN-CRT-saqueador-sanguinario": {
+      "nome": "Ramiro Fura-Odre",
+      "trocar": [],
+      "antigo": "Saqueador Sanguinário"
+    }
+  }
+}
