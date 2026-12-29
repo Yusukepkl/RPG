@@ -150,8 +150,9 @@ const fakeServer = (plan) => page.eval(`(() => {
 async function fresh(plan, mode = 'auto') {
   await page.openGame();
   await page.eval(`(async () => { localStorage.clear(); const dbs = await indexedDB.databases(); await Promise.all(dbs.map(d => new Promise(done => { const q = indexedDB.deleteDatabase(d.name); q.onsuccess = q.onerror = q.onblocked = done; }))); })()`);
-  // O acervo do teste vale desde o primeiro script: o jogo pode pedir o índice antes do servidor falso entrar.
-  const early = await page.send('Page.addScriptToEvaluateOnNewDocument', { source: `(() => { const real = window.fetch.bind(window); const list = ${JSON.stringify(JSON.stringify(plan.acervo || []))}; window.fetch = (u, i) => (u === '/assets/img/indice.json' ? Promise.resolve(Response.json(JSON.parse(list))) : real(u, i)); })()` });
+  // O acervo e a resposta do servidor de imagens valem desde o primeiro script: o jogo pode perguntar
+  // antes do servidor falso entrar (aí o servidor local, sem chave, dizia "indisponível" e sumia o botão).
+  const early = await page.send('Page.addScriptToEvaluateOnNewDocument', { source: `(() => { const real = window.fetch.bind(window); const list = ${JSON.stringify(JSON.stringify(plan.acervo || []))}; const plan = JSON.parse(${JSON.stringify(JSON.stringify({ available: plan.available, reason: plan.reason, period: plan.period, remaining: plan.remaining, code: plan.code }))}); window.fetch = (u, i) => { if (u === '/assets/img/indice.json') return Promise.resolve(Response.json(JSON.parse(list))); if (u === '/api/ilustracao/status') { if (plan.code && ((i && i.headers) || {})['X-Codigo'] !== plan.code) return Promise.resolve(Response.json({ ok: true, available: false, reason: 'sem-codigo', period: 'mes', remaining: 0 })); return Promise.resolve(Response.json({ ok: true, available: plan.available !== false, reason: plan.reason || '', period: plan.period, dailyLimit: 20, remaining: plan.remaining ?? 20 })); } return real(u, i); }; })()` });
   await page.openGame();
   await page.send('Page.removeScriptToEvaluateOnNewDocument', { identifier: early.identifier });
   await fakeServer(plan);
