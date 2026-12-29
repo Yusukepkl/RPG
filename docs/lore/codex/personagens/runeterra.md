@@ -6489,303 +6489,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-cacadora-implacavel — Caçadora Implacável
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Perseguidora contratada por mercadores para recuperar mercadorias roubadas antes que os ladrões sumam nas dunas.
-**Aparência:** Mulher enxuta de lenço escuro cobrindo o pescoço, lança de arremesso nas costas e olhos estreitos acostumados ao clarão.
+**Papel:** Perseguidora paga por donos de comboio para alcançar ladrão de carga antes que os fardos sumam nas quebradas do deserto.
+**Aparência:** Mulher alta de trança presa sob boina de feltro cinza, gibão de couro batido cor de ferrugem, boleadeiras de chumbo presas no quadril e botas altas rachadas de sal.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Rastreadora contratada por mercadores de Nashramae e Vekaura em Shurima; rival profissional de Sivir e da Trituradora Impiedosa na perseguição a ladrões de caravana pelo deserto.
-**Voz:** Curta e gelada, não negocia depois que aceitou o serviço e odeia ser interrompida na trilha. Confere a ponta da lança.
-**Fonte:** lor/set4/04SH103
-- "Eles têm três horas de vantagem e cavalos cansados. Fique no oásis que eu trago as caixas antes de escurecer."
+**Laços:** Pega serviços de captura entre Nashramae e Vekaura em Shurima; topa direto com Sivir e a Trituradora Impiedosa quando a recompensa vale o trote sob sol forte.
+**Voz:** Econômica e fria, não rebate barganha depois que aperta a mão do cliente e não suporta pitaco na estrada. Testa o nó da boleadeira no polegar.
+**Fonte:** criação do jogo
+- "Eles saíram com carroça pesada e pouco fôlego no calor. Segura o chá que antes da estrela da noite o frete tá de volta."
 
 ## RUN-CRT-preservacionista — Preservacionista
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Restaurador paciente que limpa mosaicos rachados, cola cacos de cerâmica e cataloga relíquias antes que a areia as apague.
-**Aparência:** Homem tranquilo de avental empoeirado, lupa pendurada no pescoço e caixa pequena cheia de escovas macias e cola de resina.
+**Papel:** Artífice paciente que junta caco de azulejo rachado, raspa crosta de sal e cataloga cerâmica antiga antes que o vento moa tudo em pó.
+**Aparência:** Homem barrigudo de camisa xadrez desbotada, boné de aba dobrada para trás, óculos de duas lentes articuladas e bandeja de lata cheia de pincéis de pelo duro e pote de breu claro.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Restaurador paciente das ruínas de Shurima que trabalha lado a lado com a Exploradora das Ruínas sob o legado erudito de Nasus; recupera mosaicos antes que bandos de Xerath os reduzam a pó.
-**Voz:** Suave e cuidadosa, fala de objetos antigos como quem cuida de livros raros. Limpa um caco pintado com o polegar.
-**Fonte:** lor/set4/04SH104
-- "Todo mundo quer achar ouro, mas um prato quebrado conta como a família jantava. Se você não pisar, eu consigo colar."
+**Laços:** Ronda as escavações de Shurima em parceria com a Exploradora das Ruínas, honrando o jeito cuidadoso de catalogar de Nasus; corre para salvar mosaico antes que os seguidores de Xerath quebrem tudo.
+**Voz:** Calma e cheia de ternura por coisa miúda, discute louça velha como se fosse retrato de parente. Gira um pedaço de prato sob o sol.
+**Fonte:** criação do jogo
+- "Ouro todo mundo derrete numa hora, mas esse risco na borda diz quanto custava o trigo há séculos. Tira o cotovelo daí que eu ainda colo."
 
 ## RUN-CRT-larapia-de-vekaura — Larápia de Vekaura
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedora de carteiras das vielas de Vekaura que conhece cada telhado baixo e troca bolsas roubadas por pão fresco.
-**Aparência:** Jovem magra de pano leve amarrado na cabeça, sandálias silenciosas e dedos ágeis sempre escondidos nas dobras da capa.
+**Papel:** Punga ligeira dos mercados de Vekaura que corre pela beira dos toldos e transforma bolsa descuidada em pão quente antes do almoço.
+**Aparência:** Moça baixa de cabelo curto tingido de ruivo-escuro, calça folgada verde-limão, avental virado para trás com bolsos secretos e pulseiras de pano para não fazer tilintado.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Batedora ágil das vielas de Vekaura em Shurima que cresce sob a sombra dos becos frequentados por Akshan e pelo Errante de Vekaura; foge dos cobradores da cidade e dos guardas da Ordem Solar.
-**Voz:** Maliciosa e ligeira, conversa olhando por cima do ombro para conferir onde estão os guardas. Joga uma moeda de mão em mão.
-**Fonte:** lor/set4/04SH125
-- "Se você deixou a bolsa aberta no meio da feira, a culpa não é minha. Relaxa, eu só levei as moedas soltas."
+**Laços:** Se cria nos mesmos telhados apertados de Vekaura em Shurima por onde circulam Akshan e o Errante de Vekaura; despista os fiscais do cais e a ronda da capital com facilidade.
+**Voz:** Debochada e miúda, conversa piscando para o lado errado para conferir onde está o guarda. Faz uma argola de cobre sumir entre os nós dos dedos.
+**Fonte:** criação do jogo
+- "Feira lotada não perdoa cordão frouxo no bolso. Pode conferir aí que eu deixei as chaves da casa e só levei o troco da cebola."
 
 ## RUN-CRT-errante-de-vekaura — Errante de Vekaura
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Viajante solitário que conhece os atalhos entre os bazares de Vekaura e cobra barato para guiar quem não quer ser visto.
-**Aparência:** Homem magro de manto bege remendado, cajado curto de madeira seca e rosto coberto por pano até o nariz.
+**Papel:** Andarilho discreto que sabe de cor cada passagem estreita entre os pátios de Vekaura e cobra barato para guiar forasteiro sem dar na vista.
+**Aparência:** Homem seco de colete cinza-chumbo por cima de camisa vermelha desbotada, chapéu de feltro surrado puxado sobre as orelhas, sandálias de pneu velho e uma bengala de bambu rachado.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Guia discreto dos bazares de Vekaura em Shurima conhecido pela Larápia e pelo Brutamontes de Vekaura; vende rotas seguras para viajantes evitando bandos de senhores da guerra locais caçados por Akshan.
-**Voz:** Baixa e despreocupada, nunca pergunta o motivo da viagem e só combina o ponto de encontro. Ajusta o lenço no rosto.
-**Fonte:** lor/set4/04SH128
-- "Eu não quero saber de quem você está fugindo. Me paga na saída do muro e pisa exatamente onde eu pisar."
+**Laços:** Cruza recado com a Larápia de Vekaura e o Brutamontes de Vekaura nos cantos escuros de Vekaura em Shurima; vende desvio seguro longe dos valentões que Akshan costuma caçar.
+**Voz:** Sonolenta e despreocupada, nunca faz pergunta sobre dívida alheia e só marca esquina e hora. Bate a ponta do bambu num tijolo solto.
+**Fonte:** criação do jogo
+- "Teu assunto com a guarda não me interessa. Põe duas moedas aqui, entra na sombra do toldo e não fala comigo até sair do portão."
 
 ## RUN-CRT-brutamontes-de-vekaura — Brutamontes de Vekaura
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Segurança de taverna e carregador de fardos pesados nos becos comerciais de Vekaura.
-**Aparência:** Homem enorme de braços grossos queimados de sol, colete de couro aberto e corrente curta enrolada no punho.
+**Papel:** Vigia de porta de taverna e carregador de pipa pesada nos pátios mercantis de Vekaura, resolvendo confusão antes que vire prejuízo.
+**Aparência:** Gigante careca de bigode espesso em ferradura, bata branca sem manga manchada de vinho barato, faixa preta larga na barriga e um pedaço de cabo de âncora enrolado no antebraço.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Segurança corpulento das tavernas de Vekaura em Shurima que mantém a ordem ao lado do Errante de Vekaura; já trocou farpas com mercenários de Sivir e evita confusão com sentinelas como Akshan.
-**Voz:** Grossa e preguiçosa, prefere resolver briga com um empurrão no ombro para não ter que varrer cadeira quebrada. Estala os dedos.
-**Fonte:** lor/set4/04SH129
-- "A briga de vocês é da porta para fora. Se quebrar mais uma mesa aqui dentro, eu cobro dos dois."
+**Laços:** Mantém a porta inteira nos becos de Vekaura em Shurima junto ao Errante de Vekaura; já peitou contratado de Sivir na base do empurrão e evita cruzar o caminho de Akshan.
+**Voz:** Grave e devagarinho, detesta briga de garrafa porque sempre sobra vidro para ele varrer no fim da noite. Apoia o cotovelo na viga da porta.
+**Fonte:** criação do jogo
+- "Bate-boca de faca é da soleira para a rua. Se trincar mais um banco meu, sai os dois sem camisa e sem o troco da bebida."
 
 ## RUN-CRT-enxame-ruidoso — Enxame Ruidoso
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Nuvem de insetos zumbidores das fendas secas que avança sobre acampamentos mal iluminados atrás de suor e comida.
-**Aparência:** Centenas de besouros escuros de asas rígidas que escurecem o ar por alguns segundos ao cruzar as dunas.
+**Papel:** Praga alada de insetos duros que desce das fendas quentes em bloco para devorar resto de ração, couro úmido e suor de comboio.
+**Aparência:** Bando fechado de milhares de besouros metálicos cor de cobre sujo, com élitros serrilhados que estalam no ar e viram uma mancha zunindo sobre a areia.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Praga voraz das fendas secas de Shurima nascida perto das zonas tocadas pelo Vazio de Rek'Sai e Bel'Veth; atormenta caravanas e exige alerta constante do Vigilante do Sai.
-**Voz:** Não fala; anuncia a passagem com um zumbido grosso e contínuo que abafa qualquer conversa no acampamento. Circula a fogueira.
-**Fonte:** lor/set4/04SH137
-- "(Desce em espiral barulhenta sobre os sacos de grãos, espalha poeira e some no vento assim que a fumaça sobe.)"
+**Laços:** Brotam perto das galerias podres ligadas a Rek'Sai e Bel'Veth no deserto de Shurima; obrigam o Vigilante do Sai a manter fogueira verde acesa em toda parada.
+**Voz:** Não fala; enche o ouvido com um zumbido grosso de madeira sendo serrada que faz mula disparar no escuro. Gira em redor da fumaça.
+**Fonte:** criação do jogo
+- "(Despenca em redemoinho estridente sobre um saco furado de cevada, bate carapaça contra lata vazia e foge quando o facho sobe.)"
 
 ## RUN-CRT-icone-decadente — Ícone Decadente
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Antigo cortesão consumido pela Névoa que ainda recita elogios vazios a si mesmo nos salões rachados de Helia.
-**Aparência:** Espectro esguio de casaco de veludo esfarrapado, rosto pálido rachado como porcelana e taça quebrada presa aos dedos.
+**Papel:** Antigo cortesão de salão que definhou na neblina fria e ainda repete elogios a si mesmo diante de bancos quebrados nos pátios de Helia.
+**Aparência:** Aparição alta e magra de peruca grisalha caída para o lado, gibão roxo com mangas puídas e renda amarelada de mofo, queixo trincado feito louça velha e um leque de ossinho sem metade das varetas.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Cortesão fantasma das ruínas de Helia consumido pela vaidade da antiga corte de Camavor de Viego; vaga pelos salões quebrados alheio ao aviso silencioso de Kindred e ao desprezo de Kalista.
-**Voz:** Afetada e melancólica, suspira no meio das frases como se ainda esperasse aplauso de uma sala vazia. Ajeita a gola rasgada.
-**Fonte:** lor/set4/04SI003
-- "Olhe bem para este bordado antes que a névoa o desmanche. Já houve quem pagasse um barco inteiro por um convite meu."
+**Laços:** Resto vaidoso da corte perdida de além-mar arrastada por Viego para Helia Arruinada (Ilhas das Sombras); passa longe do alerta silencioso de Kindred e leva desprezo direto de Kalista.
+**Voz:** Exagerada e cheia de suspiros, declama para plateia vazia esperando salva de palmas que não vem. Abana o leque desdentado perto do peito.
+**Fonte:** criação do jogo
+- "Repara no corte desta manga antes que o salitre termine o serviço. Já teve nobre empenhando navio inteiro só para entrar no meu baile."
 
 ## RUN-CRT-as-asas-e-a-onda — As Asas e a Onda
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Dupla de espíritos errantes que acompanha náufragos perto dos recifes de Helia, um vigiando do alto e outro sob a espuma.
-**Aparência:** Vulto alado de penas cinzentas planando sobre uma figura translúcida coberta de algas pálidas e água escura.
+**Papel:** Dupla de vultos antigos que ronda os recifes de Helia atrás de náufrago perdido, um gritando do nevoeiro de cima e outro rindo da espuma embaixo.
+**Aparência:** Em cima plana um pássaro ossudo de asas cinzas feitas de madeira e pano podre; logo abaixo desliza uma silhueta baixa sem pernas, coberta de mexilhão e alga branca brilhando no frio.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Dupla de espíritos antigos da morte aparentados ao domínio de Kindred nas Ilhas das Sombras; acompanham náufragos de Helia longe da ganância cruel de Thresh e de Karthus.
-**Voz:** Alternada entre um sussurro agudo do alto e um murmúrio abafado vindo da água, nunca falam ao mesmo tempo. Cercam o casco.
-**Fonte:** lor/set4/04SI004
-- "Quem cai da prancha perto destas pedras escolhe o vento frio ou a maré funda. Os dois levam ao mesmo cais."
+**Laços:** Ecoam o ofício antigo de Kindred pelos arrecifes de Helia Arruinada (Ilhas das Sombras), escoltando quem caiu no mar antes que vire caça fácil de Thresh ou Karthus.
+**Voz:** Dividida em duas falas secas, um piado metálico do alto seguido de borbulha abafada na tona. Rodopiam sobre o leme quebrado.
+**Fonte:** criação do jogo
+- "Quem escapa da prancha nestas pedras só escolhe o vento cortante ou a água parada. No fim da maré, o cais é o mesmo."
 
 ## RUN-CRT-mae-mascarada — Mãe Mascarada
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Aparição serena que vaga pelas ruínas de Helia recolhendo almas assustadas sob a promessa de abrigo.
-**Aparência:** Mulher altíssima de vestido escuro comprido, máscara branca sem boca e mãos finas estendidas em gesto acolhedor.
+**Papel:** Figura quieta que vaga entre as paredes quebradas de Helia oferecendo repouso e colo falso a espíritos perdidos depois da tempestade.
+**Aparência:** Aparição comprida de xaile cinzento feito lona molhada, avental de cânhamo rasgado, rosto tampado por oval liso de gesso sem olhos nem boca e mãos enluvadas de azul-pálido.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Entidade antiga das máscaras da morte venerada em segredo nas Ilhas das Sombras e ligada à origem de Kindred; recolhe espíritos assustados antes que caiam nas correntes de Thresh.
-**Voz:** Doce e fria ao mesmo tempo, soa como canção de ninar cantada dentro de um poço fundo. Inclina a máscara devagar.
-**Fonte:** lor/set4/04SI013
-- "Tire esse peso dos ombros e venha para dentro. Aqui ninguém precisa correr atrás de barco nenhum."
+**Laços:** Lembrança antiga venerada em segredo nas Ilhas das Sombras e aparentada às histórias de Kindred; recolhe almas assustadas de Helia antes que caiam nas correntes de Thresh.
+**Voz:** Macia e gelada, soa como cantiga cantada para ninguém no fundo de um porão cheio d'água. Pende o rosto liso para o lado.
+**Fonte:** criação do jogo
+- "Larga essa corda encharcada e entra debaixo do toldo. Aqui ninguém vai te cobrar vigia nem turno de remo."
 
 ## RUN-CRT-parasita-espiritual — Parasita Espiritual 
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Entidade miúda da Névoa que gruda na sombra de viajantes exaustos para roubar o calor do corpo durante o sono.
-**Aparência:** Criatura fina e pálida de membros compridos que se cola às costas como uma capa rasgada de fumaça verde.
+**Papel:** Praga magricela da bruma fria que gruda na sombra de marujo cansado para chupar calor durante o cochilo e deixar o corpo mole.
+**Aparência:** Bicho pálido do tamanho de uma criança pequena, com braços de ventosa achatada, dorso cinza-esverdeado que lembra pano ensopado e olhos estreitos sem pálpebra.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Entidade parasita da Névoa Negra que se apega a náufragos nas costas de Helia sob o rastro de Viego; evitada pelos monges sobreviventes como Yorick e caçada por Lucian e Senna.
-**Voz:** Não fala; solta um chiado úmido perto da orelha sempre que a vítima tenta acender uma fogueira. Encolhe-se na sombra.
-**Fonte:** lor/set4/04SI016
-- "(Escorre pela parede úmida sem fazer barulho, agarra a barra do casaco e faz o ar ao redor gelar de repente.)"
+**Laços:** Rasteja na esteira gelada que Viego deixou sobre Helia Arruinada (Ilhas das Sombras); repelida pelos cantos secos de Yorick e perseguida sem descanso por Lucian e Senna.
+**Voz:** Não fala; solta chiado de ferro frio mergulhado em balde quando alguém risca fósforo por perto. Cola o corpo no canto da parede.
+**Fonte:** criação do jogo
+- "(Desliza mudo pela tábua molhada, prende as mãos geladas no calcanhar do vigia e apaga o calor da lamparina ao lado.)"
 
 ## RUN-CRT-hidravinha-intrusa — Hidravinha Intrusa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Planta rasteira tocada pela Ruína que brota nas rachaduras dos píeres de Helia e agarra tornozelos desatentos.
-**Aparência:** Trepadeira grossa de folhas pretas brilhantes, espinhos curvos e brotos que se abrem como bocas úmidas.
+**Papel:** Trepadeira espinhosa nascida nas rachaduras do cais de Helia que dispara ramos pelos buracos da madeira para prender bota e derrubar invasor.
+**Aparência:** Maço grosso de caules cinza-esverdeados com pontas vermelhas parecendo unhas tortas, seiva viscosa escorrendo pela casca e bolotas fechadas que estalam feito pinça.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Planta voraz nascida da corrupção que Viego espalhou por Helia nas Ilhas das Sombras; cresce descontrolada fora dos bosques protegidos por Maokai e ataca barcos de Águas de Sentina.
-**Voz:** Não fala; estala os caules fibrosos como corda molhada sendo puxada antes de lançar um ramo. Enrola-se numa estaca.
-**Fonte:** lor/set4/04SI053
-- "(Estica três ramos espinhosos pelas frestas do assoalho, aperta a bota do invasor e puxa com força para o chão.)"
+**Laços:** Brota da podridão que Viego despejou sobre as Ilhas das Sombras; alastra longe dos bosques guardados por Maokai e vive dando trabalho a barqueiros vindos de Águas de Sentina.
+**Voz:** Não fala; estala fibra úmida como cabo de vela esticando demais antes do estouro. Se enrosca em torno de um cabeço de amarração.
+**Fonte:** criação do jogo
+- "(Varre três gavinhas cheias de espinho pelas frestas do píer, enrosca na perna de quem desceu do bote e puxa para a madeira molhada.)"
 
 ## RUN-CRT-soldada-camavorana — Soldada Camavorana
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guerreira antiga presa à disciplina de um reino extinto que ainda monta guarda diante de portões sem muro.
-**Aparência:** Mulher pálida de armadura escura elegante, espada fina de guarda trabalhada e capa verde rasgada na barra.
+**Papel:** Guerreira morta presa ao hábito de um reino que já virou pó, ainda cobrando senha na frente de um portão sem muro nem telhado.
+**Aparência:** Mulher pálida de cabelo cortado reto, peitoral azul-escuro riscado de salitre, lança curta de ponta quebrada e capa ocre desfiada na barra até virar fiapo.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Antiga guerreira do exército real de Camavor que marchou sob o comando de Kalista e do Comandante Ledros antes da Ruína; ainda cumpre vigília sem fim sob a Névoa Negra de Viego.
-**Voz:** Seca e disciplinada, responde como se o seu comandante ainda fosse inspecionar o posto antes do amanhecer. Bate continência rígida.
-**Fonte:** lor/set4/04SI054
-- "Identifique-se e baixe a arma! Ordens antigas não caducam só porque o telhado do quartel caiu."
+**Laços:** Marchou outrora nas tropas de além-mar guiadas por Kalista e pelo Comandante Ledros; hoje segue presa no posto abandonado de Helia Arruinada (Ilhas das Sombras) por culpa da bruma erguida por Viego.
+**Voz:** Rígida e rouca, responde como se o sargento ainda fosse conferir o brilho da fivela na troca de turno. Bate o cabo da lança no chão de pedra.
+**Fonte:** criação do jogo
+- "Mostra a senha do dia e baixa o ferro! Ordem de guarda não vence só porque o quartel virou cascalho."
 
 ## RUN-CRT-arirolvo — Arirolvo
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Pequeno polvo mágico das lagoas encantadas que usa tentáculos coloridos para pregar peças em pescadores distraídos.
-**Aparência:** Criaturinha redonda de pele lilás reluzente, olhos enormes curiosos e tentáculos curtos sempre segurando pedrinhas.
+**Papel:** Polvinho travesso das poças rasas da Árvore-Mãe que arranca isca de anzol, esconde botão brilhante e espanta pescador sonolento.
+**Aparência:** Bola miúda cor de açafrão com pintas laranjas, dois olhos saltados que giram para lados diferentes e seis braços finos cheios de ventosas roxas.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Polvo encantado das lagoas ligadas a Bandópolis e aos recifes frequentados por Fizz e Nami; brinca com as Donzelas das Algas e rouba iscas de pescadores descuidados.
-**Voz:** Não fala; esguicha um jato fino de água morna e ri com bolhas estourando na superfície. Esconde-se atrás de um junco.
-**Fonte:** lor/set5/05BC004
-- "(Puxa a linha da vara de pesca com um tranco leve, mostra a cabeça roxa na tona e some num espirro de espuma.)"
+**Laços:** Divide as lagoas claras de Bandópolis com as Donzelas das Algas e as travessuras de Fizz e Nami, roubando minhoca e moeda de quem cochila na margem.
+**Voz:** Não fala; solta espirro curto de água morna e ri fazendo bolha estourar na superfície. Mergulha atrás de uma pedra lisa.
+**Fonte:** criação do jogo
+- "(Dá dois puxões firmes na linha do anzol, cospe uma tampinha de cortiça no joelho do pescador e desaparece na espuma.)"
 
 ## RUN-CRT-donzelas-das-algas — Donzelas das Algas
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Trio de yordles cantoras que colhe algas brilhantes na maré baixa e vende caldo quente nas feiras do cais.
-**Aparência:** Três yordles baixinhas de vestidos verdes enfeitados com conchas, cestos trançados nos braços e flores molhadas no cabelo.
+**Papel:** Trio de moradoras baixinhas cantoras que raspa alga doce na maré baixa e serve caldo quente em tigela de barro na beira da ponte.
+**Aparência:** Três baixinhas rechonchudas de botas de borracha amarela, saia xadrez verde-escuro, lenço florido na cabeça e cestos pingando salmoura nos cotovelos.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Trio de yordles costeiras das margens de Bandópolis ligadas à Conquiliologista e às rotas marítimas de Fizz; vendem caldo quente nos portais costeiros e fogem de corsários barulhentos.
-**Voz:** Cantada e animada, falam quase em coro e adoram oferecer prova grátis para puxar freguês. Erguem uma concha fumegante.
-**Fonte:** lor/set5/05BC005
-- "Caldo fresco de alga doce para esquentar o estômago! Quem prova uma tigela sempre volta trazendo amigo."
+**Laços:** Vendem sopa nos acessos de Bandópolis junto à Conquiliologista e às rotas costeiras de Fizz; fecham a barraca na hora que escutam cantoria bêbada de pirata fora da hora.
+**Voz:** Em coro desafinado e risonho, disputam quem empurra a colher de prova primeiro para o freguês. Balançam uma panela ainda fumegando.
+**Fonte:** criação do jogo
+- "Caldo verde bem temperado para tirar a friagem da costela! Se não gostar da primeira colherada, devolve a tigela vazia que não cobramos."
 
 ## RUN-CRT-o-arsenal — O Arsenal
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Veterano yordle obcecado por armas improváveis que carrega um arsenal inteiro pendurado no cinto e nas costas.
-**Aparência:** Yordle atarracado de bigode espesso, chapéu amassado e um emaranhado de escudos, bestas, martelos e frascos tilintando.
+**Papel:** Veterano baixinho viciado em engenhoca estranha que anda carregando ferragem para dez ofícios pendurada num balaio nas costas.
+**Aparência:** Morador atarracado de costeletas ruivas, óculos tortos com fita isolante, casacão azul-petróleo cheio de ganchos e um balaio de vime transbordando de apitos, molas, estilingues e frigideira de ferro.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Veterano yordle de Bandópolis obcecado por pólvora e engenhocas na mesma linha de Tristana e Ziggs; abastece o Granadeiro Bronco e testa armas novas longe da bronca do Inspetor de Segurança.
-**Voz:** Empolgada e barulhenta, oferece três ferramentas diferentes para qualquer problema simples. Mexe na pilha de ferro nas costas.
-**Fonte:** lor/set5/05BC006
-- "Precisa abrir uma porta ou derrubar um muro? Espera aí que eu tenho o negócio exato no quarto bolso da esquerda!"
+**Laços:** Companheiro de barulho e pólvora em Bandópolis no mesmo embalo de Tristana e Ziggs; fornece tralha para o Granadeiro Bronco enquanto dribla a fiscalização do Inspetor de Segurança.
+**Voz:** Acelerada e barulhenta, oferece três bugigangas improváveis para resolver problema de um parafuso só. Revira o balaio nas costas soltando tinido.
+**Fonte:** criação do jogo
+- "Quer destravar baú ou espantar gaivota teimosa? Fica quieto aí que eu tenho um abridor a mola aqui no fundo."
 
 ## RUN-CRT-empilhadores-de-pedras — Empilhadores de Pedras
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Dupla de yordles construtores que levanta pontes de pedrinhas e torres tortas nos jardins perto dos portais.
-**Aparência:** Dois yordles sujos de barro com chapéus de folha, carrinhos de mão cheios de seixos e sorriso teimoso.
+**Papel:** Dupla teimosa de pedreiros baixinhos que empilha calhau torto para fazer ponte de atalho e mirante capenga perto das clareiras.
+**Aparência:** Dois irmãos miúdos de calça jeans cheia de joelheira de couro, chapéu de lata amassado, carrinho de mão pintado de vermelho e mãos vermelhas de tanto carregar seixo.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Dupla de yordles construtores ligados às trilhas entre Bandópolis e os cânions de Shurima de Taliyah; erguem torres tortas ao lado das oficinas explosivas de Ziggs.
-**Voz:** Entusiasmada e teimosa, discutem qual pedra vai em cima mesmo depois que a pilha desaba. Ajeitam um seixo redondo.
-**Fonte:** lor/set5/05BC007
-- "Essa torre não caiu porque estava torta, caiu porque alguém espirrou perto! Passa a pedra chata que agora firma."
+**Laços:** Trabalham nas trilhas entre Bandópolis e as encostas de Shurima frequentadas por Taliyah; levantam torres baixinhas que quase sempre desabam quando Ziggs testa pólvora perto.
+**Voz:** Empolgada e birrenta, brigam para decidir qual pedra vai embaixo mesmo com o muro já no chão. Equilibram um calhau chato com a língua para fora.
+**Fonte:** criação do jogo
+- "Não caiu por estar torta, caiu porque alguém pisou forte demais na grama! Me passa aquela lasca cinza que agora segura vento."
 
 ## RUN-CRT-treinador-de-tubaroes — Treinador de Tubarões
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Adestrador corajoso das enseadas yordles que alimenta tubarões pequenos na mão e ensina truques de salto no porto.
-**Aparência:** Yordle de calças arregaçadas, balde de sardinhas no braço, apito de osso no pescoço e mangas cheias de mordidas velhas.
+**Papel:** Adestrador abusado das enseadas baixas que joga sardinha na boca de cação pequeno e cobra ingresso barato para mostrar salto no píer.
+**Aparência:** Homem miúdo de macacão cinza encharcado até o joelho, botinas furadas para sair água, chapéu de palha sem aba traseira, tineta de folha com peixe miúdo e cordão de nó marinheiro no pescoço.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Yordle destemido das enseadas ligadas a Bandópolis e Águas de Sentina; adestra feras marinhas perto das rotas de Fizz e do Capitão Yordle sem temer a Frota Caçadora.
-**Voz:** Carinhosa e destemida, fala com as feras marinhas como se fossem filhotes de cachorro teimosos. Assopra o apito curto.
-**Fonte:** lor/set5/05BC010
-- "Calma, ele não morde quem fica parado! Só não balança a mão perto do balde de peixe que ele confunde."
+**Laços:** Vive nas enseadas entre Bandópolis e Águas de Sentina cuidando de bicho marinho perto de Fizz e do Capitão Yordle; não dá a mínima para o mal-humor da Frota Caçadora.
+**Voz:** Carinhosa e despreocupada, ralha com bicho dentuço no mesmo tom de quem educa vira-lata guloso. Bate a tampa da tineta três vezes.
+**Fonte:** criação do jogo
+- "Chega perto que ele tá de barriga cheia! Só não enfia a mão dentro da bacia de sardinha que ele confunde dedo com isca."
 
 ## RUN-CRT-cavaleiro-pomposo — Cavaleiro Pomposo
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Yordle metido a fidalgo que desfila montado num bode enfeitado desafiando qualquer forasteiro para duelos de cortesia.
-**Aparência:** Yordle de elmo com pluma maior que o próprio corpo, capa vermelha limpa demais e lança de madeira pintada de ouro.
+**Papel:** Fanfarrão baixinho metido a nobre que ronda as pontes montado num bode de coleira enfeitada exigindo cumprimento de todo mundo.
+**Aparência:** Baixinho esbelto de capa roxa com barra de algodão branco, panela de cobre polida usada como capacete, pena azul espetada de lado e cabo de vassoura embrulhado em papel laminado.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Yordle metido a fidalgo em Bandópolis que tenta imitar os ideais de Demacia de Poppy e Garen; provoca risadas na Escudeira Yordle e desafios apressados do Sentinato Arruaceiro.
-**Voz:** Empolada e cheia de floreios, se ofende fácil quando alguém ri do tamanho da montaria. Bate no peitoral pequeno.
-**Fonte:** lor/set5/05BC018
-- "Alto lá, viajante! Declare seu nome e suas intenções antes de cruzar a ponte sob minha proteção ilustre!"
+**Laços:** Copia o porte emproado de Demacia visto em Garen e Poppy lá em Bandópolis; arranca riso fácil da Escudeira Yordle e provoca bate-boca apressado com o Sentinato Arruaceiro.
+**Voz:** Emproada e dramática, perde a postura na mesma hora que alguém chama o bode de cabra teimosa. Bate a mão fechada na panela de cobre.
+**Fonte:** criação do jogo
+- "Para esse carro já, cidadão! Fala teu nome completo e quem autorizou passar nessa ponte sob minha guarda de primeira."
 
 ## RUN-CRT-peximboi — Peximboi
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Peixe gordo de água rasa criado por yordles como animal de estimação que engole qualquer migalha jogada da ponte.
-**Aparência:** Criatura aquática arredondada de bigodes compridos, barriga clara e nadadeiras curtas que chapinham sem parar.
+**Papel:** Peixão redondinho de lagoa rasa tratado como bicho de estimação da ponte, sempre de boca aberta esperando resto de broa e banana amassada.
+**Aparência:** Corpo bojudo cor de caramelo com pintas escuras nas costas, bochechas enormes, nadadeiras curtinhas batendo devagar e dois fios moles pendurados do lado do lábio.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Peixe manso criado nas lagoas de Bandópolis pelas Donzelas das Algas e pela Conquiliologista; acompanha travessuras de Fizz perto dos portais costeiros.
-**Voz:** Não fala; abre a boca larga na superfície fazendo estalos secos até ganhar pão ou fruta. Bate a cauda na água.
-**Fonte:** lor/set5/05BC023
-- "(Sobe até a borda do píer, abocanha um pedaço de bolo inteiro de uma vez e afunda soltando bolhas grandes.)"
+**Laços:** Mimado nas águas mansas de Bandópolis pelas Donzelas das Algas e pela Conquiliologista; vive atrás de Fizz quando o marujo espalha migalha pela tábua.
+**Voz:** Não fala; estala a bocarra larga fora d'água feito tampa de panela batendo até ganhar pedaço de pão. Dá uma rabanada que molha o sapato alheio.
+**Fonte:** criação do jogo
+- "(Boia encostado no degrau do píer, engole meia broa de milho sem mastigar e afunda soltando três bolhas gordas.)"
 
 ## RUN-CRT-granadeiro-bronco — Granadeiro Bronco
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Especialista em fogos de artifício e bombas caseiras que testa misturas barulhentas no quintal da Árvore-Mãe.
-**Aparência:** Yordle chamuscado de sobrancelhas curtas, cinto cheio de tubos de papel colorido e fósforo aceso entre os dedos.
+**Papel:** Fogueteiro maluco de quintal que mistura pólvora grossa, papelão e apito de lata para soltar rojão torto atrás da Árvore-Mãe.
+**Aparência:** Morador baixinho de cabelo espetado cinza de fumaça, camisão de flanela azul com furo de brasa, cinto de lata carregando canudos pintados e protetor de orelha feito de pano amarrado.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Artífice explosivo das oficinas de Bandópolis inspirado pela loucura de Ziggs e pelo equipamento d'O Arsenal; foge constantemente dos cadernos de multa do Inspetor de Segurança.
-**Voz:** Alta e risonha, acha graça toda vez que uma panela voa por cima do telhado. Tampa um ouvido com o ombro.
-**Fonte:** lor/set5/05BC039
-- "Dessa vez eu diminuí a pólvora pela metade, juro! Só dá dois passos para trás por via das dúvidas."
+**Laços:** Segue as maluquices barulhentas de Ziggs em Bandópolis e pega peça emprestada do estoque de O Arsenal; vive correndo das multas escritas pelo Inspetor de Segurança.
+**Voz:** Estridente e gulosa por barulho, ri mais alto quanto maior for o rombo no galinheiro. Pisca o olho queimado e gira um pavio curto.
+**Fonte:** criação do jogo
+- "Agora eu cortei a pólvora pela metade, palavra! Só encosta atrás da pedra grande que o último estourou a lata de lixo."
 
 ## RUN-CRT-punho-de-trovao — Punho de Trovão
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Lutador yordle baixinho que treina golpes rápidos sob chuva forte e adora desafiar marinheiros com o dobro do seu tamanho.
-**Aparência:** Yordle musculoso de faixa amarrada na testa, luvas de couro gastas e faíscas pequenas estalando nos punhos cerrados.
+**Papel:** Brigão baixinho de cais que treina soco em poste molhado na chuvarada e vive chamando marujo grandão para tirar teima no tablado.
+**Aparência:** Lutador pequeno de peito largo, calção azul-escuro com cordão vermelho, faixas de pano encardido enroladas até o cotovelo e brincos grossos de lata batida.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Lutador yordle das trilhas entre Bandópolis e Ionia que admira a velocidade de Kennen e a disciplina de Lee Sin; mede forças com Rissu, a Tempestade Silenciosa, e com marinheiros folgados.
-**Voz:** Firme e desafiadora, fala rápido com orgulho de quem nunca fugiu de briga justa. Bate um punho no outro.
-**Fonte:** lor/set5/05BC046
-- "Tamanho só serve para dar alvo maior! Sobe no tablado que eu te mostro quanto pesa um soco bem dado."
+**Laços:** Corre pelos portais entre Bandópolis e Ionia admirando o pique de Kennen e a mão firme de Lee Sin; vive trocando luva com Rissu, a Tempestade Silenciosa.
+**Voz:** Esquentada e direta, provoca com sorriso torto e respeito real por quem aceita luta sem faca. Estala um punho no outro e limpa o nariz.
+**Fonte:** criação do jogo
+- "Altura só serve para balançar mais quando o vento bate. Sobe no tablado sem bota que eu te mostro o peso da maré curta."
 
 ## RUN-CRT-conquiliologista — Conquiliologista
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Colecionadora paciente das praias escondidas que troca conchas raras por histórias de viagem e especiarias.
-**Aparência:** Yordle de óculos redondos, avental cheio de bolsinhos acolchoados e lupa presa a um cordão de linha colorida.
+**Papel:** Pesquisadora miúda de praia escondida que junta búzio rachado, madrepérola e espiral rara para trocar por história de convés e cravo-da-índia.
+**Aparência:** Baixinha de cabelo castanho preso com pente de tartaruga, capote impermeável mostarda, sacola de rede cheia de concha úmida e lupa redonda pendurada num barbante encerado.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Colecionadora paciente das praias escondidas de Bandópolis que negocia conchas raras com os Conchianos Curiosos, Nami e as Donzelas das Algas; detesta saqueadores de Águas de Sentina.
-**Voz:** Curiosa e encantada com detalhes miúdos, vira cada concha contra a luz enquanto conversa. Limpa a areia com um pincel.
-**Fonte:** lor/set5/05BC049
-- "Olha essa espiral dupla aqui na borda! Se você trouxer uma igual do mar quente, eu te dou minha melhor bússola."
+**Laços:** Troca peça bonita nas praias de Bandópolis com os Conchianos Curiosos, Nami e as Donzelas das Algas; fecha a bolsa e corre se sente cheiro de contrabando de Águas de Sentina.
+**Voz:** Doce e entusiasmada, gira cada conchinha perto do ouvido antes de dar palpite sobre o preço. Escova a areia úmida com um pincel de bambu.
+**Fonte:** criação do jogo
+- "Escuta esse chiado bem no fundo da volta! Arruma outra dessa inteirinha lá nas ilhas mornas que eu te passo minha bússola de latão."
 
 ## RUN-CRT-benemona — Benêmona
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Anêmona terrestre colorida que cresce perto das trilhas úmidas e fecha os tentáculos quando sente passos barulhentos.
-**Aparência:** Criatura macia em tons de rosa e turquesa com tentáculos curtos balançando e olhos pequenos brilhando no centro.
+**Papel:** Bicho macio de beira de trilha que lembra flor peluda da maré e recolhe as franjas rapidinho quando escuta grito ou botina pesada.
+**Aparência:** Tufo redondo em tons de amarelo-claro e lilás, franjinhas grossas que balançam sem parar e dois olhinhos pretos bem quietos espiando do meio.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Anêmona viva das trilhas úmidas de Bandópolis cuidada de longe por Lulu, Chio e pelos guardiões das clareiras; encolhe-se sempre que o Granadeiro Bronco passa testando bombas.
-**Voz:** Não fala; solta um murmúrio suave e balança os tentáculos no ritmo do vento quando alguém canta por perto. Encolhe-se devagar.
-**Fonte:** lor/set5/05BC050
-- "(Abre os tentáculos brilhantes sob a sombra da árvore, toca de leve a mão estendida e vibra como um gatinho satisfeito.)"
+**Laços:** Cresce nos cantos úmidos de Bandópolis sob o olho manso de Lulu e Chio; murcha para dentro da terra toda vez que o Granadeiro Bronco solta rojão por perto.
+**Voz:** Não fala; vibra mansinho feito panela de chá antes de ferver quando ouve assovio leve. Encolhe as franjas devagar ao primeiro passo bruto.
+**Fonte:** criação do jogo
+- "(Estica os fios lilases na sombra úmida, encosta de leve na palma parada e ronrona baixo feito chaleira quente.)"
 
 ## RUN-CRT-monja-dos-ventos — Monja dos Ventos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Eremita yordle que medita nos galhos altos da Árvore-Mãe observando a direção das correntes de ar para orientar viajantes.
-**Aparência:** Yordle serena de manto leve esvoaçante, cajado fino com fitas amarradas e olhos quase fechados na brisa.
+**Papel:** Vigia sossegada dos galhos mais altos da Árvore-Mãe que observa nuvem corrida e fitinha de pano para avisar se vale soltar pano no mar.
+**Aparência:** Moradora baixinha de calça larga bege, jaqueta de pano cru abotoada até o pescoço, leque dobrável de madeira clara preso na faixa e fitas vermelhas amarradas no punho.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Eremita yordle das copas da Árvore-Mãe ligada às tradições de Ionia respeitadas por Kennen e Karma; orienta a Guerreira do Tornado e o Monge da Brasa nas viagens pelos portais.
-**Voz:** Mansa e pausada, responde a perguntas apressadas com conselhos curtos sobre paciência. Deixa uma folha cair da palma.
-**Fonte:** lor/set5/05BC056
-- "Quem luta contra a ventania chega cansado e atrasado. Espere a virada da tarde e a brisa te leva quase sem remo."
+**Laços:** Respeita os costumes calmos de Ionia levados por Kennen e Karma até Bandópolis; aconselha a Guerreira do Tornado e o Monge da Brasa antes de cada travessia de portal.
+**Voz:** Mansa e seca, rebate pressa de viajante com um conselho prático sobre hora da maré. Solta um fiapo de algodão no ar e observa a curva.
+**Fonte:** criação do jogo
+- "Brigar com ventania só rasga vela e azeda o humor da tripulação. Descansa até o cair da tarde que a brisa faz o serviço sozinha."
 
 ## RUN-CRT-alfaiate-esnobe — Alfaiate Esnobe
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Costureiro exigente do centro de Bandópolis que mede cada visita de cima a baixo antes de decidir se aceita a encomenda.
-**Aparência:** Yordle impecável de casaco bordado, fita métrica no pescoço, alfinetes presos no punho e sobrancelha sempre erguida.
+**Papel:** Mestre de costura exigente da vila central que avalia barra de calça de cima a baixo antes de decidir se vale pegar a tesoura.
+**Aparência:** Baixinho impecável de bigode encerado para cima, colete listrado preto e prata, fita métrica enrolada no punho esquerdo, dedal de prata no polegar e monóculo sem cordão.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Costureiro exigente do centro de Bandópolis que veste o Prefeito de Bandópolis e critica sem dó o traje remendado do Cavaleiro Pomposo e dos Gambiarreiros.
-**Voz:** Afetada e crítica, suspira ao ver remendo torto ou botão desalinhado. Bate a tesoura fechada na palma da mão.
-**Fonte:** lor/set5/05BC057
-- "Quem costurou essa manga merecia perder a agulha. Senta direito que eu conserto esse desastre antes do jantar."
+**Laços:** Corta os casacos do Prefeito de Bandópolis e passa o dia falando mal do trapo remendado do Cavaleiro Pomposo e dos Gambiarreiros lá em Bandópolis.
+**Voz:** Cortante e nasalada, solta um suspiro dramático toda vez que encontra ponto torto ou botão diferente. Estala a tesoura aberta duas vezes no ar.
+**Fonte:** criação do jogo
+- "Quem pregou essa gola devia remar sem luva por um mês inteiro. Sobe no banquinho reto que eu tiro essa vergonha antes do anoitecer."
 
 ## RUN-CRT-guerreira-do-tornado — Guerreira do Tornado
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
