@@ -1,0 +1,505 @@
+{
+  "lote": 85,
+  "nomes": {
+    "RUN-HAB-sona-cancao-da-celeridade": {
+      "nome": "Compasso de Arribação",
+      "trocar": [],
+      "antigo": "Canção da Celeridade (Sona E)"
+    },
+    "RUN-HAB-sona-crescendo": {
+      "nome": "Apito de Travar Convés",
+      "trocar": [],
+      "antigo": "Crescendo (Sona R)"
+    },
+    "RUN-HAB-soraka-salvacao": {
+      "nome": "Corrida ao Brado Rouco",
+      "trocar": [],
+      "antigo": "Salvação (Soraka P)"
+    },
+    "RUN-HAB-soraka-chamado-estelar": {
+      "nome": "Sinal de Gávea Branca",
+      "trocar": [],
+      "antigo": "Chamado Estelar (Soraka Q)"
+    },
+    "RUN-HAB-soraka-infusao-astral": {
+      "nome": "Meia-Ração de Pulso",
+      "trocar": [],
+      "antigo": "Infusão Astral (Soraka W)"
+    },
+    "RUN-HAB-soraka-equinocio": {
+      "nome": "Roda de Vela Caída",
+      "trocar": [],
+      "antigo": "Equinócio (Soraka E)"
+    },
+    "RUN-HAB-soraka-desejo": {
+      "nome": "Bálsamo de Maré Cheia",
+      "trocar": [],
+      "antigo": "Desejo (Soraka R)"
+    },
+    "RUN-HAB-swain-bando-voraz": {
+      "nome": "Colheita de Ave Ruim",
+      "trocar": [],
+      "antigo": "Nuvem de Bico Preto (Swain P)"
+    },
+    "RUN-HAB-swain-mao-da-morte": {
+      "nome": "Leque de Cinco Fagulhas",
+      "trocar": [],
+      "antigo": "Foice de Óleo Queimado (Swain Q)"
+    },
+    "RUN-HAB-swain-visao-do-imperio": {
+      "nome": "Luneta de Estouro Tardio",
+      "trocar": [],
+      "antigo": "Visão do Império (Swain W)"
+    },
+    "RUN-HAB-swain-nuncamova": {
+      "nome": "Croque de Volta Seca",
+      "trocar": [],
+      "antigo": "Nuncamova (Swain E)"
+    },
+    "RUN-HAB-swain-ascensao-demoniaca": {
+      "nome": "Sifão de Caldeira Aberta",
+      "trocar": [],
+      "antigo": "Ascensão Demoníaca (Swain R)"
+    },
+    "RUN-HAB-sylas-explosao-de-petricita": {
+      "nome": "Ronda de Elo Pesado",
+      "trocar": [],
+      "antigo": "Explosão de Petricita (Sylas P)"
+    },
+    "RUN-HAB-sylas-correntes-chicote": {
+      "nome": "Tesoura de Manilha",
+      "trocar": [],
+      "antigo": "Correntes-Chicote (Sylas Q)"
+    },
+    "RUN-HAB-sylas-regicida": {
+      "nome": "Investida de Tira-Fôlego",
+      "trocar": [],
+      "antigo": "Regicida (Sylas W)"
+    },
+    "RUN-HAB-sylas-evasao-abducao": {
+      "nome": "Bordo Falso / Fisga de Amarração",
+      "trocar": [],
+      "antigo": "Evasão / Abdução (Sylas E)"
+    },
+    "RUN-HAB-sylas-usurpar": {
+      "nome": "Contrabando de Truque",
+      "trocar": [],
+      "antigo": "Usurpar (Sylas R)"
+    },
+    "RUN-HAB-syndra-transcender": {
+      "nome": "Lastro de Estilhaço Quente",
+      "trocar": [],
+      "antigo": "Transcender (Syndra P)"
+    },
+    "RUN-HAB-syndra-esfera-negra": {
+      "nome": "Balaço de Fumo Parado",
+      "trocar": [],
+      "antigo": "Esfera Negra (Syndra Q)"
+    },
+    "RUN-HAB-syndra-forca-de-vontade": {
+      "nome": "Guindaste de Palma Livre",
+      "trocar": [],
+      "antigo": "Força de Vontade (Syndra W)"
+    },
+    "RUN-HAB-syndra-dispersar-os-fracos": {
+      "nome": "Vassourada de Ar Grosso",
+      "trocar": [],
+      "antigo": "Dispersar os Fracos (Syndra E)"
+    },
+    "RUN-HAB-syndra-poder-irrestrito": {
+      "nome": "Descarga de Toda a Pilha",
+      "trocar": [],
+      "antigo": "Poder Irrestrito (Syndra R)"
+    },
+    "RUN-HAB-tahm-kench-um-gosto-adquirido": {
+      "nome": "Carimbo de Três Mordidas",
+      "trocar": [],
+      "antigo": "Um Gosto Adquirido (Compadre Papa-Dívida P)"
+    },
+    "RUN-HAB-tahm-kench-lingua-chicote": {
+      "nome": "Corda de Visgo Velho",
+      "trocar": [],
+      "antigo": "Língua-chicote (Compadre Papa-Dívida Q)"
+    },
+    "RUN-HAB-tahm-kench-mergulho-abissal": {
+      "nome": "Bote de Lama Funda",
+      "trocar": [],
+      "antigo": "Mergulho Abissal (Compadre Papa-Dívida W)"
+    },
+    "RUN-HAB-tahm-kench-pele-grossa": {
+      "nome": "Couro de Barril Cheio",
+      "trocar": [],
+      "antigo": "Pele Grossa (Compadre Papa-Dívida E)"
+    },
+    "RUN-HAB-tahm-kench-devorar": {
+      "nome": "Furna de Engolir Gente",
+      "trocar": [],
+      "antigo": "Devorar (Compadre Papa-Dívida R)"
+    },
+    "RUN-HAB-taliyah-deslizar-em-pedras": {
+      "nome": "Prancha de Costão",
+      "trocar": [],
+      "antigo": "Deslizar em Pedras (Taliyah P)"
+    },
+    "RUN-HAB-taliyah-voleio-entrelacado": {
+      "nome": "Rajada de Seixo Lavrado",
+      "trocar": [],
+      "antigo": "Voleio Entrelaçado (Taliyah Q)"
+    },
+    "RUN-HAB-taliyah-empurrao-sismico": {
+      "nome": "Alçapão de Rampa Alta",
+      "trocar": [],
+      "antigo": "Empurrão Sísmico (Taliyah W)"
+    },
+    "RUN-HAB-taliyah-terra-desfiada": {
+      "nome": "Cama de Caco Vivo",
+      "trocar": [],
+      "antigo": "Valas de Cascalho Solto (Taliyah E)"
+    },
+    "RUN-HAB-taliyah-muro-da-tecela": {
+      "nome": "Dique de Pedra Corrida",
+      "trocar": [],
+      "antigo": "Muro da Tecelã (Taliyah R)"
+    },
+    "RUN-HAB-talon-limiar-da-lamina": {
+      "nome": "Risco de Sangria Tripla",
+      "trocar": [],
+      "antigo": "Limiar da Lâmina (Talon P)"
+    },
+    "RUN-HAB-talon-diplomacia-noxiana": {
+      "nome": "Pulo de Punhal Seco",
+      "trocar": [],
+      "antigo": "Diplomacia Noxiana (Talon Q)"
+    },
+    "RUN-HAB-talon-ancinho": {
+      "nome": "Leque de Três Voltas",
+      "trocar": [],
+      "antigo": "Ancinho (Talon W)"
+    },
+    "RUN-HAB-talon-caminho-do-assassino": {
+      "nome": "Pulo de Amurada",
+      "trocar": [],
+      "antigo": "Caminho do Assassino (Talon E)"
+    },
+    "RUN-HAB-talon-ataque-das-sombras": {
+      "nome": "Ciranda de Navalha Oculta",
+      "trocar": [],
+      "antigo": "Ataque das Sombras (Talon R)"
+    },
+    "RUN-HAB-taric-bravata": {
+      "nome": "Repique de Marreta Viva",
+      "trocar": [],
+      "antigo": "Bravata (Taric P)"
+    },
+    "RUN-HAB-taric-fulgor-estelar": {
+      "nome": "Lustro de Cura Coletiva",
+      "trocar": [],
+      "antigo": "Fulgor Estelar (Taric Q)"
+    },
+    "RUN-HAB-taric-bastiao": {
+      "nome": "Amarra de Espelho Branco",
+      "trocar": [],
+      "antigo": "Bastião (Taric W)"
+    },
+    "RUN-HAB-taric-deslumbrar": {
+      "nome": "Farol de Dois Fachos",
+      "trocar": [],
+      "antigo": "Deslumbrar (Taric E)"
+    },
+    "RUN-HAB-taric-resplendor-cosmico": {
+      "nome": "Tenda de Vidro Duro",
+      "trocar": [],
+      "antigo": "Resplendor Cósmico (Taric R)"
+    },
+    "RUN-HAB-teemo-tecnicas-de-guerrilha": {
+      "nome": "Tocaia de Folha Parada",
+      "trocar": [],
+      "antigo": "Técnicas de Guerrilha (Teemo P)"
+    },
+    "RUN-HAB-teemo-dardo-ofuscante": {
+      "nome": "Aguilhão de Cegar Vista",
+      "trocar": [],
+      "antigo": "Dardo Ofuscante (Teemo Q)"
+    },
+    "RUN-HAB-teemo-mover-depressa": {
+      "nome": "Trote de Batedor Seco",
+      "trocar": [],
+      "antigo": "Mover Depressa (Teemo W)"
+    },
+    "RUN-HAB-teemo-tiro-toxico": {
+      "nome": "Agulha de Caldo Ruim",
+      "trocar": [],
+      "antigo": "Tiro Tóxico (Teemo E)"
+    },
+    "RUN-HAB-teemo-armadilha-venenosa": {
+      "nome": "Fungo de Estouro Rasteiro",
+      "trocar": [],
+      "antigo": "Armadilha Venenosa (Teemo R)"
+    },
+    "RUN-HAB-thresh-condenacao": {
+      "nome": "Recolha de Pavio Frio",
+      "trocar": [],
+      "antigo": "Condenação (Thresh P)"
+    },
+    "RUN-HAB-thresh-sentenca": {
+      "nome": "Garateia de Dois Puxões",
+      "trocar": [],
+      "antigo": "Sentença (Thresh Q)"
+    },
+    "RUN-HAB-thresh-passagem-sombria": {
+      "nome": "Boia de Resgate Verde",
+      "trocar": [],
+      "antigo": "Passagem Sombria (Thresh W)"
+    },
+    "RUN-HAB-thresh-esfolar": {
+      "nome": "Varredura de Corrente Curta",
+      "trocar": [],
+      "antigo": "Esfolar (Thresh E)"
+    },
+    "RUN-HAB-thresh-a-caixa": {
+      "nome": "Cercado de Cinco Grades",
+      "trocar": [],
+      "antigo": "Cadeado de Anzol Velho (Thresh R)"
+    },
+    "RUN-HAB-tristana-tiro-certeiro": {
+      "nome": "Regulagem de Mira Longa",
+      "trocar": [],
+      "antigo": "Tiro Certeiro (Tristana P)"
+    },
+    "RUN-HAB-tristana-tiro-rapido": {
+      "nome": "Manivela Solta no Cano",
+      "trocar": [],
+      "antigo": "Tiro Rápido (Tristana Q)"
+    },
+    "RUN-HAB-tristana-salto-foguete": {
+      "nome": "Coice de Pular Vala",
+      "trocar": [],
+      "antigo": "Salto-foguete (Tristana W)"
+    },
+    "RUN-HAB-tristana-carga-explosiva": {
+      "nome": "Saco de Pavio Curto",
+      "trocar": [],
+      "antigo": "Carga Explosiva (Tristana E)"
+    },
+    "RUN-HAB-tristana-tiro-destruidor": {
+      "nome": "Tiro de Expulsar da Borda",
+      "trocar": [],
+      "antigo": "Cuspe de Morteiro Curto (Tristana R)"
+    },
+    "RUN-HAB-trundle-tributo-do-rei": {
+      "nome": "Calor de Tombo Alheio",
+      "trocar": [],
+      "antigo": "Tributo do Rei (Trundle P)"
+    },
+    "RUN-HAB-trundle-mordida": {
+      "nome": "Trincada de Arrastar Braço",
+      "trocar": [],
+      "antigo": "Mordida (Trundle Q)"
+    },
+    "RUN-HAB-trundle-dominio-congelado": {
+      "nome": "Tablado de Geada Viva",
+      "trocar": [],
+      "antigo": "Domínio Congelado (Trundle W)"
+    },
+    "RUN-HAB-trundle-pilar-de-gelo": {
+      "nome": "Estaca de Gelo Roto",
+      "trocar": [],
+      "antigo": "Pilar de Gelo (Trundle E)"
+    },
+    "RUN-HAB-trundle-subjugar": {
+      "nome": "Cobrança de Casco Duro",
+      "trocar": [],
+      "antigo": "Subjugar (Trundle R)"
+    },
+    "RUN-HAB-tryndamere-furia-da-batalha": {
+      "nome": "Brasa de Braço Quente",
+      "trocar": [],
+      "antigo": "Fornalha de Peito Aberto (Tryndamere P)"
+    },
+    "RUN-HAB-tryndamere-sanguinario": {
+      "nome": "Berro de Fechar Talho",
+      "trocar": [],
+      "antigo": "Sanguinário (Tryndamere Q)"
+    },
+    "RUN-HAB-tryndamere-grito-zombador": {
+      "nome": "Vaia de Tirar Pernas",
+      "trocar": [],
+      "antigo": "Grito Zombador (Tryndamere W)"
+    },
+    "RUN-HAB-tryndamere-corte-giratorio": {
+      "nome": "Pião de Espada Larga",
+      "trocar": [],
+      "antigo": "Corte Giratório (Tryndamere E)"
+    },
+    "RUN-HAB-tryndamere-furia-sem-fim": {
+      "nome": "Teimosia de Não Tombar",
+      "trocar": [],
+      "antigo": "Fúria Sem Fim (Tryndamere R)"
+    },
+    "RUN-HAB-twisted-fate-dados-viciados": {
+      "nome": "Troco de Mesa Quente",
+      "trocar": [],
+      "antigo": "Osso de Chumbo Torto (Silvino Três-de-Paus P)"
+    },
+    "RUN-HAB-twisted-fate-curingas": {
+      "nome": "Leque de Três Naipes",
+      "trocar": [],
+      "antigo": "Curingas (Silvino Três-de-Paus Q)"
+    },
+    "RUN-HAB-twisted-fate-escolha-uma-carta": {
+      "nome": "Corte de Três Cores",
+      "trocar": [],
+      "antigo": "Baralho na Manga (Silvino Três-de-Paus W)"
+    },
+    "RUN-HAB-twisted-fate-baralho-marcado": {
+      "nome": "Quarto Tiro de Punho",
+      "trocar": [],
+      "antigo": "Baralho Marcado (Silvino Três-de-Paus E)"
+    },
+    "RUN-HAB-twisted-fate-destino": {
+      "nome": "Piscada de Carta Aberta",
+      "trocar": [],
+      "antigo": "Destino (Silvino Três-de-Paus R)"
+    },
+    "RUN-HAB-twitch-veneno-mortal": {
+      "nome": "Bagaço de Ferida Verde",
+      "trocar": [],
+      "antigo": "Veneno Mortal (Twitch P)"
+    },
+    "RUN-HAB-twitch-emboscada": {
+      "nome": "Sumiço de Vapor Ruim",
+      "trocar": [],
+      "antigo": "Emboscada (Twitch Q)"
+    },
+    "RUN-HAB-twitch-tonel-de-veneno": {
+      "nome": "Garrafa de Lodo Verde",
+      "trocar": [],
+      "antigo": "Tonel de Veneno (Twitch W)"
+    },
+    "RUN-HAB-twitch-contaminar": {
+      "nome": "Estouro de Caldo Ralo",
+      "trocar": [],
+      "antigo": "Contaminar (Twitch E)"
+    },
+    "RUN-HAB-twitch-passando-fogo": {
+      "nome": "Costura de Corredor",
+      "trocar": [],
+      "antigo": "Passando Fogo (Twitch R)"
+    },
+    "RUN-HAB-udyr-ponte-espiritual": {
+      "nome": "Revezamento de Quatro Feras",
+      "trocar": [],
+      "antigo": "Ponte Espiritual (Udyr P)"
+    },
+    "RUN-HAB-udyr-garra-selvagem": {
+      "nome": "Unhada de Raio Seco",
+      "trocar": [],
+      "antigo": "Garra Selvagem (Udyr Q)"
+    },
+    "RUN-HAB-udyr-manto-de-ferro": {
+      "nome": "Casca de Porco Duro",
+      "trocar": [],
+      "antigo": "Manto de Ferro (Udyr W)"
+    },
+    "RUN-HAB-udyr-investida-ardente": {
+      "nome": "Marrada de Chifre Quente",
+      "trocar": [],
+      "antigo": "Investida Ardente (Udyr E)"
+    },
+    "RUN-HAB-udyr-tempestade-alada": {
+      "nome": "Redemoinho de Pena Fria",
+      "trocar": [],
+      "antigo": "Tempestade Alada (Udyr R)"
+    },
+    "RUN-HAB-urgot-chamas-ecoantes": {
+      "nome": "Bateria de Seis Joelhos",
+      "trocar": [],
+      "antigo": "Chamas Ecoantes (Urgot P)"
+    },
+    "RUN-HAB-urgot-carga-corrosiva": {
+      "nome": "Lata de Salmoura Ácida",
+      "trocar": [],
+      "antigo": "Carga Corrosiva (Urgot Q)"
+    },
+    "RUN-HAB-urgot-expurgar": {
+      "nome": "Roda de Chumbo Grosso",
+      "trocar": [],
+      "antigo": "Expurgar (Urgot W)"
+    },
+    "RUN-HAB-urgot-desdem": {
+      "nome": "Tranco de Jogar por Cima",
+      "trocar": [],
+      "antigo": "Desdém (Urgot E)"
+    },
+    "RUN-HAB-urgot-pior-que-a-morte": {
+      "nome": "Arpão de Puxar Carcaça",
+      "trocar": [],
+      "antigo": "Pior que a Morte (Urgot R)"
+    },
+    "RUN-HAB-varus-vinganca-viva": {
+      "nome": "Corda Quente de Abate",
+      "trocar": [],
+      "antigo": "Vingança Viva (Varus P)"
+    },
+    "RUN-HAB-varus-flecha-perfurante": {
+      "nome": "Puxão de Vara Inteira",
+      "trocar": [],
+      "antigo": "Flecha Perfurante (Varus Q)"
+    },
+    "RUN-HAB-varus-aljava-da-ruina": {
+      "nome": "Ferrão de Manchas Roxas",
+      "trocar": [],
+      "antigo": "Aljava da Ruína (Varus W)"
+    },
+    "RUN-HAB-varus-chuva-de-flechas": {
+      "nome": "Granizo de Farpas Tortas",
+      "trocar": [],
+      "antigo": "Chuva de Flechas (Varus E)"
+    },
+    "RUN-HAB-varus-corrente-da-corrupcao": {
+      "nome": "Cipó de Prender Bando",
+      "trocar": [],
+      "antigo": "Corrente da Corrupção (Varus R)"
+    },
+    "RUN-HAB-vayne-cacadora-noturna": {
+      "nome": "Faro de Rastro Aberto",
+      "trocar": [],
+      "antigo": "Caçadora Noturna (Vayne P)"
+    },
+    "RUN-HAB-vayne-rolamento": {
+      "nome": "Tombo de Engatilhar",
+      "trocar": [],
+      "antigo": "Rolamento (Vayne Q)"
+    },
+    "RUN-HAB-vayne-dardos-de-prata": {
+      "nome": "Trinca de Furar Casco",
+      "trocar": [],
+      "antigo": "Dardos de Prata (Vayne W)"
+    },
+    "RUN-HAB-vayne-condenar": {
+      "nome": "Cravo de Pregar em Mastro",
+      "trocar": [],
+      "antigo": "Condenar (Vayne E)"
+    },
+    "RUN-HAB-vayne-hora-final": {
+      "nome": "Caçada de Capuz Baixo",
+      "trocar": [],
+      "antigo": "Hora Final (Vayne R)"
+    },
+    "RUN-HAB-veigar-poder-maligno-fenomenal": {
+      "nome": "Pote de Rancor Cheio",
+      "trocar": [],
+      "antigo": "Poder Maligno Fenomenal (Veigar P)"
+    },
+    "RUN-HAB-veigar-golpe-maligno": {
+      "nome": "Agulha de Dois Furos",
+      "trocar": [],
+      "antigo": "Golpe Maligno (Veigar Q)"
+    },
+    "RUN-HAB-veigar-materia-escura": {
+      "nome": "Bigorna de Nuvem Dura",
+      "trocar": [],
+      "antigo": "Matéria Escura (Veigar W)"
+    }
+  }
+}
