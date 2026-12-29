@@ -2758,178 +2758,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-malphite-estrondar-terreno — Coice de Escarpa (Malphite E)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 3 · rank: S · campeão: Malphite · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Crava ambas as manoplas de rocha no piso e dispara rachaduras em leque curto, sacudindo ombros inimigos até deixarem espadas e remos balançando lentos e tortos.
-**Custo e limite:** Pouco adianta contra feiticeiros que atiram de longe sem erguer lâmina, além de deixar rastro visível em piso macio ou convés fino.
+**Efeito narrativo:** Afunda as duas mãos de rocha no chão e abre trincas em leque curto. O tremor nos ombros derruba o ritmo de espadas, remos e machados inimigos, deixando cada golpe lerdo e torto.
+**Custo e limite:** Quase não incomoda atirador ou feiticeiro que só trabalha de longe, e ainda denuncia o movimento deixando rasgo largo em tábua fina ou areia solta.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Malphite#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-malphite-forca-incontrolavel — Força Incontrolável (Malphite R)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 5 · rank: SS · campeão: Malphite · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dispara em avalancha imparável que ignora correntes, raízes ou escudos no trajeto, esmagando o ponto de pouso e arremessando todo o grupo inimigo para o alto em meio à poeira.
-**Custo e limite:** Apostar tudo num único bote joga o colosso no fundo da tropa contrária; se o bando dispersa a tempo, sobra um gigante isolado.
+**Efeito narrativo:** Larga o corpo inteiro em disparada de pedreira que ignora corda, raiz e escudo na rota, esmagando o ponto de pouso e jogando o bando rival para o alto em meio à poeira.
+**Custo e limite:** É aposta de ida sem passagem de volta: se a tripulação inimiga espalhar antes do impacto, sobra um paredão de rocha cercado e fora de posição.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Malphite#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-malzahar-oscilacao-do-vazio — Oscilação do Vazio (Malzahar P)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 1 · rank: A · campeão: Malzahar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Quando escapa ileso por instantes, uma casca pálida de névoa lavanda envolve Malzahar, abafando o impacto da próxima porrada e recusando a primeira tentativa de prendê-lo antes de se desfazer.
-**Custo e limite:** Um tiro fraco ou faísca solta já rompe a casca inteira, expondo o profeta desarmado até que a proteção volte a juntar poeira roxa.
+**Efeito narrativo:** Se ficar um fôlego inteiro sem tomar golpe, uma película lavanda cola na roupa do usuário. Ela amortece a próxima pancada seca e recusa a primeira tentativa de trava antes de rasgar.
+**Custo e limite:** Um tiro xexelento ou fagulha boba já derruba a película inteira, deixando a pele descoberta até o ar arroxeado juntar outra camada.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Malzahar#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-malzahar-chamado-do-vazio — Chamado do Vazio (Malzahar Q)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: S · campeão: Malzahar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre dois rasgos gêmeos de fome roxa frente a frente neste mesmo mundo; após breve tremor, os rasgos estalam um contra o outro, ferindo quem fica no vão e calando vozes e cânticos.
-**Custo e limite:** O intervalo entre abrir as fendas e o choque deixa inimigos ágeis correrem para fora do corredor estreito.
+**Efeito narrativo:** Abre dois talhos de fumaça roxa frente a frente no corredor; num átimo os dois batem um contra o outro, rasgando quem sobrou no meio e calando voz, reza e comando.
+**Custo e limite:** O intervalo entre abrir as bocas e fechar o estalo deixa gente ligeira sair de lado fora da linha de aperto.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Malzahar#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-malzahar-enxame-do-vazio — Enxame do Vazio (Malzahar W)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 2 · rank: S · campeão: Malzahar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Rasga o chão aos pés e despeja criaturas miúdas de quitina lavanda que correm mordendo quem cruza a frente, avançando ainda mais famintas contra vítimas já marcadas pelo mau presságio.
-**Custo e limite:** As criaturinhas têm casca mole e tombam fácil sob golpe largo ou fogo de convés antes mesmo de alcançar o alvo.
+**Efeito narrativo:** Rasga o piso aos pés e despeja bichinhos de carapaça violeta que correm mordiscando quem cruza a frente, indo ainda mais famintos atrás de quem já carrega a praga na cabeça.
+**Custo e limite:** Os bichos têm casca mole e desmontam em um segundo diante de golpe largo, estilingue ou brasa de convés antes de encostar na presa.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Malzahar#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-malzahar-visoes-maleficas — Visões Maléficas (Malzahar E)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 3 · rank: S · campeão: Malzahar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Crava um delírio arroxeado da fenda diretamente na cabeça do oponente, roendo o fôlego sem trégua; se o infeliz cair, a praga salta sozinha para o rival mais perto e devolve alívio ao profeta.
-**Custo e limite:** A maldição arde devagar e costuma depender do enxame ou do aperto final para derrubar alguém robusto antes que ele fuja.
+**Efeito narrativo:** Crava um chiado arroxeado direto no juízo do alvo que mastiga o fôlego sem parar. Se a vítima tombar, a praga pula sozinha para o rival mais perto e devolve alívio ao usuário.
+**Custo e limite:** O desgaste vai devagar demais para derrubar brutamontes sozinho; costuma pedir reforço de bicho ou laço parado para fechar a conta.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Malzahar#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-malzahar-aperto-infero — Aperto Ínfero (Malzahar R)
 `sistema: energia_amaldicoada · escola: Culto e Corrupção do Vazio · estágio: 5 · rank: SS · campeão: Malzahar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Estica um laço de fome roxa que crava o alvo paralisado no lugar enquanto o solo sob suas botas vira poça lavanda borbulhante, drenando carne e vontade sem deixar o preso sequer piscar.
-**Custo e limite:** O profeta também fica imóvel mantendo o laço esticado; qualquer pancada que quebre sua postura ou empurre seu corpo liberta a presa.
+**Efeito narrativo:** Prende o alvo com um cordão roxo que trava cada músculo no lugar enquanto o chão sob as botas vira poça borbulhante, chupando carne e ânimo sem deixar a presa piscar.
+**Custo e limite:** Quem segura o cordão também vira estátua no convés; basta um empurrão ou pancada que corte a postura para soltar o inimigo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Malzahar#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-maokai-seiva-magica — Gota de Casca Viva (Maokai P)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: B · campeão: Maokai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** De tempos em tempos a casca do ente encharca os punhos com seiva pura, e o golpe seguinte devolve parte do vigor ao tronco rachado enquanto estoura com força contra o adversário. Sempre que ele dispara suas raízes ou leva feitiço alheio de perto, essa maré interna volta mais depressa para as veias de madeira.
-**Custo e limite:** A cura exige encostar num alvo de fato, não servindo se o oponente mantiver distância ou cortar o braço no ar com desvio limpo. Feridas antigas abertas sem pausa de combate drenam o tronco mais rápido do que a seiva consegue tampar.
+**Efeito narrativo:** De tempos em tempos a madeira do corpo molha os punhos com resina viva; o soco seguinte fecha lascas abertas no próprio tronco enquanto bate pesado. Usar raízes ou levar feitiço de perto acelera o retorno dessa seiva.
+**Custo e limite:** A cura só entra quando a mão pega corpo de verdade; bater no ar não fecha corte nenhum, e ferida constante drena mais rápido que a resina dá conta.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Maokai#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-maokai-esmagamento-espinhoso — Esmagamento Espinhoso (Maokai Q)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Maokai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O braço retorcido bate com peso de tora úmida no chão, abrindo uma onda de espinhos curtos que arremessa quem está colado para trás e deixa as pernas presas em farpas lentas. A pancada sacode até couraças grossas e interrompe preparos ou pulos mal encaixados perto dele.
-**Custo e limite:** A frente do impacto é curta e o golpe telegrafa na hora em que o tronco sobe para descer, dando brecha a quem já correu de lado. Usada cedo demais em campo aberto, desperdiça o único empurrão firme que mantém agressores afastados.
+**Efeito narrativo:** Desce o braço feito tora molhada contra o chão e varre a frente com farpas curtas que jogam quem está colado para trás e seguram os passos. A pancada quebra preparo e pulo mal calculado ali perto.
+**Custo e limite:** Alcança pouco espaço e avisa demais quando o braço sobe; soltar cedo em campo aberto joga fora o único empurrão firme para afastar invasor.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Maokai#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-maokai-avanco-retorcido — Avanço Retorcido (Maokai W)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Maokai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Maokai se desfaz num novelo de raízes vivas que desliza rente ao piso, sumindo dos cortes e projéteis enquanto cruza a distância até a presa escolhida. Ao brotar do chão debaixo dela, os ramos subem pelos tornozelos e pregam o corpo no lugar num abraço áspero de casca.
-**Custo e limite:** Se o alvo correr ou cruzar para trás de uma cobertura antes do novelo alcançá-lo, o ente é arrastado junto para o meio dos inimigos sem saída fácil. O gasto de energia amaldiçoada pesa quando repetido logo depois de sair de uma emboscada.
+**Efeito narrativo:** Desfaz o corpo num novelo de raízes que escorrega rente ao piso, livre de flecha e navalha, até estourar sob as botas do alvo e amarrar seus tornozelos com casca áspera.
+**Custo e limite:** Se a presa disparar para trás de uma trincheira antes do bote, o novelo arrasta o usuário junto para o meio do bando rival, e repetir seguido pesa na energia amaldiçoada.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Maokai#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-maokai-atirar-mudas — Semente de Briga (Maokai E)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: A · campeão: Maokai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ele lança um broto vivo que fica vigiando em silêncio e sai correndo atrás do primeiro invasor que pisa perto, estourando em lascas ácidas que travam a passada. Quando arremessado dentro de moita fechada ou vegetação alta, o broto arde com energia esverdeada, dura muito mais tempo e queima o corpo alheio com veneno pegajoso.
-**Custo e limite:** Em pedra limpa ou convés pelado a muda murcha depressa e causa estalo bem mais tímido, fácil de despistar correndo em linha reta. Jogar brotos em sequência para encher o terreno seca a reserva rapidamente e deixa o caminho de volta descoberto.
+**Efeito narrativo:** Planta um broto espião que fica quieto até um invasor pisar perto, quando dispara correndo e estoura em lascas ácidas que freiam o passo. Jogado em moita alta, o broto acende verde, dura bem mais e queima pegajoso.
+**Custo e limite:** Em pedra limpa ou tábua nua ele murcha logo e rende estouro manso, fácil de despistar na corrida. Encher o chão de brotos seca a reserva num instante.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Maokai#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-maokai-garras-da-natureza — Garras da Natureza (Maokai R)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: S · campeão: Maokai · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma muralha larga de raízes espinhosas rasteja pelo terreno atravessando pedras e muretas, varrendo a frente inteira em leque vagaroso. Cada gavinha agarra o primeiro adversário na sua linha e aperta com fúria crescente conforme viaja mais longe, enquanto o próprio ente avança embalado assim que a madeira morde carne.
-**Custo e limite:** A parede é lenta no começo, permitindo que gente atenta abra flanco, salte por cima ou jogue alguém na frente para abrir brecha para o resto do bando. Exige muito fôlego retorcido e leva longo respiro para crescer novamente.
+**Efeito narrativo:** Empurra uma cerca larga de raízes espinhosas que atravessa pedra e mureta em avanço lento. Cada ramo agarra o primeiro rival na sua fila e aperta mais duro quanto mais longe viajou, embalando o usuário assim que pega carne.
+**Custo e limite:** A parede sai devagar no começo, deixando gente esperta abrir pelo lado ou sacrificar um bucha na frente para abrir furo ao bando. Pede um respiro comprido para aprontar de novo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Maokai#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-master-yi-ataque-duplo — Ataque duplo (Tetsuro Kanda P)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: B · campeão: Tetsuro Kanda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Após encadear cortes seguidos com a lâmina de sete olhos, o espadachim solta um golpe gêmeo quase instantâneo, emendando o segundo fio antes mesmo do pulso inimigo recuar. Essa cadência afiada acelera o ritmo de sua respiração espiritual e mantém a pressão sufocante em duelos curtos.
-**Custo e limite:** A técnica depende de permanecer em troca constante sem ficar parado nem perder o alvo de vista. Caso um adversário rompa o compasso com empurrão ou distância, a contagem do pulso se desfaz e ele precisa recomeçar a série do zero.
+**Efeito narrativo:** Após encadear alguns cortes seguidos de espada, o lutador emenda duas estocadas quase no mesmo piscar, antes do braço rival voltar ao prumo. O compasso seco aquece o reiatsu e segura a pressão no duelo curto.
+**Custo e limite:** Exige trocação seguida sem pausa; um empurrão ou corrida para longe desmonta a cadência e obriga a contar tudo outra vez.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/MasterYi#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-master-yi-ataque-alpha — Ataque Alpha (Tetsuro Kanda Q)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: A · campeão: Tetsuro Kanda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Yi dissolve o próprio vulto num clarão metálico e salta sem ser atingido de um inimigo para outro, retalhando vários corpos em torno do alvo marcado ou insistindo na mesma vítima isolada. No fim do rasgo, escolhe exatamente de qual flanco vai reaparecer, já colado com a guarda pronta e cada corte comum encurtando a espera do próximo salto.
-**Custo e limite:** Quem conhece o truque guarda o contra-golpe para o instante exato em que o corpo volta a pesar no chão. Errar a direção de saída ou disparar o avanço antes de checar armadilhas ao redor joga o espadachim direto na boca de uma imobilização.
+**Efeito narrativo:** Some num lampejo de aço sem levar golpe enquanto costura vários inimigos vizinhos — ou repete tudo num alvo sozinho. Sai da investida escolhendo o lado de chegada, já colado com golpes comuns encurtando a próxima ida.
+**Custo e limite:** Adversário calejado segura a trava para o instante exato em que as botas voltam ao chão; errar o lado de saída joga o espadachim direto na boca de uma cilada.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/MasterYi#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-master-yi-meditar — Meditar (Tetsuro Kanda W)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: A · campeão: Tetsuro Kanda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajoelhado com o punho firme no peito e o aço erguido, ele fecha os olhos e acalma a corrente espiritual para suturar cortes enquanto absorve pancadas pesadas sem quebrar os ossos. No primeiro instante da postura o escudo mental absorve um baque brutal com folga, aliviando aos poucos caso prolongue a vigília.
-**Custo e limite:** Ficar plantado no mesmo ponto transforma o guerreiro em alvo imóvel para quem pode atirar de longe, cercar seus lados ou quebrar a postura com tranco violento. Interrompida cedo, a respiração cessa a cura e deixa o corpo exposto a retaliação imediata.
+**Efeito narrativo:** Ajoelha com a espada firme contra o peito e aquieta o reiatsu para fechar talhos enquanto absorve pancada dura sem rachar ossos. O primeiro momento da guarda segura tranco grosso com folga, aliviando devagar se mantiver a calma.
+**Custo e limite:** Ficar fincado num ponto vira isca fácil para tiro de longe, cerco ou chute pesado que derruba a postura; cortado cedo, o respiro para de curar e deixa a guarda aberta.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/MasterYi#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-master-yi-estilo-wuju — Respiro de Aço Liso (Tetsuro Kanda E)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: A · campeão: Tetsuro Kanda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A lâmina canta baixo ao concentrar o espírito no fio, fazendo cada talhada cortar couraça, malha e escudo reforçado sem perder o corte na chapa. Durante o breve transe do estilo, até o guerreiro mais blindado sente o ferro abrir caminho limpo pela guarda.
-**Custo e limite:** Terminada a rajada curta, o metal volta a esbarrar normalmente em placas grossas até o espírito recuperar o prumo. Manter a lâmina energizada exige proximidade real, e qualquer fuga veloz ou empurrão desperdiça precioso fôlego espiritual.
+**Efeito narrativo:** A espada zumbe fino quando o reiatsu desce para o gume, fazendo cada corte passar direto por couraça, malha e escudo grosso como faca em manteiga quente durante o transe curto.
+**Custo e limite:** Passado o fôlego do golpe, o aço volta a enroscar em chapa pesada; além disso, rival veloz que ganha distância faz desperdiçar o melhor tempo da carga.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/MasterYi#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-master-yi-highlander — Highlander (Tetsuro Kanda R)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 5 · rank: S · campeão: Tetsuro Kanda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Os pensamentos do mestre se calcinam em pureza cortante: pernas atravessam lama, gelo ou corda arrastada sem perder o embalo, enquanto o braço gira a espada num borrão de aço incansável. Cada adversário abatido durante o transe reacende a energia e prolonga a corrida mortal com os outros golpes prontos de novo.
-**Custo e limite:** Apesar de ignorar lentidões, ele ainda sofre imobilizações rígidas, correntes e cegueira que cortam o embalo no auge do salto. Sem conseguir derrubar alguém depressa, o ardor apaga e cobra fadiga amarga no pescoço e nos antebraços.
+**Efeito narrativo:** A mente seca tudo que atrapalha: pernas atravessam lama, gelo e corda sem frear enquanto o braço gira a espada em borrão. Cada rival tombado no meio da corrida reacende o gás e apronta de novo as outras técnicas.
+**Custo e limite:** Ignora lentidão, mas corrente travada, cegueira e empurrão seco ainda quebram o embalo. Se não derrubar ninguém logo, o transe apaga cobrando cãibra no pescoço e nos braços.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/MasterYi#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-mel-esplendor-calcinante — Esplendor Calcinante (Mel P)
 `sistema: mana · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: C · campeão: Mel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada conjuração de Mel carrega dardos extras de ouro líquido no próximo gesto ofensivo, enquanto cada fagulha que encosta num rival deposita uma marca brilhante sobre a pele. Quando o acúmulo luminoso ultrapassa o que resta da resistência e dos escudos do inimigo, o próximo arranhão detona tudo de uma vez para encerrar a luta.
-**Custo e limite:** As marcas demoram a pesar contra quem alterna cobertura e se recusa a levar rajadas seguidas. Se ela disparar às pressas sem intercalar os tiros dourados entre feitiços, desperdiça metade da carga e deixa o adversário escapar por um triz.
+**Efeito narrativo:** Cada feitiço prepara faíscas extras de ouro quente no próximo ataque, e cada toque acumula marca brilhante na pele rival. Quando a soma passa o que resta de fôlego e escudo da vítima, um arranhão leve estoura tudo e fecha a briga.
+**Custo e limite:** As marcas crescem devagar em quem usa cobertura e evita rajada seguida; soltar feitiços em série sem intercalar os tiros dourados desperdiça metade da carga.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Mel#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-mel-barragem-radiante — Barragem Radiante (Mel Q)
 `sistema: mana · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Mel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ela despeja uma saraivada de setas luminosas que estoura em sequência sobre o ponto escolhido, com o primeiro clarão servindo de aviso antes dos impactos seguintes pesarem mais fundo em quem teima em ficar ali. Alcançar pelo menos um adversário desperta um retorno rápido de mana que aproxima a próxima rajada.
-**Custo e limite:** O feitiço cai num compasso ligeiramente contido, dando espaço para rivais ligeiros rolarem fora do centro após a primeira faísca. Mirar em terreno vazio não devolve o fôlego gasto e expõe Mel sem pressão contínua para empilhar suas marcas.
+**Efeito narrativo:** Despeja um punhado de setas claras sobre o ponto mirado; a primeira faísca avisa o lugar antes das outras pesarem mais forte em quem insiste em ficar ali. Acertar alguém devolve fôlego de mana rápido para preparar outra saraivada.
+**Custo e limite:** A chuva cai num compasso bem visível, deixando gente ligeira rolar para o lado depois do primeiro risco. Errar tudo em chão vazio não devolve mana nenhuma.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Mel#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-mel-refutacao — Refutação (Mel W)
 `sistema: mana · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Mel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma onda circular de filigrana dourada se expande a partir do peito de Mel, pulverizando flechas, tiros de pólvora e feitiços voadores no instante em que cruzam a borda luminosa. Aliados apanhados dentro do halo ganham proteção áurea firme e fôlego extra para mudar de posição depressa, além de um estalo curto retaliando perto.
-**Custo e limite:** A barreira destrói projéteis sem devolvê-los contra quem atirou, e não segura investida corpo a corpo nem lâmina direta além do escudo fino. Queimada no primeiro susto, deixa Mel e o grupo desguarnecidos contra disparos mais pesados logo atrás.
+**Efeito narrativo:** Abre um aro de filigrana dourada em volta do peito que vira poeira qualquer flecha, chumbo ou feitiço voador que encoste na borda. Aliados dentro do círculo recebem proteção fina e pressa nas botas, mais um estalo curto contra quem colou perto.
+**Custo e limite:** Desfaz projéteis sem devolver ao atirador e não segura espada ou machado direto além do escudo curto. Gasta no susto errado, deixa todo mundo nu contra tiro mais pesado atrás.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Mel#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-mel-armadilha-solar — Armadilha Solar (Mel E)
 `sistema: mana · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · campeão: Mel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A feiticeira envia um globo solar de voo cadenciado que ilumina cantos escuros por onde passa, travando as botas de quem raspa em sua aura larga e prendendo quem leva o núcleo no peito. De perto o laço se solta num estalo curto, mas lançado à distância ele enlaça o alvo por muito mais tempo.
-**Custo e limite:** O trajeto vagaroso facilita ler a linha e escapar pelo flanco em campo amplo. Caso um batedor encurte a distância com rapidez, a amarra mal segura o suficiente para ela abrir espaço sem gastar sua defesa circular.
+**Efeito narrativo:** Solta um globo claro de voo lento que clareia cantos escuros, pesa os pés de quem raspa na borda e prende quem leva o miolo no peito. De perto dura um suspiro curto; vindo de longe, amarra o rival por muito mais tempo.
+**Custo e limite:** A bola viaja sem pressa e entrega a direção em terreno aberto. Se um brigão colar rápido demais, a trava curta quase não dá tempo de abrir espaço.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Mel#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-mel-eclipse-dourado — Eclipse Dourado (Mel R)
 `sistema: mana · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: A · campeão: Mel · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mel une as palmas em silêncio e acende por um instante a posição de cada rival já marcado pelo brilho acumulado, rasgando o ar com uma detonação radiante que atinge todos eles simultaneamente não importa o quão longe estejam. Quanto mais camadas douradas cada um carrega no corpo, mais cruel fica o clarão.
-**Custo e limite:** Sem marcas acesas no campo, o feitiço não tem onde morder e se esvai em pura ostentação de luz. Depois de acender o eclipse, ela perde boa parte da mana e precisa reconstruir todo o trabalho paciente de desgaste antes de repetir o golpe.
+**Efeito narrativo:** Bate as palmas e acende a posição de cada rival já marcado pelo brilho dourado, detonando todos juntos onde quer que estejam no campo. Quanto mais camadas acumuladas no alvo, mais feio o estouro.
+**Custo e limite:** Sem marca plantada antes, o gesto não acerta ninguém e só queima clarão bonito à toa. Depois do estouro, cobra mana pesada e exige empilhar o desgaste tudo de novo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Mel#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-milio-a-todo-vapor — A Todo Vapor! (Milio P)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 1 · rank: D · campeão: Milio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sempre que Milio encosta suas chamas calmas num companheiro, o próximo ataque ou feitiço desse aliado carrega uma faísca teimosa que estala forte no impacto e continua chamuscando o tecido inimigo. Até o golpe mais modesto ganha cheiro de brasa viva quando o menino espalha calor pelo grupo.
-**Custo e limite:** A faísca não dispara sozinha nas mãos dele; se os aliados estiverem dispersos ou recuarem demais, o calor se apaga sem queimar ninguém. Ele precisa dosar o ritmo dos apoios para manter o grupo aceso sem esvaziar a mochila de uma só vez.
+**Efeito narrativo:** Toda vez que as brasas mansas encostam num aliado, o próximo golpe ou feitiço desse parceiro leva uma faísca teimosa que estala no impacto e segue chamuscando o inimigo.
+**Custo e limite:** Não acende nada na mão do próprio usuário; se a tripulação se espalha ou recua, o calor esfria no vento sem torrar ninguém.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Milio#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-milio-ultramega-chute-flamejante — Ultramega Chute Flamejante (Milio Q)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 2 · rank: C · campeão: Milio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com sorriso travesso, o garoto chuta uma esfera de fogo brincalhão que viaja firme até acertar o primeiro obstáculo, jogando o rival para trás em plena corrida. No ricochete, a bola sobe ao ar e despenca atrás do alvo, abrindo uma poça morna que machuca e pesa nos pés dos que ficaram juntos.
-**Custo e limite:** É a única resposta física de Milio contra quem avança para cima dele, e um chute torto abre uma avenida limpa direto até a mochila. Enquanto o pé arma o movimento, o garoto não consegue soltar outros auxílios de fogo.
+**Efeito narrativo:** Chuta uma bola de fogo que voa firme até bater no primeiro sujeito, empurrando o rival para trás em plena corrida. No quique, a bola salta e cai logo atrás, espalhando brasa morna que fere e segura o passo dos vizinhos.
+**Custo e limite:** É a única resposta física para afastar quem encosta; errar o chute abre estrada limpa até o suporte, e durante o movimento não saem outros apoios.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Milio#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-milio-fogueira-aconchegante — Fogueira Aconchegante (Milio W)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 2 · rank: C · campeão: Milio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma roda de fagulhas serenas brota sobre o aliado mais próximo e o acompanha passo a passo, curando escoriações sem cessar enquanto estica o alcance dos disparos e golpes de quem permanece dentro do círculo. O fogo também obedece a um aceno novo, deslizando até outro companheiro quando o embate vira de lado.
-**Custo e limite:** A chama conforta quem avança em grupo, mas não impede uma investida súbita que derrube o aliado ferido de uma só pancada. Se o grupo se espalhar além da borda dourada, a maioria fica fora da cura e sem o alcance extra.
+**Efeito narrativo:** Acende uma roda de fagulhas calmas sobre o aliado mais perto que o acompanha passo a passo, fechando arranhões sem parar e esticando o alcance dos tiros e golpes de quem fica lá dentro. Dá até para mandar a roda deslizar até outro parceiro.
+**Custo e limite:** A cura suave não segura uma bordoada seca que derruba o ferido de uma vez. Quem foge para fora do aro dourado perde alívio e alcance na mesma hora.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Milio#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-milio-abracos-quentinhos — Abraços Quentinhos (Milio E)
 `sistema: mana · escola: Axiomas Elementais de Ixtal · estágio: 3 · rank: C · campeão: Milio · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
