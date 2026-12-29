@@ -476,6 +476,8 @@ try {
   });
 
   await test('B2. .opt-btn avança cena via transação, persiste com manualOnly=true e bloqueia duplo clique', async () => {
+    // As técnicas da cultura do capitão chegam antes do primeiro toque: até lá o jogo guarda o toque.
+    await cdp.eval(`UVP_PACOTES.pedir(cultureTechniquePack(state.captainCanon.powerSheet.affinityId))`);
     const res = await cdp.eval(`(() => {
       ensureTimeControl().manualOnly = true;
       const opt = document.querySelector('.opt-btn');

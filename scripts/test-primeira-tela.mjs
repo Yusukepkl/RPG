@@ -143,7 +143,7 @@ try {
     await page.openGame(); await settle();
     await page.eval(`(jumpToTab('mundo'), jumpToTab('tripulacao'), jumpToTab('missoes'), jumpToTab('local'), 1)`);
     await settle();
-    assert.deepEqual(await asked(), ['mundo'], 'mapa, bando, missões e local não pedem mais nada');
+    assert.deepEqual((await asked()).sort(), ['mundo', 'tecnicas_haki'], 'mapa, bando, missões e local só pedem o mundo e as técnicas da cultura do capitão');
     await page.eval(`(jumpToTab('dossie'), 1)`);
     await until(`UVP_PACOTES.pronto('lore')`, 'lore no Dossiê');
     assert.ok(!(await asked()).includes('jutsus'));

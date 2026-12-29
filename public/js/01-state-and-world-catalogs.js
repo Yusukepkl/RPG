@@ -14,15 +14,20 @@
  * - mundo: texto longo das ilhas e dos bandos. Chega sozinho logo depois da primeira tela; toque dado antes espera.
  * - jutsus e lore: só quando uma tela pede (TAB_PACOTES em 08, busca rápida, fichas).
  * - textos: a leitura da enciclopédia (UVP_CODEX_UNICO, em 12).
+ * - tecnicas_<sistema>: as técnicas de uma cultura (cultureTechniquePack, em 02). Só a do capitão, ou a que a criação mostra.
  * O texto entra nas mesmas fichas que o jogo já tem na mão: nada é copiado nem recriado.
  */
 const UVP_PACOTES = (function () {
-  const JANELA = Object.freeze({ mundo: 'UVP_CODEX_MUNDO', jutsus: 'UVP_CODEX_JUTSUS', lore: 'UVP_CODEX_LORE', textos: 'UVP_CODEX_TEXTOS' });
   const BASE = '00-codex-dados.js';
   const juntos = new Set();
   /** @type {Map<string, Promise<boolean>>} */
   const pedidos = new Map();
   const naPagina = typeof window !== 'undefined' ? window : {};
+  /** Nome do pacote -> variável que o arquivo dele deixa na página. Um pacote de técnicas por cultura. */
+  const JANELA = Object.freeze(Object.keys((naPagina.UVP_CODEX_DADOS || { colecoes: {} }).colecoes)
+    .filter(col => col.startsWith('TECNICAS_'))
+    .reduce((mapa, col) => Object.assign(mapa, { [col.replace('TECNICAS_', 'tecnicas_')]: 'UVP_CODEX_' + col }),
+      { mundo: 'UVP_CODEX_MUNDO', jutsus: 'UVP_CODEX_JUTSUS', lore: 'UVP_CODEX_LORE', textos: 'UVP_CODEX_TEXTOS' }));
 
   /** Refaz as fichas que vieram em colunas: null quer dizer "esta ficha não tem o campo"; coluna vazia espera o pacote. */
   function abrirColunas() {

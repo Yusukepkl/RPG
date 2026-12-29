@@ -821,6 +821,9 @@ const ENGINE_PROOF = {
   UVP_CODEX_MUNDO: `UVP_CODEX_MUNDO.hash === UVP_CODEX_DADOS.hash && ALL_ISLANDS.every(i => i.economy && i.currentConflict)`,
   UVP_CODEX_JUTSUS: `UVP_CODEX_JUTSUS.hash === UVP_CODEX_DADOS.hash && JUTSUS_CATALOG_3000.length === UVP_CODEX_JUTSUS.listas.JUTSUS_CATALOG_3000.length`,
   UVP_CODEX_LORE: `UVP_CODEX_LORE.hash === UVP_CODEX_DADOS.hash && Object.keys(UVP_CODEX_LORE.lore).every(id => UVP_CODEX_DADOS.lore[id])`,
+  // As técnicas de cada cultura: 24, do mesmo códex, já juntas na coleção do sistema.
+  ...Object.fromEntries(['haki', 'chakra', 'energia_amaldicoada', 'mana', 'reiatsu', 'nen', 'respiracao', 'ki', 'ferro_negro', 'alquimia', 'fator_mutante', 'arsenal_vigilante']
+    .map(s => [`UVP_CODEX_TECNICAS_${s}`, `UVP_CODEX_TECNICAS_${s}.hash === UVP_CODEX_DADOS.hash && systemCultureTechniques('${s}').length === 24`])),
   UVP_PACOTES: `UVP_PACOTES.pronto('mundo', 'jutsus', 'lore') && UVP_PACOTES.pronto() && !UVP_PACOTES.pronto('outro')`,
   UVP_CODEX_UNICO: `UVP_CODEX_UNICO.carregarDados(null, [[{ id: 'prova-ilha', nome: 'Ilha da Prova', cat: 'ilhas', arq: 'ilhas/east-blue.md', cultura: '', mar: 'East Blue', texto: 'sal e vento frio de xarelzinho' }]]) >= 1 && UVP_CODEX_UNICO.buscar('xarelzinho')[0].id === 'prova-ilha'`,
   UVP_COMBAT: `UVP_COMBAT.calcEscalationRisk(3).damageRiskPct === 45`,

@@ -28,7 +28,9 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 
 ## Ainda sem versão (vai ser a 0.13.0)
 
-Nada ainda.
+**Entrou**
+- As 288 técnicas das 12 culturas: cada caminho ensina as suas, uma por vez, com treino. Elas aparecem na criação, na luta,
+  na ficha do capitão e na narração (PR 267).
 
 ---
 

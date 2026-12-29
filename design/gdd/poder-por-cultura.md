@@ -43,12 +43,18 @@ não opção de menu.
     arrastar a briga para a água: a fruta dos dois lados se apaga.
 12. **Pessoas.** Toda pessoa com afinidade tem via (as conhecidas pela entrada da via no códex, as outras pelo nome). As 23
     pessoas comuns com poder nos textos têm afinidade, estágio 1 e um dom miúdo, e continuam civis.
+13. **Técnicas da cultura.** As 24 de cada cultura se dividem entre os caminhos dela (de 4 a 12 por caminho). Abrem uma por
+    vez, com treino e uso, nunca todas na subida de estágio. A criação mostra as primeiras que cada caminho ensina, a ficha
+    mostra as aprendidas e a próxima, e a cena conta o que se vê quando uma acontece.
 
 ## 4. Fórmulas
 
 - Domínio ganho = base × talento × rank da fruta × mestre (1,25 com mestre). Limiares: 60, 180, 400, 800.
 - Reserva = energia do estágio × (1 − corte do pacto).
 - Técnica da segunda via: estágio + 1, custo × 1,25.
+- Técnica da cultura: a k-ésima de n no estágio abre em início + k / (n + 1) × tamanho do estágio; no último estágio, de 100 em
+  100. No segundo caminho e no dom de nascença, nunca antes de 40 pontos entre uma e outra.
+- Força da técnica da cultura: ataque de 12 (estágio 1) a 31 (SSS). Custo de 10, 14, 18, 24 e 32, menor para o que não é ataque.
 - Dano de energia = poder × (1 + 0,1 por estágio acima de 1) × natureza × lesão × choque de ranks. Acerto garantido
   ignora o choque de ranks.
 
@@ -66,7 +72,7 @@ laços das culturas (ADR 0010).
 
 ## 7. Ajustes
 
-`POWER_PATH_RULES`, `POWER_POTENTIAL`, `POWER_GATES`, `POWER_KIND_EFFECTS`, `POWER_PACT_RULES` e
+`POWER_PATH_RULES`, `POWER_POTENTIAL`, `POWER_GATES`, `POWER_KIND_EFFECTS`, `POWER_PACT_RULES`, `CULTURE_TECH_RULES` e
 `POWER_TUNING.balanceTargets`, todos em `public/js/02`.
 
 ## 8. Critérios de aceite
