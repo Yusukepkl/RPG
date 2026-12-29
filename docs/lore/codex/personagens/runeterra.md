@@ -10692,288 +10692,288 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-ORI-otavio-engrenagem — Otávio Engrenagem
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Relojoeiro e mecânico de bairro no Platô do Progresso que conserta bússolas, próteses simples e fechaduras emperradas sem cobrar fortuna.
-**Aparência:** Homem de meia-idade com lupa dupla erguida na testa, avental cheio de chavinhas de fenda e dedos manchados de graxa fina.
+**Papel:** Relojoeiro de canto de rua que recupera bússola afogada, tranca velha e prótese simples por moeda que trabalhador consegue pagar.
+**Aparência:** Homem de ombros caídos com lupa dupla presa na testa, camisa cinza de mangas curtas, avental de bolsos estreitos e pano cinza de graxa no bolso.
 **Ilha:** Platô do Progresso (Piltover)
-**Facção:** Civil / ofício de Piltover
+**Facção:** Oficinas de bairro em Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Relojoeiro de bairro no Platô do Progresso em Piltover admirador silencioso da oficina de Corin Reveck e de Heimerdinger; conserta próteses para trabalhadores vindos de Zaun sem depender do Clã Ferros.
-**Voz:** Paciente e detalhista, fala baixinho com as peças enquanto testa cada mola na bancada limpa. Gira uma engrenagem pequena.
-**Fonte:** original (adaptação)
-- "As grandes oficinas só querem projeto novo e caro. Traz aqui sua bússola velha que com duas molas novas ela dura mais dez anos."
+**Laços:** Mantém uma banca apertada no Platô do Progresso (Piltover) em Piltover, respeitando as invenções de Heimerdinger e ajeitando peças para quem sobe de Zaun sem dinheiro para casa grande.
+**Voz:** Baixa e paciente, conversa com as molas como se fossem bicho arisco antes de fechar a tampa. Testa a trava de uma bússola com o polegar.
+**Fonte:** criação do jogo
+- "Oficina de vitrine só gosta de encomenda que paga o aluguel do mês inteiro. Deixa tua bússola aí que com duas molas novas ela dura mais dez anos."
 
 ## RUN-ORI-camila-lente-de-vidro — Camila Lente-de-Vidro
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Vigia de torre na Ponte do Sol que ajusta lunetas de sinalização, confere barcos no canal e afasta contrabandistas com tiros de aviso.
-**Aparência:** Mulher jovem de jaqueta azul ajustada, óculos de mira pendurados no pescoço e carabina limpa apoiada no ombro.
+**Papel:** Atiradora de torre que regula luneta de sinal, anota cada quilha no canal e solta tiro na espuma para segurar barco apressado.
+**Aparência:** Mulher enxuta de jaqueta azul-petróleo justa, lenço branco no pescoço, óculos de mira pendurados sobre o peito e carabina limpa ao lado do banco.
 **Ilha:** Ponte do Sol
-**Facção:** Civil / ofício de Piltover
+**Facção:** Vigias de ponte em Piltover
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
-**Laços:** Vigia experiente das torres da Ponte do Sol em Piltover que reporta embarcações suspeitas aos Guardiões de Caitlyn e Vi; admira as apresentações de Seraphine na ponte e espanta contrabandistas.
-**Voz:** Rápida e certeira, anota o nome de cada embarcação no livro de passagem e não aceita desculpa de neblina. Limpa a lente com pano macio.
-**Fonte:** original (adaptação)
-- "Bandeira visível e velocidade reduzida sob o arco da ponte! Se tentar furar o pedágio hoje, o aviso vai bem perto da proa."
+**Laços:** Vigia os arcos da Ponte do Sol em Piltover, passando recado de barco suspeito para a turma de Caitlyn; gosta de ouvir Seraphine cantar quando o turno alivia.
+**Voz:** Rápida e certeira, não cai em papo de nevoeiro espesso nem perdoa bandeira enrolada. Esfrega a lente da luneta na barra limpa do pano.
+**Fonte:** criação do jogo
+- "Baixa o pano e passa devagar debaixo do arco! Se tentar furar a fila com vela cheia, o próximo tiro cai bem na frente do teu leme."
 
 ## RUN-ORI-mario-do-relogio-seco — Mário do Relógio Seco
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Zelador veterano dos pátios da Academia que mantém os relógios de praça regulados, abre os portões cedo e conhece todos os atalhos.
-**Aparência:** Idoso magro de colete cinza bem abotoado, molho grande de chaves na cintura e relógio de bolso conferido a cada esquina.
+**Papel:** Zelador antigo dos pátios altos que acerta o relógio da praça, destranca portão cedo e decora cada escada curta quando começa a chover.
+**Aparência:** Senhor miúdo de colete cinza abotoado até o pescoço, boné gasto de pano, molho de chaves pesando no cinto e relógio de bolso amarrado em corrente.
 **Ilha:** Academia e Bairros Altos de Piltover
-**Facção:** Civil / ofício de Piltover
+**Facção:** Zeladores da parte alta em Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Zelador antigo dos pátios da Academia de Piltover conhecido de longa data por Heimerdinger, Jayce e pelo Prodígio da Academia; guarda chaves de atalhos e vive resmungando contra os planos de Viktor.
-**Voz:** Pausada e bem-humorada, lembra alunos apressados de que correr no corredor não faz a aula começar mais tarde. Dá corda no relógio de bolso.
-**Fonte:** original (adaptação)
-- "O sino da torre ainda leva quatro minutos para bater. Respira fundo, ajeita esses papéis e entra andando feito gente."
+**Laços:** Cuida dos portões de Academia e Bairros Altos de Piltover em Piltover há mais tempo que Heimerdinger e Jayce admitem; vive de olho torto para as máquinas esquisitas de Viktor e do Prodígio da Academia.
+**Voz:** Vagarosa e ironicamente calma, lembra aluno atrasado que correr na laje molhada só rende joelho ralado. Dá duas voltas leves na corda do relógio.
+**Fonte:** criação do jogo
+- "Falta quatro minutos pro sino bater e você já tá perdendo o fôlego na escada. Ajeita esse caderno e entra devagar que ninguém morde."
 
 ## RUN-ORI-ze-do-vapor-verde — Zé do Vapor Verde
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: C · sistema: alquimia · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Encanador experiente das Fendas Baixas de Zaun que veda vazamentos de gás químico e cobra preço justo dos moradores locais.
-**Aparência:** Homem corpulento de máscara de pano presa no pescoço, macacão remendado com borracha e chave grifo enorme sobre o ombro.
+**Papel:** Encanador calejado dos becos de baixo que fecha vazamento ácido com braçadeira e solda grossa sem extorquir vizinho sem moeda.
+**Aparência:** Homem largo de pescoço curto, máscara de pano dobrada no queixo, macacão de lona cinza com remendo de borracha preta e chave grifo apoiada no ombro.
 **Ilha:** Fendas Baixas de Zaun
-**Facção:** Civil / ofício de Zaun
+**Facção:** Ofício de manutenção em Zaun
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Encanador respeitado nas Fendas Baixas de Zaun que ajuda vizinhos de Zeri e dos Fogolumes de Ekko a vedar vazamentos químicos; recusa propinas dos Barões da Química e de Renata Glasc.
-**Voz:** Rouca e bem-humorada, tosse curto antes de começar a frase e conhece cada válvula do quarteirão pelo barulho. Dá duas pancadas leves na válvula com a chave grifo.
-**Fonte:** original (adaptação)
-- "Se o vapor ficar doce demais, sai do beco e me chama! Gás verde não avisa duas vezes antes de derrubar a gente."
+**Laços:** Segura a pressão dos canos nas Fendas Baixas de Zaun em Zaun ajudando moradores perto de Zeri e do grupo de Ekko; bate a porta na cara dos cobradores de Renata Glasc.
+**Voz:** Rouca e bem-disposta, dá uma tosse seca entre frases e reconhece tubo rachado pelo chiado antes de ver fumaça. Bate duas vezes na válvula com a chave.
+**Fonte:** criação do jogo
+- "Sentiu cheiro doce saindo do ralo? Puxa o povo pra fora e me chama logo, porque esse gás não avisa duas vezes antes de apagar alguém."
 
 ## RUN-ORI-nivea-lata-velha — Nívea Lata-Velha
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: D · sistema: alquimia · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Sucateira esperta do Calçadão do Sumidouro que desmonta máquinas jogadas de Piltover e revende peças boas para oficinas de baixo.
-**Aparência:** Mulher magra de luvas grossas rasgadas nas pontas, óculos de poeira na testa e carrinho de ferro cheio de engrenagens.
+**Papel:** Sucateira esperta das galerias inferiores que revira descarte vindo da parte alta e vende válvula e mola inteira por metade do preço novo.
+**Aparência:** Mulher magra de mãos rápidas, luvas de raspa sem ponta nos dedos, óculos de proteção erguidos na testa e carrinho de ferro rangendo de peça solta.
 **Ilha:** Calçadão do Sumidouro
-**Facção:** Civil / ofício de Zaun
+**Facção:** Comércio de sucata em Zaun
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Sucateira astuta do Calçadão do Sumidouro em Zaun que compra sobras do Catador do Sumidouro e fornece peças para oficinas independentes; já foi salva por Blitzcrank e evita o território de Dr. Mundo.
-**Voz:** Acelerada e negociadora, testa cada peça no olho e não abaixa o preço para cliente rico. Joga um parafuso limpo na palma.
-**Fonte:** original (adaptação)
-- "O que o povo lá de cima chama de lixo segura três oficinas aqui embaixo. Escolhe logo a peça antes que o ferro-velho feche."
+**Laços:** Negocia sobras no Calçadão do Sumidouro em Zaun com o Catador do Sumidouro e entrega engrenagem para oficinas pequenas; agradece por já ter escapado de encrenca com Blitzcrank e passa longe de Dr. Mundo.
+**Voz:** Elétrica e sem paciência pra pechincha falsa, pesa cada parafuso na palma antes de soltar o valor. Gira uma porca limpa entre os dedos.
+**Fonte:** criação do jogo
+- "O que Piltover joga fora paga a luz de três oficinas aqui embaixo. Escolhe logo tua mola que eu quero fechar a lona antes da chuva suja."
 
 ## RUN-ORI-beto-garganta-de-cobre — Beto Garganta-de-Cobre
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: B · sistema: fator_mutante · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Estivador veterano das Galerias Quimtec cuja prótese de latão na garganta lhe deu voz metálica e respeito nas assembleias do bairro.
-**Aparência:** Homem largo de ombros cansados, anel de cobre ajustado no colarinho aberto e avental pesado manchado de óleo grosso.
+**Papel:** Estivador antigo e porta-voz de cais que usa uma placa de latão no pescoço e põe ordem nas reuniões de turno sem precisar berrar.
+**Aparência:** Homem corpulento de ombros marcados pela alça de saco, colarinho aberto mostrando o aro de cobre na garganta e avental duro de óleo seco.
 **Ilha:** Galerias Quimtec
-**Facção:** Civil / ofício de Zaun
+**Facção:** Estivadores das docas em Zaun
 **Escola e sistema:** Mutação Quimtec e Simbiose do Vazio (`fator_mutante`)
-**Laços:** Estivador veterano e líder de assembleia nas Galerias Quimtec de Zaun; organiza trabalhadores contra abusos de Renata Glasc e dos Barões da Química, mantendo distância tanto de Urgot quanto dos Guardiões de Piltover.
-**Voz:** Metálica e firme, ressoa pelos corredores abafados sem precisar gritar e acalma discussões de turno. Toca o colarinho de cobre.
-**Fonte:** original (adaptação)
-- "A gente carrega tonel o dia inteiro para ninguém passar fome na galeria. Se o pagamento atrasar de novo, os guindastes param."
+**Laços:** Reúne carregadores nas Galerias Quimtec em Zaun para frear abusos de Renata Glasc e manter distância tanto da loucura de Urgot quanto das batidas vindas de Piltover.
+**Voz:** Metálica e pausada, ecoa nos corredores úmidos e esfria discussão boba só pelo peso do tom. Encosta dois dedos no aro de cobre.
+**Fonte:** criação do jogo
+- "A gente iça tonel até escurecer pra ninguém dormir de barriga vazia. Se o pagamento falhar na sexta de novo, os guindastes ficam parados."
 
 ## RUN-ORI-amira-da-cisterna-dourada — Amira da Cisterna Dourada
 `mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Administradora justa das águas de Nashramae que mede cotas de irrigação com balde padrão e barra especuladores em época seca.
-**Aparência:** Mulher madura de lenço claro bem preso, caderno de registros na cintura e braços fortes de puxar baldes pesados.
+**Papel:** Fiscal justa dos açudes que mede cota de água em balde igual para todo mundo e barra atravessador quando a seca aperta.
+**Aparência:** Mulher madura de braços firmes, turbante areia bem amarrado, camisa de algodão simples e caderno engraxado preso por corda na cintura.
 **Ilha:** Nashramae
-**Facção:** Civil / ofício de Shurima
+**Facção:** Controle das águas em Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Administradora respeitada das águas de Nashramae em Shurima que protege cotas de irrigação contra especuladores; já negociou escolta com Sivir e recebe bem viajantes ligados a Taliyah.
-**Voz:** Clara e inflexível, responde a pedidos de privilégio mostrando a fila de moradores esperando sob o sol. Abre a comporta devagar.
-**Fonte:** original (adaptação)
-- "Na seca, balde de rico mede o mesmo que balde de pedreiro. Pega sua vez na fila que a água dá para todo mundo."
+**Laços:** Vigia as comportas de Nashramae em Shurima sem aceitar suborno; já contratou escolta de Sivir e sempre separa cântaro fresco para quem viaja com recado de Taliyah.
+**Voz:** Clara e dura como tampa de poço, responde a pedido furado apontando direto para o fim da fila no sol. Gira devagar a manivela da comporta.
+**Fonte:** criação do jogo
+- "Em mês de poeira, balde de comerciante rico leva a mesma medida que balde de pedreiro. Pega teu lugar na fila que dá água pra todo mundo."
 
 ## RUN-ORI-khalid-guia-de-duna — Khalid Guia-de-Duna
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Condutor experiente de caravanas saídas da Capital do Disco Solar que lê o vento noturno e leva viajantes vivos de oásis em oásis.
-**Aparência:** Homem magro queimado de sol, turbante bege gasto, espingarda longa embrulhada em pano contra poeira e cantil duplo na sela.
+**Papel:** Guia seco de caravanas que sente a virada da brisa noturna e sabe achar sombra e água doce entre um mar de areia e outro.
+**Aparência:** Homem magro de pele curtida pelo sol, lenço bege enrolado no rosto, espingarda embrulhada em trapo limpo e dois cantis de couro cruzados na sela.
 **Ilha:** Capital do Disco Solar (Shurima)
-**Facção:** Civil / ofício de Shurima
+**Facção:** Guias de travessia em Shurima
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
-**Laços:** Condutor experiente de caravanas na Capital do Disco Solar em Shurima sob a vigilância da Ordem Solar de Azir; conhece rotas livres das fendas de Rek'Sai e dos saqueadores de Renekton.
-**Voz:** Calma e econômica, explica as regras da travessia uma única vez antes de sair do portão. Confere a amarra da carga.
-**Fonte:** original (adaptação)
-- "Quem bebe metade do cantil na primeira hora volta andando para trás. Acompanhe o passo dos camelos e poupe fôlego."
+**Laços:** Sai da Capital do Disco Solar (Shurima) em Shurima sob a vigilância distante de Azir; evita os fundões onde rondam Rek'Sai e o bando sanguinário de Renekton.
+**Voz:** Econômica e firme, repassa as regras do trecho uma vez só e não volta atrás pra esperar teimoso. Puxa a fivela da carga no lombo do bicho.
+**Fonte:** criação do jogo
+- "Bebeu metade do cantil antes do sol esquentar, pode dar meia-volta pro portão agora. Anda no passo da fila e poupa saliva."
 
 ## RUN-ORI-samir-sombra-de-palmeira — Samir Sombra-de-Palmeira
 `mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Estalajadeiro acolhedor de Bel'Zhun que serve chá de hortelã na varanda fresca e guarda recados de marinheiros que sobem pelo rio.
-**Aparência:** Homem sorridente de barriga farta, túnica leve de algodão branco e bandeja de latão equilibrada sem esforço numa mão.
+**Papel:** Dono de venda na beira do rio que serve chá de hortelã fresco e guarda carta de marujo que precisa subir a serra antes da maré.
+**Aparência:** Homem redondo de bigode largo, camisola branca leve de algodão, chinelo de couro gasto e bandeja de latão equilibrada sem tremor numa mão só.
 **Ilha:** Bel'Zhun
-**Facção:** Civil / ofício de Shurima
+**Facção:** Estalagem de porto em Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Estalajadeiro acolhedor de Bel'Zhun na costa de Shurima; serve chá para marujos de Piltover e mercadores locais enquanto observa em silêncio a presença rígida das guarnições noxianas no porto.
-**Voz:** Quente e conversadeira, sabe qual barco chegou da costa antes mesmo de o capitão descer a prancha. Serve um copo pequeno de chá.
-**Fonte:** original (adaptação)
-- "Senta na sombra do pátio e tira a areia das botas. Aqui o vento do rio refresca e a notícia corre sem pressa."
+**Laços:** Mantém varanda sempre cheia em Bel'Zhun em Shurima, ouvindo conversa de marujos de Piltover e mercadores locais enquanto repara calado nos destacamentos estrangeiros que vigiam o cais.
+**Voz:** Acolhedora e falante, adivinha o destino do barco pelo sal na bota do freguês. Despeja o chá bem alto para fazer espuma no copo.
+**Fonte:** criação do jogo
+- "Tira essa areia da bota e senta onde o vento do rio bate. Aqui a notícia chega primeiro e o primeiro copo sai por conta da casa."
 
 ## RUN-ORI-liria-da-brasa-solar — Líria da Brasa Solar
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Acólita dedicada do Templo Solari que cuida dos braseiros de inverno, ferve água para peregrinos e aprende a polir escudos rituais.
-**Aparência:** Jovem de manto alaranjado simples, mãos marcadas de fuligem clara e sorriso sincero sob o cabelo preso em coque.
+**Papel:** Ajudante dedicada dos pátios altos que abastece braseiros contra a geada, ferve caldo para romeiros cansados e limpa escudos gastos.
+**Aparência:** Jovem de cabelos castanhos num coque frouxo, túnica grossa cor de tijolo, avental de pano manchado de cinza e luva grossa de couro para pegar panela.
 **Ilha:** Templo Solari
-**Facção:** Civil / ofício de Monte Targon
+**Facção:** Serviço de pátio em Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Acólita dedicada do Templo Solari em Monte Targon que serve sob a inspiração de Leona e Rahvun; cuida dos braseiros de inverno para peregrinos Rakkor e teme os ataques secretos dos Lunari.
-**Voz:** Clara e prestativa, recebe quem chega congelado da subida com calma e sem perguntar crença antes de aquecer a sopa. Mexe as brasas.
-**Fonte:** original (adaptação)
-- "O pátio lá fora corta o rosto quando o vento vira. Encosta perto do braseiro que em cinco minutos o sangue volta a correr."
+**Laços:** Aquece viajantes no Templo Solari em Monte Targon seguindo o exemplo de Leona; mantém a lenha seca e evita comentar as brigas antigas entre as duas ordens do monte.
+**Voz:** Prática e simpática, nunca pergunta crença de quem chega batendo os dentes na porta. Mexe o carvão com uma pá curta de ferro.
+**Fonte:** criação do jogo
+- "Vento dessa altitude não respeita capa grossa nenhuma. Encosta o pé perto do braseiro que já sai uma caneca de caldo quente."
 
 ## RUN-ORI-ciro-do-arco-prateado — Ciro do Arco Prateado
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Batedor silencioso dos Santuários Lunari que troca ervas de altitude por óleo e linho nos povoados baixos sem chamar atenção.
-**Aparência:** Rapaz esguio de capuz cinza comum, arco curto desmontado na mochila e botas macias que não escorregam na geada.
+**Papel:** Mensageiro leve das encostas altas que troca raiz rara por óleo e linho nos vilarejos de baixo sem deixar marca na neve.
+**Aparência:** Rapaz esguio de capote cinza comum, gorro escuro puxado sobre as orelhas, arco curto embrulhado no pano e sapatilha de couro macio.
 **Ilha:** Santuários Lunari
-**Facção:** Civil / ofício de Monte Targon
+**Facção:** Batedores discretos em Monte Targon
 **Escola e sistema:** Ordem Lunari (`mana`)
-**Laços:** Batedor discreto dos Santuários Lunari em Monte Targon alinhado à resistência de Diana, Aphelios e Cygnus; troca ervas de altitude nos povoados baixos escapando das revistas dos Soldados Solari.
-**Voz:** Baixa e direta, fala apenas o necessário para fechar a troca e sair antes que a praça fique cheia. Ajusta a corda do arco.
-**Fonte:** original (adaptação)
-- "Deixei dois feixes de raiz de altitude atrás do muro baixo. Se puder deixar sal e pano limpo amanhã à noite, estamos quites."
+**Laços:** Corre pelos desvios dos Santuários Lunari em Monte Targon apoiando Diana e Aphelios; faz troca rápida nos becos baixos antes que as rondas da encosta percebam sua passagem.
+**Voz:** Curta e baixa, só combina hora e sinal da entrega antes de sumir na curva. Testa a tensão da corda do arco com dois dedos.
+**Fonte:** criação do jogo
+- "Deixei dois feixes secos atrás da parede do moinho. Amanhã à noite deixa o sal e um metro de pano limpo ali que a conta fecha."
 
 ## RUN-ORI-maelo-do-degrau-frio — Maelo do Degrau Frio
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Carregador robusto das Aldeias Rakkor que sobe sacos de lenha e farinha pelas escadarias íngremes onde nenhum burro consegue passar.
-**Aparência:** Homem largo de panturrilhas firmes, cesto trançado preso nos ombros e lenço grosso amarrado em volta das orelhas.
+**Papel:** Carregador parrudo que puxa lenha seca, farinha e óleo por lances de escada onde bicho de carga escorrega e trava.
+**Aparência:** Homem baixo e largo de pernas fortes, cesto trançado amarrado nas costas com corda larga, luva de lã grossa e lenço listrado tapando as orelhas.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
-**Facção:** Civil / ofício de Monte Targon
+**Facção:** Carregadores de serra em Monte Targon
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Carregador robusto das Aldeias Rakkor em Monte Targon amigo de Iula e do Vovô Rumul; abastece o refúgio de peregrinos com lenha e farinha sem tomar partido na briga entre Solari e Lunari.
-**Voz:** Ofegante nas subidas e risonha nos descansos, tira sarro de viajantes cheios de armadura que param no terceiro degrau. Ajeita a alça do cesto.
-**Fonte:** original (adaptação)
-- "Se quiser ajuda com esse baú pesado até a pousada, combina o preço antes do próximo lance. Depois da curva fica o dobro mais íngreme."
+**Laços:** Sobe e desce as escadas de Aldeias Rakkor (Encosta de Targon) em Monte Targon em boa amizade com Iula e o Vovô Rumul; abastece qualquer pousada que pague justo, sem entrar nas rixas de Monte Targon.
+**Voz:** Ofegante subindo e gaiata no patamar, zomba de guerreiro cheio de ferro que pede água no primeiro descanso. Ajeita a alça de pano no ombro.
+**Fonte:** criação do jogo
+- "Quer ajuda pra subir esse baú até a pousada? Acerta o preço agora, porque depois da curva a escada fica o dobro de empinada."
 
 ## RUN-ORI-ines-da-lanterna-apagada — Inês da Lanterna Apagada
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Catadora cautelosa da Costa da Névoa Negra que conhece os horários de maré segura e resgata objetos úteis de destroços sem acender fogo.
-**Aparência:** Mulher magra de casaco escuro impermeável, lanterna fechada presa ao cinto e gancho de madeira comprido usado para puxar caixas.
+**Papel:** Catadora cautelosa da beirada molhada que decora cada hora de vazante para tirar ferro e baú dos destroços sem acender fogo.
+**Aparência:** Mulher magra de capa escura encerada, chapéu baixo escorrendo água, lampião fechado de lata no quadril e croque comprido de madeira.
 **Ilha:** Costa da Névoa Negra
-**Facção:** Civil / ofício de Ilhas das Sombras
+**Facção:** Catadores de costa em Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Catadora cautelosa da Costa da Névoa Negra nas Ilhas das Sombras que trabalha em parceria pontual com Cássio Remo-de-Cinza; entrega achados úteis aos Sentinelas da Luz de Lucian e evita as patrulhas de Hecarim.
-**Voz:** Sussurrada e prática, adverte qualquer novato contra gritar ou acender tocha perto dos recifes úmidos. Aponta o nevoeiro baixo.
-**Fonte:** original (adaptação)
-- "Luz forte chama coisa que não devia sair da água. Anda quieto, pega o que presta e volta antes de a maré virar."
+**Laços:** Revezou muito resgate na Costa da Névoa Negra nas Ilhas das Sombras com Cássio Remo-de-Cinza; entrega peça boa para o pessoal de Lucian nos Sentinelas da Luz e desvia das patas de Hecarim.
+**Voz:** Quase cochichada, ralha com qualquer novato que solta risada alta ou acende tocha na praia. Aponta a espuma escura com o croque.
+**Fonte:** criação do jogo
+- "Luz forte chama gente que já não respira pra fora do recife. Anda baixo, puxa o que serve e sai antes de a água subir."
 
 ## RUN-ORI-cassio-remo-de-cinza — Cássio Remo-de-Cinza
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Barqueiro corajoso da Costa da Névoa Negra que leva sentinelas e sobreviventes entre o recife e o mar aberto usando um bote estreito.
-**Aparência:** Homem curtido de sal com capa grossa cinzenta, remos curtos marcados de cinza branca e olhar atento voltado para a espuma.
+**Papel:** Barqueiro teimoso de bote fino que vara o banco de espuma carregando gente apressada entre a costa fechada e os navios lá fora.
+**Aparência:** Homem seco de rosto marcado de sal, capa grossa de lã cinza, botina furada pra água sair e par de remos curtos pintados de branco nas pontas.
 **Ilha:** Costa da Névoa Negra
-**Facção:** Civil / ofício de Ilhas das Sombras
+**Facção:** Barqueiros de resgate em Ilhas das Sombras
 **Escola e sistema:** Sentinelas da Luz e Caçadores de Feras (`arsenal_vigilante`)
-**Laços:** Barqueiro corajoso da Costa da Névoa Negra que transporta Sentinelas da Luz como Lucian, Senna e Gwen entre o mar aberto e Helia; confia nos alertas de maré de Inês da Lanterna Apagada.
-**Voz:** Seca e serena, só fala para mandar os passageiros baixarem a cabeça quando uma onda fria cruza o banco de areia. Firma os dois remos.
-**Fonte:** original (adaptação)
-- "Senta no meio do bote e não encosta a mão na água escura. Eu tiro vocês dessa ilha, mas ninguém levanta até passar o farol."
+**Laços:** Traz e leva gente dos Sentinelas da Luz pela Costa da Névoa Negra nas Ilhas das Sombras, dando carona a Lucian, Senna e Gwen; só confia nos avisos de maré de Inês da Lanterna Apagada.
+**Voz:** Seca e pouca, só abre a boca pra mandar passageiro abaixar o ombro quando a onda gelada bate no costado. Firma o pé na caverna do bote.
+**Fonte:** criação do jogo
+- "Agacha no fundo do bote e tira a mão da água preta. Ninguém fica de pé nem olha pro lado até a gente passar do arrecife."
 
 ## RUN-ORI-damiao-caca-ossos — Damião Caça-Ossos
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Desossador veterano da Baía da Matança que limpa carcaças de monstros marinhos, vende dentes polidos e conhece cada cheiro do cais.
-**Aparência:** Homem forte de avental de couro rígido, facão pesado limpo na cintura e braços cheios de marcas antigas de sal e corte.
+**Papel:** Desossador veterano de cais que fatia bicho grande da fundura, separa óleo de fígado e deixa os dentes no ponto pra vender no porto.
+**Aparência:** Homem forte de antebraços cheios de riscos brancos, avental de couro duro preso por corrente curta, gorro de pano encardido e cutelo limpo na cintura.
 **Ilha:** Baía da Matança
-**Facção:** Civil / ofício de Águas de Sentina
+**Facção:** Desossadores de cais em Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Desossador veterano da Baía da Matança em Águas de Sentina que trabalha nas mesmas plataformas vigiadas pela Capataz Farpada; respeita os avisos dos Buhru de Illaoi e teme cruzar o caminho de Pyke e Nautilus.
-**Voz:** Grossa e direta, fala de bichos abissais com a mesma calma de um açougueiro explicando o corte do dia. Limpa a lâmina num pano grosso.
-**Fonte:** original (adaptação)
-- "Todo mundo aplaude quem arpoa o bicho lá fora, mas quem limpa o cais antes de apodrecer sou eu. Quer dente polido ou óleo de fígado?"
+**Laços:** Corta carcaça na Baía da Matança em Águas de Sentina sob a vista dura da Capataz Farpada; escuta os avisos de Illaoi e vira a cara quando ouve o nome de Pyke ou Nautilus.
+**Voz:** Grossa e sem nojo, fala de bicho de vinte palmos com a calma de açougueiro explicando carne de panela. Passa o cutelo numa estopa seca.
+**Fonte:** criação do jogo
+- "Todo mundo bebe brinde pro arpoeiro, mas quem tira o cheiro podre do cais sou eu. Quer óleo de fígado ou um dente polido pro pescoço?"
 
 ## RUN-ORI-lucia-arpao-firme — Lúcia Arpão-Firme
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Arpoeira experiente de Águas de Sentina que embarca em navios caçadores e mantém a linha firme mesmo quando o casco inclina inteiro.
-**Aparência:** Mulher alta de cabelo preso em trança grossa, camisa molhada de sal e cinto largo com três ganchos sobressalentes.
+**Papel:** Arpoeira experiente de popa e proa que mantém o pé cravado no convés escorregadio mesmo quando o bicho puxa o barco de lado.
+**Aparência:** Mulher alta de trança grossa pingando sal, camisa de brim arregaçada no cotovelo, cinto largo cheio de alças e três ganchos extras balançando no quadril.
 **Ilha:** Porto de Águas de Sentina
-**Facção:** Civil / ofício de Águas de Sentina
+**Facção:** Tripulações de caça em Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Arpoeira experiente do Porto de Águas de Sentina respeitada pela Frota Caçadora e por capitães aliados de Miss Fortune; evita embarcar sob ordens de Gangplank depois de ver tripulações abandonadas no mar.
-**Voz:** Clara e confiante, dá instruções rápidas aos novatos no convés e ri alto quando a corda estica no limite. Enrola o cabo na mão.
-**Fonte:** original (adaptação)
-- "Não amarra a corda no pulso se quiser continuar com o braço! Deixa correr na madeira e segura firme quando o bicho cansar."
+**Laços:** Navega do Porto de Águas de Sentina com gente da Frota Caçadora e capitães próximos de Miss Fortune; foge de embarcar com Gangplank depois de ouvir quanta tripulação voltou a menos.
+**Voz:** Firme e bem-humorada, ensina grumete a largar corda antes de perder dedo e ri quando a linha estica até chiar. Passa breu nas palmas.
+**Fonte:** criação do jogo
+- "Enrola a linha no pulso e tu desce junto pro fundo! Deixa correr no cabeço de madeira e só trava quando o bicho cansar."
 
 ## RUN-ORI-bento-dente-de-ouro — Bento Dente-de-Ouro
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: nen · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Informante e agenciador da Taverna do Peixe Podre que liga caçadores de recompensa a contratos discretos cobrando comissão adiantada.
-**Aparência:** Homem magro de colete gasto, dente dourado brilhando no sorriso torto e caderno pequeno sempre escondido no bolso interno.
+**Papel:** Corretor de boatos e contratos discretos que junta quem paga recompensa com quem quer trabalho sujo longe do olho da guarda.
+**Aparência:** Homem fino de bigode ralo, colete xadrez puído, dente dourado à mostra no canto da boca e caderninho dobrado enfiado na bota.
 **Ilha:** Taverna do Peixe Podre
-**Facção:** Civil / ofício de Águas de Sentina
+**Facção:** Informantes de porto em Águas de Sentina
 **Escola e sistema:** Votos de Caça e Recompensa (`nen`)
-**Laços:** Agenciador esperto da Taverna do Peixe Podre em Águas de Sentina que conhece clientes como Graves, Twisted Fate e a Xerife Lariette Rose; evita fechar dívida pessoal com Tahm Kench ou Jack.
-**Voz:** Mansa e escorregadia, nunca diz nomes altos no salão cheio e prefere apontar cartazes velhos na parede. Tamborila os dedos no balcão.
-**Fonte:** original (adaptação)
-- "Tem um alvo escondido perto dos estaleiros velhos pagando bem em prata. Paga minha parte agora que eu te passo a rua certa."
+**Laços:** Faz negócio nos cantos da Taverna do Peixe Podre em Águas de Sentina passando recado para Graves, Twisted Fate e a Xerife Lariette Rose; evita dívida aberta com Tahm Kench ou Jack.
+**Voz:** Escorregadia e baixa, nunca soletra nome alto com o salão cheio e cobra antes de dizer o beco. Tamborila a unha no tampo pegajoso.
+**Fonte:** criação do jogo
+- "Tem um sujeito escondido atrás dos armazéns velhos valendo boa prata. Deixa minha comissão aqui no balcão que eu te digo em qual porta bater."
 
 ## RUN-ORI-iara-da-muralha-verde — Iara da Muralha Verde
 `mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: B · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Vigia atenta da Muralha de Jade que observa a copa das árvores atrás de estrangeiros perdidos e guia caçadores de volta aos limites de Ixtal.
-**Aparência:** Mulher ágil de túnica verde-escura trançada, faixa de folhas secas no braço e bastão leve apoiado no parapeito de pedra.
+**Papel:** Vigia calma de fronteira que nota galho quebrado a léguas de distância e bota forasteiro perdido de volta na trilha do mar sem barraco.
+**Aparência:** Mulher ágil de túnica verde-oliva amarrada com fibra trançada, bolsa de água no quadril, cabelos presos sob faixa de pano e vara de apoio firme.
 **Ilha:** Muralha de Jade
-**Facção:** Civil / ofício de Ixtal
+**Facção:** Vigias de mata em Ixtal
 **Escola e sistema:** Axiomas Elementais de Ixtal (`mana`)
-**Laços:** Vigia atenta da Muralha de Jade em Ixtal subordinada às leis de isolamento dos Yun Tal de Ixaocan; despista expedições de Piltover e Noxus e respeita o território selvagem de Nidalee e Neeko.
-**Voz:** Firme e comedida, não demonstra hostilidade gratuita, mas deixa claro que ninguém atravessa a floresta sem licença. Aponta a trilha de volta.
-**Fonte:** original (adaptação)
-- "Vocês saíram da rota costeira faz duas horas. Sigam o riacho para o sul que a praia aparece antes de escurecer."
+**Laços:** Patrulha a Muralha de Jade em Ixtal despistando curiosos vindos de Piltover e Noxus; respeita os limites de mato fechado marcados por Nidalee e Neeko.
+**Voz:** Contida e sem grito, mostra a saída com tanta firmeza que ninguém arrisca discutir. Aponta a curva do riacho com a vara.
+**Fonte:** criação do jogo
+- "Teu grupo saiu da estrada da praia faz tempo demais. Desce seguindo essa água rasa para o sul que vocês chegam na areia antes do escuro."
 
 ## RUN-ORI-jairo-folha-de-pedra — Jairo Folha-de-Pedra
 `mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: C · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Pedreiro e herbalista da Aldeia de Kumungu que levanta muros contra enchentes de mata e prepara cataplasmas para picada de cobra.
-**Aparência:** Homem atarracado de braços sujos de barro claro, cesto de ervas frescas nas costas e expressão calma acostumada à umidade.
+**Papel:** Pedreiro e curandeiro prático da mata fechada que ergue muro contra enxurrada e amassa folha fresca para ferrada de bicho peçonhento.
+**Aparência:** Homem troncudo de braços sujos de barro vermelho, chapéu baixo de fibra, cesto cheio de ramos molhados nas costas e expressão serena.
 **Ilha:** Aldeia de Kumungu
-**Facção:** Civil / ofício de Ixtal
+**Facção:** Mestres de obra e ervas em Ixtal
 **Escola e sistema:** Axiomas Elementais de Ixtal (`mana`)
-**Laços:** Pedreiro e herbalista da Aldeia de Kumungu em Ixtal que protege sua comunidade contra enchentes e ameaças de Zyra; troca ervas com viajantes de Milio e alerta sobre rastros de Kha'Zix.
-**Voz:** Calorosa e pausada, conversa devagar enquanto amassa folhas num pilão pequeno de pedra. Oferece um pote tampado de barro.
-**Fonte:** original (adaptação)
-- "Na mata fechada, bota furada e pressa derrubam mais gente do que fera grande. Passa essa pasta no arranhão antes que inche."
+**Laços:** Reforça casas na Aldeia de Kumungu em Ixtal vigiando ameaças perto das raízes de Zyra; troca folha seca com gente de Milio e alerta caçadores quando encontra rastro estranho de Kha'Zix.
+**Voz:** Simpática e devagar, conversa enquanto tritura talo no pilão de pedra e não cobra caro de trabalhador. Oferece um potinho de barro tampado com cera.
+**Fonte:** criação do jogo
+- "Aqui na mata, pressa boba e bota rasgada matam mais do que cobra. Passa essa pasta nesse corte logo antes de inchar."
 
 ## RUN-ORI-pipa-do-chapeu-de-cogumelo — Pipa do Chapéu de Cogumelo
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Guia alegre da Clareira dos Portais que recebe forasteiros desorientados com chá doce e explica qual arco leva de volta ao mar.
-**Aparência:** Yordle baixinha de chapéu largo pintado como cogumelo vermelho, bolsos estufados de biscoitos e sorriso curioso.
+**Papel:** Anfitriã miúda e animada dos arcos de passagem que serve chá doce pra viajante enjoado e aponta qual porta devolve direto ao porto.
+**Aparência:** Mulher pequenina de orelhas compridas, chapéu de palha largo cheio de bolinhas vermelhas pintadas, sacola de couro estufada de nozes e avental curto.
 **Ilha:** Clareira dos Portais de Bandópolis
-**Facção:** Civil / ofício de Bandópolis
+**Facção:** Guias de passagem em Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Guia alegre da Clareira dos Portais de Bandópolis amiga de Lulu, Yuumi e da Pioneira dos Portais; recebe viajantes desorientados por ordens do Prefeito de Bandópolis e os ajuda a voltar ao mar.
-**Voz:** Saltitante e acolhedora, ri de quem chega tonto depois de cruzar um portal pela primeira vez. Estende uma caneca pequena.
-**Fonte:** original (adaptação)
-- "A primeira travessia sempre dá um nó no estômago! Bebe esse chá de amora que eu mostro o arco certo para o porto."
+**Laços:** Atende forasteiros na Clareira dos Portais de Bandópolis em Bandópolis junto com a Pioneira dos Portais e o Prefeito de Bandópolis; vive rindo das travessuras de Lulu e Yuumi.
+**Voz:** Leve e tagarela, entrega a caneca antes de o recém-chegado parar de rodar os olhos. Bate de leve na aba do chapéu.
+**Fonte:** criação do jogo
+- "Todo mundo chega verde do estômago na primeira travessia! Toma um gole desse chá de fruta que eu aponto o arco certo pro cais."
 
 ## RUN-ORI-tico-da-bussola-torta — Tico da Bússola Torta
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Marinheiro yordle do Cais de Bandópolis cuja bússola aponta para onde há vento bom em vez de apontar sempre para o norte.
-**Aparência:** Yordle magro de casaco azul grande demais, luneta riscada pendurada no cinto e bússola de latão amassada presa no pulso.
+**Papel:** Navegador miúdo de cais que lê o vento mais do que o mapa e usa uma agulha maluca que sempre aponta onde tem mar calmo.
+**Aparência:** Sujeitinho de estatura baixa e orelhas peludas, capa azul larga demais com barra dobrada, corda de nó marinheiro no cinto e bússola amassada no pulso.
 **Ilha:** Cais de Bandópolis (Portal Oriental)
-**Facção:** Civil / ofício de Bandópolis
+**Facção:** Navegadores de cais em Bandópolis
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
-**Laços:** Marinheiro yordle do Cais de Bandópolis que navega em sintonia com o Capitão Yordle e os mapas de Norra; evita rotas fechadas por Gangplank e troca histórias com pescadores de Águas de Sentina.
-**Voz:** Descontraída e bem-humorada, jura que nunca se perdeu de verdade porque sempre acaba encontrando um cais com peixe frito. Bate no vidro da bússola.
-**Fonte:** original (adaptação)
-- "O norte não muda de lugar, mas o vento muda toda hora! Segue essa agulha torta que a gente chega seco antes da noite."
+**Laços:** Sai em botes ligeiros do Cais de Bandópolis (Portal Oriental) em Bandópolis em parceria com o Capitão Yordle e os mapas de Norra; desvia dos bloqueios de Gangplank perto de Águas de Sentina.
+**Voz:** Desencanada e esperta, jura que nunca errou porto porque sempre acaba encontrando taverneiro com peixe frito. Dá um peteleco no vidro da bússola.
+**Fonte:** criação do jogo
+- "O norte fica parado esperando, mas o vento bom foge rápido! Segue essa agulha torta aqui que a gente ancora seco antes da chuva."
 
 ## RUN-ORI-sargento-veridiana-do-limiar — Sargento Veridiana do Limiar
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: SS · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Comandante prática da Vigília do Limiar que organiza turnos de quarentena, confere equipamentos de contenção e não deixa ninguém relaxar perto da fenda.
-**Aparência:** Mulher madura de armadura escurecida limpa, capa curta amarrada firme e caderno de inspeção sempre aberto na mão esquerda.
+**Papel:** Sargenta firme de quarentena que fiscaliza bota, vedação de parede e turno de vigia sem tolerar relaxo a um passo da fenda.
+**Aparência:** Mulher madura de ombros retos, peitoral de ferro escuro bem limpo, capa curta afivelada firme e prancheta grossa de madeira presa na mão esquerda.
 **Ilha:** Vigília do Limiar (Quarentena Conjunta)
-**Facção:** Civil / ofício de O Vazio
+**Facção:** Guarda de quarentena em O Vazio
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Comandante prática da Vigília do Limiar nas fronteiras do Vazio; coordena turnos de contenção ao lado dos alertas de Jax, Kassadin e Kai'Sa para barrar o avanço de Bel'Veth e de Malzahar.
-**Voz:** Seca e direta, cobra disciplina sem drama porque sabe que um minuto de descuido perto do Portal do Vazio custa o posto inteiro. Bate o lápis na prancheta.
-**Fonte:** original (adaptação)
-- "Bota limpa na passagem da cal e relatório de rachadura antes de dormir. Perto dessa fenda ninguém improvisa rotina."
+**Laços:** Toca a disciplina na Vigília do Limiar (Quarentena Conjunta) em O Vazio recebendo alertas de Kassadin e Kai'Sa para segurar investidas de Bel'Veth e Malzahar perto do Portal do Vazio.
+**Voz:** Ríspida e econômica, corta dramatização em meio segundo porque sabe o estrago de um descuido. Risca a folha com a ponta grossa do lápis.
+**Fonte:** criação do jogo
+- "Limpa o solado na cal antes de cruzar a linha e me traz relatório de fenda antes de dormir. Aqui dentro ninguém improvisa turno."
 
 ## RUN-ORI-ibrahim-olho-de-sal — Ibrahim Olho-de-Sal
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: S · sistema: nen · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Vigia veterano da Muralha de Kassadin que patrulha as dunas de contenção ao norte rastreando crias escapadas do Portal do Vazio.
-**Aparência:** Homem enxuto de olhos marcados pelo sol e sal, lenço escuro cobrindo a boca e lança longa de ponta tratada apoiada no ombro.
+**Papel:** Patrulheiro de areia e sal que ronda as estacas do norte atrás de crias miúdas que conseguem escapar da fenda durante a madrugada.
+**Aparência:** Homem enxuto com rugas fundas de sol, pano escuro cobrindo a boca, cantil achatado na cintura e lança de haste fina com ponta tratada no ombro.
 **Ilha:** Muralha de Kassadin (Contenção Norte)
-**Facção:** Civil / ofício de O Vazio
+**Facção:** Patrulheiros de duna em O Vazio
 **Escola e sistema:** Votos de Caça e Recompensa (`nen`)
-**Laços:** Vigia veterano estacionado na Muralha de Kassadin ao norte do deserto de Shurima; repassa rastros de Voidlings e Xer'Sai à Sargento Veridiana e respeita a caçada solitária de Kassadin contra Malzahar.
-**Voz:** Grave e alerta, fala baixo mesmo no vento aberto e interrompe a conversa ao menor movimento na crista da duna. Aponta o norte com a lança.
-**Fonte:** original (adaptação)
-- "Rastro roxo na areia fresca quer dizer que passou cria pequena de madrugada. Fiquem atrás da linha de estacas até eu limpar o trecho."
+**Laços:** Vigila a Muralha de Kassadin (Contenção Norte) perto de Shurima e do Portal do Vazio; avisa a Sargento Veridiana do Limiar sobre rastros de bichos rastejantes e segue a pista solitária de Kassadin contra Malzahar.
+**Voz:** Grave e alerta, interrompe a frase no meio se a crista da duna mexer. Aponta para o norte com o cabo da lança.
+**Fonte:** criação do jogo
+- "Marca roxa na areia úmida quer dizer que passou cria pequena cedo. Fica atrás das estacas que eu vou limpar o trecho primeiro."
 
 ## RUN-ORI-nora-sem-patente — Nora Sem-Patente
 `mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: S · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS`
-**Papel:** Viajante independente dos Santuários das Runas Globais que conserta barcos, caça monstros por contrato e recusa juramento a qualquer bandeira.
-**Aparência:** Mulher curtida de estrada com casaco de viagem cheio de bolsos, lanterna pesada no cinto e espada curta gasta pendurada no quadril.
+**Papel:** Viajante sem bandeira que conserta vela rasgada, aceita escolta limpa e dá cabo de bicho brabo por pagamento honesto na mesa.
+**Aparência:** Mulher rija de olhos espertos, jaquetão de lona cinza cheio de bolso interno, lanterna de ferro no cinto e facão curto gasto na coxa.
 **Ilha:** Santuários das Runas Globais
-**Facção:** Civil / ofício de Errantes e Reinos Antigos
+**Facção:** Viajantes livres em Errantes e Reinos Antigos
 **Escola e sistema:** Sentinelas da Luz e Caçadores de Feras (`arsenal_vigilante`)
-**Laços:** Aventureira independente que ronda os Santuários das Runas Globais em Runeterra; já cruzou caminhos distantes com Ryze e Ezreal, recusa bandeiras de Demacia ou Noxus e vive de contratos limpos de escolta.
-**Voz:** Franca e descontraída, trata nobres, piratas e pescadores exatamente do mesmo jeito e fecha acordo num aperto de mão curto. Ajeita a alça da mochila.
-**Fonte:** original (adaptação)
-- "Não uso brasão de reino nem bandeira de facção. Se o serviço for limpo e o pagamento estiver na mesa, eu topo ajudar."
+**Laços:** Passa sempre pelos Santuários das Runas Globais em Runeterra, tendo cruzado estrada com Ryze e Ezreal sem jurar lealdade a Demacia nem a Noxus; respeita o trabalho de limpeza dos Sentinelas da Luz.
+**Voz:** Direta e descontraída, fala igual com lorde cheio de fita e pescador descalço, fechando trato em aperto curto. Puxa a alça da mochila para cima.
+**Fonte:** criação do jogo
+- "Não carrego brasão nem bato continência pra coroa nenhuma. Serviço limpo e prata na mesa: é só apontar a rota que eu embarco."
