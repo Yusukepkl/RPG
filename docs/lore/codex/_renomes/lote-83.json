@@ -1,0 +1,130 @@
+{
+  "lote": 83,
+  "nomes": {
+    "RUN-HAB-naafiri-eviscerar": {
+      "nome": "Salto de Varre-Convés",
+      "trocar": [],
+      "antigo": "Eviscerar (Naafiri E)"
+    },
+    "RUN-HAB-naafiri-caca-dos-caes": {
+      "nome": "Arrancada de Faro Frio",
+      "trocar": [],
+      "antigo": "Caça dos Cães (Naafiri R)"
+    },
+    "RUN-HAB-nami-mare-oscilante": {
+      "nome": "Empurrão de Salsugem",
+      "trocar": [],
+      "antigo": "Maré Oscilante (Nami P)"
+    },
+    "RUN-HAB-nami-prisao-aquatica": {
+      "nome": "Sino de Salmoura Suspensa",
+      "trocar": [],
+      "antigo": "Prisão Aquática (Nami Q)"
+    },
+    "RUN-HAB-nami-vazante-e-fluxo": {
+      "nome": "Bate-Volta de Espuma",
+      "trocar": [],
+      "antigo": "Vazante e Fluxo (Nami W)"
+    },
+    "RUN-HAB-nami-bencao-da-conjuradora": {
+      "nome": "Três Gotas de Lastro",
+      "trocar": [],
+      "antigo": "Bênção da Conjuradora (Nami E)"
+    },
+    "RUN-HAB-nami-mare-violenta": {
+      "nome": "Parede de Ressaca Grossa",
+      "trocar": [],
+      "antigo": "Rebento de Água Suja (Nami R)"
+    },
+    "RUN-HAB-nasus-devorador-de-almas": {
+      "nome": "Puxo de Fôlego no Ferro",
+      "trocar": [],
+      "antigo": "Devorador de Almas (Nasus P)"
+    },
+    "RUN-HAB-nasus-ataque-sifao": {
+      "nome": "Cobradora de Peso Morto",
+      "trocar": [],
+      "antigo": "Lança do Sopro Recolhido (Nasus Q)"
+    },
+    "RUN-HAB-nasus-murchar": {
+      "nome": "Chumbo nas Juntas",
+      "trocar": [],
+      "antigo": "Murchar (Nasus W)"
+    },
+    "RUN-HAB-nasus-fogo-espiritual": {
+      "nome": "Roda de Areia Ardida",
+      "trocar": [],
+      "antigo": "Brasa de Sal Azul (Nasus E)"
+    },
+    "RUN-HAB-nasus-furia-das-areias": {
+      "nome": "Redemoinho de Casca Grossa",
+      "trocar": [],
+      "antigo": "Fúria das Areias (Nasus R)"
+    },
+    "RUN-HAB-nautilus-ancora-impactante": {
+      "nome": "Cravo de Bota no Tablado",
+      "trocar": [],
+      "antigo": "Âncora Impactante (Nautilus P)"
+    },
+    "RUN-HAB-nautilus-lancar-ancora": {
+      "nome": "Fisgada de Corrente Curta",
+      "trocar": [],
+      "antigo": "Lançar Âncora (Nautilus Q)"
+    },
+    "RUN-HAB-nautilus-ira-do-tita": {
+      "nome": "Crosta de Limo e Ferrugem",
+      "trocar": [],
+      "antigo": "Ira do Titã (Nautilus W)"
+    },
+    "RUN-HAB-nautilus-correnteza": {
+      "nome": "Três Anéis de Caldeirão",
+      "trocar": [],
+      "antigo": "Correnteza (Nautilus E)"
+    },
+    "RUN-HAB-nautilus-carga-de-profundidade": {
+      "nome": "Rastro de Porão Estourado",
+      "trocar": [],
+      "antigo": "Carga de Profundidade (Nautilus R)"
+    },
+    "RUN-HAB-neeko-encanto-inerente": {
+      "nome": "Casca de Engana-Olho",
+      "trocar": [],
+      "antigo": "Encanto Inerente (Neeko P)"
+    },
+    "RUN-HAB-neeko-explosao-florescente": {
+      "nome": "Semente de Três Estalos",
+      "trocar": [],
+      "antigo": "Explosão Florescente (Neeko Q)"
+    },
+    "RUN-HAB-neeko-metamorfa": {
+      "nome": "Isca de Passo Trocado",
+      "trocar": [],
+      "antigo": "Metamorfa (Neeko W)"
+    },
+    "RUN-HAB-neeko-farpas-emaranhadas": {
+      "nome": "Cipó de Laço Largo",
+      "trocar": [],
+      "antigo": "Farpas Emaranhadas (Neeko E)"
+    },
+    "RUN-HAB-neeko-florescer-repentino": {
+      "nome": "Estouro de Néctar no Salto",
+      "trocar": [],
+      "antigo": "Florescer Repentino (Neeko R)"
+    },
+    "RUN-HAB-nidalee-espreitar": {
+      "nome": "Passo de Capim Fechado",
+      "trocar": [],
+      "antigo": "Espreitar (Nidalee P)"
+    },
+    "RUN-HAB-nidalee-arremessar-lanca-bote": {
+      "nome": "Dardo Longo e Dentada Curta",
+      "trocar": [],
+      "antigo": "Arremessar Lança / Bote (Nidalee Q)"
+    },
+    "RUN-HAB-nidalee-arapuca-investida": {
+      "nome": "Garra de Ratoeira e Salto",
+      "trocar": [],
+      "antigo": "Arapuca / Investida (Nidalee W)"
+    }
+  }
+}

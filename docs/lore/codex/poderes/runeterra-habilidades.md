@@ -3108,178 +3108,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-naafiri-eviscerar — Eviscerar (Naafiri E)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: A · campeão: Naafiri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ela dá um bote ligeiro cortando quem estiver na trajetória e gira num leque de aço ao cair no chão, varrendo em volta com golpes rápidos. No fim do salto, os cães feridos saltam de volta para perto das patas dela e têm suas rachaduras fechadas.
-**Custo e limite:** É um salto curto que precisa ser medido com cuidado para não parar do lado errado de uma parede ou direto em cima de atordoamento. Usado para entrar sem plano de saída, rouba a única pirueta ágil capaz de tirá-la da confusão.
+**Efeito narrativo:** O combatente corta o ar num salto rente às tábuas, varre quem estiver no caminho e fecha o pouso com um giro largo de lâminas. Assim que os pés tocam o chão, os mastins da escolta que se feriram na briga saltam de volta para perto dele com as rachaduras já seladas.
+**Custo e limite:** O avanço é curto e cobra olho afiado: errar o cálculo põe o corpo no lado ruim da amurada ou direto no meio de uma tranca. Gasto para abrir luta sem saída combinada, queima a única pirueta que ainda tira o usuário do aperto.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Naafiri#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-naafiri-caca-dos-caes — Caça dos Cães (Naafiri R)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 5 · rank: S · campeão: Naafiri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fixando o olho num rival distante, Naafiri despenca com a matilha inteira num rasgo impossível de ser bloqueado por terceiros até cravar os dentes na presa escolhida. Caso o alvo tombe logo após a investida, o faro revela inimigos próximos escondidos e libera mais um bote coberto por proteção escura passageira.
-**Custo e limite:** O avanço se compromete inteiro com a vítima marcada — se o alvo correr para o meio de guardas fortes ou usar salto para dentro de fortaleza, a matilha aterrissa direto na forca. Sem derrubar ninguém no primeiro bote, o novo salto não se abre.
+**Efeito narrativo:** Travando a vista num alvo distante, o usuário despenca com a matilha inteira num rasgo que nenhum terceiro consegue aparar no meio do caminho, até fincar presa no marcado. Se o rival cair logo depois do choque, o faro aponta quem se esconde por perto e destrava um segundo bote vestido com couraça escura de fôlego curto.
+**Custo e limite:** A investida vai no tudo ou nada contra um nome só: se a presa recuar para trás de muralha ou guarda pesada, a matilha aterriza dentro da ratoeira. Sem derrubar o alvo logo no começo, o segundo salto não abre e a cobrança pesa caro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Naafiri#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nami-mare-oscilante — Maré Oscilante (Nami P)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: D · campeão: Nami · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Qualquer onda ou bênção que Nami desliza sobre companheiros enche os calcanhares deles de correnteza marinha, empurrando o passo com ligeireza para fugir de armadilhas ou apertar uma perseguição. A água obedece ao ritmo do grupo sem molhar os pés além da conta.
-**Custo e limite:** A aceleração dura só um sopro curto e não substitui escape verdadeiro contra correntes ou saltos diretos. Para manter o bando ágil durante toda a troca, Nami precisa gastar mana sem parar.
+**Efeito narrativo:** Toda marola ou benção lançada sobre um aliado enche as botas dele de correnteza viva, empurrando o passo com folga para sair de cerco ou apertar quem foge pelo cais. A água corre no ritmo do bando e some sem deixar as tábuas escorregadias para trás.
+**Custo e limite:** O embalo passa num piscar e não livra ninguém de corrente, laço ou salto seco na cara. Sustentar a tropa inteira correndo desse jeito drena o fôlego de mana em ritmo de balde furado.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Nami#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nami-prisao-aquatica — Prisão Aquática (Nami Q)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: C · campeão: Nami · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A conjuradora arremessa uma bolha grossa de salmoura que estoura no pouso e suspende todos os oponentes ali dentro em pleno ar, deixando-os boiando impotentes até a bolha estourar contra as pranchas. É a chave para virar uma investida apressada ou preparar o tiro de um aliado.
-**Custo e limite:** O arco da bolha demora a cair e marca claramente no chão onde vai rebentar, permitindo fuga limpa de quem presta atenção. Uma bolha jogada no vazio deixa Nami sem trava defensiva contra quem corre reto até o cajado.
+**Efeito narrativo:** Quem conjura arremessa uma bola grossa de salmoura que estoura onde bate e deixa todo mundo ali dentro suspenso no ar, remando no vazio até a película romper contra o piso. Serve tanto para travar abordagem apressada quanto para entregar o alvo parado ao tiro da tripulação.
+**Custo e limite:** A curva é alta e anuncia na madeira o ponto onde vai rebentar, dando tempo limpo para quem olha para cima dar um passo de lado. Bolha perdida no chão deixa o conjurador sem trava contra quem vem correndo reto.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Nami#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nami-vazante-e-fluxo — Vazante e Fluxo (Nami W)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: C · campeão: Nami · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um jorro vivo de água do mar pula alternando entre aliados e adversários próximos: ao tocar amigos fecha cortes e alivia o cansaço, e ao bater em inimigos açoita com força salgada antes de quicar adiante. Conforme a fluidez mágica cresce, cada salto pode até pesar mais que o anterior.
-**Custo e limite:** A corrente consome mana de forma salgada se disparada a toda hora fora de troca real. Se os alvos estiverem afastados demais uns dos outros, a onda morre logo no primeiro toque sem aproveitar os ricochetes.
+**Efeito narrativo:** Um jorro vivo de água salgada salta de corpo em corpo: quando alcança aliados, fecha cortes e puxa o cansaço para fora; quando bate em adversários, chicoteia o couro antes de quicar adiante. Com o domínio mais afiado, o rebote pode chegar ainda mais pesado que o primeiro tapa.
+**Custo e limite:** Jogar essa onda fora de hora sangra a reserva de mana com gosto salgado. Se amigos e inimigos estiverem espalhados demais pelo pátio, a corrente morre no primeiro toque e desperdiça o resto do caminho.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Nami#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nami-bencao-da-conjuradora — Bênção da Conjuradora (Nami E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: C · campeão: Nami · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Três esferas líquidas orbitam Nami ou um aliado escolhido, transformando seus próximos golpes e feitiços em impactos frios que pesam nas pernas de quem os recebe. Permite tanto abrir uma caçada de longe quanto ajudar um atirador a manter o perseguidor afastado.
-**Custo e limite:** Se o aliado não encaixar os golpes dentro de poucos fôlegos, as bolhas estouram sozinhas no ar e perdem o efeito. A bênção por si só não cura nem segura dano, servindo apenas quando o companheiro mantém pressão firme.
+**Efeito narrativo:** Três gotas grossas giram em volta de um aliado ou do próprio usuário, carregando os próximos golpes e arremessos com um impacto frio que vira lastro nas pernas de quem apanha. Funciona igual para caçar fugitivo no convés ou segurar brigão que tenta encostar no atirador.
+**Custo e limite:** Se o beneficiado enrolar alguns fôlegos sem acertar nada, as bolhas rebentam sozinhas no vento. O efeito não tampa ferida nem aguenta pancada no lugar de ninguém, só rende quando a pressão não para.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Nami#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nami-mare-violenta — Rebento de Água Suja (Nami R)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: B · campeão: Nami · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ao erguer o cajado das marés, uma muralha colossal de espuma avança em faixa larga pelo terreno inteiro, arremessando inimigos para cima, atrasando brutalmente quem é arrastado e dobrando o impulso das botas dos aliados que correm no rastro dela. Quanto mais longe viaja a onda, mais pesada fica a ressaca nos pés alheios.
-**Custo e limite:** Por rolar num passo firme e visível de longe, inimigos atentos conseguem correr pela diagonal ou erguer paredes que quebram projéteis antes do choque. Disparada sem olhar o ângulo de fuga, a água passa batido e cobra grande fôlego do mar.
+**Efeito narrativo:** Uma parede alta de espuma salobra avança em faixa larga varrendo o terreno de ponta a ponta, erguendo adversários no ar, prendendo os pés de quem engole a água e acelerando o bando que corre logo atrás dela. Quanto mais distância a onda percorre, mais pesada fica a ressaca nas pernas alheias.
+**Custo e limite:** Por rolar devagar e visível já do horizonte, quem fica esperto corta pela diagonal ou levanta anteparo para quebrar projétil antes da batida. Lançada sem ler para onde o grupo vai fugir, passa batido e cobra um bom pedaço do fôlego do mar.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Nami#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nasus-devorador-de-almas — Devorador de Almas (Nasus P)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: A · campeão: Nasus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada talhada que a alabarda solar crava em carne ou carapaça devolve uma parcela de vigor ao corpo chacal de Nasus, sustentando-o durante cercos longos sem precisar recuar atrás de curandeiros. Quanto mais pesado o golpe descarregado, maior o alívio que sobe pelos ombros.
-**Custo e limite:** A drenagem só funciona se ele conseguir encostar a haste em combate direto, falhando completamente diante de rivais que atiram e recuam sem dar brecha. Golpes que cortam cura ou atordoamentos seguidos secam sua sobrevida antes do esperado.
+**Efeito narrativo:** Cada descida pesada da haste contra carne ou couraça puxa parte da força de volta para o corpo de quem bate, segurando o fôlego em cercos demorados sem depender de boticário na retaguarda. Quanto mais forte entra a pancada, maior o alívio que corre pelos ombros.
+**Custo e limite:** O truque só rende de perto, quando o ferro alcança o alvo; contra gente que atira recuando sem dar rosto, não enche uma gota. Venenos que travam cura e sequência de atordoamento secam a sobrevida bem antes da conta.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Nasus#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nasus-ataque-sifao — Lança do Sopro Recolhido (Nasus Q)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: S · campeão: Nasus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A próxima descida da alabarda cai com peso esmagador de túmulo antigo — e cada criatura ou adversário abatido por esse golpe engrossa para sempre a força oculta da lâmina crescente, tornando abates de inimigos graúdos especialmente nutritivos para o aço.
-**Custo e limite:** Antes de acumular muitas vitórias em combate paciente, a pancada dói bem menos do que parece e cobra tempo precioso contra quem pressiona cedo. Alvo nenhum para perto deixa o guardião sem chance de nutrir a própria arma.
+**Efeito narrativo:** A próxima pancada desce com peso de âncora caída de alto-mar — e cada inimigo ou bicho derrubado por ela engorda para sempre a conta escondida na lâmina. Duelo ganho assim deixa o golpe futuro ainda mais salgado, sobretudo quando o alvo caído é de porte graúdo.
+**Custo e limite:** Enquanto a lâmina ainda não juntou vitórias suficientes, o golpe bate mais fofo do que a fama promete e paga caro contra quem aperta cedo. Sem presa por perto para abater, a arma fica no mesmo peso seco de antes.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Nasus#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nasus-murchar — Murchar (Nasus W)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: S · campeão: Nasus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com um gesto seco de palma aberta, Nasus derrama envelhecimento súbito sobre um oponente à vista, enferrujando joelhos e travando os ombros num arrasto progressivo. Conforme o peso aperta, tanto a corrida quanto o ritmo dos golpes do rival ficam cada vez mais lerdos.
-**Custo e limite:** O feitiço prende apenas um adversário de cada vez, deixando os outros flancos livres para avançar sobre o chacal. Quem carrega amuleto de limpeza ou imunidade a travas rasga o abatimento num piscar e foge rindo.
+**Efeito narrativo:** Com um gesto curto de mão aberta, o combatente joga cansaço velho sobre um único adversário à vista, enferrujando joelho e travando ombro devagarzinho. A cada instante que passa, a corrida do marcado arrasta mais e o braço dele demora mais para erguer arma.
+**Custo e limite:** O peso prende uma cabeça só por vez, deixando os outros flancos livres para avançar no usuário. Qualquer amuleto de limpeza ou blindagem contra travas corta o arrasto na hora e devolve o fôlego ao rival.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Nasus#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nasus-fogo-espiritual — Brasa de Sal Azul (Nasus E)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: S · campeão: Nasus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um disco largo de areia ardente e luz solar brota debaixo dos inimigos, queimando solas e descascando placas de armadura de quem permanece sobre o círculo. Abre espaço rápido em corredores cheios e prepara a blindagem alheia para sofrer sob a alabarda.
-**Custo e limite:** O desenho gasta bastante mana se repetido para afugentar bandos inteiros sem compromisso real de choque. Inimigos espertos abandonam a poça cinzenta depressa, escapando tanto do ardor contínuo quanto da perda de proteção.
+**Efeito narrativo:** Um círculo largo de areia ardente e clarão seco acende debaixo dos inimigos, assando solas e descascando placas de ferro de quem teima em ficar ali dentro. Limpa corredor entupido num segundo e deixa couraça dura mais macia para o golpe seguinte.
+**Custo e limite:** Repetir o truque para espantar gente sem briga séria come mana às pressas. Adversário esperto sai da roda cinzenta em dois passos, escapando do ardor e da perda de armadura antes que faça diferença.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Nasus#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nasus-furia-das-areias — Fúria das Areias (Nasus R)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 5 · rank: SS · campeão: Nasus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O corpo do guardião agiganta-se dentro de uma tempestade fechada de areia dourada que açoita todos os rivais em torno dele sem descanso. Envolto pelo vendaval, ganha fôlego extra, couraça reforçada e encurta pela metade a pausa entre cada talhada do ataque sifão.
-**Custo e limite:** Mesmo enorme e cascudo, ele continua com passo pesado e sem salto algum, podendo ser empurrado e segurado longe enquanto a tempestade se esgota. Estouro fora de hora desperdiça uma transformação demorada para reunir novamente.
+**Efeito narrativo:** O usuário cresce de tamanho dentro de um redemoinho de areia quente que açoita todo mundo em volta sem trégua. Enrolado nesse vendaval, aguenta mais pancada, engrossa a carapaça e corta pela metade a espera entre uma descida e outra da lâmina acumuladora.
+**Custo e limite:** Grande e casca-grossa, mas sem salto nem velocidade: rival leve consegue empurrar e manter distância até o vendaval murchar. Soltar fora de hora joga no ralo um trunfo demorado de juntar de novo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Nasus#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nautilus-ancora-impactante — Âncora Impactante (Nautilus P)
 `sistema: energia_amaldicoada · escola: Culto de Nagakabouros · estágio: 1 · rank: C · campeão: Nautilus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A âncora imensa do mergulhador desce com tanto peso morto que o primeiro encontro contra cada rival crava as botas da vítima no assoalho por um breve instante. Serve para frear fugas no aperto ou encaixar o restante da surra sem que o oponente escorregue para fora.
-**Custo e limite:** Depois de prender o mesmo corpo uma vez, o efeito exige alguns fôlegos antes de voltar a funcionar sobre aquela mesma presa. Balançar o ferro pesado contra quem se mantém fora de alcance vira esforço puro perdido no ar.
+**Efeito narrativo:** O ferro pesado desce com tanta massa morta que a primeira batida em cada adversário crava as botas da vítima no assoalho por um instante curto. Dá o tempo exato para segurar quem ia virar as costas ou abrir caminho para o restante do bando.
+**Custo e limite:** Depois de travar a mesma pessoa uma vez, o efeito pede alguns fôlegos antes de pegar de novo naquele corpo. Rodar esse peso todo contra alvo que mantém distância vira só cansaço à toa no ombro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Nautilus#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nautilus-lancar-ancora — Lançar Âncora (Nautilus Q)
 `sistema: energia_amaldicoada · escola: Culto de Nagakabouros · estágio: 2 · rank: B · campeão: Nautilus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ele arremessa a âncora presa por corrente grossa direto pelo convés: ao ferrar num adversário, puxa os dois juntos até baterem peito com peito; se enganchar numa viga, pilar de pedra ou mureta firme, arrasta o próprio colosso até lá depressa e reduz a espera pelo próximo lance.
-**Custo e limite:** A ponta pesada para em qualquer obstáculo ou figurante pelo caminho, exigindo linha desobstruída para pescar a presa certa. Errar o tiro para dentro de uma multidão armada prende Nautilus longe dos companheiros em terreno hostil.
+**Efeito narrativo:** Uma âncora amarrada em corrente grossa dispara em linha reta pelo convés: fisgando inimigo, puxa os dois até baterem peito com peito; travando em viga, pilar ou mureta firme, arrasta o próprio usuário até lá depressa e encurta a espera pelo próximo lance.
+**Custo e limite:** A garra para no primeiro obstáculo ou guarda distraído que cruzar a linha, exigindo mira limpa para pegar o alvo certo. Errar o ferro para o meio de gente armada joga o mergulhador sozinho em terreno ruim.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Nautilus#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nautilus-ira-do-tita — Ira do Titã (Nautilus W)
 `sistema: energia_amaldicoada · escola: Culto de Nagakabouros · estágio: 2 · rank: B · campeão: Nautilus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O escafandro enferrujado se reveste de uma película espessa de lodo abissal e bolhas escuras que absorve pancadas contínuas. Enquanto essa carcaça se mantém inteira, cada balanço da âncora dispara ondas de ferrugem e lodo cáustico que ferem também os adversários encostados ao alvo principal.
-**Custo e limite:** Assim que o escudo estoura sob fogo concentrado, o bônus das marolas de ferrugem apaga na mesma hora. Confiar demais nessa casca contra atiradores rápidos esgota a proteção antes que ele chegue perto de alguém.
+**Efeito narrativo:** O traje de ferro se cobre com crosta grossa de lodo do fundo e bolhas duras que engolem pancada por cima de pancada. Enquanto essa casca aguenta inteira, cada batida do usuário solta respingo de ferrugem ácida que castiga também quem se amontoa ao lado do alvo.
+**Custo e limite:** Caiu o escudo sob tiro pesado, apaga na hora o efeito das marolas ácidas. Apostar todas as fichas nessa proteção contra gente rápida e distante derrete a crosta antes mesmo de encostar em alguém.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Nautilus#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nautilus-correnteza — Correnteza (Nautilus E)
 `sistema: energia_amaldicoada · escola: Culto de Nagakabouros · estágio: 3 · rank: B · campeão: Nautilus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O titã finca o calcanhar no chão e dispara ondas concêntricas de água salobra pressurizada que rasgam as tábuas ao redor dele. O tremor sacode ossos e deixa pés e pernas pesados para trás, atrasando quem tenta recuar pelo rastro alagado.
-**Custo e limite:** A área das marolas nasce sempre colada ao próprio escafandro, inútil contra quem dispara de boa distância. Se ele estourar o truque antes da hora, o rival apenas dá a volta no ponto alagado e foge com folga.
+**Efeito narrativo:** O lutador soca o calcanhar no tablado e solta três anéis de água salobra pressurizada que abrem fendas pelo piso em volta. O tranco sacode os ossos e gruda peso nas canelas alheias, atrasando quem tenta recuar pelo chão ensopado.
+**Custo e limite:** As ondas saem sempre coladas ao corpo de quem bate, sem alcance para incomodar atirador afastado. Acionar antes do rival encostar só faz o outro dar meia-volta pela margem seca e sair ileso.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Nautilus#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nautilus-carga-de-profundidade — Carga de Profundidade (Nautilus R)
 `sistema: energia_amaldicoada · escola: Culto de Nagakabouros · estágio: 5 · rank: A · campeão: Nautilus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma rachadura borbulhante corre pelo piso caçando o alvo escolhido sem parar, arremessando no ar qualquer infeliz que cruze o sulco antes de detonar embaixo do marcado com estrondo de maré funda. A explosão ergue o oponente bem alto e o deixa tonto ao cair.
-**Custo e limite:** O avanço da fenda é visível desde cedo, dando tempo para a presa correr até o meio de barreiras ou pedir abrigo em magias que bloqueiam atordoamento. Exige fôlego enorme das profundezas e demora para armar outro abalo igual.
+**Efeito narrativo:** Um sulco borbulhante abre o piso caçando o alvo escolhido sem largar o pé, jogando para cima qualquer infeliz no trajeto até estourar embaixo do marcado num estouro de água funda. A batida ergue o corpo alto e devolve o oponente tonto ao convés.
+**Custo e limite:** O rastro aparece cedo nas tábuas, dando chance para o marcado se abrigar atrás de parede de companhia ou puxar talismã que corta atordoamento. Exige fôlego pesado e leva tempo para armar outro tranco igual.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Nautilus#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-neeko-encanto-inerente — Encanto Inerente (Neeko P)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: D · campeão: Neeko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ao tocar o sho'ma das redondezas, Neeko veste a aparência exata de um aliado ou de uma criatura, caixa, planta ou armadilha que acabou de cruzar. O disfarce aguenta raspões leves sem desfazer a farsa, só cedendo quando sofre golpe paralisante, castigo fatal à casca ou quando ela própria dispara feitiço ofensivo.
-**Custo e limite:** Um olho treinado nota um barril caminhando fora do lugar ou um guarda repetindo passos estranhos e força a quebra antes do bote. Enquanto brinca de disfarce, ela precisa conter seus golpes se quiser manter o teatro de pé.
+**Efeito narrativo:** Lendo o rastro vivo de quem passou perto, o usuário veste a cara exata de um aliado, de um bicho, de um caixote, de uma planta ou até de armadilha do terreno. O disfarce aguenta esbarrões leves e só quebra sob golpe que trava, castigo que derruba a casca ou ataque próprio.
+**Custo e limite:** Vigia calejado estranha barril andando fora de hora ou sentinela mudando de passo e desfaz a farsa antes da emboscada. Enquanto mantém o teatro montado, quem usa precisa segurar a mão para não estragar a pintura.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Neeko#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-neeko-explosao-florescente — Explosão Florescente (Neeko Q)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: C · campeão: Neeko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ela arremessa uma semente viva que se abre numa flor cintilante ao tocar o piso. Se o desabrochar abater alguma peça frágil ou acertar um oponente robusto, a semente salta mais uma vez e volta a florescer repetidamente sobre quem teima em permanecer na mancha colorida.
-**Custo e limite:** Basta dar dois passos fora da pétala inicial para escapar dos estalos seguintes sem grandes sustos. Sem um enraizamento que prenda os pés antes, raramente aproveita o florescer completo em campo aberto.
+**Efeito narrativo:** Uma semente viva voa até o piso e abre em pétalas luminosas no contato. Se o estalo derrubar alvo miúdo ou acertar lutador firme, a semente salta mais uma vez e torna a abrir repetidamente sobre quem insiste em ficar parado na mancha.
+**Custo e limite:** Dois passos para fora da borda já livram as botas dos estouros seguintes sem grande susto. Sem enraizamento antes para travar o passo alheio, raramente rende as aberturas todas em chão livre.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Neeko#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-neeko-metamorfa — Metamorfa (Neeko W)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: C · campeão: Neeko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O próprio instinto vastaya energiza seu ritmo a cada série de arremessos com um brilho verdejante e passada ágil; quando acionada, ela se oculta num relance e despacha uma cópia que corre em linha reta, podendo ser redirecionada no caminho para enganar tiros e imitar gestos e danças inteiras.
-**Custo e limite:** A invisibilidade dura muito pouco e não apaga queimaduras nem marcações deixadas antes no couro. Um oponente frio que espera o movimento real descobre logo qual das duas figuras está hesitando antes de atacar.
+**Efeito narrativo:** O embalo natural carrega cada sequência de tiros com brilho verde e passada leve; ao disparar o truque, o usuário some num relance e solta uma cópia que dispara em linha reta, podendo entortar o rumo no caminho para puxar tiro e repetir gestos de provocação.
+**Custo e limite:** O sumiço dura um fôlego curto e não limpa queimadura nem sinal deixado antes na roupa. Rival frio que segura o dedo descobre rápido qual das duas figuras está com medo de avançar primeiro.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Neeko#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-neeko-farpas-emaranhadas — Farpas Emaranhadas (Neeko E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: C · campeão: Neeko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um feixe retorcido de cipós espinhosos varre o solo em linha reta atravessando todos os corpos sem parar. Assim que enrosca o primeiro obstáculo, a espiral alarga, acelera o voo e amarra os alvos de trás com aperto muito mais firme.
-**Custo e limite:** Jogada contra alguém sozinho sem escudo de gente à frente, a trepadeira viaja mais estreita e prende por tempo bem mais curto. O caminho retilíneo também facilita desvios laterais para quem repara nos braços erguidos.
+**Efeito narrativo:** Um feixe retorcido de cipós com espinho rasga o piso em linha reta atravessando quem aparecer. Assim que enrosca o primeiro corpo, a espiral abre largura, ganha embalo e amarra os alvos de trás com nó bem mais firme.
+**Custo e limite:** Jogado contra alguém isolado sem barreira de gente na frente, o feixe viaja fino e segura por pouco tempo. O caminho reto também facilita sair pela lateral para quem lê os braços subindo.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Neeko#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-neeko-florescer-repentino — Florescer Repentino (Neeko R)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: B · campeão: Neeko · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mesmo escondida sob disfarce, Neeko carrega néctar cintilante em torno da pele antes de saltar ao alto, suspendendo os adversários próximos no ar e despencando num estouro floral que atordoa o grupo inteiro sob uma chuva de pétalas.
-**Custo e limite:** Sem camuflagem para mascarar o início do brilho, qualquer inimigo atento espalha ou salta para longe antes da queda. Cair no vazio deixa a camaleoa solta bem no meio do bando armado, sem escudo para segurar o troco.
+**Efeito narrativo:** Mesmo sob disfarce fechado, o combatente acumula néctar brilhante na pele, salta alto suspendendo os adversários próximos e desaba num estouro de pétalas que atordoa o grupo inteiro em roda.
+**Custo e limite:** Sem truque para esconder o começo do brilho, qualquer bando atento abre roda ou pula longe antes do pouso. Cair em piso vazio deixa quem saltou solto no meio das armas inimigas sem proteção para o troco.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Neeko#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nidalee-espreitar — Espreitar (Nidalee P)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: D · campeão: Nidalee · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Entrar em mato alto ou arbusto fechado desperta o passo felino da caçadora, soltando corrida veloz e silenciosa pelo verde. Quando suas lanças ou armadilhas ferem um alvo, o cheiro de presa marcada abre brecha para Nidalee disparar até ele em ritmo de predadora.
-**Custo e limite:** Em cais de pedra nua ou convés limpo sem folhagem para abraçar os passos, o bônus da emboscada desaparece na hora. Perder o cheiro da marca obriga a caçadora a caminhar no mesmo ritmo que qualquer mortal.
+**Efeito narrativo:** Entrar em mato alto ou moita fechada solta o passo leve de fera, rendendo corrida quieta e veloz pelo verde. Quando lança ou armadilha marca um rival, o faro da presa abre brecha para o usuário disparar atrás dela num pique fechado.
+**Custo e limite:** Em pedra limpa de cais ou convés descoberto sem folhagem para engolir os passos, a vantagem morre na hora. Perder o cheiro da marca joga a perseguição de volta no passo comum de qualquer marujo.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Nidalee#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nidalee-arremessar-lanca-bote — Arremessar Lança / Bote (Nidalee Q)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: C · campeão: Nidalee · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Em forma humana ela arremessa uma lança de ponta óssea cujo estrago cresce brutalmente quanto mais longe atravessa o ar até espetar o alvo; já como puma, transforma o impulso numa abocanhada curta que dilacera muito pior presas já feridas ou marcadas.
-**Custo e limite:** A lança viaja fina e vagarosa, sendo bloqueada por qualquer obstáculo ou passo lateral ligeiro. Já o bote exige proximidade de garra e se arrisca contra inimigos sadios que sabem segurar o primeiro tranco.
+**Efeito narrativo:** Na forma humana, o combatente lança uma haste fina de osso cujo estrago sobe forte conforme atravessa mais distância até espetar o alvo; em forma de fera, vira uma dentada curta que rasga bem pior quem já está ferido ou marcado.
+**Custo e limite:** A haste viaja estreita e devagar, fácil de barrar com qualquer caixote ou passo de lado. Já o bote pede distância de unha e custa caro diante de adversário inteiro que sabe aparar o primeiro choque.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Nidalee#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nidalee-arapuca-investida — Arapuca / Investida (Nidalee W)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: C · campeão: Nidalee · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Como mulher, finca uma armadilha discreta no chão que fecha nos tornozelos, sangra a pele e entrega a posição do incauto; na forma de felino, salta ágil vencendo fossos ou voando mais longe sobre alvos marcados, encurtando a pausa do salto ao derrubar alguém.
-**Custo e limite:** As arapucas levam tempo para armar em pontos úteis e podem ser evitadas por quem ilumina o piso com atenção. Pular direto no meio de uma escolta fechada deixa o puma encurralado sem couro duro para aguentar o cerco.
+**Efeito narrativo:** Como gente, finca uma ratoeira discreta no chão que morde o tornozelo, abre corte e denuncia a posição do distraído; como fera, salta vencendo fosso ou voa ainda mais longe sobre presa marcada, encurtando a pausa do próximo pulo quando derruba alguém.
+**Custo e limite:** Armar ratoeira útil toma tempo e não engana quem ilumina o piso com lanterna. Pular no meio de escolta fechada deixa o corpo de fera cercado, sem couro duro para bancar a troca prolongada.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Nidalee#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-nidalee-impeto-selvagem-patada — Ímpeto Selvagem / Patada (Nidalee E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: C · campeão: Nidalee · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
