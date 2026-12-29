@@ -7089,303 +7089,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-pintora-de-bandopolis — Pintora de Bandópolis
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Muralista alegre que decora fachadas, placas de loja e cascos de barco com cores vivas tiradas de flores locais.
-**Aparência:** Yordle de macacão manchado de amarelo e azul, boina torta e bandeja de tintas equilibrada no antebraço.
+**Papel:** Pintora de muro e proa que colore fachadas de loja, placas de trapiche e borda de escaler com tinta moída de flor e terra.
+**Aparência:** Moça baixinha de avental branco todo pintado de azul-cobalto e tijolo, lenço laranja no cabelo crespo, balde de barro com alça de corda e três trinchas secas no bolso traseiro.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Muralista alegre da Árvore-Mãe abastecida pelos pigmentos da Química Criativa; decora barcos do Capitão Yordle e fachadas encomendadas pelo Prefeito de Bandópolis.
-**Voz:** Leve e tagarela, opina sobre a cor de qualquer parede que vê pela frente. Gira um pincel largo entre os dedos.
-**Fonte:** lor/set5/05BC146
-- "Essa madeira cinza está triste demais para um cais tão bonito! Me dá duas horas que eu deixo essa placa brilhando."
+**Laços:** Busca os pigmentos duráveis direto com a Química Criativa na Árvore-Mãe de Bandópolis; pinta nome nos cascos do Capitão Yordle e renova os avisos encomendados pelo Prefeito de Bandópolis.
+**Voz:** Espivitada e opiniosa, avalia a cor de qualquer tábua alheia antes mesmo de dar bom dia. Gira a trincha limpa no ar.
+**Fonte:** criação do jogo
+- "Essa parede desbotada tá espantando freguês desde a cheia passada. Me arranja duas latas de água limpa que eu devolvo esse cais vivo até o jantar."
 
 ## RUN-CRT-maga-dos-espelhos — Maga dos Espelhos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ilusionista travessa que usa reflexos de vidro e água parada para confundir perseguidores e divertir crianças na feira.
-**Aparência:** Yordle de manto lilás com pequenos espelhos costurados na barra, cabelo prateado solto e sorriso de quem esconde um truque.
+**Papel:** Ilusionista sapeca que brinca com vidro polido e poça parada para despistar perseguidor teimoso e arrancar risada na feira.
+**Aparência:** Senhorita miúda de casaco de linho verde-água bordado com cacos de concha prateada, tranças curtas presas com anéis de cobre e um caco redondo de espelho girando entre os dedos.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Ilusionista travessa das clareiras de Bandópolis que troca truques com Lulu e Pix; diverte crianças na feira da Árvore-Mãe e confunde espiões curiosos que passam pelos portais.
-**Voz:** Brincalhona e sinuosa, faz a voz parecer vir do lado oposto de onde está parada. Inclina um espelhinho de mão.
-**Fonte:** lor/set5/05BC151
-- "Você está falando com a minha cópia da esquerda! Vira devagar para trás antes de dar outro passo."
+**Laços:** Aposta travessuras de reflexo com Lulu perto da Árvore-Mãe de Bandópolis e dá nós na cabeça de espião enxerido que tenta atravessar os portais sem licença.
+**Voz:** Maliciosa e cantada, projeta a frase para longe fazendo o interlocutor virar para o lado errado. Pisca por trás do vidro.
+**Fonte:** criação do jogo
+- "Tá olhando pra cópia da barraca de peixe, marujo. Vira devagar pra direita se quiser conversar com quem segura a chave."
 
 ## RUN-CRT-viajantes-aborrecidos — Viajantes Aborrecidos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Casal de turistas yordles que já atravessou tantos portais e praias que agora reclama do vento, da comida e da fila em todo porto.
-**Aparência:** Dois yordles de chapéus combinando, malas estufadas de lembranças e expressão cansada de quem anda há horas.
+**Papel:** Casal de passageiros que rodou tanta enseada por portal que agora bota defeito na brisa, no pão e na fila de qualquer embarque.
+**Aparência:** Dois senhores baixinhos de camisas floridas gastas pelo sol, óculos escuros de aro torto, chinelo de sola grossa e malas abarrotadas de canga e bugiganga amarradas com barbante.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Casal resmungão de Bandópolis que já visitou Piltover, Demacia e Águas de Sentina pelos portais de Norra; reclama de tudo diante do Prefeito de Bandópolis e dos Bardos Barulhentos.
-**Voz:** Entediada e resmungona, interrompem um ao outro para comparar o lugar atual com alguma praia melhor que visitaram antes. Abanam-se com um folheto.
-**Fonte:** lor/set5/05BC152
-- "A vista até que é arrumada, mas o peixe do outro porto era mais fresco. Vamos comer logo que meus pés estão doendo."
+**Laços:** Já usaram os portais de Norra para reclamar de Piltover, Demacia e Águas de Sentina; infernizam a paciência do Prefeito de Bandópolis e tampam os ouvidos quando passam os Bardos Barulhentos.
+**Voz:** Arrastada e azeda, um termina a reclamação do outro comparando tudo com alguma vila distante que também tinha defeito. Abanam-se com leque de palha.
+**Fonte:** criação do jogo
+- "Até que o píer tá limpo, mas o camarão da outra enseada vinha mais crocante. Anda logo com essa mala que meu joelho já avisou chuva."
 
 ## RUN-CRT-monge-da-brasa — Monge da Brasa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guardião de fogueiras comunais que aquece viajantes perdidos e acende braseiros de sinalização nas copas altas.
-**Aparência:** Yordle sereno de manto alaranjado chamuscado nas pontas, colar de contas de carvão e cajado com ponta fumegante.
+**Papel:** Vigia de fogueira comunitária que enxuga bota molhada de viajante perdido e mantém braseiros acesos nas torres de vigia das copas.
+**Aparência:** Homem miúdo de túnica de algodão cru com barra queimada, faixa parda no pescoço, sandálias de corda e uma pá longa de ferreiro com a ponta ainda fumegando.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Guardião das fogueiras comunais de Bandópolis alinhado à calma da Monja dos Ventos e aos ensinamentos de Ionia; aquece exploradores que voltam gelados das trilhas de Freljord.
-**Voz:** Quente e pausada, conversa como quem vigia uma panela no fogo baixo para não queimar. Bate o cajado soltando faíscas.
-**Fonte:** lor/set5/05BC155
-- "Senta perto da brasa e seca essa bota antes de seguir viagem. Frio nos pés derruba mais gente do que cansaço."
+**Laços:** Divide a disciplina calma da Monja dos Ventos e práticas trazidas de Ionia em Bandópolis; recebe gente tiritando que volta das trilhas geladas de Freljord.
+**Voz:** Serena e pausada, lembra avô cuidando de caldo no fogo baixo para não subir nem queimar. Mexe as brasas devagar com a pá.
+**Fonte:** criação do jogo
+- "Encosta esse pé encharcado perto do tijolo quente antes de seguir caminho. Frio subindo pela canela derruba viajante antes da fome."
 
 ## RUN-CRT-lider-nakotak — Líder Nakotak
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ancião yordle respeitado que coordena caçadas de inverno e resolve disputas entre bandos vizinhos sem precisar de grito.
-**Aparência:** Yordle alto para a média, coberto por capa de peles claras, chifres entalhados no chapéu e bastão de madeira escura.
+**Papel:** Ancião respeitado do inverno que reparte carne de caça em partes justas e apazigua discussão de bando sem precisar levantar a voz.
+**Aparência:** Baixote parrudo de manto de lã de carneiro manchado de fuligem, gorro grosso sem adorno, barba cinzenta trançada em duas pontas e cajado de freixo liso com ponteira de osso.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Ancião respeitado das tribos yordles ligadas ao norte gelado de Freljord e às trilhas de Gnar; orienta o Desbravador Yordle e negocia caçadas longe dos ataques da Garra do Inverno.
-**Voz:** Grave e paciente, escuta os dois lados até o fim antes de dar um veredito curto. Apoia o queixo sobre o bastão.
-**Fonte:** lor/set5/05BC162
-- "Quem caça sozinho passa fome na primeira geada. Dividam o couro em partes iguais e voltem para o fogo."
+**Laços:** Conduz os caçadores que sobem entre Bandópolis e as encostas de Freljord nas pegadas de Gnar; orienta o Desbravador Yordle e mantém os grupos fora da mira da Garra do Inverno.
+**Voz:** Funda e econômica, ouve cada lado inteiro sem interromper antes de fechar a conta numa frase só. Apoia as duas mãos no cajado.
+**Fonte:** criação do jogo
+- "Quem sai sozinho no vento branco acaba sem couro e sem lenha. Divide o peso da carga agora que o frio não perdoa orgulho."
 
 ## RUN-CRT-soldada-de-bandopolis — Soldada de Bandópolis
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Sentinela de ponte que confere passagens, afasta bichos ferozes e mantém o posto limpo sob chuva ou sol.
-**Aparência:** Yordle de capacete de latão bem preso, lança curta apoiada no ombro e capa verde dobrada sobre a mochila.
+**Papel:** Guarda de passarela que confere fardo suspeito, despacha bicho solto da estrada e mantém o posto enxuto de sol a chuva.
+**Aparência:** Mulher compacta de jaleco azul-petróleo bem abotoado, quepe de lona impermeável, botas de borracha limpa e uma alabarda curta apoiada na dobra do braço.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Sentinela firme das pontes da Árvore-Mãe subordinada à defesa de Poppy, Tristana e do Prefeito de Bandópolis; treina a Escudeira Yordle e barra encrenqueiros vindos de fora.
-**Voz:** Prática e educada, segue a rotina do turno sem perder o bom humor com os moradores. Bate o pé na tábua da ponte.
-**Fonte:** lor/set5/05BC167
-- "Bom dia! Se estiver trazendo barril de pólvora ou bicho solto, passa pelo corredor da esquerda para eu conferir."
+**Laços:** Atende às ordens de defesa da Árvore-Mãe dadas por Poppy, Tristana e pelo Prefeito de Bandópolis; passa rotina de posto para a Escudeira Yordle na ponte principal.
+**Voz:** Prática e simpática, cumpre regra à risca sem fazer cara feia pra morador apressado. Bate duas vezes com o salto na madeira.
+**Fonte:** criação do jogo
+- "Bom dia! Se tem pólvora seca ou cabra solta dentro desse saco, encosta na fila da direita que eu confiro em meio minuto."
 
 ## RUN-CRT-desbravador-yordle — Desbravador Yordle
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedor de mato fechado que abre picadas novas, marca árvores com tinta clara e testa pontes improvisadas antes do grupo.
-**Aparência:** Yordle de facão curto na cintura, botas grossas cheias de barro e lenço amarrado no pescoço contra mosquitos.
+**Papel:** Mateiro de picada fechada que corta cipó, deixa risco branco na casca das árvores e testa cabo de travessia antes de chamar a fila.
+**Aparência:** Homem miúdo e magro de camisa de manga curta cor de barro, chapéu de feltro dobrado na frente, cinto com podão curvo e perneiras de pano amarradas contra carrapato.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Batedor das trilhas fechadas sob a liderança do Líder Nakotak entre Bandópolis e Freljord; abre caminhos seguros para o Yordle Explorador e evita criaturas selvagens do norte.
-**Voz:** Ágil e confiante, fala enquanto corta cipó do caminho sem diminuir o passo. Aponta a próxima curva da trilha.
-**Fonte:** lor/set5/05BC179
-- "A ponte de corda aguenta três de cada vez, eu acabei de testar! Só não olha para baixo que dá tontura."
+**Laços:** Abre passagem nas encostas entre Bandópolis e Freljord sob instrução do Líder Nakotak; limpa atalhos para o Yordle Explorador sem cutucar tocas de fera.
+**Voz:** Solta e firme, conversa enquanto abre o mato num golpe só sem quebrar o ritmo da pernada. Aponta o desvio com o queixo.
+**Fonte:** criação do jogo
+- "A tábua do meio aguenta três juntos, já pulei em cima duas vezes! Só evita olhar pro barranco se o estômago estiver vazio."
 
 ## RUN-CRT-bardos-barulhentos — Bardos Barulhentos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Banda itinerante de yordles que transforma qualquer taverna vazia em baile improvisado tocando alaúde, tambor e sanfona.
-**Aparência:** Três yordles de chapéus com penas tortas, casacos coloridos remendados e instrumentos gastos cheios de adesivos.
+**Papel:** Trio andante de bodega que transforma trapiche deserto em forró de madrugada com viola de caixa, zabumba e fole gasto.
+**Aparência:** Três baixinhos com camisas de estampa trocada, lenço no bolso do peito, sapato batido de tanto dançar e instrumentos amarrados com barbante encerado e fita colorida.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Banda itinerante de Bandópolis querida pela Tropa e pelo Prefeito de Bandópolis; transforma qualquer parada de viagem em festa, tirando do sério o Acólito Bulboscuro e Vex.
-**Voz:** Cantada e atropelada, discutem o tom da música enquanto já começam a tocar para a mesa ao lado. Dedilham um acorde alto.
-**Fonte:** lor/set5/05BC184
-- "Tira o prato do caminho que a próxima música pede sapateado! Se o dono da taverna reclamar, a gente toca mais baixo."
+**Laços:** Animam as festas da Tropa e até arrancam sorriso curto do Prefeito de Bandópolis na Árvore-Mãe; são o pesadelo semanal do silêncio guardado pelo Acólito Bulboscuro.
+**Voz:** Cantada e embolada, combinam o ritmo aos berros enquanto já vão puxando o acorde bem perto da porta. Batem o pé na tábua.
+**Fonte:** criação do jogo
+- "Recolhe a caneca da beirada que essa moda pede giro! Se o estalajadeiro chiar, a gente baixa o volume só depois do refrão."
 
 ## RUN-CRT-conchianos-curiosos — Conchianos Curiosos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Pequenas criaturas de casca espiralada que vivem na beira dos portais costeiros e trocam bugigangas por qualquer objeto brilhante.
-**Aparência:** Dois bichinhos baixinhos escondidos sob conchas pintadas de alga, com olhos redondos espiando por baixo da borda.
+**Papel:** Dupla de bichinhos de casca lisa que ronda a beira dos portais molhados trocando resto de coral por botão, moeda ou tachinha brilhante.
+**Aparência:** Duas criaturinhas miúdas escondidas em caracóis cinza-azulados manchados de craca, olhinhos escuros bem espertos espiando por uma fenda úmida e patinhas de caranguejo.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Criaturinhas de concha das bordas costeiras de Bandópolis que negociam achados com a Conquiliologista e seguem o rastro divertido de Fizz e Nami nas praias escondidas.
-**Voz:** Não falam; batem as conchas uma na outra em ritmo rápido e estendem patinhas molhadas para examinar botões e moedas. Espiam de lado.
-**Fonte:** lor/set5/05BC188
-- "(Arrastam as conchas pela areia molhada, cutucam a fivela da bota do visitante e oferecem uma pérola torta em troca.)"
+**Laços:** Vivem nas bordas de areia úmida de Bandópolis fazendo negócio mudo com a Conquiliologista; aparecem por perto sempre que Fizz ou Nami deixam trilha molhada na praia.
+**Voz:** Não falam; raspam as cascas uma na outra em batida apressada e estendem a patinha para revirar qualquer objeto reluzente. Recuam meio palmo.
+**Fonte:** criação do jogo
+- "(Arrastam a carapaça na espuma fina, dão dois toques secos no ilhós da sua bota e empurram um caco de nácar polido para a frente.)"
 
 ## RUN-CRT-mechapresentador-da-arena — Mechapresentador da Arena
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Construto falante montado com cornetas de latão que anuncia lutas de exibição e lê o placar sem nunca ficar rouco.
-**Aparência:** Autômato yordle sobre rodas pequenas, peito largo com três cornetas polidas e cartola metálica parafusada na cabeça.
+**Papel:** Boneco falante de lata e mola com três cornetas no peito que abre torneio, canta placar e nunca pede copo de água na garganta.
+**Aparência:** Autômato baixinho de latão amassado montado sobre duas rodinhas de carriola, peito em forma de caixa de ressonância com três cornetas tortas e funil virado fazendo papel de chapéu.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Construto falante montado nas oficinas de Rumble para trabalhar ao lado do Promoter da Arena e da Mandante da Arena em Bandópolis; nunca cansa de narrar duelos mecha.
-**Voz:** Metálica e exageradamente animada, estala antes de cada frase e erra o nome de metade dos competidores. Gira a corneta central.
-**Fonte:** lor/set5/05BC190
-- "Atenção, arquibancada! No canto esquerdo, o invicto — ou quase invicto — desafiante que acabou de tropeçar na corda!"
+**Laços:** Soldado na oficina de Rumble para puxar público junto com o Promoter da Arena e respeitar o gongo da Mandante da Arena em Bandópolis.
+**Voz:** Estridente e cheia de chiado de engrenagem, troca o sobrenome de metade dos lutadores sem parar pra respirar. Vibra o funil na cabeça.
+**Fonte:** criação do jogo
+- "Atenção, bancada! No canto direito entra o invicto — ou quase isso — sujeito que acabou de enroscar a bota na própria corda!"
 
 ## RUN-CRT-gemeos-bombardeiros — Gêmeos Bombardeiros
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Dupla inseparável de irmãos yordles que fabrica estalinhos, sinalizadores marítimos e bombas de fumaça colorida.
-**Aparência:** Dois yordles idênticos de orelhas chamuscadas, aventais curtos cheios de bolsos e sorrisos largos sujos de fuligem.
+**Papel:** Irmãos inseparáveis de estalo e pavio que enrolam sinalizador de socorro, bombinha de festa e fumaça cor de barro para navios.
+**Aparência:** Dois baixinhos iguaizinhos de barba rala chamuscada na ponta, camisa xadrez enrolada acima do cotovelo, bolsos estufados de cartucho de papel pardo e luva de tecido grosso.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Irmãos yordles inseparáveis das oficinas explosivas de Bandópolis fãs declarados de Ziggs e parceiros de bagunça do Granadeiro Bronco; deixam o Inspetor de Segurança sem fôlego.
-**Voz:** Rápida e alternada, um começa a explicar o pavio e o outro já está acendendo o fósforo. Jogam uma bolinha de mão em mão.
-**Fonte:** lor/set5/05BC192
-- "O azul faz fumaça de socorro e o vermelho faz barulho! Espera... ou era o contrário? Melhor testar no quintal."
+**Laços:** Tratam Ziggs como exemplo de vida nas oficinas de Bandópolis, dividem bagunça com o Granadeiro Bronco e tiram o sono inteiro do Inspetor de Segurança.
+**Voz:** Atropelada em dupla, um ainda tá lendo o rótulo enquanto o outro já risca o fósforo no salto da bota. Passam o cartucho entre si.
+**Fonte:** criação do jogo
+- "O verde pede socorro no nevoeiro e o amarelo só faz zoeira! Espera... ou era ao contrário? Testa ali atrás do barracão!"
 
 ## RUN-CRT-inspetor-de-seguranca — Inspetor de Segurança
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Fiscal meticuloso das oficinas de Bandópolis que percorre bancadas anotando vazamentos, pavios soltos e escadas bambas.
-**Aparência:** Yordle de prancheta maior que o tronco, capacete amarelo bem limpo e apito de metal preso ao bolso da camisa.
+**Papel:** Fiscal ranzinza das bancadas que percorre forja e doca anotando vazamento de óleo, escada podre e barril encostado em brasa.
+**Aparência:** Sujeito baixo e magricela de paletó cinza-claro impecável, elmo redondo de cortiça reforçada com lata, prancheta enorme amarrada ao braço e apito de lata polida na lapela.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Fiscal meticuloso das oficinas da Árvore-Mãe em Bandópolis nomeado pelo Prefeito de Bandópolis; vive atrás de Ziggs, Rumble, dos Gêmeos Bombardeiros e do Catalisador Desequilibrado.
-**Voz:** Seca e formal, fala como se estivesse lendo um regulamento municipal mesmo no meio de um incêndio pequeno. Faz um risco na folha.
-**Fonte:** lor/set5/05BC212
-- "Essa caldeira está sem válvula de alívio e perto demais do barril de óleo. Interditado até segunda ordem!"
+**Laços:** Nomeado pelo Prefeito de Bandópolis para vigiar as oficinas da Árvore-Mãe; coleciona dor de cabeça correndo atrás de Ziggs, Rumble, dos Gêmeos Bombardeiros e do Catalisador Desequilibrado.
+**Voz:** Seca e burocrática, lê artigo de postura mesmo enquanto a cortina da janela começa a soltar fumaça. Sublinha uma linha com força.
+**Fonte:** criação do jogo
+- "Caldeira sem válvula de respiro ao lado de lata de breu. Tá interditada agora mesmo até alguém me mostrar o extintor cheio."
 
 ## RUN-CRT-ferreiro-yordle — Ferreiro Yordle
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Artesão veterano que forja panelas reforçadas, ferraduras pequenas e espadas leves sob medida na oficina perto da praça.
-**Aparência:** Yordle forte de braços marcados por faíscas, avental de couro pesado e martelo curto apoiado na bigorna baixa.
+**Papel:** Ferreiro veterano de bigorna baixa que bate tacho grosso, ferradura pequena e lâmina leve sob medida na oficina ao lado da praça.
+**Aparência:** Ancião baixote de braços grossos e queimados de fagulha, bata de sola preta com bolsos de rebite, barba branca presa com elástico e martelo curto de cabo polido.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Artesão experiente da praça de Bandópolis que forja equipamentos para a Soldada de Bandópolis, a Escudeira Yordle e os Batedores de Teemo; respeita o ofício antigo de Ornn à distância.
-**Voz:** Forte e bem-humorada, conversa por cima do chiado do fole e gosta de testar o equilíbrio de cada peça. Bate o martelo leve.
-**Fonte:** lor/set5/05BC235
-- "Ferramenta boa não precisa pesar uma tonelada. Segura esse cabo e vê se o peso não cai certinho na palma."
+**Laços:** Cuida das peças usadas pela Soldada de Bandópolis, pela Escudeira Yordle e pelos sentinelas de Teemo; fala com respeito do ofício antigo de Ornn mesmo sem nunca ter entrado na forja dele.
+**Voz:** Grossa e bem-humorada, conversa por cima da pancada na bigorna e obriga o freguês a testar o cabo na mão. Dá dois toques no aço.
+**Fonte:** criação do jogo
+- "Lâmina boa não tem que pesar feito âncora. Segura esse punho direito e sente como o peso descansa no pulso."
 
 ## RUN-CRT-vigia-marai — Vigia Marai
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedora das águas costeiras que monitora cardumes, recifes traiçoeiros e navios piratas perto das enseadas fundas.
-**Aparência:** Mulher marai de escamas azul-esverdeadas, lança leve de coral polido e cabelos longos úmidos presos com tiras de alga.
+**Papel:** Patrulheira das águas rasas que acompanha passagem de cardume, aponta recife escondido e vigia casco suspeito antes de entrar na enseada.
+**Aparência:** Nadadora esguia de escamas verde-oliva opacas, faixa de algodão branco no antebraço, cabelo castanho trançado curto contra a nuca e arpão leve de madeira de deriva.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Batedora ágil do povo Marai ligada a Nami e à Grande Mãe Marai nos recifes fundos perto de Monte Targon e Águas de Sentina; alerta a aldeia sobre piratas de Gangplank e monstros abissais.
-**Voz:** Clara e alerta, fala em frases curtas acima da espuma e mergulha de volta assim que passa o recado. Ergue a ponta da lança.
-**Fonte:** lor/set5/05BW001
-- "Dois cascos pesados passaram fora da rota de comércio antes do amanhecer. Avise o cais antes que ancorem no canal."
+**Laços:** Nada nos baixios ligados a Nami e à Grande Mãe Marai perto de Monte Targon e Águas de Sentina; avisa as grutas sempre que os barcos de Gangplank ou bicho fundo rondam o canal.
+**Voz:** Enxuta e alerta, passa o aviso no meio da rebentação sem gastar fôlego à toa. Bate a haste do arpão na superfície.
+**Fonte:** criação do jogo
+- "Duas embarcações de quilha pesada cruzaram fora da boia antes do galo cantar. Avisa o trapiche antes que joguem ferro no canal."
 
 ## RUN-CRT-aventureiro-saltareias — Aventureiro Saltareias
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Explorador marinho curioso que sobe em praias e portos para trocar conchas raras por mapas terrestres e histórias de viagem.
-**Aparência:** Jovem de barbatanas coloridas nos antebraços, mochila impermeável de couro de peixe e expressão encantada com cada vitrine.
+**Papel:** Curioso das marés baixas que sobe no tablado dos portos para trocar concha rara por carta de estrada, botão de lata e caso de terra firme.
+**Aparência:** Jovem anfíbio de pele azul-acinzentada, barbatanas curtas manchadas de ocre nas pernas, bolsa de bexiga de peixe amarrada no peito e sorriso aberto diante de qualquer vitrine.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Explorador marai curioso que sobe às praias de Águas de Sentina contra os alertas cautelosos da Grande Mãe Marai; troca relatos com a Navegadora Nativa e admira a coragem de Nami.
-**Voz:** Empolgada e ligeira, mistura termos de maré com gírias de marinheiro recém-aprendidas. Sacode água da barra da túnica.
-**Fonte:** lor/set5/05BW002
-- "Vocês andam em cima dessas tábuas o dia inteiro sem escorregar? Me troca esse chapéu de palha por duas pérolas!"
+**Laços:** Sobe nas docas de Águas de Sentina ignorando os puxões de orelha da Grande Mãe Marai; compara mapas com a Navegadora Nativa e vibra com cada façanha de Nami.
+**Voz:** Empolgada e atropelada, mistura expressão de pescador com gíria de cais que acabou de decorar errado. Sacode a água dos ombros.
+**Fonte:** criação do jogo
+- "Como é que vocês andam nesse assoalho seco o dia todo sem cair? Troco três pérolas tortas por esse chapéu de palha!"
 
 ## RUN-CRT-avatar-das-mares — Avatar das Marés
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Conjuradora experiente dos recifes fundos que acalma correntes violentas para barcos de pesca e empurra invasores para longe.
-**Aparência:** Marai de porte sereno, manto fluido feito de fios luminosos e cajado curvo de madrepérola que goteja água salgada.
+**Papel:** Condutora das correntes dos baixios que abranda vagalhão para canoa de pesca e empurra invasor teimoso de volta pra maré aberta.
+**Aparência:** Senhora anfíbia de escamas cor de estanho claro, manto fino de fios de alga trançados nos ombros e vara curva de osso de baleia gotejando salmoura fria.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Conjuradora respeitada do povo Marai que divide o cuidado das correntes com Nami e a Cantora Marai; afasta embarcações da Frota Caçadora e criaturas famintas dos viveiros marai.
-**Voz:** Cadenciada e firme, soa como onda subindo devagar na pedra lisa. Desenha um arco suave com o cajado.
-**Fonte:** lor/set5/05BW004
-- "O mar devolve o respeito que recebe. Remem com calma pela faixa clara que a corrente segura o casco."
+**Laços:** Divide a vigília das correntes com Nami e a Cantora Marai em Águas de Sentina; segura a maré para afastar barcos da Frota Caçadora e bichos famintos dos criadouros do recife.
+**Voz:** Calma e cadenciada, fala no compasso de onda mansa voltando na laje. Traça um círculo baixo na espuma com a ponta da vara.
+**Fonte:** criação do jogo
+- "Água salgada respeita quem rema sem afobação. Mantém a proa na faixa verde-clara que a corrente segura o bote no prumo."
 
 ## RUN-CRT-guarda-abissal — Guarda Abissal
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Escolta pesada das grutas submarinas que protege os viveiros marai contra monstros fundos e mergulhadores saqueadores.
-**Aparência:** Guerreiro marai largo de escamas escuras, couraça de carapaça de crustáceo e tridente robusto apoiado no ombro.
+**Papel:** Sentinela parrudo das cavernas fundas que fecha a boca das grutas contra pescador predador e mergulhador atrás de saque.
+**Aparência:** Guerreiro anfíbio de ombro largo, escamas cinza-grafite grossas, peitoral costurado de placa de lagosta velha e tridente de ferro enferrujado preso com tira de couro cru.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Escolta pesado dos recifes marai subordinado à proteção da Grande Mãe Marai e de Nami; enfrenta feras do abismo enquanto a Pedra da Lua não é renovada pelos Lunari.
-**Voz:** Grave e curta, prefere assustar invasor com a postura antes de precisar usar o tridente. Bate o cabo na pedra úmida.
-**Fonte:** lor/set5/05BW008
-- "Vocês desceram fundo demais sem convite. Puxem a corda do sino de mergulho e subam antes que eu corte o cabo."
+**Laços:** Responde à proteção pedida pela Grande Mãe Marai e por Nami em Águas de Sentina; enfrenta monstros das fossas enquanto as cavernas aguardam a renovação da lanterna de coral.
+**Voz:** Rente e dura, resolve metade das invasões só plantando o corpo na entrada antes de levantar a ponta do ferro. Finca o tridente no coral.
+**Fonte:** criação do jogo
+- "Vocês desceram sem convite e fora da linha da boia. Puxa a corda do sino agora antes que eu resolva cortar o cabo."
 
 ## RUN-CRT-grande-mae-marai — Grande Mãe Marai
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Anciã respeitada das tribos costeiras que guarda a memória das rotas antigas e aconselha jovens enviados à superfície.
-**Aparência:** Marai idosa de escamas peroladas, colar longo de conchas gastas e olhos tranquilos marcados por décadas de mar.
+**Papel:** Anciã respeitada das aldeias de recife que preserva mapa de correnteza antiga e aconselha quem sobe à superfície pela primeira vez.
+**Aparência:** Idosa anfíbia de escamas prateadas gastas, xale de rede miúda cheia de búzios pequenos, dedos nodosos e olhos serenos de quem já leu muita maré ruim.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Anciã sábia do povo Marai que confiou a Nami a jornada em busca de Diana e da Pedra da Lua; coordena o Guarda Abissal, a Vigia Marai e a Cantora Marai para proteger as grutas.
-**Voz:** Suave e paciente, nunca apressa quem vem pedir conselho e lembra sempre o valor da calma. Toca a água com a ponta dos dedos.
-**Fonte:** lor/set5/05BW010
-- "A superfície faz muito barulho para esconder o próprio medo. Escute devagar, criança, e traga a verdade de volta."
+**Laços:** Mandou Nami para a superfície atrás de Diana e da luz que mantém o baixio seguro; orienta o Guarda Abissal, a Vigia Marai e a Cantora Marai nas rondas de Águas de Sentina.
+**Voz:** Mansa e firme, deixa o visitante falar até cansar antes de devolver uma verdade curta sem pressa. Risca devagar a superfície d'água.
+**Fonte:** criação do jogo
+- "Lá em cima gritam alto pra disfarçar o medo do escuro. Escuta devagar, moça, e traz só o que presta pro recife."
 
 ## RUN-CRT-almirante-shelly — Almirante Shelly
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Tartaruga marinha esperta vestida com chapéu de oficial que ajuda marujos marai a coordenar manobras perto dos bancos de areia.
-**Aparência:** Criatura de casco largo enfeitado com cordas e medalhas tortas, chapéu bicorne pequeno e luneta presa ao pescoço.
+**Papel:** Tartaruga marinha esperta de chapéu torto que guia botes entre bancos de areia e dá o toque de curva nos canais estreitos.
+**Aparência:** Tartarugão de casco pintado de cal azul riscada de craca, gorro de crochê desbotado preso no pescoço por barbante, sino de cobre pequeno no ombro e boias de cortiça amarradas na borda.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Tartaruga marinha esperta adotada pelos navegadores do povo Marai e amiga de travessuras do Aventureiro Saltareias e de Fizz; ajuda barcos amigáveis a escapar dos recifes de Águas de Sentina.
-**Voz:** Não fala; estala o bico duro em sinais ritmados e aponta a direção segura com a nadadeira dianteira. Ajusta o chapéu.
-**Fonte:** lor/set5/05BW011
-- "(Dá duas batidas firmes no casco de madeira com a nadadeira, sopra espuma pelo nariz e guia o bote para o canal fundo.)"
+**Laços:** Mascote respeitado pelos mergulhadores das grutas, parceiro de travessura do Aventureiro Saltareias e velho conhecido de Fizz nos baixios rasos de Águas de Sentina.
+**Voz:** Não fala; bate a ponta da nadadeira no costado num ritmo de sino e inclina o casco inteiro pro lado da vala funda. Balança o gorro molhado.
+**Fonte:** criação do jogo
+- "(Dá duas batidas secas no bordo do bote, sopra um jato curto de espuma pelo focinho e abre caminho para o canal mais fundo.)"
 
 ## RUN-CRT-cantora-marai — Cantora Marai
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Intérprete das canções de maré que guia cardumes para longe dos arpões e acalma tripulações perdidas no nevoeiro.
-**Aparência:** Jovem marai de escamas claras reluzentes, adorno de coral fino nos ombros e mãos erguidas acompanhando o ritmo da água.
+**Papel:** Cantora de nevoeiro que usa versos compridos para afastar cardume de arpão e guiar canoa perdida de volta pro canal seguro.
+**Aparência:** Jovem anfíbia de escamas cor de marfim, bracelete fino de concha de ostra, faixa cinza cruzada no peito e braços sempre abertos acompanhando a subida da maré.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Intérprete das canções de maré do povo Marai que atua em harmonia com Nami, a Grande Mãe Marai e o Avatar das Marés; desvia cardumes longe dos arpões das Docas do Matadouro.
-**Voz:** Melódica e limpa, transforma avisos simples em versos curtos que viajam longe sobre o mar parado. Inclina a cabeça para o vento.
-**Fonte:** lor/set5/05BW013
-- "Sigam a nota longa até passar o rochedo branco. Depois da curva, o porto já aparece no horizonte."
+**Laços:** Acerta as marés com Nami, a Grande Mãe Marai e o Avatar das Marés em Águas de Sentina; desvia cardumes para longe dos arpões que descem das Docas do Matadouro.
+**Voz:** Limpa e comprida, espicha a vogal final para o aviso atravessar a névoa parada sem quebrar. Escuta o vento virar com o queixo erguido.
+**Fonte:** criação do jogo
+- "Acompanha o assobio comprido até passar a pedra branca. Depois da curva do baixio, o lampião do porto já aparece firme."
 
 ## RUN-CRT-gorlith-o-inescalavel — Gorlith, o Inescalável
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Estátua colossal de petricita esculpida nos contrafortes de Demacia que desperta apenas quando um cerco ameaça a cidade.
-**Aparência:** Gigante de pedra branca fosca com rachaduras cheias de musgo, ombros largos como muralhas e olhos vazios sem expressão.
+**Papel:** Colosso de rocha branca entalhada plantado nas encostas de Demacia que só se mexe quando exército de cerco tenta cruzar o muro.
+**Aparência:** Bloco gigante de calcário cinzento-claro entalhado em degraus com cintas de bronze oxidado, crosta de líquen seco no peito e fendas fundas onde pássaros armam ninho.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Colosso de petricita esculpido pela guilda de Durand nos contrafortes de Demacia como irmão de propósito de Galio; desperta ao lado da Vanguarda Destemida quando cercos de Noxus ameaçam a capital.
-**Voz:** Não fala; cada passo faz o cascalho saltar no pátio e ecoa como um portão de fortaleza batendo no silêncio. Firma os pés de pedra.
-**Fonte:** lor/set5/05DE003
-- "(Ergue o torso imenso com um ranger de granito, absorve o clarão de feitiço no peito e bloqueia a passagem inteira.)"
+**Laços:** Erguido pela velha casa de canteiros em Demacia com o mesmo propósito de proteção de Galio; desperta nos cercos vindos de Noxus para fechar a encosta da Grande Cidade.
+**Voz:** Não fala; cada passada sacode o cascalho da rampa e ecoa feito portão de dique fechando na seca. Crava os pés largos na rocha.
+**Fonte:** criação do jogo
+- "(Descola a cintura da encosta com um estalo seco de cal, engole o clarão do feitiço no peito e fecha a garganta do vale inteiro.)"
 
 ## RUN-CRT-escultora-de-durand — Escultora de Durand
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Artesã paciente da oficina de petricita que talha relevos, molduras e peças de estátua seguindo os cadernos antigos da guilda.
-**Aparência:** Mulher de avental branco coberto de pó de pedra, cinzel fino na mão direita e cabelo preso sob lenço cinza.
+**Papel:** Mestra canteira da oficina de rocha branca que desbasta relevo, friso e peça de guardião seguindo os riscados antigos do galpão.
+**Aparência:** Mulher madura de jaleco de sarja cru manchado de pó fino, luva de couro virado só na mão esquerda, cabelo castanho preso num coque baixo e um cinzel de aço cego preso no bolso.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Artesã respeitada da guilda de petricita em Demacia que segue os cadernos deixados pelo mestre Durand; instrui a Pupila de Durand e trabalha sob a direção do Arquiteto de Durand.
-**Voz:** Calma e precisa, mede cada frase como mede o ângulo de um corte na pedra cara. Assopra o pó de petricita da mesa.
-**Fonte:** lor/set5/05DE010
-- "Petricita não aceita pancada nervosa. Se você errar a veia da pedra, perde três semanas de trabalho num segundo."
+**Laços:** Segue os cadernos antigos da casa de cantaria em Demacia sob comando do Arquiteto de Durand e corrige os primeiros traços feitos pela Pupila de Durand.
+**Voz:** Vagarosa e certeira, dosa cada palavra igual pesa a batida do maço na pedra cara. Sopra o pó branco do friso.
+**Fonte:** criação do jogo
+- "Rocha branca não tolera mão nervosa. Uma pancada torta na veia certa bota três semanas de galpão direto no entulho."
 
 ## RUN-CRT-asalonga-de-petricita — Asalonga de Petricita
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ave esculpida em petricita que repousa nos telhados das torres de Demacia e levanta voo quando sente magia hostil por perto.
-**Aparência:** Estátua alada de pedra clara com asas finas articuladas, garras curvas e brilho suave percorrendo as ranhuras do peito.
+**Papel:** Ave de pedra clara pousada no alto das cornijas de Demacia que abre asa sozinha quando sente magia hostil riscando o quarteirão.
+**Aparência:** Estátua magra de pássaro esculpida em calcário pálido com dobradiças de latão escuro nas asas, bico fino gasto pelo salitre e garras fundidas no formato de gancho de muro.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Guardiã alada talhada pela oficina de Durand e aparentada em origem a Galio e Gorlith em Demacia; repousa nas torres da Grande Cidade reagindo a magia hostil e a ataques de Noxus.
-**Voz:** Não fala; range as asas de pedra ao abrir voo e emite um zumbido oco enquanto circula a praça. Pousa no parapeito.
-**Fonte:** lor/set5/05DE012
-- "(Desprende-se da cornija com um estalo seco, desce em rasante silencioso e pousa entre o mago e o portão.)"
+**Laços:** Nascida da mesma tradição de cantaria de Galio e Gorlith em Demacia; repousa nos telhados da Grande Cidade pronta pra descer sobre invasor e feitiço vindo de Noxus.
+**Voz:** Não fala; estala o latão das juntas ao soltar o telhado e emite um assobio oco enquanto circula a praça. Crava as garras na mureta.
+**Fonte:** criação do jogo
+- "(Solta o beiral num arranhão de pedra, corta o pátio em rasante silencioso e pousa bem entre o bruxo e a tranca do portão.)"
 
 ## RUN-CRT-pupila-de-durand — Pupila de Durand
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Aprendiz jovem da oficina de escultores que varre pó de petricita, afia cinzéis e sonha em assinar a própria estátua.
-**Aparência:** Moça de braços esbranquiçados de poeira, caderno de esboços no bolso do avental e martelo pequeno preso à cintura.
+**Papel:** Aprendiz apressada do pátio de escultura que varre lasca, afia ponta de cinzel e risca asa no papel toda vez que para pro almoço.
+**Aparência:** Moça de rosto sardento pintado de branco do pó de pedra, jardineira de brim cinza com dobra na barra, lápis de carpinteiro atrás da orelha e maço pequeno pendurado no cós.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Jovem aprendiz da guilda de petricita em Demacia orientada pela Escultora de Durand e pelo Arquiteto de Durand; sonha em esculpir guardiões dignos da fama de Galio.
-**Voz:** Entusiasmada e cuidadosa, pede opinião sobre cada desenho que faz no intervalo do almoço. Limpa o nariz sujo de pó.
-**Fonte:** lor/set5/05DE014
-- "Eu sei que por enquanto só faço base e rodapé, mas olha essa asa que eu desenhei ontem! Um dia ela sai da pedra."
+**Laços:** Aprende o corte fino na oficina de Demacia ao lado da Escultora de Durand e do Arquiteto de Durand; sonha em deixar uma obra de pé que lembre o porte de Galio.
+**Voz:** Acesa e caprichosa, empurra o caderno de risco na cara de quem para perto da bancada esperando palpite sincero. Bate a mão no avental.
+**Fonte:** criação do jogo
+- "Por enquanto só me deixam lixar rodapé e degrau, mas olha essa asa que eu risquei ontem! Ainda tiro ela da pedra inteira."
 
 ## RUN-CRT-arquiteto-de-durand — Arquiteto de Durand
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Mestre de obras veterano que desenha fundações, reforça muralhas de petricita e negocia o transporte dos blocos desde a pedreira.
-**Aparência:** Homem grisalho de casaco cinza empoeirado, régua dobrável de latão no bolso e rolos de plantas amarrados nas costas.
+**Papel:** Mestre de obra grisalho que calcula fundação, reforça baluarte de pedra clara e negocia balsa de bloco desde a pedreira até o pátio.
+**Aparência:** Homem seco de colete cinza-chumbo sobre camisa de colarinho aberto, óculos de ferro empurrados na testa, metro de madeira dobrável no bolso e um canudo de planta amarrado na tira de couro.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Mestre de obras da guilda de petricita de Demacia fiel ao legado de Durand e contratado pela coroa de Jarvan IV; coordena a Escultora de Durand e o reforço de muralhas contra magia.
-**Voz:** Prática e exigente, fala com números de peso, prumo e prazo sem tolerar atalho de empreiteiro. Bate a régua na planta.
-**Fonte:** lor/set5/05DE019
-- "Se essa viga ceder no inverno, o telhado inteiro desce na praça. Reforça a base hoje que a pedra dura séculos."
+**Laços:** Presta conta das obras defensivas de Demacia diretamente a Jarvan IV e dirige a equipe de pedra ao lado da Escultora de Durand para reforçar o muro contra ataques de feitiço.
+**Voz:** Dura e objetiva, fala em prumo, peso e prazo sem abrir exceção pra empreiteiro apressado. Bate o metro dobrado na planta.
+**Fonte:** criação do jogo
+- "Viga mal escorada cede na primeira chuva forte e joga a platibanda na rua. Calça essa base hoje que a pedra não perdoa preguiça."
 
 ## RUN-CRT-xama-trevoguari — Xamã Trevoguari
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
