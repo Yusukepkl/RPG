@@ -38,7 +38,7 @@ for (const dir of ['js', 'css', 'fonts', 'vendor', 'assets/img']) {
 }
 const html = read('game.html').replace(/(src|href)="\/(?=(?:js|css|vendor)\/)/g, '$1="./');
 fs.writeFileSync(path.join(OUT, 'index.html'), swap(html, '</head>', scrollFix + '</head>'));
-fs.writeFileSync(path.join(OUT, 'js/14-illustrations.js'), swap(read('js/14-illustrations.js'), "'/assets/img/indice.json'", "'./assets/img/indice.json'"));
+fs.writeFileSync(path.join(OUT, 'js/14-illustrations.js'), swap(read('js/14-illustrations.js'), '"/assets/img/indice.json"', '"./assets/img/indice.json"'));
 fs.writeFileSync(path.join(OUT, 'assets/img/indice.json'), read('assets/img/indice.json').replaceAll('"src":"/', '"src":"./'));
 
 const files = fs.readdirSync(OUT, { recursive: true, withFileTypes: true }).filter(f => f.isFile()).map(f => path.join(f.parentPath, f.name));

@@ -1,6 +1,6 @@
 import { GoogleGenAI } from '@google/genai';
-import { buildNarratorVoiceBlock } from './narratorVoice';
-import { sanitizeNarrativeText } from './sanitizeText';
+import { buildNarratorVoiceBlock } from './narratorVoice.js';
+import { sanitizeNarrativeText } from './sanitizeText.js';
 
 export { sanitizeNarrativeText };
 
