@@ -8,328 +8,328 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CAM-aatrox — Aatrox
 `mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SSS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Guerreiro antigo preso dentro de uma lâmina amaldiçoada que consome corpos para tentar encerrar a própria existência nos campos de batalha.
-**Aparência:** Gigante de couraça vermelha rachada como carne viva, duas asas rasgadas nas costas e um espadão serrilhado que pulsa como coração doente.
+**Papel:** Combatente de outra era preso dentro de um cutelo amaldiçoado que rouba corpos naufragados só para tentar dar fim à própria sina nos cais de guerra.
+**Aparência:** Corpo alto e magro revestido de placas de ferro verde-azinhavre cheias de cracas, sem asas, com elmo fechado de escafandro antigo e um arpão-espada de osso escuro grudado ao pulso.
 **Ilha:** Campos de Batalha Darkin
-**Facção:** Darkin
+**Facção:** Preso na Lâmina
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
-**Laços:** Antigo Ascendido de Shurima preso em espada Darkin; tem ódio mortal de Pantheon, Zoe e dos Aspectos de Targon que selaram sua espécie, rivaliza com os Darkin Rhaast, Varus, Naafiri e Xolaani, e deixou cicatrizes duradouras em Tryndamere em Freljord.
-**Voz:** Trovejante e amargo, alterna desdém teatral com fúria seca sobre batalhas que nunca acabam. Arrasta a ponta da lâmina na pedra até tirar faísca antes de responder.
-**Fonte:** lol-ddragon/16.24.1/Aatrox
-- "Traz teu melhor aço pra mesa. Se quebrar no primeiro choque, nem perde tempo dizendo teu nome."
-- "Cais, império ou navio — tudo vira cinza molhada quando o ferro acorda com fome."
+**Laços:** Velho guerreiro de Shurima selado em ferro maldito; guarda rancor fundo de Pantheon e dos vigias do pico que o trancaram, disputa espaço de caça com Naafiri e Varus e deixou marca ruim em Tryndamere lá para os lados de Freljord.
+**Voz:** Grave e ressecada como casco podre raspando em recife, oscila entre ironia lenta e raiva contida. Bate o cabo do arpão nas tábuas do trapiche antes de abrir negócio.
+**Fonte:** criação do jogo
+- "Entrega uma espada decente pro teu imediato antes de subir a prancha. Se entortar no primeiro tranco, nem me diga de que porto vocês saíram."
+- "Trapiche novo, frota cheia ou império de pedra — tudo afunda pro mesmo lodo quando esse ferro começa a chiar por corpo novo."
 
 ## RUN-CAM-ahri — Ahri
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Viajante vastaya que percorre ilhas e florestas de Ionia juntando lembranças de sua linhagem perdida enquanto segura a própria sede de memórias alheias.
-**Aparência:** Mulher esguia de orelhas pontudas, nove caudas brancas fofas que varrem o chão e uma esfera azul-clara girando leve entre os dedos.
+**Papel:** Andarilha de sangue antigo que navega entre enseadas e matas fechadas de Ionia atrás de pistas do seu clã desaparecido, contendo o impulso de sugar lembranças alheias.
+**Aparência:** Mulher de pele oliva e cabelos pretos curtos em ondas, chapéu de palha lacada preso por fita verde, casaco de linho cinza-sal e três fitas de pano trançado no cinto que flutuam pingando água fria.
 **Ilha:** Florestas Vastaya de Ionia
 **Facção:** Independente (Ionia)
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
-**Laços:** Vastaya da linhagem perdida dos Vesani em Ionia; viajou ao lado de Yasuo, Braum, Illaoi, Miss Fortune e Pyke para conter a Ruína, guarda o luto pelo artista humano que matou sem querer e mantém distância de colecionadores de relíquias ionianas.
-**Voz:** Melodiosa e atenta, muda de tom brincalhão para cautela afiada quando alguém pergunta pelo passado. Passa a ponta dos dedos na esfera azul como quem mede a febre do ar.
-**Fonte:** lol-ddragon/16.24.1/Ahri
-- "Me conta o que você viu naquela enseada, mas guarda os segredos que ainda doem."
-- "Se a tua tripulação tentar cercar minha trilha, vai voltar pro barco lembrando só da ressaca."
+**Laços:** Último rastro de um povo de memória antiga em Ionia; dividiu convés com Yasuo, Braum, Illaoi, Miss Fortune e Pyke para barrar uma maré morta que ameaçava a costa, carrega culpa por um pintor que perdeu a cabeça perto dela e foge de mercadores de curiosidades.
+**Voz:** Fala mansa e esperta, troca o riso curto por cuidado afiado assim que perguntam sobre sua gente. Enrola uma das fitas úmidas no pulso enquanto escuta quem chegou da baía.
+**Fonte:** criação do jogo
+- "Pode contar o que acharam naquela enseada fechada, mas esconde as lembranças que ainda doem se quiser voltar inteiro pro barco."
+- "Se teu bando fechar minha trilha no cais, vai remar de volta lembrando só do gosto de salmoura e do nome errado."
 
 ## RUN-CAM-akali — Akali
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: chakra · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Ex-discípula da Ordem Kinkou que largou os rituais lentos do templo para caçar sozinha quem ameaça as aldeias costeiras de Ionia.
-**Aparência:** Jovem ágil de cabelo preso em coque alto, máscara de pano verde-escuro no rosto, costas tatuadas com dragão e uma foice curta amarrada à corrente.
+**Papel:** Ex-aluna do Templo Kinkou que abandonou as rezas demoradas do alto da serra para vigiar sozinha as praias e trapiches de Ionia contra saqueadores.
+**Aparência:** Mulher de rosto à mostra com risco fino no queixo, cabelo castanho raspado numa lateral, túnica curta de lona índigo amarrada com barbante, alpercatas de cânhamo e dois punhais curvos de pesca presos na coxa.
 **Ilha:** Templo Kinkou
-**Facção:** Dissidente Kinkou
+**Facção:** Dissidente do Templo Kinkou
 **Escola e sistema:** Ordem Kinkou (`chakra`)
-**Laços:** Ex-Punho das Sombras da Ordem Kinkou e filha de Mayym Jhomen Tethi; rompeu com o mestre Shen por achar o equilíbrio do templo lento demais, respeita o veterano Kennen e caça Zed, a Ordem das Sombras, Jhin e ocupantes de Noxus em Ionia.
-**Voz:** Rápida, direta e sem paciência para sermão de mestre velho. Gira a kunai no dedo indicador e já escolhe a janela mais alta por onde vai sair.
-**Fonte:** lol-ddragon/16.24.1/Akali
-- "Enquanto os anciões discutem equilíbrio, o navio invasor já descarregou metade da pólvora no cais."
-- "Fica atrás da fumaça e não atrapalha o corte. Eu resolvo antes do sino bater."
+**Laços:** Deixou a Ordem Kinkou e bateu porta contra Shen por achar a paciência dele devagar demais para guerra de costa; respeita o velho Kennen e caça gente da Ordem das Sombras, Jhin e barcos vindos de Noxus atrás de confusão em Ionia.
+**Voz:** Enxuta, ligeira e sem saco para discurso de mestre. Testa o fio do punhal na unha e já calcula o telhado mais baixo por onde pula se der briga.
+**Fonte:** criação do jogo
+- "Enquanto o pessoal do alto debate equilíbrio, a barca inimiga já descarregou dois carrinhos de pólvora seca na praia."
+- "Espera atrás da fumaça de breu e não cruza a minha passada. Eu corto a amarra deles antes da sineta dar a hora."
 
 ## RUN-CAM-akshan — Akshan
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Sentinela fora do protocolo que atravessa portos de Shurima cobrando dívidas de sangue com gancho, sorrisos largos e uma pistola antiga que desfaz mortes recentes.
-**Aparência:** Homem bronzeado de cabelo comprido solto, colete aberto de couro claro, corda de gancho enrolada no antebraço e pistola dourada pesada presa na cintura.
+**Papel:** Vigia sem crachá que cruza os ancoradouros de Shurima cobrando dívidas velhas com corda de arpéu, conversa fácil e uma arma de bronze que às vezes desfaz morte fresca.
+**Aparência:** Homem moreno baixo e largo de peito, barba fina em ponta, turbante de algodão cru, túnica terracota fechada até a gola, um mosquete curto de cano duplo em ébano e arpéu de ferro batido preso ao ombro.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Independente (Shurima)
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Sentinela da Luz em Shurima formado pela mentora falecida Shadya; lutou ao lado de Lucian, Senna e Gwen contra a Névoa Negra e persegue senhores da guerra locais, Viego e Thresh com a pistola da absolvição.
-**Voz:** Tagarela, charmoso e cheio de ironia leve, fala como se toda emboscada fosse um favor pessoal. Balança o gancho no dedo e pisca antes de saltar do telhado.
-**Fonte:** lol-ddragon/16.24.1/Akshan
-- "Calma, capitão — roubei a corda do teu mastro só porque o telhado daqui era mais alto."
-- "Me aponta quem matou teu contramestre hoje cedo que eu ainda devolvo ele pro convés."
+**Laços:** Atuou pelas rotas de areia de Shurima depois de perder quem lhe ensinou o ofício; remou junto de Lucian, Senna e Gwen contra as águas podres do leste e segue no rastro de Viego, Thresh e de qualquer chefão que cobre pedágio na marra.
+**Voz:** Falante e zombeteiro, trata emboscada no beiral como favor que faz por esporte. Balança o arpéu no polegar e mede a altura do mastro antes de negociar.
+**Fonte:** criação do jogo
+- "Sossegado, capitão: levei o cabo da tua bujarrona emprestado só porque o telhado do armazém era mais baixo do que eu pensava."
+- "Me mostra quem derrubou teu contramestre agora cedo que ainda dá tempo de trazer o homem de volta pro rancho."
 
 ## RUN-CAM-alistar — Alistar
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Minotauro liberto das arenas de Noxus que hoje defende prisioneiros e povos sem abrigo contra qualquer corrente ou senhor de guerra.
-**Aparência:** Corpo maciço de pele roxo-escura coberta de cicatrizes de ferro, chifres grossos lascados nas pontas e manoplas pesadas com elos partidos nos pulsos.
+**Papel:** Homem-touro que quebrou a corrente das arenas de Noxus e agora escolta fugitivos e cativos pelos portos, derrubando quem aparece com algema ou chicote.
+**Aparência:** Corpo atarracado de pelagem marrom-ferrugem empoeirada, focinho largo com argola aberta de cobre, chifres grossos curvos para a frente, avental de lona de estivador sobre ombros nus e antebraços enfaixados em corda seca.
 **Ilha:** Arena dos Desafiantes (Noxus)
-**Facção:** Minotauro livre
+**Facção:** Homem-touro livre
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Minotauro livre oriundo dos clãs da Grande Barreira; procura pela serva Ayelia, que abriu sua cela nas arenas de Noxus, protege cativos e refugiados e carrega ódio aberto contra o império noxiano, Draven e os senhores da Arena dos Desafiantes.
-**Voz:** Grave e calmo, usa poucas palavras firmes que soam como aviso antes de uma cabeçada. Bate os nós dos dedos no peito e firma os cascos no chão.
-**Fonte:** lol-ddragon/16.24.1/Alistar
-- "Quem abre jaula ganha meu ombro; quem traz corrente nova não sai andando deste cais."
-- "Tua briga com o império é problema teu, mas não encosta em ninguém que já tá amarrado."
+**Laços:** Fugiu da Arena dos Desafiantes (Noxus) graças a uma ajudante de pátio que ainda procura por toda costa; protege gente encurralada nos trapiches e alimenta briga declarada contra os donos de jaula de Noxus e contra Draven.
+**Voz:** Baixa e firme, solta poucas frases secas que parecem aviso de tempestade no casco. Arruma a corda no punho e finca os cascos na madeira.
+**Fonte:** criação do jogo
+- "Quem arromba porão trancado ganha meu ombro; quem desembarca corrente nova aqui não pega a maré de volta inteiro."
+- "A rixa de vocês com a capital não me interessa, só não bota a mão em quem já tá amarrado no poste."
 
 ## RUN-CAM-ambessa — Ambessa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Comandante noxiana experiente que negocia aço, alianças e sangue frio pelos portos para manter sua casa no topo das guerras.
-**Aparência:** Mulher alta e musculosa de tranças grisalhas presas para trás, cicatriz funda na bochecha, ombreiras de ferro escuro e duas lâminas curvas encaixadas nos antebraços.
+**Papel:** Comandante veterana de Noxus que vende escolta armada, aço temperado e conselho duro nos portos para segurar o peso político da própria casa.
+**Aparência:** Mulher compacta de ombros largos e pele negra retinta, cabeça raspada brilhando de sal, jaqueta cinza-chumbo de gola de lã grossa e uma maça curta de cabo emborrachado presa às costas.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Independente (Noxus)
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Matriarca guerreira da Casa Medarda em Noxus; mãe de Mel Medarda, com quem diverge sobre guerra e política em Piltover, lamenta a perda do filho Kino, confia na guarda de Rictus e trava duelo silencioso contra LeBlanc e a Rosa Negra.
-**Voz:** Seca, autoritária e medida, trata cada conversa como avaliação de quem merece sobreviver. Cruza os punhos armados e mede a postura do interlocutor dos pés à cabeça.
-**Fonte:** lol-ddragon/16.24.1/Ambessa
-- "Piedade não paga soldo nem segura muralha. Mostra o que teu bando aguenta perder hoje."
-- "Se quiser passagem livre pelo meu estreito, traz prova de força e deixa as desculpas na água."
+**Laços:** Manda na própria tropa saída de Noxus e discute rumos com a filha ligada ao comércio de Piltover; carrega o peso de parentes perdidos na travessia e mede forças em silêncio contra LeBlanc e a Rosa Negra no Bastião Imortal (Noxus).
+**Voz:** Áspera, pausada e direta, transforma conversa de taverna em teste de firmeza. Descansa o pulso perto da maça e analisa a postura de quem pede passagem.
+**Fonte:** criação do jogo
+- "Dó não compra biscoito nem fecha rombo no casco. Me diz o que tua tripulação aceita perder pra atravessar esse canal."
+- "Quer ancorar no meu lado da baía? Mostra serviço na prancha e deixa desculpa boiando fora do quebra-mar."
 
 ## RUN-CAM-amumu — Amumu
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Garoto amaldiçoado das tumbas de Shurima que vaga de cais em cais procurando uma única companhia que sobreviva ao próprio toque.
-**Aparência:** Figura miúda enrolada dos pés à cabeça em faixas de linho esverdeado rasgado, com dois olhos grandes brilhando úmidos entre as dobras.
+**Papel:** Menino tocado pela maldição do Túmulo dos Imperadores que perambula pelos cais de Shurima procurando um amigo que não seque ao chegar perto.
+**Aparência:** Garoto magro de pele escura queimada de sol, capuz de brim azul-pálido baixado sobre a testa, luvas grossas de couro curtido até os cotovelos e um sino miúdo de barro amarrado no pescoço.
 **Ilha:** Túmulo dos Imperadores
 **Facção:** Solitário de Shurima
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Criança amaldiçoada das tumbas soterradas de Shurima cuja presença seca a vida ao redor; ligado em canções antigas a reis esquecidos do deserto e a yordles errantes, afasta-se de viajantes e patrulhas da Ordem Solar para não condenar quem se aproxima.
-**Voz:** Baixinho e hesitante, pede desculpa antes mesmo de terminar a frase. Enrola a ponta solta de uma atadura nos dedos e dá um passo para trás quando alguém se aproxima.
-**Fonte:** lol-ddragon/16.24.1/Amumu
-- "Não precisa chegar perto, tá? A gente pode conversar cada um num lado do trapiche."
-- "Toda vez que acho alguém pra dividir o fogo, a areia esfria e eu acordo sozinho de novo."
+**Laços:** Saído das galerias fechadas do Túmulo dos Imperadores em Shurima, leva um azar seco que apaga o fogo e murcha quem fica muito tempo ao lado; canta cantigas velhas de doca para passar o tempo e foge de caravanas cheias.
+**Voz:** Tímida e rouca, pede licença antes de abrir a boca e avisa para não tocar na barra da capa. Balança o sino de barro bem devagar para sinalizar onde pisa.
+**Fonte:** criação do jogo
+- "Fica do outro lado do cabrestante, tá? Dá pra conversar gritando baixo mesmo com o vento de proa."
+- "Toda vez que me encosto numa fogueira de cais pra ouvir história, a brasa esfria e o povo some antes da manhã."
 
 ## RUN-CAM-anivia — Anivia
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Ave imortal de gelo que renasce em ciclos longos para proteger as montanhas e passagens marítimas de Freljord contra a ruína do frio cego.
-**Aparência:** Grande ave de envergadura larga, penas feitas de gelo cristalino azulado que nunca pingam e cauda longa que deixa geada fina por onde passa.
+**Papel:** Ave de gelo que renasce quando o inverno aperta em Freljord, avisando navegantes sobre bancos de gelo e guardando os estreitos contra ambição cega.
+**Aparência:** Albatroz colossal de penas brancas opacas manchadas de cinza-chumbo, bico comprido de marfim riscado e cristais finos de geada se formando apenas na dobra das asas.
 **Ilha:** Abismo dos Lamentos
-**Facção:** Semideusa de Freljord
+**Facção:** Ave guardiã de Freljord
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
-**Laços:** Semideusa Criofênix de Freljord, irmã de Ornn e de Volibear, com quem diverge sobre o futuro dos mortais; abençoa Ashe e a Tribo Avarosana e combate Lissandra, a Guarda Gélida e os Observadores selados sob o Abismo dos Lamentos.
-**Voz:** Serena e distante, fala no ritmo lento de quem lembra invernos antigos sem pressa humana. Abre as asas devagar, fazendo flocos finos rodopiarem no convés.
-**Fonte:** lol-ddragon/16.24.1/Anivia
-- "O gelo avisa antes de fechar o canal. Só encalha quem teima em navegar sem escutar o vento."
-- "Já vi três portos caírem nessa baía; se quiser durar até o degelo, divide a lenha com o vizinho."
+**Laços:** Presença antiga de Freljord, irmã de Ornn e de Volibear, com quem briga pelo preço que os povos do gelo pagam; apoia Ashe e a Tribo Avarosana e enfrenta Lissandra e a Guarda Gélida perto do Abismo dos Lamentos.
+**Voz:** Calma e espaçada, fala no compasso de geleira que racha lá longe sem pressa. Bate as asas uma vez só e deixa pó de neve fina nos cabos.
+**Fonte:** criação do jogo
+- "A geada canta no estai antes de fechar a passagem. Só fica preso quem teima em içar pano sem ouvir o norte."
+- "Já assisti três trapiches virarem estilhaço nessa baía; se querem ver o degelo, repartam a lenha do porão."
 
 ## RUN-CAM-annie — Annie
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Garota errante de fogo indomável que viaja sozinha pelas estradas costeiras acompanhada de um urso de pano que vira chama viva quando ela se assusta.
-**Aparência:** Menina pequena de cabelo ruivo-escuro preso com tiaras de orelhinha, vestido simples manchado de fuligem e um urso de pelúcia chamuscado no colo.
+**Papel:** Menina errante que carrega fogo solto nas mãos e atravessa povoados de costa com um boneco de estopa que inflama assim que ela leva susto.
+**Aparência:** Garota pequena de pele clara cheia de sardas, cabelo castanho crespo em dois tufos presos por barbante, capa amarela de lona remendada e um macaco-prego de pano costurado com botões de madrepérola.
 **Ilha:** Dregbourne
 **Facção:** Errante
 **Escola e sistema:** Arcanismo das Runas Globais (`mana`)
-**Laços:** Filha de Gregori, o Cinzento, e da bruxa Amoline na fronteira de Noxus; carrega a culpa pela morte da meia-irmã Daisy, tem no urso flamejante Tibbers sua única companhia constante e vive sob o interesse oculto da Rosa Negra.
-**Voz:** Infantil e direta, mistura curiosidade de criança com avisos bem sérios sobre não mexer no seu brinquedo. Aperta o urso contra o peito enquanto faíscas sobem da barra da saia.
-**Fonte:** lol-ddragon/16.24.1/Annie
-- "O Tibbers não gosta de gente que grita comigo. Se você falar baixo, ele continua dormindo."
-- "Tem maçã assada nesse barco? Eu acendo o fogão pra vocês, mas não garanto a panela."
+**Laços:** Cresceu perto de Dregbourne, nos limites de Noxus, fugindo de quem quer estudar seu fogo ou usar seu dom nas tramas das Runas Globais; a Rosa Negra vive farejando seu paradeiro, mas ela só confia no próprio boneco.
+**Voz:** Curiosa e franca, mistura pergunta boba de criança com aviso bem firme sobre o que queima. Aperta o macaco de estopa no braço enquanto a costura solta fumaça.
+**Fonte:** criação do jogo
+- "O Neco não gosta de marujo que berra na minha orelha. Fala normal que ele fica quieto no meu bolso."
+- "Tem batata assada nesse convés? Acendo a brasa da cozinha em um piscar, mas não prometo salvar a panela."
 
 ## RUN-CAM-aphelios — Aphelios
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Atirador silencioso da resistência Lunari que bebe veneno floral para ouvir a irmã Alune e receber armas de pedra lunar nas noites de caça.
-**Aparência:** Jovem pálido de cabelo preto caindo sobre um olho, marcas prateadas no rosto, cachecol escuro comprido e duas armas finas que brilham branco-azulado sob a lua.
+**Papel:** Atirador mudo da Resistência Lunari que engole chá amargo de flor de serra para escutar a irmã gêmea e receber armas de pedra alva na noite fechada.
+**Aparência:** Homem alto e magro de pele morena avermelhada, cabelo louro-cinza raspado curto, poncho grosso de feltro ocre e uma besta dobrável de osso e prata fosca encostada no quadril.
 **Ilha:** Santuários Lunari
 **Facção:** Resistência Lunari
 **Escola e sistema:** Ordem Lunari (`mana`)
-**Laços:** Assassino devoto da resistência Lunari em Monte Targon e irmão gêmeo de Alune, que lhe envia armas de pedra lunar do templo oculto de Marus Omegnum; aliado de Diana contra Leona e os inquisidores Solari.
-**Voz:** Não diz palavra alguma; só a respiração curta e o sussurro calmo de Alune ecoam perto da prata. Ergue o cano lunar em silêncio e inclina o queixo para indicar o rumo.
-**Fonte:** lol-ddragon/16.24.1/Aphelios
-- "(Alune sussurra no frio da prata) Meu irmão já fechou o flanco esquerdo. Passa agora ou fica no escuro."
-- "(Alune murmura baixo) O veneno queima a garganta dele, mas a mira não treme enquanto a lua estiver limpa."
+**Laços:** Vigia da Resistência Lunari em Monte Targon, ligado de longe à irmã gêmea Chaska, que repassa dardos e arcos dos Santuários Lunari; ajuda Diana quando precisa conter o cerco de Leona pela encosta.
+**Voz:** Não solta um som sequer; só o sopro curto no pano e o recado calmo de Chaska chegam perto da pedra alva. Aponta a ponta da besta para indicar a fenda.
+**Fonte:** criação do jogo
+- "(Chaska sussurra perto da prata fria) Meu irmão já trancou a saída de barlavento. Desce agora ou fica sem lua."
+- "(Chaska fala baixo no ouvido dele) A infusão corta o peito dele inteiro, mas a mão não treme enquanto a nuvem abrir."
 
 ## RUN-CAM-ashe — Ashe
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Líder da tribo Avarosana que tenta unir os clãs famintos de Freljord por alianças, rotas de pesca e paz difícil em vez de pilhagem.
-**Aparência:** Mulher alta de cabelo branco comprido sob capuz azul-escuro forrado de pele, manto grosso de lã e um arco talhado em gelo puro que não derrete.
+**Papel:** Chefe da Tribo Avarosana que prefere fechar rota de pesca, trigo e trégua difícil entre aldeias famintas de Freljord a viver de saque.
+**Aparência:** Mulher de meia-idade com marcas de vento nos cantos dos olhos, cabelo ruivo-escuro em trança grossa de lado, parka de couro de foca cinza-chumbo e um arco curto de osso de baleia com pinho encerado.
 **Ilha:** Terras Avarosanas
 **Facção:** Tribo Avarosana
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
-**Laços:** Mãe de Guerra da Tribo Avarosana em Freljord; casada por juramento com Tryndamere, apoiada por Braum e guiada pelos sinais de Anivia, enfrenta a antiga irmã de juramento Sejuani, da Garra do Inverno, e as tramas de Lissandra.
-**Voz:** Firme, diplomática e cansada de ver sangue no gelo, fala como quem calcula quantas bocas comem até a primavera. Apoia a flecha na corda sem puxar, dando chance de conversa.
-**Fonte:** lol-ddragon/16.24.1/Ashe
-- "Não quero teu navio afundado, quero trigo seco no celeiro antes da nevasca fechar o estreito."
-- "Se teu bando respeitar a trégua no cais, tem abrigo quente; se puxar ferro, o gelo responde."
+**Laços:** Guia a Tribo Avarosana nas Terras Avarosanas de Freljord; mantém casamento de pacto com Tryndamere, apoia-se na força de Braum e nos presságios de Anivia, batendo de frente com Sejuani da Garra do Inverno e com Lissandra.
+**Voz:** Objetiva e cansada de briga inútil, fala contando barris de peixe salgado para o inverno. Encaixa a flecha sem esticar a corda, abrindo espaço para acordo.
+**Fonte:** criação do jogo
+- "Não preciso da tua carga no fundo da baía; preciso de saco de cevada seco antes que o vento corte o canal."
+- "Respeita a bandeira branca no cais e ganha abrigo quente. Puxa ferro primeiro e eu fecho a água em cima do teu leme."
 
 ## RUN-CAM-aurelion-sol — Aurelion Sol
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SSS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Dragão antigo do firmamento acorrentado por uma coroa dourada astuta que o obriga a obedecer aos cumes de Targon enquanto planeja sua liberdade.
-**Aparência:** Dragão comprido e sinuoso de escamas azul-noite salpicadas de faíscas claras, coroa de ouro cravada na testa e pequenas brasas estelares orbitando suas garras.
+**Papel:** Dragão antigo dos céus preso por uma argola dourada astuta que o força a servir aos interesses do Cume dos Aspectos enquanto conta os dias para quebrar o lacre.
+**Aparência:** Serpente celeste curta e robusta de escamas cor de ardósia e cobre gasto, crista de latão batido pelo dorso e um anel pesado de ferro dourado cravado logo atrás das guelras.
 **Ilha:** Cume dos Aspectos
-**Facção:** Espírito do Firmamento
+**Facção:** Dragão do céu aberto
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Forjador de estrelas acorrentado por engano pelos Aspectos de Monte Targon; despreza Pantheon, Leona, Diana, Taric e a provocadora Zoe, enquanto observa de longe Bardo e as fendas do Vazio que roem Runeterra.
-**Voz:** Vaidosa, irônica e grandiloquente, trata reis, mares e frotas inteiras como brinquedos mal acabados. Gira uma centelha dourada entre os dedos e solta um suspiro teatral.
-**Fonte:** lol-ddragon/16.24.1/AurelionSol
-- "Que gracinha esse barquinho de madeira. Cuidado pra não riscar o verniz quando eu espirrar."
-- "Aproveita a luz enquanto a coroa ainda me segura a rédea. Depois, nem o horizonte sobra inteiro."
+**Laços:** Preso ao cabresto do Cume dos Aspectos em Monte Targon; guarda birra comprida contra Pantheon, Leona, Diana e Taric, enquanto troca silêncios distantes com Bardo quando passam pelas correntes de ar altas.
+**Voz:** Cheia de pose e ironia seca, trata coroa, frota e farol como bugiganga mal lixada. Solta uma faísca de cobre entre as garras e suspira como quem atura criança.
+**Fonte:** criação do jogo
+- "Que jangada graciosa vocês pregaram com prego torto. Tenta não chorar se a faísca do meu arroto torrar essa vela."
+- "Aproveita a calmaria enquanto essa argola aperta meu pescoço. No dia que ela ceder, nem o horizonte volta pro lugar."
 
 ## RUN-CAM-aurora — Aurora
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Estudiosa vastaya de Freljord que enxerga espíritos perdidos junto às casas e tenta guiá-los de volta sem que ninguém os machuque.
-**Aparência:** Jovem de orelhas compridas de coelho, cabelo ruivo claro sob chapéu pontudo largo, óculos redondos de latão e cajado fino com ponta curva.
+**Papel:** Estudiosa de Freljord que enxerga vultos de gente perdida perto das casas de madeira e tenta mandar cada um embora sem machucar quem vive ali.
+**Aparência:** Mulher alta e estreita de ombros, cabelos pretos lisos em rabo baixo, gorro de tricô verde-musgo sem aba, lupa de aro de chifre pendurada no peito e lanterna de óleo de foca numa vara torta.
 **Ilha:** Terras Avarosanas
 **Facção:** Independente (Freljord)
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Estudiosa vastaya da tribo Bryni em Freljord; dedica-se a acalmar o espírito atormentado Haestryr, cultiva uma amizade improvável com Ornn para trocar saberes antigos e evita os seguidores de Volibear e da Guarda Gélida.
-**Voz:** Curiosa, franca e um pouco distraída com detalhes que só ela percebe no canto do quarto. Empurra os óculos no nariz e olha para o espaço vazio atrás do seu ombro.
-**Fonte:** lol-ddragon/16.24.1/Aurora
-- "Com licença, tem um espírito de marujo sentado no teu barril de água e ele tá bem chateado."
-- "Se vocês pararem de bater martelo por cinco minutos, eu consigo anotar o caminho que ele tá tentando mostrar."
+**Laços:** Percorre as Terras Avarosanas em Freljord anotando cantigas e queixas de mortos inquietos; troca conversas raras e práticas com Ornn e passa longe das turmas de Volibear e da Guarda Gélida.
+**Voz:** Atenta, sincera e meio avoada porque conversa olhando para os cantos do teto. Ajusta a lupa no cordão e pede silêncio quando o vento muda no batente.
+**Fonte:** criação do jogo
+- "Desculpa cortar o papo, mas tem um grumete antigo sentado no teu barril de água e ele tá bem aborrecido."
+- "Se vocês largarem o malho por cinco minutos, consigo copiar o rumo que o sujeito tá tentando apontar na névoa."
 
 ## RUN-CAM-azir — Azir
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Imperador ressurgido de Shurima que ergue muralhas de areia dourada para reconstruir o antigo império e cobrar lealdade das cidades do deserto.
-**Aparência:** Figura alta de rosto de falcão dourado, manto carmesim sobre armadura polida de sol e um cajado comprido que levanta poeira brilhante no piso.
+**Papel:** Soberano ressuscitado de Shurima que levanta paredões de areia prensada para reerguer os velhos cais do deserto e cobrar imposto de passagem.
+**Aparência:** Figura alta em armadura de latão escurecido e couro de camelo, elmo fechado em forma de bico de corvo-da-duna com viseira estreita e cetro chato parecido com remo de cerâmica esmaltada.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Ordem Solar de Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Imperador Ascendido da Ordem Solar em Shurima; despertado pelo sangue de sua descendente Sivir e servido pelo fiel Nasus, tem em seu antigo amigo traidor Xerath o maior inimigo, além de enfrentar Renekton e guarnições noxianas no norte.
-**Voz:** Solene e cadenciada, fala sempre em tom de decreto mesmo numa doca comum. Bate o cajado uma vez na pedra e ergue o queixo esperando reverência.
-**Fonte:** lol-ddragon/16.24.1/Azir
-- "Shurima não pede permissão ao mar para voltar a existir; só anota quem chegou na hora certa."
-- "Ergue essa bandeira de comércio com respeito e meus guardas de areia abrem o canal até o oásis."
+**Laços:** Reergueu a Capital do Disco Solar (Shurima) sob a Ordem Solar de Shurima depois de voltar à vida pelo sangue de Sivir; apoia-se em Nasus e guerreia sem descanso contra Xerath e Renekton.
+**Voz:** Lenta e formal como decreto pregado em mastro, cobra respeito até na venda de água doce. Bate o cetro de cerâmica no piso de pedra antes de autorizar carga.
+**Fonte:** criação do jogo
+- "Shurima não pediu favor ao vento para voltar ao mapa; só anota qual bandeira baixou primeiro na entrada do canal."
+- "Sela o manifesto com honestidade e meus vigias de areia abrem a comporta limpa até o ancoradouro do oásis."
 
 ## RUN-CAM-bardo — Bardo
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SSS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Andarilho silencioso que recolhe relíquias perigosas fora do lugar pelo oceano antes que algum imprudente arruíne uma ilha inteira.
-**Aparência:** Corpo largo envolto em mantos claros gastos, máscara redonda com três furos luminosos, barba longa clara e uma corneta curva acompanhada por pequenos sinos flutuantes.
+**Papel:** Andarilho calado que recolhe bugigangas perigosas fora do lugar pelas ilhas antes que algum ganancioso afunde uma vila inteira por descuido.
+**Aparência:** Figura magra e curvada numa capa de feltro cinza costurada com restos de lona, viseira de madeira furada em zigue-zague sobre o rosto, cesto de vime nas costas e um apito comprido de osso.
 **Ilha:** Cume dos Aspectos
-**Facção:** Andarilho do Firmamento
+**Facção:** Andarilho celeste
 **Escola e sistema:** Arcanismo das Runas Globais (`mana`)
-**Laços:** Guardião silencioso seguido pelos pequenos Mipes; atravessa Ionia, Monte Targon e mares distantes para recolher artefatos fora do lugar, cruzando rastros com Soraka e Aurelion Sol sem jurar lealdade a reino algum.
-**Voz:** Comunica-se apenas por notas graves de sino e assovios mornos que fazem o ouvinte entender o recado sem palavra. Inclina a cabeça devagar e solta um acorde curto de três tons.
-**Fonte:** lol-ddragon/16.24.1/Bard
-- "(Três notas fundas de sino vibram no mastro; um espírito miúdo aponta o baú errado no porão.)"
-- "(Um assovio doce sobe do convés e as cordas se soltam sozinhas, indicando que é hora de largar o cais.)"
+**Laços:** Passa de Ionia a Monte Targon sem jurar fidelidade a porto algum, levando peças antigas para longe das mãos erradas; cruza trilha com Soraka e observa de longe Aurelion Sol no Cume dos Aspectos.
+**Voz:** Não abre a boca para palavra humana; solta apitos secos e notas de vidro que deixam claro o recado. Inclina o capuz de lado e aponta com dois dedos o embrulho que quer levar.
+**Fonte:** criação do jogo
+- "(Duas notas baixas do apito de osso sacodem o estai; o capuz se volta direto para o caixote trancado no canto.)"
+- "(Um silvo curto sobe pela amurada e o nó da escota se desfaz sozinho, avisando que a hora de partir venceu.)"
 
 ## RUN-CAM-belveth — Bel'Veth
 `mar: Portal do Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: SSS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Soberana nascida do mar devorado pelo Vazio que fala com calma cortês enquanto oferece a portos inteiros a chance de se render antes da maré lavanda.
-**Aparência:** Silhueta longa semelhante a uma arraia pálida e lilás com capa de tecido vivo, rosto falso imóvel no topo e asas membranosas que arrastam sem ruído.
+**Papel:** Soberana surgida do mar devorado pela fenda que conversa com boa educação enquanto dá às docas a escolha de abrir mão de tudo antes da maré roxa cobrir a praia.
+**Aparência:** Corpo comprido parecido com medusa achatada cor de ardósia e vinho velho, sem face humana, com fileira de olhos foscos de peixe fundo e tentáculos moles arrastando como cabos podres.
 **Ilha:** Mar de Lavanda de Bel'Veth
 **Facção:** Horda do Vazio
 **Escola e sistema:** Culto e Corrupção do Vazio (`energia_amaldicoada`)
-**Laços:** Imperatriz do Vazio nascida das ruínas devoradas da cidade de Belveth em Shurima; venerada por Malzahar, propôs uma trégua tensa a Kai'Sa contra os Observadores de Freljord e ameaça diretamente Lissandra, Kassadin, Jax e o império de Azir.
-**Voz:** Polida, suave e gelada, conversa sobre o fim das ilhas como quem fecha um balanço de armazém. Abre as asas devagar, espalhando cheiro doce e enjoativo de sal podre.
-**Fonte:** lol-ddragon/16.24.1/Belveth
-- "Não precisa correr pro leme. Tudo que o teu povo construiu vai continuar guardado dentro da minha maré."
-- "Lutar contra o abismo só atrasa a troca; me entrega o mapa dessa costa e eu poupo teus marinheiros hoje."
+**Laços:** Tomou conta do Mar de Lavanda de Bel'Veth depois que a fenda engoliu portos antigos de Shurima; ouvida por Malzahar, tentou trato torto com Kai'Sa e mantém na mira Azir, Kassadin, Lissandra e Freljord inteira.
+**Voz:** Macia, educada e fria, comenta naufrágio como quem confere folha de frete. Desenrola um tentáculo sem pressa, trazendo cheiro doce de alga estragada.
+**Fonte:** criação do jogo
+- "Não corre pro leme agora. Cada armazém e cada canção dessa costa vai caber bem guardadinho dentro da minha maré."
+- "Resistir só faz a água subir mais salgada; entrega a carta desse estreito e teu barco cruza o dia sem rasgo."
 
 ## RUN-CAM-blitzcrank — Blitzcrank
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: B · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Autômato a vapor criado para limpar lixo tóxico em Zaun que decidiu por conta própria resgatar trabalhadores e crianças nos becos baixos.
-**Aparência:** Armadura larga de bronze amarelo-escuro com caldeira fumegante nas costas, dois olhos acesos como faróis pequenos e punhos enormes ligados a cabos retráteis.
+**Papel:** Máquina a vapor feita para catar sobra tóxica nas valas de Zaun que resolveu por conta própria resgatar estivadores e garotos presos nos becos baixos.
+**Aparência:** Chassi baixo de ferro fundido verde-oliva descascado com quatro pernas articuladas, chaminé torta de zinco num ombro, visor único de vidro grosso e duas pinças de cais presas em molas pesadas.
 **Ilha:** Fendas Baixas de Zaun
-**Facção:** Guardião de rua
+**Facção:** Socorrista de doca
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Golem a vapor montado originalmente por Viktor em Zaun, mas dono da própria vontade; protege operários e crianças das Fendas Baixas contra vazamentos tóxicos e Barões da Química, sendo estimado no Calçadão do Sumidouro e respeitado por Ekko.
-**Voz:** Metálica, gentil e literal demais, solta bufos de vapor entre frases bem-intencionadas. Acena com a mão gigante de aço e faz um apito curto de panela quando acerta o passo.
-**Fonte:** lol-ddragon/16.24.1/Blitzcrank
-- "Sinal de fumaça ruim detectado no beco. Fica atrás do meu chassi que o gás não atravessa bronze."
-- "Puxei teu marinheiro da vala antes do carrinho passar. Ele só perdeu a bota esquerda."
+**Laços:** Montado originalmente por Viktor nas Fendas Baixas de Zaun, ganhou juízo próprio para proteger quem trabalha embaixo; é querido perto do Calçadão do Sumidouro e acerta sinais com o pessoal de Ekko.
+**Voz:** Fala metálica e prestativa, pega tudo ao pé da letra e solta jato de vapor quando pensa. Bate as duas pinças devagar em cumprimento.
+**Fonte:** criação do jogo
+- "Cheiro de fumaça azeda subindo pelo bueiro. Anda atrás da minha lata que esse gás não atravessa ferro grosso."
+- "Tirei teu vigia da vala antes da carroça passar. Ele tá inteiro, só ficou sem a bota do pé esquerdo."
 
 ## RUN-CAM-brand — Brand
 `mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Ex-aprendiz consumido por uma runa ardente que caminha de ilha em ilha deixando cinzas por onde passa em busca de mais fragmentos antigos.
-**Aparência:** Corpo humano calcinado de pele rachada como brasa viva, olhos amarelos secos e chamas azuis e laranjas lambendo os ombros sem apagar na garoa.
+**Papel:** Ex-aprendiz comido por fogo rúnico que salta de trapiche em trapiche deixando trilha de brasa apagada enquanto fareja outros cacos antigos.
+**Aparência:** Homem encurvado de pele cinzenta ressecada como casca de vulcão frio, sobrancelhas queimadas, barba curta de carvão, trapos molhados fumegando nos ombros e um aro de cobre derretido cravado no antebraço.
 **Ilha:** Santuários das Runas Globais
-**Facção:** Flagelo rúnico
+**Facção:** Flagelo das brasas
 **Escola e sistema:** Arcanismo das Runas Globais (`mana`)
-**Laços:** Antes conhecido como Kegan Rodhe em Freljord e ex-aprendiz de Ryze; corrompido pelo fogo de uma Runa Global, tornou-se o rival mais perigoso caçado por seu antigo mestre e uma ameaça temida em santuários de Ionia, Demacia e Shurima.
-**Voz:** Rouca e crepitante como lenha seca estalando no forno, ri sem humor quando alguém tenta apagar seu rastro com balde. Fecha o punho até a madeira do cais chiar.
-**Fonte:** lol-ddragon/16.24.1/Brand
-- "Água do mar só faz fumaça na minha pele. Se quiser salvar esse trapiche, tira os barris de pólvora da frente."
-- "Eu já fui gente de carne fria; agora só sobrou o que arde e a trilha de quem escondeu o resto da runa."
+**Laços:** Nasceu no gelo de Freljord e treinou sob Ryze até tocar uma das Runas Globais; virou a presa mais perigosa do antigo mestre e ameaça viva perto de Ionia, Demacia e Shurima.
+**Voz:** Seca e estalada como graveto verde na chapa quente, acha graça amarga quando tentam apagar seu rastro com balde. Encosta a palma na amurada até levantar cheiro de verniz torrado.
+**Fonte:** criação do jogo
+- "Jogar água do mar em mim só atrapalha a vista com vapor. Se quiser salvar esse porto, afasta os barris de pólvora."
+- "Já tive sangue frio como vocês; sobrou só o estopim e o caminho até quem enterrou o próximo caco."
 
 ## RUN-CAM-braum — Braum
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Protetor querido das vilas de Freljord que carrega uma porta de cofre indestrutível nas costas para barrar avalanches, feras e bandidos.
-**Aparência:** Homem gigantesco de peito largo descoberto apesar da neve, cabeça raspada, bigode grosso bem cuidado e uma porta imensa de pedra e ferro escuro apoiada no braço.
+**Papel:** Defensor bem-humorado das vilas de Freljord que leva um escudo imenso para segurar deslizamento de gelo, bicho faminto e bando saqueador.
+**Aparência:** Homem baixo e muito largo de ombros, cabelos castanhos grisalhos em tranças, barba fechada cheia, jaqueta abotoada de couro de morsa e escudo largo feito de casco de baleia com ripas de ferro.
 **Ilha:** Terras Avarosanas
 **Facção:** Tribo Avarosana
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Protetor da Tribo Avarosana em Freljord e aliado leal de Ashe e Tryndamere; carrega a porta de cofre forjada por Ornn, defende aldeias e poros da Garra do Inverno e da Guarda Gélida e lutou com Miss Fortune, Illaoi, Ahri, Yasuo e Pyke contra a Ruína.
-**Voz:** Calorosa, alta e cheia de risada fácil, sempre oferece comida quente antes de perguntar qual é a encrenca. Bate o punho na porta de ferro e ajeita o bigode sorrindo.
-**Fonte:** lol-ddragon/16.24.1/Braum
-- "O vento tá bravo hoje, amigo! Entra atrás da porta que o caldo de peixe ainda tá quente no caldeirão."
-- "Bater forte qualquer bruto bate; difícil é segurar a pancada pra quem é menor sair inteiro."
+**Laços:** Escudo da Tribo Avarosana em Freljord e companheiro de fé de Ashe e Tryndamere; respeita o trabalho de Ornn, segura a barra contra a Garra do Inverno e a Guarda Gélida e já remou com Miss Fortune, Illaoi, Ahri, Yasuo e Pyke.
+**Voz:** Alegre e grossa, oferece caneca quente antes mesmo de saber o tamanho do problema. Dá dois tapas no casco de baleia do escudo e ri com a garganta cheia.
+**Fonte:** criação do jogo
+- "Vento tá zangado hoje, meu amigo! Entra atrás desse escudo que o caldo de bacalhau ainda tá borbulhando no fogo."
+- "Dar murro pesado qualquer grandalhão sabe; bonito mesmo é segurar a pancada pra quem é miúdo voltar pro barco."
 
 ## RUN-CAM-briar — Briar
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Criatura de sangue fugida das celas da Rosa Negra que tenta aprender a viver solta nos portos sem deixar a própria fome assumir o controle.
-**Aparência:** Garota pálida de cabelo branco com mechas vermelhas, olhos claros arregalados, roupa escura rasgada e um pesado pelourinho de pedra e ferro preso nos ombros.
+**Papel:** Fugitiva criada nos porões da Rosa Negra que tenta conviver com marujos nos portos sem deixar a própria fome de sangue tomar as rédeas.
+**Aparência:** Jovem de pele parda bronzeada, cabelo preto curto e crespo bagunçado, macacão grosso de marinheiro sujo de piche e um par de algemas curtas de madeira e latão ligando os pulsos por corrente fina.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Rosa Negra (fugitiva)
 **Escola e sistema:** Mutação Quimtec e Simbiose do Vazio (`fator_mutante`)
-**Laços:** Experimento vivo de magia de sangue fugido das celas da Rosa Negra no Bastião Imortal; guarda rancor profundo de LeBlanc, Vladimir e seus carcereiros, fugindo das patrulhas da Legião Trifariana enquanto tenta fazer amigos nos portos sem perder o controle.
-**Voz:** Agitada, sincera e faminta, fala rápido sobre comida, amigos novos e o quanto odeia ficar trancada. Balança os braços presos no colar de ferro dando pulinhos curtos.
-**Fonte:** lol-ddragon/16.24.1/Briar
-- "Ei, você tem cheiro bom — calma, tô tentando fazer amizade, não janta! Me dá um pedaço de carne seca antes."
-- "Se a trava abrir sozinha, corre pro convés alto e só desce quando eu parar de rosnar, combinado?"
+**Laços:** Escapou das celas da Rosa Negra no Bastião Imortal (Noxus); carrega rancor aberto de LeBlanc e Vladimir e despista patrulhas de Noxus enquanto tenta fazer colega de doca sem morder ninguém.
+**Voz:** Apressada, honesta e esfomeada, pula de assunto em assunto falando de janta, barco e o quanto detesta ferrolho. Sacode as algemas de latão quando sente cheiro de peixe assado.
+**Fonte:** criação do jogo
+- "Ei, você tem um cheiro ótimo — calma, quero amizade, não almoço! Me arranja uma tira de carne seca antes."
+- "Se essa trava arrebentar sozinha, sobe logo pro mastro da gávea e só desce quando eu parar de rosnar, fechado?"
 
 ## RUN-CAM-caitlyn — Caitlyn
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Xerife metódica de Piltover que caça contrabandistas e planos de sabotagem pelas docas altas com rifle longo e caderno cheio de horários.
-**Aparência:** Mulher alta de uniforme azul-escuro impecável, cartola pequena inclinada, luvas de tiro e um fuzil comprido de latão e vidro azul apoiado no ombro.
+**Papel:** Xerife regrada de Piltover que fecha o cerco a contrabandistas e sabotadores pelas docas altas com caderno de horários e tiro limpo.
+**Aparência:** Mulher de altura mediana e ombros retos, pele parda, cabelo preto cacheado preso com grampo de latão, sobretudo cinza-chumbo de botão duplo, quepe baixo e carabina escura com mira simples de bronze.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Clãs de Piltover e Guardiões
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
-**Laços:** Xerife dos Guardiões de Piltover e herdeira da Casa Kiramman; parceira inseparável de Vi e aliada de Jayce no Conselho, persegue Jinx, a esquiva mandante Corina Veraza, Barões da Química de Zaun e interferências da Casa Medarda.
-**Voz:** Clara, educada e firme, faz perguntas curtas na ordem certa até o suspeito tropeçar na própria história. Limpa a lente do fuzil com um lenço e anota uma linha no bloco.
-**Fonte:** lol-ddragon/16.24.1/Caitlyn
-- "Teu manifesto de carga diz três caixas de chá, mas o cheiro no porão é de pólvora molhada. Explica devagar."
-- "Não atiro pra assustar gaivota. Deixa a arma no chão e a gente resolve isso no escritório do cais."
+**Laços:** Servidora dos Clãs de Piltover e Guardiões em Piltover e parceira de conselho de Jayce; passa a noite atrás de Jinx, de Corina Veraza e das cargas ilegais vindas de Zaun.
+**Voz:** Limpa, educada e firme, faz perguntas em fila até o mentiroso esbarrar no próprio relato. Confere a mira da carabina e risca um horário no caderno.
+**Fonte:** criação do jogo
+- "Tua guia declara três caixas de chá preto, mas o porão fede a pólvora úmida. Explica desde o último porto."
+- "Não gasto chumbo pra assustar gaivota. Pousa a pistola nas tábuas que a gente acerta a conta no galpão."
 
 ## RUN-CAM-camille — Camille
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: S · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Agente principal do Clã Ferros que mantém a ordem e os lucros de Piltover usando pernas de lâmina cirúrgica e zero paciência para improviso.
-**Aparência:** Mulher esguia de cabelos brancos cortados curtos, casaco azul-marinho bem talhado, coração mecânico brilhando azul no peito e duas lâminas longas no lugar das pernas.
+**Papel:** Executora calculada de uma casa rica de Piltover que apara desordem e concorrência usando próteses de metal afiado e zero tolerância para improviso.
+**Aparência:** Mulher idosa de rosto anguloso e pele morena clara, cabelo castanho-grisalho em coque preso com agulha de prata, casaco longo cor de vinho fechado no queixo, monóculo de cristal e braço mecânico que termina em tesoura pesada.
 **Ilha:** Academia e Bairros Altos de Piltover
-**Facção:** Clã Ferros
+**Facção:** Casa alta de Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Inteligência Principal do Clã Ferros em Piltover e irmã do patriarca Stevan Ferros; abdicou do amor pelo artífice Hakim Naderi em nome da casa e neutraliza Barões da Química, Renata Glasc, Jhin e qualquer rival que ameace o poder de Piltover.
-**Voz:** Cortante, refinada e sem pressa, corrige a postura e a escolha de palavras de quem ousa interrompê-la. Cruza uma perna de aço sobre a outra com um clique metálico seco.
-**Fonte:** lol-ddragon/16.24.1/Camille
-- "Desordem no porto custa mais caro que um corte preciso. Decide de que lado da linha teu navio atraca."
-- "Chá frio e acordo mal feito têm o mesmo defeito: ambos mostram falta de disciplina na cozinha."
+**Laços:** Mantém o equilíbrio financeiro dos altos de Piltover longe dos holofotes; corta acordos mal-intencionados de Renata Glasc, vigia rastros de Jhin e apaga rastro de intriga antes que manche o cais.
+**Voz:** Polida e cortante, corrige postura e vocabulário antes de recusar um pedido. Fecha a tesoura do braço com um estalo seco que cala o corredor.
+**Fonte:** criação do jogo
+- "Confusão no cais dá mais prejuízo que um corte bem medido. Escolhe logo de que lado da corda teu navio encosta."
+- "Chá ralo e acordo mal amarrado denunciam o mesmo defeito: desleixo de quem manda na cozinha."
 
 ## RUN-CAM-cassiopeia — Cassiopeia
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Nobre noxiana transformada em serpente após violar uma tumba de Shurima, hoje articulando intrigas e venenos nos bastidores da Rosa Negra.
-**Aparência:** Tronco humano elegante de joias douradas e toucado fino que se prolonga numa cauda longa de escamas verde-escuras deslizando sem ruído pelo piso.
+**Papel:** Nobre mudada em serpente depois de mexer numa tumba de Shurima, hoje cuidando de chantagens, venenos e acordos ocultos para a Rosa Negra.
+**Aparência:** Tronco fino de pele amarelada como marfim gasto, cabelo preto oleoso cortado na orelha, turbante liso de seda bordô e parte de baixo de cobra-marinha listrada em cinza e ocre.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Rosa Negra
 **Escola e sistema:** Hemomancia e Rosa Negra (`mana`)
-**Laços:** Nobre da Casa Du Couteau em Noxus, filha de Marcus e Soreana Du Couteau e irmã de Katarina; agente de LeBlanc na Rosa Negra, traiu Sivir na tumba antiga de Shurima onde ganhou forma de serpente e conspira nas sombras contra Swain.
-**Voz:** Aveludada, lenta e cheia de duplo sentido, oferece favores caros enquanto observa quem evita encarar seus olhos. Enrola a cauda num pilar e ergue um dedo pintado de ouro.
-**Fonte:** lol-ddragon/16.24.1/Cassiopeia
-- "Olha pra mim quando negocia, capitão — ou prefere descobrir depois o que virou pedra no teu porão?"
-- "Os segredos de Noxus rendem muito mais que ouro de saque, desde que você aguente o veneno da troca."
+**Laços:** Vem de linhagem nobre de Noxus e é irmã de Katarina; trabalha nos bastidores da Rosa Negra sob ordem de LeBlanc, traiu Sivir na escavação de Shurima que lhe tirou as pernas e conspira longe dos olhos de Swain.
+**Voz:** Arrastada e macia, esconde farpa em cada elogio e mede quem evita encará-la. Apoia os anéis de escama num poste de amarração e pisca devagar.
+**Fonte:** criação do jogo
+- "Me olha de frente quando fecha negócio, capitão — ou prefere conferir depois quem endureceu junto do leme?"
+- "Segredo de Noxus rende mais que baú de moeda raspada, desde que você suporte o amargo da troca."
 
 ## RUN-CAM-chogath — Cho'Gath
 `mar: O Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: SSS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Predador colossal do Vazio que cresce cada vez que devora navios, recifes ou monstros, ameaçando engolir rotas inteiras perto da fenda.
-**Aparência:** Fera encouraçada de carapaça vermelha e roxa cheia de espinhos, mandíbula enorme aberta em fileiras de dentes brancos e garras largas que rasgam pedra.
+**Papel:** Fera voraz da fenda que engrossa a casca a cada navio, recife ou cardume devorado, ameaçando trancar rotas inteiras no mar aberto.
+**Aparência:** Bicho enorme e baixo parecido com caranguejo-ferradura de carapaça preto-fosca e cinza-osso, boca circular por baixo do ventre com placas de marfim e antenas grossas farejando madeira molhada.
 **Ilha:** O Abismo do Vazio
 **Facção:** Horda do Vazio
 **Escola e sistema:** Culto e Corrupção do Vazio (`energia_amaldicoada`)
-**Laços:** Fera voraz saída das profundezas do Vazio sem bando nem pacto com mortais; caçada em alerta constante pela Vigília da Fenda de Icathia de Jax, Kassadin e Kai'Sa e temida por caravanas de Shurima e frotas do mar aberto.
-**Voz:** Gutural e voraz, pronuncia palavras inteiras como se mastigasse ossos enquanto calcula o peso de quem está na frente. Bate a mandíbula duas vezes fazendo o convés tremer.
-**Fonte:** lol-ddragon/16.24.1/Chogath
-- "Casco de carvalho, carne salgada e aço quente — tudo desce igual quando a fome abre a maré."
-- "Corre pro barco maior, pequenino. Assim o almoço chega inteiro sem eu precisar catar migalha."
+**Laços:** Sem dono nem pacto, vaga entre as águas corrompidas atrás de qualquer casco carregado; fica na mira da Vigília da Fenda de Icathia, de Kassadin e de Kai'Sa e apavora frotas que margeiam Shurima.
+**Voz:** Grave e mastigada, fala devagar como pedra moendo farinha e calcula peso de barco pelo som do casco. Raspa as placas da boca contra a borda da rocha.
+**Fonte:** criação do jogo
+- "Carvalho molhado, peixe de salmoura e âncora de ferro — desce tudo igual quando a maré da fome encosta."
+- "Vem num brigue maior na próxima, miúdo. Assim a janta rende mais sem eu catar farpa."
 
 ## RUN-CAM-corki — Corki
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Piloto yordle veterano que patrulha céus e portos de Piltover numa engenhoca voadora barulhenta, sempre pronto para despejar fumaça e fósforo.
-**Aparência:** Yordle baixinho de bigodão grisalho largo, óculos grossos de aviador na testa, capacete de couro e um helicóptero curto cheio de tubos de cobre e hélice dupla.
+**Papel:** Piloto baixinho e veterano de Bandópolis que ronda os céus e trapiches de Piltover numa geringonça voadora barulhenta carregada de fumaça e fósforo.
+**Aparência:** Anão peludo de pele acobreada e cavanhaque ruivo partido em garfo, boné de couro virado para trás, lenço listrado e um pequeno balão rígido a manivela com hélice lateral de lata e dois tubos de sinalizador.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Conselho dos Yordles de Bandópolis
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
-**Laços:** Veterano dos Batedores Relâmpago de Bandópolis estabelecido em Piltover; velho amigo de Heimerdinger e aliado de Tristana, Teemo e Rumble, vigia os céus das duas cidades contra contrabandistas de Zaun e ataques externos.
-**Voz:** Falastrão e cheio de gíria de oficina e voo, grita por cima do barulho do próprio motor mesmo parado. Dá dois tapas na lata do giroscópio para acertar a marcha lenta.
-**Fonte:** lol-ddragon/16.24.1/Corki
-- "Tira a roupa do varal, marujo! Vou pousar nesse trapiche nem que o vento vire contra a hélice."
-- "Se aquela fragata não baixar bandeira até eu contar três, vai tomar chuva de brasa na vela mestra."
+**Laços:** Veterano saído do Conselho dos Yordles de Bandópolis que fincou oficina em Piltover; grande amigo de Heimerdinger e parceiro de Tristana, Teemo e Rumble para barrar contrabando vindo de Zaun.
+**Voz:** Berra por cima do ronco do próprio motor até com o balão amarrado no poste, misturando termo de cais e de oficina. Bate duas vezes na lata para firmar a hélice.
+**Fonte:** criação do jogo
+- "Recolhe o pano do varal, grumete! Vou descer nesse cais nem que a rajada vire contra a minha hélice."
+- "Se aquela escuna não baixar bandeira até eu contar três, vai ganhar chuva de fósforo direto na vela mestra."
 
 ## RUN-CAM-darius — Darius
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
