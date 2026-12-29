@@ -375,6 +375,131 @@
       "nome": "Alcateia-de-Cume-Claro",
       "trocar": [],
       "antigo": "Matilha de Cães Estelares"
+    },
+    "RUN-BST-lancador-de-feiticos": {
+      "nome": "Borrifa-Fio",
+      "trocar": [],
+      "antigo": "Lançador de Feitiços"
+    },
+    "RUN-BST-yeti-acorrentado": {
+      "nome": "Bruto-de-Grilhão",
+      "trocar": [],
+      "antigo": "Yeti Acorrentado"
+    },
+    "RUN-BST-cao-dragao-obediente": {
+      "nome": "Mastim-de-Batalhão",
+      "trocar": [],
+      "antigo": "Cão-dragão Obediente"
+    },
+    "RUN-BST-aberracao-do-vazio": {
+      "nome": "Troca-Forma de Areal",
+      "trocar": [],
+      "antigo": "Aberração do Vazio"
+    },
+    "RUN-BST-biblioteca-viva": {
+      "nome": "Armário-de-Carreira",
+      "trocar": [],
+      "antigo": "Biblioteca Viva"
+    },
+    "RUN-BST-a-especialista-em-chas": {
+      "nome": "Ferve-Folha de Toco",
+      "trocar": [],
+      "antigo": "A Especialista em Chás"
+    },
+    "RUN-BST-criacao-de-sucata": {
+      "nome": "Chaleira-de-Pernas",
+      "trocar": [],
+      "antigo": "Criação de Sucata"
+    },
+    "RUN-BST-guia-do-reino": {
+      "nome": "Mostra-Atalho",
+      "trocar": [],
+      "antigo": "Guia do Reino"
+    },
+    "RUN-BST-tritao-travesso": {
+      "nome": "Corta-Amarra",
+      "trocar": [],
+      "antigo": "Tritão Travesso"
+    },
+    "RUN-BST-loba-leal": {
+      "nome": "Cinza-de-Cerca",
+      "trocar": [],
+      "antigo": "Loba Leal"
+    },
+    "RUN-BST-capricao-de-confianca": {
+      "nome": "Pastor-de-Topada",
+      "trocar": [],
+      "antigo": "Capricão de Confiança"
+    },
+    "RUN-BST-touro-de-petricita": {
+      "nome": "Chifre-de-Calcário",
+      "trocar": [],
+      "antigo": "Touro de Petricita"
+    },
+    "RUN-BST-poro-emburrado": {
+      "nome": "Cara-Fechada de Fogão",
+      "trocar": [],
+      "antigo": "Poro Emburrado"
+    },
+    "RUN-BST-serpe-serafica": {
+      "nome": "Clara-de-Pináculo",
+      "trocar": [],
+      "antigo": "Serpe Seráfica"
+    },
+    "RUN-BST-protetora-crepuscular": {
+      "nome": "Vigia-de-Cume-Frio",
+      "trocar": [],
+      "antigo": "Protetora Crepuscular"
+    },
+    "RUN-BST-pombo-carmesim": {
+      "nome": "Bico-de-Lacre",
+      "trocar": [],
+      "antigo": "Pombo Carmesim"
+    },
+    "RUN-BST-urdidora-sorrateira": {
+      "nome": "Trama-de-Teto",
+      "trocar": [],
+      "antigo": "Urdidora Sorrateira"
+    },
+    "RUN-BST-gatinho-ardiloso": {
+      "nome": "Bichano-de-Cadeado",
+      "trocar": [],
+      "antigo": "Gatinho Ardiloso"
+    },
+    "RUN-BST-horror-camuflado": {
+      "nome": "Funil-de-Queixada",
+      "trocar": [],
+      "antigo": "Horror Camuflado"
+    },
+    "RUN-BST-espectro-dos-ecos": {
+      "nome": "Eco-de-Atoleiro",
+      "trocar": [],
+      "antigo": "Espectro dos Ecos"
+    },
+    "RUN-BST-fada-das-laminas-esculpida": {
+      "nome": "Lasca-de-Esgrima",
+      "trocar": [],
+      "antigo": "Fada das Lâminas Esculpida"
+    },
+    "RUN-BST-filhote-gelido": {
+      "nome": "Branquinho-de-Berro",
+      "trocar": [],
+      "antigo": "Filhote Gélido"
+    },
+    "RUN-BST-asaluz-real": {
+      "nome": "Poeira-de-Salgueiro",
+      "trocar": [],
+      "antigo": "Asaluz Real"
+    },
+    "RUN-BST-cobra-fascinante": {
+      "nome": "Gola-de-Ouro",
+      "trocar": [],
+      "antigo": "Cobra Fascinante"
+    },
+    "RUN-BST-companheiro-sepulcral": {
+      "nome": "Ossada-de-Lápide",
+      "trocar": [],
+      "antigo": "Companheiro Sepulcral"
     }
   }
 }
