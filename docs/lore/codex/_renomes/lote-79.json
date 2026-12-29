@@ -300,6 +300,106 @@
     "RUN-HAB-chogath-grito-selvagem": {
       "nome": "Trombeta de Fome Rouca",
       "trocar": []
+    },
+    "RUN-HAB-chogath-espinhos-vorpais": {
+      "nome": "Cerca de Ponta Óssea",
+      "trocar": []
+    },
+    "RUN-HAB-chogath-banquete": {
+      "nome": "Engolida de Casco Cheio",
+      "trocar": []
+    },
+    "RUN-HAB-corki-municao-hextec": {
+      "nome": "Chumbo de Faísca Dupla",
+      "trocar": []
+    },
+    "RUN-HAB-corki-bomba-de-fosforo": {
+      "nome": "Fogueira de Lata Branca",
+      "trocar": []
+    },
+    "RUN-HAB-corki-valquiria": {
+      "nome": "Rasante de Esteira Quente",
+      "trocar": []
+    },
+    "RUN-HAB-corki-metralhadora": {
+      "nome": "Catraca de Bico Quente",
+      "trocar": []
+    },
+    "RUN-HAB-corki-barragem-de-misseis": {
+      "nome": "Roquete de Ponta Rubra",
+      "trocar": []
+    },
+    "RUN-HAB-darius-hemorragia": {
+      "nome": "Goteira de Ferro Quente",
+      "trocar": []
+    },
+    "RUN-HAB-darius-dizimar": {
+      "nome": "Roda de Fio Aberto",
+      "trocar": []
+    },
+    "RUN-HAB-darius-ataque-mutilador": {
+      "nome": "Talho de Jarrete Seco",
+      "trocar": []
+    },
+    "RUN-HAB-darius-apreender": {
+      "nome": "Garra de Quebra-Linha",
+      "trocar": []
+    },
+    "RUN-HAB-darius-guilhotina-de-noxus": {
+      "nome": "Cutelo de Queda Reta",
+      "trocar": []
+    },
+    "RUN-HAB-diana-espada-de-prata-lunar": {
+      "nome": "Terceiro Arco de Prata",
+      "trocar": []
+    },
+    "RUN-HAB-diana-golpe-crescente": {
+      "nome": "Foice de Brilho Torto",
+      "trocar": []
+    },
+    "RUN-HAB-diana-cascata-livida": {
+      "nome": "Rosário de Bolha Fria",
+      "trocar": []
+    },
+    "RUN-HAB-diana-zenite-lunar": {
+      "nome": "Estocada de Risco Branco",
+      "trocar": []
+    },
+    "RUN-HAB-diana-colapso-minguante": {
+      "nome": "Puxada da Maré Pálida",
+      "trocar": []
+    },
+    "RUN-HAB-dr-mundo-vai-para-onde-quer": {
+      "nome": "Bucha de Garrafa Roxa",
+      "trocar": []
+    },
+    "RUN-HAB-dr-mundo-serra-infectada": {
+      "nome": "Cutelo de Dente Sujo",
+      "trocar": []
+    },
+    "RUN-HAB-dr-mundo-choquinho-cardiaco": {
+      "nome": "Tranco de Peito Aceso",
+      "trocar": []
+    },
+    "RUN-HAB-dr-mundo-traumatismo": {
+      "nome": "Maletada de Arremesso",
+      "trocar": []
+    },
+    "RUN-HAB-dr-mundo-dosagem-maxima": {
+      "nome": "Golada de Soro Cheio",
+      "trocar": []
+    },
+    "RUN-HAB-draven-league-of-draven": {
+      "nome": "Bolsa da Arquibancada",
+      "trocar": []
+    },
+    "RUN-HAB-draven-revolucao-do-machado": {
+      "nome": "Bate e Volta de Machado",
+      "trocar": []
+    },
+    "RUN-HAB-draven-adrenalina": {
+      "nome": "Arranco de Palco Quente",
+      "trocar": []
     }
   }
 }
