@@ -3983,178 +3983,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-rumble-arpao-eletrico — Fisga de Fio Pelado (Rumble E)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 3 · rank: C · campeão: Rumble · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Tristy dispara dois arpões energizados em sequência que prendem o passo dos inimigos acertados e enfraquecem a resistência contra chamas e feitiços. Na faixa quente, cada cabo descarrega choque mais agudo e trava ainda mais.
-**Custo e limite:** Cada arpão morre no primeiro corpo sólido da linha, exigindo pontaria limpa em corredores cheios. Depende de manter munição guardada para emendar os dois tiros.
+**Efeito narrativo:** O braço da máquina dispara dois arpões energizados em sequência que prendem a corrida de quem leva e amolecem a resistência contra fogo e encantos. Na faixa quente da caldeira, o choque entra mais fundo e segura mais.
+**Custo e limite:** Cada ferro morre no primeiro corpo firme da reta, então corredor cheio pede pontaria limpa. Precisa guardar carga no tambor pra conseguir soltar os dois seguidos.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Rumble#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-rumble-o-equalizador — O Equalizador (Rumble R)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 5 · rank: B · campeão: Rumble · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A bateria dorsal dispara uma fileira comprida de foguetes na linha riscada por Rumble, cobrindo o solo de brasas ardentes. Quem atravessa ou insiste em ficar sobre a faixa pega fogo devagar e mal consegue correr.
-**Custo e limite:** Riscar o ângulo errado deixa a barragem paralela demais à briga e quase ninguém pisa no fogo. Não trava movimentos de salto nem bloqueia disparos que passam pelo alto.
+**Efeito narrativo:** O cesto nas costas solta uma carreira comprida de foguetes na risca apontada, enchendo o chão de brasa viva. Quem atravessa ou teima em parar ali dentro torra devagar e mal arrasta as botas.
+**Custo e limite:** Riscar torto larga a vala paralela à confusão e quase ninguém pisa no braseiro. Não segura salto pelo alto nem impede tiro vindo de fora da faixa.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Rumble#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ryze-maestria-arcana — Maestria Arcana (Ryze P)
 `sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 1 · rank: A · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** As runas tatuadas no corpo de Ryze ligam seu repertório ao tamanho da própria reserva arcana. Quanto mais vigor mágico o escriba acumula, mais fortes se tornam seus feitiços — e cada arte lançada engrossa ainda mais essa fonte.
-**Custo e limite:** Sem reservas fartas ou artefatos de fôlego, os feitiços perdem boa parte da mordida natural. Esvaziar o corpo rápido demais deixa Ryze quase indefeso até recompor as inscrições.
+**Efeito narrativo:** As marcas gravadas na pele atam o peso dos feitiços ao tamanho da reserva mágica do portador. Quanto maior o poço de fôlego arcano, mais forte bate cada encanto, e cada arte lançada engorda um pouco mais essa fonte.
+**Custo e limite:** Sem reserva farta ou bugiganga que aumente o fôlego, os disparos perdem boa parte da mordida. Gastar tudo num suspiro larga o letrado quase de mão vazia até encher de novo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ryze#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ryze-sobrecarregar — Sobrecarregar (Ryze Q)
 `sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: S · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ryze atira um projétil azulado em linha reta que salta em cadeia para alvos vizinhos já marcados com fluxo rúnico. Encadeando duas outras técnicas antes do disparo, consome as runas carregadas para disparar em corrida leve.
-**Custo e limite:** O disparo para no primeiro obstáculo vivo sem atravessar escudos de infantaria caso não haja marca acesa. Depende inteiramente do compasso preciso das outras duas runas para render.
+**Efeito narrativo:** Um projétil azulado voa em linha reta e salta em corrente pra vizinhos já carimbados por marca arcana. Emendando duas outras manobras antes de atirar, o disparo solta a carga acumulada e dá um fôlego rápido nos pés.
+**Custo e limite:** Sem marca acesa nos arredores, a faísca morre no primeiro peito ou escudo da frente. Rende bem só quando o compasso das outras duas manobras sai certinho.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ryze#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ryze-prisao-de-runa — Prisão de Runa (Ryze W)
 `sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: S · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um laço de inscrições arcanas aperta instantaneamente o adversário escolhido, travando o passo quase por completo. Se o alvo já estiver vibrando com fluxo, a gaiola aperta ainda mais forte e enraíza os pés no piso.
-**Custo e limite:** O alcance da prisão obriga o escriba a ficar perigosamente perto de guerreiros brutais e investidas diretas. Sem preparar o fluxo antes, o controle apenas desacelera sem parar ataques.
+**Efeito narrativo:** Um laço de letras acesas aperta o alvo na hora e pesa a caminhada quase até parar. Se o sujeito já estiver vibrando com marca prévia, a cerca fecha seca e prega as botas dele no piso.
+**Custo e limite:** O alcance curto obriga a chegar perto demais de brigões de machado e investida reta. Sem preparar a marca antes, só freia o passo sem travar os braços do rival.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ryze#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ryze-fluxo-de-feitico — Fluxo de Feitiço (Ryze E)
 `sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 3 · rank: S · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ryze arremessa uma esfera de instabilidade arcana que espalha marcas azuis para quem cerca o alvo atingido. Essa faísca prepara o terreno para prisões sólidas e rajadas elétricas saltando entre todo o bando.
-**Custo e limite:** O alcance curto expõe o mago a contra-ataques rápidos enquanto ele empilha marcas na frente inimiga. Contra alvos solitários longe de companheiros, a propagação não tem para onde pular.
+**Efeito narrativo:** Quem conjura joga uma bola instável de faísca que espalha marcas azuis pra todo mundo encostado no alvo. É o fósforo que acende o terreno pras travas sólidas e pros raios saltarem entre a tripulação inimiga.
+**Custo e limite:** O arremesso curto deixa o conjurador exposto a contra-ataque enquanto distribui os selos na vanguarda. Contra um sujeito solitário longe dos colegas, não tem pra onde pular.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ryze#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ryze-portal-de-reinos — Portal de Reinos (Ryze R)
 `sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 5 · rank: SS · campeão: Ryze · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ryze traça no piso um círculo rúnico brilhante que leva um breve compasso para fechar. Ao concluir o traçado, todos os aliados dentro do anel desaparecem num clarão azul e reaparecem juntos num ponto distante escolhido pelo escriba.
-**Custo e limite:** Enraizar, atordoar ou empurrar Ryze para fora da marca cancela a travessia inteira sem devolver a energia gasta. Inimigos também veem o destino acender e costumam preparar emboscada na chegada.
+**Efeito narrativo:** Um anel desenhado no assoalho acende por um instante até fechar. Quando termina o traço, todo aliado parado dentro do círculo some num clarão azul e brota junto num ponto bem distante escolhido por quem traçou.
+**Custo e limite:** Prender, atordoar ou empurrar quem abre o círculo cancela a travessia inteira sem devolver a energia gasta. Inimigo também enxerga o destino brilhar e costuma esperar de trabuco armado.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ryze#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-samira-impulso-audacioso — Impulso Audacioso (Samira P)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: C · campeão: Samira · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Alternar tiros de pistola com cortes de espada sobe a cadência de bravata da mercenária e acelera seus pés passo a passo até o auge do espetáculo. Quando aliados travam ou lançam um inimigo no ar, Samira avança em disparada para segurar a queda a bala.
-**Custo e limite:** Repetir a mesma forma de ataque trava o embalo e deixa a escalada empacada antes do pico. O salto oportuno contra alvos presos pode puxá-la direto para dentro da linha inimiga sem cobertura.
+**Efeito narrativo:** Alternar disparo de pistola e talho de sabre sobe o ritmo de ousadia e solta as pernas passo a passo até o auge da briga. Quando um parceiro trava ou ergue o rival do chão, quem atira salta na frente pra segurar a queda a bala.
+**Custo e limite:** Repetir o mesmo jeito de bater emperra a cadência e trava o embalo antes da hora. O avanço oportuno em alvo preso pode jogar a atiradora bem no meio da turma sem cobertura.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Samira#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-samira-talento-natural — Talento Natural (Samira Q)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: B · campeão: Samira · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** De longe, Samira puxa o gatilho num disparo ágil em linha reta; de perto, risca a espada num arco largo que corta tudo à frente. Disparada durante uma investida, a técnica solta pólvora e estilhaços pelo rastro da corrida.
-**Custo e limite:** O tiro para no primeiro escudo ou guarda que bloquear a bala, enquanto o corte exige ficar a poucos palmos do perigo. Errar o tempo da mistura com a investida quebra o ritmo da escalada.
+**Efeito narrativo:** De longe sai tiro seco em linha reta; de perto o sabre risca um arco largo que pega quem estiver colado. Usada no meio de uma investida, a manobra cospe pólvora e estilhaço pelo rastro da corrida.
+**Custo e limite:** A bala morre no primeiro escudo ou guarda na frente, enquanto o corte pede encostar a poucos palmos do perigo. Desencontrar o tempo com a investida quebra o ritmo inteiro.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Samira#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-samira-voragem-afiada — Voragem Afiada (Samira W)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: B · campeão: Samira · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Samira gira a espada duas vezes em alta rotação ao redor do corpo, cortando todos os oponentes próximos e varrendo do ar qualquer flecha, esfera ou disparo que encoste no círculo metálico. Serve tanto para se proteger quanto para acelerar o compasso.
-**Custo e limite:** Não detém golpes corpo a corpo, raios contínuos nem explosões vindas do piso. Uma vez usada cedo para subir a cadência, a mercenária fica indefesa contra arremessos pesados logo depois.
+**Efeito narrativo:** O sabre gira duas vezes em alta velocidade ao redor da cintura, picando quem cerca e limpando do ar qualquer flecha, pedra ou bala que encoste no círculo de aço. Serve pra se salvar e pra manter a ousadia subindo.
+**Custo e limite:** Não barra pancada corpo a corpo, feixe contínuo nem estouro vindo do chão. Gastando cedo só pra apressar o ritmo, fica sem defesa contra arremesso pesado logo na sequência.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Samira#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-samira-impeto-indomavel — Ímpeto Indomável (Samira E)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: B · campeão: Samira · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A mercenária avança em rasante através de um adversário escolhido, talhando todo corpo alinhado no caminho e acelerando o dedo no gatilho logo após pousar. Derrubar um rival reacende a arrancada imediatamente para encadear o próximo bote.
-**Custo e limite:** Não oferece retorno limpo se usada sobre alvos que recusam cair, prendendo Samira cercada sem saída. Qualquer prisão no meio do trajeto cancela a travessia e deixa a defesa exposta.
+**Efeito narrativo:** Quem ataca atravessa em rasante um rival escolhido, rasgando quem estiver na linha e soltando o dedo no gatilho mais rápido ao pousar. Derrubar um corpo reabre a arrancada na hora pra pular pro próximo.
+**Custo e limite:** Não entrega saída limpa se apostar em alguém duro demais de cair, deixando o atirador cercado. Qualquer trava no meio da passada corta o rasante e expõe a guarda.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Samira#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-samira-gatilho-infernal — Gatilho Infernal (Samira R)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: A · campeão: Samira · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Só acessível quando a ousadia de Samira atinge o pico máximo, a atiradora gira no próprio eixo disparando um redemoinho contínuo de chumbo contra todo inimigo dentro do alcance enquanto continua deslizando. Cada rajada também recupera parte do fôlego gasto.
-**Custo e limite:** Atordoamentos, empurrões ou silêncios cortam a tempestade de tiros na hora e derrubam todo o ritmo montado. Se a mercenária entrar no meio do grupo sem garantia, cai antes da última bala.
+**Efeito narrativo:** Só libera no pico máximo da ousadia: gira no próprio eixo despejando uma roda contínua de chumbo em todos ao alcance enquanto continua deslizando. Cada rajada também puxa parte do fôlego de volta.
+**Custo e limite:** Tontura, empurrão ou corte de voz param a tempestade de tiros na hora e zeram o embalo montado. Entrar no bolo sem certeza de derrubar é cair antes do último cartucho.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Samira#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-sejuani-furia-do-norte — Urro de Inverno (Sejuani P)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: B · campeão: Sejuani · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Longe de pancadas por um momento breve, uma couraça de gelo verdadeiro recobre Sejuani e seu javali Bristle, amortecendo o primeiro choque e impedindo lentidão. Além disso, o golpe seguinte dela estilhaça quem estiver congelado com força brutal.
-**Custo e limite:** Qualquer arranhão contínuo de longe impede a armadura glacial de fechar novamente. Depois de quebrada num instante, a mãe de guerra depende apenas do couro grosso até sair de alcance.
+**Efeito narrativo:** Ficando um momento sem levar pancada, uma crosta dura de geada cobre quem cavalga e o bicho de montaria, segurando o primeiro tranco e evitando lentidão. O golpe seguinte ainda estilhaça quem estiver congelado com peso extra.
+**Custo e limite:** Qualquer peteleco contínuo de longe impede a crosta de fechar de novo. Quebrada logo de cara, sobra só o couro grosso até achar respiro longe do barulho.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Sejuani#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-sejuani-ataque-do-artico — Ataque do Ártico (Sejuani Q)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: A · campeão: Sejuani · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sejuani guia Bristle numa carga pesada que rompe fileiras, atropela barreiras finas e arremessa ao alto o primeiro adversário acertado. O impacto seca a corrida inimiga e entrega a vítima pronta para a maça glacial.
-**Custo e limite:** Um único defensor forte parado na frente basta para barrar o javali inteiro antes do atirador atrás dele. Avançar sem apoio deixa a cavaleira isolada quando o embalo termina.
+**Efeito narrativo:** A montaria arranca em carga pesada que rompe fileira, varre cerca fina e joga pro alto o primeiro corpo na reta. O choque seca a fuga do alvo e entrega ele pronto pra maça descer.
+**Custo e limite:** Um defensor parrudo na frente segura o tranco inteiro e salva quem atira atrás. Mergulhar sem parceiro perto deixa a cavaleira sozinha quando o embalo morre.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Sejuani#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-sejuani-ira-do-inverno — Ira do Inverno (Sejuani W)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: A · campeão: Sejuani · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Montada, Sejuani gira o mangual duas vezes: primeiro num arco largo que afasta quem cerca os flancos, depois num açoite reto que pesa os passos dos atingidos. Cada pancada carrega geada no corpo do inimigo preparando o congelamento.
-**Custo e limite:** A segunda chicotada denuncia a linha estreita com antecedência e pode ser esquivada com passo lateral. Usar enquanto anda sem travar o alvo antes reduz muito a precisão.
+**Efeito narrativo:** De cima da sela, o mangual roda em dois tempos: primeiro num arco largo que afasta quem aperta dos lados, depois num estalo reto que pesa os passos na linha. Cada toque gruda geada preparando o congelamento.
+**Custo e limite:** A segunda chicotada entrega a linha bem antes de estalar e é fácil de escapar pro lado. Manejar em movimento sem acertar o ângulo derruba a precisão lá embaixo.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Sejuani#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-sejuani-congelamento-permanente — Congelamento Permanente (Sejuani E)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: A · campeão: Sejuani · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Golpes corpo a corpo de Sejuani e de companheiros próximos empilham camadas de geada sobre o rival. Ao encher a carga, um estalo súbito envolve o alvo em gelo sólido e o paralisa no lugar, pronto para ser partido pela maça.
-**Custo e limite:** Exige combate colado com ajuda física; sem aliados batendo junto, a geada sobe bem mais devagar. Depois de congelado e estilhaçado, o mesmo inimigo resiste por um intervalo antes de acumular de novo.
+**Efeito narrativo:** Porradas de perto dadas por quem monta e pelos parceiros vão empilhando geada no rival. Quando fecha a conta, um estalo prende o sujeito num bloco duro de gelo, prontinho pra ser partido pela maça.
+**Custo e limite:** Pede briga colada com mais gente batendo junto; sozinho, o gelo sobe devagar que dói. Depois de quebrado, o mesmo alvo resiste um tempo antes de pegar geada outra vez.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Sejuani#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-sejuani-prisao-glacial — Prisão Glacial (Sejuani R)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: S · campeão: Sejuani · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sejuani arremessa uma boleadeira gigante de gelo verdadeiro numa trajetória comprida. No primeiro adversário atingido, a esfera trinca e paralisa o sujeito; arremessos longos ainda abrem uma tempestade de estilhaços que trava quem está ao redor.
-**Custo e limite:** Qualquer combatente resistente pode pular na frente do disparo para salvar o companheiro mais frágil atrás. Errar a mira desperdiça a principal arma de abertura da tribo no meio do nevoeiro.
+**Efeito narrativo:** A cavaleira gira e solta uma boleadeira gigante de gelo duro numa reta comprida. No primeiro corpo acertado, a bola trinca e trava o sujeito; jogada de longe, abre uma nevasca que freia todo mundo em volta.
+**Custo e limite:** Qualquer companheiro parrudo pula na frente do tiro pra salvar quem é mais frágil atrás. Errar a pontaria desperdiça a melhor abertura de briga no meio da cerração.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Sejuani#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-senna-absolvicao — Absolvição (Senna P)
 `sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 1 · rank: C · campeão: Senna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O canhão relicário de Senna dispara pesado e lento, arrancando fios de névoa das quedas e das duplas de tiros acertadas no mesmo alvo. Cada espectro recolhido alarga o alcance da arma, endurece o coice e afia a pontaria.
-**Custo e limite:** Entre um disparo e outro, a cadência baixa prende o corpo num passo travado que pede bom posicionamento. Por não ganhar vigor extra enquanto o canhão evolui, Senna cai depressa se alcançada.
+**Efeito narrativo:** O canhão comprido atira devagar e pesado, arrancando fios de bruma dos corpos tombados e das duplas de tiros acertadas no mesmo alvo. Cada fio recolhido estica o alcance da arma, engrossa o coice e melhora o acerto.
+**Custo e limite:** Entre um disparo e outro, o recuo lento prende o passo e cobra bom olho pra posição. Sem ganhar fôlego extra junto com o canhão, quem dispara cai rápido se alguém encostar.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Senna#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-senna-escuridao-perfurante — Fio de Suga-Fôlego (Senna Q)
 `sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 2 · rank: B · campeão: Senna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Senna descarrega um feixe fino de luz e névoa através de qualquer aliado, rival ou obstáculo escolhido à frente. Quem veste o mesmo estandarte fecha feridas com o brilho; os adversários alinhados sofrem o corte e têm a passada travada.
-**Custo e limite:** O tiro precisa de um apoio físico ou criatura para alinhar o eixo e não dispara no vazio absoluto. Se a equipe se espalhar demais, o feixe atinge menos alvos do que poderia.
+**Efeito narrativo:** O cano dispara uma régua fina de luz e neblina através de qualquer aliado, rival ou toco de apoio à frente. Quem veste o mesmo pano fecha cortes no brilho; os rivais na reta apanham e ficam com a bota pesada.
+**Custo e limite:** Precisa de algum alvo ou apoio físico pra alinhar o disparo, sem sair pro vazio aberto. Com o grupo espalhado pelo convés, o feixe acerta bem menos gente do que deveria.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Senna#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-senna-abraco-final — Abraço Final (Senna W)
 `sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 2 · rank: B · campeão: Senna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A sentinela lança uma esfera densa de névoa escura que gruda no primeiro corpo ou criatura acertada. Pouco depois, a maldição explode em anel amplo e enraíza no piso tanto a vítima quanto quem ficou colado ao lado dela.
-**Custo e limite:** O atraso antes da explosão permite que inimigos alertas se afastem dos colegas marcados. O projétil também esbarra em alvos menores antes de chegar ao combatente de trás.
+**Efeito narrativo:** Uma bola densa de bruma escura gruda no primeiro corpo ou bicho acertado. Pouco depois, o nó estoura num anel largo e crava os pés no piso tanto da vítima quanto de quem bobeou colado do lado.
+**Custo e limite:** A pausa antes do estouro dá margem pra quem está alerta se afastar do colega marcado. O tiro também engancha em alvo pequeno na frente antes de alcançar quem fica lá atrás.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Senna#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-senna-maldicao-da-nevoa-negra — Maldição da Névoa Negra (Senna E)
 `sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 3 · rank: B · campeão: Senna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Senna desfaz a própria forma numa nuvem errante de bruma que apressa os passos dela e oculta companheiros dentro da cortina. Quem sai da névoa aparece de longe apenas como aparição vaga sem rosto nem identidade clara.
-**Custo e limite:** A nuvem denuncia onde o grupo se esconde, atraindo explosões às cegas para o meio da mancha. Aproximar demais ou desferir um golpe quebra o disfarce na hora.
+**Efeito narrativo:** O corpo se espalha numa nuvem de nevoeiro espesso que apressa a passada e cobre os parceiros lá dentro. Quem sai da bruma parece de longe só uma sombra sem rosto nem bandeira definida.
+**Custo e limite:** A mancha gigante entrega onde o grupo anda enfiado e puxa bomba às cegas pro miolo. Chegar perto demais ou dar um golpe desfaz o disfarce na mesma hora.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Senna#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-senna-sombra-da-alvorada — Geada de Madrugada (Senna R)
 `sistema: arsenal_vigilante · escola: Patrulha-da-Lanterna-Branca e Caçadores de Feras · estágio: 5 · rank: A · campeão: Senna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Senna ergue o canhão para o horizonte e dispara um raio duplo colossal que atravessa o campo inteiro. A faixa larga de luz blinda todo aliado tocado com escudo firme, enquanto o núcleo estreito fere fundo os rivais no centro da linha.
-**Custo e limite:** O tempo de carga entrega a direção do disparo bem antes da luz cruzar o terreno, permitindo que adversários saiam do miolo. Acertar fora da faixa central rende só proteção sem castigar ninguém.
+**Efeito narrativo:** O canhão aponta pro horizonte e solta um feixe colossal que corta o campo de ponta a ponta. A borda larga protege todo aliado tocado com escudo firme, enquanto o risco estreito do meio corta fundo os rivais.
+**Custo e limite:** A demora carregando entrega a direção bem antes da luz atravessar, dando tempo de sair do eixo central. Pegar só a lateral rende proteção sem machucar quem fugiu do miolo.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Senna#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-seraphine-presenca-de-palco — Presença de Palco (Seraphine P)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: E · campeão: Seraphine · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A cada duas técnicas entoadas, a próxima canção de Seraphine ecoa duas vezes em sequência sem esforço extra. Além disso, cantar perto de aliados acumula notas flutuantes que esticam o alcance do próximo disparo acústico da plataforma.
-**Custo e limite:** Sozinha, a cantora perde as notas extras dos companheiros e fica bem menos ameaçadora no ataque. Errar a ordem do eco desperdiça o dobro de força no momento errado.
+**Efeito narrativo:** A cada duas manobras entoadas, a próxima cantoria ecoa duas vezes sem esforço dobrado. Cantar perto de parceiros também junta notas soltas ao redor que esticam o alcance do próximo disparo sonoro.
+**Custo e limite:** Longe do bando, a cantora perde as notas dos outros e bate bem mais fraco. Errar a ordem do eco gasta a dobradinha na hora errada.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Seraphine#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-seraphine-nota-aguda — Agulha de Vidro e Som (Seraphine Q)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: D · campeão: Seraphine · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Seraphine projeta um timbre cristalino no ponto marcado que se abre em anel sonoro ao tocar o chão. A vibração corta mais fundo em inimigos já castigados e ajuda a varrer filas inteiras rapidamente.
-**Custo e limite:** O círculo abre com atraso perceptível, deixando rivais velozes escaparem antes do estouro completo. Contra lutadores ainda ilesos, a nota funciona apenas como desgaste contínuo.
+**Efeito narrativo:** Quem canta joga um agudo fino no ponto escolhido que abre em roda de som ao bater no chão. A vibração arde mais em gente já machucada e quebra o galho pra limpar filas de capangas.
+**Custo e limite:** O círculo cresce devagarinho e deixa rival ligeiro escapar antes da batida inteira. Em alvo ainda inteiro e descansado, faz mais cócega que estrago.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Seraphine#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-seraphine-som-envolvente — Som Envolvente (Seraphine W)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: D · campeão: Seraphine · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma melodia quente envolve Seraphine e os aliados ao redor, erguendo escudos translúcidos e embalando a corrida do grupo. Se a cantora já estiver protegida por escudo ao entoar o coro, a canção também cura feridas da equipe logo depois.
-**Custo e limite:** Sem proteção prévia ou eco pronto, a música apenas acelera e blinda sem fechar machucados. Exige manter os companheiros juntos perto do palco para não desperdiçar o refrão.
+**Efeito narrativo:** Uma cantiga animada abraça quem entoa e os aliados próximos, subindo escudos leves e apressando a marcha do grupo. Se a cantora já estiver blindada ao começar o refrão, o som também fecha ralados da turma logo depois.
+**Custo e limite:** Sem proteção antes ou eco no jeito, a música só corre e apara tranco sem curar nada. Exige manter o pessoal unido por perto pra não cantar pro vento.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Seraphine#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-seraphine-ritmo-contagiante — Ritmo Contagiante (Seraphine E)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: D · campeão: Seraphine · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`

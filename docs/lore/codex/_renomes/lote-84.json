@@ -125,6 +125,131 @@
       "nome": "Tapa-Furo de Lata",
       "trocar": [],
       "antigo": "Escudo de Sucata (Rumble W)"
+    },
+    "RUN-HAB-rumble-arpao-eletrico": {
+      "nome": "Farpa de Cobre Vivo",
+      "trocar": [],
+      "antigo": "Fisga de Fio Pelado (Rumble E)"
+    },
+    "RUN-HAB-rumble-o-equalizador": {
+      "nome": "Vala de Foguete Raso",
+      "trocar": [],
+      "antigo": "O Equalizador (Rumble R)"
+    },
+    "RUN-HAB-ryze-maestria-arcana": {
+      "nome": "Tatuagem de Poço Cheio",
+      "trocar": [],
+      "antigo": "Maestria Arcana (Ryze P)"
+    },
+    "RUN-HAB-ryze-sobrecarregar": {
+      "nome": "Agulha de Salto Azul",
+      "trocar": [],
+      "antigo": "Sobrecarregar (Ryze Q)"
+    },
+    "RUN-HAB-ryze-prisao-de-runa": {
+      "nome": "Cerca de Letra Quente",
+      "trocar": [],
+      "antigo": "Prisão de Runa (Ryze W)"
+    },
+    "RUN-HAB-ryze-fluxo-de-feitico": {
+      "nome": "Conta de Marca Espalhada",
+      "trocar": [],
+      "antigo": "Fluxo de Feitiço (Ryze E)"
+    },
+    "RUN-HAB-ryze-portal-de-reinos": {
+      "nome": "Anel de Salto Coletivo",
+      "trocar": [],
+      "antigo": "Portal de Reinos (Ryze R)"
+    },
+    "RUN-HAB-samira-impulso-audacioso": {
+      "nome": "Cadência de Galo Atrevido",
+      "trocar": [],
+      "antigo": "Impulso Audacioso (Samira P)"
+    },
+    "RUN-HAB-samira-talento-natural": {
+      "nome": "Bala Curta ou Sabre",
+      "trocar": [],
+      "antigo": "Talento Natural (Samira Q)"
+    },
+    "RUN-HAB-samira-voragem-afiada": {
+      "nome": "Hélice de Aparar Chumbo",
+      "trocar": [],
+      "antigo": "Voragem Afiada (Samira W)"
+    },
+    "RUN-HAB-samira-impeto-indomavel": {
+      "nome": "Risca de Passar Direto",
+      "trocar": [],
+      "antigo": "Ímpeto Indomável (Samira E)"
+    },
+    "RUN-HAB-samira-gatilho-infernal": {
+      "nome": "Ciranda de Chumbo Quente",
+      "trocar": [],
+      "antigo": "Gatilho Infernal (Samira R)"
+    },
+    "RUN-HAB-sejuani-furia-do-norte": {
+      "nome": "Crosta de Geada Bruta",
+      "trocar": [],
+      "antigo": "Urro de Inverno (Sejuani P)"
+    },
+    "RUN-HAB-sejuani-ataque-do-artico": {
+      "nome": "Aríete de Casco Gelado",
+      "trocar": [],
+      "antigo": "Ataque do Ártico (Sejuani Q)"
+    },
+    "RUN-HAB-sejuani-ira-do-inverno": {
+      "nome": "Dupla de Mangual Frio",
+      "trocar": [],
+      "antigo": "Ira do Inverno (Sejuani W)"
+    },
+    "RUN-HAB-sejuani-congelamento-permanente": {
+      "nome": "Carimbo de Gelo Fechado",
+      "trocar": [],
+      "antigo": "Congelamento Permanente (Sejuani E)"
+    },
+    "RUN-HAB-sejuani-prisao-glacial": {
+      "nome": "Tranca de Nevasca Longa",
+      "trocar": [],
+      "antigo": "Prisão Glacial (Sejuani R)"
+    },
+    "RUN-HAB-senna-absolvicao": {
+      "nome": "Colheita de Fumaça Fria",
+      "trocar": [],
+      "antigo": "Absolvição (Senna P)"
+    },
+    "RUN-HAB-senna-escuridao-perfurante": {
+      "nome": "Régua de Luz e Bruma",
+      "trocar": [],
+      "antigo": "Fio de Suga-Fôlego (Senna Q)"
+    },
+    "RUN-HAB-senna-abraco-final": {
+      "nome": "Nó de Bruma Atrasada",
+      "trocar": [],
+      "antigo": "Abraço Final (Senna W)"
+    },
+    "RUN-HAB-senna-maldicao-da-nevoa-negra": {
+      "nome": "Cortina de Nevoeiro Denso",
+      "trocar": [],
+      "antigo": "Maldição da Névoa Negra (Senna E)"
+    },
+    "RUN-HAB-senna-sombra-da-alvorada": {
+      "nome": "Risco de Horizonte Claro",
+      "trocar": [],
+      "antigo": "Geada de Madrugada (Senna R)"
+    },
+    "RUN-HAB-seraphine-presenca-de-palco": {
+      "nome": "Dobra de Coro Pequeno",
+      "trocar": [],
+      "antigo": "Presença de Palco (Seraphine P)"
+    },
+    "RUN-HAB-seraphine-nota-aguda": {
+      "nome": "Estalo de Corda Fina",
+      "trocar": [],
+      "antigo": "Agulha de Vidro e Som (Seraphine Q)"
+    },
+    "RUN-HAB-seraphine-som-envolvente": {
+      "nome": "Cantiga de Passo Solto",
+      "trocar": [],
+      "antigo": "Som Envolvente (Seraphine W)"
     }
   }
 }
