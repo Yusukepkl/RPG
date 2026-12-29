@@ -1,0 +1,105 @@
+{
+  "lote": 46,
+  "nomes": {
+    "JT-1238": {
+      "nome": "Ginga de Piche",
+      "trocar": []
+    },
+    "JT-1239": {
+      "nome": "Voo da Arraia",
+      "trocar": []
+    },
+    "JT-1240": {
+      "nome": "Bica de Calcanhar",
+      "trocar": []
+    },
+    "JT-1241": {
+      "nome": "Queda da Gávea",
+      "trocar": []
+    },
+    "JT-1242": {
+      "nome": "Parafuso de Maré Alta",
+      "trocar": []
+    },
+    "JT-1243": {
+      "nome": "Rasteira de Salmoura",
+      "trocar": []
+    },
+    "JT-1244": {
+      "nome": "Marreta de Antebraço",
+      "trocar": []
+    },
+    "JT-1245": {
+      "nome": "Aríete de Quebra-Casco",
+      "trocar": []
+    },
+    "JT-1246": {
+      "nome": "Pilão da Ancoragem",
+      "trocar": []
+    },
+    "JT-1247": {
+      "nome": "Tesoura de Escota",
+      "trocar": []
+    },
+    "JT-1248": {
+      "nome": "Troca de Prumo",
+      "trocar": []
+    },
+    "JT-1249": {
+      "nome": "Cotovelo de Porão",
+      "trocar": []
+    },
+    "JT-1250": {
+      "nome": "Tranco de Ventre",
+      "trocar": []
+    },
+    "JT-1251": {
+      "nome": "Arranco de Bote",
+      "trocar": []
+    },
+    "JT-1252": {
+      "nome": "Bote de Prancha",
+      "trocar": []
+    },
+    "JT-1253": {
+      "nome": "Rompe-Mastro",
+      "trocar": []
+    },
+    "JT-1254": {
+      "nome": "Tapa de Escápula",
+      "trocar": []
+    },
+    "JT-1255": {
+      "nome": "Engodo de Ombro",
+      "trocar": []
+    },
+    "JT-1256": {
+      "nome": "Pinça de Pescoço",
+      "trocar": []
+    },
+    "JT-1257": {
+      "nome": "Ricochete de Amurada",
+      "trocar": []
+    },
+    "JT-1258": {
+      "nome": "Racha-Escudo",
+      "trocar": []
+    },
+    "JT-1259": {
+      "nome": "Chicote de Calcanhar",
+      "trocar": []
+    },
+    "JT-1260": {
+      "nome": "Giro de Roda",
+      "trocar": []
+    },
+    "JT-1261": {
+      "nome": "Pivô de Tormenta",
+      "trocar": []
+    },
+    "JT-1262": {
+      "nome": "Dobra do Fantasma",
+      "trocar": []
+    }
+  }
+}
