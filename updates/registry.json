@@ -10,12 +10,12 @@
       "size": 63267
     },
     "public/js/01-state-and-world-catalogs.js": {
-      "sha256": "2a9bfeade7026bd4ef9bfc79cc326d0f2a8d89f76ef0adb13a3023dc2483c48c",
-      "size": 168026
+      "sha256": "fc28e9bec841820a4a7dde39fe80b245303bcb933f95cefcdf5bd99d5e4123db",
+      "size": 168504
     },
     "public/js/02-rules-and-power-catalogs.js": {
-      "sha256": "db12f70de3234b24d16a9caf63fd1703a763948bfcddd228c34200f7e858886b",
-      "size": 392824
+      "sha256": "b315d83b8856a2f57aea57107885279fd4af9b2fe499ff9d3cfa53a9caeaea9f",
+      "size": 394774
     },
     "public/js/03-rules-authority.js": {
       "sha256": "fc67fc192adf7340c1e036e84471780e0b504e520349a95ad0fbc1138dc0508c",
@@ -34,8 +34,8 @@
       "size": 86592
     },
     "public/js/07-narrative-engine.js": {
-      "sha256": "a704a87da6686e97421fdd3ddcd7d86f6b15f3d0f6e4209272fd49547ee4e859",
-      "size": 198126
+      "sha256": "58a1989bdb90970b4b9f2779937d3fdd5e1efbefadf0df2acbc3132fc8c89264",
+      "size": 200115
     },
     "public/js/08-ui-renderers.js": {
       "sha256": "5b6e96ab8469e05e1f39bec843ed3d1dc1aa30ace344a90bd36b219e27c0f49a",
@@ -50,12 +50,12 @@
       "size": 7386
     },
     "public/js/11-expansion-engines-v6.js": {
-      "sha256": "4a5315ae42fcdad722a1908c82242a2aec54aae26d61f0aad35ac7b51457f7e3",
-      "size": 585137
+      "sha256": "59c19580a7c0370bc935e8771af81c27ee6620eb5483b0c89cb5d0f8bb7f1a20",
+      "size": 591956
     },
     "public/js/12-core-infra-v5.js": {
-      "sha256": "fe512edb7ad9682b20bab3361d12653d692cbaf581877ecf687024c5345ba529",
-      "size": 213752
+      "sha256": "1722b3a59d7b530c704d6b79528fded3a6bb0b6526ff3985ce76b6036d7f7361",
+      "size": 213909
     },
     "public/js/13-unified-ui-and-aliases.js": {
       "sha256": "61ca8d32c5711181a36f4bdb4b76262a99b5914ab4f981da3972cda0d2a05adf",

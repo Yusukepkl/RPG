@@ -1988,10 +1988,12 @@ function isIslandRevealed(code) {
 
 // 2. Lesões temporárias (contadas em dias do relógio único)
 // Regras ajustáveis: dias por gravidade e penalidade por parte do corpo.
-// Lesão comum dura poucos dias (teto INJURY_RULES.maxDays); só severity 'permanente'
+// Lesão comum dura poucos dias (teto INJURY_RULES.maxDays); a de quem caiu numa luta
+// tem teto próprio (maxDaysByCause) e vira moderada na reta final. Só severity 'permanente'
 // não vence. Quem consulta a penalidade (combate, poderes) usa getInjuryPenalty.
 const INJURY_RULES = Object.freeze({
   maxDays: 5,
+  maxDaysByCause: Object.freeze({ COMBAT_DEFEAT: 10 }),
   daysBySeverity: Object.freeze({ leve: 1, moderada: 2, grave: 4 }),
   // Quanto a parte machucada tira do atributo ligado a ela (0.3 = -30%).
   penaltyBySeverity: Object.freeze({ leve: 0.1, moderada: 0.3, grave: 0.5, permanente: 0.15 }),
@@ -2023,7 +2025,10 @@ function normalizeInjuryEntry(inj) {
     // Saves antigos contavam em cenas; cada cena já avança 1 dia.
     inj.daysRemaining = typeof inj.scenesRemaining === 'number' ? inj.scenesRemaining : INJURY_RULES.daysBySeverity[inj.severity];
   }
-  inj.daysRemaining = Math.max(0, Math.min(INJURY_RULES.maxDays, Math.round(inj.daysRemaining)));
+  const longCap = INJURY_RULES.maxDaysByCause[inj.cause];
+  inj.daysRemaining = Math.max(0, Math.min(longCap || INJURY_RULES.maxDays, Math.round(inj.daysRemaining)));
+  // Ferida longa que já está fechando dói menos: a reta final conta como moderada.
+  if (longCap && inj.severity === 'grave' && inj.daysRemaining <= INJURY_RULES.maxDays) inj.severity = 'moderada';
   delete inj.scenesRemaining;
   return inj;
 }
@@ -2034,7 +2039,7 @@ function normalizeInjuryEntry(inj) {
  * @param {string} target quem se machucou ('Capitão', nome do tripulante ou id do NPC)
  * @param {string} label descrição curta ('Braço direito distendido')
  * @param {number|{days?: number, part?: string, severity?: string, cause?: string}} [opts]
- *   dias (número, forma antiga) ou opções; dias acima de INJURY_RULES.maxDays são cortados
+ *   dias (número, forma antiga) ou opções; dias acima do teto (INJURY_RULES.maxDays, ou maxDaysByCause) são cortados
  * @param {'leve'|'moderada'|'grave'|'permanente'} [severity]
  * @returns {object} a lesão registrada
  */
@@ -2092,6 +2097,7 @@ function tickInjuriesByDays(days) {
     if (inj.permanent) return true;
     inj.daysRemaining = Math.max(0, inj.daysRemaining - step);
     if (inj.daysRemaining === 0) { healed.push(inj); return false; }
+    normalizeInjuryEntry(inj);
     return true;
   });
   healed.forEach(h => addLedger('CURA', `${h.target} recuperou-se de "${h.label}".`));
