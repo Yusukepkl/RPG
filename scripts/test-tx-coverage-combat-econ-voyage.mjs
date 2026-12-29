@@ -58,6 +58,9 @@ vm.createContext(sb);
 
 const files = [
   'public/js/00-codex-dados.js',
+  'public/js/codex/mundo.js',
+  'public/js/codex/jutsus.js',
+  'public/js/codex/lore.js',
   'public/js/01-state-and-world-catalogs.js',
   'public/js/02-rules-and-power-catalogs.js',
   'public/js/03-rules-authority.js',
@@ -101,8 +104,8 @@ const ACTIONS = [
   ['economia: passo diário', () => W.UVP_ECON_ENGINE.stepDay(2)],
   ['economia: seguro ORG-001', () => W.UVP_ECON_ENGINE.buyInsuranceOrg001()],
   ['economia: inspeção naval', () => W.UVP_ECON_ENGINE.runNavalInspection('LOC-001', ['rum'])],
-  ['economia: abastecimento de água', () => W.UVP_SYSTEMIC_ENGINES.executeTradeAction('water')],
-  ['economia: abastecimento de víveres', () => W.UVP_SYSTEMIC_ENGINES.executeTradeAction('supplies')],
+  ['economia: abastecimento de água', () => W.UVP_ECON_ENGINE.buyProvisions(['water'], false)],
+  ['economia: abastecimento de víveres', () => W.UVP_ECON_ENGINE.buyProvisions(['supplies'], false)],
   ['economia: reparo naval pago', () => W.UVP_SYSTEMIC_ENGINES.executeNavalAction('repair')],
   ['viagem: partida', () => W.UVP_VOYAGE_ENGINE.startVoyage(null, 'LOC-012', false)],
   ['viagem: dias no mar até chegar', () => { for (let i = 0; i < 8; i++) W.UVP_VOYAGE_ENGINE.advanceVoyageDay(); }],

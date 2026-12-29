@@ -2,13 +2,13 @@ import { GoogleGenAI } from '@google/genai';
 import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
-import { DrawError, drawWithAntigravity, findAntigravity, type DrawErrorCode } from './antigravityImages';
+import { DrawError, drawWithAntigravity, findAntigravity, type DrawErrorCode } from './antigravityImages.js';
 import {
   FRAMING, buildIllustrationPrompt, dayKey, geminiParams, imageIdentity, sniffImage, validateIllustrationRequest, type IllustrationRequest,
-} from './illustrationRecipe';
-import { isGeminiConfigured } from './narrativeService';
+} from './illustrationRecipe.js';
+import { isGeminiConfigured } from './narrativeService.js';
 
-export * from './illustrationRecipe';
+export * from './illustrationRecipe.js';
 
 /**
  * Desenha a imagem de qualquer coisa do jogo a partir da ficha visual que ele manda, pelo Antigravity deste

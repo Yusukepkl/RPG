@@ -4,12 +4,12 @@
  * & Correção Definitiva da Aba "Local"
  *
  * Valida em VM Node e em Chromium real (http://localhost:3000):
- *  1. Rumores e NPCs 'Geral' (Sasuke, Gojo, Yami, Wolverine, Vespera, Kairo) NUNCA aparecem como fisicamente presentes na ilha.
+ *  1. Rumores e NPCs 'Geral' (Jiro Kagawa, Muneo Iwashita, Gerson Betume, Bento Arruda, Vespera, Kairo) NUNCA aparecem como fisicamente presentes na ilha.
  *  2. NPC morto, NPC em viagem (travelDaysLeft > 0 / status 'em viagem') e NPC de outra ilha NUNCA aparecem na ilha atual.
  *  3. Modo 'sea' ou viagem ativa retorna 0 moradores de ilha, listando apenas tripulação a bordo, prisioneiros e encontros navais.
  *  4. Presenças explícitas/procedurais da ilha aparecem separadas entre sub-local atual e outros pontos da ilha, e são limpas em ACTOR_DIED / ISLAND_DESTROYED.
  *  5. UVP_NARRATIVE_ENGINE.buildLiveNarrativeContext() concorda 100% com UVP_LOCATION_PRESENCE_ENGINE.
- *  6. [Chromium Real] Aba Local renderiza sem Sasuke/Gojo/Yami/Wolverine na área física, separa rumores e atualiza ao mudar ilha ou entrar em mar aberto.
+ *  6. [Chromium Real] Aba Local renderiza sem Jiro Kagawa/Muneo Iwashita/Gerson Betume/Bento Arruda na área física, separa rumores e atualiza ao mudar ilha ou entrar em mar aberto.
  */
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -22,6 +22,9 @@ import { findChrome } from './lib/chrome-path.mjs';
 const ROOT = process.cwd();
 const MODULES = [
   'public/js/00-codex-dados.js',
+  'public/js/codex/mundo.js',
+  'public/js/codex/jutsus.js',
+  'public/js/codex/lore.js',
   'public/js/01-state-and-world-catalogs.js',
   'public/js/02-rules-and-power-catalogs.js',
   'public/js/03-rules-authority.js',
@@ -123,11 +126,11 @@ async function test(name, fn) {
 // =========================================================================
 // TESTES VM NODE (Lógica pura & contratos entre motores)
 // =========================================================================
-await test('B1-01: Rumores e NPCs "Geral" (Sasuke/Gojo/Yami/Wolverine/Vespera/Kairo) NUNCA aparecem como fisicamente presentes', () => {
+await test('B1-01: Rumores e NPCs "Geral" (Jiro Kagawa/Muneo Iwashita/Gerson Betume/Bento Arruda/Vespera/Kairo) NUNCA aparecem como fisicamente presentes', () => {
   const ctx = createBootedVm();
   const snap = vm.runInContext(`window.UVP_LOCATION_PRESENCE_ENGINE.getPresenceSnapshot()`, ctx);
   const physNames = snap.presentOnIsland.map(p => p.name).join(' | ');
-  assert.equal(/Sasuke|Gojo|Yami|Wolverine|Vespera|Kairo/i.test(physNames), false, 'Figuras rumor/Geral não podem estar fisicamente presentes: ' + physNames);
+  assert.equal(/Jiro Kagawa|Muneo Iwashita|Gerson Betume|Bento Arruda|Vespera|Kairo/i.test(physNames), false, 'Figuras rumor/Geral não podem estar fisicamente presentes: ' + physNames);
   assert.ok(snap.seaRumors.length >= 6, 'Os 6 rumores iniciais devem estar separados em seaRumors');
   const audit = vm.runInContext(`window.UVP_LOCATION_PRESENCE_ENGINE.auditPresenceConsistency()`, ctx);
   assert.equal(audit.ok, true, 'Auditoria de presença deve retornar ok=true');
@@ -296,7 +299,7 @@ class CdpClient {
   close() { try { this.ws.close(); } catch (e) { /* ignore */ } }
 }
 
-await test('B1-05: [Chromium Real] Aba Local separa fisicamente presentes de rumores (0 Sasuke/Gojo/Yami em presentes) e reage ao modo mar aberto', async () => {
+await test('B1-05: [Chromium Real] Aba Local separa fisicamente presentes de rumores (0 Jiro Kagawa/Muneo Iwashita/Gerson Betume em presentes) e reage ao modo mar aberto', async () => {
   const chrome = findChrome();
   assert.ok(chrome, 'Chromium precisa estar disponível');
   const port = 9245 + Math.floor(Math.random() * 100);
@@ -323,6 +326,8 @@ await test('B1-05: [Chromium Real] Aba Local separa fisicamente presentes de rum
     await cdp.send('Runtime.enable');
     await cdp.send('Page.navigate', { url: 'http://localhost:3000/game.html' });
     await new Promise(r => setTimeout(r, 1200));
+    // O códex pesado só baixa quando a tela pede: aqui ele chega antes, para as abas abrirem na mesma hora.
+    await cdp.eval("UVP_PACOTES.pedir('jutsus', 'lore')");
 
     const domCheck = await cdp.eval(`(() => {
       localStorage.clear();
@@ -334,8 +339,8 @@ await test('B1-05: [Chromium Real] Aba Local separa fisicamente presentes de rum
       const otherText = panel.querySelector('[data-presence-section="island-other"]')?.textContent || '';
       const rumorsText = panel.querySelector('[data-presence-section="sea-rumors"]')?.textContent || '';
       const physicalText = subText + ' ' + otherText;
-      const rumorsLeakedToPhysical = /Sasuke|Gojo|Yami|Wolverine|Vespera|Kairo/i.test(physicalText);
-      const rumorsPresentInRumorSection = /Sasuke/i.test(rumorsText) && /Gojo/i.test(rumorsText);
+      const rumorsLeakedToPhysical = /Jiro Kagawa|Muneo Iwashita|Gerson Betume|Bento Arruda|Vespera|Kairo/i.test(physicalText);
+      const rumorsPresentInRumorSection = /Jiro Kagawa/i.test(rumorsText) && /Muneo Iwashita/i.test(rumorsText);
 
       // Troca para modo mar aberto e re-renderiza aba Local
       window.UVP_ENGINES_V6.ensureState().voyage.active = { toLocId: 'EB-003', toName: 'Outra ilha', daysRemaining: 2 };
@@ -361,7 +366,7 @@ await test('B1-05: [Chromium Real] Aba Local separa fisicamente presentes de rum
       };
     })()`);
 
-    assert.equal(domCheck.rumorsLeakedToPhysical, false, 'Nenhum rumor (Sasuke/Gojo/Yami/Wolverine) aparece na lista de pessoas fisicamente presentes');
+    assert.equal(domCheck.rumorsLeakedToPhysical, false, 'Nenhum rumor (Jiro Kagawa/Muneo Iwashita/Gerson Betume/Bento Arruda) aparece na lista de pessoas fisicamente presentes');
     assert.equal(domCheck.rumorsPresentInRumorSection, true, 'Rumores aparecem claramente separados na seção de rumores distantes');
     assert.equal(domCheck.hasSubplaceAtSea, false, 'Em mar aberto não mostra moradores de sub-local de ilha');
     assert.equal(domCheck.hasSeaSection, true, 'Em mar aberto exibe seção de encontros navais');

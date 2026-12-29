@@ -1308,13 +1308,40 @@ function speakActiveSceneOrOpening() {
   return false;
 }
 
+/** Voz do narrador, para a janela Opções. */
+function narratorVoicePanelHtml() {
+  const narrVoice = getNarratorVoice();
+  return `
+    <div class="space-y-1.5 text-xs">
+      <h3 class="text-sm font-semibold text-amber-200">Voz de quem conta a história</h3>
+      <div class="flex flex-wrap items-center gap-2">
+        <select id="cfg-narrator-select" aria-label="Voz do narrador" class="flex-1 min-w-[180px] px-2.5 py-2 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
+          ${PTBR_NARRATOR_PRESETS.map(p => `<option value="${p.id}" ${narrVoice.id === p.id ? 'selected' : ''}>${esc(p.label)}</option>`).join('')}
+        </select>
+        <button type="button" id="btn-test-narrator" class="px-3 py-2 rounded bg-amber-500/20 border border-amber-400/50 text-amber-200 font-semibold whitespace-nowrap">Ouvir</button>
+      </div>
+    </div>`;
+}
+
+/**
+ * @param {HTMLElement} root onde narratorVoicePanelHtml foi desenhado
+ * @param {() => void} redraw
+ */
+function wireNarratorVoicePanel(root, redraw) {
+  root.querySelector('#cfg-narrator-select').addEventListener('change', e => {
+    const res = setNarratorVoice(e.target.value);
+    showToast(res.msg, res.ok ? 'ok' : 'err');
+    redraw();
+  });
+  root.querySelector('#btn-test-narrator').addEventListener('click', () => speakPtBr('O primeiro dia no cais.', getNarratorVoice(), 'seria'));
+}
+
 function renderVoiceAndRulesSection() {
   const usedCount = Object.keys(state.voiceAssignments || {}).length;
   const freeCount = VOICE_LIBRARY_PTBR.length - usedCount;
   const maleCount = VOICE_LIBRARY_PTBR.filter(v => v.gender === 'M').length;
   const femaleCount = VOICE_LIBRARY_PTBR.filter(v => v.gender === 'F').length;
   const flagshipCount = VOICE_LIBRARY_PTBR.filter(v => v.flagship).length;
-  const narrVoice = getNarratorVoice();
 
   const charCandidates = [
     'Capitão',
@@ -1356,17 +1383,7 @@ function renderVoiceAndRulesSection() {
         </div>
       </div>
 
-      <div class="grid md:grid-cols-2 gap-3 text-xs">
-        <div class="p-3 rounded-lg bg-slate-950/90 border border-slate-800 space-y-2">
-          <div class="font-bold text-amber-200">Voz de quem conta a história</div>
-          <div class="text-[11px] text-slate-400">Ativo: <strong class="text-slate-100">${esc(narrVoice.name)}</strong> · ${esc(narrVoice.style)}</div>
-          <div class="flex flex-wrap items-center gap-2">
-            <select id="cfg-narrator-select" aria-label="Voz do narrador" class="flex-1 min-w-[180px] px-2.5 py-1.5 rounded bg-slate-900 border border-slate-700 text-xs text-slate-100">
-              ${PTBR_NARRATOR_PRESETS.map(p => `<option value="${p.id}" ${narrVoice.id === p.id ? 'selected' : ''}>${esc(p.label)}</option>`).join('')}
-            </select>
-            <button id="btn-test-narrator" class="px-3 py-1.5 rounded bg-amber-500/20 border border-amber-400/50 text-amber-200 font-semibold whitespace-nowrap">Ouvir título</button>
-          </div>
-        </div>
+      <div class="text-xs">
         <div class="gm-only p-3 rounded-lg bg-slate-950/90 border border-slate-800 space-y-2">
           <div class="font-bold text-amber-200">Prioridade da Tripulação</div>
           <div class="text-[11px] text-slate-400">Capitão prioriza <strong>Jhon</strong> · Tripulante chave prioriza <strong>Hiro</strong> · Demais personagens são pareados pela ficha.</div>
@@ -1536,17 +1553,6 @@ function wireVoiceAndRulesEvents(el) {
     if (idx === -1) state.archivedVoiceIds.push(vid); else state.archivedVoiceIds.splice(idx, 1);
     saveState(); renderBanco();
   }));
-  const narrSel = el.querySelector('#cfg-narrator-select');
-  if (narrSel) narrSel.addEventListener('change', e => {
-    const res = setNarratorVoice(e.target.value);
-    showToast(res.msg, res.ok ? 'ok' : 'err');
-    renderBanco();
-  });
-  const btnNarr = el.querySelector('#btn-test-narrator');
-  if (btnNarr) btnNarr.addEventListener('click', () => {
-    const nv = getNarratorVoice();
-    speakPtBr('O primeiro dia no cais.', nv, 'seria');
-  });
   const btnJhon = el.querySelector('#btn-test-jhon');
   if (btnJhon) btnJhon.addEventListener('click', () => {
     const v = VOICE_LIBRARY_PTBR.find(x => x.id === 'jhon-capitao');

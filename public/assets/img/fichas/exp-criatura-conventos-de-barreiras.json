@@ -1,98 +1,98 @@
 [
   {
-    "id": "mosca-cabeca-das-docas",
+    "id": "CON-BST-mosca-cabeca-amaldicoada",
     "nome": "Mosca-Cabeça das Docas",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/conventos-de-barreiras.md",
     "aparencia": "Pequena criatura voadora escura com asas finas e rosto disforme junto a uma caneca pequena para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico sob iluminação natural clara, destacando postura firme, textura de pele ou escamas e proporção real diante do objeto próximo, sem gente em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/mosca-cabeca-das-docas.webp"
   },
   {
-    "id": "lobo-de-sombra-dos-portoes",
+    "id": "CON-BST-lobo-divino-sombra",
     "nome": "Lobo de Sombra dos Portões",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/conventos-de-barreiras.md",
     "aparencia": "Lobo alto negro de patas esguias e testa marcada junto a um poste baixo para escala. Silhueta de corpo inteiro clara em seu habitat típico com luz natural do horário local, revelando cores reais do corpo, marcas de uso selvagem e contraste evidente de tamanho, sem texto.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/lobo-de-sombra-dos-portoes.webp"
   },
   {
-    "id": "sapo-de-tinta-com-lingua-longa",
+    "id": "CON-BST-nuvem-sapo-tinta",
     "nome": "Sapo de Tinta com Língua Longa",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/conventos-de-barreiras.md",
     "aparencia": "Sapo grande escuro com manchas claras de tinta sobre pedra úmida ao lado de um balde para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico sob iluminação natural clara, destacando postura firme, textura de pele ou escamas e proporção real diante do objeto próximo, sem gente em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/sapo-de-tinta-com-lingua-longa.webp"
   },
   {
-    "id": "elefante-de-agua-sombria",
+    "id": "CON-BST-elefante-maximo-sombra",
     "nome": "Elefante de Água Sombria",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/conventos-de-barreiras.md",
     "aparencia": "Elefante escuro de grande porte soltando névoa clara diante de um portão baixo para escala. Silhueta de corpo inteiro clara em seu habitat típico com luz natural do horário local, revelando cores reais do corpo, marcas de uso selvagem e contraste evidente de tamanho, sem texto.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/elefante-de-agua-sombria.webp"
   },
   {
-    "id": "assombracao-do-cais-afogado",
+    "id": "CON-BST-maldicao-do-cais-afogado",
     "nome": "Assombração do Cais Afogado",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/conventos-de-barreiras.md",
     "aparencia": "Silhueta escura úmida envolta em redes partidas perto de um barraco de madeira para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico sob iluminação natural clara, destacando postura firme, textura de pele ou escamas e proporção real diante do objeto próximo, sem gente em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/assombracao-do-cais-afogado.webp"
   },
   {
-    "id": "espectro-da-cinza-guardada",
+    "id": "CON-BST-dedo-de-cinza-vivente",
     "nome": "Espectro da Cinza Guardada",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/conventos-de-barreiras.md",
     "aparencia": "Figura esguia acinzentada cercada por brasas frias junto a um baú pequeno para escala. Silhueta de corpo inteiro clara em seu habitat típico com luz natural do horário local, revelando cores reais do corpo, marcas de uso selvagem e contraste evidente de tamanho, sem texto.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/espectro-da-cinza-guardada.webp"
   },
   {
-    "id": "espirito-do-fogo-cinza",
+    "id": "CON-BST-espirito-do-vulcao",
     "nome": "Espírito do Fogo Cinza",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/conventos-de-barreiras.md",
     "aparencia": "Criatura baixa robusta de pele cinzenta com topo vulcânico brilhando perto de um barril para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico sob iluminação natural clara, destacando postura firme, textura de pele ou escamas e proporção real diante do objeto próximo, sem gente em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/espirito-do-fogo-cinza.webp"
   },
   {
-    "id": "espirito-da-mare-funda",
+    "id": "CON-BST-espirito-da-mare-funda",
     "nome": "Espírito da Maré Funda",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/conventos-de-barreiras.md",
     "aparencia": "Entidade aquática encorpada avermelhada com tentáculos curtos junto a um bote partido para escala. Silhueta de corpo inteiro clara em seu habitat típico com luz natural do horário local, revelando cores reais do corpo, marcas de uso selvagem e contraste evidente de tamanho, sem texto.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/espirito-da-mare-funda.webp"
   },
   {
-    "id": "espirito-da-mata-partida",
+    "id": "CON-BST-espirito-da-mata-seca",
     "nome": "Espírito da Mata Partida",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/conventos-de-barreiras.md",
     "aparencia": "Figura alta branca de corpo de madeira retorcida e flores no ombro diante de uma pedra baixa para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico sob iluminação natural clara, destacando postura firme, textura de pele ou escamas e proporção real diante do objeto próximo, sem gente em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/espirito-da-mata-partida.webp"
   },
   {
-    "id": "mariposa-de-poeira-ruim",
+    "id": "CON-BST-mariposa-da-febre",
     "nome": "Mariposa de Poeira Ruim",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/conventos-de-barreiras.md",
     "aparencia": "Mariposa grande cinza-esbranquiçada pousada sobre janela estreita ao lado de uma lanterna para escala. Silhueta de corpo inteiro clara em seu habitat típico com luz natural do horário local, revelando cores reais do corpo, marcas de uso selvagem e contraste evidente de tamanho, sem texto.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/mariposa-de-poeira-ruim.webp"
   },
   {
-    "id": "boneco-errante-de-pano-velho",
+    "id": "CON-BST-cadaver-costurado",
     "nome": "Boneco Errante de Pano Velho",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/conventos-de-barreiras.md",
     "aparencia": "Figura alta e desajeitada de tecido grosso remendado e botões escuros diante de uma porta para escala. Corpo inteiro bem enquadrado em seu ambiente natural típico sob iluminação natural clara, destacando postura firme, textura de pele ou escamas e proporção real diante do objeto próximo, sem gente em destaque.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/boneco-errante-de-pano-velho.webp"
   },
   {
-    "id": "dragao-palido-das-barreiras",
+    "id": "CON-BST-dragao-arco-iris-maldito",
     "nome": "Dragão Pálido das Barreiras",
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/conventos-de-barreiras.md",
     "aparencia": "Dragão esguio acinzentado de olhos pequenos escuros sobre nuvens baixas perto de uma torre para escala. Silhueta de corpo inteiro clara em seu habitat típico com luz natural do horário local, revelando cores reais do corpo, marcas de uso selvagem e contraste evidente de tamanho, sem texto.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/dragao-palido-das-barreiras.webp"
   }
 ]

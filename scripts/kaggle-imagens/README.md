@@ -24,4 +24,9 @@ existente (anime, mangá, quadrinhos, League of Legends). Hoje: 4.821 imagens.
 2. O Animagine desenha (Euler a, 28 passos; refaz uma vez quando a nota CLIP fica baixa, CFG 5), 1024x1024 ou 1344x768 nas ilhas.
 3. Corte para o tamanho da fila e WebP qualidade 80, no caminho `public/assets/img/...`.
 
+## Como a imagem chega à tela
+Com as imagens da parte em `public/assets/img/`, rode `python3 scripts/kaggle-imagens/fichas.py parte-NNN.jsonl`
+(o manifesto fica em `partes/`, no branch `fila-imagens`). Ele liga cada imagem a uma ficha; o jogo acha criatura,
+poder e bandeira pelo código do códex (`bst-02`, `PACTO-CHK`, `TR-001`). Imagem que não está na pasta é pulada.
+
 Para gerar de novo imagens que ficaram ruins, ponha os IDs em `refazer` no `estado.json`: entram na próxima parte, antes do resto, e substituem a imagem antiga.
