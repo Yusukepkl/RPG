@@ -4508,178 +4508,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-sona-cancao-da-celeridade — Canção da Celeridade (Sona E)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 3 · rank: C · campeão: Sona · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Dedilha um andamento apressado que acelera a corrida própria e empurra os aliados ao redor em passos mais leves para fugir ou cercar.
-**Custo e limite:** O embalo de Sona despenca na primeira pancada recebida, impedindo que use a canção para escapar de perseguição colada.
+**Efeito narrativo:** O músico puxa um ritmo curto e ligeiro que apressa a própria passada e dá gás aos companheiros ao lado, bom para arrancar da doca ou fechar o cerco sem perder o fôlego.
+**Custo e limite:** A primeira pancada firme que acerta quem toca desmonta o embalo na hora, então não salva de perseguidor já grudado no cangote.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Sona#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-sona-crescendo — Crescendo (Sona R)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 5 · rank: B · campeão: Sona · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Varre o corredor com uma onda dourada irresistível que obriga todos os inimigos atingidos a dançar parados, quebrando o compasso e a formação da equipe rival.
-**Custo e limite:** O feixe segue linha reta e estreita; rivais espalhados fora da faixa apenas aguardam o fim do acorde para contra-atacar.
+**Efeito narrativo:** Uma rajada aguda em leque estreito varre o convés e obriga todo adversário pego no caminho a sapatear fora de hora, desmontando fila, mira e postura de briga.
+**Custo e limite:** O golpe corre em corredor reto e apertado; quem abre espaço pelas beiradas espera a nota morrer e devolve no mesmo compasso.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Sona#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-soraka-salvacao — Salvação (Soraka P)
 `sistema: mana · escola: Ordem Lunari · estágio: 1 · rank: A · campeão: Soraka · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sente quando um companheiro sangra à beira do desmaio e ganha arrancada extraordinária na direção dele para chegar a tempo de estancar a ferida.
-**Custo e limite:** Só acelera rumo ao aliado caído e nada ajuda a recuar sozinha quando a ameaça persegue Soraka.
+**Efeito narrativo:** Quando um aliado perto do desmaio perde sangue demais, o socorrista sente o aperto e arranca numa disparada seca direto para o lado dele com atadura pronta.
+**Custo e limite:** O gás extra só puxa para frente rumo ao ferido e não move um dedo para fugir quando a ameaça persegue o próprio curandeiro.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Soraka#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-soraka-chamado-estelar — Chamado Estelar (Soraka Q)
 `sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: S · campeão: Soraka · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Derruba uma estrela pálida sobre o chão, ferindo e desacelerando quem permanece no clarão enquanto devolve fôlego contínuo e passos leves para Soraka.
-**Custo e limite:** A luz demora um pouco mais para tocar pontos distantes, facilitando a esquiva de oponentes ligeiros.
+**Efeito narrativo:** Um clarão frio despenca do alto sobre o trecho marcado, chamusca e atrasa quem teima em ficar ali, e ainda devolve fôlego contínuo e passo leve para quem conjurou.
+**Custo e limite:** Quanto mais longe o ponto escolhido, mais tempo a luz leva para cair no tabuado, dando folga para alvo ligeiro pular de lado.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Soraka#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-soraka-infusao-astral — Infusão Astral (Soraka W)
 `sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: S · campeão: Soraka · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cede um pedaço do próprio vigor para costurar rapidamente as feridas de um aliado próximo; sob o brilho da estrela, ainda transfere a regeneração com gasto menor.
-**Custo e limite:** Sangrar a própria reserva para manter o time de pé deixa Soraka vulnerável se um assassino furar a defesa.
+**Efeito narrativo:** Quem cura doa parte do próprio sangue e vigor para costurar às pressas o talho de um companheiro próximo; se estiver recarregado pelo clarão recente, repassa o alívio gastando menos.
+**Custo e limite:** Abrir a própria reserva para manter a tripulação de pé deixa o socorrista mole e fácil de derrubar caso um batedor fure a linha.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Soraka#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-soraka-equinocio — Equinócio (Soraka E)
 `sistema: mana · escola: Ordem Lunari · estágio: 3 · rank: S · campeão: Soraka · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desenha uma zona celestial silenciosa no terreno que cala conjurações de quem pisa ali e prende as raízes dos pés caso ninguém fuja antes do fecho luminoso.
-**Custo e limite:** Caminhar para fora da roda antes da explosão evita o enraizamento inteiro e deixa a área inútil contra golpes físicos simples.
+**Efeito narrativo:** Traça uma roda seca e silenciosa no chão que cala truques e cantigas de quem pisa dentro; se o sujeito não sair antes de a marca fechar, os tornozelos travam no piso.
+**Custo e limite:** Basta caminhar para fora do círculo antes do fecho para escapar sem amarra, e o silêncio não detém soco, porrete nem sabre honesto.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Soraka#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-soraka-desejo — Desejo (Soraka R)
 `sistema: mana · escola: Ordem Lunari · estágio: 5 · rank: SS · campeão: Soraka · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Eleva uma prece estelar que derrama cura luminosa em todos os companheiros ao mesmo tempo, onde quer que lutem, com alívio dobrado nos que já quase tombaram.
-**Custo e limite:** Cobra longo tempo de recomposição espiritual e não barra efeitos que atrapalham cicatrização antes do brilho cair.
+**Efeito narrativo:** Um apelo alto atravessa o céu e derrama alívio imediato sobre todos os aliados ao mesmo tempo, estejam no convés ou na mata, com força dobrada em quem já via a luz apagar.
+**Custo e limite:** Exige um descanso comprido até poder repetir a proeza e não neutraliza venenos ou cortes preparados para travar cicatrização.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Soraka#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-swain-bando-voraz — Nuvem de Bico Preto (Swain P)
 `sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 1 · rank: A · campeão: Swain · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Corvos recolhem fragmentos da alma dos rivais abatidos ou presos por manobras, restaurando vigor e engordando para sempre a resistência física de Swain.
-**Custo e limite:** Exige combate ativo com alvos derrubados ou marcados; em duelos curtos sem quedas, a colheita mal altera a pele.
+**Efeito narrativo:** Aves de pena preta mergulham nos restos vitais de inimigos abatidos ou imobilizados, trazendo de volta o fôlego e engrossando pouco a pouco o casco de quem comanda o truque.
+**Custo e limite:** Precisa de troca constante com baixas ou alvos presos; em briga curta e limpa sem ninguém no chão, a colheita mal faz cócegas no vigor.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Swain#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-swain-mao-da-morte — Foice de Óleo Queimado (Swain Q)
 `sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 2 · rank: S · campeão: Swain · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Estende o braço demoníaco para disparar cinco raios escarlates em leque curto que varrem tropas e castigam com peso redobrado quem encosta de perto.
-**Custo e limite:** Abre demais à distância e perde força se o inimigo ficar longe dos raios centrais da descarga elétrica.
+**Efeito narrativo:** A mão do combatente cospe cinco estalos vermelhos em leque curto que varrem escoltas fracas e castigam com força acumulada quem comete o erro de encostar o peito no tiro.
+**Custo e limite:** Abertos demais de longe, os raios perdem peso quando o oponente fica afastado e só leva a raspa de uma ou duas pontas.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Swain#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-swain-visao-do-imperio — Visão do Império (Swain W)
 `sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 2 · rank: S · campeão: Swain · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Abre um olho demoníaco muito longe que vigia arbustos e corredores, antes de fechar em estouro que retarda quem fica e arranca fragmentos de alma.
-**Custo e limite:** A pupila demora para piscar no chão, deixando qualquer rival atento caminhar tranquilamente para fora da mira vermelha.
+**Efeito narrativo:** Abre uma fenda de vigia bem longe, revelando moita, cais ou beco escondido antes de estourar o solo, segurando o passo de quem demora e arrancando restos vitais.
+**Custo e limite:** O anel de aviso pisca sem pressa no chão; rival com o olho aberto sai andando calmamente antes de o estouro fechar.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Swain#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-swain-nuncamova — Nuncamova (Swain E)
 `sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 3 · rank: S · campeão: Swain · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Atira uma garra escarlate que rasga em linha reta e volta fechando o punho, enraizando quem estiver no retorno e permitindo puxar o preso para perto.
-**Custo e limite:** Se o oponente recua junto com a volta da onda ou se esconde atrás de tropa na hora do estouro, foge sem ser agarrado.
+**Efeito narrativo:** Arremessa uma garra escura em linha reta que atravessa o ar e volta fechada, prendendo quem ficou no trecho da volta e permitindo um puxão seco para encurtar a distância.
+**Custo e limite:** Quem recua no compasso do retorno ou põe um guarda-costas na frente no momento do fecho escapa intacto da puxada.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Swain#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-swain-ascensao-demoniaca — Ascensão Demoníaca (Swain R)
 `sistema: mana · escola: Hemomancia e Loja-do-Cravo-Seco · estágio: 5 · rank: SS · campeão: Swain · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Desdobra asas infernais e suga vigor contínuo de todos os rivais em volta enquanto estiver colado neles, disparando explosões de fogo demoníaco para desacelerá-los sem desfazer a forma.
-**Custo e limite:** A transformação seca depressa se ninguém permanecer ao redor do alcance do dreno, forçando Swain a perseguir alvos ágeis.
+**Efeito narrativo:** Abre um manto pesado em volta e sorve o vigor contínuo de todo adversário próximo, podendo soltar um estouro de fogo ruborizado para atrapalhar a fuga sem cortar o dreno.
+**Custo e limite:** Se ninguém ficar dentro da roda para alimentar a chupada, o fôlego da postura seca rápido e força o lutador a caçar gente ágil.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Swain#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-sylas-explosao-de-petricita — Explosão de Petricita (Sylas P)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 1 · rank: B · campeão: Sylas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada técnica conjurada carrega energia nas correntes presas aos pulsos, liberando um giro circular largo que estraçalha todos os inimigos colados ao alcance.
-**Custo e limite:** Consegue segurar poucas cargas por vez e desperdiça o acúmulo se conjurar feitiços em série sem golpear entre eles.
+**Efeito narrativo:** Toda técnica solta deixa faísca presa nas correntes do punho; no ataque seguinte, o braço gira em leque largo varrendo com pancada bruta todos os rivais encostados.
+**Custo e limite:** Os elos guardam poucas cargas por vez, então emendar truques sem bater entre eles joga fora metade do serviço.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Sylas#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-sylas-correntes-chicote — Correntes-Chicote (Sylas Q)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 2 · rank: A · campeão: Sylas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Estala as duas algemas em cruz à frente, marcando e retardando quem apanha a pancada antes de detonar o ponto onde os elos se encontram.
-**Custo e limite:** O estouro tardio do cruzamento é simples de esquivar para quem dá meio passo atrás logo após ouvir o tinido do ferro.
+**Efeito narrativo:** Estala duas correntes em cruz no tabuado à frente, retardando quem apanha o chicote antes de estourar o ponto exato onde o ferro se cruza.
+**Custo e limite:** O estouro atrasado do nó avisa demais; um meio passo para trás depois do tilintar já basta para escapar seco.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Sylas#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-sylas-regicida — Regicida (Sylas W)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 2 · rank: A · campeão: Sylas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Arranca num bote frontal com pancada pesada que sorve a força do oponente e fecha cortes próprios ainda mais fundo quando Sylas já sangra muito.
-**Custo e limite:** Efeito amortece se o rival leva corta-cura ou evita a troca curta, pois o alcance do salto não alcança quem foge longe.
+**Efeito narrativo:** Salta à frente num bote seco que morde o vigor do adversário e tapa os próprios cortes com muito mais força quando o lutador já sangra perto do limite.
+**Custo e limite:** Corta-cura amortece o retorno na hora, e o bote curto não alcança quem foge sem aceitar troca de perto.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Sylas#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-sylas-evasao-abducao — Evasão / Abdução (Sylas E)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 3 · rank: A · campeão: Sylas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Rola de lado ganhando embalo defensivo e logo atira uma corrente que fisga o primeiro adversário no caminho, puxando Sylas até ele para lançá-lo ao alto.
-**Custo e limite:** Errar o arremesso ou bater numa tropa comum encerra a aproximação e deixa o fôlego gasto em terreno desfavorável.
+**Efeito narrativo:** Dá uma rolagem de lado para desviar da mira e logo atira uma corrente que fisga o primeiro oponente na frente, puxando o atacante até ele para jogá-lo ao alto.
+**Custo e limite:** Se a corrente errar ou pegar um escolta comum pelo caminho, o pulo acaba mal e o lutador fica exposto em terreno ruim.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Sylas#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-sylas-usurpar — Usurpar (Sylas R)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 5 · rank: S · campeão: Sylas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Lança correntes de petricita para roubar a técnica suprema de um inimigo e moldá-la ao próprio arsenal, devolvendo o golpe contra quem o criou.
-**Custo e limite:** Não copia a mesma pessoa seguidamente sem longo intervalo e depende do que os oponentes carregam na ocasião.
+**Efeito narrativo:** Atira um laço de corrente branca para copiar o truque mais pesado de um adversário e ajustá-lo à própria mão, devolvendo o golpe no peito de quem inventou a moda.
+**Custo e limite:** Não dá para saquear o mesmo alvo duas vezes em sequência sem longa pausa, e a serventia depende do arsenal que aparece na briga.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Sylas#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-syndra-transcender — Transcender (Syndra P)
 `sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 1 · rank: A · campeão: Syndra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Recolhe lascas de ira ao machucar rivais em sequência e evoluir na luta, recuperando mana e liberando versões mais cruéis de cada feitiço até o ápice.
-**Custo e limite:** Começa comedida até reunir estilhaços suficientes, exigindo pressão cuidadosa sem desperdiçar energia no vazio.
+**Efeito narrativo:** Acertar rivais em sequência rende lascas quentes guardadas no pulso, recompondo fôlego mágico e destravando versões mais brutas de cada técnica até o topo.
+**Custo e limite:** A conjuração começa tímida até juntar estilhaço suficiente, exigindo boa pontaria sem desperdiçar energia no ar.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Syndra#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-syndra-esfera-negra — Esfera Negra (Syndra Q)
 `sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: S · campeão: Syndra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Materializa um orbe escuro pulsante sobre o ponto escolhido que estoura na aparição e permanece flutuando pronto para empurrões ou arremessos; evoluída, guarda duas conjurações.
-**Custo e limite:** Cada orbe leva um breve pulso para formar, dando chance de escapada lateral para oponentes atentos ao brilho no chão.
+**Efeito narrativo:** Ergue uma bola densa de fuligem e pressão sobre o ponto mirado que estoura ao surgir e fica flutuando ali, pronta para empurrão ou arremesso; no auge, guarda duas cargas.
+**Custo e limite:** A bola leva um piscar de olho para tomar forma, abrindo chance de desvio lateral para quem vigia o brilho no chão.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Syndra#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-syndra-forca-de-vontade — Força de Vontade (Syndra W)
 `sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: S · campeão: Syndra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Agarra um orbe próprio ou criatura menor com a mente e os arremessa em arco esmagando e retardando quem apanha; aprimorada, atravessa parte da defesa inimiga.
-**Custo e limite:** Sem esfera pronta ou criatura por perto, não acha munição imediata e prende o ritmo de Syndra até invocar nova base.
+**Efeito narrativo:** Pinça no ar uma bola própria ou um bicho pequeno com a mente e atira em arco fechado, esmagando e atrasando quem fica embaixo; aprimorada, atravessa parte da couraça.
+**Custo e limite:** Sem munição pronta ou criatura pequena por perto, o truque fica de mãos vazias até outra esfera nascer no convés.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Syndra#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-syndra-dispersar-os-fracos — Dispersar os Fracos (Syndra E)
 `sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 3 · rank: S · campeão: Syndra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Empurra ar em leque para repelir quem chega perto e arremessar orbes escuros como balaços que atordoam na hora; transcendente, alarga a onda e ainda atrasa os pés.
-**Custo e limite:** Se errar o alinhamento entre o alvo e a esfera no chão, apenas afasta um pouco o agressor sem prendê-lo no lugar.
+**Efeito narrativo:** Varre o ar em leque para repelir quem chegou perto e dispara toda bola parada na faixa como tiro de canhão que atordoa na hora; mais forte, abre o cone e ainda trava os pés.
+**Custo e limite:** Se a linha entre a esfera e o adversário sair torta, o sopro apenas empurra o agressor um pouco para longe sem parar a passada.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Syndra#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-syndra-poder-irrestrito — Poder Irrestrito (Syndra R)
 `sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 5 · rank: SS · campeão: Syndra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue todos os orbes que orbitam seu manto mais os caídos por perto e dispara uma saraivada implacável contra um único alvo; no auge, finaliza quem já definha.
-**Custo e limite:** Escudos de proteção ou invulnerabilidade engolem a descarga inteira, deixando Syndra exposta enquanto forma novas esferas.
+**Efeito narrativo:** Levanta todas as bolas que giram ao redor mais as largadas pelo convés e despeja uma saraivada seca contra um único rival; no talo, apaga de vez quem já vacila.
+**Custo e limite:** Escudo grosso ou guarda mágica engole a rajada inteira, deixando a conjuradora sem munição até recarregar a pilha.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Syndra#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-tahm-kench-um-gosto-adquirido — Um Gosto Adquirido (Compadre Papa-Dívida P)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 1 · rank: A · campeão: Compadre Papa-Dívida · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada lambida ou pancada do corpo corpulento engorda o vigor dos golpes e deixa uma marca de fome que cresce até três toques para abrir manobras cruéis.
-**Custo e limite:** Sem tempo para empilhar as três marcas seguidas, o alvo foge antes de liberar o atordoamento e a devoração.
+**Efeito narrativo:** Cada lambada pesada engorda o estrago do corpo corpulento e carimba uma marca de apetite na vítima; juntando três seguidas, abre espaço para golpe de trava e devoração.
+**Custo e limite:** Sem ritmo para colar os três toques em cima do mesmo alvo, o fugitivo escapa antes que a boca consiga fechar o serviço.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/TahmKench#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-tahm-kench-lingua-chicote — Língua-chicote (Compadre Papa-Dívida Q)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Compadre Papa-Dívida · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Estica a língua pegajosa para estalar no primeiro inimigo, desacelerando e sugando fôlego; com três marcas cheias, paralisa o alvo e consome a fome.
-**Custo e limite:** Qualquer tropa ou obstáculo na frente bloqueia o estalo comprido, impedindo que alcance quem se esconde atrás da fila.
+**Efeito narrativo:** Estala um chicote pegajoso em linha reta no primeiro oponente, atrasando a corrida e puxando fôlego de volta; com três marcas no alvo, paralisa o corpo e limpa a conta.
+**Custo e limite:** Qualquer obstáculo ou escolta na reta engole o estalo comprido, salvando quem se esconde atrás da fila.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/TahmKench#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-tahm-kench-mergulho-abissal — Mergulho Abissal (Compadre Papa-Dívida W)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: S · campeão: Compadre Papa-Dívida · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Afunda no lodo por um momento e irrompe em outro ponto próximo mesmo cruzando muros, jogando para o alto qualquer adversário pego na subida.
-**Custo e limite:** A borbulha escura no destino avisa de longe onde o demônio vai subir, e golpes que interrompem o preparo abortam o salto.
+**Efeito narrativo:** Afunda no lodo ou na tábua podre por um respiro e irrompe em outro ponto próximo mesmo varando mureta, jogando para o alto quem ficou em cima do buraco.
+**Custo e limite:** A borbulha escura denuncia de longe o lugar da saída, e um tranco que interrompa o mergulho cancela o salto inteiro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/TahmKench#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-tahm-kench-pele-grossa — Pele Grossa (Compadre Papa-Dívida E)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: S · campeão: Compadre Papa-Dívida · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
