@@ -97,34 +97,49 @@
     window.UVP_AUDIO.listen();
   }
 
+  /** O que o jogo precisa ter na mão para andar: o texto do mundo e, com a campanha aberta, as técnicas da cultura do capitão. */
+  function neededPackages() {
+    const sheet = state.started && state.captainCanon ? state.captainCanon.powerSheet : null;
+    return sheet && sheet.affinityId ? ['mundo', cultureTechniquePack(sheet.affinityId)] : ['mundo'];
+  }
+
   /**
    * O texto do mundo chega logo depois da primeira tela. Até lá, um toque que faria o jogo andar fica guardado e
    * acontece quando ele chega: motor nenhum roda sem a ilha inteira. Escrever e escolher nos campos já funciona.
+   * O guarda fica de pé: campanha nova ou carregada pode pedir as técnicas de outra cultura. Sem conexão para
+   * elas, o jogo segue com as técnicas de sempre e tenta de novo a cada toque.
    */
   function holdTapsUntilWorldArrives() {
-    if (window.UVP_PACOTES.pronto('mundo')) return;
+    const P = window.UVP_PACOTES;
     /** @type {HTMLElement|null} */
     let held = null;
-    const onTap = (ev) => {
+    const failed = new Set();
+    const mustWait = () => neededPackages().filter(p => !P.pronto(p) && !failed.has(p));
+    const askForPackages = () => {
+      const asked = neededPackages();
+      return Promise.all(asked.map(p => P.pedir(p))).then(res => {
+        asked.forEach((p, i) => { if (res[i]) failed.delete(p); else if (p !== 'mundo') failed.add(p); });
+        const tapped = held;
+        held = null;
+        if (!tapped) return;
+        if (!P.pronto('mundo')) showToast('O resto do mundo não chegou. Veja a conexão e toque de novo.', 'err');
+        else if (tapped.isConnected) tapped.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
+      });
+    };
+    document.addEventListener('click', (ev) => {
+      if (P.pronto(...neededPackages())) return;
       const at = ev.target instanceof Element ? ev.target : null;
       if (!at || at.closest('input, select, textarea, label, summary')) return;
+      if (!mustWait().length) { askForPackages(); return; }
       ev.preventDefault();
       ev.stopImmediatePropagation();
       const first = !held;
       held = at.closest('button, a, [role="button"]') || at;
       if (!first) return;
       showToast('Abrindo o mundo…', 'info');
-      askForWorld();
-    };
-    const askForWorld = () => window.UVP_PACOTES.pedir('mundo').then(ok => {
-      const tapped = held;
-      held = null;
-      if (ok) document.removeEventListener('click', onTap, true);
-      else if (tapped) showToast('O resto do mundo não chegou. Veja a conexão e toque de novo.', 'err');
-      if (ok && tapped && tapped.isConnected) tapped.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
-    });
-    document.addEventListener('click', onTap, true);
-    askForWorld();
+      askForPackages();
+    }, true);
+    askForPackages();
   }
 
   // Scroll listener for cinematic reading bar

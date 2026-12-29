@@ -1560,6 +1560,8 @@ function captainSheetSkills() {
   const pe = (typeof window !== 'undefined') ? window.UVP_POWER_ENGINE : null;
   const sheet = pe && typeof pe.getPowerSheet === 'function' ? pe.getPowerSheet() : null;
   const ways = sheet ? [sheet.path, sheet.secondPath, sheet.birthright].filter(Boolean) : [];
+  /** A próxima técnica da cultura que o treino vai abrir. */
+  const nextLesson = (sy) => sy.techniques.filter(t => t.culture && !t.unlocked).sort((a, b) => a.opensAt - b.opensAt)[0] || null;
   const skills = (sheet ? sheet.systems : []).map(sy => ({
     name: sy.label + (sy.id === 'akuma_no_mi' ? (sheet.fruit && sheet.fruit.rank ? ' · Rank ' + sheet.fruit.rank : '') : ways.map(w => ' · ' + w.name).join('')),
     kind: sy.id === 'akuma_no_mi' ? 'Akuma no Mi' : 'Afinidade',
@@ -1570,7 +1572,9 @@ function captainSheetSkills() {
     limit: (sy.id === 'akuma_no_mi' ? [] : ways.map(w => w.limit)).concat(sy.weakness || 'Limite revelado em cena.').join(' '),
     counter: powerCounterText(sy.id, sheet.fruit ? sheet.fruit.type : null),
     toEvolve: (sy.nextStageXp ? 'Maestria ' + sy.xp + '/' + sy.nextStageXp + ' para o próximo estágio.' : 'Estágio máximo.')
-      + (sy.gate ? ' ' + sy.gate.text + (sy.gate.held ? ' Treino teimoso também abre essa porta, só que devagar.' : '') : ''),
+      + (sy.gate ? ' ' + sy.gate.text + (sy.gate.held ? ' Treino teimoso também abre essa porta, só que devagar.' : '') : '')
+      + (nextLesson(sy) ? ' Próxima técnica: ' + nextLesson(sy).name + ', com maestria ' + nextLesson(sy).opensAt + '.' : ''),
+    lessons: sy.techniques.filter(t => t.culture && t.unlocked).map(t => ({ name: t.name, rank: t.rank, effect: t.effect, sign: t.sign, limit: t.limit, counter: t.counter })),
     picture: sy.id === 'akuma_no_mi' ? { kind: 'item', data: { name: (sheet.fruit && sheet.fruit.name) || sy.label, kind: 'Akuma no Mi' } } : affinityPicture(POWER_SYSTEMS_12.find(x => x.id === sy.id)),
     now: 'Ativo'
   }));
@@ -2575,8 +2579,9 @@ function techniqueRankScore(tech) {
   return t.stageBase[stage] + bonus;
 }
 
-/** Rank de uma técnica de poder (POWER_SYSTEMS_12 e Akuma no Mi). */
+/** Rank de uma técnica de poder: o que o códex escreveu (técnicas das culturas) ou o tirado de estágio, poder e custo. */
 function techniqueRank(tech) {
+  if (tech && rankIndex(tech.rank) >= 0) return tech.rank;
   return rankFromScore(techniqueRankScore(tech));
 }
 
@@ -2848,6 +2853,7 @@ const POWER_SCENE_RULES = Object.freeze({
   seaStoneGear: /kairouseki|kairoseki|pedra do mar/i,
   solarGear: /nichirin|a[cç]o do sol|forja solar/i,
   blessedGear: /consagrad|aben[cç]oad/i,
+  nearBest: 0.85,
   logiaElement: Object.freeze({ 'CAN-CROCODILE': 'terra', 'CAN-ENEL': 'raio', 'CAN-SMOKER': 'vento' })
 });
 
@@ -2889,6 +2895,68 @@ function pathTechniques(path) {
   if (!path) return [];
   const sys = POWER_SYSTEMS_12.find(s => s.id === path.systemId);
   return sys.techniques.filter(t => path.uses.includes(t.id)).concat(path.techniques);
+}
+
+/**
+ * Técnicas das 12 culturas (ADR 0017): o texto vem do pacote do sistema; força, custo e hora de abrir saem daqui.
+ * - attack: poder por estágio e rank. power: poder dos outros tipos, por estágio (os que faltam não ferem).
+ * - cost: energia por estágio; costMult: quanto cada tipo gasta dela.
+ * - lateStep: domínio entre uma técnica e a próxima, no último estágio e nos caminhos que chegam tarde
+ *   (segundo caminho e dom de nascença). Nos outros estágios, as técnicas se espalham pelo estágio inteiro.
+ */
+const CULTURE_TECH_RULES = Object.freeze({
+  attack: Object.freeze({
+    1: Object.freeze({ D: 12 }), 2: Object.freeze({ C: 15, B: 16 }), 3: Object.freeze({ B: 20, A: 21 }),
+    4: Object.freeze({ A: 24, S: 25, SS: 26 }), 5: Object.freeze({ S: 29, SS: 30, SSS: 31 })
+  }),
+  power: Object.freeze({
+    controle: Object.freeze({ 1: 4, 2: 7, 3: 9, 4: 12, 5: 14 }),
+    defesa: Object.freeze({ 1: 6, 2: 10, 3: 14, 4: 19, 5: 22 })
+  }),
+  cost: Object.freeze({ 1: 10, 2: 14, 3: 18, 4: 24, 5: 32 }),
+  costMult: Object.freeze({ ataque: 1, controle: 0.9, defesa: 0.85, mobilidade: 0.75, percepcao: 0.7, suporte: 0.8, cura: 0.9, anulacao: 0.9 }),
+  lateStep: 40,
+  lastStageStep: 100
+});
+
+/** Pacote do códex com as técnicas do sistema (UVP_PACOTES, em 01). */
+function cultureTechniquePack(systemId) { return 'tecnicas_' + systemId; }
+
+/** Ficha de jogo de uma técnica de cultura: texto do códex com a força e o custo da regra. */
+function cultureTechnique(raw) {
+  const R = CULTURE_TECH_RULES;
+  const power = raw.kind === 'ataque' ? R.attack[raw.stage][raw.rank] : (R.power[raw.kind] || {})[raw.stage] || 0;
+  return Object.assign({}, raw, { power, cost: Math.round(R.cost[raw.stage] * R.costMult[raw.kind]), culture: true });
+}
+
+/** Todas as técnicas da cultura que ensina o sistema; vazio enquanto o pacote não chega. */
+function systemCultureTechniques(systemId) {
+  return POWER_SYSTEMS_12.some(s => s.id === systemId) ? codexColecao('TECNICAS_' + systemId).map(cultureTechnique) : [];
+}
+
+/**
+ * Técnicas da cultura que um caminho ensina, cada uma com o domínio em que se abre (opensAt): uma por vez, nunca
+ * todas na subida de estágio.
+ * @param {object|null} path
+ * @param {{fromStage?: number, stageDelay?: number, costMult?: number}} [late] caminho que chegou depois: a partir de
+ *   que estágio conta, quanto cada técnica atrasa e quanto encarece
+ * @returns {object[]}
+ */
+function pathCultureTechniques(path, late) {
+  if (!path) return [];
+  const o = Object.assign({ fromStage: 0, stageDelay: 0, costMult: 1 }, late);
+  const R = CULTURE_TECH_RULES;
+  const xpOf = (stage) => POWER_STAGES[stage - 1].xp;
+  const list = systemCultureTechniques(path.systemId).filter(t => t.paths.includes(path.id) && t.stage + o.stageDelay <= POWER_STAGES.length)
+    .map(t => Object.assign(t, { stage: t.stage + o.stageDelay, cost: Math.round(t.cost * o.costMult) }))
+    .sort((a, b) => a.stage - b.stage || rankIndex(a.rank) - rankIndex(b.rank) || (a.id < b.id ? -1 : 1));
+  return list.map((t, i) => {
+    const same = list.filter(x => x.stage === t.stage);
+    const turn = same.indexOf(t) + 1;
+    const start = xpOf(t.stage);
+    const own = t.stage === POWER_STAGES.length ? start + turn * R.lastStageStep : start + Math.floor(turn / (same.length + 1) * (xpOf(t.stage + 1) - start));
+    return Object.assign(t, { opensAt: o.fromStage ? Math.max(own, xpOf(o.fromStage) + (i + 1) * R.lateStep) : own });
+  });
 }
 
 /** Núcleo do sistema para quem segue a via (sem o que a via abre mão). */
