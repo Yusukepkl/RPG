@@ -4989,303 +4989,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-supressor-petreo — Supressor Pétreo
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Construto de petricita menor que Galio erguido para guardar praças e depósitos de Demacia absorvendo descargas mágicas antes que atinjam os civis.
-**Aparência:** Estátua atarracada de pedra branca lisa e detalhes dourados, braços grossos sem dedos finos e brilho azul fraco correndo nas rachaduras quando há magia perto.
+**Papel:** Estátua mecânica baixinha feita de ardósia porosa e aros de bronze que guarda trapiches e pátios de Demacia, puxando descargas de feitiço para dentro do próprio peito antes que virem incêndio no cais.
+**Aparência:** Corpo atarracado em forma de macaco de carga, placas cinza-grafite encaixadas com rebites de lata, ombros de barril e um sino fosco no lugar da cabeça que vibra em azul-esverdeado quando há truque por perto.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Construto de petricita erguido na tradição de Durand e Galio na Grande Cidade de Demacia; protege praças da Vanguarda Destemida de Garen contra feitiços de Noxus e intimida magos escondidos como Lux.
-**Voz:** Fala apenas com um zumbido grave de pedra vibrando ao dar um passo pesado diante da porta. Crava os dois pés largos no calçamento bloqueando a entrada.
-**Fonte:** lor/set3/03DE015
-- "(A pedra branca vibra surda enquanto o guardião dá um passo adiante e apaga a faísca azul no ar.)"
+**Laços:** Obra menor da mesma oficina de cantaria pesada que ergueu Galio na Grande Cidade de Demacia. Fica de plantão nos depósitos usados pela Guarda Destemida e Aço de Demacia e pelas rondas de Garen para esfriar sabotagens vindas de Noxus.
+**Voz:** Não articula palavra; só solta um ronco oco de pedra batida enquanto arrasta as sapatas de ferro pelo calçamento. Quando sente faísca solta, bate o antebraço grosso no peito e trava o corredor.
+**Fonte:** criação do jogo
+- "(O sino de ardósia vibra num zumbido rouco, o chão treme sob as sapatas e a faísca azul some no ar seco.)"
 
 ## RUN-CRT-aquele-que-encara — Aquele que Encara
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Criatura antiga de gelo duro que permanece imóvel nos desfiladeiros de Freljord observando passagens inteiras até o frio paralisar quem encara de volta.
-**Aparência:** Figura altíssima de corpo estreito congelado, rosto sem boca com um único olho azul gelado e geada fina crescendo onde suas sombras caem.
+**Papel:** Fera colossal e parada dos desfiladeiros altos de Freljord que transforma curvas inteiras em armadilha de frio seco; basta sustentar o olho dela por segundos para a junta travar igual madeira molhada.
+**Aparência:** Corpo comprido e nodoso parecido com o tronco retorcido de uma araucária coberta de vidro escuro, sem boca nem braços curtos, com uma fenda circular âmbar-pálida no centro da testa rachada.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Entidade antiga de Gelo Verdadeiro nos desfiladeiros de Freljord aparentada a Aqueles que Perduram e citada nos alertas de Bjerg Balbuciador; sua presença gela patrulhas de Ashe, Sejuani e Lissandra.
-**Voz:** Silenciosa; apenas o estalo lento do gelo fechando sobre as pedras acompanha seu olhar imóvel. Inclina a cabeça devagar acompanhando o avanço da caravana.
-**Fonte:** lor/set3/03FR003
-- "(O vento para de soprar de repente e a água do cantil congela inteira sob o olhar frio no alto do barranco.)"
+**Laços:** Parente da mesma linhagem gelada de Aqueles que Perduram, vive fincada nos passos altos de Terras Avarosanas e vira tema dos avisos desencontrados de Bjerg Balbuciador. Onde abre a fenda, patrulhas de Ashe, Sejuani e Lissandra dão meia-volta.
+**Voz:** Silêncio absoluto cortado só pelo estalo fino da água congelando dentro dos cantis. Inclina o tronco meio palmo para acompanhar a fila de mulas que tenta passar sem levantar o rosto.
+**Fonte:** criação do jogo
+- "(O chiado do vento cessa na hora, o suor vira crosta branca na barba e a fenda pálida no alto segue cada bota.)"
 
 ## RUN-CRT-troll-devastadora — Troll Devastadora
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Abre caminho na marretada pelas paliçadas inimigas seguindo as incursões de Trundle nas costas geladas do norte.
-**Aparência:** Troll alta e larga de pele azul-escura, tranças grossas presas com anéis de osso, pele de alce nos ombros e clava de pedra gelada.
+**Papel:** Quebradeira de paliçadas que vai à frente das pilhagens de Trundle nas enseadas geladas do norte, abrindo buraco em cerca de tora e portão de armazém como se fosse tampa de caixote.
+**Aparência:** Mulherona de ombros largos e pele azul-acizentada marcada por salitre, cabelos curtos raspados de um lado só, couro de baleia costurado com arame grosso e um pilão de âncora enferrujada apoiado no colo.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Guerreira dos clãs de trolls liderados por Trundle no norte de Freljord; ataca paliçadas da Tribo Avarosana ao lado do Troll Catador e desconfia dos acordos frios entre Trundle e Lissandra.
-**Voz:** Ruidosa e bem-humorada de um jeito bruto, ri alto quando vê muro de madeira tremendo antes de cair. Gira a clava numa mão só sem esforço nenhum.
-**Fonte:** lor/set3/03FR005
-- "Essa cerca bonita segura ovelha, não troll com fome! Afasta a carroça que eu vou abrir a entrada nova agora."
+**Laços:** Luta nos bandos da costa sob comando de Trundle em Freljord e abre trilha para as incursões em Terras Avarosanas contra a Tribo Avarosana. Divide saques com Troll Catador e fecha a cara quando ouve rumor de acordo com Lissandra.
+**Voz:** Rouca, escandalosa e sem paciência para cerco comprido, gargalha vendo trave de pinho estalar. Gira o pilão de âncora entre os dedos calejados antes de medir a distância da porta.
+**Fonte:** criação do jogo
+- "Essa estaca bonita segura carneiro, não barriga vazia! Tira a carroça da frente que eu abro o portão na segunda pancada."
 
 ## RUN-CRT-troll-catador — Troll Catador
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Vasculha campos de batalha gelados depois que as tribos vão embora juntando elmos partidos, machados tortos e restos de comida congelada.
-**Aparência:** Troll magro e curvado de saco imenso pendurado no ombro, capacete furado usado como chapéu e colar cheio de colheres e fivelas amassadas.
+**Papel:** Farejador de rescaldo que entra nos campos de briga gelados depois que os clãs recuam, recolhendo fivela amassada, ponta de remo, panela furada e bacon duro esquecido na neve.
+**Aparência:** Tipo mirrado e corcunda de pele verde-acinzentada, jaquetão de saco de estopa costurado com pele de foca, touca de cobre furada amarrada no queixo e um cesto de vime tilintando nas costas.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Batedor oportunista das tribos de Trundle que recolhe armas deixadas após choques entre a Garra do Inverno e os Avarosanos em Freljord; respeita a experiência do velho Uzgar, o Ancião.
-**Voz:** Raspada e apressada, fareja qualquer peça de metal solto antes mesmo de ouvir teu nome. Sacode o saco nas costas fazendo barulho de panela velha.
-**Fonte:** lor/set3/03FR007
-- "Se você derrubar esse escudo na neve e sair correndo, já aviso que achado no gelo não tem dono antigo!"
+**Laços:** Cata sobras nas rotas de Trundle depois dos esbarrões entre a Garra do Inverno e os defensores de Terras Avarosanas em Freljord. Escuta com respeito as ordens secas de Uzgar, o Ancião, quando o inverno aperta.
+**Voz:** Fala depressa, cuspindo meia sílaba enquanto vira o pescoço de um lado para o outro atrás de brilho metálico. Sacode o cesto como quem conta moeda antes da maré subir.
+**Fonte:** criação do jogo
+- "Se esse capacete cair na vala e ninguém voltar antes do vento virar, virou herança minha. Quer trocar por gordura de foca?"
 
 ## RUN-CRT-rostos-dos-ancestrais — Rostos dos Ancestrais
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Pedras antigas talhadas nas encostas frias onde viajantes deixam oferendas de pão seco pedindo passagem limpa na nevasca.
-**Aparência:** Três monólitos cobertos de musgo congelado com feições serenas esculpidas na rocha e pequenas velas apagadas na base.
+**Papel:** Três pilares de pedra bruta encravados nas gargantas ventosas onde marinheiros e comboios deixam peixe seco e gordura antes de encarar a travessia no frio grosso.
+**Aparência:** Colunas de xisto esverdeado cobertas de líquen duro, cada uma com uma carranca nariguda esculpida a machado e marcas pretas de sebo queimado nos nichos da base.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Marcos vivos de pedra antigos reverenciados pelas tribos de Freljord e ligados às tradições de Ornn e Anivia; recebem oferendas de viajantes de Ashe e Nunu em meio às nevascas.
-**Voz:** Apenas um vento grave passando pelas fendas da rocha que soa quase como suspiro lento de aviso. A neve cai devagar sem cobrir os olhos talhados na pedra.
-**Fonte:** lor/set3/03FR010
-- "(O vento uiva manso entre as fendas da pedra esculpida, mostrando que a passagem do oeste ainda está aberta.)"
+**Laços:** Marcos antigos de Terras Avarosanas ligados aos contos de Ornn e Anivia em Freljord. As caravanas de Ashe sempre param ali para medir a direção da rajada e deixar pão duro nos pés da rocha.
+**Voz:** Não têm língua, mas o vento que atravessa as fendas das narinas esculpidas muda de tom conforme a nevasca fecha ou abre o desfiladeiro. A neve escorre pelos queixos sem tapar os sulcos fundos.
+**Fonte:** criação do jogo
+- "(Um assovio grave sobe pela carranca do meio e morre na fresta da esquerda, indicando passo limpo até o anoitecer.)"
 
 ## RUN-CRT-uzgar-o-anciao — Uzgar, o Ancião
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Velho troll respeitado nos acampamentos do norte por lembrar onde ficam as cavernas secas e resolver brigas por comida antes que virem carnificina.
-**Aparência:** Troll muito alto de barba branca dura de geada, ombros largos cobertos de pele de mamute e bastão grosso de osso gasto na ponta.
+**Papel:** Veterano dos clãs do norte que sabe de cor onde o gelo vira lago oco, qual caverna segura fumaça sem asfixiar e como acalmar briga de ração antes que saia machadada.
+**Aparência:** Gigante encurvado de ombro caído, pele cinza-azulada marcada por queimaduras velhas de vento, bigode amarrado em três nós de couro, capa de lona remendada com lã crua e um cajado feito de costela de baleia.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Troll veterano respeitado nos acampamentos de Freljord que lembra tempos anteriores ao reinado de Trundle; aconselha a Troll Devastadora e o Troll Catador e desconfia das promessas de Lissandra.
-**Voz:** Funda e pausada, ri pouco e fala com peso de quem já sobreviveu a invernos piores que qualquer guerra. Bate o bastão de osso na terra congelada.
-**Fonte:** lor/set3/03FR011
-- "Troll novo acha que bater resolve tudo. Quem não guarda carne seca pra lua fria morre valente e magro."
+**Laços:** Sobreviveu a invernos piores que os do tempo de Trundle em Freljord e tenta pôr juízo na cabeça de Troll Devastadora e Troll Catador em Terras Avarosanas. Não engole nenhuma promessa macia que chega da parte de Lissandra.
+**Voz:** Rouca, espaçada e sem enfeite, corta valentia de novato com duas frases sobre fome e pé roxo. Bate a costela de baleia na terra dura antes de apontar o abrigo.
+**Fonte:** criação do jogo
+- "Briga por glória não enche caldeirão. Quem jura que come vento vira osso branco antes da primeira lua cheia do inverno."
 
 ## RUN-CRT-pressagio-dos-ancestrais — Presságio dos Ancestrais
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedor silencioso dos vales altos que observa rachaduras no gelo e voos de corvos para avisar os clãs quando um inverno fora de época se aproxima.
-**Aparência:** Figura envolta em manto branco sujo de cinza, máscara de madeira gasta no rosto e cajado comprido com sinos de osso silenciosos.
+**Papel:** Vigia solitário das cristas altas que lê fendas finas no gelo, voo torto de gaivota e cheiro de sal grosso no ar para avisar os povoados quando vem temporal fora da estação.
+**Aparência:** Pessoa baixa de casaco de pele virada do avesso, viseira de madeira perfurada contra o reflexo branco e vara de sondar enfeitada com vértebras de bacalhau que batem baixo no vento.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Vigia solitário dos vales altos de Freljord que lê rachaduras nas geleiras ligadas à Guarda Gélida de Lissandra; alerta batedores da Tribo Avarosana e pastores de Braum sobre invernos fora de época.
-**Voz:** Baixa e seca, solta avisos curtos sem esperar agradecimento nem explicação. Encosta o ouvido no chão congelado antes de erguer dois dedos pro norte.
-**Fonte:** lor/set3/03FR017
-- "O gelo fundo estalou três vezes hoje cedo. Leva o gado pro abrigo antes que o vento feche o vale."
+**Laços:** Ronda as encostas de Terras Avarosanas de olho nas geleiras vigiadas pela Guarda Gélida de Lissandra em Freljord. Quando o piso canta errado, corre para avisar batedores da Tribo Avarosana e rebanhos que passam por Braum.
+**Voz:** Enxuta e sem cortesia, entrega o alerta sem esperar agradecimento nem moeda. Encosta o ouvido nu na pedra gelada, conta até três e ergue a vara rumo ao abrigo.
+**Fonte:** criação do jogo
+- "O gelo de baixo estalou seco duas vezes de manhã. Recolhe o rebanho para o barranco antes que o mar congele a trilha."
 
 ## RUN-CRT-guia-feerico — Guia Feérico
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Yordle alegre que acompanha viajantes perdidos pelas matas encantadas de Ionia acendendo luzinhas no mato e cobrando pagamento em bolinho doce.
-**Aparência:** Yordle miúda de cabelo claro cheio de folhas secas, lanterninha de vidro verde pendurada num galho torto e botas leves sujas de pólen.
+**Papel:** Criatura miúda e tagarela dos bosques de Ionia que tira forasteiro perdido da mata fechada acendendo lampião de sebo colorido, desde que receba pagamento adiantado em rapadura ou bolinho seco.
+**Aparência:** Baixinha de orelhas espetadas com argola de lata, colete de pano cor de ferrugem cheio de bolsos costurados à mão, cachos castanhos presos com barbante e uma gaiola de latão com vaga-lume verde.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Yordle das clareiras de Ionia ligado aos caminhos de Bandópolis frequentados por Lulu, Pix e a Fada das Lâminas; orienta viajantes perdidos longe das patrulhas de Noxus em troca de doces.
-**Voz:** Cantada e apressada, fala andando depressa e olhando pra trás pra ver se ninguém se perdeu na curva. Balança a lanterninha acendendo um rastro fino no musgo.
-**Fonte:** lor/set3/03IO003
-- "Não pisa no cogumelo azul nem responde se a árvore chamar teu nome! Segue minha luzinha que a saída tá logo ali."
+**Laços:** Corre pelos atalhos de Placidium de Navori em Ionia ligados às portas de Bandópolis usadas por Lulu e pela Fada das Lâminas. Cobra doce para desviar marinheiros desavisados das patrulhas de Noxus.
+**Voz:** Acelerada e debochada, anda três passos à frente resmungando quando o visitante arrasta bota na lama. Levanta a gaiola verde sempre que o atalho bifurca.
+**Fonte:** criação do jogo
+- "Não toca na folha brilhante nem responde se o rio chamar teu nome. Me passa logo esse bolinho que eu te mostro a balsa."
 
 ## RUN-CRT-trevor-dorminhao — Trevor Dorminhão
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Yordle sonolento das clareiras que passa metade do dia cochilando em redes altas e só acorda direito quando alguém ameaça atrapalhar sua soneca.
-**Aparência:** Criatura pequena de touca caída sobre um olho, cobertor remendado amarrado como capa e um pequeno bicho de pano preso debaixo do braço.
+**Papel:** Morador baixinho e preguiçoso das clareiras que passa a maré alta quase toda roncando entre galhos grossos e só destrava a irritação quando alguém faz barulho perto da rede.
+**Aparência:** Figura miúda de calça de riscado larga demais, barriga estufada sob um cobertor azul xadrez amarrado como avental, boné de lã esgarçado e um boneco de corda desfiada preso no cinto.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Yordle preguiçoso das matas de Ionia vizinho de Lulu, do Cuidador Felpudo e de Ivern; só abandona a rede quando lenhadores noxianos ou salteadores de Navori perturbam sua clareira.
-**Voz:** Arrastada e bocejada, responde cada pergunta como se fosse voltar a dormir antes do ponto final. Esfrega o olho esquerdo e ajeita a touca torta.
-**Fonte:** lor/set3/03IO007
-- "Fala mais baixo, ô marinheiro... se você acordar o pessoal da clareira por bobagem, eu te boto pra dormir no chão mesmo."
+**Laços:** Divide as moitas de Placidium de Navori em Ionia com o Cuidador Felpudo, com Ivern e com quem cruza as passagens de Bandópolis atrás de Lulu. Só desce da árvore quando batedores estranhos derrubam galho seco.
+**Voz:** Arrastada e chiada, emenda um bocejo no meio de qualquer aviso. Coça a nuca por baixo do boné antes de decidir se vale a pena levantar o queixo.
+**Fonte:** criação do jogo
+- "Abaixa a voz, ô chapéu furado... se espantar as cigarras da minha árvore de novo, vai dormir de bico na relva."
 
 ## RUN-CRT-jovem-bruxa — Jovem Bruxa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Aprendiz curiosa das aldeias de mata que mistura ervas, pétalas e água de rio para curar picadas, espantar insetos e testar pequenos truques de brilho.
-**Aparência:** Moça de chapéu pontudo torto feito de pano grosso, avental manchado de suco verde, trança desfeita e colher de pau presa na cintura.
+**Papel:** Curandeira aprendiz das vilas ribeirinhas que ferve casca amarga, raiz de mangue e limo de pedra em panela de barro para aliviar febre, brotoeja e picada de marimbondo.
+**Aparência:** Jovem de cabelos pretos cortados torto na altura do queixo, pano listrado amarrado na testa, macacão cáqui respingado de tintura roxa e um cinto cheio de garrafinhas tampadas com rolha de cortiça.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Aprendiz de ervas e encantos nas aldeias da mata de Ionia sob a influência travessa de Lulu e da sabedoria serena de Karma; ajuda o Cuidador Felpudo a proteger bichos contra invasores noxianos.
-**Voz:** Animada e um pouco insegura, avisa sinceramente quando uma mistura ainda está em fase de teste. Mexe um frasco pequeno até o líquido ficar azul-claro.
-**Fonte:** lor/set3/03IO010
-- "Esse chá tira febre em meia hora! Só não garanto que a tua língua não fique meio roxa até amanhã cedo."
+**Laços:** Cresceu ouvindo os conselhos de Karma em Placidium de Navori e as piadas sem pé nem cabeça de Lulu em Ionia. Costuma levar unguento novo para o Cuidador Felpudo testar nos bichos machucados.
+**Voz:** Sincera e afobada, confessa logo quando ainda não sabe se a garrafada dá dor de barriga. Agita o vidrinho contra a luz antes de estender a rolha.
+**Fonte:** criação do jogo
+- "Cura dor de garganta até amanhã cedo. Só não estranha se teu bigode amanhecer meio esverdeado por dois dias."
 
 ## RUN-CRT-cuidador-felpudo — Cuidador Felpudo
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Yordle paciente que cuida de esquilos, corujas e bichinhos assustados nas clareiras, mantendo ninhos secos e expulsando caçadores de pele.
-**Aparência:** Yordle redondo de avental cheio de bolsos com nozes, luvas grossas de pano e dois esquilos empoleirados quietos nos ombros.
+**Papel:** Protetor baixinho das moitas de bambu que remenda ninho caído, trata asa quebrada de coruja e espanta caçador de pele usando estilingue carregado com semente dura.
+**Aparência:** Pequeno e barrigudo de barba grisalha aparada em ponta, jaqueta de brim verde-oliva com bolsos furados de tanto carregar pinhão, tamanco de madeira sem barulho e uma corujinha manca no antebraço.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Yordle gentil das florestas de Ionia amigo de Ivern, Lillia e Trevor Dorminhão; abriga pequenos animais longe das caçadas de Noxus e recebe visitas frequentes da Jovem Bruxa e de Lulu.
-**Voz:** Doce e firme com quem respeita os bichos, mas fecha a cara na hora se alguém aponta arco pros galhos. Estende uma noz aberta na palma da mão.
-**Fonte:** lor/set3/03IO018
-- "Guarda esse facão antes de entrar no bosque. Meus bichinhos já se assustam fácil demais com bota pesada."
+**Laços:** Amigo quieto de Ivern, Lillia e Trevor Dorminhão nas matas de Placidium de Navori em Ionia, vindo pelas rotas de Bandópolis de Lulu. Fecha o cerco contra caçadores vindos de Noxus e recebe visitas frequentes da Jovem Bruxa.
+**Voz:** Mansa com bicho e seca com gente barulhenta, fala quase cochichando para não assustar os filhotes. Abre a palma devagar mostrando duas amêndoas limpas.
+**Fonte:** criação do jogo
+- "Deixa esse facão dentro da bainha antes de pisar no capim alto. Bicho ferido não distingue caçador de marinheiro curioso."
 
 ## RUN-CRT-furins-furtivos — Furins Furtivos
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Grupo de pequenos bichos ágeis das encostas de Targon que roubam frutas secas e colheres brilhantes das mochilas dos peregrinos distraídos.
-**Aparência:** Quatro criaturinhas peludas de orelhas compridas, caudas fofas listradas e patinhas rápidas cheias de farelo de pão.
+**Papel:** Bando de quatro ladrõezinhos peludos das ladeiras pedregosas que cercam mochila aberta em distrações combinadas para bater queijo seco, anzol brilhante e botão de latão.
+**Aparência:** Quatro criaturas miúdas de focinho chato, pelo castanho-avermelhado cheio de carrapicho, cauda pelada na ponta e uma fivela enferrujada roubada enfiada no rabo do chefe.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Bando de criaturas travessas das encostas de Monte Targon que irritam os Peregrinos da Montanha e a Faiscóloga Avoada; vez ou outra dividem esconderijos com a Pestinha Estelar perto das trilhas de Zoe.
-**Voz:** Trocam apenas gritinhos agudos e risadas miúdas enquanto passam uma maçã roubada de mão em mão. O menor segura uma colher de prata acima da cabeça.
-**Fonte:** lor/set3/03MT001
-- "(Gritinhos animados ecoam atrás da pedra enquanto quatro rabos peludos somem levando o queijo da mochila.)"
+**Laços:** Vivem escondidos entre as fendas perto de Aldeias Rakkor (Encosta de Targon) em Monte Targon, virando dor de cabeça para os Peregrinos da Montanha e para a Faiscóloga Avoada. De vez em quando dividem toca com a Pestinha Estelar.
+**Voz:** Não falam; soltam assobios curtos e estalos de dente enquanto passam o pão roubado em corrente. O maior ergue uma colher amassada como se fosse troféu.
+**Fonte:** criação do jogo
+- "(Quatro estalos rápidos soam atrás do barril e, quando o viajante vira, o pedaço de queijo e a colher já sumiram.)"
 
 ## RUN-CRT-estrelacornio-inexperiente — Estrelacórnio Inexperiente
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Potro jovem de chifre brilhante que acompanha pastores pelas trilhas baixas da montanha aprendendo a equilibrar o passo nas pedras soltas.
-**Aparência:** Pequeno unicórnio claro de crina salpicada de pontos luminosos, cascos miúdos desajeitados e olhos grandes curiosos cheirando tudo pela frente.
+**Papel:** Potrinho claro das rampas baixas que segue pastores atrás de torrão de sal e ainda escorrega quando tenta galopar nos cascalhos molhados da neblina.
+**Aparência:** Equino baixinho de pelo creme salpicado de cinza, chifre curto e torto morno ao toque, orelhas grandes demais para a cabeça e cascos miúdos que fazem barulho desajeitado na pedra.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Potro celeste das encostas baixas de Monte Targon criado sob o cuidado de Soraka e da Pastora de Estrelas; aprende a percorrer pedras soltas seguindo o brilho do Estrelacórnio Resplandecente.
-**Voz:** Solta apenas relinchos finos e batidinhas impacientes de casco quando quer atenção ou cenoura. Abaixa a cabeça encostando o chifre morno na palma aberta.
-**Fonte:** lor/set3/03MT007
-- "(O potrinho dá um salto torto sobre a pedra e encosta o focinho no bolso do viajante atrás de açúcar.)"
+**Laços:** Cresce nas pastagens de Aldeias Rakkor (Encosta de Targon) em Monte Targon sob cuidado constante de Soraka e da Pastora de Estrelas. Imita cada curva que o Estrelacórnio Resplandecente faz na ladeira.
+**Voz:** Solta bufinhos agudos e raspa a terra seca quando sente cheiro de maçã no bolso alheio. Encosta a testa quente no punho de quem fica parado.
+**Fonte:** criação do jogo
+- "(O potro tropeça na pedra solta, sacode a crina clara e espicha o focinho direto na bolsa de frutas secas.)"
 
 ## RUN-CRT-arbitro-do-pico — Árbitro do Pico
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: S · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guardião silencioso dos degraus mais altos da montanha que julga quem ainda tem fôlego e coração firme para continuar a escalada até o cume.
-**Aparência:** Guerreiro alto envolto em manto azul-noite gasto pelo vento frio, máscara metálica lisa e lança longa apoiada imóvel diante da trilha.
+**Papel:** Guardião antigo dos degraus mais estreitos acima das nuvens que pesa o fôlego e a intenção de quem quer chegar ao topo; mentira ou pressa paga preço na hora.
+**Aparência:** Figura esbelta e alta em sobrecasaca de couro acinzentado surrada pelo gelo, chapéu largo de aba dura sem enfeite, máscara de cobre verdete sem boca e uma haste de ferro com contrapeso de balança.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Guardião silencioso dos degraus superiores de Monte Targon ligado aos testes dos Aspectos como Taric, Leona e Diana; avalia a firmeza de escaladores como o Viajante Tyari antes do cume.
-**Voz:** Serena e curta, não empurra ninguém para cima nem consola quem desiste na metade da pedra. Bate a ponta da lança uma vez na rocha gelada.
-**Fonte:** lor/set3/03MT012
-- "O ar acima dessa curva cobra cada mentira que você conta pra si mesmo. Sobe só se o passo estiver limpo."
+**Laços:** Vigia o limite superior acima de Aldeias Rakkor (Encosta de Targon) em Monte Targon, nos mesmos degraus cruzados por Taric, Leona e Diana. Mede se escaladores como o Viajante Tyari têm perna limpa para continuar.
+**Voz:** Grave, sem pressa e sem dó, não aconselha nem segura ninguém pela manga quando a força acaba. Encosta a ponta da haste de ferro numa marca cavada na pedra.
+**Fonte:** criação do jogo
+- "Aqui o vento cobra cada história inventada lá embaixo. Só passa dessa laje quem ainda aguenta o próprio peso."
 
 ## RUN-CRT-arauta-dos-dragoes — Arauta dos Dragões
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Estudiosa das encostas de Targon que acende fogueiras de sinalização nos penhascos para avisar as aldeias quando grandes dragões cruzam o céu.
-**Aparência:** Mulher magra de capa alaranjada marcada de cinza, flauta curta de osso no pescoço e caderno cheio de rotas de voo no cinto.
+**Papel:** Vigia magrela das pontas rochosas que passa o turno alimentando tachos de alcatrão seco para mandar sinal de fumaça quando bandos de asas grandes atravessam as nuvens.
+**Aparência:** Mulher alta de jaqueta de lona alaranjada manchada de fuligem, óculos de aro grosso contra cinza, lenço xadrez na boca e uma trombeta curta de casco de tartaruga pendurada no cinto.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Observadora dos penhascos de Monte Targon que vigia o voo de dragões celestiais ligados a Aurelion Sol e de feras antigas; alerta as aldeias Rakkor e o Vovô Rumul sobre tempestades de fogo.
-**Voz:** Clara e apressada, olha mais para as nuvens do que para o chão enquanto fala. Ergue a mão fazendo sombra sobre os olhos para contar as asas ao longe.
-**Fonte:** lor/set3/03MT014
-- "Não é tempestade fechando o sol, pessoal — são três asas grandes passando pro oeste. Recolham as ovelhas por uma hora."
+**Laços:** Acompanha dos paredões de Aldeias Rakkor (Encosta de Targon) o trânsito pesado de asas celestes ligadas a Aurelion Sol em Monte Targon. Sempre avisa Vovô Rumul primeiro quando o vento traz cheiro de escama quente.
+**Voz:** Direta e esbaforida, responde olhando para o céu mais do que para quem está na mesa. Faz concha com a mão sobre o olho esquerdo para contar sombras no horizonte.
+**Fonte:** criação do jogo
+- "Aquilo não é nuvem de chuva fechando a serra: são quatro asas passando baixo. Fecha os galinheiros e cobre a palha seca."
 
 ## RUN-CRT-esmagador-assustado — Esmagador Assustado
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Gigante tímido das cavernas rochosas que prefere ficar escondido atrás de pedregulhos grandes mas derruba avalanches inteiras quando entra em pânico.
-**Aparência:** Criatura enorme e encolhida de pele pedregosa cinzenta, olhos redondos arregalados e mãos imensas cobrindo o rosto ao menor barulho.
+**Papel:** Colosso tímido de cascalho solto que passa o dia agachado no fundo das grutas, mas dispara derrubando meio barranco quando alguém bate panela ou grita perto dele.
+**Aparência:** Corpo largo e curvado feito de pedregulhos cinza unidos por barro úmido, joelhos enormes cheios de musgo, nariz chato que esfarela areia e braços grossos dobrados sempre na frente da cara.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Gigante tímido das cavernas de Monte Targon que evita os rituais armados dos Solari e dos Lunari; acalma-se apenas com a voz mansa de Soraka e com a paciência do Mentor das Pedras.
-**Voz:** Grossa e trêmula, pede desculpa baixinho toda vez que um passo seu faz cair pedras na trilha. Encolhe os ombros gigantes atrás de uma rocha menor que ele.
-**Fonte:** lor/set3/03MT016
-- "Desculpa, desculpa! Não grita comigo que eu me assusto e acabo quebrando o caminho de novo!"
+**Laços:** Esconde-se nas cavernas de Aldeias Rakkor (Encosta de Targon) para fugir da barulheira armada de Monte Targon. Só perde o tremor quando ouve o jeito manso de Soraka e os conselhos práticos do Mentor das Pedras.
+**Voz:** Grave como tambor frouxo e toda tremida, pede perdão a cada pedregulho que rola de seus ombros. Encolhe as costas tentando sumir atrás de um tronco menor que seu pé.
+**Fonte:** criação do jogo
+- "Foi mal, foi mal mesmo! Não acende esse foguete perto da gruta que minhas pernas disparam e entopem a estrada."
 
 ## RUN-CRT-estrelacornio-resplandecente — Estrelacórnio Resplandecente
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Unicórnio adulto de luz mansa que guia caravanas perdidas na névoa noturna das montanhas mantendo feras afastadas com seu brilho claro.
-**Aparência:** Corcel alto branco-azulado de chifre comprido luminoso, crina flutuando leve na brisa fria e passos limpos que não afundam na neve.
+**Papel:** Corcel adulto das encostas altas cujo chifre acende feito lanterna de proa na neblina cerrada, segurando o passo da caravana longe das fendas sem deixar bicho bravo chegar perto.
+**Aparência:** Garanhão alto de pelo cinza-pérola quase translúcido na barriga, cascos de ferro natural que não afundam na neve macia e um chifre espiralado dourado que esquenta quando há precipício adiante.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Unicórnio adulto dos caminhos celestes de Monte Targon que acompanha as jornadas de cura de Soraka; protege o Estrelacórnio Inexperiente e guia Peregrinos da Montanha na névoa fechada.
-**Voz:** Responde com um relincho limpo e suave que acalma cavalos assustados na estrada escura. Inclina o pescoço iluminando a curva perigosa do penhasco.
-**Fonte:** lor/set3/03MT020
-- "(Um brilho branco manso abre a neblina na curva da encosta enquanto o animal espera os viajantes alcançarem o passo.)"
+**Laços:** Acompanha as trilhas frias de Aldeias Rakkor (Encosta de Targon) junto às andanças de Soraka em Monte Targon. Ensina o passo limpo ao Estrelacórnio Inexperiente e abre caminho para Peregrinos da Montanha quando a serra fecha.
+**Voz:** Emite um relincho grave e limpo que acalma mulas espantadas no escuro. Para bem na beira da curva virando o chifre para iluminar a vala abaixo.
+**Fonte:** criação do jogo
+- "(Um clarão quente rasga a neblina na curva estreita enquanto o corcel bate o casco duas vezes apontando a borda segura.)"
 
 ## RUN-CRT-rahvun-a-lanca-da-alvorada — Rahvun, a Lança da Alvorada
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Veterano respeitado dos Solari que treina recrutas no pátio do templo e carrega a lança solar na frente das procissões e batalhas da montanha.
-**Aparência:** Homem maduro de barba grisalha bem cuidada, armadura dourada riscada de uso, manto vermelho firme e lança comprida brilhando quente.
+**Papel:** Instrutor calejado da guarda diurna que bate ponto no pátio do templo desde antes da neblina levantar, formando os novos soldados e levando o arpão de bronze na frente das marchas.
+**Aparência:** Homem corpulento de cabeça raspada, queixo largo com cicatriz antiga de corda, gibão de couro marrom-escuro sobre malha de bronze opaco e um arpão comprido com ponta de cobre polida.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Veterano respeitado dos Solari em Monte Targon e braço direito de Leona na instrução da guarda do templo; forma a Escudeira Solari e o Soldado Solari enquanto persegue a resistência Lunari de Diana.
-**Voz:** Forte, calorosa e segura, fala como professor severo que nunca abandona um aluno no meio da tempestade. Crava o cabo da lança na pedra com firmeza.
-**Fonte:** lor/set3/03MT026
-- "Mesmo quando a nuvem fecha o céu inteiro, o sol continua lá em cima. Endireita esse escudo e marcha comigo!"
+**Laços:** Braço firme de Leona na guarda da Ordem Solari em Aldeias Rakkor (Encosta de Targon), dentro de Monte Targon. Treina a Escudeira Solari e o Soldado Solari com rigidez de Veterano e fecha o cerco aos seguidores de Diana.
+**Voz:** Potente e seca, briga com quem cochila na fileira mas não deixa ninguém para trás na nevasca. Bate o cabo do arpão na laje para acertar o passo.
+**Fonte:** criação do jogo
+- "Nuvem grossa não apaga o sol lá em cima. Endireita esse escudo antes que o frio congele tua mão no cabo."
 
 ## RUN-CRT-escudeira-solari — Escudeira Solari
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Soldado disciplinada da guarda do templo que mantém os escudos alinhados nos degraus da montanha garantindo a segurança dos peregrinos diurnos.
-**Aparência:** Mulher firme de cabelos presos sob elmo dourado aberto, escudo redondo polido no braço esquerdo e manto curto ocre sobre cota leve.
+**Papel:** Sentinela de fileira da guarda do templo que segura o broquel firme nos degraus quentes, organizando fila de peregrino e cortando briga de porto seco antes que vire tumulto.
+**Aparência:** Mulher enxuta de cabelo castanho em trança curta batendo na gola, jaquetão acolchoado bege com ombreiras de latão amassado, cinto largo de fivela dupla e um broquel pesado de madeira forrada.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Combatente disciplinada do templo Solari em Monte Targon treinada sob a lança de Rahvun e o exemplo de Leona; protege procissões das aldeias Rakkor e vigia estradas contra emboscadas Lunari.
-**Voz:** Direta e calma, dá instruções simples de fila para quem chega sem fôlego da subida. Bate duas vezes o punho no aro do escudo.
-**Fonte:** lor/set3/03MT028
-- "Quem trouxe água descansa à direita; quem precisa de curativo segue direto pro pátio interno antes do sol baixar."
+**Laços:** Bate ponto nos acessos de Aldeias Rakkor (Encosta de Targon) seguindo o exemplo de Leona e a disciplina da Ordem Solari em Monte Targon. Escolta caravanas subindo a encosta quando há sinal de emboscada noturna.
+**Voz:** Prática e calma, repete orientação de fila sem levantar a voz mais que o necessário. Dá duas batidinhas secas de nó de dedo no aro do broquel.
+**Fonte:** criação do jogo
+- "Água e descanso ficam à direita do arco. Quem trouxe tornozelo torcido sobe direto para o pátio antes que a porta feche."
 
 ## RUN-CRT-pastora-de-estrelas — Pastora de Estrelas
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cuida de rebanhos de animais celestes mansos nos campos altos da encosta trocando leite morno e lã clara com os viajantes que sobem o caminho.
-**Aparência:** Mulher tranquila de manto azul gasto, cajado curvo simples de madeira clara e pequeno cesto de sal grosso pendurado no braço.
+**Papel:** Criadora sossegada dos campos frios da encosta que ordenha bichos luminosos ao pé da nascente, trocando leite morno e lã seca por agulha, barbante e farinha com os viajantes.
+**Aparência:** Senhora baixa de tranças prateadas presas por lenço verde-musgo, avental grosso de flanela listrada, botas altas de feltro e um balde de estanho amassado apoiado no quadril.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Criadora dos campos altos de Monte Targon ligada ao cuidado de Soraka pelos animais celestes; abastece a Doadora de Dádivas e os Peregrinos da Montanha com leite morno e lã.
-**Voz:** Suave e paciente, fala devagar sem pressa de cidade grande enquanto observa os bichos pastarem. Estala a língua baixinho chamando um potrinho distraído.
-**Fonte:** lor/set3/03MT029
-- "Se quiser encher o cantil na fonte limpa, pode ir — só não faz barulho perto dos animais que acabaram de deitar."
+**Laços:** Segue a rotina tranquila de Aldeias Rakkor (Encosta de Targon) em Monte Targon sob o jeito paciente de Soraka. Manda leite quente e lã para a Doadora de Dádivas e para os Peregrinos da Montanha que sobem cansados.
+**Voz:** Pausada e mansa, conversa como quem nunca perdeu barco por causa de atraso. Dá um assovio curto e baixo quando um filhote se afasta da bica.
+**Fonte:** criação do jogo
+- "Enche o cantil na bica de cima que é mais doce. Só não arrasta panela aqui perto que os bichos acabaram de deitar."
 
 ## RUN-CRT-contempladora-de-estrelas — Contempladora de Estrelas
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Passa as noites frias nos terraços altos anotando constelações e mudanças no céu para orientar navegadores que chegam ao pé da montanha.
-**Aparência:** Jovem magra envolta em xale grosso escuro, astrolábio de latão nas mãos, olhos cansados de vigília e caderno aberto sobre o joelho.
+**Papel:** Vigília de telhado que vara as noites secas anotando mudas no céu e atrasos de constelação, vendendo previsão limpa para capitães e barqueiros que chegam ao pé da serra.
+**Aparência:** Moça magra de blusão de lã bordô furado nos cotovelos, touca de tricô caída até a sobrancelha, balestilha de madeira e marfim presa no ombro e dedos manchados de carvão.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Astrônoma das encostas de Monte Targon que observa constelações moldadas por Aurelion Sol e sinais dos Aspectos; divide anotações com a Artista Sonhadora e orienta viajantes das aldeias Rakkor.
-**Voz:** Calma e distraída, às vezes responde olhando para cima antes de lembrar que o visitante está ao lado. Aponta um ponto claro acima do horizonte com o lápis.
-**Fonte:** lor/set3/03MT030
-- "Aquelas três estrelas sumiram cedo demais hoje. Se o teu navio for cruzar o estreito essa semana, reforça as velas."
+**Laços:** Passa o inverno nos terraços de Aldeias Rakkor (Encosta de Targon) estudando os sinais que Aurelion Sol risca acima de Monte Targon. Troca cadernos rabiscados com a Artista Sonhadora antes do amanhecer.
+**Voz:** Desligada e calma, costuma responder primeiro ao céu e só depois olhar para quem perguntou. Risca o papel com o toco de carvão sem desviar os olhos.
+**Fonte:** criação do jogo
+- "Três pontos da constelação do sul apagaram cedo hoje. Se for sair do porto antes da sexta, costura a vela reserva."
 
 ## RUN-CRT-vovo-rumul — Vovô Rumul
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Velho pastor querido nas aldeias Rakkor que conhece todas as lendas antigas da montanha e oferece sopa quente a qualquer forasteiro congelado.
-**Aparência:** Ancião baixo de rosto cheio de rugas fundas, gorro grosso de lã, manto remendado quente e bengala torta polida por décadas de uso.
+**Papel:** Velho pastor querido das cabanas da encosta que sabe os nomes antigos das pedras, remenda capa rasgada e mantém um caldeirão de sopa fumegando para quem chega com o pé dormente.
+**Aparência:** Senhor barrigudo e careca de costeletas brancas grossas, avental de pano xadrez sujo de farinha, colete de couro de bode e uma concha de madeira escura que nunca larga da mão.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Ancião querido das aldeias Rakkor em Monte Targon que acolhe escaladores como o Viajante Tyari e jovens da tribo de Pantheon; lembra histórias anteriores à briga aberta entre Solari e Lunari.
-**Voz:** Acolhedora, rouca e cheia de paciência, conta histórias compridas enquanto corta pão duro em fatias iguais. Bate leve com a bengala num banquinho vazio convidando a sentar.
-**Fonte:** lor/set3/03MT033
-- "Senta perto do braseiro, meu filho! A montanha não vai sair do lugar enquanto você toma uma tigela quente."
+**Laços:** Acolhe quem sobe Aldeias Rakkor (Encosta de Targon) em Monte Targon, como o Viajante Tyari e gente da antiga aldeia de Pantheon. Guarda histórias do tempo em que as facções da serra dividiam a mesma fogueira.
+**Voz:** Rouca, quente e cheia de desvio, repete conselho bom enquanto fatia pão duro na tábua. Bate com a concha no banquinho livre ao lado do fogo.
+**Fonte:** criação do jogo
+- "Puxa o banco e toma uma tigela antes de falar bobagem. A serra espera ali fora até amanhã, teu estômago não."
 
 ## RUN-CRT-brilhoboleta — Brilhoboleta
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Inseto luminoso grande das encostas claras que acompanha viajantes exaustos durante a noite iluminando degraus quebrados sem pedir nada.
-**Aparência:** Mariposa larga de asas translúcidas azul-douradas deixando poeira leve brilhante onde pousa por alguns segundos.
+**Papel:** Inseto noturno enorme das ravinas quentes que acompanha caminhantes sem lanterna até o fim da escadaria, acendendo degraus soltos com uma poeira morna sem cobrar nada.
+**Aparência:** Mariposa larga de asas grossas cor de âmbar-claro com bordas riscadas de preto, antenas curtas plumosas e abdômen pálido que solta clarões suaves quando sente vento de fenda.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Inseto luminoso das encostas de Monte Targon que segue as trilhas abertas por Taric, Soraka e pela Doadora de Dádivas; guia peregrinos cansados na subida noturna longe dos penhascos.
-**Voz:** Silenciosa; apenas o bater suave das asas acende pequenos pontos claros diante das botas na trilha escura. Pousa de leve na aba do chapéu do guia.
-**Fonte:** lor/set3/03MT040
-- "(As asas claras piscam duas vezes acima da pedra solta, revelando a fenda antes do próximo passo.)"
+**Laços:** Ronda as encostas de Aldeias Rakkor (Encosta de Targon) em Monte Targon atrás do cheiro das ervas levadas por Soraka, Taric e pela Doadora de Dádivas. Mostra buraco de pedra para peregrinos na descida da noite.
+**Voz:** Silenciosa; o único sinal é o bater macio das asas acendendo faíscas pálidas à frente das botas. Costuma pousar na ponta do cajado do guia cansado.
+**Fonte:** criação do jogo
+- "(As asas cor de âmbar piscam devagar sobre a laje rachada, marcando a fenda funda antes que a bota escorregue.)"
 
 ## RUN-CRT-mentor-das-pedras — Mentor das Pedras
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Yordle calmo das trilhas rochosas que ensina escaladores novatos a escolher apoios firmes e respeitar o peso da própria mochila na subida.
-**Aparência:** Yordle robusto de barba cinza curta, cajado de escalada com ponta de ferro, botas grossas e duas pedrinhas lisas girando na palma.
+**Papel:** Anãozinho teimoso das escarpas que testa sola de bota, ensina a dosar carga de mochila e obriga escalador apressado a ouvir o som da pedra antes de firmar o joelho.
+**Aparência:** Homem baixinho de cavanhaque ralo e chapéu de couro mole preso por barbante, macacão de brim grosso cheio de cordas finas, prumo de chumbo no pescoço e um martelinho de testar rocha na cinta.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Yordle sábio das escarpas de Monte Targon amigo de Taric e do Vovô Rumul; ensina escaladores jovens e o Viajante Tyari a ler a rocha sem se perder nas brigas de Solari e Lunari.
-**Voz:** Prática e seca, corta ansiedade de alpinista apressado com conselho simples de equilíbrio. Bate uma pedra lisa na outra num estalo curto.
-**Fonte:** lor/set3/03MT041
-- "Quem sobe correndo escorrega na metade. Testa a pedra com o pé primeiro e deixa o orgulho lá embaixo no acampamento."
+**Laços:** Orienta novatos em Aldeias Rakkor (Encosta de Targon) perto das passagens ligadas a Bandópolis em Monte Targon. Troca café ralo com Vovô Rumul, respeita Taric e ensina o Viajante Tyari a respeitar o terreno.
+**Voz:** Seca e prática, desmonta ansiedade de alpinista novo com duas pancadas no chão. Balança o prumo de chumbo no ar para mostrar a inclinação ruim.
+**Fonte:** criação do jogo
+- "Quem sobe correndo desce de maca. Bate com a bota na pedra duas vezes e deixa a pressa lá no cais."
 
 ## RUN-CRT-guardiao-do-sol — Guardião do Sol
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Patrulha os portões do templo Solari sob sol forte garantindo que nenhuma briga entre facções da encosta chegue aos degraus sagrados.
-**Aparência:** Guerreiro alto de elmo fechado dourado, capa clara empoeirada, lança curta e escudo redondo grosso preso no antebraço.
+**Papel:** Sentinela graduado dos portões do templo que segura o arco sul sob sol a pino, barrando ferro nu e evitando que rixa de estrada vire sangue nos degraus.
+**Aparência:** Homem alto de pele bronzeada, barba curta bem aparada, casaco de linho branco sem manga sobre peitoral de latão escovado, sandália grossa de couro e um bastão ferrado na vertical.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Sentinela firme dos portões Solari em Monte Targon subordinado a Leona e Rahvun; trabalha ao lado do Soldado Solari para impedir que agentes de Diana e Aphelios entrem no santuário.
-**Voz:** Grave e comedida, mantém a postura rígida mas orienta viajantes perdidos com clareza. Dá um passo firme à frente marcando o limite do pátio.
-**Fonte:** lor/set3/03MT044
-- "Peregrinos entram pela arcada sul. Quem trouxe arma de ferro deixa encostada com a guarda até terminar a prece."
+**Laços:** Responde direto a Leona na guarda da Ordem Solari em Aldeias Rakkor (Encosta de Targon), dentro de Monte Targon. Divide turno com o Soldado Solari para barrar infiltrados ligados a Diana e Aphelios.
+**Voz:** Comedida e firme, fala baixo mas ocupa o vão inteiro da porta sem abrir fresta. Dá um passo curto para a esquerda bloqueando o acesso armado.
+**Fonte:** criação do jogo
+- "Peregrino sem lâmina entra pela direita. Facão, chuço e besta ficam na estaca da guarda até o sino tocar saída."
 
 ## RUN-CRT-cygnus-o-cacador-da-lua — Cygnus, o Caçador da Lua
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
