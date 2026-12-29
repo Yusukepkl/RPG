@@ -308,178 +308,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-annie-escudo-fundido — Escudo Fundido (Annie E)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 3 · rank: B · campeão: Annie · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma crosta quente envolve Annie ou um aliado — e também Tibbers quando tá fora — segurando parte da pancada, acelerando a corrida e devolvendo uma língua de fogo em quem ousar bater ou atirar nela.
-**Custo e limite:** A proteção é fina e some depressa diante de pancadas pesadas seguidas; serve bem contra arranhões e tiros miúdos, mas não segura um golpe cheio de frente.
+**Efeito narrativo:** Uma película de brasa espessa fecha o corpo de Annie ou de um parceiro de convés — e alcança também o bicho de breu quando ele está de pé. Além de segurar parte da bordoada, apressa os calcanhares e devolve uma lambida de fogo em quem bate ou dispara de perto.
+**Custo e limite:** A camada aguenta pouco castigo seguido e racha num tapa pesado de frente. Funciona para cortar faísca, estilhaço e arranhão de tiroteio curto, mas deixa o peito descoberto contra uma investida cheia.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Annie#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-annie-invocar-tibbers — Invocar: Tibbers (Annie R)
 `sistema: mana · escola: Arcanismo das Runas Globais · estágio: 5 · rank: A · campeão: Annie · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Annie abre o chão num estouro de fogo e desperta Tibbers em corpo enorme de pelo em brasa; o urso esmaga quem estava no ponto da queda, queima quem fica colado e entra em fúria violenta se alguém ferir ou derrubar a dona.
-**Custo e limite:** Fora do impacto inicial, o bicho anda a pé e pode ser atraído para longe ou amarrado longe da troca; sem o estouro da queda acertar gente junta, parte da ameaça se dissolve na perseguição.
+**Efeito narrativo:** Annie abre uma fenda quente no chão e despeja do clarão um bicho parrudo de breu e estopa acesa. A queda amassa quem estava na roda, a pelagem queima qualquer um que cola no flanco, e o monstro vira fera doida se alguém derrubar ou ferir quem o chamou.
+**Custo e limite:** Passado o tranco da chegada, a criatura precisa andar no passo curto dela e pode ser puxada para longe da briga com isca ou corrente. Se o estouro inicial cair em terra limpa, metade da graça se gasta só perseguindo quem já fugiu.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Annie#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aphelios-o-assassino-e-a-profetisa — O Assassino e a Profetisa (Aphelios P)
 `sistema: mana · escola: Ordem Lunari · estágio: 1 · rank: B · campeão: Aphelios · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Em silêncio absoluto, Aphelios recebe da irmã Alune cinco armas de pedra lunar em fila — rifle, foice, canhão pesado, lança-chamas e bumerangue de lâmina — empunhando duas por vez enquanto cada tiro gasta a munição própria e gira a fila ao zerar. No treino entre trocas, afia peso, ritmo ou corte das armas.
-**Custo e limite:** Não escolhe livremente qual arma chega da fila e precisa se adaptar ao par que sobrou nas mãos; entrar em choque pesado justo quando a arma ideal tá prestes a secar desarruma o plano inteiro.
+**Efeito narrativo:** Calado do começo ao fim, Aphelios recebe por um sussurro distante cinco armas de pedra pálida em rodízio: fuzil comprido, foice curta, canhão travador, maçarico largo e disco de lâmina. Ele leva sempre um par nas mãos; cada disparo gasta a carga daquela peça e puxa a próxima da fila quando seca, enquanto o treino entre viagens melhora peso, cadência ou fio.
+**Custo e limite:** Não dá para pinçar a ferramenta que quiser na hora do aperto, e a briga cobra jogo de cintura com o par que caiu no colo. Começar uma abordagem justo quando a arma favorita está nas últimas vira o plano inteiro de cabeça para baixo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Aphelios#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aphelios-habilidades-da-arma — Habilidades da arma (Aphelios Q)
 `sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: A · campeão: Aphelios · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O disparo muda totalmente conforme a pedra lunar da mão principal: o rifle longo marca e permite tiro distante com a arma reserva; a foice gira curando e acelerando o passo; o canhão trava no chão quem tá marcado; o lança-chamas abre um cone que emenda golpes da reserva; e o bumerangue planta uma torreta fixa.
-**Custo e limite:** Cada efeito consome munição própria além do fôlego arcano e depende diretamente da combinação que está ativa na mão secundária; uma torreta plantada fora de alcance ou um enraizamento sem marca no alvo rende quase nada.
+**Efeito narrativo:** Cada peça muda o truque conforme a pedra pálida da mão da frente: o fuzil deixa marca e abre tiro longo com a reserva; a foice gira puxando fôlego e ligeireza; o canhão trava no chão quem recebeu tiro; o maçarico varre um cone que engata rajada da outra arma; e o disco finca uma torre quieta no piso.
+**Custo e limite:** O efeito morde tanto a munição própria quanto o fôlego arcano, e quase sempre depende da segunda arma que ficou nas costas. Plantar a torre num canto morto ou tentar travar quem não tem marca gasta bala à toa.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Aphelios#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aphelios-fase — Fase (Aphelios W)
 `sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: A · campeão: Aphelios · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Num giro seco de pulso, Aphelios troca a arma que segura à frente pela reserva presa às costas, mudando alcance, cadência e tipo de disparo no meio da mesma troca de golpes.
-**Custo e limite:** Não concede nenhuma cura, escudo ou salto de fuga; apenas alterna entre duas armas já gastas, e trocar no impulso pode entregar o tiro errado bem na hora do duelo.
+**Efeito narrativo:** Com uma torção seca de punho, Aphelios joga a arma ativa para as costas e puxa a reserva direto à frente. Alcance, cadência e tipo de ferimento viram pelo avesso no meio da mesma troca de tiros.
+**Custo e limite:** Não entrega cura, couraça nem passo de fuga. Serve só para alternar o par que já está gasto nas mãos, e girar o ombro no susto bota o cano errado de cara para o inimigo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Aphelios#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aphelios-sistema-de-ordenacao-de-armas — Sistema de Ordenação de Armas (Aphelios E)
 `sistema: mana · escola: Ordem Lunari · estágio: 3 · rank: A · campeão: Aphelios · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O brilho pálido nos ombros e na lâmina revela sem uma palavra qual é a próxima arma lunar que vai cair da fila assim que a munição da atual acabar, deixando o atirador acertar a ordem das duplas antes da briga começar.
-**Custo e limite:** Não dispara nada, não fere ninguém e não pula a ordem já marcada; se o combate se estender fora do ritmo previsto, ele vai receber exatamente a arma que não queria naquela hora.
+**Efeito narrativo:** Um risco claro nos ombros e no aço avisa, sem gastar saliva, qual das cinco armas entra no rodízio assim que a peça atual secar. Com essa leitura fria, o atirador acerta a ordem da fila antes mesmo de subir no cais.
+**Custo e limite:** Não dispara, não rasga nada e não pula peça nenhuma da fila já marcada. Quando o tumulto foge do ritmo previsto, ele engole exatamente a arma torta que menos servia para aquela hora.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Aphelios#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aphelios-vigilia-do-plenilunio — Vigília do Plenilúnio (Aphelios R)
 `sistema: mana · escola: Ordem Lunari · estágio: 5 · rank: S · campeão: Aphelios · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aphelios dispara uma lua de luz prateada que explode ao acertar um rival firme e solta em seguida um ataque reforçado da arma principal sobre todos no clarão — seja marca de longa distância, cura robusta, raízes presas no pé, estouro de fogo em leque ou lâminas rodeando o corpo.
-**Custo e limite:** O projétil lunar viaja em linha reta visível e passa direto se errar inimigo de carne firme, sem estourar em tropa miúda; disparar com a arma errada na mão principal desperdiça quase todo o ganho do momento.
+**Efeito narrativo:** Aphelios dispara um projétil redondo de luz clara que estoura no primeiro adversário firme e manda, logo em seguida, um golpe reforçado da arma da frente em todo mundo no clarão — tiro marcado de longe, boa puxada de fôlego, raízes travando botas, labareda em leque ou lâminas girando junto ao corpo.
+**Custo e limite:** O tiro voa reto, acende a rota e ignora gente miúda pelo caminho, passando vazio se errar combatente de carne dura. Soltar essa peça com a arma errada na frente joga no mar quase todo o peso do ataque.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Aphelios#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ashe-tiro-congelado — Tiro Congelado (Ashe P)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 1 · rank: B · campeão: Ashe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada flecha e feitiço de Ashe cobre o alvo com geada fina que trava o passo e dificulta qualquer fuga. Em quem já carrega esse frio, a seta seguinte morde ainda mais fundo, e os tiros mais certeiros engrossam ainda mais a camada de gelo nas pernas da presa.
-**Custo e limite:** A friagem pesa o andar mas não impede ninguém de responder ao fogo ou usar saltos; sem o primeiro tiro para preparar a pele da vítima, o golpe extra não acontece e a arqueira precisa se manter longe da linha curta.
+**Efeito narrativo:** Toda seta e truque de Ashe deixa uma camada rala de geada sobre o alvo, pesando as botas de quem pensa em correr. Em corpo já gelado a flecha seguinte belisca mais fundo, e os acertos cheios engrossam a crosta até quase pregar a presa no tabuado.
+**Custo e limite:** O frio trava a passada, mas não amarra braço nem impede ninguém de responder ao tiro ou pular fora. Sem a primeira flecha para preparar a pele, o golpe extra não aparece e a arqueira tem de guardar distância.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ashe#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ashe-concentracao — Concentração (Ashe Q)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: A · campeão: Ashe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Acertando tiros em sequência, Ashe acumula foco no arco até encher o pulso; ao liberar a postura, dispara rajadas velozes de várias flechas numa só puxada, transformando cada disparo em chuva cerrada de gelo.
-**Custo e limite:** Não liga sem antes construir o foco batendo em alvos vivos, e a concentração se desmancha se ela parar de atirar por muito tempo; durante a rajada o recuo dos braços exige que ela continue quase plantada em boa posição.
+**Efeito narrativo:** Engatando acertos seguidos, Ashe junta firmeza no pulso até o arco vibrar baixo. Quando solta a postura, cada puxada despeja um punhado fechado de setas de uma vez, virando chuva densa e fria sobre o mesmo corredor.
+**Custo e limite:** A postura só acende depois de acertar carne viva em cadência e esfria depressa se ela ficar sem alvo. Durante a rajada, o recuo nos ombros pede pé plantado em terreno limpo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ashe#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ashe-rajada — Rajada (Ashe W)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: A · campeão: Ashe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ashe estica a corda e solta um leque largo de setas congeladas que varre o corredor à frente, marcando com geada cada inimigo encontrado na abertura e abrindo espaço para segurar grupos inteiros.
-**Custo e limite:** Cada flecha para no primeiro obstáculo, árvore ou soldado no caminho, e ninguém sofre impacto de mais de uma seta no mesmo leque; quem se esconde atrás de tropa fecha a passagem antes de a mira alcançar o alvo real.
+**Efeito narrativo:** Ashe abre os braços e despeja um leque largo de setas geladas pela frente do convés ou da estrada. Cada inimigo tocado ganha geada nas pernas, segurando o passo de bandos inteiros que tentam fechar espaço.
+**Custo e limite:** Cada seta morre no primeiro barril, escudo ou soldado que atravessa, e ninguém leva duas flechas do mesmo leque. Quem se enfia atrás da linha de frente fecha a janela antes da mira pegar o alvo principal.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ashe#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ashe-olhar-do-falcao — Olhar do Falcão (Ashe E)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 3 · rank: A · campeão: Ashe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ela liberta um espírito de falcão que cruza grandes distâncias pelo céu, iluminando matas fechadas, esquinas e inimigos escondidos tanto no trajeto quanto no ponto onde para; carrega fôlego para mandar até dois batedores seguidos.
-**Custo e limite:** A ave de gelo não arranha armadura, não empurra e não segura ninguém; soltar o espírito no lado errado deixa o bando no escuro justo quando a emboscada se arma pelas costas.
+**Efeito narrativo:** Ela solta um batedor feito de neve fina e pena branca que risca o céu por léguas, clareando mato fechado, beco escuro e trapaceiro agachado tanto na rota quanto no ponto onde para. O pulso guarda fôlego para mandar dois seguidos.
+**Custo e limite:** A ave não risca casco, não empurra e não segura ninguém no lugar. Apontar para o quadrante errado deixa a tripulação de olhos vendados justo quando a emboscada monta atrás da proa.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ashe#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ashe-flecha-de-cristal-encantada — Flecha de Cristal Encantada (Ashe R)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 5 · rank: S · campeão: Ashe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ashe arma uma seta maciça de cristal puro que cruza todo o campo em linha reta; ao cravar num guerreiro inimigo, congela o infeliz por mais tempo quanto mais longe a flecha voou, espalhando lascas geladas que pesam o passo dos vizinhos.
-**Custo e limite:** Atravessa soldados comuns sem parar, mas não contorna desvios rápidos e some se passar raspando pela lateral; disparada de perto quase não prende o alvo e desperdiça a grande vantagem do tiro longo.
+**Efeito narrativo:** Ashe encosta uma seta bruta de gelo maciço na corda e varre o horizonte em linha reta. Ao cravar num combatente inimigo, paralisa o infeliz por tanto mais tempo quanto maior a distância percorrida, soltando lascas frias que pesam o passo dos vizinhos.
+**Custo e limite:** Ela cruza tropas fracas sem parar, mas não vira em curva e se perde se raspar na lateral de um desvio ágil. Soltada à queima-roupa quase não segura ninguém e estraga o trunfo do tiro longo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Ashe#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aurelion-sol-criador-cosmico — Criador Cósmico (Aurelion Sol P)
 `sistema: mana · escola: Ordem Solari · estágio: 1 · rank: S · campeão: Aurelion Sol · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada vez que os poderes de Aurelion Sol castigam inimigos, o dragão recolhe poeira estelar para o próprio núcleo. Conforme essa reserva cresce, o sopro queima mais forte, o vórtice engole uma faixa maior e a queda da estrela alarga a cratera.
-**Custo e limite:** No começo da jornada a poeira ainda é escassa e o alcance parece tímido demais perto do tamanho da fera; se a luta terminar depressa ou ele errar feitiços sem colher nada, o arsenal permanece modesto.
+**Efeito narrativo:** Sempre que os golpes de Aurelion Sol castigam inimigos, o dragão junta fagulhas douradas no fundo do peito. Quanto mais essa brasinha engrossa, mais o jato queima, mais o sorvedouro puxa de longe e mais larga fica a cratera da queda.
+**Custo e limite:** No início de uma briga a reserva é rala e o alcance parece acanhado perto do tamanho do bicho. Se o embate acabar cedo ou os ataques errarem sem colher nada, o arsenal segue curto.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/AurelionSol#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aurelion-sol-sopro-de-luz — Sopro de Luz (Aurelion Sol Q)
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: SS · campeão: Aurelion Sol · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aurelion Sol abre a mandíbula e mantém um jato contínuo de fogo estelar na direção escolhida; quando o feixe insiste sem soltar no mesmo inimigo, estouros luminosos rompem a carne mais resistente com vigor crescente.
-**Custo e limite:** Enquanto sopra fora do voo, o corpo comprido fica travado no lugar virando alvo fácil para ganchos e atordoamentos; qualquer corte firme na concentração apaga o feixe e obriga o dragão a recomeçar.
+**Efeito narrativo:** Aurelion Sol escancara a bocarra e sustenta um jato fino de fogo branco para onde vira o pescoço. Quando o feixe insiste sem soltar no mesmo corpo, estouros secos arrebentam couro duro e carapaça com força crescente.
+**Custo e limite:** Fora do voo, o corpão fica pregado no lugar e vira isca boa para arpão, rede ou pancada atordoante. Qualquer corte firme no fôlego apaga o jato e força a começar do zero.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/AurelionSol#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aurelion-sol-voo-astral — Voo Astral (Aurelion Sol W)
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: SS · campeão: Aurelion Sol · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O dragão embala em linha reta atravessando paredões, rochedos e rios como se fossem fumaça, prolongando o alcance e fortalecendo o jato de luz enquanto plana; abater um rival devolve fôlego rápido para levantar voo outra vez.
-**Custo e limite:** A rota desliza num traço fixo previsível que não vira de repente para fugir de emboscada; um travamento no ar derruba a asa no ato e deixa Aurelion Sol colado no meio dos inimigos.
+**Efeito narrativo:** O dragão toma impulso em traço reto por cima de muralhas, penhascos e braços de mar como se não houvesse peso algum. Enquanto desliza no alto, o jato alcança mais longe e morde mais duro; derrubar um rival devolve asa para partir de novo.
+**Custo e limite:** A linha do voo não dobra no meio do caminho para fugir de surpresa. Um travamento pesado no ar derruba o dragão no chão e o entrega cercado bem no meio da tropa inimiga.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/AurelionSol#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aurelion-sol-singularidade — Singularidade (Aurelion Sol E)
 `sistema: mana · escola: Ordem Solari · estágio: 3 · rank: SS · campeão: Aurelion Sol · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ele rasga o ar num ponto do campo formando um poço gravitacional que puxa lentamente inimigos para o miolo, atrasa quem tenta correr e engole de vez qualquer oponente já enfraquecido que encostar no centro escuro — rendendo mais poeira estelar.
-**Custo e limite:** O arraste é contínuo porém brando perto da borda externa, permitindo que guerreiros velozes escapem com passo firme ou salto curto; abrir o buraco longe da tropa inimiga só consome reserva à toa.
+**Efeito narrativo:** Ele abre um remoinho escuro num ponto do terreno que puxa devagar quem está por perto para o miolo, freando qualquer corrida. Alvos já por um fio que encostam no olho do buraco são tragados de vez e rendem mais fagulha para a fornalha.
+**Custo e limite:** Perto da borda externa o puxão ainda é manso e gente ágil escapa com passo firme ou salto curto. Abrir o buraco longe da formação inimiga queima energia sem colher nada.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/AurelionSol#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aurelion-sol-estrela-cadente-os-ceus-caem — Estrela Cadente/Os Céus Caem (Aurelion Sol R)
 `sistema: mana · escola: Ordem Solari · estágio: 5 · rank: SSS · campeão: Aurelion Sol · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aurelion Sol despenca uma estrela incandescente sobre a área escolhida, esmagando e atordoando todo mundo abaixo; quando já juntou poeira bastante, convoca um astro colossal que arremessa inimigos ao alto e espalha uma onda quente por enorme extensão.
-**Custo e limite:** O brilho no solo anuncia o ponto de impacto tempo suficiente para gente ligeira sair do miolo antes da pancada; jogar a queda aprimorada em combate disperso desperdiça o maior trunfo do dragão.
+**Efeito narrativo:** Aurelion Sol despenca uma pedra em brasa branca sobre o trecho escolhido, amassando e deixando zonzo quem estava abaixo. Com a fornalha cheia de fagulha, cai uma massa gigante que joga gente para cima e espalha uma onda de choque por quarteirões inteiros.
+**Custo e limite:** O clarão no chão avisa a queda cedo o bastante para gente esperta pular fora do miolo. Gastar a versão cheia contra dois marujos espalhados desperdiça a maior marreta do dragão.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/AurelionSol#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aurora-abjuracao-espiritual — Abjuração Espiritual (Aurora P)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: C · campeão: Aurora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A cada trio seguido de acertos ou feitiços contra o mesmo adversário, Aurora arranca um espírito preso no peito dele, ferindo o alvo, puxando vitalidade para o próprio corpo e ganhando passo leve enquanto desliza entre o mundo visível e o véu.
-**Custo e limite:** Se a troca quebrar antes do terceiro golpe, a marca não vinga e não devolve fôlego nenhum; depender dessa cura em duelo aberto exige permanecer exposta tempo demais para encadear os toques.
+**Efeito narrativo:** No terceiro acerto seguido sobre o mesmo adversário, Aurora arranca uma lasca de bruma viva do peito dele. O puxão fere a vítima, devolve fôlego ao próprio corpo e solta uma leveza nos pés que a ajuda a escorregar da mira.
+**Custo e limite:** Se a troca quebrar antes do terceiro toque, o sinal some e não devolve vigor nenhum. Contar com esse alívio em duelo aberto obriga a ficar descoberta tempo demais para fechar a conta.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Aurora#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aurora-feitico-duplice — Feitiço Dúplice (Aurora Q)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: B · campeão: Aurora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ela dispara uma rajada maldita em linha reta que crava runas em todos que atravessa; com outro gesto, puxa as maldições de volta para o próprio peito, fatiando mais uma vez quem ficou na linha de retorno — com mais estrago em vítimas já machucadas.
-**Custo e limite:** Se ela se mexer mal entre o disparo e o retorno, a linha volta por cima do vazio sem rasgar o alvo marcado; esquecer de puxar a magia antes que o feitiço apague desperdiça metade do golpe.
+**Efeito narrativo:** Ela despeja uma descarga pálida em linha reta que crava marca em todos que atravessa. Com um segundo puxão de mão, chama as marcas de volta direto para o peito, fatiando de novo quem ficou no corredor — com mordida mais funda em gente já machucada.
+**Custo e limite:** Trocar mal de posição entre o disparo e o retorno faz a volta rasgar o ar vazio sem pegar o alvo. Esquecer de puxar antes de o sinal esfriar joga fora metade do estrago.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Aurora#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aurora-atraves-do-veu — Através do Véu (Aurora W)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: B · campeão: Aurora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Num salto curto e ágil, Aurora cruza a fronteira do véu desaparecendo da vista de todos e ganha corrida mais firme por um breve trecho; sempre que ajuda a derrubar um inimigo, a passagem se abre pronta outra vez.
-**Custo e limite:** Atirar ou golpear quebra o sumiço na mesma hora, e áreas de fogo ou rajadas cegas ainda alcançam a silhueta escondida; o salto não vence muralhas grossas nem impede rastreamento por marca prévia.
+**Efeito narrativo:** Num pulo curto e seco, Aurora some na cerração longe da vista de todo mundo e ganha passada larga por alguns fôlegos. Cada vez que ajuda a derrubar um rival, a brecha se reabre pronta para outro sumiço.
+**Custo e limite:** Atirar ou bater rasga o disfarce na mesma hora, e rajadas de área ou chumbo cego ainda pegam a sombra escondida. O salto não vence parede grossa nem corta marca que já estava presa no corpo.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Aurora#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aurora-estranheza — Estranheza (Aurora E)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: B · campeão: Aurora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aurora abre um rasgo estreito do véu diante dos braços, disparando choque espiritual que arranha e pesa as pernas de quem estava ali; o próprio tranco da abertura joga a maga meio passo para trás.
-**Custo e limite:** A faixa de efeito é estreita e falha fácil contra oponentes que circulam pelas laterais; o recuo automático pode empurrá-la para cima de uma armadilha ou para a borda de um penhasco se ela não checar as costas.
+**Efeito narrativo:** Aurora rasga uma fenda estreita diante dos pulsos e manda um estalo frio que corta e pesa as pernas de quem estava ali. O próprio coice do golpe arremessa a conjuradora meio passo para trás.
+**Custo e limite:** O corredor do estalo é fino e falha fácil contra quem roda pelos flancos. O empurrão automático de volta ainda arrisca jogá-la numa armadilha ou borda de trapiche se ela não olhar as costas.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Aurora#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aurora-entre-mundos — Entre Mundos (Aurora R)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: A · campeão: Aurora · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com um pulo largo, Aurora traça uma enorme arena de névoa onde ganha leveza de espírito e pode saltar de um lado da borda direto para o lado oposto num piscar; quem tenta atravessar o limite sente o choque e fica com as pernas presas na lentidão.
-**Custo e limite:** Não segura inimigos com saltos altos para fora nem bloqueia tiros lançados de longe; erguer o círculo em campo aberto demais deixa a borda fácil de evitar ou vira armadilha contra a própria maga quando cercada.
+**Efeito narrativo:** Com um salto amplo, Aurora risca uma roda larga de neblina espessa onde ganha passo leve e atravessa de um ponto da borda direto para o oposto num piscar. Quem força saída pela parede leva choque e afunda na lentidão.
+**Custo e limite:** Não trava pulo alto para fora nem barra bala disparada de longe. Abrir a roda em pátio largo demais facilita escapar pelos cantos ou vira gaiola contra a própria dona se ela ficar cercada.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Aurora#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-azir-legado-de-shurima — Legado de Shurima (Azir P)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: A · campeão: Azir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sobre as ruínas de uma torre caída ou bastião destruído, Azir ergue um disco dourado de sol que volta a disparar lanças quentes contra invasores e defende a passagem como sentinela improvisada.
-**Custo e limite:** A estrutura solar vai se desfazendo com o passar da luta e cai bem mais depressa se o imperador se afastar demais ou ficar fora de combate; fora dos restos de muralha antiga não há base onde levantá-la.
+**Efeito narrativo:** Sobre a base de uma torre tombada ou resto de forte, Azir ergue um disco dourado que passa a cuspir dardos ardentes contra invasores e segura o gargalo como farol de vigia.
+**Custo e limite:** O disco vai perdendo força com o andar da briga e desaba depressa se o soberano sair de perto ou tombar. Sem alicerce de fortificação derrubada por baixo, não há onde levantá-lo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Azir#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-azir-areias-da-conquista — Areias da Conquista (Azir Q)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: S · campeão: Azir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Erguendo o cajado, Azir ordena que todos os guerreiros de areia em campo avancem em bloco até o ponto escolhido, atravessando de lança em riste cada inimigo na corrida e deixando o passo pesado em todo o trajeto.
-**Custo e limite:** Sem nenhum soldado de pé na areia, o comando não move nada e não cria força própria; espalhar todos os lanceiros em um canto só deixa Azir sem escolta caso alguém pule por trás.
+**Efeito narrativo:** Inclinando o cajado, Azir manda todos os soldados de pó dourado dispararem em bloco até o ponto escolhido. As lanças deitadas furam cada inimigo na corrida e deixam as botas pesadas em quem tenta ficar de pé.
+**Custo e limite:** Sem nenhum soldado armado já de pé, a ordem não move grão algum nem causa ferimento. Jogar toda a escolta para um lado só deixa Azir sem guarda se alguém pular nas costas.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Azir#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-azir-surja — Surja! (Azir W)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: S · campeão: Azir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um soldado de areia brota do pó armado de lança comprida, mantendo até dois prontos na reserva do imperador. Cada ordem de ataque que Azir aponta faz os guerreiros mais perto estocarem em linha reta, atingindo quem cruza além do alcance do cajado.
-**Custo e limite:** Os bonecos não andam por conta própria nem recebem pancada no lugar do mestre; quando Azir sai de perto demais, eles perdem o fio da ordem e ficam inúteis até desmanchar no chão.
+**Efeito narrativo:** Um guerreiro de pó dourado brota do chão armado de lança longa, com fôlego para manter até dois prontos na reserva. Toda ordem de ataque faz os soldados mais perto estocarem reto, furando bem além do alcance do cajado.
+**Custo e limite:** Eles não marcham por vontade própria nem seguram bordoada no lugar do dono. Se Azir se afastar demais, os bonecos perdem o fio da ordem e viram montinho mole no piso.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Azir#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-azir-areias-oscilantes — Areias Oscilantes (Azir E)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: S · campeão: Azir · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
