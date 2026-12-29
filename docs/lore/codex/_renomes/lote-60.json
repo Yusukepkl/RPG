@@ -1,0 +1,261 @@
+{
+  "lote": 60,
+  "nomes": {
+    "RUN-CRT-xama-trevoguari": {
+      "nome": "Ragni Turfa-Mansa",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-xama-mamute": {
+      "nome": "Torben Pata-Larga",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-errante-vulpina": {
+      "nome": "Kelda Passo-Rente",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-ossividente": {
+      "nome": "Velho Uffe Talo-Seco",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-orador-das-presas": {
+      "nome": "Arne Conta-Rastro",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-vidente-hyara": {
+      "nome": "Maren Lua-Turva",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-ira-de-freljord": {
+      "nome": "Kjell Quebra-Estaca",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-guardia-do-arvoredo": {
+      "nome": "Kiyomi Guarda-Cedro",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-ancestral-sem-rumo": {
+      "nome": "Tadao Sem Pouso",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-cantaventos": {
+      "nome": "Haruka Sopra-Brisa",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-matriarca-caudamanto": {
+      "nome": "Avó Tomoe, Guarda-Rio",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-os-lamentados": {
+      "nome": "Retirantes da Serra Baixa",
+      "trocar": [],
+      "genero": "mp"
+    },
+    "RUN-CRT-camphor-a-duvida": {
+      "nome": "Calisto, o Engana-Trilha",
+      "trocar": [
+        "Camphor"
+      ],
+      "genero": "m"
+    },
+    "RUN-CRT-idealizador-de-sagas": {
+      "nome": "Nicanor Verso-Torto",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-mistica-cega": {
+      "nome": "Sabina Escuta-Vento",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-colosso-liberto": {
+      "nome": "Dalmácio Elo-Partido",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-iula": {
+      "nome": "Zulmira Grão-Duro",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-nobre-rebelde": {
+      "nome": "Otávio Lacre-Quebrado",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-medico-sepulcral": {
+      "nome": "Belchior Remenda-Osso",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-belicista-ancestral": {
+      "nome": "Sargento Durval Bota-Velha",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-granadeiro-renascido": {
+      "nome": "Tadeu Estopim-Rouco",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-alma-perdida": {
+      "nome": "Amália Quarta-Fila",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-cavaleiro-caido": {
+      "nome": "Alferes Roque da Encosta",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-desafiador-caido": {
+      "nome": "Gorgônio Risca-Areia",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-a-senhora-do-sangue": {
+      "nome": "Madama Rosália Conta-Alta",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-esquadrao-policial": {
+      "nome": "Ronda do Apito Seco",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-policial-infiltrado": {
+      "nome": "Nélson Taveira",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-arquivista-da-delegacia": {
+      "nome": "Ester Barbosa",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-corina-mestra-do-crime": {
+      "nome": "Hermina Flor-de-Estufa",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-motoqueira-da-justica": {
+      "nome": "Olívia Trinca-Rampa",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-financista-dos-ferros": {
+      "nome": "Horácio Varejão",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-chefe-da-forja": {
+      "nome": "Mestre Bento Chaminé",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-cruza-ceu-dos-ferros": {
+      "nome": "Téo Fio-Tenso",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-portador-hextec": {
+      "nome": "Anselmo Trava-Cobre",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-albus-ferros": {
+      "nome": "Conselheiro Tobias Valente",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-raxinim-fedorento": {
+      "nome": "Gambá-de-Bueiro Listrado",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-errante-das-ruinas": {
+      "nome": "Mussa Cantil-Gasto",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-devoto-eterno": {
+      "nome": "Qasim Pavio-Firme",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-vidente-das-areias": {
+      "nome": "Salma Peneira-Fina",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-acolito-ruinoso": {
+      "nome": "Hamid Caco-Cinza",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-arauta-do-mago": {
+      "nome": "Farida Voz-de-Cisterna",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-vigilante-das-ilhas": {
+      "nome": "Lúcia Farol-Salgado",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-sentinela-ixtalense": {
+      "nome": "Itzá Corte-Claro",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-dess-e-ada": {
+      "nome": "Mira e Jussara",
+      "trocar": [],
+      "genero": "fp"
+    },
+    "RUN-CRT-sentinela-prodigio": {
+      "nome": "Rita Salta-Telhado",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-sentinela-solari": {
+      "nome": "Afonso Broquel-Quente",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-guardioes-da-nevoa": {
+      "nome": "Pelotão do Cais Fechado",
+      "trocar": [],
+      "genero": "m"
+    },
+    "RUN-CRT-sentinela-buhru": {
+      "nome": "Cora Sino-de-Cais",
+      "trocar": [],
+      "genero": "f"
+    },
+    "RUN-CRT-byrdo-tocante-de-sinos": {
+      "nome": "Pim Badalo-Miúdo",
+      "trocar": [
+        "Byrdo"
+      ],
+      "genero": "m"
+    },
+    "RUN-CRT-maduli-guarda-do-portao": {
+      "nome": "Bóris Tranca-Arco",
+      "trocar": [
+        "Maduli"
+      ],
+      "genero": "m"
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "lote": 49,
+  "nomes": {
+    "RUN-CAM-jarvan-iv": {
+      "nome": "Domício Barreto",
+      "trocar": [],
+      "antigo": "Jarvan IV"
+    },
+    "RUN-CAM-jax": {
+      "nome": "Bramão do Cais",
+      "trocar": [],
+      "antigo": "Jax"
+    },
+    "RUN-CAM-jayce": {
+      "nome": "Henrique Valadares",
+      "trocar": [],
+      "antigo": "Jayce"
+    },
+    "RUN-CAM-jhin": {
+      "nome": "Soraio Terada",
+      "trocar": ["Khada Jhin"],
+      "antigo": "Jhin"
+    },
+    "RUN-CAM-jinx": {
+      "nome": "Quitéria Estopim",
+      "trocar": [],
+      "antigo": "Jinx"
+    },
+    "RUN-CAM-ksante": {
+      "nome": "Tarek Mansur",
+      "trocar": [],
+      "antigo": "K'Sante"
+    },
+    "RUN-CAM-kaisa": {
+      "nome": "Najla Dantas",
+      "trocar": [],
+      "antigo": "Kai'Sa"
+    },
+    "RUN-CAM-kalista": {
+      "nome": "Valéria Mortágua",
+      "trocar": [],
+      "antigo": "Kalista"
+    },
+    "RUN-CAM-karma": {
+      "nome": "Harumi Nishida",
+      "trocar": [],
+      "antigo": "Karma"
+    },
+    "RUN-CAM-karthus": {
+      "nome": "Cândido Sepúlveda",
+      "trocar": [],
+      "antigo": "Karthus"
+    },
+    "RUN-CAM-kassadin": {
+      "nome": "Mário Cordeiro",
+      "trocar": [],
+      "antigo": "Kassadin"
+    },
+    "RUN-CAM-katarina": {
+      "nome": "Beatriz Nogueira",
+      "trocar": [],
+      "antigo": "Katarina"
+    },
+    "RUN-CAM-kayle": {
+      "nome": "Serafina Alcântara",
+      "trocar": [],
+      "antigo": "Kayle"
+    },
+    "RUN-CAM-kayn": {
+      "nome": "Renzo Takeda",
+      "trocar": [],
+      "antigo": "Kayn"
+    },
+    "RUN-CAM-kennen": {
+      "nome": "Boto Itami",
+      "trocar": [],
+      "antigo": "Kennen"
+    },
+    "RUN-CAM-khazix": {
+      "nome": "Raspal das Fendas",
+      "trocar": [],
+      "antigo": "Kha'Zix"
+    },
+    "RUN-CAM-kindred": {
+      "nome": "Garça e Cão-do-Mar",
+      "trocar": [],
+      "antigo": "Kindred"
+    },
+    "RUN-CAM-kled": {
+      "nome": "Diógenes Ferrão",
+      "trocar": [],
+      "antigo": "Kled"
+    },
+    "RUN-CAM-kogmaw": {
+      "nome": "Papo-Ácido",
+      "trocar": [],
+      "antigo": "Kog'Maw"
+    },
+    "RUN-CAM-leblanc": {
+      "nome": "Isolda Carvalhal",
+      "trocar": [],
+      "antigo": "LeBlanc"
+    },
+    "RUN-CAM-lee-sin": {
+      "nome": "Kazuo Morita",
+      "trocar": [],
+      "antigo": "Lee Sin"
+    },
+    "RUN-CAM-leona": {
+      "nome": "Dália Montenegro",
+      "trocar": [],
+      "antigo": "Leona"
+    },
+    "RUN-CAM-lillia": {
+      "nome": "Nori Komatsu",
+      "trocar": [],
+      "antigo": "Lillia"
+    },
+    "RUN-CAM-lissandra": {
+      "nome": "Maren Vestergaard",
+      "trocar": [],
+      "antigo": "Lissandra"
+    },
+    "RUN-CAM-locke": {
+      "nome": "Ezequiel Moura",
+      "trocar": [],
+      "antigo": "Locke"
+    },
+    "RUN-CAM-lucian": {
+      "nome": "Ramiro Vasconcelos",
+      "trocar": [],
+      "antigo": "Lucian"
+    },
+    "RUN-CAM-lulu": {
+      "nome": "Guta Pimentel",
+      "trocar": [],
+      "antigo": "Lulu"
+    },
+    "RUN-CAM-lux": {
+      "nome": "Clarice Azevedo",
+      "trocar": ["Luxanna"],
+      "antigo": "Lux"
+    },
+    "RUN-CAM-malphite": {
+      "nome": "Basaltão da Mata",
+      "trocar": [],
+      "antigo": "Malphite"
+    },
+    "RUN-CAM-malzahar": {
+      "nome": "Farid Zayd",
+      "trocar": [],
+      "antigo": "Malzahar"
+    },
+    "RUN-CAM-maokai": {
+      "nome": "Jacarandá-Mudo",
+      "trocar": [],
+      "antigo": "Maokai"
+    },
+    "RUN-CAM-master-yi": {
+      "nome": "Tetsuro Kanda",
+      "trocar": [],
+      "antigo": "Master Yi"
+    },
+    "RUN-CAM-mel": {
+      "nome": "Amélia Gamboa",
+      "trocar": ["Mel Medarda"],
+      "antigo": "Mel"
+    },
+    "RUN-CAM-milio": {
+      "nome": "Tito Araripe",
+      "trocar": [],
+      "antigo": "Milio"
+    },
+    "RUN-CAM-miss-fortune": {
+      "nome": "Brígida Ferraz",
+      "trocar": [],
+      "antigo": "Miss Fortune"
+    },
+    "RUN-CAM-wukong": {
+      "nome": "Masaru Okada",
+      "trocar": [],
+      "antigo": "Wukong"
+    },
+    "RUN-CAM-mordekaiser": {
+      "nome": "Odoacre Barbalho",
+      "trocar": [],
+      "antigo": "Mordekaiser"
+    },
+    "RUN-CAM-morgana": {
+      "nome": "Verena Alcântara",
+      "trocar": [],
+      "antigo": "Morgana"
+    },
+    "RUN-CAM-naafiri": {
+      "nome": "Matilha de Zarba",
+      "trocar": [],
+      "antigo": "Naafiri"
+    },
+    "RUN-CAM-nami": {
+      "nome": "Naiara do Recife",
+      "trocar": [],
+      "antigo": "Nami"
+    },
+    "RUN-CAM-nasus": {
+      "nome": "Kamel Haddad",
+      "trocar": [],
+      "antigo": "Nasus"
+    },
+    "RUN-CAM-nautilus": {
+      "nome": "Cosme Lastro",
+      "trocar": [],
+      "antigo": "Nautilus"
+    },
+    "RUN-CAM-neeko": {
+      "nome": "Jandira Pitanga",
+      "trocar": [],
+      "antigo": "Neeko"
+    },
+    "RUN-CAM-nidalee": {
+      "nome": "Maíra Serrana",
+      "trocar": [],
+      "antigo": "Nidalee"
+    },
+    "RUN-CAM-nilah": {
+      "nome": "Kavya Nair",
+      "trocar": [],
+      "antigo": "Nilah"
+    },
+    "RUN-CAM-nocturne": {
+      "nome": "Gervásio Breu",
+      "trocar": [],
+      "antigo": "Nocturne"
+    },
+    "RUN-CAM-nunu-e-willump": {
+      "nome": "Bino e Gurgel",
+      "trocar": [],
+      "antigo": "Nunu e Willump"
+    },
+    "RUN-CAM-olaf": {
+      "nome": "Torben Lind",
+      "trocar": [],
+      "antigo": "Olaf"
+    },
+    "RUN-CAM-orianna": {
+      "nome": "Célia Roldana",
+      "trocar": [],
+      "antigo": "Orianna"
+    },
+    "RUN-CAM-ornn": {
+      "nome": "Einar Bigorna",
+      "trocar": [],
+      "antigo": "Ornn"
+    }
+  }
+}
