@@ -2435,7 +2435,8 @@
       );
     }
 
-    if (!o.noCache) {
+    // Antes de o texto do mundo chegar, a ficha sai incompleta: não fica guardada.
+    if (!o.noCache && UVP_PACOTES.pronto('mundo')) {
       if (_bgCache.size >= BG_CACHE_MAX) {
         const firstKey = _bgCache.keys().next().value;
         if (firstKey !== undefined) _bgCache.delete(firstKey);
@@ -4285,15 +4286,13 @@
   const COLECAO_MESTRE = new Set(['SECRETS_SEED_20', 'CULTURE_MILESTONES', 'CULTURE_EVENTS', 'POWER_PACTS']);
   const PROSA_MIN = 40;
   const store = { entradas: null, porId: new Map(), df: null, avgLen: 1, erro: '' };
-  /** @type {Promise<boolean>|null} */
-  let pedido = null;
+  /** O que a enciclopédia lê: o índice e também o texto que cada ficha do catálogo recebe depois da abertura. */
+  const PACOTES = ['textos', 'mundo', 'jutsus', 'lore'];
 
   function dados() { return (typeof window !== 'undefined' && window.UVP_CODEX_DADOS) || null; }
-  /** A leitura da enciclopédia (public/js/codex/textos.js), se já chegou e se é da mesma versão do códex. */
+  /** A leitura da enciclopédia (public/js/codex/textos.js), se tudo o que ela usa já chegou, na mesma versão do códex. */
   function textos() {
-    const D = dados();
-    const T = (typeof window !== 'undefined' && window.UVP_CODEX_TEXTOS) || null;
-    return D && T && T.hash === D.hash ? T : null;
+    return PACOTES.every(UVP_PACOTES.juntar) ? window.UVP_CODEX_TEXTOS : null;
   }
 
   /**
@@ -4302,23 +4301,10 @@
    * @returns {Promise<boolean>} true quando a enciclopédia está pronta para ler
    */
   function carregar() {
-    if (textos()) return Promise.resolve(true);
-    if (pedido) return pedido;
-    const base = document.querySelector('script[src*="00-codex-dados.js"]');
-    if (!base) return Promise.resolve(false);
-    pedido = new Promise(done => {
-      const tag = document.createElement('script');
-      const end = ok => {
-        store.erro = ok ? '' : 'falhou';
-        if (!ok) { pedido = null; tag.remove(); }
-        done(ok);
-      };
-      tag.onload = () => end(Boolean(textos()));
-      tag.onerror = () => end(false);
-      tag.src = base.getAttribute('src').replace('00-codex-dados.js', 'codex/textos.js');
-      document.head.appendChild(tag);
+    return UVP_PACOTES.pedir(...PACOTES).then(ok => {
+      store.erro = ok ? '' : 'falhou';
+      return ok;
     });
-    return pedido;
   }
   function norm(s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
   function tokens(s) { return norm(s).split(/[^a-z0-9]+/).filter(t => t.length > 2 && !STOP.has(t)); }
@@ -4493,7 +4479,7 @@
     const D = dados();
     return {
       disponivel: !!textos(),
-      carregando: !!pedido && !textos(),
+      carregando: PACOTES.some(UVP_PACOTES.pedindo),
       versao: D ? D.versao : 0,
       hash: D ? D.hash : '',
       total: Object.values(categorias).reduce((a, n) => a + n, 0),

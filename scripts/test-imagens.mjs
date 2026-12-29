@@ -353,6 +353,8 @@ try {
 
   await t('NAV-11 o selo "Gerar" cabe em uma linha até na miniatura menor', async () => {
     await fresh({}, 'toque');
+    // O códex pesado só baixa quando a tela pede: aqui ele chega antes, para as abas abrirem na mesma hora.
+    await page.eval("UVP_PACOTES.pedir('jutsus', 'lore')");
     const lines = await page.eval(`(() => { jumpToTab('codex'); document.querySelector('#tab-codex [data-hub-cat="bestiary"]').click();
       const s = getComputedStyle(document.querySelector('#tab-codex .ilu-botao'), '::after');
       return [s.content, s.whiteSpace]; })()`);
@@ -393,6 +395,8 @@ try {
     await page.eval(`(selectedCrewSheetName = getAllSheetMembers()[0].name, jumpToTab('tripulacao'), 1)`);
     await page.eval(see('#tab-tripulacao img[data-ilu^="poder:"]'));
     await until(`${shown('#tab-tripulacao')}.some(x => x[1] === 'vontade-adormecida-a-vontade-de-lenda.webp')`, 'imagem da afinidade na ficha');
+    // O códex pesado só baixa quando a tela pede: aqui ele chega antes, para as abas abrirem na mesma hora.
+    await page.eval("UVP_PACOTES.pedir('jutsus', 'lore')");
     await page.eval(`(jumpToTab('codex'), document.querySelector('#tab-codex [data-hub-cat="bestiary"], #tab-codex [data-hub-jump="bestiary"]').click(), 1)`);
     await page.eval(see('#tab-codex img[data-ilu^="criatura:"]'));
     await until(`${shown('#tab-codex')}.some(x => x[1] === 'enguia-sino-de-recife.webp')`, 'criatura no códex');

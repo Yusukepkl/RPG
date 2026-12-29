@@ -1837,6 +1837,8 @@
   /** Lore livre do códex único (vozes, atlas, história) para um ID, pronta para a ficha. Nunca traz texto de mestre. */
   function codexLoreHtml(id) {
     const cu = window.UVP_CODEX_UNICO;
+    // A lore livre é baixada na primeira ficha aberta: até lá, o lugar dela fica marcado.
+    if (!UVP_PACOTES.pronto('lore')) return '<div data-lore-de="' + esc(id) + '"></div>';
     const txt = cu && typeof cu.loreDe === 'function' ? cu.loreDe(id) : '';
     if (!txt) return '';
     const linhas = String(txt).replace(/\*\*/g, '').replace(/`/g, '').split(/\n+/).map(l => l.trim()).filter(Boolean);
@@ -1948,6 +1950,10 @@
     const btn = document.getElementById('uvp-exp-modal-close');
     btn.addEventListener('click', closeModal);
     openDialog(wrap, { label: title, hide: () => wrap.remove(), focus: btn });
+    const loreSlot = wrap.querySelector('[data-lore-de]');
+    if (loreSlot) UVP_PACOTES.pedir('lore').then(ok => {
+      if (ok && loreSlot.isConnected) loreSlot.outerHTML = codexLoreHtml(loreSlot.dataset.loreDe);
+    });
     const fav = document.getElementById('uvp-exp-modal-fav');
     if (fav) fav.addEventListener('click', () => {
       window.UVP_CODEX.toggleFavorite(ent.id);

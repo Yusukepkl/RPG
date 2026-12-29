@@ -1853,12 +1853,14 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (!target || typeof fetch !== 'function') {
       return { ok: false, code: 'UNAVAILABLE', error: 'Cena ou fetch indisponível neste ambiente.' };
     }
-    const liveCtx = buildLiveNarrativeContext(typeof state !== 'undefined' ? state : null);
-    if (!liveCtx) return { ok: false, code: 'NO_STATE', error: 'Estado da campanha indisponível.' };
     const fromCampaign = target === state.currentScene;
     const askedFor = sceneKey();
+    // A enciclopédia só é baixada por quem pede a prosa da IA. Se ela não chegar, a cena vai sem os trechos.
+    if (typeof window !== 'undefined' && window.UVP_CODEX_UNICO) await window.UVP_CODEX_UNICO.carregar();
+    const liveCtx = buildLiveNarrativeContext(typeof state !== 'undefined' ? state : null);
+    if (!liveCtx) return { ok: false, code: 'NO_STATE', error: 'Estado da campanha indisponível.' };
 
-    // Códex único: trechos de lore ligados à cena (cultura e mar da ilha). Se a leitura ainda não chegou, a cena vai sem eles.
+    // Códex único: trechos de lore ligados à cena (cultura e mar da ilha).
     let codexLore = [];
     if (typeof window !== 'undefined' && window.UVP_CODEX_UNICO) {
       try { codexLore = window.UVP_CODEX_UNICO.trechosParaCena(state, 4).map(sanitizeNarrativeOutput).filter(Boolean); }

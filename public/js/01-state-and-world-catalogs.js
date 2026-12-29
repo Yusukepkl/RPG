@@ -9,6 +9,97 @@
 // facções, tripulações, eras e glossário) vem de docs/lore/codex, gerado em
 // public/js/00-codex-dados.js (npm run codex). O código guarda só regras e números.
 // -------------------------------------------------------------------------
+/**
+ * Pacotes do códex que não entram na abertura (scripts/codex/gerar-codex-json.mjs, PACOTES).
+ * - mundo: texto longo das ilhas e dos bandos. Chega sozinho logo depois da primeira tela; toque dado antes espera.
+ * - jutsus e lore: só quando uma tela pede (TAB_PACOTES em 08, busca rápida, fichas).
+ * - textos: a leitura da enciclopédia (UVP_CODEX_UNICO, em 12).
+ * O texto entra nas mesmas fichas que o jogo já tem na mão: nada é copiado nem recriado.
+ */
+const UVP_PACOTES = (function () {
+  const JANELA = Object.freeze({ mundo: 'UVP_CODEX_MUNDO', jutsus: 'UVP_CODEX_JUTSUS', lore: 'UVP_CODEX_LORE', textos: 'UVP_CODEX_TEXTOS' });
+  const BASE = '00-codex-dados.js';
+  const juntos = new Set();
+  /** @type {Map<string, Promise<boolean>>} */
+  const pedidos = new Map();
+  const naPagina = typeof window !== 'undefined' ? window : {};
+
+  /** Refaz as fichas que vieram em colunas: null quer dizer "esta ficha não tem o campo"; coluna vazia espera o pacote. */
+  function abrirColunas() {
+    const D = naPagina.UVP_CODEX_DADOS;
+    Object.entries((D && D.colunas) || {}).forEach(([col, campos]) => {
+      if (D.colecoes[col]) return;
+      const nomes = Object.keys(campos);
+      const total = campos[nomes.find(n => Array.isArray(campos[n]))].length;
+      D.colecoes[col] = Array.from({ length: total }, (_, i) => {
+        const ficha = {};
+        nomes.forEach(n => {
+          if (!Array.isArray(campos[n])) ficha[n] = campos[n];
+          else if (campos[n][i] !== null) ficha[n] = campos[n][i];
+        });
+        return ficha;
+      });
+    });
+  }
+
+  /** Põe um pacote que já chegou dentro das coleções. false: não chegou, ou é de outra versão do códex. */
+  function juntar(nome) {
+    if (juntos.has(nome)) return true;
+    const D = naPagina.UVP_CODEX_DADOS;
+    const P = naPagina[JANELA[nome]];
+    if (!D || !P || P.hash !== D.hash) return false;
+    Object.entries(P.campos || {}).forEach(([col, campos]) => {
+      Object.entries(campos).forEach(([campo, valores]) => valores.forEach((v, i) => { D.colecoes[col][i][campo] = v; }));
+    });
+    Object.entries(P.listas || {}).forEach(([col, lista]) => lista.forEach(x => D.colecoes[col].push(x)));
+    Object.assign(D.lore, P.lore || {});
+    juntos.add(nome);
+    return true;
+  }
+
+  function baixar(nome) {
+    const base = typeof document !== 'undefined' ? document.querySelector('script[src*="' + BASE + '"]') : null;
+    if (!base) return Promise.resolve(false);
+    return new Promise(done => {
+      const tag = document.createElement('script');
+      const fim = ok => {
+        if (!ok) { pedidos.delete(nome); tag.remove(); }
+        // O local atual é uma cópia da ilha: refeita com o texto que chegou.
+        if (ok && nome === 'mundo') UVP_SLICES.setAtlas(ALL_ISLANDS);
+        done(ok);
+      };
+      tag.onload = () => fim(juntar(nome));
+      tag.onerror = () => fim(false);
+      tag.src = base.getAttribute('src').replace(BASE, 'codex/' + nome + '.js');
+      document.head.appendChild(tag);
+    });
+  }
+
+  /**
+   * Baixa os pacotes que faltam, cada um uma vez só. Se falhar, o próximo pedido tenta de novo.
+   * @param {...string} nomes
+   * @returns {Promise<boolean>} true quando todos estão prontos
+   */
+  function pedir(...nomes) {
+    return Promise.all(nomes.map(nome => {
+      if (juntos.has(nome)) return true;
+      if (!pedidos.has(nome)) pedidos.set(nome, baixar(nome));
+      return pedidos.get(nome);
+    })).then(res => res.every(Boolean));
+  }
+
+  /** @param {...string} nomes @returns {boolean} */
+  function pronto(...nomes) { return nomes.every(nome => juntos.has(nome)); }
+  /** @param {string} nome @returns {boolean} pedido no ar, sem resposta ainda */
+  function pedindo(nome) { return pedidos.has(nome) && !juntos.has(nome); }
+
+  abrirColunas();
+  // Pacote que já veio na página (testes em VM) entra antes de o jogo ler a primeira coleção.
+  Object.keys(JANELA).forEach(juntar);
+  return Object.freeze({ pedir, pronto, pedindo, juntar });
+})();
+if (typeof window !== 'undefined') window.UVP_PACOTES = UVP_PACOTES;
+
 /** Lista de uma coleção do códex, na ordem em que o jogo sempre usou. */
 function codexColecao(nome) {
   const dados = (typeof window !== 'undefined' && window.UVP_CODEX_DADOS) || null;
@@ -848,8 +939,10 @@ function traditionOf(culture) {
  * Catálogo de partida das 600 tripulações (congelado). O que o mundo muda nelas fica em
  * state.enginesV6.living.crews600 (UVP_LIVING_WORLD); a tela lê livingCrewsView(state), módulo 02.
  */
-const LIVING_CREWS_600 = Object.freeze(codexColecao('LIVING_CREWS_600').map(c => Object.freeze(Object.assign({}, c, {
-  memberHistory: Object.freeze(c.memberHistory.map(h => Object.freeze(h)))
+const LIVING_CREWS_600 = Object.freeze(codexColecao('LIVING_CREWS_600').map(c => Object.freeze(Object.defineProperties(Object.assign({}, c), {
+  // Texto do pacote "mundo": lido na hora, porque chega depois da abertura.
+  background: { get: () => c.background },
+  memberHistory: { get: () => codexCongelar(c.memberHistory || []) }
 }))));
 let crewsFilter = { sea: 'Todas', tier: 'Todos', q: '', page: 1 };
 let npcFilter = 'todos';
@@ -2944,6 +3037,8 @@ function openQuickFinderModal() {
     }, 150);
     inp.addEventListener('input', doSearch);
     openDialog(modal, { label: 'Busca rápida', hide: () => modal.remove(), focus: inp });
+    // Os jutsus só são baixados por quem busca; o que já estiver escrito é buscado de novo quando chegam.
+    if (!UVP_PACOTES.pronto('jutsus')) UVP_PACOTES.pedir('jutsus').then(ok => { if (ok && inp.value) doSearch(); });
   }
 }
 
