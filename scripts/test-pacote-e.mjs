@@ -31,8 +31,8 @@ const HELPERS = String.raw`(() => {
     for (const d of V.suggestDestinations()) { last = V.startVoyage(null, d.code, false); if (last.ok) return last; }
     throw new Error('não zarpou: ' + JSON.stringify(last));
   };
-  /** Estado sem o que é só registro (diário de regras e contador do barramento). */
-  H.snap = () => { const c = JSON.parse(JSON.stringify(state)); ['rulesAuditLog', 'txInfra', 'ledger', '_uvpTxVersion'].forEach(k => delete c[k]); delete c.meta.ledgerHeadHash; return JSON.stringify(c); };
+  /** Estado sem o que é só registro (diário de regras, contador do barramento e hora do último save, que muda na virada do minuto). */
+  H.snap = () => { const c = JSON.parse(JSON.stringify(state)); ['rulesAuditLog', 'txInfra', 'ledger', '_uvpTxVersion'].forEach(k => delete c[k]); delete c.meta.ledgerHeadHash; delete c.meta.lastSavedAt; return JSON.stringify(c); };
   window.H = H; return true;
 })()`;
 
@@ -66,7 +66,7 @@ async function t(name, fn) {
 /** Ações de porto, chamadas como a tela chama. */
 const PORT_ACTIONS = String.raw`({
   provisions: () => UVP_ECON_ENGINE.buyProvisions(['water'], false),
-  sys_supply: () => UVP_SYSTEMIC_ENGINES.executeTradeAction('supplies'),
+  sys_supply: () => UVP_ECON_ENGINE.buyProvisions(['supplies'], false),
   sys_repair: () => UVP_SYSTEMIC_ENGINES.executeNavalAction('repair'),
   insurance: () => UVP_ECON_ENGINE.buyInsuranceOrg001(null, 120000),
   inspection: () => UVP_ECON_ENGINE.runNavalInspection(null, true),

@@ -1,0 +1,330 @@
+{
+  "lote": 47,
+  "nomes": {
+    "VIA-ALQ-DESMONTE": {
+      "nome": "Alquimia da Fissura",
+      "trocar": []
+    },
+    "VIA-ALQ-SANGUE-CATALISADOR": {
+      "manter": true
+    },
+    "VIA-MUT-FERAL": {
+      "nome": "Instinto de Casca Grossa",
+      "trocar": []
+    },
+    "VIA-MUT-ENERGIA": {
+      "nome": "Veio de Descarga",
+      "trocar": []
+    },
+    "VIA-MUT-ELEMENTOS": {
+      "nome": "Voz de Galerna",
+      "trocar": []
+    },
+    "VIA-MUT-METAL": {
+      "nome": "Ímã de Cravagem",
+      "trocar": []
+    },
+    "VIA-MUT-MENTE": {
+      "nome": "Sonda de Juízo",
+      "trocar": []
+    },
+    "VIA-MUT-PASSAGEM": {
+      "nome": "Passo de Tabique",
+      "trocar": []
+    },
+    "VIA-MUT-OMEGA": {
+      "nome": "Pulso Sem Margem",
+      "trocar": []
+    },
+    "VIA-VIG-DETETIVE": {
+      "manter": true
+    },
+    "VIA-VIG-ACROBATA": {
+      "manter": true
+    },
+    "VIA-VIG-ATIRADOR": {
+      "manter": true
+    },
+    "VIA-VIG-QUIMICO": {
+      "manter": true
+    },
+    "COR-VIA-luta-dos-pes-negros": {
+      "nome": "Dança de Sola Quente",
+      "trocar": []
+    },
+    "COR-VIA-esgrima-tres-laminas": {
+      "nome": "Trama de Aços Cruzados",
+      "trocar": []
+    },
+    "COR-VIA-carate-homem-peixe": {
+      "nome": "Pugilato de Maré Funda",
+      "trocar": []
+    },
+    "COR-VIA-navegacao-de-nuvens": {
+      "nome": "Leitura de Barômetro e Alísio",
+      "trocar": []
+    },
+    "COR-VIA-artes-dos-dials": {
+      "nome": "Engenharia dos Búzios de Pressão",
+      "trocar": []
+    },
+    "COR-VIA-rokushiki-da-marinha": {
+      "nome": "Doutrina do Fôlego Naval",
+      "trocar": ["Rokushiki"]
+    },
+    "SEL-VIA-fuinjutsu-de-pergaminho": {
+      "nome": "Lacre de Papel Impermeável",
+      "trocar": []
+    },
+    "SEL-VIA-genjutsu-de-espelho": {
+      "nome": "Miragem de Bruma e Lente",
+      "trocar": []
+    },
+    "SEL-VIA-kuchiyose-de-mar": {
+      "nome": "Apito de Contrato Marinho",
+      "trocar": []
+    },
+    "SEL-VIA-taijutsu-punho-suave": {
+      "nome": "Toque de Nó Vital",
+      "trocar": ["Punho Suave"]
+    },
+    "SEL-VIA-senjutsu-do-monte": {
+      "nome": "Sintonia de Mar e Rocha",
+      "trocar": []
+    },
+    "SEL-VIA-ninken-e-ferramentas": {
+      "nome": "Batedoria de Fio e Farejador",
+      "trocar": []
+    },
+    "CON-VIA-cortinas-e-dominios": {
+      "nome": "Cerco de Tenda e Lacre",
+      "trocar": []
+    },
+    "CON-VIA-sangue-manipulado": {
+      "nome": "Ofício da Veia Selada",
+      "trocar": []
+    },
+    "CON-VIA-fala-amaldicoada": {
+      "nome": "Ordem de Garganta Fechada",
+      "trocar": []
+    },
+    "CON-VIA-shikigami-de-sombra": {
+      "nome": "Escolta de Papel e Breu",
+      "trocar": []
+    },
+    "CON-VIA-tecnica-reversa-pura": {
+      "nome": "Inversão de Pulso e Sutura",
+      "trocar": ["Cura Reversa"]
+    },
+    "CON-VIA-restricao-celeste": {
+      "nome": "Troca de Carne e Vigor",
+      "trocar": ["Restrição Celeste"]
+    },
+    "GRI-VIA-magia-de-criacao": {
+      "nome": "Feitiço de Molde e Prumo",
+      "trocar": []
+    },
+    "GRI-VIA-armadilhas-runicas-copas": {
+      "nome": "Risco de Chão e Repique",
+      "trocar": []
+    },
+    "GRI-VIA-esgrima-anti-magia": {
+      "nome": "Ferro que Cala Mana",
+      "trocar": []
+    },
+    "GRI-VIA-magia-de-espaco": {
+      "nome": "Dobras de Fresta e Atalho",
+      "trocar": []
+    },
+    "GRI-VIA-magia-de-cura-vegetal": {
+      "nome": "Sutura de Seiva e Broto",
+      "trocar": []
+    },
+    "GRI-VIA-uniao-de-espirito": {
+      "nome": "Parceria de Elemental Solto",
+      "trocar": []
+    },
+    "DOJ-VIA-zanjutsu-de-corte": {
+      "nome": "Esgrima de Fio Acordado",
+      "trocar": ["Zanjutsu"]
+    },
+    "DOJ-VIA-kido-hado-bakudo": {
+      "nome": "Versos de Barreira e Estalo",
+      "trocar": []
+    },
+    "DOJ-VIA-hoho-passo-veloz": {
+      "nome": "Trote de Salto Curto",
+      "trocar": ["Hohō"]
+    },
+    "DOJ-VIA-arcos-de-luz-quincy": {
+      "nome": "Corda de Clarão Tensionado",
+      "trocar": []
+    },
+    "DOJ-VIA-resurreccion-de-mascara": {
+      "nome": "Quebra da Carranca Branca",
+      "trocar": ["Resurrección"]
+    },
+    "DOJ-VIA-fullbring-de-objeto": {
+      "nome": "Vínculo de Talismã Caseiro",
+      "trocar": ["Fullbring"]
+    },
+    "CAC-VIA-reforco-e-punho-puro": {
+      "nome": "Carga de Osso Firme",
+      "trocar": []
+    },
+    "CAC-VIA-transmutacao-de-fio": {
+      "nome": "Fiação de Aura Moldável",
+      "trocar": []
+    },
+    "CAC-VIA-emissao-de-distancia": {
+      "nome": "Disparo de Sopro Destacado",
+      "trocar": []
+    },
+    "CAC-VIA-conjuracao-de-regras": {
+      "nome": "Ofício de Voto e Ferramenta",
+      "trocar": []
+    },
+    "CAC-VIA-manipulacao-de-agulhas": {
+      "nome": "Regência de Ponta e Fumaça",
+      "trocar": []
+    },
+    "CAC-VIA-especializacao-de-contrato": {
+      "nome": "Exceção de Juramento Raro",
+      "trocar": []
+    },
+    "SER-VIA-respiracao-da-agua": {
+      "nome": "Cadência de Enchente Mansa",
+      "trocar": []
+    },
+    "SER-VIA-respiracao-do-trovao": {
+      "nome": "Saque de Estouro Seco",
+      "trocar": []
+    },
+    "SER-VIA-respiracao-da-chama": {
+      "nome": "Golpe de Fornalha Alta",
+      "trocar": []
+    },
+    "SER-VIA-respiracao-da-nevoa": {
+      "nome": "Passo de Cerração Baixa",
+      "trocar": []
+    },
+    "SER-VIA-respiracao-do-inseto": {
+      "nome": "Agulhada de Seiva Amarga",
+      "trocar": []
+    },
+    "SER-VIA-respiracao-da-pedra": {
+      "nome": "Base de Cantaria e Corrente",
+      "trocar": []
+    },
+    "TKI-VIA-escola-kame-ondas": {
+      "nome": "Palma de Onda Direta",
+      "trocar": []
+    },
+    "TKI-VIA-escola-garca-ar": {
+      "nome": "Prática do Pouso Alto",
+      "trocar": []
+    },
+    "TKI-VIA-estilo-namek-regenerar": {
+      "nome": "Método do Estiramento Verde",
+      "trocar": []
+    },
+    "TKI-VIA-controle-de-ki-oculto": {
+      "nome": "Freio de Rastro Vital",
+      "trocar": []
+    },
+    "TKI-VIA-artes-do-bastao": {
+      "nome": "Jogo de Vara e Giro",
+      "trocar": []
+    },
+    "TKI-VIA-combate-por-gravidade": {
+      "nome": "Forja de Lastro Pesado",
+      "trocar": []
+    },
+    "FER-VIA-aco-pesado-de-campo": {
+      "manter": true
+    },
+    "FER-VIA-balestra-e-canhao": {
+      "manter": true
+    },
+    "FER-VIA-guarda-de-cavalaria": {
+      "manter": true
+    },
+    "FER-VIA-sal-e-prece-contra-sombra": {
+      "manter": true
+    },
+    "FER-VIA-bruxaria-da-floresta": {
+      "nome": "Reza de Giz e Raiz",
+      "trocar": []
+    },
+    "FER-VIA-arma-kushan-curva": {
+      "nome": "Sabres Tortos de Areia",
+      "trocar": []
+    },
+    "OFI-VIA-automail-e-mecanica": {
+      "nome": "Ajuste de Mola e Encaixe",
+      "trocar": []
+    },
+    "OFI-VIA-alcahestria-de-corrente": {
+      "nome": "Traço de Terra e Alívio",
+      "trocar": []
+    },
+    "OFI-VIA-alquimia-de-chama": {
+      "nome": "Centelha de Luva Seca",
+      "trocar": []
+    },
+    "OFI-VIA-alquimia-de-deconstrucao": {
+      "nome": "Quebra de Emenda Curta",
+      "trocar": []
+    },
+    "OFI-VIA-alquimia-de-terra-ferro": {
+      "nome": "Moldagem de Pedra e Verga",
+      "trocar": []
+    },
+    "OFI-VIA-quimera-e-sintese": {
+      "nome": "Enxerto de Carne Proibido",
+      "trocar": []
+    },
+    "ATO-VIA-telepatia-e-mente": {
+      "nome": "Trava e Recado de Mente",
+      "trocar": []
+    },
+    "ATO-VIA-controle-climatico": {
+      "nome": "Regência de Rajada e Nevoeiro",
+      "trocar": []
+    },
+    "ATO-VIA-magnetismo-e-metal": {
+      "nome": "Puxo de Âncora e Prego",
+      "trocar": []
+    },
+    "ATO-VIA-regeneracao-e-garras": {
+      "nome": "Couro Fechado e Faro",
+      "trocar": []
+    },
+    "ATO-VIA-energia-cinetica-e-otica": {
+      "nome": "Descarga de Lente e Carga",
+      "trocar": []
+    },
+    "ATO-VIA-fases-e-teleporte": {
+      "nome": "Pulo Curto e Troca de Rosto",
+      "trocar": []
+    },
+    "DET-VIA-deducao-e-forense": {
+      "manter": true
+    },
+    "DET-VIA-acrobacia-e-sombras": {
+      "manter": true
+    },
+    "DET-VIA-arqueria-de-precisao": {
+      "manter": true
+    },
+    "DET-VIA-ocultismo-de-beco": {
+      "manter": true
+    },
+    "DET-VIA-quimica-do-medo": {
+      "manter": true
+    },
+    "DET-VIA-estrategia-de-cartel": {
+      "manter": true
+    }
+  }
+}

@@ -100,6 +100,9 @@ vm.createContext(sb);
 
 const files = [
   'public/js/00-codex-dados.js',
+  'public/js/codex/mundo.js',
+  'public/js/codex/jutsus.js',
+  'public/js/codex/lore.js',
   'public/js/01-state-and-world-catalogs.js',
   'public/js/02-rules-and-power-catalogs.js',
   'public/js/03-rules-authority.js',
@@ -180,7 +183,7 @@ t('02. resolveEngine e resolvePillar mapeiam aliases PT-BR e legados', () => {
   assert.equal(aliases.resolvePillar('missoes'), 'campanha');
 });
 
-t('03. renderMecanicas renderiza todos os 4 segmentos sem spoiler', () => {
+t('03. renderMecanicas renderiza os 3 segmentos sem spoiler', () => {
   const container = makeEl('div', 'mecanicas-root');
 
   const secrets = sb.window.UVP_EXPANSAO_COLOSSAL.db.mysteries
@@ -188,7 +191,7 @@ t('03. renderMecanicas renderiza todos os 4 segmentos sem spoiler', () => {
     .filter(Boolean);
   assert.ok(secrets.length > 0);
 
-  for (const seg of ['combate', 'forja', 'misterios', 'sistemico']) {
+  for (const seg of ['combate', 'misterios', 'sistemico']) {
     sb.window.UVP_UNIFIED_PANELS.setSegment('mecanicas', seg);
     sb.window.UVP_UNIFIED_PANELS.renderMecanicas(container);
     const host = container.querySelector('#uvp-unified-mecanicas-host');

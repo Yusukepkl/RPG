@@ -14,6 +14,9 @@ const ROOT = process.cwd();
 const CHROME_PATH = requireChrome();
 const MODULES = [
   '00-codex-dados.js',
+  'codex/mundo.js',
+  'codex/jutsus.js',
+  'codex/lore.js',
   '01-state-and-world-catalogs.js',
   '02-rules-and-power-catalogs.js',
   '03-rules-authority.js',
@@ -110,9 +113,9 @@ async function test(name, fn) {
 
 await test('1. Higiene estática: 0 !important no CSS, 0 eval() executável e 0 catch {} vazio em public/ e src/', () => {
   const gameHtml = fs.readFileSync(path.join(ROOT, 'public/game.html'), 'utf8');
-  const indexCss = fs.readFileSync(path.join(ROOT, 'src/index.css'), 'utf8');
+  const indexHtml = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   assert.equal(/!important/i.test(gameHtml), false, 'public/game.html deve ter ZERO !important');
-  assert.equal(/!important/i.test(indexCss), false, 'src/index.css deve ter ZERO !important');
+  assert.equal(/!important/i.test(indexHtml), false, 'index.html deve ter ZERO !important');
 
   for (const mod of MODULES) {
     const src = fs.readFileSync(path.join(ROOT, 'public/js', mod), 'utf8');
@@ -217,10 +220,12 @@ try {
       const tabs = ['jogar','local','dossie','missoes','mundo','tripulacao','poderes','codex','banco','mecanicas','mesa'];
       const issues = [];
       for (const t of tabs) {
+        UVP_A11Y.setMasterMode(['banco', 'mecanicas', 'mesa'].includes(t));
         jumpToTab(t);
         const h = document.documentElement;
         if (h.scrollWidth > h.clientWidth + 2) issues.push({ tab: t, sw: h.scrollWidth, cw: h.clientWidth });
       }
+      UVP_A11Y.setMasterMode(false);
       jumpToTab('jogar');
       return { checked: tabs.length, issues };
     })()`;
