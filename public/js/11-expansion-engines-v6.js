@@ -732,6 +732,12 @@
     };
   }
 
+  /** Vida cheia de alguém pelos eixos. Só o corpo do capitão tem raça na conta. */
+  function fullHp(actorId, scores) {
+    const pct = actorId === 'PLAYER' ? captainRace().rules.hp : 0;
+    return Math.max(80, Math.round(scores.RV * 2.2 * (1 + pct / 100)));
+  }
+
   function getActorVitals(actorId) {
     const v = ensureState();
     const id = String(actorId || 'PLAYER').toUpperCase();
@@ -739,7 +745,7 @@
     if (!v.combat.actorVitals || typeof v.combat.actorVitals !== 'object') v.combat.actorVitals = {};
     if (!v.combat.actorVitals[id]) {
       const axes = getActorAxes(id);
-      const maxHp = Math.max(80, Math.round(axes.scores.RV * 2.2));
+      const maxHp = fullHp(id, axes.scores);
       const isDead = Boolean(window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isActorDead(id));
       v.combat.actorVitals[id] = {
         hp: isDead ? 0 : maxHp,
@@ -804,7 +810,7 @@
     return runTx('Turno de combate (' + atk.id + '→' + def.id + ')', ['UVP_COMBAT_RESOLVER', 'UVP_CRAFT_ENGINE', 'UVP_EQUIPMENT_ENGINE', 'UVP_DIRECTOR_ENGINE'], (tx) => {
       if (!v.combat.actorVitals || typeof v.combat.actorVitals !== 'object') v.combat.actorVitals = {};
       if (!v.combat.actorVitals[def.id]) {
-        const defMaxHp = Math.max(80, Math.round(def.scores.RV * 2.2));
+        const defMaxHp = fullHp(def.id, def.scores);
         v.combat.actorVitals[def.id] = { hp: defMaxHp, maxHp: defMaxHp, status: 'ativo' };
       }
 
@@ -884,7 +890,7 @@
           * (1 + (1 - getInjuryPenalty('Capitão', 'resistencia').multiplier) * COMBAT_FLOW.hurtTaken)))
         : 0;
       // O que a rodada pesa no golpe do capitão: fôlego, golpe forte, hábito, lugar, guarda e ponto fraco (exchange).
-      const strikeMult = Number(p.strikeMult) || 1;
+      const strikeMult = (Number(p.strikeMult) || 1) * (inWater && byPlayer ? RACE_RULES.swim[captainSwim()] : 1);
       const physicalDamageApplied = (interaction && interaction.touches === false)
         ? 0
         : replyDamage || Math.max(4, Math.round((12 + (rawOffense - rawDefense) * 0.45 - fatiguePenalty + weaponPower) * injuryPenalty.forca * crewSupportMult * armorMult * openingBefore * strikeMult));
@@ -945,7 +951,7 @@
           ? { technique: techniqueRank(powerUse.technique), defender: actorRankFromScores(def.scores) }
           : null;
         if (rankClash) rankClash.multiplier = powerUse.technique.sureHit ? 1 : rankClashMult(rankClash.technique, rankClash.defender);
-        residualEnergyDamage = Math.max(0, Math.round((powerUse.technique.power || 0) * stageMult * interaction.multiplier * injuryPenalty[injuryPenalty._techStat] * (rankClash ? rankClash.multiplier : 1) * openingBefore * strikeMult));
+        residualEnergyDamage = Math.max(0, Math.round((powerUse.technique.power || 0) * stageMult * interaction.multiplier * injuryPenalty[injuryPenalty._techStat] * (rankClash ? rankClash.multiplier : 1) * openingBefore * strikeMult * (Number(p.elementMult) || 1)));
         sourceCancelled = Boolean(interaction.cancelsDefenderPower);
       } else if (isEnergySys) {
         residualEnergyDamage = Math.max(2, Math.round(physicalDamageApplied * 0.35 * (interaction ? interaction.multiplier : 1)));
@@ -1187,6 +1193,17 @@
     return f;
   }
 
+  /** Lugar, tempo e corpo do capitão, agora. */
+  function fightMods(groundId, skies) {
+    return battleMods(groundId, skies || skiesNow(), captainRace().rules);
+  }
+
+  /** O que o elemento do golpe do inimigo faz com o capitão: a tabela, o corpo da raça, o lugar e o tempo. */
+  function foeElementMult(foeEl, env) {
+    if (!foeEl) return 1;
+    return elementEdge(foeEl, state.captainCanon.element) * (captainRace().rules.elem[foeEl] || 1) * (env.elements[foeEl] || 1);
+  }
+
   /** O tempo e a hora de agora, para a luta. */
   function skiesNow() {
     return battleSkies(weatherViewFor(state).kind, dayPhaseOf(UVP_CLOCK.getMinute()));
@@ -1204,7 +1221,7 @@
     const O = COMBAT_ROUND.crew.obey;
     const cap = captainDisplayName();
     fight.order = order;
-    const voice = battleMods(fight.ground, skiesNow()).voz;
+    const voice = fightMods(fight.ground).voz;
     fight.deaf = standingCrew(fight).filter(m => rnd() * 100 >= O.base + voice + (O.temperament[crewTemperament(m).id] || 0) + O.perTension * crewRelationOf(cap, m.name).tension).map(m => m.id);
     fight.deaf.forEach(id => { const m = state.crew.find(x => x.id === id); touchCrewRelation(cap, m.name, { tension: O.defianceTension, note: crewTemperament(m).disagree }); });
     return { kind: 'ordem', order, ok: fight.deaf.length < standingCrew(fight).length, deaf: fight.deaf.slice() };
@@ -1245,9 +1262,16 @@
     });
   }
 
+  /** O elemento de quem do bando bate, contra o do inimigo e no lugar da luta. */
+  function crewElementMult(m, ctx) {
+    const path = npcPathOf(m);
+    const el = path ? elementOf(path.element) : null;
+    return el ? elementEdge(el, ctx.foeElement) * (ctx.elements[el] || 1) : 1;
+  }
+
   /**
    * Um tripulante usa a vez dele. `room` é o que ainda cabe no teto do bando nesta rodada.
-   * @param {{foeRank: string, room: number, mult: number}} ctx mult = lugar, tempo e guarda do inimigo
+   * @param {{foeRank: string, room: number, mult: number, foeElement: string|null, elements: object}} ctx mult = lugar, tempo e guarda do inimigo
    * @returns {object} o ato, para a cena e para o placar
    */
   function crewActs(fight, p, ctx, rnd) {
@@ -1267,7 +1291,7 @@
     const rec = { memberId: p.m.id, who: p.m.name, act: p.act, line, why: p.why, defies: p.defies, damage: 0, healed: 0 };
     if (p.act === 'golpe') {
       const raw = C.strikeByRank[p.rank] * (p.part === 'frente' ? C.front : C.other) * memberWeight(p.m) * (1 - C.swing + 2 * C.swing * rnd())
-        * rankClashMult(p.rank, ctx.foeRank) * (p.why === 'O capitão mandou.' ? C.orderedMult : 1) * ctx.mult;
+        * rankClashMult(p.rank, ctx.foeRank) * crewElementMult(p.m, ctx) * (p.why === 'O capitão mandou.' ? C.orderedMult : 1) * ctx.mult;
       rec.damage = Math.min(ctx.room, foe.hp, Math.max(1, Math.round(raw)));
       ctx.room -= rec.damage;
       foe.hp -= rec.damage;
@@ -1407,7 +1431,7 @@
     const fight = fightWith(id);
     const set = battleSetting(id);
     const used = (fight && fight.used) || [];
-    const env = battleMods(set.ground, skiesNow());
+    const env = fightMods(set.ground);
     const works = Object.fromEntries(Object.keys(COMBAT_ROUND.talk).map(k => [k, talkStrength(id, fight, k, env) >= COMBAT_ROUND.needs]));
     return { works, ground: set.ground, goal: liveGoal(set.goal), canPursueGoal: canPursue(set.goal), props: BATTLE_GROUNDS[set.ground].props.filter(x => !used.includes(x.id)), canHeavy: canHeavy(env), skies: skiesNow(), breath: Number(ensureState().combat.playerStamina), captainOpen: Boolean(fight && fight.open), guard: fight && Number.isFinite(fight.guard) ? fight.guard : COMBAT_ROUND.guard.full, sight: foeSight(id, fight),
       crew: standingCrew(fight).length, someoneDown: Boolean(fight && fight.hurt.length), order: fight ? fight.order : null, boss: isPortBoss(id), foePct: hpPct(getActorVitals(id)), captainPct: hpPct(getActorVitals('PLAYER')), price, canPay: (Number(state.meta.berries) || 0) >= price, items, flight: flightPrice(id) };
@@ -1438,9 +1462,18 @@
     return Number(ensureState().combat.playerStamina) >= 12 + B.heavyExtra + env.breath;
   }
 
+  /** O elemento do inimigo, para quem já o leu: o que o fere mais, o que ele aguenta e o quanto o dele pega no capitão agora. */
+  function elementSight(foeId, env) {
+    const prof = defenderProfile(foeId);
+    const id = prof ? prof.element : null;
+    return Object.assign({ id, onMe: Math.round(foeElementMult(id, env) * 100) / 100 }, id ? elementMatchups(id) : { weakTo: [], resists: [] });
+  }
+
   /**
    * O que o capitão já sabe do inimigo nesta luta. Sem observar, só o que qualquer um vê: o ânimo dele.
-   * @returns {{mood: string, style: string|null, next: string|null, weak: string|null, gain: string|null, call: number, helped: boolean}}
+   * element: null enquanto não foi lido; depois {id: null quando ele não tem elemento, weakTo, resists, onMe}. here: o que o lugar e o tempo
+   * fazem com cada elemento, que qualquer um vê.
+   * @returns {{mood: string, style: string|null, next: string|null, weak: string|null, gain: string|null, call: number, helped: boolean, element: object|null, here: Object<string, number>}}
    */
   function foeSight(foeId, fight) {
     const W = COMBAT_ROUND.watch;
@@ -1449,7 +1482,8 @@
     const nerve = fight && Number.isFinite(fight.nerve) ? fight.nerve : 100;
     const mood = nerve < COMBAT_ROUND.nerve.leaveBelow ? 'por um fio' : nerve < COMBAT_ROUND.nerve.callBelow ? 'abalado' : 'firme';
     const weak = read >= W.weak ? FOE_WEAK_POINTS[h.weak] : null;
-    return { mood, style: read >= W.pattern ? FOE_STYLES[h.style].label : null, next: read >= W.pattern ? fight.intent : null, weak: weak ? weak.label : null, gain: weak ? weak.gain : null, call: (fight && fight.call) || 0, helped: Boolean(fight && fight.helped) };
+    const env = fightMods(fight ? fight.ground : battleSetting(foeId).ground);
+    return { mood, style: read >= W.pattern ? FOE_STYLES[h.style].label : null, next: read >= W.pattern ? fight.intent : null, weak: weak ? weak.label : null, gain: weak ? weak.gain : null, call: (fight && fight.call) || 0, helped: Boolean(fight && fight.helped), element: read >= W.pattern ? elementSight(foeId, env) : null, here: env.elements };
   }
 
   /** O mesmo golpe de novo ensina o inimigo; qualquer outra coisa faz ele esquecer um pouco. */
@@ -1551,7 +1585,8 @@
    * @returns {{ok: boolean, act: string, result: object|null, reply: object|null, fallen: object|null, crew: object[], crewState: object[],
    *   wounded: object|null, talk: object|null, attempt: object|null, item: object|null, flight: object|null, finisher: string|null,
    *   loot: object|null, foe: object, foeLost: number, ended: string|null, order: object[], foeTurn: string, broke: object, goal: object|null,
-   *   goalEnd: object|null, mark: object|null, msg?: string}}
+   *   goalEnd: object|null, mark: object|null, element: object|null, foeElement: object|null, msg?: string}}
+   *   element: o do golpe do capitão {id, edge, place}; foeElement: o do golpe que entrou nele {id, mult}
    *   ended: vitoria, rendicao, acordo, fuga_inimigo, objetivo, derrota, recuo. foeTurn: o que o inimigo fez da vez ('aberto' = perdeu a vez,
    *   'nenhuma' = a luta acabou antes)
    */
@@ -1583,7 +1618,7 @@
       const day = v.worldSim.day;
       const rnd = npcRng('rodada|' + livingSeed() + '|' + foeId + '|' + day + '|' + fight.scene + '|' + fight.round + '|' + v.combat.turnCount);
       const skies = skiesNow();
-      const env = battleMods(fight.ground, skies);
+      const env = fightMods(fight.ground, skies);
       const weak = fight.read >= R.watch.weak ? FOE_WEAK_POINTS[foeHabits(foeId).weak] : null;
       const goal = liveGoal(fight.goal);
       const fleeing = p.act === 'fugir';
@@ -1592,7 +1627,7 @@
       const wasOpen = fight.open;
       fight.open = false;
       const out = { ok: true, act: p.act, result: null, reply: null, fallen: null, crew: [], wounded: null, talk: null, attempt: null, item: null, flight: null, finisher: null, loot: null, ended: null,
-        order: [], foeTurn: 'nenhuma', broke: { captain: false, foe: false }, heavy: false, outOfBreath: false, habit: null, watched: null, goalStep: false, goalEnd: null, mark: null, helpCame: false, wasOpen };
+        order: [], foeTurn: 'nenhuma', broke: { captain: false, foe: false }, heavy: false, outOfBreath: false, habit: null, watched: null, goalStep: false, goalEnd: null, mark: null, helpCame: false, wasOpen, element: null, foeElement: null };
       if (p.act === 'golpe' && p.heavy) { out.heavy = canHeavy(env); out.outOfBreath = !out.heavy; p.heavy = out.heavy; }
       // Só o golpe aproveita a guarda aberta; qualquer outra coisa gasta a brecha, e o inimigo não bate nela.
       let foeOpen = p.act !== 'golpe' && Boolean(v.combat.opening && v.combat.opening.targetId === foeId);
@@ -1614,7 +1649,7 @@
       }
       const plans = out.ended ? [] : planCrew(fight, foeRank, fleeing, rnd);
       const turns = roundOrder(fight, p, plans, foe, foeRank, intent, weak);
-      const crewCtx = { foeRank, room: Math.max(1, Math.round(vitals[foeId].maxHp * R.crew.capPct / 100)), mult: 1 };
+      const crewCtx = { foeRank, room: Math.max(1, Math.round(vitals[foeId].maxHp * R.crew.capPct / 100)), mult: 1, foeElement: (defenderProfile(foeId) || {}).element || null, elements: env.elements };
 
       /** A guarda do inimigo cede com o golpe que ela segura; no zero, ele fica aberto. */
       const hitFoeGuard = (kind) => {
@@ -1674,9 +1709,10 @@
         const short = breathMult(v.combat.playerStamina);
         out.shortBreath = short < 1;
         const strikeMult = (p.heavy ? B.heavyMult : 1) * short * out.habit.mult * env.mine * (weak ? R.watch.weakMult : 1) * shut() * wall();
-        const hit = resolveTurn(Object.assign({}, p, { defenderId: foeId, surprise: Boolean(p.surprise || out.attempt), strikeMult, extraBreath: (p.heavy ? B.heavyExtra : 0) + env.breath, extraFatigue: p.heavy ? B.heavyFatigue : 0 }));
+        const hit = resolveTurn(Object.assign({}, p, { defenderId: foeId, surprise: Boolean(p.surprise || out.attempt), strikeMult, elementMult: env.elements[techElement(p.powerTechniqueId)] || 1, extraBreath: (p.heavy ? B.heavyExtra : 0) + env.breath, extraFatigue: p.heavy ? B.heavyFatigue : 0 }));
         if (!hit || !hit.ok) return hit || { ok: false, msg: 'O golpe não saiu.' };
         out.result = hit.result;
+        out.element = elementNote(p.powerTechniqueId, foeId, env, hit.result);
         out.loot = hit.result.gear.loot;
         if (hit.result.openedGuard) { if (foeActed) nextOpening = v.combat.opening.mult; else foeOpen = true; }
         if (hit.result.defenderDefeated) out.ended = 'vitoria';
@@ -1714,11 +1750,13 @@
           out.broke.captain = fight.guard <= 0;
           block = out.broke.captain || wasOpen ? R.guard.brokenMult : R.guard.blockMult;
         }
-        const mult = Math.min(R.foeTurn.maxMult, R.foeTurn[intent] * tired * (fight.helped ? R.foeTurn.helpedMult : 1) * env.foe * (weak && weak.hit ? weak.hit : 1) * (wasOpen ? R.guard.openMult : 1) * replyMult * (fleeing ? env.flee : 1)) * block;
+        const foeEl = (defenderProfile(foeId) || {}).element || null;
+        const mult = Math.min(R.foeTurn.maxMult, R.foeTurn[intent] * foeElementMult(foeEl, env) * tired * (fight.helped ? R.foeTurn.helpedMult : 1) * env.foe * (weak && weak.hit ? weak.hit : 1) * (wasOpen ? R.guard.openMult : 1) * replyMult * (fleeing ? env.flee : 1)) * block;
         const ans = foeAnswers(fight, plans.filter(x => !fight.out[x.m.id]), out.crew, foeRank, { onlyCaptain, retreating: fleeing, mult }, rnd);
         out.reply = ans.reply;
         out.wounded = ans.wounded;
         if (out.reply) fight.taken += Number(out.reply.totalDamage) || 0;
+        if (out.reply && foeEl) out.foeElement = { id: foeEl, mult: foeElementMult(foeEl, env) };
         // O golpe que quebraria a guarda foi para outra pessoa: a guarda aguenta.
         if (out.broke.captain) { fight.guard = R.guard.afterBreak; fight.open = true; }
         if (out.reply && out.reply.defenderDefeated) { out.ended = 'derrota'; out.fallen = captainFalls(foeId, tx); }
@@ -3081,7 +3119,7 @@
     const outlook = seaOutlook(leg.path, days, route);
     const crewCount = Math.max(1, Array.isArray(state.crew) ? state.crew.length : 1);
     const waterNeeded = days * Math.max(4, Math.round(crewCount * 3));
-    const foodNeeded = Math.round(days * Math.max(4, Math.round(crewCount * 3)) * (cm ? cm.foodMult : 1));
+    const foodNeeded = Math.round(days * Math.max(4, Math.round(crewCount * 3)) * (cm ? cm.foodMult : 1)) + days * captainRace().rules.food;
     const econ = window.UVP_ECON_ENGINE.getIslandEconomy(placeKey(to));
     // Tempo de hoje na saída e no destino (frentes do mundo vivo, Pacote V).
     const wFrom = weatherIn(regionOfPlace(from));
@@ -3546,7 +3584,6 @@
       akuma: (typeof AKUMA_POWER_SYSTEM !== 'undefined') ? AKUMA_POWER_SYSTEM : null,
       natures: (typeof POWER_NATURES !== 'undefined') ? POWER_NATURES : {},
       matrix: (typeof POWER_NATURE_MATRIX !== 'undefined') ? POWER_NATURE_MATRIX : {},
-      cycle: (typeof POWER_ELEMENT_CYCLE !== 'undefined') ? POWER_ELEMENT_CYCLE : [],
       bodies: (typeof POWER_BODY_RULES !== 'undefined') ? POWER_BODY_RULES : {},
       nullifiers: (typeof POWER_NULLIFIERS !== 'undefined') ? POWER_NULLIFIERS : {},
       stages: (typeof POWER_STAGES !== 'undefined') ? POWER_STAGES : [{ stage: 1, label: 'Desperto', xp: 0, energy: 40 }],
@@ -3561,9 +3598,7 @@
     const typeMatch = s.match(/\b(Logia|Paramecia|Zoan)\b/i);
     const type = typeMatch ? (typeMatch[1].charAt(0).toUpperCase() + typeMatch[1].slice(1).toLowerCase()) : 'Paramecia';
     const name = s.includes('—') ? s.split('—').slice(1).join('—').trim() : s;
-    const elementMap = [[/fogo|chama|magma|lava|sol|brasa/i, 'fogo'], [/vento|ar|tempestade|tufão|furac/i, 'vento'], [/raio|trov|rel[aâ]mp|eletr/i, 'raio'], [/terra|areia|pedra|rocha|p[oó]|metal/i, 'terra'], [/[aá]gua|gelo|neve|mar|n[eé]voa|chuva/i, 'agua']];
-    const el = elementMap.find(([re]) => re.test(name));
-    return { raw: s, type, name, element: el ? el[1] : null, rank: fruitRankByName(name) };
+    return { raw: s, type, name, element: fruitElement(name), rank: fruitRankByName(name) };
   }
 
   /** Rank da fruta pelo catálogo (FRUITS_CATALOG/MYTHIC_FRUITS_200); fruta fora do catálogo conta como A. */
@@ -3729,6 +3764,7 @@
       // capitão luta só com a afinidade.
       state.captainCanon.powerSheet = Object.assign({ version: SHEET_VERSION, affinityId: sys.id, fruit: null, pendingFruit: fruit, mastery, energy, learnedExtra: [], lastTechnique: null }, pathFields(sys.id, path));
       state.captainCanon.affinity = sys.label;
+      state.captainCanon.element = elementOf(path.element);
       state.captainCanon.chosenArc1Fruit = p.fruit ? String(p.fruit) : '';
       if (tx) tx.queueEvent('POWER_SHEET_CREATED', { affinityId: sys.id, fruitType: fruit ? fruit.type : null }, { sourceEngine: 'UVP_POWER_ENGINE' });
       return { ok: true };
@@ -3757,6 +3793,8 @@
       ps.mastery.akuma_no_mi = 0;
       ps.energy.akuma_no_mi = stageForXp(0).energy;
       ps.fruitEatenDay = Number(state.worldDay) || 1;
+      // Corpo que vira elemento passa a apanhar como o elemento.
+      if (ps.fruit.type === 'Logia') state.captainCanon.element = fruitElement(ps.fruit.name);
       if (tx) tx.queueEvent('FRUIT_EATEN', { fruit: ps.fruit.name, type: ps.fruit.type, reason: why.slice(0, 120) }, { sourceEngine: 'UVP_POWER_ENGINE' });
       return { ok: true, fruit: Object.assign({}, ps.fruit) };
     });
@@ -3977,7 +4015,7 @@
     const edge = elementEdge(p.element, p.defenderElement);
     if (touches && edge !== 1) {
       multiplier *= edge;
-      reasons.push('Ciclo elemental ' + p.element + ' × ' + p.defenderElement + ': ×' + edge);
+      reasons.push(ELEMENT_TABLE[p.element].label + ' contra ' + ELEMENT_TABLE[p.defenderElement].label.toLowerCase() + ': ×' + edge);
     }
 
     if (nul) {
@@ -3987,14 +4025,26 @@
     return { multiplier: Math.round(multiplier * 100) / 100, touches, cancelsDefenderPower, attackerNature: atkNature, defenderNature: defNature, reasons };
   }
 
-  function elementEdge(atkEl, defEl) {
-    const cycle = powerData().cycle;
-    const a = cycle.indexOf(String(atkEl || '').toLowerCase());
-    const b = cycle.indexOf(String(defEl || '').toLowerCase());
-    if (a < 0 || b < 0 || a === b) return 1;
-    if ((a + 1) % cycle.length === b) return 1.25;
-    if ((b + 1) % cycle.length === a) return 0.75;
-    return 1;
+  /**
+   * O elemento de uma técnica na mão do capitão: o da ficha dela; o da fruta, nas técnicas da fruta; o do caminho, nas técnicas que são
+   * o próprio elemento do mago (ELEMENT_BY_PATH). Save antigo guardou um palpite na fruta: quem manda é o catálogo.
+   * @param {string|object|null} ref código ou técnica com systemId
+   * @returns {string|null}
+   */
+  function techElement(ref) {
+    const found = ref && typeof ref === 'object' ? { tech: ref, systemId: ref.systemId } : ref ? findTechnique(ref) : null;
+    if (!found) return null;
+    const ps = ensurePowerSheet();
+    if (found.systemId === 'akuma_no_mi') return ps && ps.fruit ? fruitElement(ps.fruit.name) : null;
+    const path = ELEMENT_BY_PATH.includes(found.tech.id) && ps && ps.affinityId === found.systemId ? powerPathById(ps.path) : null;
+    return elementOf(found.tech.element || (path && path.element));
+  }
+
+  /** O que o elemento fez no golpe do capitão, para a cena. null quando a técnica não tem elemento ou o poder dela não feriu. */
+  function elementNote(techId, foeId, env, result) {
+    const id = techElement(techId);
+    const prof = id && result.residualEnergyDamage > 0 ? defenderProfile(foeId) : null;
+    return prof ? { id, edge: elementEdge(id, prof.element), foe: prof.element, place: env.elements[id] || 1 } : null;
   }
 
   /**
@@ -4081,7 +4131,7 @@
         technique: found.tech,
         systemId: found.systemId,
         nature: found.tech.natureOverride || systemNature(found.systemId, ps.fruit),
-        element: found.tech.element || (found.systemId === 'akuma_no_mi' && ps.fruit ? ps.fruit.element : null),
+        element: techElement(found.tech.id),
         stage,
         energyLeft: ps.energy[found.systemId],
         overexert: Boolean(overexert),
@@ -4239,7 +4289,7 @@
       systems,
       nature: cursed ? 'MALDICAO' : sys ? sys.nature : n.akumaType ? powerData().akuma.natureByType[n.akumaType] : 'FISICO',
       body: cursed ? 'maldito' : logia ? 'intangivel' : (sys && sys.nature === 'MALDICAO') ? 'humano' : null,
-      element: (logia && POWER_SCENE_RULES.logiaElement[String(n.bankId || n.id).toUpperCase()]) || null,
+      element: elementOf((logia && POWER_SCENE_RULES.logiaElement[String(n.bankId || n.id).toUpperCase()]) || (npcPathOf(n) || {}).element),
       fruitType: n.akumaType || null,
       nullifier: (bank && bank.nullifier) || null
     };
@@ -4276,7 +4326,7 @@
     const nature = (t) => t.natureOverride || systemNature(t.systemId, ps.fruit);
     const reach = (t) => resolveInteraction({
       attackerNature: nature(t), attackerSystem: t.systemId, solarForge: blade.solar, nullifier: (t.selfOnly ? null : t.nullifier) || (blade.seaStone ? 'kairouseki' : null),
-      element: t.element || (t.systemId === 'akuma_no_mi' && ps.fruit ? ps.fruit.element : null),
+      element: techElement(t),
       defenderSystem: prof.systems[0], defenderSystems: prof.systems, defenderNature: prof.nature, defenderBody: prof.body, defenderElement: prof.element,
       defenderFruit: prof.fruitType ? { type: prof.fruitType } : null
     });
@@ -4298,7 +4348,7 @@
     const setup = latest.length ? latest[Math.floor(turn / 2) % latest.length] : null;
     const steel = resolveInteraction({ attackerNature: blade.blessed ? 'VITAL' : 'FISICO', solarForge: blade.solar, nullifier: blade.seaStone ? 'kairouseki' : null, defenderSystem: prof.systems[0], defenderSystems: prof.systems, defenderNature: prof.nature, defenderBody: prof.body });
     return {
-      technique: pick ? { id: pick.t.id, name: pick.t.name, note: pick.t.note, overexert: !ready } : null,
+      technique: pick ? { id: pick.t.id, name: pick.t.name, note: pick.t.note, overexert: !ready, element: techElement(pick.t), edge: elementEdge(techElement(pick.t), prof.element) } : null,
       setup: setup ? { id: setup.id, name: setup.name, note: setup.note, kind: setup.kind } : null,
       steelTouches: !['intangivel', 'maldito'].includes(prof.body) || steel.touches,
       water: prof.body === 'intangivel',
@@ -4385,10 +4435,11 @@
     }
     return {
       natures: d.natures,
+      elements: ELEMENT_IDS.map(id => Object.assign({ id, label: ELEMENT_TABLE[id].label }, elementMatchups(id))),
       rows,
       bodies: d.bodies,
       nullifiers: d.nullifiers,
-      principle: 'Quem afeta quem depende da natureza da energia. Nenhum poder anula todos os outros; anulações são específicas e nunca desfazem dano físico.'
+      principle: 'Quem afeta quem depende da natureza da energia. Nenhum poder anula todos os outros; anulações são específicas e nunca desfazem dano físico. Elemento só faz o golpe render mais ou menos, nunca zera.'
     };
   }
 
@@ -4534,8 +4585,11 @@
       else if (offered && !offered.includes(String(p.fruit))) errors.push('Essa fruta não está entre as sorteadas.');
       else fruit = String(p.fruit);
     }
+    // Sem raça escolhida, o capitão é humano; código que não existe é erro de quem chamou.
+    const race = raceById(p.race);
+    if (p.race && race.id !== String(p.race).toUpperCase()) errors.push('Raça desconhecida.');
     if (errors.length) return { ok: false, errors };
-    return { ok: true, data: { name, age, description, mode, affinityId: sys.id, affinityLabel: sys.label, path: path.id, pathName: path.name, fruit, classId: cls.id, classLabel: cls.label, subclass, seed: (typeof p.seed === 'string' && p.seed.trim()) ? p.seed.trim().slice(0, 64) : null } };
+    return { ok: true, data: { name, age, race: race.id, description, mode, affinityId: sys.id, affinityLabel: sys.label, path: path.id, pathName: path.name, fruit, classId: cls.id, classLabel: cls.label, subclass, seed: (typeof p.seed === 'string' && p.seed.trim()) ? p.seed.trim().slice(0, 64) : null } };
   }
 
   /** Semente nova de campanha (aleatória do navegador; o nome só entra como sal). */
@@ -4551,7 +4605,7 @@
 
   /**
    * Começa a campanha com a ficha criada. Uma transação só (idempotente: duplo clique não duplica).
-   * @param {object} input {name, age, description, mode, affinityId, fruit, classId, subclass, seed?}
+   * @param {object} input {name, age, race?, description, mode, affinityId, fruit, classId, subclass, seed?}
    *   seed (opcional) fixa a semente da campanha; sem ela, cada campanha nova sorteia a sua.
    * @param {object} [draw] frutas sorteadas mostradas ao jogador (para conferir a escolha)
    * @param {object} [pathDraw] vias sorteadas mostradas ao jogador (para conferir a escolha)
@@ -4588,6 +4642,7 @@
       const cc = state.captainCanon;
       cc.name = d.name;
       cc.age = d.age;
+      cc.race = d.race;
       cc.appearance = d.description;
       cc.description = d.description;
       cc.powerMode = d.mode;
@@ -4618,7 +4673,7 @@
       if (window.UVP_CAUSALITY_ENGINE && typeof window.UVP_CAUSALITY_ENGINE.recordCause === 'function') {
         window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'CAMPAIGN_STARTED', label: 'Início da campanha: ' + d.name, worldDay: state.worldDay || 1, entities: ['PLAYER', state.meta.location || 'East Blue'], engines: ['UVP_NARRATOR', 'UVP_WORLD_SYNC'] });
       }
-      if (tx) tx.queueEvent('CAMPAIGN_STARTED', { captain: d.name, age: d.age, affinity: d.affinityId, classId: d.classId, subclass: d.subclass, pendingFruit: d.fruit, location: state.meta.location }, { sourceEngine: 'UVP_NARRATOR' });
+      if (tx) tx.queueEvent('CAMPAIGN_STARTED', { captain: d.name, age: d.age, race: d.race, affinity: d.affinityId, classId: d.classId, subclass: d.subclass, pendingFruit: d.fruit, location: state.meta.location }, { sourceEngine: 'UVP_NARRATOR' });
       else if (typeof saveState === 'function') saveState();
       return { ok: true };
     };
@@ -4640,6 +4695,7 @@
     drawPathOptions,
     validateCreation,
     startCampaign,
+    listRaces: () => RACES.map(r => ({ id: r.id, name: r.name, look: r.look, good: r.good, bad: r.bad })),
     listAffinities: () => powerData().systems.map(s => ({ id: s.id, label: s.label, universe: s.universe, nature: s.nature, summary: s.summary, weakness: s.weakness })),
     /** As 11 classes que o jogador pode ter (Capitão é o cargo dele, não a classe). */
     listClasses: () => ((typeof CREW_CLASSES !== 'undefined') ? CREW_CLASSES : []).filter(c => !c.captainOnly).map(c => ({
@@ -5848,6 +5904,17 @@
     if (rec.historyLog.length > 12) rec.historyLog.length = 12;
   }
 
+  /** Alguns ofícios recebem melhor ou pior a raça do capitão (RACES[].rules.meet). Vale um passo, e só na primeira vez. */
+  function firstLook(rec, day) {
+    const race = captainRace();
+    const job = rec.origin === 'Canônico' ? null : npcProfessionIdOf(rec);
+    const step = race.rules.meet.likes.includes(job) ? 1 : race.rules.meet.dislikes.includes(job) ? -1 : 0;
+    if (!step) return;
+    rec.relationScore = clampNpcRelation(step);
+    rec.relation = npcRelationLabel(rec.relationScore);
+    npcHistory(rec, day, step > 0 ? 'Gostou de ver um ' + race.name + ' no porto.' : 'Torceu o nariz para um ' + race.name + '.');
+  }
+
   /**
    * Encontro com uma pessoa: entra em state.npcs (ou é atualizada, se já era conhecida).
    * Boato vira conhecido; a memória guarda dia, lugar e quantas vezes se viram.
@@ -5872,6 +5939,7 @@
         rec = npcRecordFrom(entry, Object.assign({}, a, { id, day, status: 'conhecido' }));
         state.npcs.push(rec);
         npcHistory(rec, day, 'Primeiro encontro' + (a.island ? ' em ' + a.island : '') + '.');
+        firstLook(rec, day);
       } else {
         const wasRumor = rec.status === 'rumor';
         rec.status = 'conhecido';

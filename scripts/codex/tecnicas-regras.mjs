@@ -3,9 +3,11 @@
 // Uma linha por técnica: código | caminhos que a ensinam | tipo e extras | frase curta da cena.
 // - caminho: o fim do id em poderes/vias.md (ARMAMENTO = VIA-HAK-ARMAMENTO). Técnica sem caminho não entra no jogo.
 // - tipo: ataque, defesa, mobilidade, percepcao, controle, suporte, cura ou anulacao (POWER_KIND_EFFECTS, em 02).
-// - extras: elemento (fogo, vento, raio, terra, agua); cura:N; nulo:x (POWER_NULLIFIERS); natureza:x (POWER_NATURES);
+// - extras: elemento (ELEMENTOS, em elementos-regras.mjs); cura:N; nulo:x (POWER_NULLIFIERS); natureza:x (POWER_NATURES);
 //   desgaste:N (o golpe também cansa quem bate); certeiro (não erra por rank); conserto:N (arma gasta).
 // Força e custo não ficam aqui: saem do estágio e do rank, por CULTURE_TECH_RULES (02).
+
+import { ELEMENTOS } from './elementos-regras.mjs';
 
 /** Começo do id dos caminhos de cada sistema. */
 export const VIAS = {
@@ -30,7 +32,7 @@ ATO-TEC-13|FERAL|percepcao|O cheiro conta quem passou, e quando.
 ATO-TEC-14|FERAL|cura cura:13|O corte fecha antes de alguém achar o pano.
 ATO-TEC-15|FERAL|ataque|Baixo, rápido e com as garras na frente.
 ATO-TEC-16|FERAL|defesa|Apanha, cospe e continua de pé.
-ATO-TEC-17|ENERGIA|controle|Faíscas na altura dos olhos de quem vem.
+ATO-TEC-17|ENERGIA|controle luz|Faíscas na altura dos olhos de quem vem.
 ATO-TEC-18|ENERGIA|ataque|Uma carta comum, até encostar em alguma coisa.
 ATO-TEC-19|ENERGIA|ataque|Tira a proteção dos olhos e olha para frente.
 ATO-TEC-20|ENERGIA OMEGA|ataque fogo desgaste:8|Prende o ar, guarda o sol, solta os dois.
@@ -74,9 +76,9 @@ CON-TEC-09|INATA BARREIRA|controle|Uma palavra, e o corpo obedece antes do dono.
 CON-TEC-10|INATA|ataque|O berro chega primeiro. A parede, logo depois.
 CON-TEC-11|INATA|controle|Fala baixo, e as pálpebras do outro pesam.
 CON-TEC-12|INATA|ataque desgaste:4|Manda cair, e o que estava de pé cai.
-CON-TEC-13|SOMBRAS|percepcao|O lobo rosna quase sem som. Tem gente ali.
-CON-TEC-14|SOMBRAS|mobilidade|Uma asa escura debaixo do pé.
-CON-TEC-15|SOMBRAS|controle|A sombra afunda como piche até a canela.
+CON-TEC-13|SOMBRAS|percepcao sombra|O lobo rosna quase sem som. Tem gente ali.
+CON-TEC-14|SOMBRAS|mobilidade sombra|Uma asa escura debaixo do pé.
+CON-TEC-15|SOMBRAS|controle sombra|A sombra afunda como piche até a canela.
 CON-TEC-16|SOMBRAS|ataque agua|Da sombra sai um elefante, e dele sai o mar.
 CON-TEC-17|BARREIRA PUNHO|cura cura:16|A palma quente vira a dor do avesso.
 CON-TEC-18|PUNHO FERRAMENTA|ataque natureza:VITAL|Encosta dois dedos, e a maldição esfarela.
@@ -92,7 +94,7 @@ COR-TEC-03|ARMAMENTO|ataque|A perna escura varre tudo na altura do peito.
 COR-TEC-04|ARMAMENTO|ataque fogo|A perna clareia o convés antes de acertar.
 COR-TEC-05|DUAS-CORES|defesa|Duas lâminas cruzadas, e nenhuma cede.
 COR-TEC-06|DUAS-CORES|ataque|Três cortes, uma arrancada, uma linha reta.
-COR-TEC-07|DUAS-CORES|ataque|As espadas giram, e o vento sobe com elas.
+COR-TEC-07|DUAS-CORES|ataque vento|As espadas giram, e o vento sobe com elas.
 COR-TEC-08|DUAS-CORES CONQUISTADOR|ataque|O aço escurece, e o corte chega antes do barco.
 COR-TEC-09|ARMAMENTO|ataque agua|A poça do cais entra no soco.
 COR-TEC-10|ARMAMENTO|ataque agua|Uma gota de chuva com peso de lança.
@@ -104,7 +106,7 @@ COR-TEC-15|OBSERVACAO|ataque raio|A nuvem já queria cair. Ele só aponta onde.
 COR-TEC-16|OBSERVACAO|ataque vento|Lê duas frentes no céu e aperta uma na outra.
 COR-TEC-17|ARMAMENTO|defesa|A concha engole o soco e guarda para depois.
 COR-TEC-18|OBSERVACAO DUAS-CORES|mobilidade vento|Um sopro preso na palma joga o corpo longe.
-COR-TEC-19|OBSERVACAO|controle|Fecha os olhos primeiro. O outro não teve tempo.
+COR-TEC-19|OBSERVACAO|controle luz|Fecha os olhos primeiro. O outro não teve tempo.
 COR-TEC-20|ARMAMENTO CONQUISTADOR|ataque desgaste:5|Devolve em dobro, e o ombro reclama junto.
 COR-TEC-21|DUAS-CORES OBSERVACAO|mobilidade|O chão estala várias vezes, e ele não está mais ali.
 COR-TEC-22|ARMAMENTO|defesa|Para de se mexer e vira placa.
@@ -114,7 +116,7 @@ DOJ-TEC-01|CORPO-A-CORPO ELEMENTAL|ataque|O polegar solta a guarda, e o arco já
 DOJ-TEC-02|CORPO-A-CORPO ELEMENTAL|ataque|Dois talhos largos, e o convés inteiro recua.
 DOJ-TEC-03|ELEMENTAL|ataque|Diz o nome da espada, e ela vira pétala.
 DOJ-TEC-04|ELEMENTAL RESERVA|ataque fogo desgaste:8|A lâmina seca o ar, e a sombra dela queima.
-DOJ-TEC-05|KIDO|controle|Um verso curto e um laço de luz nos pulsos.
+DOJ-TEC-05|KIDO|controle luz|Um verso curto e um laço de luz nos pulsos.
 DOJ-TEC-06|KIDO|ataque fogo|Chama clara, voz firme, mira reta.
 DOJ-TEC-07|KIDO|defesa|Seis placas de luz entre ele e o tiro.
 DOJ-TEC-08|KIDO|controle|O verso é comprido. Ninguém levanta no fim.
@@ -122,10 +124,10 @@ DOJ-TEC-09|CORPO-A-CORPO ARQUEIRO|mobilidade|Dois passos para o lado, e nenhum f
 DOJ-TEC-10|CORPO-A-CORPO ELEMENTAL|mobilidade|O outro acerta em cheio o lugar de antes.
 DOJ-TEC-11|KIDO CORPO-A-CORPO|mobilidade|A madeira não estala nem quando devia.
 DOJ-TEC-12|KIDO CORPO-A-CORPO|ataque raio|O verso corre nos ombros, e o corpo corre atrás.
-DOJ-TEC-13|ARQUEIRO|ataque|Puxa uma corda que ninguém enxerga.
+DOJ-TEC-13|ARQUEIRO|ataque luz|Puxa uma corda que ninguém enxerga.
 DOJ-TEC-14|ARQUEIRO|ataque|Uma flecha por respiração, e ele respira depressa.
-DOJ-TEC-15|ARQUEIRO|controle|As flechas não acertam ninguém. Elas cercam.
-DOJ-TEC-16|ARQUEIRO|ataque|O arco é maior do que ele, e o mar clareia.
+DOJ-TEC-15|ARQUEIRO|controle luz|As flechas não acertam ninguém. Elas cercam.
+DOJ-TEC-16|ARQUEIRO|ataque luz|O arco é maior do que ele, e o mar clareia.
 DOJ-TEC-17|CORPO-A-CORPO RESERVA|ataque|Osso pálido cresce por cima do punho.
 DOJ-TEC-18|ELEMENTAL RESERVA|ataque|A esfera zumbe, cresce e vai embora de uma vez.
 DOJ-TEC-19|RESERVA|ataque raio|Uma lança verde que não cabe na mão.
@@ -147,7 +149,7 @@ FER-TEC-10|DUELISTA|ataque|A ponta chega, belisca e volta.
 FER-TEC-11|DUELISTA|suporte|A bandeira sobe, e ninguém mais recua.
 FER-TEC-12|DUELISTA|ataque|Uma cunha de aço, e a ponta é ele.
 FER-TEC-13|MARCADO CACADOR|defesa natureza:VITAL|Um risco de sal, e a sombra pensa duas vezes.
-FER-TEC-14|MARCADO CACADOR|percepcao|A luz âmbar mostra o que estava agachado.
+FER-TEC-14|MARCADO CACADOR|percepcao luz|A luz âmbar mostra o que estava agachado.
 FER-TEC-15|MARCADO|suporte natureza:VITAL|A corrente marca o compasso, e o medo obedece.
 FER-TEC-16|MARCADO|cura cura:15|Giz, sal e uma noite inteira de sono.
 FER-TEC-17|CACADOR MARCADO|percepcao vento|O vento sabe o caminho e, hoje, resolve contar.
@@ -157,7 +159,7 @@ FER-TEC-20|MARCADO|cura cura:20|O mar baixa a voz, e quem estava louco também.
 FER-TEC-21|DUELISTA CACADOR|mobilidade|Um cabo esticado, uma volta no ar, e as costas do outro.
 FER-TEC-22|CACADOR|controle|A cápsula quebra, e a rua fica cinza.
 FER-TEC-23|DUELISTA|ataque|Uma lâmina desvia enquanto a outra cobra.
-FER-TEC-24|CACADOR|controle|Dentro da nuvem preta, só ele sabe contar passos.
+FER-TEC-24|CACADOR|controle sombra|Dentro da nuvem preta, só ele sabe contar passos.
 CAC-TEC-01|REFORCO EMISSAO|defesa|Segura a aura rente à pele e aguenta.
 CAC-TEC-02|REFORCO|ataque|Tudo o que tem, num punho só.
 CAC-TEC-03|REFORCO|ataque|Cada volta do ombro deixa o soco mais pesado.
@@ -188,7 +190,7 @@ TKI-TEC-03|CASCO|ataque|Um disco fino que canta antes de cortar.
 TKI-TEC-04|CASCO GUERREIRO|ataque desgaste:6|O mar se abre em corredor na frente das mãos.
 TKI-TEC-05|GARCA|mobilidade|O pé esquece do chão por um instante.
 TKI-TEC-06|GARCA|ataque|Um dedo, uma linha, um furo.
-TKI-TEC-07|GARCA|controle|Mãos na testa, e o dia dobra de tamanho.
+TKI-TEC-07|GARCA|controle luz|Mãos na testa, e o dia dobra de tamanho.
 TKI-TEC-08|GARCA|ataque desgaste:10|Olha pelo triângulo dos dedos e gasta a vida nele.
 TKI-TEC-09|EREMITA|cura cura:13|A dor vai embora pela mão de quem encosta.
 TKI-TEC-10|EREMITA|controle|O braço cresce e chega onde não devia.
@@ -248,7 +250,7 @@ DET-TEC-15|DETETIVE|ataque natureza:ARCANO|Lê o verso velho até alguém respon
 DET-TEC-16|DETETIVE|controle natureza:ARCANO|A dívida era dele. Agora é do outro.
 DET-TEC-17|QUIMICO|cura cura:13|Quebra a ampola no lenço e respira fundo.
 DET-TEC-18|QUIMICO|controle|Cada um vê na fumaça o que mais teme.
-DET-TEC-19|QUIMICO|controle agua|O bico chia, e a bota do outro gruda no chão.
+DET-TEC-19|QUIMICO|controle gelo|O bico chia, e a bota do outro gruda no chão.
 DET-TEC-20|QUIMICO|ataque terra|Uma ampola na terra, e a trepadeira tem pressa.
 DET-TEC-21|DETETIVE|controle|A moeda sobe. Ninguém olha para a mão dele.
 DET-TEC-22|DETETIVE ACROBATA|controle|Deixa um enigma no chão e sai pela janela.
@@ -304,7 +306,6 @@ SER-TEC-23|PEDRA|defesa terra|Machado, corrente e bola em volta, e nada entra.
 SER-TEC-24|PEDRA|ataque terra|Dois ferros se encontram em cima da cabeça do outro.
 `;
 
-const ELEMENTOS = ['fogo', 'vento', 'raio', 'terra', 'agua'];
 const EXTRAS = { cura: ['heal', Number], desgaste: ['selfDamage', Number], conserto: ['repair', Number], nulo: ['nullifier', String], natureza: ['natureOverride', String] };
 const RANKS = ['E', 'D', 'C', 'B', 'A', 'S', 'SS', 'SSS'];
 const NOME_DO_CODIGO = /^[A-Z]{3}-TEC-\d{2}$/;

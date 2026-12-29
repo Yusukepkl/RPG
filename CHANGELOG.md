@@ -32,7 +32,13 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 - Luta em rodadas, onze melhorias: o lugar, o tempo e a hora pesam e podem ser usados; algumas lutas se vencem por outro
   objetivo; o inimigo aprende o golpe repetido, tem moral, chama reforço, foge ou se rende; ordem por velocidade, guarda que
   quebra, fôlego, golpe forte e observar; marcas que ficam depois da luta; e uma cena final. Conversa e ação livre na luta
-  deixaram de ser sorteadas: dão certo ou não pelos fatos.
+  deixaram de ser sorteadas: dão certo ou não pelos fatos (PR 291).
+- Raça na criação do capitão: as 13 do códex, com uma vantagem e uma desvantagem pequenas, na ficha, na imagem, nos preços e no
+  jeito como o porto olha. Sem escolha, humano.
+- Elementos na luta: oito, com fraqueza e resistência, lugar e tempo pesando, e a tabela à mostra para quem observa o inimigo.
+
+**Saiu**
+- O nome da obra na origem do poder, na ficha: agora aparece o nome da cultura.
 
 ---
 

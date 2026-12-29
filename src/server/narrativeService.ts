@@ -12,6 +12,8 @@ const RATE_MAX_REQUESTS = 20;
 export interface NarrateRequestPayload {
   captainName: string;
   affinity: string;
+  /** Raça e corpo do capitão quando ele não é humano (ex.: "Coralino: ombros largos, guelras..."). Só prosa. */
+  captainLook: string;
   /** Resumo em texto dos sistemas de poder do capitão (ex.: "Ki (Dragon Ball, estágio Treinado)"). Só prosa. */
   powers: string[];
   /** Tripulantes no formato "Nome (Classe/Subclasse)", até 11. Só prosa: a IA não muda a tripulação. */
@@ -123,6 +125,7 @@ export function validateNarrateRequest(
     data: {
       captainName,
       affinity: sanitizeNarrativeText(obj.affinity || 'Haki', 40) || 'Haki',
+      captainLook: sanitizeNarrativeText(obj.captainLook || '', 240),
       powers: sanitizeStringList(obj.powers, 3, 80),
       crew: sanitizeStringList(obj.crew, 11, 80),
       gear: sanitizeStringList(obj.gear, 3, 80),
@@ -177,6 +180,7 @@ export function buildNarrationPrompt(ctx: NarrateRequestPayload): {
   const userPrompt = JSON.stringify({
     capitão: ctx.captainName,
     afinidade: ctx.affinity,
+    corpoDoCapitao: ctx.captainLook || undefined,
     poderesDoCapitao: ctx.powers,
     tripulacao: ctx.crew,
     equipamentoDoCapitao: ctx.gear,

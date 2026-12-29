@@ -11,6 +11,7 @@ import { execFileSync } from 'node:child_process';
 import { bootGameInIsolatedVm } from './update-engine.mjs';
 import { COLECOES } from './codex/formato.mjs';
 import { lerCodex } from './codex/gerar-codex-json.mjs';
+import { porElementos } from './codex/elementos-regras.mjs';
 
 const ROOT = process.cwd();
 const CODEX = path.join(ROOT, 'docs', 'lore', 'codex');
@@ -48,6 +49,8 @@ await t('CU-01 o arquivo do jogo está em dia com docs/lore/codex e tem todas as
 });
 
 await t('CU-02 cada catálogo de lore do jogo é exatamente o que está no códex (ilhas, personagens, itens, poderes, bestiário, mistérios, facções, tripulações, mundo)', () => {
+  // O elemento que o códex conta em prosa entra pela regra do gerador: aqui vale a mesma, e só ela.
+  assert.deepEqual(porElementos(D.colecoes), []);
   const dif = [];
   for (const c of COLECOES) {
     let l = g(c.expr);
@@ -113,7 +116,7 @@ await t('CU-05 o jogo busca, lista e abre o códex único, com a lore livre de c
   assert.ok(lista.total >= 352);
   const est = g('UVP_CODEX_UNICO.estado()');
   assert.equal(est.disponivel, true);
-  assert.equal(est.colecoes, COLECOES.length + 13, 'as coleções do códex, as ilhas novas do mapa (ATLAS_NOVAS) e as técnicas das 12 culturas');
+  assert.equal(est.colecoes, COLECOES.length + 14, 'as coleções do códex, as ilhas novas do mapa (ATLAS_NOVAS), as raças (RACAS) e as técnicas das 12 culturas');
   assert.ok(est.total > 8000, 'entradas: ' + est.total);
   const ilha = g(`UVP_CODEX_UNICO.obter('EB-001')`);
   assert.equal(ilha.colecao, 'ALL_ISLANDS');
