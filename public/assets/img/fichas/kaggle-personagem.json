@@ -366,5 +366,13 @@
     "fonte": "kaggle",
     "aparencia": "",
     "arquivo": "assets/img/personagens/beatriz-alencar.webp"
+  },
+  {
+    "id": "CAN-MISTICA",
+    "nome": "Celeste Queiroz",
+    "tipo": "personagem",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/personagens/mistica.webp"
   }
 ]

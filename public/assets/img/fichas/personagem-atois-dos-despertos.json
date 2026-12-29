@@ -53,7 +53,7 @@
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem muito alto e extremamente musculoso com corpo inteiro revestido de metal cinza-prateado articulado em faixas suaves, olhos claros gentis e cabelo preto muito curto quadrado. Veste camisa clara sem mangas rasgada nos ombros e calça escura simples, fechando as mãos enormes com cuidado para não amassar um caderno pequeno. Ao fundo, um jardim calmo de escola com árvores verdes.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/colossus.webp"
   },
   {
     "id": "gambit",
@@ -61,7 +61,7 @@
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem jovem alto e esguio de pele clara, cabelo castanho bagunçado até o pescoço, barba fina rala e olhos avermelhados em sorriso confiante. Veste casaco comprido marrom de couro aberto sobre traje escuro e luvas sem dedos, fazendo uma carta de baralho brilhar com leve aura rosada girar entre os dedos. Ao fundo, uma doca movimentada ao cair da tarde.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/gambit.webp"
   },
   {
     "id": "mistica",
@@ -77,7 +77,7 @@
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem imenso e muito musculoso de pele bronzeada, rosto largo com grandes costeletas loiras desgrenhadas, cabelo longo claro bagunçado e sorriso feroz mostrando caninos pontudos. Veste casaco grosso marrom de gola peluda sobre roupa escura de caça, estalando o pescoço largo com postura ameaçadora. Ao fundo, uma mata fechada de pinheiros nevados sob céu cinzento.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/dentes-de-sabre.webp"
   },
   {
     "id": "tempestade",
@@ -85,7 +85,7 @@
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Mulher alta e altiva de pele negra escura, olhos claros serenos e longos cabelos brancos esvoaçantes na brisa. Veste traje escuro simples com capa longa presa nos ombros e pequenos braceletes dourados lisos, erguendo o rosto para nuvens carregadas enquanto o vento agita seu manto. Ao fundo, um penhasco aberto diante do oceano azul profundo antes da chuva.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/tempestade.webp"
   },
   {
     "id": "logan",
@@ -93,7 +93,7 @@
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem baixo e muito atarracado de pele bronzeada clara, ombros imensos, cabelo preto despenteado em pontas laterais altas, costeletas espessas e olhar endurecido. Veste camisa xadrez gasta sob jaqueta marrom pesada de couro e fecha os punhos onde três pequenas lâminas de aço despontam curtas entre os nós dos dedos. Ao fundo, o balcão de uma taverna rústica de madeira.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/logan.webp"
   },
   {
     "id": "jean-grey",
@@ -101,7 +101,7 @@
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Mulher alta e esguia de pele clara, olhos verdes tranquilos e longos cabelos ruivos-alaranjados soltos nas costas. Veste jaqueta verde simples sobre camisa clara de gola alta e calça escura, encostando dois dedos delicadamente numa têmpora enquanto respira fundo de olhos quase fechados. Ao fundo, um pátio silencioso de cerejeiras ao sol suave da tarde.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/jean-grey.webp"
   },
   {
     "id": "charles-xavier",
