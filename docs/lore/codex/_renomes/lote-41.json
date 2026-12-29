@@ -1,0 +1,416 @@
+{
+  "lote": 41,
+  "nomes": {
+    "JT-2350": {
+      "nome": "Vala de Quartzo da Ressaca",
+      "trocar": []
+    },
+    "JT-2351": {
+      "nome": "Bramido de Baixamar",
+      "trocar": []
+    },
+    "JT-2352": {
+      "nome": "Estalo de Chuvisco",
+      "trocar": []
+    },
+    "JT-2353": {
+      "nome": "Oração da Gaivota Alta",
+      "trocar": []
+    },
+    "JT-2354": {
+      "nome": "Agulha de Borrasca",
+      "trocar": []
+    },
+    "JT-2355": {
+      "nome": "Dobrado da Barra Preta",
+      "trocar": []
+    },
+    "JT-2356": {
+      "nome": "Mordida de Breu Manso",
+      "trocar": []
+    },
+    "JT-2357": {
+      "nome": "Soco de Pedra Úmida",
+      "trocar": []
+    },
+    "JT-2358": {
+      "nome": "Fornalha de Boca-de-Sino",
+      "trocar": []
+    },
+    "JT-2359": {
+      "nome": "Ciranda de Bússola Louca",
+      "trocar": []
+    },
+    "JT-2360": {
+      "nome": "Selo do Quarto Minguante",
+      "trocar": []
+    },
+    "JT-2361": {
+      "nome": "Sifão de Parcel Bravo",
+      "trocar": []
+    },
+    "JT-2362": {
+      "nome": "Baforada de Seixo em Brasa",
+      "trocar": []
+    },
+    "JT-2363": {
+      "nome": "Passo de Calmaria Falsa",
+      "trocar": []
+    },
+    "JT-2364": {
+      "nome": "Redemoinho de Dois Pulmões",
+      "trocar": []
+    },
+    "JT-2365": {
+      "nome": "Fervura de Espinhaço",
+      "trocar": []
+    },
+    "JT-2366": {
+      "nome": "Desabamento de Paredão Ruivo",
+      "trocar": []
+    },
+    "JT-2367": {
+      "nome": "Anel de Geada Salgada",
+      "trocar": []
+    },
+    "JT-2368": {
+      "nome": "Pipoco de Pólvora Seca",
+      "trocar": []
+    },
+    "JT-2369": {
+      "nome": "Baque da Cerração Fechada",
+      "trocar": []
+    },
+    "JT-2370": {
+      "nome": "Avalanche de Laje Bruta",
+      "trocar": []
+    },
+    "JT-2371": {
+      "nome": "Colar de Maré Pesada",
+      "trocar": []
+    },
+    "JT-2372": {
+      "nome": "Assobio de Mastro Partido",
+      "trocar": []
+    },
+    "JT-2373": {
+      "nome": "Giro de Contramaré",
+      "trocar": []
+    },
+    "JT-2374": {
+      "nome": "Centelha de Estopa",
+      "trocar": []
+    },
+    "JT-2375": {
+      "nome": "Resmungo de Vela Solta",
+      "trocar": []
+    },
+    "JT-2376": {
+      "nome": "Cacimba de Gelo Quebrado",
+      "trocar": []
+    },
+    "JT-2377": {
+      "nome": "Bafo de Caldeira Rubra",
+      "trocar": []
+    },
+    "JT-2378": {
+      "nome": "Broto de Prancha Verde",
+      "trocar": []
+    },
+    "JT-2379": {
+      "nome": "Coroa de Fuligem Morna",
+      "trocar": []
+    },
+    "JT-2380": {
+      "nome": "Muralha de Raiz Salgada",
+      "trocar": []
+    },
+    "JT-2381": {
+      "nome": "Pavio de Carvão Frio",
+      "trocar": []
+    },
+    "JT-2382": {
+      "nome": "Chiado de Cobre Enterrado",
+      "trocar": []
+    },
+    "JT-2383": {
+      "nome": "Mordida de Ostra Viva",
+      "trocar": []
+    },
+    "JT-2384": {
+      "nome": "Ciranda de Moinho Bravo",
+      "trocar": []
+    },
+    "JT-2385": {
+      "nome": "Grito de Maré Encalhada",
+      "trocar": []
+    },
+    "JT-2386": {
+      "nome": "Fole de Atalho Curto",
+      "trocar": []
+    },
+    "JT-2387": {
+      "nome": "Halo de Salmoura Antiga",
+      "trocar": []
+    },
+    "JT-2388": {
+      "nome": "Postura de Para-raios Vivo",
+      "trocar": []
+    },
+    "JT-2389": {
+      "nome": "Tinido de Rebite Frio",
+      "trocar": []
+    },
+    "JT-2390": {
+      "nome": "Vigília de Pena Torta",
+      "trocar": []
+    },
+    "JT-2391": {
+      "nome": "Dentada de Bigorna Preta",
+      "trocar": []
+    },
+    "JT-2392": {
+      "nome": "Diadema de Escotilha",
+      "trocar": []
+    },
+    "JT-2393": {
+      "nome": "Estalo de Abóbada Aberta",
+      "trocar": []
+    },
+    "JT-2394": {
+      "nome": "Baila de Fagulha Branda",
+      "trocar": []
+    },
+    "JT-2395": {
+      "nome": "Salto de Meia Braça",
+      "trocar": []
+    },
+    "JT-0001": {
+      "nome": "Mão Que Reescreve o Mapa",
+      "trocar": [
+        "Omnipotence"
+      ]
+    },
+    "JT-0002": {
+      "nome": "Costura de Tinta e Ferro",
+      "trocar": [
+        "Claw Marks"
+      ]
+    },
+    "JT-0003": {
+      "nome": "Vigia de Todas as Águas",
+      "trocar": []
+    },
+    "JT-0004": {
+      "nome": "Eco de Pele Encostada",
+      "trocar": [
+        "Daemon"
+      ]
+    },
+    "JT-0005": {
+      "nome": "Medida de Alfinete",
+      "trocar": []
+    },
+    "JT-0006": {
+      "nome": "Porão Sem Ampulheta",
+      "trocar": []
+    },
+    "JT-0007": {
+      "nome": "Troca de Mar Inteiro",
+      "trocar": []
+    },
+    "JT-0008": {
+      "nome": "Corte de Janela Escura",
+      "trocar": [
+        "Yomotsu",
+        "Hirasaka"
+      ]
+    },
+    "JT-0009": {
+      "nome": "Carta de Dez Amanhãs",
+      "trocar": []
+    },
+    "JT-0010": {
+      "nome": "Passo Sem Assoalho",
+      "trocar": [
+        "Ōtsutsuki"
+      ]
+    },
+    "JT-2083": {
+      "nome": "Cadeira de Nuvem Dura",
+      "trocar": []
+    },
+    "JT-2084": {
+      "nome": "Mortalha de Inverno Branco",
+      "trocar": []
+    },
+    "JT-2085": {
+      "nome": "Jura da Asa Que Não Pousa",
+      "trocar": []
+    },
+    "JT-2086": {
+      "nome": "Teimosia de Casco Negro",
+      "trocar": []
+    },
+    "JT-2087": {
+      "nome": "Sulco de Bruma Salgada",
+      "trocar": []
+    },
+    "JT-2088": {
+      "nome": "Sino de Resina Antiga",
+      "trocar": []
+    },
+    "JT-2089": {
+      "nome": "Ordem de Mastro Dobrado",
+      "trocar": []
+    },
+    "JT-2090": {
+      "nome": "Palavra de Chapa Dura",
+      "trocar": []
+    },
+    "JT-2091": {
+      "nome": "Íris de Zênite Limpo",
+      "trocar": []
+    },
+    "JT-2092": {
+      "nome": "Repique de Lua Apagada",
+      "trocar": []
+    },
+    "JT-2093": {
+      "nome": "Fissura de Magma Velho",
+      "trocar": []
+    },
+    "JT-2094": {
+      "nome": "Bafagem de Estrela Fria",
+      "trocar": []
+    },
+    "JT-2095": {
+      "nome": "Marca de Corte Que Não Fecha",
+      "trocar": []
+    },
+    "JT-2096": {
+      "nome": "Juramento de Preamar Cheia",
+      "trocar": []
+    },
+    "JT-2097": {
+      "nome": "Carimbo de Mercúrio Claro",
+      "trocar": []
+    },
+    "JT-2098": {
+      "nome": "Murmúrio de Linha D'Água",
+      "trocar": []
+    },
+    "JT-2099": {
+      "nome": "Lei de Vidro Vulcânico",
+      "trocar": []
+    },
+    "JT-2100": {
+      "nome": "Boca de Fossa Sem Fundo",
+      "trocar": []
+    },
+    "JT-2101": {
+      "nome": "Sentença do Poente Ruivo",
+      "trocar": []
+    },
+    "JT-2102": {
+      "nome": "Pálpebra de Geada Pura",
+      "trocar": []
+    },
+    "JT-2103": {
+      "nome": "Aliança de Sino Rachado",
+      "trocar": []
+    },
+    "JT-2104": {
+      "nome": "Lanterna de Preamar Muda",
+      "trocar": []
+    },
+    "JT-2105": {
+      "nome": "Canto de Asa em Brasa",
+      "trocar": []
+    },
+    "JT-2106": {
+      "nome": "Mando de Neve Salgada",
+      "trocar": []
+    },
+    "JT-2107": {
+      "nome": "Tributo de Brasa Morta",
+      "trocar": []
+    },
+    "JT-2108": {
+      "nome": "Espia de Ferrolho Frio",
+      "trocar": []
+    },
+    "JT-2109": {
+      "nome": "Regra do Quarto Sem Luz",
+      "trocar": []
+    },
+    "JT-2110": {
+      "nome": "Voz de Serpe do Alto",
+      "trocar": []
+    },
+    "JT-2111": {
+      "nome": "Baliza do Cabo Austral",
+      "trocar": []
+    },
+    "JT-2112": {
+      "nome": "Caracol de Nevasca Velha",
+      "trocar": []
+    },
+    "JT-2113": {
+      "nome": "Rasgo de Cauda Ruiva",
+      "trocar": []
+    },
+    "JT-2114": {
+      "nome": "Assento de Rajada Bruta",
+      "trocar": []
+    },
+    "JT-2115": {
+      "nome": "Púlpito de Salto D'Água",
+      "trocar": []
+    },
+    "JT-2116": {
+      "nome": "Fio de Palavra Dada",
+      "trocar": []
+    },
+    "JT-2117": {
+      "nome": "Risca de Raio Obediente",
+      "trocar": []
+    },
+    "JT-2118": {
+      "nome": "Acordo de Pedra-Verde",
+      "trocar": []
+    },
+    "JT-2119": {
+      "nome": "Bocado de Sol Coberto",
+      "trocar": []
+    },
+    "JT-2120": {
+      "nome": "Badalada de Duna Alta",
+      "trocar": []
+    },
+    "JT-2121": {
+      "nome": "Viela de Ouriço Bravo",
+      "trocar": []
+    },
+    "JT-2122": {
+      "nome": "Sentença de Ferida Aberta",
+      "trocar": []
+    },
+    "JT-2123": {
+      "nome": "Conselho de Lábia Quente",
+      "trocar": []
+    },
+    "JT-2124": {
+      "nome": "Suspiro de Polo Seco",
+      "trocar": []
+    },
+    "JT-2125": {
+      "nome": "Vinco de Cinza Viva",
+      "trocar": []
+    },
+    "JT-2126": {
+      "nome": "Mandamento de Águas Vivas",
+      "trocar": []
+    }
+  }
+}

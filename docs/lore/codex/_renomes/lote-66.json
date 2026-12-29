@@ -1,0 +1,427 @@
+{
+  "lote": 66,
+  "nomes": {
+    "RUN-ILH-arquipelago-das-ilhas-da-serpente": {
+      "nome": "Arquipélago dos Cascos Virados",
+      "trocar": [
+        "Ilhas da Serpente"
+      ]
+    },
+    "RUN-ILH-porto-de-aguas-de-sentina": {
+      "nome": "Porto do Lastro Velho",
+      "trocar": []
+    },
+    "RUN-ILH-baia-da-matanca": {
+      "nome": "Baía do Gancho Curvo",
+      "trocar": []
+    },
+    "RUN-ILH-docas-do-matadouro": {
+      "nome": "Docas da Graxa Negra",
+      "trocar": []
+    },
+    "RUN-ILH-ilha-da-chama-azul-buhru": {
+      "nome": "Ilha do Braseiro de Sal",
+      "trocar": [
+        "Ilha da Chama Azul"
+      ]
+    },
+    "RUN-ILH-baia-do-sussurro": {
+      "nome": "Baía da Areia Oca",
+      "trocar": []
+    },
+    "RUN-ILH-taverna-do-peixe-podre": {
+      "nome": "Taverna do Bote Furado",
+      "trocar": []
+    },
+    "RUN-ILH-cais-de-bandopolis-portal-oriental": {
+      "nome": "Cais das Estacas Azuis",
+      "trocar": []
+    },
+    "RUN-MON-docas-da-matanca": {
+      "nome": "Docas da Corrente Grossa",
+      "trocar": []
+    },
+    "RUN-MON-baia-do-estripador": {
+      "nome": "Baía da Proa Apagada",
+      "trocar": []
+    },
+    "RUN-MON-angra-do-ladrao": {
+      "nome": "Angra da Maré Fechada",
+      "trocar": []
+    },
+    "RUN-MON-o-covil-do-vigarista": {
+      "nome": "O Sobrado da Dívida",
+      "trocar": []
+    },
+    "RUN-MON-pinaculo-coralino-marai": {
+      "nome": "Pináculo da Concha Clara",
+      "trocar": []
+    },
+    "RUN-MON-a-campea-da-arena": {
+      "nome": "A Coluna da Mão Pesada",
+      "trocar": []
+    },
+    "RUN-ILH-placidium-de-navori": {
+      "nome": "Pátio das Pontes Rubras",
+      "trocar": [
+        "Placidium"
+      ]
+    },
+    "RUN-ILH-mosteiro-de-hirana": {
+      "nome": "Mosteiro dos Sinos de Barro",
+      "trocar": []
+    },
+    "RUN-ILH-templo-kinkou": {
+      "nome": "Templo do Lago Cinza",
+      "trocar": []
+    },
+    "RUN-ILH-fortaleza-da-ordem-das-sombras": {
+      "nome": "Cidadela da Bruma Baixa",
+      "trocar": []
+    },
+    "RUN-ILH-porto-de-wehle": {
+      "nome": "Porto das Barcas Pintadas",
+      "trocar": [
+        "Weh'le"
+      ]
+    },
+    "RUN-ILH-vila-de-wuju": {
+      "nome": "Vila do Cabo Limpo",
+      "trocar": []
+    },
+    "RUN-ILH-santuario-de-shojin": {
+      "nome": "Santuário do Tambor Largo",
+      "trocar": []
+    },
+    "RUN-ILH-florestas-vastaya-de-ionia": {
+      "nome": "Matas do Musgo Azul",
+      "trocar": []
+    },
+    "RUN-ILH-ilha-de-qaelin": {
+      "nome": "Ilha da Angra Fina",
+      "trocar": [
+        "Qaelin"
+      ]
+    },
+    "RUN-ILH-bastiao-imortal-noxus": {
+      "nome": "Bastião do Aço Grosso",
+      "trocar": [
+        "Bastião Imortal"
+      ]
+    },
+    "RUN-ILH-rokrund": {
+      "nome": "Paredão da Escória",
+      "trocar": []
+    },
+    "RUN-ILH-basilich": {
+      "nome": "Cais dos Vinhedos",
+      "trocar": []
+    },
+    "RUN-ILH-arena-dos-desafiantes-noxus": {
+      "nome": "Roda de Laje Rubra",
+      "trocar": []
+    },
+    "RUN-ILH-dregbourne": {
+      "nome": "Posto da Cancela Velha",
+      "trocar": []
+    },
+    "RUN-ILH-capital-do-disco-solar-shurima": {
+      "nome": "Capital do Canal Dourado",
+      "trocar": []
+    },
+    "RUN-ILH-nazumah": {
+      "nome": "Vale da Carapaça Branca",
+      "trocar": []
+    },
+    "RUN-ILH-vekaura": {
+      "nome": "Feira dos Poços Fundos",
+      "trocar": []
+    },
+    "RUN-ILH-tumulo-dos-imperadores": {
+      "nome": "Sepulcro da Areia Vermelha",
+      "trocar": []
+    },
+    "RUN-ILH-rammus-vazio-dunas-espinhosas": {
+      "nome": "Planalto do Cascalho Vivo",
+      "trocar": [
+        "Rammus-Vazio"
+      ]
+    },
+    "RUN-ILH-clareira-dos-portais-de-bandopolis": {
+      "nome": "Bosque das Placas Tortas",
+      "trocar": []
+    },
+    "RUN-ILH-arvore-mae-de-bandopolis": {
+      "nome": "Figueira das Oficinas",
+      "trocar": []
+    },
+    "RUN-ILH-helia-arruinada-ilhas-das-sombras": {
+      "nome": "Cidade do Mármore Frio",
+      "trocar": []
+    },
+    "RUN-ILH-floresta-retorcida-de-maokai": {
+      "nome": "Mata do Broto Verde",
+      "trocar": []
+    },
+    "RUN-ILH-criptas-do-guardiao-das-correntes": {
+      "nome": "Galerias dos Elos Parados",
+      "trocar": []
+    },
+    "RUN-ILH-costa-da-nevoa-negra": {
+      "nome": "Costa do Cascalho Mudo",
+      "trocar": []
+    },
+    "RUN-MON-monasterio-de-hirana": {
+      "nome": "Retiro da Escada Úmida",
+      "trocar": []
+    },
+    "RUN-MON-arena-de-noxkraya": {
+      "nome": "Fosso das Tochas Altas",
+      "trocar": [
+        "Noxkraya"
+      ]
+    },
+    "RUN-MON-criptas-de-helia": {
+      "nome": "Cofres do Limo Verde",
+      "trocar": []
+    },
+    "RUN-MON-preservario": {
+      "nome": "Celeiro do Barro Fresco",
+      "trocar": []
+    },
+    "RUN-MON-pinaculo-de-sal": {
+      "nome": "Morro da Crosta Branca",
+      "trocar": []
+    },
+    "RUN-MON-preparativos-ancestrais": {
+      "nome": "Canteiro dos Blocos Claros",
+      "trocar": []
+    },
+    "RUN-MON-pedregurso-hibernado": {
+      "nome": "Colina do Dorso de Laje",
+      "trocar": []
+    },
+    "RUN-MON-sacrario-interior": {
+      "nome": "Sala da Pedra Polida",
+      "trocar": []
+    },
+    "RUN-MON-palanque-do-imperador": {
+      "nome": "Estrado das Flâmulas",
+      "trocar": []
+    },
+    "RUN-MON-disco-solar-soterrado": {
+      "nome": "Roda de Pedra Soterrada",
+      "trocar": []
+    },
+    "RUN-MON-tumba-arenosa": {
+      "nome": "Fenda dos Degraus Gastos",
+      "trocar": []
+    },
+    "RUN-MON-o-arvoredo-retorcido": {
+      "nome": "O Bosque do Osso Seco",
+      "trocar": []
+    },
+    "RUN-MON-campo-minado-de-hexplosivos": {
+      "nome": "Pasto das Crateras Tortas",
+      "trocar": []
+    },
+    "RUN-MON-a-arvore-de-bandopolis": {
+      "nome": "A Copa das Portinhas",
+      "trocar": []
+    },
+    "RUN-MON-muda-de-salgueiro-divino": {
+      "nome": "Broto das Duas Águas",
+      "trocar": []
+    },
+    "RUN-MON-obelisco-do-poder": {
+      "nome": "Agulha dos Riscos Fundos",
+      "trocar": []
+    },
+    "RUN-MON-altar-erguido": {
+      "nome": "Platô dos Jarros Vazios",
+      "trocar": []
+    },
+    "RUN-MON-catalogo-de-arrependimentos": {
+      "nome": "Pátio das Cartas Molhadas",
+      "trocar": []
+    },
+    "RUN-MON-a-arvore-de-papel": {
+      "nome": "A Copa de Dobradura",
+      "trocar": []
+    },
+    "RUN-MON-monte-da-ventania": {
+      "nome": "Crista da Relva Deitada",
+      "trocar": []
+    },
+    "RUN-MON-conservatorio-floricorvus": {
+      "nome": "Estufa das Pétalas Rubras",
+      "trocar": [
+        "Floricorvus"
+      ]
+    },
+    "RUN-MON-a-botica-cinzenta": {
+      "nome": "A Casa dos Frascos Opacos",
+      "trocar": []
+    },
+    "RUN-MON-treinamento-trifariano": {
+      "nome": "Quadra dos Bonecos Lascados",
+      "trocar": []
+    },
+    "RUN-MON-cripta-da-renovacao": {
+      "nome": "Cisterna do Fio Claro",
+      "trocar": []
+    },
+    "RUN-MON-tumba-assombrada": {
+      "nome": "Mausoléu do Portão Caído",
+      "trocar": []
+    },
+    "RUN-MON-rebimbocas-da-sucatita": {
+      "nome": "Barracão das Rodas Tortas",
+      "trocar": [
+        "Sucatita"
+      ]
+    },
+    "RUN-MON-vale-da-nevoa": {
+      "nome": "Dobra do Vapor Branco",
+      "trocar": []
+    },
+    "RUN-MON-a-chama-sombria": {
+      "nome": "A Taça de Fuligem",
+      "trocar": []
+    },
+    "RUN-MON-portal-do-vazio": {
+      "nome": "Cratera da Areia Roxa",
+      "trocar": []
+    },
+    "RUN-MON-arsenal-enterrado": {
+      "nome": "Paiol de Bronze Velho",
+      "trocar": []
+    },
+    "RUN-MON-o-altar-de-sangue": {
+      "nome": "A Laje do Óxido Rubro",
+      "trocar": []
+    },
+    "RUN-MON-relicario-do-acolito": {
+      "nome": "Capela do Cedro Lacrado",
+      "trocar": []
+    },
+    "RUN-MON-saguao-opulento": {
+      "nome": "Salão das Taças de Cinza",
+      "trocar": []
+    },
+    "RUN-MON-salao-de-banquetes-carmesim": {
+      "nome": "Casa do Veludo Rubro",
+      "trocar": []
+    },
+    "RUN-MON-arapuca": {
+      "nome": "Passo do Chão Oco",
+      "trocar": []
+    },
+    "RUN-MON-vale-da-imitacao": {
+      "nome": "Bacia dos Espelhos Claros",
+      "trocar": []
+    },
+    "RUN-MON-limiar-cinzento": {
+      "nome": "Ponte das Lanternas Brancas",
+      "trocar": []
+    },
+    "RUN-MON-a-reuniao-de-familia": {
+      "nome": "A Praça das Bandeirolas",
+      "trocar": []
+    },
+    "RUN-MON-dadiva-alada": {
+      "nome": "Poleiro de Cipó Claro",
+      "trocar": []
+    },
+    "RUN-MON-a-colheita-das-gotas-de-orvalho": {
+      "nome": "Terraço das Taças de Bambu",
+      "trocar": []
+    },
+    "RUN-MON-o-caminho-da-raiz": {
+      "nome": "A Passarela das Samambaias",
+      "trocar": []
+    },
+    "RUN-MON-o-coracao-da-arvore": {
+      "nome": "A Clareira das Velas Rosas",
+      "trocar": []
+    },
+    "RUN-MON-o-maioral-da-arena": {
+      "nome": "O Pedestal de Ferro Batido",
+      "trocar": []
+    },
+    "RUN-MON-o-exercito-do-imperador": {
+      "nome": "A Parada de Arenito",
+      "trocar": []
+    },
+    "RUN-MON-a-conquista-de-ferro": {
+      "nome": "O Baluarte da Lama Cinza",
+      "trocar": []
+    },
+    "RUN-MON-o-belo-desastre": {
+      "nome": "O Mural das Fitas Pálidas",
+      "trocar": []
+    },
+    "RUN-ILH-rakelstake": {
+      "nome": "Porto do Pinho Escuro",
+      "trocar": []
+    },
+    "RUN-ILH-terras-avarosanas": {
+      "nome": "Campos das Tendas Azuis",
+      "trocar": []
+    },
+    "RUN-ILH-territorio-da-garra-do-inverno": {
+      "nome": "Encostas do Machado Seco",
+      "trocar": []
+    },
+    "RUN-ILH-cidadela-da-guarda-gelida": {
+      "nome": "Forte do Paredão Serrado",
+      "trocar": []
+    },
+    "RUN-ILH-abismo-dos-lamentos": {
+      "nome": "Ponte do Vento Agudo",
+      "trocar": []
+    },
+    "RUN-ILH-lareira-lar-de-ornn": {
+      "nome": "Gruta do Basalto Quente",
+      "trocar": [
+        "Lareira-Lar"
+      ]
+    },
+    "RUN-ILH-posto-naval-noxiano-de-freljord": {
+      "nome": "Molhe da Chaminé Preta",
+      "trocar": []
+    },
+    "RUN-ILH-arquipelago-dos-yetis": {
+      "nome": "Ilhotas da Neve Redonda",
+      "trocar": []
+    },
+    "RUN-MON-o-abismo-uivante": {
+      "nome": "A Fenda das Estacas de Gelo",
+      "trocar": []
+    },
+    "RUN-MON-o-lar-das-cicatrizes": {
+      "nome": "O Salão dos Escudos Lascados",
+      "trocar": []
+    },
+    "RUN-MON-servo-congelado": {
+      "nome": "Maciço da Fita Congelada",
+      "trocar": []
+    },
+    "RUN-MON-ravina-arruinada": {
+      "nome": "Garganta do Quartzo Solto",
+      "trocar": []
+    },
+    "RUN-MON-forja-de-ornn": {
+      "nome": "Oficina das Chaminés Baixas",
+      "trocar": []
+    },
+    "RUN-MON-templo-ao-gelo-verdadeiro": {
+      "nome": "Santuário da Geada Dura",
+      "trocar": []
+    },
+    "RUN-MON-desfile-de-poros": {
+      "nome": "Festa dos Carneiros de Neve",
+      "trocar": []
+    }
+  }
+}

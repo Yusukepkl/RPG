@@ -6,112 +6,112 @@ Bando pirata, navios de guerra e frotas especiais de Runeterra com capitão, emb
 
 ## RUN-TRP-bando-de-miss-fortune-o-sereia — Bando de Miss Fortune (O Sereia)
 `capitão: Miss Fortune · navio: O Sereia · mar: East Blue · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
-**Navio:** O Sereia
-**Bandeira:** Bandeira negra com sereia ruiva e duas pistolas cruzadas em latão
-**Tripulação:** Cais de Sentina, Rafen e artilheiros escolhidos a dedo
-**História:** Escuna rápida de velas escuras que patrulha as Docas do Matadouro e cobra respeito na ponta do gatilho.
-**Fonte:** universe/lor
+**Navio:** Maré-de-Chumbo
+**Bandeira:** Pano azul-petróleo com um gatilho de bronze cruzando três moedas furadas
+**Tripulação:** Mestres de pólvora do trapiche, calafates espertos e atiradoras escolhidas na balança
+**História:** Escuna ligeira de pano cor de chumbo que ronda as Docas do Matadouro cobrando pedágio reto e ordem na boca do cano.
+**Fonte:** criação do jogo
 
 ## RUN-TRP-frota-de-gangplank-o-mortifero — Frota de Gangplank (O Mortífero)
 `capitão: Gangplank · navio: O Mortífero · mar: East Blue · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
-**Navio:** O Mortífero
-**Bandeira:** Bandeira vermelha rasgada com âncora negra e chamas cruzadas
-**Tripulação:** Velhos lobos do mar leais à pólvora e ao antigo capitão
-**História:** Navio pesado de três mastros com canhões reforçados, pronto para retomar o porto na base do fogo.
-**Fonte:** universe/lor
+**Navio:** Tonel-de-Estopim
+**Bandeira:** Lona cor de ferrugem com um barril rachado cuspindo faísca branca
+**Tripulação:** Velhos artilheiros de cais, carpinteiros brutos e marujos fiéis à pólvora pesada
+**História:** Brigue gordo de três mastros com bateria dobrada na amurada, montado para retomar qualquer baía à força de estilhaço e fumaça.
+**Fonte:** criação do jogo
 
 ## RUN-TRP-tripulacao-de-jack-o-rei-das-aguas — Tripulação de Jack (O Rei das Águas)
 `capitão: Jack · navio: O Vencedor · mar: East Blue · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
-**Navio:** O Vencedor
-**Bandeira:** Bandeira preta com mandíbula aberta e luva dourada
-**Tripulação:** Boxeadores, músicos de taverna e carregadores fiéis
-**História:** Barco de casco largo que funciona como ringue flutuante onde toda rixa se resolve no punho.
-**Fonte:** universe/lor
+**Navio:** Tablado-Salgado
+**Bandeira:** Bandeira ocre com duas cordas de ringue atadas em nó cego
+**Tripulação:** Briguentos de soco limpo, sanfoneiros de beira de cais e estivadores parrudos
+**História:** Barcaça chata com lona amarrada no convés inteiro onde dívida, aposta e desaforo se acertam no braço sem faca.
+**Fonte:** criação do jogo
 
 ## RUN-TRP-tubaroes-de-cais-bando-de-graves-e-twisted-fate — Tubarões de Cais (Bando de Graves e Twisted Fate)
 `capitão: Graves / Twisted Fate · navio: O Ás de Ouros · mar: East Blue · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
-**Navio:** O Ás de Ouros
-**Bandeira:** Bandeira azul-gasta com uma carta marcada e chumbo partido
-**Tripulação:** Dois sócios inseparáveis e alguns marujos de serviço rápido
-**História:** Chalupa esperta feita para entrar por trás da névoa e sumir antes da conta chegar.
-**Fonte:** universe/lor
+**Navio:** Baralho-de-Chumbo
+**Bandeira:** Pano cor de cinza molhada com dado rachado e chumbo partido ao meio
+**Tripulação:** Dois parceiros de língua afiada e um punhado de remadores que não fazem pergunta
+**História:** Chalupa seca feita para costear arrecife em silêncio, levar o cofre do entreposto e sumir antes de o galo cantar.
+**Fonte:** criação do jogo
 
 ## RUN-TRP-armada-do-bastiao-frota-de-noxus — Armada do Bastião (Frota de Noxus)
 `capitão: Swain / Ambessa · navio: O Leviatã · mar: Grand Line · tier: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
-**Navio:** O Leviatã
-**Bandeira:** Pano preto e vermelho com elmo angular e três lâminas
-**Tripulação:** Sargento da legião, marinheiros de cerco e oficiais noxianos
-**História:** Couraçado negro com aríete frontal capaz de abrir passagem até em mar agitado.
-**Fonte:** universe/lor
+**Navio:** Casco-de-Bigorna
+**Bandeira:** Faixa vermelha e ferro batido com três cunhas apontando para baixo
+**Tripulação:** Sargentos de convés, marinheiros de aríete e oficiais de cerco da serra
+**História:** Couraçado pesado de quilha chapada capaz de rasgar gelo solto ou onda alta sem desviar um palmo do rumo.
+**Fonte:** criação do jogo
 
 ## RUN-TRP-esquadra-de-prata-armada-de-demacia — Esquadra de Prata (Armada de Demacia)
 `capitão: Jarvan IV / Garen · navio: Orgulho de Demacia · mar: West Blue · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
-**Navio:** Orgulho de Demacia
-**Bandeira:** Bandeira azul clara com espada alada branca
-**Tripulação:** Guarda naval de Porto de Prata e patrulheiros da Vanguarda
-**História:** Fragata limpa revestida de detalhes em petricita para aguentar magia em alto-mar.
-**Fonte:** universe/lor
+**Navio:** Lança-de-Cal
+**Bandeira:** Pano azul-claro com seta branca apontada para uma balança de latão
+**Tripulação:** Patrulha costeira de Porto de Prata e artilheiros de disciplina dura
+**História:** Fragata asseada com amurada forrada em pedra clara de Demacia para quebrar faísca e feitiço em alto-mar.
+**Fonte:** criação do jogo
 
 ## RUN-TRP-corsarios-de-prata-frota-de-ionia — Corsários de Prata (Frota de Ionia)
 `capitão: Irelia / Karma · navio: Vela de Navori · mar: Grand Line · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
-**Navio:** Vela de Navori
-**Bandeira:** Bandeira verde suave com onda e pétala de cerejeira
-**Tripulação:** Barqueiros de Weh'le, guerreiros Navori e vigias vastaya
-**História:** Conjunto de embarcações ágeis de vela curva que somem rápido no meio das ilhas.
-**Fonte:** universe/lor
+**Navio:** Garça-de-Vela
+**Bandeira:** Pano verde-musgo com uma folha comprida cortando duas marolas finas
+**Tripulação:** Timoneiros de canal estreito, espadachins de convés molhado e vigias de ilha
+**História:** Pequenas embarcações de vela curva que cortam recife raso e somem entre mangues em questão de segundos.
+**Fonte:** criação do jogo
 
 ## RUN-TRP-guarda-costa-hextec-frota-de-piltover — Guarda-Costa Hextec (Frota de Piltover)
 `capitão: Caitlyn / Jayce · navio: Farol do Progresso · mar: West Blue · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
-**Navio:** Farol do Progresso
-**Bandeira:** Bandeira azul e dourada com engrenagem e farol
-**Tripulação:** Guardiões treinados e engenheiros de bordo
-**História:** Vapor polido movido a cristal brilhante, equipado com holofote de longo alcance.
-**Fonte:** universe/lor
+**Navio:** Bico-de-Mercúrio
+**Bandeira:** Estandarte marinho e creme com um compasso aberto sobre lanterna alta
+**Tripulação:** Inspetores de cais, caldeireiros de luva grossa e engenheiros de válvula
+**História:** Vapor enxuto tocado a bobina e caldeira limpa, trazendo farolete giratório capaz de varrer a baía inteira no escuro.
+**Fonte:** criação do jogo
 
 ## RUN-TRP-barcacas-de-quimtec-bando-de-renata-glasc — Barcaças de Quimtec (Bando de Renata Glasc)
 `capitão: Renata Glasc · navio: Fumaça Dourada · mar: West Blue · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
-**Navio:** Fumaça Dourada
-**Bandeira:** Bandeira verde escura com frasco rachado em ouro
-**Tripulação:** Seguranças mascarados e operadores de válvula
-**História:** Embarcações blindadas com tubos laterais que soltam cortina de fumaça quando perseguidas.
-**Fonte:** universe/lor
+**Navio:** Válvula-Cega
+**Bandeira:** Pano verde-garrafa com uma chaminé dourada cuspindo anel de fumaça
+**Tripulação:** Capangas de máscara de couro, foguistas e vigias de duto
+**História:** Chalandras blindadas com escapamento lateral que solta parede de fumaça espessa sempre que patrulha aperta atrás.
+**Fonte:** criação do jogo
 
 ## RUN-TRP-dracares-avarosanos-frota-de-freljord — Dracares Avarosanos (Frota de Freljord)
 `capitão: Ashe / Braum · navio: Presa Branca · mar: North Blue · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
-**Navio:** Presa Branca
-**Bandeira:** Bandeira azul de inverno com arco branco reto
-**Tripulação:** Remadores avarosanos e arqueiros de gelo
-**História:** Cascos baixos de proa alta esculpida para deslizar sobre gelo fino.
-**Fonte:** universe/lor
+**Navio:** Remo-de-Freixo
+**Bandeira:** Bandeira azul-frio com uma pinha seca riscada por duas linhas brancas
+**Tripulação:** Remadores de costa gelada, caçadores de foca e atiradores de arco longo
+**História:** Cascos rasos de madeira envergada feitos para correr sobre gelo fino e desembarcar rápido antes da borrasca.
+**Fonte:** criação do jogo
 
 ## RUN-TRP-invasores-da-garra-do-inverno — Invasores da Garra do Inverno
 `capitão: Sejuani / Olaf · navio: Quebra-Gelo · mar: North Blue · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
-**Navio:** Quebra-Gelo
-**Bandeira:** Bandeira cinza com presa curva e marca vermelha
-**Tripulação:** Caçadores duros e guerreiros de machado
-**História:** Barcos estreitos de remos rápidos usados em ataques súbitos contra comboios.
-**Fonte:** universe/lor
+**Navio:** Proa-de-Cutelo
+**Bandeira:** Lona chumbo com uma garra de ferro curta riscada em tinta vermelha
+**Tripulação:** Remadores teimosos, saqueadores de fiorde e brigões de machado curto
+**História:** Barcos finos e velozes feitos para cair de surpresa em cima de comboio lento e voltar ao gelo antes da resposta.
+**Fonte:** criação do jogo
 
 ## RUN-TRP-navio-dos-sentinelas-barco-de-lucian-e-senna — Navio dos Sentinelas (Barco de Lucian e Senna)
 `capitão: Lucian / Senna · navio: Luz Branca · mar: Grand Line · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
-**Navio:** Luz Branca
-**Bandeira:** Bandeira branca com arco de luz dourada
-**Tripulação:** Sentinelas experientes, Gwen e apoios pontuais
-**História:** Caravela leve com lanterna de pedra alva no topo do mastro para cortar a Névoa Negra.
-**Fonte:** universe/lor
+**Navio:** Lampião-de-Alva
+**Bandeira:** Pano branco-gelo com um vidro de farol cruzado por raio amarelo
+**Tripulação:** Guardas de farol experientes, Gwen e ajuda de passagem em porto confiável
+**História:** Caravela ágil com bojo de lanterna alva no topo do mastro para furar cerração ruim sem perder a linha da bússola.
+**Fonte:** criação do jogo
 
 ## RUN-TRP-armada-da-nevoa-negra-frota-de-viego — Armada da Névoa Negra (Frota de Viego)
 `capitão: Viego / Hecarim · navio: Sovereign de Helia · mar: Grand Line · tier: SS · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
-**Navio:** Sovereign de Helia
-**Bandeira:** Pano podre verde-escuro sem costura com coroa partida
-**Tripulação:** Cavaleiros espectrais, marinheiros perdidos e servos da bruma
-**História:** Navios quebrados que flutuam sem vento dentro de nuvem gelada buscando almas e relíquias.
-**Fonte:** universe/lor
+**Navio:** Quilha-de-Salitre
+**Bandeira:** Trapo esverdeado sem bainha com um leme rachado ao meio
+**Tripulação:** Fantasma de convés, afogado sem nome e soldado de armadura enferrujada
+**História:** Cascos podres que andam sem vento dentro de nuvem fria, caçando relíquia velha e marujo descuidado.
+**Fonte:** criação do jogo
 
 ## RUN-TRP-bando-do-tubarao-fantasma-cacadores-de-pyke — Bando do Tubarão-Fantasma (Caçadores de Pyke)
 `capitão: Pyke · navio: Lista de Ossos · mar: East Blue · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_TRIPULACOES`
-**Navio:** Lista de Ossos
-**Bandeira:** Bandeira cinza de osso com arpão ensopado
-**Tripulação:** Nenhum aliado fixo — nomes riscados na lista de bordo
-**História:** Casco silencioso que aparece apenas na vazante perto das Docas do Matadouro.
-**Fonte:** universe/lor
+**Navio:** Caderno-de-Arpão
+**Bandeira:** Pano cor de cal com uma pena molhada espetada num anzol
+**Tripulação:** Ninguém fixo no convés — apenas nomes riscados a carvão no livro de bordo
+**História:** Barco quieto de quilha baixa que só encosta na vazante rasa perto das Docas do Matadouro.
+**Fonte:** criação do jogo

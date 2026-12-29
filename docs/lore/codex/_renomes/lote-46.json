@@ -1,0 +1,398 @@
+{
+  "lote": 46,
+  "nomes": {
+    "JT-1238": {
+      "nome": "Ginga de Piche",
+      "trocar": []
+    },
+    "JT-1239": {
+      "nome": "Voo da Arraia",
+      "trocar": []
+    },
+    "JT-1240": {
+      "nome": "Bica de Calcanhar",
+      "trocar": []
+    },
+    "JT-1241": {
+      "nome": "Queda da Gávea",
+      "trocar": []
+    },
+    "JT-1242": {
+      "nome": "Parafuso de Maré Alta",
+      "trocar": []
+    },
+    "JT-1243": {
+      "nome": "Rasteira de Salmoura",
+      "trocar": []
+    },
+    "JT-1244": {
+      "nome": "Marreta de Antebraço",
+      "trocar": []
+    },
+    "JT-1245": {
+      "nome": "Aríete de Quebra-Casco",
+      "trocar": []
+    },
+    "JT-1246": {
+      "nome": "Pilão da Ancoragem",
+      "trocar": []
+    },
+    "JT-1247": {
+      "nome": "Tesoura de Escota",
+      "trocar": []
+    },
+    "JT-1248": {
+      "nome": "Troca de Prumo",
+      "trocar": []
+    },
+    "JT-1249": {
+      "nome": "Cotovelo de Porão",
+      "trocar": []
+    },
+    "JT-1250": {
+      "nome": "Tranco de Ventre",
+      "trocar": []
+    },
+    "JT-1251": {
+      "nome": "Arranco de Bote",
+      "trocar": []
+    },
+    "JT-1252": {
+      "nome": "Bote de Prancha",
+      "trocar": []
+    },
+    "JT-1253": {
+      "nome": "Rompe-Mastro",
+      "trocar": []
+    },
+    "JT-1254": {
+      "nome": "Tapa de Escápula",
+      "trocar": []
+    },
+    "JT-1255": {
+      "nome": "Engodo de Ombro",
+      "trocar": []
+    },
+    "JT-1256": {
+      "nome": "Pinça de Pescoço",
+      "trocar": []
+    },
+    "JT-1257": {
+      "nome": "Ricochete de Amurada",
+      "trocar": []
+    },
+    "JT-1258": {
+      "nome": "Racha-Escudo",
+      "trocar": []
+    },
+    "JT-1259": {
+      "nome": "Chicote de Calcanhar",
+      "trocar": []
+    },
+    "JT-1260": {
+      "nome": "Giro de Roda",
+      "trocar": []
+    },
+    "JT-1261": {
+      "nome": "Pivô de Tormenta",
+      "trocar": []
+    },
+    "JT-1262": {
+      "nome": "Dobra do Fantasma",
+      "trocar": []
+    },
+    "JT-1263": {
+      "nome": "Trança de Salto Curto",
+      "trocar": []
+    },
+    "JT-1264": {
+      "nome": "Avalanche de Dez Punhos",
+      "trocar": []
+    },
+    "JT-1265": {
+      "nome": "Joelhada de Caldeira",
+      "trocar": []
+    },
+    "JT-1266": {
+      "nome": "Ventania de Convés",
+      "trocar": []
+    },
+    "JT-1267": {
+      "nome": "Testada de Proa",
+      "trocar": []
+    },
+    "JT-1268": {
+      "nome": "Sino de Ferro",
+      "trocar": []
+    },
+    "JT-1269": {
+      "nome": "Punho do Fole",
+      "trocar": []
+    },
+    "JT-1270": {
+      "nome": "Alavanca de Escápula",
+      "trocar": []
+    },
+    "JT-1271": {
+      "nome": "Pulo de Trapiche",
+      "trocar": []
+    },
+    "JT-1272": {
+      "nome": "Deslize de Brisa",
+      "trocar": []
+    },
+    "JT-1273": {
+      "nome": "Baque de Calcanhar",
+      "trocar": []
+    },
+    "JT-1274": {
+      "nome": "Base de Lastro",
+      "trocar": []
+    },
+    "JT-1275": {
+      "nome": "Rasante de Cascalho",
+      "trocar": []
+    },
+    "JT-1276": {
+      "nome": "Queda de Arpão",
+      "trocar": []
+    },
+    "JT-1277": {
+      "nome": "Tombamento de Quilha",
+      "trocar": []
+    },
+    "JT-1278": {
+      "nome": "Queixada de Nó",
+      "trocar": []
+    },
+    "JT-1279": {
+      "nome": "Batedor de Barril",
+      "trocar": []
+    },
+    "JT-1280": {
+      "nome": "Valsa do Espigão",
+      "trocar": []
+    },
+    "JT-1281": {
+      "nome": "Direto de Bigorna",
+      "trocar": []
+    },
+    "JT-1282": {
+      "nome": "Desvio de Enguia",
+      "trocar": []
+    },
+    "JT-1283": {
+      "nome": "Tromba de Rebote",
+      "trocar": []
+    },
+    "VIA-HAK-OBSERVACAO": {
+      "manter": true
+    },
+    "VIA-HAK-ARMAMENTO": {
+      "manter": true
+    },
+    "VIA-HAK-DUAS-CORES": {
+      "nome": "Escuta Blindada",
+      "trocar": []
+    },
+    "VIA-HAK-CONQUISTADOR": {
+      "nome": "Pulso de Comando",
+      "trocar": []
+    },
+    "VIA-CHK-FOGO": {
+      "manter": true
+    },
+    "VIA-CHK-VENTO": {
+      "manter": true
+    },
+    "VIA-CHK-RAIO": {
+      "manter": true
+    },
+    "VIA-CHK-TERRA": {
+      "manter": true
+    },
+    "VIA-CHK-AGUA": {
+      "manter": true
+    },
+    "VIA-CHK-CURA-E-ILUSAO": {
+      "nome": "Agulha e Engodo",
+      "trocar": []
+    },
+    "VIA-CHK-PORTOES": {
+      "nome": "Travas do Músculo",
+      "trocar": []
+    },
+    "VIA-CHK-LINHAGEM": {
+      "nome": "Veia Cruzada",
+      "trocar": []
+    },
+    "VIA-JJK-PUNHO": {
+      "nome": "Punho de Lastro",
+      "trocar": []
+    },
+    "VIA-JJK-BARREIRA": {
+      "nome": "Cerca de Giz",
+      "trocar": []
+    },
+    "VIA-JJK-FERRAMENTA": {
+      "nome": "Ferro de Rescaldo",
+      "trocar": []
+    },
+    "VIA-JJK-SOMBRAS": {
+      "nome": "Matilha do Chão",
+      "trocar": []
+    },
+    "VIA-JJK-INATA": {
+      "nome": "Sinal de Berço",
+      "trocar": []
+    },
+    "VIA-JJK-ENERGIA-ASPERA": {
+      "nome": "Rebarba Viva",
+      "trocar": []
+    },
+    "VIA-MAN-FOGO": {
+      "nome": "Tomo de Fogareiro",
+      "trocar": []
+    },
+    "VIA-MAN-AGUA": {
+      "nome": "Tomo de Aguaceiro",
+      "trocar": []
+    },
+    "VIA-MAN-VENTO": {
+      "nome": "Tomo de Barlavento",
+      "trocar": []
+    },
+    "VIA-MAN-TERRA": {
+      "nome": "Tomo de Cantaria",
+      "trocar": []
+    },
+    "VIA-MAN-RAIO": {
+      "nome": "Tomo de Centelha",
+      "trocar": []
+    },
+    "VIA-MAN-ATRIBUTO-RARO": {
+      "nome": "Ofício Avulso",
+      "trocar": []
+    },
+    "VIA-MAN-CINCO-FOLHAS": {
+      "nome": "Capa de Chumbo",
+      "trocar": []
+    },
+    "VIA-REI-CORPO-A-CORPO": {
+      "nome": "Aço de Bordo",
+      "trocar": []
+    },
+    "VIA-REI-KIDO": {
+      "nome": "Canto de Estrofe",
+      "trocar": []
+    },
+    "VIA-REI-ELEMENTAL": {
+      "nome": "Fio de Estação",
+      "trocar": []
+    },
+    "VIA-REI-ARQUEIRO": {
+      "nome": "Arco de Sopro",
+      "trocar": []
+    },
+    "VIA-REI-RESERVA": {
+      "nome": "Caldeira Cheia",
+      "trocar": []
+    },
+    "VIA-NEN-REFORCO": {
+      "nome": "Fibra Dura",
+      "trocar": []
+    },
+    "VIA-NEN-TRANSMUTACAO": {
+      "nome": "Aura de Imitação",
+      "trocar": []
+    },
+    "VIA-NEN-EMISSAO": {
+      "nome": "Sopro Solto",
+      "trocar": []
+    },
+    "VIA-NEN-CONJURACAO": {
+      "nome": "Moldagem Sólida",
+      "trocar": []
+    },
+    "VIA-NEN-MANIPULACAO": {
+      "nome": "Rédea de Aura",
+      "trocar": []
+    },
+    "VIA-NEN-ESPECIALIZACAO": {
+      "nome": "Cláusula Torta",
+      "trocar": []
+    },
+    "VIA-RES-AGUA": {
+      "nome": "Corte de Corrente",
+      "trocar": []
+    },
+    "VIA-RES-TROVAO": {
+      "nome": "Saque de Estalo",
+      "trocar": []
+    },
+    "VIA-RES-CHAMA": {
+      "nome": "Fôlego de Fornalha",
+      "trocar": []
+    },
+    "VIA-RES-VENTO": {
+      "nome": "Risco de Rajada",
+      "trocar": []
+    },
+    "VIA-RES-PEDRA": {
+      "nome": "Finca de Alvenaria",
+      "trocar": []
+    },
+    "VIA-RES-DERIVADO": {
+      "nome": "Ramo de Oficina",
+      "trocar": []
+    },
+    "VIA-RES-SOL": {
+      "nome": "Roda da Manhã",
+      "trocar": []
+    },
+    "VIA-KIX-CASCO": {
+      "nome": "Ofício do Lombo",
+      "trocar": []
+    },
+    "VIA-KIX-GARCA": {
+      "nome": "Mira Seca",
+      "trocar": []
+    },
+    "VIA-KIX-EREMITA": {
+      "nome": "Fôlego de Gruta",
+      "trocar": []
+    },
+    "VIA-KIX-GUERREIRO": {
+      "nome": "Corpo de Rebote",
+      "trocar": []
+    },
+    "VIA-FER-LAMINA-MASSIVA": {
+      "nome": "Chapa de Viga",
+      "trocar": []
+    },
+    "VIA-FER-CACADOR": {
+      "nome": "Trilho de Armadilha",
+      "trocar": []
+    },
+    "VIA-FER-DUELISTA": {
+      "nome": "Esgrima de Soldo",
+      "trocar": []
+    },
+    "VIA-FER-MARCADO": {
+      "nome": "Cicatriz de Vigília",
+      "trocar": []
+    },
+    "VIA-ALQ-ACO-E-PEDRA": {
+      "nome": "Obra de Estiva",
+      "trocar": []
+    },
+    "VIA-ALQ-CHAMA": {
+      "nome": "Sopro de Estopa",
+      "trocar": []
+    },
+    "VIA-ALQ-CORPO-E-ERVAS": {
+      "nome": "Costura de Cal",
+      "trocar": []
+    }
+  }
+}
