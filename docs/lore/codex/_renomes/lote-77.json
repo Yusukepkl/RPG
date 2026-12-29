@@ -1,0 +1,30 @@
+{
+  "lote": 77,
+  "nomes": {
+    "RUN-FEI-consulta-celeste": { "nome": "Clarão de Convés Inteiro", "trocar": [] },
+    "RUN-FEI-contapedras-targonense": { "nome": "Bússola de Três Pedras", "trocar": [] },
+    "RUN-FEI-trifecta-celestial": { "nome": "Três Rumos do Sextante", "trocar": [] },
+    "RUN-FEI-bencao-de-mikael": { "nome": "Badalada de Cais Limpo", "trocar": ["Mikael"] },
+    "RUN-FEI-desintegrar": { "nome": "Carimbo de Fuligem", "trocar": [] },
+    "RUN-FEI-execucao-estrategica": { "nome": "Ordem de Convés Fechado", "trocar": [] },
+    "RUN-FEI-contapedras-noxiano": { "nome": "Fichas de Trincheira", "trocar": [] },
+    "RUN-FEI-convite-discreto": { "nome": "Recado por Baixo da Porta", "trocar": [] },
+    "RUN-FEI-vitrolex-estridente": { "nome": "Vitrola de Lata Rachada", "trocar": ["Vitrolex"] },
+    "RUN-FEI-camuflagem-garimpada": { "nome": "Lona de Desvio", "trocar": [] },
+    "RUN-FEI-sucata-reaproveitada": { "nome": "Desmanche de Bancada", "trocar": [] },
+    "RUN-FEI-contapedras-piltovense": { "nome": "Dado de Engrenagem", "trocar": [] },
+    "RUN-FEI-sobrecarga": { "nome": "Crosta de Faísca Seca", "trocar": [] },
+    "RUN-FEI-exploradora-do-vazio": { "nome": "Agulha de Fenda Rasteira", "trocar": [] },
+    "RUN-FEI-contapedras-shurimane": { "nome": "Lascas do Deserto Velho", "trocar": [] },
+    "RUN-FEI-ritual-de-passagem": { "nome": "Pedra Reerguida", "trocar": [] },
+    "RUN-FEI-chamado-da-gloria": { "nome": "Toque do Estandarte de Areia", "trocar": [] },
+    "RUN-FEI-areias-do-tempo": { "nome": "Pó de Ampulheta Torta", "trocar": [] },
+    "RUN-FEI-conduza-a-banda": { "nome": "Fanfarra de Cera Fria", "trocar": [] },
+    "RUN-FEI-espinho-de-odio": { "nome": "Farpa de Sacrifício", "trocar": [] },
+    "RUN-FEI-linha-na-agulha": { "nome": "Pesponto de Chumbo", "trocar": [] },
+    "RUN-FEI-convite-formal": { "nome": "Cartões de Lacre Preto", "trocar": [] },
+    "RUN-FEI-contapedras-das-ilhas-das-sombras": { "nome": "Seixos de Maré Morta", "trocar": [] },
+    "RUN-FEI-retorno-tormentoso": { "nome": "Maré de Volta Fria", "trocar": [] },
+    "RUN-FEI-vegetacao-rasteira": { "nome": "Raiz de Porão Podre", "trocar": [] }
+  }
+}
