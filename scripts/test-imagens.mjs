@@ -379,6 +379,35 @@ try {
     assert.deepEqual(page.exceptions, []);
   });
 
+  await t('NAV-16 criatura, poder e bandeira mostram o acervo pelo código do códex; sem imagem, a silhueta', async () => {
+    const acervo = [
+      { kind: 'criatura', id: 'bst-02', name: 'Nome antigo da enguia', appearance: 'Corpo comprido.', src: '/assets/img/criaturas/enguia-sino-de-recife.webp' },
+      { kind: 'criatura', id: 'bst-01', name: 'Leviatã', appearance: '', src: null },
+      { kind: 'poder', id: 'ESTAGIOS-haki', name: 'Escada', appearance: '', src: '/assets/img/poderes/vontade-adormecida-a-vontade-de-lenda.webp' },
+      { kind: 'bandeira', id: 'TR-001', name: 'Outro nome', appearance: '', src: '/assets/img/poderes/voto-de-vida.webp' }
+    ];
+    const shown = (id) => `[...document.querySelectorAll('${id} img[data-ilu]')].map(i => [i.dataset.ilu.split(':')[0], i.getAttribute('src').startsWith('data:') ? 'silhueta' : i.getAttribute('src').split('/').pop()])`;
+    // A imagem só é procurada quando entra na área visível: a rolagem animada passaria por cima.
+    const see = (sel) => `(document.querySelector('${sel}').scrollIntoView({ behavior: 'instant', block: 'center' }), 1)`;
+    await fresh({ acervo, available: false }, 'toque');
+    await page.eval(`(selectedCrewSheetName = getAllSheetMembers()[0].name, jumpToTab('tripulacao'), 1)`);
+    await page.eval(see('#tab-tripulacao img[data-ilu^="poder:"]'));
+    await until(`${shown('#tab-tripulacao')}.some(x => x[1] === 'vontade-adormecida-a-vontade-de-lenda.webp')`, 'imagem da afinidade na ficha');
+    await page.eval(`(jumpToTab('codex'), document.querySelector('#tab-codex [data-hub-cat="bestiary"], #tab-codex [data-hub-jump="bestiary"]').click(), 1)`);
+    await page.eval(see('#tab-codex img[data-ilu^="criatura:"]'));
+    await until(`${shown('#tab-codex')}.some(x => x[1] === 'enguia-sino-de-recife.webp')`, 'criatura no códex');
+    const beasts = await page.eval(shown('#tab-codex'));
+    assert.equal(beasts.length, 60);
+    assert.deepEqual(beasts.filter(x => x[1] !== 'enguia-sino-de-recife.webp').every(x => x[0] === 'criatura' && x[1] === 'silhueta'), true);
+    await page.eval(`(jumpToTab('mundo'), document.querySelectorAll('#tab-mundo details').forEach(d => { d.open = true; }), 1)`);
+    await page.eval(see('[data-cr="cr-001"] img'));
+    await until(`(() => { const i = document.querySelector('[data-cr="cr-001"] img[data-ilu^="bandeira:"]'); return i && i.getAttribute('src').endsWith('voto-de-vida.webp'); })()`, 'bandeira do bando');
+    assert.match(await page.eval(`document.querySelector('[data-cr="cr-002"] img[data-ilu^="bandeira:"]').getAttribute('src')`), /^data:image\/svg/);
+    await page.eval(`(document.querySelector('[data-cr="cr-001"]').click(), 1)`);
+    assert.equal(await page.eval(`document.querySelectorAll('#modal-overlay [data-ilu-abrir^="bandeira:"]').length`), 1);
+    assert.deepEqual(page.exceptions, []);
+  });
+
   await t('NAV-07 a rota do servidor responde sem chave e recusa ficha vazia', async () => {
     await page.openGame();
     const out = await page.eval(`(async () => {

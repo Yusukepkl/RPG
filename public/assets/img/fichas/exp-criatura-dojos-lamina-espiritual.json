@@ -37,7 +37,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
     "aparencia": "Pequena borboleta negra de asas foscas limpas pousada quieta sobre ponta de cabo de madeira escura sob luz calma, junto a uma moeda simples de cobre ao lado para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/borboleta-negra-dos-avisos.webp"
   },
   {
     "id": "DOJ-BST-cao-espiritual-dojo",
@@ -45,7 +45,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
     "aparencia": "Cão robusto de pelagem branca espessa com faixa escura no pescoço e orelhas atentas parado sobre pedra clara de pátio tranquilo, diante de lanterna baixa de jardim para mostrar porte. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/cao-guardiao-do-patio.webp"
   },
   {
     "id": "DOJ-BST-serpente-de-osso-branco",
@@ -53,7 +53,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
     "aparencia": "Serpente longa composta de vértebras claras secas deslizando firme entre rochas negras úmidas sob poeira fina cinzenta, ao lado de um elmo pequeno caído na borda para referência real. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/serpente-de-osso-branco.webp"
   },
   {
     "id": "DOJ-BST-aguia-de-reiatsu",
@@ -61,7 +61,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
     "aparencia": "Águia clara de asas longas abertas e patas cinzentas pousada em telha escura alta sob céu limpo frio, perto de chapéu de palha simples encostado para mostrar tamanho. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/aguia-da-muralha-branca.webp"
   },
   {
     "id": "DOJ-BST-peixe-fantasma-rukongai",
@@ -69,7 +69,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
     "aparencia": "Peixe esguio prateado quase translúcido nadando calmo em água rasa escura iluminada por reflexo branco suave, junto a pequena folha seca boiando próxima na borda de pedra para escala. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/peixe-translucido-de-canal.webp"
   },
   {
     "id": "DOJ-BST-escorpiao-das-dunas-brancas",
@@ -77,7 +77,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
     "aparencia": "Escorpião grande claro de casca dura cinzenta e pinças firmes apoiado em areia branca sob vento seco suave, ao lado de pequeno cantil de couro caído para referência de escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/escorpiao-das-dunas-brancas.webp"
   },
   {
     "id": "DOJ-BST-tigre-de-tinta-espiritual",
@@ -85,7 +85,7 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
     "aparencia": "Grande tigre de aparência escura lembrando traços largos de pincel sobre pedra clara úmida, olhar atento e postura contida diante de portal alto de madeira clara para mostrar tamanho. Corpo inteiro bem enquadrado no habitat típico com referência pequena ao lado para mostrar escala real.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/tigre-de-tinta-do-templo.webp"
   },
   {
     "id": "DOJ-BST-arraia-da-garganta",
@@ -93,6 +93,6 @@
     "tipo": "criatura",
     "fonte": "docs/lore/codex/bestiario/dojos-lamina-espiritual.md",
     "aparencia": "Arraia escura larga de cauda fina deslizando devagar sobre água negra coberta por névoa densa, perto de boia simples de madeira gasta boiando ao lado para indicar escala. Silhueta de corpo inteiro clara em seu ambiente natural, postura característica e elemento pequeno próximo indicando porte.",
-    "arquivo": null
+    "arquivo": "assets/img/criaturas/arraia-da-garganta.webp"
   }
 ]

@@ -189,7 +189,7 @@
 
   /** A ficha que vai ao servidor. O nome próprio só entra na identidade, que o servidor não repassa. */
   function fichaOf(subject) {
-    const kept = acervo.get(subject.kind + ':' + normal(subject.name));
+    const kept = findInAcervo(subject);
     const written = kept && kept.appearance;
     const describe = { pessoa: personAppearance, ilha: islandAppearance, item: itemAppearance }[subject.kind] || toldAppearance;
     const appearance = written || describe(subject);
@@ -202,7 +202,7 @@
 
   // ---------- Acervo do repositório ----------
 
-  /** "tipo:nome" → {src, appearance}. Vazio até a lista chegar, ou para sempre se não houver lista. */
+  /** "tipo:nome" e "tipo:#código" → {src, appearance}. Vazio até a lista chegar, ou para sempre se não houver lista. */
   const acervo = new Map();
   let acervoReady = null;
 
@@ -211,13 +211,27 @@
       acervoReady = fetch('/assets/img/indice.json')
         .then(r => (r.ok && /json/.test(r.headers.get('content-type') || '') ? r.json() : []))
         .then(list => list.forEach(e => {
-          // Nome repetido: fica a ficha que já tem imagem.
-          const key = e.kind + ':' + normal(e.name);
-          if (e.src || !acervo.has(key)) acervo.set(key, e);
+          // Nome ou código repetido: fica a primeira ficha que já tem imagem.
+          for (const key of [e.kind + ':' + normal(e.name), e.id && e.kind + ':#' + e.id].filter(Boolean)) {
+            const before = acervo.get(key);
+            if (!before || (e.src && !before.src)) acervo.set(key, e);
+          }
         }))
         .catch(err => window.UVP.diag.log('imagens:acervo', err));
     }
     return acervoReady;
+  }
+
+  /**
+   * A ficha do acervo para o que vai na tela, ou undefined. Criatura, poder e bandeira são achados pelo código
+   * do códex, que não muda quando o nome muda; sem ele, vale o nome. Fruta também pode estar no lote de poderes.
+   */
+  function findInAcervo(subject) {
+    const code = subject.data && subject.data.id;
+    const found = (subject.mark === 'fruta' ? ['item', 'poder'] : [subject.kind])
+      .flatMap(kind => [code && acervo.get(kind + ':#' + code), acervo.get(kind + ':' + normal(subject.name))])
+      .filter(Boolean);
+    return found.find(e => e.src) || found[0];
   }
 
   // ---------- Imagens guardadas neste aparelho ----------
@@ -389,7 +403,7 @@
     if (images.has(key)) return images.get(key);
     setImage(key, { state: 'procurando' });
     await loadAcervo();
-    const kept = acervo.get(subject.kind + ':' + normal(subject.name));
+    const kept = findInAcervo(subject);
     if (kept && kept.src) setImage(key, { state: 'pronta', src: kept.src, from: 'acervo' });
     else {
       await lookKept(subject);
