@@ -26,15 +26,33 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 
 ---
 
-## Ainda sem versão (vai ser a 0.12.0)
+## Ainda sem versão (vai ser a 0.13.0)
 
-Já está na `main`.
+**Entrou**
+- As 288 técnicas das 12 culturas: cada caminho ensina as suas, uma por vez, com treino. Elas aparecem na criação, na luta,
+  na ficha do capitão e na narração (PR 267).
+
+---
+
+## 0.12.0, 29 de dezembro de 2026
+
+Lore nova e jogo na Vercel.
 
 **Entrou**
 - O universo de Runeterra no códex único: 3.159 entradas novas, com a cultura e suas 14 subculturas, 74 ilhas,
-  34 vias de poder e 899 personagens, entre outras (PR 60). As entradas ainda não estão ligadas aos motores do jogo.
-- As 12 culturas enriquecidas no códex: 2.040 entradas novas e 90 fichas visuais por cultura (PRs 61 e 62).
-- Este histórico de atualizações.
+  34 vias de poder e 899 personagens, entre outras (PR 60). Depois vieram bestiário, itens, eventos, feitiços,
+  habilidades e laços dos personagens (PRs 64 a 75 e 126 a 149). As entradas ainda não estão ligadas aos motores do jogo.
+- As 12 culturas enriquecidas no códex: 2.040 entradas novas e 90 fichas visuais por cultura (PRs 61 e 62), e as
+  técnicas de cada cultura, 288 no total (PRs 150 a 161).
+- Ilhas e tripulações com texto próprio, sem molde (PRs 76 a 115).
+- Originais: nomes e visuais próprios no lugar dos de obras existentes, lotes 1 a 80 (PRs 164, 179, 182, 183 a 261 e 265).
+- Imagens do códex geradas de graça no Kaggle (PRs 116 a 125, 137, 138, 162, 180, 181 e 205); partes 1 e 2 no jogo
+  (PRs 163 e 204).
+- Jogo publicado na Vercel, com deploy automático da `main` (PRs 214 e 238). O narrador fica desligado lá.
+- Testes no verde, com navegador, rodando em cada PR (PRs 214, 221 e 240).
+- Banco e Mecânicas só no modo mestre (PR 228).
+- Mapa completo com 269 ilhas e travas de viagem (PR 235).
+- Imagens de criaturas, bandeiras e poderes nas telas (PR 237).
 - Primeira tela leve: a abertura baixa menos da metade, e o resto do códex vem depois ou só quando a tela pede (PR 259).
 - Ritmo e consequência, parte 1: poder e cartaz sobem bem mais devagar, e perder uma luta custa dinheiro, ferida de dias,
   às vezes uma peça ou um tripulante preso, e fama (PR 262).
@@ -42,11 +60,13 @@ Já está na `main`.
   o valor, mais vezes vem gente, mais forte ela é e mais vezes é a Marinha (PR 263).
 - Ritmo e consequência, parte 3: o dia tem manhã, tarde e noite. A hora muda o trabalho que a cena oferece, quem está na
   rua, quanto um descanso cura e quem vem atrás do cartaz (PR 264).
-- As 288 técnicas das 12 culturas: cada caminho ensina as suas, uma por vez, com treino. Elas aparecem na criação, na luta,
-  na ficha do capitão e na narração.
+- Este histórico de atualizações.
 
 **Saiu**
 - Nada.
+
+**Pequenos updates**
+- Correções do diagnóstico no celular (PR 72), raiz do repositório arrumada (PR 165) e códex regenerado (PR 166).
 
 ---
 
