@@ -1,0 +1,402 @@
+{
+  "lote": 68,
+  "nomes": {
+    "RUN-ITM-atlas-mundial": {
+      "nome": "Almanaque de Sondagem",
+      "trocar": []
+    },
+    "RUN-ITM-auronucleo": {
+      "nome": "Candeia de Cobre-Sal",
+      "trocar": []
+    },
+    "RUN-ITM-aurora-e-crepusculo": {
+      "nome": "Sabre de Preia e Vazante",
+      "trocar": []
+    },
+    "RUN-ITM-bandana-de-mercurio": {
+      "nome": "Colar de Sal-Amargo",
+      "trocar": []
+    },
+    "RUN-ITM-bandocanos": {
+      "nome": "Cornetim de Bordo-Alto",
+      "trocar": []
+    },
+    "RUN-ITM-barreira-verdejante": {
+      "nome": "Fivela de Líquen-Vivo",
+      "trocar": []
+    },
+    "RUN-ITM-bastao-desnecessariamente-grande": {
+      "nome": "Vara de Quebra-Mar",
+      "trocar": []
+    },
+    "RUN-ITM-bastao-das-eras": {
+      "nome": "Bordão de Viga-Mestra",
+      "trocar": []
+    },
+    "RUN-ITM-berrante-do-guardiao": {
+      "nome": "Búzio de Guarita",
+      "trocar": []
+    },
+    "RUN-ITM-botas": {
+      "manter": true
+    },
+    "RUN-ITM-botas-galvanizadas-de-aco": {
+      "nome": "Borzeguins de Chapa-Dura",
+      "trocar": []
+    },
+    "RUN-ITM-botas-ionianas-da-lucidez": {
+      "nome": "Botins de Voga-Leve",
+      "trocar": []
+    },
+    "RUN-ITM-botas-da-rapidez": {
+      "nome": "Alpercatas de Estafeta",
+      "trocar": []
+    },
+    "RUN-ITM-brasa-de-bami": {
+      "nome": "Carvão de Calafate",
+      "trocar": []
+    },
+    "RUN-ITM-bracadeira-cristalina": {
+      "nome": "Bracelete de Sílica-Verde",
+      "trocar": []
+    },
+    "RUN-ITM-broquel-glacial": {
+      "nome": "Targa de Águas-Frias",
+      "trocar": []
+    },
+    "RUN-ITM-broto-de-esmagamusgo": {
+      "nome": "Caracol-de-Turfa",
+      "trocar": []
+    },
+    "RUN-ITM-brutalizador": {
+      "nome": "Porrete de Prega-Casco",
+      "trocar": []
+    },
+    "RUN-ITM-bencao-de-mikael": {
+      "nome": "Sininho de Vigília-Mansa",
+      "trocar": []
+    },
+    "RUN-ITM-cajado-aquafluxo": {
+      "nome": "Haste de Nascente-Salgada",
+      "trocar": []
+    },
+    "RUN-ITM-cajado-do-arcanjo": {
+      "nome": "Báculo de Farol-Seco",
+      "trocar": []
+    },
+    "RUN-ITM-cajado-do-vazio": {
+      "nome": "Fuso de Rasga-Véu",
+      "trocar": []
+    },
+    "RUN-ITM-caminho-imortal": {
+      "nome": "Botins de Fôlego-Longo",
+      "trocar": []
+    },
+    "RUN-ITM-canhao-fumegante": {
+      "nome": "Trombone de Vapor-Seco",
+      "trocar": []
+    },
+    "RUN-ITM-cancao-de-sangue": {
+      "nome": "Cutelo de Marca-Alvo",
+      "trocar": []
+    },
+    "RUN-ITM-capa-negatron": {
+      "nome": "Poncho de Lã-Chumbo",
+      "trocar": []
+    },
+    "RUN-ITM-capa-da-agilidade": {
+      "nome": "Xale de Ombro-Solto",
+      "trocar": []
+    },
+    "RUN-ITM-capuz-da-morte-de-rabadon": {
+      "nome": "Barrete de Sete Costuras",
+      "trocar": []
+    },
+    "RUN-ITM-capuz-do-espectro": {
+      "nome": "Cachicol de Bruma-Salgada",
+      "trocar": []
+    },
+    "RUN-ITM-capitulo-perdido": {
+      "nome": "Fólio de Quatro Dobras",
+      "trocar": []
+    },
+    "RUN-ITM-carapaca-do-vigia": {
+      "nome": "Colete de Escotilha",
+      "trocar": []
+    },
+    "RUN-ITM-catalisador-das-eras": {
+      "nome": "Pião de Bronze e Sal",
+      "trocar": []
+    },
+    "RUN-ITM-cetro-vampirico": {
+      "nome": "Gancho de Suga-Fôlego",
+      "trocar": []
+    },
+    "RUN-ITM-cetro-de-cristal-de-rylai": {
+      "nome": "Haste de Granizo-Seco",
+      "trocar": []
+    },
+    "RUN-ITM-chama-sombria": {
+      "nome": "Lanterna de Fogo-Sal",
+      "trocar": []
+    },
+    "RUN-ITM-chamado-do-carrasco": {
+      "nome": "Faca de Raspa-Osso",
+      "trocar": []
+    },
+    "RUN-ITM-chuva-de-canivete": {
+      "nome": "Espadim de Cobre-Vivo",
+      "trocar": []
+    },
+    "RUN-ITM-cicloespada-voltaica": {
+      "nome": "Terçado de Estalo-Rápido",
+      "trocar": []
+    },
+    "RUN-ITM-cimitarra-mercurial": {
+      "nome": "Alfanje de Prumo-Livre",
+      "trocar": []
+    },
+    "RUN-ITM-cintilacao-eterea": {
+      "nome": "Frasco de Fagulha-Mansa",
+      "trocar": []
+    },
+    "RUN-ITM-cinto-do-gigante": {
+      "nome": "Cinta de Boca-de-Porão",
+      "trocar": []
+    },
+    "RUN-ITM-cinzas-do-destino": {
+      "nome": "Botija de Cinza-Brava",
+      "trocar": []
+    },
+    "RUN-ITM-colete-espinhoso": {
+      "nome": "Gibão de Prego-Virado",
+      "trocar": []
+    },
+    "RUN-ITM-colhedor-de-essencia": {
+      "nome": "Chuço de Puxa-Fôlego",
+      "trocar": []
+    },
+    "RUN-ITM-comecarne": {
+      "nome": "Picão de Rasga-Casco",
+      "trocar": []
+    },
+    "RUN-ITM-concretizador": {
+      "nome": "Fole de Estouro-Claro",
+      "trocar": []
+    },
+    "RUN-ITM-convergencia-de-zeke": {
+      "nome": "Couraça de Borrasca-Fria",
+      "trocar": []
+    },
+    "RUN-ITM-coracao-congelado": {
+      "nome": "Couraça de Gelo-Rijo",
+      "trocar": []
+    },
+    "RUN-ITM-coracao-de-aco": {
+      "nome": "Fornalha de Bombordo",
+      "trocar": []
+    },
+    "RUN-ITM-coroa-da-rainha-despedacada": {
+      "nome": "Aro de Naufrágio",
+      "trocar": []
+    },
+    "RUN-ITM-coroa-do-rei-demoniaco": {
+      "nome": "Coroa de Aposta-Alta",
+      "trocar": []
+    },
+    "RUN-ITM-cota-de-malha": {
+      "manter": true
+    },
+    "RUN-ITM-couraca-lunar-alada": {
+      "nome": "Corselete de Vigia-Solto",
+      "trocar": []
+    },
+    "RUN-ITM-couraca-protoplasmatica": {
+      "nome": "Colete de Goma-Verde",
+      "trocar": []
+    },
+    "RUN-ITM-couraca-de-pano": {
+      "nome": "Gibão de Estopa-Grossa",
+      "trocar": []
+    },
+    "RUN-ITM-couraca-do-defunto": {
+      "nome": "Couraça de Mastro-Podre",
+      "trocar": []
+    },
+    "RUN-ITM-cria-de-andabrisas": {
+      "nome": "Doninha-de-Bolina",
+      "trocar": []
+    },
+    "RUN-ITM-criafendas": {
+      "nome": "Machado de Borda-Rota",
+      "trocar": []
+    },
+    "RUN-ITM-criassonhos": {
+      "nome": "Argola de Espuma-Clara",
+      "trocar": []
+    },
+    "RUN-ITM-criptoflora": {
+      "nome": "Vara de Musgo-Fundo",
+      "trocar": []
+    },
+    "RUN-ITM-cristal-de-rubi": {
+      "nome": "Pedra de Sangue-Morno",
+      "trocar": []
+    },
+    "RUN-ITM-cristal-de-safira": {
+      "nome": "Lasca de Maré-Funda",
+      "trocar": []
+    },
+    "RUN-ITM-crueldade": {
+      "nome": "Luva de Castigo-Seco",
+      "trocar": []
+    },
+    "RUN-ITM-cutelo-negro": {
+      "nome": "Cutelo de Racha-Couraça",
+      "trocar": []
+    },
+    "RUN-ITM-ceu-dividido": {
+      "nome": "Montante de Talho-Firme",
+      "trocar": []
+    },
+    "RUN-ITM-codex-demoniaco": {
+      "nome": "Manual de Sobra-Quente",
+      "trocar": []
+    },
+    "RUN-ITM-danca-da-morte": {
+      "nome": "Facão de Dívida-Curta",
+      "trocar": []
+    },
+    "RUN-ITM-dancarina-fantasma": {
+      "nome": "Gêmeas de Corta-Voga",
+      "trocar": []
+    },
+    "RUN-ITM-dardos-de-caca-demonios": {
+      "nome": "Virotes de Caça-Fina",
+      "trocar": []
+    },
+    "RUN-ITM-dente-de-nashor": {
+      "nome": "Adaga de Espinha-Salgada",
+      "trocar": []
+    },
+    "RUN-ITM-desespero-eterno": {
+      "nome": "Armadura de Cais-Fechado",
+      "trocar": []
+    },
+    "RUN-ITM-eclipse": {
+      "nome": "Lâmina de Bate-e-Recua",
+      "trocar": []
+    },
+    "RUN-ITM-eco-de-luden": {
+      "nome": "Bacamarte de Eco-Fino",
+      "trocar": []
+    },
+    "RUN-ITM-ecos-de-helia": {
+      "nome": "Caneca de Resgate-Seco",
+      "trocar": []
+    },
+    "RUN-ITM-efigie-do-espantalho": {
+      "nome": "Manequim de Vigia-Falsa",
+      "trocar": []
+    },
+    "RUN-ITM-elixir-da-feiticaria": {
+      "nome": "Garrafada de Sal-Aceso",
+      "trocar": []
+    },
+    "RUN-ITM-elixir-da-ira": {
+      "nome": "Tônico de Pimenta-de-Cais",
+      "trocar": []
+    },
+    "RUN-ITM-elixir-de-ferro": {
+      "nome": "Garrafada de Casco-Frio",
+      "trocar": []
+    },
+    "RUN-ITM-elmo-de-doran": {
+      "nome": "Capacete de Tanoeiro",
+      "trocar": []
+    },
+    "RUN-ITM-escudo-de-doran": {
+      "nome": "Rodela de Pipa-Velha",
+      "trocar": []
+    },
+    "RUN-ITM-escudo-de-rocha-fundida": {
+      "nome": "Escudo de Pedra-de-Forno",
+      "trocar": []
+    },
+    "RUN-ITM-esmagadores-acorrentados": {
+      "nome": "Botas de Cais-Firme",
+      "trocar": []
+    },
+    "RUN-ITM-espada-g-p-c": {
+      "nome": "Espadão de Estaleiro",
+      "trocar": []
+    },
+    "RUN-ITM-espada-longa": {
+      "manter": true
+    },
+    "RUN-ITM-espada-da-alvorada-florescente": {
+      "nome": "Espadim de Flor-de-Sal",
+      "trocar": []
+    },
+    "RUN-ITM-espada-do-divino": {
+      "nome": "Estilete de Sol-Raso",
+      "trocar": []
+    },
+    "RUN-ITM-espada-do-rei-destruido": {
+      "nome": "Espada de Sal-e-Rancor",
+      "trocar": []
+    },
+    "RUN-ITM-espelho-de-bandopolis": {
+      "nome": "Vidro de Maré-Clara",
+      "trocar": []
+    },
+    "RUN-ITM-estilingue-do-patrulheiro": {
+      "nome": "Funda de Verga-Torta",
+      "trocar": []
+    },
+    "RUN-ITM-explocinturao-hextec": {
+      "nome": "Cinturão de Arranco-Quente",
+      "trocar": []
+    },
+    "RUN-ITM-faca-de-statikk": {
+      "nome": "Navalha de Raio-Curto",
+      "trocar": []
+    },
+    "RUN-ITM-fago": {
+      "nome": "Macete de Avanço-Seco",
+      "trocar": []
+    },
+    "RUN-ITM-filhote-de-garrabrasa": {
+      "nome": "Lagarto-de-Borralho",
+      "trocar": []
+    },
+    "RUN-ITM-flechatroz-de-yun-tal": {
+      "nome": "Flechas de Pássaro-Bravo",
+      "trocar": []
+    },
+    "RUN-ITM-foco-do-horizonte": {
+      "nome": "Mira de Olho-Longo",
+      "trocar": []
+    },
+    "RUN-ITM-fome-eterna": {
+      "nome": "Cutelo de Não-Larga",
+      "trocar": []
+    },
+    "RUN-ITM-forca-da-natureza": {
+      "nome": "Couraça de Mangue-Pedra",
+      "trocar": []
+    },
+    "RUN-ITM-forca-da-trindade": {
+      "nome": "Trinca de Ouro-Fosco",
+      "trocar": []
+    },
+    "RUN-ITM-fulgor": {
+      "nome": "Punhal de Sobressalto",
+      "trocar": []
+    },
+    "RUN-ITM-furacao-de-runaan": {
+      "nome": "Arco de Varre-Convés",
+      "trocar": []
+    }
+  }
+}
