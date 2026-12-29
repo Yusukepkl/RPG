@@ -8889,303 +8889,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-desertor-noxiano — Desertor Noxiano
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ex-soldado marcado por pacto amaldiçoado que fugiu da linha de frente e sobrevive de escoltas arriscadas nos portos afastados.
-**Aparência:** Homem largo de armadura raspada sem brasão, faixa escura no braço esquerdo e expressão dura de quem dorme pouco.
+**Papel:** Ex-praça de infantaria marcado por um acordo ruim com ferro amaldiçoado que largou a fileira e ganha o pão escoltando carga suja em portos afastados.
+**Aparência:** Homem esguio de barba rala, casacão de lã mostarda roído de traça sem divisas, tipoia de couro segurando o pulso direito torto e capuz descorado pelo sal.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
-**Laços:** Ex-soldado da Legião de Noxus que fugiu da frente de batalha depois de tocar uma arma amaldiçoada ligada aos Darkin; sobrevive escondido nos portos longe de Darius e da Rosa Negra.
-**Voz:** Rouca e desconfiada, só conversa o necessário para combinar rota e pagamento. Apoia a mão perto da espada curta.
-**Fonte:** lor/set6cde/06NX019
-- "Não pergunte de qual batalhão eu saí e eu não pergunto o que tem dentro dessas caixas. Combinado?"
+**Laços:** Desertou das tropas de Noxus depois de encostar numa lâmina marcada por pacto antigo; vive pingando de cais em cais para ficar fora do alcance de Darius e dos olheiros da Rosa Negra.
+**Voz:** Áspera e curta, só abre a boca pra acertar rumo, risco e metade do pagamento adiantado. Bate o polegar no couro da bainha.
+**Fonte:** criação do jogo
+- "Você não pergunta de que batalhão eu fugi e eu não abro esse caixote. Paga metade agora no cais e o resto lá fora."
 
 ## RUN-CRT-pescadora-ioniana — Pescadora Ioniana
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Remadora experiente que atravessa canais estreitos vendendo peixe fresco e levando recados discretos entre costas ocupadas.
-**Aparência:** Mulher queimada de sol com chapéu cônico de palha, calças arregaçadas até o joelho e rede úmida jogada sobre o ombro.
+**Papel:** Remadora experiente de canal raso que vende sardinha fresca de cesto e leva bilhete enrolado em cortiça entre costas vigiadas.
+**Aparência:** Mulher atarracada de cabelo grisalho em trança presa sob gorro de lã alcatroada, avental de oleado sujo de escama e remo curto de freixo no ombro.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Remadora experiente das costas ocupadas entre Ionia e guarnições de Noxus; leva recados sigilosos para a resistência de Irelia fingindo abastecer apenas cozinhas portuárias noxianas.
-**Voz:** Prática e bem-humorada, regateia preço com facilidade e conhece cada guarda corrupto do cais pelo apelido. Limpa a mão no avental.
-**Fonte:** lor/set6cde/06NX023
-- "Peixe pescado antes do sol nascer, ainda firme na escama! Se quiser saber qual barco atrasou no canal, leva dois quilos."
+**Laços:** Cruza canais estreitos entre Ionia e os ancoradouros de Noxus levando recado discreto pra gente de Irelia sob disfarce de entrega de peixe pro rancho do forte.
+**Voz:** Esperta e tagarela na medida certa, pechincha sem perder o fôlego e chama cada guarda subornado do píer pelo apelido de infância. Sacode água salgada do avental.
+**Fonte:** criação do jogo
+- "Sardinha saltando antes do amanhecer, olho claro de dar gosto! Quer saber que barcaça furou a fila da alfândega, fecha dois quilos logo."
 
 ## RUN-CRT-escudeiro-runico — Escudeiro Rúnico
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ajudante jovem de forja de campanha que carrega placas gravadas, troca correias partidas e aprende a ler marcas de reforço no ferro.
-**Aparência:** Rapaz de túnica vermelha empoeirada, braços riscados de limalha e escudo de treino pendurado de lado nas costas.
+**Papel:** Ajudante novo de tenda de ferreiro que arrasta chapas riscadas, troca fivela partida e decora riscos de reforço antes que o aço esfrie.
+**Aparência:** Rapaz sardento de jaleco marrom de couro largo demais no pescoço, antebraços sujos de carvão e giz e fardo de placas de ferro amarrado no peito.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Ajudante jovem da oficina militar ligada à Tecelã de Runas em Noxus; carrega placas rúnicas no rastro das irmãs de armas que caçavam Riven e sonha em servir na Legião.
-**Voz:** Ágil e dedicada, repete as instruções da mestra em voz baixa para não misturar as peças na hora da entrega. Confere um entalhe.
-**Fonte:** lor/set6cde/06NX036
-- "Essa placa aqui é para a cavalaria do portão leste e a outra volta para a bigorna. Não vou confundir nenhuma hoje!"
+**Laços:** Carrega ferramentas para Tecelã de Runas nos acampamentos de Noxus e ouve boatos das caçadas em volta de Riven enquanto sua camisa acumula fuligem.
+**Voz:** Apressada e esforçada, sussurra o destino de cada chapa feito ladainha pra não entregar fardo trocado ao sargento. Confere o nó da corda.
+**Fonte:** criação do jogo
+- "A chapa riscada vai pro portão de baixo e a lisa volta pra bigorna de conserto. Só não tropeça na minha frente que eu chego sem erro."
 
 ## RUN-CRT-cultista-ambicioso — Cultista Ambicioso
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Inventor fracassado que trocou a oficina falida por um pacto proibido prometendo energia barata sem passar pelo conselho.
-**Aparência:** Homem magro de jaleco chamuscado, olheiras fundas e luva esquerda escurecida segurando um núcleo estranho.
+**Papel:** Inventor falido que vendeu o resto da oficina para selar um pacto duvidoso prometendo acender caldeira barata sem pagar taxa da guilda.
+**Aparência:** Homem corpulento de nariz vermelho por vazamento de vapor, avental de borracha sujo sobre colete de tweed e lanterna de cobre chamuscada na mão enluvada.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
-**Laços:** Inventor fracassado das margens de Piltover que trocou os rejeitos da Academia de Heimerdinger por um pacto proibido com relíquias Darkin, escondendo seus planos de Caitlyn e Jayce.
-**Voz:** Acelerada e nervosa, fala como quem tenta vender uma ideia brilhante antes que o cobrador bata na porta. Limpa o suor dos óculos.
-**Fonte:** lor/set6cde/06PZ007
-- "Eles riram do meu projeto no salão da guilda! Quero ver quem vai rir quando essa máquina acender sem cristal deles."
+**Laços:** Depois que seu projeto levou porta na cara sob o olhar exigente de Heimerdinger em Piltover, trocou tudo por um acordo torto que esconde a sete chaves de Caitlyn e Jayce.
+**Voz:** Acelerada e suada, emenda promessa de lucro em cima de defesa nervosa como mascate acuado. Limpa a fuligem da bochecha com o dorso da manga.
+**Fonte:** criação do jogo
+- "Zombaram da minha válvula lá em cima! Quero ver a cara daquela banca quando o forno girar sem comprar um cristalzinho sequer."
 
 ## RUN-CRT-acusticista — Acusticista
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Técnico de som de palcos abertos que ajusta cornetas, fios e amplificadores hextec para que a música chegue até o último banco.
-**Aparência:** Rapaz concentrado de fones grandes pendurados no pescoço, cinto cheio de cabos enrolados e chaves de ajuste nos bolsos.
+**Papel:** Montador de som ao ar livre que acerta corneta de latão, fio desencapado e rebote de vento para a cantoria vencer o barulho da doca.
+**Aparência:** Rapaz magro de cachos presos por arame fino, camisa listrada de marujo com mangas dobradas e avental de lona cheio de diapasões, cera e chavetas.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Técnico de som dedicado aos shows de Seraphine na Ponte do Sol entre Piltover e Zaun; trabalha com Bolota, o Hextécnico, para que a voz da cantora chegue às galerias baixas.
-**Voz:** Baixa e prática, testa o eco estalando os dedos e detesta quem encosta na mesa de som com copo cheio. Gira um botão de latão.
-**Fonte:** lor/set6cde/06PZ010
-- "Tira esse copo de cima do regulador! Se cair água aqui, o concerto inteiro vira chiado de chaleira."
+**Laços:** Prepara palco na Ponte do Sol entre Piltover e Zaun pros shows de Seraphine, contando com a mão ligeira de Bolota, o Hextécnico, nos cabos do alto.
+**Voz:** Calma mas irritável com bebida perto do painel, bate palma seca pra testar eco e manda todo curioso dar dois passos pra trás. Aperta uma porca no suporte.
+**Fonte:** criação do jogo
+- "Tira essa caneca de cima da caixa de fio! Uma gota aqui e a voz da moça vira apito de rebocador a noite inteira."
 
 ## RUN-CRT-presidente-do-fa-clube — Presidente do Fã-clube
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Admiradora incansável que organiza filas de concerto, distribui panfletos coloridos e sabe de cor cada canção apresentada no Platô.
-**Aparência:** Jovem animada de jaqueta cheia de broches musicais, bolsa transbordando cartazes enrolados e sorriso largo fácil.
+**Papel:** Organizadora incansável de fila de palco que distribui folheto colado a goma, segura empurra-empurra e sabe cada refrão cantado no cais alto.
+**Aparência:** Moça sardenta e enérgica em casaco vinho de veludo cotelê coberto de fitas de lata, megafone de madeira no quadril e cesto de vime transbordando cartazes.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Admiradora incansável de Seraphine em Piltover que organiza filas com ajuda do Segurança Zaunita; defende o sonho de união entre as duas cidades diante de críticos do Clã Ferros.
-**Voz:** Empolgada e acelerada, puxa assunto com qualquer pessoa parada na fila para contar a história da música favorita. Agita um panfleto.
-**Fonte:** lor/set6cde/06PZ014
-- "Você também veio cedo para pegar a grade da frente? Toma esse broche e guarda lugar enquanto eu compro água!"
+**Laços:** Abre ala pros concertos de Seraphine em Piltover contando com o ombro largo de Segurança Zaunita pra manter as duas bordas da cidade no mesmo lado da grade.
+**Voz:** Tagarela e animada, puxa ficha completa da vida do desconhecido antes que a fila ande um metro. Estende uma fita dobrada.
+**Fonte:** criação do jogo
+- "Veio madrugar pela grade da frente também? Prende essa fita no casaco e segura minha cesta que eu já volto com água."
 
 ## RUN-CRT-seguranca-zaunita — Segurança Zaunita
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Porteiro grandalhão das casas de show nos níveis baixos que confere entradas, barra brigões e protege artistas na saída.
-**Aparência:** Homem largo de jaqueta de couro pesada, braços cruzados sobre o peito e lanterna forte presa na fivela do cinto.
+**Papel:** Porteiro pesado das casas de música da parte baixa que olha convite sem piscar, segura briga no corredor e garante saída limpa pros artistas.
+**Aparência:** Homem careca de maxilar largo e orelha amassada, casacão azul-escuro esticado nos ombros, corrente grossa de cadeado enrolada na mão e toco de giz atrás da orelha.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Porteiro grandalhão dos clubes baixos de Zaun leal à Diva de Zaun e protetor dos concertos de Seraphine; barra capangas dos Barões da Química sem recorrer aos Guardiões de Piltover.
-**Voz:** Grave e calma, não precisa levantar a voz porque um passo à frente já resolve quase toda confusão na porta. Bate o dedo na lista.
-**Fonte:** lor/set6cde/06PZ019
-- "Sem ingresso e sem nome na lista, ninguém entra pelos fundos. Pode dar a volta pela rua principal."
+**Laços:** Fecha a porta dos salões de Zaun pra proteger A Diva de Zaun e os recitais de Seraphine, despachando cobrador encrenqueiro sem pedir socorro a ninguém de Piltover.
+**Voz:** Funda e econômica, quase nunca grita porque dar meio passo pro vão da porta já seca o barulho da fila. Bate a ponta da corrente no trinco.
+**Fonte:** criação do jogo
+- "Sem nome no caderno não passa nem a sombra da bota pelos fundos. Dá a volta pela ladeira e tenta no portão da frente."
 
 ## RUN-CRT-bolota-o-hextecnico — Bolota, o Hextécnico
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Esquilo esperto treinado em oficina que sobe por vigas e andaimes apertando parafusos e puxando cabos onde mão humana não alcança.
-**Aparência:** Roedor pequeno de colete azul sob medida, óculos minúsculos presos na cabeça e chave inglesa presa às costas.
+**Papel:** Esquilo espertalhão de oficina que dispara por vigas, amarra cabo solto e gira porca enferrujada onde dedo grosso não passa.
+**Aparência:** Roedor rechonchudo cor de ferrugem com ponta de orelha chanfrada, bolsinha de lona presa a coleira vermelha, porca de latão na bochecha e gancho de cobre nas costas.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Esquilo mecânico adestrado nas oficinas de Piltover que ajuda o Acusticista nos palcos de Seraphine; corre pelos andaimes longe da bagunça do Bando de Raxinins.
-**Voz:** Não fala; guincha curto quando encontra um fio solto e bate a chavinha no cano até o técnico olhar para cima. Ajusta os óculos.
-**Fonte:** lor/set6cde/06PZ020
-- "(Corre pelo cabo esticado até o alto do palco, aperta duas porcas soltas com rapidez e desce pulando no ombro do técnico.)"
+**Laços:** Corre pelos andaimes ajudando Acusticista a salvar os palcos de Seraphine em Piltover e vira as costas pro barulho sem freio de Bando de Raxinins.
+**Voz:** Não fala; dá um estalido fino quando acha parafuso bambo e bate o gancho no tubo de metal até alguém olhar pro alto. Coça a orelha chanfrada.
+**Fonte:** criação do jogo
+- "(Dispara pelo cabo grosso até o travessão de cima, aperta duas arruelas teimosas e despenca manso no ombro de quem segurou a escada.)"
 
 ## RUN-CRT-a-diva-de-zaun — A Diva de Zaun
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: A · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cantora veterana dos clubes subterrâneos cuja voz potente enche os salões abafados e dá conselhos sinceros a artistas novos.
-**Aparência:** Mulher vistosa de vestido brilhante com estola clara, microfone antigo de latão na mão e olhar seguro de quem domina a plateia.
+**Papel:** Cantora veterana dos clubes de porão cuja voz rasgada atravessa fumaça de óleo e enquadra cantor novato sem adoçar conselho.
+**Aparência:** Mulher firme de cabelo preto preso alto, xale de veludo bordado com lantejoulas de lata sobre blusa verde-escura e corneta de latão presa na lapela.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Cantora veterana dos salões subterrâneos de Zaun e mentora franca de Seraphine; conta com a proteção do Segurança Zaunita e conquista respeito até entre capangas de Renata Glasc.
-**Voz:** Quente e encorpada, transforma até bronca de bastidor em conselho que ninguém esquece. Ajeita a estola sobre o ombro.
-**Fonte:** lor/set6cde/06PZ036
-- "Se você cantar para agradar só a primeira fila, perde a sala inteira. Solta o ar do peito e canta para quem ficou no fundo."
+**Laços:** Ensina fôlego e palco pra Seraphine nos fundos de Zaun sob a guarda fechada de Segurança Zaunita; até a turba paga por Renata Glasc baixa o copo quando ela abre a nota.
+**Voz:** Cheia e irônica, vira reclamação de bastidor em lição que cola pro resto da vida. Acomoda o xale sobre os cotovelos.
+**Fonte:** criação do jogo
+- "Cantar só pra primeira fila enche o bolso uma noite e esvazia o salão na seguinte. Puxa ar fundo e empurra a nota lá pro balcão."
 
 ## RUN-CRT-baccai-esquecido — Baccai Esquecido
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Sobrevivente deformado de rituais antigos que permaneceu décadas sob as dunas até ser despertado por rumores de armas seladas.
-**Aparência:** Criatura alta e curvada de pele cinzenta rachada, trapos de linho pendendo dos braços e olhar vazio acostumado ao escuro.
+**Papel:** Remanescente deformado de um velho rito solar que deu errado, dormindo sob lajes de areia até ser acordado por barulho de escavação.
+**Aparência:** Figura alta e torta de focinho gasto, tiras de lona alcatroada endurecidas de sal no tronco, crosta de arenito caindo do ombro e olhos esbranquiçados no clarão.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
-**Laços:** Ascendido falho despertado sob as dunas de Shurima pelos ecos do retorno dos Darkin como Naafiri e Aatrox; guarda distância amarga do novo reinado de Azir e de Nasus.
-**Voz:** Rouca e lenta, custa a encontrar palavras atuais porque passou tempo demais ouvindo apenas o vento nas pedras. Raspa a mão na areia.
-**Fonte:** lor/set6cde/06SH005
-- "Quem abriu a laje lá em cima? Vocês fazem barulho demais para quem mora em cima de tantos túmulos."
+**Laços:** Arrastou-se de volta à superfície de Shurima sentindo o rastro de Naafiri e Aatrox, mas mantém ranço antigo da volta de Azir e do silêncio pesado de Nasus.
+**Voz:** Rascante e arrastada, procura palavra certa como quem desenferruja língua parada há muito tempo. Bate a palma seca na laje rachada.
+**Fonte:** criação do jogo
+- "Quem tirou a tampa do teto? Esse povo de hoje faz zoeira demais em cima de gente que só queria dormir no escuro."
 
 ## RUN-CRT-pastora-de-pedregursos — Pastora de Pedregursos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Criadora robusta que guia rebanhos de ursos de casca dura pelas encostas áridas vendendo leite espesso e escolta pesada.
-**Aparência:** Mulher forte de chapéu largo de pano, cajado grosso ferrado na ponta e roupas sujas de pó avermelhado.
+**Papel:** Criadora de braço pesado que guia ursos de carapaça dura pelas encostas secas vendendo leite grosso, gordura de casco e escolta bruta.
+**Aparência:** Mulher rija de pano listrado na cabeça cobrindo tranças grisalhas, calça de brim com caneleira de couro cru e chocalho de cobre numa vara comprida.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Criadora resistente das encostas secas de Shurima que negocia escolta com mercadores de Vekaura e troca conselhos com Taliyah; mantém seu rebanho longe das fendas de Rek'Sai.
-**Voz:** Firme e bem-humorada, chama cada bicho enorme por apelido carinhoso enquanto cobra respeito de quem passa de carroça. Assovia alto.
-**Fonte:** lor/set6cde/06SH051
-- "Não buzina nem estala chicote perto da minha criação! Eles são mansos, mas não gostam de susto na hora da água."
+**Laços:** Fecha frete com mercadores de Vekaura e ouve dicas de trilha de Taliyah em Shurima; desvia o rebanho inteiro antes de pisar perto das dunas fundas de Rek'Sai.
+**Voz:** Franca e bem-humorada, trata urso de meia tonelada com apelido miúdo enquanto bota ordem em carroceiro apressado. Chacoalha a vara de cobre.
+**Fonte:** criação do jogo
+- "Nada de estalar chicote perto do bebedouro! Bicho pesado é calmo até o primeiro susto, depois vira carroça desgovernada ladeira abaixo."
 
 ## RUN-CRT-sacerdotisa-da-luz-do-deserto — Sacerdotisa da Luz do Deserto
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Celebrante jovem dos oásis centrais que abençoa poços recém-abertos e oferece água fresca a caravanas exaustas na entrada da cidade.
-**Aparência:** Moça serena de vestes brancas e douradas leves, jarro de barro equilibrado no quadril e sorriso tranquilo sob o véu.
+**Papel:** Zeladora jovem de poço e oásis que abençoa água recém-furada e divide caneca fresca com caravana cansada na entrada da feira.
+**Aparência:** Mulher morena de cachos curtos sob turbante índigo, túnica cor de açafrão com flutuadores de cortiça no cinto e talha esmaltada presa às costas por rede de corda.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Celebrante jovem dos oásis centrais de Shurima que acolhe caravanas sob a bênção do Disco Solar de Azir; distribui água limpa enquanto teme ataques de bandos de Xerath e Renekton.
-**Voz:** Clara e acolhedora, recebe forasteiros sem perguntar de onde vêm antes de servir a primeira caneca. Inclina o jarro de barro.
-**Fonte:** lor/set6cde/06SH055
-- "Beba devagar antes de entrar no mercado. Sol forte engana a cabeça e faz qualquer um pagar o dobro na primeira barraca."
+**Laços:** Mantém os poços abertos para o trânsito de Azir em Shurima, mas fecha as comportas cedo quando chegam avisos de bando vindo de Xerath ou de Renekton.
+**Voz:** Simples e acolhedora, primeiro serve água fria e só depois pergunta de onde a caravana saiu. Inclina a boca da talha.
+**Fonte:** criação do jogo
+- "Toma em gole curto antes de pisar na barraca. Sol quente na nuca engana a conta e faz marinheiro pagar o dobro por corda velha."
 
 ## RUN-CRT-fireth-a-ceifadora-das-areias — Fireth, a Ceifadora das Areias
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedora endurecida que atravessou desertos e mares caçando relíquias perigosas antes que caiam nas mãos da Névoa ou de cultos.
-**Aparência:** Mulher magra de capa poeirenta escura, lâmina curva presa nas costas e olhar atento que mede cada sombra do porto.
+**Papel:** Rastreadora dura de costa e deserto que cruza mar ruim para sumir com carga amaldiçoada antes que caia em mão de pirata ou culto.
+**Aparência:** Mulher baixa e enxuta de cabelo preto curto descolorido nas pontas, poncho alcatroado sobre linho claro, foice curta de dente gasto sob o braço e bolsa de chumbadas.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Caçadora endurecida de origem shurimane que cruzou o mar até as Ilhas das Sombras seguindo relíquias ligadas aos Darkin e à Ruína; evita tanto a Névoa de Viego quanto os cultos de Xolaani.
-**Voz:** Seca e objetiva, nunca gasta duas frases quando uma resolve o aviso. Afrouxa a lâmina na bainha.
-**Fonte:** lor/set6cde/06SI003
-- "Esse pacote que você está carregando já matou dois intermediários antes de chegar aqui. Me entrega ou corre depressa."
+**Laços:** Chegou às Ilhas das Sombras vinda de longe seguindo embrulhos perigosos ligados ao trânsito de Noxus e evita esbarrar tanto nos homens de Viego quanto nas docas de Helia Arruinada (Ilhas das Sombras).
+**Voz:** Enxuta e seca, nunca estica conversa onde um aviso basta. Afrouxa a alça da foice no antebraço.
+**Fonte:** criação do jogo
+- "Esse embrulho na sua sacola já afundou dois barqueiros antes de bater aqui. Passa pro meu saco ou sai remando sem olhar."
 
 ## RUN-CRT-guardia-da-caixa — Guardiã da Caixa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Zeladora obsessiva que esconde um cofre selado nas ruínas úmidas e espanta qualquer curioso que tente ouvir o que bate lá dentro.
-**Aparência:** Mulher pálida de capuz pesado, corrente fina presa à caixa de ferro sob o braço e dedos rígidos de tanto segurá-la.
+**Papel:** Zeladora teimosa que esconde baú selado entre muros úmidos e toca pra longe quem encosta ouvido na madeira procurando barulho.
+**Aparência:** Senhora seca de tranças úmidas sob chapéu de chuva afivelado, casaco duro escurecido de maresia e cofre de cedro rebitado preso ao quadril por tiras de cobre.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
-**Laços:** Zeladora obsessiva escondida nas ruínas de Helia que guarda um artefato selado longe de Thresh e Viego; afugenta até Sentinelas da Luz por não confiar em ninguém.
-**Voz:** Baixa e tensa, responde quase sem piscar e recua para a sombra se alguém dá um passo perto demais. Aperta o cofre contra o peito.
-**Fonte:** lor/set6cde/06SI006
-- "Não encosta na tampa nem pergunta o que está arranhando por dentro. Enquanto ficar trancado, a praia continua inteira."
+**Laços:** Esconde o baú trancado longe da cobiça de Thresh e Viego nas Ilhas das Sombras; despacha até gente de Sentinelas da Luz por achar que ninguém segura o fecho direito.
+**Voz:** Baixa e arisca, responde sem piscar e recua dois passos para a parede úmida ao menor movimento. Aperta o fecho do cofre com as unhas.
+**Fonte:** criação do jogo
+- "Tira a orelha da madeira e não pergunta o que arranha lá dentro. Enquanto essa trava segurar, a praia continua de pé."
 
 ## RUN-CRT-prodigio-redimido — Prodígio Redimido
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Jovem espadachim que escapou da influência da Névoa e agora ajuda sobreviventes a cruzar recifes e muros quebrados em segurança.
-**Aparência:** Rapaz esguio de casaco escuro remendado com pano branco, espada leve limpa e expressão séria de quem tenta consertar erros antigos.
+**Papel:** Remador e espadachim moço que escapou do cerco da neblina ruim e hoje guia náufrago pelos paredões rachados até barco seguro.
+**Aparência:** Rapaz magro de franja castanha molhada e mão calejada de remo, blusa cinza de marujo remendada com lona crua, sabre curto e lanterna de latão no cinto.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Jovem espadachim liberto da influência da Névoa Negra em Helia graças ao esforço de Gwen, Lucian e Senna; hoje escolta náufragos longe das emboscadas de Hecarim.
-**Voz:** Calma e contida, prefere mostrar serviço abrindo caminho do que fazer promessas compridas. Aponta a saída do beco.
-**Fonte:** lor/set6cde/06SI038
-- "Eu conheço esse atalho porque já estive do lado errado dele. Fica perto da minha lanterna e não olha para trás."
+**Laços:** Saiu vivo do atoleiro das Ilhas das Sombras com ajuda de Gwen, Lucian e Senna; agora atravessa sobreviventes por vielas longe das cargas de Hecarim.
+**Voz:** Contida e direta, troca desculpa por serviço bem-feito e não larga a lanterna baixa no chão molhado. Aponta o desvio da parede.
+**Fonte:** criação do jogo
+- "Conheço essa curva porque já paguei pedágio nela do lado errado. Cola no facho da minha lanterna e não para pra contar vulto."
 
 ## RUN-CRT-vigilante-do-vale-enluarado — Vigilante do Vale Enluarado
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Rondante noturno dos vales enevoados que mantém fogueiras de sal acesas nas encruzilhadas para evitar que espectros se aproximem.
-**Aparência:** Homem magro de capa comprida úmida, lança com ponta prateada e saco de sal grosso pendurado no cinto.
+**Papel:** Rondante de encruzilhada que abastece fogueira de sal seco a madrugada inteira para segurar fantasma longe dos abrigos de viagem.
+**Aparência:** Homem magricela e barbado em casacão de lã remendado com cheiro de piche, croque de barco no ombro e balde amassado de sal grosso no antebraço.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Rondante noturno das bordas de Helia que mantém fogueiras de sal acesas com apoio silencioso dos Sentinelas da Luz; protege viajantes perdidos das patrulhas de Karthus e Thresh.
-**Voz:** Baixa e paciente, fala devagar como quem passa muitas horas sozinho ouvindo o vento bater nas árvores secas. Joga sal na brasa.
-**Fonte:** lor/set6cde/06SI041
-- "Enquanto a chama estalar azul, pode dormir tranquilo no abrigo. Se o fogo baixar, me acorda sem cerimônia."
+**Laços:** Sustenta fogueiras no contorno de Helia Arruinada (Ilhas das Sombras) com mantimento reposto por Sentinelas da Luz, vigiando rotas visadas por Karthus e Thresh nas Ilhas das Sombras.
+**Voz:** Lenta e serena, fala como quem passa noites inteiras contando estalo de lenha sem pressa de ver gente. Joga um punhado de sal na brasa.
+**Fonte:** criação do jogo
+- "Enquanto a chama estalar azulado, pode esticar o saco de dormir no seco. Se o fogo murchar pro amarelo, me cutuca logo."
 
 ## RUN-CRT-cavaleiro-imortal — Cavaleiro Imortal
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Soldado antigo preso a uma armadura amaldiçoada que volta a se levantar após cada queda e segue marchando sem descanso.
-**Aparência:** Guerreiro alto de placas cinzentas amassadas, capa esfarrapada e espada larga que arrasta deixando risco na pedra.
+**Papel:** Soldado gasto preso numa lata-velha amaldiçoada que junta os cacos depois de cada pancada e retoma a ronda pelo corredor alagado.
+**Aparência:** Guerreiro curvado dentro de peitoral de ferro comido de salitre acolchoado com sargaço, elmo em forma de balde rachado e lâmina pesada parecida com pá de âncora.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Guerreiro antigo preso a uma armadura amaldiçoada nas Ilhas das Sombras, semelhante em destino a O Imortal e aos cavaleiros de Camavor de Hecarim; marcha sem fim sob a Névoa Negra.
-**Voz:** Oca e cansada, fala como quem já perdeu a conta de quantas batalhas atravessou sem conseguir descansar. Ergue a lâmina pesada.
-**Fonte:** lor/set6cde/06SI042
-- "Pode derrubar minha guarda quantas vezes quiser. Quando a névoa passar de novo, eu ainda vou estar neste corredor."
+**Laços:** Divide sina amarga parecida com a de O Imortal nas Ilhas das Sombras e acompanha sem escolher as marchas alucinadas de Hecarim debaixo do nevoeiro grosso.
+**Voz:** Oca e cansada, soa como eco de panela vazia depois de batalha que ninguém lembra por que começou. Apoia o cabo no joelho enferrujado.
+**Fonte:** criação do jogo
+- "Derruba minha guarda se isso te deixa dormir mais leve. Quando a maré subir outra vez, volto a bater bota nesta mesma laje."
 
 ## RUN-CRT-vigilante-determinado — Vigilante Determinado
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Patrulheiro obstinado que recusa abandonar o posto no farol quebrado e anota cada barco perdido que cruza o canal.
-**Aparência:** Homem curtido pelo vento frio, casaco grosso molhado de espuma e luneta rachada segura com firmeza na mão esquerda.
+**Papel:** Faroleiro teimoso que não larga a torre rachada nem por temporal e anota no caderno cada casco perdido que entra no canal.
+**Aparência:** Homem baixote e grisalho em avental amarelo encerado sobre flanela, óculos sem uma lente e caderno manchado de carvão preso junto à buzina de pedra.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Patrulheiro obstinado do farol quebrado de Helia que coopera com a Vigilante das Ilhas e os Sentinelas de Lucian; anota barcos tragados pela Névoa Negra de Viego.
-**Voz:** Firme e prática, responde curto mesmo sob garoa gelada e não aceita oferta de carona para fora da ilha. Ajusta a chama do farol.
-**Fonte:** lor/set6cde/06SI046
-- "Se eu apagar essa luz, três barcos mercantes batem na pedra antes da meia-noite. Alguém precisa ficar aqui em cima."
+**Laços:** Troca sinais de fumaça com Vigilante das Ilhas e gente de Lucian nas Ilhas das Sombras, anotando embarcações engolidas pela maré suja de Viego.
+**Voz:** Seca e turrona, recusa carona de resgate com um gesto de mão e volta a aparar o pavio antes do anoitecer. Limpa a lente inteira na manga.
+**Fonte:** criação do jogo
+- "Se esse pavio apaga hoje, três mercantes batem na laje antes do galo cantar. Sempre sobra um teimoso que precisa ficar de pé."
 
 ## RUN-CRT-produtor-perfido — Produtor Pérfido
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Empresário esperto das casas de luta portuárias que arma apostas, altera cartazes e sempre lucra não importa quem caia na lona.
-**Aparência:** Homem alinhado de paletó caro um pouco sujo de sal, charuto apagado entre os dedos e caderneta grossa de dívidas.
+**Papel:** Agiota e organizador de ringue de cais que risca aposta, muda hora de pesagem e sempre sai com o bolso cheio de prata.
+**Aparência:** Homem gorducho de sorriso largo e cabelo untado a óleo, colete xadrez lustroso nos ombros, palito torto no canto da boca e prancheta de latão cheia de vales.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Empresário malandro das lutas portuárias de Águas de Sentina que lucra sobre combates no ringue de Jack, o Vencedor, e manipula apostas de Pablo Cinco-Socos longe dos fiscais de Miss Fortune.
-**Voz:** Mansa e escorregadia, elogia o lutador na frente da plateia enquanto reduz a parte dele nos bastidores. Lambe o dedo para virar a página.
-**Fonte:** lor/set7/07BW001
-- "A casa lotou por sua causa, campeão! Só tive que descontar a taxa do ringue, da lanterna e das cadeiras quebradas."
+**Laços:** Tira lasca de cada briga fechada com Jack, o Vencedor, em Águas de Sentina e maquia bolsa de luta de Pablo Cinco-Socos bem longe dos fiscais de Miss Fortune.
+**Voz:** Lisa e melosa, afaga o ombro do lutador na frente do povo enquanto corta metade do prêmio atrás da cortina. Passa saliva no polegar pra virar o vale.
+**Fonte:** criação do jogo
+- "Casa cheia só por tua causa, menino! Só abati a taxa da corda, do azeite do lampião e das três banquetas rachadas."
 
 ## RUN-CRT-trombadinha — Trombadinha
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Punguista ligeiro das feiras do cais que esbarra em marinheiros distraídos e desaparece entre caixotes levando relógios e moedas.
-**Aparência:** Adolescente magro de jaqueta larga cheia de bolsos internos, gorro gasto e sorriso rápido que some na multidão.
+**Papel:** Batedor de carteira de feira que tropeça de propósito em marujo distraído e some atrás de pilha de barris levando moeda e relógio.
+**Aparência:** Garoto magro de dente lascado e cachos queimados de sol, calça de estopa dobrada e amarrada a barbante e avental virado pras costas pra abafar tinido.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Punguista ligeiro das feiras de Águas de Sentina que atua perto do Rato do Cais e dos barcos de aposta de Jack; some nos becos antes que a Xerife Lariette Rose feche a saída.
-**Voz:** Apressada e cheia de desculpas ensaiadas, pede perdão pelo esbarrão enquanto já está correndo pela travessa. Acena por cima do ombro.
-**Fonte:** lor/set7/07BW003
-- "Opa, foi mal pelo tropeço, capitão! Esse piso molhado é um perigo mesmo — boa sorte no resto da rua!"
+**Laços:** Gira nos arredores de Rato do Cais e dos conveses de aposta de Jack em Águas de Sentina, pulando muro antes que Xerife Lariette Rose feche o beco.
+**Voz:** Rápida e cheia de desculpa pronta, pede perdão sorrindo enquanto já mede distância até a próxima esquina. Acena sem parar de correr.
+**Fonte:** criação do jogo
+- "Foi mal aí pelo encontrão, chefia! Esse limo da tábua derruba até cachorro de quatro patas — olho vivo na ladeira!"
 
 ## RUN-CRT-a-corte-do-rei — A Corte do Rei
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Roda de jogadores, cobradores e bajuladores que cerca mesas de aposta no cais esperando alguém assinar uma dívida impagável.
-**Aparência:** Grupo variado de sujeitos em coletes vistosos gastos, anéis baratos nos dedos e copos sempre cheios perto do baralho.
+**Papel:** Turma de parceiros e cobradores que fecha roda em mesa de baralho do cais esperando um marujo perder a paciência e assinar dívida.
+**Aparência:** Quarteto mal encarado em casacos de porto trocados e sujos, dados de latão tilintando em copos de folha e lenços amassados pendendo da manga.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Círculo de apostadores e bajuladores que orbita Tahm Kench e os negócios de Jack nas tavernas de Águas de Sentina; empurra marujos ingênuos para dívidas impossíveis de quitar.
-**Voz:** Risonha e bajuladora em coro, incentivam a próxima aposta e fecham a saída quando o devedor tenta levantar. Embaralham as cartas.
-**Fonte:** lor/set7/07BW004
-- "Vai parar justo agora que a sorte virou? O patrão cobre a entrada se você deixar o seu barco como garantia."
+**Laços:** Ronda as mesas de Tahm Kench e os fundos do barco de apostas de Jack em Águas de Sentina empurrando novato pra promessa impagável.
+**Voz:** Alvoroçada e bajuladora em coro, aplaudem aposta perdida e fecham o banco quando o freguês ensaia levantar. Batem o copo de lata na tábua.
+**Fonte:** criação do jogo
+- "Vai correr justo agora que o dado virou a seu favor? O patrão banca a próxima se você deixar o bote como penhor."
 
 ## RUN-CRT-anjinho — Anjinho
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Marinheiro grandalhão de cara fechada e apelido irônico que trabalha como guarda-costas em barcos de jogo e raramente sorri.
-**Aparência:** Homem enorme de braços tatuados com âncoras, camisa sem mangas apertada e nó dos dedos marcado de brigas antigas.
+**Papel:** Marujo gigante de apelido ironizado pela doca inteira que fecha entrada de salão de jogo e quase não gasta palavra.
+**Aparência:** Homem altão e careca de olhos sonolentos e orelha partida, camisa xadrez vermelha de mangas arrancadas e corda grossa no cinto segurando caneca de café ralo.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Guarda-costas grandalhão fiel a Jack no convés d'O Vencedor em Águas de Sentina; mantém a ordem nos ringues ao lado de Pablo Cinco-Socos e Nukkle sob os olhos desconfiados de Miss Fortune.
-**Voz:** Grossa e econômica, prefere cruzar os braços na porta e deixar o visitante repensar a ideia sozinho. Estala o pescoço devagar.
-**Fonte:** lor/set7/07BW013
-- "O patrão não quer barulho na sala de cima. Acaba sua bebida e sai andando antes que eu precise levantar."
+**Laços:** Guarda a escada do barco de apostas de Jack em Águas de Sentina ao lado de Pablo Cinco-Socos e Nukkle, de orelha em pé pra qualquer ronda de Miss Fortune.
+**Voz:** Grave e devagar, resolve tumulto soltando o copo em cima do balcão sem piscar. Estala os nós da mão esquerda.
+**Fonte:** criação do jogo
+- "Lá em cima ninguém pediu gritaria. Termina esse gole de café ruim e desce a prancha enquanto as pernas respondem."
 
 ## RUN-CRT-pablo-cinco-socos — Pablo Cinco-Socos
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Boxeador de ringue portuário famoso por terminar lutas depressa e cobrar caro por aulas particulares no beco atrás da taverna.
-**Aparência:** Homem compacto de nariz torto, faixas gastas enroladas nos punhos e sorriso convencido sob o chapéu inclinado.
+**Papel:** Lutador de tablado de cais famoso por encurtar combate em poucos gestos e vender lição cara no beco de trás da taverna.
+**Aparência:** Homem esguio e fibroso de sorriso falhado e têmporas raspadas, cabo alcatroado enrolado firme nos punhos, regata listrada e toalha pendurada no pescoço.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Pugilista famoso da tripulação de Jack no ringue flutuante de Águas de Sentina; divide treinos e brigas de cais com Anjinho, Nukkle e Babs Delirante e sonha em desafiar Sett.
-**Voz:** Falastrona e bem-humorada, conta os golpes em voz alta mesmo fora do tablado. Dá dois socos curtos no ar.
-**Fonte:** lor/set7/07BW014
-- "Um para medir, dois para abrir a guarda e o resto é só para a plateia valer o ingresso. Quer testar?"
+**Laços:** Faz o show de pancada pro navio de Jack em Águas de Sentina junto de Anjinho, Nukkle e Babs Delirante, falando em medir forças um dia com Sett.
+**Voz:** Falastrona e risonha, vai numerando cada golpe no ar até na fila da padaria. Solta dois estalos de ombro.
+**Fonte:** criação do jogo
+- "Um pra medir altura, dois pra abrir a guarda e o resto é só pra plateia não reclamar da moeda. Quer pagar pra contar?"
 
 ## RUN-CRT-babs-delirante — Babs Delirante
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Frequentadora barulhenta dos cais de luta que aposta em cada rodada, torce gritando e conhece todos os golpes sujos do porto.
-**Aparência:** Mulher enxuta de cabelo arrepiado, jaqueta cheia de manchas de rum e punhado de bilhetes amassados na mão esquerda.
+**Papel:** Apostadora barulhenta das docas de luta que não perde noite de ringue, grita dica torta e decora toda malandragem do tablado.
+**Aparência:** Mulher miúda de tranças arrepiadas presas com anzol velho, macacão de brim manchado de graxa, lápis atrás do lenço e apito de lata no pescoço.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Torcedora barulhenta e apostadora constante dos ringues de Jack em Águas de Sentina; incentiva Pablo Cinco-Socos e Nukkle enquanto troca farpas com marujos de Gangplank.
-**Voz:** Alta e agitada, ri alto quando o favorito cai e já corre para cobrar o pagamento do cambista. Balança os bilhetes no ar.
-**Fonte:** lor/set7/07BW018
-- "Eu falei que o magrelo aguentava o terceiro assalto! Passa minhas pratas antes que eu pule esse balcão!"
+**Laços:** Vive berrando na beira do tablado de Jack em Águas de Sentina pelos socos de Pablo Cinco-Socos e Nukkle, provocando marujo fiel a Gangplank sempre que pode.
+**Voz:** Estridente e ligeira, gargalha alto quando favorito vai ao chão e já estica a mão pro cambista antes da contagem terminar. Sacode o apito no ar.
+**Fonte:** criação do jogo
+- "Avisei antes do gongo que o magrelo virava o jogo! Passa minhas pratas antes que eu suba nesse balcão de caloteiro."
 
 ## RUN-CRT-corsaria-ousada — Corsária Ousada
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Imediata destemida de navios rápidos que salta primeiro nas abordagens e negocia a divisão do saque na ponta do sabre.
-**Aparência:** Mulher ágil de botas altas enlameadas, casaco aberto com cinto de duas pistolas e cicatriz fina no queixo.
+**Papel:** Imediata de escuna ligeira que salta primeiro na prancha de abordagem e já reparte carga na ponta do machado antes do fim do tiro.
+**Aparência:** Mulher de ombros largos e cachos salgados sob tricórnio de lona desbotado, casacão verde fechado por corda de vela, machadinha cega e luneta de latão no cinto.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Imediata destemida das escunas rápidas de Águas de Sentina ligada à frota de Miss Fortune; salta primeiro nas abordagens contra piratas de Gangplank e contrabandistas.
-**Voz:** Firme e irônica, ri de capitão indeciso e decide a manobra antes que o vento mude. Bate a mão no cabo do sabre.
-**Fonte:** lor/set7/07BW021
-- "Se ficar esperando permissão do porto, a maré seca e o lucro vai embora. Solta a amarra que a gente sai agora!"
+**Laços:** Toca abordagem pelas escunas rápidas de Águas de Sentina ao lado de Miss Fortune, fechando passagem de contrabandista e de barcaça armada por Gangplank.
+**Voz:** Direta e debochada, perde paciência com capitão que mede vento duas vezes e já manda soltar cabo. Bate a luneta na palma da mão.
+**Fonte:** criação do jogo
+- "Ficou esperando carimbo da alfândega, a maré secou e o peixe escapou. Solta a amarra de popa que a gente acerta na volta!"
 
 ## RUN-CRT-inferna — Inferna
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
