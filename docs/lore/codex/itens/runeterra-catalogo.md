@@ -1849,7 +1849,7 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 `mar: West Blue · sistema: ferro_negro · rank: E · tipo: Recuperação, Consumível, Rota, Caça · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
 **Origem:** Fervida em panelão simples nos alambiques e barracas de erva de todo o cais do Porto de Prata.
 **Aparência:** Frasco baixo de vidro torto com líquido cor de tijolo, rolha tapada de cera barata e cheiro forte de raiz amarga.
-**História:** É a primeira moeda que qualquer marinheiro juizoso gasta antes de soltar a amarra. Não remenda osso partido na hora, mas já salvou muito marujo de apagar de cara na tábua.
+**História:** É a primeira moeda que qualquer marinheiro ajuizado gasta antes de soltar a amarra. Não remenda osso partido na hora, mas já salvou muito marujo de apagar de cara na tábua.
 **Quem usa:** Recrutas, mascates viajantes e escoltas em qualquer mar.
 **Uso:** Virada num gole só, alivia a ardência e fecha arranhões leves aos poucos enquanto o portador tenta continuar de pé.
 **Custo e limite:** Acaba na primeira virada, demora a fazer o serviço inteiro e deixa gosto de chá frio com ferrugem na língua.
@@ -1879,7 +1879,7 @@ Todos os itens clássicos de League of Legends, equipamentos colecionáveis de L
 `mar: West Blue · sistema: ferro_negro · rank: D · tipo: Ataque, Perfuração · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_ITENS`
 **Origem:** Vendido barato nas mesas de armeiros apressados do Porto de Prata para batedores e gente de beco.
 **Aparência:** Faca curta e larga de ferro escuro com o fio de baixo cortado em dentes fundos, guarda mínima e bainha simples de prender na bota.
-**História:** Ninguém compra essa peça para cruzar aço em duelo limpo com platéia. Ela existe para entrar uma vez só entre duas placas folgadas e encerrar conversa antes que o outro perceba o movimento.
+**História:** Ninguém compra essa peça para cruzar aço em duelo limpo com plateia. Ela existe para entrar uma vez só entre duas placas folgadas e encerrar conversa antes que o outro perceba o movimento.
 **Quem usa:** Vigias noturnos, piratas de viela e mercenários que gostam de bater primeiro.
 **Uso:** Reforça golpe curto e passa fácil por proteção leve, servindo de base comum para lâminas maiores de emboscada.
 **Custo e limite:** Não aguenta pancada lateral de arma maior e os dentes travam em lã grossa bem na hora de puxar de volta.
