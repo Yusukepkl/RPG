@@ -130,6 +130,139 @@
     "RUN-BST-reptilio-farpado": {
       "nome": "Lagarto-de-Anzol",
       "trocar": []
+    },
+    "RUN-BST-prototipo-de-porobot": {
+      "nome": "Bolinha-de-Corda",
+      "trocar": [
+        "Porobot"
+      ]
+    },
+    "RUN-BST-dragao-quimtec": {
+      "nome": "Dragão-do-Destilado",
+      "trocar": []
+    },
+    "RUN-BST-hordamante-cornifero": {
+      "nome": "Dragão-de-Tumba-Seca",
+      "trocar": [
+        "Hordamante"
+      ]
+    },
+    "RUN-BST-erastin-o-desonrado": {
+      "nome": "Casmurro, o Asa-Rota",
+      "trocar": [
+        "Erastin"
+      ]
+    },
+    "RUN-BST-poro-ultrafofuxo": {
+      "nome": "Tonel-de-Lã",
+      "trocar": [
+        "Ultrafofuxo"
+      ]
+    },
+    "RUN-BST-barao-nashor": {
+      "nome": "Zambujal, a Torre-da-Fossa",
+      "trocar": [
+        "Na'Shor"
+      ]
+    },
+    "RUN-BST-arauto-do-vale": {
+      "nome": "Aríete-de-Carapaça",
+      "trocar": []
+    },
+    "RUN-BST-vastilarvas": {
+      "nome": "Brocas-de-Cais",
+      "trocar": [
+        "Vastilarvas"
+      ]
+    },
+    "RUN-BST-atakhan": {
+      "nome": "Carcavelos, o Feitor-da-Chacina",
+      "trocar": [
+        "Atakhan"
+      ]
+    },
+    "RUN-BST-dragao-infernal": {
+      "nome": "Dragão-de-Carvão-Vivo",
+      "trocar": []
+    },
+    "RUN-BST-dragao-hextec": {
+      "nome": "Dragão-de-Dínamo",
+      "trocar": []
+    },
+    "RUN-BST-rubrivira-buff-vermelho": {
+      "nome": "Tronco-de-Brasa",
+      "trocar": [
+        "Rubrivira"
+      ]
+    },
+    "RUN-BST-azupora-buff-azul": {
+      "nome": "Bate-Pedra-de-Nascente",
+      "trocar": [
+        "Azuporã"
+      ]
+    },
+    "RUN-BST-aronguejo": {
+      "nome": "Siri-de-Bonança",
+      "trocar": [
+        "Aronguejo"
+      ]
+    },
+    "RUN-BST-grompe": {
+      "nome": "Cururu-de-Bolha",
+      "trocar": [
+        "Grompe"
+      ]
+    },
+    "RUN-BST-lobos-trevosos": {
+      "nome": "Alcateia-de-Duas-Guelas",
+      "trocar": []
+    },
+    "RUN-BST-acuaminas": {
+      "nome": "Emas-de-Serrilha",
+      "trocar": [
+        "Acuâminas"
+      ]
+    },
+    "RUN-BST-krugues": {
+      "nome": "Cascudos-de-Cascalho",
+      "trocar": [
+        "Krugues"
+      ]
+    },
+    "RUN-BST-jaull-peixe-tubarao-de-sentina": {
+      "nome": "Tubarão-de-Bile-Verde",
+      "trocar": [
+        "Jaull-Peixe",
+        "Jaull"
+      ]
+    },
+    "RUN-BST-serpente-navalha": {
+      "nome": "Enguia-de-Serra-Fina",
+      "trocar": []
+    },
+    "RUN-BST-basilisco-de-noxus": {
+      "nome": "Trotador-de-Cascalho",
+      "trocar": []
+    },
+    "RUN-BST-baleia-da-morte-de-freljord": {
+      "nome": "Racha-Banquisa",
+      "trocar": []
+    },
+    "RUN-BST-xersai-subterraneo": {
+      "nome": "Serrão-de-Túnel",
+      "trocar": [
+        "Xer'Sai"
+      ]
+    },
+    "RUN-BST-voidling-cria-do-vazio": {
+      "nome": "Traça-de-Fenda",
+      "trocar": [
+        "Voidling"
+      ]
+    },
+    "RUN-BST-baleia-bufalo-de-ixtal": {
+      "nome": "Manatim-de-Chifre",
+      "trocar": []
     }
   }
 }
