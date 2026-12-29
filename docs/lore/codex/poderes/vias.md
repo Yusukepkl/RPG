@@ -676,45 +676,45 @@
 
 ## RUN-VIA-alquimia-quimtec-de-zaun — Alquimia Quimtec de Zaun
 `sistema: alquimia · cultura: Runeterra (League of Legends) · subcultura: Zaun · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Frascos de vapor verde, próteses de pressão e misturas de rua que empurram o corpo além do limite.
-**Limite:** Gera tosse crônica, vício químico e risco real de vazamento dentro do porão.
+**Resumo:** Garrafas de vapor esverdeado, próteses de válvula e caldos de beco que esticam músculo e reflexo além da conta.
+**Limite:** Cobra tosse teimosa, apego ao frasco e risco de estourar o tonel no meio do alojamento.
 **Sistema base:** alquimia
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-sentinelas-da-luz-e-cacadores-de-feras — Patrulha-da-Lanterna-Branca e Caçadores de Feras
 `sistema: arsenal_vigilante · cultura: Runeterra (League of Legends) · subcultura: Demacia · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Armas de pedra clara, bestas curtas e táticas noturnas contra mortos-vivos e monstros.
-**Limite:** Pouco eficaz em batalha naval aberta com canhões pesados; munição fina é rara.
+**Resumo:** Armas de pedra clara, bestas de ombro curto e vigília noturna feita para caçar assombração e bicho de recife.
+**Limite:** Pouco fôlego em briga aberta de canhão pesado; munição fina custa caro e some fácil.
 **Sistema base:** arsenal_vigilante
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-tiro-de-precisao-e-pistoleiros-de-sentina — Tiro de Precisão e Pistoleiros de Sentina
 `sistema: arsenal_vigilante · cultura: Runeterra (League of Legends) · subcultura: Piltover · raridade: comum · coleção: RUNETERRA_VIAS`
-**Resumo:** Pistolas duplas, rifles longos, cartas marcadas e leitura calma de distância e vento.
-**Limite:** Pólvora molhada mata metade do arsenal; luta de perto exige jogo rápido de pernas.
+**Resumo:** Pistola dupla, espingarda comprida, baralho riscado e leitura calma de vento, balanço de casco e distância.
+**Limite:** Pólvora encharcada estraga metade do serviço; briga de perto exige pé ligeiro e saída boa.
 **Sistema base:** arsenal_vigilante
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-linhagem-vastaya — Linhagem Vastaya
 `sistema: fator_mutante · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Sentidos aguçados, saltos leves, charme natural e ligação sensível com a magia do entorno.
-**Limite:** Sofre forte em ilhas secas, cidades cheias de fumaça ou ambientes corrompidos.
+**Resumo:** Ouvido fino, salto miúdo, conversa mansa e laço estreito com o clima e a seiva da ilha ao redor.
+**Limite:** Definha em atol seco, doca tomada por fumaça de carvão ou costa estragada por praga.
 **Sistema base:** fator_mutante
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-mutacao-quimtec-e-simbiose-do-vazio — Mutação Quimtec e Simbiose do Vazio
 `sistema: fator_mutante · cultura: Runeterra (League of Legends) · subcultura: Zaun · raridade: rara · coleção: RUNETERRA_VIAS`
-**Resumo:** Corpo alterado por tanques químicos ou casca viva do Vazio capaz de regenerar e se adaptar.
-**Limite:** Desperta medo imediato em qualquer porto civil e cobra fome constante do corpo.
+**Resumo:** Corpo remendado por tina química ou couraça viva de fenda capaz de fechar rasgo e mudar de casca.
+**Limite:** Acende pavor na hora em qualquer porto civil e cobra fome de baleia de quem carrega o enxerto.
 **Sistema base:** fator_mutante
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-votos-de-caca-e-recompensa — Votos de Caça e Recompensa
 `sistema: nen · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Contratos claros, marcas pessoais e disciplina de caçador que cresce quando há um alvo nomeado.
-**Limite:** Sem alvo firme ou quebrando a própria regra, o voto pesa de volta contra quem jurou.
+**Resumo:** Cartaz pregado, marca pessoal e disciplina de caçador que engrossa quando há um único alvo com nome e preço.
+**Limite:** Sem alvo certo ou quebrando o próprio juramento, o peso do voto vira contra quem prometeu.
 **Sistema base:** nen
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## COR-VIA-luta-dos-pes-negros — Dança de Sola Quente
 `original: sim · sistema: haki · cultura: Corsários (One Piece) · raridade: comum · coleção: CORSARIOS_VIAS`
