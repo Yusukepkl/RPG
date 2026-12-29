@@ -1,0 +1,266 @@
+[
+  {
+    "id": "ESTAGIOS-chakra",
+    "nome": "Aprendiz de Selo a Sombra de Aldeia",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/aprendiz-de-selo-a-sombra-de-aldeia.webp"
+  },
+  {
+    "id": "ESTAGIOS-mana",
+    "nome": "Página em Branco a Livro de Capa Rara",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/pagina-em-branco-a-livro-de-capa-rara.webp"
+  },
+  {
+    "id": "ESTAGIOS-nen",
+    "nome": "Nós Abertos a Mestre de Aura",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/nos-abertos-a-mestre-de-aura.webp"
+  },
+  {
+    "id": "ESTAGIOS-ki",
+    "nome": "Braço Forte a Além do Muro",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/braco-forte-a-alem-do-muro.webp"
+  },
+  {
+    "id": "ESTAGIOS-alquimia",
+    "nome": "Giz na Mão a Conta sem Erro",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/giz-na-mao-a-conta-sem-erro.webp"
+  },
+  {
+    "id": "ESTAGIOS-arsenal_vigilante",
+    "nome": "Curioso de Beco a Medo de Capa",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/curioso-de-beco-a-medo-de-capa.webp"
+  },
+  {
+    "id": "COR-EST-rota-do-imperador",
+    "nome": "Caminho da Bandeira Temida",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/caminho-da-bandeira-temida.webp"
+  },
+  {
+    "id": "SEL-EST-sabio-da-mare",
+    "nome": "Caminho do Equilíbrio Natural",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/caminho-do-equilibrio-natural.webp"
+  },
+  {
+    "id": "CON-EST-caminho-do-voto",
+    "nome": "Caminho do Voto Vinculante",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/caminho-do-voto-vinculante.webp"
+  },
+  {
+    "id": "GRI-EST-trevo-de-cinco-folhas",
+    "nome": "Caminho da Folha Escura",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/caminho-da-folha-escura.webp"
+  },
+  {
+    "id": "DOJ-EST-lamina-desperta",
+    "nome": "Despertar da Lâmina Interior",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/despertar-da-lamina-interior.webp"
+  },
+  {
+    "id": "CAC-EST-voto-extremo-nen",
+    "nome": "Disciplina do Voto de Nen",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/disciplina-do-voto-de-nen.webp"
+  },
+  {
+    "id": "SER-EST-marca-do-pilar",
+    "nome": "Despertar da Marca do Fôlego",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/despertar-da-marca-do-folego.webp"
+  },
+  {
+    "id": "TKI-EST-despertar-da-aura",
+    "nome": "Caminho da Aura Elevada",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/caminho-da-aura-elevada.webp"
+  },
+  {
+    "id": "FER-EST-cacador-de-apostolos",
+    "nome": "Trilha do Caçador de Sombras",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/trilha-do-cacador-de-sombras.webp"
+  },
+  {
+    "id": "OFI-EST-mestre-da-troca",
+    "nome": "Domínio da Troca Equivalente",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/dominio-da-troca-equivalente.webp"
+  },
+  {
+    "id": "ATO-EST-despertar-omega",
+    "nome": "Escala Ômega e Limite Corporal",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/escala-omega-e-limite-corporal.webp"
+  },
+  {
+    "id": "DET-EST-pacto-de-ocultista",
+    "nome": "Trilha do Pacto de Ocultista",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/trilha-do-pacto-de-ocultista.webp"
+  },
+  {
+    "id": "PACTO-CHK",
+    "nome": "Selo da Serpente",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/selo-da-serpente.webp"
+  },
+  {
+    "id": "PACTO-MAN",
+    "nome": "Demônio do Grimório",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/demonio-do-grimorio.webp"
+  },
+  {
+    "id": "PACTO-NEN",
+    "nome": "Voto de Vida",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/voto-de-vida.webp"
+  },
+  {
+    "id": "PACTO-KIX",
+    "nome": "Marca do Feiticeiro",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/marca-do-feiticeiro.webp"
+  },
+  {
+    "id": "PACTO-ALQ",
+    "nome": "Portão da Verdade",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/portao-da-verdade.webp"
+  },
+  {
+    "id": "PACTO-VIG",
+    "nome": "Dívida de Beco",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/divida-de-beco.webp"
+  },
+  {
+    "id": "SKL-002",
+    "nome": "Respiração de Ardósia",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/respiracao-de-ardosia.webp"
+  },
+  {
+    "id": "ESTAGIOS-haki",
+    "nome": "Vontade Adormecida a Vontade de Lenda",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/vontade-adormecida-a-vontade-de-lenda.webp"
+  },
+  {
+    "id": "ESTAGIOS-energia_amaldicoada",
+    "nome": "Quarto Grau a Grau Especial",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/quarto-grau-a-grau-especial.webp"
+  },
+  {
+    "id": "ESTAGIOS-reiatsu",
+    "nome": "Lâmina Calada a Liberação Final",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/lamina-calada-a-liberacao-final.webp"
+  },
+  {
+    "id": "ESTAGIOS-respiracao",
+    "nome": "Fôlego Curto a Fôlego de Pilar",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/folego-curto-a-folego-de-pilar.webp"
+  },
+  {
+    "id": "ESTAGIOS-ferro_negro",
+    "nome": "Braço Contratado a Último da Companhia",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/braco-contratado-a-ultimo-da-companhia.webp"
+  },
+  {
+    "id": "ESTAGIOS-fator_mutante",
+    "nome": "Dom Escondido a Dom de Lenda",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/dom-escondido-a-dom-de-lenda.webp"
+  },
+  {
+    "id": "COR-EST-espada-negra",
+    "nome": "Caminho da Lâmina Escurecida",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/caminho-da-lamina-escurecida.webp"
+  },
+  {
+    "id": "SEL-EST-mestre-dos-selos",
+    "nome": "Caminho do Escriba de Contenção",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/caminho-do-escriba-de-contencao.webp"
+  }
+]

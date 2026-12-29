@@ -181,7 +181,7 @@ for (const a of dbAll.antagonists || []) {
 }
 
 // ---------------------------------------------------------------- ilhas
-const islands = g('ALL_ISLANDS');
+const islands = g('ALL_ISLANDS.filter(i => !i.ref)'); // as de ATLAS_NOVAS já nascem do códex
 const islandByName = new Map();
 for (const i of islands) {
   const rel = `ilhas/${marSlug(i.sea)}.md`;
