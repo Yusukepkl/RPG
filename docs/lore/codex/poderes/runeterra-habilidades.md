@@ -7,129 +7,129 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-aatrox-postura-do-arauto-da-morte — Postura do Arauto da Morte (Aatrox P)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 1 · rank: S · campeão: Aatrox · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** De tempos em tempos a lâmina larga de Aatrox ganha brilho de brasa e alcance alongado; a estocada rasga até peito blindado e puxa sangue fresco do rival para fechar os talhos da própria carcaça.
-**Custo e limite:** Só amadurece depois de um intervalo fora do estalo anterior, e acertar gente comum ou tábuas rende pouquíssimo vigor; se a estocada for desviada ou aparada de longe, o peso da espada ainda deixa o ombro dele aberto.
+**Efeito narrativo:** De vez em quando o facão imenso de Aatrox ganha fio aceso em brasa e alcance esticado; o golpe fura até chapa pesada e puxa fôlego quente do inimigo para remendar os cortes do próprio corpo.
+**Custo e limite:** Só volta a amadurecer depois de um respiro longe do estalo anterior, e bater em gente miúda ou caixote rende migalha; se a estocada escorregar no ar ou for aparada longe, o peso do ferro abre o ombro dele inteiro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Aatrox#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aatrox-a-espada-darkin — A Espada Darkin (Aatrox Q)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: SS · campeão: Aatrox · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aatrox encadeia três batidas pesadas em cadência: primeiro desce a espada em faixa estreita e comprida, depois varre em arco aberto de lado e fecha girando sobre o próprio eixo num círculo curto à frente. Quem pega na ponta ou na borda certa salta do chão com o baque.
-**Custo e limite:** Cada batida prende os pés no assoalho durante o arco inteiro e anuncia o desenho no ar antes de cair; inimigo esperto que cola no peito dele nas primeiras batidas ou foge para fora do último giro escapa da força cheia.
+**Efeito narrativo:** Aatrox embala três descidas pesadas em cadência: primeiro rasga em tira estreita e funda, depois varre largo de travessia e fecha num giro curto sobre o próprio calcanhar bem à frente. Quem entra na ponta certa da lâmina perde o chão com o estrondo.
+**Custo e limite:** Cada batida prega a bota no tabuado durante todo o giro e canta a linha antes de descer; adversário ligeiro que cola no peito dele nas duas primeiras descidas ou pula fora do último círculo escapa da força inteira.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Aatrox#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aatrox-correntes-infernais — Correntes Infernais (Aatrox W)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 2 · rank: SS · campeão: Aatrox · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ele lança uma corrente escura de ferrugem e brasa que se crava no primeiro inimigo no caminho e desenha uma jaula no chão. Se a vítima não cruzar a borda rápido, os elos fecham e a arrastam de volta pro meio da área.
-**Custo e limite:** Um único escudo de carne, barril ou tropeço na frente bloqueia o disparo no ato; contra rival veloz que dispara para o lado assim que sente o ferro, a amarra arrebenta sem puxar ninguém.
+**Efeito narrativo:** Ele arremessa uma corrente grossa de ferrugem quente que crava no primeiro rival do caminho e risca um quadrado fechado no chão. Se a presa não saltar para fora da risca depressa, os elos se recolhem e puxam o infeliz de volta ao centro.
+**Custo e limite:** Um barril, escudo de madeira ou peão no meio da linha barra o arremesso na hora; gente ágil que dispara de lado assim que ouve o ferro tinir estoura o laço sem sair do lugar.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Aatrox#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aatrox-avanco-umbral — Avanço Umbral (Aatrox E)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 3 · rank: SS · campeão: Aatrox · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aatrox arranca num salto rasante curto e corrige o ângulo da espada bem no meio do golpe, enfiando a ponta onde o alvo recuava. Enquanto o ferro morde inimigos de carne firme, parte do estrago vira fôlego novo para as feridas dele.
-**Custo e limite:** Não atravessa muralhas grossas e deixa um único fôlego curto entre um salto e outro; se a espada acertar no vazio durante o deslocamento, ele gasta o impulso inteiro cara a cara com o rival.
+**Efeito narrativo:** Aatrox larga um passo curto e rasante, entortando o ângulo da lâmina bem no meio da passada para cravar a ponta onde o inimigo recuava. Enquanto o ferro morde carne de lutador firme, uma parte da ferida alheia fecha os próprios talhos dele.
+**Custo e limite:** Não pula paredão grosso e pede um respiro curto entre um embalo e outro; se a espada cortar só vento durante o arranco, ele desperdiça o pulo ficando de cara aberta com o oponente.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Aatrox#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-aatrox-aniquilador-de-mundos — Aniquilador de Mundos (Aatrox R)
 `sistema: energia_amaldicoada · escola: Pactos Darkin e Demônios Primordiais · estágio: 5 · rank: SSS · campeão: Aatrox · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Aatrox abre as asas rasgadas num grito que espanta qualquer soldado menor ou fera perto, ganha porte, força e passada larga. Cada corte passa a fechar seus ferimentos muito mais depressa, e cada rival derrubado estica o tempo da fúria.
-**Custo e limite:** O rugido chama a atenção de todo o campo e o transforma num alvo impossível de ignorar; se o bando rival recuar sem entregar abates nem deixar a espada beber sangue, as asas murcham deixando o corpo exausto.
+**Efeito narrativo:** Aatrox escancara as asas esfarrapadas num urro que põe recruta e bicho menor para correr, ganhando estatura, peso e passada comprida. Cada corte passa a fechar seus arranhões bem mais ligeiro, e cada inimigo tombado alonga a fúria.
+**Custo e limite:** O berro vira o olhar do convés inteiro para ele e o deixa fácil de cercar; se a turma rival der meia-volta sem entregar abate nem deixar o aço molhar, as asas fecham e deixam o corpo moído.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Aatrox#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ahri-furto-de-essencia — Furto de Essência (Ahri P)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: B · campeão: Ahri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** As pancadas e feitiços certos vão arrancando fiapos pálidos do fôlego inimigo até juntarem uma pequena nuvem ao redor de Ahri; ao encher o punhado ou derrubar alguém pela frente, a névoa corre para dentro dela e remenda cortes leves.
-**Custo e limite:** A cura só fecha quando os fiapos se reúnem por completo e rende bem menos se ela apenas beliscar bicho pequeno; num cerco longo em que ninguém cai por perto, o remendo demora a aparecer.
+**Efeito narrativo:** Os acertos e feitiços certos vão soltando tiras claras de fôlego inimigo até juntarem um punhado perto de Ahri; quando a sacola enche ou alguém tomba por perto, o vapor entra pelo peito dela e fecha arranhões leves.
+**Custo e limite:** O remendo só acontece quando o punhado fecha inteiro e rende quase nada batendo em alvo miúdo; em briga comprida onde ninguém cai no chão, o socorro demora a chegar.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ahri#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ahri-orbe-da-ilusao — Orbe da Ilusão (Ahri Q)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: A · campeão: Ahri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ahri arremessa o orbe luminoso em linha reta, acelerando o próprio passo enquanto a esfera corre; na ida ela queima com força arcana, e na volta atravessa de volta até a mão dela rasgando até guarda pesada e aço fechado.
-**Custo e limite:** Se o rival der um passo pro lado antes do retorno, a esfera volta pelo vazio e desperdiça metade da força; lançar sem alinhar a rota ainda gasta reserva preciosa de fôlego mágico.
+**Efeito narrativo:** Ahri joga uma bola luminosa em reta firme, ganhando passo leve enquanto o globo corre; na ida ela arde em magia pura e na volta rasga o ar até a palma dela atravessando até armadura grossa.
+**Custo e limite:** Se o oponente pular pro lado antes do retorno, a esfera volta pelo vazio desperdiçando metade da mordida; soltar sem alinhar a linha ainda come boa reserva de fôlego.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ahri#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ahri-fogo-de-raposa — Fogo de Raposa (Ahri W)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: A · campeão: Ahri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Três labaredas azuladas começam a rodar perto dos ombros de Ahri e disparam sozinhas em quem ela acabou de acertar ou atrair, enquanto um sopro leve ergue sua corrida para fugir ou encurtar a brecha.
-**Custo e limite:** As chamas têm alcance curto e se espalham em alvos próximos quando a fila inimiga vem fechada; se ela não marcar quem importa primeiro, o fogo queima o alvo errado.
+**Efeito narrativo:** Três brasas azuladas ficam girando acima dos ombros de Ahri e disparam sozinhas em quem ela acabou de acertar ou puxar, enquanto um empurrão leve apressa o passo para sair de perto ou encurtar distância.
+**Custo e limite:** As faíscas alcançam curto e se dividem em quem está colado quando a fila rival vem junta; se ela não marcar o alvo certo primeiro, o fogo queima o sujeito errado.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ahri#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ahri-encanto — Encanto (Ahri E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: A · campeão: Ahri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um sopro rosado em forma de coração cruza o convés em linha reta; o primeiro que encosta larga a arma baixa, para de pensar e caminha mole em direção a Ahri, sentindo bem mais fundo cada chama que ela soltar na sequência.
-**Custo e limite:** Qualquer tropa comum ou anteparo colocado na reta absorve o beijo sem efeito nenhum; errar o arremesso tira a maior vantagem da troca e expõe Ahri ao avanço bruto.
+**Efeito narrativo:** Um assobio rosado risca o convés numa linha reta; o primeiro que encosta abaixa a guarda, perde a malícia e caminha mole em direção a Ahri, apanhando bem mais fundo de cada chama solta em seguida.
+**Custo e limite:** Qualquer bicho pequeno, barril ou anteparo na reta engole o sinal sem fazer nada; errar o disparo entrega a melhor carta da troca e deixa Ahri exposta ao avanço bruto.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ahri#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ahri-impeto-espiritual — Ímpeto Espiritual (Ahri R)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: S · campeão: Ahri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ahri desliza três vezes como um relâmpago azul em qualquer direção, mandando raios de energia em quem está perto a cada parada; cada inimigo derrubado nessa janela devolve fôlego para mais um salto rasante.
-**Custo e limite:** Entre um salto e outro o corpo precisa pousar firme, dando espaço para ser presa de corrente ou paralisia; gastar todas as passadas dentro da névoa rival sem garantir queda deixa Ahri sem saída.
+**Efeito narrativo:** Ahri desliza três vezes feito risca de raio claro para o lado que escolher, disparando dardos de faísca em quem estiver perto a cada parada; cada oponente tombado nessa corrida devolve fôlego para outro salto curto.
+**Custo e limite:** Entre cada deslize o pé precisa tocar o piso firme, abrindo brecha para laço ou paralisia; torrar todas as passadas no meio da cerração inimiga sem derrubar ninguém deixa Ahri sem escape.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ahri#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-akali-marca-do-assassino — Marca do Assassino (Akali P)
 `sistema: chakra · escola: Ordem Kinkou · estágio: 1 · rank: C · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Quando um arremesso ou corte de Akali acerta o rival, surge um anel fino no chão em volta dele. Cruzar a borda desse risco acende a lâmina curta com fôlego novo, alonga o próximo golpe e devolve parte do ar gasto.
-**Custo e limite:** Obriga Akali a dançar para fora e depois voltar de frente ao alvo, expondo o trajeto a quem antecipa a passada; se a presa recuar rápido demais para fora do círculo, a marca some sem render o golpe reforçado.
+**Efeito narrativo:** Sempre que um arremesso ou talho de Akali pega o oponente, um risco redondo acende no piso ao redor dele. Pisar fora dessa borda esquenta a faca curta com vigor fresco, estica o alcance do corte seguinte e recupera um gole de fôlego.
+**Custo e limite:** Força Akali a gingar para longe e voltar direto para cima do alvo, denunciando o caminho para quem lê passada; se o inimigo correr depressa demais fora do risco, o sinal apaga sem pagar nada.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Akali#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-akali-golpe-dos-cinco-pontos — Golpe dos Cinco Pontos (Akali Q)
 `sistema: chakra · escola: Ordem Kinkou · estágio: 2 · rank: B · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Num giro de pulso Akali arremessa um leque fechado de kunais à frente; as lâminas rasgam tudo dentro do cone curto e quem pega exatamente na pontinha extrema sente os joelhos travarem.
-**Custo e limite:** Drena um pedaço gordo da reserva de fôlego em cada uso seguido e quase não alcança inimigos que mantêm distância larga; errar a distância da ponta perde a freada no passo rival.
+**Efeito narrativo:** Num estalo de punho Akali espalha cinco lâminas curtas em leque à frente; o ferro corta tudo dentro do cone pequeno e quem leva justo na pontinha extrema sente os joelhos travarem no chão.
+**Custo e limite:** Chupa boa parte do fôlego em cada arremesso repetido e morre cedo contra quem guarda distância; errar o palmo da borda desperdiça a freada na corrida rival.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Akali#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-akali-protecao-do-crepusculo — Proteção do Crepúsculo (Akali W)
 `sistema: chakra · escola: Ordem Kinkou · estágio: 2 · rank: B · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Akali estoura um frasco de fumaça espessa que se abre em anel pelos pés dos brigões; lá dentro o contorno dela some da vista comum, a passada fica mais leve e o fôlego volta depressa enquanto prepara o próximo rasgo.
-**Custo e limite:** Cada ataque revela a silhueta por um piscar antes de ela afundar de novo, e golpes cegos em área, fogo espalhado ou correntes de luz ainda a acertam em cheio dentro da nuvem.
+**Efeito narrativo:** Akali quebra um vidro de fumaça preta que abre anel baixo pelos tornozelos dos brigões; ali dentro o vulto dela foge da vista normal, o pé fica leve e o fôlego enche depressa enquanto arma o próximo corte.
+**Custo e limite:** Cada ataque entrega a silhueta por um piscar antes de ela afundar na névoa de novo, e pancada cega de varrer área, fogo solto ou faísca larga ainda pega em cheio lá dentro.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Akali#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-akali-investida-shuriken — Investida Shuriken (Akali E)
 `sistema: chakra · escola: Ordem Kinkou · estágio: 3 · rank: B · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ela dá um mortal para trás atirando uma shuriken reta que crava no primeiro rival ou fica espetada na própria fumaça. Ao puxar a marca, Akali dispara como flecha de encontro ao alvo e crava o chute.
-**Custo e limite:** Se a shuriken parar num alvo menor ou errar o alvo principal, o retorno leva Akali para uma posição ruim; quem fecha o caminho com empurrão ou atordoamento corta o voo dela bem no meio.
+**Efeito narrativo:** Ela vira de costas num salto soltando uma estrela de ferro reta que crava no primeiro adversário ou espeta na própria nuvem de fumaça. Ao repuxar a marca, Akali voa feito seta direto ao ponto e fecha com pancada de bota.
+**Custo e limite:** Se o ferro parar num peão qualquer ou errar o alvo certo, a puxada joga Akali num canto péssimo; quem mete empurrão ou trava no caminho corta o voo bem na metade.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Akali#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-akali-execucao-perfeita — Execução Perfeita (Akali R)
 `sistema: chakra · escola: Ordem Kinkou · estágio: 5 · rank: A · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Akali salta por cima de um oponente num rasgo reto que corta quem atravessa o caminho; depois de uma pausa mínima, arremessa-se de novo em linha aberta, fincando a lâmina mais fundo quanto mais gasto e sangrando estiver o rival.
-**Custo e limite:** O primeiro salto exige um inimigo vivo no alcance para servir de ponto de partida e o intervalo curto antes do segundo avanço permite reação ou fuga; desperdiçar o rasgo final em alvo inteiro perde boa parte da mordida.
+**Efeito narrativo:** Akali salta sobre um rival num risco reto que fere todo mundo na travessia; depois de uma piscada curta, arranca de novo em linha aberta fincando o aço mais fundo quanto mais gasto e sangrando estiver o corpo alvo.
+**Custo e limite:** O primeiro pulo exige inimigo vivo perto como apoio e o intervalo antes do segundo avanço deixa brecha para desvio ou contra-golpe; gastar o corte final em alvo inteiro desperdiça metade da força.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Akali#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-akshan-lutando-sujo — Lutando Sujo (Akshan P)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 1 · rank: C · campeão: Akshan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Após cada disparo da pistola-relíquia, Akshan solta um segundo tiro ligeiro — ou engole o disparo para correr mais solto —, e a cada três acertos seguidos no mesmo peito estoura um clarão que ergue um escudo fino quando atinge gente forte.
-**Custo e limite:** O segundo tiro tem metade da força e interrompê-lo para ganhar corrida abre mão de pressão direta; o escudo fino só aguenta pancada leve e demora um tanto para se recompor depois de gasto.
+**Efeito narrativo:** Depois de cada tiro da garrucha antiga, Akshan emenda uma segunda bala rápida — ou aborta o tiro para correr solto —, e a cada três chumbos certos no mesmo alvo explode um lampejo que levanta broquel fino quando pega gente dura.
+**Custo e limite:** O segundo disparo tem metade da mordida e cortá-lo para disparar o passo abre mão de pressão direta; o broquel fino segura só beliscão e demora um bocado para voltar depois de gasto.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Akshan#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-akshan-bumerangue-vingativo — Bumerangue Vingativo (Akshan Q)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: B · campeão: Akshan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ele joga o bumerangue de lâmina curva que vai longe em linha reta, alargando o percurso cada vez que atravessa mais um corpo, e depois retorna até a mão rasgando quem permaneceu na linha e acelerando sua passada.
-**Custo e limite:** Em corredor vazio o alcance fica curto e fácil de desviar de lado; embora revele quem está no mato, não interrompe ninguém que já está fechando o braço para agarrá-lo.
+**Efeito narrativo:** Ele atira uma lâmina curva que vai longe em reta firme, ganhando fôlego extra cada vez que atravessa mais um corpo, e depois gira de volta até a mão cortando quem ficou no caminho e soltando o passo dele.
+**Custo e limite:** Em corredor sem gente o percurso fica curto e simples de sair de lado; ainda que aponte quem se esconde na moita, não trava ninguém que já fechou os braços para segurá-lo.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Akshan#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-akshan-rebeldia — Rebeldia (Akshan W)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: B · campeão: Akshan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Quando um inimigo derruba um companheiro do bando, Akshan lê o rastro deixado pelo assassino pelo terreno. Ao se esgueirar perto de paredes e mato, esconde a própria silhueta e, se derrubar o culpado, puxa de volta o fôlego dos caídos há pouco.
-**Custo e limite:** A camuflagem quebra assim que ele se afasta demais da parede ou deixa alguém chegar colado aos ombros; o socorro aos caídos falha por completo se outro companheiro ou ele mesmo não acabar logo com o assassino marcado.
+**Efeito narrativo:** Quando um adversário abate um aliado do grupo, Akshan segue a trilha fresca do culpado pelo terreno. Encostado em parede ou capim alto ele apaga a própria silhueta e, derrubando o responsável, puxa de volta o fôlego de quem caiu há pouco.
+**Custo e limite:** A discrição fura se ele desgrudar demais da parede ou deixar alguém colar nos ombros; o resgate dos caídos falha seco se ninguém acabar depressa com o culpado marcado.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Akshan#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-akshan-impulso-heroico — Impulso Heroico (Akshan E)
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 3 · rank: B · campeão: Akshan · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`

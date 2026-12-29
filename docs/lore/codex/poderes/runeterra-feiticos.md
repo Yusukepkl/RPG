@@ -3920,49 +3920,49 @@ Todos os feitiços colecionáveis das nove coleções de Legends of Runeterra, e
 
 ## RUN-FEI-botao-florescente — Botão Florescente
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um pólen morno desabrocha no ar e envolve o alvo escolhido — amigo ou rival — num casulo de pétalas e galhos adormecidos. Quem está lá dentro some da briga para sonhar protegido e só volta à clareira no compasso seguinte, intacto e pronto para agir de novo.
-**Custo e limite:** Feitiço rápido que tanto salva um companheiro de golpe mortal quanto adia uma ameaça; porém o casulo também devolve quem estava lá dentro descansado e com o equipamento desprendido ao chão.
+**Efeito narrativo:** Um pólen quente abre no ar e fecha o alvo — seja amigo ou adversário — num casulo de pétala e cipó dorminhoco. Lá dentro a pessoa sai da briga num sono bem guardado e só reaparece no lance seguinte, inteira e pronta para agir.
+**Custo e limite:** Truque rápido que tanto livra um companheiro da pancada feia quanto empurra um perigo para depois; só que o casulo devolve o ocupante descansado e larga o equipamento dele solto no assoalho.
 **Sistema base:** reiatsu
-**Fonte:** lor/set9/09IO045
+**Fonte:** criação do jogo
 
 ## RUN-FEI-danca-dos-espiritinhos — Dança dos Espiritinhos
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 1 · rank: D · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Enquanto um aliado salta para trás fora da linha de fogo, diminutas faíscas da floresta descolam de seus ombros em coreografia leve e voam até outro companheiro. A dança transfere toda a vitalidade e fôlego espiritual acumulados, concentrando a bênção em quem vai segurar o golpe.
-**Custo e limite:** Passo rápido que cobra perder um corpo da frente de batalha para engordar outro; se o primeiro combatente já não carregava nenhum vigor espiritual ou cair antes do salto, a transferência seca.
+**Efeito narrativo:** Enquanto um aliado dá um pulo para trás saindo da mira, vagalumes claros descolam do ombro dele numa ciranda curta e correm para outro camarada. A volta passa todo o vigor e o fôlego espiritual guardados, juntando a força em quem vai segurar a próxima pancada.
+**Custo e limite:** Movimento rápido que cobra tirar um corpo da dianteira para engordar outro; se o primeiro não trazia vigor nenhum ou tombar antes do salto, a transferência morre seca.
 **Sistema base:** reiatsu
-**Fonte:** lor/set9/09IO056
+**Fonte:** criação do jogo
 
 ## RUN-FEI-ventania-de-aco — Ventania de Aço
 `sistema: reiatsu · escola: Estilo Wuju · estágio: 2 · rank: C · ritmo: Rápido · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um assobio metálico corta a copa das árvores em dupla rajada afiada que derruba a postura do oponente e gira sua cabeça até o chão. Mesmo depois que ele tenta erguer o escudo para a próxima troca, o eco da lâmina de vento torna a atordoá-lo sem deixá-lo entrar na luta.
-**Custo e limite:** Corte rápido que segura apenas um inimigo por vez e pode ser travado por barreiras mágicas ou anulação direta; contra bandos largos, segura o principal atacante sem frear o resto da turma.
+**Efeito narrativo:** Um silvo fino de metal atravessa as cordas do topo em duas rajadas seguidas que derrubam a postura do rival e viram o rosto dele para as tábuas. Mesmo quando tenta levantar o escudo na próxima investida, o eco da lufada volta a tontear e segura a entrada dele na briga.
+**Custo e limite:** Corte rápido que agarra um único oponente e esbarra em barreira de feitiço ou anulação direta; diante de turma grande, segura o valentão da frente sem parar os vizinhos.
 **Sistema base:** reiatsu
-**Fonte:** lor/set9/09IO059
+**Fonte:** criação do jogo
 
 ## RUN-FEI-bencaos-veladas — Bênçãos Veladas
 `sistema: mana · escola: Ordem Solari · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um manto claro e macio desliza do alto da encosta e repousa sobre os ombros de um viajante cansado, quase como abrigo contra neblina e pedrada. A proteção silenciosa revigora pulso, guarda e espírito de uma vez, segurando quem ainda precisa aguentar o próximo impacto.
-**Custo e limite:** Bênção súbita mas cara para o amparo modesto que entrega perante escudos mais pesados; não limpa veneno instalado no sangue nem impede que o inimigo desloque o protegido da formação.
+**Efeito narrativo:** Um xale claro e macio escorre da encosta acima e assenta nos ombros de um marujo moído, protegendo igual pano seco contra neblina e cascalho. O agasalho quieto reanima pulso, guarda e vontade de uma vez só para aguentar o baque seguinte.
+**Custo e limite:** Acolhida súbita porém cara perto do abrigo curto que entrega contra broquéis mais grossos; não tira peçonha do sangue nem segura empurrão que tire o protegido do lugar.
 **Sistema base:** mana
-**Fonte:** lor/set9/09MT004
+**Fonte:** criação do jogo
 
 ## RUN-FEI-mutacao-anomala — Mutação Anômala
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 4 · rank: A · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um jato maluco de vapores violeta e faíscas alquímicas escapa do cilindro aberto, faz aparecer duas corujas-gato esfomeadas do nada e embaralha a carne de toda a equipe. Em um instante grotesco, cada aliado — inclusive as criaturinhas recém-chegadas — vira cópia exata do combatente escolhido.
-**Custo e limite:** Experimento lento, caríssimo e fácil de sair pela culatra se o alvo modelo cair antes da mistura assentar; além disso, apaga habilidades individuais dos outros aliados para repetir um único molde.
+**Efeito narrativo:** Um bafo roxo de caldeirão e centelha alquímica vaza da válvula solta, brota duas corujas esfomeadas do nada e vira do avesso a cara da tropa inteira. Num segundo esquisito, todo aliado — até as aves recém-saídas — copia o jeito e o porte do lutador apontado.
+**Custo e limite:** Experiência lenta, custosa e fácil de desandar se o modelo cair antes do vapor assentar; ainda por cima apaga o talento próprio dos outros companheiros para repetir um molde só.
 **Sistema base:** alquimia
-**Fonte:** lor/set9/09PZ046
+**Fonte:** criação do jogo
 
 ## RUN-FEI-invocacao-dos-solnatas — Invocação dos Solnatas
 `sistema: mana · escola: Magia Solar e Ascensão de Shurima · estágio: 2 · rank: C · ritmo: Súbito · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Um raio dourado ricocheteia no disco de bronze e ilumina exatamente a silhueta do campeão esperado entre os mantos e escudos da retaguarda. Sem perda de tempo, o chamado puxa a peça certa para o alcance imediato das mãos antes que a batalha desande.
-**Custo e limite:** Invocação súbita que organiza a chegada do líder, mas não o coloca lutando de graça no terreno; se o grupo ainda não tiver fôlego ou espaço para sustentá-lo, ele apenas espera pronto.
+**Efeito narrativo:** Um filete amarelo bate no disco de bronze polido e aponta sem erro a cara do chefe esperado no meio dos mantos e escudos lá atrás. Sem enrolação, o sinal traz a peça certa até a ponta dos dedos antes que o combate desande.
+**Custo e limite:** Puxada súbita que só arruma a chegada do comandante, sem jogá-lo de graça na porrada; se faltar espaço ou fôlego para mantê-lo em pé, ele fica apenas esperando sinal.
 **Sistema base:** mana
-**Fonte:** lor/set9/09SH012
+**Fonte:** criação do jogo
 
 ## RUN-FEI-crise-existencial — Crise Existencial
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: C · ritmo: Lento · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_FEITICOS`
-**Efeito narrativo:** Uma nuvem espessa de apatia desce sobre toda a fileira adversária junto de um bocejo arrastado que estraga qualquer discurso de vitória. Braços pesam, olhares perdem brilho e cada inimigo encolhe de ânimo e vigor ao mesmo tempo, até o ponto de os mais frágeis simplesmente desistirem e caírem.
-**Custo e limite:** Praga lenta que perde força quando o oponente quase não tem gente exposta ou quando mantém reforços descansados fora do alcance; contra um único duelista obstinado, pesa bem menos do que numa multidão.
+**Efeito narrativo:** Uma lona grossa de desânimo cai em cima da fila inimiga junto com um bocejo mole que mata qualquer grito de guerra. Braço pesa, olho apaga e cada adversário murcha em vontade e vigor ao mesmo tempo, até os mais fracos sentarem nas tábuas por pura moleza.
+**Custo e limite:** Aborrecimento lento que rende pouco quando o rival tem pouca gente na frente ou guarda reforços frescos fora do cheiro; contra um único duelista cabeça-dura pesa bem menos do que numa multidão.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lor/set9/09SI012
+**Fonte:** criação do jogo
