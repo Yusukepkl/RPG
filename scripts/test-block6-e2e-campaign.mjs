@@ -559,6 +559,8 @@ try {
       const overflows = [];
       const spoilerLeaks = [];
       for (const t of tabs) {
+        // Banco, Mecânicas e Mesa só abrem no modo mestre.
+        UVP_A11Y.setMasterMode(['banco', 'mecanicas', 'mesa'].includes(t));
         jumpToTab(t);
         const h = document.documentElement;
         if (h.scrollWidth > h.clientWidth + 2) overflows.push({ tab: t, sw: h.scrollWidth, cw: h.clientWidth });
@@ -568,6 +570,7 @@ try {
           if (/authorTruth/i.test(txt)) spoilerLeaks.push(t);
         }
       }
+      UVP_A11Y.setMasterMode(false);
       jumpToTab('jogar');
       return { checked: tabs.length, overflows, spoilerLeaks };
     })()`;

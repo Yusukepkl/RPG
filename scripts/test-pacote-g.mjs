@@ -74,12 +74,14 @@ async function t(name, fn) {
 await t('UI-01 trocar de aba pela ação e por Alt+0 usa a mesma função dos botões', () => {
   const sb = boot();
   const r = run(sb, `(() => {
+    const refused = UVP.actions.dispatch('tab:switch', 'banco').ok; setGmMode(true);
     const went = []; const old = jumpToTab; jumpToTab = (id) => { went.push(id); };
     const ok = ['jogar', 'poderes', 'banco'].map(id => UVP.actions.dispatch('tab:switch', id).ok);
     const bad = UVP.actions.dispatch('tab:switch', 'nada').ok;
-    jumpToTab = old;
-    return { went, ok, bad, tabs: [...UVP.tabs].sort() };
+    jumpToTab = old; setGmMode(false);
+    return { refused, went, ok, bad, tabs: [...UVP.tabs].sort() };
   })()`);
+  assert.equal(r.refused, false, 'sem o modo mestre o Banco não abre');
   assert.deepEqual(r.went, ['jogar', 'poderes', 'banco']);
   assert.deepEqual(r.ok, [true, true, true]);
   assert.equal(r.bad, false);
@@ -625,10 +627,10 @@ await t('ISL-02 catástrofe que não derruba a ilha deixa a ilha de pé', () => 
 await t('WTH-01 a tela mostra os dias que o navegador enxerga', () => {
   const sb = boot();
   const r = run(sb, `(() => {
-    H.start('tempo'); const count = () => { const m = /id="sv-forecast"[^]*?<\\/div>/.exec(document.getElementById('tab-mecanicas').innerHTML); return m ? { n: (m[0].match(/Dia /g) || []).length, guess: /palpite/.test(m[0]) } : null; };
-    renderMecanicas(); const a = count();
+    H.start('tempo'); const count = () => { const m = /id="sv-forecast"[^]*?<\\/div>/.exec(document.getElementById('tab-local').innerHTML); return m ? { n: (m[0].match(/Dia /g) || []).length, guess: /palpite/.test(m[0]) } : null; };
+    renderLocalV2(); const a = count();
     state.crew = [{ id: 'n', name: 'Ilo', role: 'Navegador', classId: 'navegador', subclass: 'Cartógrafo', alive: true, loyalty: 70, age: 30 }];
-    renderMecanicas(); return { a, b: count() };
+    renderLocalV2(); return { a, b: count() };
   })()`);
   assert.deepEqual(r, { a: { n: 1, guess: true }, b: { n: 3, guess: false } });
 });
