@@ -15,10 +15,10 @@
 **Nota:** Couro grosso forrado de lona; aguenta corte e sal.
 <!-- dados: {"_col":"ITEM_BASES","_ord":2,"id":"IB-HAK-3","name":"Casaco de capitão reforçado","slot":"defesa","kind":"Casaco","system":"haki","axis":"RV","baseRank":"E","note":"§Nota"} -->
 
-## IB-HAK-4 — Agulha de Maré
+## IB-HAK-4 — Bússola de Rota
 `original: sim · slot: acessorio · tipo: Instrumento · sistema: haki · eixo: IP · rank: D · coleção: ITEM_BASES`
 **Nota:** Bússola de pulso com vidro grosso e agulha de latão que trava no campo magnético da próxima ilha.
-<!-- dados: {"_col":"ITEM_BASES","_ord":3,"id":"IB-HAK-4","name":"Agulha de Maré","slot":"acessorio","kind":"Instrumento","system":"haki","axis":"IP","baseRank":"D","note":"§Nota"} -->
+<!-- dados: {"_col":"ITEM_BASES","_ord":3,"id":"IB-HAK-4","name":"Bússola de Rota","slot":"acessorio","kind":"Instrumento","system":"haki","axis":"IP","baseRank":"D","note":"§Nota"} -->
 
 ## IB-HAK-5 — Carne de porto defumada
 `slot: consumivel · tipo: Comida · sistema: haki · eixo: RV · rank: E · coleção: ITEM_BASES`

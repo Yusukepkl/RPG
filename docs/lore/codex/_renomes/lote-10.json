@@ -2,19 +2,22 @@
   "lote": 10,
   "nomes": {
     "COR-FAC-cipher-pol-sombra": {
-      "nome": "Escritório da Tinta Apagada",
+      "nome": "Polícia Secreta, Ramo das Sombras",
       "trocar": [],
-      "antigo": "Cipher Pol (Ramo das Sombras)"
+      "antigo": "Escritório da Tinta Apagada",
+      "genero": "f"
     },
     "COR-FAC-corsarios-do-governo": {
-      "nome": "Frota do Alvará de Ferro",
+      "nome": "Corsários Licenciados do Governo",
       "trocar": [],
-      "antigo": "Corsários Licenciados do Governo"
+      "antigo": "Frota do Alvará de Ferro",
+      "genero": "mp"
     },
     "COR-FAC-frota-dos-imperadores": {
-      "nome": "Junta das Quatro Âncoras",
+      "nome": "Pacto dos Quatro Imperadores",
       "trocar": [],
-      "antigo": "Pacto Territorial dos Imperadores"
+      "antigo": "Junta das Quatro Âncoras",
+      "genero": "m"
     },
     "COR-FAC-guilda-dos-carpinteiros": {
       "nome": "Sociedade da Quilha Firme",
@@ -63,26 +66,27 @@
       "antigo": "Guarda Real da Lagoa Alta"
     },
     "ficha-fac-gov": {
-      "nome": "Mesa Alta dos Sete Portos",
+      "nome": "Governo Mundial",
       "trocar": [],
-      "genero": "f",
-      "antigo": "Governo Mundial"
+      "genero": "m",
+      "antigo": "Mesa Alta dos Sete Portos"
     },
     "ficha-fac-gov-cp": {
-      "nome": "Agentes do Selo Sem Letra",
+      "nome": "Polícia Secreta do Governo",
       "trocar": [],
-      "genero": "mp",
-      "antigo": "Cipher Pol"
+      "genero": "f",
+      "antigo": "Agentes do Selo Sem Letra"
     },
     "ficha-fac-gov-cors": {
-      "nome": "Capitania de Carta Corrida",
+      "nome": "Corsários do Governo",
       "trocar": [],
       "trocar_por": {
-        "Corsários do Governo": "Capitães de Carta Corrida",
-        "Corsário do Governo": "Capitão de Carta Corrida",
-        "Corsária do Governo": "Capitã de Carta Corrida"
+        "Capitães de Carta Corrida": "Corsários do Governo",
+        "Capitão de Carta Corrida": "Corsário do Governo",
+        "Capitã de Carta Corrida": "Corsária do Governo"
       },
-      "antigo": "Corsários do Governo"
+      "antigo": "Capitania de Carta Corrida",
+      "genero": "mp"
     },
     "ficha-fac-mar": {
       "manter": true
@@ -94,19 +98,22 @@
       "manter": true
     },
     "ficha-fac-rev": {
-      "nome": "Levante da Corda Solta",
+      "nome": "Exército Revolucionário",
       "trocar": [],
-      "antigo": "Armada dos Sem-Coroa"
+      "antigo": "Frota do Exército Revolucionário",
+      "genero": "m"
     },
     "ficha-fac-yonkou": {
-      "nome": "Os Quatro Cascos do Fundo",
+      "nome": "Os Quatro Imperadores",
       "trocar": [],
-      "antigo": "Os quatro Imperadores"
+      "antigo": "Os Quatro Cascos do Fundo",
+      "genero": "mp"
     },
     "ficha-fac-peixe": {
-      "nome": "Corte do Recife Fundo",
+      "nome": "Reino dos Homens-Peixe",
       "trocar": [],
-      "antigo": "Reino dos Homens-Peixe"
+      "antigo": "Corte do Recife Fundo",
+      "genero": "m"
     },
     "ficha-fac-shino": {
       "manter": true

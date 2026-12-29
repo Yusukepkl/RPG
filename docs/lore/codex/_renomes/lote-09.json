@@ -2,14 +2,16 @@
   "lote": 9,
   "nomes": {
     "ITEM-016": {
-      "nome": "Algema de Ardósia do Fundo",
+      "nome": "Algema Curta de Pedra do Mar",
       "trocar": [],
-      "antigo": "Algema de Kairouseki Curto"
+      "antigo": "Algema de Ardósia do Fundo",
+      "genero": "f"
     },
     "IB-HAK-4": {
-      "nome": "Agulha de Maré",
+      "nome": "Bússola de Rota",
       "trocar": [],
-      "antigo": "Log Pose de pulso"
+      "antigo": "Agulha de Maré",
+      "genero": "f"
     },
     "IB-NEN-4": {
       "nome": "Salvo-Conduto de Guilda",
@@ -145,9 +147,10 @@
       "antigo": "Protetor de Testa em Aço Escovado"
     },
     "COR-ITM-03": {
-      "nome": "Grilhões de Ardósia da Armada",
+      "nome": "Algemas de Pedra do Mar da Marinha",
       "trocar": [],
-      "antigo": "Algemas de Kairouseki da Marinha"
+      "antigo": "Grilhões de Ardósia da Armada",
+      "genero": "fp"
     },
     "COR-ITM-04": {
       "nome": "Ampola Celeste de Sopro",
@@ -518,14 +521,13 @@
       "antigo": "Corretores de Relíquias do Véu"
     },
     "COR-FAC-frota-revolucionaria": {
-      "nome": "Armada dos Sem-Coroa",
-      "trocar": [],
-      "antigo": "Levante da Corda Solta"
+      "manter": true
     },
     "COR-FAC-marinha-qg-central": {
-      "nome": "Forte Central da Armada",
+      "nome": "Quartel-General da Marinha",
       "trocar": [],
-      "antigo": "Quartel-General da Marinha"
+      "antigo": "Forte Central da Armada",
+      "genero": "m"
     }
   }
 }

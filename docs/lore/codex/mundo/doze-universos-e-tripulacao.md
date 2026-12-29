@@ -28,7 +28,7 @@ sistema de poder funciona, até onde ele vai e como convive com os outros no
   e linhagens. Um shinobi nasceu num arquipélago de névoa; um alquimista estudou
   numa oficina de ilha mineira; um mutante é filho de um atol onde o gene desperta.
 - **Era única**, sem anos numéricos, sem calendário e sem timeskip.
-- **Ninguém tem "universo de origem" na criação.** O jogador escolhe **1 Akuma no Mi
+- **Ninguém tem "universo de origem" na criação.** O jogador escolhe **1 Fruta do Diabo
   + 1 afinidade**, ou **só 1 afinidade**. A afinidade é o sistema de poder de uma
   das tradições abaixo. A tradição explica onde ele aprendeu, não de onde ele veio.
   Na criação ele também escolhe a sua **Classe/Subclasse** (seção 5).
@@ -62,7 +62,7 @@ sistema de poder funciona, até onde ele vai e como convive com os outros no
 | 11 | Atóis dos Despertos & Linhagem Rara | X-Men / Marvel | Fator Mutante (`fator_mutante`) | Biológico | Vigor Genético |
 | 12 | Portos de Detetives & Cartéis Sombrios | DC / Vertigo | Arsenal do Vigilante (`arsenal_vigilante`) | Técnico | Preparo |
 
-A **Akuma no Mi** (`akuma_no_mi`) é um sistema à parte, também de One Piece, que se
+A **Fruta do Diabo** (`akuma_no_mi`) é um sistema à parte, também de One Piece, que se
 combina com qualquer afinidade.
 
 ### Estágios de domínio (comuns a todos)
@@ -97,7 +97,7 @@ vence água, água vence fogo. Quem vence ganha vantagem; quem perde, desvantage
 
 **Anulações nomeadas** (e só elas):
 
-- **Kairouseki / água do mar:** desliga a Akuma no Mi enquanto há contato. Não
+- **Kairouseki / água do mar:** desliga a Fruta do Diabo enquanto há contato. Não
   afeta Haki, chakra, mana ou qualquer afinidade.
 - **Anti-Magia:** corta técnicas de mana ativas. Não corta vontade, chakra, aura
   nem maldição.
@@ -119,7 +119,7 @@ e emoção.
 Cada ficha traz: como a energia funciona na obra (em paráfrase), estágios na
 ficção, regras e limites, e o encaixe no mundo único.
 
-### 4.1 One Piece: Haki e Akuma no Mi
+### 4.1 One Piece: Haki e Fruta do Diabo
 
 **A energia.** Haki é a força de vontade tornada poder, latente em todo ser vivo.
 Tem três expressões: **Observação** (sentir presenças, intenções e, no auge, ver um
@@ -128,7 +128,7 @@ invisível que endurece e toca o que é intangível) e **Conquistador** (a vonta
 reinar, que derruba quem tem espírito fraco e é rara de nascença). As formas
 avançadas emitem o Armamento sem contato e quebram por dentro.
 
-**Akuma no Mi.** Fruta que dá um poder para a vida toda e tira para sempre a
+**Fruta do Diabo.** Fruta que dá um poder para a vida toda e tira para sempre a
 capacidade de nadar. Três tipos: **Logia** (o corpo vira um elemento), **Paramecia**
 (um efeito sobre o corpo, objetos ou o ambiente) e **Zoan** (transformação em
 animal). O **Despertar** leva o poder do corpo para o ambiente. Uma pessoa só
@@ -433,7 +433,7 @@ uma segunda função). A subclasse pode ser outra classe: `Cozinheiro/Combatente
 Tabela para a auditoria aplicar nos dados (`hydrateCanonRulesAndSupernovas` e
 `buildDefaultSupernovaCrews` em `02-rules-and-power-catalogs.js`, `CREW_PERSONAS`
 em `07-narrative-engine.js`). Os nomes ficam iguais: só mudam classe, tradição e
-afinidade. Quem tem Akuma no Mi nos dados mantém a fruta e ganha uma afinidade
+afinidade. Quem tem Fruta do Diabo nos dados mantém a fruta e ganha uma afinidade
 ao lado, como na criação do jogador.
 
 ### 7.1 Tripulantes conhecidos do jogador (sem ordem de entrada)
@@ -571,7 +571,7 @@ Hoje ele sorteia só 7 culturas antigas e dá poder a todo mundo. Proposta:
 Os textos acima são paráfrases próprias. Nenhum trecho foi copiado das obras ou
 das wikis. Para conferir detalhes, consulte:
 
-- One Piece Wiki: [Haki](https://onepiece.fandom.com/wiki/Haki), [Armamento](https://onepiece.fandom.com/wiki/Haki/Armament_Haki), [Akuma no Mi](https://onepiece.fandom.com/wiki/Devil_Fruit)
+- One Piece Wiki: [Haki](https://onepiece.fandom.com/wiki/Haki), [Armamento](https://onepiece.fandom.com/wiki/Haki/Armament_Haki), [Fruta do Diabo](https://onepiece.fandom.com/wiki/Devil_Fruit)
 - Narutopedia: [Transformação de natureza](https://naruto.fandom.com/wiki/Nature_Transformation), [Transformação de forma](https://naruto.fandom.com/wiki/Shape_Transformation), [Chakra](https://naruto.fandom.com/wiki/Chakra)
 - Jujutsu Kaisen Wiki: [Energia amaldiçoada](https://jujutsu-kaisen.fandom.com/wiki/Cursed_Energy), [Votos vinculantes](https://jujutsu-kaisen.fandom.com/wiki/Binding_Vow), [Expansão de domínio](https://jujutsu-kaisen.fandom.com/wiki/Domain_Expansion)
 - Black Clover Wiki: [Grimório](https://blackclover.fandom.com/wiki/Grimoire), [Mana](https://blackclover.fandom.com/wiki/Mana), [Anti-Magia](https://blackclover.fandom.com/wiki/Anti_Magic)

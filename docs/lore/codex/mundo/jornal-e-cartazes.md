@@ -54,7 +54,7 @@ isto ao jogo é a auditoria (PR 7) ou uma tarefa depois dela.
 | Fonte | `source` no motor | Alcance | Interesse | Tom |
 |---|---|---|---|---|
 | **Jornal do Morgans** | `Jornal do Morgans` | Todos os mares | Vender jornal. Ama escândalo, gosta de bando novo e barulhento. | Exagerado, apelido fácil, ponto de exclamação. |
-| **Boletim da Mesa Alta dos Sete Portos** | `Mesa Alta dos Sete Portos` | Todos os mares, colado em postos da Marinha | Manter a ordem e a imagem da Marinha. | Formal, frio, nunca admite derrota. |
+| **Boletim do Governo Mundial** | `Governo Mundial` | Todos os mares, colado em postos da Marinha | Manter a ordem e a imagem da Marinha. | Formal, frio, nunca admite derrota. |
 | **Aviso do QG da Marinha** | `QG da Marinha` | Bases e portos com posto | Caçar, avisar civis, recrutar. | Imperativo, curto, com instrução ("denuncie"). |
 | **Folha do porto** (local) | nome da ilha (`Folha de <ilha>`) | Só a ilha e vizinhas | Preço do peixe, fofoca, quem chegou. | Caseiro, nomes de gente comum. |
 | **Panfleto clandestino** | `Panfleto` | Becos, tavernas, mercado negro | Contar o que o Governo esconde, ou vender boato. | Acusador, sem assinatura, às vezes errado. |
@@ -114,7 +114,7 @@ Cada manchete vem com **subtítulo** (uma frase, até 25 palavras) e **chapéu**
 | `faccao-tregua` | trégua (`pro50ListActiveTruces`) | BANDOS | "`{faccao}` e `{faccao_b}` assinam trégua; mercadores respiram" |
 | `marinha-comando` | `QG da Marinha` (alto comando) | MARINHA | "Movimentação no alto comando: `{oficial}` assume `{mar}`" · "Marinha reforça patrulhas em `{mar}`" |
 | `caca-sobe` | sobe o nível de `pro50BountyResponseTier` | MARINHA | "Marinha manda esquadrão de caça para `{mar}`" · "Vice-almirante deixa o QG rumo a `{mar}`" |
-| `shichibukai` | assento muda (`04-core-engines.js`) | GOVERNO | "Novo Shichibukai: `{faccao}` aceita o perdão do Governo" · "Shichibukai perde o cargo; recompensa volta a valer" |
+| `shichibukai` | assento muda (`04-core-engines.js`) | GOVERNO | "Novo Corsário do Governo: `{faccao}` aceita o perdão do Governo" · "Corsário do Governo perde o cargo; recompensa volta a valer" |
 | `yonkou` | trono em disputa | NOVO MUNDO | "Trono do Novo Mundo em disputa após confronto" · "`{faccao}` firma seu lugar entre os Imperadores" |
 | `supernova` | capitão passa de 100 milhões no arco 3 | RECOMPENSA | "Mais um passa dos cem milhões: `{capitao}` chega ao arquipélago" · "Os novatos que assustam a Marinha: lista atualizada" |
 | `bando-famoso` | marco canônico do Bando do Chapéu de Palha ou de outro bando famoso | BANDOS | "Bando do Chapéu de Palha visto em `{ilha}`" · "`{faccao}` deixa `{ilha}` de cabeça para baixo" |
@@ -242,7 +242,7 @@ verdadeira só aparece no códex se o jogador viu o fato ou confirmou o boato
 |---|---|
 | `verdade` | "O bando tirou 40 civis do porto antes da explosão." |
 | `impresso` | "Piratas fogem do porto minutos antes da explosão." |
-| `fonte` | `Mesa Alta dos Sete Portos` |
+| `fonte` | `Governo Mundial` |
 | `vies` | `encobre` |
 
 **Vieses (o que cada fonte faz com a verdade):**
@@ -273,7 +273,7 @@ papel colado em muro de porto: claro, impresso, gasto. Junto com o jornal, é o
 **Desenho próprio do jogo.** O cartaz segue a hierarquia comum a cartazes de
 recompensa antigos (título, retrato, nome, valor), mas não copia o cartaz de
 nenhuma obra: sem palavras em inglês, sem o logotipo de nenhuma organização das
-obras, e com o selo próprio da Mesa Alta dos Sete Portos do jogo (rosa dos ventos partida
+obras, e com o selo próprio do Governo Mundial do jogo (rosa dos ventos partida
 em quatro, dentro de um escudo), desenhado no traço do emblema.
 
 ### 7.2 Layout
@@ -312,7 +312,7 @@ de largura mínima.
 | Valor | Número com `B$` no fim, `tabular-nums` | Cinzel 800 | Tinta |
 | Extenso | Valor por extenso | Inter 11–12 px | Tinta 70% |
 | Rodapé | Selo de rank (cores da Art Bible), mar, bando, `BNT-###`, dia de emissão | Inter 11 px | Tinta |
-| Selo | Selo da Mesa Alta dos Sete Portos do jogo | SVG | Sangue, carimbado e levemente torto |
+| Selo | Selo do Governo Mundial do jogo | SVG | Sangue, carimbado e levemente torto |
 
 **Regras de leitura:** o valor é sempre o maior texto depois do título; o nome
 nunca quebra em duas linhas (a fonte encolhe até 70% e, se ainda não couber,
@@ -326,7 +326,7 @@ abrevia o sobrenome); a alcunha some se não houver.
 | **Só vivo** | O Governo quer a pessoa viva (segredo, interrogatório) | Condição em Sangue; jornal comenta o motivo como boato |
 | **Novo valor** | Recompensa subiu | Faixa diagonal "NOVO VALOR" no canto e valor antigo riscado pequeno acima do novo |
 | **Capturado** | Membro preso | Carimbo "CAPTURADO" em Sangue atravessando o retrato |
-| **Recompensa suspensa** | Cargo de Shichibukai ou perdão | Carimbo "SUSPENSA" em tinta; o cartaz fica guardado |
+| **Recompensa suspensa** | Cargo de Corsário do Governo ou perdão | Carimbo "SUSPENSA" em tinta; o cartaz fica guardado |
 | **Dado como morto** | Boato de morte confirmado pelo Governo | Retrato desbotado e faixa preta "DADO COMO MORTO" (pode ser falso) |
 | **Velho** | O cartaz tem mais de 60 dias de jogo sem atualização | Papel mais amarelado, um canto rasgado; só visual |
 

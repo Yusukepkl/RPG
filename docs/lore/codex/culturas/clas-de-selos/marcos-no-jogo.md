@@ -23,7 +23,7 @@
 [mestre] **Se o anterior mudou 2:** Metade dos aprendizes do norte não veio: o canal de lá continua fechado.
 [mestre] **Fim padrão 1:** Um barril trocado se abre no meio da baía de {ilha} e bebe a água em volta. A areia de {2} segura os barcos até o último aprendiz sair. Quem trocou o barril já tinha zarpado.
 [mestre] **Fim melhor 1:** {1} conta as marcas de água nos cascos e acha o barril trocado em {ilha} antes da largada. A prova acaba em festa, e {2} fica até o fim dela.
-[mestre] **Fim pior 1:** Enquanto a baía de {ilha} engole três barcos, alguém leva dois barris de arquivo dos clãs. Os Agentes do Selo Sem Letra nega ter comprado.
+[mestre] **Fim pior 1:** Enquanto a baía de {ilha} engole três barcos, alguém leva dois barris de arquivo dos clãs. A Polícia Secreta do Governo nega ter comprado.
 [mestre] **Ajudar 1:** Revistar os barris com os vigias antes da largada
 [mestre] **Ajudar 4:** Barril por barril, fita por fita. {4} põe a mão na madeira do penúltimo e recua: tem alguma coisa ali com sede.
 [mestre] **Atrapalhar 1:** Vender um passe de juiz a um desconhecido educado
