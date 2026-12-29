@@ -114,7 +114,7 @@ function renderArcsCard() {
 function worstGenerationCrewHtml(sc, mine) {
   return `
     <div class="dossier-card p-3 space-y-1.5 ${mine ? 'border-amber-400/60 md:col-span-2' : ''}">
-      ${illustrationThumb('bandeira', { name: sc.name, look: sc.motto })}
+      ${illustrationThumb('bandeira', { id: sc.id, name: sc.name, look: sc.motto })}
       <div class="flex items-start justify-between gap-2">
         <div class="min-w-0">
           <strong class="text-amber-100 text-sm">${esc(sc.name)}</strong>${mine ? ' <span class="pill !py-0 !px-1.5 !text-[10px] bg-amber-500/20 text-amber-100">seu bando</span>' : ''}
@@ -352,7 +352,8 @@ function renderJogar() {
             ${affinities.map(af => `
               <label class="p-2.5 rounded-lg bg-slate-950/80 border ${draft.affinityId === af.id ? 'border-sky-400/70' : 'border-slate-800'} hover:border-sky-400/50 cursor-pointer flex items-start gap-2">
                 <input type="radio" name="init-affinity" value="${esc(af.id)}" ${draft.affinityId === af.id ? 'checked' : ''} class="mt-0.5">
-                <div>
+                ${illustrationImg('poder', affinityPicture(af).data, 'w-12 h-12 rounded-md border border-slate-700 object-cover shrink-0')}
+                <div class="min-w-0">
                   <strong class="text-slate-100">${esc(af.label)}</strong>
                   <div class="text-[10px] text-slate-400 leading-snug">${esc(af.summary)}</div>
                 </div>
@@ -365,7 +366,8 @@ function renderJogar() {
             ${paths.map(p => `
               <label class="p-2.5 rounded-lg bg-slate-950/80 border ${draft.path === p.id ? 'border-sky-400/70' : 'border-slate-800'} hover:border-sky-400/50 cursor-pointer flex items-start gap-2">
                 <input type="radio" name="init-path" value="${esc(p.id)}" ${draft.path === p.id ? 'checked' : ''} class="mt-0.5">
-                <div>
+                ${illustrationImg('poder', { id: p.id, name: p.name, look: p.summary }, 'w-12 h-12 rounded-md border border-slate-700 object-cover shrink-0')}
+                <div class="min-w-0">
                   <strong class="text-slate-100">${esc(p.name)}</strong> <span class="text-[10px] ${p.rarity === 'comum' ? 'text-slate-400' : 'text-amber-300'}">${esc(pathRarity[p.rarity])}</span>
                   <div class="text-[10px] text-slate-300 leading-snug">${esc(p.summary)}</div>
                   <div class="text-[10px] text-slate-400 leading-snug"><strong>Limite:</strong> ${esc(p.limit)}</div>
@@ -986,7 +988,7 @@ function livingFactionsPanelHtml() {
         const sd = LW.standingWith(f.id);
         return `
         <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 text-xs space-y-1" data-faction="${esc(f.id)}">
-          ${illustrationThumb('bandeira', { name: f.name, look: f.meta })}
+          ${illustrationThumb('bandeira', { id: f.id, name: f.name, look: f.meta })}
           <div class="flex flex-wrap items-center justify-between gap-1">
             <span class="font-bold text-slate-100">${esc(f.name)}</span>
             <span class="flex flex-wrap gap-1">
@@ -1258,13 +1260,16 @@ function renderMundo() {
           </div>
           <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
             ${sl.map(c => `
-              <div data-cr="${c.id}" class="cr-card p-2.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-amber-400/60 cursor-pointer text-xs space-y-0.5">
-                <div class="flex justify-between items-center gap-1">
-                  <strong class="truncate text-slate-100">${esc(c.name)}</strong>
-                  <span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(c.tier)}">${c.tier}</span>
+              <div data-cr="${c.id}" class="cr-card p-2.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-amber-400/60 cursor-pointer text-xs flex items-center gap-2.5">
+                ${illustrationImg('bandeira', crewFlag(c), 'w-12 h-12 rounded-md border border-slate-700 object-cover shrink-0')}
+                <div class="min-w-0 flex-1 space-y-0.5">
+                  <div class="flex justify-between items-center gap-1">
+                    <strong class="truncate text-slate-100">${esc(c.name)}</strong>
+                    <span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(c.tier)}">${c.tier}</span>
+                  </div>
+                  <div class="text-[10px] text-violet-300 truncate">${esc(c.culture)}</div>
+                  <div class="text-[10px] text-slate-400">${esc(c.sea)} · ${c.members} trip. · P${c.power}</div>
                 </div>
-                <div class="text-[10px] text-violet-300 truncate">${esc(c.culture)}</div>
-                <div class="text-[10px] text-slate-400">${esc(c.sea)} · ${c.members} trip. · P${c.power}</div>
               </div>
             `).join('')}
           </div>
@@ -1298,7 +1303,7 @@ function renderMundo() {
           <span class="pill bg-violet-500/20 text-violet-200">${esc(c.culture)}</span>
           <span class="pill bg-amber-500/20 text-amber-200">Poder ${c.power} · ${c.members} trip.</span>
         </div>
-        <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 text-slate-200 leading-relaxed">${esc(c.background)}</div>
+        <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 text-slate-200 leading-relaxed">${illustrationThumb('bandeira', crewFlag(c))}${esc(c.background)}</div>
         <div class="text-[11px] text-amber-300 font-semibold">Recompensa estimada: ${fmtBerries(c.bounty)}</div>
         <div class="space-y-1.5">
           <div class="text-[10px] font-bold uppercase text-emerald-300">Histórico de membros e feitos</div>
@@ -1742,7 +1747,7 @@ function renderMecanicas() {
       </div>
       <div class="card p-4 space-y-2">
         <h3 class="font-bold uppercase text-amber-300">Bichos do mar</h3>
-        ${(state.bestiary || []).map(b => `<div class="p-2 rounded bg-slate-900 border border-slate-800 flex justify-between"><div><strong>${esc(b.name)}</strong><div class="text-[10px] text-slate-400">${esc(b.sea)} · Fraqueza: ${esc(b.weakness)}</div></div><span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(b.tier)}">${b.tier}</span></div>`).join('')}
+        ${(state.bestiary || []).map(b => `<div class="p-2 rounded bg-slate-900 border border-slate-800 flex justify-between gap-2"><div class="min-w-0">${illustrationThumb('criatura', beastPicture(b))}<strong>${esc(b.name)}</strong><div class="text-[10px] text-slate-400">${esc(b.sea)} · Fraqueza: ${esc(b.weakness)}</div></div><span class="pill !py-0 !px-1.5 !text-[9px] ${getTierBadge(b.tier)}">${b.tier}</span></div>`).join('')}
       </div>
       <div class="card p-4 space-y-2">
         <h3 class="font-bold uppercase text-violet-300">Glossário do Mundo</h3>
@@ -1755,6 +1760,16 @@ function renderMecanicas() {
   window.UVP_UNIFIED_PANELS.renderMecanicas(el);
   window.UVP_RULES_AUTHORITY.renderRulesAuthorityPanel(el);
 }
+
+/** O que a imagem de um bicho do diário precisa: o diário guarda só o resumo, e o relato público vem do bestiário. */
+function beastPicture(b) {
+  const lore = window.UVP_LORE_ATLAS;
+  const entry = lore && lore.bestiary.find(x => x.id === b.id || x.name === b.name);
+  return { id: entry ? entry.id : b.id, name: b.name, look: entry ? lore.getPublicView(entry).summary : '', sea: b.sea };
+}
+
+/** Bandeira de um bando do mundo: o códex o conhece pelo código TR. */
+const crewFlag = (c) => ({ id: c.code, name: c.name, look: c.background });
 
 /** Botão das mesas: alto o bastante para o dedo. */
 const DESK_BTN = 'px-3 py-2 rounded border text-[11px] font-semibold';
@@ -3199,6 +3214,7 @@ function renderCrewFullSheetHtml(member) {
           <div class="mt-2 space-y-2">
             ${member.skills.length ? member.skills.map(sk => `
               <div class="p-2 rounded bg-slate-900 border border-slate-800 space-y-0.5 text-[11px]">
+                ${sk.picture ? illustrationThumb(sk.picture.kind, sk.picture.data) : ''}
                 <div class="flex justify-between gap-1"><strong class="text-slate-100">${esc(sk.name)}</strong><span class="pill !py-0 !px-1.5 !text-[9px] bg-amber-500/20 text-amber-200">${esc(sk.status || 'Em formação')}</span></div>
                 ${sheetRowsHtml([['Origem', sk.origin], ['Domínio', sk.domain], ['Custo', sk.cost], ['Limite', sk.limit], ['Contramedida', sk.counter]])}
                 <div class="text-emerald-300/90"><strong>Falta evoluir:</strong> ${esc(sk.toEvolve || '—')}</div>

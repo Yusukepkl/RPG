@@ -1510,6 +1510,11 @@ const CREW_CLASS_COUNTERS = Object.freeze({
   especialista: 'Problema fora do assunto que ele estudou.'
 });
 
+/** Imagem de uma afinidade: a escada de estágios dela no códex, que toda afinidade tem. */
+function affinityPicture(sys) {
+  return { kind: 'poder', data: { id: 'ESTAGIOS-' + sys.id, name: sys.label, look: sys.summary } };
+}
+
 /**
  * Habilidades de um tripulante com origem, custo, limite, contramedida e o que falta para crescer.
  * O ofício vem da classe e do treino; o poder, da afinidade dele. Só leitura.
@@ -1542,6 +1547,7 @@ function crewMemberSkills(m) {
       name: sys.label + (path ? ' · ' + path.name : ''), kind: 'Afinidade', status: stage ? 'Estágio ' + stage.stage + ' · ' + powerStageName(sys.id, stage.stage) : 'Afinidade revelada',
       origin: 'Tradição do mundo: ' + sys.universe,
       domain: techs.map(t => t.name).join(', ') || sys.summary,
+      picture: affinityPicture(sys),
       cost: 'Gasta ' + sys.resource + '.', limit: (path ? path.limit + ' ' : '') + sys.weakness, counter: powerCounterText(sys.id, null),
       toEvolve: stage && stage.stage < POWER_STAGES.length ? 'Cresce com a história dele, até ' + powerStageName(sys.id, stage.stage + 1) + '.' : stage ? 'Estágio máximo.' : 'Mostra mais quando lutar ao lado do capitão.',
       now: eng.memberWeight(m) > 0 ? 'Ativo' : 'Fora de serviço'
@@ -1565,11 +1571,12 @@ function captainSheetSkills() {
     counter: powerCounterText(sy.id, sheet.fruit ? sheet.fruit.type : null),
     toEvolve: (sy.nextStageXp ? 'Maestria ' + sy.xp + '/' + sy.nextStageXp + ' para o próximo estágio.' : 'Estágio máximo.')
       + (sy.gate ? ' ' + sy.gate.text + (sy.gate.held ? ' Treino teimoso também abre essa porta, só que devagar.' : '') : ''),
+    picture: sy.id === 'akuma_no_mi' ? { kind: 'item', data: { name: (sheet.fruit && sheet.fruit.name) || sy.label, kind: 'Akuma no Mi' } } : affinityPicture(POWER_SYSTEMS_12.find(x => x.id === sy.id)),
     now: 'Ativo'
   }));
   if (sheet && sheet.pact) {
     const pact = powerPactOf(sheet.affinityId);
-    skills.push({ name: sheet.pact.name, kind: 'Pacto', status: 'Selado', origin: 'Aceito no dia ' + sheet.pact.day + ', quando não havia mais o que perder.', domain: pathTechniques(pact).map(t => t.name).join(', '), cost: 'Uma parte da reserva de energia, para sempre.', limit: sheet.pact.price, counter: '', toEvolve: 'Pacto não cresce. Ele cobra.', now: 'Ativo' });
+    skills.push({ name: sheet.pact.name, picture: { kind: 'poder', data: { id: pact.id, name: pact.name, look: pact.offer } }, kind: 'Pacto', status: 'Selado', origin: 'Aceito no dia ' + sheet.pact.day + ', quando não havia mais o que perder.', domain: pathTechniques(pact).map(t => t.name).join(', '), cost: 'Uma parte da reserva de energia, para sempre.', limit: sheet.pact.price, counter: '', toEvolve: 'Pacto não cresce. Ele cobra.', now: 'Ativo' });
   }
   skills.push({ name: 'Combate Corpo a Corpo', kind: 'Técnica', status: 'Em formação', origin: 'Treino e briga de convés.', domain: 'Base física, separada dos poderes.', cost: 'Fôlego e desgaste físico.', limit: 'Cansaço e lesões reduzem a força.', counter: 'Corpo intangível e entidade amaldiçoada não sentem o punho.', toEvolve: 'Refinar a luta em cena.', now: 'Ativo' });
   return skills;
