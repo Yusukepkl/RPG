@@ -300,6 +300,106 @@
     "RUN-BST-lobo-espreitador": {
       "nome": "Lobo Ronda-Fogueira",
       "trocar": []
+    },
+    "RUN-BST-poro-poderoso": {
+      "nome": "Bode-Anão do Norte",
+      "trocar": []
+    },
+    "RUN-BST-yeti-gelido": {
+      "nome": "Gigante-da-Lapa Branco",
+      "trocar": []
+    },
+    "RUN-BST-poro-parrudo": {
+      "nome": "Lontrinha de Pátio",
+      "trocar": []
+    },
+    "RUN-BST-demonio-da-sombra": {
+      "nome": "Puxa-Capa de Raiz",
+      "trocar": []
+    },
+    "RUN-BST-sabio-do-zefiro": {
+      "nome": "Mocho-de-Bambu",
+      "trocar": []
+    },
+    "RUN-BST-escamossauro": {
+      "nome": "Lagarto-de-Casca Densa",
+      "trocar": []
+    },
+    "RUN-BST-o-empireo": {
+      "nome": "Serpe-de-Fumaça Clara",
+      "trocar": []
+    },
+    "RUN-BST-cria-preciosa": {
+      "nome": "Aranha-de-Bota Fina",
+      "trocar": []
+    },
+    "RUN-BST-anfitria-aracnidea": {
+      "nome": "Mãe-de-Saco Branca",
+      "trocar": []
+    },
+    "RUN-BST-poro-carinhoso": {
+      "nome": "Cão-de-Lã de Guarita",
+      "trocar": []
+    },
+    "RUN-BST-aranha-domestica": {
+      "nome": "Aranha-de-Caibro",
+      "trocar": []
+    },
+    "RUN-BST-robo-de-montagem": {
+      "nome": "Estivador de Lata",
+      "trocar": []
+    },
+    "RUN-BST-poro-audacioso": {
+      "nome": "Furão-de-Oficina",
+      "trocar": []
+    },
+    "RUN-BST-espectro-da-nevoa": {
+      "nome": "Puxa-Remo de Brejo",
+      "trocar": []
+    },
+    "RUN-BST-poro-sinistro": {
+      "nome": "Gambá-de-Musgo",
+      "trocar": []
+    },
+    "RUN-BST-terror-aracnideo": {
+      "nome": "Patuda-de-Brejo",
+      "trocar": []
+    },
+    "RUN-BST-predadora-desenfreada": {
+      "nome": "Caranguejeira-de-Estiva",
+      "trocar": []
+    },
+    "RUN-BST-crocolito-ancestral": {
+      "nome": "Jacaré-de-Laje",
+      "trocar": []
+    },
+    "RUN-BST-poro-saqueador": {
+      "nome": "Sagui-de-Porão",
+      "trocar": []
+    },
+    "RUN-BST-colecionadora-de-naufragios": {
+      "nome": "Casco-Andante de Âncora",
+      "trocar": []
+    },
+    "RUN-BST-estatua-de-macaco": {
+      "nome": "Sapo-de-Pavio",
+      "trocar": []
+    },
+    "RUN-BST-olho-abissal": {
+      "nome": "Enguia-de-Lanterna",
+      "trocar": []
+    },
+    "RUN-BST-a-fera-submarina": {
+      "nome": "Cação-de-Sino",
+      "trocar": []
+    },
+    "RUN-BST-devorador-das-profundezas": {
+      "nome": "Boca-de-Chalupa",
+      "trocar": []
+    },
+    "RUN-BST-submiaurino": {
+      "nome": "Barrica-de-Periscópio",
+      "trocar": []
     }
   }
 }
