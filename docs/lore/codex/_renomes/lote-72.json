@@ -1,0 +1,135 @@
+{
+  "lote": 72,
+  "nomes": {
+    "RUN-BST-felpudinhos-ferozes": {
+      "nome": "Texugos-de-Pua",
+      "trocar": [
+        "Felpudinhos"
+      ]
+    },
+    "RUN-BST-estudioso-do-portal": {
+      "nome": "Tico-de-Bússola",
+      "trocar": []
+    },
+    "RUN-BST-falcoleao-cristado": {
+      "nome": "Carcará-de-Crina",
+      "trocar": [
+        "Falcoleão"
+      ]
+    },
+    "RUN-BST-garrafiada-gelida": {
+      "nome": "Roncador-da-Tundra",
+      "trocar": [
+        "Garrafiada"
+      ]
+    },
+    "RUN-BST-sauriano-glacial": {
+      "nome": "Teiú-de-Fenda",
+      "trocar": []
+    },
+    "RUN-BST-trovoado-cristalino": {
+      "nome": "Carneiro-de-Bobina",
+      "trocar": []
+    },
+    "RUN-BST-courosseo-de-tres-caudas": {
+      "nome": "Chicote-de-Laje",
+      "trocar": [
+        "Courósseo"
+      ]
+    },
+    "RUN-BST-anura-e-froop": {
+      "nome": "Bochecha e Parafuso",
+      "trocar": [
+        "Anura",
+        "Froop"
+      ]
+    },
+    "RUN-BST-filhote-pakaa": {
+      "nome": "Pinta-de-Oásis",
+      "trocar": [
+        "Pakaa"
+      ]
+    },
+    "RUN-BST-aurora-alucinati": {
+      "nome": "Mariposa-de-Vitral",
+      "trocar": [
+        "Alucinati"
+      ]
+    },
+    "RUN-BST-aracnideo-necrotico": {
+      "nome": "Aranha-de-Fossa",
+      "trocar": []
+    },
+    "RUN-BST-caranguejeira-fiandeira": {
+      "nome": "Aranha-de-Caniço",
+      "trocar": []
+    },
+    "RUN-BST-portia-a-peculiar": {
+      "nome": "Zabelê, a Revirada",
+      "trocar": [
+        "Portia"
+      ]
+    },
+    "RUN-BST-sefirsa-flagelo-das-profundezas": {
+      "nome": "Murçala, Espinho-da-Quilha",
+      "trocar": [
+        "Sefirsa"
+      ]
+    },
+    "RUN-BST-dragao-das-nuvens": {
+      "nome": "Dragão-de-Barlavento",
+      "trocar": []
+    },
+    "RUN-BST-alatis-o-imponente": {
+      "nome": "Garbo, o Peito-de-Latão",
+      "trocar": [
+        "Alatis"
+      ]
+    },
+    "RUN-BST-rhond-a-serpente-de-magma": {
+      "nome": "Sifão, a Víbora-de-Forno",
+      "trocar": [
+        "Rhond"
+      ]
+    },
+    "RUN-BST-cao-das-neves-yadulskiano": {
+      "nome": "Perdigueiro-de-Geleira",
+      "trocar": [
+        "Yadulskiano",
+        "Yadulski"
+      ]
+    },
+    "RUN-BST-boadir-do-gelo-preto": {
+      "nome": "Cobalto, o Bico-de-Vidro",
+      "trocar": [
+        "Boadir"
+      ]
+    },
+    "RUN-BST-dragao-do-oceano": {
+      "nome": "Dragão-de-Ressaca",
+      "trocar": []
+    },
+    "RUN-BST-heisho-concha-do-mundo": {
+      "nome": "Tucum, a Ilha-de-Casco",
+      "trocar": [
+        "Heisho"
+      ]
+    },
+    "RUN-BST-arauto-da-convergencia-celestial": {
+      "nome": "Faroleiro-das-Alturas",
+      "trocar": []
+    },
+    "RUN-BST-dragao-das-gemas-docil": {
+      "nome": "Serpe-de-Drusa",
+      "trocar": []
+    },
+    "RUN-BST-cospe-fogo-enfurecido": {
+      "nome": "Papo-de-Fornalha",
+      "trocar": []
+    },
+    "RUN-BST-reptilio-farpado": {
+      "nome": "Lagarto-de-Anzol",
+      "trocar": []
+    }
+  }
+}
