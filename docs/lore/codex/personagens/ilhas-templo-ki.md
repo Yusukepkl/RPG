@@ -819,3 +819,1302 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Voz:** Funde sinos dourados pequenos e conserta braçadeiras pesadas de treino no pátio.
 **Aparência:** Homem forte de pele retinta, braços largos brilhando de suor, avental escuro grosso gasto e tenaz metálica apoiada junto a pequeno sino de latão em pátio claro.
 **Fonte:** adaptacao/ilhas-templo-ki
+## TKI-ORG-31 — Gerson Taboada
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Varredor de pátio e cobrador de entrada que organiza a fila de lutadores novatos no cais da arena aberta.
+**Aparência:** Humano de meia-idade, baixo e enxuto, pele morena curtida pelo sol, mãos marcadas por cabo de vassoura e calça de algodão cinza enrolada até as canelas. Usa camisa branca sem manga manchada de cal e sandália de borracha gasta encostado na mureta caiada do Porto do Sino Dourado.
+**Ilha:** Porto do Sino Dourado
+**Facção:** Mesa da Arena de Areia
+**Escola e sistema:** `Palma de Onda Direta` (`ki`)
+**Laços:** Troca bom-dia cedo com Heber Dias sobre o estado do tablado e aceita espetinho fiado de Kika Monteiro nos dias de luta cheia.
+**Voz:** Rápida e rabugenta de porteiro cansado; bate duas vezes o cabo da vassoura na laje seca antes de deixar alguém passar.
+**Fonte:** criação do jogo
+- "Quem riscar a linha de cal antes da hora paga balde d'água pra turma inteira. Volta pra fila."
+- "O Sino já tocou faz tempo e teu calção tá ao contrário. Arruma isso na sombra."
+
+## TKI-ORG-32 — Neide Cordeiro
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Instrutora de vara curta que corrige postura de pescadores e rapazes da praia entre o vai e vem das jangadas.
+**Aparência:** Humana de trinta e poucos anos, ombros firmes e cabelos pretos amarrados num lenço azul-claro, pele dourada de praia e antebraços calejados pelo atrito de bambu seco. Veste quimono leve de algodão cru com faixa marrom estreita na cintura diante das estacas de madeira da Ilhota do Casco de Tartaruga.
+**Ilha:** Ilhota do Casco de Tartaruga
+**Facção:** Independente (discípula de praia)
+**Escola e sistema:** `Jogo de Vara e Giro` (`ki`)
+**Laços:** Pega linha velha de costura com Dulce Pacheco para reforçar a ponta da vara e respeita os sermões bem-humorados de Sabino Calixto.
+**Voz:** Seca, risonha e de comando curto; gira o bastão uma vez entre os dedos e bate a ponta no casco virado da areia.
+**Fonte:** criação do jogo
+- "Cotovelo colado na costela ou esse bambu vira espeto de peixe. Respira fundo e tenta de novo."
+- "Jangada sem remo volta remando na mão. Com vara frouxa na luta é a mesma vergonha."
+
+## TKI-ORG-33 — Norberto Uchoa
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Guardião de cisterna e mestre de alongamento corporal que protege nascentes doces contra saqueadores de carga.
+**Aparência:** Verdante alto e ossudo, pele verde-lodo lisa e úmida, olhos âmbar bem abertos e sulcos nítidos nos antebraços onde o tecido muscular cede e estica. Veste túnica branca simples presa por cinto de couro cru e sandálias de palha fina diante dos tanques de pedra clara do Santuário da Cascata Escarpado.
+**Ilha:** Santuário da Cascata Escarpado
+**Facção:** Junta do Coqueiral Fundo
+**Escola e sistema:** `Método do Estiramento Verde` (`ki`)
+**Laços:** Guarda respeito antigo pelos ensinamentos de água mansa de Omir e repassa brotos resistentes ao cuidado de Noro Plantador.
+**Voz:** Grave, pausada e quase sem emoção; apoia a palma aberta na pedra molhada até o braço parecer crescer um dedo.
+**Fonte:** criação do jogo
+- "Água boa não se grita nem se desperdiça em aposta de cais. Bebe o suficiente e fecha a comporta."
+- "O braço estica até onde o fôlego deixa. Força demais e o ombro não volta até amanhã."
+
+## TKI-ORG-34 — Eunice Talavera
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Forjadora de anilhas pesadas e sparring veterana que prepara tripulantes teimosos para aguentar o ar seco da cratera.
+**Aparência:** Caudana compacta e maciça, pele bronzeada sempre quente ao toque, cauda grossa coberta de pelo castanho-escuro saindo livre sobre a calça de lona parda. Usa colete sem manga cinza, tiras de couro nos punhos e botas curtas poeirentas encostada nas placas de ferro da Cratera do Punho do Céu.
+**Ilha:** Cratera do Punho do Céu
+**Facção:** Independente (mestra de forja e treino)
+**Escola e sistema:** `Forja de Lastro Pesado` (`ki`)
+**Laços:** Compra tecido grosso que não rasga no vento quente com Dalva Marques e já trocou golpes duros com Rômulo Desertor.
+**Voz:** Áspera e direta, sem paciência para lamento; enrola a própria cauda no punho esquerdo quando vai demonstrar o peso de uma barra.
+**Fonte:** criação do jogo
+- "Se o joelho treme com bracelete vazio, sai da minha eira antes de quebrar a tábua."
+- "Traz o peixe grande depois do treino. Calor no couro cobra prato cheio ou derruba no primeiro salto."
+
+## TKI-ORG-35 — Alceu Mamede
+`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Vigia noturno de trilha gelada que rastreia intrusos escondendo o próprio fôlego atrás dos pinheiros carregados de neve.
+**Aparência:** Buziano esguio e ereto, pele fria cor de madrepérola com placas opacas nas costas das mãos e veios azulados bem marcados no pescoço sob a gola alta. Usa casaco escuro de lã pesada, botas forradas de couro grosso e gorro cinza entre os troncos brancos da Vila Jingle (Encostas de Neve).
+**Ilha:** Vila Jingle (Encostas de Neve)
+**Facção:** Vigias do Telhado do Vento
+**Escola e sistema:** `Freio de Rastro Vital` (`ki`)
+**Laços:** Entrega recados lacrados a Fabiana Mensageira quando o vento fecha o porto e compra lenha rachada direto de Ítalo Lenhador.
+**Voz:** Baixa, calma e quase sem vapor na boca; segura o próprio pulso contra o pescoço para ouvir o ritmo do sangue.
+**Fonte:** criação do jogo
+- "Gente barulhenta denuncia posição a uma légua na neve limpa. Fecha o peito e pisa no rastro da pedra."
+- "Frio não é inimigo quando a pele já nasce gelada. Inimigo é patrulha com ouvido solto."
+
+## TKI-ORG-36 — Berenice Lobato
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Equilibrista de telhado e instrutora de salto curto que corrige a queda de recrutas no porto de areia.
+**Aparência:** Pulsana baixa e firme, cabeça lisa com três sinais naturais em arco discreto na testa, peito compacto e palmas sempre quentes mesmo no vento da tarde. Veste camisa cinza de mangas enroladas, calça larga preta e faixa ocre na cintura apoiada nos caibros do telhado do Porto do Sino Dourado.
+**Ilha:** Porto do Sino Dourado
+**Facção:** Mesa da Arena de Areia
+**Escola e sistema:** `Prática do Pouso Alto` (`ki`)
+**Laços:** Mede o passo em treinos antigos com Aldo Seixas e encomendou uma braçadeira leve nova com Ademar Ferreiro.
+**Voz:** Econômica, ritmada e quase muda ao pousar; alinha os calcanhares no fio da telha antes de responder qualquer pergunta.
+**Fonte:** criação do jogo
+- "Quem bate o pé com barulho no pouso anuncia onde vai quebrar o tornozelo. Desce leve como fumaça."
+- "Não precisa olhar pra baixo. O telhado aguenta meu peso e ainda sobra pro seu orgulho."
+
+## TKI-ORG-37 — Anísio Pedrosa
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Fritador de bolinho de peixe e dono de quiosque que roda bastão de cozinha para afastar briga bêbada perto da arena.
+**Aparência:** Faunino atarracado com focinho curto de cão-do-mar, pelo grosso cor de canela salpicado de farinha, mãos largas de almofadas calejadas que viram escumadeira quente sem queimar. Usa avental verde desbotado sobre camisa branca curta e chinelo de couro gasto atrás da chapa fumegante da Arena do Torneio Mundial.
+**Ilha:** Arena do Torneio Mundial
+**Facção:** Independente (comerciante do cais)
+**Escola e sistema:** `Jogo de Vara e Giro` (`ki`)
+**Laços:** Vende almoço adiantado a Geraldo Juiz nos dias de chave cheia e disputa freguesia rindo com Patrícia Cozinheira.
+**Voz:** Mole, bem-humorada e de feira cheia; gira a escumadeira de ferro sobre a barriga antes de empurrar o prato quente.
+**Fonte:** criação do jogo
+- "Briga fora da linha só quebra banco e esfria meu óleo. Compra dois bolinhos ou cai fora da barraca."
+- "Lutador de estômago vazio cai no primeiro empurrão. Come antes de assinar teu nome na lousa."
+
+## TKI-ORG-38 — Celso Quintela
+`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Remador de bote de vigia que mantém o barco parado na correnteza sem fazer barulho perto dos recifes.
+**Aparência:** Humano magro e seco, pele queimada de vento salgado, ombros caídos pelo peso constante dos remos e cabelos castanhos curtos colados de maresia. Veste camiseta de linho surrado, bermuda azul escura e sandálias atadas com barbante dentro de um escaler raso no Recife do Coral Oculto.
+**Ilha:** Recife do Coral Oculto
+**Facção:** Independente (vigia de enseada)
+**Escola e sistema:** `Freio de Rastro Vital` (`ki`)
+**Laços:** Aprendeu a acalmar a respiração num barco de passagem com Tito Gandra e troca peixe seco por parafina com gente do cais.
+**Voz:** Quieta, cansada e atenta ao barulho da água; deixa a palma aberta flutuando a um dedo do remo para não bater madeira.
+**Fonte:** criação do jogo
+- "Se a água estala na pá, o cobrador do recife acorda na hora. Segura o fôlego e desliza."
+- "Não me importa quem tá fugindo. Se pagar o sal e não afundar meu bote, atravesso antes da maré."
+
+## TKI-ORG-39 — Iracema Fagundes
+`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Correio de encosta que salta de pedra em pedra carregando latas de óleo de lâmpada e cartas de pescadores.
+**Aparência:** Humana esguia e rija, pele parda marcada de poeira vermelha, trança grossa batendo na nuca e joelhos firmes de quem sobe falésia todo dia. Veste calça de brim leve, camisa amarela fechada e bolsa tiracolo de lona encerada nas lajes quentes do Pontal das Gaivotas Alto.
+**Ilha:** Pontal das Gaivotas Alto
+**Facção:** Vigias do Telhado do Vento
+**Escola e sistema:** `Prática do Pouso Alto` (`ki`)
+**Laços:** Troca mapas de corrente de ar com Clarice Ventura e carrega peças pequenas de encomenda para Márcio Técnico.
+**Voz:** Apressada, clara e de fôlego curto; bate no fecho da bolsa de lona antes de firmar o joelho para o próximo pulo.
+**Fonte:** criação do jogo
+- "Carta molhada perde endereço e vira briga de família. Sai da borda que eu vou descer direto."
+- "O vento sul empurra de lado hoje. Calcula o salto um palmo pra direita ou abraça o cacto."
+
+## TKI-ORG-40 — Bento Araripe
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Curador de braço quebrado e guarda de ancoradouro silencioso nas falésias de neblina do Novo Mundo.
+**Aparência:** Verdante alto de ossatura angulosa, pele verde-lodo sem marca nem pelo, olhos castanhos fundos e sulcos largos nos pulsos que fecham cortes pequenos com suor frio. Veste capa simples cinza sobre túnica bege sem adorno, apoiando o pé descalço na rocha lisa do Fondeadouro dos Pescadores Silencioso.
+**Ilha:** Fondeadouro dos Pescadores Silencioso
+**Facção:** Junta do Coqueiral Fundo
+**Escola e sistema:** `Método do Estiramento Verde` (`ki`)
+**Laços:** Escuta relatos velhos sobre a guerra de águas com Zaren e manda remédios de raiz para Velo Curador.
+**Voz:** Lenta, seca e segura; estala os nós alongados dos dedos antes de puxar uma tala de madeira do cinto.
+**Fonte:** criação do jogo
+- "Osso torto não se cura com grito nem com bebida forte. Segura o dente fechado e deixa o braço no lugar."
+- "Quem atraca aqui com intenção suja sente o peso na água antes da corda tocar o mourão."
+
+## TKI-ORG-41 — Osvaldo Távora
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Carpinteiro de trapiche e lutador de feira que testa a força dos pilares na palma antes do torneio começar.
+**Aparência:** Caudano baixo e muito largo, peito cheio, cauda peluda parda enrolada frouxa no cinto de pano azul e pele escura quente de tanto sol e serrote. Usa camisa de flanela sem manga aberta no peito, calça arremangada e cinto de pregos diante das toras molhadas da Enseada da Bruma Serena.
+**Ilha:** Enseada da Bruma Serena
+**Facção:** Mesa da Arena de Areia
+**Escola e sistema:** `Palma de Onda Direta` (`ki`)
+**Laços:** Discute rindo sobre força de punho com Ramiro Freitas e entrega pratos enormes de farofa na banca de Kika Monteiro.
+**Voz:** Rouca, brincalhona e firme; sacode a ponta da cauda pra tirar pó de serra antes de espalmá-la na tora.
+**Fonte:** criação do jogo
+- "Se essa viga aguentar um sopro quente da minha mão, aguenta o resto da torcida pulando em cima."
+- "Deixa a cauda em paz se não quer dormir sentado no barro. Respeito começa na fila da madeira."
+
+## TKI-ORG-42 — Zélia Peçanha
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Navegadora de correnteza alta que lê nuvem de tempestade e guia barcaças leves sobre recifes agudos.
+**Aparência:** Buziana esguia de pele cor de marfim opaco, casca espessa de búzio nos ombros e nas canelas e veios violetas pulsando fracos perto das têmporas. Usa jaqueta curta cinza sem botões, calça de pano grosso e botas amarradas junto ao parapeito de corda do Pico do Falcão Pacífico.
+**Ilha:** Pico do Falcão Pacífico
+**Facção:** Oficinas do Casco Dobrável
+**Escola e sistema:** `Prática do Pouso Alto` (`ki`)
+**Laços:** Confia nas notas de motor escritas por Simone Engenheira e já salvou caixas de ferramenta após uma queda de Rodolfo Piloto.
+**Voz:** Nítida, fria e sem enfeite; aponta com o dorso duro da mão para a linha cinza das nuvens antes de soltar a amarra.
+**Fonte:** criação do jogo
+- "Vento de travessia vira sem avisar o timoneiro. Quem não sabe pousar leve acaba pescando o próprio leme."
+- "Não liga essa turbina perto da falésia. O barulho racha pedra solta e joga meu almoço na água."
+
+## TKI-ORG-43 — Hélio Alcoforado
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Contínuo de oficina e guarda de galpão que apaga qualquer sinal de presença quando rondas piratas se aproximam do cais.
+**Aparência:** Pulsano de baixa estatura, cabeça lisa brilhando de suor com três sinais discretos alinhados verticalmente na testa e orelhas levemente pontudas. Veste macacão cáqui folgado cheio de bolsos costurados à mão e sapatos macios sem salto perto das estantes metálicas do Cais do Coral Branco.
+**Ilha:** Cais do Coral Branco
+**Facção:** Oficinas do Casco Dobrável
+**Escola e sistema:** `Freio de Rastro Vital` (`ki`)
+**Laços:** Faz reparo fino junto de Humberto Mecânico e avisa Talita Repórter quando alguma carga estranha chega fora do manifesto.
+**Voz:** Quase sussurrada e precisa; sopra devagar pelas narinas fechadas e encosta as costas contra a porta de ferro.
+**Fonte:** criação do jogo
+- "Cala o passo e apaga a lanterna. Aquele barco lá fora veio cobrar taxa sem papel assinado."
+- "Quando minha respiração para de fazer chiado, até cachorro da doca passa reto sem cheirar nada."
+
+## TKI-ORG-44 — Cremilda Regadas
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Carregadora de sacas de sal e estivadora que treina perna e lombar subindo prancha escorregadia o dia todo.
+**Aparência:** Faunina robusta com bico escuro curto de ave costeira e plumagem densa cinza-chumbo nas espáduas e nos braços fortes, mãos largas com almofadas firmes que não escorregam no sal molhado. Usa regata azul-marinho gasta, calça grossa de lona e faixa vermelha apertada na barriga sobre o trapiche do Cabo da Baleia Velho.
+**Ilha:** Cabo da Baleia Velho
+**Facção:** Independente (estivadora do porto)
+**Escola e sistema:** `Forja de Lastro Pesado` (`ki`)
+**Laços:** Carrega peixe salgado nos carregamentos de Zeca Pescador e cobra frete justo nas descargas de Edson Barqueiro.
+**Voz:** Sonora, franca e cortada pelo riso; bate uma saca pesada na palma aberta para acertar o equilíbrio no ombro.
+**Fonte:** criação do jogo
+- "Quem tem coluna mole não aguenta duas voltas na maré baixa. Sobe com o joelho dobrado e deixa de gemer."
+- "Meu bico aguenta vento e fumaça, mas não aguenta gente enrolando na fila do peso."
+
+## TKI-ORG-45 — Dário Cançado
+`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Lenhador e vigia de fogueira comunitária que usa cabo de freixo para quebrar gelo na calha da vila.
+**Aparência:** Humano de ombros largos e estatura média, pele clara rosada pelo vento frio, barba curta grisalha e dedos grossos marcados por rachadura de lenha. Usa casaco grosso de lã parda, cachecol xadrez gasto e luvas sem dedo segurando um cajado comprido diante da praça nevada da Vila Jingle (Encostas de Neve).
+**Ilha:** Vila Jingle (Encostas de Neve)
+**Facção:** Independente (morador da praça)
+**Escola e sistema:** `Jogo de Vara e Giro` (`ki`)
+**Laços:** Compra gorro de reserva com Sueli Costureira e divide o caldo quente no fim do turno com Ítalo Lenhador.
+**Voz:** Arrastada, boa-praça e curta; esfrega o cabo de freixo no calcanhar para limpar o gelo antes de falar.
+**Fonte:** criação do jogo
+- "O fogo apaga num piscar se o vento virar do lado da mata. Empresta o machado ou traz mais casca seca."
+- "Não sei brigar igual povo de torneio, mas quebrar gelo na calha ninguém faz mais direito que eu."
+
+## TKI-ORG-46 — Lúcia Carvalhais
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Instrutora veterana de combate aberto que barra valentão de cais e prepara jovens para a chave principal.
+**Aparência:** Humana madura e musculosa, pele retinta brilhando seca ao sol da tarde, cabelo crespo curto bem rente e calos duros cruzando as palmas e as bases dos pulsos. Veste calça larga branca, faixa vermelha gasta e camisa preta justa de tecido leve junto à borda de pedra do Atol do Marinheiro Negro.
+**Ilha:** Atol do Marinheiro Negro
+**Facção:** Mesa da Arena de Areia
+**Escola e sistema:** `Palma de Onda Direta` (`ki`)
+**Laços:** Já trocou conselhos sobre defesa limpa com Débora Balbino e admira a teimosia disciplinada de Arlindo Monge.
+**Voz:** Grave, segura e sem sobra; fecha a mão em concha e estala os tendões do pulso antes de abrir a postura.
+**Fonte:** criação do jogo
+- "Soco desesperado só cansa o braço e entrega o flanco. Empurra com a base do pé e segura o ar."
+- "Aqui no atol ninguém ganha respeito por grito alto. Mostra o calo da palma e depois a gente conversa."
+
+## TKI-ORG-47 — Juvenal Porciúncula
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Hortelão de algas e consertador de cisterna que vive isolado numa enseada calma longe do barulho das feiras.
+**Aparência:** Verdante alto e curvo de trabalhar agachado, pele verde-lodo macia e sem pelos, rosto anguloso tranquilo e olhos âmbar atentos sob sombra de chapéu de palha raso. Usa calça cinza simples, camisa sem botões de algodão fino e sandália de fibra entre as leiras úmidas de Santuário do Vagalume Oculto.
+**Ilha:** Santuário do Vagalume Oculto
+**Facção:** Junta do Coqueiral Fundo
+**Escola e sistema:** `Método do Estiramento Verde` (`ki`)
+**Laços:** Escuta notícias do mar trazidas por Vitorino Gama e entrega ervas úmidas para remédio de Nilda Leiteira.
+**Voz:** Mansa, calma e de pausas longas; lava o barro do antebraço num balde claro antes de erguer o rosto.
+**Fonte:** criação do jogo
+- "O povo da feira acha que pele verde é feitiço. Só preciso de água doce e que não pisem no meu canteiro."
+- "Se a cerca cair na tempestade, meu braço alcança o mourão da outra ponta sem molhar a barra da calça."
+
+## TKI-ORG-48 — Teodoro Vilhena
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Caçador de fera costeira e treinador duro que testa o limite físico de novatos na encosta vermelha.
+**Aparência:** Caudano forte de tronco quadrado, cicatriz curta no queixo, pele curtida sempre quente e cauda espessa grafite solta atrás da armadura leve de couro escuro. Veste faixas gastas nos antebraços, calça grossa cinza e botas pesadas firmes nas pedras quentes do Pico dos Guerreiros do Sul.
+**Ilha:** Pico dos Guerreiros do Sul
+**Facção:** Independente (veterano das encostas)
+**Escola e sistema:** `Forja de Lastro Pesado` (`ki`)
+**Laços:** Troca provocações secas sobre treino pesado com Vasco Caires e reconhece a garra teimosa de Gael Guerreiro.
+**Voz:** Cortada, seca e provocadora; apoia o pé dianteiro numa pedra solta e cruza os braços sobre o peito quente.
+**Fonte:** criação do jogo
+- "Se tá com medo do primeiro tombo, desce pro barco e vai lavar vela. Aqui em cima ninguém recolhe choro."
+- "O vento da falésia já derruba fraco sem eu erguer a mão. Aguenta de pé até o sol cair."
+
+## TKI-ORG-49 — Evaristo Lacerda
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Desertor de navio cobrador que hoje vigia passagens estreitas e vende aviso discreto a contrabandistas que ajudam vilas pobres.
+**Aparência:** Buziano alto de porte ereto, pele de madrepérola marcada de sal frio, casca dura opaca cobrindo canelas e ombros e veios azul-escuro saltados no pescoço magro. Veste capa curta parda sobre gibão fechado preto e cinto gasto sem fivela brilhante nas lajes estreitas do Vale dos Imperadores de Ki.
+**Ilha:** Vale dos Imperadores de Ki
+**Facção:** Independente (ex-cobrador desertor)
+**Escola e sistema:** `Freio de Rastro Vital` (`ki`)
+**Laços:** Evita patrulhas ligadas a Belchior Toledo e repassa pistas sobre comboios de arrecadação para Brenda Batedora.
+**Voz:** Fria, seca e sem riso; desliza dois dedos na casca dura do ombro para calar o chiado do vento na capa.
+**Fonte:** criação do jogo
+- "Eu vesti branco demais tempo pra saber onde o cobrador olha primeiro. Esconde a lanterna e cola no paredão."
+- "Se o teu peito faz barulho de medo, o barco de lá de baixo escuta antes da vela virar."
+
+## TKI-ORG-50 — Núbia Gurgel
+`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Guardadora de mirante e sinaleira de bandeira que avisa baleeiros sobre banco de gelo e rajada de vento.
+**Aparência:** Pulsana baixa e atenta, cabeça lisa com três sinais naturais pequenos em arco claro na testa, ombros rijos e mãos quentes envolvidas em mitenes de lã grossa. Veste túnica cinza acolchoada, cinto de couro cru e botas de feltro junto às bandeiras de sinalização da Península do Fogo Morto Luminosa.
+**Ilha:** Península do Fogo Morto Luminosa
+**Facção:** Vigias do Telhado do Vento
+**Escola e sistema:** `Prática do Pouso Alto` (`ki`)
+**Laços:** Segue o método silencioso de escadaria ensinado por Joice Monja e manda avisos de gelo para Clodoaldo Sentinela.
+**Voz:** Concisa, calma e nítida contra o vento; solta o barbante da bandeira vermelha só depois de contar três respiros curtos.
+**Fonte:** criação do jogo
+- "Bandeira alta quer dizer mar livre lá fora. Não me pergunta por que tá azul se teu timoneiro dormiu."
+- "Escorreguei uma vez nesse gelo quando era pequena. Depois disso aprendi a cair de pé até de olho fechado."
+
+## TKI-ORG-51 — Astolfo Rabelo
+`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Mestre de remo e segurança de píer que afasta cobrador abusado com palmada curta que sacode prancha.
+**Aparência:** Faunino compacto com focinho curto cinza-escuro e pelo grosso em tom de creme sujo nas bochechas e nos antebraços fortes, pernas curtas bem plantadas mesmo em trapiche balançando. Usa camisa branca sem manga manchada de piche, bermuda escura e cinto de corda grossa no Porto do Salitre Sagrado.
+**Ilha:** Porto do Salitre Sagrado
+**Facção:** Independente (guarda de píer)
+**Escola e sistema:** `Palma de Onda Direta` (`ki`)
+**Laços:** Respeita a maneira direta de Edson Barqueiro e troca receitas de caldo de peixe com Patrícia Cozinheira.
+**Voz:** Grossa, bem-humorada e de pouca paciência; bate a almofada da palma esquerda na própria coxa para marcar o passo.
+**Fonte:** criação do jogo
+- "Perna firme no convés vale mais que pulo bonito na praia. Encosta a bota aqui e vê se segura."
+- "Ninguém cobra taxa de sal na minha prancha sem recibo carimbado. Pega seu bote e dá a volta."
+
+## TKI-ORG-52 — Getúlio Sarmento
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Ferreiro de dobradiça pesada e lutador teimoso que guarda a ponte de acesso às caldeiras do porto.
+**Aparência:** Humano de peito cheio e antebraços curtos, pele clara manchada de fuligem seca, bigode ralo castanho e nós dos dedos inchados de tanto segurar martelo de pena. Usa avental de couro cinza sobre camisa preta furada e sapatos ferrados na entrada esfumaçada da Ilha dos Androides de Ferro.
+**Ilha:** Ilha dos Androides de Ferro
+**Facção:** Oficinas do Casco Dobrável
+**Escola e sistema:** `Forja de Lastro Pesado` (`ki`)
+**Laços:** Debate peso de liga metálica com Humberto Franco e entrega rebites quentes à bancada de Cíntia Guardiã.
+**Voz:** Seca, ruidosa e de oficina; bate o martelo uma vez na bigorna antes de encarar quem quer passagem.
+**Fonte:** criação do jogo
+- "Ferro não mente quando esfria. Se a solda abriu na maré, foi mão mole ou calor mal dosado."
+- "Não mexe na prensa quente com camisa solta. Depois sobra pra mim catar botão no ralo."
+
+## TKI-ORG-53 — Olímpia Valadares
+`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Curandeira de ossos deslocados e aprendiz de flexão muscular que atende estivadores depois do turno.
+**Aparência:** Humana de trinta anos, esguia e ágil, pele oliva clara com sardas nos ombros, cabelo preto num coque frouxo e mãos sempre untadas de erva verde. Usa blusa branca larga, saia-calça cinza presa com cordão e chinelo plano sob o toldo gasto do Monte do Horizonte Sereno.
+**Ilha:** Monte do Horizonte Sereno
+**Facção:** Independente (atendimento de porto)
+**Escola e sistema:** `Método do Estiramento Verde` (`ki`)
+**Laços:** Aprendeu a puxar junta deslocada sem ferir tendão com notas trazidas de Velo Curador e escuta boatos de Marilda Botânica.
+**Voz:** Mansa, firme e sem rodeio; enxuga os dedos numa toalha clara enquanto aperta de leve o ombro machucado.
+**Fonte:** criação do jogo
+- "Estica esse braço devagar e não prende o ar no dente. Se gritar, assusta o menino da fila."
+- "Eu não curo teimosia de quem quer levantar barril duplo no dia seguinte. Vai dormir que amanhã melhora."
+
+## TKI-ORG-54 — Agenor Castanho
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Instrutor de defesa com cabo de arpão que treina tripulações leves para não ceder a rajadas em convés aberto.
+**Aparência:** Humano alto e magro, pele curtida em tom de cobre velho, barba curta esbranquiçada e sobrancelhas fechadas pelo vento constante do mar alto. Veste túnica cinza de lona reforçada, calça amarrada nos tornozelos e bastão de madeira escura apoiado na ombreira da Rocha do Naufrágio Negra.
+**Ilha:** Rocha do Naufrágio Negra
+**Facção:** Bando da Fivela de Cobre
+**Escola e sistema:** `Jogo de Vara e Giro` (`ki`)
+**Laços:** Vende treino de bordo a mercadores que fogem de Marechal de Doca Vítor Andrade e guarda respeito cauteloso por Sérgio Caçador.
+**Voz:** Áspera, cadenciada e alerta; gira o bastão curto duas vezes atrás das costas quando ouve passo no cascalho.
+**Fonte:** criação do jogo
+- "Espaço de convés é curto demais pra orgulho grande. Desvia a vara e joga o sujeito pro mar."
+- "A Fivela paga em ferro e água limpa. Não me pergunta de onde saiu a bandeira da proa."
+
+## TKI-ORG-55 — Rosália Penna
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Costureira de faixas de treino e vigia de roupa no varal que avisa vizinhos quando lutador novato solta aura perto das casas.
+**Aparência:** Humana de cinquenta anos, baixa e agitada, pele clara bronzeada nas mãos, cabelos castanhos grisalhos presos em rede fina e agulha de ferro guardada no bolso do avental. Usa vestido simples cinza de algodão grosso, cinto de pano azul e sapatos baixos diante das cordas cheias de quimonos secos do Recife de Prata Alto.
+**Ilha:** Recife de Prata Alto
+**Facção:** Independente (costureira do beco)
+**Escola e sistema:** `Freio de Rastro Vital` (`ki`)
+**Laços:** Manda lotes de faixa costurada para Ivone Sapateira vender na feira e reclama sempre com Cláudia Feirante dos rapazes que levantam poeira.
+**Voz:** Viva, ralhadora e calorosa; aponta com o dedal gasto para a barra rasgada da camisa enquanto mede o pano no olho.
+**Fonte:** criação do jogo
+- "Recolhe esse lençol antes do moço dar outro sopro quente no beco. Acabei de passar essa pilha."
+- "Não tô pedindo que ninguém deixe de treinar. Só baixa o barulho e paga minha linha dobrada quando rasgar."
+
+## TKI-ORG-56 — Dirceu Bentes
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Pescador de tarrafa e instrutor informal de equilíbrio que gira remo rachado pra afugentar ladrão de isca no píer.
+**Aparência:** Humano enxuto de pernas arqueadas, pele queimada em tom de telha velha, cabelos ralos grudados de sal e calos fundos entre o polegar e o indicador. Usa camisa xadrez desbotada com as mangas rasgadas, calção cinza e pé descalço na prancha úmida da Baía dos Corvos Perdida.
+**Ilha:** Baía dos Corvos Perdida
+**Facção:** Independente (pescador de enseada)
+**Escola e sistema:** `Jogo de Vara e Giro` (`ki`)
+**Laços:** Compra sal grosso nos dias cheios com Zeca Pescador e entrega sardinha fresca para a cozinha de Kika Monteiro.
+**Voz:** Preguiçosa, seca e cheia de ironia de cais; apoia o remo quebrado no ombro e cospe de lado antes de responder.
+**Fonte:** criação do jogo
+- "Quem mexe na minha caixa de isca antes do amanhecer leva pancada de remo seco na canela."
+- "O mar virou mais cedo hoje. Junta tua rede e sobe antes que o vento lave o trapiche."
+
+## TKI-ORG-57 — Carmem Ximenes
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Juíza de arena fechada e veterana de palma que encerra luta suja sem deixar a plateia invadir o tablado.
+**Aparência:** Humana alta de postura firme, pele morena marcada por treino ao sol, cabelos castanhos curtos com fios brancos nas têmporas e ombros largos de atleta antiga. Veste casaco azul curto sobre túnica branca sem adorno e faixas pretas apertadas nos punhos sobre o piso rachado do Atol da Arena Fechada.
+**Ilha:** Atol da Arena Fechada
+**Facção:** Mesa da Arena de Areia
+**Escola e sistema:** `Palma de Onda Direta` (`ki`)
+**Laços:** Mantém vigília tensa perto dos domínios de Dórion e já discutiu regras de torneio com Kleberson Vigia.
+**Voz:** Grave, direta e sem paciência para torcida barulhenta; bate o nó do dedo no peito do uniforme quando dá o aviso final.
+**Fonte:** criação do jogo
+- "Pisou fora da risca branca, a luta acabou. Quem quiser continuar briga lá fora no cascalho."
+- "Aquele cara do canto não veio pelo prêmio em moedas. Fica de olho no pulso dele antes do gongo."
+
+## TKI-ORG-58 — Valdomiro Caldas
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Guardião de dique e consertador de roda d'água que usa alcance elástico dos braços para travar comportas em enchente.
+**Aparência:** Verdante corpulento para a média de seu povo, pele verde-lodo brilhando úmida, olhos castanhos escuros e sulcos profundos descendo dos cotovelos aos punhos largos. Usa calça cinza arregaçada acima dos joelhos, colete de pano marrom aberto e sapatos macios curvos na margem pedregosa do Canal do Temporal Eterno.
+**Ilha:** Canal do Temporal Eterno
+**Facção:** Junta do Coqueiral Fundo
+**Escola e sistema:** `Método do Estiramento Verde` (`ki`)
+**Laços:** Escuta conselhos de cultivo vindos de Jorel e manda mudas resistentes para os canteiros de Noro Plantador.
+**Voz:** Pausada, rouca e prática; segura uma corrente molhada entre os dedos alongados sem mexer os ombros.
+**Fonte:** criação do jogo
+- "Quando a chuva engrossa, a comporta pesa mais que âncora de casco grande. Não bota a mão onde o pino salta."
+- "Um minuto de descuido alaga o depósito inteiro. Segura a corda firme e espera o meu sinal."
+
+## TKI-ORG-59 — Mafalda Nóbrega
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SS · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Mestra errante de treino bruto que cobra duelo curto a quem quer atracar barco armado na enseada vermelha.
+**Aparência:** Caudana baixa e densa como tora de ferro, pele castanha quente fumegando no ar frio da noite, cabelo preto espetado preso com tira vermelha e cauda grossa peluda em tom grafite varrendo o chão. Usa armadura leve escura de ombro livre, calça reforçada preta e botas curtas arranhadas nas lajes da Baía da Maré Brava.
+**Ilha:** Baía da Maré Brava
+**Facção:** Independente (duelista errante)
+**Escola e sistema:** `Forja de Lastro Pesado` (`ki`)
+**Laços:** Já mediu braço com Amaro Castilho anos atrás e encara o temperamento seco de Vasco Caires sem abaixar o olho.
+**Voz:** Breve, cortante e orgulhosa; limpa poeira da manopla com as costas do polegar antes de indicar a linha da luta.
+**Fonte:** criação do jogo
+- "Não vim pedir nome de navio nem licença de porto. Se tua perna aguenta pancada, entra na clareira."
+- "Treinei três dias sem descer do paredão e ainda sobrou fôlego pro ensopado. Vem logo antes que esfrie."
+
+## TKI-ORG-60 — Ismael Fontoura
+`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Escolta de comboio nevado que esconde o próprio calor corporal entre rochedos brancos para desarmar emboscadas de saqueadores.
+**Aparência:** Buziano alto e seco, postura reta mesmo carregando peso, pele fria cor de madrepérola com camadas rijas nas canelas e veios violetas finos subindo atrás da orelha. Veste capa acolchoada azul escura, luvas forradas sem brilho e botas com travas de ferro sobre a encosta ventosa do Canal das Gaivotas Bravo.
+**Ilha:** Canal das Gaivotas Bravo
+**Facção:** Vigias do Telhado do Vento
+**Escola e sistema:** `Freio de Rastro Vital` (`ki`)
+**Laços:** Acompanha entregas de emergência feitas por Fabiana Mensageira e troca peles secas com moradores próximos a Sueli Costureira.
+**Voz:** Calma, enxuta e distante; fecha a gola da capa com uma mão endurecida até o rosto sumir na sombra.
+**Fonte:** criação do jogo
+- "Se o grupo acende tocha nessa subida, chama tiro antes da curva. Anda perto da parede e conta os passos."
+- "Eu ouço chiado de bota na neve antes do cara chegar na vista. Guarda a arma e deixa comigo."
+
+## TKI-ORG-61 — Clarinda Maciel
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Varredora de telha e vigia diurna de campanário que avisa os pescadores quando barco desconhecido corta a barra.
+**Aparência:** Pulsana de baixa estatura e corpo firme, cabeça lisa com três sinais naturais pequenos alinhados em triângulo baixo na testa, mãos quentes e respiração imperceptível ao subir escadas. Veste camisa cinza de pano leve, calça escura presa com cordão e chinelo de sola fina no topo da torre do Farol do Temporal Bravo.
+**Ilha:** Farol do Temporal Bravo
+**Facção:** Vigias do Telhado do Vento
+**Escola e sistema:** `Prática do Pouso Alto` (`ki`)
+**Laços:** Repassa sinais de bandeira ao lado de Clarice Ventura e conta com o aviso de vento de Vitorino Gama antes de descer ao cais.
+**Voz:** Leve, precisa e econômica; pousa o pé na beira do sino de latão sem arrancar ruído nenhum antes de apontar o horizonte.
+**Fonte:** criação do jogo
+- "Duas velas cinzas viraram no banco de areia há pouco. Não tem pressa pra gritar, mas fecha o paiol."
+- "Descer por fora da escada economiza meio dia de perna. Só não olha pro mar quando bater o vento."
+
+## TKI-ORG-62 — Tibúrcio Queirós
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Padeiro de porto e ex-lutador de bairro que usa palmada seca para quebrar lenha e afastar caloteiro da porta.
+**Aparência:** Faunino forte de barriga redonda e ombros largos, focinho curto escuro, pelo grosso em tom de ferrugem manchado de farinha branca e mãos calejadas de almofada grossa. Usa avental cáqui acima da calça cinza simples e sandália baixa encostado no forno de barro do Porto do Marinheiro Sereno.
+**Ilha:** Porto do Marinheiro Sereno
+**Facção:** Independente (padeiro do cais)
+**Escola e sistema:** `Palma de Onda Direta` (`ki`)
+**Laços:** Manda fornadas de pão de milho cedo para Natan Oliveira entregar na arena e ri das fanfarronices de Gervásio Balbino.
+**Voz:** Cheia, franca e gozadora; bate as duas mãos enfarinhadas no avental soltando uma nuvem branca antes de falar.
+**Fonte:** criação do jogo
+- "Pão quente sai quando o forno quer, não quando teu estômago berra. Espera na sombra ou ajuda com a lenha."
+- "Já derrubei muito valentão de cais só com empurrão de palma. Aqui ninguém sai sem pagar a broa."
+
+## TKI-ORG-63 — Efigênia Barbalho
+`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Trançadora de cabos de carga e massagista de convés que recupera ombro cansado de marinheiro após travessia ruim.
+**Aparência:** Humana madura de braços compridos e secos, pele negra reluzente de suor fino, cabelo preso em lenço ocre e dedos rápidos marcados por corda grossa. Veste bata branca de algodão, calça de lona azul e faixa larga cinza sentada entre rolos de sisal da Baía da Cascata Serena.
+**Ilha:** Baía da Cascata Serena
+**Facção:** Independente (artífice de cabos)
+**Escola e sistema:** `Método do Estiramento Verde` (`ki`)
+**Laços:** Aprendeu alongamento de tendão observando curandeiros da Junta e troca cabos novos por remédios com Marilda Botânica.
+**Voz:** Mansa, atenta e prática; testa a tensão de um fio fino entre o polegar e o indicador antes de olhar pro visitante.
+**Fonte:** criação do jogo
+- "Músculo travado rasga fácil na hora que o cabo estoura. Solta o peso do braço e deixa eu puxar devagar."
+- "Essa corda aqui já deu o que tinha que dar. Leva outra ou perde a vela antes de dobrar a ilha."
+
+## TKI-ORG-64 — Moacir Peroba
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Mercenário de braço pesado que carrega âncora de ferro nas costas como treino antes de aceitar escolta cara.
+**Aparência:** Humano baixo e atarracado, pele curtida em tom avermelhado, barba preta aparada curta e veias grossas subindo pelos antebraços cheios de calos brancos. Usa colete reforçado pardo sem manga, calça rasgada nos joelhos e botas de sola larga pisando firme no cais da Ilhote de Prata Bravo.
+**Ilha:** Ilhote de Prata Bravo
+**Facção:** Bando da Fivela de Cobre
+**Escola e sistema:** `Forja de Lastro Pesado` (`ki`)
+**Laços:** Já fez serviço de escolta sob ordens de Tarcísio Barros e evita cruzar caminho aberto com Danilo Castilho.
+**Voz:** Rouca, arrastada e seca; joga uma manilha de ferro de uma mão pra outra para medir quem tá ouvindo.
+**Fonte:** criação do jogo
+- "Meu preço não muda porque tua bandeira é bonita. Água limpa, sal e moeda adiantada na mesa."
+- "Quem carrega pouco peso cai na primeira rajada. Treina o joelho antes de me chamar pra briga."
+
+## TKI-ORG-65 — Ubirajara Pimentel
+`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Reparador de cascos baixos que mergulha sem equipamento para vedar tábuas podres com resina grossa e palma estendida.
+**Aparência:** Verdante esguio de pele verde-lodo lisinha e brilho úmido, orelhas estreitas apontadas para trás, olhos âmbar serenos e sulcos finos ao longo dos antebraços flexíveis. Veste apenas calça simples de pano escuro e cinto de corda contendo espátula de madeira junto ao trapiche raso da Vila dos Golfinhos Dourada.
+**Ilha:** Vila dos Golfinhos Dourada
+**Facção:** Junta do Coqueiral Fundo
+**Escola e sistema:** `Método do Estiramento Verde` (`ki`)
+**Laços:** Escuta histórias antigas sobre a ilha mãe trazidas por Velo Curador e troca resina fresca por madeira leve com Dulce Pacheco.
+**Voz:** Baixa, calma e quase arrastada; bate duas vezes a espátula no costado do bote antes de escorregar na água.
+**Fonte:** criação do jogo
+- "Furo pequeno vira naufrágio se o capitão deixar pra outra semana. Deixa a quilha quieta que eu vedo agora."
+- "Lá embaixo não tem briga nem gritaria. Só maré fria e tábua frouxa esperando cuidado."
+
+## TKI-ORG-66 — Salete Abrantes
+`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Ferreira de tachos de cobre e briguenta teimosa que bota pra correr cobrador de porto com um sopro de palma.
+**Aparência:** Caudana forte de ombros redondos, pele dourada quente, cabelo castanho-escuro espetado em camadas e cauda peluda parda enrolada firme na cintura por baixo do cinto de couro. Veste regata cinza manchada de cinza de forno, avental curto e botas largas apoiadas na soleira da Praia do Tubarão Dourada.
+**Ilha:** Praia do Tubarão Dourada
+**Facção:** Independente (ferreira independente)
+**Escola e sistema:** `Palma de Onda Direta` (`ki`)
+**Laços:** Admira a teimosia direta de Marta Castilho e já trocou recado áspero com Valdo Castilho sobre navios do leste.
+**Voz:** Franca, curta e de gargalhada seca; solta a cauda um palmo quando bate o martelo na borda do tacho.
+**Fonte:** criação do jogo
+- "Se o cobrador bater nessa porta antes do almoço, sai pela janela com gosto de poeira na língua."
+- "Eu não tenho culpa se o povo daqui come fraco. Comigo é panela cheia ou ninguém segura o fôlego."
+
+## TKI-ORG-67 — Orlandino Travassos
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Oficial de abordagem da frota cobradora que fecha canais de neblina sem erguer a voz nem acender sinalizador.
+**Aparência:** Buziano alto e ossudo, pele de madrepérola acinzentada fria ao toque, couraça dura cobrindo ombros inteiros e dorso das mãos, veios azul-violeta nítidos perto do maxilar. Usa uniforme branco ajustado com gola alta preta e luvas cortadas nos nós dos dedos sobre a passarela do Forte da Bruma Selvagem.
+**Ilha:** Forte da Bruma Selvagem
+**Facção:** Frota do Dízimo Branco
+**Escola e sistema:** `Freio de Rastro Vital` (`ki`)
+**Laços:** Cumpre ordens de cobrança ligadas a Belchior Toledo e vigia de longe qualquer movimento de Artur Mesquita.
+**Voz:** Seca, arranjada e sem pressa; limpa um fio de névoa da gola branca usando o dorso frio do indicador.
+**Fonte:** criação do jogo
+- "O dízimo dobra quando o barco desliga o farol na entrada da baía. Paga limpo ou desce a âncora."
+- "Gente que grita ameaça costuma cair primeiro. O mar aqui é mudo e cobra juros sem aviso."
+
+## TKI-ORG-68 — Idalina Couto
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Contadora de armazém e vigia de telhado que registra qualquer barco fora da lista antes da aurora.
+**Aparência:** Pulsana baixa e ereta, cabeça lisa com três sinais discretos em arco horizontal escuro na testa, olhos vivos e palmas sempre mornas segurando caderno de couro amarrado com barbante. Veste jaqueta azul de tecido leve, calça cáqui e sapatos de pano silenciosos junto às caixas numeradas do Porto do Vagalume Feroz.
+**Ilha:** Porto do Vagalume Feroz
+**Facção:** Oficinas do Casco Dobrável
+**Escola e sistema:** `Prática do Pouso Alto` (`ki`)
+**Laços:** Confere inventários com Lídia Mesquita e troca notícias sobre rotas de carga com Talita Repórter.
+**Voz:** Firme, rápida e organizada; bate a ponta do lápis no nó do barbante antes de virar uma página.
+**Fonte:** criação do jogo
+- "Se faltou uma trava de latão no manifesto, não sai barco desse cais nem com reza forte."
+- "Subi na viga alta duas vezes antes do sol nascer. Tem vela sem bandeira rondando o banco sul."
+
+## TKI-ORG-69 — Romualdo Seabra
+`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Carregador de carvão vegetal e vigia de doca gelada que aquece a mão nos barris de ferro antes de erguer caixas pesadas.
+**Aparência:** Faunino baixo e encorpado, focinho curto de lobo-do-mar, pelo espesso cinza-chumbo e creme nos ombros grossos, mãos largas de almofadas rachadas de tanto puxar corda congelada. Usa jaqueta cinza de lã surrada, calça parda dobrada e botas firmes diante da rampa escorregadia do Porto de Ferro Oculto.
+**Ilha:** Porto de Ferro Oculto
+**Facção:** Independente (estivador do frio)
+**Escola e sistema:** `Forja de Lastro Pesado` (`ki`)
+**Laços:** Recebe remendos de luva feitos por Sueli Costureira e carrega fardos secos para a rota de Fabiana Mensageira.
+**Voz:** Grosso, rouco e franco; esfrega as almofadas das mãos uma na outra até estalar antes de agarrar a alça do saco.
+**Fonte:** criação do jogo
+- "Gelo na prancha derruba qualquer valente. Crava o calcanhar primeiro e puxa a caixa perto do peito."
+- "Esse carvão dá calor até o meio da madrugada. Se pechinchar mais, leva lenha úmida pra casa."
+
+## TKI-ORG-70 — Pascoal Meireles
+`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Vendedor ambulante de água doce e chapéus de palha que usa bastão de carga para equilibrar os baldes nas pedras.
+**Aparência:** Humano magro de sessenta anos, pele clara queimada em manchas, sorriso largo sem dois dentes da frente e antebraços secos marcados por anos de vara de ombro. Usa camisa branca folgada, bermuda azul clara e chapéu largo rasgado na borda junto ao cais ensolarado da Vila do Crepúsculo Eterna.
+**Ilha:** Vila do Crepúsculo Eterna
+**Facção:** Independente (aguadeiro da praça)
+**Escola e sistema:** `Jogo de Vara e Giro` (`ki`)
+**Laços:** Conta piadas velhas sobre torneios antigos para Heber Dias quando viaja e vende água gelada para aprendizes como Lílian Aprendiz.
+**Voz:** Cantada, boa-praça e tranquila; balança de leve a vara nos ombros para ouvir se os baldes estão cheios.
+**Fonte:** criação do jogo
+- "Água salgada não mata sede de quem correu a ladeira inteira. Solta a moeda e bebe com calma."
+- "Quando eu era rapaz, rodava esse pau melhor que malabarista de feira. Hoje só me importa não entornar o balde."
+
+## TKI-ORG-71 — Telma Borba
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Acrobata de cais e professora de postura aérea que corrige o salto de alunos da escola do sino.
+**Aparência:** Humana esguia e atlética, pele parda lisa de praia, cabelo preto curto batendo no pescoço e tornozelos enfaixados com tiras de algodão cru. Veste uniforme verde claro alinhado, faixa preta simples e sapatos macios de treino sobre as estacas estreitas de Rocha do Vulcão Esquecida.
+**Ilha:** Rocha do Vulcão Esquecida
+**Facção:** Mesa da Arena de Areia
+**Escola e sistema:** `Prática do Pouso Alto` (`ki`)
+**Laços:** Treinou disciplina de olhar com Aldo Seixas e comenta fofocas de torneio com Débora Balbino.
+**Voz:** Cortante, exata e impaciente com moleza; bate duas vezes a palma seca quando alguém dobra o joelho torto.
+**Fonte:** criação do jogo
+- "Asa torta cai no primeiro vento de lado. Alinha o queixo e sobe com o calcanhar reto."
+- "Se você treinar só quando o sol tá manso, vira plateia na primeira chave séria."
+
+## TKI-ORG-72 — Laudelino Vasconcelos
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Vigia de recife submerso e guia silencioso que estica o braço entre fendas rochosas para soltar âncoras presas.
+**Aparência:** Verdante muito alto e seco, pele verde-lodo opaca sem pelos, olhos âmbar pequenos e sulcos bem marcados correndo dos punhos até os bíceps compridos. Veste túnica curta cinza aberta nos flancos e sandália trançada apoiado no batente molhado da Praia do Coral Esmeralda.
+**Ilha:** Praia do Coral Esmeralda
+**Facção:** Junta do Coqueiral Fundo
+**Escola e sistema:** `Método do Estiramento Verde` (`ki`)
+**Laços:** Segue os alertas antigos sobre saqueadores passados por Zaren e troca notícias do canal com Noro Plantador.
+**Voz:** Grave, econômica e quase imóvel; toca a superfície da pedra com a ponta dos dedos sem dobrar a cintura.
+**Fonte:** criação do jogo
+- "Âncora presa em coral fundo não se arranca no motor. Cala o barulho que eu alcanço o gancho lá embaixo."
+- "Pouco barco cruza aqui sem deixar imposto na mão errada. Fala rápido o que veio buscar."
+
+## TKI-ORG-73 — Laurinda Furtado
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Duelista de armazém e treinadora de resistência que aluga pátio fechado para tripulações pagarem dívida de treino.
+**Aparência:** Caudana alta para seu povo, tronco musculoso quente ao toque, pele bronzeada cheia de arranhões velhos e cauda espessa castanho-escura enrolada frouxa no quadril esquerdo. Usa jaqueta cinza sem manga sobre calça escura de treino e luvas gastas perto dos sacos de areia de Garganta do Trovão Velha.
+**Ilha:** Garganta do Trovão Velha
+**Facção:** Independente (dona de pátio de treino)
+**Escola e sistema:** `Forja de Lastro Pesado` (`ki`)
+**Laços:** Respeita a garra teimosa de Léo Castilho e compra dobradiças reforçadas de porta com Humberto Mecânico.
+**Voz:** Alta, direta e sem floreio; aperta as luvas gastas uma contra a outra até o couro ranger seco.
+**Fonte:** criação do jogo
+- "Se teu capitão só manda treinar depois do prejuízo, já perdeu metade do barco. Entra e levanta a pedra."
+- "O pátio abre cedo e fecha quando a panela seca. Quem quer moleza procura colônia de praia."
+
+## TKI-ORG-74 — Genésio Alencar
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Barqueiro de travessia noturna que oculta lanterna e respiração para levar mercadorias longe de brigas de porto.
+**Aparência:** Buziano mediano e esguio, pele fria cor de marfim fosco, placas rijas de búzio nas costas das mãos e veios azulados fracos no pescoço sob camisa fechada. Usa gorro escuro de tricô, casaco impermeável azul e calça arremangada no trapiche de madeira de Farol do Horizonte Gelado.
+**Ilha:** Farol do Horizonte Gelado
+**Facção:** Independente (barqueiro discreto)
+**Escola e sistema:** `Freio de Rastro Vital` (`ki`)
+**Laços:** Já levou peças escondidas para Dulce Pacheco e troca notícias de neblina com Edson Barqueiro.
+**Voz:** Baixa, contida e sem sobressalto; segura o remo molhado sem pingar água nas tábuas ao responder.
+**Fonte:** criação do jogo
+- "Não acende cachimbo na travessia. Uma brasa no breu entrega o barco inteiro pro vigia da barra."
+- "Paga a metade antes de soltar a amarra. O resto acerto quando teu pé tocar o lado seco."
+
+## TKI-ORG-75 — Marinalva Dorneles
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Vigia de cume e instrutora severa de voo curto que impede espiões de atravessar o desfiladeiro sem serem ouvidos.
+**Aparência:** Pulsana baixa e compacta, cabeça lisa com três sinais naturais verticais escuros na testa, peito largo e palmas quentes mesmo diante da rajada gelada da montanha. Veste túnica curta cinza com capa presa no ombro, calça larga preta e faixas firmes nos tornozelos sobre as lajes de Monte do Faroleiro Eterno.
+**Ilha:** Monte do Faroleiro Eterno
+**Facção:** Vigias do Telhado do Vento
+**Escola e sistema:** `Prática do Pouso Alto` (`ki`)
+**Laços:** Guarda respeito antigo pela calma de Omir e confere alertas de correnteza enviados por Clarice Ventura.
+**Voz:** Enxuta, firme e quase inaudível na ventania; fecha os olhos por meio segundo antes de descer um palmo acima da pedra.
+**Fonte:** criação do jogo
+- "Vento de cume não avisa quando vira de baixo pra cima. Quem bate o joelho no ar volta de costas."
+- "Ninguém sobe aqui com intenção de roubar sossego alheio. Dá meia-volta enquanto ainda tem corda no cais."
+
+## TKI-ORG-76 — Juvenito Pessanha
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Cozinheiro de bordo e mestre de bastão curto que defende a despensa contra ladrões famintos e piratas apressados.
+**Aparência:** Faunino atarracado com focinho curto cor de canela escura, pelo denso ferrugem nas orelhas largas e nos braços cheios, mãos firmes com almofadas grossas calejadas de cabo quente. Usa avental branco sujo de molho sobre camisa cinza e calça curta de marinheiro na cozinha aberta do Abrigo da Alvorada Feroz.
+**Ilha:** Abrigo da Alvorada Feroz
+**Facção:** Oficinas do Casco Dobrável
+**Escola e sistema:** `Jogo de Vara e Giro` (`ki`)
+**Laços:** Cozinha marmitas pesadas para os pilotos de Rodolfo Piloto e ri das queixas sobre comida de Guto Salgueiro.
+**Voz:** Acalorada, curta e bem-humorada; roda a colher de pau grande no ar antes de apontar o caldeirão.
+**Fonte:** criação do jogo
+- "Entra na fila com a tigela limpa ou come só o cheiro do alho. Disciplina começa no fogão."
+- "Rato de cais e marujo apressado levam a mesma bordoada de colher de pau se encostarem na panela."
+
+## TKI-ORG-77 — Alcides Pinheiro
+`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Cortador de gelo e guardião de píer que usa vara ferrada para afastar placas soltas antes de danificarem os cascos.
+**Aparência:** Humano de trinta anos, largo nos ombros e de pele rosada pelo frio seco, bigode castanho grosso e dedos rachados do vento contínuo. Usa capa de lona escura forrada de lã, gorro pardo e botas pesadas segurando uma vara longa de ferro perto da beira branca de Santuário do Vento Esmeraldo.
+**Ilha:** Santuário do Vento Esmeraldo
+**Facção:** Independente (guardião de gelo)
+**Escola e sistema:** `Jogo de Vara e Giro` (`ki`)
+**Laços:** Compra gorro e luva novos com Sueli Costureira e divide sopa quente com Ítalo Lenhador quando a neve aperta.
+**Voz:** Seca, prática e devagar; bate a ponta de ferro no gelo solto pra testar a espessura antes de mandar atracar.
+**Fonte:** criação do jogo
+- "Se o casco entra de lado nessa placa, racha em duas pranchas antes do sino tocar. Espera eu empurrar."
+- "Não precisa agradecer com discurso. Desce duas lascas de peixe seco que já paga a água fria."
+
+## TKI-ORG-78 — Floripes Marinho
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Aprendiz de cozinha e carregadora de água doce que treina passos silenciosos para não acordar a vila cedo.
+**Aparência:** Humana jovem e miúda, pele parda queimada de sol, cabelos pretos em duas tranças simples sob lenço claro e ombros retos sob o peso dos baldes. Veste camisa de algodão fechada, calça comprida cinza e sandália presa com tira no pátio da manhã da Ilhota do Casco de Tartaruga.
+**Ilha:** Ilhota do Casco de Tartaruga
+**Facção:** Independente (aprendiz da praia)
+**Escola e sistema:** `Freio de Rastro Vital` (`ki`)
+**Laços:** Carrega água limpa para os consertos de Dulce Pacheco e escuta risadas e conselhos leves de Neco e Bolota.
+**Voz:** Baixa, animada e atenta; segura a alça do balde sem deixar a água bater na borda antes de falar.
+**Fonte:** criação do jogo
+- "O velho Sabino sempre diz que quem acorda os pássaros cedo perde metade do almoço."
+- "Tô quase chegando no poço sem fazer barulho na areia. Só falta não tropeçar na pedra do meio."
+
+## TKI-ORG-79 — Expedito Ramalho
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Segurador de cais e sparring pago que recebe visitantes para testar força de palma antes da viagem adiante.
+**Aparência:** Humano forte e retaco, pele morena com cicatriz fina na testa, cabelos castanhos curtos e punhos cheios de marcas brancas de tanto golpear sacos de areia. Usa camisa preta rasgada nas mangas, calça azul escura e sandálias reforçadas junto às colunas da Cidadela da Fenda Rubra.
+**Ilha:** Cidadela da Fenda Rubra
+**Facção:** Mesa da Arena de Areia
+**Escola e sistema:** `Palma de Onda Direta` (`ki`)
+**Laços:** Confia nas anotações de viagem de Márcio Técnico e troca desafio amigável sempre que encontra Tito Gandra no porto.
+**Voz:** Risonha, firme e de fala corrida; estala os nós dos dedos na palma esquerda enquanto mede o tamanho do freguês.
+**Fonte:** criação do jogo
+- "Quer medir força antes de subir pro Novo Mundo? Três trocas de palma e a gente vê se teu braço presta."
+- "Eu cobro barato porque não quebro osso de cliente. Só aviso logo se é melhor voltar pro East Blue."
+
+## TKI-ORG-80 — Dinorá Medeiros
+`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Instrutora de respiração e alongamento de convés que ensina jovens marujos a soltar dor no ombro após temporal pesado.
+**Aparência:** Humana esguia de quarenta anos, pele clara curtida em tom de cobre suave, cabelos ruivos escuros presos em nó baixo e braços fortes de puxar corda o ano inteiro. Usa blusa branca de mangas enroladas, calça marrom larga e sandália de couro cru na varanda ventosa da Enseada de Prata Alta.
+**Ilha:** Enseada de Prata Alta
+**Facção:** Junta do Coqueiral Fundo
+**Escola e sistema:** `Método do Estiramento Verde` (`ki`)
+**Laços:** Troca fórmulas de chá de raiz com Velo Curador e comenta rotas de maré calma com Saulo Vieira.
+**Voz:** Serena, direta e acolhedora; apoia os dois pés na tábua e estende o pulso até ouvir a articulação estalar leve.
+**Fonte:** criação do jogo
+- "Dor no ombro não some quando você esconde do imediato. Deixa eu puxar o músculo antes que vire pedra."
+- "Os velhos do coqueiral dizem que corpo rígido quebra no primeiro vento duro. Respira fundo e solta a coluna."
+
+## TKI-ORG-81 — Claudionor Vianna
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Marcador de ringue e juiz auxiliar que confere faixa de pulso e testa o chão de pedra antes de abrir as chaves.
+**Aparência:** Humano enxuto de quarenta anos, pele parda cheia de sardas nos braços, nariz achatado e mãos grossas com calos escuros na base dos polegares. Veste camisa social cinza de mangas curtas, calça preta dobrada e apito de lata preso no cordão do pescoço junto às arquibancadas da Arena do Torneio Mundial.
+**Ilha:** Arena do Torneio Mundial
+**Facção:** Mesa da Arena de Areia
+**Escola e sistema:** `Palma de Onda Direta` (`ki`)
+**Laços:** Segue o apito inicial de Geraldo Juiz e reclama sempre das fanfarronices barulhentas de Gervásio Balbino.
+**Voz:** Seca, prática e de cronômetro no ouvido; aperta a ponta do apito entre os dentes antes de mandar o povo recuar.
+**Fonte:** criação do jogo
+- "Nada de pedra no bolso nem anel virado pro lado de dentro. A regra vale pro famoso e pro novato."
+- "O chão tá rachado ali na ponta norte. Se soltar rajada muito baixa, paga o reboco inteiro depois."
+
+## TKI-ORG-82 — Teresinha Malheiros
+`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Acrobata de cordame e treinadora de salto de convés que ensina tripulação pesada a não quebrar tornozelo em onda grande.
+**Aparência:** Humana esbelta de ombros desenhados, pele clara tostada de brisa salgada, cabelos pretos num rabo firme e calos na planta dos pés descalços. Usa calça cinza elástica, blusa branca sem gola e cinto de corda fina amarrado nas estacas do Cais das Estrelas Bravo.
+**Ilha:** Cais das Estrelas Bravo
+**Facção:** Vigias do Telhado do Vento
+**Escola e sistema:** `Prática do Pouso Alto` (`ki`)
+**Laços:** Acompanha mapas de rajada trocados por Clarice Ventura e observa saltos arriscados que lembram o método de Everaldo Guideiro.
+**Voz:** Ágil, irônica e clara; estala os dedos acima da cabeça pra marcar o tempo de cair sem fazer barulho.
+**Fonte:** criação do jogo
+- "Se o teu salto acorda o cozinheiro no convés de baixo, ainda não aprendeu a usar o ar."
+- "Dobra o joelho quando o barco desce na cava da onda. Perna esticada só serve pra quebrar madeira."
+
+## TKI-ORG-83 — Avelino Bandeira
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Construtor de trapiches de bambu e artesão de jangada que alcança vigas altas sem montar andaime.
+**Aparência:** Verdante alto e flexível, pele verde-lodo sem marcas nem pelo, orelhas finas e sulcos compridos subindo dos pulsos secos aos ombros estreitos. Veste calça larga de algodão pardo, camiseta sem manga cinza e bolsa de cavilhas atada na cintura sobre as estacas de Planalto da Baleia Feroz.
+**Ilha:** Planalto da Baleia Feroz
+**Facção:** Junta do Coqueiral Fundo
+**Escola e sistema:** `Método do Estiramento Verde` (`ki`)
+**Laços:** Fornece estacas secas aos consertos de Dulce Pacheco e recebe conselhos sobre árvores novas vindos de Noro Plantador.
+**Voz:** Sossegada, firme e sem pressa; gira uma cavilha de bambu entre os dedos esticados enquanto mede a altura do esteio.
+**Fonte:** criação do jogo
+- "Não precisa gastar corda boa pra segurar o travessão de cima. Seguro ele aqui mesmo enquanto você bate o pino."
+- "Chuva de leste apodrece bambu verde em uma estação. Corta na lua minguante ou perde o trapiche."
+
+## TKI-ORG-84 — Gertrudes Figueiredo
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Capitã de doca e cobradora de disciplina que expulsa pirata abusado do abrigo de sobreviventes.
+**Aparência:** Caudana baixa e larga de ossos grossos, pele morena quente soltando vapor no vento úmido, cabelo castanho crespo espetado e cauda muscular parda enroscada sobre o cinto largo de couro. Usa colete aberto de lona escura, camisa cinza furada nos cotovelos e botas de ferro nas pedras de Enseada do Falcão Soberana.
+**Ilha:** Enseada do Falcão Soberana
+**Facção:** Independente (guardiã de abrigo)
+**Escola e sistema:** `Forja de Lastro Pesado` (`ki`)
+**Laços:** Carrega respeito antigo por Ciro Cunha e divide marmita reforçada com Gael Guerreiro quando o vento impede saída.
+**Voz:** Densa, seca e sem rodeio; bate o nó fechado do punho na quina do balcão antes de mandar alguém calar a boca.
+**Fonte:** criação do jogo
+- "Aqui dentro só entra quem deixa briga de bandeira fora do molhe. Quebrou banco, paga com telha nova."
+- "Traz o saco de grão sem gemer. Minha cauda já tá coçando pra botar gente mole pra fora."
+
+## TKI-ORG-85 — Hermínio Calheiros
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Rastreador silencioso de doca e contrainformante que entra em navio cobrador para roubar manifestos de carga.
+**Aparência:** Buziano alto e seco, pele fria cor de madrepérola marcada de sal fino, casca espessa azulada endurecida nos ombros e veios violetas finos subindo pelo pescoço rígido. Usa sobretudo leve cinza fechado até o queixo, calça escura ajustada e sapatos macios de borracha nas tábuas úmidas de Passagem do Faroleiro Cinzenta.
+**Ilha:** Passagem do Faroleiro Cinzenta
+**Facção:** Oficinas do Casco Dobrável
+**Escola e sistema:** `Freio de Rastro Vital` (`ki`)
+**Laços:** Entrega papéis recuperados diretamente a Lídia Mesquita e troca notícias sobre patrulhas com Brenda Batedora.
+**Voz:** Calma, baixa e quase imóvel; encosta as costas frias dos dedos no fecho do casaco para não fazer som metálico.
+**Fonte:** criação do jogo
+- "Os vigias de lá procuram calor e falação. Quem respira devagar atravessa a prancha na cara deles."
+- "Não leva cachorro nem lamparina pro convés hoje. O vento devolve qualquer estalo pra guarita."
+
+## TKI-ORG-86 — Jussara Trindade
+`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Mensageira de farol e aprendiz de salto raso que leva remédio entre povoados costeiros antes da maré subir.
+**Aparência:** Pulsana baixa e ágil, cabeça lisa exibindo três sinais naturais em linha vertical discreta na testa, peito compacto e mãos quentes sempre guardadas em luvas de algodão fino. Veste blusa azul-clara de manga comprida, calça larga cinza e bolsa simples de pano cruzada no peito junto à escadaria de Baía da Cascata Serena.
+**Ilha:** Baía da Cascata Serena
+**Facção:** Vigias do Telhado do Vento
+**Escola e sistema:** `Prática do Pouso Alto` (`ki`)
+**Laços:** Segue o ritmo de respiração aprendido com Aldo Seixas e entrega ervas embaladas a Yara Fonseca quando sobe pro norte.
+**Voz:** Clara, ritmada e gentil; alinha os calcanhares no degrau antes de responder e quase nunca levanta o tom.
+**Fonte:** criação do jogo
+- "Se a escada tá molhada de espuma, melhor descer de salto curto pela mureta. Só não solta a bolsa."
+- "Prometi entregar esse óleo antes da maré virar. Fico pra conversar quando eu voltar seca."
+
+## TKI-ORG-87 — Barnabé Caxias
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Vendedor de cana raspada e guarda noturno de barraca que gira um porrete de goiabeira contra ladrões de fruta.
+**Aparência:** Faunino baixo e largo de barriga cheia, focinho curto cinza escuro, pelo grosso em tom de canela desbotada nos braços fortes e mãos de almofadas calejadas que não rasgam no facão. Usa camisa bege aberta no colarinho, calção cáqui gasto e chinelo de couro junto à carroça de madeira da Baía do Dragão Silenciosa.
+**Ilha:** Baía do Dragão Silenciosa
+**Facção:** Independente (vendedor da praia)
+**Escola e sistema:** `Jogo de Vara e Giro` (`ki`)
+**Laços:** Rindo alto troca histórias de infância com Zeca Pescador e manda garapa doce para Natan Oliveira depois do treino.
+**Voz:** Alegre, arrastada e firme na cobrança; bate o porrete seco duas vezes na roda da carroça quando alguém se encosta.
+**Fonte:** criação do jogo
+- "Garapa fresca paga o suor de quem moeu a cana. Bebe logo antes que a vespa faça festa."
+- "Guri que tenta furtar fruta na minha sombra leva puxão de orelha e ainda varre o chão da feira."
+
+## TKI-ORG-88 — Edmundo Mascarenhas
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Carregador de caixas de munição e instrutor de base baixa que segura o convés estável durante temporal.
+**Aparência:** Humano corpulento de meia-idade, pele morena retinta reluzente, cabelo raspado e calos largos formando uma faixa dura na palma das duas mãos. Usa camiseta escura de tecido rústico, calça de lona grossa e cinto largo de couro apoiado sobre barris no Cabo do Vagalume Sagrado.
+**Ilha:** Cabo do Vagalume Sagrado
+**Facção:** Bando da Fivela de Cobre
+**Escola e sistema:** `Forja de Lastro Pesado` (`ki`)
+**Laços:** Mantém distância respeitosa de Marechal de Doca Vítor Andrade e compra anilhas baratas vindas de Ademar Ferreiro.
+**Voz:** Grossa, curta e de pouca paciência; apoia o calcanhar firme no chão até a tábua ranger antes de erguer a caixa.
+**Fonte:** criação do jogo
+- "Convés balança pra todo mundo igual. Quem abre demais o ombro acaba dentro da água salgada."
+- "Descarrega essas caixas sem bater no ferro. Não tenho dinheiro pra consertar casco hoje."
+
+## TKI-ORG-89 — Nilo Botelho
+`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Guia de neblina gelada que atravessa barcos de pesca entre pedras ocultas sem fazer barulho de motor nem grito.
+**Aparência:** Humano alto e magro, pele clara queimada do reflexo branco da neve, barba rala castanha e olhos apertados pelo vento cortante do norte. Veste capa pesada azul-cinza, gorro de lã fechado nas orelhas e botas com sola antiderrapante na ponta de pedra do Refúgio das Estrelas Alto.
+**Ilha:** Refúgio das Estrelas Alto
+**Facção:** Independente (prático de neblina)
+**Escola e sistema:** `Freio de Rastro Vital` (`ki`)
+**Laços:** Guia suprimentos para a praça de Ítalo Lenhador e recebe pacotes lacrados diretamente de Fabiana Mensageira.
+**Voz:** Pausada, rouca e quase sussurrada; ergue a mão sem luva por um instante para sentir de que lado o vento empurra o gelo.
+**Fonte:** criação do jogo
+- "Baixa a voz quando entrar no canal branco. O eco devolve qualquer grito direto pra guarda da ponta."
+- "Não liga vela extra. A água aqui escuta melhor que muita gente na terra firme."
+
+## TKI-ORG-90 — Jacira Magalhães
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Curandeira de queimadura de rajada e zeladora de lagoa mansa que limpa poços após passagem de corsários.
+**Aparência:** Verdante esguia de pele verde-lodo macia e sem cabelos, rosto anguloso sério, olhos âmbar calmos e sulcos finos bem marcados nos pulsos e antebraços. Usa túnica branca longa de gola fechada, cinto simples azul e sapatos macios de pano na borda silenciosa de Refúgio dos Golfinhos Soberano.
+**Ilha:** Refúgio dos Golfinhos Soberano
+**Facção:** Junta do Coqueiral Fundo
+**Escola e sistema:** `Método do Estiramento Verde` (`ki`)
+**Laços:** Aprendeu a acalmar queimaduras profundas com orientações de Jorel e troca raízes secas com Velo Curador.
+**Voz:** Grave, segura e sem sobra de medo; mergulha as palmas frias na água clara antes de tocar a ferida alheia.
+**Fonte:** criação do jogo
+- "Queimadura de aura fecha ruim se você jogar álcool em cima. Lava na água mansa e espera a pele ceder."
+- "Se o barco soltar óleo na minha lagoa, pode esquecer água doce até o próximo temporal."
+
+## TKI-ORG-91 — Felisberto Chagas
+`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Guardião de armazém de peixe seco que afasta ursos da costa e valentões de porto com empurrão quente de palma.
+**Aparência:** Caudano atarracado e peludo nas costas dos braços, pele queimada sempre quente derretendo gelo ao toque, cauda grossa marrom-escura enrolada dentro do cinto largo por cima do casaco. Veste jaqueta pesada aberta sobre camisa de flanela, calça cinza e botas altas em frente às tulhas de Fondeadouro da Maré Branco.
+**Ilha:** Fondeadouro da Maré Branco
+**Facção:** Independente (guarda de armazém)
+**Escola e sistema:** `Palma de Onda Direta` (`ki`)
+**Laços:** Compra cachecóis novos para o inverno rigoroso com Sueli Costureira e troca provocações sobre força com Valdo Castilho.
+**Voz:** Forte, direta e cheia de fôlego quente; esfrega as palmas abertas até subir um vapor fino no ar gelado.
+**Fonte:** criação do jogo
+- "Pode chegar com frio e mão roxa, mas não encosta no barril de bacalhau sem nota assinada."
+- "Um sopro quente aqui no píer espanta urso e ladrão no mesmo segundo. Só paga minha janta depois."
+
+## TKI-ORG-92 — Consuelo Bastos
+`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Coletora de conchas raras e vigia de enseada que nota presença hostil antes que barcos cruzem o recife.
+**Aparência:** Buziana baixa e firme, pele de madrepérola clara sempre fria, casca dura nacarada cobrindo as canelas e costas das mãos, veios azulados discretos no pescoço magro. Usa blusa cinza fechada de algodão grosso, calça escura dobrada e sandálias atadas com tira na praia pedregosa da Garganta do Fogo Morto Perdida.
+**Ilha:** Garganta do Fogo Morto Perdida
+**Facção:** Independente (mergulhadora rasa)
+**Escola e sistema:** `Freio de Rastro Vital` (`ki`)
+**Laços:** Troca conchas lisas por linhas finas de costura com Dulce Pacheco e já guiou um bote perdido de Edson Barqueiro.
+**Voz:** Calma, fria e de poucas palavras; gira uma concha lisa na palma dura enquanto escuta o barulho do recife.
+**Fonte:** criação do jogo
+- "Água que parece calma esconde correnteza que suga canoa inteira. Fica perto das pedras escuras."
+- "Eu percebi três homens escondidos na caverna há meia hora. Fecha a bolsa e sai devagar."
+
+## TKI-ORG-93 — Américo Dantas
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Mestre de escadaria e vigia de vento alto que testa a firmeza mental de viajantes antes de abrir passagem no desfiladeiro.
+**Aparência:** Pulsano baixo e compacto, cabeça lisa exibindo três sinais naturais em arco fino na testa, orelhas levemente pontudas e palmas sempre quentes segurando bastão leve de apoio. Veste túnica cinza de gola alta, faixa branca gasta e sapatos macios de treino sobre o topo varrido de vento do Planalto do Vagalume Distante.
+**Ilha:** Planalto do Vagalume Distante
+**Facção:** Vigias do Telhado do Vento
+**Escola e sistema:** `Prática do Pouso Alto` (`ki`)
+**Laços:** Segue os ensinamentos silenciosos de Joice Monja e mantém troca de avisos com Omir quando o vento traz sinais estranhos.
+**Voz:** Mansa, reta e impossível de apressar; segura o bastão paralelo ao tronco e respira fundo sem erguer os ombros.
+**Fonte:** criação do jogo
+- "Pressa lá embaixo vira tombo de pedra aqui em cima. Respira três vezes e deixa o vento acertar o passo."
+- "Quem chega querendo atalho pela nuvem acaba voltando a pé pro cais. O degrau é pra todo mundo."
+
+## TKI-ORG-94 — Zenaide Holanda
+`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Ferreira de ferrolho e vigia de depósito que gira barra de ferro curta para intimidar ladrões noturnos.
+**Aparência:** Faunina compacta com bico escuro curto de ave marinha, plumagem densa em tom de ferrugem e creme sujo nas costas, mãos largas com almofadas grossas calejadas de cabo quente. Usa avental escuro grosso acima da blusa branca, calça dobrada e botas firmes junto às portas de madeira de Farol da Baleia Rochoso.
+**Ilha:** Farol da Baleia Rochoso
+**Facção:** Independente (guarda de depósito)
+**Escola e sistema:** `Jogo de Vara e Giro` (`ki`)
+**Laços:** Encomenda latão reforçado com Ademar Ferreiro e troca notícias de porto com Talita Repórter.
+**Voz:** Seca, risonha e firme; roda a barra de ferro curta sobre o dorso do pulso antes de trancar a porta.
+**Fonte:** criação do jogo
+- "Ninguém arromba cadeado meu sem fazer barulho na rua inteira. Compra a peça e sai antes do escurecer."
+- "Se teu ferrolho entortou na travessia, foi porque o carpinteiro usou ferro fino demais."
+
+## TKI-ORG-95 — Leônidas Paiva
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Instrutor veterano de torneio e guarda de ponte que filtra desafiantes que buscam glória fácil nas arenas da rota principal.
+**Aparência:** Humano alto e quadrado, pele bronzeada cheia de marcas antigas nos antebraços, barba grisalha bem aparada e postura rígida sobre os calcanhares. Veste quimono cinza escuro com faixa vermelha desbotada e botas gastas no acesso calçado da Escarpada da Serpente Alta.
+**Ilha:** Escarpada da Serpente Alta
+**Facção:** Mesa da Arena de Areia
+**Escola e sistema:** `Palma de Onda Direta` (`ki`)
+**Laços:** Troca respeitos mudos com Tito Gandra e já arbitrou chaves duras ao lado de Kleberson Vigia.
+**Voz:** Grave, econômica e seca; fecha a palma direita num estalo seco antes de dar licença para passar na ponte.
+**Fonte:** criação do jogo
+- "Se veio atrás de cartaz bonito na parede, pega o próximo barco pro East Blue. Aqui é só chão duro."
+- "Primeiro segura uma onda limpa sem escorregar no musgo. Depois a gente discute quem é bom de briga."
+
+## TKI-ORG-96 — Adalgisa Nery
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Professora de ginástica de feira e acrobata de bambu que ensina crianças e marinheiros a rodar vara sem acertar o vizinho.
+**Aparência:** Humana de trinta e poucos anos, enxuta e rija, pele retinta com brilho seco, cabelo trançado alto com fita amarela e antebraços riscados por bambu verde. Veste camisa simples branca de gola fechada, calça azul larga e sandálias de pano no pátio aberto de Ilhote do Faroleiro Vibrante.
+**Ilha:** Ilhote do Faroleiro Vibrante
+**Facção:** Independente (mestra de vila)
+**Escola e sistema:** `Jogo de Vara e Giro` (`ki`)
+**Laços:** Compra faixas de treino costuradas com Ivone Sapateira e acompanha o entusiasmo de Natan Oliveira nos dias de feira.
+**Voz:** Viva, paciente e firme na bronca; marca o compasso batendo o cabo do bambu no calcanhar direito.
+**Fonte:** criação do jogo
+- "Vara não é porrete de cais pra girar de olho fechado. Olha pra ponta e acompanha com o quadril."
+- "Menino que derruba o bastão paga vinte saltos na areia fofa. Não adianta fazer bico pro tio."
+
+## TKI-ORG-97 — Odorico Guedes
+`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Guardião de fonte mineral e consertador de aqueduto que isola furos em tubos de barro usando palma esticada.
+**Aparência:** Verdante alto e anguloso, pele verde-lodo sem pelos, olhos castanhos escuros atentos e sulcos nítidos nos antebraços onde o tecido cede devagar sob esforço. Usa túnica bege curta com cinto de pano grosso e sandálias de fibra sobre as pedras úmidas do Atol do Naufrágio Fértil.
+**Ilha:** Atol do Naufrágio Fértil
+**Facção:** Junta do Coqueiral Fundo
+**Escola e sistema:** `Método do Estiramento Verde` (`ki`)
+**Laços:** Segue métodos antigos trazidos por Omir e envia amostras de água limpa para a análise de Marilda Botânica.
+**Voz:** Calma, arrastada e cuidadosa; encosta o ouvido na parede de barro do aqueduto antes de dar resposta.
+**Fonte:** criação do jogo
+- "Um fio d'água perdido hoje vira tanque seco no mês que vem. Não encosta essa marreta no cano."
+- "Pouco barco para aqui sem pedir favor e quebrar bica. Se veio só beber, enche o cantil e fecha a tampa."
+
+## TKI-ORG-98 — Braulina Azevedo
+`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Ferreira de âncoras pequenas e lutadora de porto que carrega sacos de ferro quente sem soltar suor frio.
+**Aparência:** Caudana baixa e robusta, pele dourada muito quente ao toque, cabelo preto grosso preso com tira vermelha e cauda muscular castanho-escura enrolada frouxa atrás da cintura. Usa regata escura queimada na barra, avental pesado de couro e botas de bico duro no pátio do Forte de Ferro Perdido.
+**Ilha:** Forte de Ferro Perdido
+**Facção:** Independente (ferreira do forte)
+**Escola e sistema:** `Forja de Lastro Pesado` (`ki`)
+**Laços:** Troca macetes de martelo com Ademar Ferreiro e zomba do orgulho seco de Tarcísio Barros quando ouve boatos do norte.
+**Voz:** Franca, curta e de risada grossa; bate as costas da cauda na própria coxa para espantar fuligem da saia do avental.
+**Fonte:** criação do jogo
+- "Âncora leve demais só serve pra passear em lagoa. Se teu barco pega onda grande, traz mais ferro."
+- "Come primeiro antes de olhar minha bigorna. Ninguém discute preço comigo de barriga vazia."
+
+## TKI-ORG-99 — Tertuliano Salles
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SS · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Imediato desertado da frota cobradora que controla uma garganta gelada e só deixa passar barcos sem bandeira de imposto.
+**Aparência:** Buziano alto e ereto, pele fria cor de madrepérola marcada por cicatrizes brancas de vento, couraça dura opaca nos ombros e nos antebraços e veios azul-violeta nítidos perto das têmporas. Veste casaco comprido cinza escuro sobre túnica preta sem adorno e luvas de couro fosco na beira de Costa do Vulcão Gelada.
+**Ilha:** Costa do Vulcão Gelada
+**Facção:** Independente (chefe da passagem)
+**Escola e sistema:** `Freio de Rastro Vital` (`ki`)
+**Laços:** Rompeu com a arrecadação imposta por Belchior Toledo e tolera a passagem quieta dos batedores de Brenda Batedora.
+**Voz:** Fria, medida e definitiva; fecha os dedos duros sobre a borda da capa até nenhum fio de pano balançar no vento.
+**Fonte:** criação do jogo
+- "O navio cobrador acha que o gelo protege quem cobra. Aqui em cima o silêncio escolhe quem passa vivo."
+- "Não mostra arma na entrada da garganta. Eu decido quem atraca muito antes da vela chegar no cais."
+
+## TKI-ORG-100 — Verônica Leitão
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Ajudante de escola e varredora de telhado que pratica pequenos pulos firmes entre caixotes no pátio aberto.
+**Aparência:** Pulsana jovem e baixa, cabeça lisa com três sinais naturais discretos alinhados verticalmente na testa, ombros compactos e mãos sempre mornas mesmo na chuva fina. Usa camisa branca fechada, calça cinza comprida e chinelos leves de pano diante das pilhas de caixote de Angra do Trovão Ardente.
+**Ilha:** Angra do Trovão Ardente
+**Facção:** Mesa da Arena de Areia
+**Escola e sistema:** `Prática do Pouso Alto` (`ki`)
+**Laços:** Pede dicas de equilíbrio a Aldo Seixas quando cruza com viajantes e carrega sacas pequenas para Cláudia Feirante.
+**Voz:** Rápida, tímida e determinada; encosta os dois pés juntos no topo do caixote e só fala depois de firmar o joelho.
+**Fonte:** criação do jogo
+- "Ontem caí três vezes seguidas daquela caixa alta. Hoje só escorreguei uma porque o piso tava molhado."
+- "Se você segurar a respiração um instante antes de cair, o pé acha o chão muito mais rápido."
+
+## TKI-ORG-101 — Belarmino Corrêa
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Chefe de estiva em porto pesado que segura correntes de amarração e empurra piratas novatos para longe dos guindastes.
+**Aparência:** Faunino largo e compacto com focinho curto cinza escuro, pelo grosso em tom de ferrugem e creme nas espáduas musculosas, pernas curtas bem fincadas no cais balançando e mãos de almofadas grossas. Veste macacão reforçado pardo sem manga e cinto largo de corrente na beira de concreto de Porto do Trovão Sagrado.
+**Ilha:** Porto do Trovão Sagrado
+**Facção:** Bando da Fivela de Cobre
+**Escola e sistema:** `Forja de Lastro Pesado` (`ki`)
+**Laços:** Mantém comércio tenso com Marechal de Doca Vítor Andrade e compra ferramentas reforçadas enviadas por Humberto Mecânico.
+**Voz:** Grossa, seca e de comando curto; bate a ponta da corrente contra a palma calejada antes de falar com estranhos.
+**Fonte:** criação do jogo
+- "Ninguém amarra casco velho nesse guindaste sem pagar o seguro. Se quebrar o eixo, vai no braço."
+- "Aguento duas horas segurando cabo em tempestade, mas não aguento cinco minutos de desculpa esfarrapada."
+
+## TKI-ORG-102 — Sinvaldo Ferraz
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Lutador veterano de praia e professor de disciplina básica que testa a base de candidatos ao torneio aberto.
+**Aparência:** Humano robusto de quarenta e cinco anos, pele queimada em tom de bronze escuro, cabelos pretos curtos com falhas nas têmporas e calos grossos no peito das mãos. Usa quimono laranja gasto com faixa azul desbotada e sandálias de corda na faixa clara de areia de Estreito do Abismo Soberano.
+**Ilha:** Estreito do Abismo Soberano
+**Facção:** Independente (mestre de praia)
+**Escola e sistema:** `Palma de Onda Direta` (`ki`)
+**Laços:** Estudou fundamentos de postura ao lado de Sabino Calixto e admira a garra direta de Débora Balbino.
+**Voz:** Bem-humorada, firme e sem firula; finca os calcanhares na areia úmida e abre um meio sorriso antes de empurrar o ar.
+**Fonte:** criação do jogo
+- "Soco de braço duro não tira ninguém da linha. Aprende a empurrar do quadril e respira direito."
+- "Depois da sessão tem peixe grelhado na sombra. Quem desistir antes do sol baixar lava a grelha."
+
+## TKI-ORG-103 — Almerinda Torres
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Olheira de vento e guia aérea de barcos leves que atravessa desfiladeiros estreitos sob tempestade sem perder o rumo.
+**Aparência:** Humana esbelta e firme, pele morena clara marcada de sol alto, cabelo castanho raspado nas laterais e mãos envolvidas em tiras cinzas gastas. Veste jaqueta curta parda, calça escura justa nos tornozelos e botas leves na borda ventosa de Rocha da Cascata Antiga.
+**Ilha:** Rocha da Cascata Antiga
+**Facção:** Vigias do Telhado do Vento
+**Escola e sistema:** `Prática do Pouso Alto` (`ki`)
+**Laços:** Troca relatórios de correnteza com Clarice Ventura e observa de longe as movimentações de Belchior Toledo.
+**Voz:** Rápida, precisa e quase fria; bate duas vezes a palma seca na fivela do cinto antes de descer do parapeito.
+**Fonte:** criação do jogo
+- "Quando a neblina fecha esse canal, o barco cai no paredão se depender só de bússola. Olha pra cima."
+- "Pouco capitão sabe esperar a janela certa de vento. Quer pressa? Vai remando no fundo do vale."
+
+## TKI-ORG-104 — Virgílio Sodré
+`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Ervateiro e consertador de esteiras de treino que faz massagem com óleo quente para aliviar mão calejada de pescador.
+**Aparência:** Humano baixo de sessenta anos, pele parda seca, barba rala branca e braços compridos de carregar feixe de capim da encosta. Usa camisa de algodão cru aberta no colarinho, calça cinza simples e sandália larga sentado no banco de madeira da Península das Conchas Solitária.
+**Ilha:** Península das Conchas Solitária
+**Facção:** Independente (ervateiro de aldeia)
+**Escola e sistema:** `Método do Estiramento Verde` (`ki`)
+**Laços:** Troca raízes calmantes com Marilda Botânica e manda rolos de esteira boa para o ringue de Heber Dias.
+**Voz:** Lenta, simpática e sem pressa; cheira o ramo fresco esfregado nos dedos antes de indicar qual óleo usar.
+**Fonte:** criação do jogo
+- "Dor nas juntas é aviso de quem nunca descansa. Puxa o braço devagar e deixa o óleo trabalhar."
+- "Não vendo milagre em frasco bonito. Vendo folha colhida cedo e descanso de duas noites."
+
+## TKI-ORG-105 — Benedita Prates
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Guardiã de feira e vendedora de espetos de fruta que gira uma vara comprida de amora pra manter valentão longe das bancas.
+**Aparência:** Faunina mediana e rija com focinho curto castanho, pelo grosso cor de canela escura nos ombros e antebraços, pernas curtas seguras e mãos largas cheias de almofadas calejadas. Veste avental azul gasto sobre blusa branca, calça cinza presa com corda e sandálias baixas no corredor movimentado de Cais da Névoa Selvagem.
+**Ilha:** Cais da Névoa Selvagem
+**Facção:** Independente (guardiã de feira)
+**Escola e sistema:** `Jogo de Vara e Giro` (`ki`)
+**Laços:** Compra frutas maduras da barraca de Cláudia Feirante e divide café forte no fim da feira com Patrícia Cozinheira.
+**Voz:** Firme, alegre e direta; gira a vara uma vez nos dedos curtos antes de empurrar a cesta pro freguês.
+**Fonte:** criação do jogo
+- "Aqui ninguém derruba banca de morador pra mostrar força. Quer brigar, vai lá fora pro campo aberto."
+- "A fruta doce acabou cedo porque o povo da arena comprou tudo. Leva a azeda ou volta amanhã."
+
+## TKI-ORG-106 — Epaminondas Lemos
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Empurrador de barcaça encalhada que treina força de palma nos bancos de areia da maré baixa.
+**Aparência:** Humano baixo de tronco grosso, pele morena marcada de salitre nos ombros, bigode curto grisalho e palmas largas cheias de rachaduras secas. Veste camiseta de malha cinza furada nas axilas, bermuda escura e sandália de borracha gasta junto à rampa de areia de Cabo dos Naufragados Bravo.
+**Ilha:** Cabo dos Naufragados Bravo
+**Facção:** Independente (ajudante de cais)
+**Escola e sistema:** `Palma de Onda Direta` (`ki`)
+**Laços:** Pede ajuda pra puxar cabo a Zeca Pescador e troca conversa de maré com Vitorino Gama no fim do dia.
+**Voz:** Rouca, simples e vagarosa; cospe na própria palma antes de encostar o peso na proa do barco.
+**Fonte:** criação do jogo
+- "Barcaça cheia não sai na conversa fiada. Junta três ombros e empurra quando a onda bater."
+- "O sol racha o couro mas não tira a teimosia. Empurra mais uma vez que já descola da areia."
+
+## TKI-ORG-107 — Gláucia Amaral
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Vigia de antenas e operadora de guindaste leve que corre entre telhados de oficina sem usar escada.
+**Aparência:** Humana ágil de trinta anos, pele clara tostada nos braços, cabelo ruivo curto preso por presilha de latão e olhos atentos acostumados a ler fumaça distante. Usa macacão cinza sem mangas por cima de camisa preta, cinto de chaves e botas macias na passarela alta de Porto do Tubarão Dourado.
+**Ilha:** Porto do Tubarão Dourado
+**Facção:** Oficinas do Casco Dobrável
+**Escola e sistema:** `Prática do Pouso Alto` (`ki`)
+**Laços:** Recebe recados de conserto direto de Simone Engenheira e entrega relatórios de pista para Rodolfo Piloto.
+**Voz:** Ligada, seca e precisa; aperta o fecho da chave inglesa no cinto antes de descer do andaime.
+**Fonte:** criação do jogo
+- "Se a fumaça tá cinza na caldeira três, desliga antes do estouro. Não espera eu pular até aí."
+- "Eu pouso naquela chapa de zinco sem fazer barulho. Mas se você tentar, vai acordar o bairro inteiro."
+
+## TKI-ORG-108 — Severiano Rocha
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Guardião solitário de enseada limpa que protege cisternas raras contra a frota de arrecadação com golpes de longo alcance corporal.
+**Aparência:** Verdante altíssimo e magro, pele verde-lodo lisa e úmida, rosto estreito marcado pelo sal, olhos castanhos profundos e sulcos compridos subindo nos antebraços rijos. Veste túnica branca rasgada na barra com capa curta cinza sobre as rochas cinzentas de Garganta do Luar Cinzenta.
+**Ilha:** Garganta do Luar Cinzenta
+**Facção:** Junta do Coqueiral Fundo
+**Escola e sistema:** `Método do Estiramento Verde` (`ki`)
+**Laços:** Divide preocupações sobre água limpa com Zaren e já abrigou mensageiros fugidos de Belchior Toledo.
+**Voz:** Baixa, grave e firme como pedra; dobra o punho devagar enquanto a água da poça ao lado treme em círculos.
+**Fonte:** criação do jogo
+- "Eles já secaram duas fontes na costa vizinha pra encher navio cobrador. Aqui ninguém leva um balde à força."
+- "Meu braço fecha a passagem inteira da fenda. Pensa duas vezes antes de saltar com espada erguida."
+
+## TKI-ORG-109 — Rosalvo Peixoto
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Estivador de peças de navio e lutador de cais que mede quem aguenta carga dupla na ponte de ferro.
+**Aparência:** Caudano compacto e musculoso, pele queimada sempre quente ao toque, cabelo preto grosso e cauda peluda parda sacudindo devagar atrás do macacão cortado nos joelhos. Usa regata escura colada de suor, luvas gastas sem dedos e botas curtas pesadas junto aos guinchos de Fondeadouro de Ferro Sagrado.
+**Ilha:** Fondeadouro de Ferro Sagrado
+**Facção:** Bando da Fivela de Cobre
+**Escola e sistema:** `Forja de Lastro Pesado` (`ki`)
+**Laços:** Já trocou soco amigável de treino com Ramiro Freitas e discute carga metálica com Humberto Franco.
+**Voz:** Grossa, debochada e direta; enrola a ponta da cauda no pulso esquerdo pra zombar de aprendiz cansado.
+**Fonte:** criação do jogo
+- "Braço bonito de feira não levanta motor encharcado. Abaixa o quadril e prova que teu osso aguenta."
+- "Se teu barco não traz prato grande de carne seca, nem adianta acenar pro lado do guincho."
+
+## TKI-ORG-110 — Zulma Espínola
+`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Vigia de praia e mergulhadora rasa que sente a aproximação de botes piratas no silêncio do nevoeiro matinal.
+**Aparência:** Buziana esguia e silenciosa, pele fria cor de madrepérola sem brilho exagerado, casca endurecida nos ombros e nas canelas, veios azulados finos perto da clavícula. Usa camisa de algodão cinza com gola fechada, calça escura até o meio da panturrilha e pés descalços na areia úmida de Cabo do Crepúsculo Branco.
+**Ilha:** Cabo do Crepúsculo Branco
+**Facção:** Independente (vigia de praia)
+**Escola e sistema:** `Freio de Rastro Vital` (`ki`)
+**Laços:** Entrega avisos sobre embarcações estranhas a Clarice Ventura e troca sal seco por linha de pesca com Zeca Pescador.
+**Voz:** Baixa, calma e quase sem respiração audível; desliza o dedo frio pela borda de uma concha enquanto olha o mar.
+**Fonte:** criação do jogo
+- "Tem dois botes esperando atrás da pedra alta desde cedo. Nem acenderam lampião."
+- "Se o teu barco sair fazendo espuma branca agora, vão cercar na curva do farol. Espera a brisa cair."
+
+## TKI-ORG-111 — Zacarias Novais
+`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Professor de escadaria e guardião de sino pequeno que treina novatos a pular entre degraus lisos sem perder o ar.
+**Aparência:** Pulsano baixo e largo no tórax, cabeça lisa exibindo três sinais naturais em linha vertical discreta na testa, orelhas levemente pontudas e palmas sempre quentes. Veste túnica curta cinza de mangas dobradas, calça larga preta e sandálias de corda fina nas escadas do Pico da Calmaria Alto.
+**Ilha:** Pico da Calmaria Alto
+**Facção:** Vigias do Telhado do Vento
+**Escola e sistema:** `Prática do Pouso Alto` (`ki`)
+**Laços:** Respeita a calma antiga de Joice Monja e manda aprendizes prontos para a prova com Aldo Seixas.
+**Voz:** Enxuta, serena e firme; encosta os dois pés na ponta do degrau e solta o ar devagar antes de dar o comando.
+**Fonte:** criação do jogo
+- "Quem ofega no quinto degrau já trouxe a pressa da vila nas costas. Sobe mais devagar."
+- "O sino não toca por força de braço. Toca quando o corpo inteiro para no mesmo tempo."
+
+## TKI-ORG-112 — Hermínia Calmon
+`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Guardadora de estábulo e condutora de trenó que usa vara longa para guiar cargas sobre encosta de gelo.
+**Aparência:** Faunina compacta com focinho curto de raposa-ártica, pelo grosso creme sujo e cinza-chumbo nas bochechas e ombros, mãos largas com almofadas grossas e pernas firmes no gelo duro. Usa casaco curto acolchoado cinza, calça de lã grossa e botas ferradas na entrada da trilha de Passagem da Alvorada Vibrante.
+**Ilha:** Passagem da Alvorada Vibrante
+**Facção:** Independente (condutora de carga)
+**Escola e sistema:** `Jogo de Vara e Giro` (`ki`)
+**Laços:** Leva encomendas de pano grosso feitas por Sueli Costureira e cruza toda semana com a rota de Fabiana Mensageira.
+**Voz:** Viva, curta e pragmática; bate a ponta da vara no gelo duro para afastar o cascalho antes de amarrar o trenó.
+**Fonte:** criação do jogo
+- "Se a carga balança pro lado da ribanceira, trava a vara na neve e não solta a rédea."
+- "Paga em carne salgada ou moeda limpa. Não aceito promessa de capitão com bota furada."
+
+## TKI-ORG-113 — Aristeu Pitta
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Veterano de combate brutal que desafia tripulações invasoras no cais seco e vive de consertar barcos velhos entre uma luta e outra.
+**Aparência:** Humano alto e largo nos ombros, pele curtida em tom escuro marcado por queimaduras de sol, cabelo raspado grisalho e calos grossos no dorso das mãos. Usa camisa de lona cinza aberta no peito, calça reforçada preta e botas baixas nas lajes vermelhas de Recife do Fogo Morto Negro.
+**Ilha:** Recife do Fogo Morto Negro
+**Facção:** Independente (veterano de recife)
+**Escola e sistema:** `Forja de Lastro Pesado` (`ki`)
+**Laços:** Já trocou soco duro contra Ciro Cunha numa tempestade e recusa qualquer conversa ligada a Belchior Toledo.
+**Voz:** Grossa, cadenciada e seca; fecha as duas mãos grandes até os nós dos dedos estalarem alto antes de falar.
+**Fonte:** criação do jogo
+- "Se teu grupo veio procurar moleza de torneio, errou de mar faz uma semana. Volta enquanto tem casco."
+- "Arrumo teu mastro por três sacos de arroz e meia hora de briga honesta na areia."
+
+## TKI-ORG-114 — Lindalva Serpa
+`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Cozinheira de pensão nevada que serve caldo quente em silêncio e acalma brigas entre marujos congelados.
+**Aparência:** Humana de cinquenta e poucos anos, baixa e cheia, pele clara rosada no nariz pelo frio, cabelo castanho preso sob lenço azul escuro e mãos ágeis cheias de marcas de panela. Usa avental cinza sobre vestido de lã grossa e meias felpudas dentro da sala enfumaçada de Cais da Calmaria Distante.
+**Ilha:** Cais da Calmaria Distante
+**Facção:** Independente (dona de pensão)
+**Escola e sistema:** `Freio de Rastro Vital` (`ki`)
+**Laços:** Compra lenha bem seca entregue por Ítalo Lenhador e guarda sempre um prato fundo pro fim de turno de Fabiana Mensageira.
+**Voz:** Baixa, firme e caseira; apoia a concha na borda do caldeirão sem fazer tilintar enquanto encara o barulhento.
+**Fonte:** criação do jogo
+- "Tira a bota molhada antes de pisar no meu soalho. Quem suja a sala come do lado de fora no vento."
+- "Aqui dentro não entra fúria de convés. Baixa o peito e toma o caldo antes que vire gelo."
+
+## TKI-ORG-115 — Eulálio Brito
+`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Guardador de estufa aquecida e curandeiro discreto que trata ferida de frio nas mãos de pescadores.
+**Aparência:** Verdante alto e anguloso, pele verde-lodo lisa e mais opaca no clima frio, olhos âmbar vivos e sulcos estreitos ao longo dos antebraços flexíveis. Veste túnica cinza de tecido grosso por baixo de um xale pardo sem broche e chinelos fechados dentro da estufa de vidro de Costa dos Pescadores Silenciosa.
+**Ilha:** Costa dos Pescadores Silenciosa
+**Facção:** Junta do Coqueiral Fundo
+**Escola e sistema:** `Método do Estiramento Verde` (`ki`)
+**Laços:** Recebe sementes de erva de altura mandadas por Marilda Botânica e escuta histórias do sul com Velo Curador.
+**Voz:** Pausada, baixa e segura; esfrega as palmas mornas sobre um ramo úmido antes de enrolar o pano no dedo ferido.
+**Fonte:** criação do jogo
+- "Dedos duros de gelo não seguram rede nem espada. Deixa a mão de molho na água morna e não força."
+- "Se os homens de longe perguntarem por alguém verde, diz que eu sou só um velho da horta."
+
+## TKI-ORG-116 — Josefa Brandão
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Atiradora de onda curta e escolta de mercadores que testa novatos com empurrão seco na rampa do porto.
+**Aparência:** Caudana enxuta e forte, pele bronzeada sempre morna, cabelo castanho espetado em pontas curtas e cauda peluda grafite enrolada solta atrás do cinto de couro. Veste colete cinza curto, camisa preta de mangas arregaçadas e botas raspadas sobre a rampa larga de Cais do Abismo Velho.
+**Ilha:** Cais do Abismo Velho
+**Facção:** Independente (escolta de carga)
+**Escola e sistema:** `Palma de Onda Direta` (`ki`)
+**Laços:** Admira a teimosia silenciosa de Amaro Castilho e evita qualquer conversa com cobradores de Belchior Toledo.
+**Voz:** Rápida, risonha e direta; sacode a cauda uma vez no ar antes de empurrar uma pedra para longe com a palma aberta.
+**Fonte:** criação do jogo
+- "Se o teu barco quer sair antes da ronda virar, dobra o frete e manda o povo ficar quieto."
+- "Já derrubei três sujeitos maiores que eu só escolhendo a hora certa do empurrão. Presta atenção."
+
+## TKI-ORG-117 — Bartolomeu Góis
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Contrabandista de informação e ex-vigia de frota que atravessa bloqueios sem deixar sinal de fumaça ou barulho.
+**Aparência:** Buziano alto de porte imóvel, pele fria cor de madrepérola marcada por cicatriz fina no queixo, casca espessa de búzio nos ombros e veios violetas finos pulsando nas têmporas. Usa casaco azul escuro fechado até o pescoço, calça reta preta e botas leves sem salto sobre as pedras de Planalto da Calmaria Alto.
+**Ilha:** Planalto da Calmaria Alto
+**Facção:** Independente (informante de canal)
+**Escola e sistema:** `Freio de Rastro Vital` (`ki`)
+**Laços:** Repassa boatos confiáveis de rota para Talita Repórter e evita patrulhas que respondem a Marechal de Doca Vítor Andrade.
+**Voz:** Fria, seca e sem urgência; encosta dois dedos duros no colarinho fechado para medir a direção da brisa.
+**Fonte:** criação do jogo
+- "Quem acende lanterna nessa curva entrega o mapa pra metade da ilha. Vai no escuro que eu conheço a pedra."
+- "Informação velha custa caro igual peixe passado. Fala logo o que você quer saber e paga antes."
+
+## TKI-ORG-118 — Quitéria Bicalho
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Mestra de equilíbrio e instrutora de salto raso que guarda a torre de vigia da entrada da cidadela.
+**Aparência:** Pulsana baixa e compacta, cabeça lisa com três sinais naturais pequenos alinhados em arco discreto na testa, peito firme e palmas quentes apoiadas no muro. Veste uniforme cinza de gola alta, faixa escura fina na cintura e sapatos de pano reforçados na beirada alta de Vila do Segredo Fértil.
+**Ilha:** Vila do Segredo Fértil
+**Facção:** Vigias do Telhado do Vento
+**Escola e sistema:** `Prática do Pouso Alto` (`ki`)
+**Laços:** Troca métodos de salto silencioso com Everaldo Guideiro e respeita o ritmo sério de Aldo Seixas.
+**Voz:** Firme, pausada e quase muda ao pousar; alinha os dois pés juntos no parapeito antes de virar a cabeça.
+**Fonte:** criação do jogo
+- "Pular alto é fácil quando não tem vento cruzando o rosto. Difícil é parar no lugar certo sem escorregar."
+- "Aquele barco lá fora tá tentando entrar sem bater o sino. Segura teu grupo aqui enquanto eu aviso."
+
+## TKI-ORG-119 — Inocêncio Tavares
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Condutor de barcaça fluvial e instrutor de remo firme que gira vara de encosto para livrar o casco de tronco submerso.
+**Aparência:** Faunino atarracado com focinho curto cinza escuro, pelo grosso em tom de canela nos antebraços fortes e no pescoço, pernas curtas firmes e mãos largas de almofadas calejadas. Usa camisa branca suada sem botões, calção marrom gasto e chapéu de palha torto junto ao leme de Praia do Ouro Velho Luminosa.
+**Ilha:** Praia do Ouro Velho Luminosa
+**Facção:** Oficinas do Casco Dobrável
+**Escola e sistema:** `Jogo de Vara e Giro` (`ki`)
+**Laços:** Leva caixas de reparo direto a Márcio Técnico e troca piadas de navegação com Edson Barqueiro.
+**Voz:** Rouca, calma e bem-humorada; bate o cabo molhado da vara na amurada para avisar que vem curva fechada.
+**Fonte:** criação do jogo
+- "Vara frouxa deixa o casco rodar direto pro banco de lama. Empurra firme que eu seguro a popa."
+- "O motor novo ajuda na calmaria, mas quando a água enche de galho só meu braço resolve."
+
+## TKI-ORG-120 — Sebastiana Moura
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Lavadeira de quimonos e benzedeira prática de ombro cansado que ensina alongamento simples às mocinhas do porto.
+**Aparência:** Humana madura de mãos enrugadas e firmes, pele morena clara brilhando de sabão, cabelos grisalhos em trança grossa e braços fortes de esfregar pano grosso em pedra. Usa vestido simples cinza arregaçado acima dos joelhos, avental molhado e sandálias de corda à beira do tanque de Canal da Bruma Pacífico.
+**Ilha:** Canal da Bruma Pacífico
+**Facção:** Independente (lavadeira da vila)
+**Escola e sistema:** `Método do Estiramento Verde` (`ki`)
+**Laços:** Lava os panos de mesa da barraca de Kika Monteiro e ralha sempre que Natan Oliveira aparece com a camisa suja de lama.
+**Voz:** Alegre, firme e ralhadora; torce o pano branco num estalo seco antes de apontar o banco de pedra.
+**Fonte:** criação do jogo
+- "Não traz quimono rasgado de briga sem dinheiro pra sabão e linha. Meu tanque não é casa de favor."
+- "Estica esse braço até estalar leve e para de carregar balde torto. Depois reclama de dor à toa."
+
+## TKI-ORG-121 — Fortunato Agrela
+`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Porteiro de galpão de sal e sparring de bairro que derruba caloteiro da prancha com um empurrão seco de palma.
+**Aparência:** Humano baixo e musculoso, pele retinta curtida de sol aberto, cabeça raspada e cicatriz fina no lábio superior. Usa camiseta cinza sem manga, bermuda azul de lona grossa e cinto de corda encostado na pilha de sacas de Rocha dos Naufragados Branca.
+**Ilha:** Rocha dos Naufragados Branca
+**Facção:** Independente (vigia de galpão)
+**Escola e sistema:** `Palma de Onda Direta` (`ki`)
+**Laços:** Escuta histórias do norte contadas por Arlindo Monge e compra sapatos duros feitos por Ivone Sapateira.
+**Voz:** Seca, risonha e de comando curto; esfrega a palma aberta na calça de lona antes de dar passo à frente.
+**Fonte:** criação do jogo
+- "Quem tenta sair pela porta de trás com saco de sal ganha banho frio direto da prancha."
+- "Não precisa armar briga grande aqui. Empurrei uma vez, caiu sentado na água e acabou a conversa."
+
+## TKI-ORG-122 — Raimunda Arantes
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Guardiã de represa velha e professora de flexibilidade muscular que ensina jovens a curar torção sem desespero.
+**Aparência:** Verdante alta e ereta, pele verde-lodo lisa e limpa, orelhas estreitas, olhos castanhos calmos e sulcos nítidos nos pulsos que se alongam quando segura pedra pesada. Veste túnica bege larga com cinto cinza e sandálias de fibra diante das pedras claras de Atol da Alvorada Oculto.
+**Ilha:** Atol da Alvorada Oculto
+**Facção:** Junta do Coqueiral Fundo
+**Escola e sistema:** `Método do Estiramento Verde` (`ki`)
+**Laços:** Aprendeu cuidado de nascente com Omir e repassa mudas limpas para os cuidados de Noro Plantador.
+**Voz:** Grave, vagarosa e direta; apoia a mão aberta no tronco úmido sem tensionar o ombro antes de responder.
+**Fonte:** criação do jogo
+- "Água parada demais apodrece e braço rígido demais quebra. Mexe o corpo devagar todo amanhecer."
+- "Povo da feira já perdeu o medo da pele verde quando viu quem conserta a comporta na enchente."
+
+## TKI-ORG-123 — Gasparino Capanema
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Ferreiro jovem de ferramentas leves e briguento alegre que aposta empurrão de palma com viajantes do porto.
+**Aparência:** Caudano compacto e largo de ombros, pele dourada quente, cabelo preto curto espetado e cauda muscular parda presa solta sobre o cinto de couro cru. Usa regata azul gasta, calça de algodão cinza e luvas de couro raspado diante da pequena forja aberta de Forte do Falcão Antigo.
+**Ilha:** Forte do Falcão Antigo
+**Facção:** Mesa da Arena de Areia
+**Escola e sistema:** `Palma de Onda Direta` (`ki`)
+**Laços:** Admira a garra de Léo Castilho quando ouve boatos do mar longe e entrega consertos de ferro para Ademar Ferreiro.
+**Voz:** Empolgada, franca e barulhenta; balança a ponta da cauda pra trás quando alguém aceita medir força na areia.
+**Fonte:** criação do jogo
+- "Acabei de bater vinte pregos e ainda sobrou gás pra empurrão. Entra aqui e mostra teu braço."
+- "Se eu perder essa aposta, pago tigela dupla de arroz pro vencedor lá na barraca da esquina."
+
+## TKI-ORG-124 — Otília Vilela
+`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Pilota de bote raso e guia noturna que esconde passageiros perseguidos entre fendas geladas da costa.
+**Aparência:** Buziana de estatura mediana, postura reta, pele fria cor de madrepérola fosca, casca rija de búzio nas costas das mãos e nos ombros, veios azulados fracos no pescoço magro. Veste capa curta parda sobre blusa cinza fechada e botas de sola mole no trapiche estreito de Escarpada das Almas Profunda.
+**Ilha:** Escarpada das Almas Profunda
+**Facção:** Independente (pilota de fuga)
+**Escola e sistema:** `Freio de Rastro Vital` (`ki`)
+**Laços:** Já levou peças de oficina discretamente para Dulce Pacheco e troca alertas de neblina com Saulo Vieira.
+**Voz:** Calma, enxuta e sem emoção aparente; aperta a mão dura contra o lado do leme para calar o rangido.
+**Fonte:** criação do jogo
+- "Se o teu grupo tiver pressa e barulho no peito, pega o barco da manhã. Eu só levo gente quieta."
+- "Paga antes de soltar a amarra. Na curva do rochedo ninguém tem tempo de discutir moeda."
+
+## TKI-ORG-125 — Anselmo Cantuária
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SS · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Ancião de cume alto e vigia de rota secreta que derruba espião aéreo sem levantar voz nem deixar rastro.
+**Aparência:** Pulsano baixo e maciço apesar da idade, cabeça inteiramente lisa exibindo três sinais naturais em arco escuro na testa, orelhas levemente pontudas e palmas quentes marcadas de calos antigos. Usa túnica branca gasta com faixa cinza estreita e sandálias de corda fina sobre a laje seca de Vila das Gaivotas Silenciosa.
+**Ilha:** Vila das Gaivotas Silenciosa
+**Facção:** Vigias do Telhado do Vento
+**Escola e sistema:** `Prática do Pouso Alto` (`ki`)
+**Laços:** Mantém respeito antigo pelas decisões quietas de Omir e acompanha notícias trazidas por Clarice Ventura e Joice Monja.
+**Voz:** Rara, grave e quase parada; fecha os dedos sobre o próprio joelho e espera o vento calar antes de abrir a boca.
+**Fonte:** criação do jogo
+- "Quem voa alto demais esquece que o ar também cobra pedágio. Desce antes que tua perna trema."
+- "Essa vila aguentou três frotas passando sem acender uma fogueira. Não é teu grito que vai mudar isso."
+
+## TKI-ORG-126 — Doroteia Luz
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Mestra de forja e veterana de cais pesado que quebra couraça ruim no soco e exige alimento farto após o treino.
+**Aparência:** Faunina robusta de ombros quadrados, bico escuro firme de ave de pedra e plumagem densa cinza-chumbo e ferrugem nas costas largas, pernas curtas plantadas firmes mesmo sob vendaval. Usa avental grosso de couro escuro sobre camisa branca manchada de fuligem e botas ferradas na plataforma de Atol das Estrelas Selvagem.
+**Ilha:** Atol das Estrelas Selvagem
+**Facção:** Bando da Fivela de Cobre
+**Escola e sistema:** `Forja de Lastro Pesado` (`ki`)
+**Laços:** Já trocou desafios pesados com Tarcísio Barros e respeita o ofício duro de Humberto Franco.
+**Voz:** Seca, risonha e de peso; bate a própria palma calejada na chapa quente da mesa antes de aceitar conversa.
+**Fonte:** criação do jogo
+- "Se tua armadura racha na primeira pancada, eu não conserto. Derreto e faço prego de trapiche."
+- "Treinar aqui no atol sem comer duas tigelas cheias é pedir pra dormir de cara na poeira."
+
+## TKI-ORG-127 — Valério Capistrano
+`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Ajudante de hangar e consertador de mastros curtos que usa cabo de freixo para barrar curiosos perto das oficinas.
+**Aparência:** Humano magro e jovem, pele oliva clara com marcas de graxa nos braços, cabelo castanho despejado na testa e postura atenta nos calcanhares. Veste camisa cinza de mangas dobradas, calça de brim azul e sapato fechado de couro na beira da rampa de Rocha da Maré Vibrante.
+**Ilha:** Rocha da Maré Vibrante
+**Facção:** Oficinas do Casco Dobrável
+**Escola e sistema:** `Jogo de Vara e Giro` (`ki`)
+**Laços:** Pede dicas de reparo para Márcio Técnico e observa com inveja amigável os voos curtos de Rodolfo Piloto.
+**Voz:** Clara, ansiosa e prática; gira o cabo de freixo duas vezes antes de segurá-lo atravessado no corpo.
+**Fonte:** criação do jogo
+- "Se não tiver cartão da oficina, espera do lado da corda. Meu chefe não gosta de curioso nos motores."
+- "Aquele barco do canto tá pronto pra soltar amanhã cedo. Só falta apertar o pino do leme."
+
+## TKI-ORG-128 — Madalena Bonna
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Guardiã de depósito de água doce e treinadora de disciplina que expulsa saqueadores com empurrão de palma.
+**Aparência:** Humana alta e forte de quarenta anos, pele negra curtida pelo vento salgado, cabelo trançado rente à cabeça e cicatrizes finas nos nós dos dedos calejados. Usa camisa branca de tecido grosso, calça cinza reforçada e cinto vermelho gasto diante das comportas de pedra de Abrigo do Temporal Fértil.
+**Ilha:** Abrigo do Temporal Fértil
+**Facção:** Independente (guardiã de reservatório)
+**Escola e sistema:** `Palma de Onda Direta` (`ki`)
+**Laços:** Troca alertas sobre tempestades fortes com Clodoaldo Sentinela e guarda respeito por Marta Castilho.
+**Voz:** Grave, direta e sem enfeite; fecha os dedos em concha à altura do peito antes de avisar uma única vez.
+**Fonte:** criação do jogo
+- "Água aqui é dividida pelo tamanho do barco, não pela cara de valente do capitão. Entra na fila."
+- "Quem puxar arma perto da cisterna vai beber areia antes de chegar no bote."
+
+## TKI-ORG-129 — Hilário Gusmão
+`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Vigia de depósito de redes e professor de salto curto com vara que afugenta ladrões de peixe na praia aberta.
+**Aparência:** Humano enxuto de meia-idade, pele clara manchada de sol, bigode ralo castanho e pernas finas firmes de andar descalço em pedra molhada. Usa camisa azul desbotada, calça enrolada nos joelhos e chapéu de palha preso sob o queixo junto ao varal de redes de Pontal das Conchas Fértil.
+**Ilha:** Pontal das Conchas Fértil
+**Facção:** Independente (vigia de rede)
+**Escola e sistema:** `Jogo de Vara e Giro` (`ki`)
+**Laços:** Entrega barbante bom para remendo a Zeca Pescador e acompanha os dias de luta de Nilda Leiteira na feira.
+**Voz:** Tranquila, irônica e curta; bate o cabo liso na pedra branca antes de apontar a rede rasgada.
+**Fonte:** criação do jogo
+- "Rede boa leva semana inteira pra amarrar. Não pisa na malha com bota de ferro ou sai nadando."
+- "Já bati muito gato-do-mar da praia com essa vara. Ladrão de cais é até mais fácil."
+
+## TKI-ORG-130 — Serafina Portela
+`original: sim · mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+**Papel:** Estivadora chefe e veterana de cais pesado que derruba caixas soltas de convés sem deixar o barco virar.
+**Aparência:** Faunina compacta e muito larga, focinho curto castanho escuro, pelo grosso em tom de ferrugem e creme sujo nos braços musculosos e mãos de almofadas calejadas que aguentam ferro frio sem ferir. Usa colete reforçado pardo sobre camisa cinza e calça grossa de lona nas plataformas pesadas de Passagem da Serpente Pacífica.
+**Ilha:** Passagem da Serpente Pacífica
+**Facção:** Bando da Fivela de Cobre
+**Escola e sistema:** `Forja de Lastro Pesado` (`ki`)
+**Laços:** Mantém comércio direto com Marechal de Doca Vítor Andrade e admira a disposição de trabalho de Gael Guerreiro.
+**Voz:** Firme, seca e de gargalhada curta; bate o dorso da mão pesada na tampa de madeira antes de autorizar a descarga.
+**Fonte:** criação do jogo
+- "Carga mal distribuída afunda barco mais rápido que tempestade. Empilha do meu jeito ou volta pro mar."
+- "Aqui ninguém reclama de ombro dolorido antes do sino da noite. Segura a corrente e puxa junto."
