@@ -2752,7 +2752,7 @@ function advanceScene(label, outcome, meta = {}) {
       } else if (ea.type === 'arc_treasure' && window.UVP_ARC1) {
         const tRes = window.UVP_ARC1.claimTreasure();
         if (tRes && tRes.ok) {
-          mechNotes.push(tRes.kind === 'fruta' ? `Akuma no Mi comida: ${tRes.text}.` : `Tesouro guardado no baú: ${tRes.text}.`);
+          mechNotes.push(tRes.kind === 'fruta' ? `Fruta do Diabo comida: ${tRes.text}.` : `Tesouro guardado no baú: ${tRes.text}.`);
           resolvedOutcome += tRes.kind === 'fruta'
             ? ' No fundo do cofre, uma fruta de casca estranha. O gosto é horrível; o corpo nunca mais é o mesmo.'
             : ` No fundo do cofre, ${tRes.text}, como se esperasse a mão certa.`;

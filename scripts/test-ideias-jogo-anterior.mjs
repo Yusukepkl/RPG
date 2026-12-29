@@ -220,7 +220,7 @@ t('IJ-14: todo sistema de poder tem contramedida tirada das regras do combate', 
   assert.match(r.sys.nen, /Zetsu/);
   assert.match(r.sys.energia_amaldicoada, /espírito/);
   assert.match(r.sys.chakra, /Não alcança maldição/);
-  r.f.forEach(x => assert.match(x, /Kairouseki/));
+  r.f.forEach(x => assert.match(x, /Pedra do Mar/));
   assert.deepEqual(r.cls, []);
 });
 

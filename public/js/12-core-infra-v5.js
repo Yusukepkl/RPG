@@ -203,7 +203,7 @@
     POWER_SECOND_PATH: ev('UVP_POWER_ENGINE', ['systemId', 'pathId'], [], 'O capitão começou uma segunda via.'),
     POWER_PACT_SEALED: ev('UVP_POWER_ENGINE', ['systemId', 'pactId'], [], 'O capitão selou um pacto por poder.'),
     POWER_TECHNIQUE_USED: ev('UVP_POWER_ENGINE', ['systemId', 'techniqueId', 'stage', 'cost'], [], 'Técnica usada (custo de energia).'),
-    FRUIT_EATEN: ev('UVP_POWER_ENGINE', ['fruit', 'type', 'reason'], [], 'O capitão comeu uma Akuma no Mi.'),
+    FRUIT_EATEN: ev('UVP_POWER_ENGINE', ['fruit', 'type', 'reason'], [], 'O capitão comeu uma Fruta do Diabo.'),
     GEAR_ACQUIRED: ev('UVP_EQUIPMENT_ENGINE', ['instId', 'rank', 'source'], [], 'Peça de equipamento ganha.'),
     GEAR_STOLEN: ev('UVP_EQUIPMENT_ENGINE', ['instId', 'foeId'], [], 'Quem derrubou o capitão levou uma peça dele.'),
     GEAR_BOUGHT: ev('UVP_EQUIPMENT_ENGINE', ['itemId', 'locId', 'price'], [], 'Peça comprada na loja do porto.'),
@@ -2401,11 +2401,11 @@
         : `${displayName} é um(a) ${kind.toLowerCase()} de linhagem ${arch.label}, valorizado(a) pelo desempenho real sem atalhos.`;
     } else if (type === 'fruit') {
       origin = `Fruta raríssima da Era Única em circulação restrita (${sea}); no Mercado Negro atinge 260M–5B B$.`;
-      signatureTrait = 'Concede habilidade única ao preço permanente de perder a natação e fraqueza absoluta a Kairouseki.';
+      signatureTrait = 'Concede habilidade única ao preço permanente de perder a natação e fraqueza absoluta à Pedra do Mar.';
       hook = 'Qualquer boato confirmado atrai facções rivais, caçadores e atenção imediata da Marinha.';
       loreSummary = existingRaw
         ? `${existingRaw} Relatos de navegadores associam seu efeito a lendas de ${arch.label}.`
-        : `${displayName} é uma Akuma no Mi raríssima cercada de meias-verdades nos portos do ${sea}.`;
+        : `${displayName} é uma Fruta do Diabo raríssima cercada de meias-verdades nos portos do ${sea}.`;
     } else if (type === 'npc' || type === 'crew' || type === 'faction') {
       const role = sanitizeBgStr(e.role || e.faction || 'Figura do oceano');
       origin = `${displayName} (${role}) forjou sua trajetória na Era Única sob a influência cultural de ${arch.label}.`;
@@ -3343,7 +3343,7 @@
         issues.push('Violação de unicidade ITEM-001 em item procedural: ' + item.id);
       }
       if (item.isFruit && Number(item.price || 0) < 260000000) {
-        issues.push('Akuma no Mi procedural abaixo do piso canônico 260M B$: ' + item.id);
+        issues.push('Fruta do Diabo procedural abaixo do piso canônico 260M B$: ' + item.id);
       }
       if (exclRe.test(JSON.stringify(item))) {
         issues.push('Regressão EXCL/spoiler em entidade procedural: ' + item.id);
@@ -3865,10 +3865,10 @@
       addDoc({
         id: 'fruit:' + (fr.id || i),
         domain: 'powers',
-        kind: 'Akuma no Mi',
+        kind: 'Fruta do Diabo',
         layer: 'memoria',
         importance: 4,
-        title: fr.name || 'Akuma no Mi',
+        title: fr.name || 'Fruta do Diabo',
         text: [fr.type, fr.status, fr.sea, fr.cost, fr.rumorNote, fr.desc].filter(Boolean).join(' ')
       });
     });

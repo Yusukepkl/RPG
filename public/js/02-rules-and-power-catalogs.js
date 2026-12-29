@@ -229,7 +229,7 @@ const PLAYER_GLOSSARY = Object.freeze({
   'Buster Call': { term: 'Buster Call', def: 'A ordem que a Marinha guarda para o fim: uma frota inteira contra uma ilha só.' },
   'Reputação em 4 Eixos': { term: 'Reputação', def: 'O que se diz do bando: fama, infâmia, respeito na rua e honra.' },
   'Prisioneiro de Bordo': { term: 'Prisioneiro de bordo', def: 'Quem o bando tomou e ainda não soltou. Come, escuta e procura uma chance.' },
-  'Fator Mutante': { term: 'Fator Mutante', def: 'Traço de nascença, raro, que nada tem com Akuma no Mi.' },
+  'Fator Mutante': { term: 'Fator Mutante', def: 'Traço de nascença, raro, que nada tem com Fruta do Diabo.' },
   'B$ (Belli-Prata)': { term: 'B$ (Belli-Prata)', def: 'A moeda que passa em todo porto. O que ela compra muda de mar para mar.' },
   'Soberania do Oceano': { term: 'Soberania do Oceano', def: 'Trono nenhum se toma de longe: é preciso estar lá e vencer.' },
   'Eco de Escolha': { term: 'Eco de escolha', def: 'O que o bando fez e que volta dias depois, pela mão de outra pessoa.' }
@@ -422,7 +422,7 @@ function crewOpenClassSlots(roster) {
 
 /**
  * Classe e afinidade dos rivais do mundo (doc de lore, seção 7.2). Os nomes não mudam;
- * quem tem Akuma no Mi mantém a fruta e ganha a afinidade ao lado.
+ * quem tem Fruta do Diabo mantém a fruta e ganha a afinidade ao lado.
  */
 const SUPERNOVA_LORE_CLASSES = Object.freeze({
   'Riven Kael': { crewClass: 'Capitão/Duelista', affinityId: 'reiatsu' },
@@ -709,7 +709,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   combat_retreat: { label: 'Recuar de uma luta' },
   rest: { label: 'Descansar' },
   train_power: { label: 'Treinar poder', once: 'dia' },
-  eat_fruit: { label: 'Comer a Akuma no Mi' },
+  eat_fruit: { label: 'Comer a Fruta do Diabo' },
   learn_second_path: { label: 'Aprender uma segunda via' },
   seal_pact: { label: 'Selar um pacto' },
   heal_power: { label: 'Curar com o próprio poder' },
@@ -904,7 +904,7 @@ function hydrateAllProfiles() {
   (state.bestiary || []).forEach(b => ensureLivingProfile(b, b.name, 'Criatura / Ameaça', b.sea));
   (state.shipInventory || []).forEach(it => ensureItemProfile(it, it.item, 'Inventário do Navio'));
   (state.blackMarketLots || []).forEach(lot => ensureItemProfile(lot, lot.item, lot.kind || 'Mercado Negro'));
-  (state.fruits || []).forEach(fr => ensureItemProfile(fr, fr.name, `Akuma no Mi (${fr.type || 'Rara'})`));
+  (state.fruits || []).forEach(fr => ensureItemProfile(fr, fr.name, `Fruta do Diabo (${fr.type || 'Rara'})`));
 }
 
 let dossiePage = 1;
@@ -1072,8 +1072,8 @@ const MASSIVE_WORLD_LORE = {
   era: 'Era Única do Oceano — tempo contínuo, sem datas',
   overview: 'Um único oceano contínuo dividido em Quatro Blues (East, West, North, South), a perigosa Grand Line e o brutal Novo Mundo. Tudo acontece num só mundo: culturas shinobi, feiticeiros de energia amaldiçoada, usuários de grimório, mutantes e piratas clássicos coexistem como ilhas, clãs e facções do mesmo planeta.',
   pillars: [
-    { title: 'Geopolítica & Soberania', text: 'Governo Mundial, Marinha (QG + Almirantes), 7 assentos Shichibukai (exige convite oficial por feitos, fama e poder) e 4 Imperadores Yonkou (exige proximidade física + vitória real). A Pior Geração cresce em paralelo em 10 tripulações Supernova distintas.' },
-    { title: 'Economia, Mercado Negro & Raridades', text: 'O comércio legítimo gira em torno de suprimentos, madeira, pólvora e mapas. Akuma no Mi são raríssimas em circulação, ainda mais raras em eventos, e quase incompráveis no Mercado Negro (260M a 5B B$). A única manopla de energia existente (1/1) é um projeto futuro da Inventora.' },
+    { title: 'Geopolítica & Soberania', text: 'Governo Mundial, Marinha (QG + Almirantes), 7 assentos de Corsário do Governo (exige convite oficial por feitos, fama e poder) e 4 Imperadores Imperador (exige proximidade física + vitória real). A Pior Geração cresce em paralelo em 10 tripulações Supernova distintas.' },
+    { title: 'Economia, Mercado Negro & Raridades', text: 'O comércio legítimo gira em torno de suprimentos, madeira, pólvora e mapas. Frutas do Diabo são raríssimas em circulação, ainda mais raras em eventos, e quase incompráveis no Mercado Negro (260M a 5B B$). A única manopla de energia existente (1/1) é um projeto futuro da Inventora.' },
     { title: 'Equilíbrio de Poderes', text: 'Nenhum sistema anula completamente outro. Haki só é aprendido bem pra frente em arcos avançados (mas pode afetar maldições nas ilhas Jujutsu). No East Blue, o mar mais calmo possível, todos esses poderes são extremamente raros.' },
     { title: 'Culturas Integradas do Mesmo Mundo', text: 'Arquipélagos Shinobi (chakra, selos e clãs antigos), ilhas de Feitiçaria/Jujutsu (maldições e barreiras), reinos de Grimório (magia elemental e anti-magia), territórios Mutantes (fatores biológicos) e portos clássicos de One Piece.' }
   ]
@@ -1102,7 +1102,7 @@ const ADVENTURE_RULES_33 = [
   { id: 20, title: 'Escolha do capitão fresca, clara e coerente', tag: 'trava no código', where: 'publishScene · bateria · brief', desc: 'Toda opção avança o ponto atual com rumo, prioridade, risco e preço distintos; assunto resolvido não volta à mesa e não se reciclam as 3 cenas anteriores.' },
   { id: 21, title: 'Nome revelado atualiza a mesma ficha', tag: 'trava no código', where: 'banco de personagens · Códex', desc: 'Personagem revelado não ganha card duplicado; nome antigo vira histórico da mesma ficha, com rosto, idade, função e arco.' },
   { id: 22, title: 'Passado da tripulação no arco de cada um', tag: 'brief/validação', where: 'ficha · arcos de desenvolvimento', desc: 'Ficha da tripulação não despeja background; o passado de cada um é contado no arco dele, em cena. Habilidade tem origem, domínio, custo, limite e evolução.' },
-  { id: 23, title: 'Impacto não é a fruta', tag: 'regra registrada', where: 'ficha do capitão · cena', desc: 'Técnica de combate corpo a corpo do capitão é separada da Akuma no Mi; não cobra o custo da fruta.' },
+  { id: 23, title: 'Impacto não é a fruta', tag: 'regra registrada', where: 'ficha do capitão · cena', desc: 'Técnica de combate corpo a corpo do capitão é separada da Fruta do Diabo; não cobra o custo da fruta.' },
   { id: 24, title: 'Item/poder com custo e limite', tag: 'regra registrada', where: 'ficha · itens · habilidades', desc: 'Manopla de energia tem superaquecimento, falha e limite. Nada vira poder grátis.' },
   { id: 25, title: 'Correções de continuidade travadas', tag: 'regra registrada', where: 'brief · relações · cena', desc: 'Recusa é limite do momento, nunca reset; intimidade fica implícita; pactos e escolhas já feitos nunca são desfeitos retroativamente.' },
   { id: 26, title: 'Idades e traços oficiais', tag: 'regra registrada', where: 'ficha · cartazes · imagens', desc: 'A idade do capitão é escolhida na criação e fica fixa; a de cada tripulante fica fixa quando ele entra no bando.' },
@@ -1131,7 +1131,7 @@ const APP_FUNCTIONS_9 = [
 
 const ATLAS_GOVERNMENTS = [
   'Prefeitura do cais','Realeza local','Posto da Marinha','Piratas no porto',
-  'Território de Shichibukai','Território de Yonkou','Conselho da ilha',
+  'Território de Corsário do Governo','Território de Imperador','Conselho da ilha',
   'Templo/ordem antiga','Empresa/companhia','Guilda','Ninguém manda direito','Poder dividido'
 ];
 const ATLAS_POSTURES = ['Aliada','Amigável','Neutra','Desconfiada','Hostil','Proibida'];
@@ -1564,7 +1564,7 @@ function captainSheetSkills() {
   const nextLesson = (sy) => sy.techniques.filter(t => t.culture && !t.unlocked).sort((a, b) => a.opensAt - b.opensAt)[0] || null;
   const skills = (sheet ? sheet.systems : []).map(sy => ({
     name: sy.label + (sy.id === 'akuma_no_mi' ? (sheet.fruit && sheet.fruit.rank ? ' · Rank ' + sheet.fruit.rank : '') : ways.map(w => ' · ' + w.name).join('')),
-    kind: sy.id === 'akuma_no_mi' ? 'Akuma no Mi' : 'Afinidade',
+    kind: sy.id === 'akuma_no_mi' ? 'Fruta do Diabo' : 'Afinidade',
     status: 'Estágio ' + sy.stage + ' · ' + sy.stageName,
     origin: sy.universe ? 'Tradição do mundo: ' + sy.universe : 'Fruta comida pelo capitão',
     domain: sy.techniques.filter(t => t.unlocked).map(t => t.name + (t.rank ? ' (' + t.rank + ')' : '')).join(', ') || 'Nenhuma técnica liberada ainda',
@@ -1575,7 +1575,7 @@ function captainSheetSkills() {
       + (sy.gate ? ' ' + sy.gate.text + (sy.gate.held ? ' Treino teimoso também abre essa porta, só que devagar.' : '') : '')
       + (nextLesson(sy) ? ' Próxima técnica: ' + nextLesson(sy).name + ', com maestria ' + nextLesson(sy).opensAt + '.' : ''),
     lessons: sy.techniques.filter(t => t.culture && t.unlocked).map(t => ({ name: t.name, rank: t.rank, effect: t.effect, sign: t.sign, limit: t.limit, counter: t.counter })),
-    picture: sy.id === 'akuma_no_mi' ? { kind: 'item', data: { name: (sheet.fruit && sheet.fruit.name) || sy.label, kind: 'Akuma no Mi' } } : affinityPicture(POWER_SYSTEMS_12.find(x => x.id === sy.id)),
+    picture: sy.id === 'akuma_no_mi' ? { kind: 'item', data: { name: (sheet.fruit && sheet.fruit.name) || sy.label, kind: 'Fruta do Diabo' } } : affinityPicture(POWER_SYSTEMS_12.find(x => x.id === sy.id)),
     now: 'Ativo'
   }));
   if (sheet && sheet.pact) {
@@ -2306,7 +2306,7 @@ function speakPlaceBackground(placeObj) {
 // =========================================================
 // Dados puros consumidos por UVP_POWER_ENGINE (11-expansion-engines-v6.js).
 // Cada universo do mundo único traz UM sistema de poder (a "afinidade" do jogador).
-// A Akuma no Mi é um sistema à parte, combinável com qualquer afinidade.
+// A Fruta do Diabo é um sistema à parte, combinável com qualquer afinidade.
 // Quem afeta quem é decidido pela NATUREZA da energia (POWER_NATURES), nunca por
 // uma trava de "um poder anula o outro". Anulações são específicas e nomeadas
 // (POWER_NULLIFIERS) e nunca desfazem dano físico já aplicado.
@@ -2353,7 +2353,7 @@ const POWER_BODY_RULES = Object.freeze({
 
 /** Anulações específicas. Nenhuma é universal e nenhuma desfaz dano físico já aplicado. */
 const POWER_NULLIFIERS = Object.freeze({
-  kairouseki: Object.freeze({ label: 'Kairouseki / água parada acima do joelho', cancelsSystems: Object.freeze(['akuma_no_mi']), cancelsNatures: Object.freeze([]), note: 'Desliga a Akuma no Mi enquanto houver contato. Chuva e água corrente não bastam. Não afeta outros sistemas.' }),
+  kairouseki: Object.freeze({ label: 'Pedra do Mar / água parada acima do joelho', cancelsSystems: Object.freeze(['akuma_no_mi']), cancelsNatures: Object.freeze([]), note: 'Desliga a Fruta do Diabo enquanto houver contato. Chuva e água corrente não bastam. Não afeta outros sistemas.' }),
   trevas: Object.freeze({ label: 'Fruta das Trevas', cancelsSystems: Object.freeze(['akuma_no_mi']), cancelsNatures: Object.freeze([]), note: 'Puxa outra fruta para dentro e a cala enquanto dura o toque. Não alcança poder que não veio de fruta.' }),
   anti_magia: Object.freeze({ label: 'Anti-Magia', cancelsSystems: Object.freeze([]), cancelsNatures: Object.freeze(['ARCANO']), note: 'Corta técnica de mana ativa. Não corta vontade, chakra, aura nem maldição.' }),
   selo_shinobi: Object.freeze({ label: 'Selo Shinobi', cancelsSystems: Object.freeze(['chakra']), cancelsNatures: Object.freeze(['MALDICAO']), note: 'Sela reserva de chakra e contém maldições. Exige preparo e contato.' }),
@@ -2376,7 +2376,7 @@ const POWER_STAGES = Object.freeze([
 /** Ganho de maestria por uso e por treino, e recuperação de energia. */
 /**
  * Criação rápida de personagem (pedido do Jhon, 20/12): nome, idade, descrição curta e poder.
- * Poder = 1 afinidade (um dos 12 sistemas) OU 1 Akuma no Mi + 1 afinidade.
+ * Poder = 1 afinidade (um dos 12 sistemas) OU 1 Fruta do Diabo + 1 afinidade.
  * A fruta é escolhida entre fruitDrawPerType opções sorteadas de cada tipo (sorteio real, não fixo).
  */
 const CREATION_RULES = Object.freeze({
@@ -2391,7 +2391,7 @@ const CREATION_RULES = Object.freeze({
   // Estas classes pedem subclasse na criação; nas outras ela é opcional.
   subclassRequiredFor: Object.freeze(['combatente']),
   powerModes: Object.freeze({
-    fruta_e_afinidade: Object.freeze({ label: '1 Akuma no Mi + 1 afinidade', fruit: true }),
+    fruta_e_afinidade: Object.freeze({ label: '1 Fruta do Diabo + 1 afinidade', fruit: true }),
     so_afinidade: Object.freeze({ label: 'Só 1 afinidade (sem fruta)', fruit: false })
   })
 });
@@ -3137,11 +3137,11 @@ function npcPathOf(npc) {
   return powerPathById(id);
 }
 
-/** Akuma no Mi: sistema próprio, combinável com qualquer afinidade. Natureza depende do tipo da fruta. */
+/** Fruta do Diabo: sistema próprio, combinável com qualquer afinidade. Natureza depende do tipo da fruta. */
 const AKUMA_POWER_SYSTEM = Object.freeze({
-  id: 'akuma_no_mi', universe: 'One Piece', tradition: 'pirata_grand_sea', label: 'Akuma no Mi', resource: 'Vigor da Fruta',
+  id: 'akuma_no_mi', universe: 'One Piece', tradition: 'pirata_grand_sea', label: 'Fruta do Diabo', resource: 'Vigor da Fruta',
   summary: 'Uma fruta, um poder para a vida inteira, em troca do mar.', mainAxis: 'PD',
-  weakness: 'Kairouseki e água do mar desligam a fruta e tiram a força do corpo.',
+  weakness: 'Pedra do Mar e água do mar desligam a fruta e tiram a força do corpo.',
   natureByType: Object.freeze({ Logia: 'NATUREZA', Paramecia: 'MATERIA', Zoan: 'BIOLOGICO' }),
   bodyByType: Object.freeze({ Logia: 'intangivel' }),
   axesByType: Object.freeze({
@@ -3372,7 +3372,7 @@ function npcAxisLetters(npc, stepLetterFn) {
 
 /**
  * Técnicas que um NPC mostra: as mais altas do estágio dele, ataque primeiro (núcleo do sistema,
- * via, pacto ou Akuma no Mi). Civil com poder miúdo não mostra técnica de luta. Nomes de técnica do jogo, não falas das obras.
+ * via, pacto ou Fruta do Diabo). Civil com poder miúdo não mostra técnica de luta. Nomes de técnica do jogo, não falas das obras.
  * @returns {Array<{id: string, name: string, stage: number, kind: string, systemId: string}>}
  */
 function npcTechniques(npc) {
