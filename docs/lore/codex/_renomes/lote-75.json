@@ -375,6 +375,131 @@
       "nome": "Estalo na Pupila Seca",
       "trocar": [],
       "antigo": "Presságio Voraz"
+    },
+    "RUN-FEI-chegou-a-hora": {
+      "nome": "Badalada do Sol Alto",
+      "trocar": [],
+      "antigo": "Chegou A Hora"
+    },
+    "RUN-FEI-pedra-esculpida": {
+      "nome": "Luvas de Arenito Mole",
+      "trocar": [],
+      "antigo": "Pedra Esculpida"
+    },
+    "RUN-FEI-surja": {
+      "nome": "Sentinela de Pó Amarelo",
+      "trocar": [],
+      "antigo": "Surja!"
+    },
+    "RUN-FEI-preparacao-cautelosa": {
+      "nome": "Caderno do Oásis Seco",
+      "trocar": [],
+      "antigo": "Preparação Cautelosa"
+    },
+    "RUN-FEI-fogo-espiritual": {
+      "nome": "Brasa de Sal Azul",
+      "trocar": [],
+      "antigo": "Fogo Espiritual"
+    },
+    "RUN-FEI-gloria-dos-ascendentes": {
+      "nome": "Clarão da Coroa de Ouro",
+      "trocar": [],
+      "antigo": "Glória dos Ascendentes"
+    },
+    "RUN-FEI-lamina-bumerangue": {
+      "nome": "Arco de Ida e Volta",
+      "trocar": [],
+      "antigo": "Lâmina Bumerangue"
+    },
+    "RUN-FEI-areia-movedica": {
+      "nome": "Caldo de Cascalho Fundo",
+      "trocar": [],
+      "antigo": "Areia Movediça"
+    },
+    "RUN-FEI-tecepedras": {
+      "nome": "Maquetes de Rocha Viva",
+      "trocar": [],
+      "antigo": "Tecepedras"
+    },
+    "RUN-FEI-ira-do-deserto": {
+      "nome": "Vendaval de Duas Lanças",
+      "trocar": [],
+      "antigo": "Ira do Deserto"
+    },
+    "RUN-FEI-areias-despertas": {
+      "nome": "Fera de Barro Batido",
+      "trocar": [],
+      "antigo": "Areias Despertas"
+    },
+    "RUN-FEI-ricochete": {
+      "nome": "Cinco Quiques de Latão",
+      "trocar": [],
+      "antigo": "Ricochete"
+    },
+    "RUN-FEI-possibilidades-imaginadas": {
+      "nome": "Dois Discos na Pedra",
+      "trocar": [],
+      "antigo": "Possibilidades Imaginadas"
+    },
+    "RUN-FEI-ritual-de-chamado": {
+      "nome": "Pedágio da Fenda Dourada",
+      "trocar": [],
+      "antigo": "Ritual de Chamado"
+    },
+    "RUN-FEI-golpe-de-arpeu": {
+      "nome": "Pêndulo de Garateia",
+      "trocar": [],
+      "antigo": "Golpe de Arpéu"
+    },
+    "RUN-FEI-a-penitencia": {
+      "nome": "Tiro de Relíquia Clara",
+      "trocar": [],
+      "antigo": "A Penitência"
+    },
+    "RUN-FEI-refugio-da-ovelha": {
+      "nome": "Círculo de Sal e Cal",
+      "trocar": [],
+      "antigo": "Refúgio da Ovelha"
+    },
+    "RUN-FEI-jornada-espiritual": {
+      "nome": "Mordida de Âncora e Resgate",
+      "trocar": [],
+      "antigo": "Jornada Espiritual"
+    },
+    "RUN-FEI-escuridao-adentro": {
+      "nome": "Máscara de Crepúsculo Molhado",
+      "trocar": [],
+      "antigo": "Escuridão Adentro"
+    },
+    "RUN-FEI-cancao-das-ilhas": {
+      "nome": "Cantiga de Alga Podre",
+      "trocar": [],
+      "antigo": "Canção das Ilhas"
+    },
+    "RUN-FEI-desespero": {
+      "nome": "Ajuste no Próprio Casco",
+      "trocar": [],
+      "antigo": "Desespero"
+    },
+    "RUN-FEI-nevoa-fulminante": {
+      "nome": "Duas Línguas de Maré Verde",
+      "trocar": [],
+      "antigo": "Névoa Fulminante"
+    },
+    "RUN-FEI-minimorfo": {
+      "nome": "Feitiço do Sagui Torto",
+      "trocar": [],
+      "antigo": "Minimorfo"
+    },
+    "RUN-FEI-tentaculos-sorrateiros": {
+      "nome": "Braços de Fresta Roxa",
+      "trocar": [],
+      "antigo": "Tentáculos Sorrateiros"
+    },
+    "RUN-FEI-bomba-saltitante": {
+      "nome": "Lata de Quique Quente",
+      "trocar": [],
+      "antigo": "Bomba Saltitante"
     }
   }
 }
