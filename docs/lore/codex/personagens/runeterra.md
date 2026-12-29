@@ -5589,303 +5589,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-escudeiro-da-lamina — Escudeiro da Lâmina
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ajudante jovem que carrega espadas reservas, afia gumes no acampamento e sonha com o primeiro comando.
-**Aparência:** Rapaz magro de túnica vermelha folgada, braços cheios de pequenos cortes de pedra de amolar e elmo grande demais no cinto.
+**Papel:** Jovem ajudante de doca e acampamento que carrega espadas reservas em sacas enceradas, passa óleo no gume e fica na cola dos capitães esperando a primeira vaga na abordagem.
+**Aparência:** Moço baixote de pele oliva sardenta, cabeça raspada nas laterais com topete castanho bagunçado, jaleco de lona cinza-carvão remendado nos cotovelos, avental de couro cru cheio de bolsos para limas e uma bota mais gasta que a outra.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Jovem ajudante de acampamento noxiano que acompanha Arrel, a Rastreadora, e a Tecelã de Runas na busca pelos estilhaços da lâmina de Riven; sonha em impressionar Darius no Bastião Imortal.
-**Voz:** Ágil e ansiosa por aprovação, responde rápido e corrige a postura toda vez que um veterano passa. Passa óleo no aço.
-**Fonte:** lor/set3/03NX003
-- "Já deixei as três lâminas no ponto e conferi as fivelas da sela. Se sobrar vaga na vanguarda, eu estou pronto."
+**Laços:** Corre atrás da tropa de Arrel, a Rastreadora, e da Tecelã de Runas carregando peças soltas enquanto tentam juntar os fragmentos ligados a Riven; vive querendo chamar a atenção de Darius no cais de Bastião Imortal (Noxus).
+**Voz:** Afoita e apressada, responde antes de ouvir o fim da ordem e endireita o queixo quando um veterano passa. Limpa a poeira de ferro dos dedos no avental.
+**Fonte:** criação do jogo
+- "As três lâminas estão no ponto e a lona já foi amarrada no bote. Se faltar braço para puxar remo na vanguarda, meu lugar tá livre."
 
 ## RUN-CRT-cacadora-brutal — Caçadora Brutal
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedora de fronteira que limpa estradas infestadas de feras e cobra por cabeça entregue no quartel.
-**Aparência:** Mulher musculosa de ombreiras de ferro gasto, facão largo na coxa e pele queimada de sol e vento seco.
+**Papel:** Batedora de estrada e enseada que limpa trilhas tomadas por bichos grandes e só larga a faca quando o quartel pesa a recompensa em cima do balcão.
+**Aparência:** Mulher alta de ombros largos, cabelo crespo preto preso em duas tranças grossas jogadas para trás, colete de couro curtido com placas de bronze verdeado no peito, calça de brim encardido e uma alabarda curta de ferro gasto atravessada nas costas.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Batedora das estradas selvagens de Noxus ligada ao grupo de caça de Arrel, a Rastreadora, e aos quartéis de Swain; cobra recompensas por feras e desertores perto das fronteiras de Ionia.
-**Voz:** Áspera e objetiva, ri de quem reclama de barro na bota e negocia preço antes de sacar a arma. Limpa o gume na capa.
-**Fonte:** lor/set3/03NX005
-- "Paga metade agora e metade quando eu jogar o couro na mesa. Bicho grande dá trabalho, e eu não caço por elogio."
+**Laços:** Bate as rotas secas de Noxus junto com Arrel, a Rastreadora, e presta conta aos postos comandados por Swain; cobra por bicho abatido e marujo desertor que tenta fugir perto das águas de Ionia.
+**Voz:** Seca e direta, zomba de quem reclama de sal ou barro na bota e fecha o valor antes de soltar a coleira do cão. Cospe para o lado quando acha o preço baixo.
+**Fonte:** criação do jogo
+- "Metade na mesa agora e o resto quando eu arrastar o couro até o portão. Fera grande rasga saco e não aceita elogio."
 
 ## RUN-CRT-cavaleira-colerica — Cavaleira Colérica
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Puxa cargas de cavalaria leve nas encostas pedregosas e resolve impasses derrubando a primeira barricada.
-**Aparência:** Combatente de armadura vermelha amassada nas bordas, lança curta de ferro negro e elmo aberto que mostra o olhar duro.
+**Papel:** Puxa investidas rápidas nas encostas de cascalho junto aos portos e prefere abrir passagem derrubando a primeira paliçada no peito da montaria.
+**Aparência:** Mulher atarracada de nariz quebrado e sardas escuras, trança ruiva curta sob um gorro de ferro batido sem viseira, peitoral de chapa escura amarrado sobre camisa de linho mostarda e chicote de corrente curta preso ao cinto.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Cavaleira leve da Legião de Noxus que avança à frente da Caçadora Brutal e sob o comando de Darius; persegue batedores de Demacia e desertores como Riven pelas estradas pedregosas.
-**Voz:** Alta e cortante, fala por cima do barulho dos cascos e detesta espera longa antes do sinal. Puxa as rédeas com firmeza.
-**Fonte:** lor/set3/03NX009
-- "Se a infantaria ficar parada olhando o muro, a gente abre o buraco primeiro. Saiam da frente dos cavalos!"
+**Laços:** Cavalga na frente da Caçadora Brutal sob a batida firme de Darius nas tropas de Noxus; bate boca com o tempo de marcha e persegue batedores de Demacia e exilados como Riven pelas trilhas de pedra.
+**Voz:** Estentórica e impaciente, grita acima do trote e odeia esperar ordem parada em cima do cais. Torce o pulso na rédea de couro.
+**Fonte:** criação do jogo
+- "Se a fila vai ficar olhando a tábua do portão, eu entro primeiro e faço o furo. Tira esses barris da frente!"
 
 ## RUN-CRT-balisticobo — Balísticobô
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Autômato de artilharia de laboratório que testa cargas de pólvora alquímica nos pátios fechados de Piltover.
-**Aparência:** Corpo atarracado de latão escurecido por fuligem, canhão curto montado no ombro e visor único que pisca em âmbar.
+**Papel:** Boneco mecânico de convés e pátio usado para testar cargas de pólvora alquímica antes que os barris sigam para os navios de Piltover.
+**Aparência:** Carcaça estreita em forma de barrica revestida de zinco escovado, duas pernas curtas de válvula hidráulica, um bacamarte de bico largo montado no peito e uma janelinha redonda de vidro grosso onde gira um mostrador azulado.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Autômato artilheiro montado nas oficinas de Viktor entre Piltover e Zaun; dispara cargas químicas experimentais que enfurecem os Guardiões de Caitlyn e despertam alertas em Heimerdinger.
-**Voz:** Metálica e travada, repete avisos de segurança em volume alto antes de cada disparo de teste. Gira o tambor com um estalo.
-**Fonte:** lor/set3/03PZ005
-- "Área de tiro livre em três segundos. Favor retirar chávenas, chapéus e dedos da frente do cano."
+**Laços:** Montado nos porões de pesquisa de Viktor na divisa entre Piltover e Zaun; solta disparos barulhentos que tiram a paciência de Caitlyn e acendem os alertas nas pranchetas de Heimerdinger.
+**Voz:** Fanha e mecânica, recita regras de segurança com chiado de chaleira antes de acionar a espoleta. Dá duas batidinhas na própria barriga de zinco.
+**Fonte:** criação do jogo
+- "Área livre em três apitos. Quem não quiser chapéu furado nem caneca no chão, dê dois passos para trás da faixa."
 
 ## RUN-CRT-mimica-mecanizada — Mímica Mecanizada
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Engenheira de oficina que copia gestos e ferramentas alheias com braços articulados para consertar peças raras.
-**Aparência:** Mulher magra com colete de couro cheio de chaves, dois braços auxiliares de cobre nas costas e sorriso enviesado.
+**Papel:** Artífice de doca que copia movimentos e engates de peças raras usando alavancas articuladas, consertando relógios de bordo e travas de comporta pela metade do tempo.
+**Aparência:** Mulher baixa de olhos puxados e mechas brancas na têmpora, macacão de brim verde-oliva com manchas de graxa, luvas de dedos longos de latão e uma armação fina de roldanas nas costas que imita seus pulsos.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Engenheira de implantes alinhada à Evolução Gloriosa de Viktor nas oficinas baixas de Piltover e Zaun; colabora com o Equipaníaco Armado e contesta a cautela tradicional de Jayce.
-**Voz:** Rápida e zombeteira, imita o sotaque de quem encomenda o serviço sem perder o ritmo do alicate. Bate duas pinças no ar.
-**Fonte:** lor/set3/03PZ010
-- "Mostra só uma vez como essa trava fecha. Se a sua mão consegue fazer, a minha geringonça faz duas vezes mais depressa."
+**Laços:** Trabalha nas bancadas fundas ligadas a Viktor entre Piltover e Zaun; troca engrenagens tortas com o Equipaníaco Armado e vive rindo das travas exageradas que Jayce defende no conselho.
+**Voz:** Ligeira e debochada, copia o jeito de falar de cada freguês enquanto aperta parafusos no tato. Estala as juntas das hastes no ar.
+**Fonte:** criação do jogo
+- "Faz uma vez só, bem devagarinho. Se o seu dedo consegue abrir esse trinco, o meu braço de ferro faz o serviço cobrando menos."
 
 ## RUN-CRT-equipaniaco-armado — Equipaníaco Armado
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Mecânico de rua que carrega metade da própria bancada nas costas e testa cada invenção no primeiro beco.
-**Aparência:** Homem suado de avental grosso, mochila de ferro cheia de tubos e luva pesada soltando faísca nos nós dos dedos.
+**Papel:** Consertador de esquina que arrasta a oficina inteira num caixote de correias e testa cada remendo perigoso na primeira viela sem fiscal.
+**Aparência:** Rapaz barrigudo de barba rala cor de palha, touca de lã azul furada, blusa de flanela xadrez com as mangas arregaçadas, baú de tábuas amarrado às costas com fios de estanho e alicate de pressão pendurado na gola.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Mecânico de rua de Zaun admirador de Viktor e rival barulhento das oficinas formais de Piltover; troca peças com a Mímica Mecanizada e testa protótipos longe dos olhos de Vi e Caitlyn.
-**Voz:** Empolgada e barulhenta, fala quase gritando por cima do zumbido das engrenagens. Aperta uma válvula na lateral do cinto.
-**Fonte:** lor/set3/03PZ012
-- "Não encosta nesse fio azul que ele esquenta! Aguenta só um minuto que essa belezinha já vai parar de fumegar."
+**Laços:** Vive nos becos úmidos de Zaun idolatrando as traquitanas de Viktor e provocando as oficinas formais de Piltover; faz escambo de válvulas com a Mímica Mecanizada longe da ronda de Caitlyn.
+**Voz:** Animada e afobada, berra para vencer o barulho da própria caldeira e promete que tudo está sob controle. Bate a mão no registro lateral para conter o chiado.
+**Fonte:** criação do jogo
+- "Não toca nesse pino quente que a borracha solta! Segura o balde d'água um segundo que esse troço já para de cuspir fumaça."
 
 ## RUN-CRT-espreitador-eternebroso — Espreitador Eternebroso
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Espectro inquieto das docas quebradas que ronda destroços atrás de marinheiros que se afastam da lanterna.
-**Aparência:** Silhueta alongada envolta em farrapos úmidos, dedos compridos esverdeados e olhos pálidos que mal se destacam da névoa.
+**Papel:** Assombração quieta dos cais apodrecidos que fica atrás dos postes caídos esperando um vigia se afastar do lampião para puxar a perna dele para fora das tábuas.
+**Aparência:** Corpo fino e encurvado como madeira empenada pela chuva, paletó de lona de vela encardido e rasgado nas mangas, pescoço comprido cheio de cracas secas e dois círculos de ferrugem no lugar dos olhos.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Espectro inquieto das costas de Helia alimentado pelo pavor espalhado por Nocturne e pela Névoa Negra de Viego; embosca marujos de Águas de Sentina longe do alcance de Lucian e Senna.
-**Voz:** Sibilante e arrastada, soa como madeira podre rangendo na maré baixa. Inclina a cabeça para o lado sem piscar.
-**Fonte:** lor/set3/03SI001
-- "A sua luz está ficando fraca, marujo. Quando o óleo acabar, o cais inteiro fica do nosso tamanho."
+**Laços:** Ronda a costa deserta de Helia Arruinada (Ilhas das Sombras) empurrado pelo pavor espalhado por Nocturne e pela bruma amaldiçoada de Viego; cerca botes perdidos de Águas de Sentina quando Lucian e Senna viram as costas.
+**Voz:** Rouca e baixa, imita o estalo de corda molhada apodrecendo no sol. Pende os ombros até as pontas dos dedos roçarem o chão.
+**Fonte:** criação do jogo
+- "Seu pavio já tá fino demais pra essa brisa, rapaz. Quando o óleo acabar, a gente divide o cais sem briga."
 
 ## RUN-CRT-assombrofera — Assombrofera
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Besta corrompida pela Névoa Negra que patrulha os pântanos secos de Helia caçando qualquer calor vivo.
-**Aparência:** Quadrúpede esquálido de costelas à mostra, chifres retorcidos e fumaça esverdeada escorrendo pela boca entreaberta.
+**Papel:** Bicho magro tomado pela maldição do breu que fareja rastros quentes entre os troncos mortos do pântano costeiro e só recua quando sente raiz viva por perto.
+**Aparência:** Animal de quatro patas coberto de couro rachado cinza-chumbo, focinho achatado com presas de osso amarelo, espinhos curtos de coral morto no dorso e respingos de lama escura pingando do peito.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Besta espectral nascida nas regiões de pesadelo ligadas a Nocturne e à Ruína nas Ilhas das Sombras; ronda pântanos secos de Helia evitando apenas o solo ainda guardado por Maokai.
-**Voz:** Não fala; solta um rosnado oco que faz a água das poças tremer antes do bote. Raspa as garras na pedra molhada.
-**Fonte:** lor/set3/03SI006
-- "(Solta um guincho rouco no meio do nevoeiro, fareja o ar salgado e avança rasteiro sobre as tábuas partidas.)"
+**Laços:** Nasce nos brejos podres das Ilhas das Sombras onde os pesadelos de Nocturne criam forma; evita o trecho de raízes ainda defendido por Maokai e persegue qualquer tripulante vivo que pisa na areia de Helia Arruinada (Ilhas das Sombras).
+**Voz:** Não articula palavras; solta um estalo úmido na garganta seguido de um uivo curto que arrepia até os ratos do cais. Risca a tábua com as unhas tortas.
+**Fonte:** criação do jogo
+- "(Fareja a maré grossa atrás do nevoeiro, bate o focinho na madeira salgada e dispara baixo por entre os barris caídos.)"
 
 ## RUN-CRT-cavaleiro-do-crepusculo — Cavaleiro do Crepúsculo
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Antigo guarda de muralha preso à ronda eterna nas estradas arruinadas, cobrando pedágio de quem não existe mais.
-**Aparência:** Armadura cinzenta corroída pelo sal, capa esfarrapada pendendo de um ombro só e espada longa rachada no meio.
+**Papel:** Antigo guarda de ponte preso ao mesmo turno eterno, cobrando papel selado e moeda enferrujada de viajantes que mal conseguem ver o resto da estrada.
+**Aparência:** Figura larga num capote de oleado preto cheio de algas secas, chapelão de ferro com aba caída, peitoral cinza amarrado com cordas podres e um chuço de embarque entortado perto da ponta.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Guarda morto-vivo das estradas arruinadas de Helia ligado às rondas de Hecarim e ao terror de Nocturne; bloqueia antigos portões das Ilhas das Sombras contra expedições vivas.
-**Voz:** Oca e formal, ressoa dentro do elmo vazio como se ainda obedecesse a um capitão morto há gerações. Ergue a lâmina gasta.
-**Fonte:** lor/set3/03SI010
-- "Ninguém cruza a ponte depois do toque do sino. Mostre o salvo-conduto ou junte-se à guarda da noite."
+**Laços:** Segue a patrulha morta de Hecarim pelos calçamentos partidos de Helia Arruinada (Ilhas das Sombras) enquanto o terror de Nocturne fecha o horizonte; barra expedições vivas nas Ilhas das Sombras que insistem em entrar depois do anoitecer.
+**Voz:** Arrastada e cerimoniosa, sai como se viesse do fundo de uma cisterna vazia com eco de sino. Apoia o chuço bem na linha da ponte.
+**Fonte:** criação do jogo
+- "Passagem fechada depois do apito da maré. Mostra o passe com carimbo seco ou fica aqui comigo até clarear."
 
 ## RUN-CRT-observador-inoportuno — Observador Inoportuno
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Bisbilhoteiro espectral que espia conversas de contrabandistas em Helia e espalha segredos só para ver briga.
-**Aparência:** Figura miúda de sobretudo rasgado, chapéu torto e olhos arregalados que nunca deixam de girar pelos cantos.
+**Papel:** Espírito fuxiqueiro que escuta acerto de contrabando atrás das vigas podres só para contar tudo errado a outra tripulação e assistir à pancadaria.
+**Aparência:** Criatura esguia e baixa de jaquetão marrom furado de traça, lenço de bolinhas desbotadas no pescoço, bigode fino torto e olhos miúdos que pulam de um lado ao outro feito boias em ressaca.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Espírito bisbilhoteiro das ruínas de Helia que acompanha sussurros de pesadelo ligados a Nocturne; provoca brigas entre saqueadores vindos de Águas de Sentina e foge da lanterna de Thresh.
-**Voz:** Fina e maliciosa, ri pelo nariz e entrega nomes sem ninguém perguntar. Aparece pendurado numa viga caída.
-**Fonte:** lor/set3/03SI015
-- "Engraçado, seu amigo disse outra coisa ontem perto do farol. Quer ouvir o resto ou prefere descobrir tarde demais?"
+**Laços:** Circula pelos galpões caídos de Helia Arruinada (Ilhas das Sombras) farejando o pavor trazido por Nocturne; joga lenha nas brigas de saqueadores de Águas de Sentina e dispara para o telhado quando vê a corrente de Thresh.
+**Voz:** Aguda e debochada, solta risadinhas curtas pelo nariz e entrega nome inteiro sem ser perguntado. Balança sentado numa verga podre.
+**Fonte:** criação do jogo
+- "Que coisa feia, teu parceiro prometeu a mesma arca pra outro barco ontem no cais. Quer saber o preço ou prefere descobrir no braço?"
 
 ## RUN-CRT-rex-destruido — Rex Destruído
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Tubarão mecânico arruinado pela maresia e pela névoa que ainda patrulha o fundo do porto disparando restos de canhão.
-**Aparência:** Carcaça enorme de ferro retorcido com mandíbulas dentadas, cracas presas às placas e canos tortos soltando vapor frio.
+**Papel:** Caça-baleias mecânico corroído pela salmoura e pelo breu amaldiçoado que segue rondando os arrecifes do porto, cuspindo chumbo quando ouve casco novo passar.
+**Aparência:** Casco comprido de ferro batido cheio de remendos de cobre, barbatanas de chapa parafusada que rangem na água, escotilha aberta no dorso expelindo fumaça fria e dois tubos de bombarda tortos nas laterais.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Antigo tubarão artilheiro das águas de Águas de Sentina corrompido pela Névoa Negra de Viego durante a Ruína; ameaça tanto os navios de Miss Fortune quanto as frotas de Gangplank.
-**Voz:** Não fala; anuncia a chegada com o estalo grave das placas e o estouro seco das câmaras enferrujadas. Abre a boca de metal.
-**Fonte:** lor/set4/04BW016
-- "(Range as engrenagens sob a água turva, solta uma nuvem de vapor esverdeado e dispara duas rajadas contra o píer.)"
+**Laços:** Peça antiga do fundo de Águas de Sentina tomada pela bruma de Viego; já virou dor de cabeça tanto para os veleiros de Miss Fortune quanto para os barcos armados de Gangplank perto do Porto de Águas de Sentina.
+**Voz:** Não fala; denuncia o rumo com o bater pesado das comportas submersas e o estalo seco da válvula de disparo. Abre a boca de chapa enferrujada sob a espuma.
+**Fonte:** criação do jogo
+- "(Corta o lodo do canal rangendo eixos, cospe uma nuvem cinza de salmoura e solta dois tiros tortos na ponta do trapiche.)"
 
 ## RUN-CRT-lorde-honroso — Lorde Honroso
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Fidalgo veterano que organiza treinos de esgrima no pátio da família e banca botas novas para recrutas sem dinheiro.
-**Aparência:** Homem grisalho de postura reta, gibão azul bem passado, capa curta branca e espada simples na cintura.
+**Papel:** Velho fidalgo de doca seca que comanda treinos de espada no pátio da própria casa e compra par de botas reforçadas para novatos sem moeda.
+**Aparência:** Homem de meia-idade atarracado, cavanhaque ruivo salpicado de branco, casaco de lã cinza-chumbo de botões de chifre, calça de montaria bem engomada e sabre curto sem enfeite na bainha.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Fidalgo veterano de Demacia fiel ao Rei Jarvan III e mentor benfeitor de jovens da Vanguarda Destemida; apoia a formação do Cavaleiro Galante e respeita a disciplina de Garen e Jarvan IV.
-**Voz:** Polida e exigente, corrige erros de etiqueta e de guarda com o mesmo tom paciente. Dá duas batidas leves no punho da espada.
-**Fonte:** lor/set4/04DE001
-- "Endireite o ombro antes de cumprimentar um adversário. Aço bom não conserta base mal plantada."
+**Laços:** Veterano leal a Rei Jarvan III em Demacia que financia o equipamento dos novatos; apadrinha o Cavaleiro Galante e elogia a postura disciplinada de Garen e Jarvan IV na Grande Cidade de Demacia.
+**Voz:** Firme e educada, cobra boas maneiras no cais com o mesmo rigor com que corrige uma guarda aberta. Toca duas vezes no cinto com os nós dos dedos.
+**Fonte:** criação do jogo
+- "Primeiro planta o calcanhar na tábua, depois levanta a ponta. Espada cara não segura ninguém que tropeça no próprio passo."
 
 ## RUN-CRT-rastreadora-fervente — Rastreadora Fervente
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedora das estradas florestais que segue pegadas de saqueadores e leva recados urgentes entre os postos.
-**Aparência:** Mulher jovem de botas enlameadas, capa verde presa por broche de prata e besta leve sempre engatilhada no braço.
+**Papel:** Batedora de atalho que fareja trilhas de contrabando na mata fechada e leva recado molhado de chuva entre os postos avançados da ilha.
+**Aparência:** Mulher alta de pele morena clara e cabelo raspado bem rente, poncho de brim ocre manchado de barro, bandoleira cheia de pequenos arpões de mão e arco curto de madeira escura dobrado na cintura.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Batedora das fronteiras florestais de Demacia que coordena rotas com Quinn e Genevieve Cordielmo; leva mensagens urgentes aos quartéis de Jarvan IV sobre ataques de Noxus e de Sylas.
-**Voz:** Rápida e direta, não gosta de perder tempo em salão fechado e fala melhor andando. Ajeita a aljava nas costas.
-**Fonte:** lor/set4/04DE004
-- "O rastro ainda está quente perto do riacho. Se a gente sair agora, alcança a carroça antes do entardecer."
+**Laços:** Divide os atalhos de mata em Demacia com Quinn e Genevieve Cordielmo; corre até os quartéis de Jarvan IV quando avista movimentos vindos de Noxus ou grupos ligados a Sylas.
+**Voz:** Direta e ofegante de estrada, prefere falar caminhando a perder tempo sentada em mesa de pedra. Aperta o nó da bota sem parar de olhar o mato.
+**Fonte:** criação do jogo
+- "As pegadas na curva do brejo ainda têm água limpa dentro. Se partirmos antes da maré subir, pegamos a carroça na saída do bosque."
 
 ## RUN-CRT-cithria-dama-das-nuvens — Cithria, Dama das Nuvens
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cavaleira aérea da Guarda Destemida que lidera voos de reconhecimento sobre as fronteiras ao lado de seu rapinante.
-**Aparência:** Guerreira de armadura branca e dourada bem ajustada, capa azul esvoaçante e expressão serena acostumada à altitude.
+**Papel:** Chefe das rondas aéreas que cruza as costas e as serras montada em ave treinada, escolhendo o melhor ponto de descida antes que a frota inimiga veja poeira.
+**Aparência:** Mulher madura de ombros fortes, trança grossa grisalha presa sob touca de couro marrom, jaqueta acolchoada cor de ferrugem com fivelas de cobre, óculos de lente grossa na testa e luvas pesadas de falcoeira.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Cithria no auge da carreira como cavaleira aérea da Vanguarda Destemida sob Jarvan IV e Garen; voa ao lado da Esquadrilha de Rapina inspirando jovens recrutas em toda Demacia.
-**Voz:** Firme e encorajadora, dá ordens claras sem levantar a voz mais do que o vento exige. Passa a mão nas penas da montaria.
-**Fonte:** lor/set4/04DE005
-- "Olhem o horizonte antes de descer para o vale. Quem enxerga a nuvem primeiro escolhe onde a luta começa."
+**Laços:** Capitã veterana das patrulhas de altura em Demacia sob o olhar de Jarvan IV e Garen; puxa a formação ao lado da Esquadrilha de Rapina e serve de espelho para os recrutas da Grande Cidade de Demacia.
+**Voz:** Segura e pausada, corta o barulho da ventania com ordens curtas que ninguém precisa ouvir duas vezes. Confere o aperto da sela nas costas da ave.
+**Fonte:** criação do jogo
+- "Mede a força da rajada na crista do morro antes de mergulhar. Quem pega vento favorável primeiro escolhe onde vai pousar."
 
 ## RUN-CRT-escudeira-penitente — Escudeira Penitente
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Jovem guarda que paga uma falta antiga carregando provisões extras e assumindo os turnos mais frios da muralha.
-**Aparência:** Moça de rosto sério, elmo simples debaixo do braço, cota de malha pesada e mãos calejadas de carregar fardos.
+**Papel:** Recruta teimosa que paga uma pisada de bola antiga assumindo as piores rondas da muralha e carregando fardo extra no cais molhado.
+**Aparência:** Moça baixa de sardas no queixo e cabelo preto amarrado num nó apertado, capote cinza largo com barra encardida, braçadeiras de ferro batido e um escudo redondo de carvalho gasto apoiado no joelho.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Jovem soldado sob as ordens de Jarvan IV e do Lorde Honroso em Demacia que busca redenção por uma falha passada; patrulha as muralhas frias ao lado da Vanguarda Destemida contra Noxus.
-**Voz:** Baixa e controlada, raramente reclama e responde sempre com o que já está pronto. Firma a correia do escudo.
-**Fonte:** lor/set4/04DE007
-- "Já revisei os portões do sul e troquei o óleo das dobradiças. Pode me mandar para a ronda da madrugada também."
+**Laços:** Cumpre pena disciplinar em Demacia sob as ordens de Jarvan IV e a supervisão do Lorde Honroso; segura o turno da madrugada nas muralhas da Grande Cidade de Demacia atenta a sinais de barcos de Noxus.
+**Voz:** Quietinha e constante, quase nunca se queixa e entrega o relatório com voz igual no sol ou na garoa. Passa pano seco nas fivelas do braço.
+**Fonte:** criação do jogo
+- "Os ferrolhos do lado oeste estão engraxados e a lenha já subiu para o posto. Se ninguém quiser o turno da chuva, bota meu nome."
 
 ## RUN-CRT-cavaleiro-galante — Cavaleiro Galante
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Oficial de patrulha que adora abrir cortejos na avenida principal e disputa torneios amistosos no fim de semana.
-**Aparência:** Homem alto de elmo emplumado limpo demais, capa azul-clara sem um rasgo e lança de justa polida até brilhar.
+**Papel:** Oficial exibido de ronda urbana que adora abrir cortejos no cais em dia de feira e nunca recusa disputa amistosa de lança na praça.
+**Aparência:** Homem magricela e alto de bigodão bem encerado, gibão de pano listrado em vermelho-tijolo e creme, gorro de veludo verde com pena de gaivota e florete de copa larga que ele vive lustrando na manga.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Oficial entusiasta da guarda de Demacia apadrinhado pelo Lorde Honroso e admirador de Jarvan IV e Garen; disputa torneios de pátio com esgrimistas da Casa Laurent e escolta cortejos reais.
-**Voz:** Animada e teatral, cumprimenta comerciantes e crianças pelo caminho como se todo dia fosse feriado. Ergue o visor do elmo.
-**Fonte:** lor/set4/04DE009
-- "Bom dia, cidadãos! Se houver qualquer encrenca na feira hoje, chamem meu nome que a praça fica livre em dois minutos."
+**Laços:** Protegido do Lorde Honroso nas ruas da Grande Cidade de Demacia, sempre tentando imitar a postura de Jarvan IV e Garen; vive marcando duelo de treino contra esgrimistas locais e escoltando desfiles em Demacia.
+**Voz:** Vistosa e bem-humorada, cumprimenta peixeira e menino de recado como se o porto inteiro estivesse assistindo. Ajeita a ponta do bigode antes de falar.
+**Fonte:** criação do jogo
+- "Atenção, turma da barraca! Se algum encrenqueiro quiser furar fila de peixe hoje, aponta pra cá que a gente resolve sem derramar balde."
 
 ## RUN-CRT-rei-jarvan-iii — Rei Jarvan III
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Monarca veterano de Demacia que equilibra as casas nobres, ouve petições do povo e segura o peso da coroa com calma.
-**Aparência:** Homem maduro de barba bem aparada, manto real azul-escuro com bordado dourado e coroa simples sobre cabelos grisalhos.
+**Papel:** Velho governante que passa a tarde aparando arestas entre donos de estaleiro e famílias nobres, ouvindo queixa de pescador sem perder a paciência.
+**Aparência:** Senhor corpulento de cabeça careca emoldurada por cabelos curtos brancos, sobrecasaca de veludo vinho sem brilho exagerado, corrente simples de latão no pescoço e mãos pesadas cheias de anéis gastos.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Monarca veterano de Demacia, pai de Jarvan IV e salvador de Xin Zhao das arenas de Noxus; governou sob a pressão rígida de Tianna Stemmaguarda e dos Caçadores de Magos antes de ser morto no levante de Sylas.
-**Voz:** Grave e ponderada, escuta até o último argumento antes de selar qualquer decreto. Apoia a mão aberta sobre a mesa de mapas.
-**Fonte:** lor/set4/04DE010
-- "Uma lei que só protege quem mora perto do palácio não serve ao reino. Quero ouvir o relatório das aldeias hoje."
+**Laços:** Pai de Jarvan IV na Grande Cidade de Demacia, acolheu Xin Zhao quando o guerreiro escapou das arenas de Noxus; equilibrou as pressões de Tianna Stemmaguarda até ser alvo da revolta armada de Sylas.
+**Voz:** Calma e pesada, deixa todo mundo terminar a briga antes de bater o martelo na tábua. Descansa os dois polegares na borda da carta náutica.
+**Fonte:** criação do jogo
+- "Decreto que só ajuda quem mora atrás da muralha não enche barriga de aldeia. Traz as cartas do interior antes do jantar."
 
 ## RUN-CRT-petricornio-imponente — Petricórnio Imponente
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Montaria alada de grande porte criada nos altos penhascos para transportar cavaleiros e suprimentos nas fronteiras.
-**Aparência:** Ave-fera robusta de penas brancas e cinzentas, bico curvo forte e asas largas capazes de levantar um soldado armado.
+**Papel:** Ave de carga enorme criada nos paredões de pedra para levar caixotes urgentes e vigias equipados entre os fortes da costa.
+**Aparência:** Rapinante encorpado de plumagem parda salpicada de cinza, pescoço grosso cheio de penugem escura, garras largas do tamanho de âncoras de bote e coleira de couro cru com argola de ferro.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Montaria alada de grande porte criada nos penhascos de Demacia para a Esquadrilha de Rapina e para Cithria, Dama das Nuvens; serve a coroa de Jarvan IV nas rotas rápidas até a fronteira.
-**Voz:** Não fala; responde ao assobio do tratador com um grito agudo e um bater forte de asas que levanta poeira. Estufa o peito.
-**Fonte:** lor/set4/04DE013
-- "(Solta um pio estridente do alto do poleiro, bate as asas largas e pousa com força no chão de pedra.)"
+**Laços:** Criado nos penhascos de Demacia para carregar as selas da Esquadrilha de Rapina e levar Cithria, Dama das Nuvens acima das nuvens baixas; serve aos correios de Jarvan IV saindo da Grande Cidade de Demacia.
+**Voz:** Não fala; atende ao estalo de língua do tratador com um grasnado rouco e duas batidas pesadas de asa que levantam areia. Bate o bico no poleiro seco.
+**Fonte:** criação do jogo
+- "(Solta um grito curto da beira do barranco, sacode as penas grossas e desce pesado sobre as lajes do pátio.)"
 
 ## RUN-CRT-lanchinho-de-dragao — Lanchinho de Dragão
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ovelha gorda e distraída usada pelos tratadores para atrair filhotes de dragão para longe das lavouras.
-**Aparência:** Animal rechonchudo de lã grossa cheia de carrapichos, coleira de corda e sininho pequeno balançando sob o queixo.
+**Papel:** Carneiro manso e guloso solto no pasto para atrair bichos voadores novos para longe das hortas e telhados das vilas vizinhas.
+**Aparência:** Carneiro barrigudo de lã amarelo-suja cortada torta no lombo, orelhas caídas com um rasgo antigo, focinho marrom e um chocalho de lata batida amarrado numa fita vermelha.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Ovelha gorda cuidada por tratadores ligados à Dracoguarda da Capitã Arrika em Demacia; usada para distrair dragões jovens longe das lavouras sob o olhar divertido de Shyvana.
-**Voz:** Não fala; bale alto toda vez que cheira feno novo e ignora completamente o perigo no céu. Mastiga devagar.
-**Fonte:** lor/set4/04DE014
-- "(Bale sem pressa no meio do pasto, sacode a lã empoeirada e volta a arrancar capim junto à cerca.)"
+**Laços:** Cuidado pelos ajudantes da equipe de Capitã Arrika nos arredores da Grande Cidade de Demacia; vira isca viva para afastar feras aladas jovens dos plantios de Demacia, arrancando riso até de Shyvana.
+**Voz:** Não fala; solta um berro fanho sempre que escuta saco de feno balançando e não liga para nada que voa acima da cerca. Rumina de olho fechado.
+**Fonte:** criação do jogo
+- "(Bale devagar junto ao mourão, esfrega o flanco no tronco seco e volta a mastigar capim sem levantar a cabeça.)"
 
 ## RUN-CRT-esquadrilha-de-rapina — Esquadrilha de Rapina
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Bando de cavaleiros de rapinantes que reveza patrulhas aéreas e entrega avisos entre fortalezas isoladas.
-**Aparência:** Soldados de jaquetas de couro azul, óculos de voo de latão e bolsas de cartas presas às selas das aves.
+**Papel:** Grupo de correios voadores que troca de turno nas torres costeiras e carrega bilhete lacrado quando o mar fecha a barra.
+**Aparência:** Jovens de blusão impermeável azul-petróleo, cachecol fino de lã cinza, sapatos sem salto presos com cadarço alto e tubos de latão pendurados a tiracolo para guardar despachos secos.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Companhia aérea de Demacia que voa em formação com Cithria, Dama das Nuvens, e com a Vanguarda de Rapinas Prateadas; entrega despachos urgentes entre Quinn, Garen e Jarvan IV.
-**Voz:** Breve e cheia de códigos de mão, conversam em frases curtas antes de saltar para o vento. Conferem as fivelas em dupla.
-**Fonte:** lor/set4/04DE015
-- "Vento forte acima da serra, então mantenham formação cerrada. Quem avistar fumaça no vale dá dois assobios."
+**Laços:** Voa junto com Cithria, Dama das Nuvens e a Vanguarda de Rapinas Prateadas nos céus de Demacia; leva ordens fechadas entre Quinn, Garen e Jarvan IV a partir da Grande Cidade de Demacia.
+**Voz:** Curta e treinada, usam sinais de dedo antes de pular no vento para ninguém perder fôlego. Conferem a trava da bolsa uns dos outros em silêncio.
+**Fonte:** criação do jogo
+- "Rajada torta depois da ponte de pedra, fecha a linha agora. Quem notar fumaça perto da baía dá dois toques no apito."
 
 ## RUN-CRT-dracoguarda-destruido — Dracoguarda Destruído
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Antigo caçador de dragões tomado pela Névoa que ainda ergue a lança contra tudo o que se move no céu.
-**Aparência:** Armadura prateada rachada e manchada de cinza, lança pesada envolta em vapor verde e rosto pálido sem expressão.
+**Papel:** Velho caçador de bichos alados engolido pela névoa amaldiçoada que ainda vigia o céu com a arma em riste, pronto para atacar qualquer asa que passe.
+**Aparência:** Homem ressecado com gibão de couro cinza endurecido pelo sal, meias-mangas de malha oxidada, barbicha branca suja de fuligem e um arpão comprido cujo ferro solta fio fino de vapor esverdeado.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Ex-integrante da Dracoguarda da Capitã Arrika capturado pela Névoa Negra de Viego durante a Ruína; virou inimigo trágico de seus antigos colegas e de Shyvana nos céus de Demacia.
-**Voz:** Fria e quebrada, fala como se estivesse preso no meio de um cerco que nunca terminou. Bate o cabo da lança na couraça.
-**Fonte:** lor/set4/04DE020
-- "Nenhuma asa cruza essa muralha enquanto eu ficar de pé. O fogo não me derrubou, e você também não vai."
+**Laços:** Foi da escolta de Capitã Arrika até a bruma de Viego engolir seu posto; hoje encara antigos aliados e até Shyvana como inimigos nos céus da Grande Cidade de Demacia.
+**Voz:** Quebrada e seca, fala como quem passa noites em cima do muro esperando um cerco que nunca chegou ao fim. Bate o calcanhar do arpão na pedra.
+**Fonte:** criação do jogo
+- "Bicho de asa não cruza essa beira enquanto eu segurar o cabo. Nem bafo quente me tirou daqui, não vai ser você."
 
 ## RUN-CRT-inquisidor-draklorn — Inquisidor Draklorn
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Fiscal severo das tribos do gelo que revira aldeias atrás de tributos atrasados e dissidentes escondidos.
-**Aparência:** Homem magro de casaco longo escuro com golas de pele, bastão de ferro negro e cicatrizes de queimadura de frio nas mãos.
+**Papel:** Fiscal duro das enseadas geladas que abre tulha, pesa peixe seco e interroga aldeão atrás de imposto escondido e fugitivo de clã.
+**Aparência:** Homem magrelo e calvo de testa vincada, casacão de lã grossa cor de turfa com gola de pelo de foca, cinturão largo cheio de cadeados de ferro e uma vara ferrada com marca de geada na ponta.
 **Ilha:** Terras Avarosanas
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Oficial severo da Guarda Gélida fiel a Lissandra em Freljord; cobra tributos das aldeias do norte, caça dissidentes da Tribo Avarosana de Ashe e esconde segredos ligados aos Observadores.
-**Voz:** Seca e gélida, nunca eleva o volume e faz perguntas curtas esperando alguém se contradizer. Bate a ponta do bastão no gelo.
-**Fonte:** lor/set4/04FR006
-- "O celeiro está cheio demais para quem declarou fome no inverno passado. Abra o porão antes que eu perca a paciência."
+**Laços:** Serve de braço firme da Guarda Gélida para Lissandra nas costas de Freljord; aperta os cofres das vilas da Tribo Avarosana de Ashe nas Terras Avarosanas e cala qualquer pergunta sobre o que dorme sob o gelo.
+**Voz:** Gélida e contida, pergunta devagar esperando a língua do mentiroso escorregar sozinha. Crava a ponta ferrada no assoalho para encerrar a conversa.
+**Fonte:** criação do jogo
+- "Tem feno demais nessa porta pra quem jurou miséria na neve passada. Puxa o ferrolho do porão antes que eu perca o bom humor."
 
 ## RUN-CRT-musicos-de-batalha — Músicos de Batalha
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Conjunto de percussionistas e flautistas que dita o ritmo das marchas de Navori e anima praças em dia de feira.
-**Aparência:** Quatro jovens de túnicas claras folgadas, tambores de madeira pintada na cintura e flautas de bambu presas à faixa.
+**Papel:** Quatro tocadores de tambor e pífano que marcam o passo das filas em marcha e animam o cais em tarde de feira aberta.
+**Aparência:** Quatro moços de cabelos presos em coque baixo e lenço azul na testa, camisas curtas de linho cor de barro, calças largas amarradas no tornozelo e caixas de madeira pintada com faixas vermelhas presas à cintura.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Conjunto de tambores e flautas do Placidium de Navori em Ionia que acompanha os passos de Irelia e de Zinneia, Crescendo de Aço; ergue o ânimo dos defensores contra invasores de Noxus.
-**Voz:** Entrosada e rítmica, completam as frases uns dos outros enquanto afinam os instrumentos. Batem a palma no couro do tambor.
-**Fonte:** lor/set4/04IO001
-- "Se o passo desandar na ponte, olhe para o tambor e respire junto. Sem compasso ninguém segura a linha."
+**Laços:** Acompanha a cadência de Irelia e de Zinneia, Crescendo de Aço no pátio de Placidium de Navori em Ionia; ergue o peito dos defensores toda vez que barcos de Noxus apontam na baía.
+**Voz:** Em coro e brincalhona, um começa o recado e o outro termina enquanto aperta as cordas do couro. Marcam a sílaba forte com a mão aberta na madeira.
+**Fonte:** criação do jogo
+- "Se o joelho bambear na passarela, escuta a caixa e respira no tempo. Sem batida firme ninguém segura fila em pé."
 
 ## RUN-CRT-zinneia-crescendo-de-aco — Zinneia, Crescendo de Aço
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Mestra de dança armada que treina aprendizes no pátio do Placidium usando lâminas leves e compasso musical.
-**Aparência:** Mulher elegante de vestes rosa-claro e brancas, leques metálicos presos ao pulso e postura leve mesmo parada.
+**Papel:** Mestra de esgrima ritmada que adestra aprendizes no pátio usando navalhas leves e batida de leque fechado para corrigir o pé de cada um.
+**Aparência:** Mulher madura de ombros retos e coque grisalho preso por dois grampos de osso, jaqueta justa de seda azul-marinho com faixa amarela, saia-calça prática para saltar mureta e argolas finas de aço nos antebraços.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Mestra veterana de dança com lâminas no Placidium de Navori em Ionia; ensinou e inspira aprendizes como a Lâmina Florescente e a Dançarina das Fitas ao lado de Irelia contra Noxus.
-**Voz:** Nítida e exigente, marca cada erro de passo com uma batida seca do leque fechado. Gira o punho sem esforço.
-**Fonte:** lor/set4/04IO002
-- "Você está batendo no ar com força demais e escutando de menos. Deixe o ferro acompanhar a respiração, não a raiva."
+**Laços:** Veterana respeitada em Placidium de Navori, na costa de Ionia, que formou a Lâmina Florescente e a Dançarina das Fitas; luta ombro a ombro com Irelia quando tropas de Noxus cruzam o estreito.
+**Voz:** Seca e precisa, corta qualquer movimento afobado com uma estalada curta do leque de madeira. Gira os pulsos sem mexer os ombros.
+**Fonte:** criação do jogo
+- "Você tá cortando o ar com raiva demais e ouvido de menos. Faz o ferro seguir a respiração, que braço duro só gasta fôlego."
 
 ## RUN-CRT-lamina-florescente — Lâmina Florescente
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Aprendiz dedicada que pratica cortes suaves entre as árvores do pomar para não derrubar as flores antes da hora.
-**Aparência:** Jovem esguia de túnica verde-água, espada curta de gume fino e pétalas secas presas na barra da saia.
+**Papel:** Aprendiz paciente que treina cortes certinhos entre as laranjeiras do morro para acertar o alvo sem arrancar flor antes da estação.
+**Aparência:** Moça baixinha de cabelo castanho cortado reto no queixo, avental curto de algodão cru sobre calça de sarja escura, sandálias de corda trançada e uma faca comprida de poda embainhada na faixa de pano ocre.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Jovem discípula formada no pátio do Placidium sob Zinneia, Crescendo de Aço, e admiradora de Irelia; defende pomares e aldeias de Navori ao lado do Defensor Costeiro contra tropas noxianas.
-**Voz:** Calma e concentrada, fala baixo como se temesse espantar os pássaros do quintal. Limpa a lâmina com um pano branco.
-**Fonte:** lor/set4/04IO004
-- "Quando a mão treme, o galho quebra inteiro. Meu mestre só me deixa sair do pomar quando o corte passar limpo."
+**Laços:** Discípula aplicada de Zinneia, Crescendo de Aço em Placidium de Navori e fã discreta de Irelia; ajuda o Defensor Costeiro a proteger os pomares de Ionia contra incursões vindas de Noxus.
+**Voz:** Mansa e atenta, fala baixo para não assustar pássaro em cima do galho. Passa um pedaço de flanela úmida no fio do aço.
+**Fonte:** criação do jogo
+- "Quando a mão treme, o ramo parte lascado. Minha mestra só libera saída pro cais depois que o corte fecha limpo."
 
 ## RUN-CRT-defensor-costeiro — Defensor Costeiro
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
