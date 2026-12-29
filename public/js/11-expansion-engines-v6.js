@@ -346,7 +346,9 @@
         // currentLocId é leitura do local atual (state.islandCode, UVP_SLICES); não mora aqui.
         active: null,
         completed: [],
-        crewFatigue: 10
+        crewFatigue: 10,
+        // Navegação (NAV_RULES): Poses Eternas a bordo (códigos), casco revestido e partes de ilha já exploradas.
+        nav: { eternal: [], coated: false, parts: {} }
       },
       director: {
         recentBeats: ['exploracao'],
@@ -1909,6 +1911,13 @@
     }, { persist: false });
   }
 
+  /** Preço e ganho do conserto na ilha de agora (porto e carpinteiro contam). @returns {{cost: number, gain: number}} */
+  function repairQuote() {
+    const econ = window.UVP_ECON_ENGINE.getIslandEconomy(ensureState().voyage.currentLocId);
+    const cm = window.UVP_CREW_ENGINE.getCrewModifiers();
+    return { cost: Math.round(18000 * (econ ? econ.effectiveMult : 1) * (cm ? cm.repairCostMult : 1)), gain: 20 + (cm ? Math.round(cm.repairGain) : 0) };
+  }
+
   function repairPart(part) {
     const v = ensureState();
     if (!v) return { ok: false, msg: 'Estado indisponível.' };
@@ -1916,10 +1925,7 @@
     if (blocked) return blocked;
     return runTx('Reparo de ' + String(part || 'hull'), ['UVP_CRAFT_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
       const key = ['hull', 'weapons', 'rigging'].includes(part) ? part : 'hull';
-      const econ = window.UVP_ECON_ENGINE.getIslandEconomy(v.voyage.currentLocId);
-      const cm = (window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
-      const cost = Math.round(18000 * (econ ? econ.effectiveMult : 1) * (cm ? cm.repairCostMult : 1));
-      const gain = 20 + (cm ? Math.round(cm.repairGain) : 0);
+      const { cost, gain } = repairQuote();
       if ((state.meta.berries || 0) < cost) return { ok: false, msg: 'Saldo insuficiente para reparo (' + cost.toLocaleString('pt-BR') + ' B$).' };
       state.meta.berries -= cost;
       v.craft.wear[key] = clamp(v.craft.wear[key] + gain, 0, 100);
@@ -2035,6 +2041,7 @@
     priority: 'P2',
     applyWear,
     repairPart,
+    repairQuote,
     collectMaterial,
     materialHere,
     craftMulticulturalGauntletRecipe,
@@ -2122,13 +2129,268 @@
     return true;
   }
 
+  // ---- Navegação: agulha, Pose Eterna e revestimento (NAV_RULES) ----
+
+  /** Save de antes desta regra não tem `nav`: grantOldSaveNeedle completa ao carregar. */
+  function voyageNav() {
+    const v = ensureState();
+    if (!v.voyage.nav) v.voyage.nav = { eternal: [], coated: false, parts: {} };
+    return v.voyage.nav;
+  }
+
+  /** O que o bando tem para navegar, no formato de voyageBlockFor. */
+  function navGear() {
+    const v = ensureState();
+    const nav = v.voyage.nav || { eternal: [], coated: false };
+    return { logPose: String(state.logPose || 'Nenhum'), eternal: nav.eternal.slice(), coated: Boolean(nav.coated), hull: Number(v.craft.wear.hull) || 0 };
+  }
+
+  /** Save antigo que já estava na Grand Line, no fundo ou no Novo Mundo chegou lá com o equipamento certo. */
+  function grantOldSaveNeedle() {
+    const v = ensureState();
+    if (!v || !state.started || v.voyage.nav) return false;
+    const nav = voyageNav();
+    const seas = [atlasIsland(state.islandCode), v.voyage.active && atlasIsland(v.voyage.active.toCode)].filter(Boolean).map(i => i.sea);
+    const deep = seas.includes('Ilha dos Homens-Peixe');
+    if (seas.includes('Novo Mundo')) state.logPose = NAV_RULES.needleBySea['Novo Mundo'];
+    else if (deep || seas.includes('Grand Line')) state.logPose = NAV_RULES.needleBySea['Grand Line'];
+    nav.coated = deep;
+    return true;
+  }
+
+  /** Preço no porto: o valor de base ajustado pelo mar, arredondado para a centena. */
+  function navPrice(kind, sea) {
+    return Math.round(NAV_RULES.prices[kind] * getSeaMult(sea) / 100) * 100;
+  }
+
+  /**
+   * O que o porto vende para navegar (só leitura): só aparece o que serve daqui para a frente e o bando não tem.
+   * @returns {Array<{id: string, kind: string, code?: string, name: string, price: number, hint: string}>}
+   */
+  function navShop() {
+    const v = ensureState();
+    const here = v && !v.voyage.active ? atlasIsland(state.islandCode) : null;
+    if (!here || !hasOwnShip()) return [];
+    const region = regionOfPlace(here);
+    if (region === 'Inferno' || (window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isLocationDestroyed(here))) return [];
+    const gear = navGear();
+    const out = [];
+    const add = (id, kind, name, hint, code) => out.push(Object.assign({ id, kind, name, hint, price: navPrice(kind, here.sea) }, code ? { code } : {}));
+    const deep = region === 'Ilha dos Homens-Peixe';
+    const strange = Boolean(NAV_RULES.needleBySea[here.sea]);
+    if (gear.logPose === 'Nenhum' && here.sea !== 'Novo Mundo') add('log-pose', 'logPose', 'Log Pose', 'Segue a Grand Line de ilha em ilha.');
+    if (gear.logPose !== 'Log Pose do Novo Mundo' && (deep || here.sea === 'Novo Mundo')) add('log-pose-nm', 'logPoseNovoMundo', 'Log Pose do Novo Mundo', 'Três agulhas: a que treme mais é a ilha mais perigosa.');
+    const pos = atlasPos(here);
+    const diveDoor = deep || (region === 'Grand Line' && pos >= NAV_RULES.diveFromPos) || (region === 'Novo Mundo' && pos <= NAV_RULES.diveToPos);
+    if (!gear.coated && diveDoor) add('revestimento', 'revestimento', 'Revestimento do casco', 'Uma descida à Ilha dos Homens-Peixe e a volta à superfície.');
+    if (!strange && !deep) return out;
+    // Poses prontas: ilhas do mesmo mar sorteadas pelo porto (do fundo, ilhas do Novo Mundo), mais a que a história pede.
+    const seaFor = deep ? 'Novo Mundo' : here.sea;
+    const pool = baseIslandsOfRegion(seaFor).filter(i => !i.rumorOnly && i.code !== here.code);
+    const codes = [];
+    for (let k = 0; k < NAV_RULES.eternalPerPort && pool.length; k++) codes.push(pool[npcHash32('pose|' + here.code + '|' + k) % pool.length].code);
+    const a = v.arcs;
+    const wanted = a && a.current && arcsHere() ? arcsNextDestination(a) : null;
+    if (wanted) {
+      const block = planVoyage(null, wanted.code).block;
+      if (block && block.code === 'NEEDLE_FAR') codes.unshift(wanted.code);
+    }
+    Array.from(new Set(codes)).filter(c => !gear.eternal.includes(c) && !(window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isLocationDestroyed(c)))
+      .forEach(c => add('pose-' + c, 'poseEterna', 'Pose Eterna de ' + atlasIsland(c).name, 'Aponta sempre para lá, de qualquer distância.', c));
+    if (strange && !gear.eternal.includes(here.code)) add('gravar', 'gravarPose', 'Gravar uma Pose Eterna daqui', 'Para poder voltar direto a esta ilha.', here.code);
+    return out;
+  }
+
+  /** Compra uma linha de navShop: cobra e entrega na mesma transação. */
+  function buyNavGear(id) {
+    const blocked = playerGate('buy_nav_gear');
+    if (blocked) return blocked;
+    const it = navShop().find(x => x.id === id);
+    if (!it) return { ok: false, code: 'NOT_FOR_SALE', msg: 'Este porto não vende isso para o bando agora.' };
+    const have = Number(state.meta.berries) || 0;
+    if (have < it.price) return { ok: false, code: 'COST-BERRIES', msg: it.name + ' custa ' + formatBerries(it.price) + ', e a bolsa tem ' + formatBerries(have) + '.' };
+    return runTx('Compra de navegação: ' + it.name, ['UVP_VOYAGE_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
+      const nav = voyageNav();
+      state.meta.berries -= it.price;
+      if (it.kind === 'logPose' || it.kind === 'logPoseNovoMundo') state.logPose = it.name;
+      else if (it.kind === 'revestimento') nav.coated = true;
+      else nav.eternal.push(it.code);
+      safeLedger('NAVEGAÇÃO', it.name + ' comprado por ' + formatBerries(it.price) + '.');
+      if (tx) tx.queueEvent('NAV_GEAR_BOUGHT', { id: it.id, kind: it.kind, code: it.code || null, price: it.price }, { sourceEngine: 'UVP_VOYAGE_ENGINE' });
+      else safeSave();
+      const prose = {
+        logPose: 'A agulha treme dentro do vidro, escolhe um lado e não discute mais.',
+        logPoseNovoMundo: 'São três agulhas, e as três discordam. O vendedor diz que é assim mesmo.',
+        revestimento: 'Uma bolha de resina engole o casco inteiro, e o navio parece dormir dentro dela.',
+        poseEterna: 'O vidro traz um nome gravado, e a agulha aponta para ele como cachorro que ouviu o dono.',
+        gravarPose: 'O relojoeiro do porto prende a agulha nesta ilha para sempre.'
+      }[it.kind];
+      return { ok: true, id: it.id, kind: it.kind, name: it.name, cost: it.price, prose, note: it.name + ' (-' + formatBerries(it.price) + ').' };
+    });
+  }
+
+  // ---- Partes da ilha: ruína, gruta e vila escondida (ISLAND_PART_KINDS) ----
+
+  /** As partes da ilha onde o bando está e o dia em que cada uma foi explorada (só leitura). */
+  function partsHere() {
+    const v = ensureState();
+    const here = v && !v.voyage.active ? atlasIsland(state.islandCode) : null;
+    if (!here) return [];
+    const done = ((v.voyage.nav && v.voyage.nav.parts) || {})[here.code] || {};
+    return islandParts(here).map(p => Object.assign({}, p, { exploredDay: Number(done[p.id]) || 0 }));
+  }
+
+  /**
+   * Explora uma parte da ilha: gasta dias e mantimentos e paga uma vez só.
+   * @param {string} id parte (ISLAND_PART_KINDS)
+   * @param {{inScene?: boolean}} [opts] na cena, quem passa as horas é a própria cena (`hours` no resultado)
+   */
+  function explorePart(id, opts) {
+    const blocked = playerGate('explore_part');
+    if (blocked) return blocked;
+    const part = partsHere().find(p => p.id === id);
+    if (!part) return { ok: false, code: 'NO_PART', msg: 'Esta ilha não tem esse lugar.' };
+    if (part.exploredDay) return { ok: false, code: 'ALREADY_DONE', msg: part.name + ' já foi vista de ponta a ponta.' };
+    const food = Number(state.meta.supplies) || 0;
+    if (food < part.supplies) return { ok: false, code: 'COST-SUPPLIES', msg: 'Ir até lá gasta ' + part.supplies + '% dos mantimentos, e o bando tem ' + food + '%.' };
+    const here = atlasIsland(state.islandCode);
+    const K = ISLAND_PART_KINDS[part.kind];
+    return runTx('Exploração: ' + part.name, ['UVP_VOYAGE_ENGINE', 'UVP_WORLD_SIM', 'UVP_PROCEDURAL_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
+      const nav = voyageNav();
+      if (!nav.parts[here.code]) nav.parts[here.code] = {};
+      nav.parts[here.code][part.id] = livingDay();
+      state.meta.supplies = food - part.supplies;
+      const got = [];
+      const roll = npcRng(livingSeed() + '|parte|' + here.code + '|' + part.id);
+      const [lo, hi] = K.berries;
+      const money = Math.round((lo + roll() * (hi - lo)) * getSeaMult(here.sea) / 100) * 100;
+      if (money) { state.meta.berries = (Number(state.meta.berries) || 0) + money; got.push('+' + formatBerries(money)); }
+      if (K.finds === 'peca') {
+        const it = window.UVP_PROCEDURAL_ENGINE.generateProceduralItem({ salt: 'parte-' + here.code, toChest: true });
+        if (it.ok) got.push('no baú: ' + it.item.name + ', rank ' + it.item.tier);
+      }
+      if (K.finds === 'agua' && state.survivalState) { state.survivalState.water = 100; got.push('barris de água cheios'); }
+      let who = null;
+      if (K.finds === 'gente') {
+        const n = window.UVP_PROCEDURAL_ENGINE.generateLocalNpc({ salt: 'parte-' + here.code });
+        if (n.ok) { who = n.npc.name; got.push('conheceu ' + who + ', ' + n.npc.role); }
+        noteIslandStanding(here.code, 5, 'O bando dividiu a mesa em ' + part.name + '.');
+        got.push('a ilha gosta mais do bando');
+      }
+      if (!opts || !opts.inScene) {
+        const t = advanceDays(part.days, 'Explorando ' + part.name);
+        if (!t.ok) return t;
+      }
+      const note = part.name + ' explorada em ' + part.days + ' dia(s), mantimentos -' + part.supplies + '%' + (got.length ? ': ' + got.join('; ') : '') + '.';
+      safeLedger('EXPLORAÇÃO', note);
+      if (tx) tx.queueEvent('ISLAND_PART_EXPLORED', { code: here.code, part: part.id, days: part.days }, { sourceEngine: 'UVP_VOYAGE_ENGINE' });
+      else safeSave();
+      return { ok: true, part: part.id, name: part.name, days: part.days, hours: part.days * 24, found: got, who, prose: K.go + ' ' + K.after, note };
+    });
+  }
+
+  // ---- Rota: tempo no caminho, perigo e próxima parada ----
+
+  /**
+   * O tempo que dá para ver no caminho (só leitura): os próximos dias de cada região da rota. Sem Navegador,
+   * só hoje; com ele, WEATHER_TUNING.forecastDaysWithNavigator dias.
+   */
+  function seaOutlook(path, days, route) {
+    const sight = ((state.crew || []).some(m => (memberClass(m) || {}).classId === 'navegador' && !m.captured)) ? WEATHER_TUNING.forecastDaysWithNavigator : 1;
+    const mult = route === 'contorno' ? NAV_RULES.detourWeatherMult : 1;
+    const seen = [];
+    let late = 0;
+    for (let i = 0; i < Math.min(sight, days); i++) {
+      const region = voyageRegionNow({ path, totalDays: days, daysRemaining: days - i });
+      const f = weatherIn(region, livingDay() + i);
+      seen.push({ day: livingDay() + i, region, kind: f.kind, label: f.label, bad: Boolean(f.bad), slow: f.speed < 1 });
+      if (f.speed < 1) late += (1 - f.speed) * mult;
+    }
+    return { seen, lateDays: Math.round(late), rough: seen.some(d => d.bad) };
+  }
+
+  /**
+   * Uma região do mapa vista daqui (só leitura): regra, faixa de rank, tempo de hoje e o que falta ao bando.
+   * @param {string} region chave de REGION_DIFFICULTY.regions
+   */
+  function seaReport(region) {
+    const r = REGION_DIFFICULTY.regions[region];
+    const here = atlasIsland(state.islandCode);
+    if (!r || !here) return null;
+    const from = regionOfPlace(here);
+    const gear = navGear();
+    const own = hasOwnShip();
+    const inside = from === region;
+    const needs = [];
+    const need = (label, ok) => needs.push({ label, ok: Boolean(ok) });
+    if (!inside) need('Navio próprio', own);
+    if (own && (region === 'Ilha dos Homens-Peixe' || region === 'Novo Mundo') && !inside) need('Revestimento do casco', gear.coated || (region === 'Novo Mundo' && from === 'Ilhas do Céu' && here.sea === region));
+    if (own && NAV_RULES.needleBySea[region]) need(NAV_RULES.needleBySea[region], needleWorksIn(gear.logPose, region));
+    if (own && region === 'Ilhas do Céu' && !inside) need('Casco em ' + NAV_RULES.skyHullMin + '% ou mais', gear.hull >= NAV_RULES.skyHullMin);
+    if (own && region === 'Portal do Inferno' && !inside) need('Log Pose', needleWorksIn(gear.logPose, 'Grand Line'));
+    if (region === 'Inferno' && !inside) need('Estar no Portal do Inferno', from === 'Portal do Inferno');
+    const w = weatherIn(region);
+    const effects = [];
+    if (w.speed < 1) effects.push('atrasa a viagem');
+    if (w.speed > 1) effects.push('empurra o navio');
+    if (NAV_RULES.driftPct[w.kind]) effects.push('pode tirar o navio do rumo');
+    if (w.hullWear > 0) effects.push('castiga o casco');
+    if (w.closesPort) effects.push('fecha o porto');
+    return {
+      region, label: r.label, min: r.min, max: r.max, rule: REGION_SEA_RULES[region], here: inside, needs,
+      islands: islandsOfRegion(region).length,
+      weather: { kind: w.kind, label: w.label, bad: Boolean(w.bad) || w.speed < 1, effects }
+    };
+  }
+
+  /** Perigo de uma rota em palavra, pelos riscos do plano e pelo tempo que já se vê. */
+  function dangerWord(weatherPct, ambushPct, rough) {
+    const n = weatherPct + ambushPct + (rough ? 15 : 0);
+    return n < 35 ? 'Baixo' : n < 60 ? 'Médio' : n < 95 ? 'Alto' : 'Extremo';
+  }
+
+  /**
+   * A próxima parada no rumo de uma ilha (só leitura): ela mesma, se já dá para ir, ou a ilha que a agulha
+   * alcança mais perto dela. null = falta equipamento ou navio, e nenhuma parada resolve.
+   */
+  function nextStopToward(ref) {
+    const here = atlasIsland(state.islandCode);
+    const dest = atlasIsland(ref);
+    if (!here || !dest || here.code === dest.code) return null;
+    const gear = navGear();
+    const own = hasOwnShip();
+    const open = (isl) => {
+      const leg = voyageLegBetween(here, isl);
+      return leg.ok && !voyageBlockFor(leg, own, gear) && !(window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isLocationDestroyed(isl));
+    };
+    if (open(dest)) return { code: dest.code, name: dest.name, final: true };
+    if (!own) return null;
+    const deep = (isl) => isl.sea === 'Ilha dos Homens-Peixe';
+    let sea = dest.sea;
+    let pos = atlasPos(dest);
+    if (here.sea === 'Grand Line' && (dest.sea === 'Novo Mundo' || deep(dest))) { sea = 'Grand Line'; pos = 400; }
+    else if (here.sea === 'Novo Mundo' && dest.sea !== 'Novo Mundo') { sea = 'Novo Mundo'; pos = 1; }
+    else if (!NAV_RULES.needleBySea[here.sea] && !deep(here) && (dest.sea === 'Novo Mundo' || deep(dest))) { sea = 'Grand Line'; pos = 400; }
+    else if (dest.sea === 'Inferno') { sea = 'Grand Line'; pos = 13; }
+    if (!NAV_RULES.needleBySea[sea]) return null;
+    // No fim do mar, a parada seguinte é a descida.
+    const down = atlasIsland('HP-001');
+    if (sea !== dest.sea && !deep(here) && down.code !== here.code && open(down)) return { code: down.code, name: down.name, final: false };
+    const far = here.sea === sea ? Math.abs(atlasPos(here) - pos) : Infinity;
+    const best = islandsOfRegion(sea).filter(i => !i.rumorOnly && i.code !== here.code && Math.abs(atlasPos(i) - pos) < far)
+      .sort((a, b) => Math.abs(atlasPos(a) - pos) - Math.abs(atlasPos(b) - pos) || a.code.localeCompare(b.code)).find(open);
+    return best ? { code: best.code, name: best.name, final: false } : null;
+  }
+
   /**
    * Plano de viagem entre duas ilhas do atlas (dias e riscos por região, VOYAGE_TUNING),
    * ajustado pelas funções a bordo (CREW_CLASSES).
    * @param {string|object} [fromRef] origem (padrão: ilha atual)
    * @param {string|object} toRef destino: código (EB-012), LOC-xxx, nome ou ilha
+   * @param {{route?: 'direta'|'contorno', guide?: boolean}} [opts] contorno: mais dias, metade do tempo ruim;
+   *   guide: quem convidou mandou uma Pose Eterna, e a agulha deixa de ser problema
    */
-  function planVoyage(fromRef, toRef) {
+  function planVoyage(fromRef, toRef, opts) {
     const from = atlasIsland(fromRef || state.islandCode);
     const to = atlasIsland(toRef);
     if (!from || !to) return { ok: false, msg: 'Destino fora do atlas: ' + String(toRef || '?') + '.' };
@@ -2142,7 +2404,16 @@
     const baseDays = leg.days;
     // Bloqueio de facção numa região do caminho alonga a rota (seção 14.3, BLOQUEIO).
     const blockadeDays = blockadeExtraDays(leg.path, livingDay());
-    const days = Math.max(minDays, Math.round(baseDays * (cm ? cm.voyageDaysMult : 1))) + blockadeDays;
+    const route = opts && opts.route === 'contorno' ? 'contorno' : 'direta';
+    const detour = route === 'contorno';
+    const straight = Math.max(minDays, Math.round(baseDays * (cm ? cm.voyageDaysMult : 1)));
+    const detourDays = detour ? Math.max(1, Math.round(straight * NAV_RULES.detourDaysPct / 100)) : 0;
+    const days = straight + detourDays + blockadeDays;
+    const gear = navGear();
+    if (opts && opts.guide) gear.eternal.push(to.code);
+    const weatherRiskPct = Math.round(leg.weatherRiskPct * (cm ? cm.weatherRiskMult : 1) * (detour ? NAV_RULES.detourWeatherMult : 1));
+    const ambushRiskPct = Math.round(leg.ambushRiskPct * (cm ? cm.ambushRiskMult : 1));
+    const outlook = seaOutlook(leg.path, days, route);
     const crewCount = Math.max(1, Array.isArray(state.crew) ? state.crew.length : 1);
     const waterNeeded = days * Math.max(4, Math.round(crewCount * 3));
     const foodNeeded = Math.round(days * Math.max(4, Math.round(crewCount * 3)) * (cm ? cm.foodMult : 1));
@@ -2170,10 +2441,14 @@
       blockadeDays,
       blockades: blockadesActive(livingDay()).filter(bq => leg.path.includes(bq.region)).map(bq => ({ region: bq.region, fac: bq.fac, untilDay: bq.untilDay })),
       fatigueEstimate: days * Math.max(0, 6 + (cm ? cm.fatiguePerDay : 0)),
-      weatherRiskPct: Math.round(leg.weatherRiskPct * (cm ? cm.weatherRiskMult : 1)),
-      ambushRiskPct: Math.round(leg.ambushRiskPct * (cm ? cm.ambushRiskMult : 1)),
+      weatherRiskPct,
+      ambushRiskPct,
+      route,
+      detourDays,
+      outlook,
+      danger: dangerWord(weatherRiskPct, ambushRiskPct, outlook.rough),
       crewEffects: cm ? cm.activeClasses.map(a => a.label) : [],
-      block: voyageBlockFor(leg, hasOwnShip()),
+      block: voyageBlockFor(leg, hasOwnShip(), gear),
       passage: hasOwnShip() ? null : passageFor(days),
       suggestedInsurancePct: econ ? econ.insuranceRatePct : 3
     };
@@ -2184,8 +2459,9 @@
    * @param {string|object} [fromRef] origem (padrão: ilha atual)
    * @param {string|object} toRef destino
    * @param {boolean} withInsurance contrata seguro ORG-001
+   * @param {{route?: 'direta'|'contorno', guide?: boolean}} [opts] ver planVoyage
    */
-  function startVoyage(fromRef, toRef, withInsurance) {
+  function startVoyage(fromRef, toRef, withInsurance, opts) {
     const v = ensureState();
     if (!v) return { ok: false, msg: 'Estado indisponível.' };
     const dest = atlasIsland(toRef);
@@ -2215,7 +2491,7 @@
       if (window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isLocationDestroyed(dest || destKey)) {
         return { ok: false, blockedByCausality: true, msg: 'Destino interditado: ' + (dest ? dest.name : destKey) + ' foi destruída.' };
       }
-      const plan = planVoyage(fromRef, toRef);
+      const plan = planVoyage(fromRef, toRef, opts);
       if (!plan.ok) return plan;
       if (plan.block) return { ok: false, code: plan.block.code, msg: plan.block.msg };
       if (plan.passage && !plan.passage.work) state.meta.berries -= plan.passage.price;
@@ -2241,6 +2517,8 @@
         passage: plan.passage,
         weatherRiskPct: plan.weatherRiskPct,
         ambushRiskPct: plan.ambushRiskPct,
+        route: plan.route,
+        driftDays: 0,
         insured: Boolean(withInsurance),
         incidents: [],
         startedDay: v.worldSim.day
@@ -2265,9 +2543,12 @@
       const cm = (window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
       // Tempo do dia no trecho em que o navio está (frente da região; Navegador e Vigia aliviam).
       const region = voyageRegionNow(vg);
-      const wx = weatherSeaEffect(weatherFrontAt(region, v.worldSim.day, livingSeed()).kind, cm);
+      // Quem contorna pega só a beirada do tempo ruim.
+      const soft = vg.route === 'contorno' ? NAV_RULES.detourWeatherMult : 1;
+      const wx = weatherSeaEffect(weatherFrontAt(region, v.worldSim.day, livingSeed()).kind, soft === 1 ? cm : Object.assign({}, cm, { weatherRiskMult: (cm ? cm.weatherRiskMult : 1) * soft }));
       v.voyage.crewFatigue = clamp(v.voyage.crewFatigue + Math.max(0, 6 + (cm ? cm.fatiguePerDay : 0)) + wx.fatigue + (vg.passage && vg.passage.work ? SHIP_RULES.workFatigue : 0), 0, 100);
-      if (wx.water && state.survivalState) state.survivalState.water = clamp(state.survivalState.water + wx.water, 0, 100);
+      // A chuva enche o barril do navio próprio; passageiro bebe do barco que o leva.
+      if (wx.water && state.survivalState && !vg.passage) state.survivalState.water = clamp(state.survivalState.water + wx.water, 0, 100);
       if (wx.spoil && state.meta && !vg.passage) state.meta.supplies = clamp((Number(state.meta.supplies) || 0) - wx.spoil, 0, 100);
       const wearOf = (n) => Math.max(1, Math.round(n * (cm ? cm.incidentWearMult : 1)));
 
@@ -2288,6 +2569,17 @@
         incidents.push('Tentativa de emboscada' + (vg.passage ? '' : ' (-' + wearOf(3) + '% velame)'));
         if (!vg.passage) window.UVP_CRAFT_ENGINE.applyWear('rigging', wearOf(3));
       }
+      // Tempestade e neblina tiram o navio do rumo: o Navegador e a agulha certa seguram a proa.
+      const driftMax = Number(vg.driftDays) || 0;
+      if (NAV_RULES.driftPct[wx.kind] && driftMax < NAV_RULES.driftMaxDays) {
+        const needle = Boolean(NAV_RULES.needleBySea[region]) && needleWorksIn(state.logPose, region);
+        const pct = NAV_RULES.driftPct[wx.kind] * (cm ? cm.weatherRiskMult : 1) * soft * (needle || vg.passage ? 0.5 : 1);
+        if (detRand('rumo|' + vg.toLocId + '|' + v.worldSim.day) * 100 < pct) {
+          vg.driftDays = driftMax + 1;
+          vg.daysRemaining += 1;
+          incidents.push('Fora do rumo (+1 dia)');
+        }
+      }
       const incident = incidents.join(' · ');
       if (incident) vg.incidents.push({ day: v.worldSim.day, text: incident, weather: wx.kind, region });
 
@@ -2306,6 +2598,12 @@
         if (landed && landed.ok) {
           v.voyage.completed.unshift(done);
           msg = `Chegada confirmada em ${toName} (Dia ${v.worldSim.day})!`;
+          // O revestimento vale uma descida: estoura quando o navio volta à superfície.
+          const under = 'Ilha dos Homens-Peixe';
+          if (Array.isArray(vg.path) && vg.path.includes(under) && vg.path[vg.path.length - 1] !== under && voyageNav().coated) {
+            voyageNav().coated = false;
+            msg += ' O revestimento do casco estourou na subida.';
+          }
           recordCauseSafe('VOYAGE_ARRIVED', msg, v.worldSim.day, [done.fromLocId, done.toLocId], ['UVP_VOYAGE_ENGINE']);
         } else {
           diverted = true;
@@ -2331,17 +2629,24 @@
   function suggestDestinations(nearCount) {
     const here = atlasIsland(state.islandCode);
     if (!here || typeof ALL_ISLANDS === 'undefined') return [];
-    const pos = (isl) => Number(String(isl.code).split('-')[1]) || 1;
+    const pos = atlasPos;
+    const gear = navGear();
+    const own = hasOwnShip();
     const visited = new Set((state.visitedIslands || []).map(vi => String((vi && vi.code) || '').toUpperCase()));
     const near = ALL_ISLANDS.filter(isl => isl.sea === here.sea && isl.code !== here.code && !isl.rumorOnly)
       .sort((a, b) => Math.abs(pos(a) - pos(here)) - Math.abs(pos(b) - pos(here)))
       .slice(0, Math.max(0, nearCount === undefined ? 8 : nearCount));
     const pool = new Map();
-    near.concat(ALL_ISLANDS.filter(isl => isl.locId), ALL_ISLANDS.filter(isl => visited.has(isl.code))).forEach(isl => {
+    // As próximas paradas que a agulha alcança, a porta dos outros mares e as ilhas das Poses Eternas.
+    const steps = NAV_RULES.needleBySea[here.sea]
+      ? [30, 60, 90, -60].map(d => islandsOfRegion(here.sea).filter(i => !i.rumorOnly && pos(i) * Math.sign(d) <= (pos(here) + d) * Math.sign(d)).sort((a, b) => Math.abs(pos(a) - pos(here) - d) - Math.abs(pos(b) - pos(here) - d))[0]).filter(Boolean) : [];
+    const doors = Object.keys(NAV_RULES.needleBySea).filter(s => s !== here.sea).flatMap(s => islandsOfRegion(s).filter(i => !i.rumorOnly && pos(i) <= 3).slice(0, 3))
+      .concat(islandsOfRegion('Ilhas do Céu').filter(i => i.sea === here.sea));
+    near.concat(steps, doors, gear.eternal.map(atlasIsland).filter(Boolean), ALL_ISLANDS.filter(isl => isl.locId), ALL_ISLANDS.filter(isl => visited.has(isl.code))).forEach(isl => {
       if (isl.code === here.code || pool.has(isl.code)) return;
       if (window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isLocationDestroyed(isl)) return;
       const leg = voyageLegBetween(here, isl);
-      if (!leg.ok || voyageBlockFor(leg, hasOwnShip())) return;
+      if (!leg.ok || voyageBlockFor(leg, own, gear)) return;
       pool.set(isl.code, { code: isl.code, name: isl.name, sea: isl.sea, region: isl.region, days: leg.days, landmark: Boolean(isl.locId), visited: visited.has(isl.code) });
     });
     return Array.from(pool.values()).sort((a, b) => a.days - b.days || a.name.localeCompare(b.name));
@@ -2356,6 +2661,14 @@
     advanceVoyageDay,
     buyBoat,
     grantOldSaveShip,
+    grantOldSaveNeedle,
+    navGear,
+    navShop,
+    buyNavGear,
+    nextStopToward,
+    seaReport,
+    partsHere,
+    explorePart,
     getState: () => { const v = ensureState(); return v ? v.voyage : null; }
   });
 
@@ -2461,7 +2774,7 @@
       container.appendChild(host);
     }
 
-    const routeOpts = destinations.map(d => '<option value="' + escHtml(d.code) + '">' + escHtml(d.name + ' · ' + d.region + ' (' + d.days + 'd)') + '</option>').join('');
+    const routeOpts = destinations.map(d => '<option value="' + escHtml(d.code) + '">' + escHtml(d.name + ' · ' + d.region + ' (' + d.days + (d.days === 1 ? ' dia)' : ' dias)')) + '</option>').join('');
 
     host.innerHTML =
       '<div class="card p-4 mt-4 border-slate-700/80 space-y-3 text-xs">' +
@@ -5482,7 +5795,8 @@
     if (window.UVP_WORLD_SYNC.isLocationDestroyed(m.code)) return null;
     if (!sameRegion && (!ally || !v.arc1 || v.arc1.status !== 'concluido')) return null;
     if (weatherHere().region && portClosedIn(weatherHere().region)) return null;
-    const plan = planVoyage(null, m.code);
+    // Aliado manda o convite com uma Pose Eterna dentro.
+    const plan = planVoyage(null, m.code, { guide: ally });
     const untilDay = m.day + STRAW_HAT_SCENE.daysAfter;
     if (!plan.ok || plan.block || livingDay() + plan.days > untilDay) return null;
     return { n: m.n, title: m.title, code: m.code, name: atlasIsland(m.code).name, region: m.region, untilDay, days: plan.days, invited: ally };
@@ -5504,7 +5818,7 @@
           return { ok: true, prose: 'O recado volta com um pedido de desculpas e uma garrafa. Do outro lado, ninguém leva a mal.', note: 'Convite recusado; a relação não mudou.' };
         });
       }
-      const go = startVoyage(null, ahead.code, false);
+      const go = startVoyage(null, ahead.code, false, { guide: ahead.invited });
       return go.ok ? { ok: true, voyage: go.voyage, prose: 'A proa vira para ' + ahead.name + ', atrás de um chapéu de palha.', note: 'Viagem para ' + ahead.name + '.' } : go;
     }
     const def = STRAW_HAT_SCENE.choices[choice];
@@ -9322,7 +9636,9 @@
       else {
         const stay = a.harbor && a.harbor.code === here.code && n - a.harbor.scene > ARC_TUNING.voyageHintPatience;
         const dest = n % (stay ? ARC_TUNING.voyageHintRareEvery : ARC_TUNING.voyageHintEveryScenes) === 0 && !weatherHere().closesPort ? arcsNextDestination(a) : null;
-        if (dest) out.voyage = { code: dest.code, name: dest.name };
+        // Longe demais para uma viagem só: o convite é a próxima parada no rumo.
+        const stop = dest ? nextStopToward(dest.code) : null;
+        if (stop) out.voyage = { code: stop.code, name: stop.name, toward: stop.final ? null : dest.name };
         if (n % ARC_TUNING.memberDeedEveryScenes === 1) {
           const free = arcsFreeCrew().filter(m => (memberClass(m) || {}).classId === 'combatente' || m.combatant);
           const pick = free.slice().sort((x, y) => (a.feats[x.id] || 0) - (a.feats[y.id] || 0) || String(x.id).localeCompare(String(y.id)))[0];
@@ -9331,7 +9647,10 @@
       }
     }
     if (a.captured && a.captured.status === 'preso' && a.captured.code === here.code) out.rescue = { name: a.captured.name };
-    else if (a.captured && a.captured.status === 'preso' && a.phase !== 'chegada' && a.phase !== 'escalada' && !weatherHere().closesPort) out.rescueVoyage = { name: a.captured.name, code: a.captured.code, place: a.captured.place };
+    else if (a.captured && a.captured.status === 'preso' && a.phase !== 'chegada' && a.phase !== 'escalada' && !weatherHere().closesPort) {
+      const stop = nextStopToward(a.captured.code);
+      if (stop) out.rescueVoyage = { name: a.captured.name, code: stop.code, place: a.captured.place, via: stop.final ? null : stop.name };
+    }
     const clue = arcsTruthSource(a, here);
     if (clue) out.truth = clue;
     return out;
@@ -9633,7 +9952,7 @@
       if (C.results[m.key] || C.acts[m.key] || bond <= T.shunnedAt || (m.region !== here && !(friend && free))) continue;
       const code = culturePlace(m);
       if (!code || code === state.islandCode) continue;
-      const plan = planVoyage(null, code);
+      const plan = planVoyage(null, code, { guide: friend });
       if (plan.ok && !plan.block && day + plan.days < m.day) return { key: m.key, culture: m.culture, code, name: atlasIsland(code).name, region: m.region, days: plan.days, friend };
     }
     return null;
@@ -9724,7 +10043,7 @@
     if (choice === 'ir') {
       const ahead = cultureMilestoneAhead();
       if (!ahead) return { ok: false, msg: 'Não dá mais tempo de chegar.' };
-      const go = startVoyage(null, ahead.code, false);
+      const go = startVoyage(null, ahead.code, false, { guide: ahead.friend });
       return go.ok ? { ok: true, voyage: go.voyage, prose: 'A proa vira para ' + ahead.name + ', atrás do que se fala no cais.', note: 'Viagem para ' + ahead.name + '.' } : go;
     }
     const m = cultureMilestoneHere();

@@ -9,6 +9,97 @@
 // facções, tripulações, eras e glossário) vem de docs/lore/codex, gerado em
 // public/js/00-codex-dados.js (npm run codex). O código guarda só regras e números.
 // -------------------------------------------------------------------------
+/**
+ * Pacotes do códex que não entram na abertura (scripts/codex/gerar-codex-json.mjs, PACOTES).
+ * - mundo: texto longo das ilhas e dos bandos. Chega sozinho logo depois da primeira tela; toque dado antes espera.
+ * - jutsus e lore: só quando uma tela pede (TAB_PACOTES em 08, busca rápida, fichas).
+ * - textos: a leitura da enciclopédia (UVP_CODEX_UNICO, em 12).
+ * O texto entra nas mesmas fichas que o jogo já tem na mão: nada é copiado nem recriado.
+ */
+const UVP_PACOTES = (function () {
+  const JANELA = Object.freeze({ mundo: 'UVP_CODEX_MUNDO', jutsus: 'UVP_CODEX_JUTSUS', lore: 'UVP_CODEX_LORE', textos: 'UVP_CODEX_TEXTOS' });
+  const BASE = '00-codex-dados.js';
+  const juntos = new Set();
+  /** @type {Map<string, Promise<boolean>>} */
+  const pedidos = new Map();
+  const naPagina = typeof window !== 'undefined' ? window : {};
+
+  /** Refaz as fichas que vieram em colunas: null quer dizer "esta ficha não tem o campo"; coluna vazia espera o pacote. */
+  function abrirColunas() {
+    const D = naPagina.UVP_CODEX_DADOS;
+    Object.entries((D && D.colunas) || {}).forEach(([col, campos]) => {
+      if (D.colecoes[col]) return;
+      const nomes = Object.keys(campos);
+      const total = campos[nomes.find(n => Array.isArray(campos[n]))].length;
+      D.colecoes[col] = Array.from({ length: total }, (_, i) => {
+        const ficha = {};
+        nomes.forEach(n => {
+          if (!Array.isArray(campos[n])) ficha[n] = campos[n];
+          else if (campos[n][i] !== null) ficha[n] = campos[n][i];
+        });
+        return ficha;
+      });
+    });
+  }
+
+  /** Põe um pacote que já chegou dentro das coleções. false: não chegou, ou é de outra versão do códex. */
+  function juntar(nome) {
+    if (juntos.has(nome)) return true;
+    const D = naPagina.UVP_CODEX_DADOS;
+    const P = naPagina[JANELA[nome]];
+    if (!D || !P || P.hash !== D.hash) return false;
+    Object.entries(P.campos || {}).forEach(([col, campos]) => {
+      Object.entries(campos).forEach(([campo, valores]) => valores.forEach((v, i) => { D.colecoes[col][i][campo] = v; }));
+    });
+    Object.entries(P.listas || {}).forEach(([col, lista]) => lista.forEach(x => D.colecoes[col].push(x)));
+    Object.assign(D.lore, P.lore || {});
+    juntos.add(nome);
+    return true;
+  }
+
+  function baixar(nome) {
+    const base = typeof document !== 'undefined' ? document.querySelector('script[src*="' + BASE + '"]') : null;
+    if (!base) return Promise.resolve(false);
+    return new Promise(done => {
+      const tag = document.createElement('script');
+      const fim = ok => {
+        if (!ok) { pedidos.delete(nome); tag.remove(); }
+        // O local atual é uma cópia da ilha: refeita com o texto que chegou.
+        if (ok && nome === 'mundo') UVP_SLICES.setAtlas(ALL_ISLANDS);
+        done(ok);
+      };
+      tag.onload = () => fim(juntar(nome));
+      tag.onerror = () => fim(false);
+      tag.src = base.getAttribute('src').replace(BASE, 'codex/' + nome + '.js');
+      document.head.appendChild(tag);
+    });
+  }
+
+  /**
+   * Baixa os pacotes que faltam, cada um uma vez só. Se falhar, o próximo pedido tenta de novo.
+   * @param {...string} nomes
+   * @returns {Promise<boolean>} true quando todos estão prontos
+   */
+  function pedir(...nomes) {
+    return Promise.all(nomes.map(nome => {
+      if (juntos.has(nome)) return true;
+      if (!pedidos.has(nome)) pedidos.set(nome, baixar(nome));
+      return pedidos.get(nome);
+    })).then(res => res.every(Boolean));
+  }
+
+  /** @param {...string} nomes @returns {boolean} */
+  function pronto(...nomes) { return nomes.every(nome => juntos.has(nome)); }
+  /** @param {string} nome @returns {boolean} pedido no ar, sem resposta ainda */
+  function pedindo(nome) { return pedidos.has(nome) && !juntos.has(nome); }
+
+  abrirColunas();
+  // Pacote que já veio na página (testes em VM) entra antes de o jogo ler a primeira coleção.
+  Object.keys(JANELA).forEach(juntar);
+  return Object.freeze({ pedir, pronto, pedindo, juntar });
+})();
+if (typeof window !== 'undefined') window.UVP_PACOTES = UVP_PACOTES;
+
 /** Lista de uma coleção do códex, na ordem em que o jogo sempre usou. */
 function codexColecao(nome) {
   const dados = (typeof window !== 'undefined' && window.UVP_CODEX_DADOS) || null;
@@ -489,8 +580,19 @@ const SEA_QUOTAS = [
 const ATLAS_LANDMARKS = Object.freeze(codexColecao('ALL_ISLANDS').filter(i => i.locId)); // ilhas de marco (LOC-xxx), vindas do códex único
 /** Marcos que ocupam a vaga de uma ilha das cotas (portal, Homens-Peixe, Inferno); os demais somam ao total. */
 const ATLAS_LANDMARKS_EM_COTA = Object.freeze(['GL-013', 'HP-001', 'IF-001']);
-/** Total de ilhas do atlas: cotas dos mares mais as ilhas de marco acrescentadas (as checagens de saúde usam este número). */
-const ISLANDS_TOTAL = SEA_QUOTAS.reduce((n, q) => n + q.count, 0) + ATLAS_LANDMARKS.filter(l => !ATLAS_LANDMARKS_EM_COTA.includes(l.code)).length;
+/**
+ * Ilhas do Atlas, das 12 culturas e de Runeterra, lidas do códex pelo ID (scripts/codex/ilhas-do-mapa.mjs).
+ * `ref` é o ID no códex e `pos` é o lugar dela no mar: o código vem no fim da numeração (GL-405 em diante),
+ * mas a ilha fica no meio das outras. Ver atlasPos.
+ */
+const ATLAS_NOVAS = codexColecao('ATLAS_NOVAS');
+/** Total de ilhas do atlas: cotas dos mares, ilhas de marco e ilhas novas do códex (as checagens de saúde usam este número). */
+const ISLANDS_TOTAL = SEA_QUOTAS.reduce((n, q) => n + q.count, 0) + ATLAS_LANDMARKS.filter(l => !ATLAS_LANDMARKS_EM_COTA.includes(l.code)).length + ATLAS_NOVAS.length;
+
+/** Lugar da ilha dentro do mar (1 em diante): o `pos` das ilhas novas, ou o número do código (GL-390 → 390). */
+function atlasPos(isl) {
+  return Number(isl && isl.pos) || Number(String((isl && isl.code) || '').split('-')[1]) || 0;
+}
 
 /**
  * Dificuldade por região (pedido do Jhon): rege inimigos, NPCs, loot, preços e eventos.
@@ -572,20 +674,19 @@ const VOYAGE_TUNING = Object.freeze({
  * @param {{code:string, sea:string, specialZone?:string}} from ilha de origem
  * @param {{code:string, sea:string, specialZone?:string}} to ilha de destino
  * @param {object} [tuning] VOYAGE_TUNING (injeção para teste)
- * @returns {{ok:boolean, days:number, path:string[], weatherRiskPct:number, ambushRiskPct:number, difficulty:string, msg?:string}}
+ * @returns {{ok:boolean, from?:object, to?:object, days:number, path:string[], weatherRiskPct:number, ambushRiskPct:number, difficulty:string, msg?:string}}
  */
 function voyageLegBetween(from, to, tuning) {
   const T = tuning || VOYAGE_TUNING;
   if (!from || !to) return { ok: false, days: 0, path: [], weatherRiskPct: 0, ambushRiskPct: 0, difficulty: '', msg: 'Ilha desconhecida.' };
   const ra = regionOfPlace(from);
   const rb = regionOfPlace(to);
-  const posOf = (isl) => Number(String(isl.code || '').split('-')[1]) || 1;
   if (String(from.code) === String(to.code)) return { ok: false, days: 0, path: [ra], weatherRiskPct: 0, ambushRiskPct: 0, difficulty: '', msg: 'A tripulação já está nessa ilha.' };
   const regionInfo = (r) => T.regions[r] || T.regions['East Blue'];
   if (ra === rb) {
     const info = regionInfo(ra);
-    const spread = Math.min(T.spreadMax, Math.floor(Math.abs(posOf(from) - posOf(to)) / T.daySpanPerDay));
-    return { ok: true, days: info.baseDays + spread, path: [ra], weatherRiskPct: info.weatherRiskPct, ambushRiskPct: info.ambushRiskPct, difficulty: info.difficulty };
+    const spread = Math.min(T.spreadMax, Math.floor(Math.abs(atlasPos(from) - atlasPos(to)) / T.daySpanPerDay));
+    return { ok: true, from, to, days: info.baseDays + spread, path: [ra], weatherRiskPct: info.weatherRiskPct, ambushRiskPct: info.ambushRiskPct, difficulty: info.difficulty };
   }
   // Caminho mais curto no grafo de regiões (Dijkstra; o grafo tem 10 nós).
   const dist = { [ra]: 0 };
@@ -598,6 +699,8 @@ function voyageLegBetween(from, to, tuning) {
     open.delete(cur);
     done.add(cur);
     if (cur === rb) break;
+    // Ninguém cruza a Red Line pelas nuvens: a Ilha do Céu é ponta de rota, nunca atalho entre dois mares.
+    if (cur === 'Ilhas do Céu' && cur !== ra) continue;
     T.crossings.forEach(c => {
       const next = c.a === cur ? c.b : c.b === cur ? c.a : null;
       if (!next || done.has(next)) return;
@@ -614,27 +717,128 @@ function voyageLegBetween(from, to, tuning) {
     difficulty: r.weatherRiskPct + r.ambushRiskPct > w.score ? r.difficulty : w.difficulty,
     score: Math.max(w.score, r.weatherRiskPct + r.ambushRiskPct)
   }), { weatherRiskPct: 0, ambushRiskPct: 0, difficulty: '', score: -1 });
-  return { ok: true, days: dist[rb], path, weatherRiskPct: worst.weatherRiskPct, ambushRiskPct: worst.ambushRiskPct, difficulty: worst.difficulty };
+  return { ok: true, from, to, days: dist[rb], path, weatherRiskPct: worst.weatherRiskPct, ambushRiskPct: worst.ambushRiskPct, difficulty: worst.difficulty };
 }
 
 /**
- * O que impede uma viagem (função pura). Sem navio, passageiro só cruza dentro do próprio mar, porque
- * nenhum barco de carreira muda de mar; e no Inferno só se entra pelo portal (GL-013).
- * @param {{ok:boolean, path:string[]}} leg trecho de voyageLegBetween
- * @param {boolean} ownShip o capitão tem navio próprio
- * @returns {null|{code:string, msg:string}} null = pode zarpar
+ * Navegação da Grand Line para a frente (UVP_VOYAGE_ENGINE). Lá a bússola comum não serve: o Log Pose leva de
+ * ilha em ilha, a Pose Eterna aponta sempre para uma ilha só, e o casco precisa de revestimento para descer
+ * à Ilha dos Homens-Peixe. Distâncias em posições do mar (atlasPos), preços em B$ antes do ajuste do mar.
  */
-function voyageBlockFor(leg, ownShip) {
+const NAV_RULES = Object.freeze({
+  /** Mares onde a bússola comum não serve, e a agulha que cada um pede. */
+  needleBySea: Object.freeze({ 'Grand Line': 'Log Pose', 'Novo Mundo': 'Log Pose do Novo Mundo' }),
+  /** Valores de state.logPose, do mais simples ao mais completo (o do Novo Mundo também serve na Grand Line). */
+  needles: Object.freeze(['Nenhum', 'Log Pose', 'Log Pose do Novo Mundo']),
+  /** Sem agulha, só dá para ir até onde a vista ou a conversa de pescador alcança. */
+  sightReach: 20,
+  /** Com a agulha certa, a próxima ilha pode estar até aqui. */
+  needleReach: 90,
+  /** A descida para a Ilha dos Homens-Peixe fica no fim da Grand Line; a subida sai no começo do Novo Mundo. */
+  diveFromPos: 330,
+  diveToPos: 90,
+  /** Casco mínimo para aguentar a corrente que sobe até as Ilhas do Céu. */
+  skyHullMin: 70,
+  prices: Object.freeze({ logPose: 25000, logPoseNovoMundo: 60000, revestimento: 40000, poseEterna: 30000, gravarPose: 8000 }),
+  /** Quantas Poses Eternas prontas um porto da Grand Line ou do Novo Mundo tem para vender. */
+  eternalPerPort: 2,
+  /** Tempestade e neblina tiram o navio do rumo (chance por dia, %). Cada desvio custa um dia. */
+  driftPct: Object.freeze({ tempestade: 40, nevoeiro: 35, ciclone: 60, anomalia: 30 }),
+  driftMaxDays: 2,
+  /** Rota de contorno: mais dias no mar, e o tempo ruim pega o navio pela metade. */
+  detourDaysPct: 30,
+  detourWeatherMult: 0.5
+});
+
+/** Como se chega e como se anda em cada região do mapa, dito ao jogador. O que falta ao bando sai de UVP_VOYAGE_ENGINE.seaReport. */
+const REGION_SEA_RULES = Object.freeze({
+  'East Blue': 'Bússola comum basta. Sem navio, dá para ir de passagem entre as ilhas daqui.',
+  'West Blue': 'Bússola comum basta. De outro mar, só com navio próprio.',
+  'North Blue': 'Bússola comum basta. De outro mar, só com navio próprio.',
+  'South Blue': 'Bússola comum basta. De outro mar, só com navio próprio.',
+  'Grand Line': 'O Log Pose leva de ilha em ilha. Para ir direto a uma ilha distante, só com a Pose Eterna dela.',
+  'Ilha dos Homens-Peixe': 'Fica no fundo, debaixo da Red Line. A descida sai do fim da Grand Line ou do começo do Novo Mundo, com o casco revestido.',
+  'Ilhas do Céu': 'Só se sobe do mar que está debaixo da nuvem, e com o casco firme.',
+  'Novo Mundo': 'Vem depois da Ilha dos Homens-Peixe. O Log Pose comum não serve: aqui a agulha tem três ponteiros.',
+  'Portal do Inferno': 'Uma ilha só, no começo da Grand Line. É a única boca para o Inferno.',
+  'Inferno': 'Entra-se e sai-se pelo Portal do Inferno, e por nenhum outro lugar.'
+});
+
+/** A agulha que o bando tem serve neste mar? Nos Blues a bússola comum basta. */
+function needleWorksIn(logPose, sea) {
+  const need = NAV_RULES.needleBySea[sea];
+  return !need || NAV_RULES.needles.indexOf(String(logPose || 'Nenhum')) >= NAV_RULES.needles.indexOf(need);
+}
+
+/**
+ * O que impede uma viagem (função pura). A ordem importa: primeiro o que nenhum equipamento resolve.
+ * - Sem navio, passageiro só cruza dentro do próprio mar (nenhum barco de carreira muda de mar).
+ * - Inferno só pela boca da GL-013, e a volta sai no mesmo lugar.
+ * - Ilha do Céu só do mar que fica debaixo dela, com casco inteiro para subir.
+ * - Ilha dos Homens-Peixe só com casco revestido, do fim da Grand Line ou do começo do Novo Mundo.
+ * - Grand Line e Novo Mundo pedem agulha: Log Pose segue de ilha em ilha, Pose Eterna vai direto.
+ * @param {{ok:boolean, path:string[], from?:object, to?:object}} leg trecho de voyageLegBetween
+ * @param {boolean} ownShip o capitão tem navio próprio
+ * @param {{logPose?:string, eternal?:string[], coated?:boolean, hull?:number}} [gear] equipamento de navegação
+ * @returns {null|{code:string, msg:string, need?:string}} null = pode zarpar
+ */
+function voyageBlockFor(leg, ownShip, gear) {
   if (!leg || !leg.ok) return null;
+  const g = gear || {};
+  const N = NAV_RULES;
   const from = leg.path[0];
   const to = leg.path[leg.path.length - 1];
-  if (to === 'Inferno' && from !== 'Inferno' && from !== 'Portal do Inferno') {
+  const a = leg.from;
+  const b = leg.to;
+  const under = 'Ilha dos Homens-Peixe';
+  if (to === 'Inferno' && from !== 'Inferno' && a.code !== 'GL-013') {
     return { code: 'HELL_GATE', msg: 'Não existe rota de mar para o Inferno. A única entrada é o portal, na Grand Line, e é preciso estar lá.' };
   }
-  if (!ownShip && leg.path.length > 1) {
-    return { code: 'NO_SHIP', msg: 'Nenhum barco de passagem sai de um mar para outro. Para cruzar daqui até ' + to + ', o capitão precisa de navio próprio.' };
+  if (from === 'Inferno' && to !== 'Inferno' && b.code !== 'GL-013') {
+    return { code: 'HELL_GATE', msg: 'Do Inferno só se sai por onde se entrou: a boca da fenda, na Grand Line.' };
   }
-  return null;
+  if (!ownShip && leg.path.length > 1) {
+    return { code: 'NO_SHIP', need: 'navio', msg: 'Nenhum barco de passagem sai de um mar para outro. Para cruzar daqui até ' + to + ', o capitão precisa de navio próprio.' };
+  }
+  const sky = 'Ilhas do Céu';
+  if ((from === sky || to === sky) && (a.sea !== b.sea)) {
+    return { code: 'SKY_SEA', msg: from === sky ? 'Lá de cima só se desce para o mar de baixo: ' + a.sea + '.' : 'Aquela nuvem fica em cima de outro mar (' + b.sea + '). É preciso subir de lá.' };
+  }
+  const dives = leg.path.includes(under);
+  // Trecho que atravessa um mar inteiro sem parar: a agulha e a comida só chegam até a próxima parada.
+  if (leg.path.length > 2 && !(leg.path.length === 3 && leg.path[1] === under)) {
+    return { code: 'STOPOVER', msg: 'É longe demais para uma viagem só. A rota até ' + b.name + ' passa por ' + leg.path[1] + ': é preciso parar lá primeiro.' };
+  }
+  if (dives && ownShip && !g.coated) {
+    return { code: 'COATING', need: 'revestimento', msg: 'O mar esmaga o casco antes do fundo. Para passar pela Ilha dos Homens-Peixe, o navio precisa de revestimento.' };
+  }
+  if (to === sky && from !== sky && Number.isFinite(g.hull) && g.hull < N.skyHullMin) {
+    return { code: 'SKY_HULL', need: 'casco', msg: 'A corrente que sobe até as nuvens parte casco fraco. Precisa de casco em ' + N.skyHullMin + '%, e o do navio está em ' + Math.round(g.hull) + '%.' };
+  }
+  const eternal = Array.isArray(g.eternal) && g.eternal.includes(b.code);
+  if (eternal || to === under || to === 'Inferno' || from === 'Inferno') {
+    if (to === under && from !== under && !eternal) {
+      const at = atlasPos(a);
+      if (a.sea === 'Grand Line' && at < N.diveFromPos) return { code: 'DIVE_FAR', msg: 'A descida fica no fim da Grand Line. Daqui ainda falta muito mar.' };
+      if (a.sea === 'Novo Mundo' && at > N.diveToPos) return { code: 'DIVE_FAR', msg: 'A descida fica no começo do Novo Mundo. Daqui ainda falta muito mar.' };
+    }
+    return null;
+  }
+  // Passageiro vai com a agulha do barco que o leva.
+  const needle = !ownShip || needleWorksIn(g.logPose, b.sea);
+  const need = N.needleBySea[b.sea];
+  if (!need) return null;
+  if (dives && !needle) {
+    return { code: 'NEEDLE', need, msg: 'Depois da Ilha dos Homens-Peixe, o Log Pose comum enlouquece. Para seguir pelo ' + b.sea + ', precisa do ' + need + ' ou de uma Pose Eterna.' };
+  }
+  const reach = needle ? N.needleReach : N.sightReach;
+  // Quem chega de outro mar entra pela porta: o começo da Grand Line, ou a boca da descida.
+  let origin = atlasPos(a);
+  if (a.sea !== b.sea) origin = dives ? (b.sea === 'Grand Line' ? 400 : 1) : 1;
+  if (Math.abs(atlasPos(b) - origin) <= reach) return null;
+  return needle
+    ? { code: 'NEEDLE_FAR', need: 'Pose Eterna', msg: 'A agulha ainda não aponta para ' + b.name + '. Dá para seguir de ilha em ilha, ou ir direto com uma Pose Eterna de lá.' }
+    : { code: 'NEEDLE', need, msg: 'Sem ' + need + ', a bússola gira à toa e só dá para ir a ilhas à vista. ' + b.name + ' está longe demais.' };
 }
 
 /**
@@ -735,8 +939,10 @@ function traditionOf(culture) {
  * Catálogo de partida das 600 tripulações (congelado). O que o mundo muda nelas fica em
  * state.enginesV6.living.crews600 (UVP_LIVING_WORLD); a tela lê livingCrewsView(state), módulo 02.
  */
-const LIVING_CREWS_600 = Object.freeze(codexColecao('LIVING_CREWS_600').map(c => Object.freeze(Object.assign({}, c, {
-  memberHistory: Object.freeze(c.memberHistory.map(h => Object.freeze(h)))
+const LIVING_CREWS_600 = Object.freeze(codexColecao('LIVING_CREWS_600').map(c => Object.freeze(Object.defineProperties(Object.assign({}, c), {
+  // Texto do pacote "mundo": lido na hora, porque chega depois da abertura.
+  background: { get: () => c.background },
+  memberHistory: { get: () => codexCongelar(c.memberHistory || []) }
 }))));
 let crewsFilter = { sea: 'Todas', tier: 'Todos', q: '', page: 1 };
 let npcFilter = 'todos';
@@ -1701,7 +1907,7 @@ const UVP_SLICES = (function createUvpSlices() {
 UVP_SLICES.install(state);
 if (typeof window !== 'undefined') window.UVP_SLICES = UVP_SLICES;
 
-const ALL_ISLANDS = codexColecao('ALL_ISLANDS'); // ISLANDS_TOTAL registros (cotas de SEA_QUOTAS + ilhas de marco)
+const ALL_ISLANDS = Object.freeze(codexColecao('ALL_ISLANDS').concat(ATLAS_NOVAS)); // ISLANDS_TOTAL registros (cotas + ilhas de marco + ilhas novas do códex)
 // O local atual só existe depois do atlas: registra e instala o espelho de local.
 UVP_SLICES.setAtlas(ALL_ISLANDS);
 UVP_SLICES.install(state);
@@ -2233,6 +2439,7 @@ function hydrateGameState() {
   ensureTripV2State();
   window.UVP_WORLD_SYNC.reconcileAll();
   window.UVP_VOYAGE_ENGINE.grantOldSaveShip();
+  window.UVP_VOYAGE_ENGINE.grantOldSaveNeedle();
   if (state.currentIsland) recordIslandArrival(state.currentIsland);
   hydrateAllProfiles();
   if (state.started && !hasPlayableScene()) restoreOpeningScene();
@@ -2791,7 +2998,7 @@ function proQuickSearch(query) {
   (typeof JUTSUS_CATALOG_3000 !== 'undefined' ? JUTSUS_CATALOG_3000 : []).filter(j => (j.name + ' ' + j.category + ' ' + j.nature).toLowerCase().includes(q)).slice(0, 4).forEach(j => push('Jutsu', `${j.name} (${j.category} · ${j.rank})`, 'codex'));
   (typeof JUJUTSU_CATALOG !== 'undefined' ? JUJUTSU_CATALOG : []).filter(j => (j.name + ' ' + j.category + ' ' + j.grade).toLowerCase().includes(q)).slice(0, 4).forEach(j => push('Jujutsu Kaisen', `${j.name} (${j.category} · ${j.grade})`, 'codex'));
   (typeof UNIVERSAL_POWERS_4 !== 'undefined' ? UNIVERSAL_POWERS_4 : []).filter(p => (p.system + ' ' + p.sub + ' ' + p.stage).toLowerCase().includes(q)).slice(0, 4).forEach(p => push(p.system, `${p.stage} (${p.sub})`, 'codex'));
-  (typeof ADVENTURE_RULES_33 !== 'undefined' ? ADVENTURE_RULES_33 : []).filter(r => r.title.toLowerCase().includes(q)).slice(0, 4).forEach(r => push('Regra', `${r.id}. ${r.title}`, 'banco'));
+  (gmMode ? ADVENTURE_RULES_33 : []).filter(r => r.title.toLowerCase().includes(q)).slice(0, 4).forEach(r => push('Regra', `${r.id}. ${r.title}`, 'banco'));
   (state.sceneArchive || []).filter(s => `${s.title || ''} ${s.text || ''}`.toLowerCase().includes(q)).slice(0, 4).forEach(s => push('Cena', s.title || s.id, 'codex'));
   return hits;
 }
@@ -2830,6 +3037,8 @@ function openQuickFinderModal() {
     }, 150);
     inp.addEventListener('input', doSearch);
     openDialog(modal, { label: 'Busca rápida', hide: () => modal.remove(), focus: inp });
+    // Os jutsus só são baixados por quem busca; o que já estiver escrito é buscado de novo quando chegam.
+    if (!UVP_PACOTES.pronto('jutsus')) UVP_PACOTES.pedir('jutsus').then(ok => { if (ok && inp.value) doSearch(); });
   }
 }
 

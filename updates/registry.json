@@ -6,68 +6,64 @@
   "updatedAt": "2026-12-20T01:11:21.230Z",
   "installedComponents": {
     "public/game.html": {
-      "sha256": "04e02b761881e09472188a6f72c79ac7c4a2426678185ada11fcd574e83c191d",
-      "size": 63251
-    },
-    "src/App.tsx": {
-      "sha256": "6e6ed10911fe2d8196167a22c11ee42ef11a7822ece197fa2127ac7cf049d754",
-      "size": 398
+      "sha256": "69d87a5c053528634b394f11b1e073114967f87662d36d79d2ff57aeb1e54956",
+      "size": 63267
     },
     "public/js/01-state-and-world-catalogs.js": {
-      "sha256": "af42102782f458c8f5b2779b8441d677dfe3af5152fd6005d3b8c0540aae9a00",
-      "size": 155826
+      "sha256": "2a9bfeade7026bd4ef9bfc79cc326d0f2a8d89f76ef0adb13a3023dc2483c48c",
+      "size": 168026
     },
     "public/js/02-rules-and-power-catalogs.js": {
-      "sha256": "2ee04e5ac11644a5551473b85397e3837eff7525d285cc9cae76711952b2da8b",
-      "size": 389117
+      "sha256": "db12f70de3234b24d16a9caf63fd1703a763948bfcddd228c34200f7e858886b",
+      "size": 392824
     },
     "public/js/03-rules-authority.js": {
-      "sha256": "c19a96e9c8478fed3b5211243ee2ce37f22c1accf2b6f93a12a83182243a4fac",
-      "size": 88335
+      "sha256": "fc67fc192adf7340c1e036e84471780e0b504e520349a95ad0fbc1138dc0508c",
+      "size": 88497
     },
     "public/js/04-core-engines.js": {
-      "sha256": "40fd3ae9fbbc6b31c9a6251945f45cb2a7d0894dc37dcdca3ca228d43286438c",
-      "size": 95950
+      "sha256": "77d6719573ff3252cc886ec07c8b6f6734ae774afae640257bdbe7a2ce0565a2",
+      "size": 95985
     },
     "public/js/05-systemic-engines-v5.js": {
-      "sha256": "2606afeb3f9629419e087c2e3aa7131c81efb9b367898edca231f5c4ef56105d",
-      "size": 12356
+      "sha256": "3c6856a956babc3c54a7ab101b4b0016686d264516801f9249b957ef4cfc8beb",
+      "size": 11917
     },
     "public/js/06-voice-audio-engine.js": {
-      "sha256": "cd3eb7beabb70d3fb45292598d075e1882b70d45c9aacc524ab01d56c7928708",
-      "size": 86691
+      "sha256": "7d1e86501d3f04a166ad7adb66470b4e8c732d517a332b56cfab4cc6317581f8",
+      "size": 86592
     },
     "public/js/07-narrative-engine.js": {
-      "sha256": "d7c5040e8dc04181fb1349d67be40286cc1445b5beae389961e3898e8978c08d",
-      "size": 194117
+      "sha256": "a704a87da6686e97421fdd3ddcd7d86f6b15f3d0f6e4209272fd49547ee4e859",
+      "size": 198126
     },
     "public/js/08-ui-renderers.js": {
-      "sha256": "2002a88266e85f867c211dc7a3074d5d8f1cda5758ab9de053e6ea9cdffe8dab",
-      "size": 296301
+      "sha256": "5b6e96ab8469e05e1f39bec843ed3d1dc1aa30ace344a90bd36b219e27c0f49a",
+      "size": 316455
     },
     "public/js/09-hubs-and-architecture.js": {
-      "sha256": "947c72e47b60d7f03afd7a939438fc191ac6f0a13d059a52241378bf94805875",
-      "size": 197418
+      "sha256": "91976fd88626bef0db50e48f8fc418a3b143bf1390dccee9def10bd2b5657fc1",
+      "size": 198758
     },
     "public/js/10-app-bootstrap.js": {
-      "sha256": "c22b4e8b2e3ada237e8d61572dd94d5872325ac69cd5c405e003160a4622f107",
-      "size": 6020
+      "sha256": "648951c63334779c16f1e6333eaa99cd2718f2bc9c9044ed7f97086e2d89a2f7",
+      "size": 7386
     },
     "public/js/11-expansion-engines-v6.js": {
-      "sha256": "10cd4da857a281009bcdc1de286f1d660a3f371775ae6f53e1097f1d56f5a8c6",
-      "size": 565887
+      "sha256": "4a5315ae42fcdad722a1908c82242a2aec54aae26d61f0aad35ac7b51457f7e3",
+      "size": 585137
     },
     "public/js/12-core-infra-v5.js": {
-      "sha256": "79408300a8bb039cc44975cb0d2268d4ad197263def2672a297fb9e1194beefb",
-      "size": 214120
+      "sha256": "fe512edb7ad9682b20bab3361d12653d692cbaf581877ecf687024c5345ba529",
+      "size": 213752
     },
     "public/js/13-unified-ui-and-aliases.js": {
-      "sha256": "2ca4fb64696aa505625f87ca6f4026241de933c3c809edc8ff16331dc5e1eb1c",
-      "size": 41211
+      "sha256": "61ca8d32c5711181a36f4bdb4b76262a99b5914ab4f981da3972cda0d2a05adf",
+      "size": 35862
     },
     "public/js/14-illustrations.js": {
-      "sha256": "283a2d47039ddf12155cbc243a8e49ae0f23d8cc559b9cc14f52cd5853e9e4da",
-      "size": 34596
+      "sha256": "1ef47ceaa9eccf63d855453f30eae22f8402d568461052f2af6f910ab6d25c67",
+      "size": 35694
     }
   },
   "intentionalExclusions": [

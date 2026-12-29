@@ -1153,10 +1153,10 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (beats.contractDeliver) add('entrega', `Entregar em ${beats.contractDeliver.toName} o que o bando prometeu`, 'Serviço', 'Receber e encerrar a conta', 'O bando não sabe o que está entregando', 'Fazer parte disso', `O bando leva a encomenda até o lugar combinado em ${loc}.`, { type: 'arc_contract', choice: 'entregar' });
     (beats.prep || []).forEach(p => add('preparo-' + p.id, p.label, 'Mau pressentimento', `A gente de ${loc}`, 'Pode não ser nada, e pode chamar atenção', 'Tempo e sono', `${cap} olha ${loc} do convés, conta as lanternas e resolve não esperar.`, { type: 'arc_prep', prepId: p.id }));
     if (beats.rescue) add('resgate', `Tirar ${beats.rescue.name} da cela`, 'Resgate', 'Ninguém fica para trás', 'A guarda espera por isso', 'Sangue, se o alarme tocar', `O bando rodeia a prisão de ${loc} depois que as lanternas mudam de turno.`, { type: 'arc_rescue' });
-    if (beats.rescueVoyage) add('rumo-resgate', `Zarpar para ${beats.rescueVoyage.place}, onde ${beats.rescueVoyage.name} está preso`, 'Resgate', 'Ninguém fica para trás', 'Porto de Marinha', 'Dias de mar', `${cap} abre a carta na mesa e ninguém pergunta para onde.`, { type: 'arc_voyage', toCode: beats.rescueVoyage.code });
+    if (beats.rescueVoyage) add('rumo-resgate', beats.rescueVoyage.via ? `Zarpar para ${beats.rescueVoyage.via}, no caminho de ${beats.rescueVoyage.place}, onde ${beats.rescueVoyage.name} está preso` : `Zarpar para ${beats.rescueVoyage.place}, onde ${beats.rescueVoyage.name} está preso`, 'Resgate', 'Ninguém fica para trás', 'Porto de Marinha', 'Dias de mar', `${cap} abre a carta na mesa e ninguém pergunta para onde.`, { type: 'arc_voyage', toCode: beats.rescueVoyage.code });
     if (beats.truth) add('verdade', beats.truth.label, 'A verdade', 'Saber quem fez aquilo', 'Pergunta certa em ouvido errado', 'Mexer na ferida de alguém', `${cap} puxa um banco e pergunta baixo.`, { type: 'arc_truth' });
     if (beats.memberDeed) add('feito-tripulante', `Deixar ${beats.memberDeed.name} resolver por conta própria uma encrenca do cais`, 'Nome no mundo', `O nome de ${beats.memberDeed.name}`, 'Pode voltar machucado', 'Confiança', `${cap} cruza os braços e fica no navio. A encrenca é de ${beats.memberDeed.name}.`, { type: 'arc_member_deed', memberId: beats.memberDeed.id });
-    if (beats.voyage) add('rumo', `Zarpar rumo a ${beats.voyage.name}`, 'Rota', 'O próximo pedaço de mar', 'O mar de lá não perdoa erro', 'Dias de viagem', `${cap} marca ${beats.voyage.name} na carta com a ponta da faca.`, { type: 'arc_voyage', toCode: beats.voyage.code });
+    if (beats.voyage) add('rumo', beats.voyage.toward ? `Seguir a agulha até ${beats.voyage.name}, no caminho de ${beats.voyage.toward}` : `Zarpar rumo a ${beats.voyage.name}`, 'Rota', 'O próximo pedaço de mar', 'O mar de lá não perdoa erro', 'Dias de viagem', `${cap} marca ${beats.voyage.name} na carta com a ponta da faca.`, { type: 'arc_voyage', toCode: beats.voyage.code });
     return out;
   }
 
@@ -1195,6 +1195,28 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       outcome: `${cap} anda até o fim do porto, onde ficam os barcos que ninguém quis, e escolhe o menos torto.`,
       engineAction: { type: 'buy_boat' }
     };
+  }
+
+  /**
+   * Navegação e partes da ilha: a agulha, o revestimento ou a Pose Eterna que o porto vende e o bando pode
+   * pagar, e uma ruína, gruta ou vila escondida que ninguém do bando viu ainda.
+   */
+  function buildNavOptions(ctx) {
+    const { cap, loc, sceneNumber } = ctx;
+    const V = window.UVP_VOYAGE_ENGINE;
+    const out = [];
+    const story = !state.enginesV6.arc1 || state.enginesV6.arc1.status === 'concluido';
+    const gear = story && sceneNumber % 3 === 0 ? V.navShop().filter(g => g.kind !== 'gravarPose' && g.price <= Number(state.meta.berries)) : [];
+    if (gear.length) out.push(navGearOption(gear[0], cap, sceneNumber));
+    const part = story && sceneNumber % 3 === 2 ? V.partsHere().find(p => !p.exploredDay && p.supplies <= Number(state.meta.supplies)) : null;
+    if (part) out.push(islandPartOption(part, cap, loc, sceneNumber));
+    return out;
+  }
+  function navGearOption(g, cap, sceneNumber) {
+    return { id: `opt-${sceneNumber}-agulha`, label: g.kind === 'revestimento' ? 'Mandar revestir o casco para descer ao fundo' : `Comprar ${g.name}`, rumo: 'Navegação', prioridade: g.hint, risco: 'O bolso mais leve no próximo aperto', preco: formatBerries(g.price), outcome: `${cap} acha a oficina pelo barulho e põe o dinheiro no balcão.`, engineAction: { type: 'buy_nav_gear', gearId: g.id } };
+  }
+  function islandPartOption(p, cap, loc, sceneNumber) {
+    return { id: `opt-${sceneNumber}-parte-${p.id}`, label: `Deixar o cais de ${loc} e procurar ${p.name}`, rumo: p.label, prioridade: p.hint, risco: 'Dias longe do navio', preco: `${p.days} dia(s) e ${p.supplies}% dos mantimentos`, outcome: `${cap} divide a carga, amarra a bota e segue quem jura conhecer o caminho.`, engineAction: { type: 'explore_part', partId: p.id } };
   }
 
   /** Opções das culturas: o marco na ilha, o que acontece no porto e o boato que dá para seguir. */
@@ -1721,6 +1743,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (people && !ownShip && Number(state.meta.berries) >= SHIP_RULES.boatPrice && fresh([{ key: 'opcao-barco', text: 'barco' }], { rest: 4 })) options.push(boatOption(cap, sceneNumber));
     if (gov) options.push(...buildWarlordOptions(gov, { cap, sceneNumber }));
     if (people) options.push(...buildCraftOptions({ needsRespiro }, { cap, loc, sceneNumber }));
+    if (people) options.push(...buildNavOptions({ cap, loc, sceneNumber }));
     if (people) options.push(...buildPeopleOptions({ rare, hatHere, hatAhead, friend: people.mentorCandidateHere(), word: people.wordHere() }, { cap, loc, sceneNumber }));
     options.push(...buildCultureOptions({ mark: cultMark, event: cultEvent, ahead: cultAhead }, { cap, loc, sceneNumber }));
 
@@ -1830,12 +1853,14 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (!target || typeof fetch !== 'function') {
       return { ok: false, code: 'UNAVAILABLE', error: 'Cena ou fetch indisponível neste ambiente.' };
     }
-    const liveCtx = buildLiveNarrativeContext(typeof state !== 'undefined' ? state : null);
-    if (!liveCtx) return { ok: false, code: 'NO_STATE', error: 'Estado da campanha indisponível.' };
     const fromCampaign = target === state.currentScene;
     const askedFor = sceneKey();
+    // A enciclopédia só é baixada por quem pede a prosa da IA. Se ela não chegar, a cena vai sem os trechos.
+    if (typeof window !== 'undefined' && window.UVP_CODEX_UNICO) await window.UVP_CODEX_UNICO.carregar();
+    const liveCtx = buildLiveNarrativeContext(typeof state !== 'undefined' ? state : null);
+    if (!liveCtx) return { ok: false, code: 'NO_STATE', error: 'Estado da campanha indisponível.' };
 
-    // Códex único: trechos de lore ligados à cena (cultura e mar da ilha). Se a leitura ainda não chegou, a cena vai sem eles.
+    // Códex único: trechos de lore ligados à cena (cultura e mar da ilha).
     let codexLore = [];
     if (typeof window !== 'undefined' && window.UVP_CODEX_UNICO) {
       try { codexLore = window.UVP_CODEX_UNICO.trechosParaCena(state, 4).map(sanitizeNarrativeOutput).filter(Boolean); }
@@ -1928,6 +1953,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
   /** Intenções na ordem em que são conferidas. O verbo decide; o nome escolhe o alvo. */
   const FREE_INTENTS = [
     ['barco', /\b(compr|arranj|arrum|consegu|adquir)\w*\b.*\b(barco|navio|bote|veleiro|embarcacao)\b/],
+    ['navegacao', /\b(log pose|pose eterna|eternal pose|revest\w*|agulha)\b/],
+    ['parte', /\b(ruinas?|gruta|caverna|vila escondida|aldeia escondida)\b/],
     ['mantimentos', /\babastec\w*|\b(compr|encher|encho|repor)\w*\b.*\b(comida|agua|mantimento|viveres|provis|racao|racoes|despensa)/],
     ['mare', /\besper\w*\b.*\bmare\b/],
     ['tesouro', /\b(cofre|tesouro)\b/],
@@ -1941,7 +1968,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     ['explorar', /\b(explor|andar|ando|caminh|passe|trilha|subir|subo|reconhec|mapear)\w*/]
   ];
   const INTENT_TYPES = {
-    barco: ['buy_boat'], mantimentos: ['provisions'], mare: ['arc_wait_tide'], tesouro: ['arc_treasure'],
+    barco: ['buy_boat'], navegacao: ['buy_nav_gear'], parte: ['explore_part'], mantimentos: ['provisions'], mare: ['arc_wait_tide'], tesouro: ['arc_treasure'],
     treinar: ['train_power'], descansar: ['rest_respiro'], recrutar: ['recruit', 'seek_companion'], lutar: ['combat'],
     investigar: ['clue'], conversar: ['social', 'recruit', 'mentor_civil', 'give_word'], explorar: ['scout_place']
   };
@@ -2072,6 +2099,22 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         if (Number(state.meta.berries) < SHIP_RULES.boatPrice) return { ok: false, ask: `O barco mais barato do porto sai por ${formatBerries(SHIP_RULES.boatPrice)}, e a bolsa tem ${formatBerries(state.meta.berries)}. Até lá, dá para viajar de passagem dentro deste mar.` };
         const o = boatOption(cap, next);
         return viaOption(o);
+      }
+      if (intent === 'navegacao') {
+        const shop = window.UVP_VOYAGE_ENGINE.navShop();
+        const kind = /revest/.test(said) ? ['revestimento'] : /etern/.test(said) ? ['poseEterna', 'gravarPose'] : ['logPoseNovoMundo', 'logPose'];
+        const stock = shop.filter(g => kind.includes(g.kind));
+        const g = stock.find(x => optionHits({ label: x.name.replace(/^Pose Eterna de /, '') }, words) > 0) || stock[0];
+        if (!g) return { ok: false, ask: hasOwnShip() ? 'Este porto não tem isso para vender ao bando.' : 'Sem navio próprio, não há onde usar isso. Primeiro o barco.' };
+        if (Number(state.meta.berries) < g.price) return { ok: false, ask: `${g.name} custa ${formatBerries(g.price)}, e a bolsa tem ${formatBerries(state.meta.berries)}.` };
+        return viaOption(navGearOption(g, cap, next));
+      }
+      if (intent === 'parte') {
+        const kind = /ruina/.test(said) ? 'ruina' : /gruta|caverna/.test(said) ? 'gruta' : 'vila';
+        const p = window.UVP_VOYAGE_ENGINE.partsHere().find(x => x.kind === kind);
+        if (!p) return { ok: false, ask: 'Ninguém no cais ouviu falar de um lugar assim nesta ilha.' };
+        if (p.exploredDay) return { ok: false, ask: `${p.name} já foi vista de ponta a ponta.` };
+        return viaOption(islandPartOption(p, cap, state.meta.location || 'a ilha', next));
       }
       if (intent === 'mantimentos') return act(`${cap} acorda o dono do armazém.`, { type: 'provisions' });
       if (intent === 'treinar') {
@@ -2266,6 +2309,8 @@ const WORLD_SCENE_ACTIONS = {
     return r.ok ? { ok: true, prose: CRAFT_MATERIALS.items[r.matId].after, note: `${r.name}: ${r.qty} no porão.` } : r;
   },
   buy_boat: () => window.UVP_VOYAGE_ENGINE.buyBoat(),
+  buy_nav_gear: (ea) => window.UVP_VOYAGE_ENGINE.buyNavGear(ea.gearId),
+  explore_part: (ea) => window.UVP_VOYAGE_ENGINE.explorePart(ea.partId, { inScene: true }),
   set_sail: (ea) => {
     const r = window.UVP_VOYAGE_ENGINE.startVoyage(null, ea.toCode, false);
     if (!r.ok) return r;
