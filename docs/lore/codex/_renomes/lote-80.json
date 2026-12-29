@@ -200,6 +200,106 @@
     "RUN-HAB-garen-coragem": {
       "nome": "Casca de Veterano",
       "trocar": []
+    },
+    "RUN-HAB-garen-julgamento": {
+      "nome": "Peneira de Espadão",
+      "trocar": []
+    },
+    "RUN-HAB-garen-justica-demaciana": {
+      "nome": "Descida do Cutelo Claro",
+      "trocar": []
+    },
+    "RUN-HAB-gnar-furia-genetica": {
+      "nome": "Sangue Subindo ao Topo",
+      "trocar": []
+    },
+    "RUN-HAB-gnar-bumerangue-pedregulho": {
+      "nome": "Osso de Ida e Volta / Matacão",
+      "trocar": []
+    },
+    "RUN-HAB-gnar-hiperativo-safanao": {
+      "nome": "Pique de Três / Tapão de Tronco",
+      "trocar": []
+    },
+    "RUN-HAB-gnar-pirueta-encontrao": {
+      "nome": "Quique Leve / Trombada de Rocha",
+      "trocar": []
+    },
+    "RUN-HAB-gnar-gnar": {
+      "nome": "Arrasto até a Amurada",
+      "trocar": []
+    },
+    "RUN-HAB-gragas-happy-hour": {
+      "nome": "Talagada de Intervalo",
+      "trocar": []
+    },
+    "RUN-HAB-gragas-jogar-o-barril": {
+      "nome": "Tonel de Fermentar",
+      "trocar": []
+    },
+    "RUN-HAB-gragas-furia-da-bebedeira": {
+      "nome": "Gole de Couro Grosso",
+      "trocar": []
+    },
+    "RUN-HAB-gragas-barrigada": {
+      "nome": "Pançada de Aríete",
+      "trocar": []
+    },
+    "RUN-HAB-gragas-barril-explosivo": {
+      "nome": "Estouro de Adega",
+      "trocar": []
+    },
+    "RUN-HAB-graves-nova-destino": {
+      "nome": "Bacamarte de Dois Tiros",
+      "trocar": []
+    },
+    "RUN-HAB-graves-fim-da-linha": {
+      "nome": "Rastilho de Rebote",
+      "trocar": []
+    },
+    "RUN-HAB-graves-cortina-de-fumaca": {
+      "nome": "Lata de Piche Úmido",
+      "trocar": []
+    },
+    "RUN-HAB-graves-saque-rapido": {
+      "nome": "Deslize de Municiar",
+      "trocar": []
+    },
+    "RUN-HAB-graves-efeito-colateral": {
+      "nome": "Coice de Demolição",
+      "trocar": []
+    },
+    "RUN-HAB-gwen-mil-retalhos": {
+      "nome": "Pesponto de Puxar Fôlego",
+      "trocar": []
+    },
+    "RUN-HAB-gwen-corte-e-recorte": {
+      "nome": "Tesourada de Miolo",
+      "trocar": []
+    },
+    "RUN-HAB-gwen-nevoa-sagrada": {
+      "nome": "Redoma de Linha Fina",
+      "trocar": []
+    },
+    "RUN-HAB-gwen-avanco-afiado": {
+      "nome": "Corrida de Carretel",
+      "trocar": []
+    },
+    "RUN-HAB-gwen-ponto-cruz": {
+      "nome": "Saraivada de Agulhas",
+      "trocar": []
+    },
+    "RUN-HAB-hecarim-caminho-da-guerra": {
+      "nome": "Embalo de Casco Frio",
+      "trocar": []
+    },
+    "RUN-HAB-hecarim-enfurecido": {
+      "nome": "Alabarda de Roda Curta",
+      "trocar": []
+    },
+    "RUN-HAB-hecarim-espirito-do-pavor": {
+      "nome": "Aro de Bafo Verde",
+      "trocar": []
     }
   }
 }

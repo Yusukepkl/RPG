@@ -1358,178 +1358,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-garen-julgamento — Julgamento (Garen E)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · campeão: Garen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Gira o corpo maciço como um pião de aço com a espada estendida em volta, fatiando todos que o cercam várias vezes; o alvo mais próximo recebe o fio cheio e tem a couraça gasta após voltas repetidas.
-**Custo e limite:** O giro reduz a capacidade de reagir com outros golpes enquanto a lâmina roda e não alcança quem foge para longe; contra oponentes móveis que empurram para trás, Garen roda sozinho no vazio.
+**Efeito narrativo:** Roda o tronco pesado com a espada estendida feito pá de moinho, retalhando quem fecha o cerco ao redor; o alvo mais colado sente o fio cheio e perde rigidez na couraça depois de várias voltas.
+**Custo e limite:** Enquanto gira, não consegue emendar outro golpe e não alcança quem abre distância; diante de rival ligeiro que empurra para longe, Garen vira pião rodando no vento.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Garen#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-garen-justica-demaciana — Justiça Demaciana (Garen R)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: A · campeão: Garen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue o braço apontando um rival já surrado e faz desabar sobre ele uma espada colossal de aço claro que rasga blindagem sem cerimônia e golpeia tanto mais brutal quanto menos fôlego resta à presa.
-**Custo e limite:** A lâmina cai apenas sobre um corpo escolhido e pede proximidade firme para cravar o veredito; despejada cedo contra quem ainda guarda vigor pleno, deixa a vítima de pé e queima o trunfo inteiro.
+**Efeito narrativo:** Aponta o braço para um oponente já moído de apanhar e faz desabar sobre ele um cutelo enorme de aço claro que atravessa blindagem sem pedir licença e pesa ainda mais conforme falta fôlego à vítima.
+**Custo e limite:** Só cai em cima de um único corpo e cobra proximidade segura para cravar a sentença; soltar cedo contra alguém inteiro deixa a presa de pé e joga fora a melhor carta.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Garen#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-gnar-furia-genetica — Fúria Genética (Gnar P)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: D · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada golpe trocado aquece o sangue do pequeno caçador até a raiva transbordar: então ele cresce numa fera peluda gigantesca com ossos grossos, alcance bruto e fôlego ampliado, voltando ao porte miúdo cansado quando o surto esfria.
-**Custo e limite:** A transformação dispara quando a fúria enche e não espera a hora ideal do bando; em forma gigante o passo pesa e, logo após encolher, o corpo recusa acumular raiva nova por um período curto.
+**Efeito narrativo:** Cada troca de pancada esquenta o sangue do caçador miúdo até a raiva derramar: o corpo estica numa fera peluda de ossos grossos, braço longo e couro duro, voltando ao tamanho pequeno e esbaforido quando a fervura passa.
+**Custo e limite:** A virada dispara assim que o sangue ferve, sem esperar a hora boa da briga; gigante ele caminha pesado, e ao murchar de volta recusa juntar raiva nova por um trecho curto.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Gnar#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-gnar-bumerangue-pedregulho — Bumerangue / Pedregulho (Gnar Q)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: C · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pequeno, atira um bumerangue de osso que fere, desacelera e curva de volta para a mão apanhá-lo mais rápido; gigante, arranca um pedregulho enorme do chão e lança reto, podendo catar a pedra caída para atirar outra logo.
-**Custo e limite:** Perder o retorno do osso ou deixar o rochedo longe atrás das costas alonga bastante o intervalo até o próximo arremesso; em corredores apinhados, tropas menores travam o impacto antes do alvo desejado.
+**Efeito narrativo:** Pequeno, atira um osso curvo que fere, arrasta a bota e volta rodando para a mão apanhar mais cedo; grandalhão, arranca um matacão do chão e manda reto, podendo recolher a pedra caída para outro lançamento rápido.
+**Custo e limite:** Perder a volta do osso ou largar a rocha longe demais atrás das costas estica bastante a espera; em passarela cheia, marujo menor segura a pancada antes do alvo que importa.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Gnar#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-gnar-hiperativo-safanao — Hiperativo / Safanão (Gnar W)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: C · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Na forma miúda, cada terceira pancada ou bumerangue estoura energia feroz sob a pele e acende corrida leve nos pés; como gigante, ergue as patas dianteiras e despeja um safanão em faixa reta que deixa inimigos tontos.
-**Custo e limite:** Pequeno exige manter três toques seguidos no mesmo rival sem perder a cadência; já o safanão gigante ergue os braços por um momento visível, dando brecha para espadachins rolarem para fora da trilha.
+**Efeito narrativo:** No porte miúdo, cada terceiro golpe ou arremesso estoura ímpeto quente nos músculos e embala corrida ligeira; gigante, levanta as duas patas e baixa um tapão numa faixa reta que deixa o alvo vendo estrelas.
+**Custo e limite:** Pequeno depende de cravar três toques sem quebrar a cadência no mesmo oponente; já o tapão gigante levanta os braços à mostra, dando folga para quem se joga para fora do eixo.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Gnar#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-gnar-pirueta-encontrao — Pirueta / Encontrão (Gnar E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: C · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Pequeno, salta em pirueta leve que quica mais longe se tocar cabeça, barril ou aliado no meio do voo — disparando a transformação já no ar se a raiva bater no topo; gigante, avança num encontrão pesado que estremece a área de queda.
-**Custo e limite:** A pirueta perde o segundo salto se errar o apoio, e o encontrão enorme é lento para corrigir rota; cair dentro de uma roda fechada logo após encolher deixa a criatura pequena cercada sem couro grosso.
+**Efeito narrativo:** Pequeno, dá um salto ágil que quica mais longe ao pisar em cabeça, barrica ou companheiro no caminho — virando fera já no ar se a raiva bater no talo; gigante, atira o corpanzil num encontrão que balança o chão inteiro.
+**Custo e limite:** Errar o apoio corta o segundo quique e o encontrão enorme não vira rota no meio do voo; aterrissar no centro do cerco logo na hora de encolher deixa o miúdo sem couro grosso para aguentar.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Gnar#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-gnar-gnar — GNAR! (Gnar R)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: B · campeão: Gnar · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Apenas em forma gigante, abre os braços peludos e arremessa todos os inimigos por perto numa mesma direção escolhida; quem bate com as costas em parede, tronco ou amurada sofre choque brutal e cai tonto no chão.
-**Custo e limite:** Em praça aberta longe de obstáculos sólidos, o empurrão só joga os rivais adiante sem atordoar de verdade; esperar demais fora da transformação desperdiça a janela e reduz tudo a rosnado curto.
+**Efeito narrativo:** Só enquanto gigante, abre os braços compridos e joga todo mundo por perto na direção escolhida; quem bate as costas em parede, tronco ou amurada de navio leva tranco pesado e desaba zonzo no tabuado.
+**Custo e limite:** Em praça aberta sem madeira ou rocha para esbarrar, o empurrão só espalha os rivais sem tontear direito; enrolar fora da forma grande gasta a janela e vira apenas berro rouco.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Gnar#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-gragas-happy-hour — Happy Hour (Gragas P)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 1 · rank: D · campeão: Gragas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sempre que apronta uma manobra com o tonel, Gragas vira um gole fundo da mistura gelada de Freljord. O calor alcoólico aquece o peito, estanca escoriações leves e devolve o fôlego no meio da briga.
-**Custo e limite:** O barril não rende milagre seguido; depois do gole, o estômago e o próprio casco pedem um bom respiro antes que outra talagada surta efeito.
+**Efeito narrativo:** Depois de armar qualquer travessura com o tonel, Gragas entorna um gole fundo de bebida gelada de Freljord. O calor desce pelo peito, fecha arranhão raso e levanta o ânimo bem no meio da baderna.
+**Custo e limite:** Nem barril cheio faz milagre seguido; após cada golada, a barriga e as tábuas do tonel cobram um respiro bom antes do próximo trago render efeito.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Gragas#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-gragas-jogar-o-barril — Jogar o Barril (Gragas Q)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · campeão: Gragas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Gragas rola o tonel cheio até o trecho escolhido, onde o líquido começa a ferver e estufar as aduelas de madeira. Estourado às pressas ele já empapa e arrasta o passo de quem tá perto; se fermentar até a tampa ranger, explode em espuma grossa que castiga o grupo e trava ainda mais as pernas.
-**Custo e limite:** Quem repara no tonel inchando no chão desvia a tempo da poça, e o cheiro forte de cerveja derramada deixa claro onde Gragas quer fechar a rua.
+**Efeito narrativo:** Gragas rola o tonel até o canto escolhido, onde o líquido borbulha e estufa os aros de ferro. Aberto cedo já ensopa e segura as pernas de quem está por perto; deixando fermentar até o tampo chiar, estoura espuma grossa que castiga o bando e trava bem mais o passo.
+**Custo e limite:** Quem nota o casco inchando no assoalho escapa fora da poça a tempo, e o cheiro azedo de cevada entrega de cara onde Gragas quer interditar a rua.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Gragas#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-gragas-furia-da-bebedeira — Fúria da Bebedeira (Gragas W)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 2 · rank: C · campeão: Gragas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O cervejeiro inclina o barril sobre os ombros e sorve um trago longo que amortece parte das pancadas enquanto o rosto fica vermelho. Em seguida, o próximo encontro desce com um golpe de tonel pesado que esmaga o alvo e respinga impacto nos vizinhos.
-**Custo e limite:** Durante a golada ele anda devagar e sem guarda no rosto; quem segura um empurrão certeiro ou espera a fervura baixar escapa do tranco pesado.
+**Efeito narrativo:** O tonel sobe ao ombro para um trago comprido que amortece parte das porradas enquanto as bochechas esquentam. Logo depois, a próxima pancada cai com a barriga da pipa cheia, moendo o alvo e sacudindo quem encosta ao lado.
+**Custo e limite:** Enquanto engole o gole ele caminha mole e com o queixo aberto; empurrão na hora certa ou esperar a fervura esfriar tira o peso da batida.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Gragas#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-gragas-barrigada — Barrigada (Gragas E)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 3 · rank: C · campeão: Gragas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Gragas firma as botas e dispara de barriga estufada como um aríete de carne e madeira. Ao trombar no primeiro obstáculo, projeta o rival para trás e sacode todo mundo comprimido ao lado com um tranco de tirar o ar.
-**Custo e limite:** O primeiro corpo ou escombro no caminho interrompe a arrancada inteira, então um tanque bem plantado segura o choque antes que ele alcance quem está atrás.
+**Efeito narrativo:** Gragas firma o salto das botas e dispara de barriga para frente feito aríete de pipa e carne. Ao trombar no primeiro sujeito, joga o alvo para trás e sacode todo mundo prensado junto com um tranco de esvaziar o pulmão.
+**Custo e limite:** Qualquer corpo parrudo ou caixote atravessado segura a arrancada toda, deixando um escudo bem plantado engolir o baque antes da retaguarda.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Gragas#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-gragas-barril-explosivo — Barril Explosivo (Gragas R)
 `sistema: ferro_negro · escola: Clãs de Guerra de Freljord · estágio: 5 · rank: B · campeão: Gragas · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com os dois braços, Gragas lança seu tonel de guerra num arco alto até o coração do bando rival. No impacto, a tampa salta e o estouro de bebida e estilhaços arremessa todo mundo para longe do centro da cratera, desmontando qualquer formação cerrada.
-**Custo e limite:** O voo alto dá margem pra quem olha pro céu tentar rolar fora da zona de queda, e um arremesso torto pode jogar o inimigo justo pro abrigo dos aliados dele.
+**Efeito narrativo:** Com os dois braços, Gragas joga o tonel de reserva num arco alto direto no miolo do bando inimigo. Ao bater, a tampa voa e o estouro de bebida e estilhaço empurra todo mundo longe do centro, abrindo qualquer formação fechada.
+**Custo e limite:** O voo alto deixa quem vigia o céu rolar fora da marca de queda, e mira torta pode até empurrar o freguês para o colo seguro dos aliados dele.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Gragas#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-graves-nova-destino — Nova Destino (Graves P)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: D · campeão: Graves · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A espingarda Destino cospe um leque largo de chumbo grosso que rasga tudo à queima-roupa e chega a empurrar alvos mais leves quando os balins acertam em cheio. A coronha pesada treme no ombro e deixa cheiro de pólvora preta no ar.
-**Custo e limite:** O tambor carrega apenas dois cartuchos antes de obrigar Graves a abrir o cano e municiar de novo; além disso, troncos, caixotes ou o primeiro corpo na frente seguram a chumbada inteira.
+**Efeito narrativo:** O bacamarte pesado cospe um leque aberto de chumbo grosso que rasga tudo de perto e ainda joga alvo leve para trás quando os balins batem cheios. A coronha soca o ombro e espalha fumaça azeda de pólvora.
+**Custo e limite:** Só cabem dois cartuchos no cano antes de Graves precisar abrir a trava e municiar outra vez; tronco, barril ou o primeiro peito na frente engolem a chumbada inteira.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Graves#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-graves-fim-da-linha — Fim da Linha (Graves Q)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Graves · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Graves dispara uma carga de pólvora que corre rente ao chão em linha reta e arma duas pontas laterais ao fim do percurso. Pouco depois o rastilho estoura de ponta a ponta, mas se bater direto numa parede sólida a explosão volta sem demora e varre o corredor inteiro.
-**Custo e limite:** Em campo aberto há uma pausa curta antes do estouro que permite pular para o lado, e o clarão denuncia a mira antes mesmo da fumaça subir.
+**Efeito narrativo:** Graves solta uma carga de pólvora que corre rente ao assoalho e arma duas pontas para os lados no fim do caminho. Pouco depois o rastilho explode de ponta a ponta — e se bater em parede firme, volta na hora varrendo o corredor inteiro.
+**Custo e limite:** Em cais aberto sobra uma pausa curta antes do pipoco para pular de lado, e o clarão denuncia a mira antes da fumaça subir.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Graves#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-graves-cortina-de-fumaca — Cortina de Fumaça (Graves W)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: C · campeão: Graves · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Graves arremessa uma lata de piche e pólvora úmida que arrebenta num anel espesso de neblina negra. Quem fica lá dentro perde de vista tudo além do próprio braço, sente o peito arder e anda tropeçando na saída.
-**Custo e limite:** A nuvem cobre só um pedaço estreito da rua e não segura quem dá um passo largo pra fora do aro, enquanto a lata voa em curva visível pelo ar.
+**Efeito narrativo:** Graves joga uma lata de piche e pólvora molhada que rebenta num aro espesso de fumaceira preta. Quem fica ali dentro não enxerga um palmo à frente, arde a garganta e sai tropeçando.
+**Custo e limite:** A nuvem tampa apenas um trecho estreito da viela e não amarra quem dá passo largo para fora, além de a lata descrever arco fácil de acompanhar pelo ar.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Graves#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-graves-saque-rapido — Saque Rápido (Graves E)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: C · campeão: Graves · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Num deslize lateral de bota, Graves sai da linha de tiro ao mesmo tempo em que empurra um cartucho novo direto pra culatra. Cada avanço firme no meio da troca enrijece a postura dele contra pancadas de perto.
-**Custo e limite:** A arrancada cobre pouca distância e concentra firmeza apenas contra aço e soco frontal, deixando o peito vulnerável a feitiços pesados e ataques vindos de longe.
+**Efeito narrativo:** Num deslize curto de lado, Graves sai da mira inimiga enquanto soca um cartucho novo na culatra. Cada avanço teimoso no meio da trocação endurece a postura contra aço e pancada de perto.
+**Custo e limite:** O arranco vence poucos palmos e firma o couro só contra porrada e corte frontal, deixando o peito macio para magia pesada e bala vinda de longe.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Graves#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-graves-efeito-colateral — Efeito Colateral (Graves R)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 5 · rank: B · campeão: Graves · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Graves encaixa um cartucho colossal de demolição e puxa o gatilho, jogando o próprio corpo para trás com o coice brutal. O projétil explode ao atingir o primeiro alvo ou no fim da corrida e abre um leque ardente de estilhaços que varre quem estiver escondido atrás.
-**Custo e limite:** O tranco do coice o afasta da briga e pode até colocá-lo mal posicionado, além de o tiro único passar direto se o alvo der um passo esperto para a lateral.
+**Efeito narrativo:** Graves enfia um cartucho de quebrar convés e puxa o gatilho, sendo jogado para trás pelo coice bruto. A carga estoura no primeiro corpo ou no fim da linha e abre um leque de estilhaço ardente atrás do alvo.
+**Custo e limite:** O tranco joga o atirador para trás e pode colocá-lo em canto ruim; além disso, o tiro único passa direto se o rival escorrega meio passo para o lado.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Graves#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-gwen-mil-retalhos — Mil Retalhos (Gwen P)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 1 · rank: C · campeão: Gwen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada estocada das tesouras gigantes ou picada de agulha de Gwen deixa um brilho azul-pálido que desfia o vigor até de adversários encouraçados. Parte dessa costura espiritual volta para o corpo de pano e linha dela, fechando arranhões durante a troca.
-**Custo e limite:** Sem acertar golpes seguidos em carne viva, o fio não puxa nada de volta e ela sente o cansaço rápido contra quem mantém distância.
+**Efeito narrativo:** Cada corte das tesouras enormes ou picada de agulha de Gwen deixa um brilho azulado que desfia o fôlego até de rival encouraçado. Parte dessa linha espiritual retorna para o corpo costurado dela, fechando arranhão enquanto briga.
+**Custo e limite:** Longe de carne viva para cortar seguido, o fio volta vazio e o cansaço bate ligeiro diante de quem segura distância.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Gwen#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-gwen-corte-e-recorte — Corte e Recorte (Gwen Q)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 2 · rank: B · campeão: Gwen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Gwen bate as lâminas em sequência veloz num cone curto à sua frente, multiplicando as tesouradas conforme acumula embalo dos golpes anteriores. A costura exata no meio da faixa rasga armadura pesada e solta fagulhas de névoa azul.
-**Custo e limite:** Ela precisa plantar os pés para abrir e fechar a tesoura, o que dá brecha para um inimigo ágil escorregar pra fora do eixo central onde o corte dói de verdade.
+**Efeito narrativo:** Gwen bate as lâminas em sequência num cone curto à frente, aumentando o número de tesouradas quanto mais ritmo juntou antes. A costura reta no meio da faixa morde placa grossa e espalha fagulha clara.
+**Custo e limite:** Precisa cravar os pés para abrir e fechar o ferro, dando brecha para oponente ligeiro sair do eixo central onde o corte pesa de verdade.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Gwen#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-gwen-nevoa-sagrada — Névoa Sagrada (Gwen W)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 2 · rank: B · campeão: Gwen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma cúpula redonda de névoa luminosa se fecha em torno da costureira, enrijecendo suas defesas e aparando setas, tiros e encantamentos arremessados do lado de fora. Quando Gwen dá o primeiro passo para longe da borda, o domo inteiro desliza atrás dela.
-**Custo e limite:** Qualquer lutador que cruze a cortina e entre no círculo toca nela sem obstáculo, e a proteção acompanha o deslocamento dela apenas uma vez antes de se desfazer.
+**Efeito narrativo:** Uma cúpula clara de neblina sobe em volta da costureira, endurecendo a guarda e desviando flecha, bala e feitiço vindos de fora. Quando Gwen dá o primeiro passo para fora da borda, o domo escorrega junto atrás dela.
+**Custo e limite:** Qualquer briguento que entre no círculo encosta nela sem empecilho, e a cúpula só acompanha a caminhada uma vez antes de sumir no ar.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Gwen#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-gwen-avanco-afiado — Avanço Afiado (Gwen E)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 3 · rank: B · campeão: Gwen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Gwen dispara sobre um fio tenso de costura, embalando o giro das mãos para cortar mais depressa e alongar o alcance das duas metades da tesoura. O tecido estala baixo a cada estocada curta.
-**Custo e limite:** O salto é modesto e exige voltar ao corpo a corpo rápido; se errar a aproximação e não alcançar nenhum alvo, a cadência esfria logo.
+**Efeito narrativo:** Gwen escorrega sobre um fio esticado, acelerando o pulso para bater a tesoura mais depressa e esticar o alcance das duas pontas. O tecido assobia baixo a cada estocada curta.
+**Custo e limite:** O deslocamento é curto e pede retorno imediato ao combate colado; errar a distância e não raspar em ninguém esfria logo a cadência.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Gwen#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-gwen-ponto-cruz — Ponto-Cruz (Gwen R)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 5 · rank: A · campeão: Gwen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Gwen ergue o pulso e dispara agulhas compridas de luz pálida em três levas crescentes: primeiro uma, depois um leque estreito e por fim uma saraivada densa. As pontas atravessam filas inteiras, travam os calcanhares de quem é espetado e ainda puxam vigor de volta para ela.
-**Custo e limite:** Para soltar a leva seguinte ela precisa manter o ritmo acertando golpes entre uma rajada e outra; errar o alinhamento fino joga fora as pontas num terreno vazio.
+**Efeito narrativo:** Gwen levanta a mão e manda agulhas longas de brilho pálido em três levas maiores: primeiro uma, depois um leque fino e por fim um chuveiro fechado. As pontas varam fila inteira, pesam as botas acertadas e ainda devolvem vigor para ela.
+**Custo e limite:** Para liberar a leva seguinte precisa manter a pressão acertando golpe entre uma rajada e outra; torto na mira, joga o feixe de ferro no piso vazio.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Gwen#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-hecarim-caminho-da-guerra — Caminho da Guerra (Hecarim P)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: B · campeão: Hecarim · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O metal frio da alabarda de Hecarim absorve o embalo da própria galopada. Quanto mais rápidos os cascos batem no chão e levantam lama cinzenta, mais pesado e cortante desce o fio da lâmina espectral.
-**Custo e limite:** Enquanto está parado, preso em corrente ou arrastando os cascos no barro espesso, o golpe perde toda aquela fúria de carga.
+**Efeito narrativo:** O ferro gelado da alabarda de Hecarim guarda o embalo da própria galopada. Quanto mais forte os cascos batem no chão levantando barro cinza, mais pesado desce o fio da lâmina.
+**Custo e limite:** Parado, amarrado em corrente ou patinando na lama grossa, o braço perde toda a vantagem da corrida.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Hecarim#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-hecarim-enfurecido — Enfurecido (Hecarim Q)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Hecarim · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O cavaleiro semeia pavor girando a alabarda num arco raso e sibilante ao redor dos flancos. Cada corte que acha carne acelera o ritmo do pulso seguinte e deixa o aço ainda mais voraz em brigas demoradas.
-**Custo e limite:** O arco alcança apenas quem encosta nos cascos; se o inimigo se afastar por um instante, a fúria acumulada desmancha no ar.
+**Efeito narrativo:** O cavaleiro rueda a alabarda num arco baixo e chiante em torno dos flancos. Cada corte que morde carne apressa o pulso seguinte e deixa o ferro mais voraz em peleja comprida.
+**Custo e limite:** O aço alcança só quem encosta nos cascos; se o rival descola um instante, o embalo acumulado escapa sem deixar rastro.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Hecarim#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-hecarim-espirito-do-pavor — Espírito do Pavor (Hecarim W)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Hecarim · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma névoa verde-escura gira em torno da carapaça de Hecarim, mordendo a pele dos oponentes presos dentro do círculo e engrossando a resistência da armadura. O tormento de quem apanha ali dentro alimenta o fôlego do próprio cavaleiro.
-**Custo e limite:** O manto só dura um trecho curto da investida e quase não rende sustento se o bando inimigo se abrir e negar alvo perto do anel.
+**Efeito narrativo:** Um vapor esverdeado roda ao redor da carapaça de Hecarim, beliscando a pele de quem fica dentro do aro e engrossando o ferro da armadura. O suor de quem apanha ali alimenta o alento do próprio cavaleiro.
+**Custo e limite:** O manto segura só um trecho curto da carga e quase não rende sustento se o bando se abre e foge para longe do círculo.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Hecarim#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-hecarim-ataque-devastador — Ataque Devastador (Hecarim E)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: A · campeão: Hecarim · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
