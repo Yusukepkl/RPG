@@ -1308,328 +1308,328 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CAM-pantheon — Pantheon
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: SS · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Guerreiro mortal de Targon que retomou o próprio corpo depois que o deus da guerra tombou, marchando agora pelas ilhas para lembrar a todos a força humana comum.
-**Aparência:** Homem musculoso de cicatriz larga no peito descoberto, elmo espartano com crina azul, capa vermelha surrada, escudo redondo amassado e lança comprida acesa.
+**Papel:** Guerreiro de carne e osso que recuperou as rédeas do próprio corpo quando um antigo senhor da guerra tombou lá em cima, descendo a serra para lembrar aos portos o valor de gente comum.
+**Aparência:** Homem atarracado e maduro de pele curtida de sol, barba cheia grisalha aparada rente ao maxilar, colete de couro acolchoado sobre camisa de linho manchada de cal, braçadeiras de latão amassado, pique de freixo envolto em sisal e um broquel quadrado de madeira chapada de ferro.
 **Ilha:** Escadaria da Escalada
-**Facção:** Guerreiro humano de Targon
+**Facção:** Guerreiro da encosta de Monte Targon
 **Escola e sistema:** Ordem Solari (`ferro_negro`)
-**Laços:** Atreus, guerreiro mortal da tribo Rakkor em Monte Targon que retomou o corpo depois que Aatrox matou o Aspecto da Guerra; guarda lealdade à memória do amigo Pylas e à viúva Iula, despreza os deuses de Targon e enfrenta Aatrox, Xerath e Viego.
-**Voz:** Grave, teimosa e inspiradora sem parecer discurso de nobre, fala de pão quente, queda e levantar mais uma vez. Firma o escudo na frente do peito e finca o calcanhar na terra.
-**Fonte:** lol-ddragon/16.24.1/Pantheon
-- "Não interessa quantos deuses olham lá de cima; quem segura a vela na tempestade é gente de carne que sangra."
-- "Caiu no chão do convés? Limpa o sal da boca e levanta de novo — enquanto respirar, a luta não fechou."
+**Laços:** Mortal da encosta de Monte Targon que retomou o próprio corpo depois que Aatrox derrubou o antigo patrono da guerra; mantém dívida de lealdade com Iula e com a memória do velho companheiro de trincheira, desconfia dos templos do cume e enfrenta Aatrox, Xerath e Viego sempre que ameaçam gente sem escudo.
+**Voz:** Grave, teimosa e sem pose de nobre, compara briga de cais a amassar pão em manhã fria. Firma o broquel na linha do peito e finca o calcanhar nas tábuas como quem ancora bote.
+**Fonte:** criação do jogo
+- "Quem manda lá no topo nunca remendou vela rasgada no vento forte. Aqui embaixo, é quem sangra e segura a corda que salva o barco."
+- "Foi pro chão do trapiche? Cospe a água salgada, junta o fôlego e fica de pé — enquanto o pulmão puxar ar, a conta não fechou."
 
 ## RUN-CAM-poppy — Poppy
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Yordle modesta de Demacia que carrega um martelo gigantesco procurando pelo reino inteiro o herói digno da arma sem jamais desconfiar que ela mesma é a dona.
-**Aparência:** Yordle baixinha de duas marias-chiquinhas loiras grossas, armadura azul e dourada bem gasta nas bordas e um martelo enorme maior que o dobro da sua altura.
+**Papel:** Guerreira baixinha e modesta que carrega uma marreta colossal pelos portos de Demacia procurando alguém à altura da ferramenta, sem nunca notar que o cabo só encaixa direito na mão dela.
+**Aparência:** Mulher miúda de cabelo castanho-ruivo cortado em tigela sob boné de feltro marrom, avental de ferreira reforçado com tiras de bronze fosco, botas largas ferradas nas biqueiras e uma marreta de carpintaria naval tão comprida que atravessa as costas dela como mastro de bote.
 **Ilha:** Alta Prata
 **Facção:** Vanguarda Destemida de Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Yordle devotada a Demacia que herdou o martelo do fundador Orlon sem perceber ser ela própria a heroína prometida; estima os soldados da Vanguarda Destemida e os ideais de Garen e Jarvan IV, enfrentando invasores noxianos e feras nas fronteiras.
-**Voz:** Direta, humilde e cheia de boa vontade prática, muda de assunto toda vez que alguém tenta chamá-la de heroína. Apoia o cabo do martelo no ombro com facilidade absurda.
-**Fonte:** lol-ddragon/16.24.1/Poppy
-- "Eu? Herói nada, só tô segurando o martelo até achar alguém bem alto e corajoso pra entregar!"
-- "Se aqueles saqueadores continuarem empurrando o velho do cais, vou ter que dar um empurrãozinho neles até a outra ilha."
+**Laços:** Defensora teimosa da Vanguarda Destemida de Demacia que herdou a marreta pesada de um velho construtor naval sem aceitar que é a dona verdadeira da peça; preza a disciplina de Garen e as ordens de Jarvan IV, espantando salteadores e feras das praias de Alta Prata.
+**Voz:** Franca, humilde e ligeira na resposta prática, muda de assunto toda vez que alguém lhe chama de campeã. Joga o cabo pesado da marreta no ombro como se fosse remo seco.
+**Fonte:** criação do jogo
+- "Eu? Salvar porto não é mérito meu, só tô guardando a marreta pro sujeito alto e valente que souber usar isso aqui."
+- "Se aqueles dois largarem de empurrar o carpinteiro do cais, ninguém vai parar lá no outro lado da baía."
 
 ## RUN-CAM-pyke — Pyke
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: nen · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Arpoador afogado em Águas de Sentina que voltou das profundezas com uma lista sem fim de capitães traidores que nunca encolhe, não importa quantos nomes risque.
-**Aparência:** Homem magro de pele acinzentada pela água funda, bandana escura cobrindo a boca, olhos acesos em verde pálido, ombreiras de osso de monstro e arpão curto na mão.
+**Papel:** Arpoador afogado em Águas de Sentina que voltou das águas fundas com um rolo de nomes de capitães traidores que nunca fica menor, não importa quantas dívidas ele risque.
+**Aparência:** Sujeito alto e esquelético de casaco oleado amarelo-sujo pingando salmoura, chapéu mole de pescador caído sobre a testa, barba rala com cracas presas, olhos fundos amarelos como sebo de vela e um croque enferrujado atado ao pulso por corrente curta.
 **Ilha:** Docas do Matadouro
 **Facção:** Bando do Tubarão-Fantasma (Caçadores de Pyke)
 **Escola e sistema:** Votos de Caça e Recompensa (`nen`)
-**Laços:** Ex-arpoador da Baía da Matança abandonado à morte no ventre de um jaull-peixe em Águas de Sentina; guiado pela lista infindável das profundezas, caça capitães e contramestres do porto, embora tenha lutado provisoriamente com Illaoi, Miss Fortune, Braum, Ahri e Yasuo contra Viego.
-**Voz:** Sibilante, paranoica e afiada, cheira a maré baixa e sempre suspeita que o próximo nome da lista está na frente dele. Desenrola um papel encharcado e risca a ponta do arpão na madeira.
-**Fonte:** lol-ddragon/16.24.1/Pyke
-- "Teu rosto me parece familiar... espera aí que vou conferir se o teu nome já subiu pro topo da minha lista."
-- "Capitão sempre divide o risco com a marujada e guarda o ouro só pra si. No fundo do mar essa conta vira."
+**Laços:** Antigo arpoador da Baía da Matança deixado para morrer no bojo de uma fera abissal quando a tripulação cortou o cabo; preso à lista interminável que guia seu Bando em Docas do Matadouro, cobra capitães e contramestres de Águas de Sentina, mesmo após dividir uma trégua curta com Illaoi, Miss Fortune, Braum, Ahri e Yasuo contra Viego.
+**Voz:** Rouca, chiada e cheia de suspeita antiga, cheira a trapiche podre e trata cada rosto novo como nome riscado à metade. Desenrola uma tira de couro encharcado e passa o croque na tábua.
+**Fonte:** criação do jogo
+- "Já vi esse teu sorriso num convés que afundou sem mim. Espera aí que eu olho se o teu nome não subiu pro começo do rolo."
+- "Capitão reparte o perigo com a marujada e enfia o lucro inteiro no bolso. Lá embaixo a maré cobra com juros."
 
 ## RUN-CAM-qiyana — Qiyana
 `mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Princesa caçula e ambiciosa de Ixtal que domina água, terra e mata com um grande anel cortante decidida a tomar o trono na frente das irmãs mais velhas.
-**Aparência:** Jovem altiva de pele morena, cabelos brancos presos com tiara dourada, roupas curtas verdes e brancas bordadas e um grande aro de lâmina circular apoiado nas costas.
+**Papel:** Princesa caçula e vaidosa de Ixtal que dobra barro, água e galhos com duas foices emendadas, decidida a tomar o assento real antes de qualquer irmã mais velha.
+**Aparência:** Jovem esguia de pele oliva, trança negra única comprida entrelaçada com contas de cerâmica vermelha, blusão de seda ocre de mangas largas até o cotovelo, calça folgada chumbo e duas foices curvas de latão na faixa da cintura que se travam num disco cortante.
 **Ilha:** Ixaocan (Cidadela de Ixtal)
 **Facção:** Yun Tal de Ixtal
 **Escola e sistema:** Axiomas Elementais de Ixtal (`mana`)
-**Laços:** Princesa caçula da família governante de Ixaocan em Ixtal; disputa o trono com suas nove irmãs mais velhas — sobretudo Inessa —, desafia o conservadorismo dos anciãos Yun Tal, despreza a ascensão de Milio e expulsa mineradores de Piltover da selva.
-**Voz:** Arrogante, rápida e cheia de desprezo divertido por qualquer porto fora de Ixtal. Gira o anel cortante no quadril e observa a tripulação como se fossem serventes atrasados.
-**Fonte:** lol-ddragon/16.24.1/Qiyana
-- "Curva logo o joelho antes que a lama estrague minha sandália. Não é todo dia que a próxima imperatriz desce até esse cais."
-- "Vocês ainda usam pólvora barulhenta pra abrir caminho? Que atraso — olha como a pedra obedece sem sujeira."
+**Laços:** Filha mais nova da casa reinante em Ixaocan (Cidadela de Ixtal) que disputa espaço contra nove irmãs mais velhas sem esconder o apetite pelo trono; desafia a lentidão dos anciãos da Yun Tal de Ixtal, olha de cima para o avanço de Milio e expulsa sondadores de Piltover que riscam a mata.
+**Voz:** Rápida, afiada e debochada, olha qualquer cais fora da selva como terreiro de atraso. Trava as duas foices no ar e mede a tripulação como quem avalia empregados atrasados.
+**Fonte:** criação do jogo
+- "Limpa o sapato nessas tábuas antes de chegar perto; não é todo dia que a futura dona da cidadela desce nesse trapiche."
+- "Ainda gastando barril de pólvora pra derrubar uma parede? Repara como a rocha abre caminho quando sabe quem manda."
 
 ## RUN-CAM-quinn — Quinn
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Batedora das fronteiras de Demacia que patrulha florestas e costas longe dos salões reais ao lado de Valor, sua grande águia de caça.
-**Aparência:** Mulher ágil de cabelo curto escuro, capa verde-azulada presa no ombro, ombreira de couro grosso para pouso de ave e uma besta curta presa ao antebraço.
+**Papel:** Batedora de fronteira em Demacia que vigia matas, costões e enseadas longe da corte ao lado de Sovela, sua ave de caça treinada para achar embarcação escondida.
+**Aparência:** Mulher de ombros largos com cabelo ruivo comprido trançado para trás, poncho de lã crua marrom encerado contra garoa, luva grossa de couro até o ombro direito para pouso da ave e uma funda mecânica presa ao braço junto de aljava de dardos na coxa.
 **Ilha:** Alta Prata
 **Facção:** Vanguarda Destemida de Demacia
 **Escola e sistema:** Sentinelas da Luz e Caçadores de Feras (`arsenal_vigilante`)
-**Laços:** Patrulheira das fronteiras de Demacia inseparável da águia de azurita Valor; marcada pela perda do irmão gêmeo Caleb, responde à coroa de Jarvan IV e a Garen vigiando incursões de Noxus, contrabandistas e rebeldes de Sylas longe da capital.
-**Voz:** Objetiva, alerta e acostumada a passar semanas sem ver cidade grande, fala tanto com o interlocutor quanto com a águia. Solta um assobio curto e aponta a encosta acima do porto.
-**Fonte:** lol-ddragon/16.24.1/Quinn
-- "O Valor já contou seis barcas escondidas atrás daquela pedra. Se a gente sair pelo canal raso, pega eles de lado."
-- "Prefiro dormir na chuva com uma ave de olho aberto do que confiar em mapa velho de escritório real."
+**Laços:** Vigia solitária das bordas de Demacia que trabalha em dupla inseparável com a águia Sovela desde a morte do irmão gêmeo; responde a Jarvan IV e a Garen vigiando incursões de Noxus, contrabandistas de cais e fugas ligadas a Sylas pelas trilhas de Alta Prata.
+**Voz:** Enxuta, alerta e acostumada a passar semanas sem ver calçamento, reparte as frases entre o interlocutor e a ave. Solta um assobio curto e aponta a crista do morro.
+**Fonte:** criação do jogo
+- "A Sovela contou seis botes encostados atrás do recife. Se teu leme segurar pelo raso, a gente fecha a saída deles."
+- "Mil vezes dormir no vento frio com bicho de olho aceso do que confiar em carta velha de gabinete."
 
 ## RUN-CAM-rakan — Rakan
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Dançarino vastaya falastrão de Ionia que distrai guardas, rouba a cena e protege sua parceira Xayah nos ataques pela liberdade do seu povo.
-**Aparência:** Rapaz esguio de orelhas pontudas, capa grande feita de penas douradas e brancas, cabelo claro solto e sorriso aberto em postura de quem acabou de entrar no palco.
+**Papel:** Dançarino falastrão de Ionia que atrapalha guardas, chama atenção no meio da rua e abre espaço para a parceira Xayah limpar o depósito em paz.
+**Aparência:** Rapaz flexível de pele acobreada, cabelo preto cacheado preso por faixa de búzios, coleira de miçangas de osso, jaqueta curta de retalhos turquesa e ferrugem coberta de fitas longas que giram no vento e dois chocalhos de madeira oca nos tornozelos.
 **Ilha:** Florestas Vastaya de Ionia
-**Facção:** Rebelde vastaya
+**Facção:** Rebelde das matas de Ionia
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
-**Laços:** Dançarino vastaya da tribo Lhotlan em Ionia e parceiro devotado de Xayah; auxilia a rebelião vastaya contra a expansão humana e contra Zed e a Ordem das Sombras, provocando guardas e nobres enquanto tenta manter a amada viva.
-**Voz:** Alegre, vaidosa e cheia de conversa atravessada, muda de assunto no meio da frase só para elogiar a própria capa. Dá uma volta leve nos calcanhares jogando penas douradas no ar.
-**Fonte:** lol-ddragon/16.24.1/Rakan
-- "Olha o caimento dessa capa no vento do cais! Agora distrai os guardas aí enquanto a Xayah limpa o depósito."
-- "Plano sério demais dá ruga, amigo. A gente entra dançando, pega o que é nosso e sai antes do sino tocar."
+**Laços:** Artista das Florestas Vastaya de Ionia e companheiro inseparável de Xayah nos golpes pela autonomia da própria gente; atrapalha vigias humanos e patrulhas ligadas à Ordem das Sombras, fazendo algazarra na frente do porto para manter Xayah viva na retaguarda.
+**Voz:** Alegre, exibida e cheio de desvio de conversa, para no meio da frase só para comentar o balanço das próprias fitas. Dá meia-volta nos calcanhares batendo os chocalhos.
+**Fonte:** criação do jogo
+- "Repara no giro dessa jaqueta contra o vento! Agora segura os guardas olhando pra mim enquanto a Xayah resolve o portão."
+- "Plano carrancudo dá dor nas costas. A gente entra no compasso, leva o que é nosso e sai antes do sino."
 
 ## RUN-CAM-rammus — Rammus
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Criatura encouraçada das dunas de Shurima cercada de lendas de viajantes, que atravessa desertos e portos rolando em bola sem dar explicação a ninguém.
-**Aparência:** Tatu bípede robusto de casco verde cheio de espinhos grossos amarelos, olhos tranquilos sob a borda da carapaça e garras curtas sujas de areia.
+**Papel:** Criatura encouraçada das dunas de Shurima que virou assunto de taberna por atravessar desertos e cais rolando em bola sem dar satisfação a ninguém.
+**Aparência:** Criatura baixa e bojuda de jeito de cágado, couraça ocre-avermelhada rachada em placas hexagonais, cabeça chata com dois pequenos chifres de areia dura, pano puído atado na perna curta e dedos grossos brancos de gesso.
 **Ilha:** Rammus-Vazio (Dunas Espinhosas)
-**Facção:** Mistério do deserto
+**Facção:** Errante silencioso das dunas
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Criatura encouraçada solitária das dunas de Shurima reverenciada por viajantes e seguidores curiosos em Nashramae; atravessa territórios da Ordem Solar, de mercadores e de feras do Vazio sem firmar pacto com ninguém.
-**Voz:** Econômica ao extremo, reduz qualquer conversa longa a uma ou duas palavras secas. Dá de ombros com o casco pesado e olha pro horizonte sem pressa.
-**Fonte:** lol-ddragon/16.24.1/Rammus
-- "Tá."
-- "Certo... bom vento."
+**Laços:** Bicho solitário das encostas de Rammus-Vazio (Dunas Espinhosas) que viajantes de Nashramae juram ver em três estradas no mesmo dia; cruza trilhas de caravanas e paredes tombadas de Shurima sem fechar contrato com mercador nem exército.
+**Voz:** Rente e seca ao extremo, despacha pergunta comprida em uma sílaba preguiçosa. Recolhe o pescoço na borda da casca e fita a linha d'água sem piscar.
+**Fonte:** criação do jogo
+- "Uhum."
+- "Bora... devagar."
 
 ## RUN-CAM-reksai — Rek'Sai
 `mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Rainha predadora do Vazio que escava túneis sob as areias e recifes perto de Icathia guiando-se apenas pela vibração de passos e remos na superfície.
-**Aparência:** Fera longa e larga de carapaça roxa e azul sem olhos, barbatana dorsal cortante que rasga a areia e garras dianteiras feitas para abrir rocha.
+**Papel:** Fera matriarca que cava galerias por baixo de areia seca e recifes fundos, caçando exclusivamente pelo tremor de passos, âncoras e remos lá em cima.
+**Aparência:** Criatura subterrânea achatada de carapaça marrom-acinzentada incrustada de cracas secas e fendas âmbar, antenas chatas vibrantes no lugar dos olhos e duas pás serrilhadas curvas nas patas da frente feitas para rasgar arenito.
 **Ilha:** Borda de Icathia (Mar de Lavanda)
 **Facção:** Horda do Vazio
 **Escola e sistema:** Culto e Corrupção do Vazio (`energia_amaldicoada`)
-**Laços:** Rainha dos Xer'Sai do Vazio escondida sob as rotas de caravanas perto de Sai Kahleek e Icathia em Shurima; mãe da ninhada predadora que devora mercadores, sendo caçada por Kai'Sa, Kassadin, Taliyah e pelos patrulheiros da Vigília de Icathia.
-**Voz:** Não usa palavras humanas; responde apenas com estalos secos de mandíbula e rugidos graves que sacodem o chão. A barbatana afunda na areia e o solo vibra perto das botas.
-**Fonte:** lol-ddragon/16.24.1/RekSai
-- "(Um estalo seco de carapaça ecoa debaixo das tábuas; quem pisa forte atrai a barbatana na mesma hora.)"
-- "(Rugido grave rasga o ar quente enquanto a areia cede em círculo ao redor do cais.)"
+**Laços:** Predadora matriarca escondida sob as rotas arenosas de Borda de Icathia (Mar de Lavanda) nas fronteiras secas de Shurima; comanda ninhadas que viram barcos encalhados e caravanas inteiras, sendo perseguida sem descanso por Kai'Sa, Kassadin e Taliyah.
+**Voz:** Não solta palavra nenhuma; responde apenas com estalos secos de casca e vibrações surdas que tremem nas solas das botas. Mergulha a pá no cascalho e o cais estala inteiro.
+**Fonte:** criação do jogo
+- "(Um estalo seco sobe debaixo das tábuas do trapiche; quem bate o pé no chão desperta a presa logo abaixo.)"
+- "(O arenito afunda em círculo junto às estacas enquanto um ronco surdo empurra água salobra pelas frestas.)"
 
 ## RUN-CAM-rell — Rell
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Jovem fugitiva das academias cruéis da Rosa Negra que dobra metal à força para caçar oficiais noxianos e libertar outras crianças presas.
-**Aparência:** Adolescente de pele escura e cabelos volumosos claros presos de lado, armadura pesada feita de placas metálicas flutuantes, lança longa de ferro e montaria forjada de sucata.
+**Papel:** Jovem fugitiva das escolas brutais da Rosa Negra que dobra ferro na marra para caçar oficiais e tirar outras crianças das grades.
+**Aparência:** Garota magricela de cabelo preto raspado de um lado e desgrenhado do outro, macacão de estivadora rasgado nos joelhos, colete de arcos de barril rebitados que flutuam soltos ao redor do tronco e um arpão curto de ferro batido preso por corrente à cintura.
 **Ilha:** Basilich
 **Facção:** Fugitiva da Rosa Negra
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Jovem ferromante criada na academia secreta da Rosa Negra como arma contra o retorno de Mordekaiser; fugiu depois de descobrir o sacrifício imposto aos colegas de sala, caça agentes de LeBlanc e soldados de Noxus e busca libertar outras crianças presas.
-**Voz:** Áspera, desconfiada e cheia de raiva fresca, não acredita em adulto que oferece proteção fácil. Fecha o punho fazendo pregos soltos do trapiche tremerem no ar.
-**Fonte:** lol-ddragon/16.24.1/Rell
-- "Fica longe da minha armadura e não vem com papo de aliado. Todo mundo que prometeu ajuda antes trancou a porta."
-- "Se tiver oficial da Rosa Negra escondido nesse barco, me entrega agora ou eu dobro o casco inteiro no meio."
+**Laços:** Garota criada em cativeiro pela Rosa Negra para servir de arma contra a ameaça de Mordekaiser; escapou quando descobriu o preço cobrado dos antigos colegas de pátio, hoje caça agentes de LeBlanc e soldados de Noxus nos arredores de Basilich.
+**Voz:** Áspera, ressabiada e cheia de brasa nova, desconfia de qualquer adulto que ofereça abrigo fácil. Cerra o punho e os pregos soltos do trapiche levantam meio palmo no ar.
+**Fonte:** criação do jogo
+- "Tira a mão da minha corrente e guarda esse papo de aliado. Todo mundo que prometeu cuidado antes trancou o cadeado."
+- "Se tiver enviado da Rosa Negra escondido no porão, entrega logo antes que eu entorte o ferro desse casco."
 
 ## RUN-CAM-renata-glasc — Renata Glasc
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: A · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Baronesa química de Zaun que comanda barcaças, clínicas e fábricas vendendo remédios caros e dívidas impagáveis com modos de alta sociedade.
-**Aparência:** Mulher madura de porte impecável, cabelo grisalho curto alinhado, máscara metálica dourada no rosto, braço esquerdo mecânico fino e um pequeno aparelho flutuante ao lado.
+**Papel:** Baronesa dos alambiques e remédios caros em Zaun que controla barcaças, clínicas e dívidas sem fim mantendo educação impecável de salão.
+**Aparência:** Senhora alta de porte rígido, coque escuro preso com alfinetes de cobre, óculos de aro tartaruga com lente verde-garrafa sobre o olho direito, luva longa de pelica bordô cobrindo prótese articulada de latão na mão direita e bengala de ébano com frasco gotejador no castão.
 **Ilha:** Galerias Quimtec
 **Facção:** Barcaças de Quimtec (Bando de Renata Glasc)
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Baronesa da Química de Zaun cuja família alquimista foi morta por agentes do Clã Ferros de Piltover; comanda as Barcaças de Quimtec rivalizando diretamente com Camille, os Guardiões de Piltover, os Fogolumes de Ekko e Zeri.
-**Voz:** Calma, polida e implacável, trata vidas humanas como linha de lucro no livro-caixa. Ajusta a manga do casaco caro e estende um frasco verde com sorriso contido.
-**Fonte:** lol-ddragon/16.24.1/Renata
-- "Minhas oficinas salvam o fôlego de metade do sumidouro — e o contrato no verso explica quanto tempo eles trabalham pra pagar."
-- "Não precisa levantar a voz no meu escritório, capitão. Ou você compra minha carga agora, ou compra meu antídoto amanhã."
+**Laços:** Dona das Barcaças de Quimtec (Bando de Renata Glasc) em Galerias Quimtec, marcada pelo assassinato da família boticária por mandantes de Piltover; disputa influência e rotas de Alquimia diretamente contra Camille, Ekko e Zeri pelos becos de Zaun.
+**Voz:** Calma, polida e cortante feito faca de mesa, lê vida alheia como coluna de débito no caderno. Ajeita o castão da bengala e oferece um frasco limpo sem alçar a voz.
+**Fonte:** criação do jogo
+- "Minhas oficinas seguram o fôlego de meio canal — e a letra miúda explica quantas safras de trabalho pagam cada gota."
+- "Não precisa erguer o tom na minha barcaça, capitão. Ou leva o remédio hoje, ou compra o antídoto pelo triplo amanhã."
 
 ## RUN-CAM-renekton — Renekton
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Antigo general crocodilo de Shurima enlouquecido por séculos preso no escuro ao lado de um traidor, hoje rasgando dunas e portos atrás de vingança contra o próprio irmão.
-**Aparência:** Colosso de cabeça de crocodilo cheia de cicatrizes antigas, peitoral dourado rasgado, cauda pesada e uma lâmina curva dupla enorme manchada de areia seca.
+**Papel:** Antigo general crocodilo enlouquecido após ficar preso no escuro por eras ao lado de um traidor, hoje rasgando dunas e portos atrás de acerto de contas com o próprio irmão.
+**Aparência:** Colosso de focinho largo coberto de musgo seco e crostas de sal, cinturão de correntes partidas de chumbo, ombreira esquerda de barro cozido trincado e uma picareta colossal de ferro fundido presa ao antebraço com tiras de couro cru.
 **Ilha:** Túmulo dos Imperadores
-**Facção:** Errante furioso
+**Facção:** Errante furioso de Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Antigo general Ascendido de Shurima enlouquecido após séculos trancado no escuro ao lado de Xerath; odeia acima de tudo o irmão mais velho Nasus, que o selou para conter o traidor, e ameaça o novo império de Azir e as cidades do deserto.
-**Voz:** Rugida, quebrada e furiosa, mistura ordens de batalha antiga com ódio cego por qualquer coisa que lembre o passado. Raspa a lâmina curva na pedra soltando faísca quente.
-**Fonte:** lol-ddragon/16.24.1/Renekton
-- "Fica fora do caminho ou vira carne seca na areia! Só paro quando o meu irmão cair de joelhos na minha frente."
-- "Tantos anos trancado no escuro pra vocês acharem que uma parede de madeira segura meu golpe!"
+**Laços:** Ex-comandante das tropas solares de Shurima que perdeu o juízo trancado sob o Túmulo dos Imperadores junto com Xerath; jura que vai cobrar do irmão Nasus os anos no breu e atravessa qualquer rota que Azir tente reerguer.
+**Voz:** Roncada, quebrada e faminta de briga, mistura ordens antigas de marcha com rancor seco por tudo que cheira a pedra fechada. Raspa a picareta na laje soltando faísca quente.
+**Fonte:** criação do jogo
+- "Sai da minha frente ou vira lasca na areia! Só abaixo esse braço quando meu irmão cair no chão."
+- "Tantas noites no escuro pra vocês acharem que uma cerca de madeira segura o peso da minha picareta!"
 
 ## RUN-CAM-rengar — Rengar
 `mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: A · sistema: nen · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Caçador solitário de Ixtal que coleciona presas e ossos de monstros perigosos pelo oceano buscando sempre o próximo troféu capaz de testar suas cicatrizes.
-**Aparência:** Felino alto e musculoso de pelagem clara cheia de tranças, tapa-olho escuro sobre cicatriz funda, colar de presas no pescoço e duas lâminas curvas curtas.
+**Papel:** Caçador solitário das selvas de Ixtal que guarda ossos e dentes de feras raras pelo oceano, sempre atrás de uma presa mais dura para testar as próprias cicatrizes.
+**Aparência:** Felino alto de pelagem cinza-avermelhada, orelha esquerda rasgada em V, bigode branco duro, olho direito turvo de cicatriz velha, faixa de pano xadrez cruzando o peito com estojos de osso e uma lança curta farpada para travar a caça no chão.
 **Ilha:** Selvas Elementais de Ixtal
 **Facção:** Caçador solitário
 **Escola e sistema:** Votos de Caça e Recompensa (`nen`)
-**Laços:** Caçador vastaya da tribo Kiilash rejeitado na infância pelo pai Ponjaf e criado pelo caçador humano Markon; arqui-inimigo de Kha'Zix, que lhe tirou um olho nas selvas de Ixtal, e rival de caçada de Gnar e Nidalee.
-**Voz:** Grave, rouca e focada no cheiro da presa, despreza luta fácil contra gente fraca. Cheira o vento vindo da mata e testa o fio da faca no polegar.
-**Fonte:** lol-ddragon/16.24.1/Rengar
-- "Não gasto lâmina com marujo assustado. Me diz onde dorme a fera que afundou teu último barco e eu vou lá."
-- "A melhor caçada começa quando o bicho acha que tá te seguindo e cai direto na minha corda."
+**Laços:** Caçador das Selvas Elementais de Ixtal que deixou para trás o próprio clã depois de ser rejeitado ainda filhote e cresceu seguindo um rastreador comum; caça Kha'Zix sem trégua pela cicatriz no olho e disputa presas nas matas de Ixtal com Nidalee e Gnar.
+**Voz:** Grave, rouca e paciente como quem aguarda vento virar, despreza briga contra marujo fraco. Fareja o ar salgado vindo da encosta e confere as farpas da lança com o dedão.
+**Fonte:** criação do jogo
+- "Não gasto ponta de lança com marinheiro assustado. Aponta a toca da fera que furou teu casco e eu resolvo."
+- "Caçada boa começa na hora em que o bicho acha que tá me cercando e já pisa na corda armada."
 
 ## RUN-CAM-riven — Riven
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Ex-soldado de Noxus que quebrou a própria espada rúnica após a invasão brutal de Ionia e hoje tenta reconstruir a vida pagando pelo estrago que ajudou a fazer.
-**Aparência:** Mulher firme de cabelos brancos curtos bagunçados, ombro esquerdo protegido por placa única de ferro gasto, túnica simples de viagem e uma espada pesada partida em pedaços.
+**Papel:** Ex-soldado de Noxus que partiu a própria arma depois de uma invasão brutal em Ionia e hoje conserta estradas e muros tentando pagar pelo estrago que ajudou a abrir.
+**Aparência:** Mulher baixa de ombros fortes e cabelos castanhos grossos presos com elástico de couro, avental de pedreira sujo de argamassa, lenço cinza no pescoço e um facão largo de ferro fosco embrulhado em pano de saco, com solda grosseira no cabo.
 **Ilha:** Vila de Wuju
 **Facção:** Exilada de Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Ex-soldado de Noxus enviada a Ionia na invasão, onde desertou após o ataque químico de Singed; acolhida por um casal de lavradores ionianos, carrega a culpa pela morte do mestre Souma que abalou Yasuo e foge da caçada das irmãs de armas lideradas por Teneff.
-**Voz:** Contida, rouca e carregada de culpa silenciosa, prefere ajudar no trabalho pesado a contar histórias de guerra. Segura o cabo gasto da lâmina quebrada mantendo a guarda baixa.
-**Fonte:** lol-ddragon/16.24.1/Riven
-- "Já cumpri ordem demais sem perguntar quem morria do outro lado. Hoje eu escolho onde piso e por quê."
-- "Se veio buscar briga comigo por causa do meu passado em Noxus, espera eu terminar de consertar esse muro primeiro."
+**Laços:** Desertora de Noxus que abandonou as fileiras em Ionia depois dos venenos espalhados por Singed perto da Vila de Wuju; carrega peso antigo pela perda que abalou Yasuo e foge de antigos colegas de tropa enquanto remenda paredes de pedra.
+**Voz:** Contida, rouca e de pouca conversa, prefere puxar balde de cal a lembrar data de batalha. Apoia o cabo soldado no joelho e mantém a guarda baixa de propósito.
+**Fonte:** criação do jogo
+- "Já cumpri ordem demais sem olhar quem morava atrás da porteira. Hoje escolho onde assento cada pedra."
+- "Se veio ajustar contas pelo tempo em que servi a Noxus, espera eu acabar de levantar esse muro primeiro."
 
 ## RUN-CAM-rumble — Rumble
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Engenheiro yordle teimoso que montou uma máquina de combate barulhenta só com sucata para provar que invenção de rua não deve nada aos salões de Piltover.
-**Aparência:** Yordle agitado sentado dentro de um robô manco de latas rebitadas, óculos de solda tortos, maçarico enorme num braço e uma maça giratória no outro.
+**Papel:** Engenheiro baixote e teimoso que montou uma máquina barulhenta de ferro-velho só para provar que oficina de fundo de quintal bate de frente com os ricos de Piltover.
+**Aparência:** Baixote peludo de orelhas achatadas, camisa xadrez sem mangas lambuzada de graxa e lenço na testa, sentado dentro de uma carcaça de tonel de óleo soldada sobre duas rodas dentadas com fole de ferreiro cuspindo faísca de um lado e gancho de guindaste do outro.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Conselho dos Yordles de Bandópolis
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Engenheiro yordle de Bandópolis radicado perto de Zaun e Piltover; nutre paixão declarada por Tristana, alimenta rivalidade barulhenta contra Heimerdinger e os acadêmicos de Piltover e troca faíscas com Corki e Ziggs.
-**Voz:** Irritadiça, rápida e orgulhosa das próprias gambiarras, resmunga contra Piltover a cada duas frases. Bate uma chave de boca no painel da máquina para apagar uma fumaça preta.
-**Fonte:** lol-ddragon/16.24.1/Rumble
-- "Chama isso de sucata de novo que o meu lança-chamas dá uma polida grátis nessa tua camisa limpa!"
-- "Esses ricos de Piltover compram cristal pronto; eu fiz essa beleza aqui com ferro velho e teimosia pura."
+**Laços:** Inventor de Bandópolis ligado à oficina suja entre Zaun e Piltover; tenta impressionar Tristana a todo custo, implica o dia inteiro com os salões de Heimerdinger em Piltover e vive trocando recado apimentado sobre Alquimia com Corki e Ziggs.
+**Voz:** Irritadiça, acelerada e orgulhosa de cada parafuso torto, resmunga de Piltover a cada respiro. Dá um tapa seco na tampa do tonel para apagar um jato de fumaça preta.
+**Fonte:** criação do jogo
+- "Chama minha máquina de lata velha de novo que eu ligo o fole perto dessa tua camisa engomada!"
+- "Os ricaços de Piltover compram peça pronta em caixa bonita; eu fiz isso aqui com rebite torto e teimosia."
 
 ## RUN-CAM-ryze — Ryze
 `mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Mago andarilho exausto que percorre mares e ruínas escondendo Runas Globais em cofres secretos antes que algum rei ambicioso queime o mapa inteiro.
-**Aparência:** Homem maduro de pele azulada coberta por inscrições antigas, barba branca aparada, manto gasto de viagem e um pergaminho gigante trancado nas costas.
+**Papel:** Mago andarilho exausto que cruza mares e penhascos trancando Runas Globais em cofres fundos antes que algum capitão ambicioso acabe queimando o mapa inteiro.
+**Aparência:** Homem velho de pele escura curtida, cabeça raspada brilhante cheia de cicatrizes claras de queimadura, túnica grossa de lã cinzenta de gola alta e um baú estreito de pedra-pomes preso ao peito por três cintos de couro lacrados com chumbo.
 **Ilha:** Santuários das Runas Globais
 **Facção:** Guardião solitário
 **Escola e sistema:** Arcanismo das Runas Globais (`mana`)
-**Laços:** Mago rúnico formado há eras pelo falecido mestre Tyrus, a quem precisou matar quando ele cedeu ao poder das Runas Globais; persegue o ex-aprendiz corrompido Brand e esconde artefatos proibidos longe de Demacia, Noxus, Shurima e Freljord.
-**Voz:** Áspera, apressada e sempre sem paciência para curiosidade imprudente, fala como quem já viu cidades virarem cinza duas vezes. Ajeita a correia do pergaminho e já se prepara para sair.
-**Fonte:** lol-ddragon/16.24.1/Ryze
-- "Não pergunta o que tem no pergaminho, não encosta na pedra brilhante e não me segue quando eu dobrar a esquina."
-- "Todo capitão acha que aguenta segurar poder antigo só por um dia — até o casco derreter debaixo do pé."
+**Laços:** Mago endurecido que aprendeu a selar Runas Globais depois de perder o próprio mestre para a cobiça pelo poder antigo; segue o rastro de Brand pelos mares e mantém cada lacre longe das mãos de Demacia, Noxus, Shurima e Freljord.
+**Voz:** Áspera, apressada e curta de paciência para curioso, fala como quem já recolheu cinza de duas ilhas. Confere os três lacres de chumbo no peito e já olha para o rumo da saída.
+**Fonte:** criação do jogo
+- "Não pergunta o que pesa nesse baú, não rela na pedra quente e nem tenta adivinhar pra qual porto eu sigo."
+- "Todo rei jura que segura força velha só por uma tarde — até o cais derreter debaixo do sapato."
 
 ## RUN-CAM-samira — Samira
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Mercenária destemida de Noxus que aceita contratos impossíveis em qualquer porto apenas pela emoção do risco e pelo barulho das moedas no fim.
-**Aparência:** Mulher atlética de pele morena, tapa-olho preto, cabelos escuros volumosos, casaco curto sem mangas, espadão nas costas e duas pistolas prontas na cintura.
+**Papel:** Mercenária destemida que aceita contratos impossíveis em qualquer doca de Noxus apenas pelo gosto do perigo e pelo tilintar do pagamento adiantado.
+**Aparência:** Mulher alta de cabelos crespos castanhos presos num lenço mostarda, risco fino claro acima da sobrancelha direita, jaquetão marinho cortado pela cintura com bolsos de chumbo, sabre curto de abordagem na mão esquerda e garrucha de cano grosso num coldre peitoral.
 **Ilha:** Basilich
 **Facção:** Mercenária de Noxus
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
-**Laços:** Mercenária nascida na cidade de Amakra em Shurima e refugiada em Noxus após a destruição de sua casa por seguidores de Xerath; trabalha sob contrato para a capitã Indari e eventualmente para a Rosa Negra de LeBlanc, sem se curvar a nenhum nobre.
-**Voz:** Desafiadora, divertida e cheia de bravata real, boceja diante de trabalho fácil e sorri quando a emboscada aperta. Gira uma moeda entre os dedos antes de jogá-la pro alto.
-**Fonte:** lol-ddragon/16.24.1/Samira
-- "Trabalho sem risco eu deixo pros guardas de portão. Me oferece perigo de verdade e dobra o adiantamento."
-- "Três atiradores no telhado e um portão trancado? Ótimo — finalmente uma tarde que não dá sono."
+**Laços:** Mercenária saída das areias de Shurima após ataques ligados a Xerath que acabou ganhando fama pelas docas de Basilich em Noxus; vende serviços de alto risco para capitães locais e até para a Rosa Negra de LeBlanc, sem baixar a cabeça para nenhum nobre.
+**Voz:** Deboche quente e confiança de sobra, boceja com escolta tranquila e sorri quando a emboscada fecha. Roda uma moeda nos nós dos dedos antes de mandar o desafio pro alto.
+**Fonte:** criação do jogo
+- "Serviço fácil eu largo pros vigias do trapiche. Me arruma confusão de verdade que eu cobro o dobro feliz."
+- "Quatro atiradores no telhado e o portão trancado? Beleza — enfim uma tarde que não dá sono."
 
 ## RUN-CAM-sejuani — Sejuani
 `mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Chefe de guerra da Garra do Inverno em Freljord que lidera incursões sobre um javali gigante convicta de que só os fortes sobrevivem ao gelo duro.
-**Aparência:** Guerreira robusta de tranças claras sob elmo de chifres, peles pesadas nos ombros, mangual de gelo verdadeiro na mão e um javali colossal coberto de neve ao lado.
+**Papel:** Chefe de guerra da Garra do Inverno em Freljord que comanda saques montada num javali peludo, certa de que no gelo só sobrevive quem toma o que precisa na marra.
+**Aparência:** Chefe corpulenta de cabelo negro grosso raspado nas têmporas, jaqueta de pele de foca costurada com osso de baleia, gorro de pelo sem chifres puxado até as sobrancelhas e um arpão de corrente com peso de ferro na ponta, montada no javali castanho Casca-Bruta.
 **Ilha:** Território da Garra do Inverno
 **Facção:** Garra do Inverno
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
-**Laços:** Mãe de Guerra da Garra do Inverno em Freljord e montadora do drüvask Bristle; filha da severa Kalkia, lidera Olaf e os seguidores de Volibear contra a antiga irmã de juramento Ashe dos Avarosanos, contra Lissandra e contra guarnições de Noxus.
-**Voz:** Seca, dura e sem piedade por fraqueza, fala como chefe que prefere tomar o suprimento na força a assinar tratado vazio. Dá um toque firme no flanco do javali Bristle.
-**Fonte:** lol-ddragon/16.24.1/Sejuani
-- "O inverno não faz acordo de paz com quem passa fome. Ou você toma o que precisa, ou congela pedindo favor."
-- "Entrega metade da carga seca e teu barco sai inteiro; tenta esconder um saco e o Bristle abre o porão."
+**Laços:** Comandante da Garra do Inverno em Território da Garra do Inverno ao lado de Olaf e dos devotos de Volibear; vive em choque aberto com Ashe, desafia os planos gelados de Lissandra e expulsa barcos de Noxus que ousam ancorar nas enseadas de Freljord.
+**Voz:** Seca, dura e avessa a promessa de papel, cobra suprimento na ponta do arpão em vez de assinar trégua. Bate com as costas da mão no lombo de Casca-Bruta para segurar a investida.
+**Fonte:** criação do jogo
+- "A nevasca não aceita acordo de paz com estômago vazio. Ou toma tua ração na força, ou congela pedindo esmola."
+- "Desce metade do toucinho seco e teu bote segue viagem; esconde um saco e o Casca-Bruta racha teu porão."
 
 ## RUN-CAM-senna — Senna
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Sentinela que sobreviveu anos presa dentro da lanterna das Ilhas das Sombras e voltou carregando um canhão de pedra luminosa capaz de salvar almas da Névoa Negra.
-**Aparência:** Mulher alta de cabelos em tranças compridas presas em lenço, casaco longo branco e escuro gasto nas pontas e um canhão relíquia enorme apoiado no ombro.
+**Papel:** Sentinela que ficou anos trancada numa lanterna das Ilhas das Sombras e voltou carregando uma arma pesada de calcário branco capaz de arrancar almas da neblina.
+**Aparência:** Mulher seca e firme de cabelo bem curto crespo com mechas grisalhas nas pontas, capa curta impermeável terracota gasta de sal, botas de sola de chumbo e um bacamarte largo de cano de calcário branco polido suspenso numa bandoleira cruzada.
 **Ilha:** Costa da Névoa Negra
 **Facção:** Sentinelas da Luz
 **Escola e sistema:** Sentinelas da Luz e Caçadores de Feras (`arsenal_vigilante`)
-**Laços:** Sentinela da Luz que passou anos presa na lanterna de Thresh nas Ilhas das Sombras; esposa e parceira de Lucian, aliada de Gwen, Akshan e Vayne contra Viego e a Névoa Negra, carregando dentro de si o rastro que ligava Isolde à Ruína.
-**Voz:** Calma, seca e marcada por humor cansado de quem já esteve do outro lado do véu. Apoia o canhão de pedra no quadril fazendo a fumaça pálida recuar do convés.
-**Fonte:** lol-ddragon/16.24.1/Senna
-- "Já passei tempo demais no escuro pra ter medo de ameaça barata. Sai da frente que a minha mira atravessa parede."
-- "A névoa corre atrás de mim onde eu vou, então ou a gente segura a linha junto ou melhor soltar o cabo agora."
+**Laços:** Integrante dos Sentinelas da Luz que sobreviveu anos cativa no porão de ferro de Thresh em Ilhas das Sombras; luta lado a lado com o marido Lucian, Gwen, Akshan e Vayne em Costa da Névoa Negra para barrar Viego e a maré pálida que a persegue.
+**Voz:** Calma, seca e marcada pelo cansaço irônico de quem já viu o outro lado da porta. Encaixa o cano branco no quadril empurrando a neblina para fora das tábuas.
+**Fonte:** criação do jogo
+- "Passei tempo demais no breu pra tremer com ameaça barata. Sai da frente que esse tiro atravessa duas anteparas."
+- "A neblina sempre acha meu rastro; ou tua tripulação segura a corda junto, ou melhor desatar o nó agora."
 
 ## RUN-CAM-seraphine — Seraphine
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Cantora jovem de Piltover que escuta os sentimentos de multidões inteiras e sobe num palco flutuante tentando aproximar moradores de Piltover e Zaun com música.
-**Aparência:** Moça sorridente de cabelos rosa-claros compridos, estrelinha pintada sob o olho, roupa brilhante leve e uma plataforma sonora flutuante sob os pés.
+**Papel:** Cantora jovem de Piltover que percebe o aperto no peito das multidões e usa sua caixa de música sobre rodas na ponte para aproximar gente de cima e do canal.
+**Aparência:** Moça miúda de cabelo castanho claro preso em coque desarrumado com duas baquetas de madeira enfiadas, saia azul-jeans surrada, avental bordado com notas simples, sandálias de corda e uma caixa de música de latão montada num carrinho de duas rodas.
 **Ilha:** Ponte do Sol
 **Facção:** Cantora de Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Cantora nascida em Piltover de pais vindos de Zaun; usa o palco na Ponte do Sol para aproximar moradores das duas cidades, inspira fãs dos distritos baixos e desperta desconfiança entre chefes de clã como Camille e barões químicos como Renata Glasc.
-**Voz:** Doce, entusiasmada e atenta ao ritmo de cada voz na praça, às vezes para no meio da frase escutando uma melodia distante. Bate leve no microfone testando o eco do cais.
-**Fonte:** lol-ddragon/16.24.1/Seraphine
-- "O pessoal desse porto tá todo tenso hoje, mas dá pra ouvir que todo mundo aqui só quer chegar em casa inteiro."
-- "Se eu cantar perto da ponte hoje à noite, promete que teu bando guarda a briga pra depois da última música?"
+**Laços:** Filha de gente que subiu de Zaun para viver em Piltover; faz cantoria aberta toda noite em Ponte do Sol tentando esfriar o atrito entre os dois lados, conquistando plateias das docas enquanto desperta desconfiança em Camille e Renata Glasc.
+**Voz:** Doce, viva e ligada no compasso da praça, para às vezes no meio da frase só para captar um canto vindo de longe. Dá um toque leve na tampa de latão testando o eco.
+**Fonte:** criação do jogo
+- "Esse cais inteiro tá bufando de nervoso hoje, mas lá no fundo todo mundo só quer voltar pro prato quente."
+- "Vou tocar perto da ponte quando o sol baixar; segura a briga até a última nota, vai?"
 
 ## RUN-CAM-sett — Sett
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: ki · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Dono das arenas clandestinas do Porto de Weh'le que subiu na base do soco limpo para sustentar a mãe longe dos problemas do submundo.
-**Aparência:** Homem alto e muito largo de orelhas felinas, cabelo ruivo bagunçado, casaco felpudo aberto exibindo cicatrizes no peito e soqueiras pesadas de latão nos punhos.
+**Papel:** Dono das arenas de aposta de Porto de Weh'le que venceu no braço duro só para dar sossego e casa boa à mãe longe da bagunça do submundo.
+**Aparência:** Lutador maciço de pele parda, barba curta feita à navalha, cabelo preto raspado baixo, regata grossa cinza sem manga sobre calça larga presa com faixa vermelha de estiva e tiras de pano encharcadas em breu enroladas nos punhos.
 **Ilha:** Porto de Weh'le
 **Facção:** Chefe de arena
 **Escola e sistema:** Pugilistas de Arena de Noxus e Ionia (`ki`)
-**Laços:** Meio-vastaya ioniano e filho de um lutador noxiano que abandonou a família; assumiu o comando das arenas clandestinas do Porto de Weh'le para sustentar a mãe longe da violência, negociando com apostadores noxianos e enfrentando rivais locais e a Irmandade Navori.
-**Voz:** Confiante, malandra e direta, trata lutas como negócio rentável mas fecha a cara num instante se alguém menciona sua mãe. Estala os nós dos dedos e ajeita a gola do casaco.
-**Fonte:** lol-ddragon/16.24.1/Sett
-- "Quer brigar na minha arena? Paga a entrada, assina o risco e torce pra eu não precisar descer pra encerrar a noite."
-- "Não fala alto demais perto da porta de casa, beleza? Minha mãe acha que eu trabalho só com carga de porto."
+**Laços:** Dono do ringue clandestino de Porto de Weh'le criado pela mãe de Ionia depois que o pai ligado a Noxus sumiu no mar; fecha apostas gordas mantendo a família fora da conversa, batendo de frente com rivais do cais e com gente da Irmandade Navori.
+**Voz:** Confiante, malandra e direta, trata cada soco como despesa de negócio mas fecha a cara num segundo se alguém cita a mãe dele. Aperta o pano de breu nos nós dos dedos.
+**Fonte:** criação do jogo
+- "Quer testar sorte no meu tablado? Paga o ingresso, assina o risco e torce pra eu não precisar descer da cadeira."
+- "Fala baixo perto da rua de cima, entendido? Pra minha mãe eu só descarrego saco de farinha no trapiche."
 
 ## RUN-CAM-shaco — Shaco
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Marionete enfeitiçada que ronda becos vazios e cais sem vigia pregando peças mortais com caixas-surpresa e adagas curtas nas costas.
-**Aparência:** Boneco articulado de rosto pintado com sorriso rasgado, gorro de bobo vermelho e preto com guizos calados e duas facas finas manchadas de tinta velha.
+**Papel:** Boneco articulado enfeitiçado que ronda becos sem lampião e cais vazios armando caixas-surpresa e estocadas curtas nas costas de quem vacila.
+**Aparência:** Boneco de pinho descascado com olhos de botão de madrepérola desencontrados, jaqueta curta de estopa azul desbotado com retalhos verdes, chapéu de lata amassado torto e dois estiletes feitos de agulha de coser velame.
 **Ilha:** Baía do Sussurro
 **Facção:** Solto nos portos
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
-**Laços:** Marionete de madeira amaldiçoada sem dono conhecido, ligada a velhos relatos de um príncipe solitário; ronda becos de portos e estradas vazias sem aliança com facção nenhuma, sendo temido por vigias, contrabandistas e marinheiros.
-**Voz:** Aguda, escorregadia e cheia de gargalhada fora de hora, fala como quem espera você pisar na armadilha antes de terminar a piada. Gira a cabeça quase inteira para trás sem mover os ombros.
-**Fonte:** lol-ddragon/16.24.1/Shaco
-- "Ei, você esqueceu um presentinho atrás da porta! Abre devagar pra não perder a melhor parte da risada."
-- "Por que essa cara séria no cais? Prometo que a faca só entra onde você não tá olhando."
+**Laços:** Peça de madeira enfeitiçada sem dono nem registro certo desde velhos boatos da Baía do Sussurro; não fecha acordo com nenhum bando e vira dor de cabeça para vigias, pilotos e contrabandistas que andam sozinhos depois da meia-noite.
+**Voz:** Aguda, saltada e cheia de risada fora de hora, fala como quem espera a tábua ranger sob tua bota. Vira a cabeça inteira para trás sem mexer os ombros.
+**Fonte:** criação do jogo
+- "Deixaram uma caixinha bem bonita atrás da tua âncora! Abre devagar pra não perder a piada antes do estalo."
+- "Pra que essa cara amarrada no trapiche? A agulha só entra onde você esqueceu de olhar."
 
 ## RUN-CAM-shen — Shen
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: chakra · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Mestre atual da Ordem Kinkou em Ionia que caminha entre o mundo físico e os espíritos tentando conter excessos dos dois lados sem ceder à raiva.
-**Aparência:** Guerreiro alto em armadura azul-escura discreta com máscara de pano cobrindo a boca, espada de aço comum nas costas e uma lâmina espiritual brilhando azul ao lado.
+**Papel:** Mestre atual da Ordem Kinkou em Ionia que transita entre o chão comum e o lado dos espíritos travando excessos dos dois lados sem perder a frieza.
+**Aparência:** Homem de meia-idade com cabelo grisalho preso em nó baixo, quimono grosso cor de grafite sem armadura, chapéu de palha chato amarrado nas costas, rosto descoberto imóvel, bastão de freixo numa mão e um cutelo curto de latão claro na outra.
 **Ilha:** Templo Kinkou
 **Facção:** Ordem Kinkou
 **Escola e sistema:** Ordem Kinkou (`chakra`)
-**Laços:** Olho do Crepúsculo e líder da Ordem Kinkou em Ionia, filho do antigo mestre Kusho; carrega a ferida da traição do irmão de criação Zed, divide a liderança com Kennen, preocupa-se com a ex-discípula Akali e caça Jhin.
-**Voz:** Calma, reta e econômica, nunca altera o volume mesmo quando enfrenta um antigo irmão de templo. Junta dois dedos diante do peito fazendo a lâmina espiritual deslizar sem ruído.
-**Fonte:** lol-ddragon/16.24.1/Shen
-- "Ódio pesado demais entorta a balança da ilha inteira. Senta a arma no chão antes que os espíritos acordem."
-- "Não estou aqui pra escolher quem tem razão na tua briga; vim só impedir que o fogo passe da cerca."
+**Laços:** Chefe paciente do Templo Kinkou em Ionia que reparte deveres com Kennen; carrega cuidado firme pela ex-discípula Akali mesmo quando seguem rumos opostos e sai ao mar sempre que os desvarios de Jhin ameaçam rasgar o equilíbrio entre os vivos e o outro lado.
+**Voz:** Calma, reta e econômica, mantém o mesmo tom baixo mesmo de frente para provocação feia. Apoia o cutelo de latão contra o bastão fazendo o ar esfriar um dedo em volta.
+**Fonte:** criação do jogo
+- "Raiva demais inclina o convés inteiro. Põe o ferro no chão antes que os espíritos do fundo acordem também."
+- "Não vim decidir quem tem razão nessa briga; vim garantir que o fogo não pule pro telhado vizinho."
 
 ## RUN-CAM-shyvana — Shyvana
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Guerreira meio-dragão aceita na guarda de Demacia que segura o calor feroz no próprio sangue para provar lealdade num reino que teme criaturas mágicas.
-**Aparência:** Mulher alta de pele roxo-azulada, cabelos escuros presos sob elmo de chifres dourados, manoplas pesadas em forma de mandíbula e olhos amarelos faiscando quentes.
+**Papel:** Guerreira de sangue de dragão aceita nas fileiras de Demacia que segura a brasa dentro do peito para provar confiança onde quase todos desconfiam de magia.
+**Aparência:** Mulher grande de pele morena marcada por placas finas cor de ferrugem nas maçãs do rosto e nos antebraços, cabelo louro-acinzentado raspado curto, couraça fosca de bronze sobre túnica vinho e dois escudos de punho largos e lisos que avermelham quando ela cruza os braços.
 **Ilha:** Alta Prata
 **Facção:** Vanguarda Destemida de Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`fator_mutante`)
-**Laços:** Meio-dragão salva na juventude por Jarvan IV, a quem jurou lealdade na Vanguarda Destemida de Demacia; mantém laço profundo com o príncipe, sofre a desconfiança dos Caçadores de Magos e carrega a sombra da mãe dragão Yvva que derrotou.
-**Voz:** Firme, tensa e curta, soa calma por disciplina mas esquenta rápido quando alguém duvida do seu lugar. Bate uma manopla na outra soltando uma pequena nuvem de brasa.
-**Fonte:** lol-ddragon/16.24.1/Shyvana
-- "Olha bem pra quem segurou a muralha ontem antes de chamar meu sangue de ameaça pro porto."
-- "Se a tua tripulação provocar mais um minuto, eu paro de usar os punhos e abro as asas em cima do cais."
+**Laços:** Combatente de sangue de dragão acolhida por Jarvan IV na Vanguarda Destemida de Demacia depois de vencer a própria mãe feroz; vigia as muralhas de Alta Prata provando lealdade ao príncipe mesmo sob olhares atravessados de nobres e vigias.
+**Voz:** Firme, tensa e breve, segura a fala na disciplina mas sobe o calor num segundo quando duvidam dela. Bate os dois escudos de punho levantando fumaça seca de cinza.
+**Fonte:** criação do jogo
+- "Pergunta quem tapou o rombo da muralha ontem antes de chamar meu sangue de risco pro cais."
+- "Mais um minuto de provocação da tua tripulação e eu paro de usar os punhos e tomo o céu acima desse mastro."
 
 ## RUN-CAM-singed — Singed
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: A · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Alquimista frio de Zaun que testa venenos, gases e misturas químicas nos porões do sumidouro sem ligar para quem paga a conta das suas experiências.
-**Aparência:** Homem magro encurvado de rosto enfaixado deixando só um olho seco à mostra, tanque verde fumegante preso às costas e um escudo largo manchado de ácido.
+**Papel:** Alquimista frio de Zaun que testa vapores, venenos e misturas ácidas nos porões fundos sem ligar para quem paga a conta das suas anotações.
+**Aparência:** Sujeito miúdo e careca de barba rala amarelada de enxofre, avental de borracha preta com bolsos forrados de vidro, bocal de couro com carvão pendurado no pescoço, barrilete de cobre com bomba manual no quadril e uma pá de cal usada para espalhar pó cáustico.
 **Ilha:** Galerias Quimtec
 **Facção:** Químico de Zaun
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Alquimista frio das Galerias Quimtec de Zaun que vendeu armas químicas à invasão de Noxus em Ionia; responsável pela destruição da Vila de Wuju que marcou Master Yi e Riven, criador da transformação de Warwick e antigo conhecido perturbador dos experimentos de Viktor.
-**Voz:** Rouca, calma e clínica, fala de dor e sufoco com o interesse seco de quem anota a temperatura de um forno. Gira a válvula do tanque espalhando cheiro azedo pelo chão.
-**Fonte:** lol-ddragon/16.24.1/Singed
-- "Não corre atrás da minha fumaça, rapaz — a menos que queira colaborar de graça com o meu caderno de notas."
-- "Todo remédio bom nasceu de três frascos que deram errado. Fica parado pra eu medir quanto tempo dura o efeito."
+**Laços:** Praticante frio de Alquimia em Galerias Quimtec que vendeu fumaças proibidas às tropas de Noxus enviadas contra Ionia; seu rastro tóxico na Vila de Wuju marcou Master Yi e Riven, moldou a desgraça de Warwick e sempre tirou o sono de Viktor em Zaun.
+**Voz:** Rouca, devagar e seca feito anotação de boticário, fala de tosse e queimadura como quem mede caldeira. Gira a manivela do barrilete deixando escapar um cheiro azedo no piso.
+**Fonte:** criação do jogo
+- "Não respira perto da minha nuvem, rapaz — a menos que queira render uma página grátis no meu caderno."
+- "Todo unguento bom saiu de três frascos que deram torto. Fica quieto pra eu cronometrar o efeito."
 
 ## RUN-CAM-sion — Sion
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
-**Papel:** Antigo herói de guerra de Noxus reerguido à força em corpo morto-vivo que só encontra alívio quando esmaga linhas inimigas com seu machado colossal.
-**Aparência:** Colosso pálido costurado por placas de ferro cravadas na pele, mandíbula metálica escura, forno rubro aceso na barriga e um machado enorme de lâmina grossa.
+**Papel:** Antigo herói de guerra de Noxus reerguido à força em carcaça morta-viva que só encontra sossego quando derruba muralhas e escudos na pancada bruta.
+**Aparência:** Gigante encurvado de pele amarelo-parda cheia de grampos de carpinteiro naval segurando retalhos de couro e costelas, queixo amarrado por corda grossa pichada, caldeirão de breu frio nas costas e um tronco reforçado com aro de roda de carroça usado como aríete de mão.
 **Ilha:** Rokrund
 **Facção:** Legião de Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Antigo herói de guerra de Noxus que matou o rei Jarvan I antes de tombar e ser reerguido por magia de sangue de Vladimir e da Rosa Negra; hoje usado como aríete pela Legião de Swain e Darius contra as muralhas de Demacia.
-**Voz:** Trovejante, rachada e faminta por batalha, esquece nomes de aliados mas nunca esquece o som de escudo quebrando. Bate o peito de ferro até a fornalha interna rugir mais alto.
-**Fonte:** lol-ddragon/16.24.1/Sion
-- "Muralha, portão, casco de navio — tudo faz o mesmo barulho bom quando eu passo correndo por cima!"
-- "Cadê a guerra que me prometeram? Me dá alguém grande pra derrubar antes que o sangue esfrie de novo!"
+**Laços:** Veterano antigo de Noxus morto em batalha e levantado de novo pelos rituais de Vladimir e da Rosa Negra; mantido acorrentado em Rokrund até Swain e Darius precisarem de um aríete vivo para esmagar os portões de Demacia.
+**Voz:** Grave, rachada e faminta de impacto, esquece rosto de capitão mas guarda de cor o estalo de escudo partido. Golpeia o próprio peito com o punho levantando poeira seca de ferrugem.
+**Fonte:** criação do jogo
+- "Portão, muralha, casco de navio — tudo faz o mesmo estalo bom quando eu chego correndo!"
+- "Cadê a briga que me prometeram? Arruma alguém grande pra tombar antes que meu sangue esfrie!"
 
 ## RUN-CAM-sivir — Sivir
 `mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
