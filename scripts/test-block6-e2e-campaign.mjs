@@ -248,6 +248,8 @@ try {
       // Concede fundos iniciais para seguro marítimo ORG-001 real
       state.meta.berries = 25000;
       const tradeRes = window.UVP_ECON_ENGINE.buyInsuranceOrg001('LOC-001', 120000);
+      // Esta viagem é no navio próprio (passageiro come e bebe do barco que o leva).
+      if (!String(state.meta.shipName || '').trim()) state.meta.shipName = 'Maré de Vesper';
       // Inicia viagem marítima real (da ilha atual) e avança 1 dia pela narrativa
       const vStart = window.UVP_VOYAGE_ENGINE.startVoyage(null, 'LOC-012', false);
       const waterBefore = state.survivalState ? state.survivalState.water : 100;

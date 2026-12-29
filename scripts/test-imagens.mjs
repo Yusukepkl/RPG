@@ -119,7 +119,8 @@ await t('FIC-08 no celular o pedido vai ao servidor da etiqueta; em localhost, a
 const { page, close } = await openRealBrowser();
 const pause = ms => new Promise(res => setTimeout(res, ms));
 const until = async (expr, what) => {
-  for (let i = 0; i < 80; i++) { if (await page.eval(expr)) return; await pause(100); }
+  // Até 20 s: a máquina da automação é mais lenta que um computador comum (busca no aparelho + reduzir a imagem).
+  for (let i = 0; i < 200; i++) { if (await page.eval(expr)) return; await pause(100); }
   throw new Error('não aconteceu: ' + what);
 };
 /** Troca o servidor de imagens da página. `plan.status` é o código que a rota devolve. */
