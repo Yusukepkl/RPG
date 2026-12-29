@@ -1,0 +1,174 @@
+{
+  "lote": 65,
+  "nomes": {
+    "RUN-CRT-cacador-de-magos-estrambolico": {
+      "nome": "Ademar Sonda-Frouxa",
+      "trocar": []
+    },
+    "RUN-CRT-alina-sonhaluz": {
+      "nome": "Clarice Pavio-Mansinho",
+      "trocar": []
+    },
+    "RUN-CRT-brynhir-cantotrovejante": {
+      "nome": "Dagmar Voz-de-Muralha",
+      "trocar": []
+    },
+    "RUN-CRT-jardineira-ophelis": {
+      "nome": "Hanae Canteiro-Baixo",
+      "trocar": []
+    },
+    "RUN-CRT-mae-espirito": {
+      "nome": "Dama da Bica Verde",
+      "trocar": []
+    },
+    "RUN-CRT-dona-raiz": {
+      "nome": "Vó Kasumi do Pilão",
+      "trocar": []
+    },
+    "RUN-CRT-fadinha-floral": {
+      "nome": "Bisca do Pólen",
+      "trocar": []
+    },
+    "RUN-CRT-sonhadora-da-cancao-draconica": {
+      "nome": "Selma da Corda Fina",
+      "trocar": []
+    },
+    "RUN-CRT-domador-de-yetis": {
+      "nome": "Galdino Laço-Rijo",
+      "trocar": []
+    },
+    "RUN-CRT-cartografia-alada": {
+      "nome": "Tereza Vela-de-Prumo",
+      "trocar": []
+    },
+    "RUN-CRT-reconstrutora-do-imperio": {
+      "nome": "Zainab Pedra-Seca",
+      "trocar": []
+    },
+    "RUN-CRT-tristalio": {
+      "nome": "Pingo de Garoa",
+      "trocar": []
+    },
+    "RUN-CRT-kharox": {
+      "nome": "Tranco do Quebra-Mar",
+      "trocar": []
+    },
+    "RUN-ORI-branca-do-casco-de-pedra": {
+      "manter": true
+    },
+    "RUN-ORI-tadeu-alvorada": {
+      "manter": true
+    },
+    "RUN-ORI-helena-cordeiro": {
+      "manter": true
+    },
+    "RUN-ORI-severo-lamina-rubra": {
+      "manter": true
+    },
+    "RUN-ORI-vanda-de-rokrund": {
+      "nome": "Vanda Cinzel-Frio",
+      "trocar": []
+    },
+    "RUN-ORI-dario-da-garca-preta": {
+      "manter": true
+    },
+    "RUN-ORI-kaelen-vento-calmo": {
+      "nome": "Kenji Rema-Manso",
+      "trocar": []
+    },
+    "RUN-ORI-yumi-das-folhas-de-sal": {
+      "nome": "Soraia Nó-de-Junco",
+      "trocar": []
+    },
+    "RUN-ORI-soren-tranca-de-sino": {
+      "nome": "Bira Tigela-Morna",
+      "trocar": []
+    },
+    "RUN-ORI-bjorn-quebra-gelo": {
+      "manter": true
+    },
+    "RUN-ORI-astrid-da-foice-branca": {
+      "manter": true
+    },
+    "RUN-ORI-tarek-dente-de-foca": {
+      "manter": true
+    },
+    "RUN-ORI-otavio-engrenagem": {
+      "manter": true
+    },
+    "RUN-ORI-camila-lente-de-vidro": {
+      "manter": true
+    },
+    "RUN-ORI-mario-do-relogio-seco": {
+      "manter": true
+    },
+    "RUN-ORI-ze-do-vapor-verde": {
+      "manter": true
+    },
+    "RUN-ORI-nivea-lata-velha": {
+      "manter": true
+    },
+    "RUN-ORI-beto-garganta-de-cobre": {
+      "manter": true
+    },
+    "RUN-ORI-amira-da-cisterna-dourada": {
+      "nome": "Salma da Cisterna Funda",
+      "trocar": []
+    },
+    "RUN-ORI-khalid-guia-de-duna": {
+      "manter": true
+    },
+    "RUN-ORI-samir-sombra-de-palmeira": {
+      "nome": "Tariq da Varanda Fresca",
+      "trocar": []
+    },
+    "RUN-ORI-liria-da-brasa-solar": {
+      "nome": "Nadira do Braseiro Alto",
+      "trocar": []
+    },
+    "RUN-ORI-ciro-do-arco-prateado": {
+      "manter": true
+    },
+    "RUN-ORI-maelo-do-degrau-frio": {
+      "manter": true
+    },
+    "RUN-ORI-ines-da-lanterna-apagada": {
+      "manter": true
+    },
+    "RUN-ORI-cassio-remo-de-cinza": {
+      "manter": true
+    },
+    "RUN-ORI-damiao-caca-ossos": {
+      "manter": true
+    },
+    "RUN-ORI-lucia-arpao-firme": {
+      "manter": true
+    },
+    "RUN-ORI-bento-dente-de-ouro": {
+      "manter": true
+    },
+    "RUN-ORI-iara-da-muralha-verde": {
+      "manter": true
+    },
+    "RUN-ORI-jairo-folha-de-pedra": {
+      "manter": true
+    },
+    "RUN-ORI-pipa-do-chapeu-de-cogumelo": {
+      "nome": "Fani da Sacola de Noz",
+      "trocar": []
+    },
+    "RUN-ORI-tico-da-bussola-torta": {
+      "manter": true
+    },
+    "RUN-ORI-sargento-veridiana-do-limiar": {
+      "manter": true
+    },
+    "RUN-ORI-ibrahim-olho-de-sal": {
+      "manter": true
+    },
+    "RUN-ORI-nora-sem-patente": {
+      "nome": "Dalva Sem-Patente",
+      "trocar": []
+    }
+  }
+}
