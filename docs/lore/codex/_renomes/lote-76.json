@@ -1,0 +1,505 @@
+{
+  "lote": 76,
+  "nomes": {
+    "RUN-FEI-caminhos-ocultos": {
+      "nome": "Fresta de Contrabando",
+      "trocar": [],
+      "antigo": "Caminhos Ocultos"
+    },
+    "RUN-FEI-troca-de-amuletos": {
+      "nome": "Rolo de Cais Molhado",
+      "trocar": [],
+      "antigo": "Troca de Amuletos"
+    },
+    "RUN-FEI-shake-de-roxamora": {
+      "nome": "Trago de Casca-Grossa",
+      "trocar": [],
+      "antigo": "Shake de Roxamora"
+    },
+    "RUN-FEI-cacarecos-preciosos": {
+      "nome": "Despejo do Baú Velho",
+      "trocar": [],
+      "antigo": "Cacarecos Preciosos"
+    },
+    "RUN-FEI-arpao-eletrico": {
+      "nome": "Fisga de Fio Pelado",
+      "trocar": [],
+      "antigo": "Arpão Elétrico"
+    },
+    "RUN-FEI-forca-primitiva": {
+      "nome": "Fúria de Casco-Rijo",
+      "trocar": [],
+      "antigo": "Força Primitiva"
+    },
+    "RUN-FEI-yordles-unidos": {
+      "nome": "Bandeirada de Quatro Ventos",
+      "trocar": [],
+      "antigo": "Yordles Unidos"
+    },
+    "RUN-FEI-tiro-destruidor": {
+      "nome": "Cuspe de Morteiro Curto",
+      "trocar": [],
+      "antigo": "Tiro Destruidor"
+    },
+    "RUN-FEI-tiro-duplo": {
+      "nome": "Repique de Dois Ares",
+      "trocar": [],
+      "antigo": "Tiro Duplo"
+    },
+    "RUN-FEI-sucateiro": {
+      "nome": "Gambiarra de Estaleiro",
+      "trocar": [],
+      "antigo": "Sucateiro"
+    },
+    "RUN-FEI-contencao-heroica": {
+      "nome": "Compasso de Remo Firme",
+      "trocar": [],
+      "antigo": "Contenção Heroica"
+    },
+    "RUN-FEI-dardo-venenoso": {
+      "nome": "Espinho de Baiacu",
+      "trocar": [],
+      "antigo": "Dardo Venenoso"
+    },
+    "RUN-FEI-graveto-pontudo": {
+      "nome": "Espetada de Cavilha",
+      "trocar": [],
+      "antigo": "Graveto Pontudo"
+    },
+    "RUN-FEI-amizade": {
+      "nome": "Fiança de Companheiro",
+      "trocar": [],
+      "antigo": "Amizade!"
+    },
+    "RUN-FEI-projetil-errante": {
+      "nome": "Ricochete de Tampinha",
+      "trocar": [],
+      "antigo": "Projétil Errante"
+    },
+    "RUN-FEI-apressar": {
+      "nome": "Rasteira de Vento-Sul",
+      "trocar": [],
+      "antigo": "Apressar"
+    },
+    "RUN-FEI-postura-da-nuvem": {
+      "nome": "Bote de Gaivota Rasa",
+      "trocar": [],
+      "antigo": "Postura da Nuvem"
+    },
+    "RUN-FEI-investida-relampago": {
+      "nome": "Rabada de Enguia-Branca",
+      "trocar": [],
+      "antigo": "Investida Relâmpago"
+    },
+    "RUN-FEI-jogo-das-conchas": {
+      "nome": "Copinhos de Taverna",
+      "trocar": [],
+      "antigo": "Borralho das Conchas"
+    },
+    "RUN-FEI-veredito-da-guardia": {
+      "nome": "Marretada de Meia-Légua",
+      "trocar": [],
+      "antigo": "Veredito da Guardiã"
+    },
+    "RUN-FEI-foto-da-galera": {
+      "nome": "Clarão de Bando Cheio",
+      "trocar": [],
+      "antigo": "Foto da Galera"
+    },
+    "RUN-FEI-portal-yordle": {
+      "nome": "Escotilha de Clandestino",
+      "trocar": [],
+      "antigo": "Portal Yordle"
+    },
+    "RUN-FEI-horizonte-de-eventos": {
+      "nome": "Curral de Corrente-Baixa",
+      "trocar": [],
+      "antigo": "Horizonte de Eventos"
+    },
+    "RUN-FEI-investida-heroica": {
+      "nome": "Ombrada de Proa Seca",
+      "trocar": [],
+      "antigo": "Investida Heroica"
+    },
+    "RUN-FEI-defesa-estressante": {
+      "nome": "Encolhida de Casco-Falso",
+      "trocar": [],
+      "antigo": "Defesa Estressante"
+    },
+    "RUN-FEI-cospe-fogo": {
+      "nome": "Fole de Graxa Acesa",
+      "trocar": [],
+      "antigo": "Cospe-Fogo"
+    },
+    "RUN-FEI-safanao": {
+      "nome": "Bofetada de Tronco",
+      "trocar": [],
+      "antigo": "Safanão"
+    },
+    "RUN-FEI-bomba-megainfernal": {
+      "nome": "Tonel de Duplo Estouro",
+      "trocar": [],
+      "antigo": "Bomba Megainfernal"
+    },
+    "RUN-FEI-engenhoca-yordle": {
+      "nome": "Caixote de Calafate Doido",
+      "trocar": [],
+      "antigo": "Engenhoca Yordle"
+    },
+    "RUN-FEI-brotinho-de-silfo": {
+      "nome": "Muda de Orvalho Salgado",
+      "trocar": [],
+      "antigo": "Brotinho de Silfo"
+    },
+    "RUN-FEI-ajuda-feerica": {
+      "nome": "Assobio de Coruja-Mansa",
+      "trocar": [],
+      "antigo": "Ajuda Feérica"
+    },
+    "RUN-FEI-trapeira": {
+      "nome": "Mão-Leve de Sargaço Ruim",
+      "trocar": [],
+      "antigo": "Trapeira"
+    },
+    "RUN-FEI-transposicao": {
+      "nome": "Passa-Fundo de Cabine",
+      "trocar": [],
+      "antigo": "Transposição"
+    },
+    "RUN-FEI-portal-espiritual": {
+      "nome": "Sopro de Convés Limpo",
+      "trocar": [],
+      "antigo": "Portal Espiritual"
+    },
+    "RUN-FEI-mare-violenta": {
+      "nome": "Rebento de Água Suja",
+      "trocar": [],
+      "antigo": "Maré Violenta"
+    },
+    "RUN-FEI-vazante": {
+      "nome": "Esguicho de Maré Baixa",
+      "trocar": [],
+      "antigo": "Vazante"
+    },
+    "RUN-FEI-ventos-de-guerra": {
+      "nome": "Vendaval de Tira-Dúvida",
+      "trocar": [],
+      "antigo": "Ventos de Guerra"
+    },
+    "RUN-FEI-escudo-de-durand": {
+      "nome": "Casca de Muro Velho",
+      "trocar": [],
+      "antigo": "Escudo de Durand"
+    },
+    "RUN-FEI-o-poder-da-vanguarda": {
+      "nome": "Tributo da Ponta de Lança",
+      "trocar": [],
+      "antigo": "O Poder da Vanguarda"
+    },
+    "RUN-FEI-espiritos-libertos": {
+      "nome": "Nevoeiro de Quebra-Ossos",
+      "trocar": [],
+      "antigo": "Espíritos Libertos"
+    },
+    "RUN-FEI-convocacao-xamanica": {
+      "nome": "Toque Duplo de Couro",
+      "trocar": [],
+      "antigo": "Convocação Xamânica"
+    },
+    "RUN-FEI-fera-interior": {
+      "nome": "Faro de Lobo-Marinho",
+      "trocar": [],
+      "antigo": "Fera Interior"
+    },
+    "RUN-FEI-manto-das-memorias": {
+      "nome": "Pano de Bruma Fina",
+      "trocar": [],
+      "antigo": "Manto das Memórias"
+    },
+    "RUN-FEI-sete-vidas": {
+      "nome": "Sentinela de Beira-Cais",
+      "trocar": [],
+      "antigo": "Sete Vidas"
+    },
+    "RUN-FEI-encanto": {
+      "nome": "Pisca-Passo de Seda",
+      "trocar": [],
+      "antigo": "Encanto"
+    },
+    "RUN-FEI-filhos-da-floresta": {
+      "nome": "Ronda de Três Ecos",
+      "trocar": [],
+      "antigo": "Filhos da Floresta"
+    },
+    "RUN-FEI-juntos-resistimos": {
+      "nome": "Parede de Dois Ombros",
+      "trocar": [],
+      "antigo": "Juntos Resistimos"
+    },
+    "RUN-FEI-escudo-cometa": {
+      "nome": "Borda de Sol-Cadente",
+      "trocar": [],
+      "antigo": "Escudo-cometa"
+    },
+    "RUN-FEI-lacos-de-batalha": {
+      "nome": "Nó de Pulso Firme",
+      "trocar": [],
+      "antigo": "Laços de Batalha"
+    },
+    "RUN-FEI-encarando-o-impossivel": {
+      "nome": "Firmeza Contra o Bando",
+      "trocar": [],
+      "antigo": "Encarando o Impossível"
+    },
+    "RUN-FEI-beleza-celestial": {
+      "nome": "Cegueira de Farol Alto",
+      "trocar": [],
+      "antigo": "Beleza Celestial"
+    },
+    "RUN-FEI-sal-e-suturas": {
+      "nome": "Costura de Pólvora Fria",
+      "trocar": [],
+      "antigo": "Sal e Suturas"
+    },
+    "RUN-FEI-urro-do-assassino": {
+      "nome": "Berro de Fornalha Rota",
+      "trocar": [],
+      "antigo": "Urro do Assassino"
+    },
+    "RUN-FEI-armas-dos-perdidos": {
+      "nome": "Saque da Trincheira Seca",
+      "trocar": [],
+      "antigo": "Armas dos Perdidos"
+    },
+    "RUN-FEI-pela-gloria": {
+      "nome": "Corrida do Cabeça-Quente",
+      "trocar": [],
+      "antigo": "Pela glória!"
+    },
+    "RUN-FEI-informacao-privilegiada": {
+      "nome": "Papelada de Dois Lados",
+      "trocar": [],
+      "antigo": "Informação Privilegiada"
+    },
+    "RUN-FEI-informacoes-antecipadas": {
+      "nome": "Isca de Estalo Cego",
+      "trocar": [],
+      "antigo": "Informações Antecipadas"
+    },
+    "RUN-FEI-pacificadora-de-piltover": {
+      "nome": "Balote de Telhado Alto",
+      "trocar": [],
+      "antigo": "Pacificadora de Piltover"
+    },
+    "RUN-FEI-golpe-de-misericordia": {
+      "nome": "Ordem de Despejo Seco",
+      "trocar": [],
+      "antigo": "Golpe de Misericórdia"
+    },
+    "RUN-FEI-vapores-do-sumidouro": {
+      "nome": "Fumaça de Caldeira Baixa",
+      "trocar": [],
+      "antigo": "Vapores do Sumidouro"
+    },
+    "RUN-FEI-a-mais-procurada": {
+      "nome": "Cartaz de Beira-Beco",
+      "trocar": [],
+      "antigo": "A Mais Procurada"
+    },
+    "RUN-FEI-emboscada": {
+      "nome": "Pulo do Beco Molhado",
+      "trocar": [],
+      "antigo": "Emboscada"
+    },
+    "RUN-FEI-linha-de-montagem": {
+      "nome": "Dupla de Forja Quente",
+      "trocar": [],
+      "antigo": "Linha de Montagem"
+    },
+    "RUN-FEI-disparo-chocante": {
+      "nome": "Arco de Garfo Duplo",
+      "trocar": [],
+      "antigo": "Disparo Chocante"
+    },
+    "RUN-FEI-anomalia-hextec": {
+      "nome": "Frasco de Azougue Doido",
+      "trocar": [],
+      "antigo": "Anomalia Hextec"
+    },
+    "RUN-FEI-barragem-de-misseis": {
+      "nome": "Chuva de Rojão Torto",
+      "trocar": [],
+      "antigo": "Barragem de Mísseis"
+    },
+    "RUN-FEI-energia-indomavel": {
+      "nome": "Estouro de Marco Velho",
+      "trocar": [],
+      "antigo": "Energia Indomável"
+    },
+    "RUN-FEI-ritual-arcano": {
+      "nome": "Lança de Cinza Quente",
+      "trocar": [],
+      "antigo": "Ritual Arcano"
+    },
+    "RUN-FEI-serventia-da-desolacao": {
+      "nome": "Urna de Reconstrução",
+      "trocar": [],
+      "antigo": "Serventia da Desolação"
+    },
+    "RUN-FEI-constructo-da-desolacao": {
+      "nome": "Rabisco de Poeira Viva",
+      "trocar": [],
+      "antigo": "Constructo da Desolação"
+    },
+    "RUN-FEI-duelo-no-deserto": {
+      "nome": "Círculo de Cascalho Seco",
+      "trocar": [],
+      "antigo": "Duelo no Deserto"
+    },
+    "RUN-FEI-escuridao-perfurante": {
+      "nome": "Fio de Suga-Fôlego",
+      "trocar": [],
+      "antigo": "Escuridão Perfurante"
+    },
+    "RUN-FEI-sombra-da-alvorada": {
+      "nome": "Geada de Madrugada",
+      "trocar": [],
+      "antigo": "Sombra da Alvorada"
+    },
+    "RUN-FEI-cogumelo-de-proximidade": {
+      "nome": "Bolinha de Esporo Brabo",
+      "trocar": [],
+      "antigo": "Cogumelo de Proximidade"
+    },
+    "RUN-FEI-solte-a-bomba": {
+      "nome": "Lata de Pavio Curto",
+      "trocar": [],
+      "antigo": "Solte a Bomba"
+    },
+    "RUN-FEI-contapedras-bandopolitano": {
+      "nome": "Búzio de Três Apostas",
+      "trocar": [],
+      "antigo": "Contapedras Bandopolitano"
+    },
+    "RUN-FEI-prisao-cosmica": {
+      "nome": "Badalada de Âncora Presa",
+      "trocar": [],
+      "antigo": "Prisão Cósmica"
+    },
+    "RUN-FEI-poeirinha-espirrenta": {
+      "nome": "Pitada de Sal-de-Prata",
+      "trocar": [],
+      "antigo": "Poeirinha Espirrenta!"
+    },
+    "RUN-FEI-prece-atendida": {
+      "nome": "Ladainha de Água Funda",
+      "trocar": [],
+      "antigo": "Prece Atendida"
+    },
+    "RUN-FEI-sermao-da-correnteza": {
+      "nome": "Berro da Boca de Barra",
+      "trocar": [],
+      "antigo": "Sermão da Correnteza"
+    },
+    "RUN-FEI-golpe-de-tentaculo": {
+      "nome": "Chicotada de Ventosa",
+      "trocar": [],
+      "antigo": "Golpe de Tentáculo"
+    },
+    "RUN-FEI-olho-de-nagacaburos": {
+      "nome": "Olho da Maré Grossa",
+      "trocar": [],
+      "antigo": "Olho de Nagacáburos"
+    },
+    "RUN-FEI-recompensa-rica": {
+      "nome": "Punhado de Mesa Farta",
+      "trocar": [],
+      "antigo": "Recompensa Rica"
+    },
+    "RUN-FEI-picaretagem": {
+      "nome": "Unha-Leve de Trapiche",
+      "trocar": [],
+      "antigo": "Picaretagem"
+    },
+    "RUN-FEI-contapedras-sentinense": {
+      "nome": "Dado Riscado de Docas",
+      "trocar": [],
+      "antigo": "Contapedras Sentinense"
+    },
+    "RUN-FEI-sangue-na-agua": {
+      "nome": "Isca de Rastro Quente",
+      "trocar": [],
+      "antigo": "Sangue na Água"
+    },
+    "RUN-FEI-fascinacao": {
+      "nome": "Chamariz de Casca Mole",
+      "trocar": [],
+      "antigo": "Fascinação"
+    },
+    "RUN-FEI-decreto-real": {
+      "nome": "Selo de Guarda-Mor",
+      "trocar": [],
+      "antigo": "Decreto Real"
+    },
+    "RUN-FEI-contapedras-demaciano": {
+      "nome": "Tabuinha de Juramento",
+      "trocar": [],
+      "antigo": "Contapedras Demaciano"
+    },
+    "RUN-FEI-luz-inspiradora": {
+      "nome": "Alvorada de Pátio Limpo",
+      "trocar": [],
+      "antigo": "Luz Inspiradora"
+    },
+    "RUN-FEI-pavor-glacial": {
+      "nome": "Uivo de Calafrio Branco",
+      "trocar": [],
+      "antigo": "Pavor Glacial"
+    },
+    "RUN-FEI-gelo-rachado": {
+      "nome": "Trinca de Poça Gelada",
+      "trocar": [],
+      "antigo": "Gelo Rachado"
+    },
+    "RUN-FEI-asas-da-criofenix": {
+      "nome": "Sudoeste de Granizo Fino",
+      "trocar": [],
+      "antigo": "Asas da Criofênix"
+    },
+    "RUN-FEI-ferocidade-do-garreroz": {
+      "nome": "Couro de Boi-da-Neve",
+      "trocar": [],
+      "antigo": "Ferocidade do Garreroz"
+    },
+    "RUN-FEI-encenacoes-nefastas": {
+      "nome": "Saída de Pano Fechado",
+      "trocar": [],
+      "antigo": "Encenações Nefastas"
+    },
+    "RUN-FEI-emboscada-do-dragao": {
+      "nome": "Par de Serpentes de Tinta",
+      "trocar": [],
+      "antigo": "Emboscada do Dragão"
+    },
+    "RUN-FEI-chamado-dos-kinkou": {
+      "nome": "Batida de Oco de Bambu",
+      "trocar": [],
+      "antigo": "Chamado dos Kinkou"
+    },
+    "RUN-FEI-tempestade-de-laminas": {
+      "nome": "Roda de Facas Soltas",
+      "trocar": [],
+      "antigo": "Tempestade de Lâminas"
+    },
+    "RUN-FEI-contapedras-ioniano": {
+      "nome": "Trinca de Seixo Verde",
+      "trocar": [],
+      "antigo": "Contapedras Ioniano"
+    },
+    "RUN-FEI-apoio-moral": {
+      "nome": "Escora de Ombro Amigo",
+      "trocar": [],
+      "antigo": "Apoio Moral"
+    }
+  }
+}
