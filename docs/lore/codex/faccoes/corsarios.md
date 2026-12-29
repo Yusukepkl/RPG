@@ -3,16 +3,16 @@
 Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 
 
-## COR-FAC-frota-revolucionaria — Levante da Corda Solta
+## COR-FAC-frota-revolucionaria — Exército Revolucionário
 `original: sim · mar: Grand Line · cultura: Corsários (One Piece) · poder econômico: A · poder militar: SS · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Derrubar nobres que sugam imposto de ilha pobre e devolver a chave do cais a quem trabalha.
 **Líder:** Leandro Fonseca (chefe de gabinete) e comando fora de vista
 **Territórios:** Esconderijos rotativos em ilhas pequenas e contatos nos Blues
-**Inimigos:** Mesa Alta dos Sete Portos, Agentes do Selo Sem Letra e frotas de cobrança.
+**Inimigos:** Governo Mundial, Polícia Secreta do Governo e frotas de cobrança.
 **Fonte:** criação do jogo
 [mestre] **Segredos:** Gente infiltrada em cargueiro mercante desvia farinha e pólvora semanas antes de cada levante.
 
-## COR-FAC-marinha-qg-central — Forte Central da Armada
+## COR-FAC-marinha-qg-central — Quartel-General da Marinha
 `original: sim · mar: Grand Line · cultura: Corsários (One Piece) · poder econômico: SSS · poder militar: SSS · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Segurar a lei escrita nos quatro mares contra bandeira pirata e revolta armada.
 **Líder:** O almirante-mor e a cúpula da farda
@@ -21,16 +21,16 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 **Fonte:** criação do jogo
 [mestre] **Segredos:** Dentro da própria sala de guerra ninguém fecha acordo entre punir sem exceção ou poupar gente simples.
 
-## COR-FAC-cipher-pol-sombra — Escritório da Tinta Apagada
+## COR-FAC-cipher-pol-sombra — Polícia Secreta, Ramo das Sombras
 `original: sim · mar: Grand Line · cultura: Corsários (One Piece) · poder econômico: S · poder militar: SS · coleção: CORSARIOS_FACCOES`
-**Ideologia:** Limpar rastros antes que o papel seque e manter os podres de Mesa Alta dos Sete Portos longe dos jornais de cais.
+**Ideologia:** Limpar rastros antes que o papel seque e manter os podres de Governo Mundial longe dos jornais de cais.
 **Líder:** Mesa fechada de despachantes que trocam de rosto e de nome a cada troca de maré
 **Territórios:** Galpões de fachada em portos de canal, ancoradouros de passagem e entrepostos de fronteira
 **Inimigos:** Pesquisadores sem licença, rebeldes de porto e espiões de outra folha de pagamento.
 **Fonte:** criação do jogo
 [mestre] **Segredos:** Compram plantas de casco e somem com testemunhas de doca sem mandar sequer um bilhete à Marinha do lugar.
 
-## COR-FAC-corsarios-do-governo — Frota do Alvará de Ferro
+## COR-FAC-corsarios-do-governo — Corsários Licenciados do Governo
 `original: sim · mar: Grand Line · cultura: Corsários (One Piece) · poder econômico: SS · poder militar: SS · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Pagar dívida de paz com o selo na mão: afundar pirata miúdo e atender apito naval quando a conta aperta.
 **Líder:** Sete capitães soltos que só dividem a mesma tinta no papel
@@ -39,7 +39,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 **Fonte:** criação do jogo
 [mestre] **Segredos:** Quase todo assento gira um negócio paralelo de sal, ferro ou gente sumida por baixo do pano oficial.
 
-## COR-FAC-frota-dos-imperadores — Junta das Quatro Âncoras
+## COR-FAC-frota-dos-imperadores — Pacto dos Quatro Imperadores
 `original: sim · mar: Novo Mundo · cultura: Corsários (One Piece) · poder econômico: SSS · poder militar: SSS · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Cada capitão de grande casco cobra dízimo, dita hora de abrir o porto e faz a bandeira pesar mais que a âncora.
 **Líder:** Quatro capitães donos do próprio horizonte

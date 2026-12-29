@@ -224,7 +224,7 @@ const BACKSTAGE_TERMS = Object.freeze(['Ledger Encadeado', 'Arquivo de Arcos', '
 const PLAYER_GLOSSARY = Object.freeze({
   'Era Única do Oceano': { term: 'Oceano sem calendário', def: 'Ninguém no mar conta os anos. O passado vive em memória, lenda e cicatriz.' },
   'Haki (Arco Avançado)': { term: 'Haki', def: 'Domínio raro da vontade e da presença. Só se firma em quem já atravessou muita coisa.' },
-  'Pior Geração (Supernovas)': { term: 'Pior Geração', def: 'Os estreantes que a Mesa Alta dos Sete Portos mais queria presos. Cada bando cresce no seu canto do oceano.' },
+  'Pior Geração (Supernovas)': { term: 'Pior Geração', def: 'Os estreantes que o Governo Mundial mais queria presos. Cada bando cresce no seu canto do oceano.' },
   'Tropa de Patrulha': { term: 'Tropa de Patrulha', def: 'Navios menores da Marinha. Quanto mais procurado o bando, mais deles na água.' },
   'Buster Call': { term: 'Buster Call', def: 'A ordem que a Marinha guarda para o fim: uma frota inteira contra uma ilha só.' },
   'Reputação em 4 Eixos': { term: 'Reputação', def: 'O que se diz do bando: fama, infâmia, respeito na rua e honra.' },
@@ -721,7 +721,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   mentor_civil: { label: 'Treinar um amigo', port: true },
   rare_meet: { label: 'Falar com quem está de passagem', port: true },
   straw_hat: { label: 'Entrar na história do bando do chapéu de palha', port: true },
-  warlord_pact: { label: 'Tratar com a Mesa Alta dos Sete Portos', port: true },
+  warlord_pact: { label: 'Tratar com o Governo Mundial', port: true },
   culture_act: { label: 'Entrar na história de uma cultura', port: true },
   culture_event: { label: 'Tomar parte no que acontece no porto', port: true },
   set_member_class: { label: 'Trocar a função de um tripulante' },
@@ -754,7 +754,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
 
 /** Tipo da ação de cena (engineAction.type) → regra em ACTION_RULES. */
 const SCENE_ACTION_RULES = Object.freeze({
-  combat: 'combat_turn', combat_retreat: 'combat_retreat', combat_stall: 'combat_turn', recruit: 'recruit_member', social: 'social_act', clue: 'collect_clue', rest_respiro: 'rest', tavern_round: 'social_act',
+  combat: 'combat_turn', combat_retreat: 'combat_retreat', combat_stall: 'combat_turn', combat_talk: 'combat_turn', combat_try: 'combat_turn', combat_item: 'use_consumable', recruit: 'recruit_member', social: 'social_act', clue: 'collect_clue', rest_respiro: 'rest', tavern_round: 'social_act',
   voyage_day: 'voyage_day', seek_companion: 'procedural_place', faction_step: 'faction_step',
   arc_rival_act: 'rival_act', arc_treasure: 'claim_treasure', arc_wait_tide: 'wait_tide', arc_depart: 'arc_depart',
   arc_voyage: 'arc_act', arc_contract: 'arc_act', arc_member_deed: 'arc_act', arc_prep: 'arc_act', arc_climax: 'arc_act',
@@ -1072,7 +1072,7 @@ const MASSIVE_WORLD_LORE = {
   era: 'Era Única do Oceano — tempo contínuo, sem datas',
   overview: 'Um único oceano contínuo dividido em Quatro Blues (East, West, North, South), a perigosa Grand Line e o brutal Novo Mundo. Tudo acontece num só mundo: culturas shinobi, feiticeiros de energia amaldiçoada, usuários de grimório, mutantes e piratas clássicos coexistem como ilhas, clãs e facções do mesmo planeta.',
   pillars: [
-    { title: 'Geopolítica & Soberania', text: 'Mesa Alta dos Sete Portos, Marinha (QG + Almirantes), 7 assentos Shichibukai (exige convite oficial por feitos, fama e poder) e 4 Imperadores Yonkou (exige proximidade física + vitória real). A Pior Geração cresce em paralelo em 10 tripulações Supernova distintas.' },
+    { title: 'Geopolítica & Soberania', text: 'Governo Mundial, Marinha (QG + Almirantes), 7 assentos Shichibukai (exige convite oficial por feitos, fama e poder) e 4 Imperadores Yonkou (exige proximidade física + vitória real). A Pior Geração cresce em paralelo em 10 tripulações Supernova distintas.' },
     { title: 'Economia, Mercado Negro & Raridades', text: 'O comércio legítimo gira em torno de suprimentos, madeira, pólvora e mapas. Akuma no Mi são raríssimas em circulação, ainda mais raras em eventos, e quase incompráveis no Mercado Negro (260M a 5B B$). A única manopla de energia existente (1/1) é um projeto futuro da Inventora.' },
     { title: 'Equilíbrio de Poderes', text: 'Nenhum sistema anula completamente outro. Haki só é aprendido bem pra frente em arcos avançados (mas pode afetar maldições nas ilhas Jujutsu). No East Blue, o mar mais calmo possível, todos esses poderes são extremamente raros.' },
     { title: 'Culturas Integradas do Mesmo Mundo', text: 'Arquipélagos Shinobi (chakra, selos e clãs antigos), ilhas de Feitiçaria/Jujutsu (maldições e barreiras), reinos de Grimório (magia elemental e anti-magia), territórios Mutantes (fatores biológicos) e portos clássicos de One Piece.' }
@@ -1188,8 +1188,8 @@ const ISLAND_IMPACT = Object.freeze({
   'entregar-procurado': ['O procurado entregue.', 'A Marinha do porto.'],
   'delatar-lacre': ['A célula do Lacre.', 'Mercadores honestos.'],
   'feito-tripulante': ['Ninguém.', 'A gente do porto.'],
-  'ato-contra-governo': ['A Mesa Alta dos Sete Portos.', 'Quem esperava que alguém desafiasse o Governo.'],
-  'aceitar-pacto': ['Quem confiava no bando contra o Governo.', 'A Mesa Alta dos Sete Portos.'],
+  'ato-contra-governo': ['O Governo Mundial.', 'Quem esperava que alguém desafiasse o Governo.'],
+  'aceitar-pacto': ['Quem confiava no bando contra o Governo.', 'O Governo Mundial.'],
   'arco1-fim': ['Quem mandava no porto antes.', 'A gente que embarcou com o bando.'],
   PATRULHA: ['Quem vive de contrabando.', 'Mercadores com papel em dia.'],
   BLOQUEIO: ['Mercadores e pescadores, sem rota.', 'Quem tem estoque para vender caro.'],
@@ -2458,6 +2458,114 @@ const COMBAT_FLOW = Object.freeze({
 });
 
 /**
+ * A rodada de luta (UVP_COMBAT_RESOLVER.exchange): capitão, bando e inimigo decidem juntos, e o motor resolve
+ * de uma vez. O jogador só escolhe pelo capitão.
+ * crew: cada tripulante age sozinho. strikeByRank = golpe pelo rank dele; front/other = peso de quem é de
+ *   briga e de quem não é; capPct = teto do bando por rodada, em % da vida do inimigo; fear = o que assusta e
+ *   o que segura; healPct = vida que o médico devolve, healsPerFight vezes; cover/distract = quanto cortam do
+ *   golpe no capitão.
+ * foe: aimCrewPct = chance de o golpe ir para alguém do bando; coverHitPct = de pegar em quem protege.
+ * talk: chance de cada conversa, antes dos fatos da luta. tryOut: ação livre. flee: o preço de fugir.
+ */
+const COMBAT_ROUND = Object.freeze({
+  crew: Object.freeze({
+    strikeByRank: Object.freeze({ E: 2, D: 3, C: 5, B: 7, A: 10, S: 14, SS: 19, SSS: 25 }),
+    swing: 0.25, front: 1, other: 0.5, orderedMult: 1.3, capPct: 14,
+    stamina: 8, restBelow: 15,
+    healPct: 6, healsPerFight: 2, healBelowPct: 60,
+    coverMult: 0.6, distractMult: 0.85, minGuardMult: 0.5,
+    cheer: 8, cheerMax: 24,
+    fear: Object.freeze({ base: 15, perRank: 12, hurt: 25, captainLow: 15, perFallen: 10, front: -15, foeLow: -20, ordered: -10, perMorale: -0.3, runAt: 70, runPct: 35, max: 90,
+      temperament: Object.freeze({ prudente: 10, impulsivo: -20, generoso: -5, orgulhoso: -10, curioso: 0, leal: -15, reservado: 5, brincalhao: 5 }) }),
+    obey: Object.freeze({ base: 80, perTension: -0.5, defianceTension: 3, temperament: Object.freeze({ leal: 20, prudente: 5, impulsivo: -20, orgulhoso: -15 }) })
+  }),
+  foe: Object.freeze({ aimCrewPct: 30, coverHitPct: 35 }),
+  lowPct: 35,
+  talk: Object.freeze({
+    provocar: Object.freeze({ base: 55, perWit: 0.25, repeat: -15, min: 10, max: 85, replyMult: 1.15, opening: 1.25 }),
+    render: Object.freeze({ base: -45, perHurt: 110, perRank: 8, perMember: 3, maxCrew: 12, marine: -20, repeat: -10, min: 0, max: 85, freshAbovePct: 60, freshMax: 5 }),
+    negociar: Object.freeze({ bySide: Object.freeze({ cacador: 60, civil: 60, outro: 45, marinha: 8 }), perHurt: 25, repeat: -20, min: 3, max: 85,
+      priceByRank: Object.freeze({ E: 800, D: 1500, C: 4000, B: 12000, A: 40000, S: 150000, SS: 500000, SSS: 2000000 }), hunterPosterPct: 2 })
+  }),
+  tryOut: Object.freeze({
+    base: 50, perAxis: 0.6, perFatigue: -0.15, repeat: -12, min: 10, max: 85, fatigue: 6, failMult: 1.1,
+    kinds: Object.freeze({
+      ambiente: Object.freeze({ axes: Object.freeze(['HT', 'EI']), opening: 1.35 }),
+      engano: Object.freeze({ axes: Object.freeze(['EI', 'IP']), opening: 1.35 }),
+      esquiva: Object.freeze({ axes: Object.freeze(['HT', 'RV']), opening: 1.15, replyMult: 0.35, failMult: 0.85 })
+    })
+  }),
+  flee: Object.freeze({ pursePct: 15, minPurse: 100, fameLossPct: 5 })
+});
+
+/** O que um tripulante sabe fazer numa briga, pela classe e pela subclasse. */
+function crewRoundPart(classId, subClassId) {
+  const front = [classId, subClassId].some(id => CREW_CLASSES.some(c => c.id === id && c.combatant));
+  return front ? 'frente' : classId === 'medico' ? 'cura' : classId === 'musico' ? 'voz' : 'apoio';
+}
+
+/**
+ * O medo de um tripulante nesta rodada, de 0 a COMBAT_ROUND.crew.fear.max. Conta pura.
+ * @param {{part: string, temperament: string, rankGap: number, hurt: boolean, captainLow: boolean, foeLow: boolean, fallen: number, morale: number, heart: number, order: string|null}} f
+ *   rankGap = quantos ranks o inimigo está acima dele; heart = ânimo que o músico já deu
+ * @returns {number}
+ */
+function crewDread(f) {
+  const F = COMBAT_ROUND.crew.fear;
+  const n = F.base + F.perRank * Math.max(0, f.rankGap) + (f.hurt ? F.hurt : 0) + (f.captainLow ? F.captainLow : 0) + F.perFallen * f.fallen
+    + (f.part === 'frente' ? F.front : 0) + (f.foeLow ? F.foeLow : 0) + (f.order === 'avancar' ? F.ordered : 0)
+    + F.perMorale * (f.morale - 50) + (F.temperament[f.temperament] || 0) - f.heart;
+  return Math.max(0, Math.min(F.max, Math.round(n)));
+}
+
+/**
+ * O que o tripulante escolhe fazer sozinho, já passado o medo. Conta pura.
+ * @param {{part: string, temperament: string, captainPct: number, healsLeft: number, reaches: boolean}} f
+ *   reaches = o golpe dele encosta neste inimigo
+ * @param {number} roll 0 a 1
+ * @returns {'golpe'|'cobrir'|'distrair'|'tratar'|'animar'}
+ */
+function crewRoundChoice(f, roll) {
+  if (f.part === 'cura') return f.healsLeft > 0 && f.captainPct < COMBAT_ROUND.crew.healBelowPct ? 'tratar' : 'distrair';
+  if (f.part === 'voz') return roll < 0.5 ? 'animar' : 'distrair';
+  if (f.captainPct < COMBAT_ROUND.lowPct && ['leal', 'generoso', 'prudente'].includes(f.temperament)) return 'cobrir';
+  if (!f.reaches) return 'distrair';
+  return f.part === 'frente' || roll < 0.4 ? 'golpe' : 'distrair';
+}
+
+/** Chance (0 a 100) de uma conversa no meio da luta. foeHurt vai de 0 (inteiro) a 1 (no fim). Conta pura. */
+function talkChance(kind, f) {
+  const T = COMBAT_ROUND.talk[kind];
+  if (!T) return 0;
+  const again = T.repeat * f.said;
+  const n = kind === 'provocar' ? T.base + T.perWit * f.wit + again
+    : kind === 'render' ? T.base + T.perHurt * f.foeHurt + T.perRank * f.rankOver + Math.min(T.maxCrew, T.perMember * f.standing) + (f.side === 'marinha' ? T.marine : 0) + again
+      : (T.bySide[f.side] || T.bySide.outro) + T.perHurt * f.foeHurt + again;
+  const max = kind === 'render' && (1 - f.foeHurt) * 100 > T.freshAbovePct ? T.freshMax : T.max;
+  return Math.max(T.min, Math.min(max, Math.round(n)));
+}
+
+/** Chance (0 a 100) de uma ação livre dar certo: eixos do capitão contra os do inimigo, cansaço e repetição. */
+function tryChance(kind, mine, theirs, fatigue, tried) {
+  const T = COMBAT_ROUND.tryOut;
+  const axes = T.kinds[kind].axes;
+  const gap = axes.reduce((s, k) => s + (Number(mine[k]) || 0) - (Number(theirs[k]) || 0), 0) / axes.length;
+  return Math.max(T.min, Math.min(T.max, Math.round(T.base + T.perAxis * gap + T.perFatigue * fatigue + T.repeat * tried)));
+}
+
+/** O que se vê cada tripulante fazer na rodada. {foe} = inimigo, {cap} = capitão. */
+const CREW_ROUND_ACTS = Object.freeze({
+  golpe: Object.freeze({ mark: 'Ataque', lines: Object.freeze(['acerta {foe} pelo lado que ninguém olhava', 'entra na briga sem pedir licença e bate em {foe}', 'faz {foe} dividir a atenção e cobra por isso', 'acha uma brecha e bate em {foe} antes de ela fechar']) }),
+  cobrir: Object.freeze({ mark: 'Proteção', lines: Object.freeze(['se mete entre {foe} e {cap}', 'fecha a passagem com o corpo, e {foe} precisa dar a volta', 'puxa {cap} pela gola no segundo certo']) }),
+  distrair: Object.freeze({ mark: 'Distração', lines: Object.freeze(['grita e atira o que tem na mão, e {foe} vira o rosto', 'dá a volta por trás e obriga {foe} a contar gente', 'chuta uma caixa no caminho de {foe}']) }),
+  tratar: Object.freeze({ mark: 'Cuidado', lines: Object.freeze(['aperta um pano no corte de {cap} entre um golpe e outro', 'amarra o braço de {cap} com três voltas e um nó, sem parar de andar']) }),
+  animar: Object.freeze({ mark: 'Ânimo', lines: Object.freeze(['puxa uma cantiga no meio do barulho, e o bando respira junto', 'bate o ritmo na madeira, e quem ia recuar fica']) }),
+  hesitar: Object.freeze({ mark: 'Medo', lines: Object.freeze(['olha para {foe} e não sai do lugar', 'levanta a mão e não completa o gesto', 'dá um passo para trás e finge que era de propósito']) }),
+  fugir: Object.freeze({ mark: 'Medo', lines: Object.freeze(['larga tudo e corre para a rua de trás', 'some no meio de quem assistia']) }),
+  recuar: Object.freeze({ mark: 'Recuo', lines: Object.freeze(['sai do alcance de {foe} e espera', 'recua sem dar as costas']) })
+});
+
+/**
  * Navio e passagem (UVP_VOYAGE_ENGINE). O capitão começa sem navio: até ter um, viaja como passageiro
  * dentro do próprio mar, pagando por dia ou trabalhando no convés (workFatigue a mais por dia).
  * O barco do chefe do cais vem com o tesouro do arco 1 (bossHull); antes disso, dá para comprar um usado.
@@ -3596,19 +3704,19 @@ const PROMISE_RULES = Object.freeze({
 const MENTOR_RULES = Object.freeze({ minRelation: 3, sessions: 3 });
 
 /**
- * Convite dos Capitães de Carta Corrida (faccoes-e-bandos.md, 3.4): só depois do arco 5, com assento vago,
+ * Convite dos Corsários do Governo (faccoes-e-bandos.md, 3.4): só depois do arco 5, com assento vago,
  * feitos, fama e poder. O pacto suspende os cartazes e cobra: de tempos em tempos o Governo manda
  * caçar um bando da região. Ordem ignorada, aviso descoberto ou rompimento acaba com o pacto de vez.
  */
 const WARLORD_RULES = Object.freeze({
   minBounty: 100000000, minFeats: 3, minStage: 3, offerDays: 20, retryDays: 45,
   loyaltyCost: 15, breakPosterSteps: 2, order: Object.freeze({ everyDays: 15, dueDays: 20, profit: 2, failSupplies: 8 }),
-  sign: 'Um funcionário de terno claro espera no cais com uma carta de selo azul. A Mesa Alta dos Sete Portos oferece um assento entre os seus Corsários, e a rua inteira finge que não viu.',
+  sign: 'Um funcionário de terno claro espera no cais com uma carta de selo azul. O Governo Mundial oferece um assento entre os seus Corsários, e a rua inteira finge que não viu.',
   orderSign: 'O homem de terno claro está de volta, com um nome num papel dobrado: ',
   choices: Object.freeze({
-    aceitar: Object.freeze({ label: 'Assinar o pacto e virar Capitão de Carta Corrida', rumo: 'Mesa Alta dos Sete Portos', risco: 'As letras miúdas da carta', preco: 'O respeito de quem confiava no bando', outcome: 'pega a pena e lê a carta até a última linha.',
+    aceitar: Object.freeze({ label: 'Assinar o pacto e virar Corsário do Governo', rumo: 'Governo Mundial', risco: 'As letras miúdas da carta', preco: 'O respeito de quem confiava no bando', outcome: 'pega a pena e lê a carta até a última linha.',
       after: 'A tinta seca. Os cartazes somem dos muros, e com eles alguns acenos no cais.' }),
-    recusar: Object.freeze({ label: 'Devolver a carta do Governo sem assinar', rumo: 'Mesa Alta dos Sete Portos', risco: 'O Governo não gosta de ouvir não', preco: 'Um mar sem perseguição', outcome: 'dobra a carta e a devolve.',
+    recusar: Object.freeze({ label: 'Devolver a carta do Governo sem assinar', rumo: 'Governo Mundial', risco: 'O Governo não gosta de ouvir não', preco: 'Um mar sem perseguição', outcome: 'dobra a carta e a devolve.',
       after: 'O homem guarda a carta, limpa os óculos e vai embora sem pressa. Na taverna, alguém paga uma rodada.' }),
     cumprir: Object.freeze({ label: 'Cumprir a ordem do Governo e caçar o bando do papel', rumo: 'Pacto', risco: 'Eles sabem que alguém vem', preco: 'Fazer o serviço sujo dos outros', outcome: 'manda içar a âncora antes do sol.',
       after: 'A luta é curta e feia. O homem de terno conta os presos e risca o nome do papel.', fail: 'Eles estavam esperando. O bando volta com a vela rasgada e o papel ainda no bolso.' }),
@@ -4014,7 +4122,7 @@ const ARC1_RULES = Object.freeze({
   }),
   /** Horas que cada tipo de ação gasta no relógio (o dia vira à meia-noite pelo relógio único). */
   hoursByAction: Object.freeze({
-    default: 3, combat: 1, combat_retreat: 1, combat_stall: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
+    default: 3, combat: 1, combat_retreat: 1, combat_stall: 1, combat_talk: 1, combat_try: 1, combat_item: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
     rest_respiro: 8, tavern_round: 3, voyage_day: 24, arc_rival: 2, arc_antagonist: 4, arc_treasure: 2, arc_depart: 1, faction_step: 2,
     arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_hold: 1, arc_hide: 24, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
     train_power: 4, second_path: 4, seal_pact: 1, heal_power: 1, collect_material: 3, scout_place: 4,
@@ -4487,7 +4595,7 @@ const CREW_AGENDA = Object.freeze([
   Object.freeze({ tipo: 'TOMADA', alvo: 'ilha_alheia' })
 ]);
 
-/** Assentos dos Capitães de Carta Corrida (seção 3.4). */
+/** Assentos dos Corsários do Governo (seção 3.4). */
 const SHICHIBUKAI_SEATS = Object.freeze([
   [1, 'Dante Vasconcelos', 'SSS', 'Novo Mundo', 'Maior espadachim conhecido.', null],
   [2, 'Severino Maltez', 'S', 'Grand Line', 'Rede de influência clandestina no reino do deserto.', 10],
@@ -4520,7 +4628,7 @@ const STRAW_HAT_TUNING = Object.freeze({
     5: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'East Blue', delta: 1, text: 'Ramiro Salema cai; a ilha sai do controle dele; primeira recompensa do garoto de borracha.' }]),
     6: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'Grand Line', delta: 1, text: 'Álvaro Trindade passa a caçar o bando do Chapéu de Palha.' }]),
     10: Object.freeze([{ op: 'seat', kind: 'shichibukai', seat: 2, text: 'Severino Maltez preso; a Baroque Works acaba; o assento 2 dos Corsários fica vago.' }]),
-    13: Object.freeze([{ op: 'heat', fac: 'fac-gov', region: 'Grand Line', delta: 2, text: 'A ilha judicial cai; o Governo declara guerra ao bando; uma unidade dos Agentes do Selo Sem Letra é derrotada.' }, { op: 'setback', fac: 'fac-gov-cp', steps: 2 }]),
+    13: Object.freeze([{ op: 'heat', fac: 'fac-gov', region: 'Grand Line', delta: 2, text: 'A ilha judicial cai; o Governo declara guerra ao bando; uma unidade da Polícia Secreta do Governo é derrotada.' }, { op: 'setback', fac: 'fac-gov-cp', steps: 2 }]),
     14: Object.freeze([{ op: 'seat', kind: 'shichibukai', seat: 6, text: 'O senhor do navio fantasma cai; o assento 6 dos Corsários fica vago.' }]),
     17: Object.freeze([{ op: 'heat', fac: 'fac-mar', region: 'Grand Line', delta: 2, text: 'Presos perigosos soltos: o mercado negro e os piratas ganham força; a Marinha fica em alerta.' }, { op: 'people', fac: 'fac-mn', delta: 4 }]),
     18: Object.freeze([{ op: 'seat', kind: 'yonkou', seat: 2, status: 'em disputa', text: 'Barba Branca morre; o território dele entra em disputa; a Marinha leva o QG para o Novo Mundo e recruta em massa.' }, { op: 'hq', fac: 'fac-mar', region: 'Novo Mundo' }, { op: 'people', fac: 'fac-mar', delta: 10 }]),
@@ -4589,8 +4697,8 @@ function islandInitialController(isl) {
   if (region === 'Ilha dos Homens-Peixe') return { fac: 'fac-peixe', seat: null };
   if (region === 'Inferno' || region === 'Portal do Inferno' || region === 'Ilhas do Céu') return { fac: 'local', seat: null };
   let fac = 'local';
-  // "Forte Central da Armada" é o quartel-general da Marinha com o nome original (lotes dos Originais).
-  if (/Marinha|Forte Central da Armada/.test(a) && !/Sem Marinha|sem Marinha/.test(a)) fac = 'fac-mar';
+  // "Quartel-General da Marinha" é o quartel-general da Marinha com o nome original (lotes dos Originais).
+  if (/Marinha|Quartel-General da Marinha/.test(a) && !/Sem Marinha|sem Marinha/.test(a)) fac = 'fac-mar';
   else if (/alquimistas do governo/i.test(a)) fac = 'fac-gov';
   else if (/^Governo ou bando hostil/.test(a)) fac = region === 'Novo Mundo' ? 'fac-yonkou' : 'fac-gov';
   else if (/Polícia de porto comprada/i.test(a)) fac = 'fac-mn';
@@ -4971,11 +5079,11 @@ const DEED_TYPES = freezeDeep({
   'feito-tripulante': { tipo: null, rep: { 'fac-mar': -3 }, povo: 6, feat: 1, econ: null, marineDefeat: false, verdade: '{membro}, do bando de {capitao}, resolveu sem ajuda um problema do porto em {ilha}.' },
   'resgate-preso': { tipo: 'fuga-prisao', rep: { 'fac-mar': -15, 'fac-gov': -10, 'fac-rev': 5 }, povo: 0, feat: 2, econ: null, marineDefeat: true, verdade: 'O bando de {capitao} tirou um dos seus da cela da Marinha em {ilha}.' },
   // Clímax do arco 5: o cartaz e a manchete saem do próprio marco (UVP_ARCS), não daqui.
-  'ato-contra-governo': { tipo: null, tag: 'ACT_AGAINST_WG', rep: { 'fac-mar': -30, 'fac-gov': -40, 'fac-rev': 15, 'fac-mn': 5 }, povo: 10, feat: 0, econ: 'guerra', marineDefeat: false, verdade: 'O bando de {capitao} desafiou a Mesa Alta dos Sete Portos diante de todos em {ilha}.' },
-  // Pacto dos Capitães de Carta Corrida (WARLORD_RULES): a manchete da posse sai do próprio pacto.
-  'aceitar-pacto': { tipo: null, rep: { 'fac-mar': 20, 'fac-gov': 30, 'fac-rev': -50 }, povo: -10, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} assinou o pacto da Mesa Alta dos Sete Portos em {ilha}.' },
-  'recusar-pacto': { tipo: null, rep: { 'fac-gov': -5, 'fac-rev': 10 }, povo: 3, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} recusou o pacto da Mesa Alta dos Sete Portos em {ilha}.' },
-  'romper-pacto': { tipo: null, rep: { 'fac-mar': -15, 'fac-gov': -30, 'fac-rev': 10 }, povo: 5, feat: 0, econ: null, marineDefeat: false, verdade: 'O pacto entre a Mesa Alta dos Sete Portos e o bando de {capitao} acabou.' },
+  'ato-contra-governo': { tipo: null, tag: 'ACT_AGAINST_WG', rep: { 'fac-mar': -30, 'fac-gov': -40, 'fac-rev': 15, 'fac-mn': 5 }, povo: 10, feat: 0, econ: 'guerra', marineDefeat: false, verdade: 'O bando de {capitao} desafiou o Governo Mundial diante de todos em {ilha}.' },
+  // Pacto dos Corsários do Governo (WARLORD_RULES): a manchete da posse sai do próprio pacto.
+  'aceitar-pacto': { tipo: null, rep: { 'fac-mar': 20, 'fac-gov': 30, 'fac-rev': -50 }, povo: -10, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} assinou o pacto do Governo Mundial em {ilha}.' },
+  'recusar-pacto': { tipo: null, rep: { 'fac-gov': -5, 'fac-rev': 10 }, povo: 3, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} recusou o pacto do Governo Mundial em {ilha}.' },
+  'romper-pacto': { tipo: null, rep: { 'fac-mar': -15, 'fac-gov': -30, 'fac-rev': 10 }, povo: 5, feat: 0, econ: null, marineDefeat: false, verdade: 'O pacto entre o Governo Mundial e o bando de {capitao} acabou.' },
   'avisar-procurado': { tipo: null, rep: { 'fac-mar': -10, 'fac-gov': -15, 'fac-rev': 10 }, povo: 3, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} avisou {oficial} de que o Governo vinha atrás dele.' },
   'arco1-fim': { tipo: 'arco1-fim', rep: {}, povo: 5, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} deixou {ilha} com gente nova a bordo.' }
 });
@@ -5975,7 +6083,7 @@ const CONSPIRATOR_DATA = freezeDeep({
   ],
   sides: [
     { id: 'marinha', ladder: ['Capitão de patrulha da Marinha', 'Comodoro da Marinha', 'Contra-almirante da Marinha'], classes: ['combatente', 'vigia'] },
-    { id: 'governo', ladder: ['Fiscal da Mesa Alta dos Sete Portos', 'Inspetor-chefe da Mesa Alta dos Sete Portos', 'Comissário da Mesa Alta dos Sete Portos'], classes: ['especialista', 'vigia'] }
+    { id: 'governo', ladder: ['Fiscal do Governo Mundial', 'Inspetor-chefe do Governo Mundial', 'Comissário do Governo Mundial'], classes: ['especialista', 'vigia'] }
   ],
   bank: [{ id: 'ANT-01', motives: ['verba', 'cargo'], ladder: ['Comodoro da Marinha em inspeção', 'Comodoro da Marinha com poder de emergência', 'Comodoro da Marinha no comando da região'] }],
   first: ['Atento demais para uma ronda comum: anota o nome de cada barco e o rosto de cada capitão.', 'Cobra a taxa do porto com educação e guarda uma cópia de cada recibo.', 'Conduz um julgamento na praça e, no fim, pergunta de onde veio o navio do bando.']

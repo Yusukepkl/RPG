@@ -47,7 +47,7 @@
 
 ## icone-manopla-prototipo-arcana-unica-1-1 — Luva de Caldeira da Inventora (ÚNICA 1/1)
 `original: sim · slot: arma · eixo: PD · sistema: alquimia · tipo: Manopla · tier: A · preço: 150000 · coleção: CURATED_ICONIC_ITEMS`
-**bg:** Peça única de latão e pistão a vapor montada por uma inventora de cais sem licença. Se parar no convés errado, a Mesa Alta dos Sete Portos manda gente atrás antes do próximo porto.
+**bg:** Peça única de latão e pistão a vapor montada por uma inventora de cais sem licença. Se parar no convés errado, o Governo Mundial manda gente atrás antes do próximo porto.
 <!-- dados: {"_col":"CURATED_ICONIC_ITEMS","_ord":9,"name":"Luva de Caldeira da Inventora (ÚNICA 1/1)","slot":"arma","axis":"PD","system":"alquimia","kind":"Manopla","tier":"A","origin":"LoL / Original","method":"Depende de evento (exclusiva)","owner":"Sem dono · Criadora: Mina Forja-Fina","bg":"§bg","price":150000} -->
 
 ## icone-chinelo-dourado-da-justica-meme — Chinelo Dourado da Justiça (MEME)

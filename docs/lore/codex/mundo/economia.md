@@ -24,7 +24,7 @@
 `coleção: DB.economyTable`
 <!-- dados: {"_col":"DB.economyTable","_ord":5,"item":"Suborno pequeno de cais (alto risco)","eastBlue":"45.000 B$","westBlue":"60.750 B$","grandLine":"126.000 B$","novoMundo":"292.500 B$"} -->
 
-## ECON-7 — Akuma no Mi (Mercado Negro — Canônico)
+## ECON-7 — Fruta do Diabo (Mercado Negro — Canônico)
 `coleção: DB.economyTable`
 <!-- dados: {"_col":"DB.economyTable","_ord":6,"item":"Akuma no Mi (Mercado Negro — Canônico)","eastBlue":"Raríssima (260M–5B B$)","westBlue":"260M–5B B$","grandLine":"260M–5B B$","novoMundo":"260M–5B B$"} -->
 

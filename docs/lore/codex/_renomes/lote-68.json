@@ -157,7 +157,7 @@
     "RUN-ITM-catalisador-das-eras": {
       "nome": "Pião de Bronze e Sal",
       "trocar": [],
-      "antigo": "Catalisador das Eras"
+      "antigo": "Seixo de Fornalha Azul"
     },
     "RUN-ITM-cetro-vampirico": {
       "nome": "Gancho de Suga-Fôlego",
@@ -380,12 +380,12 @@
     "RUN-ITM-elixir-da-ira": {
       "nome": "Tônico de Pimenta-de-Cais",
       "trocar": [],
-      "antigo": "Elixir da Ira"
+      "antigo": "Gota de Pimenta Rubra"
     },
     "RUN-ITM-elixir-de-ferro": {
       "nome": "Garrafada de Casco-Frio",
       "trocar": [],
-      "antigo": "Elixir de Ferro"
+      "antigo": "Trago de Casca Dura"
     },
     "RUN-ITM-elmo-de-doran": {
       "nome": "Capacete de Tanoeiro",

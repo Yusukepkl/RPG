@@ -243,9 +243,10 @@
       "antigo": "Duas Cores"
     },
     "VIA-HAK-CONQUISTADOR": {
-      "nome": "Pulso de Comando",
+      "nome": "Haki do Rei",
       "trocar": [],
-      "antigo": "Vontade de Rei"
+      "antigo": "Pulso de Comando",
+      "genero": "m"
     },
     "VIA-CHK-FOGO": {
       "manter": true

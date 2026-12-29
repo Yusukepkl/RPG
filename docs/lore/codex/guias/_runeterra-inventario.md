@@ -481,7 +481,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-CRT-duelista-dos-laurent` — **Florete da Doca Alta** (demacia) · fonte: `lor/set1/01DE055`
 - `RUN-CRT-primeira-espada-da-vanguarda` — **Mestre-de-Pátio Balteu** (demacia) · fonte: `lor/set1/01DE056`
 - `RUN-CRT-vigilante-avarosiano` — **Espia de Passo Branco** (freljord) · fonte: `lor/set1/01FR003`
-- `RUN-CRT-bjerg-balbuciador` — **Haldor do Trinca de Poça Gelada** (freljord) · fonte: `lor/set1/01FR007`
+- `RUN-CRT-bjerg-balbuciador` — **Haldor do Gelo Rachado** (freljord) · fonte: `lor/set1/01FR007`
 - `RUN-CRT-arqueiro-do-vale-de-gelo` — **Besteiro da Baía Ruiva** (freljord) · fonte: `lor/set1/01FR011`
 - `RUN-CRT-vrynna-mae-das-cicatrizes` — **Astrid Quebra-Casco** (freljord) · fonte: `lor/set1/01FR013`
 - `RUN-CRT-tarkaz-o-desgarrado` — **Grimur Sem-Estandarte** (freljord) · fonte: `lor/set1/01FR021`
@@ -2256,11 +2256,11 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-FEI-sucessao` — **Sucessão** (demacia) · fonte: `lor/set1/01DE047`
 - `RUN-FEI-purificar` — **Purificar** (demacia) · fonte: `lor/set1/01DE050`
 - `RUN-FEI-lampejo-congelado` — **Crosta de Punho Preso** (freljord) · fonte: `lor/set1/01FR001`
-- `RUN-FEI-elixir-de-ferro` — **Trago de Casca Dura** (freljord) · fonte: `lor/set1/01FR004`
+- `RUN-FEI-elixir-de-ferro` — **Garrafada de Casco-Frio** (freljord) · fonte: `lor/set1/01FR004`
 - `RUN-FEI-furia-da-batalha` — **Fornalha de Peito Aberto** (freljord) · fonte: `lor/set1/01FR005`
 - `RUN-FEI-legado-glacinata` — **Giz de Sal na Testa** (freljord) · fonte: `lor/set1/01FR006`
 - `RUN-FEI-pacto-dos-jurados-de-sangue` — **Nó de Palma Riscada** (freljord) · fonte: `lor/set1/01FR010`
-- `RUN-FEI-catalisador-das-eras` — **Seixo de Fornalha Azul** (freljord) · fonte: `lor/set1/01FR012`
+- `RUN-FEI-catalisador-das-eras` — **Pião de Bronze e Sal** (freljord) · fonte: `lor/set1/01FR012`
 - `RUN-FEI-poritos` — **Poritos** (freljord) · fonte: `lor/set1/01FR016`
 - `RUN-FEI-sopro-invernal` — **Baforada de Mar Branco** (freljord) · fonte: `lor/set1/01FR019`
 - `RUN-FEI-avalanche` — **Avalanche** (freljord) · fonte: `lor/set1/01FR020`
@@ -2297,7 +2297,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-FEI-poder` — **Poder** (noxus) · fonte: `lor/set1/01NX019`
 - `RUN-FEI-guilhotina-de-noxus` — **Gancho de Volta Dupla** (noxus) · fonte: `lor/set1/01NX022`
 - `RUN-FEI-laco-fraterno` — **Batida de Argola Gêmea** (noxus) · fonte: `lor/set1/01NX025`
-- `RUN-FEI-elixir-da-ira` — **Gota de Pimenta Rubra** (noxus) · fonte: `lor/set1/01NX027`
+- `RUN-FEI-elixir-da-ira` — **Tônico de Pimenta-de-Cais** (noxus) · fonte: `lor/set1/01NX027`
 - `RUN-FEI-visao` — **Visão** (noxus) · fonte: `lor/set1/01NX039`
 - `RUN-FEI-fio-da-lamina` — **Agulha de Manga Curta** (noxus) · fonte: `lor/set1/01NX043`
 - `RUN-FEI-transfusao` — **Sangria de Empréstimo** (noxus) · fonte: `lor/set1/01NX047`
@@ -2416,7 +2416,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-FEI-ninhada-de-dragao` — **Assobio da Encosta** (mount-targon) · fonte: `lor/set3/03MT003`
 - `RUN-FEI-caminhos-divergentes` — **Fio de Ouro na Serra** (mount-targon) · fonte: `lor/set3/03MT005`
 - `RUN-FEI-desejo` — **Desejo** (mount-targon) · fonte: `lor/set3/03MT008`
-- `RUN-FEI-desolacao-lunar` — **Nevoeiro de Chumbo** (mount-targon) · fonte: `lor/set3/03MT013`
+- `RUN-FEI-desolacao-lunar` — **Fumaça de Cachimbo Velho** (mount-targon) · fonte: `lor/set3/03MT013`
 - `RUN-FEI-contemple-o-infinito` — **Sinal do Ar Fino** (mount-targon) · fonte: `lor/set3/03MT015`
 - `RUN-FEI-marca-do-mensageiro` — **Pegada de Latão** (mount-targon) · fonte: `lor/set3/03MT017`
 - `RUN-FEI-bastiao` — **Bastião** (mount-targon) · fonte: `lor/set3/03MT019`
@@ -2858,7 +2858,7 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-ITM-capuz-do-espectro` — **Cachicol de Bruma-Salgada** (lol) · fonte: `lol-ddragon/16.24.1/item/3211`
 - `RUN-ITM-capitulo-perdido` — **Fólio de Quatro Dobras** (lol) · fonte: `lol-ddragon/16.24.1/item/3802`
 - `RUN-ITM-carapaca-do-vigia` — **Colete de Escotilha** (lol) · fonte: `lol-ddragon/16.24.1/item/3082`
-- `RUN-ITM-catalisador-das-eras` — **Seixo de Fornalha Azul** (lol) · fonte: `lol-ddragon/16.24.1/item/3803`
+- `RUN-ITM-catalisador-das-eras` — **Pião de Bronze e Sal** (lol) · fonte: `lol-ddragon/16.24.1/item/3803`
 - `RUN-ITM-cetro-vampirico` — **Gancho de Suga-Fôlego** (lol) · fonte: `lol-ddragon/16.24.1/item/1053`
 - `RUN-ITM-cetro-de-cristal-de-rylai` — **Haste de Granizo-Seco** (lol) · fonte: `lol-ddragon/16.24.1/item/3116`
 - `RUN-ITM-chama-sombria` — **Lanterna de Fogo-Sal** (lol) · fonte: `lol-ddragon/16.24.1/item/4645`
@@ -2903,8 +2903,8 @@ Foram excluídos por não fazerem parte do mundo único de Runeterra: séries de
 - `RUN-ITM-ecos-de-helia` — **Caneca de Resgate-Seco** (lol) · fonte: `lol-ddragon/16.24.1/item/326620`
 - `RUN-ITM-efigie-do-espantalho` — **Manequim de Vigia-Falsa** (lol) · fonte: `lol-ddragon/16.24.1/item/3330`
 - `RUN-ITM-elixir-da-feiticaria` — **Garrafada de Sal-Aceso** (lol) · fonte: `lol-ddragon/16.24.1/item/2139`
-- `RUN-ITM-elixir-da-ira` — **Gota de Pimenta Rubra** (lol) · fonte: `lol-ddragon/16.24.1/item/2140`
-- `RUN-ITM-elixir-de-ferro` — **Trago de Casca Dura** (lol) · fonte: `lol-ddragon/16.24.1/item/2138`
+- `RUN-ITM-elixir-da-ira` — **Tônico de Pimenta-de-Cais** (lol) · fonte: `lol-ddragon/16.24.1/item/2140`
+- `RUN-ITM-elixir-de-ferro` — **Garrafada de Casco-Frio** (lol) · fonte: `lol-ddragon/16.24.1/item/2138`
 - `RUN-ITM-elmo-de-doran` — **Capacete de Tanoeiro** (lol) · fonte: `lol-ddragon/16.24.1/item/1120`
 - `RUN-ITM-escudo-de-doran` — **Rodela de Pipa-Velha** (lol) · fonte: `lol-ddragon/16.24.1/item/1054`
 - `RUN-ITM-escudo-de-rocha-fundida` — **Escudo de Pedra-de-Forno** (lol) · fonte: `lol-ddragon/16.24.1/item/663058`

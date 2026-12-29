@@ -11,7 +11,7 @@
 ## ANT-02~2 — Marechal de Doca Vítor Andrade
 `coleção: DB.antagonists`
 **Título:** Marechal de Doca Vítor Andrade (Antagonista Pragmático · LOC-010 · PD: A · IP: A+)
-**Detalhe 1:** Motivação: Sobrevivência econômica da ORG-008 e recusa em dobrar joelhos a qualquer Yonkou.
+**Detalhe 1:** Motivação: Sobrevivência econômica da ORG-008 e recusa em dobrar joelhos a qualquer Imperador.
 **Detalhe 2:** Perigo Real: Não odeia os protagonistas — apenas os esmagaria friamente se ameaçarem o cessar-fogo lucrativo de LOC-010.
 <!-- dados: {"_col":"DB.antagonists","_ord":1,"id":"ANT-02","title":"§Título","details":["§Detalhe 1","§Detalhe 2"]} -->
 

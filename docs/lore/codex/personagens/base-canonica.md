@@ -35,7 +35,7 @@
 
 ## base-NPC-002 — Verena Lacerda
 `tipo: NPC · coleção: DB.npcs`
-**Onde está:** Sob pressão discreta de auditores da Mesa Alta dos Sete Portos.
+**Onde está:** Sob pressão discreta de auditores do Governo Mundial.
 **Personalidade:** Analítica, polida, impiedosa contra ineficiência e silenciosamente protetora da estabilidade civil.
 **Ambição:** Reformar o Tratado da Balança de Prata para reduzir juros predatórios sobre estivadores.
 **Resumo público:** Analítica, polida, impiedosa contra ineficiência e silenciosamente protetora da estabilidade civil.
@@ -46,7 +46,7 @@
 **Personalidade (2):** Analítica, polida, impiedosa contra ineficiência e silenciosamente protetora da estabilidade civil.
 **Temperamento:** Frio e controlado mesmo sob ameaça direta.
 **Valores:** Equilíbrio fiscal, previsibilidade jurídica e soberania de LOC-002.
-**Medos:** Um colapso bancário que entregue LOC-002 a tropas diretas da Mesa Alta dos Sete Portos ou a um Yonkou.
+**Medos:** Um colapso bancário que entregue LOC-002 a tropas diretas do Governo Mundial ou a um Imperador.
 **Ambições:** Reformar o Tratado da Balança de Prata para reduzir juros predatórios sobre estivadores.
 **Objetivos imediatos:** Descobrir quem vazou cópias parciais do livro-caixa secreto do porto (MYS-005).
 **Objetivos de longo prazo:** Garantir que a próxima geração de bancos oceânicos seja auditável por todas as culturas.
@@ -63,7 +63,7 @@
 **Reputação:** Temida e respeitada no West Blue e entre mercadores da Grand Line.
 **Recursos:** Acesso a cofres institucionais, rede de mensageiros rápidos e propriedade no anel alto de LOC-002.
 **Influência:** Alta no plano financeiro regional (pode congelar crédito de qualquer frota).
-**Situação atual:** Sob pressão discreta de auditores da Mesa Alta dos Sete Portos.
+**Situação atual:** Sob pressão discreta de auditores do Governo Mundial.
 **Possíveis desenvolvimentos:** Pode contratar discretamente investigadores externos, sobreviver a um atentado político ou fugir com o livro-caixa se LOC-002 cair.
 <!-- dados: {"_col":"DB.npcs","_ord":1,"id":"NPC-002","type":"NPC","name":"Verena Lacerda","role":"Alta Tesoureira de Porto de Cobre","fullName":"Verena Beatriz Lacerda","age":"41 anos","affiliation":"Independente","locationHint":"§Onde está","personality":"§Personalidade","ambition":"§Ambição","publicSummary":"§Resumo público","secretNote":"§Nota secreta","fields":{"Nome completo":"Verena Beatriz Lacerda","Idade":"41 anos","Aparência":"§Aparência","Vestimentas":"§Vestimentas","Características marcantes":"§Características marcantes","Personalidade":"§Personalidade (2)","Temperamento":"§Temperamento","Valores":"§Valores","Crenças":"Secularista pragmática.","Medos":"§Medos","Ambições":"§Ambições","Objetivos imediatos":"§Objetivos imediatos","Objetivos de longo prazo":"§Objetivos de longo prazo","História pessoal":"§História pessoal","Passado familiar":"§Passado familiar","Relações":"§Relações","Alianças":"Conselho da Balança de Prata (ORG-001).","Rivalidades":"§Rivalidades","Segredos":"§Segredos","Contradições internas":"§Contradições internas","Competências":"§Competências","Fraquezas":"§Fraquezas","Combate":"§Combate","Equipamentos":"§Equipamentos","Poderes":"Nenhum.","Reputação":"§Reputação","Recursos":"§Recursos","Influência":"§Influência","Situação atual":"§Situação atual","Possíveis desenvolvimentos":"§Possíveis desenvolvimentos"}} -->
 
@@ -126,7 +126,7 @@
 [mestre] **Segredos:** Já ignorou propositalmente um carregamento ilegal de remédios porque sabia que eram para uma criança doente.
 **Contradições internas:** Acredita na lei escrita, mas já percebeu que ela falha no cais real.
 **Competências:** Tiro de mosquete, comando de patrulha, investigação básica e disciplina náutica.
-**Fraquezas:** Pouca experiência contra usuários de poderes raros (Akuma no Mi, chakra, etc.).
+**Fraquezas:** Pouca experiência contra usuários de poderes raros (Fruta do Diabo, chakra, etc.).
 **Equipamentos:** Mosquete naval, sabre regulamentar, apito de comando e caderno de patrulha.
 **Reputação:** Estimada pela população de LOC-001; ignorada pelo QG.
 **Recursos:** 18 marinheiros sob seu comando e 1 chalupa pequena.
@@ -160,7 +160,7 @@
 **Fraquezas:** Problemas respiratórios crônicos agravados pela fuligem e dificuldade em delegar decisões.
 **Combate:** Força física bruta de ferreiro veterano com marreta de cabo curto (Tier C).
 **Equipamentos:** Marreta de forja, óculos de bronze e apito de turno da cratera.
-**Reputação:** Grande respeitabilidade no South Blue; visto como obstáculo por setores da Mesa Alta dos Sete Portos.
+**Reputação:** Grande respeitabilidade no South Blue; visto como obstáculo por setores do Governo Mundial.
 **Recursos:** Controle indireto dos maiores alto-fornos do South Blue e 900 milicianos.
 **Influência:** Alta no mercado mundial de aço naval e pólvora.
 **Situação atual:** Negociando preço de blindagens sob ameaça de bloqueio naval.
@@ -219,7 +219,7 @@
 **Objetivos de longo prazo:** Criar uma cópia distribuída em 3 continentes para tornar a censura impossível.
 **História pessoal:** Começou como aprendiz limpando poeira no nível 1 de LOC-005; descobriu uma rota esquecida para LOC-009.
 **Relações:** Correspondência cifrada com NPC-003 (Kaori) e respeito distante por NPC-002 (Verena).
-**Rivalidades:** Censores secretos da Mesa Alta dos Sete Portos e traficantes de páginas arrancadas.
+**Rivalidades:** Censores secretos do Governo Mundial e traficantes de páginas arrancadas.
 [mestre] **Segredos:** Possui um fragmento traduzido do mapa de duas Ilhas Secretas da Memória Esquecida (MYS-002).
 **Contradições internas:** Defende transparência total, mas mantém a quarta biblioteca escondida até dos próprios alunos.
 **Competências:** Magia de contenção/luz, paleografia, línguas antigas e administração acadêmica.
@@ -469,7 +469,7 @@
 **Papel:** Rival / Capitão Independente em Ascensão
 **Onde está:** Navegando entre o West Blue e a entrada da Grand Line.
 **Personalidade:** Estratégico, orgulhoso sem ser tolo, curioso sobre história antiga e seletivo sobre quem confia.
-**Ambição:** Mapear rotas independentes e conquistar nome real sem virar peça de Yonkou nem cão de Shichibukai.
+**Ambição:** Mapear rotas independentes e conquistar nome real sem virar peça de Imperador nem cão de Corsário do Governo.
 **Resumo público:** Estratégico, orgulhoso sem ser tolo, curioso sobre história antiga e seletivo sobre quem confia.
 [mestre] **Nota secreta:** Guarda um fragmento de diário náutico apontando para LOC-010 (Bastilha de Escória).
 **Aparência:** Alto, cabelos negros desalinhados, jaqueta escura com gola levantada e marca fina de queimadura no pulso esquerdo.
@@ -479,7 +479,7 @@
 **Temperamento:** Calculista em público, impulsivo apenas quando ferem sua tripulação.
 **Valores:** Liberdade própria sem se curvar a imperadores ou almirantes; desprezo por crueldade gratuita contra civis.
 **Medos:** Repetir o erro do irmão mais velho, que morreu tentando cruzar a Grand Line sem preparo nem informação.
-**Ambições:** Mapear rotas independentes e conquistar nome real sem virar peça de Yonkou nem cão de Shichibukai.
+**Ambições:** Mapear rotas independentes e conquistar nome real sem virar peça de Imperador nem cão de Corsário do Governo.
 **Objetivos imediatos:** Reunir suprimentos em LOC-002 e validar um mapa parcial da entrada da Grand Line.
 **Objetivos de longo prazo:** Descobrir o que causou o naufrágio da frota do irmão perto da fronteira do Novo Mundo.
 **História pessoal:** Começou como imediato de um pequeno barco mercante no South Blue; formou seu próprio bando pequeno aos 22 anos.
@@ -515,7 +515,7 @@
 **Temperamento:** Energético quando fala de engenharia; gélido quando tentam roubar seu trabalho.
 **Valores:** Autoria, segurança de quem usa suas invenções e curiosidade disciplinada.
 **Crenças:** Ciência aplicada como ponte entre culturas.
-**Medos:** Que sua pesquisa de contenção energética vire arma de guerra nas mãos de um império ou Yonkou.
+**Medos:** Que sua pesquisa de contenção energética vire arma de guerra nas mãos de um império ou Imperador.
 **Ambições:** Preservar seus estudos em segurança e preparar uma sucessora confiável (Mina Forja-Fina, 19a) para concluir a única Manopla Arcana (ITEM-001, 1/1) sem entregá-la a impérios.
 **Objetivos imediatos:** Encontrar uma liga metálica estável (como o veio de LOC-004) e cristais de carga de LOC-009 sem chamar atenção militar.
 **Objetivos de longo prazo:** Entender como diferentes sistemas (chakra, energia amaldiçoada, magia) dissipam calor em condutores metálicos.

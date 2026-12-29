@@ -142,7 +142,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 
 **Aparência.** A pressão da água aperta os ouvidos até o casco atravessar a parede elástica da bolha dupla e cair num porto claro onde peixes passam voando no teto de ar. Cais de coral polido cercam ruas cheias de barracas de algas doces, conchas e guardas de tridente medindo cada navio humano que chega.
 
-**Poder dominante.** Corsários dos Mares Indomáveis / Corte do Recife Fundo (One Piece — Pugilato de Maré Funda e Haki). No fundo do mar, quem manipula a própria água ao redor manda no combate e protege a bolha contra piratas que acham que o reino é só ponte de passagem.
+**Poder dominante.** Corsários dos Mares Indomáveis / Reino dos Homens-Peixe (One Piece — Pugilato de Maré Funda e Haki). No fundo do mar, quem manipula a própria água ao redor manda no combate e protege a bolha contra piratas que acham que o reino é só ponte de passagem.
 
 **Quem manda.** O Palácio Real governa o reino pela Guarda de Netuno; no porto de entrada, oficiais da guarda registram cada navio e aplicam quarentena em bandeiras hostis.
 
@@ -187,7 +187,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 
 **Com poder.** **Tenente-Guarda Ostin Arraia** · Combatente/Lanceiro · Haki (estágio 2, Armamento básico) · Técnica: Pugilato de Maré Funda · rank B. Chefe da patrulha do recife; desconfia de todo humano armado até ver ação limpa, e luta em dobro de velocidade quando a briga cai na água.
 
-**Conflito.** Traficantes com escafandros de cobre cortaram um trecho da membrana secundária pra infiltrar redes de captura durante o descanso da maré. Tentar fechar o rasgo enquanto enfrenta os invasores arrisca inundar duas casas e afogar quem tem Akuma no Mi; deixar a guarda resolver sozinha atrasa o resgate de três civis.
+**Conflito.** Traficantes com escafandros de cobre cortaram um trecho da membrana secundária pra infiltrar redes de captura durante o descanso da maré. Tentar fechar o rasgo enquanto enfrenta os invasores arrisca inundar duas casas e afogar quem tem Fruta do Diabo; deixar a guarda resolver sozinha atrasa o resgate de três civis.
 
 **Boato no porto.** Quem veio dos mangues de resina lá em cima conta que uma casa de leilão inteira foi quebrada semana passada — e os compradores ricos estão pagando o dobro por qualquer captura trazida do fundo.
 **História (lore nova):**
@@ -340,7 +340,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 
 **Aparência.** Chaminés vulcânicas submarinas sopram água fervente ao redor de uma bolha espessa onde o vapor mantém banhos medicinais e estufas de algas quentes o ano inteiro. As paredes de pedra negra suam gotas salgadas e o cheiro de enxofre se mistura ao de peixe cozido no vapor.
 
-**Poder dominante.** Corsários dos Mares Indomáveis / Corte do Recife Fundo (One Piece — Pugilato de Maré Funda) com técnicas de fôlego em vapor denso. A energia térmica das fendas aquece metade das cúpulas do reino e permite curar ferimentos de pressão e frio extremo.
+**Poder dominante.** Corsários dos Mares Indomáveis / Reino dos Homens-Peixe (One Piece — Pugilato de Maré Funda) com técnicas de fôlego em vapor denso. A energia térmica das fendas aquece metade das cúpulas do reino e permite curar ferimentos de pressão e frio extremo.
 
 **Quem manda.** Os Zeladores das Fontes, ligados ao Palácio Real, distribuem válvulas de calor e mantêm a casa de banho neutra pra feridos de qualquer mar que deixem as armas na porta.
 
@@ -540,7 +540,7 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, Teobaldo Cordeiro cai 
 
 **Aparência.** Árvores gigantescas de tronco escuro crescem direto em terra marrom e pesada que não existe em nenhum outro ponto do céu, cercadas por neblina densa e ruínas de pedra cobertas de ouro velho. O cheiro de folha molhada e ozônio antes do raio deixa os pelos do braço arrepiados.
 
-**Poder dominante.** Corsários dos Mares Indomáveis (Akuma no Mi Logia raríssima somada a Haki da Observação amplificado por eletricidade). Quem ocupa o topo da ilha usa a própria atmosfera carregada das nuvens como caixa de ressonância pra ouvir e castigar qualquer voz no arquipélago.
+**Poder dominante.** Corsários dos Mares Indomáveis (Fruta do Diabo Logia raríssima somada a Haki da Observação amplificado por eletricidade). Quem ocupa o topo da ilha usa a própria atmosfera carregada das nuvens como caixa de ressonância pra ouvir e castigar qualquer voz no arquipélago.
 
 **Quem manda.** Teobaldo Cordeiro se declara o senhor absoluto da terra real e trata invasores, padres e guerreiros locais como peças descartáveis de um jogo pessoal de domínio.
 
@@ -550,7 +550,7 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, Teobaldo Cordeiro cai 
 2. **Mara**, coletora de musgo medicinal. Quer colher erva de terra real sem ser vista pelos vigias da floresta. Segredo: viu colunas inteiras de ouro sendo derretidas em fornalhas escondidas no alto do platô.
 3. **Jonas**, ex-carregador forçado. Quer fugir antes que terminem de montar o casco metálico estranho no fundo da ravina. Segredo: roubou um pedaço de fio de cobre queimado que mostra a escala da máquina sendo construída.
 
-**Com poder.** **Teobaldo Cordeiro (obra: One Piece)** · Especialista/Tirano · Akuma no Mi Logia do raio (estágio 4) + Haki da Observação amplificado em alcance de ilha · rank S. Tirano veloz e intocável por aço comum sem Haki ou isolante adequado; pune insolência com colunas de relâmpago que descem do céu limpo sem aviso prévio.
+**Com poder.** **Teobaldo Cordeiro (obra: One Piece)** · Especialista/Tirano · Fruta do Diabo Logia do raio (estágio 4) + Haki da Observação amplificado em alcance de ilha · rank S. Tirano veloz e intocável por aço comum sem Haki ou isolante adequado; pune insolência com colunas de relâmpago que descem do céu limpo sem aviso prévio.
 
 **Conflito.** Uma equipe de coletores civis ficou presa entre as patrulhas da floresta e o alcance dos raios do topo enquanto tenta resgatar relíquias de terra real pra comprar a liberdade de seus parentes. Entrar na mata pra tirá-los de lá chama atenção direta do tirano elétrico; ficar na borda da nuvem poupa a tripulação de um duelo suicida, mas condena o grupo preso na ravina.
 
@@ -772,7 +772,7 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 
 **Aparência.** Três torres de aço cinzento ligadas por correntes grossas fecham o canal norte de acesso ao setor GL-013, obrigando cada casco a parar sob holofotes amarelos. O mar bate gelado nos pilares e a geada fina se forma até nos canhões ao entardecer.
 
-**Poder dominante.** Corsários dos Mares Indomáveis / Marinha (Akuma no Mi Paramecia rara + tática de bloqueio naval). O forte existe pra impedir que piratas despreparados entrem na zona da fenda e morram virando casca vazia pra entidades do fundo.
+**Poder dominante.** Corsários dos Mares Indomáveis / Marinha (Fruta do Diabo Paramecia rara + tática de bloqueio naval). O forte existe pra impedir que piratas despreparados entrem na zona da fenda e morram virando casca vazia pra entidades do fundo.
 
 **Quem manda.** O comando conjunto da quarentena naval cobra credencial de passagem; o portão principal fica sob a vigilância calada de Hermínio Galvão.
 
@@ -782,7 +782,7 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 2. **Aline**, mecânica de holofotes. Quer manter as lâmpadas de arco acesas contra o nevoeiro espesso de cinza. Segredo: percebeu que certos pássaros que voam da fenda não projetam sombra na luz forte.
 3. **Seu Humberto**, cozinheiro da guarnição. Quer conseguir carne fresca e limão pra evitar escorbuto e desânimo no forte. Segredo: esconde no porão um marinheiro ferido que enlouqueceu depois de olhar demais pro redemoinho.
 
-**Com poder.** **Hermínio Galvão (obra: One Piece)** · Especialista/Combatente · Akuma no Mi Paramecia de repulsão (estágio 4, deflexão de impacto, deslocamento instantâneo e extração de dor) · rank S. Gigante silencioso de bíblia na mão que nunca levanta a voz; repele navios inteiros pra fora da quarentena num toque de palma e só deixa avançar quem demonstra razão real pra cruzar a linha.
+**Com poder.** **Hermínio Galvão (obra: One Piece)** · Especialista/Combatente · Fruta do Diabo Paramecia de repulsão (estágio 4, deflexão de impacto, deslocamento instantâneo e extração de dor) · rank S. Gigante silencioso de bíblia na mão que nunca levanta a voz; repele navios inteiros pra fora da quarentena num toque de palma e só deixa avançar quem demonstra razão real pra cruzar a linha.
 
 **Conflito.** Um navio mercante sem autorização ficou preso nas correntes congeladas carregando aço bruto encomendado pelas forjas do setor, enquanto a patrulha se prepara pra afundar o casco por violação de quarentena. Interceder e rebocar a carga sob vistoria exige entregar garantias reais da tripulação visitante; deixar o forte afundar o mercante evita atrito com a guarda, mas deixa as forjas do setor sem matéria-prima pra consagrar armas nesta semana.
 
@@ -1644,7 +1644,7 @@ Códex: `MYS-001`, `EVT-006`
 **Autoridade:** Carcereiros navais de alta patente em anéis concêntricos de pedra e ferro negro.
 **Perigo ambiental:** Fossa vertical cercada por águas paradas cheias de colossos marinhos, onde cada andar castiga o corpo de um jeito diferente.
 **Criaturas e eventos:** Criaturas envolvidas: tubarões-martelo abissais, feras de guarda e monstros marinhos das águas calmas. Eventos: motim de cela, inspeção surpresa e fuga de prisioneiros famosos.
-**História:** Prisão submarina onde a Mesa Alta dos Sete Portos tranca piratas de peso, selada com algemas de Kairouseki e vigia contínua.
+**História:** Prisão submarina onde o Governo Mundial tranca piratas de peso, selada com algemas de Kairouseki e vigia contínua.
 **Fonte:** onepiece.fandom.com/wiki/Impel_Down
 [mestre] **Segredo:** Entre os níveis inferiores existe um andar escondido de exilados que vivem à margem dos registros da própria diretoria.
 

@@ -1,7 +1,7 @@
 # Poder em Cena: Corsários dos Mares Indomáveis
 
 ## Resumo
-- Guia sensorial de Haki e Akuma no Mi para a IA narradora descrever cenas sem virar manual de regras.
+- Guia sensorial de Haki e Fruta do Diabo para a IA narradora descrever cenas sem virar manual de regras.
 - Segue fielmente os cinco estágios de `codex-culturas/corsarios.md`: Desperto, Treinado, Veterano, Mestre e Lendário.
 - Mostra como a vontade e a fruta aparecem primeiro em gente comum antes de qualquer treino formal.
 - Descreve o que se vê, se ouve, se sente no ar e como o treino entra na rotina de convés e cais.
@@ -13,7 +13,7 @@
 - Abre como arquivo 1 de 12 o bloco 5/5 em `docs/lore/codex/culturas/`.
 
 ## Primeiro sinal
-Em quem nunca treinou, Haki aparece num susto seco: o marujo desvia o ombro uma fração antes da garrafa voar na taverna e fica olhando o caco no chão sem entender por que se mexeu. Outros sentem a voz de alguém atrás da parede como um zumbido quente na nuca. Já uma Akuma no Mi recém-mordida chega com gosto podre que trava a garganta e faz a mão esticar, fumegar ou mudar de pelo no meio de um tropeço — seguido pelo pânico frio da primeira vez em que a água até o joelho vira chumbo.
+Em quem nunca treinou, Haki aparece num susto seco: o marujo desvia o ombro uma fração antes da garrafa voar na taverna e fica olhando o caco no chão sem entender por que se mexeu. Outros sentem a voz de alguém atrás da parede como um zumbido quente na nuca. Já uma Fruta do Diabo recém-mordida chega com gosto podre que trava a garganta e faz a mão esticar, fumegar ou mudar de pelo no meio de um tropeço — seguido pelo pânico frio da primeira vez em que a água até o joelho vira chumbo.
 
 ## Desperto
 **Em cena:** Os olhos fixam um ponto no ar um segundo antes do golpe; os nós dos dedos endurecem em brilho escuro quase imperceptível que estala baixo no impacto. Na fruta, o efeito escapa torto, derruba copos e cansa o peito.

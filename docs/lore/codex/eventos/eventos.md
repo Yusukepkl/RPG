@@ -50,14 +50,14 @@
 
 ## EVT-009 — Leilão da "Fruta Gêmea"
 `mar: West Blue · coleção: DB.events`
-**Causas:** Venda fraudulenta de ITEM-015 disfarçada de Akuma no Mi verdadeira.
+**Causas:** Venda fraudulenta de ITEM-015 disfarçada de Fruta do Diabo verdadeira.
 **Consequências:** Confronto letal no cais caso a fraude seja descoberta em público.
 <!-- dados: {"_col":"DB.events","_ord":8,"id":"EVT-009","title":"Leilão da \"Fruta Gêmea\"","whenWhere":"Momento contínuo · LOC-002 (Anel Zero)","participants":"NPC-006, capitães desesperados","causes":"§Causas","consequences":"§Consequências","locRef":"LOC-002","sea":"West Blue","requiresPermission":true} -->
 
 ## EVT-010 — Quebra de Trégua na Doca do Fio Vermelho
 `mar: Novo Mundo · coleção: DB.events`
 **Título:** Quebra de Trégua na Doca do Fio Vermelho
-**Causas:** Disputa de orgulho e informação sobre rota de um Yonkou.
+**Causas:** Disputa de orgulho e informação sobre rota de um Imperador.
 **Consequências:** Corte imediato de água doce para ambos os bandos; reajuste de preços no Novo Mundo (6.5x → 7.2x local temporário).
 <!-- dados: {"_col":"DB.events","_ord":9,"id":"EVT-010","title":"§Título","whenWhere":"Momento contínuo · LOC-010","participants":"Dois capitães Supernova, ORG-008","causes":"§Causas","consequences":"§Consequências","locRef":"LOC-010","sea":"Novo Mundo","requiresPermission":true} -->
 
