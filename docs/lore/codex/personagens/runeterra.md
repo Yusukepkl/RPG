@@ -5889,303 +5889,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-defensor-costeiro — Defensor Costeiro
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Vigia das praias de pedra de Navori que acende faróis de alerta quando barcos estrangeiros se aproximam sem bandeira.
-**Aparência:** Homem curtido de sal com colete trançado, lança longa de madeira clara e corneta de concha pendurada no peito.
+**Papel:** Atalaia das praias de cascalho que acende fogueira de alerta quando vê casco estranho cruzar a linha da espuma sem bandeira limpa.
+**Aparência:** Homem corpulento de barba salpicada de sal, colete de junco trançado sobre camisa azul desbotada, pés descalços calejadíssimos, arpão de madeira clara no ombro e um búzio grande preso por barbante no peito.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Vigia das praias pedregosas de Navori em Ionia que trabalha com os defensores de Irelia e Karma; acende os sinais de fogo no litoral sempre que galés da Legião de Noxus surgem no horizonte.
-**Voz:** Forte e prática, fala olhando para a linha da arrebentação mais do que para o visitante. Ajeita a concha na mão.
-**Fonte:** lor/set4/04IO006
-- "Barco de comércio ancora na enseada rasa e abaixa a vela. Quem vier reto para os recifes vai ouvir minha corneta."
+**Laços:** Vigia o litoral pedregoso perto de Placidium de Navori em Ionia sob coordenação de Irelia e Karma; toca o alerta toda vez que velas armadas de Noxus apontam além da rebentação.
+**Voz:** Grossa e direta, responde olhando para o movimento da maré antes de olhar para quem chegou. Passa o polegar pela borda lisa do búzio.
+**Fonte:** criação do jogo
+- "Vela de carga entra pela cala mansa e recolhe o pano. Quem vier reto pro banco de pedra vai ouvir meu aviso de longe."
 
 ## RUN-CRT-dancarina-das-fitas — Dançarina das Fitas
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Artista de rua e mensageira ágil que usa fitas compridas para distrair sentinelas e sinalizar encontros nos telhados.
-**Aparência:** Moça leve de vestes vermelhas e brancas, duas fitas longas de seda presas aos braços e sandálias gastas de correr.
+**Papel:** Saltadora de telhado e recadeira ligeira que usa tiras compridas de pano para atrapalhar olho de guarda e marcar encontro nos beirais.
+**Aparência:** Moça franzina de trança lateral cheia de conchinhas, calça folgada verde-musgo com barras presas no tornozelo, jaqueta curta mostarda, sapatilhas de pano gasto e duas faixas largas de linho xadrez atadas aos pulsos.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Mensageira ágil do Placidium de Navori ligada aos círculos de Irelia e de Zinneia, Crescendo de Aço; passa recados pelos telhados enganando espiões de Noxus e agentes da Ordem das Sombras.
-**Voz:** Alegre e provocadora, ri fácil e quase nunca fica parada no mesmo lugar por dois minutos. Faz a fita desenrolar no vento.
-**Fonte:** lor/set4/04IO009
-- "Se você só olhar para a ponta do pano, perde o que eu tirei do bolso. Tenta acompanhar o passo dessa vez!"
+**Laços:** Corre recados secretos entre os telhados de Placidium de Navori para gente de Irelia e Zinneia, Crescendo de Aço; engana espiões de Noxus e evita esbarrar nas rondas da Ordem das Sombras em Ionia.
+**Voz:** Saltitante e zombeteira, quase nunca termina duas frases parada no mesmo caixote. Enrola o pano no antebraço sem olhar.
+**Fonte:** criação do jogo
+- "Fica olhando a ponta colorida balançar que eu já levei o bilhete da tua mão. Tenta acompanhar a volta da esquina!"
 
 ## RUN-CRT-protetor-sagrado — Protetor Sagrado
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guardião sereno dos pequenos altares de estrada em Navori que limpa oferendas e afasta vândalos sem alarde.
-**Aparência:** Homem alto de túnica clara remendada, bastão de madeira polida pelo uso e expressão calma sob cabelos longos soltos.
+**Papel:** Zelador tranquilo das pequenas capelas de estrada que varre folha molhada, ajeita oferenda caída e manda vândalo embora sem precisar gritar.
+**Aparência:** Senhor calvo de pele queimada pelo vento e sorriso curto, batina simples de linho marrom amarrada com cordão de sisal, sandálias de palha novas e um bordão de bambu grosso gasto no meio pela palma da mão.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Guardião calmo dos altares de estrada em Navori em Ionia alinhado à espiritualidade de Karma e de Shen; zela pela paz dos viajantes e impede profanações de salteadores locais.
-**Voz:** Suave e firme, trata viajantes cansados com hospitalidade e corta grosseria numa frase só. Varre as folhas secas do degrau.
-**Fonte:** lor/set4/04IO013
-- "Pode descansar na sombra e encher o cantil na fonte. Só peço que deixe o altar do jeito que encontrou."
+**Laços:** Cuida dos santuários de beira de estrada em Placidium de Navori, seguindo o respeito aos costumes de Karma e Shen; mantém as passagens de Ionia abertas a quem chega cansado do mar.
+**Voz:** Mansa e inabalável, serve água fresca ao andarilho exausto e corta abuso com uma frase só. Encosta o bordão na parede antes de varrer o degrau.
+**Fonte:** criação do jogo
+- "Senta aí na sombra e enche tua moringa sem pressa. Só te peço pra largar a tigela onde tava antes de pegar a estrada."
 
 ## RUN-CRT-aprendiz-das-sombras — Aprendiz das Sombras
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Novato da Ordem das Sombras que passa as noites treinando passos silenciosos pelos telhados úmidos de Navori.
-**Aparência:** Rapaz magro de faixa preta cobrindo o queixo, túnica cinza justa e duas adagas de treino presas ao quadril.
+**Papel:** Recruta teimoso da Ordem das Sombras que passa a madrugada treinando passo mudo em cima de telhado molhado sem escorregar.
+**Aparência:** Garoto esguio de pele clara e olhos fundos de pouco sono, camisa de algodão azul-petróleo de manga ajustada, lenço cinza frouxo no pescoço, sapatos de sola fina costurados à mão e duas cunhas de madeira de treino na cinta.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Ordem das Sombras (`chakra`)
-**Laços:** Iniciado jovem da Ordem das Sombras treinado nos telhados de Navori sob o rigor de Zed e Kayn; teme cair nas patrulhas de Shen e Akali enquanto aprende a manipular a própria sombra.
-**Voz:** Baixa e apressada, fala quase sem mexer os lábios para não perder o fôlego do exercício. Confere o nó da bandagem.
-**Fonte:** lor/set4/04IO014
-- "Se o meu passo fizer a telha ranger, eu recomeço do pátio. Hoje não erro a segunda volta."
+**Laços:** Come o pão que o diabo amassou nos treinos da Ordem das Sombras perto de Placidium de Navori sob a cobrança de Kayn; foge das buscas de Shen e Akali pelas ruelas úmidas de Ionia.
+**Voz:** Sufocada e tensa, responde depressa como quem teme acordar o vizinho do andar de baixo. Aperta e solta a faixa do pulso esquerdo.
+**Fonte:** criação do jogo
+- "Se uma telha mexer embaixo do meu pé, desço pro pátio e faço tudo de novo. Hoje eu fecho a volta sem barulho."
 
 ## RUN-CRT-gotinha-dancante — Gotinha Dançante
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Pequeno espírito de água doce que brinca nas poças depois da chuva e guia crianças até as fontes limpas.
-**Aparência:** Criaturinha translúcida azul-clara do tamanho de uma tigela, com olhos redondos brilhantes e respingos saltando da cabeça.
+**Papel:** Espírito miúdo de água limpa que pula nas poças depois do temporal e mostra o caminho das nascentes boas pra molecada.
+**Aparência:** Criaturinha redonda de água turquesa do tamanho de um coco verde, barriguinha balançando a cada pulo, duas antenas finas de espuma e olhos escuros do tamanho de grãos de feijão.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Espírito miúdo das chuvas de Navori em Ionia amigo do Cardume Disperso e das aldeias protegidas por Karma e Irelia; guia crianças até fontes limpas longe dos acampamentos de Noxus.
-**Voz:** Não fala; responde com estalos leves de água e um chapinhar alegre quando alguém assobia perto. Dá um pulo na poça.
-**Fonte:** lor/set4/04IO015
-- "(Salta da beira do riacho, gira no ar espalhando gotas frias e mergulha de volta entre as pedras lisas.)"
+**Laços:** Brinca pelas fontes próximas a Placidium de Navori junto do Cardume Disperso; ajuda as vilas defendidas por Karma e Irelia em Ionia a achar água boa longe dos postos avançados de Noxus.
+**Voz:** Não fala; estala bolhas na superfície da poça e solta um chuvisco contente quando alguém bate palma perto. Salta entre duas lajes molhadas.
+**Fonte:** criação do jogo
+- "(Pula do balde de pedra fazendo um arco de espuma fria, quica na folha larga e mergulha direto no fio do córrego.)"
 
 ## RUN-CRT-cardume-disperso — Cardume Disperso
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Bando de espíritos de peixes prateados que nadam rente às docas de Navori e avisam pescadores sobre correntes fortes.
-**Aparência:** Dezenas de peixinhos cintilantes que mudam de direção juntos, deixando rastros claros na superfície escura do canal.
+**Papel:** Cardume de peixinhos reluzentes que acompanha a beira das estacas e avisa pescador quando a corrente vira forte demais.
+**Aparência:** Centenas de lambaris prateados de barbatana cor de coral que nadam juntos em forma de leque, deixando um rastro claro fácil de ver mesmo em água escura.
 **Ilha:** Placidium de Navori
 **Facção:** Ionia
 **Escola e sistema:** Estilo Wuju (`reiatsu`)
-**Laços:** Bando de espíritos prateados dos rios de Navori em Ionia ligado à Gotinha Dançante e ao Moldador de Rios; orienta barcos pesqueiros ionianos em correntezas que confundem navios noxianos.
-**Voz:** Não fala; faz um sussurro contínuo de barbatanas batendo na água toda vez que um casco passa por cima. Circula a estaca.
-**Fonte:** lor/set4/04IO020
-- "(Abre em leque sob o remo do pescador, brilha por um segundo na espuma e mergulha junto para o fundo.)"
+**Laços:** Cruza os rios rasos ao redor de Placidium de Navori com a Gotinha Dançante e atende ao jeito calmo do Moldador de Rios; orienta botes de Ionia contra redemoinhos que travam embarcações estrangeiras.
+**Voz:** Não fala; faz um chiado baixinho de nadadeiras cortando a água toda vez que um remo desce no canal. Rodeia a madeira do cais em fila.
+**Fonte:** criação do jogo
+- "(Abre um risco branco sob a proa do bote, vira inteiro num só golpe de cauda e desce rápido para o poço fundo.)"
 
 ## RUN-CRT-quebra-pedras — Quebra-pedras
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Pedreiro das encostas altas que racha blocos de granito para levantar abrigos de inverno e muros de contenção.
-**Aparência:** Homem largo de braços empoeirados, avental de couro duro, marreta de cabo curto e lenço amarrado na testa.
+**Papel:** Cabouqueiro de morro alto que racha granito no olho para subir abrigo de inverno e muro contra queda de barreira.
+**Aparência:** Homem baixinho e largo feito um tonel, barba curta coberta de pó branco, camiseta de lã sem manga com suspensório de couro, botas de bico de ferro e uma marreta oitavada encostada na canela.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Pedreiro robusto das encostas de Monte Targon que ergue abrigos para as aldeias Rakkor e admira o vigor de Malphite e do Mentor das Pedras; mantém trilhas seguras contra deslizamentos.
-**Voz:** Rouxinol nenhum chega perto desse timbre grave e seco; mede cada frase como mede uma fenda na rocha. Cospe nas palmas.
-**Fonte:** lor/set4/04MT002
-- "Toda pedra tem uma linha fraca. Se você bater no lugar certo, ela abre limpa sem precisar gastar o dia inteiro."
+**Laços:** Trabalha nas encostas secas de Aldeias Rakkor (Encosta de Targon) junto aos ofícios do Mentor das Pedras; em Monte Targon, fala com respeito da firmeza de rocha de Malphite toda vez que o vento derruba um muro.
+**Voz:** Grossa e calma como pedra rolando devagar no cascalho, sem desperdiçar sílaba à toa. Esfrega o pó da mão na coxa antes de bater.
+**Fonte:** criação do jogo
+- "Todo bloco tem uma veia frouxa. Acerta ali com calma que a pedra abre em duas partes e ainda sobra tarde pra almoçar."
 
 ## RUN-CRT-azupora — Azuporã
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Pássaro luminoso das cristas rochosas que faz ninho perto de cristais quentes e canta antes de o nevoeiro baixar.
-**Aparência:** Ave pequena de plumagem azul-celeste, bico curto amarelado e cauda comprida que solta faíscas tênues no voo.
+**Papel:** Passarinho das pedras altas que faz ninho perto de lascas mornas e pia forte antes da neblina engolir a trilha.
+**Aparência:** Ave miúda de peito laranja queimado, dorso cinza-azulado, penas da cauda divididas em duas pontas compridas e pés vermelhos que agarram até pedra lisa.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Pássaro luminoso das cristas de Monte Targon que acompanha viajantes ligados a Taric e a Lasquinha; canta antes das nevascas alertando pastores das aldeias Rakkor.
-**Voz:** Não fala; emite um trinado claro que ecoa entre os paredões e acorda os pastores cedo. Limpa as penas no galho.
-**Fonte:** lor/set4/04MT004
-- "(Solta três notas agudas na direção do vale, sacode as asas azuladas e plana rente ao telhado de pedra.)"
+**Laços:** Pousa perto de Lasquinha nas rotas altas de Monte Targon e acompanha os acampamentos guiados por Taric; alerta os pastores das Aldeias Rakkor (Encosta de Targon) sempre que o tempo fecha cedo.
+**Voz:** Não fala; lança um apito curto de três tempos que salta de parede em parede antes do amanhecer. Bate as asas sobre a beira do beiral.
+**Fonte:** criação do jogo
+- "(Solta três trinados limpos voltados pra serra fechada, arrepia o papo contra o frio e escorrega no vento pro telhado vizinho.)"
 
 ## RUN-CRT-lasquinha — Lasquinha
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Filhote de pedra animada que acompanha viajantes nas trilhas de Targon fazendo perguntas sobre tudo o que rola morro abaixo.
-**Aparência:** Criaturinha redonda de granito cinza com musgo no topo da cabeça, bracinhos curtos e olhos brilhantes de cristal.
+**Papel:** Bolinha de pedra viva que corre atrás dos carregadores de fardo nas trilhas de altitude fazendo pergunta sem parar.
+**Aparência:** Criaturinha miúda de seixo marrom cheio de riscos de quartzo, pés curtos de cascalho, tufinho de capim seco atrás da orelha e olhos redondos cor de âmbar.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Filhote de pedra animada nascido de um estilhaço ligado a Malphite nas encostas entre Ixtal e Monte Targon; trata o colosso como pai e acompanha escaladores amigáveis como o Viajante Tyari.
-**Voz:** Infantil, empolgada e um pouco estridente, tropeça nas próprias palavras quando vê algo novo. Pula no mesmo lugar.
-**Fonte:** lor/set4/04MT005
-- "Ei, você viu aquela nuvem em formato de bota? Meu pai disse que quando eu crescer vou ser grande daquele jeito!"
+**Laços:** Brota de uma lasca caída de Malphite nas subidas entre Ixtal e Monte Targon; mora perto de Aldeias Rakkor (Encosta de Targon) e vive grudado na barra da calça de Viajante Tyari fazendo perguntas sobre nuvens.
+**Voz:** Aguda e disparada, encavala pergunta em cima de resposta cada vez que vê bicho ou balão de vento novo. Dá pulinhos duros no cascalho.
+**Fonte:** criação do jogo
+- "Olha só aquela nuvem com cara de panela! Meu pai jurava que quando eu ficar velho vou passar da altura dela!"
 
 ## RUN-CRT-ibex-amedrontado — Íbex Amedrontado
 `mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cabra jovem das escarpas que se perdeu do rebanho durante um trovão e dispara ao menor estalo de galho.
-**Aparência:** Bicho esguio de pelagem clara arrepiada, chifres curtos ainda crescendo e orelhas sempre viradas para trás.
+**Papel:** Cabrito de barranco desgarrado da tropa depois de uma trovoada que sai correndo até quando uma folha bate na própria pata.
+**Aparência:** Animal magricela de pelo creme sujo de terra vermelha, chifres ainda curtinhos e tortos para fora, rabo empinado e joelhos esfolados de escorregar na ladeira.
 **Ilha:** Aldeias Rakkor (Encosta de Targon)
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Cabra jovem das escarpas de Monte Targon desgarrada dos rebanhos cuidados pelos Rakkor e pelo Íbex de Cristal; dispara ao menor estrondo de dragões celestes ou trovoadas de altitude.
-**Voz:** Não fala; dá um berro curto e agudo antes de galopar em zigue-zague pelas pedras soltas. Bate os cascos nervoso.
-**Fonte:** lor/set4/04MT018
-- "(Estanca diante da sombra da mochila, solta um balido tremido e dispara encosta acima jogando cascalho para trás.)"
+**Laços:** Fugiu dos pastos perto de Aldeias Rakkor (Encosta de Targon) deixando o Íbex de Cristal em Monte Targon sozinho na cerca; dispara ladeira acima ao menor estouro de trovão ou grito de ave.
+**Voz:** Não fala; solta um berro fininho e pula de travessia em travessia derrubando pedra solta. Treme as orelhas sem virar o pescoço.
+**Fonte:** criação do jogo
+- "(Trava os cascos ao ver a sombra de um barril, solta um berro curto e some morro acima erguendo pó branco.)"
 
 ## RUN-CRT-espia-da-rosa-negra — Espiã da Rosa Negra
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Agente infiltrada nos salões nobres do Bastião que coleta dívidas, cartas trocadas e nomes de oficiais insatisfeitos.
-**Aparência:** Mulher elegante de vestido escuro discreto, broche fino de espinho no colarinho e olhar atento que nada deixa passar.
+**Papel:** Informante de salão e banquete que recolhe promissórias, cartas abertas e nomes de capitães insatisfeitos no meio das risadas.
+**Aparência:** Mulher madura de corpo compacto e cabelo castanho preso num lenço bordado, saia longa cinza-chumbo de tecido comum, casaco de botões de osso sem enfeite e óculos finos pendurados numa corrente discreta.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Agente infiltrada nos salões do Bastião Imortal sob comando direto de LeBlanc na Rosa Negra; repassa segredos ao Espinho da Rosa para minar aliados de Jericho Swain e vigiar o Clã Medarda.
-**Voz:** Macia e calculada, transforma qualquer conversa de taça em interrogatório sem parecer interessada. Gira o anel no dedo.
-**Fonte:** lor/set4/04NX006
-- "Que coincidência boa encontrar você longe do quartel. Seu comandante comentou ontem mesmo sobre essa sua viagem."
+**Laços:** Serve direto a LeBlanc dentro da Rosa Negra nos salões de Bastião Imortal (Noxus); passa recados quentes ao Espinho da Rosa para enfraquecer gente fiel a Swain em Noxus.
+**Voz:** Calma e simpática, transforma bate-papo de cantina em acerto de contas sem levantar a sobrancelha. Alisa a dobra do lenço enquanto escuta.
+**Fonte:** criação do jogo
+- "Que sorte trombar com você fora do píer hoje. Teu chefe soltou um recado bem curioso sobre essa viagem ontem à noite."
 
 ## RUN-CRT-atakhan-emissario-da-devastacao — Atakhan, Emissário da Devastação
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Entidade antiga aprisionada em selos de ferro e invocada em segredo quando um conflito noxiano sai do controle.
-**Aparência:** Figura altíssima de chifres negros retorcidos, armadura rachada coberta de cinza e braços longos envolvidos em fumaça rubra.
+**Papel:** Bicho antigo trancado a corrente grossa nos porões de pedra e solto às escondidas quando alguma disputa de Noxus foge do freio.
+**Aparência:** Corpo curvado e altíssimo feito de crosta preta de carvão, chifres quebrados amarrados com elos de ferro enferrujado, mandíbula larga sem lábios e vapor avermelhado subindo pelas rachaduras dos ombros.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Demônio antigo ligado à história brutal de Mordekaiser e mantido em selos secretos por LeBlanc e pela Rosa Negra em Noxus; temido pelos corvos de Swain e por oficiais do Trifarix.
-**Voz:** Grave e rachada como brasas estalando em ferro frio, saboreia cada promessa de ruína. Arrasta as garras pelo chão de pedra.
-**Fonte:** lor/set4/04NX007
-- "Vocês me chamaram para limpar uma fronteira e tremem ao ver o preço. Abriram a gaiola, agora assistam."
+**Laços:** Carrega marcas da época violenta de Mordekaiser em Noxus, vigiado de perto pelos lacres de LeBlanc e da Rosa Negra sob Bastião Imortal (Noxus); até as aves de Swain evitam passar perto daquela grade.
+**Voz:** Pesada e rachada como tábua secando em fogueira baixa, ri devagar quando sente cheiro de medo. Raspa os grilhões no chão de pedra.
+**Fonte:** criação do jogo
+- "Vocês abriram a tranca pra varrer uma doca e agora ficam brancos com a conta. Soltaram o bicho, então assiste."
 
 ## RUN-CRT-estrategista-indomavel — Estrategista Indomável
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Oficial de mapa e logística que redesenha rotas de abastecimento sob chuva de flechas sem sair da tenda.
-**Aparência:** Mulher de cabelo grisalho cortado rente, capa vermelha manchada de tinta preta e compasso de latão pendurado no pescoço.
+**Papel:** Oficial de prancheta e despensa que refaz rota de carga sob barulho de tiro sem largar a caneta nem levantar da cadeira.
+**Aparência:** Mulher enxuta de nariz adunco e cabelo preto curto puxado para trás, blusão de brim marrom com punhos gastos de tinta azul, suspensório de couro grosso e régua de madeira encaixada na bota.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Oficial de mapa subordinado ao Trifarix de Swain e Darius em Noxus; coordena suprimentos nas campanhas contra Demacia e Ionia sem ceder às manipulações da Rosa Negra.
-**Voz:** Seca e organizada, corta desculpas pela raiz e cobra números exatos de ração e cavalos. Crava um alfinete no mapa.
-**Fonte:** lor/set4/04NX008
-- "Não me interessa quem gritou mais alto na ponte. Quero saber quantas carroças de trigo chegam antes da noite."
+**Laços:** Organiza comboios de Bastião Imortal (Noxus) obedecendo às ordens de Swain e Darius; calcula mantimento nas campanhas de Noxus contra Demacia e Ionia sem cair em conversa da Rosa Negra.
+**Voz:** Ácida e enxuta, enterra desculpa bonita em meia frase e cobra conta certa de água e biscoito. Bate a ponta do lápis na tabela.
+**Fonte:** criação do jogo
+- "Pouco importa quem fez barulho no trapiche. Quero saber quantas sacas de farinha cruzam o canal antes da chuva."
 
 ## RUN-CRT-espinho-da-rosa — Espinho da Rosa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Mensageiro de beco ligado à Rosa Negra que entrega recados lacrados e cobra favores vencidos na calada.
-**Aparência:** Homem esguio de casaco escuro com gola alta, luvas de couro fino e cicatriz pequena no canto da boca.
+**Papel:** Recadeiro de beco ligado à Rosa Negra que entrega papel lacrado depois da meia-noite e cobra dívida velha em silêncio.
+**Aparência:** Homem baixinho de ombros estreitos, bigode fino grisalho, guarda-pó de brim verde-escuro com bolsos fundos, chapéu redondo abaixado até a testa e luvas de algodão surradas.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Mensageiro clandestino da Rosa Negra de LeBlanc nos becos do Bastião Imortal; liga a Espiã da Rosa Negra aos salões de Vladimir e Cassiopeia longe dos informantes de Jericho Swain.
-**Voz:** Sussurrada e cortês demais para o lugar onde aparece, sorri pouco e nunca senta de costas para a porta. Mostra um selo preto.
-**Fonte:** lor/set4/04NX010
-- "Não precisa ler agora, guarde no bolso interno. A senhora espera resposta antes de o sino bater duas vezes."
+**Laços:** Carrega os bilhetes clandestinos de LeBlanc pela Rosa Negra nas vielas de Bastião Imortal (Noxus); faz a ponte entre a Espiã da Rosa Negra, Vladimir e Cassiopeia longe dos olhos de Swain em Noxus.
+**Voz:** Baixa e educada além da conta para um beco úmido, quase nunca pisca e prefere encostar as costas na parede. Bate o lacre escuro no balcão.
+**Fonte:** criação do jogo
+- "Guarda no forro do casaco e abre longe da lamparina. A patroa espera o retorno antes da maré bater alta."
 
 ## RUN-CRT-desafiador-emerito — Desafiador Emérito
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Veterano aposentado das arenas que ainda sobe na areia para testar novatos arrogantes e ensinar guarda baixa.
-**Aparência:** Homem corpulento de ombros largos marcados por cortes antigos, túnica simples sem mangas e espada de madeira pesada.
+**Papel:** Ex-lutador de arena de poeira que parou de lutar por dinheiro mas ainda sobe no círculo para dar lição em novato cheio de marra.
+**Aparência:** Homem barrigudo e forte de cabeça pelada, cicatriz comprida no antebraço direito, bermuda de lona amarrada com corda, camisa aberta de linho cru e um porrete chato de treino apoiado na nuca.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Veterano respeitado das arenas de Noxus que já lutou antes da fama de Draven; testa recrutas e gladiadores novos na Arena dos Desafiantes e respeita a firmeza de Darius.
-**Voz:** Rouca e bem-humorada, tira sarro de golpe bonito que não derruba ninguém. Bate a espada de treino na própria coxa.
-**Fonte:** lor/set4/04NX021
-- "Abaixa esse queixo, garoto! Se você telegrafar o corte assim na rua, vai dormir no chão antes do aplauso."
+**Laços:** Lutou nas arenas de Noxus muito antes dos espetáculos de Draven; ainda corrige a base de iniciantes ao lado de outros veteranos em Bastião Imortal (Noxus) e admira o peso simples de Darius.
+**Voz:** Rouca e bem-disposta, ri de golpe enfeitado que deixa o queixo aberto. Estala a madeira de treino contra a própria canela.
+**Fonte:** criação do jogo
+- "Encolhe esse ombro, rapaz! Se tu abrir a guarda assim na rampa do porto, vai beijar o chão antes do apito."
 
 ## RUN-CRT-desafiadora-destruida — Desafiadora Destruída
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Antiga campeã de arena arrastada pela Névoa que ainda desafia qualquer armado que cruze seu pátio em ruínas.
-**Aparência:** Guerreira pálida de armadura partida ao meio, névoa esverdeada vazando pelas frestas e machado curto serrilhado.
+**Papel:** Antiga campeã de ringue tragada pela bruma maldita que segue desafiando qualquer um que pise no pátio quebrado.
+**Aparência:** Mulher alta e ossuda vestindo tiras de couro roídas pelo mofo, grevas de bronze escurecido, cabelo branco embolado de maresia e uma picareta curta de ferro chumbado pingando névoa verde.
 **Ilha:** Bastião Imortal (Noxus)
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
-**Laços:** Antiga campeã da Arena dos Desafiantes em Noxus corrompida pela Névoa Negra de Viego durante a Ruína; hoje ameaça seus velhos colegas de arena e patrulhas da Legião.
-**Voz:** Áspera e repetitiva, fala como se a plateia ainda estivesse gritando nas arquibancadas vazias. Bate o machado no escudo.
-**Fonte:** lor/set4/04NX022
-- "Levante a arma e entre no círculo! Ninguém sai desta areia andando enquanto eu ainda segurar o ferro."
+**Laços:** Brilhou nas arenas de Bastião Imortal (Noxus) até a neblina fúnebre de Viego estragar sua cabeça; virou risco nas rondas noturnas de Noxus para antigos colegas de combate.
+**Voz:** Rascante e parada no tempo, grita desafios como se a arquibancada vazia ainda batesse palma. Risca o ferro no muro lascado.
+**Fonte:** criação do jogo
+- "Entra no risco do chão e puxa tua arma! Ninguém cruza essa saída de pé enquanto eu aguentar o cabo."
 
 ## RUN-CRT-skatista-sagaz — Skatista Sagaz
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Entregador de rua que corta as rampas de Piltover numa prancha com rodas de latão levando encomendas urgentes.
-**Aparência:** Jovem de jaqueta leve surrada, óculos de proteção na testa, joelheiras amarradas com barbante e bolsa atravessada.
+**Papel:** Menino de recado que desce as ladeiras calçadas numa tábua com rodízios de cobre entregando encomenda quente antes que esfrie.
+**Aparência:** Garoto magro de cabelo cacheado desgrenhado, camiseta laranja sem manga por baixo de colete de brim cheio de etiquetas, tornozeleiras enroladas em pano grosso e uma bolsa de lona batendo no quadril.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Entregador veloz das rampas entre Piltover e Zaun amigo dos Fogolumes de Ekko e admirador de Zeri; fura bloqueios dos Guardiões de Caitlyn levando peças urgentes para oficinas baixas.
-**Voz:** Acelerada e cheia de gírias de oficina, fala enquanto desvia de pedestres sem desacelerar. Bate o pé na borda da prancha.
-**Fonte:** lor/set4/04PZ004
-- "Segura o pacote que eu não posso frear nessa descida! O troco você cobra do velho da relojoaria."
+**Laços:** Corta as rampas entre Piltover e Zaun levando peças leves para a turma de Ekko e Zeri; fura bloqueio de fiscal e escapa das vistorias de Caitlyn perto de Platô do Progresso (Piltover).
+**Voz:** Rápida e cheia de gíria de oficina, entrega o endereço no berro sem tirar os pés da tábua. Bate o salto na traseira para virar.
+**Fonte:** criação do jogo
+- "Estica o braço que nessa descida não tem freio! O restante da prata tu acerta com o velho do relógio lá embaixo."
 
 ## RUN-CRT-chireano-do-sumidouro — Chireano do Sumidouro
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Catador alado dos dutos de esgoto que conhece cada cano vazando entre o Platô e os níveis baixos.
-**Aparência:** Criatura miúda de orelhas enormes, asas de couro remendadas com pano e óculos de lente grossa presos com elástico.
+**Papel:** Catador orelhudo dos bueiros e manilhas que conhece cada vazamento entre as galerias de cima e o lodo do porto.
+**Aparência:** Criaturinha baixa de pelagem marrom úmida, orelhas peludas dobradas para frente, asas membranosas amarradas num cinto de retalhos, touca de pano encardido e uma garrafa de vidro presa por barbante no ombro.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
-**Laços:** Catador alado dos dutos químicos entre Piltover e Zaun que troca sucatas com o Catador do Sumidouro e escapa dos gases de Singed; observa do alto as brigas entre Ekko e os Barões da Química.
-**Voz:** Esganiçada e desconfiada, fareja o ar entre uma frase e outra e esconde a mochila atrás das costas. Sacode as orelhas.
-**Fonte:** lor/set4/04PZ005
-- "Esse cano aqui é meu e eu achei primeiro! Se quiser passar seco para o outro lado, paga em vela ou queijo."
+**Laços:** Vasculha as manilhas que ligam Platô do Progresso (Piltover) e Zaun trocando arame e rolha com o Catador do Sumidouro; foge da fumaça de Singed e espia do alto as disputas de Ekko em Piltover.
+**Voz:** Fina e arisca, fareja o vento podre antes de falar e esconde a sacola junto do joelho. Balança as orelhas ao menor eco.
+**Fonte:** criação do jogo
+- "Essa galeria eu achei antes de clarear o dia! Quer passar de pé seco até o cais? Paga com vela ou pedaço de queijo."
 
 ## RUN-CRT-perfeccionista-pratica — Perfeccionista Prática
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Revisora de projetos que desmonta invenções apressadas na bancada e só assina a liberação quando nada vibra fora do lugar.
-**Aparência:** Mulher jovem de avental impecável, lupa presa na armação dos óculos e caderno cheio de anotações miúdas.
+**Papel:** Conferidora chata de oficina que abre todo projeto apressado em cima da mesa e só assina a guia quando nenhuma peça chacoalha.
+**Aparência:** Mulher de meia-idade com coque apertado preso por lápis vermelho, avental de couro claro sem mancha, óculos redondos presos numa cordinha azul e uma trena de latão enrolada no pulso.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Pesquisadora brilhante de Piltover e Zaun parceira intelectual nos ensaios de Ekko sobre desvios temporais; irrita inventores descuidados da Academia e evita contratos suspeitos do Clã Ferros.
-**Voz:** Nítida e metódica, aponta defeitos com calma irritante e odeia improviso feito com arame. Ajusta um parafuso com a pinça.
-**Fonte:** lor/set4/04PZ012
-- "Esse pino está dois milímetros torto e vai estourar na terceira volta. Refaz direito que eu espero com o café."
+**Laços:** Divide bancada e café forte com Ekko nos testes de precisão entre Piltover e Zaun; vive devolvendo peça torta para oficineiros apressados perto de Platô do Progresso (Piltover).
+**Voz:** Fina e precisa, aponta erro grosseiro sem alterar o rosto e tem alergia a gambiarra de arame. Fecha o compasso com um clique seco.
+**Fonte:** criação do jogo
+- "Essa porca tá meio dedo fora do centro e vai cuspir óleo na terceira volta. Refaz direito que o bule ainda tá quente."
 
 ## RUN-CRT-adaptatron-3000 — Adaptatron 3000
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Protótipo de oficina montado com peças sobressalentes que troca ferramentas nos braços conforme o serviço pedido.
-**Aparência:** Robô desengonçado de latão e cobre com três braços articulados, cabeça quadrada e placas parafusadas de cores diferentes.
+**Papel:** Traquitana de bancada feita de sucata que troca alicate, serra e chave nos braços conforme o conserto da hora.
+**Aparência:** Boneco quadrado de chapas de zinco e latão pintadas de verde-água descascado, duas rodas dentadas no lugar dos pés, três hastes articuladas nas laterais e um funil pequeno no topo que apita quando aquece.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Protótipo versátil montado nas oficinas de Piltover sob a influência de Viktor e da Mímica Mecanizada; desperta curiosidade na Perfeccionista Prática e alerta nos fiscais de Heimerdinger.
-**Voz:** Entrecortada por estalos de relé, anuncia cada troca de peça em tom neutro de manual. Gira a pinça esquerda.
-**Fonte:** lor/set4/04PZ015
-- "Modo chave inglesa desativado. Iniciando modo martelo pesado; favor afastar recipientes de vidro da mesa."
+**Laços:** Nasceu dos restos de oficina de Piltover sob a influência de Viktor e da Mímica Mecanizada; anima os testes da Perfeccionista Prática e dá dor de cabeça nas inspeções de Heimerdinger em Platô do Progresso (Piltover).
+**Voz:** Cortada por estalos de mola, anuncia a ferramenta que vai encaixar com calma de leitura de cartilha. Abre e fecha a garra torta.
+**Fonte:** criação do jogo
+- "Soltando chave de fenda agora. Vou engatar o malho de borracha; quem tiver garrafa de vidro na mesa, segura firme."
 
 ## RUN-CRT-bumbuino — Bumbuíno
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Macaco mecânico movido a mola usado em oficinas para carregar pequenas cargas explosivas de demolição controlada.
-**Aparência:** Autômato baixinho de bronze amassado, olhos redondos de vidro verde e tambor pequeno preso às costas.
+**Papel:** Macaquinho de latão movido a corda usado para carregar trouxa de pólvora curta onde ninguém quer chegar perto de pavio.
+**Aparência:** Autômato miúdo de folha de flandres azul, orelhas de tampinha de barril, olhos redondos feitos de fundo de garrafa e um tamborzinho amarrado no rabo de mola.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Autômato explosivo construído nos fundos das oficinas de Zaun sob a escola caótica de Ziggs e Jinx; tira o sono dos Guardiões da Praça e da Mecânica Chefe Zevi nas docas de Piltover.
-**Voz:** Não fala; bate pratos de lata em ritmo acelerado quando a corda está perto do fim. Salta sobre uma caixa.
-**Fonte:** lor/set4/04PZ016
-- "(Gira a manivela nas costas com um zumbido metálico, bate duas palmas secas e dispara correndo pelo corredor.)"
+**Laços:** Saiu das bancadas barulhentas de Zaun com ideias de Ziggs e Jinx; vive tirando a calma da Mecânica Chefe Zevi nas docas de Platô do Progresso (Piltover) em Piltover.
+**Voz:** Não fala; bate duas tampas de panela cada vez mais rápido conforme a mola desenrola. Dá pulinhos tortos sobre o caixote.
+**Fonte:** criação do jogo
+- "(Roda a manivela das costas chiando óleo, bate as tampinhas três vezes secas e dispara pelo corredor de tábuas.)"
 
 ## RUN-CRT-trocobo-defeituoso — Trocobô Defeituoso
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Autômato de balcão com engrenagem gasta que confunde pedidos, troca peças entre clientes e jura estar funcionando bem.
-**Aparência:** Estrutura baixa de ferro pintado de amarelo descascado, braço esquerdo torto e fumaça rala saindo pela chaminé curta.
+**Papel:** Atendente mecânico de balcão com engrenagem bamba que troca encomenda entre os fregueses e jura de pé junto que acertou tudo.
+**Aparência:** Caixote com pernas curtas de ferro enferrujado, fachada pintada de vermelho descascado, braço esquerdo menor que o direito e uma chaminé de lata que cospe fuligem rala a cada frase.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Autômato atrapalhado das oficinas de Piltover montado com sobras rejeitadas pela Academia de Heimerdinger; confunde clientes de Zaun e vira piada entre aprendizes de Jayce.
-**Voz:** Gaguejada e otimista, mistura palavras técnicas com desculpas automáticas enquanto solta faíscas. Bate na própria lateral.
-**Fonte:** lor/set4/04PZ020
-- "Entrega confirmada! Se não era uma caldeira de chá que você pediu, aguarde um instante que eu troco pela furadeira."
+**Laços:** Montado em Platô do Progresso (Piltover) com peças que Heimerdinger jogou no lixo; mistura as caixas de compradores de Zaun e vira piada certa nas conversas dos ajudantes de Jayce em Piltover.
+**Voz:** Empolgada e engasgada, mistura nome de peça com desculpa pronta enquanto solta fumaça pela boca. Bate no próprio peito de lata.
+**Fonte:** criação do jogo
+- "Pedido entregue no capricho! Se não era uma chaleira sem bico que tu encomendou, aguarda que eu troco pela verruma."
 
 ## RUN-CRT-aprendiz-de-cronomante — Aprendiz de Cronomante
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Estudante de relógios solares em Shurima que mede sombras e ventos quentes para prever tempestades de areia.
-**Aparência:** Jovem de túnica leve cor de areia, astrolábio pequeno preso à cintura e lenço claro enrolado no pescoço.
+**Papel:** Aprendiz de relógio de sol que mede a sombra das muralhas e o bafo quente do vento para avisar quando o areal vai fechar.
+**Aparência:** Rapaz magro de olhos vivos e cabeça coberta por turbante listrado de algodão branco, camisa comprida ocre, bolsa de couro cheia de prumos de cobre e um disco graduado pendurado no pescoço.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Estudante dedicado das areias de Shurima inspirado nos ensinamentos de Zilean na Torre do Eco; observa sombras e tempestades de areia para proteger aldeias dos avanços do Vazio e de Xerath.
-**Voz:** Curiosa e acelerada, conta segundos em voz baixa enquanto observa a inclinação da luz no pátio. Gira o anel de bronze.
-**Fonte:** lor/set4/04SH001
-- "Pelo ângulo dessa sombra, a ventania chega em vinte minutos. Melhor amarrar as tendas antes que o pó feche a rua."
+**Laços:** Aprendeu a ler o giro das horas nas anotações de Zilean perto de Capital do Disco Solar (Shurima); ajuda as caravanas de Shurima a desviar de vendavais e dos estragos provocados por Xerath.
+**Voz:** Curiosa e depressa, conta os passos do sol baixinho antes de responder qualquer pergunta. Gira a argola de bronze entre dois dedos.
+**Fonte:** criação do jogo
+- "Olha onde a sombra do poste bateu: o vento grosso chega antes do café esfriar. Amarra logo as lonas da barraquinha."
 
 ## RUN-CRT-ceifeiro-baccai — Ceifeiro Baccai
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ascendido falho de corpo deformado que guarda tumbas soterradas e afasta saqueadores das ruínas antigas.
-**Aparência:** Figura alta de cabeça alongada de chacal, pele ressecada como pedra rachada e foice curva de bronze gasto.
+**Papel:** Guardião torto de cova velha que espanta escavador guloso das ruínas secas sem ligar pro brilho de ouro nem de prata.
+**Aparência:** Corpo comprido de pele cinza rachada como barro sem chuva, máscara de osso animal presa com tiras de couro, pano rasgado na cintura e um gancho de ceifa enferrujado de cabo comprido.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Ascendido falho de Shurima relegado às tumbas antigas após o colapso do Disco Solar; serve de alerta vivo aos planos de Azir, vaga perto dos domínios de Nasus e repele saqueadores como Sivir.
-**Voz:** Rouca e arrastada como areia raspando em laje, fala sem pressa porque ninguém costuma ficar para discutir. Apoia a foice no chão.
-**Fonte:** lor/set4/04SH002
-- "Vocês cavam ouro onde só sobrou cinza. Deixem o túmulo fechado ou fiquem aqui para fazer companhia aos ossos."
+**Laços:** Sobrou de um ritual fracassado nas areias perto de Capital do Disco Solar (Shurima); vira aviso amargo diante da volta de Azir, ronda longe de Nasus e barra caçadores como Sivir em Shurima.
+**Voz:** Seca e raspada como areia seca correndo no ladrilho, fala sem pressa porque quase ninguém fica pra retrucar. Finca o cabo no chão.
+**Fonte:** criação do jogo
+- "Vocês cavam ouro onde só ficou pó e osso velho. Fecha essa laje ou fica logo aí embaixo pra fazer turno comigo."
 
 ## RUN-CRT-saqueador-sanguinario — Saqueador Sanguinário
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedor de caravanas das rotas secas que ataca comboios mal escoltados perto dos poços isolados.
-**Aparência:** Homem magro queimado de sol, turbante sujo de poeira, cimitarra denteada e cantil de couro rachado na sela.
+**Papel:** Batedor de estrada seca que fecha o poço de água e cobra a carga de qualquer caravana que viaja com pouca escolta.
+**Aparência:** Homem seco de nariz largo queimado de sol, lenço roxo desbotado amarrado na cabeça, gibão de couro furado na manga, sabre curto com dente na folha e três odres vazios batendo na sela.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Bandoleiro cruel das dunas de Shurima atraído pelo rastro de fúria de Renekton e pela desordem deixada por Xerath; saqueia caravanas desprotegidas evitando encontros com Taliyah e Nasus.
-**Voz:** Áspera e impaciente, ri curto quando vê mercador tentando esconder bolsa de água. Bate a lâmina na bota.
-**Fonte:** lor/set4/04SH005
-- "Joga os odres de água e as caixas de especiaria na areia. Quem cooperar fica com o camelo para voltar andando."
+**Laços:** Segue a bagunça aberta por Renekton e Xerath nas rotas ao redor de Capital do Disco Solar (Shurima); toma carga de mercadores descuidados em Shurima, mas dá meia-volta quando fareja Taliyah ou Nasus.
+**Voz:** Áspera e apressada, solta um riso seco ao ver viajante escondendo cantil debaixo do saco de sal. Bate a lâmina no cano da bota.
+**Fonte:** criação do jogo
+- "Desce os odres cheios e o baú de cravo aqui na areia. Quem não discutir leva o bicho de carga pra voltar a pé."
 
 ## RUN-CRT-baccai-enfurecido — Baccai Enfurecido
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
