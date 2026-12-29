@@ -1,0 +1,130 @@
+{
+  "lote": 71,
+  "nomes": {
+    "RUN-BST-terror-das-mares": {
+      "nome": "Alagadeira de Salmoura",
+      "trocar": [],
+      "antigo": "Terror das Marés"
+    },
+    "RUN-BST-fera-da-casca": {
+      "nome": "Toco-Mordedor",
+      "trocar": [],
+      "antigo": "Fera da Helena Padilha"
+    },
+    "RUN-BST-sapo-espinhoso": {
+      "nome": "Rã-de-Sovela",
+      "trocar": [],
+      "antigo": "Sapo Espinhoso"
+    },
+    "RUN-BST-lagarto-boemio": {
+      "nome": "Calango-de-Rolha",
+      "trocar": [],
+      "antigo": "Lagarto Boêmio"
+    },
+    "RUN-BST-polvo-boxeador": {
+      "nome": "Molenga-de-Porrete",
+      "trocar": [],
+      "antigo": "Polvo Boxeador"
+    },
+    "RUN-BST-dragao-furioso": {
+      "nome": "Soprador de Serra-Ruiva",
+      "trocar": [],
+      "antigo": "Dragão Furioso"
+    },
+    "RUN-BST-kadregrin-o-infernal": {
+      "nome": "Mordaz de Serra-Funda",
+      "trocar": [],
+      "antigo": "Kadregrin, o Infernal"
+    },
+    "RUN-BST-matriarca-vigilante": {
+      "nome": "Choca-de-Bronze",
+      "trocar": [],
+      "antigo": "Matriarca Vigilante"
+    },
+    "RUN-BST-florzinha-de-estimacao": {
+      "nome": "Brotinho-de-Bolso",
+      "trocar": [],
+      "antigo": "Florzinha de Estimação"
+    },
+    "RUN-BST-silfo-saboroso": {
+      "nome": "Asa-de-Canela",
+      "trocar": [],
+      "antigo": "Silfo Saboroso"
+    },
+    "RUN-BST-esquilo-bombado": {
+      "nome": "Lenhador-de-Rabo",
+      "trocar": [],
+      "antigo": "Esquilo Bombado"
+    },
+    "RUN-BST-pix": {
+      "nome": "Pirilampo-de-Pirueta",
+      "trocar": [],
+      "antigo": "Pix!"
+    },
+    "RUN-BST-inviolus-vox": {
+      "nome": "Trombeta-de-Cume",
+      "trocar": [],
+      "antigo": "Inviolus Vox"
+    },
+    "RUN-BST-o-dividemente-infinito": {
+      "nome": "Tranca-Juízo de Platô",
+      "trocar": [],
+      "antigo": "O Dividemente Infinito"
+    },
+    "RUN-BST-protetor-chamabranca": {
+      "nome": "Escama-de-Espuma",
+      "trocar": [],
+      "antigo": "Protetor Chamabranca"
+    },
+    "RUN-BST-poroboleta": {
+      "nome": "Felpudo-de-Cesto",
+      "trocar": [],
+      "antigo": "Poroboleta"
+    },
+    "RUN-BST-marcabrasa-derretida": {
+      "nome": "Costado-de-Fumarola",
+      "trocar": [],
+      "antigo": "Marcabrasa Derretida"
+    },
+    "RUN-BST-dragao-do-eclipse": {
+      "nome": "Asa-de-Dois-Tempos",
+      "trocar": [],
+      "antigo": "Dragão do Eclipse"
+    },
+    "RUN-BST-o-voo": {
+      "nome": "Pio-de-Encosta",
+      "trocar": [],
+      "antigo": "O Voo"
+    },
+    "RUN-BST-basilisqueiro-sanguinario": {
+      "nome": "Aríete-de-Cascalho",
+      "trocar": [],
+      "antigo": "Basilisqueiro Sanguinário"
+    },
+    "RUN-BST-miaudroide": {
+      "nome": "Bigode-de-Latão",
+      "trocar": [],
+      "antigo": "Miaudroide"
+    },
+    "RUN-BST-porobot-recauchutado": {
+      "nome": "Panela-de-Corda",
+      "trocar": [],
+      "antigo": "Porobot Recauchutado"
+    },
+    "RUN-BST-observadora-estigia": {
+      "nome": "Bico-Mudo de Galho-Seco",
+      "trocar": [],
+      "antigo": "Observadora Estígia"
+    },
+    "RUN-BST-barbatelo-rubro": {
+      "nome": "Facão-de-Marola",
+      "trocar": [],
+      "antigo": "Barbatelo Rubro"
+    },
+    "RUN-BST-cardume-de-afianhas": {
+      "nome": "Sardinha-de-Tesoura",
+      "trocar": [],
+      "antigo": "Cardume de Afianhas"
+    }
+  }
+}
