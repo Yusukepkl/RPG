@@ -230,7 +230,7 @@ function run10SceneAuditBattery(reason = 'manual') {
     { name: 'Ledger encadeado por hash (MythKernel)', ok: !state.ledger.length || Boolean(state.ledger[0].hash) },
     { name: 'Anti-spoiler & Economia por mar', ok: state.locks.antiSpoilerFogOfWar && getSeaEconomyMultiplier('Novo Mundo') > getSeaEconomyMultiplier('East Blue') },
     { name: 'Sequelas, Consequências & Snapshots', ok: Array.isArray(state.injuries) && Array.isArray(state.delayedConsequences) && Array.isArray(state.arcSnapshots) },
-    { name: 'Atlas de Ilhas & Local V2 (2.200)', ok: typeof renderMundoAtlasSection === 'function' && typeof renderLocalV2 === 'function' && ATLAS_GOVERNMENTS.length === 12 },
+    { name: 'Atlas de Ilhas & Local V2', ok: typeof renderMundoAtlasSection === 'function' && typeof renderLocalV2 === 'function' && ATLAS_GOVERNMENTS.length === 12 },
     { name: 'Tripulação / Navio V2 (6 sub-abas)', ok: typeof renderTripulacaoV2 === 'function' && typeof getAllSheetMembers === 'function' && Object.keys(state.shipSystems || {}).length === 7 },
     { name: 'Schema v3 & Arquivo Frio', ok: state.schemaVersion === CURRENT_SCHEMA_VERSION && Array.isArray(state.coldSceneArchive) },
     { name: 'Atomic Rollback & Contradição Canônica', ok: typeof publishSceneAtomic === 'function' && typeof checkCanonicalContradiction === 'function' },
@@ -432,6 +432,7 @@ function run10SceneAuditBattery(reason = 'manual') {
   /** Troca de aba pela mesma função dos botões do topo (jumpToTab, módulo 08). */
   actions.register('tab:switch', (tabId) => {
     if (!isValidTab(tabId)) return utils.result(false, false, 'invalid-tab');
+    if (tabNeedsGm(tabId)) { jumpToTab(tabId); return utils.result(false, false, 'gm-only'); }
     jumpToTab(tabId);
     return utils.result(true, true, '', { tabId });
   });
@@ -893,7 +894,7 @@ function run10SceneAuditBattery(reason = 'manual') {
     return setFontScale(FONT_STEPS[UVP.utils.clamp(at + (Number(delta) || 0), 0, FONT_STEPS.length - 1)]);
   }
 
-  // Atalhos: Alt+0 abre a Banco, [ e ] mudam a fonte, Esc sai da leitura cinematográfica.
+  // Atalhos: Alt+0 abre o Banco (só no modo mestre), [ e ] mudam a fonte, Esc sai da leitura cinematográfica.
   if (typeof document !== 'undefined' && document.addEventListener) {
     document.addEventListener('keydown', (ev) => {
       const tag = ev.target && ev.target.tagName ? ev.target.tagName.toLowerCase() : '';
@@ -902,7 +903,7 @@ function run10SceneAuditBattery(reason = 'manual') {
         if (cinematicReadingMode) { toggleCinematicReadingMode(false); announce('Leitura cinematográfica encerrada'); }
         return;
       }
-      if (ev.altKey && ev.key === '0') { ev.preventDefault(); UVP.actions.dispatch('tab:switch', 'banco'); return; }
+      if (ev.altKey && ev.key === '0' && !tabNeedsGm('banco')) { ev.preventDefault(); UVP.actions.dispatch('tab:switch', 'banco'); return; }
       if (typing || ev.ctrlKey || ev.metaKey || ev.altKey) return;
       if (ev.key === '[') stepFontScale(-1);
       if (ev.key === ']') stepFontScale(1);
@@ -1283,7 +1284,7 @@ function run10SceneAuditBattery(reason = 'manual') {
             '<span class="self-center text-[11px] text-slate-400">As imagens prontas aparecem sempre.</span>')}
           ${group('Modo mestre',
             btn(prefs.gmMode ? 'Modo mestre ligado' : 'Modo mestre desligado', 'ui:toggleGmMode', '', prefs.gmMode) + (prefs.gmMode ? btn('Exportar diagnóstico', 'diag:exportTxt') : ''),
-            '<span class="self-center text-[11px] text-slate-400">Mostra a Mesa Mestre e os comandos que mexem no mundo por fora da história. Conta segredos do jogo.</span>')}
+            '<span class="self-center text-[11px] text-slate-400">Mostra a Mesa Mestre, o Banco, as Regras e os comandos que mexem no mundo por fora da história. Conta segredos do jogo.</span>')}
         </div>
       </div>
     `;

@@ -460,7 +460,7 @@ t('V2-09', 'Força local (10 × rank + raiz da gente) e dono inicial da ilha pel
     f1: factionLocalForce('C', 40), f2: factionLocalForce('SSS', 0), f3: factionLocalForce('E', 1),
     eb001: UVP_LIVING_WORLD.controllerOf('EB-001'), hp: UVP_LIVING_WORLD.controllerOf('HP-001').fac,
     nm: ALL_ISLANDS.filter(i => regionOfPlace(i) === 'Novo Mundo' && !/Marinha|alquimistas|Polícia|Guilda|clã|feiticeiros|Nobreza|refúgio/i.test(i.authority)).slice(0, 5).map(i => UVP_LIVING_WORLD.controllerOf(i.code)),
-    weak: UVP_LIVING_WORLD.controllerOf(ALL_ISLANDS.find(i => /^Autoridade fraca/.test(i.authority) && regionOfPlace(i) === 'East Blue').code).fac
+    weak: UVP_LIVING_WORLD.controllerOf(ALL_ISLANDS.find(i => regionOfPlace(i) === 'East Blue' && i.authority && !/Marinha|Armada|governo|Polícia|Guilda|clã|feiticeir|convento|Nobreza|esquadr|refúgio|bando hostil/i.test(i.authority)).code).fac
   }))()`);
   assert.equal(r.f1, 36);
   assert.equal(r.f2, 80);

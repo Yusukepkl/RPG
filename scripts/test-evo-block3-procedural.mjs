@@ -20,6 +20,9 @@ import { findChrome } from './lib/chrome-path.mjs';
 const ROOT = process.cwd();
 const MODULES = [
   'public/js/00-codex-dados.js',
+  'public/js/codex/mundo.js',
+  'public/js/codex/jutsus.js',
+  'public/js/codex/lore.js',
   'public/js/01-state-and-world-catalogs.js',
   'public/js/02-rules-and-power-catalogs.js',
   'public/js/03-rules-authority.js',
@@ -317,6 +320,8 @@ await test('B3-04: [Chromium Real] Explorar ponto procedural na aba Local + Mesa
     await cdp.send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
     await cdp.send('Page.navigate', { url: 'http://localhost:3000/game.html' });
     await new Promise(r => setTimeout(r, 1300));
+    // O códex pesado só baixa quando a tela pede: aqui ele chega antes, para as abas abrirem na mesma hora.
+    await cdp.eval("UVP_PACOTES.pedir('jutsus', 'lore')");
 
     const check = await cdp.eval(`(() => {
       localStorage.clear();

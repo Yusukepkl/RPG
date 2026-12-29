@@ -1,0 +1,51 @@
+name: Testes
+
+# Roda todas as suítes (com o navegador) em cada PR, inclusive os do Antigravity,
+# e em cada push na main.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: testes-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: oven-sh/setup-bun@v2
+
+      - name: Instalar dependências
+        run: bun install
+
+      - name: Navegador para os testes de tela
+        run: |
+          npx --yes playwright@1 install --with-deps chromium-headless-shell
+          echo "PLAYWRIGHT_BROWSERS_PATH=$HOME/.cache/ms-playwright" >> "$GITHUB_ENV"
+
+      - name: Códex em dia
+        run: npm run codex -- --check
+
+      - name: Tipos
+        run: npx tsc --noEmit
+
+      - name: Montar o jogo
+        run: npx vite build
+
+      - name: Todas as suítes
+        run: npm test
