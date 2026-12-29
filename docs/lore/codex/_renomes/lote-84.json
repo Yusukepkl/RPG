@@ -250,6 +250,131 @@
       "nome": "Cantiga de Passo Solto",
       "trocar": [],
       "antigo": "Som Envolvente (Seraphine W)"
+    },
+    "RUN-HAB-seraphine-ritmo-contagiante": {
+      "nome": "Batida de Três Degraus",
+      "trocar": [],
+      "antigo": "Ritmo Contagiante (Seraphine E)"
+    },
+    "RUN-HAB-seraphine-bis": {
+      "nome": "Refrão de Puxar Fila",
+      "trocar": [],
+      "antigo": "Bis (Seraphine R)"
+    },
+    "RUN-HAB-sett-ousadia-da-arena": {
+      "nome": "Par de Punho Calejado",
+      "trocar": [],
+      "antigo": "Ousadia da Arena (Sett P)"
+    },
+    "RUN-HAB-sett-pancadaria": {
+      "nome": "Arremetida de Quebra-Banco",
+      "trocar": [],
+      "antigo": "Pancadaria (Sett Q)"
+    },
+    "RUN-HAB-sett-casca-grossa": {
+      "nome": "Coice de Peito Inchado",
+      "trocar": [],
+      "antigo": "Helena Padilha-Grossa (Sett W)"
+    },
+    "RUN-HAB-sett-quebra-cranio": {
+      "nome": "Abraço de Bater Têmpora",
+      "trocar": [],
+      "antigo": "Dois Socos de Ringue (Sett E)"
+    },
+    "RUN-HAB-sett-hora-do-show": {
+      "nome": "Queda de Mastro Torto",
+      "trocar": [],
+      "antigo": "Hora do Show (Sett R)"
+    },
+    "RUN-HAB-shaco-apunhalar": {
+      "nome": "Risco de Costas Viradas",
+      "trocar": [],
+      "antigo": "Apunhalar (Shaco P)"
+    },
+    "RUN-HAB-shaco-enganar": {
+      "nome": "Estalo de Fumo Alaranjado",
+      "trocar": [],
+      "antigo": "Enganar (Shaco Q)"
+    },
+    "RUN-HAB-shaco-caixinha-surpresa": {
+      "nome": "Tranca de Mola Arisca",
+      "trocar": [],
+      "antigo": "Caixinha-Surpresa (Shaco W)"
+    },
+    "RUN-HAB-shaco-veneno-de-dois-gumes": {
+      "nome": "Bainha de Óleo Amargo",
+      "trocar": [],
+      "antigo": "Veneno de Dois Gumes (Shaco E)"
+    },
+    "RUN-HAB-shaco-alucinacoes": {
+      "nome": "Dobro de Palco Falso",
+      "trocar": [],
+      "antigo": "Alucinações (Shaco R)"
+    },
+    "RUN-HAB-shen-barreira-de-ki": {
+      "nome": "Vela de Resguardo Curto",
+      "trocar": [],
+      "antigo": "Barreira de Ki (Shen P)"
+    },
+    "RUN-HAB-shen-ataque-crepusculo": {
+      "nome": "Recolhe de Fio Reto",
+      "trocar": [],
+      "antigo": "Ataque Crepúsculo (Shen Q)"
+    },
+    "RUN-HAB-shen-refugio-espiritual": {
+      "nome": "Cúpula de Calma Rasa",
+      "trocar": [],
+      "antigo": "Roda de Lanternas Claras (Shen W)"
+    },
+    "RUN-HAB-shen-corrida-das-sombras": {
+      "nome": "Avanço de Puxar Olhar",
+      "trocar": [],
+      "antigo": "Corrida das Sombras (Shen E)"
+    },
+    "RUN-HAB-shen-manter-a-uniao": {
+      "nome": "Ponte de Sopro Longo",
+      "trocar": [],
+      "antigo": "Laço de Fita Trocada (Shen R)"
+    },
+    "RUN-HAB-shyvana-armadura-de-escamas": {
+      "nome": "Casca de Placa Rubra",
+      "trocar": [],
+      "antigo": "Armadura de Escamas (Shyvana P)"
+    },
+    "RUN-HAB-shyvana-golpe-de-brasas": {
+      "nome": "Varredura de Punho Quente",
+      "trocar": [],
+      "antigo": "Golpe de Brasas (Shyvana Q)"
+    },
+    "RUN-HAB-shyvana-egide-infernal": {
+      "nome": "Cinto de Labareda Viva",
+      "trocar": [],
+      "antigo": "Égide Infernal (Shyvana W)"
+    },
+    "RUN-HAB-shyvana-explosao-incandescente": {
+      "nome": "Bola de Fuligem Acesa",
+      "trocar": [],
+      "antigo": "Explosão Incandescente (Shyvana E)"
+    },
+    "RUN-HAB-shyvana-descida-do-dragao": {
+      "nome": "Voo de Casca Escamada",
+      "trocar": [],
+      "antigo": "Descida do Dragão (Shyvana R)"
+    },
+    "RUN-HAB-singed-corrente-de-ar-nociva": {
+      "nome": "Vácuo de Cotovelo Solto",
+      "trocar": [],
+      "antigo": "Corrente de Ar Nociva (Singed P)"
+    },
+    "RUN-HAB-singed-rastro-de-veneno": {
+      "nome": "Fumaceiro de Alambique",
+      "trocar": [],
+      "antigo": "Rastro de Veneno (Singed Q)"
+    },
+    "RUN-HAB-singed-mega-adesivo": {
+      "nome": "Poça de Breu Pegajoso",
+      "trocar": [],
+      "antigo": "Mega Adesivo (Singed W)"
     }
   }
 }
