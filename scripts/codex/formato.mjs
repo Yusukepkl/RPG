@@ -73,7 +73,7 @@ const LA = 'UVP_LORE_ATLAS';
  */
 export const COLECOES = [
   // ilhas
-  { nomeColecao: 'ALL_ISLANDS', expr: 'ALL_ISLANDS', arquivo: i => `ilhas/${marSlug(i.sea)}.md`, titulo: i => `Ilhas: ${marSlug(i.sea) === 'outros-mares' ? 'outros mares' : i.sea}`, id: i => i.code || `ilha-${i.id}`, nome: i => i.name },
+  { nomeColecao: 'ALL_ISLANDS', expr: 'ALL_ISLANDS.filter(i => !i.ref)', arquivo: i => `ilhas/${marSlug(i.sea)}.md`, titulo: i => `Ilhas: ${marSlug(i.sea) === 'outros-mares' ? 'outros mares' : i.sea}`, id: i => i.code || `ilha-${i.id}`, nome: i => i.name },
   { nomeColecao: 'DB.locations', expr: `${DB}.locations`, arquivo: l => `ilhas/${marSlug(l.sea)}.md`, titulo: l => `Ilhas: ${l.sea}`, id: l => l.id, nome: l => l.name },
   { nomeColecao: 'DB.routes', expr: `${DB}.routes`, ...fixo('ilhas/rotas.md', 'Rotas'), id: (r, i) => `ROTA-${pad(i)}`, nome: r => `${r.from} → ${r.to}` },
   // personagens

@@ -299,7 +299,7 @@ t('CU-23: na crise do arco 5 a ilha só tem um assunto', () => {
 t('CU-24: cultura amiga ajuda no arco 5: o casco sofre menos na fuga e ela dá uma pista da verdade', () => {
   const go = (bond) => run(boot(), `
     H.start('CU-24', {}); H.quiet(); H.toCrisis(); const c = cultureIndexOf(ALL_ISLANDS.find(i => i.code === state.islandCode)); H.C().bonds[c] = ${bond};
-    const act = H.beats().climax ? (H.beats().climax[0].id || H.beats().climax[0]) : climaxActsFor(H.A().typeId)[0].id; const x = UVP_ARCS.climax(act); let th = H.beats(); if (H.A().pendingThird) UVP_ARCS.chooseThird(H.A().pendingThird[0]); const e = UVP_ARCS.escape('GL-020');
+    const act = H.beats().climax ? (H.beats().climax[0].id || H.beats().climax[0]) : climaxActsFor(H.A().typeId)[0].id; const x = UVP_ARCS.climax(act); let th = H.beats(); if (H.A().pendingThird) UVP_ARCS.chooseThird(H.A().pendingThird[0]); const e = UVP_ARCS.escape(H.beats().escape[0].code);
     const wear = H.A().escape && H.A().escape.wear; state.enginesV6.voyage.active = null; const isl = islandsOfRegion('Grand Line').find(i => cultureIndexOf(i) === c && i.code !== H.A().stage.code); H.go(isl.code); const b = H.beats(); const seek = b.truth && b.truth.source === 'cultura' ? UVP_ARCS.seekTruth() : null;
     return { x: x.ok, e: e.ok, wear, storm: H.A().escape && H.A().escape.storm, truth: b.truth && b.truth.source, seek: seek && [seek.ok, seek.prose], score: H.A().truth.score };`);
   const cold = go(0); const warm = go(4);
