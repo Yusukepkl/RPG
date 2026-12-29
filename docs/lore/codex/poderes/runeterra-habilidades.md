@@ -5908,154 +5908,154 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-zeri-faisca-acelerada — Faísca Acelerada (Zeri E)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 3 · rank: C · campeão: Zeri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Zeri escorrega soltando fagulhas, deslizando por cima ou ao longo de muros próximos enquanto energiza as próximas rajadas para vararem alvos enfileirados.
-**Custo e limite:** Quem cruza um muro longo na pressa fica visível para os rivais do outro lado e perde a fuga se errar o ângulo da parede.
+**Efeito narrativo:** O usuário escorrega riscando centelhas pelo piso, desliza por cima ou rente a muros e amuradas próximas e ainda carrega os disparos seguintes para vararem quem estiver alinhado no corredor.
+**Custo e limite:** Cruzar uma parede comprida na pressa deixa a silhueta aberta para quem espera do outro lado; se o ângulo falha no meio do muro, sobra só o tropeço sem fuga.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Zeri#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zeri-impacto-eletrizante — Impacto Eletrizante (Zeri R)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 5 · rank: B · campeão: Zeri · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A jaqueta de oficina explode num anel de faíscas ao redor de Zeri; acertando alguém, ela entra em sobrecarga acelerando corrida e disparos cujos tiros saltam em correntes elétricas entre inimigos próximos.
-**Custo e limite:** Se a explosão inicial não tocar nenhum adversário, a bateria volta ao ritmo normal e desperdiça a grande vantagem.
+**Efeito narrativo:** A sobrecarga no casaco dispara um anel de faíscas ao redor de quem luta; se morde um adversário, acelera corrida e tiros, fazendo cada rajada pular de um alvo ao outro como fio desencapado em convés molhado.
+**Custo e limite:** Caso o estalo inicial erre todo mundo, a bobina esfria na hora e o ritmo volta ao normal sem ganho nenhum.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Zeri#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ziggs-pavio-curto — Pavio Curto (Ziggs P)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 1 · rank: D · campeão: Ziggs · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** De tempos em tempos, Ziggs prepara uma bomba especial de pavio curto que estoura mais forte no impacto e racha madeira, portão e pedra com apetite redobrado.
-**Custo e limite:** A bomba fortalecida precisa de um respiro entre usos, encurtado apenas quando o yordle continua atirando outros artefatos.
+**Efeito narrativo:** De tempos em tempos, o artífice prensa uma carga de pavio apertado que estoura mais bruto no choque e racha tábua de casco, portão de doca e muralha de pedra com apetite dobrado.
+**Custo e limite:** A peça reforçada exige respiro entre um arremesso e outro, só encurtado quando quem a usa não para de atirar demais engenhos no mesmo entrevero.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Ziggs#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ziggs-bomba-saltitante — Lata de Quique Quente (Ziggs Q)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: C · campeão: Ziggs · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ziggs arremessa uma esfera de pólvora que quica até duas vezes no piso e detona assim que encosta em um rival ou fecha o último salto.
-**Custo e limite:** Os quiques altos permitem que um alvo ágil passe por baixo do arco ou desvie antes do estouro final.
+**Efeito narrativo:** Quem dispara lança uma esfera socada de pólvora que quica até duas vezes pelas tábuas ou pedras e estoura assim que encosta num rival ou cumpre o último pulo.
+**Custo e limite:** Os quiques altos desenham o arco inteiro no ar, permitindo que um sujeito ligeiro passe por baixo ou dê um passo ao lado antes do pipoco.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Ziggs#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ziggs-carga-concentrada — Carga Concentrada (Ziggs W)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 2 · rank: C · campeão: Ziggs · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma carga chata gruda no chão e pode ser detonada na hora exata para empurrar inimigos para longe ou lançar o próprio Ziggs por cima de muros, além de pôr abaixo muralhas já rachadas.
-**Custo e limite:** Acionar o estouro perto demais sem querer joga o inventor para o lado errado ou entrega sua fuga única por um bom tempo.
+**Efeito narrativo:** Um disco chato de carga gruda no chão e explode no comando do usuário para jogar rivais longe, arremessar quem armou o artefato sobre muros ou pôr abaixo paredes já trincadas.
+**Custo e limite:** Puxar o gatilho perto demais sem medir a distância manda o próprio artífice direto para a água ou torra sua única escapada por um bom tempo.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Ziggs#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ziggs-campo-minado-de-hexplosivos — Pasto das Crateras Tortas (Ziggs E)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 3 · rank: C · campeão: Ziggs · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um punhado de minas miúdas se espalha pelo convés ou calçada, explodindo em pipocos coloridos que queimam a sola e freiam o passo de quem pisa nelas.
-**Custo e limite:** Alvos cautelosos contornam a mancha inteira e as minas apagam sozinhas depois de um curto período sem gatilho.
+**Efeito narrativo:** Um punhado de minas miúdas rola pelo convés ou pela calçada do cais, pipocando em faíscas quentes que chamuscam a sola e travam a passada de quem insiste em atravessar.
+**Custo e limite:** Quem repara no risco contorna a mancha inteira, e as miudezas apagam sozinhas depois de um curto intervalo sem ninguém pisar.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Ziggs#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ziggs-bomba-megainfernal — Tonel de Duplo Estouro (Ziggs R)
 `sistema: alquimia · escola: Alquimia Quimtec de Zaun · estágio: 5 · rank: B · campeão: Ziggs · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O yordle arremessa uma bomba gigantesca bem alto sobre telhados e mares; o impacto abre uma cratera de fogo e fumaça com força máxima bem no centro do clarão.
-**Custo e limite:** O assobio e o círculo largo no chão avisam a queda a tempo de muitos correrem para as bordas mais fracas.
+**Efeito narrativo:** O combatente arremessa um tonel bojudo de fogo bem alto sobre telhados e ondas; a queda escancara uma cratera de fumaça e brasa, com o pior estrago bem no miolo do estouro.
+**Custo e limite:** O assobio na descida e a sombra larga no piso entregam o ponto exato a tempo de os mais atentos correrem para a borda fraca.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Ziggs#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zilean-tempo-engarrafado — Ampola de Areia Rápida (Zilean P)
 `sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 1 · rank: A · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O relógio metálico nas costas de Zilean armazena clarões de ensinamento acumulado; o ancião derrama essa luz engarrafada num companheiro para apressar o amadurecimento dele diante da luta.
-**Custo e limite:** Zilean precisa ficar imóvel perto do aliado durante a transferência e não pode repor a reserva até que mais experiência se junte no frasco.
+**Efeito narrativo:** Um frasco metálico às costas guarda lampejos de prática acumulada; o usuário derrama essa luz num aliado próximo para acelerar o amadurecimento do ofício em plena travessia ou briga.
+**Custo e limite:** A transferência exige ficar parado junto ao companheiro, e o frasco não recarrega enquanto o tempo não acumular novo fôlego e vivência.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Zilean#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zilean-bomba-relogio — Bomba-relógio (Zilean Q)
 `sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: S · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma esfera de engrenagens e ecos de relógio gruda no primeiro corpo ou no piso, marcando batidas rápidas antes de estourar; lançar outra esfera no mesmo alvo detona a primeira na hora e atordoa os rivais ao redor.
-**Custo e limite:** O aviso sonoro dá margem para espalhar a formação antes do estouro, e errar o grude desperdiça o atordoamento da dupla.
+**Efeito narrativo:** Uma cápsula de engrenagens gruda no primeiro corpo ou no piso, marcando batidas rápidas antes de estourar; cravar outra no mesmo alvo faz a primeira detonar na hora e deixa tonto quem estiver encostado.
+**Custo e limite:** O tique-taque denuncia o risco a tempo de a turma se espalhar, e errar o grude desperdiça o atordoamento da dupla.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Zilean#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zilean-retroceder — Retroceder (Zilean W)
 `sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 2 · rank: S · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um giro seco das engrenagens nas costas acelera o compasso do próprio fôlego arcano, encurtando a espera para armar outra esfera explosiva ou outra distorção de passo logo em seguida.
-**Custo e limite:** A técnica não alcança a proteção de estase nem cura feridas, servindo apenas para reativar os truques menores sob alto gasto de fôlego.
+**Efeito narrativo:** Um giro seco na catraca acelera o compasso interno de quem usa, encurtando a espera para armar outra cápsula explosiva ou outro travamento de passada logo em seguida.
+**Custo e limite:** O truque não restaura a vigília de proteção nem fecha ferimento, servindo só para adiantar manobras menores sob alto gasto de energia.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Zilean#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zilean-distorcao-no-tempo — Distorção no Tempo (Zilean E)
 `sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 3 · rank: S · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ecos do pêndulo envolvem o alvo escolhido: em um aliado, a passada fica leve e disparada; em um adversário, o ar engrossa nos tornozelos e arrasta a corrida.
-**Custo e limite:** Age sobre apenas uma pessoa por vez e não segura golpes que já estejam no ar ou saltos disparados de longe.
+**Efeito narrativo:** Um compasso invisível envolve o alvo escolhido: em um aliado, a passada fica leve como brisa de popa; em um adversário, o ar engrossa nos tornozelos e arrasta a corrida como bota cheia de água.
+**Custo e limite:** Pega uma única pessoa por vez e não freia projéteis já disparados nem saltos lançados de longe.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Zilean#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zilean-alteracao-temporal — Aro da Segunda Chance (Zilean R)
 `sistema: mana · escola: Arcanismo das Lascas de Chumbo Vivo · estágio: 5 · rank: SS · campeão: Zilean · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Runas luminosas circundam Zilean ou um companheiro sob pressentimento de perigo; se um golpe fatal acertar enquanto o sinal brilha, uma estase dourada de sopro segura a queda e põe o protegido de pé outra vez.
-**Custo e limite:** O selo apaga se o adversário simplesmente parar de bater até o brilho ceder, deixando o protegido à mercê da rodada seguinte.
+**Efeito narrativo:** Traços dourados circundam o usuário ou um companheiro sob risco; se um golpe fatal acerta enquanto a marca brilha, uma pausa brusca segura a queda e ergue o protegido de pé outra vez.
+**Custo e limite:** O sinal apaga sem uso se o rival tiver paciência para segurar a mão até a luz ceder, deixando o alvo à mercê da investida seguinte.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Zilean#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zoe-brililim — Brililim! (Zoe P)
 `sistema: mana · escola: Ordem Lunari · estágio: 1 · rank: S · campeão: Zoe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Logo depois de soltar qualquer truque com estrelas ou bolhas, a palma de Zoe acende em faísca colorida que carrega seu próximo disparo direto com estalo arcano extra.
-**Custo e limite:** Exige ritmo constante entre truque e ataque para render vantagem, sem acumular várias cargas de uma só vez.
+**Efeito narrativo:** Logo após disparar qualquer artimanha de clarão ou truque de bolha, a palma do combatente acende em centelha viva que engrossa o tiro direto seguinte com um estalo seco.
+**Custo e limite:** Pede cadência curta entre truque e ataque para render efeito, sem guardar várias cargas de uma só vez.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Zoe#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zoe-estrela-desviada — Pedra de Curva Longa! (Zoe Q)
 `sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: SS · campeão: Zoe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Zoe arremessa uma estrela pequena para o lado e a redireciona em curva para frente; quanto maior a distância percorrida no ar, mais pesado fica o estrondo na chegada.
-**Custo e limite:** Detona no primeiro obstáculo que cruzar a trajetória e perde quase toda a força se lançada à queima-roupa.
+**Efeito narrativo:** Quem arremessa joga uma faísca maciça para o lado e a puxa em curva larga para frente; quanto maior o caminho vencido no ar, mais pesado o coice na chegada.
+**Custo e limite:** Estoura no primeiro obstáculo que cruzar a trajetória e perde quase todo o soco se disparada à queima-roupa.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Zoe#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zoe-roubo-arcano — Pinça de Feitiço (Zoe W)
 `sistema: mana · escola: Ordem Lunari · estágio: 2 · rank: SS · campeão: Zoe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Fragmentos caídos de feitiços alheios ficam cintilando no chão para Zoe recolher e imitar de graça; ao usar um caco, três bolhas estelares orbitam a garota acertando por conta própria enquanto ela corre veloz.
-**Custo e limite:** Depende da sorte do que cai pelo campo e obriga Zoe a se expor para apanhar cada caco brilhante antes que apague.
+**Efeito narrativo:** Sobras de feitiços gastos ficam brilhando no chão para o usuário colher e imitar de graça; ao gastar um caco desses, três fagulhas orbitam o corpo e partem sozinhas contra quem estiver perto enquanto o passo acelera.
+**Custo e limite:** Depende inteiramente do que cai no campo e obriga quem cata a se expor em terreno aberto antes que a sobra apague.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Zoe#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zoe-bolha-do-soninho — Bola de Modorra (Zoe E)
 `sistema: mana · escola: Ordem Lunari · estágio: 3 · rank: SS · campeão: Zoe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A bolha doce cruza o chão — e se estica ainda mais ao atravessar uma parede — deixando o alvo sonolento até adormecer no lugar; o primeiro golpe que acorda o dorminhoco morde com impacto dobrado.
-**Custo e limite:** Se errar o arremesso, vira uma poça visível fácil de contornar; além disso, qualquer arranhão fraco desperta o rival cedo demais.
+**Efeito narrativo:** Uma bolha densa cruza o convés e estica o alcance quando atravessa parede ou antepara, deixando o atingido mole até ferrar no sono; o primeiro impacto que o acorda morde com força dobrada.
+**Custo e limite:** Errar o lance cria uma poça chamativa fácil de contornar, e qualquer beliscão fraco acorda o sujeito cedo demais.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Zoe#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zoe-salto-dimensional — Salto Dimensional (Zoe R)
 `sistema: mana · escola: Ordem Lunari · estágio: 5 · rank: SSS · campeão: Zoe · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Zoe rasga duas aberturas curtas de luz estelar, mergulha em uma para aparecer adiante, espiar e soltar seus disparos, e logo volta puxada para o exato ponto onde começou.
-**Custo e limite:** O retorno é obrigatório e visível no piso, permitindo que um rival paciente espere junto à fenda de origem para castigá-la.
+**Efeito narrativo:** Duas frestas brilhantes se abrem a curta distância: o usuário mergulha na primeira, espia e solta disparos do outro lado e logo volta puxado para o exato ponto onde pisou.
+**Custo e limite:** O retorno é obrigatório e bem marcado nas tábuas, convidando qualquer rival paciente a armar espera na fresta de saída.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Zoe#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zyra-jardim-de-espinhos — Jardim de Espinhos (Zyra P)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 1 · rank: C · campeão: Zyra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com o avançar dos passos, raízes vivas deixam cair sementes discretas perto de Zyra; quando um feitiço de cipó ou espinho raspa nelas, brotos armados desabrocham atacando automaticamente quem entra na mira.
-**Custo e limite:** As sementes nascem em pontos aleatórios, somem se um rival pisar firme em cima e geram brotos frágeis diante de golpes amplos.
+**Efeito narrativo:** A cada trecho caminhado, raízes discretas deixam sementes pelos cantos perto do usuário; quando uma magia de cipó ou espinho raspa nelas, brotos armados erguem cabeça e alvejam quem entra no alcance.
+**Custo e limite:** As sementes caem onde bem entendem, morrem se alguém pisar firme por cima e criam brotos frágeis sob golpes largos.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Zyra#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zyra-farpas-mortais — Farpas Mortais (Zyra Q)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Zyra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma fileira retangular de vinhas rasga a terra disparando espinhos secos; cada semente dentro do desenho floresce num Cuspidor de Espinhos que cospe farpas de longe.
-**Custo e limite:** As vinhas levam um instante para estourar no solo e mal alcançam o inimigo se a planta crescer fora da linha de visão dele.
+**Efeito narrativo:** Uma faixa reta de vinhas rasga o solo cuspindo espinhos secos; cada semente apanhada na faixa vira um talo cuspidor que lança farpas a distância.
+**Custo e limite:** A rebentação demora um instante no chão e mal incomoda se o talo abrir fora da linha de visão do alvo.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Zyra#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zyra-crescimento-desenfreado — Crescimento Desenfreado (Zyra W)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 2 · rank: B · campeão: Zyra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Zyra enfia uma semente dormente no chão em ponto exato, capaz de revelar quem pisa nela antes de ser esmagada e pronta para germinar ao toque de outra magia; abater rivais por perto apressa o brotar de novas sementes na palma.
-**Custo e limite:** A semente sozinha não causa ferimento nenhum e precisa que o rival descuide para não pisoteá-la antes do broto abrir.
+**Efeito narrativo:** Quem usa finca uma semente quieta num ponto exato, capaz de denunciar quem passa por cima antes de ser amassada e pronta para abrir com outra magia; derrubar rivais por perto encurta a espera por novas sementes.
+**Custo e limite:** Sozinha a semente não arranha ninguém e depende do descuido do adversário para não virar bagaço sob a bota.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Zyra#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zyra-pantano-das-raizes — Pântano das Raízes (Zyra E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: B · campeão: Zyra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Raízes grossas rastejam em linha reta enroscando as botas de quem atravessa e prendendo todos no lugar; sementes no caminho viram chicoteadoras que golpeiam e pesam o passo ao redor.
-**Custo e limite:** O avanço das vinhas no chão é lento o bastante para esquivas em distância média, deixando a planta fixa vulnerável por fora.
+**Efeito narrativo:** Raízes grossas rastejam em linha reta, enroscando as botas de quem atravessa e travando todos no chão; sementes pelo caminho viram ramos chicoteadores que batem e pesam a corrida em volta.
+**Custo e limite:** As vinhas correm devagar o bastante para esquivas em meia distância, deixando os ramos presos fáceis de quebrar por fora.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Zyra#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-zyra-espinhos-sufocantes — Espinhos Sufocantes (Zyra R)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: A · campeão: Zyra · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um tapete retorcido de espinhos explode em grande círculo cobrindo o terreno inteiro, erguendo todos no ar após um estalo e enfurecendo cada planta próxima para golpear em frenesi.
-**Custo e limite:** O enraizamento demora um fôlego até lançar os corpos ao alto, dando tempo para fugas rápidas saírem da borda antes do fechamento.
+**Efeito narrativo:** Um emaranhado de espinhos abre num círculo largo sobre o terreno, jogando todo mundo para o alto após um estalo e atiçando cada planta vizinha a chicotear em disparada.
+**Custo e limite:** O aperto leva um fôlego até arremessar os corpos para cima, dando folga para quem corre rápido escapar da borda a tempo.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Zyra#R
+**Fonte:** criação do jogo

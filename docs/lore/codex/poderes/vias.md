@@ -480,24 +480,24 @@
 
 ## RUN-VIA-vontade-de-sentina — Vontade de Sentina
 `sistema: haki · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · raridade: comum · coleção: RUNETERRA_VIAS`
-**Resumo:** Grito firme no convés, mão segura no leme e postura de quem não recua nem sob tiro.
-**Limite:** Exige coragem real sob risco; arrogância vazia quebra no primeiro golpe sério.
+**Resumo:** Voz firme no tombadilho, pulso duro no leme e postura de quem segura a borda mesmo com tiro comendo as velas.
+**Limite:** Pede coragem de verdade diante do risco; peito estufado sem lastro desaba no primeiro soco sério.
 **Sistema base:** haki
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-culto-de-nagakabouros — Culto de Nagakabouros
 `sistema: haki · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · raridade: rara · coleção: RUNETERRA_VIAS`
-**Resumo:** Devoção viva à serpente do movimento: a vontade empurra o corpo e o espírito em prova direta.
-**Limite:** Não aceita covardia nem estagnação; quem para de lutar perde a bênção na hora.
+**Resumo:** Fé prática na corrente que nunca para: a vontade empurra músculo e fôlego para provar valor sem fugir da marola.
+**Limite:** Não perdoa covardia nem acomodação; quem trava por medo perde o embalo e a força do rito no ato.
 **Sistema base:** haki
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-ordem-kinkou — Mosteiro-do-Prumo
 `sistema: chakra · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: incomum · coleção: RUNETERRA_VIAS`
-**Resumo:** Disciplina de equilíbrio, passos silenciosos, selos de contenção e lâminas curtas de vigília.
-**Limite:** Proíbe agir por vingança pessoal; dúvida divide o foco entre o corpo e o espírito.
+**Resumo:** Doutrina de equilíbrio, passo sem rangido nas tábuas, selos de contenção e lâminas curtas de guarda costeira ou mosteiro.
+**Limite:** Veda agir por rixa pessoal; qualquer dúvida divide o foco entre o corpo e o selo.
 **Sistema base:** chakra
-**Fonte:** universe/runeterra
+**Fonte:** criação do jogo
 
 ## RUN-VIA-ordem-das-sombras — Pacto-do-Breu
 `sistema: chakra · cultura: Runeterra (League of Legends) · subcultura: Ionia · raridade: rara · coleção: RUNETERRA_VIAS`
