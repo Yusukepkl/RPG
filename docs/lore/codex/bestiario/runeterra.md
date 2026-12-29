@@ -887,253 +887,253 @@ Todas as criaturas seguidoras de Legends of Runeterra, monstros épicos de Leagu
 
 ## RUN-BST-lagartiquinho — Lagartiquinho
 `família: Fauna de Runeterra · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Crianças de Bandópolis correm atrás desses lagartinhos coloridos porque dizem que eles mudam de cor para combinar com a fruta que acabaram de comer.
-**Lore confirmada:** Lagarto pequeno e ágil dos bosques feéricos, de olhos redondos curiosos, patas grudentas e cauda que solta faíscas fracas quando se assusta.
-**Ecologia:** Sobe em troncos floridos e cercas de madeira nos bosques da Grand Line caçando moscas e cochilando ao sol.
-**Sinais de alerta:** Um estalo rápido na casca da árvore e uma mancha colorida correndo para o lado sombreado do galho.
-**Fraqueza:** Assusta-se com palmas fortes e se acalma imediatamente com pedaços de fruta madura.
-**Espólio e risco:** Sem valor de caça algum; no máximo dá uma mordiscada leve no dedo de quem tenta agarrá-lo pela cauda.
-**Fonte:** lor/set5/05BC015
+**Rumor:** Meninada de Bandópolis corre atrás desses lagartinhos só para apostar se a barriga dele vira amarela depois de comer goiaba madura.
+**Lore confirmada:** Lagarto miúdo e arisco dos bosques encantados, olhos redondos vivos, dedos que grudam em casca lisa e rabo que solta estalinho brilhante no susto.
+**Ecologia:** Sobe por cerca de madeira e tronco florido nos bosques da Grand Line catando mosquito e pegando sol da manhã.
+**Sinais de alerta:** Trote fino na casca seca e uma mancha de cor forte deslizando para o lado de trás do galho.
+**Fraqueza:** Uma palma seca põe o bicho para correr; meia rodela de manga o sossega na hora.
+**Espólio e risco:** Nenhum valor de venda no porto; o máximo que rende é uma mordida leve no dedo de quem puxa o rabo.
+**Fonte:** criação do jogo
 
 ## RUN-BST-peixe-arco-iris — Peixe Arco-íris
 `família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Pescadores dos bosques encantados contam que se você devolver um peixe de escamas coloridas ao riacho, a próxima rede sobe cheia de trutas gordas.
-**Lore confirmada:** Peixe feérico esguio de escamas iridescentes que brilham em sete cores sob a luz filtrada das árvores e salta alto sobre corredeiras.
-**Ecologia:** Nada em córregos limpos e lagoas rasas dos bosques da Grand Line, fugindo de predadores com clarões curtos nas escamas.
-**Sinais de alerta:** Reflexos multicoloridos dançando sob a água calma e respingos leves perto das raízes da margem.
-**Fraqueza:** Redes de malha fina em água parada o capturam fácil, mas ele escorrega rápido de mãos secas.
-**Espólio e risco:** Escamas vistosas usadas em adornos e tinta brilhante; é inofensivo, salvo por rabadas molhadas no rosto de pescadores descuidados.
-**Fonte:** lor/set5/05BC019
+**Rumor:** Pescador de riacho na Grand Line diz que devolver o peixe pintado para a correnteza garante rede pesada de lambari gordo no dia seguinte.
+**Lore confirmada:** Peixe fino e veloz de escamas que viram sete cores no raio de sol entre as folhas, bom de salto em corredeira baixa.
+**Ecologia:** Roda córregos limpos e poços claros nos bosques da Grand Line, espantando predador com um piscar rápido do lombo.
+**Sinais de alerta:** Faixas coloridas acendendo debaixo d'água mansa e batida leve perto da raiz da margem.
+**Fraqueza:** Puçá de malha bem fechada pega em poça rasa, embora o bicho escorregue de mão seca num segundo.
+**Espólio e risco:** Escamas vistosas vendidas para enfeite e tinta de brilho; só atrapalha com rabada molhada na cara do pescador apressado.
+**Fonte:** criação do jogo
 
 ## RUN-BST-bibliotecaria-assistente — Bibliotecária Assistente
 `família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Visitantes das casas antigas nos bosques juram que uma criaturinha de óculos ajeita livros fora do lugar e dá beliscões em quem dobra a ponta da página.
-**Lore confirmada:** Espírito feérico miúdo e organizado que adota bibliotecas de campo, carregando pilhas de pergaminhos maiores do que o próprio corpo.
-**Ecologia:** Instala-se em estantes de madeira, torres de estudo e abrigos secos nos bosques da Grand Line, mantendo papéis longe de traças e umidade.
-**Sinais de alerta:** Páginas virando sozinhas sem corrente de ar e um pigarro irritado vindo da prateleira mais alta.
-**Fraqueza:** Fica desconcertada quando alguém bagunça a ordem alfabética, e um pano fechado sobre a pilha encerra sua correria.
-**Espólio e risco:** Não vale brigar com ela; o único risco são livros pesados caindo na cabeça de quem faz barulho demais na sala.
-**Fonte:** lor/set5/05BC020
+**Rumor:** Quem entra em casa velha nos bosques da Grand Line conta de uma criaturinha de óculos tortos que endireita folha dobrada e belisca a mão de quem derruba migalha no caderno.
+**Lore confirmada:** Ser pequeno e metódico que adota estante de madeira e carrega rolos de pergaminho maiores que a própria barriga sem deixar cair um.
+**Ecologia:** Mora em bibliotecas de campo, sótãos secos e guaritas de estudo nos bosques da Grand Line, espantando traça e umidade dos papéis.
+**Sinais de alerta:** Folha virando sozinha sem janela aberta e pigarro seco lá de cima da última prateleira.
+**Fraqueza:** Trocar dois livros de ordem deixa o bicho zonzo na hora; pano fechado sobre a pilha encerra a correria.
+**Espólio e risco:** Não tem proveito caçar quem limpa traça; o risco é levar livro grosso na testa se falar alto demais.
+**Fonte:** criação do jogo
 
 ## RUN-BST-lanterninha-reluzente — Lanterninha Reluzente
 `família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Viajantes perdidos nos bosques da Grand Line seguem a luz dourada flutuante torcendo para que ela esteja de bom humor e leve até a estrada, não para um brejo.
-**Lore confirmada:** Espírito feérico redondo do tamanho de um punho, envolto em luz quente constante e capaz de mudar de brilho conforme o humor.
-**Ecologia:** Flutua entre trilhas fechadas e clareiras úmidas dos bosques da Grand Line, acompanhando passos calmos à noite.
-**Sinais de alerta:** Um brilho quente balançando à altura dos olhos entre as folhas e um zumbido suave de vidro fino.
-**Fraqueza:** Potes de vidro escuro a prendem temporariamente e vento forte espalha sua luz por instantes.
-**Espólio e risco:** Luz temporária útil se cooperar com o viajante; provocá-la pode deixar o grupo cego por segundos bem na beira de um barranco.
-**Fonte:** lor/set5/05BC032
+**Rumor:** Viajante sem lampião nos bosques da Grand Line segue essa luz amarela rezando para ela estar de bom humor e mostrar a estrada em vez do atoleiro.
+**Lore confirmada:** Bolinha viva do tamanho de um punho envolta em clarão morno que aperta ou apaga conforme a paciência do bicho.
+**Ecologia:** Voa baixo em trilha fechada e clareira molhada dos bosques da Grand Line, acompanhando gente de passo calmo à noite.
+**Sinais de alerta:** Chama amarela balançando na altura do queixo entre as folhas e zunido fino de vidro batendo.
+**Fraqueza:** Vidro escuro com tampa prende por um tempo, e rajada forte empurra o brilho para longe.
+**Espólio e risco:** Ótima companhia de viagem quando tratada bem; irritá-la garante um clarão na vista bem na beira do barranco.
+**Fonte:** criação do jogo
 
 ## RUN-BST-pena-rapida — Pena Rápida
 `família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Escrivães de Bandópolis reclamam de um espírito em forma de pássaro-pena que pousa no tinteiro, rabisca caricaturas na margem e foge pela janela.
-**Lore confirmada:** Criaturinha feérica veloz parecida com um passarinho de cauda em formato de pena, apaixonada por tinta fresca e cartas abertas.
-**Ecologia:** Faz ninho em beirais de oficinas e bosques da Grand Line, roubando pedaços de barbante e gotas de tinta colorida.
-**Sinais de alerta:** Manchas de tinta aparecendo do nada sobre a mesa e um farfalhar rápido perto dos papéis.
-**Fraqueza:** Basta fechar o tinteiro e abrir a janela para ela perder o interesse e voar embora.
-**Espólio e risco:** Penas finas excelentes para escrita quando caem naturalmente; o maior prejuízo é estragar mapas e documentos importantes.
-**Fonte:** lor/set5/05BC066
+**Rumor:** Escrivão de Bandópolis não deixa tinteiro aberto perto da janela desde que o passarinho de rabo comprido borrou três recibos e desenhou uma careta no mapa do porto.
+**Lore confirmada:** Bichinho veloz parecido com passarinho de cauda em pena de escrever, maluco por tinta fresca e folha esticada.
+**Ecologia:** Arma ninho sob beiral de oficina e árvore oca na Grand Line, furtando barbante fino e pingo de tinta azul ou vermelha.
+**Sinais de alerta:** Pingo de tinta nova surgindo em cima da prancheta e batida rápida de asa perto dos livros.
+**Fraqueza:** Tampar o frasco e abrir o postigo já mata a curiosidade da ave em dois tempos.
+**Espólio e risco:** Penas boas para escrever quando caem sozinhas; o prejuízo real é estragar carta e caderno de bordo.
+**Fonte:** criação do jogo
 
 ## RUN-BST-cogumelhotinho — Cogumelhotinho
 `família: Fauna de Runeterra · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Escoteiros dos bosques avisam para nunca chutar cogumelos gordos com carinha pintada porque eles soltam esporos que dão espirro por meia hora.
-**Lore confirmada:** Criatura fúngica baixinha e roliça de chapéu manchado que anda devagar sobre raízes curtas defendendo sua clareira úmida.
-**Ecologia:** Vive em troncos podres e sombra úmida nos bosques da Grand Line, espalhando esporos irritantes quando pisoteada.
-**Sinais de alerta:** Pequenos cogumelos mudando de lugar entre a manhã e a tarde e um cheiro forte de terra molhada.
-**Fraqueza:** Calor seco de tocha a faz recuar rápido, e um pano molhado sobre o nariz neutraliza seus esporos.
-**Espólio e risco:** Esporos úteis em bombas de fumaça simples; inalar a nuvem de perto provoca tosse forte e olhos ardidos.
-**Fonte:** lor/set5/05BC100
+**Rumor:** Mateiro da Grand Line nunca dá pontapé em cogumelo gordo com pinta no chapéu, porque a nuvem de pó faz qualquer marmanjo espirrar até o almoço.
+**Lore confirmada:** Fungo vivo baixinho e redondo, chapéu manchado e raízes curtas que andam devagar rondando seu palmo de terra úmida.
+**Ecologia:** Fica encostado em tronco podre na sombra dos bosques da Grand Line e solta esporo grosso quando alguém pisa perto demais.
+**Sinais de alerta:** Chapéus gordos trocando de canto entre a manhã e a tarde e cheiro forte de folha molhada.
+**Fraqueza:** Quentura seca de tocha o espanta depressa, e lenço molhado no nariz corta a coceira do pó.
+**Espólio e risco:** Pó aproveitado em bomba caseira de fumaça; cheirar aquilo de perto arranca tosse seca e olho vermelho por uma hora.
+**Fonte:** criação do jogo
 
 ## RUN-BST-muda-de-pinstouro — Muda de Pinstouro
 `família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Lenhadores dos bosques da Grand Line deixam distância respeitosa de arbustos que resmungam porque um broto irritado dá cabeçadas que derrubam cestos.
-**Lore confirmada:** Espírito vegetal jovem de tronco curto, folhas espessas na cabeça e temperamento teimoso quando alguém tenta podar sua moita.
-**Ecologia:** Enraíza-se em clareiras férteis dos bosques da Grand Line durante o dia e muda de lugar à noite buscando solo mais úmido.
-**Sinais de alerta:** Terra solta recém-cavada ao redor de um arbusto fora de lugar e folhas chacoalhando sem brisa.
-**Fraqueza:** Machadinhas leves e fogo seco cortam sua investida, enquanto água limpa na raiz costuma acalmá-la.
-**Espólio e risco:** Seiva aromática usada em colas de madeira; um encontrão na altura do joelho deixa o viajante sentado na lama.
-**Fonte:** lor/set5/05BC112
+**Rumor:** Cortador de mato na Grand Line deixa folga larga de moita que resmunga, porque o broto invocado dá cabeçada certa na canela e derruba cesto no barranco.
+**Lore confirmada:** Planta viva nova de tronco curtinho, copa cheia de folha dura e temperamento ruim com tesoura e podão.
+**Ecologia:** Firma raiz em clareira boa dos bosques da Grand Line durante o sol alto e se arrasta à noite atrás de lama mais fresca.
+**Sinais de alerta:** Terra solta em volta de arbusto que não estava lá ontem e galho balançando sem vento nenhum.
+**Fraqueza:** Faca de mato e chama seca param a corrida; regar o pé com água limpa acalma o bicho na hora.
+**Espólio e risco:** Seiva cheirosa usada em cola de marcenaria; pancada na altura do joelho põe marujo sentado no barro.
+**Fonte:** criação do jogo
 
 ## RUN-BST-treno-de-poros — Trenó de Poros
 `família: Poros · mar: Grand Line · bioma: bosque · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Mercadores dos bosques juram ter visto um trenó de madeira voando sobre o capim seco puxado por seis poros ofegantes e um piloto sem freio.
-**Lore confirmada:** Equipe barulhenta de poros robustos atrelados a um trenó reforçado que desce ladeiras em alta velocidade carregando fardos e passageiros.
-**Ecologia:** Percorre trilhas largas e encostas dos bosques da Grand Line levando encomendas rápidas entre portais e aldeias.
-**Sinais de alerta:** Sininho frenético descendo a ladeira e meia dúzia de linguinhas balançando ao vento na curva da estrada.
-**Fraqueza:** Jogar um saco de biscoitos fora da trilha faz a equipe inteira virar de lado e derrubar o trenó na hora.
-**Espólio e risco:** Madeira boa e cordas se o trenó quebrar; ficar parado no meio da descida rende um atropelamento pesado e vários hematomas.
-**Fonte:** lor/set5/05BC140
+**Rumor:** Mercador da Grand Line jura ter topado com uma carreta de madeira correndo em cima do capim seco, puxada por seis peludos ofegantes e um condutor sem freio.
+**Lore confirmada:** Parelha barulhenta de bichos fortes de pelo grosso engatados em trenó de ferro e tábua, feitos para descer ladeira a toda velocidade com fardo pesado.
+**Ecologia:** Roda trilhas abertas e ladeiras de bosque na Grand Line levando encomenda depressa entre postos e vilas.
+**Sinais de alerta:** Sininho louco varando a descida e seis pares de patas batendo juntos antes da curva.
+**Fraqueza:** Jogar saco de biscoito fora da pista faz a parelha inteira virar de lado e emborcar a carga.
+**Espólio e risco:** Tábua firme e cordame bom se o veículo virar; ficar no meio do caminho rende atropelamento feio.
+**Fonte:** criação do jogo
 
 ## RUN-BST-silfo-furioso — Silfo Furioso
 `família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Caçadores que queimam mato nos bosques da Grand Line aprendem depressa que nem todo espírito feérico gosta de brincadeira quando o ar começa a estalar.
-**Lore confirmada:** Espírito feérico grande e irritadiço cercado por redemoinhos cortantes de folhas e faíscas, implacável com quem destrói sua clareira.
-**Ecologia:** Guarda bosques antigos e nascentes fundas da Grand Line, afastando invasores com rajadas violentas capazes de derrubar galhos grossos.
-**Sinais de alerta:** Folhas girando em redemoinho fechado sem nuvem de tempestade e o estalo seco de galhos quebrando no alto.
-**Fraqueza:** Abrigo sob pedra firme reduz o impacto das rajadas, e ferro frio ou ataques coordenados quebram seu foco.
-**Espólio e risco:** Essência concentrada de vento muito valorizada por artesãos; enfrentá-lo despreparado termina em cortes fundos e ossos quebrados.
-**Fonte:** lor/set5/05BC148
+**Rumor:** Quem acende queimada nos bosques da Grand Line descobre rapidinho que bicho de mata também perde a paciência quando o vento começa a assobiar parado.
+**Lore confirmada:** Ser grande de bosque cercado por redemoinhos afiados de folha seca e fagulha, sem paciência nenhuma com machado ou fogo fora de hora.
+**Ecologia:** Ronda clareiras antigas e nascentes da Grand Line, limpando intruso com rajadas que partem galho da grossura de uma perna.
+**Sinais de alerta:** Folhagem subindo em cone fechado sem chuva no céu e estalo seco de madeira estourando lá em cima.
+**Fraqueza:** Pedra maciça barra as rajadas soltas, e ataque certo com arma fria quebra a concentração do redemoinho.
+**Espólio e risco:** Essência de vento muito disputada por artesão de vela e leme; encarar sem abrigo rende corte fundo e osso trincado.
+**Fonte:** criação do jogo
 
 ## RUN-BST-poro-primitivo — Poro Primitivo
 `família: Poros · mar: Grand Line · bioma: bosque · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Exploradores dos bosques antigos dizem que alguns poros selvagens nunca viram um biscoito na vida e ainda preferem mastigar raízes duras e casca de árvore.
-**Lore confirmada:** Poro pequeno e desgrenhado de pelo escuro rústico e chifres um pouco mais tortos, arisco perto de gente mas manso se ninguém grita.
-**Ecologia:** Vive em tocas de raiz no fundo dos bosques da Grand Line, escondendo-se de aves grandes e comendo brotos silvestres.
-**Sinais de alerta:** Folhas mexendo rente ao tronco e dois olhos redondos espiando desconfiados por baixo de um tufo de pelo.
-**Fraqueza:** Qualquer fruta doce deixada no chão vence a desconfiança dele em menos de um minuto.
-**Espólio e risco:** Não vale a pena perseguir um bicho tímido; no máximo dá uma mordidinha curta se for agarrado à força.
-**Fonte:** lor/set5/05BC160
+**Rumor:** Mateiros dos bosques antigos da Grand Line dizem que certos peludinhos do mato nunca provaram biscoito e passam o dia roendo raiz dura e casca de pau.
+**Lore confirmada:** Bicho miúdo e descabelado de pelo castanho grosso e chifres curtos meio tortos; foge de grito alto, mas se chega perto quando tudo fica quieto.
+**Ecologia:** Mora em buraco de raiz no fundo das matas da Grand Line, longe de gavião grande, beliscando broto novo.
+**Sinais de alerta:** Folha mexendo rente ao tronco e dois olhinhos redondos espiando debaixo da touceira.
+**Fraqueza:** Meia fruta doce deixada no chão desmancha a cisma do bicho em menos de um minuto.
+**Espólio e risco:** Correr atrás dele só cansa as pernas; no pior caso solta uma mordidinha curta em quem aperta forte demais.
+**Fonte:** criação do jogo
 
 ## RUN-BST-sapo-pintado — Sapo Pintado
 `família: Fauna de Runeterra · mar: Grand Line · bioma: bosque · tier: B · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Viajantes dos bosques da Grand Line evitam tocar em sapos grandes de pele azul e amarela porque basta encostar um dedo para a mão ficar dormente.
-**Lore confirmada:** Anfíbio grande e pesado de manchas vivas avisando sobre seu veneno cutâneo, capaz de saltar longas distâncias para engolir presas médias.
-**Ecologia:** Habita lagoas sombreadas e riachos fundos nos bosques da Grand Line, coaxando alto ao entardecer para marcar território.
-**Sinais de alerta:** Um coaxar grave e metálico vindo da margem e insetos mortos boiando perto das folhas largas.
-**Fraqueza:** Armas de cabo longo evitam contato com a pele tóxica, e fogo ou sal grosso o obrigam a abandonar a poça.
-**Espólio e risco:** Veneno potente muito procurado por boticários e caçadores; contato direto sem luvas grossas paralisa o braço rapidamente.
-**Fonte:** lor/set5/05BC168
+**Rumor:** Viajante nos bosques da Grand Line mantém mão longe de sapão azul e amarelo, porque um encostão rápido já deixa o braço mole feito pano.
+**Lore confirmada:** Anfíbio gordo e pesado de manchas vivas avisando do veneno no couro, capaz de saltar longe para engolir ave pequena inteira.
+**Ecologia:** Fica nas lagoas sombreadas e poços fundos dos bosques da Grand Line, roncando alto no cair da tarde para espantar rival.
+**Sinais de alerta:** Coaxar grosso parecido com lata batida vindo da beirada e besouro morto boiando perto do capim.
+**Fraqueza:** Vara comprida mantém a pele tóxica à distância, e fogo ou sal grosso fazem o bicho largar o poço.
+**Espólio e risco:** Veneno fino muito procurado por boticário e caçador de mata; pegar sem luva grossa entorpece o braço na hora.
+**Fonte:** criação do jogo
 
 ## RUN-BST-telescopio-errante — Telescópio Errante
 `família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Astrônomos de campo nos bosques juram que uma luneta de latão ganhou perninhas de bronze e saiu andando pela clareira atrás de um céu sem nuvens.
-**Lore confirmada:** Construto feérico curioso em forma de telescópio sobre tripé articulado, que persegue luzes altas e projeta clarões focados quando se assusta.
-**Ecologia:** Vaga por morros abertos e clareiras altas nos bosques da Grand Line procurando pontos limpos para apontar sua lente para o céu.
-**Sinais de alerta:** Cliques metálicos leves nas pedras e um facho redondo de luz passando rápido sobre as árvores.
-**Fraqueza:** Jogar uma capa escura sobre a lente principal cega o construto e trava suas perninhas de latão na hora.
-**Espólio e risco:** Lentes de cristal polido e engrenagens finas de alto valor; um clarão focado de perto queima olhos e tecidos secos.
-**Fonte:** lor/set5/05BC175
+**Rumor:** Astrônomo de acampamento jura que uma luneta velha criou perna de bronze e saiu subindo o morro sozinha atrás de céu aberto.
+**Lore confirmada:** Engenho mágico de perna articulada com tubo óptico na ponta, fissurado em ponto brilhante e capaz de cuspir raio fino quando leva susto.
+**Ecologia:** Sobe colinas limpas e clareiras secas da Grand Line buscando lugar sem galho para apontar a lente para cima.
+**Sinais de alerta:** Tic-tac de metal pisando em pedra e facho redondo de luz varrendo as copas das árvores.
+**Fraqueza:** Lona escura jogada em cima da lente cega o engenho e trava o tripé no ato.
+**Espólio e risco:** Cristal polido e engrenagem miúda de ótimo preço; o feixe de perto queima vista e acende pano seco.
+**Fonte:** criação do jogo
 
 ## RUN-BST-dragao-de-papel — Dragão de Papel
 `família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Navegadores que cruzam os bosques da Grand Line juram já ter visto um dragão feito de pergaminho dobrado cortar um mastro inteiro sem rasgar uma única dobra.
-**Lore confirmada:** Espírito feérico colossal de Bandópolis dobrado em folhas encantadas vermelhas e douradas, leve como folha seca mas afiado como aço temperado.
-**Ecologia:** Plana sobre as copas altas dos bosques da Grand Line aproveitando ventos ascendentes e se prende a aliados ou artefatos antigos para multiplicar sua fúria.
-**Sinais de alerta:** Farfalhar seco de papel cortando o vento calmo e centelhas douradas caindo sobre a folhagem úmida.
-**Fraqueza:** Chuva pesada encharca suas dobras externas e jatos contínuos de água ou óleo retardam suas investidas rápidas.
-**Espólio e risco:** Pergaminhos feéricos raríssimos procurados por cartógrafos e artesãos; suas rajadas cortantes e sopros incandescentes destroem bandos inteiros.
-**Fonte:** lor/set5/05BC177
+**Rumor:** Navegador que corta os bosques da Grand Line conta de um bicho feito de folha dobrada que partiu um mastro inteiro sem amassar uma ponta sequer.
+**Lore confirmada:** Ser imenso de Bandópolis dobrado em folhas firmes vermelhas e amarelas, leve feito pena seca, mas com arestas mais afiadas que faca de carpinteiro.
+**Ecologia:** Voa acima das árvores mais altas da Grand Line pegando ar quente e se agarra a companheiro ou objeto antigo para ficar mais bravo.
+**Sinais de alerta:** Estalo seco de folha rasgando o vento parado e fagulha dourada chovendo na mata úmida.
+**Fraqueza:** Chuva grossa pesa as dobras de fora, e jato seguido de água ou óleo atrasa o mergulho dele.
+**Espólio e risco:** Folhas raríssimas disputadas por cartógrafo e encadernador; o corte das asas e o sopro quente varrem grupo inteiro.
+**Fonte:** criação do jogo
 
 ## RUN-BST-vovo-feerico — Vovô Feérico
 `família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Lenhadores perdidos nos bosques da Grand Line contam que um velhinho do tamanho de uma lanterna oferece atalhos ótimos — desde que você pague com uma boa história.
-**Lore confirmada:** Espírito feérico ancião de Bandópolis, barbudo, curvado sobre um cajado nodoso e vestido em folhas secas que mudam de cor conforme o humor.
-**Ecologia:** Mora em ocos de árvores centenárias nos bosques da Grand Line, trocando sementes, charadas e pequenos encantos com viajantes educados.
-**Sinais de alerta:** Uma risadinha rouca vinda dos galhos baixos e a luz morna de uma lanterna minúscula balançando fora da trilha.
-**Fraqueza:** É frágil em combate direto e recua de imediato diante de ferro frio, fumaça de breu ou barulho de sino.
-**Espólio e risco:** Sementes luminosas e pó de casca aromática; raramente fere alguém, mas faz quem o insulta andar em círculos até o amanhecer.
-**Fonte:** lor/set5/05BC183
+**Rumor:** Lenhador perdido nos bosques da Grand Line topa com um velhinho do tamanho de um candeeiro que mostra atalho bom, desde que você pague contando um causo direito.
+**Lore confirmada:** Ancião miúdo de Bandópolis, barba comprida, apoiado em pau torto e coberto de folhas secas que trocam de tom conforme ele se irrita.
+**Ecologia:** Vive em tronco oco antigo na Grand Line trocando semente, charada e amuleto simples com viajante educado.
+**Sinais de alerta:** Risadinha rouca em galho baixo e luz fraca de lampiãozinho balançando fora da picada.
+**Fraqueza:** Péssimo em briga franca: recua no ato diante de ferro frio, fumaça de piche ou sino batido.
+**Espólio e risco:** Semente clara e casca perfumada; nunca briga sério, mas faz quem xinga andar em roda até o sol raiar.
+**Fonte:** criação do jogo
 
 ## RUN-BST-circulo-dos-cogumelos — Círculo dos Cogumelos
 `família: Espíritos Feéricos · mar: Grand Line · bioma: bosque · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Batedores de Bandópolis avisam que pisar dentro de um anel de cogumelos roxos nos bosques da Grand Line rende riso descontrolado, tontura e botas cheias de esporos.
-**Lore confirmada:** Colônia feérica viva de cogumelos inchados e brilhantes que se deslocam em anel, soltando nuvens ácidas e alucinógenas ao menor toque.
-**Ecologia:** Brota em clareiras úmidas e solo podre dos bosques da Grand Line, atraindo insetos e viajantes distraídos com seu cheiro adocicado.
-**Sinais de alerta:** Perfume doce demais perto de troncos podres e um anel perfeito de chapéus luminosos pulsando no musgo.
-**Fraqueza:** Vento forte dispersa seus esporos, e fogo seco jogado de longe murcha o anel inteiro sem precisar chegar perto.
-**Espólio e risco:** Esporos potentes valorizados por boticários e alquimistas; inalar a nuvem sem pano úmido no rosto causa delírios e sufocamento.
-**Fonte:** lor/set5/05BC221
+**Rumor:** Batedor de Bandópolis avisa que pisar dentro da roda roxa de cogumelo nos bosques da Grand Line rende risada solta sem motivo, tontura e sapato sujo de pó.
+**Lore confirmada:** Roda viva de cogumelos cheios e claros que anda devagar pela mata e solta baforada ácida que embaralha o juízo ao menor chute.
+**Ecologia:** Nasce em clareira molhada e terra podre dos bosques da Grand Line, chamando inseto e gente distraída com cheiro doce demais.
+**Sinais de alerta:** Perfume enjoado perto de madeira velha e anel redondinho de chapéus brilhando no musgo.
+**Fraqueza:** Vento aberto espalha o pó, e tocha atirada de longe seca a roda inteira sem arriscar chegar perto.
+**Espólio e risco:** Esporos fortes comprados por boticário e alquimista; respirar a nuvem sem pano úmido na boca traz tontura feia e falta de ar.
+**Fonte:** criação do jogo
 
 ## RUN-BST-cervo-de-petricita — Cervo de Petricita
 `família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Magos errantes que atravessam as planícies do West Blue dizem que certas estátuas brancas de cervo no meio do pasto não estão ali de enfeite.
-**Lore confirmada:** Construto de petricita esculpido em Demacia na forma de um cervo esguio, imóvel como mármore até absorver magia próxima e ganhar vida de golpe.
-**Ecologia:** Permanece parado junto a marcos antigos e clareiras das planícies do West Blue, despertando sempre que feitiços ou relíquias ativas passam por perto.
-**Sinais de alerta:** Ar subitamente pesado para quem canaliza poder e o ranger seco de pedra se dobrando no meio da relva.
-**Fraqueza:** Golpes físicos pesados de martelo nas pernas finas racham a escultura, e evitar o uso de magia impede que ela se recarregue.
-**Espólio e risco:** Lascas de petricita fina usadas por armeiros contra feitiçaria; uma investida de galhada de pedra perfura escudos comuns.
-**Fonte:** lor/set5/05DE013
+**Rumor:** Andarilho que usa feitiço no West Blue garante que metade das estátuas brancas de cervo no meio do capim não ficou ali só para enfeitar a porteira.
+**Lore confirmada:** Escultura de calcário branco talhada em Demacia com feitio de cervo fino; fica quieta igual pedra até puxar energia mágica por perto e levantar num pulo.
+**Ecologia:** Dorme junto a marcos velhos e campos abertos do West Blue, acordando só quando encanto ou peça carregada passa do lado.
+**Sinais de alerta:** Ar pesando no peito de quem puxa poder e rangido seco de pedra dobrando a perna no meio do mato.
+**Fraqueza:** Marretada nas canelas finas racha a estátua, e guardar os encantos no bolso deixa o bicho sem gás.
+**Espólio e risco:** Lascas dessa pedra branca usadas por ferreiro contra bruxaria; cabeçada de galho de mármore vara escudo comum.
+**Fonte:** criação do jogo
 
 ## RUN-BST-dragao-da-montanha — Dragão da Montanha
 `família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: S · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Pedreiros das fronteiras de Demacia juram que uma serra inteira já se levantou no horizonte do West Blue, sacudiu a poeira das asas e engoliu um rebanho.
-**Lore confirmada:** Dragão maciço coberto por placas de rocha cinzenta e espinhos de granito, capaz de atravessar muralhas inteiras com o peso do peito.
-**Ecologia:** Escava covis profundos nas encostas rochosas que cercam as planícies do West Blue, descendo aos vales para devorar gado e minerais ricos em ferro.
-**Sinais de alerta:** Pedregulhos rolando ladeira abaixo sem chuva e tremores curtos que fazem a água dos cantis ondular.
-**Fraqueza:** É pesado para manobrar no ar; armas perfurantes nas juntas moles sob a mandíbula e emboscadas em terreno alagado minam seu fôlego.
-**Espólio e risco:** Escamas minerais quase impenetráveis e ossos densos cobiçados por mestres ferreiros; um golpe de cauda esmaga fortificações inteiras.
-**Fonte:** lor/set5/05DE015
+**Rumor:** Pedreiro das divisas de Demacia conta que um barranco inteiro levantou no horizonte do West Blue, bateu asa cheia de poeira e engoliu seis bois.
+**Lore confirmada:** Dragão largo forrado de lajes cinzentas e pontas de granito nas costas, pesado o suficiente para derrubar muro de pedra com uma peitada.
+**Ecologia:** Cava grutas fundas nos morros ao redor das planícies do West Blue e baixa aos pastos atrás de gado e pedra com ferro.
+**Sinais de alerta:** Seixo rolando da encosta sem pingar chuva e tremidinha curta balançando água no cantil.
+**Fraqueza:** Custa a manobrar voando; estocada firme na junta mole sob o queixo e emboscada em lamaçal matam o fôlego dele.
+**Espólio e risco:** Placas de pedra quase impenetráveis e osso grosso bem pago por ferreiros; varrida de cauda derruba guarita inteira.
+**Fonte:** criação do jogo
 
 ## RUN-BST-cao-de-petricita — Cão de Petricita
 `família: Fauna de Runeterra · mar: West Blue · bioma: planicie · tier: E · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Contrabandistas de amuletos nas estradas do West Blue preferem dar a volta por três léguas a passar perto de um cãozinho de pedra sentado na cerca.
-**Lore confirmada:** Pequeno sabujo esculpido em petricita branca por artesãos demacianos, leve e persistente ao farejar qualquer resíduo de magia acesa.
-**Ecologia:** Ronda portões rurais, pedreiras e estradas das planícies do West Blue, ficando inerte em dias calmos e correndo atrás de qualquer encanto solto.
-**Sinais de alerta:** Passos rápidos de pedra batendo na terra batida e um farejar oco que abafa faíscas e lanternas encantadas.
-**Fraqueza:** Sem magia por perto perde força depressa, e uma paulada firme de madeira dura ou rede grossa o imobiliza fácil.
-**Espólio e risco:** Fragmentos pequenos de petricita úteis em broches de proteção; oferece pouco perigo além de mordidas teimosas nas canelas.
-**Fonte:** lor/set5/05DE018
+**Rumor:** Contrabandista de amuleto no West Blue prefere rodar três léguas a mais do que passar perto daquele cachorrinho branco de pedra sentado em cima da cerca.
+**Lore confirmada:** Cãozinho esculpido em pedra alva por canteiros de Demacia, leve na corrida e teimoso quando fareja qualquer resquício de magia acesa.
+**Ecologia:** Vigia porteira, pedreira e estrada de terra do West Blue; vira enfeite parado em dia quieto e dispara atrás de qualquer encanto solto.
+**Sinais de alerta:** Patada curta de pedra na terra seca e farejo oco que apaga brasa de feitiço e lampião encantado.
+**Fraqueza:** Longe de encanto perde o passo rápido, e paulada de madeira rija ou rede grossa segura o bicho fácil.
+**Espólio e risco:** Pedaços pequenos de pedra alva bons para broche de proteção; fora mordida chata na canela, quase não assusta.
+**Fonte:** criação do jogo
 
 ## RUN-BST-sainen-das-mil-caudas — Sai'nen das Mil Caudas
 `família: Fauna de Runeterra · mar: Grand Line · bioma: floresta · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Monges das florestas ionianas na Grand Line falam que quem vê uma raposa branca cercada por um leque de caudas translúcidas está pisando em chão antigo demais para saqueadores.
-**Lore confirmada:** Espírito-raposa antigo de Ionia, esguio e luminoso, cercado por dezenas de caudas pálidas que varrem o ar como seda viva e desviam golpes.
-**Ecologia:** Percorre santuários escondidos e bosques intactos das florestas da Grand Line, protegendo clareiras sagradas contra lenhadores e invasores armados.
-**Sinais de alerta:** Pétalas flutuando contra o vento entre os cedros e o brilho prateado de várias caudas cruzando a névoa baixa.
-**Fraqueza:** Recua quando cercada longe de suas árvores antigas, e ataques físicos coordenados sem depender de ilusão rompem sua guarda.
-**Espólio e risco:** Fios espirituais raríssimos e bênçãos de clareira para quem a respeita; provocá-la atrai chicotadas etéreas que quebram ossos.
-**Fonte:** lor/set5/05IO007
+**Rumor:** Monges das matas de Ionia contam que topar com uma raposa clara rodeada por leque de caudas transparentes na Grand Line é sinal de pisar devagar e não tocar no machado.
+**Lore confirmada:** Ser-raposa antigo vindo de Ionia, fino e brilhante, cercando o corpo com dezenas de caudas pálidas que varrem o ar feito pano de seda e rebatem golpe.
+**Ecologia:** Passa por altares escondidos e matas inteiras da Grand Line, segurando madeireiro e saqueador fora das clareiras fechadas.
+**Sinais de alerta:** Pétalas andando contra a brisa entre os cedros e clarão prateado de várias caudas cortando a neblina baixa.
+**Fraqueza:** Perde fôlego se afastada das árvores velhas, e cerco físico direto sem truque visual quebra a defesa dela.
+**Espólio e risco:** Fios raros para quem trata com cuidado; mexer em seu canto traz chicotada limpa capaz de quebrar braço.
+**Fonte:** criação do jogo
 
 ## RUN-BST-chamabranca-ferido — Chamabranca Ferido
 `família: Dragões e Serpes · mar: Ilhas do Céu · bioma: montanha · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Alpinistas de Monte Targon evitam cavernas com manchas de fuligem clara nas Ilhas do Céu porque um dragão machucado luta duas vezes mais feroz que um inteiro.
-**Lore confirmada:** Dragão jovem de escamas alvas marcadas por cicatrizes recentes, asa rasgada e sopro de fogo branco curto, porém ofuscante.
-**Ecologia:** Esconde-se em fendas altas das montanhas das Ilhas do Céu para se recuperar de disputas territoriais, atacando qualquer intruso que bloqueie sua saída.
-**Sinais de alerta:** Escamas brancas quebradas pelo cascalho, rugidos roucos ecoando no desfiladeiro e lampejos claros saindo das fendas.
-**Fraqueza:** A asa ferida limita seu voo prolongado; manter distância fora da linha do sopro e pressionar o flanco lesionado encurta o combate.
-**Espólio e risco:** Escamas claras resistentes ao calor e garras finas para lâminas; encurralá-lo em túnel estreito garante queimaduras graves.
-**Fonte:** lor/set5/05MT006
+**Rumor:** Escalador de Monte Targon foge de fenda manchada de fuligem clara nas Ilhas do Céu, porque dragão machucado bate duas vezes mais forte que bicho inteiro.
+**Lore confirmada:** Dragão novo de couraça alva marcada por talho fresco, asa rasgada e baforada curta de fogo branco que cega de perto.
+**Ecologia:** Entoca nas rachaduras altas das Ilhas do Céu para sarar briga velha e parte para cima de qualquer um que feche a saída.
+**Sinais de alerta:** Lascas brancas caídas no cascalho, ronco rouco estourando no paredão e flash claro saindo da fenda.
+**Fraqueza:** Asa ferida corta o voo longo; segurar distância fora do jato e apertar o lado machucado resolve mais rápido.
+**Espólio e risco:** Escamas alvas que aguentam calor e garras boas para faca; trancar o bicho em corredor estreito garante queimadura feia.
+**Fonte:** criação do jogo
 
 ## RUN-BST-megapresa — Megapresa
 `família: Colossos do Mar · mar: East Blue · bioma: oceano · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Baleeiros de Águas de Sentina contam que basta bater o casco num banco de gelo errado no East Blue para duas presas do tamanho de mastros furarem o porão.
-**Lore confirmada:** Fera marinha maciça parecida com uma morsa gigantesca de couro enrugado, bigodes duros e duas presas curvas pesadas capazes de rasgar tábuas.
-**Ecologia:** Nada em águas frias e estreitos rochosos do oceano do East Blue, descansando em bancos de pedra e mergulhando atrás de grandes cardumes.
-**Sinais de alerta:** Bufadas grossas que levantam colunas de espuma e marcas profundas de presa raspadas nas pedras da maré baixa.
-**Fraqueza:** Lento para virar quando está na superfície; arpões com boias e golpes nas nadadeiras traseiras tiram seu impulso.
-**Espólio e risco:** Marfim pesado das presas e banha espessa para calafetar cascos; uma investida direta vira botes e parte remos ao meio.
-**Fonte:** lor/set6/06BW038
+**Rumor:** Baleeiro de Águas de Sentina avisa que raspar a quilha num banco frio do East Blue é convite para duas presas grossas igual mastro entrarem pelo porão.
+**Lore confirmada:** Colosso do mar com jeito de morsa gigante, couro enrugado duro, bigode grosso e dois dentes curvos capazes de abrir casco de tábua.
+**Ecologia:** Mora em correntes frias e estreitos de pedra do East Blue, largando o corpo em laje rasa e mergulhando atrás de cardume gordo.
+**Sinais de alerta:** Sopro grosso erguendo coluna de espuma e risco fundo de dente raspado na pedra da maré baixa.
+**Fraqueza:** Duro para girar em cima d'água; arpão amarrado em boia e pancada nas nadadeiras de trás matam a arrancada.
+**Espólio e risco:** Marfim pesado e banha boa para calafetar fundo de navio; investida cheia vira bote e parte remo no meio.
+**Fonte:** criação do jogo
 
 ## RUN-BST-patriarca-protetor — Patriarca Protetor
 `família: Dragões e Serpes · mar: West Blue · bioma: planicie · tier: A · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Patrulheiros de Demacia dizem que roubar um ovo de serpe nas escarpas do West Blue é assinar sentença de morte quando o macho velho volta da caça.
-**Lore confirmada:** Dragão veterano largo de ombros, couro cheio de marcas de lança e crista óssea pesada, devotado a defender ninhadas inteiras de filhotes.
-**Ecologia:** Patrulha alcantilados acima das planícies do West Blue trazendo presas grandes para o ninho e interceptando qualquer caçador a milhas de distância.
-**Sinais de alerta:** O grito grave de dois tempos ecoando nos penhascos e sombras largas mergulhando entre você e as fendas altas.
-**Fraqueza:** A necessidade de proteger o ninho o torna previsível; iscas distantes dividem sua atenção e lanças pesadas perfuram sob a asa.
-**Espólio e risco:** Placas dorsais duríssimas e tendões elásticos de alto preço; enfrentá-lo perto da ninhada costuma acabar em fogo e garras mortais.
-**Fonte:** lor/set6/06DE036
+**Rumor:** Vigia de Demacia jura que tirar ovo de dragão nas escarpas do West Blue é marcar o próprio velório para quando o macho velho voltar da rodada.
+**Lore confirmada:** Dragão rodado de ombro largo, couro cheio de costura de lança e crista óssea grossa, obcecado por cuidar da ninhada inteira.
+**Ecologia:** Roda paredões altos em cima das campinas do West Blue levando caça grande para o ninho e barrando intruso de léguas.
+**Sinais de alerta:** Berro grave em dois tempos correndo pelos penhascos e sombra larga descendo entre você e a saída da pedra.
+**Fraqueza:** Preocupado com os ovos, cai fácil em finta: isca longe puxa o olhar dele e lança firme entra embaixo da asa.
+**Espólio e risco:** Placas de costas rijas e tendão bom de arco caro; brigar colado no ninho quase sempre acaba em fogo e garra.
+**Fonte:** criação do jogo
 
 ## RUN-BST-precursor-dos-servos — Precursor dos Servos
 `família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Batedores das geleiras de Freljord mudam de acampamento na hora quando veem um animal pálido coberto de gelo negro rondando o perímetro no North Blue.
-**Lore confirmada:** Fera quadrúpede magra e arrepiada de espinhos de gelo escuro, atraída por fendas antigas onde servos congelados começam a despertar.
-**Ecologia:** Vaga por geleiras fundas e passos nevados do North Blue, farejando bolsões de frio extremo e guiando criaturas congeladas para fora das rachaduras.
-**Sinais de alerta:** Estalos secos sob a crosta de neve e pegadas cobertas por uma película escura que não derrete ao sol.
-**Fraqueza:** Calor vivo de piche aceso estilhaça seus espinhos de gelo e golpes rápidos de clava rompem seu corpo esguio.
-**Espólio e risco:** Lascas de gelo escuro úteis para conservar remédios; por si só causa cortes frios, mas o pior risco é o que acorda atrás dele.
-**Fonte:** lor/set6/06FR030
+**Rumor:** Batedor das geleiras de Freljord levanta acampamento no ato quando o bicho magro cheio de pontas de gelo preto ronda a barraca no North Blue.
+**Lore confirmada:** Quadrúpede seco e arrepiado de espinho de gelo escuro, faro bom para rachadura antiga onde coisas congeladas estão acordando.
+**Ecologia:** Anda por geleiras fundas e passos gelados do North Blue caçando bolsa de frio bravo e puxando bicho preso no gelo para fora.
+**Sinais de alerta:** Estalo seco embaixo da casca branca e pegada coberta por filme escuro que não derrete ao sol.
+**Fraqueza:** Piche pegando fogo estoura as pontas de gelo e porrada rápida de clava quebra a carcaça fina.
+**Espólio e risco:** Caco de gelo escuro bom para manter erva fresca; sozinho faz corte frio, mas o perigo real vem subindo atrás dele.
+**Fonte:** criação do jogo
 
 ## RUN-BST-javali-de-caca — Javali de Caça
 `família: Fauna de Runeterra · mar: North Blue · bioma: nevada · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Saqueadores da Garra do Inverno dizem que um javali treinado no North Blue derruba um cavalo de guerra antes mesmo de o cavaleiro sacar o machado.
-**Lore confirmada:** Suíno freljordano musculoso de cerdas grossas cor de cinza, ombros largos e presas recurvadas afiadas para abrir caminho na neve dura.
-**Ecologia:** Corre em pequenos bandos pelas matas nevadas do North Blue, revirando raízes congeladas e investindo contra lobos ou invasores sem hesitar.
-**Sinais de alerta:** Neve revirada em sulcos profundos junto às raízes e grunhidos curtos seguidos de cascos disparando entre os pinheiros.
-**Fraqueza:** Lanças firmadas no chão seguram sua corrida reta, e terreno íngreme com gelo liso tira a firmeza de seus cascos.
-**Espólio e risco:** Carne gorda que alimenta um barco inteiro, couro duro e presas ótimas para cabos de faca; uma chifrada baixa rasga coxas fundo.
-**Fonte:** lor/set6/06FR033
+**Rumor:** Saqueador da Garra do Inverno se gaba de que um javali desses bem criado no North Blue bota cavalo de guerra no chão antes do cavaleiro achar o machado.
+**Lore confirmada:** Porco do mato parrudo de cerdas cinzentas grossas, peito largo e dentes tortos feitos para abrir trilha em neve dura.
+**Ecologia:** Desce em grupo pequeno pelas matas frias do North Blue arrancando raiz dura e indo direto em lobo ou intruso sem pensar.
+**Sinais de alerta:** Neve arada em rego fundo perto das raízes e ronco curto seguido de casco batendo entre os pinheiros.
+**Fraqueza:** Lança fincada no chão segura a disparada reta, e ladeira de gelo liso tira o apoio do casco.
+**Espólio e risco:** Carne gorda para tripulação inteira, couro grosso e presa boa para cabo de faca; chifrada baixa rasga coxa fundo.
+**Fonte:** criação do jogo
 
 ## RUN-BST-matilha-de-caes-estelares — Matilha de Cães Estelares
 `família: Fauna de Runeterra · mar: Ilhas do Céu · bioma: montanha · tier: C · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
-**Rumor:** Peregrinos que sobem as trilhas noturnas de Monte Targon juram que cães feitos de brilho frio correm lado a lado com quem não perde o passo nas Ilhas do Céu.
-**Lore confirmada:** Bando ágil de caninos celestiais de pelagem escura salpicada de pontos prateados, silenciosos nos saltos e coordenados na caça em altitude.
-**Ecologia:** Percorre cristas expostas e vales altos das montanhas das Ilhas do Céu sob céu limpo, caçando cabras de pedra e cercando intrusos que violam altares.
-**Sinais de alerta:** Rastros que brilham por poucos segundos na pedra fria e uivos curtos ecoando de três lados ao mesmo tempo.
-**Fraqueza:** Nevoeiro denso e fumaça escura quebram a coordenação visual da matilha, e manter as costas protegidas impede o cerco.
-**Espólio e risco:** Pó luminoso retido em seus pelos e ossos leves procurados por astrônomos; se fecharem o círculo, suas mordidas derrubam rápido.
-**Fonte:** lor/set6/06MT041
+**Rumor:** Quem sobe as ladeiras de noite em Monte Targon garante que cães feitos de luz fria acompanham do lado quem mantém o passo firme nas Ilhas do Céu.
+**Lore confirmada:** Alcateia leve de cães de altitude, pelo escuro cheio de pontinho prateado, pulo quieto e caça bem ensaiada nos picos.
+**Ecologia:** Bate crista aberta e vale alto nas Ilhas do Céu sob céu sem nuvem, pegando cabra de pedra e cercando quem mexe nos altares.
+**Sinais de alerta:** Pegada clara acesa por poucos segundos na pedra gelada e uivo curto vindo de três direções juntas.
+**Fraqueza:** Nevoeiro grosso ou bomba de fumaça bagunça a conta da matilha; encostar as costas na parede fecha o cerco.
+**Espólio e risco:** Pó claro colado no pelo e osso leve disputado por quem estuda o céu; se fecharem roda aberta, derrubam em poucos segundos.
+**Fonte:** criação do jogo
 
 ## RUN-BST-lancador-de-feiticos — Lançador de Feitiços
 `família: Aranhas das Sombras · mar: Grand Line · bioma: rochosa · tier: D · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_BESTIARIO`
