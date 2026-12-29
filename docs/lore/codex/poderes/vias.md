@@ -1152,70 +1152,70 @@
 
 ## ATO-VIA-magnetismo-e-metal — Magnetismo e Moldagem de Ferro
 `sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: rara · coleção: DESPERTOS_VIAS`
-**Resumo:** Desvia lâminas, ergue pontes metálicas e gera campos magnéticos protetores.
-**Limite:** Totalmente inútil contra madeira, pedra, osso ou cordas vegetais puras.
+**Resumo:** Entorta ferro em voo, ergue passarela de chapa solta e fecha redoma de sucata em volta do convés.
+**Limite:** Vira enfeite diante de pau, corda de cânhamo, pedra bruta ou osso sem nenhum cravo.
 **Quem usa:** Salomão Peixoto e Estela Peixoto.
-**Fonte:** x-men.fandom.com/wiki/Magnetism_Manipulation
+**Fonte:** criação do jogo
 
 ## ATO-VIA-regeneracao-e-garras — Regeneração e Sentidos Ferais
 `sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: incomum · coleção: DESPERTOS_VIAS`
-**Resumo:** Fecha cortes depressa, resiste a venenos leves e aguça olfato e audição em campo.
-**Limite:** Dor física real permanece; afogamento prolongado e fogo contínuo vencem a cura.
+**Resumo:** Emenda corte antes do sangue pingar no piso, aguenta peçonha fraca e escuta passo no cascalho bem antes da esquina.
+**Limite:** O corpo sente cada ferroada igual; água funda demais ou labareda seguida vencem o conserto.
 **Quem usa:** Bento Arruda e Gerson Valadares.
-**Fonte:** x-men.fandom.com/wiki/Healing_Factor
+**Fonte:** criação do jogo
 
 ## ATO-VIA-energia-cinetica-e-otica — Energia Cinética e Óptica
 `sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: incomum · coleção: DESPERTOS_VIAS`
-**Resumo:** Converte foco interno em rajadas diretas, faíscas luminosas ou carga de impacto.
-**Limite:** Exige contenção disciplinada e equipamento protetor como visores de quartzo.
-**Quem usa:** Ciclope, Murilo Bastos, Caetano Duarte, Jubileu e Mirela Salles.
-**Fonte:** x-men.fandom.com/wiki/Optic_Blasts
+**Resumo:** Troca o aperto interno por feixe direto da vista, estalo luminoso na palma ou pacote carregado que explode ao bater.
+**Limite:** Pede freio disciplinado no dia a dia e acessório de retenção como óculos de quartzo escuro.
+**Quem usa:** Arnaldo Bastos, Murilo Bastos, Caetano Duarte, Jubileu e Mirela Salles.
+**Fonte:** criação do jogo
 
 ## ATO-VIA-fases-e-teleporte — Fases, Forma e Teleporte
 `sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: incomum · coleção: DESPERTOS_VIAS`
-**Resumo:** Atravessa paredes, salta em nuvem de enxofre ou altera feições físicas rapidamente.
-**Limite:** Precisa prender fôlego em fase; salto cego arrisca choque contra obstáculo sólido.
-**Quem usa:** Catarina Prado, Noturno, Mística e Magia.
-**Fonte:** x-men.fandom.com/wiki/Teleportation
+**Resumo:** Passa por muro de cal, salta num bafo de enxofre ou muda de rosto e ombro no tempo de virar a esquina.
+**Limite:** Exige fôlego preso enquanto atravessa parede; pulo no escuro pode parar dentro de um tonel.
+**Quem usa:** Catarina Prado, Benito Salgado, Celeste Queiroz e saltadores de fresta.
+**Fonte:** criação do jogo
 
 ## DET-VIA-deducao-e-forense — Dedução e Perícia de Docas
 `sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: comum · coleção: DETETIVES_VIAS`
-**Resumo:** Lê vestígios de lama, tinta, pólvora e mentira para prever movimentos antes da briga.
-**Limite:** Exige tempo de observação e pistas reais; falha diante de puro improviso caótico.
-**Quem usa:** Ricardo Montenegro, Renata Borges, Mauro Mendes e Questão.
-**Fonte:** dc.fandom.com/wiki/Ricardo Montenegro_(Ricardo Montenegro_Wayne)
+**Resumo:** Pega cheiro de pólvora no punho, barro diferente na sola e tremor na voz para adivinhar o passo antes do soco.
+**Limite:** Cobra minuto de calma e indício no chão; briga sem pé nem cabeça atrapalha a conta.
+**Quem usa:** Ricardo Montenegro, Renata Borges, Mauro Mendes e Plínio Gazeta.
+**Fonte:** criação do jogo
 
 ## DET-VIA-acrobacia-e-sombras — Acrobacia e Sombras Urbanas
 `sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: comum · coleção: DETETIVES_VIAS`
-**Resumo:** Escala gárgulas, usa ganchos e desaparece entre becos estreitos sem fazer barulho.
-**Limite:** Depende de pontos firmes de apoio e fôlego humano real.
-**Quem usa:** Felipe Torres, Cauê Montenegro, Caçadora e Vagner Novais.
-**Fonte:** dc.fandom.com/wiki/Nightwing
+**Resumo:** Sobe beiral de telha, joga gancho de ferro na calha e some entre vielas apertadas sem acordar cachorro.
+**Limite:** Fica preso a ponto firme de corda e ao fôlego comum de um corpo humano.
+**Quem usa:** Felipe Torres, Cauê Montenegro, Mônica Virol e Vagner Novais.
+**Fonte:** criação do jogo
 
 ## DET-VIA-arqueria-de-precisao — Arqueria Tática e Cabos
 `sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: incomum · coleção: DETETIVES_VIAS`
-**Resumo:** Dispara flechas variadas de fumaça, corda, rede ou atordoamento em longa distância.
-**Limite:** Aljava limitada e precisão prejudicada por ventania lateral forte.
-**Quem usa:** Sandro Vianna, Caçadora e vigias de Star City.
-**Fonte:** dc.fandom.com/wiki/Green_Arrow
+**Resumo:** Manda flecha de breu, gancho de corda, rede aberta ou ponta chata de atordoar sem precisar entrar na briga.
+**Limite:** Aljava seca rápido em cerco longo e vento de lado entorta até o tiro bem apoiado.
+**Quem usa:** Sandro Vianna, Mônica Virol e vigias de porto arborizado.
+**Fonte:** criação do jogo
 
 ## DET-VIA-ocultismo-de-beco — Ocultismo de Beco e Talismãs
 `sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: rara · coleção: DETETIVES_VIAS`
-**Resumo:** Usa giz, sal, velas de cera e contratos antigos para conter maldições e banir assombrações.
-**Limite:** Sempre cobra conta pesada em sorte, favor, memória ou perigo para aliados próximos.
+**Resumo:** Mistura giz gasto, sal grosso, vela pingando e recibo antigo para prender assombração e calar mau-olhado de doca.
+**Limite:** Nunca sai de graça: morde sorte, favor futuro, lembrança ou deixa quem está do lado na mira.
 **Quem usa:** Mílton Saraiva, Ofélia Ribalta e Ambrósio Sinete.
-**Fonte:** dc.fandom.com/wiki/John_Constantine
+**Fonte:** criação do jogo
 
 ## DET-VIA-quimica-do-medo — Química Tática e Toxinas
 `sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: incomum · coleção: DETETIVES_VIAS`
-**Resumo:** Formula gases de fumaça, antídotos rápidos, compostos frios e toxinas do medo.
-**Limite:** Exige laboratório bem ventilado, frascos contados e máscara protetora.
-**Quem usa:** Espantalho, Dália Carqueja, Nicanor Vidral e Ricardo Montenegro.
-**Fonte:** dc.fandom.com/wiki/Utility_Belt
+**Resumo:** Prepara nuvem de fumaça seca, contraveneno de bolso, mistura gelada e vapor que bagunça o juízo de quem respira.
+**Limite:** Precisa de banca ventilada, vidro limpo, medida exata e pano no nariz para não cair junto.
+**Quem usa:** Tadeu Valeriana, Dália Carqueja, Nicanor Vidral e Ricardo Montenegro.
+**Fonte:** criação do jogo
 
 ## DET-VIA-estrategia-de-cartel — Estratégia de Cartel e Contingência
 `sistema: arsenal_vigilante · cultura: Portos de Detetives (DC / Vertigo) · raridade: incomum · coleção: DETETIVES_VIAS`
-**Resumo:** Prepara emboscadas urbanas, redes de informantes e planos sob medida para rivais específicos.
-**Limite:** Sem informação prévia perde vantagem contra inimigo novo desconhecido.
+**Resumo:** Armações em viela, rede paga de olheiros e plano desenhado no tamanho de cada rival antes de soltar o primeiro bando.
+**Limite:** Sem dossiê prévio nem boato de cais, sofre quando aparece forasteiro fora do caderno.
 **Quem usa:** Ramiro Manilha, Hamza Mansur, Plínio Padilha e Lúcio Verbete.
-**Fonte:** dc.fandom.com/wiki/Ramiro Manilha
+**Fonte:** criação do jogo
