@@ -396,86 +396,86 @@
 
 ## VIA-ALQ-DESMONTE — Alquimia do Desmonte
 `coleção: POWER_PATHS`
-**Resumo:** Para no meio do caminho: entende, desfaz e não refaz. As oficinas proíbem, e os exércitos pagam.
-**Limite:** O que desmancha não volta, nem quando era engano.
-**Técnica 1 › Nota:** Prego, solda e osso esquecem para que servem.
+**Resumo:** Para no meio da conta de propósito: lê a peça, solta a trava e não junta de volta. Guilda de carpinteiro detesta; armada de cerco contrata sem piscar.
+**Limite:** Aquilo que racha não emenda depois, nem se a mão escorregar num barco inocente.
+**Técnica 1 › Nota:** Rebite, cavilha e junta esquecem o serviço que tinham antes.
 <!-- dados: {"_col":"POWER_PATHS","_ord":54,"id":"VIA-ALQ-DESMONTE","systemId":"alquimia","name":"Alquimia do Desmonte","rarity":"rara","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"ALQ-50","name":"Mão que Solta","stage":2,"cost":12,"kind":"ataque","power":16,"note":"§Técnica 1 › Nota"},{"id":"ALQ-51","name":"Desfazer Ferro","stage":3,"cost":18,"kind":"ataque","power":21,"note":"A armadura cai em pó antes do dono."},{"id":"ALQ-52","name":"Palma Partida","stage":4,"cost":24,"kind":"ataque","power":25,"note":"Toca e deixa cair."}],"known":["CAN-SCAR","CAN-GREED"]} -->
 
 ## VIA-ALQ-SANGUE-CATALISADOR — Sangue Catalisador
 `coleção: POWER_PATHS`
-**Resumo:** Um antepassado pagou o preço errado e o corpo dos descendentes guardou o troco. A alquimia sai sem giz e sem conta.
-**Técnica 1 › Nota:** O círculo já estava desenhado por dentro.
-**Técnica 2 › Nota:** Toda pedra à vista responde ao mesmo tempo.
+**Resumo:** Um bisavô fechou mau negócio numa oficina velha e o corpo dos netos ainda carrega o recibo. A reação dispara sem giz no chão nem caderno aberto.
+**Técnica 1 › Nota:** O traçado já corre desenhado sob a pele, pronto para a batida de palma.
+**Técnica 2 › Nota:** Qualquer cascalho ou laje no alcance desperta de uma vez só.
 <!-- dados: {"_col":"POWER_PATHS","_ord":55,"id":"VIA-ALQ-SANGUE-CATALISADOR","systemId":"alquimia","name":"Sangue Catalisador","rarity":"lendaria","summary":"§Resumo","limit":"Cada uso gasta algo que não é só dele.","uses":[],"techniques":[{"id":"ALQ-60","name":"Sem Giz","stage":3,"cost":16,"kind":"ataque","power":22,"note":"§Técnica 1 › Nota"},{"id":"ALQ-61","name":"Praça Inteira","stage":5,"cost":34,"kind":"ataque","power":32,"note":"§Técnica 2 › Nota"}],"known":["CAN-VAN-HOHENHEIM"]} -->
 
 ## VIA-MUT-FERAL — Dom Feral
 `coleção: POWER_PATHS`
-**Resumo:** Faro, garra e ferida que fecha antes da bronca. O corpo decide primeiro e pergunta depois.
-**Limite:** Sente tudo mais forte, inclusive a dor; a raiva escolhe por ele.
+**Resumo:** Faro fino de porto, unha que vira navalha e rasgo que fecha antes de o imediato acabar o sermão. O instinto parte na frente e deixa a razão para trás.
+**Limite:** Tudo entra alto demais, do cheiro de sal até a dor; cabeça quente empurra o corpo para o pior lado.
 <!-- dados: {"_col":"POWER_PATHS","_ord":56,"id":"VIA-MUT-FERAL","systemId":"fator_mutante","name":"Dom Feral","rarity":"comum","summary":"§Resumo","limit":"§Limite","uses":["MUT-01","MUT-02","MUT-03"],"techniques":[{"id":"MUT-20","name":"Bote","stage":2,"cost":12,"kind":"ataque","power":16,"note":"Salta de onde ninguém olhava."},{"id":"MUT-21","name":"Caçada","stage":3,"cost":18,"kind":"ataque","power":20,"note":"Não perde o rastro e não perde a vez."},{"id":"MUT-22","name":"Fúria Velha","stage":4,"cost":22,"kind":"ataque","power":24,"note":"Para de contar os golpes que levou."},{"id":"MUT-23","name":"Bicho Solto","stage":5,"cost":32,"kind":"ataque","power":30,"note":"Só para quando não sobra nada de pé.","selfDamage":8}],"known":["CAN-LOGAN-WOLVERINE","CAN-DENTES-DE-SABRE","CAN-VAMPIRA-ROGUE","NPC-013"]} -->
 
 ## VIA-MUT-ENERGIA — Dom de Energia
 `coleção: POWER_PATHS`
-**Resumo:** Luz, calor ou carga que sai pelos olhos, pelas mãos ou pelo susto. Os primeiros anos custam cortinas.
-**Limite:** Sem visor, luva ou foco, acerta quem não devia.
+**Resumo:** Clarão, quentura ou estalo elétrico que escapa dos dedos, da vista ou de um susto bobo. Os primeiros embarques costumam custar algumas velas furadas.
+**Limite:** Sem óculos de quartzo, luva isolada ou pino de mira, quem está do lado leva o troco junto.
 <!-- dados: {"_col":"POWER_PATHS","_ord":57,"id":"VIA-MUT-ENERGIA","systemId":"fator_mutante","name":"Dom de Energia","rarity":"comum","summary":"§Resumo","limit":"§Limite","uses":["MUT-04","MUT-09"],"techniques":[{"id":"MUT-30","name":"Faísca de Susto","stage":1,"cost":10,"kind":"ataque","power":12,"note":"Sai sem querer e acerta sem querer."},{"id":"MUT-31","name":"Clarão","stage":2,"cost":10,"kind":"controle","power":4,"note":"Uma luz curta e malcriada.","status":"cego"},{"id":"MUT-32","name":"Feixe Aberto","stage":3,"cost":18,"kind":"ataque","power":20,"note":"Tira o foco e deixa sair."},{"id":"MUT-33","name":"Sol nas Mãos","stage":5,"cost":32,"kind":"ataque","power":30,"note":"O dia clareia de novo, só ali.","selfDamage":8}],"known":["CAN-JUBILEU","CAN-CICLOPE-SCOTT-SUMMERS","CAN-GAMBIT"]} -->
 
 ## VIA-MUT-ELEMENTOS — Dom do Tempo
 `coleção: POWER_PATHS`
-**Resumo:** O céu escuta. Um chama geada, outro chama vento, e os pescadores aprendem a perguntar o humor antes de zarpar.
-**Limite:** O clima mexe com o coração dele, e o coração mexe com o clima.
+**Resumo:** O vento atende ao assobio e a garoa troca de lado num piscar. Prático experiente pergunta o humor dessa gente antes de soltar a amarra do cais.
+**Limite:** Peito agitado chama borrasca, e borrasca fechada devolve o aperto direto no peito.
 <!-- dados: {"_col":"POWER_PATHS","_ord":58,"id":"VIA-MUT-ELEMENTOS","systemId":"fator_mutante","name":"Dom do Tempo","rarity":"incomum","element":"vento","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"MUT-40","name":"Sopro Gelado","stage":1,"cost":10,"kind":"ataque","power":12,"note":"O ar da rua morde.","element":"vento"},{"id":"MUT-41","name":"Vento de Través","stage":2,"cost":14,"kind":"ataque","power":16,"note":"Derruba homem e enche vela.","element":"vento"},{"id":"MUT-42","name":"Raio Chamado","stage":3,"cost":18,"kind":"ataque","power":21,"note":"Levanta a mão, e o céu atende.","element":"raio"},{"id":"MUT-43","name":"Olho Branco","stage":4,"cost":24,"kind":"ataque","power":24,"note":"A tempestade passa a enxergar.","element":"vento"},{"id":"MUT-44","name":"Fim de Estação","stage":5,"cost":32,"kind":"ataque","power":30,"note":"Um inverno inteiro numa tarde.","element":"vento"}],"known":["CAN-HOMEM-DE-GELO-BOBBY-DRAKE","CAN-TEMPESTADE-ORORO"]} -->
 
 ## VIA-MUT-METAL — Dom do Metal
 `coleção: POWER_PATHS`
-**Resumo:** Os pregos do cais apontam para ele. Moeda, âncora, canhão: tudo escuta.
-**Técnica 3 › Nota:** Os rebites do casco vizinho mudam de emprego.
-**Técnica 5 › Nota:** Todo o metal do porto levanta de uma vez.
+**Resumo:** Os cravos do trapiche inclinam quando ele passa pela prancha. Faca de cozinha, moeda, âncora e boca de canhão ficam esperando recado.
+**Técnica 3 › Nota:** Os pregos do casco alheio desistem da madeira no meio da virada.
+**Técnica 5 › Nota:** Ferragem inteira da doca levanta junto feito gaivota assustada.
 <!-- dados: {"_col":"POWER_PATHS","_ord":59,"id":"VIA-MUT-METAL","systemId":"fator_mutante","name":"Dom do Metal","rarity":"rara","summary":"§Resumo","limit":"Madeira, pedra e corda são surdas.","uses":["MUT-05","MUT-07"],"techniques":[{"id":"MUT-50","name":"Moeda Arremessada","stage":1,"cost":10,"kind":"ataque","power":12,"note":"O troco vira bala."},{"id":"MUT-51","name":"Prego Obediente","stage":2,"cost":14,"kind":"ataque","power":16,"note":"Sai da tábua e vai aonde mandam."},{"id":"MUT-52","name":"Chuva de Rebites","stage":3,"cost":18,"kind":"ataque","power":20,"note":"§Técnica 3 › Nota"},{"id":"MUT-53","name":"Braço de Âncora","stage":4,"cost":24,"kind":"ataque","power":24,"note":"A âncora do navio vizinho muda de dono."},{"id":"MUT-54","name":"Maré de Ferro","stage":5,"cost":32,"kind":"ataque","power":30,"note":"§Técnica 5 › Nota"}],"known":["CAN-COLOSSUS","CAN-MAGNETO"]} -->
 
 ## VIA-MUT-MENTE — Dom da Mente
 `coleção: POWER_PATHS`
-**Resumo:** Ouve o que ninguém disse. Dorme mal em cidade grande e nunca perde no baralho, nem quando quer.
-**Limite:** Vontade forte fecha a porta; multidão dá febre.
-**Técnica 3 › Nota:** Um barulho que só o alvo escuta, e escuta demais.
+**Resumo:** Pescando conversa que ninguém abriu a boca para falar. Prega pouco o olho em porto lotado e tem de fingir erro no carteado para arrumar mesa.
+**Limite:** Cabeça teimosa tranca a tramela por dentro; feira cheia vira enxaqueca em meia hora.
+**Técnica 3 › Nota:** Um zumbido seco que só o alvo ouve, e que cresce até rachar a calma.
 <!-- dados: {"_col":"POWER_PATHS","_ord":60,"id":"VIA-MUT-MENTE","systemId":"fator_mutante","name":"Dom da Mente","rarity":"rara","summary":"§Resumo","limit":"§Limite","uses":["MUT-06"],"techniques":[{"id":"MUT-60","name":"Empurrão sem Mão","stage":1,"cost":10,"kind":"ataque","power":12,"note":"A cadeira anda, e o dono dela também."},{"id":"MUT-61","name":"Pensamento Alto","stage":2,"cost":8,"kind":"percepcao","power":0,"note":"Escuta o plano antes do sinal."},{"id":"MUT-62","name":"Zumbido","stage":2,"cost":14,"kind":"ataque","power":16,"note":"§Técnica 3 › Nota"},{"id":"MUT-63","name":"Pancada na Memória","stage":3,"cost":18,"kind":"ataque","power":21,"note":"Dói onde a pessoa guarda as coisas."},{"id":"MUT-64","name":"Porta Trancada","stage":4,"cost":22,"kind":"ataque","power":23,"note":"Fecha o outro do lado de fora de si."},{"id":"MUT-65","name":"Voz em Todos","stage":5,"cost":32,"kind":"ataque","power":29,"note":"O cais inteiro pensa a mesma palavra."}],"known":["CAN-CHARLES-XAVIER","CAN-MISTICA"]} -->
 
 ## VIA-MUT-PASSAGEM — Dom da Passagem
 `coleção: POWER_PATHS`
-**Resumo:** Parede é sugestão. Atravessa, some numa fumaça e aparece do outro lado com a mesma cara.
-**Limite:** Passar com carga dói; aparecer no lugar errado dói mais.
-**Técnica 2 › Nota:** Passa pela guarda como se fosse cortina.
-**Técnica 5 › Nota:** Deixa o inimigo preso onde só ele passa.
+**Resumo:** Antepara de carvalho vira cortina de pano fino. Entra de um lado do corredor, some num sopro e brota no convés de baixo sem soltar um rango.
+**Limite:** Arrastar fardo junto dói nas costelas; errar o ponto e parar dentro de um tonel dói mais ainda.
+**Técnica 2 › Nota:** Cruza o bloqueio de escudos como quem atravessa neblina rala.
+**Técnica 5 › Nota:** Abandona o adversário entalado onde só quem domina o passo consegue sair.
 <!-- dados: {"_col":"POWER_PATHS","_ord":61,"id":"VIA-MUT-PASSAGEM","systemId":"fator_mutante","name":"Dom da Passagem","rarity":"incomum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"MUT-70","name":"Meio Passo","stage":1,"cost":6,"kind":"mobilidade","power":0,"note":"O golpe acerta o lugar onde ele estava."},{"id":"MUT-71","name":"Mão por Dentro","stage":1,"cost":10,"kind":"ataque","power":12,"note":"§Técnica 2 › Nota"},{"id":"MUT-72","name":"Sumir e Bater","stage":2,"cost":14,"kind":"ataque","power":16,"note":"Fumaça aqui, bota ali."},{"id":"MUT-73","name":"Cem Lugares","stage":3,"cost":20,"kind":"ataque","power":21,"note":"Bate de todos os lados sem correr."},{"id":"MUT-74","name":"Metade na Parede","stage":4,"cost":24,"kind":"ataque","power":23,"note":"§Técnica 5 › Nota"},{"id":"MUT-75","name":"Sem Lugar Nenhum","stage":5,"cost":32,"kind":"ataque","power":29,"note":"Por um instante, só ele é sólido."}],"known":["CAN-KITTY-PRYDE","CAN-NOTURNO-KURT-WAGNER"]} -->
 
 ## VIA-MUT-OMEGA — Classe Ômega
 `coleção: POWER_PATHS`
-**Resumo:** O dom não tem borda. Dois ou três por geração, e os mapas mudam em volta deles.
-**Limite:** Quem mais sofre com o tamanho do dom é quem o carrega.
+**Resumo:** Força sem margem na régua nem cabo de freio. Nasce um par a cada geração inteira, e toda carta náutica perto deles acaba redesenhada.
+**Limite:** Quanto maior o alcance, mais caro sai carregar o próprio peso de manhã até a noite.
 <!-- dados: {"_col":"POWER_PATHS","_ord":62,"id":"VIA-MUT-OMEGA","systemId":"fator_mutante","name":"Classe Ômega","rarity":"lendaria","summary":"§Resumo","limit":"§Limite","uses":["MUT-08"],"techniques":[{"id":"MUT-80","name":"Dom Sem Freio","stage":3,"cost":20,"kind":"ataque","power":23,"note":"O mesmo dom, sem a parte que segurava."},{"id":"MUT-81","name":"Horizonte Curvo","stage":4,"cost":26,"kind":"ataque","power":26,"note":"A linha do mar entorta por um momento.","selfDamage":6}],"known":["CAN-JEAN-GREY"]} -->
 
 ## VIA-VIG-DETETIVE — Detetive de Cais
 `coleção: POWER_PATHS`
-**Resumo:** Lama no sapato, tinta no dedo, mentira na testa. Quando a briga começa, ele já sabe como termina.
-**Limite:** Sem pista e sem tempo, é só uma pessoa de casaco.
-**Técnica 3 › Nota:** Usa contra o alvo o que o alvo escondeu.
+**Resumo:** Barro de outro cais na bota, borra de tinta no punho e conversa torta na taverna. Antes de a primeira garrafa voar, já riscou o fim da briga na cabeça.
+**Limite:** Sem tempo para cheirar pista nem folha para anotar, é apenas mais um freguês de capa molhada.
+**Técnica 3 › Nota:** Usa como alavanca exatamente o segredo que o rival tentou varrer para baixo do catre.
 <!-- dados: {"_col":"POWER_PATHS","_ord":63,"id":"VIA-VIG-DETETIVE","systemId":"arsenal_vigilante","name":"Detetive de Cais","rarity":"comum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"VIG-20","name":"Ponto Cego","stage":2,"cost":10,"kind":"ataque","power":15,"note":"Entra pelo lado que o outro esqueceu."},{"id":"VIG-21","name":"Plano Pronto","stage":3,"cost":16,"kind":"ataque","power":19,"note":"Tudo já estava no lugar desde ontem."},{"id":"VIG-22","name":"Caso Encerrado","stage":4,"cost":22,"kind":"ataque","power":23,"note":"§Técnica 3 › Nota"}],"known":["CAN-BRUCE-WAYNE-BATMAN","CAN-JOHN-CONSTANTINE"]} -->
 
 ## VIA-VIG-ACROBATA — Ladrão de Telhado
 `coleção: POWER_PATHS`
-**Resumo:** Corda, telha e sorriso. Passa por cima da rua onde os outros brigam por baixo.
+**Resumo:** Corda fina, telha solta e riso torto no beiral. Atravessa o quarteirão pelas alturas enquanto o resto do porto se embola na lama lá embaixo.
 <!-- dados: {"_col":"POWER_PATHS","_ord":64,"id":"VIA-VIG-ACROBATA","systemId":"arsenal_vigilante","name":"Ladrão de Telhado","rarity":"comum","summary":"§Resumo","limit":"Peso, chuva e telha solta.","uses":[],"techniques":[{"id":"VIG-30","name":"Chicote na Mão","stage":1,"cost":8,"kind":"controle","power":5,"note":"A arma do outro vai parar no poço.","status":"desarmado"},{"id":"VIG-31","name":"Salto de Beiral","stage":2,"cost":10,"kind":"ataque","power":15,"note":"Cai com os dois pés."},{"id":"VIG-32","name":"Queda Combinada","stage":3,"cost":16,"kind":"ataque","power":19,"note":"Usa a parede, o poste e o inimigo."},{"id":"VIG-33","name":"Última Telha","stage":4,"cost":22,"kind":"ataque","power":23,"note":"O telhado também entra na briga."}],"known":["CAN-SELINA-KYLE-MULHER-GATO","CAN-DICK-GRAYSON","ANT-06"]} -->
 
 ## VIA-VIG-ATIRADOR — Mira de Longe
 `coleção: POWER_PATHS`
-**Resumo:** Flecha, dardo ou pistola. Conta o vento, solta o ar e só então decide.
-**Limite:** De perto, vira pessoa comum com um pau na mão.
+**Resumo:** Virote, seta ou chumbo de cano longo. Mede a rajada na bandeira do mastro, prende o peito e só puxa quando o balanço sossega.
+**Limite:** Encostaram no braço? Vira cidadão comum segurando um pedaço de madeira caro demais.
 <!-- dados: {"_col":"POWER_PATHS","_ord":65,"id":"VIA-VIG-ATIRADOR","systemId":"arsenal_vigilante","name":"Mira de Longe","rarity":"comum","summary":"§Resumo","limit":"§Limite","uses":[],"techniques":[{"id":"VIG-40","name":"Tiro de Aviso","stage":1,"cost":8,"kind":"ataque","power":12,"note":"O chapéu cai primeiro."},{"id":"VIG-41","name":"Flecha de Rede","stage":2,"cost":10,"kind":"controle","power":6,"note":"Abre no ar e fecha no alvo.","status":"preso"},{"id":"VIG-42","name":"Dois no Mesmo Vento","stage":3,"cost":16,"kind":"ataque","power":19,"note":"O segundo empurra o primeiro."},{"id":"VIG-43","name":"Tiro de Farol","stage":4,"cost":22,"kind":"ataque","power":23,"note":"De tão longe que ninguém ouve."}],"known":["CAN-ARQUEIRO-VERDE-OLIVER-QUEEN","CAN-EXTERMINADOR-SLADE-WILSON"]} -->
 
 ## VIA-VIG-QUIMICO — Química de Beco
 `coleção: POWER_PATHS`
-**Resumo:** Frascos sem rótulo e um riso que não combina. O cheiro chega antes, e isso é de propósito.
-**Técnica 2 › Nota:** Os olhos lacrimejam, e as pernas esquecem.
+**Resumo:** Vidro sem etiqueta no cinto e gargalhada que ninguém pediu. O fedor atravessa a rua antes do dono, quase sempre por malícia calculada.
+**Técnica 2 › Nota:** Vista embaça na hora e os joelhos perdem o rumo da taberna.
 <!-- dados: {"_col":"POWER_PATHS","_ord":66,"id":"VIA-VIG-QUIMICO","systemId":"arsenal_vigilante","name":"Química de Beco","rarity":"incomum","summary":"§Resumo","limit":"O vento muda; o frasco quebra no bolso.","uses":[],"techniques":[{"id":"VIG-50","name":"Frasco Verde","stage":1,"cost":8,"kind":"ataque","power":12,"note":"Ninguém quer saber o que tinha dentro."},{"id":"VIG-51","name":"Riso no Gás","stage":2,"cost":12,"kind":"controle","power":7,"note":"§Técnica 2 › Nota","status":"confuso"},{"id":"VIG-52","name":"Reação em Cadeia","stage":3,"cost":16,"kind":"ataque","power":20,"note":"Um frasco chama o outro."},{"id":"VIG-53","name":"Fórmula Errada","stage":4,"cost":22,"kind":"ataque","power":23,"note":"Errada para quem está na frente.","selfDamage":4}],"known":["CAN-HARLEY-QUINN","CAN-CORINGA"]} -->
 
 ## RUN-VIA-vontade-de-sentina — Vontade de Sentina
@@ -718,87 +718,87 @@
 
 ## COR-VIA-luta-dos-pes-negros — Estilo dos Pés Negros
 `sistema: haki · cultura: Corsários (One Piece) · raridade: comum · coleção: CORSARIOS_VIAS`
-**Resumo:** Combate exclusivo com pernas e chutes giratórios, protegendo as mãos para ofício ou cozinha, potencializado por Haki de Armamento.
-**Limite:** Exige equilíbrio firme em pisos molhados e sofre contra oponentes que travam joelhos ou atacam do alto sem base.
-**Quem usa:** CAN-SANJI e aprendizes de restaurantes flutuantes.
-**Fonte:** onepiece.fandom.com/wiki/Black_Leg_Style
+**Resumo:** Luta toda nas pernas, entre giros curtos e bicudas pesadas, deixando as mãos intactas para faca, fogão ou leme, reforçada com Armamento.
+**Limite:** Pede sola firme em tábuas ensaboadas pela maré; sofre contra quem mira o joelho ou cai do alto sem dar apoio.
+**Quem usa:** Gael Resende e aprendizes teimosos de barcos-cozinha.
+**Fonte:** criação do jogo
 
 ## COR-VIA-esgrima-tres-laminas — Esgrima de Lâminas Múltiplas
 `sistema: haki · cultura: Corsários (One Piece) · raridade: incomum · coleção: CORSARIOS_VIAS`
-**Resumo:** Técnica física que combina postura baixa, cortes rápidos em cruz e domínio de espadas graduadas vestidas com vontade.
-**Limite:** Cobra fôlego extremo e pescoço forte; perder uma lâmina quebra metade da cadência de guarda.
-**Quem usa:** CAN-RORONOA-ZORO e duelistas das ilhas de Wano.
-**Fonte:** onepiece.fandom.com/wiki/Santoryu
+**Resumo:** Escola seca de base baixa e cortes cruzados em ritmo fechado, casando mais de um aço graduado com a vontade de quem empunha.
+**Limite:** Suga fôlego de peito e força no pescoço; se uma lâmina voa longe, metade da defesa abre buraco.
+**Quem usa:** Tobias Caldas e espadachins de ilhas-estaleiro isoladas.
+**Fonte:** criação do jogo
 
 ## COR-VIA-carate-homem-peixe — Caratê de Homem-Peixe
 `sistema: haki · cultura: Corsários (One Piece) · raridade: incomum · coleção: CORSARIOS_VIAS`
-**Resumo:** Artes marciais que empurram a umidade do ar e da água em ondas de choque capazes de atravessar até couraças leves.
-**Limite:** Rende muito menos em desertos secos sem fonte de umidade ou sob calor extremo.
-**Quem usa:** CAN-JINBE e guardas do Reino Ryugu.
-**Fonte:** onepiece.fandom.com/wiki/Fish-Man_Karate
+**Resumo:** Pancada seca que empurra água do mar e vapor do ar em ondas capazes de atravessar placa leve e estourar barril por dentro.
+**Limite:** Perde fôlego depressa em banco de areia seco, porão quente de caldeira ou vento sem gota de sal.
+**Quem usa:** Damião Sarmento e escoltas de palácios submersos.
+**Fonte:** criação do jogo
 
 ## COR-VIA-navegacao-de-nuvens — Navegação de Correntes e Nuvens
 `sistema: haki · cultura: Corsários (One Piece) · raridade: comum · coleção: CORSARIOS_VIAS`
-**Resumo:** Leitura fina do barômetro, das nuvens de tempestade e do Log Pose para guiar o casco e enganar perseguições.
-**Limite:** Não substitui músculo direto em duelo fechado; depende de instrumentos conservados.
-**Quem usa:** CAN-NAMI e pilotos de Water Seven.
-**Fonte:** onepiece.fandom.com/wiki/Weather_Science
+**Resumo:** Olho treinado em ponteiro de barômetro, desenho de nuvem baixa e no Log Pose para cortar rota curta e despistar guarda-costas.
+**Limite:** Não ganha tapa em beco apertado; se a caixa de vidro quebrar no tombo, fica igual a qualquer tripulante.
+**Quem usa:** Lúcia Ribeiro e práticos de estaleiros de canal.
+**Fonte:** criação do jogo
 
 ## COR-VIA-artes-dos-dials — Engenharia das Conchas Dials
 `sistema: haki · cultura: Corsários (One Piece) · raridade: rara · coleção: CORSARIOS_VIAS`
-**Resumo:** Uso tático de conchas celestes que guardam vento, calor, impacto ou som para rebater golpes e acelerar botes.
-**Limite:** Conchas comuns racham após usos seguidos e exigem recarga paciente nas correntes das alturas.
-**Quem usa:** Artesãos celestes, Wyper e atiradores engenhosos.
-**Fonte:** onepiece.fandom.com/wiki/Dials
+**Resumo:** Manuseio esperto de búzios raros que guardam rajada, brasa, baque ou grito para devolver pancada e dar arranco em chalupa.
+**Limite:** Concha ordinária trinca depois de poucos apertos seguidos e só recarrega nas correntes frias das alturas.
+**Quem usa:** Torneiros das nuvens, atiradores inventivos e sucateiros de porto alto.
+**Fonte:** criação do jogo
 
 ## COR-VIA-rokushiki-da-marinha — Seis Artes do Corpo Naval
 `sistema: haki · cultura: Corsários (One Piece) · raridade: rara · coleção: CORSARIOS_VIAS`
-**Resumo:** Treino extremo dos quartéis que transforma corpo em arma: passos rápidos, ar cortante, endurecimento e salto no ar.
-**Limite:** Desgaste severo nas juntas; sem Haki real, cede a defesas intangíveis ou pressão de vontade superior.
-**Quem usa:** Oficiais treinados da Marinha e agentes do governo.
-**Fonte:** onepiece.fandom.com/wiki/Rokushiki
+**Resumo:** Rotina bruta de alojamento que transforma canela e ombro em ferramenta: arrancada seca, ar cortado no chute, pele rija e apoio no vazio.
+**Limite:** Machuca tendão antes da meia-idade; sem Haki firme, bate no vazio contra corpo intangível ou pressão mais alta.
+**Quem usa:** Tenentes de convés da Marinha e inspetores de quartel.
+**Fonte:** criação do jogo
 
 ## SEL-VIA-fuinjutsu-de-pergaminho — Fuinjutsu de Pergaminho e Maré
 `sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: incomum · coleção: SELOS_VIAS`
-**Resumo:** Escrita de selos em papel impermeável para guardar carga, bloquear chakra e conter maldições mediante preparo e contato.
-**Limite:** Exige pincel, tinta seca e tempo; **não** afeta Nen, Ki, Reiatsu nem Haki.
-**Quem usa:** Mestres do Redemoinho, Haruo Nishimura e escribas da Folha.
-**Fonte:** naruto.fandom.com/wiki/F%C5%ABinjutsu
+**Resumo:** Risco de pincel em folha encerada para guardar carga, travar fluxo de chakra e segurar praga desde que haja preparo e toque direto.
+**Limite:** Pede tinta seca, mesa quieta e calma; **não** toca Nen, Ki, Reiatsu nem Haki.
+**Quem usa:** Haruo Nishimura, cartógrafos de atalaia e arquivistas da costa.
+**Fonte:** criação do jogo
 
 ## SEL-VIA-genjutsu-de-espelho — Genjutsu de Névoa e Espelho
 `sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: incomum · coleção: SELOS_VIAS`
-**Resumo:** Ilusões sensoriais sutis que desviam visão, ouvido e noção de distância sem deixar rastro físico.
-**Limite:** Dor real, toque de aliado atento ou interrupção no fluxo desfazem a ilusão.
-**Quem usa:** Tetsuo Kagawa, Kurenai e batedores de vigilância.
-**Fonte:** naruto.fandom.com/wiki/Genjutsu
+**Resumo:** Enganação fina nos sentidos que torce distância, passo e eco do cais sem deixar um único lasco de madeira quebrado.
+**Limite:** Beliscão duro, palmada de aliado atento ou corte seco no próprio fluxo mandam o teatro abaixo.
+**Quem usa:** Tetsuo Kagawa e vigias de ronda noturna.
+**Fonte:** criação do jogo
 
 ## SEL-VIA-kuchiyose-de-mar — Kuchiyose de Pacto e Sangue
 `sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: rara · coleção: SELOS_VIAS`
-**Resumo:** Contratos escritos com animais inteligentes que cruzam o oceano em socorro ao usuário quando chamados.
-**Limite:** Depende de pergaminho assinado e consome reserva pesada de chakra conforme o porte da fera.
+**Resumo:** Pactos firmados em pergaminho salgado com bichos espertos que atravessam arrebentação e nuvem para socorrer quem assinou.
+**Limite:** Sem folha rubricada o chamado morre no vento, e animal grande esvazia a reserva inteira numa tacada só.
 **Quem usa:** Goro Ishida, Mieko Sakamoto e Kyosuke Sawada.
-**Fonte:** naruto.fandom.com/wiki/Summoning_Technique
+**Fonte:** criação do jogo
 
 ## SEL-VIA-taijutsu-punho-suave — Punho Suave e Leitura de Fluxo
 `sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: incomum · coleção: SELOS_VIAS`
-**Resumo:** Golpes rápidos com a palma aberta voltados a travar pontos internos de chakra e desarmar oponentes sem sangue.
-**Limite:** Alcance curto; ineficaz contra inimigos sem sistema de chakra interno para bloquear.
-**Quem usa:** Ryohei Morita, Yumi Morita e linhagem Hyuga.
-**Fonte:** naruto.fandom.com/wiki/Gentle_Fist
+**Resumo:** Toques curtos de palma aberta feitos para fechar válvulas internas de chakra e desmontar o oponente sem pingar sangue no tablado.
+**Limite:** Só rende no corpo a corpo; em quem não carrega rede interna de chakra, vira apenas empurrão leve.
+**Quem usa:** Ryohei Morita, Yumi Morita e guardas de clã insular.
+**Fonte:** criação do jogo
 
 ## SEL-VIA-senjutsu-do-monte — Senjutsu de Equilíbrio Natural
 `sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: lendaria · coleção: SELOS_VIAS`
-**Resumo:** Absorção paciente da energia do ambiente para ampliar força, reflexo e alcance de técnicas elementais.
-**Limite:** Desequilíbrio ao reunir energia demais transforma o corpo ou causa colapso físico.
-**Quem usa:** Goro Ishida, Noboru Morikawa e Naruto.
-**Fonte:** naruto.fandom.com/wiki/Senjutsu
+**Resumo:** Respiração parada para puxar o pulso vivo da rocha, da mata e da maré, engordando alcance, pancada e reflexo das técnicas.
+**Limite:** Puxar além da conta vira o próprio corpo do avesso e deixa o praticante arriado na pedra.
+**Quem usa:** Goro Ishida, Noboru Morikawa e eremitas de morro.
+**Fonte:** criação do jogo
 
 ## SEL-VIA-ninken-e-ferramentas — Tática de Ferramentas e Cães de Pista
 `sistema: chakra · cultura: Clãs de Selos (Naruto) · raridade: comum · coleção: SELOS_VIAS`
-**Resumo:** Coordenação entre faro adestrado, fios metálicos, kunais leves e papéis explosivos preparados com antecedência.
-**Limite:** Sofre quando chuva alaga o rastro ou quando o estoque de ferramentas acaba no meio da viagem.
-**Quem usa:** Seiji Okada, batedores e escoltas costeiras.
-**Fonte:** naruto.fandom.com/wiki/Ninken
+**Resumo:** Dobradinha entre faro bem treinado, arame fino, lâmina curta de bolso e tira incendiária armada antes do primeiro assobio.
+**Limite:** Aguaceiro forte lava o cheiro da doca e bolsa vazia no meio da fuga transforma o tático em corredor comum.
+**Quem usa:** Seiji Okada, patrulheiros de praia e escoltas de comboio.
+**Fonte:** criação do jogo
 
 ## CON-VIA-cortinas-e-dominios — Cortinas, Véus e Domínios
 `sistema: energia_amaldicoada · cultura: Conventos de Barreiras (Jujutsu) · raridade: rara · coleção: CONVENTOS_VIAS`
