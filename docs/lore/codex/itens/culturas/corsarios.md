@@ -783,7 +783,7 @@
 **Tipo:** arma
 **Sistema:** haki
 **Origem:** Enseada do Trovão Solitária (West Blue)
-**Quem usa:** Quebra-costas de doca e escoltas da Frota do Alvará de Ferro.
+**Quem usa:** Quebra-costas de doca e escoltas dos Corsários Licenciados do Governo.
 **Feito por:** Ferreiros da rua do porto
 **Efeito:** Esmaga escudo fino de madeira e arrebenta trava enferrujada de alçapão sem precisar de cunha.
 **Custo e limite:** Cobra fôlego pesado a cada balanço e deixa o braço aberto se o golpe passar vazio.
@@ -848,7 +848,7 @@
 **Tipo:** ferramenta
 **Sistema:** haki
 **Origem:** Fondeadouro da Maré Branco (North Blue)
-**Quem usa:** Estivadores de porão e fiscais do Forte Central da Armada.
+**Quem usa:** Estivadores de porão e fiscais do Quartel-General da Marinha.
 **Feito por:** Serralheria de Valdir Souza
 **Efeito:** Abre tampa pregada de engradado pesado sem partir a madeira reaproveitável e ainda aperta porca larga de barraca de ferro.
 **Custo e limite:** Pesa no cinto ao subir escada de corda e produz estalo alto dentro de depósito silencioso.
@@ -965,7 +965,7 @@
 **Tipo:** peca_navio
 **Sistema:** haki
 **Origem:** Praia do Ouro Velho Luminosa (Grand Line)
-**Quem usa:** Caravelas mercantes e escunas da Junta das Quatro Âncoras.
+**Quem usa:** Caravelas mercantes e escunas do Pacto dos Quatro Imperadores.
 **Feito por:** Estaleiros do arrecife claro
 **Efeito:** Segura o casco firme contra craca, gusano e raspão de banco de areia, ganhando arranco limpo no través.
 **Custo e limite:** Encarece qualquer reparo de fundo e amassa feio se o navio encalhar em pedra pontuda.
@@ -1147,7 +1147,7 @@
 **Tipo:** peca_navio
 **Sistema:** haki
 **Origem:** Enseada do Horizonte Negra (Grand Line)
-**Quem usa:** Navios de carga pesada e galeões da Frota do Alvará de Ferro.
+**Quem usa:** Navios de carga pesada e galeões dos Corsários Licenciados do Governo.
 **Feito por:** Estaleiro fundo da enseada
 **Efeito:** Equilibra a inclinação do casco em manobra seca durante onda cruzada, segurando a boca do canhão nivelada com a água.
 **Custo e limite:** Cobra cordame reforçado no guincho e torna o arranque mais lento sob brisa fraca.
@@ -1160,7 +1160,7 @@
 **Tipo:** artefato
 **Sistema:** haki
 **Origem:** Pontal das Almas Antigo (Grand Line)
-**Quem usa:** Escreventes reservados e vigias do Escritório da Tinta Apagada.
+**Quem usa:** Escreventes reservados e vigias da Polícia Secreta, Ramo das Sombras.
 **Feito por:** Oficina de gravação de Vítor Rezende
 **Efeito:** Vibra fino quando apoiado sobre prancha ou casco vazio, denunciando espaço oco, cofre falso ou alguém escondido atrás do forro.
 **Custo e limite:** Fica mudo sobre pedra grossa e engana com o estalo natural de madeira verde secando ao sol.
@@ -1277,7 +1277,7 @@
 **Tipo:** artefato
 **Sistema:** haki
 **Origem:** Baía da Serpente Serena (Novo Mundo)
-**Quem usa:** Emissários discretos do Escritório da Tinta Apagada e cobradores de porto neutro.
+**Quem usa:** Emissários discretos da Polícia Secreta, Ramo das Sombras e cobradores de porto neutro.
 **Feito por:** Artífices secretos da baía
 **Efeito:** Libera uma fina tinta cinza de sua cavidade que some ao secar no papel comum e só reaparece sob vapor quente de chá.
 **Custo e limite:** O reservatório seca depressa e um respingo de sal puro revela a marca antes da hora, denunciando a mensagem inteira.
@@ -1290,7 +1290,7 @@
 **Tipo:** reliquia
 **Sistema:** haki
 **Origem:** Cabo do Vagalume Sagrado (Novo Mundo)
-**Quem usa:** Cartógrafos raros e capitães veteranos da Junta das Quatro Âncoras.
+**Quem usa:** Cartógrafos raros e capitães veteranos do Pacto dos Quatro Imperadores.
 **Feito por:** Antigos mestres do cabo
 **Efeito:** Mostra correntes fundas, recifes invisíveis na maré cheia e pontos de calmaria que jamais aparecem em mapa vendido em taberna.
 **Custo e limite:** Rasura antiga já apagou um canto inteiro da placa, e quem segue o mapa sem olhar o mar real encalha nos novos bancos de areia.

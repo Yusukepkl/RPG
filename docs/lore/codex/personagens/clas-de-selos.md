@@ -1382,7 +1382,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Madeira apodrece primeiro onde a espuma bate sem parar. O pessoal de cima só nota quando a carroça afunda no buraco."
 - "Segura meu martelo enquanto eu encaixo a cunha seca lá embaixo. Se soltar antes da onda recuar, perco o dedo."
 
-## SEL-ORG-59 — Hotaru Minami
+## SEL-ORG-59 — Geraldo Têmpera Minami
 `original: sim · mar: North Blue · cultura: Clãs de Selos (Naruto) · rank: civil · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Aprendiz de secagem de papel que estende folhas em varais de bambu e vigia goteiras no galpão.
 **Aparência:** Humana de quatorze anos, cabelo preto cortado na altura do ombro preso com tira de algodão branco e bochechas avermelhadas do frio úmido. Usa suéter cinza grosso bem fechado, calça de trabalho com barra dobrada, meias de lã e avental de pano bege enquanto pendura folhas úmidas num telheiro coberto da Passagem da Alvorada Vibrante.
@@ -1772,7 +1772,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Pássaro de correio não entende pressa de capitão nem promessa de gorjeta. Se não tiver semente seca no saco, ele nem sai do poleiro."
 - "Carta de duas gramas vai e volta antes da maré virar. Embrulho pesado procura barco de verdade."
 
-## SEL-ORG-89 — Satoru Eguchi
+## SEL-ORG-89 — Muneo Iwashita Eguchi
 `original: sim · mar: Grand Line · cultura: Clãs de Selos (Naruto) · rank: B · raça: Humanos das Pontes · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Guarda de travessia que fecha brigas de taverna e escolta comboios de remédio por ilhas de clima doido.
 **Aparência:** Humano de trinta e oito anos, porte forte e mãos marcadas de ataduras velhas, cabelo preto curto molhado de chuva fina e sorriso torto sob capa verde-cinza. Veste túnica azul reforçada nos ombros, calça de sarja grossa e botas ferradas na ponta diante do canal revolto do Canal do Temporal Eterno.
@@ -2097,7 +2097,7 @@ ID: a definir; 44 anos; Escriba portuário; Arquipélago da Vila do Sol Selado (
 - "Baú fechado por mim não abre na força. Tenta rasgar o papel que seu braço dorme antes do segundo suspiro."
 - "Fala pouco e mostra a credencial. Aqui ninguém gosta de visitante barulhento."
 
-## SEL-ORG-114 — Shiori Kurosaki
+## SEL-ORG-114 — Shiori Hayato Iwata
 `original: sim · mar: Novo Mundo · cultura: Clãs de Selos (Naruto) · rank: SS · raça: Anilados · sistema: chakra · coleção: SELOS_ORIGINAIS`
 **Papel:** Estrategista de neblina e miragem que cobre ancoradouros inteiros pra esconder embarcações feridas em época de guerra.
 **Aparência:** Anilada magra e ereta de quarenta e seis anos, cabelos escuros mesclados de prata presos com fita fina e linhas cor de anil brilhando vivas nos pulsos, na clavícula e atrás das orelhas. Traja túnica escura de linho pesado sem ornamento e segura um pequeno disco de vidro fosco no Cabo do Vagalume Sagrado.

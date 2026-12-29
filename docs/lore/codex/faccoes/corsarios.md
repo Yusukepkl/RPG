@@ -80,7 +80,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 **Ideologia:** Conselho portuário e cartório de frete que sela manifestos de porão, calcula indenização de carga perdida e resolve briga de estiva antes que vire pancadaria no cais.
 **Líder:** Almir Galdino, decano de três tabeliães navais eleitos pelos armadores do oeste
 **Territórios:** Porto de Cobre, Cais das Estrelas Bravo e Passagem do Vento Negra
-**Inimigos:** Escritório da Tinta Apagada, corretores de apólice falsa e capitães que alteram o número de caixas no meio da viagem.
+**Inimigos:** Polícia Secreta, Ramo das Sombras, corretores de apólice falsa e capitães que alteram o número de caixas no meio da viagem.
 **Fonte:** criação do jogo
 [mestre] **Segredos:** Alguns tabeliães da própria mesa emitem seguros em dobro para cascos velhos demais para navegar, embolsando metade do prêmio quando o barco afunda na enseada certa.
 
@@ -89,7 +89,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 **Ideologia:** Rede de hospedarias costeiras, lavanderias de lona e oficinas de remendo que serve de correio de confiança e bolsa de trabalho para tripulação sem navio.
 **Líder:** Marta Salina, apoiada por uma roda de cozinheiras e costureiras das docas velhas
 **Territórios:** Ilha da Âncora Partida, Vila do Crepúsculo Eterna e Refúgio da Névoa Sereno
-**Inimigos:** Agentes de aluguel ligados à Mesa Alta dos Sete Portos e recrutadores forçados que embebedam marujo solto em beco escuro.
+**Inimigos:** Agentes de aluguel ligados ao Governo Mundial e recrutadores forçados que embebedam marujo solto em beco escuro.
 **Fonte:** criação do jogo
 [mestre] **Segredos:** Avisos de patrulha e bilhetes de fuga viajam costurados na bainha grossa dos lençóis limpos entregues ao convés na madrugada de partida.
 
@@ -116,7 +116,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 **Ideologia:** Cooperativa de serrarias e carpinteiros de reparo ligeiro que erguem cascos leves de madeira curtida no sal, sem seguir os moldes caros exigidos pela corte.
 **Líder:** Irma Tábua, confirmada todo inverno pelos oficiais de plaina, serra e calafeto
 **Territórios:** Porto da Coroa Quebrada, Cidadela da Forja Salgada e Cais dos Golfinhos Velho
-**Inimigos:** Fiscais tributários da Mesa Alta dos Sete Portos e corretores da Sociedade da Quilha Firme que pressionam pelo fechamento das docas pequenas.
+**Inimigos:** Fiscais tributários do Governo Mundial e corretores da Sociedade da Quilha Firme que pressionam pelo fechamento das docas pequenas.
 **Fonte:** criação do jogo
 [mestre] **Segredos:** Mantêm uma quilha desmontável presa sob raízes de mangue, pronta para receber tábuas encaixadas e virar barco de fuga antes da próxima maré cheia.
 
@@ -125,7 +125,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 **Ideologia:** Milícia de pescadores de alto-mar e baleeiros velhos que controlam óleo de lamparina, cabos de cânhamo grosso e resgate pago em temporal do sul.
 **Líder:** Nair Arpão-Grosso, capitã de popa respeitada por nunca largar bote virado para trás
 **Territórios:** Baía do Temporal Brava, Recife da Maré Feroz e Pontal das Gaivotas Alto
-**Inimigos:** Frotas estrangeiras que arrastam redes fora de estação e capitães da Frota do Alvará de Ferro que cobram pedágio de água.
+**Inimigos:** Frotas estrangeiras que arrastam redes fora de estação e capitães dos Corsários Licenciados do Governo que cobram pedágio de água.
 **Fonte:** criação do jogo
 [mestre] **Segredos:** Guardam em rolo de couro a posição de três cascos naufragados cheios de cobre verde, abrindo apenas um a cada troca de geração para segurar o preço no mercado.
 
@@ -134,7 +134,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 **Ideologia:** Sociedade de cartógrafos, relojoeiros e copistas que aferem agulhas tortas, anotam mudanças de correnteza e corrigem almanaques velhos com tinta de lula e paciência.
 **Líder:** Heitor Bússola e Célia Tinta-Fina, que dividem o selo de cobre entre oficina e arquivo
 **Territórios:** Escarpa das Três Bibliotecas, Porto da Fumaça Branca e Cais do Coral Branco
-**Inimigos:** Escritório da Tinta Apagada e corsários que queimam cartas náuticas antigas para monopólio de atalho.
+**Inimigos:** Polícia Secreta, Ramo das Sombras e corsários que queimam cartas náuticas antigas para monopólio de atalho.
 **Fonte:** criação do jogo
 [mestre] **Segredos:** Os mapas vendidos ao balcão apagam propositalmente duas enseadas de abrigo seguro, guardadas apenas para quem apresenta recado dobrado em papel azul de trapo.
 
@@ -152,7 +152,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 **Ideologia:** Irmandade de ferreiros costeiros, calafates de guerra e guardiões de doca que remendam cascos rachados e impõem trégua armada enquanto o barco estiver no berço.
 **Líder:** Kengo Forja-Fria e Aoi Lanterna, dividindo a autoridade entre bigorna quente e disciplina do pátio
 **Territórios:** Rocha da Cascata Antiga, Pontal do Coral Alto e Enseada do Falcão Soberana
-**Inimigos:** Batedores da Junta das Quatro Âncoras que exigem conserto sem fila e saqueadores atrás de lâmina recém-temperada.
+**Inimigos:** Batedores do Pacto dos Quatro Imperadores que exigem conserto sem fila e saqueadores atrás de lâmina recém-temperada.
 **Fonte:** criação do jogo
 [mestre] **Segredos:** Escondem sob o cais uma corrente grossa ligada a um sino submerso capaz de travar a boca da enseada em instantes se uma esquadra armada romper o acordo.
 
@@ -163,4 +163,4 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 **Territórios:** Baía da Serpente Serena, Fondeadouro dos Pescadores Silencioso e Recife do Faroleiro Feroz
 **Inimigos:** Hélio Barroso, intermediários que compram silêncio com saco de ouro e saqueadores de túmulos navais.
 **Fonte:** criação do jogo
-[mestre] **Segredos:** Guardam tábuas de carvalho entalhadas a ferro com o registro de cada tratado quebrado entre a Mesa Alta dos Sete Portos e as aldeias de fiorde.
+[mestre] **Segredos:** Guardam tábuas de carvalho entalhadas a ferro com o registro de cada tratado quebrado entre o Governo Mundial e as aldeias de fiorde.

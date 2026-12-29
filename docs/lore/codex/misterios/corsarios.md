@@ -92,7 +92,7 @@ Segredos e enigmas regionais desta cultura. Respostas finais permanecem apenas n
 **Pergunta:** Para onde vão os livros de bordo sumidos da Escarpa das Três Bibliotecas?
 **O que o público sabe:** Copistas culpam o mofo que apaga a tinta das prateleiras baixas, enquanto viajantes juram pescar folhas arrancadas flutuando na maré de vazante.
 **Fonte:** criação do jogo
-[mestre] **Verdade do autor:** Prepostos do Escritório da Tinta Apagada trocam relatos originais por cópias mornas com datas alteradas e enviam os cadernos verdadeiros em baú de chumbo para triagem submersa.
+[mestre] **Verdade do autor:** Prepostos da Polícia Secreta, Ramo das Sombras trocam relatos originais por cópias mornas com datas alteradas e enviam os cadernos verdadeiros em baú de chumbo para triagem submersa.
 
 ## COR-MYS-14 — Como um bote sem vela cruza a Praia do Ouro Velho Luminosa contra a correnteza?
 `original: sim · mar: Grand Line · cultura: Corsários (One Piece) · coleção: CORSARIOS_MISTERIOS`

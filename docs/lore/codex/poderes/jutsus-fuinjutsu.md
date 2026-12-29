@@ -888,11 +888,11 @@
 **Descrição:** Uma gota de resina com traço miúdo de Yōton aquece o canto do laço ou da dobradiça até chiar. Não chega a derreter ferro, mas faz qualquer dedo descuidado recuar assustado no primeiro toque.
 <!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1911,"id":"JT-1912","name":"Gota de Borralho Ruivo","category":"Fūinjutsu","rank":"E","nature":"Lava (Yōton)","origin":"Original (Ilhas Shinobi)","cost":"Mínimo (fôlego e foco básico).","limit":"§Limite","desc":"§Descrição"} -->
 
-## JT-1913 — Tramado de Escuta Blindada
+## JT-1913 — Tramado de Duas Cores
 `original: sim · categoria: Fūinjutsu · rank: D · natureza: Yin-Yang · coleção: JUTSUS_CATALOG_3000`
 **Limite:** Exige desenho simétrico feito sem tremer; raspar um dos lados quebra o balanço inteiro do traço.
 **Descrição:** Trama simples em Yin-Yang cruza tinta clara e carvão grosso na boca do saco ou no batente da janela. Quando alguém tenta enganar o fecho com truque ou puxão seco, o sinal responde devolvendo um estalo incômodo.
-<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1912,"id":"JT-1913","name":"Tramado de Escuta Blindada","category":"Fūinjutsu","rank":"D","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
+<!-- dados: {"_col":"JUTSUS_CATALOG_3000","_ord":1912,"id":"JT-1913","name":"Tramado de Duas Cores","category":"Fūinjutsu","rank":"D","nature":"Yin-Yang","origin":"Original (Ilhas Shinobi)","cost":"Baixo (pequeno desgaste de chakra).","limit":"§Limite","desc":"§Descrição"} -->
 
 ## JT-1914 — Abraçadeira de Chapa Dura
 `original: sim · categoria: Fūinjutsu · rank: C · natureza: Aço (Kōton) · coleção: JUTSUS_CATALOG_3000`

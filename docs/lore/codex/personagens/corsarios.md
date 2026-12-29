@@ -1258,7 +1258,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Fiscaliza contrabando de ferro nos mastros altos e derruba ganchos de abordagem antes que alcancem o convés.
 **Aparência:** Vergueira alta e estreita de pele morena clara, braços compridos com dobra dupla nítida no antebraço, cabelo castanho crespo em rabo curto e clavícula marcada. Veste casaco azul-marinho de gola dura, calça cinza reforçada nos joelhos e cinto cheio de correntes leves, segurando um croque curto junto ao guindaste.
 **Ilha:** Porto do Vagalume Feroz
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Escola e sistema:** Trama de Aços Cruzados (`haki`)
 **Laços:** Presta contas de carga apreendida ao Comodoro Artur Vilela e já cruzou ferro duas vezes com Berenice Lacerda em inspeção de lâminas.
 **Voz:** Seca, cadenciada e alerta a ruído de metal; dobra devagar o antebraço direito estalando a junta quando fecha acordo.
@@ -1271,7 +1271,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Conduz comboios de carvão de ilha em ilha no inverno e afugenta saqueadores com pancada seca na nevasca.
 **Aparência:** Humano corpulento de pele avermelhada do frio, barba grisalha cheia de gelo seco nas pontas, pescoço largo e ombros cobertos de graxa. Usa casacão de lã chumbo abotoado até o queixo, gorro de tricô ferrugem e luvas de couro curtido, puxando uma corrente pesada num trapiche coberto de geada.
 **Ilha:** Ilhote do Tubarão Cinzento
-**Facção:** Frota do Alvará de Ferro
+**Facção:** Corsários Licenciados do Governo
 **Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
 **Laços:** Compra lampião reserva de Valdemar Vigia e troca mapa de fendas de gelo com Caetano Gelo-Sal a cada virada fria.
 **Voz:** Grossa, pausada e rabugenta; solta fumaça branca pelo nariz a cada pausa e bate o punho no próprio peito pra espantar frio.
@@ -1297,7 +1297,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Vigia tempestades de cima dos penhascos e cobra pedágio de orientação pra cargueiros perdidos na neblina.
 **Aparência:** Alado alto e ossudo de pele bronzeada, asas cinza-chumbo com uma faixa branca na pena maior, cavanhaque fino e olhos amarelados vivos. Usa capa curta impermeável amarela presa ao peito, calça preta leve e óculos de aro de latão pendurados no pescoço, equilibrado num beiral estreito sobre a espuma.
 **Ilha:** Pico do Falcão Pacífico
-**Facção:** Junta das Quatro Âncoras
+**Facção:** Pacto dos Quatro Imperadores
 **Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
 **Laços:** Passa avisos de corrente de vento para Ester Bico-Fino e evita cruzar espaço aéreo perto da torre de Dirceu Salgado.
 **Voz:** Tom zombeteiro e apressado, como quem sempre tem outro barco chegando; abre e fecha a asa esquerda duas vezes quando duvida.
@@ -1323,7 +1323,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Coleta informes nos becos de neve e escolta testemunhas quietas para fora dos portos vigiados.
 **Aparência:** Pelamar de porte médio com pelo cinza-rajado bem grosso no peito, focinho manchado de branco, olho esquerdo fechado por risco velho e garras aparadas. Veste sobretudo curto azul-petróleo com gola erguida, cachecol de lã marrom e cinto de sacos de couro, encostado num muro de pedra úmida.
 **Ilha:** Porto de Ferro Oculto
-**Facção:** Escritório da Tinta Apagada
+**Facção:** Polícia Secreta, Ramo das Sombras
 **Escola e sistema:** Dança de Sola Quente (`haki`)
 **Laços:** Já trocou envelope selado com Severino Maltez num corredor lateral e nunca mais cumprimentou Álvaro Trindade desde uma revista pesada.
 **Voz:** Quase um murmúrio rouco, sem subir o tom nunca; acaricia o bigode duro com dois dedos enquanto mede a rua.
@@ -1349,7 +1349,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Caça barcos clandestinos que entram sem tributo nos recifes rasos e vigia as comportas noturnas.
 **Aparência:** Coralino alto de ombros enormes, pele cobre-escuro lustrosa, escamas miúdas no peito, fendas de guelra fundas e mandíbula marcada por cracas velhas. Veste jaquetão aberto de lona preta sem mangas, cinto largo de couro com fivela de ferro e calça até a canela, apoiado numa barra de lastro no cais escuro.
 **Ilha:** Angra do Trovão Ardente
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Escola e sistema:** Pugilato de Maré Funda (`haki`)
 **Laços:** Teve uma briga feia de doca contra Ramiro Salema por causa de pedágio e costuma reportar movimento estranho para Marisa Corrêa.
 **Voz:** Grave, direta e sem paciência pra choro; sopra espuma fina pelo canto da boca antes de mandar recuar.
@@ -1375,7 +1375,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Quebra blocos de gelo na entrada do estreito e segura âncoras de navio mercante durante ventania forte.
 **Aparência:** Gigante das Correntes maciço de pele clara avermelhada no nariz, cabelo ruivo-apagado cortado curto, queixo quadrado com cicatriz de arpão e braços tão grossos quanto barriga de pipa. Veste colete acolchoado de couro pardo sobre camisa cinza grossa, calça de sarja presa por corda e botas enormes, de pé sobre estaca reforçada.
 **Ilha:** Península do Fogo Morto Luminosa
-**Facção:** Frota do Alvará de Ferro
+**Facção:** Corsários Licenciados do Governo
 **Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
 **Laços:** Devo uma travessia calma a Aníbal Fagundes que já passou por ali num inverno ruim, e compra sal grosso para conserva com Dário Mendonça.
 **Voz:** Lento, constante e meio entediado; bate a mão espalmada no ombro da pessoa só pra ver se o joelho aguenta.
@@ -1414,7 +1414,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Comanda abordagens pesadas de inspeção na rota central e decide quem entra com bandeira arriada.
 **Aparência:** Humano alto e seco de pele clara curtida, cabelo grisalho penteado pra trás sem um fio solto, mandíbula magra e cicatriz reta acima do lábio superior. Veste casaco naval branco encardido de sal com gola vermelha, luvas pretas gastas e bastão curto de ferro na cintura, parado diante do portão de ferro do píer.
 **Ilha:** Porto do Tubarão Dourado
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
 **Laços:** Responde direto a Heitor Drumond em caso de motim pesado e já repreendeu Breno Corrente por esquecer tranca aberta em ronda externa.
 **Voz:** Medida, seca e cortante como lâmina fria; junta as duas luvas atrás das costas e mede a distância até o outro ombro.
@@ -1440,7 +1440,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Guarda a fronteira norte de um cartel mercante e cobra caro de qualquer armada que tente forçar passagem.
 **Aparência:** Humano de meia-idade com tronco largo de remador, pele queimada escura, cabelo castanho crespo cheio de salitre, nariz quebrado e expressão fechada. Usa casacão preto de lã grossa com botões de osso sobre camisa branca suada, botas altas e facão curto embainhado nas costas, esperando junto a um canhão coberto de lona.
 **Ilha:** Cabo do Vagalume Sagrado
-**Facção:** Junta das Quatro Âncoras
+**Facção:** Pacto dos Quatro Imperadores
 **Escola e sistema:** Trama de Aços Cruzados (`haki`)
 **Laços:** Já trocou olhares frios com Dante Vasconcelos num atracadouro vazio e negoceia armas curtas de mão com Kengo Forja-Fria.
 **Voz:** Pouquíssimas palavras, roucas e diretas; gira o facão uma meia-volta na bainha antes de abrir exceção ou negar.
@@ -1479,7 +1479,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Mantém o óleo da torre costeira, afasta pássaros ladrões e toca o sino de neblina durante maré de ressaca.
 **Aparência:** Humano magro e curvo de pele clara queimada na nuca, barba castanha rala, olhos vermelhos de fumaça de lampião e orelhas grandes. Usa jaqueta marrom remendada nos cotovelos, calça cinza de brim grosso e chinelo fechado de couro, apoiando a mão num badalo de bronze gasto junto à porta da torre.
 **Ilha:** Monte do Horizonte Sereno
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
 **Laços:** Repassa folhas de clima para Lúcia Ribeiro quando ela cruza pelo oeste e resmunga do óleo caro que Tomás Nogueira esqueceu de anotar.
 **Voz:** Pausada, meio rouca de tanto gritar no vento; limpa os dedos no pano oleoso enquanto observa a linha da espuma.
@@ -1492,7 +1492,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Fiscaliza o peso das embarcações no dique e treina aprendizes na leitura rápida de calado e maré rasa.
 **Aparência:** Humana alta de ombros retos, pele parda clara, cabelo castanho liso cortado curto atrás da orelha e cicatriz fina na palma direita. Usa camisa azul-cinza de manga dobrada, colete de couro preto com bolsos de régua e botas grossas até o joelho, segurando um prumo de chumbo na beira do canal.
 **Ilha:** Ilha do Segredo Esmeralda
-**Facção:** Frota do Alvará de Ferro
+**Facção:** Corsários Licenciados do Governo
 **Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
 **Laços:** Trabalha com contratos vindos da bancada de Irma Tábua e já tirou barco encalhado do grupo de Tobias Caldas sem cobrar multa extra.
 **Voz:** Exata, fria e paciente como mestre de régua; bate o chumbo do prumo na pedra uma vez quando acaba a explicação.
@@ -1583,7 +1583,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Fecha rotas de contrabando no alto das pontes de ferro e desmonta abordagem inimiga à distância com correntes duplas.
 **Aparência:** Vergueiro muito alto e esguio de pele negra polida, braços compridos com dobras duplas marcadas por calos, cabelo preto bem curto e bigode quadrado. Veste colete cinza-chumbo sobre camisa preta de manga arregaçada, calça firme com tiras de couro e gancho chato preso no pulso, encostado numa viga suspensa.
 **Ilha:** Praia do Coral Esmeralda
-**Facção:** Frota do Alvará de Ferro
+**Facção:** Corsários Licenciados do Governo
 **Escola e sistema:** Trama de Aços Cruzados (`haki`)
 **Laços:** Responde por escrituras a Maurício Leal apenas quando o dinheiro tá na mesa e respeita o jeito seco de Joaquim Rangel em tribunal de porto.
 **Voz:** Fria, seca e sem gíria, marcando cada vírgula; dobra o punho pra trás estalando a segunda junta antes de apontar saída.
@@ -1622,7 +1622,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Contrabandeia tinta rara, caderno limpo e folhas de mapa para copistas fugidos da fiscalização.
 **Aparência:** Pelamar esguia de pelo cinza-claro quase branco nas bochechas, focinho estreito pontudo, orelhas grandes sempre viradas pro vento e rabo grosso escondido sob o casaco. Usa capa azul-petróleo cheia de bolsos internos, camisa xadrez escura e botas macias, encostada num barril de especiaria no beco do porto.
 **Ilha:** Vila do Segredo Fértil
-**Facção:** Escritório da Tinta Apagada
+**Facção:** Polícia Secreta, Ramo das Sombras
 **Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
 **Laços:** Deixa caderno escondido na janela de Amália Silveira quando passa pelo porto e já escapou de uma busca comandada por Berenice Lacerda.
 **Voz:** Curta, seca e meio irônica, checando a rua inteira antes de soltar frase; gira um botão solto no bolso quando alguém se aproxima.
@@ -1648,7 +1648,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Faz rondas sobre falésias cobertas de neblina e guia embarcações pequenas por fendas de pedra usando chifre de vento.
 **Aparência:** Alado de estatura média, pele parda clara, asas castanho-cinzentas marcadas de sal nas pontas, barba fina no queixo e olhos castanhos calmos. Usa poncho curto de lona bege com fenda larga nas costas, calça azul-escura e chifre de latão pendurado na cintura, olhando o canal de cima do trapiche.
 **Ilha:** Angra do Horizonte Mística
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
 **Laços:** Já trocou carta sobre vento baixo com Nádia Alencar e manda aviso de temporal atrasado pro pessoal de Zé Nevoeiro.
 **Voz:** Calma, cadenciada e firme como sinal de farol; limpa a boquilha do chifre com a manga antes de responder.
@@ -1726,7 +1726,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Segura diques de comporta aberta durante conserto de navio de guerra e testa blindagem de ferro a soco seco.
 **Aparência:** Gigante das Correntes enorme de pele morena queimada, cabelos pretos presos num nó alto na nuca, sobrancelhas grossas ligadas e ombros marcados por queimadura de solda. Usa avental grosso de couro preto sobre regata cinza, calça de lona parda e bracelete de ferro rebitado, parado diante do dique seco.
 **Ilha:** Fondeadouro de Ferro Sagrado
-**Facção:** Frota do Alvará de Ferro
+**Facção:** Corsários Licenciados do Governo
 **Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
 **Laços:** Bebe chá forte uma vez por ano com Hermínio Galvão e já discutiu reforço de quilha com Breno Cavalcante em meio a uma obra atrasada.
 **Voz:** Grave, curta e quase sem gesto inútil; fecha o punho largo uma vez antes de dizer se aguenta ou não.
@@ -1752,7 +1752,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Escolta carregadores de prata em rotas de neblina e fareja emboscada de corsário antes que o remo encoste.
 **Aparência:** Pelamar alto de pelo cinza-prata grosso e bem escovado, focinho preto úmido, cicatriz curta sobre a orelha direita e garras grossas cuidadas. Usa capa cinza de gola alta abotoada no peito, colete verde-musgo e bastão de madeira dura preso às costas, parado no começo de uma ponte úmida.
 **Ilha:** Farol da Baleia Rochoso
-**Facção:** Frota do Alvará de Ferro
+**Facção:** Corsários Licenciados do Governo
 **Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
 **Laços:** Presta escolta periódica pro pessoal de Caio Valença e trocou palavras secas com Álvaro Trindade quando este desceu pra vistoria.
 **Voz:** Contida, educada e sempre atenta ao vento de lado; abaixa as orelhas um instante quando sente passo diferente.
@@ -1778,7 +1778,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Patrulha canais fundos ao redor de fortes de maré e derruba invasores antes que consigam amarrar gancho no muro.
 **Aparência:** Coralina comprida e musculosa de pele cobre-avermelhada, escamas claras ao longo das costelas, fendas de guelra apertadas e cabelo preto comprido amarrado bem baixo. Veste colete naval preto fechado com fivelas, calção escuro até o joelho e bastão de ferro curto preso no antebraço, parada na borda da muralha molhada.
 **Ilha:** Canal do Horizonte Sereno
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Escola e sistema:** Pugilato de Maré Funda (`haki`)
 **Laços:** Já treinou junto com Damião Sarmento antes de entrar na armada e costuma levar aviso urgente a Silvio Marinho em porto vizinho.
 **Voz:** Cortante, reta e sem risada fácil; bate a ponta do bastão na mureta molhada antes de dar ordem de parada.
@@ -1817,7 +1817,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Fecha passagens inteiras entre arquipélagos de pedra para um pacto de mercadores e impõe silêncio em negociação pesada.
 **Aparência:** Humano alto e maciço de pele morena marcada de salitre, cabelos pretos com mechas cinzas despenteados pelo vento, barba cerrada curta e olhar pesado sem piscar. Veste casaco comprido de couro escuro com botões de lata, camisa branca de gola solta e botas pesadas com fivela, parado diante de grande corrente de ferro esticada entre torres.
 **Ilha:** Forte da Bruma Selvagem
-**Facção:** Junta das Quatro Âncoras
+**Facção:** Pacto dos Quatro Imperadores
 **Escola e sistema:** Trama de Aços Cruzados (`haki`)
 **Laços:** Respeita a palavra direta de Rafael Monteiro quando ambos evitam guerra e já negou carga atrasada de Rodolfo Viana até o peso bater certo.
 **Voz:** Baixa, curta e sem sobra de adjetivo; apoia a mão aberta no cabo da espada sem puxar um dedo fora da bainha.
@@ -1830,7 +1830,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Ensina remadores de bote baleeiro a girar o tronco pra segurar tranco lateral e cobra pedágio de travessia em mar aberto.
 **Aparência:** Humano alto e ossudo de pele clara curtida, cabelo castanho emaranhado caindo na testa, cicatriz antiga no queixo e mãos largas cheias de calo de remo. Usa colete azul de brim sem camisa por baixo, calça escura presa com tira de couro e botas moles, apoiado numa pá de remo junto a escada de pedra.
 **Ilha:** Atol da Alvorada Oculto
-**Facção:** Frota do Alvará de Ferro
+**Facção:** Corsários Licenciados do Governo
 **Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
 **Laços:** Troca avisos sobre barcos estranhos com Marisa Corrêa e já disputou corrida de remada curta contra Jonas Pólvora perto da boia.
 **Voz:** Seca, rítmica e mandona, falando como quem puxa compasso de remada; bate a mão fechada no joelho antes de começar frase.
@@ -1843,7 +1843,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Abre passagens entre recifes de cinza quente no sul e cobra escolta armada para comboios de tempero caro.
 **Aparência:** Coralino largo e de tronco pesado, pele verde-escura manchada de cinza nos braços, crista baixa e grossa atrás da cabeça e fendas de guelra largas junto ao pescoço. Usa túnica de couro preto reforçada no peito, calça grossa cinza e braçadeira de bronze batido, parado num cais cheio de barricas de sal.
 **Ilha:** Recife do Fogo Morto Negro
-**Facção:** Junta das Quatro Âncoras
+**Facção:** Pacto dos Quatro Imperadores
 **Escola e sistema:** Pugilato de Maré Funda (`haki`)
 **Laços:** Troca notícia de maré quente com Daiki Takemura uma vez por lua e vende escama dura pro trabalho de Kengo Forja-Fria.
 **Voz:** Pausada, rouca e sem paciência pra piada; solta ar quente pelo canto das guelras quando alguém chega atrasado.
@@ -1908,7 +1908,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Opera guindastes duplos no topo da cidadela e despacha com corrente de ferro qualquer barco que recuse vistoria.
 **Aparência:** Vergueiro alto de pele parda-escura, braços compridos com dobra dupla musculosa marcados por cicatriz de cabo, cabelo preto raspado e olhos apertados. Veste colete cinza-aço sobre camisa branca suada, calça presa por duas correias de couro e luvas sem ponta nos dedos, apoiado numa alavanca de guincho.
 **Ilha:** Cidadela da Fenda Rubra
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Escola e sistema:** Trama de Aços Cruzados (`haki`)
 **Laços:** Recebe ordem de bloqueio direto do Comodoro Artur Vilela e desconfia da fala mansa de Maurício Leal quando há carregamento de ferro.
 **Voz:** Seca, dura e cadenciada como dente de engrenagem; gira devagar a mão dobrada ouvindo o barulho da corrente.
@@ -1947,7 +1947,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Carrega aviso de gelo partido entre fortes costeiros e vigia sinais de fumaça sobre as montanhas brancas.
 **Aparência:** Alado alto e magro de pele clara rosada do frio, asas cinza-chumbo grossas com borda branca, cabelo castanho liso embaixo de gorro de lã e mãos rachadas de vento. Usa jaquetão cinza aberto nas costas pras penas, cachecol azul grosso e luva fina de couro, encostado num muro coberto de neve fina.
 **Ilha:** Ilha do Vagalume Sagrada
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
 **Laços:** Leva carta selada pra mesa de Valdemar Vigia no anel frio e já cruzou voo alto com Ester Bico-Fino numa feira de balões.
 **Voz:** Curta, soprosa e apressada por causa do frio; encolhe as asas junto às costas e esfrega o queixo no cachecol.
@@ -1973,7 +1973,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Comanda manobras de içamento em tempo fechado e escolta caixas de ferramenta fina pelos viadutos de pedra.
 **Aparência:** Vergueira alta de pele clara com sardas nos ombros, braços longos com dupla dobra visível sob a manga arregaçada, cabelo preto trançado em duas pontas e expressão fechada. Usa casaco curto marrom de lã grossa, calça cinza com joelheira de couro e apito de lata no bolso, encostada na grade do viaduto.
 **Ilha:** Passagem da Alvorada Vibrante
-**Facção:** Frota do Alvará de Ferro
+**Facção:** Corsários Licenciados do Governo
 **Escola e sistema:** Trama de Aços Cruzados (`haki`)
 **Laços:** Trabalha com relatórios de navegação enviados por Caetano Gelo-Sal e já recusou frete clandestino trazido por Hélio Barroso sem olhar pro preço.
 **Voz:** Seca, precisa e sem pressa em mostrar força; fecha e abre o antebraço longo ouvindo o estalo da luva.
@@ -1999,7 +1999,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Faz rondas noturnas em estaleiros de alto risco e recupera ferramentas valiosas roubadas por bandos de passagem.
 **Aparência:** Pelamar ágil de pelo curto castanho-dourado salpicado de preto nas costas, focinho curto escuro, orelhas rasgadas em cima e garras bem afiadas. Veste jaqueta curta preta sem manga, faixa azul-clara amarrada no quadril e bolsa de couro cheia de peças pequenas, agachada num telhado úmido junto ao porto.
 **Ilha:** Costa do Dragão Esmeralda
-**Facção:** Escritório da Tinta Apagada
+**Facção:** Polícia Secreta, Ramo das Sombras
 **Escola e sistema:** Dança de Sola Quente (`haki`)
 **Laços:** Entrega recados reservados a Lúcio Alencar quando precisa de sutura limpa e já salvou o caderno de Célia Tinta-Fina de uma revista surpresa.
 **Voz:** Curta, ágil e meio ronronada no fim da frase; estremece a ponta da orelha e apoia a palma no ladrilho molhado.
@@ -2051,7 +2051,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Prevê viradas bruscas de pressão no anel central e coordena escolta aérea de cargas de remédio entre ilhas altas.
 **Aparência:** Alado alto e enxuto de pele parda escura, asas largas cinza-chumbo com penas bem cuidadas, barba curta fechada e olhos amarelos fixos. Usa colete azul-marinho de couro aberto nas costas, calça preta leve com fivelas no tornozelo e barômetro pequeno preso no cinto, de pé no alto de um campanário aberto.
 **Ilha:** Ilha do Vento Brava
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
 **Laços:** Repassa previsões urgentes ao gabinete de Heitor Drumond e já teve de parar voo por conta de uma ordem estranha vinda de Silvio Marinho.
 **Voz:** Contida, educada e sem pressa desnecessária; bate um nó do dedo no vidro do barômetro pra checar o ponteiro.
@@ -2064,7 +2064,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Guarda docas subterrâneas de pedra escura para um consórcio mercante e decide duelo de disputa com uma única estocada.
 **Aparência:** Humano alto e magro de pele clara curtida, cabelo branco-acinzentado preso atrás da orelha, bigode fino aparado e cicatriz estreita no pulso direito. Veste casaco comprido preto com gola de couro gasto, calça firme azul-escura e sabre reto de punho de ferro na mão esquerda, encostado numa pilastra molhada.
 **Ilha:** Cais do Abismo Velho
-**Facção:** Junta das Quatro Âncoras
+**Facção:** Pacto dos Quatro Imperadores
 **Escola e sistema:** Trama de Aços Cruzados (`haki`)
 **Laços:** Já trocou bebida amarga sem dizer nome com Dante Vasconcelos e desconfia da fala risonha de Hélio Barroso perto dos armazéns.
 **Voz:** Muito baixa, seca e ritmada; apoia a ponta da bainha na pedra e espera o outro terminar de respirar.
@@ -2077,7 +2077,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Monta redes de abordagem invertidas entre barcos ancorados e captura botes espiões sem afundar a carga.
 **Aparência:** Vergueira alta e forte de pele negra brilhante, braços bem longos com dobra dupla firme marcada por cicatrizes de corda, cabelo crespo curto e expressão alerta. Usa camiseta cinza sem manga, calça verde-musgo reforçada nos quadris e par de ganchos curtos pendurado no ombro, parada na borda da verga principal.
 **Ilha:** Porto do Trovão Sagrado
-**Facção:** Frota do Alvará de Ferro
+**Facção:** Corsários Licenciados do Governo
 **Escola e sistema:** Trama de Aços Cruzados (`haki`)
 **Laços:** Compra gancho bem temperado na forja de Kengo Forja-Fria e já discutiu tática de bloqueio com Cássio Ventura em doca cheia.
 **Voz:** Direta, risonha na provocação e seca no comando; gira um gancho leve pela corrente antes de fechar acordo.
@@ -2168,7 +2168,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Mergulha sem balão ao lado de pilares velhos pra achar casco clandestino escondido abaixo da linha d'água.
 **Aparência:** Coralino alto e seco de pele azul-escura lustrosa, barbatanas rígidas curtas ao longo dos antebraços, olhos fundos amarelados e guelras compridas atrás do pescoço. Veste colete preto de neoprene grosso, calção cinza cheio de argolas de metal e faixa de pano no punho direito, parado no degrau molhado de uma eclusa.
 **Ilha:** Angra dos Naufragados Eterna
-**Facção:** Escritório da Tinta Apagada
+**Facção:** Polícia Secreta, Ramo das Sombras
 **Escola e sistema:** Pugilato de Maré Funda (`haki`)
 **Laços:** Já trocou mapa de corrente escura com Lígia Rezende num encontro rápido e segue sempre de longe as pistas de Dirceu Salgado sobre contrabando.
 **Voz:** Baixa, enxuta e com leve estalo úmido antes de falar; bate o dorso do punho no muro molhado pra testar o eco.
@@ -2207,7 +2207,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Move blocos de pedra das comportas no oeste e derruba barco de pirata encrenqueiro empurrando a proa com a palma aberta.
 **Aparência:** Gigante das Correntes larga e forte de pele clara avermelhada, cabelo loiro-cinzento cortado nos ombros, olhos fundos azuis e braços grossos cheios de marcas de corda. Usa avental cinza de pano duro sobre túnica marrom sem mangas, calça de lona grossa e cinto de ferro, sentada num bloco de cantaria no canal.
 **Ilha:** Passagem do Vento Negra
-**Facção:** Frota do Alvará de Ferro
+**Facção:** Corsários Licenciados do Governo
 **Escola e sistema:** Pugilato de Maré Funda (`haki`)
 **Laços:** Já trocou carta sobre madeira boa com Astrid Escudo e compra balde de caldo grosso na pensão de Marta Salina toda sexta.
 **Voz:** Calma, funda e prática, falando menos quanto mais brava fica; bate o nó do dedo grosso no cimento pra avisar que o tempo acabou.
@@ -2259,7 +2259,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Corta redes de pesca congeladas debaixo d'água e defende o depósito de óleo de salitre contra ladrões do porto.
 **Aparência:** Coralina baixa e musculosa de pele cinza-esverdeada fosca, escamas pequenas nos cotovelos, guelras curtas sob a mandíbula e cabelos pretos grossos amarrados em pano escuro. Usa casaco grosso de lã preta sem mangas, calção de lona reforçada e facão curto de lâmina larga no cinto, sentada num caixote molhado.
 **Ilha:** Pontal do Trovão Luminoso
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Escola e sistema:** Pugilato de Maré Funda (`haki`)
 **Laços:** Escuta relatos de maré que Caetano Gelo-Sal leva pra guarita e já enfrentou Ramiro Salema numa conversa tensa sobre pesca irregular.
 **Voz:** Ríspida, rápida e sem sobra de riso; sopra névoa fina do maxilar antes de dar ordem de parada.
@@ -2363,7 +2363,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Bate pequenos rebites de cobre em cantos estreitos de canos e caixas de leme congelados durante o inverno do norte.
 **Aparência:** Frestante miúdo de pele terrosa clara, gorro preto de pano amarrado com linha vermelha, orelhas finas sujas de fuligem e nariz largo. Veste casacão remendado com retalho azul de uniforme velho, cinto feito de correia fina cheio de martelinho e botinhas forradas de lã, equilibrado em cima de um cano de ferro.
 **Ilha:** Abrigo dos Corvos Oculto
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
 **Laços:** Conserta as fendas do farol mantido por Valdemar Vigia e costuma pedir resto de cola quente pros ajudantes de Osvaldo Guindaste quando aparecem no norte.
 **Voz:** Pequena, rouca e rabugenta com quem bate no cano errado; bate o martelinho duas vezes na palma pra dar exemplo.
@@ -2376,7 +2376,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Vigia a entrada das pedras altas da rota central e impede qualquer armada rival de forçar atracação à noite.
 **Aparência:** Gigante das Correntes altíssimo de pele parda ressecada, barba castanho-escura curta cheia de cicatriz antiga, peito largo e antebraços grossos como troncos de carvalho. Usa casaco sem manga de couro preto com botões de ferro, calça grossa cinza e cinta pesada no quadril, encostado numa estaca maciça no molhe.
 **Ilha:** Escarpada da Maré Solitária
-**Facção:** Junta das Quatro Âncoras
+**Facção:** Pacto dos Quatro Imperadores
 **Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
 **Laços:** Já trocou bebida amarga sem briga com Aníbal Fagundes num inverno passado e ouve aviso de tempestade vindo de Emanuel Borges quando cruza a borda.
 **Voz:** Muito baixa, grave e arrastada, como pedra rolando na areia; apoia a mão inteira na estaca de ferro e espera silêncio.
@@ -2402,7 +2402,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Protege depósitos de sal em falésia íngreme e derruba escalador invasor usando empurrão seco de palma molhada.
 **Aparência:** Pelamar baixo e quadrado de pelo grosso castanho-escuro com manchas brancas no peito, focinho curto cinzento, orelhas curtas e braços largos cheios de musgo seco. Veste camiseta cinza rasgada nos ombros, calção verde-escuro preso com corda e bolsa de pano cheia de pedra lisa, sentado na ponta do paredão.
 **Ilha:** Forte de Ferro Perdido
-**Facção:** Frota do Alvará de Ferro
+**Facção:** Corsários Licenciados do Governo
 **Escola e sistema:** Pugilato de Maré Funda (`haki`)
 **Laços:** Escuta relatos vindos do leste sobre a força de Ramiro Salema e vende sal grosso pra conserva pros contatos de Irma Tábua no sul.
 **Voz:** Curta, áspera e firme como pedra molhada; esfrega as palmas grossas com areia fina antes de fechar o punho.
@@ -2441,7 +2441,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Ensina pilotos novatos a marcar altura de estrela entre nuvens partidas e cobra passagem segura pelas boias do norte.
 **Aparência:** Humano de meia-idade com pele clara queimada do frio, barba grisalha aparada, olhos azuis apertados e rosto magro. Usa casacão verde-musgo de lã pesada com botões de latão, cachecol cinza e luva sem dedo na mão direita, segurando um sextante de cobre na varanda alta do cais.
 **Ilha:** Cais da Calmaria Distante
-**Facção:** Forte Central da Armada
+**Facção:** Quartel-General da Marinha
 **Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
 **Laços:** Troca medidas de céu aberto com Lúcia Ribeiro quando algum barco cruza pro norte e guarda caderno reserva de cartas pra Heitor Bússola.
 **Voz:** Calma, seca e meio exigente com cálculo apressado; limpa a lente do sextante na manga antes de olhar o horizonte.
@@ -2454,7 +2454,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Guarda armazéns de cobre no cais estreito e ensina combate curto de faca sem barulho pros guardas mais novos.
 **Aparência:** Humano compacto e firme de pele negra opaca, cabelo preto raspado, cicatriz reta na bochecha esquerda e mãos marcadas por calejamento fino. Usa jaqueta curta preta abotoada, camisa cinza escura, cinto largo de couro gasto e duas adagas curtas nas costas, encostado numa porta de ferro fechada.
 **Ilha:** Ilhote de Prata Bravo
-**Facção:** Escritório da Tinta Apagada
+**Facção:** Polícia Secreta, Ramo das Sombras
 **Escola e sistema:** Trama de Aços Cruzados (`haki`)
 **Laços:** Troca aviso sobre armas raras com Kengo Forja-Fria e mantém uma dívida antiga de silêncio com Akemi Takemura por conta de uma carga desviada.
 **Voz:** Baixinha, direta e cortante sem grito; gira uma bainha vazia no polegar esquerdo enquanto avalia o visitante.
