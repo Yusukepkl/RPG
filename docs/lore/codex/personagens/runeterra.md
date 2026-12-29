@@ -7689,303 +7689,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-esquadrao-policial — Esquadrão Policial
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Patrulha de rua de Piltover que fecha avenidas em dia de confusão, confere licenças de oficina e separa brigas de cais.
-**Aparência:** Três agentes de uniformes azuis bem abotoados, cassetetes de latão no cinto e lanternas brilhantes presas ao peito.
+**Papel:** Patrulha de turno fechado que tranca pontes de madeira quando dá briga de cais, confere alvará de galpão e despacha carroça suspeita sem fazer escândalo.
+**Aparência:** Três guardas baixos e parrudos de casaco cinza-chumbo com gola de feltro, quepe redondo de aba curta, apitos de latão no cordão e cassetete de peroba com tira de couro.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Pelotão de rua dos Guardiões de Piltover subordinado à xerife Caitlyn e a Vi; apoia o Policial Infiltrado e a Motoqueira da Justiça para cercar operações de Corina Veraza e de Jinx.
-**Voz:** Prática e coordenada, um faz as perguntas enquanto os outros dois conferem as saídas da esquina. Erguem a mão pedindo parada.
-**Fonte:** lor/set5/05PZ004
-- "Boa noite, pessoal. Todo mundo encostado na calçada com as mãos visíveis até a gente conferir essa carga."
+**Laços:** Atende às ordens de rua da xerife Caitlyn em Piltover; faz cobertura para o Policial Infiltrado e para a Motoqueira da Justiça quando cercam cargas ligadas a Corina Veraza ou às bagunças de Jinx.
+**Voz:** Sincronizada e sem pressa, um cobra o papel enquanto os outros dois já fecham os fundos da ruela. Bate o cassetete na palma aberta.
+**Fonte:** criação do jogo
+- "Encosta esse carrinho no meio-fio e abre a lona inteira. Se tiver só peixe salgado aí dentro, vocês seguem viagem em dois minutos."
 
 ## RUN-CRT-policial-infiltrado — Policial Infiltrado
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Agente disfarçado nas tavernas de fronteira que passa semanas fingindo ser contrabandista para mapear rotas de roubo hextec.
-**Aparência:** Homem comum de jaqueta surrada, boné puxado sobre os olhos e jeito relaxado demais para quem repara em cada entrada.
+**Papel:** Olheiro à paisana que bebe café frio nos botequins da divisa por semanas inteiras, fingindo despachar muamba para mapear desvios de peça cara.
+**Aparência:** Sujeito corcunda de costeletas ralas, colete marrom manchado de graxa, camisa xadrez sem botão no punho e um cachimbo apagado sempre mordido no canto da boca.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Agente disfarçado sob ordens diretas da xerife Caitlyn nas tavernas entre Piltover e Zaun; entrega informações cruciais à Arquivista da Delegacia para desmantelar a rede de Corina Veraza.
-**Voz:** Descontraída e cheia de gírias de rua, desconversa rápido quando alguém pergunta demais sobre o passado dele. Acende um fósforo.
-**Fonte:** lor/set5/05PZ009
-- "Eu só carrego caixa fechada e não leio etiqueta. Se o pagamento for em moeda limpa, a gente conversa no beco."
+**Laços:** Responde direto a Caitlyn sobre o movimento de fronteira entre Piltover e Zaun; passa anotação dobrada para a Arquivista da Delegacia desmontar os caminhos de Corina Veraza.
+**Voz:** Preguiçosa e cheia de piada de cais, muda de assunto toda vez que alguém pergunta de que porto veio. Cutuca o cachimbo com o dedão.
+**Fonte:** criação do jogo
+- "Eu não pergunto o que vai no engradado e o dono não pergunta meu sobrenome. Deixa a moeda no prato e me encontra atrás do guindaste."
 
 ## RUN-CRT-arquivista-da-delegacia — Arquivista da Delegacia
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Funcionária metódica que organiza fichários, provas apreendidas e relatórios antigos encontrando conexões que os detetives deixam passar.
-**Aparência:** Mulher de óculos de aro fino, mangas arregaçadas com protetor de tecido e pilha de pastas amarradas com barbante.
+**Papel:** Escrivã de memória afiada que empilha recibos de balsa, laudos mofados e carimbos falsos até achar o furo que os inspetores deixaram passar.
+**Aparência:** Mulher magra de cabelo crespo preso em lenço amarelo, avental jeans com lápis espetados no bolso do peito, dedeira de borracha azul e duas caixas de papelão presas sob o braço.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Analista minuciosa da delegacia central de Piltover que cruza pistas para Caitlyn, Vi e o Investigador Veterano; mapeia conexões entre os roubos de Corina, Mestra do Crime, e contrabandistas.
-**Voz:** Rápida e certeira, sabe a prateleira exata de cada caso de memória e detesta quando devolvem pasta fora de ordem. Abre um fichário.
-**Fonte:** lor/set5/05PZ012
-- "Esse mesmo carimbo falso apareceu num roubo no cais faz seis meses. Toma a pasta, e por favor devolve inteira hoje."
+**Laços:** Separa provas frias para Caitlyn e para o Investigador Veterano em Piltover; amarra pontas soltas entre contrabando de porto e os esquemas de Corina, Mestra do Crime.
+**Voz:** Curta e agitada, entrega o número da gaveta antes de o visitante acabar a frase e fecha a pasta se vê mão suja de óleo. Amarra o barbante com força.
+**Fonte:** criação do jogo
+- "Esse borrão de tinta verde saiu na mesma doca onde sumiram três caixas de válvula. Leva a cópia e devolve o original antes de fechar a porta."
 
 ## RUN-CRT-corina-mestra-do-crime — Corina, Mestra do Crime
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Articuladora implacável das estufas químicas que comanda roubos de precisão em Piltover usando flores tóxicas e chantagem.
-**Aparência:** Mulher elegante de casaco escuro com gola alta, luvas longas de couro e broche de flor química brilhando no peito.
+**Papel:** Mandante fria das estufas escondidas que banca assaltos cronometrados na cidade alta usando ervas sufocantes e cartas de chantagem.
+**Aparência:** Senhora esguia de cabelo grisalho bem curto, avental de lona encerada cor de cobre sobre vestido de linho bege, tesoura de poda prateada no cinto e botas limpas até demais para quem lida com terra.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Corina Veraza no auge de suas operações clandestinas em Piltover e Zaun; desafia abertamente Caitlyn, Vi e o Esquadrão Policial enquanto usa estufas venenosas para encurralar rivais químicos.
-**Voz:** Macia e calculista, trata assaltos milionários como arranjos de jardim bem podados. Ajeita uma pétala no punho.
-**Fonte:** lor/set5/05PZ014
-- "A polícia olha para a porta da frente enquanto minhas raízes já abriram o cofre por baixo. Que previsível."
+**Laços:** Mostra a face mais pesada de Corina Veraza entre os subsolos de Zaun e os cofres de Piltover; tira o sono de Caitlyn e do Esquadrão Policial enquanto aperta rivais com suas misturas de estufa.
+**Voz:** Calma de jardineira que gosta de ver mato cortado rente, trata prejuízo de milhão como poda necessária. Limpa um talo seco da barra do avental.
+**Fonte:** criação do jogo
+- "A guarda trancou a grade da frente com cadeado novo e esqueceu a tubulação de drenagem. Não dá nem gosto roubar gente tão apressada."
 
 ## RUN-CRT-motoqueira-da-justica — Motoqueira da Justiça
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Patrulheira veloz das avenidas elevadas que persegue fugitivos em sua máquina hextec de duas rodas sem perder uma curva.
-**Aparência:** Jovem de jaqueta azul reforçada, óculos de vento abaixados, capacete leve e luvas gastas de segurar o guidão.
+**Papel:** Batedora veloz das rampas elevadas que corta quarteirão num triciclo a vapor de duas rodas grandes para fechar saída de ladrão antes do cais.
+**Aparência:** Mulher atarracada de trança grossa castanha jogada no peito, colete vermelho de couro duro, luvas sem dedo manchadas de óleo e lenço de poeira caído no pescoço.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Patrulheira motorizada dos Guardiões de Piltover fiel a Caitlyn e Vi; persegue ladrões hextec pelas avenidas elevadas e fecha rotas de fuga montadas pelos capangas de Corina Veraza.
-**Voz:** Acelerada e cheia de confiança, fala por cima do ronco do motor e nunca desliga a ignição parada no semáforo. Acelera o punho.
-**Fonte:** lor/set5/05PZ015
-- "Se o ladrão pegou a ponte sul, eu corto pela rampa dos guindastes e chego antes dele! Abre caminho!"
+**Laços:** Corre pelos corredores altos de Piltover a mando de Caitlyn; fecha fugas armadas pelo bando de Corina Veraza entre os elevadores de carga e as pontes estreitas.
+**Voz:** Ofegante e direta, solta aviso gritando por cima da descarga quente antes de arrancar de novo. Bate com a chave inglesa na lateral do tanque.
+**Fonte:** criação do jogo
+- "Segura o tráfego na comporta dos guindastes! Se eu descer pela ladeira da tanoaria agora, pego essa carroça ainda na primeira curva."
 
 ## RUN-CRT-financista-dos-ferros — Financista dos Ferros
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Contador e negociador do clã Ferros que aprova crédito para oficinas promissoras e cobra juros pesados no dia exato.
-**Aparência:** Homem alinhado de terno cinza sob medida, relógio de bolso em corrente de prata e pasta de couro trancada a chave.
+**Papel:** Cobrador de terno engomado que abre crédito para inventores sem berço e toma a oficina inteira na mesma tarde em que a parcela atrasa.
+**Aparência:** Homem pálido de nariz afilado e bigode raspado, terno risca-de-giz cor de café, capa de chuva dobrada no braço e maleta chata de alumínio com fecho de segredo.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Negociador frio do Clã Ferros em Piltover sob a direção de Albus Ferros e sob a vigilância cortante de Camille; controla contratos de oficinas jovens ligadas aos avanços de Jayce.
-**Voz:** Seca e cortês, sorri sem calor enquanto lê contratos em voz baixa. Bate a ponta da caneta no livro-caixa.
-**Fonte:** lor/set5/05PZ024
-- "Sua ideia é ótima, mas o prazo venceu ontem ao meio-dia. Assine o aditivo ou recolhemos as bancadas hoje."
+**Laços:** Gerencia empréstimos da casa mercantil de Albus Ferros em Piltover sob o olhar gelado de Camille; mantém rédea curta sobre projetos novos que orbitam as pesquisas de Jayce.
+**Voz:** Educada até doer, fala sobre juros e penhora como quem comenta previsão de chuva boa. Estala o fecho da maleta ao fechar o contrato.
+**Fonte:** criação do jogo
+- "Seu protótipo é simpático, meu caro, mas o banco não aceita elogio em lugar de moeda. Assine a entrega do torno ou chamo o oficial."
 
 ## RUN-CRT-chefe-da-forja — Chefe da Forja
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Supervisor experiente das fundições hextec que coordena turnos de caldeira e não aceita peça saindo fora da medida.
-**Aparência:** Homem corpulento de camisa arregaçada, luvas grossas de couro chamuscado e trena metálica presa no cinto largo.
+**Papel:** Contramestre de fundição que controla turnos de forno, apita parada na hora do risco e não deixa peça empenada sair pelo portão da fábrica.
+**Aparência:** Homem careca de antebraços queimados de faísca, macacão verde-escuro aberto até o peito, avental grosso de amianto cinza e um paquímetro pesado enfiado no bolso lateral.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Supervisor rigoroso das fundições hextec de Piltover ligadas aos projetos de Jayce e aos investimentos de Albus Ferros; coordena entregas seguras junto ao Portador Hextec.
-**Voz:** Forte e direta, acostumada a ser ouvida acima do martelo a vapor sem precisar perder a calma. Aponta o medidor de pressão.
-**Fonte:** lor/set5/05PZ025
-- "Baixa esse vapor dois pontos antes de abrir o molde! Quero todo mundo voltando para casa com os dez dedos inteiros."
+**Laços:** Coordena o aço que sai das forjas de Piltover financiadas por Albus Ferros para os testes de Jayce; só libera remessa selada na mão do Portador Hextec.
+**Voz:** Grave e de comando de galpão, acostumada a atravessar chiado de caldeira sem perder o ritmo. Bate o paquímetro na borda da bigorna.
+**Fonte:** criação do jogo
+- "Desliga esse fole e espera o manômetro cair! Prefiro entregar meia hora atrasado do que explicar braço queimado pro médico da doca."
 
 ## RUN-CRT-cruza-ceu-dos-ferros — Cruza-céu dos Ferros
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Mensageiro aéreo do clã Ferros que atravessa o Platô usando cabos e propulsores leves para entregar documentos sigilosos.
-**Aparência:** Rapaz esguio de macacão azul ajustado, ganchos de latão presos nos antebraços e mochila selada contra chuva.
+**Papel:** Estafeta acrobático que desliza em cabos de aço esticados entre telhados e torres de guindaste levando carta lacrada antes de a chuva estragar o papel.
+**Aparência:** Moço baixinho de cabelo espetado tingido de branco nas pontas, jaqueta curta de lona mostarda com arreio de escalada, sapatilhas de borracha grossa e tubo de lata nas costas.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Mensageiro aéreo de confiança do Clã Ferros em Piltover que serve a Albus Ferros e Camille; atravessa o Platô levando ordens sigilosas acima das rondas dos Guardiões de Caitlyn.
-**Voz:** Ligeira e prática, checa o vento antes de responder e detesta atraso na assinatura do recibo. Confere a trava do cabo.
-**Fonte:** lor/set5/05PZ028
-- "Assina aqui no rodapé que eu tenho mais três torres antes da chuva fechar. O clã não paga por entrega morna."
+**Laços:** Atende às encomendas urgentes da casa de Albus Ferros e de Camille em Piltover; corta por cima das barreiras erguidas pelos patrulheiros de Caitlyn sem pedir licença.
+**Voz:** Apressada e prática, mede a rajada do vento com o dedo molhado e nunca fica para ouvir fofoca de recepção. Trava a roldana no mosquetão.
+**Fonte:** criação do jogo
+- "Risca o nome nessa linha que eu tenho mais dois galpões antes do nevoeiro fechar o cabo. Recado molhado não paga meu almoço."
 
 ## RUN-CRT-portador-hextec — Portador Hextec
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Técnico de manutenção que transporta núcleos hextec estabilizados em maletas blindadas entre os laboratórios e o porto.
-**Aparência:** Homem de jaleco reforçado com placas de cobre, luvas isolantes grossas e maleta pesada acorrentada ao pulso.
+**Papel:** Estivador especializado em carga instável que leva cilindros energizados do forno até o pier em caixas forradas de cortiça e chumbo.
+**Aparência:** Homem corpulento de barba cerrada, camisa de flanela bege suada no colarinho, avental de borracha preta com bolsos de chave e um carrinho de mão reforçado com correias.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Técnico encarregado do transporte de núcleos hextec entre as fundições do Chefe da Forja, os laboratórios de Jayce e os cofres do Clã Ferros; alvo constante de ladrões de Zaun.
-**Voz:** Cautelosa e meio tensa, pede espaço no corredor e fica nervoso com qualquer esbarrão. Segura a alça com as duas mãos.
-**Fonte:** lor/set5/05PZ029
-- "Com licença, carga sensível passando! Se alguém tropeçar nesta maleta, o quarteirão inteiro fica sem luz até amanhã."
+**Laços:** Ponte diária entre a fundição do Chefe da Forja e as bancadas de Jayce em Piltover; anda sempre de olho vivo contra grupos de Zaun que tentam aliviar a carga no meio da rua.
+**Voz:** Tensa e educada à força, abre passagem sem gritar para não assustar carregador desastrado. Testa o aperto das correias antes de cada degrau.
+**Fonte:** criação do jogo
+- "Abre o corredor, fazendo favor! Se uma caixa dessas tombar na escada, o bairro inteiro passa a noite comendo peixe cru no escuro."
 
 ## RUN-CRT-albus-ferros — Albus Ferros
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: A · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Dirigente veterano da casa Ferros que administra contratos de mineração hextec e garante a influência da família no conselho.
-**Aparência:** Senhor impecável de bengala de ponta metálica, barba cinzenta bem aparada e sobretudo escuro com botões de cristal.
+**Papel:** Velho magnata das casas altas que controla licenças de jazida, dita preço de transporte e puxa os cordões do conselho sem sujar o punho.
+**Aparência:** Idoso magro e muito bem penteado, jaquetão cinza-pérola sem brasão, lenço bordô no pescoço e um par de óculos de leitura pendurado em cordão de ouro velho.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Dirigente veterano do Clã Ferros em Piltover e figura de peso ao lado de Camille e Stevan Ferros; articula contratos de mineração com o Conselho e pressiona a autonomia de Jayce e Heimerdinger.
-**Voz:** Fria e pausada, nunca levanta o tom porque sabe que uma assinatura dele vale mais do que qualquer grito. Apoia as mãos na bengala.
-**Fonte:** lor/set5/05PZ031
-- "Progresso sem disciplina vira prejuízo rápido. Nossa casa financia resultados, não discursos inflamados."
+**Laços:** Dá as cartas nos negócios de Piltover junto de Camille; aperta o orçamento do conselho e cobra resultado rápido das oficinas de Jayce e Heimerdinger.
+**Voz:** Mansa e econômica, nunca repete ordem porque uma nota dele no rodapé cancela embarque inteiro. Limpa a lente com o canto do lenço.
+**Fonte:** criação do jogo
+- "Invenção bonita não paga frete nem segura greve no cais. Tragam números que fechem no azul e a nossa casa assina o barco."
 
 ## RUN-CRT-raxinim-fedorento — Raxinim Fedorento
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Roedor urbano teimoso que revira lixeiras de oficinas químicas atrás de restos de lanche e espanta guardas com seu cheiro terrível.
-**Aparência:** Bicho gordo de pelo cinza emaranhado, focinho manchado de óleo e cauda listrada sempre erguida em sinal de alerta.
+**Papel:** Bicho atrevido de sarjeta que abre lata de lixo de oficina com o focinho e afugenta fiscal e cachorro com uma rajada de cheiro de alho podre.
+**Aparência:** Animal gorducho de perna curta, pelo castanho manchado de fuligem, orelha esquerda mastigada de briga e uma cauda felpuda listrada de branco que aponta pra cima quando encrespado.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Roedor urbano teimoso que infesta becos de oficinas químicas entre Piltover e Zaun; dá dor de cabeça aos Guardiões de Caitlyn e vive longe dos bandos treinados pela Raxinim Grandona.
-**Voz:** Não fala; guincha irritado quando alguém tenta tirar uma tampa de lata da sua frente e bate as patas no chão. Ergue a cauda.
-**Fonte:** lor/set5/05PZ035
-- "(Derruba a lata de lixo com barulho, abocanha meio pão duro e foge pelo bueiro deixando uma nuvem azeda para trás.)"
+**Laços:** Faz estrada entre bueiros de Piltover e Zaun tirando a paciência das patrulhas de Caitlyn; mantém distância respeitosa dos bandos mais violentos da Raxinim Grandona.
+**Voz:** Não fala; solta um assobio rouco quando alguém bate o pé perto do seu achado e vira as costas devagar. Empurra a tampa de lata com a cabeça.
+**Fonte:** criação do jogo
+- "(Enfia a cara num barril de resto de peixe, vira o balde no sapato do guarda e some na manilha deixando o beco inteiro chorando.)"
 
 ## RUN-CRT-errante-das-ruinas — Errante das Ruínas
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Nômade experiente que atravessa cidades soterradas de Shurima trocando água fresca por peças de bronze achadas na areia.
-**Aparência:** Homem curtido de sol com túnica rasgada cor de ocre, cantil grande de pele e cajado com gancho na ponta.
+**Papel:** Andarilho calejado do deserto seco que resgata dobradiça, copo e placa velha das casas soterradas para trocar por água de cacimba e sal.
+**Aparência:** Homem seco de barba branca aparada curta, turbante de pano azul desbotado, túnica sem mangas cor de tijolo e um cesto de vime preso com tiras de couro às costas.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Nômade das cidades soterradas de Shurima que observa de longe o choque entre o império de Azir e os seguidores de Xerath; troca água por peças de bronze com viajantes de Vekaura e Nashramae.
-**Voz:** Calma e econômica, só conversa depois de dividir um gole d'água na sombra. Bate a areia das sandálias.
-**Fonte:** lor/set5/05SH002
-- "Não siga trilha nenhuma depois que o vento apagar as pegadas da manhã. Espere o sol baixar e olhe as pedras altas."
+**Laços:** Cruza as fronteiras de Shurima vendendo ferro velho entre Vekaura e Nashramae; evita se meter no meio da briga de Azir contra os partidários de Xerath.
+**Voz:** Baixa e medida, só abre conversa longa depois de aceitar um gole na sombra do muro. Sacode a areia de dentro da sandália.
+**Fonte:** criação do jogo
+- "O vento apaga qualquer rastro antes do meio-dia. Quando o sol ficar a pique, descansa atrás da laje e só anda quando a sombra esticar."
 
 ## RUN-CRT-devoto-eterno — Devoto Eterno
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Peregrino teimoso que acende lamparinas diante de obeliscos quebrados todos os dias, faça tempestade de areia ou calor extremo.
-**Aparência:** Homem magro de manto branco encardido, joelhos calejados de ajoelhar na pedra e jarra pequena de óleo pendurada no braço.
+**Papel:** Zelador fanático que enche lamparina de azeite barato diante de colunas quebradas todo fim de tarde, mesmo quando o vento sopra areia nos olhos.
+**Aparência:** Rapaz calvo e esquelético de pele ressecada, camisa de algodão amarelada até o joelho, cinto de corda com três bilhas de barro e joelheiras de pano grosso remendadas.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Peregrino fervoroso dos obeliscos de Shurima seduzido pelo poder arcano de Xerath; despreza a autoridade de Azir e Nasus e guia novos seguidores como a Arauta do Mago.
-**Voz:** Mansa e persistente, responde a zombarias com um sorriso tranquilo e continua limpando o altar. Ajeita o pavio da lamparina.
-**Fonte:** lor/set5/05SH011
-- "A pedra não esquece quem cuidou dela no tempo seco. Enquanto eu puder andar, essa chama não apaga."
+**Laços:** Deixou a obediência a Azir e Nasus para acender altares em nome de Xerath em Shurima; aponta o caminho aos recrutas que acompanham a Arauta do Mago.
+**Voz:** Serena e teimosa, ignora piada de carregador e segue raspando a cinza do pavio. Sopra o pó de cima do gargalo de barro.
+**Fonte:** criação do jogo
+- "Quem zomba hoje é o mesmo que procura abrigo aqui quando a ventania fecha a estrada. Enquanto houver azeite, a vela fica acesa."
 
 ## RUN-CRT-vidente-das-areias — Vidente das Areias
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batedora mística que espalha areia fina sobre o mapa de couro para localizar caravanas perdidas e poços escondidos.
-**Aparência:** Mulher esguia de véu dourado preso ao ombro, pulseiras largas de latão e bolsa cheia de areia clara na cintura.
+**Papel:** Guia de duna que sente a umidade escondida pela forma como a areia escorre entre os dedos, apontando cacimba seca ou poço cheio para caravana perdida.
+**Aparência:** Mulher alta de tranças grossas com búzios amarrados, xale cinza-claro jogado sobre o ombro, calça folgada verde-seco e uma peneira pequena de latão pendurada no punho.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Batedora mística das dunas de Shurima ligada aos ritos antigos do deserto respeitados por Taliyah e Zilean; localiza poços seguros longe das emboscadas de Xerath e dos Xer'Sai.
-**Voz:** Clara e segura, prefere apontar o rumo exato no chão a explicar como sabe onde a água está. Deixa a areia cair em fio.
-**Fonte:** lor/set5/05SH015
-- "Dois dias a sudoeste existe um poço coberto por tábuas velhas. Levem corda comprida que a água está funda."
+**Laços:** Respeita os caminhos velhos de Taliyah e Zilean pelas terras quentes de Shurima; traça desvios para evitar tanto as emboscadas de Xerath quanto os ninhos do deserto fundo.
+**Voz:** Objetiva e serena, prefere riscar o mapa direto no chão a contar história de como aprendeu o truque. Bate o aro da peneira no joelho.
+**Fonte:** criação do jogo
+- "Tem cisterna funda sob aquelas duas tábuas tortas a leste da pedra cinza. Levem balde com corda boa que o braço sozinho não alcança."
 
 ## RUN-CRT-acolito-ruinoso — Acólito Ruinoso
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Estudioso desiludido das ruínas antigas que coleta fragmentos proibidos no deserto para provar que o império nunca devia ter voltado.
-**Aparência:** Homem jovem de capuz escuro poeirento, mãos manchadas de fuligem e caixa de ferro presa sob o braço.
+**Papel:** Pesquisador ressentido que junta caco quebrado e pergaminho queimado para lembrar às vilas o custo real de erguer coluna dourada sobre osso alheio.
+**Aparência:** Homem jovem de barba rala e olhos cansados, colete sem mangas cor de carvão sobre camisa branca suja, luvas de tecido fino e um cofre pequeno de chapa rebitada.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Estudioso amargurado de Shurima recrutado para a causa destrutiva de Xerath contra o retorno do Disco Solar; enfrenta patrulhas de Azir e evita o julgamento implacável de Nasus.
-**Voz:** Seca e amarga, fala rápido como quem espera ser expulso do pátio antes de terminar o aviso. Bate na tampa da caixa.
-**Fonte:** lor/set5/05SH016
-- "Vocês aplaudem colunas douradas e esquecem o que ficou enterrado debaixo delas. Eu guardei a prova para ninguém fingir surpresa."
+**Laços:** Tomou partido de Xerath contra o reinado de Azir em Shurima; foge das buscas de Nasus enquanto esconde documentos antigos entre as barracas do oásis.
+**Voz:** Amarga e apressada, fala de dente cerrado como quem já foi posto pra correr de três pátios no mesmo mês. Bate os nós dos dedos no cofre.
+**Fonte:** criação do jogo
+- "Todo mundo bate palma pra obelisco pintado e finge que não sabe quem foi soterrado embaixo. Eu trouxe o registro pra ninguém esquecer."
 
 ## RUN-CRT-arauta-do-mago — Arauta do Mago
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Mensageira veloz que percorre os oásis anunciando a passagem de conjuradores errantes e cobrando abrigo em nome deles.
-**Aparência:** Moça de capa azul desbotada pelo sol, cajado curto com anéis metálicos e botas leves gastas de tanta estrada.
+**Papel:** Pregoeira ligeira que chega aos oásis antes da comitiva gritando exigência de abrigo, feno e água limpa para quem vem logo atrás.
+**Aparência:** Moça magra de rosto queimado de sol, lenço laranja enrolado na testa, bata solta cor de areia e um bastão fino de cobre com dois sinetes barulhentos na ponta.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Mensageira veloz a serviço de Xerath nos oásis de Shurima; anuncia a chegada do usurpador ao lado do Acólito Ruinoso e intimida vilas que ainda juram lealdade a Azir.
-**Voz:** Alta e cortante, chega na praça já falando para juntar ouvintes antes de o calor esvaziar a rua. Bate os anéis do cajado.
-**Fonte:** lor/set5/05SH017
-- "Abram espaço na cisterna e tragam pão fresco! O mestre atravessa a serra antes da noite e não gosta de espera."
+**Laços:** Corre a serviço de Xerath junto ao Acólito Ruinoso pelas praças de Shurima; pressiona chefes de cisterna que ainda pagam tributo a Azir.
+**Voz:** Fina e mandona, já começa a berrar aviso antes de descer do burro para juntar gente curiosa. Chacoalha o bastão duas vezes.
+**Fonte:** criação do jogo
+- "Esvaziem o galpão da sombra e encham os odres agora! O mestre vira a duna antes da lua subir e não tolera porta trancada."
 
 ## RUN-CRT-vigilante-das-ilhas — Vigilante das Ilhas
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Sentinela solitária dos recifes de Helia que mantém faróis de pedra-relíquia acesos para afastar a Névoa das embarcações.
-**Aparência:** Mulher alerta de capa branca manchada de sal, pistola de pedra-relíquia no coldre e olhos atentos voltados para o mar.
+**Papel:** Vigia teimosa de recife enevoado que raspa craca das lentes de farol toda tarde e guia barco desgovernado para fora das pedras molhadas.
+**Aparência:** Mulher robusta de cabelo grisalho cortado rente à orelha, capa de oleado amarelo desbotado, galochas altas e uma espingarda curta de sal e vidro aceso no ombro.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Sentinela da Luz solitária estacionada perto dos recifes de Helia em apoio à causa de Lucian, Senna e Gwen; mantém faróis de pedra-relíquia acesos contra avanços da frota de Viego.
-**Voz:** Rápida e prática, fala sem perder o horizonte de vista e dá instruções claras a qualquer barco que encoste. Recarrega o núcleo claro.
-**Fonte:** lor/set5/05SI004
-- "Mantenham o casco dentro da faixa iluminada e não parem o remo! A névoa sobe depressa quando a maré vira."
+**Laços:** Guarda os faróis costeiros nas Ilhas das Sombras em sintonia com Lucian, Senna e Gwen; tenta dar folga às tripulações que escapam dos navios de Viego.
+**Voz:** Seca e alerta, responde olhando direto pro horizonte em vez de pro rosto de quem pergunta. Enxuga a lente do farol com a manga.
+**Fonte:** criação do jogo
+- "Fiquem na risca clara e não larguem o remo no meio da virada! Quando essa fumaça fria desce, até bússola boa resolve mentir."
 
 ## RUN-CRT-sentinela-ixtalense — Sentinela Ixtalense
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guardiã vinda das matas de Ixtal que combina técnicas elementais com armas de luz para limpar cais tomados pela Ruína.
-**Aparência:** Guerreira ágil de manto branco e dourado com adornos verdes, lâmina curva luminosa e expressão serena em meio à névoa.
+**Papel:** Batedora vinda das matas úmidas de Ixtal que junta água, vento e faísca clara em cortes curtos para limpar vielas tomadas pelo mofo e pelos espectros.
+**Aparência:** Mulher ágil de tranças presas com contas de barro verde, gibão curto de couro cinzento, faixas nos antebraços e um facão curvo de lâmina polida que brilha sob neblina.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Guerreira vinda das selvas de Ixtal que se uniu aos Sentinelas da Luz de Lucian e Senna durante a Ruína; combina armas de luz com técnicas elementais para repelir Hecarim e Thresh.
-**Voz:** Precisa e calma, observa o terreno antes de agir e evita desperdício de munição. Gira a lâmina clara no pulso.
-**Fonte:** lor/set5/05SI008
-- "A névoa corre pelos becos baixos como água de chuva. Fechem a esquina de cima que eu empurro o resto para o mar."
+**Laços:** Deixou as florestas de Ixtal para se juntar aos Sentinelas da Luz de Lucian e Senna nas Ilhas das Sombras; segura becos estreitos contra as avançadas de Hecarim e Thresh.
+**Voz:** Pausada e econômica, observa a direção do vento no telhado antes de puxar a arma. Passa uma pedra úmida no fio do facão.
+**Fonte:** criação do jogo
+- "O nevoeiro tá escorrendo pelo beco de baixo feito enxurrada. Tranquem o portão de cima que eu varro o resto pro mar."
 
 ## RUN-CRT-dess-e-ada — Dess e Ada
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Dupla de artilheiras sentinelas que opera um canhão de luz montado em tripé, cobrindo retiradas nas praias arruinadas.
-**Aparência:** Duas mulheres de capas claras chamuscadas, óculos de proteção erguidos na testa e cintos cheios de cristais de reposição.
+**Papel:** Dupla de artilheiras de praia que carrega um canhãozinho de luz num tripé enferrujado, abrindo faixa clara para morador correr até os botes.
+**Aparência:** Duas amigas bem diferentes: uma alta de jaquetão marrom e lenço na testa, outra baixinha de macacão azul remendado, ambas carregando bolsas de lona cheias de cristais embrulhados em palha.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Dupla de artilheiras dos Sentinelas da Luz aliada de Lucian, Senna e Akshan nas costas arruinadas de Helia; cobre a retirada de civis diante da Hoste da Névoa Negra de Viego.
-**Voz:** Entrosada e cheia de piada seca no meio do perigo, uma corrige a mira enquanto a outra dispara. Trava o cristal no trilho.
-**Fonte:** lor/set5/05SI010
-- "Três graus para a esquerda, Ada — não, a outra esquerda! Segura o ombro que essa carga vai clarear a praia inteira."
+**Laços:** Operam artilharia leve para os Sentinelas da Luz ao lado de Lucian, Senna e Akshan nas Ilhas das Sombras; cobrem evacuações quando as forças de Viego atacam a praia.
+**Voz:** Ágil e cheia de provocação mútua, uma acerta a manivela reclamando enquanto a outra bate o pino de trava. Aperta a porca do tripé.
+**Fonte:** criação do jogo
+- "Gira um pouco pra direita — a minha direita, criatura! Firma a botina na areia que esse tiro vai acordar até peixe dormindo."
 
 ## RUN-CRT-sentinela-prodigio — Sentinela Prodígio
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Recruta talentosa das Sentinelas da Luz que acerta alvos em movimento com facilidade mas ainda precisa aprender a não avançar sozinha.
-**Aparência:** Jovem de uniforme branco impecável, duas pistolas de pedra-relíquia leves e sorriso confiante demais para a idade.
+**Papel:** Novata rápida no gatilho que acerta vulto correndo no escuro com facilidade, mas precisa de puxão de orelha todo dia pra não invadir armazém sozinha.
+**Aparência:** Garota esguia de rosto manchado de graxa, cabelo castanho em rabo de cavalo desalinhado, colete de lona creme cheio de bolso, uma garrucha curta e um saquinho de esferas de cal no cinto.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Recruta talentosa formada sob o comando de Senna e Lucian nos Sentinelas da Luz; trabalha ao lado de Dess e Ada e precisa conter o ímpeto ao encarar espectros de Thresh.
-**Voz:** Viva e impaciente, responde antes de o veterano terminar a ordem e já está correndo para o telhado. Gira a pistola no dedo.
-**Fonte:** lor/set5/05SI011
-- "Relaxa, eu já derrubei quatro espectros antes do café! Me cobre da ponte que eu limpo o galpão em dois minutos."
+**Laços:** Treina sob o olhar impaciente de Senna e Lucian nos Sentinelas da Luz nas Ilhas das Sombras; troca piada com Dess e Ada e tenta não se afobar frente aos mortos de Thresh.
+**Voz:** Acelerada e petulante, termina a frase já na metade da escada de corda. Dá dois tapas secos no coldre.
+**Fonte:** criação do jogo
+- "Deixa comigo que já limpei dois trapiches antes da maré subir! Segura a porta de baixo que em cinco minutos eu desço com o sinal."
 
 ## RUN-CRT-sentinela-solari — Sentinela Solari
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guerreiro de Targon que trocou o posto na montanha pela caçada à Névoa usando escudo solar e lâmina de luz.
-**Aparência:** Homem largo de couraça clara com emblema do sol, capa branca suja de cinza e espada larga reluzente.
+**Papel:** Guerreiro montanhês que desceu de costas largas para o mar enevoado trazendo um broquel espelhado e espada pesada para quebrar o frio da costa.
+**Aparência:** Homem maduro de ombros quadrados, barba castanha cheia, gibão de couro avermelhado com placa de bronze batido no peito e um escudo redondo gasto de pancada.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Ordem Solari (`mana`)
-**Laços:** Combatente de Monte Targon que deixou os degraus do templo de Leona para lutar com Lucian, Senna e Gwen nos Sentinelas da Luz contra a expansão da Névoa Negra.
-**Voz:** Firme e solene, trata cada patrulha na costa amaldiçoada como dever simples de proteger quem não pode lutar. Ergue o escudo.
-**Fonte:** lor/set5/05SI012
-- "Mesmo onde o sol não rompe as nuvens, a luz ainda corta essa fumaça. Fiquem atrás do meu escudo e avancem juntos."
+**Laços:** Trocou as vigílias de Monte Targon sob Leona pelo combate nos Sentinelas da Luz com Lucian, Senna e Gwen nas Ilhas das Sombras.
+**Voz:** Pesada e tranquila, fala como quem segura tábua de barraca no meio da ventania para ninguém correr errado. Bate o punho na alça do escudo.
+**Fonte:** criação do jogo
+- "A nuvem tá fechada mas a chapa ainda reflete brasa. Encosta ombro no ombro comigo e não larga o passo até o bote."
 
 ## RUN-CRT-guardioes-da-nevoa — Guardiões da Névoa
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Pelotão de sentinelas veteranas que monta barreiras portáteis nos portos atacados para dar tempo de os civis embarcarem.
-**Aparência:** Quatro combatentes de capas brancas rasgadas, lanternas de luz forte no peito e lanças de pedra-relíquia alinhadas.
+**Papel:** Esquadra veterana de evacuação que monta tapume com lanterna forte na boca dos trapiches, segurando o tumulto enquanto a gente do porto embarca.
+**Aparência:** Quatro combatentes de roupa de trabalho tingida de cinza, capacetes de cobre amassados, lampiões a gás presos na alça do ombro e arpões de haste comprida em riste.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Pelotão veterano dos Sentinelas da Luz coordenado por Lucian e Senna nos portos sitiados pela Ruína; ergue barreiras de luz ao lado da Sentinela Buhru para salvar moradores de Viego.
-**Voz:** Seca e disciplinada, dão ordens curtas para organizar a fila dos barcos sem deixar o pânico tomar o cais. Fincam as lanças.
-**Fonte:** lor/set5/05SI013
-- "Primeiro as crianças e os feridos no bote maior! A barreira segura por dez minutos, então ninguém volte para pegar mala."
+**Laços:** Obedecem às ordens de cais de Lucian e Senna nos Sentinelas da Luz nas Ilhas das Sombras; fecham pontões junto à Sentinela Buhru contra os assaltos de Viego.
+**Voz:** Objetiva e treinada, cortam gritaria na fila sem ofender ninguém porque o relógio tá correndo. Fincam a base dos arpões no tablado.
+**Fonte:** criação do jogo
+- "Velho e criança no bote de bombordo primeiro! Essa cerca aguenta pouco, então larga o baú de roupa e pula logo."
 
 ## RUN-CRT-sentinela-buhru — Sentinela Buhru
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Sacerdotisa das ilhas da Serpente que une a fé de Nagacáburos às armas de luz para expulsar espectros dos becos portuários.
-**Aparência:** Mulher forte de tatuagens claras nos braços, manto branco ajustado sobre trajes buhru e ídolo luminoso preso ao cinturão.
+**Papel:** Sacerdotisa de porto que mistura ritos de Nagacáburos com lanterna clara de bordo para mandar assombração de volta pro fundo do mar.
+**Aparência:** Mulher alta e risonha de cabeça raspada, saia larga de pano listrado com barra presa na coxa, colar de ossos de tartaruga e um sino pequeno de bronze amarrado ao pulso.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Sacerdotisa de Águas de Sentina alinhada aos ensinamentos de Illaoi e recrutada pelos Sentinelas da Luz de Lucian e Senna; expulsa espectros de Hecarim e Viego dos becos do cais.
-**Voz:** Alta e vibrante, ri na cara da névoa e empurra medrosos de volta à ação com um tapa no ombro. Ergue o ídolo brilhante.
-**Fonte:** lor/set5/05SI015
-- "Morto que não aceita descansar atrapalha a vida de todo mundo! Pega um remo ou uma lanterna e sai da parede."
+**Laços:** Veio de Águas de Sentina na escola de Illaoi e reforça os Sentinelas da Luz de Lucian e Senna nas Ilhas das Sombras; enxota espectros de Hecarim e Viego dos trapiches.
+**Voz:** Alta e bem-humorada, não deixa medo tomar o grupo e acorda marujo travado com um tapão nas costas. Sacode o sino de bronze duas vezes.
+**Fonte:** criação do jogo
+- "Fantasma molenga só atrasa serviço de porto! Pega um remo e ajuda a empurrar essa barca antes que a onda vire."
 
 ## RUN-CRT-byrdo-tocante-de-sinos — Byrdo, Tocante de Sinos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Mensageiro gentil das florestas yordles que carrega sinos de bronze para reunir viajantes perdidos e acalmar bichos assustados.
-**Aparência:** Criatura baixa e acolhedora de chapéu cônico, manto quente cheio de sininhos pendurados e cajado curvo de madeira clara.
+**Papel:** Recadista miúdo das matas escondidas que amarra guizos nos galhos baixos para guiar viajante perdido até a clareira e acalmar animal arisco.
+**Aparência:** Ser baixo de barba fofa castanha, boina de lã verde, casaco de botões desiguais com bolsos cheios de barbante e um bastão curto com dois guizos opacos pendurados.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Mensageiro gentil de Bandópolis que segue o eco dos sinos celestes de Bardo ao lado de Maduli e Paparo, o Grande; acalma criaturas perdidas longe das brigas de portos humanos.
-**Voz:** Suave e cantarolada, mistura notas de sino no meio das frases como se estivesse sempre no começo de uma música. Balança o cajado.
-**Fonte:** lor/set6/06BC026
-- "Quando a trilha sumir na neblina, escute o sino pequeno. Ele nunca aponta para o barranco."
+**Laços:** Segue as trilhas marcadas pelos ecos de Bardo em Bandópolis junto de Maduli, Guarda do Portão, e de Paparo, o Grande; ajuda bicho assustado longe da gritaria dos portos.
+**Voz:** Mansa e picotada, mistura tilintar de guizo no meio do aviso como quem brinca de esconde-esconde. Dá uma batidinha no bastão.
+**Fonte:** criação do jogo
+- "Quando o mato fechar na sua cara, segue só o som fininho. Ele nunca te empurra pra cima do barranco molhado."
 
 ## RUN-CRT-maduli-guarda-do-portao — Maduli, Guarda do Portão
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Porteiro grandalhão e paciente que vigia passagens antigas entre clareiras e só abre o arco para quem respeita o lugar.
-**Aparência:** Figura corpulenta de chifres largos decorados com sinos, capa pesada de lã e chave enorme pendurada na cintura.
+**Papel:** Porteiro largo e paciente dos arcos de pedra que vigia passagem antiga entre bosques e só destrava o trinco para quem chega sem barulho nem arma na mão.
+**Aparência:** Figura corpulenta de pelos curtos cor de tabaco, avental grosso de couro com costuras amarelas, sandálias de corda e uma tranca de madeira maciça pendurada no ombro como remo.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Guardião paciente das passagens antigas de Bandópolis sintonizado com os sinais de Bardo e Norra; abre caminhos para Byrdo e barra intrusos gananciosos vindos de fora das clareiras.
-**Voz:** Grave e mansa, fala devagar como quem tem o dia inteiro para conferir se o visitante veio em paz. Apoia as mãos na tranca.
-**Fonte:** lor/set6/06BC031
-- "Limpe o barro das botas e guarde as armas antes de cruzar o arco. Aqui dentro ninguém precisa brigar por espaço."
+**Laços:** Vigia antigo das passagens de Bandópolis em acordo com Bardo e Norra; abre passagem livre para Byrdo, Tocante de Sinos, e fecha a cara pra intruso espertinho.
+**Voz:** Rouca e calma, sem pressa nenhuma para julgar se o viajante merece entrar ou dormir na chuva. Apoia o queixo na tranca pesada.
+**Fonte:** criação do jogo
+- "Raspa a lama da sola e guarda a faca na mochila antes de pisar no arco. Aqui dentro ninguém paga pedágio com briga."
 
 ## RUN-CRT-paparo-o-grande — Paparo, o Grande
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
