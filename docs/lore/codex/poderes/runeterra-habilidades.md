@@ -1708,178 +1708,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-ivern-semente-engatilhada — Semente Engatilhada (Ivern E)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 3 · rank: B · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ivern atira uma vagem luminosa que envolve um aliado ou a si mesmo numa casca firme de cortiça e folhas. Logo depois a semente explode em pólen espinhoso, machucando e segurando o passo dos inimigos encostados — ou renovando a casca se ninguém estiver ali.
-**Custo e limite:** O estouro alcança apenas quem gruda no protegido; inimigos atentos esperam a casca murchar a meia distância antes de voltar ao cerco.
+**Efeito narrativo:** Quem lança o feitiço arremessa uma vagem viva que abraça o próprio corpo ou um companheiro numa casca trançada de cortiça e galho verde. Em seguida, a casca estoura em pólen farpado, rasgando a pele e travando a passada de quem colou por perto — ou se refaz mais fina se ninguém tiver encostado.
+**Custo e limite:** O estalo pega só quem se aperta junto do protegido; sujeito atento espera a casca secar a uns passos antes de fechar o cerco de novo.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ivern#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-ivern-margarida — Margarida! (Ivern R)
 `sistema: fator_mutante · escola: Linhagem Vastaya · estágio: 5 · rank: A · campeão: Ivern · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ivern solta um assovio feliz e chama Margarida, uma gigante de pedra e musgo que cai do alto sacudindo o chão ao redor. A amiga troca murros pesados até cada terceiro golpe levantar uma onda de pedras retorcendo os adversários à frente.
-**Custo e limite:** Embora forte e leal, Margarida anda num passo arrastado e obedece apenas enquanto Ivern está de pé por perto; se o guardião cair ou recuar longe, ela se desfaz em cascalho.
+**Efeito narrativo:** Um assobio agudo traz de cima um bicho tosco de pedra e musgo que desaba sobre o chão e sacode tábuas e caixotes em volta. O paredão ambulante distribui socos pesados até cada terceiro murro levantar uma crista de cascalho que joga os rivais de costas.
+**Custo e limite:** Aguenta pancada como casco reforçado, mas caminha arrastado e só responde enquanto quem assobiou fica de pé por perto; se o dono tombar ou sumir no nevoeiro, o monte se desfaz em pedra solta.
 **Sistema base:** fator_mutante
-**Fonte:** lol-ddragon/16.24.1/Ivern#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-janna-brisa-de-impulso — Brisa de Impulso (Janna P)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 1 · rank: A · campeão: Janna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Uma corrente fresca de vento roda atrás de Janna e empurra as costas de todo aliado que corre na direção dela, agilizando socorro e fuga. O embalo do ar também empresta ferroada extra às rajadas que a ninfa do vento dispara.
-**Custo e limite:** A brisa não sopra de volta para quem foge para longe dela, exigindo que o bando respeite a rota onde Janna se mantém.
+**Efeito narrativo:** Uma esteira de vento limpo corre às costas de quem controla a brisa e empurra todo companheiro que avança rumo a esse ponto, encurtando socorro e retirada. O mesmo embalo do ar põe mais ferrão nas rajadas que saem do cajado.
+**Custo e limite:** O vento não dá carona a quem vira o rosto e corre pro lado oposto, obrigando a turma a seguir a faixa onde o ar sopra.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Janna#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-janna-ventania-uivante — Assobio de Beco Estreito (Janna Q)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Janna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Janna enrola um pequeno redemoinho branco sobre as tábuas que engorda e assobia mais alto enquanto acumula ar. Quando solto, o tornado varre uma reta larga, levanta poeira e arremessa todo o grupo inimigo para cima com força crescente.
-**Custo e limite:** Segurar o redemoinho para ficar mais longo exige antecipar o caminho do rival e entrega uma faixa clara por onde o vento vai passar.
+**Efeito narrativo:** O conjurador enrola um funil de ar branco rente ao solo que engorda e chia mais alto enquanto junta fôlego. Quando solta a mão, a corrente varre uma faixa comprida, ergue sal e lasca de madeira e atira todo mundo no caminho para o alto.
+**Custo e limite:** Deixar o funil encher pede palpite certeiro de para onde o rival vai correr e ainda risca no piso a trilha exata por onde a ventania passa.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Janna#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-janna-zefiro — Botas de Alísio (Janna W)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 2 · rank: S · campeão: Janna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um passarinho de vento flutua junto ao ombro de Janna, tornando seus passos leves a ponto de deslizar por entre multidões apertadas. Ao apontar o cajado, o espírito mergulha na testa do inimigo e pesa seus movimentos como chumbo.
-**Custo e limite:** Assim que o pássaro sai em disparada, Janna perde a leveza nos pés e fica bem mais fácil de alcançar até a ave se recompuser no ombro.
+**Efeito narrativo:** Uma ave feita de vento repousa no ombro do conjurador e tira o peso das botas, deixando-o cruzar um convés lotado sem esbarrar em ninguém. Ao apontar o cajado, o bicho mergulha na cara do oponente e enche seus passos de chumbo.
+**Custo e limite:** Mal a ave decola, a leveza some dos calcanhares e fica bem mais fácil colar em quem lançou até o vento voltar a juntar penas.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Janna#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-janna-olho-da-tempestade — Bonança de Vão de Vela (Janna E)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 3 · rank: S · campeão: Janna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Janna envolve um companheiro ou até mesmo uma torre de defesa em anéis transparentes de vendaval que absorvem pancadas pesadas. Enquanto o vento protege os ombros, o braço protegido desce cada ataque com empurrão extra da tormenta.
-**Custo e limite:** A película aguenta menos em trocas longas e desaparece depressa se o alvo protegido evitar o combate direto e desperdiçar o vigor da rajada.
+**Efeito narrativo:** Anéis claros de vento se fecham sobre um parceiro ou mesmo uma guarita do forte, segurando cacetada e pedrada que derrubariam madeira podre. Enquanto a bolha dura, o braço protegido desce cada pancada com o empurrão da rajada junto.
+**Custo e limite:** A camada afina rápido sob troca constante e some antes da hora se quem recebeu a proteção recuar sem aproveitar o fôlego extra.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Janna#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-janna-moncao — Monção (Janna R)
 `sistema: mana · escola: Gelo Verdadeiro e Semideuses · estágio: 5 · rank: SS · campeão: Janna · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Janna finca o cajado e libera um ciclone circular enorme ao redor do próprio corpo, jogando todos os oponentes para longe da borda de uma só vez. No olho calmo que se abre em seguida, uma brisa verde morna acalma a dor e costura feridas dos aliados próximos.
-**Custo e limite:** O alívio exige que Janna permaneça imóvel com o cajado erguido; qualquer flecha que atordoe ou o próprio primeiro passo dela interrompe o ciclo inteiro na hora.
+**Efeito narrativo:** O cajado bate firme no soalho e abre um redemoinho largo ao redor, jogando os atacantes para fora da borda num só tranco. No miolo calmo que sobra depois do susto, um ar morno com cheiro de chuva fecha talhos e devolve fôlego aos aliados colados.
+**Custo e limite:** A calmaria cobra ficar pregado no mesmo lugar com o braço alto; qualquer pancada que tonteie ou até o próprio passo para o lado desliga o círculo inteiro.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Janna#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jarvan-iv-cadencia-marcial — Cadência Marcial (Domício Barreto P)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 1 · rank: C · campeão: Domício Barreto · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A primeira estocada de Jarvan em cada oponente sai com peso de aríete, aproveitando o vigor inteiro do adversário para abrir uma fenda dolorida na defesa.
-**Custo e limite:** O baque extra só volta a funcionar no mesmo rival depois que ele respira um compasso inteiro, obrigando o príncipe a alternar alvos para aproveitar o ritmo.
+**Efeito narrativo:** A primeira ferroada em cada alvo desce com peso de viga solta, aproveitando o fôlego inteiro do adversário para abrir uma rachadura feia na guarda logo de cara.
+**Custo e limite:** O golpe pesado só pega de novo no mesmo sujeito depois que ele toma ar por um bom compasso, forçando quem bate a girar entre rivais diferentes.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/JarvanIV#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jarvan-iv-ataque-do-dragao — Ataque do Dragão (Domício Barreto Q)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Domício Barreto · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Jarvan dispara a ponta da lança numa reta curta que fura armaduras grossas. Quando o metal toca o estandarte fincado à frente, ele se puxa até a bandeira num arranco brutal e joga pelos ares quem atravessa o corredor.
-**Custo e limite:** Sem bandeira por perto a estocada perde o impulso de avanço, e errar a linha do estandarte deixa o príncipe parado onde o adversário espera o contra-ataque.
+**Efeito narrativo:** O lanceiro estica o braço num bote reto capaz de lascar peitoral grosso. Se a ponta encostar no mastro cravado adiante, ele se puxa inteiro até a bandeira num solavanco seco e arremessa para o alto quem atravessa a linha.
+**Custo e limite:** Sem bandeira fincada à frente, a estocada perde o puxão e vira só um bote curto; errar a mira do mastro deixa o lutador parado na boca da resposta.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/JarvanIV#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jarvan-iv-egide-de-ouro — Bandeira de Chapa Limpa (Domício Barreto W)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 2 · rank: B · campeão: Domício Barreto · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um manto dourado envolve o peito do príncipe enquanto uma onda curta pesa as botas de quem está em volta. Quanto mais rivais se amontoam junto dele, mais grossa fica a proteção que absorve as pancadas.
-**Custo e limite:** Em duelos isolados contra alguém afastado, a couraça sai bem fina e dura pouco antes de desaparecer.
+**Efeito narrativo:** Uma película de brilho quente envolve o tórax enquanto uma onda curta pesa as pernas de quem ronda em volta. Quanto mais inimigos se amontoam perto, mais dura e espessa fica a chapa que segura as cacetadas.
+**Custo e limite:** Num mano a mano isolado ou contra alguém que atira de longe, a cobertura sai fina feito folha de lata e dura um piscar.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/JarvanIV#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jarvan-iv-estandarte-demaciano — Estandarte Demaciano (Domício Barreto E)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 3 · rank: B · campeão: Domício Barreto · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Jarvan arremessa sua bandeira de aço sobre o trecho escolhido, ferindo quem fica sob a haste e incendiando o pulso dos aliados vizinhos para que golpeiem com mais pressa. O tecido ainda serve de gancho para a investida da lança.
-**Custo e limite:** A bandeira permanece presa onde caiu; se a briga escorregar para longe do mastro, o bando perde o embalo e Jarvan fica sem âncora de avanço.
+**Efeito narrativo:** O combatente arremessa um estandarte de haste grossa que fere quem para debaixo da queda e acelera o pulso dos companheiros próximos para baterem mais depressa. De pé no chão, o mastro ainda serve de gancho para o puxão da lança.
+**Custo e limite:** Fica travado no exato ponto onde enterrou; se a briga escorrer para o outro lado do pátio, a turma perde o ritmo e a lança perde a âncora.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/JarvanIV#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jarvan-iv-cataclisma — Cataclisma (Domício Barreto R)
 `sistema: ferro_negro · escola: Guarda Destemida e Aço de Demacia · estágio: 5 · rank: A · campeão: Domício Barreto · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** O príncipe salta sobre a presa e crava o salto no piso, rachando a rocha até erguer um muralhão em círculo ao redor dos dois. Se decidir encerrar o cerco mais cedo, um gesto desfaz a pedra e libera a passagem.
-**Custo e limite:** O aro prende tanto aliados mal colocados quanto rivais, e adversários ágeis ainda conseguem saltar ou deslizar para fora da parede antes do fecho completo.
+**Efeito narrativo:** Quem investe pula sobre a presa e crava o calcanhar no piso, trincando a laje até levantar uma cerca redonda de pedra em volta dos dois. Se mudar de ideia antes do fim, um aceno derruba o muro na hora.
+**Custo e limite:** O cercado tranca tanto o rival quanto parceiros que bobearam dentro do risco, e gente ligeira ainda pula ou escorrega para fora antes da borda fechar.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/JarvanIV#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jax-investida-implacavel — Investida Implacável (Jax P)
 `sistema: ferro_negro · escola: Vontade de Sentina · estágio: 1 · rank: A · campeão: Jax · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Cada pancada encaixada por Jax esquenta seus braços e acelera o giro do lampião de bronze até os ataques choverem em cadência contínua e implacável.
-**Custo e limite:** Basta uma pausa breve sem bater em nada para os músculos esfriarem e derrubarem todo o embalo acumulado.
+**Efeito narrativo:** Cada pancada acertada esquenta o ombro de quem segura o poste de bronze e aperta o compasso do giro, até o braço descer numa chuva contínua que não deixa respiro.
+**Custo e limite:** Basta um intervalo curto sem acertar ninguém para o músculo esfriar e obrigar a retomar a cadência do zero.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Jax#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jax-salto-atacante — Salto Atacante (Jax Q)
 `sistema: ferro_negro · escola: Vontade de Sentina · estágio: 2 · rank: S · campeão: Jax · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Jax dobra os joelhos e dispara pelo ar até um aliado, inimigo ou baliza ao alcance. Ao cair em cima de um rival, descarrega o peso inteiro do salto na ponta do lampião.
-**Custo e limite:** O voo sempre precisa de um ponto firme para ancorar a chegada; sem alguém ou objeto onde apoiar, o mestre não consegue escapar pelo chão aberto.
+**Efeito narrativo:** O lutador dobra o joelho e se joga pelo ar até um aliado, um inimigo ou uma estaca fincada no alcance. Caindo em cima de rival, despeja todo o peso da descida pela ponta do bronze.
+**Custo e limite:** O salto precisa de um ponto firme para agarrar a chegada; em campo liso e vazio, sem gente nem baliza, não dá para usar para fugir.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Jax#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jax-energizar — Energizar (Jax W)
 `sistema: ferro_negro · escola: Vontade de Sentina · estágio: 2 · rank: S · campeão: Jax · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um brilho âmbar sobe pelo cabo do lampião e concentra força súbita na cabeça de metal, transformando a próxima pancada ou o próximo salto num estouro capaz de atravessar couraças pesadas.
-**Custo e limite:** A luz brilha apenas numa única investida e pede contato quase imediato; se o alvo fugir do alcance, o aquecimento se apaga sem proveito.
+**Efeito narrativo:** Uma quentura cor de mel sobe pelo cabo da arma e se junta na cabeça pesada, convertendo o próximo baque ou salto num estouro capaz de afundar couraça batida.
+**Custo e limite:** O brilho acende uma só pancada e pede encosto logo em seguida; se o alvo sair do braço, o calor esfria no vento sem fazer estrago.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Jax#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jax-contra-ataque — Contra-Ataque (Jax E)
 `sistema: ferro_negro · escola: Vontade de Sentina · estágio: 3 · rank: S · campeão: Jax · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Jax gira o lampião sobre o crânio num rodopio fechado que desvia de todo ataque comum e amortece explosões em roda. Ao encerrar o giro, libera um tranco circular que atordoa os rivais próximos, mais violento a cada golpe bloqueado.
-**Custo e limite:** Feitiços diretos e correntes que prendem o pé atravessam a defesa giratória sem cerimônia, e encerrar o movimento cedo demais reduz o alcance do choque.
+**Efeito narrativo:** A arma gira acima do chapéu num molinete fechado que joga para longe toda cacetada comum e abafa estouros de área. No fecho do giro, o tranco circular tonteia quem rodeia — batendo mais feio quanto mais pancada o giro aparou.
+**Custo e limite:** Bruxaria direta e corda que prende o tornozelo furam a roda sem cerimônia, e cortar o giro antes da hora encurta o raio do choque.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Jax#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jax-grao-mestre-de-armas — Grão-Mestre de Armas (Jax R)
 `sistema: ferro_negro · escola: Vontade de Sentina · estágio: 5 · rank: SS · campeão: Jax · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Em intervalos regulares, o lampião solta um estrondo cintilante extra no impacto; ao assumir a guarda mestra, Jax varre o aço ao redor, endurece a postura conforme os rivais atingidos e acelera o ritmo dos estrondos seguintes.
-**Custo e limite:** A couraça extra murcha depressa fora do calor da roda, deixando Jax exposto caso erre o tempo da varredura inicial.
+**Efeito narrativo:** De tempo em tempo a haste solta um estalo brilhante extra no encontro com o alvo. Ao fechar a guarda, o duelista varre o aro em volta, engrossa a casca conforme os rivais alcançados e encurta a espera entre um estrondo e outro.
+**Custo e limite:** A firmeza extra vai embora rápido assim que o sujeito sai da roda quente, deixando as costelas livres se a varredura passar no vazio.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Jax#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jayce-capacitor-hextec — Capacitor Hextec (Jayce P)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 1 · rank: C · campeão: Jayce · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Sempre que reencaixa o mecanismo entre martelo e canhão, o núcleo hextec sopra um impulso rápido sob as botas de Jayce, deixando-o deslizar por entre tropas sem enroscar.
-**Custo e limite:** A pressa dura só um suspiro depois da troca e não protege contra armadilhas nem golpes que travam as pernas.
+**Efeito narrativo:** Toda vez que as travas reencaixam a ferramenta entre malho e canhão, a bobina solta um jato seco sob as solas e deixa o usuário deslizar por entre a multidão sem enroscar no ombro de ninguém.
+**Custo e limite:** O embalo dura apenas um fôlego após a troca e não livra de laço, cepo ou qualquer golpe que pregue o pé no tabuado.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Jayce#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jayce-aos-ceus-disparo-chocante — Aos Céus! / Arco de Garfo Duplo (Jayce Q)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Jayce · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** No martelo, Jayce voa até o alvo e afunda a cabeça de metal no chão, retardando quem está colado. No canhão, lança um globo elétrico reto que estoura ao tocar o alvo ou cruza o portão acelerador ficando mais veloz, longo e devastador.
-**Custo e limite:** O globo do canhão explode no primeiro soldado na frente, e o salto do martelo prende Jayce no meio do tumulto caso os aliados fiquem para trás.
+**Efeito narrativo:** Com o malho, o combatente pula no rival e enterra a cabeça de ferro no soalho, freando quem está colado. Com o canhão, cospe uma bola elétrica reta que explode no impacto ou atravessa o arco de embalo ganhando alcance, pressa e tranco.
+**Custo e limite:** O pelouro estoura no primeiro braço que cruzar a frente, e o pulo do malho encurrala o lutador no meio da roda se o resto da turma ficar para trás.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Jayce#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jayce-campo-eletrico-hipercarga — Campo Elétrico / Hipercarga (Jayce W)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 2 · rank: B · campeão: Jayce · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** No modo martelo, faíscas giram em volta de Jayce machucando quem encosta enquanto cada marretada devolve fôlego ao mecanismo. No canhão, o gatilho entra em frenesi e cospe uma rajada curtíssima de disparos seguidos.
-**Custo e limite:** Sustentar o aro elétrico pede briga colada no corpo do oponente, e a saraivada do canhão descarrega cedo se o atirador precisar recuar no meio da mira.
+**Efeito narrativo:** Na forma de malho, centelhas rodam perto do corpo queimando quem encosta enquanto cada marretada devolve carga para o mecanismo. Na forma de canhão, o gatilho solta freio e dispara uma rajada miúda em frenesi.
+**Custo e limite:** Segurar o aro faiscante exige briga nariz com nariz, e a saraivada do canhão morre pela metade se o atirador tiver de dar meia-volta.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Jayce#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jayce-golpe-trovejante-portao-acelerador — Golpe Trovejante / Portão Acelerador (Jayce E)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 3 · rank: B · campeão: Jayce · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com o martelo, Jayce desfere uma marretada seca que arremessa o inimigo para longe e alivia a pressão. Com o canhão, ergue um portão brilhante que embala aliados correndo através dele e turbina o disparo elétrico.
-**Custo e limite:** O portão fica fixo no mesmo risco do piso e cobra bastante reserva para manter o ritmo das duas armas juntas.
+**Efeito narrativo:** Pelo lado do malho, uma marretada seca empurra o rival para longe e desafoga a fila da frente. Pelo lado do canhão, ergue-se um arco luminoso no piso que apressa quem atravessa e engorda o disparo elétrico que cruza por ali.
+**Custo e limite:** O arco fica plantado no mesmo metro de chão e drena reserva pesada para segurar o compasso das duas ferramentas juntas.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Jayce#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jayce-canhao-de-mercurio-martelo-de-mercurio — Canhão de Mercúrio / Martelo de Mercúrio (Jayce R)
 `sistema: alquimia · escola: Engenharia Hextec de Piltover · estágio: 5 · rank: A · campeão: Jayce · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** As dobradiças giram com um estalo metálico e alternam a arma entre combate distante e corpo a corpo. O primeiro ataque após a transformação vem turbinado: trinque de armadura no tiro do canhão ou descarga elétrica extra na marretada.
-**Custo e limite:** Misturar as duas posturas sem pausa cansa o braço rápido, e ficar preso na forma errada durante uma emboscada entrega a vantagem ao rival.
+**Efeito narrativo:** As dobradiças estalam e viram a peça entre briga de longe e porrada de perto. O primeiro ataque depois da virada sai carregado: trinca proteção no tiro do canhão ou descarrega faísca pesada na marretada.
+**Custo e limite:** Alternar a postura sem pausa frita o antebraço depressa, e cair numa emboscada com a ponta errada virada para fora entrega a briga ao outro.
 **Sistema base:** alquimia
-**Fonte:** lol-ddragon/16.24.1/Jayce#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jhin-sussurro — Sussurro (Jhin P)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 1 · rank: C · campeão: Jhin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A pistola Sussurro dispara exatamente quatro balas antes de exigir pausa longa para encher o tambor. O quarto tiro sempre explode com brutalidade contra quem já sangra, enquanto qualquer acerto certeiro transforma a agilidade do atirador em passo veloz e bala mais pesada.
-**Custo e limite:** Quando o tambor seca, Jhin não consegue dar um tiro sequer por alguns instantes, deixando um vão perigoso para inimigos fecharem a distância.
+**Efeito narrativo:** O revólver cospe quatro balas contadas antes de exigir pausa comprida para recarregar o tambor. A quarta sempre racha com força dobrada quem já sangra, enquanto o pulso ligeiro vira passada veloz e chumbo mais grosso a cada acerto limpo.
+**Custo e limite:** Secou o tambor, o atirador não dá nem um estalo até encaixar tudo de novo — janela perfeita para inimigo ligeiro encurtar a distância.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Jhin#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jhin-granada-dancante — Granada Dançante (Jhin Q)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: B · campeão: Jhin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Jhin arremessa um cartucho trabalhado que quica por até quatro corpos próximos. Toda vez que um salto derruba uma vítima pelo caminho, o baque seguinte ganha ainda mais fúria antes de cair no último alvo.
-**Custo e limite:** Sem soldados feridos por perto para preparar a cadeia, a granada quase não cresce e rende apenas um estalo modesto.
+**Efeito narrativo:** Quem atira joga um cartucho trabalhado que pula por até quatro corpos lado a lado. Cada vez que um salto derruba alguém, o baque seguinte cai mais bravo sobre o próximo que ainda está de pé.
+**Custo e limite:** Sem alvo já moído por perto para armar a corrente, o salto quase não engorda e vira um estalinho qualquer.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Jhin#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jhin-florescer-mortal — Florescer Mortal (Jhin W)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 2 · rank: B · campeão: Jhin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um risco finíssimo de pólvora cruza enorme distância, fura tropas e estanca no primeiro inimigo principal. Se aquela presa sofreu ataque recente de Jhin, de um aliado ou de uma armadilha sua, espinhos dourados prendem seus pés no lugar.
-**Custo e limite:** A mira exige pausa visível enquanto o risco vermelho acende no chão, dando brecha para um passo rápido para fora da reta.
+**Efeito narrativo:** Um risco fino de chumbo vara larga distância, passa reto pela linha menor e trava no primeiro adversário graúdo. Se a presa levou cutucada recente do atirador, de um companheiro ou de uma armadilha sua, ganchos afiados pregam seus pés no piso.
+**Custo e limite:** O disparo cobra mira parada enquanto uma linha clara denuncia o caminho no chão, dando brecha para um pulo rápido pro lado.
 **Sistema base:** arsenal_vigilante
-**Fonte:** lol-ddragon/16.24.1/Jhin#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-jhin-audiencia-cativa — Audiência Cativa (Jhin E)
 `sistema: arsenal_vigilante · escola: Tiro de Precisão e Pistoleiros de Sentina · estágio: 3 · rank: B · campeão: Jhin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
