@@ -6,14 +6,21 @@ import type { Plugin } from 'vite';
 export const ACERVO_INDEX_URL = '/assets/img/indice.json';
 
 export interface AcervoEntry {
-  kind: 'pessoa' | 'ilha' | 'item';
+  kind: 'pessoa' | 'ilha' | 'item' | 'criatura' | 'poder' | 'bandeira';
+  /** Código do códex, só em criatura, poder e bandeira: o nome pode mudar nos lotes de texto; o código, não. */
+  id?: string;
   name: string;
   appearance: string;
   /** Endereço da imagem, ou `null` enquanto só existe a ficha. */
   src: string | null;
 }
 
-const KINDS: Record<string, AcervoEntry['kind']> = { personagem: 'pessoa', pessoa: 'pessoa', ilha: 'ilha', item: 'item' };
+const KINDS: Record<string, AcervoEntry['kind']> = {
+  personagem: 'pessoa', pessoa: 'pessoa', ilha: 'ilha', item: 'item', criatura: 'criatura', poder: 'poder', bandeira: 'bandeira',
+};
+
+/** Tipos que a tela acha pelo código do códex antes de tentar o nome. */
+const KINDS_BY_ID: ReadonlySet<AcervoEntry['kind']> = new Set<AcervoEntry['kind']>(['criatura', 'poder', 'bandeira']);
 
 /** Só aceita imagem que está mesmo dentro de public/assets/img. */
 function imageUrl(publicDir: string, file: unknown): string | null {
@@ -47,7 +54,8 @@ export function buildAcervoIndex(publicDir: string, warn: (msg: string) => void 
       if (!kind || !name) { warn(`[acervo] ${file}: ficha sem nome ou com tipo desconhecido (${raw?.id})`); continue; }
       const src = imageUrl(publicDir, raw.arquivo);
       if (raw.arquivo && !src) warn(`[acervo] ${file}: imagem de "${name}" não encontrada (${raw.arquivo})`);
-      out.push({ kind, name, appearance: String(raw.aparencia ?? '').trim(), src });
+      const id = String(raw.id ?? '').trim();
+      out.push({ kind, ...(id && KINDS_BY_ID.has(kind) ? { id } : {}), name, appearance: String(raw.aparencia ?? '').trim(), src });
     }
   }
   return out;

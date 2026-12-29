@@ -337,7 +337,7 @@
   },
   {
     "id": "IT-0010",
-    "nome": "Manopla Protótipo Arcana (ÚNICA 1/1)",
+    "nome": "Luva de Caldeira da Inventora (ÚNICA 1/1)",
     "tipo": "item",
     "fonte": "kaggle",
     "aparencia": "",
@@ -2249,7 +2249,7 @@
   },
   {
     "id": "IT-0009",
-    "nome": "Machado Storm-Forjado",
+    "nome": "Machadinha Corta-Aguaceiro",
     "tipo": "item",
     "fonte": "kaggle",
     "aparencia": "",
@@ -2729,7 +2729,7 @@
   },
   {
     "id": "IT-0002",
-    "nome": "Katana das Trevas",
+    "nome": "Foice-Reta de Piche Vivo",
     "tipo": "item",
     "fonte": "kaggle",
     "aparencia": "",

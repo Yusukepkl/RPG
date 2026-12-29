@@ -97,6 +97,36 @@
     window.UVP_AUDIO.listen();
   }
 
+  /**
+   * O texto do mundo chega logo depois da primeira tela. Até lá, um toque que faria o jogo andar fica guardado e
+   * acontece quando ele chega: motor nenhum roda sem a ilha inteira. Escrever e escolher nos campos já funciona.
+   */
+  function holdTapsUntilWorldArrives() {
+    if (window.UVP_PACOTES.pronto('mundo')) return;
+    /** @type {HTMLElement|null} */
+    let held = null;
+    const onTap = (ev) => {
+      const at = ev.target instanceof Element ? ev.target : null;
+      if (!at || at.closest('input, select, textarea, label, summary')) return;
+      ev.preventDefault();
+      ev.stopImmediatePropagation();
+      const first = !held;
+      held = at.closest('button, a, [role="button"]') || at;
+      if (!first) return;
+      showToast('Abrindo o mundo…', 'info');
+      askForWorld();
+    };
+    const askForWorld = () => window.UVP_PACOTES.pedir('mundo').then(ok => {
+      const tapped = held;
+      held = null;
+      if (ok) document.removeEventListener('click', onTap, true);
+      else if (tapped) showToast('O resto do mundo não chegou. Veja a conexão e toque de novo.', 'err');
+      if (ok && tapped && tapped.isConnected) tapped.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
+    });
+    document.addEventListener('click', onTap, true);
+    askForWorld();
+  }
+
   // Scroll listener for cinematic reading bar
   if (typeof window !== 'undefined' && window.addEventListener) {
     window.addEventListener('scroll', () => { if (cinematicReadingMode) updateCinematicProgressBar(); }, { passive: true });
@@ -123,6 +153,7 @@
       if (window.UVP_PERSISTENCE && typeof window.UVP_PERSISTENCE.attemptBootAutoRecovery === 'function') {
         window.UVP_PERSISTENCE.attemptBootAutoRecovery();
       }
+      holdTapsUntilWorldArrives();
     });
   }
 })();
