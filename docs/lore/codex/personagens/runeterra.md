@@ -10089,303 +10089,303 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 
 ## RUN-CRT-marinheiro-ventonato — Marinheiro Ventonato
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Gajeiro ágil das embarcações rápidas que lê cada virada de brisa no rosto e sobe nos mastros sem precisar de rede.
-**Aparência:** Rapaz magro de camisa branca larga batendo no vento, lenço azul no pescoço e mãos calejadas de puxar corda molhada.
+**Papel:** Gajeiro de escuna ligeira que sente virada de rajada na pele e sobe até a verga alta no escuro sem usar cinto nem rede.
+**Aparência:** Rapaz baixinho e sardento de macacão de lona cinza com suspensórios vermelhos desbotados, cabelo espetado de sal e uma fita amarela atada no punho para ler o rumo do vento.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Gajeiro devoto de Janna nas embarcações velozes de Piltover; confia na proteção de Maryam e de Iascylla para cruzar tempestades entre o Platô do Progresso e Águas de Sentina.
-**Voz:** Animada e clara, grita a direção da rajada lá do alto e ri quando a espuma molha o convés. Segura o estai com uma mão só.
-**Fonte:** lor/set8/08PZ018
-- "Vento virou a favor no canal! Solta a vela grande agora que a gente chega no porto antes do almoço!"
+**Laços:** Acompanha as preces de cais voltadas a Janna entre o Platô do Progresso (Piltover) e Águas de Sentina. Antes de soltar âncora no temporal, pede bênção na ermida baixa e dá dois tapinhas na carranca de proa de Piltover.
+**Voz:** Espevitada e firme, grita o bordo certo lá da gávea e dá gargalhada quando a espuma lava o chapéu do imediato. Balança o pé no cabo fino.
+**Fonte:** criação do jogo
+- "A brisa girou para a boca do canal! Larga a vela grande já que a gente atraca antes da panela ferver!"
 
 ## RUN-CRT-eolinuvem-glorioso — Eolinuvem Glorioso
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Espírito sereno dos ventos altos que flutua sobre as torres de Piltover afastando fumaça pesada quando a brisa do mar sobe.
-**Aparência:** Criatura alada etérea feita de nuvem clara e faixas azuis esvoaçantes, com olhos tranquilos brilhando suavemente na claridade.
+**Papel:** Vulto calmo das alturas que cruza por cima dos guindastes varrendo nuvem de fuligem quando o vento da baía perde fôlego.
+**Aparência:** Grande arraia translúcida feita de névoa fria e fios finos de garoa, ventre riscado de ondulações claras e cauda longa que chicoteia o ar pesado sobre os telhados.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Espírito sereno dos ventos altos despertado pela presença de Janna sobre as torres de Piltover e as fendas de Zaun; dissipa nuvens tóxicas lançadas pelas fábricas químicas.
-**Voz:** Não fala; responde com um assobio suave de brisa limpa que gira cata-ventos e espalha o cheiro de sal pela avenida. Plana em círculo.
-**Fonte:** lor/set8/08PZ020
-- "(Atravessa o vão entre as torres num sopro fresco, limpa a fuligem da praça e sobe de novo rumo às nuvens altas.)"
+**Laços:** Sobe e desce sobre o Platô do Progresso (Piltover) e as fendas baixas de Zaun na esteira dos ventos ligados a Janna. Desmancha o fumo azedo das chaminés antes que ele chegue nos cais de Piltover.
+**Voz:** Não fala; solta um chiado manso de pano esticado no mastro que põe todo cata-vento do quarteirão para rodar. Plana largo sobre o porto.
+**Fonte:** criação do jogo
+- "(Passa rente às chaminés abrindo as pontas, rasga a cortina de fuligem do cais e some de volta na altura do farol.)"
 
 ## RUN-CRT-peixeiro-picareta — Peixeiro Picareta
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Vendedor malandro dos canais baixos que anuncia peixe fresco com balança viciada e some com a carroça quando o fiscal aparece.
-**Aparência:** Homem baixinho de avental encardido de escamas, chapéu surrado e balança de gancho com um peso extra escondido na mão.
+**Papel:** Vendedor liso das pontes baixas que empurra sardinha passada em balança viciada e vira a esquina correndo ao ouvir apito da guarda.
+**Aparência:** Homem barrigudo de boné listrado, bigode caído e botas de borracha remendadas com piche. Empurra carrinho de madeira de roda torta cheio de gelo derretido e balança de mola frouxa.
 **Ilha:** Platô do Progresso (Piltover)
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
-**Laços:** Vendedor trapaceiro dos canais baixos entre Piltover e Zaun que tenta enganar estivadores e foge sempre que os Guardiões de Caitlyn ou Vi aparecem na ponte.
-**Voz:** Cantada e apressada, tenta fechar a venda antes que o freguês cheire o peixe de perto. Embrulha o pacote em jornal velho.
-**Fonte:** lor/set8/08PZ024
-- "Pescado agora há pouco na ponte sul, freguês! Leva dois quilos logo que o preço sobe assim que o sino tocar."
+**Laços:** Vende resto de peixe no meio da ponte entre Piltover e Zaun, passando a perna em estivador apressado e sumindo pelos bueiros quando a patrulha de Caitlyn dobra o cais do Platô do Progresso (Piltover).
+**Voz:** Cantada e apressada, fecha o embrulho antes de o comprador olhar a guelra e fala sorrindo como primo velho. Amassa folha de jornal no balcão.
+**Fonte:** criação do jogo
+- "Saiu da rede agora mesmo na comporta sul, freguês! Leva dois lotes que assim que o apito bater eu subo o preço."
 
 ## RUN-CRT-bocarra-dunesco — Bocarra-Dunesco
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Predador subterrâneo das areias fofas que espreita sob trilhas de caravana e emerge de boca aberta ao sentir passos pesados.
-**Aparência:** Fera escamosa cor de ocre com mandíbula enorme serrilhada, patas curtas cavadoras e crista baixa escondida sob a poeira.
+**Papel:** Caçador escondido sob trilhas de areia solta que escuta o peso de carroça passar e salta com a boca escancarada para arrancar roda ou mula.
+**Aparência:** Réptil largo de couraça cinza-pedra salpicada de seixos, boca em forma de pá com dentes chatos de moer cascalho e quatro patas em nadadeira para remar dentro da duna.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Predador subterrâneo das areias de Shurima que divide território com os túneis de Rek'Sai; espreita caravanas longe da vigilância de Taliyah e dos batedores do General das Dunas.
-**Voz:** Não fala; anuncia o ataque com um estalo fundo sob a areia e o ronco seco da garganta antes de romper o chão. Afunda as garras.
-**Fonte:** lor/set8/08SH002
-- "(Rompe a duna num jato de areia quente, estala a mandíbula perto da roda da carroça e mergulha de novo no solo.)"
+**Laços:** Cava galerias perto das rotas frequentadas por Rek'Sai em Shurima, dando dor de cabeça a caravanas fora do alcance de Taliyah e dos batedores do General das Dunas.
+**Voz:** Não fala; estala o queixo debaixo do chão como pedra rachando no sol antes de cuspir poeira para cima. Afunda a barriga na duna.
+**Fonte:** criação do jogo
+- "(Estoura a crosta da trilha num jorro de areia quente, bate a boca no aro da roda e mergulha outra vez antes da flecha.)"
 
 ## RUN-CRT-general-das-dunas — General das Dunas
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Comandante experiente das guarnições do deserto que treina soldados na marcha quente e organiza turnos de guarda ao redor dos poços.
-**Aparência:** Homem alto de ombros firmes, couraça de bronze marcada pelo sol e capa curta bege presa por broche simples.
+**Papel:** Chefe calejado de posto de areia que segura disciplina de tropa na sede, reparte água na concha e coordena vigia nos poços abertos.
+**Aparência:** Homem compacto e crestado de sol, turbante branco gasto preso sob o queixo e peitoral de couro grosso com talas de madeira de tamareira. Traz cântaro duplo de cobre pendurado na cintura.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Comandante experiente dos postos de fronteira de Shurima fiel à reconstrução comandada por Azir; coordena patrulhas com os Defensores do Disco Solar para proteger poços contra Xerath e saqueadores.
-**Voz:** Grave e objetiva, nunca exige esforço que ele mesmo não faça na frente do pelotão. Bate a ponta da lança no chão batido.
-**Fonte:** lor/set8/08SH004
-- "Quem raciona a água direito chega inteiro no oásis. Mantenham o passo curto e o lenço bem fechado no nariz."
+**Laços:** Mantém as guarnições da Capital do Disco Solar (Shurima) firmes sob as ordens de Azir, organizando os turnos dos Defensores do Disco Solar contra incursores ligados a Xerath em Shurima.
+**Voz:** Enxuta e rouca, nunca cobra marcha pesada sem ir na frente mastigando a mesma ração seca. Bate a sola da bota na areia batida.
+**Fonte:** criação do jogo
+- "Quem vira o cantil de uma vez dorme na vala antes do poço. Mantém o passo miúdo e o pano amarrado no nariz."
 
 ## RUN-CRT-defensores-do-disco-solar — Defensores do Disco Solar
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Batalhão disciplinado das muralhas centrais que reveza vigias nas torres quentes e mantém as praças livres de saqueadores.
-**Aparência:** Soldados de escudos dourados gastos, túnicas claras sujas de poeira e lanças mantidas no mesmo ângulo sobre o ombro.
+**Papel:** Guarnição firme dos portões e cisternas que reveza turnos no calor seco e empurra batedor de fora para longe das barracas de mercado.
+**Aparência:** Trio de soldados de ombros curtos usando chapéus cônicos de junco, jaquetas de pano cru com faixa ocre e chuços compridos junto de escudos redondos de couro esticado.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Batalhão disciplinado das muralhas centrais de Shurima subordinado a Azir e ao General das Dunas; protege a Reconstrutora do Império contra ataques de Renekton e infiltrados noxianos.
-**Voz:** Firme e em coro curto, respondem ao toque de corneta sem perder o alinhamento na entrada do pátio. Cruzam os escudos na frente.
-**Fonte:** lor/set8/08SH005
-- "A praça fica aberta para comércio limpo até o pôr do sol. Qualquer confusão perto dos poços acaba fora dos muros."
+**Laços:** Obedecem a Azir e ao General das Dunas nas muralhas da Capital do Disco Solar (Shurima). Escoltam a Reconstrutora do Império quando há risco de ataque de Renekton ou saqueadores de fora em Shurima.
+**Voz:** Direta e cadenciada, falam curto em resposta ao apito de osso sem abrir espaço no portão. Encaixam a borda dos escudos lado a lado.
+**Fonte:** criação do jogo
+- "O mercado corre limpo até o último sino da tarde. Quem tentar furar fila perto da cisterna passa a noite fora da murada."
 
 ## RUN-CRT-barbara-a-cacadora-de-reliquias — Barbara, a Caçadora de Relíquias
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Arqueóloga prática e falastrona que entra em tumbas esquecidas levando corda, chá frio e paciência para desarmar trancas antigas.
-**Aparência:** Mulher madura de chapéu de aba larga, botas empoeiradas, mochila cheia de escovas e lupa pendurada na gola da camisa.
+**Papel:** Escavadora prática e tagarela que entra em galeria fechada levando corda de sisal, chá frio e mão boa para soltar dobradiça travada.
+**Aparência:** Mulher robusta de cabelo grisalho curto e pano úmido amarrado na testa, macacão de brim desbotado com joelheiras de couro, picareta curta no cinto e cantil de folha-de-flandres.
 **Ilha:** Capital do Disco Solar (Shurima)
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
-**Laços:** Arqueóloga prática das rotas de Shurima que compete em tumbas esquecidas com Sivir, Ezreal e a Caçadora de Tesouros; troca pistas de mapas com estudiosos de Piltover.
-**Voz:** Animada e irônica, ri de histórias de maldição enquanto mede o peso de cada estatueta na palma. Limpa a poeira de uma placa.
-**Fonte:** lor/set8/08SH012
-- "Todo mundo foge quando ouve barulho de pedra, mas quase sempre é só dobradiça velha pedindo um pingo de óleo."
+**Laços:** Disputa peças esquecidas em Shurima com Sivir, Ezreal e a Caçadora de Tesouros, mas prefere negociar croquis com oficinas de Piltover em vez de encarar duelo besta na saída da tumba.
+**Voz:** Despachada e risonha, caçoa de história de praga antiga enquanto pesa o bronze na mão para ver se vale o frete. Escova a poeira com o polegar.
+**Fonte:** criação do jogo
+- "Metade do bando dispara correndo ao ouvir a pedra ranger, mas quase sempre é tranca velha secando sem um pingo de sebo."
 
 ## RUN-CRT-espectros-agrilhoados — Espectros Agrilhoados
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Fila de condenados antigos presos às mesmas correntes enferrujadas que arrastam passos lentos pelas ladeiras úmidas de Helia.
-**Aparência:** Quatro vultos pálidos curvados sob grilhões de ferro verde-escuro, roupas esfarrapadas e olhos fundos fixos no chão.
+**Papel:** Fila arrastada de prisioneiros antigos amarrados no mesmo cabo enferrujado que desce as ladeiras úmidas sem lembrar por que ainda caminha.
+**Aparência:** Seis figuras enxutas enroladas em sacos de aniagem podre com boias de cortiça carcomidas nos ombros e um cabo de âncora apodrecido atravessando os pulsos de todos em sequência.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Fila de almas presas às correntes antigas ligadas ao domínio cruel de Mordekaiser e de Thresh nas Ilhas das Sombras; arrastam-se pelas ladeiras de Helia longe da paz buscada por Yorick.
-**Voz:** Arrastada e monótona, murmuram em conjunto como quem conta os degraus de uma prisão que já desabou. Puxam a corrente pesada.
-**Fonte:** lor/set8/08SI003
-- "Um passo depois do outro até o cais vazio. Mesmo sem carcereiro por perto, o ferro não solta o tornozelo."
+**Laços:** Marcham presos ao jugo antigo associado a Mordekaiser e Thresh em Helia Arruinada (Ilhas das Sombras). Passam ao largo do canto quieto vigiado por Yorick nas bordas das Ilhas das Sombras.
+**Voz:** Fria e igual, falam em fila monótona como quem reconta amarra de cais que já apodreceu. Puxam o elo gasto no mesmo compasso.
+**Fonte:** criação do jogo
+- "Um pé atrás do outro até o trapiche vazio. Carcereiro virou pó faz tempo, mas o grilhão ainda pesa igual."
 
 ## RUN-CRT-legiao-dos-desgarrados — Legião dos Desgarrados
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Bando desordenado de soldados mortos sem estandarte que vaga pelas ruínas de Helia repetindo cargas antigas contra muros vazios.
-**Aparência:** Guerreiros espectrais de armaduras trocadas, lanças lascadas e capas rasgadas balançando numa névoa espessa.
+**Papel:** Tropa perdida sem estandarte que roda pelas vielas caídas gritando ordens trocadas e investindo contra muro quebrado.
+**Aparência:** Bando esfarrapado de marinheiros e soldados desencontrados carregando pedaços de remo lascado, chapéus furados de água e um mastro nu sem pano nenhum no centro da marcha.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Soldados mortos-vivos sem estandarte perdidos em Helia sob o eco de batalhas de Camavor e da Legião de Ferro de Mordekaiser; investem cegamente contra patrulhas dos Sentinelas da Luz.
-**Voz:** Rouca e desencontrada, gritam comandos contraditórios que se perdem no vento frio do porto arruinado. Batem ferro contra ferro.
-**Fonte:** lor/set8/08SI007
-- "A bandeira caiu no morro atrás! Alguém lembra para que lado ficava a fortaleza antes dessa neblina baixar?"
+**Laços:** Restos desnorteados das guerras velhas lembradas sob o peso de Mordekaiser nas ruínas de Helia Arruinada (Ilhas das Sombras). Investem sem rumo quando tocam nas patrulhas dos Sentinelas da Luz.
+**Voz:** Estragada e atravessada, um manda virar à esquerda enquanto o outro grita recuo na mesma hora. Batem pedaço de ferro em tábua podre.
+**Fonte:** criação do jogo
+- "A flâmula sumiu na subida do morro! Alguém aqui ainda sabe de que lado ficava o porto antes dessa neblina fechar?"
 
 ## RUN-CRT-amalgama-de-ritos-vis — Amálgama de Ritos Vis
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Monstruosidade feita de restos de rituais fracassados que rasteja pelas catacumbas de Helia engolindo qualquer luz fraca por perto.
-**Aparência:** Massa disforme de ossos antigos, trapos úmidos e faíscas esverdeadas presas entre placas de ferro corroído.
+**Papel:** Bolo pegajoso de restos de reza fracassada que rasteja pelas caves úmidas engolindo pavio aceso e apodrecendo lanterna.
+**Aparência:** Monte pesado de velas derretidas, conchas quebradas, tábuas de caixão encharcadas e agulhas tortas de bússola que tremem e estalam toda vez que chegam perto de fogo vivo.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Monstruosidade nascida de feitiços fracassados nas catacumbas de Helia entre a Névoa Negra de Viego e pactos ligados a Mordekaiser; caçada à distância pelo Espectrógrafo.
-**Voz:** Não fala; range ossos e correntes num som molhado e contínuo que faz as velas tremerem no corredor. Arrasta-se pelo muro.
-**Fonte:** lor/set8/08SI015
-- "(Avança pesadamente pelos degraus quebrados, solta um chiado frio de névoa densa e derruba o lampião da parede.)"
+**Laços:** Nasceu da mistura de pactos ruins entre os ecos de Viego e os velhos ferros de Mordekaiser em Helia Arruinada (Ilhas das Sombras). Vive sendo espionado de longe pelas lentes do Espectrógrafo.
+**Voz:** Não fala; esfrega madeira molhada e metal torto num ruído fundo que entorta a chama da vela. Rasteja devagar sobre o limo.
+**Fonte:** criação do jogo
+- "(Arrasta o peso pelo degrau lodoso, sopra um vento gelado de cera azeda e derruba o lampião da parede no chão.)"
 
 ## RUN-CRT-espectrografo — Espectrógrafo
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Estudioso obstinado que usa lentes de cristal e chapas de prata para registrar aparições da Névoa sem se aproximar demais.
-**Aparência:** Homem magro de casaco longo úmido, caixa óptica de latão apoiada no tripé e dedos manchados de tinta química escura.
+**Papel:** Fotógrafo teimoso que monta caixote de lente e chapa de prata perto da névoa para flagrar como o frio do porto se dobra no ar.
+**Aparência:** Homem corpulento e calvo de avental de borracha amarela, caixa óptica de madeira preta pendurada no peito por alças de couro, pano verde sobre a nuca e bigode cheirando a vinagre de revelação.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Estudioso obstinado que registra aparições da Névoa Negra nas bordas de Helia usando lentes trazidas de Piltover; troca notas cautelosas com o Cronista da Ruína evitando Thresh.
-**Voz:** Baixa e concentrada, pede silêncio absoluto quando ajusta a lente para não perder o instante certo do registro. Gira o anel de foco.
-**Fonte:** lor/set8/08SI018
-- "Não balança a lanterna agora que a chapa está aberta! Se der certo, finalmente vamos ver como a névoa se dobra."
+**Laços:** Encomenda vidro polido de Piltover para documentar aparições em Helia Arruinada (Ilhas das Sombras) sem chegar ao alcance de Thresh. Troca cadernos e pranchas com o Cronista da Ruína nas raras noites sem rajada.
+**Voz:** Baixa e dura quando abre a janela da chapa, resmunga até contra o barulho de bota pisando em cascalho. Roda o pino de foco com cuidado.
+**Fonte:** criação do jogo
+- "Quieto com essa lanterna que a chapa está aberta! Mais um piscar e a gente finalmente pega a dobra dessa neblina."
 
 ## RUN-CRT-sinuoso-solitario — Sinuoso Solitário
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Espectro comprido e tímido das cavernas costeiras que foge de grupos grandes e só aparece quando encontra alguém andando sozinho.
-**Aparência:** Figura alongada de pescoço fino curvado, manto escuro desfiado e mãos compridas escondidas dentro das mangas.
+**Papel:** Criatura acanhada das locas de maré que corre de gente em grupo e só se aproxima de náufrago andando sozinho na costa.
+**Aparência:** Corpo torto e magrelo feito de tronco encharcado enrolado em rede rasgada, braços compridos apoiados nas pedras feito muleta e cabeça pendida sempre para o mesmo lado.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Espectro esquivo das cavernas costeiras de Helia que evita tanto a fúria de Hecarim quanto as correntes de Thresh; aproxima-se apenas de náufragos perdidos na neblina.
-**Voz:** Sussurrada e hesitante, pergunta sempre se o visitante está perdido antes de apontar uma saída errada de propósito. Encolhe os ombros.
-**Fonte:** lor/set8/08SI021
-- "Você também ficou sem companhia nessa estrada? Vem por este túnel estreito que o vento lá fora está frio demais."
+**Laços:** Vive encolhido nas grutas baixas de Helia Arruinada (Ilhas das Sombras) para fugir tanto da cavalgada de Hecarim quanto dos ganchos de Thresh. Adora oferecer atalho errado a quem cai de bote perdido.
+**Voz:** Chiada e tímida, finge pena do viajante molhado enquanto indica a trilha que dá direto na pedra lisa. Encolhe as costas tortas.
+**Fonte:** criação do jogo
+- "Sobrou só você na praia outra vez? Entra por essa fresta estreita que lá em cima o vento corta até o osso."
 
 ## RUN-CRT-cultista-do-aperto-mortal — Cultista do Aperto Mortal
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Fanático pálido dos becos de Helia que carrega correntes de gancho e busca viajantes exaustos para seus rituais na neblina.
-**Aparência:** Homem enxuto de capuz escuro molhado, elos pesados enrolados no braço direito e sorriso seco sob a barba rala.
+**Papel:** Devoto seco das vielas molhadas que carrega gancho curto de estiva e caça viajante cansado antes que alcance a luz do farol.
+**Aparência:** Homem careca e largo de ombros vestido com oleado preto remendado a cera, luva de malha enferrujada na mão esquerda, queixo liso e dois ganchos de fardo atados no antebraço.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Fanático dos becos de Helia devotado ao terror de Thresh e aos rituais de ferro ligados a Mordekaiser; embosca viajantes exaustos antes que cheguem aos faróis dos Sentinelas da Luz.
-**Voz:** Raspada e ansiosa, fala depressa tentando cercar a conversa antes que o visitante perceba a saída bloqueada. Balança o gancho curto.
-**Fonte:** lor/set8/08SI026
-- "Não adianta correr para a ponte, a névoa já fechou o outro lado. Fica parado que isso acaba rápido."
+**Laços:** Presta tributo de medo a Thresh e reverencia os ferros velhos de Mordekaiser nos becos de Helia Arruinada (Ilhas das Sombras). Corta caminho para barrar náufragos antes que enxerguem os postos dos Sentinelas da Luz.
+**Voz:** Apressada e áspera, conversa rente à orelha tentando ganhar tempo enquanto fecha a saída do beco. Gira o gancho no cordel curto.
+**Fonte:** criação do jogo
+- "Correr para o trapiche é perda de fôlego, a maré já engoliu a tábua. Fica parado que isso se resolve logo."
 
 ## RUN-CRT-caniferrus-espectral — Caniferrus Espectral
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Cão de guarda fantasmagórico feito de ossos e placas enferrujadas que fareja calor vivo nos pátios abandonados de Helia.
-**Aparência:** Fera quadrúpede de focinho metálico corroído, costelas translúcidas brilhando em verde pálido e coleira partida no pescoço.
+**Papel:** Cão de ferro e sucata que fareja cheiro de gente viva nos pátios largados e corre atrás de qualquer lanterna acesa.
+**Aparência:** Quadrúpede seco feito de varões de grade retorcidos, chapas furadas de casco velho e cracas miúdas presas no focinho que tilintam a cada salto sobre a laje.
 **Ilha:** Helia Arruinada (Ilhas das Sombras)
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
-**Laços:** Cão fantasmagórico forjado de ossos e placas de ferro nas ruínas de Helia a serviço das forças de Mordekaiser e da Hoste da Névoa Negra; fareja vivos escondidos nos pátios.
-**Voz:** Não fala; solta um latido oco que ecoa longe nas paredes de pedra e raspa as garras de ferro no chão molhado. Abaixa o focinho.
-**Fonte:** lor/set8/08SI037
-- "(Fareja a pegada fresca na lama, solta um uivo metálico curto e dispara pelo corredor escuro atrás da lanterna.)"
+**Laços:** Ronda os armazéns abandonados de Helia Arruinada (Ilhas das Sombras) ligado às antigas ferrovias e tropas de Mordekaiser. Fareja intruso no meio da maresia muito antes que os mortos-vivos da ronda percebam.
+**Voz:** Não fala; bate queixo de metal num latido oco que ricocheteia entre as paredes rachadas. Raspa a pata enferrujada na poça.
+**Fonte:** criação do jogo
+- "(Cheira a sola fresca na lama, solta um latido de lata vazia e dispara pelo corredor atrás da luz balançando.)"
 
 ## RUN-CRT-tio-milty — Tio Milty
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Tio yordle ranzinza e carinhoso que reclama do barulho das crianças da rua enquanto conserta brinquedos e distribui bolo quente.
-**Aparência:** Yordle idoso de bigode branco caído, suspensórios largos gastos e chapéu velho sempre torto na cabeça.
+**Papel:** Tio resmungão das casas na copa alta que briga pela gritaria da molecada enquanto cola roda de carrinho e tira bolo quente do forno.
+**Aparência:** Sujeitinho atarracado de orelhas peludas aparadas, óculos grossos na ponta do nariz, avental xadrez sujo de farinha e chinelos de feltro verde de ponta curvada.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Parente yordle ranzinza e afetuoso de Vex em Bandópolis que reclama da bagunça da vizinhança enquanto tenta animar a sobrinha com bolo quente e brinquedos consertados.
-**Voz:** Resmungona mas afetuosa, finge estar bravo até alguém elogiar a massa que acabou de sair do forno. Bate a colher na tigela.
-**Fonte:** lor/set9/09BC002
-- "Vocês fazem mais barulho do que tempestade no telhado! Pega um pedaço desse bolo logo antes que esfrie."
+**Laços:** Mora nos ramos baixos da Árvore-Mãe de Bandópolis, sempre tentando adoçar o humor da sobrinha emburrada com fornada recém-saída e brinquedo consertado. Conhece todo vizinho rabugento da rua inteira.
+**Voz:** Chata na casca e mansa no fundo, reclama da vida até ver alguém elogiando o fermento da massa. Bate o garfo na tigela de barro.
+**Fonte:** criação do jogo
+- "Essa rua parece cais de descarga em dia de tempestade! Pega logo uma fatia desse bolo antes que a casca esfrie."
 
 ## RUN-CRT-presente-grotesco — Presente Grotesco
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Caixa enfeitada e travessa encantada por yordles pregadores de peça que pula sozinha atrás de curiosos e espirra tinta colorida.
-**Aparência:** Embrulho quadrado de fita torta com olhos espiando por baixo da tampa entreaberta e duas perninhas curtas de madeira.
+**Papel:** Canastra sapeca enfeitiçada pelos brincalhões do bosque que corre atrás de curioso e espirra jato de tinta na cara de quem abre.
+**Aparência:** Canastra redonda de vime amarelo-ovo com fivela de lata amassada, língua vermelha de feltro presa na dobradiça e quatro pés de rolha que patinam no soalho liso.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Caixa travessa encantada nos círculos brincalhões de Lulu e dos pregadores de peça de Bandópolis; irrita profundamente Vex e o rabugento Sossega o Facho.
-**Voz:** Não fala; balança com risadinhas abafadas lá de dentro toda vez que alguém estende a mão para desatar o laço. Pula no chão.
-**Fonte:** lor/set9/09BC003
-- "(Abre a tampa de supetão soltando confete molhado no rosto do curioso, bate a tampa e sai correndo pela esquina.)"
+**Laços:** Saiu das oficinas levadas de Lulu na Árvore-Mãe de Bandópolis e virou pesadelo de gente sem paciência. Toda vez que foge pela rua acaba deixando Sossega o Facho vermelho de raiva.
+**Voz:** Não fala; chacoalha por dentro com risadinhas de taquara rachada quando alguém puxa a fivela. Pula rente às botas.
+**Fonte:** criação do jogo
+- "(Levanta a tampa de uma vez soprando tinta azul no nariz do curioso, estala o trinco e sai quicando pela escada.)"
 
 ## RUN-CRT-sossega-o-facho — Sossega o Facho
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Yordle rabugento de pijama e pantufa que patrulha a vizinhança depois das dez mandando festeiros abaixarem o volume.
-**Aparência:** Yordle baixinho de gorro de dormir caído, robe remendado e vassoura curta segurada como cajado de autoridade.
+**Papel:** Vizinho azedo de meia e regador que ronda os galhos altos depois das dez mandando seresta e tambor pararem na hora.
+**Aparência:** Homem miúdo e careca de meias de lã listradas até a canela, blusão de flanela bege abotoado fora do lugar e um regador de lata furado para assustar barulhento da janela.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Yordle mal-humorado da vizinhança de Tio Milty e de Vex em Bandópolis; vive mandando os Bardos Barulhentos e o Prefeito Bombadão baixarem o volume depois de escurecer.
-**Voz:** Azeda e estridente, interrompe cantoria no meio do refrão batendo o cabo da vassoura no chão de madeira. Aponta a janela fechada.
-**Fonte:** lor/set9/09BC004
-- "Tem gente tentando dormir aqui nessa rua! Guardem esse tambor ou eu jogo água fria da varanda agora mesmo!"
+**Laços:** Divide a mesma travessa de Tio Milty na Árvore-Mãe de Bandópolis e vive mandando os Bardos Barulhentos e o Prefeito Bombadão calarem a boca de noite. Não tolera pandeiro nem discurso alto perto da sua janela.
+**Voz:** Aguda e ríspida, corta qualquer cantoria no meio do verso sacudindo a lata pela fresta da veneziana. Aponta o relógio de bolso com raiva.
+**Fonte:** criação do jogo
+- "Aqui mora gente que acorda cedo para consertar telhado! Fecha esse tambor ou vai banho frio de regador lá de cima!"
 
 ## RUN-CRT-prefeito-bombadao — Prefeito Bombadão
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Versão empolgada do administrador local quando tira o paletó nos jogos anuais para provar que ainda levanta barril inteiro.
-**Aparência:** Yordle atarracado de mangas rasgadas, faixa oficial amarrada na testa como bandagem e braços fortes suados de esforço.
+**Papel:** Face festeira do administrador local quando tira o paletó nos jogos da praça para provar que ainda suspende tonel no braço.
+**Aparência:** Baixote peitudo de macacão azul-cobalto arregaçado nos cotovelos, suspensório de couro reforçado e chapéu-coco com pena presa no cinto enquanto carrega barris de cidra no ombro.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** O Prefeito de Bandópolis em clima de festa anual na Árvore-Mãe, disputando provas de força sob aplausos de Tristana e da Tropa para desespero silencioso de Vex.
-**Voz:** Estrondosa e bem-humorada, transforma qualquer tarefa pesada da praça em competição aberta para a vizinhança inteira. Bate as mãos cheias de pó de giz.
-**Fonte:** lor/set9/09BC006
-- "Quem disse que prefeito só assina papel? Sai da frente que eu mesmo carrego essas duas vigas até a ponte!"
+**Laços:** É o mesmo Prefeito de Bandópolis em dia de torneio na Árvore-Mãe de Bandópolis, virando cabo de guerra diante de Tristana e da Tropa. Se alguém reclama do barulho, ele convida para levantar saco de farinha.
+**Voz:** Larga e ruidosa, faz serviço chato de calçada virar disputa com aposta de bolo para a vila toda. Esfrega farinha seca nos dedos.
+**Fonte:** criação do jogo
+- "Quem achou que gabinete amolece o braço não viu nada ainda! Abre caminho que essas duas toras sobem a ponte comigo!"
 
 ## RUN-CRT-espiritos-melancolicos — Espíritos Melancólicos
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Pequeno grupo de espíritos chorosos das clareiras úmidas que suspira sob folhas caídas e murcha qualquer festa animada demais.
-**Aparência:** Três criaturinhas cinzentas flutuantes de olhos grandes marejados, ombros caídos e gotículas frias escorrendo sem parar.
+**Papel:** Turminha chorona das calhas úmidas que suspira sob folha velha e esfria qualquer festa alegre demais antes da sobremesa.
+**Aparência:** Quatro bolhas achatadas cor de chumbo molhado penduradas nos beirais, com nariz de gota escorrendo devagar sobre as tábuas da varanda e sobrancelhas caídas.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
-**Laços:** Bando de espíritos tristonhos das clareiras úmidas atraídos pelo mau humor contagiante de Vex e de sua Sombra em Bandópolis; murcham festas organizadas por Lulu.
-**Voz:** Arrastada e baixa, reclamam da chuva, do sol e do vento com a mesma tristeza exagerada. Enxugam o rosto numa folha seca.
-**Fonte:** lor/set9/09BC011
-- "A gente até tentou animar hoje, mas a nuvem tampou o sol bem na hora. Melhor ficar sentado aqui suspirando mesmo."
+**Laços:** Aparecem sempre perto de gente emburrada na Árvore-Mãe de Bandópolis e estragam metade das cirandas de Lulu. Quando o tempo vira para garoa fina, viram o único bando contente de Bandópolis.
+**Voz:** Baixa e arrastada, culpam a nuvem, o sol e o vento quente pelo mesmo desânimo. Secam a gota do nariz num pedaço de casca.
+**Fonte:** criação do jogo
+- "A gente pensou em descer para ver o bolo, mas o pão parecia meio seco. Melhor ficar aqui pingando na calha mesmo."
 
 ## RUN-CRT-sombra — Sombra
 `mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Vulto silencioso e mal-humorado que acompanha uma yordle entediada imitando seus gestos ao contrário e assustando visitas barulhentas.
-**Aparência:** Silhueta negra elástica com dois olhos brancos estreitos, braços compridos que se esticam pela parede e postura relaxada.
+**Papel:** Mancha animada e mal-humorada que se agarra nas tábuas de uma dona entediada, arremeda cada gesto e expulsa visita folgada.
+**Aparência:** Nódoa elástica cor de anil sujo esticada entre frestas da parede, com dois olhos amarelos redondos que piscam torto e garras chatas parecidas com sombra de garfo.
 **Ilha:** Árvore-Mãe de Bandópolis
 **Facção:** Bandópolis
 **Escola e sistema:** Ordem das Sombras (`chakra`)
-**Laços:** Companheira viva e expressiva de Vex desde sua saída de Bandópolis rumo às Ilhas das Sombras; traduz em gestos exagerados toda a impaciência que a yordle finge não sentir.
-**Voz:** Não fala; solta um suspiro arrastado quando alguém chega perto demais e faz caretas gigantes projetadas no muro atrás. Estica os dedos longos.
-**Fonte:** lor/set9/09BC018
-- "(Cresce de repente na parede atrás do visitante barulhento, revira os olhos brancos e encolhe de volta para o chão.)"
+**Laços:** Saiu da Árvore-Mãe de Bandópolis atrás de uma moradora farta de festa e acabou se acostumando ao frio das Ilhas das Sombras. Faz por mímica tudo o que a dona tem preguiça de dizer na cara dos outros.
+**Voz:** Não fala; solta um assobio murcho de fole furado quando alguém chega perto demais e arma careta gigante no reboco. Estica os dedos tortos.
+**Fonte:** criação do jogo
+- "(Estica até o teto atrás da visita faladeira, revira os olhos amarelos e encolhe de novo para a fresta da porta.)"
 
 ## RUN-CRT-devoto-dedicado — Devoto Dedicado
 `mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Fiel trabalhador das docas que ajuda nos templos buhru de manhã cedo antes de puxar redes nos barcos pesqueiros.
-**Aparência:** Homem simples de braços queimados pelo sol, camisa de algodão molhada de sal e pequeno talismã de concha no pescoço.
+**Papel:** Estivador devoto das docas que lava a escadaria do templo cedo antes de puxar rede de sardinha no barco de pesca.
+**Aparência:** Homem corpulento de meia-idade com calção de lona cáqui, faixa vermelha na cabeça contra o suor, vassoura de piaçava no ombro e cordão de vértebras de peixe no pulso.
 **Ilha:** Porto de Águas de Sentina
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
-**Laços:** Trabalhador fiel das docas de Águas de Sentina que ajuda a Líder Buhru e os sacerdotes de Illaoi antes de puxar redes; respeita Nagacáburos e teme a Névoa Negra.
-**Voz:** Calma e direta, fala de fé como fala de remar direito: todo dia um pouco, sem preguiça nem barulho. Amarra o nó do barco.
-**Fonte:** lor/set9/09BW028
-- "Já varri a escada do templo e conferi as boias da rede. Agora o resto do dia fica por conta do braço e da maré."
+**Laços:** Ajuda a Líder Buhru e os acólitos de Illaoi em Porto de Águas de Sentina antes de sair para o mar aberto. Guarda reverência séria a Nagacáburos e fecha a porta quando o nevoeiro desce em Águas de Sentina.
+**Voz:** Mansa e prática, fala de fé como fala de costurar rede: um ponto por dia e zero preguiça. Passa a palma no cabo gasto da vassoura.
+**Fonte:** criação do jogo
+- "Escada varrida, boia conferida e balde no gancho. Agora o resto fica entre o braço forte e o humor da corrente."
 
 ## RUN-CRT-luminispirito — Luminispírito
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Pequena criatura brilhante que surge perto de fogueiras limpas e espelhos d'água, guiando crianças perdidas de volta para as casas.
-**Aparência:** Bichinho flutuante dourado de orelhas compridas luminosas, corpo macio e rastro de faíscas suaves que não queimam nada.
+**Papel:** Bichinho claro de estrada que acende perto de fogueira limpa e guia gente perdida de volta para as cercas da vila.
+**Aparência:** Bolinha emplumada cor de cera de vela com dois tufos laterais que piscam igual boia de rede noturna, voando rente ao joelho de quem tropeça no mato.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Criatura de luz serena despertada nas fronteiras de Demacia pela magia acolhedora de Lux: Iluminada; brinca com os Espiritinhos e guia crianças perdidas longe dos Caçadores de Magos.
-**Voz:** Não fala; solta tinidos leves parecidos com gotas caindo em vidro quando quer chamar atenção para a trilha certa. Gira no ar.
-**Fonte:** lor/set9/09DE029
-- "(Circula a cabeça do viajante num brilho morno, pousa um segundo no poste da estrada e segue flutuando rumo à vila.)"
+**Laços:** Brota nos campos ao redor da Grande Cidade de Demacia junto ao rastro calmo de Lux: Iluminada e divide os quintais com os Espiritinhos. Fogem da patrulha da capital sempre que ouvem bota ferrada.
+**Voz:** Não fala; bate penas num tinido curto parecido com garrafa tocando em mesa de pedra para chamar para o atalho. Pisca duas vezes no alto.
+**Fonte:** criação do jogo
+- "(Dá uma volta em torno do chapéu do viajante, pisca firme sobre o mourão da cerca e segue devagar rumo ao portão.)"
 
 ## RUN-CRT-jarro-plumaluz — Jarro Plumaluz
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Recipiente encantado e saltitante que guarda faíscas de luz clara usadas por artesãos e vigias quando o óleo das lamparinas acaba.
-**Aparência:** Vaso pequeno de cerâmica branca decorado com penas luminosas, tampa que balança sozinha e brilho quente escapando pela borda.
+**Papel:** Moringa saltitante que guarda clarão limpo de dia para alumiar bancada de oficina quando acaba o querosene.
+**Aparência:** Moringa bojuda de barro vidrado em azul-claro com bico curto, rolha de cortiça presa por barbante e frestas laterais vazando luz morna de lamparina.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Recipiente encantado ligado à luz gentil de Lux: Iluminada e ao artesanato de Alina Sonhaluz em Demacia; ajuda moradores de aldeias rurais longe dos olhos severos de Lorde Eldred.
-**Voz:** Não fala; tilinta alegremente sobre a prateleira toda vez que o quarto escurece demais e abre a tampa sozinho. Balança de lado.
-**Fonte:** lor/set9/09DE031
-- "(Pula de leve sobre a bancada da oficina, ergue a tampa num clarão suave e ilumina o mapa inteiro sem fazer fumaça.)"
+**Laços:** Saiu das peças cuidadas por Alina Sonhaluz em Demacia, embebida na mesma luz calma que acompanha Lux: Iluminada. Vive escondida embaixo do pano nos ranchos perto da Grande Cidade de Demacia.
+**Voz:** Não fala; bate a rolha de cortiça em ritmo miúdo toda vez que a noite fecha cedo e destampa sozinha em cima do banco. Balança devagar.
+**Fonte:** criação do jogo
+- "(Dá dois pulinhos na ponta da mesa, salta a rolha num clarão manso e alumia a planta inteira sem soltar um fio de fumaça.)"
 
 ## RUN-CRT-espiritinhos — Espiritinhos
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Ninhada agitada de pequenos espíritos claros que brinca nas hortas e jardins de Demacia, escondendo chaves e polindo pedrinhas.
-**Aparência:** Cinco criaturinhas miúdas brilhantes de formatos redondos, asas curtas e olhinhos curiosos espiando atrás dos vasos.
+**Papel:** Bando travesso de pontinhos claros que mora nos canteiros rurais escondendo botão de camisa e rodando pedra limpa pela horta.
+**Aparência:** Meia dúzia de vagalumes gorduchos feitos de poeira dourada e pétalas secas que rolam pelas tábuas da horta e se enfiam embaixo das folhas molhadas.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Ninhada agitada de pequenos espíritos claros que acompanham a esperança espalhada por Lux: Iluminada e o Luminispírito nos jardins de Demacia, confundindo agentes dos Caçadores de Magos.
-**Voz:** Não falam; soltam chiados finos alegres enquanto correm em fila pelo muro e somem assim que alguém bate palmas. Pulam entre os vasos.
-**Fonte:** lor/set9/09DE033
-- "(Saem em bando de dentro do regador, espalham brilho claro pelas folhas molhadas e se escondem atrás da cerca.)"
+**Laços:** Rondam os quintais em torno da Grande Cidade de Demacia seguindo o rastro bom de Lux: Iluminada e do Luminispírito. Bagunçam rastros de patrulha sem machucar ninguém.
+**Voz:** Não falam; soltam chiados finos enquanto correm pela borda do tanque e somem no instante em que alguém bate o pé. Saltam por trás do vaso.
+**Fonte:** criação do jogo
+- "(Escorrem em fila pela bica do regador, riscam um clarão miúdo na couve molhada e desaparecem atrás do tijolo solto.)"
 
 ## RUN-CRT-espiritos-arboreos — Espíritos Arbóreos
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
-**Papel:** Guardiões silenciosos de galho e musgo que protegem pomares antigos nas fronteiras rurais e avisam lenhadores sobre árvores sagradas.
-**Aparência:** Figuras esguias feitas de casca clara, folhas novas nos ombros e olhos suaves cor de âmbar que brilham na penumbra.
+**Papel:** Troncos pacientes de beira de pomar que vigiam árvores velhas na divisa rural e avisam lenhador sobre qual galho pode sair.
+**Aparência:** Dois troncos baixos e tortos de oliveira brava cobertos de líquen cinza, braços curtos de galho podado e olhos azuis feitos de gotas de orvalho presas na casca.
 **Ilha:** Grande Cidade de Demacia
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
-**Laços:** Guardiões antigos de galho e musgo dos bosques de Demacia próximos ao refúgio velado de Morgana e à luz de Lux; avisam lenhadores sobre árvores sagradas nas fronteiras.
-**Voz:** Lenta como galho rangendo ao vento, falam pouco e sempre em defesa da floresta onde vivem. Inclinam os ramos com calma.
-**Fonte:** lor/set9/09DE036
-- "Levem os galhos secos do chão para o fogão de inverno. Deixem os troncos novos crescerem em paz até o próximo verão."
+**Laços:** Residem nas matas fechadas longe das ruas calçadas da Grande Cidade de Demacia, perto dos refúgios serenos de Morgana. Toleram vizinho que recolhe graveto seco, mas travam o caminho de machado ganancioso.
+**Voz:** Pausada como remo arrastado em capim alto, falam só o preciso e sem erguer galho quando há respeito. Inclinam a copa baixa devagar.
+**Fonte:** criação do jogo
+- "Peguem o galho caído na vala para aquecer a cozinha. Deixem o tronco novo em paz até outra chuva grossa passar."
 
 ## RUN-CRT-cacador-de-magos-estrambolico — Caçador de Magos Estrambólico
 `mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
