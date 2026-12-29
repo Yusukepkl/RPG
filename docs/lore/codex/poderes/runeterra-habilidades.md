@@ -2058,178 +2058,178 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-karma-inspiracao — Inspiração (Karma E)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: A · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um manto translúcido envolve um aliado, engolindo pancadas e acelerando seus calcanhares. Reforçada pelo Mantra, a bênção vira uma onda coletiva que veste o protegido principal com barreira espessa e ainda ampara o bando inteiro ao redor.
-**Custo e limite:** A película aguenta menos fora de formação cerrada; companheiros espalhados demais ficam de fora da onda protetora.
+**Efeito narrativo:** Um manto claro veste o aliado escolhido, engolindo pancadas e dando embalo às botas. Somado ao cântico dobrado, vira onda larga que dá proteção grossa ao alvo principal e ainda reparte cobertura ao bando colado.
+**Custo e limite:** A camada fina aguenta pouco quando a turma se espalha; parceiro longe demais fica sem proteção nenhuma.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Karma#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-karma-mantra — Mantra (Karma R)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 5 · rank: S · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Karma canaliza a força ancestral nas costas e eleva sua próxima técnica básica a uma forma muito mais ampla, alternando entre estouro em roda, cura de sobrevivência ou amparo para toda a tripulação.
-**Custo e limite:** O cântico não faz estrago sozinho e exige escolha certa: desperdiçá-lo numa magia fora de hora deixa o grupo sem resposta na virada do combate.
+**Efeito narrativo:** O conjurador puxa fôlego fundo e acende o poder nas costas, levantando a próxima técnica básica a uma escala bem maior: estouro em dobro no chão, laço que também fecha ferida ou cobertura para o convés inteiro.
+**Custo e limite:** Não machuca ninguém sozinho e cobra cabeça fria na escolha; gastar fora de hora deixa o grupo sem resposta na pior hora.
 **Sistema base:** reiatsu
-**Fonte:** lol-ddragon/16.24.1/Karma#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-karthus-desafio-da-morte — Desafio da Morte (Karthus P)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 1 · rank: B · campeão: Karthus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Quando o corpo seco cai, o espectro de Karthus recusa o silêncio e permanece erguido sobre as próprias cinzas por um breve tempo, livre para seguir entoando magias até concluir sua última cantiga.
-**Custo e limite:** O espírito não consegue dar um único passo depois da queda; quem sai do raio da cova simplesmente deixa o morto cantar para as pedras.
+**Efeito narrativo:** Quando o corpo seco desaba, o vulto do conjurador recusa deitar e fica de pé sobre as próprias cinzas por um tempo curto, livre para seguir entoando magias até fechar a última nota.
+**Custo e limite:** Depois da queda não dá um único passo; quem sai da roda da cova deixa o morto cantar para as pedras.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Karthus#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-karthus-devastar — Devastar (Karthus Q)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Karthus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Um halo esverdeado aparece sob os pés do alvo e estoura logo depois num círculo estreito. Se apanhar apenas uma vítima isolada na área, o clarão concentra toda a ruína e castiga muito mais fundo.
-**Custo e limite:** O aviso no piso entrega o estouro um instante antes da explosão, permitindo que rivais alertas desviem andando sem parar.
+**Efeito narrativo:** Um risco verde acende sob as solas do alvo e explode num segundo em círculo miúdo. Se pegar um único infeliz sozinho na roda, a pancada junta toda a força e rasga muito mais fundo.
+**Custo e limite:** O brilho no piso avisa o estouro um instante antes, permitindo que sujeito esperto saia do caminho andando sem correr.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Karthus#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-karthus-barreira-da-dor — Barreira da Dor (Karthus W)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 2 · rank: A · campeão: Karthus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Duas estacas de névoa erguem uma cortina espectral longa atravessando a passagem. Quem ousa cruzar a parede sente os joelhos travarem em lentidão severa e perde firmeza contra encantamentos que chegam em seguida.
-**Custo e limite:** A barreira não barra fisicamente o avanço nem causa estrago ao toque; basta contornar a ponta para evitar a fraqueza.
+**Efeito narrativo:** Duas estacas de neblina sobem uma cortina comprida atravessando a passagem. Quem atravessa o pano sente os joelhos travarem e fica bem mais fraco contra encantamentos que vierem atrás.
+**Custo e limite:** Não barra corpo nenhum nem arranca pele ao toque; basta dar a volta pela ponta para não sentir o peso.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Karthus#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-karthus-perverter — Perverter (Karthus E)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 3 · rank: A · campeão: Karthus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Com a névoa recolhida, cada morte por perto alimenta o fôlego de Karthus; ao liberá-la, um anel pútrido gira sem parar em volta do manto, corroendo todo inimigo que tenta lutar colado.
-**Custo e limite:** Manter o redemoinho aberto suga a reserva depressa; esquecer a névoa ligada longe dos rivais esvazia o fôlego sem proveito.
+**Efeito narrativo:** Com o círculo fechado, toda queda por perto repõe fôlego a quem carrega a névoa; ao abrir, um anel fétido roda sem parar em volta do casaco, comendo a pele de quem insiste em brigar colado.
+**Custo e limite:** Manter o aro aberto seca a reserva rápido; esquecer ligado longe de inimigo torra fôlego à toa.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Karthus#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-karthus-requiem — Réquiem (Karthus R)
 `sistema: energia_amaldicoada · escola: Névoa Negra e Ruína · estágio: 5 · rank: S · campeão: Karthus · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Karthus ergue o cajado e entoa um canto fúnebre que abraça cada inimigo vivo, sem importar distância ou muralha. Ao fim da melodia, um pilar pálido despenca sobre todas as cabeças ao mesmo tempo.
-**Custo e limite:** O coro exige silêncio imóvel e longo até concluir; qualquer atordoamento ou pancada pesada antes do final corta o canto e desperdiça todo o esforço.
+**Efeito narrativo:** O cajado sobe e uma cantiga seca alcança cada adversário vivo, seja no outro cais ou atrás de muralha. Terminado o verso, um pilar pálido despenca sobre todas as cabeças juntas.
+**Custo e limite:** Pede silêncio e pés pregados até o último acorde; qualquer pancada que tonteie no meio quebra o verso e joga o esforço fora.
 **Sistema base:** energia_amaldicoada
-**Fonte:** lol-ddragon/16.24.1/Karthus#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kassadin-pedra-do-vazio — Pedra do Vazio (Kassadin P)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 1 · rank: B · campeão: Kassadin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** As placas de pedra lavanda presas à armadura de Kassadin amortecem feitiços e rajadas arcanas enquanto ele desliza pelo meio da briga sem esbarrar em corpos ou escudos. A fenda roxa ao redor do passo afasta o empurrão da multidão e mantém o caçador firme no corredor.
-**Custo e limite:** A rocha do Vazio ignora aço, chumbo e soco nu, então pancadas físicas continuam moendo suas costelas e quebrando o fôlego.
+**Efeito narrativo:** As placas roxas amarradas ao peitoral amortecem feitiços e rajadas arcanas enquanto o caçador desliza pela multidão sem esbarrar em escudos ou ombros. Um chiado seco em volta afasta o aperto dos corpos.
+**Custo e limite:** A rocha não liga para ferro, chumbo ou soco nu — pancada seca continua quebrando costela e tirando o ar.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Kassadin#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kassadin-esfera-nula — Esfera Nula (Kassadin Q)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 2 · rank: A · campeão: Kassadin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Arremessa uma bola densa de energia da fenda roxa que atravessa o ar, estala contra o alvo, corta cânticos ou ritos no meio e veste Kassadin numa casca clara contra magia. O impacto faz o conjurador rival engolir a sílaba e perder a linha.
-**Custo e limite:** A película só segura fogo arcano e maldição, deixando a couraça crua para lâminas e pólvora, além de seguir em linha reta fácil de ler.
+**Efeito narrativo:** A mão joga uma bola densa de faísca roxa que estala no peito do alvo, corta cântico ou ritual pela metade e veste o atirador numa película clara contra bruxaria. O tranco faz o rival engolir a palavra.
+**Custo e limite:** A película só segura fogo arcano e maldição, deixando a carne aberta para faca e pólvora, além de voar numa reta fácil de ler.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Kassadin#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kassadin-lamina-infera — Lâmina Ínfera (Kassadin W)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 2 · rank: A · campeão: Kassadin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Carrega a lâmina presa ao antebraço com faísca violácea da fenda e rasga o próximo golpe corpo a corpo com peso brutal, arrancando vigor arcano do ferimento para abastecer a própria respiração. Quando o corte acerta gente de carne e osso, o chiado acende todo o punho.
-**Custo e limite:** Pede distância de um braço e contato limpo no rival; se o inimigo recua fora do golpe, a carga esfria no vazio da luva.
+**Efeito narrativo:** A faca presa ao antebraço acende com chispa violeta e carrega o próximo talho curto com peso brutal, puxando fôlego arcano do corte para encher o peito do usuário. Em gente de carne e osso, o chiado aquece o punho inteiro.
+**Custo e limite:** Pede distância de um braço e acerto limpo; se a presa recuar antes do encontro, a carga morre na luva sem render nada.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Kassadin#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kassadin-forca-de-pulso — Força de Pulso (Kassadin E)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 3 · rank: A · campeão: Kassadin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Suga sobras de magia lançada por aliados e adversários ao redor até vomitar um leque largo de ondas lavandas que abalam o peito e arrastam as botas de quem está à frente. O chão vibra com cheiro acre de ozônio e pedra queimada.
-**Custo e limite:** Numa luta seca de espada sem ninguém conjurando por perto, o pulso demora a encher e ainda deixa os flancos livres.
+**Efeito narrativo:** Absorve restos de magia lançada em volta por amigos e inimigos até vomitar um leque largo de ondas roxas que sacodem o peito e pesam os calcanhares de quem está à frente. Fica no ar cheiro de metal queimado.
+**Custo e limite:** Numa briga seca de porrete sem ninguém conjurando por perto, o pulso demora a encher e deixa os lados descobertos.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Kassadin#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kassadin-caminhar-na-fenda — Caminhar na Fenda (Kassadin R)
 `sistema: nen · escola: Votos de Caça e Recompensa · estágio: 5 · rank: S · campeão: Kassadin · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Rasga o ar à frente numa fresta de fome roxa e ressurge metros adiante em estrondo seco, espalhando choque onde os pés tocam o convés. Repetir o salto em sequência engorda o tranco da chegada e espalha estilhaço lavanda em círculo.
-**Custo e limite:** Cada salto encadeado cobra um bocado mais da reserva até secar o peito de Kassadin e exigir pausa para a cicatriz no ar fechar.
+**Efeito narrativo:** Rasga o ar numa fresta escura e sai metros adiante num estalo seco, espalhando tranco circular onde as botas batem. Emendar saltos em sequência engrossa a pancada da chegada e atira lascas roxas em volta.
+**Custo e limite:** Cada pulo seguido come um pedaço maior da reserva até secar o peito e obrigar pausa para o ar fechar.
 **Sistema base:** nen
-**Fonte:** lol-ddragon/16.24.1/Kassadin#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-katarina-voracidade — Voracidade (Katarina P)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 1 · rank: C · campeão: Katarina · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Toda vez que um oponente já ferido por Katarina tomba, o sangue frio acelera os pulsos dela para emendar nova ofensiva quase sem piscar. Ao apanhar uma adaga fincada no chão, ela gira num arco duplo de ferro capaz de picotar quem cercar sua cintura.
-**Custo e limite:** O embalo depende de baixas ou de facas já plantadas no terreno; contra inimigos resistentes que não caem cedo, a dança perde o fôlego.
+**Efeito narrativo:** Toda vez que um alvo já ferido cai diante das lâminas, o sangue frio acelera os pulsos para emendar outro ataque quase sem pausa. Ao catar uma adaga fincada no piso, o corpo roda em arco duplo picotando quem cercar a cintura.
+**Custo e limite:** O embalo depende de baixas ou de facas já cravadas no terreno; contra bicho duro que não tomba logo, o ritmo esfria.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Katarina#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-katarina-lamina-saltitante — Lâmina Saltitante (Katarina Q)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Katarina · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Atira uma adaga curva noxiana que quica de ombro em ombro entre combatentes próximos antes de rodar pelo ar e cravar em pé logo atrás do primeiro alvo atingido. O tinido metálico já entrega onde ela quer pisar em seguida.
-**Custo e limite:** A faca parada no assoalho avisa todo mundo com olhos atentos, virando isca perigosa quando o adversário prepara golpe justamente ali.
+**Efeito narrativo:** Atira uma adaga curva que quica de ombro em ombro entre combatentes próximos antes de girar no ar e cravar de pé logo atrás do primeiro atingido. O tinido já mostra onde a próxima investida vai cair.
+**Custo e limite:** A lâmina plantada no soalho entrega a jogada a qualquer um com olhos abertos, virando armadilha quando o rival prepara golpe ali.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Katarina#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-katarina-preparacao — Preparação (Katarina W)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Katarina · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Lança uma lâmina limpa para o alto bem sobre a própria cabeça enquanto dispara em arrancada curta para sair da linha de tiro. A faca desce girando para cair exatamente no lugar onde os calcanhares dela estavam, pronta para ser colhida num giro.
-**Custo e limite:** Entre o lançamento e a queda existe um átimo em que a adaga ainda não serve de apoio, forçando escolha rápida sob pressão.
+**Efeito narrativo:** Joga uma faca limpa direto pro alto acima da cabeça enquanto dispara um passo curto para sair da linha de mira. A peça desce girando e crava exatamente onde os calcanhares estavam, pronta para ser pega num giro.
+**Custo e limite:** Entre o arremesso e a queda existe um respiro em que a adaga não serve de apoio, cobrando decisão ligeira no aperto.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Katarina#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-katarina-shunpo — Shunpo (Katarina E)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 3 · rank: B · campeão: Katarina · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Enxuga a distância num piscar borrado até surgir colada a um inimigo, companheiro ou adaga caída, cravando uma estocada seca antes de ajustar o ombro. Serve tanto para cobrar costas desprotegidas quanto para sumir do meio de uma roda fechada.
-**Custo e limite:** Exige um ponto de apoio já presente em cena; se ela cai numa trava ou erra o salto sem saída próxima, paga caro pela armadura leve.
+**Efeito narrativo:** Encurta o espaço num borrão até aparecer colado a inimigo, companheiro ou adaga caída, cravando estocada seca antes de acertar a postura. Funciona tanto para pegar costas abertas quanto para sair do meio de um cerco.
+**Custo e limite:** Precisa de um ponto já em cena para ancorar o salto; cair numa trava sem saída próxima cobra caro pela roupa leve.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Katarina#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-katarina-lotus-da-morte — Chuva de Navalha Cega (Katarina R)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 5 · rank: A · campeão: Katarina · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Crava os calcanhares e roda feito pião escarlate, cuspindo um leque frenético de facas nos alvos mais próximos enquanto deixa cortes que atrapalham qualquer tentativa de curar as feridas. O ar vira um borrão de capas e faísca de aço.
-**Custo e limite:** Prende Katarina ao mesmo pedaço de piso durante todo o giro; empurrão, atordoamento ou passo para fora do círculo desmontam o turbilhão.
+**Efeito narrativo:** Finca os pés e gira feito pião, cuspindo um leque frenético de facas nos mais próximos e deixando cortes que emperram qualquer tentativa de fechar ferida. O redor vira redemoinho de pano e chispa de ferro.
+**Custo e limite:** Prega o combatente no mesmo quadrado de chão durante todo o giro; empurrão, cacetada forte ou passo para trás desmonta o espetáculo.
 **Sistema base:** ferro_negro
-**Fonte:** lol-ddragon/16.24.1/Katarina#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kayle-ascensao-divina — Ascensão Divina (Kayle P)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 1 · rank: S · campeão: Kayle · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Conforme a peleja engrossa e o zelo de Kayle esquenta, as asas acendem em etapas distintas: primeiro aceleram os cortes, depois lançam línguas douradas de longe e por fim derramam ondas flamejantes a cada golpe de espada. A armadura brilha feito chapa saída da forja.
-**Custo e limite:** No começo da luta ela precisa brigar de perto com asas apagadas; pressionar cedo impede que a chama amadureça em alcance aberto.
+**Efeito narrativo:** Conforme o combate esquenta, as asas acendem em etapas: primeiro apressam os cortes, depois mandam línguas douradas de longe e por fim derramam ondas flamejantes a cada golpe de espada. A chapa da armadura esquenta como boca de forno.
+**Custo e limite:** Na abertura da briga, as asas ainda estão apagadas e cobram troca colada; apertar cedo impede o fogo de alcançar distância.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Kayle#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kayle-explosao-radiante — Explosão Radiante (Kayle Q)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 2 · rank: SS · campeão: Kayle · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Conjura uma espada de luz que rasga o corredor e estoura ao primeiro choque, varrendo quem está logo atrás com clarão ardente, atrasando os joelhos e abrindo frestas tanto no aço quanto na guarda arcana dos alvos.
-**Custo e limite:** A lâmina para no primeiro peito largo ou barricada que cruzar a frente, poupando quem se esconde longe atrás da linha.
+**Efeito narrativo:** Molda uma espada clara que vara o corredor e estoura ao primeiro choque, acertando quem está atrás com clarão quente que pesa as pernas e abre frestas tanto no aço quanto na defesa arcana.
+**Custo e limite:** Para no primeiro peitoral largo ou barricada que cruzar a reta, poupando quem se esconde longe atrás da linha.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Kayle#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kayle-bencao-celestial — Duas Penas de Sol (Kayle W)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 2 · rank: SS · campeão: Kayle · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Derrama fogo manso de ouro sobre si mesma e um companheiro próximo ao mesmo tempo, fechando rasgos recentes e empurrando leveza para as pernas dos dois. O calor cheira a cera benta e pedra aquecida ao meio-dia.
-**Custo e limite:** Pede proximidade suficiente para unir as duas silhuetas sob o feixe e consome bastante mana, deixando as espadas mais tímidas logo depois.
+**Efeito narrativo:** Derrama fogo manso de ouro sobre si e um parceiro vizinho ao mesmo tempo, fechando talho fresco e pondo leveza nas botas dos dois. Sobe cheiro de cera quente e laje ao sol.
+**Custo e limite:** Exige distância curta para alcançar ambos e suga mana à beça, deixando as lâminas mais econômicas logo em seguida.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Kayle#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kayle-lamina-de-fogo-estelar — Lâmina de Fogo Estelar (Kayle E)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 3 · rank: SS · campeão: Kayle · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Mantém faíscas estelares chiando ao longo do gume e, quando comandada, solta uma estocada flamejante à distância que castiga com fúria redobrada inimigos já moídos e sangrando. O clarão explode curto, seco e direto na ferida.
-**Custo e limite:** Rende pouco quando gasto em oponente ainda inteiro; disparar fora da hora queima o truque de arremate e abre janela para avanço.
+**Efeito narrativo:** As faíscas correm vivas pelo gume e, ao comando, disparam uma estocada quente à distância que castiga com fúria dobrada quem já sangra e perdeu fôlego. O estalo sai curto, seco e reto na ferida.
+**Custo e limite:** Faz pouco estrago em alvo inteiro; soltar fora de hora queima o golpe de arremate e abre espaço para resposta.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Kayle#E
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kayle-sentenca-divina — Cúpula de Fogo Branco (Kayle R)
 `sistema: mana · escola: Magia de Petricita e Luz de Demacia · estágio: 5 · rank: SSS · campeão: Kayle · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ergue um halo ressonante de luz branca sobre si ou sobre um aliado, negando todo golpe durante o instante de glória enquanto espadas celestes se reúnem acima e despencam em círculo queimando o chão ao redor.
-**Custo e limite:** A proteção passa depressa e cobra muito da reserva; inimigos atentos recuam da chuva dourada e voltam a apertar assim que ela termina.
+**Efeito narrativo:** Fecha um halo de luz branca sobre si ou sobre um aliado, negando todo golpe durante um instante enquanto espadas claras se juntam no alto e caem em círculo queimando o soalho em volta.
+**Custo e limite:** A blindagem dura pouco e drena grande reserva; inimigo atento recua da chuva clara e fecha de volta quando apaga.
 **Sistema base:** mana
-**Fonte:** lol-ddragon/16.24.1/Kayle#R
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kayn-a-foice-darkin — Ceifador do Cabo Febril (Kayn P)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 1 · rank: B · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Kayn disputa o próprio pulso com Rhaast, a foice viva presa às mãos: combater alvos ágeis nutre a astúcia do assassino das sombras em emboscadas súbitas, enquanto bater em corpos duros alimenta o demônio que bebe vigor dos cortes.
-**Custo e limite:** Enquanto nenhum dos dois vence a queda de braço, o lutador carrega metade de cada força e vacila se forçar combate no terreno errado.
+**Efeito narrativo:** O portador briga pelo próprio pulso contra a foice viva que segura: derrubar gente ágil alimenta a astúcia do corte furtivo para emboscadas, enquanto bater em corpos grossos nutre a fome bruta da lâmina que bebe vigor nos rasgos.
+**Custo e limite:** Enquanto nenhum dos dois lados vence a disputa, o lutador carrega metade de cada força e patina se brigar no terreno errado.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Kayn#P
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kayn-corte-ceifador — Corte Ceifador (Kayn Q)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 2 · rank: A · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Arranca para a frente em investida baixa e gira imediatamente a foice larga ao redor dos calcanhares, rasgando carne e madeira em dois tempos contínuos. O cabo longo limpa um semicírculo inteiro de uma só respiração.
-**Custo e limite:** O avanço curto joga Kayn dentro da roda adversária; se o rival dá um passo lateral no instante certo, foge do segundo arco.
+**Efeito narrativo:** Avança agachado num arranco e gira logo depois a foice comprida rente aos calcanhares, rasgando carne e madeira em dois tempos sem respiro. O cabo largo varre meio círculo de uma só puxada.
+**Custo e limite:** O avanço curto joga o atacante no meio da roda; um passo de lado na hora certa já escapa do segundo arco.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Kayn#Q
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kayn-alcance-da-lamina — Alcance da Lâmina (Kayn W)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 2 · rank: A · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Risca a crescente da foice numa faixa estreita à frente, abrindo talho fundo e atrasando passos; tomado pelas sombras ele segue andando enquanto um vulto faz o corte, e dominado por Rhaast ergue os alvos pelo ar no impacto.
-**Custo e limite:** Fora da forma das sombras, Kayn precisa plantar os pés ao erguer a lâmina, entregando o ângulo exato para quem vigia seu ombro.
+**Efeito narrativo:** Risca a curva da foice numa faixa estreita à frente, abrindo corte fundo e atrasando pernas. Pelo lado furtivo, o portador segue andando enquanto um vulto faz o talho; pelo lado faminto, o impacto joga os alvos para o alto.
+**Custo e limite:** Sem dominar o lado furtivo, precisa plantar os pés ao erguer a haste, mostrando o ângulo exato a quem vigia o ombro.
 **Sistema base:** chakra
-**Fonte:** lol-ddragon/16.24.1/Kayn#W
+**Fonte:** criação do jogo
 
 ## RUN-HAB-kayn-passo-das-sombras — Passo das Sombras (Kayn E)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 3 · rank: A · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
