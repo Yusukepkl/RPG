@@ -1136,3 +1136,1302 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Fala 2:** Descanse um minuto perto do fogão antes de encarar essa água fria de volta.
 **Fonte:** adaptacao/corsarios
 [mestre] **Segredo:** Deixou recados em garrafas guiando navios perdidos por anos.
+## COR-ORG-31 — Anselmo Bicalho
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Cobra dívida de taberna em doca pequena e ensina briga de pé descalço pros aprendizes do cais.
+**Aparência:** Humano baixo de pele parda ressecada de sol, ombros redondos, cabelo preto ralo colado na testa e dente da frente lascado. Veste camisa aberta de algodão cru com manga rasgada, calça dobrada na canela e faixa azul-desbotado na cintura, apoiado num tonel de sardinha diante de molhe cinza.
+**Ilha:** Porto do Marinheiro Sereno
+**Facção:** Independente (cobrador das docas de Porto do Marinheiro Sereno)
+**Escola e sistema:** Dança de Sola Quente (`haki`)
+**Laços:** Bate boca toda terça com Bento Serralha por causa de apostas de queda de braço; ainda deve uma caixa de pregos a Dário Mendonça.
+**Voz:** Fala cantada e arrastada, sempre cobrando troco antigo; estala os dedos do pé descalço na tábua antes de soltar aviso.
+**Fonte:** criação do jogo
+- "Quem come fiado sem pagar no fim da lua aprende a dançar no tabuado quente antes da maré descer."
+- "Tô cobrando metade hoje porque teu barco ainda tá inteiro. Amanhã vem juros e chute no tornozelo."
+
+## COR-ORG-32 — Jurema Abrolho
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: C · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Desobstrui tubulações de salmoura e escolta botes que entram em galpões alagados na maré cheia.
+**Aparência:** Coralina troncuda de pele verde-oliva lisa, escamas finas cobrindo os antebraços, fendas de guelra largas sob o maxilar e crista óssea curta atrás da nuca. Veste colete de lona encerada marrom-escuro sobre túnica cinza sem mangas, calção de corda e chave de bronze no cinto, de pé junto a comporta úmida.
+**Ilha:** Cais do Coral Branco
+**Facção:** Sociedade da Quilha Firme
+**Escola e sistema:** Pugilato de Maré Funda (`haki`)
+**Laços:** Vende vedação de borracha para Sílvia Resina e desconfia do jeito folgado de Renan Leilão na conferência de peso.
+**Voz:** Frases curtas, úmidas de chiado nas guelras; coça a crista do pescoço com o nó do polegar quando sente mentira.
+**Fonte:** criação do jogo
+- "Essa válvula tá engasgada com craca velha faz semana. Se eu bater sem fechar a comporta, você lava a cara no canal."
+- "Não encosta lanterna na borracha fresca ou perde a travessia inteira. Trabalho seco sai mais barato que resgate."
+
+## COR-ORG-33 — Belmiro Alísio
+`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: D · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Carrega cartas urgentes e previsões de rajada entre faróis altos e barcos de cabotagem.
+**Aparência:** Alado magro de pele clara queimada nas maçãs do rosto, asas branco-sal com pontas cinzentas gastas de cabo e olhos apertados contra claridade. Usa jaqueta curta de brim caramelo furada nas costas pras asas, calça justa cinza e bolsa de couro cruzada no peito, empoleirado num poste de amarração.
+**Ilha:** Pontal da Bruma Escarpado
+**Facção:** Independente (mensageiro aéreo do West Blue)
+**Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
+**Laços:** Costuma levar recados de comércio para Ivete Borges e evita chegar perto da brigada de Caio Valença quando o vento vira pro sul.
+**Voz:** Sussurra nomes de nuvens como quem reza e interrompe o outro pra olhar bandeira; ajeita as penas do ombro direito antes de responder.
+**Fonte:** criação do jogo
+- "Essa virada de sudoeste traz chuva grossa antes da noite. Se teu pano tá podre, dobra agora enquanto ainda há luz."
+- "Entrega urgente custa o dobro quando o vento corta de frente. Carta molhada não paga nem alpiste."
+
+## COR-ORG-34 — Taísa Mangue
+`original: sim · mar: Novo Mundo · cultura: Corsários (One Piece) · rank: B · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Vigia canais de raiz fechada e despista navios da armada que tentam mapear atalhos do manguezal.
+**Aparência:** Pelamar ágil de pelo curto ferrugem-escuro salpicado de branco no queixo, focinho fino, orelhas rasgadas em ponta e garras pretas limpas. Veste capa curta de pano verde-musgo sobre gibão de couro batido, faixa vermelha no pulso e adaga de cabo de osso na bota, parada sobre raiz molhada do atracadouro.
+**Ilha:** Enseada do Falcão Soberana
+**Facção:** Levante da Corda Solta
+**Escola e sistema:** Trama de Aços Cruzados (`haki`)
+**Laços:** Troca folha medicinal com Aoi Lanterna e já salvou Clarice Nobre de uma patrulha parada no canal morto.
+**Voz:** Fala baixa e chiada, sem desperdiçar sílaba; cheira o ar por cima do ombro e dobra a orelha esquerda pro som da água.
+**Fonte:** criação do jogo
+- "Remo de farda faz um barulho chato na raiz oca. Desliga essa lamparina e deixa meu bote puxar na sombra."
+- "Passagem segura hoje não dura até a próxima enchente. Paga o sal combinado ou acha teu próprio buraco."
+
+## COR-ORG-35 — Haldor Caverna
+`original: sim · mar: Novo Mundo · cultura: Corsários (One Piece) · rank: A · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Encurva troncos inteiros no vapor para montar cavernas reforçadas de navios pesados.
+**Aparência:** Gigante das Correntes largo como paredão, pele avermelhada de forno, barba loiro-palha trançada em dois nós grossos e cicatriz de estilhaço na sobrancelha. Veste avental imenso de couro cru sobre camisa xadrez sem mangas, calça grossa de lã escura e luvas pesadas, apoiando um malho de carvalho na doca de pedra.
+**Ilha:** Baía da Serpente Serena
+**Facção:** Sociedade da Quilha Firme
+**Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
+**Laços:** Bebe hidromel frio com Ragnar Tronco uma vez por estação e discute medidas de lança de ferro com Astrid Escudo.
+**Voz:** Voz funda que faz copo tremer na prateleira; bate o calcanhar largo uma vez antes de dizer preço ou aviso.
+**Fonte:** criação do jogo
+- "Madeira verde grita bonito na prensa quente. Se teu capitão economiza no vapor, o casco racha na primeira onda brava."
+- "Não tô pedindo pressa, tô pedindo espaço no píer. Tira essa chalupa daqui antes que eu vire a viga."
+
+## COR-ORG-36 — Quirino Biela
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: civil · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Rasteja por dentro de boias de madeira e caixas de leme para apertar cunha solta onde mão grande não alcança.
+**Aparência:** Frestante baixinho de pele oliva-clara, orelhas pontudas sujas de serragem, nariz redondo e polegares achatados cheios de calos. Usa macacão remendado com retalho azul de vela, botão de latão servindo de fivela no cinto e pequena mochila de musgo seco, equilibrado na borda de um barril.
+**Ilha:** Enseada da Bruma Serena
+**Facção:** Independente (consertador miúdo de estaleiros)
+**Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
+**Laços:** Mora no sótão da oficina de Ademar Pacheco e guarda linhas sobressalentes que Cássia Coutinho esquece no assoalho.
+**Voz:** Aguda, ligeira e risonha, sempre medindo o mundo por fresta e prego; bate uma cunha de madeira no bolso quando pensa.
+**Fonte:** criação do jogo
+- "Lá dentro do leme tinha um ninho de rato e duas cavilhas frouxas. Só pague o fio de sebo e um punhado de noz."
+- "Gente alta pisa tudo sem ver o que range embaixo da bota. Me dá um assobio antes de soltar a âncora."
+
+## COR-ORG-37 — Simone Patacho
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: B · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Fiscaliza contrabando de ferro nos mastros altos e derruba ganchos de abordagem antes que alcancem o convés.
+**Aparência:** Vergueira alta e estreita de pele morena clara, braços compridos com dobra dupla nítida no antebraço, cabelo castanho crespo em rabo curto e clavícula marcada. Veste casaco azul-marinho de gola dura, calça cinza reforçada nos joelhos e cinto cheio de correntes leves, segurando um croque curto junto ao guindaste.
+**Ilha:** Porto do Vagalume Feroz
+**Facção:** Forte Central da Armada
+**Escola e sistema:** Trama de Aços Cruzados (`haki`)
+**Laços:** Presta contas de carga apreendida ao Comodoro Artur Vilela e já cruzou ferro duas vezes com Berenice Lacerda em inspeção de lâminas.
+**Voz:** Seca, cadenciada e alerta a ruído de metal; dobra devagar o antebraço direito estalando a junta quando fecha acordo.
+**Fonte:** criação do jogo
+- "Ninguém sobe mastro nesta doca sem mostrar a mão aberta. Meu croque chega onde seu ombro nem pensa em dobrar."
+- "Essa carga diz peixe seco no papel, mas o guincho chiou demais pro peso. Abre o caixote ou dorme preso."
+
+## COR-ORG-38 — Euclides Fardo
+`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Conduz comboios de carvão de ilha em ilha no inverno e afugenta saqueadores com pancada seca na nevasca.
+**Aparência:** Humano corpulento de pele avermelhada do frio, barba grisalha cheia de gelo seco nas pontas, pescoço largo e ombros cobertos de graxa. Usa casacão de lã chumbo abotoado até o queixo, gorro de tricô ferrugem e luvas de couro curtido, puxando uma corrente pesada num trapiche coberto de geada.
+**Ilha:** Ilhote do Tubarão Cinzento
+**Facção:** Frota do Alvará de Ferro
+**Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
+**Laços:** Compra lampião reserva de Valdemar Vigia e troca mapa de fendas de gelo com Caetano Gelo-Sal a cada virada fria.
+**Voz:** Grossa, pausada e rabugenta; solta fumaça branca pelo nariz a cada pausa e bate o punho no próprio peito pra espantar frio.
+**Fonte:** criação do jogo
+- "Carvão ruim apaga no meio da rajada e transforma convés em caixão. Paga o bom enquanto ainda tem saco seco."
+- "Meu alvará vale mais que conversa de taverna aqui no norte. Abre passagem ou empurro tua prancha pro gelo."
+
+## COR-ORG-39 — Araci Moreia
+`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: D · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Pesca polvo de pedra em fendas rasas e vende cola de tinta escura pros calafates do mercado.
+**Aparência:** Coralina delgada de pele azul-ardósia com manchas claras nos ombros, membranas finas entre os dedos, cabelos pretos em mechas grossas úmidas e pequenas barbatanas nos cotovelos. Veste blusa cinza de fibra trançada, calção pardo amarrado com cordão e bolsa de couro à prova d'água, sentada numa pedra lisa da praia.
+**Ilha:** Pontal das Gaivotas Alto
+**Facção:** Independente (mergulhadora e mercadora de tinta)
+**Escola e sistema:** Pugilato de Maré Funda (`haki`)
+**Laços:** Entrega frascos de tinta naval para Irma Tábua e ouve boatos trazidos da costa norte por Teo Espuma.
+**Voz:** Fala ágil e bem-humorada, cortando palavras com clique curto na garganta; enxuga o punho no antebraço liso antes de abrir o vidro.
+**Fonte:** criação do jogo
+- "Polvo de pedra morde mais fundo que cachorro bravo quando sente cheiro de óleo. Traz mão firme se quiser ir comigo."
+- "Essa tinta segura rachadura de casco até na ressaca alta. Se quiser pechinchar, compra lama na feira."
+
+## COR-ORG-40 — Zózimo Rajada
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: B · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Vigia tempestades de cima dos penhascos e cobra pedágio de orientação pra cargueiros perdidos na neblina.
+**Aparência:** Alado alto e ossudo de pele bronzeada, asas cinza-chumbo com uma faixa branca na pena maior, cavanhaque fino e olhos amarelados vivos. Usa capa curta impermeável amarela presa ao peito, calça preta leve e óculos de aro de latão pendurados no pescoço, equilibrado num beiral estreito sobre a espuma.
+**Ilha:** Pico do Falcão Pacífico
+**Facção:** Junta das Quatro Âncoras
+**Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
+**Laços:** Passa avisos de corrente de vento para Ester Bico-Fino e evita cruzar espaço aéreo perto da torre de Dirceu Salgado.
+**Voz:** Tom zombeteiro e apressado, como quem sempre tem outro barco chegando; abre e fecha a asa esquerda duas vezes quando duvida.
+**Fonte:** criação do jogo
+- "Vento parado aqui em cima dura menos que paciência de cobrador. Quer saída limpa da névoa? Deixa o ouro na cesta."
+- "Não tô ameaçando ninguém, só contando o preço da pedra lá embaixo. Sem meu apito vocês viram tábua solta."
+
+## COR-ORG-41 — Alzira Reboco
+`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Vende cal, sal grosso e argamassa marítima pras muralhas baixas do cais e conserta chaminés de cozinha naval.
+**Aparência:** Humana robusta de meia-idade com pele negra brilhando de suor, lenço vermelho enrolado na cabeça sobre cachos grisalhos e antebraços brancos de pó de cal. Veste saia grossa marrom presa com alfinete, blusa cinza arregaçada e avental de pano cru, mexendo uma pá larga dentro de cocho de pedra.
+**Ilha:** Cais das Estrelas Bravo
+**Facção:** Independente (mestra de obra costeira)
+**Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
+**Laços:** Hospeda recados da pensão de Marta Salina e cobra conserto atrasado de uma chaminé que Jonas Pólvora deixou estourar.
+**Voz:** Forte, direta e cheia de risada curta pelo nariz; bate a espátula na borda do balde pra pontuar cada frase.
+**Fonte:** criação do jogo
+- "Cal barata derrete na primeira chuva de salitre e derruba o telhado em cima do teu jantar. Compra da boa logo."
+- "Deixo teu fogão de bordo sem vazar fumaça antes do sol sumir, mas nada de pirata cuspindo no meu quintal."
+
+## COR-ORG-42 — Norberto Tocaia
+`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: C · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Coleta informes nos becos de neve e escolta testemunhas quietas para fora dos portos vigiados.
+**Aparência:** Pelamar de porte médio com pelo cinza-rajado bem grosso no peito, focinho manchado de branco, olho esquerdo fechado por risco velho e garras aparadas. Veste sobretudo curto azul-petróleo com gola erguida, cachecol de lã marrom e cinto de sacos de couro, encostado num muro de pedra úmida.
+**Ilha:** Porto de Ferro Oculto
+**Facção:** Escritório da Tinta Apagada
+**Escola e sistema:** Dança de Sola Quente (`haki`)
+**Laços:** Já trocou envelope selado com Severino Maltez num corredor lateral e nunca mais cumprimentou Álvaro Trindade desde uma revista pesada.
+**Voz:** Quase um murmúrio rouco, sem subir o tom nunca; acaricia o bigode duro com dois dedos enquanto mede a rua.
+**Fonte:** criação do jogo
+- "Quem anda na neve deixando rastro fundo demais não dura duas noites neste porto. Puxa a gola e anda perto da parede."
+- "Meu papel aqui acaba na ponta do píer. Se teu barco atrasar, suma sem perguntar meu nome."
+
+## COR-ORG-43 — Sebastião Meada
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Torce cabos de cânhamo no molhe de sol e ajuda a puxar redes pesadas quando o mar vira.
+**Aparência:** Humano jovem e magricela de pele clara sardenta, cabelo castanho claro bagunçado caindo no olho, nariz comprido e mãos enroladas em pano pra não cortar com sisal. Usa regata azul-clara encardida, bermuda cinza e chinelo de corda preso ao tornozelo, sentado junto a uma bobina de cabo grosso.
+**Ilha:** Pontal dos Pescadores Selvagem
+**Facção:** Independente (cordeiro e aprendiz de convés)
+**Escola e sistema:** Dança de Sola Quente (`haki`)
+**Laços:** Aprende nós difíceis com Cláudio Moinho e entrega rolos de barbante fino pra Cássia Coutinho toda sexta.
+**Voz:** Apressado e meio tímido, mas teimoso quando falam de corda; morde a ponta do lábio e enrola o dedo no fio livre.
+**Fonte:** criação do jogo
+- "Cabo torcido frouxo arrebenta bem no meio da manobra e ainda rasga tua bota. Espera que eu aperto essa volta."
+- "Sei fazer amarração de tempestade melhor que muito veterano metido. Só me paga direito e sem risadinha."
+
+## COR-ORG-44 — Odilon Ostral
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: B · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Caça barcos clandestinos que entram sem tributo nos recifes rasos e vigia as comportas noturnas.
+**Aparência:** Coralino alto de ombros enormes, pele cobre-escuro lustrosa, escamas miúdas no peito, fendas de guelra fundas e mandíbula marcada por cracas velhas. Veste jaquetão aberto de lona preta sem mangas, cinto largo de couro com fivela de ferro e calça até a canela, apoiado numa barra de lastro no cais escuro.
+**Ilha:** Angra do Trovão Ardente
+**Facção:** Forte Central da Armada
+**Escola e sistema:** Pugilato de Maré Funda (`haki`)
+**Laços:** Teve uma briga feia de doca contra Ramiro Salema por causa de pedágio e costuma reportar movimento estranho para Marisa Corrêa.
+**Voz:** Grave, direta e sem paciência pra choro; sopra espuma fina pelo canto da boca antes de mandar recuar.
+**Fonte:** criação do jogo
+- "Água rasa tem dono e não é bando que acha bonito chegar gritando. Abaixa o ferro e mostra o despacho."
+- "Pedi só o papel da carga, não a história triste da tua mãe. Quem empurra proa sem licença toma soco de maré."
+
+## COR-ORG-45 — Clarabela Gávea
+`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: C · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Sobe rapidamente até os cestos altos pra reparar roldanas quebradas e solta lastro no meio do temporal.
+**Aparência:** Vergueira magra e comprida de pele parda-dourada, braços longos com dupla dobra que descansam cruzados na nuca, cabelo preto crespo preso em coque alto e dedos cheios de esparadrapo. Veste camiseta amarela gasta, calça cargo verde-oliva e cinto de mosquetões de latão, segurando uma corda fina perto do mastro.
+**Ilha:** Recife da Maré Feroz
+**Facção:** Sociedade da Quilha Firme
+**Escola e sistema:** Trama de Aços Cruzados (`haki`)
+**Laços:** Compra moitões reforçados de Guto Cordame e já disputou corrida de subida de verga com Breno Cavalcante num estaleiro lotado.
+**Voz:** Rápida, alegre e firme nos palavrões secos quando falta ferramenta; gira um mosquetão no indicador enquanto responde.
+**Fonte:** criação do jogo
+- "Aquele moitão de popa tá rangendo igual dente quebrado. Se subir vela alta agora, eu desço com o mastro junto."
+- "Segura firme a ponta lá embaixo que eu faço o nó no escuro. Derrubou a chave, paga o almoço."
+
+## COR-ORG-46 — Einar Amarra
+`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: B · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Quebra blocos de gelo na entrada do estreito e segura âncoras de navio mercante durante ventania forte.
+**Aparência:** Gigante das Correntes maciço de pele clara avermelhada no nariz, cabelo ruivo-apagado cortado curto, queixo quadrado com cicatriz de arpão e braços tão grossos quanto barriga de pipa. Veste colete acolchoado de couro pardo sobre camisa cinza grossa, calça de sarja presa por corda e botas enormes, de pé sobre estaca reforçada.
+**Ilha:** Península do Fogo Morto Luminosa
+**Facção:** Frota do Alvará de Ferro
+**Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
+**Laços:** Devo uma travessia calma a Aníbal Fagundes que já passou por ali num inverno ruim, e compra sal grosso para conserva com Dário Mendonça.
+**Voz:** Lento, constante e meio entediado; bate a mão espalmada no ombro da pessoa só pra ver se o joelho aguenta.
+**Fonte:** criação do jogo
+- "O gelo dessa boca engana marujo de verão. Parece fino até rasgar o costado inteiro do teu casco."
+- "Não brigo por moeda pequena, mas também não seguro cabo de quem cospe na minha água quente."
+
+## COR-ORG-47 — Rosália Estopa
+`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Limpa conveses engordurados com areia grossa e revende óleo de baleia engarrafado pros faróis locais.
+**Aparência:** Humana baixinha e atarracada de pele morena queimada, cabelos castanhos em trança curta sob lenço cinza, bochechas cheias e mãos avermelhadas de sabão forte. Usa vestido prático azul-petróleo até a canela, avental marrom com bolso largo e tamancos presos com correia, carregando duas latas junto ao depósito de óleo.
+**Ilha:** Baía da Cascata Serena
+**Facção:** Independente (limpeza de casco e comércio de óleo)
+**Escola e sistema:** Dança de Sola Quente (`haki`)
+**Laços:** Entrega sobra de pano limpo pra Lúcia Laranjeira e reclama todo mês da sujeira que o bando de Félix Palheta deixa quando encosta ali.
+**Voz:** Fala firme e apressada, sempre comparando todo mundo a óleo rançoso; seca as mãos no avental duas vezes antes de cobrar.
+**Fonte:** criação do jogo
+- "Se teu cozinheiro continua jogando gordura quente perto do cabo seco, esse barco vira fogueira até sexta."
+- "Óleo decente cheira limpo e não entope pavio. Leva duas latas e para de chorar centavo."
+
+## COR-ORG-48 — Petúnia Cavilha
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: D · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Revisa frestas internas de bússolas de pressão e limpa poeira de mola em relógios navais.
+**Aparência:** Frestante esguia de pele terrosa quente, olhos escuros brilhantes, cabelo preto espetado preso com clipe de cobre e dedos minúsculos sem nenhum calo solto. Veste túnica feita de retalho bege de saco de café, botinhas de feltro cinza e bolso lateral cheio de pinças, sentada numa caixa de instrumentos.
+**Ilha:** Rocha da Maré Vibrante
+**Facção:** Sociedade da Quilha Firme
+**Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
+**Laços:** Trabalha em silêncio debaixo da bancada de Heitor Bússola e troca peça de vidro rachado com Célia Tinta-Fina.
+**Voz:** Rápida e exigente, reclamando do barulho de bota alheia; gira uma pinça fininha entre o polegar e o indicador enquanto fala.
+**Fonte:** criação do jogo
+- "Vocês acham que bússola aguenta porrada no balcão igual garrafa de rum. Essa agulha tá torta porque alguém bateu nela."
+- "Não respira em cima da mesa aberta que um sopro teu joga minha mola direto no ralo."
+
+## COR-ORG-49 — Teodoro Lastro
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: A · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Comanda abordagens pesadas de inspeção na rota central e decide quem entra com bandeira arriada.
+**Aparência:** Humano alto e seco de pele clara curtida, cabelo grisalho penteado pra trás sem um fio solto, mandíbula magra e cicatriz reta acima do lábio superior. Veste casaco naval branco encardido de sal com gola vermelha, luvas pretas gastas e bastão curto de ferro na cintura, parado diante do portão de ferro do píer.
+**Ilha:** Porto do Tubarão Dourado
+**Facção:** Forte Central da Armada
+**Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
+**Laços:** Responde direto a Heitor Drumond em caso de motim pesado e já repreendeu Breno Corrente por esquecer tranca aberta em ronda externa.
+**Voz:** Medida, seca e cortante como lâmina fria; junta as duas luvas atrás das costas e mede a distância até o outro ombro.
+**Fonte:** criação do jogo
+- "Se tua bandeira não tá arriada antes da boia vermelha, minha guarnição trata o casco como alvo de treino."
+- "Já vi capitão demais prometer ordem e sair devendo corpo na doca. Entrega o manifesto agora."
+
+## COR-ORG-50 — Marília Galerna
+`original: sim · mar: Novo Mundo · cultura: Corsários (One Piece) · rank: A · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Conduz patrulhas de batedores em torno de penhascos úmidos e desarma sinalizadores de frota rival.
+**Aparência:** Alada compacta e musculosa de pele morena clara, asas cinza-escuro manchadas de óleo de chuva nas pontas, cabelo preto raspado dos lados e risco fino na testa. Usa colete de couro preto aberto nas omoplatas, calça cinza de tecido grosso e apito de lata pendurado no cordão, vigiando do alto de uma pedra molhada.
+**Ilha:** Atol do Trovão Luminoso
+**Facção:** Levante da Corda Solta
+**Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
+**Laços:** Leva recados urgentes de rota pro pessoal de Leandro Fonseca e mantém uma dívida antiga de vida com Mirela Nuvem-Branca.
+**Voz:** Seca, veloz e impaciente com plano comprido; sacode as penas molhadas pra fora com um tranco de ombros antes de dar sinal.
+**Fonte:** criação do jogo
+- "O ar pesado acima daquela nuvem cheira a descarga seca. Muda o rumo ou frita esse mastro de ferro."
+- "Não espero barco preguiçoso quando o céu fecha. Quem fica pra trás paga o próprio silêncio."
+
+## COR-ORG-51 — Vicente Bordo
+`original: sim · mar: Novo Mundo · cultura: Corsários (One Piece) · rank: S · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Guarda a fronteira norte de um cartel mercante e cobra caro de qualquer armada que tente forçar passagem.
+**Aparência:** Humano de meia-idade com tronco largo de remador, pele queimada escura, cabelo castanho crespo cheio de salitre, nariz quebrado e expressão fechada. Usa casacão preto de lã grossa com botões de osso sobre camisa branca suada, botas altas e facão curto embainhado nas costas, esperando junto a um canhão coberto de lona.
+**Ilha:** Cabo do Vagalume Sagrado
+**Facção:** Junta das Quatro Âncoras
+**Escola e sistema:** Trama de Aços Cruzados (`haki`)
+**Laços:** Já trocou olhares frios com Dante Vasconcelos num atracadouro vazio e negoceia armas curtas de mão com Kengo Forja-Fria.
+**Voz:** Pouquíssimas palavras, roucas e diretas; gira o facão uma meia-volta na bainha antes de abrir exceção ou negar.
+**Fonte:** criação do jogo
+- "Chegou até aqui com barco inteiro porque ninguém me pagou ainda pra partir essa quilha. Fala curto."
+- "Cansaço e pressa matam mais gente neste mar que tempestade. Descansa essa lâmina antes de me encarar."
+
+## COR-ORG-52 — Dorival Merluza
+`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: C · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Mergulha para recuperar caixas caídas na lama do porto e vende sucata de cobre aos fundidores locais.
+**Aparência:** Coralino largo e de pouca estatura, pele azul-cinza manchada de areia, fendas de guelra largas sobre as costelas e antebraços curtos cobertos de cicatriz de craca. Veste camiseta rasgada bege, calção escuro cheio de ganchos de latão e colar de dentes de peixe pequeno, limpando um baú encharcado na rampa.
+**Ilha:** Enseada do Trovão Solitária
+**Facção:** Independente (resgatador de carga submersa)
+**Escola e sistema:** Pugilato de Maré Funda (`haki`)
+**Laços:** Divide achados de cobre com Lígia Rezende quando o mar traz carga boa e evita cruzar caminho com Baltazar Ferro.
+**Voz:** Rouco, meio arrastado e dado a piada seca; bate água pra fora das narinas antes de dar o lance final.
+**Fonte:** criação do jogo
+- "O que afunda na minha lama vira trabalho meu e metade fica comigo. Não gosta? Desce sem ar e busca."
+- "Cobre verde ainda compra arroz seco na praça. Ferro podre de canhão eu largo no fundo mesmo."
+
+## COR-ORG-53 — Benedita Canastra
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Vende pão salgado, peixe assado na folha e água doce em baldes para tripulações que não podem descer muito.
+**Aparência:** Humana madura de corpo firme, pele negra retinta, cabelo grisalho curto coberto por lenço amarelo e sorriso curto de lado. Veste blusa branca de algodão, saia estampada azul-marinho e avental com dois bolsos cheios de moeda de cobre, de pé atrás de uma banca de madeira coberta de lona.
+**Ilha:** Pontal das Conchas Fértil
+**Facção:** Independente (vendedora de rancho no cais)
+**Escola e sistema:** Dança de Sola Quente (`haki`)
+**Laços:** Guarda laranja boa pro menino Nestor Motta e costuma separar peixe quente pra Dora Barreto nas noites de carga atrasada.
+**Voz:** Fala rápida, maternal só na aparência e dura no caixa; bate a faca de pão no balcão quando alguém tenta enfiar a mão sem pagar.
+**Fonte:** criação do jogo
+- "Pão de hoje segura viagem até o canal fundo sem mofar. Cheira aqui e larga essa mão fora da bandeja."
+- "Água limpa tá cara porque o poço secou metade. Quer desconto? Traz lenha seca pra minha fogueira."
+
+## COR-ORG-54 — Laurindo Farol
+`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Mantém o óleo da torre costeira, afasta pássaros ladrões e toca o sino de neblina durante maré de ressaca.
+**Aparência:** Humano magro e curvo de pele clara queimada na nuca, barba castanha rala, olhos vermelhos de fumaça de lampião e orelhas grandes. Usa jaqueta marrom remendada nos cotovelos, calça cinza de brim grosso e chinelo fechado de couro, apoiando a mão num badalo de bronze gasto junto à porta da torre.
+**Ilha:** Monte do Horizonte Sereno
+**Facção:** Forte Central da Armada
+**Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
+**Laços:** Repassa folhas de clima para Lúcia Ribeiro quando ela cruza pelo oeste e resmunga do óleo caro que Tomás Nogueira esqueceu de anotar.
+**Voz:** Pausada, meio rouca de tanto gritar no vento; limpa os dedos no pano oleoso enquanto observa a linha da espuma.
+**Fonte:** criação do jogo
+- "Quando a gaivota dorme de bico virado pro morro, é hora de dobrar corda e tirar bote da areia."
+- "Esse sino já acordou bêbado demais no meio da noite. Só bato por pedra real no canal."
+
+## COR-ORG-55 — Fabíola Calado
+`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Fiscaliza o peso das embarcações no dique e treina aprendizes na leitura rápida de calado e maré rasa.
+**Aparência:** Humana alta de ombros retos, pele parda clara, cabelo castanho liso cortado curto atrás da orelha e cicatriz fina na palma direita. Usa camisa azul-cinza de manga dobrada, colete de couro preto com bolsos de régua e botas grossas até o joelho, segurando um prumo de chumbo na beira do canal.
+**Ilha:** Ilha do Segredo Esmeralda
+**Facção:** Frota do Alvará de Ferro
+**Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
+**Laços:** Trabalha com contratos vindos da bancada de Irma Tábua e já tirou barco encalhado do grupo de Tobias Caldas sem cobrar multa extra.
+**Voz:** Exata, fria e paciente como mestre de régua; bate o chumbo do prumo na pedra uma vez quando acaba a explicação.
+**Fonte:** criação do jogo
+- "Barco pesado demais senta na pedra antes da curva e rasga tábua nova. Descarrega dois barris ou fica aí."
+- "Teu carpinteiro sabe trabalhar, mas a proa tá puxando pro lado esquerdo. Corrige o lastro antes de sair."
+
+## COR-ORG-56 — Agenor Bita
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Cobra frete de amarração em boias pesadas e desata nó encharcado antes que o rebocador vire.
+**Aparência:** Humano baixo e atarracado de pele parda-escura, cabeça raspada com mancha de cal no topo, ombros curvos e cicatriz larga no antebraço direito. Usa jaleco curto de brim azul gasto, calça presa por suspensório de corda e botas baixas cheias de barro, sentado junto a uma bita de ferro no cais.
+**Ilha:** Abrigo da Alvorada Feroz
+**Facção:** Independente (mestre de amarração de Abrigo da Alvorada Feroz)
+**Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
+**Laços:** Repassa encomenda seca de resina pros aprendizes de Osvaldo Guindaste e reclama sempre da mania de Beatriz Estaleiro puxar cabo rápido demais.
+**Voz:** Rouca, calma e curtinha, como quem economiza ar pra puxar âncora; bate o nó dos dedos duas vezes na bita de ferro.
+**Fonte:** criação do jogo
+- "Cabo molhado com essa correnteza corta mão boba igual navalha. Passa a volta dupla ou larga o barco solto."
+- "Não tô cobrando caro pela boia, tô cobrando pra não deixar tua popa virar lenha no píer."
+
+## COR-ORG-57 — Tainã Sargo
+`original: sim · mar: Novo Mundo · cultura: Corsários (One Piece) · rank: A · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Lidera mergulhadores de reconhecimento sob cascos inimigos e desarma amarras de mina antes do amanhecer.
+**Aparência:** Coralina forte de pele cinza-azulada com reflexo metálico nos ombros, barbatanas curtas ao longo dos cotovelos, cabelo castanho-escuro em tranças firmes e fendas de guelra finas na costela. Veste túnica sem mangas de pano preto emborrachado, calção cinza e cinturão cheio de alicates de latão, apoiada em degrau submerso de pedra.
+**Ilha:** Pontal do Coral Alto
+**Facção:** Levante da Corda Solta
+**Escola e sistema:** Pugilato de Maré Funda (`haki`)
+**Laços:** Ainda respeita os ensinamentos de Damião Sarmento sobre maré funda e troca notícias de rota com Olívia Pérola quando sobe pro cais.
+**Voz:** Direta e pausada, quase sem piscar entre frases; esfrega as membranas dos dedos no tecido seco antes de entregar mapa.
+**Fonte:** criação do jogo
+- "Corrente escura lá embaixo esconde ferro afiado esperando casco apressado. Põe peso certo no cinto ou fica no convés."
+- "Não desci três braças de água fria pra ouvir capitão reclamar do preço do alicate. Paga ou navega às cegas."
+
+## COR-ORG-58 — Filomena Corrente
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: C · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Salta de telhado em telhado do porto avisando a hora exata em que barco da armada dobra o cabo.
+**Aparência:** Alada esguia de pele clara sardenta, asas brancas com penas de fora gastas de fuligem, cabelo castanho curto sob boina azul e botas leves de couro gasto. Veste camisa de linho bege com mangas arregaçadas, colete marrom furado nas costas e luneta fina presa ao pescoço, empoleirada numa chaminé baixa.
+**Ilha:** Recife de Prata Alto
+**Facção:** Levante da Corda Solta
+**Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
+**Laços:** Troca assovio de alerta com Capitã Vespera quando o mar fica ruim e compra linho remendado com Marta Salina no oeste.
+**Voz:** Bem-humorada, cortando fofoca pela metade pra dar rumo certo; ajeita a luneta contra o olho direito antes de avisar.
+**Fonte:** criação do jogo
+- "Três velas cinzas dobraram a ponta do recife agora pouco. Quem deve imposto já sabe pra qual beco correr."
+- "Vento de leste empurra cheiro de pólvora antes do tiro. Pega tua trouxa que o píer fecha logo."
+
+## COR-ORG-59 — Horácio Lontra
+`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: D · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Guia balsas de madeira cortada pelos mangues rasos e conserta remos quebrados nas tavernas da barra.
+**Aparência:** Pelamar gorducho de pelo castanho-canela lustroso e oleoso, focinho curto cinzento, bigodes grossos molhados e orelhas pequenas redondas. Usa camiseta verde-garrafa sem gola, calça dobrada até o joelho e avental de pano listrado com bolso de cola, apoiado num remo largo diante de galpão de madeira.
+**Ilha:** Atol dos Pescadores Selvagem
+**Facção:** Independente (barqueiro e remendeiro de remos)
+**Escola e sistema:** Dança de Sola Quente (`haki`)
+**Laços:** Compra verniz barato de Breno Cavalcante quando encontra frota subindo e vive devendo duas cervejas a Tomás Canela por recados no leste.
+**Voz:** Arrastada e simpática, sempre oferecendo prato quente antes de discutir conserto; sacode a água do pelo do braço antes de cumprimentar.
+**Fonte:** criação do jogo
+- "Remo de pinho verde racha na primeira remada séria contra maré alta. Deixa comigo que eu ponho talo de ferro."
+- "Quer atravessar o mangue sem raspar a quilha na lama? Segue a marca de faca no tronco e não inventa."
+
+## COR-ORG-60 — Viggo Casco
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: B · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Iça cascos encalhados fora da areia com as próprias costas e cobra em barris de peixe salgado.
+**Aparência:** Gigante das Correntes curvado de velhice ativa, pele bronzeada cheia de sardas grossas, barba branca emaranhada até o peito e cicatriz redonda no braço esquerdo. Veste bermudão grosso de lona cinza, camisa azul-desbotada rasgada nos ombros e cordão com chave velha, parado na areia rasa ao lado de um escaler pequeno.
+**Ilha:** Cabo da Baleia Velho
+**Facção:** Independente (rebocador solitário do cabo)
+**Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
+**Laços:** Conheceu Emanuel Borges numa parada antiga e gosta de ouvir histórias de longe que Mateus Fagundes conta quando encosta pela costa.
+**Voz:** Mansa, funda e devagar, cheia de pausa longa entre pensamentos; coça o queixo barbado e empurra a areia com o dedão do pé.
+**Fonte:** criação do jogo
+- "Casco pequeno adora se meter em banco de areia na maré seca. Empurro pra fora hoje, mas amanhã traz sardinha fresca."
+- "Já quebrei muito trapiche por pressa nessa vida. Hoje piso devagar e chego no mesmo lugar."
+
+## COR-ORG-61 — Minduca Sola
+`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: civil · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Conserta fivelas de bota, costuras de luva grossa e botões perdidos nos porões aquecidos do porto.
+**Aparência:** Frestante miudinha de pele oliva clara, orelhas finas avermelhadas de frio, cabelos castanhos curtos presos com palito e dedos manchados de graxa de couro. Veste casaco feito de retalho de lã verde, cinto de barbante com tesourinha e touca cinza caída pro lado, sentada sobre uma lata de biscoito.
+**Ilha:** Costa dos Pescadores Silenciosa
+**Facção:** Independente (sapateira miúda do anel frio)
+**Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
+**Laços:** Guarda lã sobrando pros serviços de Valdemar Vigia e já pregou sola nova de couro grosso nas botas de Caetano Gelo-Sal.
+**Voz:** Pequena, zombeteira e teimosa com quem reclama de frio; bate o dedal de latão no tampo da lata pra chamar atenção.
+**Fonte:** criação do jogo
+- "Bota furada neste vento transforma dedo do pé em isca de caranguejo. Traz o sapato logo que eu fecho esse rasgo."
+- "Não passo pano quente em marujo preguiçoso que não engraxa o couro. Trabalho fino leva tempo e um punhado de passas."
+
+## COR-ORG-62 — Ezequiel Vergalha
+`original: sim · mar: Novo Mundo · cultura: Corsários (One Piece) · rank: S · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Fecha rotas de contrabando no alto das pontes de ferro e desmonta abordagem inimiga à distância com correntes duplas.
+**Aparência:** Vergueiro muito alto e esguio de pele negra polida, braços compridos com dobras duplas marcadas por calos, cabelo preto bem curto e bigode quadrado. Veste colete cinza-chumbo sobre camisa preta de manga arregaçada, calça firme com tiras de couro e gancho chato preso no pulso, encostado numa viga suspensa.
+**Ilha:** Praia do Coral Esmeralda
+**Facção:** Frota do Alvará de Ferro
+**Escola e sistema:** Trama de Aços Cruzados (`haki`)
+**Laços:** Responde por escrituras a Maurício Leal apenas quando o dinheiro tá na mesa e respeita o jeito seco de Joaquim Rangel em tribunal de porto.
+**Voz:** Fria, seca e sem gíria, marcando cada vírgula; dobra o punho pra trás estalando a segunda junta antes de apontar saída.
+**Fonte:** criação do jogo
+- "Ponte alta não aceita gente barulhenta querendo dar salto bonito. Meu ferro pega primeiro quem pisa com o calcanhar errado."
+- "Tua carga já pagou imposto em dois portos errados. Entrega metade aqui ou sobe nadando a corrente de volta."
+
+## COR-ORG-63 — Graça Pontal
+`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Mantém uma escola seca de chute e equilíbrio no terraço de sal e protege armazéns de trigo contra ladrões.
+**Aparência:** Humana esguia de pele clara tostada, cabelo castanho-escuro em trança lateral grossa, sobrancelha fechada e canelas marcadas por atadura de pano. Usa túnica vermelha sem manga, calça preta folgada e sapatilha de lona gasta, parada perto de sacos de farinha num galpão ventilado.
+**Ilha:** Ilhote dos Pescadores Pacífico
+**Facção:** Independente (mestra de guarda de armazém)
+**Escola e sistema:** Dança de Sola Quente (`haki`)
+**Laços:** Ainda lembra de uma briga amigável de cais com Gael Resende e manda saco de farinha seca todo mês pra pensão de Marta Salina.
+**Voz:** Enxuta, ritmada e sem rodeio; bate a sola da sapatilha no chão de pedra duas vezes antes de começar lição.
+**Fonte:** criação do jogo
+- "Quem entra num armazém balançando o braço esquece de guardar o joelho. Chute curto resolve antes do grito."
+- "Meu preço é trigo limpo ou prata honesta. Promessa de fama não segura telhado de inverno."
+
+## COR-ORG-64 — Moacir Bagre
+`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: D · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Conserta tanques de peixe vivo no frio e guia barcaças pelos canais que congelam cedo demais.
+**Aparência:** Coralino baixo de pele cinza-escura oleosa, bigode longo de pele no canto da boca, guelras estreitas atrás do pescoço e mãos pesadas cheias de frieira. Veste suéter cinza grosso sob capa de borracha preta, gorro marrom e luva sem dedo, segurando um balde de salmoura num píer nevado.
+**Ilha:** Angra das Almas Velha
+**Facção:** Sociedade da Quilha Firme
+**Escola e sistema:** Pugilato de Maré Funda (`haki`)
+**Laços:** Compra baldes reforçados de Ademar Pacheco quando aparece frete do sul e guarda notícias de família pro velho Caetano Gelo-Sal.
+**Voz:** Grossa, devagar e cheia de resmungo contra água morna; enxuga o canto do bigode úmido com o dorso do pulso.
+**Fonte:** criação do jogo
+- "Água fria assim preserva peixe vivo e congela língua comprida. Fecha esse tanque antes de entrar vento."
+- "Não tô pedindo sorriso pra guiar balsa no gelo, só mão quieta no leme e olho aceso."
+
+## COR-ORG-65 — Cecília Saruê
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: B · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Contrabandeia tinta rara, caderno limpo e folhas de mapa para copistas fugidos da fiscalização.
+**Aparência:** Pelamar esguia de pelo cinza-claro quase branco nas bochechas, focinho estreito pontudo, orelhas grandes sempre viradas pro vento e rabo grosso escondido sob o casaco. Usa capa azul-petróleo cheia de bolsos internos, camisa xadrez escura e botas macias, encostada num barril de especiaria no beco do porto.
+**Ilha:** Vila do Segredo Fértil
+**Facção:** Escritório da Tinta Apagada
+**Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
+**Laços:** Deixa caderno escondido na janela de Amália Silveira quando passa pelo porto e já escapou de uma busca comandada por Berenice Lacerda.
+**Voz:** Curta, seca e meio irônica, checando a rua inteira antes de soltar frase; gira um botão solto no bolso quando alguém se aproxima.
+**Fonte:** criação do jogo
+- "Tinta boa vale mais que ouro quando o fiscal resolve queimar caderno na praça. Guarda dentro do sapato."
+- "Pergunta demais mata freguês bom. Pega o rolo encerado e finge que comprou canela."
+
+## COR-ORG-66 — Hermógenes Remo
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Aluga escaleres pra travessia rápida na barra e ensina marinheiros novos a não virar bote na arrebentação.
+**Aparência:** Humano comprido e seco de pele branca queimada de sol, cabelo grisalho crespo nas laterais, olhos apertados de claridade e braços fibrosos cheios de veia. Veste regata marrom encardida, calção azul-claro preso por cordão e chapéu de palha furado na aba, escorado num bote virado na areia.
+**Ilha:** Farol do Temporal Bravo
+**Facção:** Independente (alugador de botes)
+**Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
+**Laços:** Ajuda Bartolomeu Teles a testar peças leves na arrebentação e conta o horário das patrulhas locais a Dário Valente.
+**Voz:** Fala cantada e provocadora com novatos, mas fica séria se vê bote torto; bate a palma no casco emborcado pra mostrar o som.
+**Fonte:** criação do jogo
+- "Se você enfia o remo fundo demais na espuma, o mar devolve ele direto na tua barriga. Puxa raso e constante."
+- "Bote furado paga conserto antes de eu devolver teu casaco. Não gosta das regras, atravessa nadando."
+
+## COR-ORG-67 — Otacílio Bruma
+`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: C · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Faz rondas sobre falésias cobertas de neblina e guia embarcações pequenas por fendas de pedra usando chifre de vento.
+**Aparência:** Alado de estatura média, pele parda clara, asas castanho-cinzentas marcadas de sal nas pontas, barba fina no queixo e olhos castanhos calmos. Usa poncho curto de lona bege com fenda larga nas costas, calça azul-escura e chifre de latão pendurado na cintura, olhando o canal de cima do trapiche.
+**Ilha:** Angra do Horizonte Mística
+**Facção:** Forte Central da Armada
+**Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
+**Laços:** Já trocou carta sobre vento baixo com Nádia Alencar e manda aviso de temporal atrasado pro pessoal de Zé Nevoeiro.
+**Voz:** Calma, cadenciada e firme como sinal de farol; limpa a boquilha do chifre com a manga antes de responder.
+**Fonte:** criação do jogo
+- "Dois sopros curtos quer dizer pedra à esquerda. Se teu timoneiro não escuta aviso, compra madeira extra."
+- "Neblina grossa não respeita bandeira nem coragem. Fica quieto até a brisa limpar o topo do morro."
+
+## COR-ORG-68 — Nazaré Catavento
+`original: sim · mar: Novo Mundo · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Calibra velas pequenas de fuga e constrói apitos de pressão usados em tempestade de cinza.
+**Aparência:** Humana de meia-idade com porte robusto, pele morena marcada de queimadura fina de corda, cabelo preto com fios brancos preso em coque baixo e lenço xadrez no pescoço. Usa macacão grosso cinza com bolsos de lata, luva de couro numa só mão e óculos redondos presos ao cordão, parada junto a um moinho de vento.
+**Ilha:** Vila do Abismo Dourada
+**Facção:** Sociedade da Quilha Firme
+**Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
+**Laços:** Encomenda tubo de cobre com Kengo Forja-Fria e discute medição de ar quente com Gilmar Nogueira quando o inverno traz febre.
+**Voz:** Rápida, objetiva e sem paciência pra enrolação; assopra um apitinho de teste contra a palma pra conferir a força.
+**Fonte:** criação do jogo
+- "Vela remendada no lugar errado vira saco de vento e deita teu barco de lado. Traz lona firme da próxima vez."
+- "Esse apito corta barulho de tempestade sem estourar o ouvido de quem segura o leme. Leva logo que tá esfriando."
+
+## COR-ORG-69 — Valdir Garoupa
+`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: E · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Pesa baldes de sardinha na feira molhada e segura ladrão de banca com tranco de ombro.
+**Aparência:** Coralino corpulento de pele verde-acinzentada, manchas escuras perto dos olhos, guelras largas sob o maxilar e dedos grossos com membranas rasgadas numa briga velha. Usa regata branca encardida de escama, calça escura dobrada na panturrilha e avental de plástico duro, apoiado numa balança de ferro no mercado.
+**Ilha:** Recife do Coral Oculto
+**Facção:** Independente (pesador do mercado de peixe)
+**Escola e sistema:** Pugilato de Maré Funda (`haki`)
+**Laços:** Passa peixe barato pro balcão de Ivete Borges toda manhã e ainda tem rixa boba com Osvaldo Pena por causa de uma balança torta.
+**Voz:** Risonha e estridente pro tamanho dele, repetindo o peso duas vezes; bate a palma molhada no avental pra espantar mosca.
+**Fonte:** criação do jogo
+- "Peixe fresco tem olho limpo e cheiro de água funda. Quem cheira doce demais vai direto pro caixote de isca."
+- "Não tenta empurrar pedra dentro do balde achando que eu não noto. Minha mão conhece o peso da sardinha dormindo."
+
+## COR-ORG-70 — Dalila Brandal
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: D · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Conserta escadas de corda nos trapiches velhos e recolhe cestos de carga que ficam balançando demais no vento.
+**Aparência:** Vergueira alta e flexível de pele clara curtida, braços bem compridos dobrados no antebraço formando ângulo fino, cabelo castanho em rabo baixo e nariz estreito. Veste jaqueta jeans desbotada sem manga, calça parda presa por cinto largo e alpargatas de lona, parada sob uma roldana antiga.
+**Ilha:** Garganta do Temporal Negra
+**Facção:** Independente (aparelhadora de trapiche)
+**Escola e sistema:** Trama de Aços Cruzados (`haki`)
+**Laços:** Compra carretel de linha forte de Guto Cordame e vive provocando Danilo Cunha quando ele chega ofegante depois da corrida pela doca.
+**Voz:** Solta, meio zombeteira e ligeira; engancha o dedo comprido numa argola de ferro enquanto mede o balanço da carga.
+**Fonte:** criação do jogo
+- "Escada podre só cai com quem tem pressa ou saco cheio de ferramenta. Segura aí que eu refaço o degrau."
+- "Não precisa olhar assustado pro meu cotovelo não. Dobra assim porque eu trabalho onde teu braço não chega."
+
+## COR-ORG-71 — Evaristo Torneira
+`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Vende barris de água doce aquecida e repara torneiras de latão nas cozinhas de cargueiros invernais.
+**Aparência:** Humano gorducho de pele rosada marcada pelo vapor, bigode branco caído nos cantos, calvície brilhante e mãos vermelhas de água quente. Veste avental marrom sobre camisa de flanela listrada azul, calça cinza grossa e tamancos altos de madeira, parado ao lado de uma pipa fumegante na doca.
+**Ilha:** Praia do Dragão Fértil
+**Facção:** Independente (aguadeiro e latoeiro de porto)
+**Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
+**Laços:** Entrega água morna pras rondas frias de Valdemar Vigia e costuma reclamar da mania de Heitor Bússola desmontar válvula boa só por curiosidade.
+**Voz:** Mansa, chiada e bem-humorada, tossindo leve entre frases; bate uma chave pequena de bronze na torneira antes de girar.
+**Fonte:** criação do jogo
+- "Cozinheiro que lava prato em água congelada fica sem dedo até o fim da travessia. Leva um barril morno."
+- "Torneira vazando parece bobagem até secar tua reserva no meio da calmaria. Aperta essa rosca hoje."
+
+## COR-ORG-72 — Tonico Broca
+`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: E · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Espia vãos escuros de porão para achar cupim de casco e avisa carpinteiros antes da prancha ceder.
+**Aparência:** Frestante compacto de pele terrosa escura, orelhas pontudas compridas viradas pra frente, barba rala grisalha no queixo e olhos vivos cor de mel. Usa macacão remendado com retalho ocre, touca de pano vermelha e cinto feito de correia de relógio carregando três broquinhas, de pé num caixote de pregos.
+**Ilha:** Cais dos Golfinhos Velho
+**Facção:** Sociedade da Quilha Firme
+**Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
+**Laços:** Passa diagnóstico de casco furado pra Irma Tábua e já tirou três baratas secas do paiol onde Jonas Pólvora guarda mecha.
+**Voz:** Fina, apressada e cheia de estalo com a língua quando vê madeira podre; bate a pontinha da broca na unha do polegar.
+**Fonte:** criação do jogo
+- "Cupim de sal não faz barulho pro ouvido grande de vocês, mas mastiga a caverna inteira numa estação."
+- "Me dá meio torrão de açúcar e cinco minutos dentro do porão que eu te digo onde pregar ferro."
+
+## COR-ORG-73 — Fredegar Borda
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: A · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Segura diques de comporta aberta durante conserto de navio de guerra e testa blindagem de ferro a soco seco.
+**Aparência:** Gigante das Correntes enorme de pele morena queimada, cabelos pretos presos num nó alto na nuca, sobrancelhas grossas ligadas e ombros marcados por queimadura de solda. Usa avental grosso de couro preto sobre regata cinza, calça de lona parda e bracelete de ferro rebitado, parado diante do dique seco.
+**Ilha:** Fondeadouro de Ferro Sagrado
+**Facção:** Frota do Alvará de Ferro
+**Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
+**Laços:** Bebe chá forte uma vez por ano com Hermínio Galvão e já discutiu reforço de quilha com Breno Cavalcante em meio a uma obra atrasada.
+**Voz:** Grave, curta e quase sem gesto inútil; fecha o punho largo uma vez antes de dizer se aguenta ou não.
+**Fonte:** criação do jogo
+- "Chapa fina de ferro dobra no primeiro tranco de onda pesada. Manda o fundidor trazer mais espessura antes do pôr do sol."
+- "Meu braço segura essa comporta até o meio-dia. Passou da hora, solto e todo mundo aprende a nadar."
+
+## COR-ORG-74 — Conceição Caleira
+`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Faz limpeza de casco em maré baixa e treina novatos a equilibrar passo curto em convés molhado de musgo.
+**Aparência:** Humana de pele negra retinta, corpo seco e firme, cabelo grisalho curto trançado rente à cabeça e sorriso reto sem frescura. Usa camiseta larga azul-petróleo, calça cinza arregaçada acima do joelho e sapatos de borracha velhos, segurando uma espátula raspadeira junto a uma pedra de embarque.
+**Ilha:** Praia das Gaivotas Esmeralda
+**Facção:** Independente (raspadora de casco)
+**Escola e sistema:** Dança de Sola Quente (`haki`)
+**Laços:** Divide marmita no píer com Lúcia Laranjeira quando há feira de barco e já puxou a orelha de Bartolomeu Teles por deixar resto de lona na rampa.
+**Voz:** Firme, calorosa e econômica, sem tolerar frescura; raspa uma craca do cimento enquanto decide se responde ou ri.
+**Fonte:** criação do jogo
+- "Casco cheio de craca come vento e gasta o dobro do tempo pra virar. Raspa agora ou paga depois na travessia."
+- "Quem escorrega em musgo limpo ainda não aprendeu a usar o dedão do pé. Firma o joelho e segue."
+
+## COR-ORG-75 — Albino Garoa
+`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: B · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Escolta carregadores de prata em rotas de neblina e fareja emboscada de corsário antes que o remo encoste.
+**Aparência:** Pelamar alto de pelo cinza-prata grosso e bem escovado, focinho preto úmido, cicatriz curta sobre a orelha direita e garras grossas cuidadas. Usa capa cinza de gola alta abotoada no peito, colete verde-musgo e bastão de madeira dura preso às costas, parado no começo de uma ponte úmida.
+**Ilha:** Farol da Baleia Rochoso
+**Facção:** Frota do Alvará de Ferro
+**Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
+**Laços:** Presta escolta periódica pro pessoal de Caio Valença e trocou palavras secas com Álvaro Trindade quando este desceu pra vistoria.
+**Voz:** Contida, educada e sempre atenta ao vento de lado; abaixa as orelhas um instante quando sente passo diferente.
+**Fonte:** criação do jogo
+- "Cheiro de graxa de pistola não combina com névoa natural deste estreito. Para o carro e apaga essa vela."
+- "Prata pesa menos que discussão longa. Entrega a guia de passagem e seguimos cada um pro seu lado."
+
+## COR-ORG-76 — Jerônimo Sebo
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Prepara massa de sebo e resina barata pra lubrificar cabos de leme e mantém o livro de troca do armazém.
+**Aparência:** Humano velho e encurvado de pele clara manchada de sol, olhos cansados atrás de óculos amarrados com barbante, barba cinza curta e mangas dobradas até o cotovelo. Usa jaleco encardido de pano cru, calça marrom larga e sapato baixo de couro mole, inclinado sobre um tacho de cera morna no pátio.
+**Ilha:** Rocha da Maré Vibrante
+**Facção:** Independente (fabricante de sebo e escriturário)
+**Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
+**Laços:** Guarda faturas velhas pra Renan Leilão e vende resina de menor preço a Sílvia Resina quando o carregamento principal atrasa.
+**Voz:** Baixa, meio cansada e cheia de detalhe de conta; limpa os óculos na ponta do jaleco antes de ler linha do caderno.
+**Fonte:** criação do jogo
+- "Sebo ruim derrete no sol do canal e transforma o leme em sabão puro. Compra o claro que dura duas voltas."
+- "Meu caderno lembra dívida melhor que boca de capitão. Confere o carimbo antes de falar em desconto."
+
+## COR-ORG-77 — Inês Risca-Sal
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: B · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Patrulha canais fundos ao redor de fortes de maré e derruba invasores antes que consigam amarrar gancho no muro.
+**Aparência:** Coralina comprida e musculosa de pele cobre-avermelhada, escamas claras ao longo das costelas, fendas de guelra apertadas e cabelo preto comprido amarrado bem baixo. Veste colete naval preto fechado com fivelas, calção escuro até o joelho e bastão de ferro curto preso no antebraço, parada na borda da muralha molhada.
+**Ilha:** Canal do Horizonte Sereno
+**Facção:** Forte Central da Armada
+**Escola e sistema:** Pugilato de Maré Funda (`haki`)
+**Laços:** Já treinou junto com Damião Sarmento antes de entrar na armada e costuma levar aviso urgente a Silvio Marinho em porto vizinho.
+**Voz:** Cortante, reta e sem risada fácil; bate a ponta do bastão na mureta molhada antes de dar ordem de parada.
+**Fonte:** criação do jogo
+- "O canal fecha na meia-maré e não abre exceção pra barco elegante. Gira essa proa enquanto tem água funda."
+- "Tua guia diz que carrega trigo, mas teu casco afunda igual chumbo. Sobe as tampas agora."
+
+## COR-ORG-78 — Floriano Breu
+`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Ferve caldeirões de breu no fim da tarde pros pescadores locais vedarem botes velhos antes do inverno.
+**Aparência:** Humano magro de pele escura brilhando de fuligem, cabelo crespo curto esbranquiçado nas têmporas, cicatrizes de respingo quente no peito e braços ossudos. Usa camisa preta aberta, calça remendada de sarja cinza e lenço sujo no pescoço, mexendo uma colher longa de ferro sobre fogareiro baixo.
+**Ilha:** Baía do Abismo Gelada
+**Facção:** Independente (caldeireiro de breu)
+**Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
+**Laços:** Compra lenha barata dos carregadores que trabalham pra Dora Barreto e reclama do cheiro de peixe que Ademar Pacheco ignora na rua de cima.
+**Voz:** Rouca de fumaça, breve e rabugenta; sopra o vapor quente da colher antes de olhar pro cliente.
+**Fonte:** criação do jogo
+- "Breu frio não entra na junta e breu queimado vira vidro quebrado. Espera o ponto certo ou vaza na barra."
+- "Não encosta esse balde seco perto da fogueira. Faísca aqui não pede licença nem paga funeral."
+
+## COR-ORG-79 — Madalena Escota
+`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Comanda manobras de entrada de cargueiros na nevasca e mantém uma turma pequena de treino de lâmina curta no armazém.
+**Aparência:** Humana alta de pele clara queimada de vento frio, cabelo ruivo-escuro preso em trança dura, queixo estreito e cicatriz fina na sobrancelha direita. Usa casacão azul-petróleo de lã grossa, cachecol cinza, luvas de couro curtido e sabre curto gasto na cintura, observando o porto da ponta do molhe.
+**Ilha:** Recife do Falcão Soberano
+**Facção:** Levante da Corda Solta
+**Escola e sistema:** Trama de Aços Cruzados (`haki`)
+**Laços:** Repassa carga clandestina de remédio pras rotas de Tadeu Ervanário e já teve uma conversa tensa com Ernesto Coelho sobre patrulha de gelo.
+**Voz:** Seca, apressada e precisa; desenrola um pouco do cachecol só quando o vento dá trégua e bate a bainha na bota.
+**Fonte:** criação do jogo
+- "Escota presa no gelo vira corda de ferro e quebra teu pulso no primeiro golpe. Esquenta a mão antes de puxar."
+- "Quem entra na minha sala pra treinar aprende a aparar primeiro e brigar depois. Não gasta meu tempo."
+
+## COR-ORG-80 — Amadeu Trinca
+`original: sim · mar: Novo Mundo · cultura: Corsários (One Piece) · rank: SS · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Fecha passagens inteiras entre arquipélagos de pedra para um pacto de mercadores e impõe silêncio em negociação pesada.
+**Aparência:** Humano alto e maciço de pele morena marcada de salitre, cabelos pretos com mechas cinzas despenteados pelo vento, barba cerrada curta e olhar pesado sem piscar. Veste casaco comprido de couro escuro com botões de lata, camisa branca de gola solta e botas pesadas com fivela, parado diante de grande corrente de ferro esticada entre torres.
+**Ilha:** Forte da Bruma Selvagem
+**Facção:** Junta das Quatro Âncoras
+**Escola e sistema:** Trama de Aços Cruzados (`haki`)
+**Laços:** Respeita a palavra direta de Rafael Monteiro quando ambos evitam guerra e já negou carga atrasada de Rodolfo Viana até o peso bater certo.
+**Voz:** Baixa, curta e sem sobra de adjetivo; apoia a mão aberta no cabo da espada sem puxar um dedo fora da bainha.
+**Fonte:** criação do jogo
+- "Já passaram três navios hoje achando que nome famoso abre corrente de ferro. Só paga ou vira de volta."
+- "Não falo duas vezes antes de partir o mastro pela metade. Decide teu lado enquanto a maré tá calma."
+
+## COR-ORG-81 — Cosme Tarpão
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Ensina remadores de bote baleeiro a girar o tronco pra segurar tranco lateral e cobra pedágio de travessia em mar aberto.
+**Aparência:** Humano alto e ossudo de pele clara curtida, cabelo castanho emaranhado caindo na testa, cicatriz antiga no queixo e mãos largas cheias de calo de remo. Usa colete azul de brim sem camisa por baixo, calça escura presa com tira de couro e botas moles, apoiado numa pá de remo junto a escada de pedra.
+**Ilha:** Atol da Alvorada Oculto
+**Facção:** Frota do Alvará de Ferro
+**Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
+**Laços:** Troca avisos sobre barcos estranhos com Marisa Corrêa e já disputou corrida de remada curta contra Jonas Pólvora perto da boia.
+**Voz:** Seca, rítmica e mandona, falando como quem puxa compasso de remada; bate a mão fechada no joelho antes de começar frase.
+**Fonte:** criação do jogo
+- "Quem puxa remo só com o braço morre cansado antes de dobrar a ponta. Empurra com a costa inteira."
+- "O pedágio hoje tá baixo porque o mar ajudou teu casco. Na volta de oeste eu cobro dobrado."
+
+## COR-ORG-82 — Ubirajara Robalo
+`original: sim · mar: Novo Mundo · cultura: Corsários (One Piece) · rank: B · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Abre passagens entre recifes de cinza quente no sul e cobra escolta armada para comboios de tempero caro.
+**Aparência:** Coralino largo e de tronco pesado, pele verde-escura manchada de cinza nos braços, crista baixa e grossa atrás da cabeça e fendas de guelra largas junto ao pescoço. Usa túnica de couro preto reforçada no peito, calça grossa cinza e braçadeira de bronze batido, parado num cais cheio de barricas de sal.
+**Ilha:** Recife do Fogo Morto Negro
+**Facção:** Junta das Quatro Âncoras
+**Escola e sistema:** Pugilato de Maré Funda (`haki`)
+**Laços:** Troca notícia de maré quente com Daiki Takemura uma vez por lua e vende escama dura pro trabalho de Kengo Forja-Fria.
+**Voz:** Pausada, rouca e sem paciência pra piada; solta ar quente pelo canto das guelras quando alguém chega atrasado.
+**Fonte:** criação do jogo
+- "Água quente perto de recife de cinza cozinha pé mole em pouco tempo. Compra bota grossa ou paga travessia."
+- "Não garanto volta inteira pra capitão que briga no meio da manobra. Ouve meu gesto ou afunda sozinho."
+
+## COR-ORG-83 — Palmira Sudoeste
+`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: C · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Mapeia correntes de ar acima das enseadas do oeste e vende vento de saída pros barcos presos em calmaria.
+**Aparência:** Alada compacta e viva de pele parda-dourada, asas branco-cinza cortadas rente num lado por acidente antigo, cabelo preto curto com lenço amarelo e olhos vivos. Usa blusa cinza abotoada, macacão pardo curto furado pras asas e cinto de tubos de pano fino, apoiada num parapeito de pedra quente.
+**Ilha:** Costa do Faroleiro Branca
+**Facção:** Levante da Corda Solta
+**Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
+**Laços:** Passa cartas rápidas de maré para Caio Valença quando precisa de abrigo e compra linha leve com Cássia Coutinho nas feiras.
+**Voz:** Ligeira, cheia de pergunta seca e riso curto; estala as penas menores da asa boa enquanto olha o céu.
+**Fonte:** criação do jogo
+- "Calmaria não é paz, é armadilha pra deixar tua vela virar pano morto. Compra a direção da brisa alta."
+- "Meu lado esquerdo já viu pedra demais, então não me manda voar no escuro sem lanterna na popa."
+
+## COR-ORG-84 — Romualdo Guará
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: D · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Guia viajantes por trilhas de mangue atrás de erva amarga e vende capa oleada pros pescadores da chuva.
+**Aparência:** Pelamar baixo e magricela de pelo castanho-ferrugem desbotado nas pontas, focinho fino preto, orelhas grandes alertas e dedos curtos de unhas grossas. Veste poncho curto de pano encerado verde-escuro, calça remendada nas canelas e sacola cheia de folha seca, parado ao lado de uma canoa estreita.
+**Ilha:** Estreito do Abismo Soberano
+**Facção:** Independente (mateiro de mangue e mercador de capa)
+**Escola e sistema:** Dança de Sola Quente (`haki`)
+**Laços:** Troca raiz seca por mel com Lúcia Laranjeira e já ajudou Cláudio Moinho a puxar rede enroscada no canal raso.
+**Voz:** Arrastada, baixa e sempre reclamando de bota encharcada; coça a ponta da orelha direita antes de responder preço.
+**Fonte:** criação do jogo
+- "Capa fina de tecido novo dura duas horas na chuva daqui. Pega a oleada que fede a peixe mas te deixa seco."
+- "Quem entra no mangue falando alto acorda bicho que não gosta de visita. Pisa devagar atrás da minha canoa."
+
+## COR-ORG-85 — Bóris Prancha
+`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: B · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Constrói passadiços de madeira pesada em praias de ressaca e cobra em carne salgada pra içar mastro caído.
+**Aparência:** Gigante das Correntes largo de pele rosada curtida, barba castanha cheia de lasca de madeira, ombros largos e nariz chato quebrado de queda velha. Usa regata preta encardida, macacão de lona cinza com suspensório de corda e botas enormes furadas no dedão, carregando uma viga de cedro no ombro.
+**Ilha:** Cabo do Crepúsculo Branco
+**Facção:** Sociedade da Quilha Firme
+**Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
+**Laços:** Compra pranchas longas de Irma Tábua todo trimestre e lembra com saudade das festas de porto com Gilmar Nogueira.
+**Voz:** Pesada, risonha e meio lenta pra fechar frase; assopra poeira de madeira pra longe do bigode antes de rir.
+**Fonte:** criação do jogo
+- "Se tua prancha de embarque range quando um menino passa, não me pede pra segurar tonelada no meio da chuva."
+- "Eu carrego o mastro até a doca seca sem reclamar, mas me separa uma panela cheia de feijão salgado."
+
+## COR-ORG-86 — Nininho Porca
+`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: civil · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Aperta roscas gastas em fogões de bordo e recupera moeda caída entre as tábuas dos trapiches velhos.
+**Aparência:** Frestante miudinho de pele oliva-clara, cabelo ruivo bagunçado embaixo de um dedal velho usado como gorro, orelhas finas sujas de cinza e polegares largos. Veste túnica de pano cinza com fivela de botão, calça amarrada com cordão de vela e sacola minúscula no ombro, equilibrado numa corrente de âncora.
+**Ilha:** Praia da Bruma Silenciosa
+**Facção:** Independente (ferreiro miúdo de porca e parafuso)
+**Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
+**Laços:** Divide achados de cobre da fenda com Plínio Peixoto quando passam comerciantes do céu e visita a cozinha de Ivete Borges atrás de migalha.
+**Voz:** Fininha, esperta e apressada como relógio adiantado; gira uma porquinha de latão na ponta do dedo o tempo inteiro.
+**Fonte:** criação do jogo
+- "Moeda que cai nessa fresta não volta mais pro bolso de vocês. Se eu buscar, metade fica pela ginástica."
+- "Fogão frouxo queima o convés em silêncio até virar brasa. Deixa eu entrar pela portinhola que aperto tudo."
+
+## COR-ORG-87 — Aurélio Catraca
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: A · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Opera guindastes duplos no topo da cidadela e despacha com corrente de ferro qualquer barco que recuse vistoria.
+**Aparência:** Vergueiro alto de pele parda-escura, braços compridos com dobra dupla musculosa marcados por cicatriz de cabo, cabelo preto raspado e olhos apertados. Veste colete cinza-aço sobre camisa branca suada, calça presa por duas correias de couro e luvas sem ponta nos dedos, apoiado numa alavanca de guincho.
+**Ilha:** Cidadela da Fenda Rubra
+**Facção:** Forte Central da Armada
+**Escola e sistema:** Trama de Aços Cruzados (`haki`)
+**Laços:** Recebe ordem de bloqueio direto do Comodoro Artur Vilela e desconfia da fala mansa de Maurício Leal quando há carregamento de ferro.
+**Voz:** Seca, dura e cadenciada como dente de engrenagem; gira devagar a mão dobrada ouvindo o barulho da corrente.
+**Fonte:** criação do jogo
+- "Carga sem selo sobe só até a metade e fica balançando pro vento decidir. Mostra a papelada."
+- "Já segurei navio maior que tua coragem nessa catraca. Não testa se a corrente tá bem engraxada."
+
+## COR-ORG-88 — Lívia Tenda
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Costura toldos impermeáveis para barracas de porto e ensina defesa com vara curta nos pátios atrás do mercado.
+**Aparência:** Humana esguia de pele morena clara, cabelo castanho-claro em coque solto preso por lápis grosso, ombros fortes de puxar lona e sardas nos braços. Usa camisa bege sem manga, saia-calça azul-marinho e cinto cheio de alfinete grande, sentada diante de uma tenda verde recém-esticada.
+**Ilha:** Praia do Ouro Velho Luminosa
+**Facção:** Independente (costureira de toldo e guarda de feira)
+**Escola e sistema:** Trama de Aços Cruzados (`haki`)
+**Laços:** Compra lona boa de Guto Cordame e escuta história velha sobre ruínas que Amália Silveira comenta quando compra tecido seco.
+**Voz:** Direta, calma e cheia de bom humor seco; puxa uma linha entre os dentes antes de dar conselho ou preço.
+**Fonte:** criação do jogo
+- "Toldo frouxo junta poça no meio da noite e derruba tudo em cima do teu pão. Estica bem essa corda."
+- "Gente encrenqueira acha que vara de toldo é enfeite até tomar pancada seca nas costelas."
+
+## COR-ORG-89 — Célio Mexilhão
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: civil · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Cata marisco nas pedras escuras na maré seca e vende caldo quente em cuia de madeira pros estivadores.
+**Aparência:** Coralino baixo e encurvado de pele azul-cinza opaca, barbatanas curtas e gastas perto dos cotovelos, guelras finas e sorriso sem dois dentes laterais. Veste camisa branca manchada de caldo, bermudão marrom preso por cordão e avental listrado encardido, parado ao lado de uma panela de barro fumegante.
+**Ilha:** Fondeadouro do Coral Distante
+**Facção:** Independente (catador de marisco e cozinheiro de cais)
+**Escola e sistema:** Pugilato de Maré Funda (`haki`)
+**Laços:** Compra pimenta seca com Dário Mendonça e separa sempre um caldo grosso pro menino Tomás Canela quando bate vento frio.
+**Voz:** Rouca, mansa e cheia de história de pescaria curta; bate a colher de pau na borda da panela quando chama freguês.
+**Fonte:** criação do jogo
+- "Caldo de marisco cura ressaca de mar grosso melhor que sermão de capitão. Come quente antes que esfrie."
+- "Maré seca tá subindo mais rápido este mês. Não esquece teu sapato na pedra ou busca nadando."
+
+## COR-ORG-90 — Serafim Ventania
+`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: D · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Carrega aviso de gelo partido entre fortes costeiros e vigia sinais de fumaça sobre as montanhas brancas.
+**Aparência:** Alado alto e magro de pele clara rosada do frio, asas cinza-chumbo grossas com borda branca, cabelo castanho liso embaixo de gorro de lã e mãos rachadas de vento. Usa jaquetão cinza aberto nas costas pras penas, cachecol azul grosso e luva fina de couro, encostado num muro coberto de neve fina.
+**Ilha:** Ilha do Vagalume Sagrada
+**Facção:** Forte Central da Armada
+**Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
+**Laços:** Leva carta selada pra mesa de Valdemar Vigia no anel frio e já cruzou voo alto com Ester Bico-Fino numa feira de balões.
+**Voz:** Curta, soprosa e apressada por causa do frio; encolhe as asas junto às costas e esfrega o queixo no cachecol.
+**Fonte:** criação do jogo
+- "Ar parado de manhã neste norte quer dizer nevasca chegando depois do almoço. Puxa vela seca pra dentro."
+- "Meu recado custa caro porque asa congelada não ajuda ninguém a cair macio na pedra."
+
+## COR-ORG-91 — Vitorino Caçamba
+`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Move caixotes de fruta e barris pesados entre barcaças no trapiche de madeira e desempata briga de estivador.
+**Aparência:** Humano baixo e quadrado de pele negra brilhando de sol, ombros enormes de tanto erguer saco, barba rala grisalha e cicatriz reta na sobrancelha. Veste regata branca suada, calça de brim cinza dobrada acima do tornozelo e faixa vermelha de pano na cintura, sentado num caixote de madeira no cais.
+**Ilha:** Porto do Salitre Sagrado
+**Facção:** Independente (chefe dos estivadores do porto)
+**Escola e sistema:** Dança de Sola Quente (`haki`)
+**Laços:** Negoceia diária de carga com Irma Tábua e já expulsou dois capangas de Félix Palheta que tentaram carregar saco sem pagar.
+**Voz:** Firme, rouca e risonha na hora certa; bate o calcanhar na tábua do caixote e cruza os braços grossos.
+**Fonte:** criação do jogo
+- "Se tua tripulação não segura o próprio saco na rampa, meu pessoal cobra dobrado pela preguiça."
+- "Briga de estivador acaba quando eu desligo o lampião e conto até dois. Volta pro trabalho."
+
+## COR-ORG-92 — Eulália Puxada
+`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: B · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Comanda manobras de içamento em tempo fechado e escolta caixas de ferramenta fina pelos viadutos de pedra.
+**Aparência:** Vergueira alta de pele clara com sardas nos ombros, braços longos com dupla dobra visível sob a manga arregaçada, cabelo preto trançado em duas pontas e expressão fechada. Usa casaco curto marrom de lã grossa, calça cinza com joelheira de couro e apito de lata no bolso, encostada na grade do viaduto.
+**Ilha:** Passagem da Alvorada Vibrante
+**Facção:** Frota do Alvará de Ferro
+**Escola e sistema:** Trama de Aços Cruzados (`haki`)
+**Laços:** Trabalha com relatórios de navegação enviados por Caetano Gelo-Sal e já recusou frete clandestino trazido por Hélio Barroso sem olhar pro preço.
+**Voz:** Seca, precisa e sem pressa em mostrar força; fecha e abre o antebraço longo ouvindo o estalo da luva.
+**Fonte:** criação do jogo
+- "Vento gelado engana olho de novato e joga caixa pesada direto na tua cabeça. Sai debaixo do cabo."
+- "Aqui não sobe nada sem nota assinada. Quer tentar na marra? Meu gancho chega bem antes do teu soco."
+
+## COR-ORG-93 — Adalto Canga
+`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Fecha escolta armada pros cargueiros de couro que cruzam a rota do oeste e derruba saqueador de bote pequeno.
+**Aparência:** Humano alto e largo de pele parda ressecada, cabelo castanho raspado nas têmporas, bigode grosso e nariz torto de pancada antiga. Usa jaquetão azul-petróleo aberto sobre camisa cinza grossa, cinto de couro cheio de nós e bastão curto de carvalho na mão, parado junto ao cais de pedra.
+**Ilha:** Península do Temporal Esmeralda
+**Facção:** Levante da Corda Solta
+**Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
+**Laços:** Já trocou plano de rota segura com Caio Valença e paga estadia fixa pros mensageiros que dormem na pensão de Marta Salina.
+**Voz:** Grave, lenta e sem enfeite; gira o bastão curto contra a palma grossa enquanto encara quem fala.
+**Fonte:** criação do jogo
+- "Bote rápido sem lanterna nesta costa não traz bom dia nem peixe barato. Dobra tua escota e fica atento."
+- "Escolta séria não promete briga bonita. Promete tua carga seca no próximo cais, ponto final."
+
+## COR-ORG-94 — Gilda Cutia
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: A · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Faz rondas noturnas em estaleiros de alto risco e recupera ferramentas valiosas roubadas por bandos de passagem.
+**Aparência:** Pelamar ágil de pelo curto castanho-dourado salpicado de preto nas costas, focinho curto escuro, orelhas rasgadas em cima e garras bem afiadas. Veste jaqueta curta preta sem manga, faixa azul-clara amarrada no quadril e bolsa de couro cheia de peças pequenas, agachada num telhado úmido junto ao porto.
+**Ilha:** Costa do Dragão Esmeralda
+**Facção:** Escritório da Tinta Apagada
+**Escola e sistema:** Dança de Sola Quente (`haki`)
+**Laços:** Entrega recados reservados a Lúcio Alencar quando precisa de sutura limpa e já salvou o caderno de Célia Tinta-Fina de uma revista surpresa.
+**Voz:** Curta, ágil e meio ronronada no fim da frase; estremece a ponta da orelha e apoia a palma no ladrilho molhado.
+**Fonte:** criação do jogo
+- "Chave inglesa roubada deixa rastro de óleo até no escuro. Devolve logo antes que eu puxe teu casaco."
+- "Quem entra neste estaleiro sem assobio combinado volta pro bote mancando de um pé só."
+
+## COR-ORG-95 — Ponciano Geada
+`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Quebra gelo miúdo nas escadas de pedra da doca com picareta curta e vende carvão em sacos pequenos pros guardas.
+**Aparência:** Humano magro e curvo de pele clara muito avermelhada, gorro cinza de lã até as sobrancelhas, barba fina cheia de geada e dentes cerrados. Usa casaco velho marrom amarrado com cordão, calça grossa cinza e botas remendadas, apoiado numa picareta curta junto aos degraus do píer.
+**Ilha:** Monte dos Naufragados Solitário
+**Facção:** Independente (limpador de gelo e vendedor de carvão)
+**Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
+**Laços:** Escuta sempre os avisos de vento que Valdemar Vigia manda pro porto baixo e troca saco de carvão por peixe defumado com Cláudio Moinho.
+**Voz:** Trêmula só por causa do frio, mas firme e mal-humorada; bate o cabo da picareta duas vezes no degrau gelado.
+**Fonte:** criação do jogo
+- "Escada com gelo liso derruba até gigante bêbado. Paga um tostão pro saco de cinza ou quebra o queixo."
+- "Carvão bom queima azul e sem fumaça fedida. Não compra pedra molhada no beco de trás."
+
+## COR-ORG-96 — Tereza Arraia
+`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: C · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Pesca arraia rasa nos bancos de areia quente e vende óleo fino de fígado pra proteção de madeira naval.
+**Aparência:** Coralina comprida de pele cinza-clara manchada de ocre nos ombros, fendas de guelra finas na costela, cabelo preto em ondas úmidas e dedos compridos com membranas claras. Veste blusa sem manga azul-clara, calça curta de corda escura e faca de escama embainhada na coxa, de pé numa canoa baixa na praia.
+**Ilha:** Enseada de Prata Alta
+**Facção:** Independente (pescadora e mercadora de óleo)
+**Escola e sistema:** Pugilato de Maré Funda (`haki`)
+**Laços:** Vende frascos de óleo claro pra oficina de Irma Tábua e ouve conversa de recife trazida por Teo Espuma uma vez por estação.
+**Voz:** Tranquila, meio cantada e firme na cobrança; passa o polegar na borda do frasco de vidro antes de responder.
+**Fonte:** criação do jogo
+- "Arraia quieta no fundo da areia castiga pé distraído. Anda arrastando a sola e não dá pulo."
+- "Óleo fino fecha poro de madeira que óleo grosso deixa seco. Prova o cheiro antes de chorar o preço."
+
+## COR-ORG-97 — Chiquinha Trava
+`original: sim · mar: Novo Mundo · cultura: Corsários (One Piece) · rank: C · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Tranca e destranca engrenagens internas de portões pesados em fortalezas costeiras onde mão grande não cabe.
+**Aparência:** Frestante miúda de pele terrosa escura, olhos brilhantes atentos, orelhas finas enfeitadas com argolinha de lata e cabelos pretos curtos embaixo de faixa vermelha. Usa jardineira feita de retalho cinza, cinto de couro fino com chaves de latão e botas costuradas de pele macia, parada sobre uma viga de portão.
+**Ilha:** Fondeadouro dos Pescadores Silencioso
+**Facção:** Levante da Corda Solta
+**Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
+**Laços:** Trabalha quieta nas frestas do porto protegido por Akemi Takemura e deixa chave reserva escondida pros recados de Leandro Fonseca.
+**Voz:** Rápida, certeira e maliciosa quando zomba de fechadura velha; tilinta duas chaves pequenas perto da orelha pra decidir preço.
+**Fonte:** criação do jogo
+- "Tranca cara demais costuma esquecer o pino mais burro no canto de dentro. Me dá dez minutos que eu abro."
+- "Não deixa teu capitão chutar a porta antes de eu sair da fresta ou alguém perde um dedão hoje."
+
+## COR-ORG-98 — Délio Monção
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: A · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Prevê viradas bruscas de pressão no anel central e coordena escolta aérea de cargas de remédio entre ilhas altas.
+**Aparência:** Alado alto e enxuto de pele parda escura, asas largas cinza-chumbo com penas bem cuidadas, barba curta fechada e olhos amarelos fixos. Usa colete azul-marinho de couro aberto nas costas, calça preta leve com fivelas no tornozelo e barômetro pequeno preso no cinto, de pé no alto de um campanário aberto.
+**Ilha:** Ilha do Vento Brava
+**Facção:** Forte Central da Armada
+**Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
+**Laços:** Repassa previsões urgentes ao gabinete de Heitor Drumond e já teve de parar voo por conta de uma ordem estranha vinda de Silvio Marinho.
+**Voz:** Contida, educada e sem pressa desnecessária; bate um nó do dedo no vidro do barômetro pra checar o ponteiro.
+**Fonte:** criação do jogo
+- "A pressão despencou mais rápido do que um casco cheio de chumbo. Segura essas amarras até a chuva passar."
+- "Não arrisco asas de gente minha pra carregar vinho de festa no meio do temporal. Remédio sobe primeiro."
+
+## COR-ORG-99 — Humberto Cava
+`original: sim · mar: Novo Mundo · cultura: Corsários (One Piece) · rank: S · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Guarda docas subterrâneas de pedra escura para um consórcio mercante e decide duelo de disputa com uma única estocada.
+**Aparência:** Humano alto e magro de pele clara curtida, cabelo branco-acinzentado preso atrás da orelha, bigode fino aparado e cicatriz estreita no pulso direito. Veste casaco comprido preto com gola de couro gasto, calça firme azul-escura e sabre reto de punho de ferro na mão esquerda, encostado numa pilastra molhada.
+**Ilha:** Cais do Abismo Velho
+**Facção:** Junta das Quatro Âncoras
+**Escola e sistema:** Trama de Aços Cruzados (`haki`)
+**Laços:** Já trocou bebida amarga sem dizer nome com Dante Vasconcelos e desconfia da fala risonha de Hélio Barroso perto dos armazéns.
+**Voz:** Muito baixa, seca e ritmada; apoia a ponta da bainha na pedra e espera o outro terminar de respirar.
+**Fonte:** criação do jogo
+- "Nesse corredor de pedra estreito espada grande só atrapalha e bate no teto. Traz calma ou fica lá fora."
+- "Você chegou armado demais pra quem só diz que quer comprar água doce. Diz logo o que veio buscar."
+
+## COR-ORG-100 — Rúbia Talha
+`original: sim · mar: Novo Mundo · cultura: Corsários (One Piece) · rank: A · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Monta redes de abordagem invertidas entre barcos ancorados e captura botes espiões sem afundar a carga.
+**Aparência:** Vergueira alta e forte de pele negra brilhante, braços bem longos com dobra dupla firme marcada por cicatrizes de corda, cabelo crespo curto e expressão alerta. Usa camiseta cinza sem manga, calça verde-musgo reforçada nos quadris e par de ganchos curtos pendurado no ombro, parada na borda da verga principal.
+**Ilha:** Porto do Trovão Sagrado
+**Facção:** Frota do Alvará de Ferro
+**Escola e sistema:** Trama de Aços Cruzados (`haki`)
+**Laços:** Compra gancho bem temperado na forja de Kengo Forja-Fria e já discutiu tática de bloqueio com Cássio Ventura em doca cheia.
+**Voz:** Direta, risonha na provocação e seca no comando; gira um gancho leve pela corrente antes de fechar acordo.
+**Fonte:** criação do jogo
+- "Quem entra sem licença debaixo do meu cais vira peixe grande em rede de ferro. Puxa o remo pra trás."
+- "Não é todo dia que aparece casco inteiro querendo passar sem pagar. Mostra logo a guia assinada."
+
+## COR-ORG-101 — Solvig Mastro
+`original: sim · mar: Novo Mundo · cultura: Corsários (One Piece) · rank: S · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Talha mastros de pinho inteiro pro conselho do norte e fecha a entrada do fiorde contra frota invasora.
+**Aparência:** Gigante das Correntes altíssima de pele clara marcada por vento gelado, longas tranças ruivas presas por anéis de ferro, rosto largo firme e antebraços grossos como troncos. Usa túnica pesada de lã azul-escura com cinturão de couro preto, avental pardo e machado de cabo longo apoiado no ombro junto ao cais nevado.
+**Ilha:** Costa do Vulcão Gelada
+**Facção:** Levante da Corda Solta
+**Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
+**Laços:** Treina golpes pesados com Ragnar Tronco todo verão e empresta mapas antigos do fiorde pros estudos de Astrid Escudo.
+**Voz:** Grave, pausada e reta como golpe de machado; apoia a mão aberta no punho da arma e olha longe antes de falar.
+**Fonte:** criação do jogo
+- "Pinho que cresceu debaixo de neve aguenta rajada que quebra árvore morna ao meio. Leva madeira certa ou fica no cais."
+- "Não tô pedindo que ninguém confie na minha palavra. Confia só no peso desse mastro na entrada do canal."
+
+## COR-ORG-102 — Gervásio Marisco
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Remenda redes de pesca rasgadas e seca peixe pequeno no telhado de zinco para vender aos barcos de passagem.
+**Aparência:** Humano velho e mirrado de pele queimada escura, cabelo branco ralo, olhos semicerrados e mãos tortas de puxar fio molhado. Veste camisa branca encardida com dois botões faltando, bermuda cinza e chapéu mole de pano pardo, sentado num banquinho de madeira perto de varais de peixe.
+**Ilha:** Cabo dos Naufragados Bravo
+**Facção:** Independente (remendeiro de rede e vendedor de peixe seco)
+**Escola e sistema:** Dança de Sola Quente (`haki`)
+**Laços:** Vende peixe salgado todo fim de semana pra Cláudio Moinho e lembra de quando Dário Mendonça era só um menino carregando cesta.
+**Voz:** Arrastada, quieta e cheia de piada de cais; puxa o nó da rede com os dentes antes de cuspir e falar.
+**Fonte:** criação do jogo
+- "Rede rasgada deixa peixe gordo rindo atrás do teu barco. Paga dois cobres que fecho esse buraco direito."
+- "Gente com pressa demais no mar acaba comendo biscoito duro e salmoura fria. Senta um pouco enquanto seca."
+
+## COR-ORG-103 — Elza Prumo
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Avalia danos em cascos depois de tempestade e dirige turmas de carpintaria de emergência na doca seca.
+**Aparência:** Humana firme de meia-idade com pele parda clara, cabelo castanho grisalho cortado curto, ombros retos e cicatriz de estilhaço acima do olho esquerdo. Usa macacão cinza de lona grossa aberto no pescoço sobre camisa azul, cinto de lápis grosso e régua de ferro na mão, de pé sobre uma prancha apoiada no dique.
+**Ilha:** Santuário da Cascata Escarpado
+**Facção:** Sociedade da Quilha Firme
+**Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
+**Laços:** Segue o método antigo de Osvaldo Guindaste pra reforço de caverna e manda relatórios de perda pro escritório de Nádia Alencar.
+**Voz:** Clara, direta e sem paciência pra remendo preguiçoso; bate a régua de ferro na palma aberta quando aponta defeito.
+**Fonte:** criação do jogo
+- "Tua quilha levou uma pancada funda na pedra e alguém tapou com breu mole. Abre isso agora ou afunda longe."
+- "Não tô vendendo pressa, tô vendendo volta inteira pro porto. Compra prego direito."
+
+## COR-ORG-104 — Américo Tacho
+`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Cozinha ensopado de cabeça de peixe e vende bolinhos de farinha salgada no pátio atrás do embarcadouro.
+**Aparência:** Humano gordo e risonho de pele morena avermelhada de fogão, careca brilhante de suor, sobrancelhas grossas e avental cinza cheio de mancha de molho. Veste camisa branca de manga dobrada, calça escura folgada e tamancos gastos, mexendo uma panela larga de ferro ao lado de mesas de tábua.
+**Ilha:** Vila dos Golfinhos Dourada
+**Facção:** Independente (cozinheiro de cais)
+**Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
+**Laços:** Troca tempero apimentado com Gael Resende quando os dois cruzam feira e guarda bolinho fresco pro mensageiro Nestor Motta.
+**Voz:** Calorosa, barulhenta e cheia de ordem de mesa; bate a concha no canto do fogão quando alguém reclama do sal.
+**Fonte:** criação do jogo
+- "Barriga cheia faz qualquer marujo aguentar noite fria sem brigar com o vizinho. Puxa o banco que tá quente."
+- "Não entra na minha cozinha molhando o chão de salmoura. Enxuga a bota ou come lá fora."
+
+## COR-ORG-105 — Marinalva Ferro-Velho
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Compra âncoras quebradas e correntes tortas de naufrágio, revende sucata boa e testa espada de novato no quintal.
+**Aparência:** Humana alta e forte de pele negra retinta, cabelo crespo grisalho preso em lenço azul-claro, braços marcados por cicatriz de fagulha e maxilar firme. Usa camiseta preta suja de fuligem, avental de couro pesado até o joelho e luva grossa na mão esquerda, segurando uma barra curta de ferro diante de montanha de sucata.
+**Ilha:** Vila das Sombras Rochosa
+**Facção:** Independente (sucateira e instrutora de lâmina curta)
+**Escola e sistema:** Trama de Aços Cruzados (`haki`)
+**Laços:** Compra pedaço de âncora torta que Jonas Pólvora descarta e ainda lembra do dia em que Tobias Caldas tentou negociar uma bainha rachada.
+**Voz:** Seca, divertida só nos cantos da boca e cortante no preço; bate a barra de ferro no monte de sucata pra ouvir o som.
+**Fonte:** criação do jogo
+- "Esse aço barato que te venderam em feira de esquina quebra na primeira aparada séria. Deixa eu escolher outra barra."
+- "Âncora partida ainda rende prego firme pro verão inteiro. Aceito prata limpa, nada de promessa de tesouro."
+
+## COR-ORG-106 — Anastácia Pita
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Empurra carroça de peixe salgado nas subidas escorregadias do cais e ensina aprendizes a desviar de briga com jogo de perna.
+**Aparência:** Humana miúda e enxuta de pele parda-clara, cabelo preto cacheado preso com tira de lona vermelha, sardas no nariz e joelhos marcados de queda. Usa camiseta branca de algodão encardido, bermuda azul-escura com bolso largo e sandália de couro amarrada firme, apoiada numa carroça de mão cheia de gelo.
+**Ilha:** Canal da Bruma Pacífico
+**Facção:** Independente (carregadora de mercado)
+**Escola e sistema:** Dança de Sola Quente (`haki`)
+**Laços:** Entrega cesta fresca pro balcão de Dário Mendonça antes do almoço e ouve conselho de equilíbrio de Lúcia Laranjeira quando o barro aperta.
+**Voz:** Rápida, franca e cheia de risada abafada; muda o peso do corpo de um pé pro outro enquanto espera o troco.
+**Fonte:** criação do jogo
+- "Subida de barro não aceita bota pesada nem orgulho besta. Dobra o joelho e segue no embalo."
+- "Quem tromba na minha carroça paga o peixe caído na hora ou aprende a correr sem olhar pra trás."
+
+## COR-ORG-107 — Odir Corvina
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: A · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Mergulha sem balão ao lado de pilares velhos pra achar casco clandestino escondido abaixo da linha d'água.
+**Aparência:** Coralino alto e seco de pele azul-escura lustrosa, barbatanas rígidas curtas ao longo dos antebraços, olhos fundos amarelados e guelras compridas atrás do pescoço. Veste colete preto de neoprene grosso, calção cinza cheio de argolas de metal e faixa de pano no punho direito, parado no degrau molhado de uma eclusa.
+**Ilha:** Angra dos Naufragados Eterna
+**Facção:** Escritório da Tinta Apagada
+**Escola e sistema:** Pugilato de Maré Funda (`haki`)
+**Laços:** Já trocou mapa de corrente escura com Lígia Rezende num encontro rápido e segue sempre de longe as pistas de Dirceu Salgado sobre contrabando.
+**Voz:** Baixa, enxuta e com leve estalo úmido antes de falar; bate o dorso do punho no muro molhado pra testar o eco.
+**Fonte:** criação do jogo
+- "Lá embaixo da eclusa ninguém escuta grito nem vê bandeira. Se teu barco esconde fundo falso, eu noto pelo som."
+- "Paga a taxa de silêncio ou deixa o casco submerso pro pessoal da armada pescar amanhã."
+
+## COR-ORG-108 — Clementina Vaga
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: D · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Anuncia chegada de cargueiro grande do alto das torres de vigia e recolhe roupas secando antes da ventania forte.
+**Aparência:** Alada baixa e ágil de pele clara queimada nos ombros, asas branco-creme com marcas cinzas nas pontas, cabelo castanho em franja curta e sorriso apertado. Veste colete verde-claro aberto nas costas, camisa bege de botão e saia-calça cinza com cinto de apito, equilibrada numa trave do mirante.
+**Ilha:** Monte de Prata Esmeraldo
+**Facção:** Independente (vigia de vento e recados)
+**Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
+**Laços:** Leva fofoca quente de maré pros barcos de Dora Barreto e avisa a oficina de Ademar Pacheco quando o vento vira pro leste.
+**Voz:** Cantada e leve, sempre cortando pra uma dúvida prática sobre chuva; abana de leve a asa direita antes de pular do beiral.
+**Fonte:** criação do jogo
+- "Varal cheio com nuvem baixando assim vira bandeira de graça pros peixes. Recolhe logo esse lençol."
+- "Teu barco chegou meio adiantado demais pro vento de hoje. Tá fugindo de alguém ou perdeu o mapa?"
+
+## COR-ORG-109 — Bartira Fuinha
+`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: B · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Lê o cheiro do vento frio em cima de mastros gelados e despista navios de caça em rotas de nevasca.
+**Aparência:** Pelamar fina e veloz de pelo curto preto-foca com mancha clara na garganta, focinho pontudo molhado, orelhas finas alertas e garras escuras limpas. Usa casaco azul-escuro de lã com botões de osso, cachecol cinza e luvas grossas de couro, parada sobre o corrimão coberto de gelo fino.
+**Ilha:** Estreito do Temporal Fértil
+**Facção:** Levante da Corda Solta
+**Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
+**Laços:** Entrega aviso frio pros barcos de Caetano Gelo-Sal quando fecha o estreito e compra lã grossa de Valdemar Vigia no fim do outono.
+**Voz:** Seca, veloz e sempre farejando o ar entre frases; abaixa o queixo no cachecol e aponta o norte com o focinho.
+**Fonte:** criação do jogo
+- "Quando a fumaça do fogão desce pro convés assim, a tormenta de neve já tá dobrando a encosta."
+- "Fica atrás da minha popa e não acende farol novo. Quem brilha demais no gelo chama canhão."
+
+## COR-ORG-110 — Gudrun Calha
+`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: B · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Move blocos de pedra das comportas no oeste e derruba barco de pirata encrenqueiro empurrando a proa com a palma aberta.
+**Aparência:** Gigante das Correntes larga e forte de pele clara avermelhada, cabelo loiro-cinzento cortado nos ombros, olhos fundos azuis e braços grossos cheios de marcas de corda. Usa avental cinza de pano duro sobre túnica marrom sem mangas, calça de lona grossa e cinto de ferro, sentada num bloco de cantaria no canal.
+**Ilha:** Passagem do Vento Negra
+**Facção:** Frota do Alvará de Ferro
+**Escola e sistema:** Pugilato de Maré Funda (`haki`)
+**Laços:** Já trocou carta sobre madeira boa com Astrid Escudo e compra balde de caldo grosso na pensão de Marta Salina toda sexta.
+**Voz:** Calma, funda e prática, falando menos quanto mais brava fica; bate o nó do dedo grosso no cimento pra avisar que o tempo acabou.
+**Fonte:** criação do jogo
+- "Se tua gente quer passar pela comporta depois da hora, ajuda a segurar o gancho ou dorme lá fora."
+- "Empurrei barco maior que teu orgulho com uma mão só na terça passada. Não me cansa hoje."
+
+## COR-ORG-111 — Zulmira Arruela
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: civil · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Vende arruela fina de cobre, troca mola enferrujada em cadeado pequeno e limpa poeira interna de relógios de mesa.
+**Aparência:** Frestante redondinha de pele oliva escura, cabelos pretos espetados com fita azul, orelhas finas alertas e dedos bem curtos cobertos de óleo claro. Veste avental de retalho bege sobre camisa listrada miúda, botas de pano grosso e pochete de fivela perdida, parada em cima de um banquinho de carpinteiro.
+**Ilha:** Baía do Dragão Silenciosa
+**Facção:** Independente (relojoeira e mercadora de ferragem miúda)
+**Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
+**Laços:** Repassa mola rara pro balcão de Heitor Bússola quando algum barco desce da rota central e ganha pão quente de Yasmin Tâmara quando passa encomenda.
+**Voz:** Ágil, zombeteira e exigente com poeira; assopra o dedinho indicador limpo antes de encostar em peça fina.
+**Fonte:** criação do jogo
+- "Arruela torta faz o cadeado chorar fino até travar na chuva. Troca logo essa sucata por cobre limpo."
+- "Não encosta tua mão oleosa na minha mesa não. Me paga um pão doce antes e eu conserto."
+
+## COR-ORG-112 — Misael Guincho
+`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: C · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Puxa barcas de carga pelos canais de pedra com corda longa e desarma ladrões usando um par de varas de bambu reforçadas.
+**Aparência:** Vergueiro esguio de pele morena clara, braços compridos com dobra dupla fina e bem treinada, cabelo preto curto com risca torta e queixo estreito. Usa regata cinza encardida, calça marrom dobrada na canela e faixa de pano ocre amarrada nos pulsos, encostado num poste de ferro junto ao canal.
+**Ilha:** Rocha do Falcão Antiga
+**Facção:** Sociedade da Quilha Firme
+**Escola e sistema:** Trama de Aços Cruzados (`haki`)
+**Laços:** Trabalha com cabos vindos da bancada de Guto Cordame e já disputou corrida de amarra contra Tobias Caldas em passagem apertada.
+**Voz:** Solta, meio cansada e irônica; estala a junta longa do antebraço direito e aponta a corda com o queixo.
+**Fonte:** criação do jogo
+- "Puxar barca pesada no canal torto é jeito, não grito. Segura o cabo alto ou perde o barco na parede."
+- "Essas duas varas dobram o bastante pra tirar faca de mão boba sem sujar teu casaco."
+
+## COR-ORG-113 — Leônidas Caldeira
+`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Monta fornos pequenos de ferro em porões frios e conserta válvulas de vapor pros cargueiros do norte.
+**Aparência:** Humano corpulento de pele avermelhada do calor e do gelo, bigode castanho grosso sujo de fuligem, olhos estreitos e braços marcados por bolha velha de queimadura. Veste camiseta de flanela xadrez escura, macacão de couro cinza e luva grossa no cinto, parado perto de uma caldeira acesa na oficina.
+**Ilha:** Fondeadouro da Maré Branco
+**Facção:** Sociedade da Quilha Firme
+**Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
+**Laços:** Vende tubo resistente pro estaleiro de Irma Tábua e já xingou duas vezes o serviço apressado que Breno Cavalcante fez num casco de passagem.
+**Voz:** Forte, seca e com tosse curta de fumaça; bate a chave pesada no lado do forno pra mostrar se o metal aguenta.
+**Fonte:** criação do jogo
+- "Vapor preso em cano velho não avisa antes de jogar o tampo na tua testa. Abre a válvula agora."
+- "Meu serviço segura três invernos seguidos sem vazar ar quente. Não vem chorar preço com peça barata na mão."
+
+## COR-ORG-114 — Sabina Carapau
+`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: C · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Corta redes de pesca congeladas debaixo d'água e defende o depósito de óleo de salitre contra ladrões do porto.
+**Aparência:** Coralina baixa e musculosa de pele cinza-esverdeada fosca, escamas pequenas nos cotovelos, guelras curtas sob a mandíbula e cabelos pretos grossos amarrados em pano escuro. Usa casaco grosso de lã preta sem mangas, calção de lona reforçada e facão curto de lâmina larga no cinto, sentada num caixote molhado.
+**Ilha:** Pontal do Trovão Luminoso
+**Facção:** Forte Central da Armada
+**Escola e sistema:** Pugilato de Maré Funda (`haki`)
+**Laços:** Escuta relatos de maré que Caetano Gelo-Sal leva pra guarita e já enfrentou Ramiro Salema numa conversa tensa sobre pesca irregular.
+**Voz:** Ríspida, rápida e sem sobra de riso; sopra névoa fina do maxilar antes de dar ordem de parada.
+**Fonte:** criação do jogo
+- "Água parada neste inverno esconde dente de gelo afiado igual vidro. Tira o pé dessa escada agora."
+- "Óleo do depósito tem dono e lacre. Quem chega perto de facão aprende a nadar de volta pro sul."
+
+## COR-ORG-115 — Raíssa Leme
+`original: sim · mar: Novo Mundo · cultura: Corsários (One Piece) · rank: S · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Conduz barcos velozes de abordagem pelos recifes fechados e resolve disputa entre facções com chutes curtos no convés molhado.
+**Aparência:** Pelamar alta e atlética de pelo curto cinza-rajado bem denso, focinho preto fino, orelhas rasgadas numa luta velha e cicatriz fina sobre o nariz. Usa jaqueta curta preta aberta no peito sobre blusa cinza, calça leve verde-escura presa por faixas na canela e botas de sola baixa, apoiada num leme de madeira maciça.
+**Ilha:** Passagem da Serpente Pacífica
+**Facção:** Levante da Corda Solta
+**Escola e sistema:** Dança de Sola Quente (`haki`)
+**Laços:** Luta lado a lado com Clarice Nobre quando o cerco aperta e já escapou de uma armadilha posta por Rodolfo Viana perto das pontes de ferro.
+**Voz:** Direta, nervosa só quando alguém enrola e sempre de olho no convés; bate duas vezes com a ponta da bota na base do leme.
+**Fonte:** criação do jogo
+- "Barco pesado não vira rápido o bastante pra fugir de rajada neste estreito. Deixa teu orgulho no cais e corre."
+- "Já vi valentão cair de cara na água só por pisar torto quando o convés inclina. Firma essa sola."
+
+## COR-ORG-116 — Crisóstomo Rosa
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Copia tábuas de maré em papel grosso e vende almanaque caseiro de vento pros capitães novatos que cruzam a linha central.
+**Aparência:** Humano miúdo e corcunda de pele clara manchada de tinta azul, cabelo branco ralo, óculos de aro torto e barba pequena mal aparada. Usa camisa xadrez desbotada, colete marrom cheio de canetas de pena e avental de pano cru, sentado numa mesinha rasa sob toldo furado.
+**Ilha:** Farol das Estrelas Oculto
+**Facção:** Independente (copista de tábua de maré)
+**Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
+**Laços:** Compra papel limpo de Célia Tinta-Fina toda semana e repassa rascunho de carta antiga pro arquivo de Tomás Nogueira.
+**Voz:** Fina, apressada e teimosa quando corrigem seu almanaque; limpa pena suja no pano amarrado ao pulso antes de falar.
+**Fonte:** criação do jogo
+- "Bússola nova não serve de nada se você não lê a maré de ontem. Leva esse caderno seco e aprende."
+- "Não molha minha folha com essa mão de salmoura. Quer cópia barata? Vai procurar fofoca na taverna."
+
+## COR-ORG-117 — Jacinto Brisote
+`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: D · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Carrega aviso de leilão de pescado entre vilas vizinhas e ensina marinheiros a ler nuvem baixa de chuva antes de soltar vela.
+**Aparência:** Alado magro e baixo de pele bronzeada escura, asas cinzentas claras com manchas de óleo na ponta, cabelo preto bagunçado e nariz largo. Veste colete laranja desbotado sobre camisa branca curta, calça azul dobrada e alça de couro cruzando o peito, sentado num poste alto da praia.
+**Ilha:** Atol do Salitre Luminoso
+**Facção:** Independente (correio de praia e meteorologista de cais)
+**Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
+**Laços:** Compra barbante forte pros pacotes no balcão de Plínio Peixoto quando passam comerciantes altos e almoça caldo com Lúcia Ribeiro sempre que ela precisa de aviso do sul.
+**Voz:** Solta, ligeira e risonha, cortando frase pra apontar nuvem nova; sacode poeira das penas do ombro esquerdo antes de responder.
+**Fonte:** criação do jogo
+- "Nuvem cinza com barriga amarela traz rajada que deita chalupa vazia antes do almoço. Recolhe logo esse pano."
+- "Se teu aviso não couber nesse tubo seco, eu não subo com ele nas costas nem por três almoços."
+
+## COR-ORG-118 — Genoveva Rosca
+`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Fabrica dobradiças de latão, conserta tranca de baú de viagem e vende graxa clara pros carpinteiros do cais.
+**Aparência:** Humana robusta de meia-idade com pele parda clara, cabelo castanho preso em coque firme com prego de cobre, sobrancelhas grossas e antebraços sujos de limalha. Veste blusa cinza sem manga, calça jeans grossa manchada e avental pardo com bolso de lima, apoiada numa morsa pequena no beco.
+**Ilha:** Atol do Naufrágio Fértil
+**Facção:** Independente (serralheira de cais)
+**Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
+**Laços:** Entrega dobradiça reserva pros consertos de Ademar Pacheco e reclama toda semana da ferrugem que Caio Valença deixa nas fechaduras do barco dele.
+**Voz:** Firme, seca e sem paciência pra pechincha; bate a lima chata na borda da morsa duas vezes enquanto decide o preço.
+**Fonte:** criação do jogo
+- "Fechadura barata enferruja na primeira noite de sereno e tranca teu dinheiro do lado errado. Compra de latão logo."
+- "Traz teu baú inteiro pra bancada que não trabalho com medida inventada de cabeça."
+
+## COR-ORG-119 — Delfim Tainha
+`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: D · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Conserta cercos de pesca na arrebentação e afugenta ladrões de barco noturnos empurrando os cascos pra areia seca.
+**Aparência:** Coralino de porte médio com pele azul-acinzentada brilhante, barbatanas curtas junto aos cotovelos, guelras largas atrás da mandíbula e cicatriz pequena no ombro esquerdo. Veste regata marrom encardida, calção azul-escuro com rede amarrada na cintura e cordão de dente pequeno, parado na água até a canela.
+**Ilha:** Cais do Crepúsculo Ardente
+**Facção:** Independente (guarda de cerco de pesca)
+**Escola e sistema:** Pugilato de Maré Funda (`haki`)
+**Laços:** Divide metade da pesca boa com Ivete Borges quando ela cozinha pro cais e desconfia do jeito folgado de Félix Palheta perto dos botes.
+**Voz:** Grave, vagarosa e risonha só no fim da frase; enxuga a mão molhada no próprio calção antes de apertar outra.
+**Fonte:** criação do jogo
+- "Cerca de pesca não aguenta barco entrando torto de noite. Se rasgar meu pano, deixa prata ou paga em trabalho."
+- "Água fria daqui acorda até marujo cansado. Vai na calma que a maré logo empurra tua quilha."
+
+## COR-ORG-120 — Nereu Corda
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: C · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Salta pelos cabos altos entre armazéns do topo da ilha e cobra caro pra salvar carga que escorregou na escada molhada.
+**Aparência:** Vergueiro alto e fino de pele clara tostada, braços bem compridos com dobras duplas marcadas por cicatriz fina, cabelo castanho crespo em rabo baixo e olhos apertados. Veste camiseta azul-clara sem manga, calça parda amarrada no tornozelo e cinto cheio de cordim fino, segurando uma roldana junto ao muro alto.
+**Ilha:** Rocha da Calmaria Escarpada
+**Facção:** Independente (guia de cordame e resgate de carga)
+**Escola e sistema:** Dança de Sola Quente (`haki`)
+**Laços:** Compra rolo de corda nova de Guto Cordame e já salvou um saco de laranja que Nestor Motta deixou escapar ladeira abaixo.
+**Voz:** Rápida, alegre e provocadora, sempre medindo o desnível da pedra; enrola um pedaço de cordim nos dedos compridos.
+**Fonte:** criação do jogo
+- "Escada de pedra molhada vira escorregador de graça pra quem sobe correndo com barril nas costas."
+- "Pega o cabo antes que eu cobre mais caro pra descer lá embaixo catar teu caixote."
+
+## COR-ORG-121 — Olinda Manômetro
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Verifica pressão de tanques de ar em estaleiros de revestimento e veta navio que tenta descer fundo com junta rachada.
+**Aparência:** Humana esguia de pele negra brilhando de óleo claro, cabelo preto trançado rente à cabeça, sobrancelha fechada e óculos de lente grossa presos por barbante. Usa macacão cinza reforçado nos joelhos, camisa branca dobrada no cotovelo e caderno fino no bolso do peito, parada junto a um tanque de cobre.
+**Ilha:** Refúgio dos Golfinhos Soberano
+**Facção:** Sociedade da Quilha Firme
+**Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
+**Laços:** Trabalha com encomendas diretas da oficina de Sílvia Resina e repassa laudo seco pra prancheta de Nádia Alencar antes da maré descer.
+**Voz:** Precisa, fria e impaciente com palpite sem conta; bate a ponta do lápis no mostrador de vidro antes de dar ordem.
+**Fonte:** criação do jogo
+- "Bolha mal vedada não pede desculpa quando estoura lá embaixo. Troca essa borracha antes de soltar a amarra."
+- "Teu capitão pode ter pressa à vontade, mas a pressão da água não negocia horário."
+
+## COR-ORG-122 — Dudu Rebite
+`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: D · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Bate pequenos rebites de cobre em cantos estreitos de canos e caixas de leme congelados durante o inverno do norte.
+**Aparência:** Frestante miúdo de pele terrosa clara, gorro preto de pano amarrado com linha vermelha, orelhas finas sujas de fuligem e nariz largo. Veste casacão remendado com retalho azul de uniforme velho, cinto feito de correia fina cheio de martelinho e botinhas forradas de lã, equilibrado em cima de um cano de ferro.
+**Ilha:** Abrigo dos Corvos Oculto
+**Facção:** Forte Central da Armada
+**Escola e sistema:** Engenharia dos Búzios de Pressão (`haki`)
+**Laços:** Conserta as fendas do farol mantido por Valdemar Vigia e costuma pedir resto de cola quente pros ajudantes de Osvaldo Guindaste quando aparecem no norte.
+**Voz:** Pequena, rouca e rabugenta com quem bate no cano errado; bate o martelinho duas vezes na palma pra dar exemplo.
+**Fonte:** criação do jogo
+- "Rebite torto solta frio dentro da caixa e trava o leme bem na hora da curva. Deixa que eu entro."
+- "Gente grande mete marreta onde só precisa um toque fino e um dedo quente."
+
+## COR-ORG-123 — Rolf Estaca
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: S · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Vigia a entrada das pedras altas da rota central e impede qualquer armada rival de forçar atracação à noite.
+**Aparência:** Gigante das Correntes altíssimo de pele parda ressecada, barba castanho-escura curta cheia de cicatriz antiga, peito largo e antebraços grossos como troncos de carvalho. Usa casaco sem manga de couro preto com botões de ferro, calça grossa cinza e cinta pesada no quadril, encostado numa estaca maciça no molhe.
+**Ilha:** Escarpada da Maré Solitária
+**Facção:** Junta das Quatro Âncoras
+**Escola e sistema:** Doutrina do Fôlego Naval (`haki`)
+**Laços:** Já trocou bebida amarga sem briga com Aníbal Fagundes num inverno passado e ouve aviso de tempestade vindo de Emanuel Borges quando cruza a borda.
+**Voz:** Muito baixa, grave e arrastada, como pedra rolando na areia; apoia a mão inteira na estaca de ferro e espera silêncio.
+**Fonte:** criação do jogo
+- "Não abro passagem à noite pra quem traz sino apagado e mão dentro do casaco. Espera o sol."
+- "Tua madeira é boa, mas meu ombro aguenta empurrar o casco inteiro pro recife se precisar."
+
+## COR-ORG-124 — Almerinda Sonda
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Vende corda de sondagem marcada em panos de cor e anota profundidade de banco de areia na lousa do trapiche.
+**Aparência:** Humana idosa e magra de pele clara muito enrugada, cabelo branco curto sob lenço azul-claro, olhos vivos e mãos firmes marcadas por fio grosso. Usa vestido cinza de algodão com avental pardo e cordão de giz no pescoço, parada diante de uma lousa de madeira riscada de branco.
+**Ilha:** Baía dos Corvos Perdida
+**Facção:** Independente (anotadora de maré e vendedora de sonda)
+**Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
+**Laços:** Corrige todo dia a lousa que Cláudio Moinho lê antes de sair pro arrasto e já emprestou corda velha pro menino Nestor Motta fazer brincadeira de rio.
+**Voz:** Calma, clara e mandona com barco desatento; bate o pedaço de giz na lousa seca quando muda o número da maré.
+**Fonte:** criação do jogo
+- "Banco de areia muda de lugar depois de cada ressaca forte. Confia na lousa de hoje, não na memória velha."
+- "Corda sem nó de cor engana olho cansado de madrugada. Compra a marcada e poupa a quilha."
+
+## COR-ORG-125 — Praxedes Costão
+`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: C · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Protege depósitos de sal em falésia íngreme e derruba escalador invasor usando empurrão seco de palma molhada.
+**Aparência:** Pelamar baixo e quadrado de pelo grosso castanho-escuro com manchas brancas no peito, focinho curto cinzento, orelhas curtas e braços largos cheios de musgo seco. Veste camiseta cinza rasgada nos ombros, calção verde-escuro preso com corda e bolsa de pano cheia de pedra lisa, sentado na ponta do paredão.
+**Ilha:** Forte de Ferro Perdido
+**Facção:** Frota do Alvará de Ferro
+**Escola e sistema:** Pugilato de Maré Funda (`haki`)
+**Laços:** Escuta relatos vindos do leste sobre a força de Ramiro Salema e vende sal grosso pra conserva pros contatos de Irma Tábua no sul.
+**Voz:** Curta, áspera e firme como pedra molhada; esfrega as palmas grossas com areia fina antes de fechar o punho.
+**Fonte:** criação do jogo
+- "Sal molhado vira lama em dois dias se ladrão abre o telhado sem cuidado. Vai dar volta longe."
+- "Quem sobe esse paredão sem corda autorizada desce mais rápido do que subiu."
+
+## COR-ORG-126 — Sotero Passo
+`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Conduz aulas de chute baixo num pátio atrás da taverna e faz segurança de carregamento de tecido caro.
+**Aparência:** Humano alto e magro de pele parda escura, cabelo preto curto com risca clara, sobrancelhas arqueadas e cicatriz velha no tornozelo direito. Usa camisa azul-clara dobrada até o cotovelo, calça preta leve e sapatilha de corda gasta, apoiando o pé numa pipa de óleo vazia.
+**Ilha:** Escarpada das Almas Profunda
+**Facção:** Independente (guarda de carga e instrutor de chute)
+**Escola e sistema:** Dança de Sola Quente (`haki`)
+**Laços:** Ainda lembra com respeito do chute reto que viu Gael Resende dar num cais antigo e paga café quente toda manhã na banca de Marta Salina.
+**Voz:** Leve, ritmada e cheia de gracejo seco; bate o calcanhar na madeira vazia pra marcar compasso enquanto fala.
+**Fonte:** criação do jogo
+- "Briga de porto dura pouco e costuma acabar no joelho de quem abriu o braço demais. Anda curto."
+- "Paga a escolta do tecido antes da lua subir que o beco de baixo gosta de bolso distraído."
+
+## COR-ORG-127 — Iolanda Roldana
+`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: B · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Desmonta bloqueios de corrente sob os guindastes do cais e retira cargas pesadas de baixo d'água na maré virada.
+**Aparência:** Vergueira alta e forte de pele morena clara, braços muito longos com dobra dupla firme coberta de cicatriz de craca, cabelo castanho em trança curta e olhos atentos. Veste regata cinza de brim grosso, calção preto preso por cinto de couro e par de argolas de latão no ombro, parada junto ao guindaste do molhe.
+**Ilha:** Passagem do Faroleiro Cinzenta
+**Facção:** Levante da Corda Solta
+**Escola e sistema:** Pugilato de Maré Funda (`haki`)
+**Laços:** Divide trabalho pesado com Damião Sarmento quando a maré atrapalha a carga e leva notícia urgente de canal pro escritório de Leandro Fonseca.
+**Voz:** Seca, firme e veloz no raciocínio; dobra o cotovelo comprido pra ajustar a correia antes de soltar aviso.
+**Fonte:** criação do jogo
+- "Corrente enroscada embaixo do guindaste segura barco inteiro até a maré partir o casco. Sai da beira."
+- "Eu desço na água gelada pra destravar isso, mas o frete sai no preço combinado sem choro."
+
+## COR-ORG-128 — Mário Sextante
+`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Ensina pilotos novatos a marcar altura de estrela entre nuvens partidas e cobra passagem segura pelas boias do norte.
+**Aparência:** Humano de meia-idade com pele clara queimada do frio, barba grisalha aparada, olhos azuis apertados e rosto magro. Usa casacão verde-musgo de lã pesada com botões de latão, cachecol cinza e luva sem dedo na mão direita, segurando um sextante de cobre na varanda alta do cais.
+**Ilha:** Cais da Calmaria Distante
+**Facção:** Forte Central da Armada
+**Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
+**Laços:** Troca medidas de céu aberto com Lúcia Ribeiro quando algum barco cruza pro norte e guarda caderno reserva de cartas pra Heitor Bússola.
+**Voz:** Calma, seca e meio exigente com cálculo apressado; limpa a lente do sextante na manga antes de olhar o horizonte.
+**Fonte:** criação do jogo
+- "Bússola te leva até a ilha, mas céu aberto sem sextante deixa você rodando no mesmo banco de gelo."
+- "Nota errada no caderno custa três dias de comida fria. Confere a mira antes de soltar âncora."
+
+## COR-ORG-129 — Cândido Adaga
+`original: sim · mar: Novo Mundo · cultura: Corsários (One Piece) · rank: A · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Guarda armazéns de cobre no cais estreito e ensina combate curto de faca sem barulho pros guardas mais novos.
+**Aparência:** Humano compacto e firme de pele negra opaca, cabelo preto raspado, cicatriz reta na bochecha esquerda e mãos marcadas por calejamento fino. Usa jaqueta curta preta abotoada, camisa cinza escura, cinto largo de couro gasto e duas adagas curtas nas costas, encostado numa porta de ferro fechada.
+**Ilha:** Ilhote de Prata Bravo
+**Facção:** Escritório da Tinta Apagada
+**Escola e sistema:** Trama de Aços Cruzados (`haki`)
+**Laços:** Troca aviso sobre armas raras com Kengo Forja-Fria e mantém uma dívida antiga de silêncio com Akemi Takemura por conta de uma carga desviada.
+**Voz:** Baixinha, direta e cortante sem grito; gira uma bainha vazia no polegar esquerdo enquanto avalia o visitante.
+**Fonte:** criação do jogo
+- "Lâmina longa demais bate na parede de pedra antes de chegar no ombro de quem importa. Encurta esse aço."
+- "Armazém fechado nesta hora não vende prego nem conversa. Dá meia-volta enquanto teu barco tá seco."
+
+## COR-ORG-130 — Zilda Tarrafa
+`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+**Papel:** Arremessa tarrafa pesada da ponta do molhe, vende peixe branco fresco e defende o preço da feira contra atravessadores.
+**Aparência:** Humana de corpo largo e pele parda tostada, cabelo castanho crespo preso com lenço azul-claro, braços fortes cheios de marcas de sal e riso curto. Veste camisa branca arregaçada, saia grossa marrom presa com cordão e sandália gasta, dobrando uma rede verde molhada junto às pedras do píer.
+**Ilha:** Cais da Névoa Selvagem
+**Facção:** Independente (tarrafeira e líder da feira do píer)
+**Escola e sistema:** Dança de Sola Quente (`haki`)
+**Laços:** Repassa resto de peixe fresco pro balcão de Dário Mendonça e já botou dois capangas de Baltazar Ferro pra correr com rede molhada nas costas.
+**Voz:** Firme, bem-humorada e ríspida com quem quer levar vantagem; sacode água salgada da tarrafa antes de anunciar preço.
+**Fonte:** criação do jogo
+- "Quem tenta pagar metade pelo peixe que puxei na maré alta sai daqui com rede na cara."
+- "Pega esse pescado antes que o sol aperte demais. Peixe bom não espera capitão preguiçoso acordar."
