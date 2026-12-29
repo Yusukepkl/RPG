@@ -311,8 +311,9 @@
       const resp = await fetch(`https://raw.githubusercontent.com/${ORDER_REPO}/${ORDER_BRANCH}/${row.order}`);
       if (!resp.ok) return;
       const blob = await shrink(await resp.blob(), subject.kind);
-      setImage(key, { state: 'pronta', src: URL.createObjectURL(blob), variant: row.orderVariant, from: 'aparelho', order: '' });
+      // Guarda antes de mostrar: imagem na tela já está no aparelho, mesmo se a página fechar logo.
       await keep({ key, blob, variant: row.orderVariant });
+      setImage(key, { state: 'pronta', src: URL.createObjectURL(blob), variant: row.orderVariant, from: 'aparelho', order: '' });
     } catch (err) {
       // Sem internet ou arquivo quebrado: tenta de novo na próxima vez.
       window.UVP.diag.log('imagens:pedido', err);
@@ -450,8 +451,8 @@
       if (resp.ok) {
         const blob = await shrink(await resp.blob(), subject.kind);
         if (server.remaining !== null && resp.headers.get('X-Ilustracao-Guardada') === 'nao') server.remaining = Math.max(0, server.remaining - 1);
-        setImage(key, { state: 'pronta', src: URL.createObjectURL(blob), variant, from: 'aparelho' });
         await keep({ key, blob, variant });
+        setImage(key, { state: 'pronta', src: URL.createObjectURL(blob), variant, from: 'aparelho' });
         return;
       }
       const why = String((await resp.json().catch(() => ({}))).error || '');
