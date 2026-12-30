@@ -118,14 +118,14 @@ DOJ-TEC-03|ELEMENTAL|ataque|Diz o nome da espada, e ela vira pétala.
 DOJ-TEC-04|ELEMENTAL RESERVA|ataque fogo desgaste:8|A lâmina seca o ar, e a sombra dela queima.
 DOJ-TEC-05|KIDO|controle luz|Um verso curto e um laço de luz nos pulsos.
 DOJ-TEC-06|KIDO|ataque fogo|Chama clara, voz firme, mira reta.
-DOJ-TEC-07|KIDO|defesa|Seis placas de luz entre ele e o tiro.
+DOJ-TEC-07|KIDO|defesa luz|Seis placas de luz entre ele e o tiro.
 DOJ-TEC-08|KIDO|controle|O verso é comprido. Ninguém levanta no fim.
 DOJ-TEC-09|CORPO-A-CORPO ARQUEIRO|mobilidade|Dois passos para o lado, e nenhum foi visto.
 DOJ-TEC-10|CORPO-A-CORPO ELEMENTAL|mobilidade|O outro acerta em cheio o lugar de antes.
 DOJ-TEC-11|KIDO CORPO-A-CORPO|mobilidade|A madeira não estala nem quando devia.
 DOJ-TEC-12|KIDO CORPO-A-CORPO|ataque raio|O verso corre nos ombros, e o corpo corre atrás.
 DOJ-TEC-13|ARQUEIRO|ataque luz|Puxa uma corda que ninguém enxerga.
-DOJ-TEC-14|ARQUEIRO|ataque|Uma flecha por respiração, e ele respira depressa.
+DOJ-TEC-14|ARQUEIRO|ataque luz|Uma flecha por respiração, e ele respira depressa.
 DOJ-TEC-15|ARQUEIRO|controle luz|As flechas não acertam ninguém. Elas cercam.
 DOJ-TEC-16|ARQUEIRO|ataque luz|O arco é maior do que ele, e o mar clareia.
 DOJ-TEC-17|CORPO-A-CORPO RESERVA|ataque|Osso pálido cresce por cima do punho.
@@ -205,9 +205,9 @@ TKI-TEC-18|GARCA CASCO|ataque|A lâmina é curta. O corte, não.
 TKI-TEC-19|CASCO GUERREIRO|ataque|Soco, joelho, soco, e nenhum espaço no meio.
 TKI-TEC-20|GARCA CASCO|ataque|Passa por cima do escudo e desce no ombro.
 TKI-TEC-21|CASCO GUERREIRO|defesa|Joelho firme, e a onda que desvie.
-TKI-TEC-22|GARCA GUERREIRO|ataque|Não mira. Enche o ar.
+TKI-TEC-22|GARCA GUERREIRO|ataque luz|Não mira. Enche o ar.
 TKI-TEC-23|CASCO GUERREIRO|ataque desgaste:4|Um grito, e o cerco inteiro voa para trás.
-TKI-TEC-24|GUERREIRO|ataque desgaste:8|Tudo o que sobrou, e mais um pouco de orgulho.
+TKI-TEC-24|GUERREIRO|ataque luz desgaste:8|Tudo o que sobrou, e mais um pouco de orgulho.
 OFI-TEC-01|ACO-E-PEDRA|suporte conserto:8|A peça torta volta para o lugar com um estalo.
 OFI-TEC-02|ACO-E-PEDRA|defesa|O antebraço trava, e o sabre escorrega nele.
 OFI-TEC-03|ACO-E-PEDRA|ataque|A lâmina nasce de dentro do braço.

@@ -2350,20 +2350,22 @@ const POWER_NATURE_MATRIX = Object.freeze({
 });
 
 /**
- * Elementos (ADR 0020). beats: quem ele vence. Vencer rende strong; bater em quem vence você rende weak. Nunca zera: quem decide se o
- * golpe encosta é a natureza da energia (POWER_NATURE_MATRIX). Luz e sombra se vencem uma à outra.
+ * Elementos (ADR 0020), numa tabela de tipos (pedido do Jhon em 30/12: a lógica de tabela de tipos, com os nossos oito).
+ * strong: em quem o golpe deste elemento rende mais. resisted: quem aguenta o golpe deste elemento. Não precisa ser espelho:
+ * um elemento pode ferir bem outro e ainda assim aguentar mal o golpe dele. Nunca zera: quem decide se o golpe encosta é a
+ * natureza da energia (POWER_NATURE_MATRIX). Luz e sombra ferem mais uma à outra.
  * place: até onde o lugar e o tempo podem empurrar um elemento. O que não tem elemento no códex fica sem (null).
  */
 const ELEMENT_RULES = Object.freeze({ strong: 1.25, weak: 0.75, place: Object.freeze([0.7, 1.3]) });
 const ELEMENT_TABLE = Object.freeze({
-  fogo: Object.freeze({ label: 'Fogo', beats: Object.freeze(['vento', 'gelo']) }),
-  agua: Object.freeze({ label: 'Água', beats: Object.freeze(['fogo']) }),
-  gelo: Object.freeze({ label: 'Gelo', beats: Object.freeze(['agua']) }),
-  raio: Object.freeze({ label: 'Raio', beats: Object.freeze(['terra']) }),
-  vento: Object.freeze({ label: 'Vento', beats: Object.freeze(['raio']) }),
-  terra: Object.freeze({ label: 'Terra', beats: Object.freeze(['agua']) }),
-  luz: Object.freeze({ label: 'Luz', beats: Object.freeze(['sombra']) }),
-  sombra: Object.freeze({ label: 'Sombra', beats: Object.freeze(['luz']) })
+  fogo: Object.freeze({ label: 'Fogo', strong: Object.freeze(['gelo', 'vento']), resisted: Object.freeze(['fogo', 'agua', 'terra']) }),
+  agua: Object.freeze({ label: 'Água', strong: Object.freeze(['fogo', 'terra']), resisted: Object.freeze(['agua', 'vento']) }),
+  gelo: Object.freeze({ label: 'Gelo', strong: Object.freeze(['agua', 'vento', 'terra']), resisted: Object.freeze(['fogo', 'gelo']) }),
+  raio: Object.freeze({ label: 'Raio', strong: Object.freeze(['agua', 'vento']), resisted: Object.freeze(['raio', 'terra']) }),
+  vento: Object.freeze({ label: 'Vento', strong: Object.freeze(['terra']), resisted: Object.freeze(['fogo', 'raio']) }),
+  terra: Object.freeze({ label: 'Terra', strong: Object.freeze(['fogo', 'raio']), resisted: Object.freeze(['vento']) }),
+  luz: Object.freeze({ label: 'Luz', strong: Object.freeze(['sombra']), resisted: Object.freeze(['luz', 'fogo']) }),
+  sombra: Object.freeze({ label: 'Sombra', strong: Object.freeze(['luz']), resisted: Object.freeze(['sombra']) })
 });
 const ELEMENT_IDS = Object.freeze(Object.keys(ELEMENT_TABLE));
 
@@ -2381,8 +2383,8 @@ function elementEdge(atkEl, defEl) {
   const a = elementOf(atkEl);
   const b = elementOf(defEl);
   if (!a || !b) return 1;
-  if (ELEMENT_TABLE[a].beats.includes(b)) return ELEMENT_RULES.strong;
-  return ELEMENT_TABLE[b].beats.includes(a) ? ELEMENT_RULES.weak : 1;
+  if (ELEMENT_TABLE[a].strong.includes(b)) return ELEMENT_RULES.strong;
+  return ELEMENT_TABLE[a].resisted.includes(b) ? ELEMENT_RULES.weak : 1;
 }
 
 /** O que fere mais e o que fere menos quem é deste elemento. @returns {{weakTo: string[], resists: string[]}} */

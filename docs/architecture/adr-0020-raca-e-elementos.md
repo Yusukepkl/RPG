@@ -14,8 +14,9 @@
 3. **A raça entra pela mesma conta do lugar e do tempo** (`battleMods`), para não haver uma segunda pilha de bônus na luta.
 4. **O elemento só multiplica: ×1,25 ou ×0,75.** Quem decide se o golpe encosta continua sendo `POWER_NATURE_MATRIX`. Lugar e tempo somados
    ficam entre ×0,7 e ×1,3. O golpe do inimigo continua preso ao teto da rodada.
-5. **Uma tabela só** (`ELEMENT_TABLE`, em 02) no lugar do ciclo de cinco (`POWER_ELEMENT_CYCLE`). As relações entre fogo, vento, raio, terra
-   e água são as que o jogo já usava. Gelo, luz e sombra são novas.
+5. **Uma tabela só** (`ELEMENT_TABLE`, em 02) no lugar do ciclo de cinco (`POWER_ELEMENT_CYCLE`), montada como tabela de tipos (pedido do
+   Jhon em 30/12): cada elemento diz em quem fere mais (`strong`) e quem aguenta o golpe dele (`resisted`). Não é espelho: água fere fogo e
+   também aguenta fogo; gelo fere vento, água e terra, mas apanha de fogo e raio. Luz e sombra ferem mais uma à outra. Nunca zera.
 6. **O elemento do capitão é o do caminho dele**, e o da fruta quando ele come uma Logia. O do inimigo sai do caminho sorteado para ele ou da
    fruta dele, sem dado novo no save.
 7. **Só quem observa fica sabendo.** O elemento do inimigo aparece na mesma leitura que mostra o jeito de lutar dele. O que o lugar e o tempo

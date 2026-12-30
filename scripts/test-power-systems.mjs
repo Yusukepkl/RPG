@@ -103,7 +103,7 @@ t('PWR-04: Logia intangível — só espírito toca, elemento que vence o da Log
   assert.equal(r.waterVsFireLogia.multiplier, 1.25);
   assert.equal(r.fireVsWind, 1.25);
   assert.equal(r.windVsFire, 0.75);
-  assert.equal(r.fireVsEarth, 1);
+  assert.equal(r.fireVsEarth, 0.75, 'tabela de tipos: terra aguenta fogo');
 });
 
 t('PWR-05: anulações são específicas — Kairouseki só desliga fruta, Anti-Magia só corta arcano, nenhuma é universal', () => {
