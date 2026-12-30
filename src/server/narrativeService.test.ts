@@ -66,6 +66,13 @@ test('validateNarrateRequest keeps the captain power summary as short prose only
   assert.ok(empty.ok && Array.isArray(empty.data.powers) && empty.data.powers.length === 0);
 });
 
+test('validateNarrateRequest keeps the captain look (race) as short prose only', () => {
+  const res = validateNarrateRequest({ captainName: 'Nara', location: 'Enseada', captainLook: '<b>Coralino</b>: ' + 'guelras '.repeat(80) });
+  assert.ok(res.ok && res.data.captainLook.startsWith('Coralino: guelras') && res.data.captainLook.length <= 240);
+  const human = validateNarrateRequest({ captainName: 'Nara', location: 'Enseada' });
+  assert.ok(human.ok && human.data.captainLook === '');
+});
+
 test('validateNarrateRequest keeps the crew list as short prose (max 11 members)', () => {
   const crew = Array.from({ length: 14 }, (_, i) => 'Tripulante ' + i + ' (Navegador/Meteorologista)');
   crew[1] = '<i>Mina</i> (Inventor/Alquimista)';

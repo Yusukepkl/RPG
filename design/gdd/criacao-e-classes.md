@@ -9,6 +9,7 @@ de recrutas prontos. Fonte de lore: `docs/lore/codex/mundo/doze-universos-e-trip
 | Nome | obrigatório, até 40 letras |
 | Idade | 14 a 60, começa em 18, e fica travada |
 | Descrição | opcional, até 280 letras |
+| Raça | uma das 55 do códex; sem escolha, humano (`raca-e-elementos.md`) |
 | Classe | uma das 11 (Capitão é cargo, não classe); Combatente pede subclasse |
 | Poder | 1 afinidade, ou 1 Akuma no Mi e 1 afinidade |
 
