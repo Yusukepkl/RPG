@@ -4,7 +4,8 @@ Raça é corpo, não destino. Elemento é um detalhe que recompensa quem observa
 
 ## Raça
 
-A criação tem um bloco "Raça", fechado e já em Humano. Quem não quer pensar nisso não toca nele. As 13 raças vêm do códex.
+A criação tem um bloco "Raça", fechado e já em Humano. Quem não quer pensar nisso não toca nele. As 37 raças vêm do códex, agrupadas por
+cultura. Treze já têm regra própria (tabela abaixo). As outras 24 entram neutras, como o humano: o bom e o ruim delas ainda são só texto do códex.
 
 | Raça | Bom | Ruim |
 |---|---|---|

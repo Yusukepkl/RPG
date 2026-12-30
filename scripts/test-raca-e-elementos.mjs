@@ -269,8 +269,9 @@ async function phone(play) {
 
 await t('RE-N01 no celular: criação com raça, sem perder o nome digitado, em poucos toques, até a ficha', () => phone(async (page, shoot) => {
   const start = Date.now();
-  const first = await page.eval(`(() => { const d = document.querySelector('details[data-fold="raca"]'); return { open: d.open, picked: d.querySelector('summary strong').textContent, n: d.querySelectorAll('input[name="init-race"]').length }; })()`);
-  assert.deepEqual(first, { open: false, picked: 'Humano', n: 13 }, 'começa em Humano, com a lista fechada');
+  const first = await page.eval(`(() => { const d = document.querySelector('details[data-fold="raca"]'); return { open: d.open, picked: d.querySelector('summary strong').textContent, n: d.querySelectorAll('input[name="init-race"]').length, all: RACES.length, groups: [...new Set(RACES.map(x => x.culture))].filter(c => !d.textContent.includes(c)) }; })()`);
+  assert.deepEqual([first.open, first.picked, first.groups], [false, 'Humano', []], 'começa em Humano, com a lista fechada e o nome de cada cultura');
+  assert.ok(first.n >= 13 && first.n === first.all, `${first.n} raças na tela, ${first.all} no jogo (RE-01 confere com o códex)`);
   const picked = await page.eval(`(() => {
     document.getElementById('init-cap-only').value = 'Nara Quilha'; document.getElementById('init-desc').value = 'Mergulhadora de poucas palavras.';
     document.querySelector('details[data-fold="raca"] summary').click();

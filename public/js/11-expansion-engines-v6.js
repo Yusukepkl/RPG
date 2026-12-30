@@ -4695,7 +4695,7 @@
     drawPathOptions,
     validateCreation,
     startCampaign,
-    listRaces: () => RACES.map(r => ({ id: r.id, name: r.name, look: r.look, good: r.good, bad: r.bad })),
+    listRaces: () => RACES.map(r => ({ id: r.id, name: r.name, culture: r.culture, look: r.look, good: r.good, bad: r.bad })),
     listAffinities: () => powerData().systems.map(s => ({ id: s.id, label: s.label, universe: s.universe, nature: s.nature, summary: s.summary, weakness: s.weakness })),
     /** As 11 classes que o jogador pode ter (Capitão é o cargo dele, não a classe). */
     listClasses: () => ((typeof CREW_CLASSES !== 'undefined') ? CREW_CLASSES : []).filter(c => !c.captainOnly).map(c => ({

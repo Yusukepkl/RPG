@@ -1,7 +1,7 @@
 # ADR-0020: Raça na criação e elementos na luta
 
 - **Status:** Accepted (2026-12-29)
-- **Contexto:** o códex já tinha 13 raças e o elemento de parte das técnicas, e o jogo não usava nenhum dos dois direito: todo capitão era
+- **Contexto:** o códex já tinha 13 raças (37 desde 30/12) e o elemento de parte das técnicas, e o jogo não usava nenhum dos dois direito: todo capitão era
   humano, e o elemento só contava contra corpo de Logia. O Jhon pediu raça na criação, com traços pequenos de corpo e de vida, e fraqueza por
   elemento na luta, com lugar e tempo pesando. GDD em `design/gdd/raca-e-elementos.md`.
 
