@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Raça na criação e elementos na luta (ADR 0020). RE-01 a RE-08: raça. RE-09 a RE-15: elementos. RE-16: saves antigos.
 // RE-17: equilíbrio entre raças. RE-N01 e RE-N02 jogam a criação e uma luta no Chromium real, 390 x 844, com o servidor na porta 3000.
-// RE_ONLY=ID[,ID] roda só os testes com esses prefixos. RE_SHOTS=pasta grava as imagens do navegador.
+// RE_ONLY=ID[,ID] roda só os testes com esses prefixos. RE_LUTAS=240 faz a conta longa do RE-17 (o padrão são 60 lutas por raça). RE_SHOTS=pasta grava as imagens do navegador.
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
@@ -227,9 +227,9 @@ await t('RE-16 saves antigos: vira humano sem elemento, lixo no campo não quebr
   assert.ok(r.mult === null || r.mult > 0.7);
 });
 
-/** 60 lutas de até 6 rodadas, em lugar, tempo, hora e elemento variados: a média da vida que o capitão tirou menos a que perdeu, em parte da vida cheia de cada um. */
+/** RE_LUTAS (60 por padrão) lutas de até 6 rodadas, em lugar, tempo, hora e elemento variados: a média da vida que o capitão tirou menos a que perdeu, em parte da vida cheia de cada um. */
 const BALANCE = `let score = 0, n = 0, rounds = 0; const acts = [{}, { act: 'tentar', tryKind: 'esquiva' }, { heavy: true }, { act: 'guarda' }, { act: 'tentar', tryKind: 'engano' }, { act: 'tentar', tryKind: 'ambiente' }];
-  for (let d = 0; d < 60; d++) {
+  for (let d = 0; d < ${Number(process.env.RE_LUTAS) || 60}; d++) {
     T.tx(() => { state.enginesV6.worldSim.day += 3; state.enginesV6.combat.fight = null; state.enginesV6.combat.playerStamina = 100; state.enginesV6.combat.playerFatigue = 0; state.injuries = []; state.enginesV6.combat.turnCount = 5000 + d * 20; });
     T.hour([9, 15, 22][d % 3]); T.element(['fogo', 'agua', 'raio', 'vento', 'terra', null][d % 6]);
     const max = F.getActorVitals('PLAYER').maxHp; T.set('PLAYER', max); T.set(T.foe.id, 100);
@@ -255,7 +255,7 @@ await t('RE-17 equilíbrio: nenhuma raça sai muito melhor nem muito pior do que
   await Promise.all([next(), next(), next(), next()]);
   const human = list[0].s;
   console.log('   ', list.map(x => `${x.name} ${((x.s - human) * 100).toFixed(1)}`).join(' | '));
-  list.forEach(x => { assert.ok(x.n === 60 && x.rounds > 120, x.name + ': lutas curtas demais'); assert.ok(Math.abs(x.s - human) <= 0.05, `${x.name}: ${x.s} x ${human}`); });
+  list.forEach(x => { assert.ok(x.n >= 60 && x.rounds > x.n * 2, x.name + ': lutas curtas demais'); assert.ok(Math.abs(x.s - human) <= 0.05, `${x.name}: ${x.s} x ${human}`); });
 });
 
 // --- No celular: a criação com raça e uma luta com fraqueza de elemento ---

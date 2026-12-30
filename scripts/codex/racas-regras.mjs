@@ -131,7 +131,7 @@ const REGRAS = {
   'SEL-RAC-05': {
     name: 'Anilado', look: 'ossatura fina, postura ereta e linhas naturais cor de anil nos pulsos, na clavícula e atrás das orelhas',
     good: 'Lê o inimigo mesmo no escuro e na neblina', bad: 'Menos vida: pancada direta entra fundo',
-    rules: { hp: -4, base: { engano: 2 }, clearSight: ['noite', 'neblina'], meet: { likes: ['escriba'], dislikes: ['contrabandista'] } },
+    rules: { hp: -3, clearSight: ['noite', 'neblina'], meet: { likes: ['escriba'], dislikes: ['contrabandista'] } },
     lines: [
       { text: 'Um homem reconhece os riscos azuis na manga de {cap}, dobra o contrato e lembra que deixou o fogo aceso.' },
       { text: 'Um escriba pede a {cap} para passar o dedo num papel. {cap} passa, faz que não com a cabeça, e o escriba chama alguém.' },
@@ -180,7 +180,7 @@ const REGRAS = {
   'ATO-RAC-04': {
     name: 'Courino', look: 'ossatura larga e pesada, pele espessa com pelo ralo e áspero nos ombros e antebraços, unhas grossas e recurvas e maxilar firme',
     good: 'Mais vida, e acha gente pelo faro na neblina', bad: 'Afunda na água, come mais no mar, e a cara fechada atrapalha a conversa',
-    rules: { hp: 5, swim: 'mal', food: 1, base: { voz: -4 }, clearSight: ['neblina'], meet: { likes: ['carpinteiro'], dislikes: ['guarda_cais'] } },
+    rules: { hp: 4, swim: 'mal', food: 1, base: { voz: -4 }, clearSight: ['neblina'], meet: { likes: ['carpinteiro'], dislikes: ['guarda_cais'] } },
     lines: [
       { text: 'O fiscal escreve o nome de {cap}, olha para a cara de {cap} e escreve de novo, por garantia.' },
       { text: '{cap} cheira o barbante de um pacote e devolve o pacote. O dono do pacote resolve não insistir.' },
@@ -200,7 +200,7 @@ const REGRAS = {
   'ATO-RAC-06': {
     name: 'Mudante', look: 'pele lisa sem marca antiga, que muda de tom entre oliva, areia e cinza conforme a parede ao lado, e rosto de traços móveis',
     good: 'Engana melhor no escuro da noite', bad: 'Menos vida, come mais no mar, e o frio trava a pele e o truque',
-    rules: { hp: -3, food: 1, skies: { noite: { engano: 5 }, frio: { engano: -8, breath: 2 } }, meet: { likes: ['contrabandista'], dislikes: ['taberneiro'] } },
+    rules: { hp: -5, food: 1, skies: { noite: { engano: 5 }, frio: { engano: -8, breath: 2 } }, meet: { likes: ['contrabandista'], dislikes: ['taberneiro'] } },
     lines: [
       { text: 'O taberneiro pergunta se {cap} já não pagou. {cap} pergunta que cara tinha quem pagou, e a conversa vai longe.' },
       { text: '{cap} encosta no muro para esperar. Um carteiro cola um aviso a um palmo do ombro de {cap} e pede desculpa ao muro.' },
@@ -277,8 +277,8 @@ const REGRAS = {
   },
   'TKI-RAC-02': {
     name: 'Verdante', look: 'altura acima da média, tronco seco, pele verde-lodo lisa e sem pelos, rosto anguloso, olhos âmbar e sulcos discretos nos antebraços',
-    good: 'O braço estica: usa melhor o lugar', bad: 'Braço esticado demora a voltar: esquiva um pouco pior, e o calor seco cansa mais',
-    rules: { base: { ambiente: 5, esquiva: -2 }, skies: { calor: { breath: 3 } }, meet: { likes: ['curandeiro'], dislikes: ['marinheiro_mercante'] } },
+    good: 'O braço estica: usa melhor o lugar', bad: 'Braço esticado fica exposto: um pouco menos de vida, esquiva um pouco pior, e o calor seco cansa mais',
+    rules: { hp: -3, base: { ambiente: 5, esquiva: -2 }, skies: { calor: { breath: 3 } }, meet: { likes: ['curandeiro'], dislikes: ['marinheiro_mercante'] } },
     lines: [
       { text: '{cap} pega um copo no outro lado da bancada sem levantar. O homem do meio paga a conta e sai.' },
       { text: 'Um curandeiro mostra a {cap} uma costura malfeita. É dele mesmo, e ele quer uma opinião sincera, mas não tanto.' },
@@ -308,7 +308,7 @@ const REGRAS = {
   'TKI-RAC-05': {
     name: 'Pulsano', look: 'estatura baixa, ossatura firme, cabeça lisa com três sinais discretos na testa, peito compacto e palmas quentes',
     good: 'Percebe o golpe antes e esquiva melhor', bad: 'Menos vida, alcance curto para usar o lugar, e o frio cansa mais',
-    rules: { hp: -4, base: { esquiva: 4, ambiente: -4 }, skies: { frio: { breath: 2 } }, meet: { likes: ['guarda_cais'], dislikes: ['estivador'] } },
+    rules: { hp: -3, base: { esquiva: 4, ambiente: -4 }, skies: { frio: { breath: 2 } }, meet: { likes: ['guarda_cais'], dislikes: ['estivador'] } },
     lines: [
       { text: 'Dois homens pedem a {cap} para dizer quem começou a briga. {cap} diz, e agora são dois contra a resposta.' },
       { text: 'Um grandalhão pergunta se {cap} precisa de um banquinho. Tropeça no banquinho dois minutos depois.' },
@@ -504,8 +504,8 @@ const REGRAS = {
   },
   'OFI-RAC-01': {
     name: 'Humano das Oficinas', look: 'estatura variada, dedos calejados de compasso e chave, queimadura antiga de solda no antebraço',
-    good: 'Improvisa com o que tiver no lugar', bad: 'Calor e frio cansam mais',
-    rules: { base: { ambiente: 3 }, skies: { calor: { breath: 2 }, frio: { breath: 2 } }, meet: { likes: ['carpinteiro'], dislikes: ['escriba'] } },
+    good: 'Improvisa com o que tiver no lugar', bad: 'Menos vida, e calor e frio cansam mais',
+    rules: { hp: -3, base: { ambiente: 3 }, skies: { calor: { breath: 2 }, frio: { breath: 2 } }, meet: { likes: ['carpinteiro'], dislikes: ['escriba'] } },
     lines: [
       { text: '{cap} conserta a dobradiça da taverna enquanto espera a sopa. A sopa atrasa mais, e a taverna fica esperançosa.' },
       { text: 'Um feirante jura pela própria mãe. {cap} pede recibo, e a mãe, na barraca ao lado, acha justo.' }
@@ -559,6 +559,292 @@ const REGRAS = {
       { text: '{cap} para na porta da oficina e escuta o ar. O dono também escuta, e se lembra da panela no fogo.' },
       { text: 'Um valentão confunde a educação de {cap} com outra coisa. Dois passos curtos depois, ele pede desculpa sentado.' },
       { text: '{cap} avisa que vem gente pesada pela rua. Ninguém ouve nada. Depois passa o padeiro.' }
+    ]
+  },
+  'FER-RAC-01': {
+    name: 'Humano das Fortalezas', look: 'estatura variada, ombros curtidos de marreta e balde, mãos calejadas de cabo de ferro e agulha grossa',
+    good: 'Lê o vento e não perde o passo na rajada', bad: 'Enxerga pior no escuro, e pancada pesada quebra',
+    rules: { hp: -1, skies: { vento: { esquiva: 5 }, noite: { esquiva: -3 } }, meet: { likes: ['carpinteiro'], dislikes: ['guarda_cais'] } },
+    lines: [
+      { text: '{cap} bate a ponta da bota na soleira antes de entrar. O taberneiro olha para a soleira e depois para o resto da casa.' },
+      { text: 'O vigia pede carta de frete a {cap}. Confere o saco, confere a carta e confere o saco de novo, que a carta ele não sabe ler.' }
+    ]
+  },
+  'FER-RAC-02': {
+    name: 'Folino', look: 'tronco largo com peito em barril que sobe e desce devagar, ombros quadrados, antebraços grossos e pele entre cinza quente e cobre fosco',
+    good: 'Mais vida, e o calor não cansa', bad: 'Escorrega na chuva, o frio trava as juntas, e come mais no mar',
+    rules: { hp: 4, food: 1, base: { esquiva: -1 }, skies: { calor: { breath: -4 }, chuva: { esquiva: -5 }, frio: { breath: 2 } }, meet: { likes: ['ferreiro', 'carpinteiro'], dislikes: ['taberneiro'] } },
+    lines: [
+      { text: 'O banco range quando {cap} senta. O dono da estalagem range junto.' },
+      { text: '{cap} solta o ar devagar, e a vela da mesa ao lado se apaga. O freguês acende de novo e muda a vela de lado.' },
+      { text: 'Um armeiro mostra a {cap} uma brasa que caiu da forja. Quando ele acha a pinça, {cap} já devolveu a brasa.' }
+    ]
+  },
+  'FER-RAC-03': {
+    name: 'Alveno', look: 'silhueta alta e enxuta de ossos secos, pele pálida como cal molhada, cabelo branco-areia e pálpebras espessas sobre olhos cinza-azulados',
+    good: 'O frio não cansa, o vento não tira o passo, e enxerga na neblina', bad: 'Menos vida, e o calor cansa bem mais',
+    rules: { hp: -3, skies: { frio: { breath: -3 }, vento: { esquiva: 4 }, calor: { breath: 3 } }, clearSight: ['neblina'], meet: { likes: ['guarda_cais'], dislikes: ['taberneiro'] } },
+    lines: [
+      { text: 'Um freguês jura que gente como {cap} não sente fome. {cap} pede o segundo prato sem piscar.' },
+      { text: '{cap} aponta fumaça no horizonte. O patrulheiro limpa a luneta, olha e limpa a luneta de novo.' },
+      { text: 'Neva de lado. {cap} para no meio da rua para ajeitar a gola, e a rua inteira espera lá de dentro.', at: ['North Blue'] }
+    ]
+  },
+  'FER-RAC-04': {
+    name: 'Dunano', look: 'porte esguio e fibroso, pernas compridas e secas, pele cor de areia queimada e cílios duplos espessos sobre olhos âmbar',
+    good: 'O calor não cansa, e sol forte é onde o passo sai melhor', bad: 'O frio cansa bem mais e prende o movimento, e no norte o porto cobra a mais',
+    rules: { skies: { calor: { breath: -4, esquiva: 3 }, frio: { breath: 4, esquiva: -5 } }, prices: { 'North Blue': 1.05 }, meet: { likes: ['marinheiro_mercante'], dislikes: ['guarda_cais'] } },
+    lines: [
+      { text: 'O guarda revista a trouxa de {cap}. Revista outra vez. Acha areia nas duas.' },
+      { text: '{cap} atravessa o trapiche ao meio-dia sem sapato. Um menino tenta e volta aos pulos.' },
+      { text: '{cap} veste o casaco, depois o outro casaco. O dono da pensão oferece mais lenha e já diz o preço.', at: ['North Blue'] }
+    ]
+  },
+  'FER-RAC-05': {
+    name: 'Musguino', look: 'estatura miúda de ossos ágeis, pele em tom de oliva apagado, cabelo escuro e fino, orelhas curtas de bico discreto e pés largos',
+    good: 'Na mata, esquiva melhor e acha o que usar', bad: 'Menos vida, a rajada empurra, e ar quente cansa mais',
+    rules: { hp: -3, grounds: { mata: { esquiva: 6, ambiente: 4 } }, skies: { vento: { esquiva: -5 }, calor: { breath: 2 } }, meet: { likes: ['curandeiro', 'carpinteiro'], dislikes: ['guarda_cais'] } },
+    lines: [
+      { text: 'O soldado do portão pergunta a {cap} para quem espiona. {cap} pergunta quem está pagando.' },
+      { text: '{cap} vira uma folha do vaso da entrada e faz uma careta. A dona do vaso passa a tarde olhando para o vaso.' },
+      { text: 'Um calafate enfia a mão na fresta da barrica e não alcança. {cap} enfia o braço inteiro, e o calafate acha um banco para sentar.' }
+    ]
+  },
+  'FER-RAC-06': {
+    name: 'Cornado', look: 'corpo denso de ombros largos, pele em tom de grafite fosco e dois cornos curtos e rombudos na testa, voltados para trás',
+    good: 'Mais vida, e firme em ruína e na chuva', bad: 'Afunda na água, passo mais lento, e a pouca conversa atrapalha acordo',
+    rules: { hp: 4, swim: 'mal', base: { esquiva: -3, voz: -4 }, grounds: { ruina: { esquiva: 5 } }, skies: { chuva: { esquiva: 4 } }, meet: { likes: ['estivador'], dislikes: ['ambulante'] } },
+    lines: [
+      { text: 'Uma janela fecha antes de {cap} pedir qualquer coisa. {cap} ia pedir licença para passar.' },
+      { text: '{cap} esquece a viga baixa da taverna. A viga range, e o taberneiro vai ver se foi a viga.' },
+      { text: 'O chapeleiro mede a cabeça de {cap}, corta dois buracos na aba e cobra pelos buracos.' }
+    ]
+  },
+  'DET-RAC-01': {
+    name: 'Humano dos Portos', look: 'estatura variada, ombros marcados de remo e garoa, mãos com tinta de carimbo e giz de doca',
+    good: 'Conhece beco de porto e não perde o passo na neblina', bad: 'Um pouco menos de vida, enxerga pior no escuro, e o frio cansa mais',
+    rules: { hp: -2, grounds: { porto: { engano: 2 } }, skies: { neblina: { esquiva: 4 }, noite: { esquiva: -3 }, frio: { breath: 2 } }, meet: { likes: ['escriba'], dislikes: ['aposentado'] } },
+    lines: [
+      { text: 'Um morador antigo pergunta de que barco {cap} desceu. {cap} responde, e ele vai até a ponta do cais conferir o barco.' },
+      { text: '{cap} entra na fila da alfândega e já tira o papel certo do bolso. O funcionário procura outro papel para pedir.' }
+    ]
+  },
+  'DET-RAC-02': {
+    name: 'Noitino', look: 'corpo leve e seco, braços compridos, pés estreitos e olhos grandes e afastados em tom de âmbar sob sobrancelhas ralas',
+    good: 'Enxerga no escuro, e telhado molhado não derruba', bad: 'Menos vida, sol forte cega, e golpe de luz dói mais',
+    rules: { hp: -3, skies: { noite: { esquiva: 5 }, chuva: { esquiva: 5 }, calor: { esquiva: -5 } }, clearSight: ['noite'], elem: { luz: 1.15 }, meet: { likes: ['marinheiro_mercante'], dislikes: ['guarda_cais'] } },
+    lines: [
+      { text: 'Sumiu um colar de um sótão na semana passada. O guarda pergunta a {cap} sobre o colar, sobre a semana e sobre o sótão.' },
+      { text: 'O farol passa, e {cap} fecha os olhos um instante antes. O homem ao lado, que não fechou, tropeça no balde.' },
+      { text: '{cap} avisa que o cabo do guindaste está solto. São dez da noite, e o vigia precisa de duas lanternas para concordar.' }
+    ]
+  },
+  'DET-RAC-03': {
+    name: 'Lajino', look: 'estatura média e tronco quadrado, pele fosca cor de calcário claro ou giz cinza, dedos de nós largos e unhas grossas e retas',
+    good: 'Um pouco mais de vida, e o frio não cansa', bad: 'O passo pesado esquiva um pouco pior, e o calor cansa bem mais',
+    rules: { hp: 3, base: { esquiva: -2 }, skies: { frio: { breath: -3 }, calor: { breath: 4 } }, meet: { likes: ['escriba'], dislikes: ['ambulante'] } },
+    lines: [
+      { text: '{cap} espera a vez sem se mexer. Um entregador pendura o guarda-chuva em {cap} e só percebe na saída.' },
+      { text: 'Faz sol na praça, e ninguém vê uma gota de suor em {cap}. A vendedora de leques desiste antes de começar.' },
+      { text: 'Um banqueiro pede a {cap} para olhar o cofre um minuto. Volta duas horas depois, e {cap} ainda está olhando.' }
+    ]
+  },
+  'DET-RAC-04': {
+    name: 'Drenano', look: 'silhueta flexível, pescoço largo com três fendas de brânquia sob o maxilar, pele lisa e úmida em azul-ardósia e dedos levemente palmados',
+    good: 'Nada bem, a chuva não atrapalha, e golpe de água dói menos', bad: 'Menos vida, e calor e vento secam as fendas e cansam mais',
+    rules: { hp: -2, swim: 'bem', skies: { chuva: { esquiva: 5 }, frio: { breath: -1 }, calor: { breath: 3 }, vento: { breath: 2 } }, elem: { agua: 0.9 }, meet: { likes: ['barqueiro'], dislikes: ['taberneiro'] } },
+    lines: [
+      { text: 'O garçom diz a {cap} que a mesa está reservada. As outras seis também. A casa está vazia.' },
+      { text: 'Uma corrente prende a boia no fundo do canal. {cap} desce, a boia sobe, e o prático do cais finge que ia pular.' },
+      { text: '{cap} levanta a gola antes de entrar no armazém de grão. Sai tossindo, e o dono também, de tanto olhar.' }
+    ]
+  },
+  'DET-RAC-05': {
+    name: 'Fuligino', look: 'porte esguio e comprido, clavículas marcadas, pele acinzentada com manchas naturais cor de carvão nas têmporas e na dobra dos dedos',
+    good: 'Neblina e fumaça não atrapalham, e se mexe bem em lugar apertado', bad: 'Menos vida, e fogo aberto dói mais e irrita a garganta',
+    rules: { hp: -3, grounds: { ruina: { esquiva: 5 } }, skies: { neblina: { esquiva: 5 }, calor: { breath: 2 } }, clearSight: ['neblina'], elem: { fogo: 1.1 }, meet: { likes: ['faroleiro'], dislikes: ['escriba'] } },
+    lines: [
+      { text: 'A dona da pensão manda {cap} lavar as mãos. {cap} mostra que já lavou, e ela lava as dela, por via das dúvidas.' },
+      { text: '{cap} cheira o ar e pede que ninguém acenda o cachimbo. O caldeireiro acha o cano furado e guarda o cachimbo por uma semana.' },
+      { text: 'Uma mulher de perfume doce senta perto de {cap}. {cap} tosse, ela se ofende, e o perfume fica.' }
+    ]
+  },
+  'DET-RAC-06': {
+    name: 'Diquense', look: 'corpo largo e maciço de pescoço curto, antebraços grossos como travessa de cais e pele cinza-bronze de grão espesso',
+    good: 'Mais vida, e a chuva não tira o passo', bad: 'Lento na esquiva, e come mais no mar',
+    rules: { hp: 5, food: 1, base: { esquiva: -5 }, skies: { chuva: { esquiva: 6 } }, meet: { likes: ['estivador', 'ferreiro'], dislikes: ['guarda_cais'] } },
+    lines: [
+      { text: 'O porteiro do clube manda {cap} deixar a capa, a ferramenta e, se possível, os ombros do lado de fora.' },
+      { text: 'Dois estivadores discutem como subir a caldeira. {cap} sobe a caldeira, e eles continuam discutindo.' },
+      { text: 'O barqueiro senta {cap} no meio do bote. Pensa mais um pouco e senta na outra ponta com todas as malas.' }
+    ]
+  },
+  'GRI-RAC-01': {
+    name: 'Humano dos Grimórios', look: 'estatura variada, ombros curtidos de remo e pá de forno, mãos marcadas de cola de farinha e tinta azulada',
+    good: 'Se arranja com o que tiver no lugar', bad: 'Menos vida: golpe pesado derruba, e o calor cansa um pouco mais',
+    rules: { hp: -3, base: { ambiente: 2 }, skies: { calor: { breath: 1 } }, meet: { likes: ['lavrador'], dislikes: ['escriba'] } },
+    lines: [
+      { text: '{cap} emenda a alça da sacola com barbante e um prego torto. A feirante pergunta quanto custa uma igual.' },
+      { text: 'Num salão de brasão limpo, alguém pergunta a {cap} de que família. A resposta é curta, e o assunto passa a ser o tempo.' }
+    ]
+  },
+  'GRI-RAC-02': {
+    name: 'Folhano', look: 'silhueta alta e enxuta, pescoço comprido, dedos longos, orelhas chatas e largas como folha dobrada e cabelo fino que se mexe com qualquer brisa',
+    good: 'Ouve o golpe no escuro, e o vento é aliado na esquiva', bad: 'Menos vida, e golpe de raio dói mais: o estrondo fica no ouvido',
+    rules: { hp: -4, grounds: { conves: { esquiva: 3 } }, skies: { vento: { esquiva: 6 }, noite: { esquiva: 4 } }, clearSight: ['noite'], elem: { raio: 1.15 }, meet: { likes: ['escriba'], dislikes: ['estivador'] } },
+    lines: [
+      { text: 'Um estivador faz uma piada sobre orelha de papelão, bem baixinho, do outro lado do trapiche. {cap} responde.' },
+      { text: 'O navio apita. {cap} tapa os ouvidos um pouco antes, e o cachorro do cais também.' },
+      { text: '{cap} avisa que o cabo do mastro vai abrir. O mestre de vela não ouve nada, até ouvir.' }
+    ]
+  },
+  'GRI-RAC-03': {
+    name: 'Broquino', look: 'estatura baixa e peito muito largo, antebraços curtos e maciços, nariz chato de narinas abertas e pele avermelhada de tijolo cozido',
+    good: 'Firme no convés, e o calor não cansa', bad: 'Afunda na água, braço curto alcança menos do lugar, e o frio endurece os joelhos',
+    rules: { hp: 2, swim: 'mal', base: { ambiente: -4 }, grounds: { conves: { esquiva: 6 } }, skies: { calor: { breath: -4 }, frio: { breath: 2 } }, meet: { likes: ['ferreiro', 'carpinteiro'], dislikes: ['guarda_cais'] } },
+    lines: [
+      { text: 'O porteiro aponta a {cap} a entrada dos fundos. {cap} conserta a dobradiça da entrada dos fundos e manda a conta para a da frente.' },
+      { text: 'O barco joga, e a taverna do convés escorrega inteira para bombordo. {cap} segura o copo e mais dois fregueses.' },
+      { text: '{cap} fareja e diz que o forno do padeiro está frio demais. O padeiro discute, prova o pão e para de discutir.' }
+    ]
+  },
+  'GRI-RAC-04': {
+    name: 'Seivado', look: 'porte fino e firme, pele seca e fibrosa em tom de cortiça clara com veios discretos nos ombros e pulsos, cabelo grosso como fibra de cipó',
+    good: 'Pisa firme na chuva e na mata', bad: 'Fogo dói mais, o calor resseca e cansa, e viagem longa pede mais comida',
+    rules: { food: 1, grounds: { mata: { esquiva: 4 } }, skies: { chuva: { esquiva: 7 }, calor: { breath: 3 } }, elem: { fogo: 1.15 }, meet: { likes: ['curandeiro'], dislikes: ['marinheiro_mercante'] } },
+    lines: [
+      { text: 'O mercante tranca o porão de mantimentos quando {cap} sobe a bordo. Depois abre, porque o cheiro de mofo já estava lá.' },
+      { text: 'Chove, e a feira se cobre de lona. {cap} fica do lado de fora, de rosto para cima, atrapalhando a fila.' },
+      { text: 'Uma boticária mostra duas raízes iguais a {cap}. {cap} empurra uma para longe com um dedo só.' }
+    ]
+  },
+  'GRI-RAC-05': {
+    name: 'Gizeno', look: 'corpo miúdo de ombros estreitos, pele muito pálida e seca como papel, olhos redondos e claros como vidro embaçado e pó de giz nos dedos',
+    good: 'Enxerga na penumbra e engana melhor de noite', bad: 'Menos vida, sol forte queima a vista, golpe de luz dói mais, e o frio cansa mais',
+    rules: { hp: -5, skies: { noite: { engano: 4 }, calor: { esquiva: -4 }, frio: { breath: 2 } }, clearSight: ['noite'], elem: { luz: 1.15 }, meet: { likes: ['escriba', 'tecelao'], dislikes: ['ambulante'] } },
+    lines: [
+      { text: 'Um arquivista estende a {cap} um mapa em branco. {cap} lê o mapa em voz alta.' },
+      { text: '{cap} aperta a mão do balconista. O balconista passa o resto da tarde com cara de professor.' },
+      { text: 'A vizinha comenta que {cap} só sai depois do pôr do sol. O marido dela também, mas dele ela não comenta.' }
+    ]
+  },
+  'GRI-RAC-06': {
+    name: 'Turfense', look: 'porte médio de costelas largas, pele cor de barro escuro, pelo espesso acima dos tornozelos e dois chifres baixos e chatos virados para trás',
+    good: 'Um pouco mais de vida, chuva e lama não atrapalham, e o frio não cansa', bad: 'O calor cansa bem mais, e os chifres enroscam no convés',
+    rules: { hp: 2, grounds: { conves: { esquiva: -5 } }, skies: { chuva: { esquiva: 5 }, frio: { breath: -3 }, calor: { breath: 4 } }, meet: { likes: ['barqueiro'], dislikes: ['guarda_cais'] } },
+    lines: [
+      { text: 'Um guarda faz graça dos chifres de {cap}. Depois esbarra no ombro de {cap} e perde o fio da graça.' },
+      { text: 'A rede secando no varal agarra {cap} pela testa. O pescador vem soltar e, por costume, confere o peso.' },
+      { text: 'A carroça do correio atola. {cap} empurra, e o cavalo olha para trás para ver quem foi.' }
+    ]
+  },
+  'RUN-RAC-01': {
+    name: 'Humano de Runeterra', look: 'estatura e pele de todo tipo, mãos marcadas de remo, de forja ou de pena, e roupa que denuncia o porto de onde veio',
+    good: 'Junta gente depressa e se faz ouvir', bad: 'Frio e calor cansam mais, e a neblina tira o rumo',
+    rules: { base: { voz: 3 }, skies: { calor: { breath: 1 }, frio: { breath: 1 }, neblina: { esquiva: -4 } }, meet: { likes: ['marinheiro_mercante'], dislikes: ['guarda_cais'] } },
+    lines: [
+      { text: 'O vendedor de corda ouve o sotaque de {cap} e lembra que o preço subiu. Subiu agora.' },
+      { text: '{cap} faz uma pergunta no balcão, e em pouco tempo há seis pessoas respondendo. Duas delas sabem do que se trata.' }
+    ]
+  },
+  'RUN-RAC-02': {
+    name: 'Felpudo', look: 'gente pequena, da altura da cintura de um marujo, de pelo curto e felpudo, orelhas compridas, nariz inquieto e dedos curtos e ágeis',
+    good: 'Difícil de acertar, e some no mato', bad: 'Menos vida, água funda leva embora, e vento forte carrega',
+    rules: { hp: -5, swim: 'mal', base: { esquiva: 3 }, grounds: { mata: { esquiva: 3, engano: 4 } }, skies: { vento: { esquiva: -6 } }, meet: { likes: ['ferreiro'], dislikes: ['estivador'] } },
+    lines: [
+      { text: 'Um marujo faz voz de criança para falar com {cap}. {cap} responde com voz de credor, e o marujo se lembra de um compromisso.' },
+      { text: 'A engrenagem caiu dentro do cano. O mestre da oficina olha para o cano, olha para {cap} e oferece almoço.' },
+      { text: 'O nariz de {cap} se mexe. O cozinheiro tampa a panela, mas o nariz já sabe.' }
+    ]
+  },
+  'RUN-RAC-03': {
+    name: 'Encantado', look: 'corpo de gente com algo de bicho: orelhas pontudas, cauda fina ou penas nos ombros, e olhos que brilham no escuro',
+    good: 'Passo leve na mata e no mastro, e percebe perigo no escuro', bad: 'Porto cheio e barulhento atrapalha a esquiva, e golpe de fogo dói mais',
+    rules: { grounds: { mata: { esquiva: 6 }, conves: { esquiva: 4 }, porto: { esquiva: -4, engano: -2 } }, clearSight: ['noite'], elem: { fogo: 1.1 }, meet: { likes: ['monge'], dislikes: ['ambulante'] } },
+    lines: [
+      { text: 'Um feirante pergunta se a cauda de {cap} está à venda. {cap} pergunta se o nariz dele está.' },
+      { text: 'O gato do armazém senta na frente de {cap} e mia por um bom tempo. {cap} concorda com a maior parte.' },
+      { text: 'O martelo do estaleiro começa a bater. {cap} abaixa as orelhas e atravessa o cais com pressa.' }
+    ]
+  },
+  'RUN-RAC-04': {
+    name: 'Guelreiro', look: 'corpo esguio coberto de escamas pequenas em verde-oliva ou azul de baía, guelras finas atrás da orelha e dedos unidos por pele',
+    good: 'Nada bem e sente a tempestade antes: a chuva não derruba', bad: 'Sol forte racha as escamas e cansa bem mais, e vento seco também',
+    rules: { swim: 'bem', skies: { chuva: { esquiva: 6 }, calor: { breath: 4 }, vento: { breath: 1 } }, elem: { agua: 0.9, fogo: 1.1 }, meet: { likes: ['pescador'], dislikes: ['taberneiro'] } },
+    lines: [
+      { text: 'O taberneiro troca a cadeira antes de {cap} sentar. A nova tem três pernas, mas está seca.' },
+      { text: '{cap} prova a água do cais com a ponta do dedo e recolhe a roupa do varal. O céu está limpo. A vizinha recolhe também.' },
+      { text: 'Um caçador de casco afundado paga uma bebida a {cap} e desenha um mapa na mesa. O taberneiro apaga o mapa com o pano.' }
+    ]
+  },
+  'RUN-RAC-05': {
+    name: 'Geadino', look: 'estatura alta, pele clara ou azulada, cabelo muito claro, olhos de cor gelada e geada fina nos cílios e nas unhas',
+    good: 'O frio não cansa, a nevasca não atrapalha, e golpe de gelo dói menos', bad: 'O calor cansa bem mais, e fogo dói mais',
+    rules: { skies: { frio: { breath: -3 }, vento: { esquiva: 4 }, calor: { breath: 4 } }, elem: { gelo: 0.85, fogo: 1.15 }, prices: { 'North Blue': 0.95 }, meet: { likes: ['carpinteiro'], dislikes: ['taberneiro'] } },
+    lines: [
+      { text: 'Alguém pede a {cap} para segurar uma bebida. Volta dez minutos depois, e a bebida está no ponto.' },
+      { text: 'O ferreiro convida {cap} para entrar na forja. {cap} prefere conversar da porta. Da porta da rua.' },
+      { text: 'A neve fecha a rua, e só {cap} anda nela. Três recados e um pão vão junto, de favor.', at: ['North Blue'] }
+    ]
+  },
+  'RUN-RAC-06': {
+    name: 'Penedão', look: 'corpo enorme, muito mais alto que uma pessoa comum, pele grossa cinza-azulada, nariz largo, pelo grosso nos braços e dentes tortos',
+    good: 'Mais vida, e o frio cansa menos', bad: 'Alvo grande e lento, afunda na água, come mais no mar, e o calor cansa mais',
+    rules: { hp: 6, swim: 'mal', food: 1, base: { esquiva: -5 }, grounds: { ruina: { esquiva: -3 } }, skies: { frio: { breath: -2 }, calor: { breath: 2 } }, meet: { likes: ['carpinteiro'], dislikes: ['guarda_cais'] } },
+    lines: [
+      { text: 'A estalagem tem quarto, tem cama e tem uma porta. O dono olha para {cap} e admite que o problema é a porta.' },
+      { text: 'Os guardas fecham a rua para {cap} passar. {cap} só queria saber onde fica a rua.' },
+      { text: 'Um mestre de estaleiro pede a {cap} para segurar o mastro um instante. Depois vai almoçar.' }
+    ]
+  },
+  'RUN-RAC-07': {
+    name: 'Areano', look: 'figura alta e forte com cabeça de bicho do deserto, pele cor de areia ou bronze velho e marcas douradas que brilham no sol',
+    good: 'Um pouco mais de vida, o calor não cansa, e golpe de luz dói menos', bad: 'O convés e o frio úmido deixam o corpo lento e cansam mais',
+    rules: { hp: 2, grounds: { conves: { esquiva: -6 } }, skies: { calor: { breath: -4 }, frio: { breath: 3 }, chuva: { esquiva: -3 } }, elem: { luz: 0.9 }, meet: { likes: ['escriba'], dislikes: ['marinheiro_mercante'] } },
+    lines: [
+      { text: 'Um velho se ajoelha quando {cap} passa. Era para amarrar a bota, diz ele depois, mas a bota não tem cadarço.' },
+      { text: 'Duas crianças apostam se a cabeça de {cap} é máscara. {cap} boceja, e a aposta termina.' },
+      { text: 'Um marinheiro garante que gente como {cap} não existe. {cap} pede licença para passar, e ele dá.' }
+    ]
+  },
+  'RUN-RAC-08': {
+    name: 'Embainhado', look: 'corpo emprestado com placas de ferro gasto e veias escuras, olhos que brilham em vermelho ou azul e uma arma velha que nunca sai da mão',
+    good: 'Mais vida: aguenta ferida que derrubaria outra pessoa', bad: 'Corpo emprestado responde tarde na esquiva, ninguém quer conversa, e o porto cobra a mais',
+    rules: { hp: 5, base: { esquiva: -4, voz: -5 }, prices: { rest: 1.05 }, meet: { likes: ['contrabandista'], dislikes: ['taberneiro', 'monge'] } },
+    lines: [
+      { text: 'A placa da taverna manda deixar as armas na porta. {cap} lê a placa. O taberneiro lê {cap} e vira a placa.' },
+      { text: 'A rua fica vazia na frente de {cap}. Só um cachorro não sai, e late para a arma, não para {cap}.' },
+      { text: 'Um homem de anel oferece uma fortuna por {cap}. Fala olhando para o cabo da arma, e o cabo parece ouvir.' }
+    ]
+  },
+  'RUN-RAC-09': {
+    name: 'Fendeiro', look: 'corpo com placas de carapaça escura ou cor de pérola, quitina nos braços e olhos sem pálpebra',
+    good: 'Mais vida, e sente movimento no escuro', bad: 'Sol forte deixa lento, fogo e luz doem mais, e o porto não recebe bem',
+    rules: { hp: 4, base: { voz: -4 }, skies: { calor: { esquiva: -6 } }, clearSight: ['noite'], elem: { luz: 1.15, fogo: 1.1 }, prices: { rest: 1.05 }, meet: { likes: [], dislikes: ['guarda_cais', 'marinheiro_mercante'] } },
+    lines: [
+      { text: 'A corrente do cais sobe quando {cap} chega perto. O guarda diz que é manutenção. A corrente tem ferrugem de dez anos.' },
+      { text: '{cap} puxa a manga até o pulso. A costureira vê, não diz nada e mostra um pano mais comprido.' },
+      { text: 'Um comprador de casca olha o braço de {cap} e faz uma conta nos dedos. {cap} olha de volta sem piscar, e ele perde a conta.' }
+    ]
+  },
+  'RUN-RAC-10': {
+    name: 'Brumoso', look: 'corpo pálido e meio translúcido nas bordas, roupa de outra época e um frio que embaça o vidro por perto',
+    good: 'Enxerga na noite e na neblina, e o frio não cansa', bad: 'Menos vida, sol forte atrapalha, e golpe de luz dói mais',
+    rules: { hp: -3, skies: { neblina: { esquiva: 5 }, noite: { esquiva: 4 }, frio: { breath: -3 }, calor: { esquiva: -5 } }, clearSight: ['noite', 'neblina'], elem: { luz: 1.15 }, meet: { likes: [], dislikes: ['marinheiro_mercante', 'pescador'] } },
+    lines: [
+      { text: 'Um marujo joga sal por cima do ombro quando vê {cap}. Acerta a sopa de quem vinha atrás.' },
+      { text: '{cap} paga com uma moeda antiga. O balconista morde a moeda, olha a data e devolve o troco com muito respeito.' },
+      { text: 'O espelho da barbearia embaça quando {cap} passa. O barbeiro limpa, e o freguês pede para ele não limpar.' }
+    ]
+  },
+  'RUN-RAC-11': {
+    name: 'Calhau', look: 'corpo de rocha cinza-esverdeada coberto de musgo e samambaia, com fendas no peito que brilham como barro quente',
+    good: 'Mais vida, e sente o passo no chão mesmo no escuro', bad: 'Afunda direto na água, lento na esquiva, e frio que racha pedra cansa mais e dói mais',
+    rules: { hp: 6, swim: 'mal', base: { esquiva: -5 }, skies: { frio: { breath: 3 } }, clearSight: ['noite'], elem: { gelo: 1.1 }, meet: { likes: ['lavrador'], dislikes: ['ferreiro'] } },
+    lines: [
+      { text: 'Um passarinho pousa no ombro de {cap} e começa a carregar palha. {cap} para de andar, por educação.' },
+      { text: 'Um mineiro bate com o nó do dedo em {cap}, distraído. {cap} bate de volta, e o mineiro senta.' },
+      { text: 'O barqueiro cobra de {cap} como carga. {cap} pergunta se carga pode reclamar, e ele refaz a conta.' }
     ]
   }
 };
