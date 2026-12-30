@@ -26,6 +26,7 @@
 ## CAN-JUBILEU — Jubileu
 `obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Lutador · estágio: 1 · rank: D · região: East Blue · coleção: NPC_BANK`
 **Papel:** Garota de rua que solta faíscas coloridas.
+**Aparência:** Humana jovem e miúda de pele clara bronzeada de rua, cabelo preto curto e desarrumado atrás das orelhas, jaqueta leve de algodão azul-claro sobre camiseta cinza fechada, calção escuro de brim até o joelho, sandália de tira gasta e bolsa de pano cruzada no peito cheia de miudezas do cais.
 **Voz (lore nova):**
 Rank: D · Região: East Blue · Papel: Garota de rua que solta faíscas coloridas.
 **Jeito:** Frases rápidas, soltas e cheias de gíria de rua; ritmo agitado, puxando novidades, comida e liberdade.
@@ -38,6 +39,7 @@ Rank: D · Região: East Blue · Papel: Garota de rua que solta faíscas colorid
 
 ## CAN-KITTY-PRYDE — Catarina Prado
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
+**Aparência:** Humana esguia e leve de pele clara com sardas no nariz, cabelo castanho ondulado preso em rabo baixo apertado, camisa de algodão cru arregaçada no cotovelo sob colete fino azul-petróleo cheio de bolsos planos, calça de sarja escura presa com cinto de pano e botas macias sem cravo de metal.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Batedora ágil; atravessa tábuas, travas e cascos de navio.
 **Jeito:** Fala rápido e direto, com humor de quem já abriu porão trancado no braço; puxa rotas escondidas, alçapões e bom senso.
@@ -51,6 +53,7 @@ Rank: B · Região: Grand Line · Papel: Batedora ágil; atravessa tábuas, trav
 ## CAN-HOMEM-DE-GELO-BOBBY-DRAKE — Homem de Gelo (Bobby Drake)
 `obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Duelista · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Brincalhão que congela pontes sobre o mar.
+**Aparência:** Nacarado de estatura média e sorriso largo, pele clara azulada com escamas finas de nácar brilhando nos antebraços e nas têmporas, cabelo castanho-claro bagunçado de vento, camisa de linho branco aberta no colarinho sob jaqueta cinza sem forro, calça de lona dobrada na canela e sapatos de sola de corda gastos.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Brincalhão que congela pontes sobre o mar.
 **Jeito:** Frases soltas, bem-humoradas e provocadoras; ritmo leve, puxando piadas de frio e alívio de tensão.
@@ -63,6 +66,7 @@ Rank: B · Região: Grand Line · Papel: Brincalhão que congela pontes sobre o 
 
 ## CAN-CICLOPE-SCOTT-SUMMERS — Arnaldo Bastos
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+**Aparência:** Humano alto e reto de pele parda curtida de sol aberto, cabelo castanho bem aparado nas laterais e maxilar firme sem barba, olhos atentos e sobrancelha marcada, casaco naval azul-escuro abotoado até o peito, luvas grossas de couro preto com fivelas pesadas de latão nos punhos e botas altas engraxadas.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Comandante de campo; dispara pulsos claros pelas luvas travadas.
 **Jeito:** Frases curtas, secas e de mando; ritmo de oficial de quarto, puxando cobertura, linha de tiro e conta do estrago.
@@ -76,6 +80,7 @@ Rank: A · Região: Grand Line · Papel: Comandante de campo; dispara pulsos cla
 ## CAN-VAMPIRA-ROGUE — Vampira (Rogue)
 `obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Absorve poder e memória pelo toque; vive de luvas.
+**Aparência:** Humana alta de ombros fortes e pele morena clara, cabelo castanho crespo amarrado com lenço de algodão mostarda para não cair no rosto, camisa de manga comprida cinza-escura de punho fechado, luvas grossas de couro marrom que sobem até o antebraço, jaqueta curta de lona crua e botas gastas de couro oleado.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Absorve poder e memória pelo toque; vive de luvas.
 **Jeito:** Frases francas, calorosas e um pouco ásperas; ritmo arrastado de porto, puxando espaço pessoal e coragem.
@@ -89,6 +94,7 @@ Rank: A · Região: Grand Line · Papel: Absorve poder e memória pelo toque; vi
 ## CAN-NOTURNO-KURT-WAGNER — Benito Salgado
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Saltador de convés de pele oliva manchada; some num estouro de sal.
+**Aparência:** Mudante enxuto e ágil de pele oliva salpicada por manchas claras irregulares nos braços e no rosto, cabelo preto cacheado escapando sob chapéu de palha queimada amarrado por cordão fino, camisa branca folgada de gola aberta, faixa vermelha gasta na cintura, calça larga de algodão escuro e botinas de sola fina.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Saltador de convés de pele oliva manchada; some num estouro de sal.
 **Jeito:** Fala mansa, viva e meio brincalhona; solta ditado de igreja velha e piada seca até no meio da emboscada.
@@ -101,6 +107,7 @@ Rank: A · Região: Grand Line · Papel: Saltador de convés de pele oliva manch
 
 ## CAN-COLOSSUS — Olegário Bicalho
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+**Aparência:** Ferrino muito alto e largo de costas, pele morena escura riscada por veios metálicos cinzentos nos antebraços e nas mãos manchadas de limalha e carvão de desenho, cabelo preto curto e barba rala bem limpa, avental grosso de carpinteiro sobre camisa xadrez desbotada e calça resistente cheia de bolsos com lápis gastos.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Gigante paciente que endurece o corpo como ferro forjado.
 **Jeito:** Voz grave, calma e educada de marceneiro de cais; fala sem pressa sobre desenho a carvão, família e o peso da própria mão.
@@ -113,6 +120,7 @@ Rank: A · Região: Grand Line · Papel: Gigante paciente que endurece o corpo c
 
 ## CAN-GAMBIT — Caetano Duarte
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Atirador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+**Aparência:** Humano magro e descontraído de pele bronzeada de mesa de varanda, cabelo castanho-escuro despenteado caindo sobre a testa e barba curta por fazer, sorriso enviesado no canto da boca, camisa de algodão escuro de manga dobrada sob casaco comprido cor de areia gasto nos bolsos e botas curtas de salto baixo.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Apostador malandro; carrega moedas e fichas de latão até estourar.
 **Jeito:** Lábia solta de apostador de mesa de porto; ritmo preguiçoso, cheio de aposta, blefe e riso curto no canto da boca.
@@ -126,6 +134,7 @@ Rank: A · Região: Grand Line · Papel: Apostador malandro; carrega moedas e fi
 ## CAN-MISTICA — Celeste Queiroz
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Espiã de vários rostos; trabalha só pra causa que escolhe.
+**Aparência:** Mudante de porte médio e postura ereta, pele lisa cor de marfim acinzentado sem uma única cicatriz fixa, que muda suavemente de matiz junto à sombra da parede, cabelo escuro curto repartido com rigor, casaco de linho cinza-chumbo de colarinho alto, camisa preta simples e luvas de pano fino dobradas no cinto.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Espiã de vários rostos; trabalha só pra causa que escolhe.
 **Jeito:** Voz fria, lisa e sem pressa; fala como quem lê contrato ruim, puxando disfarce, interesse e preço de silêncio.
@@ -138,6 +147,7 @@ Rank: A · Região: Grand Line · Papel: Espiã de vários rostos; trabalha só 
 
 ## CAN-DENTES-DE-SABRE — Gerson Valadares
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+**Aparência:** Courino corpulento de ombros curvos e peito largo, pele grossa curtida de salitre com pelo áspero ralo nos antebraços e placas opacas nos nós dos dedos, unhas escuras e curvadas, cabelo castanho-sujo comprido e barba emaranhada, casaco velho de lona encerada aberta no pescoço e botas pesadas manchadas de piche.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Caçador bruto de docas, velha pedra no sapato de Bento Arruda.
 **Jeito:** Rosnado áspero e deboche curto; fala em pedaços de frase, farejando briga, dívida e medo fresco.
@@ -151,6 +161,7 @@ Rank: A · Região: Grand Line · Papel: Caçador bruto de docas, velha pedra no
 ## CAN-TEMPESTADE-ORORO — Iara Fontes
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Navegador/Meteorologista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Dona de ventos e trovões; respeitada até por capitão velho.
+**Aparência:** Nacarada alta de porte sereno e ombros erguidos, pele morena clara com placas miúdas de nácar prateado ao longo das têmporas e dos pulsos que cintilam no ar úmido, cabelo grisalho luminoso preso em trança grossa sobre as costas, blusa de tecido leve azul-ardósia sob capa curta de vela branca, lenço cinza amarrado firme no pulso e botas de convés secas.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Dona de ventos e trovões; respeitada até por capitão velho.
 **Jeito:** Voz calma, firme e larga como horizonte sem neblina; puxa barômetro, corrente, equilíbrio e respeito de convés.
@@ -164,6 +175,7 @@ Rank: S · Região: Grand Line · Papel: Dona de ventos e trovões; respeitada a
 ## CAN-LOGAN-WOLVERINE — Bento Arruda
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Caçador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Veterano calejado que fecha ferida depressa e briga curto.
+**Aparência:** Courino baixo e muito atarracado de pescoço grosso, pele curtida cheia de marcas rasas que fecham depressa, pelo escuro ralo cobrindo as costas das mãos calejadas de unhas grossas, cabelo preto espetado com fios brancos nas têmporas e costeletas ásperas, jaqueta surrada de couro marrom sobre camisa de flanela xadrez e calça grossa de brim.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Veterano calejado que fecha ferida depressa e briga curto.
 **Jeito:** Fala grossa, curta e cansada; corta conversa mole e puxa bebida forte, silêncio e conta de quem deve.
@@ -177,6 +189,7 @@ Rank: S · Região: Grand Line · Papel: Veterano calejado que fecha ferida depr
 ## CAN-JEAN-GREY — Verônica Paes
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Médico/Curandeiro Arcano · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Curandeira de mente firme que segura uma brasa perigosa no peito.
+**Aparência:** Humana de estatura média e olhar calmo que não desvia, pele clara marcada por leves linhas de cansaço em volta dos olhos, cabelo ruivo-castanho comprido preso num nó firme atrás da nuca com grampo de madeira, túnica comprida de algodão azul-sereno sobre calça escura de viagem e bolsa de curativos de lona pendurada no ombro.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Curandeira de mente firme que segura uma brasa perigosa no peito.
 **Jeito:** Voz macia, atenta e pausada; percebe mentira antes da frase acabar, falando de dor guardada, freio e fôlego.
@@ -190,6 +203,7 @@ Rank: SS · Região: Novo Mundo · Papel: Curandeira de mente firme que segura u
 ## CAN-CHARLES-XAVIER — Afonso Medeiros
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Diplomata · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Fundou um abrigo costeiro para jovens despertos aprenderem a viver.
+**Aparência:** Humano idoso e magro de rosto sereno, cabeça quase toda calva com fios brancos ralos acima das orelhas e rugas fundas de riso paciente, casaco longo de lã cinza-claro sobre colete abotoado e camisa branca de colarinho macio, mãos finas apoiadas em bengala de freixo polido com ponteira gasta de bronze.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Fundou um abrigo costeiro para jovens despertos aprenderem a viver.
 **Jeito:** Tom polido, calmo e persuasivo de professor velho; puxa acordo, futuro dos jovens e convivência de cais.
@@ -203,6 +217,7 @@ Rank: SS · Região: Novo Mundo · Papel: Fundou um abrigo costeiro para jovens 
 ## CAN-MAGNETO — Salomão Peixoto
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Estrategista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Mestre do ferro; exige lugar acima da água para os despertos.
+**Aparência:** Ferrino maduro e alto de costas firmes, pele morena acinzentada com veios escuros de metal sob o pescoço e o maxilar, cabelo branco longo e liso jogado para trás da testa larga, casaco pesado de marinharia cinza-chumbo sem insígnia, luvas escuras de couro grosso ajustadas até o meio do antebraço e botas de sola sem prego visível.
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Mestre do ferro; exige lugar acima da água para os despertos.
 **Jeito:** Fala pausada, grave e cortante; ritmo de quem já viu muito trapiche queimar, puxando ferro, memória e preço da paz.
@@ -216,6 +231,7 @@ Rank: SSS · Região: Novo Mundo · Papel: Mestre do ferro; exige lugar acima da
 ## NPC-013 — Davi Cardoso
 `cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 3 · rank: B · região: Grand Line · local: LOC-008 · coleção: NPC_BANK`
 **Papel:** Coordenador do Refúgio de Raiz-Dura; protege despertos de caçadores.
+**Aparência:** Courino largo e firme de rosto franco, pele escura e espessa com marcas discretas de calo nos cotovelos e sobrancelhas grossas, cabelo preto bem curto e barba aparada rente ao queixo, camisa simples de algodão cáqui com mangas dobradas sob colete acolchoado verde-escuro, molho de chaves de latão preso no cinto e botinas de couro grosso.
 <!-- dados: {"_col":"NPC_BANK","_ord":174,"id":"NPC-013","name":"Davi Cardoso","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":"LOC-008","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## pessoa-clovis-chaves — Clóvis Chaves
@@ -230,6 +246,7 @@ ID: a definir; 71 anos; Carpinteiro de barcos sem ferro; Atol do Ferro Vivo (Nov
 - "Prego de ferro neste atol vira projétil quando o tempo fecha. Só uso pino de madeira."
 - "Barco bem encaixado não precisa de metal para aguentar o Novo Mundo."
 **Papel:** Carpinteiro de barcos sem ferro; quer ensinar o ofício antes de parar.
+**Aparência:** Humano idoso e ossudo de mãos grandes nodosas, pele parda seca cheia de sulcos de sol e serragem presa nos punhos, cabelo branco ralo e bigode grisalho aparado com tesoura cega, camisa de algodão cru sem botão no pescoço sob avental de couro gasto com bolsos de pinos de madeira e chapéu de palha fina na cabeça.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":80,"id":"PESSOA-CLOVIS-CHAVES","name":"Clóvis Chaves","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"carpinteiro de barcos sem ferro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Atol do Ferro Vivo","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":71,"ageGroup":"idoso","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## pessoa-eliane-lacerda — Eliane Lacerda
@@ -244,6 +261,7 @@ ID: a definir; 39 anos; Bibliotecária e professora de abrigo; Refúgio de Raiz-
 - "Aqui ninguém precisa esconder as mãos debaixo da mesa. Senta e abre o caderno."
 - "Medo passa quando a gente entende o que tem no corpo, capitão."
 **Papel:** Bibliotecária e professora de abrigo; quer conseguir livros novos para as turmas.
+**Aparência:** Grotense de estatura baixa e ombros pacientes, olhos fundos atentos e pele áspera cor de ocre claro, orelhas longas semiescondidas por mecha lisa de cabelo preto preso em coque simples, óculos redondos de aro de cobre, blusa fechada cor de aveia sob avental de tecido azul cheio de giz e saia longa de linho prático.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":81,"id":"PESSOA-ELIANE-LACERDA","name":"Eliane Lacerda","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"bibliotecária e professora de abrigo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-008","place":"Refúgio de Raiz-Dura","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":39,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-kauan-duarte — Kauan Duarte
@@ -258,6 +276,7 @@ ID: a definir; 11 anos; Ajudante de rede; Atol da Maré Rasa (East Blue); Sem po
 - "Se o peixe é pequeno demais, a gente devolve! Meu avô disse que o mar lembra."
 - "Quer uma pulseira de concha? Dá sorte contra chuva forte!"
 **Papel:** Ajudante de rede; quer ver o mar aberto além do recife.
+**Aparência:** Humano miúdo e alegre de pele bronzeada de praia, joelhos sujos de areia fina e cabelo castanho crespo cortado curto, camiseta larga de algodão claro coberta até a manga, bermuda simples de tecido grosso amarrada com barbante, chinelo gasto na areia e um punhado de pulseirinhas de concha presas ao pulso esquerdo.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":82,"id":"PESSOA-KAUAN-DUARTE","name":"Kauan Duarte","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de rede","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Atol da Maré Rasa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":11,"ageGroup":"crianca","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-miriam-porto — Miriam Porto
@@ -272,6 +291,7 @@ ID: a definir; 34 anos; Barqueira de abrigo civil; Refúgio de Raiz-Dura (Grand 
 - "Sobe sem falar alto e deixa a bagagem perto do mastro. A gente sai na virada da maré."
 - "Não pergunto de onde você veio, só se consegue ficar quieto quando passar patrulha."
 **Papel:** Barqueira de abrigo civil; quer comprar vela cinza que suma na neblina.
+**Aparência:** Nacarada enxuta de braços fortes de remo, pele clara de reflexo pérola marcado por finas escamas nas têmporas e no dorso dos punhos, cabelo castanho preso sob lenço cinza desbotado, camisa de manga comprida azul-acinzentada, calça de lona grossa presa por cinto de corda e bolsa de luneta pendurada no quadril.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":83,"id":"PESSOA-MIRIAM-PORTO","name":"Miriam Porto","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de abrigo civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-008","place":"Refúgio de Raiz-Dura","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":34,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-renan-coelho — Renan Coelho
@@ -286,6 +306,7 @@ ID: a definir; 27 anos; Pescador de mergulho; Atol Abissal da Fenda Azul (Ilha d
 - "A água funda assusta quem olha de cima, mas lá embaixo é mais calmo que o cais."
 - "Se a corda puxar duas vezes, sobe devagar. Nada de pressa na pressão."
 **Papel:** Pescador de mergulho; quer comprar barco próprio.
+**Aparência:** Grotense compacto e largo de peito, pele fosca cor de barro escuro com marca salgada nos ombros, olhos fundos límpidos acostumados ao fundo escuro e orelhas compridas dobradas junto à cabeça, cabelo preto curto molhado, jaqueta justa de pano grosso verde-escuro sobre camisa seca, máscara de vidro presa ao pescoço e rolo de corda no ombro.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":84,"id":"PESSOA-RENAN-COELHO","name":"Renan Coelho","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"pescador de mergulho","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":1,"rank":"B","gift":"enxerga no breu, até no fundo do mar","regionBase":"Ilha dos Homens-Peixe","locId":null,"place":"Atol Abissal da Fenda Azul","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":27,"ageGroup":"adulto","common":true,"tags":["civil","Ilha dos Homens-Peixe"]} -->
 
 ## pessoa-terezinha-cruz — Terezinha Cruz
@@ -300,6 +321,7 @@ ID: a definir; 68 anos; Remendadeira de redes; Atol da Maré Rasa (East Blue); S
 - "Rede rasgada deixa escapar o peixe bom e prende só o lixo. Igual lei malfeita."
 - "Senta na sombra, capitão. Aqui no atol a gente olha o coração, não o sangue."
 **Papel:** Remendadeira de redes; quer ver o atol livre de caçadores.
+**Aparência:** Humana idosa e miúda de costas levemente curvadas, pele morena marcada de rugas finas ao redor da boca firme e olhos claros espertos, cabelo branco preso em trança única sob lenço vermelho desbotado, vestido estampado de algodão fresco com bolso fundo para agulha de osso, xale leve nos ombros e sandália baixa de couro.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":85,"id":"PESSOA-TEREZINHA-CRUZ","name":"Terezinha Cruz","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"remendadeira de redes","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Atol da Maré Rasa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":68,"ageGroup":"idoso","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-iago-viana — Iago Viana
@@ -314,6 +336,7 @@ ID: a definir; 15 anos; Ajudante de convés civil; Atol da Maré Rasa (East Blue
 - "Deixa que eu esquento esse bule de café rápido, só não conta para o dono do barco."
 - "O mar é grande demais para ficar com medo do próprio corpo a vida toda."
 **Papel:** Ajudante de convés civil; quer trabalhar num cargueiro da Grand Line.
+**Aparência:** Nacarado magro e espigado de sorriso tímido, pele clara salpicada por placas pequenas de nácar opaco nos pulsos e perto das orelhas, cabelo castanho liso caído sobre a testa, camisa de algodão cru bem coberta com mangas até o punho, luvas grossas de lona marrom mesmo no calor, calça de sarja escura dobrada e sandália resistente de corda.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":86,"id":"PESSOA-IAGO-VIANA","name":"Iago Viana","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de convés civil","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":1,"rank":"D","gift":"esquenta as mãos o bastante para ferver uma caneca","regionBase":"East Blue","locId":null,"place":"Atol da Maré Rasa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-dalia-soares — Dália Soares
@@ -328,6 +351,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 - "Roupa suja de graxa sai fácil; difícil é tirar teimosia da cabeça de marinheiro."
 - "Confere os bolsos antes de largar o casaco no cesto, porque eu não devolvo segredo."
 **Papel:** Lavadeira de uniformes; quer manter a lavanderia neutra.
+**Aparência:** Ferrina firme de braços fortes e mãos calejadas de tanque, pele morena escura com veios finos cinza-chumbo subindo do pulso ao cotovelo e rosto redondo de olhar prático, cabelo preto crespo amarrado alto com pano xadrez, blusa cinza de manga dobrada sob avental pesado de algodão impermeável com pregadores de madeira presos na barra e saia grossa escura.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":87,"id":"PESSOA-DALIA-SOARES","name":"Dália Soares","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"lavadeira de uniformes","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Atol do Ferro Vivo","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":46,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## ATO-CAN-moira-mactaggert — Mônica Couto
