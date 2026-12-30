@@ -26,6 +26,7 @@
 ## CAN-ALFRED-PENNYWORTH — Eustáquio Rangel
 `original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · estágio: 0 · região: West Blue · coleção: NPC_BANK`
 **Papel:** Encarregado da casa que costura ferida ruim e enterra segredo debaixo de carpete seco.
+**Aparência:** Humano magro e idoso de pele clara marcada pelo tempo, postura ereta, cabelo ralo branco penteado para trás, avental escuro sobre colete de lã chumbo com botões de osso e óculos redondos de leitura presos por cordão.
 **Voz (lore nova):**
 Rank: — · Região: West Blue · Papel: Encarregado da casa que costura ferida ruim e enterra segredo debaixo de carpete seco.
 **Jeito:** Polidez afiada de mordomo velho; puxa água fervida, ponto cirúrgico e juízo que ninguém escuta.
@@ -39,6 +40,7 @@ Rank: — · Região: West Blue · Papel: Encarregado da casa que costura ferida
 ## CAN-OSWALD-COBBLEPOT-PINGUIM — Gastão Borba
 `original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · estágio: 0 · região: West Blue · coleção: NPC_BANK`
 **Papel:** Dono de clube noturno e de metade dos caixotes sem carimbo que encostam no porto.
+**Aparência:** Humano baixo e barrigudo de pele rosada, entradas fundas no cabelo oleoso castanho-escuro, casaca curta azul-marinho sobre colete vinho com corrente dourada no bolso e anel de sinete no dedo mínimo, apoiado em bengala de marfim.
 **Voz (lore nova):**
 Rank: — · Região: West Blue · Papel: Dono de clube noturno e de metade dos caixotes sem carimbo que encostam no porto.
 **Jeito:** Conversa açucarada com veneno no fundo; puxa juro diário, etiqueta de mesa e favor cobrado dobrado.
@@ -51,6 +53,7 @@ Rank: — · Região: West Blue · Papel: Dono de clube noturno e de metade dos 
 
 ## CAN-JIM-GORDON — Jim Gordon
 `obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Duelista · estágio: 0 · rank: C · região: West Blue · coleção: NPC_BANK`
+**Aparência:** Humano de meia-idade e ombros cansados, pele clara avermelhada de garoa, barba curta grisalha, óculos de aro fino de ferro, chapéu de feltro escuro encharcado e capa impermeável cinza sobre farda simples sem medalhas.
 **Voz (lore nova):**
 Rank: C · Região: West Blue · Papel: O único guarda honesto do porto.
 **Jeito:** Frases cansadas e firmes; puxa provas, lei e falta de apoio.
@@ -63,6 +66,7 @@ Rank: C · Região: West Blue · Papel: O único guarda honesto do porto.
 
 ## CAN-HARLEY-QUINN — Gina Varga
 `original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
+**Aparência:** Humana ágil e compacta de pele clara com sardas nos ombros, cabelo castanho-ruivo cortado curto e desalinhado, jaqueta remendada de brim mostarda sobre camisa rasgada de enfermaria, calça larga amarrada com barbante e apito de lata no pescoço.
 **Voz (lore nova):**
 Rank: C · Região: West Blue · Papel: Ex-enfermeira de cais que perdeu o prumo e virou bagunça de clava em punho.
 **Jeito:** Fala acelerada, saltitante e sem freio; pula de conselho de enfermaria torta pra ameaça de riso aberto.
@@ -76,6 +80,7 @@ Rank: C · Região: West Blue · Papel: Ex-enfermeira de cais que perdeu o prumo
 ## CAN-CORINGA — Osório Barroso
 `original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Artilheiro/Sabotador · estágio: 3 · rank: B · região: West Blue · coleção: NPC_BANK`
 **Papel:** Sem dom nenhum de luta; só veneno barato, armadilha torta e plano que não faz conta de lucro.
+**Aparência:** Humano ossudo e curvado de pele amarelada seca, cicatriz lisa de queimadura na ponta do queixo, cabelo preto oleoso repartido de lado, casaco longo xadrez gasto de botões desparelhados e luvas finas de couro furado nos dedos.
 **Voz (lore nova):**
 Rank: B · Região: West Blue · Papel: Sem dom nenhum de luta; só veneno barato, armadilha torta e plano que não faz conta de lucro.
 **Jeito:** Fala teatral que troca risada solta por frio na espinha; puxa aposta absurda e briga onde ninguém ganha.
@@ -88,6 +93,7 @@ Rank: B · Região: West Blue · Papel: Sem dom nenhum de luta; só veneno barat
 
 ## CAN-SELINA-KYLE-MULHER-GATO — Noemi Veloso
 `original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 3 · rank: B · região: West Blue · coleção: NPC_BANK`
+**Aparência:** Humana esguia de pele oliva clara e olhos atentos, trança escura curta enrolada na nuca, casaco ajustado de brim cor de ferrugem sem enfeites, sapatilhas macias de sola de borracha e fio de cobre com gancho de pesca preso ao pulso.
 **Voz (lore nova):**
 Rank: B · Região: West Blue · Papel: Ladra de sótão e telhado molhado que só carrega o que cabe na regra dela.
 **Jeito:** Voz macia e ágil de quem testa a fechadura só conversando; puxa telhado liso, peça fina e regra própria.
@@ -101,6 +107,7 @@ Rank: B · Região: West Blue · Papel: Ladra de sótão e telhado molhado que s
 ## CAN-DICK-GRAYSON — Felipe Torres
 `original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Ex-trapezista de porto que largou a lona pra correr beiral atrás de ladrão.
+**Aparência:** Humano atlético de pele morena clara e maxilar largo, cabelo preto bagunçado pelo vento, blusão curto de lona azul-ferro sobre camisa cinza leve, calça reforçada nos joelhos e bolsa chata de couro com esferas de ferro na cintura.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Ex-trapezista de porto que largou a lona pra correr beiral atrás de ladrão.
 **Jeito:** Conversa leve e ligeira mesmo no meio do apuro; puxa salto alto, confiança de equipe e piada seca.
@@ -114,6 +121,7 @@ Rank: A · Região: Grand Line · Papel: Ex-trapezista de porto que largou a lon
 ## CAN-ARQUEIRO-VERDE-OLIVER-QUEEN — Sandro Vianna
 `original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Arqueiro · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Herdeiro falido que voltou de naufrágio caçando gente suja com arco de madeira.
+**Aparência:** Humano alto de pele queimada de sal, barba rala castanho-clara, cicatriz fina no antebraço esquerdo, colete sem mangas de couro gasto sobre camisa de linho verde-escuro e arco de madeira clara com aljava simples atravessada nas costas.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Herdeiro falido que voltou de naufrágio caçando gente suja com arco de madeira.
 **Jeito:** Língua afiada e zero paciência pra gravata cara; puxa conta roubada, ilha seca e comida na mesa.
@@ -127,6 +135,7 @@ Rank: A · Região: Grand Line · Papel: Herdeiro falido que voltou de naufrági
 ## CAN-JOHN-CONSTANTINE — Mílton Saraiva
 `original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Especialista/Exorcista · estágio: 4 · rank: A · região: West Blue · coleção: NPC_BANK`
 **Papel:** Vigarista de feitiço cansado que sempre dá um jeito de outra pessoa quitar o recibo.
+**Aparência:** Humano magro e desleixado de pele pálida cansada, olheiras fundas, cabelo castanho-escuro despenteado, barba por fazer, sobretudo encardido de sarja areia com bolsos estufados de velas e gravata de lã frouxa no colarinho aberto.
 **Voz (lore nova):**
 Rank: A · Região: West Blue · Papel: Vigarista de feitiço cansado que sempre dá um jeito de outra pessoa quitar o recibo.
 **Jeito:** Voz rouca e apressada de quem dorme de olho aberto; puxa pacto sujo, moeda curta e sorte furada.
@@ -140,6 +149,7 @@ Rank: A · Região: West Blue · Papel: Vigarista de feitiço cansado que sempre
 ## CAN-EXTERMINADOR-SLADE-WILSON — Evandro Macedo
 `original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Duelista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Mercenário de corpo reforçado por soro velho de guerra, caro e pontual.
+**Aparência:** Humano alto e musculoso de pele curtida de sol, cabelo grisalho raspado nas laterais, cicatriz funda cruzando a sobrancelha direita, peitoral de couro fosco azul-ardósia com correias simples e bainha curta presa firme na coxa.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Mercenário de corpo reforçado por soro velho de guerra, caro e pontual.
 **Jeito:** Poucas palavras, secas e retas; puxa prazo de contrato, erro de postura e preço combinado.
@@ -153,6 +163,7 @@ Rank: S · Região: Grand Line · Papel: Mercenário de corpo reforçado por sor
 ## CAN-BRUCE-WAYNE-BATMAN — Ricardo Montenegro
 `original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Especialista/Detetive · estágio: 5 · rank: SS · região: West Blue · coleção: NPC_BANK`
 **Papel:** Herdeiro quieto que limpa o crime na calada da noite com plano pronto pra qualquer beco.
+**Aparência:** Humano largo de ombros firmes, pele clara marcada de frio noturno, cabelo preto curto bem aparado, maxilar cerrado, capa impermeável cinza-escura de gola alta sobre jaqueta pesada de couro e luvas grossas fechadas no punho.
 **Voz (lore nova):**
 Rank: SS · Região: West Blue · Papel: Herdeiro quieto que limpa o crime na calada da noite com plano pronto pra qualquer beco.
 **Jeito:** Frases secas que mal passam de cinco palavras; puxa fato, rastro de carga e saída de emergência.
@@ -165,10 +176,12 @@ Rank: SS · Região: West Blue · Papel: Herdeiro quieto que limpa o crime na ca
 
 ## NPC-002 — Verena Lacerda
 `cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · estágio: 0 · região: West Blue · local: LOC-002 · coleção: NPC_BANK`
+**Aparência:** Humana alta de pele morena clara, olhar atento, cabelos castanhos presos com dois grampos de cobre, terno longo azul-petróleo com botões de cobre oxidado e luvas finas de seda cinza.
 <!-- dados: {"_col":"NPC_BANK","_ord":163,"id":"NPC-002","name":"Verena Lacerda","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"tesoureira","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":"LOC-002","place":"","role":"Alta tesoureira do Porto de Cobre.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","West Blue"]} -->
 
 ## ANT-06 — Sombra do Cais
 `cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 3 · rank: B · região: West Blue · coleção: NPC_BANK`
+**Aparência:** Noitino de porte leve e passos mudos, olhos grandes cor de âmbar sob gorro fundo de lã cinza, cachecol escuro cobrindo o queixo, casaco curto de lona preta sem emblemas e botas macias de bico dobrado com ganchos no cinto.
 <!-- dados: {"_col":"NPC_BANK","_ord":183,"id":"ANT-06","name":"Sombra do Cais","aliases":[],"gender":"x","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":3,"rank":"B","regionBase":"West Blue","locId":null,"place":"","role":"Vigilante ambíguo de beco.","bandException":null,"sealed":false,"antagonist":true,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","vigia"]} -->
 
 ## pessoa-edson-barcellos — Edson Barcellos
@@ -183,6 +196,7 @@ ID: a definir; 68 anos; Acendedor de lampiões; Ilha do Gasômetro (West Blue); 
 - "Rua escura no West Blue tem dono rápido, capitão. Deixa eu acender esse poste primeiro."
 - "Se sentir cheiro doce perto do cano de gás, corre sem acender cigarro."
 **Papel:** Acendedor de lampiões; quer manter a avenida clara até aposentar.
+**Aparência:** Fuligino idoso e esguio de pele morena acinzentada com manchas naturais de carvão nas têmporas e nas mãos, sobrancelhas grisalhas grossas, colete de brim escuro com apito de latão no bolso, camisa de algodão cru e vara comprida de acender postes apoiada no ombro.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":88,"id":"PESSOA-EDSON-BARCELLOS","name":"Edson Barcellos","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"acendedor de lampiões","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha do Gasômetro","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":68,"ageGroup":"idoso","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-neusa-pecanha — Neusa Peçanha
@@ -197,6 +211,7 @@ ID: a definir; 43 anos; Barqueira de travessia na neblina; Porto de Cobre (West 
 - "Sobe rápido e segura o chapéu. A neblina aqui molha até segredo guardado no bolso."
 - "Não pergunto quem está correndo atrás de você, só se trouxe a moeda certa."
 **Papel:** Barqueira de travessia na neblina; quer pagar a reforma do motor leve.
+**Aparência:** Drenana de ombros firmes e pele lisa azul-ardósia com três fendas estreitas na base do pescoço cobertas por lenço úmido, cabelo escuro curto molhado de névoa, jaqueta amarela gasta de lona encerada e buzina de latão presa ao pulso.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":89,"id":"PESSOA-NEUSA-PECANHA","name":"Neusa Peçanha","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de travessia na neblina","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":"LOC-002","place":"Porto de Cobre","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":43,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-mario-reis — Mário Reis
@@ -211,6 +226,7 @@ ID: a definir; 10 anos; Engraxate de praça; Ilha do Gasômetro (West Blue); Sem
 - "Bota limpa abre porta até em clube caro, capitão! Deixa eu tirar esse sal aí!"
 - "Vi um sujeito de sapato branco correndo para o beco três; a notícia sai de brinde!"
 **Papel:** Engraxate de praça; quer comprar uma bicicleta de entrega.
+**Aparência:** Fuligino franzino e sorridente de pele cinza-morena com pontas dos dedos escuras de nascença e mancha leve de graxa na bochecha, camisa de flanela fechada sob macacão cinza remendado, gorro de lã marrom e caixa de madeira com duas escovas pendurada no ombro.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":90,"id":"PESSOA-MARIO-REIS","name":"Mário Reis","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"engraxate de praça","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha do Gasômetro","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-norma-seixas — Norma Seixas
@@ -225,6 +241,7 @@ ID: a definir; 74 anos; Costureira de capas de chuva; Baía da Gárgula (West Bl
 - "Capa fina na Baía da Gárgula vira pano de chão em dez minutos."
 - "Não olho quem deixou o rasgo na minha porta: costuro bem feito e devolvo limpo."
 **Papel:** Costureira de capas de chuva; quer manter a loja aberta sem dever a cartel.
+**Aparência:** Lajina idosa e firme de pele fosca cor de calcário claro, cabelos brancos presos num coque baixo com alfinete de osso, óculos grossos na ponta do nariz, avental cinza de bolsos fundos sobre blusa de lã azul e tesoura de ferro presa por cordão na cintura.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":91,"id":"PESSOA-NORMA-SEIXAS","name":"Norma Seixas","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"costureira de capas de chuva","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Baía da Gárgula","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":74,"ageGroup":"idoso","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-agenor-novaes — Agenor Novaes
@@ -239,6 +256,7 @@ ID: a definir; 37 anos; Garçom de clube noturno; Porto de Cobre (West Blue); Se
 - "Um conselho de graça, capitão: bebe o que pediu, paga em moeda e não assina nada aqui."
 - "Ouvido aberto demais dura pouco nesse salão. Só sirvo o copo e sigo andando."
 **Papel:** Garçom de clube noturno; quer abrir um café honesto de manhã.
+**Aparência:** Diquense largo de antebraços grossos e pele escura acobreada, cabeça raspada e rosto sereno, camisa branca de punhos dobrados sob colete preto justo de garçom, calça grossa cinza-chumbo e pano limpo dobrado sobre o antebraço esquerdo.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":92,"id":"PESSOA-AGENOR-NOVAES","name":"Agenor Novaes","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"garçom de clube noturno","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":"LOC-002","place":"Porto de Cobre","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":37,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-carmen-lobato — Cármen Lobato
@@ -253,6 +271,7 @@ ID: a definir; 16 anos; Aprendiz de chaveira; Baía da Gárgula (West Blue); Ars
 - "Fechadura barata segura só gente honesta. Se quer dormir em paz, troca esse miolo."
 - "Não abro cofre de ninguém sem prova de dono, capitão. Procura outro beco."
 **Papel:** Aprendiz de chaveira; quer abrir oficina própria limpa.
+**Aparência:** Lajina jovem e magra de pele clara em tom de giz frio, mãos de dedos largos e firmes, cabelo castanho preso em rabo curto sob boina de pano cinza, casaco fechado de sarja verde-escura com dois grampos na manga e avental curto de couro claro.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":93,"id":"PESSOA-CARMEN-LOBATO","name":"Cármen Lobato","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aprendiz de chaveira","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":1,"rank":"D","gift":"abre qualquer tranca honesta e quase todas as outras","regionBase":"West Blue","locId":null,"place":"Baía da Gárgula","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-walter-prado — Wálter Prado
@@ -267,6 +286,7 @@ ID: a definir; 52 anos; Barqueiro de lanterna civil; Ilha do Farol de Sal e Cera
 - "Se você assinou papel esquisito num beco do West Blue, avisa antes de subir no bote."
 - "Cera que queima verde significa dívida perto. Não sou eu que pago sua conta."
 **Papel:** Barqueiro de lanterna civil; quer aposentar longe da Fenda Rubra.
+**Aparência:** Humano corpulento de meia-idade com pele curtida de vento salgado, barba cerrada grisalha, capa pesada de oleado marrom sobre malha grossa de lã crua, botas de borracha alta e lanterna de latão apagada presa ao cinto de corda.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":94,"id":"PESSOA-WALTER-PRADO","name":"Wálter Prado","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro de lanterna civil","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":1,"rank":"S","gift":"sabe onde pôr o sal para o que não é gente não passar","regionBase":"Portal do Inferno","locId":null,"place":"Ilha do Farol de Sal e Cera","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":52,"ageGroup":"adulto","common":true,"tags":["civil","Portal do Inferno"]} -->
 
 ## pessoa-zuleica-matos — Zuleica Matos
@@ -281,6 +301,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Seguro sem selo da Balança é papel de embrulhar peixe, capitão."
 - "Lê a letra pequena antes de carimbar. No West Blue, pressa custa o navio."
 **Papel:** Arquivista de seguros; quer desmontar fraudes de seguros sem perder o emprego.
+**Aparência:** Humana esguia e atenta de pele clara sardenta, cabelos castanhos presos com fita azul-escura, casaco reto de lã bege sobre camisa branca abotoada até o pescoço, luvas finas de algodão e pasta pesada de couro com lacre de cera contra o peito.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":95,"id":"PESSOA-ZULEICA-MATOS","name":"Zuleica Matos","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"arquivista de seguros","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":"LOC-002","place":"Porto de Cobre","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":25,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
 
 ## DET-CAN-barbara-gordon — Renata Borges
