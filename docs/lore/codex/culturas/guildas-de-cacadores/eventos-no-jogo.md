@@ -141,3 +141,63 @@
 [mestre] **Escolha B 4:** O papo solto anima o cais inteiro.
 [mestre] **Escolha C 1:** Reclamar que o bicho molhou o chão limpo
 [mestre] **Escolha C 4:** A resposta dura lembra que coragem e coração andam juntos.
+
+## CAC-EV-09 — O selo que não seca
+`original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · região: East Blue · tipo: encontro · figuras: CAC-ORG-05 · coleção: CACADORES_EVENTOS`
+[mestre] **Sinal:** A fila de carga em {ilha} trava porque a tinta do carimbo borra na prancheta de {1} toda vez que a brisa traz salmoura. Um mercador impaciente empurra o balcão exigindo despacho sem conferência.
+[mestre] **Escolha A 1:** Segurar o toldo contra o vento e secar as folhas com brasa baixa
+[mestre] **Escolha A 4:** O carimbo firma no papel seco e o mercador perde a desculpa; {1} agradece apontando quais caixas guardam fundo falso.
+[mestre] **Escolha B 1:** Pesar o lote inteiro na balança da feira sob olhar do cais
+[mestre] **Escolha B 4:** A diferença salta diante dos estivadores e derruba a mentira, mas a espera azeda o humor dos barqueiros de fora.
+[mestre] **Escolha C 1:** Deixar o mercador passar em troca de um barril de água doce
+[mestre] **Escolha C 4:** A água mata a sede do convés, porém o erro vira conversa de trapiche e encarece o próximo frete de madeira.
+
+## CAC-EV-10 — O gongo sem juiz
+`original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · região: West Blue · tipo: festa · figuras: CAC-ORG-09 · coleção: CACADORES_EVENTOS`
+[mestre] **Sinal:** Estalos de festa enchem o pátio de {ilha}, mas o torneio do bairro para porque {1} perdeu o apito de latão entre os bancos cheios. Os lutadores já trocam empurrões na borda do tablado.
+[mestre] **Escolha A 1:** Pedir silêncio no tablado e usar uma panela de cobre como gongo
+[mestre] **Escolha A 4:** A plateia cai na risada com o som rouco, a disputa abre limpa e a noite rende ceia farta para o bando.
+[mestre] **Escolha B 1:** Procurar o apito debaixo das arquibancadas junto com as crianças
+[mestre] **Escolha B 4:** A peça aparece presa num barbante junto de um doce melado; {1} retribui com entrada franca na melhor fileira.
+[mestre] **Escolha C 1:** Subir no tablado e intimar o mais barulhento para calar a roda
+[mestre] **Escolha C 4:** Um esbarrão vira queda feia na tábua solta; a algazarra morre cedo, mas o braço sai dolorido pela noite toda.
+
+## CAC-EV-11 — As caixas da sucata molhada
+`original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · região: West Blue · tipo: crise · figuras: CAC-ORG-14 · coleção: CACADORES_EVENTOS`
+[mestre] **Sinal:** Água salgada invade o porão da oficina em {ilha} enquanto {1} tenta erguer fardos de aço temperado e cabos de gancho. A maré já lambe o batente do galpão vizinho.
+[mestre] **Escolha A 1:** Montar corrente de mãos para levar os fardos até o jirau seco
+[mestre] **Escolha A 4:** As costas reclamam e a roupa ensopa, mas a forja se salva inteira e {1} tempera uma ferramenta gasta de graça.
+[mestre] **Escolha B 1:** Cavar vala curta para desviar a enxurrada rumo ao canal baixo
+[mestre] **Escolha B 4:** A água escoa para fora e poupa o quarteirão inteiro, ainda que a lama cubra as botas e atrase a partida.
+[mestre] **Escolha C 1:** Recolher só as peças mais caras e abandonar o resto na maré
+[mestre] **Escolha C 4:** O metal limpo entra na bolsa, porém os vizinhos batem a porta quando o bando cruza o trapiche no dia seguinte.
+
+## CAC-EV-12 — Copo de folha no balcão
+`original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grand Line · tipo: encontro · figuras: CAC-ORG-21 · coleção: CACADORES_EVENTOS`
+[mestre] **Sinal:** Num canto quieto de {ilha}, {1} põe um copo com folha seca diante de um rapaz tenso que não para de esfregar os dedos. Curiosos param o trago para bisbilhotar.
+[mestre] **Escolha A 1:** Pedir um copo igual para desviar os olhares da taverna
+[mestre] **Escolha A 4:** A conversa quebra o suor frio do novato; {1} solta em voz baixa um conselho seco sobre fôlego e paciência.
+[mestre] **Escolha B 1:** Fechar a cortina de pano grosso e afastar os curiosos da mesa
+[mestre] **Escolha B 4:** A folha enfim gira limpa sem plateia atrapalhando, mas um apostador irritado jura cobrar o atraso lá fora.
+[mestre] **Escolha C 1:** Balançar a mesa de propósito para cortar o clima com piada
+[mestre] **Escolha C 4:** A água molha a tábua e a risada seca na boca; o olhar frio de {1} fecha o papo antes do próximo gole.
+
+## CAC-EV-13 — Silêncio seco na clareira
+`original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · região: Grand Line · tipo: zona_perigosa · figuras: CAC-ORG-25 · coleção: CACADORES_EVENTOS`
+[mestre] **Sinal:** O zumbido dos insetos morre de golpe na trilha de {ilha}; {1} trava com o vidro de amostra no alto e aponta o capim dobrado contra a direção do vento.
+[mestre] **Escolha A 1:** Recuar devagar pelo barro firme cobrindo o cheiro com folha amassada
+[mestre] **Escolha A 4:** O bando alcança o bote sem erguer poeira nem despertar a fera, trazendo uma muda intacta e fôlego sobrando.
+[mestre] **Escolha B 1:** Atirar um embrulho de carne seca para a moita oposta como isca
+[mestre] **Escolha B 4:** O estalo no mato denuncia o peso do bicho e garante fuga limpa, mas o jantar da noite se perde na lama.
+[mestre] **Escolha C 1:** Avançar de frente para descobrir que bicho deitou a relva
+[mestre] **Escolha C 4:** Um bote seco rasga o arbusto e abre corte fundo na manga; só resta correr antes que a mata feche atrás.
+
+## CAC-EV-14 — O cais que não responde eco
+`original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · região: Novo Mundo · tipo: crise · figuras: CAC-ORG-30 · coleção: CACADORES_EVENTOS`
+[mestre] **Sinal:** Um temporal de granizo tranca o trapiche alto de {ilha} e {1} segura a bolsa de couro contra o peito enquanto a amarra do barco do correio desfia no pilar.
+[mestre] **Escolha A 1:** Passar cabo reserva do convés e puxar o bote para o abrigo da pedra
+[mestre] **Escolha A 4:** A corda salva o malote e quem embarca, mesmo que a rajada arranque uma lona lateral do navio.
+[mestre] **Escolha B 1:** Guardar o saco lacrado na despensa seca do bando até o céu limpar
+[mestre] **Escolha B 4:** A chuva passa sem borrar um selo e o favor abre doca fechada depois, mas a espera come boa parte do pão.
+[mestre] **Escolha C 1:** Deixar o bote se virar e zarpar assim que a barra afrouxar
+[mestre] **Escolha C 4:** O casco escapa intacto da pedra, porém o malote cai na rebentação e o recado do barco seguinte sai todo torto.

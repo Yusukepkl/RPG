@@ -26,6 +26,7 @@
 ## CAN-NOBARA-KUGISAKI — Rina Ozawa
 `original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
 **Papel:** Aprendiz vinda do interior; luta com malho de calafate, pregos de ferro e nó amarrado em pano.
+**Aparência:** Humana baixa e espevitada de pele clara, cabelo castanho-avermelhado ondulado na altura do queixo preso por grampo de latão e sobrancelhas arqueadas. Veste jaqueta curta mostarda bem passada sobre saia-calça de brim marrom, botas lustradas de salto baixo e bolsa de lona com malho de calafate e pregos de ferro à mostra, parada junto à vitrine úmida do cais.
 **Voz (lore nova):**
 Rank: C · Região: West Blue · Papel: Aprendiz vinda do interior; luta com malho de calafate, pregos de ferro e nó amarrado em pano.
 **Jeito:** Fala rápida, mordaz e impaciente; puxa conversa sobre vitrine, roupa bem-feita e marujo mal-educado.
@@ -39,6 +40,7 @@ Rank: C · Região: West Blue · Papel: Aprendiz vinda do interior; luta com mal
 ## CAN-PANDA — Gorobei
 `original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 0 · rank: C · região: West Blue · coleção: NPC_BANK`
 **Papel:** Boneco de estaleiro movido por selo antigo, que raciocina e sente como gente.
+**Aparência:** Alcatrino largo e alto moldado em tábuas de cedro oco calafetadas com piche escuro e lodo salgado, ombros quadrados unidos por dobradiças de latão velho e olhos fundos de brilho âmbar fosco sob testa chata. Traz tiras grossas de couro curtido nos punhos e avental curto de lona crua na cintura, sentado num cabeço de amarração do estaleiro.
 **Voz (lore nova):**
 Rank: C · Região: West Blue · Papel: Boneco de estaleiro movido por selo antigo, que raciocina e sente como gente.
 **Jeito:** Fala mansa, gozadora e de cabeça fria; puxa conversa sobre comida, cupim e paciência com marujo afobado.
@@ -52,6 +54,7 @@ Rank: C · Região: West Blue · Papel: Boneco de estaleiro movido por selo anti
 ## CAN-YUJI-ITADORI — Haruki Endo
 `original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Rapaz de força fora da curva que carrega uma entidade antiga trancada por dentro.
+**Aparência:** Humano jovem de porte ágil e ombros largos, pele morena clara, cabelo preto curto com ondas soltas na testa e sorriso franco que deixa os olhos apertados. Usa camisa cinza de mangas arregaçadas sob colete de lona verde-oliva aberto, calça escura surrada e ataduras limpas enroladas nos nós dos dedos, de pé perto de um farol de pedra sob garoa fina.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Rapaz de força fora da curva que carrega uma entidade antiga trancada por dentro.
 **Jeito:** Fala simples, calorosa e direta; ritmo rápido, puxando panela cheia e enterro decente.
@@ -65,6 +68,7 @@ Rank: B · Região: Grand Line · Papel: Rapaz de força fora da curva que carre
 ## CAN-MEGUMI-FUSHIGURO — Kaito Taniguchi
 `original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Arcano · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Exorcista que chama bichos feitos de penumbra; sério, econômico e protetor.
+**Aparência:** Humano alto e esguio de pele pálida, cabelo castanho-escuro liso repartido de lado cobrindo parte da orelha direita e olhos cinzentos sérios. Veste capa curta azul-petróleo sobre camisa branca sem adorno, calça de brim escuro e cinto fino com porta-talismãs de couro gasto, apoiado na amurada de um trapiche sob luz oblíqua da tarde.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Exorcista que chama bichos feitos de penumbra; sério, econômico e protetor.
 **Jeito:** Frases curtas, secas e contidas; fala de risco real, gente sem arma e teimosia cara.
@@ -78,6 +82,7 @@ Rank: B · Região: Grand Line · Papel: Exorcista que chama bichos feitos de pe
 ## CAN-KENTO-NANAMI — Saburo Arai
 `original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Ex-escrivão de alfândega; luta com hora marcada e mira sempre na brecha fraca.
+**Aparência:** Humano maduro de postura ereta e rosto anguloso, pele clara, cabelo castanho-claro grisalho nas têmporas penteado para trás, cavanhaque fino bem aparado e óculos retangulares de aro tartaruga. Veste colete de lã cinza abotoado sobre camisa azul pálida de mangas dobradas, corrente de relógio de bolso no peito e calça escura de alfaiataria, parado diante do portão da alfândega.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Ex-escrivão de alfândega; luta com hora marcada e mira sempre na brecha fraca.
 **Jeito:** Fala seca, formal e exata como livro-caixa; puxa relógio, pão quente e perda de tempo.
@@ -91,6 +96,7 @@ Rank: A · Região: Grand Line · Papel: Ex-escrivão de alfândega; luta com ho
 ## CAN-AOI-TODO — Tadashi Honma
 `original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Lutador imprevisível que troca de lugar no convés com um bater seco de palmas.
+**Aparência:** Humano corpulento de peito largo e braços pesados, pele bronzeada de convés, cabelo preto raspado dos lados com mechas curtas no alto e queixo largo marcado por riso largo. Usa camisa de algodão cru sem mangas sob jaleco marrom curto desabotoado, faixa de pano laranja na cintura e calça larga de trabalho, testando o eco das palmas no meio de um convés varrido pelo vento.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Lutador imprevisível que troca de lugar no convés com um bater seco de palmas.
 **Jeito:** Fala alta, exagerada e solta; cobra verdade na resposta antes de soltar a mão.
@@ -104,6 +110,7 @@ Rank: A · Região: Grand Line · Papel: Lutador imprevisível que troca de luga
 ## CAN-MAKI-ZENIN — Ayumi Hasegawa
 `original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 0 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Nasceu sem reserva de energia; vence com músculo, ferro e ferramentas seladas.
+**Aparência:** Cerrena compacta e musculosa de ombros fortes, pele dourada de sol salgado, cabelo castanho-escuro grosso trançado até a nuca e nariz reto com uma sardinha clara na ponte. Veste túnica cinza-grafite sem manga com braçadeiras de couro, calça escura reforçada nos joelhos e botas de solado grosso, equilibrando um bastão ferrado de ponta dupla na palma calejada junto ao cais.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Nasceu sem reserva de energia; vence com músculo, ferro e ferramentas seladas.
 **Jeito:** Fala curta, firme e áspera; puxa aço bem balanceado, calo na mão e desprezo por nobre.
@@ -117,6 +124,7 @@ Rank: A · Região: Grand Line · Papel: Nasceu sem reserva de energia; vence co
 ## CAN-MAHITO — Torquês
 `original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Entidade que torce e remenda a carne de quem encosta.
+**Aparência:** Alcatrino esguio e comprido de pele cinza-chumbo lustrosa como piche frio, cabeça estreita sem cabelos com olhos amarelos fundos e boca fina repuxada num riso torto. Veste casaco comprido de lona desfiada com mangas remendadas à mão por fios encerados grossos e faixas sujas nos pulsos, encostado em pilastra úmida no canto de um armazém fechado.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Entidade que torce e remenda a carne de quem encosta.
 **Jeito:** Fala leve, gozadora e cruel; brinca com osso, medo e jeitinho humano de segurar a própria forma.
@@ -130,6 +138,7 @@ Rank: S · Região: Grand Line · Papel: Entidade que torce e remenda a carne de
 ## CAN-TOJI-FUSHIGURO — Daisuke Taniguchi
 `original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Vigia/Caçador · estágio: 0 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Matador contratado sem energia alguma, que derruba exorcistas pelo preço certo.
+**Aparência:** Cerreno maciço e seco de ombros largos e pescoço forte, pele parda curtida de vento, cabelo preto curto despenteado e barba rala de poucos dias sob sobrancelha grossa. Usa camisa folgada cor de areia com botões abertos até o peito, casaco de couro curto jogado num ombro, calça cinza pesada e cinto de algibeiras gastas, pesando duas moedas de prata perto de uma mesa de taverna.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Matador contratado sem energia alguma, que derruba exorcistas pelo preço certo.
 **Jeito:** Fala preguiçosa, cínica e econômica; puxa pagamento, aposta perdida e desprezo por quem reza.
@@ -143,6 +152,7 @@ Rank: S · Região: Grand Line · Papel: Matador contratado sem energia alguma, 
 ## CAN-YUTA-OKKOTSU — Takumi Ogawa
 `original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Espadachim · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Exorcista de reserva imensa, acompanhado pelo espírito preso a uma promessa antiga.
+**Aparência:** Humano jovem alto e um pouco encurvado, pele oliva clara, cabelo castanho-escuro ondulado na altura da orelha e olhos castanhos atentos com expressão reservada. Veste jaqueta impermeável cinza-escura de gola virada sobre blusa de tricô creme, calça reta preta e bainha simples de madeira escura atada ao quadril, parado numa prancha de embarque sob céu encoberto.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Exorcista de reserva imensa, acompanhado pelo espírito preso a uma promessa antiga.
 **Jeito:** Fala baixa, educada e um pouco travada, mas gela firme quando alguém corre perigo.
@@ -156,6 +166,7 @@ Rank: SS · Região: Novo Mundo · Papel: Exorcista de reserva imensa, acompanha
 ## CAN-SATORU-GOJO — Muneo Iwashita
 `original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** O exorcista mais forte do convento; nada consegue atravessar a barreira em volta dele.
+**Aparência:** Limino alto e longilíneo de dedos finos e pele clara sem sardas, cabelo castanho-claro cacheado saindo por baixo de um gorro de lã verde-musgo desbotado e olhos azul-geada com pupila dupla visível. Veste sobretudo naval aberto cor de ardósia sobre camisa preta simples e calça confortável, segurando uma caneca lascada de café quente no topo de uma escada de pedra.
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: O exorcista mais forte do convento; nada consegue atravessar a barreira em volta dele.
 **Jeito:** Fala solta, gaiata e desconcertante, mas fica gelada em meio segundo; puxa café coado e aprendizes.
@@ -169,6 +180,7 @@ Rank: SSS · Região: Novo Mundo · Papel: O exorcista mais forte do convento; n
 ## CAN-RYOMEN-SUKUNA — Reizan
 `original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · estágio: 5 · rank: SSS · região: Inferno · coleção: NPC_BANK`
 **Papel:** Soberano antigo das maldições; tem o corpo selado no Inferno e os cacos da carne espalhados pelo oceano.
+**Aparência:** Alcatrino colossal e ossudo de casca cinza-carvão endurecida por piche velho e resina queimada, rosto estreito marcado por rachaduras vermelhas secas e olhos fundos de brilho brasa sem pálpebra grossa. Usa túnica rasgada cor de ferrugem amarrada na cintura por correntes opacas de ferro gasto, sentado sobre bloco de pedra escura no meio de vapor quente e cinza parada.
 **Voz (lore nova):**
 Rank: SSS · Região: Inferno (selado) · Papel: Soberano antigo das maldições; tem o corpo selado no Inferno e os cacos da carne espalhados pelo oceano.
 **Jeito:** Fala lenta, arrastada e cruel; trata medo alheio como petisco e se entedia fácil com quem treme.
@@ -182,11 +194,13 @@ Rank: SSS · Região: Inferno (selado) · Papel: Soberano antigo das maldições
 ## NPC-009 — Haruki Nishi
 `cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · estágio: 4 · rank: A · região: Grand Line · local: LOC-006 · coleção: NPC_BANK`
 **Papel:** Abade de Cinza-Branca; rituais noturnos contêm maldições.
+**Aparência:** Lacrino magro de meia-idade com pele cinza-clara como cera fria, veias escuras visíveis nos pulsos e têmporas, cabelo preto cortado curto com fios prateados e olhos fundos serenos. Veste hábito longo de lã chumbo com escapulário bordô simples e cordão de sal no pescoço, segurando um incensário apagado de latão no pátio branco do atol ao anoitecer.
 <!-- dados: {"_col":"NPC_BANK","_ord":170,"id":"NPC-009","name":"Haruki Nishi","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Exorcista","crewClass":"Especialista/Exorcista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":"LOC-006","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
 
 ## ANT-05 — Irmão Caelo
 `cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Exorcista renegado que quer romper barreiras e soltar maldições.
+**Aparência:** Limino esguio e de ossatura angulosa, pele pálida seca, cabelo grisalho ralo preso em coque torto e olhos âmbar aguados de pupila dupla sempre semicerrados. Veste batina rasgada cinza-escura manchada de cal e salmoura com mangas curtas demais, corda desfiada na cintura e um punhal sem brilho embainhado nas costas, parado perto de uma mureta lascada na neblina.
 <!-- dados: {"_col":"NPC_BANK","_ord":182,"id":"ANT-05","name":"Irmão Caelo","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Exorcista","crewClass":"Especialista/Exorcista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":true,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
 
 ## pessoa-otoniel-prado — Otoniel Prado
@@ -201,6 +215,7 @@ ID: a definir; 66 anos; Fundidor de sinos; Porto das Tiras de Papel (West Blue);
 - "Quando o sino toca seco assim, fecha a janela e não olha quem passou."
 - "Bronze barato engana de dia, mas na primeira noite ruim racha no meio."
 **Papel:** Fundidor de sinos; quer fundir sino que dure cem anos.
+**Aparência:** Cantarino idoso e encorpado de pele cor de barro pálido, dois sulcos naturais fundos descendo do pescoço até a clavícula, barba branca curta e mãos grossas queimadas de forja. Veste camisa larga de linho encardido sob avental de couro pesado manchado de fuligem e botas firmes, encostado em um molde de bronze frio dentro da oficina.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":16,"id":"PESSOA-OTONIEL-PRADO","name":"Otoniel Prado","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"fundidor de sinos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Porto das Tiras de Papel","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":66,"ageGroup":"idoso","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-cibele-amaral — Cibele Amaral
@@ -215,6 +230,7 @@ ID: a definir; 35 anos; Remadora de barcaça silenciosa; Atol de Cinza-Branca (G
 - "Fala baixo no píer, capitão. Depois do sol baixo, até tosse custa caro."
 - "O remo não pode bater nem de leve. Entra sem arrastar a bota."
 **Papel:** Remadora de barcaça silenciosa; quer morar numa ilha onde possa cantar alto.
+**Aparência:** Humana de ombros fortes e pele queimada de sal, cabelo castanho crespo amarrado em lenço cinza largo e olhos escuros cansados mas atentos. Usa casaco impermeável azul-desbotado sobre camisa de algodão cru, calça arregaçada até a canela e tiras de pano claro enroladas nos pulsos, sentada na borda da barcaça junto a dois remos encapados.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":17,"id":"PESSOA-CIBELE-AMARAL","name":"Cibele Amaral","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"remadora de barcaça silenciosa","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-006","place":"Atol de Cinza-Branca","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":35,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-enzo-teles — Enzo Teles
@@ -229,6 +245,7 @@ ID: a definir; 9 anos; Ajudante de velas; Cais do Boneco de Pedra (West Blue); S
 - "Olha essa tartaruga de cera! Se chegar perto do lampião ela derrete!"
 - "Não pode gritar no beco de noite, então eu só conto segredo sussurrando!"
 **Papel:** Ajudante de velas; quer fazer a vela mais alta do festival.
+**Aparência:** Humano menino pequeno de pele parda, cabelo castanho-escuro cacheado curto e olhos redondos curiosos sem nenhuma marca de cansaço. Veste suéter simples cinza de manga comprida sobre calça de brim escura e botinas fechadas, carregando com cuidado uma cestinha de barbantes e um abafador de cobre perto da porta da casa.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":18,"id":"PESSOA-ENZO-TELES","name":"Enzo Teles","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de velas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Cais do Boneco de Pedra","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":9,"ageGroup":"crianca","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-odete-vasconcelos — Odete Vasconcelos
@@ -243,6 +260,7 @@ ID: a definir; 73 anos; Fabricante de velas de sal; Cais do Boneco de Pedra (Wes
 - "Vela de sal não espanta maldição grande, mas avisa quando o ar mudou."
 - "Leva duas no bolso. Gente cansada enxerga sombra onde não tem."
 **Papel:** Fabricante de velas de sal; quer ver o neto crescer sem medo.
+**Aparência:** Humana idosa miúda e ereta de pele parda enrugada, cabelo todo branco preso sob lenço xadrez escuro e sorriso paciente nos cantos da boca. Veste xale de lã bordô sobre blusa simples creme, saia longa cinza com avental salpicado de cera e sal grosso, apoiando uma colher grande de pau na borda do tacho na soleira.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":19,"id":"PESSOA-ODETE-VASCONCELOS","name":"Odete Vasconcelos","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"fabricante de velas de sal","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Cais do Boneco de Pedra","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":73,"ageGroup":"idoso","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-cleber-nogueira — Cleber Nogueira
@@ -257,6 +275,7 @@ ID: a definir; 42 anos; Carpinteiro de cedro; Porto do Infinito Calado (Novo Mun
 - "Caixa de cedro bem fechada segura cheiro e ruído. Serviço malfeito mata gente."
 - "Madeira verde aqui não entra. Dá meia-volta com essa carga."
 **Papel:** Carpinteiro de cedro; quer tirar uma semana de folga.
+**Aparência:** Humano robusto de braços marcados por serragem, pele morena clara, cabelo preto curto com entrada leve na testa e bigode castanho ralo. Veste camisa flanelada cinza com mangas dobradas até o cotovelo, avental comprido de couro marrom com bolso para pregos de cobre e calça pesada de trabalho, lixando uma tampa de cedro sobre a bancada.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":20,"id":"PESSOA-CLEBER-NOGUEIRA","name":"Cleber Nogueira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"carpinteiro de cedro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Porto do Infinito Calado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":42,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## pessoa-lila-camargo — Lila Camargo
@@ -271,6 +290,7 @@ ID: a definir; 15 anos; Ajudante de talismãs; Porto das Tiras de Papel (West Bl
 - "O ar nesse canto esfriou de repente. Melhor não mexer naquele baú."
 - "Meu tio acha que é friagem do mar, mas esse beco está pesado."
 **Papel:** Ajudante de talismãs; quer desenhar barreiras limpas.
+**Aparência:** Cantarina adolescente de pele cor de ocre pálido, sulcos naturais discretos nos cantos da boca e na lateral do pescoço, e cabelo preto liso preso em rabo simples. Veste casaco fino azul-marinho abotoado sobre blusa de manga comprida, saia média escura com meia grossa e bolsa de pano com um sininho de bronze mudo na alça, pendurando tiras de papel num varal do quintal.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":21,"id":"PESSOA-LILA-CAMARGO","name":"Lila Camargo","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de talismãs","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":1,"rank":"D","gift":"vê as maldições pequenas que os outros só sentem","regionBase":"West Blue","locId":null,"place":"Porto das Tiras de Papel","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-laercio-pimenta — Laércio Pimenta
@@ -285,6 +305,7 @@ ID: a definir; 51 anos; Piloto de rebocador civil; Porto do Infinito Calado (Nov
 - "Segue meu cabo, capitão. Quem cruza o véu sozinho volta sem leme."
 - "Quando a água chia no casco, ninguém fala até sair do canal."
 **Papel:** Piloto de rebocador civil; quer manter o canal seguro.
+**Aparência:** Limino comprido de ombros levemente curvos, pele clara curtida por vento de mar, barba cinzenta aparada e olhos de íris âmbar clara com pupila dupla sempre atentos à névoa. Usa capa oleada verde-escura sobre suéter grosso de gola alta, gorro de lã preta e luvas de trabalho sem dedo, apoiado na roda do leme do rebocador civil.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":22,"id":"PESSOA-LAERCIO-PIMENTA","name":"Laércio Pimenta","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"piloto de rebocador civil","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":1,"rank":"A","gift":"percebe maldição antes de ela abrir os olhos","regionBase":"Novo Mundo","locId":null,"place":"Porto do Infinito Calado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":51,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## pessoa-nilza-queiroz — Nilza Queiroz
@@ -299,6 +320,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 - "Deixa a espada na entrada e come em paz. Aqui ninguém grita à mesa."
 - "O mar lá fora já cobra caro; pelo menos o caldo precisa sair quente."
 **Papel:** Dona de casa de caldos; quer manter o salão calmo.
+**Aparência:** Humana baixa e firme de pele clara rosada pelo vapor da cozinha, cabelo castanho preso em coque solto com lenço claro e olhos calmos de quem ouve sem julgar. Veste blusa simples terracota sob avental branco engomado, saia longa escura e tamancos baixos de couro, segurando uma concha de madeira diante de um caldeirão fumegante no balcão.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":23,"id":"PESSOA-NILZA-QUEIROZ","name":"Nilza Queiroz","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"dona de casa de caldos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Porto do Infinito Calado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":47,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## CON-CAN-suguru-geto — Kazuma Fukuda
