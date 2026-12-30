@@ -184,7 +184,6 @@ export function montarRacas({ textos }) {
     // Toda raça das culturas entra na criação. A que ainda não tem regra entra neutra, como o humano,
     // com o corpo, a força e a fraqueza tiradas do próprio códex (só texto; a regra de jogo vem depois).
     const r = REGRAS[e.id] || semRegra(e);
-    if (!REGRAS[e.id]) problemas.push(`${e.id}: raça sem regra própria em scripts/codex/racas-regras.mjs (entra neutra)`);
     falta.delete(e.id);
     const raca = { id: e.id, name: r.name, culture: cultura(e), look: r.look, good: r.good, bad: r.bad, rules: { ...NEUTRA, ...(r.rules || {}) }, lines: r.lines || [], neutral: !REGRAS[e.id], body: linha(e.texto, 'Corpo'), world: linha(e.texto, 'Como o mundo trata') };
     if (!raca.body || !raca.world) problemas.push(`${e.id}: falta o texto de Corpo ou de Como o mundo trata`);
