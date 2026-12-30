@@ -26,6 +26,7 @@
 ## CAN-MR-SATAN — Gervásio Balbino
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: civil · estágio: 0 · região: East Blue · coleção: NPC_BANK`
 **Papel:** Fanfarrão de palanque famoso por vencer torneio sem encarar ninguém de verdade.
+**Aparência:** Humano atarracado e peitudo de pele bronzeada, cabelo preto liso lambido de brilhantina, cavanhaque fino bem aparado, camisa de seda bordô fechada até o meio do peito, cinturão largo de couro brilhante com fivela de latão e botas lustrosas de bico redondo.
 **Voz (lore nova):**
 Rank: — · Região: East Blue · Papel: Fanfarrão de palanque famoso por vencer torneio sem encarar ninguém de verdade.
 **Jeito:** Fala alto como leiloeiro de feira; promete espetáculo, vende retrato e chama golpe real de corda bamba.
@@ -39,6 +40,7 @@ Rank: — · Região: East Blue · Papel: Fanfarrão de palanque famoso por venc
 ## CAN-BULMA — Lídia Mesquita
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: civil · estágio: 0 · região: East Blue · coleção: NPC_BANK`
 **Papel:** Inventora de máquinas de oficina e herdeira de uma casa rica de comércio.
+**Aparência:** Humana esguia de pele morena clara, cabelo castanho-escuro ondulado preso alto com um lápis grosso, avental de couro engraxado sobre blusa creme de mangas arregaçadas, cinto cheio de chaves pequenas, estopa no bolso traseiro e paquímetro de latão na mão.
 **Voz (lore nova):**
 Rank: — · Região: East Blue · Papel: Inventora de máquinas de oficina e herdeira de uma casa rica de comércio.
 **Jeito:** Fala ligeira e cortante, sem paciência para enrolação; puxa válvula, graxa, caldeira e prazo de entrega.
@@ -52,6 +54,7 @@ Rank: — · Região: East Blue · Papel: Inventora de máquinas de oficina e he
 ## CAN-YAMCHA — Ramiro Freitas
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 2 · rank: C · região: East Blue · coleção: NPC_BANK`
 **Papel:** Antigo salteador de dunas; tem boa mão para briga, mas derrapa no pior momento.
+**Aparência:** Humano alto e seco de pele curtida pelo sol, cabelo castanho-claro bagunçado em mechas até a nuca, cicatriz reta curta no queixo, colete sem mangas cor de terracota sobre camisa cinza aberta, luvas de couro gasto e faixa de pano areia na cintura.
 **Voz (lore nova):**
 Rank: C · Região: East Blue · Papel: Antigo salteador de dunas; tem boa mão para briga, mas derrapa no pior momento.
 **Jeito:** Conversa solta e vaidosa que gagueja quando o cerco aperta; puxa história de estrada seca, aposta e companheiro antigo.
@@ -64,6 +67,7 @@ Rank: C · Região: East Blue · Papel: Antigo salteador de dunas; tem boa mão 
 
 ## CAN-VIDEL — Débora Balbino
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 2 · rank: C · região: East Blue · coleção: NPC_BANK`
+**Aparência:** Humana compacta e ágil de pele bronzeada clara, cabelo castanho-escuro preso em rabo curto firme, camisa azul-marinho de mangas dobradas sob colete utilitário cáqui, calça escura de sarja, botas baixas de cadarço e tiras de pano branco enroladas nos nós dos dedos.
 **Voz (lore nova):**
 Rank: C · Região: East Blue · Papel: Filha do fanfarrão famoso; patrulheira brava do cais.
 **Jeito:** Fala reta, teimosa e sem rodeio; puxa segurança do bairro, treino diário e raiva de favor dado pelo sobrenome.
@@ -77,6 +81,7 @@ Rank: C · Região: East Blue · Papel: Filha do fanfarrão famoso; patrulheira 
 ## CAN-MESTRE-KAME-ROSHI — Sabino Calixto
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: S · região: East Blue · coleção: NPC_BANK`
 **Papel:** Eremita de ilhota que larga a rede de pesca só quando a costa inteira corre risco.
+**Aparência:** Humano idoso e encurvado, mas de antebraços secos e nodosos, pele castanha marcada de sol, barba branca comprida presa com um nó de corda fina, chapéu de palha furado, camisa larga de algodão xadrez desbotado, bermuda de lona e sandálias de corda velhas.
 **Voz (lore nova):**
 Rank: S · Região: East Blue (aposentado) · Papel: Eremita de ilhota que larga a rede de pesca só quando a costa inteira corre risco.
 **Jeito:** Brincalhão e esperto até cortar o riso de uma vez; puxa comida salgada, descanso curto e respiração firme.
@@ -90,6 +95,7 @@ Rank: S · Região: East Blue (aposentado) · Papel: Eremita de ilhota que larga
 ## CAN-KURIRIN — Tito Gandra
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Lutador baixo e leal, cheio de manha de rua e olho vivo para saída.
+**Aparência:** Pulsano de estatura baixa e ombros largos, pele morena quente, cabeça lisa sem cabelos com três sinais escuros em arco discreto na testa, túnica sem mangas azul-petróleo sobre camisa branca justa, calça folgada cinza presa por sisal e sapatos de pano grosso.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Lutador baixo e leal, cheio de manha de rua e olho vivo para saída.
 **Jeito:** Tom prático e bem-humorado de quem já sobreviveu a muito susto; puxa conta de risco, volta segura e família.
@@ -102,6 +108,7 @@ Rank: A · Região: Grand Line · Papel: Lutador baixo e leal, cheio de manha de
 
 ## CAN-TENSHINHAN — Aldo Seixas
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+**Aparência:** Pulsano de estatura contida e tronco musculoso, pele clara queimada, cabeça lisa com três sinais acobreados na testa sendo o central mais nítido, orelhas levemente pontudas, regata cinza-chumbo de gola alta, faixa preta estreita na cintura e calça reforçada cor de barro.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Guerreiro de disciplina seca e olhar de vigia constante.
 **Jeito:** Frases secas, sérias e curtas; fala de repetição, silêncio no pátio e dívida paga com suor.
@@ -115,6 +122,7 @@ Rank: A · Região: Grand Line · Papel: Guerreiro de disciplina seca e olhar de
 ## CAN-PICCOLO — Zaren
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SS · região: Ilhas do Céu · coleção: NPC_BANK`
 **Papel:** Guerreiro das alturas de pele esverdeada; fecha ferida depressa e treina novato duro.
+**Aparência:** Verdante alto e musculoso de pele verde-lodo lisa e elástica, cabeça sem cabelos nem antenas, orelhas estreitas e sulcos finos nos antebraços, olhos âmbar em cenho seco, túnica sem mangas cinza-escura, capa curta cor de areia presa por cordão grosso e faixa cinza no antebraço.
 **Voz (lore nova):**
 Rank: SS · Região: Ilhas do Céu · Papel: Guerreiro das alturas de pele esverdeada; fecha ferida depressa e treina novato duro.
 **Jeito:** Voz grave e cortada, sem pachorra pra rodeio; puxa atenção ao vento, preparo e cuidado escondido em bronca.
@@ -128,6 +136,7 @@ Rank: SS · Região: Ilhas do Céu · Papel: Guerreiro das alturas de pele esver
 ## CAN-GOHAN — Danilo Castilho
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Estudioso pacato que vira furacão quando encostam na gente dele.
+**Aparência:** Humano alto de ombros largos e pele clara, cabelo castanho-escuro penteado para o lado com lápis de carpinteiro atrás da orelha, óculos redondos de aro escuro, camisa de algodão bege sob colete de tricô verde-musgo, calça escura de tecido grosso e pasta de cadernos amarrada com barbante.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Estudioso pacato que vira furacão quando encostam na gente dele.
 **Jeito:** Fala gentil e arrumada, que pesa feito chumbo na hora da raiva; puxa anotações, calma doméstica e limite.
@@ -141,6 +150,7 @@ Rank: SS · Região: Novo Mundo · Papel: Estudioso pacato que vira furacão qua
 ## CAN-VEGETA — Vasco Caires
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Capitão/Duelista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Herdeiro de uma linhagem guerreira desfeita; orgulho seco feito pedra de sal.
+**Aparência:** Caudano baixo e encorpado de peito largo, pele oliva queimada, cabelo preto grosso e curto caído para trás, cauda muscular firme coberta de pelo pardo-escuro saindo solta atrás da cintura, jaqueta curta de couro marrom sobre camisa preta fechada, faixa vinho na cinta e botas pesadas de cano alto.
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Herdeiro de uma linhagem guerreira desfeita; orgulho seco feito pedra de sal.
 **Jeito:** Respostas curtas, ásperas e altivas; puxa mérito próprio, desgaste no treino e desprezo por desculpa.
@@ -154,6 +164,7 @@ Rank: SSS · Região: Novo Mundo · Papel: Herdeiro de uma linhagem guerreira de
 ## CAN-GOKU — Léo Castilho
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Lutador franco de apetite enorme que cruza mares atrás de mão mais pesada.
+**Aparência:** Caudano robusto e largo de pele morena quente, cabelo castanho-escuro ondulado e despenteado na altura da gola, cauda grossa de pelo grafite caindo solta atrás do cinto de corda, camisa folgada de linho azul-claro sem mangas, calça de brim encardida e alpargatas de sola grossa.
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Lutador franco de apetite enorme que cruza mares atrás de mão mais pesada.
 **Jeito:** Frases diretas e animadas, sem maldade nenhuma; puxa comida quente, cansaço bom e vontade de medir braço.
@@ -167,11 +178,13 @@ Rank: SSS · Região: Novo Mundo · Papel: Lutador franco de apetite enorme que 
 ## NPC-014 — Clarice Ventura
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Navegador/Meteorologista · estágio: 3 · rank: B · região: Ilhas do Céu · local: LOC-009 · coleção: NPC_BANK`
 **Papel:** Mestra-navegadora de Nuvem-de-Âmbar; sente o ki e voa curto.
+**Aparência:** Buziana esguia de pele fria cor de marfim e veios azulados nas têmporas, cabelo cinza-escuro cortado rente à nuca, jaqueta forrada de lã azul-ardósia com gola alta contra o vento, lenço creme enrolado no pescoço, luvas curtas sem ponta nos dedos e bolsa de mapas a tiracolo.
 <!-- dados: {"_col":"NPC_BANK","_ord":175,"id":"NPC-014","name":"Clarice Ventura","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"navegador","subclass":"Meteorologista","crewClass":"Navegador/Meteorologista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":3,"rank":"B","regionBase":"Ilhas do Céu","locId":"LOC-009","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Ilhas do Céu","navegador"]} -->
 
 ## ANT-02 — Marechal de Doca Vítor Andrade
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Novo Mundo · local: LOC-010 · coleção: NPC_BANK`
 **Papel:** Lei do respeito prático na Bastilha: ganha quem aguenta.
+**Aparência:** Buziano largo de ombros duros e pele nacarada fria com placas ásperas nos antebraços e veios violetas no pescoço, rosto quadrado de maxilar travado, cabelo preto aparado bem baixo, casaco curto de lona grossa cinza-chumbo com fivelas de ferro e botas reforçadas com biqueira escura.
 <!-- dados: {"_col":"NPC_BANK","_ord":179,"id":"ANT-02","name":"Marechal de Doca Vítor Andrade","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":4,"rank":"A","regionBase":"Novo Mundo","locId":"LOC-010","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":true,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## pessoa-heber-dias — Heber Dias
@@ -186,6 +199,7 @@ ID: a definir; 75 anos; Zelador de ringue; Porto do Sino Dourado (East Blue); Se
 - "Tablado sujo derruba lutador bom antes do primeiro soco. Limpa a bota!"
 - "Já vi muito campeão de gogó aqui; quem dura mesmo é quem varre o chão cedo."
 **Papel:** Zelador de ringue; quer ver mais um grande torneio limpo.
+**Aparência:** Humano idoso e magro de pele enrugada pelo sol, sobrancelhas brancas caídas e mãos manchadas de cal, chapéu de pano bege amassado, camisa de algodão cru com mangas arregaçadas, suspensórios marrons sobre calça cinza simples e alpargatas gastas enquanto apoia uma vassoura larga de palha.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":56,"id":"PESSOA-HEBER-DIAS","name":"Heber Dias","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"zelador de ringue","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Porto do Sino Dourado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":75,"ageGroup":"idoso","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-kika-monteiro — Kika Monteiro
@@ -200,6 +214,7 @@ ID: a definir; 34 anos; Vendedora de espetinhos e arroz; Porto do Sino Dourado (
 - "Come primeiro, briga depois! Barriga roncando não segura nem vento de praia."
 - "O cheiro da brasa já puxou sua tripulação inteira até aqui, capitão."
 **Papel:** Vendedora de espetinhos e arroz; quer abrir uma cozinha coberta perto da arena.
+**Aparência:** Faunina robusta de focinho curto e pelo denso cor de canela nos braços e bochechas, orelhas arredondadas sob lenço verde-folha amarrado atrás da cabeça, blusa clara de algodão com avental grosso marrom manchado de fumaça e mãos largas segurando pinças compridas perto da brasa.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":57,"id":"PESSOA-KIKA-MONTEIRO","name":"Kika Monteiro","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vendedora de espetinhos e arroz","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Porto do Sino Dourado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":34,"ageGroup":"adulto","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-saulo-vieira — Saulo Vieira
@@ -214,6 +229,7 @@ ID: a definir; 42 anos; Piloto de balão de carga civil; Nuvem-de-Âmbar (Ilhas 
 - "Não pula dentro do cesto, capitão! Aqui em cima quem balança demais desce sem corda."
 - "Nuvem escura na ponta leste significa raio certo em dez minutos."
 **Papel:** Piloto de balão de carga civil; quer comprar cesto reforçado contra raios.
+**Aparência:** Humano atarracado de pele avermelhada pelo vento alto, barba curta salpicada de fios grisalhos, touca de couro leve presa sob o queixo, jaqueta acolchoada ocre sobre camisa de flanela listrada, luvas grossas de raspa e calça de lona firme com bolsos fundos para lastro.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":58,"id":"PESSOA-SAULO-VIEIRA","name":"Saulo Vieira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"piloto de balão de carga civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Ilhas do Céu","locId":"LOC-009","place":"Nuvem-de-Âmbar","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":42,"ageGroup":"adulto","common":true,"tags":["civil","Ilhas do Céu"]} -->
 
 ## pessoa-dulce-pacheco — Dulce Pacheco
@@ -228,6 +244,7 @@ ID: a definir; 51 anos; Consertadora de cápsulas; Ilhota do Casco de Tartaruga 
 - "Se você apertar isso dentro da minha oficina, paga o telhado novo na hora."
 - "Cápsula boa dura vinte anos se você tirar a areia salgada da rosca."
 **Papel:** Consertadora de cápsulas; quer montar uma oficina maior no cais.
+**Aparência:** Humana firme de meia-idade com pele parda marcada no canto dos olhos, cabelo grisalho torcido num coque baixo preso por palito de ferro, lente de aumento pendurada em cordão no pescoço, camisa azul desbotada, avental curto de brim cheio de bolsos e dedos manchados de graxa fina.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":59,"id":"PESSOA-DULCE-PACHECO","name":"Dulce Pacheco","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"consertadora de cápsulas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Ilhota do Casco de Tartaruga","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":51,"ageGroup":"adulto","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-vitorino-gama — Vitorino Gama
@@ -242,6 +259,7 @@ ID: a definir; 46 anos; Barqueiro civil; Ilhota do Casco de Tartaruga (East Blue
 - "Quer ir até a ilhota? Só não faz barulho perto da varanda do velho ou volta a nado."
 - "Mar calmo engana novato. Senta no meio do bote e equilibra esse peso."
 **Papel:** Barqueiro civil; quer trocar o remo por vela leve.
+**Aparência:** Faunino de peito cheio e bico curto escuro cor de ardósia, pelo grosso cinza-chumbo nas mãos largas e no pescoço, chapéu de feltro velho empurrado para a nuca, camisa listrada de malha grossa com as mangas curtas, calça arregaçada até a canela e corda molhada no ombro.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":60,"id":"PESSOA-VITORINO-GAMA","name":"Vitorino Gama","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Ilhota do Casco de Tartaruga","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":46,"ageGroup":"adulto","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-yara-fonseca — Yara Fonseca
@@ -256,6 +274,7 @@ ID: a definir; 16 anos; Aprendiz de templo celeste; Mirante das Pedras Flutuante
 - "Se a perna arde subindo os degraus, sinal que o treino começou de verdade!"
 - "Lá de baixo tudo parece pequeno, mas o vento aqui em cima cobra equilíbrio o tempo todo."
 **Papel:** Aprendiz de templo celeste; quer dominar o voo curto antes do inverno.
+**Aparência:** Humana adolescente de porte esguio e pele morena clara, cabelo preto liso preso em trança comprida nas costas, camisa branca de mangas compridas fechada até a gola sob túnica leve azul-acinzentada, calça de tecido grosso cinza, faixas brancas enroladas nos tornozelos e sandálias de palha firme enquanto carrega dois baldes de madeira no pátio.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":61,"id":"PESSOA-YARA-FONSECA","name":"Yara Fonseca","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aprendiz de templo celeste","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":1,"rank":"B","gift":"salta de um telhado a outro sem pressa","regionBase":"Ilhas do Céu","locId":null,"place":"Mirante das Pedras Flutuantes","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","Ilhas do Céu"]} -->
 
 ## pessoa-natan-oliveira — Natan Oliveira
@@ -270,6 +289,7 @@ ID: a definir; 10 anos; Ajudante de água; Porto do Sino Dourado (East Blue); Se
 - "Água geladinha da fonte! Meu avô disse que lutador bom bebe direito antes de entrar no ringue."
 - "Olha meu chute alto! Só falta não cair de bunda no final!"
 **Papel:** Ajudante de água; quer entrar na chave infantil no próximo torneio.
+**Aparência:** Humano menino magro de pele bronzeada e orelhas abertas, cabelo castanho curto bem despenteado na testa, túnica de algodão azul-claro de mangas compridas amarrada com cordão de sisal na cintura, calça comprida escura dobrada na barra e chinelos de tiras firmes enquanto equilibra um cantil grande na entrada do ringue.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":62,"id":"PESSOA-NATAN-OLIVEIRA","name":"Natan Oliveira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de água","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Porto do Sino Dourado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-dalva-marques — Dalva Marques
@@ -284,6 +304,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Roupa frouxa prende o joelho e rasga no primeiro giro. Deixa eu ajustar essa manga."
 - "No Novo Mundo até o vento da briga rasga camisa; paga direito por pano grosso."
 **Papel:** Costureira de quimonos; quer criar tecido que aguente vento de aura.
+**Aparência:** Faunina de estatura mediana com focinho curto escuro e pelo espesso cor de canela com fios grisalhos junto às orelhas, colete de brim cru sem mangas cheio de alfinetes na lapela sobre camisa fechada bordô, fita métrica de pano no pescoço e tesoura grande presa ao cinto de couro.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":63,"id":"PESSOA-DALVA-MARQUES","name":"Dalva Marques","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"costureira de quimonos","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":1,"rank":"A","gift":"tem fôlego para subir a montanha sem parar","regionBase":"Novo Mundo","locId":null,"place":"Cratera do Punho do Céu","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":38,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## TKI-CAN-trunks-do-norte — Artur Mesquita
