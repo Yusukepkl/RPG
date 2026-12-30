@@ -244,7 +244,7 @@ if (process.env.RE_BALANCE) {
 }
 
 await t('RE-17 equilíbrio: nenhuma raça sai muito melhor nem muito pior do que o humano', async () => {
-  // Uma raça por processo, quatro de cada vez: 37 jogos em fila levariam minutos.
+  // Uma raça por processo, quatro de cada vez: um jogo por raça em fila levariam minutos.
   const ids = run(`return RACES.map(x => x.id);`);
   const list = [];
   let queue = 0;

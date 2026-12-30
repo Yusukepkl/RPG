@@ -4,7 +4,7 @@ Raça é corpo, não destino. Elemento é um detalhe que recompensa quem observa
 
 ## Raça
 
-A criação tem um bloco "Raça", fechado e já em Humano. Quem não quer pensar nisso não toca nele. As 37 raças vêm do códex, agrupadas por
+A criação tem um bloco "Raça", fechado e já em Humano. Quem não quer pensar nisso não toca nele. As 55 raças vêm do códex, agrupadas por
 cultura. Todas têm regra própria. Raça nova no códex entra neutra até ganhar a linha dela em `scripts/codex/racas-regras.mjs`, e o teste RE-01 avisa quais são.
 
 | Raça | Bom | Ruim |
@@ -46,12 +46,30 @@ cultura. Todas têm regra própria. Raça nova no códex entra neutra até ganha
 | Cristeiro | Convés, frio, golpe de vento | Vida, ruína, calor |
 | Cedrino | Mata | Calor, vento, golpe de fogo |
 | Brasado | Vida, frio | Fome no mar, calor |
+| Humano dos Conventos | Chuva | Noite e neblina |
+| Cerreno | Vida, escuro | Golpe de fogo e de raio |
+| Cantarino | Conversa e ordem, mesmo com vento | Enganar, calor |
+| Lacrino | Vida | Frio, calor |
+| Limino | Noite e neblina | Vida, sol forte, golpe de luz |
+| Alcatrino | Vida, frio | Esquiva, calor, golpe de fogo |
+| Humano das Guildas | Conversa e acordo | Noite e neblina |
+| Quitinoso | Vida | Nado, esquiva, frio |
+| Carmínio | Vida, escuro | Enganar, calor e frio |
+| Dobrino | Esquiva, ruína | Frio, golpe de fogo |
+| Copino | Mata, convés, neblina | Vida |
+| Manguino | Chuva, mata, golpe de água | Vida, calor |
+| Humano das Oficinas | Usar o lugar | Calor e frio |
+| Ocreno | Calor, golpe de luz | Frio, chuva, neblina |
+| Latonado | Vida | Golpe de raio, frio, convés |
+| Calcino | Vida, calor | Nado, esquiva, frio, golpe de gelo |
+| Enxertado | Escuro, convés, ruína | Vida, preço de porto |
+| Juncano | Esquiva, ruína | Vida, frio |
 
 - **Água:** quem nada bem bate 10% mais dentro d'água e traz uma comida a mais da pescaria. Quem come uma fruta afunda, seja de que raça for.
 - **O mundo:** algumas lojas cobram mais ou menos, e o preço diz o motivo. Alguns ofícios começam um passo mais perto ou mais longe, uma vez só.
   De vez em quando o porto repara no corpo do capitão.
 - **Equilíbrio medido:** 60 lutas de até 6 rodadas por raça, com as mesmas sementes. A diferença para o humano, na média da vida tirada menos a
-  perdida, vai de 3,3 pontos a menos a 2,9 a mais em cada cem. O teste RE-17 segura isso em 5. O que só vale num lugar ou num
+  perdida, vai de 3,3 pontos a menos a 3,0 a mais em cada cem. O teste RE-17 segura isso em 5. O que só vale num lugar ou num
   tempo (mata, frio, noite) aparece pouco nessa conta; ali cada peso para em 8 pontos, e o RE-01 confere.
 
 ## Elementos
