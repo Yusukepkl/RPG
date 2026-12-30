@@ -307,11 +307,14 @@ function fightCardHtml(f) {
   const RESULTS = { vitoria: 'Vitória', derrota: 'O capitão caiu', recuo: 'O capitão recuou', rendicao: 'O inimigo se rendeu', acordo: 'Trégua paga', fuga_inimigo: 'O inimigo fugiu', objetivo: 'Objetivo cumprido' };
   const HOW = { luta: ['na luta', 'text-emerald-200'], longe: ['longe', 'text-slate-300'], medo: ['com medo', 'text-amber-200'], ferido: ['com ferida', 'text-amber-200'], caido: ['no chão', 'text-rose-200'], fugiu: ['fugiu', 'text-rose-200'], preso: ['preso', 'text-rose-200'] };
   const crew = Array.isArray(f.crew) ? f.crew : [];
+  const live = f.active && state.enginesV6 && state.enginesV6.combat ? state.enginesV6.combat.fight : null;
+  const dying = live && live.dying ? live.dying : null;
   return `<div id="cena-luta" class="p-3 rounded-lg bg-slate-950/80 border border-rose-500/40 space-y-2">
     <div class="text-xs font-bold text-rose-200">${esc(f.active ? (f.round ? `Luta, rodada ${f.round}` : 'Luta à vista') : RESULTS[f.result] || 'Fim da luta')}</div>
     ${bar(state.meta.captainName || 'Capitão', f.captainHp, f.captainMaxHp, f.taken, 'bg-emerald-500')}
     ${bar(f.enemy, f.foeHp, f.foeMaxHp, f.dealt, 'bg-rose-500')}
     ${crew.length ? `<ul id="cena-luta-bando" aria-label="O bando na luta" class="flex flex-wrap gap-1.5 text-xs">${crew.map(m => `<li class="pill bg-slate-950/80 border-slate-700 text-slate-300">${esc(m.name)}: <strong class="${(HOW[m.how] || HOW.luta)[1]}">${(HOW[m.how] || HOW.luta)[0]}</strong></li>`).join('')}</ul>` : ''}
+    ${dying ? `<div id="cena-luta-risco" class="text-xs font-bold text-rose-200">${esc(dying.name)} pode morrer aqui. ${dying.left > 1 ? `Dá tempo de tirar dali: ${dying.left} rodadas.` : 'É agora ou nunca.'}</div>` : ''}
     ${fightDetailsHtml(f)}
   </div>`;
 }

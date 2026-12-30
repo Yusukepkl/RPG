@@ -35,10 +35,20 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
   deixaram de ser sorteadas: dão certo ou não pelos fatos (PR 291).
 - Raça na criação do capitão: as 37 do códex, por cultura, cada uma com uma vantagem e uma desvantagem pequenas, na ficha, na imagem, nos preços e no
   jeito como o porto olha. Sem escolha, humano.
+- Muro de estágio: no topo de cada estágio o poder para, e só passa com um feito grande ou com um mestre. Vale também para a fruta.
+- Ritmo e risco na criação: "lento" ou "bem lento", e se tripulante pode morrer. Com a morte ligada, a cena avisa antes, dá para salvar, e há funeral e luto.
+- Derrota grande: cair diante de gente forte pode dar cela (com fuga, resgate ou pagamento), carga levada ou navio perdido, e a história segue.
+- A ilha cobra pelo que lembra: preço, recepção e portas fechadas mudam em cada ilha, uma por uma.
+- Dívida com credor de verdade, que manda gente buscar; amigo que ajuda e cobra; promessa quebrada que vira inimigo.
+- Saque de navio mercante no mar: rende, suja o nome e chama a Marinha.
+- Duelo com o capitão rival e luta pelos assentos de Imperador e de Corsário.
 - Elementos na luta: oito, com fraqueza e resistência, lugar e tempo pesando, e a tabela à mostra para quem observa o inimigo.
 
 **Saiu**
 - O nome da obra na origem do poder, na ficha: agora aparece o nome da cultura.
+- Talento sorteado e dom de nascença em campanha nova.
+- Prazo de cenas no arco 1, convites automáticos para o bando pequeno e a regra que punha o cartaz do capitão sempre acima.
+- Culpa que aparecia sem prova.
 
 ---
 

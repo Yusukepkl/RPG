@@ -27,6 +27,7 @@ nunca via o mundo andar, e quem tinha menos de três a bordo esperava para sempr
    `arcs.siege` é o porto onde o jornal o alcança, e a crise e a fuga rodam ali. `arcsPlace` devolve o lugar
    do cerco; `arcs.stage` segue sendo o lugar da tragédia. A tela não conta nada antes de o jornal chegar.
 5. **Prazos em vez de espera.** `ARC_TUNING.offPathDays` e `shortCrewDays`, com um sinal na metade.
+   (O ADR-0021 tirou `shortCrewDays`: com menos de três a bordo a catástrofe espera.)
 6. **Silêncio é escolha do jogador.** `holdStill` só roda pela opção da cena. A ação livre nunca vira recusa.
 7. **O narrador não empurra.** Regra nova em `narratorVoice.ts` e no guia. O convite de viagem fica raro para
    quem fica no porto.

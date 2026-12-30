@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // O que faltava da 0.18.0 (ADR 0021): muro de estágio, escolhas da criação, ilha que lembra, dívidas,
 // saque, derrota grande, morte de tripulante e o resto. RF_ONLY=ID[,ID] roda só esses testes.
+// RF_SHOTS=pasta grava as imagens dos testes de navegador (RF-N).
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
@@ -8,6 +9,7 @@ import assert from 'node:assert/strict';
 import { bootGameInIsolatedVm } from './update-engine.mjs';
 import { ARCS_DRIVER } from './lib/arcs-driver.mjs';
 import { FIGHT_SETUP } from './lib/fight-driver.mjs';
+import { openRealBrowser } from './lib/real-browser.mjs';
 
 const html = fs.readFileSync(path.join(process.cwd(), 'public', 'game.html'), 'utf8');
 const ONLY = (process.env.RF_ONLY || '').split(',').map(s => s.trim()).filter(Boolean);
@@ -405,6 +407,102 @@ t('RF-33 até duas pessoas da mesma classe no bando, e nunca a mesma subclasse',
     return { two: crewCompositionCheck(list, P('combatente', c[1])).ok, same: crewCompositionCheck(list, P('combatente', c[0])).ok, three: crewCompositionCheck(list.concat(P('combatente', c[1])), P('combatente', c[2])).ok };`);
   assert.deepEqual(r, { two: true, same: false, three: false });
 });
+
+// ---- No celular (390 x 844): cada item visto e tocado na tela ----
+
+const SHOTS = process.env.RF_SHOTS || '';
+/**
+ * Abre o jogo limpo, monta a situação com `code` (que desenha a tela e devolve dados), confere largura e erros e fotografa `target`.
+ * @param {string} name @param {string} code @param {string} target expressão que acha o elemento da foto
+ * @param {(r: any) => void} check @param {{crew?: string, fresh?: boolean}} [o] fresh: sem campanha montada
+ */
+async function phone(name, code, target, check, o = {}) {
+  if (ONLY.length && !ONLY.some(id => name.startsWith(id))) return;
+  total += 1;
+  let browser = null;
+  try {
+    browser = await openRealBrowser();
+    const { page } = browser;
+    await page.size(390, 844, true);
+    await page.openGame();
+    if (!o.fresh) { await page.eval(ARCS_DRIVER); await page.eval(FIGHT_SETUP(o.crew)); }
+    const r = await page.eval(`(async () => {
+      const until = async (f) => { for (let i = 0; i < 100; i++) { const v = f(); if (v) return v; await new Promise(ok => setTimeout(ok, 50)); } throw new Error('não apareceu: ' + f); };
+      /** O menor elemento visível da aba com esse texto. */
+      const seek = (tab, re) => until(() => { document.querySelectorAll('#tab-' + tab + ' details').forEach(d => { d.open = true; }); const all = [...document.querySelectorAll('#tab-' + tab + ' *')].filter(x => re.test(x.textContent) && x.getBoundingClientRect().height); const el = all[all.length - 1]; if (el) el.id = 'foto'; return el; });
+      const show = (tab) => { if (tab === 'jogar') renderJogar(); jumpToTab(tab); };
+      const tap = async (type) => { const n = state.meta.sceneNumber; const op = state.currentScene.options.find(x => x.engineAction && x.engineAction.type === type); if (!op) throw new Error('sem a escolha ' + type + ': ' + state.currentScene.options.map(x => x.label).join(' | ')); const b = await until(() => document.querySelector('[data-opt="' + op.id + '"]')); const box = b.closest('details'); if (box) box.open = true; b.click(); await until(() => state.meta.sceneNumber !== n); return op.label; };
+      const offer = async (type, max) => { for (let i = 0; i < max; i++) { const op = state.currentScene.options.find(x => x.engineAction && x.engineAction.type === type); if (op) return op.label; scene({}); } throw new Error('a cena não ofereceu ' + type); };
+      ${code}
+    })()`);
+    check(r);
+    assert.ok(await page.eval('document.documentElement.scrollWidth - innerWidth') <= 0, 'sobra de largura');
+    assert.deepEqual(page.exceptions, [], 'sem erro na página');
+    if (SHOTS) {
+      await page.send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 2, mobile: true });
+      await page.eval(`new Promise(ok => { const b = document.getElementById('toast-box'); if (b) b.innerHTML = ''; document.querySelectorAll('#cena-decisao details').forEach(d => { d.open = true; }); ${target}.scrollIntoView({ block: 'start', behavior: 'instant' }); window.scrollBy({ top: -80, behavior: 'instant' }); setTimeout(ok, 500); })`);
+      const shot = await page.send('Page.captureScreenshot', { format: 'png' });
+      fs.writeFileSync(path.join(SHOTS, name.split(' ')[1].replace(':', '') + '.png'), Buffer.from(shot.data, 'base64'));
+    }
+    passed += 1;
+    console.log('PASS:', name);
+  } catch (e) {
+    console.log('FAIL:', name);
+    console.log('  ->', e && e.stack ? e.stack.split('\n').slice(0, 12).join('\n') : e);
+  } finally {
+    if (browser) browser.close();
+  }
+}
+const SCENE = "document.getElementById('cena-atual')";
+
+await phone('RF-N01 01-criacao-ritmo: a escolha é tocada na criação e vai para o save', `
+  document.getElementById('init-cap-only').value = 'Nara Quilha';
+  document.querySelector('details[data-fold="ritmo"] summary').click(); document.querySelector('input[name="init-pace"][value="bem_lento"]').click(); (await until(() => document.getElementById('init-crew-death'))).click();
+  const d = await until(() => { const x = document.querySelector('details[data-fold="ritmo"]'); return x && /pode morrer/.test(x.querySelector('summary').textContent) && x; });
+  return { name: document.getElementById('init-cap-only').value, title: d.querySelector('summary').textContent, open: d.open, small: [...d.querySelectorAll('label')].filter(l => l.getBoundingClientRect().height < 44).length };`,
+'document.querySelector(\'details[data-fold="ritmo"]\')', (r) => {
+  assert.deepEqual([r.name, r.open, r.small], ['Nara Quilha', true, 0]); assert.match(r.title, /Bem lento, tripulante pode morrer/);
+}, { fresh: true });
+
+await phone('RF-N02 02-muro-na-ficha: a ficha diz o que falta para passar do muro', `${WALL}
+  wall('haki', 1); UVP_POWER_ENGINE.trainSystem('haki', 't'); selectedCrewSheetName = 'Rui Maré'; show('tripulacao');
+  return (await seek('tripulacao', /Sozinho ele não passa daqui/)).textContent;`,
+"document.getElementById('foto').parentElement", (r) => assert.match(r, /Sozinho ele não passa daqui/));
+
+await phone('RF-N03 03-ilha-lembra: a ilha que sofreu com o bando cobra mais caro e diz por quê', `${ISLE}
+  rep(-60); UVP_LIVING_WORLD.recordDeed({ kind: 'ataque-civis', code: state.islandCode, key: 'foto', rank: 'D' }); show('local');
+  return { text: (await seek('local', /Portas fechadas|Cobram caro/)).textContent, mult: price() };`,
+"document.getElementById('foto').parentElement", (r) => { assert.ok(r.text.length > 20); assert.ok(r.mult > 1.2, JSON.stringify(r)); });
+
+await phone('RF-N04 04-divida: pegar dinheiro com gente perigosa mostra quem emprestou e o prazo', `${DEBT}
+  lawless(); show('local'); const b = await until(() => document.getElementById('btn-take-loan')); const box = b.closest('details'); if (box) box.open = true; b.click(); await until(() => state.debts.length === 1);
+  const who = state.npcs.find(n => n.id === state.debts[0].lenderId).name; return { who, text: (await seek('local', new RegExp('emprest.*' + who + '|' + who + '.*(dia|prazo)', 's'))).textContent };`,
+"document.getElementById('foto').parentElement", (r) => assert.ok(r.text.includes(r.who)));
+
+await phone('RF-N05 05-mercante: no mar, a cena oferece o saque e o toque abre a luta', `${RAID}
+  toSea(); prey(); const label = await offer('raid_merchant', 12); show('jogar'); await tap('raid_merchant'); const cs = state.currentScene.combatState; return { label, fight: Boolean(cs && cs.active) };`,
+SCENE, (r) => { assert.match(r.label, /mercante|carga|Saquear/i); assert.ok(r.fight); });
+
+await phone('RF-N06 06-prisao: preso, o capitão só tem as saídas da cela', `${BIG}
+  T.poster(3000000); fall('prisao'); scene({ engineAction: { type: 'jail_act', choice: 'plano' } }); show('jogar'); return state.currentScene.options.map(x => x.engineAction.type);`,
+SCENE, (r) => assert.ok(r.length >= 3 && r.every(x => x === 'jail_act'), JSON.stringify(r)));
+
+await phone('RF-N07 07-risco-de-morte: a cena avisa antes e oferece salvar', `${DEATH}
+  risk(true); T.set('PLAYER', 100); T.set(T.foe.id, 100); T.scene({ type: 'combat_guard' }); show('jogar'); const o = state.currentScene.options.find(x => x.engineAction.type === 'combat_save'); return { label: o && o.label, board: (document.getElementById('cena-luta-risco') || { textContent: '' }).textContent };`,
+"document.getElementById('cena-luta')", (r) => { assert.match(r.label || '', /dali/); assert.match(r.board, /pode morrer aqui/); }, { crew: "['combatente', 'navegador']" });
+
+await phone('RF-N08 08-luto: o bando enterra quem perdeu, e a tela da tripulação guarda o nome', `${DEATH}
+  risk(true); hold(); hold(); hold(); T.go({ act: 'fugir' }); T.set('PLAYER', 100); T.tx(() => { state.injuries = []; }); scene({}); show('jogar'); await tap('crew_funeral'); show('tripulacao');
+  return (await until(() => document.getElementById('trip-memorial'))).textContent;`,
+"document.getElementById('trip-memorial')", (r) => { assert.match(r, /luto por/); assert.match(r, /Enterro no dia/); }, { crew: "['combatente', 'navegador']" });
+
+await phone('RF-N09 09-duelo: o duelo com o capitão rival abre a luta só dos dois', `${DUEL}
+  T.scene({ type: 'rival_duel' }); show('jogar'); const cs = state.currentScene.combatState; return { on: Boolean(cs && cs.active && cs.defenderId === cap()), text: document.getElementById('cena-luta').textContent };`,
+SCENE, (r) => assert.ok(r.on && r.text.length > 20));
+
+await phone('RF-N10 10-assento: quem encontra o dono de um assento em casa pode desafiar', `${DEBT}
+  const code = ALL_ISLANDS.filter(i => ['Novo Mundo', 'Grand Line'].includes(regionOfPlace(i))).map(i => i.code).find(c => { H.go(c); return UVP_LIVING_WORLD.seatHere(); }); H.go(code); const label = await offer('seat_challenge', 8); show('jogar'); await until(() => { const b = [...document.querySelectorAll('[data-opt]')].find(x => x.textContent.includes(label)); if (b) b.id = 'foto'; return b; }); return label;`,
+"document.getElementById('foto')", (r) => assert.match(r, /^Desafiar /));
 
 // FIM DOS TESTES
 

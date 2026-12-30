@@ -1,6 +1,6 @@
 # ADR-0012: Poder por cultura, com vias, viradas e raridade real
 
-- **Status:** Accepted (2026-12-23)
+- **Status:** Accepted (2026-12-23); talento, dom de nascença e viradas trocados pelo ADR-0021
 - **Contexto:** item 1 da fila do `PROGRESSO.md`. Regras em `design/gdd/poder-por-cultura.md`. Depende do ADR-0006
   (motores) e do ADR-0010 (culturas). O número 0011 fica para as imagens (PR 56).
 
