@@ -140,7 +140,6 @@ const CREW_ACT_TUNING = Object.freeze({
   betWinPct: 45,
   /** Só aposta quando o cofre aguenta esta quantidade de apostas. */
   betReserve: 10,
-  lifePct: 45,
   watchHeat: 1,
   tensionPerDefiance: 6,
   tensionCalm: 1
@@ -735,6 +734,8 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   crew_act: { label: 'Tratar de um assunto do bando', outside: true },
   crew_lesson: { label: 'Pedir que um treine o outro', outside: true, once: 'dia' },
   crew_fruit: { label: 'Decidir o destino da fruta', outside: true },
+  crew_fire: { label: 'Sentar para conversar de noite', outside: true },
+  crew_shift: { label: 'Mudar a escala de bordo' },
   crew_school: { label: 'Pedir um mestre para alguém do bando', port: true },
   // Investigação, convívio e oficina de bordo
   social_act: { label: 'Conversar e fazer favores', outside: true },
@@ -2888,9 +2889,9 @@ const BATTLE_GOALS = Object.freeze({
 
 /** O que se vê cada tripulante fazer na rodada. {foe} = inimigo, {cap} = capitão. */
 const CREW_ROUND_ACTS = Object.freeze({
-  golpe: Object.freeze({ mark: 'Ataque', lines: Object.freeze(['acerta {foe} pelo lado que ninguém olhava', 'entra na briga sem pedir licença e bate em {foe}', 'faz {foe} dividir a atenção e cobra por isso', 'acha uma brecha e bate em {foe} antes de ela fechar']) }),
-  cobrir: Object.freeze({ mark: 'Proteção', lines: Object.freeze(['se mete entre {foe} e {cap}', 'fecha a passagem com o corpo, e {foe} precisa dar a volta', 'puxa {cap} pela gola no segundo certo']) }),
-  distrair: Object.freeze({ mark: 'Distração', lines: Object.freeze(['grita e atira o que tem na mão, e {foe} vira o rosto', 'dá a volta por trás e obriga {foe} a contar gente', 'chuta uma caixa no caminho de {foe}']) }),
+  golpe: Object.freeze({ mark: 'Ataque', lines: Object.freeze(['acerta {foe} pelo lado que ninguém olhava', 'entra na briga sem pedir licença e bate em {foe}', 'faz {foe} dividir a atenção e cobra por isso', 'acha uma brecha e bate em {foe} antes de ela fechar', 'espera {foe} respirar e bate nessa hora', 'acerta o joelho de {foe} e pede desculpa por hábito', 'entra por baixo da guarda de {foe}', 'bate em {foe} e já está longe quando vem o troco']) }),
+  cobrir: Object.freeze({ mark: 'Proteção', lines: Object.freeze(['se mete entre {foe} e {cap}', 'fecha a passagem com o corpo, e {foe} precisa dar a volta', 'puxa {cap} pela gola no segundo certo', 'segura o braço de {foe} o bastante para {cap} sair dali', 'toma o lugar de {cap} e aguenta o tranco']) }),
+  distrair: Object.freeze({ mark: 'Distração', lines: Object.freeze(['grita e atira o que tem na mão, e {foe} vira o rosto', 'dá a volta por trás e obriga {foe} a contar gente', 'chuta uma caixa no caminho de {foe}', 'chama {foe} pelo nome errado, três vezes', 'aponta para trás de {foe}, onde não há ninguém', 'assobia bem no ouvido de {foe} e sai correndo', 'imita a voz de {foe} até alguém rir']) }),
   tratar: Object.freeze({ mark: 'Cuidado', lines: Object.freeze(['aperta um pano no corte de {cap} entre um golpe e outro', 'amarra o braço de {cap} com três voltas e um nó, sem parar de andar']) }),
   animar: Object.freeze({ mark: 'Ânimo', lines: Object.freeze(['puxa uma cantiga no meio do barulho, e o bando respira junto', 'bate o ritmo na madeira, e quem ia recuar fica']) }),
   hesitar: Object.freeze({ mark: 'Medo', lines: Object.freeze(['olha para {foe} e não sai do lugar', 'levanta a mão e não completa o gesto', 'dá um passo para trás e finge que era de propósito']) }),

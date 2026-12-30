@@ -51,6 +51,12 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
   pressão, um tipo de cada vez.
 - Fruta do Diabo achada na história, rara, com escolha na cena: alguém confia e come, perdendo o mar para sempre, ou ela é vendida ou jogada fora.
 - Gente forte pede prova ou favor antes de entrar no bando, e alguns recusam.
+- Vida a bordo: cada tripulante tem passado e sonho, contados aos poucos na fogueira. Ajudar o sonho aproxima; o do capitão, dito uma vez, combina com uns e
+  bate com outros.
+- Um momento entre dois tripulantes em toda cena, com falas por classe e romance em cinco etapas, só entre adultos.
+- Moral baixa cobra: briga, gente que foge no porto e motim, que se responde dividindo, falando ou enfrentando.
+- Quem perde a confiança ou quer outra coisa do mar avisa, se despede e vai; quem saiu em paz escreve e pode voltar.
+- Escala de vigia, cozinha e leme: mão certa ajuda, mão errada estraga. Cozinheiro, médico e carpinteiro contam no dia comum.
 
 **Saiu**
 - O nome da obra na origem do poder, na ficha: agora aparece o nome da cultura.
