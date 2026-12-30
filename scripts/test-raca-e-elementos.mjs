@@ -16,6 +16,7 @@ import { openRealBrowser } from './lib/real-browser.mjs';
 
 const html = fs.readFileSync(path.join(process.cwd(), 'public', 'game.html'), 'utf8');
 const ONLY = (process.env.RE_ONLY || '').split(',').map(s => s.trim()).filter(Boolean);
+const ELEMENT_IDS_T = ['fogo', 'agua', 'gelo', 'raio', 'vento', 'terra', 'luz', 'sombra'];
 const HUMAN = 'COR-RAC-01', CORAL = 'COR-RAC-02', WING = 'COR-RAC-03', FUR = 'COR-RAC-04', GIANT = 'COR-RAC-05', CLAY = 'SEL-RAC-04';
 
 /** Jogo novo na VM. start: null só abre; objeto começa a campanha de luta com essas escolhas. */
@@ -144,11 +145,13 @@ await t('RE-09 códex: todo elemento de técnica, caminho e fruta existe na tabe
   });
 });
 
-await t('RE-10 tabela: nada zera, fraqueza e resistência são espelho, e a natureza da energia continua mandando', () => {
+await t('RE-10 tabela de tipos: nada zera, todo elemento fere bem algum e é aguentado por algum, e a natureza da energia continua mandando', () => {
   const r = run(`const all = ELEMENT_IDS.flatMap(a => ELEMENT_IDS.concat([null, 'lixo']).map(b => [a, b, elementEdge(a, b)])); const m = ELEMENT_IDS.map(id => [id, elementMatchups(id)]);
     const P = UVP_POWER_ENGINE; const hit = (el, d) => P.resolveInteraction({ systemId: 'haki', nature: 'FISICO', element: el, defenderNature: 'FISICO', defenderElement: d }).multiplier; return { all, m, base: hit(null, 'fogo'), strong: hit('agua', 'fogo'), weak: hit('vento', 'fogo') };`);
   r.all.forEach(([a, b, v]) => assert.ok([0.75, 1, 1.25].includes(v), `${a}>${b}: ${v}`));
-  r.all.filter(x => x[2] > 1 && !['luz', 'sombra'].includes(x[0])).forEach(([a, b]) => assert.equal(r.all.find(y => y[0] === b && y[1] === a)[2], 0.75));
+  ELEMENT_IDS_T.forEach(a => { const row = r.all.filter(x => x[0] === a && ELEMENT_IDS_T.includes(x[1])); assert.ok(row.some(x => x[2] > 1) && row.some(x => x[2] < 1), a + ': fere bem algum e é aguentado por algum'); });
+  assert.equal(r.all.find(x => x[0] === 'luz' && x[1] === 'sombra')[2], 1.25); assert.equal(r.all.find(x => x[0] === 'sombra' && x[1] === 'luz')[2], 1.25);
+  [['fogo', 'gelo'], ['gelo', 'agua'], ['agua', 'fogo'], ['terra', 'raio'], ['raio', 'agua']].forEach(([a, b]) => assert.equal(r.all.find(x => x[0] === a && x[1] === b)[2], 1.25, a + '>' + b));
   r.m.forEach(([id, m]) => assert.ok(m.weakTo.length >= 1 && m.weakTo.length <= 3, id));
   assert.ok(Math.abs(r.strong / r.base - 1.25) < 0.01 && Math.abs(r.weak / r.base - 0.75) < 0.01, JSON.stringify(r));
 });
@@ -159,7 +162,7 @@ const PICK = `T.stage(3); const tech = UVP_POWER_ENGINE.combatTechniques().find(
   const power = (el, patch) => { T.element(el); T.stage(3); T.set(T.foe.id, 200); T.set('PLAYER', 100); T.fight(Object.assign({ habit: {}, intent: 'golpe', foeOpen: false }, patch)); return T.many({ powerTechniqueId: tech.id }, 60).filter(o => o.element); };`;
 
 await t('RE-11 golpe do capitão: contra o elemento fraco rende mais, contra o que resiste rende menos, e nunca zera; técnica que não fere não conta elemento', () => {
-  const r = run(`${PICK} const avg = (l) => mean(l.map(dealt)); const a = power('fogo'), b = power('vento'), c = power('terra'); return { fire: avg(a), none: avg(b), earth: avg(c), edge: [a[0].element, c[0].element], min: Math.min(...c.map(dealt)), step: (T.element('fogo'), T.stage(3), T.fight({ habit: {} }), T.many({ powerTechniqueId: 'CHK-60' }, 5).some(o => o.element)) };`, WATER);
+  const r = run(`${PICK} const avg = (l) => mean(l.map(dealt)); const a = power('fogo'), b = power('raio'), c = power('vento'); return { fire: avg(a), none: avg(b), earth: avg(c), edge: [a[0].element, c[0].element], min: Math.min(...c.map(dealt)), step: (T.element('fogo'), T.stage(3), T.fight({ habit: {} }), T.many({ powerTechniqueId: 'CHK-60' }, 5).some(o => o.element)) };`, WATER);
   assert.ok(r.fire > r.none && r.none > r.earth, JSON.stringify(r));
   assert.ok(r.min > 0);
   assert.equal(r.step, false, 'Névoa Baixa só ajuda a se mexer');
@@ -177,11 +180,11 @@ await t('RE-12 lugar e tempo: a chuva segura o fogo e ajuda a água; o teto vale
 
 await t('RE-13 golpe do inimigo: pega mais em quem é fraco ao elemento, menos em quem aguenta, dentro do teto da rodada', () => {
   const code = `T.seek(s => s.ground === 'mata' && !s.goal && !s.skies.length); const at = (el) => { T.element(el); T.set(T.foe.id, 100); T.set('PLAYER', 100); T.fight({ intent: 'golpe', habit: {}, captainOpen: false }); const l = T.many({ act: 'guarda' }, 80).concat(T.many({}, 80)).filter(o => o.foeElement); return { mult: l.length ? l[0].foeElement.mult : null, hit: mean(l.map(taken)) }; };
-    return { el: state.captainCanon.element, terra: at('terra'), fogo: at('fogo'), max: COMBAT_ROUND.foeTurn.maxMult };`;
+    return { el: state.captainCanon.element, raio: at('raio'), fogo: at('fogo'), max: COMBAT_ROUND.foeTurn.maxMult };`;
   const r = run(code, WATER);
   assert.equal(r.el, 'agua');
-  assert.ok(r.terra.mult > 1 && r.fogo.mult < 1, JSON.stringify(r));
-  assert.ok(r.terra.hit > r.fogo.hit, JSON.stringify(r));
+  assert.ok(r.raio.mult > 1 && r.fogo.mult < 1, JSON.stringify(r));
+  assert.ok(r.raio.hit > r.fogo.hit, JSON.stringify(r));
   const coral = run(code, Object.assign({ race: CORAL }, WATER));
   assert.ok(coral.fogo.mult > r.fogo.mult, 'fogo dói mais no Coralino: ' + JSON.stringify(coral));
 });
@@ -189,17 +192,17 @@ await t('RE-13 golpe do inimigo: pega mais em quem é fraco ao elemento, menos e
 await t('RE-14 observar: o elemento só aparece depois de lido, com o que fere mais e menos; sem poder, "nenhum"', () => {
   const r = run(`T.element('fogo'); T.seek(s => !s.skies.length && !s.goal); T.fight({ read: 0 }); const blind = F.roundChoices(T.foe.id).sight; const hidden = JSON.stringify(state.currentScene || {}); let o = null; for (let i = 0; i < 4 && !(o && o.sight.element); i++) { T.set('PLAYER', 100); o = T.go({ act: 'observar' }); } const seen = o.sight.element; T.element(null); return { blind: blind.element, here: blind.here, seen, none: F.roundChoices(T.foe.id).sight.element };`, WATER);
   assert.equal(r.blind, null);
-  assert.deepEqual([r.seen.id, r.seen.weakTo, r.seen.resists], ['fogo', ['agua'], ['gelo', 'vento']]);
+  assert.deepEqual([r.seen.id, r.seen.weakTo, r.seen.resists], ['fogo', ['agua', 'terra'], ['fogo', 'gelo', 'vento', 'luz']]);
   assert.deepEqual([r.none.id, r.none.weakTo, r.none.onMe], [null, [], 1]);
 });
 
 await t('RE-15 cena: o elemento entra na prosa sem número e na conta com motivo, sem marca de texto sobrando', () => {
   const r = run(`${PICK} const out = []; const skies = ['', 'chuva', 'neblina', 'frio', 'calor', 'vento', 'noite'];
-    ['fogo', 'terra', 'vento', null].forEach(el => { for (let i = 0; i < 6; i++) { T.element(el); T.stage(3); T.set(T.foe.id, 100); T.set('PLAYER', 100); if (state.enginesV6.combat.fight) T.fight({ foeOpen: false, intent: 'golpe', goal: null }); const s = T.scene({ type: 'combat', powerTechniqueId: tech.id }); out.push([el, s.paragraphs.map(p => p.text).join(' '), (s.mechanicalNotes || []).join(' ')]); } });
+    ['fogo', 'vento', 'raio', null].forEach(el => { for (let i = 0; i < 6; i++) { T.element(el); T.stage(3); T.set(T.foe.id, 100); T.set('PLAYER', 100); if (state.enginesV6.combat.fight) T.fight({ foeOpen: false, intent: 'golpe', goal: null }); const s = T.scene({ type: 'combat', powerTechniqueId: tech.id }); out.push([el, s.paragraphs.map(p => p.text).join(' '), (s.mechanicalNotes || []).join(' ')]); } });
     return out;`, WATER);
   const of = (el) => r.filter(x => x[0] === el);
   assert.ok(of('fogo').some(x => /Água contra fogo: o golpe rende mais/.test(x[2])), of('fogo').map(x => x[2]).join('\n'));
-  assert.ok(of('terra').some(x => /Água contra terra: o golpe rende menos/.test(x[2])));
+  assert.ok(of('vento').some(x => /Água contra vento: o golpe rende menos/.test(x[2])));
   assert.ok(of('fogo').some(x => /chia e some em vapor|a chama se afoga/.test(x[1])), of('fogo').map(x => x[1]).join('\n'));
   assert.ok(!r.some(x => /\{\w+\}|undefined|null|NaN|×/.test(x[1])), 'marca sobrando na prosa');
 });

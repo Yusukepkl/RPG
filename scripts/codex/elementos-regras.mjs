@@ -1,15 +1,17 @@
 // O elemento que o códex conta em prosa, para as técnicas dos caminhos e para as Frutas do Diabo.
 // As técnicas com `element` escrito na ficha ficam como estão; as das 12 culturas têm o elemento em tecnicas-regras.mjs.
-// Só entra aqui o que o nome ou a descrição do códex diz com todas as letras. Na dúvida, a técnica ou a fruta fica sem elemento.
+// Entra aqui o que o nome ou a descrição do códex diz. As 10 técnicas e 10 frutas que ainda ficavam sem elemento foram definidas em 30/12
+// (pedido do Jhon: "define no codex"), pelo que o texto de cada uma descreve.
 // Elementos: ELEMENTOS, abaixo. A tabela de quem vence quem mora no jogo (ELEMENT_TABLE, em 02).
 
 export const ELEMENTOS = ['fogo', 'agua', 'gelo', 'raio', 'vento', 'terra', 'luz', 'sombra'];
 
 /** Técnicas dos caminhos (POWER_PATHS), por código. */
 const TECNICAS = {
-  luz: ['REI-30', 'REI-31', 'REI-32', 'REI-50', 'REI-51', 'KIX-21', 'MUT-31', 'MUT-33'],
-  sombra: ['JJK-50', 'JJK-51', 'JJK-53'],
-  raio: ['JJK-52', 'NEN-30', 'NEN-32']
+  luz: ['REI-30', 'REI-31', 'REI-32', 'REI-33', 'REI-50', 'REI-51', 'KIX-21', 'KIX-51', 'MUT-31', 'MUT-33'],
+  sombra: ['JJK-50', 'JJK-51', 'JJK-53', 'CHK-74', 'REI-61'],
+  raio: ['JJK-52', 'NEN-30', 'NEN-32', 'MUT-30'],
+  fogo: ['CHK-83']
 };
 
 /** Escritas como água quando o jogo ainda não tinha gelo; o texto delas fala de geada, inverno e cais congelado. */
@@ -20,11 +22,12 @@ const FRUTAS = {
   fogo: [
     'da Chama', 'do Magma', 'da Chama Carmesim', 'do Fogo Azul Fantasma', 'da Chama Branca', 'da Escória de Magma', 'da Nuvem de Brasas', 'do Carvão Vivo', 'do Sopro de Brasa',
     'da Forja Estelar', 'do Fogo-Fátuo', 'da Onda de Calor', 'do Plasma Solar', 'da Fuligem Ardente', 'do Calor', 'da Chama Interior', 'Pinhão de Escória Rubra',
-    'do Cão, Modelo Kitsune de Nove Chamas', 'do Pássaro, Modelo Vermilion Suzaku', 'do Boi, Modelo Minotauro de Magma', 'do Humano, Modelo Ifrit de Carvão', 'do Dragão, Modelo Dragão das Cinzas'
+    'do Cão, Modelo Kitsune de Nove Chamas', 'do Pássaro, Modelo Vermilion Suzaku', 'do Boi, Modelo Minotauro de Magma', 'do Humano, Modelo Ifrit de Carvão', 'do Dragão, Modelo Dragão das Cinzas',
+    'da Miragem Térmica', 'do Vapor Carmesim', 'do Pássaro, Modelo Fênix de Brasas Verdes'
   ],
   gelo: [
     'do Gelo', 'da Geada Fina', 'da Geada Eterna', 'do Orvalho Ártico', 'do Granizo Negro', 'da Nevasca Negra', 'do Gelo Abissal', 'da Neve', 'Sorva de Banco Frio',
-    'do Cão, Modelo Fenrir do Abismo', 'do Cão, Modelo Okuchi no Makami', 'do Pássaro, Modelo Hraesvelgr Ártico', 'do Macaco, Modelo Wendigo Glacial'
+    'do Cão, Modelo Fenrir do Abismo', 'do Cão, Modelo Okuchi no Makami', 'do Pássaro, Modelo Hraesvelgr Ártico', 'do Macaco, Modelo Wendigo Glacial', 'da Neve Ardente'
   ],
   raio: [
     'do Trovão', 'do Raio Negro', 'do Trovão Seco', 'da Faísca Iônica', 'da Tempestade Seca', 'do Relâmpago', 'do Cão, Modelo Raiju Relâmpago', 'do Pássaro, Modelo Thunderbird Azul',
@@ -36,10 +39,11 @@ const FRUTAS = {
   ],
   terra: [
     'da Areia', 'da Areia Dourada', 'da Areia Férrica', 'do Pó Fóssil', 'do Calcário Fluido', 'da Tempestade de Quartzo', 'do Silício Vivo', 'da Pedra', 'da Rocha Dura', 'Noz de Grão Seco',
-    'da Tartaruga, Modelo Tartaruga de Basalto', 'do Humano, Modelo Gigante de Basalto', 'do Humano, Modelo Djinn da Areia Quente', 'do Cão, Modelo Anúbis Sombrio'
+    'da Tartaruga, Modelo Tartaruga de Basalto', 'do Humano, Modelo Gigante de Basalto', 'do Humano, Modelo Djinn da Areia Quente', 'do Cão, Modelo Anúbis Sombrio',
+    'da Cinza Vulcânica', 'da Fumaça de Basalto', 'da Poeira de Obsidiana', 'do Pântano'
   ],
-  agua: ['da Água Mineralizada', 'da Névoa de Cobalto'],
-  luz: ['da Luz', 'da Luz Refratada', 'da Luz Lunar', 'da Centelha Nova', 'da Aurora Boreal', 'Caju do Feixe Reto', 'do Pássaro, Modelo Yatagarasu Solar'],
+  agua: ['da Água Mineralizada', 'da Névoa de Cobalto', 'da Névoa Fervente'],
+  luz: ['da Luz', 'da Luz Refratada', 'da Luz Lunar', 'da Centelha Nova', 'da Aurora Boreal', 'Caju do Feixe Reto', 'do Pássaro, Modelo Yatagarasu Solar', 'do Gato, Modelo Pantera Astral'],
   sombra: [
     'da Escuridão', 'da Sombra Primordial', 'do Eclipse', 'da Sombra', 'do Peso de Sombra', 'da Sombra Sólida', 'da Cortina', 'Cacau do Rastro Roubado', 'Ginja do Breu Faminto', 'do Urso, Modelo Urso do Eclipse'
   ]
