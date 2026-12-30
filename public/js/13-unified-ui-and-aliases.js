@@ -12,11 +12,11 @@
   // 1. REGISTRO OFICIAL DE NOMENCLATURA & ALIASES RETROCOMPATÍVEIS
   // ---------------------------------------------------------------------------
   const PILLAR_ROUTES = Object.freeze({
-    jogar: { pillar: 'jogar', label: 'Jogar', defaultTab: 'jogar', tabs: ['jogar', 'local'] },
-    campanha: { pillar: 'campanha', label: 'Missões', defaultTab: 'missoes', tabs: ['missoes'] },
-    mundo: { pillar: 'mundo', label: 'Mundo', defaultTab: 'mundo', tabs: ['mundo'] },
+    jogar: { pillar: 'jogar', label: 'Aventura', defaultTab: 'jogar', tabs: ['jogar', 'local'] },
+    campanha: { pillar: 'campanha', label: 'Diário', defaultTab: 'missoes', tabs: ['missoes'] },
+    mundo: { pillar: 'mundo', label: 'Mapa', defaultTab: 'mundo', tabs: ['mundo'] },
     tripulacao: { pillar: 'tripulacao', label: 'Bando', defaultTab: 'tripulacao', tabs: ['tripulacao'] },
-    poderes: { pillar: 'poderes', label: 'Poderes', defaultTab: 'poderes', tabs: ['poderes'] },
+    poderes: { pillar: 'poderes', label: 'Capitão', defaultTab: 'poderes', tabs: ['poderes'] },
     enciclopedia: { pillar: 'enciclopedia', label: 'Códex', defaultTab: 'codex', tabs: ['codex', 'dossie', 'banco', 'mecanicas'] },
     mesa: { pillar: 'mesa', label: 'Mesa', defaultTab: 'mesa', tabs: ['mesa'] }
   });
@@ -474,6 +474,33 @@
       redraw();
     };
   }
+
+  // ---------------------------------------------------------------------------
+  // Menu do celular (redesign de 30/12): o que ficava no topo (som, busca, opções) e as abas que saíram do
+  // rodapé (Códex, Pessoas e, no modo mestre, a Mesa) ficam atrás de um botão só.
+  // ---------------------------------------------------------------------------
+  const MENU_ITEMS = Object.freeze([
+    { key: 'som', icon: 'volume-2', label: () => { const b = document.getElementById('btn-sound-top'); return b && b.getAttribute('aria-pressed') === 'false' ? 'Ligar o som' : 'Desligar o som'; }, run: () => document.getElementById('btn-sound-top').click() },
+    { key: 'buscar', icon: 'search', label: () => 'Buscar no jogo', run: () => document.getElementById('btn-top-qf').click() },
+    { key: 'codex', icon: 'book-open', label: () => 'Códex', run: () => jumpToTab('codex') },
+    { key: 'pessoas', icon: 'contact', label: () => 'Pessoas que você conhece', run: () => jumpToTab('dossie') },
+    { key: 'opcoes', icon: 'settings', label: () => 'Opções e campanhas salvas', run: () => document.getElementById('btn-options').click() },
+    { key: 'mesa', icon: 'sliders-horizontal', gm: true, label: () => 'Mesa do mestre', run: () => jumpToTab('mesa') }
+  ]);
+
+  function openGameMenu() {
+    const items = MENU_ITEMS.filter(it => !it.gm || document.body.classList.contains('uvp-gm-mode'));
+    openModal('Menu', '<div class="uvp-menu-list">' + items.map(it =>
+      '<button type="button" class="uvp-menu-item" data-menu="' + it.key + '"><i data-lucide="' + it.icon + '" aria-hidden="true"></i><span>' + escHtml(it.label()) + '</span></button>'
+    ).join('') + '</div>');
+    document.querySelectorAll('#modal-body [data-menu]').forEach(btn => btn.addEventListener('click', () => {
+      const it = MENU_ITEMS.find(x => x.key === btn.dataset.menu);
+      document.getElementById('modal-close').click();
+      if (it) it.run();
+    }));
+  }
+  const menuBtn = document.getElementById('btn-menu');
+  if (menuBtn) menuBtn.addEventListener('click', openGameMenu);
 
   window.UVP_UNIFIED_PANELS = Object.freeze({
     version: '1.0.0',

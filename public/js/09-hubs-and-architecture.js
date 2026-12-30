@@ -3031,39 +3031,39 @@
   const PILLARS = Object.freeze([
     {
       id: 'jogar',
-      label: 'Jogar',
-      icon: 'swords',
+      label: 'Aventura',
+      icon: 'ship-wheel',
       desc: 'Sessão ativa, narrativa e local atual',
       defaultTab: 'jogar',
       subtabs: [
         { tab: 'jogar', label: 'Cena' },
-        { tab: 'local', label: 'Onde estou' }
+        { tab: 'local', label: 'A ilha' }
       ]
     },
     {
       id: 'campanha',
-      label: 'Missões',
-      icon: 'scroll-text',
+      label: 'Diário',
+      icon: 'book-marked',
       desc: 'Missões, contratos e progressão',
       defaultTab: 'missoes',
       subtabs: [
-        { tab: 'missoes', label: 'Missões e Contratos' }
+        { tab: 'missoes', label: 'Missões, cartazes e dívidas' }
       ]
     },
     {
       id: 'mundo',
-      label: 'Mundo',
+      label: 'Mapa',
       icon: 'map',
       desc: 'Mapa, ' + ISLANDS_TOTAL.toLocaleString('pt-BR') + ' ilhas, rotas e facções vivas',
       defaultTab: 'mundo',
       subtabs: [
-        { tab: 'mundo', label: 'Atlas, Ilhas e Facções' }
+        { tab: 'mundo', label: 'Mapa e notícias' }
       ]
     },
     {
       id: 'tripulacao',
       label: 'Bando',
-      icon: 'anchor',
+      icon: 'users',
       desc: 'Capitão, equipe, vozes e navio',
       defaultTab: 'tripulacao',
       subtabs: [
@@ -3072,12 +3072,12 @@
     },
     {
       id: 'poderes',
-      label: 'Poderes',
-      icon: 'zap',
+      label: 'Capitão',
+      icon: 'star',
       desc: 'Bancos independentes ligados por contrato',
       defaultTab: 'poderes',
       subtabs: [
-        { tab: 'poderes', label: 'Sistemas & Matriz de Relações' }
+        { tab: 'poderes', label: 'Poderes do capitão' }
       ]
     },
     {
