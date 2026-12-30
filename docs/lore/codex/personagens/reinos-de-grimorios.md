@@ -34,6 +34,7 @@ Rank: C · Região: South Blue · Papel: Cozinheira parruda que tira banquetes q
 **Trato:** Desconhecido: empurra pão quente. Aliado: repete a concha cheia. Inimigo: vira fera se derrubar a panela.
 - "Come esse bolinho antes que o salitre esfrie a casca! Depois toma o caldo que a canseira desce pelo ralo."
 - "Você acabou de pisar na cesta de pão fresco? Trata de correr mais rápido que minha colher de pau!"
+**Aparência:** Humana baixa e parruda de pele morena avermelhada, rosto redondo com covinhas fundas, cabelo preto liso preso em trança grossa debaixo de touca de brim azul, avental de lona crua salpicado de farinha sobre camisa de mangas arregaçadas, cinto largo com colher de pau e botas de sola chata.
 <!-- dados: {"_col":"NPC_BANK","_ord":53,"id":"CAN-CHARMY-PAPPITSON","name":"Lela Torresmo","aliases":[],"gender":"f","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"cozinheiro","subclass":"Combatente","crewClass":"Cozinheiro/Combatente","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":2,"rank":"C","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","cozinheiro"]} -->
 
 ## CAN-FINRAL-ROULACASE — Otávio Fresta
@@ -47,6 +48,7 @@ Rank: C · Região: West Blue · Papel: Abre passagens curtas dobrando o ar; cor
 **Trato:** Desconhecido: sorriso fácil e preço justo. Aliado: rasga o atalho na hora exata. Inimigo: recua primeiro e só volta se alguém ferir o bando.
 - "Boa maré! Quer cortar o cais inteiro sem molhar a bota? Abro a fresta agora e nem cobro caro."
 - "Calma, meu chapa, eu sou só o sujeito dos atalhos! Não precisa apontar ferro para quem já tá recuando."
+**Aparência:** Humano alto e esguio de pele clara amorenada, bigode fino bem aparado, cabelo castanho ondulado penteado de lado, camisa branca engomada de gola solta sob colete azul-ferrete com bolsos estreitos, calça cáqui sem dobra e botinas gastas de couro macio.
 <!-- dados: {"_col":"NPC_BANK","_ord":54,"id":"CAN-FINRAL-ROULACASE","name":"Otávio Fresta","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"timoneiro","subclass":"Abordador","crewClass":"Timoneiro/Abordador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","timoneiro"]} -->
 
 ## CAN-MAGNA-SWING — Zeca Tição
@@ -59,6 +61,7 @@ Rank: C · Região: West Blue · Papel: Plebeu esquentado que rebate fogo com t�
 **Trato:** Desconhecido: testa firmeza com o ombro. Aliado: companheiro barulhento e fiel. Inimigo: manda bola de piche acesa sem avisar.
 - "Sobrenome não tapa furo de casco, capitão! Aqui o respeito se ganha com calo na mão e palavra firme."
 - "Quer pisar nesse trapiche empurrando morador? Primeiro segura uma bola de piche aceso no meio do peito!"
+**Aparência:** Broquino baixo e atarracado de pele avermelhada como tijolo cozido, nariz chato, ombros de ferreiro e sobrancelhas grossas, barba ruiva rala chamuscada nas pontas, regata de algodão cru sob jaqueta de couro sem mangas cheia de marcas de brasa, cinto grosso com corrente de ferro enegrecida no antebraço e botas pesadas de biqueira de cobre.
 <!-- dados: {"_col":"NPC_BANK","_ord":55,"id":"CAN-MAGNA-SWING","name":"Zeca Tição","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"Plebeu esquentado de bastão de fogo.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
 
 ## CAN-LUCK-VOLTIA — Nino Estalo
@@ -72,6 +75,7 @@ Rank: B · Região: Grand Line · Papel: Ri no meio da pancadaria e vive caçand
 **Trato:** Desconhecido: fareja força em dois segundos. Aliado: chama para briga de treino. Inimigo: festeja como dia de feira.
 - "Ei, você parece aguentar pancada boa, topa testar ali atrás do galpão? Prometo não queimar seu mastro!"
 - "Vai recolher a prancha já? Fica mais um pouco que minhas faíscas nem acordaram direito."
+**Aparência:** Humano jovem, miúdo e fibroso de pele negra, cabelo crespo rente com risco torto na lateral, sorriso largo de dente lascado e olhar elétrico atento, jaqueta curta de sarja amarela mostarda aberta sobre camiseta cinza, bermuda de lona acima do joelho, tornozeleiras de cobre e alpargatas de corda.
 <!-- dados: {"_col":"NPC_BANK","_ord":56,"id":"CAN-LUCK-VOLTIA","name":"Nino Estalo","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-NOELLE-SILVA — Clarice Enseada
@@ -85,6 +89,7 @@ Rank: B · Região: Grand Line · Papel: Filha de casa rica posta de lado pelos 
 **Trato:** Desconhecido: formal e arredia. Aliado: cobre as costas resmungando. Inimigo: levanta a onda sem piscar.
 - "Não pense que desci ao cais por sua causa! Só não suporto olhar um convés torto e mal varrido assim."
 - "Se vai ficar ao meu lado, apruma a postura. Eu seguro a maré enquanto você limpa a frente."
+**Aparência:** Humana esguia de pele oliva clara e porte aprumado, cabelo castanho-escuro grosso cortado na altura do queixo com presilha de estanho, blusa branca de punhos abotoados sob casaquete azul-marinho curto de abotoamento reto, saia-calça cinza de viagem, leque de marfim dobrado na mão e sapatilhas de couro fechado.
 <!-- dados: {"_col":"NPC_BANK","_ord":57,"id":"CAN-NOELLE-SILVA","name":"Clarice Enseada","aliases":[],"gender":"f","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arcano","crewClass":"Combatente/Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-VANESSA-ENOTECA — Sônia Carretel
@@ -98,6 +103,7 @@ Rank: B · Região: Grand Line · Papel: Bruxa de costura que desvia golpe no ú
 **Trato:** Desconhecido: brinca e mede. Aliado: emenda a corda antes de rasgar. Inimigo: corta o ritmo do ataque sem alarde.
 - "Encosta aqui que um gole de rum apaga metade das brigas do cais. A outra metade eu remendo antes do corte pegar."
 - "Tira a mão dos meus meninos. Você não vai achar graça quando o próprio golpe errar o alvo do nada."
+**Aparência:** Humana de meia-idade e ombros soltos, pele parda dourada, cabelo preto mesclado de fios brancos preso em coque frouxo atravessado por duas agulhas de osso, camisão bordô de mangas largas remendado no cotovelo, avental estreito de tecelã cheio de carretéis, dedal de latão no polegar e caneca de folha amassada na mão.
 <!-- dados: {"_col":"NPC_BANK","_ord":58,"id":"CAN-VANESSA-ENOTECA","name":"Sônia Carretel","aliases":[],"gender":"f","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Selador","crewClass":"Especialista/Selador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
 
 ## CAN-YUNO — Murilo Alísio
@@ -110,6 +116,7 @@ Rank: S · Região: Grand Line · Papel: Órfão prodígio do vento; rival do Ca
 **Trato:** Desconhecido: educado e distante. Aliado: cobre o flanco calado. Inimigo: fecha a luta em duas rajadas.
 - "Se veio travar este canal, escolheu maré errada. A rajada vira mais rápido que essa tua lâmina."
 - "Guarda o agradecimento. Na próxima travessia, presta mais atenção na carta."
+**Aparência:** Folhano alto e enxuto de pele clara cor de pergaminho seco, orelhas finas e compridas em formato de folha dobrada, cabelo castanho-claro liso aparado rente à nuca, olhos cinzentos firmes, túnica comprida verde-petróleo de gola alta fechada com botões de madeira, cinto estreito de couro preto e pena seca equilibrada no dorso da mão.
 <!-- dados: {"_col":"NPC_BANK","_ord":59,"id":"CAN-YUNO","name":"Murilo Alísio","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"Órfão prodígio do vento; rival do Cadu Rebite.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-ASTA — Cadu Rebite
@@ -123,6 +130,7 @@ Rank: S · Região: Grand Line · Papel: Zero mana no corpo; parte feitiço ao m
 **Trato:** Desconhecido: aberto e risonho. Aliado: empurra o bando pra cima. Inimigo: avança com o ferro cego sem dar um passo atrás.
 - "Não me interessa se nasceu em palácio ou no barro! Com calo e suor diário, ferro bom corta qualquer truque!"
 - "Manda o feitiço mais caro que você tem! Esse cutelo aqui não entende brilho nenhum!"
+**Aparência:** Humano baixo e musculoso de pele morena queimada de sol, cabeça com cabelo preto curto e ralo cheio de suor, orelha esquerda marcada por pequeno corte antigo, camisa de linho rasgada nos ombros sob colete de couro curtido remendado com tachas de ferro, calça grossa cáqui amarrada com cordão e cutelo quadrado embrulhado em pano encerado.
 <!-- dados: {"_col":"NPC_BANK","_ord":60,"id":"CAN-ASTA","name":"Cadu Rebite","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":"anti_magia","strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-MEREOLEONA-VERMILLION — Dora Basalto
@@ -136,6 +144,7 @@ Rank: S · Região: Grand Line · Papel: Nobre bruta que troca salão de veludo 
 **Trato:** Desconhecido: mede se o joelho aguenta a brasa. Aliado: puxa pelo colarinho morro acima. Inimigo: parte para dentro rindo alto.
 - "Resmungar debaixo da tolda não engrossa osso de ninguém! Sobe essa encosta comigo e prova se aguenta o mar."
 - "Escudo lustroso demais pra quem tá tremendo a canela. Segura o punho quente ou abre passagem!"
+**Aparência:** Humana alta e maciça de pele parda escura, nariz firme, cabelo preto crespo bem curto cheio de poeira de cinza, cicatriz comprida no dorso do antebraço direito, jaqueta pesada de lona cor de telha sem mangas sobre camisa cinza aberta no colarinho, calça grossa de brim escuro e luvas sem dedos gastas de brasa.
 <!-- dados: {"_col":"NPC_BANK","_ord":61,"id":"CAN-MEREOLEONA-VERMILLION","name":"Dora Basalto","aliases":[],"gender":"f","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-YAMI-SUKEHIRO — Gerson Betume
@@ -149,6 +158,7 @@ Rank: SS · Região: Grand Line · Papel: Capitão do esquadrão mais barulhento
 **Trato:** Desconhecido: cutucada seca para ver se não quebra. Aliado: larga confiança e cobra mais fôlego. Inimigo: corta rindo sem pressa.
 - "Chegou cheirando a encrenca bem na hora da minha soneca. Desembucha rápido antes que eu feche a porta."
 - "Se achou que bateu no limite, força mais um palmo. Lamentar não tapa rombo de casco."
+**Aparência:** Humano largo de peito e barriga firme, pele bronzeada cheia de sardas velhas nos ombros, cabelo grisalho curto e despenteado com barba por fazer, camisa azul desbotada de mangas viradas sob casacão de oleado marrom aberto, cinto de couro frouxo segurando sabre curto de ferro fosco e botas pesadas sem engraxe.
 <!-- dados: {"_col":"NPC_BANK","_ord":62,"id":"CAN-YAMI-SUKEHIRO","name":"Gerson Betume","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## CAN-JULIUS-NOVACHRONO — Ernesto Ponteiro
@@ -161,11 +171,13 @@ Rank: SS · Região: Grand Line · Papel: Chefe maior dos magos que foge do pape
 **Trato:** Desconhecido: curiosidade de aprendiz. Aliado: ouve de verdade. Inimigo: preciso, calado e duro.
 - "Espera, essa manobra do teu timoneiro veio de qual mar? Deixa eu riscar no caderno antes de sumir!"
 - "Aqui ninguém vale pelo brasão do pai, e sim pelo que levanta com as mãos. Protege tua gente que o tempo paga."
+**Aparência:** Humano maduro de estatura média e ombros estreitos, pele clara marcada por linhas fundas de riso, cabelos castanhos com entradas grisalhas, óculos redondos de latão presos por cordão, capa azul-ardósia simples cheia de bolsos remendados, colete bege com caneta-tinteiro presa à lapela e caderno de couro amassado.
 <!-- dados: {"_col":"NPC_BANK","_ord":63,"id":"CAN-JULIUS-NOVACHRONO","name":"Ernesto Ponteiro","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Diplomata","crewClass":"Capitão/Diplomata","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Rei-mago curioso por toda magia nova.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## NPC-007 — Beatriz Alencar
 `cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Especialista/Arqueólogo · estágio: 3 · rank: B · região: Grand Line · local: LOC-005 · coleção: NPC_BANK`
 **Papel:** Reitora das Três Bibliotecas, da filosofia do Grimório Aberto.
+**Aparência:** Humana alta e reta de cinquenta anos, pele parda clara, cabelos grisalhos presos em trança única caída nas costas, olhos castanhos atentos atrás de meias-lentes de estanho, túnica longa de lã grafite com cinto de pano azul, mangas presas por fitas de pano e pasta de couro aberta sob o braço.
 <!-- dados: {"_col":"NPC_BANK","_ord":168,"id":"NPC-007","name":"Beatriz Alencar","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Arqueólogo","crewClass":"Especialista/Arqueólogo","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":"LOC-005","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
 
 ## pessoa-odair-mesquita — Odair Mesquita
@@ -180,6 +192,7 @@ ID: a definir; 69 anos; Encadernador de cais; Escarpa das Três Bibliotecas (Gra
 - "Livro molhado de maresia não morre se você secar na sombra, capitão."
 - "Nobre só olha capa brilhante; metade das rotas seguras está nesses cadernos velhos."
 **Papel:** Encadernador de cais; quer salvar cartas náuticas do mofo.
+**Aparência:** Gizeno baixo e curvado de quase setenta anos, pele muito pálida e seca, olhos claros lisos como vidro embaçado, cabelos brancos ralos e mãos ossudas manchadas de cola e pó de giz, avental de brim marrom sobre colete de lã cinza, lupinha de latão no pescoço e agulha curva presa à lapela.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":24,"id":"PESSOA-ODAIR-MESQUITA","name":"Odair Mesquita","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"encadernador de cais","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-005","place":"Escarpa das Três Bibliotecas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":69,"ageGroup":"idoso","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-iolanda-bastos — Iolanda Bastos
@@ -194,6 +207,7 @@ ID: a definir; 44 anos; Barqueira de trigo civil; Baía do Forno Doce (South Blu
 - "Saca rasgada no meu convés sai do seu bolso. Carrega com jeito!"
 - "Sem o pão daqui nenhum cavaleiro aguenta duas horas de mar."
 **Papel:** Barqueira de trigo civil; quer comprar segunda barcaça para a cooperativa.
+**Aparência:** Humana forte de meia-idade e pele bronzeada de sol e canal, cabelo castanho crespo amarrado com lenço de chita verde, camisa de algodão grosso suja de farelo sob colete de sarja cáqui, calça dobrada até a panturrilha, cinto com bolsa de couro para o caixa e tamancos baixos de madeira.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":25,"id":"PESSOA-IOLANDA-BASTOS","name":"Iolanda Bastos","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de trigo civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Baía do Forno Doce","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":44,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-gael-pinheiro — Gael Pinheiro
@@ -208,6 +222,7 @@ ID: a definir; 10 anos; Ajudante de moinho; Baía do Forno Doce (South Blue); Se
 - "Olha minha mãe na barcaça! Ainda vou ter um barco com duas velas gigantes!"
 - "Lá nas torres as páginas dos livros viram sozinhas sem vento mesmo?"
 **Papel:** Ajudante de moinho; quer ganhar grimório de vento aos quinze anos.
+**Aparência:** Humano menino magro e agitado de pele morena clara coberta de pó branco de farinha, cabelo castanho despenteado caindo na testa, camisa simples de algodão cru com mangas inteiras, bermuda cinza até o joelho segura por suspensórios de pano, sapatos baixos de couro gasto e algumas penas de ave guardadas no bolso.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":26,"id":"PESSOA-GAEL-PINHEIRO","name":"Gael Pinheiro","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de moinho","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Baía do Forno Doce","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-elvira-souto — Elvira Souto
@@ -222,6 +237,7 @@ ID: a definir; 58 anos; Vendedora de lanternas; Ilha das Duas Torres (West Blue)
 - "Pedra fraca não corta neblina, capitão. Paga direito e enxerga o recife."
 - "Sobem o imposto todo mês e ainda reclamam da rua escura."
 **Papel:** Vendedora de lanternas; quer pagar imposto sem demitir ninguém.
+**Aparência:** Broquina baixa e larga de pele avermelhada com rugas marcadas nos cantos dos olhos, nariz chato, cabelos grisalhos grossos presos em rede de barbante, jaqueta escura de lã fechada por botões de osso sobre avental verde-oliva com pano seco no bolso e luvas de algodão fino para limpar vidros.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":27,"id":"PESSOA-ELVIRA-SOUTO","name":"Elvira Souto","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vendedora de lanternas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha das Duas Torres","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":58,"ageGroup":"idoso","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-romulo-aguiar — Rômulo Aguiar
@@ -236,6 +252,7 @@ ID: a definir; 31 anos; Barqueiro de balsa de correio; Ilha das Duas Torres (Wes
 - "Meu livro só faz ventinho de leque, mas já salvou três entregas."
 - "Recado sem carimbo da torre? Paga antes e não põe sobrenome."
 **Papel:** Barqueiro de balsa de correio; quer comprar barco maior.
+**Aparência:** Turfense de porte médio e peito largo, pele cor de barro escuro, dois chifres baixos e chatos saindo da testa para trás, pelos grossos nos tornozelos à vista acima de botas baixas, capote impermeável azul-ferro com fecho de latão, gorro de tricô enfiado entre os chifres e bolsa de lona cruzada para malotes.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":28,"id":"PESSOA-ROMULO-AGUIAR","name":"Rômulo Aguiar","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro de balsa de correio","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":1,"rank":"D","gift":"chama uma brisa que mal enche uma vela pequena","regionBase":"West Blue","locId":null,"place":"Ilha das Duas Torres","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":31,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-nora-cavalcanti — Nora Cavalcanti
@@ -250,6 +267,7 @@ ID: a definir; 27 anos; Pintora de bandeiras; Escarpa das Três Bibliotecas (Gra
 - "Bandeira que aguenta sal precisa secar dois dias antes de subir."
 - "Brasão de nobre é sempre igual. Me conta o que seu bando fez."
 **Papel:** Pintora de bandeiras; quer pintar bandeiras livres em vez de brasões nobres.
+**Aparência:** Seivada esguia de pele cor de cortiça clara com nervuras finas nos ombros e antebraços, cabelo escuro áspero preso por fita de pano manchada de tinta azul, túnica longa de linho cru sobre calça marrom de trabalho, punhos riscados de pigmento seco e pequeno balde de madeira com pincéis na alça.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":29,"id":"PESSOA-NORA-CAVALCANTI","name":"Nora Cavalcanti","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"pintora de bandeiras","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-005","place":"Escarpa das Três Bibliotecas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":27,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-decio-ferraz — Décio Ferraz
@@ -264,6 +282,7 @@ ID: a definir; 22 anos; Vigia de ponte suspensa; Escarpa das Três Bibliotecas (
 - "Não corre nessa ponte com vento de lado ou vai voar sem vassoura."
 - "O cabo range quando a mana sobe. Espera cinco minutos que passa."
 **Papel:** Vigia de ponte suspensa; quer entrar num esquadrão de resgate.
+**Aparência:** Seivado alto e enxuto de pele em tom de madeira molhada com veios discretos nos braços, cabelo castanho espesso bem aparado, jaqueta de lona encerada ocre sobre camisa fechada cinza, pano cinza amarrado no pulso esquerdo, cinto com mosquetões de latão e botas de sola sulcada para tábuas úmidas.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":30,"id":"PESSOA-DECIO-FERRAZ","name":"Décio Ferraz","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vigia de ponte suspensa","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":1,"rank":"B","gift":"firma um cabo de amarra sem encostar nele","regionBase":"Grand Line","locId":"LOC-005","place":"Escarpa das Três Bibliotecas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":22,"ageGroup":"jovem","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-maisa-diniz — Maísa Diniz
@@ -278,6 +297,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 - "Sem mana não subo a escada alta, mas acho qualquer mapa pelo cheiro!"
 - "Se trouxer história de ilha nova, conserto a capa do seu diário de graça."
 **Papel:** Aprendiz de encadernação; quer ler todos os mapas das torres.
+**Aparência:** Humana jovem magra de pele clara sardenta, cabelo ruivo-castanho amarrado em rabo baixo com pedaço de barbante, blusa cinza fechada de mangas compridas dobradas nos punhos, avental azul-escuro de oficina cheio de aparas de papel, calça de brim marrom, botinas gastas e uma lata pequena de folhas soltas pendurada na mochila.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":31,"id":"PESSOA-MAISA-DINIZ","name":"Maísa Diniz","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aprendiz de encadernação","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-005","place":"Escarpa das Três Bibliotecas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","Grand Line"]} -->
 
 ## GRI-CAN-fuegoleon-vermillion — Vasco Basalto
