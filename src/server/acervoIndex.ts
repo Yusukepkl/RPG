@@ -10,9 +10,8 @@ export interface AcervoEntry {
   /** Código do códex, só em criatura, poder e bandeira: o nome pode mudar nos lotes de texto; o código, não. */
   id?: string;
   name: string;
-  appearance: string;
-  /** Endereço da imagem, ou `null` enquanto só existe a ficha. */
-  src: string | null;
+  /** Endereço da imagem pronta. */
+  src: string;
 }
 
 const KINDS: Record<string, AcervoEntry['kind']> = {
@@ -32,7 +31,7 @@ function imageUrl(publicDir: string, file: unknown): string | null {
 }
 
 /**
- * Junta as fichas do acervo (public/assets/img/fichas/*.json) numa lista só.
+ * Junta as fichas do acervo (public/assets/img/fichas/*.json) numa lista só, com as que já têm imagem.
  * Ficha com defeito fica de fora e vira aviso: um arquivo ruim não derruba o jogo.
  */
 export function buildAcervoIndex(publicDir: string, warn: (msg: string) => void = console.warn): AcervoEntry[] {
@@ -54,8 +53,9 @@ export function buildAcervoIndex(publicDir: string, warn: (msg: string) => void 
       if (!kind || !name) { warn(`[acervo] ${file}: ficha sem nome ou com tipo desconhecido (${raw?.id})`); continue; }
       const src = imageUrl(publicDir, raw.arquivo);
       if (raw.arquivo && !src) warn(`[acervo] ${file}: imagem de "${name}" não encontrada (${raw.arquivo})`);
+      if (!src) continue;
       const id = String(raw.id ?? '').trim();
-      out.push({ kind, ...(id && KINDS_BY_ID.has(kind) ? { id } : {}), name, appearance: String(raw.aparencia ?? '').trim(), src });
+      out.push({ kind, ...(id && KINDS_BY_ID.has(kind) ? { id } : {}), name, src });
     }
   }
   return out;

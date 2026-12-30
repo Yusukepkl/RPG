@@ -800,17 +800,16 @@ function run10SceneAuditBattery(reason = 'manual') {
   const WIDTHS = Object.freeze(['60ch', '72ch', '85ch']);
   const DENSITIES = Object.freeze(['compact', 'default', 'comfortable']);
   const FONT_STEPS = Object.freeze(['P', 'M', 'G']);
-  /** Imagens novas: desenhar sozinho, só quando o jogador toca, ou nunca (o acervo aparece sempre). */
-  const IMAGE_MODES = Object.freeze(['auto', 'toque', 'nunca']);
   /** Valor de cada preferência em quem nunca escolheu. O som fica em UVP_AUDIO.DEFAULTS (módulo 06). */
   const DEFAULT_PREFS = Object.freeze({
     fontScale: 'M', theme: 'obsidian', readingWidth: '72ch', density: 'default',
-    dyslexiaFont: false, colorblind: false, econ: false, handedness: 'right', gmMode: false, images: 'toque'
+    dyslexiaFont: false, colorblind: false, econ: false, handedness: 'right', gmMode: false
   });
   const LEGACY_KEYS = Object.freeze([
     'uvp_fav_quotes_v1', 'uvp_scene_bookmarks_v1', 'uvp_scene_scroll_v1', 'uvp_atlas_markers_v1', 'uvp_fog_rumors_v1',
     'uvp_place_state_v1', 'uvp_place_notes_ext_v1', 'uvp_place_tags_v1', 'uvp_island_rep_v1', 'uvp_island_refuges_v1',
-    'uvp_place_changes_v1', 'uvp_crew_affinity_v1', 'uvp_codex_favs_v1', 'uvp_codex_recent_v1', 'uvp_auto_backups_v1'
+    'uvp_place_changes_v1', 'uvp_crew_affinity_v1', 'uvp_codex_favs_v1', 'uvp_codex_recent_v1', 'uvp_auto_backups_v1',
+    'uma-vida-de-pirata-codigo-imagens'
   ]);
 
   function loadPrefs() {
@@ -860,7 +859,6 @@ function run10SceneAuditBattery(reason = 'manual') {
     colorblind(v) { bodyClass('uvp-colorblind', v); return Boolean(v); },
     econ(v) { bodyClass('uvp-econ-mode', v); return Boolean(v); },
     handedness(v) { const s = v === 'left' ? 'left' : 'right'; bodyClass('uvp-left-handed', s === 'left'); return s; },
-    images(v) { const m = oneOf(IMAGE_MODES, v, DEFAULT_PREFS.images); bodyClass('ilu-nunca', m === 'nunca'); return m; },
     fontScale(v) { return mobProSetFontSize(v); },
     gmMode(v) { return setGmMode(v); }
   });
@@ -886,7 +884,6 @@ function run10SceneAuditBattery(reason = 'manual') {
   const setDyslexiaFont = (on) => setPref('dyslexiaFont', on, 'Espaçamento para dislexia');
   const setColorblind = (on) => setPref('colorblind', on, 'Cores para daltonismo');
   const setEconMode = (on) => setPref('econ', on, 'Modo econômico');
-  const setImageMode = (mode) => setPref('images', mode, 'Imagens novas');
   const setFontScale = (size) => setPref('fontScale', size, 'Tamanho da fonte');
   const setMasterMode = (on) => setPref('gmMode', on, 'Modo mestre');
   function stepFontScale(delta) {
@@ -911,7 +908,7 @@ function run10SceneAuditBattery(reason = 'manual') {
   }
 
   window.UVP_A11Y = Object.freeze({
-    announce, setTheme, setReadingWidth, setDyslexiaFont, setColorblind, setEconMode, setImageMode, setMasterMode, stepFontScale
+    announce, setTheme, setReadingWidth, setDyslexiaFont, setColorblind, setEconMode, setMasterMode, stepFontScale
   });
   window.UVP_DESIGN = Object.freeze({ setDensity: (mode) => setPref('density', mode, 'Densidade') });
 
@@ -1201,7 +1198,7 @@ function run10SceneAuditBattery(reason = 'manual') {
 // === /UVP_READINGS ===
 
 
-// === UVP_UI_HUB (conforto, som, imagens e modo mestre, dentro da janela Opções) ===
+// === UVP_UI_HUB (conforto, som e modo mestre, dentro da janela Opções) ===
 (function initUvpUiHub() {
   if (typeof window === 'undefined' || !window.UVP) return;
   const UVP = window.UVP;
@@ -1217,7 +1214,6 @@ function run10SceneAuditBattery(reason = 'manual') {
   UVP.actions.register('ui:toggleDyslexia', flipPref('dyslexiaFont', window.UVP_A11Y.setDyslexiaFont));
   UVP.actions.register('ui:toggleColorblind', flipPref('colorblind', window.UVP_A11Y.setColorblind));
   UVP.actions.register('ui:toggleEcon', flipPref('econ', window.UVP_A11Y.setEconMode));
-  UVP.actions.register('ui:setImages', (v) => done({ images: window.UVP_A11Y.setImageMode(v) }));
   UVP.actions.register('ui:toggleGmMode', () => { window.UVP_A11Y.setMasterMode(!window.UVP_STORE.loadPrefs().gmMode); renderAll(); return done(); });
   UVP.actions.register('ui:toggleSound', () => done({ on: window.UVP_AUDIO.toggleMute() }));
   // O volume vem como "barramento:passo", por exemplo "ambience:-1".
@@ -1257,7 +1253,7 @@ function run10SceneAuditBattery(reason = 'manual') {
       <div id="uvp-hub-v41-inner" class="uvp-card p-4 space-y-3">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div>
-            <h3 class="text-sm font-semibold text-amber-200">Conforto, som e imagens</h3>
+            <h3 class="text-sm font-semibold text-amber-200">Conforto e som</h3>
             <p class="text-[11px] text-slate-400">As escolhas ficam guardadas neste aparelho e valem para todas as campanhas.</p>
           </div>
           <div class="gm-only flex flex-wrap gap-1.5">
@@ -1279,9 +1275,6 @@ function run10SceneAuditBattery(reason = 'manual') {
           ${group('Som',
             btn(snd.on ? 'Som ligado' : 'Som desligado', 'ui:toggleSound', '', snd.on) + '<span class="self-center text-[11px] text-slate-400">Alt+M</span>',
             volume('Geral', 'master'), volume('Voz', 'voice'), volume('Ambiente', 'ambience'), volume('Efeitos', 'effects'))}
-          ${group('Imagens novas',
-            btn('Gerar sozinho', 'ui:setImages', 'auto', prefs.images === 'auto') + btn('Só quando eu tocar', 'ui:setImages', 'toque', prefs.images === 'toque') + btn('Não gerar', 'ui:setImages', 'nunca', prefs.images === 'nunca'),
-            '<span class="self-center text-[11px] text-slate-400">As imagens prontas aparecem sempre.</span>')}
           ${group('Modo mestre',
             btn(prefs.gmMode ? 'Modo mestre ligado' : 'Modo mestre desligado', 'ui:toggleGmMode', '', prefs.gmMode) + (prefs.gmMode ? btn('Exportar diagnóstico', 'diag:exportTxt') : ''),
             '<span class="self-center text-[11px] text-slate-400">Mostra a Mesa Mestre, o Banco, as Regras e os comandos que mexem no mundo por fora da história. Conta segredos do jogo.</span>')}

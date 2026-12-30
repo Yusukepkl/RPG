@@ -67,7 +67,8 @@ try {
     for (let i = 0; i < 100; i++) { if (await page.eval(expr)) return; await new Promise(r => setTimeout(r, 50)); }
     throw new Error('não aconteceu: ' + what);
   };
-  const settle = () => page.eval(`new Promise(r => setTimeout(() => r(1), 400))`);
+  // A lista do acervo troca as silhuetas ao chegar: as duas telas só se comparam depois dela.
+  const settle = () => page.eval(`new Promise(r => setTimeout(r, 400)).then(() => UVP_ILLUSTRATIONS.carregar()).then(() => 1)`);
   const shot = () => page.eval(`(() => {
     const s = JSON.parse(JSON.stringify(state)); delete s.meta.lastSavedAt;
     const seen = [...ILLUSTRATION_SUBJECTS.keys()];
@@ -79,14 +80,11 @@ try {
     assert.equal(await page.eval(`UVP_PACOTES.pronto('mundo')`), false, 'o bloqueio não funcionou');
     const early = await shot();
     await block([]);
-    const FICHAS = `(() => JSON.stringify([...ILLUSTRATION_SUBJECTS.values()].map(x => UVP_ILLUSTRATIONS.fichaOf(x))))()`;
     await page.eval(`UVP_PACOTES.pedir('mundo')`); // o texto chega com a tela já desenhada
-    early.fichas = await page.eval(FICHAS);
     early.filled = (await shot()).state;
     await page.openGame(); await settle();
     assert.equal(await page.eval(`UVP_PACOTES.pronto('mundo')`), true);
     const late = await shot();
-    late.fichas = await page.eval(FICHAS);
     return [early, late];
   };
   /** state.currentIsland é uma leitura do atlas, montada na hora: o save guarda só o código da ilha. */
@@ -105,7 +103,6 @@ try {
     assert.equal(early.html, late.html);
     assert.equal(early.head, late.head);
     assert.equal(early.art, late.art);
-    assert.equal(early.fichas, late.fichas, 'a imagem pedida depois tem de sair da ficha completa');
     assert.equal(early.filled, late.state, 'chegar depois tem de dar no mesmo estado');
     assert.equal(withoutIsland(early.state), withoutIsland(late.state), 'antes do texto só a leitura da ilha atual pode estar vazia');
   });
@@ -118,7 +115,6 @@ try {
     assert.equal(early.html, late.html);
     assert.equal(early.head, late.head);
     assert.equal(early.art, late.art);
-    assert.equal(early.fichas, late.fichas, 'a imagem pedida depois tem de sair da ficha completa');
     assert.equal(early.filled, late.state, 'chegar depois tem de dar no mesmo estado');
     assert.equal(withoutIsland(early.state), withoutIsland(late.state), 'antes do texto só a leitura da ilha atual pode estar vazia');
     assert.equal(await page.eval(`JSON.stringify([state.meta.name, state.worldDay, state.currentScene, state.currentIsland, state.historyLog])`), before);

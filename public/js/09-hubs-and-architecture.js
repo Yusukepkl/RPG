@@ -1849,6 +1849,9 @@
     '</div>';
   }
 
+  /** Sistema da enciclopédia → afinidade: o acervo tem a imagem da escada de estágios dela. */
+  const SYSTEM_STAGES = Object.freeze({ 'SYS-001': 'haki', 'SYS-003': 'chakra', 'SYS-004': 'energia_amaldicoada', 'SYS-005': 'mana', 'SYS-006': 'fator_mutante', 'SYS-008': 'alquimia' });
+
   /** Tipo e dados da imagem de uma ficha. Só entra o que a ficha pública mostra, nunca o segredo. */
   function entityPicture(ent) {
     const name = ent.name || ent.title || ent.question || ent.id;
@@ -1859,6 +1862,7 @@
     if (kind === 'NPC' || kind === 'CHAR') return { kind: 'pessoa', data: ent };
     if (kind === 'ITEM' || kind === 'ITM') return { kind: 'item', data: { name, bg: ent.summary } };
     if (kind === 'ORG') return { kind: 'bandeira', data: { id, name, look: ent.ideology } };
+    if (SYSTEM_STAGES[id]) return affinityPicture(POWER_SYSTEMS_12.find(s => s.id === SYSTEM_STAGES[id]));
     if (['SYS', 'SKL', 'TEC'].includes(kind)) return { kind: 'poder', data: { id, name, look: ent.description || ent.effect || ent.summary } };
     const look = kind === 'MYS' ? getPublicMystery(ent).knowledge : ent.summary || (ent.consequences && momentTold(ent)) || name;
     return { kind: 'cena', data: { name, look, sea: ent.sea } };
@@ -2192,10 +2196,8 @@
 
   const anchorPicture = (l) => ({ name: l.name, code: l.id, sea: l.sea, culture: l.culture, background: l.summary });
   const entityPicture = (ent) => window.UVP_EXPANSAO_COLOSSAL.entityPicture(ent);
-  function culturePicture(name) {
-    const t = codexColecao('ISLAND_TRADITIONS').find(x => illustrationPlainName(x.culture) === illustrationPlainName(name));
-    return { name: illustrationPlainName(name), look: (t && t.flavor) || name };
-  }
+  /** Cada cultura mostra a imagem do próprio sistema de poder. */
+  const culturePicture = (name) => affinityPicture(POWER_SYSTEMS_12.find(s => illustrationPlainName(systemCultureName(s)) === illustrationPlainName(name))).data;
 
   const UNICO_CAT_LABELS = { todas: 'Todas as categorias', ilhas: 'Ilhas', personagens: 'Personagens', itens: 'Itens e relíquias', poderes: 'Poderes e técnicas', culturas: 'Culturas', bestiario: 'Bestiário', misterios: 'Mistérios', faccoes: 'Facções', tripulacoes: 'Tripulações', eventos: 'Eventos', mundo: 'Mundo' };
   const UNICO_CULTURAS = ['Corsários (One Piece)', 'Clãs de Selos (Naruto)', 'Conventos de Barreiras (Jujutsu)', 'Reinos de Grimórios (Black Clover)', 'Dojôs da Lâmina Espiritual (Bleach)', 'Guildas de Caçadores (Hunter x Hunter)', 'Serras da Respiração (Demon Slayer)', 'Ilhas-Templo de Ki (Dragon Ball)', 'Fortalezas do Ferro Negro (Berserk)', 'Oficinas da Troca (Fullmetal Alchemist)', 'Atóis dos Despertos (X-Men / Marvel)', 'Portos de Detetives (DC / Vertigo)'];
@@ -2474,7 +2476,7 @@
         '<div class="uvp-hub-meta mb-3">Um mundo só. Aqui fica o que o bando já soube de cada uma, e como ela vê o bando.</div>' +
         '<div class="grid sm:grid-cols-2 gap-2.5">' +
           window.UVP_CULTURE_ENGINE.view().map(c =>
-            '<article class="uvp-hub-card space-y-2" data-culture="' + c.index + '">' + illustrationThumb('cena', culturePicture(c.name)) +
+            '<article class="uvp-hub-card space-y-2" data-culture="' + c.index + '">' + illustrationThumb('poder', culturePicture(c.name)) +
               '<div class="flex flex-wrap items-center justify-between gap-2"><h4 class="text-xs font-bold text-slate-100">' + esc(c.name) + '</h4><span class="uvp-hub-meta">' + esc(c.bondLabel) + '</span></div>' +
               '<div class="text-[11px] text-slate-400">' + tones.map(([k, label]) => { const list = c.ties.filter(t => t.tone === k).map(t => t.name); return list.length ? '<div><strong class="text-slate-300">' + label + ':</strong> ' + esc(list.join(', ')) + '.</div>' : ''; }).join('') + '</div>' +
               (c.milestones.length
@@ -2489,7 +2491,7 @@
       return '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Sistemas de poder (' + db.powerSystems.length + ')</h3>' +
         '<div class="grid sm:grid-cols-2 gap-2.5">' +
           db.powerSystems.map(s =>
-            '<div class="uvp-hub-card space-y-1">' + illustrationThumb('poder', { id: s.id, name: s.name, look: s.summary }) + '' +
+            '<div class="uvp-hub-card space-y-1">' + illustrationThumb(entityPicture(s).kind, entityPicture(s).data) + '' +
               '<div class="uvp-hub-meta">' + esc(s.id) + ' · ' + esc(s.tag) + '</div>' +
               '<div class="text-xs font-bold text-slate-100">' + esc(s.name) + '</div>' +
               '<div class="text-[11px] text-slate-300 line-clamp-2">' + esc(s.summary) + '</div>' +

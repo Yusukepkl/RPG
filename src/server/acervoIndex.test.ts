@@ -18,7 +18,7 @@ test('sem acervo a lista é vazia', () => {
   assert.deepEqual(buildAcervoIndex(publicDir({})), []);
 });
 
-test('junta as fichas, liga a imagem que existe e avisa do resto', () => {
+test('junta só as fichas com imagem e avisa das quebradas', () => {
   const warnings: string[] = [];
   const dir = publicDir({
     'segredo.png': 'x',
@@ -33,10 +33,7 @@ test('junta as fichas, liga a imagem que existe e avisa do resto', () => {
     'assets/img/fichas/quebrada.json': '[{',
   });
   assert.deepEqual(buildAcervoIndex(dir, (m) => warnings.push(m)), [
-    { kind: 'pessoa', name: 'Ana', appearance: 'Casaco azul.', src: '/assets/img/pessoas/ana.webp' },
-    { kind: 'pessoa', name: 'Bia', appearance: 'Chapéu.', src: null },
-    { kind: 'pessoa', name: 'Cid', appearance: '', src: null },
-    { kind: 'item', name: 'Fuga', appearance: '', src: null },
+    { kind: 'pessoa', name: 'Ana', src: '/assets/img/pessoas/ana.webp' },
   ]);
   assert.equal(warnings.length, 4);
 });
@@ -45,16 +42,18 @@ test('criatura, poder e bandeira entram com o código do códex, sem aviso', () 
   const warnings: string[] = [];
   const dir = publicDir({
     'assets/img/criaturas/enguia.webp': 'x',
+    'assets/img/poderes/selo.webp': 'x',
+    'assets/img/bandeiras/frota.webp': 'x',
     'assets/img/fichas/kaggle.json': JSON.stringify([
       { id: 'bst-02', nome: 'Enguia', tipo: 'criatura', aparencia: 'Corpo comprido.', arquivo: 'assets/img/criaturas/enguia.webp' },
-      { id: 'PACTO-CHK', nome: 'Selo', tipo: 'poder', aparencia: '', arquivo: null },
-      { id: 'TR-001', nome: 'Frota', tipo: 'bandeira', aparencia: '', arquivo: null },
+      { id: 'PACTO-CHK', nome: 'Selo', tipo: 'poder', aparencia: '', arquivo: 'assets/img/poderes/selo.webp' },
+      { id: 'TR-001', nome: 'Frota', tipo: 'bandeira', aparencia: '', arquivo: 'assets/img/bandeiras/frota.webp' },
     ]),
   });
   assert.deepEqual(buildAcervoIndex(dir, (m) => warnings.push(m)), [
-    { kind: 'criatura', id: 'bst-02', name: 'Enguia', appearance: 'Corpo comprido.', src: '/assets/img/criaturas/enguia.webp' },
-    { kind: 'poder', id: 'PACTO-CHK', name: 'Selo', appearance: '', src: null },
-    { kind: 'bandeira', id: 'TR-001', name: 'Frota', appearance: '', src: null },
+    { kind: 'criatura', id: 'bst-02', name: 'Enguia', src: '/assets/img/criaturas/enguia.webp' },
+    { kind: 'poder', id: 'PACTO-CHK', name: 'Selo', src: '/assets/img/poderes/selo.webp' },
+    { kind: 'bandeira', id: 'TR-001', name: 'Frota', src: '/assets/img/bandeiras/frota.webp' },
   ]);
   assert.deepEqual(warnings, []);
 });

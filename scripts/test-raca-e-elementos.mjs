@@ -133,14 +133,12 @@ await t('RE-06 o porto repara no corpo, de vez em quando, sem repetir a frase', 
   c.slice(1).forEach((x, i) => { assert.notEqual(x[1], c[i][1]); assert.ok(x[0] - c[i][0] >= 5, 'espaço entre as falas'); });
 });
 
-await t('RE-07 imagem e narrador: o pedido leva o corpo da raça; o do humano continua o mesmo de antes', () => {
-  const code = `const s = illustrationSubject('pessoa', getAllSheetMembers().find(m => m.isCaptain)); return { look: s.data.raceLook, key: s.key, ask: JSON.stringify(UVP_ILLUSTRATIONS.fichaOf(s)), prose: captainLookForProse(state) };`;
+await t('RE-07 narrador e imagem: a prosa leva o corpo da raça; cada raça tem a própria identidade de imagem', () => {
+  const code = `const s = illustrationSubject('pessoa', getAllSheetMembers().find(m => m.isCaptain)); return { key: s.key, prose: captainLookForProse(state) };`;
   const h = run(code, { race: HUMAN }), g = run(code, { race: GIANT });
-  assert.deepEqual([h.look, h.prose], ['', '']);
-  assert.match(g.look, /ossatura descomunal/);
-  assert.ok(/ossatura descomunal/.test(g.ask) && !/ossatura/.test(h.ask), 'pedido de imagem: ' + g.ask);
+  assert.equal(h.prose, '');
   assert.match(g.prose, /^Gigante das Correntes: ossatura/);
-  assert.notEqual(h.key, g.key, 'raça nova pede imagem nova');
+  assert.notEqual(h.key, g.key, 'raça nova não herda a imagem da outra');
 });
 
 await t('RE-08 nenhum nome de obra nas raças, nos elementos nem na ficha do capitão', () => {

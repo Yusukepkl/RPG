@@ -4,8 +4,6 @@
 <meta charset="UTF-8">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <link rel="manifest" href="data:application/manifest+json;utf8,%7B%22name%22%3A%22Uma%20Vida%20de%20Pirata%22%2C%22short_name%22%3A%22Pirata%20RPG%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%2306080c%22%2C%22theme_color%22%3A%22%23d4af37%22%7D">
-<!-- Servidor de imagens na internet. Jogo aberto em localhost usa o próprio servidor local. -->
-<meta name="uvp-imagens" content="https://ajmfetzczgibwartnrfj.supabase.co/functions/v1/ilustracao">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Uma Vida de Pirata — Mundo Vivo Multiculturas</title>
@@ -758,17 +756,12 @@ select { max-width: 100%; }
   box-shadow: inset 0 0 140px rgba(225, 29, 72, 0.28);
   background: radial-gradient(circle at 50% 95%, rgba(249, 115, 22, 0.12), transparent 45%);
 }
-/* Imagem sendo desenhada no servidor (módulo 14) */
+/* Imagens do acervo (módulo 14) */
 .ilu-botao { position: relative; }
 .uvp-pwr-grid .ilu-botao { align-self: flex-start; }
-.ilu-botao:not(.ilu-pronta)::after { content: 'Gerar'; position: absolute; left: 50%; bottom: 3px; transform: translateX(-50%); padding: 0 6px; white-space: nowrap; border-radius: 999px; background: #f59e0b; color: #0b1220; font: 600 0.75rem/1.35 var(--uvp-font-ui, Inter, sans-serif); pointer-events: none; }
-.ilu-botao.ilu-pedida:not(.ilu-pronta)::after { content: 'Pedida'; background: #334155; color: #e2e8f0; }
-body.ilu-nunca .ilu-botao::after, body.ilu-acabou .ilu-botao::after { display: none; }
-body.ilu-nunca .ilu-chamar { display: none; }
-.ilu-desenhando { animation: uvpIluPulse 1.6s ease-in-out infinite; }
-@keyframes uvpIluPulse { 50% { opacity: 0.45; } }
-@media (prefers-reduced-motion: reduce) { .ilu-desenhando { animation: none; opacity: 0.7; } }
-body.uvp-econ-mode .ilu-desenhando { animation: none; opacity: 0.7; }
+.ilu-botao:disabled { cursor: default; pointer-events: none; }
+/* Cena só aparece quando cita uma ilha com imagem: silhueta de cena não diz nada. */
+.ilu-botao[data-ilu-abrir^="cena:"]:not(.ilu-pronta) { display: none; }
 #uvp-dynamic-backdrop[data-marine="1"] .uvp-marine-beam {
   opacity: 0.35;
   background: linear-gradient(115deg, transparent 32%, rgba(56, 189, 248, 0.14) 48%, transparent 62%);
@@ -1426,7 +1419,6 @@ html body #modal-title { font-family: var(--cv-font-game); font-weight: 400; col
 .uvp-hero-title { margin: 0; font-family: var(--cv-font-game); font-weight: 400; font-size: 1.5rem; line-height: 1.05; color: #fff; text-shadow: 0 2px 0 #06192B; text-wrap: balance; }
 .uvp-hero-foot { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; }
 .uvp-hero-place { color: #D9E8F4; font-size: 0.8125rem; font-weight: 800; }
-html body .uvp-hero .ilu-chamar { min-height: 2.5rem; padding: 0 0.875rem; border-radius: 12px; font-size: 0.8125rem; box-shadow: 0 3px 0 var(--cv-sun-edge); }
 .uvp-premise { margin: 0 0 0.75rem; color: #5A6B82; font-size: 0.875rem; font-weight: 700; line-height: 1.45; }
 .uvp-fight { margin: -0.25rem -0.25rem 1rem; padding: 0.875rem; border-radius: 16px; background: #3A1A14; color: var(--cv-text); }
 
@@ -1582,7 +1574,6 @@ html body .uvp-pwr-tab.active { background: var(--cv-tide); color: #08223A; }
 html body .uvp-pwr-kpi { background: var(--cv-deep); border: 0; border-radius: 16px; }
 html body .uvp-pwr-kpi-value { font-family: var(--cv-font-game); font-weight: 400; color: var(--cv-sun); }
 html body #modal-overlay { z-index: 80; }
-.uvp-crew-hero-art .ilu-botao:not(.ilu-pronta)::after { left: auto; right: 0.75rem; top: 0.75rem; bottom: auto; transform: none; padding: 0.25rem 0.75rem; font-size: 0.8125rem; font-weight: 900; background: var(--cv-sun); }
 .uvp-tile-label { overflow-wrap: normal; word-break: normal; hyphens: auto; font-size: 0.75rem; }
 .uvp-tile-note { overflow-wrap: normal; }
 html body .uvp-create fieldset label:has(> input[type="radio"]) { display: flex; align-items: center; gap: 0.625rem; padding: 0.75rem 1rem; width: 100%; font-weight: 800; }

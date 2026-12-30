@@ -191,8 +191,7 @@ function buildOpeningScene1(cap, chosenFruit, chosenAffinity, profile) {
 }
 
 // === ILUSTRAÇÕES: O ASSUNTO, A SILHUETA E A ETIQUETA <img> ===
-// Aqui só se desenha. Quem busca a imagem de verdade (acervo, aparelho ou servidor) é o módulo 14,
-// que acha as etiquetas por data-ilu. Nada disso entra no save. Receita: design/art/guia-ilustracoes.md.
+// Aqui só se desenha. Quem acha a imagem pronta do acervo é o módulo 14. Nada disso entra no save.
 
 /** Assunto de cada imagem já pedida por uma tela, pela identidade. Vive só enquanto a página está aberta. */
 const ILLUSTRATION_SUBJECTS = new Map();
@@ -261,10 +260,10 @@ function captainLookForProse(s) {
 
 /**
  * Quem ou o que vai na imagem, com o que o jogo sabe agora.
- * `auto`: pode ser desenhado sem o jogador tocar. `rumor`: o capitão ainda não viu; só ganha imagem se o jogador pedir.
+ * `rumor`: o capitão ainda não viu; fica a silhueta mesmo que o acervo tenha o rosto.
  * @param {'pessoa'|'ilha'|'item'|'criatura'|'poder'|'navio'|'bandeira'|'cena'} kind
  * @param {object} data registro do jogo, ou só {name, role}; nos tipos de ILLUSTRATION_TOLD, {name, look, sea}
- * @returns {{kind: string, key: string, name: string, data: object, mark: string, auto: boolean, rumor: boolean}}
+ * @returns {{kind: string, key: string, name: string, data: object, mark: string, rumor: boolean}}
  */
 function illustrationSubject(kind, data) {
   const d = data || {};
@@ -272,22 +271,22 @@ function illustrationSubject(kind, data) {
   if (ILLUSTRATION_TOLD.includes(kind)) {
     // Cena, navio e lugar podem repetir o nome com outra história: o texto entra na identidade.
     const own = kind === 'cena' ? ':' + illustrationHash(d.look) : '';
-    return { kind, key: `${kind}:${illustrationSlug(name).slice(0, 60)}-${illustrationHash(name)}${own}`, name, data: d, mark: kind, auto: false, rumor: false };
+    return { kind, key: `${kind}:${illustrationSlug(name).slice(0, 60)}-${illustrationHash(name)}${own}`, name, data: d, mark: kind, rumor: false };
   }
   if (kind === 'ilha') {
     const naval = /marinha/.test(String(d.islandType));
-    return { kind, key: 'ilha:' + (d.code || illustrationSlug(name)), name, data: d, mark: naval ? 'marinha' : d.islandType === 'sem_lei' ? 'sem_lei' : 'ilha', auto: false, rumor: false };
+    return { kind, key: 'ilha:' + (d.code || illustrationSlug(name)), name, data: d, mark: naval ? 'marinha' : d.islandType === 'sem_lei' ? 'sem_lei' : 'ilha', rumor: false };
   }
   if (kind === 'item') {
     const mark = ILLUSTRATION_MARKS[d.slot] ? d.slot : / no mi\b|fruta/i.test(name) ? 'fruta' : 'item';
-    return { kind, key: 'item:' + illustrationSlug(name), name: illustrationPlainName(name), data: d, mark, auto: false, rumor: false };
+    return { kind, key: 'item:' + illustrationSlug(name), name: illustrationPlainName(name), data: d, mark, rumor: false };
   }
   const cc = state.captainCanon || {};
   if (state.started && name === (state.meta.captainName || 'Capitão')) {
     const race = captainRace();
     const human = race.id === RACES[0].id;
-    const who = { name, age: cc.age, description: cc.description, classId: cc.classId, subclass: cc.subclass, raceLook: human ? '' : race.look, isCaptain: true };
-    return { kind, key: 'pessoa:capitao:' + illustrationHash([name, cc.age, cc.description, cc.classId].concat(human ? [] : race.id).join('|')), name, data: who, mark: ILLUSTRATION_MARKS[cc.classId] ? cc.classId : 'capitao', auto: true, rumor: false };
+    const who = { name, age: cc.age, description: cc.description, classId: cc.classId, subclass: cc.subclass, isCaptain: true };
+    return { kind, key: 'pessoa:capitao:' + illustrationHash([name, cc.age, cc.description, cc.classId].concat(human ? [] : race.id).join('|')), name, data: who, mark: ILLUSTRATION_MARKS[cc.classId] ? cc.classId : 'capitao', rumor: false };
   }
   const npc = (state.npcs || []).find(n => n && n.name === name) || null;
   const mate = (state.crew || []).find(c => c && c.name === name) || null;
@@ -298,12 +297,11 @@ function illustrationSubject(kind, data) {
   return {
     kind, key: 'pessoa:' + illustrationSlug(name) + own, name, data: who,
     mark: ILLUSTRATION_MARKS[who.classId] ? who.classId : 'civil',
-    auto: Boolean(mate || (npc && npc.status !== 'rumor')),
     rumor: Boolean(npc && npc.status === 'rumor' && !mate)
   };
 }
 
-/** Desenho de espera, feito no aparelho: silhueta da classe, da ilha ou da peça. */
+/** Desenho de quem não tem imagem, feito no aparelho: silhueta da classe, da ilha ou da peça. */
 function illustrationPlaceholder(subject) {
   const [bg, ink, dark] = ILLUSTRATION_PALETTES[parseInt(illustrationHash(subject.key), 36) % ILLUSTRATION_PALETTES.length];
   const mark = `<g fill="${ink}" stroke="${ink}" stroke-width="0" stroke-linejoin="round">${ILLUSTRATION_MARKS[subject.mark]}</g>`;
@@ -320,24 +318,22 @@ function illustrationPlaceholder(subject) {
  * @param {'pessoa'|'ilha'|'item'} kind
  * @param {object} data registro do jogo
  * @param {string} cls classes do Tailwind
- * @param {{alt?: string, auto?: boolean, placeholder?: string}} [opts] `alt` vazio quando o nome já está escrito ao lado
+ * @param {{alt?: string, placeholder?: string}} [opts] `alt` vazio quando o nome já está escrito ao lado
  */
 function illustrationImg(kind, data, cls, opts) {
   const o = opts || {};
   const subject = illustrationSubject(kind, data);
-  if (o.auto !== undefined) subject.auto = o.auto;
-  const before = ILLUSTRATION_SUBJECTS.get(subject.key);
-  if (before && before.auto) subject.auto = true;
   ILLUSTRATION_SUBJECTS.set(subject.key, subject);
-  const ready = window.UVP_ILLUSTRATIONS ? window.UVP_ILLUSTRATIONS.readySrc(subject.key) : '';
+  const ready = window.UVP_ILLUSTRATIONS ? window.UVP_ILLUSTRATIONS.readySrc(subject) : '';
   return `<img src="${ready || o.placeholder || illustrationPlaceholder(subject)}" alt="${esc(o.alt || '')}" data-ilu="${esc(subject.key)}" class="${cls}" decoding="async" loading="lazy">`;
 }
 
-/** A mesma imagem num botão que abre a janela de ver e gerar. `opts.wide` ocupa a linha. */
+/** A mesma imagem num botão que a abre grande; sem imagem, o botão fica desligado. `opts.wide` ocupa a linha. */
 function illustrationButton(kind, data, cls, opts) {
-  const key = illustrationSubject(kind, data).key;
-  const ready = window.UVP_ILLUSTRATIONS && window.UVP_ILLUSTRATIONS.readySrc(key);
-  return `<button type="button" data-ilu-abrir="${esc(key)}" aria-label="Ver ou gerar a imagem de ${esc((data && (data.name || data.item)) || 'pessoa')}" class="ilu-botao${ready ? ' ilu-pronta' : ''} ${opts && opts.wide ? 'block w-full' : 'block shrink-0'} ${(opts && opts.box) || ''} rounded-lg">${illustrationImg(kind, data, cls, opts)}</button>`;
+  const subject = illustrationSubject(kind, data);
+  const { key } = subject;
+  const ready = window.UVP_ILLUSTRATIONS && window.UVP_ILLUSTRATIONS.readySrc(subject);
+  return `<button type="button" data-ilu-abrir="${esc(key)}"${ready ? '' : ' disabled'} aria-label="Ver a imagem de ${esc((data && (data.name || data.item)) || 'pessoa')}" class="ilu-botao${ready ? ' ilu-pronta' : ''} ${opts && opts.wide ? 'block w-full' : 'block shrink-0'} ${(opts && opts.box) || ''} rounded-lg">${illustrationImg(kind, data, cls, opts)}</button>`;
 }
 
 /** Imagem pequena no canto de um cartão de códex, com o texto correndo ao lado. */
