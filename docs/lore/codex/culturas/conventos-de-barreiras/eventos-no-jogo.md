@@ -149,3 +149,63 @@
 [mestre] **Escolha B 4:** Ele agradece em poucas palavras e some antes da chuva apertar.
 [mestre] **Escolha C 1:** Tentar comprar a carta fechada na mesa
 [mestre] **Escolha C 4:** A frieza no olhar encerra o papo sem levantar a voz.
+
+## CON-EV-09 — Badalo Trincado na Chuva de Inverno
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · região: West Blue · tipo: investigacao · figuras: CON-ORG-03 · coleção: CONVENTOS_EVENTOS`
+[mestre] **Sinal:** Vento frio corta a torre do cais em {ilha}, e {1} bate no bronze com um cabo de vassoura mostrando suor escuro saindo da trinca antes mesmo da chuva cair.
+[mestre] **Escolha A 1:** Subir com pano seco e cera quente para vedar a fenda junto dela
+[mestre] **Escolha A 4:** O bronze para de pingar por ora e a guarda libera o trapiche com alívio.
+[mestre] **Escolha B 1:** Descer até o canal raso para procurar o que faz o metal vibrar
+[mestre] **Escolha B 4:** Entre estacas podres aparece um cofre aberto soltando gosto de ferro na água.
+[mestre] **Escolha C 1:** Recomendar ao mestre do porto fechar a doca e cobrar passagem dobrada
+[mestre] **Escolha C 4:** A taxa enche o cofre da vila, mas os pescadores fecham a cara para o bando.
+
+## CON-EV-10 — O Baú sem Marca na Alfândega
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · região: West Blue · tipo: comercio · figuras: CON-ORG-09 · coleção: CONVENTOS_EVENTOS`
+[mestre] **Sinal:** No galpão da receita em {ilha}, {1} segura um pé de cabra sobre um baú de cedro lacrado com cera amarela que cheira a ferro doce enquanto o dono empurra moedas pelo balcão.
+[mestre] **Escolha A 1:** Recusar a propina e ajudar a abrir o baú ao ar livre longe das casas
+[mestre] **Escolha A 4:** Dentro dorme um maço de tiras estragadas que vira cinza sem ferir ninguém.
+[mestre] **Escolha B 1:** Comprar o baú fechado e despachar o frete para um convento distante
+[mestre] **Escolha B 4:** A viagem pesa nos braços do bando, mas a entrega rende pagamento honesto e carta de passagem.
+[mestre] **Escolha C 1:** Aceitar as moedas para fingir que o lacre nunca foi visto
+[mestre] **Escolha C 4:** A bolsa engorda rápido e o dono some antes da neblina baixar no píer.
+
+## CON-EV-11 — Corrente Torta na Forja do Despenhadeiro
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · região: Grand Line · tipo: prova · figuras: CON-ORG-16 · coleção: CONVENTOS_EVENTOS`
+[mestre] **Sinal:** O fole ofega na oficina de {ilha} enquanto um elo grosso brilha branco; {1} joga a tenaz no banco e desafia quem tiver pulso firme para mergulhar o ferro na tina de salmoura antes de trincar.
+[mestre] **Escolha A 1:** Segurar a tenaz com as mãos enluvadas e baixar o elo de uma vez só
+[mestre] **Escolha A 4:** O vapor sobe com chiado limpo e o ferreiro entrega um gancho bem temperado.
+[mestre] **Escolha B 1:** Usar uma talha de corda do navio para guiar a peça sem queimar o braço
+[mestre] **Escolha B 4:** A manobra atrasa um pouco, mas o elo sai reto e ganha elogio seco do mestre.
+[mestre] **Escolha C 1:** Pedir carvão de reserva em vez de ajudar na forja quente
+[mestre] **Escolha C 4:** O ferreiro fecha a cara e cobra o dobro pelo conserto do casco no dia seguinte.
+
+## CON-EV-12 — Pregão de Pano Rasgado no Trapiche
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · região: Novo Mundo · tipo: boato · figuras: CON-ORG-20 · coleção: CONVENTOS_EVENTOS`
+[mestre] **Sinal:** Sob a tolda baixa de {ilha}, {1} fecha o caderno devagar ao ouvir um marinheiro de porre falar de um cofre pescado fora do escolho e oferece o primeiro lance por pistas do barco sem luz.
+[mestre] **Escolha A 1:** Dividir um caldo quente com o bêbado para saber onde o bote atracou
+[mestre] **Escolha A 4:** Entre roncos o marujo solta o nome da enseada e ganha um cobertor seco.
+[mestre] **Escolha B 1:** Avisar o leiloeiro que há agentes de pano cinza contando velas na baía
+[mestre] **Escolha B 4:** As caixas somem sob o assoalho em silêncio e o bando ganha crédito no balcão.
+[mestre] **Escolha C 1:** Inventar uma rota falsa para afastar curiosos e seguir direto à enseada
+[mestre] **Escolha C 4:** O truque engana metade do salão, mas o leiloeiro desconfiado guarda o nome do bando.
+
+## CON-EV-13 — Giz Borrado na Hospedaria do Cais
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · região: East Blue · tipo: encontro · figuras: CON-ORG-37 · coleção: CONVENTOS_EVENTOS`
+[mestre] **Sinal:** Um cão encharcado atravessa a soleira fresca de {ilha} e borra o risco branco; {1} corre atrás da lata de cal antes que o estalajadeiro veja o estrago e corte o jantar dela.
+[mestre] **Escolha A 1:** Segurar o cachorro com um pedaço de peixe enquanto ela refaz a linha
+[mestre] **Escolha A 4:** A pintura seca firme e a aprendiz paga o favor com café passado na hora.
+[mestre] **Escolha B 1:** Passar uma prancha de madeira por cima do giz até o chão secar direito
+[mestre] **Escolha B 4:** Os hóspedes entram sem pisar na cal e o dono agradece oferecendo quarto barato.
+[mestre] **Escolha C 1:** Ignorar a pressa e negociar o saco de cal sobrando para vedar frestas do convés
+[mestre] **Escolha C 4:** A troca sai barata, embora a menina termine a noite lavando tigela sem ajuda.
+
+## CON-EV-14 — Destroço Preso no Canal Raso
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · região: South Blue · tipo: zona_perigosa · figuras: CON-ORG-61 · coleção: CONVENTOS_EVENTOS`
+[mestre] **Sinal:** A vazante trava uma balsa podre entre as boias de {ilha}; {1} estica o cabo com a costura de breu estalando e aponta a mancha fria que vaza do porão arrombado.
+[mestre] **Escolha A 1:** Ajudar a rebocar o casco vazio para fora da rota dos botes de pesca
+[mestre] **Escolha A 4:** A passagem abre antes da noite e as famílias do baixio mandam peixe fresco ao convés.
+[mestre] **Escolha B 1:** Queimar o pano encharcado do porão com tocha antes de soltar a amarra
+[mestre] **Escolha B 4:** A fumaça espanta o frio da água, mas o vento leva cinza até as velas da proa.
+[mestre] **Escolha C 1:** Vasculhar os baús presos dentro do casco antes que a maré vire
+[mestre] **Escolha C 4:** Saem moedas velhas e pregos de bronze, junto com um arranhão gelado no braço.
