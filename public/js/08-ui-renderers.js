@@ -321,10 +321,10 @@ function fightCardHtml(f) {
  */
 const CHOICE_LOOKS = Object.freeze([
   { test: /lut|atac|golpe|duel|briga|enfrent|bater/i, icon: 'swords' },
-  { test: /fug|corr|escap|escond|sair de/i, icon: 'footprints' },
+  { test: /trein|poder|técnic|tecnic|medit/i, icon: 'zap' },
+  { test: /\bfug|escap|escond|correr|sair de/i, icon: 'footprints' },
   { test: /tavern|beb|boato|ouvir/i, icon: 'beer' },
   { test: /convid|recrut|tripul|gente|bando|companheir/i, icon: 'users' },
-  { test: /trein|poder|técnic|tecnic|medit/i, icon: 'zap' },
   { test: /olh|observ|vigi|espi|telhado|mapear/i, icon: 'eye' },
   { test: /zarp|naveg|viaj|barco|navio|velej|mar aberto/i, icon: 'sailboat' },
   { test: /convers|fal|pergunt|negoci|propor|pedir/i, icon: 'message-circle' },
@@ -722,12 +722,12 @@ function renderJogar() {
         </div>
       </div>
     </div>
-    ${premiseInNarration ? '' : `<p class="uvp-premise">${esc(s.premise)}</p>`}
     ${fight ? `<div class="card uvp-fight">${fightCardHtml(fight)}</div>` : ''}
 
     <div class="uvp-play-grid">
         <div id="cena-narracao" class="card uvp-paper">
           <h2 class="sr-only">Narração</h2>
+          ${premiseInNarration ? '' : `<p class="uvp-premise">${esc(s.premise)}</p>`}
           <div class="uvp-paper-text">
             ${firstParas.map(paraHtml).join('')}
             ${restParas.length ? `<details class="uvp-readmore"><summary>Ler a cena inteira</summary><div class="uvp-paper-text">${restParas.map(paraHtml).join('')}</div></details>` : ''}
@@ -4418,7 +4418,11 @@ function groupWorldTab(root) {
     bar.setAttribute('aria-label', 'Partes do mapa');
     root.prepend(bar);
   }
-  bar.innerHTML = present.map(g => `<button type="button" class="uvp-chip${g.id === worldGroup ? ' is-on' : ''}" data-world-group-btn="${g.id}" aria-pressed="${g.id === worldGroup}">${g.label}</button>`).join('');
+  // A aba é vigiada (watchScreenText): só reescreve os atalhos quando mudam, senão a vigia chama esta função sem fim.
+  const chips = present.map(g => `<button type="button" class="uvp-chip${g.id === worldGroup ? ' is-on' : ''}" data-world-group-btn="${g.id}" aria-pressed="${g.id === worldGroup}">${g.label}</button>`).join('');
+  if (bar.dataset.drawn === chips) return;
+  bar.dataset.drawn = chips;
+  bar.innerHTML = chips;
   bar.querySelectorAll('[data-world-group-btn]').forEach(b => b.addEventListener('click', () => {
     worldGroup = b.dataset.worldGroupBtn;
     groupWorldTab(root);
