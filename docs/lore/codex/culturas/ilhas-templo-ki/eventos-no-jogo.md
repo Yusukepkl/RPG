@@ -142,3 +142,63 @@
 [mestre] **Escolha B 4:** Todos ganham pão extra para o jantar no navio.
 [mestre] **Escolha C 1:** Puxar o último doce da bandeja sem pedir
 [mestre] **Escolha C 4:** A cara emburrada quase derruba as cadeiras da calçada.
+
+## TKI-EV-09 — A Corda do Sino Frouxo
+`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · região: East Blue · tipo: festa · figuras: TKI-ORG-07 · coleção: KI_EVENTOS`
+[mestre] **Sinal:** A praça de {ilha} cheira a arroz frito e cal seca para a festa do pátio, mas {1} franze a testa diante do sino mudo porque o cabo mestre desfiou antes da batida da alvorada. Uma fila de aprendizes já balança o pé esperando o sinal para soltar as faixas.
+[mestre] **Escolha A 1:** Subir na viga com cabo novo do navio e refazer o nó firme
+[mestre] **Escolha A 4:** O sino estoura limpo sobre o cais e a praça aplaude antes de partir os pães; o barco perde uma amarra boa de reserva.
+[mestre] **Escolha B 1:** Sugerir abrir a festa batendo uma tampa de panela pesada no ritmo
+[mestre] **Escolha B 4:** {1} torce o nariz, mas a risada das crianças vence a sisudez e rende caldo quente de graça; os veteranos resmungam o turno inteiro.
+[mestre] **Escolha C 1:** Cobrar passagem na escada para deixar curiosos puxarem o badalo
+[mestre] **Escolha C 4:** Entram umas moedas rápidas na sacola antes que {1} corte a corda com um golpe seco e mande o bando descer sem olhar para trás.
+
+## TKI-EV-10 — O Molde Quente na Bigorna
+`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · região: East Blue · tipo: encontro · figuras: TKI-ORG-30 · coleção: KI_EVENTOS`
+[mestre] **Sinal:** Um estalo quente e cheiro de óleo queimado escapam da oficina aberta em {ilha}. {1} segura um par de braçadeiras fumegantes com a tenaz torta e xinga o vento salgado que entortou a têmpera bem antes da encomenda da maré cheia.
+[mestre] **Escolha A 1:** Manter o fole andando no mesmo ritmo enquanto o ferro esfria no balde
+[mestre] **Escolha A 4:** O metal fecha sem trinca e {1} oferece ajuste grátis numa peça do convés; a fumaça deixa as mangas pretas de fuligem e o braço doído.
+[mestre] **Escolha B 1:** Buscar areia seca da praia para abafar o braseiro devagar
+[mestre] **Escolha B 4:** A espera salva o par inteiro sem rachadura e rende boa conversa sobre lutadores da costa, mas consome parte da tarde no ancoradouro.
+[mestre] **Escolha C 1:** Testar o peso da braçadeira ainda quente no braço para impressionar a fila
+[mestre] **Escolha C 4:** A pele arde na hora e o riso seco da oficina inteira sai mais caro que qualquer pomada comprada no mercado do cais.
+
+## TKI-EV-11 — O Trenó Parado na Vala
+`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · região: North Blue · tipo: crise · figuras: TKI-ORG-29 · coleção: KI_EVENTOS`
+[mestre] **Sinal:** A nevasca fecha a curva acima de {ilha} e o eixo de madeira de um trenó de correio cede no meio da trilha branca. {1} agarra o saco de couro contra o peito enquanto o vento gelado sopra papéis e peças pequenas para perto do barranco.
+[mestre] **Escolha A 1:** Amarrar uma prancha reserva sob o eixo e puxar o trenó até o abrigo
+[mestre] **Escolha A 4:** As encomendas chegam secas no galpão e a vila paga com lenha e peixe defumado; o frio rasga os lábios e gasta corda do barco.
+[mestre] **Escolha B 1:** Ajudar a recolher cada embrulho antes de a neve cobrir a vala
+[mestre] **Escolha B 4:** Nenhum recado se perde e {1} entrega uma carta de aviso sobre rondas do norte, mas o trenó fica para trás entupido de gelo.
+[mestre] **Escolha C 1:** Abrir a lona atrás de alguma peça boa para trocar no próximo porto
+[mestre] **Escolha C 4:** A carga vale menos do que parece e os moradores fecham o portão da hospedaria para a tripulação antes do anoitecer.
+
+## TKI-EV-12 — Chiado Estranho na Hélice
+`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Grand Line · tipo: encontro · figuras: TKI-ORG-12 · coleção: KI_EVENTOS`
+[mestre] **Sinal:** O trapiche de {ilha} treme quando uma lancha branca de teste ronca fora de compasso antes de encostar. {1} encosta o ouvido na chapa quente, trava o leme com o pé e aponta uma limalha fina suja de óleo escuro presa na rosca da hélice.
+[mestre] **Escolha A 1:** Desmontar o eixo no sol forte usando a caixa de ferramentas do navio
+[mestre] **Escolha A 4:** Aparece um pino gasto limado de propósito e {1} agradece cedendo uma peça sobressalente limpa; as mãos saem cortadas de rebarba.
+[mestre] **Escolha B 1:** Desconfiar da plateia quieta no cais e vigiar quem corre até o galpão
+[mestre] **Escolha B 4:** Um ajudante foge pelos tonéis deixando um bilhete de comprador clandestino; a oficina paga refeição e abrigo, mas perde o ritmo do conserto.
+[mestre] **Escolha C 1:** Recomendar bater no casco com uma marreta até o barulho parar
+[mestre] **Escolha C 4:** A pá trinca de vez num estouro agudo e {1} manda o bando pagar o prego e esperar fora da oficina.
+
+## TKI-EV-13 — O Vaso na Beira da Nuvem
+`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Ilhas do Céu · tipo: zona_perigosa · figuras: TKI-ORG-22 · coleção: KI_EVENTOS`
+[mestre] **Sinal:** Uma rajada úmida inclina as pedras soltas na borda de {ilha} e arrasta um canteiro de barro com mudas raras para perto do abismo branco. {1} segura a alça do vaso com as duas mãos escorregando no musgo molhado enquanto o ar fino corta o fôlego.
+[mestre] **Escolha A 1:** Deitar no chão molhado e passar uma cinta de pano pela cintura dela
+[mestre] **Escolha A 4:** Puxam gente e barro para o seco sem perder uma folha; o esforço deixa o peito arfando pesado no ar alto e os joelhos ralados.
+[mestre] **Escolha B 1:** Salvar apenas os ramos maiores e deixar o vaso cair fora da corrente
+[mestre] **Escolha B 4:** As mudas sobrevivem intactas no bolso da túnica e {1} recompensa com chá forte de raiz; o caco seco no abismo custa um sermão calado.
+[mestre] **Escolha C 1:** Arrancar uma folha escondida no meio da confusão para vender depois
+[mestre] **Escolha C 4:** A brisa vira de repente, o galho murcha antes da descida e a confiança do terraço azeda na mesma hora.
+
+## TKI-EV-14 — O Poço Fechado na Cratera
+`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Novo Mundo · tipo: crise · figuras: TKI-ORG-26 · coleção: KI_EVENTOS`
+[mestre] **Sinal:** O pó cinza não assenta no acampamento seco de {ilha} depois que dois vigias de armadura branca largaram tábuas atravessadas sobre a boca do poço d'água. {1} bate um pé na tábua procurando folga enquanto barqueiros cansados balançam cantis vazios na fila.
+[mestre] **Escolha A 1:** Ajudar a levantar as vigas pesadas em silêncio e dividir a água primeiro
+[mestre] **Escolha A 4:** Todos enchem os cantis antes do pôr do sol e {1} ensina um canal de fuga contra ronda; o suor salgado cobra o corpo e o tempo de maré.
+[mestre] **Escolha B 1:** Riscar sinal falso longe do poço para desviar os vigias até a encosta
+[mestre] **Escolha B 4:** A poeira compra fôlego suficiente para limpar o acesso sem pancada, mas a mentira deixa o porto de olho aberto na saída.
+[mestre] **Escolha C 1:** Cobrar ficha por caneca cheia antes de abrir a tampa de madeira
+[mestre] **Escolha C 4:** O saco de moedas enche depressa enquanto os barqueiros fecham a cara; na manhã seguinte ninguém segura a amarra do barco na saída.
