@@ -42,11 +42,18 @@ async function t(name, fn) {
   }
 }
 
-await t('RE-01 raças: as 13 do códex, cada uma com corpo, uma vantagem e uma desvantagem', () => {
-  const r = run(`return RACES.map(x => ({ id: x.id, name: x.name, look: x.look, good: x.good, bad: x.bad, body: x.body, world: x.world, lines: x.lines, rules: x.rules }));`);
-  const lore = ['corsarios', 'clas-de-selos'].flatMap(c => [...fs.readFileSync(`docs/lore/codex/culturas/${c}/racas.md`, 'utf8').matchAll(/\b(?:COR|SEL)-RAC-\d+\b/g)]).map(m => m[0]);
+await t('RE-01 raças: todas as das culturas do códex, cada uma com corpo, uma vantagem e uma desvantagem', () => {
+  const r = run(`return RACES.map(x => ({ id: x.id, name: x.name, culture: x.culture, look: x.look, good: x.good, bad: x.bad, body: x.body, world: x.world, lines: x.lines, rules: x.rules }));`);
+  const base = 'docs/lore/codex/culturas';
+  const lore = fs.readdirSync(base).filter(c => fs.existsSync(`${base}/${c}/racas.md`))
+    .flatMap(c => [...fs.readFileSync(`${base}/${c}/racas.md`, 'utf8').matchAll(/^## ([A-Z]{3}-RAC-\d+)\b/gm)]).map(m => m[1]);
+  assert.ok(lore.length >= 13, 'o códex tem raças das culturas');
   assert.deepEqual(r.map(x => x.id).sort(), [...new Set(lore)].sort(), 'nenhuma inventada, nenhuma de fora');
   assert.equal(r[0].id, HUMAN);
+  // Cada cultura vem junta, com nome e sem o nome da obra.
+  const vistas = [];
+  r.forEach((x, i) => { if (i === 0 || x.culture !== r[i - 1].culture) { assert.ok(!vistas.includes(x.culture), 'cultura separada: ' + x.culture); vistas.push(x.culture); } });
+  vistas.forEach(c => assert.ok(c && !/\(/.test(c), 'cultura com nome limpo: ' + c));
   r.forEach(x => {
     ['name', 'look', 'good', 'bad', 'body', 'world'].forEach(k => assert.ok(x[k], x.id + ' sem ' + k));
     const said = JSON.stringify([x.name, x.look, x.good, x.bad, x.lines]);
