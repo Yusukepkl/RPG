@@ -143,3 +143,63 @@
 [mestre] **Escolha B 4:** O ritmo firme agrada a doca inteira e anima a tripulação.
 [mestre] **Escolha C 1:** Passar o chapéu cobrando moeda da plateia
 [mestre] **Escolha C 4:** Poucos pagam e o anfitrião dá risada achando a ideia audaciosa.
+
+## SEL-EV-09 — Cabo Partido na Balsa da Geada
+`original: sim · cultura: Clãs de Selos (Naruto) · região: North Blue · tipo: crise · figuras: SEL-ORG-03 · coleção: SELOS_EVENTOS`
+[mestre] **Sinal:** A água cinzenta açoita o cais de {ilha} quando o cabo da balsa estala e {1} segura o leme de lado sob a neblina espessa.
+[mestre] **Escolha A 1:** Lançar corda seca do convés e firmar o nó no cabeço de pedra
+[mestre] **Escolha A 4:** A amarra segura o tranco com o braço ardendo de frio, e a balsa encosta sem perder carga.
+[mestre] **Escolha B 1:** Puxar os barris encharcados para longe da proa torta
+[mestre] **Escolha B 4:** O convés alivia depressa, embora a madeira úmida cobre escorregão e joelho esfolado.
+[mestre] **Escolha C 1:** Cobrar tarifa pesada para ajudar os passageiros na rampa
+[mestre] **Escolha C 4:** As bolsas tilintam rápido, mas os barqueiros fecham a cara e negam abrigo no retorno.
+
+## SEL-EV-10 — Feira de Tiras Secas no Trapiche
+`original: sim · cultura: Clãs de Selos (Naruto) · região: East Blue · tipo: festa · figuras: SEL-ORG-50 · coleção: SELOS_EVENTOS`
+[mestre] **Sinal:** Fileiras de papel branco estalam nos postes de {ilha}, onde {1} distribui pincel e goma morna para quem quiser pintar um aviso de boa travessia.
+[mestre] **Escolha A 1:** Pendurar uma tira do bando no alto do mastro comum
+[mestre] **Escolha A 4:** A praça bate palma e a banca de chá entrega pão de milho ainda quente ao grupo.
+[mestre] **Escolha B 1:** Segurar a bacia de goma enquanto o vento gira o varal
+[mestre] **Escolha B 4:** Nenhum papel voa para a água, e os artesãos dividem um rolo novo de pano encerado.
+[mestre] **Escolha C 1:** Misturar uma tira azul falsa no varal para atrapalhar fiscal
+[mestre] **Escolha C 4:** A brincadeira rende riso baixo na taverna, mas atrai patrulha atenta quando o sol cai.
+
+## SEL-EV-11 — Lente Rachada na Bancada de Sal
+`original: sim · cultura: Clãs de Selos (Naruto) · região: West Blue · tipo: encontro · figuras: SEL-ORG-73 · coleção: SELOS_EVENTOS`
+[mestre] **Sinal:** Cheiro de vidro quente toma o galpão de {ilha} enquanto {1} limpa o sal dos dedos sobre uma lente partida no balcão.
+[mestre] **Escolha A 1:** Trazer areia limpa do convés para calçar o molde da troca
+[mestre] **Escolha A 4:** A peça encaixa sem lascar, e a oficina oferece ajuste gratuito na luneta de bordo.
+[mestre] **Escolha B 1:** Segurar a lanterna firme para guiar o corte do aro
+[mestre] **Escolha B 4:** O olho arde na fumaça fina, mas o mestre ensina um sinal de luz útil na bruma.
+[mestre] **Escolha C 1:** Comprar a lente trincada barata para revender longe dali
+[mestre] **Escolha C 4:** O negócio fecha bem rápido, embora o nome do bando fique marcado nas docas vizinhas.
+
+## SEL-EV-12 — Comporta Travada na Maré Quente
+`original: sim · cultura: Clãs de Selos (Naruto) · região: South Blue · tipo: crise · figuras: SEL-ORG-75 · coleção: SELOS_EVENTOS`
+[mestre] **Sinal:** A cisterna baixa chia sob o pátio de {ilha} e {1} bate a chave-gancho no ferrolho emperrado antes que a água salgada invada o tanque doce.
+[mestre] **Escolha A 1:** Calçar a roda com cunha de madeira e forçar junto
+[mestre] **Escolha A 4:** Os ombros doem do esforço, mas o lacre fecha a tempo e o bairro guarda a lembrança.
+[mestre] **Escolha B 1:** Abrir vala rasa na areia para desviar o jato salgado
+[mestre] **Escolha B 4:** O barro gruda até a cintura e atrasa a saída, mas salva os poços das casas baixas.
+[mestre] **Escolha C 1:** Encher os próprios barris primeiro enquanto a fila discute
+[mestre] **Escolha C 4:** O porão parte pesado de água limpa, porém o povo fecha as bancas de comida ao bando.
+
+## SEL-EV-13 — Fios Cruzados no Galpão das Marionetes
+`original: sim · cultura: Clãs de Selos (Naruto) · região: Grand Line · tipo: encontro · figuras: SEL-ORG-10 · coleção: SELOS_EVENTOS`
+[mestre] **Sinal:** Um braço de carga gira descontrolado na mesa de {ilha} e {1} agarra o carretel de corda fina pedindo que ninguém pise nas peças soltas.
+[mestre] **Escolha A 1:** Soltar o pino de trava devagar para abaixar a viga
+[mestre] **Escolha A 4:** O estalo seco para a roda sem quebrar dedo, rendendo boa graxa e conserto na roldana.
+[mestre] **Escolha B 1:** Recolher as molas espalhadas antes que rolem para o canal
+[mestre] **Escolha B 4:** O cuidado evita prejuízo pesado, e a artesã entrega um mapa de oficinas confiáveis.
+[mestre] **Escolha C 1:** Guardar uma roldana boa escondida na mochila na confusão
+[mestre] **Escolha C 4:** A peça vale prata no mercado livre, mas a oficina percebe a falta antes da maré descer.
+
+## SEL-EV-14 — Tempestade de Cobre no Penhasco
+`original: sim · cultura: Clãs de Selos (Naruto) · região: Novo Mundo · tipo: zona_perigosa · figuras: SEL-ORG-17 · coleção: SELOS_EVENTOS`
+[mestre] **Sinal:** Os pelos do antebraço arrepiam no alto de {ilha} enquanto {1} bate o tambor seco avisando para recuar antes que a descarga corra pelos fios de cobre.
+[mestre] **Escolha A 1:** Fincar estaca de madeira longe do cais e desmontar o varal metálico
+[mestre] **Escolha A 4:** A mão queima no ferro quente, mas o trapiche escapa inteiro e os vigias cedem corda seca.
+[mestre] **Escolha B 1:** Guiar os estivadores pela trilha baixa até o abrigo de pedra
+[mestre] **Escolha B 4:** O grupo perde tempo valioso na chuva fechada, mas ninguém cai sob os raios da encosta.
+[mestre] **Escolha C 1:** Largar a amarra cedo e escapar pelo canal raso
+[mestre] **Escolha C 4:** O casco sai inteiro sem esperar o estrago, deixando cabo perdido e murmúrio feio no porto.
