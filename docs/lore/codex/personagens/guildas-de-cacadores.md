@@ -26,6 +26,7 @@
 ## CAN-LEORIO-PARADINIGHT — Fábio Correia
 `original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Médico/Cirurgião · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
 **Papel:** Quer se formar médico para atender de graça quem não tem moeda no bolso.
+**Aparência:** Humano alto e magro de pele clara bronzeada, cabelo castanho-escuro despenteado, bigode ralo e sobrancelhas grossas sobre olhos atentos; veste jaleco encardido aberto sobre camisa azul de colarinho folgado, calça de brim escura e carrega bolsa de couro pesada cheia de frascos de vidro.
 **Voz (lore nova):**
 Rank: C · Região: West Blue · Papel: Quer se formar médico para atender de graça quem não tem moeda no bolso.
 **Jeito:** Fala alta, franca e esquentada; puxa conta de remédio, injustiça de porto e indignação sem filtro.
@@ -39,6 +40,7 @@ Rank: C · Região: West Blue · Papel: Quer se formar médico para atender de g
 ## CAN-WING — Kazuo Yamada
 `original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Especialista/Estrategista · estágio: 3 · rank: B · região: West Blue · coleção: NPC_BANK`
 **Papel:** Mestre de Nen que cobra fundamento, calma e paciência antes de qualquer truque.
+**Aparência:** Humano de porte reto e pele oliva clara, cabelo preto curto com fios grisalhos nas têmporas e rosto sereno sem barba; veste camisa branca de algodão com mangas presas no antebraço, faixa de pano azul-petróleo na cintura, calça cinza simples e traz pó de giz branco nos dedos.
 **Voz (lore nova):**
 Rank: B · Região: West Blue · Papel: Mestre de Nen que cobra fundamento, calma e paciência antes de qualquer truque.
 **Jeito:** Frases calmas, curtas e firmes de professor antigo; puxa base, fôlego e o estrago que atalho causa.
@@ -52,6 +54,7 @@ Rank: B · Região: West Blue · Papel: Mestre de Nen que cobra fundamento, calm
 ## CAN-GON-FREECSS — Téo Amaral
 `original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Garoto de ilha atrás de pistas do pai caçador que sumiu no mar.
+**Aparência:** Humano jovem e atarracado de pele morena queimada de sol, olhos castanhos largos e cabelo preto crespo curto sob boné de lona azul desbotado; veste camiseta ocre de algodão grosso, bermuda de sarja parda até o joelho, botina gasta de trilha e mochila de pano amarrada às costas.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Garoto de ilha atrás de pistas do pai caçador que sumiu no mar.
 **Jeito:** Frases curtas, curiosas e diretas até demais; puxa rastro de bicho, barco que passou e promessa simples.
@@ -65,6 +68,7 @@ Rank: B · Região: Grand Line · Papel: Garoto de ilha atrás de pistas do pai 
 ## CAN-KILLUA-ZOLDYCK — Caio Vasques
 `original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Herdeiro fugido de uma família famosa de assassinos de contrato.
+**Aparência:** Humano jovem e magro de pele clara com tom oliva, cabelo castanho-claro liso na altura da orelha e sobrancelhas retas; veste blusão cinza de gola alta com mangas dobradas, calça comprida escura de bolsos fundos, sapato surrado de lona e bate uma ficha de osso contra a palma aberta.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Herdeiro fugido de uma família famosa de assassinos de contrato.
 **Jeito:** Frases rápidas, irônicas e soltas que esfriam num piscar; puxa aposta curta, risco e rota limpa de fuga.
@@ -78,6 +82,7 @@ Rank: A · Região: Grand Line · Papel: Herdeiro fugido de uma família famosa 
 ## CAN-KURAPIKA — Estêvão Matos
 `original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Especialista/Caçador de Recompensas · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Último de um clã saqueado; caça quem vendeu os medalhões antigos do seu povo.
+**Aparência:** Carmínio esguio de pele clara marcada pelo frio, cabelo castanho-escuro liso cortado curto sobre a testa e olhos cor de mel que acendem em brasa vermelha sob raiva; veste casaco comprido azul-noite fechado por fivelas de latão, camisa creme de gola firme, luva de couro no pulso direito e botas baixas de viagem.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Último de um clã saqueado; caça quem vendeu os medalhões antigos do seu povo.
 **Jeito:** Frases formais, tensas e exatas; puxa contrato, leilão sujo e justiça cobrada sem choro.
@@ -91,6 +96,7 @@ Rank: A · Região: Grand Line · Papel: Último de um clã saqueado; caça quem
 ## CAN-FEITAN-PORTOR — Igor Savela
 `original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Cobrador cruel da quadrilha; quanto mais apanha, mais quente e perigoso fica o revide.
+**Aparência:** Humano baixo e compacto de pele pálida-oliva, cabelo preto ralo cortado rente na nuca e cicatriz curta perto da boca; veste jaqueta de lona cor de chumbo aberta até o peito sobre camisa escura, anel pesado de ferro no polegar, faixa cinza na cintura e carrega faca curta enrolada em pano cru.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Cobrador cruel da quadrilha; quanto mais apanha, mais quente e perigoso fica o revide.
 **Jeito:** Frases curtíssimas, secas e truncadas; puxa dor, impaciência e desprezo por conversa mole.
@@ -104,6 +110,7 @@ Rank: A · Região: Grand Line · Papel: Cobrador cruel da quadrilha; quanto mai
 ## CAN-BISCUIT-KRUEGER — Beatriz Nóbrega
 `original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Avaliadora de pedras raras que esconde um punho de mestre sob porte miúdo.
+**Aparência:** Humana de porte miúdo e ombros firmes, pele clara sardenta e cabelo castanho-dourado preso num coque baixo com grampo simples; veste casaco curto bege de lã sobre blusa branca fechada, saia-calça de brim marrom até o tornozelo, botinas reforçadas e traz lupa de latão pendurada no pescoço.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Avaliadora de pedras raras que esconde um punho de mestre sob porte miúdo.
 **Jeito:** Alterna voz mansa de compradora distraída com ordem seca de contramestre; fala de lapidação, calo na mão e base frouxa.
@@ -117,6 +124,7 @@ Rank: S · Região: Grand Line · Papel: Avaliadora de pedras raras que esconde 
 ## CAN-HISOKA-MOROW — César Palhares
 `original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Duelista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Prestidigitador de cais que mede duelistas como quem testa aço na forja.
+**Aparência:** Humano alto e flexível de pele clara pálida, cabelo preto comprido puxado para trás em rabo solto e sorriso seco de canto; veste colete vinho-escuro bem cortado sobre camisa listrada cinza, calça ajustada de tecido preto, sapato fino de couro e gira dois dados de marfim entre os dedos.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Prestidigitador de cais que mede duelistas como quem testa aço na forja.
 **Jeito:** Voz arrastada e brincalhona, cheia de pausas; fala de têmpera, moeda falsa e hora certa de sangrar.
@@ -130,6 +138,7 @@ Rank: S · Região: Grand Line · Papel: Prestidigitador de cais que mede duelis
 ## CAN-SILVA-ZOLDYCK — Heitor Vasques
 `original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Chefe da casa de executores pagos, erguida num penhasco fechado a correntes.
+**Aparência:** Humano largo e alto de pele oliva curtida, cabelo castanho-escuro grosso com mechas grisalhas aparado no pescoço e barba baixa cerrada; veste sobretudo pesado de couro marrom-escuro sobre túnica cinza de gola fechada, cinturão liso de fivela opaca e botas firmes de montanha.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Chefe da casa de executores pagos, erguida num penhasco fechado a correntes.
 **Jeito:** Frases curtas, baixas e sem ornamento; fala de prazo, dívida quitada e trabalho sem barulho.
@@ -143,6 +152,7 @@ Rank: SS · Região: Novo Mundo · Papel: Chefe da casa de executores pagos, erg
 ## CAN-CHROLLO-LUCILFER — Tomás Alvim
 `original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Capitão/Estrategista · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Comandante da quadrilha das aranhas de sucata; copia e guarda técnicas alheias.
+**Aparência:** Humano de estatura média e postura calma, pele parda clara, cabelo castanho-escuro liso penteado para o lado e olhos estreitos tranquilos; veste casaco reto de sarja grafite com bolsos internos fundos sobre camisa escura sem colarinho, calça de brim preta e carrega caderno gasto amarrado com barbante.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Comandante da quadrilha das aranhas de sucata; copia e guarda técnicas alheias.
 **Jeito:** Fala mansa, educada e firme, de quem confere inventário em silêncio; puxa caderno de bordo, perda e preço de relíquia.
@@ -156,6 +166,7 @@ Rank: SS · Região: Novo Mundo · Papel: Comandante da quadrilha das aranhas de
 ## CAN-GING-FREECSS — Dante Amaral
 `original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Especialista/Arqueólogo · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Batedor de ruínas famoso por desaparecer assim que alguém junta papelada.
+**Aparência:** Humano de porte ágil e pele morena queimada de sol, barba por fazer castanha escura e cabelo preto crespo curto salpicado de poeira de estrada; veste camisa xadrez desbotada com mangas enroladas acima do cotovelo, calça cáqui remendada nos joelhos, bota baixa gasta e leva carta náutica dobrada no bolso de trás.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Batedor de ruínas famoso por desaparecer assim que alguém junta papelada.
 **Jeito:** Conversa solta, provocadora e cheia de desvio; puxa maré errada, mapa incompleto e aposta de mesa.
@@ -169,6 +180,7 @@ Rank: SS · Região: Novo Mundo · Papel: Batedor de ruínas famoso por desapare
 ## CAN-ISAAC-NETERO — Aurélio Fontoura
 `original: sim · cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Velho presidente das guildas, rápido feito piscar de farol.
+**Aparência:** Humano idoso de ossatura seca e antebraços nodulosos, pele curtida pelo sol, cabeça raspada com barba branca curta aparada e sorriso de rugas fundas; veste camisa ampla de linho cru aberta no colarinho, calça larga de algodão pardo, sandália de corda e carrega leque de palha trançada junto às duas pedras de rio na mão.
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Velho presidente das guildas, rápido feito piscar de farol.
 **Jeito:** Voz seca de galho rachando, brincalhona no começo e cortante quando cobra postura; puxa custo, aposta e respeito ganho na pele.
@@ -182,11 +194,13 @@ Rank: SSS · Região: Novo Mundo · Papel: Velho presidente das guildas, rápido
 ## NPC-006 — Kiko Ferraz
 `cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: civil · estágio: 0 · região: Grand Line · local: LOC-010 · coleção: NPC_BANK`
 **Papel:** Leiloeiro clandestino do Anel Zero; só vende.
+**Aparência:** Dobrino alto e esguio de pele fosca cor de barro claro, pescoço flexível, braços compridos e olhos pequenos que varrem a sala sem parar; veste paletó preto gasto de mangas ajustadas sobre camisa marfim manchada de tinta, gravata torta de algodão escuro e guarda martelinho de madeira dura no bolso do peito.
 <!-- dados: {"_col":"NPC_BANK","_ord":167,"id":"NPC-006","name":"Kiko Ferraz","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"leiloeiro clandestino","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-010","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","Grand Line","crime"]} -->
 
 ## ANT-03 — Renata "Agulha" Mendes
 `cultura: Guildas de Caçadores (Hunter x Hunter) · tipo: combatente · classe: Vigia/Caçador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Caçadora de recompensa que mira despertos.
+**Aparência:** Manguina alta e magra de ossos finos, pele acinzentada cor de cascalho de rio, cabelo preto liso preso atrás da orelha e olhar firme sob sobrancelhas retas; veste capa leve verde-musgo sobre gibão de couro escuro, faixa de pano passado em cinza nos tornozelos e duas agulhas finas de osso presas na lapela.
 <!-- dados: {"_col":"NPC_BANK","_ord":180,"id":"ANT-03","name":"Renata \"Agulha\" Mendes","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Caçador","crewClass":"Vigia/Caçador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":true,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
 ## pessoa-celio-furtado — Célio Furtado
@@ -201,6 +215,7 @@ ID: a definir; 65 anos; Aferidor de balanças; Ilha da Balança Torta (East Blue
 - "Balança não tem partido, capitão. Se pendeu para um lado, alguém pôs o dedo."
 - "Ouro de verdade canta fino na pedra. Essa moeda aí é lata pintada."
 **Papel:** Aferidor de balanças; quer aposentar com o nome limpo.
+**Aparência:** Humano idoso de ombros levemente curvados, pele clara enrugada pelo vento do mar, bigode branco espesso e cabelos ralos grisalhos; veste camisa de algodão bege com suspensório de couro marrom, avental grosso azul-desbotado e carrega estojo pequeno de pano com pesos de latão.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":40,"id":"PESSOA-CELIO-FURTADO","name":"Célio Furtado","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aferidor de balanças","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Ilha da Balança Torta","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":65,"ageGroup":"idoso","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-monica-braga — Mônica Braga
@@ -215,6 +230,7 @@ ID: a definir; 36 anos; Bilheteira da arena; Ilha da Arena Branca (West Blue); S
 - "Fila anda para a direita e espada fica na chapelaria. Regra vale para todo mundo."
 - "Se quiser apostar alto, entra no salão. Aqui na porta só vendo ingresso limpo."
 **Papel:** Bilheteira da arena; quer comprar uma casa longe do barulho das lutas.
+**Aparência:** Humana de porte firme e pele parda clara, cabelo castanho ondulado preso com presilha simples atrás da cabeça e olhar atento de quem vigia fila o dia inteiro; veste blusa branca de manga curta sob colete bordô de bolsos fundos, saia comprida cinza e molho de chaves pequenas preso à cintura.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":41,"id":"PESSOA-MONICA-BRAGA","name":"Mônica Braga","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"bilheteira da arena","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha da Arena Branca","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":36,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-pietro-lemos — Pietro Lemos
@@ -229,6 +245,7 @@ ID: a definir; 11 anos; Recolhedor de fichas; Ilha da Arena Branca (West Blue); 
 - "Achado na arquibancada devolvido dá moeda certa! O senhor perdeu alguma ficha azul aí?"
 - "Um dia eu ainda sento naquela cadeira vermelha da frente sem precisar varrer antes!"
 **Papel:** Recolhedor de fichas; quer ver uma final inteira da primeira fila.
+**Aparência:** Humano franzino e ainda criança, pele clara rosada com sardas no nariz, cabelo castanho bagunçado e joelhos marcados de ralada de cais; veste camisa listrada de algodão azul e branco, calça curta abaixo do joelho com alça de pano, sapatos de lona gastos e segura uma lata velha cheia de fichas de metal.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":42,"id":"PESSOA-PIETRO-LEMOS","name":"Pietro Lemos","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"recolhedor de fichas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha da Arena Branca","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":11,"ageGroup":"crianca","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-zilda-tavares — Zilda Tavares
@@ -243,6 +260,7 @@ ID: a definir; 59 anos; Lapidadora de pedras; Porto da Cruz de Sal (West Blue); 
 - "Não me importa onde achou essa pedra, só se o brilho é de verdade."
 - "Quem tem pressa demais para vender joia quase sempre tem alguém correndo atrás."
 **Papel:** Lapidadora de pedras; quer achar uma água-marinha sem rachadura.
+**Aparência:** Humana idosa de mãos secas e ágeis, pele negra clara, cabelos grisalhos enrolados em lenço mostarda sobre a testa e olhos pequenos atentos; veste vestido de algodão cinza-escuro protegido por avental de couro fino coberto de pó de pedra e traz lupa redonda presa por cordão no pescoço.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":43,"id":"PESSOA-ZILDA-TAVARES","name":"Zilda Tavares","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"lapidadora de pedras","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Porto da Cruz de Sal","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":59,"ageGroup":"idoso","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-hugo-paiva — Hugo Paiva
@@ -257,6 +275,7 @@ ID: a definir; 32 anos; Enfermeiro de ringue; Ilha da Arena Branca (West Blue); 
 - "Se quebrou o nariz na luta, senta quieto. Valente que desmaia dá mais trabalho."
 - "Não vem bancar o duro comigo não: esse corte precisa de seis pontos agora."
 **Papel:** Enfermeiro de ringue; quer abrir clínica própria.
+**Aparência:** Humano de ombros largos e braços fortes, pele parda clara, cabelo preto curto e barba fina bem aparada; veste camisa cinza de mangas enroladas sobre calça escura de trabalho, avental branco curto com cheiro de álcool e carrega lata seca de alumínio com agulhas e rolo de faixa.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":44,"id":"PESSOA-HUGO-PAIVA","name":"Hugo Paiva","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"enfermeiro de ringue","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":1,"rank":"D","gift":"segura a própria aura parada em volta do corpo","regionBase":"West Blue","locId":null,"place":"Ilha da Arena Branca","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":32,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-raissa-melo — Raíssa Melo
@@ -271,6 +290,7 @@ ID: a definir; 16 anos; Remadora de bote de correio; Porto da Cruz de Sal (West 
 - "Encomenda lacrada vai direto na mão do capitão. Assina aqui que tenho mais quatro barcos."
 - "Se a maré virar antes do meio-dia, o frete dobra. Combinado?"
 **Papel:** Remadora de bote de correio; quer tirar licença de piloto de escuna.
+**Aparência:** Humana jovem de braços firmes e pele negra clara, tranças curtas presas com elástico verde e rosto concentrado de quem lê maré; veste camisa branca de mangas compridas dobradas, colete simples de lona azul-marinho, calça escura até a canela, botina de borracha e carrega tubo de bambu vedado a tiracolo.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":45,"id":"PESSOA-RAISSA-MELO","name":"Raíssa Melo","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"remadora de bote de correio","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Porto da Cruz de Sal","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-evandro-cordeiro — Evandro Cordeiro
@@ -285,6 +305,7 @@ ID: a definir; 48 anos; Barqueiro de leilão civil; Torre do Truque e das Corren
 - "Entra sem fazer barulho, chefe. O que você carrega na mala não é da minha conta."
 - "A corrente aqui puxa para a pedra. Senta firme e deixa o remo comigo."
 **Papel:** Barqueiro de leilão civil; quer juntar moedas para sair da Grand Line.
+**Aparência:** Humano baixo e atarracado de pele curtida pelo sal, barba grisalha curta e cabelo ralo castanho sob touca escura de lã; veste capa oleada preta sobre suéter grosso marrom, calça de brim encardida de salmoura e segura cabo curto de remo liso apoiado no joelho.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":46,"id":"PESSOA-EVANDRO-CORDEIRO","name":"Evandro Cordeiro","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro de leilão civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":null,"place":"Torre do Truque e das Correntes","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":48,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-marli-guedes — Marli Guedes
@@ -299,6 +320,7 @@ ID: a definir; 45 anos; Estalajadeira de cais neutro; Bastilha de Escória (Novo
 - "Quarto pago adiantado, arma guardada na mala. Quebrou uma cadeira, paga cinco."
 - "Não me interessa quem está caçando você lá fora. Aqui dentro todo mundo dorme quieto."
 **Papel:** Estalajadeira de cais neutro; quer manter a estalagem inteira.
+**Aparência:** Humana de porte largo e postura firme, pele morena clara, cabelos castanho-escuros com fios brancos presos em coque alto e olhar quieto de vigília; veste blusa creme de colarinho fechado, avental grosso azul-escuro com bolsos largos, calça simples de sarja e traz molho pesado de chaves de ferro na cinta.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":47,"id":"PESSOA-MARLI-GUEDES","name":"Marli Guedes","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Guildas de Caçadores (Hunter x Hunter)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"estalajadeira de cais neutro","entity":null,"body":null,"bodyNote":"","affinityId":"nen","akumaType":null,"stage":1,"rank":"A","gift":"sente na nuca quando alguém quer o mal dela","regionBase":"Novo Mundo","locId":"LOC-010","place":"Bastilha de Escória","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":45,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## CAC-CAN-illumi-zoldyck — Álvaro Vasques
