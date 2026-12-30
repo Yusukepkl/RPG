@@ -26,6 +26,7 @@
 ## CAN-GODOT — Américo Bragança
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: civil · estágio: 0 · região: North Blue · coleção: NPC_BANK`
 **Papel:** Ferreiro velho em mina parada; bate ferro grosso de âncora e casco que moleque nenhum ergue.
+**Aparência:** Folino velho de peito em barril e pele cor de cobre fosco marcada de fagulhas, barba grisalha rala e mãos curtas e grossas cobertas de calos. Veste avental queimado de couro pesado sobre camisa de lã preta, mangas arregaçadas e botas rachadas de ferraria junto à bigorna fria.
 **Voz (lore nova):**
 Rank: — · Região: North Blue · Papel: Ferreiro velho em mina parada; bate ferro grosso de âncora e casco que moleque nenhum ergue.
 **Jeito:** Frases secas, curtas e mal-humoradas; compasso de marreta no ferro, puxando liga, têmpera e desgaste de mão.
@@ -39,6 +40,7 @@ Rank: — · Região: North Blue · Papel: Ferreiro velho em mina parada; bate f
 ## CAN-RICKERT — Simão Gouveia
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Inventor/Armeiro · estágio: 0 · rank: D · região: North Blue · coleção: NPC_BANK`
 **Papel:** Jovem aprendiz de ferreiro; bom de mola, trava e engenhoca de cais.
+**Aparência:** Humano jovem e magro de pele clara manchada de fuligem nas bochechas, cabelo castanho espetado e olhos atentos. Usa camisa de linho cinza de punhos dobrados, colete curto de lona cheio de bolsos para pinos e chaves, e bolsa de couro com ferramentas presa a tiracolo.
 **Voz (lore nova):**
 Rank: D · Região: North Blue · Papel: Jovem aprendiz de ferreiro; bom de mola, trava e engenhoca de cais.
 **Jeito:** Frases francas, curiosas e práticas; ritmo de oficina cheia, puxando pino, engrenagem e quem ele precisa proteger.
@@ -52,6 +54,7 @@ Rank: D · Região: North Blue · Papel: Jovem aprendiz de ferreiro; bom de mola
 ## CAN-PIPPIN — Bóris Caldeira
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK`
 **Papel:** Estivador gigante e calado; virou mercenário sem largar o passo de pedreira.
+**Aparência:** Folino muito alto e largo de tronco maciço, pele cinza-quente curtida de pedreira, cabeça raspada e expressão quieta. Traja gibão acolchoado verde-escuro sem mangas, ombreiras simples de ferro batido, cinto largo de fivela dupla e botas pesadas de sola pregueada.
 **Voz (lore nova):**
 Rank: C · Região: North Blue · Papel: Estivador gigante e calado; virou mercenário sem largar o passo de pedreira.
 **Jeito:** Fala raro e curto; compasso lento e pesado, puxando turno, panela quente e proteção sem alarde.
@@ -65,6 +68,7 @@ Rank: C · Região: North Blue · Papel: Estivador gigante e calado; virou merce
 ## CAN-JUDEAU — Nuno Mendanha
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Vigia/Batedor · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK`
 **Papel:** Batedor ágil que acerta longe com faca curta e lê humor de taberna de relance.
+**Aparência:** Humano de porte médio e ombros soltos, pele morena-clara com sardas discretas, cabelo castanho-claro preso atrás da orelha e sorriso torto de canto. Usa jaqueta curta de couro marrom flexível, lenço apagado no pescoço e bainha de facas pequenas sob a faixa da cintura.
 **Voz (lore nova):**
 Rank: C · Região: North Blue · Papel: Batedor ágil que acerta longe com faca curta e lê humor de taberna de relance.
 **Jeito:** Frases leves, atentas e com humor seco; ritmo rápido de quem confere porta, janela e bolso numa olhada.
@@ -78,6 +82,7 @@ Rank: C · Região: North Blue · Papel: Batedor ágil que acerta longe com faca
 ## CAN-CASCA — Helena Padilha
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: North Blue · coleção: NPC_BANK`
 **Papel:** Comandante seca de tropa mercenária; segura a linha no braço e na cobrança.
+**Aparência:** Humana de porte firme e pele parda-escura marcada pelo frio da serra, cabelo preto liso cortado curto acima do colarinho, sobrancelhas retas e olhar sério. Veste peitoral fosco de aço cinza sobre gibão azul-petróleo, capa curta de chuva e bainha presa ao quadril esquerdo.
 **Voz (lore nova):**
 Rank: B · Região: North Blue · Papel: Comandante seca de tropa mercenária; segura a linha no braço e na cobrança.
 **Jeito:** Frases curtas, duras e organizadas; ritmo de chamada no cais, puxando disciplina, rancho e palavra empenhada.
@@ -91,6 +96,7 @@ Rank: B · Região: North Blue · Papel: Comandante seca de tropa mercenária; s
 ## CAN-SERPICO — Vasco Miranda
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Esgrimista de boas maneiras e manto leve que lê rajada de vento antes do golpe.
+**Aparência:** Alveno alto e esguio de pele muito clara cor de cal, cabelo cinza-areia curto e bem repartido, olhos estreitos azul-acinzentados sempre semicerrados contra o vento. Veste casaco leve abotoado de sarja verde-musgo, lenço fino no pescoço e florete de guarda limpa no cinto.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Esgrimista de boas maneiras e manto leve que lê rajada de vento antes do golpe.
 **Jeito:** Frases educadas, leves e cortantes por baixo; ritmo macio, puxando clima, piso molhado e etiqueta.
@@ -104,6 +110,7 @@ Rank: A · Região: Grand Line · Papel: Esgrimista de boas maneiras e manto lev
 ## CAN-GRIFFITH — Vítor Alcântara
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Líder de mercenários de fala serena que vende sonho de reino próprio para gente dura.
+**Aparência:** Humano alto e de postura aprumada, pele oliva-clara, cabelo preto ondulado preso baixo na nuca por fita cinza, rosto fino e olhos castanhos calmos. Usa casaco longo de linho cinza-chumbo com gola alta, luvas limpas de couro escuro e sabre de empunhadura simples na cinta.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Líder de mercenários de fala serena que vende sonho de reino próprio para gente dura.
 **Jeito:** Frases mansas, medidas e bem encaixadas; ritmo calmo que puxa ambição, custo e escolha de convés.
@@ -117,6 +124,7 @@ Rank: S · Região: Grand Line · Papel: Líder de mercenários de fala serena q
 ## CAN-GUTS — Roque Valente
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Mercenário de espadão largo de quilha e antebraço enfaixado em couro e rebites; não arreda pé.
+**Aparência:** Humano robusto e marcado de cicatrizes finas no queixo e no dorso das mãos, pele queimada de vento, cabelo castanho-escuro grosso e raspado nas têmporas. Usa sobretudo gasto de lã preta com ombreira de ferro fosco, antebraço esquerdo enfaixado em couro e rebites e prancha pesada de aço nas costas.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Mercenário de espadão largo de quilha e antebraço enfaixado em couro e rebites; não arreda pé.
 **Jeito:** Frases curtas, ásperas e cansadas de quem dorme de olho aberto; puxa noite fria, ferrugem e sobreviver.
@@ -129,6 +137,7 @@ Rank: S · Região: Grand Line · Papel: Mercenário de espadão largo de quilha
 
 ## CAN-NOSFERATU-ZODD — Gorrão
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: entidade · estágio: 5 · rank: SS · região: Inferno · coleção: NPC_BANK`
+**Aparência:** Cornado colossal de ombros largos como vigas e pele de ardósia rasgada por cicatrizes antigas, dois cornos curtos, grossos e lascados nascidos na testa e voltados para trás, olhos fundos cor de latão gasto. Veste tiras pesadas de couro cru sobre calça de lona rasgada e ferro preso nos punhos.
 **Voz (lore nova):**
 Rank: SS · Região: Inferno (sobe pelo Portal) · Papel: Entidade antiga de guerra que sobe do Inferno atrás de duelo que aguente mais de dois golpes.
 **Jeito:** Frases graves, lentas e grossas que vibram na tábua do cais; puxa guerra antiga, sangue frio e falta de rival à altura.
@@ -142,6 +151,7 @@ Rank: SS · Região: Inferno (sobe pelo Portal) · Papel: Entidade antiga de gue
 ## CAN-CAVALEIRO-DA-CAVEIRA — Cristóvão da Cinza
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 0 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Cavaleiro antigo que cruza a neblina sempre que feras da fenda sobem para a costa.
+**Aparência:** Alveno de idade indefinida e estatura seca e ereta, pele cinza-pálida marcada por marcas fundas de geada, cabelo branco-cinza aparado rente à gola. Veste couraça escura lisa de aço fosco sem brasão, capote pesado de lã cinza molhada de maresia e espada reta de lâmina larga apoiada no ombro.
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Cavaleiro antigo que cruza a neblina sempre que feras da fenda sobem para a costa.
 **Jeito:** Frases secas, lentas e graves como badalada de sino velho; puxa maré, custo antigo e aviso sem rodeio.
@@ -155,6 +165,7 @@ Rank: SSS · Região: Novo Mundo · Papel: Cavaleiro antigo que cruza a neblina 
 ## NPC-012 — Íris Monteiro
 `cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Vigia/Sentinela · estágio: 4 · rank: A · região: Portal do Inferno · local: LOC-007 · coleção: NPC_BANK`
 **Papel:** Guardiã da Fenda Rubra; aço consagrado e nervos de ferro.
+**Aparência:** Humana de porte firme e postura reta de guarda veterana, pele clara cansada de vigília, cabelos pretos curtos, olhar duro e cicatriz de queimadura no antebraço direito. Veste casaco longo preto-basalto com insígnia de cinza, bracelete de ferro negro e lança curta ao ombro.
 <!-- dados: {"_col":"NPC_BANK","_ord":173,"id":"NPC-012","name":"Íris Monteiro","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Sentinela","crewClass":"Vigia/Sentinela","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"A","regionBase":"Portal do Inferno","locId":"LOC-007","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Portal do Inferno","vigia"]} -->
 
 ## pessoa-geraldo-siqueira — Geraldo Siqueira
@@ -169,6 +180,7 @@ ID: a definir; 70 anos; Seleiro de correias de armadura; Fortaleza do Falcão de
 - "Peitoral de ferro não presta se a alça estoura no primeiro tombo."
 - "Não vem apressar costura grossa, capitão. Couro mal furado rasga no gelo."
 **Papel:** Seleiro de correias de armadura; quer entregar fivelas firmes que não abram no meio da luta.
+**Aparência:** Humano idoso e encurvado de pele curtida e cheia de rugas fundas, barba branca aparada curta e óculos pequenos de aro grosso pendurados no peito. Usa avental manchado de sebo sobre camisa cinza de flanela, calça grossa de brim e punhos protegidos por tiras de couro gasto.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":64,"id":"PESSOA-GERALDO-SIQUEIRA","name":"Geraldo Siqueira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"seleiro de correias de armadura","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Fortaleza do Falcão de Gelo","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":70,"ageGroup":"idoso","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-vanda-correia — Vanda Correia
@@ -183,6 +195,7 @@ ID: a definir; 45 anos; Enfermeira de sutura; Fortaleza do Falcão de Gelo (Nort
 - "Fecha a boca e morde esse couro. Aqui não tem magia para apagar dor."
 - "Cicatriz feia significa que você saiu andando. Para de reclamar."
 **Papel:** Enfermeira de sutura; quer montar enfermaria longe da umidade do quartel.
+**Aparência:** Humana de meia-idade e ombros firmes, pele clara corada pelo frio, cabelo castanho com fios grisalhos preso num lenço branco encardido de cinza. Veste túnica escura de lã com mangas dobradas até o cotovelo, avental comprido de pano cru e bolsinha de agulhas amarrada à cinta.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":65,"id":"PESSOA-VANDA-CORREIA","name":"Vanda Correia","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"enfermeira de sutura","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Fortaleza do Falcão de Gelo","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":45,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-igor-machado — Igor Machado
@@ -197,6 +210,7 @@ ID: a definir; 11 anos; Carregador de água da mina; Rocha da Mina do Velho Ferr
 - "Água limpa da nascente! Os mineiros dizem que meu braço já está ficando forte!"
 - "Olha essa pedra brilhando! Um dia eu derreto um monte e faço uma âncora gigante!"
 **Papel:** Carregador de água da mina; quer ter um martelo de ferreiro.
+**Aparência:** Humano garoto de ombros estreitos e joelhos marcados de lama seca, pele parda manchada de poeira de pedra, cabelo preto desgrenhado caindo sobre a testa. Usa casaco remendado de lã grossa, cachecol cinza enrolado no pescoço, calça de brim dobrada e botas gastas grandes demais para o pé.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":66,"id":"PESSOA-IGOR-MACHADO","name":"Igor Machado","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"carregador de água da mina","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Rocha da Mina do Velho Ferro","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":11,"ageGroup":"crianca","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-marlene-nunes — Marlene Nunes
@@ -211,6 +225,7 @@ ID: a definir; 36 anos; Barqueira de carga de ferro; Baía das Espadas Enterrada
 - "Ferro não boia, capitão. Se empilhar errado, vamos todos conhecer o fundo."
 - "Não me importa quem ganhou a guerra ontem; hoje o frete paga adiantado."
 **Papel:** Barqueira de carga de ferro; quer comprar casco de carvalho grosso.
+**Aparência:** Humana alta e forte de braços firmes de remo, pele queimada de vento frio e olhos escuros apertados, cabelo preto comprido amarrado em rabo de cavalo grosso com tira de couro. Usa capa encerada azul-marinho sobre malha cinza de lã, luvas sem dedo e botas de cano alto.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":67,"id":"PESSOA-MARLENE-NUNES","name":"Marlene Nunes","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de carga de ferro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Baía das Espadas Enterradas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":36,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-gervasio-caldas — Gervásio Caldas
@@ -225,6 +240,7 @@ ID: a definir; 66 anos; Mineiro aposentado e vigia; Rocha da Mina do Velho Ferro
 - "Lampião piscou azul, sai correndo sem olhar atrás. O ar do túnel avisa antes de matar."
 - "Sobreviver aqui não tem glória nenhuma: é só teimosia e bota firme."
 **Papel:** Mineiro aposentado e vigia; quer ver o neto fora dos túneis fundos.
+**Aparência:** Humano idoso e seco de mãos nodosas marcadas de carvão velho, pele amarelada de túnel, bigode grisalho espesso e gorro de tricô escuro puxado sobre as orelhas. Veste paletó grosso de feltro marrom com remendos nos cotovelos, cachecol de flanela e cachimbo de madeira no bolso.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":68,"id":"PESSOA-GERVASIO-CALDAS","name":"Gervásio Caldas","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"mineiro aposentado e vigia","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Rocha da Mina do Velho Ferro","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":66,"ageGroup":"idoso","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-jandira-campos — Jandira Campos
@@ -239,6 +255,7 @@ ID: a definir; 16 anos; Ajudante de amolar e salgar aço; Plataforma do Ferro Co
 - "Lâmina sem sal aqui em GL-013 não vale nem remo podre. Passa direito!"
 - "Medo todo mundo tem, capitão. A diferença é não soltar o cabo."
 **Papel:** Ajudante de amolar e salgar aço; quer ganhar posto na muralha da Fenda.
+**Aparência:** Humana jovem e atarracada de braços firmes, pele morena com poeira fina de pedra de amolar no rosto, cabelo castanho preso em trança grossa sobre as costas. Usa camisa cinza de tecido grosso, avental de couro amarrado à cintura, luvas curtas de lona e botas pesadas bem atadas.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":69,"id":"PESSOA-JANDIRA-CAMPOS","name":"Jandira Campos","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de amolar e salgar aço","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":1,"rank":"S","gift":"ouve no metal o ponto em que ele vai quebrar","regionBase":"Portal do Inferno","locId":null,"place":"Plataforma do Ferro Consagrado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","Portal do Inferno"]} -->
 
 ## pessoa-diogo-batista — Diogo Batista
@@ -253,6 +270,7 @@ ID: a definir; 33 anos; Operador de barcaça civil; Cidadela da Fenda Rubra (Por
 - "Não pergunta o que subiu ontem à noite. Descarrega o sal e sobe no barco."
 - "Cabo bem lubrificado salva mais gente aqui do que discurso bonito."
 **Papel:** Operador de barcaça civil; quer pagar a aposentadoria do pai no North Blue.
+**Aparência:** Humano de estatura mediana e costas largas, pele parda suja de graxa de engrenagem, barba curta escura e olhos atentos com olheiras de turno longo. Veste colete acolchoado marrom sobre camisa de lã escura, cinto de ferramenta e calça grossa de brim com joelhos gastos.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":70,"id":"PESSOA-DIOGO-BATISTA","name":"Diogo Batista","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"operador de barcaça civil","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":1,"rank":"S","gift":"aguenta calor de forja que derrubaria outro","regionBase":"Portal do Inferno","locId":"LOC-007","place":"Cidadela da Fenda Rubra","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":33,"ageGroup":"adulto","common":true,"tags":["civil","Portal do Inferno"]} -->
 
 ## pessoa-neide-farias — Neide Farias
@@ -267,6 +285,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Carne bem salgada aguenta três meses de chuva. Pão mole não sustenta ninguém no norte."
 - "Leva extra no porão, capitão: inverno aqui sempre chega mais cedo do que o calendário."
 **Papel:** Cozinheira de carne salgada; quer manter a despensa seca.
+**Aparência:** Humana robusta de antebraços fortes e bochechas coradas de fumaça de defumador, pele clara sardenta, cabelo ruivo-escuro salpicado de branco preso em touca de algodão. Veste vestido de lã cinza sob avental largo encardido de sal e xale de tricô grosso nos ombros.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":71,"id":"PESSOA-NEIDE-FARIAS","name":"Neide Farias","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"cozinheira de carne salgada","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Baía das Espadas Enterradas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":48,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
 ## FER-CAN-farnese-vandimion — Beatriz Montalvo
