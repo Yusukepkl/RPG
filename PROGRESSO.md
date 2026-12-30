@@ -17,4 +17,4 @@ Ritmo e consequência (pedido do Jhon de 29/12, adiantado da fila; três PRs, um
 Fila, em ordem: 1. Ligar ao motor o resto dos PRs 60 e 61 (comentários de dados, 36 zonas perigosas, cultura Runeterra e Portal do Vazio), por partes. 2. Ligar ao 07 as falas do bando por classe quando o Antigravity as puser em falas-de-npcs.md.
 Decisões em aberto do Jhon: renomear "universo" para "cultura" no código e nos docs?.
 Docs: skills em docs/skills-instaladas.md; auditoria em /mnt/project-files/auditoria/etapa1-2-diagnostico-e-plano.md; lore em docs/lore/codex/ (README.md explica as pastas); regras completas em docs/regras-do-estudio.md; ADRs em docs/architecture/; design em design/.
-Testes: npm test (52 suítes), npx tsc --noEmit, npx vite build.
+Testes: npm test (53 suítes), npx tsc --noEmit, npx vite build.
