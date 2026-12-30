@@ -146,3 +146,63 @@
 [mestre] **Escolha B 4:** A gentileza leve rende um frasco de descanso tranquilo.
 [mestre] **Escolha C 1:** Tentar sair sem aviso levando um livro aberto
 [mestre] **Escolha C 4:** Os portões somem num piscar e mandam o intruso de volta à porta.
+
+## GRI-EV-09 — Bigorna Fria no Cais Real
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · região: Grand Line · tipo: comercio · figuras: GRI-ORG-05 · coleção: GRIMORIOS_EVENTOS`
+[mestre] **Sinal:** O braseiro chiou baixo no galpão de {ilha}; {1} recusa o pedido de um nobre apressado enquanto falta carvão seco para fechar as fivelas da frota.
+[mestre] **Escolha A 1:** Vender carvão enxuto do paiol pelo preço de feira sem cobrar urgência
+[mestre] **Escolha A 4:** A forja volta a rugir, e as travas do leme do bando saem reforçadas no capricho.
+[mestre] **Escolha B 1:** Trocar sucata de ferro grosso por lanternas revisadas e pregos novos
+[mestre] **Escolha B 4:** O caixa rende pouco, mas a oficina entrega ferragem limpa que não enferruja cedo.
+[mestre] **Escolha C 1:** Repassar o carvão pelo dobro aproveitando a fila na porta
+[mestre] **Escolha C 4:** A bolsa pesa com moedas boas, mas o martelo bate seco e a oficina fecha a cortina.
+
+## GRI-EV-10 — Rolo de Mapa com Margem Molhada
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · região: West Blue · tipo: investigacao · figuras: GRI-ORG-11 · coleção: GRIMORIOS_EVENTOS`
+[mestre] **Sinal:** A mesa de {ilha} cheira a salmoura e cola velha; {1} aponta um furo de prego em cima da enseada riscada à mão num rolo que chegou sem remetente.
+[mestre] **Escolha A 1:** Comparar a marca da agulha com os diários do porto para achar o barco certo
+[mestre] **Escolha A 4:** O rastro leva a um galpão de fundo onde fiscais escondiam pedras fora do registro.
+[mestre] **Escolha B 1:** Cheirar a tinta da borda e pedir ajuda aos calafates para ler a dobra
+[mestre] **Escolha B 4:** A dobra revela um atalho raso entre pedras que poupa vento ruim na saída.
+[mestre] **Escolha C 1:** Enrolar o pergaminho quieto e leiloar para o primeiro corretor do cais
+[mestre] **Escolha C 4:** O dinheiro entra depressa, mas a mesa de mapas risca o nome do bando do caderno.
+
+## GRI-EV-11 — Boato do Saco de Centeio Pesado
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · região: Grand Line · tipo: boato · figuras: GRI-ORG-18 · coleção: GRIMORIOS_EVENTOS`
+[mestre] **Sinal:** Farinha branca cobre o avental na porta do forno em {ilha}; {1} cochicha que uma carroça da capital trouxe sacos com areia grossa no fundo para enganar a vila.
+[mestre] **Escolha A 1:** Abrir um saco diante dos moradores e mostrar o truque da balança
+[mestre] **Escolha A 4:** O carroceiro foge deixando o trigo limpo, e a padaria separa pão quente para a viagem.
+[mestre] **Escolha B 1:** Seguir o rastro da roda até descobrir quem pagou pela farinha batizada
+[mestre] **Escolha B 4:** A trilha acaba num trapiche alugado por um cobrador que negocia silêncio por favores.
+[mestre] **Escolha C 1:** Dar de ombros e comprar apenas pão velho antes da maré virar
+[mestre] **Escolha C 4:** O navio zarpa sem atrito, mas o murmúrio de covardia já corre o beco da feira.
+
+## GRI-EV-12 — Pedágio de Erva no Bosque Fechado
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · região: Novo Mundo · tipo: prova · figuras: GRI-ORG-20 · coleção: GRIMORIOS_EVENTOS`
+[mestre] **Sinal:** A névoa úmida encobre as raízes em {ilha}; {1} põe um ramo verde atravessado na trilha e cobra prova de mão firme antes de deixar qualquer forasteiro passar.
+[mestre] **Escolha A 1:** Largar a arma na terra úmida e recolher as folhas certas sem quebrar um galho
+[mestre] **Escolha A 4:** O cuidado quieto convence a guarda do bosque e abre a picada seca para o ancoradouro.
+[mestre] **Escolha B 1:** Tratar um corte antigo num barqueiro ferido para mostrar serventia no caminho
+[mestre] **Escolha B 4:** A atadura limpa vale mais que ouro, e o grupo ganha um frasco de seiva para febre.
+[mestre] **Escolha C 1:** Empurrar o ramo com a bota e seguir adiante sem pedir licença
+[mestre] **Escolha C 4:** Vinhas frias prendem o tornozelo até o bando devolver a carga de botica na porta.
+
+## GRI-EV-13 — Lanterna Apagada no Arco da Corrente
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · região: Grand Line · tipo: encontro · figuras: GRI-ORG-14 · coleção: GRIMORIOS_EVENTOS`
+[mestre] **Sinal:** O arco de pedra azulada pinga devagar em {ilha}; {1} pede silêncio com a mão espalmada enquanto escuta o estalo do mar abaixo das cúpulas.
+[mestre] **Escolha A 1:** Recolher o pano das velas e esperar a corrente mudar sem bater remo
+[mestre] **Escolha A 4:** A travessia corre lisa, e o vigia aponta uma poita segura longe da rebentação.
+[mestre] **Escolha B 1:** Dividir azeite limpo para reacender o lampião do posto molhado
+[mestre] **Escolha B 4:** O brilho firme marca o canal estreito e rende boas notícias sobre navios de fora.
+[mestre] **Escolha C 1:** Acender tocha alta para procurar relíquia nas frestas do pilar
+[mestre] **Escolha C 4:** A fumaça acorda o eco na pedra e o posto manda o bote dar meia-volta depressa.
+
+## GRI-EV-14 — Folha Solta no Vento da Fenda
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · região: Novo Mundo · tipo: zona_perigosa · figuras: GRI-ORG-30 · coleção: GRIMORIOS_EVENTOS`
+[mestre] **Sinal:** Cinza morna gira entre as colunas de {ilha}; {1} aperta o caderno preto contra o peito enquanto folhas soltas estalam alto sem vento de mar.
+[mestre] **Escolha A 1:** Estender lona grossa para prender as páginas antes que toquem a água
+[mestre] **Escolha A 4:** O papel seco evita que o selo velho acorde, e a escriba anota um aviso raro no diário.
+[mestre] **Escolha B 1:** Puxar o grupo para trás do muro baixo até a rajada seca passar
+[mestre] **Escolha B 4:** Ninguém sai chamuscado, embora o cabo de popa perca um palmo de lona queimada.
+[mestre] **Escolha C 1:** Agarrar uma folha escura no ar para copiar o risco proibido
+[mestre] **Escolha C 4:** A tinta queima fria nos dedos e obriga a lavar a mão na salmoura até a dor ceder.

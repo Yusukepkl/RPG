@@ -6,16 +6,16 @@
   "updatedAt": "2026-12-20T01:11:21.230Z",
   "installedComponents": {
     "public/game.html": {
-      "sha256": "69d87a5c053528634b394f11b1e073114967f87662d36d79d2ff57aeb1e54956",
-      "size": 63267
+      "sha256": "fcf7e4f8d79c9296dbbc8fa0dc4335266d2403ef15eb65484cb518d9f73a5e53",
+      "size": 88051
     },
     "public/js/01-state-and-world-catalogs.js": {
       "sha256": "8f4ffa160607643e5ac019135d9a2c224243e3a88679dbc9cccd6c7a74c6a308",
       "size": 169099
     },
     "public/js/02-rules-and-power-catalogs.js": {
-      "sha256": "a6a450286c00863382af9e437dae27a91b84b4042597480041ea95672dc95605",
-      "size": 442969
+      "sha256": "a852c014b973be01fe44091faebd45d0afdab1748885c83d09862197789c1e9b",
+      "size": 443314
     },
     "public/js/03-rules-authority.js": {
       "sha256": "3d60e63f1b9c00a636cdc5ee4d19952a8816611420487f87c9751dfd03c00df4",
@@ -38,12 +38,12 @@
       "size": 278074
     },
     "public/js/08-ui-renderers.js": {
-      "sha256": "8cdb0457d8c8d3b64388bd84afc84a39eac160e3153e22c1da6d6b9687735813",
-      "size": 332966
+      "sha256": "1c955023b454318fcb88159660c279fdb6954dcbad06c6277c01cab5bd25c0f2",
+      "size": 339104
     },
     "public/js/09-hubs-and-architecture.js": {
-      "sha256": "ff44f474d01c7ea40c15d1d9dff3bc80ae64f4917633e80af183535516767b4f",
-      "size": 198759
+      "sha256": "04748821cb7b2442ed69ec178bb0960e62f06cc825f81a8a43e9459f551805c4",
+      "size": 198750
     },
     "public/js/10-app-bootstrap.js": {
       "sha256": "97f27e76b933f6045d08a099a167c1b9b802eaff1e53f591d23b81f9c17e09a6",
@@ -58,8 +58,8 @@
       "size": 216111
     },
     "public/js/13-unified-ui-and-aliases.js": {
-      "sha256": "61ca8d32c5711181a36f4bdb4b76262a99b5914ab4f981da3972cda0d2a05adf",
-      "size": 35862
+      "sha256": "d325db56195faacea0dae2c017dec0bd322401ef44ceaaf2065b8509b81c10bf",
+      "size": 37931
     },
     "public/js/14-illustrations.js": {
       "sha256": "88707b98842fe8fdf9507909b1363e6c1690621f996e71681cae8db6a00d332b",

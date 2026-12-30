@@ -319,6 +319,31 @@ function fightCardHtml(f) {
   </div>`;
 }
 
+/**
+ * Ícone e cor de uma escolha da cena (redesign de 30/12). O ícone vem das palavras da escolha; a cor, da palavra
+ * do risco: coral para risco alto, maré para risco baixo e dourado para o resto. Só aparência: a regra não muda.
+ */
+const CHOICE_LOOKS = Object.freeze([
+  { test: /lut|atac|golpe|duel|briga|enfrent|bater/i, icon: 'swords' },
+  { test: /trein|poder|técnic|tecnic|medit/i, icon: 'zap' },
+  { test: /\bfug|escap|escond|correr|sair de/i, icon: 'footprints' },
+  { test: /tavern|beb|boato|ouvir/i, icon: 'beer' },
+  { test: /convid|recrut|tripul|gente|bando|companheir/i, icon: 'users' },
+  { test: /olh|observ|vigi|espi|telhado|mapear/i, icon: 'eye' },
+  { test: /zarp|naveg|viaj|barco|navio|velej|mar aberto/i, icon: 'sailboat' },
+  { test: /convers|fal|pergunt|negoci|propor|pedir/i, icon: 'message-circle' },
+  { test: /compr|vend|dinheiro|pag|merc|loja/i, icon: 'coins' },
+  { test: /investig|pista|segred|mistér|procur/i, icon: 'search' },
+  { test: /descans|dorm|cur|comer/i, icon: 'heart' },
+  { test: /.*/, icon: 'compass' }
+]);
+function choiceLook(o) {
+  const look = CHOICE_LOOKS.find(l => l.test.test(String(o.label || ''))) || CHOICE_LOOKS[CHOICE_LOOKS.length - 1];
+  const risk = String(o.risco || '');
+  const tone = /alt|grave|mort|letal|perig|muito/i.test(risk) ? 'coral' : /baix|nenhum|sem risco|pouco|mínim/i.test(risk) ? 'tide' : 'sun';
+  return { icon: look.icon, tone };
+}
+
 function renderJogar() {
   const el = document.getElementById('tab-jogar');
   if (!state.started) {
@@ -350,29 +375,31 @@ function renderJogar() {
           <summary><span><span class="text-[11px] font-bold uppercase text-amber-200">${title}</span><strong class="block text-sm text-slate-100">${esc(picked)}</strong></span></summary>
           <div class="space-y-2 pt-2">${body}</div>
         </details>`;
+    const step = Math.min(4, Math.max(1, Number(draft.step) || 1));
+    draft.step = step;
+    const STEPS = ['Quem é você', 'Como você é', 'O que faz a bordo', 'Seu poder'];
     el.innerHTML = `
-      <div class="card p-4 sm:p-5 space-y-3 border-amber-500/35 text-xs">
-        <div>
-          <h1 class="font-display text-xl sm:text-2xl font-bold text-white">Seu capitão</h1>
-          <p class="text-xs text-slate-300 mt-1">Bando, navio e tripulação vêm da história.</p>
+      <div class="card uvp-create" data-step-now="${step}">
+        <div class="uvp-create-head">
+          <h1 class="uvp-create-title">Seu capitão</h1>
+          <p class="uvp-create-sub">Bando, navio e tripulação vêm da história.</p>
+          <ol class="uvp-steps" aria-label="Passos da criação">
+            ${STEPS.map((t, i) => `<li data-step-dot="${i + 1}" class="${i + 1 === step ? 'is-now' : i + 1 < step ? 'is-done' : ''}"${i + 1 === step ? ' aria-current="step"' : ''}><span class="uvp-step-n">${i + 1}</span><span class="uvp-step-name">${t}</span></li>`).join('')}
+          </ol>
         </div>
-        <div class="grid sm:grid-cols-[2fr_1fr] gap-3">
-          <div>
-            <label for="init-cap-only" class="block text-[11px] font-bold uppercase text-amber-200 mb-1">1. Nome</label>
-            <input id="init-cap-only" type="text" maxlength="${rules.nameMax}" value="${esc(draft.name)}" placeholder="Nome do capitão" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-slate-100 text-sm">
-          </div>
-          <div>
-            <label for="init-age" class="block text-[11px] font-bold uppercase text-amber-200 mb-1">2. Idade (${rules.ageMin}–${rules.ageMax})</label>
-            <input id="init-age" type="number" min="${rules.ageMin}" max="${rules.ageMax}" value="${esc(String(draft.age))}" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-slate-100 text-sm">
-          </div>
-        </div>
-        <p id="init-errors" role="alert" class="text-xs text-rose-300 empty:hidden"></p>
-        <div>
-          <label for="init-desc" class="block text-[11px] font-bold uppercase text-amber-200 mb-1">3. Descrição rápida <span class="normal-case font-normal text-slate-400">(aparência, jeito, de onde vem)</span></label>
-          <textarea id="init-desc" rows="2" maxlength="${rules.descriptionMax}" placeholder="Ex.: Pescadora de olhar duro, cicatriz no queixo, fala pouco e não foge de briga." class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-slate-100 text-sm">${esc(draft.description)}</textarea>
-        </div>
+        <p id="init-errors" role="alert" class="uvp-create-errors empty:hidden"></p>
 
-        ${fold('raca', '4. Raça', pickedRace.name, `
+        <section class="uvp-step" data-step="1" ${step === 1 ? '' : 'hidden'}>
+          <h2 class="uvp-step-title">Quem é você</h2>
+          <div>
+            <label for="init-cap-only" class="uvp-field-label">Nome</label>
+            <input id="init-cap-only" type="text" maxlength="${rules.nameMax}" value="${esc(draft.name)}" placeholder="Nome do capitão" class="uvp-input">
+          </div>
+          <div>
+            <label for="init-age" class="uvp-field-label">Idade (${rules.ageMin} a ${rules.ageMax})</label>
+            <input id="init-age" type="number" inputmode="numeric" min="${rules.ageMin}" max="${rules.ageMax}" value="${esc(String(draft.age))}" class="uvp-input uvp-input-short">
+          </div>
+        ${fold('raca', 'Raça', pickedRace.name, `
           <p class="text-slate-400">Raça é corpo, não destino: muda pouco na luta e muda como o mundo olha.</p>
           <div role="radiogroup" aria-label="Raça" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
             ${races.map((x, i) => `${x.culture && x.culture !== (races[i - 1] || {}).culture ? `
@@ -386,8 +413,19 @@ function renderJogar() {
                 </div>
               </label>`).join('')}
           </div>`)}
+        </section>
 
-        ${fold('classe', '5. Classe', pickedClass ? pickedClass.label + (draft.subclass ? ', ' + draft.subclass : '') : 'Escolha uma', `
+        <section class="uvp-step" data-step="2" ${step === 2 ? '' : 'hidden'}>
+          <h2 class="uvp-step-title">Como você é</h2>
+          <label for="init-desc" class="uvp-field-label">Aparência, jeito, de onde vem</label>
+          <textarea id="init-desc" rows="4" maxlength="${rules.descriptionMax}" placeholder="Ex.: Pescadora de olhar duro, cicatriz no queixo, fala pouco e não foge de briga." class="uvp-input">${esc(draft.description)}</textarea>
+          <p class="uvp-hint">Pode deixar em branco. A história usa o que você escrever.</p>
+
+        </section>
+
+        <section class="uvp-step" data-step="3" ${step === 3 ? '' : 'hidden'}>
+          <h2 class="uvp-step-title">O que faz a bordo</h2>
+
           <p class="text-slate-400">O capitão é o cargo; a classe é o que ele faz a bordo.</p>
           <div role="radiogroup" aria-label="Classe" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
             ${classes.map(c => `
@@ -406,10 +444,13 @@ function renderJogar() {
               ${pickedClass.subclassRequired ? '' : `<option value="" ${draft.subclass ? '' : 'selected'}>Nenhuma</option>`}
               ${pickedClass.subclasses.map(sub => `<option value="${esc(sub)}" ${draft.subclass === sub ? 'selected' : ''}>${esc(sub)}</option>`).join('')}
             </select>
-          </div>` : ''}`)}
+          </div>` : ''}
+        </section>
 
+        <section class="uvp-step" data-step="4" ${step === 4 ? '' : 'hidden'}>
+          <h2 class="uvp-step-title">Seu poder</h2>
         <fieldset class="space-y-2">
-          <legend class="text-[11px] font-bold uppercase text-violet-200">6. Poder</legend>
+          <legend class="uvp-field-label">Como o poder começa</legend>
           <div class="flex flex-wrap gap-2">
             ${Object.entries(rules.powerModes).map(([k, m]) => `
               <label class="px-3 py-1.5 rounded-lg border cursor-pointer ${draft.mode === k ? 'bg-violet-500/25 border-violet-400 text-violet-100 font-bold' : 'bg-slate-900 border-slate-700 text-slate-300'}">
@@ -470,7 +511,7 @@ function renderJogar() {
               </label>`).join('')}
           </div>`)}
 
-        ${fold('ritmo', '7. Ritmo e risco', PACE_RULES[draft.pace].label + (draft.crewDeath ? ', tripulante pode morrer' : ', ninguém do bando morre'), `
+        ${fold('ritmo', 'Ritmo e risco', PACE_RULES[draft.pace].label + (draft.crewDeath ? ', tripulante pode morrer' : ', ninguém do bando morre'), `
           <div role="radiogroup" aria-label="Ritmo" class="grid sm:grid-cols-2 gap-2">
             ${Object.entries(PACE_RULES).map(([k, x]) => `
               <label class="p-2.5 rounded-lg bg-slate-950/80 border ${draft.pace === k ? 'border-emerald-400/70' : 'border-slate-800'} hover:border-emerald-400/50 cursor-pointer flex items-start gap-2">
@@ -490,10 +531,31 @@ function renderJogar() {
           </label>
           <p class="text-slate-400">As duas escolhas valem até o fim da campanha.</p>`)}
 
-        <button id="btn-start-campaign" class="w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm transition">Começar a aventura</button>
+        </section>
+
+        <div class="uvp-create-nav">
+          <button type="button" id="btn-step-back" class="uvp-btn-line" ${step === 1 ? 'hidden' : ''}>Voltar</button>
+          <button type="button" id="btn-step-next" class="uvp-btn-main" ${step === 4 ? 'hidden' : ''}>Próximo</button>
+          <button id="btn-start-campaign" type="button" class="uvp-btn-main uvp-btn-cta" ${step === 4 ? '' : 'hidden'}>Começar a aventura</button>
+        </div>
       </div>
     `;
 
+    /** Mostra um passo da criação sem desenhar a tela de novo: o que foi digitado fica onde está. */
+    const showStep = (n) => {
+      draft.step = Math.min(4, Math.max(1, Number(n) || 1));
+      el.querySelectorAll('.uvp-step').forEach(sec => { sec.hidden = Number(sec.dataset.step) !== draft.step; });
+      el.querySelectorAll('[data-step-dot]').forEach(li => {
+        const k = Number(li.dataset.stepDot);
+        li.className = k === draft.step ? 'is-now' : k < draft.step ? 'is-done' : '';
+        if (k === draft.step) li.setAttribute('aria-current', 'step'); else li.removeAttribute('aria-current');
+      });
+      document.getElementById('btn-step-back').hidden = draft.step === 1;
+      document.getElementById('btn-step-next').hidden = draft.step === 4;
+      document.getElementById('btn-start-campaign').hidden = draft.step !== 4;
+      const box = el.querySelector('.uvp-create');
+      if (box) box.dataset.stepNow = String(draft.step);
+    };
     const readDraft = () => {
       draft.open = Object.fromEntries([...el.querySelectorAll('details[data-fold]')].map(d => [d.dataset.fold, d.open]));
       const g = (id) => document.getElementById(id);
@@ -538,6 +600,22 @@ function renderJogar() {
       const again = r.id ? document.getElementById(r.id) : document.querySelector('input[name="init-fruit"]:checked');
       if (again) again.focus({ preventScroll: true });
     }));
+    document.getElementById('btn-step-back').onclick = () => { showStep(draft.step - 1); el.scrollIntoView({ block: 'start', behavior: 'instant' }); };
+    document.getElementById('btn-step-next').onclick = () => {
+      // O primeiro passo só segue com nome e idade válidos; o resto sempre tem uma escolha marcada.
+      if (draft.step === 1) {
+        const nameInput = document.getElementById('init-cap-only');
+        const ageNum = Number(document.getElementById('init-age').value);
+        const errEl = document.getElementById('init-errors');
+        if (!nameInput.value.trim()) { errEl.textContent = 'Dê um nome ao capitão.'; nameInput.setAttribute('aria-invalid', 'true'); nameInput.focus(); return; }
+        if (!Number.isInteger(ageNum) || ageNum < rules.ageMin || ageNum > rules.ageMax) { errEl.textContent = `A idade vai de ${rules.ageMin} a ${rules.ageMax}.`; document.getElementById('init-age').focus(); return; }
+        errEl.textContent = '';
+        nameInput.removeAttribute('aria-invalid');
+      }
+      readDraft();
+      showStep(draft.step + 1);
+      el.scrollIntoView({ block: 'start', behavior: 'instant' });
+    };
     const btnReroll = document.getElementById('btn-reroll-mythic');
     if (btnReroll) btnReroll.onclick = () => { readDraft(); draft.draw = CC.drawFruitOptions(); draft.fruit = ''; renderJogar(); };
     document.getElementById('btn-start-campaign').onclick = () => {
@@ -550,6 +628,7 @@ function renderJogar() {
         const age = Number(draft.age);
         const field = !String(draft.name).trim() ? 'init-cap-only' : (!Number.isInteger(age) || age < rules.ageMin || age > rules.ageMax) ? 'init-age' : '';
         if (field) {
+          showStep(1);
           const input = document.getElementById(field);
           input.setAttribute('aria-invalid', 'true');
           input.scrollIntoView({ block: 'center', behavior: 'instant' });
@@ -629,55 +708,77 @@ function renderJogar() {
   }
   const shownOptions = fight && fight.active ? s.options.filter(o => !o.fold) : s.options.slice(0, OPTIONS_AT_ONCE);
   const moreOptions = s.options.filter(o => !shownOptions.includes(o));
-  const optionHtml = (o) => `
-            <button data-opt="${esc(o.id)}" class="opt-btn w-full text-left p-3 rounded-xl bg-slate-900/90 border border-slate-700 hover:border-amber-400/70 transition">
-              <div class="text-sm font-bold text-amber-100">${esc(o.label)}</div>
-              <div class="text-xs text-slate-300 mt-0.5"><span class="text-rose-300">Risco:</span> ${esc(o.risco)} <span class="text-amber-300">Preço:</span> ${esc(o.preco)}</div>
+  const optionHtml = (o) => {
+    const look = choiceLook(o);
+    return `
+            <button type="button" data-opt="${esc(o.id)}" class="opt-btn uvp-choice uvp-tone-${look.tone}">
+              <span class="uvp-choice-icon"><i data-lucide="${look.icon}" aria-hidden="true"></i></span>
+              <span class="uvp-choice-text">
+                <div class="uvp-choice-label">${esc(o.label)}</div>
+                <div class="uvp-choice-meta"><span>Risco:</span> ${esc(o.risco)} · <span>Preço:</span> ${esc(o.preco)}</div>
+              </span>
             </button>`;
+  };
   const premiseInNarration = !!s.premise && s.paragraphs.some(p => String(p.text || '').includes(s.premise));
   // Ordem da tela: a cena, a narração e a decisão primeiro; o resto apoia a história, embaixo.
   // Só o cartão de um momento de arco (crise, fuga) sobe acima da cena.
+  // Texto longo: os primeiros parágrafos ficam à vista e o resto abre em "Ler a cena inteira".
+  const paraHtml = (p) => p.speaker === 'Narrador'
+    ? `<p class="uvp-narration prose-narrative">${esc(p.text)}</p>`
+    : `<div class="uvp-speech"><div class="uvp-speech-who">${esc(p.speaker)}</div><p class="uvp-line">${esc(p.text)}</p></div>`;
+  let shownChars = 0;
+  const cut = s.paragraphs.findIndex((p, i) => { shownChars += String(p.text || '').length; return i >= 1 && shownChars > 520; });
+  const longScene = cut > 0 && cut < s.paragraphs.length - 1;
+  const firstParas = longScene ? s.paragraphs.slice(0, cut + 1) : s.paragraphs;
+  const restParas = longScene ? s.paragraphs.slice(cut + 1) : [];
+  const dayLine = [`Dia ${state.worldDay}`, `${dayPartOf(UVP_CLOCK.getMinute()).label.toLowerCase()}, ${state.sceneTimeHour || '06:00'}`].join(' · ');
+  const placeLine = [`Cena ${s.id}`, sceneIsland ? sceneIsland.name : 'em alto-mar'].join(' · ');
+  // Ordem da tela: a cena, a narração e a decisão primeiro; o resto apoia a história, embaixo.
+  // Só o cartão de um momento de arco (crise, fuga) sobe acima da cena.
   el.innerHTML = `${s.arcMoment ? arcCard : ''}
-    <div id="cena-atual" class="card overflow-hidden relative">
-      ${sceneIsland ? illustrationImg('ilha', sceneIsland, 'hidden md:block w-full h-48 object-cover opacity-55', { auto: true, placeholder: HERO_BANNER_URI }) : `<img src="${HERO_BANNER_URI}" alt="" class="hidden md:block w-full h-48 object-cover opacity-55" decoding="async" loading="lazy">`}
-      <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent"></div>
-      <div class="relative md:absolute md:inset-x-0 md:bottom-0 md:p-4 flex flex-col md:flex-row md:items-end justify-between gap-2">
-        <div>
-          <p class="text-xs text-amber-200/90">${esc(whenAndWhere)}</p>
-          <h1 id="cena-titulo" tabindex="-1" class="font-display text-lg sm:text-2xl font-bold text-white">${esc(s.title)}</h1>
-          <p class="${premiseInNarration ? 'hidden md:block ' : ''}text-xs text-slate-300 mt-1 max-w-2xl">${esc(s.premise)}</p>
-        </div>
-        <div class="flex flex-wrap items-center gap-1.5 shrink-0">
-          ${statusChips.map(([k, v]) => `<span class="pill bg-slate-950/80 border-slate-700 text-slate-300">${esc(k)} <strong class="text-amber-200">${esc(v)}</strong></span>`).join('')}
+    <div id="cena-atual" class="card uvp-hero" data-when="${esc(whenAndWhere)}">
+      ${sceneIsland ? illustrationImg('ilha', sceneIsland, 'uvp-hero-img', { auto: true, placeholder: HERO_BANNER_URI }) : `<img src="${HERO_BANNER_URI}" alt="" class="uvp-hero-img" decoding="async" loading="lazy">`}
+      <div class="uvp-hero-shade" aria-hidden="true"></div>
+      <div class="uvp-hero-stats">
+        ${statusChips.map(([k, v]) => `<span class="uvp-stat">${esc(k)} <strong>${esc(v)}</strong></span>`).join('')}
+      </div>
+      <div class="uvp-hero-body">
+        <span class="uvp-hero-when">${esc(dayLine)}</span>
+        <h1 id="cena-titulo" tabindex="-1" class="uvp-hero-title">${esc(s.title)}</h1>
+        <div class="uvp-hero-foot">
+          <span class="uvp-hero-place">${esc(placeLine)}</span>
           ${sceneCall}
         </div>
       </div>
     </div>
 
-    <div class="grid lg:grid-cols-3 lg:grid-rows-[auto_auto_1fr] gap-4">
-        <div id="cena-narracao" class="card p-4 space-y-3 lg:col-span-2">
+    <div class="uvp-play-grid">
+        <div id="cena-narracao" class="card uvp-paper">
           <h2 class="sr-only">Narração</h2>
-          ${fight ? fightCardHtml(fight) : ''}
-          <div class="space-y-3 text-sm leading-relaxed text-slate-200">
-            ${s.paragraphs.map(p => p.speaker === 'Narrador'
-              ? `<p class="uvp-narration prose-narrative">${esc(p.text)}</p>`
-              : `<div class="pl-3 border-l-2 border-amber-400"><div class="text-xs font-bold text-amber-300 mb-0.5">${esc(p.speaker)}</div><p class="uvp-line">${esc(p.text)}</p></div>`).join('')}
+          ${fight ? `<div class="uvp-fight">${fightCardHtml(fight)}</div>` : ''}
+          ${premiseInNarration ? '' : `<p class="uvp-premise">${esc(s.premise)}</p>`}
+          <div class="uvp-paper-text">
+            ${firstParas.map(paraHtml).join('')}
+            ${restParas.length ? `<details class="uvp-readmore"><summary>Ler a cena inteira</summary><div class="uvp-paper-text">${restParas.map(paraHtml).join('')}</div></details>` : ''}
           </div>
           ${notes.length ? `<details class="uvp-fold uvp-logbook text-xs"><summary><span class="uvp-logbook-title">Diário de bordo: ${notes.length === 1 ? '1 anotação' : notes.length + ' anotações'}</span></summary><div class="space-y-0.5 pt-1">${notes.map(n => `<div>${esc(n)}</div>`).join('')}</div></details>` : ''}
         </div>
 
-      <div id="cena-decisao" class="card p-4 space-y-3 border-amber-500/40 lg:col-start-3 lg:row-start-1 lg:row-span-3 lg:self-start">
-        <h2 class="text-xs font-bold uppercase tracking-wider text-amber-300">Decisão do Capitão</h2>
-        <div class="space-y-2">
+      <div id="cena-decisao" class="uvp-decide">
+        <h2 class="uvp-decide-title">${fight && fight.active ? 'Sua jogada' : 'O que você faz?'}</h2>
+        <div class="uvp-choices">
           ${shownOptions.map(optionHtml).join('')}
-          ${moreOptions.length ? `<details class="uvp-fold"><summary><span class="text-sm font-semibold text-amber-200">Mais escolhas (${moreOptions.length})</span></summary><div class="space-y-2 pt-2">${moreOptions.map(optionHtml).join('')}</div></details>` : ''}
+          ${moreOptions.length ? `<details class="uvp-fold uvp-more-choices"><summary><span>Mais escolhas (${moreOptions.length})</span></summary><div class="uvp-choices">${moreOptions.map(optionHtml).join('')}</div></details>` : ''}
         </div>
-        <div class="pt-2 border-t border-slate-800 space-y-2">
-          <label for="free-move-input" class="block text-xs font-semibold text-amber-200">Ou escreva o que o capitão faz</label>
-          <textarea id="free-move-input" maxlength="240" rows="2" aria-describedby="free-move-ask" placeholder="${fight && fight.active ? 'Ex.: jogo areia nos olhos dele e bato' : 'Ex.: pergunto ao estivador sobre o farol'}" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100"></textarea>
-          <p id="free-move-ask" role="status" class="text-xs text-amber-200 empty:hidden"></p>
-          <button id="btn-submit-free-move" class="w-full py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">Fazer isso</button>
-        </div>
+        <details class="uvp-free" ${fight && fight.active ? 'open' : ''}>
+          <summary class="uvp-free-open"><i data-lucide="pencil" aria-hidden="true"></i> Fazer outra coisa</summary>
+          <div class="uvp-free-body">
+            <label for="free-move-input" class="uvp-free-label">Escreva o que o capitão faz</label>
+            <textarea id="free-move-input" maxlength="240" rows="2" aria-describedby="free-move-ask" placeholder="${fight && fight.active ? 'Ex.: jogo areia nos olhos dele e bato' : 'Ex.: pergunto ao estivador sobre o farol'}" class="uvp-input"></textarea>
+            <p id="free-move-ask" role="status" class="uvp-free-ask empty:hidden"></p>
+            <button type="button" id="btn-submit-free-move" class="uvp-btn-main">Fazer isso</button>
+          </div>
+        </details>
       </div>
         ${crewActsCardHtml(s)}
         <div id="jogar-apoio" class="space-y-4 min-w-0 lg:col-span-2">
@@ -857,37 +958,27 @@ function renderMissoes() {
   };
 
   el.innerHTML = `
-    <!-- Cabeçalho Read-Only + KPIs -->
-    <div class="card p-4 sm:p-5 space-y-4 border-amber-500/35">
-      <div class="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <h2 class="font-display text-lg font-bold text-amber-200">Missões e consequências</h2>
-          <p class="text-[11px] text-slate-400">O que o bando aceitou, o que deve e o que ainda vem cobrar.</p>
-        </div>
-        <div class="flex flex-wrap items-center gap-2">
-        </div>
+    <!-- Diário de bordo (redesign de 30/12): título e três números grandes, sem painel de controle. -->
+    <div class="card uvp-page-head space-y-4">
+      <div>
+        <h2 class="uvp-page-title">Diário de bordo</h2>
+        <p class="uvp-page-sub">O que o bando aceitou, o que deve e o que ainda vem cobrar.</p>
       </div>
-
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
-        <div class="p-3 rounded-xl bg-slate-950/70 border border-amber-500/30">
-          <div class="text-[10px] uppercase text-amber-300 font-semibold">Missões Ativas</div>
-          <div class="text-xl font-bold text-amber-100 tabular-nums mt-0.5">${activeCount}<span class="text-xs text-slate-400 font-normal"> / ${state.arc.activeMissionCap}</span></div>
-          <div class="text-[10px] text-slate-400">${doneCount} concluídas · ${failedCount} falhadas</div>
+      <div class="uvp-tiles">
+        <div class="uvp-tile uvp-tile-sun">
+          <div class="uvp-tile-num">${activeCount}<span> de ${state.arc.activeMissionCap}</span></div>
+          <div class="uvp-tile-label">Missões em curso</div>
+          <div class="uvp-tile-note">${doneCount} feitas · ${failedCount} perdidas</div>
         </div>
-        <div class="p-3 rounded-xl bg-slate-950/70 border border-rose-500/30">
-          <div class="text-[10px] uppercase text-rose-300 font-semibold">Consequências</div>
-          <div class="text-xl font-bold text-rose-100 tabular-nums mt-0.5">${state.delayedConsequences.length}</div>
-          <div class="text-[10px] text-slate-400">${dcActive} ativas · ${dcWaiting} a caminho</div>
+        <div class="uvp-tile uvp-tile-coral">
+          <div class="uvp-tile-num">${state.delayedConsequences.length}</div>
+          <div class="uvp-tile-label">Consequências</div>
+          <div class="uvp-tile-note">${dcWaiting} a caminho</div>
         </div>
-        <div class="p-3 rounded-xl bg-slate-950/70 border border-sky-500/30">
-          <div class="text-[10px] uppercase text-sky-300 font-semibold">Cartazes e dívidas</div>
-          <div class="text-xl font-bold text-sky-100 tabular-nums mt-0.5">${totalThreads}</div>
-          <div class="text-[10px] text-slate-400">${activeBounties.length} cartazes · ${activeDebts.length} dívidas</div>
-        </div>
-        <div class="p-3 rounded-xl bg-slate-950/70 border border-emerald-500/30">
-          <div class="text-[10px] uppercase text-emerald-300 font-semibold">Tripulação / Navio</div>
-          <div class="text-sm font-bold text-emerald-100 truncate mt-1">Capitão${state.captainCanon && state.captainCanon.age ? ' ' + Number(state.captainCanon.age) + 'a' : ''} · ${esc(shipDisplayName())}</div>
-          <div class="text-[10px] text-slate-400">Cabem 12 no bando, contando com você</div>
+        <div class="uvp-tile uvp-tile-tide">
+          <div class="uvp-tile-num">${totalThreads}</div>
+          <div class="uvp-tile-label">Cartazes e dívidas</div>
+          <div class="uvp-tile-note">${activeBounties.length} cartazes · ${activeDebts.length} dívidas</div>
         </div>
       </div>
 
@@ -912,14 +1003,6 @@ function renderMissoes() {
           </div>
         </div>`;
       })()}
-
-      <div class="p-2.5 rounded-lg bg-slate-950/75 border border-emerald-500/35 space-y-0.5 text-[11px]">
-        <div class="flex items-center justify-between gap-1">
-          <strong class="text-emerald-200">Gente no bando</strong>
-          <span class="pill py-0 px-1 text-[9px] bg-emerald-500/20 text-emerald-200">${(state.crew || []).length + 1}/12</span>
-        </div>
-        <div class="text-[10px] text-slate-400 leading-snug">Quem entra, entra pela história: alguém que o capitão conheceu e que quis vir.</div>
-      </div>
 
       <div class="flex flex-wrap items-center gap-1.5 pt-1">
         ${['Todas', 'Ativas', 'Concluídas', 'Falhadas'].map(st => `<button data-mst="${st}" class="ms-filter-btn px-2.5 py-1 rounded-full text-[11px] border ${missoesFilter.status === st ? 'bg-amber-500/25 border-amber-400/60 text-amber-100 font-semibold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${st}</button>`).join('')}
@@ -3683,34 +3766,36 @@ function renderTripulacaoV2() {
   const relEntries = Object.entries(state.crewRelations || {});
   const allInv = [...(state.shipInventory || []), ...(state.groupInventory || [])];
 
-  const subBtn = (id, label) => `<button data-tsub="${id}" class="tsub-btn px-3 py-1.5 rounded-full text-[11px] border ${tripSubTab === id ? 'bg-amber-500/25 border-amber-400 text-amber-200 font-bold' : 'bg-slate-900 border-slate-700 text-slate-300'}">${esc(label)}</button>`;
+  const subBtn = (id, label) => `<button type="button" data-tsub="${id}" class="tsub-btn uvp-chip${tripSubTab === id ? ' is-on' : ''}" aria-pressed="${tripSubTab === id}">${esc(label)}</button>`;
+  // Três partes grandes (redesign de 30/12): a gente, o navio e o porão. Cada uma abre na primeira das suas.
+  const CREW_PARTS = [
+    { id: 'gente', label: 'Tripulação', subs: ['fichas', 'recap', 'relacoes', 'treinos', 'vida'] },
+    { id: 'navio', label: 'Navio', subs: ['lavender'] },
+    { id: 'porao', label: 'Porão', subs: ['inventario', 'equipamento'] }
+  ];
+  const partNow = CREW_PARTS.find(p => p.subs.includes(tripSubTab)) || CREW_PARTS[0];
 
   let bodyHtml = '';
   if (tripSubTab === 'fichas') {
     const shown = members.filter(m => !tripSearchQ || `${m.name} ${m.role} ${m.epithet}`.toLowerCase().includes(tripSearchQ.toLowerCase()));
     const picked = selectedCrewSheetName ? members.find(m => m.name === selectedCrewSheetName) : null;
     bodyHtml = `
-      <input id="trip-search-q" type="text" value="${esc(tripSearchQ)}" aria-label="Buscar por nome, função, estado" placeholder="Buscar por nome, função, estado..." class="w-full px-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100">
-      <div class="p-2 rounded-lg bg-slate-950/80 border border-amber-500/30 text-[11px] text-amber-200">Gente nova entra pela história. Cabem 12 no bando, contando com você.</div>
-      ${renderCrewClassesPanelHtml()}
-      ${renderCrewClassFormHtml()}
+      ${members.length > 4 ? `<input id="trip-search-q" type="text" value="${esc(tripSearchQ)}" aria-label="Buscar por nome, função, estado" placeholder="Buscar por nome, função, estado..." class="uvp-input">` : ''}
       ${picked ? renderCrewFullSheetHtml(picked) : ''}
-      <div id="trip-fichas-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+      <div id="trip-fichas-grid" class="uvp-crew-grid">
         ${shown.map(m => `
-          <button data-pickcrew="${esc(m.name)}" class="pick-crew-btn text-left p-3 rounded-xl bg-slate-900/90 hover:bg-slate-800 border ${picked && picked.name === m.name ? 'border-amber-400' : 'border-slate-800'} space-y-1.5 transition">
-            <div class="flex items-center gap-2.5">
-              ${illustrationImg('pessoa', m, 'w-14 h-14 rounded-lg border border-amber-400/35 object-cover shrink-0')}
-              <div class="min-w-0">
-                <div class="font-bold text-slate-100 text-sm truncate">${esc(m.name)}</div>
-                <div class="text-[10px] text-amber-200 truncate">${esc(m.role)} · ${m.age}a</div>
-                <div class="text-[10px] text-emerald-300">${esc(m.bond || 'Comanda o bando')}</div>
-              </div>
-            </div>
-            <div class="text-[11px] text-slate-400 line-clamp-2">${esc(m.personality)}</div>
+          <button type="button" data-pickcrew="${esc(m.name)}" class="pick-crew-btn uvp-crew-card${picked && picked.name === m.name ? ' is-on' : ''}${m.role === 'Capitão' || !m.bond ? ' is-captain' : ''}">
+            ${illustrationImg('pessoa', m, 'uvp-crew-face')}
+            <div class="uvp-crew-name">${esc(m.name)}</div>
+            <div class="uvp-crew-role">${esc(m.role)} · ${m.age}a</div>
+            <div class="uvp-crew-bond">${esc(m.bond || 'Comanda o bando')}</div>
           </button>
         `).join('')}
       </div>
       ${renderCrewMemorialHtml()}
+      <p class="uvp-hint">Gente nova entra pela história. Cabem 12 no bando, contando com você.</p>
+      ${renderCrewClassesPanelHtml()}
+      ${renderCrewClassFormHtml()}
     `;
   } else if (tripSubTab === 'recap') {
     bodyHtml = `
@@ -3811,36 +3896,20 @@ function renderTripulacaoV2() {
 
   el.innerHTML = `
     <div class="space-y-4">
-      <div class="card p-4 space-y-3 border-amber-500/35">
-        <div>
-          ${illustrationThumb('navio', shipPicture())}
-          <div class="text-[10px] uppercase tracking-wider text-amber-300 font-bold">A bordo: ${esc(shipDisplayName())} · ${esc(crewDisplayName())}</div>
-          <h2 class="font-display text-lg font-bold text-slate-100">TRIPULAÇÃO / NAVIO</h2>
-        </div>
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center text-xs">
-          <div class="p-2 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Tripulação atual</div><div class="text-sm font-bold text-amber-200 tabular-nums">${(state.crew || []).length} / 12</div></div>
-          <div class="p-2 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Vida entre eles</div><div class="text-sm font-bold text-emerald-200 tabular-nums">${(state.crewLifeEvents || []).length} registros</div></div>
-          <div class="p-2 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Relações</div><div class="text-sm font-bold text-sky-200 tabular-nums">${relEntries.length}</div></div>
-          <div class="p-2 rounded-lg bg-slate-900 border border-slate-800"><div class="text-[10px] text-slate-400">Navio</div><div class="text-sm font-bold text-violet-200">${esc(shipDisplayName())}</div></div>
-        </div>
-        <div class="space-y-2 pt-1">
-          <div class="flex flex-wrap items-center gap-1.5">
-            <span class="text-[10px] uppercase text-slate-400 font-bold mr-1">Tripulação:</span>
-            ${subBtn('fichas', `Fichas (${(state.crew || []).length}/12)`)}
-            ${subBtn('recap', 'Recapitulação')}
-            ${subBtn('relacoes', `Relações (${relEntries.length})`)}
-            ${subBtn('treinos', `Treinos (${(state.crewTrainings || []).length})`)}
-          </div>
-          <div class="flex flex-wrap items-center gap-1.5">
-            <span class="text-[10px] uppercase text-slate-400 font-bold mr-1">Vida a bordo:</span>
-            ${subBtn('vida', `Vida entre eles (${(state.crewLifeEvents || []).length})`)}
-            ${subBtn('inventario', `Inventário (${allInv.length})`)}
-            ${subBtn('equipamento', `Equipamento do Capitão (${window.UVP_EQUIPMENT_ENGINE ? window.UVP_EQUIPMENT_ENGINE.listInventory().length : 0})`)}
-            <span class="text-[10px] uppercase text-slate-400 font-bold ml-2 mr-1">Navio:</span>
-            ${subBtn('lavender', 'Navio')}
-          </div>
+      <div class="card uvp-crew-hero">
+        <div class="uvp-crew-hero-art">${illustrationThumb('navio', shipPicture())}</div>
+        <div class="uvp-crew-hero-body">
+          <h2 class="uvp-crew-hero-title">${esc(crewDisplayName())}</h2>
+          <p class="uvp-crew-hero-sub">${esc(shipDisplayName())} · ${(state.crew || []).length + 1} de 12 a bordo</p>
         </div>
       </div>
+      <div class="uvp-segments" role="group" aria-label="Partes do bando">
+        ${CREW_PARTS.map(p => `<button type="button" data-tsub="${p.subs[0]}" class="tsub-btn uvp-segment${p === partNow ? ' is-on' : ''}" aria-pressed="${p === partNow}">${p.label}</button>`).join('')}
+      </div>
+      ${partNow.subs.length > 1 ? `<div class="uvp-chips" role="group" aria-label="${esc(partNow.label)}">
+        ${partNow.id === 'gente' ? subBtn('fichas', 'Fichas') + subBtn('recap', 'Resumo') + subBtn('relacoes', `Relações (${relEntries.length})`) + subBtn('treinos', `Treinos (${(state.crewTrainings || []).length})`) + subBtn('vida', `Vida a bordo (${(state.crewLifeEvents || []).length})`) : ''}
+        ${partNow.id === 'porao' ? subBtn('inventario', `Porão (${allInv.length})`) + subBtn('equipamento', `Baú do capitão (${window.UVP_EQUIPMENT_ENGINE ? window.UVP_EQUIPMENT_ENGINE.listInventory().length : 0})`) : ''}
+      </div>` : ''}
       <div class="space-y-3">${bodyHtml}</div>
     </div>
   `;
@@ -4323,7 +4392,86 @@ function foldTab(tab) {
       _openFolds.add(fold.open ? key : '!' + key);
     });
   });
+  if (tab === 'mundo') groupWorldTab(root);
   restore();
+}
+
+/**
+ * Ficha do capitão no alto da aba Capitão (redesign de 30/12): quem ele é e o que o poder dele já faz.
+ * Lê a mesma ficha da tripulação (captainSheetSkills); não muda nada no jogo.
+ */
+function showCaptainCard() {
+  const root = document.getElementById('tab-poderes');
+  if (!root || !state.started) return;
+  const cc = state.captainCanon || {};
+  const name = state.meta.captainName || cc.name || 'Capitão';
+  const skills = captainSheetSkills();
+  const facts = [cc.crewClass, cc.age ? cc.age + ' anos' : '', state.meta.totalBounty > 0 ? 'Cartaz ' + fmtBerries(state.meta.totalBounty) : 'Sem cartaz'].filter(Boolean);
+  const card = document.createElement('div');
+  card.className = 'card uvp-captain';
+  card.innerHTML = `
+    <div class="uvp-captain-head">
+      <span class="uvp-captain-badge" aria-hidden="true">${esc(String(name).trim().charAt(0).toUpperCase())}</span>
+      <div class="min-w-0">
+        <h2 class="uvp-page-title">${esc(name)}</h2>
+        <p class="uvp-page-sub">${esc(facts.join(' · '))}</p>
+      </div>
+    </div>
+    ${skills.length ? `<div class="uvp-captain-powers">${skills.map(sk => `
+      <div class="uvp-captain-power">
+        <div class="uvp-captain-power-name">${esc(sk.name)}</div>
+        <div class="uvp-captain-power-stage">${esc(sk.kind)} · ${esc(sk.status)}</div>
+        <div class="uvp-captain-power-next">${esc(sk.toEvolve)}</div>
+      </div>`).join('')}</div>` : ''}`;
+  root.prepend(card);
+}
+
+/**
+ * Atalhos da aba Mapa (redesign de 30/12): o mapa aparece sozinho; notícias, facções, bandos, ilhas e o resto do
+ * mundo ficam a um toque, em vez de uma pilha de vinte blocos. Cada bloco vai para um grupo pelo título.
+ */
+const WORLD_GROUPS = Object.freeze([
+  { id: 'mapa', label: 'Mapa', test: /^\s*mapa/i },
+  { id: 'noticias', label: 'Notícias', test: /notícia|jornal|boato|acontecid|tempo nas rotas|o mundo no dia/i },
+  { id: 'faccoes', label: 'Facções', test: /facç|corsário|imperador|almirant|quem afeta|cultura/i },
+  { id: 'bandos', label: 'Bandos', test: /bando|geração|tripula/i },
+  { id: 'ilhas', label: 'Ilhas', test: /atlas|ilha/i },
+  { id: 'mais', label: 'Mais', test: /[\s\S]*/ }
+]);
+let worldGroup = 'mapa';
+/** @param {HTMLElement} root a aba Mapa já dobrada por foldTab */
+function groupWorldTab(root) {
+  const cards = [...root.querySelectorAll('.card, .uvp-hub-card')].filter(c => !(c.parentElement && c.parentElement.closest('.card, .uvp-hub-card')));
+  cards.forEach(card => {
+    const title = card.querySelector('summary h1, summary h2, summary h3, h1, h2, h3');
+    card.dataset.worldGroup = WORLD_GROUPS.find(g => g.test.test(title ? title.textContent : '')).id;
+  });
+  const present = WORLD_GROUPS.filter(g => cards.some(c => c.dataset.worldGroup === g.id));
+  if (!present.some(g => g.id === worldGroup)) worldGroup = present.length ? present[0].id : 'mapa';
+  cards.forEach(card => {
+    card.hidden = card.dataset.worldGroup !== worldGroup;
+    // Num grupo pequeno, tudo já vem aberto: o toque no atalho é o pedido para ver.
+    const fold = card.querySelector(':scope > details.uvp-fold');
+    if (fold && !card.hidden && worldGroup !== 'mais') fold.open = true;
+  });
+  let bar = root.querySelector(':scope > .uvp-world-chips');
+  if (!bar) {
+    bar = document.createElement('div');
+    bar.className = 'uvp-chips uvp-world-chips';
+    bar.setAttribute('role', 'group');
+    bar.setAttribute('aria-label', 'Partes do mapa');
+    root.prepend(bar);
+  }
+  // A aba é vigiada (watchScreenText): só reescreve os atalhos quando mudam, senão a vigia chama esta função sem fim.
+  const chips = present.map(g => `<button type="button" class="uvp-chip${g.id === worldGroup ? ' is-on' : ''}" data-world-group-btn="${g.id}" aria-pressed="${g.id === worldGroup}">${g.label}</button>`).join('');
+  if (bar.dataset.drawn === chips) return;
+  bar.dataset.drawn = chips;
+  bar.innerHTML = chips;
+  bar.querySelectorAll('[data-world-group-btn]').forEach(b => b.addEventListener('click', () => {
+    worldGroup = b.dataset.worldGroupBtn;
+    groupWorldTab(root);
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }));
 }
 
 const _uvpDirtyTabs = new Set(['jogar','missoes','mundo','tripulacao','poderes','codex','banco','local','mecanicas','dossie','mesa']);
@@ -4499,7 +4647,9 @@ function _uvpRenderTab(tab) {
     case 'tripulacao': return renderTripulacaoV2();
     case 'poderes':
       if (window.UVP_POWER_REGISTRY && typeof window.UVP_POWER_REGISTRY.renderHub === 'function') {
-        return window.UVP_POWER_REGISTRY.renderHub();
+        const out = window.UVP_POWER_REGISTRY.renderHub();
+        showCaptainCard();
+        return out;
       }
       return null;
     case 'codex': return renderCodex();
