@@ -26,6 +26,7 @@
 ## CAN-IKKAKU-MADARAME — Kengo Shirai
 `original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Duelista · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Briguento de pátio que esconde o melhor golpe pra esticar a troca de pancada.
+**Aparência:** Humano troncudo de pele curtida de sol, cabelo preto áspero bem curto com uma lateral raspada, pescoço grosso e cicatriz torta abrindo sorriso no canto da boca. Veste colete sem mangas de lona azul-ardósia sobre camisa escura de cânhamo, faixa de corda gasta na cintura e tiras de pano apertando os nós calejados das mãos.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Ama duelo demorado e guarda a força de verdade pra briga não acabar cedo.
 **Jeito:** Fala quente, provocadora e rindo torto; puxa duelo, aposta e sorte na briga.
@@ -39,6 +40,7 @@ Rank: B · Região: Grand Line · Papel: Ama duelo demorado e guarda a força de
 ## CAN-URYU-ISHIDA — Makoto Sano
 `original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Arqueiro · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Último arqueiro de uma linhagem velha que dispara flechas feitas de energia espiritual.
+**Aparência:** Tencino esguio de pele fria e clara, olhos cinza-ardósia de mira parada e cabelo castanho-acinzentado preso baixo com barbante de linho. Veste túnica escura de gola alta fechada por botões miúdos com costura impecável nos punhos, dedeira de couro curtido na mão direita e agulha fina enfiada na lapela.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Último de uma antiga casa de arqueiros de linhagem espiritual.
 **Jeito:** Fala correta, seca e orgulhosa; comenta costura mal feita, cálculo e falta de modo dos espadachins.
@@ -52,6 +54,7 @@ Rank: B · Região: Grand Line · Papel: Último de uma antiga casa de arqueiros
 ## CAN-ORIHIME-INOUE — Saki Murata
 `original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Médico/Curandeiro Arcano · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Curandeira de técnica rara que desfaz o ferimento como se a batida nunca tivesse acontecido.
+**Aparência:** Humana jovem de rosto redondo e pele oliva morna, cabelo castanho-escuro grosso e ondulado preso atrás com lenço verde-menta, olhos castanhos largos e expressão aberta. Veste avental de linho arregaçado sobre blusa creme e saia cruzada cor de mostarda, com os bolsos cheios de quadrados limpos de gaze e saquinhos de hortelã seca.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Fecha feridas desfazendo o estrago antes mesmo de a cicatriz pegar.
 **Jeito:** Fala mansa, alegre e cheia de desvios esquisitos; puxa receita improvisada e o cuidado dos feridos.
@@ -65,6 +68,7 @@ Rank: B · Região: Grand Line · Papel: Fecha feridas desfazendo o estrago ante
 ## CAN-RUKIA-KUCHIKI — Rukia Kuchiki
 `obra: Bleach · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Espadachim de lâmina de gelo, nobre por adoção.
+**Aparência:** Humana baixa e esguia de pele clara, postura reta, cabelo preto liso na altura do queixo preso de lado com fita simples cor de estanho velho e olhos escuros firmes. Veste quimono cinza-azulado de mangas largas amarradas por cordão fino nos punhos, faixa pálida na cintura e sandálias limpas de palha trançada.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Espadachim de lâmina de gelo, nobre por adoção.
 **Jeito:** Frases formais e antigas que viram bronca rápida; ritmo seco, puxando dever, frio e desenhos tortos.
@@ -77,6 +81,7 @@ Rank: A · Região: Grand Line · Papel: Espadachim de lâmina de gelo, nobre po
 
 ## CAN-RENJI-ABARAI — Riku Narita
 `original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+**Aparência:** Humano alto e fibroso de pele bronzeada de sol, nariz torto de fratura antiga, cabelo castanho bagunçado jogado para a testa e antebraços calejados enrolados em corda escura. Veste jaqueta de trabalho cor de ferrugem aberta sobre regata cinza grossa, calça índigo remendada nos joelhos e botas de couro marcadas de sal.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Espadachim de lâmina segmentada que saiu dos becos da cidade baixa.
 **Jeito:** Voz franca, ruidosa e de rua; fala de lealdade, treino pesado e de não engolir sapo de nobre.
@@ -89,6 +94,7 @@ Rank: A · Região: Grand Line · Papel: Espadachim de lâmina segmentada que sa
 
 ## CAN-TOSHIRO-HITSUGAYA — Renya Komatsu
 `original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Capitão/Duelista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+**Aparência:** Gessano jovem e compacto de pele pálida como cal seca, cabelo curto liso cor de estanho repartido de lado, sobrancelhas tensas e olhos claros cansados de papelada. Veste casaco naval verde-pinheiro fechado até o colarinho alto com botões de latão manchados de tinta, calça escura ajustada, botas baixas gastas e um carimbo de cera pendurado no cinto por barbante.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: O capitão mais novo da guarda; controla uma lâmina de geada e dragão de gelo.
 **Jeito:** Fala curta, rígida e sem paciência; lembra ordem de serviço, papelada pendente e patente.
@@ -101,6 +107,7 @@ Rank: S · Região: Grand Line · Papel: O capitão mais novo da guarda; control
 
 ## CAN-YORUICHI-SHIHOIN — Reika Mochizuki
 `original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+**Aparência:** Vadeira baixa e ágil de pele acobreada, cabelo preto crespo bem curto com mechas queimadas de sol, olhos amendoados atentos e pés largos envolvidos em tiras escuras silenciosas. Veste camisa solta de linho carvão enfiada em calça marinho dobrada na canela, faixas finas de couro nos pulsos e cachecol gasto enrolado na cintura.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: A infiltradora mais rápida da ilha; vive sumida nos telhados em disfarce de gato.
 **Jeito:** Fala solta, debochada e esperta; mistura aposta de telhado, velocidade e jeito limpo de sumir.
@@ -114,6 +121,7 @@ Rank: S · Região: Grand Line · Papel: A infiltradora mais rápida da ilha; vi
 ## CAN-BYAKUYA-KUCHIKI — Masaki Fujii
 `original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Capitão/Estrategista · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Fidalgo frio cuja espada se parte em nuvem de lascas finas como pétalas.
+**Aparência:** Gessano alto e esguio de pele pálida-fosca, feições paradas, olhos cinza estreitos e cabelo comprido castanho-ardósia preso baixo por cordão simples de seda. Veste túnica índigo de gola alta sem enfeites com faixas cor de cinza amarradas nos pulsos, calça reta escura e tamancos baixos de madeira escura encerada.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Nobre rígido de lâmina que se desfaz em milhares de estilhaços.
 **Jeito:** Frases enxutas, educadas e cortantes; mantém voz plana falando de regra, casa e decoro.
@@ -127,6 +135,7 @@ Rank: SS · Região: Novo Mundo · Papel: Nobre rígido de lâmina que se desfaz
 ## CAN-KENPACHI-ZARAKI — Raizo Hori
 `original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Capitão/Duelista · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Bruto fanático por duelo que limita a própria força só pro corte não acabar rápido.
+**Aparência:** Salitrino enorme e largo de peito com pele esbranquiçada curtida de vento, placas grossas de osso de salitre marcando a sobrancelha esquerda e o maxilar, cabeça raspada de barba preta desigual e fiapo de palha preso entre os dentes. Veste casaco pesado de lona marrom sobre túnica carvão grossa e leva no quadril um facão de cabo largo enrolado em couro cru.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Vive pro próximo duelo; segura metade do braço só pra luta render.
 **Jeito:** Fala rude, grossa e com risada curta; vive medindo aço cego e o tamanho do estrago.
@@ -140,6 +149,7 @@ Rank: SS · Região: Novo Mundo · Papel: Vive pro próximo duelo; segura metade
 ## CAN-KISUKE-URAHARA — Yoichi Kanno
 `original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Inventor/Engenheiro · estágio: 5 · rank: SS · região: East Blue · coleção: NPC_BANK`
 **Papel:** Inventor exilado atrás de uma lojinha de tralha náutica que nunca conta o plano todo.
+**Aparência:** Humano magro e comprido de meia-idade com pele marcada de sol, olhos apertados de riso calmo, barba rala cor de areia grisalha e boné de linho marrom sujo de sal. Veste bata folgada ocre remendada e salpicada de verniz, avental de lona cheio de compassos de madeira e rolos de barbante, e sapatos de couro com cadarço gasto.
 **Voz (lore nova):**
 Rank: SS · Região: East Blue (escondido) · Papel: Engenheiro exilado que vende miudezas no cais e guarda segredo demais.
 **Jeito:** Simpático, calmo e escorregadio; mistura pechincha de armazém com aviso atravessado.
@@ -153,6 +163,7 @@ Rank: SS · Região: East Blue (escondido) · Papel: Engenheiro exilado que vend
 ## CAN-ICHIGO-KUROSAKI — Hayato Iwata
 `original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Espadachim · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Jovem teimoso com sangue e poder misturados de mais de uma linhagem espiritual.
+**Aparência:** Humano jovem de ombros largos e pele morena avermelhada pelo vento, queixo firme, cabelo castanho-escuro curto e desalinhado e sobrancelhas fechadas. Veste jaqueta de convés cor de ardósia meio aberta sobre camiseta cinza desbotada, cinto grosso de fivela gasta de latão segurando a bainha baixa no quadril esquerdo e botas pesadas de lona manchadas de sal.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Defensor cabeçudo que junta heranças de várias linhagens no mesmo aço.
 **Jeito:** Direto, esquentado e franco; fala depressa quando vê inocente encurralado.
@@ -166,6 +177,7 @@ Rank: SS · Região: Novo Mundo · Papel: Defensor cabeçudo que junta heranças
 ## CAN-SOSUKE-AIZEN — Sadao Ueda
 `original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Especialista/Estrategista · estágio: 5 · rank: SSS · região: Inferno · coleção: NPC_BANK`
 **Papel:** Traiçoeiro brilhante trancado nas profundezas, mas que ainda mexe peça lá de baixo.
+**Aparência:** Gessano alto e sereno de pele cor de marfim fosco, cabelo escuro com fios prateados caindo limpo até a orelha e olhos azul-cinzentos calmos demais. Veste camisa grossa cinza de cela manchada de musgo úmido e calça reta escura, com argola de ferro bruto no pulso presa a uma corrente curta onde gira uma pedra lisa de rio.
 **Voz (lore nova):**
 Rank: SSS · Região: Inferno (selado) · Papel: Traidor astuto preso no fundo do mar que ainda move gente de longe.
 **Jeito:** Fala doce, mansa e calculada; soa como mestre explicando um erro já cometido.
@@ -179,11 +191,13 @@ Rank: SSS · Região: Inferno (selado) · Papel: Traidor astuto preso no fundo d
 ## NPC-008 — Renji Sato
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Inventor/Armeiro · estágio: 3 · rank: B · região: North Blue · local: LOC-003 · coleção: NPC_BANK`
 **Papel:** Ferreiro de lâminas frias que estuda ligas contra choque espiritual.
+**Aparência:** Limalho compacto e musculoso de pele acinzentada salpicada de pó de ferro, sobrancelhas grossas, cabelo curto e duro e juntas largas marcadas de trabalho frio. Veste avental pesado de couro preto sobre túnica cinza de lã grossa, com luvas velhas presas no cinto e mãos curtas segurando uma barra escura enrolada em pano oleado.
 <!-- dados: {"_col":"NPC_BANK","_ord":169,"id":"NPC-008","name":"Renji Sato","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Armeiro","crewClass":"Inventor/Armeiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":3,"rank":"B","regionBase":"North Blue","locId":"LOC-003","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","inventor"]} -->
 
 ## ANT-04 — Kuroda Takeshi
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Líder da Lâmina Muda, seita de espadachins escondida na névoa.
+**Aparência:** Salitrino esguio e seco de pele pálida, cristas finas de osso de salitre acompanhando a linha inferior do queixo e a clavícula, cabelo escuro úmido aparado rente e olhos cinzentos imóveis. Veste casaco longo de lã verde-musgo fechado até o pescoço com botões de chifre, faixa preta estreita na cintura e bainha enrolada em pano escuro.
 <!-- dados: {"_col":"NPC_BANK","_ord":181,"id":"ANT-04","name":"Kuroda Takeshi","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":true,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## pessoa-shinji-matsuda — Shinji Matsuda
@@ -198,6 +212,7 @@ ID: a definir; 74 anos; Construtor de lanternas de água; Ilha das Lanternas Mol
 - "Lanterna de afogado não leva ouro nem pressa, capitão. Só bambu seco e respeito."
 - "Quem ri perto da água à noite nunca perdeu ninguém numa tempestade."
 **Papel:** Construtor de lanternas de água; quer ensinar o ofício antes de parar.
+**Aparência:** Humano idoso de ombros curvados e pele morena cheia de rugas fundas, ralos fios brancos sobre as orelhas e olhos apertados atentos. Veste quimono cinza de algodão com mangas arregaçadas e manchas de cola de arroz, avental desbotado com lascas de bambu enfiadas na faixa e tamancos gastos de madeira.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":32,"id":"PESSOA-SHINJI-MATSUDA","name":"Shinji Matsuda","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"construtor de lanternas de água","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Ilha das Lanternas Molhadas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":74,"ageGroup":"idoso","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-ayumi-kato — Ayumi Kato
@@ -212,6 +227,7 @@ ID: a definir; 10 anos; Ajudante de lanternas; Ilha das Lanternas Molhadas (East
 - "Olha minha lanterna de baleia! Meu avô disse que se equilibrar direito ela vai até o farol."
 - "Você já viu uma espada que conversa? Deve ser legal ter amigo assim no barco!"
 **Papel:** Ajudante de lanternas; quer fazer uma lanterna de baleia que flutue longe.
+**Aparência:** Humana pequena de dez anos, rosto sardento queimado de sol, sorriso aberto com janela de dente e cabelo preto liso preso em dois tufos curtos com barbante branco comum. Veste túnica fechada de algodão azul-marinho com mangas dobradas para não melar de cola, calça marrom remendada e sapatos de pano, trazendo um fio branco no dedo enquanto segura uma armação de papel.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":33,"id":"PESSOA-AYUMI-KATO","name":"Ayumi Kato","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de lanternas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Ilha das Lanternas Molhadas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","East Blue"]} -->
 
 ## pessoa-genji-watanabe — Genji Watanabe
@@ -226,6 +242,7 @@ ID: a definir; 46 anos; Barqueiro funerário civil; Cais dos Afogados Brancos (N
 - "No meu bote ninguém grita nem cospe na água. Aqui atravessamos em silêncio."
 - "O mar devolve tudo um dia, capitão. Melhor estar de consciência limpa quando ele devolver."
 **Papel:** Barqueiro funerário civil; quer trocar as tábuas do fundo do bote.
+**Aparência:** Vadeiro de meia-idade com pele cinza-acobreada curtida de neblina, queixo firme, cabelo curto grisalho e úmido e pés largos silenciosos sobre a madeira molhada. Veste casaco grosso de lã cinza-escura encerada sobre malha pesada, gorro dobrado sob o braço e pano úmido na mão junto ao remo de cedro.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":34,"id":"PESSOA-GENJI-WATANABE","name":"Genji Watanabe","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro funerário civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Cais dos Afogados Brancos","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":46,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-hanae-kimura — Hanae Kimura
@@ -240,6 +257,7 @@ ID: a definir; 40 anos; Cozinheira de mosteiro; Mosteiro da Geada de Verão (Gra
 - "Guarda esse aço na porta e lava a mão. Ninguém come na minha mesa cheirando a ferrugem."
 - "Treinar até cair parece bonito até o estômago roncar no meio do duelo."
 **Papel:** Cozinheira de mosteiro; quer manter a despensa cheia no inverno.
+**Aparência:** Humana de quarenta anos, baixa e forte, bochechas coradas de frio sobre pele oliva e cabelo castanho-escuro preso em trança enrolada sob lenço cru. Veste vestido grosso cinza-ardósia com mangas dobradas sobre antebraços marcados de fogão e avental marrom enfarinhado, segurando uma concha de madeira diante do vapor da panela.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":35,"id":"PESSOA-HANAE-KIMURA","name":"Hanae Kimura","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"cozinheira de mosteiro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":null,"place":"Mosteiro da Geada de Verão","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":40,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-taro-yoshida — Taro Yoshida
@@ -254,6 +272,7 @@ ID: a definir; 15 anos; Ajudante de forja fria; Ilha da Forja Silenciosa (North 
 - "Esse aço cantou baixo na água! Se bater mais duas vezes, segura qualquer choque."
 - "Não encosta na bigorna quente não, capitão, que eu acabei de limpar."
 **Papel:** Ajudante de forja fria; quer forjar sua primeira lâmina digna de nome.
+**Aparência:** Humano jovem de quinze anos, corpo magro e comprido em crescimento, pele clara borrada de fuligem, olhos castanhos atentos e cabelo preto curto amarrado para trás com tira de pano. Veste camisa grossa fechada de lã carvão sob avental de lona chamuscada, luvas de pano enfiadas no cinto e segura uma vara limpa de madeira junto ao fole.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":36,"id":"PESSOA-TARO-YOSHIDA","name":"Taro Yoshida","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de forja fria","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":1,"rank":"D","gift":"sente o fio de uma lâmina que ainda tem dono","regionBase":"North Blue","locId":null,"place":"Ilha da Forja Silenciosa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-chiyo-aoki — Chiyo Aoki
@@ -268,6 +287,7 @@ ID: a definir; 28 anos; Tecelã de faixas de punho; Ilha da Forja Silenciosa (No
 - "Cabo solto derruba espadachim antes do inimigo encostar. Deixa eu refazer esse nó."
 - "Frio aqui endurece a mão, mas algodão bem trançado segura o suor na hora certa."
 **Papel:** Tecelã de faixas de punho; quer abrir banca própria.
+**Aparência:** Humana de vinte e oito anos, postura firme e magra, pele clara com nós dos dedos avermelhados de frio, cabelo castanho-escuro em trança justa presa por agulha cega e tiras de linho enroladas nas palmas. Veste xale grosso de lã azul-escura sobre camisa cinza de gola fechada e saia comprida de lã, com carretel de cordão índigo apoiado no colo.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":37,"id":"PESSOA-CHIYO-AOKI","name":"Chiyo Aoki","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"tecelã de faixas de punho","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Ilha da Forja Silenciosa","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":28,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
 
 ## pessoa-masao-fujita — Masao Fujita
@@ -282,6 +302,7 @@ ID: a definir; 68 anos; Sineiro de vigília; Rocha do Sino de Cinza (Portal do I
 - "Se o sino bater três vezes seguidas, corre para o convés e fecha as escotilhas."
 - "Já estou surdo de um ouvido, mas sinto no osso quando a Fenda mexe."
 **Papel:** Sineiro de vigília; quer aguentar mais um ano no campanário.
+**Aparência:** Humano idoso de sessenta e oito anos, magro e rijo, pele morena empoeirada de cinza, cabelo branco raspado rente, barba rala por fazer e olhos apertados atentos à névoa. Veste casaco pesado de oleado cinza-chumbo abotoado até o pescoço com cachecol de tricô para dentro e corda desfiada de cânhamo enrolada no ombro, mastigando folha amarga perto do caderno.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":38,"id":"PESSOA-MASAO-FUJITA","name":"Masao Fujita","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"sineiro de vigília","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Portal do Inferno","locId":null,"place":"Rocha do Sino de Cinza","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":68,"ageGroup":"idoso","common":true,"tags":["civil","Portal do Inferno"]} -->
 
 ## pessoa-rina-mori — Rina Mori
@@ -296,6 +317,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Não mistura meu frete com briga de capitão, por favor. Só quero descarregar e sair."
 - "Quando a pressão pesa nesse canal, segura o timão com as duas mãos e não olha para trás."
 **Papel:** Timoneira de barco de suprimentos; quer comprar casco reforçado contra névoa.
+**Aparência:** Humana de trinta e um anos, altura média e ombros largos, pele bronzeada manchada de sal, cabelo preto grosso ondulado preso baixo sob lenço cor de ferrugem e olhos escuros calmos. Veste jaqueta marítima de lona encerada azul-escura sobre malha de gola alta, calça reforçada dobrada no tornozelo e saquinho de sal e pétala seca amarrado perto do pulso.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":39,"id":"PESSOA-RINA-MORI","name":"Rina Mori","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Dojôs da Lâmina Espiritual (Bleach)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"timoneira de barco de suprimentos","entity":null,"body":null,"bodyNote":"","affinityId":"reiatsu","akumaType":null,"stage":1,"rank":"A","gift":"fica de pé onde a presença dos fortes derruba os outros","regionBase":"Novo Mundo","locId":null,"place":"Fortaleza das Mil Pétalas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":31,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## DOJ-CAN-genryusai-yamamoto — Bunzo Okamoto
