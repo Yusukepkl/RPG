@@ -457,6 +457,8 @@ const SCENE = "document.getElementById('cena-atual')";
 
 await phone('RF-N01 01-criacao-ritmo: a escolha é tocada na criação e vai para o save', `
   document.getElementById('init-cap-only').value = 'Nara Quilha';
+  // A criação vem em quatro passos: ritmo e risco ficam no último, junto com o poder.
+  for (let i = 0; i < 3; i++) document.getElementById('btn-step-next').click();
   document.querySelector('details[data-fold="ritmo"] summary').click(); document.querySelector('input[name="init-pace"][value="bem_lento"]').click(); (await until(() => document.getElementById('init-crew-death'))).click();
   const d = await until(() => { const x = document.querySelector('details[data-fold="ritmo"]'); return x && /pode morrer/.test(x.querySelector('summary').textContent) && x; });
   return { name: document.getElementById('init-cap-only').value, title: d.querySelector('summary').textContent, open: d.open, small: [...d.querySelectorAll('label')].filter(l => l.getBoundingClientRect().height < 44).length };`,

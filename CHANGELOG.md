@@ -43,6 +43,9 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 - Saque de navio mercante no mar: rende, suja o nome e chama a Marinha.
 - Duelo com o capitão rival e luta pelos assentos de Imperador e de Corsário.
 - Elementos na luta: oito, com fraqueza e resistência, lugar e tempo pesando, e a tabela à mostra para quem observa o inimigo.
+- Cara nova de jogo de celular: rodapé com Mapa, Bando, Aventura, Diário e Capitão; menu com som, busca, Códex e opções;
+  cena com imagem no topo, narração em papel claro e escolhas em botões grandes; criação em quatro passos; Mapa com
+  atalhos no lugar dos blocos empilhados; Bando em cartas; letras Lilita One e Nunito (PR 340).
 
 **Saiu**
 - O nome da obra na origem do poder, na ficha: agora aparece o nome da cultura.
