@@ -145,3 +145,63 @@
 [mestre] **Escolha B 4:** O passeio fecha calmo sem despertar atenção desnecessária.
 [mestre] **Escolha C 1:** Falar demais sobre cargas caras guardadas no porão
 [mestre] **Escolha C 4:** O sorriso aumenta um fio prometendo dor de cabeça adiante.
+
+## DOJ-EV-09 — Bambu Rasgado na Véspera das Lanternas
+`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · região: East Blue · tipo: festa · figuras: DOJ-ORG-02 · coleção: DOJOS_EVENTOS`
+[mestre] **Sinal:** O vento de través vira as bancas de papel em {ilha}, e {1} segura um feixe de bambu rachado com a cara fechada. As barqueiras já acendem o piche dos caldeirões enquanto a maré começa a subir.
+[mestre] **Escolha A 1:** Amarrar as varas novas com cordame sobressalente do barco
+[mestre] **Escolha A 4:** As armações aguentam a rajada até a noite, mas a tripulação gasta o rolo bom de corda e perde a maré da saída.
+[mestre] **Escolha B 1:** Negociar madeira seca no estaleiro vizinho em troca de frete
+[mestre] **Escolha B 4:** O dono libera tábuas firmes, porém cobra uma viagem sem pagamento para levar pregos ao porto seguinte.
+[mestre] **Escolha C 1:** Deixar os barquinhos saírem mais curtos e ajudar só na fila do cais
+[mestre] **Escolha C 4:** Metade das lanternas afunda perto da pedra; a vila agradece o braço firme, mas as viúvas saem caladas.
+
+## DOJ-EV-10 — Martelo Fora de Hora no Galpão Frio
+`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · região: North Blue · tipo: encontro · figuras: DOJ-ORG-12 · coleção: DOJOS_EVENTOS`
+[mestre] **Sinal:** O frio gruda nos dedos em {ilha}, mas o fole da oficina não para depois do toque de recolher; {1} bate um aço teimoso sobre a bigorna enquanto olha para o beco. Uma patrulha do cais ronda a ladeira contando lanternas acesas.
+[mestre] **Escolha A 1:** Apagar a tocha da porta e puxar a lona para abafar o clarão
+[mestre] **Escolha A 4:** A ronda passa direto pela esquina; {1} solta um grunhido curto de respeito e oferece têmpera de graça para uma lâmina gasta.
+[mestre] **Escolha B 1:** Esperar a guarda chegar e distrair o sargento com conversa de frete
+[mestre] **Escolha B 4:** O atraso segura os oficiais tempo bastante para o ferro esfriar, mas o capitão entra no caderno de suspeitos do porto.
+[mestre] **Escolha C 1:** Bater o martelo junto no compasso errado para chamar atenção da rua
+[mestre] **Escolha C 4:** A forja fecha às pressas para despistar os fiscais, e {1} manda o bando embora de mãos vazias e orelha quente.
+
+## DOJ-EV-11 — Frascos Trocados na Enxurrada
+`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grand Line · tipo: crise · figuras: DOJ-ORG-10 · coleção: DOJOS_EVENTOS`
+[mestre] **Sinal:** A chuva grossa inunda o degrau baixo de {ilha} e arrasta caixas de remédio até a valeta; {1} ergue uma lanterna baixa tentando separar rótulos borrados. Atrás da grade, dois recrutas tossindo pesado esperam o caldo quente.
+[mestre] **Escolha A 1:** Cheirar e apartar cada frasco junto ao braseiro antes que a lama cubra
+[mestre] **Escolha A 4:** As doses certas salvam a noite da enfermaria, embora o bando volte encharcado e com o turno inteiro queimado.
+[mestre] **Escolha B 1:** Ceder ervas secas e rum limpo da despensa do próprio navio
+[mestre] **Escolha B 4:** Os doentes descansam em silêncio e o posto garante passagem livre no píer, mas o porão fica curto até o próximo mercado.
+[mestre] **Escolha C 1:** Embalar às pressas qualquer caixa fechada e seguir viagem
+[mestre] **Escolha C 4:** Um unguento de ardência cai em ferida aberta lá dentro; a gritaria acorda a guarda da doca e fecha o abrigo ao bando.
+
+## DOJ-EV-12 — Bainha Solta no Banco de Névoa
+`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grand Line · tipo: zona_perigosa · figuras: DOJ-ORG-18 · coleção: DOJOS_EVENTOS`
+[mestre] **Sinal:** A água bate em metal afundado perto do trapiche de {ilha}, e {1} avisa com um gesto seco que a neblina esconde lâminas antigas sem dono. Um vento pesado abafa a chama das velas e puxa o ar do peito.
+[mestre] **Escolha A 1:** Puxar a âncora devagar e guiar o leme pelas estacas de pedra
+[mestre] **Escolha A 4:** O casco raspa leve numa trave morta e sai inteiro, mas a manobra lenta atrasa a travessia e cansa os remadores.
+[mestre] **Escolha B 1:** Descer de bote para recolher a bainha solta e selar a corrente
+[mestre] **Escolha B 4:** A água gelada morde as mãos e deixa um corte fino no antebraço, porém a névoa cede e {1} entrega um guia seguro do canal.
+[mestre] **Escolha C 1:** Soltar uma amarra pesada e arrastar o ferro para longe a toda força
+[mestre] **Escolha C 4:** O rangido acorda outra espada no fundo; uma lasca voa contra a amurada e racha a tábua perto da linha d'água.
+
+## DOJ-EV-13 — Cisterna de Meia Boca nas Dunas
+`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Novo Mundo · tipo: encontro · figuras: DOJ-ORG-23 · coleção: DOJOS_EVENTOS`
+[mestre] **Sinal:** O sol de cal queima a borda do poço em {ilha} enquanto {1} apoia o pé na tampa de madeira e mede os cantis do bando com olhar seco. Dois batedores exaustos esperam atrás do muro pela sobra de água.
+[mestre] **Escolha A 1:** Dividir a água doce dos barris em troca de sombra e calma no pátio
+[mestre] **Escolha A 4:** A boca rachada dos vigias molha sem briga e o bando sai com notícia fresca das rotas, mas o estoque de bordo emagrece bem.
+[mestre] **Escolha B 1:** Trocar carne salgada e corda limpa pelo direito de encher dois baldes
+[mestre] **Escolha B 4:** A barganha azeda fecha em aperto de mão curto; a água entra fria no casco, porém a despensa perde gordura para o ensopado.
+[mestre] **Escolha C 1:** Puxar o balde à força antes que {1} feche o cadeado da cisterna
+[mestre] **Escolha C 4:** O aço sai da bainha num estalo seco e o bando recua com poeira na boca e uma ferida no ombro de quem avançou primeiro.
+
+## DOJ-EV-14 — Corrente Frouxa sob o Sino de Cinza
+`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Portal do Inferno · tipo: crise · figuras: DOJ-ORG-25 · coleção: DOJOS_EVENTOS`
+[mestre] **Sinal:** Um estalo metálico ecoa sem vento pelo rochedo de {ilha}, e {1} segura a corrente mestra que range contra a argola de ferro preto. A cinza quente já cai sobre as lonas do convés enquanto o bronze ameaça virar.
+[mestre] **Escolha A 1:** Passar o cabo grosso da âncora em volta da argola e travar com cunha
+[mestre] **Escolha A 4:** O peso do ferro para no lugar antes da batida errada; a equipe sai com as mãos chamuscadas e ganha abrigo vigiado junto ao farol.
+[mestre] **Escolha B 1:** Tocar a sineta de aviso para acordar os monges de cima antes da queda
+[mestre] **Escolha B 4:** O socorro chega correndo e segura a tranca, mas a pressa atrai olhos indesejados que passam a vigiar a bandeira do barco.
+[mestre] **Escolha C 1:** Cortar a guia solta para livrar logo o mastro da fuligem quente
+[mestre] **Escolha C 4:** A corrente chicoteia no ar, derruba o lampião da popa e obriga o navio a deixar a enseada às cegas pelo resto da noite.

@@ -26,6 +26,7 @@
 ## CAN-WINRY-ROCKBELL — Elaine Ferraz
 `original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: civil · estágio: 0 · região: South Blue · coleção: NPC_BANK`
 **Papel:** Monta próteses de latão e ferro no cais; perde a calma com quem enferruja o serviço dela.
+**Aparência:** Humana atarracada de pele morena clara e braços firmes, cabelo castanho-escuro grosso preso num nó baixo com dois grampos de ferro, avental grosso de couro marrom por cima de camisa cinza de manga arregaçada, calça de brim encardida e cinto largo cheio de chaves de boca.
 **Voz (lore nova):**
 Rank: — · Região: South Blue · Papel: Monta próteses de latão e ferro no cais; perde a calma com quem enferruja o serviço dela.
 **Jeito:** Fala depressa, briga primeiro e conserta depois; puxa rebite, graxa de baleia e manutenção em dia.
@@ -39,6 +40,7 @@ Rank: — · Região: South Blue · Papel: Monta próteses de latão e ferro no 
 ## CAN-MAES-HUGHES — Júlio Caldas
 `original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Especialista/Detetive · estágio: 0 · rank: C · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Escrivão e investigador de porto que mistura conta de alfândega com história do filho pequeno.
+**Aparência:** Humano esguio de pele clara amorenada e ombros levemente curvos de escrivaninha, cabelo castanho-avermelhado curto e desalinhado na nuca, barba rala por fazer, casaco xadrez verde-oliva abotoado sobre colete de lã bege, pasta de couro marrom sob o braço e corrente fina de latão no bolso do peito.
 **Voz (lore nova):**
 Rank: C · Região: Grand Line · Papel: Escrivão e investigador de porto que mistura conta de alfândega com história do filho pequeno.
 **Jeito:** Conversa solta e simpática que seca de repente quando a soma da guia não bate; sempre puxa o caderno de anotações e o medalhão da família.
@@ -52,6 +54,7 @@ Rank: C · Região: Grand Line · Papel: Escrivão e investigador de porto que m
 ## CAN-RIZA-HAWKEYE — Elisa Marques
 `original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Atirador · estágio: 0 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Atiradora de convés precisa; segura os segredos e os exageros de Rui Breda.
+**Aparência:** Humana alta e reta de pele oliva e expressão serena, cabelo preto cortado na altura da orelha com risca lateral limpa, olhos cinzentos firmes, jaqueta longa de lona cinza-ardósia com botões de osso, lenço cinza amarrado na alça de bronze da carabina apoiada no quadril e botas baixas de sola grossa.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Atiradora de convés precisa; segura os segredos e os exageros de Rui Breda.
 **Jeito:** Frases curtas, retas e sem enfeite; ritmo de quem conta passo e vento, sempre lembrando prazo e erro antigo.
@@ -65,6 +68,7 @@ Rank: A · Região: Grand Line · Papel: Atiradora de convés precisa; segura os
 ## CAN-ALPHONSE-ELRIC — Pietro Vilela
 `original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: South Blue · coleção: NPC_BANK`
 **Papel:** Alma presa dentro de uma couraça oca de ferro batido; a exceção nascida do pacto errado.
+**Aparência:** Calcino largo e alto abrigado numa couraça oca de ferro batido com chapas cinza-escuras rebitadas à mão, elmo arredondado de viseira curta sem penacho, ombreiras abauladas gastas de maresia, aro estreito de bronze no pescoço que chia ao girar e manoplas grossas cheias de riscos pequenos de oficina.
 **Voz (lore nova):**
 Rank: A · Região: South Blue · Papel: Alma presa dentro de uma couraça oca de ferro batido; a exceção nascida do pacto errado.
 **Jeito:** Educado, calmo e paciente; fala de livro velho, gato de doca e do temperamento quente do irmão mais velho.
@@ -78,6 +82,7 @@ Rank: A · Região: South Blue · Papel: Alma presa dentro de uma couraça oca d
 ## CAN-EDWARD-ELRIC — Natan Vilela
 `original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · estágio: 4 · rank: A · região: South Blue · coleção: NPC_BANK`
 **Papel:** Alquimista moço de braço de latão que corre atrás de consertar o desastre feito com o irmão.
+**Aparência:** Latonado baixo e nervoso de pele clara sardenta, cabelo castanho-dourado curto jogado para o lado sem trança, sobrancelhas espessas, gibão de sarja verde-escura com mangas empoeiradas de giz branco, calça preta remendada nos joelhos e braço direito inteiro em placas de latão fosco presas ao ombro por rebites limpos.
 **Voz (lore nova):**
 Rank: A · Região: South Blue · Papel: Alquimista moço de braço de latão que corre atrás de consertar o desastre feito com o irmão.
 **Jeito:** Fala rápido, corta argumento pela metade e não engole pena; puxa conta de material, dívida velha e orgulho teimoso.
@@ -91,6 +96,7 @@ Rank: A · Região: South Blue · Papel: Alquimista moço de braço de latão qu
 ## CAN-ALEX-LOUIS-ARMSTRONG — Alcino Alencar
 `original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Alquimista grandão de braço grosso e choro fácil quando vê coragem de gente simples.
+**Aparência:** Humano enorme e corado de peito largo e antebraços grossos, cabelo preto cheio com fios grisalhos nas têmporas, barba cerrada bem aparada, casaco pesado cor de chumbo fechado até o peito sobre camisa branca de colarinho aberto e cordão grosso de cânhamo enrolado na mão.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Alquimista grandão de braço grosso e choro fácil quando vê coragem de gente simples.
 **Jeito:** Voz cheia de peito e pompa seca; elogia até nó bem dado e se comove com qualquer gesto de união.
@@ -104,6 +110,7 @@ Rank: A · Região: Grand Line · Papel: Alquimista grandão de braço grosso e 
 ## CAN-IZUMI-CURTIS — Sueli Pacheco
 `original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Cozinheiro/Combatente · estágio: 4 · rank: S · região: South Blue · coleção: NPC_BANK`
 **Papel:** Dona de açougue e mestra dura de Natan Vilela e Pietro Vilela.
+**Aparência:** Humana forte de ombros quadrados e pele bronzeada de balcão, cabelo castanho-escuro crespo preso num lenço bordô amarrado atrás, avental grosso de lona branca salpicado de sal grosso sobre camiseta preta de manga curta, sandálias fechadas de couro e gancho pequeno de ferro preso no cinto.
 **Voz (lore nova):**
 Rank: S · Região: South Blue · Papel: Dona de açougue e mestra dura de Natan Vilela e Pietro Vilela.
 **Jeito:** Conversa seca de balcão sujo de sal grosso; puxa preço de carne, suor real e vergonha na cara.
@@ -117,6 +124,7 @@ Rank: S · Região: South Blue · Papel: Dona de açougue e mestra dura de Natan
 ## CAN-SCAR — Samir Haddad
 `original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Sobrevivente de um massacre antigo que dá caça a alquimistas de patente oficial.
+**Aparência:** Ocreno alto e seco de pele parda-avermelhada marcada de sol, olhos cor de âmbar quietos e cabelo preto raspado nas laterais com topo curto grisalho, capa leve de linho cru sobre túnica cinza de gola alta, bota empoeirada e antebraço esquerdo inteiramente enfaixado em couro escuro e pano úmido.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Sobrevivente de um massacre antigo que dá caça a alquimistas de patente oficial.
 **Jeito:** Voz rouca e pausada de quem conta dívida no osso; fala de terra queimada, perda e hora de pagar.
@@ -130,6 +138,7 @@ Rank: S · Região: Grand Line · Papel: Sobrevivente de um massacre antigo que 
 ## CAN-ROY-MUSTANG — Rui Breda
 `original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Comandante de fogo seco e lábia mansa, de olho no leme alto do governo.
+**Aparência:** Humano esguio de pele clara e postura relaxada, cabelo preto ondulado penteado para trás com alguns fios soltos na testa, sorriso torto contido, casaco comprido marrom-café de gola alta e botões escuros, luva curta de couro cru sem desenho e anel grosso de ferro junto à fivela metálica do cinto.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Comandante de fogo seco e lábia mansa, de olho no leme alto do governo.
 **Jeito:** Conversa mansa de sala de jogo que esfria em uma frase; puxa vento úmido, favores e gente fora de lugar.
@@ -143,6 +152,7 @@ Rank: S · Região: Grand Line · Papel: Comandante de fogo seco e lábia mansa,
 ## CAN-GREED — Rocco Cordeiro
 `original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: entidade · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Ser feito em laboratório que quer tudo o que brilha e protege quem fecha com ele.
+**Aparência:** Calcino de porte médio e olhar malandro, pele clara que endurece em tom cinza-pedra nos nós dos dedos e nos antebraços, cabelo castanho bagunçado de comprimento médio com barba por fazer, colete de couro marrom desgastado sobre camisa vinho de mangas dobradas, botas pesadas e moeda furada girando entre os dedos.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Ser feito em laboratório que quer tudo o que brilha e protege quem fecha com ele.
 **Jeito:** Humor de taberna e fala franca demais; puxa moeda, barco bom, bebida forte e lealdade sem papel.
@@ -155,6 +165,7 @@ Rank: S · Região: Grand Line · Papel: Ser feito em laboratório que quer tudo
 
 ## CAN-KING-BRADLEY — Conrado Silveira
 `original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Capitão/Duelista · estágio: 0 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
+**Aparência:** Humano mais velho de porte seco e ombros retos, pele pálida enrugada no canto dos olhos, cabelo branco cortado rente e bigode grosso cinzento bem aparado, ambos os olhos castanho-claros atentos sem tapa-olho, túnica cinza-escura de gola alta alinhada com botões de cobre e relógio de bolso preso por corrente curta.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Chefe militar de olhar frio que antecipa cada golpe antes do primeiro passo.
 **Jeito:** Voz mansa de avô educado que gela o estômago; puxa relógio, prazo curto e aço sem pressa.
@@ -168,6 +179,7 @@ Rank: SS · Região: Novo Mundo · Papel: Chefe militar de olhar frio que anteci
 ## CAN-VAN-HOHENHEIM — Elias Dorneles
 `original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Andarilho antigo que não envelhece e carrega nas costas uma dívida velha demais.
+**Aparência:** Humano maduro de estatura média e costas firmes, pele bronzeada pelo sol de estrada, cabelo castanho com mechas prateadas solto até a nuca, barba cheia bem curta e olhos cansados, capa comprida de lã cor de areia gasta na barra sobre camisa crua e sacola de lona salpicada de giz seco.
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Andarilho antigo que não envelhece e carrega nas costas uma dívida velha demais.
 **Jeito:** Fala mansa, devagar e cheia de cansaço; puxa maré que vai e volta, erro antigo e paz tardia.
@@ -181,16 +193,19 @@ Rank: SSS · Região: Novo Mundo · Papel: Andarilho antigo que não envelhece e
 ## NPC-011 — Sílvia Rocha
 `cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: civil · estágio: 0 · região: South Blue · local: LOC-004 · coleção: NPC_BANK`
 **Papel:** Médica da Forja Salgada; usa remédios de alquimistas, mas não transmuta.
+**Aparência:** Juncana de estatura baixa e gestos firmes, pele oliva suave e unhas compridas bem limpas, cabelo preto liso preso num rolo baixo com palito de osso, avental de pano grosso bege com bolsos para ataduras sobre túnica verde-sálvia fechada e bolsa de couro cheia de vidros âmbar.
 <!-- dados: {"_col":"NPC_BANK","_ord":172,"id":"NPC-011","name":"Sílvia Rocha","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"médica","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":"LOC-004","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","South Blue"]} -->
 
 ## CHAR-002 — Helena Mourão
 `cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK`
 **Papel:** Inventora itinerante, mentora natural da Mina e da manopla.
+**Aparência:** Latonada ágil de pele parda quente e sorriso pronto, cabelo castanho cacheado preso por lenço de algodão ferrugem, placas finas de bronze presas ao pulso e ao cotovelo esquerdo com rebites polidos, jaqueta curta de couro cru sobre calça de brim escura e cinto carregado de alicates e giz.
 <!-- dados: {"_col":"NPC_BANK","_ord":177,"id":"CHAR-002","name":"Helena Mourão","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Alquimista","crewClass":"Inventor/Alquimista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":3,"rank":"B","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","inventor"]} -->
 
 ## ORIG-KAIRO — Kairo da Forja Negra
 `cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Carpinteiro Naval/Forjador · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK`
 **Papel:** Artesão que forja aço escuro raro fora dos registros oficiais.
+**Aparência:** Enxertado maciço de pele escura curtida de calor e dorso coberto por marcas espessas de couro áspero sob a camisa, olhos de pupila partida que captam brasa no escuro, avental de couro queimado sobre regata cinza grossa, luva de raspa no braço esquerdo e tenaz de aço escuro pendurada no cinto.
 <!-- dados: {"_col":"NPC_BANK","_ord":185,"id":"ORIG-KAIRO","name":"Kairo da Forja Negra","aliases":["Kairo da Forja Negra (original)"],"gender":"m","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"carpinteiro","subclass":"Forjador","crewClass":"Carpinteiro Naval/Forjador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":3,"rank":"B","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","carpinteiro"]} -->
 
 ## pessoa-julio-braga — Júlio Braga
@@ -205,6 +220,7 @@ ID: a definir; 67 anos; Torneiro de engrenagens; Porto das Próteses de Latão (
 - "Parafuso torto come a rosca inteira em duas semanas. Não aceita serviço apressado."
 - "Nada sai do nada, capitão: traz o metal bom que eu te entrego engrenagem perfeita."
 **Papel:** Torneiro de engrenagens; quer deixar as medidas da oficina organizadas pra filha.
+**Aparência:** Humano idoso de ombros curvados e pele clara cheia de manchas de sol, cabelo grisalho ralo e barba branca curta, óculos de aro torto na ponta do nariz, avental de couro gasto sobre camisa flanelada azul e pano morno enrolado perto do punho esquerdo.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":72,"id":"PESSOA-JULIO-BRAGA","name":"Júlio Braga","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"torneiro de engrenagens","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Porto das Próteses de Latão","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":67,"ageGroup":"idoso","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-suelen-mendes — Suelen Mendes
@@ -219,6 +235,7 @@ ID: a definir; 35 anos; Barqueira de peças; Porto das Próteses de Latão (Sout
 - "Caixa de peça fina não vai perto do sal. Põe no meio do porão ou paga outra."
 - "O motor chia assim quando falta óleo, não quando vai explodir. Relaxa."
 **Papel:** Barqueira de peças; quer trocar a caldeira velha.
+**Aparência:** Humana troncuda de pele parda queimada de vento e antebraços musculosos, cabelo preto grosso amarrado em rabo baixo sob boné de lona desbotado, camisa branca encardida com mangas até o cotovelo, colete impermeável amarelo-velho de bolso cheio de giz e botas de borracha dobradas até o joelho.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":73,"id":"PESSOA-SUELEN-MENDES","name":"Suelen Mendes","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de peças","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Porto das Próteses de Latão","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":35,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-luan-rangel — Luan Rangel
@@ -233,6 +250,7 @@ ID: a definir; 10 anos; Catador de parafusos; Mina do Vapor Vermelho (South Blue
 - "Achou parafuso solto no convés? Se não quiser, eu troco por informação do cais!"
 - "Meu carrinho de mola já andou a rua inteira sem cair na vala!"
 **Papel:** Catador de parafusos; quer fazer um barquinho a mola cruzar a lagoa.
+**Aparência:** Humano menino magro de pele morena clara e rosto salpicado de fuligem, cabelo castanho rebelde batendo na testa, camisa de algodão bege bem coberta com calça de sarja marrom remendada no joelho, sapatos fechados gastos e latinhas de chá amarradas num barbante com um ímã na ponta.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":74,"id":"PESSOA-LUAN-RANGEL","name":"Luan Rangel","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"catador de parafusos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Mina do Vapor Vermelho","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-arlete-sampaio — Arlete Sampaio
@@ -247,6 +265,7 @@ ID: a definir; 72 anos; Vendedora de giz e réguas; Mina do Vapor Vermelho (Sout
 - "Círculo torto dá dor de cabeça certa, rapaz. Compra um compasso decente."
 - "Quem economiza no giz costuma pagar caro no rebote."
 **Papel:** Vendedora de giz e réguas; quer manter a banca aberta para estudantes pobres.
+**Aparência:** Humana idosa miúda de pele clara enrugada e sorriso manso, cabelo branco macio preso num coque simples com lenço xadrez nos ombros, saia longa azul-escura sob avental cinza coberto de pó de giz branco e cesto de palha cheio de réguas de madeira e compassos.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":75,"id":"PESSOA-ARLETE-SAMPAIO","name":"Arlete Sampaio","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vendedora de giz e réguas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Mina do Vapor Vermelho","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":72,"ageGroup":"idoso","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-flavio-gusmao — Flávio Gusmão
@@ -261,6 +280,7 @@ ID: a definir; 41 anos; Zelador de cisterna; Oásis de Marfim (West Blue); Alqui
 - "Sem pedra boa por perto não tem troca que faça muro. Traz o material primeiro."
 - "Água aqui vale ouro, capitão. Enche o barril e fecha a torneira direito."
 **Papel:** Zelador de cisterna; quer ampliar o reservatório antes do verão seco.
+**Aparência:** Ocreno compacto de pele acobreada e olhos âmbar atentos, cabelo preto curto e barba cerrada salpicada de poeira calcária, túnica leve de algodão cru com gola fechada contra o sol, pano claro enrolado no pescoço, calça larga marrom e cantil de barro preso ao ombro.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":76,"id":"PESSOA-FLAVIO-GUSMAO","name":"Flávio Gusmão","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"zelador de cisterna","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":1,"rank":"C","gift":"remenda rachadura de pedra com um círculo de giz","regionBase":"West Blue","locId":"LOC-011","place":"Oásis de Marfim","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":41,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-cleusa-teles — Cleusa Teles
@@ -275,6 +295,7 @@ ID: a definir; 15 anos; Ajudante de açougue; Cais do Açougue de Pedra (South B
 - "Carne fresca para viagem sai agora, capitão. Só não pede desconto que a patroa escuta."
 - "Um dia eu ainda entendo por que o ferro enferruja mais rápido nesse canal!"
 **Papel:** Ajudante de açougue; quer aprender alquimia medicinal para ajudar pescadores.
+**Aparência:** Humana jovem esguia de pele negra retinta e olhar curioso, cabelo crespo curto preso com faixa estreita de pano azul, camiseta branca fechada de manga curta sob avental comprido de lona escura limpo, calça de brim reta e caderneta velha enfiada no bolso de trás com folhas de papel de embrulho.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":77,"id":"PESSOA-CLEUSA-TELES","name":"Cleusa Teles","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de açougue","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Cais do Açougue de Pedra","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-osmar-assis — Osmar Assis
@@ -289,6 +310,7 @@ ID: a definir; 50 anos; Piloto de barcaça de sucata; Recife da Troca Proibida (
 - "Se a madeira do convés começar a soar igual pedra, solta a âncora e foge."
 - "Aqui perto da Fenda ninguém faz troca barata. Confere o casco antes de sair."
 **Papel:** Piloto de barcaça de sucata; quer voltar ao South Blue.
+**Aparência:** Humano largo de meia-idade com pele parda curtida de névoa salgada, cabelo preto grisalho ralo sob gorro cinza de lã e bigode espesso, capa impermeável marrom fechada sobre suéter grosso de golinha, cinto de couro com faca pequena de testar madeira e botas gastas de cano curto.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":78,"id":"PESSOA-OSMAR-ASSIS","name":"Osmar Assis","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"piloto de barcaça de sucata","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Portal do Inferno","locId":null,"place":"Recife da Troca Proibida","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":50,"ageGroup":"adulto","common":true,"tags":["civil","Portal do Inferno"]} -->
 
 ## pessoa-paloma-freire — Paloma Freire
@@ -303,6 +325,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 - "Prótese apertada demais machuca o ombro em dois dias. Volta aqui se beliscar."
 - "Não precisa de patente do Estado para fazer um braço que aguente remar."
 **Papel:** Montadora de próteses; quer criar próteses leves que não doam no frio.
+**Aparência:** Latonada ágil de pele clara amorenada e mãos sujas de serragem fina, cabelo castanho liso amarrado alto com cordão de couro, placas delgadas de bronze presas ao punho direito por pinos limpos, avental azul-escuro de bolsos fundos sobre blusa de malha cinza e óculos leves de proteção na testa.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":79,"id":"PESSOA-PALOMA-FREIRE","name":"Paloma Freire","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"montadora de próteses","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":1,"rank":"C","gift":"solda metal fino sem fogo nem fumaça","regionBase":"South Blue","locId":null,"place":"Porto das Próteses de Latão","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":29,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->
 
 ## OFI-CAN-olivier-mira-armstrong — Olga Alencar
