@@ -371,7 +371,8 @@ function renderJogar() {
         ${fold('raca', '4. Raça', pickedRace.name, `
           <p class="text-slate-400">Raça é corpo, não destino: muda pouco na luta e muda como o mundo olha.</p>
           <div role="radiogroup" aria-label="Raça" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
-            ${races.map(x => `
+            ${races.map((x, i) => `${x.culture && x.culture !== (races[i - 1] || {}).culture ? `
+              <div class="sm:col-span-2 lg:col-span-3 pt-2 text-[11px] font-bold text-amber-200">${esc(x.culture)}</div>` : ''}
               <label class="p-2.5 rounded-lg bg-slate-950/80 border ${pickedRace.id === x.id ? 'border-emerald-400/70' : 'border-slate-800'} hover:border-emerald-400/50 cursor-pointer flex items-start gap-2">
                 <input type="radio" name="init-race" value="${esc(x.id)}" ${pickedRace.id === x.id ? 'checked' : ''} class="mt-0.5">
                 <div class="min-w-0">

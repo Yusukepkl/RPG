@@ -151,6 +151,23 @@ const REGRAS = {
 };
 
 const E_RACA = /^[A-Z]{3}-RAC-\d{2}$/;
+/** Primeira frase de um texto, curta. */
+const frase = (t, max = 200) => { const f = (String(t || '').match(/^[^.!?]+[.!?]?/) || [''])[0].trim(); return f.length > max ? f.slice(0, max).replace(/\s+\S*$/, '') + '…' : f; };
+
+/** Nome no singular a partir do título do códex ("Basaltinos" vira "Basaltino"; "Humanos das Serras" vira "Humano das Serras"). */
+const singular = t => String(t || '').replace(/^(\S+?)(?:ões)(\b)/, '$1ão$2').replace(/^(\S+?[aeiouáéíóú])s(\b)/i, '$1$2').replace(/^(\S+?)es(\b)/, '$1$2');
+
+/** A cultura da raça, pela linha de meta do códex, sem o nome da obra entre parênteses. */
+function cultura(e) {
+  const c = e.cultura || (String(e.texto || '').match(/cultura:\s*([^·`\n]+)/) || [])[1] || '';
+  return String(c).replace(/\s*\(.*$/, '').trim();
+}
+
+/** Raça das culturas que ainda não tem regra: neutra, com texto do próprio códex. */
+function semRegra(e) {
+  return { name: singular(e.titulo || e.nome || e.id), look: frase(linha(e.texto, 'Corpo'), 220), good: frase(linha(e.texto, 'Forças')), bad: frase(linha(e.texto, 'Fraquezas')), rules: {}, lines: [] };
+}
+
 const linha = (texto, rotulo) => ((texto.match(new RegExp(`^\\*\\*${rotulo}:\\*\\* (.+)$`, 'm')) || [])[1] || '').trim();
 
 /**
@@ -164,13 +181,21 @@ export function montarRacas({ textos }) {
   const racas = [];
   for (const e of textos) {
     if (!E_RACA.test(e.id)) continue;
-    const r = REGRAS[e.id];
-    if (!r) { problemas.push(`${e.id}: raça nova sem regra em scripts/codex/racas-regras.mjs`); continue; }
+    // Toda raça das culturas entra na criação. A que ainda não tem regra entra neutra, como o humano,
+    // com o corpo, a força e a fraqueza tiradas do próprio códex (só texto; a regra de jogo vem depois).
+    const r = REGRAS[e.id] || semRegra(e);
+    if (!REGRAS[e.id]) problemas.push(`${e.id}: raça sem regra própria em scripts/codex/racas-regras.mjs (entra neutra)`);
     falta.delete(e.id);
-    const raca = { id: e.id, name: r.name, look: r.look, good: r.good, bad: r.bad, rules: { ...NEUTRA, ...r.rules }, lines: r.lines, body: linha(e.texto, 'Corpo'), world: linha(e.texto, 'Como o mundo trata') };
+    const raca = { id: e.id, name: r.name, culture: cultura(e), look: r.look, good: r.good, bad: r.bad, rules: { ...NEUTRA, ...(r.rules || {}) }, lines: r.lines || [], neutral: !REGRAS[e.id], body: linha(e.texto, 'Corpo'), world: linha(e.texto, 'Como o mundo trata') };
     if (!raca.body || !raca.world) problemas.push(`${e.id}: falta o texto de Corpo ou de Como o mundo trata`);
     racas.push(raca);
   }
   for (const id of falta) problemas.push(`${id}: tem regra, mas não existe no códex`);
-  return { racas: racas.sort((a, b) => Number(b.id === RACA_PADRAO) - Number(a.id === RACA_PADRAO)), problemas };
+  // O humano dos Corsários vem primeiro; depois cada cultura junta, na ordem do códex, para a criação mostrar em grupos.
+  const padrao = racas.find(x => x.id === RACA_PADRAO);
+  const ordemCultura = [...new Set([padrao && padrao.culture, ...racas.map(x => x.culture)])];
+  const pos = new Map(racas.map((x, i) => [x.id, i]));
+  racas.sort((a, b) => (ordemCultura.indexOf(a.culture) - ordemCultura.indexOf(b.culture))
+    || (Number(b.id === RACA_PADRAO) - Number(a.id === RACA_PADRAO)) || (pos.get(a.id) - pos.get(b.id)));
+  return { racas, problemas };
 }
