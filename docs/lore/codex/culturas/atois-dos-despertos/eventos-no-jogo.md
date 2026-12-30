@@ -146,3 +146,63 @@
 [mestre] **Escolha B 4:** A ajuda útil garante passagem tranquila na maré baixa.
 [mestre] **Escolha C 1:** Zombar da aparência pedindo passagem à força
 [mestre] **Escolha C 4:** A barca some rápido debaixo do cais escuro.
+
+## ATO-EV-09 — Barco Sem Prego na Maré Baixa
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · região: East Blue · tipo: encontro · figuras: ATO-ORG-01, ATO-ORG-05 · coleção: DESPERTOS_EVENTOS`
+[mestre] **Sinal:** Na areia molhada de {ilha}, {1} prende o leme com pino de madeira dura enquanto {2} segura a lona que solta faíscas curtas toda vez que o vento aperta. O bote precisa descer antes que o fiscal do trapiche volte do almoço.
+[mestre] **Escolha A 1:** Ajudar a empurrar o bote pela vala sem usar ferramenta de ferro
+[mestre] **Escolha A 4:** O casco desliza mudo pro canal e rende passagem discreta pelos recifes, embora custe meio dia de suor e calos no ombro.
+[mestre] **Escolha B 1:** Puxar conversa com o fiscal no píer pra ganhar tempo longe da vala
+[mestre] **Escolha B 4:** A distração salva o embarque, mas o fiscal grava o rosto do bando no caderno de entradas do porto.
+[mestre] **Escolha C 1:** Cobrar frete alto pra rebocar o barco até água funda
+[mestre] **Escolha C 4:** {1} paga em silêncio com prata velha, porém o cais inteiro passa a comentar que o bando cobra caro até por medo alheio.
+
+## ATO-EV-10 — Fumaça no Duto da Lavanderia
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · região: West Blue · tipo: crise · figuras: ATO-ORG-17, ATO-ORG-18 · coleção: DESPERTOS_EVENTOS`
+[mestre] **Sinal:** Um cano estourado cospe vapor quente sob o trapiche de {ilha}, onde {1} empurra cestos de roupa molhada e {2} costura tiras de couro grosso pra tampar a rachadura. Lá em cima, vizinhos nervosos já batem na grade pedindo explicação.
+[mestre] **Escolha A 1:** Entrar no vapor com lona úmida pra calçar a junta do cano
+[mestre] **Escolha A 4:** A pressão cede sem susto e a galeria guarda o segredo, ao preço de queimaduras leves nos antebraços e pano perdido.
+[mestre] **Escolha B 1:** Simular que o vapor vem de fogão de peixe na esquina do cais
+[mestre] **Escolha B 4:** A conversa acalma a rua e afasta os curiosos, mas obriga o bando a pagar rodada de caldo e perder horas de viagem.
+[mestre] **Escolha C 1:** Deixar a grade aberta pro povo ver quem trabalha ali embaixo
+[mestre] **Escolha C 4:** O pânico fecha as tabernas vizinhas e {1} recusa qualquer ajuda do bando depois do estrago.
+
+## ATO-EV-11 — Lanterna Torta no Canal Gelado
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · região: North Blue · tipo: encontro · figuras: ATO-ORG-23 · coleção: DESPERTOS_EVENTOS`
+[mestre] **Sinal:** A neblina cobre o quebra-mar de {ilha} e um lampião amarrado a remo vira sinal torto na água preta, enquanto {1} balança a mão enluvada pedindo silêncio ao convés. Um sino metálico range longe, varrendo o gelo à procura de embarcação perdida.
+[mestre] **Escolha A 1:** Desligar as lanternas da proa e seguir a voz baixa até a enseada seca
+[mestre] **Escolha A 4:** O casco passa ileso pela ronda do sino e ganha café quente, custando a demora de esperar a neblina baixar.
+[mestre] **Escolha B 1:** Soltar um barril vazio com vela acesa na corrente oposta
+[mestre] **Escolha B 4:** O truque puxa o sino pro lado errado e abre fuga rápida, mas desperdiça suprimento seco no mar frio.
+[mestre] **Escolha C 1:** Responder ao sino acendendo todos os faróis pra fingir barco oficial
+[mestre] **Escolha C 4:** A mentira convence de longe até o metal da amurada chiar no ar, obrigando o bando a cortar amarra e sair às pressas.
+
+## ATO-EV-12 — Noite do Prato Sem Pergunta
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · região: South Blue · tipo: festa · figuras: ATO-ORG-04 · coleção: DESPERTOS_EVENTOS`
+[mestre] **Sinal:** Mesas compridas tomam a varanda do cais de {ilha} enquanto {1} serve caldeirão de marisco pra pescadores, aprendizes e marujos de folga sem perguntar de onde ninguém veio. No canto da sala, um rapaz derruba a colher e o aço fica colado no punho diante de todo mundo.
+[mestre] **Escolha A 1:** Rir da trapalhada e pedir outra colher de pau bem alta pro salão inteiro
+[mestre] **Escolha A 4:** O riso solta o aperto no peito do rapaz e a janta segue em paz, com boa vontade da cozinha pro bando.
+[mestre] **Escolha B 1:** Puxar o rapaz com jeito pros fundos e esperar a mão dele esfriar
+[mestre] **Escolha B 4:** O salão quase não nota o susto, mas o bando perde o prato quente e ganha dívida de confiança com os donos da casa.
+[mestre] **Escolha C 1:** Apontar o garfo solto e perguntar em voz alta que truque é aquele
+[mestre] **Escolha C 4:** O silêncio azeda a festa na hora, as mesas se fecham e a cozinheira recolhe o prato sem olhar pra trás.
+
+## ATO-EV-13 — Bússola Girando na Garganta
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · região: Grand Line · tipo: zona_perigosa · figuras: ATO-ORG-06 · coleção: DESPERTOS_EVENTOS`
+[mestre] **Sinal:** O vento em {ilha} cheira a ferrugem fresca e os pregos do guarda-corpo tremem sozinhos enquanto {1} amarra sacos de pedra nos próprios calcanhares. À frente, velas rasgadas de barcos que entraram com âncora solta batem nas lajes da entrada.
+[mestre] **Escolha A 1:** Recolher tudo que é metal no porão e remar devagar usando só madeira
+[mestre] **Escolha A 4:** O navio cruza o canal sem perder o leme, embora o esforço no remo deixe o bando exausto até a madrugada.
+[mestre] **Escolha B 1:** Seguir o cabo guia que {1} já estendeu rente à encosta baixa
+[mestre] **Escolha B 4:** A travessia sai rápida e limpa, mas a barra arranha o costado e exige remendo no próximo porto.
+[mestre] **Escolha C 1:** Forçar a entrada a vela cheia antes que a nuvem metálica desça
+[mestre] **Escolha C 4:** Uma corrente vira o ferro de bordo contra o mastro e obriga parada às pressas pra reparar o estrago.
+
+## ATO-EV-14 — Cheiro de Seiva na Barra Fechada
+`original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · região: Novo Mundo · tipo: zona_perigosa · figuras: ATO-ORG-10 · coleção: DESPERTOS_EVENTOS`
+[mestre] **Sinal:** Troncos grossos entortam sobre a água turva de {ilha} enquanto {1} fecha o arco de madeira sem dizer palavra. Um bote sem bandeira acaba de furar a barreira lateral, pingando resina verde que solta fumaça ao tocar o sal.
+[mestre] **Escolha A 1:** Ajudar a conter o vazamento usando areia limpa e balde de barro
+[mestre] **Escolha A 4:** A seiva endurece sem queimar a madeira do cais, e a guarda passa a respeitar o bando na travessia seguinte.
+[mestre] **Escolha B 1:** Avisar o rumo do bote invasor e ficar na boca da barra protegendo o trapiche
+[mestre] **Escolha B 4:** A vigia evita perda maior na remessa, porém custa noite mal dormida e atrito direto com contrabandistas vizinhos.
+[mestre] **Escolha C 1:** Recolher um frasco da resina caída no fundo do raso pra vender depois
+[mestre] **Escolha C 4:** O líquido quente marca a palma da mão e atrai olhares secos da ronda do atol antes mesmo da saída.
