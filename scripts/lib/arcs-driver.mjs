@@ -9,7 +9,7 @@ export const ARCS_DRIVER = String.raw`(() => {
     const p = o || {};
     const cc = UVP_CHARACTER_CREATION;
     const draw = cc.drawFruitOptions(() => 0.3);
-    const st = cc.startCampaign({ age: 22, description: 'Arpoador.', name: 'Rui Maré', classId: p.classId || 'vigia', subclass: p.subclass || 'Batedor', mode: 'so_afinidade', affinityId: p.affinityId || 'haki', path: p.path, race: p.race, seed }, draw);
+    const st = cc.startCampaign({ age: 22, description: 'Arpoador.', name: 'Rui Maré', classId: p.classId || 'vigia', subclass: p.subclass || 'Batedor', mode: 'so_afinidade', affinityId: p.affinityId || 'haki', path: p.path, race: p.race, pace: p.pace, crewDeath: p.crewDeath, seed }, draw);
     if (!st.ok) throw new Error(JSON.stringify(st));
     const a1 = state.enginesV6.arc1;
     a1.status = 'concluido'; a1.completedDay = state.worldDay;
