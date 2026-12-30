@@ -26,6 +26,7 @@
 ## CAN-HOTARU-HAGANEZUKA — Geraldo Têmpera
 `original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: civil · estágio: 0 · região: South Blue · coleção: NPC_BANK`
 **Papel:** Ferreiro de lâminas da serra que perde a linha com quem lasca aço bom.
+**Aparência:** Basaltino largo de meia-idade com pele cinzenta cor de pedra-pomes marcada de fuligem, cabelo preto curto e áspero sob pano amarrado na testa, avental de couro queimado sobre camisa cinza de mangas dobradas, braços pesados de martelo e tenaz sempre perto da cintura.
 **Voz (lore nova):**
 Rank: — · Região: South Blue · Papel: Ferreiro de lâminas da serra que perde a linha com quem lasca aço bom.
 **Jeito:** Gritos curtos e possessivos sem tomar fôlego; puxa têmpera, carvão seco e zelo pelo fio.
@@ -39,6 +40,7 @@ Rank: — · Região: South Blue · Papel: Ferreiro de lâminas da serra que per
 ## CAN-NEZUKO-KAMADO — Rosa Serrano
 `original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: entidade · estágio: 2 · rank: C · região: South Blue · coleção: NPC_BANK`
 **Papel:** Criatura amaldiçoada que recusa carne humana e protege o irmão.
+**Aparência:** Breuna jovem de pele pálida e fria, cabelos castanho-escuros lisos presos em coque baixo com fita simples de algodão, olhos claros e atentos na penumbra, lenço grosso de algodão dobrado apertado entre os dentes, casaco fechado de lã cor de vinho sobre saia longa azul-escura e botas de couro.
 **Voz (lore nova):**
 Rank: C · Região: South Blue · Papel: Criatura amaldiçoada que recusa carne humana e protege o irmão.
 **Jeito:** Não diz palavra; responde com resmungos curtos, aceno seco de cabeça e olho atento em qualquer sombra de porta.
@@ -52,6 +54,7 @@ Rank: C · Região: South Blue · Papel: Criatura amaldiçoada que recusa carne 
 ## CAN-SAKONJI-UROKODAKI — Aníbal Lajeado
 `original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: B · região: South Blue · coleção: NPC_BANK`
 **Papel:** Velho instrutor da serra que treina jovens sem casa para enfrentar a noite.
+**Aparência:** Cristeiro idoso alto e seco de pele clara curtida pelo vento da serra, ombros largos e costelas compridas, barba grisalha aparada, olhos fundos cinzentos, chapéu de palha rachado apoiado no peito por cordão, capa grossa de lã cinza-ferro sobre camisa azul-escura e cajado nodoso de madeira.
 **Voz (lore nova):**
 Rank: B · Região: South Blue (aposentado) · Papel: Velho instrutor da serra que treina jovens sem casa para enfrentar a noite.
 **Jeito:** Frases graves, lentas e diretas; puxa água fria descendo pedra, paciência e escolha sem volta.
@@ -65,6 +68,7 @@ Rank: B · Região: South Blue (aposentado) · Papel: Velho instrutor da serra q
 ## CAN-TANJIRO-KAMADO — Téo Serrano
 `original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK`
 **Papel:** Caçador gentil de nariz afiado que corre atrás de cura para a irmã.
+**Aparência:** Humano jovem de pele morena clara e ombros firmes, cabelo castanho-escuro curto repartido de lado, olhos amendoados serenos, jaqueta abotoada de sarja azul-petróleo sobre camisa de algodão cru, cinto gasto com espada de cabo enrolado em barbante e alforje de pano nas costas.
 **Voz (lore nova):**
 Rank: B · Região: South Blue · Papel: Caçador gentil de nariz afiado que corre atrás de cura para a irmã.
 **Jeito:** Fala mansa, franca e firme; puxa cheiro no vento, gente de casa e piedade sem afrouxar a guarda.
@@ -77,6 +81,7 @@ Rank: B · Região: South Blue · Papel: Caçador gentil de nariz afiado que cor
 
 ## CAN-ZENITSU-AGATSUMA — Filipe Corisco
 `original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK`
+**Aparência:** Humano magro de pele clara com sardas no nariz, cabelo castanho-claro arrepiado sobre as orelhas, ombros encolhidos e olhos arregalados, casaco longo de lã cor de areia abotoado até o pescoço sobre camisa grafite, calça escura reforçada e bainha simples de couro presa à cintura.
 **Voz (lore nova):**
 Rank: B · Região: South Blue · Papel: Chorão acordado, golpe de trovão quando fecha o olho.
 **Jeito:** Fala esganiçada, apressada e dramática; puxa medo de cova e barulho miúdo que só o ouvido dele pesca.
@@ -90,6 +95,7 @@ Rank: B · Região: South Blue · Papel: Chorão acordado, golpe de trovão quan
 ## CAN-INOSUKE-HASHIBIRA — Guga Matagal
 `original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Criado solto no mato da serra; briga com duas lâminas cheias de dente.
+**Aparência:** Brasado robusto de pele quente e bronzeada com veios avermelhados discretos nos pulsos, cabelo preto espesso sob capacete de couro cru enfeitado com chifres tortos, colete pesado de pele curtida sobre camisa marrom de linho grosso, braçadeiras gastas e duas lâminas serrilhadas nas costas.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Criado solto no mato da serra; briga com duas lâminas cheias de dente.
 **Jeito:** Gritos tortos e nome trocado de todo mundo; puxa queda de braço, panela cheia e teimosia bruta.
@@ -103,6 +109,7 @@ Rank: B · Região: Grand Line · Papel: Criado solto no mato da serra; briga co
 ## CAN-KANAO-TSUYURI — Lívia Orvalho
 `original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Decide qualquer escolha na sorte até aprender a falar pelo próprio querer.
+**Aparência:** Humana esguia de pele oliva clara, cabelos castanho-escuros presos em rabo lateral com tira simples de pano bege, rosto quieto e olhar parado, jaqueta curta azul-ardósia fechada sobre blusa branca de gola alta, saia comprida de sarja escura e uma pedrinha chata branca e preta no bolso.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Decide qualquer escolha na sorte até aprender a falar pelo próprio querer.
 **Jeito:** Frases curtíssimas e quase baixinhas; ritmo parado, puxando silêncio e pergunta direta.
@@ -116,6 +123,7 @@ Rank: B · Região: Grand Line · Papel: Decide qualquer escolha na sorte até a
 ## CAN-SHINOBU-KOCHO — Emília Malva
 `original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Médico/Boticário · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Sem braço para decepar cabeça; derruba bicho grande com mistura de erva amarga.
+**Aparência:** Cedrina miúda de pele clara levemente mosqueada em tom de musgo nos antebraços, cabelos pretos presos em trança firme atrás da nuca, sorriso polido e olhos castanhos atentos, jaleco longo branco com barra bordada em roxo discreto sobre camisa preta, bolsa de frascos com rolha e espada fina de punho estreito.
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Sem braço para decepar cabeça; derruba bicho grande com mistura de erva amarga.
 **Jeito:** Fala mansa, educada e cheia de alfinetada; puxa remédio, raiz seca e ironia fina.
@@ -129,6 +137,7 @@ Rank: A · Região: Grand Line · Papel: Sem braço para decepar cabeça; derrub
 ## CAN-GIYU-TOMIOKA — Renato Remanso
 `original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Vigia calado da serra que jura não merecer o posto que segura.
+**Aparência:** Humano alto e contido de pele branca curtida de chuva, cabelos pretos lisos na altura da nuca presos com elástico de couro, rosto anguloso e olhar distante, capa longa impermeável cor de chumbo sobre túnica cinza-escura de gola alta, luvas secas e espada de bainha lisa.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Vigia calado da serra que jura não merecer o posto que segura.
 **Jeito:** Frases secas, curtas e diretas até demais; puxa ronda, maré calma e zero desculpa.
@@ -142,6 +151,7 @@ Rank: S · Região: Grand Line · Papel: Vigia calado da serra que jura não mer
 ## CAN-KYOJURO-RENGOKU — Gonçalo Lareira
 `original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Vigia caloroso da serra que segura a frente por todo mundo sem pensar duas vezes.
+**Aparência:** Brasado alto de peito largo e pele morena avermelhada quente ao toque, marcas naturais cor de brasa subindo do pescoço à clavícula, cabelo castanho-escuro grosso penteado para trás, sobrancelhas cheias, sobrecasaca marrom-telha de botões de latão sobre camisa creme e espada pesada no cinturão.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Vigia caloroso da serra que segura a frente por todo mundo sem pensar duas vezes.
 **Jeito:** Voz alta, aberta e franca; puxa prato cheio, coragem prática e cuidado com quem não aguenta briga.
@@ -155,6 +165,7 @@ Rank: S · Região: Grand Line · Papel: Vigia caloroso da serra que segura a fr
 ## CAN-TENGEN-UZUI — Sandro Repique
 `original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Contramestre espalhafatoso de dois facões de abordagem.
+**Aparência:** Humano muito alto de ombros amplos e pele morena escura, cabelo castanho grisalho raspado nas laterais e preso no alto, lenço liso azul-escuro na testa, colete sem mangas de lona bordô sobre camisa cinza justa, cinturão cheio de sinetas de bronze e dois facões largos de abordagem às costas.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Contramestre espalhafatoso de dois facões de abordagem.
 **Jeito:** Fala alto como quem puxa batucada no convés; conta compasso, cobra presença e zomba de quem entra calado no porto.
@@ -168,6 +179,7 @@ Rank: S · Região: Grand Line · Papel: Contramestre espalhafatoso de dois fac�
 ## CAN-MUICHIRO-TOKITO — Saulo Garoa
 `original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
 **Papel:** Espadachim jovem e distraído que corta antes de guardar o nome do alvo.
+**Aparência:** Cristeiro jovem e esguio de pele clara cor de cascalho frio, peito estreito e comprido, cabelos castanho-claros lisos cortados na altura do queixo, olhos cinzentos vagos, casaco comprido azul-névoa fechado até o colarinho sobre calça larga de lã cinza e espada leve de bainha clara.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Espadachim jovem e distraído que corta antes de guardar o nome do alvo.
 **Jeito:** Frases curtas, vagas e secas; parece perdido olhando o horizonte até a lâmina fechar a conversa sem aviso.
@@ -180,6 +192,7 @@ Rank: S · Região: Grand Line · Papel: Espadachim jovem e distraído que corta
 
 ## CAN-AKAZA — Nestor Tarimba
 `original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: entidade · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
+**Aparência:** Breuno forte e compacto de pele pálida acinzentada e fria, cabelos curtos pretos raspados na nuca, pupilas largas de tom ardósia adaptadas à penumbra, cicatrizes secas nos nós dos dedos, camisa justa de algodão escuro sem gola sob colete curto de lona preta e faixas de pano nos punhos.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Demônio lutador de mãos nuas que despreza covardia e fracos.
 **Jeito:** Fala curta e firme de veterano de ringue; respeita quem fica de pé e cospe no chão diante de quem foge ou bate em fraco.
@@ -193,6 +206,7 @@ Rank: SS · Região: Novo Mundo · Papel: Demônio lutador de mãos nuas que des
 ## CAN-GYOMEI-HIMEJIMA — Benedito Sino
 `original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Guardião cego e corpulento da serra, o mais pesado entre os veteranos da vigília.
+**Aparência:** Basaltino enorme e corpulento de pele cinza-escura seca e mãos imensas, crânio raspado, olhos esbranquiçados cegos e feição calma, túnica longa de linho grosso marrom-café sob manto pesado verde-oliva abotoado no ombro, sandálias de corda reforçadas e bastão comprido de bronze.
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Guardião cego e corpulento da serra, o mais pesado entre os veteranos da vigília.
 **Jeito:** Voz grave, compassada e serena, cheia de pena calma por quem escolhe violência barata no mar.
@@ -206,6 +220,7 @@ Rank: SS · Região: Novo Mundo · Papel: Guardião cego e corpulento da serra, 
 ## CAN-MUZAN-KIBUTSUJI — Virgílio Lacre
 `original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: entidade · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
 **Papel:** Primeiro demônio; circula disfarçado entre gente do porto e teme a luz do sol.
+**Aparência:** Breuno alto e seco de pele muito pálida e fria, olhos escuros de pupila larga escondidos sob aba de chapéu cinza-chumbo, cabelos pretos bem penteados para trás, casaco comprido de lã preta estilo fiscal de alfândega, gravata estreita cinza, luvas de pelica e corrente de relógio de bolso.
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Primeiro demônio; circula disfarçado entre gente do porto e teme a luz do sol.
 **Jeito:** Frases frias, secas e impacientes de cobrador de alfândega; trata qualquer atraso ou sujeira como ofensa pessoal.
@@ -219,6 +234,7 @@ Rank: SSS · Região: Novo Mundo · Papel: Primeiro demônio; circula disfarçad
 ## NPC-005 — Heitor Viana
 `cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Carpinteiro Naval/Forjador · estágio: 2 · rank: C · região: South Blue · local: LOC-004 · coleção: NPC_BANK`
 **Papel:** Líder da Forja Livre; forja solar e fôlego de operário.
+**Aparência:** Basaltino atarracado de pele cinza-ardósia e antebraços marcados de calor antigo, cabelo curto escuro salpicado de cinza, barba cheia aparada junto ao queixo, avental grosso de raspa sobre camisa de algodão cru arregaçada, cinto de ferramentas de carpintaria naval e martelo curto de forja.
 <!-- dados: {"_col":"NPC_BANK","_ord":166,"id":"NPC-005","name":"Heitor Viana","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"carpinteiro","subclass":"Forjador","crewClass":"Carpinteiro Naval/Forjador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":2,"rank":"C","regionBase":"South Blue","locId":"LOC-004","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","carpinteiro"]} -->
 
 ## pessoa-eurico-rocha — Eurico Rocha
@@ -233,6 +249,7 @@ ID: a definir; 70 anos; Carvoeiro de serra; Vila dos Ferreiros do Sol (South Blu
 - "Carvão úmido estraga a têmpera e faz o ferreiro jogar martelo na gente."
 - "O sol já está baixando, capitão. Desce logo para o cais antes que o frio aperte."
 **Papel:** Carvoeiro de serra; quer entregar carvão limpo sem fumaça aos ferreiros.
+**Aparência:** Humano idoso encurvado de pele curtida de sol e poeira preta, cabelos brancos ralos sob gorro de lã gasto, mãos grandes e calosas sujas de cinza fria, camisa grossa de flanela marrom e bege, calça de brim remendada nos joelhos e botinas grossas de couro.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":48,"id":"PESSOA-EURICO-ROCHA","name":"Eurico Rocha","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"carvoeiro de serra","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Vila dos Ferreiros do Sol","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":70,"ageGroup":"idoso","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-fatima-bezerra — Fátima Bezerra
@@ -247,6 +264,7 @@ ID: a definir; 43 anos; Jardineira de glicínia; Serra da Névoa de Glicínia (S
 - "Leva um ramo seco na cabine. Não substitui espada boa, mas ajuda a dormir em paz."
 - "Poda errada mata o galho inteiro. Deixa que eu corto para você."
 **Papel:** Jardineira de glicínia; quer manter a cerca viva fechada.
+**Aparência:** Cedrina firme de meia-idade com pele cor de nogueira mosqueada nos antebraços, cabelos castanhos com fios grisalhos presos sob lenço lilás, mãos ágeis manchadas de terra e seiva, blusa de algodão verde-musgo de mangas dobradas, avental comprido com bolsos de sementes e tesoura curta de poda.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":49,"id":"PESSOA-FATIMA-BEZERRA","name":"Fátima Bezerra","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"jardineira de glicínia","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Serra da Névoa de Glicínia","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":43,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-caua-silveira — Cauã Silveira
@@ -261,6 +279,7 @@ ID: a definir; 9 anos; Colhedor de pêssegos; Encosta do Pêssego Seco (South Bl
 - "Se você trouxer uma cabaça vazia do mercado, eu te dou dois sacos de pêssego bem doce!"
 - "Meu avô disse que respirar fundo faz a gente subir o morro correndo sem cansar!"
 **Papel:** Colhedor de pêssegos; quer assoprar uma cabaça igual aos caçadores.
+**Aparência:** Humano menino de rosto redondo e pele parda clara cheia de sol, cabelos pretos curtos desalinhados, camisa simples de algodão ocre com mangas compridas dobradas no pulso, calça curta de brim azul remendada, sandálias firmes de couro e saco de pano gasto carregado no ombro.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":50,"id":"PESSOA-CAUA-SILVEIRA","name":"Cauã Silveira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"colhedor de pêssegos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Encosta do Pêssego Seco","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":9,"ageGroup":"crianca","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-jurema-brito — Jurema Brito
@@ -275,6 +294,7 @@ ID: a definir; 39 anos; Barqueira de minério civil; Cidadela da Forja Salgada (
 - "Areia solar pesa o dobro de pedra comum. Distribui direito ou a proa afunda."
 - "Depois que o sol some atrás do pico, meu barco não solta cabo por ouro nenhum."
 **Papel:** Barqueira de minério civil; quer quitar o reparo do casco.
+**Aparência:** Humana robusta de ombros fortes e pele morena queimada de mar e poeira de ferro, cabelos pretos ondulados presos em trança grossa sob chapéu de pano, jaqueta curta de lona cinza sobre camisa listrada apagada, calça de sarja resistente e botas impermeáveis gastas até o tornozelo.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":51,"id":"PESSOA-JUREMA-BRITO","name":"Jurema Brito","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de minério civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":"LOC-004","place":"Cidadela da Forja Salgada","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":39,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-jair-santana — Jair Santana
@@ -289,6 +309,7 @@ ID: a definir; 16 anos; Ajudante de botica; Encosta da Chama e do Veneno (Grand 
 - "Não encosta o dedo nesse pilão sem luva, capitão, que isso arde até em gente viva."
 - "Se o pulmão aguentar a subida dessa encosta sem abrir a boca, já está meio caminho andado."
 **Papel:** Ajudante de botica; quer virar caçador noturno para proteger a irmã.
+**Aparência:** Humano adolescente de corpo esguio e pele clara levemente corada de corrida na encosta, cabelos castanhos curtos com franja reta na testa, camisa fechada de algodão cinza claro de manga comprida, avental grosso de pano cru amarrado firme na cintura, calça escura simples e pilão de madeira na mão.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":52,"id":"PESSOA-JAIR-SANTANA","name":"Jair Santana","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de botica","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":1,"rank":"B","gift":"respira num compasso que não deixa o corpo cansar","regionBase":"Grand Line","locId":null,"place":"Encosta da Chama e do Veneno","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-tania-neves — Tânia Neves
@@ -303,6 +324,7 @@ ID: a definir; 52 anos; Boticária de antídotos; Encosta da Chama e do Veneno (
 - "Veneno de serra não espera coragem, capitão. Toma logo esse amargo antes que o braço inche."
 - "Quem quebra frasco limpo na minha mesa paga o dobro na próxima ferida."
 **Papel:** Boticária de antídotos; quer criar pomada rápida para queimaduras de fogo.
+**Aparência:** Humana de porte sereno e pele trigueira com linhas finas perto dos olhos, cabelos grisalhos presos em coque baixo com grampo de madeira, óculos pequenos de aro fino no nariz, bata comprida de linho branco de gola fechada, xale cinza-claro nos ombros e mãos limpas secas em pano.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":53,"id":"PESSOA-TANIA-NEVES","name":"Tânia Neves","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"boticária de antídotos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":null,"place":"Encosta da Chama e do Veneno","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":52,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-rubens-braga — Rubens Braga
@@ -317,6 +339,7 @@ ID: a definir; 47 anos; Piloto de barcaça de braseiro; Ilhota da Fornalha Solar
 - "Aqui perto da Fenda, chama apagada é convite para desgraça. Confere o pavio."
 - "Respirar devagar segura o medo melhor do que gritar no convés."
 **Papel:** Piloto de barcaça de braseiro; quer voltar inteiro para a irmã no South Blue.
+**Aparência:** Cedrino corpulento de meia-idade com pele cor de nogueira mosqueada marcada de sal e fumaça de braseiro, barba curta grisalha, olhos atentos estreitos, casaco pesado impermeável azul-marinho sobre blusa de lã cinza, cachecol escuro no pescoço e duas lanternas de óleo presas ao cinto.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":54,"id":"PESSOA-RUBENS-BRAGA","name":"Rubens Braga","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"piloto de barcaça de braseiro","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":1,"rank":"S","gift":"respira tão calmo que o medo dos outros passa","regionBase":"Portal do Inferno","locId":null,"place":"Ilhota da Fornalha Solar","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":47,"ageGroup":"adulto","common":true,"tags":["civil","Portal do Inferno"]} -->
 
 ## pessoa-vania-magalhaes — Vânia Magalhães
@@ -331,6 +354,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 - "Lâmina cega cansa o braço e mata o dono. Deixa aqui que amanhã corta vento."
 - "Não precisa de aço solar para cortar corda direito — só cuidado e pedra boa."
 **Papel:** Polidora de lâminas comuns; quer aprender a polir aço solar um dia.
+**Aparência:** Humana esguia de pele morena e antebraços firmes salpicados de água de pedra de amolar, cabelos castanhos lisos amarrados em rabo baixo com pano cinza, camisa de sarja bege com mangas presas acima do cotovelo, avental comprido de algodão escuro e cinto fino com pedra de rio.
 <!-- dados: {"_col":"WORLD_FOLK","_ord":55,"id":"PESSOA-VANIA-MAGALHAES","name":"Vânia Magalhães","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"polidora de lâminas comuns","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":"LOC-004","place":"Cidadela da Forja Salgada","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":30,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->
 
 ## SER-CAN-mitsuri-kanroji — Camila Canela
