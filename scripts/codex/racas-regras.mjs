@@ -572,7 +572,8 @@ const singular = t => String(t || '').replace(/^(\S+?)(?:ões)(\b)/, '$1ão$2').
 
 /** A cultura da raça, pela linha de meta do códex, sem o nome da obra entre parênteses. */
 function cultura(e) {
-  const c = e.cultura || (String(e.texto || '').match(/cultura:\s*([^·`\n]+)/) || [])[1] || '';
+  // Runeterra não está em CULTURAS (comum.mjs), então o nome sai da linha de cabeçalho da própria raça.
+  const c = e.cultura || (String(e.cab || e.texto || '').match(/cultura:\s*([^·`\n]+)/) || [])[1] || '';
   return String(c).replace(/\s*\(.*$/, '').trim();
 }
 
