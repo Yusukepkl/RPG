@@ -3470,6 +3470,7 @@ function renderCrewStoryHtml(member) {
         ${d && d.helped < d.steps ? row(d.missing ? `Para ajudar de novo, falta: ${esc(d.missing)}.` : 'Hoje dá para ajudar. A escolha aparece na cena.', 'text-slate-400') : ''}
         ${d && d.clash ? row('O que essa pessoa quer não cabe no que você disse querer.', 'text-rose-200') : ''}
         ${s.love ? row(`<strong class="text-violet-200">Com ${esc(s.love.name)}:</strong> ${esc(s.love.text)}`) : ''}
+        ${s.love && s.love.captain ? `<details class="space-y-2"><summary class="cursor-pointer text-slate-300 py-2">Terminar o romance</summary>${row(`${esc(m.name)} vai sentir, o bando vai notar, e não tem volta.`, 'text-slate-400')}<button type="button" class="uvp-btn-line w-full mt-2" data-end-love="${esc(m.id)}">Terminar com ${esc(m.name)}</button></details>` : ''}
       </div>`;
 }
 
@@ -3494,7 +3495,7 @@ function renderAboardHtml() {
         + (v.mutiny ? line('Há facas na mesa. O motim espera uma resposta na cena.', 'text-rose-200') : mood.morale < 45 ? line('Com o ânimo assim, saem brigas. Mais baixo, gente vai embora.', 'text-rose-200') : '')
         + (v.leaving ? line(`${esc(v.leaving)} quer deixar o bando. A conversa é no próximo porto.`, 'text-amber-200') : '')) : ''}
       ${crew.length ? box('vida-escala', 'Escala a bordo', line('Vale no mar, no navio do bando. Posto vazio não ajuda nem atrapalha.', 'text-slate-400') + v.shifts.map(post).join('')) : ''}
-      ${c.dream || c.past ? box('vida-capitao', 'O que o bando sabe de você', (c.past ? line(esc(c.past)) : '') + (c.dream ? line(`<strong class="text-amber-200">Quer do mar:</strong> ${esc(c.dream.label)}`) + line(c.dream.next ? `${Number(c.dream.now).toLocaleString('pt-BR')} de ${Number(c.dream.next).toLocaleString('pt-BR')} ${esc(c.dream.unit)}` : 'Chegou onde disse que chegaria.', 'text-slate-400') : '')) : ''}
+      ${c.dream || c.past || c.love ? box('vida-capitao', 'O que o bando sabe de você', (c.past ? line(esc(c.past)) : '') + (c.dream ? line(`<strong class="text-amber-200">Quer do mar:</strong> ${esc(c.dream.label)}`) + line(c.dream.next ? `${Number(c.dream.now).toLocaleString('pt-BR')} de ${Number(c.dream.next).toLocaleString('pt-BR')} ${esc(c.dream.unit)}` : 'Chegou onde disse que chegaria.', 'text-slate-400') : '') + (c.love ? line(`<strong class="text-violet-200">Com ${esc(c.love.name)}:</strong> ${esc(c.love.text)}`) : '')) : ''}
       ${v.left.length ? box('vida-saidas', 'Quem já foi do bando', v.left.map(x => line(`<strong class="text-slate-100">${esc(x.name)}</strong> · ${esc(x.role)} · ${HOW[x.how]} no dia ${x.day}${x.place ? ', em ' + esc(x.place) : ''}`)).join('')) : ''}`;
 }
 
@@ -4034,6 +4035,11 @@ function renderTripulacaoV2() {
   el.querySelectorAll('.tsub-btn').forEach(b => b.addEventListener('click', () => { tripSubTab = b.dataset.tsub; renderTripulacaoV2(); }));
   el.querySelectorAll('[data-shift]').forEach(sel => sel.addEventListener('change', () => {
     const r = window.UVP_CREW_ENGINE.assignShift(sel.dataset.shift, sel.value);
+    showToast(r.ok ? r.note : r.msg, r.ok ? 'ok' : 'err');
+    renderTripulacaoV2();
+  }));
+  el.querySelectorAll('[data-end-love]').forEach(b => b.addEventListener('click', () => {
+    const r = window.UVP_CREW_ENGINE.act({ act: 'romance', choice: 'fim', memberId: b.dataset.endLove });
     showToast(r.ok ? r.note : r.msg, r.ok ? 'ok' : 'err');
     renderTripulacaoV2();
   }));
