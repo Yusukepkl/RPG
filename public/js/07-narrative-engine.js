@@ -253,6 +253,12 @@ const ILLUSTRATION_TOLD = Object.freeze(['criatura', 'poder', 'navio', 'bandeira
 /** Tipos de imagem deitada (16:9); o resto é quadrado. */
 const ILLUSTRATION_WIDE = Object.freeze(['ilha', 'navio', 'cena']);
 
+/** Raça e corpo do capitão para quem escreve a cena; '' quando ele é humano comum. */
+function captainLookForProse(s) {
+  const race = raceById(s && s.captainCanon && s.captainCanon.race);
+  return race.id === RACES[0].id ? '' : `${race.name}: ${race.look}`;
+}
+
 /**
  * Quem ou o que vai na imagem, com o que o jogo sabe agora.
  * `auto`: pode ser desenhado sem o jogador tocar. `rumor`: o capitão ainda não viu; só ganha imagem se o jogador pedir.
@@ -278,8 +284,10 @@ function illustrationSubject(kind, data) {
   }
   const cc = state.captainCanon || {};
   if (state.started && name === (state.meta.captainName || 'Capitão')) {
-    const who = { name, age: cc.age, description: cc.description, classId: cc.classId, subclass: cc.subclass, isCaptain: true };
-    return { kind, key: 'pessoa:capitao:' + illustrationHash([name, cc.age, cc.description, cc.classId].join('|')), name, data: who, mark: ILLUSTRATION_MARKS[cc.classId] ? cc.classId : 'capitao', auto: true, rumor: false };
+    const race = captainRace();
+    const human = race.id === RACES[0].id;
+    const who = { name, age: cc.age, description: cc.description, classId: cc.classId, subclass: cc.subclass, raceLook: human ? '' : race.look, isCaptain: true };
+    return { kind, key: 'pessoa:capitao:' + illustrationHash([name, cc.age, cc.description, cc.classId].concat(human ? [] : race.id).join('|')), name, data: who, mark: ILLUSTRATION_MARKS[cc.classId] ? cc.classId : 'capitao', auto: true, rumor: false };
   }
   const npc = (state.npcs || []).find(n => n && n.name === name) || null;
   const mate = (state.crew || []).find(c => c && c.name === name) || null;
@@ -946,6 +954,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       captain: {
         name: sanitizeNarrativeOutput((s.meta && s.meta.captainName) || 'Capitão'),
         affinity: sanitizeNarrativeOutput((s.captainCanon && s.captainCanon.affinity) || 'Haki'),
+        look: captainLookForProse(s),
         chosenArc1Fruit: sanitizeNarrativeOutput((s.captainCanon && s.captainCanon.chosenArc1Fruit) || ''),
         powers: powerSummary ? powerSummary.powers.map(sanitizeNarrativeOutput) : [],
         lastTechnique: powerSummary && powerSummary.lastTechnique ? sanitizeNarrativeOutput(powerSummary.lastTechnique) : null,
@@ -1263,8 +1272,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
   /**
    * Quem encara um inimigo escolhe também com quê: a técnica que mais fere, uma que abre a guarda e,
    * contra corpo de elemento, a água parada. Os números ficam no motor (UVP_POWER_ENGINE.fightChoices).
+   * @param {object} [sight] o que já se sabe do inimigo (roundChoices): só quem leu o elemento dele vê se a técnica rende
    */
-  function buildPowerFightOptions(foe, key, ctx) {
+  function buildPowerFightOptions(foe, key, ctx, sight) {
     const { cap, sceneNumber } = ctx;
     const f = window.UVP_POWER_ENGINE.fightChoices(foe.id, sceneNumber);
     const out = [];
@@ -1275,7 +1285,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (f.technique && f.technique.overexert) {
       add('forcar', `Forçar ${f.technique.name} contra ${foe.name}, além do limite`, 'Passar do próprio limite', 'O corpo paga por alguns dias', 'Uma lesão certa', `${cap} já não tem de onde tirar força, e tira assim mesmo.`, { powerTechniqueId: f.technique.id, overexert: true });
     } else if (f.technique) {
-      add('tecnica', `Usar ${f.technique.name} contra ${foe.name}`, f.technique.note, 'Gastar o que pode faltar depois', 'Energia do poder', `${cap} para de medir ${foe.name} e solta ${f.technique.name}.`, { powerTechniqueId: f.technique.id });
+      add('tecnica', `Usar ${f.technique.name} contra ${foe.name}`, elementHint(f.technique, sight) || f.technique.note, 'Gastar o que pode faltar depois', 'Energia do poder', `${cap} para de medir ${foe.name} e solta ${f.technique.name}.`, { powerTechniqueId: f.technique.id });
     }
     if (f.setup && sceneNumber % 2 === 0) {
       const how = { defesa: `Segurar o golpe de ${foe.name} com ${f.setup.name}`, suporte: `Preparar o próximo golpe com ${f.setup.name}`, anulacao: `Calar o poder de ${foe.name} com ${f.setup.name}` };
@@ -1285,6 +1295,13 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       add('agua', `Arrastar ${foe.name} para a água parada do cais`, 'Calar a fruta dele', f.ownFruit ? 'A fruta do capitão se cala junto' : 'Brigar com água pela cintura', 'Roupa encharcada e fôlego curto', `${cap} agarra ${foe.name} pela gola e os dois caem na bacia do cais, onde a água não corre.`, { inWater: true });
     }
     return { options: out, steelTouches: f.steelTouches };
+  }
+
+  /** "Água contra fogo: fere mais", quando o elemento do inimigo já foi lido e a tabela pesa. */
+  function elementHint(tech, sight) {
+    const foeEl = sight && sight.element && sight.element.id;
+    if (!foeEl || !tech.element || tech.edge === 1) return '';
+    return `${ELEMENT_TABLE[tech.element].label} contra ${ELEMENT_TABLE[foeEl].label.toLowerCase()}: ${tech.edge > 1 ? 'fere mais' : 'fere menos'}`;
   }
 
   /** Risco do golpe comum contra quem o aço não encontra. */
@@ -1325,6 +1342,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     noite: ['A noite cai de uma vez, como faz por aqui.', 'Escurece, e as vozes ficam mais baixas e mais próximas.', 'As lanternas acendem uma por uma, e cada uma esconde um canto.']
   };
 
+  /** Pescaria rende mais para quem nada bem. */
+  const catchOf = () => DAY_PART_JOBS.pesca.supplies + (captainSwim() === 'bem' ? RACE_RULES.fishing : 0);
+
   /** O que só esta parte do dia oferece em terra (DAY_PART_JOBS). null = nada que o capitão possa pagar. */
   function dayPartOption(partId, cap, sceneNumber) {
     const J = DAY_PART_JOBS;
@@ -1332,7 +1352,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (partId === 'manha') return { id, label: 'Descarregar navio no cais com o turno da manhã', rumo: 'Trabalho da manhã', prioridade: 'Dinheiro honesto', risco: 'Ombro moído e capataz sem paciência', preco: 'Horas de sol e de saco nas costas',
       outcome: `${cap} carrega saco por horas ao lado de gente que faz isso todo dia, e recebe o mesmo que ela.`, berriesDelta: J.cais.berries, suppliesDelta: -1, hours: J.cais.hours };
     if (partId === 'tarde') return { id, label: 'Pescar nas pedras enquanto tem luz', rumo: 'Trabalho da tarde', prioridade: 'Comida', risco: 'Voltar com menos do que a fome pede', preco: 'Boa parte da tarde',
-      outcome: `${cap} passa horas com a linha na água, perde duas iscas para o mesmo peixe e volta com o balde cheio.`, suppliesDelta: J.pesca.supplies, hours: J.pesca.hours };
+      outcome: `${cap} passa horas com a linha na água, perde duas iscas para o mesmo peixe e volta com o balde cheio.`, suppliesDelta: catchOf(), hours: J.pesca.hours };
     return Number(state.meta.berries) < J.rodada.berries ? null : { id, label: 'Pagar uma rodada na taverna e ouvir quem fala demais', rumo: 'Conversa da noite', prioridade: 'Um nome novo', risco: 'Quem paga a rodada também é visto', preco: `${J.rodada.berries.toLocaleString('pt-BR')} B$`,
       outcome: `${cap} paga uma rodada e escuta mais do que fala.`, berriesDelta: -J.rodada.berries, engineAction: { type: 'tavern_round' } };
   }
@@ -1386,7 +1406,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const { cap, sceneNumber, bribe } = ctx;
     const foe = { id: fight.defenderId, name: fight.enemy };
     const c = window.UVP_COMBAT_RESOLVER.roundChoices(foe.id);
-    const power = buildPowerFightOptions(foe, 'luta', ctx);
+    const power = buildPowerFightOptions(foe, 'luta', ctx, c.sight);
     const say = (list, always) => { const fits = list.filter(x => groundFits(x, c.ground)); return freshLine(fits.length ? fits : list, sceneNumber, { always, rest: 3 }); };
     const act = (key, label, rumo, prioridade, risco, preco, outcome, engineAction) => ({ id: `opt-${sceneNumber}-luta-${key}`, label, rumo, prioridade, risco, preco, outcome, engineAction });
     const to = (type, extra) => Object.assign({ type, defenderId: foe.id, defenderName: foe.name }, extra);
@@ -1573,6 +1593,15 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       // Pessoa conhecida aparece pelo ofício ou pelo jeito de lutar, nunca por facção ou objetivo cru.
       const seen = doing ? `Nas docas de ${loc}, ${leadNpc.name}${who ? `, ${sanitizeNarrativeOutput(who)},` : ''} ${doing}.` : '';
       if (seen || repLine) paragraphs.push({ speaker: 'Narrador', emotion: 'No cais', text: [seen, repLine].filter(Boolean).join(' ') });
+    }
+
+    // O porto repara no corpo do capitão (raça), de vez em quando. As falas moram no códex de regras (RACES[].lines).
+    if (!voyageActive && calm) {
+      const notices = captainRace().lines.filter(l => !l.at || l.at.includes(region)).map(l => ({ key: 'raca|' + l.text, text: l.text.replace(/\{cap\}/g, cap) }));
+      if (notices.length && fresh([{ key: 'ritmo-raca', text: 'raca' }], { rest: 7 })) {
+        const notice = fresh(notices, { rest: 20 });
+        if (notice) paragraphs.push({ speaker: 'Narrador', emotion: 'Quem olha', text: notice });
+      }
     }
 
     // Consequência física real de ferimentos permanentes ativos (UVP_DIRECTOR_ENGINE.respectInjuries)
@@ -1999,6 +2028,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const payload = {
       captainName: liveCtx.captain.name,
       affinity: liveCtx.captain.affinity,
+      // Raça e corpo do capitão: só para a prosa não o descrever errado.
+      captainLook: liveCtx.captain.look,
       powers: (liveCtx.captain.powers || []).slice(0, 3),
       crew: (typeof window !== 'undefined' && window.UVP_CREW_ENGINE)
         ? window.UVP_CREW_ENGINE.describeForNarration().members.slice(0, 11).map(m => sanitizeNarrativeOutput(m.name + ' (' + m.crewClass + ')'))
@@ -2404,6 +2435,60 @@ function powerFightProse(r, foe, scene) {
   return line ? ' ' + line : '';
 }
 
+/** O que se vê quando um elemento encontra outro: 'ataque>alvo'. {foe} = inimigo. */
+const ELEMENT_WIN_LINES = Object.freeze({
+  'fogo>vento': ['O vento de {foe} só alimenta a chama, que volta maior.', 'A chama engole o sopro de {foe} e pede mais.'],
+  'fogo>gelo': ['O gelo de {foe} estala, pinga e desiste.', 'A chama passa, e o que era gelo em {foe} vira poça.'],
+  'agua>fogo': ['O fogo de {foe} chia e some em vapor.', 'A água fecha em cima de {foe}, e a chama se afoga.'],
+  'gelo>agua': ['A água de {foe} para no meio do caminho, dura.', 'O frio sobe pela água de {foe} e prende o resto.'],
+  'raio>terra': ['O raio racha a terra de {foe} de cima a baixo.', 'A descarga acha a rachadura na defesa de {foe} e entra por ela.'],
+  'vento>raio': ['A rajada espalha a faísca de {foe} antes de ela chegar.', 'O vento leva a faísca de {foe} para o lado errado.'],
+  'terra>agua': ['A terra bebe a água de {foe} e continua com sede.', 'A água de {foe} bate em barro, vira lama e para.'],
+  'luz>sombra': ['A luz não deixa canto nenhum para a sombra de {foe}.', 'A sombra de {foe} encolhe até caber debaixo do pé.'],
+  'sombra>luz': ['O escuro fecha em volta da luz de {foe} e aperta.', 'A luz de {foe} acende, e a sombra dela trabalha contra.']
+});
+
+/** O tempo ajudando ou atrapalhando um elemento, dos dois lados da briga: 'tempo:elemento'. */
+const ELEMENT_SKY_LINES = Object.freeze({
+  'chuva:fogo': 'A chuva come um pedaço da chama no caminho.', 'chuva:agua': 'A chuva entra na briga do lado da água.', 'chuva:raio': 'Molhado, tudo ali conduz.',
+  'vento:vento': 'O vento já vinha soprando, e só precisou de um empurrão.', 'neblina:luz': 'A neblina bebe metade da luz.', 'neblina:agua': 'Tem água no ar, e ela obedece.',
+  'frio:gelo': 'Com esse frio, o gelo se faz quase sozinho.', 'frio:fogo': 'A chama treme no ar gelado.', 'calor:fogo': 'O ar já estava quente, e pega fácil.',
+  'calor:luz': 'O sol a pino empresta um pouco de si.', 'calor:gelo': 'O gelo já sai pingando.', 'calor:sombra': 'Quase não tem sombra para usar.', 'noite:sombra': 'De noite, sombra é o que não falta.'
+});
+
+/** O elemento do golpe do capitão ou do inimigo, em prosa; '' quando não pesou ou a frase ainda descansa. */
+function elementProse(res, foe, cap, scene) {
+  const el = res.element;
+  if (!el) return '';
+  const put = (list, key) => (list || []).map((t, i) => ({ key: key + i, text: t.replace(/\{foe\}/g, foe) }));
+  const pair = el.edge > 1 ? put(ELEMENT_WIN_LINES[el.id + '>' + el.foe], 'elem|' + el.id + '>' + el.foe)
+    : el.edge < 1 ? put(['O elemento de {foe} aguenta bem esse golpe, e só uma parte passa.', '{foe} nasceu para aguentar isso, e aguenta.', 'O golpe perde força perto de {foe}, como se tivesse lembrado de quem manda ali.'], 'elem-fraco|') : [];
+  const sky = el.place === 1 ? [] : res.skies.filter(k => ELEMENT_SKY_LINES[k + ':' + el.id]).map(k => ({ key: 'elem-ceu|' + k + el.id, text: ELEMENT_SKY_LINES[k + ':' + el.id] }));
+  return window.UVP_NARRATIVE_ENGINE.freshLine(pair.length ? pair : sky, scene);
+}
+
+/** O elemento do inimigo pegando no capitão mais ou menos do que pegaria em outra pessoa. */
+function foeElementProse(res, foe, cap, scene) {
+  const el = res.foeElement;
+  if (!el || Math.abs(el.mult - 1) < 0.1) return '';
+  const name = { fogo: 'O fogo', agua: 'A água', gelo: 'O gelo', raio: 'O raio', vento: 'O vento', terra: 'A terra', luz: 'A luz', sombra: 'A sombra' }[el.id];
+  const lines = el.mult > 1 ? [`${name} de ${foe} acha em ${cap} o lugar certo para doer.`, `${name} de ${foe} pega em ${cap} mais do que devia.`, `${cap} já sabia que ${name.toLowerCase()} de ${foe} ia doer. Doeu mais.`]
+    : [`${name} de ${foe} chega em ${cap} já sem metade da vontade.`, `${cap} aguenta ${name.toLowerCase()} de ${foe} melhor do que os outros aguentariam.`];
+  return window.UVP_NARRATIVE_ENGINE.freshLine(lines.map((text, i) => ({ key: `elem-nele-${el.mult > 1 ? 'mais' : 'menos'}|` + i, text })), scene);
+}
+
+/** O elemento do inimigo aparecendo para quem parou para olhar. */
+function elementSeenProse(sight, foe, scene) {
+  const el = sight.element;
+  if (!el || !el.id) return '';
+  const lines = {
+    fogo: [`O ar treme em volta das mãos de ${foe}, quente.`], agua: [`O chão em volta de ${foe} está molhado, e não devia.`], gelo: [`Sai fumaça da boca de ${foe}, e não é por causa do tempo.`],
+    raio: [`Os pelos do braço ficam de pé perto de ${foe}.`], vento: [`A roupa de ${foe} se mexe antes de ${foe} se mexer.`], terra: [`O chão afunda um pouco onde ${foe} pisa, e volta.`],
+    luz: [`Tem claridade demais em volta de ${foe}.`], sombra: [`A sombra de ${foe} chega um instante depois de ${foe}.`]
+  }[el.id];
+  return window.UVP_NARRATIVE_ENGINE.freshLine(lines.map((text, i) => ({ key: `elem-visto-${el.id}|` + i, text })), scene);
+}
+
 /** Cena sem briga em andamento. */
 const NO_FIGHT = Object.freeze({ active: false, enemy: 'Nenhum', position: 'Livre', cover: 'Nenhuma', bodyCost: 'Nenhum', escapePrice: 'N/A' });
 
@@ -2418,7 +2503,7 @@ function crewRoundCard(a) {
 const CREW_TELL_ORDER = Object.freeze(['fugir', 'cobrir', 'tratar', 'golpe', 'animar', 'distrair', 'hesitar']);
 
 /** Item, tentativa ou conversa do capitão, em prosa sem número ('' quando ele só bateu, saiu ou perdeu a vez). */
-function captainActProse(res, foe, cap, say) {
+function captainActProse(res, foe, cap, say, scene) {
   if (res.item) return say([`O gosto é ruim, e o efeito chega antes de ${foe}.`, `${cap} engole de uma vez e joga o vidro longe.`], { key: 'luta-item|' });
   if (res.act === 'guarda') {
     return res.broke.captain ? '' : say([`${cap} fecha a guarda e deixa o corpo descansar atrás dela.`, `De guarda alta, ${cap} respira pelo nariz e conta até o próximo golpe.`, `${cap} não bate: segura, e recupera o ar.`, `${cap} encolhe o corpo atrás dos braços e deixa o fôlego voltar.`, `Um passo curto para trás, os cotovelos juntos, e ${cap} espera.`], { key: 'luta-guarda|' });
@@ -2426,7 +2511,8 @@ function captainActProse(res, foe, cap, say) {
   if (res.act === 'observar') {
     const known = res.sight.weak ? say([`${cap} repara: ${foe} ${res.sight.weak}.`, `Agora dá para ver. ${foe} ${res.sight.weak}.`], { key: 'luta-fraqueza|' })
       : say([`${cap} pega o jeito: ${foe} ${res.sight.style}.`, `Tem um ritmo ali. ${foe} ${res.sight.style}.`, `Depois de um tempo, ${cap} já adivinha: ${foe} ${res.sight.style}.`], { key: 'luta-ritmo|' });
-    return res.sight.style ? known : say([`${cap} olha com calma, mas quase nada se deixa ver.`, `Mal dá para ver a mão de ${foe}. ${cap} aperta os olhos e espera mais um pouco.`], { key: 'luta-olha|' });
+    if (res.sight.style) return [known, elementSeenProse(res.sight, foe, scene)].filter(Boolean).join(' ');
+    return say([`${cap} olha com calma, mas quase nada se deixa ver.`, `Mal dá para ver a mão de ${foe}. ${cap} aperta os olhos e espera mais um pouco.`], { key: 'luta-olha|' });
   }
   if (res.attempt) {
     const { kind, ok, prop } = res.attempt;
@@ -2558,7 +2644,7 @@ function tellFight(res, ea, scene) {
   const retreat = res.act === 'fugir';
   const result = res.ended || 'luta';
   const won = result === 'vitoria';
-  const capBits = [captainActProse(res, foe, cap, say)];
+  const capBits = [captainActProse(res, foe, cap, say, scene)];
   const foeBits = [];
   const endBits = [];
   const notes = [];
@@ -2574,6 +2660,10 @@ function tellFight(res, ea, scene) {
     if (res.habit.mult < 1) notes.push(`${foe} já conhece esse golpe: rende ${Math.round(res.habit.mult * 100)}%.`);
     const power = powerFightProse(r, foe, scene).trim();
     if (power) capBits.push(power);
+    const element = elementProse(res, foe, cap, scene);
+    if (element) capBits.push(element);
+    if (res.element && res.element.edge !== 1) notes.push(`${ELEMENT_TABLE[res.element.id].label} contra ${ELEMENT_TABLE[res.element.foe].label.toLowerCase()}: o golpe rende ${res.element.edge > 1 ? 'mais' : 'menos'}.`);
+    if (res.element && res.element.place !== 1) notes.push(`${ELEMENT_TABLE[res.element.id].label}: lugar e tempo ${res.element.place > 1 ? 'ajudam' : 'atrapalham'}.`);
     if (res.outOfBreath) capBits.push(say([`${cap} quer bater com tudo, mas o ar não vem, e sai um golpe comum.`, `O braço de ${cap} sobe pesado e desce leve.`], { key: 'luta-sem-ar|' }));
     if (!r.defenderDefeated && !power) {
       capBits.push(res.broke.foe && res.heavy ? say([`O golpe vem com o corpo inteiro atrás e passa por dentro da guarda de ${foe}.`, `${foe} defende. Não adianta: a guarda se parte no meio.`], { key: 'luta-quebra|' })
@@ -2620,6 +2710,8 @@ function tellFight(res, ea, scene) {
           : res.foeTurn === 'forte' ? say([`${foe} junta força desde o calcanhar, e o golpe tira ${cap} do chão.`, `O golpe de ${foe} vem de longe e chega inteiro.`, `${foe} põe tudo num golpe só, e ${cap} sente até o dente.`], { key: 'luta-revide-forte|' })
             : res.foeTurn === 'guarda' ? say([`${foe} fecha a guarda e só estica o braço para manter distância.`, `De guarda fechada, ${foe} devolve um golpe curto.`, `${foe} encolhe os ombros, cobre o rosto e cutuca de longe.`, `${foe} se fecha e gira devagar, sem dar o lado.`, `${foe} não arrisca: guarda alta, e um golpe só para constar.`], { key: 'luta-revide-guarda|' })
               : say([`${foe} devolve na mesma moeda, e ${cap} sente gosto de ferro na boca.`, `A resposta de ${foe} vem rápida e acha as costelas de ${cap}.`, `${foe} gira o corpo e acerta o ombro de ${cap}.`, `Um chute de ${foe} tira o ar de ${cap}.`, `${foe} não espera a vez: o golpe já estava a caminho.`, `${cap} vê a mão de ${foe} chegar e não dá tempo de sair.`], { key: 'luta-revide|' }));
+    const burned = res.fallen ? '' : foeElementProse(res, foe, cap, scene);
+    if (burned) foeBits.push(burned);
     if (res.broke.captain) notes.push(`Guarda de ${cap} quebrada: na próxima rodada, o golpe entra inteiro.`);
   } else if (retreat) {
     foeBits.push(`${foe} fica para trás, gritando alguma coisa que ninguém para para ouvir.`);

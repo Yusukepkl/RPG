@@ -123,7 +123,7 @@
     const place = CLASS_PLACE[p.classId] || (lookOf(CULTURE_LOOK, p.culture) || [])[1] || (p.isCaptain ? CLASS_PLACE.capitao : 'rua de vila de pescadores');
     const scene = ` Fundo: ${place}, ${sea}.`;
     if (p.isCaptain) {
-      return sentence([body, withoutNames(p.description, subject.name).replace(/\.$/, ''), CLASS_LOOK[p.classId], SUBCLASS_LOOK[p.subclass], 'postura de quem comanda um navio']) + scene;
+      return sentence([body, p.raceLook, withoutNames(p.description, subject.name).replace(/\.$/, ''), CLASS_LOOK[p.classId], SUBCLASS_LOOK[p.subclass], 'postura de quem comanda um navio']) + scene;
     }
     const culture = lookOf(CULTURE_LOOK, p.culture);
     const known = p.origin === 'Canônico' || p.origin === 'Original';

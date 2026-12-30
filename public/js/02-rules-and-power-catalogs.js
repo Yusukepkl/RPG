@@ -981,6 +981,9 @@ function hydrateCanonRulesAndSupernovas() {
   const cc = state.captainCanon;
   RETIRED_CAPTAIN_CANON_KEYS.forEach(k => { if (k in cc) delete cc[k]; });
   if (typeof cc.maxCrewIncludingCaptain !== 'number') cc.maxCrewIncludingCaptain = 12;
+  // Save de antes das raças e dos elementos: capitão humano e sem elemento (ADR 0020).
+  cc.race = raceById(cc.race).id;
+  cc.element = elementOf(cc.element);
   if (!Array.isArray(cc.shipSlots12) || cc.shipSlots12.some(sl => /Ordem Travada/i.test(String(sl.category || '')))) {
     cc.shipSlots12 = buildOpenShipSlots12();
   }
@@ -1545,7 +1548,7 @@ function crewMemberSkills(m) {
     const path = known ? npcPathOf(known) : null;
     skills.push({
       name: sys.label + (path ? ' · ' + path.name : ''), kind: 'Afinidade', status: stage ? 'Estágio ' + stage.stage + ' · ' + powerStageName(sys.id, stage.stage) : 'Afinidade revelada',
-      origin: 'Tradição do mundo: ' + sys.universe,
+      origin: 'Tradição do mundo: ' + systemCultureName(sys),
       domain: techs.map(t => t.name).join(', ') || sys.summary,
       picture: affinityPicture(sys),
       cost: 'Gasta ' + sys.resource + '.', limit: (path ? path.limit + ' ' : '') + sys.weakness, counter: powerCounterText(sys.id, null),
@@ -1555,6 +1558,9 @@ function crewMemberSkills(m) {
   }
   return skills;
 }
+
+/** A cultura de um sistema de poder, com o nome que ela tem no mundo (o nome da obra não vai para a tela). */
+function systemCultureName(sys) { return cultureName(CULTURES.findIndex(c => c.includes('(' + String(sys.universe).split(' ')[0]))); }
 
 function captainSheetSkills() {
   const pe = (typeof window !== 'undefined') ? window.UVP_POWER_ENGINE : null;
@@ -1566,7 +1572,7 @@ function captainSheetSkills() {
     name: sy.label + (sy.id === 'akuma_no_mi' ? (sheet.fruit && sheet.fruit.rank ? ' · Rank ' + sheet.fruit.rank : '') : ways.map(w => ' · ' + w.name).join('')),
     kind: sy.id === 'akuma_no_mi' ? 'Fruta do Diabo' : 'Afinidade',
     status: 'Estágio ' + sy.stage + ' · ' + sy.stageName,
-    origin: sy.universe ? 'Tradição do mundo: ' + sy.universe : 'Fruta comida pelo capitão',
+    origin: sy.universe ? 'Tradição do mundo: ' + systemCultureName(sy) : 'Fruta comida pelo capitão',
     domain: sy.techniques.filter(t => t.unlocked).map(t => t.name + (t.rank ? ' (' + t.rank + ')' : '')).join(', ') || 'Nenhuma técnica liberada ainda',
     cost: 'Gasta ' + sy.resource + ' (' + sy.energy + '/' + sy.maxEnergy + ')',
     limit: (sy.id === 'akuma_no_mi' ? [] : ways.map(w => w.limit)).concat(sy.weakness || 'Limite revelado em cena.').join(' '),
@@ -1593,6 +1599,8 @@ function getAllSheetMembers() {
     epithet: crewDisplayName(),
     role: 'Capitão Pirata',
     age: (state.captainCanon && state.captainCanon.age) || null,
+    race: captainRace(),
+    element: elementOf(state.captainCanon && state.captainCanon.element),
     bounty: (state.meta && (state.meta.totalBounty ?? state.meta.bounty)) || 0,
     personality: (state.captainCanon && state.captainCanon.description) || 'Definida pelas escolhas na história.',
     want: 'Liberdade no mar.',
@@ -2345,8 +2353,79 @@ const POWER_NATURE_MATRIX = Object.freeze({
   TECNICO: Object.freeze({ MALDICAO: 0 })
 });
 
-/** Ciclo elemental: cada elemento vence o seguinte (×1.25) e perde para o anterior (×0.75). */
-const POWER_ELEMENT_CYCLE = Object.freeze(['fogo', 'vento', 'raio', 'terra', 'agua']);
+/**
+ * Elementos (ADR 0020), numa tabela de tipos (pedido do Jhon em 30/12: a lógica de tabela de tipos, com os nossos oito).
+ * strong: em quem o golpe deste elemento rende mais. resisted: quem aguenta o golpe deste elemento. Não precisa ser espelho:
+ * um elemento pode ferir bem outro e ainda assim aguentar mal o golpe dele. Nunca zera: quem decide se o golpe encosta é a
+ * natureza da energia (POWER_NATURE_MATRIX). Luz e sombra ferem mais uma à outra.
+ * place: até onde o lugar e o tempo podem empurrar um elemento. O que não tem elemento no códex fica sem (null).
+ */
+const ELEMENT_RULES = Object.freeze({ strong: 1.25, weak: 0.75, place: Object.freeze([0.7, 1.3]) });
+const ELEMENT_TABLE = Object.freeze({
+  fogo: Object.freeze({ label: 'Fogo', strong: Object.freeze(['gelo', 'vento']), resisted: Object.freeze(['fogo', 'agua', 'terra']) }),
+  agua: Object.freeze({ label: 'Água', strong: Object.freeze(['fogo', 'terra']), resisted: Object.freeze(['agua', 'vento']) }),
+  gelo: Object.freeze({ label: 'Gelo', strong: Object.freeze(['agua', 'vento', 'terra']), resisted: Object.freeze(['fogo', 'gelo']) }),
+  raio: Object.freeze({ label: 'Raio', strong: Object.freeze(['agua', 'vento']), resisted: Object.freeze(['raio', 'terra']) }),
+  vento: Object.freeze({ label: 'Vento', strong: Object.freeze(['terra']), resisted: Object.freeze(['fogo', 'raio']) }),
+  terra: Object.freeze({ label: 'Terra', strong: Object.freeze(['fogo', 'raio']), resisted: Object.freeze(['vento']) }),
+  luz: Object.freeze({ label: 'Luz', strong: Object.freeze(['sombra']), resisted: Object.freeze(['luz', 'fogo']) }),
+  sombra: Object.freeze({ label: 'Sombra', strong: Object.freeze(['luz']), resisted: Object.freeze(['sombra']) })
+});
+const ELEMENT_IDS = Object.freeze(Object.keys(ELEMENT_TABLE));
+
+/** Técnicas que são o elemento do próprio mago: tomam o do caminho dele. */
+const ELEMENT_BY_PATH = Object.freeze(['MAN-03', 'MAN-09']);
+
+/** @returns {string|null} o elemento, ou null para nenhum ou desconhecido */
+function elementOf(id) {
+  const key = String(id || '').toLowerCase();
+  return ELEMENT_IDS.includes(key) ? key : null;
+}
+
+/** Quanto rende o golpe de um elemento em quem é de outro. Conta pura. */
+function elementEdge(atkEl, defEl) {
+  const a = elementOf(atkEl);
+  const b = elementOf(defEl);
+  if (!a || !b) return 1;
+  if (ELEMENT_TABLE[a].strong.includes(b)) return ELEMENT_RULES.strong;
+  return ELEMENT_TABLE[a].resisted.includes(b) ? ELEMENT_RULES.weak : 1;
+}
+
+/** O que fere mais e o que fere menos quem é deste elemento. @returns {{weakTo: string[], resists: string[]}} */
+function elementMatchups(defEl) {
+  return { weakTo: ELEMENT_IDS.filter(a => elementEdge(a, defEl) > 1), resists: ELEMENT_IDS.filter(a => elementEdge(a, defEl) < 1) };
+}
+
+/** Elemento de cada fruta do catálogo que tem um (o códex diz qual). */
+const FRUIT_ELEMENTS = Object.freeze(Object.fromEntries(FRUITS_CATALOG.filter(f => f.element).map(f => [f.name.toLowerCase(), f.element])));
+
+/** @returns {string|null} elemento da fruta pelo nome; fruta fora do catálogo não tem */
+function fruitElement(name) { return elementOf(FRUIT_ELEMENTS[String(name || '').trim().toLowerCase()]); }
+
+/**
+ * Raças do capitão (ADR 0020): só corpo e vida, com uma vantagem e uma desvantagem pequenas, lidas do códex. A regra de cada campo está
+ * em scripts/codex/racas-regras.mjs. A primeira é o humano, que não ganha nem perde nada e vale para quem não escolheu.
+ * body e world chegam com o pacote "mundo": não guardar cópia.
+ */
+const RACES = codexColecao('RACAS');
+const RACE_RULES = Object.freeze({
+  /** Bater dentro d'água, por jeito de nadar. */
+  swim: Object.freeze({ bem: 1.1, comum: 1, mal: 0.9 }),
+  /** Comida a mais que um bom nadador traz de uma pescaria. */
+  fishing: 1
+});
+
+/** @returns {object} a raça do código, ou o humano quando o código falta ou não existe */
+function raceById(id) { return RACES.find(r => r.id === String(id || '').toUpperCase()) || RACES[0]; }
+
+/** Raça do capitão deste save. */
+function captainRace() { return raceById(state && state.captainCanon && state.captainCanon.race); }
+
+/** Como o capitão se vira na água: quem comeu uma fruta afunda, seja de que raça for. @returns {'bem'|'comum'|'mal'} */
+function captainSwim() {
+  const ps = state && state.captainCanon && state.captainCanon.powerSheet;
+  return ps && ps.fruit ? 'mal' : captainRace().rules.swim;
+}
 
 /** Corpos especiais do alvo e quem consegue tocá-los. */
 const POWER_BODY_RULES = Object.freeze({
@@ -2648,13 +2727,13 @@ const FOE_WEAK_POINTS = Object.freeze({
 /**
  * Lugares de luta. mods: ambiente, engano e esquiva somam na ação livre; voz soma na conversa e na ordem; mine e foe multiplicam o golpe de
  * cada lado; crew multiplica o golpe do bando; flee multiplica o golpe da saída; breath soma no custo de cada golpe do capitão.
- * at/near: o lugar dentro de uma frase. hint: o que muda, para o placar. bans: palavras que não cabem ali.
+ * elements multiplica o golpe de quem usa aquele elemento, dos dois lados. at/near: o lugar dentro de uma frase. hint: o que muda, para o placar. bans: palavras que não cabem ali.
  * props: coisas do lugar que se usam uma vez. effect 'abre' (abre a guarda), 'fere' (hurtPct da vida do inimigo) ou 'cobre' (o golpe quase não entra).
  */
 const BATTLE_GROUNDS = Object.freeze({
   porto: Object.freeze({
     label: 'Porto', at: 'nas docas', near: 'entre as caixas do cais', hint: 'coisa solta para usar, e plateia para ouvir',
-    mods: Object.freeze({ ambiente: 5, voz: 5 }),
+    mods: Object.freeze({ ambiente: 5, voz: 5, elements: Object.freeze({ agua: 1.1 }) }),
     bans: /(^|[^\p{L}])(conv[ée]s|amurada|gurup[ée]s|retranca|cip[óo]s?|galhos?|folhas?|ru[íi]nas?|colunas?)(?![\p{L}])/iu,
     props: Object.freeze([
       Object.freeze({ id: 'caixas', label: 'Derrubar a pilha de caixas em cima de {foe}', re: /\b(caixas?|caixotes?|barril|barris|pilha)\b/, effect: 'fere', hurtPct: 8, tell: 'A pilha de caixas desce inteira, e {foe} some embaixo dela por um instante.' }),
@@ -2664,7 +2743,7 @@ const BATTLE_GROUNDS = Object.freeze({
   }),
   conves: Object.freeze({
     label: 'Convés', at: 'no convés', near: 'no convés que balança', hint: 'chão que balança: esquivar é pior, usar o lugar é melhor, e sair custa mais',
-    mods: Object.freeze({ esquiva: -6, ambiente: 8, flee: 1.25 }),
+    mods: Object.freeze({ esquiva: -6, ambiente: 8, flee: 1.25, elements: Object.freeze({ agua: 1.1, terra: 0.85 }) }),
     bans: /(^|[^\p{L}])(cais|docas?|ruas?|esquinas?|becos?|tavernas?|carro[çc]as?|cip[óo]s?|galhos?|ru[íi]nas?|colunas?|muros?|portas? da rua|janelas?|parede)(?![\p{L}])/iu,
     props: Object.freeze([
       Object.freeze({ id: 'retranca', label: 'Soltar a retranca na altura de {foe}', re: /\b(retranca|verga|mastro|vela)\b/, effect: 'fere', hurtPct: 8, tell: 'A retranca varre o convés e pega {foe} no meio do peito.' }),
@@ -2674,7 +2753,7 @@ const BATTLE_GROUNDS = Object.freeze({
   }),
   mata: Object.freeze({
     label: 'Mata', at: 'na trilha da mata', near: 'entre as árvores', hint: 'tronco para se esconder: esquivar e sair é mais fácil, e o bando se atrapalha',
-    mods: Object.freeze({ esquiva: 10, engano: 4, crew: 0.8, flee: 0.6 }),
+    mods: Object.freeze({ esquiva: 10, engano: 4, crew: 0.8, flee: 0.6, elements: Object.freeze({ fogo: 1.1 }) }),
     bans: /(^|[^\p{L}])(cais|docas?|ruas?|esquinas?|becos?|tavernas?|carro[çc]as?|caixas?|caixotes?|barr(?:il|is)|redes?|conv[ée]s|amurada|portos?|portas?|janelas?|corrim[ãa]o|lampi[ãa]o|banco|parede|muros?|ru[íi]nas?|colunas?)(?![\p{L}])/iu,
     props: Object.freeze([
       Object.freeze({ id: 'galho', label: 'Soltar um galho dobrado em {foe}', re: /\b(galhos?|tronco|arvores?)\b/, effect: 'fere', hurtPct: 8, tell: 'O galho dobra, solta e acha {foe} na altura do rosto.' }),
@@ -2684,7 +2763,7 @@ const BATTLE_GROUNDS = Object.freeze({
   }),
   ruina: Object.freeze({
     label: 'Ruína', at: 'nas ruínas', near: 'entre as paredes caídas', hint: 'canto escuro para enganar, e chão ruim para esquivar',
-    mods: Object.freeze({ engano: 10, ambiente: 5, esquiva: -4 }),
+    mods: Object.freeze({ engano: 10, ambiente: 5, esquiva: -4, elements: Object.freeze({ terra: 1.1, sombra: 1.1 }) }),
     bans: /(^|[^\p{L}])(cais|docas?|ruas?|esquinas?|becos?|tavernas?|carro[çc]as?|caixas?|caixotes?|barr(?:il|is)|redes?|conv[ée]s|amurada|portos?|portas?|janelas?|corrim[ãa]o|lampi[ãa]o|banco|cip[óo]s?|galhos?)(?![\p{L}])/iu,
     props: Object.freeze([
       Object.freeze({ id: 'coluna', label: 'Empurrar a coluna rachada em cima de {foe}', re: /\b(colunas?|parede|estatuas?|muro)\b/, effect: 'fere', hurtPct: 8, tell: 'A coluna pensa um pouco e cai, e {foe} não pensa rápido o bastante.' }),
@@ -2696,12 +2775,12 @@ const BATTLE_GROUNDS = Object.freeze({
 
 /** Tempo e hora na luta: os mesmos campos de BATTLE_GROUNDS.mods. slowWatch = observar rende menos. */
 const BATTLE_SKIES = Object.freeze({
-  chuva: Object.freeze({ label: 'Chuva', hint: 'chão liso: esquivar é pior, usar a lama é melhor', mods: Object.freeze({ esquiva: -8, ambiente: 8, mine: 0.95, foe: 0.95 }) }),
-  vento: Object.freeze({ label: 'Vento', hint: 'a voz não chega, e o bando se desencontra', mods: Object.freeze({ voz: -10, crew: 0.9 }) }),
-  neblina: Object.freeze({ label: 'Neblina', hint: 'enganar, esquivar e sair é mais fácil; observar demora', mods: Object.freeze({ esquiva: 8, engano: 10, crew: 0.85, flee: 0.6, slowWatch: true }) }),
-  frio: Object.freeze({ label: 'Frio', hint: 'cada golpe custa mais fôlego', mods: Object.freeze({ breath: 3 }) }),
-  calor: Object.freeze({ label: 'Calor', hint: 'cada golpe custa mais fôlego', mods: Object.freeze({ breath: 4 }) }),
-  noite: Object.freeze({ label: 'Noite', hint: 'enganar e sair é mais fácil; observar demora', mods: Object.freeze({ engano: 8, flee: 0.75, slowWatch: true }) })
+  chuva: Object.freeze({ label: 'Chuva', hint: 'chão liso: esquivar é pior, usar a lama é melhor', mods: Object.freeze({ esquiva: -8, ambiente: 8, mine: 0.95, foe: 0.95, elements: Object.freeze({ fogo: 0.8, agua: 1.15, raio: 1.1 }) }) }),
+  vento: Object.freeze({ label: 'Vento', hint: 'a voz não chega, e o bando se desencontra', mods: Object.freeze({ voz: -10, crew: 0.9, elements: Object.freeze({ vento: 1.15 }) }) }),
+  neblina: Object.freeze({ label: 'Neblina', hint: 'enganar, esquivar e sair é mais fácil; observar demora', mods: Object.freeze({ esquiva: 8, engano: 10, crew: 0.85, flee: 0.6, slowWatch: true, elements: Object.freeze({ luz: 0.85, agua: 1.1 }) }) }),
+  frio: Object.freeze({ label: 'Frio', hint: 'cada golpe custa mais fôlego', mods: Object.freeze({ breath: 3, elements: Object.freeze({ gelo: 1.15, fogo: 0.9 }) }) }),
+  calor: Object.freeze({ label: 'Calor', hint: 'cada golpe custa mais fôlego', mods: Object.freeze({ breath: 4, elements: Object.freeze({ fogo: 1.1, luz: 1.1, gelo: 0.8, sombra: 0.9 }) }) }),
+  noite: Object.freeze({ label: 'Noite', hint: 'enganar e sair é mais fácil; observar demora', mods: Object.freeze({ engano: 8, flee: 0.75, slowWatch: true, elements: Object.freeze({ sombra: 1.15 }) }) })
 });
 /** Frente do tempo (WEATHER_KINDS) → o que ela põe na luta. */
 const SKIES_BY_WEATHER = Object.freeze({ chuva: ['chuva'], tempestade: ['chuva', 'vento'], ciclone: ['chuva', 'vento'], nevoeiro: ['neblina'], nevasca: ['frio', 'vento'], vento_proa: ['vento'], anomalia: ['vento'], cinzas: ['calor', 'neblina'] });
@@ -2713,14 +2792,26 @@ function battleSkies(weatherKind, phase) {
   return (SKIES_BY_WEATHER[weatherKind] || []).concat(hot ? ['calor'] : [], dark ? ['noite'] : []);
 }
 
-/** Lugar, tempo e hora somados num só conjunto de pesos. Conta pura. */
-function battleMods(groundId, skies) {
-  const out = { ambiente: 0, engano: 0, esquiva: 0, voz: 0, breath: 0, mine: 1, foe: 1, crew: 1, flee: 1, slowWatch: false };
-  [BATTLE_GROUNDS[groundId] || BATTLE_GROUNDS.porto].concat((skies || []).map(id => BATTLE_SKIES[id])).filter(Boolean).forEach(({ mods }) => {
-    ['ambiente', 'engano', 'esquiva', 'voz', 'breath'].forEach(k => { out[k] += mods[k] || 0; });
+/**
+ * Lugar, tempo, hora e corpo do capitão somados num só conjunto de pesos. Conta pura.
+ * @param {string} groundId
+ * @param {string[]} skies
+ * @param {object} [body] regra da raça do capitão (RACES[].rules): o que o corpo dele muda sempre, neste lugar e neste tempo
+ */
+function battleMods(groundId, skies, body) {
+  const out = { ambiente: 0, engano: 0, esquiva: 0, voz: 0, breath: 0, mine: 1, foe: 1, crew: 1, flee: 1, slowWatch: false, elements: {} };
+  const ground = BATTLE_GROUNDS[groundId] ? groundId : 'porto';
+  const now = (skies || []).filter(id => BATTLE_SKIES[id]);
+  const add = (mods) => ['ambiente', 'engano', 'esquiva', 'voz', 'breath'].forEach(k => { out[k] += (mods && mods[k]) || 0; });
+  [BATTLE_GROUNDS[ground]].concat(now.map(id => BATTLE_SKIES[id])).forEach(({ mods }) => {
+    add(mods);
     ['mine', 'foe', 'crew', 'flee'].forEach(k => { out[k] *= mods[k] || 1; });
-    out.slowWatch = out.slowWatch || Boolean(mods.slowWatch);
+    Object.entries(mods.elements || {}).forEach(([el, mult]) => { out.elements[el] = (out.elements[el] || 1) * mult; });
   });
+  Object.keys(out.elements).forEach(el => { out.elements[el] = Math.round(Math.max(ELEMENT_RULES.place[0], Math.min(ELEMENT_RULES.place[1], out.elements[el])) * 100) / 100; });
+  if (body) [body.base, body.grounds[ground]].concat(now.map(id => body.skies[id])).forEach(add);
+  out.breath = Math.max(0, out.breath);
+  out.slowWatch = now.some(id => BATTLE_SKIES[id].mods.slowWatch && !(body && body.clearSight.includes(id)));
   return out;
 }
 
@@ -5181,6 +5272,9 @@ function islandMarketView(target, ref, dayOpt, yesterdayStocks) {
     const standing = sheet && Number.isFinite(rep) ? factionStanding(rep) : null;
     if (standing && standing.priceMult !== 1) parts.push({ label: standing.label + ' com ' + sheet.nome, mult: standing.priceMult, standing: standing.id });
   }
+  const race = raceById(s.captainCanon && s.captainCanon.race);
+  const raceMult = race.rules.prices[region] || race.rules.prices.rest || 1;
+  if (raceMult !== 1) parts.push({ label: 'Como tratam um ' + race.name + ' aqui', mult: raceMult });
   const conditions = parts.reduce((m, p) => m * p.mult, 1);
 
   const goods = ECONOMY_GOODS.map(g => {

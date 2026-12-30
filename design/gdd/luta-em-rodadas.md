@@ -94,4 +94,4 @@ luta sozinho: para isso há o objetivo, o acordo e a fuga.
 
 ## Fora desta etapa
 
-Fraqueza por elemento e mais de um inimigo na mesma luta.
+Mais de um inimigo na mesma luta. A fraqueza por elemento entrou depois: `raca-e-elementos.md`.

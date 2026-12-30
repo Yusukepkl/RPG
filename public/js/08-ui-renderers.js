@@ -44,7 +44,7 @@ function updateHeader() {
 /** Rascunho da criação de personagem (só tela; vira estado do jogo ao começar a campanha). */
 function newCreationDraft() {
   const r = (typeof CREATION_RULES !== 'undefined') ? CREATION_RULES : { ageDefault: 18 };
-  return { name: '', age: r.ageDefault, description: '', classId: '', subclass: '', mode: 'fruta_e_afinidade', affinityId: '', path: '', fruit: '', draw: null, pathDraw: null };
+  return { name: '', age: r.ageDefault, description: '', race: RACES[0].id, classId: '', subclass: '', mode: 'fruta_e_afinidade', affinityId: '', path: '', fruit: '', draw: null, pathDraw: null };
 }
 let uvpCreationDraft = newCreationDraft();
 
@@ -147,6 +147,28 @@ function worstGenerationCrewHtml(sc, mine) {
 }
 
 /** A Pior Geração: o bando do capitão (quando entra), os bandos jovens e os nomes já famosos no mundo. */
+/** Nomes de elementos em minúscula, para o meio da frase: "água e vento". */
+function elementNames(ids) {
+  const names = ids.map(id => ELEMENT_TABLE[id].label.toLowerCase());
+  return names.length > 1 ? names.slice(0, -1).join(', ') + ' e ' + names[names.length - 1] : names[0] || 'nenhum';
+}
+
+/** A tabela de elementos: contra cada um, o que fere mais e o que fere menos. Mesma tabela na luta e em Quem afeta quem. */
+function elementTableHtml() {
+  const rows = window.UVP_POWER_ENGINE.describeInteractionRules().elements;
+  return `<table class="w-full text-left text-xs text-slate-300">
+      <caption class="text-left pb-1">Fere mais: ×${fmtDecimal(ELEMENT_RULES.strong)}. Fere menos: ×${fmtDecimal(ELEMENT_RULES.weak)}. Nenhum elemento zera o outro.</caption>
+      <thead><tr class="text-slate-200"><th scope="col">Contra</th><th scope="col">Fere mais</th><th scope="col">Fere menos</th></tr></thead>
+      <tbody>${rows.map(e => `<tr class="border-t border-slate-800"><th scope="row" class="text-slate-100">${esc(e.label)}</th><td>${esc(elementNames(e.weakTo))}</td><td>${esc(elementNames(e.resists))}</td></tr>`).join('')}</tbody>
+    </table>`;
+}
+
+/** Primeira letra em maiúscula, para começar uma linha. */
+function upFirst(text) { return text.charAt(0).toUpperCase() + text.slice(1); }
+
+/** 1.25 → "1,25". */
+function fmtDecimal(n) { return String(n).replace('.', ','); }
+
 /**
  * Quem afeta quem, na ficha de poderes, no códex e no registro: a mesma regra que o combate aplica
  * (UVP_POWER_ENGINE.describeInteractionRules). Só texto; os valores ficam no motor.
@@ -167,6 +189,10 @@ function interactionRulesHtml() {
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-2">
         ${rules.rows.map(r => card(r.system, [['Natureza', r.nature], ['Não toca', r.doesNotAffect], ['Fraqueza', r.weakness]])).join('')}
       </div>
+      <details class="dossier-card p-3">
+        <summary class="cursor-pointer text-slate-200">Elementos: o que fere mais e o que fere menos</summary>
+        <div class="pt-2">${elementTableHtml()}</div>
+      </details>
       <details class="dossier-card p-3">
         <summary class="cursor-pointer text-slate-200">Corpos especiais e o que corta cada poder</summary>
         <div class="grid md:grid-cols-2 gap-2 pt-2">
@@ -258,10 +284,16 @@ function fightDetailsHtml(f) {
   const seen = f.active ? [`Ânimo de ${f.enemy}: ${sight.mood || 'firme'}`,
     sight.helped ? 'com reforço ao lado' : sight.call ? `reforço em ${sight.call === 1 ? '1 rodada' : sight.call + ' rodadas'}` : '',
     sight.next ? 'na próxima rodada, ' + FOE_TURN_TEXT[sight.next] : '', sight.weak ? `${sight.weak} (${sight.gain})` : ''].filter(Boolean).join('; ') + '.' : '';
+  // O elemento só aparece depois de observar; o que o lugar faz com cada um, qualquer um vê.
+  const el = f.active ? sight.element : null;
+  const foeElement = !el ? '' : !el.id ? `<p id="cena-luta-elemento" class="text-xs text-slate-300">Elemento de ${esc(f.enemy)}: <strong class="text-slate-100">nenhum</strong>.</p>` : `<details id="cena-luta-elemento" class="uvp-fold text-xs"><summary><span class="text-slate-300">Elemento de ${esc(f.enemy)}: <strong class="text-slate-100">${esc(elementNames([el.id]))}</strong>. Fere mais: <strong class="text-emerald-200">${esc(elementNames(el.weakTo))}</strong>. Fere menos: <strong class="text-rose-200">${esc(elementNames(el.resists))}</strong>.${el.onMe > 1 ? ' No capitão, dói mais.' : el.onMe < 1 ? ' No capitão, dói menos.' : ''}</span></summary><div class="pt-1">${elementTableHtml()}</div></details>`;
+  const here = sight.here || {};
+  const up = Object.keys(here).filter(id => here[id] > 1), down = Object.keys(here).filter(id => here[id] < 1);
+  const hereText = [up.length ? 'mais força para ' + elementNames(up) : '', down.length ? 'menos força para ' + elementNames(down) : ''].filter(Boolean).join('; ');
   const skies = (f.skies || []).map(id => BATTLE_SKIES[id]).filter(Boolean);
-  const place = `<details class="uvp-fold text-xs"><summary><span id="cena-luta-lugar" class="text-slate-300">Lugar: <strong class="text-slate-100">${esc([ground.label].concat(skies.map(x => x.label.toLowerCase())).join(', '))}</strong></span></summary><ul class="space-y-0.5 pt-1 text-slate-300">${[ground].concat(skies).map(x => `<li><strong class="text-slate-100">${esc(x.label)}.</strong> ${esc(x.hint.charAt(0).toUpperCase() + x.hint.slice(1))}.</li>`).join('')}</ul></details>`;
+  const place = `<details class="uvp-fold text-xs"><summary><span id="cena-luta-lugar" class="text-slate-300">Lugar: <strong class="text-slate-100">${esc([ground.label].concat(skies.map(x => x.label.toLowerCase())).join(', '))}</strong></span></summary><ul class="space-y-0.5 pt-1 text-slate-300">${[ground].concat(skies).map(x => `<li><strong class="text-slate-100">${esc(x.label)}.</strong> ${esc(x.hint.charAt(0).toUpperCase() + x.hint.slice(1))}.</li>`).join('')}${hereText ? `<li id="cena-luta-lugar-elementos"><strong class="text-slate-100">Elementos aqui.</strong> ${esc(upFirst(hereText))}.</li>` : ''}</ul></details>`;
   const order = Array.isArray(f.order) && f.order.length ? `<div class="text-xs text-slate-300">Ordem desta rodada, pela velocidade:<ol id="cena-luta-ordem" class="flex flex-wrap gap-1.5">${f.order.map((t, i) => `<li class="${t.acted ? 'text-slate-200' : 'text-slate-400'}">${i + 1}. ${esc(t.who)} <strong class="tabular-nums">${t.first ? 'na frente' : Number(t.speed)}</strong>${t.acted ? '' : ' (não agiu)'}${i < f.order.length - 1 ? ',' : ''}</li>`).join('')}</ol></div>` : '';
-  return `${live}${goal}${seen ? `<p id="cena-luta-leitura" class="text-xs text-slate-300">${esc(seen)}</p>` : ''}${order}${place}`;
+  return `${live}${goal}${seen ? `<p id="cena-luta-leitura" class="text-xs text-slate-300">${esc(seen)}</p>` : ''}${foeElement}${order}${place}`;
 }
 
 /** Placar da luta: a vida dos dois lados, o que a última troca tirou de cada um e o que pesa na próxima (fightDetailsHtml). */
@@ -323,6 +355,8 @@ function renderJogar() {
     const pathRarity = { comum: 'Comum', incomum: 'Incomum', rara: 'Rara' };
     const classes = CC.listClasses();
     if (!draft.classId) draft.classId = classes[0] ? classes[0].id : '';
+    const races = CC.listRaces();
+    const pickedRace = races.find(x => x.id === draft.race) || races[0];
     const pickedClass = classes.find(c => c.id === draft.classId) || null;
     if (pickedClass && draft.subclass && !pickedClass.subclasses.includes(draft.subclass)) draft.subclass = '';
     if (pickedClass && pickedClass.subclassRequired && !draft.subclass) draft.subclass = pickedClass.subclasses[0];
@@ -360,6 +394,20 @@ function renderJogar() {
             <label for="init-age" class="uvp-field-label">Idade (${rules.ageMin} a ${rules.ageMax})</label>
             <input id="init-age" type="number" inputmode="numeric" min="${rules.ageMin}" max="${rules.ageMax}" value="${esc(String(draft.age))}" class="uvp-input uvp-input-short">
           </div>
+        ${fold('raca', 'Raça', pickedRace.name, `
+          <p class="text-slate-400">Raça é corpo, não destino: muda pouco na luta e muda como o mundo olha.</p>
+          <div role="radiogroup" aria-label="Raça" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
+            ${races.map((x, i) => `${x.culture && x.culture !== (races[i - 1] || {}).culture ? `
+              <div class="sm:col-span-2 lg:col-span-3 pt-2 text-[11px] font-bold text-amber-200">${esc(x.culture)}</div>` : ''}
+              <label class="p-2.5 rounded-lg bg-slate-950/80 border ${pickedRace.id === x.id ? 'border-emerald-400/70' : 'border-slate-800'} hover:border-emerald-400/50 cursor-pointer flex items-start gap-2">
+                <input type="radio" name="init-race" value="${esc(x.id)}" ${pickedRace.id === x.id ? 'checked' : ''} class="mt-0.5">
+                <div class="min-w-0">
+                  <strong class="text-slate-100">${esc(x.name)}</strong>
+                  <div class="text-[10px] text-slate-400 leading-snug">${esc(upFirst(x.look))}</div>
+                  ${raceTraitsHtml(x)}
+                </div>
+              </label>`).join('')}
+          </div>`)}
         </section>
 
         <section class="uvp-step" data-step="2" ${step === 2 ? '' : 'hidden'}>
@@ -367,6 +415,7 @@ function renderJogar() {
           <label for="init-desc" class="uvp-field-label">Aparência, jeito, de onde vem</label>
           <textarea id="init-desc" rows="4" maxlength="${rules.descriptionMax}" placeholder="Ex.: Pescadora de olhar duro, cicatriz no queixo, fala pouco e não foge de briga." class="uvp-input">${esc(draft.description)}</textarea>
           <p class="uvp-hint">Pode deixar em branco. A história usa o que você escrever.</p>
+
         </section>
 
         <section class="uvp-step" data-step="3" ${step === 3 ? '' : 'hidden'}>
@@ -488,6 +537,8 @@ function renderJogar() {
       draft.name = (g('init-cap-only') && g('init-cap-only').value) || '';
       draft.age = (g('init-age') && g('init-age').value) || draft.age;
       draft.description = (g('init-desc') && g('init-desc').value) || '';
+      const race = document.querySelector('input[name="init-race"]:checked');
+      if (race) draft.race = race.value;
       const m = document.querySelector('input[name="init-power-mode"]:checked');
       if (m) draft.mode = m.value;
       const a = document.querySelector('input[name="init-affinity"]:checked');
@@ -510,7 +561,7 @@ function renderJogar() {
     });
     el.querySelectorAll('input[name="init-power-mode"]').forEach(r => r.addEventListener('change', () => { readDraft(); renderJogar(); }));
     // O caminho depende da afinidade: a lista muda, e o foco volta para a opção tocada.
-    ['init-class', 'init-affinity', 'init-path'].forEach(name => el.querySelectorAll(`input[name="${name}"]`).forEach(r => r.addEventListener('change', () => {
+    ['init-race', 'init-class', 'init-affinity', 'init-path'].forEach(name => el.querySelectorAll(`input[name="${name}"]`).forEach(r => r.addEventListener('change', () => {
       readDraft(); renderJogar();
       const again = document.querySelector(`input[name="${name}"]:checked`);
       if (again) again.focus({ preventScroll: true });
@@ -540,7 +591,7 @@ function renderJogar() {
     if (btnReroll) btnReroll.onclick = () => { readDraft(); draft.draw = CC.drawFruitOptions(); draft.fruit = ''; renderJogar(); };
     document.getElementById('btn-start-campaign').onclick = () => {
       readDraft();
-      const res = CC.startCampaign({ name: draft.name, age: draft.age, description: draft.description, classId: draft.classId, subclass: draft.subclass, mode: draft.mode, affinityId: draft.affinityId, path: draft.path, fruit: draft.fruit }, draft.draw, draft.pathDraw);
+      const res = CC.startCampaign({ name: draft.name, age: draft.age, description: draft.description, race: draft.race, classId: draft.classId, subclass: draft.subclass, mode: draft.mode, affinityId: draft.affinityId, path: draft.path, fruit: draft.fruit }, draft.draw, draft.pathDraw);
       if (!res.ok) {
         const errEl = document.getElementById('init-errors');
         if (errEl) errEl.textContent = (res.errors || [res.msg]).join(' ');
@@ -3286,6 +3337,22 @@ function renderCrewTaskHtml(member) {
       </div>`;
 }
 
+/** O bom e o ruim de uma raça, na criação e na ficha. */
+function raceTraitsHtml(race) {
+  return [['Bom', race.good, 'text-emerald-200'], ['Ruim', race.bad, 'text-rose-200']].filter(x => x[1]).map(x => `<div class="text-[11px] text-slate-300 leading-snug"><strong class="${x[2]}">${x[0]}:</strong> ${esc(x[1])}</div>`).join('');
+}
+
+/** Raça e elemento do capitão, na ficha. */
+function captainBodyHtml(member) {
+  if (!member.race) return '';
+  return `<div id="ficha-raca" class="p-3 rounded-lg bg-slate-950/90 border border-slate-800 space-y-1 text-xs">
+        <div class="text-slate-100"><strong>Raça:</strong> ${esc(member.race.name)}</div>
+        <div class="text-[11px] text-slate-400">${esc(upFirst(member.race.look))}</div>
+        ${raceTraitsHtml(member.race)}
+        <div class="text-slate-100"><strong>Elemento do corpo:</strong> ${esc(elementNames(member.element ? [member.element] : []))}</div>
+      </div>`;
+}
+
 /** Estado de verdade de quem está na ficha: estamina, ferimentos e como está com o capitão. */
 function renderCrewConditionHtml(member) {
   const hurt = (state.injuries || []).filter(i => i && String(i.target || 'Capitão') === (member.isCaptain ? 'Capitão' : member.name));
@@ -3325,6 +3392,7 @@ function renderCrewFullSheetHtml(member) {
         <div class="p-2 rounded bg-slate-950 border border-slate-800"><div class="text-[9px] uppercase text-slate-400">Recompensa</div><strong class="text-amber-200 tabular-nums">${fmtBerries(member.bounty)}</strong></div>
         <div class="p-2 rounded bg-slate-950 border border-slate-800"><div class="text-[9px] uppercase text-slate-400">Dublador pt-BR</div><strong class="text-sky-200">${voice ? esc(voice.name) : 'A definir'}</strong></div>
       </div>
+      ${captainBodyHtml(member)}
 
       ${(() => {
         const ownerKey = member.isCaptain ? 'Capitão' : member.name;
