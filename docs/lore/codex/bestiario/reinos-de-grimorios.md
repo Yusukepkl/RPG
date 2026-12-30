@@ -531,7 +531,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Aparência:** Inseto longo verde-translúcido de patas dianteiras finas e curvadas pousado junto a um apito de navio para escala.
 **Fonte:** criação do jogo
 
-## GRI-BST-peixe-bussola-de-mana — Peixe-Agulha de Maré Alta
+## GRI-BST-peixe-bussola-de-mana — Peixe-Bússola de Rota Alta
 `original: sim · mar: Grand Line · bioma: mar_aberto · tier: C · cultura: Reinos de Grimórios (Black Clover) · coleção: GRIMORIOS_BESTIARIO`
 **Rumor:** Quando a agulha gira doida perto de zona carregada, timoneiro velho debruça na proa para ver para onde o cardume vira o focinho.
 **Lore confirmada:** Peixe fino prateado sensível a concentrações fortes de mana dissolvida na água, sempre nadando em linha rumo à maior densidade.
