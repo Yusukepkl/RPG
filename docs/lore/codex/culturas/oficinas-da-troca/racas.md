@@ -59,7 +59,7 @@ Povos das oficinas de bronze, pedreiras secas, bancadas de mola e estaleiros de 
 **Forças:** Reúnem força de aperto, faro apurado, salto firme ou resistência de couro conforme a herança animal do enxerto, superando marinheiros comuns em briga curta ou serviço noturno. Muitos detectam cheiro de sangue, gás vazando e passo leve em tábua molhada bem antes de qualquer lanterna acender.
 **Fraquezas:** Mudança brusca de febre, falta de remédio básico ou pancada direta sobre as cicatrizes antigas derruba o fôlego depressa. O estigma social fecha pousadas e balcões oficiais, obrigando muitos a pagar caro por abrigo fora do mapa ou depender de boticários clandestinos.
 **Elemento ou afinidade:** nenhuma fixa; traços físicos variados de Enxerto de Carne Proibido
-**Nomes comuns:** Rômulo, Vivi, Beto, Cora, Tino, Nora, Juca, Lida
+**Nomes comuns:** Rômulo, Samira Haddad, Beto, Cora, Tino, Nora, Juca, Lida
 **Fonte:** criação do jogo
 
 ## OFI-RAC-06 — Juncanos
