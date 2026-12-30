@@ -493,17 +493,17 @@ await t('NPC-05 amigo civil vira combatente depois de treinar', () => {
   assert.deepEqual(r, { cold: false, steps: [false, false, false, true], kind: 'combatente', cls: true });
 });
 
-await t('NPC-06 ato escondido pode ser descoberto', () => {
+await t('NPC-06 ato escondido só é descoberto quando sobrou prova', () => {
   const sb = boot();
   const r = run(sb, `(() => {
     H.start('npc6'); const ids = [];
-    for (let i = 0; i < 12; i++) ids.push(UVP_LIVING_WORLD.recordDeed({ kind: 'salvamento', code: state.islandCode, region: 'East Blue', key: 'k' + i, witnessed: false, oficial: 'x' }));
+    for (let i = 0; i < 12; i++) ids.push(UVP_LIVING_WORLD.recordDeed({ kind: 'salvamento', code: state.islandCode, region: 'East Blue', key: 'k' + i, witnessed: false, proof: i < 9 ? 'Sobrou um bilhete.' : null, oficial: 'x' }));
     const L = state.enginesV6.living; L.deeds.forEach(d => { d.knownDay = null; d.discovered = false; });
     const n0 = L.deeds.filter(d => d.knownDay === null).length; const start = state.worldDay; UVP_WORLD_SIM.advanceDays(30);
     const left = state.enginesV6.living.deeds.filter(d => d.day <= start && d.knownDay === null).length;
-    return { n0, left, found: state.enginesV6.living.deeds.filter(d => d.discovered).length };
+    const D = state.enginesV6.living.deeds; return { n0, left, found: D.filter(d => d.discovered).length, blind: D.filter(d => d.discovered && !d.proof).length };
   })()`);
-  assert.ok(r.n0 > 0 && r.found > 0 && r.left > 0, JSON.stringify(r));
+  assert.ok(r.n0 > 0 && r.found > 0 && r.left > 0 && r.blind === 0, JSON.stringify(r));
 });
 
 await t('NPC-07 trocar função na tela da Tripulação', () => {

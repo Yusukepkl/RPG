@@ -43,8 +43,8 @@ function updateHeader() {
 
 /** Rascunho da criação de personagem (só tela; vira estado do jogo ao começar a campanha). */
 function newCreationDraft() {
-  const r = (typeof CREATION_RULES !== 'undefined') ? CREATION_RULES : { ageDefault: 18 };
-  return { name: '', age: r.ageDefault, description: '', race: RACES[0].id, classId: '', subclass: '', mode: 'fruta_e_afinidade', affinityId: '', path: '', fruit: '', draw: null, pathDraw: null };
+  const r = (typeof CREATION_RULES !== 'undefined') ? CREATION_RULES : { ageDefault: 18, paceDefault: 'lento' };
+  return { name: '', age: r.ageDefault, description: '', race: RACES[0].id, classId: '', subclass: '', mode: 'fruta_e_afinidade', affinityId: '', path: '', fruit: '', pace: r.paceDefault, crewDeath: false, draw: null, pathDraw: null };
 }
 let uvpCreationDraft = newCreationDraft();
 
@@ -109,6 +109,7 @@ function renderArcsCard() {
   const facts = [`<span><strong class="text-amber-300">Fama do bando:</strong> ${esc(st.path.label)}</span>`];
   if (st.contract) facts.push(`<span><strong class="text-amber-300">Serviço:</strong> ${esc(st.contract.title)} (${esc(contractLabel[st.contract.status] || st.contract.status)}${st.contract.status === 'aceito' ? ', entrega em ' + esc(st.contract.toName) : ''})</span>`);
   if (st.captured && st.captured.status === 'preso') facts.push(`<span><strong class="text-rose-300">Preso:</strong> ${esc(st.captured.name)}, em ${esc(st.captured.place)}</span>`);
+  if (st.short) facts.push('<span><strong class="text-amber-300">Bando:</strong> com menos de três a bordo, ninguém no Governo perde o sono</span>');
   if (st.truth.done) facts.push('<span><strong class="text-emerald-300">A verdade:</strong> provada pelo bando</span>');
   else if (st.truth.mysteryId && !alarm) facts.push(`<span><strong class="text-sky-300">A verdade:</strong> ${esc(String(st.truth.clues))} de ${esc(String(st.truth.needed))} pistas</span>`);
   return `
@@ -306,11 +307,14 @@ function fightCardHtml(f) {
   const RESULTS = { vitoria: 'Vitória', derrota: 'O capitão caiu', recuo: 'O capitão recuou', rendicao: 'O inimigo se rendeu', acordo: 'Trégua paga', fuga_inimigo: 'O inimigo fugiu', objetivo: 'Objetivo cumprido' };
   const HOW = { luta: ['na luta', 'text-emerald-200'], longe: ['longe', 'text-slate-300'], medo: ['com medo', 'text-amber-200'], ferido: ['com ferida', 'text-amber-200'], caido: ['no chão', 'text-rose-200'], fugiu: ['fugiu', 'text-rose-200'], preso: ['preso', 'text-rose-200'] };
   const crew = Array.isArray(f.crew) ? f.crew : [];
+  const live = f.active && state.enginesV6 && state.enginesV6.combat ? state.enginesV6.combat.fight : null;
+  const dying = live && live.dying ? live.dying : null;
   return `<div id="cena-luta" class="p-3 rounded-lg bg-slate-950/80 border border-rose-500/40 space-y-2">
     <div class="text-xs font-bold text-rose-200">${esc(f.active ? (f.round ? `Luta, rodada ${f.round}` : 'Luta à vista') : RESULTS[f.result] || 'Fim da luta')}</div>
     ${bar(state.meta.captainName || 'Capitão', f.captainHp, f.captainMaxHp, f.taken, 'bg-emerald-500')}
     ${bar(f.enemy, f.foeHp, f.foeMaxHp, f.dealt, 'bg-rose-500')}
     ${crew.length ? `<ul id="cena-luta-bando" aria-label="O bando na luta" class="flex flex-wrap gap-1.5 text-xs">${crew.map(m => `<li class="pill bg-slate-950/80 border-slate-700 text-slate-300">${esc(m.name)}: <strong class="${(HOW[m.how] || HOW.luta)[1]}">${(HOW[m.how] || HOW.luta)[0]}</strong></li>`).join('')}</ul>` : ''}
+    ${dying ? `<div id="cena-luta-risco" class="text-xs font-bold text-rose-200">${esc(dying.name)} pode morrer aqui. ${dying.left > 1 ? `Dá tempo de tirar dali: ${dying.left} rodadas.` : 'É agora ou nunca.'}</div>` : ''}
     ${fightDetailsHtml(f)}
   </div>`;
 }
@@ -466,6 +470,26 @@ function renderJogar() {
               </label>`).join('')}
           </div>`)}
 
+        ${fold('ritmo', '7. Ritmo e risco', PACE_RULES[draft.pace].label + (draft.crewDeath ? ', tripulante pode morrer' : ', ninguém do bando morre'), `
+          <div role="radiogroup" aria-label="Ritmo" class="grid sm:grid-cols-2 gap-2">
+            ${Object.entries(PACE_RULES).map(([k, x]) => `
+              <label class="p-2.5 rounded-lg bg-slate-950/80 border ${draft.pace === k ? 'border-emerald-400/70' : 'border-slate-800'} hover:border-emerald-400/50 cursor-pointer flex items-start gap-2">
+                <input type="radio" name="init-pace" value="${esc(k)}" ${draft.pace === k ? 'checked' : ''} class="mt-0.5">
+                <div>
+                  <strong class="text-slate-100">${esc(x.label)}</strong>
+                  <div class="text-[10px] text-slate-400 leading-snug">${esc(x.desc)}</div>
+                </div>
+              </label>`).join('')}
+          </div>
+          <label class="p-2.5 rounded-lg bg-slate-950/80 border ${draft.crewDeath ? 'border-emerald-400/70' : 'border-slate-800'} cursor-pointer flex items-start gap-2">
+            <input id="init-crew-death" type="checkbox" ${draft.crewDeath ? 'checked' : ''} class="mt-0.5">
+            <div>
+              <strong class="text-slate-100">Tripulante pode morrer</strong>
+              <div class="text-[10px] text-slate-400 leading-snug">Só em risco claro, e a cena avisa antes. Quem morre não volta.</div>
+            </div>
+          </label>
+          <p class="text-slate-400">As duas escolhas valem até o fim da campanha.</p>`)}
+
         <button id="btn-start-campaign" class="w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm transition">Começar a aventura</button>
       </div>
     `;
@@ -484,6 +508,10 @@ function renderJogar() {
       if (a) draft.affinityId = a.value;
       const w = document.querySelector('input[name="init-path"]:checked');
       if (w) draft.path = w.value;
+      const pace = document.querySelector('input[name="init-pace"]:checked');
+      if (pace) draft.pace = pace.value;
+      const death = g('init-crew-death');
+      if (death) draft.crewDeath = death.checked;
       const f = document.querySelector('input[name="init-fruit"]:checked');
       draft.fruit = f ? f.value : (rules.powerModes[draft.mode].fruit ? draft.fruit : '');
       const c = document.querySelector('input[name="init-class"]:checked');
@@ -500,12 +528,12 @@ function renderJogar() {
     });
     el.querySelectorAll('input[name="init-power-mode"]').forEach(r => r.addEventListener('change', () => { readDraft(); renderJogar(); }));
     // O caminho depende da afinidade: a lista muda, e o foco volta para a opção tocada.
-    ['init-race', 'init-class', 'init-affinity', 'init-path'].forEach(name => el.querySelectorAll(`input[name="${name}"]`).forEach(r => r.addEventListener('change', () => {
+    ['init-race', 'init-class', 'init-affinity', 'init-path', 'init-pace'].forEach(name => el.querySelectorAll(`input[name="${name}"]`).forEach(r => r.addEventListener('change', () => {
       readDraft(); renderJogar();
       const again = document.querySelector(`input[name="${name}"]:checked`);
       if (again) again.focus({ preventScroll: true });
     })));
-    el.querySelectorAll('input[name="init-fruit"], #init-subclass').forEach(r => r.addEventListener('change', () => {
+    el.querySelectorAll('input[name="init-fruit"], #init-subclass, #init-crew-death').forEach(r => r.addEventListener('change', () => {
       readDraft(); renderJogar();
       const again = r.id ? document.getElementById(r.id) : document.querySelector('input[name="init-fruit"]:checked');
       if (again) again.focus({ preventScroll: true });
@@ -514,7 +542,7 @@ function renderJogar() {
     if (btnReroll) btnReroll.onclick = () => { readDraft(); draft.draw = CC.drawFruitOptions(); draft.fruit = ''; renderJogar(); };
     document.getElementById('btn-start-campaign').onclick = () => {
       readDraft();
-      const res = CC.startCampaign({ name: draft.name, age: draft.age, description: draft.description, race: draft.race, classId: draft.classId, subclass: draft.subclass, mode: draft.mode, affinityId: draft.affinityId, path: draft.path, fruit: draft.fruit }, draft.draw, draft.pathDraw);
+      const res = CC.startCampaign({ name: draft.name, age: draft.age, description: draft.description, race: draft.race, classId: draft.classId, subclass: draft.subclass, mode: draft.mode, affinityId: draft.affinityId, path: draft.path, fruit: draft.fruit, pace: draft.pace, crewDeath: draft.crewDeath }, draft.draw, draft.pathDraw);
       if (!res.ok) {
         const errEl = document.getElementById('init-errors');
         if (errEl) errEl.textContent = (res.errors || [res.msg]).join(' ');
@@ -1992,10 +2020,20 @@ function blackMarketDeskHtml() {
               <button type="button" data-lot="${esc(lot.id)}" ${canAfford ? '' : 'disabled'} class="bm-buy-btn shrink-0 ${DESK_BTN} ${canAfford ? 'bg-amber-500/20 border-amber-400/50 text-amber-200' : 'bg-slate-800 border-slate-700 text-slate-500 cursor-not-allowed'}">${fmtBerries(lot.price)}</button>
             </div>`;
   };
+  const debtHtml = (d) => {
+    const late = Number(d.dueDay) < state.worldDay;
+    return `
+            <div class="p-2 rounded bg-slate-900 border border-slate-800 flex items-center justify-between gap-2">
+              <div class="min-w-0"><strong>${esc(d.lender || d.title)}</strong><div class="text-[11px] ${late ? 'text-rose-300' : 'text-slate-400'} tabular-nums">${fmtBerries(d.amount)}${d.dueDay ? (late ? ' · venceu no dia ' : ' · até o dia ') + d.dueDay : ''}</div></div>
+              ${d.id ? `<button type="button" data-debt="${esc(d.id)}" ${state.meta.berries > 0 ? '' : 'disabled'} class="debt-pay-btn shrink-0 ${DESK_BTN} ${state.meta.berries > 0 ? 'bg-emerald-500/20 border-emerald-400/40 text-emerald-200' : 'bg-slate-800 border-slate-700 text-slate-500 cursor-not-allowed'}">${state.meta.berries >= d.amount ? 'Pagar tudo' : 'Pagar o que dá'}</button>` : ''}
+            </div>`;
+  };
+  const owing = (state.debts || []).filter(d => d.amount > 0);
   return `
       <div id="local-mercado-negro" class="card p-4 space-y-3 text-xs border-amber-500/35">
         <h3 class="text-xs font-bold uppercase tracking-wider text-amber-200">Mercado negro e dívidas</h3>
         <div class="text-[11px] text-slate-300">No caixa: <strong class="text-amber-300 tabular-nums">${fmtBerries(state.meta.berries)}</strong> · Dívidas: <strong class="tabular-nums">${fmtBerries(owed)}</strong></div>
+        ${owing.length ? `<div class="space-y-1.5">${owing.map(debtHtml).join('')}<div class="text-[11px] text-slate-400">Quem empresta não esquece. Depois do prazo, manda alguém buscar.</div></div>` : ''}
         ${open ? `
           <div class="space-y-1.5">${(state.blackMarketLots || []).map(lotHtml).join('') || '<div class="text-slate-400">O balcão está vazio hoje.</div>'}</div>
           <button type="button" id="btn-take-loan" class="${DESK_BTN} bg-rose-500/20 border-rose-400/50 text-rose-200">Pegar 20.000 B$ emprestados (juros de 5% ao dia)</button>`
@@ -2155,29 +2193,17 @@ function wireDesks(root, redraw) {
   const loanBtn = root.querySelector('#btn-take-loan');
   if (loanBtn) loanBtn.onclick = () => {
     if (uiGate('clandestine_loan')) return;
-    const res = deskTx({
-      name: 'Empréstimo clandestino (20.000 B$)',
-      engines: ['UVP_ECON_ENGINE', 'UVP_SOCIAL_MEMORY'],
-      resources: ['player:berries'],
-      execute: (tx) => {
-        if (!isAtBlackMarket()) return { ok: false, msg: 'Empréstimo clandestino exige estar em um Mercado Negro!' };
-        state.meta.berries += 20000;
-        if (!Array.isArray(state.debts)) state.debts = [];
-        state.debts.push({ title: 'Empréstimo clandestino', amount: 20000, day: state.worldDay });
-        state.reputationAxes.streetCred += 1;
-        addLedger('DÍVIDA', 'Empréstimo de 20.000 B$ tomado (juros 5%/dia).');
-        if (typeof window !== 'undefined' && window.UVP_CAUSALITY_ENGINE) {
-          window.UVP_CAUSALITY_ENGINE.recordCause({ type: 'CLANDESTINE_LOAN', label: 'Empréstimo clandestino (+20.000 B$)', worldDay: state.worldDay || 1, entities: ['PLAYER'], engines: ['UVP_ECON_ENGINE'] });
-        }
-        if (tx) tx.queueEvent('CLANDESTINE_LOAN_TAKEN', { amount: 20000 }, { sourceEngine: 'UVP_ECON_ENGINE' });
-        else saveState();
-        return { ok: true };
-      }
-    });
+    const res = window.UVP_LIVING_WORLD.takeLoan();
     if (!res.ok) return showToast(res.msg || 'Empréstimo bloqueado.', 'err');
     updateHeader(); redraw(); renderJogar();
-    showToast('20.000 B$ recebidos (dívida com juros ativa).', 'info');
+    showToast(`${fmtBerries(res.debt.amount)} de ${res.lender}. Prazo: dia ${res.debt.dueDay}.`, 'info');
   };
+  root.querySelectorAll('.debt-pay-btn').forEach(btn => { btn.onclick = () => {
+    const res = window.UVP_LIVING_WORLD.payDebt(btn.dataset.debt);
+    if (!res.ok) return showToast(res.msg || 'Pagamento bloqueado.', 'err');
+    updateHeader(); redraw(); renderJogar();
+    showToast(res.closed ? 'Dívida paga por inteiro.' : `Pago ${fmtBerries(res.paid)}. Faltam ${fmtBerries(res.left)}.`, 'info');
+  }; });
 
   // Presos: só entram pela história.
   root.querySelectorAll('.pr-btn').forEach(b => b.addEventListener('click', () => {
@@ -2751,7 +2777,7 @@ function renderIslandHistoryHtml(m) {
   if (!h) return '';
   return `<div class="p-2.5 rounded-lg bg-slate-950/90 border border-amber-500/30 space-y-1 text-[11px] text-slate-300" data-island-history="${esc(m.code)}">
         <div class="font-bold text-amber-200">O que a ilha lembra do bando</div>
-        ${sheetRowsHtml([['Postura', h.posture + '. ' + h.why], ['Quem sofreu', h.suffered], ['Quem ganhou', h.gained], ['Melhora com', h.better], ['Piora com', h.worse]])}
+        ${sheetRowsHtml([['Postura', h.posture + '. ' + h.why], ['Recepção', h.welcome], ['Quem sofreu', h.suffered], ['Quem ganhou', h.gained], ['Melhora com', h.better], ['Piora com', h.worse]])}
         ${h.pending ? `<div class="text-violet-300">${esc(h.pending)}</div>` : ''}
         ${h.entries.length ? `<div class="pt-1.5 border-t border-slate-800 space-y-0.5">${h.entries.map(e => `<div><span class="text-slate-400">Dia ${e.day}:</span> ${esc(e.text)}</div>`).join('')}</div>` : ''}
       </div>`;
@@ -3634,6 +3660,22 @@ function bindCaptainGearHandlers(el) {
   }));
 }
 
+/** Quem o bando perdeu: nome, função, onde caiu e se já teve enterro. Só aparece quando houve morte. */
+function renderCrewMemorialHtml() {
+  const v = window.UVP_LIVING_WORLD ? window.UVP_LIVING_WORLD.mourningView() : { fallen: [], mourning: null };
+  if (!v.fallen.length) return '';
+  return `
+    <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-1.5" id="trip-memorial">
+      <div class="font-bold text-slate-100 text-sm">Quem o bando perdeu</div>
+      ${v.mourning ? `<div class="text-[11px] text-amber-200">O bando está de luto por ${esc(v.mourning.name)} até o dia ${v.mourning.untilDay}.</div>` : ''}
+      ${v.fallen.map(f => `
+        <div class="text-[11px] text-slate-400">
+          <strong class="text-amber-200">${esc(f.name)}</strong> · ${esc(f.role)} · caiu no dia ${f.day} contra ${esc(f.foe)}.
+          ${f.buriedDay ? `Enterro no dia ${f.buriedDay}${f.grave ? (f.grave === 'no mar' ? ', no mar' : `, em ${esc(f.grave)}`) : ''}.` : 'Ainda sem enterro.'}
+        </div>`).join('')}
+    </div>`;
+}
+
 function renderTripulacaoV2() {
   const el = document.getElementById('tab-tripulacao');
   if (!el) return;
@@ -3668,6 +3710,7 @@ function renderTripulacaoV2() {
           </button>
         `).join('')}
       </div>
+      ${renderCrewMemorialHtml()}
     `;
   } else if (tripSubTab === 'recap') {
     bodyHtml = `

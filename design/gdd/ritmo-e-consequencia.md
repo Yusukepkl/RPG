@@ -1,6 +1,6 @@
 # Ritmo e consequência
 
-O capitão é mais uma pessoa num mundo grande. Ele cresce devagar, e perder deixa marca. Decisões técnicas no ADR-0016.
+O capitão é mais uma pessoa num mundo grande. Ele cresce devagar, e perder deixa marca. Decisões técnicas no ADR-0016 e no ADR-0021.
 
 ## Progressão
 
@@ -9,11 +9,11 @@ O capitão é mais uma pessoa num mundo grande. Ele cresce devagar, e perder dei
 | Domínio por uso de técnica | 6 | 2 |
 | Domínio por treino | 20, sem limite por dia | 5, um treino por dia |
 | Treinos até o 2º, 3º, 4º e 5º estágio | 3, 9, 20 e 40 | 12, 36, 80 e 160 dias de treino |
-| Treinos sozinho para abrir cada virada | 3, 5 e 8 | 6, 10 e 16 |
+| Muro no topo de cada estágio | treino sozinho abria | só um feito grande ou um mestre (3, 6, 10 e 16 dias de aula) |
 | Passo do cartaz por feito | 8 a 20% da faixa | 2 a 5% da faixa |
 | Feito de faixa mais alta | salta para o piso da faixa | anda 10 a 20% da distância |
 
-Talento, mestre e rank da fruta continuam mudando a velocidade. As contas da tabela são de talento comum, sem mestre.
+Mestre e rank da fruta continuam mudando a velocidade. Ninguém começa com talento ou dom.
 Idades não mudam na partida.
 
 ## Derrota
@@ -26,7 +26,7 @@ Idades não mudam na partida.
 | Gente | 35% de chance de Marinha ou caçador prender um tripulante, com os arcos abertos e dois ou mais livres. Dá para resgatar |
 | Fama | Cartaz cai 10% se alguém viu. No mar ninguém vê. Sem cartaz, um feito guardado é esquecido |
 
-- O cartaz não fica abaixo de 100.000 B$, nem de 1,1 vez o do tripulante mais caro, nem do limiar da Pior Geração para quem já é dela.
+- O cartaz não fica abaixo de 100.000 B$, nem do limiar da Pior Geração para quem já é dela.
 - Braço quebrado tira força. Costela quebrada faz o golpe do outro doer mais. Médico e técnica de cura encurtam o prazo.
 - Civil não leva peça.
 - A prosa conta tudo sem número; os números ficam no Diário de bordo da cena.
@@ -66,3 +66,67 @@ pelo valor somado dos cartazes do bando.
 - O trabalho da hora aparece de vez em quando, não em toda cena, e não aparece no mar nem de cama.
 - A virada da parte do dia ganha uma frase, uma vez, na cena em que acontece.
 - Quem está dormindo não é encontrado na rua. De madrugada o cais fica quase vazio.
+
+## Escolha na criação
+
+| | Lento | Bem lento |
+|---|---|---|
+| Domínio por uso e por treino | normal | metade |
+| Dias de aula no muro | normal | 1,5 vez |
+| Passo do cartaz | normal | metade |
+
+"Tripulante pode morrer" é uma caixa à parte, desligada. As duas escolhas valem até o fim da campanha. Save antigo abre como "lento" e sem morte.
+
+## Derrota grande
+
+Cair diante de alguém de rank maior, de quem veio atrás do cartaz ou em alto-mar pode levar uma coisa grande, no lugar da peça e do tripulante.
+Só depois do arco 1, e com 12 dias de folga entre uma e outra.
+
+| Quem venceu | Prisão | Navio | Carga |
+|---|---|---|---|
+| Marinha | 45% | 15% | não |
+| Caçador | 45% | não | 15% |
+| Outro bando ou bandido | não | 15% | 40% |
+
+- **Na cela** (3 dias de plano na Marinha, 2 com caçador): estudar a guarda até a fuga servir, pagar o carcereiro (4.000 B$ ajustados ao mar ou 15% do cartaz, o
+  maior) ou esperar. Com dois do bando de pé, eles vêm em 4 dias, e alguém volta ferido. Sem cartaz, a porta abre em 6 dias.
+- **Carga:** vão 60% dos mantimentos e mais 30% da caixa.
+- **Navio:** a viagem segue de carona, dentro do mesmo mar. Vencer quem levou traz o navio de volta; no porto dá para comprar outro.
+
+## Morte de tripulante
+
+Só com a opção ligada. Quem cai com ferida feia entra em risco: a cena e o placar avisam, e há três rodadas para o capitão largar a briga e tirar a pessoa
+dali. Um médico de pé resolve sozinho. Se ninguém ajuda, ela morre: o bando perde 25 de moral e 8 de lealdade e fica 12 dias de luto, e quem matou vira
+inimigo. O funeral devolve 12 e 10. Sem enterro, depois de 3 dias, o bando perde 3 de lealdade por dia, até 20. O nome fica na aba do bando.
+
+## Ilha que lembra
+
+| Postura | Preço | Ajuda a quem procura o bando |
+|---|---|---|
+| Aliada | 0,85 | 0,25 |
+| Amigável | 0,93 | 0,6 |
+| Neutra | 1 | 1 |
+| Desconfiada | 1,1 | 1,2 |
+| Hostil | 1,3 | 1,5 |
+| Proibida | 1,6, só comida e barco | 2 |
+
+Cada ilha tem a sua conta. Fugir de uma luta à vista do porto pesa 6 pontos ali, e só ali.
+
+## Dívidas e favores
+
+- Empréstimo em porto sem lei: 20.000 B$, 5% ao dia, até quatro vezes o valor, 10 dias de prazo, no máximo dois abertos. Vencido, vem um cobrador a cada 3 dias,
+  mais forte a cada vez, e depois o credor. Pagar no meio da conversa encerra.
+- Amigo ajuda quem está sem dinheiro e sem comida (4.000 B$ e 15 de mantimentos) e espera 7.000 B$ em 20 dias.
+- Promessa quebrada vira inimigo, tira 8 pontos na ilha dele, e 4 dias depois alguém vem cobrar.
+
+## Saque de mercante
+
+Em alto-mar, 35% de chance por dia de cruzar com um. Quem ataca luta com a guarda. Vencer rende de 3.000 a 40.000 B$ (ajustados ao mar) e comida. Atacar já
+custa: 18 pontos na ilha dona da carga, 12 na Marinha, e cinco dias de patrulha com 40% a mais de chance de achar o bando.
+
+## Culpa, duelo e assento
+
+- Ato que ninguém viu só vira culpa se sobrou prova. Morte em alto-mar deixa prova em metade das vezes, e a chance de alguém achar é de 4% por dia, por 30 dias.
+- Duelo com o capitão rival pede 60% de vida e um porto. Custa só a ferida.
+- Dono de assento (Imperador ou Corsário) mora numa ilha fixa. Quem o encontra lá pode desafiar. Derrubar um Imperador dá o trono; derrubar um Corsário deixa
+  o assento vago.

@@ -879,7 +879,7 @@ t('V4-04', 'Vitória sobre a Marinha com testemunha: Morgans e Governo contam di
   assert.equal(r.dup, true, 'o mesmo ato no mesmo dia conta uma vez');
 });
 
-t('V4-05', 'Ato sem testemunha não mexe em nada até alguém descobrir; descoberto, corre como visto', () => {
+t('V4-05', 'Ato sem testemunha não mexe em nada até alguém achar prova; descoberto, corre como visto', () => {
   const sb = boot(); campaign(sb); endArc1(sb);
   const r = run(sb, `(() => {
     const LW = UVP_LIVING_WORLD;
@@ -889,11 +889,15 @@ t('V4-05', 'Ato sem testemunha não mexe em nada até alguém descobrir; descobe
     const hidden = { news: state.morgansNews.length === n0, rumors: state.rumors.length === r0, effects: L.deedEffects.length === e0, known: res.deed.knownDay };
     UVP_WORLD_SIM.advanceDays(5, 'nada acontece');
     const still = Object.keys(L.playerRep).length === 0;
-    const disc = LW.discoverDeed(res.deed.id);
-    return { hidden, still, disc: disc.ok, known: L.deeds.find(d => d.id === res.deed.id).knownDay !== null, effects: L.deedEffects.filter(e => e.deedId === res.deed.id).length, news: res.deed.id && state.morgansNews.some(n => n.tipo === 'ataque-civis'), again: LW.discoverDeed(res.deed.id).already === true };
+    const bare = LW.discoverDeed(res.deed.id).code;
+    const disc = LW.discoverDeed(res.deed.id, 'Acharam a faca do capitão no poço.');
+    // A recusa desfaz a transação e troca as gavetas do estado: ler de novo.
+    const now = state.enginesV6.living;
+    return { hidden, still, bare, disc: disc.ok, known: now.deeds.find(d => d.id === res.deed.id).knownDay !== null, effects: now.deedEffects.filter(e => e.deedId === res.deed.id).length, news: res.deed.id && state.morgansNews.some(n => n.tipo === 'ataque-civis'), again: LW.discoverDeed(res.deed.id).already === true };
   })()`);
   assert.deepEqual(r.hidden, { news: true, rumors: true, effects: true, known: null });
   assert.equal(r.still, true);
+  assert.equal(r.bare, 'NO_PROOF');
   assert.equal(r.disc, true);
   assert.equal(r.known, true);
   assert.ok(r.effects > 0);

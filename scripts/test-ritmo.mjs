@@ -62,16 +62,16 @@ function t(name, fn) {
   catch (e) { console.log('FAIL:', name); console.log('  ->', e && e.stack ? e.stack.split('\n').slice(0, 25).join('\n') : e); }
 }
 
-t('RIT-01 um treino por dia: o segundo é recusado, o do dia seguinte vale, e o estágio 2 pede 12 dias', () => {
+t('RIT-01 um treino por dia: o segundo é recusado, o do dia seguinte vale, e o topo do estágio 1 pede 12 dias', () => {
   const r = run(`
     const pe = UVP_POWER_ENGINE; UVP_POWER_ENGINE.getPowerSheet(); T.tx(() => { state.captainCanon.powerSheet.potential = 'comum'; });
     const a = pe.trainSystem('haki', 't'); const today = pe.getPowerSheet().trainedToday; const b = pe.trainSystem('haki', 't');
-    let days = 1; while (pe.getPowerSheet().systems[0].stage === 1 && days < 60) { UVP_WORLD_SIM.advanceDays(1); const x = pe.trainSystem('haki', 't'); if (!x.ok) throw new Error(x.msg); days++; }
+    let days = 1; while (!pe.getPowerSheet().systems[0].gate.held && days < 60) { UVP_WORLD_SIM.advanceDays(1); const x = pe.trainSystem('haki', 't'); if (!x.ok) throw new Error(x.msg); days++; }
     return { a: a.ok, xp: a.xp, today, b: b.ok, days };`);
   assert.deepEqual(r, { a: true, xp: 5, today: true, b: false, days: 12 });
 });
 
-t('RIT-02 o talento ainda conta com ganhos pequenos, e a tela só vê número inteiro', () => {
+t('RIT-02 o talento de um save antigo ainda conta com ganhos pequenos, e a tela só vê número inteiro', () => {
   const r = run(`
     const pe = UVP_POWER_ENGINE; pe.getPowerSheet(); const out = {};
     for (const p of ['comum', 'talentoso']) { T.tx(() => { const s = state.captainCanon.powerSheet; s.potential = p; s.mastery.haki = 0; });
@@ -126,7 +126,7 @@ t('RIT-05 quem vence pode levar uma peça equipada, e ela volta quando o capitã
   assert.ok(/^Retomada de/.test(r.reg[0]) && /^Levada por/.test(r.reg[1]));
 });
 
-t('RIT-06 derrota vista derruba o cartaz, nunca abaixo do piso nem de quem é do bando', () => {
+t('RIT-06 derrota vista derruba o cartaz, nunca abaixo do piso; quem é do bando pode ficar acima', () => {
   const r = run(`
     const b = T.boss(); T.poster(30000000); const f = T.fall(b.npcId).fame; const cp = T.captain(); const news = state.morgansNews.filter(n => n.tipo === 'derrota').map(n => n.headline + ' ' + n.subtitulo);
     T.tx(() => { const L = state.enginesV6.living; L.posters['BNT-901'] = Object.assign({}, cp, { id: 'BNT-901', alvo: 'crew:X', valor: 24000000 }); });
@@ -134,8 +134,7 @@ t('RIT-06 derrota vista derruba o cartaz, nunca abaixo do piso nem de quem é do
     return { f, old: cp.valorAntigo, news, tight, stuck, floor };`);
   assert.deepEqual(r.f, { from: 30000000, to: 27000000 });
   assert.ok(r.news.length === 1 && /Rui Maré/.test(r.news[0]) && !/[{}]/.test(r.news[0]), JSON.stringify(r.news));
-  assert.ok(r.tight === null || r.tight.to >= 24000000 * 1.1, JSON.stringify(r.tight));
-  assert.equal(r.stuck, null);
+  assert.deepEqual([r.tight, r.stuck], [{ from: 27000000, to: 24000000 }, { from: 24000000, to: 21000000 }], 'o cartaz do bando não segura o do capitão');
   assert.equal(r.floor, null);
 });
 
