@@ -24,9 +24,10 @@
 - Blocos de até 150 palavras feitos para a IA narradora povoar portos do Convento com rostos concretos.
 
 ## CAN-NOBARA-KUGISAKI — Rina Ozawa
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK · raça: CON-RAC-01`
 **Papel:** Aprendiz vinda do interior; luta com malho de calafate, pregos de ferro e nó amarrado em pano.
 **Aparência:** Humana baixa e espevitada de pele clara, cabelo castanho-avermelhado ondulado na altura do queixo preso por grampo de latão e sobrancelhas arqueadas. Veste jaqueta curta mostarda bem passada sobre saia-calça de brim marrom, botas lustradas de salto baixo e bolsa de lona com malho de calafate e pregos de ferro à mostra, parada junto à vitrine úmida do cais.
+**Raça:** Humano dos Conventos
 **Voz (lore nova):**
 Rank: C · Região: West Blue · Papel: Aprendiz vinda do interior; luta com malho de calafate, pregos de ferro e nó amarrado em pano.
 **Jeito:** Fala rápida, mordaz e impaciente; puxa conversa sobre vitrine, roupa bem-feita e marujo mal-educado.
@@ -38,9 +39,10 @@ Rank: C · Região: West Blue · Papel: Aprendiz vinda do interior; luta com mal
 <!-- dados: {"_col":"NPC_BANK","_ord":41,"id":"CAN-NOBARA-KUGISAKI","name":"Rina Ozawa","aliases":[],"gender":"f","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
 
 ## CAN-PANDA — Gorobei
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 0 · rank: C · região: West Blue · coleção: NPC_BANK`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 0 · rank: C · região: West Blue · coleção: NPC_BANK · raça: CON-RAC-06`
 **Papel:** Boneco de estaleiro movido por selo antigo, que raciocina e sente como gente.
 **Aparência:** Alcatrino largo e alto moldado em tábuas de cedro oco calafetadas com piche escuro e lodo salgado, ombros quadrados unidos por dobradiças de latão velho e olhos fundos de brilho âmbar fosco sob testa chata. Traz tiras grossas de couro curtido nos punhos e avental curto de lona crua na cintura, sentado num cabeço de amarração do estaleiro.
+**Raça:** Alcatrino
 **Voz (lore nova):**
 Rank: C · Região: West Blue · Papel: Boneco de estaleiro movido por selo antigo, que raciocina e sente como gente.
 **Jeito:** Fala mansa, gozadora e de cabeça fria; puxa conversa sobre comida, cupim e paciência com marujo afobado.
@@ -52,9 +54,10 @@ Rank: C · Região: West Blue · Papel: Boneco de estaleiro movido por selo anti
 <!-- dados: {"_col":"NPC_BANK","_ord":42,"id":"CAN-PANDA","name":"Gorobei","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"corpo amaldiçoado","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
 
 ## CAN-YUJI-ITADORI — Haruki Endo
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: CON-RAC-01`
 **Papel:** Rapaz de força fora da curva que carrega uma entidade antiga trancada por dentro.
 **Aparência:** Humano jovem de porte ágil e ombros largos, pele morena clara, cabelo preto curto com ondas soltas na testa e sorriso franco que deixa os olhos apertados. Usa camisa cinza de mangas arregaçadas sob colete de lona verde-oliva aberto, calça escura surrada e ataduras limpas enroladas nos nós dos dedos, de pé perto de um farol de pedra sob garoa fina.
+**Raça:** Humano dos Conventos
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Rapaz de força fora da curva que carrega uma entidade antiga trancada por dentro.
 **Jeito:** Fala simples, calorosa e direta; ritmo rápido, puxando panela cheia e enterro decente.
@@ -66,9 +69,10 @@ Rank: B · Região: Grand Line · Papel: Rapaz de força fora da curva que carre
 <!-- dados: {"_col":"NPC_BANK","_ord":43,"id":"CAN-YUJI-ITADORI","name":"Haruki Endo","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-MEGUMI-FUSHIGURO — Kaito Taniguchi
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Arcano · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Arcano · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: CON-RAC-01`
 **Papel:** Exorcista que chama bichos feitos de penumbra; sério, econômico e protetor.
 **Aparência:** Humano alto e esguio de pele pálida, cabelo castanho-escuro liso repartido de lado cobrindo parte da orelha direita e olhos cinzentos sérios. Veste capa curta azul-petróleo sobre camisa branca sem adorno, calça de brim escuro e cinto fino com porta-talismãs de couro gasto, apoiado na amurada de um trapiche sob luz oblíqua da tarde.
+**Raça:** Humano dos Conventos
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Exorcista que chama bichos feitos de penumbra; sério, econômico e protetor.
 **Jeito:** Frases curtas, secas e contidas; fala de risco real, gente sem arma e teimosia cara.
@@ -80,9 +84,10 @@ Rank: B · Região: Grand Line · Papel: Exorcista que chama bichos feitos de pe
 <!-- dados: {"_col":"NPC_BANK","_ord":44,"id":"CAN-MEGUMI-FUSHIGURO","name":"Kaito Taniguchi","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arcano","crewClass":"Combatente/Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-KENTO-NANAMI — Saburo Arai
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: CON-RAC-01`
 **Papel:** Ex-escrivão de alfândega; luta com hora marcada e mira sempre na brecha fraca.
 **Aparência:** Humano maduro de postura ereta e rosto anguloso, pele clara, cabelo castanho-claro grisalho nas têmporas penteado para trás, cavanhaque fino bem aparado e óculos retangulares de aro tartaruga. Veste colete de lã cinza abotoado sobre camisa azul pálida de mangas dobradas, corrente de relógio de bolso no peito e calça escura de alfaiataria, parado diante do portão da alfândega.
+**Raça:** Humano dos Conventos
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Ex-escrivão de alfândega; luta com hora marcada e mira sempre na brecha fraca.
 **Jeito:** Fala seca, formal e exata como livro-caixa; puxa relógio, pão quente e perda de tempo.
@@ -94,9 +99,10 @@ Rank: A · Região: Grand Line · Papel: Ex-escrivão de alfândega; luta com ho
 <!-- dados: {"_col":"NPC_BANK","_ord":45,"id":"CAN-KENTO-NANAMI","name":"Saburo Arai","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-AOI-TODO — Tadashi Honma
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: CON-RAC-01`
 **Papel:** Lutador imprevisível que troca de lugar no convés com um bater seco de palmas.
 **Aparência:** Humano corpulento de peito largo e braços pesados, pele bronzeada de convés, cabelo preto raspado dos lados com mechas curtas no alto e queixo largo marcado por riso largo. Usa camisa de algodão cru sem mangas sob jaleco marrom curto desabotoado, faixa de pano laranja na cintura e calça larga de trabalho, testando o eco das palmas no meio de um convés varrido pelo vento.
+**Raça:** Humano dos Conventos
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Lutador imprevisível que troca de lugar no convés com um bater seco de palmas.
 **Jeito:** Fala alta, exagerada e solta; cobra verdade na resposta antes de soltar a mão.
@@ -108,9 +114,10 @@ Rank: A · Região: Grand Line · Papel: Lutador imprevisível que troca de luga
 <!-- dados: {"_col":"NPC_BANK","_ord":46,"id":"CAN-AOI-TODO","name":"Tadashi Honma","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-MAKI-ZENIN — Ayumi Hasegawa
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 0 · rank: A · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Duelista · estágio: 0 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: CON-RAC-02`
 **Papel:** Nasceu sem reserva de energia; vence com músculo, ferro e ferramentas seladas.
 **Aparência:** Cerrena compacta e musculosa de ombros fortes, pele dourada de sol salgado, cabelo castanho-escuro grosso trançado até a nuca e nariz reto com uma sardinha clara na ponte. Veste túnica cinza-grafite sem manga com braçadeiras de couro, calça escura reforçada nos joelhos e botas de solado grosso, equilibrando um bastão ferrado de ponta dupla na palma calejada junto ao cais.
+**Raça:** Cerreno
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Nasceu sem reserva de energia; vence com músculo, ferro e ferramentas seladas.
 **Jeito:** Fala curta, firme e áspera; puxa aço bem balanceado, calo na mão e desprezo por nobre.
@@ -122,9 +129,10 @@ Rank: A · Região: Grand Line · Papel: Nasceu sem reserva de energia; vence co
 <!-- dados: {"_col":"NPC_BANK","_ord":47,"id":"CAN-MAKI-ZENIN","name":"Ayumi Hasegawa","aliases":[],"gender":"f","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"restrição celestial","affinityId":null,"akumaType":null,"stage":0,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-MAHITO — Torquês
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: CON-RAC-06`
 **Papel:** Entidade que torce e remenda a carne de quem encosta.
 **Aparência:** Alcatrino esguio e comprido de pele cinza-chumbo lustrosa como piche frio, cabeça estreita sem cabelos com olhos amarelos fundos e boca fina repuxada num riso torto. Veste casaco comprido de lona desfiada com mangas remendadas à mão por fios encerados grossos e faixas sujas nos pulsos, encostado em pilastra úmida no canto de um armazém fechado.
+**Raça:** Alcatrino
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Entidade que torce e remenda a carne de quem encosta.
 **Jeito:** Fala leve, gozadora e cruel; brinca com osso, medo e jeitinho humano de segurar a própria forma.
@@ -136,9 +144,10 @@ Rank: S · Região: Grand Line · Papel: Entidade que torce e remenda a carne de
 <!-- dados: {"_col":"NPC_BANK","_ord":48,"id":"CAN-MAHITO","name":"Torquês","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"maldição","body":"maldito","bodyNote":"maldição","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Grand Line"]} -->
 
 ## CAN-TOJI-FUSHIGURO — Daisuke Taniguchi
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Vigia/Caçador · estágio: 0 · rank: S · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Vigia/Caçador · estágio: 0 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: CON-RAC-02`
 **Papel:** Matador contratado sem energia alguma, que derruba exorcistas pelo preço certo.
 **Aparência:** Cerreno maciço e seco de ombros largos e pescoço forte, pele parda curtida de vento, cabelo preto curto despenteado e barba rala de poucos dias sob sobrancelha grossa. Usa camisa folgada cor de areia com botões abertos até o peito, casaco de couro curto jogado num ombro, calça cinza pesada e cinto de algibeiras gastas, pesando duas moedas de prata perto de uma mesa de taverna.
+**Raça:** Cerreno
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Matador contratado sem energia alguma, que derruba exorcistas pelo preço certo.
 **Jeito:** Fala preguiçosa, cínica e econômica; puxa pagamento, aposta perdida e desprezo por quem reza.
@@ -150,9 +159,10 @@ Rank: S · Região: Grand Line · Papel: Matador contratado sem energia alguma, 
 <!-- dados: {"_col":"NPC_BANK","_ord":49,"id":"CAN-TOJI-FUSHIGURO","name":"Daisuke Taniguchi","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Caçador","crewClass":"Vigia/Caçador","profession":"","entity":null,"body":null,"bodyNote":"restrição celestial","affinityId":null,"akumaType":null,"stage":0,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
 ## CAN-YUTA-OKKOTSU — Takumi Ogawa
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Espadachim · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Combatente/Espadachim · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK · raça: CON-RAC-01`
 **Papel:** Exorcista de reserva imensa, acompanhado pelo espírito preso a uma promessa antiga.
 **Aparência:** Humano jovem alto e um pouco encurvado, pele oliva clara, cabelo castanho-escuro ondulado na altura da orelha e olhos castanhos atentos com expressão reservada. Veste jaqueta impermeável cinza-escura de gola virada sobre blusa de tricô creme, calça reta preta e bainha simples de madeira escura atada ao quadril, parado numa prancha de embarque sob céu encoberto.
+**Raça:** Humano dos Conventos
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Exorcista de reserva imensa, acompanhado pelo espírito preso a uma promessa antiga.
 **Jeito:** Fala baixa, educada e um pouco travada, mas gela firme quando alguém corre perigo.
@@ -164,9 +174,10 @@ Rank: SS · Região: Novo Mundo · Papel: Exorcista de reserva imensa, acompanha
 <!-- dados: {"_col":"NPC_BANK","_ord":50,"id":"CAN-YUTA-OKKOTSU","name":"Takumi Ogawa","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## CAN-SATORU-GOJO — Muneo Iwashita
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK · raça: CON-RAC-05`
 **Papel:** O exorcista mais forte do convento; nada consegue atravessar a barreira em volta dele.
 **Aparência:** Limino alto e longilíneo de dedos finos e pele clara sem sardas, cabelo castanho-claro cacheado saindo por baixo de um gorro de lã verde-musgo desbotado e olhos azul-geada com pupila dupla visível. Veste sobretudo naval aberto cor de ardósia sobre camisa preta simples e calça confortável, segurando uma caneca lascada de café quente no topo de uma escada de pedra.
+**Raça:** Limino
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: O exorcista mais forte do convento; nada consegue atravessar a barreira em volta dele.
 **Jeito:** Fala solta, gaiata e desconcertante, mas fica gelada em meio segundo; puxa café coado e aprendizes.
@@ -178,9 +189,10 @@ Rank: SSS · Região: Novo Mundo · Papel: O exorcista mais forte do convento; n
 <!-- dados: {"_col":"NPC_BANK","_ord":51,"id":"CAN-SATORU-GOJO","name":"Muneo Iwashita","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Exorcista","crewClass":"Especialista/Exorcista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","especialista"]} -->
 
 ## CAN-RYOMEN-SUKUNA — Reizan
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · estágio: 5 · rank: SSS · região: Inferno · coleção: NPC_BANK`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · tipo: entidade · estágio: 5 · rank: SSS · região: Inferno · coleção: NPC_BANK · raça: CON-RAC-06`
 **Papel:** Soberano antigo das maldições; tem o corpo selado no Inferno e os cacos da carne espalhados pelo oceano.
 **Aparência:** Alcatrino colossal e ossudo de casca cinza-carvão endurecida por piche velho e resina queimada, rosto estreito marcado por rachaduras vermelhas secas e olhos fundos de brilho brasa sem pálpebra grossa. Usa túnica rasgada cor de ferrugem amarrada na cintura por correntes opacas de ferro gasto, sentado sobre bloco de pedra escura no meio de vapor quente e cinza parada.
+**Raça:** Alcatrino
 **Voz (lore nova):**
 Rank: SSS · Região: Inferno (selado) · Papel: Soberano antigo das maldições; tem o corpo selado no Inferno e os cacos da carne espalhados pelo oceano.
 **Jeito:** Fala lenta, arrastada e cruel; trata medo alheio como petisco e se entedia fácil com quem treme.
@@ -192,19 +204,21 @@ Rank: SSS · Região: Inferno (selado) · Papel: Soberano antigo das maldições
 <!-- dados: {"_col":"NPC_BANK","_ord":52,"id":"CAN-RYOMEN-SUKUNA","name":"Reizan","aliases":[],"gender":"m","origin":"Canônico","universe":"Jujutsu Kaisen","culture":"Conventos de Barreiras (Jujutsu)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"maldição","body":"maldito","bodyNote":"maldição","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Inferno","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":true,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Inferno"]} -->
 
 ## NPC-009 — Haruki Nishi
-`cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · estágio: 4 · rank: A · região: Grand Line · local: LOC-006 · coleção: NPC_BANK`
+`cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · estágio: 4 · rank: A · região: Grand Line · local: LOC-006 · coleção: NPC_BANK · raça: CON-RAC-04`
 **Papel:** Abade de Cinza-Branca; rituais noturnos contêm maldições.
 **Aparência:** Lacrino magro de meia-idade com pele cinza-clara como cera fria, veias escuras visíveis nos pulsos e têmporas, cabelo preto cortado curto com fios prateados e olhos fundos serenos. Veste hábito longo de lã chumbo com escapulário bordô simples e cordão de sal no pescoço, segurando um incensário apagado de latão no pátio branco do atol ao anoitecer.
+**Raça:** Lacrino
 <!-- dados: {"_col":"NPC_BANK","_ord":170,"id":"NPC-009","name":"Haruki Nishi","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Exorcista","crewClass":"Especialista/Exorcista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":"LOC-006","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
 
 ## ANT-05 — Irmão Caelo
-`cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+`cultura: Conventos de Barreiras (Jujutsu) · tipo: combatente · classe: Especialista/Exorcista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: CON-RAC-05`
 **Papel:** Exorcista renegado que quer romper barreiras e soltar maldições.
 **Aparência:** Limino esguio e de ossatura angulosa, pele pálida seca, cabelo grisalho ralo preso em coque torto e olhos âmbar aguados de pupila dupla sempre semicerrados. Veste batina rasgada cinza-escura manchada de cal e salmoura com mangas curtas demais, corda desfiada na cintura e um punhal sem brilho embainhado nas costas, parado perto de uma mureta lascada na neblina.
+**Raça:** Limino
 <!-- dados: {"_col":"NPC_BANK","_ord":182,"id":"ANT-05","name":"Irmão Caelo","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Exorcista","crewClass":"Especialista/Exorcista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":true,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
 
 ## pessoa-otoniel-prado — Otoniel Prado
-`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
+`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum) · raça: CON-RAC-03`
 ID: a definir; 66 anos; Fundidor de sinos; Porto das Tiras de Papel (West Blue); Sem poder (—)
 **Rotina:** Manhã limpa moldes; tarde ajusta badalos e lanternas; noite acende vela na janela; madrugada escuta o sino.
 **Quer/Teme:** Fundir sino que dure cem anos; bronze rachar na neblina.
@@ -216,10 +230,11 @@ ID: a definir; 66 anos; Fundidor de sinos; Porto das Tiras de Papel (West Blue);
 - "Bronze barato engana de dia, mas na primeira noite ruim racha no meio."
 **Papel:** Fundidor de sinos; quer fundir sino que dure cem anos.
 **Aparência:** Cantarino idoso e encorpado de pele cor de barro pálido, dois sulcos naturais fundos descendo do pescoço até a clavícula, barba branca curta e mãos grossas queimadas de forja. Veste camisa larga de linho encardido sob avental de couro pesado manchado de fuligem e botas firmes, encostado em um molde de bronze frio dentro da oficina.
+**Raça:** Cantarino
 <!-- dados: {"_col":"WORLD_FOLK","_ord":16,"id":"PESSOA-OTONIEL-PRADO","name":"Otoniel Prado","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"fundidor de sinos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Porto das Tiras de Papel","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":66,"ageGroup":"idoso","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-cibele-amaral — Cibele Amaral
-`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
+`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum) · raça: CON-RAC-01`
 ID: a definir; 35 anos; Remadora de barcaça silenciosa; Atol de Cinza-Branca (Grand Line); Sem poder (—)
 **Rotina:** Manhã enrola pano nos remos; tarde leva água nas lagunas; noite fala por gestos; madrugada dorme no barco.
 **Quer/Teme:** Morar numa ilha onde possa cantar alto; bater o remo após o sino.
@@ -231,10 +246,11 @@ ID: a definir; 35 anos; Remadora de barcaça silenciosa; Atol de Cinza-Branca (G
 - "O remo não pode bater nem de leve. Entra sem arrastar a bota."
 **Papel:** Remadora de barcaça silenciosa; quer morar numa ilha onde possa cantar alto.
 **Aparência:** Humana de ombros fortes e pele queimada de sal, cabelo castanho crespo amarrado em lenço cinza largo e olhos escuros cansados mas atentos. Usa casaco impermeável azul-desbotado sobre camisa de algodão cru, calça arregaçada até a canela e tiras de pano claro enroladas nos pulsos, sentada na borda da barcaça junto a dois remos encapados.
+**Raça:** Humano dos Conventos
 <!-- dados: {"_col":"WORLD_FOLK","_ord":17,"id":"PESSOA-CIBELE-AMARAL","name":"Cibele Amaral","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"remadora de barcaça silenciosa","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-006","place":"Atol de Cinza-Branca","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":35,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-enzo-teles — Enzo Teles
-`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
+`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum) · raça: CON-RAC-01`
 ID: a definir; 9 anos; Ajudante de velas; Cais do Boneco de Pedra (West Blue); Sem poder (—)
 **Rotina:** Manhã derrete cera com a avó; tarde brinca no beco claro; noite ouve histórias; madrugada dorme com vela acesa.
 **Quer/Teme:** Fazer a vela mais alta do festival; perder o pavio no escuro.
@@ -246,10 +262,11 @@ ID: a definir; 9 anos; Ajudante de velas; Cais do Boneco de Pedra (West Blue); S
 - "Não pode gritar no beco de noite, então eu só conto segredo sussurrando!"
 **Papel:** Ajudante de velas; quer fazer a vela mais alta do festival.
 **Aparência:** Humano menino pequeno de pele parda, cabelo castanho-escuro cacheado curto e olhos redondos curiosos sem nenhuma marca de cansaço. Veste suéter simples cinza de manga comprida sobre calça de brim escura e botinas fechadas, carregando com cuidado uma cestinha de barbantes e um abafador de cobre perto da porta da casa.
+**Raça:** Humano dos Conventos
 <!-- dados: {"_col":"WORLD_FOLK","_ord":18,"id":"PESSOA-ENZO-TELES","name":"Enzo Teles","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de velas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Cais do Boneco de Pedra","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":9,"ageGroup":"crianca","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-odete-vasconcelos — Odete Vasconcelos
-`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
+`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum) · raça: CON-RAC-01`
 ID: a definir; 73 anos; Fabricante de velas de sal; Cais do Boneco de Pedra (West Blue); Sem poder (—)
 **Rotina:** Manhã separa sal e cera; tarde vende na porta; noite reza baixo; madrugada mexe o tacho.
 **Quer/Teme:** Ver o neto crescer sem medo; faltar força para carregar cera.
@@ -261,10 +278,11 @@ ID: a definir; 73 anos; Fabricante de velas de sal; Cais do Boneco de Pedra (Wes
 - "Leva duas no bolso. Gente cansada enxerga sombra onde não tem."
 **Papel:** Fabricante de velas de sal; quer ver o neto crescer sem medo.
 **Aparência:** Humana idosa miúda e ereta de pele parda enrugada, cabelo todo branco preso sob lenço xadrez escuro e sorriso paciente nos cantos da boca. Veste xale de lã bordô sobre blusa simples creme, saia longa cinza com avental salpicado de cera e sal grosso, apoiando uma colher grande de pau na borda do tacho na soleira.
+**Raça:** Humano dos Conventos
 <!-- dados: {"_col":"WORLD_FOLK","_ord":19,"id":"PESSOA-ODETE-VASCONCELOS","name":"Odete Vasconcelos","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"fabricante de velas de sal","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Cais do Boneco de Pedra","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":73,"ageGroup":"idoso","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-cleber-nogueira — Cleber Nogueira
-`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
+`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum) · raça: CON-RAC-01`
 ID: a definir; 42 anos; Carpinteiro de cedro; Porto do Infinito Calado (Novo Mundo); Sem poder (—)
 **Rotina:** Manhã corta cedro; tarde monta caixas sem fresta; noite janta sopa; madrugada dorme fundo.
 **Quer/Teme:** Tirar uma semana de folga; deixar fresta aberta numa caixa selada.
@@ -276,10 +294,11 @@ ID: a definir; 42 anos; Carpinteiro de cedro; Porto do Infinito Calado (Novo Mun
 - "Madeira verde aqui não entra. Dá meia-volta com essa carga."
 **Papel:** Carpinteiro de cedro; quer tirar uma semana de folga.
 **Aparência:** Humano robusto de braços marcados por serragem, pele morena clara, cabelo preto curto com entrada leve na testa e bigode castanho ralo. Veste camisa flanelada cinza com mangas dobradas até o cotovelo, avental comprido de couro marrom com bolso para pregos de cobre e calça pesada de trabalho, lixando uma tampa de cedro sobre a bancada.
+**Raça:** Humano dos Conventos
 <!-- dados: {"_col":"WORLD_FOLK","_ord":20,"id":"PESSOA-CLEBER-NOGUEIRA","name":"Cleber Nogueira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"carpinteiro de cedro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Porto do Infinito Calado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":42,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## pessoa-lila-camargo — Lila Camargo
-`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
+`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum) · raça: CON-RAC-03`
 ID: a definir; 15 anos; Ajudante de talismãs; Porto das Tiras de Papel (West Blue); Energia Amaldiçoada (est. 1); Rank: D
 **Rotina:** Manhã seca papéis no varal; tarde organiza rolos; noite estuda escrita; madrugada acorda com friagem súbita.
 **Quer/Teme:** Desenhar barreiras limpas; ser levada para longe do tio.
@@ -291,10 +310,11 @@ ID: a definir; 15 anos; Ajudante de talismãs; Porto das Tiras de Papel (West Bl
 - "Meu tio acha que é friagem do mar, mas esse beco está pesado."
 **Papel:** Ajudante de talismãs; quer desenhar barreiras limpas.
 **Aparência:** Cantarina adolescente de pele cor de ocre pálido, sulcos naturais discretos nos cantos da boca e na lateral do pescoço, e cabelo preto liso preso em rabo simples. Veste casaco fino azul-marinho abotoado sobre blusa de manga comprida, saia média escura com meia grossa e bolsa de pano com um sininho de bronze mudo na alça, pendurando tiras de papel num varal do quintal.
+**Raça:** Cantarino
 <!-- dados: {"_col":"WORLD_FOLK","_ord":21,"id":"PESSOA-LILA-CAMARGO","name":"Lila Camargo","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de talismãs","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":1,"rank":"D","gift":"vê as maldições pequenas que os outros só sentem","regionBase":"West Blue","locId":null,"place":"Porto das Tiras de Papel","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-laercio-pimenta — Laércio Pimenta
-`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
+`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum) · raça: CON-RAC-05`
 ID: a definir; 51 anos; Piloto de rebocador civil; Porto do Infinito Calado (Novo Mundo); Energia Amaldiçoada (est. 1); Rank: A
 **Rotina:** Manhã checa caldeira; tarde puxa barcos pelo véu; noite toma café; madrugada fica de plantão.
 **Quer/Teme:** Manter o canal seguro; bater um casco na borda da cúpula.
@@ -306,10 +326,11 @@ ID: a definir; 51 anos; Piloto de rebocador civil; Porto do Infinito Calado (Nov
 - "Quando a água chia no casco, ninguém fala até sair do canal."
 **Papel:** Piloto de rebocador civil; quer manter o canal seguro.
 **Aparência:** Limino comprido de ombros levemente curvos, pele clara curtida por vento de mar, barba cinzenta aparada e olhos de íris âmbar clara com pupila dupla sempre atentos à névoa. Usa capa oleada verde-escura sobre suéter grosso de gola alta, gorro de lã preta e luvas de trabalho sem dedo, apoiado na roda do leme do rebocador civil.
+**Raça:** Limino
 <!-- dados: {"_col":"WORLD_FOLK","_ord":22,"id":"PESSOA-LAERCIO-PIMENTA","name":"Laércio Pimenta","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"piloto de rebocador civil","entity":null,"body":null,"bodyNote":"","affinityId":"energia_amaldicoada","akumaType":null,"stage":1,"rank":"A","gift":"percebe maldição antes de ela abrir os olhos","regionBase":"Novo Mundo","locId":null,"place":"Porto do Infinito Calado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":51,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## pessoa-nilza-queiroz — Nilza Queiroz
-`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum)`
+`cultura: Conventos de Barreiras (Jujutsu) · fonte: lore nova (pessoa comum) · raça: CON-RAC-01`
 ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo Mundo); Sem poder (—)
 **Rotina:** Manhã compra legumes; tarde ferve sopa de raiz; noite serve marinheiros; madrugada lava tigelas.
 **Quer/Teme:** Manter o salão calmo; quarentena fechar o cais e matar a freguesia.
@@ -321,15 +342,17 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 - "O mar lá fora já cobra caro; pelo menos o caldo precisa sair quente."
 **Papel:** Dona de casa de caldos; quer manter o salão calmo.
 **Aparência:** Humana baixa e firme de pele clara rosada pelo vapor da cozinha, cabelo castanho preso em coque solto com lenço claro e olhos calmos de quem ouve sem julgar. Veste blusa simples terracota sob avental branco engomado, saia longa escura e tamancos baixos de couro, segurando uma concha de madeira diante de um caldeirão fumegante no balcão.
+**Raça:** Humano dos Conventos
 <!-- dados: {"_col":"WORLD_FOLK","_ord":23,"id":"PESSOA-NILZA-QUEIROZ","name":"Nilza Queiroz","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Conventos de Barreiras (Jujutsu)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"dona de casa de caldos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Novo Mundo","locId":null,"place":"Porto do Infinito Calado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":47,"ageGroup":"adulto","common":true,"tags":["civil","Novo Mundo"]} -->
 
 ## CON-CAN-suguru-geto — Kazuma Fukuda
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Novo Mundo · coleção: CONVENTOS_CANON`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Novo Mundo · coleção: CONVENTOS_CANON · raça: CON-RAC-01`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Cais dos Amuletos Rotos / Rotas Ocultas)
 **Ilha:** Cais dos Amuletos Rotos / Rotas Ocultas
 **Facção:** Procissão da Fumaça Branca
 **Classe e poder:** Capitão/Estrategista · Manipulação de maldições
 **Aparência:** Homem corpulento de meia-idade, pele morena clara, cabelo castanho-escuro muito curto com têmporas grisalhas, barba rala aparada e olhos pretos fundos. Veste casaco naval azul-escuro sem gola sobre camisa clara de linho e cordão de contas de osso no punho, parado num cais de pedra úmido sob névoa rasa.
+**Raça:** Humano dos Conventos
 **Voz:** Baixa, cansada e cortês; não levanta o tom nem quando anuncia coisa dura.
 **Gesto:** Corre o polegar pelas contas de osso no punho antes de responder.
 **Quer / Evita:** Abrir um abrigo fechado só pra gente do ofício / continuar enterrando aprendiz por susto de civil.
@@ -340,12 +363,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Fonte:** criação do jogo
 
 ## CON-CAN-kenjaku — Sogen Wakabayashi
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: SSS · região: Novo Mundo · coleção: CONVENTOS_CANON`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: SSS · região: Novo Mundo · coleção: CONVENTOS_CANON · raça: CON-RAC-01`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Colônia dos Jogos Sombrios)
 **Ilha:** Colônia dos Jogos Sombrios
 **Facção:** Usurpadores das Colônias
 **Classe e poder:** Estrategista/Mestre · Barreiras e corpos antigos
 **Aparência:** Mulher baixa e magra de idade indefinida, pele oliva marcada por sardas, cabelo castanho-claro raspado bem curto e um sinal escuro redondo perto da maçã do rosto esquerda. Veste capa de viagem cinza-ocre com bolsos forrados de barbante e cinto largo de couro gasto, apoiada numa coluna lascada de um mercado antigo sob garoa fria.
+**Raça:** Humano dos Conventos
 **Voz:** Simpática, curiosa e ferina; fala de desgraça alheia como quem testa isca nova no anzol.
 **Gesto:** Risca a pedra úmida com um pedaço de giz cinza enquanto faz perguntas.
 **Quer / Evita:** Ver que misturas estranhas brotam quando uma barreira rompe / deixar trabalho velho morrer pela metade.
@@ -356,12 +380,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Fonte:** criação do jogo
 
 ## CON-CAN-toge-inumaki — Kiyoshi Hanada
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · coleção: CONVENTOS_CANON`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · coleção: CONVENTOS_CANON · raça: CON-RAC-01`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Mosteiro do Véu Branco)
 **Ilha:** Mosteiro do Véu Branco
 **Facção:** Mosteiro Costeiro de Tókio
 **Classe e poder:** Especialista/Controle · Ordem de Garganta Fechada
 **Aparência:** Rapaz baixo e robusto de pele bronzeada, cabelo castanho-escuro cacheado curto e olhos castanhos vivos, usando uma máscara de pano azul-marinho lisa amarrada atrás da cabeça sobre camisa larga de pescador e cordão fino com apito de madeira no pescoço, encostado num muro de sal seco.
+**Raça:** Humano dos Conventos
 **Voz:** Fala apenas com termos soltos de cabo, vento e maré para não disparar a própria voz por acidente.
 **Gesto:** Dá dois toques leves no apito de madeira e assente com o queixo.
 **Quer / Evita:** Defender os colegas sem ferir ninguém com a voz / abrir a boca sem cuidado no meio da feira.
@@ -372,12 +397,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Fonte:** criação do jogo
 
 ## CON-CAN-hakari-kinji — Junpei Noda
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Grand Line · coleção: CONVENTOS_CANON`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Grand Line · coleção: CONVENTOS_CANON · raça: CON-RAC-01`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Porto de Shibuya Velha / Docas Clandestinas)
 **Ilha:** Porto de Shibuya Velha / Docas Clandestinas
 **Facção:** Independente (ex-Mosteiro)
 **Classe e poder:** Combatente/Brutamontes · Energia e aposta
 **Aparência:** Homem jovem magro e comprido de pele clara sardenta, cabelo ruivo-escuro em tranças curtas soltas, bigode fino e argola pequena de cobre na orelha esquerda. Veste colete listrado de taverna aberto sobre camiseta encardida e calça de lona enrolada na canela, rindo com um punhado de dados de osso na mão sob lanterna de óleo do armazém.
+**Raça:** Humano dos Conventos
 **Voz:** Alto, animado e abusado; vira qualquer enrascada numa rodada de mesa quente.
 **Gesto:** Sacode os dados de osso no punho fechado e estala a língua.
 **Quer / Evita:** Tocar sua casa de apostas longe do conselho / engolir ordem falsa de velho engravatado.
@@ -388,12 +414,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Fonte:** criação do jogo
 
 ## CON-CAN-choso — Hideo Tsutsui
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Novo Mundo · coleção: CONVENTOS_CANON`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Novo Mundo · coleção: CONVENTOS_CANON · raça: CON-RAC-01`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Colônia do Abismo Sul)
 **Ilha:** Colônia do Abismo Sul
 **Facção:** Errante aliado dos jovens
 **Classe e poder:** Combatente/Controle · Sangue Manipulado
 **Aparência:** Homem alto e ombrudo de pele parda, cabelo castanho-avermelhado solto até o ombro e rosto largo, com uma tatuagem de âncora pequena no pulso direito. Veste jaqueta pesada cinza-musgo abotoada até o peito e botas altas enlameadas, parado na esquina de uma rua de paralelepípedo úmido.
+**Raça:** Humano dos Conventos
 **Voz:** Grave, calmo e franco; puxa quase toda conversa de volta pros irmãos.
 **Gesto:** Aperta o pulso marcado contra a própria costela e fecha os olhos por um segundo.
 **Quer / Evita:** Manter os irmãos inteiros custe o que custar / ver alguém tratar os menores como isca.
@@ -404,12 +431,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Fonte:** criação do jogo
 
 ## CON-CAN-mei-mei — Tomoko Sagara
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Novo Mundo · coleção: CONVENTOS_CANON`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Novo Mundo · coleção: CONVENTOS_CANON · raça: CON-RAC-01`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Cais dos Amuletos Rotos)
 **Ilha:** Cais dos Amuletos Rotos
 **Facção:** Mercenários do Véu
 **Classe e poder:** Especialista/Estrategista · Corvos e machado
 **Aparência:** Mulher baixa e seca de pele dourada, cabelo preto curto com ondas bem presas atrás da orelha, olhos escuros miúdos e um lenço vinho dobrado no pescoço. Veste capa curta cor de mostarda sobre calça reforçada e carrega uma foice curta de cabo de freixo na cintura, sentada na mureta de um terraço de cais contando moedas num pano.
+**Raça:** Humano dos Conventos
 **Voz:** Educada, seca e de balcão; traduz favor, susto e amizade em preço redondo.
 **Gesto:** Alinha três moedas no pano dobrado sem parar de sorrir.
 **Quer / Evita:** Juntar caixa e nunca depender de porto alheio / trabalhar de graça por drama dos outros.
@@ -420,12 +448,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Fonte:** criação do jogo
 
 ## CON-CAN-nanako-e-mimiko — Yuka e Naoko
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: C · região: West Blue · coleção: CONVENTOS_CANON`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: C · região: West Blue · coleção: CONVENTOS_CANON · raça: CON-RAC-01`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Porto das Tiras de Papel)
 **Ilha:** Porto das Tiras de Papel
 **Facção:** Seguidoras de Geto
 **Classe e poder:** Especialistas/Apoio · Amuletos e registros
 **Aparência:** Duas irmãs parecidas de pele morena clara lado a lado: uma alta de cabelo castanho em rabo baixo vestindo blusão impermeável ocre com caderno de couro amarrado à cintura, e a outra menor de tranças pretas finas usando suéter verde-escuro com uma caixinha de latão pendurada no pescoço, sob toldo pingando chuva perto do trapiche.
+**Raça:** Humano dos Conventos
 **Voz:** Uma corta curto e reclama primeiro; a outra fala baixo e fecha a frase da irmã.
 **Gesto:** A mais nova encosta o ombro no braço da irmã sempre que alguém estranho chega perto.
 **Quer / Evita:** Seguir juntas honrando quem tirou as duas da rua / serem separadas ou virar piada de cais.
@@ -484,12 +513,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Fonte:** criação do jogo
 
 ## CON-CAN-uraume — Kazuha
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Novo Mundo · coleção: CONVENTOS_CANON`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Novo Mundo · coleção: CONVENTOS_CANON · raça: CON-RAC-01`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Colônia dos Jogos Sombrios)
 **Ilha:** Colônia dos Jogos Sombrios
 **Facção:** Servo do Rei das Maldições
 **Classe e poder:** Especialista/Controle · Gelo amaldiçoado
 **Aparência:** Pessoa de estatura média e porte firme, pele morena clara, cabelo preto liso preso num nó apertado na nuca e olhos castanhos frios. Veste jaqueta pesada cinza-azulada com gola de couro escuro e luvas de lã fina, segurando um pequeno braseiro apagado de cobre em pátio varrido por geada seca.
+**Raça:** Humano dos Conventos
 **Voz:** Fina, polida e gelada; trata quase todo mundo como bota suja na soleira.
 **Gesto:** Passa o dedo na borda apagada do braseiro sem levantar o rosto.
 **Quer / Evita:** Aplainar a rota pro antigo senhor / ouvir falta de jeito perto da mesa dele.
@@ -500,12 +530,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Fonte:** criação do jogo
 
 ## CON-CAN-kusakabe-atsuya — Manabu Ishikawa
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: West Blue · coleção: CONVENTOS_CANON`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: West Blue · coleção: CONVENTOS_CANON · raça: CON-RAC-01`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Mosteiro do Véu Branco)
 **Ilha:** Mosteiro do Véu Branco
 **Facção:** Mosteiro Costeiro de Tókio
 **Classe e poder:** Combatente/Espadachim · Domínio Simples
 **Aparência:** Homem baixo e atarracado, pele clara avermelhada de vento frio, cabelo grisalho curto e barba cheia aparada, com pequena marca de queimadura na sobrancelha. Veste casaco impermeável marrom-escuro com botões de madeira sobre camisa flanelada e leva espada de lâmina reta envolta em pano encerado a tiracolo num píer molhado.
+**Raça:** Humano dos Conventos
 **Voz:** Cansado, resmungão e honesto; vive dizendo que não paga pra arriscar, mas fica sempre na frente.
 **Gesto:** Solta um suspiro comprido e desamarra a ponta do pano encerado da bainha.
 **Quer / Evita:** Bater ponto inteiro no fim da semana / assistir aprendiz morrer por ordem torta.
@@ -516,12 +547,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Fonte:** criação do jogo
 
 ## CON-CAN-naoya-zenin — Shota Hasegawa
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Grand Line · coleção: CONVENTOS_CANON`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Grand Line · coleção: CONVENTOS_CANON · raça: CON-RAC-01`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Encosta do Sangue Seco)
 **Ilha:** Encosta do Sangue Seco
 **Facção:** Casa da Encosta Seca
 **Classe e poder:** Combatente/Duelista · Velocidade de projeção
 **Aparência:** Homem alto e ombrudo de pele pálida, cabelo preto encaracolado cortado rente, bigode fino aparado e olhar de tédio impaciente. Veste sobrecasaca vinho de gola dura com botões de latão e botas lustrosas de couro preto, segurando um chicote curto de guarda enrolado na mão esquerda num corredor de pedra lavada.
+**Raça:** Humano dos Conventos
 **Voz:** Afiada, impaciente e debochada; mede cada pessoa pelo berço e pelo passo.
 **Gesto:** Bate o cabo do chicote na palma aberta como quem apressa um criado.
 **Quer / Evita:** Tomar a cadeira principal do clã / ser passado pra trás por quem sempre olhou de cima.
@@ -532,12 +564,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Fonte:** criação do jogo
 
 ## CON-CAN-utahime-iori — Keiko Nishida
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · coleção: CONVENTOS_CANON`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · coleção: CONVENTOS_CANON · raça: CON-RAC-01`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Capela das Escadas de Ferro)
 **Ilha:** Capela das Escadas de Ferro
 **Facção:** Colégio do Sino Calado
 **Classe e poder:** Especialista/Suporte · Canto de reforço
 **Aparência:** Mulher alta e magra de pele clara, cabelo castanho-escuro na altura dos ombros solto sob um lenço azul-claro amarrado na testa e olhos firmes. Veste casaco de lã cinza sobre saia comprida azul-petróleo e carrega uma sineta de latão presa ao cinto diante de degraus gastos pela maresia.
+**Raça:** Humano dos Conventos
 **Voz:** Dedicada, séria e pavio curto quando veterano vem atrapalhar a hora marcada.
 **Gesto:** Segura a sineta de latão parada com os dedos pra não tocar fora do tempo.
 **Quer / Evita:** Trazer as alunas vivas de volta à capela / aguentar brincadeira fora de hora no serviço.
@@ -548,12 +581,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Fonte:** criação do jogo
 
 ## CON-CAN-shoko-ieiri — Haruna Takahashi
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · coleção: CONVENTOS_CANON`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · coleção: CONVENTOS_CANON · raça: CON-RAC-01`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Mosteiro do Véu Branco)
 **Ilha:** Mosteiro do Véu Branco
 **Facção:** Mosteiro Costeiro de Tókio
 **Classe e poder:** Médico/Suporte · Inversão de Pulso e Sutura
 **Aparência:** Mulher robusta de meia-idade, pele morena queimada de sol, cabelo preto curto com alguns fios brancos e óculos de leitura pendurados por cordão no pescoço. Veste avental de lona crua manchado de iodo sobre blusa verde-oliva de mangas dobradas, anotando num bloco perto de prateleiras de ervas secas e jarros de vinagre.
+**Raça:** Humano dos Conventos
 **Voz:** Seca, bem-humorada na azedume e sem paciência pra choro; fala rápido enquanto dá ponto.
 **Gesto:** Empurra os óculos pro peito e aponta o banco de madeira sem levantar a cabeça.
 **Quer / Evita:** Segurar o estoque de atadura e os garotos de pé / costurar a mesma teimosia toda semana.
@@ -564,12 +598,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Fonte:** criação do jogo
 
 ## CON-CAN-hiromi-higuruma — Tetsuya Sugiyama
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Novo Mundo · coleção: CONVENTOS_CANON`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Novo Mundo · coleção: CONVENTOS_CANON · raça: CON-RAC-01`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Colônia dos Jogos Sombrios)
 **Ilha:** Colônia dos Jogos Sombrios
 **Facção:** Independente nas Colônias
 **Classe e poder:** Estrategista/Combatente · Julgamento e martelo
 **Aparência:** Homem atarracado de pele clara pálida, cabeça raspada dos lados com cabelo castanho curto em cima, bigode grosso grisalho e olhar firme. Veste sobretudo de feltro azul-marinho com lapelas largas e colete de linho abotoado, levando um maço curto de madeira escura preso à correia de couro num pátio de ladrilhos úmidos.
+**Raça:** Humano dos Conventos
 **Voz:** Calmo, bem articulado e direto; enxerga furo em qualquer justificativa de balcão.
 **Gesto:** Encosta a palma na alça do maço de madeira enquanto escuta o relato.
 **Quer / Evita:** Fazer a balança valer igual pra pobre e capitão rico / engolir sentença comprada.
@@ -580,12 +615,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Fonte:** criação do jogo
 
 ## CON-CAN-hajime-kashimo — Ryoichi Katsura
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Novo Mundo · coleção: CONVENTOS_CANON`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · região: Novo Mundo · coleção: CONVENTOS_CANON · raça: CON-RAC-01`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Colônia dos Jogos Sombrios)
 **Ilha:** Colônia dos Jogos Sombrios
 **Facção:** Combatente errante
 **Classe e poder:** Combatente/Duelista · Descarga elétrica
 **Aparência:** Homem alto e seco de pele bronzeada, cabelo grisalho espetado bem curto com costeletas grossas e sorriso seco de canto. Veste casaco curto de lona cor de grafite sem mangas sobre calça larga de algodão cru e segura um arpão sem ponta de cobre batido num cais ventoso de madeira gasta.
+**Raça:** Humano dos Conventos
 **Voz:** Curto, inquieto e ávido; corta papo de política pra achar quem bate forte.
 **Gesto:** Gira o arpão de cobre nos dedos fazendo o ar chiar baixinho.
 **Quer / Evita:** Topar com alguém que force todo o seu fôlego / desperdiçar tarde com fraco.
@@ -596,12 +632,13 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Fonte:** criação do jogo
 
 ## CON-CAN-tengen — Yorimasa
-`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: SSS · região: Grand Line · coleção: CONVENTOS_CANON`
+`original: sim · cultura: Conventos de Barreiras (Jujutsu) · rank: SSS · região: Grand Line · coleção: CONVENTOS_CANON · raça: CON-RAC-01`
 **Cultura e subcultura:** Conventos de Barreiras (Jujutsu) (Ilhota das Tumbas Yorimasa)
 **Ilha:** Ilhota das Tumbas Yorimasa
 **Facção:** Clero das Tumbas e Guardiões
 **Classe e poder:** Guardião/Mestre · Barreiras mundiais
 **Aparência:** Figura encurvada e baixa vestindo manto de estopa cinzenta cheio de sinetes de barro cozido, pele seca como cortiça velha e barba fina que desce até a cintura, sentada sob arcos de pedra cobertos de salitre e raízes secas iluminadas por lampiões de óleo.
+**Raça:** Humano dos Conventos
 **Voz:** Baixa, pausada e de eco leve; fala por imagem de nó de corda, raiz velha e comporta.
 **Gesto:** Ajeita um sinete de barro solto no colo antes de falar.
 **Quer / Evita:** Manter de pé o trançado das grandes barreiras / deixar usurpador cavar o fundo.
@@ -612,9 +649,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 **Fonte:** criação do jogo
 
 ## CON-ORG-01 — Miyo Costura
-`idade: 31 · cultura: Conventos de Barreiras (Jujutsu) · rank: D · região: West Blue · profissão: Confeccionadora de tiras e papel ritual · coleção: CONVENTOS_ORIGINAIS`
+`idade: 31 · cultura: Conventos de Barreiras (Jujutsu) · rank: D · região: West Blue · profissão: Confeccionadora de tiras e papel ritual · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Confeccionadora de tiras e papel ritual · Porto das Tiras de Papel (West Blue)
 **Aparência:** Mulher baixa e calma de pele clara, cabelo preto curto preso com fita vermelha e olhos atentos. Veste avental creme longo sobre camisa escura e calça confortável, dobrando tiras espessas de papel em bancada clara perto de uma janela molhada de garoa.
+**Raça:** Humano dos Conventos
 **Voz:** Prática e atenciosa; ensina o nó certo para cada tipo de porta.
 **Gesto:** Passa o dedo na dobra do papel para deixá-la reta.
 **Quer / Evita:** Fazer tiras que segurem chuva forte / faltar cola de arroz.
@@ -624,9 +662,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Dá pacotes de papel reserva para famílias pobres do bairro.
 
 ## CON-ORG-02 — Kenta Balde
-`idade: 13 · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · região: West Blue · profissão: Aprendiz de limpeza de pátio · coleção: CONVENTOS_ORIGINAIS`
+`idade: 13 · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · região: West Blue · profissão: Aprendiz de limpeza de pátio · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Aprendiz de limpeza de pátio · Mosteiro do Véu Branco (West Blue)
 **Aparência:** Menino magro de pele clara, cabelo castanho espetado e sorriso aberto cheio de sardas leves. Veste camisa clara simples comum, calça escura dobrada e sapatos leves, segurando um esfregão de madeira num corredor calmo sob luz de manhã.
+**Raça:** Humano dos Conventos
 **Voz:** Alegre e distraído; faz mil perguntas sobre maldições pequenas.
 **Gesto:** Apoia o queixo no cabo da vassoura olhando as nuvens.
 **Quer / Evita:** Virar exorcista sério um dia / deixar o balde cair na escada.
@@ -636,9 +675,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Anota em caderno gasto as histórias que os professores tentam esconder.
 
 ## CON-ORG-03 — Soraia Badalo
-`idade: 47 · cultura: Conventos de Barreiras (Jujutsu) · rank: C · região: West Blue · profissão: Sacristã e guardiã dos sinos · coleção: CONVENTOS_ORIGINAIS`
+`idade: 47 · cultura: Conventos de Barreiras (Jujutsu) · rank: C · região: West Blue · profissão: Sacristã e guardiã dos sinos · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Sacristã e guardiã dos sinos · Capela das Escadas de Ferro (West Blue)
 **Aparência:** Mulher alta de pele morena clara, cabelo castanho com fios grisalhos em coque firme e olhar sereno cansado. Veste túnica cinza comprida com faixa bordô simples e carrega chave de cobre presa à cintura diante de grandes sinos de bronze escuro.
+**Raça:** Humano dos Conventos
 **Voz:** Firme e pontual; regula o bairro inteiro pela hora do sino.
 **Gesto:** Passa o pano seco na beira do bronze antes de conversar.
 **Quer / Evita:** Trocar as cordas gastas da torre / perder a hora do recolher.
@@ -648,9 +688,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Mantém o livro de batismos antigos escondido sob o altar.
 
 ## CON-ORG-04 — Daisuke Laje
-`idade: 54 · cultura: Conventos de Barreiras (Jujutsu) · rank: D · região: West Blue · profissão: Mestre pedreiro de tumbas · coleção: CONVENTOS_ORIGINAIS`
+`idade: 54 · cultura: Conventos de Barreiras (Jujutsu) · rank: D · região: West Blue · profissão: Mestre pedreiro de tumbas · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Mestre pedreiro de tumbas · Cais do Boneco de Pedra (West Blue)
 **Aparência:** Homem sólido de pele parda, barba grisalha curta e mãos marcadas de pó cinzento. Veste camisa grossa marrom, colete de lona e botas gastas, encostado em grande bloco de pedra lisa cinza com cinzel preso ao cinto.
+**Raça:** Humano dos Conventos
 **Voz:** Rude por fora e justo por dentro; não aceita pedra rachada.
 **Gesto:** Bate com o cabo do cinzel para testar o som da rocha.
 **Quer / Evita:** Reforçar as muretas do cais antes da estação cheia / ver obra mal feita.
@@ -660,9 +701,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Gravou discretamente o nome de marinheiros sem parentes na parede lateral.
 
 ## CON-ORG-05 — Nadia Incenso
-`idade: 29 · cultura: Conventos de Barreiras (Jujutsu) · rank: C · região: West Blue · profissão: Boticária de incensos e ervas · coleção: CONVENTOS_ORIGINAIS`
+`idade: 29 · cultura: Conventos de Barreiras (Jujutsu) · rank: C · região: West Blue · profissão: Boticária de incensos e ervas · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Boticária de incensos e ervas · Porto das Tiras de Papel (West Blue)
 **Aparência:** Mulher esguia de pele clara, cabelo castanho ondulado preso baixo e avental verde escuro cheio de saquinhos pequenos. Veste blusa clara simples e botas curtas, amarrando varetas de incenso de pinho sobre mesa rústica iluminada por vela quente.
+**Raça:** Humano dos Conventos
 **Voz:** Tranquila e didática; conhece o cheiro de cada praga leve.
 **Gesto:** Abre uma tampinha e cheira antes de dar o preço.
 **Quer / Evita:** Comprar pinho seco do norte / perder cliente para vendedor enganoso.
@@ -672,9 +714,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Distribui sachês de sal grosso às viúvas do cais.
 
 ## CON-ORG-06 — Júlio Vela-Fina
-`idade: 65 · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · região: West Blue · profissão: Fabricante de velas escuras · coleção: CONVENTOS_ORIGINAIS`
+`idade: 65 · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · região: West Blue · profissão: Fabricante de velas escuras · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Fabricante de velas escuras · Porto de Shibuya Velha (West Blue)
 **Aparência:** Senhor magro de pele clara, bigode branco caído e óculos pequenos de aro fino. Veste colete cinzento sobre camisa branca gasta e avental manchado de cera amarelada, segurando uma forma de lata com pavios pendurados sob luz suave.
+**Raça:** Humano dos Conventos
 **Voz:** Manso e saudoso; lembra de quando a praça ficava cheia à noite.
 **Gesto:** Limpa pingo de cera seca do polegar enquanto conversa.
 **Quer / Evita:** Reabrir o comércio da rua antiga / fechar a porta por medo.
@@ -684,9 +727,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Guarda velas grossas de emergência para abrigar vizinhos quando a luz cai.
 
 ## CON-ORG-07 — Aya Lanterna-Curta
-`idade: 24 · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · profissão: Auxiliar levantadora de cortina · coleção: CONVENTOS_ORIGINAIS`
+`idade: 24 · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · profissão: Auxiliar levantadora de cortina · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Auxiliar levantadora de cortina · Mosteiro do Véu Branco (West Blue)
 **Aparência:** Jovem adulta alta de pele clara, cabelo preto curto liso e olhar cansado mas determinado. Veste terno escuro ajustado de auxiliar e sapatos baixos confortáveis, segurando uma prancheta de ronda perto de um portão discreto sob nuvens claras.
+**Raça:** Humano dos Conventos
 **Voz:** Profissional e objetiva; sempre aponta a rota de fuga primeiro.
 **Gesto:** Confere o relógio de pulso antes de encerrar cada frase.
 **Quer / Evita:** Reduzir o número de baixas de civis / chegar atrasada num chamado.
@@ -696,9 +740,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Anota os pedidos ignorados pelo conselho num caderno pessoal.
 
 ## CON-ORG-08 — Rômulo Cordão
-`idade: 39 · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: West Blue · profissão: Sargento de perímetro · coleção: CONVENTOS_ORIGINAIS`
+`idade: 39 · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: West Blue · profissão: Sargento de perímetro · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Sargento de perímetro · Cratera de Shibuya (West Blue)
 **Aparência:** Homem largo de pele parda, cabelo preto curto grisalho nas têmporas e cicatriz discreta na testa. Veste capa impermeável cinza sobre uniforme escuro reforçado e botas pesadas, segurando uma corda guia firme diante de rua afundada cercada por neblina baixa.
+**Raça:** Humano dos Conventos
 **Voz:** Sério e protetor; não deixa curioso passar por vaidade.
 **Gesto:** Estica a corda de guia com as duas mãos antes de responder.
 **Quer / Evita:** Manter a linha externa inteira / ver alguém entrar sem sinal.
@@ -708,9 +753,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Já resgatou três civis perdidos depois do toque de recolher.
 
 ## CON-ORG-09 — Taís Lacre
-`idade: 33 · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · profissão: Inspetora de baús portuários · coleção: CONVENTOS_ORIGINAIS`
+`idade: 33 · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · profissão: Inspetora de baús portuários · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Inspetora de baús portuários · Porto de Shibuya Velha (West Blue)
 **Aparência:** Mulher ágil de pele morena, cabelo preto cacheado preso com faixa simples e expressão desconfiada. Veste jaqueta azul-marinho curta, cinto de couro e luvas grossas de lona, examinando um baú escuro com selo de cera junto a docas úmidas.
+**Raça:** Humano dos Conventos
 **Voz:** Rápida e certeira; percebe mentira só pelo peso da caixa.
 **Gesto:** Bate duas vezes no tampo do baú ouvindo se está oco.
 **Quer / Evita:** Evitar fuga de relíquia ruim / deixar passar contrabando perigoso.
@@ -720,9 +766,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Deixou de denunciar um carregamento de remédios civis sem imposto.
 
 ## CON-ORG-10 — Pedro Cais-Seco
-`idade: 52 · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · região: West Blue · profissão: Barqueiro noturno · coleção: CONVENTOS_ORIGINAIS`
+`idade: 52 · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · região: West Blue · profissão: Barqueiro noturno · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Barqueiro noturno · Porto das Tiras de Papel (West Blue)
 **Aparência:** Homem robusto de pele bronzeada, cabelo castanho ralo e chapéu gasto de feltro escuro. Veste casaco impermeável verde-escuro e cachecol cinzento, apoiando um remo curto no cais silencioso com pequenas ondas escuras ao fundo.
+**Raça:** Humano dos Conventos
 **Voz:** Fala baixo por hábito e nunca assobia depois do anoitecer.
 **Gesto:** Bate na madeira do bote três vezes antes de soltar a amarra.
 **Quer / Evita:** Comprar óleo limpo para a lanterna / levar passageiro sem aviso.
@@ -732,9 +779,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Devolveu pertences achados na neblina sem cobrar recompensa.
 
 ## CON-ORG-11 — Fumiko Tinta-Fina
-`idade: 41 · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · profissão: Calígrafa de amuletos · coleção: CONVENTOS_ORIGINAIS`
+`idade: 41 · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: West Blue · profissão: Calígrafa de amuletos · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Calígrafa de amuletos · Santuário de Kamo (West Blue)
 **Aparência:** Mulher serena de pele clara, cabelo preto liso muito preso e dedos manchados de vermelho-escuro. Veste quimono discreto bege com borda bordô, apoiando um pincel fino sobre papel grosso numa mesa baixa iluminada por sol manso.
+**Raça:** Humano dos Conventos
 **Voz:** Metódica e cortês; repete que traço torto invalida o selo.
 **Gesto:** Passa a ponta do pincel no prato de pedra sem pressa.
 **Quer / Evita:** Aperfeiçoar papel contra maresia / ver falsificação barata no cais.
@@ -744,9 +792,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Ensina leitura de graça para crianças das famílias serventes.
 
 ## CON-ORG-12 — Gorozaemon Pincel
-`idade: 72 · cultura: Conventos de Barreiras (Jujutsu) · rank: C · região: West Blue · profissão: Ancião guarda-arquivo · coleção: CONVENTOS_ORIGINAIS`
+`idade: 72 · cultura: Conventos de Barreiras (Jujutsu) · rank: C · região: West Blue · profissão: Ancião guarda-arquivo · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Ancião guarda-arquivo · Santuário de Kamo (West Blue)
 **Aparência:** Idoso magro de pele clara enrugada, sobrancelhas brancas longas e costas levemente curvas. Veste túnica cinza escura comprida com cinto largo, apoiando uma mão trêmula sobre uma estante cheia de livros velhos amarrados em barbante claro.
+**Raça:** Humano dos Conventos
 **Voz:** Lento e lúcido; solta pistas antigas no meio de histórias simples.
 **Gesto:** Puxa o ar devagar fechando os olhos para recordar nomes.
 **Quer / Evita:** Preservar relatos verdadeiros das três casas / ver tudo queimado por orgulho.
@@ -756,9 +805,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Esconde uma folha provando um antigo acordo quebrado pelo conselho.
 
 ## CON-ORG-13 — Sueli Pano-Branco
-`idade: 27 · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · região: West Blue · profissão: Costureira de uniformes · coleção: CONVENTOS_ORIGINAIS`
+`idade: 27 · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · região: West Blue · profissão: Costureira de uniformes · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Costureira de uniformes · Capela das Escadas de Ferro (West Blue)
 **Aparência:** Jovem adulta de pele parda, cabelo preto preso em trança única e fita métrica pendurada no pescoço. Veste blusa clara limpa e saia longa cinza, segurando tesoura pequena em oficina clara cheia de rolos de tecido escuro.
+**Raça:** Humano dos Conventos
 **Voz:** Simpática e observadora; repara onde cada aluno rasga a manga.
 **Gesto:** Ajeita a agulha na almofada antes de sorrir.
 **Quer / Evita:** Comprar tecido grosso mais leve / perder fregueses para a capital.
@@ -768,9 +818,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Faz remendos gratuitos para aprendizes que chegam sem nada.
 
 ## CON-ORG-14 — Eremita Haruto
-`idade: 60 · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Grand Line · profissão: Monge carregador de velas · coleção: CONVENTOS_ORIGINAIS`
+`idade: 60 · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Grand Line · profissão: Monge carregador de velas · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Monge carregador de velas · Ilhota das Tumbas Yorimasa (Grand Line)
 **Aparência:** Homem calvo de pele clara, olhos baixos serenos e mãos calejadas de segurar pedra fria. Veste hábito cinza simples sem enfeite e sandálias de palha, carregando duas velas grossas acesas junto a colunas brancas antigas silenciosas.
+**Raça:** Humano dos Conventos
 **Voz:** Fala muito pouco; frases curtas que parecem ecoar na laje.
 **Gesto:** Inclina a cabeça calmamente sem mover os braços.
 **Quer / Evita:** Manter as velas acesas durante toda a vigília / quebrar voto de silêncio.
@@ -780,9 +831,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Sabe quais escadas inferiores continuam abertas em maré alta.
 
 ## CON-ORG-15 — Reiko Giz-Branco
-`idade: 36 · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Grand Line · profissão: Arquiteta de círculos de barreira · coleção: CONVENTOS_ORIGINAIS`
+`idade: 36 · cultura: Conventos de Barreiras (Jujutsu) · rank: S · região: Grand Line · profissão: Arquiteta de círculos de barreira · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Arquiteta de círculos de barreira · Tumbas da Estrela Caída (Grand Line)
 **Aparência:** Mulher alta e esguia de pele clara, cabelo preto preso curto atrás e olhos frios concentrados. Veste túnica azul-escura reforçada com cinto cheio de bastões de giz claro, ajoelhada junto a linhas brancas geométricas sobre piso frio de pedra.
+**Raça:** Humano dos Conventos
 **Voz:** Analítica e incisiva; corrige qualquer erro de ângulo na hora.
 **Gesto:** Risca uma pequena cruz imaginária no ar enquanto explica.
 **Quer / Evita:** Sustentar a câmara funda estável / deixar rachadura virar queda.
@@ -792,9 +844,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Sabe de uma saída lateral que o conselho nunca mapeou.
 
 ## CON-ORG-16 — Kenzo Aço-Cego
-`idade: 49 · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Grand Line · profissão: Ferreiro de correntes rituais · coleção: CONVENTOS_ORIGINAIS`
+`idade: 49 · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Grand Line · profissão: Ferreiro de correntes rituais · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Ferreiro de correntes rituais · Encosta do Sangue Seco (Grand Line)
 **Aparência:** Homem musculoso de pele bronzeada, cabelo grisalho curto e barba espessa aparada. Veste avental escuro de couro grosso sobre camisa clara enrolada, segurando uma pinça comprida diante de elos escuros descansando sobre bigorna pesada.
+**Raça:** Humano dos Conventos
 **Voz:** Seco e orgulhoso; julga guerreiro pela forma como cuida da arma.
 **Gesto:** Bate duas vezes na bigorna ouvindo o timbre.
 **Quer / Evita:** Forjar elos que durem gerações / ver arma boa nas mãos erradas.
@@ -804,9 +857,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Recusou forjar uma lança para um lorde cruel do próprio clã.
 
 ## CON-ORG-17 — Lígia Sino-Claro
-`idade: 16 · cultura: Conventos de Barreiras (Jujutsu) · rank: C · região: West Blue · profissão: Aprendiz de arqueira ritual · coleção: CONVENTOS_ORIGINAIS`
+`idade: 16 · cultura: Conventos de Barreiras (Jujutsu) · rank: C · região: West Blue · profissão: Aprendiz de arqueira ritual · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Aprendiz de arqueira ritual · Capela das Escadas de Ferro (West Blue)
 **Aparência:** Adolescente de pele clara, cabelo castanho liso em rabo alto e olhos atentos. Veste uniforme escuro simples comum, braçadeira leve de couro e sandálias de pano, segurando um arco de madeira pálida diante de jardim de pinheiros ao sol da manhã.
+**Raça:** Humano dos Conventos
 **Voz:** Determinada e honesta; treina cedo antes de todo mundo acordar.
 **Gesto:** Encosta a ponta da flecha na palma conferindo as penas.
 **Quer / Evita:** Acertar alvo em movimento sob vento forte / decepcionar a mestra.
@@ -816,9 +870,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Troca cartas com uma prima que mora longe no East Blue.
 
 ## CON-ORG-18 — Beto Farol-Baixo
-`idade: 38 · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: Grand Line · profissão: Vigia de balsa no escolho · coleção: CONVENTOS_ORIGINAIS`
+`idade: 38 · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: Grand Line · profissão: Vigia de balsa no escolho · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Vigia de balsa no escolho · Escolho dos Sete Selos (Grand Line)
 **Aparência:** Homem forte de pele morena, cabelo preto curto e capa impermeável gasta. Usa botas altas e cinto com lanterna fechada esverdeada, apoiando uma mão na pedra molhada cercada por ondas pesadas sob céu cinzento.
+**Raça:** Humano dos Conventos
 **Voz:** Franco e atento ao relógio das ondas; não tolera bebida em serviço.
 **Gesto:** Bate o cabo da lanterna na pedra antes de falar.
 **Quer / Evita:** Manter os sete pilares acesos / deixar barco intruso furar a quarentena.
@@ -828,9 +883,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Guiou um pescador assustado até o canal limpo sem cobrar.
 
 ## CON-ORG-19 — Yuki Sal-Grosso
-`idade: 25 · cultura: Conventos de Barreiras (Jujutsu) · rank: D · região: Novo Mundo · profissão: Vendedora de sal e proteção · coleção: CONVENTOS_ORIGINAIS`
+`idade: 25 · cultura: Conventos de Barreiras (Jujutsu) · rank: D · região: Novo Mundo · profissão: Vendedora de sal e proteção · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Vendedora de sal e proteção · Cais dos Amuletos Rotos (Novo Mundo)
 **Aparência:** Jovem adulta de pele clara, cabelo castanho curto preso por lenço escuro e olhar esperto cansado. Veste blusa simples azul-escura, avental largo e botas firmes, amarrando pequenos sacos claros de estopa em barraca simples sob lanterna vermelha.
+**Raça:** Humano dos Conventos
 **Voz:** Rápida e sarcástica; vende caro mas avisa quando o produto é simples.
 **Gesto:** Sacode um saco pequeno para mostrar o peso do sal.
 **Quer / Evita:** Juntar dinheiro para sair do cais / cair em golpe de corretor grande.
@@ -840,9 +896,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Marca com linha azul os compradores honestos para não vender coisa falsa.
 
 ## CON-ORG-20 — Vítor Escambo
-`idade: 44 · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: Novo Mundo · profissão: Leiloeiro discreto · coleção: CONVENTOS_ORIGINAIS`
+`idade: 44 · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: Novo Mundo · profissão: Leiloeiro discreto · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Leiloeiro discreto · Cais dos Amuletos Rotos (Novo Mundo)
 **Aparência:** Homem esguio de pele clara, cabelo escuro penteado para trás, cavanhaque fino e sorriso calmo calculado. Veste casaco longo cinza bem cortado, luvas escuras e segura um caderno pequeno diante de galpões iluminados na garoa.
+**Raça:** Humano dos Conventos
 **Voz:** Polido e escorregadio; sempre deixa saída aberta na frase.
 **Gesto:** Bate o caderno fechado duas vezes sobre a palma aberta.
 **Quer / Evita:** Fechar vendas limpas sem atrair a polícia / abrir caixa errada.
@@ -852,9 +909,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Mantém metade do dinheiro escondido em outra ilha para ajudar a filha.
 
 ## CON-ORG-21 — Célio Coruja
-`idade: 53 · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Novo Mundo · profissão: Coletor de relíquias antigas · coleção: CONVENTOS_ORIGINAIS`
+`idade: 53 · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Novo Mundo · profissão: Coletor de relíquias antigas · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Coletor de relíquias antigas · Colônia do Abismo Sul (Novo Mundo)
 **Aparência:** Homem magro de pele bronzeada, óculos escuros redondos finos e chapéu gasto escuro. Veste sobretudo marrom cheio de bolsos e botas fortes, examinando um objeto embrulhado em pano claro diante de prédios velhos sob céu cinzento.
+**Raça:** Humano dos Conventos
 **Voz:** Cético e observador; desconfia até do próprio comprador.
 **Gesto:** Erga uma ponta do pano com extremo cuidado usando luvas.
 **Quer / Evita:** Recuperar registros perdidos de antes da queda / desperdiçar viagem.
@@ -864,9 +922,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Deixou peças perigosas enterradas para evitar que caíssem em guerra.
 
 ## CON-ORG-22 — Nara Flor-de-Cinza
-`idade: 29 · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Novo Mundo · profissão: Exorcista errante · coleção: CONVENTOS_ORIGINAIS`
+`idade: 29 · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Novo Mundo · profissão: Exorcista errante · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Exorcista errante · Colônia do Abismo Sul (Novo Mundo)
 **Aparência:** Mulher alta de pele negra, cabelo crespo preso em tranças altas e cicatriz fina no antebraço. Veste jaqueta escura reforçada com faixa branca e carrega um bastão curto enrolado em tiras claras sob chuva morna.
+**Raça:** Humano dos Conventos
 **Voz:** Calma e dura; não faz discurso quando basta um passo firme.
 **Gesto:** Dá uma volta curta na fita do pulso antes de responder.
 **Quer / Evita:** Libertar civis presos nas colônias / repetir erros do alto conselho.
@@ -876,9 +935,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Ajudou famílias comuns a atravessar a borda sem cobrar nada.
 
 ## CON-ORG-23 — Hélio Sombra-Mansa
-`idade: 35 · cultura: Conventos de Barreiras (Jujutsu) · rank: C · região: West Blue · profissão: Guia de vielas e fugas · coleção: CONVENTOS_ORIGINAIS`
+`idade: 35 · cultura: Conventos de Barreiras (Jujutsu) · rank: C · região: West Blue · profissão: Guia de vielas e fugas · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Guia de vielas e fugas · Porto de Shibuya Velha (West Blue)
 **Aparência:** Homem magro de pele clara, cabelo preto desalinhado e olhar vivo atento. Veste casaco verde gasto sobre camisa clara e tênis escuros simples, encostado em parede de tijolo úmido sob luz amarelada de poste.
+**Raça:** Humano dos Conventos
 **Voz:** Rápido e econômico; fala sempre olhando o fim da rua.
 **Gesto:** Faz sinal discreto com o polegar apontando a esquina.
 **Quer / Evita:** Achar saída segura para quem foge de surto / ficar encurralado.
@@ -888,9 +948,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Deixou giz marcado nas esquinas para orientar crianças no escuro.
 
 ## CON-ORG-24 — Soraia Fita-Azul
-`idade: 19 · cultura: Conventos de Barreiras (Jujutsu) · rank: C · região: Grand Line · profissão: Mensageira de recados lacrados · coleção: CONVENTOS_ORIGINAIS`
+`idade: 19 · cultura: Conventos de Barreiras (Jujutsu) · rank: C · região: Grand Line · profissão: Mensageira de recados lacrados · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Mensageira de recados lacrados · Mirante dos Sinos Mudos (Grand Line)
 **Aparência:** Jovem ágil de pele clara, cabelo azulado escuro curto preso por fita simples e sorriso reservado. Veste túnica leve cinza com bolsa cruzada impermeável e sandálias baixas, em pé perto de um corrimão de pedra diante do mar aberto.
+**Raça:** Humano dos Conventos
 **Voz:** Rápida e discreta; nunca lê o que leva dentro da bolsa.
 **Gesto:** Ajusta a alça da bolsa cruzada antes de saudar.
 **Quer / Evita:** Entregar malote intacto / atrasar aviso entre dois portos.
@@ -900,9 +961,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Carrega bilhetes de famílias separadas escondidos no forro.
 
 ## CON-ORG-25 — Koji Mirante
-`idade: 58 · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: Grand Line · profissão: Vigia dos sinos mudos · coleção: CONVENTOS_ORIGINAIS`
+`idade: 58 · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: Grand Line · profissão: Vigia dos sinos mudos · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Vigia dos sinos mudos · Mirante dos Sinos Mudos (Grand Line)
 **Aparência:** Homem largo de pele curtida pelo vento, barba branca aparada e olhos cinzentos calmos. Veste capa grossa azul-escura sobre roupa simples e luvas de couro, apoiando a mão num sino antigo sem badalo sobre o oceano aberto.
+**Raça:** Humano dos Conventos
 **Voz:** Pausado e sereno; conta o humor do mar pela direção das nuvens.
 **Gesto:** Toca levemente o metal do sino para sentir se vibra.
 **Quer / Evita:** Notar qualquer barco chegando antes da bruma / dormir em turno ruim.
@@ -912,9 +974,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Percebeu a queda de uma barreira distante só pela mudança no vento.
 
 ## CON-ORG-26 — Tânia Lona-Fina
-`idade: 32 · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · região: Grand Line · profissão: Costureira de velas escuras · coleção: CONVENTOS_ORIGINAIS`
+`idade: 32 · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · região: Grand Line · profissão: Costureira de velas escuras · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Costureira de velas escuras · Porto do Infinito Calado (Grand Line)
 **Aparência:** Mulher de estatura média e pele morena clara, cabelo castanho em coque baixo e dedal de latão no dedo. Veste blusa simples clara e avental pesado escuro, costurando uma lona cinzenta grossa sob teto de madeira ao som do mar.
+**Raça:** Humano dos Conventos
 **Voz:** Direta e paciente; cobra justiça no preço do linho.
 **Gesto:** Enfia a agulha na lona e ergue o olhar atento.
 **Quer / Evita:** Fazer velas que não estalem no nevoeiro / faltar linha grossa.
@@ -924,9 +987,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Doa retalhos limpos para forrar casacos de vigias novatos.
 
 ## CON-ORG-27 — Otávio Cripta
-`idade: 46 · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Grand Line · profissão: Guardião de acesso restrito · coleção: CONVENTOS_ORIGINAIS`
+`idade: 46 · cultura: Conventos de Barreiras (Jujutsu) · rank: A · região: Grand Line · profissão: Guardião de acesso restrito · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Guardião de acesso restrito · Ilha do Altar dos Dedos Selados (Grand Line)
 **Aparência:** Homem robusto de pele parda, cabelo preto raspado e olhar severo firme. Veste túnica escura reforçada com braçadeiras metálicas simples e chave pesada na cintura, parado diante de portão de ferro grosso sob nuvens carregadas.
+**Raça:** Humano dos Conventos
 **Voz:** Duro e breve; não discute com gente curiosa.
 **Gesto:** Apoia o punho cerrado no portão fechado antes de responder.
 **Quer / Evita:** Manter a cripta lacrada / deixar relíquia cair na mão de ladrões.
@@ -936,9 +1000,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Recusou suborno alto de dois corretores no inverno passado.
 
 ## CON-ORG-28 — Lina Pátio-Cinza
-`idade: 12 · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · região: West Blue · profissão: Menina desenhista de giz · coleção: CONVENTOS_ORIGINAIS`
+`idade: 12 · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · região: West Blue · profissão: Menina desenhista de giz · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Menina desenhista de giz · Mosteiro do Véu Branco (West Blue)
 **Aparência:** Menina miúda de pele clara, cabelo preto curto em dois grampos simples e sorriso tranquilo. Veste vestido simples azul-claro comum com suéter cinza e sapatos baixos, segurando pequenos pedaços de giz colorido sobre lajes secas no sol da tarde.
+**Raça:** Humano dos Conventos
 **Voz:** Calada e imaginativa; copia círculos de pedra como brincadeira.
 **Gesto:** Esconde o giz no bolso e observa os visitantes com curiosidade.
 **Quer / Evita:** Fazer um desenho bonito sem apagar na chuva / levar bronca por riscar a escada.
@@ -948,9 +1013,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Mostrou a uma noviça onde uma linha branca antiga estava apagando.
 
 ## CON-ORG-29 — Fábio Escada-Alta
-`idade: 30 · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · região: West Blue · profissão: Carregador de mantimentos · coleção: CONVENTOS_ORIGINAIS`
+`idade: 30 · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · região: West Blue · profissão: Carregador de mantimentos · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Carregador de mantimentos · Capela das Escadas de Ferro (West Blue)
 **Aparência:** Homem forte de pele clara, cabelo castanho curto suado e sorriso simples. Veste camisa clara enrolada, calça grossa e sapatos firmes, apoiando um saco de farinha no ombro junto a degraus largos cercados de árvores verdes.
+**Raça:** Humano dos Conventos
 **Voz:** Bem-humorado e cansado; faz piada da própria subida todo dia.
 **Gesto:** Ajeita o saco no ombro e solta um riso curto.
 **Quer / Evita:** Juntar moeda para comprar um burro de carga / torcer o pé na escada.
@@ -960,9 +1026,10 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 [mestre] **Segredo:** Leva frutas extras escondidas para os idosos da torre alta.
 
 ## CON-ORG-30 — Júlia Brasa-Calma
-`idade: 42 · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: Grand Line · profissão: Fiscal de barco de resgate · coleção: CONVENTOS_ORIGINAIS`
+`idade: 42 · cultura: Conventos de Barreiras (Jujutsu) · rank: B · região: Grand Line · profissão: Fiscal de barco de resgate · coleção: CONVENTOS_ORIGINAIS · raça: CON-RAC-01`
 **Profissão e ilha:** Fiscal de barco de resgate · Escolho dos Sete Selos (Grand Line)
 **Aparência:** Mulher sólida de pele morena, cabelo preto comprido preso firme com lenço cinza e olhos sérios calmos. Veste capa impermeável azul-escura sobre colete leve e botas grossas, segurando um pequeno livro de registro num píer batido por ondas.
+**Raça:** Humano dos Conventos
 **Voz:** Reta e humana; cobra cuidado mas estende a mão a quem sofreu naufrágio.
 **Gesto:** Anota o nome do casco com lápis curto antes de levantar o rosto.
 **Quer / Evita:** Evitar barcos perdidos perto do Portal / perder equipe no nevoeiro.
@@ -974,6 +1041,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Calafetador de barcaças que estica lonas marcadas com giz nas noites de maré alta para abafar vazamento frio do cais.
 **Aparência:** Humano baixo de ombros largos e pele amorenada de sal, cabelo preto cortado rente acima das orelhas, avental de couro rachado cheio de piche sobre camisa de algodão cru e chinelos de sola grossa na rampa úmida de Cais das Estrelas Bravo.
+**Raça:** Humano dos Conventos
 **Ilha:** Cais das Estrelas Bravo
 **Facção:** Independente (barqueiro da rampa sul)
 **Escola e sistema:** Cerco de Tenda e Lacre (energia_amaldicoada)
@@ -987,6 +1055,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Cerrenos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Guarda-ferro da família que quebra armadilhas de selo usando haste pesada de chumbo e faro apurado para ferro quente.
 **Aparência:** Cerrena atarracada de músculos secos nos antebraços e pescoço grosso, pele castanha cheia de sardas pálidas, cabelo castanho-escuro preso em rabo curto, jaqueta sem mangas de lona grossa cinza sobre túnica fechada e botas ferradas junto aos muros de pedra de Cidadela da Fenda Rubra.
+**Raça:** Cerreno
 **Ilha:** Cidadela da Fenda Rubra
 **Facção:** Casa da Encosta Seca
 **Escola e sistema:** Ofício da Veia Selada (energia_amaldicoada)
@@ -1000,6 +1069,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: D · raça: Cantarinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Aprendiz de campaneiro que regula o tom dos sinos de latão para manter correntes de ar limpo nos corredores do convento.
 **Aparência:** Cantarino de peito largo e estatura média, pele cor de barro pálido com dobras nítidas descendo do pescoço até a clavícula, cabelo crespo grisalho nos lados, jaleco marrom de algodão duro fechado até a gola e luvas de pano cru em uma oficina sonora de Enseada do Trovão Solitária.
+**Raça:** Cantarino
 **Ilha:** Enseada do Trovão Solitária
 **Facção:** Colégio do Sino Calado
 **Escola e sistema:** Ordem de Garganta Fechada (energia_amaldicoada)
@@ -1013,6 +1083,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: A · raça: Lacrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Escrevente de lacres vermelhos que sela cofres de relíquia usando gotas do próprio pulso sobre papel de fibra grossa.
 **Aparência:** Lacrina alta e esguia de pele cinza-cera e lábios vinho apagados, veias quase pretas marcando punhos e têmporas, cabelo liso negro preso com alfinete de ferro, casaco comprido cor de vinho fechado até os joelhos sobre calça escura no arquivo úmido de Cais do Coral Branco.
+**Raça:** Lacrino
 **Ilha:** Cais do Coral Branco
 **Facção:** Casa do Lacre Vermelho
 **Escola e sistema:** Escolta de Papel e Breu (energia_amaldicoada)
@@ -1026,6 +1097,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: S · raça: Liminos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Cirurgião-auditor enviado para suturar fendas físicas em capitães feridos por cortes que recusam curativo comum.
 **Aparência:** Limino comprido de dedos finos sem calos, pele muito clara e seca sob sobrancelhas altas, duas pupilas estreitas em íris cor de geada azulada, túnica longa cinza-chumbo presa por faixa de linho sem enfeite e estojos de agulha no antebraço em uma varanda batida por vento em Enseada do Falcão Soberana.
+**Raça:** Limino
 **Ilha:** Enseada do Falcão Soberana
 **Facção:** Cúria das Correntes Velhas
 **Escola e sistema:** Inversão de Pulso e Sutura (energia_amaldicoada)
@@ -1039,6 +1111,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Alcatrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Carregador de pilhas de sal e guardião noturno das comportas onde barcas velhas descansam fora da maré cheia.
 **Aparência:** Alcatrino largo esculpido em pranchas escuras de cedro úmido e piche velho, faixas de linho encerado prendendo o tronco às juntas dos braços, testa larga sem pelos sobre dois olhos fundos de brilho fosco âmbar, arrastando cordas grossas no cais molhado de Atol do Naufrágio Fértil.
+**Raça:** Alcatrino
 **Ilha:** Atol do Naufrágio Fértil
 **Facção:** Independente (estivador do trapiche de pedra)
 **Escola e sistema:** Troca de Carne e Vigor (energia_amaldicoada)
@@ -1052,6 +1125,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: East Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: E · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Aprendiz de escriba que desenha riscos de giz nas soleiras das hospedarias após tempestades de outono.
 **Aparência:** Humana jovem de dezoito anos, magra, pele clara corada de sol, cabelos castanhos curtos com uma mecha presa por grampo de ferro, vestido simples cinza de algodão com avental de bolsos recheados de giz e cordão no pescoço, agachada na soleira de Enseada da Bruma Serena.
+**Raça:** Humano dos Conventos
 **Ilha:** Enseada da Bruma Serena
 **Facção:** Colégio do Sino Calado
 **Escola e sistema:** Cerco de Tenda e Lacre (energia_amaldicoada)
@@ -1065,6 +1139,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: East Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Mercador de cordame grosso e velas pretas que fornece suprimento sem fazer pergunta para barqueiros recém-chegados.
 **Aparência:** Humano robusto perto dos cinquenta anos, pele bronzeada de sol e vento, bigode grisalho curto, camisa de linho manchada de sebo com mangas arregaçadas, calça de brim gasta e cinto largo junto a balcão de pinho em Cabo da Baleia Velho.
+**Raça:** Humano dos Conventos
 **Ilha:** Cabo da Baleia Velho
 **Facção:** Independente (vendedor de cordame e sal grosso)
 **Escola e sistema:** Escolta de Papel e Breu (energia_amaldicoada)
@@ -1078,6 +1153,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Cerrenos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Quebradora de fechaduras e vigia de depósito que patrulha docas escuras com porrete ferrado e botas de borracha.
 **Aparência:** Cerrena de ombros retos e braços musculosos sem gordura, pele morena-escura com marcas antigas de corda no pescoço, cabelos curtos raspados dos lados, camisa de sarja verde-oliva sem gola e cinto de lona pesada nas docas baixas de Praia do Tubarão Dourada.
+**Raça:** Cerreno
 **Ilha:** Praia do Tubarão Dourada
 **Facção:** Casa da Encosta Seca
 **Escola e sistema:** Troca de Carne e Vigor (energia_amaldicoada)
@@ -1091,6 +1167,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: North Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: D · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Avaliador de sucata velha que distingue prego comum de ferro antigo manchado por uso prolongado.
 **Aparência:** Humano magro e curvo, pele clara cheia de manchas de óleo, barba rala amarelada, óculos redondos presos por elástico fino, casaco de lã xadrez remendado nos cotovelos e bolsa de couro cheia de panos limpos na banca estreita de Ilhote do Tubarão Cinzento.
+**Raça:** Humano dos Conventos
 **Ilha:** Ilhote do Tubarão Cinzento
 **Facção:** Leiloeiros do Pano Rasgado
 **Escola e sistema:** Ofício da Veia Selada (energia_amaldicoada)
@@ -1104,6 +1181,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: East Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Cantarinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Cantadora de maré que guia barcos de pesca pelo canal raso usando graves firmes quando o nevoeiro apaga as lanternas.
 **Aparência:** Cantarina forte de caixa torácica ampla, pele ocre seca com sulcos leves nos cantos da boca, cabelo preto ondulado preso em lenço bordado, saia longa azul-escura com avental de pano grosso e xale de tricô na ponta pedregosa de Farol do Temporal Bravo.
+**Raça:** Cantarino
 **Ilha:** Farol do Temporal Bravo
 **Facção:** Independente (costureira de redes de arrasto)
 **Escola e sistema:** Ordem de Garganta Fechada (energia_amaldicoada)
@@ -1117,6 +1195,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: South Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: E · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Mensageiro de botes rápidos que carrega caixas finas de lacre entre capelas menores sem abrir a encomenda.
 **Aparência:** Humano alto e magricela, pele oliva queimada nas maçãs do rosto, cabelo liso escuro espetado pelo vento, jaqueta azul-marinho curta com bolsos internos e sapatos de sola flexível apoiados na amurada de Enseada das Almas Soberana.
+**Raça:** Humano dos Conventos
 **Ilha:** Enseada das Almas Soberana
 **Facção:** Cúria das Correntes Velhas
 **Escola e sistema:** Escolta de Papel e Breu (energia_amaldicoada)
@@ -1130,6 +1209,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: D · raça: Lacrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Tecelã de faixas seladas que tinge tiras de algodão em bacias frias para estancar sangramento e segurar ferida de viagem.
 **Aparência:** Lacrina miúda e ereta de pele pálida-acinzentada, lábios cor de amora seca e veias escuras visíveis no dorso das mãos frias, cabelo castanho preso por fitas brancas, vestido simples de manga longa cor de cinza e luvas de algodão no quintal sombreado de Escarpada das Almas Profunda.
+**Raça:** Lacrino
 **Ilha:** Escarpada das Almas Profunda
 **Facção:** Casa do Lacre Vermelho
 **Escola e sistema:** Ofício da Veia Selada (energia_amaldicoada)
@@ -1143,6 +1223,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Liminos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Vigia de faróis apagados que lê desvios de sombra na água e vende rotas seguras para barcos renegados.
 **Aparência:** Limino alto de pernas compridas e rosto estreito, pele alva sem sardas, sobrancelhas arqueadas e dupla pupila âmbar que estreita ao sol forte, capa cinza-poeira sobre colete de lã preta e bastão fino de medição em um cais quebrado de Passagem do Faroleiro Cinzenta.
+**Raça:** Limino
 **Ilha:** Passagem do Faroleiro Cinzenta
 **Facção:** Procissão da Fumaça Branca
 **Escola e sistema:** Cerco de Tenda e Lacre (energia_amaldicoada)
@@ -1156,6 +1237,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Alcatrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Carregador de caixas lacradas que atravessa pontes estreitas sem balançar mercadoria frágil de colecionador.
 **Aparência:** Alcatrino compacto feito de sarrafos escuros calafetados com resina preta, costuras largas de linho cru atravessando o peito e o ombro esquerdo, olhos fundos cinza-fosco sob testa chata de madeira gasta, carregando engradado pesado no beco úmido de Porto do Vagalume Feroz.
+**Raça:** Alcatrino
 **Ilha:** Porto do Vagalume Feroz
 **Facção:** Leiloeiros do Pano Rasgado
 **Escola e sistema:** Troca de Carne e Vigor (energia_amaldicoada)
@@ -1169,6 +1251,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: North Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Parteira e curandeira de doca que cuida de cortes profundos, febres de maré e partos difíceis em casas humildes.
 **Aparência:** Humana grisalha de estatura baixa e costas retas, pele clara marcada de risos e noites sem dormir, cabelo preso em coque firme com grampo de osso, avental branco encardido de chá sobre vestido escuro de algodão grosso em uma varanda simples de Angra das Almas Velha.
+**Raça:** Humano dos Conventos
 **Ilha:** Angra das Almas Velha
 **Facção:** Independente (parteira e limpadora de feridas)
 **Escola e sistema:** Inversão de Pulso e Sutura (energia_amaldicoada)
@@ -1182,6 +1265,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Inspetor de silêncio que fiscaliza ordens verbais nos pátios fechados para impedir vazamentos de juramentos antigos.
 **Aparência:** Humano alto de ombros estreitos e porte severo, pele parda seca, cabelo curto bem penteado para trás, lenço branco cobrindo o pescoço até o queixo, túnica escura abotoada com punhos lisos de latão na escada de pedra de Passagem do Vento Negra.
+**Raça:** Humano dos Conventos
 **Ilha:** Passagem do Vento Negra
 **Facção:** Cúria das Correntes Velhas
 **Escola e sistema:** Ordem de Garganta Fechada (energia_amaldicoada)
@@ -1195,6 +1279,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: South Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: D · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Pregoeira que junta círculos de moradores em vielas pequenas para reforçar velas e lonas contra frio súbito.
 **Aparência:** Humana de meia-idade com braços fortes e olhar franco, pele clara queimada nos antebraços, cabelo castanho crespo amarrado com pano branco, blusa simples bege sob colete de lã azul-escuro e saia resistente nas pedras secas de Cabo das Estrelas Sagrado.
+**Raça:** Humano dos Conventos
 **Ilha:** Cabo das Estrelas Sagrado
 **Facção:** Procissão da Fumaça Branca
 **Escola e sistema:** Cerco de Tenda e Lacre (energia_amaldicoada)
@@ -1208,6 +1293,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: A · raça: Cerrenos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Escolta de carregamentos raros que desarma vigias e cortinas sem deixar rastro de energia para rastreadores.
 **Aparência:** Cerreno largo e maciço de pescoço curto, pele curtida em tom castanho-cinza, cicatriz fina no arco da sobrancelha direita, cabelo raspado baixo, sobrecasaca sem forro sobre armadura leve de couro seco e adaga de cabo envolvido em barbante no píer escuro de Recife do Faroleiro Feroz.
+**Raça:** Cerreno
 **Ilha:** Recife do Faroleiro Feroz
 **Facção:** Casa da Encosta Seca
 **Escola e sistema:** Escolta de Papel e Breu (energia_amaldicoada)
@@ -1221,6 +1307,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Cantarinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Mestra de coro baixo que treina aprendizes a sustentar sílabas longas sem quebrar a própria garganta durante cerco.
 **Aparência:** Cantarina alta de ombros redondos e peito fundo, pele de barro quente com sulcos nítidos junto à boca e duas pregas grossas nas laterais do pescoço, cabelos pretos com fios brancos presos em rede, vestido longo de tecido grosso cinza-claro e xale de lã parda no claustro ventoso de Monte da Névoa Sagrado.
+**Raça:** Cantarino
 **Ilha:** Monte da Névoa Sagrado
 **Facção:** Colégio do Sino Calado
 **Escola e sistema:** Ordem de Garganta Fechada (energia_amaldicoada)
@@ -1234,6 +1321,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: A · raça: Lacrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Cirurgiã de emergência que mistura sangue frio próprio a panos de sutura para fechar rasgo profundo em combate.
 **Aparência:** Lacrina alta e muito magra de pele pálida como vela velha, lábios vinho-escurinho e veias grossas bem desenhadas no pescoço e nos punhos, cabelo grisalho liso cortado no queixo, casaco escuro de abotoamento lateral com bolsa de linho cru em uma enfermaria de pedra em Atol do Trovão Luminoso.
+**Raça:** Lacrino
 **Ilha:** Atol do Trovão Luminoso
 **Facção:** Casa do Lacre Vermelho
 **Escola e sistema:** Inversão de Pulso e Sutura (energia_amaldicoada)
@@ -1247,6 +1335,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Liminos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Cartógrafo de rachaduras que mede a espessura de muros antigos e aponta pontos fracos onde a tinta cedeu.
 **Aparência:** Limino comprido e levemente curvado, dedos longos sujos de grafite, pele clara sem sardas e duas pupilas estreitas em íris cinza-claro, casaco de algodão marrom sobre camisa sem gola, caderno grosso amarrado com barbante sob o braço nas galerias de Monte do Horizonte Sereno.
+**Raça:** Limino
 **Ilha:** Monte do Horizonte Sereno
 **Facção:** Cúria das Correntes Velhas
 **Escola e sistema:** Ofício da Veia Selada (energia_amaldicoada)
@@ -1260,6 +1349,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Alcatrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Quebrador de barricadas e carregador pesado que escolta devotos fora das rotas vigiadas por patrulhas.
 **Aparência:** Alcatrino alto moldado em aduelas curvas de barril antigo escurecidas de piche e salmoura, tiras de couro grosso travando ombros e joelhos, olhos fundos de brilho fosco embutidos sob testa chata úmida, apoiando um bastão largo de carvalho na doca baixa de Vila do Abismo Dourada.
+**Raça:** Alcatrino
 **Ilha:** Vila do Abismo Dourada
 **Facção:** Procissão da Fumaça Branca
 **Escola e sistema:** Troca de Carne e Vigor (energia_amaldicoada)
@@ -1273,6 +1363,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: E · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Ajudante de enfermaria que ferve ervas adstringentes e prepara compressas frias para aprendizes exaustos após vigília.
 **Aparência:** Humano de dezessete anos, magro e atento, pele clara com olheiras fundas, cabelos pretos lisos caindo sobre a testa, camisa branca simples com avental de pano escuro e bolso cheio de saquinhos de erva seca em um quarto bem arejado de Ilhote dos Pescadores Pacífico.
+**Raça:** Humano dos Conventos
 **Ilha:** Ilhote dos Pescadores Pacífico
 **Facção:** Independente (boticário aprendiz de cais)
 **Escola e sistema:** Inversão de Pulso e Sutura (energia_amaldicoada)
@@ -1286,6 +1377,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: North Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Corretora de papéis selados que autentica listas de carga e desmascara falsificações baratas de leilão.
 **Aparência:** Humana de quarenta anos, ombros firmes e postura atenta, pele morena-clara, cabelos castanhos com fios grisalhos presos por lenço mostarda, casaco curto de pano azul com bolsos internos e lupa simples pendurada no cordão junto ao balcão de madeira em Recife do Falcão Soberano.
+**Raça:** Humano dos Conventos
 **Ilha:** Recife do Falcão Soberano
 **Facção:** Leiloeiros do Pano Rasgado
 **Escola e sistema:** Escolta de Papel e Breu (energia_amaldicoada)
@@ -1299,6 +1391,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: D · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Guardião de portão que estica cordões encerados na entrada do bairro alto para barrar vultos que acompanham pescadores atrasados.
 **Aparência:** Humano robusto na faixa dos trinta anos, pele morena com marcas de cal nas palmas, bigode escuro grosso e corte de cabelo rente, túnica verde-musgo fechada sobre camisa clara e lanterna de lata baixa na entrada em pedra de Cabo da Serpente Místico.
+**Raça:** Humano dos Conventos
 **Ilha:** Cabo da Serpente Místico
 **Facção:** Cúria das Correntes Velhas
 **Escola e sistema:** Cerco de Tenda e Lacre (energia_amaldicoada)
@@ -1312,6 +1405,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: East Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: D · raça: Cerrenos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Estivadora sem vestígio de energia que arrebenta amarras emperradas e enxota malandro de trapiche a mão limpa.
 **Aparência:** Cerrena compacta e larga nos quadris e ombros, pele negra brilhante de sal, cabelos crespos muito curtos, camisa de tecido grosso cinza sem mangas, calça de brim amarrada com corda na cintura e botas pesadas apoiadas nos barris de Pontal dos Pescadores Selvagem.
+**Raça:** Cerreno
 **Ilha:** Pontal dos Pescadores Selvagem
 **Facção:** Independente (carregadora de barris na maré seca)
 **Escola e sistema:** Troca de Carne e Vigor (energia_amaldicoada)
@@ -1325,6 +1419,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: North Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Cantarinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Pregoeiro de cais frio que solta sílabas graves para desfazer eco enganoso em galerias inundadas sob o mercado.
 **Aparência:** Cantarino de estatura mediana e tórax arqueado, pele de ocre seco com duas dobras grossas correndo das orelhas à clavícula, cavanhaque ralo grisalho, casaco acolchoado pardo com botões de madeira e cachecol de tricô fino sobre o peito em Península do Fogo Morto Luminosa.
+**Raça:** Cantarino
 **Ilha:** Península do Fogo Morto Luminosa
 **Facção:** Colégio do Sino Calado
 **Escola e sistema:** Ordem de Garganta Fechada (energia_amaldicoada)
@@ -1338,6 +1433,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Lacrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Arquivista de pactos de sangue que mantém potes de tinta vermelha em temperatura fria e confere promessas de família.
 **Aparência:** Lacrina alta de porte reto e dedos longos, pele cinza-clara como pedra molhada, lábios escuros cor de uva seca e veias grossas bem visíveis no pulso esquerdo, cabelo preto em trança única grossa, colete de veludo escuro sobre blusa fechada branca em Garganta do Trovão Velha.
+**Raça:** Lacrino
 **Ilha:** Garganta do Trovão Velha
 **Facção:** Casa do Lacre Vermelho
 **Escola e sistema:** Ofício da Veia Selada (energia_amaldicoada)
@@ -1351,6 +1447,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: A · raça: Liminos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Mestre de tenda que ergue cortinas espessas ao redor de praças inteiras durante patrulha de captura no mar aberto.
 **Aparência:** Limino comprido e anguloso de ombros finos, pele muito clara sem marcas de sol, sobrancelhas retas sobre duas pupilas estreitas em íris azul de geada, capa escura de barra pesada sobre camisa de gola alta cinza e luvas de couro macio no pátio alto de Baía da Serpente Serena.
+**Raça:** Limino
 **Ilha:** Baía da Serpente Serena
 **Facção:** Cúria das Correntes Velhas
 **Escola e sistema:** Cerco de Tenda e Lacre (energia_amaldicoada)
@@ -1364,6 +1461,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: South Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Alcatrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Guardião de arrecife que conserta boias de aviso e empurra restos de naufrágio para fora da rota dos barcos pequenos.
 **Aparência:** Alcatrino baixo e sólido moldado em tronco escuro de peroba e resina grossa de breu, emendas costuradas com linha encerada amarelada nos ombros, olhos fundos de brilho opaco sob testa larga lisa, carregando corrente enferrujada sobre as pedras de Recife da Maré Feroz.
+**Raça:** Alcatrino
 **Ilha:** Recife da Maré Feroz
 **Facção:** Independente (remendador de boias no arrecife)
 **Escola e sistema:** Troca de Carne e Vigor (energia_amaldicoada)
@@ -1377,6 +1475,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Enfermeira itinerante que embarca em barcos de pesca após tempestades para tratar feridas que inflamam com gosto de ferro.
 **Aparência:** Humana esbelta de vinte e sete anos, pele clara de sardas suaves no nariz, cabelos negros cortados acima do ombro presos com fita azul, jaleco curto branco com manchas de erva sobre calça escura prática e maleta de madeira na doca ensolarada de Praia do Ouro Velho Luminosa.
+**Raça:** Humano dos Conventos
 **Ilha:** Praia do Ouro Velho Luminosa
 **Facção:** Colégio do Sino Calado
 **Escola e sistema:** Inversão de Pulso e Sutura (energia_amaldicoada)
@@ -1390,6 +1489,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: East Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: E · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Balseiro esperto que trafica tiras de papel gasto e amuletos velhos dentro de cestos de sardinha fresca.
 **Aparência:** Humano magro e ligeiro perto dos trinta e cinco anos, pele queimada de sol, cabelos castanhos desarrumados sob chapéu de palha furado, camisa listrada desbotada aberta no colarinho e calça enrolada até a canela num bote encostado em Vila da Névoa Mística.
+**Raça:** Humano dos Conventos
 **Ilha:** Vila da Névoa Mística
 **Facção:** Leiloeiros do Pano Rasgado
 **Escola e sistema:** Escolta de Papel e Breu (energia_amaldicoada)
@@ -1403,6 +1503,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Encadernadora de bairro que costura capas de couro em livros de receita e manuais antigos para evitar que o mofo coma a tinta.
 **Aparência:** Humana idosa de óculos grossos e sorriso calmo, pele branca enrugada, cabelo todo grisalho preso em trança enrolada, avental de pano cru com manchas de cola sobre saia longa escura em uma bancada perto da janela aberta de Recife do Coral Oculto.
+**Raça:** Humano dos Conventos
 **Ilha:** Recife do Coral Oculto
 **Facção:** Independente (encadernadora de cadernos velhos)
 **Escola e sistema:** Ofício da Veia Selada (energia_amaldicoada)
@@ -1416,6 +1517,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: A · raça: Cerrenos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Caçador de desertor sem nenhuma energia no corpo que atravessa barreiras fechadas para reaver armas seladas roubadas.
 **Aparência:** Cerreno alto e maciço de ombros pesados e postura baixa, pele morena curtida com cicatriz antiga no antebraço esquerdo, cabelos pretos bem aparados, sobrecasaca impermeável azul-cinza sobre cinto largo com bainha de ferro e botas de couro grosso em Pico do Falcão Pacífico.
+**Raça:** Cerreno
 **Ilha:** Pico do Falcão Pacífico
 **Facção:** Casa da Encosta Seca
 **Escola e sistema:** Escolta de Papel e Breu (energia_amaldicoada)
@@ -1429,6 +1531,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: S · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Orador severo que convence células revoltadas a fechar portos contra barcos da Marinha usando votos de silêncio e voz pesada.
 **Aparência:** Humano alto de costas eretas perto dos cinquenta anos, pele pálida-oliva, cabelo preto com mechas prateadas preso em coque firme, quimono escuro simples de mangas presas sob capa de chuva cinza e contas de madeira no pulso no topo de pedra de Pontal do Coral Alto.
+**Raça:** Humano dos Conventos
 **Ilha:** Pontal do Coral Alto
 **Facção:** Procissão da Fumaça Branca
 **Escola e sistema:** Ordem de Garganta Fechada (energia_amaldicoada)
@@ -1442,6 +1545,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Cantarinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Professora de dicção ritual que corrige aprendizes gagos ou afobados para impedir que um juramento saia quebrado.
 **Aparência:** Cantarina de estatura mediana e pescoço firme com duas pregas laterais marcantes, pele de barro quente com sulcos alegres nos cantos da boca, cabelo castanho crespo preso com lenço verde, vestido longo de tecido grosso e colherinha de mel no avental em Ilha do Luar Silenciosa.
+**Raça:** Cantarino
 **Ilha:** Ilha do Luar Silenciosa
 **Facção:** Colégio do Sino Calado
 **Escola e sistema:** Ordem de Garganta Fechada (energia_amaldicoada)
@@ -1455,6 +1559,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: North Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Oficial de cerca que desenha perímetros temporários em torno de docas alagadas durante vistorias noturnas secretas.
 **Aparência:** Humano magro e tenso perto dos trinta e oito anos, pele clara de quem evita praia, sobrancelhas escuras cerradas, jaqueta longa preta sobre colete cinza sem enfeite, botas lustrosas sujas de lama na ponta e estaca de ferro na mão em Abrigo do Segredo Negro.
+**Raça:** Humano dos Conventos
 **Ilha:** Abrigo do Segredo Negro
 **Facção:** Cúria das Correntes Velhas
 **Escola e sistema:** Cerco de Tenda e Lacre (energia_amaldicoada)
@@ -1468,6 +1573,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: South Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: D · raça: Lacrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Boticário noturno que prepara cataplasmas frios para febres e picadas de bicho venenoso em pescadores de alto-mar.
 **Aparência:** Lacrino jovem e magricela, pele cinza-pálida de cera fria, lábios vinho claros e veias finas escuras aparentes na dobra do braço, cabelos pretos lisos amarrados atrás da nuca, avental de pano escuro sobre camisa branca simples no balcão úmido de Atol do Salitre Luminoso.
+**Raça:** Lacrino
 **Ilha:** Atol do Salitre Luminoso
 **Facção:** Casa do Lacre Vermelho
 **Escola e sistema:** Inversão de Pulso e Sutura (energia_amaldicoada)
@@ -1481,6 +1587,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: E · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Entregadora de dezesseis anos que percorre escadas estreitas levando velas negras e recados simples antes do toque de recolher.
 **Aparência:** Humana de dezesseis anos, baixa e ágil, pele parda rosada de corrida, cabelos crespos presos em dois coques baixos, casaco de algodão marrom bem fechado até o pescoço, calça escura folgada, sapatos firmes e cesta de vime coberta com pano em Baía do Abismo Gelada.
+**Raça:** Humano dos Conventos
 **Ilha:** Baía do Abismo Gelada
 **Facção:** Independente (entregadora de velas em vielas)
 **Escola e sistema:** Escolta de Papel e Breu (energia_amaldicoada)
@@ -1494,6 +1601,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: East Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Liminos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Desertor de escola antiga que vigia rachaduras invisíveis em portas de armazém e avisa grupos discretos antes de batidas.
 **Aparência:** Limino comprido e muito seco, dedos finos e pálidos, pele alva sem sardas e dupla pupila cinza-claro que brilha pouco sob sombra, capa longa cinza-escura esgarçada nas pontas sobre camisa azul-marinho e botinas silenciosas em Atol do Marinheiro Negro.
+**Raça:** Limino
 **Ilha:** Atol do Marinheiro Negro
 **Facção:** Procissão da Fumaça Branca
 **Escola e sistema:** Ofício da Veia Selada (energia_amaldicoada)
@@ -1507,6 +1615,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Alcatrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Vigia imóvel de corredor subterrâneo que trava portas pesadas com o próprio corpo até a barreira externa ser consertada.
 **Aparência:** Alcatrino alto e maciço esculpido em tronco escuro de angico curtido em salmoura, costuras de couro grosso unindo as placas do peito, olhos fundos de brilho apagado sob testa plana rachada de seco, encostado em arco estreito de pedra em Escarpada da Serpente Alta.
+**Raça:** Alcatrino
 **Ilha:** Escarpada da Serpente Alta
 **Facção:** Cúria das Correntes Velhas
 **Escola e sistema:** Cerco de Tenda e Lacre (energia_amaldicoada)
@@ -1520,6 +1629,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: A · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Cirurgiã de turno fechado que fecha feridas de energia pesada em capitães contratados sob sigilo na enfermaria alta.
 **Aparência:** Humana firme na casa dos quarenta e cinco anos, pele clara de expressão calma, cabelos negros com fios brancos presos em nó rígido, casaco branco de gola alta manchado de chá sobre calça escura e luvas finas de linho em Enseada do Horizonte Negra.
+**Raça:** Humano dos Conventos
 **Ilha:** Enseada do Horizonte Negra
 **Facção:** Casa do Lacre Vermelho
 **Escola e sistema:** Inversão de Pulso e Sutura (energia_amaldicoada)
@@ -1533,6 +1643,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Marceneiro de alçapões e tampos de barril que fabrica caixas sem fresta para guardar pergaminhos e velas secas.
 **Aparência:** Humano corpulento de uns cinquenta e cinco anos, pele clara avermelhada de pó de serra, bigode espesso grisalho, avental de couro surrado cheio de pregos miúdos sobre camisa cinza de mangas arregaçadas em uma oficina cheirando a cedro em Farol da Baleia Rochoso.
+**Raça:** Humano dos Conventos
 **Ilha:** Farol da Baleia Rochoso
 **Facção:** Independente (carpinteiro de bancos e alçapões)
 **Escola e sistema:** Troca de Carne e Vigor (energia_amaldicoada)
@@ -1546,6 +1657,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: North Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: D · raça: Cerrenos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Batedora silenciosa que rastreia contrabando pelo cheiro de breu quente e marcas de bota molhada no cascalho.
 **Aparência:** Cerrena esguia mas de ombros largos e braços secos, pele castanha-clara com pequenas cicatrizes nas juntas dos dedos, cabelo castanho raspado nas têmporas, jaqueta curta de brim cinza com bolsos profundos e botas gastas sem fivela em Costa do Salitre Perdida.
+**Raça:** Cerreno
 **Ilha:** Costa do Salitre Perdida
 **Facção:** Casa da Encosta Seca
 **Escola e sistema:** Escolta de Papel e Breu (energia_amaldicoada)
@@ -1559,6 +1671,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: A · raça: Cantarinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Cantor de contenção que ecoa notas graves pelo convés inteiro para quebrar feitiço fino de espionagem no mar revolto.
 **Aparência:** Cantarino alto e corpulento de peito largo, pele de ocre escuro com sulcos marcados ao lado dos lábios e pregas fundas descendo até a clavícula, cabeça raspada e cicatriz pequena no queixo, casaco escuro longo de gola aberta sobre faixa branca em Rocha do Naufrágio Negra.
+**Raça:** Cantarino
 **Ilha:** Rocha do Naufrágio Negra
 **Facção:** Colégio do Sino Calado
 **Escola e sistema:** Ordem de Garganta Fechada (energia_amaldicoada)
@@ -1572,6 +1685,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Atravessador de talismãs que compra carimbos de convento falido para vender proteção barata a embarcações independentes.
 **Aparência:** Humano elegante mas gasto, pele clara amarelada de fumaça de lamparina, barba bem aparada com fios brancos, sobrecasaca marrom com botões de chifre, pasta de couro surrada sob o braço na porta de um armazém de pedra em Forte da Bruma Selvagem.
+**Raça:** Humano dos Conventos
 **Ilha:** Forte da Bruma Selvagem
 **Facção:** Leiloeiros do Pano Rasgado
 **Escola e sistema:** Ofício da Veia Selada (energia_amaldicoada)
@@ -1585,6 +1699,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · raça: Lacrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Mestra de silêncio e sangue frio que comanda cercos contra flotilhas inteiras com uma única frase dita em voz baixa.
 **Aparência:** Lacrina alta de porte imóvel e postura severa, pele branca-cinza como cera antiga, lábios vinho-escuros e veias pretas nítidas subindo do punho até o antebraço, cabelo prateado liso preso em fita negra, manto comprido cor de chumbo sem brasão em um píer deserto de Cabo do Vagalume Sagrado.
+**Raça:** Lacrino
 **Ilha:** Cabo do Vagalume Sagrado
 **Facção:** Procissão da Fumaça Branca
 **Escola e sistema:** Ordem de Garganta Fechada (energia_amaldicoada)
@@ -1598,6 +1713,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Liminos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Parteira e examinadora de cicatrizes que identifica marcas sutis de energia residual em marinheiros após naufrágio.
 **Aparência:** Limina comprida de dedos esguios e sobrancelhas altas, pele muito clara seca sem sardas, dupla pupila âmbar-aguada em íris serena, cabelo loiro apagado preso sob lenço azul-claro, vestido longo de lã fina cinza e caderno pequeno de couro em Pontal da Bruma Escarpado.
+**Raça:** Limino
 **Ilha:** Pontal da Bruma Escarpado
 **Facção:** Independente (leitora de marcas em cais velho)
 **Escola e sistema:** Inversão de Pulso e Sutura (energia_amaldicoada)
@@ -1611,6 +1727,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Alcatrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Segurador de cais clandestino que desfaz confusões no soco seco de madeira dura e arrasta engradados por becos inundados.
 **Aparência:** Alcatrino baixo e tronco largo talhado em vigas curvas de mangue salgado, faixas de couro grosso e costuras enceradas fechando as juntas dos joelhos, olhos fundos de tom fosco cinza sob testa estreita sem pelos, encostado em galpão de madeira de Cabo da Calmaria Perdido.
+**Raça:** Alcatrino
 **Ilha:** Cabo da Calmaria Perdido
 **Facção:** Leiloeiros do Pano Rasgado
 **Escola e sistema:** Troca de Carne e Vigor (energia_amaldicoada)
@@ -1624,6 +1741,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Auxiliar de ronda que estende redes finas de barbante pintado nos becos estreitos antes de o nevoeiro fechar o porto.
 **Aparência:** Humano magro perto dos vinte e seis anos, pele clara de bochechas queimadas de vento, cabelo preto curto repartido ao meio, casaco cinza de pano rijo com mangas viradas, bolsa de lona cheia de novelos de barbante e botas secas em Vila do Crepúsculo Eterna.
+**Raça:** Humano dos Conventos
 **Ilha:** Vila do Crepúsculo Eterna
 **Facção:** Colégio do Sino Calado
 **Escola e sistema:** Cerco de Tenda e Lacre (energia_amaldicoada)
@@ -1637,6 +1755,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: East Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Cerrenos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Guarda de escolta terrestre que protege baús de ferro sem depender de talismãs, usando apenas braço duro, escudo e ouvido frio.
 **Aparência:** Cerrena de estatura média e tronco maciço sem gordura sobrando, pele morena marcada por um corte antigo no ombro esquerdo, cabelos pretos presos muito curtos, colete grosso de couro escuro sobre camisa cinza e braçadeiras de ferro em Cais da Névoa Selvagem.
+**Raça:** Cerreno
 **Ilha:** Cais da Névoa Selvagem
 **Facção:** Casa da Encosta Seca
 **Escola e sistema:** Troca de Carne e Vigor (energia_amaldicoada)
@@ -1650,6 +1769,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: D · raça: Cantarinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Fundidora auxiliar de campainhas pequenas usadas nas portas de tavernas para avisar quando o ar muda de cheiro.
 **Aparência:** Cantarina forte de peito arredondado e braços curtidos de fuligem, pele cor de barro claro com sulcos leves junto à boca e duas pregas firmes no pescoço, cabelos pretos cacheados sob touca branca, avental pesado de lona sobre vestido simples em Santuário dos Corvos Sagrado.
+**Raça:** Cantarino
 **Ilha:** Santuário dos Corvos Sagrado
 **Facção:** Independente (ajudante de oficina de sinos pequenos)
 **Escola e sistema:** Ordem de Garganta Fechada (energia_amaldicoada)
@@ -1663,6 +1783,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: A · raça: Lacrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Guardião de cofres familiares que sela caixas de ferro usando tiras molhadas em sangue frio para preservar relíquias do sal.
 **Aparência:** Lacrino alto de ombros retos e ossos bem marcados, pele cinza-fria sem brilho de suor, lábios vinho escuros e veias quase pretas descendo pela nuca, cabelo grisalho curto partido de lado, sobrecasaca bordô-escura abotoada até o pescoço em Pontal das Almas Antigo.
+**Raça:** Lacrino
 **Ilha:** Pontal das Almas Antigo
 **Facção:** Casa do Lacre Vermelho
 **Escola e sistema:** Ofício da Veia Selada (energia_amaldicoada)
@@ -1676,6 +1797,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: A · raça: Liminos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Arquiteta de cortinas de longo alcance que divide portos inteiros em anéis de checagem durante bloqueios de frota.
 **Aparência:** Limina muito alta de braços longos e gestos contidos, pele clara seca sob sobrancelhas arqueadas, dupla pupila azul-gelo em íris estreita, cabelos castanho-claros presos em coque alto firme, casaco comprido cinza-azulado sem adorno e tubo de pergaminho na cintura em Ilha do Ouro Velho Esmeralda.
+**Raça:** Limino
 **Ilha:** Ilha do Ouro Velho Esmeralda
 **Facção:** Cúria das Correntes Velhas
 **Escola e sistema:** Cerco de Tenda e Lacre (energia_amaldicoada)
@@ -1689,6 +1811,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: North Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Alcatrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Balseiro de canal raso que empurra embarcações pesadas com vara de cedro quando a maré baixa trava o fundo de lama.
 **Aparência:** Alcatrino de costas largas esculpido em ripas grossas de pinho escuro e piche grosso, tiras de linho encerado cruzadas nos ombros e nos quadris, olhos fundos de brilho apagado sob testa plana salpicada de sal, segurando vara comprida em Fondeadouro da Maré Branco.
+**Raça:** Alcatrino
 **Ilha:** Fondeadouro da Maré Branco
 **Facção:** Independente (barqueiro de passagem rasa)
 **Escola e sistema:** Troca de Carne e Vigor (energia_amaldicoada)
@@ -1702,6 +1825,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: South Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: E · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Coletor de papéis antigos e pequenos objetos de ferro achados na maré vazante para revenda em leilão pequeno.
 **Aparência:** Humano magro perto dos trinta e dois anos, pele parda tostada de sol, sorriso torto e cabelo castanho crespo desarrumado, camisa de algodão cru arregaçada, calça remendada nos joelhos e saco de estopa pendurado no ombro em Baía da Cascata Serena.
+**Raça:** Humano dos Conventos
 **Ilha:** Baía da Cascata Serena
 **Facção:** Leiloeiros do Pano Rasgado
 **Escola e sistema:** Escolta de Papel e Breu (energia_amaldicoada)
@@ -1715,6 +1839,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Assistente sênior de enfermaria que cuida de vítimas de frio anormal e sutura lacerações após rondas em escolho perigoso.
 **Aparência:** Humana serena perto dos trinta e quatro anos, pele clara marcada de noites longas, cabelos pretos lisos presos em rabo baixo, jaleco comprido cinza sobre roupa azul-marinho e maleta de pano com tesoura limpa em Farol das Estrelas Oculto.
+**Raça:** Humano dos Conventos
 **Ilha:** Farol das Estrelas Oculto
 **Facção:** Cúria das Correntes Velhas
 **Escola e sistema:** Inversão de Pulso e Sutura (energia_amaldicoada)
@@ -1728,6 +1853,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: North Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Zelador de farol pequeno que raspa fuligem dos vidros e acende mechas grossas de cera escura quando a bruma fecha.
 **Aparência:** Humano grisalho perto dos sessenta anos, costas levemente curvadas de escada íngreme, pele clara avermelhada de vento frio, gorro de lã azul, casaco grosso de pano marrom com bolsos fundos e balde de óleo na entrada estreita de Estreito da Cascata Selvagem.
+**Raça:** Humano dos Conventos
 **Ilha:** Estreito da Cascata Selvagem
 **Facção:** Independente (zelador de farol pequeno)
 **Escola e sistema:** Cerco de Tenda e Lacre (energia_amaldicoada)
@@ -1741,6 +1867,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Lacrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Escrevente itinerante que entrega cartas lacradas a sangue frio entre núcleos isolados e desarma armadilhas de tinta.
 **Aparência:** Lacrina esguia e firme perto dos quarenta anos, pele pálida-cinza de cera fria, lábios vinho escuros e veias nítidas no dorso do punho, cabelos pretos lisos com um fio branco na testa, capa cinza-chumbo e estojo de latão a tiracolo em Península do Temporal Esmeralda.
+**Raça:** Lacrino
 **Ilha:** Península do Temporal Esmeralda
 **Facção:** Casa do Lacre Vermelho
 **Escola e sistema:** Escolta de Papel e Breu (energia_amaldicoada)
@@ -1754,6 +1881,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: South Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Cerrenos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Ferreiro auxiliar sem energia que tempera argolas e pregos grossos com óleo frio para manter ferramentas seladas equilibradas.
 **Aparência:** Cerreno compacto de pescoço firme e antebraços musculosos marcados por queimaduras velhas de faísca, pele morena-escura, cabeça raspada, camisa escura de mangas curtas, calça grossa, avental pesado de couro e cinta de ferramenta em Forte de Ferro Perdido.
+**Raça:** Cerreno
 **Ilha:** Forte de Ferro Perdido
 **Facção:** Casa da Encosta Seca
 **Escola e sistema:** Ofício da Veia Selada (energia_amaldicoada)
@@ -1767,6 +1895,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: S · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Comandante de cerco que levanta barreiras pesadas de silêncio e breu para isolar portos em revolta aberta contra os conventos.
 **Aparência:** Humano alto e magro perto dos cinquenta anos, pele amorenada seca de vento de oceano, barba curta grisalha e olhar firme sem pressa, casaco comprido preto com gola levantada, cordão de contas escuras no punho direito e bastão fino de ferro em Estreito da Névoa Escarpado.
+**Raça:** Humano dos Conventos
 **Ilha:** Estreito da Névoa Escarpado
 **Facção:** Procissão da Fumaça Branca
 **Escola e sistema:** Cerco de Tenda e Lacre (energia_amaldicoada)
@@ -1780,6 +1909,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: East Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: E · raça: Cantarinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Noviça de dezessete anos que copia cadernos de canto e limpa sinetas pequenas antes da oração do amanhecer.
 **Aparência:** Cantarina de dezessete anos, altura mediana e peito largo, pele em tom de barro pálido com duas dobras sutis nas laterais do pescoço, cabelos pretos presos em trança simples, túnica comprida cinza-claro de mangas largas e sapatos de pano escuro em Ilha do Crepúsculo Branca.
+**Raça:** Cantarino
 **Ilha:** Ilha do Crepúsculo Branca
 **Facção:** Colégio do Sino Calado
 **Escola e sistema:** Ordem de Garganta Fechada (energia_amaldicoada)
@@ -1793,6 +1923,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: A · raça: Liminos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Auditor médico que fecha cortes graves em expedições de risco e identifica contaminações invisíveis nos feridos.
 **Aparência:** Limino alto e delgado de dedos compridos e unhas muito limpas, pele alva seca sem sardas, dupla pupila cinza-escura em íris pálida, cabelo preto longo preso em rabo baixo, jaleco comprido de pano grosso branco sobre colete preto e bolsa de instrumentos em Rocha da Maré Vibrante.
+**Raça:** Limino
 **Ilha:** Rocha da Maré Vibrante
 **Facção:** Cúria das Correntes Velhas
 **Escola e sistema:** Inversão de Pulso e Sutura (energia_amaldicoada)
@@ -1806,6 +1937,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: D · raça: Alcatrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Ajudante de estaleiro que vira cascos pesados na maré seca e tapa furos no madeiramento com piche grosso.
 **Aparência:** Alcatrino de tronco baixo e compacto feito de blocos escuros de cedro encerado e lodo seco, amarrações de linho cru nos joelhos e cotovelos, olhos fundos foscos cor de âmbar apagado sob testa lisa larga, segurando macete de madeira em Angra do Vulcão Cinzenta.
+**Raça:** Alcatrino
 **Ilha:** Angra do Vulcão Cinzenta
 **Facção:** Independente (ajudante de estaleiro antigo)
 **Escola e sistema:** Troca de Carne e Vigor (energia_amaldicoada)
@@ -1819,6 +1951,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Inspetora de leilão que separa peças genuinamente seladas de bugigangas pintadas à pressa para enganar capitão novato.
 **Aparência:** Humana ágil na casa dos trinta e oito anos, pele morena-clara, cabelos castanhos curtos com uma mecha clara, casaco de lã verde-escura cheio de bolsos fechados, lente presa ao pescoço por cordão fino e caderno de capa dura em Vila do Segredo Fértil.
+**Raça:** Humano dos Conventos
 **Ilha:** Vila do Segredo Fértil
 **Facção:** Leiloeiros do Pano Rasgado
 **Escola e sistema:** Ofício da Veia Selada (energia_amaldicoada)
@@ -1832,6 +1965,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: East Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Vendedor ambulante de lamparinas e fósforos de cera que mantém caixas secas para noites sem lua nos cais menores.
 **Aparência:** Humano baixo e sorridente perto dos quarenta e sete anos, pele clara curtida, bigode fino escuro, chapéu de pano desbotado, colete de brim com bolsos miúdos sobre camisa clara e tabuleiro de madeira pendurado no pescoço em Recife de Prata Alto.
+**Raça:** Humano dos Conventos
 **Ilha:** Recife de Prata Alto
 **Facção:** Independente (mercador de lamparinas e fósforos)
 **Escola e sistema:** Escolta de Papel e Breu (energia_amaldicoada)
@@ -1845,6 +1979,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: A · raça: Lacrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Cirurgiã de campanha que sela hemorragias severas com linhas tingidas de sangue frio e estanca febre alta de guerra.
 **Aparência:** Lacrina alta e firme de pele muito pálida-cinza, lábios vinho apagados e veias pretas grossas aparentes no pescoço e nos antebraços, cabelo castanho liso cortado acima dos ombros, jaleco longo preto com bolsos claros e avental de pano limpo em Porto do Trovão Sagrado.
+**Raça:** Lacrino
 **Ilha:** Porto do Trovão Sagrado
 **Facção:** Casa do Lacre Vermelho
 **Escola e sistema:** Inversão de Pulso e Sutura (energia_amaldicoada)
@@ -1858,6 +1993,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Cerrenos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Carregador de correntes e batedor físico que derruba barreiras mal montadas usando marreta selada e olho atento.
 **Aparência:** Cerreno largo e maciço de ombros grossos e pescoço curto, pele parda seca marcada por pequenas cicatrizes de estilhaço, cabelo preto raspado curto, jaqueta de lona escura sem mangas sobre blusa cinza fechada e luvas de couro cru em Forte do Salitre Ardente.
+**Raça:** Cerreno
 **Ilha:** Forte do Salitre Ardente
 **Facção:** Casa da Encosta Seca
 **Escola e sistema:** Troca de Carne e Vigor (energia_amaldicoada)
@@ -1871,6 +2007,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: South Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Cantarinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Mestre de sinalização vocal que avisa embarcações de patrulha sobre fumaça suspeita através de ressonâncias graves na costa.
 **Aparência:** Cantarino de estatura mediana e tórax amplo, pele em tom de barro seco com dobras nítidas nas laterais do pescoço e sulcos nos cantos da boca, barba curta grisalha, capa impermeável azul-escura e cachecol grosso no pescoço em Pontal das Gaivotas Alto.
+**Raça:** Cantarino
 **Ilha:** Pontal das Gaivotas Alto
 **Facção:** Colégio do Sino Calado
 **Escola e sistema:** Ordem de Garganta Fechada (energia_amaldicoada)
@@ -1884,6 +2021,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: D · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Copista de mapas de contenção que atualiza plantas antigas com riscos vermelhos sempre que uma rua sofre vazamento frio.
 **Aparência:** Humana jovem de vinte e dois anos, magra, pele clara com dedo indicador manchado de tinta vermelha, cabelos pretos presos em coque alto com lápis, túnica simples cinza-claro sobre calça escura e prancheta de madeira sob o braço em Refúgio da Névoa Sereno.
+**Raça:** Humano dos Conventos
 **Ilha:** Refúgio da Névoa Sereno
 **Facção:** Cúria das Correntes Velhas
 **Escola e sistema:** Cerco de Tenda e Lacre (energia_amaldicoada)
@@ -1897,6 +2035,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: North Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Liminos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Mensageiro clandestino que atravessa bloqueios de porto lendo brechas nas sombras e carregando selos roubados.
 **Aparência:** Limino comprido e ágil de passos leves, pele clara sem sardas, sobrancelhas arqueadas e dupla pupila âmbar-claro, capa preta curta sobre colete de lã cinza e botinas gastas sem salto em Canal das Gaivotas Bravo.
+**Raça:** Limino
 **Ilha:** Canal das Gaivotas Bravo
 **Facção:** Procissão da Fumaça Branca
 **Escola e sistema:** Escolta de Papel e Breu (energia_amaldicoada)
@@ -1910,6 +2049,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: A · raça: Alcatrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Sentinela de procissão cujo peito oco de cedro vibra feito sino de madeira para espantar rastro de energia inimiga.
 **Aparência:** Alcatrino alto moldado em ripas grossas de cedro negro unidas por piche espesso e costura de linho encerado, peito oco largo com fendas finas de ressonância, olhos fundos cinza-fosco sob testa plana sem pelos em Ilha das Almas Perdida.
+**Raça:** Alcatrino
 **Ilha:** Ilha das Almas Perdida
 **Facção:** Procissão da Fumaça Branca
 **Escola e sistema:** Ordem de Garganta Fechada (energia_amaldicoada)
@@ -1923,6 +2063,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: East Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Lacrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Fabricante de lacres de cera e tinta ferrosa que marca caixas de ervas raras para evitar deterioração no transporte.
 **Aparência:** Lacrina miúda de postura ereta perto dos trinta e nove anos, pele pálida-acinzentada e lábios vinho suaves, veias finas escuras aparentes sob o pulso, cabelo preto preso com pente simples, avental escuro manchado de cera sobre camisa fechada em Rocha do Vulcão Esquecida.
+**Raça:** Lacrino
 **Ilha:** Rocha do Vulcão Esquecida
 **Facção:** Casa do Lacre Vermelho
 **Escola e sistema:** Ofício da Veia Selada (energia_amaldicoada)
@@ -1936,6 +2077,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Médico de barcaça de resgate que sutura cortes profundos durante tempestades e estabiliza marinheiros retirados de recifes.
 **Aparência:** Humano robusto perto dos quarenta e três anos, pele morena curtida de sal e sol, barba curta com fios brancos, camisa de algodão cinza de mangas dobradas sob capa impermeável amarela, botas grossas e bolsa de couro fechada em Santuário da Cascata Escarpado.
+**Raça:** Humano dos Conventos
 **Ilha:** Santuário da Cascata Escarpado
 **Facção:** Independente (médico de barcaça de resgate)
 **Escola e sistema:** Inversão de Pulso e Sutura (energia_amaldicoada)
@@ -1949,6 +2091,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: A · raça: Cerrenos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Fiscal de armas seladas que testa o peso e o equilíbrio de bastões ferrados usando apenas a força do braço seco e olhar frio.
 **Aparência:** Cerreno de estatura baixa e ombros imensos sem gordura, pele morena-avermelhada de sal, cabelos pretos bem curtos com entradas altas, túnica grossa cinza sem mangas sob colete de couro travado por fivelas em Angra dos Naufragados Eterna.
+**Raça:** Cerreno
 **Ilha:** Angra dos Naufragados Eterna
 **Facção:** Casa da Encosta Seca
 **Escola e sistema:** Ofício da Veia Selada (energia_amaldicoada)
@@ -1962,6 +2105,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Lavadeira de mantos brancos que ferve tecidos sujos de cera, fumaça e barro vermelho antes do sino do meio-dia.
 **Aparência:** Humana de meia-idade com braços fortes e rosto corado de vapor, pele clara cheia de linhas de riso, cabelo grisalho amarrado em lenço xadrez, avental comprido de brim úmido sobre vestido simples cinza em um quintal de varais cheios em Pico da Calmaria Alto.
+**Raça:** Humano dos Conventos
 **Ilha:** Pico da Calmaria Alto
 **Facção:** Independente (lavadeira de mantos brancos)
 **Escola e sistema:** Cerco de Tenda e Lacre (energia_amaldicoada)
@@ -1975,6 +2119,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Cantarinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Regente de vigília noturna que organiza turnos de coro grave em portos sujeitos a neblina parada e vazamentos frios.
 **Aparência:** Cantarino alto de caixa torácica ampla e ombros largos, pele de barro escuro com duas pregas nítidas correndo até a clavícula e sulcos nas laterais da boca, cabelo crespo grisalho, capa escura de tecido pesado abotoada no queixo em Refúgio dos Golfinhos Soberano.
+**Raça:** Cantarino
 **Ilha:** Refúgio dos Golfinhos Soberano
 **Facção:** Colégio do Sino Calado
 **Escola e sistema:** Ordem de Garganta Fechada (energia_amaldicoada)
@@ -1988,6 +2133,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: D · raça: Lacrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Costureira de envelopes encerados que fecha recados da família com fio preto e cera escura antes da partida da barca.
 **Aparência:** Lacrina esguia e calada perto dos trinta anos, pele pálida-cinza, lábios vinho escuros e veias nítidas no punho direito frio, cabelos lisos negros presos em rabo baixo, túnica escura de mangas compridas e tesoura de ponta curva no bolso em Rocha de Prata Distante.
+**Raça:** Lacrino
 **Ilha:** Rocha de Prata Distante
 **Facção:** Casa do Lacre Vermelho
 **Escola e sistema:** Escolta de Papel e Breu (energia_amaldicoada)
@@ -2001,6 +2147,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: SS · raça: Liminos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Inquisidor de barreiras antigas que desata lacres seculares para conter fendas abertas por guerras passadas no mar aberto.
 **Aparência:** Limino muito alto de dedos compridos e rosto anguloso, pele branca seca sem nenhuma marca de sol, sobrancelhas altas e duas pupilas estreitas em íris cinza-claro, manto escuro simples sem bordado com faixa branca no pulso em Santuário da Baleia Profundo.
+**Raça:** Limino
 **Ilha:** Santuário da Baleia Profundo
 **Facção:** Cúria das Correntes Velhas
 **Escola e sistema:** Ofício da Veia Selada (energia_amaldicoada)
@@ -2014,6 +2161,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: South Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Alcatrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Guardião de comporta que empurra pranchas pesadas de madeira e sal para segurar a vazante nos tanques da vila costeira.
 **Aparência:** Alcatrino quadrado e baixo talhado em tábuas grossas de maçaranduba curtida em salmoura, costuras de linho encerado cruzando a cintura e ombros, olhos fundos foscos âmbar sob testa plana úmida, segurando alavanca de ferro em Vila dos Golfinhos Dourada.
+**Raça:** Alcatrino
 **Ilha:** Vila dos Golfinhos Dourada
 **Facção:** Independente (porteiro de comporta de sal)
 **Escola e sistema:** Troca de Carne e Vigor (energia_amaldicoada)
@@ -2027,6 +2175,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: East Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: D · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Estudante de curativos que aprende a sentir o calor errado de feridas feitas por energia fria antes de tentar suturá-las.
 **Aparência:** Humano de vinte anos, magro e cuidadoso, pele clara de sardas suaves, cabelos castanhos curtos com uma mecha caída no rosto, avental limpo de algodão sobre camisa cinza arregaçada e caderno pequeno de anotações em Fondeadouro do Coral Distante.
+**Raça:** Humano dos Conventos
 **Ilha:** Fondeadouro do Coral Distante
 **Facção:** Colégio do Sino Calado
 **Escola e sistema:** Inversão de Pulso e Sutura (energia_amaldicoada)
@@ -2040,6 +2189,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: North Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: E · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Carregador de leilão que transporta caixas lacradas entre porões úmidos e barcas pequenas sem acender lamparina na rua.
 **Aparência:** Humano atarracado perto dos vinte e oito anos, pele morena com marcas de alça de couro nos ombros, cabelo preto raspado dos lados, jaqueta surrada marrom com gola levantada, calça cinza grossa e saco de pano para enrolar caixa em Refúgio das Estrelas Alto.
+**Raça:** Humano dos Conventos
 **Ilha:** Refúgio das Estrelas Alto
 **Facção:** Leiloeiros do Pano Rasgado
 **Escola e sistema:** Escolta de Papel e Breu (energia_amaldicoada)
@@ -2053,6 +2203,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Lacrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Médica de claustro que prepara soro frio e sutura veias rompidas em combates contra maldições costeiras pesadas.
 **Aparência:** Lacrina alta de porte sereno, pele cinza-cera e lábios vinho suaves, veias escuras bem visíveis na dobra do cotovelo, cabelos pretos presos com dois grampos de ferro, jaleco comprido de pano cru com bolso fundo para agulhas em Fondeadouro de Ferro Sagrado.
+**Raça:** Lacrino
 **Ilha:** Fondeadouro de Ferro Sagrado
 **Facção:** Casa do Lacre Vermelho
 **Escola e sistema:** Inversão de Pulso e Sutura (energia_amaldicoada)
@@ -2066,6 +2217,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: A · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Especialista em cortinas móveis que arma cercos discretos em volta de barcos inteiros para esconder resgates clandestinos.
 **Aparência:** Humano alto e esguio perto dos trinta e seis anos, pele oliva queimada nas maçãs do rosto, cabelo preto despenteado sob capuz escuro enrolado no pescoço, casaco cinza impermeável com tiras amarradas na cintura e bolsas de giz grosso em Península do Crepúsculo Solitária.
+**Raça:** Humano dos Conventos
 **Ilha:** Península do Crepúsculo Solitária
 **Facção:** Procissão da Fumaça Branca
 **Escola e sistema:** Cerco de Tenda e Lacre (energia_amaldicoada)
@@ -2079,6 +2231,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Cerrenos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Guarda de depósito e lutadora de mão limpa que barra entrada de ladrões sem precisar de talismã ou vela acesa.
 **Aparência:** Cerrena compacta e maciça de braços fortes e pescoço firme, pele parda-escura com marcas de treino nas juntas dos dedos, cabelo crespo preso bem curto, colete escuro de brim reforçado sobre camisa branca fechada e botas de couro grosso em Fondeadouro do Falcão Velho.
+**Raça:** Cerreno
 **Ilha:** Fondeadouro do Falcão Velho
 **Facção:** Casa da Encosta Seca
 **Escola e sistema:** Troca de Carne e Vigor (energia_amaldicoada)
@@ -2092,6 +2245,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: North Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: D · raça: Cantarinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Vigia de cais que mede a distância da neblina usando assobios graves e avisa botes atrasados sobre pedra escondida.
 **Aparência:** Cantarino baixo de peito cheio e braços curtidos, pele em tom de barro pálido com sulcos rasos junto à boca e duas pregas grossas nas laterais do pescoço, bigode grisalho curto, casaco de lã verde-escuro fechado e boné gasto em Pico dos Golfinhos Antigo.
+**Raça:** Cantarino
 **Ilha:** Pico dos Golfinhos Antigo
 **Facção:** Independente (ajudante de cais que mede maré no assobio)
 **Escola e sistema:** Ordem de Garganta Fechada (energia_amaldicoada)
@@ -2105,6 +2259,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: A · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Inspetora de contratos antigos que identifica cláusulas quebradas em juramentos familiares antes que o voto estoure na porta.
 **Aparência:** Humana esbelta perto dos trinta e nove anos, pele clara de traços firmes, cabelos pretos muito lisos presos em coque com alfinete de osso, capa longa azul-escura sobre roupa de lã cinza e estojo fino de tinta preta em Abrigo da Alvorada Feroz.
+**Raça:** Humano dos Conventos
 **Ilha:** Abrigo da Alvorada Feroz
 **Facção:** Cúria das Correntes Velhas
 **Escola e sistema:** Ofício da Veia Selada (energia_amaldicoada)
@@ -2118,6 +2273,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: South Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Lacrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Armador de cercos noturnos que desenha linhas de sangue frio diluído em salmoura para travar entradas de cemitérios costeiros.
 **Aparência:** Lacrino alto de ombros estreitos e olhos atentos, pele pálida-cinza de cera fria, lábios vinho escuros e veias grossas bem visíveis no pescoço, cabelos castanhos curtos com fios brancos, casaco longo escuro com bolsos cheios de vidros pequenos em Santuário da Alvorada Profundo.
+**Raça:** Lacrino
 **Ilha:** Santuário da Alvorada Profundo
 **Facção:** Casa do Lacre Vermelho
 **Escola e sistema:** Cerco de Tenda e Lacre (energia_amaldicoada)
@@ -2131,6 +2287,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: East Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Liminos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Guia de vielas que acompanha viajantes marcados por boatos usando visão dupla para ler frestas de vigilância nas torres.
 **Aparência:** Limina esguia de pernas longas e dedos finos, pele muito clara seca sem sardas, sobrancelhas arqueadas e duas pupilas cinza-azuladas em íris calma, cabelo preto preso sob lenço de algodão pardo, jaqueta cinza de bolsos fundos e sandálias de couro silenciosas em Estreito do Abismo Soberano.
+**Raça:** Limino
 **Ilha:** Estreito do Abismo Soberano
 **Facção:** Procissão da Fumaça Branca
 **Escola e sistema:** Escolta de Papel e Breu (energia_amaldicoada)
@@ -2144,6 +2301,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: A · raça: Alcatrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Guarda-muro de galeria que trava aberturas antigas de pedra usando corpo de madeira encerada e corrente presa ao chão.
 **Aparência:** Alcatrino alto e largo moldado em pranchas escuras de cedro velho e resina seca de breu, emendas cosidas em couro grosso nos cotovelos e joelhos, olhos fundos cinza-fosco sob testa lisa sem pelos, em pé junto a arco pesado em Costa do Dragão Esmeralda.
+**Raça:** Alcatrino
 **Ilha:** Costa do Dragão Esmeralda
 **Facção:** Cúria das Correntes Velhas
 **Escola e sistema:** Troca de Carne e Vigor (energia_amaldicoada)
@@ -2157,6 +2315,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: E · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Amolador de cais que afia facas de peixe, tesouras de costura e lâminas gastas de novatos com pedra d'água fina.
 **Aparência:** Humano grisalho perto dos sessenta e um anos, pele clara curtida com calos fundos nos polegares, bigode branco bem aparado, avental de couro pardo sobre camisa clara de mangas dobradas, sentado diante de banco de amolar em Costa do Faroleiro Branca.
+**Raça:** Humano dos Conventos
 **Ilha:** Costa do Faroleiro Branca
 **Facção:** Independente (amolador de facas e tesouras)
 **Escola e sistema:** Ofício da Veia Selada (energia_amaldicoada)
@@ -2170,6 +2329,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: S · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Cirurgiã-chefe de abrigo neutro que fecha feridas de guerra de qualquer facção contanto que deixem a arma fora da tenda.
 **Aparência:** Humana serena perto dos quarenta e oito anos, pele clara marcada de noites longas de vigília, cabelo preto com fios prateados cortado reto na nuca, casaco branco longo com punhos bem fechados sobre roupa escura e maleta simples em Passagem da Serpente Pacífica.
+**Raça:** Humano dos Conventos
 **Ilha:** Passagem da Serpente Pacífica
 **Facção:** Colégio do Sino Calado
 **Escola e sistema:** Inversão de Pulso e Sutura (energia_amaldicoada)
@@ -2183,6 +2343,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: A · raça: Cerrenos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Escolta de alto-mar que atravessa cercos inimigos sem deixar rastro de energia para recuperar carregamentos apreendidos.
 **Aparência:** Cerreno alto e compacto de ombros grossos e pescoço seco, pele curtida em tom castanho-escuro com cicatriz antiga no maxilar, cabelo raspado curto, capa impermeável cinza-chumbo sobre colete de couro grosso e facas curtas no cinto em Praia do Coral Esmeralda.
+**Raça:** Cerreno
 **Ilha:** Praia do Coral Esmeralda
 **Facção:** Casa da Encosta Seca
 **Escola e sistema:** Escolta de Papel e Breu (energia_amaldicoada)
@@ -2196,6 +2357,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Cantarinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Vocalista de contenção que dispara notas graves rápidas para abafar ordens de patrulhas inimigas durante fugas de barco.
 **Aparência:** Cantarina forte de peito largo e postura segura, pele ocre seca com sulcos leves junto à boca e duas pregas firmes no pescoço, cabelos pretos cacheados presos sob lenço bordô, casaco curto de lã escura sobre calça grossa em Garganta do Luar Cinzenta.
+**Raça:** Cantarino
 **Ilha:** Garganta do Luar Cinzenta
 **Facção:** Procissão da Fumaça Branca
 **Escola e sistema:** Ordem de Garganta Fechada (energia_amaldicoada)
@@ -2209,6 +2371,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: D · raça: Liminos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Aprendiz de auditoria médica que anota marcas antigas de frio e cicatrização lenta em fichas guardadas no mosteiro.
 **Aparência:** Limino comprido e magro perto dos vinte e três anos, dedos finos limpos de tinta preta, pele clara seca sem sardas e duas pupilas estreitas em íris âmbar pálida, camisa cinza fechada com caderno grosso de capa escura sob o braço em Abrigo do Vagalume Alto.
+**Raça:** Limino
 **Ilha:** Abrigo do Vagalume Alto
 **Facção:** Cúria das Correntes Velhas
 **Escola e sistema:** Inversão de Pulso e Sutura (energia_amaldicoada)
@@ -2222,6 +2385,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Novo Mundo · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Alcatrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Guardião de armazém que estica lonas grossas embebidas em resina para abafar o cheiro de relíquias antes de leilões.
 **Aparência:** Alcatrino de ombros largos moldado em tábuas escuras de jacarandá e piche espesso, tiras grossas de linho encerado prendendo o tronco e as coxas, olhos fundos cinza-fosco sob testa chata úmida, segurando rolo de lona preta em Escarpada do Naufrágio Serena.
+**Raça:** Alcatrino
 **Ilha:** Escarpada do Naufrágio Serena
 **Facção:** Leiloeiros do Pano Rasgado
 **Escola e sistema:** Cerco de Tenda e Lacre (energia_amaldicoada)
@@ -2235,6 +2399,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: North Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: C · raça: Lacrinos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Artesã de sinetes vermelhos que marca caixas de erva e ferro frio para preservar cargas em viagens compridas pelo norte.
 **Aparência:** Lacrina miúda de postura ereta perto dos trinta e três anos, pele cinza-clara como cera fria, lábios vinho escuros e veias pretas finas aparentes nos pulsos, cabelo liso preto preso em trança curta, avental bordô escuro sobre camisa fechada em Porto de Ferro Oculto.
+**Raça:** Lacrino
 **Ilha:** Porto de Ferro Oculto
 **Facção:** Casa do Lacre Vermelho
 **Escola e sistema:** Ofício da Veia Selada (energia_amaldicoada)
@@ -2248,6 +2413,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: South Blue · cultura: Conventos de Barreiras (Jujutsu) · rank: civil · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Estivador aposentado que senta no cais contando causas antigas de naufrágio e ensina nós simples para garotos novos.
 **Aparência:** Humano idoso de costas curvadas mas braços ainda firmes, pele bronzeada cheia de rugas secas, cabelos brancos ralos sob gorro azul gasto, camisa clara aberta no colarinho sob colete pardo e corda velha enrolada no joelho em Rocha dos Naufragados Branca.
+**Raça:** Humano dos Conventos
 **Ilha:** Rocha dos Naufragados Branca
 **Facção:** Independente (estivador aposentado e contador de histórias)
 **Escola e sistema:** Troca de Carne e Vigor (energia_amaldicoada)
@@ -2261,6 +2427,7 @@ ID: a definir; 47 anos; Dona de casa de caldos; Porto do Infinito Calado (Novo M
 `original: sim · mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · rank: B · raça: Humanos dos Conventos · sistema: energia_amaldicoada · coleção: CONVENTOS_ORIGINAIS`
 **Papel:** Pregoeira de doca clandestina que impõe silêncio de mão levantada e fecha leilões rápidos antes de a patrulha dobrar a esquina.
 **Aparência:** Humana alta perto dos quarenta e quatro anos, pele morena seca, cabelos castanhos com fios grisalhos presos em coque firme, sobrecasaca curta azul-petróleo sobre camisa branca simples, lenço escuro enrolado no pescoço e sininho de latão no bolso em Estreito das Conchas Luminoso.
+**Raça:** Humano dos Conventos
 **Ilha:** Estreito das Conchas Luminoso
 **Facção:** Leiloeiros do Pano Rasgado
 **Escola e sistema:** Ordem de Garganta Fechada (energia_amaldicoada)

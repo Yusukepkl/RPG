@@ -7,9 +7,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - Brígida Ferraz, Gangplank e Jack constam como capitães piratas com navio e tripulação em `tripulacoes/runeterra.md`.
 
 ## RUN-CAM-aatrox — Kardul da Fossa
-`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SSS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SSS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-08`
 **Papel:** Combatente de outra era preso dentro de um cutelo amaldiçoado que rouba corpos naufragados só para tentar dar fim à própria sina nos cais de guerra.
 **Aparência:** Corpo alto e magro revestido de placas de ferro verde-azinhavre cheias de cracas, sem asas, com elmo fechado de escafandro antigo e um arpão-espada de osso escuro grudado ao pulso.
+**Raça:** Embainhado
 **Ilha:** Praia das Espadas Fincadas
 **Facção:** Preso na Lâmina
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
@@ -20,9 +21,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Trapiche novo, frota cheia ou império de pedra — tudo afunda pro mesmo lodo quando esse ferro começa a chiar por corpo novo."
 
 ## RUN-CAM-ahri — Sumire Takai
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-03`
 **Papel:** Andarilha de sangue antigo que navega entre enseadas e matas fechadas de Ionia atrás de pistas do seu clã desaparecido, contendo o impulso de sugar lembranças alheias.
 **Aparência:** Mulher de pele oliva e cabelos pretos curtos em ondas, chapéu de palha lacada preso por fita verde, casaco de linho cinza-sal e três fitas de pano trançado no cinto que flutuam pingando água fria.
+**Raça:** Encantado
 **Ilha:** Matas do Musgo Azul
 **Facção:** Independente (Ionia)
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
@@ -33,9 +35,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se teu bando fechar minha trilha no cais, vai remar de volta lembrando só do gosto de salmoura e do nome errado."
 
 ## RUN-CAM-akali — Nozomi Kaji
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: chakra · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: chakra · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Ex-aluna do Templo do Lago Cinza que abandonou as rezas demoradas do alto da serra para vigiar sozinha as praias e trapiches de Ionia contra saqueadores.
 **Aparência:** Mulher de rosto à mostra com risco fino no queixo, cabelo castanho raspado numa lateral, túnica curta de lona índigo amarrada com barbante, alpercatas de cânhamo e dois punhais curvos de pesca presos na coxa.
+**Raça:** Humano de Runeterra
 **Ilha:** Templo do Lago Cinza
 **Facção:** Dissidente do Templo do Lago Cinza
 **Escola e sistema:** Mosteiro-do-Prumo (`chakra`)
@@ -46,9 +49,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Espera atrás da fumaça de breu e não cruza a minha passada. Eu corto a amarra deles antes da sineta dar a hora."
 
 ## RUN-CAM-akshan — Rafik Nassar
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Vigia sem crachá que cruza os ancoradouros de Shurima cobrando dívidas velhas com corda de arpéu, conversa fácil e uma arma de bronze que às vezes desfaz morte fresca.
 **Aparência:** Homem moreno baixo e largo de peito, barba fina em ponta, turbante de algodão cru, túnica terracota fechada até a gola, um mosquete curto de cano duplo em ébano e arpéu de ferro batido preso ao ombro.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Independente (Shurima)
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -59,9 +63,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Me mostra quem derrubou teu contramestre agora cedo que ainda dá tempo de trazer o homem de volta pro rancho."
 
 ## RUN-CAM-alistar — Bramir
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-03`
 **Papel:** Homem-touro que quebrou a corrente das arenas de Noxus e agora escolta fugitivos e cativos pelos portos, derrubando quem aparece com algema ou chicote.
 **Aparência:** Corpo atarracado de pelagem marrom-ferrugem empoeirada, focinho largo com argola aberta de cobre, chifres grossos curvos para a frente, avental de lona de estivador sobre ombros nus e antebraços enfaixados em corda seca.
+**Raça:** Encantado
 **Ilha:** Roda de Laje Rubra
 **Facção:** Homem-touro livre
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -72,9 +77,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A rixa de vocês com a capital não me interessa, só não bota a mão em quem já tá amarrado no poste."
 
 ## RUN-CAM-ambessa — Soraia Dren
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Comandante veterana de Noxus que vende escolta armada, aço temperado e conselho duro nos portos para segurar o peso político da própria casa.
 **Aparência:** Mulher compacta de ombros largos e pele negra retinta, cabeça raspada brilhando de sal, jaqueta cinza-chumbo de gola de lã grossa e uma maça curta de cabo emborrachado presa às costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Independente (Noxus)
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -85,9 +91,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quer ancorar no meu lado da baía? Mostra serviço na prancha e deixa desculpa boiando fora do quebra-mar."
 
 ## RUN-CAM-amumu — Idris
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Menino tocado pela maldição do Sepulcro da Areia Vermelha que perambula pelos cais de Shurima procurando um amigo que não seque ao chegar perto.
 **Aparência:** Garoto magro de pele escura queimada de sol, capuz de brim azul-pálido baixado sobre a testa, luvas grossas de couro curtido até os cotovelos e um sino miúdo de barro amarrado no pescoço.
+**Raça:** Humano de Runeterra
 **Ilha:** Sepulcro da Areia Vermelha
 **Facção:** Solitário de Shurima
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -111,9 +118,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Já assisti três trapiches virarem estilhaço nessa baía; se querem ver o degelo, repartam a lenha do porão."
 
 ## RUN-CAM-annie — Lela Borralho
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Menina errante que carrega fogo solto nas mãos e atravessa povoados de costa com um boneco de estopa que inflama assim que ela leva susto.
 **Aparência:** Garota pequena de pele clara cheia de sardas, cabelo castanho crespo em dois tufos presos por barbante, capa amarela de lona remendada e um macaco-prego de pano costurado com botões de madrepérola.
+**Raça:** Humano de Runeterra
 **Ilha:** Dregbourne
 **Facção:** Errante
 **Escola e sistema:** Arcanismo das Lascas de Chumbo Vivo (`mana`)
@@ -124,9 +132,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tem batata assada nesse convés? Acendo a brasa da cozinha em um piscar, mas não prometo salvar a panela."
 
 ## RUN-CAM-aphelios — Malku
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Atirador mudo da Seguidores-da-Lâmpada-Fria que engole chá amargo de flor de serra para escutar a irmã gêmea e receber armas de pedra alva na noite fechada.
 **Aparência:** Homem alto e magro de pele morena avermelhada, cabelo louro-cinza raspado curto, poncho grosso de feltro ocre e uma besta dobrável de osso e prata fosca encostada no quadril.
+**Raça:** Humano de Runeterra
 **Ilha:** Grutas da Prata Calada
 **Facção:** Seguidores-da-Lâmpada-Fria
 **Escola e sistema:** Ordem Lunari (`mana`)
@@ -137,9 +146,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Chaska fala baixo no ouvido dele) A infusão corta o peito dele inteiro, mas a mão não treme enquanto a nuvem abrir."
 
 ## RUN-CAM-ashe — Ragna Lind
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Chefe da Clã-da-Lareira-Aberta que prefere fechar rota de pesca, trigo e trégua difícil entre aldeias famintas de Freljord a viver de saque.
 **Aparência:** Mulher de meia-idade com marcas de vento nos cantos dos olhos, cabelo ruivo-escuro em trança grossa de lado, parka de couro de foca cinza-chumbo e um arco curto de osso de baleia com pinho encerado.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Clã-da-Lareira-Aberta
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
@@ -163,9 +173,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Aproveita a calmaria enquanto essa argola aperta meu pescoço. No dia que ela ceder, nem o horizonte volta pro lugar."
 
 ## RUN-CAM-aurora — Tuuli Nyman
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Estudiosa de Freljord que enxerga vultos de gente perdida perto das casas de madeira e tenta mandar cada um embora sem machucar quem vive ali.
 **Aparência:** Mulher alta e estreita de ombros, cabelos pretos lisos em rabo baixo, gorro de tricô verde-musgo sem aba, lupa de aro de chifre pendurada no peito e lanterna de óleo de foca numa vara torta.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Independente (Freljord)
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -176,9 +187,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se vocês largarem o malho por cinco minutos, consigo copiar o rumo que o sujeito tá tentando apontar na névoa."
 
 ## RUN-CAM-azir — Khenuar
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-07`
 **Papel:** Soberano ressuscitado de Shurima que levanta paredões de areia prensada para reerguer os velhos cais do deserto e cobrar imposto de passagem.
 **Aparência:** Figura alta em armadura de latão escurecido e couro de camelo, elmo fechado em forma de bico de corvo-da-duna com viseira estreita e cetro chato parecido com remo de cerâmica esmaltada.
+**Raça:** Areano
 **Ilha:** Capital do Canal Dourado
 **Facção:** Corte-do-Meio-Dia
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -189,9 +201,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Sela o manifesto com honestidade e meus vigias de areia abrem a comporta limpa até o ancoradouro do oásis."
 
 ## RUN-CAM-bardo — Tindaro
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SSS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SSS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Andarilho calado que recolhe bugigangas perigosas fora do lugar pelas ilhas antes que algum ganancioso afunde uma vila inteira por descuido.
 **Aparência:** Figura magra e curvada numa capa de feltro cinza costurada com restos de lona, viseira de madeira furada em zigue-zague sobre o rosto, cesto de vime nas costas e um apito comprido de osso.
+**Raça:** Humano de Runeterra
 **Ilha:** Mesa dos Quatro Ventos
 **Facção:** Andarilho celeste
 **Escola e sistema:** Arcanismo das Lascas de Chumbo Vivo (`mana`)
@@ -202,9 +215,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Um silvo curto sobe pela amurada e o nó da escota se desfaz sozinho, avisando que a hora de partir venceu.)"
 
 ## RUN-CAM-belveth — Orvessa
-`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: SSS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: SSS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-09`
 **Papel:** Soberana surgida do mar devorado pela fenda que conversa com boa educação enquanto dá às docas a escolha de abrir mão de tudo antes da maré roxa cobrir a praia.
 **Aparência:** Corpo comprido parecido com medusa achatada cor de ardósia e vinho velho, sem face humana, com fileira de olhos foscos de peixe fundo e tentáculos moles arrastando como cabos podres.
+**Raça:** Fendeiro
 **Ilha:** Bacia das Docas de Salmoura
 **Facção:** Horda do Vazio
 **Escola e sistema:** Culto e Corrupção do Vazio (`energia_amaldicoada`)
@@ -228,9 +242,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tirei teu vigia da vala antes da carroça passar. Ele tá inteiro, só ficou sem a bota do pé esquerdo."
 
 ## RUN-CAM-brand — Cícero Fuligem
-`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Ex-aprendiz comido por fogo rúnico que salta de trapiche em trapiche deixando trilha de brasa apagada enquanto fareja outros cacos antigos.
 **Aparência:** Homem encurvado de pele cinzenta ressecada como casca de vulcão frio, sobrancelhas queimadas, barba curta de carvão, trapos molhados fumegando nos ombros e um aro de cobre derretido cravado no antebraço.
+**Raça:** Humano de Runeterra
 **Ilha:** Anel dos Pinos Selados
 **Facção:** Flagelo das brasas
 **Escola e sistema:** Arcanismo das Lascas de Chumbo Vivo (`mana`)
@@ -241,9 +256,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Já tive sangue frio como vocês; sobrou só o estopim e o caminho até quem enterrou o próximo caco."
 
 ## RUN-CAM-braum — Bjarne
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Defensor bem-humorado das vilas de Freljord que leva um escudo imenso para segurar deslizamento de gelo, bicho faminto e bando saqueador.
 **Aparência:** Homem baixo e muito largo de ombros, cabelos castanhos grisalhos em tranças, barba fechada cheia, jaqueta abotoada de couro de morsa e escudo largo feito de casco de baleia com ripas de ferro.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Clã-da-Lareira-Aberta
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -254,9 +270,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Dar murro pesado qualquer grandalhão sabe; bonito mesmo é segurar a pancada pra quem é miúdo voltar pro barco."
 
 ## RUN-CAM-briar — Rute Morde-Cabo
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Fugitiva criada nos porões da Loja-do-Cravo-Seco que tenta conviver com marujos nos portos sem deixar a própria fome de sangue tomar as rédeas.
 **Aparência:** Jovem de pele parda bronzeada, cabelo preto curto e crespo bagunçado, macacão grosso de marinheiro sujo de piche e um par de algemas curtas de madeira e latão ligando os pulsos por corrente fina.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Loja-do-Cravo-Seco (fugitiva)
 **Escola e sistema:** Mutação Quimtec e Simbiose do Vazio (`fator_mutante`)
@@ -267,9 +284,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se essa trava arrebentar sozinha, sobe logo pro mastro da gávea e só desce quando eu parar de rosnar, fechado?"
 
 ## RUN-CAM-caitlyn — Edna Tavira
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Xerife regrada de Piltover que fecha o cerco a contrabandistas e sabotadores pelas docas altas com caderno de horários e tiro limpo.
 **Aparência:** Mulher de altura mediana e ombros retos, pele parda, cabelo preto cacheado preso com grampo de latão, sobretudo cinza-chumbo de botão duplo, quepe baixo e carabina escura com mira simples de bronze.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Casas-da-Ponte-Alta
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
@@ -280,9 +298,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não gasto chumbo pra assustar gaivota. Pousa a pistola nas tábuas que a gente acerta a conta no galpão."
 
 ## RUN-CAM-camille — Delfina Rezende
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: S · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: S · sistema: alquimia · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Executora calculada de uma casa rica de Piltover que apara desordem e concorrência usando próteses de metal afiado e zero tolerância para improviso.
 **Aparência:** Mulher idosa de rosto anguloso e pele morena clara, cabelo castanho-grisalho em coque preso com agulha de prata, casaco longo cor de vinho fechado no queixo, monóculo de cristal e braço mecânico que termina em tesoura pesada.
+**Raça:** Humano de Runeterra
 **Ilha:** Colégio das Cúpulas Claras
 **Facção:** Casa alta de Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -293,9 +312,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Chá ralo e acordo mal amarrado denunciam o mesmo defeito: desleixo de quem manda na cozinha."
 
 ## RUN-CAM-cassiopeia — Fúlvia Dras
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-04`
 **Papel:** Nobre mudada em serpente depois de mexer numa tumba de Shurima, hoje cuidando de chantagens, venenos e acordos ocultos para a Loja-do-Cravo-Seco.
 **Aparência:** Tronco fino de pele amarelada como marfim gasto, cabelo preto oleoso cortado na orelha, turbante liso de seda bordô e parte de baixo de cobra-marinha listrada em cinza e ocre.
+**Raça:** Guelreiro
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Loja-do-Cravo-Seco
 **Escola e sistema:** Hemomancia e Loja-do-Cravo-Seco (`mana`)
@@ -306,9 +326,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Segredo de Noxus rende mais que baú de moeda raspada, desde que você suporte o amargo da troca."
 
 ## RUN-CAM-chogath — Bulgor
-`original: sim · mar: O Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: SSS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: O Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: SSS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-09`
 **Papel:** Fera voraz da fenda que engrossa a casca a cada navio, recife ou cardume devorado, ameaçando trancar rotas inteiras no mar aberto.
 **Aparência:** Bicho enorme e baixo parecido com caranguejo-ferradura de carapaça preto-fosca e cinza-osso, boca circular por baixo do ventre com placas de marfim e antenas grossas farejando madeira molhada.
+**Raça:** Fendeiro
 **Ilha:** Lagoa Sem Horizonte
 **Facção:** Horda do Vazio
 **Escola e sistema:** Culto e Corrupção do Vazio (`energia_amaldicoada`)
@@ -319,9 +340,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vem num brigue maior na próxima, miúdo. Assim a janta rende mais sem eu catar farpa."
 
 ## RUN-CAM-corki — Nilo Catavento
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-02`
 **Papel:** Piloto baixinho e veterano de Bandópolis que ronda os céus e trapiches de Piltover numa geringonça voadora barulhenta carregada de fumaça e fósforo.
 **Aparência:** Anão peludo de pele acobreada e cavanhaque ruivo partido em garfo, boné de couro virado para trás, lenço listrado e um pequeno balão rígido a manivela com hélice lateral de lata e dois tubos de sinalizador.
+**Raça:** Felpudo
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Concílio-das-Fechaduras
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
@@ -332,9 +354,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se aquela escuna não baixar bandeira até eu contar três, vai ganhar chuva de fósforo direto na vela mestra."
 
 ## RUN-CAM-darius — Kamil Dorva
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** General de frente do Mesa-dos-Três-Ferros que entra primeiro no rombo da muralha e cobra disciplina seca até dos capitães mais velhos.
 **Aparência:** Homem baixo e atarracado de pele escura curtida, barba cerrada grisalha, cabeça rapada com cicatriz torta na nuca, casaco de couro com chapas de latão fosco e uma maça-lança curta de ferro batido.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Mesa-dos-Três-Ferros
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -345,9 +368,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Um passo atrás no quebra-mar entrega o porto inteiro. Se recuar hoje, amanhã não sobra cais pra voltar."
 
 ## RUN-CAM-diana — Zaira
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Guerreira marcada pela lua que percorre as encostas de Monte Targon encarando patrulhas solares para manter de pé a memória da Seguidores-da-Lâmpada-Fria.
 **Aparência:** Mulher de pele oliva e sardas, cabelos castanhos curtos e ondulados com faixa azul-noite na testa, gibão de couro claro com placas de prata opaca e cimitarra escura de empunhadura de osso.
+**Raça:** Humano de Runeterra
 **Ilha:** Grutas da Prata Calada
 **Facção:** Seguidores-da-Lâmpada-Fria
 **Escola e sistema:** Ordem Lunari (`mana`)
@@ -358,9 +382,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não pedi balsa nem escolta, mas se a tua rota corta posto de guarda do sol, eu desço na frente."
 
 ## RUN-CAM-dr-mundo — Doutor Remendo
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Brutamontes alterado de Zaun que se diz cirurgião dedicado e vaga pelos becos aplicando remendos violentos com malho, graxa e garrafas de alcatrão.
 **Aparência:** Corpo corcunda de pele amarelo-enxofre cheia de bolhas secas, avental de açougueiro sujo de óleo sobre camiseta listrada de marujo, bigodão torto e um malho de madeira com pregos enrolado em pano encardido.
+**Raça:** Humano de Runeterra
 **Ilha:** Feira das Lonas Molhadas
 **Facção:** Solto em Zaun
 **Escola e sistema:** Mutação Quimtec e Simbiose do Vazio (`fator_mutante`)
@@ -371,9 +396,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Corre não, moço — consulta na doca não custa moeda e só aperta o peito nos primeiros cinco minutos."
 
 ## RUN-CAM-draven — Tito Alarde
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Carrasco exibido da Roda de Laje Rubra que virou execuções em espetáculo de praça e briga por palmas até em combate de verdade.
 **Aparência:** Homem franzino e ágil de cabeça raspada brilhante, cavanhaque fino encerado, colete aberto de couro mostarda e dois discos dentados de latão girando em boleadeiras curtas.
+**Raça:** Humano de Runeterra
 **Ilha:** Roda de Laje Rubra
 **Facção:** Mesa-dos-Três-Ferros
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -384,9 +410,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Plano comprido é coisa de covarde; dois discos bem arremessados calam o cais e ainda pagam o vinho."
 
 ## RUN-CAM-ekko — Natan Pêndulo
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: A · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: A · sistema: alquimia · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Jovem inventor das galerias de Zaun que chefia os Turma-da-Claraboia e usa uma ampulheta de oficina para testar rotas antes de agir.
 **Aparência:** Rapaz baixo de tranças pretas presas em touca cinza, jaqueta curta de mecânico manchada de graxa, ampulheta de latão com areia azul no peito e chave inglesa reforçada com fita de cobre.
+**Raça:** Humano de Runeterra
 **Ilha:** Becos do Vapor Verde
 **Facção:** Turma-da-Claraboia
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -397,9 +424,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não é o tamanho da folga no relógio que salva o barco, e sim o que você faz antes do apito."
 
 ## RUN-CAM-elise — Matilde Meada
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Nobre de Noxus ligada à Loja-do-Cravo-Seco que recruta expedições gananciosas até as Ilhas das Sombras para alimentar um bicho de oito patas e segurar a juventude.
 **Aparência:** Mulher alta de pele trigueira, cabelos ruivos presos numa rede de pérolas foscas, vestido longo verde-musgo sob capa de oleado contra garoa e agulhas grossas de aço na cintura.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Loja-do-Cravo-Seco
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -410,9 +438,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Linha fina parece besteira até prender o tornozelo certo no meio do corredor apagado."
 
 ## RUN-CAM-evelynn — Noêmia Veludo
-`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Entidade nascida da agonia de guerras antigas que veste rostos bonitos nos cais para atrair marinheiros vaidosos para travessas sem saída.
 **Aparência:** Figura esguia de pele cinza-chumbo, cabelos pretos longos numa trança caída sobre o ombro, xale preto com fio dourado gasto e duas tiras de arame farpado escuro brotando dos pulsos.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto da Coroa Rachada
 **Facção:** Entidade da agonia
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
@@ -423,9 +452,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Gosto de conversa sem plateia — nada estraga mais o clima do que vigia tocando sino na esquina."
 
 ## RUN-CAM-ezreal — Telmo Achado
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Explorador metido a esperto de Piltover que abre túmulos sem permissão usando um bracelete antigo roubado e talento de sobra para escapar na última hora.
 **Aparência:** Rapaz ruivo de sardas e cabelo cacheado curto, chapéu de palha dobrado no bolso traseiro, colete cinza lotado de fivelas e um bracelete largo de cerâmica turquesa no braço esquerdo.
+**Raça:** Humano de Runeterra
 **Ilha:** Colégio das Cúpulas Claras
 **Facção:** Explorador independente
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
@@ -449,9 +479,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Fica calado... tá atrás do paiol... não vira a lanterna, não vira..."
 
 ## RUN-CAM-fiora — Raquel Galvão
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Duelista teimosa de Vila dos Moinhos Azuis em Demacia que limpa a honra da própria casa na ponta da lâmina, sem negar desafio formal de ninguém.
 **Aparência:** Mulher alta de pele negra, cabelo castanho em trança curta presa firme, gibão cinza-pérola sem capa, calça preta de montaria e espadim reto de lâmina escura com copo liso.
+**Raça:** Humano de Runeterra
 **Ilha:** Vila dos Moinhos Azuis
 **Facção:** Casa nobre de Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -462,9 +493,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não entro em roda por bolsa de prata; entro pra ninguém cuspir o nome da minha casa numa mesa de porto."
 
 ## RUN-CAM-fizz — Gobião
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: B · sistema: haki · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: B · sistema: haki · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-04`
 **Papel:** Anfíbio miúdo e moleque das baías que irrita capitães cheios de si, protege cardumes e mergulha de volta na arrebentação com arpão de coral.
 **Aparência:** Criatura baixa de pele verde-lodo pintalgada de branco, crista dorsal eriçada como bagre, pernas curtas de rã e uma lança de coral branco com duas pontas.
+**Raça:** Guelreiro
 **Ilha:** Baía da Areia Oca
 **Facção:** Independente
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -475,9 +507,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Joga uma moeda limpa na baía que eu mostro o canal fundo; joga entulho e amanhã teu leme amanhece solto."
 
 ## RUN-CAM-galio — Alvenar
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-11`
 **Papel:** Estátua pesada de pedra branca erguida para proteger Demacia que só desperta quando sente feitiço forte por perto e adora testar o próprio peso.
 **Aparência:** Colosso agachado feito de granito cinza-esverdeado com musgo seco, sem asas, formato largo de urso de pedra sob elmo chato de vigia e escudos esculpidos nos antebraços.
+**Raça:** Calhau
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Escolta-de-Alabarda
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -488,9 +521,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tira a cesta do caminho, amigo — eu até tento pisar leve, mas tonelada de pedra não pede licença."
 
 ## RUN-CAM-gangplank — Firmino Breu
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: S · sistema: haki · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: S · sistema: haki · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Capitão duro da Armada do Tonel-de-Estopim em Águas de Sentina que escapou da morte para retomar as docas na base de pólvora, ferro e rancor.
 **Aparência:** Homem magro e seco de pele torrada pelo sol, careca com tatuagem de âncora partida na nuca, perna de ferro fundido, casaco verde-petróleo de mercante e trabuco curto junto à espada reta.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Armada do Tonel-de-Estopim
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -501,9 +535,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não gasto sorriso comprando lealdade; pago em prata pra quem rema firme e em chumbo pra quem pisca torto."
 
 ## RUN-CAM-garen — Horácio Cintra
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Capitão disciplinado da Escolta-de-Alabarda que marcha na frente dos escudos segurando o portão com aço pesado e teimosia reta.
 **Aparência:** Homem de porte médio e pescoço grosso, cabelo castanho raspado, bigode reto curto, brigandina de couro azul-marinho pregueada com bronze, escudo quadrado e machadão de cabo curto.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Escolta-de-Alabarda
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -514,9 +549,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Veio vender madeira seca e sal? Baixa o pano e mostra o registro. A gente prefere comércio reto."
 
 ## RUN-CAM-gnar — Kabu
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-02`
 **Papel:** Bicho miúdo e antigo descongelado das pedras de Freljord que brinca com disco de osso até alguém tirar a paciência dele e virar uma fera de pedra e pelo.
 **Aparência:** Criatura baixa de pelagem cinza-azulada listrada, orelhas redondas pequenas, colete de pele de lebre amarrado com tendão e uma roda de osso de foca usada como disco.
+**Raça:** Felpudo
 **Ilha:** Ilhotas da Neve Redonda
 **Facção:** Nômade do norte
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
@@ -527,9 +563,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Brrk... krungh! (Arrepia o pelo cinza e bate o disco de osso com força na amurada.)"
 
 ## RUN-CAM-gragas — Olavo Caneca
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Cervejeiro errante de Freljord que cruza cais e tavernas procurando uma receita sem defeito enquanto aparta briga com um garrafão cheio.
 **Aparência:** Homem alto e seco com barriga dura de tonel, cabelo castanho crespo em rabo curto, bigodão caído sem barba, avental de couro sobre camisa xadrez e um garrafão enorme de barro encapado em vime.
+**Raça:** Humano de Runeterra
 **Ilha:** Rakelstake
 **Facção:** Independente
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -540,9 +577,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Pancadaria decente termina com todo mundo rindo no chão e duas canecas cheias em cima do balcão."
 
 ## RUN-CAM-graves — Onofre Tranca
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Pistoleiro foragido e sócio de Silvino Três-de-Paus na tripulação Sócios do Baralho-de-Chumbo, sempre resolvendo dívida atrasada no cano serrado.
 **Aparência:** Homem magro de pele curtida e cabelo branco liso até o pescoço, bigode falhado sem barba, sobretudo de lona bege com punhos chamuscados e carabina dupla curta em correia grossa.
+**Raça:** Humano de Runeterra
 **Ilha:** Docas da Graxa Negra
 **Facção:** Sócios do Baralho-de-Chumbo
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
@@ -553,9 +591,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Dois tiros no cano e pouca paciência. Resolve logo se vai destrancar o alçapão ou pagar marceneiro."
 
 ## RUN-CAM-gwen — Filomena Dedal
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Boneca trazida à vida por fio antigo que anda pelos portos aparando neblina podre com tesoura enorme, agulhão e teimosia boa.
 **Aparência:** Moça baixa de pele rosada, cabelo castanho-avermelhado em tranças curtas com fita de algodão cru, avental amarelo-palha sobre vestido cinza abotoado e uma tesoura preta de alfaiate maior que o braço.
+**Raça:** Humano de Runeterra
 **Ilha:** Costa do Cascalho Mudo
 **Facção:** Patrulha-da-Lanterna-Branca
 **Escola e sistema:** Magia de Petricita e Luz de Demacia (`mana`)
@@ -566,9 +605,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não tenho pavor de escuro; pavor mesmo é largar gente boa pra trás quando ainda sobra fio na bobina."
 
 ## RUN-CAM-hecarim — Sarnok
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-10`
 **Papel:** Cavaleiro sem descanso das Ilhas das Sombras que puxa cargas cegas saindo da névoa sobre praias invadidas, pisando quem tenta fechar a doca.
 **Aparência:** Figura fundida a um cavalo esquelético encoberto por rede de pesca cinza e algas secas, peitoral de bronze podre, crânio equino com freio enferrujado e tridente largo de arpão.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Esquadra da Quilha-de-Salitre
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -579,9 +619,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Gente viva sempre acredita que a água baixa segura o trote. Escuta a rede raspando na neblina."
 
 ## RUN-CAM-heimerdinger — Hipólito Régua
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-02`
 **Papel:** Cientista miúdo veterano de Piltover que projeta engrenagens, torres e cronômetros enquanto tenta segurar as experiências perigosas dos colegas.
 **Aparência:** Anão velho de cabeça calva sardenta, sobrancelhas brancas compridas, bigodinho fino de bico, guarda-pó verde-sálvia manchado de tinta e um ábaco dobrável de bronze na mão.
+**Raça:** Felpudo
 **Ilha:** Colégio das Cúpulas Claras
 **Facção:** Concílio-das-Fechaduras
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -592,9 +633,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Mão longe desse parafuso brilhante! Na última terça que cutucaram sem luva, a chaminé voou duas ruas."
 
 ## RUN-CAM-hwei — Osamu Terada
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Pintor cansado de Ionia que deixou as ruínas da Ilha da Angra Fina carregando tinta viva para entender o estrago e a beleza que sobram depois de guerra.
 **Aparência:** Homem de meia-idade com barba fina por fazer, cabelo comprido cinzento preso com barbante, túnica de cânhamo suja de ocre e índigo, avental encardido e trincha larga de madeira gasta.
+**Raça:** Humano de Runeterra
 **Ilha:** Ilha da Angra Fina
 **Facção:** Artista errante de Ionia
 **Escola e sistema:** Arcanismo das Lascas de Chumbo Vivo (`mana`)
@@ -605,9 +647,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se quer que eu pinte uma saída, deixa eu olhar o corte primeiro. Sem ver a mancha, o traço engana."
 
 ## RUN-CAM-illaoi — Jandira
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: S · sistema: haki · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: S · sistema: haki · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Sacerdotisa direta de Águas de Sentina que põe à prova o fôlego de marujos e capitães, derrubando preguiça e covardia com uma âncora pesada.
 **Aparência:** Mulher pesada de meia-idade, cabelo crespo branco cortado rente, vestido longo vermelho-tijolo de tecido grosso com cinta de palha trançada e uma âncora pequena de bronze enrolada em corda no ombro.
+**Raça:** Humano de Runeterra
 **Ilha:** Ilha do Braseiro de Sal
 **Facção:** Culto-da-Corrente-Forte
 **Escola e sistema:** Culto de Nagakabouros (`haki`)
@@ -618,9 +661,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tua cabeça tá mole de tanto adiar rumo. Encara o teste — se sair em pé, te pago uma tainha assada."
 
 ## RUN-CAM-irelia — Setsuko Mori
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: reiatsu · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: reiatsu · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Dançarina que virou referência na defesa de Ionia ao transformar ferramentas de corte em lâminas soltas contra frotas de cerco.
 **Aparência:** Mulher atlética de cabelo castanho-escuro nos ombros preso por fita azul, calça larga de algodão cru com faixa verde-jade e cinco facas curvas de poda flutuando em fios finos quase invisíveis.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Liga-da-Maré-Livre
 **Escola e sistema:** Dança das Lâminas (`reiatsu`)
@@ -631,9 +675,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se o teu brigue traz pano e grão, o cais abre limpo; se traz ferro de guerra, vira de bordo."
 
 ## RUN-CAM-ivern — Cerne-Manso
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Antigo invasor cruel mudado em árvore andante que percorre ilhas e clareiras plantando mudas, conversando com bicho e vigiando a mata.
 **Aparência:** Figura baixinha e atarracada igual a um tronco nodoso de mangue cheio de musgo verde-escuro, chapéu de cogumelos marrons, braços de raiz fina e uma criatura baixa de barro e seixos chamada Laje atrás dele.
+**Raça:** Humano de Runeterra
 **Ilha:** Matas do Musgo Azul
 **Facção:** Guardião da mata
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
@@ -644,9 +689,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A Laje adora abraçar quem berra demais perto do riacho — guarda esse machado no saco que fica melhor pra todos."
 
 ## RUN-CAM-janna — Alísia
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-10`
 **Papel:** Espírito do vento chamado pelos moradores de Zaun para empurrar fumaça pesada para longe dos becos e empurrar vela perdida pra fora da borrasca.
 **Aparência:** Figura translúcida de mulher madura com saia azul-acinzentada remendada como vela velha, cabelos escuros presos em nó de marinheiro e leque largo de palha trançada com barbatanas secas.
+**Raça:** Brumoso
 **Ilha:** Feira das Lonas Molhadas
 **Facção:** Espírito popular de Zaun
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
@@ -657,9 +703,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem lembra de agradecer brisa fraca nunca navega sozinho quando o céu fecha com vontade."
 
 ## RUN-CAM-jarvan-iv — Domício Barreto
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Herdeiro de uma frota de patrulha de Demacia que desce ao convés com os marujos em vez de esperar despacho no salão, tentando equilibrar o comando herdado com o risco real de cada travessia.
 **Aparência:** Homem robusto de barba rala aparada, cabelo castanho ondulado preso baixo, brigantina de latão fosco sobre gibão cinza-ardósia e capa curta de lona cáqui; leva uma alabarda de freixo sem brasão e uma bússola de pulso amarrada em couro.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Escolta-de-Alabarda
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -670,9 +717,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não pago tributo a bando que saqueia pescador, mas acerto em moeda boa o serviço de quem tira minha gente do nevoeiro."
 
 ## RUN-CAM-jax — Bramão do Cais
-`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Último remanescente de uma ilha engolida pela fenda do mar que roda tavernas e docas desafiando brigões com um remo ferrado, procurando quem aguente encarar as criaturas que sobem do fundo.
 **Aparência:** Veterano troncudo de pele curtida de sal, bigode grisalho torcido e tapa-olho duplo de couro amarrado sobre o rosto marcado; veste paletó remendado verde-oliva, calça dobrada até a canela e apoia no ombro um remo partido de peroba com ponteira de bronze.
+**Raça:** Humano de Runeterra
 **Ilha:** Farol do Pavio Velho
 **Facção:** Guarda-do-Quebra-Mar
 **Escola e sistema:** Vontade de Sentina (`ferro_negro`)
@@ -683,9 +731,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tô catando gente que não solte a corda quando o recife racha. Três golpes na prancha já me dizem se você presta no convés."
 
 ## RUN-CAM-jayce — Henrique Valadares
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: A · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: A · sistema: alquimia · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Engenheiro de estaleiro de Piltover que bancou do próprio bolso guindastes e comportas movidas a pressão alquímica, convencido de que ferramenta boa encurta viagem e evita naufrágio.
 **Aparência:** Homem alto de cabeça raspada brilhante, cavanhaque curto, óculos de soldador empurrados na testa e avental azul de brim cheio de bolsos com rebites de cobre; carrega uma chave-inglesa hidráulica enorme nas costas com válvulas sibilando vapor leve.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Casas-da-Ponte-Alta
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -696,9 +745,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Traz um frasco de reagente limpo e uma hora de bancada que teu leme aguenta correnteza cruzada sem estalar."
 
 ## RUN-CAM-jhin — Soraio Terada
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Afinador de cordas fugido da prisão de Ionia que monta emboscadas calculadas em teatros de porto e armazéns vazios, obcecado por encerrar cada plano exatamente no quarto disparo.
 **Aparência:** Homem magro e ereto de cabelos grisalhos penteados para trás, risco fino de tinta preta descendo pelo queixo, quimono de linho cinza-chumbo com gola de lã crua e luvas de pelica sem dedos; carrega uma garrucha comprida dobrável de nogueira e quatro estojos numerados de latão.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto das Barcas Pintadas
 **Facção:** Foragido sem bandeira (Ionia)
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
@@ -709,9 +759,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tiro disparado no susto é coisa de taberna barata. Paga metade do custo e eu deixo a doca muda na hora certa."
 
 ## RUN-CAM-jinx — Quitéria Estopim
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Dinamitadora teimosa das galerias de Zaun que testa pavios caseiros nos guindastes de Piltover só para ver fumaça colorida subir antes da guarda conseguir apitar.
 **Aparência:** Moça miúda e elétrica de cabelo crespo ruivo-alaranjado cortado torto com grampos de cobre, macacão de lona surrado cheio de graxa, botas amarelas desiguais e óculos de aro torto no pescoço; carrega um trabuco de tubo duplo embrulhado em corda alcatroada.
+**Raça:** Humano de Runeterra
 **Ilha:** Becos do Vapor Verde
 **Facção:** Baderneira avulsa (Zaun)
 **Escola e sistema:** Alquimia Quimtec de Zaun (`arsenal_vigilante`)
@@ -722,9 +773,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Me arranja dois frascos de pólvora seca que eu abro passagem no dique; se sobrar tábua inteira, a culpa não é minha."
 
 ## RUN-CAM-ksante — Tarek Mansur
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Caçador de feras do deserto que monta guarda nas cisternas de Nazumah, derrubando couraças grossas com dois malhos de coral petrificado antes que alcancem as casas de barro.
 **Aparência:** Homem corpulento de pele negra brilhante de suor, barba fechada, trancinhas curtas com contas de argila e colete leve de linho ocre reforçado com couro de arraia; empunha dois malhos curvos feitos de carapaça de coral endurecido amarrados aos antebraços.
+**Raça:** Humano de Runeterra
 **Ilha:** Nazumah
 **Facção:** Liga-da-Cisterna-Livre
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -735,9 +787,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Coragem sem cuidado vira túmulo raso na areia. Segura o flanco esquerdo que eu quebro a casca desse bicho sozinho."
 
 ## RUN-CAM-kaisa — Najla Dantas
-`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: S · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: S · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-09`
 **Papel:** Mergulhadora que sobreviveu anos em cavernas submersas debaixo das falésias de Shurima graças a uma crosta de cracas vivas grudada à pele, hoje vigiando rachaduras marinhas para avisar aldeias a tempo.
 **Aparência:** Mulher ágil de cabelos castanhos cacheados presos sob touca de linho salgado, rosto sereno marcado por uma cicatriz pequena no queixo e placas cinza-pérola de craca viva cobrindo ombros e antebraços; duas conchas tubulares nos ombros espirram água sob pressão quando ela salta.
+**Raça:** Fendeiro
 **Ilha:** Girau das Lanternas Baixas
 **Facção:** Guarda-do-Quebra-Mar
 **Escola e sistema:** Mutação Quimtec e Simbiose do Vazio (`fator_mutante`)
@@ -748,9 +801,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Metade dos pescadores foge quando eu piso no trapiche, mas pelo menos eles chegam inteiros pra jantar na própria casa."
 
 ## RUN-CAM-kalista — Valéria Mortágua
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: nen · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: nen · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-10`
 **Papel:** Aparição de guerra encalhada nas Ilhas das Sombras que atende promessas feitas contra traidores de convés, cravando o arpão no culpado e cobrando a alma de quem a chamou assim que a dívida fecha.
 **Aparência:** Vulto de pele cinza-molhada e olhos opacos como vidro salgado, cabelos empapados presos atrás da nuca e lenço preto cobrindo a metade baixa do rosto; veste túnica longa de sargaço rasgado, três elos de corrente enferrujada no pulso e segura um arpão fino de osso branco.
+**Raça:** Brumoso
 **Ilha:** Galerias dos Elos Parados
 **Facção:** Errante das Ilhas das Sombras
 **Escola e sistema:** Votos de Caça e Recompensa (`nen`)
@@ -761,9 +815,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Traidor pode trocar de bandeira em cada ilha que ainda acorda com uma marca fria entre as costelas."
 
 ## RUN-CAM-karma — Harumi Nishida
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: reiatsu · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: reiatsu · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Conselheira mais velha dos ancoradouros de Ionia que guarda a lembrança de gerações de barqueiros, tentando segurar o pavio curto dos defensores sem deixar o porto de joelhos diante de frota invasora.
 **Aparência:** Mulher madura de pele trigueira, cabelos grisalhos em coque preso por dois paus de bambu liso, blusa de algodão cru sob xale índigo de cânhamo e sandálias de corda; leva um leque aberto de madeira queimada com varetas de cobre na altura do peito.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Liga-da-Maré-Livre
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -774,9 +829,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Escolhe teu lado sabendo o custo, capitão. Ionia lembra o rosto de quem trouxe remo e de quem trouxe tocha."
 
 ## RUN-CAM-karthus — Cândido Sepúlveda
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-10`
 **Papel:** Cantor de velório afundado que navega pelos bancos de névoa das Ilhas das Sombras entoando hinos roucos, convencido de que a morte tira o cansaço do lombo de qualquer marujo.
 **Aparência:** Figura alta e magra encurvada em sobrecasaca marrom encharcada com botões de osso, gola alta de veludo mofado e barba branca rala descendo até o peito; carrega uma haste de ferro com um sino de latão rachado pendurado na ponta.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Hoste da Névoa Negra
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -787,9 +843,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Pode tampar a orelha com cera de vela, marujo — a nota entra pela quilha antes de chegar no convés."
 
 ## RUN-CAM-kassadin — Mário Cordeiro
-`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: S · sistema: nen · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: S · sistema: nen · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Batedor do deserto costeiro de Shurima que prendeu um filtro de cobre no rosto e um cutelo curto no pulso para patrulhar as fissuras abertas e caçar qualquer fanático que chame monstros de baixo.
 **Aparência:** Homem de ombros largos e mãos grossas, cachecol encardido de lona cobrindo a nuca, bocal de cobre preso por tiras de couro ligado a um fole de borracha nas costas e luvas de chumbo leve; empunha um cutelo fino de aço azul-chumbo.
+**Raça:** Humano de Runeterra
 **Ilha:** Dique dos Filtros Secos
 **Facção:** Guarda-do-Quebra-Mar
 **Escola e sistema:** Votos de Caça e Recompensa (`nen`)
@@ -800,9 +857,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não tô atrás de cartaz de recompensa de capitão nenhum; só vim cobrar quem abriu o rasgo debaixo da minha casa."
 
 ## RUN-CAM-katarina — Beatriz Nogueira
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Agente silenciosa das casas de comércio armado de Noxus que corta disputas internas antes que vire batalha aberta nos armazéns, usando punhais curtos e saída rápida pelo telhado.
 **Aparência:** Mulher enxuta de cabelo preto cortado rente puxado para trás, argola de prata na sobrancelha esquerda, jaqueta de lona vinho sem mangas e calça cinza reforçada no joelho; carrega dois punhais serrilhados em forma de quilha de bote presos nos quadris.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Aliança das Adagas (Noxus)
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -813,9 +871,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Em Noxus até perdoam derrota no mar, mas ninguém engole mão bamba quando a hora de cortar chega."
 
 ## RUN-CAM-kayle — Serafina Alcântara
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: SSS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: SSS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Juíza alada que desce das alturas de Monte Targon sobre os portos de Demacia aplicando sentença seca a qualquer crime, sem aceitar acordo, desculpa nem choro no banco dos réus.
 **Aparência:** Mulher firme de pele dourada-clara e cabelos castanhos curtos sob coroa estreita de latão liso, sobrepeliz cinza-pérola e um único par de asas de aço leve com penas articuladas nas costas; carrega uma alabarda de ponta larga incandescente.
+**Raça:** Humano de Runeterra
 **Ilha:** Mesa dos Quatro Ventos
 **Facção:** Tribunal das Alturas
 **Escola e sistema:** Magia de Petricita e Luz de Demacia (`mana`)
@@ -826,9 +885,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Dó na hora errada só alimenta o próximo saque. Cumpre o que está escrito ou solta a arma agora."
 
 ## RUN-CAM-kayn — Renzo Takeda
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: chakra · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: chakra · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Aprendiz teimoso da Pacto-do-Breu em Ionia que carrega um anzol gigante habitado por uma vontade faminta, brigando em silêncio toda hora para continuar mandando nos próprios braços.
 **Aparência:** Rapaz magro de cabeça raspada deixando uma mecha fina atrás da orelha, jaqueta de algodão chumbo sem mangas e antebraço direito enfaixado com panos manchados de tinta vermelha seca; apoia no ombro um anzol de abordagem gigante de cabo preto que range sozinho.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidadela da Bruma Baixa
 **Facção:** Pacto-do-Breu
 **Escola e sistema:** Pacto-do-Breu (`chakra`)
@@ -839,9 +899,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Beco escuro sem lanterna separa quem manda de quem serve. Se o joelho tá batendo, fica vigiando a amarra no cais."
 
 ## RUN-CAM-kennen — Boto Itami
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: chakra · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: chakra · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-02`
 **Papel:** Vigia baixinho da Mosteiro-do-Prumo que corre pelas cordas dos navios e beirais de telhado em Ionia disparando faíscas de cobre antes que qualquer briga comece no mercado.
 **Aparência:** Figura pequena e elétrica de orelhas pontudas sob chapéu cônico de palha pintada, bigodes compridos grisalhos, capa curta cor de ocre e sandálias de corda; traz um maço de dardos finos de cobre amarrados na manga direita.
+**Raça:** Felpudo
 **Ilha:** Templo do Lago Cinza
 **Facção:** Mosteiro-do-Prumo
 **Escola e sistema:** Mosteiro-do-Prumo (`chakra`)
@@ -852,9 +913,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Equilíbrio não é sentar no tatame olhando o teto; é chegar antes da faísca cair na lona seca."
 
 ## RUN-CAM-khazix — Raspal das Fendas
-`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: S · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: S · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-09`
 **Papel:** Caçador de carapaça que saiu da fenda para estudar feras nas matas úmidas de Ixtal, trocando espinhos, garras e cascas toda vez que abate um bicho mais duro.
 **Aparência:** Criatura esguia de couraça verde-escura fosca manchada de lama, quatro patas finas dobráveis, mandíbula baixa serrilhada e duas lâminas de quitina cinza presas nos braços dianteiros; olhos redondos cor de âmbar que quase nunca piscam.
+**Raça:** Fendeiro
 **Ilha:** Restinga da Espuma Púrpura
 **Facção:** Predadores da Fenda
 **Escola e sistema:** Mutação Quimtec e Simbiose do Vazio (`fator_mutante`)
@@ -878,9 +940,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Garça: Solta o remo se chegou tua hora. Cão-do-Mar: Não ouve ela não — pula na água e tenta nadar!"
 
 ## RUN-CAM-kled — Diógenes Ferrão
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Velho ranzinza de Noxus que jura ser dono de qualquer cais, charco ou pedra onde encosta a bota, patrulhando a beirada montado num lagartão medroso armado de arpão.
 **Aparência:** Homem baixinho e atarracado com costeletas grisalhas enormes, boné furado de marinheiro de costa, suspensórios grossos de couro sobre camisa desbotada e arpão de três pontas; cavalga um lagartão verde-musgo magricelo chamado Bodega, sempre pronto pra fugir.
+**Raça:** Humano de Runeterra
 **Ilha:** Dregbourne
 **Facção:** Dono autodeclarado (Noxus)
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -891,9 +954,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Bodega, volta pra cá sua lagartixa frouxa! Só vamos cobrar o frete de três marujos e meio!"
 
 ## RUN-CAM-kogmaw — Papo-Ácido
-`original: sim · mar: O Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: O Vazio · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-09`
 **Papel:** Cria gulosa saída das rachaduras do fundo que lambe corda, caixote e casco de navio por pura curiosidade, derretendo tudo com saliva verde-turquesa.
 **Aparência:** Bicho baixote de couro bege cheio de cracas roxas, boca baixa que se abre quase até a barriga e barbinha de tentáculos moles pingando caldo turquesa fumegante; olhinhos pretos arregalados igual filhote atrás de resto de feira.
+**Raça:** Fendeiro
 **Ilha:** Lagoa Sem Horizonte
 **Facção:** Bando Faminto da Fenda
 **Escola e sistema:** Culto e Corrupção do Vazio (`energia_amaldicoada`)
@@ -904,9 +968,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Barriga roncando cedo hoje! Se não jogar resto de peixe, eu provo essa corrente enferrujada mesmo!"
 
 ## RUN-CAM-leblanc — Isolda Carvalhal
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Dona de salões portuários que move a Loja-do-Cravo-Seco em Noxus pelos bastidores, trocando bilhetes selados, dívidas antigas e cópias ilusórias de si mesma para ninguém saber onde ela realmente jantou.
 **Aparência:** Mulher de meia-idade de cabelo branco curto ondulado, vestido discreto de cetim verde-oliva com xaile de renda preta e brincos de âmbar escuro; gira um leque de marfim manchado de lacre vermelho e apoia o peso numa bengala fina de ébano.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Loja-do-Cravo-Seco
 **Escola e sistema:** Hemomancia e Loja-do-Cravo-Seco (`mana`)
@@ -917,9 +982,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Todo almirante acha que segura o leme sozinho até a hora de alguém puxar o barbante por baixo da mesa."
 
 ## RUN-CAM-lee-sin — Kazuo Morita
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: ki · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: ki · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Instrutor cego do Santuário do Tambor Largo em Ionia que treina disciplina respiratória à beira da arrebentação, ouvindo desvio de peso e mentira de postura melhor que quem enxerga a léguas.
 **Aparência:** Homem maduro de cabeça totalmente raspada, óculos redondos de ferro escuro presos com barbante atrás das orelhas, camisa aberta de linho cru sobre calça larga bege e tornozelos enfaixados em pano tingido de chá.
+**Raça:** Humano de Runeterra
 **Ilha:** Santuário do Tambor Largo
 **Facção:** Irmandade do Pátio Alto (Ionia)
 **Escola e sistema:** Monges de Shojin (`ki`)
@@ -930,9 +996,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não preciso olhar tua bandeira pra ouvir medo quando o mar vira o nariz do teu barco."
 
 ## RUN-CAM-leona — Dália Montenegro
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Guardiã fiel dos Congregação-do-Facho em Monte Targon que segura escudo de cobre na vanguarda das caravanas da serra, decidida a não deixar ninguém cair na subida quando o sol baixa.
 **Aparência:** Guerreira de pele morena clara, trança preta grossa presa num coque firme, couraça simples de bronze opaco sobre túnica cinza e sandálias de couro travadas até a panturrilha; traz escudo redondo de madeira forrado de cobre quente e sabre largo.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio do Espelho Ardente
 **Facção:** Congregação-do-Facho
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -943,9 +1010,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Oração não serve pra dormir no templo; serve pra segurar o passo firme quando a neblina fecha a curva."
 
 ## RUN-CAM-lillia — Nori Komatsu
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-03`
 **Papel:** Brotinho tímido das matas altas de Ionia que recolhe lembranças leves caídas perto de fogueiras apagadas antes que azedem e atrapalhem o sono da aldeia.
 **Aparência:** Moça de tronco esguio e quatro pernas ágeis de cabra-montesa cinzenta, cachos escuros cobertos por lenço verde-musgo e rosto cheio de sardinhas claras; carrega uma vara de salgueiro curva com lanterna de papel soltando pó morno de pólen.
+**Raça:** Encantado
 **Ilha:** Matas do Musgo Azul
 **Facção:** Zeladora das Clareiras (Ionia)
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
@@ -956,9 +1024,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se o pessoal dormir sem discutir hoje, o pó doce tira o peso da remada antes de o sol sair."
 
 ## RUN-CAM-lissandra — Maren Vestergaard
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-05`
 **Papel:** Governante cega da Guarnição-da-Laje-Cega que sela baías congeladas inteiras em Freljord para esconder monstros adormecidos sob o assoalho do mar, sem hesitar em calar qualquer curioso.
 **Aparência:** Mulher altíssima de olhos vendados por fita grossa de feltro azul-petróleo, casacão de lã de foca cinza costurado com agulhas de vidro frio e cabelo branco preso em trança dura; apoia a mão num bastão fino de osso de narval e tem geada seca presa na sola das botas.
+**Raça:** Geadino
 **Ilha:** Forte do Paredão Serrado
 **Facção:** Guarnição-da-Laje-Cega
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
@@ -969,9 +1038,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Segredo solto derrete barragem. Enfia a pergunta no casaco e vira o leme longe da minha baía."
 
 ## RUN-CAM-locke — Ezequiel Moura
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Benzedor de fronteira e trapiche que viaja pelas aldeias de Demacia limpando cinza estragada, porão assombrado e resto de praga marítima com sal grosso e ferro batido.
 **Aparência:** Rapaz alto e ossudo de chapéu de abas moles, jaqueta marrom encardida de fuligem e olhar cansado com olheiras fundas; traz saco de sal grosso amarrado no cinto, terço de porcas de ferro no pulso e facão pesado escurecido de fornalha.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Andarilho sem bandeira (Demacia)
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -982,9 +1052,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não cobro ouro adiantado pra limpar porão ruim; só quero sal seco, caneca d'água limpa e gente quieta no corredor."
 
 ## RUN-CAM-lucian — Ramiro Vasconcelos
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Caçador costeiro dos Patrulha-da-Lanterna-Branca que cruza cemitérios de navios e cais cobertos de neblina com duas garruchas de prata fosca carregadas com cartuchos de cal para despachar mortos de volta ao fundo.
 **Aparência:** Homem de pele retinta, cabeça raspada e barba cheia grisalha nos cantos, jaqueta curta de couro cru sobre camisa xadrez escura e bandoleira larga de lona no peito; leva duas garruchas curtas de prata fosca nos coldres baixos.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Flores Brancas
 **Facção:** Patrulha-da-Lanterna-Branca
 **Escola e sistema:** Patrulha-da-Lanterna-Branca e Caçadores de Feras (`arsenal_vigilante`)
@@ -995,9 +1066,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Parei de esperar reforço de porto grande faz tempo. Primeiro eu atiro; depois a gente acende vela pro resto."
 
 ## RUN-CAM-lulu — Guta Pimentel
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-02`
 **Papel:** Brincalhona baixinha vinda das matas de Bandópolis que encolhe barriga de brigão, alarga chapéu alheio e atrapalha alfândega só para ver como as coisas ficam de outro tamanho.
 **Aparência:** Criatura pequena de cabelos verdes-água presos em dois tufos arrepiados, gorro de pescador grande demais cobrindo a sobrancelha e casaco cheio de retalhos costurados tortos; carrega uma vara de pescar torta como cajado e um vagalume azul barulhento dormindo na aba do gorro.
+**Raça:** Felpudo
 **Ilha:** Bosque das Placas Tortas
 **Facção:** Concílio-das-Fechaduras
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -1008,9 +1080,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Manda esse teu contramestre baixar o tom antes que eu vire ele num guaxinim até aprender a dizer licença."
 
 ## RUN-CAM-lux — Clarice Azevedo
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Jovem de família tradicional de Vila dos Moinhos Azuis que mantém escondida a habilidade de dobrar clarões de luz, ajudando famílias perseguidas em Demacia a acharem barco seguro antes da batida.
 **Aparência:** Moça ruiva sardenta de trança curta amarrada com fita azul-marinho, calça cinza de montaria e capa curta de lã creme com fecho de latão simples; apoia a mão num lampião-cajado de latão polido que projeta feixes firmes.
+**Raça:** Humano de Runeterra
 **Ilha:** Vila dos Moinhos Azuis
 **Facção:** Patrulha Cívica de Vila dos Moinhos Azuis
 **Escola e sistema:** Magia de Petricita e Luz de Demacia (`mana`)
@@ -1021,9 +1094,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Demacia já fez muita conta errada, mas dar as costas sem cobrar ajuste não muda regra nenhuma no cais."
 
 ## RUN-CAM-malphite — Basaltão da Mata
-`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-11`
 **Papel:** Pedaço vivo de um antigo quebra-mar de pedra de Ixtal que anda devagar pelas praias e matas empurrando rochas de volta para tampar fissuras que soltam feras do fundo.
 **Aparência:** Bloco ambulante de rocha cinza-esverdeada coberto de musgo úmido e pequenas bromélias nos ombros, com fendas alaranjadas de barro quente no peito e braços largos e chatos como paredões de cais antigo.
+**Raça:** Calhau
 **Ilha:** Matas do Chão Vivo
 **Facção:** Rochedo de Vigia (Ixtal)
 **Escola e sistema:** Axiomas Elementais de Ixtal (`mana`)
@@ -1034,9 +1108,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Fala mais devagar, sujeito miúdo. Junta o fôlego e agarra o mastro que a areia inteira vai dar um tranco."
 
 ## RUN-CAM-malzahar — Farid Zayd
-`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: SS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: SS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Eremita de olhos turvos que perdeu o juízo olhando fissuras fundas nas dunas de Shurima e agora arrasta boatos e devotos para abrir passagem aos bichos da fenda.
 **Aparência:** Homem magro de olhos nublados de branco e anéis grossos nos dedos finos, túnica comprida de linho desbotado cor de figo seco e turbante escuro com fita de bronze; balança um incensário de cobre soltando pó cinza-violeta.
+**Raça:** Humano de Runeterra
 **Ilha:** Ravina dos Panfletos Rasgados
 **Facção:** Ordem-da-Goela-Aberta
 **Escola e sistema:** Culto e Corrupção do Vazio (`energia_amaldicoada`)
@@ -1047,9 +1122,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não precisa remar contra a corrente seca — escuta o chiado nas tábuas e destranca a escotilha."
 
 ## RUN-CAM-maokai — Jacarandá-Mudo
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-11`
 **Papel:** Tronco velho que ainda respira no meio da podridão das Ilhas das Sombras, lutando para lavar o sal morto das raízes e devolver água limpa aos poucos brotos que restam.
 **Aparência:** Árvore curvada e nodosa de casca encharcada de sal, rosto severo formado em fendas de madeira escura, copa baixa coberta de líquen verde e fungos claros e barba de raízes úmidas; carrega um punhado de brotos pálidos na mão larga.
+**Raça:** Calhau
 **Ilha:** Mata do Broto Verde
 **Facção:** Sentinela da Mata Afogada
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -1060,9 +1136,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Desce com machado na mão e vira adubo antes do sol baixar. Se trouxe barril de água doce, encosta e bebe."
 
 ## RUN-CAM-master-yi — Tetsuro Kanda
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: reiatsu · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: reiatsu · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Velho instrutor da Vila do Cabo Limpo que guarda uma esgrima direta e silenciosa nas serras de Ionia, testando paciência e passo firme em qualquer aprendiz que bata à porta.
 **Aparência:** Homem magro e ereto de bigode branco fino, chapéu baixo de junco com aba partida e haori cor de chá-verde desbotado sobre hakama cinza; carrega uma espada reta de bainha simples com cabo enrolado em corda de cânhamo.
+**Raça:** Humano de Runeterra
 **Ilha:** Vila do Cabo Limpo
 **Facção:** Mosteiro-do-Corte-Único
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -1073,9 +1150,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Lâmina boa entra e sai sem acordar a poeira da prancha; a tua ainda faz barulho de tacho caindo."
 
 ## RUN-CAM-mel — Amélia Gamboa
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Investidora e diplomata de Piltover que fecha tratados portuários com sorriso quieto e conta exata, evitando que qualquer divergência com Noxus vire frota bloqueada no canal.
 **Aparência:** Mulher alta de pele retinta, cabelo crespo volumoso preso por pente de madrepérola, casaco longo de linho mostarda com botões de âmbar e luvas claras; carrega um caderno de couro atado em fita verde de seda.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Consórcio de Rotas (Piltover)
 **Escola e sistema:** Engenharia Hextec de Piltover (`mana`)
@@ -1086,9 +1164,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem confunde conversa mansa com mão fraca entre Piltover e Noxus não dura duas safras no cais."
 
 ## RUN-CAM-milio — Tito Araripe
-`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: B · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: B · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Garoto falante das trilhas de Ixtal que saiu de casa carregando uma chaleira cheia de brasas mansas para fechar arranhão de marujo e refazer a fama da própria família.
 **Aparência:** Menino miúdo de pele morena e cabelo preto liso com franja curta, poncho de algodão listrado em laranja e bege e sandálias de corda; leva nas costas uma chaleira de barro dentro de cesto de cipó com brasas suaves soltando vapor morno.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidadela das Calhas Verdes
 **Facção:** Curandeiro errante (Ixtal)
 **Escola e sistema:** Axiomas Elementais de Ixtal (`mana`)
@@ -1099,9 +1178,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Em casa diziam que água de mar era azeda demais, mas o cheiro de vento salgado aqui fora é bom demais."
 
 ## RUN-CAM-miss-fortune — Brígida Ferraz
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Capitã fria que tomou o comando das docas de Águas de Sentina depois de tirar Gangplank do páreo, segurando o mercado negro com boa conta no livro e chumbo pronto.
 **Aparência:** Mulher forte de estatura baixa e pele bronzeada, cabelo castanho-escuro preso em rabo-de-cavalo grosso com lenço xadrez azul, casaca cinza de botoeira dupla e botas gastas de cano alto; traz dois bacamartes curtos de cabo de nogueira nos bolsos laterais.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Bando da Maré-de-Chumbo
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -1112,9 +1192,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Meu barco não reparte canal com aprendiz. Traz carga limpa, segue a fila e a gente lucra junto."
 
 ## RUN-CAM-wukong — Masaru Okada
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-03`
 **Papel:** Guerreiro simiesco folgado da Mosteiro-do-Corte-Único que sobe nos mastros de Ionia procurando quem aguente trocação honesta com uma vara de ferro pesada.
 **Aparência:** Homem ágil de traços simiescos e pelo castanho-acinzentado curto, colete azul-marinho cheio de bolsos, cinto grosso de corda e calça arregaçada; carrega uma vara de ferro maciço gravada com nós de bambu.
+**Raça:** Encantado
 **Ilha:** Vila do Cabo Limpo
 **Facção:** Mosteiro-do-Corte-Único
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
@@ -1125,9 +1206,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O velho manda esperar a poeira sentar, mas esperar demais dá sono — sobe no convés e vem logo!"
 
 ## RUN-CAM-mordekaiser — Odoacre Barbalho
-`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: SSS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: SSS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-10`
 **Papel:** Conquistador antigo que se recusou a virar cinza e levantou uma cidadela de ferro enferrujado além da maré viva para amontoar almas de marinheiros vencidos sob sua marreta.
 **Aparência:** Armadura colossal e oca de aço azulado manchado de ferrugem, elmo fechado sem chifres com grade reta e manto curto de ferro malhado; arrasta uma marreta de quilha presa ao pulso por corrente grossa.
+**Raça:** Brumoso
 **Ilha:** Fortim da Bigorna Muda
 **Facção:** Cidadela da Ferrugem Eterna
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -1138,9 +1220,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ou você baixa a cabeça agora ou carrega pedra pro meu muro depois. De todo jeito, teu braço serve pra mim."
 
 ## RUN-CAM-morgana — Verena Alcântara
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: SSS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: SSS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-03`
 **Papel:** Irmã gêmea de Kayle que amarrou as próprias asas com argolas de cobre para viver nos bosques próximos a Demacia, amparando réus arrependidos que a lei seca recusa ouvir.
 **Aparência:** Mulher alta de cabelos castanhos ondulados presos sob lenço cinza, vestido simples de lã grafite com avental de curandeira e sapatos gastos de lama; tem asas largas de penas foscas atadas às costas por argolas pesadas de cobre.
+**Raça:** Encantado
 **Ilha:** Mata das Árvores de Cal
 **Facção:** Abrigo dos Réus (Demacia)
 **Escola e sistema:** Magia de Petricita e Luz de Demacia (`mana`)
@@ -1151,9 +1234,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "As argolas não servem pra humilhar ninguém; só seguram o passo de quem precisa acertar as contas consigo mesmo."
 
 ## RUN-CAM-naafiri — Matilha de Zarba
-`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-08`
 **Papel:** Lâmina amaldiçoada partida em matilha inteira de cães secos de Shurima, correndo como uma só boca cheia de dentes coordenados atrás de caravana descuidada.
 **Aparência:** Cão magro de pelo cor de ferrugem, coleira grossa de ferro cravada no pescoço e orelha direita rasgada; anda sempre cercado por seis vira-latas rápidos da cor da areia que mudam de direção ao mesmo tempo.
+**Raça:** Embainhado
 **Ilha:** Praia das Espadas Fincadas
 **Facção:** Matilha da Adaga
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
@@ -1164,9 +1248,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A areia ensinou a dividir a caça. Corre pro trapiche e aposta qual de nós chega na escada primeiro."
 
 ## RUN-CAM-nami — Naiara do Recife
-`original: sim · mar: Ilha dos Homens-Peixe · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: B · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Ilha dos Homens-Peixe · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: B · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-04`
 **Papel:** Mensageira do Recife dos Marai que subiu para a superfície buscando uma pedra brilhante da lua para acalmar as feras que rondam sua aldeia submersa.
 **Aparência:** Sereia de cauda longa com escamas azul-cobalto e prateadas, cabelos escuros crespos enfeitados com conchas brancas e xale de rede fina; carrega um remo curto de osso de baleia com uma bússola d'água presa na pá.
+**Raça:** Guelreiro
 **Ilha:** Baixio das Cúpulas de Nácar
 **Facção:** Mergulhadores do Recife
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
@@ -1177,9 +1262,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vocês de terra seca gastam fala à toa antes de sair — larga a amarra que eu empurro teu casco pro canal fundo."
 
 ## RUN-CAM-nasus — Kamel Haddad
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-07`
 **Papel:** Guardião estudioso de Shurima que cuida de bibliotecas soterradas e arquivos de barro, carregando o peso do irmão perdido em fúria e o medo de outra cidade cair na areia.
 **Aparência:** Figura alta e um pouco curvada de cabeça de chacal arenoso, óculos de aro fino pendurados num cordão no pescoço e túnica comprida de algodão terracota manchada de tinta seca; apoia-se num bordão pesado de bronze cheio de marcações antigas.
+**Raça:** Areano
 **Ilha:** Sepulcro da Areia Vermelha
 **Facção:** Corte-do-Meio-Dia
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -1190,9 +1276,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não quebra o lacre dessa porta atrás de ouro miúdo. O que dorme lá embaixo cobra muito mais que teu frete."
 
 ## RUN-CAM-nautilus — Cosme Lastro
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Mergulhador largado para afundar na Baía do Gancho Curvo que voltou arrastando o próprio barril de cobre pelo fundo, cobrando tributo de qualquer capitão mesquinho que corte a baía.
 **Aparência:** Vulto lento metido num escafandro de cobre e couro grosso costurado cheio de cracas, visor quadrado de vidro amarelado e correias gastas nos ombros; arrasta um gancho de arrasto enorme amarrado em cabo de aço.
+**Raça:** Humano de Runeterra
 **Ilha:** Baía do Gancho Curvo
 **Facção:** Cobrador do Fundo (Águas de Sentina)
 **Escola e sistema:** Culto de Nagakabouros (`energia_amaldicoada`)
@@ -1203,9 +1290,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Eu também acreditei em capitão que jurou puxar minha corda. Agora sou eu quem puxa a popa pra baixo."
 
 ## RUN-CAM-neeko — Jandira Pitanga
-`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: B · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: B · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-03`
 **Papel:** Andarilha tagarela das copas de Ixtal que toma emprestado o rosto e o jeito de quem cruza sua trilha só para entender o que deixa a gente azeda ou contente.
 **Aparência:** Moça de pele olivácea com pintinhas cor de folha no antebraço, cabelo curto avermelhado e cauda grossa rajada de lagarto; leva bolsa de palha trançada cheia de frutas roxas amassadas.
+**Raça:** Encantado
 **Ilha:** Palafitas do Bambu Rouco
 **Facção:** Batedora das Copas (Ixtal)
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
@@ -1216,9 +1304,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Por que aquele fiscal tá com essa cara azeda? Deixa eu virar ele dois minutinhos pra ver se melhora!"
 
 ## RUN-CAM-nidalee — Maíra Serrana
-`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: B · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: B · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-03`
 **Papel:** Caçadora criada no mato fechado de Ixtal que alterna pele humana e corpo de onça para afugentar caçadores ilegais e manter a trilha livre perto dos filhotes.
 **Aparência:** Mulher enxuta de pele parda escura, cabelo cortado reto no queixo, tatuagens cinza de carvão no ombro e faixas de couro de jibóia nos pulsos; carrega uma azagaia curta de madeira negra com ponta de sílex lascado.
+**Raça:** Encantado
 **Ilha:** Matas do Chão Vivo
 **Facção:** Vigia da Mata Fechada (Ixtal)
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
@@ -1229,9 +1318,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Aqui ninguém manda com papel assinado em porto; só fica quem não assusta ninho nem estraga água limpa."
 
 ## RUN-CAM-nilah — Kavya Nair
-`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: S · sistema: haki · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: S · sistema: haki · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Caçadora chegada das Ilhas de Cravo e Tambor que carrega uma cabaça selada com alegria forçada no cinto, correndo atrás de monstros marinhos imensos com um sorriso travado no rosto.
 **Aparência:** Mulher ágil de pele marrom-escura, trança comprida enfeitada com búzios, colete curto turquesa sobre calças largas de algodão mostarda e cabaça de barro selada no cinto; gira um açoite fino de salmoura que estala como lona molhada.
+**Raça:** Humano de Runeterra
 **Ilha:** Ilhas de Cravo e Tambor
 **Facção:** Caçadora de Feras (Águas de Sentina)
 **Escola e sistema:** Culto de Nagakabouros (`haki`)
@@ -1255,9 +1345,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Pesadelo não morre quando o galo berra — só fica esperando o próximo turno de vigia depois do almoço."
 
 ## RUN-CAM-nunu-e-willump — Bino e Gurgel
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Dupla nômade que cruza as ilhas geladas de Freljord atrás de uma cantiga de família perdida: um garoto tagarela e seu amigo gigante das neves que adora rolar bola de neve.
 **Aparência:** Menino de bochechas rosadas usando cachecol de lã vermelha listrada, casaco pesado de couro marrom e mochila de latas amarradas; monta no lombo peludo de um gigante manso das neves cor de areia-clara com nariz largo e mãos cheias de neve compacta.
+**Raça:** Humano de Runeterra
 **Ilha:** Ilhotas da Neve Redonda
 **Facção:** Clã-da-Lareira-Aberta
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
@@ -1268,9 +1359,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Guarda a faca, moço — ele só tá cheirando o saco de maçã seca, nunca morde quem divide lanche!"
 
 ## RUN-CAM-olaf — Torben Lind
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Brigão cabeçudo da Tropa-do-Cutelo-Frio em Freljord que se ofendeu com uma profecia de velhice tranquila e agora caça tempestade ruim só para provar que morre em pé.
 **Aparência:** Homem atarracado de cabeça raspada, cicatriz torta na testa, barba castanha curta salpicada de sal e casaco sem mangas de pele de foca cinza; carrega duas machadinhas de abordagem com cabo de nogueira gasta.
+**Raça:** Humano de Runeterra
 **Ilha:** Encostas do Machado Seco
 **Facção:** Tropa-do-Cutelo-Frio
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -1281,9 +1373,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem quiser dente inteiro na boca fica lá na popa — essa confusão aqui tá boa demais pra desperdiçar."
 
 ## RUN-CAM-orianna — Célia Roldana
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Jovem de Piltover refeita peça por peça em madeira e cobre depois de um acidente químico vindo de Zaun, hoje viajando de porto em porto tentando entender o próprio compasso.
 **Aparência:** Boneca articulada esguia de madeira clara laqueada e juntas de cobre polido, avental de oficina xadrez sobre roupa escura e trança curta feita de fios de latão; um pêndulo oco de vidro e latão gira silencioso em volta do ombro dela.
+**Raça:** Humano de Runeterra
 **Ilha:** Colégio das Cúpulas Claras
 **Facção:** Andarilha de oficina (Piltover)
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -1294,9 +1387,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O pêndulo não derruba quem dá passagem — mas o piso inteiro fica perigoso se tentarem me cercar."
 
 ## RUN-CAM-ornn — Einar Bigorna
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-03`
 **Papel:** Ferreiro antigo de Freljord que se esconde numa gruta quente de serra fazendo serviço sem defeito e mandando embora qualquer turista barulhento que pise na porta.
 **Aparência:** Figura larga de ombros pesados, barba grisalha trançada em dois nós grossos, chifres curtos e curvados de carneiro da serra e macacão de couro queimado sobre camisa de lã; carrega um martelo curto de ferro bruto marcado de fuligem.
+**Raça:** Encantado
 **Ilha:** Gruta do Basalto Quente
 **Facção:** Ferreiro da Serra Fria (Freljord)
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
@@ -1307,9 +1401,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Cerveja escura, fruta madura e aço sem defeito — fora isso, o resto do cais só faz barulho à toa."
 
 ## RUN-CAM-pantheon — Beltrão Chão-Firme
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: SS · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: SS · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Guerreiro de carne e osso que recuperou as rédeas do próprio corpo quando um antigo senhor da guerra tombou lá em cima, descendo a serra para lembrar aos portos o valor de gente comum.
 **Aparência:** Homem atarracado e maduro de pele curtida de sol, barba cheia grisalha aparada rente ao maxilar, colete de couro acolchoado sobre camisa de linho manchada de cal, braçadeiras de latão amassado, pique de freixo envolto em sisal e um broquel quadrado de madeira chapada de ferro.
+**Raça:** Humano de Runeterra
 **Ilha:** Subida do Fôlego Curto
 **Facção:** Guerreiro da encosta de Monte Targon
 **Escola e sistema:** Ordem Solari (`ferro_negro`)
@@ -1320,9 +1415,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Foi pro chão do trapiche? Cospe a água salgada, junta o fôlego e fica de pé — enquanto o pulmão puxar ar, a conta não fechou."
 
 ## RUN-CAM-poppy — Quitéria Cabo-Longo
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Guerreira baixinha e modesta que carrega uma marreta colossal pelos portos de Demacia procurando alguém à altura da ferramenta, sem nunca notar que o cabo só encaixa direito na mão dela.
 **Aparência:** Mulher miúda de cabelo castanho-ruivo cortado em tigela sob boné de feltro marrom, avental de ferreira reforçado com tiras de bronze fosco, botas largas ferradas nas biqueiras e uma marreta de carpintaria naval tão comprida que atravessa as costas dela como mastro de bote.
+**Raça:** Humano de Runeterra
 **Ilha:** Vila dos Moinhos Azuis
 **Facção:** Escolta-de-Alabarda
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -1333,9 +1429,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se aqueles dois largarem de empurrar o carpinteiro do cais, ninguém vai parar lá no outro lado da baía."
 
 ## RUN-CAM-pyke — Misael Cabo-Podre
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: nen · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: nen · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Arpoador afogado em Águas de Sentina que voltou das águas fundas com um rolo de nomes de capitães traidores que nunca fica menor, não importa quantas dívidas ele risque.
 **Aparência:** Sujeito alto e esquelético de casaco oleado amarelo-sujo pingando salmoura, chapéu mole de pescador caído sobre a testa, barba rala com cracas presas, olhos fundos amarelos como sebo de vela e um croque enferrujado atado ao pulso por corrente curta.
+**Raça:** Humano de Runeterra
 **Ilha:** Docas da Graxa Negra
 **Facção:** Cobradores do Caderno-de-Arpão
 **Escola e sistema:** Votos de Caça e Recompensa (`nen`)
@@ -1346,9 +1443,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Capitão reparte o perigo com a marujada e enfia o lucro inteiro no bolso. Lá embaixo a maré cobra com juros."
 
 ## RUN-CAM-qiyana — Nairá Dez-Marcos
-`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Princesa caçula e vaidosa de Ixtal que dobra barro, água e galhos com duas foices emendadas, decidida a tomar o assento real antes de qualquer irmã mais velha.
 **Aparência:** Jovem esguia de pele oliva, trança negra única comprida entrelaçada com contas de cerâmica vermelha, blusão de seda ocre de mangas largas até o cotovelo, calça folgada chumbo e duas foices curvas de latão na faixa da cintura que se travam num disco cortante.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidadela das Calhas Verdes
 **Facção:** Junta-do-Muro-Verde
 **Escola e sistema:** Axiomas Elementais de Ixtal (`mana`)
@@ -1359,9 +1457,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ainda gastando barril de pólvora pra derrubar uma parede? Repara como a rocha abre caminho quando sabe quem manda."
 
 ## RUN-CAM-quinn — Berenice Gavião-Raso
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Batedora de fronteira em Demacia que vigia matas, costões e enseadas longe da corte ao lado de Sovela, sua ave de caça treinada para achar embarcação escondida.
 **Aparência:** Mulher de ombros largos com cabelo ruivo comprido trançado para trás, poncho de lã crua marrom encerado contra garoa, luva grossa de couro até o ombro direito para pouso da ave e uma funda mecânica presa ao braço junto de aljava de dardos na coxa.
+**Raça:** Humano de Runeterra
 **Ilha:** Vila dos Moinhos Azuis
 **Facção:** Escolta-de-Alabarda
 **Escola e sistema:** Patrulha-da-Lanterna-Branca e Caçadores de Feras (`arsenal_vigilante`)
@@ -1372,9 +1471,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Mil vezes dormir no vento frio com bicho de olho aceso do que confiar em carta velha de gabinete."
 
 ## RUN-CAM-rakan — Cássio Ginga-Solta
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-03`
 **Papel:** Dançarino falastrão de Ionia que atrapalha guardas, chama atenção no meio da rua e abre espaço para a parceira Xayah limpar o depósito em paz.
 **Aparência:** Rapaz flexível de pele acobreada, cabelo preto cacheado preso por faixa de búzios, coleira de miçangas de osso, jaqueta curta de retalhos turquesa e ferrugem coberta de fitas longas que giram no vento e dois chocalhos de madeira oca nos tornozelos.
+**Raça:** Encantado
 **Ilha:** Matas do Musgo Azul
 **Facção:** Rebelde das matas de Ionia
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
@@ -1398,9 +1498,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Bora... devagar."
 
 ## RUN-CAM-reksai — Serrilha-do-Baixio
-`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-09`
 **Papel:** Fera matriarca que cava galerias por baixo de areia seca e recifes fundos, caçando exclusivamente pelo tremor de passos, âncoras e remos lá em cima.
 **Aparência:** Criatura subterrânea achatada de carapaça marrom-acinzentada incrustada de cracas secas e fendas âmbar, antenas chatas vibrantes no lugar dos olhos e duas pás serrilhadas curvas nas patas da frente feitas para rasgar arenito.
+**Raça:** Fendeiro
 **Ilha:** Restinga da Espuma Púrpura
 **Facção:** Horda do Vazio
 **Escola e sistema:** Culto e Corrupção do Vazio (`energia_amaldicoada`)
@@ -1411,9 +1512,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(O arenito afunda em círculo junto às estacas enquanto um ronco surdo empurra água salobra pelas frestas.)"
 
 ## RUN-CAM-rell — Raíssa Vergalhão
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Jovem fugitiva das escolas brutais da Loja-do-Cravo-Seco que dobra ferro na marra para caçar oficiais e tirar outras crianças das grades.
 **Aparência:** Garota magricela de cabelo preto raspado de um lado e desgrenhado do outro, macacão de estivadora rasgado nos joelhos, colete de arcos de barril rebitados que flutuam soltos ao redor do tronco e um arpão curto de ferro batido preso por corrente à cintura.
+**Raça:** Humano de Runeterra
 **Ilha:** Basilich
 **Facção:** Fugitiva da Loja-do-Cravo-Seco
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -1424,9 +1526,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se tiver enviado da Loja-do-Cravo-Seco escondido no porão, entrega logo antes que eu entorte o ferro desse casco."
 
 ## RUN-CAM-renata-glasc — Eulália Prates
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: A · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: A · sistema: alquimia · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Baronesa dos alambiques e remédios caros em Zaun que controla barcaças, clínicas e dívidas sem fim mantendo educação impecável de salão.
 **Aparência:** Senhora alta de porte rígido, coque escuro preso com alfinetes de cobre, óculos de aro tartaruga com lente verde-garrafa sobre o olho direito, luva longa de pelica bordô cobrindo prótese articulada de latão na mão direita e bengala de ébano com frasco gotejador no castão.
+**Raça:** Humano de Runeterra
 **Ilha:** Porões das Bombonas
 **Facção:** Gôndolas da Válvula-Cega
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
@@ -1437,9 +1540,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não precisa erguer o tom na minha barcaça, capitão. Ou leva o remédio hoje, ou compra o antídoto pelo triplo amanhã."
 
 ## RUN-CAM-renekton — Mandu Fossa-Seca
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-07`
 **Papel:** Antigo general crocodilo enlouquecido após ficar preso no escuro por eras ao lado de um traidor, hoje rasgando dunas e portos atrás de acerto de contas com o próprio irmão.
 **Aparência:** Colosso de focinho largo coberto de musgo seco e crostas de sal, cinturão de correntes partidas de chumbo, ombreira esquerda de barro cozido trincado e uma picareta colossal de ferro fundido presa ao antebraço com tiras de couro cru.
+**Raça:** Areano
 **Ilha:** Sepulcro da Areia Vermelha
 **Facção:** Errante furioso de Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -1450,9 +1554,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tantas noites no escuro pra vocês acharem que uma cerca de madeira segura o peso da minha picareta!"
 
 ## RUN-CAM-rengar — Juvêncio Pata-Torta
-`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: A · sistema: nen · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: A · sistema: nen · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-03`
 **Papel:** Caçador solitário das selvas de Ixtal que guarda ossos e dentes de feras raras pelo oceano, sempre atrás de uma presa mais dura para testar as próprias cicatrizes.
 **Aparência:** Felino alto de pelagem cinza-avermelhada, orelha esquerda rasgada em V, bigode branco duro, olho direito turvo de cicatriz velha, faixa de pano xadrez cruzando o peito com estojos de osso e uma lança curta farpada para travar a caça no chão.
+**Raça:** Encantado
 **Ilha:** Matas do Chão Vivo
 **Facção:** Caçador solitário
 **Escola e sistema:** Votos de Caça e Recompensa (`nen`)
@@ -1463,9 +1568,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Caçada boa começa na hora em que o bicho acha que tá me cercando e já pisa na corda armada."
 
 ## RUN-CAM-riven — Helena Aço-Roto
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Ex-soldado de Noxus que partiu a própria arma depois de uma invasão brutal em Ionia e hoje conserta estradas e muros tentando pagar pelo estrago que ajudou a abrir.
 **Aparência:** Mulher baixa de ombros fortes e cabelos castanhos grossos presos com elástico de couro, avental de pedreira sujo de argamassa, lenço cinza no pescoço e um facão largo de ferro fosco embrulhado em pano de saco, com solda grosseira no cabo.
+**Raça:** Humano de Runeterra
 **Ilha:** Vila do Cabo Limpo
 **Facção:** Exilada de Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -1476,9 +1582,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se veio ajustar contas pelo tempo em que servi a Noxus, espera eu acabar de levantar esse muro primeiro."
 
 ## RUN-CAM-rumble — Neco Caldeira
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: alquimia · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-02`
 **Papel:** Engenheiro baixote e teimoso que montou uma máquina barulhenta de ferro-velho só para provar que oficina de fundo de quintal bate de frente com os ricos de Piltover.
 **Aparência:** Baixote peludo de orelhas achatadas, camisa xadrez sem mangas lambuzada de graxa e lenço na testa, sentado dentro de uma carcaça de tonel de óleo soldada sobre duas rodas dentadas com fole de ferreiro cuspindo faísca de um lado e gancho de guindaste do outro.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Concílio-das-Fechaduras
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
@@ -1489,9 +1596,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Os ricaços de Piltover compram peça pronta em caixa bonita; eu fiz isso aqui com rebite torto e teimosia."
 
 ## RUN-CAM-ryze — Benedito Tranca-Selo
-`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Mago andarilho exausto que cruza mares e penhascos trancando Lascas de Chumbo Vivo em cofres fundos antes que algum capitão ambicioso acabe queimando o mapa inteiro.
 **Aparência:** Homem velho de pele escura curtida, cabeça raspada brilhante cheia de cicatrizes claras de queimadura, túnica grossa de lã cinzenta de gola alta e um baú estreito de pedra-pomes preso ao peito por três cintos de couro lacrados com chumbo.
+**Raça:** Humano de Runeterra
 **Ilha:** Anel dos Pinos Selados
 **Facção:** Guardião solitário
 **Escola e sistema:** Arcanismo das Lascas de Chumbo Vivo (`mana`)
@@ -1502,9 +1610,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Todo rei jura que segura força velha só por uma tarde — até o cais derreter debaixo do sapato."
 
 ## RUN-CAM-samira — Salma Paga-Dobro
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Mercenária destemida que aceita contratos impossíveis em qualquer doca de Noxus apenas pelo gosto do perigo e pelo tilintar do pagamento adiantado.
 **Aparência:** Mulher alta de cabelos crespos castanhos presos num lenço mostarda, risco fino claro acima da sobrancelha direita, jaquetão marinho cortado pela cintura com bolsos de chumbo, sabre curto de abordagem na mão esquerda e garrucha de cano grosso num coldre peitoral.
+**Raça:** Humano de Runeterra
 **Ilha:** Basilich
 **Facção:** Mercenária de Noxus
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
@@ -1515,9 +1624,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quatro atiradores no telhado e o portão trancado? Beleza — enfim uma tarde que não dá sono."
 
 ## RUN-CAM-sejuani — Sigrid Lombo-Duro
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Chefe de guerra da Tropa-do-Cutelo-Frio em Freljord que comanda saques montada num javali peludo, certa de que no gelo só sobrevive quem toma o que precisa na marra.
 **Aparência:** Chefe corpulenta de cabelo negro grosso raspado nas têmporas, jaqueta de pele de foca costurada com osso de baleia, gorro de pelo sem chifres puxado até as sobrancelhas e um arpão de corrente com peso de ferro na ponta, montada no javali castanho Casca-Bruta.
+**Raça:** Humano de Runeterra
 **Ilha:** Encostas do Machado Seco
 **Facção:** Tropa-do-Cutelo-Frio
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -1528,9 +1638,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Desce metade do toucinho seco e teu bote segue viagem; esconde um saco e o Casca-Bruta racha teu porão."
 
 ## RUN-CAM-senna — Marilda Pedra-Clara
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Sentinela que ficou anos trancada numa lanterna das Ilhas das Sombras e voltou carregando uma arma pesada de calcário branco capaz de arrancar almas da neblina.
 **Aparência:** Mulher seca e firme de cabelo bem curto crespo com mechas grisalhas nas pontas, capa curta impermeável terracota gasta de sal, botas de sola de chumbo e um bacamarte largo de cano de calcário branco polido suspenso numa bandoleira cruzada.
+**Raça:** Humano de Runeterra
 **Ilha:** Costa do Cascalho Mudo
 **Facção:** Patrulha-da-Lanterna-Branca
 **Escola e sistema:** Patrulha-da-Lanterna-Branca e Caçadores de Feras (`arsenal_vigilante`)
@@ -1541,9 +1652,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A neblina sempre acha meu rastro; ou tua tripulação segura a corda junto, ou melhor desatar o nó agora."
 
 ## RUN-CAM-seraphine — Clarice Canta-Ponte
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Cantora jovem de Piltover que percebe o aperto no peito das multidões e usa sua caixa de música sobre rodas na ponte para aproximar gente de cima e do canal.
 **Aparência:** Moça miúda de cabelo castanho claro preso em coque desarrumado com duas baquetas de madeira enfiadas, saia azul-jeans surrada, avental bordado com notas simples, sandálias de corda e uma caixa de música de latão montada num carrinho de duas rodas.
+**Raça:** Humano de Runeterra
 **Ilha:** Ponte dos Arcos Rebitados
 **Facção:** Cantora de Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -1554,9 +1666,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vou tocar perto da ponte quando o sol baixar; segura a briga até a última nota, vai?"
 
 ## RUN-CAM-sett — Reginaldo Mão-de-Pilão
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: ki · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: ki · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Dono das arenas de aposta de Porto das Barcas Pintadas que venceu no braço duro só para dar sossego e casa boa à mãe longe da bagunça do submundo.
 **Aparência:** Lutador maciço de pele parda, barba curta feita à navalha, cabelo preto raspado baixo, regata grossa cinza sem manga sobre calça larga presa com faixa vermelha de estiva e tiras de pano encharcadas em breu enroladas nos punhos.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto das Barcas Pintadas
 **Facção:** Chefe de arena
 **Escola e sistema:** Pugilistas de Arena de Noxus e Ionia (`ki`)
@@ -1580,9 +1693,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Pra que essa cara amarrada no trapiche? A agulha só entra onde você esqueceu de olhar."
 
 ## RUN-CAM-shen — Haruki Fio-de-Cinza
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: chakra · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: chakra · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Mestre atual da Mosteiro-do-Prumo em Ionia que transita entre o chão comum e o lado dos espíritos travando excessos dos dois lados sem perder a frieza.
 **Aparência:** Homem de meia-idade com cabelo grisalho preso em nó baixo, quimono grosso cor de grafite sem armadura, chapéu de palha chato amarrado nas costas, rosto descoberto imóvel, bastão de freixo numa mão e um cutelo curto de latão claro na outra.
+**Raça:** Humano de Runeterra
 **Ilha:** Templo do Lago Cinza
 **Facção:** Mosteiro-do-Prumo
 **Escola e sistema:** Mosteiro-do-Prumo (`chakra`)
@@ -1593,9 +1707,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não vim decidir quem tem razão nessa briga; vim garantir que o fogo não pule pro telhado vizinho."
 
 ## RUN-CAM-shyvana — Elza Escama-Seca
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Guerreira de sangue de dragão aceita nas fileiras de Demacia que segura a brasa dentro do peito para provar confiança onde quase todos desconfiam de magia.
 **Aparência:** Mulher grande de pele morena marcada por placas finas cor de ferrugem nas maçãs do rosto e nos antebraços, cabelo louro-acinzentado raspado curto, couraça fosca de bronze sobre túnica vinho e dois escudos de punho largos e lisos que avermelham quando ela cruza os braços.
+**Raça:** Humano de Runeterra
 **Ilha:** Vila dos Moinhos Azuis
 **Facção:** Escolta-de-Alabarda
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`fator_mutante`)
@@ -1606,9 +1721,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Mais um minuto de provocação da tua tripulação e eu paro de usar os punhos e tomo o céu acima desse mastro."
 
 ## RUN-CAM-singed — Galdino Rolha-Fria
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: A · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: A · sistema: alquimia · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Alquimista frio de Zaun que testa vapores, venenos e misturas ácidas nos porões fundos sem ligar para quem paga a conta das suas anotações.
 **Aparência:** Sujeito miúdo e careca de barba rala amarelada de enxofre, avental de borracha preta com bolsos forrados de vidro, bocal de couro com carvão pendurado no pescoço, barrilete de cobre com bomba manual no quadril e uma pá de cal usada para espalhar pó cáustico.
+**Raça:** Humano de Runeterra
 **Ilha:** Porões das Bombonas
 **Facção:** Químico de Zaun
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
@@ -1619,9 +1735,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Todo unguento bom saiu de três frascos que deram torto. Fica quieto pra eu cronometrar o efeito."
 
 ## RUN-CAM-sion — Euzébio Viga-Dura
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Antigo herói de guerra de Noxus reerguido à força em carcaça morta-viva que só encontra sossego quando derruba muralhas e escudos na pancada bruta.
 **Aparência:** Gigante encurvado de pele amarelo-parda cheia de grampos de carpinteiro naval segurando retalhos de couro e costelas, queixo amarrado por corda grossa pichada, caldeirão de breu frio nas costas e um tronco reforçado com aro de roda de carroça usado como aríete de mão.
+**Raça:** Humano de Runeterra
 **Ilha:** Rokrund
 **Facção:** Legião de Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -1632,9 +1749,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Cadê a briga que me prometeram? Arruma alguém grande pra tombar antes que meu sangue esfrie!"
 
 ## RUN-CAM-sivir — Zenaide Conta-Certa
-`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Mercenária mais cara das estradas secas de Shurima que escolta caravanas e saqueia câmaras soterradas cobrando metade na mão antes de soltar a corda.
 **Aparência:** Mulher seca e baixa de cabelos crespos curtos sob turbante de linho cor de barro, jaqueta de camurça marrom cheia de bolsinhos de moeda, botas de lona amarradas acima do joelho e um gancho duplo de corrente arremessável com lâminas chatas de bronze velho.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto das Ânforas
 **Facção:** Mercenária de Shurima
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
@@ -1645,9 +1763,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Bandeira nova, rei antigo — no fim das contas todo mundo precisa de quem saiba voltar vivo da areia."
 
 ## RUN-CAM-skarner — Laje-Que-Ouve
-`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-11`
 **Papel:** Guardião de pedra ancestral escondido sob as raízes de Ixtal que escuta o tremor da terra funda e vigia as entradas da selva contra gente ambiciosa.
 **Aparência:** Criatura quadrúpede colossal em forma de caranguejo-da-mata feito de placas de xisto cinzento cobertas de samambaia, um único esporão curvo de quartzo leitoso na traseira e dois braços grossos em forma de malho de pedra feitos para escavar e partir cascos.
+**Raça:** Calhau
 **Ilha:** Cidadela das Calhas Verdes
 **Facção:** Guardião antigo de Ixtal
 **Escola e sistema:** Axiomas Elementais de Ixtal (`mana`)
@@ -1671,9 +1790,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Encosta mais um passo que eu grito minha mãe — e a sombra dela tampa esse teu barco todo!"
 
 ## RUN-CAM-sona — Amélia Corda-Mansa
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Musicista muda acolhida em Bacia da Vela Alva que aquieta docas agitadas ou trava braço armado dedilhando um instrumento antigo que vibra no ar sem encostar no chão.
 **Aparência:** Jovem serena de cabelos castanho-escuros presos em coque frouxo com grampos de osso, casaco comprido cor de vinho de punhos brancos bordados, xale de lã crua e uma viola-de-roda de nogueira pendurada por tira de couro que ressoa leve perto do peito.
+**Raça:** Humano de Runeterra
 **Ilha:** Bacia da Vela Alva
 **Facção:** Casa benfeitora de Demacia
 **Escola e sistema:** Magia de Petricita e Luz de Demacia (`mana`)
@@ -1684,9 +1804,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Três notas curtas e secas estalam no vento salgado, avisando quem puxou ferro que o próximo giro derruba.)"
 
 ## RUN-CAM-soraka — Noêmia Pano-Limpo
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Curandeira teimosa saída das alturas de Monte Targon que gasta o próprio fôlego para fechar cortes de gente desconhecida sem cobrar um tostão.
 **Aparência:** Senhora de baixa estatura e ombros fortes, pele bronzeada de sardas claras, trança grossa grisalha enrolada sobre a cabeça, avental de lona crua com cheiro de camomila e bolsos de atadura limpa, sandálias chatas de palha e um cajado reto de oliveira com lampião de vidro leitoso na ponta.
+**Raça:** Humano de Runeterra
 **Ilha:** Grutas da Prata Calada
 **Facção:** Curandeira de Monte Targon
 **Escola e sistema:** Ordem Lunari (`mana`)
@@ -1697,9 +1818,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Fechar ferida funda cansa meu osso também, mas ver gente tombando sem mão estendida pesa muito mais."
 
 ## RUN-CAM-swain — Bráulio Três-Passos
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Grande General de Noxus e cabeça fria do Mesa-dos-Três-Ferros que fez pacto com um espírito de segredos para vigiar conspirações por meio de aves pretas em todo porto.
 **Aparência:** Homem de meia-idade quase careca com cavanhaque grisalho bem aparado, túnica militar cinza-chumbo fechada até o pescoço, manga direita dobrada mostrando cicatrizes escuras no antebraço e uma gaiola aberta de vime onde pousam pombos-correio pretos.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Mesa-dos-Três-Ferros
 **Escola e sistema:** Hemomancia e Loja-do-Cravo-Seco (`mana`)
@@ -1710,9 +1832,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Frota nenhuma afunda por falta de aço; afunda quando ninguém percebe o rombo três marés antes."
 
 ## RUN-CAM-sylas — Nicanor Elo-Solto
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Rebelde escapado das masmorras de Demacia que arrasta laços de ferro para tomar a magia do próprio adversário e botar fogo na revolta contra a nobreza.
 **Aparência:** Homem magro de peito coberto por camisa de aniagem rasgada na gola, cabeça raspada com cicatriz estreita atravessando o queixo, luvas grossas de couro sujas de cal e dois laços de cabo de ferro trançado enrolados nos antebraços com argolas partidas na ponta.
+**Raça:** Humano de Runeterra
 **Ilha:** Cerca dos Sinos de Beiral
 **Facção:** Rebelde mago
 **Escola e sistema:** Magia de Petricita e Luz de Demacia (`mana`)
@@ -1723,9 +1846,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem trabalha pra nobre de gola limpa já escolheu lado. Quando a tranca estourar, não vem pedir abrigo."
 
 ## RUN-CAM-syndra — Keiko Sem-Cerca
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Feiticeira rebelde de Ionia que virou as costas para os próprios mestres e suspendeu uma fortaleza no vento, recusando qualquer cerca posta em cima da força dela.
 **Aparência:** Mulher robusta de cabelo preto cortado na altura do queixo, calça larga e jaqueta curta índigo desbotado presas por faixa ocre, tamancos altos de madeira que raramente tocam o solo e cinco pesos de balança de ferro escurecido girando em círculo acima dos ombros.
+**Raça:** Humano de Runeterra
 **Ilha:** Ilha da Angra Fina
 **Facção:** Solta em Ionia
 **Escola e sistema:** Arcanismo das Lascas de Chumbo Vivo (`mana`)
@@ -1736,9 +1860,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Passa do limite da minha praia e eu jogo essa doca inteira no fundo sem nem molhar a barra da calça."
 
 ## RUN-CAM-tahm-kench — Compadre Papa-Dívida
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-04`
 **Papel:** Demônio guloso de rios e tavernas de aposta que oferece atalhos impossíveis, carga cheia e dinheiro rápido em troca de uma dívida que come o sujeito inteiro.
 **Aparência:** Criatura atarracada com cabeça de sapo-do-mangue cinza-barrento, pele manchada de lodo seco, colete listrado aberto sobre suspensórios velhos, chapéu de palha furado apoiado entre os olhos e um livro-caixa grosso atado ao pulso por barbante encerado.
+**Raça:** Guelreiro
 **Ilha:** Taverna do Bote Furado
 **Facção:** Demônio das apostas
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
@@ -1749,9 +1874,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não forço ninguém a assinar linha nenhuma — só fico sentado esperando a fome bater na minha mesa."
 
 ## RUN-CAM-taliyah — Jamila Trama-Pedra
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Jovem nômade tecelã de pedras de Shurima que voltou do mar costurando muros de rocha para segurar a própria família contra a ambição dos antigos donos do deserto.
 **Aparência:** Jovem esguia de tranças finas cheias de pedrinhas furadas, camisa larga de algodão bege com bordado geométrico azul-anil nos punhos, calça bombacha poeirenta e uma carreta leve presa por alça com lajes de ardósia que ela arremessa no ar.
+**Raça:** Humano de Runeterra
 **Ilha:** Vekaura
 **Facção:** Nômade de Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -1762,9 +1888,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não me interessa trono de ouro nem império antigo — só quero minha gente andando livre pela duna."
 
 ## RUN-CAM-talon — Fábio Risca-Telha
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Assassino calado crescido nas vielas duras de Noxus e fiel apenas à família que o tirou da lama, cortando fugas pelos telhados antes de qualquer sino tocar.
 **Aparência:** Sujeito baixo e magro de cabelo castanho bem aparado sem capuz, paletó justo de lã preta cheio de bolsos internos costurados, botas de sola de feltro mudo e duas facas de sapateiro curvas guardadas dentro das mangas.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Casa de assassinos de Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -1775,9 +1902,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Aço bom não pede licença nem deixa bilhete de volta; termina o serviço antes do vigia virar o canto."
 
 ## RUN-CAM-taric — Estêvão Flor-de-Rocha
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Ex-oficial castigado em Demacia que venceu a subida de Monte Targon e voltou defendendo até broto miúdo no meio de chuva de flechas.
 **Aparência:** Homem de ombros redondos e pele curtida, cabeça quase calva com barba ruiva espessa, gibão grosso de couro cru costurado com chapas de quartzo fosco para desviar virotes e um martelo de calcário lapidado preso num anel de corda no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Subida do Fôlego Curto
 **Facção:** Protetor de Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -1788,9 +1916,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Subir aquela serra levou embora minha soberba e deixou só o que presta salvar: gente viva e manhã clara."
 
 ## RUN-CAM-teemo — Pipo Folha-Seca
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-02`
 **Papel:** Batedor miúdo e sorridente de Bandópolis que ronda sozinho as clareiras plantando fungos venenosos e dardos mudos sem nunca perder a calma.
 **Aparência:** Batedor pequenino de bigode caído castanho, chapéu largo de taboa trançada que quase tapa os olhos, capa feita de casca fina de árvore amarrada com cipó, bornal de vime cheio de frascos de barro e um canudo curto de bambu pendurado no pescoço.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Batedores de Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`arsenal_vigilante`)
@@ -1801,9 +1930,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Regra da ronda manda manter sorriso aberto, ainda mais depois que o dardo já fez efeito antes da briga."
 
 ## RUN-CAM-thresh — Isidoro Gancho-Velho
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-10`
 **Papel:** Carcereiro cruel das Ilhas das Sombras que tranca almas assustadas dentro de um baú furado e gosta de esticar o aperto antes de virar a chave.
 **Aparência:** Figura alta e esquelética envolta num capote de lona cinza endurecida de sal, rosto seco e cinzento com olhos opacos cor de chumbo, molho de chaves enormes tinindo no cinto, gancho de carga de estiva preso a corda pichada e um baú estreito de lata furada soltando sussurros frios.
+**Raça:** Brumoso
 **Ilha:** Galerias dos Elos Parados
 **Facção:** Hoste da Névoa Negra
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -1814,9 +1944,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A corda só corta o pulso de quem teima em puxar. Descansa e escuta quem chegou antes de ti."
 
 ## RUN-CAM-tristana — Dora Estopim
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-02`
 **Papel:** Artilheira baixinha e destemida de Bandópolis que carrega um morteiro pesado maior que ela própria, sempre doida para pular primeiro onde vai estourar barril.
 **Aparência:** Baixinha peluda de bochecha avermelhada, cabelo ruivo desgrenhado preso com dois prendedores de madeira, colete acolchoado cheio de bolsas de salitre, luva de couro chamuscada e um morteiro curto de ferro fundido apoiado numa correia grossa no ombro.
+**Raça:** Felpudo
 **Ilha:** Bosque das Placas Tortas
 **Facção:** Batedores de Bandópolis
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
@@ -1827,9 +1958,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Altura não ganha briga de doca — o que decide é mira certa e coragem de saltar na frente."
 
 ## RUN-CAM-trundle — Gurgel Dente-Torto
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-06`
 **Papel:** Troll esperto que tomou a chefia dos bandos do gelo em Freljord juntando malícia bruta com uma âncora congelada que nunca derrete.
 **Aparência:** Brutamontes peludo de pele pardo-esverdeada e nariz grosso, calça de pele de urso amarrada com corda, capacete de caldeirão furado enfiado de lado na cabeça e uma âncora velha de chalupa amarrada num pedaço de mastro usado como porrete congelado.
+**Raça:** Penedão
 **Ilha:** Encostas do Machado Seco
 **Facção:** Rei dos Trolls
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -1840,9 +1972,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Nem quebra a cabeça pensando, miúdo — já contei tudo e esse baú inteiro ficou comigo."
 
 ## RUN-CAM-tryndamere — Ademar Braço-Duro
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Guerreiro bárbaro de Freljord que escapou vivo da queda do próprio clã alimentando uma teimosia feroz que o segura de pé mesmo cheio de cortes.
 **Aparência:** Guerreiro corpulento de cabelo castanho raspado curto, barba grossa vermelha congelada nas pontas, jaquetão forrado de lã marrom fechado com fivelas de osso e duas machadinhas pesadas de cortar gelo presas nos pulsos por tiras de couro.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Clã-da-Lareira-Aberta
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -1853,9 +1986,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se meu gume pegar no teu escudo, firma bem — eu não aprendi a bater leve quando a raiva sobe."
 
 ## RUN-CAM-twisted-fate — Silvino Três-de-Paus
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Trapaceiro de baralho e navegador malandro do barco O Dez de Chumbo ao lado de Graves, limpando mesas de Águas de Sentina antes de sumir num piscar.
 **Aparência:** Homem baixo e magro de bigodão encerado, cabelo preto lambido para trás sem chapéu, colete xadrez vermelho desbotado sobre camisa arregaçada com ligas nos braços e um maço de cartas grossas de couro marcado escondido dentro da manga.
+**Raça:** Humano de Runeterra
 **Ilha:** Taverna do Bote Furado
 **Facção:** Sócios do Baralho-de-Chumbo
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
@@ -1866,9 +2000,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O Graves resolve no barulho e eu resolvo no baralho — repara que saiu o naipe certo bem na hora de zarpar."
 
 ## RUN-CAM-twitch — Dindo Lata-Velha
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: C · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: C · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-03`
 **Papel:** Rato gigante mudado pelo esgoto de Zaun que defende montes de lata velha como fortuna e dispara agulhas sujas de dentro das manilhas.
 **Aparência:** Roedor atarracado de focinho marrom-avermelhado quase sem pelo, orelha dobrada por um grampo de lata, avental de lona encerada sujo de graxa e um bodoque reforçado com mola de relógio disparando agulhas de ferreiro embebidas em água de bueiro.
+**Raça:** Encantado
 **Ilha:** Feira das Lonas Molhadas
 **Facção:** Esgotos de Zaun
 **Escola e sistema:** Mutação Quimtec e Simbiose do Vazio (`fator_mutante`)
@@ -1879,9 +2014,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Cheiro de sabão nesse bueiro... que horror! Para quieto aí que eu vou testar minha agulha nova."
 
 ## RUN-CAM-udyr — Amadeu Quatro-Fôlegos
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: ki · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: ki · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Andarilho espiritual de Freljord que abriga a força de quatro grandes feras antigas enquanto tenta achar silêncio longe das brigas de fronteira.
 **Aparência:** Homem alto e magro de rosto barbeado marcado pelo vento, touca de lã azul-marinho puxada até a testa, capa de lona grossa remendada de couro de rena com quatro amuletos de madeira no cinto e botas altas atadas com tiras de palha.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Andarilho de Freljord
 **Escola e sistema:** Andarilhos Espirituais de Freljord (`ki`)
@@ -1892,9 +2028,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não confunde passo lento com medo — tenho urso, carneiro, javali e ave de gelo esperando só um sinal."
 
 ## RUN-CAM-urgot — Onofre Seis-Garras
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: S · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: S · sistema: alquimia · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Ex-carrasco traído em Noxus e jogado nas minas de Zaun que prendeu o próprio tronco numa máquina de seis garras para pregar sobrevivência bruta nos canais.
 **Aparência:** Tronco grosso de pele acinzentada e bigode caído descoberto, soldado sobre carroça baixa de ferro com seis braços mecânicos articulados de guindaste que agarram canos e barris para andar, mais uma serra circular de serraria presa no cotovelo direito.
+**Raça:** Humano de Runeterra
 **Ilha:** Porões das Bombonas
 **Facção:** Rebelde das galerias baixas
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
@@ -1905,9 +2042,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Já partiu tua corrente ou ainda tá de enfeite pro capitão? Mostra força ou vira sucata da minha serra."
 
 ## RUN-CAM-varus — Noboru Corda-Dupla
-`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: SS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: SS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-08`
 **Papel:** Arqueiro antigo trancado num arco que juntou dois caçadores de Ionia num corpo só, dividindo espaço entre vingança seca e o pouco de piedade que restou.
 **Aparência:** Homem magro de pele bronzeada, cabelo castanho em trança lateral grossa, casaco curto sem mangas de linho ocre e couro gasto, duas faixas de pano branco atadas nos pulsos e um arco de madeira retorcida cheio de cracas secas.
+**Raça:** Embainhado
 **Ilha:** Praia das Espadas Fincadas
 **Facção:** Arqueiro amaldiçoado
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
@@ -1918,9 +2056,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Nem pede pena agora — as duas vozes presas comigo já não seguram meu pulso como antes."
 
 ## RUN-CAM-vayne — Denise Prata-Curta
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Caçadora teimosa de Demacia que persegue monstros, bruxas e pactos sujos com estacas e balas de prata sem aceitar desculpa nem meio-termo.
 **Aparência:** Mulher atarracada de olhos claros cansados e cabelo castanho claro preso em coque apertado, sobretudo cinza de chuva abotoado até o queixo, cinto largo cheio de estacas de prata e uma carabina curta de mira aberta pendurada no quadril.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Patrulha-da-Lanterna-Branca
 **Escola e sistema:** Patrulha-da-Lanterna-Branca e Caçadores de Feras (`arsenal_vigilante`)
@@ -1931,9 +2070,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não faço acordo com sombra nem com bruxo de beco. Prata resolve mais ligeiro que tribunal."
 
 ## RUN-CAM-veigar — Dudu Susto-Grande
-`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-02`
 **Papel:** Feiticeiro miúdo cismado em virar o maior malfeitor do oceano, embora suas cenas exageradas quase sempre derrubem bandido pior sem ele querer.
 **Aparência:** Sujeitinho miúdo de sobrancelhas grossas pretas e barba rala espetada, cartola torta de feltro marrom-roxo grande demais para a cabeça, colete de veludo desbotado com estrelas costuradas a linha branca e um cano de guarda-chuva velho usado como varinha soltando fagulhas lilases.
+**Raça:** Felpudo
 **Ilha:** Fortim da Bigorna Muda
 **Facção:** Feiticeiro solitário
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -1944,9 +2084,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Expulsei os piratas daquele porto só porque ninguém tem licença pra fazer bagunça no meu pedaço!"
 
 ## RUN-CAM-velkoz — Prumo-Que-Mede
-`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: SS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: SS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-09`
 **Papel:** Coisa flutuante saída da fenda que desmancha navios, livros e corpos em feixes claros só para anotar como cada peça reage antes de virar pó.
 **Aparência:** Massa flutuante geométrica feita de placas escuras de ardósia com fendas âmbar-pálidas que abrem como diafragmas de luneta, sustentada no ar por quatro fitas chatas de cartilagem esbranquiçada que riscam o vento como compasso de cartógrafo.
+**Raça:** Fendeiro
 **Ilha:** Boca do Caldo Violeta
 **Facção:** Horda do Vazio
 **Escola e sistema:** Culto e Corrupção do Vazio (`energia_amaldicoada`)
@@ -1957,9 +2098,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não precisa correr em curva — já medi teu passo e teu fôlego. Fica imóvel pra última conta."
 
 ## RUN-CAM-vex — Beralda
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-02`
 **Papel:** Criatura miúda e rabugenta das Ilhas das Sombras que detesta sol de meio-dia, cantoria de convés e gente otimista, escoltada por uma fumaça viva mais expressiva que ela.
 **Aparência:** Mulherzinha encolhida com cachecol xadrez verde-musgo até o queixo, cabelo castanho crespo num coque torto, botas de borracha sujas de salmoura e um lampião apagado soltando fumaça inquieta.
+**Raça:** Felpudo
 **Ilha:** Costa do Cascalho Mudo
 **Facção:** Moradora rabugenta da costa
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -1970,9 +2112,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se vocês fecharem a matraca por meio minuto, eu aponto o canal fundo onde o casco não rasga na pedra."
 
 ## RUN-CAM-vi — Dália Cunha
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: A · sistema: arsenal_vigilante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Agente durona de Piltover criada nas docas fundas de Zaun que destrava galpão, motim e teimosia de contrabandista com dois socos mecânicos de latão.
 **Aparência:** Mulher larga de trança grossa preta presa na nuca, sardas nos braços descobertos, colete acolchoado cinza de estivador e socos hidráulicos de latão amassado atados por tiras de couro.
+**Raça:** Humano de Runeterra
 **Ilha:** Ponte dos Arcos Rebitados
 **Facção:** Casas-da-Ponte-Alta
 **Escola e sistema:** Engenharia Hextec de Piltover (`arsenal_vigilante`)
@@ -1983,9 +2126,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tua carga tá em dia na alfândega? Então recolhe a faca que eu não quero riscar o latão novo no teu dente."
 
 ## RUN-CAM-viego — Galdino de Valecima
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-10`
 **Papel:** Nobre desterrado que arrastou a neblina gelada sobre as rotas marítimas atrás de pedaços da memória da esposa perdida, mesmo cobrando um porto inteiro por vez.
 **Aparência:** Homem alto de pele curtida pelo sal, barba rala castanha, sobretudo naval cor de chumbo fechado por broches de prata oxidada, anel preso num barbante no pulso e sabre de osso úmido.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Soberano solitário da neblina
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -1996,9 +2140,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vocês gritam tragédia porque nunca perderam o porto inteiro numa noite. Nenhuma corrente barra a névoa quando eu chego."
 
 ## RUN-CAM-viktor — Aristeu Biela
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: S · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: S · sistema: alquimia · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Mecânico de convés e engenheiro das fendas de Zaun que troca junta cansada por ferro preciso e defende consertar a fraqueza humana antes da próxima tosse do porto.
 **Aparência:** Homem enxuto de avental de lona bege sobre gibão costurado, óculos de solda com lente dupla amarela na testa, prótese de ferro com chave catraca no braço esquerdo e tubos de cobre chiando nas costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Becos do Vapor Verde
 **Facção:** Oficina do Aço Vivo
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -2009,9 +2154,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não arrasto ninguém pra bancada — só deixo peça pronta pra quem cansou de pagar com o próprio braço por erro alheio."
 
 ## RUN-CAM-vladimir — Estêvão Castelan
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Fidalgo veterano de Noxus que maneja feitiçaria de pulso há séculos, misturando coleções raras, jantares longos e intrigas de salão que duram mais que qualquer frota.
 **Aparência:** Cavalheiro moreno de meia-idade com cavanhaque aparado, casaca de veludo bordô de gola baixa, lenço de linho creme, bengala de ébano de castão oco e pequeno frasco de vidro soprado na palma enluvada.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Loja-do-Cravo-Seco
 **Escola e sistema:** Hemomancia e Loja-do-Cravo-Seco (`mana`)
@@ -2022,9 +2168,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Bandeira sobe, imperador cai e navio apodrece no seco. Só o que corre quente debaixo da pele continua na moda."
 
 ## RUN-CAM-volibear — Brágor das Geadas
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-06`
 **Papel:** Colosso urso das tormentas de Freljord que abomina pontes, cais calafeteados e telhado firme, trazendo trovoada para lembrar aos portos quem manda no frio aberto.
 **Aparência:** Colosso bípede de focinho largo e pelo cinza-chumbo duro de sal e geada, correntes de âncora cruzando o peito, chifres de morsa amarrados no ombro e vapor quente nas narinas.
+**Raça:** Penedão
 **Ilha:** Encostas do Machado Seco
 **Facção:** Espírito do trovão polar
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
@@ -2048,9 +2195,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem foge pelo esgoto de Zaun achando que a noite esconde o rastro acaba descobrindo quanto custa o rangido da minha pinça."
 
 ## RUN-CAM-xayah — Jandaia
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-03`
 **Papel:** Rebelde rápida das matas de Ionia que sabota oficinas invasoras e solta correntes de feitiço usando agulhas de madeira endurecida enquanto segura a onda de Rakan.
 **Aparência:** Jovem ágil de pele acobreada, cabelo escuro repicado com fitas verdes trançadas, poncho curto ocre, pulseiras de bambu lascado e fileira de agulhas largas presas ao antebraço.
+**Raça:** Encantado
 **Ilha:** Matas do Musgo Azul
 **Facção:** Bando rebelde da mata
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
@@ -2074,9 +2222,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O palácio de areia subiu em cima das costas de quem não tinha nome. Agora a faísca queima de baixo pra cima."
 
 ## RUN-CAM-xin-zhao — Leôncio Vereda
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Guarda leal de Demacia que saiu das gaiolas de Noxus para servir à casa real, mantendo portões, rotas e conselhos de pé com chuço pesado e pouca conversa.
 **Aparência:** Veterano de ombros retos, cabelo curto grisalho nas têmporas, gibão de couro castanho com ombreira de bronze escovado, lenço vermelho na gola e chuço longo de ferro batido.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Escolta-de-Alabarda
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2087,9 +2236,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Já briguei em jaula sem escolha nenhuma; hoje escolho quem eu defendo. Não me obriga a erguer a ponta à toa."
 
 ## RUN-CAM-yasuo — Kansuke
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: respiracao · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: respiracao · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Espadachim andante de Ionia que foge de uma culpa injusta pelos cais e tabernas, tocando flauta de osso entre brisas e rachando o vento com um só corte seco.
 **Aparência:** Homem magro de queixo raspado, mecha lisa cobrindo o ouvido esquerdo, chapéu de palha rachado nas costas, capa de viagem verde-barro gasta, flauta de osso na faixa e facão curvo estreito.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto das Barcas Pintadas
 **Facção:** Viajante sem bandeira
 **Escola e sistema:** Escola do Vento (`respiracao`)
@@ -2100,9 +2250,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Todo barco carrega uma culpa batendo no porão. O truque é saber a hora de virar a proa antes que ela encoste."
 
 ## RUN-CAM-yone — Sadayoshi
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: reiatsu · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: reiatsu · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Irmão mais velho de Yasuo que voltou de entre os mortos preso a uma máscara de cerâmica para caçar espíritos parasitas nascidos de remorso e medo em Ionia.
 **Aparência:** Homem alto de nuca raspada com faixa de pano cru na testa, máscara de cerâmica branca sem boca presa de lado no rosto, camisa escura de linho e duas adagas compridas — uma de ferro fosco, outra de madeira laqueada.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto das Barcas Pintadas
 **Facção:** Caçador de assombrações
 **Escola e sistema:** Caçadores de Azakana (`reiatsu`)
@@ -2113,9 +2264,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Remorso guardado em porão cria dente e unhas. Desembucha logo o que pesa no sono antes que o bicho cresça."
 
 ## RUN-CAM-yorick — Bartolomeu da Vala
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Coveiro teimoso das Ilhas das Sombras que leva um cantil de água clara no cinto e uma enxada larga no ombro para enterrar a neblina e devolver descanso aos mortos.
 **Aparência:** Sujeito corpulento de boina de lã cinza enfiada até a sobrancelha, barba grisalha salgada, capa encardida cheia de cordas e sinetes de chumbo, cantil leitoso no cinto e enxada de carvalho.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Coveiro das praias frias
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -2126,9 +2278,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Já abri cova demais nessas pedras pra largar o serviço agora. Cabo de carvalho dura bem mais que coroa."
 
 ## RUN-CAM-yunara — Kiyoe
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Sacerdotisa prática do Mosteiro dos Sinos de Barro em Ionia que guarda trilhas de pedra e abriga romeiros, alternando silêncio de pátio com defesa rápida contra invasor.
 **Aparência:** Mulher de meia-idade com cabelo castanho curto preso por pente de tartaruga, jaqueta curta de algodão índigo sobre calça larga, lenço de cânhamo e dois sinos pequenos de barro atados aos dedos.
+**Raça:** Humano de Runeterra
 **Ilha:** Mosteiro dos Sinos de Barro
 **Facção:** Guardiã das trilhas altas
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -2152,9 +2305,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Coça atrás da minha orelha e não pinga água do mar nessas folhas. Fechado assim, eu ainda fecho esse teu talho."
 
 ## RUN-CAM-zaahen — Orduvan
-`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: energia_amaldicoada · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-08`
 **Papel:** Soldado antigo amarrado à própria arma amaldiçoada que ronda campos de briga dividindo a cabeça entre promessas de paz velha e raiva de batalha.
 **Aparência:** Guerreiro alto em placas gastas de bronze azulado presas com couro cru, estandarte desbotado enrolado no pescoço, cicatriz fina na maçã do rosto e alabarda curva presa ao punho por correntes curtas.
+**Raça:** Embainhado
 **Ilha:** Praia das Espadas Fincadas
 **Facção:** Desertor das armas antigas
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
@@ -2178,9 +2332,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não precisa nascer seco e bonitão pra dar uma mão no sumidouro. Faltou braço no guindaste, é só assoviar!"
 
 ## RUN-CAM-zed — Tadamasa
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: chakra · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: chakra · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Chefe frio da Pacto-do-Breu em Ionia que jogou fora as regras velhas do templo para usar técnicas proibidas na defesa dura da própria costa.
 **Aparência:** Homem seco em casaca escura de couro fino sem elmo, lenço listrado tapando do nariz para baixo, luvas de ferro articulado com esporões curtos e um duplo escuro atrasado um passo atrás dele.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidadela da Bruma Baixa
 **Facção:** Pacto-do-Breu
 **Escola e sistema:** Pacto-do-Breu (`chakra`)
@@ -2191,9 +2346,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Olha onde pisa nesse estaleiro — o golpe que você vê vindo raramente é o que fecha a conta."
 
 ## RUN-CAM-zeri — Vânia Chispa
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: B · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: B · sistema: alquimia · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Garota elétrica das vielas de Zaun que corre nos telhados defendendo quitandas e oficinas dos cobradores usando uma garrucha remendada que cospe estalos.
 **Aparência:** Moça de trancinhas curtas castanho-avermelhadas com elásticos coloridos, macacão azul-petróleo manchado de solda e cheio de bolsos, luva grossa só na mão esquerda e garrucha de cobre atada em arame.
+**Raça:** Humano de Runeterra
 **Ilha:** Becos do Vapor Verde
 **Facção:** Turma-da-Claraboia
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
@@ -2204,9 +2360,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quando eu esquento a cabeça a faísca falha, mas perto da minha rua esse fio nunca apaga."
 
 ## RUN-CAM-ziggs — Chico Traque
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: B · sistema: alquimia · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: B · sistema: alquimia · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-02`
 **Papel:** Artífice miúdo e inquieto de Zaun que testa latas explosivas em armazéns vazios, jurando que estouro bem medido abre caminho onde conversa trava.
 **Aparência:** Sujeito miúdo de bigodões chamuscados e topete espetado, boné de couro virado para trás com viseira trincada, avental de bolsos fumegantes e latas de pólvora presas por barbante no cinto.
+**Raça:** Felpudo
 **Ilha:** Becos do Vapor Verde
 **Facção:** Artífice de pólvora
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
@@ -2217,9 +2374,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Fica tranquilo, capitão! Ninguém perdeu sobrancelha na última prova — só o telhado que mudou de esquina!"
 
 ## RUN-CAM-zilean — Alfeu Pêndulo
-`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: SS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Velho vigia sobrevivente da queda de um porto antigo que cuida da própria torre de engrenagens lendo avisos de tormenta antes de a onda bater no cais.
 **Aparência:** Velho miúdo apoiado em duas muletas de latão, cabeça calva com óculos meia-lua, jaleco comprido cor de mostarda rabiscado a giz e astrolábio de cobre pendurado numa corrente grossa.
+**Raça:** Humano de Runeterra
 **Ilha:** Campanário do Pêndulo Parado
 **Facção:** Guarda-do-Quebra-Mar
 **Escola e sistema:** Arcanismo das Lascas de Chumbo Vivo (`mana`)
@@ -2230,9 +2388,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vi uma cidade inteira sumir antes do chá esfriar; desde então vivo contando sinal antes que a maré engula o cais."
 
 ## RUN-CAM-zoe — Pepita
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: SSS · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: SSS · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Mensageira miúda e bagunceira de Monte Targon que brota entre baías abrindo atalhos curtos de clarão para dar recado sério entre um quitute e outro.
 **Aparência:** Garota miúda de trança larga azul-marinho salpicada de conchinhas, bermuda larga de linho listrado com suspensório amarelo, meias desiguais e bolinhas de gude leitosas girando no tornozelo.
+**Raça:** Humano de Runeterra
 **Ilha:** Mesa dos Quatro Ventos
 **Facção:** Correio do cume alto
 **Escola e sistema:** Ordem Lunari (`mana`)
@@ -2243,9 +2402,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não corre não! Se essa bolinha estourar na tua testa, você tira cochilo pesado bem no meio da abordagem!"
 
 ## RUN-CAM-zyra — Aroeira
-`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: A · sistema: fator_mutante · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-03`
 **Papel:** Planta viva nascida das matas velhas de Ixtal que alastra raiz e espinho por pedra rachada, decidida a tomar de volta cada metro de doca erguido com lenha.
 **Aparência:** Mulher alta de pele clara como casca seca e cabelo de musgo com favas, vestido trançado de cipó cinzento, colar de sementes duras e gavinhos finos subindo pela perna em tábua úmida.
+**Raça:** Encantado
 **Ilha:** Palafitas do Bambu Rouco
 **Facção:** Mata que avança
 **Escola e sistema:** Linhagem Vastaya (`fator_mutante`)
@@ -2256,9 +2416,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Olha onde finca a bota nesse trapiche — minhas sementes já toparam água doce debaixo da prancha."
 
 ## RUN-CAM-norra — Dona Palmira
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-02`
 **Papel:** Mestra velhinha de passagens de Bandópolis e antiga dona de Yuumi que zanza por enseadas quietas guardando mapas velhos e chaleiras de lata.
 **Aparência:** Senhorinha corada de lenço estampado na cabeça, saia rodada verde-garrafa com bolsos cheios de rolhas e compassos, sandálias gastas e guarda-chuva dobrável de cabo de prata com sineta.
+**Raça:** Felpudo
 **Ilha:** Bosque das Placas Tortas
 **Facção:** Concílio-das-Fechaduras
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -2269,9 +2430,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Atalho bem costurado não revira o estômago — pede calma, chá de hortelã e nunca largar a boina do outro lado."
 
 ## RUN-CAM-jack — Tito Quebra-Banca
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: S · sistema: haki · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: S · sistema: haki · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-04`
 **Papel:** Capitão pirata dono de um ringue flutuante em Águas de Sentina onde dívida de jogo e queixa de carga se acertam no braço antes de abrir o barril.
 **Aparência:** Homem-raia enorme de costas largas e pele cinza pintada de claro, colete de veludo vinho sem mangas sobre camisa arregaçada, quepe de marinheiro inclinado e ataduras enceradas nos punhos.
+**Raça:** Guelreiro
 **Ilha:** Taverna do Bote Furado
 **Facção:** Turma do Tablado-Salgado
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -2308,9 +2470,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não desci da serra atrás de baú de moeda. Vim só lembrar quem ainda dita o vento acima desse mastro."
 
 ## RUN-CAM-lux-iluminada — Clarissa Alvor
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: mana · coleção: RUNETERRA_CAMPEOES · raça: RUN-RAC-01`
 **Papel:** Nobre madura e decidida de Demacia que parou de esconder o próprio dom e passou a defender magos e gente comum às claras no meio da praça.
 **Aparência:** Mulher de trança espessa castanho-avermelhada presa no alto, casaca curta azul-marinho e cobre sobre camisa de linho branco, botas empoeiradas e lanterna prismática na ponta de haste escura.
+**Raça:** Humano de Runeterra
 **Ilha:** Vila dos Moinhos Azuis
 **Facção:** Casa nobre reformista de Vila dos Moinhos Azuis
 **Escola e sistema:** Magia de Petricita e Luz de Demacia (`mana`)
@@ -2324,9 +2487,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 # Personagens das cartas de Legends of Runeterra
 
 ## RUN-CRT-porta-estandarte-da-vanguarda — Bandeiro da Frente
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Soldado da linha de Demacia encarregado de carregar o pano pesado do pelotão em marcha e manter o grupo alinhado mesmo debaixo de temporal no trapiche.
 **Aparência:** Soldado de queixo quadrado com barba castanha curta, peitoral de couro cozido sob capa de lã ocre, faixa de pano no punho esquerdo e mastro de freixo com bandeira enrolada em fivela.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2336,9 +2500,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Bandeira encharcada dobra o peso no braço, mas enquanto o mastro fica em pé ninguém da fila perde a estrada."
 
 ## RUN-CRT-tianna-stemmaguarda — Adelaide Monteiro
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Marechal rígida da Muralha do Trigo Branco que carimba nomeações, tranca portões e cobra obediência seca nos corredores da capital.
 **Aparência:** Senhora enxuta de cabelo grisalho cortado na orelha, casaco abotoado de sarja chumbo com ombreiras de bronze opaco, luvas de pelica vinho e carimbo de ferro no bolso do peito.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2348,9 +2513,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Decreto com meu selo não vira roda de conversa na taverna. Cumpre a ordem ou larga a farda no balcão hoje."
 
 ## RUN-CRT-espadeiro-dos-laurent — Cuteleiro de Duelo
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Cuteleiro veterano a serviço da nobreza de Demacia que afia floretes, equilibra punhos e reclama toda vez que duelista novo volta com a lâmina lascada.
 **Aparência:** Velho corcunda de bigode grisalho sujo de lima, jaqueta de brim azul com mangas dobradas, monóculo de joalheiro no pescoço e pedra de amolar amarrada ao cinto de lona.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2360,9 +2526,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Florete leve não nasceu pra abrir tampa de barrica. Volta com a peça inteira ou paga o dobro pra eu desamassar."
 
 ## RUN-CRT-vanguarda-de-rapinas-prateadas — Patrulha de Gaviões
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Grupo de vigias aéreos de Demacia montados em aves costeiras que rodam penhascos, contam velas suspeitas e avisam o cais antes que o bote encoste.
 **Aparência:** Batedores de gibão marrom encerado contra maresia, toucas de couro com alça no queixo, mangas de sisal trançado e aves malhadas empoleiradas em travessas de carvalho.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2372,9 +2539,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Duas velas cinzas contornaram o recife do norte agora pouco. Fecha a corrente do cais antes de o sino bater vinte."
 
 ## RUN-CRT-sargento-da-vanguarda — Sargento de Pátio
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Suboficial calejado dos pátios de Demacia que puxa fila de recruta, confere cantil e segura o nervoso da turma antes da ronda começar.
 **Aparência:** Mulher parruda de cabelo grisalho raspado bem curto, casaca verde-oliva com galão de latão no ombro, caderneta de capa de óleo presa por cordão e apito de lata no peito.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2384,9 +2552,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Acerta esse escudo na altura do ombro, novato! A garoa já entrou na bota e a gente nem dobrou o trapiche."
 
 ## RUN-CRT-protetora-aciaria — Rebitadeira de Escudo
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Ferreira de campanha de Demacia que rebita chapa extra nos escudos da tropa e fecha buraco na barricada quando falta gente na porta.
 **Aparência:** Jovem forte de cabelo crespo preso num pano estampado, jaleco de raspa crua com bolsos de rebite, antebraços salpicados de fagulha e tenaz curva enfiada no passador da calça.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2396,9 +2565,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Teu escudo tá chacoalhando mais que janela velha — larga dez minutos na bancada que eu aperto antes do turno virar."
 
 ## RUN-CRT-lanceiro-de-rapina — Lanceiro de Penhasco
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Batedor aéreo jovem da costa de Demacia que cruza as falésias levando chuço leve de madeira para barrar bote contrabandista no raso.
 **Aparência:** Rapaz moreno de rosto sardento, lenço comprido de lã mostarda no pescoço, capacete aberto de bronze leve e chuço fino atado ao estribo de corda.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2408,9 +2578,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se essa rajada firmar pro sul eu corto a baía numa descida só e trago até o cheiro do porão daquele bote."
 
 ## RUN-CRT-protegido-dos-laurent — Pupilo de Florete
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Aprendiz de esgrima bancado por uma casa nobre de Demacia que vive no pátio treinando estocada e sonhando com o primeiro duelo valendo nome.
 **Aparência:** Moço alto de cabelo ondulado castanho caído na testa, túnica bege acolchoada com fivela lateral, luva de raspa na mão boa e sabre de treino com guarda de couro.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2420,9 +2591,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Para de me chamar de aprendiz na frente da plateia! Na semana passada já tirei o florete do mestre duas vezes."
 
 ## RUN-CRT-guardia-radiante — Escolta de Lanterna
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Veterana das rondas noturnas de Demacia que acompanha carroça de ferido e viajante sem lanterna pelas estradas de lama fora dos muros.
 **Aparência:** Veterana atarracada de cabelo preto em coque baixo, capa encerada cor de telha até o joelho, facão largo de guarda simples e farolete de querosene pendurado no ombro.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2432,9 +2604,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não desgruda da roda da carroça e esquece o barulho da mata. Enquanto eu andar de pé, ninguém encosta nos feridos."
 
 ## RUN-CRT-defensora-da-vanguarda — Segura-Portão
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Soldada pesada da guarda de Demacia escalada para travar beco e portão estreito com escudo grande durante tumulto de feira ou cerco curto.
 **Aparência:** Soldada larga de nariz chato e cabelo castanho raspado nas laterais, couraça de tábuas com chapa de ferro e escudo redondo de carvalho cheio de tachas foscas.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2444,9 +2617,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Pode fazer fila pra empurrar — comi prato cheio hoje e esse portão não cede um palmo antes da troca de turno."
 
 ## RUN-CRT-investigadora-dos-cacadores-de-magos — Inspetora de Feitiço
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Agente fiscal da Ronda-do-Ferrolho que abre fardo no cais, checa carta lacrada e fareja qualquer traço de feitiço escondido em Demacia.
 **Aparência:** Senhora magra de óculos redondos sem aro, casaco de tweed marrom com botões de chifre, bolsa transversal rachada e pêndulo de pedra branca pálida escondido na lapela.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2456,9 +2630,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Curioso você jurar que essa caixa de Ionia só trouxe sal seco, porque a pedra no meu bolso acabou de aquecer."
 
 ## RUN-CRT-tutor-dos-cacadores-de-magos — Preceptor de Busca
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Preceptor veterano da Ronda-do-Ferrolho que ensina novato a pescar selo falso, amuleto de fundo duplo e gagueira de testemunha em Demacia.
 **Aparência:** Homem baixo de óculos grossos e barba branca em ponta, colete abotoado de sarja cáqui, relógio de bolso em cordão preto e régua de ferro batido sob o braço.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2468,9 +2643,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem só olha pro céu procurando faísca deixa o contrabando passar debaixo do cotovelo. Repara no dedo que treme."
 
 ## RUN-CRT-cavalaria-da-vanguarda — Tropa de Sela Alta
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Pelotão montado comum de Demacia que escolta carroça de grão, cruza estrada alagada e leva aviso urgente de uma enseada para a outra.
 **Aparência:** Cavaleiros em ponchos cinzentos encerados contra chuva, chapéus de aba caída com presilha de couro, alabardas curtas nas garupas e montarias castanhas sujas de barro.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2480,9 +2656,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Abre espaço na prancha da ponte! Temos farinha seca aqui atrás e ordem pra cruzar antes que o sino tranque o portão."
 
 ## RUN-CRT-oradores-da-alvorada — Pregoeiros da Manhã
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Coro de vizinhos e guardas devotos de Demacia que bate tambor cedo na praça e chama voluntário para encher saco de areia e vigiar o dique.
 **Aparência:** Vizinhos voluntários de avental de estopa ou casaco de domingo, tambores de aro gasto no pescoço e bandeirolas amarelas atadas em cabos de vassoura.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2492,9 +2669,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O céu abriu e o dique segue firme. Quem aguentar carregar dois sacos pro cais pode entrar na fila da pá agora."
 
 ## RUN-CRT-ferreiro-de-batalha — Marteleiro de Estrada
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Marteleiro de carroça que acompanha as tropas de Demacia no barro desamassando elmo, soldando aro e trocando ferradura no acostamento.
 **Aparência:** Sujeito grisalho de rosto liso e sobrancelhas chamuscadas, suspensório largo de couro sobre camisa sem mangas, luva grossa só na direita e bigorna presa na carroça atrás.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2504,9 +2682,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Mais uma pancada aparada com a ombreira desse jeito e eu rebito uma tampa de panela direto no teu casaco."
 
 ## RUN-CRT-escudeira-da-vanguarda — Ajudante de Armeira
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Garota ajudante que areia aço, passa graxa em correia, esquenta café ralo cedo e espera a chance de segurar o próprio escudo na tropa.
 **Aparência:** Menina sardenta de maria-chiquinha desalinhada, macacão de lona cinza-azul dobrado nas barras, avental cheio de latas de graxa e balde de estopa balançando no braço.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2516,9 +2695,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Já chego, chefe! Só falta passar pano na bota do terceiro banco e eu já desço com as lanças pro pátio."
 
 ## RUN-CRT-senna-sentinela-da-luz — Júlia Bessa, Faroleira
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Jovem caçadora de neblina em seus primeiros anos nos Patrulha-da-Lanterna-Branca ao lado de Lucian, vigiando trapiches de Demacia contra espectros do mar.
 **Aparência:** Moça atlética de cabelo escuro cacheado sob lenço amarelo, jaqueta de lona crua com gola alta, cinto largo de cartucheiras secas e bacamarte curto de pedra alva polida.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2528,9 +2708,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Olha aquela fresta no telheiro enquanto eu fecho a ponta do cais. Se vazar fumaça fria ali, não espera licença."
 
 ## RUN-CRT-cithria-de-campinuvem — Tábata de Várzea Clara
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Recruta recém-saída do interior que entrou para a guarda de Demacia cheia de gás e ainda torce o pescoço medindo o tamanho dos arcos da capital.
 **Aparência:** Garota espigada de duas tranças finas nos ombros, gibão de couro novo ainda duro nas costuras, capuz de lã dobrado no pescoço e bordão de ferro curto na cinta.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2540,9 +2721,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Cheguei do interior ontem cedo, senhor! Faltando gente pro turno da chuva no cais, pode pôr meu nome no topo."
 
 ## RUN-CRT-doutrinador-dos-cacadores-de-magos — Cartorário da Busca
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Escrivão dos Caçadores de Magos que passa o dia preenchendo mandado, pressionando vizinho no balcão e recolhendo fofoca assinada em Demacia.
 **Aparência:** Homem barrigudo de bigode ralinho, camisa de linho manchada de tinta azul sob mangas de proteção pretas, viseira verde de escrevente e pastas presas com barbante vermelho.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2552,9 +2734,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem não esconde nada não apaga o lampião quando a ronda dobra a esquina. Assina aqui que não viu movimento ontem."
 
 ## RUN-CRT-chefs-de-guerra — Rancheiros do Cais
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Cozinheiros de turno pesado em Demacia que equilibram caldeirão de sopa grossa no cais e seguram o ânimo do pelotão nas madrugadas molhadas.
 **Aparência:** Trio risonho de panos amarrados na testa, camisas arregaçadas cheias de farinha, colheres de pau grandes feito remo e aventais de lona azul com faca de pão no laço.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2564,9 +2747,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Encosta esse escudo na parede e lava a mão antes de pegar tigela! Ninguém aguenta ronda longa só de vento frio."
 
 ## RUN-CRT-vigia-da-vanguarda — Olheiro de Torreta
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Atalaia das torretas costeiras de Demacia que vira a noite contando farol aceso na barra e puxa o sino assim que algum casco entra sem bandeira.
 **Aparência:** Velhinho seco de touca de lã marrom puxada até as orelhas, capa xadrez encardida sobre colete acolchoado, canudo de cobre com lente trincada e garrafa de barro na prateleira.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2576,9 +2760,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tem bote deslizando sem lanterna atrás do quebra-mar há dez minutos. Acorda o cabo antes que encostem no trapiche."
 
 ## RUN-CRT-instigador-dos-cacadores-de-magos — Berrador de Calçada
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Agitador de feira pago em Demacia para espalhar intriga contra forasteiros, culpar vizinho calado e jogar medo no meio da barraca de peixe.
 **Aparência:** Sujeito inquieto de colete xadrez vinho sem botão de cima, chapéu de feltro surrado inclinado na testa, maço de panfletos num elástico e caixote vazio de peixe usado como palanque.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2588,9 +2773,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A bomba do poço travou ontem e hoje amanheceu barco sem nome no porto — abre o olho, freguês, que acaso não cola!"
 
 ## RUN-CRT-cithria-a-audaciosa — Branca do Mastro Alto
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Tenente promovida depois de anos no cais de pedra branca que puxa a marcha de novatos na linha de frente sem esconder o medo que sentiu no começo.
 **Aparência:** Mulher morena de trinta e poucos anos, trança grossa de cabelo preto presa sob lenço de lã bordô, couraça de cobre escovado cheia de arranhões de cabo de navio, braçadeira de couro verde no braço esquerdo e chuço curto pendurado junto ao sabre curvo de abordagem.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2600,9 +2786,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Na primeira vigília eu apertei o cabo até sangrar a palma. Fica perto de mim que a ponta da prancha para de balançar."
 
 ## RUN-CRT-formacao-aciaria — Muralha de Alabardas
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Corpo fechado de alabardeiros e paveseiros de Demacia que fecha pontes de cais, portões de arsenal e ruas estreitas como uma comporta de madeira maciça.
 **Aparência:** Doze combatentes de ombros largos com chapéus-de-ferro fosco amarrados sob o queixo, gibões acolchoados cor de ocre, paveses altos reforçados com tiras de bronze e alabardas escuras projetadas por entalhes laterais.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2612,9 +2799,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Trava o calcanhar na junta da pedra e fecha o vão! Quem sair do risco paga a rodada de castigo pro pelotão inteiro."
 
 ## RUN-CRT-cavaleiro-dos-laurent — Escolta da Casa Pederneira
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Escolta montado de uma casa nobre antiga que acompanha diligências entre portos e desafia salteadores de estrada com mais etiqueta do que paciência.
 **Aparência:** Homem ruivo de costeletas bem aparadas, gibão de veludo ameixa sob peitoral de aço escovado sem brilho, botas de cano alto com esporas de latão e espada de punho em cesto presa à barrigueira da montaria.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2624,9 +2812,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se vão tentar levar a mala do correio, ao menos limpem a ferrugem dessa lâmina antes de arriscar um duelo decente."
 
 ## RUN-CRT-redentora-da-vanguarda — Costureira de Fileira
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Veterana prática de praça de armas que arrasta feridos pra trás da carroça de pólvora, amarra talas rápidas e coloca de pé quem ainda segura um remo.
 **Aparência:** Mulher encorpada de pele curtida de sol, cabelos castanhos curtos com uma faixa cinza sobre a têmpora, avental grosso de lona marrom manchado de iodo por cima da meia-armadura e canivete de cirurgião amarrado ao pulso.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2636,9 +2825,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem respira fundo sem tossir sangue volta pra murada. Quem tá pálido deita atrás da carroça e não atrapalha o curativo."
 
 ## RUN-CRT-duelista-dos-laurent — Florete da Doca Alta
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Professora exigente dos pátios altos de esgrima que cobra caro por lição particular e vive aceitando aposta de doca contra marinheiros metidos a briga.
 **Aparência:** Mulher seca e flexível de pele negra, cabelo crespo cortado rente, jaleco de linho cor de tabaco com gola alta, munhequeira só no braço esquerdo e sabre fino de treino sem ponta descansando no ombro.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2648,9 +2838,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Trinta pratas como eu desarmo esse teu facão de convés antes da gaivota pousar naquela amarra."
 
 ## RUN-CRT-primeira-espada-da-vanguarda — Mestre-de-Pátio Balteu
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mestre de armas cascudo que abre a primeira carga nos portões de fronteira e quebra manha de novato nos bancos de areia do pátio.
 **Aparência:** Homem maduro de cabeça quase raspada, orelha esquerda marcada por mordida antiga, peitoral de ferro escuro sem brasão e montante de lâmina larga envolta em tiras de couro cru perto do cabo.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -2660,9 +2851,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Aprende a ficar de pé quando o casco balança primeiro. Medalha de latão não segura ombro deslocado."
 
 ## RUN-CRT-vigilante-avarosiano — Espia de Passo Branco
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Vigia solitário das gargantas de gelo que cheira fumaça a léguas e desce de esqui curto até a enseada para acordar o posto antes da borrasca.
 **Aparência:** Homem baixinho de olhos escuros miúdos, touca de couro de foca atada no queixo, parka desbotada cor de musgo com manchas de sal e binóculo velho de latão em volta do pescoço.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2672,9 +2864,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O vento virou pro sul e trouxe cheiro de turfa queimada atrás do segundo morro. Apaga o candeeiro e chama o vigia da barra."
 
 ## RUN-CRT-bjerg-balbuciador — Haldor do Gelo Rachado
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Velho pescador de bacalhau de Freljord que passou um inverno preso no pack de gelo e agora jura de pé junto que existem pernas de pedra caminhando sob a neblina.
 **Aparência:** Ancião ossudo e curvado de bigodes ralos amarelos de fumo, gorro de pele de raposa cinzenta com uma aba rasgada, sobretudo verde-garrafa remendado com lona de vela e cachimbo apagado preso entre os dentes.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2684,9 +2877,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Riam à vontade do velho da lareira! Mas quando o fiorde estalar e um joelho de rocha cruzar a névoa, lembra quem avisou."
 
 ## RUN-CRT-arqueiro-do-vale-de-gelo — Besteiro da Baía Ruiva
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Caçador paciente das baixadas úmidas de Freljord que usa virotes de ponta temperada no frio para travar pernas de feras e parar invasor antes do trapiche.
 **Aparência:** Jovem alto de trança ruiva curta, gibão de couro de rena tingido de ferrugem, luva reforçada só no dedão direito e besta curta de madeira escura pendurada a tiracolo com aljava de lona encerada.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2696,9 +2890,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não gasta fôlego correndo pro bote. Um virote no tornozelo daquele bruto já segura ele tempo suficiente pro pessoal recolher a rede."
 
 ## RUN-CRT-vrynna-mae-das-cicatrizes — Astrid Quebra-Casco
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Chefe calejada de um bando duro de estaleiro em Freljord que mede caráter pela forma como alguém se levanta depois de engolir madeira e gelo.
 **Aparência:** Mulher maciça de cabeça raspada dos lados e trança espessa castanha atrás, nariz torto de briga velha, jaleco sem mangas de couro de foca preto com costuras grossas e duas marretas curtas de carpinteiro naval na cinta.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2708,9 +2903,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem sai inteiro de uma pancada dessas aprende mais rápido que cem discursos. Bota teu imediato na roda e deixa o vento decidir."
 
 ## RUN-CRT-tarkaz-o-desgarrado — Grimur Sem-Estandarte
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mercenário expulso de três portos do norte que aluga o próprio braço por carga de bacalhau seco e nunca larga o posto antes do sol sair.
 **Aparência:** Homem corpulento de ombros caídos, cicatriz vertical cortando a sobrancelha direita, calças de lona preta embebida em óleo de peixe, túnica cinzenta esgarçada e remo quebrado reforçado com chapas de ferro como clava.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2720,9 +2916,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não quero bandeira nem cantiga de bando. Dois sacos de carne salgada e eu tranco esse trapiche até o alvorecer."
 
 ## RUN-CRT-pastor-de-poros — Tosa-Fina das Colinas
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Criador tranquilo das coxilhas frias de Freljord que conduz rebanhos de cabrinhas anãs de pelo felpudo atrás de líquen seco e vende lã engordurada pros navios do norte.
 **Aparência:** Homem baixo e barrigudo de barba preta cacheada cheia de fiapos brancos, poncho verde-musgo tecido grosso, botinas de feltro amarradas com barbante e uma cesta de vime presa às costas com dois filhotes felpudos dormindo.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2732,9 +2929,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Olha onde pisa com essa bota ferrada! Quem reparte uma côdea de pão duro com o rebanho sai com lã seca pro inverno todo."
 
 ## RUN-CRT-vidente-constelado — Ledor de Sextante Frio
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Navegador nômade das costas altas de Freljord que mede estrelas pálidas e mudança de vento com instrumentos de osso para livrar barcos pequenos da cerração.
 **Aparência:** Mulher magra de quarenta anos, cabelos prateados curtos sob chapéu de aba dobrada de pele de lontra, capa de lona ocre com manchas de breu e sextante rudimentar de osso de baleia pendurado no pescoço.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2744,9 +2942,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A guia do norte sumiu atrás da barra escura. Quem soltar amarra hoje pega vento de proa antes da segunda vigília."
 
 ## RUN-CRT-pedras-destinadas — Ergue-Marcos da Encosta
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Grupo silencioso de montanheses que empilha lajes altas nas encostas brancas de Freljord para marcar água rasa, precipício escondido e abrigo de vento.
 **Aparência:** Quatro vigias quietos de capas castanhas remendadas com saco de estopa, cinturões cheios de giz vermelho e pedra-sabão, pás de ferro curto e cordões de couro amarrados nas mangas para não perder o passo no branco.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2756,9 +2955,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Segue a pedra pintada de ocre até o pinheiro partido. Se o nevoeiro engolir o segundo marco, cava abrigo e espera clarear."
 
 ## RUN-CRT-aqueles-que-perduram — Andarilhos de Basalto
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-11`
 **Papel:** Criaturas enormes de basalto e gelo velho que arrastam passos lentos nos fiordes mais ermos de Freljord atravessando invernos capazes de apagar vilas inteiras.
 **Aparência:** Silhuetas altíssimas de rocha escura rachada, musgo branco petrificado nos ombros, barbas de estalactites nos queixos chatos e pernas grossas como pilares de ponte antiga.
+**Raça:** Calhau
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2768,9 +2968,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Veleiro novo passa todo verão gritando nome de capitão. Quando a borrasca fecha a barra, só fica pedra e silêncio."
 
 ## RUN-CRT-rapinadora-incolume — Bate-Ferro do Fiorde
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Saqueadora teimosa da frente de desembarque que segura pancada de remo e porrete sem piscar até o resto do bote subir no trapiche.
 **Aparência:** Mulher atarracada de sobrancelhas grossas, cabelos pretos cortados com faca, camisa de malha enferrujada sob jaleco de couro de morsa e porrete de ferro octogonal preso ao cinto de corda.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2780,9 +2981,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Isso aí era teu golpe forte? Até a cozinheira da chalupa bate mais duro pra partir bacalhau congelado."
 
 ## RUN-CRT-atirador-avarosiano — Corta-Driça do Norte
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Vigia de escolta da Clã-da-Lareira-Aberta que acompanha pesqueiros e corta adriças de velas à distância quando corsário tenta fugir do porto sem pagar frete.
 **Aparência:** Mulher alta e magra de pele sardenta, capote cinza-chumbo de lã impermeável, viseira de couro estreita contra o brilho da neve e arco longo de pinho oleado preso nas costas por tira diagonal.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2792,9 +2994,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Nem preciso mirar no timoneiro. Uma flecha boa na driça da vela mestra derruba o pano e acaba com a fuga."
 
 ## RUN-CRT-batedores-avarosianos — Rastreadores da Maré Rasa
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Trio jovem que corre na frente dos comboios de Freljord testando espessura de gelo com varas ferradas e levando recado quente até a doca principal.
 **Aparência:** Três jovens de rostos cortados pelo vento usando gorros coloridos de lã caseira — mostarda, ferrugem e cinza —, polainas altas amarradas com tiras de couro e varas compridas de sondagem com gancho na ponta.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2804,9 +3007,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Passa pela direita das boias velhas que o piso tá firme! Na curva da pedra o gelo oco afunda até o joelho."
 
 ## RUN-CRT-xama-das-glacipresas — Erveira do Dente-Alvo
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Curandeira respeitada dos acampamentos altos de Freljord que trata dedo roxo de frio com infusão amarga de casca e entende o aviso de lobos em volta do cais.
 **Aparência:** Senhora firme de cabelos brancos enrolados em pano índigo, colar de osso de foca e âmbar opaco, avental de couro macio cheio de saquinhos de folha seca e colher de pau longa presa no cinturão.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2816,9 +3020,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Engole esse caldo amargo sem reclamar. Se o sangue não descer quente pro pulso hoje, amanhã tu não segura nem a caneca."
 
 ## RUN-CRT-guarda-termestre-avarosiano — Cabo de Fornalha e Portão
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Cabo veterano de guarnição que controla o paiol de lenha seca, a brasa das fornalhas e as trancas de madeira dos portões durante o auge da nevasca.
 **Aparência:** Homem largo e calvo com cavanhaque preto grisalho, avental de couro grosso manchado de fuligem sobre cota de ferro escovado, molho pesado de chaves no ombro e machado de cabo curto para lenha e briga.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2828,9 +3033,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem chega com sal, cabo novo ou lenha seca entra pela porta da frente. Quem traz confusão fica ouvindo o vento do lado de fora."
 
 ## RUN-CRT-steffen-tano-das-cicatrizes — Torvald dos Oito Nós
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Juiz cascudo de pátio de gelo que organiza disputas de resistência e decide quem já aguenta puxar remo de guerra ao lado dos veteranos.
 **Aparência:** Homem seco e comprido de braços compridos cobertos de nós de cicatriz, barba trançada em dois cordões curtos com anéis de latão, calças de lona encerada e picareta curta de gelo engatada nas costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2840,9 +3046,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Discurso grande não aquece o convés. Aguenta cinco minutos no círculo de neve e a gente discute parte do saque."
 
 ## RUN-CRT-mistico-selvagem — Ermitão da Turfa Úmida
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Ermitão dos charcos congelados de Freljord que lê comportamento de gansos e renas e troca palpite certeiro de degelo por anzol bom e sal grosso.
 **Aparência:** Homem curvado e magro com gorro feito de feltro velho costurado em retalhos, barba rala salpicada de musgo seco, botas altas de casca de bétula e cesto de raízes amarrado por corda na cintura.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2852,9 +3059,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "As renas desceram pro charco antes da hora hoje. Dobra a amarra do teu batelão que o rio vai empurrar gelo solto de noite."
 
 ## RUN-CRT-armadilheiro-avarosiano — Esticador de Cabo Morto
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Caçador prático das bordas da mata em Freljord que estica laços de cabo morto e ferros escondidos sob a neve para segurar predadores longe do cais.
 **Aparência:** Mulher robusta de cinquenta anos, cabelo castanho em rabo-de-cavalo grosso, jaquetão curto de couro engordurado, cinturão barulhento de molas de aço e faca curva embainhada na altura do peito.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2864,9 +3072,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tá vendo o trapo amarelo? Tem ferro armado debaixo da neve. Se sair da trilha e perder o calcanhar, não manda conta pra mim."
 
 ## RUN-CRT-taverneiro-gentil — Bodegueiro do Caldeirão
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Dono de bodega aquecida no cais de Freljord que mantém caldeirão cheio dia e noite, seca capa encharcada e cobra o dobro se quebrarem banco na briga.
 **Aparência:** Homem corpulento e careca de cavanhaque ruivo aparado, avental de lona crua com bolso fundo para moedas, mangas dobradas revelando braços queimados de forno e concha comprida de cobre sempre à mão.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2876,9 +3085,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Machado no barril da entrada e casaco no gancho do fogão. O ensopado sai já — e banco quebrado custa dois dias de frete."
 
 ## RUN-CRT-aquela-que-vaga — A Serra Que Caminha
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-11`
 **Papel:** Titã solitária de pedra cinzenta e neve compacta que cruza as planícies vazias de Freljord sem bando, desviando só de paredões maiores que ela.
 **Aparência:** Figura gigantesca meio curvada como uma encosta ambulante, lajes de granito escuro recobertas por gelo áspero nas costas, braços imensos arrastando quase no chão e dois pontos pálidos acesos sob uma crista de geada.
+**Raça:** Calhau
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2888,9 +3098,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Bandeira de pano muda de dono em todo degelo. Quando a madeira apodrece, a costa continua do mesmo jeito."
 
 ## RUN-CRT-rapinadora-cicatrizela — Signe Ponta-de-Gelo
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Incursionista jovem de Freljord que disputa a primeira prancha do desembarque para provar aos mais velhos que não nasceu para ficar cuidando de cavalo e saco de farinha.
 **Aparência:** Moça atarracada de cabelos castanho-claros presos em duas marias-chiquinhas tortas, cicatriz fina atravessando o queixo, colete acolchoado de lã crua sob faixas de couro marrom e duas picaretas curtas de abordagem no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -2900,9 +3111,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ficar tomando conta de saco de aveia? Nem morta. Abre espaço na prancha que a primeira barricada é minha."
 
 ## RUN-CRT-dupla-da-clareira-verdejante — Gêmeos do Bambual Seco
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Par de vigias miúdos dos mangues altos de Ionia que enxota lenhador ganancioso e caçador sem licença sem acender uma única lanterna.
 **Aparência:** Dois irmãos idênticos de pele parda, chapéus largos de junco trançado que escondem a testa, capas de folha-de-palmeira seca tingidas de barro verde e varas de bambu tostado com ponta de chifre.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -2912,9 +3124,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vocês atravessaram a pedra marcada sem pedir passagem. Virem a canoa agora enquanto a gente ainda lembra onde amarraram o remo."
 
 ## RUN-CRT-ren-lamina-sombria — Laqueador de Tinta Preta
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mestre de oficina discreta em Ionia que laqueia máscaras de madeira oca com tinta de carvão e ensina vigias de cais a rondar armazéns sem chiar assoalho.
 **Aparência:** Homem maduro de cabeça raspada e cavanhaque estreito, avental de pano azul-marinho manchado de fuligem e laca brilhante, dedos escuros de resina, facão de entalhar na manga e meia-máscara cinza apoiada no peito.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -2924,9 +3137,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tinta escura não serve pra fazer teatro no porto. Serve pra olhar o contrabando inteiro sem o vigia do trapiche notar."
 
 ## RUN-CRT-fada-das-laminas — Mariposa de Verniz Claro
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Criaturinha alada saída dos atalhos de Bandópolis que sopra brilho curto em ferro enferrujado e cobra figo doce ou moeda furada como pagamento.
 **Aparência:** Ser pequenino de pele lilás-pálida, asas secas parecidas com casca de semente de árvore, túnica feita de pétalas de hibisco costuradas com barbante e pequeno cinzel reluzente preso na faixa.
+**Raça:** Felpudo
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -2936,9 +3150,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Esse teu facão tá triste de tanta ferrugem! Me dá dois figos que eu sopro um fio de brilho antes do próximo rolo."
 
 ## RUN-CRT-anciao-da-clareira-verdejante — Guardião do Cedro Torto
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Velho guardião de matas costeiras em Ionia que autoriza carpinteiro naval a recolher tronco tombado pela ventania e expulsa quem encosta machado em árvore viva.
 **Aparência:** Idoso magro e reto de pele enrugada como casca de mangue, cabelo grisalho amarrado em coque baixo com graveto de cedro, tamancos baixos de corda e túnica verde-oliva cheia de bolsos de sementes.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -2948,9 +3163,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Cedro que o temporal derrubou dá boa quilha e eu ajudo a puxar. Tronco ainda de pé ninguém corta sem sair de mão abanando."
 
 ## RUN-CRT-batedor-navori — Recadeiro do Telhado Baixo
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Mensageiro pequenino de orelha pontuda que salta entre beirais de telha e muretas de salina em Ionia levando aviso urgente quando vela suspeita entra na barra.
 **Aparência:** Batedor baixinho de pelos cor de canela no rosto, boina azul virada de lado, jaqueta curta de brim com dezenas de bolsos fechados por botão de osso e arpéu miúdo pendurado na coxa.
+**Raça:** Felpudo
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -2960,9 +3176,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Presta atenção que eu não repito: duas galés de Noxus ancoraram na ponta sul e a carga lá não é saco de arroz."
 
 ## RUN-CRT-defensora-da-clareira-verdejante — Vigília da Picada Verde
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Rondante atenta das estradas de barro em Ionia que escolta carroças de peixe seco entre as vilas e revista lona suspeita antes da ponte.
 **Aparência:** Mulher forte de cabelo castanho raspado atrás, camisa larga de cânhamo cor de palha, colete trançado de vime endurecido em cera e vareta de ferro comprida com ponteira de gancho.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -2972,9 +3189,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Segura as rédeas um instante. Diz pra que cais vai esse carregamento e levanta a lona pra eu conferir os barris."
 
 ## RUN-CRT-guardia-das-mascaras — Talhadora de Rostos Ocos
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Entalhadora de oficina aberta em Ionia que cava máscaras leves de cedro para procissões, vigílias de porto e navegantes que preferem atravessar a estrada sem mostrar a cara.
 **Aparência:** Senhora serena de braços cobertos de pó fino de serra, avental de algodão cru tingido de índigo, óculos redondos de aro de cobre empurrados para a testa e goiva pequena presa atrás da orelha.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -2984,9 +3202,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem escolhe cara de bicho bravo quase sempre tá com medo de escuro. Leva a máscara que aguenta chuva e não aperta o nariz."
 
 ## RUN-CRT-cria-do-vento — Aprendiz de Biruta Fina
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Aprendiz veloz de escola costeira em Ionia que treina salto entre mastros e avisa pescadores quando a rajada vira de bordo antes da nuvem aparecer.
 **Aparência:** Moça magra de dezoito anos, cabelo ruivo-escuro preso com tira de linho branco, calças largas de algodão cinza-claro, faixas vermelhas enroladas nos antebraços e espada de treinamento feita de freixo polido.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -2996,9 +3215,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A biruta do cais virou de repente pro poente. Soltem o pano agora se quiserem dobrar a pedra antes do toró."
 
 ## RUN-CRT-protetora-adornada — Porteira dos Degraus Altos
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Porteira cerimonial dos degraus altos de Ionia que dá as boas-vindas ao viajante cansado e barra sem cerimônia quem chega bêbado ou carregando ferro.
 **Aparência:** Mulher esguia de pele oliva, cabelos pretos lisos com presilhas de madrepérola, casaco longo de seda fosca cor de ferrugem sobre saia dividida de algodão branco e bastão de nogueira com ponteira de bronze.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -3008,9 +3228,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Água fresca e sombra no pátio são de graça pra quem entra em paz. Espada, faca e botija de rum ficam no cabide da porta."
 
 ## RUN-CRT-mentor-inspirador — Tio da Vassoura Curta
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Velho instrutor de pátio inclinado em Ionia que ensina postura, respiração calma e respeito ao chão muito antes de entregar lâmina a qualquer aprendiz.
 **Aparência:** Ancião baixinho e forte de ombros redondos, bigode grisalho curto, calça preta arregaçada até o joelho, camisa de linho manchada de barro vermelho e vassoura gasta de piaçava usada para demonstrar guarda.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -3020,9 +3241,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Querer partir tábua grossa no primeiro dia é bobagem, menino. Aprende a não escorregar no cais molhado antes de falar em corte."
 
 ## RUN-CRT-vidente-taciturna — Calada da Ponte de Cedro
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Observadora calada sentada na cabeceira das pontes de cedro em Ionia que fareja mentira, arma escondida e acordo furado antes do primeiro grito.
 **Aparência:** Mulher madura de feições angulosas, casaco acolchoado cor de ameixa seca, chapéu de junco largo caído sobre as sobrancelhas, cachecol de malha grossa cobrindo o queixo e mãos quietas no colo.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -3032,9 +3254,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O sujeito que ofereceu desconto no frete lá na esquina já mandou o sobrinho contar tua rota pro patrulheiro."
 
 ## RUN-CRT-sorvedor-de-nuvens — Carregador de Raiz de Névoa
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Monge forte das serras úmidas de Ionia que pratica fôlego longo na neblina fria e desce uma vez por mês vendendo raízes secas para os boticários do cais.
 **Aparência:** Homem corpulento de barba preta fechada e cabelo comprido amarrado em nó ralo, capa grossa de lã cinza molhada de garoa, sandálias reforçadas com couro de boi e balaio largo de bambu preso às costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -3044,9 +3267,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Lá em cima o ar molhado limpa até cabeça cheia de rum. Desci hoje só pra trocar três feixes de raiz por sal grosso."
 
 ## RUN-CRT-minah-pes-ligeiros — Soraia Salto-de-Cais
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: S · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Lutadora experiente das rotas costeiras de Ionia que acaba com baderna de estaleiro no chute limpo e desobstrui estradas sem sacar uma lâmina sequer.
 **Aparência:** Mulher alta e musculosa de pele morena, cabelo preto trançado em três mechas curtas, camisa sem mangas de brim azul-petróleo, cinto largo de pano vermelho, caneleiras de corda batida e cicatriz discreta no canto do lábio.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -3056,9 +3280,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Afasta esse ombro enquanto tu ainda escolhe a porta de saída. Meu pé direito chega bem antes do teu pedido de desculpa."
 
 ## RUN-CRT-vigia-da-clareira-verdejante — Apitador de Copa Alta
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Sentinela pequenino das copas mais altas de Ionia que vigia fumaça e gente armada lá do galho e dá alarme com apito de caniço rachado.
 **Aparência:** Batedor miúdo de orelhas compridas escondidas sob touca de pano marrom, poncho de folha trançada verde-escuro, funda de couro no antebraço e três apitos de tamanhos diferentes pendurados num cordão.
+**Raça:** Felpudo
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -3068,9 +3293,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ei, aí embaixo no barro! Apaga esse cachimbo perto do capim seco ou eu assopro o apito grosso e acordo o bosque inteiro."
 
 ## RUN-CRT-monja-solitaria — Andarilha de Sandália Crua
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Discípula errante de Ionia que cruza pontes vazias entre vilarejos afastados evitando convés cheio, briga de taverna e barulho de feira.
 **Aparência:** Mulher magra de cabeça parcialmente raspada e rabo-de-cavalo preto, túnica reta de cânhamo cor de cinza, mochila pequena de pano engraxado e sandálias de palha já quase sem sola.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -3080,9 +3306,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Obrigado pela carona na barcaça, capitão, mas vou a pé mesmo. Porão com muita gente conversando me atrapalha o pensamento."
 
 ## RUN-CRT-lamina-vital-kinkou — Ponta-Fina de Seda Escura
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Patrulheira treinada da Mosteiro-do-Prumo que sabe exatamente onde encostar o cabo da faca para apagar um valentão sem abrir ferida à toa.
 **Aparência:** Mulher ágil de pele clara, coque firme preso com dois grampos de osso escuro, calça comprida de seda grossa azul-petróleo, casaco curto sem mangas e duas agulhas longas de aço fosco cruzadas na faixa.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Mosteiro-do-Prumo (`chakra`)
@@ -3092,9 +3319,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Guarda esse sabre grande que o beco é estreito. Deixa eu passar na frente que resolvo a conversa sem acordar o quarteirão."
 
 ## RUN-CRT-aluno-em-treinamento — Vassoureiro do Pátio Sul
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Garoto varredor do pátio inclinado em Ionia que enche tinas d'água de madrugada e copia golpe escondido atrás do tonel de chuva.
 **Aparência:** Menino esguio de joelhos ralados, camisa larga de algodão cru remendada no cotovelo, cinto amarrado torto com nó frouxo, cabelo espetado de suor e bastão de madeira descascado apoiado no ombro.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -3104,9 +3332,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O velho mandou varrer as lajes três vezes antes do almoço, mas já consigo parar um golpe de lado. Quer testar?"
 
 ## RUN-CRT-moldador-de-rios — Prático de Eclusa Mansa
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Prático experiente de canais em Ionia que lê correntezas de água barrenta, destrava eclusas velhas e tira chalupa encalhada do banco de lama.
 **Aparência:** Homem de cinquenta anos com braços grossos queimados de sol, chapéu chato de bambu com tira de pano amarrada sob a barba rala, calças enroladas na panturrilha e vara graduada de madeira para medir fundo.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -3116,9 +3345,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Forçar o remo na lama só enterra a quilha mais fundo. Espera a onda mansa encher a eclusa que eu puxo vocês pro canal."
 
 ## RUN-CRT-conspirador-navori — Corretor de Porão Seco
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Intermediário discreto da Liga-da-Maré-Livre que fecha negócios de carga fechada e rotas clandestinas nos fundos de casas de chá longe dos olhos dos monges.
 **Aparência:** Homem esguio de olhos inquietos, túnica cinza-carvão com abotoamento torto, bigode fino bem aparado, lenço de seda amassado no punho e caderninho de capa preta escondido dentro da faixa.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -3128,9 +3358,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Abaixa a voz que o dono da casa ouve até moeda cair no bolso. Se sobrar canto seco no teu porão, pago frete triplo."
 
 ## RUN-CRT-arauto-da-primavera — Estafeta das Sementes
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mensageira costeira de Ionia que viaja de vila em vila levando cartas de parentes, sacos de semente nova e notícias de que a monção finalmente cedeu.
 **Aparência:** Moça sorridente de pele morena clara, trança lateral enfeitada com raminho seco de alecrim, capa curta amarela de oleado leve, bolsa de lona transpassada estufada de envelopes e botas baixas cheias de barro.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -3140,9 +3371,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Trouxe carta da tua tia do porto norte e um punhado de semente seca! A chuvarada acabou cedo por lá esse ano."
 
 ## RUN-CRT-yusari — Kensho da Maré Vazia
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Duelista silencioso da noite em Ionia que cobra aposta curta nas pontes desertas para medir perícia contra forasteiros sem meter santuário no meio.
 **Aparência:** Homem seco de estatura média, cicatriz fina atravessando o nariz, casaco longo sem golas em tecido índigo gasto, cinto de couro negro com fivela de estanho e lâmina estreita de fio único enrolada em pano nas costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -3152,9 +3384,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ponte vazia depois da meia-noite tem pedágio próprio. Deixa duas pratas na tábua ou vê se tua guarda segura um passo."
 
 ## RUN-CRT-desbravadora-kinkou — Mateira do Junco Fundo
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mateira experiente da Mosteiro-do-Prumo que abre atalho seco entre juncos e barro alto de Ionia anotando ponte quebrada e tocaia de ladrão.
 **Aparência:** Mulher firme de cabelos castanhos curtos com faixa amarrada na testa, botas altas engraxadas de sebo, poncho cinza-azulado preso no cinto, tubo de bambu vedado com cera para cartas e facão reto de mato na cintura.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Mosteiro-do-Prumo (`chakra`)
@@ -3164,9 +3397,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A estrada de cima desbarrancou com a chuva da madrugada. Corta comigo pelos juncos que a gente chega no trapiche com luz."
 
 ## RUN-CRT-salteador-navori — Fura-Saco da Curva Seca
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Bandoleiro apressado da Liga-da-Maré-Livre que barra estradas de terra em Ionia e alivia comboios estrangeiros de dois sacos sem precisar matar ninguém.
 **Aparência:** Homem magro e nervoso de gorro verde puído, colete de couro rachado sobre camisa aberta, faixa amarrada na panturrilha direita e cutelo curto de ferro batido preso por laço no punho.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -3176,9 +3410,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ninguém precisa estragar a camisa hoje. Deixa duas caixas de mantimento ali perto da curva e o barco passa em paz."
 
 ## RUN-CRT-evocador-esmeralda — Boticário de Folha Verde
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Boticário simples dos pátios de Ionia que cultiva erva amarga em caixote de madeira e acalma febre de marujo com pano morno e repouso firme.
 **Aparência:** Homem tranquilo de quarenta e tantos anos, barba preta curta com fios brancos, camisa larga de linho cor de folha seca, pulseira de sementes secas no pulso esquerdo e bolsinha de pano cheia de raízes frescas na cintura.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -3188,9 +3423,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Apoia esse braço no banco e solta o ar devagar. Arde agora por causa da água salgada, mas em dois dias fecha direito."
 
 ## RUN-CRT-yone-o-perseguidor-de-ventos — Tadao da Encosta Seca
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Espadachim mais velho de Ionia que cruza estradas e ancoradouros seguindo o rastro do irmão fugitivo Yasuo por dívida antiga com a própria escola.
 **Aparência:** Homem maduro de barba rala, cabelo castanho curto salpicado de grisalho, gibão bege de lona náutica gasto sobre calça verde-oliva, chapéu de palha rachado nas costas e facão reto embainhado em couro de arraia junto a uma faca de bordo.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -3200,9 +3436,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se viu um espadachim bêbado de flauta pagar passagem aqui, aponta o cais certo e volta pro teu balcão."
 
 ## RUN-CRT-assassina-das-sombras — Agulha de Breu
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Batedora silenciosa da Pacto-do-Breu que salta de beiral em beiral para cortar cabos de sino, furtar ordens seladas e travar comboios antes do desembarque.
 **Aparência:** Mulher baixa de ombros estreitos, cabelo ruivo-escuro cortado na nuca, túnica cinza-ardósia com faixa ocre no quadril, sandálias macias de corda, estilete fino de osso e tesoura de aço fosco para arrebentar amarras.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Pacto-do-Breu (`chakra`)
@@ -3212,9 +3449,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O vigia da escada do píer apagou o lampião pra cochilar. Quem quiser levar a caixa seca, sobe agora ou perde a maré."
 
 ## RUN-CRT-agente-de-apostas-da-arena — Tico do Juro Curto
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Cambista pequenino das arquibancadas de Noxus que rabisca palpites no giz, empresta moedas com juro salgado e evapora quando a zebra derruba o favorito.
 **Aparência:** Criatura baixinha orelhuda de pelo arenoso, macacão listrado de sarja verde com suspensórios de corda, boné de estivador torto, ardósia pequena pendurada no pescoço e bolsa de couro de cabra presa ao tornozelo.
+**Raça:** Felpudo
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -3224,9 +3462,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quatro contra um no grandalhão da esquerda! Põe o cobre na tábua logo porque o sino da grade já tá balançando."
 
 ## RUN-CRT-aristocrata-carmesim — Gaspar do Broche Frio
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Nobre entediado da corte de Noxus que banca jantares caros nos salões reservados de Vladimir, compra mexericos frescos e olha duelos como quem prova vinho.
 **Aparência:** Rapaz robusto de bochechas rosadas, cabelo castanho cacheado bem penteado, paletó azul-petróleo com botões de osso, lenço de renda no punho e binóculo de madrepérola para espiar lutas do alto.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3236,9 +3475,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Que casaco salgado pra pisar neste tapete. Diz logo que traste trouxe pra vender antes que o cheiro de convés tome a sala."
 
 ## RUN-CRT-apresentador-da-arena — Garganta de Latão
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Locutor de voz trovejante das arquibancadas de Noxus que inflama a multidão, anuncia cada desafiante com exagero de feira e salva até empate sem graça.
 **Aparência:** Homem magricela e comprido de casaca amarelo-mostarda com ombreiras de corda, cartola amassada ornada com pluma de gaivota, costeletas grisalhas enormes e megafone de folha-de-flandres remendado.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3248,9 +3488,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Abram ala no cais que o prato do dia chegou! Quem pagar a primeira rodada ganha lugar na fila de frente pra briga!"
 
 ## RUN-CRT-basilisqueiro — Tropeira de Couraça
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Patrulheira montada das estradas de pedra de Noxus que toca lagartos encouraçados para escoltar carroças de ferro e cobrar pedágio dos mercadores.
 **Aparência:** Mulher atarracada de lenço xadrez empoeirado na cabeça, gibão de couro cru cheio de fivelas, aguilhão de ferro na sela e um lagarto chato cinzento bufando perto dos eixos da carroça.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3260,9 +3501,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Encosta essa mula no barranco! Meu lagarto tá em jejum desde o porto e não reparte estrada com carga lenta."
 
 ## RUN-CRT-favorito-do-publico — Rufino do Fosso
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Gladiador veterano dos pátios de Noxus que sobrevive provocando a plateia, derrubando adversários maiores na força bruta e rindo enquanto recolhe as moedas jogadas no chão.
 **Aparência:** Sujeito careca e baixote de torso largo, tatuagem de âncora rachada na barriga, calção de lona azul preso com corrente de cobre e manoplas de couro cheias de rebite liso.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3272,9 +3514,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ninguém pagou ingresso pra ver passo ensaiado! Vem de frente logo que o cozinheiro já vai bater o sino do rancho."
 
 ## RUN-CRT-general-da-legiao — Brigadeiro de Caserna
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Comandante de guarnição da Legião de Ferro de Noxus que toca os portos conquistados com mão firme, cuidando de água potável, escala de ronda e castigos curtos.
 **Aparência:** Homem careca de pele morena, casacão verde-musgo de abas compridas, óculos redondos de ferro pendurados numa fita, prancheta de ardósia sob o braço e sabre reto sem enfeite no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3284,9 +3527,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quero os tonéis de água doce atados no convés antes do repique das seis. Quem atrasar vai esfregar convés até a costa."
 
 ## RUN-CRT-retaguarda-da-legiao — Praça da Carreta
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Soldado de segunda linha de Noxus que carrega farinha, arma tendas na lama e segura a brecha quando a frente precisa respirar.
 **Aparência:** Moça troncuda de trança castanha suada, calça de brim encardido, botina pesada de bico gasto, cantil de barro e chuço de madeira reforçado amarrado junto ao saco de ração.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3296,9 +3540,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Os da frente levam os gritos e a gente leva o peso do trigo. Mas encosta a mão na carroça pra ver se o chuço não fura."
 
 ## RUN-CRT-shiraza-a-lamina — Naiara, a Navalha
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Duelista veloz dos pátios de Noxus que entra sempre em dupla com seu parceiro enorme, confiando em giros curtos e dois cutelos afiados para desmontar guardas.
 **Aparência:** Mulher alta de tranças ruivas presas com argolas de cobre, camisa de linho mostarda arregaçada, calça larga cinza com faixa verde, joelheira de sola grossa e um par de cutelos chatos de estaleiro bem amolados.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3308,9 +3553,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Meu parceiro segura os dois braços do bruto e eu corto as fivelas. Se piscar no meio do passo, vai acordar contando viga no teto."
 
 ## RUN-CRT-aspirante-a-trifariano — Recruta do Alvo Quebrado
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Recruta teimosa de Noxus que treina até abrir calo no pátio tentando garantir vaga na companhia de choque da fortaleza.
 **Aparência:** Moça esguia de nariz descascado de sol, jaleco cinza de treino todo remendado, cordão de nó cego amarrado no pulso e bastão de freixo marcado de pancadas.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3320,9 +3566,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ainda tenho fôlego pra outra volta na rampa, instrutor! Não atravessei o canal de bote pra desistir antes da chamada."
 
 ## RUN-CRT-percussionista-da-legiao — Marcador de Remada
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Batedor de caixa da guarnição de Noxus que acerta o compasso dos remos e da marcha para que nenhum marinheiro ou soldado atrase na subida.
 **Aparência:** Homem velho e seco de ombros ossudos, gorro de lã furado, avental de lona encerada sobre o peito cabeludo, caixa larga de latão e madeira presa por correia diagonal e duas macetas de cabeça de couro.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3332,9 +3579,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Acompanha a batida que o remo não trava! Quem errar o tempo nesse banco vai tirar a água do porão sozinho."
 
 ## RUN-CRT-saqueador-da-legiao — Arrombador de Armazém
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Incursor costeiro de Noxus feito para saltar primeiro nos trapiches inimigos, estourar cadeados no pé-de-cabra e voltar ao escaler com o saque antes do alarme.
 **Aparência:** Homem corcunda de braços compridos, barba ruiva mal aparada, jaqueta de pano grosso cor de ferrugem, saco de serapilheira enrolado no ombro e pé-de-cabra pesado pendurado na fivela.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3344,9 +3592,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Fardo de seda, breu bom e barril lacrado. Joga tudo pro bote antes que o guarda ache onde deixou a chave do galpão."
 
 ## RUN-CRT-kato-o-braco — Bento, o Quebra-Mar
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Lutador gigantesco das arenas de Noxus e parceiro de dupla de uma espadachim ligeira, feito para segurar tranco pesado sorrindo enquanto abre espaço pros cortes da companheira.
 **Aparência:** Homem muito alto de pele clara sardenta, cabelo crespo acaju comprido preso em coque baixo, peitoral de couro de baleia trançado, luvas de corda crua e soco-de-cobre cego no pulso.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3356,9 +3605,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Fica atrás de mim, parceira. Eu empurro esses três pro canto da grade e você escolhe qual deles desaba primeiro."
 
 ## RUN-CRT-trifariano-imprudente — Cabeça-Dura da Muralha
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Guerreira de choque da companhia de ferro de Noxus que parte direto contra barricada sem carregar escudo, apostando tudo no peso da corrida e no braço duro.
 **Aparência:** Mulher atarracada de ombros largos, cicatriz no queixo, peitoral de bronze amassado, cabelo preto raspado dos lados, sem escudo e carregando uma barra maciça de ferro de escotilha nas mãos.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3368,9 +3618,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Escudo é muleta de quem já entra pensando em fugir! Afasta da frente que essa escotilha sai no primeiro tranco."
 
 ## RUN-CRT-veterano-da-legiao — Cabo de Três Cercos
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Cabo velho de três cercos que voltou inteiro das piores costas e agora impede os calouros de morrerem por vaidade boba no primeiro embarque.
 **Aparência:** Homem barrigudo de pele curtida pelo sal, bigodão caído amarelado de fumo, colete de malha velho sob camisa de xadrez pardo, caneca de lata batendo no quadril e sabre curto gasto.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3380,9 +3631,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Abaixa a cabeça naquela ponte de madeira, novato. Herói esticado no cais não cobra soldo nem bebe no domingo."
 
 ## RUN-CRT-discipula-carmesim — Aprendiz do Fio Rubro
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Jovem aprendiz dos salões escarlates de Noxus que estuda rituais de sangue por ambição própria, topando furar o próprio dedo sem piscar para mostrar firmeza aos mestres.
 **Aparência:** Moça baixa de cabelo castanho crespo preso com grampos de osso, casaca azul-noite de botões de cobre, gola alta de pano bordado, dedais de latão furados e pano limpo dobrado no bolso.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3392,9 +3644,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem treme por duas gotas na palma não dura uma noite aqui embaixo. Escolhe logo se vai assistir ou sair."
 
 ## RUN-CRT-trifariana-ambiciosa — Desafiante de Divisa
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Oficial nova da companhia de ferro de Noxus que procura duelo contra os adversários mais duros do ancoradouro para arrancar promoção antes do próximo inverno.
 **Aparência:** Mulher de pele escura, tranças finas com anéis de latão, cota curta cinza-claro, lenço ocre no pescoço e alabarda curta de cabo de nogueira bem polida.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3404,9 +3657,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não vim bater em marinheiro de corda. Chama quem assina o diário desse barco que quero ver se aguenta três giros."
 
 ## RUN-CRT-evocador-carmesim — Escrivão da Cera Rubra
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Estudioso reservado dos ritos escarlates de Noxus que guarda cadernos velhos em adegas trancadas e negocia pequenos favores proibidos em troca de prata boa.
 **Aparência:** Homem corado e calvo de barriga miúda, avental de couro roxo-escuro sobre camisa branca limpa, lupa de cabo de chifre no pescoço e caderneta de capa costurada com barbante.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3416,9 +3670,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Toda receita cara cobra um pingado de esforço real. Diz o que precisa que eu fecho a conta na cera."
 
 ## RUN-CRT-avaliadora-trifariana — Aferidora do Pátio
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Inspetora rigorosa de recrutamento em Noxus que vigia brigas de pátio e cais anotando quem segura a linha quando o cansaço aperta.
 **Aparência:** Mulher idosa de coque branco apertado, capa impermeável castanha com bolsos cheios de giz, botas engraxadas e tábua de apontamentos pendurada por corrente de cobre.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3428,9 +3683,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Pés firmes, mas o ombro esquerdo cai quando falta ar. Conserta isso até o fim da semana ou procura outro convés."
 
 ## RUN-CRT-fa-numero-1-do-draven — Grude da Arquibancada
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Torcedor grudento das arquibancadas de Noxus que pega carona de porto em porto atrás do próprio ídolo vendendo galhardetes baratos e atrapalhando quem tenta passar.
 **Aparência:** Sujeito gordinho de óculos de armação grossa, gorro listrado com pompom, avental de pano cru abarrotado de galhardetes amarelos e apito de barro pendurado num barbante.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3440,9 +3696,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Leva uma flâmula amarela antes que acabe! Quem pendura isso no mastro não fura o casco nem em banco de areia."
 
 ## RUN-CRT-desafiador-minotauro — Chifre-de-Bigorna
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-03`
 **Papel:** Guerreiro enorme de chifres das arenas de Noxus que cobra bolsa pesada para testar coragem de capitães e soldados na base da cabeçada e do encontro de ombro.
 **Aparência:** Homem-touro descomunal de pelagem malhada cinza e branca, chifres grossos serrados nas pontas e encapados de latão, canga de madeira velha acolchoada nos ombros e tanga reforçada de lona pesada.
+**Raça:** Encantado
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3452,9 +3709,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ou deixa o barril inteiro na aposta ou sai da minha passagem. Já derrubei dois vigias dessa doca só no ombro hoje."
 
 ## RUN-CRT-granadeiro-da-legiao — Estoura-Tranca
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Artífice de pólvora de Noxus que fabrica cargas curtas em botijão de barro para arrombar cancelas de madeira e assustar montarias nas docas.
 **Aparência:** Mulher baixinha e robusta de cabelo espetado preso em lenço amarelo, protetor de ouvido de feltro pendurado no pescoço, cinto de couro cheio de botijõezinhos de barro e isqueiro de pederneira na corrente.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3464,9 +3722,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Grita mais alto que o lado direito só tá zumbindo! Tira esse barril de óleo daqui que eu abro a cancela em dois piscares."
 
 ## RUN-CRT-sabotadora-da-legiao — Fura-Barris da Maré
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Batedor silencioso de demolição de Noxus que escorrega para docas inimigas no escuro para furar tonéis, cortar cabos e deixar cargas curtas nos guindastes.
 **Aparência:** Homem franzino e veloz de rosto pintado de ocre e fuligem, blusão cinza cheio de bolso interno, pés enrolados em pano para não ranger na tábua e alicate curvo de aço preso ao cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3476,9 +3735,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Pra queimar nau inteira gasta pólvora demais. Corta o leme certo na virada da maré que o próprio mar faz o estrago."
 
 ## RUN-CRT-quebra-escudos-trifariano — Racha-Tábua da Frente
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Soldado de vanguarda pesada de Noxus treinado para partir escudos de carvalho e barricadas de cais com um malho comprido de ferro.
 **Aparência:** Homem magro porém ossudo e comprido, olhos apertados, couro de lobo-marinho seco nos ombros sobre camisa de lã vermelha-queimada, cinta larga de ferramenta e malho oitavado de cabo de jacarandá.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3488,9 +3748,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Bonito escudo de Demacia, rapaz. Pena que tábua seca racha igualzinho quando o malho acerta no meio da junta."
 
 ## RUN-CRT-ariete — Turma da Viga-Mestra
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Equipe de engenharia pesada de Noxus que empurra um tronco ferrado sobre rodas baixas para rachar portões de pedra e barricadas de porto.
 **Aparência:** Cinco operários de braço grosso com faixas amarelas no braço e tamancos de sola de ferro, guiando uma viga de ipê com bico chato de bronze sobre um carrinho coberto por lona encharcada.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3500,9 +3761,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Firma o calcanhar na lama e empurra no três! Mais duas pancadas nessa trava e o depósito abre sem chave."
 
 ## RUN-CRT-desafiador-selvagem — Tira-Teima da Fronteira
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Lutadora de fronteira incorporada por Noxus que ignora fila e formação para caçar logo o oponente mais forte do ancoradouro no mano a mano.
 **Aparência:** Mulher alta de tranças grossas castanho-claras, marcas de sol nas têmporas, manto de pelagem cinza de cabra-do-mato, peitoral de couro trançado e um facão de corte pesado preso por corrente no quadril.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3512,9 +3774,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Deixa os oficiais berrando ordem lá atrás. Eu subi nesse trapiche pra ver se o mais forte aqui aguenta meu facão."
 
 ## RUN-CRT-vigia-aracnidea — Escuta-de-Teia
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Espião discreto dos cultos de Elise em Noxus que vigia becos e cascos ancorados soltando aranhas pequenas atrás de portas fechadas para pescar segredos.
 **Aparência:** Homem velho de postura curva, gorro de veludo verde-escuro, óculos com uma lente trincada, manga larga forrada de pano claro onde aranhas miúdas correm e uma gaiolinha de arame presa no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3524,9 +3787,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Minhas pequenas já contaram quantas caixas vocês enfiaram no porão. Senta quieto aí que eu trouxe recado da minha patroa."
 
 ## RUN-CRT-curador-carmesim — Zeladora das Taças
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Guardiã rigorosa das peças raras e taças antigas nos salões reservados de Noxus, filtrando quem trouxe convite de verdade e quem chegou de bico.
 **Aparência:** Senhora baixa de cabelo prateado preso com travessa de osso, avental de seda cinza-pérola sobre vestido fechado azul-marinho, luvas de algodão branco e argola de ferro cheia de chaves pequenas no punho.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3536,9 +3800,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Sem convite lacrado não pisa nem no capacho. Admira a porta pelo lado de fora antes que eu chame os porteiros."
 
 ## RUN-CRT-capitao-farron — Capitão Torquato
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Capitão bruto da vanguarda de ferro de Noxus que prefere abrir muralha de frente no peso da corrente a esperar semana de cerco parado na chuva.
 **Aparência:** Homem parrudo de cabelo branco raspado rente, bigode grosso cinzento, couraça de cobre escurecido com riscos de sal e um porrete de corrente com cabeça de âncora pequena apoiado no ombro esquerdo.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -3548,9 +3813,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Conversa de trégua seca a boca. Me dá cinco minutos na porta principal que esse prefeito sai acenando pano branco."
 
 ## RUN-CRT-barman-do-beco — Balconista da Brecha
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Dona de taverna discreta na fresta entre Piltover e Zaun que serve destilado barato, vende boato de doca e esconde fugitivo atrás dos tonéis.
 **Aparência:** Mulher larga de antebraços tatuados com garrafas, lenço verde amarrado na testa, colete de couro marrom cheio de bolsos de troco e um esfregão pequeno de crina com que enxuga o tampo de zinco.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -3560,9 +3826,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Aqui ninguém pergunta nome nem o que chacoalha no saco. Paga adiantado e não lasca minha porta dos fundos."
 
 ## RUN-CRT-guardiao-da-praca — Rondante das Pontes
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: S · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: S · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Patrulheiro veterano das pontes altas de Piltover que cobra licença de banca, separa briga de carroça e segura ladrão perigoso no bastão ferrado.
 **Aparência:** Homem grisalho de porte rijo, capa de lona ocre impermeável, chapéu redondo de aba curta, sineta de latão no ombro e bastão maciço de madeira ferrada com anéis de cobre.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -3572,9 +3839,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Carroça de peixe só sobe a ponte depois das seis, amigo. Desencosta a roda dessa faixa antes que saia multa."
 
 ## RUN-CRT-carro-alegorico — Charanga de Rodas
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Banda mambembe de inventores e músicos de feira que empurra um tablado barulhento pelas praças de Piltover anunciando leilões, regatas e festas de porto.
 **Aparência:** Plataforma baixa com rodinhas de ferro puxada por cabos, coberta de fitas vermelhas e verdes, cornetões de cobre soltando vapor de chá verde e três músicos tocando sanfona, prato e bombo.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -3584,9 +3852,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Abre espaço na calçada! Hoje tem mostra de engenhoca na praça e caneca pela metade pros dez primeiros que colarem!"
 
 ## RUN-CRT-aeronauta-amador — Saltadora de Penhasco
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Inventora teimosa que testa asas de bambu e pano nos penhascos de Piltover sonhando em cruzar a baía sem depender de remo nem maré.
 **Aparência:** Moça magrela de trança curta espetada, viseira de madeira com vidro verde, casaco acolchoado com remendos amarelos, estrutura dobrável de bambu e vela de algodão nas costas e botas de borracha pesada.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -3608,9 +3877,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Tec-tec-tec! As duas tenazes de latão fecham no vazio soltando faísca âmbar bem diante da bota do vigia.)"
 
 ## RUN-CRT-experimentador-aprimorado — Cobaia de Si Mesmo
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Pesquisadora apressada de Piltover que testa lente, mola e frasco direto no próprio braço para não perder semana esperando papelada oficial.
 **Aparência:** Mulher alta de cabelo preso em touca de pano queimado, tapa-olho de cobre com lente giratória, avental de borracha preta e um braço esquerdo cheio de molas e frascos de óleo verde claro.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -3620,9 +3890,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não encosta nesse vidro quente ainda! A carga anterior derreteu minhas solas, mas dobrou o alcance do meu foco."
 
 ## RUN-CRT-vendedor-de-barris-usados — Mascate de Tambores
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Comerciante esperto das docas baixas de Piltover que passa adiante tambores amassados, cobre torto e latões químicos jurando que aguentam mais uma travessia.
 **Aparência:** Velho comprido de barba trançada com arruelas, chapéu de palha encerado, tamanco de madeira e carrinho de mão cheio de latões enferrujados amarrados com corda de sisal.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -3632,9 +3903,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Olha que tambor jeitoso, capitão! Só não chacoalha na chuva nem aproxima lampião que ele vai até a próxima ilha."
 
 ## RUN-CRT-prodigio-da-academia — Bolsista de Oficina
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Estudante inventivo das oficinas de Piltover que passa a noite armando pilhas pequenas e adorando corrigir conta de carpinteiro naval veterano.
 **Aparência:** Rapaz sardento de macacão cinza arregaçado, lenço xadrez no pescoço, régua de cálculo enfiada atrás da orelha, dedos queimados de solda e pilha de cadernos amarrados com barbante.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -3644,9 +3916,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Essa talha tá perdendo metade do peso na roldana errada. Me passa uma chave que eu acerto antes do sinal!"
 
 ## RUN-CRT-aprendiz-dedicado — Ajudante de Bancada
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Auxiliar esforçada das oficinas de Piltover que limpa vidro, separa parafuso miúdo e passa a limpo desenho técnico depois que os mestres fecham a porta.
 **Aparência:** Moça baixa de cabelo cacheado preso num pano branco, lupa presa no bolso da blusa listrada, avental cinza cheio de pregos miúdos e dedos escuros de polimento de cobre.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -3656,9 +3929,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Licença que essa caixa vai pro andar de cima! Se um vidro desses rachar, passo o ano inteiro lixando engrenagem de graça."
 
 ## RUN-CRT-capangas-de-midenstokke — Trio da Catraca
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Trio de rua que cobra pedágio nas escadarias e pontes baixas entre Piltover e Zaun usando chaves-inglesas enroladas em pano e cara fechada.
 **Aparência:** Três brutamontes de capa curta encerada, boinas chatas cinzas, cotoveleiras de pneu recortado e chaves-inglesas gigantes enroladas em trapo de graxa.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -3680,9 +3954,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vocês gastam três tardes no que eu calculo antes da sesta. Traz sardinha fresca e copia essa linha sem borrar!"
 
 ## RUN-CRT-volticista-instavel — Eletricista do Estalo
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Técnica de manutenção elétrica das pontes altas de Piltover que anda com bobinas improvisadas e dá choque em quem esbarra na mochila.
 **Aparência:** Mulher atarracada de cabelo raspado e sobrancelhas grisalhas, botas altas de borracha crua, capa amarela isolante e duas pinças de cobre ligadas a uma mochila cheia de vidros faiscantes.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -3692,9 +3967,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não aperta minha mão de luva molhada! O lampião do trapiche já pega firme, só falta parar de chiar quando ventar."
 
 ## RUN-CRT-comerciante-de-cogumelos — Feirante de Esporos
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Feirante das vielas úmidas sob Piltover que vende fungos secos pra temperar ensopado e guarda espécies duvidosas pro fundo do balaio.
 **Aparência:** Mulher velha de xale verde-musgo, lenço estampado na cabeça, balaio de vime pendurado nos ombros e unhas tingidas de azul-petróleo de tanto colher fungo no escuro.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -3704,9 +3980,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O claro salva qualquer sopa de marisco. O azulado só leva se quiser ver o fiscal rindo pro próprio chapéu."
 
 ## RUN-CRT-benfeitor-ilustre — Sócia das Placas
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Investidora rica de Piltover que financia oficinas, cascos novos e experimentos em troca de fatia pesada nos lucros e placa com o próprio nome na fachada.
 **Aparência:** Mulher elegante de cabelo preto liso num coque baixo, jaqueta verde-garrafa com broche de coral, luvas de pelica cinza e leque de madeira lacada com o qual marca os termos do contrato.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -3716,9 +3993,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Gente inventiva me empolga mesmo! Assina aqui que pago teu leme novo e fico com metade de cada carga que entrar."
 
 ## RUN-CRT-individuo-suspeito — Vendedor de Casaco Largo
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Pequeno trambiqueiro orelhudo que circula pelas docas de Piltover empurrando cartas náuticas tortas, chaves falsas e relógios parados como achados raros.
 **Aparência:** Criatura pequena e orelhuda de pelo cinza-claro, capa de chuva dobrada até arrastar no chão, gorro de pescador furado, bigodes compridos e um cinturão cheio de apitos falsos e lunetas rachadas.
+**Raça:** Felpudo
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -3728,9 +4006,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ei, capitão! Quer selo de porto datado pra hoje mesmo? Faço metade do preço se pagar em moeda viva e sem recibo."
 
 ## RUN-CRT-catador-do-sumidouro — Catadora da Vala Funda
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Garimpeira ágil dos canais baixos de Zaun que pesca parafuso, vidro inteiro e pedaço de latão antes que a maré carregue tudo para fora.
 **Aparência:** Mulher magra e ágil de calça de lona enrolada até o joelho, cesto de arame amarrado nas costas, pano seco no rosto contra a névoa ácida e vara de bambu com imã grande na ponta.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
@@ -3740,9 +4019,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Lá em cima jogam parafuso bom fora só por causa de ferrugem. Melhor pra mim que já garante a feira da semana."
 
 ## RUN-CRT-jae-medarda — Breno Passa-Porto
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Parente viajante de uma família influente de Piltover que troca salão de reunião por leilão em taverna, busca de relíquia e rota arriscada.
 **Aparência:** Homem barbudo de pele acobreada, camisa azul-desbotado aberta no peito, colete de couro curtido com muitos bolsos, botas de escalada sujas de areia e luneta pequena pendurada na cintura.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -3752,9 +4032,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Os da minha casa gostam de mandar de cadeira alta. Eu prefiro tirar a relíquia da areia e negociar depois no cais."
 
 ## RUN-CRT-draga-do-sumidouro — Operadora de Garra-Funda
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Operadora de equipamento pesado nos canais fundos de Zaun que desentope comportas e pesca ferro velho com uma pinça hidráulica ruidosa.
 **Aparência:** Mulher forte de cabelos curtos escondidos em touca de pano, avental de lona encerada, respirador de cobre com mangueira nas costas e uma pinça hidráulica dupla montada no antebraço esquerdo.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
@@ -3764,9 +4045,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Afasta da mureta que vou erguer casco podre lá do lodo. E não vem me pedir pra pescar chapéu derrubado!"
 
 ## RUN-CRT-marinheira-intrepida — Fura-Neblina do Canal
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Piloto de carga ligeira entre Piltover e Águas de Sentina que corta cerração fechada quando os outros mestres preferem esperar no ancoradouro.
 **Aparência:** Homem baixo e atarracado de barba ruiva salpicada de sal, japona amarela de oleado, gorro de tricô verde e carta náutica presa numa prancheta de latão.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -3776,9 +4058,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Neblina baixa e onda curta? Melhor ainda — sobra mais espaço no canal pros barcos que têm pressa de descarregar."
 
 ## RUN-CRT-ladrao-quimiopunk — Sobe-Cano das Galerias
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Batedora ligeira dos depósitos de Zaun que escala canos quentes com ventosas para sumir com caixotes leves antes do apito tocar.
 **Aparência:** Moça esguia de cabelo verde-escuro curto, capa curta de remendo azulado, óculos de solda rachados na testa, cinto de ventosas de borracha e mochila fina nas costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
@@ -3788,9 +4071,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Calma, chefe, só carreguei o que ficou sem olho em cima. Da próxima vez paga cadeado mais grosso na porta!"
 
 ## RUN-CRT-detonador-quimiopunk — Sandro Maçarico
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Arromba galerias entupidas e cofres de estaleiro em Zaun com ampolas de caldo ácido e pólvora barata, quase sempre arrancando mais tábuas do que o freguês pagou.
 **Aparência:** Macacão de lona alaranjada coberto de fuligem, gorro de lã virado na testa, óculos de mergulho trincado e um fole de cobre com garrafas âmbar presas no cinturão.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
@@ -3800,9 +4084,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Falei que era só pra soltar o ferrolho, chefe, mas já que a viga rachou a gente cobra o desmonte por fora."
 
 ## RUN-CRT-pedinte-zaunita — Tião da Escadaria
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Passa o dia encostado no pé dos elevadores entre Piltover e Zaun pedindo miúdos, mas anota na cabeça quem desce com caixa pesada, roupa nova ou recado apressado.
 **Aparência:** Capa de saco de farinha remendada com barbante, touca de tricô cinza caída na orelha, bengala torta de bambu e um par de botas desiguais bem amarradas.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
@@ -3824,9 +4109,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(O ferro estufa com um estalo seco e solta espuma amarela que vai comendo a tábua do trapiche em silêncio.)"
 
 ## RUN-CRT-corina-veraza — Nádia Alvarenga
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: S · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: S · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mantém estufas de vidro fechadas no alto dos morros de Zaun cultivando raízes de veneno raro, e financia barcas discretas que escoam frascos pelos portos de Piltover.
 **Aparência:** Capa comprida de veludo bordô, trança castanha escura presa com grampo de latão, luvas de couro cinza e bengala de vidro trazendo pólen dourado dentro.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -3836,9 +4122,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Essa muda só vinga com água cara e boca fechada. Se a tua escuna perder a maré de novo, outra tripulação leva o frete."
 
 ## RUN-CRT-malucanica — Dália Catraca
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Prende molas, bombas d'água e engrenagens reaproveitadas num porão de Zaun, pondo as engenhocas para rodar na marra antes mesmo de fechar a tampa.
 **Aparência:** Jardineira de brim cinza cheia de bolsos, trança ruiva presa com um clipe de cobre, luva de couro só na mão esquerda e apito de lata pendurado na boca.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -3860,9 +4147,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Três assobios finos estalam debaixo do cais enquanto dois focinhos caramelo carregam a cesta de pão do vigia.)"
 
 ## RUN-CRT-bombardeiro-novato — Tomé Carrega-Estopa
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Garoto novato nas bancas de fogos e estopa de Zaun que leva engradados de carga explosiva para as barcaças do cais morrendo de medo de tropeçar em corda solta.
 **Aparência:** Camisola de algodão encardida, avental de couro comprido quase arrastando no barro, touca de lona cinza e um cesto forrado de palha preso bem perto do peito.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -3872,9 +4160,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Abre espaço aí, por favor! Se essa tábua solta me fizer escorregar com a palha acesa, nem o cais escapa inteiro."
 
 ## RUN-CRT-academica-astuta — Inês do Compasso
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Atende oficinas e estaleiros de Piltover ajustando projetos travados com contas simples e uma roldana no lugar certo, poupando tora, ferro e paciência dos mestres.
 **Aparência:** Túnica curta de linho verde-oliva, pochete de couro com compasso e giz, cabelo castanho crespo preso com lenço mostarda e caderno amarrado no punho.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -3884,9 +4173,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vocês empenharam seis vigas pra erguer esse guindaste quando um contrapeso de areia faz a mesma subida na metade do tempo."
 
 ## RUN-CRT-raxinim-grandona — Zuca do Quati de Cobre
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Técnica miúda e orelhuda que percorre as docas baixas de Piltover empoleirada num bicho mecânico de chapa de cobre, recolhendo ferro velho e pondo valentão pra correr.
 **Aparência:** Colete de couro acolchoado, chapéu de palha achatado com fitas azuis, chave de boca maior que o braço e um construto peludo de cobre com caldeira assoviando no lombo.
+**Raça:** Felpudo
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -3908,9 +4198,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Acesso proibido neste galpão. Tira a mão da tranca em cinco batidas ou o fardo desce junto contigo pro porão."
 
 ## RUN-CRT-perdicao-das-aguas-sombrias — Sinal do Recife Morto
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Assombração de naufrágio ancorada na arrebentação de Cidade do Mármore Frio, que pisca uma boia quebrada na maré cheia pra atrair barco desatento até as lajes.
 **Aparência:** Silhueta cinza escorrendo lodo de maré, camisola de marinheiro rasgada até o joelho, cabo de âncora enrolado no pescoço e um lampião sem vidro soltando fumaça turva.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -3932,9 +4223,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(A pinça escura bate em seco duas vezes e parte um mastro podre em lascas no meio da neblina.)"
 
 ## RUN-CRT-espiritos-agitados — Vizinhos da Neblina
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Pequeno grupo de antigos vizinhos de Cidade do Mármore Frio presos ao instante em que o porto foi engolido pela cerração, repetindo gestos de socorro pelas ruas sem teto.
 **Aparência:** Quatro vultos encurvados com aventais encardidos, baldes rachados, cestas sem fundo e lenços amarrados no rosto, deslizando baixinho sobre as pedras úmidas.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -3956,9 +4248,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Cheiro bom de vivo perto do poço... não apaga essa vela não, que o frio aqui nunca enche a pança."
 
 ## RUN-CRT-pescador-distraido — Velho Amaro do Píer
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Pescador teimoso que ficou grudado no mesmo trapiche apodrecido de Cidade do Mármore Frio jogando anzol enferrujado em água morta sem dar fé de que o barco já afundou.
 **Aparência:** Capa de oleado amarelo desbotado, chapéu de palha torto com pena de gaivota, vara de taquara rachada e balde de zinco furado soltando vapor frio.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -3968,9 +4261,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Hoje a correnteza tá preguiçosa demais, moço. Encosta aí na tábua comigo que na virada da maré sempre puxa um."
 
 ## RUN-CRT-evocadora-de-espectros — Sineira dos Afogados
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Mulher da cerração que desperta marinheiros afogados na beira das Ilhas das Sombras tocando um sino partido, formando escolta fria para cercar barco invasor.
 **Aparência:** Xale de rede de pesca cinza-claro sobre casaco gasto, trança branca presa com anilha de chumbo, sino de latão rachado no pulso e cordões de sal brilhando nos dedos.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -3980,9 +4274,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Sobe da areia, pessoal! Chegou casco inteiro na curva da praia e tá faltando braço firme na borda."
 
 ## RUN-CRT-escriba-das-lamentacoes — Notário da Maré Fria
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Arquivista fantasma das antigas salas de registro de Cidade do Mármore Frio, que anota nome de barco, carga e último porto de quem se perde na costa.
 **Aparência:** Jaleco marrom com mangas corroídas de traça, óculos de aro torto amarrados por barbante, pena de gaivota seca e um livro encadernado em couro molhado amarrado no braço.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -3992,9 +4287,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Me fala logo o nome da escuna e quantos dormem no porão. Odeio fechar o livro do cais com linha em branco."
 
 ## RUN-CRT-o-reacendedor — O Forjador de Restos
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Artesão morto-vivo que cata sobras de espírito pelas ruínas de Cidade do Mármore Frio e remenda tudo num braseiro frio para devolver força de briga às fileiras da costa.
 **Aparência:** Capote comprido de estopa queimada, máscara redonda de cobre batido com três frestas, avental de ferreiro gasto e uma panela de ferro furada acesa numa corrente curta.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -4016,9 +4312,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(As rodas podres estalam na brita enquanto dois cações de fumaça arrancam pela beira d'água em disparada.)"
 
 ## RUN-CRT-pastora-de-almas — Faroleira dos Perdidos
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Guia calada que ronda as estradas de pedra de Cidade do Mármore Frio juntando espíritos perdidos sob um facho baixo, tentando mantê-los longe dos carcereiros da ilha.
 **Aparência:** Xale de lã preta desfiado, vestido longo cinza amarrado na cintura por corda fina, vara de madeira torta e um lampião de vidro âmbar quase sem óleo na ponta.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -4028,9 +4325,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Fica dentro da roda do lampião e ignora o que chamar teu nome atrás do muro. Saiu da pedra, não acha mais o caminho."
 
 ## RUN-CRT-presa-do-guardiao — Escapado da Algema
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Prisioneiro que escapou por um triz das celas úmidas de Thresh e corre entre as ruínas de Cidade do Mármore Frio gritando aviso pra todo bote que encosta.
 **Aparência:** Camisa de riscado rasgada nos ombros, calça arregaçada até o joelho, meia algema de ferro solta no tornozelo e uma tira de pano apertada no pulso machucado.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -4040,9 +4338,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Apaga esse lampião se ouvir ferro raspando na laje! Corta a amarra e rema pra fora antes dele farejar tua sombra."
 
 ## RUN-CRT-precursor-de-ferro — Rondante do Portão
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Soldado encouraçado da antiga guarda do porto de Cidade do Mármore Frio, que patrulha sem sono a estrada da praia barrando qualquer vivo que tente pisar na pedra.
 **Aparência:** Couraça cinza-chumbo inchada de salitre, ombreira esquerda amarrada com arame grosso, broquel quadrado rachado ao meio e porrete de ferro curto coberto de musgo seco.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -4052,9 +4351,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Passagem fechada até o amanhecer. Encosta a carga junto do muro ou responde pra patrulha do cais."
 
 ## RUN-CRT-cronista-da-ruina — Relator da Neblina
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Observador teimoso que escolheu ficar em Cidade do Mármore Frio depois da queda do porto para registrar em cadernos encerados o estrago que a cerração faz em pedra e gente.
 **Aparência:** Sobretudo de lona encerada azul-desbotado, chapéu impermeável amarrado sob o queixo, binóculo de aro enferrujado no peito e bornal cheio de frascos de cera e lápis grosso.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -4064,9 +4364,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Chega mais com a tocha, rápido! Aquele vulto acabou de lembrar o nome da própria mãe e eu preciso rabiscar isso antes dele sumir."
 
 ## RUN-CRT-comandante-ledros — Marechal Damasceno
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: S · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Antigo capitão de guarda que teima em quebrar o transe de Kalista nas praias de Cidade do Mármore Frio, carregando sozinho o peso de uma derrota que nunca aceitou.
 **Aparência:** Couraça de bronze escurecido cheia de mossas, capa de estopa escura presa por fivela de âncora, escudo redondo de madeira cinza e alabarda pesada de ponta gasta.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -4076,9 +4377,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Já caí tentando desfazer essa neblina mais vezes do que conto. Se não trouxe remédio pra quebrar isso, volta pro mar."
 
 ## RUN-CRT-rhasa-o-ruptor — Carniz, o Parte-Proa
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Espectro colossal que aparece no meio da carnificina nas costas de Cidade do Mármore Frio para terminar o serviço em cima de sobrevivente ferido.
 **Aparência:** Silhueta larga de ossatura torta coberta de trapos de vela rasgada, cabeça chata com argola de ferro no nariz e duas gadanhas serrilhadas presas por correias aos antebraços.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -4088,9 +4390,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Deixa o primeiro da tua tripulação cair na prancha. É nessa hora que eu subo a borda pra levar os dois que ficarem."
 
 ## RUN-CRT-fantasma-travessa — Moleca da Gávea
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Assombração de menina inquieta que sobe a bordo dos navios encostados perto de Cidade do Mármore Frio trocando nós de escota, sumindo com agulha de bússola e rindo no escuro.
 **Aparência:** Vulto miúdo de calça curta de marinheiro, trança fininha balançando torta sem vento, um pião de madeira rachado na palma e sorriso sem um dente da frente.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -4100,9 +4403,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tua bússola foi passear dentro do balde de breu! Se achar ela antes da maré virar, devolvo o parafuso do leme."
 
 ## RUN-CRT-o-imortal — O Cabeça-Dura da Praia
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Soldado amaldiçoado que não consegue ficar quieto no chão em Cidade do Mármore Frio, erguendo-se mais teimoso toda vez que uma lâmina o derruba na areia.
 **Aparência:** Peitoral de ferro cheio de remendo de cobre, cinto de couro frouxo, lança de freixo trincada na mão e um risco verde-claro teimando em fechar um corte velho na testa.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -4112,9 +4416,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Pode acertar com gosto, capitão. Quando o sino bater de novo eu levanto inteiro e você vai estar sem fôlego."
 
 ## RUN-CRT-aristocrata-azarado — Cavalheiro de Mala Vazia
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Fidalgo teimoso vindo de terras distantes que aportou em Cidade do Mármore Frio atrás de título e herança velha, mas hoje corre dos becos tentando salvar a própria pele.
 **Aparência:** Gibão de seda azul-marinho todo engatado de espinho, gorro de veludo torto, baú de viagem vazio sem fechadura e só um pé de botina fina preso no tornozelo.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -4124,9 +4429,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Me arranca dessa pedra molhada agora! Pago o triplo da travessia assim que eu botar o pé num cais com pão quente."
 
 ## RUN-CRT-matrona-espectral — Governanta do Salão Frio
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Dona fantasma de um sobrado rachado em Cidade do Mármore Frio que aciona velhos criados da cerração para enxotar qualquer marujo que entre sem pedir licença.
 **Aparência:** Vestido comprido de gorgorão chumbo com colarinho alto, chapéu largo de pano roído de traça, guarda-sol fechado de vime cinza e luvas de renda até o cotovelo.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -4136,9 +4442,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ninguém risca esse salão de bota suja de sal. Os criados já vão descer pra acompanhar vocês até a porta."
 
 ## RUN-CRT-guardiao-amaldicoado — Chaveiro do Portão Torto
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Carcereiro morto que ainda confere cadeado enferrujado num portão quebrado de Cidade do Mármore Frio, sem notar que a grade caiu no chão há muito tempo.
 **Aparência:** Jaleco acolchoado puído por baixo de placas de ferro furadas, argola enorme com chaves ocas no quadril e uma vela curta dentro de lata furada na mão esquerda.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -4148,9 +4455,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Que bagunça é essa fora da cela a essa hora? Entra logo aí ou fico até a madrugada caçando a chave boa."
 
 ## RUN-CRT-prodigio-atormentado — Estudante do Terceiro Selo
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Antigo aluno esperto das torres de Cidade do Mármore Frio que perdeu o juízo na noite da desgraça e agora rabisca contas falhadas nas pedras partidas do cais.
 **Aparência:** Túnica cinza de escola desabotoada no colarinho, bolsa de pergaminho encharcada, cachos emaranhados de sal seco e pedaços de giz verde espalhados pelos bolsos.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -4172,9 +4480,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Um silvo agudo rasga o alto da falésia quando as asas cinzas raspam a gávea atrás da lanterna.)"
 
 ## RUN-CRT-mensageiro-etereo — Estafeta da Costa Fria
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Carteiro morto-vivo que ainda atravessa a costa de Cidade do Mármore Frio levando envelopes amarelados que nunca chegaram às famílias nos portos vizinhos.
 **Aparência:** Jaqueta curta de correio com botões de chumbo, bornal de couro bolorento na transversal, boné sem aba molhado e um maço de cartas lacradas em cera seca.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -4196,9 +4505,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Desce essa vela agora! Quando a carranca d'O Casco-de-Fornalha aponta pra tua borda, metade do teu porão já trocou de dono."
 
 ## RUN-CRT-ajudante-do-apavorador — Carregador de Paiol
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Estivador de convés do navio de Gangplank que carrega barrica de pólvora, seca pavio no braseiro e raspa fuligem da madeira depois de cada troca de tiros em Águas de Sentina.
 **Aparência:** Camiseta listrada rasgada na axila, calça arregaçada com corda na cintura, boina velha de couro, queixo cheio de cicatriz de lasca e duas barricas amarradas nas costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4208,9 +4518,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Afasta essa brasa daqui, rapaz! Se espirrar uma faísca nessa estopa, o capitão bota o que sobrar da gente de isca."
 
 ## RUN-CRT-assassina-de-aluguel — Pistoleira da Dívida Fechada
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Atiradora discreta das docas baixas de Porto do Lastro Velho que fecha contrato curto por dívida de jogo e some na feira de peixe antes da ronda chegar.
 **Aparência:** Casacão curto de lona cinza-escuro, chapéu de aba quebrada cobrindo a sobrancelha, luvas de tiro sem dedo e um par de pistolas de cano curto preso nas costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4220,9 +4531,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Metade na mão agora, metade quando o chapéu dele boiar no canal. E não manda bilhete por garoto fuxiqueiro."
 
 ## RUN-CRT-magico-mistificador — Embusteiro da Boina
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Artista de balcão em Porto do Lastro Velho que prende o olho da marujada com truque de argola e copinho enquanto o parceiro limpa os bolsos atrás das banquetas.
 **Aparência:** Túnica listrada de mostarda e creme, boina de feltro gasta puxada pro lado, mangas dobradas cheias de argolas de cobre e lenço azul de estampa de âncora.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4232,9 +4544,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Bota o olho nessa argola de cobre, chefe — se piscar na virada, a próxima rodada sai direto do teu bolso."
 
 ## RUN-CRT-apostadora-audaciosa — Sônia Dobra-Aposta
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Frequentadora fixa dos fundos das tavernas de Porto do Lastro Velho que empurra a escritura do próprio barco pro meio do pano só pra testar a coragem da mesa.
 **Aparência:** Casacão cinza de lã crua com botões de madrepérola, lenço verde amarrado na cintura, bracelete grosso de latão e pote de chifre cheio de dados de osso na mão.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4244,9 +4557,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vai recolher só porque dobrei a mesa? Larga o papel da tua chalupa aqui e deixa o osso decidir quem paga."
 
 ## RUN-CRT-suboficial — Imediato do Apito
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Baixinho orelhudo e de pavio curto que serve de imediato em barcos de carga de Porto do Lastro Velho, berrando ordem de manobra e fiscalizando nó mal feito.
 **Aparência:** Touca de tricô azul-marinho bem enterrada nas orelhas, suíças grisalhas aparadas, cinto de lona cheio de amostras de corda e sino pequeno de bronze preso no bolso.
+**Raça:** Felpudo
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -4256,9 +4570,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Essa laçada desmancha na primeira marola, preguiçoso! Desfaz e amarra direito antes do mastro cair no teu ombro."
 
 ## RUN-CRT-malandro-da-sinuca — Zeca do Giz Azul
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Ratazana de mesa verde em Porto do Lastro Velho que finge errar duas tacadas de propósito até o marujo forasteiro criar coragem e triplicar a aposta.
 **Aparência:** Camisa xadrez vermelho-desbotado de manga arregaçada, suspensório fino de couro, talo de capim seco na boca e taco de freixo emendado com chapa de latão.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4268,9 +4583,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Puxa, capitão, tu nasceu pro taco! Que tal valer trinta pratas na próxima só pra eu fingir que recupero?"
 
 ## RUN-CRT-yordle-vigarista — Fininho do Mapa Falso
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Criaturinha esguia e ligeira dos cais de Porto do Lastro Velho que empurra carta náutica inventada para novato de fora e já tá longe quando a tinta borra.
 **Aparência:** Colete feito de retalhos marrons, orelhas pontudas aparecendo sob gorro torto, óculos de aro torto com uma lente trincada e saco de lona cheio de rolos de papel barato.
+**Raça:** Felpudo
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -4280,9 +4596,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Faço preço de irmão porque gostei do teu chapéu: esse mapa aponta um baú inteiro, mas é em prata limpa na hora."
 
 ## RUN-CRT-degoladora-a-espreita — Cobradora de Capa Oleada
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Vigia de beco contratada por bandos portuários de Porto do Lastro Velho para esperar devedor atrasado na saída da chuva com lâmina curta na manga.
 **Aparência:** Capa comprida de lona cinza encharcada, lenço xadrez cobrindo o queixo, botas curtas de pesca gastas e um cutelo pequeno amarrado por correia na panturrilha.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4328,9 +4645,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Bateu na trave, marujo! Bota só mais uma prata na fenda que os três barris alinham na próxima puxada."
 
 ## RUN-CRT-caixeiro-citrico — Sebastião da Laranja
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Comerciante de frutas ácidas das docas de Porto do Lastro Velho que abastece o porão das escunas antes da viagem longa pra ninguém voltar banguela.
 **Aparência:** Bata de algodão bege sem gola, avental de couro engordurado, carrinho de duas rodas cheio de cestas de vime com limão galego e tangerina e balança de prato no gancho.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4352,9 +4670,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Um bufo longo levanta um punhado de espuma clara junto do casco enquanto o bicho cheira o balde de sardinhas.)"
 
 ## RUN-CRT-cacador-de-escamaminas — Arpoador de Couro Salgado
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Arpoador calejado das Docas da Graxa Negra que sai em bote raso atrás de serpente marinha pra vender couro grosso, óleo de lampião e carne salgada no porto.
 **Aparência:** Jardineira de encerado marrom, gorro de lã furado, risco antigo acima da sobrancelha direita, luvas de malha de corda e uma fisga de três pontas presa às costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4388,9 +4707,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Os pavios chiam em fila na madeira das costas antes da descarga tremer as tábuas e as janelas do cais.)"
 
 ## RUN-CRT-mercador-clandestino — Estêvão Tranca-Fardo
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Corre por fora nos becos secos de Porto do Lastro Velho, trocando caixa sem manifesto por moeda miúda antes que o sol bata no cais.
 **Aparência:** Homem corcunda de avental de lona encerada verde-oliva, boina furada e um maço de chaves de latão enrolado em pano para não tinir.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4400,9 +4720,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Traz a caixa sem rótulo e leva o troco em prata batida. Se perguntar de que porão veio o resto, o preço dobra."
 
 ## RUN-CRT-xerife-lariette-rose — Alcaide Benedita Ferraz
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Impõe ordem no tapa e na papelada ao longo das docas de Porto do Lastro Velho, recolhendo fiança de caloteiro e levando foragido amarrado pelo pulso.
 **Aparência:** Mulher alta de trança grossa castanha, sobrecasaca de sarja azul-petróleo, bota de fivela dupla e um par de algemas de ferro polido presas à cinta.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4436,9 +4757,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Um estalo verde corre pela amarra encharcada e a criatura some atrás da boia carregando metade da isca.)"
 
 ## RUN-CRT-cacadores-de-peixe-jaula — Dupla do Covo Pesado
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Descem covos de arame grosso no fundo das enseadas de Porto do Lastro Velho para pescar enguia gigante e ferragem perdida de navio velho.
 **Aparência:** Dois pescadores secos em capa de borracha amarela rachada, gorro de lã puído, joelheira de pneu velho e uma armação de ferro pingando limo.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4460,9 +4782,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(As patas travam na pedra escorregadia e o tubo curto no casco gira devagar mirando direto na proa do retardatário.)"
 
 ## RUN-CRT-catadores-de-refugo — Pivetes da Vazante
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Varrem a faixa de areia de Porto do Lastro Velho depois de toda ressaca, catando prego torto, cabo seco e tábua inteira de casco arrebentado.
 **Aparência:** Três meninos miúdos de calça arregaçada até o joelho, sacola de estopa nas costas, chapéu feito de folha de lata e pedaço de vergalhão dobrado na mão.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4472,9 +4795,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tem dois quilos de prego de cobre ali na espuma! Se o ferro-velho não tentar roubar no peso, hoje sobra pão quentinho."
 
 ## RUN-CRT-solista-serena — Nadir da Rabeca Mansa
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Segura a calma nas tavernas abarrotadas de Porto do Lastro Velho com música mansa antes que alguém vire a mesa e saque faca por nada.
 **Aparência:** Mulher baixa de trança espessa grisalha, lenço ocre caído no ombro, blusa de algodão cru e uma rabeca pequena com braço remendado em fita.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4484,9 +4808,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Abaixa essa cadeira dois palmos, marujo. Se você quebrar o copo antes do refrão, vai pagar a rodada e o conserto."
 
 ## RUN-CRT-capataz-farpada — Encarregada Zilda do Turno
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Toca o serviço pesado das plataformas de corte em Docas da Graxa Negra, marcando peso de barril e cortando salário de quem faz corpo mole.
 **Aparência:** Mulher compacta e grisalha de macacão encerado marrom, apito de latão pendurado na gola, luva de raspa sem ponta nos dedos e prancheta raspada a faca.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4496,9 +4821,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Três barricas ainda faltam no cais e a maré sobe daqui a pouco. Quem encostar no poste antes do apito perde a diária."
 
 ## RUN-CRT-mergulhador-evasivo — Cícero Quilha-Funda
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Afunda sem equipamento sob os trapiches de Porto do Lastro Velho para desenroscar ferro de âncora, cortar cabo de rede e ocultar fardo em fenda submersa.
 **Aparência:** Homem seco de barba rala, faixa preta amarrada na testa, calção de lona encerada e uma faca de lâmina curta presa ao pescoço por cordão fino.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4508,9 +4834,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tua corrente laçou num casco partido lá embaixo. Paga em moeda boa e me arruma uma camisa seca que eu solto na próxima vazante."
 
 ## RUN-CRT-carniceiro-farpado — Moisés Serra-Osso
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Retalha bicho de mar fundo nas rampas escorregadias de Docas da Graxa Negra, separando gordura boa, dente duro e couro grosso sem desperdiçar nada.
 **Aparência:** Homem seco e nervoso de lenço cinza na testa, avental de lona amarelada, bota de cano baixo e uma machadinha de serra com cabo de madeira gasta.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4520,9 +4847,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Banha fresca só sai depois que eu serrar essa costela fora. Se tiver pressa, volta no cais daqui a meia hora."
 
 ## RUN-CRT-corsaria-atiradora — Pina Pavio-Curto
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Vigia o cesto do mastro nas escunas de Porto do Lastro Velho derrubando pavio aceso e corda de vela inimiga com tiro certeiro de cima.
 **Aparência:** Atiradora miúda de orelhas compridas sob touca de lã verde, óculos de aro torto, jaqueta curta de couro e bacamarte pesado de pederneira apoiado no ombro.
+**Raça:** Felpudo
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -4532,9 +4860,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem aposta uma moeda de prata que eu arranco o chapéu daquele vigia sem nem tocar na testa dele?"
 
 ## RUN-CRT-navegadora-nativa — Dona Cida da Ressaca
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Conduz barcos grandes pelas barras rasas em volta de Porto do Lastro Velho lendo só a cor da espuma e o puxo da correnteza.
 **Aparência:** Mulher de cabelo curto branco-sal, blusa de algodão cru arregaçada, cordão de búzios no pescoço e vara comprida de sondagem toda riscada a faca.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4556,9 +4885,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Um bufado grave sacode as folhas secas enquanto o bicho fecha o acesso da mochila mostrando os dentes amarelados.)"
 
 ## RUN-CRT-guardiao-da-presa-verde — Gervásio Trilha-Firme
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Escolhe trilha firme e acompanha carroça de lenha nas matas fechadas perto de Muralha do Trigo Branco contando com a ajuda do seu bicho de carga.
 **Aparência:** Homem atarracado de gorro de pano pardo, colete de couro curtido, bigode espesso aparado torto e cajado de freixo ferrado na ponta.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -4580,9 +4910,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(O animal bate o casco firme na beira do barranco e dispara pelo desvio alto longe da poça funda da estrada.)"
 
 ## RUN-CRT-guarda-grisalho — Tadeu Barba-de-Musgo
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Ronda atalho de ponte velha e esconderijo de mato fechado fora de Muralha do Trigo Branco usando experiência de décadas para pegar contrabando no pulo.
 **Aparência:** Patrulheiro baixinho de bigodes compridos cor de palha, capa xadrez cinza, polainas de feltro manchadas e funda de couro reforçado com bolas de chumbo.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -4592,9 +4923,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vocês arrastam os pés igual carroça sem roda! Cala a boca e pisa onde eu pisei se não quiser acordar metade do vale."
 
 ## RUN-CRT-genevieve-cordielmo — Inês Carvalheira
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Coordena as rondas florestais de fronteira fora de Muralha do Trigo Branco, cortando burocracia inútil para manter estrada aberta e comboio seguro.
 **Aparência:** Mulher alta de cabelo castanho em trança única, casaco de couro cru com ombros forrados de lã, botas até o joelho e compasso de madeira no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -4604,9 +4936,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Lá dentro eles brigam por selo de papel. Aqui fora meu trabalho é deixar a estrada limpa até o último cargueiro encostar."
 
 ## RUN-CRT-guerreira-incandescente — Dagna Sem-Manto
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Avança sem agasalho na nevasca de Campos das Tendas Azuis, confiando no próprio fôlego quente para segurar a linha de frente contra patrulha pesada.
 **Aparência:** Mulher baixa e larga de cabelo loiro-palha raspado dos lados, faixa de cinza no antebraço, saiote de lona grossa e porrete de ferro encadeado.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -4616,9 +4949,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Casaco grosso só pesa na hora de descer o machado! Sai dessa fogueira e mostra se teu sangue aguenta o vento de verdade."
 
 ## RUN-CRT-ursine-caminhalma — Halvar da Serra Cinza
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Prega a fúria do frio bravo pelos vales de Campos das Tendas Azuis, agitando tambores de osso e chamando nuvem carregada para intimidar fortificação costeira.
 **Aparência:** Homem curvado de ombros largos em capote de pele de foca cinza, colar de seixos redondos de rio e braçadeiras largas feitas de osso de baleia.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -4628,9 +4962,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Parede de madeira não segura inverno bravo. Escuta o estalo lá em cima da crista antes de acender outra lâmpada no porto."
 
 ## RUN-CRT-guerreira-impiedosa — Marga Quebra-Proa
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Salta na frente durante os ataques das costas de Campos das Tendas Azuis e marca o inimigo mais forte para quebrar a coragem do resto da guarnição.
 **Aparência:** Mulher de cabelo branco trançado rente à nuca, jaqueta curta de pele de foca marrom, braços riscados de corda e uma picareta pesada de abordagem.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -4652,9 +4987,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Um uivo seco rebate no barranco branco e vultos peludos surgem em fila atrás dos pinheiros baixos.)"
 
 ## RUN-CRT-guerreira-lupina — Mila Assobio-Fino
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Segue rastro na neve fresca em torno de Campos das Tendas Azuis usando lobos adestrados para cercar invasor antes que chegue às aldeias do clã.
 **Aparência:** Mulher mediana de capuz de lã parda, rosto limpo de marcas, funda de couro no quadril e três azagaias curtas presas numa bandoleira cruzada.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -4664,9 +5000,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Os cães já taparam a descida do riacho. Fala quem te mandou pro nosso trecho ou passa a noite congelando em galho alto."
 
 ## RUN-CRT-garras-do-dragao — Palma de Bambu
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Treina pancada seca de mão aberta perto das cachoeiras de Pátio das Pontes Rubras para repelir bandos de desembarque sem perder o fôlego.
 **Aparência:** Mulher magra de trança preta curta caída no ombro, veste de algodão verde-água amarrada em cinto de cânhamo e caneleiras finas de bambu seco.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -4676,9 +5013,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Bater com pressa só quebra o punho. Encaixa o quadril no chão, solta o ar devagar e traz o golpe de novo sem cair pra frente."
 
 ## RUN-CRT-escamas-do-dragao — Dorso de Basalto
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Segura portão estreito e escada de pedra em Pátio das Pontes Rubras enquanto moradores recolhem barco e sobem para o alto da serra.
 **Aparência:** Homem corpulento de barba cerrada, camisa de tecido cru cor de chumbo, corda grossa enrolada na cintura e antebraços calejados de empurrar pedra.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -4688,9 +5026,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Grito de invasor dura menos que aguaceiro de verão. Fica atrás do meu ombro até o último barco soltar a amarra."
 
 ## RUN-CRT-olho-do-dragao — Vista de Maré
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Observa o balanço do vento nos terraços de Pátio das Pontes Rubras, lendo o erro de postura dos aprendizes e preparando compressa de erva para corte e torção.
 **Aparência:** Mulher madura de coque grisalho preso por grampo de madeira, manto cinza-azulado sem adorno e um pequeno sino de barro amarrado no punho.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -4700,9 +5039,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Teu joelho abre antes do punho sair. Enquanto não segurar essa pressa, até aluno novo derruba teu golpe no meio do caminho."
 
 ## RUN-CRT-chifres-do-dragao — Bastão de Cedro
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Guarda as passarelas de pedra nas gargantas de Pátio das Pontes Rubras derrubando assaltante teimoso com pancada dupla de vara sem estender a briga além da conta.
 **Aparência:** Homem calvo de ombros secos, túnica bege remendada na barra, sandálias de palha trançada e uma vara grossa de cedro ferrada na ponta.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -4724,9 +5064,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Aviso na barra! O Quebra-Cais assumiu a passagem — barco sem salvo-conduto recolhe o pano antes do terceiro apito!"
 
 ## RUN-CRT-aurok-chifreluzente — Tarsor Quebra-Tranca
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-03`
 **Papel:** Empurra a primeira linha de infantaria em campanhas de Bastião do Aço Grosso, estourando portão de madeira para a passagem do equipamento pesado.
 **Aparência:** Touro bípede malhado de branco e marrom, chifres curtos serrados, colete de chapas de bronze escovado e maça de corrente presa ao pulso esquerdo.
+**Raça:** Encantado
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -4736,9 +5077,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Sai da frente dessa tranca que a madeira já tá podre. Quem insistir em segurar vai junto pro meio do pátio."
 
 ## RUN-CRT-demolidora-imperial — Dina Pólvora-Seca
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Planta carga seca e cunha de ferro nos alicerces de torre inimiga a serviço de Bastião do Aço Grosso antes que o alarme do porto toque.
 **Aparência:** Mulher alta e magra de cabelo ruivo trançado para trás, luvas de raspa grossa, bolsa de lona cheia de cunhas e um cinzel pesado de pedreiro no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -4748,9 +5090,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Argamassa bem feita dá prazer de quebrar! Tira os cavalos de perto da base que a junta da direita já abriu."
 
 ## RUN-CRT-balista-de-ferro — Bateria de Virolão
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Opera uma besta sobre carreta pesada a serviço de Bastião do Aço Grosso para furar borda de navio e travessão de muralha de longe.
 **Aparência:** Três cabos de artilharia puxando carreta de madeira escura com cabo de cânhamo encerado e setas compridas de ponta chata empilhadas num engradado.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -4760,9 +5103,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Corrige um palmo pra esquerda por causa da rajada! Quando a popa girar, essa seta atravessa as duas tábuas."
 
 ## RUN-CRT-devasta-cidades — Carreta de Morteiro
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Arrasta e dispara um morteiro pesado sobre tábuas reforçadas nas expedições litorâneas de Bastião do Aço Grosso para dobrar porto teimoso.
 **Aparência:** Plataforma grossa puxada por duas mulas cinzentas e cercada por quatro serventes de lenço no rosto empurrando um morteiro curto de bronze fundido.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -4772,9 +5116,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Trava o calço traseiro antes da brasa descer! Se a carreta der coice pro lado, a gente afunda o trapiche junto."
 
 ## RUN-CRT-montapresa-encouracado — Correio do Queixada
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Corta estrada de pedra e mato baixo em nome de Bastião do Aço Grosso montado em queixada feroz para alcançar mensageiros antes da curva.
 **Aparência:** Cavaleiro esguio de chapéu de ferro com aba larga e lança de flâmula branca, montado num queixada cinzento peludo de arreio pregado de tachas.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -4784,9 +5129,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tira a carroça da curva agora, mercador! Esse bicho odeia parar em ladeira molhada!"
 
 ## RUN-CRT-mecanica-chefe-zevi — Mestra Vera Pinho
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Controla o turno da madrugada nos guindastes de Terraços de Latão e Vidro, garantindo que carga suba e caldeira apite sem atraso nem pane.
 **Aparência:** Mulher alta e forte de tranças negras presas com tira de couro, avental de lona amarela sobre camisa de flanela, grifa curta no cinto e relógio de bolso.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -4796,9 +5142,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Polia seca não levanta nem saco de farelo. Pinga graxa nesse pino agora ou amanhã cedo a gente empurra tudo no braço."
 
 ## RUN-CRT-vigias-da-ronda — Rondantes da Ponte Leste
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Percorrem as passarelas elevadas de Terraços de Latão e Vidro conferindo cadeado de galpão e despachando batedor de bolsa na noite úmida.
 **Aparência:** Dois rondantes em gabardinas verdes enceradas, chapéu de abas curtas, bastão de freixo e lampião de azeite preso a uma vara comprida.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -4808,9 +5155,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Passarela leste limpa até agora, amigo. Só arrasta esse engradado pra longe da escada antes da próxima vistoria."
 
 ## RUN-CRT-investigadora-perspicaz — Perita Júlia Barros
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Destrincha seguro forjado, troca de caixote e sumiço de manifesto nos escritórios de Terraços de Latão e Vidro até desmontar mentira de testemunha.
 **Aparência:** Moça alta sem óculos, cabelo curto ruivo, casaco de lã xadrez cinza, caderno de capa dura em couro e giz amarelo preso no bolso da frente.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -4820,9 +5168,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Engraçado o barco sair na baixa e o papel levar carimbo de maré cheia. Quer contar direito antes que eu risque teu nome?"
 
 ## RUN-CRT-investigador-veterano — Bento Caieiras
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Aceita quebra-cabeça antigo de roubo em oficina em Terraços de Latão e Vidro, puxando ponta de fio que todo oficial novo deixou passar.
 **Aparência:** Senhor baixinho de bigode ruivo-desbotado, boina redonda de lã cinza, colete de bolsos largos, lente de joalheiro no bolso e xícara de latão na mochila.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -4832,9 +5181,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Areia grossa misturada com óleo só tem lá perto da comporta norte. A sola do sapato raramente sabe mentir."
 
 ## RUN-CRT-colecionador-da-nunclareira — Ajunta-Tralha da Restinga
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Cata fivela enferrujada, botão sem par e bugiganga largada por náufrago nas praias mortas de Cidade do Mármore Frio.
 **Aparência:** Vulto magro e esguio enrolado em trapos de vela apodrecida, bolsa de rede cheia de chaves velhas e dedos escuros pingando salmoura fria.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -4856,9 +5206,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Ramos cinzentos deslizam pelas tábuas úmidas fechando devagar a volta pro escaler sem dar um estalo.)"
 
 ## RUN-CRT-defensora-arruinada — Vigia sem Rendição
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Barra o patamar de uma capela tombada em Cidade do Mármore Frio, defendendo um salão que virou poeira desde que a neblina tomou o arquipélago.
 **Aparência:** Aparição alta em couraça cinza corroída de sal, rosto cansado de cabeça descoberta e uma alabarda lascada segura com as duas mãos.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -4880,9 +5231,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Pétalas roxas se abrem sem barulho enquanto a lama escura em volta engole a ponta da sandália.)"
 
 ## RUN-CRT-sabichao — Nunes do Ábaco Torto
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Vende conta de dado e palpite caro nos salões abafados de Porto do Lastro Velho, prometendo acerto rápido a quem já perdeu metade do soldo.
 **Aparência:** Homem gordo e calvo com anel de latão em três dedos, camisa de linho manchada de rum e um ábaco pequeno de contas de osso no bolso.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4892,9 +5244,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Já deu seis mãos sem sair par! Empurra tua pilha agora e separa só um décimo pro meu aviso!"
 
 ## RUN-CRT-jack-o-vencedor — Zeca Quebra-Queixo
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-04`
 **Papel:** Reina nos ringues de madeira sobre a água em Porto do Lastro Velho trocando soco limpo por saco cheio de moeda antes de comandar nau própria.
 **Aparência:** Tubarão-serra corpulento de camisa listrada sem manga, cinto de cabo de aço, cicatriz grossa no ombro e punhos enrolados em tira de lona molhada.
+**Raça:** Guelreiro
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -4940,9 +5293,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Um esguicho firme acerta o chapéu do curioso antes que três bolhas grandes estourem no meio do tanque.)"
 
 ## RUN-CRT-vigia-da-dracoguarda — Atalaia da Crista
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Aguenta horas de vento gelado nas guaritas altas de Muralha do Trigo Branco dando sinal de espelho quando sombra de asa cruza a crista do morro.
 **Aparência:** Mulher atarracada de casaco curto de pele de carneiro, touca de couro amarrada no queixo, espelho de latão polido e sino pequeno preso na cintura.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -4952,9 +5306,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Gaivota nenhuma faz mancha daquele tamanho em cima do pasto. Bate o sino que o bicho virou pro lado dos currais!"
 
 ## RUN-CRT-capita-arrika — Capitã Raquel Mendonça
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Dirige a patrulha de montanha fora de Muralha do Trigo Branco contra dragões famintos, barrando caçada boba quando o animal não ameaça fazenda.
 **Aparência:** Mulher alta de cabelo ruivo em franja reta, couraça fosca de bronze escurecido, capa curta azul-marinho e uma besta pesada de gancho cruzada nas costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -4964,9 +5319,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A gente sobe pra proteger o gado, não pra enfeitar parede de quartel. Só levanta arma se o fogo descer pras casas."
 
 ## RUN-CRT-pesquisador-academico — Naturalista Celina Braga
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Recolhe escama solta, casca velha e marca de garra nas gargantas fora de Muralha do Trigo Branco para evitar emboscada inútil da patrulha.
 **Aparência:** Senhora de meia-idade com chapéu de palha amarrado no queixo, colete cheio de tubinhos de barro, bastão de carvão e lupa presa num barbante grosso.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -4976,9 +5332,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Olha a fundura da pegada traseira — é bicho protegendo cria! Se a turma contornar pelo ribeirão, ninguém precisa gastar seta."
 
 ## RUN-CRT-tenente-da-dracoguarda — Tenente das Correntes
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Prepara corrente de ferro, corda úmida e plano de recuo na ronda de encosta fora de Muralha do Trigo Branco para recruta não travar no susto.
 **Aparência:** Homem jovem e alto de rosto liso, jaqueta de lona encerada vermelha sobre cota leve, rolo de corrente fina nos ombros e bandeira dobrada no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -5012,9 +5369,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(O chiado do vento cessa na hora, o suor vira crosta branca na barba e a fenda pálida no alto segue cada bota.)"
 
 ## RUN-CRT-troll-devastadora — Ragna Racha-Tora
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-06`
 **Papel:** Quebradeira de paliçadas que vai à frente das pilhagens de Trundle nas enseadas geladas do norte, abrindo buraco em cerca de tora e portão de armazém como se fosse tampa de caixote.
 **Aparência:** Mulherona de ombros largos e pele azul-acizentada marcada por salitre, cabelos curtos raspados de um lado só, couro de baleia costurado com arame grosso e um pilão de âncora enferrujada apoiado no colo.
+**Raça:** Penedão
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -5024,9 +5382,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Essa estaca bonita segura carneiro, não barriga vazia! Tira a carroça da frente que eu abro o portão na segunda pancada."
 
 ## RUN-CRT-troll-catador — Olav Cata-Fivela
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-06`
 **Papel:** Farejador de rescaldo que entra nos campos de briga gelados depois que os clãs recuam, recolhendo fivela amassada, ponta de remo, panela furada e bacon duro esquecido na neve.
 **Aparência:** Tipo mirrado e corcunda de pele verde-acinzentada, jaquetão de saco de estopa costurado com pele de foca, touca de cobre furada amarrada no queixo e um cesto de vime tilintando nas costas.
+**Raça:** Penedão
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -5048,9 +5407,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Um assovio grave sobe pela carranca do meio e morre na fresta da esquerda, indicando passo limpo até o anoitecer.)"
 
 ## RUN-CRT-uzgar-o-anciao — Bramar, o Osso-Largo
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-06`
 **Papel:** Veterano dos clãs do norte que sabe de cor onde o gelo vira lago oco, qual caverna segura fumaça sem asfixiar e como acalmar briga de ração antes que saia machadada.
 **Aparência:** Gigante encurvado de ombro caído, pele cinza-azulada marcada por queimaduras velhas de vento, bigode amarrado em três nós de couro, capa de lona remendada com lã crua e um cajado feito de costela de baleia.
+**Raça:** Penedão
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -5060,9 +5420,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Briga por glória não enche caldeirão. Quem jura que come vento vira osso branco antes da primeira lua cheia do inverno."
 
 ## RUN-CRT-pressagio-dos-ancestrais — Ouvinte da Geada
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Vigia solitário das cristas altas que lê fendas finas no gelo, voo torto de gaivota e cheiro de sal grosso no ar para avisar os povoados quando vem temporal fora da estação.
 **Aparência:** Pessoa baixa de casaco de pele virada do avesso, viseira de madeira perfurada contra o reflexo branco e vara de sondar enfeitada com vértebras de bacalhau que batem baixo no vento.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -5072,9 +5433,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O gelo de baixo estalou seco duas vezes de manhã. Recolhe o rebanho para o barranco antes que o mar congele a trilha."
 
 ## RUN-CRT-guia-feerico — Lica da Lanterna Verde
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Criatura miúda e tagarela dos bosques de Ionia que tira forasteiro perdido da mata fechada acendendo lampião de sebo colorido, desde que receba pagamento adiantado em rapadura ou bolinho seco.
 **Aparência:** Baixinha de orelhas espetadas com argola de lata, colete de pano cor de ferrugem cheio de bolsos costurados à mão, cachos castanhos presos com barbante e uma gaiola de latão com vaga-lume verde.
+**Raça:** Felpudo
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -5084,9 +5446,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não toca na folha brilhante nem responde se o rio chamar teu nome. Me passa logo esse bolinho que eu te mostro a balsa."
 
 ## RUN-CRT-trevor-dorminhao — Chico da Rede Torta
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Morador baixinho e preguiçoso das clareiras que passa a maré alta quase toda roncando entre galhos grossos e só destrava a irritação quando alguém faz barulho perto da rede.
 **Aparência:** Figura miúda de calça de riscado larga demais, barriga estufada sob um cobertor azul xadrez amarrado como avental, boné de lã esgarçado e um boneco de corda desfiada preso no cinto.
+**Raça:** Felpudo
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -5096,9 +5459,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Abaixa a voz, ô chapéu furado... se espantar as cigarras da minha árvore de novo, vai dormir de bico na relva."
 
 ## RUN-CRT-jovem-bruxa — Malu da Garrafada
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Curandeira aprendiz das vilas ribeirinhas que ferve casca amarga, raiz de mangue e limo de pedra em panela de barro para aliviar febre, brotoeja e picada de marimbondo.
 **Aparência:** Jovem de cabelos pretos cortados torto na altura do queixo, pano listrado amarrado na testa, macacão cáqui respingado de tintura roxa e um cinto cheio de garrafinhas tampadas com rolha de cortiça.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -5108,9 +5472,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Cura dor de garganta até amanhã cedo. Só não estranha se teu bigode amanhecer meio esverdeado por dois dias."
 
 ## RUN-CRT-cuidador-felpudo — Tio Noz-Moscada
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Protetor baixinho das moitas de bambu que remenda ninho caído, trata asa quebrada de coruja e espanta caçador de pele usando estilingue carregado com semente dura.
 **Aparência:** Pequeno e barrigudo de barba grisalha aparada em ponta, jaqueta de brim verde-oliva com bolsos furados de tanto carregar pinhão, tamanco de madeira sem barulho e uma corujinha manca no antebraço.
+**Raça:** Felpudo
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -5144,9 +5509,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(O potro tropeça na pedra solta, sacode a crina clara e espicha o focinho direto na bolsa de frutas secas.)"
 
 ## RUN-CRT-arbitro-do-pico — Pesador do Cume
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: S · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: S · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Guardião antigo dos degraus mais estreitos acima das nuvens que pesa o fôlego e a intenção de quem quer chegar ao topo; mentira ou pressa paga preço na hora.
 **Aparência:** Figura esbelta e alta em sobrecasaca de couro acinzentado surrada pelo gelo, chapéu largo de aba dura sem enfeite, máscara de cobre verdete sem boca e uma haste de ferro com contrapeso de balança.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5156,9 +5522,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Aqui o vento cobra cada história inventada lá embaixo. Só passa dessa laje quem ainda aguenta o próprio peso."
 
 ## RUN-CRT-arauta-dos-dragoes — Mirela do Fogareiro
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Vigia magrela das pontas rochosas que passa o turno alimentando tachos de alcatrão seco para mandar sinal de fumaça quando bandos de asas grandes atravessam as nuvens.
 **Aparência:** Mulher alta de jaqueta de lona alaranjada manchada de fuligem, óculos de aro grosso contra cinza, lenço xadrez na boca e uma trombeta curta de casco de tartaruga pendurada no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5168,9 +5535,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Aquilo não é nuvem de chuva fechando a serra: são quatro asas passando baixo. Fecha os galinheiros e cobre a palha seca."
 
 ## RUN-CRT-esmagador-assustado — Penedo Encolhido
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-11`
 **Papel:** Colosso tímido de cascalho solto que passa o dia agachado no fundo das grutas, mas dispara derrubando meio barranco quando alguém bate panela ou grita perto dele.
 **Aparência:** Corpo largo e curvado feito de pedregulhos cinza unidos por barro úmido, joelhos enormes cheios de musgo, nariz chato que esfarela areia e braços grossos dobrados sempre na frente da cara.
+**Raça:** Calhau
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5192,9 +5560,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Um clarão quente rasga a neblina na curva estreita enquanto o corcel bate o casco duas vezes apontando a borda segura.)"
 
 ## RUN-CRT-rahvun-a-lanca-da-alvorada — Belmiro, o Arpão de Sol
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Instrutor calejado da guarda diurna que bate ponto no pátio do templo desde antes da neblina levantar, formando os novos soldados e levando o arpão de bronze na frente das marchas.
 **Aparência:** Homem corpulento de cabeça raspada, queixo largo com cicatriz antiga de corda, gibão de couro marrom-escuro sobre malha de bronze opaco e um arpão comprido com ponta de cobre polida.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5204,9 +5573,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Nuvem grossa não apaga o sol lá em cima. Endireita esse escudo antes que o frio congele tua mão no cabo."
 
 ## RUN-CRT-escudeira-solari — Sônia do Broquel
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Sentinela de fileira da guarda do templo que segura o broquel firme nos degraus quentes, organizando fila de peregrino e cortando briga de porto seco antes que vire tumulto.
 **Aparência:** Mulher enxuta de cabelo castanho em trança curta batendo na gola, jaquetão acolchoado bege com ombreiras de latão amassado, cinto largo de fivela dupla e um broquel pesado de madeira forrada.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5216,9 +5586,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Água e descanso ficam à direita do arco. Quem trouxe tornozelo torcido sobe direto para o pátio antes que a porta feche."
 
 ## RUN-CRT-pastora-de-estrelas — Zilda do Rebanho Claro
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Criadora sossegada dos campos frios da encosta que ordenha bichos luminosos ao pé da nascente, trocando leite morno e lã seca por agulha, barbante e farinha com os viajantes.
 **Aparência:** Senhora baixa de tranças prateadas presas por lenço verde-musgo, avental grosso de flanela listrada, botas altas de feltro e um balde de estanho amassado apoiado no quadril.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5228,9 +5599,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Enche o cantil na bica de cima que é mais doce. Só não arrasta panela aqui perto que os bichos acabaram de deitar."
 
 ## RUN-CRT-contempladora-de-estrelas — Eulália da Balestilha
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Vigília de telhado que vara as noites secas anotando mudas no céu e atrasos de constelação, vendendo previsão limpa para capitães e barqueiros que chegam ao pé da serra.
 **Aparência:** Moça magra de blusão de lã bordô furado nos cotovelos, touca de tricô caída até a sobrancelha, balestilha de madeira e marfim presa no ombro e dedos manchados de carvão.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5240,9 +5612,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Três pontos da constelação do sul apagaram cedo hoje. Se for sair do porto antes da sexta, costura a vela reserva."
 
 ## RUN-CRT-vovo-rumul — Seu Firmino do Braseiro
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Velho pastor querido das cabanas da encosta que sabe os nomes antigos das pedras, remenda capa rasgada e mantém um caldeirão de sopa fumegando para quem chega com o pé dormente.
 **Aparência:** Senhor barrigudo e careca de costeletas brancas grossas, avental de pano xadrez sujo de farinha, colete de couro de bode e uma concha de madeira escura que nunca larga da mão.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5264,9 +5637,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(As asas cor de âmbar piscam devagar sobre a laje rachada, marcando a fenda funda antes que a bota escorregue.)"
 
 ## RUN-CRT-mentor-das-pedras — Mestre Aprumo
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Anãozinho teimoso das escarpas que testa sola de bota, ensina a dosar carga de mochila e obriga escalador apressado a ouvir o som da pedra antes de firmar o joelho.
 **Aparência:** Homem baixinho de cavanhaque ralo e chapéu de couro mole preso por barbante, macacão de brim grosso cheio de cordas finas, prumo de chumbo no pescoço e um martelinho de testar rocha na cinta.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -5276,9 +5650,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem sobe correndo desce de maca. Bate com a bota na pedra duas vezes e deixa a pressa lá no cais."
 
 ## RUN-CRT-guardiao-do-sol — Alferes da Arcada Sul
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Sentinela graduado dos portões do templo que segura o arco sul sob sol a pino, barrando ferro nu e evitando que rixa de estrada vire sangue nos degraus.
 **Aparência:** Homem alto de pele bronzeada, barba curta bem aparada, casaco de linho branco sem manga sobre peitoral de latão escovado, sandália grossa de couro e um bastão ferrado na vertical.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5288,9 +5663,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Peregrino sem lâmina entra pela direita. Facão, chuço e besta ficam na estaca da guarda até o sino tocar saída."
 
 ## RUN-CRT-cygnus-o-cacador-da-lua — Nicanor, o Guia do Escuro
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mateiro noturno que conhece cada fenda seca dos desfiladeiros e tira famílias da encosta quando a ronda do dia aperta o cerco.
 **Aparência:** Homem magro de ombros curvados, capa de sarja chumbo com remendo de lona de barco, barba rala aparada em bico, lenço cinza-ardósia no pescoço e uma besta curta de madeira escura dobrada nas costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5300,9 +5676,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A guarda do templo acabou de virar lá embaixo. Apaga esse lampião e pisa só na pedra seca que eu abro a saída."
 
 ## RUN-CRT-doadora-de-dadivas — Celina do Cantil
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Curandeira de estrada que faz ida e volta entre os pousos da serra levando água doce, mel de flor seca e faixa limpa para quem arriou na subida.
 **Aparência:** Mulher atarracada de pele curtida pelo sol, cabelos grisalhos enrolados em coque firme com grampo de osso, avental de brim verde-claro cheio de bolsos costurados e dois cantis de cobre presos em cruz no peito.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5312,9 +5689,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Gole pequeno que o ar fino aqui dá tontura. Senta dez minutos naquela laje fria antes de tentar a escadaria."
 
 ## RUN-CRT-forjassol-solari — Anselmo da Bigorna Alta
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Ferreiro do pátio alto que bate ferro perto de braseiros abertos, consertando ponta de lança, aro de escudo e ferradura grossa capaz de morder gelo duro.
 **Aparência:** Homem calvo de peito largo, bigode grisalho curto aparado acima do lábio, avental de lona encerada cor de tabaco cheio de queimaduras redondas e uma marreta chata de cabo curto apoiada no ombro.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5324,9 +5702,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ferro frio racha no primeiro tombo de pedra. Deixa esse machado aqui até a tarde que eu te devolvo um gume honesto."
 
 ## RUN-CRT-protetor-vigoroso — Arnaldo Costas-Largas
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Escolta parrudo das rampas geladas que carrega mochila extra, água morna e paciência suficiente para puxar gente sem fôlego até o próximo abrigo.
 **Aparência:** Homem troncudo de cabeça raspada e pescoço grosso, jaquetão acolchoado cor de areia cheio de remendos nos cotovelos, botas pregadas com cravo de ferro e um banco dobrável de carregar doente amarrado às costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5336,9 +5715,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Puxa o ar devagar pelo nariz e firma a mão no meu cinto. O vento vira logo depois daquele paredão cinza."
 
 ## RUN-CRT-faiscologa-avoada — Tânia do Caco Claro
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Pesquisadora distraída que junta lascas de pedra quente caídas do céu para medir brilho em prato de latão e costuma esquecer o próprio chapéu na curva anterior.
 **Aparência:** Moça baixa de cabelo ruivo emaranhado preso por um lápis mordido, monóculo de aro de cobre amarrado numa fita no ouvido, blusão marrom-claro estufado de vidros e dedos cheios de pó amarelado.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5348,9 +5728,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ei, não pisa nesse caco ainda! Ele tava piscando duas vezes por segundo antes da tua bota fazer sombra nele."
 
 ## RUN-CRT-sonhaluna — Mirna do Luar Seco
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Guia das noites abertas que conduz tropeiros e rebanhos pelas curvas estreitas quando a lua limpa o céu, sem precisar de archote nem grito.
 **Aparência:** Mulher madura de traços secos, cabelos pretos curtos com uma faixa de algodão cru, poncho cinza-azulado costurado com linha branca, sandálias leves e uma pequena sineta de barro presa no punho.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5372,9 +5753,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Solta um sopro duro, raspa o casco na pedra solta e salta de costas para uma saliência impossível de subir.)"
 
 ## RUN-CRT-viajante-tyari — Ramiro das Cartas
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Estafeta teimoso que sobe as ladeiras geladas carregando cartas lacradas, encomendas de família e recados que ninguém mais quis levar acima das nuvens.
 **Aparência:** Rapaz magricela de pele morena queimada de vento, cabelo enrolado sob gorro de lã mostarda, capa curta de couro de carneiro sobre bolso transversal cheio de envelopes e um cajado de bambu gasto.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5384,9 +5766,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Todo mundo jura que o vento lá de cima rouba o fôlego, mas ninguém que voltou olha o mar do mesmo jeito."
 
 ## RUN-CRT-lunari-portadora-do-anoitecer — Tereza do Breu Raso
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Batedora silenciosa da Ordem Lunari que abre frestas nas rondas da encosta e escolta famílias fugidas por atalhos que nem o mapa da aldeia conhece.
 **Aparência:** Mulher jovem e musculosa de cabelo preso em coque bem apertado, jaqueta curta de brim preto sem brilho, cinto largo de fivelas de ferro escurecido e duas adagas de cabo de madeira cinza presas nas coxas.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Lunari (`mana`)
@@ -5396,9 +5779,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Apaga essa tocha antes do desvio. Quem anda com luz aberta vira alvo fácil para a patrulha de baixo."
 
 ## RUN-CRT-sacerdotisa-lunari — Noemi do Orvalho Frio
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Zeladora dos ritos calados da Ordem Lunari que colhe erva amarga nas grotas frias e trata doente longe da vista dos guardas do dia.
 **Aparência:** Senhora esguia de pele clara e olhos fundos, lenço cinza-azulado cobrindo metade da testa, bata simples de algodão grosso tingido de anil e uma bolsa de pano cheia de ervas secas e barbante.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Lunari (`mana`)
@@ -5408,9 +5792,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não precisa gritar prece nem acender fogueira. Toma esse chá morno agora que a febre cai antes do dia raiar."
 
 ## RUN-CRT-vidente-da-montanha — Seu Romão do Granizo
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Velho leitor de rajada e nuvem baixa que fareja granizo antes da hora e manda recolher cabra e barco seco no sopé da serra.
 **Aparência:** Velho magro e torto de chapéu de palha encerada amarrado com barbante, sobrancelhas brancas grossas cobrindo metade da pálpebra, capote de retalho marrom e um bastão ferrado com fita vermelha para medir o vento.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5432,9 +5817,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Deixou o botão brilhante dando sopa na pedra? Agora é meu, mas toma esse seixo quente para não cair no buraco."
 
 ## RUN-CRT-guardiao-da-nascente — Nélio da Bica Quente
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Zelador ranzinza dos poços de água quente da ladeira que mantém a bica sem lama e corta briga no grito antes que vire sangue dentro do tanque.
 **Aparência:** Homem baixinho de braços cabeludos, calça enrolada até a canela, camisa de pano cru manchada de enxofre, tamanco seco no lado de fora e uma régua de madeira marcada com riscos de temperatura.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5444,9 +5830,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tira essa bota cheia de lama antes de encostar na borda. É daqui que sai água morna pro inverno da vila inteira."
 
 ## RUN-CRT-peregrinos-da-montanha — Fila do Bordão
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Fila lenta de moradores e viajantes de fora que amarram a mesma corda na cintura para subir a encosta dividindo cobertor, caldo ralo e teimosia.
 **Aparência:** Grupo variado de homens, mulheres e velhos em capotes costurados de pano grosso, bordões descascados de uso, chapéus atados com barbante contra o vento e canecas de lata batendo nas mochilas.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5456,9 +5843,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se o joelho de alguém travar, a corda toda para dez minutos. Ninguém aqui pagou caro para virar estátua de neve."
 
 ## RUN-CRT-artista-sonhadora — Rina da Brocha
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Pintora de muro e bandeira de navio que mói ocre, barro vermelho e pedra azul em pilão de ferro para desenhar céu limpo nos panos da aldeia.
 **Aparência:** Jovem de cabelos castanhos curtos com uma faixa amarrada na testa, jaleco grosso de lona todo respingado de tinta seca, bolso cheio de brochas de crina e unhas encardidas de índigo.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5468,9 +5856,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não se mexe agora e deixa o queixo virado para o sol baixo. Esse tom de ferrugem no nariz não dura cinco minutos."
 
 ## RUN-CRT-soldado-solari — Rondante da Guarita Alta
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Rondante comum da guarita alta que confere saco de farinha, mantém os braseiros acesos no vento e afasta mula teimosa do portão estreito.
 **Aparência:** Rapaz de ombros retos, bigode novo quase sumindo, capa curta cor de mostarda presa por broche de cobre, túnica de algodão duro sobre peitoral de lata grossa e uma lança sem enfeite apoiada no ombro.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5480,9 +5869,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Abre esse fardo sem pressa e mostra o selo de viagem. Quanto menos enrolar aqui, mais cedo você come embaixo."
 
 ## RUN-CRT-guardia-crescente — Célia da Hora Ruiva
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Escolta antiga dos arcos altos que faz o turno ingrato da boca da noite, quando o sol já caiu e o frio ainda não firmou.
 **Aparência:** Mulher alta e quieta de cabelos grisalhos em trança grossa batendo no ombro, gibão de couro escuro marcado por granizo, bracelete de cobre gasto e um escudo comprido de bordo arredondado.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5504,9 +5894,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Masca um ramo duro sem piscar, trava os quatro cascos na rampa e só sobe mais um palmo depois de lamber sal.)"
 
 ## RUN-CRT-lunari-espreitadora — Sílvia do Cesto de Figo
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Informante da Ordem Lunari misturada às barracas da feira que vende figo seco enquanto escuta o horário de troca da guarda.
 **Aparência:** Mulher miúda de vestido de algodão marrom sem destaque, lenço listrado no cabelo, avental cheio de folhas secas, cesto de vime gasto no braço e um canivete fino guardado dentro da manga.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Lunari (`mana`)
@@ -5516,9 +5907,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O turno do mirante norte atrasou meia hora hoje. Quem precisa passar pelo corte seco tem pouco tempo antes do apito."
 
 ## RUN-CRT-sacerdotisa-solari — Beata do Turíbulo
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Celebrante do povoado que benze barco seco, telhado novo e colheita magra antes que as primeiras geadas desçam a encosta.
 **Aparência:** Senhora firme de cabelo branco preso numa rede de linha preta, túnica simples cor de palha sem bordado chamativo, cinto de cordão trançado e um turíbulo pequeno de bronze pendurado numa corrente curta.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5528,9 +5920,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Agradece a réstia de calor e guarda lenha seca sob o telhado. Oração nenhuma segura telha frouxa no temporal."
 
 ## RUN-CRT-sombras-celestes — Dupla da Fresta Alta
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Dupla de batedores silenciosos que vigiam gargantas estreitas à noite, checando pegada de bota pesada antes que expedição de fora alcance o santuário.
 **Aparência:** Duas figuras baixas e ágeis em jaquetas de sarja cor de carvão com cotoveleiras de couro cru, capuz comum cobrindo até o nariz e punhais curtos foscados amarrados no lado de dentro do pulso.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Pacto-do-Breu (`chakra`)
@@ -5540,9 +5933,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Rastro fresco de bota ferrada lá na crista oeste. Não é romaria de aldeia, então vamos fechar a curva antes que desçam."
 
 ## RUN-CRT-a-encruzilhada — Vulto da Bifurcação
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Guia sereno das bifurcações tomadas pela neblina que só aparece para quem está prestes a virar na ladeira errada e deixa o viajante pagar a própria escolha.
 **Aparência:** Figura alta de costas retas em capote comprido cor de chumbo molhado, chapéu redondo de feltro claro, dois fios de barbante amarrados no cajado torto e olhos calmos em meio à barba aparada.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5564,9 +5958,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Rosna baixo para o breu do vale, sacode a geada das costas e desaparece atrás da nuvem sem deixar pegada.)"
 
 ## RUN-CRT-tecela-de-runas — Marlene do Cinzel
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Gravadora de oficina que abre sulcos fundos em chapa de escudo, corrente de âncora e peitoral antes que a tropa de Noxus zarpe para fora do cais.
 **Aparência:** Mulher encorpada de ombros marcados de queimadura de faísca, cabelo grisalho amarrado com tira de couro, avental pesado cor de ferrugem e um cinzel achatado preso na cinta junto ao martelo de orelha.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -5576,9 +5971,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quer escudo que não abra no primeiro bote? Espera o aço esfriar quieto no óleo e tira a mão da minha bancada."
 
 ## RUN-CRT-arrel-a-rastreadora — Cármen, a Fareja-Lama
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Caçadora de fujão que atravessa mangue, pedra solta e cais sujo atrás de desertores de Noxus, sem engolir desculpa nem aceitar metade do prêmio.
 **Aparência:** Mulher alta e seca de pele queimada, cabelo castanho raspado nas têmporas, jaqueta curta de couro cru manchada de lama seca, botas com trava de ferro e uma zarabatana de chumbo presa na coxa.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -5588,9 +5984,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ele passou faz duas horas e puxa a perna esquerda. Guarda essa moeda furada que eu só saio com a recompensa cheia."
 
 ## RUN-CRT-escudeiro-da-lamina — Gino Pedra-Seca
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Jovem ajudante de doca e acampamento que carrega espadas reservas em sacas enceradas, passa óleo no gume e fica na cola dos capitães esperando a primeira vaga na abordagem.
 **Aparência:** Moço baixote de pele oliva sardenta, cabeça raspada nas laterais com topete castanho bagunçado, jaleco de lona cinza-carvão remendado nos cotovelos, avental de couro cru cheio de bolsos para limas e uma bota mais gasta que a outra.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -5600,9 +5997,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "As três lâminas estão no ponto e a lona já foi amarrada no bote. Se faltar braço para puxar remo na vanguarda, meu lugar tá livre."
 
 ## RUN-CRT-cacadora-brutal — Brígida Corta-Trilha
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Batedora de estrada e enseada que limpa trilhas tomadas por bichos grandes e só larga a faca quando o quartel pesa a recompensa em cima do balcão.
 **Aparência:** Mulher alta de ombros largos, cabelo crespo preto preso em duas tranças grossas jogadas para trás, colete de couro curtido com placas de bronze verdeado no peito, calça de brim encardido e uma alabarda curta de ferro gasto atravessada nas costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -5612,9 +6010,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Metade na mesa agora e o resto quando eu arrastar o couro até o portão. Fera grande rasga saco e não aceita elogio."
 
 ## RUN-CRT-cavaleira-colerica — Nádia Casco-Duro
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Puxa investidas rápidas nas encostas de cascalho junto aos portos e prefere abrir passagem derrubando a primeira paliçada no peito da montaria.
 **Aparência:** Mulher atarracada de nariz quebrado e sardas escuras, trança ruiva curta sob um gorro de ferro batido sem viseira, peitoral de chapa escura amarrado sobre camisa de linho mostarda e chicote de corrente curta preso ao cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -5636,9 +6035,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Área livre em três apitos. Quem não quiser chapéu furado nem caneca no chão, dê dois passos para trás da faixa."
 
 ## RUN-CRT-mimica-mecanizada — Vânia Mão-de-Dobra
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Artífice de doca que copia movimentos e engates de peças raras usando alavancas articuladas, consertando relógios de bordo e travas de comporta pela metade do tempo.
 **Aparência:** Mulher baixa de olhos puxados e mechas brancas na têmpora, macacão de brim verde-oliva com manchas de graxa, luvas de dedos longos de latão e uma armação fina de roldanas nas costas que imita seus pulsos.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -5648,9 +6048,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Faz uma vez só, bem devagarinho. Se o seu dedo consegue abrir esse trinco, o meu braço de ferro faz o serviço cobrando menos."
 
 ## RUN-CRT-equipaniaco-armado — Tonho Chave-de-Grifa
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Consertador de esquina que arrasta a oficina inteira num caixote de correias e testa cada remendo perigoso na primeira viela sem fiscal.
 **Aparência:** Rapaz barrigudo de barba rala cor de palha, touca de lã azul furada, blusa de flanela xadrez com as mangas arregaçadas, baú de tábuas amarrado às costas com fios de estanho e alicate de pressão pendurado na gola.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -5660,9 +6061,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não toca nesse pino quente que a borracha solta! Segura o balde d'água um segundo que esse troço já para de cuspir fumaça."
 
 ## RUN-CRT-espreitador-eternebroso — Enguiço de Estiva
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Assombração quieta dos cais apodrecidos que fica atrás dos postes caídos esperando um vigia se afastar do lampião para puxar a perna dele para fora das tábuas.
 **Aparência:** Corpo fino e encurvado como madeira empenada pela chuva, paletó de lona de vela encardido e rasgado nas mangas, pescoço comprido cheio de cracas secas e dois círculos de ferrugem no lugar dos olhos.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -5684,9 +6086,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Fareja a maré grossa atrás do nevoeiro, bate o focinho na madeira salgada e dispara baixo por entre os barris caídos.)"
 
 ## RUN-CRT-cavaleiro-do-crepusculo — Rondante da Catraca
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Antigo guarda de ponte preso ao mesmo turno eterno, cobrando papel selado e moeda enferrujada de viajantes que mal conseguem ver o resto da estrada.
 **Aparência:** Figura larga num capote de oleado preto cheio de algas secas, chapelão de ferro com aba caída, peitoral cinza amarrado com cordas podres e um chuço de embarque entortado perto da ponta.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -5696,9 +6099,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Passagem fechada depois do apito da maré. Mostra o passe com carimbo seco ou fica aqui comigo até clarear."
 
 ## RUN-CRT-observador-inoportuno — Fofoqueiro de Escotilha
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Espírito fuxiqueiro que escuta acerto de contrabando atrás das vigas podres só para contar tudo errado a outra tripulação e assistir à pancadaria.
 **Aparência:** Criatura esguia e baixa de jaquetão marrom furado de traça, lenço de bolinhas desbotadas no pescoço, bigode fino torto e olhos miúdos que pulam de um lado ao outro feito boias em ressaca.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -5720,9 +6124,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Corta o lodo do canal rangendo eixos, cospe uma nuvem cinza de salmoura e solta dois tiros tortos na ponta do trapiche.)"
 
 ## RUN-CRT-lorde-honroso — Heitor Sola-Reta
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Velho fidalgo de doca seca que comanda treinos de espada no pátio da própria casa e compra par de botas reforçadas para novatos sem moeda.
 **Aparência:** Homem de meia-idade atarracado, cavanhaque ruivo salpicado de branco, casaco de lã cinza-chumbo de botões de chifre, calça de montaria bem engomada e sabre curto sem enfeite na bainha.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -5732,9 +6137,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Primeiro planta o calcanhar na tábua, depois levanta a ponta. Espada cara não segura ninguém que tropeça no próprio passo."
 
 ## RUN-CRT-rastreadora-fervente — Lívia Bota-de-Lama
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Batedora de atalho que fareja trilhas de contrabando na mata fechada e leva recado molhado de chuva entre os postos avançados da ilha.
 **Aparência:** Mulher alta de pele morena clara e cabelo raspado bem rente, poncho de brim ocre manchado de barro, bandoleira cheia de pequenos arpões de mão e arco curto de madeira escura dobrado na cintura.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -5744,9 +6150,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "As pegadas na curva do brejo ainda têm água limpa dentro. Se partirmos antes da maré subir, pegamos a carroça na saída do bosque."
 
 ## RUN-CRT-cithria-dama-das-nuvens — Teresa Voo-Largo
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Chefe das rondas aéreas que cruza as costas e as serras montada em ave treinada, escolhendo o melhor ponto de descida antes que a frota inimiga veja poeira.
 **Aparência:** Mulher madura de ombros fortes, trança grossa grisalha presa sob touca de couro marrom, jaqueta acolchoada cor de ferrugem com fivelas de cobre, óculos de lente grossa na testa e luvas pesadas de falcoeira.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -5756,9 +6163,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Mede a força da rajada na crista do morro antes de mergulhar. Quem pega vento favorável primeiro escolhe onde vai pousar."
 
 ## RUN-CRT-escudeira-penitente — Marta Turno-Frio
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Recruta teimosa que paga uma pisada de bola antiga assumindo as piores rondas da muralha e carregando fardo extra no cais molhado.
 **Aparência:** Moça baixa de sardas no queixo e cabelo preto amarrado num nó apertado, capote cinza largo com barra encardida, braçadeiras de ferro batido e um escudo redondo de carvalho gasto apoiado no joelho.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -5768,9 +6176,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Os ferrolhos do lado oeste estão engraxados e a lenha já subiu para o posto. Se ninguém quiser o turno da chuva, bota meu nome."
 
 ## RUN-CRT-cavaleiro-galante — Otávio Peito-Aberto
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Oficial exibido de ronda urbana que adora abrir cortejos no cais em dia de feira e nunca recusa disputa amistosa de lança na praça.
 **Aparência:** Homem magricela e alto de bigodão bem encerado, gibão de pano listrado em vermelho-tijolo e creme, gorro de veludo verde com pena de gaivota e florete de copa larga que ele vive lustrando na manga.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -5780,9 +6189,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Atenção, turma da barraca! Se algum encrenqueiro quiser furar fila de peixe hoje, aponta pra cá que a gente resolve sem derramar balde."
 
 ## RUN-CRT-rei-jarvan-iii — Dom Gaspar da Serra
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Velho governante que passa a tarde aparando arestas entre donos de estaleiro e famílias nobres, ouvindo queixa de pescador sem perder a paciência.
 **Aparência:** Senhor corpulento de cabeça careca emoldurada por cabelos curtos brancos, sobrecasaca de veludo vinho sem brilho exagerado, corrente simples de latão no pescoço e mãos pesadas cheias de anéis gastos.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -5816,9 +6226,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Bale devagar junto ao mourão, esfrega o flanco no tronco seco e volta a mastigar capim sem levantar a cabeça.)"
 
 ## RUN-CRT-esquadrilha-de-rapina — Turma do Poleiro-Alto
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Grupo de correios voadores que troca de turno nas torres costeiras e carrega bilhete lacrado quando o mar fecha a barra.
 **Aparência:** Jovens de blusão impermeável azul-petróleo, cachecol fino de lã cinza, sapatos sem salto presos com cadarço alto e tubos de latão pendurados a tiracolo para guardar despachos secos.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -5828,9 +6239,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Rajada torta depois da ponte de pedra, fecha a linha agora. Quem notar fumaça perto da baía dá dois toques no apito."
 
 ## RUN-CRT-dracoguarda-destruido — Lanceiro de Cumeeira
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Velho caçador de bichos alados engolido pela névoa amaldiçoada que ainda vigia o céu com a arma em riste, pronto para atacar qualquer asa que passe.
 **Aparência:** Homem ressecado com gibão de couro cinza endurecido pelo sal, meias-mangas de malha oxidada, barbicha branca suja de fuligem e um arpão comprido cujo ferro solta fio fino de vapor esverdeado.
+**Raça:** Brumoso
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -5840,9 +6252,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Bicho de asa não cruza essa beira enquanto eu segurar o cabo. Nem bafo quente me tirou daqui, não vai ser você."
 
 ## RUN-CRT-inquisidor-draklorn — Vitorino Tranca-Paiol
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Fiscal duro das enseadas geladas que abre tulha, pesa peixe seco e interroga aldeão atrás de imposto escondido e fugitivo de clã.
 **Aparência:** Homem magrelo e calvo de testa vincada, casacão de lã grossa cor de turfa com gola de pelo de foca, cinturão largo cheio de cadeados de ferro e uma vara ferrada com marca de geada na ponta.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -5852,9 +6265,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tem feno demais nessa porta pra quem jurou miséria na neve passada. Puxa o ferrolho do porão antes que eu perca o bom humor."
 
 ## RUN-CRT-musicos-de-batalha — Batuque da Ponte
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Quatro tocadores de tambor e pífano que marcam o passo das filas em marcha e animam o cais em tarde de feira aberta.
 **Aparência:** Quatro moços de cabelos presos em coque baixo e lenço azul na testa, camisas curtas de linho cor de barro, calças largas amarradas no tornozelo e caixas de madeira pintada com faixas vermelhas presas à cintura.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -5864,9 +6278,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se o joelho bambear na passarela, escuta a caixa e respira no tempo. Sem batida firme ninguém segura fila em pé."
 
 ## RUN-CRT-zinneia-crescendo-de-aco — Soraia Compasso-Fino
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mestra de esgrima ritmada que adestra aprendizes no pátio usando navalhas leves e batida de leque fechado para corrigir o pé de cada um.
 **Aparência:** Mulher madura de ombros retos e coque grisalho preso por dois grampos de osso, jaqueta justa de seda azul-marinho com faixa amarela, saia-calça prática para saltar mureta e argolas finas de aço nos antebraços.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -5876,9 +6291,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Você tá cortando o ar com raiva demais e ouvido de menos. Faz o ferro seguir a respiração, que braço duro só gasta fôlego."
 
 ## RUN-CRT-lamina-florescente — Rute Poda-Fina
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Aprendiz paciente que treina cortes certinhos entre as laranjeiras do morro para acertar o alvo sem arrancar flor antes da estação.
 **Aparência:** Moça baixinha de cabelo castanho cortado reto no queixo, avental curto de algodão cru sobre calça de sarja escura, sandálias de corda trançada e uma faca comprida de poda embainhada na faixa de pano ocre.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -5888,9 +6304,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quando a mão treme, o ramo parte lascado. Minha mestra só libera saída pro cais depois que o corte fecha limpo."
 
 ## RUN-CRT-defensor-costeiro — Hélio Sopra-Búzio
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Atalaia das praias de cascalho que acende fogueira de alerta quando vê casco estranho cruzar a linha da espuma sem bandeira limpa.
 **Aparência:** Homem corpulento de barba salpicada de sal, colete de junco trançado sobre camisa azul desbotada, pés descalços calejadíssimos, arpão de madeira clara no ombro e um búzio grande preso por barbante no peito.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -5900,9 +6317,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vela de carga entra pela cala mansa e recolhe o pano. Quem vier reto pro banco de pedra vai ouvir meu aviso de longe."
 
 ## RUN-CRT-dancarina-das-fitas — Tânia Giro-de-Telha
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Saltadora de telhado e recadeira ligeira que usa tiras compridas de pano para atrapalhar olho de guarda e marcar encontro nos beirais.
 **Aparência:** Moça franzina de trança lateral cheia de conchinhas, calça folgada verde-musgo com barras presas no tornozelo, jaqueta curta mostarda, sapatilhas de pano gasto e duas faixas largas de linho xadrez atadas aos pulsos.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -5912,9 +6330,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Fica olhando a ponta colorida balançar que eu já levei o bilhete da tua mão. Tenta acompanhar a volta da esquina!"
 
 ## RUN-CRT-protetor-sagrado — Anselmo Zela-Fonte
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Zelador tranquilo das pequenas capelas de estrada que varre folha molhada, ajeita oferenda caída e manda vândalo embora sem precisar gritar.
 **Aparência:** Senhor calvo de pele queimada pelo vento e sorriso curto, batina simples de linho marrom amarrada com cordão de sisal, sandálias de palha novas e um bordão de bambu grosso gasto no meio pela palma da mão.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -5924,9 +6343,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Senta aí na sombra e enche tua moringa sem pressa. Só te peço pra largar a tigela onde tava antes de pegar a estrada."
 
 ## RUN-CRT-aprendiz-das-sombras — Renato Telha-Muda
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Recruta teimoso da Pacto-do-Breu que passa a madrugada treinando passo mudo em cima de telhado molhado sem escorregar.
 **Aparência:** Garoto esguio de pele clara e olhos fundos de pouco sono, camisa de algodão azul-petróleo de manga ajustada, lenço cinza frouxo no pescoço, sapatos de sola fina costurados à mão e duas cunhas de madeira de treino na cinta.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Pacto-do-Breu (`chakra`)
@@ -5960,9 +6380,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Abre um risco branco sob a proa do bote, vira inteiro num só golpe de cauda e desce rápido para o poço fundo.)"
 
 ## RUN-CRT-quebra-pedras — Braz Racha-Laje
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Cabouqueiro de morro alto que racha granito no olho para subir abrigo de inverno e muro contra queda de barreira.
 **Aparência:** Homem baixinho e largo feito um tonel, barba curta coberta de pó branco, camiseta de lã sem manga com suspensório de couro, botas de bico de ferro e uma marreta oitavada encostada na canela.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -5984,9 +6405,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Solta três trinados limpos voltados pra serra fechada, arrepia o papo contra o frio e escorrega no vento pro telhado vizinho.)"
 
 ## RUN-CRT-lasquinha — Seixinho Rola-Morro
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-11`
 **Papel:** Bolinha de pedra viva que corre atrás dos carregadores de fardo nas trilhas de altitude fazendo pergunta sem parar.
 **Aparência:** Criaturinha miúda de seixo marrom cheio de riscos de quartzo, pés curtos de cascalho, tufinho de capim seco atrás da orelha e olhos redondos cor de âmbar.
+**Raça:** Calhau
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -6008,9 +6430,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Trava os cascos ao ver a sombra de um barril, solta um berro curto e some morro acima erguendo pó branco.)"
 
 ## RUN-CRT-espia-da-rosa-negra — Odete Lacre-Baixo
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Informante de salão e banquete que recolhe promissórias, cartas abertas e nomes de capitães insatisfeitos no meio das risadas.
 **Aparência:** Mulher madura de corpo compacto e cabelo castanho preso num lenço bordado, saia longa cinza-chumbo de tecido comum, casaco de botões de osso sem enfeite e óculos finos pendurados numa corrente discreta.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -6032,9 +6455,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vocês abriram a tranca pra varrer uma doca e agora ficam brancos com a conta. Soltaram o bicho, então assiste."
 
 ## RUN-CRT-estrategista-indomavel — Regina Carta-Seca
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Oficial de prancheta e despensa que refaz rota de carga sob barulho de tiro sem largar a caneta nem levantar da cadeira.
 **Aparência:** Mulher enxuta de nariz adunco e cabelo preto curto puxado para trás, blusão de brim marrom com punhos gastos de tinta azul, suspensório de couro grosso e régua de madeira encaixada na bota.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -6044,9 +6468,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Pouco importa quem fez barulho no trapiche. Quero saber quantas sacas de farinha cruzam o canal antes da chuva."
 
 ## RUN-CRT-espinho-da-rosa — Ivo Recado-Frio
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Recadeiro de beco ligado à Loja-do-Cravo-Seco que entrega papel lacrado depois da meia-noite e cobra dívida velha em silêncio.
 **Aparência:** Homem baixinho de ombros estreitos, bigode fino grisalho, guarda-pó de brim verde-escuro com bolsos fundos, chapéu redondo abaixado até a testa e luvas de algodão surradas.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -6056,9 +6481,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Guarda no forro do casaco e abre longe da lamparina. A patroa espera o retorno antes da maré bater alta."
 
 ## RUN-CRT-desafiador-emerito — Valdir Areia-Velha
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Ex-lutador de arena de poeira que parou de lutar por dinheiro mas ainda sobe no círculo para dar lição em novato cheio de marra.
 **Aparência:** Homem barrigudo e forte de cabeça pelada, cicatriz comprida no antebraço direito, bermuda de lona amarrada com corda, camisa aberta de linho cru e um porrete chato de treino apoiado na nuca.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -6068,9 +6494,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Encolhe esse ombro, rapaz! Se tu abrir a guarda assim na rampa do porto, vai beijar o chão antes do apito."
 
 ## RUN-CRT-desafiadora-destruida — Dulce Círculo-Quebrado
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Antiga campeã de ringue tragada pela bruma maldita que segue desafiando qualquer um que pise no pátio quebrado.
 **Aparência:** Mulher alta e ossuda vestindo tiras de couro roídas pelo mofo, grevas de bronze escurecido, cabelo branco embolado de maresia e uma picareta curta de ferro chumbado pingando névoa verde.
+**Raça:** Brumoso
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -6080,9 +6507,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Entra no risco do chão e puxa tua arma! Ninguém cruza essa saída de pé enquanto eu aguentar o cabo."
 
 ## RUN-CRT-skatista-sagaz — Davi Roda-de-Cobre
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Menino de recado que desce as ladeiras calçadas numa tábua com rodízios de cobre entregando encomenda quente antes que esfrie.
 **Aparência:** Garoto magro de cabelo cacheado desgrenhado, camiseta laranja sem manga por baixo de colete de brim cheio de etiquetas, tornozeleiras enroladas em pano grosso e uma bolsa de lona batendo no quadril.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -6092,9 +6520,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Estica o braço que nessa descida não tem freio! O restante da prata tu acerta com o velho do relógio lá embaixo."
 
 ## RUN-CRT-chireano-do-sumidouro — Orelhudo de Bueiro
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Catador orelhudo dos bueiros e manilhas que conhece cada vazamento entre as galerias de cima e o lodo do porto.
 **Aparência:** Criaturinha baixa de pelagem marrom úmida, orelhas peludas dobradas para frente, asas membranosas amarradas num cinto de retalhos, touca de pano encardido e uma garrafa de vidro presa por barbante no ombro.
+**Raça:** Felpudo
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
@@ -6104,9 +6533,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Essa galeria eu achei antes de clarear o dia! Quer passar de pé seco até o cais? Paga com vela ou pedaço de queijo."
 
 ## RUN-CRT-perfeccionista-pratica — Denise Paquímetro-Fino
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Conferidora chata de oficina que abre todo projeto apressado em cima da mesa e só assina a guia quando nenhuma peça chacoalha.
 **Aparência:** Mulher de meia-idade com coque apertado preso por lápis vermelho, avental de couro claro sem mancha, óculos redondos presos numa cordinha azul e uma trena de latão enrolada no pulso.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -6152,9 +6582,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Pedido entregue no capricho! Se não era uma chaleira sem bico que tu encomendou, aguarda que eu troco pela verruma."
 
 ## RUN-CRT-aprendiz-de-cronomante — Nabil Hora-de-Areia
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Aprendiz de relógio de sol que mede a sombra das muralhas e o bafo quente do vento para avisar quando o areal vai fechar.
 **Aparência:** Rapaz magro de olhos vivos e cabeça coberta por turbante listrado de algodão branco, camisa comprida ocre, bolsa de couro cheia de prumos de cobre e um disco graduado pendurado no pescoço.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6164,9 +6595,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Olha onde a sombra do poste bateu: o vento grosso chega antes do café esfriar. Amarra logo as lonas da barraquinha."
 
 ## RUN-CRT-ceifeiro-baccai — Foiceiro de Cova-Seca
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Guardião torto de cova velha que espanta escavador guloso das ruínas secas sem ligar pro brilho de ouro nem de prata.
 **Aparência:** Corpo comprido de pele cinza rachada como barro sem chuva, máscara de osso animal presa com tiras de couro, pano rasgado na cintura e um gancho de ceifa enferrujado de cabo comprido.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6176,9 +6608,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vocês cavam ouro onde só ficou pó e osso velho. Fecha essa laje ou fica logo aí embaixo pra fazer turno comigo."
 
 ## RUN-CRT-saqueador-sanguinario — Ramiro Fura-Odre
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Batedor de estrada seca que fecha o poço de água e cobra a carga de qualquer caravana que viaja com pouca escolta.
 **Aparência:** Homem seco de nariz largo queimado de sol, lenço roxo desbotado amarrado na cabeça, gibão de couro furado na manga, sabre curto com dente na folha e três odres vazios batendo na sela.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6188,9 +6621,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Desce os odres cheios e o baú de cravo aqui na areia. Quem não discutir leva o bicho de carga pra voltar a pé."
 
 ## RUN-CRT-baccai-enfurecido — Escaldado das Dunas
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Desgraçado que saiu meio torto de um ritual solar malfeito e agora patrulha encostas secas, investindo contra quem acende fogo perto da sua toca.
 **Aparência:** Corpo largo e desigual, com o braço direito bem mais comprido que o esquerdo, couraça improvisada de ferro retorcido atada por tiras de lona e mandíbula marcada de cinza.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6200,9 +6634,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Apaga esse lampião agora e dá meia-volta com as mulas. Calor de verdade queima até o osso, e eu não divido a sombra da minha pedra."
 
 ## RUN-CRT-pesquisadoras-de-xenotipo — Cadernistas da Areia
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Dupla de naturalistas teimosas que bate as bordas áridas do deserto desenhando cascos, dentes e rastros estranhos antes que o vento apague tudo.
 **Aparência:** Uma usa turbante azul-petróleo, colete de lona cheio de tiras de couro e binóculo rachado; a outra é baixinha, de calça arregaçada, prancheta de cedro e mão sempre suja de carvão.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6212,9 +6647,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Segura o pano contra o vento que esse risco no barro some já! Se o capitão do porto não acreditar na escala, leva o pedaço de casco junto."
 
 ## RUN-CRT-hierofante-consagrado — Oficiante do Meio-Dia
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mestre de cerimônias veterano dos pátios de pedra que alinha pedreiros ao sol do meio-dia e decide quando uma obra está firme o bastante para abrir.
 **Aparência:** Senhor baixo e ombros largos, túnica cinza de barras cor de tijolo, fio de prumo de chumbo pendurado no pulso e barba aparada curta rente ao queixo.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6224,9 +6660,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Reza nenhuma segura telhado torto quando bate o vento sul. Acerta a calha com água boa, depois eu canto a bênção da obra."
 
 ## RUN-CRT-raz-sanguescama — Tarim Dente-de-Cobre
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-04`
 **Papel:** Capitão de patrulha de couro escamoso que fecha os cruzamentos do sul e cobra pedágio salgado de qualquer carroça ou barco de rio seco.
 **Aparência:** Sujeito corpulento de escamas acinzentadas e crista curta no pescoço, braceira de bronze escovado, machado de meia-lua e bolsa de taxas presa na faixa verde-oliva.
+**Raça:** Guelreiro
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6236,9 +6673,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Dois barris de água limpa ou uma barra de estanho por eixo. Se não gosta do preço, vira a parelha e tenta a sorte pela pedra solta."
 
 ## RUN-CRT-khahiri-o-regressado — Fadel da Volta Longa
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Navegador de dunas calejado que reapareceu depois de sumir por anos entre cidades soterradas, trazendo cartas remendadas e olho afiado para fenda ruim.
 **Aparência:** Homem maduro de cabelo raspado, jaqueta curta de couro marrom-escuro, cimitarra curva com cabo de osso e lenço azul-marinho gasto no pescoço.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6248,9 +6686,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Deixei meia bota e três bússolas enterradas nessas dunas antes de achar o caminho de volta. Quer atravessar? Me paga em água boa e obedece ao sinal."
 
 ## RUN-CRT-vigilante-das-dunas — Atalaia do Poço
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Olheiro de guarita baixa que fica torrando ao sol sobre o poço e solta rolo de fumaça preta assim que vê bandeira suspeita no horizonte.
 **Aparência:** Rapaz magro de camisa larga verde-água, viseira de palha trançada amarrada sob o queixo, buzina de lata na cintura e funda de couro enrolada no pulso.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6260,9 +6699,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Duas bandeiras vermelhas vindo pelo desvio do poço, sem carga de sal. Puxa os baldes para dentro e tranca a cancela."
 
 ## RUN-CRT-trituradora-impiedosa — Rachadora de Cânion
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Quebra-galho de escolta que desbloqueia passagem de cânion na base da marretada quando bando malandro atravessa pedra no caminho.
 **Aparência:** Mulher atarracada de trança grossa preta presa por argola de ferro, avental de couro de cabra sobre camisa branca e malho curto de cabeça sextavada.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6284,9 +6724,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Trava a catraca do ombro com um estrondo grave, despeja um fio grosso de areia no degrau e fecha a passagem da torre.)"
 
 ## RUN-CRT-saltador-de-pedras — Corredor de Cornija
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Estafeta ligeiro das aldeias de encosta que entrega bilhete e remédio saltando de cornija em cornija onde mula nenhuma bota a pata.
 **Aparência:** Rapaz de pernas compridas, short de sarja azulada, cinto de lona crua cruzado no peito, bolsa impermeável de recados e sapatilhas de corda.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6296,9 +6737,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Pela estrada de baixo você perde metade do dia na fila da aduana. Se o recado for urgente, dobra o pagamento que eu corto pelas lajes."
 
 ## RUN-CRT-vigilante-do-sai — Batedor de Chão Oco
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Guia das planícies de cascalho que ausculta o chão com haste de ferro para achar galerias cavadas por feras antes que uma caravana inteira afunde.
 **Aparência:** Homem corcunda de poncho cinza-poeira, chapéu cônico de palha escura, barra de ferro pontuda em vez de vara e botinas amarradas com barbante encerado.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6308,9 +6750,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Freia os animais aqui e nem cospe na areia. Esse ruído oco embaixo da tua bota não é cupim, é bicho esperando peso."
 
 ## RUN-CRT-curador-mecanizado — Caldeireiro do Oásis
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mecânico teimoso de vila seca que remenda bomba d'água, comporta de barro e catraca de poço usando lata velha e solda quente.
 **Aparência:** Homem robusto de barba salpicada de branco, camisa sem gola azul-clara, gancho articulado de latão no lugar do antebraço direito e pano oleoso no ombro.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6332,9 +6775,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Cospe um jato verde pelo cilindro das costas, trinca a beira de um bloco solto e avança rangendo ferro.)"
 
 ## RUN-CRT-cacadora-de-tesouros — Garimpeira de Beco
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Batedora de taverna que compra mapa rabiscado em guardanapo, junta parceiro de pá e racha o achado antes que a guarda apareça.
 **Aparência:** Mulher esguia de jaqueta azul-turquesa sem manga, cabelo crespo preso em lenço amarelo, pás curtas atadas à mochila e anel de ferro em cada dedo.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6344,9 +6788,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem nunca cavou o dia inteiro para achar um caco de panela não sabe nada de aventura. Bora rachar essa pá que a maré de poeira já vai virar."
 
 ## RUN-CRT-exploradora-das-ruinas — Escovadora de Laje
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Arqueóloga de campo que desenterra muro antigo a pincelada curta e briga no grito com qualquer garimpeiro que tente arrancar relevo a marreta.
 **Aparência:** Jovem de calça cáqui dobrada acima do tornozelo, camisa de linho branco amarrada na barra, turbante laranja-claro, caixa de espátulas e cantil de folha-de-flandres.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6356,9 +6801,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Larga essa alavanca antes que eu quebre teu cabo no joelho! Um ladrilho inteiro vale mais que três bolsas de moeda raspada."
 
 ## RUN-CRT-barganhadora — Peseira do Bazar
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Vendedora de barraca no bazar da capital que compra ferro velho e fivela velha por ninharia e revende com discurso caprichado.
 **Aparência:** Senhora baixa de túnica grená bordada na manga, turbante largo branco, avental de bolsos fundos e balança de prato pequeno pendurada no pulso.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6368,9 +6814,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Torta mesmo, mas aguentou três gerações de areia sem abrir ferrugem. Te faço por três pratas e ainda levo bronca do marido hoje."
 
 ## RUN-CRT-marechal-inspiradora — Sargenta da Ventania
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Oficial de pelotão que segura recruta apavorado no meio da ventania gritando ordem seca e repartindo a própria água no caneco.
 **Aparência:** Mulher alta de cabelo grisalho raspado dos lados, cota de malha fina sob casaco ocre, bandeira triangular costurada no ombro e garrafa de cobre amassada.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6380,9 +6827,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Trava o lenço na boca e fecha a fileira! Ninguém vira as costas para a poeira, e quem cair a gente puxa pela gola."
 
 ## RUN-CRT-artifice-das-areias — Oleiro de Trincheira
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mestre oleiro de acampamento que mistura areia úmida, calor e feitiço curto para erguer mureta dura onde a tropa precisa dormir em paz.
 **Aparência:** Homem de ombros largos e antebraços brancos de barro seco, avental grosso azul-marinho, colher de pedreiro no cinto e argola de ferro na orelha.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6392,9 +6840,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Areia solta só serve para entupir bota. Dá um pouco de água e calor certo que ela para até flecha pesada."
 
 ## RUN-CRT-profetisa — Leitora de Vento Quente
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Conselheira de feira que observa o jeito da fumaça, a virada da brisa e o desenho da sombra na parede antes de avisar se vale sair de viagem.
 **Aparência:** Mulher magra de lenço terracota amarrado no queixo, manto de algodão listrado, punhado de conchinhas penduradas na cintura e mãos manchadas de fuligem clara.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6404,9 +6853,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O horizonte tá limpo demais pro gosto desse vento, cheirando a barro queimado. Se puder segurar a carga até amanhã, segura."
 
 ## RUN-CRT-voz-dos-reerguidos — Pregoeiro dos Canais
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Pregoeiro oficial que bate tambor pequeno em praça de oásis para anunciar canal novo, obra paga e decreto da capital.
 **Aparência:** Homem corado de barba curta preta, capa verde-musgo sem manga, cinto de sinos miúdos, cilindro de latão lacrado para leis e voz treinada de cais.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6416,9 +6866,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Atenção quem trabalha com pá e tijolo! A obra do canal sul abre amanhã cedo, com ração seca e jornal em cobre no fim do dia."
 
 ## RUN-CRT-fiandeira-baccai — Trançadeira da Gruta
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mulher deformada pelo mesmo ritual solar falho que vive numa lapa seca trançando mantos grossos que rebatem o sol forte.
 **Aparência:** Corpo baixo encurvado com dedos compridos e calejados, lenço cinza-azulado cobrindo metade do rosto, agulha curva de osso e cesta funda de fibras amarelas.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6428,9 +6879,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Paga na pedra e leva o manto dobrado. Não me pergunta de onde saiu a linha que eu também não pergunto do teu passado."
 
 ## RUN-CRT-naturalista-do-deserto — Ervanário do Chapadão
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Estudioso de mato seco que fareja raiz funda e observa folha torta para ensinar vila nova a cavar poço sem perder enxada.
 **Aparência:** Senhor simpático de chapéu de couro furado para ventilação, camisa de botões de madeira, pasta de tábuas amarradas para prensar broto e saco de cantis de barro.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6440,9 +6892,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quando essa moita vira toda para o lado da serra, tem água fria a menos de duas varas. O mato mente menos que vendedor de mapa."
 
 ## RUN-CRT-khahiri-o-aluno — Fadel, o Copista
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Estudante apressado da torre dos relógios que passa o dia copiando tábuas de maré e sonhando em botar a bota numa expedição longa.
 **Aparência:** Menino alto e desengonçado de avental cinza cheio de borrões de nanquim, cabelo raspado de lado, tinteiro pendurado no pescoço e tubo de cartas de papel sob o braço.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6452,9 +6905,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Já copiei o catálogo inteiro de sombra e hora pela terceira vez! Me solta uma semana na estrada que eu volto com mapa melhor que o velho."
 
 ## RUN-CRT-guardia-do-sacrario — Chaveira das Câmaras
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Chaveira rigorosa dos arquivos soterrados que exige assinatura na entrada, confere mochila na saída e impede roubo de placa gravada.
 **Aparência:** Mulher sisuda de colete de couro grosso azul-marinho, cinto largo cheio de chaves chatas de ferro, vara curta com ponta chata e cabelo preso em rede de barbante.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6464,9 +6918,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Bolsa fica no gancho de fora e nome vai inteiro na folha. Se passar o dedo na tábua sem luva de pano, não entra mais nem na calçada."
 
 ## RUN-CRT-conselheiros-devotos — Meirinhos da Cisterna
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Dupla de oficiais idosos que pesa grão na cisterna, marca audiência e cobra os mais novos para não bagunçar as contas da capital.
 **Aparência:** Dois anciãos miúdos de turbantes brancos simples, capas cinzas de gola vermelha, tábuas de cera amarradas no cinto e óculos de armação grossa de arame.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6476,9 +6931,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Cisterna cheia segura briga melhor que muralha nova. Primeiro a água nos bairros baixos, depois a gente conversa sobre festa na praça."
 
 ## RUN-CRT-embaixadora-dourada — Comissária das Tâmaras
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Comissária de comércio que cruza portos secos e cais vizinhos levando amostra de tâmara, barra de cobre e proposta de taxa justa.
 **Aparência:** Mulher esguia de túnica ocre com gola azul-escura, argolas discretas de cobre nos pulsos, bolsa rígida de couro marrom a tiracolo e carimbo de ferro no bolso.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6488,9 +6944,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Trago cobre limpo e tâmara fresca de primeira colheita. Tira essa taxa extra da balança que fechamos navio quinzenal hoje mesmo."
 
 ## RUN-CRT-cacadora-implacavel — Rastreadora de Frete
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Perseguidora paga por donos de comboio para alcançar ladrão de carga antes que os fardos sumam nas quebradas do deserto.
 **Aparência:** Mulher alta de trança presa sob boina de feltro cinza, gibão de couro batido cor de ferrugem, boleadeiras de chumbo presas no quadril e botas altas rachadas de sal.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6500,9 +6957,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Eles saíram com carroça pesada e pouco fôlego no calor. Segura o chá que antes da estrela da noite o frete tá de volta."
 
 ## RUN-CRT-preservacionista — Mestre de Mosaico
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Artífice paciente que junta caco de azulejo rachado, raspa crosta de sal e cataloga cerâmica antiga antes que o vento moa tudo em pó.
 **Aparência:** Homem barrigudo de camisa xadrez desbotada, boné de aba dobrada para trás, óculos de duas lentes articuladas e bandeja de lata cheia de pincéis de pelo duro e pote de breu claro.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6512,9 +6970,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ouro todo mundo derrete numa hora, mas esse risco na borda diz quanto custava o trigo há séculos. Tira o cotovelo daí que eu ainda colo."
 
 ## RUN-CRT-larapia-de-vekaura — Agarra-Bolsa do Telhado
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Punga ligeira dos mercados de Vekaura que corre pela beira dos toldos e transforma bolsa descuidada em pão quente antes do almoço.
 **Aparência:** Moça baixa de cabelo curto tingido de ruivo-escuro, calça folgada verde-limão, avental virado para trás com bolsos secretos e pulseiras de pano para não fazer tilintado.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6524,9 +6983,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Feira lotada não perdoa cordão frouxo no bolso. Pode conferir aí que eu deixei as chaves da casa e só levei o troco da cebola."
 
 ## RUN-CRT-errante-de-vekaura — Guia de Atalho Seco
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Andarilho discreto que sabe de cor cada passagem estreita entre os pátios de Vekaura e cobra barato para guiar forasteiro sem dar na vista.
 **Aparência:** Homem seco de colete cinza-chumbo por cima de camisa vermelha desbotada, chapéu de feltro surrado puxado sobre as orelhas, sandálias de pneu velho e uma bengala de bambu rachado.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6536,9 +6996,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Teu assunto com a guarda não me interessa. Põe duas moedas aqui, entra na sombra do toldo e não fala comigo até sair do portão."
 
 ## RUN-CRT-brutamontes-de-vekaura — Parrudo do Bazar
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-06`
 **Papel:** Vigia de porta de taverna e carregador de pipa pesada nos pátios mercantis de Vekaura, resolvendo confusão antes que vire prejuízo.
 **Aparência:** Gigante careca de bigode espesso em ferradura, bata branca sem manga manchada de vinho barato, faixa preta larga na barriga e um pedaço de cabo de âncora enrolado no antebraço.
+**Raça:** Penedão
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -6560,9 +7021,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Despenca em redemoinho estridente sobre um saco furado de cevada, bate carapaça contra lata vazia e foge quando o facho sobe.)"
 
 ## RUN-CRT-icone-decadente — Fidalgo de Renda Podre
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Antigo cortesão de salão que definhou na neblina fria e ainda repete elogios a si mesmo diante de bancos quebrados nos pátios de Helia.
 **Aparência:** Aparição alta e magra de peruca grisalha caída para o lado, gibão roxo com mangas puídas e renda amarelada de mofo, queixo trincado feito louça velha e um leque de ossinho sem metade das varetas.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -6572,9 +7034,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Repara no corte desta manga antes que o salitre termine o serviço. Já teve nobre empenhando navio inteiro só para entrar no meu baile."
 
 ## RUN-CRT-as-asas-e-a-onda — As Duas Vozes do Recife
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Dupla de vultos antigos que ronda os recifes de Helia atrás de náufrago perdido, um gritando do nevoeiro de cima e outro rindo da espuma embaixo.
 **Aparência:** Em cima plana um pássaro ossudo de asas cinzas feitas de madeira e pano podre; logo abaixo desliza uma silhueta baixa sem pernas, coberta de mexilhão e alga branca brilhando no frio.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -6584,9 +7047,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem escapa da prancha nestas pedras só escolhe o vento cortante ou a água parada. No fim da maré, o cais é o mesmo."
 
 ## RUN-CRT-mae-mascarada — Ama do Rosto de Gesso
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Figura quieta que vaga entre as paredes quebradas de Helia oferecendo repouso e colo falso a espíritos perdidos depois da tempestade.
 **Aparência:** Aparição comprida de xaile cinzento feito lona molhada, avental de cânhamo rasgado, rosto tampado por oval liso de gesso sem olhos nem boca e mãos enluvadas de azul-pálido.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -6620,9 +7084,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Varre três gavinhas cheias de espinho pelas frestas do píer, enrosca na perna de quem desceu do bote e puxa para a madeira molhada.)"
 
 ## RUN-CRT-soldada-camavorana — Sentinela sem Muralha
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Guerreira morta presa ao hábito de um reino que já virou pó, ainda cobrando senha na frente de um portão sem muro nem telhado.
 **Aparência:** Mulher pálida de cabelo cortado reto, peitoral azul-escuro riscado de salitre, lança curta de ponta quebrada e capa ocre desfiada na barra até virar fiapo.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -6644,9 +7109,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Dá dois puxões firmes na linha do anzol, cospe uma tampinha de cortiça no joelho do pescador e desaparece na espuma.)"
 
 ## RUN-CRT-donzelas-das-algas — Trio da Tigela Verde
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Trio de moradoras baixinhas cantoras que raspa alga doce na maré baixa e serve caldo quente em tigela de barro na beira da ponte.
 **Aparência:** Três baixinhas rechonchudas de botas de borracha amarela, saia xadrez verde-escuro, lenço florido na cabeça e cestos pingando salmoura nos cotovelos.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6656,9 +7122,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Caldo verde bem temperado para tirar a friagem da costela! Se não gostar da primeira colherada, devolve a tigela vazia que não cobramos."
 
 ## RUN-CRT-o-arsenal — O Balaio de Ferro
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Veterano baixinho viciado em engenhoca estranha que anda carregando ferragem para dez ofícios pendurada num balaio nas costas.
 **Aparência:** Morador atarracado de costeletas ruivas, óculos tortos com fita isolante, casacão azul-petróleo cheio de ganchos e um balaio de vime transbordando de apitos, molas, estilingues e frigideira de ferro.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6668,9 +7135,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quer destravar baú ou espantar gaivota teimosa? Fica quieto aí que eu tenho um abridor a mola aqui no fundo."
 
 ## RUN-CRT-empilhadores-de-pedras — Dupla do Calhau Torto
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Dupla teimosa de pedreiros baixinhos que empilha calhau torto para fazer ponte de atalho e mirante capenga perto das clareiras.
 **Aparência:** Dois irmãos miúdos de calça jeans cheia de joelheira de couro, chapéu de lata amassado, carrinho de mão pintado de vermelho e mãos vermelhas de tanto carregar seixo.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6680,9 +7148,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não caiu por estar torta, caiu porque alguém pisou forte demais na grama! Me passa aquela lasca cinza que agora segura vento."
 
 ## RUN-CRT-treinador-de-tubaroes — Amansador de Cação
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Adestrador abusado das enseadas baixas que joga sardinha na boca de cação pequeno e cobra ingresso barato para mostrar salto no píer.
 **Aparência:** Homem miúdo de macacão cinza encharcado até o joelho, botinas furadas para sair água, chapéu de palha sem aba traseira, tineta de folha com peixe miúdo e cordão de nó marinheiro no pescoço.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6692,9 +7161,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Chega perto que ele tá de barriga cheia! Só não enfia a mão dentro da bacia de sardinha que ele confunde dedo com isca."
 
 ## RUN-CRT-cavaleiro-pomposo — Ginete do Bode Enfeitado
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Fanfarrão baixinho metido a nobre que ronda as pontes montado num bode de coleira enfeitada exigindo cumprimento de todo mundo.
 **Aparência:** Baixinho esbelto de capa roxa com barra de algodão branco, panela de cobre polida usada como capacete, pena azul espetada de lado e cabo de vassoura embrulhado em papel laminado.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6716,9 +7186,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Boia encostado no degrau do píer, engole meia broa de milho sem mastigar e afunda soltando três bolhas gordas.)"
 
 ## RUN-CRT-granadeiro-bronco — Fogueteiro de Quintal
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Fogueteiro maluco de quintal que mistura pólvora grossa, papelão e apito de lata para soltar rojão torto atrás da Árvore-Mãe.
 **Aparência:** Morador baixinho de cabelo espetado cinza de fumaça, camisão de flanela azul com furo de brasa, cinto de lata carregando canudos pintados e protetor de orelha feito de pano amarrado.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6728,9 +7199,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Agora eu cortei a pólvora pela metade, palavra! Só encosta atrás da pedra grande que o último estourou a lata de lixo."
 
 ## RUN-CRT-punho-de-trovao — Faísca do Tablado
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Brigão baixinho de cais que treina soco em poste molhado na chuvarada e vive chamando marujo grandão para tirar teima no tablado.
 **Aparência:** Lutador pequeno de peito largo, calção azul-escuro com cordão vermelho, faixas de pano encardido enroladas até o cotovelo e brincos grossos de lata batida.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6740,9 +7212,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Altura só serve para balançar mais quando o vento bate. Sobe no tablado sem bota que eu te mostro o peso da maré curta."
 
 ## RUN-CRT-conquiliologista — Catadora de Búzios
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Pesquisadora miúda de praia escondida que junta búzio rachado, madrepérola e espiral rara para trocar por história de convés e cravo-da-índia.
 **Aparência:** Baixinha de cabelo castanho preso com pente de tartaruga, capote impermeável mostarda, sacola de rede cheia de concha úmida e lupa redonda pendurada num barbante encerado.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6764,9 +7237,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Estica os fios lilases na sombra úmida, encosta de leve na palma parada e ronrona baixo feito chaleira quente.)"
 
 ## RUN-CRT-monja-dos-ventos — Eremita das Fitas
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Vigia sossegada dos galhos mais altos da Árvore-Mãe que observa nuvem corrida e fitinha de pano para avisar se vale soltar pano no mar.
 **Aparência:** Moradora baixinha de calça larga bege, jaqueta de pano cru abotoada até o pescoço, leque dobrável de madeira clara preso na faixa e fitas vermelhas amarradas no punho.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6776,9 +7250,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Brigar com ventania só rasga vela e azeda o humor da tripulação. Descansa até o cair da tarde que a brisa faz o serviço sozinha."
 
 ## RUN-CRT-alfaiate-esnobe — Tesoura de Nariz Alto
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Mestre de costura exigente da vila central que avalia barra de calça de cima a baixo antes de decidir se vale pegar a tesoura.
 **Aparência:** Baixinho impecável de bigode encerado para cima, colete listrado preto e prata, fita métrica enrolada no punho esquerdo, dedal de prata no polegar e monóculo sem cordão.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6788,9 +7263,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem pregou essa gola devia remar sem luva por um mês inteiro. Sobe no banquinho reto que eu tiro essa vergonha antes do anoitecer."
 
 ## RUN-CRT-guerreira-do-tornado — Bela Brisalta
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Vigia ágil das passarelas suspensas que levanta lufadas curtas para saltar entre galhos e espantar bichos saqueadores das caravanas do cais.
 **Aparência:** Moça miúda de calça de lona bege dobrada na canela, jaqueta de oleado verde-musgo, trança lateral amarrada com barbante de pesca e um varejão de bambu curvo apoiado no ombro.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6800,9 +7276,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A ponte baixa cedeu com a chuva de ontem, então o atalho agora é pelo alto. Segura o chapéu que eu abro a corrente."
 
 ## RUN-CRT-yordle-palestrinha — Amadeu Palpite
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Palpiteiro de praça que para qualquer serviço do trapiche para corrigir bússolas, receita de caldeirada e amarração de cabo alheia.
 **Aparência:** Sujeito baixinho de suspensório bordô sobre camisa xadrez desbotada, monóculo preso numa correntinha de lata e pasta de couro entupida de cartas dobradas torto.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6812,9 +7289,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Esse laço aí é nó de varal, não segura escaler nem em marola de tanque. Me passa a corda antes que o barco vá passear sozinho."
 
 ## RUN-CRT-ava-dedicada — Tainá Fita-Verde
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Mateira madrugadora que confere sinalizadores de trilha, recolhe gravetos secos e desentope valas antes do primeiro sino da manhã.
 **Aparência:** Garota compacta de capa impermeável mostarda, boné de pano surrado costurado com botõezinhos de osso, bornal de sarja cheio de giz e apito de bambu no pescoço.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6824,9 +7302,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Já pintei três setas brancas até o riacho fundo e sequei as tábuas da passarela. Se o fardo pesar, divide metade aqui comigo."
 
 ## RUN-CRT-quimica-criativa — Bia Resina
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Misturadeira curiosa que ferve resina, pó de concha e erva amarga para inventar verniz que repele craca e cola de secagem rápida.
 **Aparência:** Artesã miúda de macacão cinza queimado de sal, luvas grossas de couro de arraia, turbante de pano enrolado na testa e três cabacinhas tampadas com rolha no cinto.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6848,9 +7327,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Cutuca a tampa da marmita com o focinho úmido, dá um giro curto na tábua e senta firme esperando o pedaço de peixe assado.)"
 
 ## RUN-CRT-sentinato-arruaceiro — Tonico Caneca-Torta
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Encrenqueiro de palmo e meio que procura mesa cheia de estivadores altos para apostar queda de braço e testar a grossura do próprio boné.
 **Aparência:** Baixote largo de ombros, colete de brim sem mangas, barba curta cor de cobre cheia de sal, lenço no pescoço e tigela de barro lascada sempre perto do cotovelo.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6860,9 +7340,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tão achando que o banco é alto demais pra mim? Sobe logo a guarda que eu abaixo esse queixo na primeira rodada."
 
 ## RUN-CRT-promoter-da-arena — Gervásio Pregão
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Vendedor de rifa e apresentador de desafio que transforma qualquer briga boba de oficina em espetáculo cobrado por cabeça na praça.
 **Aparência:** Compadre baixinho de jaleco de listra azul e branca, chapéu de palha com fita vermelha torta e uma corneta de casco de búzio encastoado em latão a tiracolo.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6872,9 +7353,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Encosta na corda que o combate já vai abrir! Quem derrubar o balde de água primeiro sai com meio tonel de melaço e duas moedas."
 
 ## RUN-CRT-acolito-bulboscuro — Justino Orvalho
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Jardineiro do turno da noite que rega bulbos fosforescentes em canteiros úmidos e fecha a cara quando passa batucada na viela.
 **Aparência:** Velho miúdo de capa de estopa tingida de ameixa, tamancos de madeira para não sujar a terra, lanterna apagada no cinto e mãos curtas marcadas de húmus.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6884,9 +7366,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Apaga esse lampião e anda na ponta do tamanco. Essas raízes fecham a flor por três dias só de ouvir um berro no portão."
 
 ## RUN-CRT-tenor-do-terror — Serafim Goela-Alta
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Cantador dramático de escadaria que ensaia notas arrastadas na madrugada, acordando cães do cais e tirando gaivotas do beiral.
 **Aparência:** Figura baixinha de sobrecasaca verde-escuro com botões de latão desalinhados, cachecol grosso de lã cinza e caderno de letras pingado de vela dobrado na cintura.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6896,9 +7379,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Escutem o lamento da maré seca! Abaixa essa vassoura da janela que eu nem entrei na parte em que o farol apaga!"
 
 ## RUN-CRT-catalisador-desequilibrado — Mirela Curto-Fio
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Engenheira de fio desencapado que entope lampiões de oficina com carga extra só para ver se o vidro aguenta sem estourar.
 **Aparência:** Jovem baixinha de cabelo liso cortado desigual pela faísca, calça de algodão marrom presa com barbante, braçadeiras de sola grossa e um tambor de cobre zumbindo amarrado ao quadril.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6908,9 +7392,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Esse formigamento no dedo passa depois do almoço! Segura o grampo de cobre só até eu fechar o arco nessa mola."
 
 ## RUN-CRT-escoteiro-bombado — Valdemar Fardo-Duro
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Instrutor de marcha que dobra o peso das próprias mochilas para provar aos novatos que subir barranco com saco cheio vira hábito.
 **Aparência:** Homem miúdo e quadrado de regata branca listrada de sal, boina verde costurada sob o queixo, cinto largo de lona e um rolo grosso de amarra apoiado em cada ombro.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6920,9 +7405,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Mais quinze voltas na rampa antes de abrir a panela! Quem aguenta fardo seco na subida não chora no turno de remo."
 
 ## RUN-CRT-feiticeiro-fastidioso — Isidoro Mata-Borrão
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Arquivista chato das prateleiras altas que passa o dia revisando receitas de portal e perseguindo quem dobra canto de folha velha.
 **Aparência:** Velhinho encurvado de avental azul-acinzentado com bolsos numerados, cavanhaque ralo amarelado, óculos de aro quadrado e uma régua de ébano fina atravessada na gola.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6932,9 +7418,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Trocou o acento da segunda linha e o bule já está coaxando no balcão. Copia direito antes de tentar abrir outro portal."
 
 ## RUN-CRT-fuzinusculos — Bateria de Caroço
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: S · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: S · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Quinteto mirim de atiradores de estilingue e baga seca que patrulha pomares da vila contra graúnas ladras e invasores de cerca.
 **Aparência:** Cinco pequenos com blusões de sarja ferrugem, chapéus de aba curta marcados com galhinhos, sacolas de seixo liso a tiracolo e botas amarradas com tiras de couro cru.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6956,9 +7443,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Deita a pança verde bem no meio da valeta, ignora as palmas apressadas do carroceiro e segue comendo musgo sem virar a cabeça.)"
 
 ## RUN-CRT-yordle-explorador — Gaspar Enseada
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Desenhista de carta marítima que atravessa atalhos levando panela furada, compasso de latão e tinteiro para rabiscar enseada sem nome.
 **Aparência:** Baixote magro de poncho xadrez esfarrapado na barra, sandália de couro reforçada, chapéu de palha preso com cordão de vela e um tubo de mapa tampado com cortiça nas costas.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6968,9 +7456,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ninguém aqui se perdeu, a gente só achou uma baía que o mapa velho esqueceu de desenhar! Marca aquele morro que ele vira baliza."
 
 ## RUN-CRT-alpinista-erudito — Juvenal Cascalho
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Estudioso de pedra e encosta que escala paredão liso levando livro grosso na sacola só para conferir se o autor nunca pisou lá.
 **Aparência:** Ancião miúdo de suéter de lã ocre, cinto cheio de ganchos de ferro fosco, óculos redondos presos atrás da nuca e martelinho de geólogo amarrado no pulso.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6980,9 +7469,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Olha esse risco cinza correndo de lado! O livro velho jurava que só nascia no frio do norte, mas a pedra não costuma mentir."
 
 ## RUN-CRT-prefeito-de-bandopolis — Aureliano Carimbo
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Gestor paciente que tenta manter feira, balsa, ponte e passagem funcionando sem deixar nenhum reclamante sair sem protocolo carimbado.
 **Aparência:** Homem miúdo e corado de colete verde-oliva com botões de madrepérola, quepe simples de feltro, mangas arregaçadas e bolsa de carteiro pesada de ofícios.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -6992,9 +7482,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Alvará da barraca assinado! Só não amarra o toldo na corda da balsa que ontem o vento levou duas caixas de tomate pro rio."
 
 ## RUN-CRT-tropa — Os Quatro de Amarra
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Equipe fechada de quatro carregadores e escoltas que topa faxina de trilha, resgate de barco encalhado e vigia noturna sempre em conjunto.
 **Aparência:** Quatro baixinhos com camisolas cinza e faixa laranja no braço esquerdo, mocó de viagem igual nas costas e rolos de sisal e pá curta divididos entre eles.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7004,9 +7495,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Dois puxam na frente e dois seguram a popa seca! Solta só depois do apito que ninguém aqui volta pro porto com tornozelo torcido."
 
 ## RUN-CRT-capitao-yordle — Silvana Baixio
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Mestra de chalupa que lê banco de areia pelo cheiro da espuma e encosta bote em mangue onde fragata alta encalha sem saída.
 **Aparência:** Mulher miúda de capa de encerado azul-marinho gasta nos ombros, calça arregaçada com canela manchada de sal, boina de lã presa por broche e cachimbo vazio no canto da boca.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7016,9 +7508,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quilha rasa pula por cima do banco de areia sem nem raspar a tinta! Pula logo pra bordo que a maré não espera despedida."
 
 ## RUN-CRT-yordle-novato — Lino Balde-Novo
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Calouro ansioso na primeira ronda que amarra panela demais na mochila e repete cada ordem em voz alta para ter certeza que ouviu.
 **Aparência:** Rapaz miúdo de blusão novo de sarja bege com dobra demais na manga, chapéu duro apertando a orelha, remo curto usado de bastão e bolsa de pano estufada.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7028,9 +7521,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tô pronto pro serviço! Trouxe barbante grosso, duas pederneiras e quatro pães sovados caso a gente perca a hora da janta."
 
 ## RUN-CRT-rissu-a-tempestade-silenciosa — Meire Passo-Mudo
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Guardiã calada dos atalhos isolados que despacha batedor curioso sem tocar sino e sem acordar quem dorme nas casas de cima.
 **Aparência:** Mulher esguia e baixa de túnica cor de chumbo amarrada por faixa cinza, calçados de pano macio sem barulho, cabelo curto preso atrás e um bastão de duas pontas desmontável.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7040,9 +7534,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não gasta vela acordando a praça por dois intrometidos. Eles já levaram o recado e estão remando pro outro lado do canal."
 
 ## RUN-CRT-mandante-da-arena — Iracema do Gongo
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Árbitra casca-grossa das lutas de feira que confere fivela, separa brigão metido a malandro e não libera bolsa sem luta limpa.
 **Aparência:** Senhora baixa de ombro reto, colete de couro curtido escuro, braçadeiras de latão riscado, lenço branco no bolso e um gongo de mão com batedor de madeira dura.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7052,9 +7547,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Nada de dedada no olho nem areia na bota! Quem furar a regra perde o prêmio e ainda esfrega o tablado antes de ir embora."
 
 ## RUN-CRT-chapa-quente — Nicanor do Fole
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Ferreiro azedo de oficina apertada que deixa barra em brasa num piscar de olhos e fecha a cara se entrar vento pela fresta.
 **Aparência:** Homem baixinho de tronco largo, avental de lona pesada furado de centelha, cabelo cinzento raspado curto, lenço úmido no pescoço e um par de tenazes longas.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7064,9 +7560,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Bate essa porta antes que o vento mate a brasa! Larga o machado aí no cepo que antes do café esfriar eu entrego o fio pronto."
 
 ## RUN-CRT-gambiarreiros — Arame e Cunha
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Dupla de sucateiros sem frescura que remenda telhado, eixo de carroça e leme rachado só com lata velha e prego entortado.
 **Aparência:** Dois baixinhos de camisa rasgada nas mangas e cara riscada de graxa, um arrastando balde de rebite gasto e o outro equilibrando tábua curta e serrote banguela.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7076,9 +7573,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Beleza não paga frete, mas isso aí aguenta três temporais! Só evita encostar o ombro nessa tábua do canto esquerdo."
 
 ## RUN-CRT-escudeira-yordle — Soraia Broquel
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Escolta jovem e certinha que engraxa correias, apara ponteira de lança e treina parada de escudo atrás do galpão de carga.
 **Aparência:** Moça baixa de túnica verde-claro bem passada, braçadeira simples de couro, escudo redondo de carvalho reforçado com ferro e cabelo curto preso por tira de algodão.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7088,9 +7586,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Já limpei as selas, conferi as fivelas e afiei duas lanças. Se sobrar vaga na escolta da balsa hoje, meu nome já tá na lista."
 
 ## RUN-CRT-pintora-de-bandopolis — Zuleica Ocre
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Pintora de muro e proa que colore fachadas de loja, placas de trapiche e borda de escaler com tinta moída de flor e terra.
 **Aparência:** Moça baixinha de avental branco todo pintado de azul-cobalto e tijolo, lenço laranja no cabelo crespo, balde de barro com alça de corda e três trinchas secas no bolso traseiro.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7100,9 +7599,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Essa parede desbotada tá espantando freguês desde a cheia passada. Me arranja duas latas de água limpa que eu devolvo esse cais vivo até o jantar."
 
 ## RUN-CRT-maga-dos-espelhos — Lavínia do Azougue
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Ilusionista sapeca que brinca com vidro polido e poça parada para despistar perseguidor teimoso e arrancar risada na feira.
 **Aparência:** Senhorita miúda de casaco de linho verde-água bordado com cacos de concha prateada, tranças curtas presas com anéis de cobre e um caco redondo de espelho girando entre os dedos.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7112,9 +7612,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tá olhando pra cópia da barraca de peixe, marujo. Vira devagar pra direita se quiser conversar com quem segura a chave."
 
 ## RUN-CRT-viajantes-aborrecidos — Orestes e Mafalda
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Casal de passageiros que rodou tanta enseada por portal que agora bota defeito na brisa, no pão e na fila de qualquer embarque.
 **Aparência:** Dois senhores baixinhos de camisas floridas gastas pelo sol, óculos escuros de aro torto, chinelo de sola grossa e malas abarrotadas de canga e bugiganga amarradas com barbante.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7124,9 +7625,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Até que o píer tá limpo, mas o camarão da outra enseada vinha mais crocante. Anda logo com essa mala que meu joelho já avisou chuva."
 
 ## RUN-CRT-monge-da-brasa — Tibúrcio Borralho
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Vigia de fogueira comunitária que enxuga bota molhada de viajante perdido e mantém braseiros acesos nas torres de vigia das copas.
 **Aparência:** Homem miúdo de túnica de algodão cru com barra queimada, faixa parda no pescoço, sandálias de corda e uma pá longa de ferreiro com a ponta ainda fumegando.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7136,9 +7638,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Encosta esse pé encharcado perto do tijolo quente antes de seguir caminho. Frio subindo pela canela derruba viajante antes da fome."
 
 ## RUN-CRT-lider-nakotak — Aldo da Geada
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Ancião respeitado do inverno que reparte carne de caça em partes justas e apazigua discussão de bando sem precisar levantar a voz.
 **Aparência:** Baixote parrudo de manto de lã de carneiro manchado de fuligem, gorro grosso sem adorno, barba cinzenta trançada em duas pontas e cajado de freixo liso com ponteira de osso.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7148,9 +7651,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem sai sozinho no vento branco acaba sem couro e sem lenha. Divide o peso da carga agora que o frio não perdoa orgulho."
 
 ## RUN-CRT-soldada-de-bandopolis — Heloísa Passarela
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Guarda de passarela que confere fardo suspeito, despacha bicho solto da estrada e mantém o posto enxuto de sol a chuva.
 **Aparência:** Mulher compacta de jaleco azul-petróleo bem abotoado, quepe de lona impermeável, botas de borracha limpa e uma alabarda curta apoiada na dobra do braço.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7160,9 +7664,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Bom dia! Se tem pólvora seca ou cabra solta dentro desse saco, encosta na fila da direita que eu confiro em meio minuto."
 
 ## RUN-CRT-desbravador-yordle — Jairo do Cipó
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Mateiro de picada fechada que corta cipó, deixa risco branco na casca das árvores e testa cabo de travessia antes de chamar a fila.
 **Aparência:** Homem miúdo e magro de camisa de manga curta cor de barro, chapéu de feltro dobrado na frente, cinto com podão curvo e perneiras de pano amarradas contra carrapato.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7172,9 +7677,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A tábua do meio aguenta três juntos, já pulei em cima duas vezes! Só evita olhar pro barranco se o estômago estiver vazio."
 
 ## RUN-CRT-bardos-barulhentos — Trio Fole-Solto
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Trio andante de bodega que transforma trapiche deserto em forró de madrugada com viola de caixa, zabumba e fole gasto.
 **Aparência:** Três baixinhos com camisas de estampa trocada, lenço no bolso do peito, sapato batido de tanto dançar e instrumentos amarrados com barbante encerado e fita colorida.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7208,9 +7714,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Atenção, bancada! No canto direito entra o invicto — ou quase isso — sujeito que acabou de enroscar a bota na própria corda!"
 
 ## RUN-CRT-gemeos-bombardeiros — Nico e Nando Estopim
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Irmãos inseparáveis de estalo e pavio que enrolam sinalizador de socorro, bombinha de festa e fumaça cor de barro para navios.
 **Aparência:** Dois baixinhos iguaizinhos de barba rala chamuscada na ponta, camisa xadrez enrolada acima do cotovelo, bolsos estufados de cartucho de papel pardo e luva de tecido grosso.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7220,9 +7727,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O verde pede socorro no nevoeiro e o amarelo só faz zoeira! Espera... ou era ao contrário? Testa ali atrás do barracão!"
 
 ## RUN-CRT-inspetor-de-seguranca — Prudêncio Prancheta
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Fiscal ranzinza das bancadas que percorre forja e doca anotando vazamento de óleo, escada podre e barril encostado em brasa.
 **Aparência:** Sujeito baixo e magricela de paletó cinza-claro impecável, elmo redondo de cortiça reforçada com lata, prancheta enorme amarrada ao braço e apito de lata polida na lapela.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7232,9 +7740,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Caldeira sem válvula de respiro ao lado de lata de breu. Tá interditada agora mesmo até alguém me mostrar o extintor cheio."
 
 ## RUN-CRT-ferreiro-yordle — Eulálio Marreta
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Ferreiro veterano de bigorna baixa que bate tacho grosso, ferradura pequena e lâmina leve sob medida na oficina ao lado da praça.
 **Aparência:** Ancião baixote de braços grossos e queimados de fagulha, bata de sola preta com bolsos de rebite, barba branca presa com elástico e martelo curto de cabo polido.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7244,9 +7753,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Lâmina boa não tem que pesar feito âncora. Segura esse punho direito e sente como o peso descansa no pulso."
 
 ## RUN-CRT-vigia-marai — Maitê Quebra-Onda
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-04`
 **Papel:** Patrulheira das águas rasas que acompanha passagem de cardume, aponta recife escondido e vigia casco suspeito antes de entrar na enseada.
 **Aparência:** Nadadora esguia de escamas verde-oliva opacas, faixa de algodão branco no antebraço, cabelo castanho trançado curto contra a nuca e arpão leve de madeira de deriva.
+**Raça:** Guelreiro
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -7256,9 +7766,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Duas embarcações de quilha pesada cruzaram fora da boia antes do galo cantar. Avisa o trapiche antes que joguem ferro no canal."
 
 ## RUN-CRT-aventureiro-saltareias — Dário Praia-Seca
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-04`
 **Papel:** Curioso das marés baixas que sobe no tablado dos portos para trocar concha rara por carta de estrada, botão de lata e caso de terra firme.
 **Aparência:** Jovem anfíbio de pele azul-acinzentada, barbatanas curtas manchadas de ocre nas pernas, bolsa de bexiga de peixe amarrada no peito e sorriso aberto diante de qualquer vitrine.
+**Raça:** Guelreiro
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -7268,9 +7779,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Como é que vocês andam nesse assoalho seco o dia todo sem cair? Troco três pérolas tortas por esse chapéu de palha!"
 
 ## RUN-CRT-avatar-das-mares — Miriam da Bonança
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-04`
 **Papel:** Condutora das correntes dos baixios que abranda vagalhão para canoa de pesca e empurra invasor teimoso de volta pra maré aberta.
 **Aparência:** Senhora anfíbia de escamas cor de estanho claro, manto fino de fios de alga trançados nos ombros e vara curva de osso de baleia gotejando salmoura fria.
+**Raça:** Guelreiro
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -7280,9 +7792,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Água salgada respeita quem rema sem afobação. Mantém a proa na faixa verde-clara que a corrente segura o bote no prumo."
 
 ## RUN-CRT-guarda-abissal — Válter Carapaça
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-04`
 **Papel:** Sentinela parrudo das cavernas fundas que fecha a boca das grutas contra pescador predador e mergulhador atrás de saque.
 **Aparência:** Guerreiro anfíbio de ombro largo, escamas cinza-grafite grossas, peitoral costurado de placa de lagosta velha e tridente de ferro enferrujado preso com tira de couro cru.
+**Raça:** Guelreiro
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -7292,9 +7805,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vocês desceram sem convite e fora da linha da boia. Puxa a corda do sino agora antes que eu resolva cortar o cabo."
 
 ## RUN-CRT-grande-mae-marai — Jurema do Coral
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-04`
 **Papel:** Anciã respeitada das aldeias de recife que preserva mapa de correnteza antiga e aconselha quem sobe à superfície pela primeira vez.
 **Aparência:** Idosa anfíbia de escamas prateadas gastas, xale de rede miúda cheia de búzios pequenos, dedos nodosos e olhos serenos de quem já leu muita maré ruim.
+**Raça:** Guelreiro
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -7316,9 +7830,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Dá duas batidas secas no bordo do bote, sopra um jato curto de espuma pelo focinho e abre caminho para o canal mais fundo.)"
 
 ## RUN-CRT-cantora-marai — Noemi do Rochedo
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-04`
 **Papel:** Cantora de nevoeiro que usa versos compridos para afastar cardume de arpão e guiar canoa perdida de volta pro canal seguro.
 **Aparência:** Jovem anfíbia de escamas cor de marfim, bracelete fino de concha de ostra, faixa cinza cruzada no peito e braços sempre abertos acompanhando a subida da maré.
+**Raça:** Guelreiro
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -7340,9 +7855,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Descola a cintura da encosta com um estalo seco de cal, engole o clarão do feitiço no peito e fecha a garganta do vale inteiro.)"
 
 ## RUN-CRT-escultora-de-durand — Alzira da Cantaria
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mestra canteira da oficina de rocha branca que desbasta relevo, friso e peça de guardião seguindo os riscados antigos do galpão.
 **Aparência:** Mulher madura de jaleco de sarja cru manchado de pó fino, luva de couro virado só na mão esquerda, cabelo castanho preso num coque baixo e um cinzel de aço cego preso no bolso.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -7364,9 +7880,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Solta o beiral num arranhão de pedra, corta o pátio em rasante silencioso e pousa bem entre o bruxo e a tranca do portão.)"
 
 ## RUN-CRT-pupila-de-durand — Rebeca Esquadro
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Aprendiz apressada do pátio de escultura que varre lasca, afia ponta de cinzel e risca asa no papel toda vez que para pro almoço.
 **Aparência:** Moça de rosto sardento pintado de branco do pó de pedra, jardineira de brim cinza com dobra na barra, lápis de carpinteiro atrás da orelha e maço pequeno pendurado no cós.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -7388,9 +7905,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Viga mal escorada cede na primeira chuva forte e joga a platibanda na rua. Calça essa base hoje que a pedra não perdoa preguiça."
 
 ## RUN-CRT-xama-trevoguari — Ragni Turfa-Mansa
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Parteira, benzedeira de friagem e guia de pasto nas costas geladas; fareja o dia em que o gelo da lagoa racha e tira rebanho e barco antes do prejuízo.
 **Aparência:** Mulher atarracada de trança grossa ruivo-grisalha, casacão de couro de foca tingido de ocre, botina de sola pregada e um cesto de turfa seca amarrado nas costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -7400,9 +7918,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A crosta do riacho tá fina demais pro trenó hoje. Passa o sal na carne aqui perto do fogo antes que o vento feche a boca da baía."
 
 ## RUN-CRT-xama-mamute — Torben Pata-Larga
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Tocador de grande porte que guia manadas peludas pelas gargantas de vento na virada do frio, abrindo rastro na neve dura para que ninguém fique pra trás.
 **Aparência:** Homem calvo de peito largo, aventalão de lona encerada sobre colete de lã crua, cordas de cânhamo enroladas nos ombros e um gancho de madeira de lei com ponta chata.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -7412,9 +7931,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Para o barco de carga do lado de lá do barranco até o último bezerro descer. Quem buzinou na descida passada passou a noite desenterrando caixa."
 
 ## RUN-CRT-errante-vulpina — Kelda Passo-Rente
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Caçadora de trilha e correio informal que leva sal, linha grossa e aviso de emboscada entre portos isolados que ficam semanas sem ver vela.
 **Aparência:** Moça magra de rosto sardento e cabelo preto bem curto, parka de pano cinza com remendo azul no cotovelo, raquetes de neve presas na mochila e cantil de lata amassado.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -7424,9 +7944,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tem fumaça de lenha verde atrás do morro onde não mora pescador nenhum. Se vocês subirem pela crista, eu troco esse atalho por duas galinhas salgadas."
 
 ## RUN-CRT-ossividente — Velho Uffe Talo-Seco
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Adivinho velho das docas de pedra que lê rachaduras em vértebras de bacalhau e talos secos para apontar maré ruim antes de os botes saírem.
 **Aparência:** Homem curvado de bigode branco amarelado pela fumaça, gibão de pele de carneiro virada para fora, cinto de tiras velhas e um caneco de chifre rachado onde chacoalha espinhas.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -7436,9 +7957,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Três espinhas apontaram pra boca do fiorde e uma caiu de lado. Soltem as redes só se quiserem pescar gelo solto até amanhã."
 
 ## RUN-CRT-orador-das-presas — Arne Conta-Rastro
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Juiz de fogueira e contador de causos que cobra das novas gerações a regra velha: tirar da mata só o que a barriga e a salga dão conta de levar.
 **Aparência:** Homem corpulento de cabelo ruivo aparado rente, camisa grossa listrada sob colete de couro curtido, brinco de ferro na orelha esquerda e uma tabuinha entalhada presa no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -7448,9 +7970,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quer levar três focas inteiras pro seu convés? Então me diz primeiro quem vai raspar o sebo antes que o barril azede."
 
 ## RUN-CRT-vidente-hyara — Maren Lua-Turva
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Olheira de tempo e navegadora de neve que mede o cheiro da geada e a cor da lua para marcar o melhor abrigo antes do vento virar faca.
 **Aparência:** Mulher enxuta de pele morena queimada de frio, cabelo castanho em duas tranças finas, blusão de tecido azul-ferrugem e uma vareta de bronze com fita amarrada na ponta.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -7460,9 +7983,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quando o halo da lua fecha amarelado desse jeito, a lona não aguenta a madrugada aberta. Puxem os botes pra trás da pedra ou amanhecem sem vela."
 
 ## RUN-CRT-ira-de-freljord — Kjell Quebra-Estaca
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Arrombador de paliçadas que comanda ataques relâmpago contra guarnições estrangeiras antes que firmem estaca e arrecadem imposto na costa fria.
 **Aparência:** Sujeito baixo e maciço de nariz quebrado duas vezes, jaquetão de lona alcatroada sem mangas, braçadeira de corrente soldada e uma marreta de ferro chato às costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -7472,9 +7996,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Trouxeram prego novo pra levantar trapiche na nossa praia? Ótimo, deixa aí que dá lenha boa pra esquentar o guisado da noite."
 
 ## RUN-CRT-guardia-do-arvoredo — Kiyomi Guarda-Cedro
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Fiscal rústica de mata e cabeceira de rio que poda árvore doente, desentope mina d'água e bota pra correr lenhador que chega sem licença do conselho local.
 **Aparência:** Mulher madura de coque baixo espetado com dois gravetos, calça larga de algodão terracota, botas de borracha grossa de mangue e um podão curto pendurado no quadril.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -7484,9 +8009,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Galho seco no chão você carrega à vontade pro fogão do barco. Se o ferro encostar em cedro vivo, eu corto a corda da sua mula."
 
 ## RUN-CRT-ancestral-sem-rumo — Tadao Sem Pouso
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Presença antiga presa às pedras do vale que assusta batedor imprudente com o barulho das sandálias, mas sempre mostra o vau certo a quem pede com jeito.
 **Aparência:** Homem magérrimo e encurvado de pele cor de sal, quimono de linho desbotado em ocre, chapéu de palha rasgado e um pedaço de corda de sino amarrado no pulso.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -7496,9 +8022,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A pinguela caiu antes mesmo de você aprender a nadar, moço. Desce vinte passos e pisa nas pedras lisas que a água só bate no tornozelo."
 
 ## RUN-CRT-cantaventos — Haruka Sopra-Brisa
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mensageira musical que sobe de balsa em balsa nos vales úmidos tocando apitos de junco afinados para avisar de chuva, imposto ou barcaça chegando.
 **Aparência:** Jovem baixinha de trança lateral presa com fita amarela, túnica curta de algodão azul-claro com bolso frontal, chapéu de lona leve e um molho de apitos de bambu pendurado no pescoço.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -7508,9 +8035,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Dois silvos curtos é balsa de sal subindo o rio; três compridos é patrulha cobrando pedágio. Decora logo que hoje não tá dando pra esquecer."
 
 ## RUN-CRT-matriarca-caudamanto — Avó Tomoe, Guarda-Rio
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Chefona de uma comunidade de sangue misto da beira da mata que recolhe menino perdido e negocia com os pescadores onde cada um pode armar laço e rede.
 **Aparência:** Senhora firme de ombros largos, cabelo grisalho tosado curto, avental de pano cru sobre calça marrom dobrada na canela e um bracelete grosso de osso polido no pulso direito.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -7520,9 +8048,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O peixe do lado de lá do junco é da sua vila, o de cá é nosso. Passa a rede pra trás da estaca e a gente continua bom vizinho."
 
 ## RUN-CRT-os-lamentados — Retirantes da Serra Baixa
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Famílias inteiras tangidas da própria roça pela guerra que seguem de trapiche em trapiche oferecendo braço firme pra remendar cerca em troca de um prato e teto seco.
 **Aparência:** Grupo pequeno de homens e mulheres de chapéu furado, camisa de saco costurada, panelas de ferro amarradas nos ombros e crianças carregando cestos de pano.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -7532,9 +8061,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A gente capina quintal, calafeta barco pequeno e conserta telha solta. Só não deixa as crianças dormirem no relento com esse sereno frio."
 
 ## RUN-CRT-camphor-a-duvida — Calisto, o Engana-Trilha
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Assombração tagarela dos desvios de serra que aparece na hora da câimbra e do cansaço para oferecer desculpa pronta a quem pensa em desistir da subida.
 **Aparência:** Figura magra demais de capa verde-musgo rasgada na barra, cara raspada cheia de sorrisos largos, sandália torta e um rosário de pedras rachadas tilintando nos dedos.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -7544,9 +8074,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O ar já tá fino e teu joelho tá pedindo arrego desde a última curva. Desce comigo que lá embaixo tem caneca cheia e ninguém te cobra nada."
 
 ## RUN-CRT-idealizador-de-sagas — Nicanor Verso-Torto
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Escrivão ambulante que sobe junto das comitivas de carga anotando briga, tombo e coragem — e sempre põe uma nuvem de trovão a mais na hora de ler na taverna.
 **Aparência:** Rapaz narigudo de camisa de linho manchada de tinta azul, colete cheio de tiras de couro, sandálias poeirentas e uma lousa de ardósia presa na cintura.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -7556,9 +8087,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Me dá o nome do capitão e a cor da vela que fugiu! Se o verso ficar bom, até o taberneiro da doca paga sua cerveja."
 
 ## RUN-CRT-mistica-cega — Sabina Escuta-Vento
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Velha guia das encostas ventosas que perdeu a vista na mocidade mas reconhece mentira pelo passo do sujeito e escolhe qual fenda de rocha aguenta chuva.
 **Aparência:** Senhora mirrada de cabelo branco enrolado num pano listrado, saia pesada de lã marrom, pulseira de concha lisa e um bordão de bambu curvo na ponta.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -7568,9 +8100,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem tá tranquilo não puxa ar desse jeito antes de responder. Fala logo o que você quebrou na subida antes que escureça."
 
 ## RUN-CRT-colosso-liberto — Dalmácio Elo-Partido
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Ex-prisioneiro de pedreira que estourou a corrente no braço e agora vigia passagens estreitas, barrando bicho solto e cobrador abusado que sobem atrás dos fracos.
 **Aparência:** Homem enorme de peito queimado de sol, barba crespa cortada a faca, calça grossa de lona rasgada no joelho e uma manilha de ferro enferrujada rebitada no tornozelo esquerdo.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -7580,9 +8113,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Volta pela mesma pedra por onde subiu. Aqui não tem corrente nem dono pra você recolher imposto."
 
 ## RUN-CRT-iula — Zulmira Grão-Duro
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Agricultora de pulso duro que arranca trigo seco de chão pedregoso, conserta próprio muro e dá sopa quente a soldado machucado sem ouvir discurseira.
 **Aparência:** Mulher encorpada de braços fortes marcados de sol, lenço cinza amarrado na nuca, vestido curto de estopa com bolsos largos e botas pesadas cheias de terra vermelha.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -7592,9 +8126,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Deixa essa lança encostada fora da cerca que aqui dentro ninguém come aço. Entra, tira a bota imunda e ajuda a descascar nabo."
 
 ## RUN-CRT-nobre-rebelde — Otávio Lacre-Quebrado
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Filho de casa rica que trocou os banquetes da muralha pelos becos do porto, pagando impressão de panfleto clandestino e cerveja ruim para quem conta podre do conselho.
 **Aparência:** Jovem de cabelo castanho bagunçado e casaca de sarja verde-oliva com botões faltando, bota engraxada só no bico e uma sacolinha de papelotes amassados no bolso.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -7604,9 +8139,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Meu tio diz que disciplina enche barriga de soldado. Quero ver ele defender isso no dia em que o navio de farinha não ancorar."
 
 ## RUN-CRT-medico-sepulcral — Belchior Remenda-Osso
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Cirurgião de trincheira sem escrúpulo que costura carne, serra osso e testa salmouras amargas para devolver combatente quebrado de volta ao turno.
 **Aparência:** Homem gorducho e calvo de óculos redondos sujos de vapor, túnica de pano encerado cinza, botas altas de borracha e um estojo de lona estufado de agulhas curvas.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -7616,9 +8152,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Para de chorar que o barbante é limpo. Se quiser descer a rampa nos dois pés amanhã, segura a borda da maca e morde o couro."
 
 ## RUN-CRT-belicista-ancestral — Sargento Durval Bota-Velha
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Instrutor rabugento que já enterrou três comandantes e hoje esmaga a empáfia de sargentos novos ensinando o que realmente segura muro: bota seca, caldo quente e turno revezado.
 **Aparência:** Velho largo de queixo raspado malfeito, colete de couro grosso descorado, bengala de cabo de ferro forjado e uma capa dobrada no ombro com nó de marujo.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -7628,9 +8165,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Espada afiada qualquer ferreiro vende. Quero saber quantas noites tua tropa fica acordada com água na canela sem fugir pelo portão de trás."
 
 ## RUN-CRT-granadeiro-renascido — Tadeu Estopim-Rouco
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Bomba-humana remendada à força por remédio proibido que carrega estopim aceso como se já estivesse com o saldo quitado faz tempo.
 **Aparência:** Rapaz magricela de pele amarelada e cabelo raspado de um lado só, jaqueta de brim azul queimada no ombro, tampa de lata protegendo o rosto e mochila de barris pequenos.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -7640,9 +8178,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Já me enterraram uma vez e não gostei do frio da cova. Fica atrás dessa carroça que o barril não avisa quando resolve abrir."
 
 ## RUN-CRT-alma-perdida — Amália Quarta-Fila
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Sobrevivente fora de órbita de um cerco antigo que ronda estradas de pedra conferindo insígnia de carroça à procura de companheiros que não voltaram.
 **Aparência:** Mulher pequena e ossuda de cabelo grisalho solto na testa, casaco longo de flanela bege sujo de barro, lenço xadrez no pescoço e um lampião de lata sem vidro.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -7652,9 +8191,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se vocês virem uma carroça com pano azul amarrado na lança, avisem que eu ainda tô esperando aqui na curva do chafariz."
 
 ## RUN-CRT-cavaleiro-caido — Alferes Roque da Encosta
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Antigo oficial montado trazido de volta por química de guerra que segura a mesma colina de pedra só porque ninguém tocou a corneta mandando descer.
 **Aparência:** Homem seco de peitoral de bronze esverdeado, bigode branco emaranhado, lança torta com bandeira esfarrapada e sela de couro gasto estalando a cada passo.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -7664,9 +8204,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Sem toque de retirada não abre cancela nenhuma. Se quiserem cruzar a ladeira, mostrem selo escrito ou deem meia-volta."
 
 ## RUN-CRT-desafiador-caido — Gorgônio Risca-Areia
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Gladiador remendado que caiu uma vez no fosso e voltou para as lutas de porão só para cumprir o turno e encerrar a briga sem perder tempo.
 **Aparência:** Homem alto de ombro caído, marca de sutura no pescoço, calça de saco cinza amarrada com corda, manopla de ferro chato e cutelo gasto de tanto bater em escudo.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -7676,9 +8217,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Para de rodar essa faca pra plateia e fecha a guarda de uma vez. Quem me paga cobra luta limpa, não acrobacia de feira."
 
 ## RUN-CRT-a-senhora-do-sangue — Madama Rosália Conta-Alta
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Agiota fina e anfitriã de jantares fechados que paga campanha de oficial ambicioso em moeda limpa e cobra o favor na semana seguinte com juros pesados.
 **Aparência:** Mulher madura de cabelo preto preso com pente de tartaruga, saia longa de veludo verde-garrafa, xale de renda cinza e caderninho de capa preta sempre preso sob o braço.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -7688,9 +8230,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Aproveite a janta que hoje é por minha conta, capitão. Terça que vem o seu barco atraca onde eu apontar e ninguém discute o frete."
 
 ## RUN-CRT-esquadrao-policial — Ronda do Apito Seco
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Patrulha de turno fechado que tranca pontes de madeira quando dá briga de cais, confere alvará de galpão e despacha carroça suspeita sem fazer escândalo.
 **Aparência:** Três guardas baixos e parrudos de casaco cinza-chumbo com gola de feltro, quepe redondo de aba curta, apitos de latão no cordão e cassetete de peroba com tira de couro.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -7700,9 +8243,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Encosta esse carrinho no meio-fio e abre a lona inteira. Se tiver só peixe salgado aí dentro, vocês seguem viagem em dois minutos."
 
 ## RUN-CRT-policial-infiltrado — Nélson Taveira
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Olheiro à paisana que bebe café frio nos botequins da divisa por semanas inteiras, fingindo despachar muamba para mapear desvios de peça cara.
 **Aparência:** Sujeito corcunda de costeletas ralas, colete marrom manchado de graxa, camisa xadrez sem botão no punho e um cachimbo apagado sempre mordido no canto da boca.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -7712,9 +8256,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Eu não pergunto o que vai no engradado e o dono não pergunta meu sobrenome. Deixa a moeda no prato e me encontra atrás do guindaste."
 
 ## RUN-CRT-arquivista-da-delegacia — Ester Barbosa
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Escrivã de memória afiada que empilha recibos de balsa, laudos mofados e carimbos falsos até achar o furo que os inspetores deixaram passar.
 **Aparência:** Mulher magra de cabelo crespo preso em lenço amarelo, avental jeans com lápis espetados no bolso do peito, dedeira de borracha azul e duas caixas de papelão presas sob o braço.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -7724,9 +8269,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Esse borrão de tinta verde saiu na mesma doca onde sumiram três caixas de válvula. Leva a cópia e devolve o original antes de fechar a porta."
 
 ## RUN-CRT-corina-mestra-do-crime — Hermina Flor-de-Estufa
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mandante fria das estufas escondidas que banca assaltos cronometrados na cidade alta usando ervas sufocantes e cartas de chantagem.
 **Aparência:** Senhora esguia de cabelo grisalho bem curto, avental de lona encerada cor de cobre sobre vestido de linho bege, tesoura de poda prateada no cinto e botas limpas até demais para quem lida com terra.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -7736,9 +8282,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A guarda trancou a grade da frente com cadeado novo e esqueceu a tubulação de drenagem. Não dá nem gosto roubar gente tão apressada."
 
 ## RUN-CRT-motoqueira-da-justica — Olívia Trinca-Rampa
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Batedora veloz das rampas elevadas que corta quarteirão num triciclo a vapor de duas rodas grandes para fechar saída de ladrão antes do cais.
 **Aparência:** Mulher atarracada de trança grossa castanha jogada no peito, colete vermelho de couro duro, luvas sem dedo manchadas de óleo e lenço de poeira caído no pescoço.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -7748,9 +8295,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Segura o tráfego na comporta dos guindastes! Se eu descer pela ladeira da tanoaria agora, pego essa carroça ainda na primeira curva."
 
 ## RUN-CRT-financista-dos-ferros — Horácio Varejão
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Cobrador de terno engomado que abre crédito para inventores sem berço e toma a oficina inteira na mesma tarde em que a parcela atrasa.
 **Aparência:** Homem pálido de nariz afilado e bigode raspado, terno risca-de-giz cor de café, capa de chuva dobrada no braço e maleta chata de alumínio com fecho de segredo.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -7760,9 +8308,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Seu protótipo é simpático, meu caro, mas o banco não aceita elogio em lugar de moeda. Assine a entrega do torno ou chamo o oficial."
 
 ## RUN-CRT-chefe-da-forja — Mestre Bento Chaminé
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Contramestre de fundição que controla turnos de forno, apita parada na hora do risco e não deixa peça empenada sair pelo portão da fábrica.
 **Aparência:** Homem careca de antebraços queimados de faísca, macacão verde-escuro aberto até o peito, avental grosso de amianto cinza e um paquímetro pesado enfiado no bolso lateral.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -7772,9 +8321,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Desliga esse fole e espera o manômetro cair! Prefiro entregar meia hora atrasado do que explicar braço queimado pro médico da doca."
 
 ## RUN-CRT-cruza-ceu-dos-ferros — Téo Fio-Tenso
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Estafeta acrobático que desliza em cabos de aço esticados entre telhados e torres de guindaste levando carta lacrada antes de a chuva estragar o papel.
 **Aparência:** Moço baixinho de cabelo espetado tingido de branco nas pontas, jaqueta curta de lona mostarda com arreio de escalada, sapatilhas de borracha grossa e tubo de lata nas costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -7784,9 +8334,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Risca o nome nessa linha que eu tenho mais dois galpões antes do nevoeiro fechar o cabo. Recado molhado não paga meu almoço."
 
 ## RUN-CRT-portador-hextec — Anselmo Trava-Cobre
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Estivador especializado em carga instável que leva cilindros energizados do forno até o pier em caixas forradas de cortiça e chumbo.
 **Aparência:** Homem corpulento de barba cerrada, camisa de flanela bege suada no colarinho, avental de borracha preta com bolsos de chave e um carrinho de mão reforçado com correias.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -7796,9 +8347,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Abre o corredor, fazendo favor! Se uma caixa dessas tombar na escada, o bairro inteiro passa a noite comendo peixe cru no escuro."
 
 ## RUN-CRT-albus-ferros — Conselheiro Tobias Valente
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: A · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: A · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Velho magnata das casas altas que controla licenças de jazida, dita preço de transporte e puxa os cordões do conselho sem sujar o punho.
 **Aparência:** Idoso magro e muito bem penteado, jaquetão cinza-pérola sem brasão, lenço bordô no pescoço e um par de óculos de leitura pendurado em cordão de ouro velho.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -7820,9 +8372,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Enfia a cara num barril de resto de peixe, vira o balde no sapato do guarda e some na manilha deixando o beco inteiro chorando.)"
 
 ## RUN-CRT-errante-das-ruinas — Mussa Cantil-Gasto
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Andarilho calejado do deserto seco que resgata dobradiça, copo e placa velha das casas soterradas para trocar por água de cacimba e sal.
 **Aparência:** Homem seco de barba branca aparada curta, turbante de pano azul desbotado, túnica sem mangas cor de tijolo e um cesto de vime preso com tiras de couro às costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -7832,9 +8385,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O vento apaga qualquer rastro antes do meio-dia. Quando o sol ficar a pique, descansa atrás da laje e só anda quando a sombra esticar."
 
 ## RUN-CRT-devoto-eterno — Qasim Pavio-Firme
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Zelador fanático que enche lamparina de azeite barato diante de colunas quebradas todo fim de tarde, mesmo quando o vento sopra areia nos olhos.
 **Aparência:** Rapaz calvo e esquelético de pele ressecada, camisa de algodão amarelada até o joelho, cinto de corda com três bilhas de barro e joelheiras de pano grosso remendadas.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -7844,9 +8398,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem zomba hoje é o mesmo que procura abrigo aqui quando a ventania fecha a estrada. Enquanto houver azeite, a vela fica acesa."
 
 ## RUN-CRT-vidente-das-areias — Salma Peneira-Fina
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Guia de duna que sente a umidade escondida pela forma como a areia escorre entre os dedos, apontando cacimba seca ou poço cheio para caravana perdida.
 **Aparência:** Mulher alta de tranças grossas com búzios amarrados, xale cinza-claro jogado sobre o ombro, calça folgada verde-seco e uma peneira pequena de latão pendurada no punho.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -7856,9 +8411,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tem cisterna funda sob aquelas duas tábuas tortas a leste da pedra cinza. Levem balde com corda boa que o braço sozinho não alcança."
 
 ## RUN-CRT-acolito-ruinoso — Hamid Caco-Cinza
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Pesquisador ressentido que junta caco quebrado e pergaminho queimado para lembrar às vilas o custo real de erguer coluna dourada sobre osso alheio.
 **Aparência:** Homem jovem de barba rala e olhos cansados, colete sem mangas cor de carvão sobre camisa branca suja, luvas de tecido fino e um cofre pequeno de chapa rebitada.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -7868,9 +8424,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Todo mundo bate palma pra obelisco pintado e finge que não sabe quem foi soterrado embaixo. Eu trouxe o registro pra ninguém esquecer."
 
 ## RUN-CRT-arauta-do-mago — Farida Voz-de-Cisterna
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Pregoeira ligeira que chega aos oásis antes da comitiva gritando exigência de abrigo, feno e água limpa para quem vem logo atrás.
 **Aparência:** Moça magra de rosto queimado de sol, lenço laranja enrolado na testa, bata solta cor de areia e um bastão fino de cobre com dois sinetes barulhentos na ponta.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -7880,9 +8437,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Esvaziem o galpão da sombra e encham os odres agora! O mestre vira a duna antes da lua subir e não tolera porta trancada."
 
 ## RUN-CRT-vigilante-das-ilhas — Lúcia Farol-Salgado
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Vigia teimosa de recife enevoado que raspa craca das lentes de farol toda tarde e guia barco desgovernado para fora das pedras molhadas.
 **Aparência:** Mulher robusta de cabelo grisalho cortado rente à orelha, capa de oleado amarelo desbotado, galochas altas e uma espingarda curta de sal e vidro aceso no ombro.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -7892,9 +8450,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Fiquem na risca clara e não larguem o remo no meio da virada! Quando essa fumaça fria desce, até bússola boa resolve mentir."
 
 ## RUN-CRT-sentinela-ixtalense — Itzá Corte-Claro
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Batedora vinda das matas úmidas de Ixtal que junta água, vento e faísca clara em cortes curtos para limpar vielas tomadas pelo mofo e pelos espectros.
 **Aparência:** Mulher ágil de tranças presas com contas de barro verde, gibão curto de couro cinzento, faixas nos antebraços e um facão curvo de lâmina polida que brilha sob neblina.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -7904,9 +8463,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O nevoeiro tá escorrendo pelo beco de baixo feito enxurrada. Tranquem o portão de cima que eu varro o resto pro mar."
 
 ## RUN-CRT-dess-e-ada — Mira e Jussara
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Dupla de artilheiras de praia que carrega um canhãozinho de luz num tripé enferrujado, abrindo faixa clara para morador correr até os botes.
 **Aparência:** Duas amigas bem diferentes: uma alta de jaquetão marrom e lenço na testa, outra baixinha de macacão azul remendado, ambas carregando bolsas de lona cheias de cristais embrulhados em palha.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -7916,9 +8476,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Gira um pouco pra direita — a minha direita, criatura! Firma a botina na areia que esse tiro vai acordar até peixe dormindo."
 
 ## RUN-CRT-sentinela-prodigio — Rita Salta-Telhado
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Novata rápida no gatilho que acerta vulto correndo no escuro com facilidade, mas precisa de puxão de orelha todo dia pra não invadir armazém sozinha.
 **Aparência:** Garota esguia de rosto manchado de graxa, cabelo castanho em rabo de cavalo desalinhado, colete de lona creme cheio de bolso, uma garrucha curta e um saquinho de esferas de cal no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -7928,9 +8489,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Deixa comigo que já limpei dois trapiches antes da maré subir! Segura a porta de baixo que em cinco minutos eu desço com o sinal."
 
 ## RUN-CRT-sentinela-solari — Afonso Broquel-Quente
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Guerreiro montanhês que desceu de costas largas para o mar enevoado trazendo um broquel espelhado e espada pesada para quebrar o frio da costa.
 **Aparência:** Homem maduro de ombros quadrados, barba castanha cheia, gibão de couro avermelhado com placa de bronze batido no peito e um escudo redondo gasto de pancada.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -7940,9 +8502,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A nuvem tá fechada mas a chapa ainda reflete brasa. Encosta ombro no ombro comigo e não larga o passo até o bote."
 
 ## RUN-CRT-guardioes-da-nevoa — Pelotão do Cais Fechado
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Esquadra veterana de evacuação que monta tapume com lanterna forte na boca dos trapiches, segurando o tumulto enquanto a gente do porto embarca.
 **Aparência:** Quatro combatentes de roupa de trabalho tingida de cinza, capacetes de cobre amassados, lampiões a gás presos na alça do ombro e arpões de haste comprida em riste.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -7952,9 +8515,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Velho e criança no bote de bombordo primeiro! Essa cerca aguenta pouco, então larga o baú de roupa e pula logo."
 
 ## RUN-CRT-sentinela-buhru — Cora Sino-de-Cais
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Sacerdotisa de porto que mistura ritos de Mão-de-Fundo, a Serpente Viva com lanterna clara de bordo para mandar assombração de volta pro fundo do mar.
 **Aparência:** Mulher alta e risonha de cabeça raspada, saia larga de pano listrado com barra presa na coxa, colar de ossos de tartaruga e um sino pequeno de bronze amarrado ao pulso.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -7964,9 +8528,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Fantasma molenga só atrasa serviço de porto! Pega um remo e ajuda a empurrar essa barca antes que a onda vire."
 
 ## RUN-CRT-byrdo-tocante-de-sinos — Pim Badalo-Miúdo
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Recadista miúdo das matas escondidas que amarra guizos nos galhos baixos para guiar viajante perdido até a clareira e acalmar animal arisco.
 **Aparência:** Ser baixo de barba fofa castanha, boina de lã verde, casaco de botões desiguais com bolsos cheios de barbante e um bastão curto com dois guizos opacos pendurados.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7976,9 +8541,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quando o mato fechar na sua cara, segue só o som fininho. Ele nunca te empurra pra cima do barranco molhado."
 
 ## RUN-CRT-maduli-guarda-do-portao — Bóris Tranca-Arco
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Porteiro largo e paciente dos arcos de pedra que vigia passagem antiga entre bosques e só destrava o trinco para quem chega sem barulho nem arma na mão.
 **Aparência:** Figura corpulenta de pelos curtos cor de tabaco, avental grosso de couro com costuras amarelas, sandálias de corda e uma tranca de madeira maciça pendurada no ombro como remo.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -7988,9 +8554,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Raspa a lama da sola e guarda a faca na mochila antes de pisar no arco. Aqui dentro ninguém paga pedágio com briga."
 
 ## RUN-CRT-paparo-o-grande — Bento Farnelo, o do Tacho
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Cozinheiro festivo das trilhas de Bandópolis que carrega o fogão nas costas e só deixa viajante seguir rumo depois de comer uma tigela quente.
 **Aparência:** Baixinho atarracado de barriga redonda, casaco verde-musgo remendado com lona de barco, touca de lã cor de abóbora e bigode comprido. Carrega um caldeirão de cobre pendurado numa vara e um besouro empoleirado na tampa.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -8012,9 +8579,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Badala três vezes sem vento nenhum, espanta as gaivotas da murada e deixa a escada inteira cheirando a maresia fria.)"
 
 ## RUN-CRT-lider-buhru — Jandira das Sete Escadas
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Sacerdotisa mais antiga das escadarias do porto que organiza ritos de resguardo e cobra pulso firme de quem vai pedir abrigo contra o mar.
 **Aparência:** Mulher alta e enxuta de cabeça raspada, brincos pesados de osso de serra e avental de couro de arraia sobre camisa de linho branco. Apoia no ombro um remo curto partido com ponteira de ferro.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -8036,9 +8604,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem solta o remo vira lastro no fundo. Empurra a proa contra a arrebentação e mostra que ainda vale o sal que carrega!"
 
 ## RUN-CRT-vigia-buhru — Guardião de Cesto e Sal
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Guardião do acesso ao templo no alto do cais que mantém braseiros acesos e recolhe armas de quem quer subir para rezar ou negociar trégua.
 **Aparência:** Rapaz largo de tranças curtas presas com búzios, capa amarela de lona oleada contra chuva e botas grossas de sola de corda. Segura uma tranca de maçaranduba com bico de latão atravessada no corpo.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -8048,9 +8617,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Sabre, garrucha e faca ficam no balde lá embaixo. Se veio resolver rixa de taverna, volta pro píer que aqui ninguém limpa chão."
 
 ## RUN-CRT-steem — Nilo Seda-Molhada
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Criatura serviçal de sorriso fácil que circula nos becos de Águas de Sentina pescando marinheiro vaidoso para armadilhas em salas fechadas.
 **Aparência:** Homem baixote e redondo de colete bordô abotoado sobre camisa engomada, lenço amarelado de renda no pescoço e bigode fino encerado. Equilibra uma bandeja de lata seca sempre vazia na palma enluvada.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -8060,9 +8630,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Um capitão dessa estampa não merece mesa molhada de taverna. Tenho um quarto seco lá em cima, mas paga o trago na entrada."
 
 ## RUN-CRT-a-voz-do-mar — Escutadeira dos Baixios
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Anciã dos arrecifes que encosta o ouvido na madeira do píer para ler maré brava e avisar os pescadores antes que o canal feche.
 **Aparência:** Senhora miúda de trança preta salpicada de cinza presa em rede de fio verde, blusa de algodão cru com remendos azuis e chinelo gasto. Carrega um funil de latão furado pendurado por barbante no pescoço.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -8072,9 +8643,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Os caranguejos subiram pro telhado e a boia afundou sem vento. Recolhe esse espinhel agora ou compra barco novo amanhã."
 
 ## RUN-CRT-rato-do-cais — Pingo da Bóia
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Garoto ligeiro das docas que vende rumor de carga recém-chegada, entrega bilhete molhado e sabe o minuto exato em que o guarda boceja.
 **Aparência:** Menino troncudo de cabelo crespo raspado dos lados, calção arregaçado acima do joelho, alpargatas de corda encharcadas e sacola de lona cruzada no peito cheia de pedrinhas e papéis dobrados.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -8084,9 +8656,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Duas moedas e eu digo qual brigue arriou caixa sem lacre no escuro. Com três, levo até o galpão e assobio se o vigia voltar."
 
 ## RUN-CRT-lorde-eldred-lider-dos-cacadores-de-magos — Intendente Breno Valadares
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Chefe severo das revistas em Demacia que transforma receio popular em licença para invadir casas, lacrar porões e mandar suspeito para o tronco.
 **Aparência:** Homem baixo e encorpado de cavanhaque aparado, gibão bege com botões de osso sem capa, monóculo de aro de aço e bengala curta de ébano com castão pesado de chumbo.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -8096,9 +8669,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Clemência só serve para fazer a rua esquecer quem manda. Abram todos os barris desse pátio; quero o recibo e o culpado antes do toque."
 
 ## RUN-CRT-revna-a-guardia-mitologica — Ingra das Talhas de Pinho
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Contadora de casos e guardiã de registros das terras geladas que percorre aldeias de trenó para que nenhum clã apague quem segurou a ponta da corda.
 **Aparência:** Mulher alta e esguia de gorro de lã cor de vinho, casacão de couro de foca cinza-chumbo e cachimbo de osso apagado atrás da orelha. Leva no cinto vários rolos de pergaminho ensebados contra umidade.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -8108,9 +8682,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se vocês esquecerem quem calafetou o barco antes da nevasca, na próxima cheia vão afundar discutindo o preço do breu."
 
 ## RUN-CRT-a-contrarregra — Encarregada da Ribalta
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Ajudante de palco de trupe viajante que estica cordas, acerta a hora dos lampiões e prepara truques de fumaça antes de abrir a cortina.
 **Aparência:** Mulher baixa de trança grossa caída no ombro, macacão cáqui espetado de alfinetes de cabeça vermelha na lapela, avental de lona azul e lanterna de papel dobrada no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -8120,9 +8695,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Três passos para a esquerda quando o pavio cair, nunca quatro. Se rasgar meu pano de fundo de novo, você entra sem luz."
 
 ## RUN-CRT-a-criadora — A Bonequeira do Verniz
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Artesã de máscaras e bonecos de articulação fina que esculpe rostos quietos demais e briga com quem borra a tinta fresca.
 **Aparência:** Mulher madura de bochechas rosadas, lenço branco manchado de verniz âmbar atado sob o queixo e luvas de algodão até o cotovelo. Traz sempre uma goiva estreita presa atrás da orelha.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -8132,9 +8708,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Sobra só acertar o parafuso do maxilar para o sorriso ficar quieto. Segura o fôlego que poeira estraga essa camada."
 
 ## RUN-CRT-estudante-kinkou — Novata da Esteira
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: chakra · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Novata dedicada do mosteiro que varre os pátios cedo, aprende equilíbrio sobre estacas de madeira e copia recados da direção.
 **Aparência:** Jovem baixa de cabelo cortado acima da nuca, quimono cinza-claro de mangas amarradas com cordão vermelho, chinelos de palha e vassoura curta de piassava apoiada na perna.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Mosteiro-do-Prumo (`chakra`)
@@ -8144,9 +8721,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Mestre falou que ombro duro derruba o chá e a guarda junto. Se eu varrer esse pátio em silêncio, entro no treino do anoitecer."
 
 ## RUN-CRT-esmus-sopro-do-mundo — Soprador dos Altos
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Espírito andante das trilhas altas que caminha junto de tropeiros sem fôlego e sopra vento fresco nos trechos mais íngremes da serra.
 **Aparência:** Figura roliça de pele escura azulada sob poncho listrado de ocre e terra, chapéu de aba mole enfeitado com penas de condor branco e um fole de madeira gasto pendurado na alça.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -8180,9 +8758,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Toca o braço do viajante com os chifres mornos, balança o sininho devagar e deita junto ao abrigo de pedra.)"
 
 ## RUN-CRT-a-monitora — A Bedel da Campainha
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Bedel rígida de colégio militar que conta passo no pátio, controla tranca de dormitório e corta no grito qualquer centelha fora de hora.
 **Aparência:** Mulher alta e ossuda de cabelos curtos prateados, jaleco verde-garrafa com bolsos fundos, apito de cobre pendurado no peito e relógio de bolso enorme preso na lapela por corrente grossa.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -8204,9 +8783,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Esfrega a coleira na barra enferrujada até arrancar lasca, fareja a bota de fora e rosna baixo no escuro da gaiola.)"
 
 ## RUN-CRT-estudante-manalma — Calouro do Pavio
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Aprendiz apreensivo de internato que treina acender faísca escondido debaixo da cama e junta mapa rabiscado para fugir até o porto.
 **Aparência:** Rapaz magrelo de cabelo despenteado cor de palha, camisa larga de flanela bege manchada de fuligem nas mangas e sandálias gastas. Aperta uma bolsa de couro cheia de vidrinhos rolhados e caderneta rasgada.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -8216,9 +8796,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Fala baixo, pelo amor do céu! Se descobrirem que torrei o colchão outra vez, tomam meus vidros e me trancam no porão."
 
 ## RUN-CRT-lorde-jubalarga — Dom Ramiro do Espeto
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Fidalgo barulhento do interior que torra fortuna em caçada farta e mesa posta para agradar comandantes em visita.
 **Aparência:** Senhor baixo e roliço de careca bronzeada e suíças longas avermelhadas, gibão mostarda com botões de marfim, lenço quadriculado enfiado no colarinho e garfo grande de ferro batido preso à faixa.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -8228,9 +8809,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Chega de mapa por hoje! Puxa o banco pra cá que o lombo saiu do espeto e quem reclama da gordura paga a próxima rodada."
 
 ## RUN-CRT-desertor-da-legiao — Fugitivo da Bota Furada
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Soldado fatigado de guerra longa que largou farda e bandeira na beira do caminho e tenta comprar travessia num cargueiro discreto.
 **Aparência:** Homem troncudo de cabeça raspada e queixo liso, suéter grosso cinza de lã crua sob jaqueta de oleado marrom e chapéu de palha amassado. Carrega uma sacola de pano amarrada com barbante de cânhamo.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -8240,9 +8822,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Pago em prata contada e ainda puxo corda no convés se faltar braço. Só risca meu nome da lista antes do navio soltar amarra."
 
 ## RUN-CRT-solidao — Assombro do Parapeito
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Espectro calado de madrugada que ronda quartos vazios e janelas do cais empurrando tristeza nos ouvidos de quem sobrou no porto.
 **Aparência:** Silhueta esguia parecida com um casaco de chuva oco cor de musgo seco, gola erguida escondendo qualquer rosto e sapatos encharcados de orvalho. Carrega um molho de chaves enferrujadas que não abrem tranca alguma.
+**Raça:** Brumoso
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -8252,9 +8835,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O correio passou reto pela sua porta outra vez. Fecha a janela e senta aqui no escuro; na rua todo mundo esqueceu seu nome."
 
 ## RUN-CRT-imperfeccionista-maligna — Mestre da Gambiarra
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Inventora debochada das oficinas de fundo que replica máquina fina com sucata torta só para rir dos doutores de prancheta limpa.
 **Aparência:** Mulher atarracada de cabelos ruivos espetados em duas maria-chiquinhas tortas, macacão de brim cor de ferrugem com joelheiras de lata e viseira de soldador levantada na testa. Traz rolo de barbante encerado no ombro.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -8264,9 +8848,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Pra que régua cara se dois pregos e fita dão conta do tranco? Tremeu igual panela velha, mas ligou antes do seu projeto!"
 
 ## RUN-CRT-voidling — Mordedor de Brecha
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-09`
 **Papel:** Cria pequena e esfomeada saída das fendas do Cratera da Areia Roxa que rói tabuado, cordame e ferro velho para encorpar depressa.
 **Aparência:** Bicho baixo e comprido de carapaça verde-azeitona com pintas amarelas, seis pernas atarracadas que rangem na pedra e bico curvo cor de chumbo que lasca estacas de madeira.
+**Raça:** Fendeiro
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -8276,9 +8861,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Raspa o bico na quina da caixa de carga, solta três estalos agudos e pula curto em direção à corda da bota.)"
 
 ## RUN-CRT-ancia-belvethiana — Casca-Polida
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-09`
 **Papel:** Entidade antiga de costa deserta moldada pela fenda do Cratera da Areia Roxa que vigia povoados imitando gesto humano com precisão fria.
 **Aparência:** Criatura esguia sem asas, coberta por placas planas cor de osso e areia úmida como conchas articuladas, pescoço duro e dedos longos demais que copiam o aceno de estivadores sem mexer o rosto.
+**Raça:** Fendeiro
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -8288,9 +8874,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vocês gastam tábua e prego erguendo cais sobre lama salgada. Basta esperar a próxima maré cheia para recolher o que sobrar."
 
 ## RUN-CRT-detonadora-do-vazio — Estourador de Brecha
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-09`
 **Papel:** Bicho instável saído das fendas do deserto que infla de vapor corrosivo e rebenta assim que encosta em estaca ou muralha.
 **Aparência:** Corpo achatado em forma de ouriço com espinhos grossos cor de tijolo, barriga inchada amarelo-pálida soltando chiado por fendas estreitas e quatro patas atarracadas de lagarto.
+**Raça:** Fendeiro
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -8300,9 +8887,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Incha as placas cor de tijolo soltando vapor azedo, afunda as patas na areia e dispara reto contra o portão.)"
 
 ## RUN-CRT-arauto-do-enxame — Mariposa-do-Rastro
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-09`
 **Papel:** Batedora voadora saída do Cratera da Areia Roxa que pinga resina brilhante em acampamentos distantes para guiar a matilha durante a madrugada.
 **Aparência:** Inseto grande do porte de um cão magro, couraça cinza e ocre, antenas em pente estalando centelhas secas e abdome afilado que pinga goma azulada fosforescente.
+**Raça:** Fendeiro
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -8312,9 +8900,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Faz círculos fora do alcance do arco, pinga uma gota azulada na estaca da tenda e sobe rápido zunindo.)"
 
 ## RUN-CRT-dominacao — Ajoelhador de Duna
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Assombração opressiva das rotas secas que engole o ânimo de fugitivos e faz soldado tremer antes de sacar a arma.
 **Aparência:** Figura esquelética enrolada em tiras velhas de lona encardida, elmo de barro rachado em formato de aro quebrado e tambor de lata sem couro preso ao quadril.
+**Raça:** Brumoso
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -8336,9 +8925,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vocês só chamam isso de achado porque nunca passaram sede aqui embaixo. Guarda essa picareta antes que a tampa ceda."
 
 ## RUN-CRT-eternas-dancarinas — Dupla da Ciranda Fria
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Par de fantasmas alegres que atravessa os salões alagados do palácio girando num passo animado como se a festa nunca tivesse encerrado.
 **Aparência:** Dois vultos baixinhos e translúcidos em roupa de festa camponesa cor de ocre e vinho, sapatos gastos sem sola e lenços atados nos pulsos para marcar o compasso no assoalho úmido.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -8348,9 +8938,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não fica encostado no batente com essa cara de velório! Entra na roda enquanto o salão ainda segura o compasso."
 
 ## RUN-CRT-anfitriao-animado — Porteiro do Brinde Seco
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Porteiro e copeiro fantasma das mansões quebradas que acolhe marinheiro perdido oferecendo janta farta em pratos sem nada dentro.
 **Aparência:** Homem translúcido barrigudo de barba grisalha cheia, avental verde-garrafa de estalajadeiro, guardanapo roto sobre o ombro e sineta de mesa trincada que mal faz barulho ao chacoalhar.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -8360,9 +8951,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Chegou em boa hora para o brinde! Pendura o casaco molhado ali atrás e finge que não está pingando maré no tapete."
 
 ## RUN-CRT-vora — Vanda do Cochicho
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Criatura astuta de roda fina que frequenta salões escondidos do cais pescando segredo de gente vaidosa em troca de conversa mansa.
 **Aparência:** Mulher atarracada de cabelos grisalhos presos em rede dourada, xale de lã preta sobre camisa creme de mangas largas e leque de papel gasto. Observa tudo por cima de óculos baixos.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -8372,9 +8964,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Todo mundo jura que veio beber em paz, mas eu vi muito bem quem escondeu o recibo quando você entrou."
 
 ## RUN-CRT-sultur — Custódio da Tranca
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Assombração implicante das casas abandonadas que toca forasteiro da escada batendo tranca, escondendo vela e reclamando de bota suja.
 **Aparência:** Homem idoso e atarracado em pijama listrado de marfim e ferrugem sob robe de lã rasgado, touca de dormir escorregando no olho e vela apagada num castiçal de folha-de-flandres.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -8384,9 +8977,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem deixou vocês subirem de bota barrenta? Desce essa escada agora e limpa a soleira antes de voltar pro barco!"
 
 ## RUN-CRT-amante-espectral — Espera da Sacada
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Aparição quieta que vigia o horizonte da sacada esperando a chegada de um veleiro antigo que jamais volta ao porto.
 **Aparência:** Senhora magra de casaco amarelo de chuva já desbotado de tanto sal, lenço xadrez atado sob o queixo e luneta de latão oxidado apertada firme junto ao cotovelo.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -8396,9 +8990,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A escuna pintada de branco já contornou a boia? Disseram que descarregava açúcar e carta antes da próxima lua cheia."
 
 ## RUN-CRT-regente-das-nevoas — Maestro das Cordas Rotas
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Condutor fantasma de orquestra sem cordas inteiras que exige afinação e ritmo de todos os espíritos presos no salão.
 **Aparência:** Mulher translúcida baixa de colete de veludo marrom sobre camisa engomada, cabelos grisalhos curtos penteados para trás e um arco de rabeca sem crina na mão direita.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -8408,9 +9003,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Segura a entrada e sem arrastar o salto! Mesmo sem teto neste lugar, ninguém entra atravessado no meu tempo."
 
 ## RUN-CRT-mordomo-espectral — Valete da Copa Fria
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Ajudante de copa que continua passando pano em castiçal podre e empilhando cadeira sem perna para visitas que só ele enxerga.
 **Aparência:** Rapaz alto e bem magro de uniforme branco amarelado com mangas dobradas, escovão sem cerdas debaixo do braço e balde amassado de zinco sem água na mão esquerda.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -8420,9 +9016,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Desculpa o cheiro de sal grosso no corredor, o rapaz do carvão não veio. Preferem esperar aqui ou junto à varanda seca?"
 
 ## RUN-CRT-cultista-florente — Cuidadora dos Espinhos
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Podadeira quieta das bordas da mata que ouve murmúrios antigos e cultiva trepadeiras armadas de espinho duro atrás dos portais.
 **Aparência:** Criatura baixinha de orelhas redondas escondidas sob chapéu de palha queimado, bata marrom salpicada de barro vermelho, balde furado de rega e alicate grosso de arame na cinta.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
@@ -8432,9 +9029,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tira a mão da cerca se estiver sem luva grossa. Esse broto novo adora sangue quente e não solta dedo enxerido."
 
 ## RUN-CRT-metamorfos-curiosos — Imitadores da Clareira
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Dupla travessa de bichos das clareiras que copia careta, andar e voz de quem corta caminho pela mata encantada.
 **Aparência:** Par de criaturas miúdas parecidas com quatis de cauda listrada marrom-clara e focinho fino, usando trapos coloridos feito capa e mudando o formato das orelhas entre coelho, rato e coruja.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -8444,9 +9042,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Copiam a marcha empertigada do viajante de orelha torta, soltam risadinha aguda e somem como dois esquilos pela copa.)"
 
 ## RUN-CRT-atiradora-de-bananas — Jandaia da Fruta Verde
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Vigilante bem-humorada das barracas de Bandópolis que derruba gatuno de fruta a vinte passos com funda e fruta verde.
 **Aparência:** Criatura miúda de rabo-de-cavalo castanho grosso, camiseta listrada de branco e azul, aljava de cipó cheia de frutas verdes nas costas e funda curta de couro enrolada no pulso.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -8456,9 +9055,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Corre com esse cacho pra tu ver! Acertar na orelha sai mais barato do que escorregar na casca perto do degrau."
 
 ## RUN-CRT-cultista-buhru — Apóstata das Âncoras
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Renegado do cais que virou as costas ao templo antigo para negociar ferragem pesada puxada de naufrágio no fundo da baía.
 **Aparência:** Homem troncudo de careca queimada de sol e sal, colete de pano preto sem mangas, cinto de chumbadas de pesca e anzol torto pendurado no pescoço por tira de couro.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
@@ -8468,9 +9068,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Lá em cima só pregam esperar a maré acalmar. O ferro que tiramos do lodo responde na hora em que chamamos."
 
 ## RUN-CRT-naufrago-piltovense — Ajustador Encalhado
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Ajustador azarado que bateu o barco num banco de areia e agora conserta guincho no cais juntando cobre para pagar passagem de volta.
 **Aparência:** Mulher de meia-idade com macacão azul desbotado de sal, faixa xadrez cobrindo o cabelo duro de maresia, luvas furadas nos dedos e cinto de lona cheio de chaves de boca pequenas.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -8480,9 +9081,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Meu brigue virou lenha no recife, mas minhas chaves ainda prestam. Só não tenta me pagar em peixe velho de novo!"
 
 ## RUN-CRT-marai-arteira — Malandra das Bóias
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-04`
 **Papel:** Nadadora espertalhona da arrebentação que surrupia apito e bússola de marujo distraído só para assistir à correria na borda do cais.
 **Aparência:** Moça anfíbia de nadadeiras dorsais azul-marinho e braços salpicados de sarda dourada, colar de tampas de garrafa amassadas e bolsa estanque de bexiga de peixe presa no ombro.
+**Raça:** Guelreiro
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -8492,9 +9094,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Bobo, esqueceu o relógio bem na ponta da amurada! Nada até aquela boia vermelha que eu devolvo sequinho."
 
 ## RUN-CRT-cozinheiro-de-combate — Rancheiro da Marmita
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Rancheiro de marcha que leva caldeirão amarrado nas costas e distribui comida quente no meio do passo sem atrasar o pelotão.
 **Aparência:** Homem baixo e largo de barba cheia castanha, jaqueta acolchoada verde-oliva sem armadura reluzente, caçarola de estanho presa com duas correias nas costas e colherão de pau entalhado no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -8504,9 +9107,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Barriga vazia não segura escudo na ladeira! Entra nessa fila que hoje saiu feijão grosso e charque sem miséria."
 
 ## RUN-CRT-desertora-dos-cavaleiros-patrulheiros — Exilada do Capote
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Ex-batedora das estradas florestais que rasgou o emblema após firmar acordo proibido e hoje se esconde entre árvores fechadas.
 **Aparência:** Mulher robusta de cabelo curto grisalho, poncho de sarja cinza-esverdeado com costura arrebentada no peito, botas sujas de musgo e facão de mato enrolado em trapo grosso.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
@@ -8516,9 +9120,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não repete o nome daquele regimento perto de mim. Meu juramento afundou no dia em que me deixaram no escuro do vale."
 
 ## RUN-CRT-cacadora-viuva — Vigia das Fazendas
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Rastreadora solitária do interior que limpa trilhas rurais e mantém curral a salvo de bicho grande sem pedir escolta da capital.
 **Aparência:** Mulher alta de trança grossa castanha cheia de poeira, jaqueta pesada de lã marrom sobre camisa xadrez, arbalete compacto de madeira escura nas costas e sacola de couro cheia de sal grosso.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -8528,9 +9133,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O rastro fresco passou duas vezes atrás do paiol. Recolhe as criações antes de escurecer que eu fico de guarda na porteira."
 
 ## RUN-CRT-recruta-benevolente — Pracinha do Cantil
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Soldado novato que reparte o próprio biscoito com viajante sem moeda e acalma discussão de feira sem erguer a mão.
 **Aparência:** Rapaz baixo de ombros redondos, cabelo preto cortado à tigela, peitoral de ferro batido cheio de remendos de couro, chapéu de aba curva e duas bolsas laterais de pano recheadas de biscoito duro.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -8540,9 +9146,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Desculpa segurar sua carroça, é só conferência de folha. Bebe um gole que a subida até o portão castiga bem hoje."
 
 ## RUN-CRT-cavaleiro-patrulheiro-zeloso — Rondeiro do Caderno
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Rondeiro obstinado que percorre estrada vazia debaixo de chuva anotando toda pegada esquisita sem deixar ponto cego.
 **Aparência:** Mulher jovem e enxuta de rabo-de-cavalo apertado, gibão de couro marrom encerado, cinto com duas lanternas pequenas e caderneta de capa de cortiça sempre aberta no pulso.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -8564,9 +9171,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Mergulha rente ao toldo levantando poeira seca, agarra a manta de carne e sobe de volta pro paredão gritando.)"
 
 ## RUN-CRT-elkin-inabalavel — Firmino do Posto
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Soldado veterano das encostas que não sai do posto nem quando a chuva derruba a estrada e o reforço esquece de aparecer.
 **Aparência:** Homem seco e nervoso de careca bronzeada, bigode ralo comprido, escudo redondo de tábuas com aro de lata e caneca de ágata pendurada na fivela do cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -8588,9 +9196,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Espalha as quatro patas no meio das tábuas, bufa grosso no joelho do estranho e só arreda depois do apito do guarda.)"
 
 ## RUN-CRT-ferreira-aprendiz — Nádia do Fole Curto
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Ajudante de forja que toca o fole sem atrasar a brasa, carrega cestos de carvão úmido e treina fio de faca nas sobras de sucata.
 **Aparência:** Moça retaca de pele escura, cabelo preto em tranças presas com fio de vela, túnica de lona sem mangas salpicada de fuligem e luva esquerda remendada no punho.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -8600,9 +9209,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O metal já puxou pro alaranjado certo! Me deixa dar duas marteladas antes que esfrie e você precise voltar pra brasa."
 
 ## RUN-CRT-reparador-sangue-da-fornalha — Raimundo Rebiteiro
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Ferreiro de estrada que acompanha caravanas sobre o gelo remendando patim de trenó, aro de roda, ponta de lança e caldeirão furado.
 **Aparência:** Homem magro de cabeça raspada, barbicha grisalha de cinza, colete de oleado sobre lã cinza e óculos presos por barbante na testa.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -8612,9 +9222,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vocês empenaram esse eixo forçando ladeira cheia de pedra solta. Me arruma fogueira firme e banha que ao clarear o dia ele gira liso."
 
 ## RUN-CRT-ferreiro-perito — Oswaldo Bigorna Seca
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Veterano de bigorna que bate lâmina grossa feita para não trincar no vento polar e ensina paciência na base da bronca seca.
 **Aparência:** Homem largo e grisalho de bigode curto, camisa de caldeira azul-desbotada cheia de remendos, gorro de lã jogado para trás e martelo de cabeça chata.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -8624,9 +9235,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Pressa enche o ferro de bolha, e bolha vira lasca na primeira nevasca. Deixa a cor assentar ou paga outro lingote."
 
 ## RUN-CRT-artesa-aprimorada — Sílvia Cunha de Gelo
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Forjadora de aldeia que transforma ferramentas velhas em picaretas de gelo firme e reforça escudos de madeira com cantoneiras de estanho.
 **Aparência:** Mulher alta de cabelo castanho ondulado preso sob lenço dobrado, avental amarelo-mostarda cravejado de placas finas e gancho de gelo enfiado no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -8636,9 +9248,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Troquei esse cabo rachado por freixo defumado e enrolei barbante de piche. Mesmo com luva ensopada de neve ele não escapa."
 
 ## RUN-CRT-cultista-do-vale-de-gelo — Clodoaldo Cava-Fenda
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Escavador obsessivo escondido em grutas de geleira atrás de ferros selados sob o gelo, movido por pacto que cobra calor do próprio corpo.
 **Aparência:** Homem crestado de vento com casaco de lona verde-oliva selado a graxa, capuz sem botão e ponta de arpão torta enrolada em cânhamo oleado.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
@@ -8672,9 +9285,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Bufa devagar na neve fofa, encosta o costado morno na cerca de madeira e mastiga raiz seca sem ligar pra ventania.)"
 
 ## RUN-CRT-vigia-das-tribos — Jovino da Buzina Alta
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Sentinela de morro alto que observa os fiordes com tempo ruim e acende farol de aviso quando vela estranha cruza a barra.
 **Aparência:** Homem corpulento de barba grisalha enfiada na gola de oleado vermelho, corneta de latão rachada presa ao ombro e raquetes de neve atadas às pernas com fio de cobre.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -8684,9 +9298,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Três cascos escuros entraram na boca do fiorde antes do vento virar. Recolham os botes e apaguem o fumo da praia."
 
 ## RUN-CRT-discipula-de-doran — Harumi de Cinzel Fino
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Aprendiz de carpintaria e forja fina que apara cabos, regula equilíbrio de espada curta e anota medidas em caderno manchado de óleo.
 **Aparência:** Moça de olhos ligeiros e cabelo curto preso sob pano de linho, avental azul-ardósia com bolsos cheios de raspas de madeira e compasso de latão no colarinho.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -8696,9 +9311,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Espada pesada só cansa o pulso depois do primeiro minuto. Segura perto do guarda-mão e vê se o peso cai direito no cotovelo."
 
 ## RUN-CRT-jun-a-prodigio — Soraia Quebra-Bambu
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Discípula talentosa do pátio que emenda treino em cima de treino sem aceitar pausa, querendo segurar sozinha a porta do templo.
 **Aparência:** Jovem magra de nuca raspada e rabo de cavalo atado com corda vermelha puída, jaqueta ocre desbotada de mangas arregaçadas e espada de bambu rachado presa na mão.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -8708,9 +9324,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não paro enquanto esse terceiro giro ainda escapar pela esquerda! Pega o bambu de novo que agora eu fecho o ângulo."
 
 ## RUN-CRT-discipulo-vastayes — Toshio das Copas
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: E · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-03`
 **Papel:** Aprendiz ágil das matas que combina saltos de telhado e árvore com a calma exigida no pátio de espada.
 **Aparência:** Rapaz enxuto de topete trançado, olhos âmbar vivos, colete mostarda remendado, tiras de sandália enroladas até a canela e bastão de cedro atravessado nas costas.
+**Raça:** Encantado
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -8720,9 +9337,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "No galho eu saltava no susto e dava certo. Aqui o mestre quer respiração certa antes de tirar o dedão da tábua."
 
 ## RUN-CRT-a-testemunha — Fumiko da Lanterna Baixa
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Moradora idosa que escapou do incêndio da antiga vila e guarda na memória nomes, datas e parentescos que ninguém mais lembra.
 **Aparência:** Senhora curvada de cabelo preso em lenço azul lavado, casaco acolchoado cor de ameixa com cheiro de cedro e lanterna de lata pendurada numa bengala torta.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -8732,9 +9350,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Lâmina nenhuma ergue de novo telhado virado em cinza. Treinem pra segurar a porta de casa, não pra cobrar dívida fora da ilha."
 
 ## RUN-CRT-evocadora-de-dragoes — Keiko Tambor de Chuva
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mulher dos morros úmidos que bate tambor de couro e conchas para chamar vento de chuva quando a seca racha os terraços.
 **Aparência:** Mulher baixa e firme de cabelo grisalho em coque apertado, faixa vermelha gasta de sal sobre túnica de cânhamo cru e tambor de madeira atado ao quadril.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -8744,9 +9363,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Nuvem boa não desce pra cima de vala entupida. Desentupam o córrego primeiro e depois me chamam com o couro."
 
 ## RUN-CRT-fanatico-da-lamina-sombria — Kenjiro Fio Quebrado
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Ex-aluno que largou o pátio por um pacto de arma amaldiçoada e agora embosca antigos companheiros em estrada estreita.
 **Aparência:** Homem seco de nariz torto e maxilar fundo, colete de lona alcatroada sobre ombros riscados de tinta e foice estreita amarrada ao pulso com arame enferrujado.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
@@ -8756,9 +9376,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Paciência não salvou metade da minha turma. Esse arame cortou em uma noite o que dez verões de meditação não abriram."
 
 ## RUN-CRT-o-espirito-do-wuju — Vulto do Pátio Raso
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Presença antiga que aparece na neblina da madrugada nos pátios vazios para provar se o espadachim já perdeu a pressa.
 **Aparência:** Figura descalça e meio translúcida em robe de vela descorada com barra puída, chapéu de palha chato no ombro e cajado de madeira flutuada manchado de sal.
+**Raça:** Brumoso
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -8792,9 +9413,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Pousa na trave da janela aberta, solta dois trinados fundos no ar parado e ganha altitude até se misturar à bruma.)"
 
 ## RUN-CRT-pastor-errante — Cosme das Cabras
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Criador de cabras da encosta baixa que toca o rebanho entre pastos ralos e troca queijo curado por sal, corda e notícia de porto.
 **Aparência:** Homem seco e curtido de suíças grisalhas, poncho ocre cheio de bolsos costurados a cânhamo e vara de freixo com sineta de latão na ponta.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -8804,9 +9426,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quer queijo duro e água de mina, senta naquela pedra chata. Só não olha torto pra cabra manchada que ela trava a estrada."
 
 ## RUN-CRT-mensageiro-alado — Carteiro das Nuvens Altas
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-03`
 **Papel:** Estafeta alado das cumeeiras que desce aos santuários trazendo aviso de temporal, interdição de trilha e ordem seca de julgamento.
 **Aparência:** Homem largo de asas cinzentas rajadas como ave de costa, túnica azul desbotada sob bolsa de couro de correio e óculos de vento erguidos na testa.
+**Raça:** Encantado
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -8816,9 +9439,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O aviso desceu antes de a nuvem fechar a crista. Quem vai trancar o paiol ou ficar olhando pro céu é problema da aldeia."
 
 ## RUN-CRT-clerigo-divino — Frei Damião da Tala
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Curandeiro de mochila nas costas que percorre as subidas carregando tala de madeira, pano fervido e chá quente para joelho torcido.
 **Aparência:** Homem calvo e jovial de mangas arregaçadas no hábito marrom, cantil de folha de flandres no cinto e caixa de madeira cheia de ataduras limpas.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -8828,9 +9452,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O osso não abriu caminho na pele, então não precisa fazer testamento hoje. Fica quieto enquanto eu puxo esse nó."
 
 ## RUN-CRT-guardiao-da-lei — Juiz Severino da Cerca
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Juiz de estrada que resolve briga de cerca, poço seco e divisão de rebanho antes que duas famílias puxem faca.
 **Aparência:** Homem entroncado de barba escura bem aparada, casacão cinza com remendo no cotovelo e prumo de ferro pendurado na faixa da cintura.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -8840,9 +9465,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Abaixa o dedo e deixa o vizinho respirar. Quero ver o risco da cerca antiga antes de o sol sumir atrás do pico."
 
 ## RUN-CRT-mihira-o-aspecto-da-justica — Celestina da Balança Fria
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-03`
 **Papel:** Sentinela alada das cristas mais altas que julga disputa grande pesando culpa, estrago e dever sem aceitar desculpa de emergência.
 **Aparência:** Mulher alta e rija de asas branco-osso com bordas ferrugem, peitoral de bronze martelado sem enfeite e vara de ferro cego segura na horizontal.
+**Raça:** Encantado
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -8852,9 +9478,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Nenhuma intenção limpa desfaz o prejuízo que você largou na porta do vizinho. Senta aí e aguenta a conta."
 
 ## RUN-CRT-cultista-lunari — Lázaro da Gruta Úmida
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Carregador cansado de fugir de ronda noturna que trocou oração calma por pacto perigoso em troca de um ferro que dê coragem.
 **Aparência:** Rapaz inquieto de poncho azul-marinho desbotado, pó de giz nos nós dos dedos e prego curvo enferrujado enfiado na boca da bota.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
@@ -8864,9 +9491,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Fugir de madrugada cansa mais que o próprio aço! Se esse pacto segura a ronda longe do meu quintal, eu acerto a dívida depois."
 
 ## RUN-CRT-xolaani-a-tecela-de-sangue — Marisela Teia de Sutura
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Curandeira corrompida que costura vontade alheia com fios de arame e sangue para calar briga impondo obediência fria.
 **Aparência:** Mulher magra e serena de bata de cirurgiã branco-amarelada manchada de escuro nos punhos, carretéis de latão no cinto e agulhas curvas atadas ao pulso.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
@@ -8876,9 +9504,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Pra quê gastar fôlego brigando por um palmo de pedra? Me entrega essa dor que eu costuro a paz direto no seu braço."
 
 ## RUN-CRT-artesa-generosa — Cida Ponto Duplo
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Costureira e funileira de praça que remenda alça de mochila, fivela de cinto e ponteira de cajado sem cobrar de quem sobe liso.
 **Aparência:** Mulher larga e sorridente de cabelo grisalho preso em lenço de bolinhas, cinto grosso lotado de sovelas, blocos de cera de abelha e rebites de latão.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -8888,9 +9517,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "E você achava que essa alça chegava inteira lá no alto? Senta cinco minutos que eu passo ponto duplo e ainda encero o couro."
 
 ## RUN-CRT-desertor-noxiano — Célio Sem Brasão
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Ex-praça de infantaria marcado por um acordo ruim com ferro amaldiçoado que largou a fileira e ganha o pão escoltando carga suja em portos afastados.
 **Aparência:** Homem esguio de barba rala, casacão de lã mostarda roído de traça sem divisas, tipoia de couro segurando o pulso direito torto e capuz descorado pelo sal.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
@@ -8900,9 +9530,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Você não pergunta de que batalhão eu fugi e eu não abro esse caixote. Paga metade agora no cais e o resto lá fora."
 
 ## RUN-CRT-pescadora-ioniana — Margarida do Remo Estreito
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Remadora experiente de canal raso que vende sardinha fresca de cesto e leva bilhete enrolado em cortiça entre costas vigiadas.
 **Aparência:** Mulher atarracada de cabelo grisalho em trança presa sob gorro de lã alcatroada, avental de oleado sujo de escama e remo curto de freixo no ombro.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -8912,9 +9543,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Sardinha saltando antes do amanhecer, olho claro de dar gosto! Quer saber que barcaça furou a fila da alfândega, fecha dois quilos logo."
 
 ## RUN-CRT-escudeiro-runico — Juca das Placas
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Ajudante novo de tenda de ferreiro que arrasta chapas riscadas, troca fivela partida e decora riscos de reforço antes que o aço esfrie.
 **Aparência:** Rapaz sardento de jaleco marrom de couro largo demais no pescoço, antebraços sujos de carvão e giz e fardo de placas de ferro amarrado no peito.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -8924,9 +9556,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A chapa riscada vai pro portão de baixo e a lisa volta pra bigorna de conserto. Só não tropeça na minha frente que eu chego sem erro."
 
 ## RUN-CRT-cultista-ambicioso — Américo Caldeira Suja
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Inventor falido que vendeu o resto da oficina para selar um pacto duvidoso prometendo acender caldeira barata sem pagar taxa da guilda.
 **Aparência:** Homem corpulento de nariz vermelho por vazamento de vapor, avental de borracha sujo sobre colete de tweed e lanterna de cobre chamuscada na mão enluvada.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
@@ -8936,9 +9569,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Zombaram da minha válvula lá em cima! Quero ver a cara daquela banca quando o forno girar sem comprar um cristalzinho sequer."
 
 ## RUN-CRT-acusticista — Beto das Cornetas
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Montador de som ao ar livre que acerta corneta de latão, fio desencapado e rebote de vento para a cantoria vencer o barulho da doca.
 **Aparência:** Rapaz magro de cachos presos por arame fino, camisa listrada de marujo com mangas dobradas e avental de lona cheio de diapasões, cera e chavetas.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -8948,9 +9582,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tira essa caneca de cima da caixa de fio! Uma gota aqui e a voz da moça vira apito de rebocador a noite inteira."
 
 ## RUN-CRT-presidente-do-fa-clube — Júlia dos Broches
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: B · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Organizadora incansável de fila de palco que distribui folheto colado a goma, segura empurra-empurra e sabe cada refrão cantado no cais alto.
 **Aparência:** Moça sardenta e enérgica em casaco vinho de veludo cotelê coberto de fitas de lata, megafone de madeira no quadril e cesto de vime transbordando cartazes.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -8960,9 +9595,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Veio madrugar pela grade da frente também? Prende essa fita no casaco e segura minha cesta que eu já volto com água."
 
 ## RUN-CRT-seguranca-zaunita — Tonhão da Porta Baixa
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Porteiro pesado das casas de música da parte baixa que olha convite sem piscar, segura briga no corredor e garante saída limpa pros artistas.
 **Aparência:** Homem careca de maxilar largo e orelha amassada, casacão azul-escuro esticado nos ombros, corrente grossa de cadeado enrolada na mão e toco de giz atrás da orelha.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
@@ -8984,9 +9620,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Dispara pelo cabo grosso até o travessão de cima, aperta duas arruelas teimosas e despenca manso no ombro de quem segurou a escada.)"
 
 ## RUN-CRT-a-diva-de-zaun — Iracema Voz de Latão
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: A · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: A · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Cantora veterana dos clubes de porão cuja voz rasgada atravessa fumaça de óleo e enquadra cantor novato sem adoçar conselho.
 **Aparência:** Mulher firme de cabelo preto preso alto, xale de veludo bordado com lantejoulas de lata sobre blusa verde-escura e corneta de latão presa na lapela.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
@@ -8996,9 +9633,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Cantar só pra primeira fila enche o bolso uma noite e esvazia o salão na seguinte. Puxa ar fundo e empurra a nota lá pro balcão."
 
 ## RUN-CRT-baccai-esquecido — Despertado da Laje Quebrada
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-07`
 **Papel:** Remanescente deformado de um velho rito solar que deu errado, dormindo sob lajes de areia até ser acordado por barulho de escavação.
 **Aparência:** Figura alta e torta de focinho gasto, tiras de lona alcatroada endurecidas de sal no tronco, crosta de arenito caindo do ombro e olhos esbranquiçados no clarão.
+**Raça:** Areano
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
@@ -9008,9 +9646,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem tirou a tampa do teto? Esse povo de hoje faz zoeira demais em cima de gente que só queria dormir no escuro."
 
 ## RUN-CRT-pastora-de-pedregursos — Tereza Urso de Casco
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Criadora de braço pesado que guia ursos de carapaça dura pelas encostas secas vendendo leite grosso, gordura de casco e escolta bruta.
 **Aparência:** Mulher rija de pano listrado na cabeça cobrindo tranças grisalhas, calça de brim com caneleira de couro cru e chocalho de cobre numa vara comprida.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -9020,9 +9659,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Nada de estalar chicote perto do bebedouro! Bicho pesado é calmo até o primeiro susto, depois vira carroça desgovernada ladeira abaixo."
 
 ## RUN-CRT-sacerdotisa-da-luz-do-deserto — Naiara do Jarro Frio
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Zeladora jovem de poço e oásis que abençoa água recém-furada e divide caneca fresca com caravana cansada na entrada da feira.
 **Aparência:** Mulher morena de cachos curtos sob turbante índigo, túnica cor de açafrão com flutuadores de cortiça no cinto e talha esmaltada presa às costas por rede de corda.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -9032,9 +9672,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Toma em gole curto antes de pisar na barraca. Sol quente na nuca engana a conta e faz marinheiro pagar o dobro por corda velha."
 
 ## RUN-CRT-fireth-a-ceifadora-das-areias — Salomé Foice de Recife
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Rastreadora dura de costa e deserto que cruza mar ruim para sumir com carga amaldiçoada antes que caia em mão de pirata ou culto.
 **Aparência:** Mulher baixa e enxuta de cabelo preto curto descolorido nas pontas, poncho alcatroado sobre linho claro, foice curta de dente gasto sob o braço e bolsa de chumbadas.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -9044,9 +9685,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Esse embrulho na sua sacola já afundou dois barqueiros antes de bater aqui. Passa pro meu saco ou sai remando sem olhar."
 
 ## RUN-CRT-guardia-da-caixa — Eulália do Cofre Lacrado
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Zeladora teimosa que esconde baú selado entre muros úmidos e toca pra longe quem encosta ouvido na madeira procurando barulho.
 **Aparência:** Senhora seca de tranças úmidas sob chapéu de chuva afivelado, casaco duro escurecido de maresia e cofre de cedro rebitado preso ao quadril por tiras de cobre.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Pactos Darkin e Demônios Primordiais (`energia_amaldicoada`)
@@ -9056,9 +9698,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tira a orelha da madeira e não pergunta o que arranha lá dentro. Enquanto essa trava segurar, a praia continua de pé."
 
 ## RUN-CRT-prodigio-redimido — Caio Lanterna Firme
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Remador e espadachim moço que escapou do cerco da neblina ruim e hoje guia náufrago pelos paredões rachados até barco seguro.
 **Aparência:** Rapaz magro de franja castanha molhada e mão calejada de remo, blusa cinza de marujo remendada com lona crua, sabre curto e lanterna de latão no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -9068,9 +9711,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Conheço essa curva porque já paguei pedágio nela do lado errado. Cola no facho da minha lanterna e não para pra contar vulto."
 
 ## RUN-CRT-vigilante-do-vale-enluarado — Ismael do Sal Grosso
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Rondante de encruzilhada que abastece fogueira de sal seco a madrugada inteira para segurar fantasma longe dos abrigos de viagem.
 **Aparência:** Homem magricela e barbado em casacão de lã remendado com cheiro de piche, croque de barco no ombro e balde amassado de sal grosso no antebraço.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -9080,9 +9724,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Enquanto a chama estalar azulado, pode esticar o saco de dormir no seco. Se o fogo murchar pro amarelo, me cutuca logo."
 
 ## RUN-CRT-cavaleiro-imortal — Alferes Placa Gasta
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Soldado gasto preso numa lata-velha amaldiçoada que junta os cacos depois de cada pancada e retoma a ronda pelo corredor alagado.
 **Aparência:** Guerreiro curvado dentro de peitoral de ferro comido de salitre acolchoado com sargaço, elmo em forma de balde rachado e lâmina pesada parecida com pá de âncora.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -9092,9 +9737,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Derruba minha guarda se isso te deixa dormir mais leve. Quando a maré subir outra vez, volto a bater bota nesta mesma laje."
 
 ## RUN-CRT-vigilante-determinado — Baltazar do Farol Rachado
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: D · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Faroleiro teimoso que não larga a torre rachada nem por temporal e anota no caderno cada casco perdido que entra no canal.
 **Aparência:** Homem baixote e grisalho em avental amarelo encerado sobre flanela, óculos sem uma lente e caderno manchado de carvão preso junto à buzina de pedra.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -9104,9 +9750,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se esse pavio apaga hoje, três mercantes batem na laje antes do galo cantar. Sempre sobra um teimoso que precisa ficar de pé."
 
 ## RUN-CRT-produtor-perfido — Gerson Desconta-Taxa
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Agiota e organizador de ringue de cais que risca aposta, muda hora de pesagem e sempre sai com o bolso cheio de prata.
 **Aparência:** Homem gorducho de sorriso largo e cabelo untado a óleo, colete xadrez lustroso nos ombros, palito torto no canto da boca e prancheta de latão cheia de vales.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9116,9 +9763,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Casa cheia só por tua causa, menino! Só abati a taxa da corda, do azeite do lampião e das três banquetas rachadas."
 
 ## RUN-CRT-trombadinha — Chico Dedo Leve
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Batedor de carteira de feira que tropeça de propósito em marujo distraído e some atrás de pilha de barris levando moeda e relógio.
 **Aparência:** Garoto magro de dente lascado e cachos queimados de sol, calça de estopa dobrada e amarrada a barbante e avental virado pras costas pra abafar tinido.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9128,9 +9776,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Foi mal aí pelo encontrão, chefia! Esse limo da tábua derruba até cachorro de quatro patas — olho vivo na ladeira!"
 
 ## RUN-CRT-a-corte-do-rei — Roda da Mesa Viciada
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Turma de parceiros e cobradores que fecha roda em mesa de baralho do cais esperando um marujo perder a paciência e assinar dívida.
 **Aparência:** Quarteto mal encarado em casacos de porto trocados e sujos, dados de latão tilintando em copos de folha e lenços amassados pendendo da manga.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9140,9 +9789,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vai correr justo agora que o dado virou a seu favor? O patrão banca a próxima se você deixar o bote como penhor."
 
 ## RUN-CRT-anjinho — Meiguice do Porão
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Marujo gigante de apelido ironizado pela doca inteira que fecha entrada de salão de jogo e quase não gasta palavra.
 **Aparência:** Homem altão e careca de olhos sonolentos e orelha partida, camisa xadrez vermelha de mangas arrancadas e corda grossa no cinto segurando caneca de café ralo.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9152,9 +9802,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Lá em cima ninguém pediu gritaria. Termina esse gole de café ruim e desce a prancha enquanto as pernas respondem."
 
 ## RUN-CRT-pablo-cinco-socos — Aristeu Conta-Golpe
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Lutador de tablado de cais famoso por encurtar combate em poucos gestos e vender lição cara no beco de trás da taverna.
 **Aparência:** Homem esguio e fibroso de sorriso falhado e têmporas raspadas, cabo alcatroado enrolado firme nos punhos, regata listrada e toalha pendurada no pescoço.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9164,9 +9815,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Um pra medir altura, dois pra abrir a guarda e o resto é só pra plateia não reclamar da moeda. Quer pagar pra contar?"
 
 ## RUN-CRT-babs-delirante — Neide do Bilhete
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Apostadora barulhenta das docas de luta que não perde noite de ringue, grita dica torta e decora toda malandragem do tablado.
 **Aparência:** Mulher miúda de tranças arrepiadas presas com anzol velho, macacão de brim manchado de graxa, lápis atrás do lenço e apito de lata no pescoço.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9176,9 +9828,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Avisei antes do gongo que o magrelo virava o jogo! Passa minhas pratas antes que eu suba nesse balcão de caloteiro."
 
 ## RUN-CRT-corsaria-ousada — Valéria Solta-Amarra
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Imediata de escuna ligeira que salta primeiro na prancha de abordagem e já reparte carga na ponta do machado antes do fim do tiro.
 **Aparência:** Mulher de ombros largos e cachos salgados sob tricórnio de lona desbotado, casacão verde fechado por corda de vela, machadinha cega e luneta de latão no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9188,9 +9841,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ficou esperando carimbo da alfândega, a maré secou e o peixe escapou. Solta a amarra de popa que a gente acerta na volta!"
 
 ## RUN-CRT-inferna — Zélia Maçarico
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Saltimbanca brava dos trapiches que bebe cachaça de casco e cospe baforadas de querosene para espantar cobrador e animar botequim cheio.
 **Aparência:** Mulher atarracada de ombros marcados pelo sol, cachos pretos curtos sob um lenço cru de vela, avental verde-musgo sujo de breu e garrafão de vidro empalhado nas costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9200,9 +9854,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quer ver a fogueira de perto? Paga a rodada antes e afasta a camisa de algodão, porque meu sopro não tem devolução."
 
 ## RUN-CRT-pai-furia — Seu Gervásio Quebra-Corda
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Carregador antigo do trapiche que puxa fardo de bacalhau de manhã e fecha a entrada do beco contra extorsão quando cai a neblina.
 **Aparência:** Homem alto de ombros meio caídos do peso, bigode fino cor de sal, camisa xadrez desbotada com cotovelo remendado e cabo grosso de sisal servindo de cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9212,9 +9867,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Meu pessoal paga imposto no preço do peixe todo santo dia. Volta com essa prancheta antes que o mar encha a rampa."
 
 ## RUN-CRT-nukkle — Beto Rolha
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Trocador de soco miúdo dos tablados clandestinos que aguenta castigo sem baixar o queixo até o adversário perder o fôlego e pedir água.
 **Aparência:** Homem magricela de queixo torto, nariz largo e achatado, colete de lona listrado sem manga e mãos enroladas em tiras de pano de vela curtidas em salmoura.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9224,9 +9880,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Já parou para respirar? Eu ainda nem esquentei o ombro, e o prêmio não vai sozinho para o seu bolso."
 
 ## RUN-CRT-bastiao-de-servos — Quatro Tábuas da Baía Cinzenta
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Quarteto de remadores de cais gelado que fecha corredor com tábuas pesadas de casco para segurar ventania, flecha e empurrão na margem pedregosa.
 **Aparência:** Quatro sujeitos atarracados de casaco de pele de foca parda, gorro de lã azul-petróleo cobrindo a orelha e pranchas grossas de carvalho reforçadas com aros de barril presas nos braços.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -9236,9 +9893,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Fecha a fresta junto ao barranco e segura a respiração! Quem deixar a tábua escorregar paga o caldo quente da noite."
 
 ## RUN-CRT-ferreira-inovadora — Tilda Bigorna-Rasa
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mestra de forja inventiva do norte que mistura escória de fogão a turfa com ferro frio para fundir arpões leves que não racham no vento.
 **Aparência:** Mulher madura de cabelo castanho raspado na lateral, camisa de linho cinza cheia de bolsos com pedaços de minério e luva só na mão esquerda feita de couro de raia seca.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -9248,9 +9906,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Testa o equilíbrio antes de reclamar do cabo fino. Corta igual, enferruja menos e não congela seu dedo na proa."
 
 ## RUN-CRT-contadora-cuidadosa — Dona Sumire do Talão
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Guarda-livros afiada das casas de luta do arquipélago que confere ficha de entrada, bilhete de aposta e rolha de barril antes de liberar um cobre.
 **Aparência:** Mulher miúda de coque preso por dois grampos de osso, capa leve de linho verde-sálvia, dedos manchados de nanquim e livro-caixa amarrado na cintura com barbante alcatroado.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -9260,9 +9919,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Sua bolsa sai quando o troco das duas jarras fechar no livro. Reclamar no balcão só atrasa a barca da madrugada."
 
 ## RUN-CRT-seguranca-temporario — Miro da Soleira
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Vigia de diária que cobre folga na cancela do pátio de lutas, sonhando com uma noite mansa sem garrafa voando nem cadeira partida.
 **Aparência:** Rapaz magro de pescoço comprido, camisa branca engomada emprestada do primo, faixa amarela frouxa no ombro e remo quebrado usado como porrete de aviso.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -9272,9 +9932,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Entra devagar que o pátio ainda tem banco vazio. Se começar briga na fila, eu perco a diária e o chapéu."
 
 ## RUN-CRT-profissional-da-arena — Lauro do Gongo
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Duelista de feira portuária que domina o passo de tábuas molhadas, entrega combate limpo para a plateia e evita cair em briga boba fora do tablado.
 **Aparência:** Homem corpulento de cabeça raspada, brinco pequeno de lata na orelha esquerda, calça larga amarrotada de pescador e toalha listrada jogada no ombro.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -9284,9 +9945,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem pagou pra ver finta enrolada pode pedir troco agora. Subi aqui pra resolver rápido antes que a chuva escorregue o deck."
 
 ## RUN-CRT-mestre-bingwen-o-analista — Mestre Teodoro, o Prumo
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Velho instrutor de beira de tablado que repara no apoio de calcanhar antes do primeiro gongo e só arrisca moeda quando já viu o erro inteiro.
 **Aparência:** Senhor calvo de pele queimada de sal, túnica cinzenta sem manga com nó no quadril, cachimbo de barro apagado no canto da boca e tira de bambu marcada a canivete.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -9296,9 +9958,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Olha o ombro direito dele subindo a cada respiro. Aposta contra agora que a cota ainda tá pagando janta boa."
 
 ## RUN-CRT-mixologista-cativante — Nando Casca-de-Cidra
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Botequeiro habilidoso dos galpões costeiros que mistura chá gelado com casca de cidra, segura segredo de apostador e lê o humor da mesa pelo gole.
 **Aparência:** Rapaz de ombros estreitos, bigode curto bem aparado, camisa arregaçada estampada com peixes pequenos e caneca de estanho polida girando entre os dedos.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -9308,9 +9971,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se o caldo esquentou lá dentro, encosta aqui e bebe esse chá de gengibre. A conversa custa menos que conserto de dente."
 
 ## RUN-CRT-veterano — Belchior da Atadura
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: A · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Antigo peso-pesado do cais que agora varre serragem, aperta faixa de pulso de garoto afoito e corta bazófia com duas frases secas.
 **Aparência:** Velho baixo de peito largo, costeletas ralas acinzentadas, avental de brim encardido de cera e bolso sempre entupido de rolo de gaze fervida.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -9332,9 +9996,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Pisca a penugem dourada duas vezes na fresta da rocha e arranha o degrau seco, esperando o lampião acompanhar.)"
 
 ## RUN-CRT-estudioso-imolado — Anísio Dedo-de-Cinza
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Copista teimoso das encostas secas que chegou perto demais dos espelhos de cobre acesos ao sol e exibe as marcas nos braços como medalha de ofício.
 **Aparência:** Homem corcunda de pele ressecada, chapéu largo de palha queimado numa aba, túnica ocre cheia de bolsos de lápis e mãos envoltas em tiras grossas de feltro branco.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -9344,9 +10009,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Encosta nessa chapa ao meio-dia só se trouxer pinça e coragem. Já deixei pele aí em troca de três linhas copiadas."
 
 ## RUN-CRT-demolidora-destemida — Marta Estopim-Curto
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Fogueteira sem freio das companhias de cerco que abre brecha em muralha de porto medindo o pavio no dente e rindo antes da poeira subir.
 **Aparência:** Mulher robusta de trança curta tingida de ferrugem, camisa sem gola cheia de poeira cinza, botas enormes de bico de ferro e molho de mechas secas pendurado na mochila.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -9356,9 +10022,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tapa o ouvido e sai de perto da viga rachada! Essa porta de ferro vai abrir mais largo que boca de baleia."
 
 ## RUN-CRT-artifice-astuta — Olívia Cano-Fosco
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Oficineira fina das docas de ferro que lima gatilho, encurta cano e adapta lâmina dobrável para quem quer trabalhar sem barulho nem brilho.
 **Aparência:** Mulher baixa de cabelo preso num pano azul-marinho, avental de lona encerada repleto de limas chatas e um par de óculos de armação grossa pendurado no pescoço.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -9368,9 +10035,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tirei o reflexo do aço e deixei a trava mais firme. Se enferrujar na maresia, não volta pedindo garantia."
 
 ## RUN-CRT-capita-indari — Capitã Valéria Ferrão
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Chefe de esquadrão duro-na-queda que fecha contratos arriscados em nome de Noxus e segura a rédea curta quando mercenário começa a fazer graça.
 **Aparência:** Mulher alta de cabelos grisalhos aparados rente, capa cinza-chumbo de gola rígida presa com fivela de chumbo e prancheta metálica sob o braço esquerdo.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -9380,9 +10048,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quero a carga no cais antes da troca do sino e nenhum incêndio sobrando na rua. Quem improvisa demais paga o prejuízo."
 
 ## RUN-CRT-cavalheiro-cortes — Heitor Lenço-de-Seda
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Observador bem-vestido que entra em festa de porto estrangeiro sorrindo com educação enquanto conta quantos vigias guardam a porta dos fundos.
 **Aparência:** Homem esguio de bigode aparado em ponta, fraque de pano verde-escuro com botões de osso, lenço dobrado no bolso e bengala fina de madeira escura com ponteira reforçada.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -9392,9 +10061,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Que convite primoroso, capitão. Só achei curioso vocês deixarem o almoxarifado trancado com um cadeado tão enferrujado."
 
 ## RUN-CRT-elegancia-afiada — Clarissa Gola-Limpa
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: E · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Esgrimista vaidosa dos salões de aposta que encerra duelo antes do primeiro gole esfriar e detesta quem derruba poeira na barra do casaco.
 **Aparência:** Mulher magra de cabelo preto liso preso em fita dourada, camisa de seda branca sob colete justo cor de vinho e um par de estiletes curtos guardados na bota alta.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -9404,9 +10074,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Dá pra ouvir seu pé arrastando daqui do balcão. Se entrar assim no círculo, eu encerro sem nem sujar a manga."
 
 ## RUN-CRT-a-dama-saqueadora — Isabela Meia-Carga
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Corsária ligeira que aborda barcaças em mar aberto, leva só o que cabe no bote leve e vende o resto nos portos onde ninguém pergunta procedência.
 **Aparência:** Mulher de rosto sardento e cabelo ruivo cortado na altura do queixo, capa curta encerada cor de mostarda, cinto de couro cru com garrucha dupla e sandálias de corda.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -9428,9 +10099,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Estala a asa curta, gira a chave do flanco e solta um grito agudo de metal bem no instante em que a água ferve.)"
 
 ## RUN-CRT-comerciante-de-bombas-de-clarao — Simeão Pólvora-Branca
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mascatinho esguio das travessas íngremes que vende tubos de clarão branco tanto para vigia de cais quanto para fugitivo querendo sumir na curva.
 **Aparência:** Homem corado de barba ruiva aparada, avental cinzento com seis laços para tubos de latão, viseira de couro verde puxada na testa e sacola de lona surrada a tiracolo.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -9440,9 +10112,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Dois tubos salvam barco perdido ou encerram perseguição num beco estreito. Só lembra de apertar o olho antes do estalo."
 
 ## RUN-CRT-guardiao-do-segredo — Jaber da Tranca
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Porteiro silencioso dos arquivos subterrâneos que vigia mapas de poço e recibos antigos de caravana sem ceder conversa a curioso de fora.
 **Aparência:** Homem seco de barba branca comprida presa com elástico de pano, túnica bege sem adorno, sandálias grossas gastas e tranca de ferro pendurada no pulso por corrente curta.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -9452,9 +10125,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Sem papel assinado pelos velhos da casa, essa tranca não gira nem pra prefeito. Procura outra sombra na rua."
 
 ## RUN-CRT-general-das-areias-caidas — Comandante Faris da Cisterna
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Veterano das fronteiras secas que treina morador de poço e carreteiro para fechar muro baixo contra saqueador e bicho faminto de fenda.
 **Aparência:** Homem baixo de cicatriz reta no queixo, turbante azul-desbotado cobrindo a nuca, cota de couro reforçada com chapas de lata e cantil duplo batendo na coxa.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -9464,9 +10138,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Poço seguro não precisa de discurso nem trombeta. Basta gente descansada no muro e saco de areia firme no portão."
 
 ## RUN-CRT-senhor-catatreco — Tio Prego-Torto
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: E · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Catador baixinho e elétrico da vila das árvores que junta dobradiça velha, lata amassada e parafuso torto da praia para remontar peça nova de barco.
 **Aparência:** Criatura miúda de orelhas compridas cobertas de serragem, macacão remendado com saco de farinha, óculos de aro torto e cesto de vime maior que o próprio corpo amarrado nas costas.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -9476,9 +10151,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ei, não joga esse gancho torto fora não! Duas voltas de arame cozido e ele segura a tampa da sua caixa d'água."
 
 ## RUN-CRT-grinzo-o-principe-dragao — Dom Gaspar da Espuma
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Baqueador espalhafatoso de bote pintado que jura ser nobre fugido de palácio distante só para ganhar desconto no cais e impressionar grumete novato.
 **Aparência:** Homem gorducho de casaco roxo desbotado com botões desiguais, chapéu de aba mole enfeitado com pena de garça e anéis de latão amarelo em quase todos os dedos.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9488,9 +10164,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Pode chamar de vossa graça ou só de capitão, tanto faz. Apenas limpa a bota antes de pisar no verniz da minha chalupa."
 
 ## RUN-CRT-cacador-do-conves — Clemente Fisga-Torta
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Raspador de casco e arpoeiro de cais que descola craca brava de quilha e afugenta peixe-serra que acompanha barco abarrotado de sardinha.
 **Aparência:** Homem encurvado de antebraços cheios de queimadura de corda, colete amarelo de lona rasgado no ombro, tridente curto de ferro chato e tamanco de madeira pregado com borracha.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9500,9 +10177,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Porão cheio de peixe atrai visita que nunca paga passagem. Afasta o pé da borda até eu acertar esse bicho."
 
 ## RUN-CRT-cacador-de-magos-novato — Elias Tinteiro-Fresco
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Novato travado das cancelas que decorou o regulamento de cor, revistou até lamparina de azeite e transpira frio quando precisa preencher auto de apreensão.
 **Aparência:** Moço baixinho de sardas nas orelhas, casacão azul-marinho dois números maiores, cordão com medalha fosca de pedra cinzenta e pranchetinha entupida de papel solto.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -9512,9 +10190,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Desculpa o atraso, mas preciso anotar qualquer vidro que pisque sem vela nem óleo. Ordem escrita não aceita desculpa verbal."
 
 ## RUN-CRT-sargento-fiscalizador — Sargento Damião Trava-Baú
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Veterano das barreiras de pedágio que fareja caixote trocado sem abrir a tampa, segura recruta afobado e não aceita desculpa de carroceiro apressado.
 **Aparência:** Homem corpulento de cabeça raspada e cicatriz na sobrancelha direita, peitoral de couro grosso rebitado em latão, cavanhaque ralo e chaveiro de ferro tilintando no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -9524,9 +10203,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Saco de trigo não chacoalha desse jeito quando desce a ladeira. Abre essa trava agora que eu tenho fila até a ponte."
 
 ## RUN-CRT-balen-o-benevolente — Seu Juvenal Porta-Aberta
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Velho sitieiro de varanda larga que seca roupa de andarilho encharcado, reparte caldeirão de abóbora e nunca cobra aluguel de banco em noite de temporal.
 **Aparência:** Senhor miúdo de pele rosada e cabelo branco ralo preso num gorro de feltro pardo, avental de pano cru sobre camisa verde-garrafa e caneca esmaltada pendurada na cintura.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -9536,9 +10216,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tira essa bota molhada antes de virar gripe ruim. Tem caldo sobrando na panela e feno limpo no galpão dos fundos."
 
 ## RUN-CRT-ingvar-a-jovem — Signe Pé-de-Geada
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Escoteira cabeçuda das baías frias que puxa patrulha curta no vento cortante só para provar aos mais velhos que já dá conta de remar e cortar lenha sozinha.
 **Aparência:** Jovem magra de cabelo ruivo preso em rabo curto, parka cinza-escuro de couro de morsa com costuras de barbante branco e duas machadinhas de cabo curto no flanco.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -9548,9 +10229,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Aguentei três invernos de vento leste sem perder um bote. Se quiser ficar no passo, segura o remo direito e anda."
 
 ## RUN-CRT-oraculo-que-tudo-ve — Dona Fumiko da Lagoa
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Velha moradora das lagoas de pedra que lê altura de onda, voo de gaivota e cheiro de chuva para avisar jangadeiro quando adiar travessia.
 **Aparência:** Mulher magra de cabelos brancos amarrados em pano índigo, casaco de junco trançado sobre calça cinza e cordão de conchas furadas batendo no peito.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -9560,9 +10242,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quando o socó pousa tão longe da pedra, o vento muda antes do almoço. Recolhe a vela enquanto o mar ainda escuta."
 
 ## RUN-CRT-airis — Keiko Folha-Mansa
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Erveira jovem das hortas em socalco que seca folha de hortelã na sombra, prepara emplastro leve e leva tigela morna para pescador com dor nas costas.
 **Aparência:** Moça baixa de bochechas queimadas, camisa azul-claro manchada de seiva verde, avental cheio de saquinhos de papel e cabelo preto curto segurado por prendedor de bambu.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -9572,9 +10255,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Não deixa borbulhar senão perde o cheiro e só amarga. Cinco minutos tampado no bule e o joelho agradece amanhã."
 
 ## RUN-CRT-amantes-desafortunados — Paco e Serena da Encosta
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Dois teimosos de ranchos vizinhos que brigam por tudo menos pelo horário do encontro, subindo escondido até o mirante para trocar pão e bilhete.
 **Aparência:** Um rapaz moreno de colete vermelho-ocre costurado à mão e uma moça de saia cinza-prata e xale de lã preta, sentados lado a lado atrás de um tanque de chuva.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -9584,9 +10268,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se o meu pai descobrir essa escapada, tranca o portão até a lua cheia. Ainda assim eu subo de novo amanhã."
 
 ## RUN-CRT-capitao-kalrix — Capitão Otávio Lastro-Seco
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mestre de cargueiro seco e direto que quer quilha seca, conta de porão batendo e tripulação sem barriga vazia antes de ligar para política de porto.
 **Aparência:** Homem de estatura média, costeletas espessas castanhas, casacão de oleado marrom gasto nas pontas e compasso de latão amarrado ao pulso por barbante encerado.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -9608,9 +10293,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Gruda as patas no cano acima da caldeira, engole um mosquito aceso e escorrega atrás do registro pingando graxa.)"
 
 ## RUN-CRT-furtivista-de-dirigivel — Fábio Cabo-Solto
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Gatuno cara-de-pau que se pendura em rede de carga de balão sobre as dunas para aliviar caixas pequenas antes que o piloto jogue a âncora de areia.
 **Aparência:** Rapaz de ombros estreitos, camisa branca esfarrapada amarrada no peito, turbante azul-claro caído numa orelha, botinhas de pano com sola de corda e gancho de madeira no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -9620,9 +10306,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Peguei só a caixinha solta perto do lastro! Nem fez falta, e o cesto agora sobe mais manso na ventania."
 
 ## RUN-CRT-magnata-magnanimo — Hafiz da Tâmara Fria
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Atacadista abonado dos pátios de comércio que cava poço na praça, paga tocador de alaúde na esquina e garante sombra grátis para todo freguês bom de conversa.
 **Aparência:** Homem largo de pele retinta e barba curta perfumada, caftã listrado em creme e terracota, chinelos de couro bordado e cuia de cobre cheia de gelo e tâmara.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -9632,9 +10319,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Moeda dormindo no fundo do baú não mata sede de ninguém. Bebe uma tâmara gelada e me diz o que você carrega."
 
 ## RUN-CRT-vingador-vastayes — Ramiro Orelha-Partida
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-03`
 **Papel:** Rastreador arisco das bordas secas que segue rastro de carroça por semanas para cobrar velha conta com bandoleiros que invadiram o acampamento do seu povo.
 **Aparência:** Homem alto de orelhas pontudas marcadas de corte antigo, poncho rústico cinza-areia sobre couro escuro, pulseiras de tendão trançado e duas varas de ferro curtas nas costas.
+**Raça:** Encantado
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -9644,9 +10332,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem só transporta sal e cantil não me deve nada. Aponta onde o chefe acendeu a fogueira e segue sua estrada."
 
 ## RUN-CRT-soldado-adaptavel — Naim da Duna
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Guardião prático de guarnição que muda turno, conserta correia de sela com barbante e troca lança por pá sem chiar quando a tempestade vira a estrada.
 **Aparência:** Homem de ombros secos e rosto curtido, camisa de linho cáqui, peitoral simples de couro cru com bolsos de água, turbante ocre e escudo redondo de madeira raspada.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -9704,9 +10393,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Essa laje é território real! Põe dois biscoitos secos aí na beirada que eu libero sua canoa sem multa."
 
 ## RUN-CRT-pioneira-dos-portais — Bila Corda-Firme
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Exploradora miúda de passo leve que amarra barbante firme na cintura antes de entrar em atalho recém-aberto só para marcar no mapa onde o chão afunda.
 **Aparência:** Criatura baixinha de pelo marrom-claro e rabo felpudo, capa verde-musgo curta, botas de borracha manchadas de lama e molho de giz branco pendurado na alça da mochila.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -9716,9 +10406,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Dois puxões curtos quer dizer que tem terra firme aqui. Três puxões seguidos: me tira rápido antes do almoço!"
 
 ## RUN-CRT-timoneiro-experiente — Seu Álvaro Meia-Água
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: A · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Prático de barra das águas sujas de Águas de Sentina que lê banco de areia pelo cheiro da maré baixa e atravessa neblina fechada sem raspar um prego da quilha.
 **Aparência:** Senhor encurvado de cavanhaque amarelo de fumo, gorro de lã preta furado na orelha, jaqueta de oleado azul-escuro sem botões e cachimbo apagado preso entre os molares.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9728,9 +10419,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Para de gritar na amurada e deixa a roda quieta comigo. Conheço esse baixio desde quando o porto era só duas tábuas."
 
 ## RUN-CRT-o-dancarino-das-mares — Vítor Pé-de-Balanço
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Salteador acrobático de enxárcia que corre pela verga molhada, escorrega pelo cabo da vela e entra em briga rindo quando a marola vira o convés de lado.
 **Aparência:** Rapaz magro de cabelo cacheado preso por tira vermelha, calça curta de marinheiro arregaçada até o joelho, colete cinza aberto e adaga curva presa na faixa da barriga.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9740,9 +10432,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Fincou o calcanhar na tábua, já caiu na água! Solta o joelho e deixa o balanço do barco escolher o próximo passo."
 
 ## RUN-CRT-vikrash-o-exuberante — Lázaro Botão-de-Ouro
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Marujo exibido de voz alta que vende até tempestade ruim como espetáculo de circo e abre carteira larga quando a carga chega seca ao cais.
 **Aparência:** Homem corpulento de cabelo preto em trança curta, colete bordô de abotoadura dourada, camisa branca aberta no peito e argola grossa de cobre na orelha direita.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9752,9 +10445,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Perdemos duas velas e meio leme, mas voltamos com história pra beber o mês inteiro! Põe na conta da mesa."
 
 ## RUN-CRT-mestre-vigia — Sebastião da Gávea
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Vigia de cesto de mastro de vista fina que fareja bandeira pintada de novo a uma légua e toca o sino antes que bote ladrão alcance a amurada.
 **Aparência:** Homem baixo e magro de pele curtida em sal, boina de lona verde presa com barbante no queixo, casaco de algodão desbotado e óculos de lente dupla pendurados no cordão.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9764,9 +10458,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Dois cascos cinzentos cortando atrás da ponta a bombordo! Acorda o contramestre que não tão trazendo peixe pra vender."
 
 ## RUN-CRT-devoto-do-desafio — Tonho Braço-de-Ferro
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Puxador de queda-de-braço e brigador de feira que topa qualquer aposta limpa no tablado do cais só para saber se aguenta mais uma rodada sem arriar.
 **Aparência:** Homem largo de cabeça calva cheia de marcas de sol, regata listrada azul e branca, calça de lona amarrada com cordão de rede e atadura gasta no punho esquerdo.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9788,9 +10483,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Segura o balde, passa um nó firme no cabo da vela e esconde duas bolachas secas dentro da própria bolsa de rede.)"
 
 ## RUN-CRT-crupie-honesto — Zilda Mão-Limpa
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Dona de banca de cartas num porão de estaleiro que corta baralho sem trapaça, paga em cobre limpo e põe espertinho para fora antes da navalha.
 **Aparência:** Mulher atarracada de avental de lona cinzenta cheio de bolsos para moedas, lenço vinho amarrado na nuca e lupa de relojoeiro presa na testa. Trabalha sobre tampo de cedro cru raspando fichas com osso de baleia.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9800,9 +10496,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Aqui o baralho vira na vista de todo mundo e a paga sai na hora. Carta escondida na manga compra passagem só de ida para a sarjeta."
 
 ## RUN-CRT-dancarina-dos-chakrans — Naiara Fio-de-Roda
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: B · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Briguenta de cais que gira dois arcos de ferro de barril com borda limada para varrer becos estreitos e furar emboscadas de bando.
 **Aparência:** Mulher baixa e forte de calça ferrugem dobrada até a panturrilha, faixa de cânhamo no peito e tamancos de sola grossa de cortiça. Carrega os dois arcos metálicos engatados em ganchos na cintura.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -9812,9 +10509,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Com essas botas de chumbo vocês vão me pegar só na maré seguinte! Fecha esse beco direito que ainda tem vão sobrando."
 
 ## RUN-CRT-pioneiro-erudito — Estêvão da Prumada
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Topógrafo de campo que mede vãos de ponte, curvas de riacho e valas antigas para atualizar os cadernos de estrada dos batedores.
 **Aparência:** Homem cinquentão de costeletas aparadas, casaco cáqui encerado repleto de pinças nos bolsos e chapéu chato de palha. Carrega trena de latão na mochila e um prumo de bronze enrolado no pulso esquerdo.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -9824,9 +10522,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A carta oficial jurava que este riacho não tinha travessia, mas olha a fundação de pedra ali! Segura a corda enquanto eu tiro a medida."
 
 ## RUN-CRT-aliado-dos-dragoes — Bento Escama-Mansa
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Tratador das escarpas altas que enfaixa asas quebradas de feras escamosas e toca berrante quando um ninho se aproxima de estrada rural.
 **Aparência:** Homem parrudo de meia-idade com jaqueta de lona musgo sem mangas, braçadeiras de corda umedecida em salmoura e bigode castanho crestado de vento. Leva cesto de vime cheio de peixe salgado preso por alça dupla.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -9836,9 +10535,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Apaga essa lanterna alta e larga o pedregulho no chão. Ele só quer engolir o peixe e voltar para a toca antes do sereno."
 
 ## RUN-CRT-inquisidor-dos-cacadores-de-magos — Arnaldo Selo-Duro
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Auditor de alfândega e posto de guarda que abre cartas lacradas, recolhe testemunho de vizinho e caça qualquer objeto fora do comum em Demacia.
 **Aparência:** Homem robusto de rosto quadrado, sobrecasaca de linho cinza com lapela engomada, luvas de algodão branco e caixa de lata sob o braço. Traz um sinete pesado de chumbo pendurado em cordão grosso.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -9848,9 +10548,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Seu vizinho jura que saiu fumaça roxa da chaminé ontem cedo. O senhor prefere contar a verdade na varanda ou assinar o livro no posto?"
 
 ## RUN-CRT-o-martim-pescador — O Mergulhão-de-Canal
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: S · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Batedor mudo dos juncos e mangues de fronteira que vigia botes clandestinos na neblina e corta infiltração antes do amanhecer.
 **Aparência:** Homem atarracado vestido com poncho de junco trançado cor de palha velha, calças arregaçadas sobre caneleiras de cortiça e arpão curto de três pontas nas costas. Fica horas imóvel com água pela canela.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -9860,9 +10561,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Canoa sem lampião raspando o junco nunca traz saco de farinha. Abaixa o ombro e espera o bico dela encostar na lama."
 
 ## RUN-CRT-profetisa-de-valhir — Helga Estalo-de-Gelo
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Vigia dos temporais de fiorde que lê estalo de gelo como sinal de raide e toca o sino partido para juntar barcos de guerra na nevasca.
 **Aparência:** Mulher baixa e encorpada de manto de couro de morsa tingido de ocre, trança preta enrolada com arame de estanho e rosto curtido de salitre. Carrega um sino de proa rachado amarrado à ponta de um remo curto.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -9872,9 +10574,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O gelo da baía já estalou duas vezes antes da lua cheia! Quem ficar aquecendo a barriga atrás do muro vai desaprender a remar no temporal."
 
 ## RUN-CRT-ursine-berserker — Torvald Casca-de-Foca
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Combatente de vanguarda que parte primeiro nas abordagens em baía congelada, abrindo espaço na marreta sem esperar escudo.
 **Aparência:** Homem seco e nervoso de colete de couro de foca oleado, queixo liso cortado por cicatriz antiga de arpão e turbante de lã vermelha desbotada. Empunha uma clava grossa feita de viga de bote com cravos de bronze.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -9884,9 +10587,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Deixa esse vento gelado cortar o rosto mesmo! Se a mão treme antes da porrada, melhor voltar para o barraco e costurar meia."
 
 ## RUN-CRT-caprina-chamabrasas — Astrid Brasa-Seca
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Caldeireira das encostas fumegantes que guarda carvão vivo em latas de ferro e mantém oficinas de reparo abertas no pior do inverno.
 **Aparência:** Mulher alta e magra de braços nodosos, jaleco de lã crua cheio de remendos duplos e touca de couro com óculos de mica embaçados na testa. Pendura no cinto uma lata perfurada de brasa sempre morna.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -9896,9 +10600,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Leva essa lata de brasa seca amarrada perto do cesto de linha. Quando a rajada virar no alto da costa, ela paga dez vezes o que custou."
 
 ## RUN-CRT-berserker-vinculamina — Gunnar Cabo-Atado
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Lutador teimoso de fronteira que amarra o facão-baleeiro ao próprio pulso com cabo alcatroado para nunca ficar de mãos vazias na neve.
 **Aparência:** Marujo baixo e calvo de peito largo, macacão de lona cor de ferrugem e botas ferradas feitas para não escorregar no gelo. Carrega um cutelo largo de desossa atado ao pulso direito com três voltas de corda.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -9908,9 +10613,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Enquanto esse cabo aguentar meu punho, o ferro não cai na neve. Dá dois passos para o lado se não quiser pagar a conta do estrago."
 
 ## RUN-CRT-adnere-o-confiavel — Kenji da Bolsa-Seca
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Estafeta veterano das estradas costeiras que entrega recado lacrado sob chuva, barranco caído ou bloqueio de guarda sem atrasar um sino.
 **Aparência:** Homem de meia-idade com barriga discreta e pernas rápidas, colete cáqui besuntado de graxa impermeável, boina escura de feltro e sapatilhas de borracha. Carrega um alforje de couro encerado atravessado no peito.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -9932,9 +10638,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Dão três solavancos seguidos no fundo da jangada até soltar a quilha da areia e somem por baixo de uma onda pequena.)"
 
 ## RUN-CRT-mihira-aspecto-ascendente — Zafira, Juíza das Nuvens
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Juíza das altitudes que desce dos penhascos quando a rixa entre tribos e bandos ameaça incendiar o vale inteiro.
 **Aparência:** Figura alta de manto comprido em lona cinza-claro costurada com lascas de mica, cabeça descoberta e trança prateada solta ao vento. Traz uma balança de ferro no ombro e um farol manual de vidro espesso na ponta de um bastão.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -9944,9 +10651,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A conversa da montanha acabou no pôr do sol. Larguem esses ferros na pedra ou expliquem à luz do farol quem puxou o primeiro corte."
 
 ## RUN-CRT-protetor-velado — Bram da Ladeira-Muda
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Guia silencioso das passagens geladas que escolta viajante perdido durante a noite e some antes que alguém puxe moeda.
 **Aparência:** Homem robusto de lenço de lã amarelo-sujo amarrado do queixo ao nariz, poncho curto de pelo de cabra marrom e cantil de barro nas costas. Carrega ganchos de escalada batidos em ferro bruto no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -9956,9 +10664,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Guarda a prata que aqui não tem balcão aberto. Pise onde minha bota marcou que a fumaça da aldeia aparece depois da curva."
 
 ## RUN-CRT-lisa-e-dolly — Mara e Lã-Torta
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Pastora jovem das encostas e sua carneira teimosa, famosas nas feiras por queijo salgado e pechincha difícil.
 **Aparência:** Moça sardenta de cabelo cacheado curto preso com grampos de osso e avental de pano cru manchado de soro. Anda sempre ao lado de uma carneira magricela de chifre torto com chocalho de lata no pescoço.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -9968,9 +10677,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A Lã-Torta torceu o focinho para essa moeda fina! Põe mais duas de cobre aí se quiser levar peça curada no vento frio."
 
 ## RUN-CRT-conjurador-do-olho-rubi — Óscar Prisma-Roxo
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Físico caseiro das alturas que lapida cacos de vidro vulcânico violeta para acender faróis de sinal e derreter cadeado de gelo.
 **Aparência:** Homem atarracado de jaleco de couro verde-azeitona, óculos de aro grosso com lentes violetas e lenço sujo de fuligem. Usa dedeiras de pano grosso contra queimadura e carrega bolsas de cacos pesados.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -9980,9 +10690,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Espera a nuvem sair da frente que essa lente fura tábua de pinho! Só faz favor de olhar para o lado antes de eu virar o aro."
 
 ## RUN-CRT-adorante-de-dragoes-ottrani — Davi Escuta-Voo
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Observador veterano das correntes de ar que lê o voo dos grandes lagartos alados para avisar aldeões quando vem geada fora de hora.
 **Aparência:** Idoso corcunda e rijo de barba grisalha em ponta, jaqueta acolchoada de feltro cinza e corneta de chifre de bode pendurada no peito. Carrega caderneta de cortiça riscada a carvão com mapas de vento.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -9992,9 +10703,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quando eles descem roncando perto da encosta, em dois dias o gelo fecha o bebedouro. Sobe com a lenha seca enquanto ainda tem sol."
 
 ## RUN-CRT-conjurador-acorrentado — Ciro Ferro-Solto
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Fugitivo de uma prisão de pedra-pomes que aprendeu a raspar as próprias manilhas de ferro para soltar estalo e faísca na briga.
 **Aparência:** Homem de ombros largos e cabeça raspada, camisa de sacaria tingida de azul-lavado com mangas curtas e duas manilhas enferrujadas batendo nos tornozelos. Enrola um pedaço de cabo de aço na mão esquerda.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -10004,9 +10716,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Prenderam esse ferro no meu pé achando que eu ia morrer no buraco. Agora carrego o resto para pagar de volta a quem fechou a tranca."
 
 ## RUN-CRT-lorde-mallat — Dom Otávio Chapa-Alta
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Magnata de fundições e estaleiros de guerra que banca oficiais subalternos, tranca carga de minério e nunca entra em doca sem guarda.
 **Aparência:** Homem enxuto e pálido de casacão de lã cor de ferrugem, colete de couro com corrente de bronze e cabelo oleado para o lado. Carrega bengala curta de ferro fundido com punho de osso.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -10016,9 +10729,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Sua ferraria bate bom aço, mas falta quem segure o vento contra o cais. Fecha negócio comigo que amanhã cedo a carga já sai livre."
 
 ## RUN-CRT-obtentor-armado — Rômulo Pena-Seca
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Cobrador de contratos vencidos nos armazéns do porto que bate ponto de dívida com caderno engordurado e gancho de fardo na cinta.
 **Aparência:** Homem mirrado de ombros curvos, avental de couro preto sobre blusa listrada de estivador e óculos de aro fino tortos no nariz. Carrega gancho de puxar saco na fivela traseira e maço de recibos amassados.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -10028,9 +10742,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Sua nota venceu ontem no toque das seis com multa dobrada. Aceito prata, lingote de ferro ou dois tonéis de sebo limpo — decide logo."
 
 ## RUN-CRT-diretora-telsi — Regente Nora Passo-Rijo
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Instrutora severa de pátio fechado que molda recrutas jovens na régua e despacha para o front só quem aguenta pressão sem chiar.
 **Aparência:** Mulher alta de pele crestada e cabelo castanho cortado reto na orelha, túnica cinza de gola aberta com apito de latão no cordão e bota gasta no calcanhar. Anda com prancheta de madeira e régua de chumbo.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -10040,9 +10755,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Força sem ordem vira comida de peixe no primeiro desembarque. Alinhem esses escudos de novo até o vento passar sem achar brecha."
 
 ## RUN-CRT-legionario-de-ferro — Piqueiro de Lastro
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Infantaria rasa de marcha longa que carrega escudo estreito, pá dobrável e ração dura para cavar trincheira antes do tiroteio.
 **Aparência:** Soldado magrelo de queixo duro usando gorro de feltro reforçado com tira de cobre e brigantina de couro suja de cal. Carrega pá dobrável na cintura esquerda e escudo de prancha de carvalho pregueada.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -10076,9 +10792,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Dois dedos para a esquerda e mantém a vela firme. Tem dente de pedra logo abaixo dessa espuma verde, mas hoje o canal abre."
 
 ## RUN-CRT-maryam-a-protetora-do-templo — Dalva do Farol-Baixo
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Zeladora de uma ermida seca perto do cais que serve chá quente para estivadores tontos de fuligem e guarda ex-votos de brisa boa.
 **Aparência:** Senhora baixinha e ágil de xale de crochê cinza, saia de lona azul-marinho barrada de sal e lenço atado em coque firme. Mantém um bule de estanho sempre chiando perto do fogareiro do batente.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -10088,9 +10805,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Senta no degrau que o vento logo leva esse cheiro de óleo embora. Remar com o pulmão apertado só rende casco virado."
 
 ## RUN-CRT-marinheiro-ventonato — Caio Fareja-Brisa
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Gajeiro de escuna ligeira que sente virada de rajada na pele e sobe até a verga alta no escuro sem usar cinto nem rede.
 **Aparência:** Rapaz baixinho e sardento de macacão de lona cinza com suspensórios vermelhos desbotados, cabelo espetado de sal e uma fita amarela atada no punho para ler o rumo do vento.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -10112,9 +10830,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Passa rente às chaminés abrindo as pontas, rasga a cortina de fuligem do cais e some de volta na altura do farol.)"
 
 ## RUN-CRT-peixeiro-picareta — Juca Balança-Manca
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Vendedor liso das pontes baixas que empurra sardinha passada em balança viciada e vira a esquina correndo ao ouvir apito da guarda.
 **Aparência:** Homem barrigudo de boné listrado, bigode caído e botas de borracha remendadas com piche. Empurra carrinho de madeira de roda torta cheio de gelo derretido e balança de mola frouxa.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -10136,9 +10855,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Estoura a crosta da trilha num jorro de areia quente, bate a boca no aro da roda e mergulha outra vez antes da flecha.)"
 
 ## RUN-CRT-general-das-dunas — Comandante de Areia-Rasa
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Chefe calejado de posto de areia que segura disciplina de tropa na sede, reparte água na concha e coordena vigia nos poços abertos.
 **Aparência:** Homem compacto e crestado de sol, turbante branco gasto preso sob o queixo e peitoral de couro grosso com talas de madeira de tamareira. Traz cântaro duplo de cobre pendurado na cintura.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -10148,9 +10868,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem vira o cantil de uma vez dorme na vala antes do poço. Mantém o passo miúdo e o pano amarrado no nariz."
 
 ## RUN-CRT-defensores-do-disco-solar — Ronda da Cisterna
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Guarnição firme dos portões e cisternas que reveza turnos no calor seco e empurra batedor de fora para longe das barracas de mercado.
 **Aparência:** Trio de soldados de ombros curtos usando chapéus cônicos de junco, jaquetas de pano cru com faixa ocre e chuços compridos junto de escudos redondos de couro esticado.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -10160,9 +10881,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O mercado corre limpo até o último sino da tarde. Quem tentar furar fila perto da cisterna passa a noite fora da murada."
 
 ## RUN-CRT-barbara-a-cacadora-de-reliquias — Ivete Quebra-Lacre
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Escavadora prática e tagarela que entra em galeria fechada levando corda de sisal, chá frio e mão boa para soltar dobradiça travada.
 **Aparência:** Mulher robusta de cabelo grisalho curto e pano úmido amarrado na testa, macacão de brim desbotado com joelheiras de couro, picareta curta no cinto e cantil de folha-de-flandres.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -10172,9 +10894,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Metade do bando dispara correndo ao ouvir a pedra ranger, mas quase sempre é tranca velha secando sem um pingo de sebo."
 
 ## RUN-CRT-espectros-agrilhoados — Cadeias da Rampa-Fria
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: E · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Fila arrastada de prisioneiros antigos amarrados no mesmo cabo enferrujado que desce as ladeiras úmidas sem lembrar por que ainda caminha.
 **Aparência:** Seis figuras enxutas enroladas em sacos de aniagem podre com boias de cortiça carcomidas nos ombros e um cabo de âncora apodrecido atravessando os pulsos de todos em sequência.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -10184,9 +10907,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Um pé atrás do outro até o trapiche vazio. Carcereiro virou pó faz tempo, mas o grilhão ainda pesa igual."
 
 ## RUN-CRT-legiao-dos-desgarrados — Companhia Sem-Bandeira
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-10`
 **Papel:** Tropa perdida sem estandarte que roda pelas vielas caídas gritando ordens trocadas e investindo contra muro quebrado.
 **Aparência:** Bando esfarrapado de marinheiros e soldados desencontrados carregando pedaços de remo lascado, chapéus furados de água e um mastro nu sem pano nenhum no centro da marcha.
+**Raça:** Brumoso
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -10208,9 +10932,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Arrasta o peso pelo degrau lodoso, sopra um vento gelado de cera azeda e derruba o lampião da parede no chão.)"
 
 ## RUN-CRT-espectrografo — Breno da Lente-Salgada
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Fotógrafo teimoso que monta caixote de lente e chapa de prata perto da névoa para flagrar como o frio do porto se dobra no ar.
 **Aparência:** Homem corpulento e calvo de avental de borracha amarela, caixa óptica de madeira preta pendurada no peito por alças de couro, pano verde sobre a nuca e bigode cheirando a vinagre de revelação.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -10232,9 +10957,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Sobrou só você na praia outra vez? Entra por essa fresta estreita que lá em cima o vento corta até o osso."
 
 ## RUN-CRT-cultista-do-aperto-mortal — Devoto do Gancho-Rente
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: C · sistema: energia_amaldicoada · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Devoto seco das vielas molhadas que carrega gancho curto de estiva e caça viajante cansado antes que alcance a luz do farol.
 **Aparência:** Homem careca e largo de ombros vestido com oleado preto remendado a cera, luva de malha enferrujada na mão esquerda, queixo liso e dois ganchos de fardo atados no antebraço.
+**Raça:** Humano de Runeterra
 **Ilha:** Cidade do Mármore Frio
 **Facção:** Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -10256,9 +10982,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Cheira a sola fresca na lama, solta um latido de lata vazia e dispara pelo corredor atrás da luz balançando.)"
 
 ## RUN-CRT-tio-milty — Tio Quirino
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Tio resmungão das casas na copa alta que briga pela gritaria da molecada enquanto cola roda de carrinho e tira bolo quente do forno.
 **Aparência:** Sujeitinho atarracado de orelhas peludas aparadas, óculos grossos na ponta do nariz, avental xadrez sujo de farinha e chinelos de feltro verde de ponta curvada.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -10280,9 +11007,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Levanta a tampa de uma vez soprando tinta azul no nariz do curioso, estala o trinco e sai quicando pela escada.)"
 
 ## RUN-CRT-sossega-o-facho — Zé Fecha-Janela
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Vizinho azedo de meia e regador que ronda os galhos altos depois das dez mandando seresta e tambor pararem na hora.
 **Aparência:** Homem miúdo e careca de meias de lã listradas até a canela, blusão de flanela bege abotoado fora do lugar e um regador de lata furado para assustar barulhento da janela.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -10292,9 +11020,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Aqui mora gente que acorda cedo para consertar telhado! Fecha esse tambor ou vai banho frio de regador lá de cima!"
 
 ## RUN-CRT-prefeito-bombadao — Regedor Braço-de-Tonel
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-02`
 **Papel:** Face festeira do administrador local quando tira o paletó nos jogos da praça para provar que ainda suspende tonel no braço.
 **Aparência:** Baixote peitudo de macacão azul-cobalto arregaçado nos cotovelos, suspensório de couro reforçado e chapéu-coco com pena presa no cinto enquanto carrega barris de cidra no ombro.
+**Raça:** Felpudo
 **Ilha:** Figueira das Oficinas
 **Facção:** Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -10328,9 +11057,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "(Estica até o teto atrás da visita faladeira, revira os olhos amarelos e encolhe de novo para a fresta da porta.)"
 
 ## RUN-CRT-devoto-dedicado — Amaro Varre-Degrau
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: haki · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Estivador devoto das docas que lava a escadaria do templo cedo antes de puxar rede de sardinha no barco de pesca.
 **Aparência:** Homem corpulento de meia-idade com calção de lona cáqui, faixa vermelha na cabeça contra o suor, vassoura de piaçava no ombro e cordão de vértebras de peixe no pulso.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -10388,9 +11118,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Peguem o galho caído na vala para aquecer a cozinha. Deixem o tronco novo em paz até outra chuva grossa passar."
 
 ## RUN-CRT-cacador-de-magos-estrambolico — Ademar Sonda-Frouxa
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: B · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Batedor desastrado que monta geringonças de lata e imã para farejar feitiço no cais, confundindo sempre chaleira fervendo com bruxaria.
 **Aparência:** Homem atarracado de bigode torto, colete cor de tijolo cheio de bolsos de lona, óculos grossos presos por barbante e lata de bronze no punho.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -10400,9 +11131,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O ponteiro girou três vezes perto do beco! Ou tem feitiço ali, ou a padaria acendeu o forno grande. Me paga o café que eu checo."
 
 ## RUN-CRT-alina-sonhaluz — Clarice Pavio-Mansinho
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: A · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Artesã jovem das ruas molhadas do porto que enche potes de vidro com óleo leve para espantar o breu dos becos e acalmar vizinhos assustados.
 **Aparência:** Jovem de tranças curtas escuras, blusa de algodão verde-musgo arregaçada, rosto sardento e cesto de vime cheio de potes foscos e velas de sebo.
+**Raça:** Humano de Runeterra
 **Ilha:** Muralha do Trigo Branco
 **Facção:** Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -10412,9 +11144,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Rua escura deixa até velho valente olhando por cima do ombro. Dois cobres levam esse pote, e ele aguenta chuva fina até o amanhecer."
 
 ## RUN-CRT-brynhir-cantotrovejante — Dagmar Voz-de-Muralha
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Veterana de convés e marcha cuja voz grave atravessa nevasca e gritaria de abordagem, mantendo remadores e guerreiros no mesmo passo.
 **Aparência:** Mulher compacta de ombros largos, cabelo castanho raspado de um lado, jaquetão de lã bordô e bastão curto de ferro com argola de cobre.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -10424,9 +11157,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quem resmungar de frio vai limpar o porão até suar. Acerta o compasso no meu grito que a gente fura essa nevasca antes do meio-dia."
 
 ## RUN-CRT-jardineira-ophelis — Hanae Canteiro-Baixo
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Cultivadora paciente dos terraços úmidos que mantém mudas medicinais para cortar febre de viagem e ensina a molecada a enxertar galho sem rasgar a casca.
 **Aparência:** Mulher de rosto largo e pele queimada de sol, lenço roxo na nuca, calça de brim arregaçada e pá pequena de cabo gasto apoiada na coxa.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -10436,9 +11170,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Levar erva fresca sem raiz inteira é jogar moeda no mar. Espera eu separar a muda no pano úmido que ela chega viva na próxima ilha."
 
 ## RUN-CRT-mae-espirito — Dama da Bica Verde
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Guardiã velha das nascentes de água doce que esconde as bicas limpas do olho ganancioso de navios de guerra e acalma bichos do mato.
 **Aparência:** Figura alta de costas curvadas, capa de musgo seco salpicada de conchas, mãos escuras de barro fino e cajado oco por onde pinga água doce.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -10448,9 +11183,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Enche teu barril e segue caminho sem cortar ramo verde. Quem suja a nascente descobre rápido que o mato fecha a trilha de volta."
 
 ## RUN-CRT-dona-raiz — Vó Kasumi do Pilão
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Anciã rabugenta das clareiras secas que ferve cascas amargas para fechar corte de arpão e guarda na cabeça cada atalho escondido do morro.
 **Aparência:** Senhora magra de coque grisalho preso por um garfo de osso, saia remendada cor de terra e cesto fundo de cipó pendurado no antebraço.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -10460,9 +11196,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tira essa botina pesada de cima da minha erva! Se quiser pomada pra corte de corda, senta no banco e espera a água amornar."
 
 ## RUN-CRT-fadinha-floral — Bisca do Pólen
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: reiatsu · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-03`
 **Papel:** Criatura miúda dos pomares costeiros que espalha pólen entre laranjeiras e vive sumindo com bússolas e tampas de cantil de marujo distraído.
 **Aparência:** Serzinho do tamanho de um coco, penas marrons e amarelas nos ombros, saia de casca de semente e um chocalho de vagem amarrado na cintura.
+**Raça:** Encantado
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Ionia
 **Escola e sistema:** Respiro de Aço Liso (`reiatsu`)
@@ -10472,9 +11209,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tua tampa de cantil caiu no ninho de cima! Deixa um punhado de açúcar mascavo no muro que eu jogo ela de volta sem quebrar."
 
 ## RUN-CRT-sonhadora-da-cancao-draconica — Selma da Corda Fina
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Trovadora das escarpas altas que acerta a afinação pelo assobio do vento entre as pedras e canta modas antigas para segurar o medo em noite fechada.
 **Aparência:** Moça de traços angulosos, cabelos ruivos presos num pano listrado, poncho de lã crua e viola pequena de caixa abaulada.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -10484,9 +11222,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quando o eco volta rachado do penhasco, a rajada vai virar de leste em meia hora. Recolhe a lona da barraca antes do último verso."
 
 ## RUN-CRT-domador-de-yetis — Galdino Laço-Rijo
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Amansador calejado que viaja ao norte para laçar feras peludas da neve, domá-las no cansaço e vendê-las para puxar carga ou brigar em arena.
 **Aparência:** Homem seco de barba branca curta, macacão de couro cru manchado de graxa, chapéu de feltro surrado e gancho de ferro preso no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -10496,9 +11235,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Corda fina não segura bicho que derruba trenó com o ombro. Se teu bando quer comprar a fera mansa, prepara o porão reforçado e paga adiantado."
 
 ## RUN-CRT-cartografia-alada — Tereza Vela-de-Prumo
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: alquimia · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Pilota de pipa de lona e madeira balsa que sobe nas correntes do penhasco para rabiscar recifes ocultos e canais rasos que escapam do olhar do cais.
 **Aparência:** Jovem alta de cabelo cacheado preso em coque firme, blusão amarelo impermeável, tubo de lata nas costas e compasso de madeira no pescoço.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -10508,9 +11248,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O banco de areia sul andou duas braças desde a última lua. Quer o rabisco atualizado ou vai arriscar a quilha no chute?"
 
 ## RUN-CRT-reconstrutora-do-imperio — Zainab Pedra-Seca
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_CARTAS_PERSONAGENS · raça: RUN-RAC-01`
 **Papel:** Mestra de obras exigente que ergue comportas, quebra-mares e calçadas sob o sol forte sem tolerar bloco fora de esquadro nem atraso de carroça.
 **Aparência:** Mulher robusta de turbante cor de ferrugem, túnica sem mangas cheia de respingos de cimento e fio de prumo enrolado no punho.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -10547,9 +11288,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 # Personagens originais de Runeterra
 
 ## RUN-ORI-branca-do-casco-de-pedra — Branca do Casco de Pedra
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: C · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Carpinteira naval casca-grossa que troca tábuas podres por prancha de lei e enxota capitão mão-de-vaca que quer milagre com madeira verde.
 **Aparência:** Mulher atarracada de braços fortes marcados por lascas, cabelo grisalho amarrado num nó apertado, calça de lona encerada e formão largo preso no cinto.
+**Raça:** Humano de Runeterra
 **Ilha:** Bacia da Vela Alva
 **Facção:** Estaleiros de Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -10559,9 +11301,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Economizar no calafeto rende uma piada ótima até o mar abrir no joelho. Deixa três dias na carreira que eu devolvo esse casco seco."
 
 ## RUN-ORI-tadeu-alvorada — Tadeu Alvorada
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: D · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Sargento metódico dos portões de terra que ensina novato a checar fivela, contar carroça sem perder a fila e barrar contrabando antes do almoço.
 **Aparência:** Homem enxuto de bigode bem aparado, gibão de couro batido azul-marinho, cota de malha limpa sob os ombros e caderno surrado na mão.
+**Raça:** Humano de Runeterra
 **Ilha:** Vila dos Moinhos Azuis
 **Facção:** Guarda de muralha em Demacia
 **Escola e sistema:** Guarda Destemida e Aço de Demacia (`ferro_negro`)
@@ -10571,9 +11314,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Sem carimbo do cais a carroça fica fora da cancela até o pôr do sol. Abre as duas tampas da caixa que eu não tenho o dia inteiro."
 
 ## RUN-ORI-helena-cordeiro — Helena Cordeiro
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · rank: E · sistema: mana · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Escultora quieta que talha batentes e soleiras de pedra branca para abafar feitiço ruim nas chácaras da costa e tranca seus cadernos antigos sob o assoalho.
 **Aparência:** Mulher esguia com mãos ásperas de cal, lenço cinza dobrado nos ombros, avental riscado de cinzel e bolsa pequena cheia de cunhas de madeira.
+**Raça:** Humano de Runeterra
 **Ilha:** Cerca dos Sinos de Beiral
 **Facção:** Ofício de pedra em Demacia
 **Escola e sistema:** Magia de Petricita e Luz de Demacia (`mana`)
@@ -10583,9 +11327,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Entrego marco de porta e soleira lisa pro gado não estragar. Se veio caçar história velha de feitiço, procura em outra venda."
 
 ## RUN-ORI-severo-lamina-rubra — Severo Lâmina-Rubra
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: B · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Instrutor durão dos pátios de areia que ensina jogo de pés e defesa curta a quem aguentar sol no lombo sem reclamar do preço.
 **Aparência:** Homem rijo de cabeça raspada, peito largo marcado por nódoas antigas, bota sem fivela e espada de madeira lascada encostada no joelho.
+**Raça:** Humano de Runeterra
 **Ilha:** Bastião do Aço Grosso
 **Facção:** Pátios de treino em Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -10595,9 +11340,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Bravata não tapa costela descoberta. Recua o pé esquerdo, para de olhar pro meu rosto e tenta acertar outra vez."
 
 ## RUN-ORI-vanda-de-rokrund — Vanda Cinzel-Frio
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: C · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Ferreira forte das ravinas geladas que bate ferradura reforçada, arpão e machado grosso que não estalam quando o termômetro cai.
 **Aparência:** Mulher encorpada de braços queimados pelo fogo, gorro de lã chumbo, avental de couro oleado e tenaz pesada pendurada na mesa.
+**Raça:** Humano de Runeterra
 **Ilha:** Rokrund
 **Facção:** Forjas de fronteira em Noxus
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -10607,9 +11353,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Aço apressado racha no primeiro vento seco. Dez lâminas boas custam prata no balcão; fiado aqui só sai em prego torto."
 
 ## RUN-ORI-dario-da-garca-preta — Dário da Garça Preta
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Noxus · rank: D · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Vigia de torre gelada que limpa o rifle duas vezes por turno e troca tabaco seco por notícia fresca dos veleiros que cortam o estreito.
 **Aparência:** Homem magricela de casaco encerado forrado de lã crua, gorro de pelo gasto e bandoleira larga cheia de munição embrulhada em pano.
+**Raça:** Humano de Runeterra
 **Ilha:** Molhe da Chaminé Preta
 **Facção:** Vigília costeira de Noxus
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
@@ -10619,9 +11366,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Gelo fino trava a mola na pior hora possível. Entra da ventania, acende o cachimbo e me conta quantas velas cruzaram o canal ontem."
 
 ## RUN-ORI-kaelen-vento-calmo — Kenji Rema-Manso
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: respiracao · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: B · sistema: respiracao · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Remador tranquilo de canal que conduz barcaça rasa pela correnteza certa e gasta a maré baixa praticando golpes de bambu no trapiche.
 **Aparência:** Homem esguio de camisa de linho cinza, chapéu cônico de palha esfiapado, calça arregaçada até o joelho e varejão de remo ao lado da perna.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto das Barcas Pintadas
 **Facção:** Barqueiros livres de Ionia
 **Escola e sistema:** Escola do Vento (`respiracao`)
@@ -10631,9 +11379,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Senta no meio do banco e larga o remo de lado. Brigar com a maré enche a mão de bolha e ainda te faz perder a saída pro sul."
 
 ## RUN-ORI-yumi-das-folhas-de-sal — Soraia Nó-de-Junco
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: C · sistema: chakra · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Calígrafa de trapiche que vende tiras de papel impermeável para espantar mofo e salitre das cordas e caixotes em viagens longas.
 **Aparência:** Mulher miúda de trança lateral presa com concha lisa, jaleco bege manchado de nanquim, pincel fino no bolso do peito e bolsa de pano cruzada.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio das Pontes Rubras
 **Facção:** Artesãos costeiros de Ionia
 **Escola e sistema:** Selos de Barreira de Ionia (`chakra`)
@@ -10643,9 +11392,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Se colar essa tira na parte molhada da proa, não dura duas léguas. Prende por dentro do paiol que a carga chega seca no outro porto."
 
 ## RUN-ORI-soren-tranca-de-sino — Bira Tigela-Morna
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: ki · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · rank: D · sistema: ki · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Monge cozinheiro que varre pedra fria antes do sol nascer, serve caldo grosso de nabo para náufrago cansado e acerta o fôlego de quem chega trêmulo.
 **Aparência:** Homem corpulento de bigode ralo, túnica cor de ferrugem presa por corda grossa, tamanco de madeira gasto e concha de sopa enfiada na faixa.
+**Raça:** Humano de Runeterra
 **Ilha:** Santuário do Tambor Largo
 **Facção:** Casa de abrigo em Ionia
 **Escola e sistema:** Monges de Shojin (`ki`)
@@ -10655,9 +11405,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ninguém decide direito com o estômago roncando e o pulso duro. Come essa sopa quente primeiro que a resposta costuma clarear sozinha."
 
 ## RUN-ORI-bjorn-quebra-gelo — Bjorn Quebra-Gelo
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: B · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Arpoeiro e condutor de trenó que sonda placa de gelo traidora e leva sal, remédio e farinha para enseadas ilhadas pela neve grossa.
 **Aparência:** Homem parrudo de barba clara cheia de nós, casaco grosso cinza-escuro, botas forradas com couro de foca e picareta curta no ombro.
+**Raça:** Humano de Runeterra
 **Ilha:** Rakelstake
 **Facção:** Comboios de gelo em Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -10667,9 +11418,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Ouviram esse estalo fino debaixo da roda? Todo mundo afastado e pisando leve, que eu já tirei duas carroças dessa água este mês."
 
 ## RUN-ORI-astrid-da-foice-branca — Astrid da Foice Branca
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: C · sistema: mana · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Erveira e batedora das encostas geladas que colhe musgo medicinal na pedra nua e não deixa saqueador de passo manso entrar no povoado.
 **Aparência:** Mulher firme de cabelos ruivos presos sob touca de lã crua, capa azul esgarçada, cinto cheio de sacos de couro e foice pequena de aço polido.
+**Raça:** Humano de Runeterra
 **Ilha:** Campos das Tendas Azuis
 **Facção:** Batedores de costa em Freljord
 **Escola e sistema:** Gelo Verdadeiro e Semideuses (`mana`)
@@ -10679,9 +11431,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Esse rasgo no ombro não fecha na base da teimosia. Encosta perto da brasa e segura firme enquanto eu passo a linha."
 
 ## RUN-ORI-tarek-dente-de-foca — Tarek Dente-de-Foca
-`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · rank: D · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Caçador de mar branco que troca óleo de peixe grosso, pele impermeável e atalhos limpos entre paredões de gelo que mudam toda estação.
 **Aparência:** Homem baixo e largo de gorro preto de pele, luvas enormes remendadas, bota de cano alto untada com sebo e arpão de osso nas costas.
+**Raça:** Humano de Runeterra
 **Ilha:** Ilhotas da Neve Redonda
 **Facção:** Pescadores de gelo em Freljord
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -10691,9 +11444,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A fenda detrás do pico azul virou canal raso ontem. Leva remo de reserva e não aposta teu casco na água parada demais."
 
 ## RUN-ORI-otavio-engrenagem — Otávio Engrenagem
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: D · sistema: alquimia · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Relojoeiro de canto de rua que recupera bússola afogada, tranca velha e prótese simples por moeda que trabalhador consegue pagar.
 **Aparência:** Homem de ombros caídos com lupa dupla presa na testa, camisa cinza de mangas curtas, avental de bolsos estreitos e pano cinza de graxa no bolso.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços de Latão e Vidro
 **Facção:** Oficinas de bairro em Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -10703,9 +11457,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Oficina de vitrine só gosta de encomenda que paga o aluguel do mês inteiro. Deixa tua bússola aí que com duas molas novas ela dura mais dez anos."
 
 ## RUN-ORI-camila-lente-de-vidro — Camila Lente-de-Vidro
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: C · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Atiradora de torre que regula luneta de sinal, anota cada quilha no canal e solta tiro na espuma para segurar barco apressado.
 **Aparência:** Mulher enxuta de jaqueta azul-petróleo justa, lenço branco no pescoço, óculos de mira pendurados sobre o peito e carabina limpa ao lado do banco.
+**Raça:** Humano de Runeterra
 **Ilha:** Ponte dos Arcos Rebitados
 **Facção:** Vigias de ponte em Piltover
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
@@ -10715,9 +11470,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Baixa o pano e passa devagar debaixo do arco! Se tentar furar a fila com vela cheia, o próximo tiro cai bem na frente do teu leme."
 
 ## RUN-ORI-mario-do-relogio-seco — Mário do Relógio Seco
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · rank: E · sistema: alquimia · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Zelador antigo dos pátios altos que acerta o relógio da praça, destranca portão cedo e decora cada escada curta quando começa a chover.
 **Aparência:** Senhor miúdo de colete cinza abotoado até o pescoço, boné gasto de pano, molho de chaves pesando no cinto e relógio de bolso amarrado em corrente.
+**Raça:** Humano de Runeterra
 **Ilha:** Colégio das Cúpulas Claras
 **Facção:** Zeladores da parte alta em Piltover
 **Escola e sistema:** Engenharia Hextec de Piltover (`alquimia`)
@@ -10727,9 +11483,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Falta quatro minutos pro sino bater e você já tá perdendo o fôlego na escada. Ajeita esse caderno e entra devagar que ninguém morde."
 
 ## RUN-ORI-ze-do-vapor-verde — Zé do Vapor Verde
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: C · sistema: alquimia · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: C · sistema: alquimia · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Encanador calejado dos becos de baixo que fecha vazamento ácido com braçadeira e solda grossa sem extorquir vizinho sem moeda.
 **Aparência:** Homem largo de pescoço curto, máscara de pano dobrada no queixo, macacão de lona cinza com remendo de borracha preta e chave grifo apoiada no ombro.
+**Raça:** Humano de Runeterra
 **Ilha:** Becos do Vapor Verde
 **Facção:** Ofício de manutenção em Zaun
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
@@ -10739,9 +11496,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Sentiu cheiro doce saindo do ralo? Puxa o povo pra fora e me chama logo, porque esse gás não avisa duas vezes antes de apagar alguém."
 
 ## RUN-ORI-nivea-lata-velha — Nívea Lata-Velha
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: D · sistema: alquimia · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: D · sistema: alquimia · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Sucateira esperta das galerias inferiores que revira descarte vindo da parte alta e vende válvula e mola inteira por metade do preço novo.
 **Aparência:** Mulher magra de mãos rápidas, luvas de raspa sem ponta nos dedos, óculos de proteção erguidos na testa e carrinho de ferro rangendo de peça solta.
+**Raça:** Humano de Runeterra
 **Ilha:** Feira das Lonas Molhadas
 **Facção:** Comércio de sucata em Zaun
 **Escola e sistema:** Alquimia Quimtec de Zaun (`alquimia`)
@@ -10751,9 +11509,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O que Piltover joga fora paga a luz de três oficinas aqui embaixo. Escolhe logo tua mola que eu quero fechar a lona antes da chuva suja."
 
 ## RUN-ORI-beto-garganta-de-cobre — Beto Garganta-de-Cobre
-`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: B · sistema: fator_mutante · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · rank: B · sistema: fator_mutante · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Estivador antigo e porta-voz de cais que usa uma placa de latão no pescoço e põe ordem nas reuniões de turno sem precisar berrar.
 **Aparência:** Homem corpulento de ombros marcados pela alça de saco, colarinho aberto mostrando o aro de cobre na garganta e avental duro de óleo seco.
+**Raça:** Humano de Runeterra
 **Ilha:** Porões das Bombonas
 **Facção:** Estivadores das docas em Zaun
 **Escola e sistema:** Mutação Quimtec e Simbiose do Vazio (`fator_mutante`)
@@ -10763,9 +11522,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "A gente iça tonel até escurecer pra ninguém dormir de barriga vazia. Se o pagamento falhar na sexta de novo, os guindastes ficam parados."
 
 ## RUN-ORI-amira-da-cisterna-dourada — Salma da Cisterna Funda
-`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: C · sistema: mana · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Fiscal justa dos açudes que mede cota de água em balde igual para todo mundo e barra atravessador quando a seca aperta.
 **Aparência:** Mulher madura de braços firmes, turbante areia bem amarrado, camisa de algodão simples e caderno engraxado preso por corda na cintura.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto das Ânforas
 **Facção:** Controle das águas em Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -10775,9 +11535,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Em mês de poeira, balde de comerciante rico leva a mesma medida que balde de pedreiro. Pega teu lugar na fila que dá água pra todo mundo."
 
 ## RUN-ORI-khalid-guia-de-duna — Khalid Guia-de-Duna
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Guia seco de caravanas que sente a virada da brisa noturna e sabe achar sombra e água doce entre um mar de areia e outro.
 **Aparência:** Homem magro de pele curtida pelo sol, lenço bege enrolado no rosto, espingarda embrulhada em trapo limpo e dois cantis de couro cruzados na sela.
+**Raça:** Humano de Runeterra
 **Ilha:** Capital do Canal Dourado
 **Facção:** Guias de travessia em Shurima
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
@@ -10787,9 +11548,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Bebeu metade do cantil antes do sol esquentar, pode dar meia-volta pro portão agora. Anda no passo da fila e poupa saliva."
 
 ## RUN-ORI-samir-sombra-de-palmeira — Tariq da Varanda Fresca
-`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Shurima · rank: D · sistema: mana · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Dono de venda na beira do rio que serve chá de hortelã fresco e guarda carta de marujo que precisa subir a serra antes da maré.
 **Aparência:** Homem redondo de bigode largo, camisola branca leve de algodão, chinelo de couro gasto e bandeja de latão equilibrada sem tremor numa mão só.
+**Raça:** Humano de Runeterra
 **Ilha:** Docas de Âmbar e Areia
 **Facção:** Estalagem de porto em Shurima
 **Escola e sistema:** Magia Solar e Ascensão de Shurima (`mana`)
@@ -10799,9 +11561,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tira essa areia da bota e senta onde o vento do rio bate. Aqui a notícia chega primeiro e o primeiro copo sai por conta da casa."
 
 ## RUN-ORI-liria-da-brasa-solar — Nadira do Braseiro Alto
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: B · sistema: mana · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Ajudante dedicada dos pátios altos que abastece braseiros contra a geada, ferve caldo para romeiros cansados e limpa escudos gastos.
 **Aparência:** Jovem de cabelos castanhos num coque frouxo, túnica grossa cor de tijolo, avental de pano manchado de cinza e luva grossa de couro para pegar panela.
+**Raça:** Humano de Runeterra
 **Ilha:** Pátio do Espelho Ardente
 **Facção:** Serviço de pátio em Monte Targon
 **Escola e sistema:** Ordem Solari (`mana`)
@@ -10811,9 +11574,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Vento dessa altitude não respeita capa grossa nenhuma. Encosta o pé perto do braseiro que já sai uma caneca de caldo quente."
 
 ## RUN-ORI-ciro-do-arco-prateado — Ciro do Arco Prateado
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: A · sistema: mana · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Mensageiro leve das encostas altas que troca raiz rara por óleo e linho nos vilarejos de baixo sem deixar marca na neve.
 **Aparência:** Rapaz esguio de capote cinza comum, gorro escuro puxado sobre as orelhas, arco curto embrulhado no pano e sapatilha de couro macio.
+**Raça:** Humano de Runeterra
 **Ilha:** Grutas da Prata Calada
 **Facção:** Batedores discretos em Monte Targon
 **Escola e sistema:** Ordem Lunari (`mana`)
@@ -10823,9 +11587,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Deixei dois feixes secos atrás da parede do moinho. Amanhã à noite deixa o sal e um metro de pano limpo ali que a conta fecha."
 
 ## RUN-ORI-maelo-do-degrau-frio — Maelo do Degrau Frio
-`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: Ilhas do Céu · cultura: Runeterra (League of Legends) · subcultura: Monte Targon · rank: C · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Carregador parrudo que puxa lenha seca, farinha e óleo por lances de escada onde bicho de carga escorrega e trava.
 **Aparência:** Homem baixo e largo de pernas fortes, cesto trançado amarrado nas costas com corda larga, luva de lã grossa e lenço listrado tapando as orelhas.
+**Raça:** Humano de Runeterra
 **Ilha:** Terraços da Cabra Alta
 **Facção:** Carregadores de serra em Monte Targon
 **Escola e sistema:** Clãs de Guerra de Freljord (`ferro_negro`)
@@ -10835,9 +11600,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Quer ajuda pra subir esse baú até a pousada? Acerta o preço agora, porque depois da curva a escada fica o dobro de empinada."
 
 ## RUN-ORI-ines-da-lanterna-apagada — Inês da Lanterna Apagada
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: A · sistema: energia_amaldicoada · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Catadora cautelosa da beirada molhada que decora cada hora de vazante para tirar ferro e baú dos destroços sem acender fogo.
 **Aparência:** Mulher magra de capa escura encerada, chapéu baixo escorrendo água, lampião fechado de lata no quadril e croque comprido de madeira.
+**Raça:** Humano de Runeterra
 **Ilha:** Costa do Cascalho Mudo
 **Facção:** Catadores de costa em Ilhas das Sombras
 **Escola e sistema:** Névoa Negra e Ruína (`energia_amaldicoada`)
@@ -10847,9 +11613,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Luz forte chama gente que já não respira pra fora do recife. Anda baixo, puxa o que serve e sai antes de a água subir."
 
 ## RUN-ORI-cassio-remo-de-cinza — Cássio Remo-de-Cinza
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · rank: B · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Barqueiro teimoso de bote fino que vara o banco de espuma carregando gente apressada entre a costa fechada e os navios lá fora.
 **Aparência:** Homem seco de rosto marcado de sal, capa grossa de lã cinza, botina furada pra água sair e par de remos curtos pintados de branco nas pontas.
+**Raça:** Humano de Runeterra
 **Ilha:** Costa do Cascalho Mudo
 **Facção:** Barqueiros de resgate em Ilhas das Sombras
 **Escola e sistema:** Patrulha-da-Lanterna-Branca e Caçadores de Feras (`arsenal_vigilante`)
@@ -10859,9 +11626,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Agacha no fundo do bote e tira a mão da água preta. Ninguém fica de pé nem olha pro lado até a gente passar do arrecife."
 
 ## RUN-ORI-damiao-caca-ossos — Damião Caça-Ossos
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: C · sistema: haki · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Desossador veterano de cais que fatia bicho grande da fundura, separa óleo de fígado e deixa os dentes no ponto pra vender no porto.
 **Aparência:** Homem forte de antebraços cheios de riscos brancos, avental de couro duro preso por corrente curta, gorro de pano encardido e cutelo limpo na cintura.
+**Raça:** Humano de Runeterra
 **Ilha:** Baía do Gancho Curvo
 **Facção:** Desossadores de cais em Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -10871,9 +11639,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Todo mundo bebe brinde pro arpoeiro, mas quem tira o cheiro podre do cais sou eu. Quer óleo de fígado ou um dente polido pro pescoço?"
 
 ## RUN-ORI-lucia-arpao-firme — Lúcia Arpão-Firme
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: D · sistema: haki · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Arpoeira experiente de popa e proa que mantém o pé cravado no convés escorregadio mesmo quando o bicho puxa o barco de lado.
 **Aparência:** Mulher alta de trança grossa pingando sal, camisa de brim arregaçada no cotovelo, cinto largo cheio de alças e três ganchos extras balançando no quadril.
+**Raça:** Humano de Runeterra
 **Ilha:** Porto do Lastro Velho
 **Facção:** Tripulações de caça em Águas de Sentina
 **Escola e sistema:** Vontade de Sentina (`haki`)
@@ -10883,9 +11652,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Enrola a linha no pulso e tu desce junto pro fundo! Deixa correr no cabeço de madeira e só trava quando o bicho cansar."
 
 ## RUN-ORI-bento-dente-de-ouro — Bento Dente-de-Ouro
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: nen · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · rank: E · sistema: nen · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Corretor de boatos e contratos discretos que junta quem paga recompensa com quem quer trabalho sujo longe do olho da guarda.
 **Aparência:** Homem fino de bigode ralo, colete xadrez puído, dente dourado à mostra no canto da boca e caderninho dobrado enfiado na bota.
+**Raça:** Humano de Runeterra
 **Ilha:** Taverna do Bote Furado
 **Facção:** Informantes de porto em Águas de Sentina
 **Escola e sistema:** Votos de Caça e Recompensa (`nen`)
@@ -10895,9 +11665,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Tem um sujeito escondido atrás dos armazéns velhos valendo boa prata. Deixa minha comissão aqui no balcão que eu te digo em qual porta bater."
 
 ## RUN-ORI-iara-da-muralha-verde — Iara da Muralha Verde
-`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: B · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: B · sistema: mana · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Vigia calma de fronteira que nota galho quebrado a léguas de distância e bota forasteiro perdido de volta na trilha do mar sem barraco.
 **Aparência:** Mulher ágil de túnica verde-oliva amarrada com fibra trançada, bolsa de água no quadril, cabelos presos sob faixa de pano e vara de apoio firme.
+**Raça:** Humano de Runeterra
 **Ilha:** Comporta de Cipó e Pedra
 **Facção:** Vigias de mata em Ixtal
 **Escola e sistema:** Axiomas Elementais de Ixtal (`mana`)
@@ -10907,9 +11678,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Teu grupo saiu da estrada da praia faz tempo demais. Desce seguindo essa água rasa para o sul que vocês chegam na areia antes do escuro."
 
 ## RUN-ORI-jairo-folha-de-pedra — Jairo Folha-de-Pedra
-`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: C · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · rank: C · sistema: mana · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Pedreiro e curandeiro prático da mata fechada que ergue muro contra enxurrada e amassa folha fresca para ferrada de bicho peçonhento.
 **Aparência:** Homem troncudo de braços sujos de barro vermelho, chapéu baixo de fibra, cesto cheio de ramos molhados nas costas e expressão serena.
+**Raça:** Humano de Runeterra
 **Ilha:** Palafitas do Bambu Rouco
 **Facção:** Mestres de obra e ervas em Ixtal
 **Escola e sistema:** Axiomas Elementais de Ixtal (`mana`)
@@ -10919,9 +11691,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Aqui na mata, pressa boba e bota rasgada matam mais do que cobra. Passa essa pasta nesse corte logo antes de inchar."
 
 ## RUN-ORI-pipa-do-chapeu-de-cogumelo — Fani da Sacola de Noz
-`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: C · sistema: mana · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-02`
 **Papel:** Anfitriã miúda e animada dos arcos de passagem que serve chá doce pra viajante enjoado e aponta qual porta devolve direto ao porto.
 **Aparência:** Mulher pequenina de orelhas compridas, chapéu de palha largo cheio de bolinhas vermelhas pintadas, sacola de couro estufada de nozes e avental curto.
+**Raça:** Felpudo
 **Ilha:** Bosque das Placas Tortas
 **Facção:** Guias de passagem em Bandópolis
 **Escola e sistema:** Glamour e Portais de Bandópolis (`mana`)
@@ -10931,9 +11704,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Todo mundo chega verde do estômago na primeira travessia! Toma um gole desse chá de fruta que eu aponto o arco certo pro cais."
 
 ## RUN-ORI-tico-da-bussola-torta — Tico da Bússola Torta
-`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · rank: D · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-02`
 **Papel:** Navegador miúdo de cais que lê o vento mais do que o mapa e usa uma agulha maluca que sempre aponta onde tem mar calmo.
 **Aparência:** Sujeitinho de estatura baixa e orelhas peludas, capa azul larga demais com barra dobrada, corda de nó marinheiro no cinto e bússola amassada no pulso.
+**Raça:** Felpudo
 **Ilha:** Cais das Estacas Azuis
 **Facção:** Navegadores de cais em Bandópolis
 **Escola e sistema:** Tiro de Precisão e Pistoleiros de Sentina (`arsenal_vigilante`)
@@ -10943,9 +11717,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "O norte fica parado esperando, mas o vento bom foge rápido! Segue essa agulha torta aqui que a gente ancora seco antes da chuva."
 
 ## RUN-ORI-sargento-veridiana-do-limiar — Sargento Veridiana do Limiar
-`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: SS · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: SS · sistema: ferro_negro · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Sargenta firme de quarentena que fiscaliza bota, vedação de parede e turno de vigia sem tolerar relaxo a um passo da fenda.
 **Aparência:** Mulher madura de ombros retos, peitoral de ferro escuro bem limpo, capa curta afivelada firme e prancheta grossa de madeira presa na mão esquerda.
+**Raça:** Humano de Runeterra
 **Ilha:** Cais das Três Cordas
 **Facção:** Guarda de quarentena em O Vazio
 **Escola e sistema:** Legião de Ferro de Noxus (`ferro_negro`)
@@ -10955,9 +11730,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Limpa o solado na cal antes de cruzar a linha e me traz relatório de fenda antes de dormir. Aqui dentro ninguém improvisa turno."
 
 ## RUN-ORI-ibrahim-olho-de-sal — Ibrahim Olho-de-Sal
-`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: S · sistema: nen · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: Cratera da Areia Roxa · cultura: Runeterra (League of Legends) · subcultura: O Vazio · rank: S · sistema: nen · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Patrulheiro de areia e sal que ronda as estacas do norte atrás de crias miúdas que conseguem escapar da fenda durante a madrugada.
 **Aparência:** Homem enxuto com rugas fundas de sol, pano escuro cobrindo a boca, cantil achatado na cintura e lança de haste fina com ponta tratada no ombro.
+**Raça:** Humano de Runeterra
 **Ilha:** Dique dos Filtros Secos
 **Facção:** Patrulheiros de duna em O Vazio
 **Escola e sistema:** Votos de Caça e Recompensa (`nen`)
@@ -10967,9 +11743,10 @@ Todos os campeões de League of Legends e Legends of Runeterra (incluindo Norra,
 - "Marca roxa na areia úmida quer dizer que passou cria pequena cedo. Fica atrás das estacas que eu vou limpar o trecho primeiro."
 
 ## RUN-ORI-nora-sem-patente — Dalva Sem-Patente
-`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: S · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS`
+`original: sim · mar: Novo Mundo · cultura: Runeterra (League of Legends) · subcultura: Errantes e Reinos Antigos · rank: S · sistema: arsenal_vigilante · coleção: RUNETERRA_ORIGINAIS · raça: RUN-RAC-01`
 **Papel:** Viajante sem bandeira que conserta vela rasgada, aceita escolta limpa e dá cabo de bicho brabo por pagamento honesto na mesa.
 **Aparência:** Mulher rija de olhos espertos, jaquetão de lona cinza cheio de bolso interno, lanterna de ferro no cinto e facão curto gasto na coxa.
+**Raça:** Humano de Runeterra
 **Ilha:** Anel dos Pinos Selados
 **Facção:** Viajantes livres em Errantes e Reinos Antigos
 **Escola e sistema:** Patrulha-da-Lanterna-Branca e Caçadores de Feras (`arsenal_vigilante`)

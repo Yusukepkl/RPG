@@ -24,7 +24,7 @@
 - Blocos de até 150 palavras feitos para a IA narradora dar vida cotidiana às ilhas de grimórios.
 
 ## CAN-CHARMY-PAPPITSON — Lela Torresmo
-`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Cozinheiro/Combatente · estágio: 2 · rank: C · região: South Blue · coleção: NPC_BANK`
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Cozinheiro/Combatente · estágio: 2 · rank: C · região: South Blue · coleção: NPC_BANK · raça: GRI-RAC-01`
 **Papel:** Cozinheira parruda que tira banquetes quentes da própria mana.
 **Voz (lore nova):**
 Rank: C · Região: South Blue · Papel: Cozinheira parruda que tira banquetes quentes da própria mana.
@@ -35,10 +35,11 @@ Rank: C · Região: South Blue · Papel: Cozinheira parruda que tira banquetes q
 - "Come esse bolinho antes que o salitre esfrie a casca! Depois toma o caldo que a canseira desce pelo ralo."
 - "Você acabou de pisar na cesta de pão fresco? Trata de correr mais rápido que minha colher de pau!"
 **Aparência:** Humana baixa e parruda de pele morena avermelhada, rosto redondo com covinhas fundas, cabelo preto liso preso em trança grossa debaixo de touca de brim azul, avental de lona crua salpicado de farinha sobre camisa de mangas arregaçadas, cinto largo com colher de pau e botas de sola chata.
+**Raça:** Humano dos Grimórios
 <!-- dados: {"_col":"NPC_BANK","_ord":53,"id":"CAN-CHARMY-PAPPITSON","name":"Lela Torresmo","aliases":[],"gender":"f","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"cozinheiro","subclass":"Combatente","crewClass":"Cozinheiro/Combatente","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":2,"rank":"C","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","cozinheiro"]} -->
 
 ## CAN-FINRAL-ROULACASE — Otávio Fresta
-`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Timoneiro/Abordador · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Timoneiro/Abordador · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK · raça: GRI-RAC-01`
 **Papel:** Abre passagens curtas dobrando o ar; corre de soco e não perde uma conversa de taverna.
 **Voz (lore nova):**
 Rank: C · Região: West Blue · Papel: Abre passagens curtas dobrando o ar; corre de soco e não perde uma conversa de taverna.
@@ -49,10 +50,11 @@ Rank: C · Região: West Blue · Papel: Abre passagens curtas dobrando o ar; cor
 - "Boa maré! Quer cortar o cais inteiro sem molhar a bota? Abro a fresta agora e nem cobro caro."
 - "Calma, meu chapa, eu sou só o sujeito dos atalhos! Não precisa apontar ferro para quem já tá recuando."
 **Aparência:** Humano alto e esguio de pele clara amorenada, bigode fino bem aparado, cabelo castanho ondulado penteado de lado, camisa branca engomada de gola solta sob colete azul-ferrete com bolsos estreitos, calça cáqui sem dobra e botinas gastas de couro macio.
+**Raça:** Humano dos Grimórios
 <!-- dados: {"_col":"NPC_BANK","_ord":54,"id":"CAN-FINRAL-ROULACASE","name":"Otávio Fresta","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"timoneiro","subclass":"Abordador","crewClass":"Timoneiro/Abordador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","timoneiro"]} -->
 
 ## CAN-MAGNA-SWING — Zeca Tição
-`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK`
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK · raça: GRI-RAC-03`
 **Voz (lore nova):**
 Rank: C · Região: West Blue · Papel: Plebeu esquentado que rebate fogo com tábua ferrada.
 **Jeito:** Voz alta, franca e encrenqueira de plebeu de doca; puxa suor, duelo limpo e raiva de patrão.
@@ -62,10 +64,11 @@ Rank: C · Região: West Blue · Papel: Plebeu esquentado que rebate fogo com t�
 - "Sobrenome não tapa furo de casco, capitão! Aqui o respeito se ganha com calo na mão e palavra firme."
 - "Quer pisar nesse trapiche empurrando morador? Primeiro segura uma bola de piche aceso no meio do peito!"
 **Aparência:** Broquino baixo e atarracado de pele avermelhada como tijolo cozido, nariz chato, ombros de ferreiro e sobrancelhas grossas, barba ruiva rala chamuscada nas pontas, regata de algodão cru sob jaqueta de couro sem mangas cheia de marcas de brasa, cinto grosso com corrente de ferro enegrecida no antebraço e botas pesadas de biqueira de cobre.
+**Raça:** Broquino
 <!-- dados: {"_col":"NPC_BANK","_ord":55,"id":"CAN-MAGNA-SWING","name":"Zeca Tição","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"Plebeu esquentado de bastão de fogo.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
 
 ## CAN-LUCK-VOLTIA — Nino Estalo
-`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Lutador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: GRI-RAC-01`
 **Papel:** Ri no meio da pancadaria e vive caçando quem aguenta um choque mais forte.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Ri no meio da pancadaria e vive caçando quem aguenta um choque mais forte.
@@ -76,10 +79,11 @@ Rank: B · Região: Grand Line · Papel: Ri no meio da pancadaria e vive caçand
 - "Ei, você parece aguentar pancada boa, topa testar ali atrás do galpão? Prometo não queimar seu mastro!"
 - "Vai recolher a prancha já? Fica mais um pouco que minhas faíscas nem acordaram direito."
 **Aparência:** Humano jovem, miúdo e fibroso de pele negra, cabelo crespo rente com risco torto na lateral, sorriso largo de dente lascado e olhar elétrico atento, jaqueta curta de sarja amarela mostarda aberta sobre camiseta cinza, bermuda de lona acima do joelho, tornozeleiras de cobre e alpargatas de corda.
+**Raça:** Humano dos Grimórios
 <!-- dados: {"_col":"NPC_BANK","_ord":56,"id":"CAN-LUCK-VOLTIA","name":"Nino Estalo","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-NOELLE-SILVA — Clarice Enseada
-`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Arcano · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Arcano · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: GRI-RAC-01`
 **Papel:** Filha de casa rica posta de lado pelos parentes que domina a própria maré na marra.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Filha de casa rica posta de lado pelos parentes que domina a própria maré na marra.
@@ -90,10 +94,11 @@ Rank: B · Região: Grand Line · Papel: Filha de casa rica posta de lado pelos 
 - "Não pense que desci ao cais por sua causa! Só não suporto olhar um convés torto e mal varrido assim."
 - "Se vai ficar ao meu lado, apruma a postura. Eu seguro a maré enquanto você limpa a frente."
 **Aparência:** Humana esguia de pele oliva clara e porte aprumado, cabelo castanho-escuro grosso cortado na altura do queixo com presilha de estanho, blusa branca de punhos abotoados sob casaquete azul-marinho curto de abotoamento reto, saia-calça cinza de viagem, leque de marfim dobrado na mão e sapatilhas de couro fechado.
+**Raça:** Humano dos Grimórios
 <!-- dados: {"_col":"NPC_BANK","_ord":57,"id":"CAN-NOELLE-SILVA","name":"Clarice Enseada","aliases":[],"gender":"f","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arcano","crewClass":"Combatente/Arcano","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-VANESSA-ENOTECA — Sônia Carretel
-`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Especialista/Selador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Especialista/Selador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: GRI-RAC-01`
 **Papel:** Bruxa de costura que desvia golpe no último fio sem largar a caneca.
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Bruxa de costura que desvia golpe no último fio sem largar a caneca.
@@ -104,10 +109,11 @@ Rank: B · Região: Grand Line · Papel: Bruxa de costura que desvia golpe no ú
 - "Encosta aqui que um gole de rum apaga metade das brigas do cais. A outra metade eu remendo antes do corte pegar."
 - "Tira a mão dos meus meninos. Você não vai achar graça quando o próprio golpe errar o alvo do nada."
 **Aparência:** Humana de meia-idade e ombros soltos, pele parda dourada, cabelo preto mesclado de fios brancos preso em coque frouxo atravessado por duas agulhas de osso, camisão bordô de mangas largas remendado no cotovelo, avental estreito de tecelã cheio de carretéis, dedal de latão no polegar e caneca de folha amassada na mão.
+**Raça:** Humano dos Grimórios
 <!-- dados: {"_col":"NPC_BANK","_ord":58,"id":"CAN-VANESSA-ENOTECA","name":"Sônia Carretel","aliases":[],"gender":"f","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Selador","crewClass":"Especialista/Selador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
 
 ## CAN-YUNO — Murilo Alísio
-`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: GRI-RAC-02`
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Órfão prodígio do vento; rival do Cadu Rebite.
 **Jeito:** Frases curtíssimas, secas e bem assentadas; puxa direção do vento, promessa e resultado sem barulho.
@@ -117,10 +123,11 @@ Rank: S · Região: Grand Line · Papel: Órfão prodígio do vento; rival do Ca
 - "Se veio travar este canal, escolheu maré errada. A rajada vira mais rápido que essa tua lâmina."
 - "Guarda o agradecimento. Na próxima travessia, presta mais atenção na carta."
 **Aparência:** Folhano alto e enxuto de pele clara cor de pergaminho seco, orelhas finas e compridas em formato de folha dobrada, cabelo castanho-claro liso aparado rente à nuca, olhos cinzentos firmes, túnica comprida verde-petróleo de gola alta fechada com botões de madeira, cinto estreito de couro preto e pena seca equilibrada no dorso da mão.
+**Raça:** Folhano
 <!-- dados: {"_col":"NPC_BANK","_ord":59,"id":"CAN-YUNO","name":"Murilo Alísio","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"Órfão prodígio do vento; rival do Cadu Rebite.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-ASTA — Cadu Rebite
-`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: GRI-RAC-01`
 **Papel:** Zero mana no corpo; parte feitiço ao meio com ferro grosso e teimosia.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Zero mana no corpo; parte feitiço ao meio com ferro grosso e teimosia.
@@ -131,10 +138,11 @@ Rank: S · Região: Grand Line · Papel: Zero mana no corpo; parte feitiço ao m
 - "Não me interessa se nasceu em palácio ou no barro! Com calo e suor diário, ferro bom corta qualquer truque!"
 - "Manda o feitiço mais caro que você tem! Esse cutelo aqui não entende brilho nenhum!"
 **Aparência:** Humano baixo e musculoso de pele morena queimada de sol, cabeça com cabelo preto curto e ralo cheio de suor, orelha esquerda marcada por pequeno corte antigo, camisa de linho rasgada nos ombros sob colete de couro curtido remendado com tachas de ferro, calça grossa cáqui amarrada com cordão e cutelo quadrado embrulhado em pano encerado.
+**Raça:** Humano dos Grimórios
 <!-- dados: {"_col":"NPC_BANK","_ord":60,"id":"CAN-ASTA","name":"Cadu Rebite","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":"anti_magia","strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-MEREOLEONA-VERMILLION — Dora Basalto
-`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: GRI-RAC-01`
 **Papel:** Nobre bruta que troca salão de veludo por encosta vulcânica e caça.
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Nobre bruta que troca salão de veludo por encosta vulcânica e caça.
@@ -145,10 +153,11 @@ Rank: S · Região: Grand Line · Papel: Nobre bruta que troca salão de veludo 
 - "Resmungar debaixo da tolda não engrossa osso de ninguém! Sobe essa encosta comigo e prova se aguenta o mar."
 - "Escudo lustroso demais pra quem tá tremendo a canela. Segura o punho quente ou abre passagem!"
 **Aparência:** Humana alta e maciça de pele parda escura, nariz firme, cabelo preto crespo bem curto cheio de poeira de cinza, cicatriz comprida no dorso do antebraço direito, jaqueta pesada de lona cor de telha sem mangas sobre camisa cinza aberta no colarinho, calça grossa de brim escuro e luvas sem dedos gastas de brasa.
+**Raça:** Humano dos Grimórios
 <!-- dados: {"_col":"NPC_BANK","_ord":61,"id":"CAN-MEREOLEONA-VERMILLION","name":"Dora Basalto","aliases":[],"gender":"f","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-YAMI-SUKEHIRO — Gerson Betume
-`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Capitão/Duelista · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Capitão/Duelista · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK · raça: GRI-RAC-01`
 **Papel:** Capitão do esquadrão mais barulhento e mais unido da capital.
 **Voz (lore nova):**
 Rank: SS · Região: Grand Line · Papel: Capitão do esquadrão mais barulhento e mais unido da capital.
@@ -159,10 +168,11 @@ Rank: SS · Região: Grand Line · Papel: Capitão do esquadrão mais barulhento
 - "Chegou cheirando a encrenca bem na hora da minha soneca. Desembucha rápido antes que eu feche a porta."
 - "Se achou que bateu no limite, força mais um palmo. Lamentar não tapa rombo de casco."
 **Aparência:** Humano largo de peito e barriga firme, pele bronzeada cheia de sardas velhas nos ombros, cabelo grisalho curto e despenteado com barba por fazer, camisa azul desbotada de mangas viradas sob casacão de oleado marrom aberto, cinto de couro frouxo segurando sabre curto de ferro fosco e botas pesadas sem engraxe.
+**Raça:** Humano dos Grimórios
 <!-- dados: {"_col":"NPC_BANK","_ord":62,"id":"CAN-YAMI-SUKEHIRO","name":"Gerson Betume","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## CAN-JULIUS-NOVACHRONO — Ernesto Ponteiro
-`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Capitão/Diplomata · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Capitão/Diplomata · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK · raça: GRI-RAC-01`
 **Voz (lore nova):**
 Rank: SS · Região: Grand Line · Papel: Chefe maior dos magos que foge do papel atrás de técnica nova.
 **Jeito:** Fala animada cheia de perguntas sobre ofícios raros que fica calma e firme na hora de julgar.
@@ -172,16 +182,18 @@ Rank: SS · Região: Grand Line · Papel: Chefe maior dos magos que foge do pape
 - "Espera, essa manobra do teu timoneiro veio de qual mar? Deixa eu riscar no caderno antes de sumir!"
 - "Aqui ninguém vale pelo brasão do pai, e sim pelo que levanta com as mãos. Protege tua gente que o tempo paga."
 **Aparência:** Humano maduro de estatura média e ombros estreitos, pele clara marcada por linhas fundas de riso, cabelos castanhos com entradas grisalhas, óculos redondos de latão presos por cordão, capa azul-ardósia simples cheia de bolsos remendados, colete bege com caneta-tinteiro presa à lapela e caderno de couro amassado.
+**Raça:** Humano dos Grimórios
 <!-- dados: {"_col":"NPC_BANK","_ord":63,"id":"CAN-JULIUS-NOVACHRONO","name":"Ernesto Ponteiro","aliases":[],"gender":"m","origin":"Canônico","universe":"Black Clover","culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Diplomata","crewClass":"Capitão/Diplomata","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Rei-mago curioso por toda magia nova.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## NPC-007 — Beatriz Alencar
-`cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Especialista/Arqueólogo · estágio: 3 · rank: B · região: Grand Line · local: LOC-005 · coleção: NPC_BANK`
+`cultura: Reinos de Grimórios (Black Clover) · tipo: combatente · classe: Especialista/Arqueólogo · estágio: 3 · rank: B · região: Grand Line · local: LOC-005 · coleção: NPC_BANK · raça: GRI-RAC-01`
 **Papel:** Reitora das Três Bibliotecas, da filosofia do Grimório Aberto.
 **Aparência:** Humana alta e reta de cinquenta anos, pele parda clara, cabelos grisalhos presos em trança única caída nas costas, olhos castanhos atentos atrás de meias-lentes de estanho, túnica longa de lã grafite com cinto de pano azul, mangas presas por fitas de pano e pasta de couro aberta sob o braço.
+**Raça:** Humano dos Grimórios
 <!-- dados: {"_col":"NPC_BANK","_ord":168,"id":"NPC-007","name":"Beatriz Alencar","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Arqueólogo","crewClass":"Especialista/Arqueólogo","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":"LOC-005","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista"]} -->
 
 ## pessoa-odair-mesquita — Odair Mesquita
-`cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum)`
+`cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum) · raça: GRI-RAC-05`
 ID: a definir; 69 anos; Encadernador de cais; Escarpa das Três Bibliotecas (Grand Line); Sem poder (—)
 **Rotina:** Manhã prensa papel úmido; tarde costura mapas; noite toma sopa; madrugada dorme na poltrona.
 **Quer/Teme:** Salvar cartas náuticas do mofo; fiscais nobres fecharem sua oficina.
@@ -193,10 +205,11 @@ ID: a definir; 69 anos; Encadernador de cais; Escarpa das Três Bibliotecas (Gra
 - "Nobre só olha capa brilhante; metade das rotas seguras está nesses cadernos velhos."
 **Papel:** Encadernador de cais; quer salvar cartas náuticas do mofo.
 **Aparência:** Gizeno baixo e curvado de quase setenta anos, pele muito pálida e seca, olhos claros lisos como vidro embaçado, cabelos brancos ralos e mãos ossudas manchadas de cola e pó de giz, avental de brim marrom sobre colete de lã cinza, lupinha de latão no pescoço e agulha curva presa à lapela.
+**Raça:** Gizeno
 <!-- dados: {"_col":"WORLD_FOLK","_ord":24,"id":"PESSOA-ODAIR-MESQUITA","name":"Odair Mesquita","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"encadernador de cais","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-005","place":"Escarpa das Três Bibliotecas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":69,"ageGroup":"idoso","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-iolanda-bastos — Iolanda Bastos
-`cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum)`
+`cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum) · raça: GRI-RAC-01`
 ID: a definir; 44 anos; Barqueira de trigo civil; Baía do Forno Doce (South Blue); Sem poder (—)
 **Rotina:** Manhã embarca farinha; tarde entrega trigo no canal; noite fecha o caixa; madrugada dorme no cais.
 **Quer/Teme:** Comprar segunda barcaça para a cooperativa; atravessadores queimarem a carga.
@@ -208,10 +221,11 @@ ID: a definir; 44 anos; Barqueira de trigo civil; Baía do Forno Doce (South Blu
 - "Sem o pão daqui nenhum cavaleiro aguenta duas horas de mar."
 **Papel:** Barqueira de trigo civil; quer comprar segunda barcaça para a cooperativa.
 **Aparência:** Humana forte de meia-idade e pele bronzeada de sol e canal, cabelo castanho crespo amarrado com lenço de chita verde, camisa de algodão grosso suja de farelo sob colete de sarja cáqui, calça dobrada até a panturrilha, cinto com bolsa de couro para o caixa e tamancos baixos de madeira.
+**Raça:** Humano dos Grimórios
 <!-- dados: {"_col":"WORLD_FOLK","_ord":25,"id":"PESSOA-IOLANDA-BASTOS","name":"Iolanda Bastos","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de trigo civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Baía do Forno Doce","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":44,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-gael-pinheiro — Gael Pinheiro
-`cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum)`
+`cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum) · raça: GRI-RAC-01`
 ID: a definir; 10 anos; Ajudante de moinho; Baía do Forno Doce (South Blue); Sem poder (—)
 **Rotina:** Manhã varre farinha; tarde vê as pás girarem; noite come pão com mel; madrugada dorme empoeirado.
 **Quer/Teme:** Ganhar grimório de vento aos quinze anos; o moinho quebrar antes da festa.
@@ -223,10 +237,11 @@ ID: a definir; 10 anos; Ajudante de moinho; Baía do Forno Doce (South Blue); Se
 - "Lá nas torres as páginas dos livros viram sozinhas sem vento mesmo?"
 **Papel:** Ajudante de moinho; quer ganhar grimório de vento aos quinze anos.
 **Aparência:** Humano menino magro e agitado de pele morena clara coberta de pó branco de farinha, cabelo castanho despenteado caindo na testa, camisa simples de algodão cru com mangas inteiras, bermuda cinza até o joelho segura por suspensórios de pano, sapatos baixos de couro gasto e algumas penas de ave guardadas no bolso.
+**Raça:** Humano dos Grimórios
 <!-- dados: {"_col":"WORLD_FOLK","_ord":26,"id":"PESSOA-GAEL-PINHEIRO","name":"Gael Pinheiro","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de moinho","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Baía do Forno Doce","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-elvira-souto — Elvira Souto
-`cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum)`
+`cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum) · raça: GRI-RAC-03`
 ID: a definir; 58 anos; Vendedora de lanternas; Ilha das Duas Torres (West Blue); Sem poder (—)
 **Rotina:** Manhã limpa vidros; tarde troca pedras de mana gastas; noite fecha cedo; madrugada confere trancas.
 **Quer/Teme:** Pagar imposto sem demitir ninguém; pedras mágicas subirem outra vez.
@@ -238,10 +253,11 @@ ID: a definir; 58 anos; Vendedora de lanternas; Ilha das Duas Torres (West Blue)
 - "Sobem o imposto todo mês e ainda reclamam da rua escura."
 **Papel:** Vendedora de lanternas; quer pagar imposto sem demitir ninguém.
 **Aparência:** Broquina baixa e larga de pele avermelhada com rugas marcadas nos cantos dos olhos, nariz chato, cabelos grisalhos grossos presos em rede de barbante, jaqueta escura de lã fechada por botões de osso sobre avental verde-oliva com pano seco no bolso e luvas de algodão fino para limpar vidros.
+**Raça:** Broquino
 <!-- dados: {"_col":"WORLD_FOLK","_ord":27,"id":"PESSOA-ELVIRA-SOUTO","name":"Elvira Souto","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vendedora de lanternas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha das Duas Torres","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":58,"ageGroup":"idoso","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-romulo-aguiar — Rômulo Aguiar
-`cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum)`
+`cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum) · raça: GRI-RAC-06`
 ID: a definir; 31 anos; Barqueiro de balsa de correio; Ilha das Duas Torres (West Blue); Mana (est. 1, brisa); Rank: D
 **Rotina:** Manhã pega malotes; tarde cruza o canal; noite bebe cerveja fraca; madrugada dorme no quarto.
 **Quer/Teme:** Comprar barco maior; fiscais acharem cartas sem selo nobre.
@@ -253,10 +269,11 @@ ID: a definir; 31 anos; Barqueiro de balsa de correio; Ilha das Duas Torres (Wes
 - "Recado sem carimbo da torre? Paga antes e não põe sobrenome."
 **Papel:** Barqueiro de balsa de correio; quer comprar barco maior.
 **Aparência:** Turfense de porte médio e peito largo, pele cor de barro escuro, dois chifres baixos e chatos saindo da testa para trás, pelos grossos nos tornozelos à vista acima de botas baixas, capote impermeável azul-ferro com fecho de latão, gorro de tricô enfiado entre os chifres e bolsa de lona cruzada para malotes.
+**Raça:** Turfense
 <!-- dados: {"_col":"WORLD_FOLK","_ord":28,"id":"PESSOA-ROMULO-AGUIAR","name":"Rômulo Aguiar","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro de balsa de correio","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":1,"rank":"D","gift":"chama uma brisa que mal enche uma vela pequena","regionBase":"West Blue","locId":null,"place":"Ilha das Duas Torres","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":31,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-nora-cavalcanti — Nora Cavalcanti
-`cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum)`
+`cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum) · raça: GRI-RAC-04`
 ID: a definir; 27 anos; Pintora de bandeiras; Escarpa das Três Bibliotecas (Grand Line); Sem poder (—)
 **Rotina:** Manhã mói pigmentos; tarde pinta bandeiras no cais; noite lava pincéis; madrugada desenha retratos.
 **Quer/Teme:** Pintar bandeiras livres em vez de brasões nobres; faltar pigmento azul.
@@ -268,10 +285,11 @@ ID: a definir; 27 anos; Pintora de bandeiras; Escarpa das Três Bibliotecas (Gra
 - "Brasão de nobre é sempre igual. Me conta o que seu bando fez."
 **Papel:** Pintora de bandeiras; quer pintar bandeiras livres em vez de brasões nobres.
 **Aparência:** Seivada esguia de pele cor de cortiça clara com nervuras finas nos ombros e antebraços, cabelo escuro áspero preso por fita de pano manchada de tinta azul, túnica longa de linho cru sobre calça marrom de trabalho, punhos riscados de pigmento seco e pequeno balde de madeira com pincéis na alça.
+**Raça:** Seivado
 <!-- dados: {"_col":"WORLD_FOLK","_ord":29,"id":"PESSOA-NORA-CAVALCANTI","name":"Nora Cavalcanti","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"pintora de bandeiras","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-005","place":"Escarpa das Três Bibliotecas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":27,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-decio-ferraz — Décio Ferraz
-`cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum)`
+`cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum) · raça: GRI-RAC-04`
 ID: a definir; 22 anos; Vigia de ponte suspensa; Escarpa das Três Bibliotecas (Grand Line); Mana (est. 1, cabo); Rank: B
 **Rotina:** Manhã testa cabos; tarde guia carroças; noite come queijo; madrugada ronda de lanterna.
 **Quer/Teme:** Entrar num esquadrão de resgate; um cabo partir sob vento magnético.
@@ -283,10 +301,11 @@ ID: a definir; 22 anos; Vigia de ponte suspensa; Escarpa das Três Bibliotecas (
 - "O cabo range quando a mana sobe. Espera cinco minutos que passa."
 **Papel:** Vigia de ponte suspensa; quer entrar num esquadrão de resgate.
 **Aparência:** Seivado alto e enxuto de pele em tom de madeira molhada com veios discretos nos braços, cabelo castanho espesso bem aparado, jaqueta de lona encerada ocre sobre camisa fechada cinza, pano cinza amarrado no pulso esquerdo, cinto com mosquetões de latão e botas de sola sulcada para tábuas úmidas.
+**Raça:** Seivado
 <!-- dados: {"_col":"WORLD_FOLK","_ord":30,"id":"PESSOA-DECIO-FERRAZ","name":"Décio Ferraz","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vigia de ponte suspensa","entity":null,"body":null,"bodyNote":"","affinityId":"mana","akumaType":null,"stage":1,"rank":"B","gift":"firma um cabo de amarra sem encostar nele","regionBase":"Grand Line","locId":"LOC-005","place":"Escarpa das Três Bibliotecas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":22,"ageGroup":"jovem","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-maisa-diniz — Maísa Diniz
-`cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum)`
+`cultura: Reinos de Grimórios (Black Clover) · fonte: lore nova (pessoa comum) · raça: GRI-RAC-01`
 ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Bibliotecas (Grand Line); Sem poder (—)
 **Rotina:** Manhã varre aparas; tarde dobra cadernos; noite lê escondida; madrugada dorme no sótão.
 **Quer/Teme:** Ler todos os mapas das torres; ser barrada por não ter mana.
@@ -298,10 +317,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 - "Se trouxer história de ilha nova, conserto a capa do seu diário de graça."
 **Papel:** Aprendiz de encadernação; quer ler todos os mapas das torres.
 **Aparência:** Humana jovem magra de pele clara sardenta, cabelo ruivo-castanho amarrado em rabo baixo com pedaço de barbante, blusa cinza fechada de mangas compridas dobradas nos punhos, avental azul-escuro de oficina cheio de aparas de papel, calça de brim marrom, botinas gastas e uma lata pequena de folhas soltas pendurada na mochila.
+**Raça:** Humano dos Grimórios
 <!-- dados: {"_col":"WORLD_FOLK","_ord":31,"id":"PESSOA-MAISA-DINIZ","name":"Maísa Diniz","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Reinos de Grimórios (Black Clover)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aprendiz de encadernação","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-005","place":"Escarpa das Três Bibliotecas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","Grand Line"]} -->
 
 ## GRI-CAN-fuegoleon-vermillion — Vasco Basalto
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Lanças da Brasa Curta
@@ -311,10 +331,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Manter os quarteirões da Capital do Trevo Dourado de pé com trabalho duro e chama controlada.
 **Laços:** Álvaro Enseada (rival que respeita), Dora Basalto (irmã mais velha) e o caçula da casa.
 **Aparência:** Homem baixo e atarracado de pele negra, cabeça raspada com bigode cheio bem aparado, gibão de couro marrom-escuro com chapas de latão nas ombreiras, calça cinza de montaria e cinto grosso sem brasão ostentoso.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-CAN-nozel-silva — Álvaro Enseada
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Casa do Espigão Fino
@@ -324,10 +345,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Segurar a disciplina da Capital do Trevo Dourado enquanto engole calado a culpa antiga dentro da própria casa.
 **Laços:** Clarice Enseada (irmã mais nova) e Vasco Basalto (rival respeitado).
 **Aparência:** Homem alto e magro de pele oliva, cabelos pretos curtos penteados para trás com têmporas grisalhas, olhos escuros atentos, casaco comprido de lã grafite de gola fechada, botões de estanho em fila dupla e luvas de pelica cinza.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-CAN-mimosa-vermillion — Cecília Basalto
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Companhia da Maré Clara
@@ -337,10 +359,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Firmar o próprio trabalho de campo fora da sombra pesada da família rica na Capital do Trevo Dourado.
 **Laços:** Clarice Enseada (prima e amiga), Murilo Alísio e Cadu Rebite.
 **Aparência:** Jovem robusta de pele morena clara, cabelos castanho-escuros em duas trancinhas presas atrás da orelha, colete de brim areia sobre blusa azul-clara de mangas enroladas, calça de viagem e cesta de vime fechada a tiracolo.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-CAN-charlotte-roselei — Elisa Urze
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Trevo Dourado
@@ -350,10 +373,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Segurar o respeito da própria companhia na Capital do Trevo Dourado sem dever favor a nenhum salão rico.
 **Laços:** Gerson Betume (respeito engolido a seco) e a segunda-em-comando teimosa da companhia.
 **Aparência:** Mulher baixa e robusta de pele parda escura, cabelo preto cacheado muito curto preso por tiara de cobre, olhos castanhos calmos, cota curta de couro marrom sobre túnica cor de ferrugem, cinto grosso de ferramentas e capa verde-garrafa gasta.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-CAN-william-vengeance — Heitor Jacarandá
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Companhia da Maré Clara
@@ -363,10 +387,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Reconquistar a confiança da gente do Companhia da Maré Clara sem fugir da conta das escolhas erradas que já fez.
 **Laços:** Gerson Betume (velho amigo de disputa) e Murilo Alísio (aprendiz de confiança).
 **Aparência:** Homem corpulento e calado de pele negra, cabeça raspada com barba rala grisalha, viseira larga de madeira laqueada cinza presa com cordões sobre uma cicatriz na sobrancelha direita, sobretodo verde-musgo de abotoamento lateral e botas baixas.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-CAN-jack-o-estripador — Djalma Formão
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Trevo Dourado
@@ -376,10 +401,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Encarar briga grande na Capital do Trevo Dourado e esfregar na cara da corte que quem veio do barro também corta fundo.
 **Laços:** Gerson Betume (rival de toda semana).
 **Aparência:** Homem atarracado e musculoso de pele clara sardenta, careca de bigode ruivo comprido e nariz achatado, colete pesado de lona encerada bege sobre camisa xadrez preta, calça larga cinza e cinto cheio de retalhos de couro e limalha.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-CAN-dorothy-unsworth — Célia Modorra
-`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Floresta das Bruxas (Círculo de Seiva)
 **Facção:** Trevo Dourado
@@ -389,10 +415,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Dormir em paz entre uma vigília e outra e manter seguras as moradoras da Floresta das Bruxas (Círculo de Seiva).
 **Laços:** Álvaro Enseada (colega capitão que reclama dos atrasos).
 **Aparência:** Mulher de meia-idade e ombros redondos, pele amarelada, cabelos castanhos grossos em franja reta sob lenço bordado de algodão cru, manta grossa listrada em terracota e azul sobre avental cinza e botas de lã forrada.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-CAN-rill-boismortier — Igor Zarcão
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Trevo Dourado
@@ -402,10 +429,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Achar um assunto vivo o bastante nas ruas e nos mares para virar o próprio traço de cabeça para baixo.
 **Laços:** Cadu Rebite (parceiro animado de briga) e o mordomo paciente da oficina.
 **Aparência:** Rapaz baixo e largo de pele negra, cabelo crespo curto com manchas de tinta seca nas têmporas, camiseta sem gola suja de cal e zarcão, macacão azul-escuro de pintor de casco preso por suspensórios e caixote de madeira no ombro cheio de potes de estanho.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-CAN-gordon-agrippa — Aurélio Brejo
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: canônico · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: canônico · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Rochedo da Esquadra do Casco Torto
 **Facção:** Esquadra do Casco Torto
@@ -415,10 +443,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Ajudar os colegas do casarão no Rochedo da Esquadra do Casco Torto sem espantar a turma com a fama azeda da própria família.
 **Laços:** Cadu Rebite, Grey e o companheiro recluso do casarão da Esquadra do Casco Torto.
 **Aparência:** Homem alto e curvado de pele morena clara, rosto alongado com óculos de aro grosso de tartaruga e barba rala irregular, casaco largo de sarja marrom cheio de bolsos costurados, cachecol de tricô cinza até o queixo e saco de estopa com ervas secas.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-CAN-gauche-adlai — Vagner Azougue
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Rochedo da Esquadra do Casco Torto
 **Facção:** Esquadra do Casco Torto
@@ -428,10 +457,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Juntar moeda limpa e manter a irmã caçula bem longe de cadeia, cobrador e confusão de porto.
 **Laços:** A irmã caçula que deixou em abrigo seguro, Cadu Rebite e Grey.
 **Aparência:** Homem magro e nervoso de pele bronzeada, cabelo raspado curto com cicatriz curva na testa, olhos castanhos vivos, colete de couro marrom abotoado sobre camisa azul desbotada, lenço branco no pescoço e pequeno espelho de latão preso no pulso direito.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-CAN-grey — Nina Argila
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: canônico · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: canônico · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Rochedo da Esquadra do Casco Torto
 **Facção:** Esquadra do Casco Torto
@@ -441,10 +471,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Parar de se esconder embaixo de disfarces perto da turma do Rochedo da Esquadra do Casco Torto que a trata sem risada torta.
 **Laços:** Vagner Azougue, Cadu Rebite e o colega boticário da Esquadra do Casco Torto.
 **Aparência:** Jovem alta e desengonçada de pele parda escura, cabelo cacheado castanho em rabo baixo escondido atrás de boné grande de brim cáqui, suéter largo de lã creme cobrindo as mãos e bolsa de couro cheia de retalhos de madeira e ferragem.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-CAN-henry-legolant — Simão Caibro
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Rochedo da Esquadra do Casco Torto
 **Facção:** Esquadra do Casco Torto
@@ -454,10 +485,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Proteger cada um dos barulhentos que transformaram o casarão do Rochedo da Esquadra do Casco Torto em casa cheia.
 **Laços:** Gerson Betume, Cadu Rebite e toda a turma da Esquadra do Casco Torto.
 **Aparência:** Homem baixo e ossudo de pele morena amarelada, cabelos grisalhos ralos, sorriso sereno de poucos dentes, avental de carpinteiro sobre jaqueta acolchoada cor de pinhão, meias grossas em tamancos macios e fita métrica de pano pendurada no pescoço.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-CAN-zora-ideale — Jairo Ratoeira
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: canônico · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Vila de Hage (Campos de Batata)
 **Facção:** Esquadra do Casco Torto
@@ -467,10 +499,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Obrigar os próprios cavaleiros da capital a lembrar o serviço honesto que o velho pai defendeu até morrer.
 **Laços:** Cadu Rebite (parceiro teimoso de esforço) e a lembrança do velho pai que morreu vestindo farda comum.
 **Aparência:** Homem baixo e forte de pele clara queimada de sol, cabelos castanhos raspados em moicano gasto, bigode grosso, cachecol de estopa cinza-claro no pescoço, blusão cinza remendado nos cotovelos, cinto com giz e pedras rúnicas e botinas sujas de terra vermelha.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-CAN-nacht-faust — Augusto Porão
-`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Esquadra do Casco Torto
@@ -480,10 +513,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Pagar erros velhos desmontando na surdina o acordo podre que congelou a Cidadela de Espadas Geladas.
 **Laços:** Gerson Betume (parceria atravessada) e Cadu Rebite (pupilo duro na queda).
 **Aparência:** Homem de estatura mediana e costas retas, pele parda escura, cabelos grisalhos muito curtos, barba limpa rente ao maxilar, olhos castanhos frios, parka impermeável chumbo fechada até o queixo, cinto de lona com ganchos e sapatos de sola muda.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-CAN-loropechika — Cássia Nascente
-`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: canônico · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Átrio das Águas de Copas
 **Facção:** Patrulha das Águas Limpas
@@ -493,10 +527,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Encontrar saída forte para guardar o Átrio das Águas de Copas sem roubar a calma de quem pesca ali todo dia.
 **Laços:** Clarice Enseada, a velha guardiã da água e o capitão da guarda do átrio.
 **Aparência:** Jovem compacta de pele negra brilhante e sorriso largo, cabelos crespos curtos presos por fita verde-água, blusão leve de linho ocre com barra úmida, calça larga cor de areia, colar de cerâmica clara e pés descalços sobre o piso de pedra.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-CAN-zenon-zogratis — Ademar Mortágua
-`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Três Cadeados de Gelo
@@ -506,10 +541,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Manter as fronteiras da Cidadela de Espadas Geladas sob rédea curta na base da frieza e da conta exata.
 **Laços:** Os dois irmãos da Três Cadeados de Gelo e Murilo Alísio (adversário que resolveu marcar).
 **Aparência:** Homem baixo e ossudo de pele clara avermelhada pelo frio, cabelos ruivo-escuros muito curtos, olhos cinzentos pequenos, japona cinza-ardósia abotoada até o pescoço com reforço de couro nos cotovelos, botas altas de borracha e relógio de bolso na corrente.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-CAN-dante-zogratis — Valério Mortágua
-`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SSS · papel: canônico · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SSS · papel: canônico · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Três Cadeados de Gelo
@@ -519,10 +555,11 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Esfregar na cara das torres velhas que ambição sem freio dobra qualquer código de honra na Cidadela de Espadas Geladas.
 **Laços:** Os dois irmãos da Três Cadeados de Gelo e Cadu Rebite (rival barulhento que irritou seu orgulho).
 **Aparência:** Homem atarracado e corpulento de pele parda clara, careca no topo com coroa de cabelo grisalho, barba cheia bem aparada, colete acolchoado vinho sobre camisa branca amassada, capa curta pesada de lã marrom-escura e anel grosso de ferro no polegar.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-CAN-vanica-zogratis — Sabina Mortágua
-`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SS · papel: canônico · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Três Cadeados de Gelo
@@ -532,311 +569,343 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Objetivo:** Encontrar uma briga quente fora da Cidadela de Espadas Geladas que espante o tédio dos salões gelados.
 **Laços:** Os dois irmãos da Três Cadeados de Gelo, Clarice Enseada e Cássia Nascente.
 **Aparência:** Mulher larga de ombros e pele bronzeada marcada de vento, cabelo loiro sujo cortado na orelha com presa de ferro, corte velho no canto do queixo, casaco curto azul-aço com punhos de lã de ovelha, calça larga cinza e cinto de fivela dupla.
+**Raça:** Humano dos Grimórios
 **Fonte:** criação do jogo
 
 ## GRI-ORG-01 — Telmo Lavrador
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Vila de Hage (Campos de Batata)
 **Facção:** Sem esquadrão
 **Via e sistema:** Nenhuma (civil) (mana)
 **Voz:** Resmunga contra o imposto cedo, mas não deixa ninguém sair sem um pão quente.
 **Aparência:** Homem robusto de pele queimada pelo sol, barba rala grisalha, chapéu largo de palha desfiado e camisa remendada com suspensórios gastos, segurando saco de batata diante de muro de pedra clara e horta verde aberta.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-02 — Nídia Costureira
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Sem esquadrão
 **Via e sistema:** Nenhuma (civil) (mana)
 **Voz:** Conserta capas rasgadas ouvindo fofocas dos recrutas sem contar nada adiante.
 **Aparência:** Mulher de meia-idade de pele morena clara, cabelos castanhos presos com alfinetes, óculos de aro fino e avental escuro cheio de linhas coloridas, apoiada junto a mesa de tecido e prateleiras cheias de retalhos.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-03 — Eloi Arquivista
-`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS`
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Ilha das Duas Torres
 **Facção:** Sem esquadrão
 **Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Protege registros velhos com carinho quase teimoso contra umidade e traças.
 **Aparência:** Senhor magro de pele clara, careca no topo com fios brancos nas têmporas, colete azul escuro e braçadeiras de couro, segurando volume encadernado diante de estantes altas de pedra clara iluminadas por janela estreita.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-04 — Bia Doceira
-`mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Baía do Forno Doce · coleção: GRIMORIOS_PERSONAGENS`
+`mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Baía do Forno Doce · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Baía do Forno Doce
 **Facção:** Sem esquadrão
 **Via e sistema:** Nenhuma (civil) (mana)
 **Voz:** Ri alto vendendo tortas quentes de maçã e desafiando marinheiros com pimenta.
 **Aparência:** Jovem alegre de pele parda, cabelos cacheados amarrados com lenço amarelo, avental branco polvilhado de farinha e sorriso largo, equilibrando bandeja de madeira morna com tortas diante de forno aceso e toldo simples.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-05 — Cássio Ferreiro
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Frota Real do Trevo
 **Via e sistema:** Nenhuma (civil) (mana)
 **Voz:** Ajusta fivelas e bicos de lanterna de mana sem tolerar pressa de nobre mimado.
 **Aparência:** Homem largo de pele retinta, braços fortes marcados por fagulhas antigas, cabelo curto trançado junto ao crânio e avental pesado de couro escuro, apoiando tenaz metálica em frente a bigorna e braseiro de tijolo.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-06 — Marta Herborista
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Átrio das Águas de Copas
 **Facção:** Patrulha das Águas Limpas
 **Via e sistema:** Sutura de Seiva e Broto (mana)
 **Voz:** Fala mansa enquanto escolhe raízes frescas e mede febre só com o pulso.
 **Aparência:** Mulher serena de pele clara sardenta, cabelos castanho-avermelhados em trança longa, vestido verde simples de mangas dobradas e bolsa lateral de cestaria leve, separando ervas úmidas sob varanda de madeira cercada por folhagem densa.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-07 — Júlio Mensageiro
-`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS`
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Ilha das Duas Torres
 **Facção:** Frota Real do Trevo
 **Via e sistema:** Nenhuma (civil) (mana)
 **Voz:** Corre pelas pontes com bolsas seladas e odeia rajada que derruba carta.
 **Aparência:** Rapaz esguio de pele clara, cabelos loiro-escuros despenteados pelo vento, jaqueta azul curta e bolsa de couro marrom encerado cruzada no peito, parado sobre ponte de pedra clara com torres distantes e nuvens leves.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-08 — Otávio Barqueiro
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Vila de Hage (Campos de Batata)
 **Facção:** Sem esquadrão
 **Via e sistema:** Nenhuma (civil) (mana)
 **Voz:** Leva batata e leite rio abaixo sabendo o humor da corrente pelo som do remo.
 **Aparência:** Homem grisalho de pele curtida pelo sol, bigode grosso bem aparado, camisa de linho arregaçada e boné de pano azul gasto, segurando remo liso junto a margem gramada e barco baixo de madeira.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-09 — Sônia Geóloga
-`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Fortaleza do Diamante (Minas de Cristal)
 **Facção:** Corsários da Gema Bruta
 **Via e sistema:** Risco de Chão e Repique (mana)
 **Voz:** Avalia veios de cristal com olho cirúrgico e desconfia de ordens vindas de cima.
 **Aparência:** Mulher firme de pele oliva, cabelos escuros curtos presos por faixa cinza, casaco pesado de mina cheio de bolsos com giz e martelinho no cinto, examinando pedra clara em entrada escura de galeria.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-10 — Ramon Mineiro
-`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Fortaleza do Diamante (Minas de Cristal)
 **Facção:** Corsários da Gema Bruta
 **Via e sistema:** Nenhuma (civil) (mana)
 **Voz:** Fala pouco e divide biscoito duro com qualquer companheiro de turno noturno.
 **Aparência:** Homem atarracado de pele parda suja de pó mineral, ombros largos, capacete metálico fosco com lanterna apagada e luvas grossas de lona, encostado junto a vagonete de ferro sobre trilhos estreitos e rocha cinza.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-11 — Olívia Cartógrafa
-`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS`
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Porto das Flores de Mana
 **Facção:** Sem esquadrão
 **Via e sistema:** Dobras de Fresta e Atalho (mana)
 **Voz:** Rabisca atalhos costeiros em rolos de pergaminho que nunca vende pela metade.
 **Aparência:** Mulher jovem de pele clara, cabelos castanhos curtos com pena fina atrás da orelha, casaco creme ajustado e tubo de mapas preso às costas, desenrolando carta náutica em mesa de porto ao ar livre.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-12 — Breno Escriba
-`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Fortaleza do Diamante (Minas de Cristal)
 **Facção:** Sem esquadrão
 **Via e sistema:** Risco de Chão e Repique (mana)
 **Voz:** Testa cada degrau de pedra antiga com giz branco antes de deixar alguém avançar.
 **Aparência:** Rapaz alto e curvado de pele morena clara, óculos quadrados escuros, cabelo ondulado curto e túnica cinza coberta de riscos claros de giz, segurando bastão branco diante de escadaria antiga de pedra cinza.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-13 — Heloísa Florista
-`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS`
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Porto das Flores de Mana
 **Facção:** Sem esquadrão
 **Via e sistema:** Sutura de Seiva e Broto (mana)
 **Voz:** Conhece o preço de cada pétala rara e espanta fiscal mal-educado com sorriso frio.
 **Aparência:** Mulher de pele clara, cabelos pretos presos em coque solto com flor azul pequena, blusa clara de mangas curtas e avental cinza simples, acomodando cesta larga de botões frescos sob toldo claro de praça.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-14 — Válter Vigia
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Templo Submerso da Corrente · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Templo Submerso da Corrente · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Templo Submerso da Corrente
 **Facção:** Patrulha das Águas Limpas
 **Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Fala devagar perto das cúpulas e exige silêncio quando a corrente vira.
 **Aparência:** Homem forte de pele morena escura, cabelos raspados, barba curta alinhada, túnica azul marinho com bordas prateadas e lança curta sem enfeite, em postura ereta diante de arco úmido de pedra azulada clara.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-15 — Lígia Diplomata
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Átrio das Águas de Copas
 **Facção:** Patrulha das Águas Limpas
 **Via e sistema:** Risco de Chão e Repique (mana)
 **Voz:** Mantém o sorriso diplomático firme mesmo quando negocia com nobre orgulhoso.
 **Aparência:** Mulher elegante de pele clara, cabelos dourado-escuros em coque baixo liso, túnica verde-água longa com faixa branca e caderno fino seguro à frente do peito, parada junto a parapeito florido e canal claro.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-16 — Afonso Piloto
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Zona de Mana Grande (Mar em Ebulição) · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Zona de Mana Grande (Mar em Ebulição) · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Zona de Mana Grande (Mar em Ebulição)
 **Facção:** Frota Real do Trevo
 **Via e sistema:** Dobras de Fresta e Atalho (mana)
 **Voz:** Grita ordem seca para baixar vela antes mesmo da nuvem começar a faiscar.
 **Aparência:** Homem maduro de pele queimada pelo vento, cicatriz pequena na bochecha, cabelo castanho crespo grisalho e casaco impermeável verde-escuro fechado até o queixo, segurando corda grossa diante de céu cinzento e mar agitado.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-17 — Ícaro Carpinteiro
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Rochedo da Esquadra do Casco Torto
 **Facção:** Esquadra do Casco Torto
 **Via e sistema:** Nenhuma (civil) (mana)
 **Voz:** Vive com prego entre os dentes reclamando das paredes tortas que reconstrói toda semana.
 **Aparência:** Rapaz largo de pele parda, sorriso cansado simpático, cabelos castanhos curtos com serragem, camisa cinza aberta e cinto pesado de ferramentas, apoiando martelo no ombro diante de tábuas tortas e parede de madeira escura.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-18 — Selma Padeira
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Vila de Hage (Campos de Batata)
 **Facção:** Sem esquadrão
 **Via e sistema:** Nenhuma (civil) (mana)
 **Voz:** Mede o inverno pelo número de sacos de centeio guardados no porão seco.
 **Aparência:** Senhora baixa de pele clara rosada, cabelos brancos presos em lenço xadrez, braços fortes polvilhados de farinha e avental longo escuro, segurando pão redondo quente diante de porta simples de madeira e prateleira rústica.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-19 — Pietro Calafate
-`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Torre do Trevo Rachado · coleção: GRIMORIOS_PERSONAGENS`
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Torre do Trevo Rachado · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Torre do Trevo Rachado
 **Facção:** Sem esquadrão
 **Via e sistema:** Nenhuma (civil) (mana)
 **Voz:** Trabalha no casco em silêncio e não faz pergunta para quem paga em moeda boa.
 **Aparência:** Homem magro de pele bronzeada, cabelo escuro comprido preso em rabo curto, regata suja de breu e mãos grossas com espátula de ferro, encostado junto a costela de barco seco e balde de piche.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-20 — Raissa Herbalista
-`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: original · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: original · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Floresta das Bruxas (Círculo de Seiva)
 **Facção:** Galera das Bruxas do Norte
 **Via e sistema:** Sutura de Seiva e Broto (mana)
 **Voz:** Observa estranhos da sombra das árvores até ter certeza de que trazem respeito.
 **Aparência:** Mulher alta de pele clara pálida, cabelos ruivo-escuros soltos, capa verde-musgo com capuz baixo e cinturão cheio de frascos âmbar, parada serena entre raízes enormes sob névoa verde suave de bosque fechado.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-21 — Boris Sentinela
-`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Sem esquadrão
 **Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Fala baixo nas encostas brancas e só acende lanterna quando o sinal está certo.
 **Aparência:** Homem robusto de pele rosada pelo frio, barba ruiva fechada, casaco grosso cinza forrado de pele e gorro escuro cobrindo as orelhas, vigiando trilha de pinheiros brancos com lanterna apagada junto à cintura.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-22 — Natália Rebelde
-`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Sem esquadrão
 **Via e sistema:** Risco de Chão e Repique (mana)
 **Voz:** Guia famílias entre pinheiros cobertos de neve sem deixar rastro de bota.
 **Aparência:** Mulher ágil de pele clara, cabelos pretos curtos sob capuz de lã escura, cachecol cinzento cobrindo o queixo e adaga fria embainhada na cintura, parada atenta junto a muro baixo coberto de neve fina.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-23 — Tiago Batedor
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Companhia da Maré Clara
 **Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Anota horários de patrulha com rigor de relógio e detesta atraso de cinco passos.
 **Aparência:** Jovem magro de pele clara, cabelos loiros bem cortados, olhos verdes claros, capa dourada alinhada sobre túnica branca e luneta de latão no cinto, observando o pátio alto sob céu limpo de primavera.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-24 — Dália Escudeira
-`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: original · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · papel: original · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Sem esquadrão
 **Via e sistema:** Ferro que Cala Mana (mana)
 **Voz:** Finca estacas no gelo sob vento cortante sem deixar um resmungo escapar.
 **Aparência:** Mulher forte de pele retinta, cabelos crespos curtos, rosto marcado pelo frio, armadura escura leve sobre manto grosso e luvas pesadas gastas, segurando estaca de ferro diante de rochas negras e vento branco.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-25 — Gerson Lenhador
-`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Sem esquadrão
 **Via e sistema:** Nenhuma (civil) (mana)
 **Voz:** Corta pinho seco para manter porões aquecidos e sabe quais vizinhos estão sem comida.
 **Aparência:** Homem idoso alto e curvado de pele curtida, barba branca espessa, casaco escuro remendado com cinto de corda e machado simples apoiado no ombro, em frente a pilha de lenha nevada e cabana baixa.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-26 — Camille Boticária
-`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Floresta das Bruxas (Círculo de Seiva)
 **Facção:** Galera das Bruxas do Norte
 **Via e sistema:** Sutura de Seiva e Broto (mana)
 **Voz:** Mistura seiva âmbar em paz, mas expulsa curioso barulhento com um olhar seco.
 **Aparência:** Mulher jovem de pele morena clara, cabelos negros cacheados sob chapéu pontudo discreto, avental escuro manchado e colar de sementes secas, segurando colher de madeira perto de mesa com vidros altos e ervas.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-27 — Elias Corretor
-`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS`
+`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · papel: original · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Porto das Flores de Mana
 **Facção:** Sem esquadrão
 **Via e sistema:** Nenhuma (civil) (mana)
 **Voz:** Sabe distinguir vidro comum de gema bruta só batendo a unha leve na pedra.
 **Aparência:** Homem esguio de pele clara, bigode fino aparado, paletó marrom bem passado com relógio de bolso e lupa pequena pendurada no pescoço, apoiado em balcão claro de madeira com pequenas pedras brilhantes.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-28 — Priscila Vigia
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · papel: original · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Lanças da Brasa Curta
 **Via e sistema:** Feitiço de Molde e Prumo (mana)
 **Voz:** Treina calouros cedo no pátio elogiando quem levanta rápido depois de cair.
 **Aparência:** Mulher atlética de pele parda, cabelos castanhos curtos com faixa vermelha, capa alva de borda rubra e botas reforçadas de marcha, braços apoiados na cintura diante de pátio murado de pedra clara ao amanhecer.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-29 — Arnaldo Pescador
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Templo Submerso da Corrente · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: D · papel: original · ilha: Templo Submerso da Corrente · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Templo Submerso da Corrente
 **Facção:** Patrulha das Águas Limpas
 **Via e sistema:** Nenhuma (civil) (mana)
 **Voz:** Avisa quando o mar clareia demais antes do redemoinho e nunca perde uma maré.
 **Aparência:** Homem maduro de pele queimada pelo sal, cabelo grisalho curto, camisa desbotada azul e rede fina de pesca enrolada nos braços fortes, parado junto a amurada baixa de cais com ondas claras atrás.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 
 ## GRI-ORG-30 — Sâmia Escriba
-`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Torre do Grimório de Capa de Chumbo Negras · coleção: GRIMORIOS_PERSONAGENS`
+`mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · papel: original · ilha: Torre do Grimório de Capa de Chumbo Negras · coleção: GRIMORIOS_PERSONAGENS · raça: GRI-RAC-01`
 **Cultura:** Reinos de Grimórios (Black Clover)
 **Ilha:** Torre do Grimório de Capa de Chumbo Negras
 **Facção:** Sem esquadrão
 **Via e sistema:** Risco de Chão e Repique (mana)
 **Voz:** Copia riscos antigos em silêncio absoluto sabendo bem o perigo de acordar selo velho.
 **Aparência:** Mulher serena de pele retinta, tranças compridas com miçangas discretas, capa cinzenta de gola alta e caderno encapado em couro preto, segurando pincel seco junto a arco de pedra antiga coberto de neblina.
+**Raça:** Humano dos Grimórios
 **Fonte:** adaptacao/reinos-de-grimorios
 ## GRI-ORG-31 — Damião Pregueiro
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Humanos dos Grimórios · papel: marceneiro de cais · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Marceneiro de escotilhas que briga com o almoxarife real toda vez que lhe mandam tábua empenada.
 **Aparência:** Humano troncudo de pele parda queimada, mãos largas cheias de pó de serra, bigode grisalho torto, camisa arregaçada de linho cru e avental de lona com bolsa de pregos de cobre.
+**Raça:** Humano dos Grimórios
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Frota Real do Trevo
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -850,6 +919,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Folhanos · papel: fiscal de arquivo · ilha: Escarpa das Três Bibliotecas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Fiscal de empréstimo que recolhe cartas náuticas atrasadas e multa quem dobra o canto da página.
 **Aparência:** Folhana esguia de pescoço fino e orelhas largas de borda clara, pele cor de pergaminho, cabelos cor de paina presos num grampo de lata e jaqueta de sarja azul com bolsos para carimbos.
+**Raça:** Folhano
 **Ilha:** Escarpa das Três Bibliotecas
 **Facção:** Companhia da Maré Clara
 **Escola e sistema:** Risco de Chão e Repique (mana)
@@ -863,6 +933,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Broquinos · papel: forjador de grades · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Forjador que faz grades para ventilação de mina e esconde barras limpas fora do livro do capataz.
 **Aparência:** Broquino baixo e peitudo de pele cor de tijolo, barba encaracolada ruiva com pontas chamuscadas, nariz largo, colete sem mangas de couro grosso e luva pesada presa ao cinturão.
+**Raça:** Broquino
 **Ilha:** Fortaleza do Diamante (Minas de Cristal)
 **Facção:** Corsários da Gema Bruta
 **Escola e sistema:** Ferro que Cala Mana (mana)
@@ -876,6 +947,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Seivados · papel: curandeira de doca · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Curandeira de pés descalços que trata ferida de remo, picada de arraia e febre de marinheiro enjoado.
 **Aparência:** Seivada alta de pele com veios de cortiça clara nos pulsos, cabelo espesso como fibra de cipó trançado atrás da orelha, blusa verde-água de manga curta e cesto raso de raízes frescas.
+**Raça:** Seivado
 **Ilha:** Átrio das Águas de Copas
 **Facção:** Patrulha das Águas Limpas
 **Escola e sistema:** Sutura de Seiva e Broto (mana)
@@ -889,6 +961,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Gizenos · papel: limpador de sótão · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Limpador noturno que raspa bolor dos quadros de giz e anota recados que os escribas esquecem no chão.
 **Aparência:** Gizeno miúdo de pele alva seca, sobrancelhas quase invisíveis, olhos claros lisos, suéter cinza remendado nos cotovelos e pano sujo de pó branco enrolado no pescoço.
+**Raça:** Gizeno
 **Ilha:** Ilha das Duas Torres
 **Facção:** Sem esquadrão
 **Escola e sistema:** Dobras de Fresta e Atalho (mana)
@@ -902,6 +975,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Turfenses · papel: reparador de dique · ilha: Baía do Forno Doce · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Vigia de comporta que soca turfa molhada nas fendas do cais e impede o sal de entrar no depósito de trigo.
 **Aparência:** Turfense de tronco largo e pele cor de barro escuro, dois chifres baixos e chatos voltados para trás, pelos grossos acima dos tornozelos, calça dobrada até o joelho e pá curta de ferro.
+**Raça:** Turfense
 **Ilha:** Baía do Forno Doce
 **Facção:** Sem esquadrão
 **Escola e sistema:** Parceria de Elemental Solto (mana)
@@ -915,6 +989,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Humanos dos Grimórios · papel: vendedora de vime · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Trançadora de cestos fundos que abastece a colheita e cobra juros em manteiga de quem quebra a alça.
 **Aparência:** Humana pequena de ombros fortes e pele tostada, cabelo castanho em coque frouxo cheio de fiapos de palha, saia escura de trabalho e avental de pano listrado com faca de poda no bolso.
+**Raça:** Humano dos Grimórios
 **Ilha:** Vila de Hage (Campos de Batata)
 **Facção:** Sem esquadrão
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -928,6 +1003,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Folhanos · papel: guia de ponte · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Guia de travessia que mede rajadas entre as duas torres e manda recolher capa solta antes da passagem.
 **Aparência:** Folhano alto e enxuto de pele cor de canela seca, dedos longos sem calosidade, cabelos ralos agitados por qualquer brisa, capa curta acinzentada presa ao peito por fivela de latão e apito de osso.
+**Raça:** Folhano
 **Ilha:** Ilha das Duas Torres
 **Facção:** Frota Real do Trevo
 **Escola e sistema:** Parceria de Elemental Solto (mana)
@@ -941,6 +1017,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Broquinos · papel: mestra de âncora · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Ferreira teimosa que funde âncoras tortas e reclama da bagunça que os marujos deixam no quintal.
 **Aparência:** Broquina compacta e larga de pele avermelhada, sobrancelhas grossas unidas sobre nariz chato, cabelo preso em pano embebido em água, avental chamuscado e martelo de cabeça quadrada apoiado no quadril.
+**Raça:** Broquino
 **Ilha:** Rochedo da Esquadra do Casco Torto
 **Facção:** Esquadra do Casco Torto
 **Escola e sistema:** Ferro que Cala Mana (mana)
@@ -954,6 +1031,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Seivados · papel: guarda de lindes · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Guarda silencioso das bordas do bosque que desvia barco perdido e cobra tributo em sal de quem insiste em entrar.
 **Aparência:** Seivado esguio de pele escura com veios de madeira molhada nos ombros, cabelo em mechas grossas como raízes secas, capa de feltro verde-escuro e lança de ponta de chifre sem brilho metálico.
+**Raça:** Seivado
 **Ilha:** Floresta das Bruxas (Círculo de Seiva)
 **Facção:** Galera das Bruxas do Norte
 **Escola e sistema:** Sutura de Seiva e Broto (mana)
@@ -967,6 +1045,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Gizenos · papel: encadernadora clandestina · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Encadernadora de porão que costura cadernos proibidos em couro barato e esconde cartas da resistência sob tábuas soltas.
 **Aparência:** Gizena fina de ombros estreitos e pele branca áspera, olhos claros fundos de vigília, pontas dos dedos pretas de lamparina, xaile grosso de lã cinza e agulha de osso enfiada na lapela.
+**Raça:** Gizeno
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Sitiantes do Morro Sem Sino
 **Escola e sistema:** Risco de Chão e Repique (mana)
@@ -980,6 +1059,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Turfenses · papel: corretora de turfa · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Vendedora de blocos secos de turfa para aquecer oficina e briga com os avaliadores de gema pelo espaço da doca.
 **Aparência:** Turfense robusta de pele cor de cobre apagado, chifres curtos polidos com sebo, cabelo preto grosso preso com barbante, avental encardido de terra seca e gancho curto para arrastar fardos.
+**Raça:** Turfense
 **Ilha:** Porto das Flores de Mana
 **Facção:** Sem esquadrão
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -993,6 +1073,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Humanos dos Grimórios · papel: guarda de comporta · ilha: Escarpa das Três Bibliotecas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Mecânico da roldana que iça livros pesados da praia até os andares altos e teme romper o cabo no temporal.
 **Aparência:** Humano comprido de pele clara curtida, barba por fazer, ombros tortos de puxar manivela, camisa azul desbotada, cinto de couro com chave inglesa e luvas gastas de vaqueta.
+**Raça:** Humano dos Grimórios
 **Ilha:** Escarpa das Três Bibliotecas
 **Facção:** Sem esquadrão
 **Escola e sistema:** Dobras de Fresta e Atalho (mana)
@@ -1006,6 +1087,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Folhanos · papel: escriba de despachos · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Redatora dos despachos de bordo que passa a limpo as multas dos esquadrões e esconde erros de capitão distraído.
 **Aparência:** Folhana altíssima e magra de pele clara como papel novo, orelhas chatas escondidas sob lenço cinza, óculos estreitos de aro escuro, túnica creme engomada e pasta de couro lacrada sob o braço.
+**Raça:** Folhano
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Companhia da Maré Clara
 **Escola e sistema:** Risco de Chão e Repique (mana)
@@ -1019,6 +1101,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Broquinos · papel: ferreiro da guarda · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Armeiro preso à força na cidadela que sabota silenciosamente o tempero de metade das travas que forja.
 **Aparência:** Broquino largo e baixo de pele castanho-avermelhada, barba cheia suja de cinza branca, cicatriz fina no dorso do nariz, casaco pesado forrado de lã escura e tenaz curta presa na cintura.
+**Raça:** Broquino
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Três Cadeados de Gelo
 **Escola e sistema:** Ferro que Cala Mana (mana)
@@ -1032,6 +1115,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Seivados · papel: jardineira de dique · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Plantadora de raízes firmes que segura a encosta da horta quando a chuva abre valeta no barro vermelho.
 **Aparência:** Seivada de ombros finos e pele seca cor de musgo pálido, cabelos em tranças grossas de fibra de cipó, chapéu largo de pano gasto, jardineira marrom com manchas de lama e sachador curto.
+**Raça:** Seivado
 **Ilha:** Vila de Hage (Campos de Batata)
 **Facção:** Sem esquadrão
 **Escola e sistema:** Sutura de Seiva e Broto (mana)
@@ -1045,6 +1129,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Gizenos · papel: vigia de cúpula · ilha: Templo Submerso da Corrente · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Acendedor dos faróis internos que troca o giz de orientação nas paredes úmidas e escuta a maré bater na rocha.
 **Aparência:** Gizeno miúdo de pele alva úmida, olhos claros parados, mãos marcadas por pó branco e óleo de peixe, túnica cinza de barra molhada e lanterna pequena pendurada no punho esquerdo.
+**Raça:** Gizeno
 **Ilha:** Templo Submerso da Corrente
 **Facção:** Patrulha das Águas Limpas
 **Escola e sistema:** Parceria de Elemental Solto (mana)
@@ -1058,6 +1143,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Turfenses · papel: cavadora de fosso · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Chefe de obra dos esgotos de pedra que abre vala, recusa suborno de nobre e expulsa curiosos a grito.
 **Aparência:** Turfense alta e larga de pele cor de barro escuro, chifres chatos riscados por queda antiga, braços musculosos, camisa sem manga suja de argila, cinto de lona e botas curtas de sola grossa.
+**Raça:** Turfense
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Lanças da Brasa Curta
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -1071,6 +1157,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: East Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Humanos dos Grimórios · papel: faroleiro de atalho · ilha: Farol do Temporal Bravo · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Faroleiro solitário que acende espelhos de óleo quando a bruma fecha e vende cartas baratas a barcos perdidos.
 **Aparência:** Humano magro de pele curtida pelo sol, cabelos brancos despenteados, jaqueta oleada cinza com remendos no cotovelo, cachecol vermelho gasto e caderno enrolado na mão esquerda.
+**Raça:** Humano dos Grimórios
 **Ilha:** Farol do Temporal Bravo
 **Facção:** Sem esquadrão
 **Escola e sistema:** Dobras de Fresta e Atalho (mana)
@@ -1084,6 +1171,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Folhanos · papel: cobrador de balsa · ilha: Torre do Trevo Rachado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Cobrador magro da balsa de carga que anota fiado em papel de embrulho e teme calote de contrabandista.
 **Aparência:** Folhano alto e recurvado de pele cor de pergaminho seco, orelhas chatas vermelhas do vento, colete escuro apertado por fivelas de latão, calça dobrada acima da canela e bolsa de moedas presa no pescoço.
+**Raça:** Folhano
 **Ilha:** Torre do Trevo Rachado
 **Facção:** Sem esquadrão
 **Escola e sistema:** Risco de Chão e Repique (mana)
@@ -1097,6 +1185,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Broquinos · papel: serralheira de porão · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Serralheira que fabrica cofres de parede e travas sem brilho para comerciantes que desconfiam de arrombador.
 **Aparência:** Broquina baixa e parruda de pele avermelhada, cabelo grisalho curto com cinza nas pontas, olhos estreitos atentos, avental curto de couro claro e molho de chaves brutas tilintando no cinto.
+**Raça:** Broquino
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Casa do Espigão Fino
 **Escola e sistema:** Ferro que Cala Mana (mana)
@@ -1110,6 +1199,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Seivados · papel: carpinteiro de galé · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Carpinteiro teimoso que remenda o convés com tábuas vivas e tenta fazer a turma limpar o barro da escada.
 **Aparência:** Seivado alto de pele com veios castanhos firmes, barba de fibra fina, cabelo em coque preso por prego de madeira, camisa xadrez desbotada e plaina gasta no cinto.
+**Raça:** Seivado
 **Ilha:** Rochedo da Esquadra do Casco Torto
 **Facção:** Esquadra do Casco Torto
 **Escola e sistema:** Sutura de Seiva e Broto (mana)
@@ -1123,6 +1213,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Gizenos · papel: vendedor de papel · ilha: Escarpa das Três Bibliotecas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Mercador de folhas secas, giz e cola de peixe que sabe exatamente quem está copiando mapas à noite.
 **Aparência:** Gizeno franzino de pele branca seca e dedos manchados de tinta preta, casaco comprido cheio de bolsos costurados, lenço fino amarelo no pescoço e balança portátil pendurada no pulso.
+**Raça:** Gizeno
 **Ilha:** Escarpa das Três Bibliotecas
 **Facção:** Sem esquadrão
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -1136,6 +1227,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Turfenses · papel: remador de corrente · ilha: Zona de Mana Grande (Mar em Ebulição) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Remador de prancha larga que tira tripulação encalhada da água quente e xinga piloto que corta curva.
 **Aparência:** Turfense maciço de pele cor de barro escuro, chifres curtos lascados numa ponta, peito descoberto coberto de marcas de sal, calça grossa presa por corda e remo de ferro e madeira nos braços.
+**Raça:** Turfense
 **Ilha:** Zona de Mana Grande (Mar em Ebulição)
 **Facção:** Frota Real do Trevo
 **Escola e sistema:** Parceria de Elemental Solto (mana)
@@ -1149,6 +1241,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Humanos dos Grimórios · papel: cozinheira de balsa · ilha: Baía do Forno Doce · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Cozinheira boca-dura que faz caldo quente em fogão pequeno de pedra e troca prato cheio por história do mar.
 **Aparência:** Humana cheia de ombros largos e pele parda brilhante, cabelo cacheado preso em lenço azul, avental com manchas de molho escuro, braços fortes e concha de madeira enfiada na cintura.
+**Raça:** Humano dos Grimórios
 **Ilha:** Baía do Forno Doce
 **Facção:** Sem esquadrão
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -1162,6 +1255,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Folhanos · papel: agrimensora de túnel · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Agrimensora que mede rachadura de teto nas galerias de cristal e tenta avisar os mineiros antes do turno virar.
 **Aparência:** Folhana magra de pescoço comprido e pele cor de papel velho, orelhas chatas sujas de poeira branca, colete azul-aço cheio de lápis, calça justa e prumo de latão amarrado ao pulso.
+**Raça:** Folhano
 **Ilha:** Fortaleza do Diamante (Minas de Cristal)
 **Facção:** Corsários da Gema Bruta
 **Escola e sistema:** Dobras de Fresta e Atalho (mana)
@@ -1175,6 +1269,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Broquinos · papel: moldador de placas · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Moldador de escudos grossos para o cais que vende proteção sem brilho barato para os esquadrões menores.
 **Aparência:** Broquino de peito largo e estatura baixa, pele vermelho-tijolo, antebraços enormes cheios de queimaduras velhas, barba castanha curta, gorro de lã escura e avental de pano cru com manchas de óleo.
+**Raça:** Broquino
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Lanças da Brasa Curta
 **Escola e sistema:** Ferro que Cala Mana (mana)
@@ -1188,6 +1283,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Seivados · papel: costureira de capas · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Costureira que tece capas impermeáveis de fibra viva e expulsa visitante apressado que pisa nos canteiros.
 **Aparência:** Seivada alta de ombros angulosos e pele com veios de cortiça escura, cabelo grosso amarrado com barbante verde, vestido longo de tecido rústico e tesoura grande pendurada no cinto.
+**Raça:** Seivado
 **Ilha:** Floresta das Bruxas (Círculo de Seiva)
 **Facção:** Galera das Bruxas do Norte
 **Escola e sistema:** Sutura de Seiva e Broto (mana)
@@ -1201,6 +1297,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Gizenos · papel: copista de selos · ilha: Torre do Grimório de Capa de Chumbo Negras · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Copista calada que transcreve riscos de pedra nas paredes antigas e esconde o que aprendeu dos caçadores de fora.
 **Aparência:** Gizena franzina de pele branca como giz novo, olhos claros parados sem pestanejar muito, mãos cobertas de pó cinza, manto grosso azul-noite e estilete fino de osso preso à gola.
+**Raça:** Gizeno
 **Ilha:** Torre do Grimório de Capa de Chumbo Negras
 **Facção:** Sem esquadrão
 **Escola e sistema:** Risco de Chão e Repique (mana)
@@ -1214,6 +1311,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Turfenses · papel: lenhador de charneca · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Lenhador teimoso que corta raiz seca sob neve funda para aquecer os porões sem pagar taxa aos ocupantes.
 **Aparência:** Turfense largo e peludo de pele cor de barro escuro, dois chifres baixos escuros gastos na ponta, barba espessa cheia de gelo, casaco de lã grossa remendado e machadinha de cabo curto.
+**Raça:** Turfense
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Sitiantes do Morro Sem Sino
 **Escola e sistema:** Parceria de Elemental Solto (mana)
@@ -1227,6 +1325,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Humanos dos Grimórios · papel: barqueira de canal · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Barqueira que leva cestos de peixe entre as pontes verdes e cobra tarifa dobrada de quem cospe na água.
 **Aparência:** Humana esbelta de pele parda queimada de sol, ombros firmes, cabelo castanho em rabo baixo, túnica verde-clara curta com barra molhada e vara comprida de empurrar barco.
+**Raça:** Humano dos Grimórios
 **Ilha:** Átrio das Águas de Copas
 **Facção:** Patrulha das Águas Limpas
 **Escola e sistema:** Dobras de Fresta e Atalho (mana)
@@ -1240,6 +1339,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Folhanos · papel: instrutor de voo · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Instrutor exigente que ensina recrutas a segurar corrente de vento no pátio sem derrubar telha nem cair no poço.
 **Aparência:** Folhano alto e seco de pele clara como pergaminho, orelhas chatas longas dobradas para trás, cabelos claros soltos ao vento, capa dourada curta e luvas finas de couro cinza.
+**Raça:** Folhano
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Companhia da Maré Clara
 **Escola e sistema:** Parceria de Elemental Solto (mana)
@@ -1253,6 +1353,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Broquinos · papel: mestre de ventilação · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Operador dos foles antigos que manda ar limpo pros fundos da mina e briga por óleo para as juntas de ferro.
 **Aparência:** Broquino troncudo de pele cor de cobre avermelhado, nariz achatado sujo de fuligem, barba curta crespa, suspensórios largos sobre camisa cinza e chave de aperto presa no peito.
+**Raça:** Broquino
 **Ilha:** Fortaleza do Diamante (Minas de Cristal)
 **Facção:** Sem esquadrão
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -1266,6 +1367,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Seivados · papel: guardiã de represa · ilha: Templo Submerso da Corrente · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Guardiã que trança raízes vivas nas frestas de pedra para barrar lodo grosso nas entradas do templo.
 **Aparência:** Seivada compacta de pele com veios de madeira clara nos braços, cabelo em trança grossa com conchas presas, túnica azul-clara sem manga e cinto de corda molhada.
+**Raça:** Seivado
 **Ilha:** Templo Submerso da Corrente
 **Facção:** Patrulha das Águas Limpas
 **Escola e sistema:** Sutura de Seiva e Broto (mana)
@@ -1279,6 +1381,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Gizenos · papel: restaurador de murais · ilha: Escarpa das Três Bibliotecas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Pintor miúdo que refaz linhas gastas de mapas de parede usando giz molhado e detesta vento em cima do andaime.
 **Aparência:** Gizeno muito magro de pele branca seca, dedos compridos encardidos de gesso e azul, óculos redondos presos por barbante, avental manchado de cal e pincel chato atrás da orelha.
+**Raça:** Gizeno
 **Ilha:** Escarpa das Três Bibliotecas
 **Facção:** Sem esquadrão
 **Escola e sistema:** Risco de Chão e Repique (mana)
@@ -1292,6 +1395,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: North Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Turfenses · papel: catador de âncoras · ilha: Porto de Ferro Oculto · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Mergulhador de água fria que recupera correntes perdidas no fundo lodoso e vende ferro bom a preço duro.
 **Aparência:** Turfense de tronco fundo e pele cor de barro escuro, chifres baixos arredondados gastos de rocha, peito largo, calça de lã até o joelho e corda grossa enrolada em volta do ombro.
+**Raça:** Turfense
 **Ilha:** Porto de Ferro Oculto
 **Facção:** Sem esquadrão
 **Escola e sistema:** Ferro que Cala Mana (mana)
@@ -1305,6 +1409,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Humanos dos Grimórios · papel: moleiro de trigo · ilha: Baía do Forno Doce · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Moleiro de bigode branco que toca as pás do moinho velho e defende o preço justo da saca contra atravessadores.
 **Aparência:** Humano robusto de pele clara coberta de farinha, ombros caídos de carregar fardo, bigode farto, camisa de flanela enrolada até o cotovelo e avental pesado preso nas costas.
+**Raça:** Humano dos Grimórios
 **Ilha:** Baía do Forno Doce
 **Facção:** Sem esquadrão
 **Escola e sistema:** Parceria de Elemental Solto (mana)
@@ -1318,6 +1423,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Folhanos · papel: fiscal de carga · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Conferente de barco que soma fardos de pétalas secas no cais e barra mercadoria ruim antes do leilão.
 **Aparência:** Folhana enxuta de pele cor de canela seca, orelhas chatas compridas, cabelo fino preso em fita verde, colete cinza com bolsos estreitos e prancheta de madeira escura no braço.
+**Raça:** Folhano
 **Ilha:** Porto das Flores de Mana
 **Facção:** Frota Real do Trevo
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -1331,6 +1437,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Broquinos · papel: forjadora de freios · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Serralheira que reforça os lemes e travas da esquadra e só entrega peça nova quando devolvem a velha inteira.
 **Aparência:** Broquina baixa e maciça de pele avermelhada, cabelo castanho crespo amarrado com tira de couro, nariz largo, avental cheio de bolsos para rebites e torquês pesado no cinto.
+**Raça:** Broquino
 **Ilha:** Rochedo da Esquadra do Casco Torto
 **Facção:** Esquadra do Casco Torto
 **Escola e sistema:** Ferro que Cala Mana (mana)
@@ -1344,6 +1451,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Seivados · papel: plantador de batatas · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Lavrador quieto que cuida das valas baixas e reparte muda de batata com quem perdeu colheita para a geada.
 **Aparência:** Seivado fino e curvado de pele com veios de cortiça escura, barba de fiapo ralo, chapéu largo rasgado na aba, camisa crua manchada de terra preta e enxada de cabo gasto.
+**Raça:** Seivado
 **Ilha:** Vila de Hage (Campos de Batata)
 **Facção:** Sem esquadrão
 **Escola e sistema:** Sutura de Seiva e Broto (mana)
@@ -1357,6 +1465,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Gizenos · papel: fabricante de giz · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Artesã que cozinha giz duro com cinza de pinho para marcas de fuga aguentarem vento e neve grossa.
 **Aparência:** Gizena baixa de pele pálida ressecada, olhos redondos cinzentos, mãos manchadas até o pulso de pasta branca, xale de lã grossa sobre blusa preta e lata cheia de bastões curtos.
+**Raça:** Gizeno
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Sitiantes do Morro Sem Sino
 **Escola e sistema:** Risco de Chão e Repique (mana)
@@ -1370,6 +1479,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Turfenses · papel: cavaleira de estaleiro · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Encarregada dos remendos pesados nos diques secos e brigona que bota para correr quem fura fila de doca.
 **Aparência:** Turfense larga e firme de pele cor de barro escuro, chifres baixos polidos com graxa, pelos espessos acima do tornozelo, casaco de lona verde-escuro e martelo de calafetar no cinto.
+**Raça:** Turfense
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Frota Real do Trevo
 **Escola e sistema:** Dobras de Fresta e Atalho (mana)
@@ -1383,6 +1493,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Humanos dos Grimórios · papel: vendedora de tinta · ilha: Escarpa das Três Bibliotecas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Misturadora de tintas grossas que sabe quais receitas aguentam maresia sem borralhar mapas antigos.
 **Aparência:** Humana madura de pele clara sardenta, dedos sempre azuis nas unhas, cabelo preso em pano branco, avental de brim cinza cheio de vidrinhos e funil de estanho pendurado no pescoço.
+**Raça:** Humano dos Grimórios
 **Ilha:** Escarpa das Três Bibliotecas
 **Facção:** Sem esquadrão
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -1396,6 +1507,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Folhanos · papel: guia de trilhas · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Corredor de costa que marca passagens seguras entre os bancos de areia e cobra adiantado de nobre apressado.
 **Aparência:** Folhano alto de pele cor de pergaminho claro, orelhas chatas compridas, cabelos claros bem curtos, jaqueta azul gasta, bolsa de lona cruzada e bastão comprido de madeira lisa.
+**Raça:** Folhano
 **Ilha:** Porto das Flores de Mana
 **Facção:** Sem esquadrão
 **Escola e sistema:** Dobras de Fresta e Atalho (mana)
@@ -1409,6 +1521,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Broquinos · papel: caldeireira de porto · ilha: Baía do Forno Doce · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Consertadora de panelões de ferro e fornalhas de bordo que detesta desperdiçar comida boa por fogão rachado.
 **Aparência:** Broquina baixinha e forte de pele cor de tijolo claro, sobrancelhas escuras espessas, cabelo preso em lenço preto, avental pesado sujo de carvão e colher de solda pendurada na cintura.
+**Raça:** Broquino
 **Ilha:** Baía do Forno Doce
 **Facção:** Sem esquadrão
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -1422,6 +1535,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Seivados · papel: guardião de pomar · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Guardião idoso das árvores altas que afugenta caçadores de seiva rara com emboscada muda e vinha grossa.
 **Aparência:** Seivado alto e encurvado de pele marcada por veios de madeira molhada, barba longa em fibras escuras, manto marrom de lã rústica e bordão torto de raiz seca.
+**Raça:** Seivado
 **Ilha:** Floresta das Bruxas (Círculo de Seiva)
 **Facção:** Galera das Bruxas do Norte
 **Escola e sistema:** Parceria de Elemental Solto (mana)
@@ -1435,6 +1549,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Gizenos · papel: boticária de sótão · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Preparadora de pós calmantes para febre de mar e enjoo, que vive brigando por vidro limpo e pano fervido.
 **Aparência:** Gizena miúda de pele muito pálida, olhos redondos claros atentos, pontas dos dedos brancas de pilão, túnica bege larga e saquinho de pano cheio de tampões de cortiça.
+**Raça:** Gizeno
 **Ilha:** Átrio das Águas de Copas
 **Facção:** Patrulha das Águas Limpas
 **Escola e sistema:** Sutura de Seiva e Broto (mana)
@@ -1448,6 +1563,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Turfenses · papel: carregadora de carvão · ilha: Torre do Trevo Rachado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Chefe de carregadores que empurra carros de carvão pela ladeira e não deixa marinheiro beber em cima da carga.
 **Aparência:** Turfense robusta e baixa de pele cor de cobre escuro, chifres baixos arredondados com faixa de pano, braços largos cheios de pó preto, blusa curta de algodão e botas reforçadas.
+**Raça:** Turfense
 **Ilha:** Torre do Trevo Rachado
 **Facção:** Sem esquadrão
 **Escola e sistema:** Ferro que Cala Mana (mana)
@@ -1461,6 +1577,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Humanos dos Grimórios · papel: contramestre de escolta · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Contramestre de doca que organiza escolta de navio real e discute toda manhã com os capitães das casas nobres.
 **Aparência:** Humano alto e seco de pele tostada, cabelo grisalho curto, rosto marcado por cicatriz rasa no queixo, capa curta bordada gasta, cinturão cheio de nós de corda e apito de lata.
+**Raça:** Humano dos Grimórios
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Casa do Espigão Fino
 **Escola e sistema:** Risco de Chão e Repique (mana)
@@ -1474,6 +1591,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Folhanos · papel: batedor de serra · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Mensageiro ligeiro que atravessa cristas geladas em silêncio levando pão e aviso entre as casas da resistência.
 **Aparência:** Folhano alto e finíssimo de pele cor de pergaminho pálido, orelhas chatas vermelhas do frio, cabelos finos presos sob touca escura, manto branco sujo de terra e bolsa estreita de couro no quadril.
+**Raça:** Folhano
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Sitiantes do Morro Sem Sino
 **Escola e sistema:** Dobras de Fresta e Atalho (mana)
@@ -1487,6 +1605,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Broquinos · papel: guindasteiro de cais · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Operador do guindaste de madeira que iça sacos de adubo e briga com capitão apressado que corta corda.
 **Aparência:** Broquino baixo e muito largo de pele cor de barro queimado, barba ruiva rala, antebraços grossos marcados de corda, camisa de manga curta cinza e cinturão de couro com gancho de ferro.
+**Raça:** Broquino
 **Ilha:** Porto das Flores de Mana
 **Facção:** Sem esquadrão
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -1500,6 +1619,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Seivados · papel: barqueira de pântano · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Guia de canoa chata pelos braços estreitos do pântano onde barco de quilha funda sempre encalha.
 **Aparência:** Seivada alta e magra de pele com veios de cortiça clara nos ombros, cabelo longo preso em rede de linho, blusa leve azul-piscina e remo fino entalhado de raiz seca.
+**Raça:** Seivado
 **Ilha:** Átrio das Águas de Copas
 **Facção:** Patrulha das Águas Limpas
 **Escola e sistema:** Parceria de Elemental Solto (mana)
@@ -1513,6 +1633,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Gizenos · papel: contador de galeria · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Contador miúdo que anota sacas de cristal nas paredes de ardósia e esconde meia saca por semana para as famílias pobres.
 **Aparência:** Gizeno baixo de ombros estreitos e pele branca fina, olhos claros apertados, dedos manchados de pó branco e ferrugem, jaqueta curta marrom e caderneta presa ao cinto por corrente fina.
+**Raça:** Gizeno
 **Ilha:** Fortaleza do Diamante (Minas de Cristal)
 **Facção:** Corsários da Gema Bruta
 **Escola e sistema:** Risco de Chão e Repique (mana)
@@ -1526,6 +1647,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Turfenses · papel: pescador de lama · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Pescador de enguia nas valas alagadas que troca balde cheio por saco de trigo e xinga cobra de barro.
 **Aparência:** Turfense de ombros fundos e pele cor de barro escuro, dois chifres curtos riscados de branco, pelos grossos nas pernas, calça arregaçada e rede circular pendurada no braço direito.
+**Raça:** Turfense
 **Ilha:** Vila de Hage (Campos de Batata)
 **Facção:** Sem esquadrão
 **Escola e sistema:** Sutura de Seiva e Broto (mana)
@@ -1539,6 +1661,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Humanos dos Grimórios · papel: remendeira de velas · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Costureira de pano grosso que cerze velas chamuscadas pelo pessoal do casarão e cobra em paz e sossego.
 **Aparência:** Humana corpulenta de pele parda, cabelo grisalho preso num pano vermelho, óculos de aro torto na ponta do nariz, avental azul escuro com agulheiro no peito e dedal gasto de latão.
+**Raça:** Humano dos Grimórios
 **Ilha:** Rochedo da Esquadra do Casco Torto
 **Facção:** Esquadra do Casco Torto
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -1552,6 +1675,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Folhanos · papel: correio de vela · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Mensageira que atravessa pontes altas com bolsa encerada e aposta corrida contra os barcos do canal.
 **Aparência:** Folhana magra e comprida de pele cor de canela clara, orelhas chatas largas voltadas para trás, cabelo fino esvoaçante, blusão curto azul-escuro e capa leve amarrada na cintura.
+**Raça:** Folhano
 **Ilha:** Ilha das Duas Torres
 **Facção:** Frota Real do Trevo
 **Escola e sistema:** Dobras de Fresta e Atalho (mana)
@@ -1565,6 +1689,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Broquinos · papel: mestre de calabouço · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Chaveiro veterano que mantém ferrolhos da cidadela e abre cela em segredo para desertores passarem longe da guarda.
 **Aparência:** Broquino baixo e corpulento de pele avermelhada marcada pelo frio, barba grisalha cheia, nariz achatado, casacão preto forrado de lã e argola pesada de chaves no ombro esquerdo.
+**Raça:** Broquino
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Três Cadeados de Gelo
 **Escola e sistema:** Ferro que Cala Mana (mana)
@@ -1578,6 +1703,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Seivados · papel: carpinteiro de bosque · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Construtor de passarelas suspensas que repara pontes vivas sem derrubar galho saudável nem acordar os guardas.
 **Aparência:** Seivado alto e largo de ombros com veios grossos de madeira escura, cabelo espesso trançado com palha, colete marrom de bolso fundo e enxó curta amarrada no antebraço.
+**Raça:** Seivado
 **Ilha:** Floresta das Bruxas (Círculo de Seiva)
 **Facção:** Galera das Bruxas do Norte
 **Escola e sistema:** Sutura de Seiva e Broto (mana)
@@ -1591,6 +1717,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Gizenos · papel: vigia de túmulo · ilha: Torre do Grimório de Capa de Chumbo Negras · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Guardião silencioso dos arquivos úmidos que limpa lápide velha e barra ladrão de livro sem perguntar bandeira.
 **Aparência:** Gizeno comprido e curvado de pele muito clara, sobrancelhas ralas, olhos cinza lisos, dedos manchados de fuligem e poeira antiga, casaco comprido cor de chumbo e vassoura curta de cerda dura.
+**Raça:** Gizeno
 **Ilha:** Torre do Grimório de Capa de Chumbo Negras
 **Facção:** Sem esquadrão
 **Escola e sistema:** Ferro que Cala Mana (mana)
@@ -1604,6 +1731,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Turfenses · papel: fiscal de praça · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Fiscal de feira que impede nobre de pegar fruta sem pagar e separa briga de recruta com empurrão de ombro.
 **Aparência:** Turfense robusta e firme de pele cor de barro escuro, chifres chatos curtos com laço vermelho gasto, cabelos negros grossos em trança curta, avental pesado sobre calça de brim e bastão curto de freixo.
+**Raça:** Turfense
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Lanças da Brasa Curta
 **Escola e sistema:** Risco de Chão e Repique (mana)
@@ -1617,6 +1745,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Humanos dos Grimórios · papel: calafate de cais · ilha: Torre do Trevo Rachado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Calafate grisalho que tapa furo de casco velho usando breu fervido e desconfia de qualquer barco sem nome na popa.
 **Aparência:** Humano baixo e curvado de pele bronzeada, cabelo grisalho oleoso, braços cobertos de riscos de breu seco, camiseta cinza sem manga e caldeirão pequeno de ferro junto aos pés.
+**Raça:** Humano dos Grimórios
 **Ilha:** Torre do Trevo Rachado
 **Facção:** Sem esquadrão
 **Escola e sistema:** Parceria de Elemental Solto (mana)
@@ -1630,6 +1759,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Folhanos · papel: arquivista de garrafas · ilha: Escarpa das Três Bibliotecas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Guardiã das cartas lacradas em garrafa que pesca vidro perdido na arrebentação e entrega aos parentes do porto.
 **Aparência:** Folhana enxuta de pele cor de pergaminho seco, orelhas chatas compridas, cabelos claros em coque torto, avental impermeável escuro e cesto de junco forrado de pano grosso.
+**Raça:** Folhano
 **Ilha:** Escarpa das Três Bibliotecas
 **Facção:** Companhia da Maré Clara
 **Escola e sistema:** Risco de Chão e Repique (mana)
@@ -1643,6 +1773,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Broquinos · papel: forjador de correntes · ilha: Zona de Mana Grande (Mar em Ebulição) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Ferreiro de convés que forja elos grossos aguentando água quente e xinga piloto que força o leme no vapor.
 **Aparência:** Broquino compacto e forte de pele vermelho-tijolo, barba preta enrolada, ombros largos suados, jaqueta sem manga de couro pesado e corrente fina amarrada em volta do antebraço.
+**Raça:** Broquino
 **Ilha:** Zona de Mana Grande (Mar em Ebulição)
 **Facção:** Frota Real do Trevo
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -1656,6 +1787,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Seivados · papel: vendedora de chás · ilha: Baía do Forno Doce · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Erveira de feira que seca folhas doces no telhado e troca bule pronto por pão quente antes do sol baixar.
 **Aparência:** Seivada fina de pele com veios de cortiça clara, cabelo preso em trança comprida de cor de musgo, blusa creme limpa, avental azul claro e bandeja de latão cheia de potinhos.
+**Raça:** Seivado
 **Ilha:** Baía do Forno Doce
 **Facção:** Sem esquadrão
 **Escola e sistema:** Sutura de Seiva e Broto (mana)
@@ -1669,6 +1801,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Gizenos · papel: espião de porão · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Informante discreto que limpa pó atrás dos painéis da corte e vende recado curto para quem sabe pagar calado.
 **Aparência:** Gizeno franzino de ombros estreitos e pele branca, cabelos ralos claros, olhos redondos sem brilho, uniforme cinza sem emblema e espanador gasto guardado embaixo do braço.
+**Raça:** Gizeno
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Esquadra do Casco Torto
 **Escola e sistema:** Dobras de Fresta e Atalho (mana)
@@ -1682,6 +1815,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Turfenses · papel: mergulhadora de rio · ilha: Templo Submerso da Corrente · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Mergulhadora que desce nas fendas da corrente atrás de concha rara e guia pescadores novos para longe do redemoinho.
 **Aparência:** Turfense compacta de tronco fundo e pele cor de barro escuro, chifres baixos arredondados gastos de sal, pelos curtos nos tornozelos, calça escura de banho e saco de rede preso à cintura.
+**Raça:** Turfense
 **Ilha:** Templo Submerso da Corrente
 **Facção:** Patrulha das Águas Limpas
 **Escola e sistema:** Parceria de Elemental Solto (mana)
@@ -1695,6 +1829,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Humanos dos Grimórios · papel: carregador de trigo · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Carregador de saco pesado que empurra carroça da vila até o rio e reclama de cada pedra solta na estrada.
 **Aparência:** Humano alto e ossudo de pele queimada pelo sol, ombros largos tortos, barba curta grisalha, camisa de linho manchada de terra vermelha e chapéu largo rasgado na borda.
+**Raça:** Humano dos Grimórios
 **Ilha:** Vila de Hage (Campos de Batata)
 **Facção:** Sem esquadrão
 **Escola e sistema:** Ferro que Cala Mana (mana)
@@ -1708,6 +1843,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Folhanos · papel: redatora de tratados · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Secretária cuidadosa que passa a limpo acordos de pesca entre ilhas e impede troca injusta de rede por fruta.
 **Aparência:** Folhana magra de pescoço comprido e pele cor de pergaminho, orelhas chatas largas com argola fina de prata, cabelos claros presos em coque, túnica verde-água e pasta de couro seca.
+**Raça:** Folhano
 **Ilha:** Átrio das Águas de Copas
 **Facção:** Patrulha das Águas Limpas
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -1721,6 +1857,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Broquinos · papel: abridor de galerias · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Escavador veterano que testa parede oca com martelo de orelha antes de deixar a turma avançar pela fenda.
 **Aparência:** Broquino baixo e forte de pele cor de tijolo escuro, barba grossa salpicada de pó branco, nariz largo achatado, capacete amassado com fivela velha e macacão cinza rasgado nos joelhos.
+**Raça:** Broquino
 **Ilha:** Fortaleza do Diamante (Minas de Cristal)
 **Facção:** Corsários da Gema Bruta
 **Escola e sistema:** Risco de Chão e Repique (mana)
@@ -1734,6 +1871,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Seivados · papel: colhedora de resina · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Escaladora de copa alta que recolhe resina clara para remédio e afasta marinheiros curiosos a pedrada seca.
 **Aparência:** Seivada alta e enxuta de pele com veios de cortiça escura nos pulsos, cabelo grosso em trança dupla, colete verde-musgo sem manga e bolsa de couro cheia de frasquinhos de vidro.
+**Raça:** Seivado
 **Ilha:** Floresta das Bruxas (Círculo de Seiva)
 **Facção:** Galera das Bruxas do Norte
 **Escola e sistema:** Dobras de Fresta e Atalho (mana)
@@ -1747,6 +1885,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Inferno · cultura: Reinos de Grimórios (Black Clover) · rank: SS · raça: Gizenos · papel: vigia de fenda · ilha: Inferno (Fenda Profunda) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Escriba exilado que vigia os sinais riscados nas pedras quentes da borda e impede que livro proibido desça ainda mais.
 **Aparência:** Gizeno finíssimo de pele seca manchada de cinza escura, olhos claros fundos, mãos envolvidas em trapos úmidos contra calor, capa de couro preto sem enfeite e estilete longo de ferro.
+**Raça:** Gizeno
 **Ilha:** Inferno (Fenda Profunda)
 **Facção:** Sem esquadrão
 **Escola e sistema:** Ferro que Cala Mana (mana)
@@ -1760,6 +1899,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Turfenses · papel: enfermeira de porão · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Cuidadora de doentes que aquece pedra em fogão baixo para feridos de fuga e esconde remédios das rondas geladas.
 **Aparência:** Turfense de tronco largo e pele cor de barro escuro, chifres baixos arredondados gastos de atrito, cabelo negro preso em lenço grosso, avental de lã manchado e bandeja de lata com panos limpos.
+**Raça:** Turfense
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Sitiantes do Morro Sem Sino
 **Escola e sistema:** Sutura de Seiva e Broto (mana)
@@ -1773,6 +1913,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Humanos dos Grimórios · papel: guarda de pátio · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Veterano cansado que guarda os portões baixos da capital e deixa lavradores entrarem cedo sem pagar taxa extra.
 **Aparência:** Humano robusto de pele clara tostada, bigode grisalho largo, uniforme azul desbotado com remendo no ombro, capa curta dobrada e lança velha apoiada na parede.
+**Raça:** Humano dos Grimórios
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Companhia da Maré Clara
 **Escola e sistema:** Parceria de Elemental Solto (mana)
@@ -1786,6 +1927,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Folhanos · papel: guia de fresta · ilha: Zona de Mana Grande (Mar em Ebulição) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Navegadora quieta que abre cortes curtos de ar entre ondas quentes para puxar botes pequenos fora do perigo.
 **Aparência:** Folhana altíssima e magra de pele cor de canela seca, orelhas chatas longas sujas de sal fino, cabelos claros curtos, capa impermeável amarela e bússola quebrada no pescoço.
+**Raça:** Folhano
 **Ilha:** Zona de Mana Grande (Mar em Ebulição)
 **Facção:** Frota Real do Trevo
 **Escola e sistema:** Dobras de Fresta e Atalho (mana)
@@ -1799,6 +1941,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Broquinos · papel: moldador de pregos · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Forjador miúdo que vende prego quadrado resistente ao vento salgado e discute o preço do carvão toda feira.
 **Aparência:** Broquino baixo e atarracado de pele avermelhada, sobrancelhas grossas grisalhas, mãos pretas de fuligem, avental de couro remendado com barbante e caixa cheia de pregos tortos.
+**Raça:** Broquino
 **Ilha:** Ilha das Duas Torres
 **Facção:** Sem esquadrão
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -1812,6 +1955,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Seivados · papel: podadora de cerca · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Jardineira das praças baixas que poda espinheiros da muralha e impede criança de arrancar muda nova.
 **Aparência:** Seivada compacta de pele com veios de cortiça clara nos braços, cabelo grosso de fibra castanha preso em lenço azul, avental manchado de seiva escura e tesoura de poda amarrada à cintura.
+**Raça:** Seivado
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Sem esquadrão
 **Escola e sistema:** Sutura de Seiva e Broto (mana)
@@ -1825,6 +1969,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Gizenos · papel: lacrador de malotes · ilha: Escarpa das Três Bibliotecas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Oficial de cera quente que sela mapas raros e confere o carimbo de cada barco que sobe a escada da escarpa.
 **Aparência:** Gizeno fino e alto de pele alva seca, olhos claros imóveis, dedos amarelados de cera e fuligem, casaco cinza de botões escuros e sinete de bronze preso ao colarinho.
+**Raça:** Gizeno
 **Ilha:** Escarpa das Três Bibliotecas
 **Facção:** Companhia da Maré Clara
 **Escola e sistema:** Risco de Chão e Repique (mana)
@@ -1838,6 +1983,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Turfenses · papel: aguadeira de fortaleza · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Carregadora forte que puxa baldes da cisterna fria e só libera água de banho depois que o pessoal lava a louça.
 **Aparência:** Turfense robusta e larga de pele cor de barro escuro, dois chifres chatos riscados, pelos grossos acima das canelas, camiseta sem manga manchada de cal e balde pesado em cada mão.
+**Raça:** Turfense
 **Ilha:** Rochedo da Esquadra do Casco Torto
 **Facção:** Esquadra do Casco Torto
 **Escola e sistema:** Parceria de Elemental Solto (mana)
@@ -1851,6 +1997,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Humanos dos Grimórios · papel: tapeceiro de porto · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Tapeceiro de cais que costura capas de chuva com pano reciclado e guarda segredos dos corretores de gema.
 **Aparência:** Humano baixo e curvado de pele clara sardenta, cabelo castanho crespo grisalho nas têmporas, avental largo cheio de alfinetes, calça remendada e tesoura curta presa ao pescoço por cordão.
+**Raça:** Humano dos Grimórios
 **Ilha:** Porto das Flores de Mana
 **Facção:** Sem esquadrão
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -1864,6 +2011,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Folhanos · papel: vigia de nuvem · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Observadora das torres altas que lê direção de vento e toca sino curto quando temporal sobe do mar.
 **Aparência:** Folhana altíssima e esguia de pele cor de pergaminho seco, orelhas chatas compridas que vibram no vento, cabelo claro curto, capa azul-clara presa ao peito e luneta fina no bolso.
+**Raça:** Folhano
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Companhia da Maré Clara
 **Escola e sistema:** Parceria de Elemental Solto (mana)
@@ -1877,6 +2025,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Broquinos · papel: revisor de trilhos · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Revisor de carris que troca dormente podre no escuro e briga com o chefe quando tentam acelerar vagonete demais.
 **Aparência:** Broquino atarracado de braços curtos e pele vermelho-escura, barba curta grossa, ombros cheios de poeira metálica, blusão de couro sujo de graxa e alavanca comprida apoiada no ombro.
+**Raça:** Broquino
 **Ilha:** Fortaleza do Diamante (Minas de Cristal)
 **Facção:** Corsários da Gema Bruta
 **Escola e sistema:** Ferro que Cala Mana (mana)
@@ -1890,6 +2039,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Seivados · papel: guia de raízes · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Guia que conhece trilhas submersas sob musgo velho e tira barco de encalhe sem deixar rastro na margem.
 **Aparência:** Seivado alto e enxuto de pele marcada por veios de madeira clara, cabelos em mechas grossas presas com cipó, manto verde-escuro gasto e vara longa marcada com cortes de facão.
+**Raça:** Seivado
 **Ilha:** Floresta das Bruxas (Círculo de Seiva)
 **Facção:** Galera das Bruxas do Norte
 **Escola e sistema:** Dobras de Fresta e Atalho (mana)
@@ -1903,6 +2053,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Gizenos · papel: desenhista de plantas · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Desenhista de plantas baixas que traça linhas novas para consertar ponte velha e xinga vento que vira a folha.
 **Aparência:** Gizena miúda de pele branca seca, sobrancelhas ralas, olhos claros atentos, dedos manchados de carvão e giz, jaqueta bege com mangas dobradas e régua de madeira presa no cinto.
+**Raça:** Gizeno
 **Ilha:** Ilha das Duas Torres
 **Facção:** Frota Real do Trevo
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -1916,6 +2067,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Turfenses · papel: oleiro de cais · ilha: Baía do Forno Doce · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Oleiro que molda potes grossos para sal e manteiga e defende o barro da margem contra barco que raspa o barranco.
 **Aparência:** Turfense baixo e largo de pele cor de barro escuro, chifres curtos polidos, pelos grossos nas pernas, avental manchado de argila fresca e pano úmido enrolado na mão direita.
+**Raça:** Turfense
 **Ilha:** Baía do Forno Doce
 **Facção:** Sem esquadrão
 **Escola e sistema:** Risco de Chão e Repique (mana)
@@ -1929,6 +2081,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Humanos dos Grimórios · papel: pescador de rede · ilha: Templo Submerso da Corrente · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Pescador veterano que lê o brilho da água antes da corrente mudar e ajuda barco pequeno a não rodar no canal.
 **Aparência:** Humano robusto de pele queimada pelo sal, cabelo branco curto, mãos marcadas por linha grossa de cânhamo, camisa azul rasgada na manga e cesta larga de vime no braço esquerdo.
+**Raça:** Humano dos Grimórios
 **Ilha:** Templo Submerso da Corrente
 **Facção:** Patrulha das Águas Limpas
 **Escola e sistema:** Parceria de Elemental Solto (mana)
@@ -1942,6 +2095,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Folhanos · papel: fiscal de contrabando · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Fiscal gelada que finge contar sacas de pele enquanto desvia remédios e livros para as famílias escondidas.
 **Aparência:** Folhana magra e alta de pele clara marcada pelo frio, orelhas chatas vermelhas, cabelos finos presos sob gorro cinza, casacão azul-escuro de botão duplo e caderno estreito no peito.
+**Raça:** Folhano
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Três Cadeados de Gelo
 **Escola e sistema:** Risco de Chão e Repique (mana)
@@ -1955,6 +2109,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Broquinos · papel: mestre de escudos · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Armeiro teimoso que bate couraças grossas para patrulha de costa e ri de quem troca proteção por bordado dourado.
 **Aparência:** Broquino corpulento de ombros caídos e pele avermelhada, barba cheia grisalha, nariz achatado, colete pesado de couro preto e martelo redondo gasto na cintura.
+**Raça:** Broquino
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Lanças da Brasa Curta
 **Escola e sistema:** Ferro que Cala Mana (mana)
@@ -1968,6 +2123,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Seivados · papel: vendedora de ervas · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Erveira prática que seca raízes no beiral da janela e troca chá quente por notícia de parente embarcado.
 **Aparência:** Seivada fina de ombros leves e pele com veios de cortiça clara, cabelos grossos em coque frouxo, blusa simples de algodão cru, avental verde gasto e saco de pano cheio de folhas secas.
+**Raça:** Seivado
 **Ilha:** Vila de Hage (Campos de Batata)
 **Facção:** Sem esquadrão
 **Escola e sistema:** Sutura de Seiva e Broto (mana)
@@ -1981,6 +2137,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SS · raça: Gizenos · papel: decifrador de selos · ilha: Torre do Grimório de Capa de Chumbo Negras · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Velho estudioso que compara marcas antigas de pedra e avisa desertores antes de abrirem porta selada.
 **Aparência:** Gizeno encurvado de pele muito pálida e seca, cabelos ralos brancos, olhos redondos cinzentos, mãos manchadas de fuligem preta, túnica comprida marrom e lupa gasta no bolso.
+**Raça:** Gizeno
 **Ilha:** Torre do Grimório de Capa de Chumbo Negras
 **Facção:** Sem esquadrão
 **Escola e sistema:** Risco de Chão e Repique (mana)
@@ -1994,6 +2151,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Turfenses · papel: remador de socorro · ilha: Zona de Mana Grande (Mar em Ebulição) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Remador de bote curto que busca náufrago no meio da neblina quente e dá sermão enquanto aquece o salvo.
 **Aparência:** Turfense maciço de pele cor de barro escuro, chifres baixos arredondados gastos de rocha, pelos espessos nas pernas, casaco impermeável curto e corda grossa presa na cintura.
+**Raça:** Turfense
 **Ilha:** Zona de Mana Grande (Mar em Ebulição)
 **Facção:** Frota Real do Trevo
 **Escola e sistema:** Ferro que Cala Mana (mana)
@@ -2007,6 +2165,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Humanos dos Grimórios · papel: forneira de cais · ilha: Baía do Forno Doce · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Forneira que acorda no escuro para assar pão pesado de viagem que não mofa no primeiro temporal.
 **Aparência:** Humana robusta de pele morena clara, cabelo preso em pano xadrez branco, braços fortes com riscos de assadeira, avental comprido enfarinhado e pá de madeira apoiada no ombro.
+**Raça:** Humano dos Grimórios
 **Ilha:** Baía do Forno Doce
 **Facção:** Sem esquadrão
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -2020,6 +2179,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Folhanos · papel: sinalizadora de torre · ilha: Torre do Trevo Rachado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Vigia de altura que manda sinais de bandeira para os barcos de fora e evita encalhe no banco de pedra quebrada.
 **Aparência:** Folhana magra de pele cor de canela seca, orelhas chatas longas sujas de vento salgado, cabelos claros curtos, blusão cinza apertado no cinto e duas bandeiras vermelhas enroladas no braço.
+**Raça:** Folhano
 **Ilha:** Torre do Trevo Rachado
 **Facção:** Sem esquadrão
 **Escola e sistema:** Dobras de Fresta e Atalho (mana)
@@ -2033,6 +2193,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Broquinos · papel: forjador de lanternas · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Artesão que solda gaiolas de ferro para lanternas de convés e reclama toda semana dos socos que acertam seu balcão.
 **Aparência:** Broquino baixo e peitudo de pele vermelho-tijolo, barba preta curta com fiapos brancos, mãos grossas de solda, avental chamuscado e tenaz curta pendurada no peito.
+**Raça:** Broquino
 **Ilha:** Rochedo da Esquadra do Casco Torto
 **Facção:** Esquadra do Casco Torto
 **Escola e sistema:** Parceria de Elemental Solto (mana)
@@ -2046,6 +2207,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Seivados · papel: enfermeira de doca · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Enfermeira prática que seca ferida de anzol com pano limpo e briga com pescador que volta pro mar sem ponto seco.
 **Aparência:** Seivada alta de pele marcada por veios de cortiça escura, cabelo grosso amarrado com fita azul, túnica leve de linho verde e cesta de madeira cheia de ataduras fervidas.
+**Raça:** Seivado
 **Ilha:** Átrio das Águas de Copas
 **Facção:** Patrulha das Águas Limpas
 **Escola e sistema:** Sutura de Seiva e Broto (mana)
@@ -2059,6 +2221,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Gizenos · papel: vendedor de giz · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Comerciante de giz barato para muros de treino e quadros de recruta, que sabe quais esquadrões estão em atraso.
 **Aparência:** Gizeno magro de mãos estreitas e rosto pálido, sobrancelhas quase invisíveis, olhos claros atentos, dedos cobertos de pó colorido, casaco marrom cheio de bolsos e caixa de madeira no ombro.
+**Raça:** Gizeno
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Sem esquadrão
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -2072,6 +2235,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: East Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Turfenses · papel: barqueira de sal · ilha: Enseada da Bruma Serena · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Barqueira que traz sacos de sal seco de outras costas e conhece todos os bancos rasos escondidos pela bruma.
 **Aparência:** Turfense robusta de pele cor de barro escuro, dois chifres baixos escuros gastos na ponta, pelos espessos nos tornozelos, saia grossa dobrada na cintura e remo curto apoiado no ombro.
+**Raça:** Turfense
 **Ilha:** Enseada da Bruma Serena
 **Facção:** Sem esquadrão
 **Escola e sistema:** Dobras de Fresta e Atalho (mana)
@@ -2085,6 +2249,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Humanos dos Grimórios · papel: contramestre de estaleiro · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Velho contramestre que fiscaliza o calafeto das fragatas reais e barra lançamento de casco torto mesmo com ordem alta.
 **Aparência:** Humano alto e largo de pele tostada pelo sol, cabelo branco curto, cicatriz grossa no antebraço, jaqueta azul-escura com botões gastos e martelo de madeira preso na cinta.
+**Raça:** Humano dos Grimórios
 **Ilha:** Capital do Trevo Dourado
 **Facção:** Frota Real do Trevo
 **Escola e sistema:** Ferro que Cala Mana (mana)
@@ -2098,6 +2263,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Humanos dos Grimórios · papel: cordoeiro de porto · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Trançador de cabos grossos que testa resistência no ombro antes de vender e xinga quem corta corda com faca cega.
 **Aparência:** Humano compacto de pele clara curtida, braços fortes com sulcos de sisal, bigode grosso castanho, camisa sem manga encardida e rolo grande de corda no pescoço.
+**Raça:** Humano dos Grimórios
 **Ilha:** Ilha das Duas Torres
 **Facção:** Sem esquadrão
 **Escola e sistema:** Feitiço de Molde e Prumo (mana)
@@ -2111,6 +2277,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Folhanos · papel: vigia de seiva · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Observadora alta que acompanha vento e cheiro de resina nas copas para detectar barco invasor ainda longe.
 **Aparência:** Folhana altíssima e fina de pele cor de pergaminho claro, orelhas chatas longas com folha seca presa atrás, cabelo fino solto, capa verde-musgo e apito curto de osso no pescoço.
+**Raça:** Folhano
 **Ilha:** Floresta das Bruxas (Círculo de Seiva)
 **Facção:** Galera das Bruxas do Norte
 **Escola e sistema:** Parceria de Elemental Solto (mana)
@@ -2124,6 +2291,7 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 `original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Broquinos · papel: ferreiro de trincheira · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
 **Papel:** Ferreiro refugiado que conserta pás, picaretas e ferros de lenha nos fundos gelados da vila sem cobrar moeda.
 **Aparência:** Broquino baixo e atarracado de pele avermelhada, barba cinzenta cheia de neve derretida, nariz largo, avental pesado de couro remendado e malho curto encostado no joelho.
+**Raça:** Broquino
 **Ilha:** Cidadela de Espadas Geladas
 **Facção:** Sitiantes do Morro Sem Sino
 **Escola e sistema:** Ferro que Cala Mana (mana)
