@@ -408,7 +408,8 @@ try {
     const beasts = await page.eval(shown('#tab-codex'));
     assert.equal(beasts.length, 60);
     assert.deepEqual(beasts.filter(x => x[1] !== 'enguia-sino-de-recife.webp').every(x => x[0] === 'criatura' && x[1] === 'silhueta'), true);
-    await page.eval(`(jumpToTab('mundo'), document.querySelectorAll('#tab-mundo details').forEach(d => { d.open = true; }), 1)`);
+    // A aba Mapa mostra um grupo por vez (atalhos no alto): os bandos ficam no atalho Bandos.
+    await page.eval(`(jumpToTab('mundo'), document.querySelector('#tab-mundo [data-world-group-btn="bandos"]').click(), document.querySelectorAll('#tab-mundo details').forEach(d => { d.open = true; }), 1)`);
     await page.eval(see('[data-cr="cr-001"] img'));
     await until(`(() => { const i = document.querySelector('[data-cr="cr-001"] img[data-ilu^="bandeira:"]'); return i && i.getAttribute('src').endsWith('voto-de-vida.webp'); })()`, 'bandeira do bando');
     assert.match(await page.eval(`document.querySelector('[data-cr="cr-002"] img[data-ilu^="bandeira:"]').getAttribute('src')`), /^data:image\/svg/);

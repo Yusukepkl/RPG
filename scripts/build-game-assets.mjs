@@ -22,8 +22,13 @@ const FONTS = [
   { pkg: 'cinzel', family: 'Cinzel', file: 'cinzel-{subset}-wght-normal', style: 'normal', weight: '400 900' },
   { pkg: 'inter', family: 'Inter', file: 'inter-{subset}-wght-normal', style: 'normal', weight: '100 900' },
   { pkg: 'source-serif-4', family: 'Source Serif 4', file: 'source-serif-4-{subset}-opsz-normal', style: 'normal', weight: '200 900' },
-  { pkg: 'source-serif-4', family: 'Source Serif 4', file: 'source-serif-4-{subset}-opsz-italic', style: 'italic', weight: '200 900' }
+  { pkg: 'source-serif-4', family: 'Source Serif 4', file: 'source-serif-4-{subset}-opsz-italic', style: 'italic', weight: '200 900' },
+  // Cara nova (redesign de 30/12): letra gorda de jogo nos títulos e botões, e Nunito na interface.
+  { pkg: 'lilita-one', scope: '@fontsource', family: 'Lilita One', file: 'lilita-one-{subset}-400-normal', style: 'normal', weight: '400' },
+  { pkg: 'nunito', family: 'Nunito', file: 'nunito-{subset}-wght-normal', style: 'normal', weight: '200 1000' }
 ];
+/** Pasta do pacote de uma letra: as variáveis ficam em @fontsource-variable; as de um peso só, em @fontsource. */
+const fontDir = (font) => packageDir((font.scope || '@fontsource-variable') + '/' + font.pkg);
 const SUBSETS = ['latin-ext', 'latin'];
 
 function packageDir(name) {
@@ -88,7 +93,7 @@ async function buildAssets() {
   const faces = ['/* Gerado por scripts/build-game-assets.mjs. Não edite à mão. */'];
   const licenses = ['# Licenças do que vai junto com o jogo', ''];
   for (const font of FONTS) {
-    const dir = packageDir('@fontsource-variable/' + font.pkg);
+    const dir = fontDir(font);
     const ranges = JSON.parse(fs.readFileSync(path.join(dir, 'unicode.json'), 'utf8'));
     for (const subset of SUBSETS) {
       const file = font.file.replace('{subset}', subset) + '.woff2';
@@ -105,8 +110,8 @@ async function buildAssets() {
   }
   out.set('css/fonts.css', Buffer.from(faces.join('\n') + '\n'));
 
-  for (const pkg of new Set(FONTS.map(f => f.pkg))) {
-    licenses.push('## Letra ' + pkg, '', fs.readFileSync(path.join(packageDir('@fontsource-variable/' + pkg), 'LICENSE'), 'utf8').trim(), '');
+  for (const font of new Map(FONTS.map(f => [f.pkg, f])).values()) {
+    licenses.push('## Letra ' + font.pkg, '', fs.readFileSync(path.join(fontDir(font), 'LICENSE'), 'utf8').trim(), '');
   }
   const lucide = packageDir('lucide');
   licenses.push('## Ícones Lucide', '', fs.readFileSync(path.join(lucide, 'LICENSE'), 'utf8').trim(), '');

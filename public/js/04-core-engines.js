@@ -65,7 +65,7 @@ function stepLivingWorldDay(sourceLabel = 'manual', tx = null) {
 
   // Desastres naturais nascem das frentes extremas (UVP_LIVING_WORLD.stepDay, Pacote V). Juros (#27):
   if (Array.isArray(state.debts)) {
-    state.debts.forEach(db => { if (db.amount > 0) db.amount = Math.round(db.amount * 1.05); });
+    state.debts.forEach(db => { if (db.amount > 0) db.amount = debtAfterDay(db); });
   }
 
   if (typeof enforceLockedAges === 'function') enforceLockedAges();

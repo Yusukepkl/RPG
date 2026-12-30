@@ -1324,6 +1324,8 @@ function run10SceneAuditBattery(reason = 'manual') {
       hasShip: hasOwnShip(s),
       destroyed: Boolean(here && sync && typeof sync.isLocationDestroyed === 'function' && sync.isLocationDestroyed(here)),
       blackMarket: typeof isAtBlackMarket === 'function' && isAtBlackMarket(),
+      unwelcome: ISLAND_WELCOME[islandPosture(islandReputationIn(s, s.currentIsland)).posture].closed,
+      jailed: Boolean(s.enginesV6 && s.enginesV6.living && s.enginesV6.living.prison),
       supplies: Number(s && s.meta ? s.meta.supplies : 0) || 0,
       day: Number(s && s.worldDay) || 1,
       lastDay: Number.isFinite(meta.lastDay) ? meta.lastDay : null,
