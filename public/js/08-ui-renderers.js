@@ -134,7 +134,7 @@ function worstGenerationCrewHtml(sc, mine) {
       <div class="flex items-start justify-between gap-2">
         <div class="min-w-0">
           <strong class="text-amber-100 text-sm">${esc(sc.name)}</strong>${mine ? ' <span class="pill !py-0 !px-1.5 !text-[10px] bg-amber-500/20 text-amber-100">seu bando</span>' : ''}
-          <div class="text-[11px] text-slate-300">${esc(sc.sea)} · Navio: ${esc(sc.ship)} · ${sc.hasFruit ? 'Possui Akuma no Mi' : 'Sem Akuma no Mi'}</div>
+          <div class="text-[11px] text-slate-300">${esc(sc.sea)} · Navio: ${esc(sc.ship)} · ${sc.hasFruit ? 'Possui Fruta do Diabo' : 'Sem Fruta do Diabo'}</div>
         </div>
         <span class="pill !py-0 !px-1.5 !text-[10px] bg-violet-500/20 text-violet-200 tabular-nums shrink-0">${sc.supernovas.length} ${sc.supernovas.length === 1 ? 'nome' : 'nomes'}${mine ? '' : ' · ' + sc.progressPct + '%'}</span>
       </div>
@@ -224,7 +224,7 @@ function playAndShowScene(label, outcome, meta) {
   if (title) title.focus({ preventScroll: true });
 }
 
-/** Escolhas à vista de uma vez; o resto abre em "Mais escolhas". Na luta aparecem todas. */
+/** Escolhas à vista de uma vez; o resto abre em "Mais escolhas". Na luta quem decide é a própria escolha (fold). */
 const OPTIONS_AT_ONCE = 5;
 
 /** O servidor do jogo tem o narrador por IA? Sem resposta, o botão de reescrever não aparece. */
@@ -241,18 +241,45 @@ async function checkAiNarrator() {
   return aiNarratorOnline;
 }
 
-/** Placar da luta: a vida dos dois lados e o que a última troca tirou de cada um. */
+/**
+ * O que pesa na luta além da vida: fôlego e guarda, objetivo, lugar e tempo, leitura do inimigo e a ordem das vezes.
+ * Placar de save antigo não tem estes campos e fica só com a vida.
+ */
+function fightDetailsHtml(f) {
+  const ground = BATTLE_GROUNDS[f.ground];
+  if (!ground) return '';
+  const low = f.breath < COMBAT_ROUND.breath.shortAt;
+  const cracked = f.captainOpen || f.guard <= COMBAT_ROUND.guard.onCaptain.golpe;
+  const chip = (label, value, bad) => `<li class="pill bg-slate-950/80 border-slate-700 text-slate-300">${label} <strong class="${bad ? 'text-rose-200' : 'text-emerald-200'}">${value}</strong></li>`;
+  const live = f.active ? `<ul id="cena-luta-corpo" aria-label="Fôlego e guarda do capitão" class="flex flex-wrap gap-1.5 text-xs">${chip('Fôlego', `${Number(f.breath)}%`, low)}${chip('Guarda', f.captainOpen ? 'aberta' : `${Number(f.guard)}%`, cracked)}</ul>` : '';
+  const g = f.goal;
+  const goal = g ? `<p id="cena-luta-objetivo" class="text-xs text-amber-200"><strong>Objetivo:</strong> ${esc(g.title)}${f.active ? ` (${Number(g.step)} de ${Number(g.need)})${g.left ? `. <span class="text-slate-300">${g.left === 1 ? 'Falta 1 rodada' : `Faltam ${Number(g.left)} rodadas`}; o risco é ${esc(g.lose)}.</span>` : ''}` : g.done ? ': cumprido' : ''}</p>` : '';
+  const sight = f.sight || {};
+  const seen = f.active ? [`Ânimo de ${f.enemy}: ${sight.mood || 'firme'}`,
+    sight.helped ? 'com reforço ao lado' : sight.call ? `reforço em ${sight.call === 1 ? '1 rodada' : sight.call + ' rodadas'}` : '',
+    sight.next ? 'na próxima rodada, ' + FOE_TURN_TEXT[sight.next] : '', sight.weak ? `${sight.weak} (${sight.gain})` : ''].filter(Boolean).join('; ') + '.' : '';
+  const skies = (f.skies || []).map(id => BATTLE_SKIES[id]).filter(Boolean);
+  const place = `<details class="uvp-fold text-xs"><summary><span id="cena-luta-lugar" class="text-slate-300">Lugar: <strong class="text-slate-100">${esc([ground.label].concat(skies.map(x => x.label.toLowerCase())).join(', '))}</strong></span></summary><ul class="space-y-0.5 pt-1 text-slate-300">${[ground].concat(skies).map(x => `<li><strong class="text-slate-100">${esc(x.label)}.</strong> ${esc(x.hint.charAt(0).toUpperCase() + x.hint.slice(1))}.</li>`).join('')}</ul></details>`;
+  const order = Array.isArray(f.order) && f.order.length ? `<div class="text-xs text-slate-300">Ordem desta rodada, pela velocidade:<ol id="cena-luta-ordem" class="flex flex-wrap gap-1.5">${f.order.map((t, i) => `<li class="${t.acted ? 'text-slate-200' : 'text-slate-400'}">${i + 1}. ${esc(t.who)} <strong class="tabular-nums">${t.first ? 'na frente' : Number(t.speed)}</strong>${t.acted ? '' : ' (não agiu)'}${i < f.order.length - 1 ? ',' : ''}</li>`).join('')}</ol></div>` : '';
+  return `${live}${goal}${seen ? `<p id="cena-luta-leitura" class="text-xs text-slate-300">${esc(seen)}</p>` : ''}${order}${place}`;
+}
+
+/** Placar da luta: a vida dos dois lados, o que a última troca tirou de cada um e o que pesa na próxima (fightDetailsHtml). */
 function fightCardHtml(f) {
   const bar = (name, hp, max, lost, color) => {
     const pct = Math.max(0, Math.min(100, Math.round((Number(hp) / Math.max(1, Number(max))) * 100)));
     return `<div><div class="flex justify-between gap-2 text-xs"><strong class="text-slate-100">${esc(name)}</strong><span class="tabular-nums text-slate-300">${Number(hp)}/${Number(max)}${lost > 0 ? ` <span class="text-rose-300">−${Number(lost)}</span>` : ''}</span></div>
       <div class="h-2 rounded-full bg-slate-800 overflow-hidden" role="meter" aria-label="Vida de ${esc(name)}" aria-valuemin="0" aria-valuemax="${Number(max)}" aria-valuenow="${Number(hp)}"><div class="h-full ${color}" style="width:${pct}%"></div></div></div>`;
   };
-  const RESULTS = { vitoria: 'Vitória', derrota: 'O capitão caiu', recuo: 'O capitão recuou' };
+  const RESULTS = { vitoria: 'Vitória', derrota: 'O capitão caiu', recuo: 'O capitão recuou', rendicao: 'O inimigo se rendeu', acordo: 'Trégua paga', fuga_inimigo: 'O inimigo fugiu', objetivo: 'Objetivo cumprido' };
+  const HOW = { luta: ['na luta', 'text-emerald-200'], longe: ['longe', 'text-slate-300'], medo: ['com medo', 'text-amber-200'], ferido: ['com ferida', 'text-amber-200'], caido: ['no chão', 'text-rose-200'], fugiu: ['fugiu', 'text-rose-200'], preso: ['preso', 'text-rose-200'] };
+  const crew = Array.isArray(f.crew) ? f.crew : [];
   return `<div id="cena-luta" class="p-3 rounded-lg bg-slate-950/80 border border-rose-500/40 space-y-2">
     <div class="text-xs font-bold text-rose-200">${esc(f.active ? (f.round ? `Luta, rodada ${f.round}` : 'Luta à vista') : RESULTS[f.result] || 'Fim da luta')}</div>
     ${bar(state.meta.captainName || 'Capitão', f.captainHp, f.captainMaxHp, f.taken, 'bg-emerald-500')}
     ${bar(f.enemy, f.foeHp, f.foeMaxHp, f.dealt, 'bg-rose-500')}
+    ${crew.length ? `<ul id="cena-luta-bando" aria-label="O bando na luta" class="flex flex-wrap gap-1.5 text-xs">${crew.map(m => `<li class="pill bg-slate-950/80 border-slate-700 text-slate-300">${esc(m.name)}: <strong class="${(HOW[m.how] || HOW.luta)[1]}">${(HOW[m.how] || HOW.luta)[0]}</strong></li>`).join('')}</ul>` : ''}
+    ${fightDetailsHtml(f)}
   </div>`;
 }
 
@@ -339,7 +366,7 @@ function renderJogar() {
         </fieldset>
 
         ${withFruit ? `
-        ${fold('fruta', 'Akuma no Mi', pickedFruit ? pickedFruit.name : 'Escolha uma', `
+        ${fold('fruta', 'Fruta do Diabo', pickedFruit ? pickedFruit.name : 'Escolha uma', `
           <div class="flex flex-wrap items-center justify-between gap-2">
             <p class="text-slate-400">O capitão só a encontra no fim do primeiro arco. Até lá, luta com a afinidade.</p>
             <button id="btn-reroll-mythic" type="button" class="px-2.5 py-1 rounded-lg bg-violet-500/20 border border-violet-400/50 text-violet-200 text-[10px] font-semibold">↻ Sortear de novo</button>
@@ -515,8 +542,14 @@ function renderJogar() {
     .concat(state.meta.totalBounty > 0 ? [['Cartaz', fmtBerries(state.meta.totalBounty)]] : []);
   const notes = Array.isArray(s.mechanicalNotes) ? s.mechanicalNotes : [];
   const fight = s.combatState && (s.combatState.round || s.combatState.active) ? s.combatState : null;
-  const shownOptions = fight && fight.active ? s.options : s.options.slice(0, OPTIONS_AT_ONCE);
-  const moreOptions = s.options.slice(shownOptions.length);
+  // Fora da luta, o que ela deixou no corpo continua à vista: fôlego curto e feridas do capitão.
+  if (!fight || !fight.active) {
+    const breath = Number(((state.enginesV6 || {}).combat || {}).playerStamina);
+    if (Number.isFinite(breath) && breath < COMBAT_ROUND.breath.shortAt * 2) statusChips.push(['Fôlego', `${Math.round(breath)}%`]);
+    (state.injuries || []).filter(i => i && i.target === 'Capitão').slice(0, 3).forEach(i => statusChips.push([i.label || i.name, i.permanent || !(i.daysRemaining > 0) ? 'para sempre' : i.daysRemaining === 1 ? '1 dia' : `${i.daysRemaining} dias`]));
+  }
+  const shownOptions = fight && fight.active ? s.options.filter(o => !o.fold) : s.options.slice(0, OPTIONS_AT_ONCE);
+  const moreOptions = s.options.filter(o => !shownOptions.includes(o));
   const optionHtml = (o) => `
             <button data-opt="${esc(o.id)}" class="opt-btn w-full text-left p-3 rounded-xl bg-slate-900/90 border border-slate-700 hover:border-amber-400/70 transition">
               <div class="text-sm font-bold text-amber-100">${esc(o.label)}</div>
@@ -536,7 +569,7 @@ function renderJogar() {
           <p class="${premiseInNarration ? 'hidden md:block ' : ''}text-xs text-slate-300 mt-1 max-w-2xl">${esc(s.premise)}</p>
         </div>
         <div class="flex flex-wrap items-center gap-1.5 shrink-0">
-          ${statusChips.map(([k, v]) => `<span class="pill bg-slate-950/80 border-slate-700 text-slate-300">${k} <strong class="text-amber-200">${esc(v)}</strong></span>`).join('')}
+          ${statusChips.map(([k, v]) => `<span class="pill bg-slate-950/80 border-slate-700 text-slate-300">${esc(k)} <strong class="text-amber-200">${esc(v)}</strong></span>`).join('')}
           ${sceneCall}
         </div>
       </div>
@@ -562,7 +595,7 @@ function renderJogar() {
         </div>
         <div class="pt-2 border-t border-slate-800 space-y-2">
           <label for="free-move-input" class="block text-xs font-semibold text-amber-200">Ou escreva o que o capitão faz</label>
-          <textarea id="free-move-input" maxlength="240" rows="2" aria-describedby="free-move-ask" placeholder="${fight && fight.active ? 'Ex.: recuo até o beco' : 'Ex.: pergunto ao estivador sobre o farol'}" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100"></textarea>
+          <textarea id="free-move-input" maxlength="240" rows="2" aria-describedby="free-move-ask" placeholder="${fight && fight.active ? 'Ex.: jogo areia nos olhos dele e bato' : 'Ex.: pergunto ao estivador sobre o farol'}" class="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100"></textarea>
           <p id="free-move-ask" role="status" class="text-xs text-amber-200 empty:hidden"></p>
           <button id="btn-submit-free-move" class="w-full py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">Fazer isso</button>
         </div>
@@ -1210,10 +1243,10 @@ function renderMundo() {
     <div class="grid lg:grid-cols-3 gap-4">
       <div class="card p-4 space-y-2 lg:col-span-2">
         <div class="flex flex-wrap items-center justify-between gap-x-3">
-          <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Shichibukai (7 assentos)</h3>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-amber-300">Corsários do Governo (7 assentos)</h3>
           <span class="text-[10px] text-amber-300/90">O jornal conta quando um assento muda de dono</span>
         </div>
-        <div class="p-2 rounded bg-slate-950/80 border border-amber-500/30 text-[10px] text-slate-300"><strong class="text-amber-200">Cargo não se pega à distância.</strong> O trono de um <strong>Yonkou</strong> muda para quem o vence de perto. O assento de <strong>Shichibukai</strong> vem por <strong>convite do Governo</strong>, para quem tem feitos, fama e poder depois do arco 5.</div>
+        <div class="p-2 rounded bg-slate-950/80 border border-amber-500/30 text-[10px] text-slate-300"><strong class="text-amber-200">Cargo não se pega à distância.</strong> O trono de um <strong>Imperador</strong> muda para quem o vence de perto. O assento de <strong>Corsários do Governo</strong> vem por <strong>convite do Governo</strong>, para quem tem feitos, fama e poder depois do arco 5.</div>
         ${playerSeatHtml()}
         <div class="grid sm:grid-cols-2 gap-2 text-xs">
           ${(state.shichibukai || []).map(sh => `
@@ -1230,7 +1263,7 @@ function renderMundo() {
 
       <div class="space-y-4">
         <div class="card p-4 space-y-2">
-          <h3 class="text-xs font-bold uppercase tracking-wider text-rose-300">Yonkou (4 Imperadores · SSS)</h3>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-rose-300">Imperadores (4 · SSS)</h3>
           <div class="space-y-1.5 text-xs">
             ${(state.yonkou || []).map(y => `
               <div class="p-2 rounded bg-slate-900 border border-slate-800 flex items-center justify-between gap-2">
@@ -1333,8 +1366,8 @@ function renderMundo() {
       </div>
     `);
   }));
-  // sh-btn removido: Shichibukai exige convite oficial da Marinha (feitos, fama e poder).
-  // yk-btn removido: Yonkou exige proximidade física, vitória real e coerência com a história.
+  // sh-btn removido: Corsários do Governo exige convite oficial da Marinha (feitos, fama e poder).
+  // yk-btn removido: Imperador exige proximidade física, vitória real e coerência com a história.
   // Controles de sorteio e avanço foram removidos da visão do jogador — somente o Narrador dita o mundo.
   let atlasHost = el.querySelector('#mundo-atlas-host');
   if (!atlasHost) {
@@ -1396,9 +1429,9 @@ function renderBanco() {
       <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-1.5 text-[11px] text-slate-300">
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Ilhas</span><strong class="text-amber-200">${totalIslands.toLocaleString('pt-BR')}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Tripulações</span><strong class="text-amber-200">${(state.otherCrews || []).length}</strong></div>
-        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Shichibukai</span><strong class="text-sky-200">${shichibukaiCount}</strong></div>
-        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Yonkou / Alm.</span><strong class="text-sky-200">${yonkouCount} / ${admiralsCount}</strong></div>
-        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Akuma no Mi</span><strong class="text-violet-200">${(state.fruits || []).length}</strong></div>
+        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Corsários do Governo</span><strong class="text-sky-200">${shichibukaiCount}</strong></div>
+        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Imperadores / Alm.</span><strong class="text-sky-200">${yonkouCount} / ${admiralsCount}</strong></div>
+        <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Fruta do Diabo</span><strong class="text-violet-200">${(state.fruits || []).length}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Pessoas conhecidas</span><strong class="text-emerald-200">${(state.npcs || []).filter(n => n && n.status !== 'rumor').length}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Itens Códex</span><strong class="text-amber-200">${typeof ITEMS_CATALOG !== 'undefined' ? ITEMS_CATALOG.length.toLocaleString('pt-BR') : 0}</strong></div>
         <div class="p-1.5 rounded bg-slate-950 border border-slate-800 flex justify-between"><span>Bestiário</span><strong class="text-rose-200">${(state.bestiary || []).length}</strong></div>
@@ -1551,7 +1584,7 @@ function wireSavesPanel(root, redraw) {
       `## NPCs & Figuras (${state.npcs.length})`,
       ...state.npcs.map(n => `- ${n.name} [${n.tier || 'D'}] (${n.relation || 'neutro'}, ${n.alive === false ? 'morto' : 'vivo'}) — ${n.culture}`),
       '',
-      `## Akuma no Mi em Circulação (${(state.fruits || []).length})`,
+      `## Frutas do Diabo em Circulação (${(state.fruits || []).length})`,
       ...(state.fruits || []).map(f => `- ${f.name} [${f.tier || 'C'}] (${f.type}, ${f.sea}, ${f.status})`),
       '',
       `## Diário (${state.journal.length})`,
@@ -2258,10 +2291,10 @@ function renderDossie() {
       const bg = enrichBg('item', x);
       return { kind: 'Itens', title: x.item, subtitle: `${x.kind || 'Item'} · Qtd ${x.qty || 1}`, powers: x.traits || '—', background: (bg && bg.loreSummary) || x.background || 'Procedência registrada.', bgMeta: bg, historyLog: x.historyLog || [] };
     } })),
-    ...(state.fruits || []).map(fr => ({ kind: 'Akuma no Mi', build: () => {
-      const x = ensureItemProfile({ ...fr }, fr.name, `Akuma no Mi (${fr.type || 'Rara'})`);
+    ...(state.fruits || []).map(fr => ({ kind: 'Fruta do Diabo', build: () => {
+      const x = ensureItemProfile({ ...fr }, fr.name, `Fruta do Diabo (${fr.type || 'Rara'})`);
       const bg = enrichBg('fruit', x);
-      return { kind: 'Akuma no Mi', title: x.name, subtitle: `${x.type || 'Rara'} · Rank ${x.tier || 'B'}`, powers: x.traits || '—', background: (bg && bg.loreSummary) || x.background || 'Lenda registrada.', bgMeta: bg, historyLog: x.historyLog || [] };
+      return { kind: 'Fruta do Diabo', title: x.name, subtitle: `${x.type || 'Rara'} · Rank ${x.tier || 'B'}`, powers: x.traits || '—', background: (bg && bg.loreSummary) || x.background || 'Lenda registrada.', bgMeta: bg, historyLog: x.historyLog || [] };
     } }))
   ];
 
@@ -2296,7 +2329,7 @@ function renderDossie() {
             <button id="${prefix}-next" type="button" ${page >= pages ? 'disabled' : ''} class="px-2 py-0.5 rounded bg-slate-800 border border-slate-700 disabled:opacity-40">Próxima</button>
           </div>`;
   const knownCount = npcCards.filter(c => c.known).length;
-  const cats = Object.keys(npcFilters).concat(['Itens', 'Akuma no Mi']);
+  const cats = Object.keys(npcFilters).concat(['Itens', 'Fruta do Diabo']);
 
   el.innerHTML = `
     <div class="card p-4 sm:p-5 space-y-3 border-amber-500/35">
@@ -2573,7 +2606,7 @@ function crewActsCardHtml(scene) {
   const empty = (state.crew || []).some(c => c && c.alive !== false)
     ? 'Ninguém agiu sozinho nesta cena: estavam com as tarefas do capitão ou sem fôlego.'
     : '';
-  if (!crew.length && !world.length && !empty) return '';
+  if (!crew.length && !world.length && (!empty || scene.closeUp)) return '';
   return `<div id="crew-acts-card" class="card p-4 space-y-2 lg:col-span-2 lg:self-start">
           ${crew.length || empty ? '<h2 class="text-xs font-bold uppercase tracking-wider text-emerald-300">A tripulação agiu por conta própria</h2>' : ''}
           ${crew.length ? `<div class="grid sm:grid-cols-2 gap-2">${crew.map(crewActHtml).join('')}</div>` : empty ? `<div class="text-xs text-slate-400">${esc(empty)}</div>` : ''}

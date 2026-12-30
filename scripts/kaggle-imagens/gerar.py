@@ -285,6 +285,11 @@ def montar_prompt(it):
         partes.append("old man, elderly, wrinkles" if (it.get("_sujeito") or "1boy") == "1boy" else "old woman, elderly, wrinkles")
     if it["_arq"] == "personagens" and it.get("_jovem"):
         partes.append("casual clothes, fully clothed, everyday pose")
+    elif charme(it):
+        # Toque de charme (pedido do Jhon, 29 dez): só adulto declarado no códex, onde combina.
+        partes.append(("mature female, adult woman, glamorous, form-fitting outfit, low neckline, confident pose, charming smile"
+                       if it.get("_sujeito") == "1girl" else
+                       "mature male, adult man, handsome, open collar, confident pose, charming smile"))
     partes += [ESTILO, QUALIDADE]
     return ", ".join(partes)
 
@@ -294,8 +299,17 @@ CORTE = {"personagens": 0.26, "ilhas": 0.21, "itens": 0.20, "bestiario": 0.26,
          "tripulacoes": 0.20, "faccoes": 0.20, "poderes": 0.19}
 
 
+def charme(it):
+    """Só personagem marcado na fila (adulto declarado, papel que combina) e que o leitor não viu como jovem."""
+    return it["_arq"] == "personagens" and it.get("charme") and not it.get("_jovem")
+
+
 def negativo_de(it):
     neg = NEGATIVO + ", " + NEGATIVO_TIPO[it["_arq"]]
+    if charme(it):
+        # Decote leve pode; nudez, transparência, lingerie, pose sexual e aparência jovem não.
+        neg = neg.replace("cleavage, ", "") + (", nude, see-through, lingerie, underwear, swimsuit, sexual pose, "
+                                               "lewd, exposed breasts, child, teenager, loli, shota, young, petite")
     if it["_arq"] == "personagens":
         # Homem saindo como mulher e vice-versa (parte 1, 28 dez).
         neg += ", 1girl, female" if (it.get("_sujeito") or "1boy") == "1boy" else ", 1boy, male, beard"

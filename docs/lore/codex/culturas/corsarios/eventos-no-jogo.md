@@ -155,3 +155,63 @@
 [mestre] **Escolha B 4:** O comércio simples vira lembrança querida e enfeita a cabine contra noites cinzas.
 [mestre] **Escolha C 1:** Desafiar para uma prova curta de força no píer de pedra
 [mestre] **Escolha C 4:** O choque levanta espuma até o telhado, terminando em respeito mútuo e braços doloridos.
+
+## COR-EV-09 — Regata da Maré Baixa no Trapiche
+`original: sim · cultura: Corsários (One Piece) · região: East Blue · tipo: festa · figuras: COR-ORG-01 · coleção: CORSARIOS_EVENTOS`
+[mestre] **Sinal:** Bandeiras de retalho estalam sobre o canal seco de {ilha}, e {1} levanta o apito de lata reclamando que falta um bote sério para abrir a bateria da tarde.
+[mestre] **Escolha A 1:** Inscrever o escaler do bando e remar na raça contra os pescadores
+[mestre] **Escolha A 4:** O suor corre no sal e os braços gritam, mas a chegada apertada arranca aplauso alto e rende peixe assado na mesa principal.
+[mestre] **Escolha B 1:** Ajudar na marcação das boias e vigiar o banco de areia
+[mestre] **Escolha B 4:** O serviço sem alarde evita dois encalhes bobos e deixa os juízes devendo uma rodada fria e boas notas de maré.
+[mestre] **Escolha C 1:** Armar aposta de barril fechado entre os curiosos da rampa
+[mestre] **Escolha C 4:** O bolso engorda rápido com moedas miúdas, porém o fiscal fecha a cara e anota a vela do navio no livro de queixas.
+
+## COR-EV-10 — Goteira na Pensão da Salina
+`original: sim · cultura: Corsários (One Piece) · região: West Blue · tipo: crise · figuras: COR-ORG-25 · coleção: CORSARIOS_EVENTOS`
+[mestre] **Sinal:** A chuva fina encharca o telhado velho de {ilha}, e {1} equilibra bacias de zinco no corredor enquanto os hóspedes ameaçam recolher as sacolas sem pagar a diária.
+[mestre] **Escolha A 1:** Subir nas telhas molhadas com lona e ripa do próprio porão
+[mestre] **Escolha A 4:** O vento corta a mão e gasta madeira boa, mas o piso seca em tempo e a dona retribui com pão quente e carta de recado limpa.
+[mestre] **Escolha B 1:** Ajudar a escoar os baús para a cozinha e bancar o caldo da noite
+[mestre] **Escolha B 4:** A despesa pesa na bolsa do cozinheiro, ainda assim os viajantes soltam boatos úteis sobre patrulha e carga parada no porto vizinho.
+[mestre] **Escolha C 1:** Oferecer conserto imediato em troca do quarto mais seguro da casa
+[mestre] **Escolha C 4:** A barganha seca fecha rápido, embora a rua inteira murmure que o bando cobra favor até quando o telhado chove em cima de idosa.
+
+## COR-EV-11 — Óleo Acabando na Torre do Fiorde
+`original: sim · cultura: Corsários (One Piece) · região: North Blue · tipo: crise · figuras: COR-ORG-30 · coleção: CORSARIOS_EVENTOS`
+[mestre] **Sinal:** A névoa fria engole a pedra da barra de {ilha}, e {1} balança a lata quase vazia enquanto dois cargueiros buzinam perdidos fora do recife.
+[mestre] **Escolha A 1:** Doar barrica de óleo de reserva e ajudar a subir a escada de ferro
+[mestre] **Escolha A 4:** O pavio arde alto a tempo de guiar os cascos pela fenda, deixando o porão mais leve e o faroleiro agradecido por uma estação inteira.
+[mestre] **Escolha B 1:** Remar no bote com lanterna presa ao mastro para abrir a passagem
+[mestre] **Escolha B 4:** A friagem castiga os dedos até o osso, porém os cargueiros passam inteiros e jogam uma cesta de mantimentos no convés ao amanhecer.
+[mestre] **Escolha C 1:** Vender o óleo que sobra pelo preço que o aperto aguenta
+[mestre] **Escolha C 4:** A moeda entra tinindo na caixa, mas o faroleiro guarda o nome do barco e fecha a porta da torre quando o vento virar contra.
+
+## COR-EV-12 — Quilha Rachada na Baía da Serra
+`original: sim · cultura: Corsários (One Piece) · região: South Blue · tipo: encontro · figuras: COR-ORG-16 · coleção: CORSARIOS_EVENTOS`
+[mestre] **Sinal:** A serragem fresca cheira a resina no dique de {ilha}, onde {1} aponta uma trinca aberta num barco de pesca enquanto o dono discute preço com o fiscal.
+[mestre] **Escolha A 1:** Puxar serra e cavilha junto até o pôr do sol sem cobrar diária
+[mestre] **Escolha A 4:** As costas travam no serviço pesado, mas o conserto firme rende um desconto honesto e madeira curtida de sobra para o casco do bando.
+[mestre] **Escolha B 1:** Conversar com o fiscal e bancar o atraso do imposto da doca
+[mestre] **Escolha B 4:** As moedas evaporam no balcão, em troca o barco volta à água cedo e a oficina promete guardar segredo se o bando precisar se esconder.
+[mestre] **Escolha C 1:** Comprar as tábuas boas do estoque antes que o preço dispare
+[mestre] **Escolha C 4:** O convés ganha madeira fina sem esperar fila, embora o pescador deixe o estaleiro de cabeça baixa e a fama azede na vila.
+
+## COR-EV-13 — Relógio de Agulha Doida na Docagem
+`original: sim · cultura: Corsários (One Piece) · região: Grand Line · tipo: encontro · figuras: COR-ORG-06 · coleção: CORSARIOS_EVENTOS`
+[mestre] **Sinal:** O mostrador gira sem parar sobre a bancada de {ilha}, e {1} bate a lupa no vidro reclamando que a tempestade de ferro da noite tirou cada agulha do rumo.
+[mestre] **Escolha A 1:** Esperar a calibração completa enquanto vigia a porta da oficina
+[mestre] **Escolha A 4:** A escala atrasa mais do que o previsto, porém o aparelho volta firme e traz uma anotação exata sobre a correnteza da próxima ilha.
+[mestre] **Escolha B 1:** Trocar bobina velha e vidro gasto do paiol pela correção rápida
+[mestre] **Escolha B 4:** O estoque encolhe sem volta, mas o relojoeiro acerta o pino na hora e ainda avisa onde a patrulha costuma parar para beber água.
+[mestre] **Escolha C 1:** Partir assim mesmo seguindo apenas a marca da lua e o olho nu
+[mestre] **Escolha C 4:** O bando ganha meio dia sobre a maré, porém o leme puxa para o lado errado no nevoeiro e cobra horas ruins remando em círculo.
+
+## COR-EV-14 — Tempestade de Fagulhas na Forja do Cais
+`original: sim · cultura: Corsários (One Piece) · região: Novo Mundo · tipo: zona_perigosa · figuras: COR-ORG-21 · coleção: CORSARIOS_EVENTOS`
+[mestre] **Sinal:** Rajadas quentes varrem a telha de lata de {ilha} jogando brasa no tabuado seco, enquanto {1} berra para fechar o fole antes que o fogo alcance o depósito de cabos.
+[mestre] **Escolha A 1:** Formar fila de baldes salgados e abafar o braseiro com areia grossa
+[mestre] **Escolha A 4:** Os pulmões ardem de fumaça e as roupas chamuscam, mas o galpão escapa inteiro e o ferreiro promete temperar aço de graça na volta.
+[mestre] **Escolha B 1:** Puxar os rolos de corda seca para a rampa de pedra fora do vento
+[mestre] **Escolha B 4:** O esforço rala o ombro contra a borda, ainda assim a carga fica salva e os estivadores dividem um cantil de chá amargo em silêncio.
+[mestre] **Escolha C 1:** Aproveitar o fole ainda aceso para forjar prego e chapa própria
+[mestre] **Escolha C 4:** O casco leva peças reforçadas a preço de suor, porém o atraso no socorro irrita o pátio inteiro e ninguém mais segura a prancha de saída.

@@ -45,7 +45,7 @@
     "tipo": "personagem",
     "fonte": "docs/lore/codex/personagens/atois-dos-despertos.md",
     "aparencia": "Homem jovem ágil de pele azul profunda aveludada, olhos amarelos luminosos, orelhas pontudas, mãos e pés de três dedos e cauda fina comprida terminando em ponta triangular. Veste traje escuro leve com gola vermelha simples, apoiado num pé sobre um caixote enquanto faz pequena reverência sorrindo. Ao fundo, um telhado alto de pedra ao entardecer.",
-    "arquivo": null
+    "arquivo": "assets/img/personagens/noturno.webp"
   },
   {
     "id": "colossus",

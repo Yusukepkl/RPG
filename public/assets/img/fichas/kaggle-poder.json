@@ -262,5 +262,101 @@
     "fonte": "kaggle",
     "aparencia": "",
     "arquivo": "assets/img/poderes/caminho-do-escriba-de-contencao.webp"
+  },
+  {
+    "id": "GRI-EST-ordem-do-grimorio",
+    "nome": "Carreira de Cavaleiro da Torre",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/carreira-de-cavaleiro-da-torre.webp"
+  },
+  {
+    "id": "CAC-EST-licenca-de-estrela",
+    "nome": "Carreira de Licença e Estrelas",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/carreira-de-licenca-e-estrelas.webp"
+  },
+  {
+    "id": "TKI-EST-romper-do-limite",
+    "nome": "Rito do Limite Quebrado",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/rito-do-limite-quebrado.webp"
+  },
+  {
+    "id": "OFI-EST-alquimista-de-estado",
+    "nome": "Carreira de Alquimista de Estado",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/carreira-de-alquimista-de-estado.webp"
+  },
+  {
+    "id": "DET-EST-detetive-da-noite",
+    "nome": "Ofício do Detetive da Noite",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/oficio-do-detetive-da-noite.webp"
+  },
+  {
+    "id": "CON-EST-grau-de-barreira",
+    "nome": "Disciplina do Arquiteto de Cortinas",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/disciplina-do-arquiteto-de-cortinas.webp"
+  },
+  {
+    "id": "DOJ-EST-capitao-de-divisao",
+    "nome": "Ascensão nas Treze Divisões",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/ascensao-nas-treze-divisoes.webp"
+  },
+  {
+    "id": "SER-EST-forja-do-sol",
+    "nome": "Disciplina do Aço Solar",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/disciplina-do-aco-solar.webp"
+  },
+  {
+    "id": "FER-EST-veterano-de-cerco",
+    "nome": "Carreira de Veterano de Cerco",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/carreira-de-veterano-de-cerco.webp"
+  },
+  {
+    "id": "ATO-EST-controle-do-gene",
+    "nome": "Disciplina e Controle do Gene",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/disciplina-e-controle-do-gene.webp"
+  },
+  {
+    "id": "JJ-001",
+    "nome": "Vão que Não Encosta",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/ilimitado-infinito.webp"
+  },
+  {
+    "id": "JJ-002",
+    "nome": "Puxão do Redemoinho Seco",
+    "tipo": "poder",
+    "fonte": "kaggle",
+    "aparencia": "",
+    "arquivo": "assets/img/poderes/lapso-da-tecnica-azul.webp"
   }
 ]
