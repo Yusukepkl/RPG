@@ -25,7 +25,7 @@ const ARC1_DRIVER = String.raw`(() => {
     if (!r.ok) throw new Error('cena: ' + r.error);
     return notes;
   };
-  H.toAntagonist = () => { const notes = []; for (let i = 0; i < 10 && !(H.a1().antagonist && state.rivalCrew.met); i++) H.scene1().forEach(n => notes.push(n)); return notes; };
+  H.toAntagonist = () => { const notes = []; for (let i = 0; i < 10 && !(H.a1().antagonist && state.rivalCrew.met); i++) { H.scene1().forEach(n => notes.push(n)); if (i > 1) H.days(1); } return notes; };
   H.b1 = () => UVP_ARC1.beats(state.meta.sceneNumber + 1);
   H.deed = (kind, n) => { for (let i = 0; i < (n || 1); i++) { const r = UVP_LIVING_WORLD.recordDeed({ kind, key: 'st' + i }); if (!r.ok) throw new Error(JSON.stringify(r)); } };
   H.quiet = () => { renderAll = function () {}; updateHeader = function () {}; };
@@ -164,22 +164,22 @@ t('ST-07: porto unido em passos, acordo pago e luta: três fins, cada um com seu
   assert.deepEqual([poor.out[0].ok, poor.out[0].code, poor.berries, poor.how], [false, 'NO_MONEY', 5999, null]);
 });
 
-t('ST-08: quem muda de ilha é seguido por ele, e o confronto só existe onde ele está', () => {
+t('ST-08: quem mexeu com ele e muda de ilha é seguido dias depois, e o confronto só existe onde ele está', () => {
   const r = run(boot(), `
     H.start1('t08'); H.toAntagonist(); UVP_ARC1.dealWithAntagonist('povo'); const home = state.islandCode;
     const other = ALL_ISLANDS.find(i => i.sea === 'East Blue' && i.code !== home && !i.rumorOnly).code; H.go(other); const n0 = H.scene1(); const gone = H.b1(); const refuse = UVP_ARC1.dealWithAntagonist('povo').ok;
-    const notes = []; for (let i = 0; i < 3; i++) H.scene1().forEach(n => notes.push(n));
+    const notes = []; H.days(2); H.scene1().forEach(n => notes.push(n));
     const ant = H.a1().antagonist; return { gone: [gone.confront, gone.rally, gone.bribe], refuse, notes: n0.concat(notes), at: ant.islandCode === other, rally: ant.rally, back: Boolean(H.b1().rally), npc: state.npcs.find(n => n.id === ant.npcId).islandCode === other };`);
   assert.deepEqual([r.gone, r.refuse, r.at, r.rally, r.back, r.npc], [[null, null, null], false, true, 0, true, true]);
-  assert.ok(r.notes.some(n => /atrás do bando/.test(n)));
+  assert.ok(r.notes.some(n => /não engoliu o que o bando fez/.test(n)));
   clean(r.notes);
 });
 
-t('ST-09: quem deixa para lá vê a rival resolver, e o cofre fica com ela; mexer com ele zera a conta', () => {
+t('ST-09: quem deixa para lá por dias, não por cenas, vê a rival resolver, e o cofre fica com ela', () => {
   const r = run(boot(), `
     H.start1('t09'); H.toAntagonist(); const notes = []; const push = () => H.scene1().forEach(n => notes.push(n));
-    for (let i = 0; i < 9; i++) push(); UVP_ARC1.dealWithAntagonist('povo'); for (let i = 0; i < 9; i++) push(); const mid = Boolean(H.a1().milestones.antagonista);
-    for (let i = 0; i < 6; i++) push();
+    for (let i = 0; i < 20; i++) push(); const mid = Boolean(H.a1().milestones.antagonista);
+    H.days(ARC1_RULES.pacing.ignoreDays); push();
     const b = H.b1(); const c = UVP_ARC1.claimTreasure();
     return { mid, how: H.a1().milestones.antagonista && H.a1().milestones.antagonista.how, holder: b.treasure && b.treasure.holder, cap: state.rivalCrew.captainName, claim: c.ok, msg: c.msg, notes };`);
   assert.deepEqual([r.mid, r.how, r.holder, r.claim], [false, 'rival', r.cap, true], r.msg);
@@ -197,8 +197,8 @@ t('ST-10: antagonista morto por outra mão, mesmo seguindo o bando, não trava o
 
 t('ST-11: arco 1 fecha longe de casa quando o último marco se cumpre, e o arco 2 abre', () => {
   const r = run(boot(), `
-    H.start1('t11'); H.toAntagonist(); H.go('GL-010'); H.scene1(); const a = H.a1(); const st0 = a.status;
-    for (let i = 0; i < 4; i++) H.scene1(); for (let i = 0; i < 3; i++) UVP_ARC1.dealWithAntagonist('povo'); UVP_ARC1.claimTreasure();
+    H.start1('t11'); H.toAntagonist(); UVP_ARC1.dealWithAntagonist('povo'); H.go('GL-010'); H.scene1(); const a = H.a1(); const st0 = a.status;
+    H.days(3); H.scene1(); for (let i = 0; i < 3; i++) UVP_ARC1.dealWithAntagonist('povo'); UVP_ARC1.claimTreasure();
     for (let k = 0; k < 20 && a.status === 'ativo'; k++) { H.scene1(); const id = H.b1() && H.b1().companionId; if (id) UVP_CREW_ENGINE.recruitCandidate(id, {}); }
     H.scene(); return { st0, st: a.status, miss: UVP_ARC1.status().milestones.filter(m => !m.done).map(m => m.id), cur: H.A().current, seq: Object.keys(H.A().arcs) };`);
   assert.deepEqual([r.st0, r.st, r.miss, r.cur], ['ativo', 'concluido', [], 'arc3']);
@@ -266,16 +266,15 @@ t('ST-16: voltar ao palco antes da data retoma a tensão; o preparo feito não s
   assert.ok(r.saved > 0);
 });
 
-t('ST-17: capitão sozinho: três convites no máximo, e depois a história segue com o cartaz só dele', () => {
+t('ST-17: com menos de três a bordo a história espera, sem convite por piedade; com três, ela anda', () => {
   const r = run(boot(), `
     H.start('t17', { crew: [] }); H.go('GL-230'); H.scene(); H.go('GL-390'); const notes = []; const push = (x) => x.forEach(n => notes.push(n));
-    for (let i = 0; i < 40; i++) { state.recruitCandidates = []; push(H.scene()); } const invites = notes.filter(n => /cabe gente no navio/.test(n)).length; const wait = H.A().phase;
-    H.days(ARC_TUNING.shortCrewDays + 1); const phase = H.A().phase; for (let i = 0; i < 8 && H.A().phase !== 'crise'; i++) push(H.scene());
-    const c = UVP_ARCS.climax('tirar-civis'); const e = UVP_ARCS.escape(H.beats().escape[0].code); H.days(5); const a = H.A();
-    return { invites, wait, phase, c: c.ok, prose: c.prose, e: e.ok, msg: c.msg || e.msg, sn: a.supernovas.length, end: a.arcs.arc5.status, log: state.supernovaCrews.find(x => x.player).historyLog[0].text, card: renderArcsCard() + renderWorstGenerationCard(), news: state.morgansNews.filter(n => n.aboutPlayer).map(n => n.headline + ' ' + n.subtitulo).join(' | '), notes };`);
-  assert.deepEqual([r.invites, r.wait, r.phase !== null, r.c, r.e, r.sn, r.end], [3, null, true, true, true, 1, 'concluido'], r.msg);
-  assert.equal(r.log, 'O Governo publicou o cartaz.');
-  assert.doesNotMatch(r.card + r.news + r.prose, /três (?:cartazes|nomes|novatos|capit)/i);
+    for (let i = 0; i < 40; i++) { state.recruitCandidates = []; push(H.scene()); } const invites = notes.filter(n => /cabe gente no navio/.test(n)).length; H.days(ARC_TUNING.offPathDays.waiting + 20); push(H.scene()); const wait = [H.A().phase, H.A().milestones.C1 || null, UVP_ARCS.status().short];
+    H.join('combatente', 0); H.join('medico', 1); H.go(H.A().stage ? H.A().stage.code : 'GL-390'); for (let i = 0; i < 12 && H.A().phase !== 'crise'; i++) push(H.scene());
+    const c = UVP_ARCS.climax(H.beats().acts[0].id); if (H.beats().third) UVP_ARCS.chooseThird(H.beats().third[0].id); const e = UVP_ARCS.escape(H.beats().escape[0].code); H.days(5); const a = H.A();
+    return { invites, wait, c: c.ok, prose: c.prose, e: e.ok, msg: c.msg || e.msg, sn: a.supernovas.length, end: a.arcs.arc5.status, log: state.supernovaCrews.find(x => x.player).historyLog[0].text, notes };`);
+  assert.deepEqual([r.invites, r.wait, r.c, r.e, r.sn, r.end], [0, [null, null, true], true, true, 3, 'concluido'], r.msg);
+  assert.equal(r.log, 'O Governo publicou os três cartazes.');
   clean(r.notes.concat(r.prose));
 });
 
