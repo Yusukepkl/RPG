@@ -510,16 +510,7 @@ function renderJogar() {
               </label>`).join('')}
           </div>`)}
 
-<<<<<<< HEAD
-        </section>
-
-        <div class="uvp-create-nav">
-          <button type="button" id="btn-step-back" class="uvp-btn-line" ${step === 1 ? 'hidden' : ''}>Voltar</button>
-          <button type="button" id="btn-step-next" class="uvp-btn-main" ${step === 4 ? 'hidden' : ''}>Próximo</button>
-          <button id="btn-start-campaign" type="button" class="uvp-btn-main uvp-btn-cta" ${step === 4 ? '' : 'hidden'}>Começar a aventura</button>
-        </div>
-=======
-        ${fold('ritmo', '7. Ritmo e risco', PACE_RULES[draft.pace].label + (draft.crewDeath ? ', tripulante pode morrer' : ', ninguém do bando morre'), `
+        ${fold('ritmo', 'Ritmo e risco', PACE_RULES[draft.pace].label + (draft.crewDeath ? ', tripulante pode morrer' : ', ninguém do bando morre'), `
           <div role="radiogroup" aria-label="Ritmo" class="grid sm:grid-cols-2 gap-2">
             ${Object.entries(PACE_RULES).map(([k, x]) => `
               <label class="p-2.5 rounded-lg bg-slate-950/80 border ${draft.pace === k ? 'border-emerald-400/70' : 'border-slate-800'} hover:border-emerald-400/50 cursor-pointer flex items-start gap-2">
@@ -539,8 +530,13 @@ function renderJogar() {
           </label>
           <p class="text-slate-400">As duas escolhas valem até o fim da campanha.</p>`)}
 
-        <button id="btn-start-campaign" class="w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm transition">Começar a aventura</button>
->>>>>>> origin/main
+        </section>
+
+        <div class="uvp-create-nav">
+          <button type="button" id="btn-step-back" class="uvp-btn-line" ${step === 1 ? 'hidden' : ''}>Voltar</button>
+          <button type="button" id="btn-step-next" class="uvp-btn-main" ${step === 4 ? 'hidden' : ''}>Próximo</button>
+          <button id="btn-start-campaign" type="button" class="uvp-btn-main uvp-btn-cta" ${step === 4 ? '' : 'hidden'}>Começar a aventura</button>
+        </div>
       </div>
     `;
 
@@ -3795,13 +3791,10 @@ function renderTripulacaoV2() {
           </button>
         `).join('')}
       </div>
-<<<<<<< HEAD
+      ${renderCrewMemorialHtml()}
       <p class="uvp-hint">Gente nova entra pela história. Cabem 12 no bando, contando com você.</p>
       ${renderCrewClassesPanelHtml()}
       ${renderCrewClassFormHtml()}
-=======
-      ${renderCrewMemorialHtml()}
->>>>>>> origin/main
     `;
   } else if (tripSubTab === 'recap') {
     bodyHtml = `
