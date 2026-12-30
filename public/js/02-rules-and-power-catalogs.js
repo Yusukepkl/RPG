@@ -1853,12 +1853,16 @@ function mobProSyncThumbBar(tabId) {
   });
 }
 
+/** Ordem do rodapé: Mapa, Bando, Aventura (no centro), Diário e Capitão. */
+const MOB_DOCK = Object.freeze(['mundo', 'tripulacao', 'jogar', 'campanha', 'poderes']);
+
 /** Desenha a barra de baixo com os mesmos pilares e nomes do topo (UVP_ARCH_CORE.PILLARS). */
 function mobProEnsureThumbBar() {
   if (typeof document === 'undefined' || !document.body || !window.UVP_ARCH_CORE) return false;
   let bar = document.getElementById('mob-thumb-bar');
   if (!mobProState.showThumbBar) { if (bar && bar.remove) bar.remove(); return false; }
-  const pillars = window.UVP_ARCH_CORE.pillars.filter(p => gmMode || p.id !== 'mesa');
+  // Rodapé de jogo (redesign de 30/12): cinco botões grandes, com a Aventura no centro. Códex e Mesa ficam no menu.
+  const pillars = MOB_DOCK.map(id => window.UVP_ARCH_CORE.pillars.find(p => p.id === id)).filter(Boolean);
   const drawn = pillars.map(p => p.id).join(' ');
   if (!bar) {
     bar = document.createElement('nav');
@@ -1871,7 +1875,7 @@ function mobProEnsureThumbBar() {
   bar.dataset.pillars = drawn;
   bar.style.gridTemplateColumns = `repeat(${pillars.length}, minmax(0, 1fr))`;
   bar.innerHTML = pillars.map(p =>
-    `<button type="button" data-mobtab="${p.defaultTab}"><i data-lucide="${p.icon}" class="w-4 h-4" aria-hidden="true"></i><span>${p.label}</span></button>`
+    `<button type="button" data-mobtab="${p.defaultTab}"${p.id === 'jogar' ? ' class="uvp-dock-main"' : ''}><i data-lucide="${p.icon}" aria-hidden="true"></i><span>${p.label}</span></button>`
   ).join('');
   // Tocar no pilar já aberto leva ao alto da tela (jumpToTab rola para o topo).
   bar.querySelectorAll('button').forEach(btn => btn.addEventListener('click', () => jumpToTab(btn.dataset.mobtab)));
