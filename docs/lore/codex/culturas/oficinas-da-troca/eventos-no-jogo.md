@@ -143,3 +143,63 @@
 [mestre] **Escolha B 4:** O aviso prático rende abrigo seguro na muralha.
 [mestre] **Escolha C 1:** Citar títulos nobres exigindo privilégio
 [mestre] **Escolha C 4:** A ordem seca aponta o portão de saída na neve.
+
+## OFI-EV-09 — O Forno de Olaria que Cantou
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · região: South Blue · tipo: festa · figuras: OFI-ORG-13 · coleção: OFICINAS_EVENTOS`
+[mestre] **Sinal:** Lanternas de barro pendem sobre a praça quente de {ilha} quando o forno novo solta um zumbido agudo; {1} apoia a pá de ferro na porta e segura o pano molhado contra o vapor.
+[mestre] **Escolha A 1:** Molhar sacos de estopa e cobrir a chaminé devagar
+[mestre] **Escolha A 4:** O zumbido abaixa sem trincar a fornada, e a vila divide canecas de chá quente com a tripulação.
+[mestre] **Escolha B 1:** Raspar o giz da base com a bota para cortar o fluxo
+[mestre] **Escolha B 4:** O calor morre de golpe rachando metade dos potes, mas ninguém se queima e o erro vira lição rindo.
+[mestre] **Escolha C 1:** Mandar abrir a tampa depressa e comprar os cacos baratos
+[mestre] **Escolha C 4:** A poeira quente espalha pela barraca rendendo panela remendada barata e olho torto da oleira.
+
+## OFI-EV-10 — O Pátio das Dobradiças
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · região: West Blue · tipo: festa · figuras: OFI-ORG-05 · coleção: OFICINAS_EVENTOS`
+[mestre] **Sinal:** A feira de montagem rápida em {ilha} cheira a óleo fino e serragem; {1} bate a chave na bancada ao notar o frasco vazio enquanto o concorrente sorri com uma garrafa igual na cinta.
+[mestre] **Escolha A 1:** Ceder óleo da caixa de leme do barco para o ajuste seguir
+[mestre] **Escolha A 4:** A junta gira lisa antes do gongo e rende um aperto de pino bem feito no leme depois da festa.
+[mestre] **Escolha B 1:** Exigir na frente do público que o concorrente cheire o frasco
+[mestre] **Escolha B 4:** A farsa vem à tona com vaia da praça e confisco do prêmio, mas o sujeito promete cobrar no cais.
+[mestre] **Escolha C 1:** Apostar algumas moedas contra a bancada atrasada
+[mestre] **Escolha C 4:** O bolso pesa mais no fim da tarde e ninguém da oficina oferece água doce antes da partida.
+
+## OFI-EV-11 — A Rampa Congelada
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · região: North Blue · tipo: crise · figuras: OFI-ORG-22 · coleção: OFICINAS_EVENTOS`
+[mestre] **Sinal:** Vento branco corta a rampa de {ilha} e um vagão de carvão trava sobre a curva; {1} firma a alavanca com luva rasgada enquanto pescadores escorregam logo atrás da roda de ferro.
+[mestre] **Escolha A 1:** Amarrar cabo grosso no eixo e puxar firme contra o trilho
+[mestre] **Escolha A 4:** O vagão volta ao plano sem atropelar ninguém, deixando o cabo puído e as mãos do bando doloridas de frio.
+[mestre] **Escolha B 1:** Trazer o fogareiro do convés para amolecer o gelo da trava
+[mestre] **Escolha B 4:** A chapa solta com estalo seco e o carvão desce seguro, custando boa parte do álcool da cozinha.
+[mestre] **Escolha C 1:** Ignorar a fila e carregar apenas a ração para bordo
+[mestre] **Escolha C 4:** O navio zarpa inteiro, mas o cais fecha o balcão de carvão quente para aquela bandeira.
+
+## OFI-EV-12 — Guia Molhada na Alfândega
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · região: Grand Line · tipo: encontro · figuras: CAN-MAES-HUGHES · coleção: OFICINAS_EVENTOS`
+[mestre] **Sinal:** Chuva fina pinga sobre a mesa de despacho em {ilha} enquanto {1} compara duas guias idênticas com pesos opostos e já abre o medalhão de latão diante do despachante impaciente.
+[mestre] **Escolha A 1:** Pesar os barris suspeitos no guindaste junto com o escrivão
+[mestre] **Escolha A 4:** A balança entrega carga falsa de ferro e garante passagem livre sem taxa dobrada no cais.
+[mestre] **Escolha B 1:** Confirmar a assinatura rápida para o comboio soltar amarras
+[mestre] **Escolha B 4:** A fila anda depressa com gorjeta seca, mas um barril vaza óleo escuro sujando o próprio convés.
+[mestre] **Escolha C 1:** Avisar ao despachante que a papelada vai demorar a noite toda
+[mestre] **Escolha C 4:** O pátio tranca os portões mais cedo, deixando todo mundo esperando a maré da manhã seguinte.
+
+## OFI-EV-13 — Chama Baixa no Boticário
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · região: North Blue · tipo: encontro · figuras: OFI-ORG-23 · coleção: OFICINAS_EVENTOS`
+[mestre] **Sinal:** Vapor com cheiro de hortelã e enxofre escapa pela fresta da oficina em {ilha}; {1} segura a colher de madeira tentando coar unguento de frio sem deixar pó de giz cair na panela.
+[mestre] **Escolha A 1:** Segurar o pano de coar firme acima do caldeirão quente
+[mestre] **Escolha A 4:** A mistura limpa rende um pote de pomada para o vento gelado e conversa franca sobre sintomas de rebote.
+[mestre] **Escolha B 1:** Trocar lenha seca de bordo por remédio de mãos rachadas
+[mestre] **Escolha B 4:** A troca justa aquece o braseiro e enche o saco de remédios sem atrasar a maré de saída.
+[mestre] **Escolha C 1:** Escancarar a janela inteira para tirar a fumaça do salão
+[mestre] **Escolha C 4:** A rajada fria derruba o giz na calda estragando a panela e rendendo bronca seca na calçada.
+
+## OFI-EV-14 — Calcário Vivo na Fenda
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · região: Grand Line · tipo: zona_perigosa · figuras: OFI-ORG-27 · coleção: OFICINAS_EVENTOS`
+[mestre] **Sinal:** Estalos azuis correm pelo cascalho de {ilha} enquanto a prancha de madeira ganha crosta branca; {1} finca a vara de sonda na borda e alerta que a área ainda puxa matéria sem parar.
+[mestre] **Escolha A 1:** Marcar a volta segura com corda seca e apagar a linha solta
+[mestre] **Escolha A 4:** A crosta para de crescer ao redor da trilha, cobrando sola gasta e uma corda endurecida como pedra.
+[mestre] **Escolha B 1:** Recolher amostras da borda afastada e recuar com a guia
+[mestre] **Escolha B 4:** Os fragmentos viram moeda de estudo nos portos vizinhos, mesmo deixando metade da margem ainda perigosa.
+[mestre] **Escolha C 1:** Avançar pela laje nova para puxar uma caixa encalhada
+[mestre] **Escolha C 4:** O piso racha molhando bota e canela em água áspera antes de o bando alcançar a borda.
