@@ -948,7 +948,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Quem usa:** Gerson Valadares e prisioneiros fugitivos
 **Fonte:** criação do jogo
 
-## ATO-TEC-106 — Pulso de Sangue Quente
+## ATO-TEC-106 — Sino de Veia Aberta Quente
 `original: sim · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · escola: Couro Fechado e Faro · estágio: 2 · rank: C · coleção: DESPERTOS_TECNICAS`
 **Efeito:** Empurra calor direto pros vasos rompidos logo depois de pancada no nariz, murro na boca ou lasca de madeira no braço, estancando o sangramento miúdo e baixando o inchaço rápido o bastante pra voltar a enxergar limpo na briga. Economiza atadura nas brigas longas de cais.
 **Custo e limite:** Não fecha buraco de bala nem conserta osso torto, e puxa uma fome súbita e suor pesado pelo resto da noite. Repetir o truque sem água nem comida deixa o lutador tonto e com perna bamba na próxima corrida.

@@ -1800,7 +1800,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 - "Tesoura cega mastiga o caule e abre porta pra praga. Corta reto no nó verde e não prende a respiração na hora do clique."
 - "O Sora chega aqui exausto carregando maca, mas sempre traz um pêssego seco ou notícia limpa da vila. Gente assim sustenta a casa."
 
-## SER-ORG-101 — Wilson Neblina
+## SER-ORG-101 — Evandro Macedo Neblina
 `original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Cristeiros · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Escoteiro de penhasco que sobe laje lisa sob garoa pesada para mapear pontos cegos antes de qualquer barco descer âncora.
 **Aparência:** Cristeiro muito alto e magro de pescoço fino e braços compridos, pele clara rosada marcada pelo vento frio, narinas estreitas, cabelo preto ralo sob gorro de pano escuro, capa fina impermeável cinza-chumbo, corda leve nos ombros e caderno encerado de couro preso à cintura na beirada escorregadia da escarpa.

@@ -866,7 +866,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Papel molhado de neblina não segura reza nem vento, moço. Deixa secando até amanhã ou leva rasgado."
 - "O velho Shinji pediu fibra clara pra semana passada; se você encostar naquele porto, cobra só o recibo."
 
-## DOJ-ORG-32 — Megumi Hotta
+## DOJ-ORG-32 — Kaito Taniguchi Hotta
 `original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Recitadora iniciante de tabuletas que cobra uns trocados pra acalmar rangido de convés em barcos pesqueiros.
 **Aparência:** Humana franzina e de pescoço comprido, cabelos pretos presos com dois grampos de osso e calos macios na dobra dos polegares de segurar escova e giz. Veste túnica azul desbotada até o tornozelo, meias curtas úmidas e bolsa de pano cruzada no peito ao lado de um monte de redes secando.
@@ -1230,7 +1230,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 - "Sino nu chama barulho demais de noite. Com esse forro de lã, só quem tá perto escuta o toque."
 - "Se achar botão de latão velho no seu barco, traz pra mim que eu troco por corda boa."
 
-## DOJ-ORG-60 — Yuji Nakajima
+## DOJ-ORG-60 — Haruki Endo Nakajima
 `original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · rank: E · raça: Humanos dos Dojôs · sistema: reiatsu · coleção: DOJOS_PERSONAGENS`
 **Papel:** Vigia de depósito de lenha que pratica tiro com arco curto improvisado de bambu contra cabaças secas.
 **Aparência:** Humano magro de peito reto, pele sardenta queimada de vento frio, cabelo castanho embaraçado e calos novos começando no indicador direito. Traja jaleco pardo remendado nos cotovelos, cachecol desfiado e calça curta marrom junto aos feixes empilhados sob o telheiro.
