@@ -813,3 +813,1302 @@ ID: a definir; 16 anos; Aprendiz de encadernação; Escarpa das Três Biblioteca
 **Voz:** Copia riscos antigos em silêncio absoluto sabendo bem o perigo de acordar selo velho.
 **Aparência:** Mulher serena de pele retinta, tranças compridas com miçangas discretas, capa cinzenta de gola alta e caderno encapado em couro preto, segurando pincel seco junto a arco de pedra antiga coberto de neblina.
 **Fonte:** adaptacao/reinos-de-grimorios
+## GRI-ORG-31 — Damião Pregueiro
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Humanos dos Grimórios · papel: marceneiro de cais · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Marceneiro de escotilhas que briga com o almoxarife real toda vez que lhe mandam tábua empenada.
+**Aparência:** Humano troncudo de pele parda queimada, mãos largas cheias de pó de serra, bigode grisalho torto, camisa arregaçada de linho cru e avental de lona com bolsa de pregos de cobre.
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Frota Real do Trevo
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Cobra madeira seca direto de Cássio Ferreiro e guarda um banquinho baixo que prometeu entregar a Nídia Costureira.
+**Voz:** Ríspido e prático, fala mastigando lasca de pinho e bate no tampo da mesa para encerrar discussão.
+**Fonte:** criação do jogo
+- "Prancha verde encolhe na primeira semana de sal e quem leva culpa de água no porão sou eu."
+- "Paga em prata boa que reforço a dobradiça antes da maré subir; fiado só aceito de quem carrega serrote."
+
+## GRI-ORG-32 — Mirela Pautada
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Folhanos · papel: fiscal de arquivo · ilha: Escarpa das Três Bibliotecas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Fiscal de empréstimo que recolhe cartas náuticas atrasadas e multa quem dobra o canto da página.
+**Aparência:** Folhana esguia de pescoço fino e orelhas largas de borda clara, pele cor de pergaminho, cabelos cor de paina presos num grampo de lata e jaqueta de sarja azul com bolsos para carimbos.
+**Ilha:** Escarpa das Três Bibliotecas
+**Facção:** Companhia da Maré Clara
+**Escola e sistema:** Risco de Chão e Repique (mana)
+**Laços:** Responde à reitora Beatriz Alencar e divide o balcão de costura de mapas com Odair Mesquita.
+**Voz:** Educada demais, solta pausas secas entre frases curtas e estala a língua quando vê mancha de café.
+**Fonte:** criação do jogo
+- "O selo que risquei no rodapé trava a folha se sair do andar; devolve inteiro ou limpa o fosso do cais."
+- "Três dias de atraso viram duas libras de cola nova e um pedido de desculpa assinado diante do balcão."
+
+## GRI-ORG-33 — Nabor Caldeira
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Broquinos · papel: forjador de grades · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Forjador que faz grades para ventilação de mina e esconde barras limpas fora do livro do capataz.
+**Aparência:** Broquino baixo e peitudo de pele cor de tijolo, barba encaracolada ruiva com pontas chamuscadas, nariz largo, colete sem mangas de couro grosso e luva pesada presa ao cinturão.
+**Ilha:** Fortaleza do Diamante (Minas de Cristal)
+**Facção:** Corsários da Gema Bruta
+**Escola e sistema:** Ferro que Cala Mana (mana)
+**Laços:** Divide o almoço com Ramon Mineiro e já levou ferro quente até Sônia Geóloga para escorar galeria torta.
+**Voz:** Grave e apressado, conta o preço do serviço em sacas de carvão e evita olhar nos olhos de fiscal.
+**Fonte:** criação do jogo
+- "Essa liga fria engole faísca de lanterna se alguém errar a batida, então afasta a bota da bigorna."
+- "Quem desce na galeria velha sem chapa nova volta com pulmão cheio de vidro; o preço sobe quando a sirene toca."
+
+## GRI-ORG-34 — Alzira Junco
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Seivados · papel: curandeira de doca · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Curandeira de pés descalços que trata ferida de remo, picada de arraia e febre de marinheiro enjoado.
+**Aparência:** Seivada alta de pele com veios de cortiça clara nos pulsos, cabelo espesso como fibra de cipó trançado atrás da orelha, blusa verde-água de manga curta e cesto raso de raízes frescas.
+**Ilha:** Átrio das Águas de Copas
+**Facção:** Patrulha das Águas Limpas
+**Escola e sistema:** Sutura de Seiva e Broto (mana)
+**Laços:** Troca unguentos com Marta Herborista e entrega chá morno toda quinta para Cássia Nascente.
+**Voz:** Calma e firme, corta reclamação boba com ordem direta e só amacia a voz com criança assustada.
+**Fonte:** criação do jogo
+- "Tira a bota molhada antes que eu costure o corte; se entrar sal grosso de novo não sou eu quem segura o grito."
+- "Erva boa não brota de decreto real, precisa de barro limpo e um dia inteiro longe de briga de cais."
+
+## GRI-ORG-35 — Quintino Tinta
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Gizenos · papel: limpador de sótão · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Limpador noturno que raspa bolor dos quadros de giz e anota recados que os escribas esquecem no chão.
+**Aparência:** Gizeno miúdo de pele alva seca, sobrancelhas quase invisíveis, olhos claros lisos, suéter cinza remendado nos cotovelos e pano sujo de pó branco enrolado no pescoço.
+**Ilha:** Ilha das Duas Torres
+**Facção:** Sem esquadrão
+**Escola e sistema:** Dobras de Fresta e Atalho (mana)
+**Laços:** Carrega pilhas de pergaminho para Eloi Arquivista e toma chá morno na porta de Elvira Souto antes do turno.
+**Voz:** Baixinho e saltado, repete a última palavra da frase quando estranha o interlocutor.
+**Fonte:** criação do jogo
+- "Se eu abrir fresta entre a estante e o pátio, a poeira sai limpa, mas o gato do vizinho entra junto."
+- "Ninguém paga hora extra por tirar mofo de planta baixa, então só mostro o mapa rasgado depois da moeda."
+
+## GRI-ORG-36 — Genival Charneca
+`original: sim · mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Turfenses · papel: reparador de dique · ilha: Baía do Forno Doce · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Vigia de comporta que soca turfa molhada nas fendas do cais e impede o sal de entrar no depósito de trigo.
+**Aparência:** Turfense de tronco largo e pele cor de barro escuro, dois chifres baixos e chatos voltados para trás, pelos grossos acima dos tornozelos, calça dobrada até o joelho e pá curta de ferro.
+**Ilha:** Baía do Forno Doce
+**Facção:** Sem esquadrão
+**Escola e sistema:** Parceria de Elemental Solto (mana)
+**Laços:** Carrega farinha junto de Iolanda Bastos e brinca com Gael Pinheiro quando o moinho para no entardecer.
+**Voz:** Lento e rouco, mede tudo pela altura da lama e solta risada curta quando vê sapato fino afundar.
+**Fonte:** criação do jogo
+- "O bicho de barro que me acompanha avisa quando a comporta vai ceder; quando ele rosna baixo, sai da beira."
+- "Botina engraxada não segura enchente de outono; traz dois sacos de estopa ou volta pro convés seco."
+
+## GRI-ORG-37 — Paloma Cesteira
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Humanos dos Grimórios · papel: vendedora de vime · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Trançadora de cestos fundos que abastece a colheita e cobra juros em manteiga de quem quebra a alça.
+**Aparência:** Humana pequena de ombros fortes e pele tostada, cabelo castanho em coque frouxo cheio de fiapos de palha, saia escura de trabalho e avental de pano listrado com faca de poda no bolso.
+**Ilha:** Vila de Hage (Campos de Batata)
+**Facção:** Sem esquadrão
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Vende balaios para Telmo Lavrador e leva pão duro trocado na padaria de Selma Padeira.
+**Voz:** Afiada e ligeira, negocia contando nos dedos e nunca larga o trançado enquanto conversa.
+**Fonte:** criação do jogo
+- "Balaio meu aguenta batata molhada sem abrir fundo; o da feira baixa desmancha na primeira subida de barro."
+- "Cobrador da capital veio olhar minha barraca, mas foi embora sem comprar nada porque não aguenta peso de gente."
+
+## GRI-ORG-38 — Gaspar Dobradura
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Folhanos · papel: guia de ponte · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Guia de travessia que mede rajadas entre as duas torres e manda recolher capa solta antes da passagem.
+**Aparência:** Folhano alto e enxuto de pele cor de canela seca, dedos longos sem calosidade, cabelos ralos agitados por qualquer brisa, capa curta acinzentada presa ao peito por fivela de latão e apito de osso.
+**Ilha:** Ilha das Duas Torres
+**Facção:** Frota Real do Trevo
+**Escola e sistema:** Parceria de Elemental Solto (mana)
+**Laços:** Abre passagem de correio para Júlio Mensageiro e acompanha Rômulo Aguiar nos dias de neblina fechada.
+**Voz:** Seco e cortado, fala de frente para o vento e odeia ter de repetir instrução.
+**Fonte:** criação do jogo
+- "Quando a pequena rajada de companhia gira no meu pulso, segura o chapéu ou compra outro na outra ponta."
+- "Quem teima em atravessar carregando baú aberto paga o resgate do papel que voar no canal."
+
+## GRI-ORG-39 — Jacinta Bigorna
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Broquinos · papel: mestra de âncora · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Ferreira teimosa que funde âncoras tortas e reclama da bagunça que os marujos deixam no quintal.
+**Aparência:** Broquina compacta e larga de pele avermelhada, sobrancelhas grossas unidas sobre nariz chato, cabelo preso em pano embebido em água, avental chamuscado e martelo de cabeça quadrada apoiado no quadril.
+**Ilha:** Rochedo da Esquadra do Casco Torto
+**Facção:** Esquadra do Casco Torto
+**Escola e sistema:** Ferro que Cala Mana (mana)
+**Laços:** Entrega ferragens semanais para Ícaro Carpinteiro e discute orçamento com Gerson Betume toda sexta.
+**Voz:** Troante e franca, corta frescura no meio e ri alto quando alguém derruba ferramenta no pé.
+**Fonte:** criação do jogo
+- "Se encostar brilho nessa chapa preta eu não respondo pelo choque que volta pro pulso; testa primeiro com espeto velho."
+- "O pessoal daqui derruba a parede antes do almoço e me cobra parafuso no jantar; é sempre o mesmo prejuízo."
+
+## GRI-ORG-40 — Lauro Resina
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Seivados · papel: guarda de lindes · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Guarda silencioso das bordas do bosque que desvia barco perdido e cobra tributo em sal de quem insiste em entrar.
+**Aparência:** Seivado esguio de pele escura com veios de madeira molhada nos ombros, cabelo em mechas grossas como raízes secas, capa de feltro verde-escuro e lança de ponta de chifre sem brilho metálico.
+**Ilha:** Floresta das Bruxas (Círculo de Seiva)
+**Facção:** Galera das Bruxas do Norte
+**Escola e sistema:** Sutura de Seiva e Broto (mana)
+**Laços:** Leva amostras de musgo fresco para Raissa Herbalista e deixa recados de fronteira na janela de Camille Boticária.
+**Voz:** Pausado e seco, evita palavras em excesso e sempre pergunta a intenção antes de dizer o caminho.
+**Fonte:** criação do jogo
+- "Aqui árvore rachada fecha antes da noite se você pedir com jeito; machado sem licença vira adubo de sarça."
+- "A capitã não gosta de barulho de âncora perto do círculo; vira o barco agora ou acorda com o casco preso."
+
+## GRI-ORG-41 — Brígida Fuligem
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Gizenos · papel: encadernadora clandestina · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Encadernadora de porão que costura cadernos proibidos em couro barato e esconde cartas da resistência sob tábuas soltas.
+**Aparência:** Gizena fina de ombros estreitos e pele branca áspera, olhos claros fundos de vigília, pontas dos dedos pretas de lamparina, xaile grosso de lã cinza e agulha de osso enfiada na lapela.
+**Ilha:** Cidadela de Espadas Geladas
+**Facção:** Sitiantes do Morro Sem Sino
+**Escola e sistema:** Risco de Chão e Repique (mana)
+**Laços:** Troca avisos de ronda com Natália Rebelde e entrega lenha anotada por baixo do balcão para Gerson Lenhador.
+**Voz:** Sussurrada e atenta, pára no meio da frase quando a neve estala no lado de fora.
+**Fonte:** criação do jogo
+- "Não grita nome de porto aqui embaixo; o selo que deixei na soleira só segura passo leve, não gargalhada."
+- "Custa um saco de cevada por cada livro reencapado sem marca; se o fiscal achar, nunca me viu na vida."
+
+## GRI-ORG-42 — Maristela Lamaçal
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Turfenses · papel: corretora de turfa · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Vendedora de blocos secos de turfa para aquecer oficina e briga com os avaliadores de gema pelo espaço da doca.
+**Aparência:** Turfense robusta de pele cor de cobre apagado, chifres curtos polidos com sebo, cabelo preto grosso preso com barbante, avental encardido de terra seca e gancho curto para arrastar fardos.
+**Ilha:** Porto das Flores de Mana
+**Facção:** Sem esquadrão
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Vende carvão leve para Elias Corretor e compra arranjos baratos na barraca de Heloísa Florista.
+**Voz:** Direta e irônica, reclama do cheiro doce das flores e mede riqueza pelo estoque de inverno.
+**Fonte:** criação do jogo
+- "Turfa seca não brilha em vitrine, mas mantém o forno aceso quando a neblina fecha o cais inteiro."
+- "Gema nenhuma esquenta sopa de peixe; quer carregar dois fardos? Deixa as moedas contadas na tábua."
+
+## GRI-ORG-43 — Teodoro Catraca
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Humanos dos Grimórios · papel: guarda de comporta · ilha: Escarpa das Três Bibliotecas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Mecânico da roldana que iça livros pesados da praia até os andares altos e teme romper o cabo no temporal.
+**Aparência:** Humano comprido de pele clara curtida, barba por fazer, ombros tortos de puxar manivela, camisa azul desbotada, cinto de couro com chave inglesa e luvas gastas de vaqueta.
+**Ilha:** Escarpa das Três Bibliotecas
+**Facção:** Sem esquadrão
+**Escola e sistema:** Dobras de Fresta e Atalho (mana)
+**Laços:** Confere os cabos junto de Décio Ferraz e sempre guarda aparas secas de madeira para Maísa Diniz.
+**Voz:** Cansado e bem-humorado, solta suspiros antes de responder e aponta a corda com o queixo.
+**Fonte:** criação do jogo
+- "Se a roldana chiar, não fica embaixo da caixa; atalho de ar ajuda a subir leve, mas não segura ferro solto."
+- "Cansado de içar capa dourada vazia enquanto mapa de pesca apodrece na praia esperando vez."
+
+## GRI-ORG-44 — Noêmia Lacre
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Folhanos · papel: escriba de despachos · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Redatora dos despachos de bordo que passa a limpo as multas dos esquadrões e esconde erros de capitão distraído.
+**Aparência:** Folhana altíssima e magra de pele clara como papel novo, orelhas chatas escondidas sob lenço cinza, óculos estreitos de aro escuro, túnica creme engomada e pasta de couro lacrada sob o braço.
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Companhia da Maré Clara
+**Escola e sistema:** Risco de Chão e Repique (mana)
+**Laços:** Corre atrás de Ernesto Ponteiro para ele assinar decretos e confere mapas de ronda com Tiago Batedor.
+**Voz:** Precisa e cansada, solta ironias secas sobre papelada e nunca levanta o tom de voz.
+**Fonte:** criação do jogo
+- "O selo que coloquei no canto trava o lacre se alguém rasgar antes do cais; lê em voz alta antes de reclamar."
+- "Cada janela quebrada em treino vira três vias de relatório; a próxima vai descontar da ração de torta."
+
+## GRI-ORG-45 — Ciro Calafrio
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Broquinos · papel: ferreiro da guarda · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Armeiro preso à força na cidadela que sabota silenciosamente o tempero de metade das travas que forja.
+**Aparência:** Broquino largo e baixo de pele castanho-avermelhada, barba cheia suja de cinza branca, cicatriz fina no dorso do nariz, casaco pesado forrado de lã escura e tenaz curta presa na cintura.
+**Ilha:** Cidadela de Espadas Geladas
+**Facção:** Três Cadeados de Gelo
+**Escola e sistema:** Ferro que Cala Mana (mana)
+**Laços:** Entrega peças de ferro opaco a Dália Escudeira escondido no depósito e desvia o olhar quando Ademar Mortágua cruza o pátio.
+**Voz:** Baixo e ríspido, murmura para o fogo enquanto trabalha e evita prometer prazo.
+**Fonte:** criação do jogo
+- "Ferro mal esfriado trinca no primeiro vento forte, então ninguém percebe o estrago até precisar segurar o portão."
+- "Não faz pergunta dentro do pátio; pega a bainha embrulhada em pano cinza e some antes da troca de turno."
+
+## GRI-ORG-46 — Iracema Estaca
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Seivados · papel: jardineira de dique · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Plantadora de raízes firmes que segura a encosta da horta quando a chuva abre valeta no barro vermelho.
+**Aparência:** Seivada de ombros finos e pele seca cor de musgo pálido, cabelos em tranças grossas de fibra de cipó, chapéu largo de pano gasto, jardineira marrom com manchas de lama e sachador curto.
+**Ilha:** Vila de Hage (Campos de Batata)
+**Facção:** Sem esquadrão
+**Escola e sistema:** Sutura de Seiva e Broto (mana)
+**Laços:** Empresta estacas de apoio a Otávio Barqueiro e discute imposto injusto com Jairo Ratoeira nos domingos.
+**Voz:** Mansa e decidida, usa ditos de lavoura para julgar gente da capital e raramente ri alto.
+**Fonte:** criação do jogo
+- "Raiz jovem precisa de duas chuvas calmas antes de aguentar enxurrada; pisou fora do trilho, replanta de joelho."
+- "O pessoal da torre só vem aqui quando falta batata no prato; fora isso, nem sabem o nome do riacho."
+
+## GRI-ORG-47 — Délio Lampião
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Gizenos · papel: vigia de cúpula · ilha: Templo Submerso da Corrente · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Acendedor dos faróis internos que troca o giz de orientação nas paredes úmidas e escuta a maré bater na rocha.
+**Aparência:** Gizeno miúdo de pele alva úmida, olhos claros parados, mãos marcadas por pó branco e óleo de peixe, túnica cinza de barra molhada e lanterna pequena pendurada no punho esquerdo.
+**Ilha:** Templo Submerso da Corrente
+**Facção:** Patrulha das Águas Limpas
+**Escola e sistema:** Parceria de Elemental Solto (mana)
+**Laços:** Recebe recados de correnteza de Arnaldo Pescador e acompanha as rondas silenciosas de Válter Vigia.
+**Voz:** Arrastado e calmo, fala quase num sopro para não ecoar sob a pedra molhada.
+**Fonte:** criação do jogo
+- "A bolha clara que viaja no meu ombro apaga assim que o sal sobe rápido; nessa hora, larga a rede e corre."
+- "Não encosta a palma molhada no risco da parede; metade da galeria depende dele para não encher até o teto."
+
+## GRI-ORG-48 — Diná Enxada
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Turfenses · papel: cavadora de fosso · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Chefe de obra dos esgotos de pedra que abre vala, recusa suborno de nobre e expulsa curiosos a grito.
+**Aparência:** Turfense alta e larga de pele cor de barro escuro, chifres chatos riscados por queda antiga, braços musculosos, camisa sem manga suja de argila, cinto de lona e botas curtas de sola grossa.
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Lanças da Brasa Curta
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Discute reforço de muralha com Priscila Vigia e paga rodadas de sopa quente depois de cruzar com Dora Basalto no campo.
+**Voz:** Grossa e sem rodeio, chama gente fina de luva limpa e ri quando acerta o palpite de chuva.
+**Fonte:** criação do jogo
+- "Muro bonito por fora não segura água suja por dentro; primeiro conserta a base ou o salão alaga no próximo aguaceiro."
+- "Quer ajudar? Pega a picareta sem reclamar do cheiro. Quer dar palpite? Volta pro sofá de pano."
+
+## GRI-ORG-49 — Afonso Farol
+`original: sim · mar: East Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Humanos dos Grimórios · papel: faroleiro de atalho · ilha: Farol do Temporal Bravo · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Faroleiro solitário que acende espelhos de óleo quando a bruma fecha e vende cartas baratas a barcos perdidos.
+**Aparência:** Humano magro de pele curtida pelo sol, cabelos brancos despenteados, jaqueta oleada cinza com remendos no cotovelo, cachecol vermelho gasto e caderno enrolado na mão esquerda.
+**Ilha:** Farol do Temporal Bravo
+**Facção:** Sem esquadrão
+**Escola e sistema:** Dobras de Fresta e Atalho (mana)
+**Laços:** Compra pavio e vidro de Elvira Souto uma vez por estação e troca boatos de mar com Olívia Cartógrafa.
+**Voz:** Descontraído e rouco, adora puxar conversa com viajante molhado e exagera no tamanho das ondas antigas.
+**Fonte:** criação do jogo
+- "Abrindo um corte fino de ar eu jogo a chama mais alto sem torrar o óleo, mas vento forte entorta o foco."
+- "Bússola mentiu de novo hoje cedo; se quiser entrar sem raspar a quilha, espera a bandeira amarela descer."
+
+## GRI-ORG-50 — Tadeu Tábua
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Folhanos · papel: cobrador de balsa · ilha: Torre do Trevo Rachado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Cobrador magro da balsa de carga que anota fiado em papel de embrulho e teme calote de contrabandista.
+**Aparência:** Folhano alto e recurvado de pele cor de pergaminho seco, orelhas chatas vermelhas do vento, colete escuro apertado por fivelas de latão, calça dobrada acima da canela e bolsa de moedas presa no pescoço.
+**Ilha:** Torre do Trevo Rachado
+**Facção:** Sem esquadrão
+**Escola e sistema:** Risco de Chão e Repique (mana)
+**Laços:** Chama Pietro Calafate quando a balsa faz água e já tentou empurrar imposto velho em Otávio Fresta sem sucesso.
+**Voz:** Ligeiro e chorão, faz conta em voz alta e repete o preço antes de destravar a corrente.
+**Fonte:** criação do jogo
+- "Passagem com saco de sal custa o dobro e não adianta fazer cara feia; eu pago imposto pela prancha inteira."
+- "Rabisco de chão segura a balsa contra a corrente curta, mas não segura caloteiro que salta no cais."
+
+## GRI-ORG-51 — Eunice Limalha
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Broquinos · papel: serralheira de porão · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Serralheira que fabrica cofres de parede e travas sem brilho para comerciantes que desconfiam de arrombador.
+**Aparência:** Broquina baixa e parruda de pele avermelhada, cabelo grisalho curto com cinza nas pontas, olhos estreitos atentos, avental curto de couro claro e molho de chaves brutas tilintando no cinto.
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Casa do Espigão Fino
+**Escola e sistema:** Ferro que Cala Mana (mana)
+**Laços:** Fornece trancas para o gabinete de Álvaro Enseada e compra tarugos retificados direto de Cássio Ferreiro.
+**Voz:** Direta e desconfiada, só dá meio sorriso depois de ver o pagamento completo em cima do balcão.
+**Fonte:** criação do jogo
+- "Chave nenhuma abre trava que eu tempero em sal grosso; se esquecer o código, paga martelada na parede."
+- "Nobre adora cofre bonito com ferrolho fraco; depois que o documento some, vem bater na minha porta tarde da noite."
+
+## GRI-ORG-52 — Nestor Palmeira
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Seivados · papel: carpinteiro de galé · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Carpinteiro teimoso que remenda o convés com tábuas vivas e tenta fazer a turma limpar o barro da escada.
+**Aparência:** Seivado alto de pele com veios castanhos firmes, barba de fibra fina, cabelo em coque preso por prego de madeira, camisa xadrez desbotada e plaina gasta no cinto.
+**Ilha:** Rochedo da Esquadra do Casco Torto
+**Facção:** Esquadra do Casco Torto
+**Escola e sistema:** Sutura de Seiva e Broto (mana)
+**Laços:** Trabalha lado a lado com Simão Caibro e ouve as queixas quietas de Nina Argila enquanto lixa o corrimão.
+**Voz:** Pausado e seco, trata cada viga pelo nome e suspira fundo quando escuta explosão lá em cima.
+**Fonte:** criação do jogo
+- "Cada vez que o chão racha eu enfaixo a madeira com fibra fresca; só não garante que aguente outro almoço agitado."
+- "Se deixar garrafa vazia na escada outra vez, vai pregar tábua comigo na chuva antes do café."
+
+## GRI-ORG-53 — Moisés Caderno
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Gizenos · papel: vendedor de papel · ilha: Escarpa das Três Bibliotecas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Mercador de folhas secas, giz e cola de peixe que sabe exatamente quem está copiando mapas à noite.
+**Aparência:** Gizeno franzino de pele branca seca e dedos manchados de tinta preta, casaco comprido cheio de bolsos costurados, lenço fino amarelo no pescoço e balança portátil pendurada no pulso.
+**Ilha:** Escarpa das Três Bibliotecas
+**Facção:** Sem esquadrão
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Vende pigmento barato para Nora Cavalcanti e fornece folhas costuradas para Odair Mesquita todas as manhãs.
+**Voz:** Curioso e baixo, faz negócio falando de clima e sempre cobra metade adiantado.
+**Fonte:** criação do jogo
+- "Papel barato engorda na umidade e apaga o traço fino antes da viagem acabar; paga um pouco mais e leva seco."
+- "Não vendo cola para quem me pede silêncio sem mostrar o rosto; prefiro ficar com o pote cheio na prateleira."
+
+## GRI-ORG-54 — Aloísio Valeta
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Turfenses · papel: remador de corrente · ilha: Zona de Mana Grande (Mar em Ebulição) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Remador de prancha larga que tira tripulação encalhada da água quente e xinga piloto que corta curva.
+**Aparência:** Turfense maciço de pele cor de barro escuro, chifres curtos lascados numa ponta, peito descoberto coberto de marcas de sal, calça grossa presa por corda e remo de ferro e madeira nos braços.
+**Ilha:** Zona de Mana Grande (Mar em Ebulição)
+**Facção:** Frota Real do Trevo
+**Escola e sistema:** Parceria de Elemental Solto (mana)
+**Laços:** Obedece de má vontade às ordens de Afonso Piloto e costuma dividir rum ruim com Zeca Tição quando atraca.
+**Voz:** Estalado e franco, fala alto para vencer o barulho da água fervendo e não engole desculpa de marujo novo.
+**Fonte:** criação do jogo
+- "Meu companheiro de vapor cheira poço quente antes do casco ferver; quando ele sobe até a verga, vira o leme."
+- "Bússola nenhuma aguenta esse caldo agitado; quem confia em vidro bonito termina pescando remo quebrado."
+
+## GRI-ORG-55 — Salete Pimenta
+`original: sim · mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Humanos dos Grimórios · papel: cozinheira de balsa · ilha: Baía do Forno Doce · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Cozinheira boca-dura que faz caldo quente em fogão pequeno de pedra e troca prato cheio por história do mar.
+**Aparência:** Humana cheia de ombros largos e pele parda brilhante, cabelo cacheado preso em lenço azul, avental com manchas de molho escuro, braços fortes e concha de madeira enfiada na cintura.
+**Ilha:** Baía do Forno Doce
+**Facção:** Sem esquadrão
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Compra pimenta fresca da barraca de Bia Doceira e já apostou receita de ensopado contra Lela Torresmo.
+**Voz:** Alegre e provocadora, fala rápido enquanto mexe a panela e não deixa ninguém comer sem lavar a mão.
+**Fonte:** criação do jogo
+- "Tira o chapéu da mesa que caldo quente não combina com poeira de vela; sente e paga antes de esfriar."
+- "Se reclamar do tempero eu mando roer biscoito duro no porão até aprender a agradecer comida pronta."
+
+## GRI-ORG-56 — Lorena Cota
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Folhanos · papel: agrimensora de túnel · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Agrimensora que mede rachadura de teto nas galerias de cristal e tenta avisar os mineiros antes do turno virar.
+**Aparência:** Folhana magra de pescoço comprido e pele cor de papel velho, orelhas chatas sujas de poeira branca, colete azul-aço cheio de lápis, calça justa e prumo de latão amarrado ao pulso.
+**Ilha:** Fortaleza do Diamante (Minas de Cristal)
+**Facção:** Corsários da Gema Bruta
+**Escola e sistema:** Dobras de Fresta e Atalho (mana)
+**Laços:** Entrega levantamentos diários a Sônia Geóloga e desconfia dos papéis selados que Breno Escriba carrega para o subsolo.
+**Voz:** Rápida e firme, fala sempre em medidas práticas e corta desculpa de chefe com cara fechada.
+**Fonte:** criação do jogo
+- "A galeria norte desceu meio dedo desde ontem; quem mandar vagonete lá pra dentro assina a própria falta."
+- "Um atalho curto tira a picareta do risco, mas não paga o conserto da escora quebrada."
+
+## GRI-ORG-57 — Valmir Cinza
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Broquinos · papel: moldador de placas · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Moldador de escudos grossos para o cais que vende proteção sem brilho barato para os esquadrões menores.
+**Aparência:** Broquino de peito largo e estatura baixa, pele vermelho-tijolo, antebraços enormes cheios de queimaduras velhas, barba castanha curta, gorro de lã escura e avental de pano cru com manchas de óleo.
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Lanças da Brasa Curta
+**Escola e sistema:** Ferro que Cala Mana (mana)
+**Laços:** Treina golpes pesados com Cadu Rebite toda manhã e manda encomendas de placa curva para Vasco Basalto.
+**Voz:** Rascante e alegre, compara qualquer escudo ruim com tampa de panela e solta risada curta.
+**Fonte:** criação do jogo
+- "Broche dourado não segura estilhaço; prende esta tira no braço que pelo menos o osso volta inteiro."
+- "Quer ferro mais grosso? Traz carvão bom primeiro, porque minha forja não anda a promessa."
+
+## GRI-ORG-58 — Odete Musgo
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Seivados · papel: costureira de capas · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Costureira que tece capas impermeáveis de fibra viva e expulsa visitante apressado que pisa nos canteiros.
+**Aparência:** Seivada alta de ombros angulosos e pele com veios de cortiça escura, cabelo grosso amarrado com barbante verde, vestido longo de tecido rústico e tesoura grande pendurada no cinto.
+**Ilha:** Floresta das Bruxas (Círculo de Seiva)
+**Facção:** Galera das Bruxas do Norte
+**Escola e sistema:** Sutura de Seiva e Broto (mana)
+**Laços:** Aprova as costuras tortas que Sônia Carretel manda consertar e troca erva seca por alfinete com Célia Modorra.
+**Voz:** Arrastada e irônica, reclama do tecido fino da capital enquanto faz pontos certinhos sem olhar.
+**Fonte:** criação do jogo
+- "Capa de seda rasga no primeiro galho e depois vem gente pedir linha por caridade; leva de fibra ou volta molhado."
+- "Paga em sal fino que fecho a costura antes da neblina baixar; ouro puro não seca bota."
+
+## GRI-ORG-59 — Elza Penumbra
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Gizenos · papel: copista de selos · ilha: Torre do Grimório de Capa de Chumbo Negras · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Copista calada que transcreve riscos de pedra nas paredes antigas e esconde o que aprendeu dos caçadores de fora.
+**Aparência:** Gizena franzina de pele branca como giz novo, olhos claros parados sem pestanejar muito, mãos cobertas de pó cinza, manto grosso azul-noite e estilete fino de osso preso à gola.
+**Ilha:** Torre do Grimório de Capa de Chumbo Negras
+**Facção:** Sem esquadrão
+**Escola e sistema:** Risco de Chão e Repique (mana)
+**Laços:** Trabalha na mesma sala úmida que Sâmia Escriba e troca cartas lacradas com Augusto Porão em noites sem lua.
+**Voz:** Baixa e seca, escolhe poucas palavras e sempre pergunta se alguém olhou para trás antes de abrir o caderno.
+**Fonte:** criação do jogo
+- "Um risco fora do lugar acorda o que dorme na laje; não encosta a bota na linha cinza."
+- "Não vendo cópia inteira a estranho que acaba de descer da prancha; mostra serviço primeiro."
+
+## GRI-ORG-60 — Severino Turfa
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Turfenses · papel: lenhador de charneca · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Lenhador teimoso que corta raiz seca sob neve funda para aquecer os porões sem pagar taxa aos ocupantes.
+**Aparência:** Turfense largo e peludo de pele cor de barro escuro, dois chifres baixos escuros gastos na ponta, barba espessa cheia de gelo, casaco de lã grossa remendado e machadinha de cabo curto.
+**Ilha:** Cidadela de Espadas Geladas
+**Facção:** Sitiantes do Morro Sem Sino
+**Escola e sistema:** Parceria de Elemental Solto (mana)
+**Laços:** Divide estoque de lenha com Gerson Lenhador e vigia os fundos do vale para Natália Rebelde passar recados.
+**Voz:** Curto e rouco, fala como quem mede fôlego no frio e desconfia de qualquer uniforme novo.
+**Fonte:** criação do jogo
+- "Minha pequena labareda morna só dura enquanto sobra galho seco; se ela apaga, o inverno entra na porta."
+- "Quem usa capa preta na estrada não compra lenha, toma na marra; guarda o machado perto da cama."
+
+## GRI-ORG-61 — Clarinda Remo
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Humanos dos Grimórios · papel: barqueira de canal · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Barqueira que leva cestos de peixe entre as pontes verdes e cobra tarifa dobrada de quem cospe na água.
+**Aparência:** Humana esbelta de pele parda queimada de sol, ombros firmes, cabelo castanho em rabo baixo, túnica verde-clara curta com barra molhada e vara comprida de empurrar barco.
+**Ilha:** Átrio das Águas de Copas
+**Facção:** Patrulha das Águas Limpas
+**Escola e sistema:** Dobras de Fresta e Atalho (mana)
+**Laços:** Carrega rolos de papel para Lígia Diplomata e entrega cestos de raiz na varanda de Marta Herborista.
+**Voz:** Mansa e ligeira, canta baixo enquanto rema e dá bronca sorrindo quando o passageiro balança o casco.
+**Fonte:** criação do jogo
+- "Senta no meio da tábua que atalho curto não conserta bunda molhada no canal."
+- "Água limpa paga o almoço da vila inteira; joga lixo fora daqui antes que eu vire a canoa."
+
+## GRI-ORG-62 — Fabrício Pena
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Folhanos · papel: instrutor de voo · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Instrutor exigente que ensina recrutas a segurar corrente de vento no pátio sem derrubar telha nem cair no poço.
+**Aparência:** Folhano alto e seco de pele clara como pergaminho, orelhas chatas longas dobradas para trás, cabelos claros soltos ao vento, capa dourada curta e luvas finas de couro cinza.
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Companhia da Maré Clara
+**Escola e sistema:** Parceria de Elemental Solto (mana)
+**Laços:** Acompanha o ritmo calado de Murilo Alísio e discute horários de pátio com Heitor Jacarandá toda manhã.
+**Voz:** Seco e cortante, conta erros em silêncio e só solta elogio quando o aluno não percebe.
+**Fonte:** criação do jogo
+- "A brisa que acompanha teu braço sente medo antes de você; respira fundo ou bate de cara no muro."
+- "Calouro quer voar alto antes de pousar sem torcer o tornozelo; começa do primeiro degrau e cala a boca."
+
+## GRI-ORG-63 — Hélio Fole
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Broquinos · papel: mestre de ventilação · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Operador dos foles antigos que manda ar limpo pros fundos da mina e briga por óleo para as juntas de ferro.
+**Aparência:** Broquino troncudo de pele cor de cobre avermelhado, nariz achatado sujo de fuligem, barba curta crespa, suspensórios largos sobre camisa cinza e chave de aperto presa no peito.
+**Ilha:** Fortaleza do Diamante (Minas de Cristal)
+**Facção:** Sem esquadrão
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Passa óleo emprestado para Ramon Mineiro e conserta dobradiças nas mesas de trabalho de Sônia Geóloga.
+**Voz:** Rouco e compassado, fala no ritmo do fole e odeia gente que promete peça e some.
+**Fonte:** criação do jogo
+- "Quando a manivela pesa demais, tem gás quente subindo lá embaixo; fecha o portão antes de olhar."
+- "Sem lubrificante meu molde não segura o cano inteiro; traz latão ou respira poeira."
+
+## GRI-ORG-64 — Dalva Cipó
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Seivados · papel: guardiã de represa · ilha: Templo Submerso da Corrente · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Guardiã que trança raízes vivas nas frestas de pedra para barrar lodo grosso nas entradas do templo.
+**Aparência:** Seivada compacta de pele com veios de madeira clara nos braços, cabelo em trança grossa com conchas presas, túnica azul-clara sem manga e cinto de corda molhada.
+**Ilha:** Templo Submerso da Corrente
+**Facção:** Patrulha das Águas Limpas
+**Escola e sistema:** Sutura de Seiva e Broto (mana)
+**Laços:** Almoça peixe grelhado com Arnaldo Pescador e pede silêncio de ronda quando Válter Vigia desce as escadas.
+**Voz:** Firme e cadenciada, fala devagar e mede cada pessoa pelo barulho que faz ao pisar.
+**Fonte:** criação do jogo
+- "A rede viva só aguenta a corrente enquanto ninguém corta com facão apressado; anda pela passarela."
+- "Se a água mudar de gosto no meio da tarde, amarra o bote mais alto e dorme vestido."
+
+## GRI-ORG-65 — Anselmo Pó
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Gizenos · papel: restaurador de murais · ilha: Escarpa das Três Bibliotecas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Pintor miúdo que refaz linhas gastas de mapas de parede usando giz molhado e detesta vento em cima do andaime.
+**Aparência:** Gizeno muito magro de pele branca seca, dedos compridos encardidos de gesso e azul, óculos redondos presos por barbante, avental manchado de cal e pincel chato atrás da orelha.
+**Ilha:** Escarpa das Três Bibliotecas
+**Facção:** Sem esquadrão
+**Escola e sistema:** Risco de Chão e Repique (mana)
+**Laços:** Ajuda Maísa Diniz a copiar contornos velhos e pede pigmentos novos na bancada de Igor Zarcão.
+**Voz:** Fino e ansioso, fala sem respirar quando acha traço antigo e reclama de qualquer bateção de porta.
+**Fonte:** criação do jogo
+- "Não encosta o cotovelo na coluna que esse traço levou duas semanas de paciência pra secar."
+- "A linha azul só acende quando alguém pisa fora do lugar certo; quer testar, testa na tua bota."
+
+## GRI-ORG-66 — Ubirajara Brejo
+`original: sim · mar: North Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Turfenses · papel: catador de âncoras · ilha: Porto de Ferro Oculto · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Mergulhador de água fria que recupera correntes perdidas no fundo lodoso e vende ferro bom a preço duro.
+**Aparência:** Turfense de tronco fundo e pele cor de barro escuro, chifres baixos arredondados gastos de rocha, peito largo, calça de lã até o joelho e corda grossa enrolada em volta do ombro.
+**Ilha:** Porto de Ferro Oculto
+**Facção:** Sem esquadrão
+**Escola e sistema:** Ferro que Cala Mana (mana)
+**Laços:** Já trocou elos grossos com Cadu Rebite e guarda dívida velha de conserto com Pietro Calafate.
+**Voz:** Curto e seco, solta ar pelo nariz antes de responder e nunca abaixa preço depois que molha o corpo.
+**Fonte:** criação do jogo
+- "Ferro escuro não enferruja em água parada e ainda cala faisquinha de ladrão metido a esperto."
+- "Lá embaixo só enxergo dois palmos; se a âncora for leve demais pra meu braço, fica pro caranguejo."
+
+## GRI-ORG-67 — Rogério Moinho
+`original: sim · mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Humanos dos Grimórios · papel: moleiro de trigo · ilha: Baía do Forno Doce · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Moleiro de bigode branco que toca as pás do moinho velho e defende o preço justo da saca contra atravessadores.
+**Aparência:** Humano robusto de pele clara coberta de farinha, ombros caídos de carregar fardo, bigode farto, camisa de flanela enrolada até o cotovelo e avental pesado preso nas costas.
+**Ilha:** Baía do Forno Doce
+**Facção:** Sem esquadrão
+**Escola e sistema:** Parceria de Elemental Solto (mana)
+**Laços:** Entrega farinha cedo para Bia Doceira e ensina Gael Pinheiro a ouvir o vento antes de travar a pá.
+**Voz:** Bonachão e teimoso, ri com a barriga quando conta história velha e xinga imposto novo.
+**Fonte:** criação do jogo
+- "Meu sopro de bolso empurra a roda quando o dia fica parado, mas não faz trigo nascer no barro seco."
+- "Saca rasgada paga menos no cais; aprende a amarrar direito antes de subir na carroça."
+
+## GRI-ORG-68 — Lívia Prancheta
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Folhanos · papel: fiscal de carga · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Conferente de barco que soma fardos de pétalas secas no cais e barra mercadoria ruim antes do leilão.
+**Aparência:** Folhana enxuta de pele cor de canela seca, orelhas chatas compridas, cabelo fino preso em fita verde, colete cinza com bolsos estreitos e prancheta de madeira escura no braço.
+**Ilha:** Porto das Flores de Mana
+**Facção:** Frota Real do Trevo
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Checa recibos com Elias Corretor e reserva os melhores cestos para a banca de Heloísa Florista.
+**Voz:** Clara e apressada, lê números de cabeça sem gaguejar e não tolera mão boba perto do caixote.
+**Fonte:** criação do jogo
+- "Caixa molhada perde cheiro e vale metade; quer discutir com a balança ou vai carregar o resto?"
+- "Selando a tampa com folha dura ninguém abre no caminho; só lembra de não jogar a chave no canal."
+
+## GRI-ORG-69 — Rosália Chapa
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Broquinos · papel: forjadora de freios · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Serralheira que reforça os lemes e travas da esquadra e só entrega peça nova quando devolvem a velha inteira.
+**Aparência:** Broquina baixa e maciça de pele avermelhada, cabelo castanho crespo amarrado com tira de couro, nariz largo, avental cheio de bolsos para rebites e torquês pesado no cinto.
+**Ilha:** Rochedo da Esquadra do Casco Torto
+**Facção:** Esquadra do Casco Torto
+**Escola e sistema:** Ferro que Cala Mana (mana)
+**Laços:** Desafia Nino Estalo a não queimar os rebites novos e conserta o espelho de pulso de Vagner Azougue.
+**Voz:** Grossa e bem-humorada, chama todo marujo de mão frouxa e cobra em caldo quente quando acerta pressa.
+**Fonte:** criação do jogo
+- "Engate bem feito segura pancada de tempestade e ainda deixa feitiço de bicho mudo na primeira triscada."
+- "Não volta com o ferro torto dizendo que foi o vento; eu sei a cara de quem testou o leme no rochedo."
+
+## GRI-ORG-70 — Silvio Raiz
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Seivados · papel: plantador de batatas · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Lavrador quieto que cuida das valas baixas e reparte muda de batata com quem perdeu colheita para a geada.
+**Aparência:** Seivado fino e curvado de pele com veios de cortiça escura, barba de fiapo ralo, chapéu largo rasgado na aba, camisa crua manchada de terra preta e enxada de cabo gasto.
+**Ilha:** Vila de Hage (Campos de Batata)
+**Facção:** Sem esquadrão
+**Escola e sistema:** Sutura de Seiva e Broto (mana)
+**Laços:** Troca batata grande por pão fresco com Selma Padeira e ajuda Telmo Lavrador a arrumar cerca depois de temporal.
+**Voz:** Devagar e modesto, fala olhando pro chão úmido e solta risada tímida se elogiam o tamanho da safra.
+**Fonte:** criação do jogo
+- "Se a terra cheirar azedo, deixa ela descansar um verão inteiro antes de fincar semente."
+- "Não tem magia bonita que encha prato vazio mais rápido que braço dobrado na enxada."
+
+## GRI-ORG-71 — Olga Vela
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Gizenos · papel: fabricante de giz · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Artesã que cozinha giz duro com cinza de pinho para marcas de fuga aguentarem vento e neve grossa.
+**Aparência:** Gizena baixa de pele pálida ressecada, olhos redondos cinzentos, mãos manchadas até o pulso de pasta branca, xale de lã grossa sobre blusa preta e lata cheia de bastões curtos.
+**Ilha:** Cidadela de Espadas Geladas
+**Facção:** Sitiantes do Morro Sem Sino
+**Escola e sistema:** Risco de Chão e Repique (mana)
+**Laços:** Vende bastões escondidos para Natália Rebelde e ouve boatos das muralhas direto de Dália Escudeira.
+**Voz:** Seca e rápida, fala sem mexer muito a boca e vigia a fresta da janela enquanto embrulha o pedido.
+**Fonte:** criação do jogo
+- "Giz macio apaga na primeira nevasca e perde gente no mato; paga um pouco mais pelo cozido em forno alto."
+- "Não escreve meu nome perto do risco da porta; se o vento trouxer patrulha, cada um que se vire."
+
+## GRI-ORG-72 — Joana Barrenta
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Turfenses · papel: cavaleira de estaleiro · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Encarregada dos remendos pesados nos diques secos e brigona que bota para correr quem fura fila de doca.
+**Aparência:** Turfense larga e firme de pele cor de barro escuro, chifres baixos polidos com graxa, pelos espessos acima do tornozelo, casaco de lona verde-escuro e martelo de calafetar no cinto.
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Frota Real do Trevo
+**Escola e sistema:** Dobras de Fresta e Atalho (mana)
+**Laços:** Cobra chapas lisas de Cássio Ferreiro e deixa fardos pesados num piscar de olhos perto de Priscila Vigia.
+**Voz:** Alta e seca, manda direto no ponto sem rodeio e ri curto quando alguém reclama de calo.
+**Fonte:** criação do jogo
+- "Dobrar o ar ajuda a levar o tronco da praia até aqui, mas o prego ainda entra no braço."
+- "Quer encostar seu casco hoje? Entra na fila atrás do barco de farinha ou rema pro outro píer."
+
+## GRI-ORG-73 — Nair Folha
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Humanos dos Grimórios · papel: vendedora de tinta · ilha: Escarpa das Três Bibliotecas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Misturadora de tintas grossas que sabe quais receitas aguentam maresia sem borralhar mapas antigos.
+**Aparência:** Humana madura de pele clara sardenta, dedos sempre azuis nas unhas, cabelo preso em pano branco, avental de brim cinza cheio de vidrinhos e funil de estanho pendurado no pescoço.
+**Ilha:** Escarpa das Três Bibliotecas
+**Facção:** Sem esquadrão
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Compra frascos limpos com Moisés Caderno e discute cor de pavilhão com Nora Cavalcanti toda quarta.
+**Voz:** Prática e irônica, fala enquanto chacoalha frasco de vidro e nunca dá receita de graça.
+**Fonte:** criação do jogo
+- "Tinta barata escorre na primeira chuva e transforma recife em ilha; escolhe a cara antes de chorar no recado."
+- "Sem tampar o frasco você seca meu trabalho inteiro; paga logo que a cor certa não espera."
+
+## GRI-ORG-74 — Heitor Margem
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Folhanos · papel: guia de trilhas · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Corredor de costa que marca passagens seguras entre os bancos de areia e cobra adiantado de nobre apressado.
+**Aparência:** Folhano alto de pele cor de pergaminho claro, orelhas chatas compridas, cabelos claros bem curtos, jaqueta azul gasta, bolsa de lona cruzada e bastão comprido de madeira lisa.
+**Ilha:** Porto das Flores de Mana
+**Facção:** Sem esquadrão
+**Escola e sistema:** Dobras de Fresta e Atalho (mana)
+**Laços:** Encomenda cartas riscadas direto de Olívia Cartógrafa e avisa quando o vento muda no canal para Rômulo Aguiar.
+**Voz:** Vivo e direto, ri de quem confia só em papel velho e sempre aponta a nuvem com o bastão.
+**Fonte:** criação do jogo
+- "A areia muda de lado depois de toda tempestade; mapa parado de ano passado manda teu casco pro seco."
+- "Eu abro passagem limpa pro fardo, não pro medo; quer travessia mansa, espera o dia virar."
+
+## GRI-ORG-75 — Dinorá Estopa
+`original: sim · mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Broquinos · papel: caldeireira de porto · ilha: Baía do Forno Doce · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Consertadora de panelões de ferro e fornalhas de bordo que detesta desperdiçar comida boa por fogão rachado.
+**Aparência:** Broquina baixinha e forte de pele cor de tijolo claro, sobrancelhas escuras espessas, cabelo preso em lenço preto, avental pesado sujo de carvão e colher de solda pendurada na cintura.
+**Ilha:** Baía do Forno Doce
+**Facção:** Sem esquadrão
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Conserta as tampas do forno de Bia Doceira e já reparou tacho enorme que Lela Torresmo deixou cair no cais.
+**Voz:** Firme e bem-humorada, reclama de preguiçoso e sempre pede uma fatia de torta como parte do acerto.
+**Fonte:** criação do jogo
+- "Fundo fino racha no primeiro ensopado grande; deixa eu bater duas chapas aqui e o ferro dura outra vida."
+- "Não encosta a mão na beira que o remendo ainda tá fervendo; quem queimou dedo ontem não pagou a conta."
+
+## GRI-ORG-76 — Raimundo Seiva
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Seivados · papel: guardião de pomar · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Guardião idoso das árvores altas que afugenta caçadores de seiva rara com emboscada muda e vinha grossa.
+**Aparência:** Seivado alto e encurvado de pele marcada por veios de madeira molhada, barba longa em fibras escuras, manto marrom de lã rústica e bordão torto de raiz seca.
+**Ilha:** Floresta das Bruxas (Círculo de Seiva)
+**Facção:** Galera das Bruxas do Norte
+**Escola e sistema:** Parceria de Elemental Solto (mana)
+**Laços:** Reparte frutas maduras com Raissa Herbalista e evita o lado da torre onde Célia Modorra costuma tirar soneca.
+**Voz:** Rouco e calmo, fala quase cantando baixo e não desperdiça ameaça com quem já recuou.
+**Fonte:** criação do jogo
+- "O pequeno broto que gira no meu chapéu sente machado a léguas; deixa a ferramenta na praia antes de subir."
+- "Quem colhe sem quebrar galho sai com a cesta cheia; quem arranca tronco inteiro não acha o barco."
+
+## GRI-ORG-77 — Clarissa Pólen
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Gizenos · papel: boticária de sótão · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Preparadora de pós calmantes para febre de mar e enjoo, que vive brigando por vidro limpo e pano fervido.
+**Aparência:** Gizena miúda de pele muito pálida, olhos redondos claros atentos, pontas dos dedos brancas de pilão, túnica bege larga e saquinho de pano cheio de tampões de cortiça.
+**Ilha:** Átrio das Águas de Copas
+**Facção:** Patrulha das Águas Limpas
+**Escola e sistema:** Sutura de Seiva e Broto (mana)
+**Laços:** Divide bancada úmida com Marta Herborista e prepara chá sem cheiro forte para Cecília Basalto levar na bolsa.
+**Voz:** Lenta e zelosa, explica cada mistura duas vezes para ter certeza de que ninguém vai engolir errado.
+**Fonte:** criação do jogo
+- "Cheiro ruim não quer dizer remédio forte; toma devagar ou volta amanhã com o estômago virado."
+- "Esse pó só fecha arranhão de corda se o braço estiver limpo; água de porto não substitui água fervida."
+
+## GRI-ORG-78 — Graça Turfa
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Turfenses · papel: carregadora de carvão · ilha: Torre do Trevo Rachado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Chefe de carregadores que empurra carros de carvão pela ladeira e não deixa marinheiro beber em cima da carga.
+**Aparência:** Turfense robusta e baixa de pele cor de cobre escuro, chifres baixos arredondados com faixa de pano, braços largos cheios de pó preto, blusa curta de algodão e botas reforçadas.
+**Ilha:** Torre do Trevo Rachado
+**Facção:** Sem esquadrão
+**Escola e sistema:** Ferro que Cala Mana (mana)
+**Laços:** Chama Pietro Calafate quando uma roda emperra e compra pimenta barata com Zeca Tição nas paradas de cais.
+**Voz:** Direta e áspera, solta piada seca de trabalho pesado e bate palma para acelerar a fila.
+**Fonte:** criação do jogo
+- "Saco de carvão não anda sozinho nem espera falação; pega pela orelha e despeja no porão seco."
+- "Faisquinha perto do meu carrinho rende um banho de água fria com direito a bota voadora."
+
+## GRI-ORG-79 — Geraldo Cabo
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Humanos dos Grimórios · papel: contramestre de escolta · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Contramestre de doca que organiza escolta de navio real e discute toda manhã com os capitães das casas nobres.
+**Aparência:** Humano alto e seco de pele tostada, cabelo grisalho curto, rosto marcado por cicatriz rasa no queixo, capa curta bordada gasta, cinturão cheio de nós de corda e apito de lata.
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Casa do Espigão Fino
+**Escola e sistema:** Risco de Chão e Repique (mana)
+**Laços:** Ouve em silêncio os comandos frios de Álvaro Enseada e confere a escala noturna junto com Tiago Batedor.
+**Voz:** Seco e bem articulado, fala com calma de velho marinheiro e nunca esconde risco antes da partida.
+**Fonte:** criação do jogo
+- "O traço no convés não impede bala, só avisa quem tá fora do posto quando o barco vira."
+- "Brasão nenhum salva tripulação que não sabe dar nó direito; mostra a mão antes de assinar saída."
+
+## GRI-ORG-80 — Naborzinho Frecha
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Folhanos · papel: batedor de serra · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Mensageiro ligeiro que atravessa cristas geladas em silêncio levando pão e aviso entre as casas da resistência.
+**Aparência:** Folhano alto e finíssimo de pele cor de pergaminho pálido, orelhas chatas vermelhas do frio, cabelos finos presos sob touca escura, manto branco sujo de terra e bolsa estreita de couro no quadril.
+**Ilha:** Cidadela de Espadas Geladas
+**Facção:** Sitiantes do Morro Sem Sino
+**Escola e sistema:** Dobras de Fresta e Atalho (mana)
+**Laços:** Entrega mensagens de fuga para Natália Rebelde e evita cruzar caminho com Valério Mortágua nas estradas altas.
+**Voz:** Rápido e contido, fala quase sussurrando e confere a direção do vento antes de abrir o envelope.
+**Fonte:** criação do jogo
+- "Atalho de fresta economiza meia ladeira, mas deixa cheiro frio no ar; nunca abre perto de fogueira."
+- "Quando a patrulha dobrar o pinheiro, conta até dez e some; ninguém paga resgate por herói teimoso."
+
+## GRI-ORG-81 — Bento Roldana
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Broquinos · papel: guindasteiro de cais · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Operador do guindaste de madeira que iça sacos de adubo e briga com capitão apressado que corta corda.
+**Aparência:** Broquino baixo e muito largo de pele cor de barro queimado, barba ruiva rala, antebraços grossos marcados de corda, camisa de manga curta cinza e cinturão de couro com gancho de ferro.
+**Ilha:** Porto das Flores de Mana
+**Facção:** Sem esquadrão
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Cobra taxa de carga direto de Elias Corretor e entrega caixas delicadas na banca de Heloísa Florista.
+**Voz:** Grosso e impaciente, fala apontando o gancho e nunca desce o braço enquanto o pagamento não cai no chapéu.
+**Fonte:** criação do jogo
+- "Corda fina arrebenta quando a caixa balança; quer pressa, aluga outro cais com gente menos teimosa."
+- "O molde de madeira aguenta peso dobrado até a chuva chegar; depois disso só subo fardo pequeno."
+
+## GRI-ORG-82 — Berenice Semente
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Seivados · papel: barqueira de pântano · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Guia de canoa chata pelos braços estreitos do pântano onde barco de quilha funda sempre encalha.
+**Aparência:** Seivada alta e magra de pele com veios de cortiça clara nos ombros, cabelo longo preso em rede de linho, blusa leve azul-piscina e remo fino entalhado de raiz seca.
+**Ilha:** Átrio das Águas de Copas
+**Facção:** Patrulha das Águas Limpas
+**Escola e sistema:** Parceria de Elemental Solto (mana)
+**Laços:** Transporta recados secos para Lígia Diplomata e costuma levar cestos de folha verde até Marta Herborista.
+**Voz:** Calma e cantada, ri baixinho quando marujo forte perde o equilíbrio e nunca acelera a remada à toa.
+**Fonte:** criação do jogo
+- "A pequena rã de espuma que pousa na proa avisa quando o lodo sobe; se ela pular, para de remar."
+- "Aqui barco pesado só vira casa de peixe; deixa a carga grande no trapiche e sobe devagar."
+
+## GRI-ORG-83 — Floriano Giz
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Gizenos · papel: contador de galeria · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Contador miúdo que anota sacas de cristal nas paredes de ardósia e esconde meia saca por semana para as famílias pobres.
+**Aparência:** Gizeno baixo de ombros estreitos e pele branca fina, olhos claros apertados, dedos manchados de pó branco e ferrugem, jaqueta curta marrom e caderneta presa ao cinto por corrente fina.
+**Ilha:** Fortaleza do Diamante (Minas de Cristal)
+**Facção:** Corsários da Gema Bruta
+**Escola e sistema:** Risco de Chão e Repique (mana)
+**Laços:** Confere contas noturnas com Ramon Mineiro e entrega cópias de laudo a Sônia Geóloga quando o capataz sai.
+**Voz:** Rente e cauteloso, fala virado para o quadro de giz e tosse baixo quando alguém chega perto demais.
+**Fonte:** criação do jogo
+- "Sinal na parede fecha a conta de quem saiu da galeria; se faltar um risco, ninguém dorme esta noite."
+- "Não pergunta por que o balanço tá mais leve esta semana; eu só conto o que passa pela balança."
+
+## GRI-ORG-84 — Leonel Charco
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Turfenses · papel: pescador de lama · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Pescador de enguia nas valas alagadas que troca balde cheio por saco de trigo e xinga cobra de barro.
+**Aparência:** Turfense de ombros fundos e pele cor de barro escuro, dois chifres curtos riscados de branco, pelos grossos nas pernas, calça arregaçada e rede circular pendurada no braço direito.
+**Ilha:** Vila de Hage (Campos de Batata)
+**Facção:** Sem esquadrão
+**Escola e sistema:** Sutura de Seiva e Broto (mana)
+**Laços:** Empresta isca fresca a Otávio Barqueiro e divide almoço simples na porta de Telmo Lavrador quando chove grosso.
+**Voz:** Rouco e franco, fala mastigando talo de capim e solta humor seco sobre a pobreza da vila.
+**Fonte:** criação do jogo
+- "Enguia boa não se pega com rede de salão; espera o crepúsculo e pisa firme no barranco."
+- "O governo chama este canto de fim de mapa, mas nunca esquece o caminho na hora de cobrar imposto."
+
+## GRI-ORG-85 — Benedita Costura
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Humanos dos Grimórios · papel: remendeira de velas · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Costureira de pano grosso que cerze velas chamuscadas pelo pessoal do casarão e cobra em paz e sossego.
+**Aparência:** Humana corpulenta de pele parda, cabelo grisalho preso num pano vermelho, óculos de aro torto na ponta do nariz, avental azul escuro com agulheiro no peito e dedal gasto de latão.
+**Ilha:** Rochedo da Esquadra do Casco Torto
+**Facção:** Esquadra do Casco Torto
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Recebe pedidos atrasados de Ícaro Carpinteiro e troca fofocas de costura com Sônia Carretel no quintal.
+**Voz:** Mandona e acolhedora, xinga bagunça mas sempre deixa um bolinho quente escondido no canto da mesa.
+**Fonte:** criação do jogo
+- "Outra vela queimada de brasa boba; se voltar assim semana que vem, navega com lençol de cama."
+- "Tira a bota suja do meu pano seco antes que eu costure a barra da tua calça na cadeira."
+
+## GRI-ORG-86 — Jussara Ventania
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Folhanos · papel: correio de vela · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Mensageira que atravessa pontes altas com bolsa encerada e aposta corrida contra os barcos do canal.
+**Aparência:** Folhana magra e comprida de pele cor de canela clara, orelhas chatas largas voltadas para trás, cabelo fino esvoaçante, blusão curto azul-escuro e capa leve amarrada na cintura.
+**Ilha:** Ilha das Duas Torres
+**Facção:** Frota Real do Trevo
+**Escola e sistema:** Dobras de Fresta e Atalho (mana)
+**Laços:** Disputa entregas mais rápidas com Júlio Mensageiro e compra lanterna nova na loja de Elvira Souto.
+**Voz:** Viva e ligeira, fala ofegante como quem acabou de correr uma escada inteira e nunca perde um prazo.
+**Fonte:** criação do jogo
+- "Mala aberta no vento vira leitura grátis pros peixes; trava o fecho antes de me passar o embrulho."
+- "Se quiser recado no mesmo dia, paga em moeda inteira; fiado só levo até a metade da ponte."
+
+## GRI-ORG-87 — Américo Tranca
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Broquinos · papel: mestre de calabouço · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Chaveiro veterano que mantém ferrolhos da cidadela e abre cela em segredo para desertores passarem longe da guarda.
+**Aparência:** Broquino baixo e corpulento de pele avermelhada marcada pelo frio, barba grisalha cheia, nariz achatado, casacão preto forrado de lã e argola pesada de chaves no ombro esquerdo.
+**Ilha:** Cidadela de Espadas Geladas
+**Facção:** Três Cadeados de Gelo
+**Escola e sistema:** Ferro que Cala Mana (mana)
+**Laços:** Finge não enxergar os bilhetes que Natália Rebelde deixa no pátio e teme o olhar frio de Ademar Mortágua.
+**Voz:** Curto e arrastado, tosse para cobrir o tilintar das chaves e nunca repete aviso de fuga.
+**Fonte:** criação do jogo
+- "Ferrolho grosso segura feitiço bonito e ladrão apressado, mas não segura chaveiro com sono."
+- "A porta dos fundos range menos quando neva grosso; escolhe a hora e nunca olha pro muro."
+
+## GRI-ORG-88 — Juvenal Tronco
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Seivados · papel: carpinteiro de bosque · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Construtor de passarelas suspensas que repara pontes vivas sem derrubar galho saudável nem acordar os guardas.
+**Aparência:** Seivado alto e largo de ombros com veios grossos de madeira escura, cabelo espesso trançado com palha, colete marrom de bolso fundo e enxó curta amarrada no antebraço.
+**Ilha:** Floresta das Bruxas (Círculo de Seiva)
+**Facção:** Galera das Bruxas do Norte
+**Escola e sistema:** Sutura de Seiva e Broto (mana)
+**Laços:** Entrega frascos de seiva fresca a Camille Boticária e confere remendos da casa alta com Raissa Herbalista.
+**Voz:** Seco e paciente, fala no ritmo de quem aperta cunha de madeira e zomba de quem teme altura.
+**Fonte:** criação do jogo
+- "Passarela viva geme quando alguém corre carregando ferro demais; caminha leve que o galho agradece."
+- "Machado sem permissão perde o cabo na primeira batida; aqui só entra ferramenta de poda e mão limpa."
+
+## GRI-ORG-89 — Claudionor Breu
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Gizenos · papel: vigia de túmulo · ilha: Torre do Grimório de Capa de Chumbo Negras · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Guardião silencioso dos arquivos úmidos que limpa lápide velha e barra ladrão de livro sem perguntar bandeira.
+**Aparência:** Gizeno comprido e curvado de pele muito clara, sobrancelhas ralas, olhos cinza lisos, dedos manchados de fuligem e poeira antiga, casaco comprido cor de chumbo e vassoura curta de cerda dura.
+**Ilha:** Torre do Grimório de Capa de Chumbo Negras
+**Facção:** Sem esquadrão
+**Escola e sistema:** Ferro que Cala Mana (mana)
+**Laços:** Acompanha em silêncio o trabalho de Sâmia Escriba e troca notícias de porto com Augusto Porão uma vez por estação.
+**Voz:** Quase mudo, fala por resmungos curtos e só articula frase inteira quando alguém toca em livro trancado.
+**Fonte:** criação do jogo
+- "Poeira velha protege mais gente que espada nova; deixa quieto o que você não sabe fechar."
+- "Capa preta não é convite para entrar sem bater; passa no sol primeiro ou volta pelo mesmo barro."
+
+## GRI-ORG-90 — Raimunda Pátio
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Turfenses · papel: fiscal de praça · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Fiscal de feira que impede nobre de pegar fruta sem pagar e separa briga de recruta com empurrão de ombro.
+**Aparência:** Turfense robusta e firme de pele cor de barro escuro, chifres chatos curtos com laço vermelho gasto, cabelos negros grossos em trança curta, avental pesado sobre calça de brim e bastão curto de freixo.
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Lanças da Brasa Curta
+**Escola e sistema:** Risco de Chão e Repique (mana)
+**Laços:** Faz compras de tecido com Nídia Costureira e defende a barraca dos lavradores perto de Priscila Vigia.
+**Voz:** Alta e segura, fala sorrindo de lado mas não cede meio passo quando alguém grita brasão.
+**Fonte:** criação do jogo
+- "Moeda na mão primeiro, fruta na sacola depois; título de pai não paga cesta de maçã."
+- "Risquei a linha branca no chão da feira justamente pra marujo metido não derrubar banca inteira."
+
+## GRI-ORG-91 — Horácio Piche
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Humanos dos Grimórios · papel: calafate de cais · ilha: Torre do Trevo Rachado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Calafate grisalho que tapa furo de casco velho usando breu fervido e desconfia de qualquer barco sem nome na popa.
+**Aparência:** Humano baixo e curvado de pele bronzeada, cabelo grisalho oleoso, braços cobertos de riscos de breu seco, camiseta cinza sem manga e caldeirão pequeno de ferro junto aos pés.
+**Ilha:** Torre do Trevo Rachado
+**Facção:** Sem esquadrão
+**Escola e sistema:** Parceria de Elemental Solto (mana)
+**Laços:** Divide bancada e escova de ferro com Pietro Calafate e reclama do tempo parado com Olívia Cartógrafa.
+**Voz:** Rouco e arrastado, solta risada seca quando vê barco mal cuidado e fala sempre olhando o casco.
+**Fonte:** criação do jogo
+- "Meu pequeno bicho de piche fecha fresta fina antes do sol cair, mas casco podre precisa de madeira nova."
+- "Se não pagar pelo breu antes da maré descer, vai remar tirando água com balde até o amanhecer."
+
+## GRI-ORG-92 — Dulcineia Rolha
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Folhanos · papel: arquivista de garrafas · ilha: Escarpa das Três Bibliotecas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Guardiã das cartas lacradas em garrafa que pesca vidro perdido na arrebentação e entrega aos parentes do porto.
+**Aparência:** Folhana enxuta de pele cor de pergaminho seco, orelhas chatas compridas, cabelos claros em coque torto, avental impermeável escuro e cesto de junco forrado de pano grosso.
+**Ilha:** Escarpa das Três Bibliotecas
+**Facção:** Companhia da Maré Clara
+**Escola e sistema:** Risco de Chão e Repique (mana)
+**Laços:** Entrega mensagens molhadas para Beatriz Alencar e divide mesa de secagem com Odair Mesquita.
+**Voz:** Baixa e paciente, lê cada papel em voz serena e briga com quem rasga lacre sem verificar o destinatário.
+**Fonte:** criação do jogo
+- "Carta de náufrago não tem preço nem pressa; senta aí enquanto a tinta seca que eu te leio inteiro."
+- "Se o lacre de chão acender vermelho, o papel é aviso de perigo e não sai daqui sem assinatura."
+
+## GRI-ORG-93 — Quirino Brasa
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Broquinos · papel: forjador de correntes · ilha: Zona de Mana Grande (Mar em Ebulição) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Ferreiro de convés que forja elos grossos aguentando água quente e xinga piloto que força o leme no vapor.
+**Aparência:** Broquino compacto e forte de pele vermelho-tijolo, barba preta enrolada, ombros largos suados, jaqueta sem manga de couro pesado e corrente fina amarrada em volta do antebraço.
+**Ilha:** Zona de Mana Grande (Mar em Ebulição)
+**Facção:** Frota Real do Trevo
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Confia nas voltas de leme de Afonso Piloto e costuma apostar queda de braço com Zeca Tição no cais.
+**Voz:** Forte e seco, fala por frases curtas no meio do barulho e exige luva grossa de qualquer ajudante.
+**Fonte:** criação do jogo
+- "Sal quente come ferro fino numa travessia só; usa o elo grosso ou segura a âncora na mão."
+- "Não encosta a manga no braseiro porque não tenho tecido sobrando para pagar descuido alheio."
+
+## GRI-ORG-94 — Leonor Vime
+`original: sim · mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Seivados · papel: vendedora de chás · ilha: Baía do Forno Doce · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Erveira de feira que seca folhas doces no telhado e troca bule pronto por pão quente antes do sol baixar.
+**Aparência:** Seivada fina de pele com veios de cortiça clara, cabelo preso em trança comprida de cor de musgo, blusa creme limpa, avental azul claro e bandeja de latão cheia de potinhos.
+**Ilha:** Baía do Forno Doce
+**Facção:** Sem esquadrão
+**Escola e sistema:** Sutura de Seiva e Broto (mana)
+**Laços:** Pede farinha e mel na porta de Iolanda Bastos e entrega canecas mornas para Bia Doceira nas tardes frias.
+**Voz:** Alegre e firme, puxa papo com todo marinheiro cansado e corta reclamação de preço sem perder a simpatia.
+**Fonte:** criação do jogo
+- "Chá amargo cura barriga pesada mais depressa que conversa de bar; bebe tudo ou paga outra rodada."
+- "Folha fresca colhida depois da chuva rende duas chaleiras; só não coloca água salgada que estraga o fundo."
+
+## GRI-ORG-95 — Tibério Pálio
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Gizenos · papel: espião de porão · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Informante discreto que limpa pó atrás dos painéis da corte e vende recado curto para quem sabe pagar calado.
+**Aparência:** Gizeno franzino de ombros estreitos e pele branca, cabelos ralos claros, olhos redondos sem brilho, uniforme cinza sem emblema e espanador gasto guardado embaixo do braço.
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Esquadra do Casco Torto
+**Escola e sistema:** Dobras de Fresta e Atalho (mana)
+**Laços:** Passa avisos discretos de reunião para Gerson Betume e entrega cópias de conta antiga a Vagner Azougue.
+**Voz:** Sussurrado e seco, finge mexer no espanador enquanto fala e some antes da segunda pergunta.
+**Fonte:** criação do jogo
+- "Parede de salão fino escuta bem; paga duas moedas que te digo qual porta não tá vigiada hoje."
+- "Atalho de fresta serve pra sair cedo, não pra ganhar briga contra cinco guardas de bota nova."
+
+## GRI-ORG-96 — Jandira Lama
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Turfenses · papel: mergulhadora de rio · ilha: Templo Submerso da Corrente · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Mergulhadora que desce nas fendas da corrente atrás de concha rara e guia pescadores novos para longe do redemoinho.
+**Aparência:** Turfense compacta de tronco fundo e pele cor de barro escuro, chifres baixos arredondados gastos de sal, pelos curtos nos tornozelos, calça escura de banho e saco de rede preso à cintura.
+**Ilha:** Templo Submerso da Corrente
+**Facção:** Patrulha das Águas Limpas
+**Escola e sistema:** Parceria de Elemental Solto (mana)
+**Laços:** Checa horário da maré com Arnaldo Pescador e traz pedra solta para avaliação de Válter Vigia.
+**Voz:** Firme e bem-humorada, brinca com quem tem medo de água funda e fala rápido ao voltar à tona.
+**Fonte:** criação do jogo
+- "Quando meu peixinho claro desce pro fundo sem olhar pra trás, amarra o bote que o redemoinho vem aí."
+- "Não leva ferro pesado na cintura que corrente aqui não perdoa teimosia nem de marinheiro velho."
+
+## GRI-ORG-97 — Vicente Farinha
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Humanos dos Grimórios · papel: carregador de trigo · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Carregador de saco pesado que empurra carroça da vila até o rio e reclama de cada pedra solta na estrada.
+**Aparência:** Humano alto e ossudo de pele queimada pelo sol, ombros largos tortos, barba curta grisalha, camisa de linho manchada de terra vermelha e chapéu largo rasgado na borda.
+**Ilha:** Vila de Hage (Campos de Batata)
+**Facção:** Sem esquadrão
+**Escola e sistema:** Ferro que Cala Mana (mana)
+**Laços:** Ajuda Selma Padeira a encher o depósito e troca conversa azeda sobre imposto com Jairo Ratoeira na praça.
+**Voz:** Alto e franco, fala sacudindo poeira da calça e dá risada larga quando vê nobre escorregando no barro.
+**Fonte:** criação do jogo
+- "Meu braço não precisa de feitiço de capa limpa; carrega dois sacos morro acima e a gente conversa."
+- "Ponte ruim atrasa a safra toda; em vez de discurso na torre, traz prego grosso e pá."
+
+## GRI-ORG-98 — Adélia Papel
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Folhanos · papel: redatora de tratados · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Secretária cuidadosa que passa a limpo acordos de pesca entre ilhas e impede troca injusta de rede por fruta.
+**Aparência:** Folhana magra de pescoço comprido e pele cor de pergaminho, orelhas chatas largas com argola fina de prata, cabelos claros presos em coque, túnica verde-água e pasta de couro seca.
+**Ilha:** Átrio das Águas de Copas
+**Facção:** Patrulha das Águas Limpas
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Trabalha na mesa vizinha a Lígia Diplomata e entrega resumos claros toda tarde para Cássia Nascente.
+**Voz:** Clara e educada, mas corta qualquer enrolação de mercador com uma frase bem medida.
+**Fonte:** criação do jogo
+- "Acordo sem assinatura dupla não segura nem discussão de doca; lê o parágrafo antes de estender a mão."
+- "Barco de fora paga a mesma taxa da gente na maré cheia; não abro exceção pra bandeira nova."
+
+## GRI-ORG-99 — Osmar Picareta
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Broquinos · papel: abridor de galerias · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Escavador veterano que testa parede oca com martelo de orelha antes de deixar a turma avançar pela fenda.
+**Aparência:** Broquino baixo e forte de pele cor de tijolo escuro, barba grossa salpicada de pó branco, nariz largo achatado, capacete amassado com fivela velha e macacão cinza rasgado nos joelhos.
+**Ilha:** Fortaleza do Diamante (Minas de Cristal)
+**Facção:** Corsários da Gema Bruta
+**Escola e sistema:** Risco de Chão e Repique (mana)
+**Laços:** Divide almoço no escuro com Ramon Mineiro e alerta Breno Escriba antes dele riscar paredão solto.
+**Voz:** Grave e calmo, bate o martelo na pedra enquanto explica e não tolera risada boba no fundo do poço.
+**Fonte:** criação do jogo
+- "Rocha que responde oco não segura nem rato correndo; volta dois passos que o teto desce já já."
+- "Eu marco o chão com risco de cal; passou pra lá sem capacete, paga a própria maca."
+
+## GRI-ORG-100 — Valquíria Fruta
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Seivados · papel: colhedora de resina · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Escaladora de copa alta que recolhe resina clara para remédio e afasta marinheiros curiosos a pedrada seca.
+**Aparência:** Seivada alta e enxuta de pele com veios de cortiça escura nos pulsos, cabelo grosso em trança dupla, colete verde-musgo sem manga e bolsa de couro cheia de frasquinhos de vidro.
+**Ilha:** Floresta das Bruxas (Círculo de Seiva)
+**Facção:** Galera das Bruxas do Norte
+**Escola e sistema:** Dobras de Fresta e Atalho (mana)
+**Laços:** Vende resina filtrada para Camille Boticária e avisa quando estranho atraca perto do rio para Raissa Herbalista.
+**Voz:** Seca e ligeira, fala do alto do galho sem descer e ri curto quando alguém erra o caminho.
+**Fonte:** criação do jogo
+- "Resina só presta colhida no sereno da madrugada; volta amanhã ou leva goma velha pelo mesmo preço."
+- "Atalho de galho poupa subida, mas se olhar pra baixo tonto eu não vou te pegar no mato."
+
+## GRI-ORG-101 — Ismael Lacre
+`original: sim · mar: Inferno · cultura: Reinos de Grimórios (Black Clover) · rank: SS · raça: Gizenos · papel: vigia de fenda · ilha: Inferno (Fenda Profunda) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Escriba exilado que vigia os sinais riscados nas pedras quentes da borda e impede que livro proibido desça ainda mais.
+**Aparência:** Gizeno finíssimo de pele seca manchada de cinza escura, olhos claros fundos, mãos envolvidas em trapos úmidos contra calor, capa de couro preto sem enfeite e estilete longo de ferro.
+**Ilha:** Inferno (Fenda Profunda)
+**Facção:** Sem esquadrão
+**Escola e sistema:** Ferro que Cala Mana (mana)
+**Laços:** Corresponde-se raramente por bilhete seco com Augusto Porão e carrega advertência que Sâmia Escriba assinou anos atrás.
+**Voz:** Áspero e contido, fala devagar para poupar fôlego no ar seco e odeia pergunta sobre o fundo da fenda.
+**Fonte:** criação do jogo
+- "Aqui embaixo o calor come a tinta antes da frase secar; só fica traço que aguenta ferro e suor."
+- "Não abre folha negra perto desta borda; se o selo chiar, pega o barco e sobe sem olhar pra trás."
+
+## GRI-ORG-102 — Marilena Turfa
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Turfenses · papel: enfermeira de porão · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Cuidadora de doentes que aquece pedra em fogão baixo para feridos de fuga e esconde remédios das rondas geladas.
+**Aparência:** Turfense de tronco largo e pele cor de barro escuro, chifres baixos arredondados gastos de atrito, cabelo negro preso em lenço grosso, avental de lã manchado e bandeja de lata com panos limpos.
+**Ilha:** Cidadela de Espadas Geladas
+**Facção:** Sitiantes do Morro Sem Sino
+**Escola e sistema:** Sutura de Seiva e Broto (mana)
+**Laços:** Recebe lenha cortada por Gerson Lenhador e esconde bilhetes de cura dentro das cestas de Natália Rebelde.
+**Voz:** Firme e calma, manda deitar sem perguntar patente e não desperdiça pano nem comida com reclamação.
+**Fonte:** criação do jogo
+- "Frio mata mais depressa que lâmina torta; aquece o pé primeiro antes de pedir notícia da estrada."
+- "Aqui ninguém entra armado perto dos doentes; deixa o ferro fora da porta ou passa a noite lá fora."
+
+## GRI-ORG-103 — Renato Vigia
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Humanos dos Grimórios · papel: guarda de pátio · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Veterano cansado que guarda os portões baixos da capital e deixa lavradores entrarem cedo sem pagar taxa extra.
+**Aparência:** Humano robusto de pele clara tostada, bigode grisalho largo, uniforme azul desbotado com remendo no ombro, capa curta dobrada e lança velha apoiada na parede.
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Companhia da Maré Clara
+**Escola e sistema:** Parceria de Elemental Solto (mana)
+**Laços:** Troca turno com Tiago Batedor e compra pão doce cedo de uma prima amiga de Selma Padeira.
+**Voz:** Rouco e cansado, fala baixo perto dos capitães mas brinca com os carroceiros que conhecem seu turno.
+**Fonte:** criação do jogo
+- "O pequeno cão de fumaça ali do canto conhece quem vem trazer comida e quem vem caçar encrenca."
+- "Carroça de batata passa antes da tropa fina; afasta o cavalo que a cidade come primeiro do que desfila."
+
+## GRI-ORG-104 — Eulália Dobra
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Folhanos · papel: guia de fresta · ilha: Zona de Mana Grande (Mar em Ebulição) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Navegadora quieta que abre cortes curtos de ar entre ondas quentes para puxar botes pequenos fora do perigo.
+**Aparência:** Folhana altíssima e magra de pele cor de canela seca, orelhas chatas longas sujas de sal fino, cabelos claros curtos, capa impermeável amarela e bússola quebrada no pescoço.
+**Ilha:** Zona de Mana Grande (Mar em Ebulição)
+**Facção:** Frota Real do Trevo
+**Escola e sistema:** Dobras de Fresta e Atalho (mana)
+**Laços:** Auxilia Afonso Piloto nas entradas ruins e avisa quando o vento vira para Dora Basalto em treino de costa.
+**Voz:** Breve e segura, nunca grita mesmo no aguaceiro e aponta a onda com a mão esquerda.
+**Fonte:** criação do jogo
+- "Um atalho aberto no vapor só dura três respiros; salta logo ou fica boiando no caldo."
+- "Bússola aqui só serve pra pesar bolso; escuta o assobio da verga e segura firme o cabo."
+
+## GRI-ORG-105 — Gervásio Martelo
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Broquinos · papel: moldador de pregos · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Forjador miúdo que vende prego quadrado resistente ao vento salgado e discute o preço do carvão toda feira.
+**Aparência:** Broquino baixo e atarracado de pele avermelhada, sobrancelhas grossas grisalhas, mãos pretas de fuligem, avental de couro remendado com barbante e caixa cheia de pregos tortos.
+**Ilha:** Ilha das Duas Torres
+**Facção:** Sem esquadrão
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Conserta as travas de porta para Elvira Souto e leva pregos de balsa para Rômulo Aguiar toda quinzena.
+**Voz:** Ríspido e tagarela ao mesmo tempo, mistura reclamação de preço com elogio à madeira bem cortada.
+**Fonte:** criação do jogo
+- "Prego fino solta na primeira ventania entre as torres; paga um trocado mais e dorme sem telha voando."
+- "Não mexe na minha caixa de refugo que até ferro torto vira dobra boa na mão certa."
+
+## GRI-ORG-106 — Zenaide Orvalho
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Seivados · papel: podadora de cerca · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Jardineira das praças baixas que poda espinheiros da muralha e impede criança de arrancar muda nova.
+**Aparência:** Seivada compacta de pele com veios de cortiça clara nos braços, cabelo grosso de fibra castanha preso em lenço azul, avental manchado de seiva escura e tesoura de poda amarrada à cintura.
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Sem esquadrão
+**Escola e sistema:** Sutura de Seiva e Broto (mana)
+**Laços:** Compra luvas reforçadas com Nídia Costureira e entrega flores podadas para Cecília Basalto levar ao pátio alto.
+**Voz:** Firme e maternal, reclama do lixo que os recrutas jogam na cerca e ri quando alguém leva arranhão de galho.
+**Fonte:** criação do jogo
+- "Quem corta cerca viva fora da época mata a sombra do verão inteiro; segura esse facão."
+- "O broto novo fecha o rasgo em dois dias se tiver água limpa, não resto de sopa salgada."
+
+## GRI-ORG-107 — Baltazar Cera
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Gizenos · papel: lacrador de malotes · ilha: Escarpa das Três Bibliotecas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Oficial de cera quente que sela mapas raros e confere o carimbo de cada barco que sobe a escada da escarpa.
+**Aparência:** Gizeno fino e alto de pele alva seca, olhos claros imóveis, dedos amarelados de cera e fuligem, casaco cinza de botões escuros e sinete de bronze preso ao colarinho.
+**Ilha:** Escarpa das Três Bibliotecas
+**Facção:** Companhia da Maré Clara
+**Escola e sistema:** Risco de Chão e Repique (mana)
+**Laços:** Recebe malotes despachados por Beatriz Alencar e troca avisos de janela solta com Décio Ferraz.
+**Voz:** Seco e compassado, fala como quem dita recibo e não libera saco sem carimbo inteiro.
+**Fonte:** criação do jogo
+- "Lacre rachado significa mão curiosa no caminho; paga nova selagem ou deixa o pacote fora da sala."
+- "Meu risco no canto da mesa mostra se alguém mexeu no rolo enquanto eu fui tomar água."
+
+## GRI-ORG-108 — Izaura Poço
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Turfenses · papel: aguadeira de fortaleza · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Carregadora forte que puxa baldes da cisterna fria e só libera água de banho depois que o pessoal lava a louça.
+**Aparência:** Turfense robusta e larga de pele cor de barro escuro, dois chifres chatos riscados, pelos grossos acima das canelas, camiseta sem manga manchada de cal e balde pesado em cada mão.
+**Ilha:** Rochedo da Esquadra do Casco Torto
+**Facção:** Esquadra do Casco Torto
+**Escola e sistema:** Parceria de Elemental Solto (mana)
+**Laços:** Cobra barris limpos de Ícaro Carpinteiro e entrega água fria para Aurélio Brejo molhar as ervas do sótão.
+**Voz:** Franca e risonha, ameaça jogar balde cheio em quem desperdiça água limpa e nunca abaixa a voz.
+**Fonte:** criação do jogo
+- "Minha pequena gota viva sente poço salgado antes do cano puxar; se ela encolhe, fecha a válvula."
+- "Bagunça de mesa não se limpa sozinha; pega a escova ou lava o rosto com água da chuva."
+
+## GRI-ORG-109 — Cláudio Retalho
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Humanos dos Grimórios · papel: tapeceiro de porto · ilha: Porto das Flores de Mana · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Tapeceiro de cais que costura capas de chuva com pano reciclado e guarda segredos dos corretores de gema.
+**Aparência:** Humano baixo e curvado de pele clara sardenta, cabelo castanho crespo grisalho nas têmporas, avental largo cheio de alfinetes, calça remendada e tesoura curta presa ao pescoço por cordão.
+**Ilha:** Porto das Flores de Mana
+**Facção:** Sem esquadrão
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Empresta lonas velhas para Heloísa Florista cobrir cestos e já vendeu capote leve para Elias Corretor.
+**Voz:** Manso e observador, comenta o tempo de fora enquanto remenda e solta fofoca velha sem citar nomes.
+**Fonte:** criação do jogo
+- "Pano grosso feito de duas sobras segura aguaceiro inteiro e custa metade do tecido de salão."
+- "Gente fina reclama do cheiro de linha molhada, mas nunca dispensa costura firme na primeira tormenta."
+
+## GRI-ORG-110 — Madalena Sopra
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Folhanos · papel: vigia de nuvem · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Observadora das torres altas que lê direção de vento e toca sino curto quando temporal sobe do mar.
+**Aparência:** Folhana altíssima e esguia de pele cor de pergaminho seco, orelhas chatas compridas que vibram no vento, cabelo claro curto, capa azul-clara presa ao peito e luneta fina no bolso.
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Companhia da Maré Clara
+**Escola e sistema:** Parceria de Elemental Solto (mana)
+**Laços:** Manda sinal de chuva direto para Tiago Batedor e discute altura de mastro com Geraldo Cabo todo inverno.
+**Voz:** Calma e precisa, nunca exagera previsão e avisa uma única vez antes de fechar a escotilha.
+**Fonte:** criação do jogo
+- "A pequena pena cinza que me segue nunca mente sobre rajada; quando ela deita, amarra tudo no convés."
+- "Sino curto avisa vento forte; sino longo quer dizer que já é tarde pra reclamar do prejuízo."
+
+## GRI-ORG-111 — Eustáquio Ferro
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Broquinos · papel: revisor de trilhos · ilha: Fortaleza do Diamante (Minas de Cristal) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Revisor de carris que troca dormente podre no escuro e briga com o chefe quando tentam acelerar vagonete demais.
+**Aparência:** Broquino atarracado de braços curtos e pele vermelho-escura, barba curta grossa, ombros cheios de poeira metálica, blusão de couro sujo de graxa e alavanca comprida apoiada no ombro.
+**Ilha:** Fortaleza do Diamante (Minas de Cristal)
+**Facção:** Corsários da Gema Bruta
+**Escola e sistema:** Ferro que Cala Mana (mana)
+**Laços:** Confere as emendas do fundo com Ramon Mineiro e entrega tarugos de aço grosso para Sônia Geóloga avaliar.
+**Voz:** Grosso e pausado, fala no ritmo da picareta e nunca assina liberação de linha sem andar nela inteira.
+**Fonte:** criação do jogo
+- "Trilho frouxo joga vagonete cheio no barranco; quer perder a carga ou atrasar uma hora pra pregar direito?"
+- "A barra preta que carrego não solta faísca nem no pior atrito; segura a lanterna pra longe."
+
+## GRI-ORG-112 — Orestes Tronqueira
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Seivados · papel: guia de raízes · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Guia que conhece trilhas submersas sob musgo velho e tira barco de encalhe sem deixar rastro na margem.
+**Aparência:** Seivado alto e enxuto de pele marcada por veios de madeira clara, cabelos em mechas grossas presas com cipó, manto verde-escuro gasto e vara longa marcada com cortes de facão.
+**Ilha:** Floresta das Bruxas (Círculo de Seiva)
+**Facção:** Galera das Bruxas do Norte
+**Escola e sistema:** Dobras de Fresta e Atalho (mana)
+**Laços:** Traz amostras raras de casca úmida para Raissa Herbalista e pede conselho de rota a Célia Modorra quando a névoa fecha.
+**Voz:** Quieto e direto, responde sempre apontando o chão com a vara e odeia conversa alta perto das árvores.
+**Fonte:** criação do jogo
+- "Pisar na raiz grossa acorda o bosque inteiro; anda no rastro que abri ou paga o estrago sozinho."
+- "Um atalho curto tira o remo da lama, mas o cheiro de sal avisa quem tá esperando na curva."
+
+## GRI-ORG-113 — Virgínia Pauta
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Gizenos · papel: desenhista de plantas · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Desenhista de plantas baixas que traça linhas novas para consertar ponte velha e xinga vento que vira a folha.
+**Aparência:** Gizena miúda de pele branca seca, sobrancelhas ralas, olhos claros atentos, dedos manchados de carvão e giz, jaqueta bege com mangas dobradas e régua de madeira presa no cinto.
+**Ilha:** Ilha das Duas Torres
+**Facção:** Frota Real do Trevo
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Consulta mapas velhos com Eloi Arquivista e empresta régua limpa para Elvira Souto medir vidros de lanterna.
+**Voz:** Ligeira e perfeccionista, rabisca o ar enquanto explica e nunca aceita desenho torto em cima da mesa.
+**Fonte:** criação do jogo
+- "Se a ponte abrir meio palmo no meio, ninguém atravessa nem carregando pão; traz linha de prumo antes de pregar."
+- "Não encosta o cotovelo na tinta fresca que não tenho tarde sobrando pra refazer o canto."
+
+## GRI-ORG-114 — Expedito Barro
+`original: sim · mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Turfenses · papel: oleiro de cais · ilha: Baía do Forno Doce · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Oleiro que molda potes grossos para sal e manteiga e defende o barro da margem contra barco que raspa o barranco.
+**Aparência:** Turfense baixo e largo de pele cor de barro escuro, chifres curtos polidos, pelos grossos nas pernas, avental manchado de argila fresca e pano úmido enrolado na mão direita.
+**Ilha:** Baía do Forno Doce
+**Facção:** Sem esquadrão
+**Escola e sistema:** Risco de Chão e Repique (mana)
+**Laços:** Vende potes fundos para Bia Doceira guardar doce e troca bacias grandes por carona de barcaça com Iolanda Bastos.
+**Voz:** Calmão e irônico, fala olhando o torno girar e brinca com quem derruba pote cru no chão.
+**Fonte:** criação do jogo
+- "Barro mal batido estoura na primeira fornada; quer pote firme pra viagem longa, paga sem chorar."
+- "O risco que faço na base trava a umidade de fora, mas não salva panela que cai do convés."
+
+## GRI-ORG-115 — Clarimundo Remo
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Humanos dos Grimórios · papel: pescador de rede · ilha: Templo Submerso da Corrente · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Pescador veterano que lê o brilho da água antes da corrente mudar e ajuda barco pequeno a não rodar no canal.
+**Aparência:** Humano robusto de pele queimada pelo sal, cabelo branco curto, mãos marcadas por linha grossa de cânhamo, camisa azul rasgada na manga e cesta larga de vime no braço esquerdo.
+**Ilha:** Templo Submerso da Corrente
+**Facção:** Patrulha das Águas Limpas
+**Escola e sistema:** Parceria de Elemental Solto (mana)
+**Laços:** Sai todo amanhecer ao lado de Arnaldo Pescador e traz aviso de barco perdido direto para Válter Vigia.
+**Voz:** Rouco e sossegado, conta história de peixe grande sem mentir muito e respeita o mar calado.
+**Fonte:** criação do jogo
+- "Quando meu pequeno cisco azul sobe na água, recolhe a linha que o redemoinho não manda convite."
+- "Peixe fresco vale pouco se o casco chegar rachado; primeiro amarra direito, depois negocia o balde."
+
+## GRI-ORG-116 — Verônica Lacre
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Folhanos · papel: fiscal de contrabando · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Fiscal gelada que finge contar sacas de pele enquanto desvia remédios e livros para as famílias escondidas.
+**Aparência:** Folhana magra e alta de pele clara marcada pelo frio, orelhas chatas vermelhas, cabelos finos presos sob gorro cinza, casacão azul-escuro de botão duplo e caderno estreito no peito.
+**Ilha:** Cidadela de Espadas Geladas
+**Facção:** Três Cadeados de Gelo
+**Escola e sistema:** Risco de Chão e Repique (mana)
+**Laços:** Desvia olhos quando Natália Rebelde cruza a porta e evita sentar perto de Sabina Mortágua na cantina.
+**Voz:** Fria e curta, fala devagar para intimidar inspetor novo e nunca deixa rastro escrito do que perdoa.
+**Fonte:** criação do jogo
+- "Caixa sem carimbo paga multa dobrada ou fica trancada no depósito até a neve derreter."
+- "Se eu riscar o chão na frente da porta, ninguém sai sem mostrar o forro da capa."
+
+## GRI-ORG-117 — Anísio Malho
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Broquinos · papel: mestre de escudos · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Armeiro teimoso que bate couraças grossas para patrulha de costa e ri de quem troca proteção por bordado dourado.
+**Aparência:** Broquino corpulento de ombros caídos e pele avermelhada, barba cheia grisalha, nariz achatado, colete pesado de couro preto e martelo redondo gasto na cintura.
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Lanças da Brasa Curta
+**Escola e sistema:** Ferro que Cala Mana (mana)
+**Laços:** Bate papo de aço com Cadu Rebite no fim da tarde e entrega travas grossas para Priscila Vigia no pátio.
+**Voz:** Troante e prático, zomba de enfeite caro e elogia apenas metal bem temperado e nó firme.
+**Fonte:** criação do jogo
+- "Enfeite de ouro não segura pancada de remo; usa ferro bruto ou compra atadura adiantado."
+- "Essa chapa cala feitiço fraco no primeiro toque, mas o braço ainda dói se não segurar firme."
+
+## GRI-ORG-118 — Celina Folhagem
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Seivados · papel: vendedora de ervas · ilha: Vila de Hage (Campos de Batata) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Erveira prática que seca raízes no beiral da janela e troca chá quente por notícia de parente embarcado.
+**Aparência:** Seivada fina de ombros leves e pele com veios de cortiça clara, cabelos grossos em coque frouxo, blusa simples de algodão cru, avental verde gasto e saco de pano cheio de folhas secas.
+**Ilha:** Vila de Hage (Campos de Batata)
+**Facção:** Sem esquadrão
+**Escola e sistema:** Sutura de Seiva e Broto (mana)
+**Laços:** Busca água fresca com Otávio Barqueiro e divide banco de feira com Telmo Lavrador quando chove fino.
+**Voz:** Mansa e direta, fala devagar enquanto amarra maços de erva e não deixa fiado acumular por duas safras.
+**Fonte:** criação do jogo
+- "Chá bom esquenta peito cansado e fecha corte raso, mas não cura teimosia de quem anda descalço no frio."
+- "Anota teu nome na tábua se quiser levar hoje e pagar na volta da colheita."
+
+## GRI-ORG-119 — Policarpo Giz
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: SS · raça: Gizenos · papel: decifrador de selos · ilha: Torre do Grimório de Capa de Chumbo Negras · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Velho estudioso que compara marcas antigas de pedra e avisa desertores antes de abrirem porta selada.
+**Aparência:** Gizeno encurvado de pele muito pálida e seca, cabelos ralos brancos, olhos redondos cinzentos, mãos manchadas de fuligem preta, túnica comprida marrom e lupa gasta no bolso.
+**Ilha:** Torre do Grimório de Capa de Chumbo Negras
+**Facção:** Sem esquadrão
+**Escola e sistema:** Risco de Chão e Repique (mana)
+**Laços:** Discute linhas antigas com Sâmia Escriba e já trocou caderno velho de anotações com Ernesto Ponteiro em visita rara.
+**Voz:** Pausado e seco, para no meio da frase para escutar o corredor e nunca repete aviso duas vezes.
+**Fonte:** criação do jogo
+- "Sinal riscado em três voltas não se apaga com vassoura; se você tentar, leva a parede nas costas."
+- "Nem todo livro que sobra de incêndio merece ser lido; alguns só esperam um curioso apressado."
+
+## GRI-ORG-120 — Inácio Lamaçal
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Turfenses · papel: remador de socorro · ilha: Zona de Mana Grande (Mar em Ebulição) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Remador de bote curto que busca náufrago no meio da neblina quente e dá sermão enquanto aquece o salvo.
+**Aparência:** Turfense maciço de pele cor de barro escuro, chifres baixos arredondados gastos de rocha, pelos espessos nas pernas, casaco impermeável curto e corda grossa presa na cintura.
+**Ilha:** Zona de Mana Grande (Mar em Ebulição)
+**Facção:** Frota Real do Trevo
+**Escola e sistema:** Ferro que Cala Mana (mana)
+**Laços:** Segue o rumo aberto por Afonso Piloto e costuma beber cerveja grossa com Zeca Tição na folga.
+**Voz:** Grave e seco, xinga o mar fervendo como se fosse vizinho chato e fala pouco depois do resgate.
+**Fonte:** criação do jogo
+- "Corrente de ferro sem brilho aguenta tranco de água quente sem estourar; segura firme no cabo."
+- "Ninguém aqui pede agradecimentos; paga um prato de feijão pro remador e conserta o leme direito."
+
+## GRI-ORG-121 — Aurélia Pão
+`original: sim · mar: South Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Humanos dos Grimórios · papel: forneira de cais · ilha: Baía do Forno Doce · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Forneira que acorda no escuro para assar pão pesado de viagem que não mofa no primeiro temporal.
+**Aparência:** Humana robusta de pele morena clara, cabelo preso em pano xadrez branco, braços fortes com riscos de assadeira, avental comprido enfarinhado e pá de madeira apoiada no ombro.
+**Ilha:** Baía do Forno Doce
+**Facção:** Sem esquadrão
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Compra trigo limpo de Iolanda Bastos e guarda uma broa pequena toda tarde para Gael Pinheiro.
+**Voz:** Franca e bem-humorada, fala gritando perto do forno quente e mede honestidade pelo jeito de partir pão.
+**Fonte:** criação do jogo
+- "Pão de viagem tem de bater na mesa e fazer barulho; massa fofa vira barro verde em três dias de mar."
+- "Quer levar quentinho pro barco? Traz pano limpo porque não embrulho comida em jornal velho."
+
+## GRI-ORG-122 — Juvenalina Asa
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Folhanos · papel: sinalizadora de torre · ilha: Torre do Trevo Rachado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Vigia de altura que manda sinais de bandeira para os barcos de fora e evita encalhe no banco de pedra quebrada.
+**Aparência:** Folhana magra de pele cor de canela seca, orelhas chatas longas sujas de vento salgado, cabelos claros curtos, blusão cinza apertado no cinto e duas bandeiras vermelhas enroladas no braço.
+**Ilha:** Torre do Trevo Rachado
+**Facção:** Sem esquadrão
+**Escola e sistema:** Dobras de Fresta e Atalho (mana)
+**Laços:** Avisa quando casco ruim pede remendo para Pietro Calafate e troca avisos de vento com Olívia Cartógrafa.
+**Voz:** Cortada e segura, fala sempre olhando o horizonte e nunca repete sinal depois que o barco erra a curva.
+**Fonte:** criação do jogo
+- "Bandeira parada quer dizer mar livre; bandeira torta manda esperar longe ou raspar a barriga na laje."
+- "Atalho fino ajuda a trocar o aviso de lado, mas vento de fora não espera preguiçoso."
+
+## GRI-ORG-123 — Bartolomeu Fogo
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Broquinos · papel: forjador de lanternas · ilha: Rochedo da Esquadra do Casco Torto · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Artesão que solda gaiolas de ferro para lanternas de convés e reclama toda semana dos socos que acertam seu balcão.
+**Aparência:** Broquino baixo e peitudo de pele vermelho-tijolo, barba preta curta com fiapos brancos, mãos grossas de solda, avental chamuscado e tenaz curta pendurada no peito.
+**Ilha:** Rochedo da Esquadra do Casco Torto
+**Facção:** Esquadra do Casco Torto
+**Escola e sistema:** Parceria de Elemental Solto (mana)
+**Laços:** Faz manutenção do lampião de Ícaro Carpinteiro e entrega grades novas antes de Gerson Betume cobrar.
+**Voz:** Grosso e risonho, reclama do trabalho de todo mundo mas nunca deixa lanterna da casa apagar.
+**Fonte:** criação do jogo
+- "A pequena brasa que dorme nesta gaiola só segura vento forte se o vidro tiver limpo por dentro."
+- "Se quebrar outra lanterna em duelo bobo, vai dormir no escuro até aprender a fechar o punho."
+
+## GRI-ORG-124 — Florisbela Erva
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: B · raça: Seivados · papel: enfermeira de doca · ilha: Átrio das Águas de Copas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Enfermeira prática que seca ferida de anzol com pano limpo e briga com pescador que volta pro mar sem ponto seco.
+**Aparência:** Seivada alta de pele marcada por veios de cortiça escura, cabelo grosso amarrado com fita azul, túnica leve de linho verde e cesta de madeira cheia de ataduras fervidas.
+**Ilha:** Átrio das Águas de Copas
+**Facção:** Patrulha das Águas Limpas
+**Escola e sistema:** Sutura de Seiva e Broto (mana)
+**Laços:** Recebe raiz limpa de Marta Herborista e entrega compressas frias para Clarice Enseada depois de treino duro.
+**Voz:** Calma e mandona, explica a ferida sem drama e nunca devolve a faca antes de terminar o curativo.
+**Fonte:** criação do jogo
+- "Sal fino fecha corte de peixe pequeno, não rasgo de corda grossa; senta aí e deixa eu limpar direito."
+- "Um dia parado no trapiche custa menos que um braço inchado no meio da tempestade."
+
+## GRI-ORG-125 — Hermenegildo Pó
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Gizenos · papel: vendedor de giz · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Comerciante de giz barato para muros de treino e quadros de recruta, que sabe quais esquadrões estão em atraso.
+**Aparência:** Gizeno magro de mãos estreitas e rosto pálido, sobrancelhas quase invisíveis, olhos claros atentos, dedos cobertos de pó colorido, casaco marrom cheio de bolsos e caixa de madeira no ombro.
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Sem esquadrão
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Vende giz fino para Jairo Ratoeira quando ele aparece escondido e entrega tubos de pigmento para Igor Zarcão.
+**Voz:** Vivo e interesseiro, fala baixando a voz quando cita esquadrão grande e sempre cobra troco certo.
+**Fonte:** criação do jogo
+- "Giz colorido dura uma chuva fina só; pra treino sério leva o branco grosso cozido no forno."
+- "Não abro fiado pra recruta que acabou de levar bronca do capitão; traz moeda ou fica sem risco."
+
+## GRI-ORG-126 — Sebastiana Rio
+`original: sim · mar: East Blue · cultura: Reinos de Grimórios (Black Clover) · rank: D · raça: Turfenses · papel: barqueira de sal · ilha: Enseada da Bruma Serena · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Barqueira que traz sacos de sal seco de outras costas e conhece todos os bancos rasos escondidos pela bruma.
+**Aparência:** Turfense robusta de pele cor de barro escuro, dois chifres baixos escuros gastos na ponta, pelos espessos nos tornozelos, saia grossa dobrada na cintura e remo curto apoiado no ombro.
+**Ilha:** Enseada da Bruma Serena
+**Facção:** Sem esquadrão
+**Escola e sistema:** Dobras de Fresta e Atalho (mana)
+**Laços:** Compra vidro limpo com Elvira Souto nas passagens de costa e troca cartas velhas com Odair Mesquita.
+**Voz:** Rouca e bem-humorada, brinca com quem estranha a bruma e sempre pede ajuda para puxar a corda seca.
+**Fonte:** criação do jogo
+- "Sal molhado vira pedra e quebra faca de cozinha; cobre bem a lona antes de subir na barca."
+- "Atalho fino ajuda a pular o raso quando a maré cai, mas nunca confia demais em névoa calma."
+
+## GRI-ORG-127 — Zacarias Prego
+`original: sim · mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Humanos dos Grimórios · papel: contramestre de estaleiro · ilha: Capital do Trevo Dourado · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Velho contramestre que fiscaliza o calafeto das fragatas reais e barra lançamento de casco torto mesmo com ordem alta.
+**Aparência:** Humano alto e largo de pele tostada pelo sol, cabelo branco curto, cicatriz grossa no antebraço, jaqueta azul-escura com botões gastos e martelo de madeira preso na cinta.
+**Ilha:** Capital do Trevo Dourado
+**Facção:** Frota Real do Trevo
+**Escola e sistema:** Ferro que Cala Mana (mana)
+**Laços:** Cobra aço limpo de Cássio Ferreiro e discute conserto de amurada com Vasco Basalto toda primavera.
+**Voz:** Seco e firme, fala pouco perto de nobre e exige silêncio quando bate o martelo no casco.
+**Fonte:** criação do jogo
+- "Som oco na quilha significa água certa na primeira milha; não assino saída nem sob grito de capitão."
+- "Esse prego escuro não cede nem quando feitiço ruim esquenta a madeira em volta."
+
+## GRI-ORG-128 — Epaminondas Corda
+`original: sim · mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · rank: C · raça: Humanos dos Grimórios · papel: cordoeiro de porto · ilha: Ilha das Duas Torres · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Trançador de cabos grossos que testa resistência no ombro antes de vender e xinga quem corta corda com faca cega.
+**Aparência:** Humano compacto de pele clara curtida, braços fortes com sulcos de sisal, bigode grosso castanho, camisa sem manga encardida e rolo grande de corda no pescoço.
+**Ilha:** Ilha das Duas Torres
+**Facção:** Sem esquadrão
+**Escola e sistema:** Feitiço de Molde e Prumo (mana)
+**Laços:** Vende cabos secos para Rômulo Aguiar e entrega tiras leves de fardo para Júlio Mensageiro.
+**Voz:** Prático e resmungão, dá puxão no nó do cliente para testar e ri quando o laço desfaz fácil.
+**Fonte:** criação do jogo
+- "Corda frouxa mata tripulação em noite de aguaceiro; aprende a dar volta certa antes de pedir desconto."
+- "O molde que passo na fibra tira fiapo solto e segura mais tempo sob sal grosso."
+
+## GRI-ORG-129 — Doroteia Pólen
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: S · raça: Folhanos · papel: vigia de seiva · ilha: Floresta das Bruxas (Círculo de Seiva) · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Observadora alta que acompanha vento e cheiro de resina nas copas para detectar barco invasor ainda longe.
+**Aparência:** Folhana altíssima e fina de pele cor de pergaminho claro, orelhas chatas longas com folha seca presa atrás, cabelo fino solto, capa verde-musgo e apito curto de osso no pescoço.
+**Ilha:** Floresta das Bruxas (Círculo de Seiva)
+**Facção:** Galera das Bruxas do Norte
+**Escola e sistema:** Parceria de Elemental Solto (mana)
+**Laços:** Manda sinal curto para Raissa Herbalista e entrega recados de fronteira na oficina de Camille Boticária.
+**Voz:** Calma e fina, fala olhando pro topo das árvores e nunca deixa estranho ficar parado perto do poço.
+**Fonte:** criação do jogo
+- "Meu sopro de bolso sente cheiro de fumaça de barco antes da vela apontar na curva."
+- "Quem pede abrigo em paz entra pela trilha baixa; quem entra de facão na mão nem acha a volta."
+
+## GRI-ORG-130 — Juvenílio Mão
+`original: sim · mar: Novo Mundo · cultura: Reinos de Grimórios (Black Clover) · rank: A · raça: Broquinos · papel: ferreiro de trincheira · ilha: Cidadela de Espadas Geladas · coleção: GRIMORIOS_PERSONAGENS`
+**Papel:** Ferreiro refugiado que conserta pás, picaretas e ferros de lenha nos fundos gelados da vila sem cobrar moeda.
+**Aparência:** Broquino baixo e atarracado de pele avermelhada, barba cinzenta cheia de neve derretida, nariz largo, avental pesado de couro remendado e malho curto encostado no joelho.
+**Ilha:** Cidadela de Espadas Geladas
+**Facção:** Sitiantes do Morro Sem Sino
+**Escola e sistema:** Ferro que Cala Mana (mana)
+**Laços:** Afia machados para Gerson Lenhador e esconde lâminas retas no porão de Dália Escudeira.
+**Voz:** Baixo e bondoso, mas seca o rosto assim que escuta passo de bota armada na rua de cima.
+**Fonte:** criação do jogo
+- "Frio racha lâmina fina quando você bate em gelo duro; esquenta no pano antes de descer o golpe."
+- "O pessoal da vila já paga caro demais no inverno; minha bigorna conserta primeiro, conta depois."
