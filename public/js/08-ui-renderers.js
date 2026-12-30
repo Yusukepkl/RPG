@@ -751,11 +751,11 @@ function renderJogar() {
         </div>
       </div>
     </div>
-    ${fight ? `<div class="card uvp-fight">${fightCardHtml(fight)}</div>` : ''}
 
     <div class="uvp-play-grid">
         <div id="cena-narracao" class="card uvp-paper">
           <h2 class="sr-only">Narração</h2>
+          ${fight ? `<div class="uvp-fight">${fightCardHtml(fight)}</div>` : ''}
           ${premiseInNarration ? '' : `<p class="uvp-premise">${esc(s.premise)}</p>`}
           <div class="uvp-paper-text">
             ${firstParas.map(paraHtml).join('')}
