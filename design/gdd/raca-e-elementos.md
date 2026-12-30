@@ -4,7 +4,7 @@ Raça é corpo, não destino. Elemento é um detalhe que recompensa quem observa
 
 ## Raça
 
-A criação tem um bloco "Raça", fechado e já em Humano. Quem não quer pensar nisso não toca nele. As 55 raças vêm do códex, agrupadas por
+A criação tem um bloco "Raça", fechado e já em Humano. Quem não quer pensar nisso não toca nele. As 84 raças vêm do códex, agrupadas por
 cultura. Todas têm regra própria. Raça nova no códex entra neutra até ganhar a linha dela em `scripts/codex/racas-regras.mjs`, e o teste RE-01 avisa quais são.
 
 | Raça | Bom | Ruim |
@@ -20,7 +20,7 @@ cultura. Todas têm regra própria. Raça nova no códex entra neutra até ganha
 | Brumano | Nado, neblina, frio | Calor, golpe de fogo |
 | Casulino | Vida, escuro | Vento, convés, golpe de fogo |
 | Argilense | Vida, calor | Nado, frio, chuva, golpe de água |
-| Anilado | Observar no escuro e na neblina, enganar | Vida |
+| Anilado | Observar no escuro e na neblina | Vida |
 | Garapeno | Chuva, mata, golpe de água | Vida, calor |
 | Humano dos Atóis | Conversa e acordo | Noite, frio |
 | Nacarado | Frio, golpe de luz | Calor, enganar no sol |
@@ -35,7 +35,7 @@ cultura. Todas têm regra própria. Raça nova no códex entra neutra até ganha
 | Limalho | Vida, convés | Chuva |
 | Vadeiro | Chuva, convés | Calor, golpe de fogo |
 | Humano dos Templos | Calor e frio | Vida |
-| Verdante | Usar o lugar | Esquiva, calor |
+| Verdante | Usar o lugar | Vida, esquiva, calor |
 | Caudano | Vida, convés | Fome no mar, enganar, conversa |
 | Buziano | Vida, frio, golpe de gelo | Esquiva, calor |
 | Pulsano | Esquiva | Vida, usar o lugar, frio |
@@ -58,19 +58,50 @@ cultura. Todas têm regra própria. Raça nova no códex entra neutra até ganha
 | Dobrino | Esquiva, ruína | Frio, golpe de fogo |
 | Copino | Mata, convés, neblina | Vida |
 | Manguino | Chuva, mata, golpe de água | Vida, calor |
-| Humano das Oficinas | Usar o lugar | Calor e frio |
+| Humano das Oficinas | Usar o lugar | Vida, calor e frio |
 | Ocreno | Calor, golpe de luz | Frio, chuva, neblina |
 | Latonado | Vida | Golpe de raio, frio, convés |
 | Calcino | Vida, calor | Nado, esquiva, frio, golpe de gelo |
 | Enxertado | Escuro, convés, ruína | Vida, preço de porto |
 | Juncano | Esquiva, ruína | Vida, frio |
+| Humano das Fortalezas | Vento | Vida, noite |
+| Folino | Vida, calor | Chuva, frio, fome no mar |
+| Alveno | Frio, vento, neblina | Vida, calor |
+| Dunano | Calor | Frio, preço no North Blue |
+| Musguino | Mata | Vida, vento, calor |
+| Cornado | Vida, ruína, chuva | Nado, esquiva, conversa |
+| Humano dos Portos | Enganar no porto, neblina | Vida, noite, frio |
+| Noitino | Noite, chuva | Vida, sol forte, golpe de luz |
+| Lajino | Vida, frio | Esquiva, calor |
+| Drenano | Nado, chuva, frio, golpe de água | Vida, calor, vento |
+| Fuligino | Neblina, ruína | Vida, calor, golpe de fogo |
+| Diquense | Vida, chuva | Esquiva, fome no mar |
+| Humano dos Grimórios | Usar o lugar | Vida, calor |
+| Folhano | Vento, noite, convés | Vida, golpe de raio |
+| Broquino | Vida, convés, calor | Nado, usar o lugar, frio |
+| Seivado | Chuva, mata | Fome no mar, calor, golpe de fogo |
+| Gizeno | Escuro, enganar de noite | Vida, sol forte, frio, golpe de luz |
+| Turfense | Vida, chuva, frio | Convés, calor |
+| Humano de Runeterra | Conversa e acordo | Calor, frio, neblina |
+| Felpudo | Esquiva, mata | Vida, nado, vento |
+| Encantado | Mata, convés, escuro | Porto, golpe de fogo |
+| Guelreiro | Nado, chuva, golpe de água | Calor, vento, golpe de fogo |
+| Geadino | Frio, vento, golpe de gelo | Calor, golpe de fogo |
+| Penedão | Vida, frio | Nado, esquiva, ruína, calor, fome no mar |
+| Areano | Vida, calor, golpe de luz | Convés, frio, chuva |
+| Embainhado | Vida | Esquiva, conversa, preço de porto |
+| Fendeiro | Vida, escuro | Sol forte, conversa, golpe de luz e de fogo, preço de porto |
+| Brumoso | Noite, neblina, frio | Vida, sol forte, golpe de luz |
+| Calhau | Vida, escuro | Nado, esquiva, frio, golpe de gelo |
 
 - **Água:** quem nada bem bate 10% mais dentro d'água e traz uma comida a mais da pescaria. Quem come uma fruta afunda, seja de que raça for.
 - **O mundo:** algumas lojas cobram mais ou menos, e o preço diz o motivo. Alguns ofícios começam um passo mais perto ou mais longe, uma vez só.
   De vez em quando o porto repara no corpo do capitão.
-- **Equilíbrio medido:** 60 lutas de até 6 rodadas por raça, com as mesmas sementes. A diferença para o humano, na média da vida tirada menos a
-  perdida, vai de 3,3 pontos a menos a 3,0 a mais em cada cem. O teste RE-17 segura isso em 5. O que só vale num lugar ou num
+- **Equilíbrio medido (30/12, 84 raças):** 240 lutas de até 6 rodadas por raça, com as mesmas sementes. A diferença para o humano, na média da
+  vida tirada menos a perdida, vai de 2,2 pontos a menos a 2,5 a mais em cada cem. O teste RE-17 faz 60 lutas por raça e segura isso em 5;
+  `RE_LUTAS=240` faz a conta longa. Raça que passar de 2,5 na conta longa pede ajuste. O que só vale num lugar ou num
   tempo (mata, frio, noite) aparece pouco nessa conta; ali cada peso para em 8 pontos, e o RE-01 confere.
+- **Cuidado ao ajustar:** enganar e usar o lugar dão certo ou não por uma marca fixa, então +1 e +5 podem pesar igual. Raça com um dos dois paga em vida.
 
 ## Elementos
 
