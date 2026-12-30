@@ -47,7 +47,10 @@ export const PACOTES = {
   ...Object.fromEntries(Object.keys(VIAS).map(s => [`tecnicas_${s}`, { janela: `UVP_CODEX_TECNICAS_${s}`, listas: [`TECNICAS_${s}`] }]))
 };
 // Marcos das culturas contam o fim antes de acontecer: quem conta ao jogador é o motor (UVP_CULTURE_ENGINE).
-const SO_MESTRE = [/^mundo\/arcos-2-a-5/, /^misterios\/segredos/, /^culturas\/[^/]+\/marcos/];
+// O jornal e os cartazes são a especificação do motor (modelos com {bando}, formato dos dados): o jogador lê as notícias, não a receita.
+const SO_MESTRE = [/^mundo\/arcos-2-a-5/, /^misterios\/segredos/, /^culturas\/[^/]+\/marcos/, /^mundo\/jornal-e-cartazes/];
+// Linhas que são nota de quem escreve, não lore: a fonte de pesquisa (link de wiki) e as notas de adaptação. Ficam só no códex, fora do jogo (0.14.0).
+const SO_DO_AUTOR = /^(\*\*Fonte:\*\*|`\[adapta[çc][ãa]o\]`|\[adapta[çc][ãa]o\])/;
 const culturaNome = (s) => (CULTURAS.find(c => c[0] === s) || [])[2] || '';
 
 function walk(dir) {
@@ -132,6 +135,7 @@ export function lerCodex() {
         if (l.trim()) primeira = false;
         const pm = l.match(/^(\[mestre\] )?\*\*(.+?):\*\* (.*)$/);
         if (pm && ph.has(pm[2]) && !prosa.has(pm[2])) { prosa.set(pm[2], pm[3]); continue; }
+        if (SO_DO_AUTOR.test(l.trim())) continue;
         if (/^\[mestre\]\s*/.test(l)) gm.push(l.replace(/^\[mestre\]\s*/, ''));
         else (arquivoMestre || /^\*\*Após Marco /.test(l) ? gm : pub).push(l);
       }
@@ -153,7 +157,11 @@ export function lerCodex() {
         const mar = MARES.find(x => String(o.sea || o.regionBase || o.region || '').startsWith(x)) || ctx.mar;
         entradas.push([id, nome, cat, rel, cultura, mar, String(o.rank || o.tier || o.grade || o.baseRank || ''), col, ord]);
       } else {
-        const e = { id, nome, cat, arq: rel, cultura: ctx.cultura, mar: ctx.mar, texto: textoLivre };
+        // Cultura, mar e rank da linha de leitura quando o caminho não diz (Runeterra, fichas com rank): a busca mostra os três.
+        const doCab = (k) => ((cab.match(new RegExp(`(?:^|· |\`)${k}: ([^·\`]+)`)) || [])[1] || '').trim();
+        const e = { id, nome, cat, arq: rel, cultura: ctx.cultura || doCab('cultura'), mar: ctx.mar || MARES.find(x => doCab('mar').startsWith(x)) || '', texto: textoLivre };
+        const rank = doCab('rank');
+        if (rank) e.rank = rank;
         if (textoMestre) e.mestre = textoMestre;
         if (b.nota) e.nota = true;
         // A linha de leitura (mar, cultura, rank) só serve para montar o mapa e as técnicas: não vai para o jogo.

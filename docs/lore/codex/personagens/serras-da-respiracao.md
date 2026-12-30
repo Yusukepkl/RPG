@@ -24,9 +24,10 @@
 - Blocos de até 150 palavras feitos para a IA narradora povoar serras e vilas noturnas com rostos concretos.
 
 ## CAN-HOTARU-HAGANEZUKA — Geraldo Têmpera
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: civil · estágio: 0 · região: South Blue · coleção: NPC_BANK`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: civil · estágio: 0 · região: South Blue · coleção: NPC_BANK · raça: SER-RAC-02`
 **Papel:** Ferreiro de lâminas da serra que perde a linha com quem lasca aço bom.
 **Aparência:** Basaltino largo de meia-idade com pele cinzenta cor de pedra-pomes marcada de fuligem, cabelo preto curto e áspero sob pano amarrado na testa, avental de couro queimado sobre camisa cinza de mangas dobradas, braços pesados de martelo e tenaz sempre perto da cintura.
+**Raça:** Basaltino
 **Voz (lore nova):**
 Rank: — · Região: South Blue · Papel: Ferreiro de lâminas da serra que perde a linha com quem lasca aço bom.
 **Jeito:** Gritos curtos e possessivos sem tomar fôlego; puxa têmpera, carvão seco e zelo pelo fio.
@@ -38,9 +39,10 @@ Rank: — · Região: South Blue · Papel: Ferreiro de lâminas da serra que per
 <!-- dados: {"_col":"NPC_BANK","_ord":88,"id":"CAN-HOTARU-HAGANEZUKA","name":"Geraldo Têmpera","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ferreiro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","South Blue"]} -->
 
 ## CAN-NEZUKO-KAMADO — Rosa Serrano
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: entidade · estágio: 2 · rank: C · região: South Blue · coleção: NPC_BANK`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: entidade · estágio: 2 · rank: C · região: South Blue · coleção: NPC_BANK · raça: SER-RAC-03`
 **Papel:** Criatura amaldiçoada que recusa carne humana e protege o irmão.
 **Aparência:** Breuna jovem de pele pálida e fria, cabelos castanho-escuros lisos presos em coque baixo com fita simples de algodão, olhos claros e atentos na penumbra, lenço grosso de algodão dobrado apertado entre os dentes, casaco fechado de lã cor de vinho sobre saia longa azul-escura e botas de couro.
+**Raça:** Breuno
 **Voz (lore nova):**
 Rank: C · Região: South Blue · Papel: Criatura amaldiçoada que recusa carne humana e protege o irmão.
 **Jeito:** Não diz palavra; responde com resmungos curtos, aceno seco de cabeça e olho atento em qualquer sombra de porta.
@@ -52,9 +54,10 @@ Rank: C · Região: South Blue · Papel: Criatura amaldiçoada que recusa carne 
 <!-- dados: {"_col":"NPC_BANK","_ord":89,"id":"CAN-NEZUKO-KAMADO","name":"Rosa Serrano","aliases":[],"gender":"f","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"demônio","body":"maldito","bodyNote":"demônio","affinityId":"energia_amaldicoada","akumaType":null,"stage":2,"rank":"C","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","South Blue"]} -->
 
 ## CAN-SAKONJI-UROKODAKI — Aníbal Lajeado
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: B · região: South Blue · coleção: NPC_BANK`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: B · região: South Blue · coleção: NPC_BANK · raça: SER-RAC-04`
 **Papel:** Velho instrutor da serra que treina jovens sem casa para enfrentar a noite.
 **Aparência:** Cristeiro idoso alto e seco de pele clara curtida pelo vento da serra, ombros largos e costelas compridas, barba grisalha aparada, olhos fundos cinzentos, chapéu de palha rachado apoiado no peito por cordão, capa grossa de lã cinza-ferro sobre camisa azul-escura e cajado nodoso de madeira.
+**Raça:** Cristeiro
 **Voz (lore nova):**
 Rank: B · Região: South Blue (aposentado) · Papel: Velho instrutor da serra que treina jovens sem casa para enfrentar a noite.
 **Jeito:** Frases graves, lentas e diretas; puxa água fria descendo pedra, paciência e escolha sem volta.
@@ -66,9 +69,10 @@ Rank: B · Região: South Blue (aposentado) · Papel: Velho instrutor da serra q
 <!-- dados: {"_col":"NPC_BANK","_ord":90,"id":"CAN-SAKONJI-UROKODAKI","name":"Aníbal Lajeado","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":4,"rank":"B","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue"]} -->
 
 ## CAN-TANJIRO-KAMADO — Téo Serrano
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK · raça: SER-RAC-01`
 **Papel:** Caçador gentil de nariz afiado que corre atrás de cura para a irmã.
 **Aparência:** Humano jovem de pele morena clara e ombros firmes, cabelo castanho-escuro curto repartido de lado, olhos amendoados serenos, jaqueta abotoada de sarja azul-petróleo sobre camisa de algodão cru, cinto gasto com espada de cabo enrolado em barbante e alforje de pano nas costas.
+**Raça:** Humano das Serras
 **Voz (lore nova):**
 Rank: B · Região: South Blue · Papel: Caçador gentil de nariz afiado que corre atrás de cura para a irmã.
 **Jeito:** Fala mansa, franca e firme; puxa cheiro no vento, gente de casa e piedade sem afrouxar a guarda.
@@ -80,8 +84,9 @@ Rank: B · Região: South Blue · Papel: Caçador gentil de nariz afiado que cor
 <!-- dados: {"_col":"NPC_BANK","_ord":91,"id":"CAN-TANJIRO-KAMADO","name":"Téo Serrano","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":3,"rank":"B","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue"]} -->
 
 ## CAN-ZENITSU-AGATSUMA — Filipe Corisco
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK · raça: SER-RAC-01`
 **Aparência:** Humano magro de pele clara com sardas no nariz, cabelo castanho-claro arrepiado sobre as orelhas, ombros encolhidos e olhos arregalados, casaco longo de lã cor de areia abotoado até o pescoço sobre camisa grafite, calça escura reforçada e bainha simples de couro presa à cintura.
+**Raça:** Humano das Serras
 **Voz (lore nova):**
 Rank: B · Região: South Blue · Papel: Chorão acordado, golpe de trovão quando fecha o olho.
 **Jeito:** Fala esganiçada, apressada e dramática; puxa medo de cova e barulho miúdo que só o ouvido dele pesca.
@@ -93,9 +98,10 @@ Rank: B · Região: South Blue · Papel: Chorão acordado, golpe de trovão quan
 <!-- dados: {"_col":"NPC_BANK","_ord":92,"id":"CAN-ZENITSU-AGATSUMA","name":"Filipe Corisco","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":3,"rank":"B","regionBase":"South Blue","locId":null,"place":"","role":"Medroso acordado, relâmpago dormindo.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue"]} -->
 
 ## CAN-INOSUKE-HASHIBIRA — Guga Matagal
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: SER-RAC-06`
 **Papel:** Criado solto no mato da serra; briga com duas lâminas cheias de dente.
 **Aparência:** Brasado robusto de pele quente e bronzeada com veios avermelhados discretos nos pulsos, cabelo preto espesso sob capacete de couro cru enfeitado com chifres tortos, colete pesado de pele curtida sobre camisa marrom de linho grosso, braçadeiras gastas e duas lâminas serrilhadas nas costas.
+**Raça:** Brasado
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Criado solto no mato da serra; briga com duas lâminas cheias de dente.
 **Jeito:** Gritos tortos e nome trocado de todo mundo; puxa queda de braço, panela cheia e teimosia bruta.
@@ -107,9 +113,10 @@ Rank: B · Região: Grand Line · Papel: Criado solto no mato da serra; briga co
 <!-- dados: {"_col":"NPC_BANK","_ord":93,"id":"CAN-INOSUKE-HASHIBIRA","name":"Guga Matagal","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-KANAO-TSUYURI — Lívia Orvalho
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: SER-RAC-01`
 **Papel:** Decide qualquer escolha na sorte até aprender a falar pelo próprio querer.
 **Aparência:** Humana esguia de pele oliva clara, cabelos castanho-escuros presos em rabo lateral com tira simples de pano bege, rosto quieto e olhar parado, jaqueta curta azul-ardósia fechada sobre blusa branca de gola alta, saia comprida de sarja escura e uma pedrinha chata branca e preta no bolso.
+**Raça:** Humano das Serras
 **Voz (lore nova):**
 Rank: B · Região: Grand Line · Papel: Decide qualquer escolha na sorte até aprender a falar pelo próprio querer.
 **Jeito:** Frases curtíssimas e quase baixinhas; ritmo parado, puxando silêncio e pergunta direta.
@@ -121,9 +128,10 @@ Rank: B · Região: Grand Line · Papel: Decide qualquer escolha na sorte até a
 <!-- dados: {"_col":"NPC_BANK","_ord":94,"id":"CAN-KANAO-TSUYURI","name":"Lívia Orvalho","aliases":[],"gender":"f","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-SHINOBU-KOCHO — Emília Malva
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Médico/Boticário · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Médico/Boticário · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: SER-RAC-05`
 **Papel:** Sem braço para decepar cabeça; derruba bicho grande com mistura de erva amarga.
 **Aparência:** Cedrina miúda de pele clara levemente mosqueada em tom de musgo nos antebraços, cabelos pretos presos em trança firme atrás da nuca, sorriso polido e olhos castanhos atentos, jaleco longo branco com barra bordada em roxo discreto sobre camisa preta, bolsa de frascos com rolha e espada fina de punho estreito.
+**Raça:** Cedrino
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Sem braço para decepar cabeça; derruba bicho grande com mistura de erva amarga.
 **Jeito:** Fala mansa, educada e cheia de alfinetada; puxa remédio, raiz seca e ironia fina.
@@ -135,9 +143,10 @@ Rank: A · Região: Grand Line · Papel: Sem braço para decepar cabeça; derrub
 <!-- dados: {"_col":"NPC_BANK","_ord":95,"id":"CAN-SHINOBU-KOCHO","name":"Emília Malva","aliases":[],"gender":"f","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Boticário","crewClass":"Médico/Boticário","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","medico"]} -->
 
 ## CAN-GIYU-TOMIOKA — Renato Remanso
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: SER-RAC-01`
 **Papel:** Vigia calado da serra que jura não merecer o posto que segura.
 **Aparência:** Humano alto e contido de pele branca curtida de chuva, cabelos pretos lisos na altura da nuca presos com elástico de couro, rosto anguloso e olhar distante, capa longa impermeável cor de chumbo sobre túnica cinza-escura de gola alta, luvas secas e espada de bainha lisa.
+**Raça:** Humano das Serras
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Vigia calado da serra que jura não merecer o posto que segura.
 **Jeito:** Frases secas, curtas e diretas até demais; puxa ronda, maré calma e zero desculpa.
@@ -149,9 +158,10 @@ Rank: S · Região: Grand Line · Papel: Vigia calado da serra que jura não mer
 <!-- dados: {"_col":"NPC_BANK","_ord":96,"id":"CAN-GIYU-TOMIOKA","name":"Renato Remanso","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-KYOJURO-RENGOKU — Gonçalo Lareira
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: SER-RAC-06`
 **Papel:** Vigia caloroso da serra que segura a frente por todo mundo sem pensar duas vezes.
 **Aparência:** Brasado alto de peito largo e pele morena avermelhada quente ao toque, marcas naturais cor de brasa subindo do pescoço à clavícula, cabelo castanho-escuro grosso penteado para trás, sobrancelhas cheias, sobrecasaca marrom-telha de botões de latão sobre camisa creme e espada pesada no cinturão.
+**Raça:** Brasado
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Vigia caloroso da serra que segura a frente por todo mundo sem pensar duas vezes.
 **Jeito:** Voz alta, aberta e franca; puxa prato cheio, coragem prática e cuidado com quem não aguenta briga.
@@ -163,9 +173,10 @@ Rank: S · Região: Grand Line · Papel: Vigia caloroso da serra que segura a fr
 <!-- dados: {"_col":"NPC_BANK","_ord":97,"id":"CAN-KYOJURO-RENGOKU","name":"Gonçalo Lareira","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-TENGEN-UZUI — Sandro Repique
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: SER-RAC-01`
 **Papel:** Contramestre espalhafatoso de dois facões de abordagem.
 **Aparência:** Humano muito alto de ombros amplos e pele morena escura, cabelo castanho grisalho raspado nas laterais e preso no alto, lenço liso azul-escuro na testa, colete sem mangas de lona bordô sobre camisa cinza justa, cinturão cheio de sinetas de bronze e dois facões largos de abordagem às costas.
+**Raça:** Humano das Serras
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Contramestre espalhafatoso de dois facões de abordagem.
 **Jeito:** Fala alto como quem puxa batucada no convés; conta compasso, cobra presença e zomba de quem entra calado no porto.
@@ -177,9 +188,10 @@ Rank: S · Região: Grand Line · Papel: Contramestre espalhafatoso de dois fac�
 <!-- dados: {"_col":"NPC_BANK","_ord":98,"id":"CAN-TENGEN-UZUI","name":"Sandro Repique","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-MUICHIRO-TOKITO — Saulo Garoa
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Espadachim · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: SER-RAC-04`
 **Papel:** Espadachim jovem e distraído que corta antes de guardar o nome do alvo.
 **Aparência:** Cristeiro jovem e esguio de pele clara cor de cascalho frio, peito estreito e comprido, cabelos castanho-claros lisos cortados na altura do queixo, olhos cinzentos vagos, casaco comprido azul-névoa fechado até o colarinho sobre calça larga de lã cinza e espada leve de bainha clara.
+**Raça:** Cristeiro
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Espadachim jovem e distraído que corta antes de guardar o nome do alvo.
 **Jeito:** Frases curtas, vagas e secas; parece perdido olhando o horizonte até a lâmina fechar a conversa sem aviso.
@@ -191,8 +203,9 @@ Rank: S · Região: Grand Line · Papel: Espadachim jovem e distraído que corta
 <!-- dados: {"_col":"NPC_BANK","_ord":99,"id":"CAN-MUICHIRO-TOKITO","name":"Saulo Garoa","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-AKAZA — Nestor Tarimba
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: entidade · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: entidade · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK · raça: SER-RAC-03`
 **Aparência:** Breuno forte e compacto de pele pálida acinzentada e fria, cabelos curtos pretos raspados na nuca, pupilas largas de tom ardósia adaptadas à penumbra, cicatrizes secas nos nós dos dedos, camisa justa de algodão escuro sem gola sob colete curto de lona preta e faixas de pano nos punhos.
+**Raça:** Breuno
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Demônio lutador de mãos nuas que despreza covardia e fracos.
 **Jeito:** Fala curta e firme de veterano de ringue; respeita quem fica de pé e cospe no chão diante de quem foge ou bate em fraco.
@@ -204,9 +217,10 @@ Rank: SS · Região: Novo Mundo · Papel: Demônio lutador de mãos nuas que des
 <!-- dados: {"_col":"NPC_BANK","_ord":100,"id":"CAN-AKAZA","name":"Nestor Tarimba","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"demônio","body":"maldito","bodyNote":"demônio","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Demônio lutador que despreza os fracos.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Novo Mundo"]} -->
 
 ## CAN-GYOMEI-HIMEJIMA — Benedito Sino
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK · raça: SER-RAC-02`
 **Papel:** Guardião cego e corpulento da serra, o mais pesado entre os veteranos da vigília.
 **Aparência:** Basaltino enorme e corpulento de pele cinza-escura seca e mãos imensas, crânio raspado, olhos esbranquiçados cegos e feição calma, túnica longa de linho grosso marrom-café sob manto pesado verde-oliva abotoado no ombro, sandálias de corda reforçadas e bastão comprido de bronze.
+**Raça:** Basaltino
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Guardião cego e corpulento da serra, o mais pesado entre os veteranos da vigília.
 **Jeito:** Voz grave, compassada e serena, cheia de pena calma por quem escolhe violência barata no mar.
@@ -218,9 +232,10 @@ Rank: SS · Região: Novo Mundo · Papel: Guardião cego e corpulento da serra, 
 <!-- dados: {"_col":"NPC_BANK","_ord":101,"id":"CAN-GYOMEI-HIMEJIMA","name":"Benedito Sino","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":5,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo"]} -->
 
 ## CAN-MUZAN-KIBUTSUJI — Virgílio Lacre
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: entidade · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · tipo: entidade · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK · raça: SER-RAC-03`
 **Papel:** Primeiro demônio; circula disfarçado entre gente do porto e teme a luz do sol.
 **Aparência:** Breuno alto e seco de pele muito pálida e fria, olhos escuros de pupila larga escondidos sob aba de chapéu cinza-chumbo, cabelos pretos bem penteados para trás, casaco comprido de lã preta estilo fiscal de alfândega, gravata estreita cinza, luvas de pelica e corrente de relógio de bolso.
+**Raça:** Breuno
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Primeiro demônio; circula disfarçado entre gente do porto e teme a luz do sol.
 **Jeito:** Frases frias, secas e impacientes de cobrador de alfândega; trata qualquer atraso ou sujeira como ofensa pessoal.
@@ -232,13 +247,14 @@ Rank: SSS · Região: Novo Mundo · Papel: Primeiro demônio; circula disfarçad
 <!-- dados: {"_col":"NPC_BANK","_ord":102,"id":"CAN-MUZAN-KIBUTSUJI","name":"Virgílio Lacre","aliases":[],"gender":"m","origin":"Canônico","universe":"Demon Slayer","culture":"Serras da Respiração (Demon Slayer)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"demônio","body":"maldito","bodyNote":"demônio","affinityId":"energia_amaldicoada","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Novo Mundo"]} -->
 
 ## NPC-005 — Heitor Viana
-`cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Carpinteiro Naval/Forjador · estágio: 2 · rank: C · região: South Blue · local: LOC-004 · coleção: NPC_BANK`
+`cultura: Serras da Respiração (Demon Slayer) · tipo: combatente · classe: Carpinteiro Naval/Forjador · estágio: 2 · rank: C · região: South Blue · local: LOC-004 · coleção: NPC_BANK · raça: SER-RAC-02`
 **Papel:** Líder da Forja Livre; forja solar e fôlego de operário.
 **Aparência:** Basaltino atarracado de pele cinza-ardósia e antebraços marcados de calor antigo, cabelo curto escuro salpicado de cinza, barba cheia aparada junto ao queixo, avental grosso de raspa sobre camisa de algodão cru arregaçada, cinto de ferramentas de carpintaria naval e martelo curto de forja.
+**Raça:** Basaltino
 <!-- dados: {"_col":"NPC_BANK","_ord":166,"id":"NPC-005","name":"Heitor Viana","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"combatente","combatant":true,"classId":"carpinteiro","subclass":"Forjador","crewClass":"Carpinteiro Naval/Forjador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":2,"rank":"C","regionBase":"South Blue","locId":"LOC-004","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","carpinteiro"]} -->
 
 ## pessoa-eurico-rocha — Eurico Rocha
-`cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum)`
+`cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum) · raça: SER-RAC-01`
 ID: a definir; 70 anos; Carvoeiro de serra; Vila dos Ferreiros do Sol (South Blue); Sem poder (—)
 **Rotina:** Manhã empilha lenha no forno de barro; tarde ensaca carvão seco; noite aquece sopa; madrugada dorme com porta trancada.
 **Quer/Teme:** Entregar carvão limpo sem fumaça aos ferreiros; perder o fôlego subindo a encosta.
@@ -250,10 +266,11 @@ ID: a definir; 70 anos; Carvoeiro de serra; Vila dos Ferreiros do Sol (South Blu
 - "O sol já está baixando, capitão. Desce logo para o cais antes que o frio aperte."
 **Papel:** Carvoeiro de serra; quer entregar carvão limpo sem fumaça aos ferreiros.
 **Aparência:** Humano idoso encurvado de pele curtida de sol e poeira preta, cabelos brancos ralos sob gorro de lã gasto, mãos grandes e calosas sujas de cinza fria, camisa grossa de flanela marrom e bege, calça de brim remendada nos joelhos e botinas grossas de couro.
+**Raça:** Humano das Serras
 <!-- dados: {"_col":"WORLD_FOLK","_ord":48,"id":"PESSOA-EURICO-ROCHA","name":"Eurico Rocha","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"carvoeiro de serra","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Vila dos Ferreiros do Sol","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":70,"ageGroup":"idoso","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-fatima-bezerra — Fátima Bezerra
-`cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum)`
+`cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum) · raça: SER-RAC-05`
 ID: a definir; 43 anos; Jardineira de glicínia; Serra da Névoa de Glicínia (South Blue); Sem poder (—)
 **Rotina:** Manhã poda ramos; tarde vende mudas e sachês; noite fecha cercas; madrugada dorme com flores na janela.
 **Quer/Teme:** Manter a cerca viva fechada; praga secar as glicínias antes do inverno.
@@ -265,10 +282,11 @@ ID: a definir; 43 anos; Jardineira de glicínia; Serra da Névoa de Glicínia (S
 - "Poda errada mata o galho inteiro. Deixa que eu corto para você."
 **Papel:** Jardineira de glicínia; quer manter a cerca viva fechada.
 **Aparência:** Cedrina firme de meia-idade com pele cor de nogueira mosqueada nos antebraços, cabelos castanhos com fios grisalhos presos sob lenço lilás, mãos ágeis manchadas de terra e seiva, blusa de algodão verde-musgo de mangas dobradas, avental comprido com bolsos de sementes e tesoura curta de poda.
+**Raça:** Cedrino
 <!-- dados: {"_col":"WORLD_FOLK","_ord":49,"id":"PESSOA-FATIMA-BEZERRA","name":"Fátima Bezerra","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"jardineira de glicínia","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Serra da Névoa de Glicínia","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":43,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-caua-silveira — Cauã Silveira
-`cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum)`
+`cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum) · raça: SER-RAC-01`
 ID: a definir; 9 anos; Colhedor de pêssegos; Encosta do Pêssego Seco (South Blue); Sem poder (—)
 **Rotina:** Manhã junta frutas maduras; tarde seca fatias na esteira; noite escuta histórias do avô; madrugada dorme fundo.
 **Quer/Teme:** Assoprar uma cabaça igual aos caçadores; cair da escada do pomar.
@@ -280,10 +298,11 @@ ID: a definir; 9 anos; Colhedor de pêssegos; Encosta do Pêssego Seco (South Bl
 - "Meu avô disse que respirar fundo faz a gente subir o morro correndo sem cansar!"
 **Papel:** Colhedor de pêssegos; quer assoprar uma cabaça igual aos caçadores.
 **Aparência:** Humano menino de rosto redondo e pele parda clara cheia de sol, cabelos pretos curtos desalinhados, camisa simples de algodão ocre com mangas compridas dobradas no pulso, calça curta de brim azul remendada, sandálias firmes de couro e saco de pano gasto carregado no ombro.
+**Raça:** Humano das Serras
 <!-- dados: {"_col":"WORLD_FOLK","_ord":50,"id":"PESSOA-CAUA-SILVEIRA","name":"Cauã Silveira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"colhedor de pêssegos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Encosta do Pêssego Seco","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":9,"ageGroup":"crianca","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-jurema-brito — Jurema Brito
-`cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum)`
+`cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum) · raça: SER-RAC-01`
 ID: a definir; 39 anos; Barqueira de minério civil; Cidadela da Forja Salgada (South Blue); Sem poder (—)
 **Rotina:** Manhã embarca areia solar; tarde leva ferro pela costa; noite limpa o convés; madrugada vigia o cais.
 **Quer/Teme:** Quitar o reparo do casco; ser pega por neblina antes de atracar.
@@ -295,10 +314,11 @@ ID: a definir; 39 anos; Barqueira de minério civil; Cidadela da Forja Salgada (
 - "Depois que o sol some atrás do pico, meu barco não solta cabo por ouro nenhum."
 **Papel:** Barqueira de minério civil; quer quitar o reparo do casco.
 **Aparência:** Humana robusta de ombros fortes e pele morena queimada de mar e poeira de ferro, cabelos pretos ondulados presos em trança grossa sob chapéu de pano, jaqueta curta de lona cinza sobre camisa listrada apagada, calça de sarja resistente e botas impermeáveis gastas até o tornozelo.
+**Raça:** Humano das Serras
 <!-- dados: {"_col":"WORLD_FOLK","_ord":51,"id":"PESSOA-JUREMA-BRITO","name":"Jurema Brito","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de minério civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":"LOC-004","place":"Cidadela da Forja Salgada","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":39,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-jair-santana — Jair Santana
-`cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum)`
+`cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum) · raça: SER-RAC-01`
 ID: a definir; 16 anos; Ajudante de botica; Encosta da Chama e do Veneno (Grand Line); Respiração (est. 1, fôlego firme); Rank B
 **Rotina:** Manhã tritura flores roxas; tarde ferve pomadas; noite corre na trilha com peso; madrugada dorme tarde.
 **Quer/Teme:** Virar caçador noturno para proteger a irmã; errar a dose de um antídoto.
@@ -310,10 +330,11 @@ ID: a definir; 16 anos; Ajudante de botica; Encosta da Chama e do Veneno (Grand 
 - "Se o pulmão aguentar a subida dessa encosta sem abrir a boca, já está meio caminho andado."
 **Papel:** Ajudante de botica; quer virar caçador noturno para proteger a irmã.
 **Aparência:** Humano adolescente de corpo esguio e pele clara levemente corada de corrida na encosta, cabelos castanhos curtos com franja reta na testa, camisa fechada de algodão cinza claro de manga comprida, avental grosso de pano cru amarrado firme na cintura, calça escura simples e pilão de madeira na mão.
+**Raça:** Humano das Serras
 <!-- dados: {"_col":"WORLD_FOLK","_ord":52,"id":"PESSOA-JAIR-SANTANA","name":"Jair Santana","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de botica","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":1,"rank":"B","gift":"respira num compasso que não deixa o corpo cansar","regionBase":"Grand Line","locId":null,"place":"Encosta da Chama e do Veneno","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-tania-neves — Tânia Neves
-`cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum)`
+`cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum) · raça: SER-RAC-01`
 ID: a definir; 52 anos; Boticária de antídotos; Encosta da Chama e do Veneno (Grand Line); Sem poder (—)
 **Rotina:** Manhã confere ervas secas; tarde mistura soros contra veneno; noite anota receitas; madrugada atende feridos.
 **Quer/Teme:** Criar pomada rápida para queimaduras de fogo; faltar álcool limpo no porto.
@@ -325,10 +346,11 @@ ID: a definir; 52 anos; Boticária de antídotos; Encosta da Chama e do Veneno (
 - "Quem quebra frasco limpo na minha mesa paga o dobro na próxima ferida."
 **Papel:** Boticária de antídotos; quer criar pomada rápida para queimaduras de fogo.
 **Aparência:** Humana de porte sereno e pele trigueira com linhas finas perto dos olhos, cabelos grisalhos presos em coque baixo com grampo de madeira, óculos pequenos de aro fino no nariz, bata comprida de linho branco de gola fechada, xale cinza-claro nos ombros e mãos limpas secas em pano.
+**Raça:** Humano das Serras
 <!-- dados: {"_col":"WORLD_FOLK","_ord":53,"id":"PESSOA-TANIA-NEVES","name":"Tânia Neves","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"boticária de antídotos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":null,"place":"Encosta da Chama e do Veneno","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":52,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
 
 ## pessoa-rubens-braga — Rubens Braga
-`cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum)`
+`cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum) · raça: SER-RAC-05`
 ID: a definir; 47 anos; Piloto de barcaça de braseiro; Ilhota da Fornalha Solar (Portal do Inferno); Respiração (est. 1, calma); Rank S
 **Rotina:** Manhã carrega óleo solar; tarde abastece os postos de GL-013; noite checa lanternas; madrugada vigia o canal.
 **Quer/Teme:** Voltar inteiro para a irmã no South Blue; o braseiro do convés apagar na neblina.
@@ -340,10 +362,11 @@ ID: a definir; 47 anos; Piloto de barcaça de braseiro; Ilhota da Fornalha Solar
 - "Respirar devagar segura o medo melhor do que gritar no convés."
 **Papel:** Piloto de barcaça de braseiro; quer voltar inteiro para a irmã no South Blue.
 **Aparência:** Cedrino corpulento de meia-idade com pele cor de nogueira mosqueada marcada de sal e fumaça de braseiro, barba curta grisalha, olhos atentos estreitos, casaco pesado impermeável azul-marinho sobre blusa de lã cinza, cachecol escuro no pescoço e duas lanternas de óleo presas ao cinto.
+**Raça:** Cedrino
 <!-- dados: {"_col":"WORLD_FOLK","_ord":54,"id":"PESSOA-RUBENS-BRAGA","name":"Rubens Braga","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"piloto de barcaça de braseiro","entity":null,"body":null,"bodyNote":"","affinityId":"respiracao","akumaType":null,"stage":1,"rank":"S","gift":"respira tão calmo que o medo dos outros passa","regionBase":"Portal do Inferno","locId":null,"place":"Ilhota da Fornalha Solar","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":47,"ageGroup":"adulto","common":true,"tags":["civil","Portal do Inferno"]} -->
 
 ## pessoa-vania-magalhaes — Vânia Magalhães
-`cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum)`
+`cultura: Serras da Respiração (Demon Slayer) · fonte: lore nova (pessoa comum) · raça: SER-RAC-01`
 ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (South Blue); Sem poder (—)
 **Rotina:** Manhã molha pedras de amolar; tarde afia facas e machados; noite limpa a banca; madrugada dorme fundo.
 **Quer/Teme:** Aprender a polir aço solar um dia; lascar uma lâmina antiga de cliente.
@@ -355,10 +378,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 - "Não precisa de aço solar para cortar corda direito — só cuidado e pedra boa."
 **Papel:** Polidora de lâminas comuns; quer aprender a polir aço solar um dia.
 **Aparência:** Humana esguia de pele morena e antebraços firmes salpicados de água de pedra de amolar, cabelos castanhos lisos amarrados em rabo baixo com pano cinza, camisa de sarja bege com mangas presas acima do cotovelo, avental comprido de algodão escuro e cinto fino com pedra de rio.
+**Raça:** Humano das Serras
 <!-- dados: {"_col":"WORLD_FOLK","_ord":55,"id":"PESSOA-VANIA-MAGALHAES","name":"Vânia Magalhães","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Serras da Respiração (Demon Slayer)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"polidora de lâminas comuns","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":"LOC-004","place":"Cidadela da Forja Salgada","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":30,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->
 
 ## SER-CAN-mitsuri-kanroji — Camila Canela
-`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: S · papel: canônico · ilha: Distrito das Lanternas do Sul · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: S · papel: canônico · ilha: Distrito das Lanternas do Sul · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Distrito das Lanternas do Sul
 **Facção:** Bando das Lanternas de Cedro
@@ -368,10 +392,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Segurar um porto tranquilo onde a própria força bruta e o jeito risonho não assustem quem está por perto.
 **Laços:** Humberto Farpa (parceiro discreto), Emília Malva (aliada).
 **Aparência:** Mulher forte e corada de pele morena clara, cabelos castanhos encaracolados presos com fita azul-clara, avental de couro fino sobre blusa de linho creme, jaqueta curta bordô e lâmina maleável enrolada no cinto.
+**Raça:** Humano das Serras
 **Fonte:** criação do jogo
 
 ## SER-CAN-obanai-iguro — Humberto Farpa
-`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: S · papel: canônico · ilha: Encosta da Chama e do Veneno · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: S · papel: canônico · ilha: Encosta da Chama e do Veneno · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Encosta da Chama e do Veneno
 **Facção:** Bando das Lanternas de Cedro
@@ -381,10 +406,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Pagar a dívida velha do próprio sangue mantendo a encosta limpa até a última vigília.
 **Laços:** Camila Canela (parceira de confiança).
 **Aparência:** Homem esguio de pele trigueira, barba rala bem aparada, olhos castanhos estreitos, lenço azul-petróleo no pescoço, capa curta cinza-ardósia com fechos de cobre e apito de osso preso ao pulso.
+**Raça:** Humano das Serras
 **Fonte:** criação do jogo
 
 ## SER-CAN-sanemi-shinazugawa — Mauro Costão
-`original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: SS · papel: canônico · ilha: Vila Oculta dos Ferreiros · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: SS · papel: canônico · ilha: Vila Oculta dos Ferreiros · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Vila Oculta dos Ferreiros
 **Facção:** Bando das Lanternas de Cedro
@@ -394,10 +420,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Limpar as serras da Corte das Doze Noites Frias para que o irmão mais novo possa dormir sem trancar a janela.
 **Laços:** Cauê Costão (irmão mais novo), Benedito Sino (companheiro de vigília).
 **Aparência:** Homem largo de pele curtida de sol, cabelos castanho-escuros raspados baixo com entrada na testa, queixo quadrado, casaco grosso de lona verde-musgo fechado até a clavícula, luvas de couro sem dedos e queimadura antiga de forja no antebraço esquerdo.
+**Raça:** Humano das Serras
 **Fonte:** criação do jogo
 
 ## SER-CAN-kagaya-ubuyashiki — Américo Pomar
-`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: canônico · ilha: Mansão Borboleta das Ervas · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: canônico · ilha: Mansão Borboleta das Ervas · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Mansão Borboleta das Ervas
 **Facção:** Bando das Lanternas de Cedro
@@ -407,10 +434,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Manter os batedores da Bando das Lanternas de Cedro unidos sob o mesmo teto antes que o próprio corpo peça descanso.
 **Laços:** Veteranos e aprendizes da Bando das Lanternas de Cedro.
 **Aparência:** Homem de meia-idade com pele marcada de sol e cansaço, cabelos grisalhos curtos penteados para trás, óculos redondos de aro de cobre, túnica de algodão cru cor de palha, xale azul-índigo nos ombros e bengala simples de madeira escura.
+**Raça:** Humano das Serras
 **Fonte:** criação do jogo
 
 ## SER-CAN-tamayo — Dalva Macela
-`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: S · papel: canônico · ilha: Mansão Borboleta das Ervas · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: S · papel: canônico · ilha: Mansão Borboleta das Ervas · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Mansão Borboleta das Ervas
 **Facção:** Boticários da Folha Roxa
@@ -420,10 +448,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Fechar a fórmula que corta o mal do sangue antes de cruzar de novo com o inimigo de anos atrás.
 **Laços:** Caio Pilão (assistente leal), Emília Malva (parceira de estudos).
 **Aparência:** Mulher alta e magra de pele morena, cabelos pretos crespos presos em pano verde-sálvia, olhos castanhos calmos com olheiras de vigília, bata comprida de linho branco manchada nos punhos e bolsa de couro de boticário a tiracolo.
+**Raça:** Humano das Serras
 **Fonte:** criação do jogo
 
 ## SER-CAN-yushiro — Caio Pilão
-`original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: canônico · ilha: Capela da Lua Seca · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: canônico · ilha: Capela da Lua Seca · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Capela da Lua Seca
 **Facção:** Boticários da Folha Roxa
@@ -433,10 +462,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Garantir que nenhum curioso ou cobrador estrague o trabalho da médica na capela.
 **Laços:** Dalva Macela (lealdade fechada).
 **Aparência:** Rapaz de estatura média e ombros estreitos, cabelos ruivo-escuros desalinhados na testa, sardas discretas, olhos pretos desconfiados, jaleco curto de sarja cinza sobre camisa listrada azul e branca e cinto cheio de tubos de vidro.
+**Raça:** Humano das Serras
 **Fonte:** criação do jogo
 
 ## SER-CAN-genya-shinazugawa — Cauê Costão
-`original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: canônico · ilha: Vila Oculta dos Ferreiros · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: canônico · ilha: Vila Oculta dos Ferreiros · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Vila Oculta dos Ferreiros
 **Facção:** Bando das Lanternas de Cedro
@@ -446,10 +476,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Arrancar respeito do irmão mais velho e proteger os companheiros mesmo sem dominar a escola clássica.
 **Laços:** Mauro Costão (irmão mais velho), Téo Serrano (colega de armas).
 **Aparência:** Rapaz encorpado de pele bronzeada, cabelo castanho ondulado caído de um lado da testa, rosto largo, avental de ferreiro gasto sobre camisa preta de gola aberta e calça de lona grossa com fivela de latão.
+**Raça:** Humano das Serras
 **Fonte:** criação do jogo
 
 ## SER-CAN-sabito — Breno Talude
-`original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: canônico · ilha: Encosta do Pêssego Seco · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: canônico · ilha: Encosta do Pêssego Seco · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Encosta do Pêssego Seco
 **Facção:** Guardas da Trilha de Inverno
@@ -459,10 +490,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Endurecer os aprendizes da encosta para que voltem inteiros da primeira travessia noturna.
 **Laços:** Aníbal Lajeado (mestre), Nara Cedro (parceira de treino), Renato Remanso (velho conhecido).
 **Aparência:** Rapaz firme de pele parda clara, cabelos pretos curtos raspados atrás e mais cheios no topo, olhos claros atentos, jaqueta de pano cru de mangas arregaçadas, lenço ocre na cintura e bastão escuro de madeira gasto.
+**Raça:** Humano das Serras
 **Fonte:** criação do jogo
 
 ## SER-CAN-makomo — Nara Cedro
-`original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · papel: canônico · ilha: Encosta do Pêssego Seco · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · papel: canônico · ilha: Encosta do Pêssego Seco · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Encosta do Pêssego Seco
 **Facção:** Guardas da Trilha de Inverno
@@ -472,10 +504,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Segurar os nervos de quem se perde na névoa da encosta durante os treinos da madrugada.
 **Laços:** Aníbal Lajeado (mestre), Breno Talude (companheiro de encosta).
 **Aparência:** Jovem esguia de pele oliva, cabelo castanho-claro preso em trança única caída sobre o ombro, olhos escuros calmos, blusa azul-marinho de algodão reforçado, faixa terracota na cintura e alparcas de corda gastas.
+**Raça:** Humano das Serras
 **Fonte:** criação do jogo
 
 ## SER-CAN-yoriichi-tsugikuni — Ezequiel Grotão
-`original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: SSS · papel: canônico · ilha: Serra do Carvão Preto · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: SSS · papel: canônico · ilha: Serra do Carvão Preto · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Serra do Carvão Preto
 **Facção:** Bando das Lanternas de Cedro
@@ -485,10 +518,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Deixar a técnica limpa para os mais novos antes que outro vilarejo apague a luz na hora errada.
 **Laços:** Lázaro Grotão (irmão gêmeo), antigos carvoeiros da Serra do Carvão Preto.
 **Aparência:** Homem alto e magro de pele curtida pelo frio da serra, cabelo grisalho ralo preso com tira de couro, mãos grandes calejadas, capa de lã marrom-escuro sobre camisa bege e espada velha de bainha enrolada em corda encerada.
+**Raça:** Humano das Serras
 **Fonte:** criação do jogo
 
 ## SER-CAN-kokushibo — Lázaro Grotão
-`original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: SSS · papel: canônico · ilha: Castelo Infinito das Dobras · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: SSS · papel: canônico · ilha: Castelo Infinito das Dobras · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Castelo Infinito das Dobras
 **Facção:** Corte das Doze Noites Frias
@@ -498,10 +532,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Alcançar uma esgrima sem falha que nem o passar das marés nem o nome do irmão consigam diminuir.
 **Laços:** Ezequiel Grotão (irmão gêmeo), Virgílio Lacre (patrão).
 **Aparência:** Homem muito alto de rosto magro e pálido com cicatriz vertical no sobrolho direito, olhos fundos cinza-chumbo imóveis, cabelos pretos curtos com têmporas prateadas, sobretodo preto abotoado e luvas de couro fosco.
+**Raça:** Humano das Serras
 **Fonte:** criação do jogo
 
 ## SER-CAN-doma — Silvano Veludo
-`original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: SSS · papel: canônico · ilha: Capela da Lua Seca · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: SSS · papel: canônico · ilha: Capela da Lua Seca · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Capela da Lua Seca
 **Facção:** Corte das Doze Noites Frias
@@ -511,10 +546,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Manter gente perdida rendida e quieta dentro das paredes geladas da capela.
 **Laços:** Nestor Tarimba (rival), Emília Malva (inimiga jurada).
 **Aparência:** Homem alto de ombros largos e pele muito clara, cabelos castanho-avermelhados partidos ao meio até o maxilar, olhos verde-água parados, batina cinza-pérola com botões de madrepérola e medalhão simples de lata no peito.
+**Raça:** Humano das Serras
 **Fonte:** criação do jogo
 
 ## SER-CAN-hantengu — Genésio Beco
-`original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: SS · papel: canônico · ilha: Castelo Infinito das Dobras · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: SS · papel: canônico · ilha: Castelo Infinito das Dobras · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Castelo Infinito das Dobras
 **Facção:** Corte das Doze Noites Frias
@@ -524,10 +560,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Escapar de qualquer cobrança noturna escondido atrás dos próprios disfarces de medo e raiva.
 **Laços:** Virgílio Lacre (dono da dívida).
 **Aparência:** Velho baixo e seco de ombros caídos, gorro de lã puído até as orelhas, barba fina grisalha malfeita, nariz afilado, casacão marrom largo até os joelhos e molho de chaves enferrujadas preso ao cinto.
+**Raça:** Humano das Serras
 **Fonte:** criação do jogo
 
 ## SER-CAN-gyokko — Eustáquio Caco
-`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: SS · papel: canônico · ilha: Pântano das Luas Altas · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: SS · papel: canônico · ilha: Pântano das Luas Altas · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-05`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Pântano das Luas Altas
 **Facção:** Corte das Doze Noites Frias
@@ -537,10 +574,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Invadir oficinas e constranger ferreiros humildes para provar a própria arte torta.
 **Laços:** Geraldo Têmpera (ferreiro que vive provocando).
 **Aparência:** Homem magricela e comprido de pele cinza-oliva manchada de musgo, dedos finos sujos de verniz escuro, cabelo oleoso nas têmporas, avental de oleiro endurecido de lodo e baú de vime úmido às costas cheio de cacos de barro.
+**Raça:** Cedrino
 **Fonte:** criação do jogo
 
 ## SER-CAN-gyutaro — Lino Trapiche
-`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: SS · papel: canônico · ilha: Distrito das Lanternas do Sul · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: SS · papel: canônico · ilha: Distrito das Lanternas do Sul · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Distrito das Lanternas do Sul
 **Facção:** Corte das Doze Noites Frias
@@ -550,10 +588,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Defender a irmã mais nova a qualquer custo contra o desprezo das casas ricas do porto.
 **Laços:** Soraia Trapiche (irmã mais nova).
 **Aparência:** Homem magro de ombros tortos e pele amarelada, cabelos castanho-claros despenteados nos ombros, camisa suja de estopa aberta na gola, colete gasto sem botões e dois ganchos de estiva sob casaco de chuva.
+**Raça:** Humano das Serras
 **Fonte:** criação do jogo
 
 ## SER-CAN-daki — Soraia Trapiche
-`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: S · papel: canônico · ilha: Distrito das Lanternas do Sul · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: S · papel: canônico · ilha: Distrito das Lanternas do Sul · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Distrito das Lanternas do Sul
 **Facção:** Corte das Doze Noites Frias
@@ -563,10 +602,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Comandar os salões do sul mantendo o irmão por perto nos fundos da rua.
 **Laços:** Lino Trapiche (irmão mais velho).
 **Aparência:** Mulher jovem de rosto anguloso e olhar frio, cabelos ondulados cor de cobre presos com pente de osso, vestido comprido de veludo azul-petróleo com gola de renda branca e sombrinha de papel encerado.
+**Raça:** Humano das Serras
 **Fonte:** criação do jogo
 
 ## SER-CAN-enmu — Adão Dormente
-`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: canônico · ilha: Estação do Trem de Ferro · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: canônico · ilha: Estação do Trem de Ferro · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Estação do Trem de Ferro
 **Facção:** Corte das Doze Noites Frias
@@ -576,10 +616,11 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Prender viajantes sonolentos nos vagões da noite sem levantar suspeita na plataforma.
 **Laços:** Virgílio Lacre (chefe oculto).
 **Aparência:** Homem jovem de ombros finos, pele clara com sardas pálidas, cabelos loiro-acinzentados curtos partidos de lado, boné ferroviário azul-escuro, túnica de fiscal marrom-café cheia de bilhetes perfurados e luvas amareladas.
+**Raça:** Humano das Serras
 **Fonte:** criação do jogo
 
 ## SER-CAN-rui — Ciro Novelo
-`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: canônico · ilha: Monte Natagumo (Matas da Teia) · coleção: SERRAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: canônico · ilha: Monte Natagumo (Matas da Teia) · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Monte Natagumo (Matas da Teia)
 **Facção:** Corte das Doze Noites Frias
@@ -589,311 +630,343 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 **Objetivo:** Costurar uma família inteira na marra mesmo perdendo o sentido de quem fica por vontade própria.
 **Laços:** Téo Serrano e Rosa Serrano (rivais na mata).
 **Aparência:** Garoto mirrado de pele morena pálida, cabelo castanho liso cortado reto acima das orelhas, olhos pretos fundos, casaco grosso cinza-claro abotoado até o queixo, botas de barro e luvas de linha com carretéis no pulso.
+**Raça:** Humano das Serras
 **Fonte:** criação do jogo
 
 ## SER-ORG-01 — Nivaldo Carvoeiro
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · papel: original · ilha: Serra do Carvão Preto · coleção: SERRAS_PERSONAGENS`
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · papel: original · ilha: Serra do Carvão Preto · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Serra do Carvão Preto
 **Facção:** Fornos da Ladeira Preta
 **Via e sistema:** Nenhuma (civil) (respiracao)
 **Voz:** Acorda cedo acendendo o forno e conta casos antigos enquanto separa lenha boa.
 **Aparência:** Homem robusto de pele queimada pelo calor, barba rala grisalha, lenço cinza na testa e quimono escuro remendado, segurando pá curta diante de cesto alto de carvão e fumaça branca na encosta.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-02 — Catarina Lenhadora
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · papel: original · ilha: Serra do Carvão Preto · coleção: SERRAS_PERSONAGENS`
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · papel: original · ilha: Serra do Carvão Preto · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Serra do Carvão Preto
 **Facção:** Fornos da Ladeira Preta
 **Via e sistema:** Nenhuma (civil) (respiracao)
 **Voz:** Puxa lenha seca antes da chuva cair e protege os idosos da vila no inverno.
 **Aparência:** Mulher forte de pele parda, cabelos castanhos amarrados em pano verde, camisa grossa arregaçada e botas gastas, apoiando machadinha junto a pilha de toras protegidas sob lona escura na serra.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-03 — Teodoro Forjador
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: original · ilha: Vila dos Ferreiros do Sol · coleção: SERRAS_PERSONAGENS`
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: original · ilha: Vila dos Ferreiros do Sol · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Vila dos Ferreiros do Sol
 **Facção:** Martelos da Rocha Quente
 **Via e sistema:** Nenhuma (civil) (respiracao)
 **Voz:** Resmunga contra novatos que batem espada em pedra e ama som limpo de bigorna.
 **Aparência:** Homem maduro de pele bronzeada, máscara divertida de barro empurrada no alto da testa, avental de couro grosso escuro e braços firmes segurando martelo junto ao braseiro aceso da oficina.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-04 — Aparecida Pomareira
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · papel: original · ilha: Encosta do Pêssego Seco · coleção: SERRAS_PERSONAGENS`
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · papel: original · ilha: Encosta do Pêssego Seco · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Encosta do Pêssego Seco
 **Facção:** Sem bando
 **Via e sistema:** Nenhuma (civil) (respiracao)
 **Voz:** Seca pêssegos sob sol manso e sempre guarda uma fruta boa para viajante cortês.
 **Aparência:** Idosa simpática de pele clara sardenta, cabelos brancos presos sob lenço amarelo, avental simples claro sobre vestido azul gasto, segurando bandeja larga de frutas secas diante de pomar ensolarado.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-05 — Marcelo Chaleiro
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · papel: original · ilha: Serra do Carvão Preto · coleção: SERRAS_PERSONAGENS`
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · papel: original · ilha: Serra do Carvão Preto · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Serra do Carvão Preto
 **Facção:** Fornos da Ladeira Preta
 **Via e sistema:** Nenhuma (civil) (respiracao)
 **Voz:** Aquece chá grosso em chaleira velha dividindo calor em noites de nevasca.
 **Aparência:** Homem magro de pele clara rosada, bigode grisalho curto, casaco grosso marrom remendado e olhar tranquilo, apoiando bule escuro de ferro diante de fogão baixo de pedra em cabana rústica.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-06 — Iara Florista
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · papel: original · ilha: Serra da Névoa de Glicínia · coleção: SERRAS_PERSONAGENS`
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · papel: original · ilha: Serra da Névoa de Glicínia · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Serra da Névoa de Glicínia
 **Facção:** Guardas da Trilha de Inverno
 **Via e sistema:** Passo de Cerração Baixa (respiracao)
 **Voz:** Cuida dos ramos roxos na subida e orienta recrutas calados a respirar devagar.
 **Aparência:** Mulher serena de pele morena clara, cabelos pretos presos em coque com flor roxa discreta, quimono lilás simples bem ajustado e tesoura de poda erguida junto a arcos floridos.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-07 — Flávio Guia
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · papel: original · ilha: Monte Fujikasane Florido · coleção: SERRAS_PERSONAGENS`
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · papel: original · ilha: Monte Fujikasane Florido · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Monte Fujikasane Florido
 **Facção:** Patrulha de Fujikasane
 **Via e sistema:** Nenhuma (civil) (respiracao)
 **Voz:** Sabe onde cada lanterna falha no vento e acompanha candidatos até o primeiro portão.
 **Aparência:** Rapaz ágil de pele clara, cabelo castanho curto, uniforme cinza leve com faixa clara e botas firmes, carregando lanterna de papel apagada em vara curta diante de escada de pedra.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-08 — Terezinha Costureira
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · papel: original · ilha: Vila dos Ferreiros do Sol · coleção: SERRAS_PERSONAGENS`
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · papel: original · ilha: Vila dos Ferreiros do Sol · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Vila dos Ferreiros do Sol
 **Facção:** Sem bando
 **Via e sistema:** Nenhuma (civil) (respiracao)
 **Voz:** Conserta haoris xadrezes rasgados nas trilhas reclamando sempre da pressa dos jovens.
 **Aparência:** Senhora calma de pele parda, cabelos grisalhos em trança baixa, óculos pequenos e expressão gentil, costurando pano escuro cheio de linhas no colo junto a banco simples sob varanda.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-09 — Sandro Minerador
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: original · ilha: Ilha da Fornalha do Fogo Frio · coleção: SERRAS_PERSONAGENS`
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: original · ilha: Ilha da Fornalha do Fogo Frio · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Ilha da Fornalha do Fogo Frio
 **Facção:** Martelos da Rocha Quente
 **Via e sistema:** Nenhuma (civil) (respiracao)
 **Voz:** Bate o martelinho na rocha quente procurando grãos brilhantes de areia solar.
 **Aparência:** Homem largo de pele retinta, braços marcados por cinza, gorro simples escuro e avental grosso manchado, segurando pequeno saco de couro com minério diante de barranco vulcânico cinzento.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-10 — Helena Ervanária
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · papel: original · ilha: Serra da Névoa de Glicínia · coleção: SERRAS_PERSONAGENS`
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · papel: original · ilha: Serra da Névoa de Glicínia · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Serra da Névoa de Glicínia
 **Facção:** Boticários da Folha Roxa
 **Via e sistema:** Agulhada de Seiva Amarga (respiracao)
 **Voz:** Separa pétalas claras e escuras com cuidado para nunca confundir o chá do remédio.
 **Aparência:** Mulher jovem de pele clara, cabelos castanho-claros presos por fita lilás, vestido simples branco sob avental escuro e sorriso calmo, acomodando cesto cheio de flores frescas na entrada da horta.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-11 — Vando Ferreiro
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: original · ilha: Vila Oculta dos Ferreiros · coleção: SERRAS_PERSONAGENS`
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: original · ilha: Vila Oculta dos Ferreiros · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Vila Oculta dos Ferreiros
 **Facção:** Martelos da Rocha Quente
 **Via e sistema:** Golpe de Fornalha Alta (respiracao)
 **Voz:** Peneira minério solar em silêncio absoluto sabendo bem quando alguém trocou o lote.
 **Aparência:** Homem alto de pele bronzeada, cabelo escuro preso em rabo curto, máscara oval clara levantada de lado no rosto e braços musculosos firmes agitando peneira fina sob luz aberta.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-12 — Rosa Parteira
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · papel: original · ilha: Vale da Neve Alta · coleção: SERRAS_PERSONAGENS`
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · papel: original · ilha: Vale da Neve Alta · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Vale da Neve Alta
 **Facção:** Sem bando
 **Via e sistema:** Nenhuma (civil) (respiracao)
 **Voz:** Enfrenta vento frio de madrugada para atender cabanas isoladas nas serras.
 **Aparência:** Mulher madura de pele clara, rosto firme rosado pelo frio, xale grosso cinza sobre vestido azul escuro bem fechado e bolsa simples de pano ao braço junto a pinheiros nevados.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-13 — Mário Coletor
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: original · ilha: Caverna da Glicínia Negra · coleção: SERRAS_PERSONAGENS`
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: original · ilha: Caverna da Glicínia Negra · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Caverna da Glicínia Negra
 **Facção:** Boticários da Folha Roxa
 **Via e sistema:** Agulhada de Seiva Amarga (respiracao)
 **Voz:** Molha o pano do rosto antes de descer na gruta sabendo que pressa mata ali.
 **Aparência:** Homem magro de pele oliva, cabelos escuros curtos, máscara úmida clara presa no pescoço, casaco cinza reforçado com bolsos e corda firme enrolada no ombro diante de entrada rochosa.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-14 — Denise Barqueira
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · papel: original · ilha: Vila dos Ferreiros do Sol · coleção: SERRAS_PERSONAGENS`
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · papel: original · ilha: Vila dos Ferreiros do Sol · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Vila dos Ferreiros do Sol
 **Facção:** Frota dos Ferreiros
 **Via e sistema:** Nenhuma (civil) (respiracao)
 **Voz:** Conduz o bote vendado na neblina para manter oculta a entrada das oficinas.
 **Aparência:** Mulher atlética de pele parda, cabelos pretos presos em coque baixo, capa impermeável cinza fechada no peito e olhar atento, segurando remo firme junto à amurada do barco na névoa.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-15 — Osvaldo Instrutor
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: original · ilha: Encosta do Pêssego Seco · coleção: SERRAS_PERSONAGENS`
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: original · ilha: Encosta do Pêssego Seco · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Encosta do Pêssego Seco
 **Facção:** Guardas da Trilha de Inverno
 **Via e sistema:** Cadência de Enchente Mansa (respiracao)
 **Voz:** Corrige base e ombro com vara de bambu sem nunca humilhar aprendiz teimoso.
 **Aparência:** Homem idoso firme de pele curtida, barba branca aparada, quimono azul-acinzentado com mangas presas e postura reta, apoiando espada de madeira sobre o ombro no pátio aberto.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-16 — Yolanda Estalajadeira
-`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: C · papel: original · ilha: Distrito das Lanternas do Sul · coleção: SERRAS_PERSONAGENS`
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: C · papel: original · ilha: Distrito das Lanternas do Sul · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Distrito das Lanternas do Sul
 **Facção:** Galeota das Lanternas
 **Via e sistema:** Nenhuma (civil) (respiracao)
 **Voz:** Serve bolinhos quentes com sorriso aberto e nota na hora cliente estranho.
 **Aparência:** Mulher elegante de pele clara, cabelos pretos presos com presilha vermelha, quimono vinho discreto e expressão acolhedora, apoiando bandeja pequena de madeira sob fileira de lanternas acesas no cais.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-17 — Renato Maquinista
-`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: original · ilha: Estação do Trem de Ferro · coleção: SERRAS_PERSONAGENS`
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: original · ilha: Estação do Trem de Ferro · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Estação do Trem de Ferro
 **Facção:** Sem bando
 **Via e sistema:** Nenhuma (civil) (respiracao)
 **Voz:** Vigia pressão do vapor e reclama de atraso causado por nevoeiro espesso.
 **Aparência:** Homem robusto de pele queimada, bigode grosso escuro, boné azul gasto de maquinista e macacão cinza manchado de óleo, parado atento junto a trilho de ferro e fumaça clara.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-18 — Lídia Musicista
-`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: original · ilha: Distrito das Lanternas do Sul · coleção: SERRAS_PERSONAGENS`
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: original · ilha: Distrito das Lanternas do Sul · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Distrito das Lanternas do Sul
 **Facção:** Galeota das Lanternas
 **Via e sistema:** Nenhuma (civil) (respiracao)
 **Voz:** Toca tamborim alegre mas fecha rápido os fundos quando sente perigo no beco.
 **Aparência:** Mulher jovem de pele morena clara, cabelos escuros longos enfeitados com laço claro, quimono estampado leve bem alinhado e tamborim pequeno apoiado no braço diante de porta de madeira.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-19 — Caio Rastreador
-`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: original · ilha: Pântano das Luas Altas · coleção: SERRAS_PERSONAGENS`
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: original · ilha: Pântano das Luas Altas · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Pântano das Luas Altas
 **Facção:** Bando das Lanternas de Cedro
 **Via e sistema:** Cadência de Enchente Mansa (respiracao)
 **Voz:** Reconhece pegada molhada na lama escura antes mesmo da lanterna mostrar o rastro.
 **Aparência:** Homem magro de pele bronzeada, cabelo castanho espetado, uniforme escuro de gola alta coberto por capa verde-escura gasta e lanterna baixa presa no cinto junto a margem úmida.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-20 — Beatriz Enfermeira
-`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: original · ilha: Mansão Borboleta das Ervas · coleção: SERRAS_PERSONAGENS`
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: original · ilha: Mansão Borboleta das Ervas · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Mansão Borboleta das Ervas
 **Facção:** Escuna Borboleta
 **Via e sistema:** Agulhada de Seiva Amarga (respiracao)
 **Voz:** Ajeita ataduras limpas cantando baixinho para acalmar espadachins recém-chegados.
 **Aparência:** Jovem de pele clara, cabelos castanhos curtos com laço branco discreto, uniforme branco de enfermaria sob avental limpo, segurando bacia de madeira e panos dobrados perto de janela clara.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-21 — Elias Batedor
-`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: original · ilha: Monte Natagumo (Matas da Teia) · coleção: SERRAS_PERSONAGENS`
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: original · ilha: Monte Natagumo (Matas da Teia) · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Monte Natagumo (Matas da Teia)
 **Facção:** Bando das Lanternas de Cedro
 **Via e sistema:** Saque de Estouro Seco (respiracao)
 **Voz:** Corre pelas encostas com avisos curtos evitando pisar em fio prateado escondido.
 **Aparência:** Rapaz esguio de pele clara, cabelos loiro-escuros, uniforme escuro simples, polainas brancas firmes bem amarradas e capa amarela gasta, parado atento entre árvores escuras úmidas.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-22 — Natasha Vigia
-`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: original · ilha: Encosta da Chama e do Veneno · coleção: SERRAS_PERSONAGENS`
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: original · ilha: Encosta da Chama e do Veneno · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Encosta da Chama e do Veneno
 **Facção:** Bando das Lanternas de Cedro
 **Via e sistema:** Golpe de Fornalha Alta (respiracao)
 **Voz:** Acende fogueiras baixas ao entardecer conferindo sempre o lado de onde sopra o vento.
 **Aparência:** Mulher forte de pele clara, cabelos ruivos presos em rabo alto, uniforme escuro sob haori curto alaranjado e bainha firme presa junto ao cinto diante de colina seca.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-23 — Ígor Carregador
-`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: C · papel: original · ilha: Estação do Trem de Ferro · coleção: SERRAS_PERSONAGENS`
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: C · papel: original · ilha: Estação do Trem de Ferro · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Estação do Trem de Ferro
 **Facção:** Sem bando
 **Via e sistema:** Nenhuma (civil) (respiracao)
 **Voz:** Empresta braço forte para subir malas pesadas e avisa passageiros de portas soltas.
 **Aparência:** Homem largo de pele parda, cabelo crespo curto, camisa cinza escura aberta e boné gasto inclinado, equilibrando caixa pesada de madeira junto a plataforma antiga de tijolo.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-24 — Sora Kakushi
-`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: original · ilha: Mansão Borboleta das Ervas · coleção: SERRAS_PERSONAGENS`
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: original · ilha: Mansão Borboleta das Ervas · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Mansão Borboleta das Ervas
 **Facção:** Escuna Borboleta
 **Via e sistema:** Nenhuma (civil) (respiracao)
 **Voz:** Carrega feridos em silêncio absoluto sabendo esconder bem o caminho da clínica.
 **Aparência:** Homem ágil de pele clara, capuz escuro cobrindo cabeça e boca, uniforme preto simples sem enfeite nem brilho e maca dobrável firme presa nas costas em corredor tranquilo.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-25 — Fábio Escudeiro
-`mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: S · papel: original · ilha: Castelo Infinito das Dobras · coleção: SERRAS_PERSONAGENS`
+`mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: S · papel: original · ilha: Castelo Infinito das Dobras · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Castelo Infinito das Dobras
 **Facção:** Bando das Lanternas de Cedro
 **Via e sistema:** Base de Cantaria e Corrente (respiracao)
 **Voz:** Finca estacas fortes na madeira antes de avançar para garantir sempre volta aberta.
 **Aparência:** Homem alto e musculoso de pele retinta, cabeça raspada brilhante, uniforme escuro reforçado com polainas cinzentas e expressão decidida, carregando rolo pesado de corda sobre o ombro.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-26 — Miriam Escriba
-`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: original · ilha: Mansão Borboleta das Ervas · coleção: SERRAS_PERSONAGENS`
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · papel: original · ilha: Mansão Borboleta das Ervas · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Mansão Borboleta das Ervas
 **Facção:** Bando das Lanternas de Cedro
 **Via e sistema:** Nenhuma (civil) (respiracao)
 **Voz:** Organiza cartas levadas por corvos Kasugai sem misturar relatórios de cada serra.
 **Aparência:** Mulher serena de pele clara, cabelos escuros presos em coque baixo, óculos redondos finos e quimono azul claro bem passado, segurando pincel seco diante de pilha organizada de papéis.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-27 — Douglas Guia
-`mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: S · papel: original · ilha: Castelo Infinito das Dobras · coleção: SERRAS_PERSONAGENS`
+`mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: S · papel: original · ilha: Castelo Infinito das Dobras · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Castelo Infinito das Dobras
 **Facção:** Bando das Lanternas de Cedro
 **Via e sistema:** Passo de Cerração Baixa (respiracao)
 **Voz:** Mantém mão leve na corda avisando antes mesmo da madeira ranger em falso.
 **Aparência:** Homem esguio de pele parda, cabelos pretos curtos com faixa branca na testa, uniforme escuro sob capa cinza gasta e mão segura na corda em corredor de tábuas escuras.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-28 — Célia Boticária
-`mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: original · ilha: Capela da Lua Seca · coleção: SERRAS_PERSONAGENS`
+`mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: original · ilha: Capela da Lua Seca · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Capela da Lua Seca
 **Facção:** Boticários da Folha Roxa
 **Via e sistema:** Agulhada de Seiva Amarga (respiracao)
 **Voz:** Deixa frascos de antídoto escondidos perto do muro para fugitivos do templo.
 **Aparência:** Mulher discreta de pele clara, cabelos castanhos escuros sob capuz simples, vestido cinza com avental escuro e bolsa pequena de couro com vidro âmbar junto a muro antigo.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-29 — Afonso Lenhador
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · papel: original · ilha: Encosta do Pêssego Seco · coleção: SERRAS_PERSONAGENS`
+`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · papel: original · ilha: Encosta do Pêssego Seco · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Encosta do Pêssego Seco
 **Facção:** Sem bando
 **Via e sistema:** Nenhuma (civil) (respiracao)
 **Voz:** Avisa cedo quando a neblina esfria demais antes de virar nevasca fechada.
 **Aparência:** Homem idoso alto de pele curtida pelo frio, barba branca curta, casaco pesado verde-escuro remendado com cordão e machado simples apoiado diante de cabana baixa de madeira.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 
 ## SER-ORG-30 — Taís Sentinela
-`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: original · ilha: Monte Natagumo (Matas da Teia) · coleção: SERRAS_PERSONAGENS`
+`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · papel: original · ilha: Monte Natagumo (Matas da Teia) · coleção: SERRAS_PERSONAGENS · raça: SER-RAC-01`
 **Cultura:** Serras da Respiração (Demon Slayer)
 **Ilha:** Monte Natagumo (Matas da Teia)
 **Facção:** Bando das Lanternas de Cedro
 **Via e sistema:** Cadência de Enchente Mansa (respiracao)
 **Voz:** Limpa fios finos da trilha sem perder a calma mesmo quando o silêncio aperta.
 **Aparência:** Mulher ágil de pele clara, cabelos pretos curtos bem aparados, uniforme escuro ajustado sob capa azul escura gasta e katana apoiada firme no quadril diante da mata fechada.
+**Raça:** Humano das Serras
 **Fonte:** adaptacao/serras-da-respiracao
 ## SER-ORG-31 — Anselmo Barreira
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Vigia de comporta de rio que treina fôlego novo abrindo comportas de pedra antes do amanhecer.
 **Aparência:** Humano de estatura mediana e antebraços nodados de puxar corrente molhada, pele morena curtida de vento, barba curta ruiva com fios de sal, capa azul-marinho encerada e botas altas de borracha grossa na passarela de tábuas úmidas da eclusa.
+**Raça:** Humano das Serras
 **Ilha:** Enseada de Prata Alta
 **Facção:** Bando das Lanternas de Cedro
 **Escola e sistema:** Cadência de Enchente Mansa (respiracao)
@@ -907,6 +980,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Basaltinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Selecionadora de minério que separa pedra fria de areia boa batendo martelinho no ouvido.
 **Aparência:** Basaltina de tronco largo e ombros caídos para a frente, pele cinzenta cor de pedra-pomes salpicada de manchas escuras nas juntas dos cotovelos, trança áspera presa em lenço cinza-claro, avental de couro pesado e martelo curto de bronze junto às peneiras secas da encosta.
+**Raça:** Basaltino
 **Ilha:** Forte de Ferro Perdido
 **Facção:** Martelos da Rocha Quente
 **Escola e sistema:** Golpe de Fornalha Alta (respiracao)
@@ -920,6 +994,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Breunos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Batedor noturno da corte que apaga tochas de estrada sem deixar cheiro de fumaça nem pegada.
 **Aparência:** Breuno esguio de pele cor de ardósia clara e dedos frios com unhas estreitas em tom de chumbo, orelhas levemente pontudas sob capuz cinza-chumbo, pupilas largas que captam faísca no beco, gibão fechado sem brilho e bastão fino de ferro escurecido na pedra úmida do mirante.
+**Raça:** Breuno
 **Ilha:** Escarpada da Serpente Alta
 **Facção:** Corte das Doze Noites Frias
 **Escola e sistema:** Passo de Cerração Baixa (respiracao)
@@ -933,6 +1008,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: civil · raça: Cristeiros · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Condutora de cabras de carga que conhece cada laje solta acima das cachoeiras costeiras.
 **Aparência:** Cristeira alta e magra de pescoço comprido e peito largo do ar fino, pele castanho-rosada queimada de sol frio, trança grossa amarrada com cordão de lã crua, poncho listado em marrom e ocre, cajado de freixo gasto e duas cabras cargueiras paradas na curva da trilha.
+**Raça:** Cristeiro
 **Ilha:** Baía da Cascata Serena
 **Facção:** Independente (guia de cabras nos passos altos)
 **Escola e sistema:** Cadência de Enchente Mansa (respiracao)
@@ -946,6 +1022,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Cedrinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Coletor de raízes amargas que prepara emplastros e agulhas de defesa para pescadores de mangue.
 **Aparência:** Cedrino baixo e de ombros largos, pele mosqueada de musgo claro e nogueira com placas ásperas nos antebraços, olhos cor de casca úmida, dedos compridos de unhas escuras, blusa de pano cru tingida com casca de árvore e alforge de couro cheirando a resina fresca junto às raízes suspensas.
+**Raça:** Cedrino
 **Ilha:** Península das Conchas Solitária
 **Facção:** Boticários da Folha Roxa
 **Escola e sistema:** Agulhada de Seiva Amarga (respiracao)
@@ -959,6 +1036,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Brasados · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Carregadora de carvão ensacado que aquece caldeiras de barco e abre trilha com lanterna de brasa.
 **Aparência:** Brasada robusta de pele quente e orelhas sempre coradas, veios naturais avermelhados subindo da clavícula até a lateral do pescoço, olhos cor de âmbar escuro, camisa de algodão grosso arregaçada, calça de brim encardido e luvas sem dedos apoiadas sobre sacas estufadas junto ao cais seco.
+**Raça:** Brasado
 **Ilha:** Estreito do Fogo Morto Ardente
 **Facção:** Fornos da Ladeira Preta
 **Escola e sistema:** Golpe de Fornalha Alta (respiracao)
@@ -972,6 +1050,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Guarda de telhado que escuta estalo de ripa e corre a travessa no primeiro sopro forte.
 **Aparência:** Humano magro de peito largo e joelhos marcados de quina de telha, pele parda cheia de sardas no nariz, cabelos pretos espetados pelo vento, gibão acolchoado cinza-escuro, corda enrolada na cintura e sabre reto embainhado nas costas sobre o beiral alto da vila costeira.
+**Raça:** Humano das Serras
 **Ilha:** Pontal das Gaivotas Alto
 **Facção:** Guardas da Trilha de Inverno
 **Escola e sistema:** Saque de Estouro Seco (respiracao)
@@ -985,6 +1064,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: East Blue · cultura: Serras da Respiração (Demon Slayer) · rank: civil · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Canteira de quebra-mar que talha bloco de contenção e ensina novato a poupar o pulso no malho.
 **Aparência:** Humana alta e seca de braços firmes, pele bronzeada de sal e poeira branca de granito, cabelos grisalhos presos em rede de barbante, camisa de brim remendada no cotovelo, cinto de lona com cunhas de ferro e marreta apoiada na perna perto das pedras alinhadas do molhe.
+**Raça:** Humano das Serras
 **Ilha:** Cabo da Baleia Velho
 **Facção:** Independente (canteiro de quebra-mar)
 **Escola e sistema:** Base de Cantaria e Corrente (respiracao)
@@ -998,6 +1078,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · raça: Basaltinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Membro da escolta de ancoradouros pesados que trava corrente de navio usando o peso inteiro do tronco.
 **Aparência:** Basaltino atarracado e pesado, pele cinzenta áspera com manchas de calor antigo nos ombros e joelhos, cabelo curto e duro como palha de aço, jaleco de couro escuro sem mangas, corrente grossa cruzada no peito e botas cravadas com ferro junto ao cabeço de amarração do porto.
+**Raça:** Basaltino
 **Ilha:** Fondeadouro de Ferro Sagrado
 **Facção:** Martelos da Rocha Quente
 **Escola e sistema:** Base de Cantaria e Corrente (respiracao)
@@ -1011,6 +1092,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: S · raça: Breunos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Comandante silencioso de vigílias da costa fria que transforma neblina em emboscada para barcos desavisados.
 **Aparência:** Breuno alto de pele cor de cera apagada quase cinza-azulada, orelhas levemente pontudas e olhos de pupilas largas sem piscar, cabelo preto liso até o queixo, sobretudo de lã espessa verde-musgo abotoado até a garganta e espada fina embainhada em madeira escura junto ao paredão gelado do penhasco.
+**Raça:** Breuno
 **Ilha:** Costa do Vulcão Gelada
 **Facção:** Corte das Doze Noites Frias
 **Escola e sistema:** Passo de Cerração Baixa (respiracao)
@@ -1024,6 +1106,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Barqueira de travessia noturna que leva feridos e mantimentos pelos braços rasos de mar sem fazer onda.
 **Aparência:** Humana forte de pele clara queimada de sol nos ombros, cabelo castanho em rabo de cavalo curto amarrado com fita azul, capa leve de oleado verde-oliva sobre camisa cinza de trabalho, calças arregaçadas no tornozelo e vara comprida de empurrar balsa junto ao píer baixo iluminado por lanternas amarelas.
+**Raça:** Humano das Serras
 **Ilha:** Praia do Ouro Velho Luminosa
 **Facção:** Bando das Lanternas de Cedro
 **Escola e sistema:** Cadência de Enchente Mansa (respiracao)
@@ -1037,6 +1120,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · raça: Cristeiros · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Observador de mastro que fareja mudança de garoa e corta cabos de abordagem com golpe raso.
 **Aparência:** Cristeiro muito alto e esguio de costelas alongadas e narinas estreitas, pele cor de cascalho claro, cabelo castanho-claro curto soprado pelo sal, casaco fino azul-ardósia ajustado aos pulsos longos, cinturão com dois estojos de giz e sabre curto pendurado de lado no estai de madeira do cais.
+**Raça:** Cristeiro
 **Ilha:** Cais do Coral Branco
 **Facção:** Guardas da Trilha de Inverno
 **Escola e sistema:** Passo de Cerração Baixa (respiracao)
@@ -1050,6 +1134,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Cedrinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Destiladora de seiva e veneno fraco que sela bandagens para caçadores de estrada longa.
 **Aparência:** Cedrina de estatura baixa e porte firme, pele em tons de nogueira e musgo com marcas ásperas atrás dos punhos, cabelo castanho-escuro preso com grampos de madeira, avental cinza manchado de verde-escuro sobre túnica fechada, colarinho cheirando a folha amassada e três frascos de rolha presos na alça da cesta.
+**Raça:** Cedrino
 **Ilha:** Porto do Vagalume Feroz
 **Facção:** Boticários da Folha Roxa
 **Escola e sistema:** Agulhada de Seiva Amarga (respiracao)
@@ -1063,6 +1148,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Estafeta de estrada que toca sino de latão nas curvas cegas e entrega recados correndo sem fôlego perdido.
 **Aparência:** Humano magricela de peito estreito mas fundo, pele clara vermelha de corrida, cabelo preto encaracolado caindo sobre a testa suada, camisa amarela-desbotada de mangas presas, bolsa transversal de couro gasta e sineta presa no cinto de barbante na entrada pedregosa do porto.
+**Raça:** Humano das Serras
 **Ilha:** Vila dos Golfinhos Dourada
 **Facção:** Independente (estafeta de telégrafo a sino)
 **Escola e sistema:** Saque de Estouro Seco (respiracao)
@@ -1076,6 +1162,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · raça: Brasados · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Caldeireiro de cozinha de bordo que faz ferro quente segurar comida de tripulação e espantar frio de neblina.
 **Aparência:** Brasado largo de ombros redondos, sangue quente que deixa o rosto e as orelhas corados mesmo sob garoa, veios naturais vermelhos em desenho de brasa sobre os pulsos, avental grosso de pano cru sobre camisa marrom, panos úmidos no ombro e concha enorme de bronze junto aos tachos borbulhando no mercado do forte.
+**Raça:** Brasado
 **Ilha:** Forte do Salitre Ardente
 **Facção:** Fornos da Ladeira Preta
 **Escola e sistema:** Golpe de Fornalha Alta (respiracao)
@@ -1089,6 +1176,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: West Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Ajustadora de moinhos e rodas d'água que alinha eixos de madeira pesada sem perder o compasso da corrente.
 **Aparência:** Humana de porte mediano e ombros quadrados, pele morena clara com manchas de graxa seca nos joelhos, cabelo castanho raspado nas laterais e preso atrás, jardineira de sarja marrom cheia de bolsos com cunhas de carvalho, camisa branca enrolada no cotovelo e esquadro de latão na oficina ao lado do canal de pedra.
+**Raça:** Humano das Serras
 **Ilha:** Monte do Horizonte Sereno
 **Facção:** Independente (consertadora de rodas d'água)
 **Escola e sistema:** Base de Cantaria e Corrente (respiracao)
@@ -1102,6 +1190,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Basaltinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Mestre de reparo de lâminas no mar bruto que aguenta trabalhar perto de fornalha acesa o turno inteiro.
 **Aparência:** Basaltino muito largo de costas arqueadas e mãos parecendo pás de couro grosso, pele cinzenta de rocha vulcânica com marcas escuras fundas nos antebraços, barba curta áspera que não pega faísca, macacão de lona cinza aberto na gola e martelo maciço de ferreiro apoiado numa pedra negra junto à forja coberta.
+**Raça:** Basaltino
 **Ilha:** Recife do Fogo Morto Negro
 **Facção:** Martelos da Rocha Quente
 **Escola e sistema:** Golpe de Fornalha Alta (respiracao)
@@ -1115,6 +1204,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: B · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Treinador de fôlego em águas paradas que ensina jovens vigias a girar lâmina com o corpo afundado até o peito.
 **Aparência:** Humano alto de costas largas e pele castanha enrugada de rio frio, cabelo grisalho curto molhado, colete de pano azul-escuro sobre túnica seca de linho, sandálias de palha penduradas no cinturão e vareta fina de bambu apoiada no joelho na margem de pedra do açude.
+**Raça:** Humano das Serras
 **Ilha:** Santuário da Alvorada Profundo
 **Facção:** Bando das Lanternas de Cedro
 **Escola e sistema:** Cadência de Enchente Mansa (respiracao)
@@ -1128,6 +1218,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: North Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Breunos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Zeladora dos lampiões do cais que ronda a madrugada silenciosa garantindo que nenhum pavio apague na curva perigosa.
 **Aparência:** Breuna esguia de pele fria cor de cera apagada, orelhas levemente pontudas sob touca de tricô azul-escura, olhos de pupilas largas refletindo chama baixa, unhas finas cinzentas, casaco acolchoado até os joelhos com bolsos de pavio seco e gancho comprido de latão no passadiço molhado de neblina.
+**Raça:** Breuno
 **Ilha:** Fondeadouro da Maré Branco
 **Facção:** Independente (zeladora de lampiões do cais)
 **Escola e sistema:** Passo de Cerração Baixa (respiracao)
@@ -1141,6 +1232,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: civil · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Jovem apicultora de quatorze anos que cuida das caixas de abelha mansa e recolhe cera pura para selar cartas.
 **Aparência:** Humana jovem de estatura baixa e rosto redondo de pele morena clara, cabelo preto liso preso em duas tranças baixas, blusa de algodão cru fechada até o pescoço, macacão comprido de brim bege bem coberto, botas fechadas e véu simples de pano branco levantado sobre a cabeça ao lado das caixas de madeira pintadas.
+**Raça:** Humano das Serras
 **Ilha:** Abrigo do Vento Fértil
 **Facção:** Independente (apicultora de encosta)
 **Escola e sistema:** Agulhada de Seiva Amarga (respiracao)
@@ -1154,6 +1246,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: East Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Cristeiros · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Remador de bote de resgate que atravessa rajada de vento lateral usando fôlego curto e remo afinado.
 **Aparência:** Cristeiro comprido de peito fundo e ombros leves, pele castanho-rosada queimada de maresia, nariz fino e cabelos castanhos curtos com faixa branca de pano na testa, camisa de lã grossa cinza-azulada com mangas ajustadas, calça de lona firme e remo estreito apoiado na mureta de pedra do farol.
+**Raça:** Cristeiro
 **Ilha:** Farol do Temporal Bravo
 **Facção:** Guardas da Trilha de Inverno
 **Escola e sistema:** Saque de Estouro Seco (respiracao)
@@ -1167,6 +1260,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: West Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · raça: Cedrinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Aprendiz de curandeira que prepara infusões de casca seca e costura bolsas de erva aromática para cabines.
 **Aparência:** Cedrina miúda de ombros certos e pele clara mosqueada de verde-oliva e nogueira nos braços, cheiro suave de resina nova nas mangas, cabelos cacheados curtos com ramo pequeno preso atrás da orelha, túnica fechada cinza-musgo, avental branco remendado e pilão pequeno de madeira junto à janela de venezianas abertas.
+**Raça:** Cedrino
 **Ilha:** Refúgio da Névoa Sereno
 **Facção:** Boticários da Folha Roxa
 **Escola e sistema:** Agulhada de Seiva Amarga (respiracao)
@@ -1180,6 +1274,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: North Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Vigia de escotilha e cabo que despacha recados urgentes com estalo seco de chicote e corrida curta.
 **Aparência:** Humano corpulento de peito largo e mãos calejadas, pele parda clara marcada de cicatrizes miúdas de cabo, cabelo preto ralo, jaqueta curta marrom-escura com botões de lata, cinturão com facão de abordagem e chicote enrolado sobre tábuas úmidas na doca fria do norte.
+**Raça:** Humano das Serras
 **Ilha:** Angra de Prata Brava
 **Facção:** Guardas da Trilha de Inverno
 **Escola e sistema:** Saque de Estouro Seco (respiracao)
@@ -1193,6 +1288,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · raça: Basaltinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Carregadora de cinza fria e tijolo refratário que mantém os fornos de barco vedados antes da longa viagem.
 **Aparência:** Basaltina baixa e maciça de ombros largos, pele cinzenta de pedra-pomes com manchas escuras sobre os nós dos dedos, cabelo grosso e preto cortado acima da nuca, camiseta escura de algodão rústico, calça de lona grossa e pá chata de ferro apoiada no monte de cinza peneirada ao lado do forno apagado.
+**Raça:** Basaltino
 **Ilha:** Garganta do Penedo Cinzenta
 **Facção:** Fornos da Ladeira Preta
 **Escola e sistema:** Base de Cantaria e Corrente (respiracao)
@@ -1206,6 +1302,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Lavador de lonas e velas que tira mofo de maresia esfregando sal grosso e mantendo vigília nos fundos do estaleiro.
 **Aparência:** Humano magro de pele curtida pelo sal, cabelos loiro-acinzentados sempre úmidos e olhos claros estreitos contra o reflexo da água, camisa azul-desbotada sem mangas, avental de pano encerado até o joelho e escova dura de piaçava junto às cordas estendidas no píer calmo.
+**Raça:** Humano das Serras
 **Ilha:** Canal do Horizonte Sereno
 **Facção:** Independente (lavador de lonas no píer)
 **Escola e sistema:** Passo de Cerração Baixa (respiracao)
@@ -1219,6 +1316,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Conferente de carga molhada que vigia o trapiche da enseada e ensina marinheiros novos a remar sem engolir sal.
 **Aparência:** Humana de porte médio e ombros largos de quem carrega balde desde moça, pele parda marcada de sol forte, cabelo preto amarrado num pano listrado, camisa branca de mangas dobradas, saia-calça de brim azul-escuro e prancheta de madeira pendurada no cinto junto às estacas cobertas de craca.
+**Raça:** Humano das Serras
 **Ilha:** Rocha dos Naufragados Branca
 **Facção:** Bando das Lanternas de Cedro
 **Escola e sistema:** Cadência de Enchente Mansa (respiracao)
@@ -1232,6 +1330,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Basaltinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Talhador de moldes de forja que esculpe canais de ar na rocha quente para aumentar a puxada do fole.
 **Aparência:** Basaltino robusto de pescoço curto e braços grossos, pele cinzenta de rocha porosa manchada de fuligem antiga nas costas das mãos, cabelo curto áspero como escova de aço, calça larga de lona preta, cinto de couro com três formões e avental queimado de brasa diante das bancadas de pedra esculpida.
+**Raça:** Basaltino
 **Ilha:** Ilha do Segredo Esmeralda
 **Facção:** Martelos da Rocha Quente
 **Escola e sistema:** Golpe de Fornalha Alta (respiracao)
@@ -1245,6 +1344,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: SS · raça: Breunos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Guardiã da noite que escolta embarcações proibidas pelas fendas geladas onde nenhuma luz de farol alcança.
 **Aparência:** Breuna alta e reta de pele pálida em tom de cinza-azulado frio, orelhas levemente pontudas e olhos de pupilas largas quase sempre semicerrados, cabelos prateados curtos partidos ao lado, capa comprida de pano fosco azul-petróleo sobre roupa justa de lã e duas adagas de osso escuro junto aos quadris no paredão úmido do pontal.
+**Raça:** Breuno
 **Ilha:** Pontal do Coral Alto
 **Facção:** Corte das Doze Noites Frias
 **Escola e sistema:** Passo de Cerração Baixa (respiracao)
@@ -1258,6 +1358,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Cristeiros · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Vigia de garganta rochosa que escuta ecos de trovão e intercepta salteadores antes de cruzarem a ponte baixa.
 **Aparência:** Cristeiro comprido de peito fundo e nariz afilado, pele clara rosada marcada de vento frio, cabelo castanho espetado para cima, casaco curto verde-escuro com colarinho alto, botas leves de couro amarradas até a panturrilha e sabre fino apoiado em frente ao arco de pedra batido por garoa.
+**Raça:** Cristeiro
 **Ilha:** Garganta do Trovão Velha
 **Facção:** Guardas da Trilha de Inverno
 **Escola e sistema:** Saque de Estouro Seco (respiracao)
@@ -1271,6 +1372,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Cedrinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Misturadora de unguentos que seca raízes na pedra lisa para fechar cortes de facão e picada de serra.
 **Aparência:** Cedrina baixa de ombros fortes, pele mosqueada em tons de musgo claro e entrecasca úmida com manchas ásperas atrás dos joelhos, cheiro nítido de folha amassada nas mangas, trança grossa castanha sobre o ombro, bata verde-folha presa com cordão e pilão de barro apoiado na mesa baixa ao ar livre.
+**Raça:** Cedrino
 **Ilha:** Planalto das Estrelas Distante
 **Facção:** Boticários da Folha Roxa
 **Escola e sistema:** Agulhada de Seiva Amarga (respiracao)
@@ -1284,6 +1386,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: East Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Brasados · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Acendedor de fornalhas costeiras que seca peixe salgado e vigia as encostas contra incêndio de vento quente.
 **Aparência:** Brasado de tronco largo e palmas sempre quentes, marcas naturais avermelhadas subindo como galhos finos da clavícula até o maxilar, olhos cor de cobre vivo, cabelos ruivos despenteados, regata de algodão encardida sob jaqueta curta aberta e forcado de ferro encostado junto ao fumeiro de tijolos.
+**Raça:** Brasado
 **Ilha:** Escarpada do Vulcão Dourada
 **Facção:** Fornos da Ladeira Preta
 **Escola e sistema:** Golpe de Fornalha Alta (respiracao)
@@ -1297,6 +1400,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Caçadora de desertores que derruba ladrão de carga usando passo curto de arranque e laço de couro cru.
 **Aparência:** Humana alta de peito forte e cicatriz estreita no queixo, pele morena curtida de mar aberto, cabelos pretos presos em coque alto com haste de madeira, jaqueta curta cor de ferrugem sobre blusa cinza fechada, luvas de dedos livres e rolo de chicote no quadril perto das arcadas de madeira do porto.
+**Raça:** Humano das Serras
 **Ilha:** Porto do Tubarão Dourado
 **Facção:** Guardas da Trilha de Inverno
 **Escola e sistema:** Saque de Estouro Seco (respiracao)
@@ -1310,6 +1414,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: West Blue · cultura: Serras da Respiração (Demon Slayer) · rank: civil · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Calafetador veterano que veda casco frouxo com breu morno e estopa bem socada antes da monção.
 **Aparência:** Humano baixo e atarracado de braços peludos cheios de gotas de piche seco, pele clara avermelhada de sol, bigode grosso grisalho, camisa listrada de pano áspero com mangas rasgadas no ombro, calça curta manchada de alcatrão e malho de madeira na mão junto ao bote emborcado na areia seca.
+**Raça:** Humano das Serras
 **Ilha:** Cais das Estrelas Bravo
 **Facção:** Independente (calafetador de cascos antigos)
 **Escola e sistema:** Base de Cantaria e Corrente (respiracao)
@@ -1323,6 +1428,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: East Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Basaltinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Cortadora de lastro naval que quebra bloco pesado de granito na medida exata do porão de cada barco.
 **Aparência:** Basaltina de corpo compacto e ombros largos, pele cinzenta de rocha vulcânica com manchas escuras sobre os ombros e pulsos, cabelos crespos ásperos curtos, blusa preta de algodão grosso, cinturão reforçado com gancho de ferro e maço pesado apoiado contra a bota de bico duro no cais de pedra escura.
+**Raça:** Basaltino
 **Ilha:** Atol do Marinheiro Negro
 **Facção:** Martelos da Rocha Quente
 **Escola e sistema:** Base de Cantaria e Corrente (respiracao)
@@ -1336,6 +1442,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · raça: Breunos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Escuta de porto que recolhe boatos de taberna na madrugada sem fazer ruído de cadeira nem sombra longa.
 **Aparência:** Breuno magro de pele cor de ardósia fria, orelhas levemente pontudas quase cobertas pelo cabelo preto liso, olhos de pupilas largas que não fogem de vela acesa, dedos finos com unhas cor de chumbo, capa curta cinza-rato sobre camisa fechada de linho e caneca vazia apoiada perto da coluna úmida do bar.
+**Raça:** Breuno
 **Ilha:** Cabo da Calmaria Perdido
 **Facção:** Corte das Doze Noites Frias
 **Escola e sistema:** Passo de Cerração Baixa (respiracao)
@@ -1349,6 +1456,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Mestra de aqueduto de bambu que limpa canais de encosta e treina fôlego descendo escadas d'água escorregadias.
 **Aparência:** Humana esguia e rija de pele bronzeada de sol de serra, cabelos castanhos curtos com rabo miúdo molhado, faixa vermelha no pulso direito, calça de brim arregaçada até o joelho, colete cinza sem bolso solto e varão de bambu grosso encostado na calha por onde corre água limpa do monte.
+**Raça:** Humano das Serras
 **Ilha:** Monte da Maré Eterno
 **Facção:** Bando das Lanternas de Cedro
 **Escola e sistema:** Cadência de Enchente Mansa (respiracao)
@@ -1362,6 +1470,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: North Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Cristeiros · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Gajeiro leve que sobe no cesto do mastro sem perder fôlego no vento gelado e amarra lona solta em segundos.
 **Aparência:** Cristeiro jovem e comprido de pescoço fino e braços leves, pele castanho-rosada queimada de gelo, narinas estreitas, cabelo loiro-claro desalinhado, gorro de lã escura coberto de sal, camisa de manga comprida acolchoada e cinto de corda preso a dois mosquetões de latão na enxárcia alta.
+**Raça:** Cristeiro
 **Ilha:** Pico dos Golfinhos Antigo
 **Facção:** Independente (carregador de velas nos mastros altos)
 **Escola e sistema:** Saque de Estouro Seco (respiracao)
@@ -1375,6 +1484,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Cedrinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Boticária de frente que neutraliza veneno de corte pesado preparando tinturas fortes ainda no convés balançando.
 **Aparência:** Cedrina baixa de ombros redondos e pele mosqueada de musgo e nogueira escura com manchas ásperas nos antebraços, cabelo castanho preso sob lenço verde, bata comprida de pano grosso manchado de resina fresca, bolso cheio de agulhas de osso e mala fechada de couro perto dos barris no cais coberto.
+**Raça:** Cedrino
 **Ilha:** Vila do Abismo Dourada
 **Facção:** Boticários da Folha Roxa
 **Escola e sistema:** Agulhada de Seiva Amarga (respiracao)
@@ -1388,6 +1498,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: civil · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Torneiro idoso de remos e cabos de ferramenta que mede equilíbrio na ponta do polegar sem usar régua.
 **Aparência:** Humano idoso e encurvado de mãos largas e calejadas, pele muito curtida de sol com veias grossas nos braços, cabelo branco ralo sobre orelhas largas, óculos de aro torto pendurados no pescoço por cordão, avental de pano cheio de raspas de cedro e remo inacabado no torno antigo perto da porta aberta.
+**Raça:** Humano das Serras
 **Ilha:** Rocha da Maré Vibrante
 **Facção:** Independente (torneiro de madeira e remos)
 **Escola e sistema:** Base de Cantaria e Corrente (respiracao)
@@ -1401,6 +1512,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · raça: Brasados · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Encarregada de aquecer banhos termais e quartos de descanso mantendo água fumegante mesmo nas piores noites.
 **Aparência:** Brasada de porte alto e firme, pele quente sempre corada com veios avermelhados desenhando curvas sobre a clavícula e os pulsos, olhos cor de âmbar claro, cabelos pretos volumosos presos em coque alto com presilha de ferro, camisa branca de mangas dobradas, avental cinza e atiçador comprido apoiado na tampa de madeira da fornalha.
+**Raça:** Brasado
 **Ilha:** Ilha do Vento Brava
 **Facção:** Fornos da Ladeira Preta
 **Escola e sistema:** Golpe de Fornalha Alta (respiracao)
@@ -1414,6 +1526,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: East Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Jovem mensageiro de quinze anos que corre entre trapiches de pesca entregando listas de maré e encomendas urgentes.
 **Aparência:** Humano jovem de pernas compridas e ombros estreitos, pele morena clara cheia de poeira da estrada, cabelo castanho liso cortado curto, blusa de algodão azul fechada até o colarinho, calça marrom dobrada na barra, botas de lona gastas e sacola de correio cruzada no peito diante do cais pequeno de pescadores.
+**Raça:** Humano das Serras
 **Ilha:** Pontal dos Pescadores Selvagem
 **Facção:** Independente (corredor de recado entre balsas)
 **Escola e sistema:** Saque de Estouro Seco (respiracao)
@@ -1427,6 +1540,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Basaltinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Escultora de ferragens navais e correntes pesadas que aguenta martelar peça maciça sem queimar o couro das mãos.
 **Aparência:** Basaltina alta e muito forte de costas largas, pele cinzenta cor de pedra vulcânica cheia de manchas escuras nas juntas dos dedos, cabelo preto áspero em trança curta, bata de couro grosso sobre camisa cinza fechada, braçadeiras de ferro batido e corrente pesada enrolada sobre o ombro no pátio aberto do porto de pedra.
+**Raça:** Basaltino
 **Ilha:** Península do Penedo Nebulosa
 **Facção:** Martelos da Rocha Quente
 **Escola e sistema:** Base de Cantaria e Corrente (respiracao)
@@ -1440,6 +1554,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: North Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Colecionadora de água doce de chuva que mantém cisternas vedadas no porto frio e ensina fôlego calmo aos aprendizes.
 **Aparência:** Humana de porte baixo e firme, pele clara vermelha do frio do norte, cabelos ruivos escuros presos em coque com fita verde, casaco curto de lã cinza sobre calça azul escura, botas enceradas e balde largo de madeira com tampa de cortiça encostado no muro da cisterna de pedra.
+**Raça:** Humano das Serras
 **Ilha:** Costa do Salitre Perdida
 **Facção:** Bando das Lanternas de Cedro
 **Escola e sistema:** Cadência de Enchente Mansa (respiracao)
@@ -1453,6 +1568,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: West Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Breunos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Marcador de maré baixa em cavernas costeiras que risca giz nas pedras para avisar quando o bote passa sem raspar o casco.
 **Aparência:** Breuno magro de ombros estreitos, pele fria cor de cera apagada, orelhas levemente pontudas e pupilas largas atentas ao reflexo do teto de pedra, cabelo castanho-escuro liso, unhas finas cinzentas, camisa de manga comprida marinho, cinturão cheio de bastões de giz branco e lanterna coberta junto à boca úmida da gruta.
+**Raça:** Breuno
 **Ilha:** Pontal da Bruma Escarpado
 **Facção:** Independente (apontador de maré baixa em cavernas)
 **Escola e sistema:** Passo de Cerração Baixa (respiracao)
@@ -1466,6 +1582,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Secadora de ervas finas que prepara sachês para espantar mofo e chá forte para limpar o peito depois da neblina.
 **Aparência:** Humana de porte mediano e rosto sorridente, pele morena com sardas nos ombros, cabelo preto encaracolado preso em lenço bege, camisa de algodão branca bem limpa, avental azul cheio de bolsos com tesouras pequenas e feixes verdes pendurados no varal ao sol junto à varanda de tábuas do cais.
+**Raça:** Humano das Serras
 **Ilha:** Cais dos Golfinhos Velho
 **Facção:** Boticários da Folha Roxa
 **Escola e sistema:** Agulhada de Seiva Amarga (respiracao)
@@ -1479,6 +1596,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Cristeiros · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Guia de neblina costeira que caminha por cristas finas sem fazer barulho e acha rota livre para barcas perdidas.
 **Aparência:** Cristeiro muito alto de pescoço fino e pernas longas, pele clara rosada marcada pelo sal, narinas estreitas, cabelo grisalho curto e bem penteado, capa leve branca suja de poeira nas barras, botas macias amarradas com cordão e bastão comprido apoiado no rochedo sob céu cinzento.
+**Raça:** Cristeiro
 **Ilha:** Cabo do Crepúsculo Branco
 **Facção:** Guardas da Trilha de Inverno
 **Escola e sistema:** Passo de Cerração Baixa (respiracao)
@@ -1492,6 +1610,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: East Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · raça: Cedrinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Fabricante de verniz de seiva grossa que protege remos e tablado contra cupim salgado e mofo de porão.
 **Aparência:** Cedrino baixo e compacto de mãos finas com unhas escuras, pele mosqueada em nogueira e musgo claro, manchas naturais ásperas nos cotovelos, cheiro constante de resina quente, blusa de pano cru arregaçada, calça marrom manchada de óleo e pincel largo apoiado sobre lata tampada na oficina aberta perto da praia.
+**Raça:** Cedrino
 **Ilha:** Pontal das Conchas Fértil
 **Facção:** Independente (produtor de verniz vegetal de casco)
 **Escola e sistema:** Agulhada de Seiva Amarga (respiracao)
@@ -1505,6 +1624,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: S · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Veterana da vigília que segura a ponta do molhe quando a correnteza traz barco hostil de noite fechada.
 **Aparência:** Humana alta de ombros largos e olhar firme, pele morena com pequenas marcas de sal antigo nos braços, cabelos pretos longos presos em trança grossa, casaco curto azul-marinho sobre roupa fechada escura, faixa larga na cintura e sabre longo gasto descansando sobre a amurada de pedra do cabo.
+**Raça:** Humano das Serras
 **Ilha:** Cabo do Vagalume Sagrado
 **Facção:** Bando das Lanternas de Cedro
 **Escola e sistema:** Cadência de Enchente Mansa (respiracao)
@@ -1518,6 +1638,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Brasados · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Ferreiro de dobradiças e caldeirões que também escolta caravanas de lenha seca pelas ladeiras frias.
 **Aparência:** Brasado corpulento de orelhas quentes e veios avermelhados nítidos sobre o pescoço e as costas dos pulsos, olhos cor de âmbar escuro, barba cerrada ruiva, camisa escura aberta sobre o peito largo, avental de couro queimado e tenaz curta pendurada no cinto junto aos fornos de barro da vila.
+**Raça:** Brasado
 **Ilha:** Vila do Vagalume Oculta
 **Facção:** Fornos da Ladeira Preta
 **Escola e sistema:** Golpe de Fornalha Alta (respiracao)
@@ -1531,6 +1652,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: West Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Ronda ágil do trapiche que avisa sobre barco suspeito tocando buzina curta de latão e correndo pela muralha.
 **Aparência:** Humana esguia e rápida de pele clara bronzeada, cabelo castanho curto preso com presilha de lata, blusa cinza fechada sob jaqueta curta amarela-escura, botas firmes de couro, buzina pequena no cordão do pescoço e sabre simples apoiado na mureta limpa diante do vento forte da enseada.
+**Raça:** Humano das Serras
 **Ilha:** Enseada do Trovão Solitária
 **Facção:** Guardas da Trilha de Inverno
 **Escola e sistema:** Saque de Estouro Seco (respiracao)
@@ -1544,6 +1666,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Fiscal de comportas e degraus d'água que treina jovens do vale a manter o pé firme contra correnteza forte.
 **Aparência:** Humano robusto de ombros caídos e joelhos marcados de pedra úmida, pele parda cheia de manchas de sol, cabelo preto curto com entradas leves, camisa cinza aberta no colarinho, calça marrom enrolada até o joelho e bastão de madeira de freixo encostado no muro baixo da queda d'água.
+**Raça:** Humano das Serras
 **Ilha:** Baía da Cascata Serena
 **Facção:** Bando das Lanternas de Cedro
 **Escola e sistema:** Cadência de Enchente Mansa (respiracao)
@@ -1557,6 +1680,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · raça: Basaltinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Mestre de roldanas pesadas que ergue vigas de navio e ferragens de cais sem precisar de junta inteira de bois.
 **Aparência:** Basaltina de corpo largo e ossos densos, pele cinzenta de pedra-pomes com manchas escuras fundas nas articulações dos punhos, cabelo áspero preso em coque firme com tira de couro, macacão azul-escuro de lona pesada, cinto com manilhas de ferro e cabo trançado enrolado no ombro junto ao guindaste de madeira do porto.
+**Raça:** Basaltino
 **Ilha:** Enseada do Horizonte Negra
 **Facção:** Martelos da Rocha Quente
 **Escola e sistema:** Base de Cantaria e Corrente (respiracao)
@@ -1570,6 +1694,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Breunos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Encarregado de passagens noturnas que apaga qualquer rastro de embarcação perdida sobre recifes de pedra escura.
 **Aparência:** Breuno alto de rosto estreito e pele fria em tom de cera apagada, orelhas levemente pontudas sob chapéu de aba molhada, olhos de pupilas largas refletindo espuma branca no escuro, unhas estreitas cor de chumbo, sobretudo de sarja fosca e gancho fino de abordagem preso junto à bota no trapiche quebrado.
+**Raça:** Breuno
 **Ilha:** Rocha do Naufrágio Negra
 **Facção:** Corte das Doze Noites Frias
 **Escola e sistema:** Passo de Cerração Baixa (respiracao)
@@ -1583,6 +1708,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · raça: Cristeiros · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Vigilante de escolta rápida que patrulha praias longas de vento forte e barra abordagens antes de os botes rasparem a areia.
 **Aparência:** Cristeira muito esguia e comprida de costelas alongadas, pele clara rosada queimada de sal, narinas estreitas e cabelos castanhos curtos com fita vermelha, jaqueta fina de lã verde-musgo fechada no pescoço, luvas leves e sabre comprido pendurado no ombro perto da restinga batida de espuma.
+**Raça:** Cristeiro
 **Ilha:** Praia das Almas Profunda
 **Facção:** Guardas da Trilha de Inverno
 **Escola e sistema:** Saque de Estouro Seco (respiracao)
@@ -1596,6 +1722,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: North Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Cedrinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Botânico de encosta fria que vende tintura amarga para enjoo de mar e pomada para pé rachado de gelo.
 **Aparência:** Cedrino baixo e largo de peito, pele mosqueada de musgo e nogueira com placas ásperas atrás dos joelhos e nos antebraços, cabelo preto crespo cheirando a folha macerada, túnica grossa de lã marrom, avental azul escuro com bolsos de saquinhos e cesto trançado de raízes secas diante da banca de madeira.
+**Raça:** Cedrino
 **Ilha:** Estreito da Cascata Selvagem
 **Facção:** Boticários da Folha Roxa
 **Escola e sistema:** Agulhada de Seiva Amarga (respiracao)
@@ -1609,6 +1736,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: B · raça: Brasados · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Capataz dos fornos da ladeira que escolta comboios de carvão seco e mantém as vigas das oficinas sempre abastecidas.
 **Aparência:** Brasada alta e de ombros firmes, pele quente com marcas naturais avermelhadas desenhando veios da clavícula ao pulso, olhos cor de cobre escuro, trança grossa preta presa sob lenço laranja, camisa cinza arregaçada, calça de lona firme e pá de ferro curta junto à fila de carroças cobertas na estrada seca.
+**Raça:** Brasado
 **Ilha:** Estreito do Fogo Morto Ardente
 **Facção:** Fornos da Ladeira Preta
 **Escola e sistema:** Golpe de Fornalha Alta (respiracao)
@@ -1622,6 +1750,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: S · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Veterano das vigílias costeiras que corta cabos de navios invasores em plena ressaca usando lâmina curva e fôlego calado.
 **Aparência:** Humano alto e seco de tronco largo, pele morena marcada por vento cortante, cabelo preto com fios brancos nas têmporas, jaqueta curta azul-escura reforçada sobre malha de lã, faixa vermelha gasta na cintura e espada curva apoiada firme contra o ombro na pedra molhada da baía.
+**Raça:** Humano das Serras
 **Ilha:** Baía da Serpente Serena
 **Facção:** Bando das Lanternas de Cedro
 **Escola e sistema:** Cadência de Enchente Mansa (respiracao)
@@ -1635,6 +1764,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · raça: Basaltinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Sopradora de fole aprendiz que mantém a brasa viva na caldeira do porto sem queimar o estoque de madeira boa.
 **Aparência:** Basaltina de dezessete anos com estatura baixa e ombros pesados, pele cinzenta de pedra-pomes com pequenas manchas escuras perto dos pulsos, cabelo grosso preto preso em lenço simples bem fechado, blusa de algodão marrom coberta até o pescoço, calça larga de lona e alça de couro do fole presa na mão no galpão coberto.
+**Raça:** Basaltino
 **Ilha:** Pontal do Vulcão Esquecido
 **Facção:** Fornos da Ladeira Preta
 **Escola e sistema:** Golpe de Fornalha Alta (respiracao)
@@ -1648,6 +1778,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: West Blue · cultura: Serras da Respiração (Demon Slayer) · rank: civil · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Carpinteiro de telhados e calhas que troca ripa podre na costa antes da estação de ventania e chuva torta.
 **Aparência:** Humano magro e ágil de pele clara manchada de sol, bigode ralo loiro, camisa de pano quadriculado presa no cinto, calça de brim cheia de pregos nos bolsos, chapéu de palha amassado e martelo de carpinteiro enfiado na alça junto à escada de madeira apoiada no armazém velho.
+**Raça:** Humano das Serras
 **Ilha:** Praia do Tubarão Dourada
 **Facção:** Independente (consertador de telhados e calhas)
 **Escola e sistema:** Base de Cantaria e Corrente (respiracao)
@@ -1661,6 +1792,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Breunos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Encarregada das adegas de gelo e salmoura que conserva peixe fresco e raízes delicadas durante meses quentes.
 **Aparência:** Breuna de pele pálida em tom de ardósia clara e mãos sempre geladas, orelhas levemente pontudas sob faixa de pano cinza, olhos de pupilas largas tranquilos na meia-luz da adega, unhas estreitas cor de chumbo, avental de couro comprido sobre roupa fechada de lã e termômetro simples de vidro na parede úmida de pedra.
+**Raça:** Breuno
 **Ilha:** Fondeadouro das Sombras Silencioso
 **Facção:** Independente (zeladora de gelo e salmoura)
 **Escola e sistema:** Passo de Cerração Baixa (respiracao)
@@ -1674,6 +1806,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Caçador de passagens alagadas que atravessa pântanos e rios turvos sem deixar a lâmina oxidar nem perder o rastro.
 **Aparência:** Humano alto de pernas fortes e pele trigueira marcada por picadas antigas, cabelos castanhos escuros raspados atrás, túnica leve azul-petróleo coberta por capa impermeável cinza, botas amarradas alto até a coxa e bainha vedada com cera escura nas costas junto à margem rasa da garganta.
+**Raça:** Humano das Serras
 **Ilha:** Garganta das Estrelas Brava
 **Facção:** Bando das Lanternas de Cedro
 **Escola e sistema:** Cadência de Enchente Mansa (respiracao)
@@ -1687,6 +1820,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: West Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Cristeiros · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Vigia de campanário que lê rajadas no alto da costa e solta bandeiras coloridas avisando sobre mudança súbita de tempo.
 **Aparência:** Cristeira alta e magra de pescoço comprido e peito fundo, pele clara rosada, narinas finas, cabelos pretos em trança curta batendo no ombro, blusa de lã azul-claro com mangas até o pulso, calça cinza bem firme e jogo de bandeiras dobradas em cima da mureta alta do pico.
+**Raça:** Cristeiro
 **Ilha:** Pico do Luar Esquecido
 **Facção:** Guardas da Trilha de Inverno
 **Escola e sistema:** Saque de Estouro Seco (respiracao)
@@ -1700,6 +1834,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Cedrinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Sangrador de troncos aromáticos que colhe resinas claras para unguento cicatrizante e selagem de cordas navais.
 **Aparência:** Cedrino baixo e largo de braços fortes, pele mosqueada de musgo e nogueira clara com cascas ásperas atrás dos punhos, unhas escuras rijas, cheiro constante de mata úmida nas roupas, colete verde-oliva sobre camisa cinza e faca curva curta enfiada no cinto junto aos vasos de barro amarrados ao tronco.
+**Raça:** Cedrino
 **Ilha:** Atol do Salitre Luminoso
 **Facção:** Boticários da Folha Roxa
 **Escola e sistema:** Agulhada de Seiva Amarga (respiracao)
@@ -1713,6 +1848,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: East Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Mestra de muro de arrimo e ancoragem costeira que ensina aprendizes a levantar pedra seca sem derrubar a própria força.
 **Aparência:** Humana forte e encurvada de tanto erguer bloco, pele parda cheia de poeira cinza nas sobrancelhas, cabelos grisalhos cortados curtos sob lenço branco, camisa de pano grosso sem botão, cinto largo de lona com prumo de ferro e colher de pedreiro descansando sobre o parapeito de pedra recém-assentada.
+**Raça:** Humano das Serras
 **Ilha:** Rocha do Vulcão Esquecida
 **Facção:** Independente (mestra de muro de pedra e ancoragem)
 **Escola e sistema:** Base de Cantaria e Corrente (respiracao)
@@ -1726,6 +1862,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: S · raça: Brasados · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Combatente veterano da escolta quente que segura avanços inteiros de inimigos usando lâmina em brasa e fôlego inquebrável.
 **Aparência:** Brasado alto e largo de costas retas, pele sempre morna com marcas avermelhadas nítidas subindo do peito até os pulsos, olhos cor de cobre intenso, cabelos pretos curtos espetados, casaco longo sem mangas em tom vinho escuro sobre camisa fechada e espada comprida com guarda de bronze apoiada junto ao muro quente do atol.
+**Raça:** Brasado
 **Ilha:** Atol das Estrelas Selvagem
 **Facção:** Fornos da Ladeira Preta
 **Escola e sistema:** Golpe de Fornalha Alta (respiracao)
@@ -1739,6 +1876,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: North Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Estafeta de inverno que leva remédios e mensagens por pontes estreitas usando arranques rápidos entre uma rajada e outra.
 **Aparência:** Humana ágil de passos curtos e pele clara corada de frio, cabelos loiros presos em trança fina com fita azul, casaco curto cinza forrado de lã escura, polainas firmes de couro até o joelho, luvas fechadas e bolsa impermeável presa no quadril na saída nevada da ponte de tábuas.
+**Raça:** Humano das Serras
 **Ilha:** Ilhote do Tubarão Cinzento
 **Facção:** Guardas da Trilha de Inverno
 **Escola e sistema:** Saque de Estouro Seco (respiracao)
@@ -1752,6 +1890,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: SS · raça: Basaltinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Guarda-mor dos faróis pesados que fecha estreitos inteiros com uma barra de ferro maciça quando frotas rivais tentam forçar passagem.
 **Aparência:** Basaltino muito alto e imenso de ombros pesados, pele cinzenta cor de pedra vulcânica salpicada de manchas escuras nas juntas e braços, barba curta áspera cinza-chumbo, colete de couro grosso sobre roupa escura de lã e marreta longa de ferro batido repousando ao lado da porta aberta do farol de rocha.
+**Raça:** Basaltino
 **Ilha:** Monte do Faroleiro Eterno
 **Facção:** Martelos da Rocha Quente
 **Escola e sistema:** Base de Cantaria e Corrente (respiracao)
@@ -1765,6 +1904,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: civil · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Lavadeira idosa de sessenta e oito anos que ferve lençóis de enfermaria em cinza limpa e ensina mocinhas a poupar o fôlego no tanque.
 **Aparência:** Humana idosa e miúda de costas arqueadas mas braços rijos, pele clara cheia de rugas fundas de sol e sabão, cabelos brancos presos num lenço bordado desbotado, avental grosso de pano cru sobre vestido escuro bem fechado, tamancos de madeira e bacia larga de zinco junto ao varal estendido atrás da casa.
+**Raça:** Humano das Serras
 **Ilha:** Vila dos Golfinhos Dourada
 **Facção:** Independente (lavadeira de lençóis de enfermaria)
 **Escola e sistema:** Cadência de Enchente Mansa (respiracao)
@@ -1778,6 +1918,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Breunos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Mensageiro noturno da corte que cruza bloqueios de porto vestido em pano escuro sem deixar pegada nem sombra longa.
 **Aparência:** Breuno esguio de pele pálida em tom de cinza-azulado frio, orelhas levemente pontudas e olhos de pupilas largas que não piscam no vento, cabelos negros lisos até a nuca, unhas estreitas cinzentas, capa comprida de lã fosca abotoada alta e canudo de bronze fechado no cinto junto à passagem escura do cais.
+**Raça:** Breuno
 **Ilha:** Passagem do Fogo Morto Perdida
 **Facção:** Corte das Doze Noites Frias
 **Escola e sistema:** Passo de Cerração Baixa (respiracao)
@@ -1791,6 +1932,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Cuidadora de estufa que cultiva plantas amargas para extratos e ensina recrutas a manter o pulso quieto na poda.
 **Aparência:** Humana de porte mediano e rosto calmo, pele parda clara com pequenas manchas de terra nos antebraços, cabelo castanho ondulado preso em rabo baixo, bata branca com mangas arregaçadas, avental verde cheio de etiquetas de papelão e tesoura curva na mão entre os canteiros cobertos de lona clara.
+**Raça:** Humano das Serras
 **Ilha:** Vila do Segredo Fértil
 **Facção:** Boticários da Folha Roxa
 **Escola e sistema:** Agulhada de Seiva Amarga (respiracao)
@@ -1804,6 +1946,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Cristeiros · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Escoteiro de penhasco que sobe laje lisa sob garoa pesada para mapear pontos cegos antes de qualquer barco descer âncora.
 **Aparência:** Cristeiro muito alto e magro de pescoço fino e braços compridos, pele clara rosada marcada pelo vento frio, narinas estreitas, cabelo preto ralo sob gorro de pano escuro, capa fina impermeável cinza-chumbo, corda leve nos ombros e caderno encerado de couro preso à cintura na beirada escorregadia da escarpa.
+**Raça:** Cristeiro
 **Ilha:** Escarpada do Naufrágio Serena
 **Facção:** Guardas da Trilha de Inverno
 **Escola e sistema:** Passo de Cerração Baixa (respiracao)
@@ -1817,6 +1960,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · raça: Cedrinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Coletora de cascas medicinais das quedas d'água que também aplica dardos curtos de seiva para travar feras grandes nas trilhas.
 **Aparência:** Cedrina baixa e forte, pele mosqueada de nogueira e musgo claro com marcas naturais ásperas nos antebraços e joelhos, cabelo castanho-avermelhado curto, túnica fechada de pano escuro com alças de couro, pochete cheia de agulhas protegidas em bambu e cheiro constante de mata fresca sob a bruma da cascata.
+**Raça:** Cedrino
 **Ilha:** Santuário da Cascata Escarpado
 **Facção:** Boticários da Folha Roxa
 **Escola e sistema:** Agulhada de Seiva Amarga (respiracao)
@@ -1830,6 +1974,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: North Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Basaltinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Reparador de pregos grandes e chapas de forno que ajuda pescadores do norte a manter fogões acesos no inverno pesado.
 **Aparência:** Basaltino robusto de pescoço curto e braços grossos, pele cinzenta cor de pedra-pomes com manchas escuras sobre os cotovelos, cabelo áspero castanho-escuro, camisa de flanela xadrez fechada sob avental de couro grosso, calça de lona firme e martelo de bola descansando na bigorna curta junto à porta de madeira.
+**Raça:** Basaltino
 **Ilha:** Garganta das Conchas Ardente
 **Facção:** Martelos da Rocha Quente
 **Escola e sistema:** Golpe de Fornalha Alta (respiracao)
@@ -1843,6 +1988,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: East Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Piloto de barco de apoio que resgata pescadores pegos por viração súbita e treina fôlego regular nas remadas longas.
 **Aparência:** Humano alto de costas largas e peito forte, pele morena marcada de sol e maresia, cabelos pretos cacheados com fios brancos, camisa azul-marinho de mangas dobradas, cinto de pano grosso e remo comprido de cedro encostado nos postes do cais sereno onde amarram as embarcações pequenas.
+**Raça:** Humano das Serras
 **Ilha:** Porto do Marinheiro Sereno
 **Facção:** Bando das Lanternas de Cedro
 **Escola e sistema:** Cadência de Enchente Mansa (respiracao)
@@ -1856,6 +2002,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: North Blue · cultura: Serras da Respiração (Demon Slayer) · rank: B · raça: Brasados · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Especialista em sinalizadores de calor e arranques curtos que ilumina nevoeiro fechado para guiar frotas amigas em perigo.
 **Aparência:** Brasada de porte ágil e ombros largos, pele quente sempre corada com veios avermelhados nítidos nos pulsos e perto da clavícula, olhos cor de âmbar vivo, cabelos castanho-ruivos curtos, jaqueta curta de couro marrom com bolsos de pavio seco, luvas grossas e tubo curto de latão apoiado na mureta da península.
+**Raça:** Brasado
 **Ilha:** Península do Fogo Morto Luminosa
 **Facção:** Fornos da Ladeira Preta
 **Escola e sistema:** Saque de Estouro Seco (respiracao)
@@ -1869,6 +2016,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Sondadora de fundo que mede profundidade de canal usando chumbada e cabo fino antes dos navios de carga entrarem.
 **Aparência:** Humana de porte médio e ombros firmes, pele bronzeada de sol constante, cabelo preto liso amarrado em lenço cinza, blusa branca de mangas dobradas, calça de brim encerado e rolo de cabo com peso de chumbo na mão sobre a proa estreita de um bote de madeira na enseada.
+**Raça:** Humano das Serras
 **Ilha:** Enseada das Almas Soberana
 **Facção:** Bando das Lanternas de Cedro
 **Escola e sistema:** Cadência de Enchente Mansa (respiracao)
@@ -1882,6 +2030,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: B · raça: Basaltinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Forjador de âncoras e chapas de defesa que testa resistência de cada barra no impacto pesado contra rocha viva.
 **Aparência:** Basaltino muito largo de costas curvadas e antebraços grossos, pele cinzenta cor de pedra-pomes com marcas escuras fundas perto dos ombros, cabelo preto áspero curto, calça de lona preta queimada na barra, avental pesado de couro e malho grande apoiado em cima de um bloco de basalto no galpão da forja.
+**Raça:** Basaltino
 **Ilha:** Estreito do Fogo Morto Ardente
 **Facção:** Martelos da Rocha Quente
 **Escola e sistema:** Golpe de Fornalha Alta (respiracao)
@@ -1895,6 +2044,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Breunos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Vigilante noturna das docas frias que descobre barco sem bandeira pelo som da água batendo no casco encoberto.
 **Aparência:** Breuna esguia de pele pálida em tom de cera apagada, orelhas levemente pontudas sob capuz cinza-chumbo, olhos de pupilas largas atentos ao movimento na bruma, unhas estreitas de cor escura, casaco fechado de sarja fosca e espada curta sem brilho presa junto ao quadril sobre os degraus úmidos do píer.
+**Raça:** Breuno
 **Ilha:** Vila das Gaivotas Silenciosa
 **Facção:** Corte das Doze Noites Frias
 **Escola e sistema:** Passo de Cerração Baixa (respiracao)
@@ -1908,6 +2058,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · raça: Cristeiros · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Batedor de falésia que corre por passarelas estreitas contra vento de proa e corta ganchos de abordagem antes da subida.
 **Aparência:** Cristeiro leve de ombros finos e pescoço comprido, pele castanho-rosada marcada de vento salgado, narinas estreitas, cabelos castanhos curtos varridos de lado, colete cinza-claro sobre camisa azul ajustada, luvas de pano e sabre fino encostado na mureta limpa da alvorada.
+**Raça:** Cristeiro
 **Ilha:** Abrigo da Alvorada Feroz
 **Facção:** Guardas da Trilha de Inverno
 **Escola e sistema:** Saque de Estouro Seco (respiracao)
@@ -1921,6 +2072,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · raça: Cedrinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Apanhadora de folhas e musgo fresco que fornece enchimento seco e chás brandos para as camas de viagem dos vigias.
 **Aparência:** Cedrina baixa e atarracada de ombros firmes, pele mosqueada de musgo e nogueira com placas ásperas atrás dos joelhos e antebraços, cabelos cacheados curtos com cheiro doce de resina fresca, túnica verde-escura de pano simples, avental bege e cesto cheio de ervas amarrado nas costas perto do trilho de barro.
+**Raça:** Cedrino
 **Ilha:** Cabo das Estrelas Sagrado
 **Facção:** Boticários da Folha Roxa
 **Escola e sistema:** Agulhada de Seiva Amarga (respiracao)
@@ -1934,6 +2086,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Brasados · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Chefe de escolta de caldeiras que protege carretas de carvão mineral e derruba invasor usando espada larga e fôlego ardente.
 **Aparência:** Brasado alto e largo de tronco firme, pele quente corada com marcas naturais avermelhadas subindo da clavícula aos pulsos, olhos cor de cobre escuro, cabelo preto raspado curto nos lados, jaqueta curta marrom-escura aberta sobre blusa cinza, faixa larga vermelha e sabre pesado junto às caixas de ferro no pátio da costa.
+**Raça:** Brasado
 **Ilha:** Costa do Dragão Esmeralda
 **Facção:** Fornos da Ladeira Preta
 **Escola e sistema:** Golpe de Fornalha Alta (respiracao)
@@ -1947,6 +2100,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: West Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Jovem ajudante de dezesseis anos que recolhe boias de sinalização soltas e corre pela doca avisando embarcações de entrada.
 **Aparência:** Humano jovem de estatura mediana e ombros leves, pele parda clara cheia de sardas no nariz, cabelo castanho liso sob boné cinza simples, camisa de algodão azul fechada até o pescoço, calça marrom dobrada no tornozelo, sapatos de couro fechados e boia de madeira pintada de vermelho apoiada no braço junto ao píer.
+**Raça:** Humano das Serras
 **Ilha:** Canal do Dragão Esmeraldo
 **Facção:** Independente (recolhedor de boias e apitos de sinal)
 **Escola e sistema:** Saque de Estouro Seco (respiracao)
@@ -1960,6 +2114,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: North Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Assentadora de degraus e rampas de pedra que mantém o acesso das docas seguro mesmo coberto de geada fina.
 **Aparência:** Humana de porte largo e braços calejados, pele clara avermelhada de frio, cabelos castanhos curtos com fios brancos presos num gorro cinza, jaqueta acolchoada marrom, cinto largo de lona com picareta curta e luvas grossas descansando na escadaria de pedra limpa sobre a encosta alta.
+**Raça:** Humano das Serras
 **Ilha:** Planalto do Penedo Esquecido
 **Facção:** Independente (assentadora de degraus de cais)
 **Escola e sistema:** Base de Cantaria e Corrente (respiracao)
@@ -1973,6 +2128,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Basaltinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Levantador de casco e chefe de dique seco que vira embarcações pesadas usando alavancas de ferro e tronco estável.
 **Aparência:** Basaltino imenso de costas maciças e mãos enormes, pele cinzenta cor de pedra vulcânica com manchas escuras nas juntas dos pulsos e ombros, cabelo preto áspero muito curto, calça de brim encerado sem camisa de manga longa sob avental de couro e barra pesada de ferro apoiada no ombro diante das escoras do dique.
+**Raça:** Basaltino
 **Ilha:** Escarpada da Maré Solitária
 **Facção:** Martelos da Rocha Quente
 **Escola e sistema:** Base de Cantaria e Corrente (respiracao)
@@ -1986,6 +2142,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: East Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Breunos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Pescadora de lula na madrugada que lê o reflexo das lanternas na água escura sem precisar de boia barulhenta.
 **Aparência:** Breuna baixa e ágil de pele fria cor de ardósia clara, orelhas levemente pontudas quase cobertas por lenço escuro, olhos de pupilas largas refletindo a luz do mar, unhas finas cinzentas, camisa de manga comprida acolchoada sobre calça azul escura e puçá comprido apoiado no bote estreito perto da doca rochosa.
+**Raça:** Breuno
 **Ilha:** Vila das Sombras Rochosa
 **Facção:** Independente (pescadora de lula na madrugada)
 **Escola e sistema:** Passo de Cerração Baixa (respiracao)
@@ -1999,6 +2156,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: civil · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Cozinheira de ponte que serve caldo grosso de raiz para viajantes enregelados e ensina fôlego calmo aos netos diante do fogão.
 **Aparência:** Humana de porte redondo e rosto bem-humorado, pele morena clara brilhando de vapor quente, cabelos grisalhos presos em rede branca, avental listrado comprido sobre camisa azul fechada, panos limpos nos ombros e colher de pau longa mexendo panela funda sobre braseiro na cabeceira abrigada da ponte.
+**Raça:** Humano das Serras
 **Ilha:** Passagem da Cascata Pacífica
 **Facção:** Independente (vendedora de caldo quente de raiz)
 **Escola e sistema:** Cadência de Enchente Mansa (respiracao)
@@ -2012,6 +2170,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: S · raça: Cristeiros · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Esquadrinhador de recifes que avança em arrancadas fulminantes sobre lajes quebradas para interceptar espiões antes que fujam para o largo.
 **Aparência:** Cristeiro de ossatura alongada e pescoço fino, pele clara rosada marcada por pequenas cicatrizes secas de cascalho, narinas estreitas, cabelos loiros ralos curtos, casaco fino cinza-escuro com botões de latão, botas leves e sabre estreito apoiado sobre a pedra molhada do atol.
+**Raça:** Cristeiro
 **Ilha:** Atol do Trovão Luminoso
 **Facção:** Guardas da Trilha de Inverno
 **Escola e sistema:** Saque de Estouro Seco (respiracao)
@@ -2025,6 +2184,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · raça: Cedrinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Enfermeira de bordo que prepara infusões calmantes contra febre de viagem e costura ataduras reforçadas com fibra vegetal.
 **Aparência:** Cedrina baixa e segura de ombros largos, pele mosqueada de musgo e nogueira clara com marcas ásperas atrás dos punhos, cabelo preto cacheado preso com pano branco, bata fechada verde-clara sob avental limpo de bolsos, cheiro nítido de folha amassada e maleta pequena de couro apoiada sobre caixote de madeira no cais.
+**Raça:** Cedrino
 **Ilha:** Ilhote das Gaivotas Distante
 **Facção:** Boticários da Folha Roxa
 **Escola e sistema:** Agulhada de Seiva Amarga (respiracao)
@@ -2038,6 +2198,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: East Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Brasados · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Recuperador de ferragens naufragadas que desentorta pregos velhos no calor do braseiro e revende chapas boas para barcos humildes.
 **Aparência:** Brasado largo e baixo de sangue quente que deixa o rosto corado sob brisa fria, veios avermelhados nítidos sobre os pulsos e a lateral do pescoço, olhos cor de âmbar escuro, cabelo preto encaracolado, camisa cinza aberta no peito largo, avental cheio de manchas de ferrugem e tenaz torta junto à pilha de sucata seca.
+**Raça:** Brasado
 **Ilha:** Angra do Trovão Ardente
 **Facção:** Fornos da Ladeira Preta
 **Escola e sistema:** Golpe de Fornalha Alta (respiracao)
@@ -2051,6 +2212,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Vigia de comportas salgadas que controla a entrada da maré nos tanques de secagem e treina fôlego calmo segurando correntes sob chuva.
 **Aparência:** Humana forte de estatura média, pele morena marcada pelo reflexo da água, cabelos castanhos curtos molhados de borrifos, capa encerada azul-escura sobre roupa fechada cinza, botas grossas até o joelho e vareta graduada de madeira apoiada no corrimão de ferro do canal.
+**Raça:** Humano das Serras
 **Ilha:** Canal do Temporal Eterno
 **Facção:** Bando das Lanternas de Cedro
 **Escola e sistema:** Cadência de Enchente Mansa (respiracao)
@@ -2064,6 +2226,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: West Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · raça: Basaltinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Cortador aprendiz de laje para calçada de porto que aguenta o tranco da picareta o dia inteiro sem perder o prumo.
 **Aparência:** Basaltino robusto de ombros baixos e pesados, pele cinzenta cor de pedra-pomes com manchas escuras sobre os nós dos dedos, cabelo grosso e preto bem curto, blusa de brim cinza com mangas arregaçadas, calça larga amarrada com corda e picareta de ponta grossa descansando na pedra branca recém-lascada.
+**Raça:** Basaltino
 **Ilha:** Monte do Coral Bravo
 **Facção:** Martelos da Rocha Quente
 **Escola e sistema:** Base de Cantaria e Corrente (respiracao)
@@ -2077,6 +2240,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Batedor noturno de vigília que desliza entre destroços e névoa rasa avisando barcos amigos sobre patrulhas da corte rival.
 **Aparência:** Humano magro e reto de pele trigueira queimada de frio, cabelos pretos curtos com risco branco antigo na sobrancelha, roupa escura ajustada de lã fosca sob capa curta cinza-chumbo, polainas amarradas alto e sabre fino descansando atrás do ombro sobre um muro partido pela maré.
+**Raça:** Humano das Serras
 **Ilha:** Ilha das Almas Perdida
 **Facção:** Bando das Lanternas de Cedro
 **Escola e sistema:** Passo de Cerração Baixa (respiracao)
@@ -2090,6 +2254,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · raça: Breunos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Vendedora de óleos finos de lanterna que atua de fachada para colher rumores e rastrear quem pergunta demais sobre a corte.
 **Aparência:** Breuna esguia de pele fria cor de ardósia clara, orelhas levemente pontudas sob lenço de seda cinza, olhos de pupilas largas sempre atentos à porta, unhas finas escuras, vestido comprido fechado azul-chumbo com avental discreto e fila de frascos claros sobre o balcão gasto próximo ao cais escuro.
+**Raça:** Breuno
 **Ilha:** Farol das Estrelas Oculto
 **Facção:** Corte das Doze Noites Frias
 **Escola e sistema:** Passo de Cerração Baixa (respiracao)
@@ -2103,6 +2268,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: C · raça: Brasados · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Carregador de chapas quentes de ferro que auxilia a fornalha do recife e abre espaço no píer contra brigão de taverna.
 **Aparência:** Brasado atarracado e forte, pele quente sempre corada com veios avermelhados nítidos sobre os pulsos e a garganta, olhos cor de cobre vivo, cabelos castanhos curtos, regata cinza grossa sob avental de couro e luvas de algodão duplo descansando na borda do carrinho de ferro no cais pedregoso.
+**Raça:** Brasado
 **Ilha:** Recife da Maré Feroz
 **Facção:** Fornos da Ladeira Preta
 **Escola e sistema:** Golpe de Fornalha Alta (respiracao)
@@ -2116,6 +2282,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: North Blue · cultura: Serras da Respiração (Demon Slayer) · rank: civil · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Consertadora de sinetas e campainhas de porto que afina cada bronze pelo sopro e pelo ouvido sem usar martelo pesado.
 **Aparência:** Humana magra de meia-idade com pele clara marcada de frio, cabelos grisalhos em trança curta batendo na gola, óculos redondos presos em cordão, casaco azul-marinho fechado de lã grossa e caixa cheia de pequenas limas e sinos de bronze alinhados sobre a bancada junto ao farolete de madeira.
+**Raça:** Humano das Serras
 **Ilha:** Refúgio das Estrelas Alto
 **Facção:** Independente (consertadora de sinetas de porto)
 **Escola e sistema:** Saque de Estouro Seco (respiracao)
@@ -2129,6 +2296,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · rank: E · raça: Cristeiros · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Batedor de mata leve que recolhe raízes amargas em paredões altos onde só corpo fino e pulmão longo chegam sem cair.
 **Aparência:** Cristeiro jovem e comprido de pescoço fino e braços leves, pele castanho-rosada queimada de sol, narinas estreitas, cabelo castanho espetado, camisa de algodão cru fechada com mangas enroladas, calça marrom de cordão e cesto leve amarrado na cintura junto à encosta pedregosa da praia.
+**Raça:** Cristeiro
 **Ilha:** Praia das Gaivotas Esmeralda
 **Facção:** Boticários da Folha Roxa
 **Escola e sistema:** Agulhada de Seiva Amarga (respiracao)
@@ -2142,6 +2310,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Cedrinos · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Preparadora de antídotos de campo que usa agulhas finas de seiva amarga para segurar monstros grandes até a chegada dos vigias.
 **Aparência:** Cedrina baixa e rija de ombros firmes, pele mosqueada de musgo escuro e nogueira com placas ásperas nos antebraços, unhas escuras rijas, cabelos pretos presos em coque alto com haste de madeira, bata cinza-musgo bem fechada sobre calça escura e estojo comprido de couro cheirando a folha macerada no cinto.
+**Raça:** Cedrino
 **Ilha:** Planalto do Vagalume Distante
 **Facção:** Boticários da Folha Roxa
 **Escola e sistema:** Agulhada de Seiva Amarga (respiracao)
@@ -2155,6 +2324,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: East Blue · cultura: Serras da Respiração (Demon Slayer) · rank: D · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Construtor de barcos rasos de pesca que dobra madeira no vapor e ensina aprendizes a soprar calma no trabalho pesado.
 **Aparência:** Humano alto e magro de antebraços marcados de serragem e queimadura de vapor, pele clara vermelha de praia, bigode grisalho aparado, camisa cinza aberta no colarinho, calça de brim dobrada na barra e enxó curva presa no avental ao lado de um casco inacabado apoiado na areia clara.
+**Raça:** Humano das Serras
 **Ilha:** Enseada da Bruma Serena
 **Facção:** Independente (construtor de barcos rasos de pesca)
 **Escola e sistema:** Base de Cantaria e Corrente (respiracao)
@@ -2168,6 +2338,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Novo Mundo · cultura: Serras da Respiração (Demon Slayer) · rank: A · raça: Brasados · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Guarda-chama dos armazéns de pólvora seca que ilumina canais em crise e derruba invasor usando golpe quente e seco.
 **Aparência:** Brasado alto e largo de mãos sempre mornas, pele corada com marcas naturais avermelhadas subindo da clavícula aos pulsos, olhos cor de cobre intenso, cabelos castanho-escuros curtos, capa curta vinho escuro sobre camisa de algodão grosso, cinturão cheio de pavios secos e sabre largo junto aos barris selados do porto.
+**Raça:** Brasado
 **Ilha:** Porto do Trovão Sagrado
 **Facção:** Fornos da Ladeira Preta
 **Escola e sistema:** Golpe de Fornalha Alta (respiracao)
@@ -2181,6 +2352,7 @@ ID: a definir; 30 anos; Polidora de lâminas comuns; Cidadela da Forja Salgada (
 `original: sim · mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · rank: B · raça: Humanos das Serras · sistema: respiracao · coleção: SERRAS_PERSONAGENS`
 **Papel:** Guia de estreito que conduz embarcações pequenas por canais de maré rápida mantendo leme firme e respiração sem sobressalto.
 **Aparência:** Humana de porte firme e ombros secos de remar todo dia, pele morena marcada de vento e sal, cabelos pretos presos em rabo alto com lenço azul-claro, camisa branca de mangas arregaçadas sob colete encerado cinza, calça firme de brim e croque comprido apoiado na amurada de pedra do estreito iluminado.
+**Raça:** Humano das Serras
 **Ilha:** Estreito das Conchas Luminoso
 **Facção:** Bando das Lanternas de Cedro
 **Escola e sistema:** Cadência de Enchente Mansa (respiracao)

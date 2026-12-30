@@ -4375,7 +4375,7 @@
       }
       for (const t of T.textos) {
         if (!t || !t.id || store.porId.has(t.id)) continue;
-        const e = { id: t.id, nome: t.nome, cat: t.cat, arq: t.arq, cultura: t.cultura || '', mar: t.mar || '', rank: '', texto: t.mestre ? '' : String(t.texto || ''), mestre: t.mestre ? String(t.texto || '') : '', nota: !!t.nota };
+        const e = { id: t.id, nome: t.nome, cat: t.cat, arq: t.arq, cultura: t.cultura || '', mar: t.mar || '', rank: t.rank || '', texto: t.mestre ? '' : String(t.texto || ''), mestre: t.mestre ? String(t.texto || '') : '', nota: !!t.nota };
         if (!e.texto && !e.mestre) continue;
         indexar(e);
         store.entradas.push(e);

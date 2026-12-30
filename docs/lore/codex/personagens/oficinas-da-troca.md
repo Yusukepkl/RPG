@@ -24,9 +24,10 @@
 - Blocos de até 150 palavras feitos para a IA narradora povoar oficinas e cais industriais com gente real.
 
 ## CAN-WINRY-ROCKBELL — Elaine Ferraz
-`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: civil · estágio: 0 · região: South Blue · coleção: NPC_BANK`
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: civil · estágio: 0 · região: South Blue · coleção: NPC_BANK · raça: OFI-RAC-01`
 **Papel:** Monta próteses de latão e ferro no cais; perde a calma com quem enferruja o serviço dela.
 **Aparência:** Humana atarracada de pele morena clara e braços firmes, cabelo castanho-escuro grosso preso num nó baixo com dois grampos de ferro, avental grosso de couro marrom por cima de camisa cinza de manga arregaçada, calça de brim encardida e cinto largo cheio de chaves de boca.
+**Raça:** Humano das Oficinas
 **Voz (lore nova):**
 Rank: — · Região: South Blue · Papel: Monta próteses de latão e ferro no cais; perde a calma com quem enferruja o serviço dela.
 **Jeito:** Fala depressa, briga primeiro e conserta depois; puxa rebite, graxa de baleia e manutenção em dia.
@@ -38,9 +39,10 @@ Rank: — · Região: South Blue · Papel: Monta próteses de latão e ferro no 
 <!-- dados: {"_col":"NPC_BANK","_ord":124,"id":"CAN-WINRY-ROCKBELL","name":"Elaine Ferraz","aliases":[],"gender":"f","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"mecânica de próteses","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","South Blue"]} -->
 
 ## CAN-MAES-HUGHES — Júlio Caldas
-`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Especialista/Detetive · estágio: 0 · rank: C · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Especialista/Detetive · estágio: 0 · rank: C · região: Grand Line · coleção: NPC_BANK · raça: OFI-RAC-01`
 **Papel:** Escrivão e investigador de porto que mistura conta de alfândega com história do filho pequeno.
 **Aparência:** Humano esguio de pele clara amorenada e ombros levemente curvos de escrivaninha, cabelo castanho-avermelhado curto e desalinhado na nuca, barba rala por fazer, casaco xadrez verde-oliva abotoado sobre colete de lã bege, pasta de couro marrom sob o braço e corrente fina de latão no bolso do peito.
+**Raça:** Humano das Oficinas
 **Voz (lore nova):**
 Rank: C · Região: Grand Line · Papel: Escrivão e investigador de porto que mistura conta de alfândega com história do filho pequeno.
 **Jeito:** Conversa solta e simpática que seca de repente quando a soma da guia não bate; sempre puxa o caderno de anotações e o medalhão da família.
@@ -52,9 +54,10 @@ Rank: C · Região: Grand Line · Papel: Escrivão e investigador de porto que m
 <!-- dados: {"_col":"NPC_BANK","_ord":125,"id":"CAN-MAES-HUGHES","name":"Júlio Caldas","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Detetive","crewClass":"Especialista/Detetive","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","especialista","governo"]} -->
 
 ## CAN-RIZA-HAWKEYE — Elisa Marques
-`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Atirador · estágio: 0 · rank: A · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Atirador · estágio: 0 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: OFI-RAC-01`
 **Papel:** Atiradora de convés precisa; segura os segredos e os exageros de Rui Breda.
 **Aparência:** Humana alta e reta de pele oliva e expressão serena, cabelo preto cortado na altura da orelha com risca lateral limpa, olhos cinzentos firmes, jaqueta longa de lona cinza-ardósia com botões de osso, lenço cinza amarrado na alça de bronze da carabina apoiada no quadril e botas baixas de sola grossa.
+**Raça:** Humano das Oficinas
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Atiradora de convés precisa; segura os segredos e os exageros de Rui Breda.
 **Jeito:** Frases curtas, retas e sem enfeite; ritmo de quem conta passo e vento, sempre lembrando prazo e erro antigo.
@@ -66,9 +69,10 @@ Rank: A · Região: Grand Line · Papel: Atiradora de convés precisa; segura os
 <!-- dados: {"_col":"NPC_BANK","_ord":126,"id":"CAN-RIZA-HAWKEYE","name":"Elisa Marques","aliases":[],"gender":"f","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","governo"]} -->
 
 ## CAN-ALPHONSE-ELRIC — Pietro Vilela
-`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: South Blue · coleção: NPC_BANK`
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: South Blue · coleção: NPC_BANK · raça: OFI-RAC-04`
 **Papel:** Alma presa dentro de uma couraça oca de ferro batido; a exceção nascida do pacto errado.
 **Aparência:** Calcino largo e alto abrigado numa couraça oca de ferro batido com chapas cinza-escuras rebitadas à mão, elmo arredondado de viseira curta sem penacho, ombreiras abauladas gastas de maresia, aro estreito de bronze no pescoço que chia ao girar e manoplas grossas cheias de riscos pequenos de oficina.
+**Raça:** Calcino
 **Voz (lore nova):**
 Rank: A · Região: South Blue · Papel: Alma presa dentro de uma couraça oca de ferro batido; a exceção nascida do pacto errado.
 **Jeito:** Educado, calmo e paciente; fala de livro velho, gato de doca e do temperamento quente do irmão mais velho.
@@ -80,9 +84,10 @@ Rank: A · Região: South Blue · Papel: Alma presa dentro de uma couraça oca d
 <!-- dados: {"_col":"NPC_BANK","_ord":127,"id":"CAN-ALPHONSE-ELRIC","name":"Pietro Vilela","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"alma numa armadura","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"A","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":"discreto","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue"]} -->
 
 ## CAN-EDWARD-ELRIC — Natan Vilela
-`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · estágio: 4 · rank: A · região: South Blue · coleção: NPC_BANK`
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · estágio: 4 · rank: A · região: South Blue · coleção: NPC_BANK · raça: OFI-RAC-03`
 **Papel:** Alquimista moço de braço de latão que corre atrás de consertar o desastre feito com o irmão.
 **Aparência:** Latonado baixo e nervoso de pele clara sardenta, cabelo castanho-dourado curto jogado para o lado sem trança, sobrancelhas espessas, gibão de sarja verde-escura com mangas empoeiradas de giz branco, calça preta remendada nos joelhos e braço direito inteiro em placas de latão fosco presas ao ombro por rebites limpos.
+**Raça:** Latonado
 **Voz (lore nova):**
 Rank: A · Região: South Blue · Papel: Alquimista moço de braço de latão que corre atrás de consertar o desastre feito com o irmão.
 **Jeito:** Fala rápido, corta argumento pela metade e não engole pena; puxa conta de material, dívida velha e orgulho teimoso.
@@ -94,9 +99,10 @@ Rank: A · Região: South Blue · Papel: Alquimista moço de braço de latão qu
 <!-- dados: {"_col":"NPC_BANK","_ord":128,"id":"CAN-EDWARD-ELRIC","name":"Natan Vilela","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Alquimista","crewClass":"Inventor/Alquimista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"A","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":"discreto","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","inventor"]} -->
 
 ## CAN-ALEX-LOUIS-ARMSTRONG — Alcino Alencar
-`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: OFI-RAC-01`
 **Papel:** Alquimista grandão de braço grosso e choro fácil quando vê coragem de gente simples.
 **Aparência:** Humano enorme e corado de peito largo e antebraços grossos, cabelo preto cheio com fios grisalhos nas têmporas, barba cerrada bem aparada, casaco pesado cor de chumbo fechado até o peito sobre camisa branca de colarinho aberto e cordão grosso de cânhamo enrolado na mão.
+**Raça:** Humano das Oficinas
 **Voz (lore nova):**
 Rank: A · Região: Grand Line · Papel: Alquimista grandão de braço grosso e choro fácil quando vê coragem de gente simples.
 **Jeito:** Voz cheia de peito e pompa seca; elogia até nó bem dado e se comove com qualquer gesto de união.
@@ -108,9 +114,10 @@ Rank: A · Região: Grand Line · Papel: Alquimista grandão de braço grosso e 
 <!-- dados: {"_col":"NPC_BANK","_ord":129,"id":"CAN-ALEX-LOUIS-ARMSTRONG","name":"Alcino Alencar","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","governo"]} -->
 
 ## CAN-IZUMI-CURTIS — Sueli Pacheco
-`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Cozinheiro/Combatente · estágio: 4 · rank: S · região: South Blue · coleção: NPC_BANK`
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Cozinheiro/Combatente · estágio: 4 · rank: S · região: South Blue · coleção: NPC_BANK · raça: OFI-RAC-01`
 **Papel:** Dona de açougue e mestra dura de Natan Vilela e Pietro Vilela.
 **Aparência:** Humana forte de ombros quadrados e pele bronzeada de balcão, cabelo castanho-escuro crespo preso num lenço bordô amarrado atrás, avental grosso de lona branca salpicado de sal grosso sobre camiseta preta de manga curta, sandálias fechadas de couro e gancho pequeno de ferro preso no cinto.
+**Raça:** Humano das Oficinas
 **Voz (lore nova):**
 Rank: S · Região: South Blue · Papel: Dona de açougue e mestra dura de Natan Vilela e Pietro Vilela.
 **Jeito:** Conversa seca de balcão sujo de sal grosso; puxa preço de carne, suor real e vergonha na cara.
@@ -122,9 +129,10 @@ Rank: S · Região: South Blue · Papel: Dona de açougue e mestra dura de Natan
 <!-- dados: {"_col":"NPC_BANK","_ord":130,"id":"CAN-IZUMI-CURTIS","name":"Sueli Pacheco","aliases":[],"gender":"f","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"cozinheiro","subclass":"Combatente","crewClass":"Cozinheiro/Combatente","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"S","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","cozinheiro"]} -->
 
 ## CAN-SCAR — Samir Haddad
-`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: OFI-RAC-02`
 **Papel:** Sobrevivente de um massacre antigo que dá caça a alquimistas de patente oficial.
 **Aparência:** Ocreno alto e seco de pele parda-avermelhada marcada de sol, olhos cor de âmbar quietos e cabelo preto raspado nas laterais com topo curto grisalho, capa leve de linho cru sobre túnica cinza de gola alta, bota empoeirada e antebraço esquerdo inteiramente enfaixado em couro escuro e pano úmido.
+**Raça:** Ocreno
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Sobrevivente de um massacre antigo que dá caça a alquimistas de patente oficial.
 **Jeito:** Voz rouca e pausada de quem conta dívida no osso; fala de terra queimada, perda e hora de pagar.
@@ -136,9 +144,10 @@ Rank: S · Região: Grand Line · Papel: Sobrevivente de um massacre antigo que 
 <!-- dados: {"_col":"NPC_BANK","_ord":131,"id":"CAN-SCAR","name":"Samir Haddad","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-ROY-MUSTANG — Rui Breda
-`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: OFI-RAC-01`
 **Papel:** Comandante de fogo seco e lábia mansa, de olho no leme alto do governo.
 **Aparência:** Humano esguio de pele clara e postura relaxada, cabelo preto ondulado penteado para trás com alguns fios soltos na testa, sorriso torto contido, casaco comprido marrom-café de gola alta e botões escuros, luva curta de couro cru sem desenho e anel grosso de ferro junto à fivela metálica do cinto.
+**Raça:** Humano das Oficinas
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Comandante de fogo seco e lábia mansa, de olho no leme alto do governo.
 **Jeito:** Conversa mansa de sala de jogo que esfria em uma frase; puxa vento úmido, favores e gente fora de lugar.
@@ -150,9 +159,10 @@ Rank: S · Região: Grand Line · Papel: Comandante de fogo seco e lábia mansa,
 <!-- dados: {"_col":"NPC_BANK","_ord":132,"id":"CAN-ROY-MUSTANG","name":"Rui Breda","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao","governo"]} -->
 
 ## CAN-GREED — Rocco Cordeiro
-`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: entidade · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: entidade · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: OFI-RAC-04`
 **Papel:** Ser feito em laboratório que quer tudo o que brilha e protege quem fecha com ele.
 **Aparência:** Calcino de porte médio e olhar malandro, pele clara que endurece em tom cinza-pedra nos nós dos dedos e nos antebraços, cabelo castanho bagunçado de comprimento médio com barba por fazer, colete de couro marrom desgastado sobre camisa vinho de mangas dobradas, botas pesadas e moeda furada girando entre os dedos.
+**Raça:** Calcino
 **Voz (lore nova):**
 Rank: S · Região: Grand Line · Papel: Ser feito em laboratório que quer tudo o que brilha e protege quem fecha com ele.
 **Jeito:** Humor de taberna e fala franca demais; puxa moeda, barco bom, bebida forte e lealdade sem papel.
@@ -164,8 +174,9 @@ Rank: S · Região: Grand Line · Papel: Ser feito em laboratório que quer tudo
 <!-- dados: {"_col":"NPC_BANK","_ord":133,"id":"CAN-GREED","name":"Rocco Cordeiro","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"entidade","combatant":true,"classId":null,"subclass":"","crewClass":"","profession":"","entity":"homúnculo","body":"maldito","bodyNote":"homúnculo","affinityId":"alquimia","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["entidade","Grand Line"]} -->
 
 ## CAN-KING-BRADLEY — Conrado Silveira
-`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Capitão/Duelista · estágio: 0 · rank: SS · região: Novo Mundo · coleção: NPC_BANK`
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Capitão/Duelista · estágio: 0 · rank: SS · região: Novo Mundo · coleção: NPC_BANK · raça: OFI-RAC-01`
 **Aparência:** Humano mais velho de porte seco e ombros retos, pele pálida enrugada no canto dos olhos, cabelo branco cortado rente e bigode grosso cinzento bem aparado, ambos os olhos castanho-claros atentos sem tapa-olho, túnica cinza-escura de gola alta alinhada com botões de cobre e relógio de bolso preso por corrente curta.
+**Raça:** Humano das Oficinas
 **Voz (lore nova):**
 Rank: SS · Região: Novo Mundo · Papel: Chefe militar de olhar frio que antecipa cada golpe antes do primeiro passo.
 **Jeito:** Voz mansa de avô educado que gela o estômago; puxa relógio, prazo curto e aço sem pressa.
@@ -177,9 +188,10 @@ Rank: SS · Região: Novo Mundo · Papel: Chefe militar de olhar frio que anteci
 <!-- dados: {"_col":"NPC_BANK","_ord":134,"id":"CAN-KING-BRADLEY","name":"Conrado Silveira","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":"maldito","bodyNote":"homúnculo","affinityId":null,"akumaType":null,"stage":0,"rank":"SS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Líder militar que prevê cada golpe.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao","governo"]} -->
 
 ## CAN-VAN-HOHENHEIM — Elias Dorneles
-`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK`
+`original: sim · cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · estágio: 5 · rank: SSS · região: Novo Mundo · coleção: NPC_BANK · raça: OFI-RAC-01`
 **Papel:** Andarilho antigo que não envelhece e carrega nas costas uma dívida velha demais.
 **Aparência:** Humano maduro de estatura média e costas firmes, pele bronzeada pelo sol de estrada, cabelo castanho com mechas prateadas solto até a nuca, barba cheia bem curta e olhos cansados, capa comprida de lã cor de areia gasta na barra sobre camisa crua e sacola de lona salpicada de giz seco.
+**Raça:** Humano das Oficinas
 **Voz (lore nova):**
 Rank: SSS · Região: Novo Mundo · Papel: Andarilho antigo que não envelhece e carrega nas costas uma dívida velha demais.
 **Jeito:** Fala mansa, devagar e cheia de cansaço; puxa maré que vai e volta, erro antigo e paz tardia.
@@ -191,25 +203,28 @@ Rank: SSS · Região: Novo Mundo · Papel: Andarilho antigo que não envelhece e
 <!-- dados: {"_col":"NPC_BANK","_ord":135,"id":"CAN-VAN-HOHENHEIM","name":"Elias Dorneles","aliases":[],"gender":"m","origin":"Canônico","universe":"Fullmetal Alchemist","culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Alquimista","crewClass":"Inventor/Alquimista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","inventor"]} -->
 
 ## NPC-011 — Sílvia Rocha
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: civil · estágio: 0 · região: South Blue · local: LOC-004 · coleção: NPC_BANK`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: civil · estágio: 0 · região: South Blue · local: LOC-004 · coleção: NPC_BANK · raça: OFI-RAC-06`
 **Papel:** Médica da Forja Salgada; usa remédios de alquimistas, mas não transmuta.
 **Aparência:** Juncana de estatura baixa e gestos firmes, pele oliva suave e unhas compridas bem limpas, cabelo preto liso preso num rolo baixo com palito de osso, avental de pano grosso bege com bolsos para ataduras sobre túnica verde-sálvia fechada e bolsa de couro cheia de vidros âmbar.
+**Raça:** Juncano
 <!-- dados: {"_col":"NPC_BANK","_ord":172,"id":"NPC-011","name":"Sílvia Rocha","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"médica","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":"LOC-004","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","South Blue"]} -->
 
 ## CHAR-002 — Helena Mourão
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Inventor/Alquimista · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK · raça: OFI-RAC-03`
 **Papel:** Inventora itinerante, mentora natural da Mina e da manopla.
 **Aparência:** Latonada ágil de pele parda quente e sorriso pronto, cabelo castanho cacheado preso por lenço de algodão ferrugem, placas finas de bronze presas ao pulso e ao cotovelo esquerdo com rebites polidos, jaqueta curta de couro cru sobre calça de brim escura e cinto carregado de alicates e giz.
+**Raça:** Latonado
 <!-- dados: {"_col":"NPC_BANK","_ord":177,"id":"CHAR-002","name":"Helena Mourão","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Alquimista","crewClass":"Inventor/Alquimista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":3,"rank":"B","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","inventor"]} -->
 
 ## ORIG-KAIRO — Kairo da Forja Negra
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Carpinteiro Naval/Forjador · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · tipo: combatente · classe: Carpinteiro Naval/Forjador · estágio: 3 · rank: B · região: South Blue · coleção: NPC_BANK · raça: OFI-RAC-05`
 **Papel:** Artesão que forja aço escuro raro fora dos registros oficiais.
 **Aparência:** Enxertado maciço de pele escura curtida de calor e dorso coberto por marcas espessas de couro áspero sob a camisa, olhos de pupila partida que captam brasa no escuro, avental de couro queimado sobre regata cinza grossa, luva de raspa no braço esquerdo e tenaz de aço escuro pendurada no cinto.
+**Raça:** Enxertado
 <!-- dados: {"_col":"NPC_BANK","_ord":185,"id":"ORIG-KAIRO","name":"Kairo da Forja Negra","aliases":["Kairo da Forja Negra (original)"],"gender":"m","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"combatente","combatant":true,"classId":"carpinteiro","subclass":"Forjador","crewClass":"Carpinteiro Naval/Forjador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":3,"rank":"B","regionBase":"South Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","South Blue","carpinteiro"]} -->
 
 ## pessoa-julio-braga — Júlio Braga
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum)`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum) · raça: OFI-RAC-01`
 ID: a definir; 67 anos; Torneiro de engrenagens; Porto das Próteses de Latão (South Blue); Sem poder (—)
 **Rotina:** Manhã afia brocas; tarde fabrica pinos de latão; noite limpa a bancada; madrugada dorme com mão na compressa.
 **Quer/Teme:** Deixar as medidas da oficina organizadas pra filha; ferro impuro quebrar sua fresa velha.
@@ -221,10 +236,11 @@ ID: a definir; 67 anos; Torneiro de engrenagens; Porto das Próteses de Latão (
 - "Nada sai do nada, capitão: traz o metal bom que eu te entrego engrenagem perfeita."
 **Papel:** Torneiro de engrenagens; quer deixar as medidas da oficina organizadas pra filha.
 **Aparência:** Humano idoso de ombros curvados e pele clara cheia de manchas de sol, cabelo grisalho ralo e barba branca curta, óculos de aro torto na ponta do nariz, avental de couro gasto sobre camisa flanelada azul e pano morno enrolado perto do punho esquerdo.
+**Raça:** Humano das Oficinas
 <!-- dados: {"_col":"WORLD_FOLK","_ord":72,"id":"PESSOA-JULIO-BRAGA","name":"Júlio Braga","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"torneiro de engrenagens","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Porto das Próteses de Latão","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":67,"ageGroup":"idoso","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-suelen-mendes — Suelen Mendes
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum)`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum) · raça: OFI-RAC-01`
 ID: a definir; 35 anos; Barqueira de peças; Porto das Próteses de Latão (South Blue); Sem poder (—)
 **Rotina:** Manhã embarca latão; tarde cruza ao West Blue; noite engraxa o leme; madrugada dorme na cabine.
 **Quer/Teme:** Trocar a caldeira velha; fiscais confiscarem peças de civis.
@@ -236,10 +252,11 @@ ID: a definir; 35 anos; Barqueira de peças; Porto das Próteses de Latão (Sout
 - "O motor chia assim quando falta óleo, não quando vai explodir. Relaxa."
 **Papel:** Barqueira de peças; quer trocar a caldeira velha.
 **Aparência:** Humana troncuda de pele parda queimada de vento e antebraços musculosos, cabelo preto grosso amarrado em rabo baixo sob boné de lona desbotado, camisa branca encardida com mangas até o cotovelo, colete impermeável amarelo-velho de bolso cheio de giz e botas de borracha dobradas até o joelho.
+**Raça:** Humano das Oficinas
 <!-- dados: {"_col":"WORLD_FOLK","_ord":73,"id":"PESSOA-SUELEN-MENDES","name":"Suelen Mendes","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de peças","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Porto das Próteses de Latão","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":35,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-luan-rangel — Luan Rangel
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum)`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum) · raça: OFI-RAC-01`
 ID: a definir; 10 anos; Catador de parafusos; Mina do Vapor Vermelho (South Blue); Sem poder (—)
 **Rotina:** Manhã junta pregos nos trilhos; tarde troca sucata por pão; noite monta carrinhos; madrugada dorme fundo.
 **Quer/Teme:** Fazer um barquinho a mola cruzar a lagoa; pisar em ferro quente.
@@ -251,10 +268,11 @@ ID: a definir; 10 anos; Catador de parafusos; Mina do Vapor Vermelho (South Blue
 - "Meu carrinho de mola já andou a rua inteira sem cair na vala!"
 **Papel:** Catador de parafusos; quer fazer um barquinho a mola cruzar a lagoa.
 **Aparência:** Humano menino magro de pele morena clara e rosto salpicado de fuligem, cabelo castanho rebelde batendo na testa, camisa de algodão bege bem coberta com calça de sarja marrom remendada no joelho, sapatos fechados gastos e latinhas de chá amarradas num barbante com um ímã na ponta.
+**Raça:** Humano das Oficinas
 <!-- dados: {"_col":"WORLD_FOLK","_ord":74,"id":"PESSOA-LUAN-RANGEL","name":"Luan Rangel","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"catador de parafusos","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Mina do Vapor Vermelho","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-arlete-sampaio — Arlete Sampaio
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum)`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum) · raça: OFI-RAC-01`
 ID: a definir; 72 anos; Vendedora de giz e réguas; Mina do Vapor Vermelho (South Blue); Sem poder (—)
 **Rotina:** Manhã molda bastões de giz branco; tarde vende compassos na banca; noite toma chá de hortelã; madrugada dorme leve.
 **Quer/Teme:** Manter a banca aberta para estudantes pobres; perder a visão para medir riscos finos.
@@ -266,10 +284,11 @@ ID: a definir; 72 anos; Vendedora de giz e réguas; Mina do Vapor Vermelho (Sout
 - "Quem economiza no giz costuma pagar caro no rebote."
 **Papel:** Vendedora de giz e réguas; quer manter a banca aberta para estudantes pobres.
 **Aparência:** Humana idosa miúda de pele clara enrugada e sorriso manso, cabelo branco macio preso num coque simples com lenço xadrez nos ombros, saia longa azul-escura sob avental cinza coberto de pó de giz branco e cesto de palha cheio de réguas de madeira e compassos.
+**Raça:** Humano das Oficinas
 <!-- dados: {"_col":"WORLD_FOLK","_ord":75,"id":"PESSOA-ARLETE-SAMPAIO","name":"Arlete Sampaio","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vendedora de giz e réguas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Mina do Vapor Vermelho","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":72,"ageGroup":"idoso","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-flavio-gusmao — Flávio Gusmão
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum)`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum) · raça: OFI-RAC-02`
 ID: a definir; 41 anos; Zelador de cisterna; Oásis de Marfim (West Blue); Alquimia (est. 1, remendo de pedra); Rank C
 **Rotina:** Manhã mede a altura da cisterna; tarde veda rachaduras com círculo simples; noite conversa na praça; madrugada vigia a fonte.
 **Quer/Teme:** Ampliar o reservatório antes do verão seco; uma rachadura grande esvaziar o oásis.
@@ -281,10 +300,11 @@ ID: a definir; 41 anos; Zelador de cisterna; Oásis de Marfim (West Blue); Alqui
 - "Água aqui vale ouro, capitão. Enche o barril e fecha a torneira direito."
 **Papel:** Zelador de cisterna; quer ampliar o reservatório antes do verão seco.
 **Aparência:** Ocreno compacto de pele acobreada e olhos âmbar atentos, cabelo preto curto e barba cerrada salpicada de poeira calcária, túnica leve de algodão cru com gola fechada contra o sol, pano claro enrolado no pescoço, calça larga marrom e cantil de barro preso ao ombro.
+**Raça:** Ocreno
 <!-- dados: {"_col":"WORLD_FOLK","_ord":76,"id":"PESSOA-FLAVIO-GUSMAO","name":"Flávio Gusmão","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"zelador de cisterna","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":1,"rank":"C","gift":"remenda rachadura de pedra com um círculo de giz","regionBase":"West Blue","locId":"LOC-011","place":"Oásis de Marfim","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":41,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
 
 ## pessoa-cleusa-teles — Cleusa Teles
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum)`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum) · raça: OFI-RAC-01`
 ID: a definir; 15 anos; Ajudante de açougue; Cais do Açougue de Pedra (South Blue); Sem poder (—)
 **Rotina:** Manhã lava o balcão de pedra; tarde embrulha cortes de carne; noite estuda química emprestada; madrugada acorda cedo.
 **Quer/Teme:** Aprender alquimia medicinal para ajudar pescadores; ser demitida por ler no horário de serviço.
@@ -296,10 +316,11 @@ ID: a definir; 15 anos; Ajudante de açougue; Cais do Açougue de Pedra (South B
 - "Um dia eu ainda entendo por que o ferro enferruja mais rápido nesse canal!"
 **Papel:** Ajudante de açougue; quer aprender alquimia medicinal para ajudar pescadores.
 **Aparência:** Humana jovem esguia de pele negra retinta e olhar curioso, cabelo crespo curto preso com faixa estreita de pano azul, camiseta branca fechada de manga curta sob avental comprido de lona escura limpo, calça de brim reta e caderneta velha enfiada no bolso de trás com folhas de papel de embrulho.
+**Raça:** Humano das Oficinas
 <!-- dados: {"_col":"WORLD_FOLK","_ord":77,"id":"PESSOA-CLEUSA-TELES","name":"Cleusa Teles","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de açougue","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"South Blue","locId":null,"place":"Cais do Açougue de Pedra","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","South Blue"]} -->
 
 ## pessoa-osmar-assis — Osmar Assis
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum)`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum) · raça: OFI-RAC-01`
 ID: a definir; 50 anos; Piloto de barcaça de sucata; Recife da Troca Proibida (Portal do Inferno); Sem poder (—)
 **Rotina:** Manhã checa a madeira do casco; tarde recolhe ferro fora da zona de rebote; noite limpa ferramentas; madrugada vigia a névoa.
 **Quer/Teme:** Voltar ao South Blue; o casco calcificar perto demais do recife.
@@ -311,10 +332,11 @@ ID: a definir; 50 anos; Piloto de barcaça de sucata; Recife da Troca Proibida (
 - "Aqui perto da Fenda ninguém faz troca barata. Confere o casco antes de sair."
 **Papel:** Piloto de barcaça de sucata; quer voltar ao South Blue.
 **Aparência:** Humano largo de meia-idade com pele parda curtida de névoa salgada, cabelo preto grisalho ralo sob gorro cinza de lã e bigode espesso, capa impermeável marrom fechada sobre suéter grosso de golinha, cinto de couro com faca pequena de testar madeira e botas gastas de cano curto.
+**Raça:** Humano das Oficinas
 <!-- dados: {"_col":"WORLD_FOLK","_ord":78,"id":"PESSOA-OSMAR-ASSIS","name":"Osmar Assis","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"piloto de barcaça de sucata","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Portal do Inferno","locId":null,"place":"Recife da Troca Proibida","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":50,"ageGroup":"adulto","common":true,"tags":["civil","Portal do Inferno"]} -->
 
 ## pessoa-paloma-freire — Paloma Freire
-`cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum)`
+`cultura: Oficinas da Troca (Fullmetal Alchemist) · fonte: lore nova (pessoa comum) · raça: OFI-RAC-03`
 ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (South Blue); Alquimia (est. 1, solda fina); Rank C
 **Rotina:** Manhã ajusta molas de braços mecânicos; tarde faz provas nos clientes; noite limpa a prensa; madrugada anota projetos.
 **Quer/Teme:** Criar próteses leves que não doam no frio; perder a oficina por dívida.
@@ -326,10 +348,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 - "Não precisa de patente do Estado para fazer um braço que aguente remar."
 **Papel:** Montadora de próteses; quer criar próteses leves que não doam no frio.
 **Aparência:** Latonada ágil de pele clara amorenada e mãos sujas de serragem fina, cabelo castanho liso amarrado alto com cordão de couro, placas delgadas de bronze presas ao punho direito por pinos limpos, avental azul-escuro de bolsos fundos sobre blusa de malha cinza e óculos leves de proteção na testa.
+**Raça:** Latonado
 <!-- dados: {"_col":"WORLD_FOLK","_ord":79,"id":"PESSOA-PALOMA-FREIRE","name":"Paloma Freire","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Oficinas da Troca (Fullmetal Alchemist)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"montadora de próteses","entity":null,"body":null,"bodyNote":"","affinityId":"alquimia","akumaType":null,"stage":1,"rank":"C","gift":"solda metal fino sem fogo nem fumaça","regionBase":"South Blue","locId":null,"place":"Porto das Próteses de Latão","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":29,"ageGroup":"adulto","common":true,"tags":["civil","South Blue"]} -->
 
 ## OFI-CAN-olivier-mira-armstrong — Olga Alencar
-`original: sim · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Fortaleza de Briggs · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Fortaleza de Briggs · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Fortaleza de Briggs
 **Facção:** Guarnição da Encosta Dura
@@ -339,10 +362,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Segurar a muralha do norte inteira e deixar bem longe qualquer intriga de salão seco da capital.
 **Laços:** Alcino Alencar (irmão mais novo, mole demais na conta dela, mas confiável no braço).
 **Aparência:** Mulher compacta de ombros largos e pele pálida curtida pelo vento, cabelo ruivo-escuro preso num coque apertado com grampo de ferro, sobrancelhas grossas, capote verde-musgo abotoado até o queixo e machado curto de abordagem no cinto.
+**Raça:** Humano das Oficinas
 **Fonte:** criação do jogo
 
 ## OFI-CAN-ling-yao — Wen Zhao
-`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Cais de Xing (Oriente) · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Cais de Xing (Oriente) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Cais de Xing (Oriente)
 **Facção:** Casa da Seda do Leste
@@ -352,10 +376,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Voltar ao oriente com acordo firme e gente aliada que dê respiro pros clãs pequenos.
 **Laços:** Qiu Yan (escudo de toda hora) e Natan Vilela (teimoso, mas bom de conta).
 **Aparência:** Rapaz de corpo troncudo e pele amorenada, cabelo preto curto com risca lateral limpa, olhos redondos atentos, gibão verde-água acolchoado com gola alta de lã e dois punhais de lâmina curva enfiados na faixa.
+**Raça:** Humano das Oficinas
 **Fonte:** criação do jogo
 
 ## OFI-CAN-lan-fan — Qiu Yan
-`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · papel: canônico · ilha: Cais de Xing (Oriente) · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · papel: canônico · ilha: Cais de Xing (Oriente) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-06`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Cais de Xing (Oriente)
 **Facção:** Casa da Seda do Leste
@@ -365,10 +390,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Levar o senhor de volta ao cais de casa vivo, inteiro e sem dever favor pra pirata de fora.
 **Laços:** Wen Zhao (guarda fiel desde cedo).
 **Aparência:** Jovem baixa e ágil de pele clara amarelada, cabelo castanho-escuro em trança curta batendo na nuca, casaco curto cinza-chumbo de pano grosso com braçadeira articulada de latão no antebraço esquerdo e lenço azul-petróleo no pescoço.
+**Raça:** Juncano
 **Fonte:** criação do jogo
 
 ## OFI-CAN-may-chang — Hua Min
-`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: canônico · ilha: Cais de Xing (Oriente) · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: canônico · ilha: Cais de Xing (Oriente) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Cais de Xing (Oriente)
 **Facção:** Casa da Seda do Leste
@@ -378,10 +404,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Garantir comida, navio próprio e respeito pro clã pequeno lá do oriente sem precisar derrubar muro nenhum.
 **Laços:** Pietro Vilela (amigo cuidadoso) e o pequeno macaco-de-bolso do embornal.
 **Aparência:** Menina pequena de rosto redondo e pele clara, cabelo preto curto preso com duas presilhas de osso, túnica mostarda bem coberta com calça de sarja marrom e um pequeno macaco-de-bolso empoleirado na alça do embornal de couro.
+**Raça:** Humano das Oficinas
 **Fonte:** criação do jogo
 
 ## OFI-CAN-shau-tucker — Ismael Rezende
-`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: canônico · ilha: Laboratório de East City · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: canônico · ilha: Laboratório de East City · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório de East City
 **Facção:** Central (Cais do Comando)
@@ -391,10 +418,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Segurar a patente e a casa de alvenaria limpa custe o que custar a quem dorme sob o mesmo teto.
 **Laços:** Velhos colegas de bancada do laboratório, cada vez mais afastados da porta dele.
 **Aparência:** Homem corpulento de pele oliva e nariz afilado, calvo no topo com fios pretos lisos para trás, bigode ralo aparado, jaleco cinza manchado de tinta verde e lupa de relojoeiro pendurada num cordão de barbante.
+**Raça:** Humano das Oficinas
 **Fonte:** criação do jogo
 
 ## OFI-CAN-kimblee-solf — Vicente Lemos
-`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Laboratório Cinco do Subsolo · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Laboratório Cinco do Subsolo · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório Cinco do Subsolo
 **Facção:** Central (Cais do Comando)
@@ -404,10 +432,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Testar até onde vai a fibra de quem enche a boca pra falar de honra quando o chão começa a ceder.
 **Laços:** Natan Vilela, Samir Haddad e alguns oficiais que preferem manter ele bem trancado.
 **Aparência:** Homem de estatura média e ombros retos, pele trigueira, cabelo grisalho curto penteado a seco, costeletas retas, sobretudo marrom-café abotoado com botões de osso e luvas de pelica vinho.
+**Raça:** Humano das Oficinas
 **Fonte:** criação do jogo
 
 ## OFI-CAN-envy — Ariel Neves
-`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Túneis do Círculo Nacional · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Túneis do Círculo Nacional · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Túneis do Círculo Nacional
 **Facção:** Roda do Vidro Quebrado
@@ -417,10 +446,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Plantar intriga entre trapiches vizinhos para manter o plano do subsolo girando sem atraso.
 **Laços:** Roda do Vidro Quebrado (parceiros de porão, não amigos).
 **Aparência:** Figura esguia de pele morena clara e sorriso de lado, cabelos ruivos cacheados presos por um lenço xadrez de porto, colete bordô de botões soltos sobre camisa de linho mostarda e botinas gastas de bico fino.
+**Raça:** Humano das Oficinas
 **Fonte:** criação do jogo
 
 ## OFI-CAN-lust — Cássia Lins
-`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Laboratório Cinco do Subsolo · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Laboratório Cinco do Subsolo · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório Cinco do Subsolo
 **Facção:** Roda do Vidro Quebrado
@@ -430,10 +460,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Cumprir os recados quietos do subsolo e apagar qualquer rastro que suba até a rua de cima.
 **Laços:** Tonho Farias (anda sempre no encalço dela) e o Roda do Vidro Quebrado.
 **Aparência:** Mulher de estatura mediana e ombros marcados, pele parda quente, cabelo castanho-avermelhado curto até o queixo, olhar calmo de quem conta moedas, túnica comprida azul-petróleo de mangas largas e cinto fino de latão.
+**Raça:** Humano das Oficinas
 **Fonte:** criação do jogo
 
 ## OFI-CAN-gluttony — Tonho Farias
-`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · papel: canônico · ilha: Túneis do Círculo Nacional · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · papel: canônico · ilha: Túneis do Círculo Nacional · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Túneis do Círculo Nacional
 **Facção:** Roda do Vidro Quebrado
@@ -443,10 +474,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Andar junto dos colegas dos túneis e nunca ficar longe de uma caldeirada cheia.
 **Laços:** Cássia Lins e Ariel Neves (segue os dois sem perguntar pra onde).
 **Aparência:** Homem atarracado e largo de pele amorenada, bigode comprido caído e cabelo ralo cor de areia, avental grosso de pano cru salpicado de farinha sobre camisa listrada de marinheiro e caneca de folha amarrada no cinto.
+**Raça:** Humano das Oficinas
 **Fonte:** criação do jogo
 
 ## OFI-CAN-sloth — Rufino Telles
-`original: sim · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Túneis do Círculo Nacional · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: canônico · ilha: Túneis do Círculo Nacional · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Túneis do Círculo Nacional
 **Facção:** Roda do Vidro Quebrado
@@ -456,10 +488,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Acabar logo a escavação do porão pra finalmente deitar em paz no escuro fresco.
 **Laços:** Roda do Vidro Quebrado (dão a ordem e ele empurra o carrinho).
 **Aparência:** Gigante de costas arqueadas e pele muito queimada de sol, totalmente careca com barba ruiva grisalha aparada rente, macacão cáqui rasgado nos joelhos com alça caída de um lado e marreta de cunha apoiada na cintura.
+**Raça:** Humano das Oficinas
 **Fonte:** criação do jogo
 
 ## OFI-CAN-pride-selim — Gabriel Silveira
-`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SSS · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SSS · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Central (Cais do Comando)
 **Facção:** Roda do Vidro Quebrado
@@ -469,10 +502,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Seguir como o menino quieto da capital e ouvir quem fala demais fora de hora.
 **Laços:** Conrado Silveira (pai de fachada dentro do casarão).
 **Aparência:** Menino pequeno de olhos claros e pele clara, cabelo ruivo ondulado batendo na orelha, jaqueta de brim azul-escura bem fechada, calça cáqui comprida e boné de pano marinho apoiado no colo.
+**Raça:** Humano das Oficinas
 **Fonte:** criação do jogo
 
 ## OFI-CAN-father-anao — Aureliano
-`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SSS · papel: canônico · ilha: Portão da Verdade do Abismo · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SSS · papel: canônico · ilha: Portão da Verdade do Abismo · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Portão da Verdade do Abismo
 **Facção:** Roda do Vidro Quebrado
@@ -482,10 +516,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Romper a última trava do pacto de troca mesmo que o porto inteiro abaixo vire cinza e entulho.
 **Laços:** Elias Dorneles (dívida antiga que nunca cicatrizou) e os demais do círculo oculto.
 **Aparência:** Homem mais velho, baixo e seco, de pele escura curtida, cabeça raspada brilhante, queixo liso sem barba e capa curta azul-chumbo sobre túnica de linho cor de barro.
+**Raça:** Humano das Oficinas
 **Fonte:** criação do jogo
 
 ## OFI-CAN-marco-tim — Nestor Fagundes
-`original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: canônico · ilha: Ishval (Ruínas Secas) · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: canônico · ilha: Ishval (Ruínas Secas) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Ishval (Ruínas Secas)
 **Facção:** Povo da Pedra Queimada
@@ -495,10 +530,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Gastar o resto do ofício só remendando família das ruínas e pagando a conta de anos ruins.
 **Laços:** Samir Haddad e os sobreviventes espalhados pelas tendas secas.
 **Aparência:** Homem atarracado de pele morena avermelhada, cabelo branco encaracolado curto, avental de pano grosso com bolsos para frascos de vidro e sacola de lona verde com alça de corda.
+**Raça:** Humano das Oficinas
 **Fonte:** criação do jogo
 
 ## OFI-CAN-yoki — Célio Maia
-`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: canônico · ilha: Rush Valley (Oficinas) · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: canônico · ilha: Rush Valley (Oficinas) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Rush Valley (Oficinas)
 **Facção:** Sem bando
@@ -508,10 +544,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Cavocar prato cheio, teto seco e ficar o mais longe possível de quem tá procurando briga.
 **Laços:** Hua Min e Samir Haddad (anda atrás deles mais por abrigo que por coragem).
 **Aparência:** Homem baixo e barrigudo de pele pálida rosada, cabelo loiro ralo arrepiado na testa, casaco de lã xadrez remendado nos cotovelos e flor seca espetada na botoeira torta.
+**Raça:** Humano das Oficinas
 **Fonte:** criação do jogo
 
 ## OFI-CAN-havoc-jean — Raul Siqueira
-`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Central (Cais do Comando)
 **Facção:** Nau do Comando Central
@@ -521,10 +558,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Dar cobertura pros velhos companheiros do comando e tocar uma venda limpa perto da doca.
 **Laços:** Rui Breda e Elisa Marques (parceiros de mar ruim).
 **Aparência:** Homem alto e magro de pele parda, cabelo preto cacheado bem curto, uniforme cinza-chumbo de abotoamento reto com lenço de pescoço listrado e cachimbo apagado no bolso do peito.
+**Raça:** Humano das Oficinas
 **Fonte:** criação do jogo
 
 ## OFI-CAN-vato-falman — Tadeu Braga
-`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Central (Cais do Comando)
 **Facção:** Quartel do Cais de Ferro
@@ -534,10 +572,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Manter os livros verdadeiros a salvo pra impedir que conversa mentirosa volte a mandar no cais.
 **Laços:** Rui Breda e o punhado de oficiais que fecham com ele.
 **Aparência:** Sujeito robusto e quieto de pele clara, cabelo castanho crespo raspado nas laterais, túnica cinza de colarinho alto e prancheta de ferro amarrada num cordão no pulso.
+**Raça:** Humano das Oficinas
 **Fonte:** criação do jogo
 
 ## OFI-CAN-maria-ross — Joana Moreira
-`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: canônico · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Central (Cais do Comando)
 **Facção:** Quartel do Cais de Ferro
@@ -547,10 +586,11 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Trabalhar direito na linha de frente pra gente da doca voltar a confiar num uniforme.
 **Laços:** Natan Vilela e Rui Breda (aliados que já salvaram a pele dela).
 **Aparência:** Mulher de estatura mediana e ombros fortes, pele negra retinta, cabelo trançado rente à cabeça em quatro trancinhas grossas, casaco azul-marinho de botão dourado e bota alta de chuva.
+**Raça:** Humano das Oficinas
 **Fonte:** criação do jogo
 
 ## OFI-CAN-sig-curtis — Clóvis Pacheco
-`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · papel: canônico · ilha: Resemble (Vila do Ferro) · coleção: OFICINAS_PERSONAGENS`
+`original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · papel: canônico · ilha: Resemble (Vila do Ferro) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Resemble (Vila do Ferro)
 **Facção:** Vilas e Campos de Resemble
@@ -560,311 +600,343 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 **Objetivo:** Segurar o movimento da vila e ficar bem longe da gritaria da capital, junto de quem ama.
 **Laços:** Sueli Pacheco (esposa e única que manda nele).
 **Aparência:** Homem grande e manso de pele clara bronzeada, cabelo castanho comprido preso num rabo frouxo, rosto barbeado liso, colete de couro grosso sobre camisa xadrez vermelha e calça de lona preta.
+**Raça:** Humano das Oficinas
 **Fonte:** criação do jogo
 
 ## OFI-ORG-01 — Renée Padeira
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: E · papel: original · ilha: Resemble (Vila do Ferro) · coleção: OFICINAS_PERSONAGENS`
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: E · papel: original · ilha: Resemble (Vila do Ferro) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Resemble (Vila do Ferro)
 **Facção:** Sem bando
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Assa pão branco morno cedo e embrulha tortas para quem segue viagem.
 **Aparência:** Mulher de meia-idade de pele clara, cabelos castanhos presos em lenço branco, avental florido limpo sobre vestido simples e bandeja de pão quente diante de forno rústico.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-02 — Gilberto Mecânico
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · papel: original · ilha: Rush Valley (Oficinas) · coleção: OFICINAS_PERSONAGENS`
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · papel: original · ilha: Rush Valley (Oficinas) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Rush Valley (Oficinas)
 **Facção:** Banca da Junta de Bronze
 **Via e sistema:** Ajuste de Mola e Encaixe (alquimia)
 **Voz:** Aperta parafusos finos com ouvido treinado ouvindo qualquer folga no latão.
 **Aparência:** Rapaz robusto de pele parda, cabelos escuros curtos com bandana azul na testa, macacão manchado de graxa e chave inglesa brilhante junto a bancada metálica.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-03 — Dalila Enfermeira
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: original · ilha: Porto das Próteses de Latão · coleção: OFICINAS_PERSONAGENS`
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: original · ilha: Porto das Próteses de Latão · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Porto das Próteses de Latão
 **Facção:** Sem bando
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Acalma quem acabou de pôr prótese nova lembrando que paciência cura tudo.
 **Aparência:** Mulher serena de pele clara sardenta, cabelos ruivo-claros em coque baixo, avental branco sobre blusa azul e bacia limpa com panos macios no consultório.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-04 — Orlando Fazendeiro
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: E · papel: original · ilha: Resemble (Vila do Ferro) · coleção: OFICINAS_PERSONAGENS`
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: E · papel: original · ilha: Resemble (Vila do Ferro) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Resemble (Vila do Ferro)
 **Facção:** Sem bando
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Levanta cerca caída depois da chuva e nunca recusa prato cheio ao viajante.
 **Aparência:** Homem largo de pele queimada pelo sol, barba grisalha curta, chapéu de palha gasto e jardineira de lona sobre camisa clara diante de campo verde.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-05 — Cássia Inventora
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Rush Valley (Oficinas) · coleção: OFICINAS_PERSONAGENS`
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Rush Valley (Oficinas) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Rush Valley (Oficinas)
 **Facção:** Banca da Junta de Bronze
 **Via e sistema:** Ajuste de Mola e Encaixe (alquimia)
 **Voz:** Anota medidas de mola num caderno oleado rindo das apostas da feira.
 **Aparência:** Jovem esperta de pele retinta, tranças curtas presas por fita laranja, óculos de solda apoiados na testa e cronômetro simples em mãos sobre mesa cheia de peças.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-06 — Valério Ferreiro
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · papel: original · ilha: Porto das Próteses de Latão · coleção: OFICINAS_PERSONAGENS`
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · papel: original · ilha: Porto das Próteses de Latão · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Porto das Próteses de Latão
 **Facção:** Barca de Rush Valley
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Bate placas curvas finas sem deixar uma única rebarba machucar o encaixe.
 **Aparência:** Homem maduro de pele oliva, cabelo preto com fios prateados, avental grosso marrom sobre camiseta cinza e martelinho leve junto a bigorna clara.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-07 — Marta Escrivã
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: original · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: original · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Central (Cais do Comando)
 **Facção:** Quartel do Cais de Ferro
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Carimba guias de ferrovia rápido sabendo exatamente qual trem saiu atrasado.
 **Aparência:** Mulher séria de pele clara, óculos finos dourados, cabelos castanhos em coque alinhado e blazer azul simples diante de pilhas organizadas de papéis.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-08 — Tadeu Maquinista
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · papel: original · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · papel: original · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Central (Cais do Comando)
 **Facção:** Frota Ferro e Vapor
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Confere pressão do vapor toda manhã mantendo orgulho de nunca atrasar balsa.
 **Aparência:** Homem robusto de pele bronzeada, bigode grosso escuro, boné azul gasto e camisa grossa listrada junto a alavanca limpa da plataforma de ferro.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-09 — Sâmia Arquivista
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Laboratório de East City · coleção: OFICINAS_PERSONAGENS`
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Laboratório de East City · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório de East City
 **Facção:** Quartel do Cais de Ferro
 **Via e sistema:** Moldagem de Pedra e Verga (alquimia)
 **Voz:** Cataloga livros antigos em silêncio separando o que é útil do que deve ficar trancado.
 **Aparência:** Mulher calma de pele parda, cabelos pretos lisos na altura do queixo, casaco bege sobre blusa escura e caderno fechado diante de estantes altas.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-10 — Nilo Carregador
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: original · ilha: Cais do Açougue de Pedra · coleção: OFICINAS_PERSONAGENS`
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: original · ilha: Cais do Açougue de Pedra · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Cais do Açougue de Pedra
 **Facção:** Sem bando
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Puxa cordas de guindaste na garoa fina sem soltar um único fardo na água.
 **Aparência:** Homem largo de pele morena, gorro escuro de lã, capa impermeável cinza gasta e luvas grossas segurando gancho pesado sob céu nublado.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-11 — Hilda Costureira
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: E · papel: original · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: E · papel: original · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Central (Cais do Comando)
 **Facção:** Sem bando
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Remenda luvas e fardas azuis cobrando barato dos jovens soldados honestos.
 **Aparência:** Senhora gentil de pele clara enrugada, cabelos brancos presos por grampo simples, avental escuro sobre vestido claro e linha firme na mão.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-12 — Caetano Técnico
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · papel: original · ilha: Ilha de Yock (Campo de Treino) · coleção: OFICINAS_PERSONAGENS`
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · papel: original · ilha: Ilha de Yock (Campo de Treino) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Ilha de Yock (Campo de Treino)
 **Facção:** Sem bando
 **Via e sistema:** Moldagem de Pedra e Verga (alquimia)
 **Voz:** Mostra a aprendizes teimosos como acender fogo seco mesmo com vento úmido.
 **Aparência:** Homem magro de pele curtida, barba rala castanha, jaqueta verde simples com bolsos e pedras lisas de riacho junto a fogueira baixa.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-13 — Joice Oleira
-`mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: original · ilha: Ishval (Ruínas Secas) · coleção: OFICINAS_PERSONAGENS`
+`mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: original · ilha: Ishval (Ruínas Secas) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Ishval (Ruínas Secas)
 **Facção:** Povo da Pedra Queimada
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Molda potes de água fresca com areia fina avermelhada mantendo o ofício dos avós.
 **Aparência:** Mulher serena de pele morena clara, cabelos escuros sob pano ocre claro, avental simples empoeirado e jarro fresco apoiado em muro restaurado.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-14 — Ramiro Construtor
-`mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Ishval (Ruínas Secas) · coleção: OFICINAS_PERSONAGENS`
+`mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Ishval (Ruínas Secas) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Ishval (Ruínas Secas)
 **Facção:** Povo da Pedra Queimada
 **Via e sistema:** Moldagem de Pedra e Verga (alquimia)
 **Voz:** Ergue paredes firmes ao lado de vizinhos usando mais calma que giz azul.
 **Aparência:** Homem alto de pele bronzeada, cabelo grisalho curto, túnica clara larga contra pó seco e colher de pedreiro junto a poço antigo de pedra.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-15 — Zaira Tecelã
-`mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: original · ilha: Ishval (Ruínas Secas) · coleção: OFICINAS_PERSONAGENS`
+`mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: original · ilha: Ishval (Ruínas Secas) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Ishval (Ruínas Secas)
 **Facção:** Caravana Marítima de Ishval
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Tece capas leves contra sol forte trocando por trigo e chá em portos vizinhos.
 **Aparência:** Idosa calma de pele parda, lenço claro bordado nos ombros, vestido ocre simples e tecido dobrado colorido no colo sob sombra calma.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-16 — Vasco Carvoeiro
-`mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: original · ilha: Porto de Lioren · coleção: OFICINAS_PERSONAGENS`
+`mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · papel: original · ilha: Porto de Lioren · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Porto de Lioren
 **Facção:** Sem bando
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Peneira pó fino de carvão e alerta forasteiros contra promessas fáceis de milagre.
 **Aparência:** Homem robusto de pele queimada, cabelo preto curto coberto de pó cinza, camisa clara aberta e saco pequeno de estopa diante de muro claro.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-17 — Noel Pedreiro
-`mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · papel: original · ilha: Porto de Lioren · coleção: OFICINAS_PERSONAGENS`
+`mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · papel: original · ilha: Porto de Lioren · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Porto de Lioren
 **Facção:** Sem bando
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Limpa blocos velhos das pedreiras consertando calçadas antes da chuva forte.
 **Aparência:** Rapaz forte de pele parda, bandana clara amarrada na testa, regata cinza simples e martelo apoiado junto a pedreira ensolarada.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-18 — Mei-Li Curandeira
-`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: original · ilha: Cais de Xing (Oriente) · coleção: OFICINAS_PERSONAGENS`
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: original · ilha: Cais de Xing (Oriente) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Cais de Xing (Oriente)
 **Facção:** Casa da Seda do Leste
 **Via e sistema:** Traço de Terra e Alívio (alquimia)
 **Voz:** Coloca agulhas leves e papéis riscados sem pressa para acalmar febres difíceis.
 **Aparência:** Mulher graciosa de pele clara, cabelos pretos presos em coque com fita dourada, túnica leve azul clara e pequeno estojo de papel dobrado.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-19 — Tenzin Mercador
-`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Cais de Xing (Oriente) · coleção: OFICINAS_PERSONAGENS`
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Cais de Xing (Oriente) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Cais de Xing (Oriente)
 **Facção:** Frota Oriental de Xing
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Negocia seda, papel fino e porcelana sempre cumprindo prazo prometido no porto.
 **Aparência:** Homem maduro de pele oliva clara, bigode fino aparado, túnica longa escura bordada discretamente e leque de madeira fechado junto a caixas.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-20 — Ígor Supervisor
-`mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: original · ilha: Mina do Vapor Vermelho · coleção: OFICINAS_PERSONAGENS`
+`mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: original · ilha: Mina do Vapor Vermelho · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Mina do Vapor Vermelho
 **Facção:** Guarnição da Encosta Dura
 **Via e sistema:** Ajuste de Mola e Encaixe (alquimia)
 **Voz:** Ouve chiado de válvula torta no meio do barulho e para o turno sem hesitar.
 **Aparência:** Homem largo de pele rosada pelo frio, barba castanha fechada, casaco cinza grosso com luvas pesadas e chave metálica junto a tubo quente.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-21 — Kátia Engenheira
-`mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: original · ilha: Túneis do Círculo Nacional · coleção: OFICINAS_PERSONAGENS`
+`mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: original · ilha: Túneis do Círculo Nacional · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Túneis do Círculo Nacional
 **Facção:** Patrulha do Norte de Briggs
 **Via e sistema:** Moldagem de Pedra e Verga (alquimia)
 **Voz:** Escora vigas com precisão fria sabendo quanto peso aguenta antes do gelo abrir.
 **Aparência:** Mulher firme de pele clara, cabelos castanhos curtos sob gorro escuro, jaqueta grossa acolchoada e lanterna firme em galeria úmida.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-22 — Otto Sentinela
-`mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Fortaleza de Briggs · coleção: OFICINAS_PERSONAGENS`
+`mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Fortaleza de Briggs · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Fortaleza de Briggs
 **Facção:** Guarnição da Encosta Dura
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Fala pouco no posto nevado e nunca aceita papel sem carimbo real de saída.
 **Aparência:** Homem robusto de pele clara, bigode grisalho curto, sobretudo pesado cinza com gola de pele e fuzil apoiado junto a muralha nevada.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-23 — Alina Boticária
-`mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · papel: original · ilha: Fortaleza de Briggs · coleção: OFICINAS_PERSONAGENS`
+`mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · papel: original · ilha: Fortaleza de Briggs · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Fortaleza de Briggs
 **Facção:** Sem bando
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Mistura graxa de frio com ervas quentes cuidando tanto de juntas quanto de mãos rachadas.
 **Aparência:** Mulher jovem de pele clara sardenta, cabelos loiro-escuros em trança, avental escuro sobre suéter grosso e latas metálicas pequenas em bancada.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-24 — Brás Relojoeiro
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS`
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Central (Cais do Comando) · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Central (Cais do Comando)
 **Facção:** Sem bando
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Limpa molas minúsculas com lupa firme e conhece todo relógio antigo da capital.
 **Aparência:** Senhor magro de pele clara, cabelos brancos ralos, lupa fina presa ao olho direito, colete marrom escuro e pincelinho em mesa clara.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-25 — Fábia Batedora
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · papel: original · ilha: Laboratório Cinco do Subsolo · coleção: OFICINAS_PERSONAGENS`
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · papel: original · ilha: Laboratório Cinco do Subsolo · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório Cinco do Subsolo
 **Facção:** Quartel do Cais de Ferro
 **Via e sistema:** Quebra de Emenda Curta (alquimia)
 **Voz:** Testa o chão com vara comprida antes de qualquer passo dentro do subsolo escuro.
 **Aparência:** Mulher ágil de pele retinta, cabelos crespos curtos, uniforme azul escuro reforçado com botas altas e lanterna baixa diante de porta metálica.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-26 — Emanuel Inspetor
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: original · ilha: Laboratório Cinco do Subsolo · coleção: OFICINAS_PERSONAGENS`
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: original · ilha: Laboratório Cinco do Subsolo · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Laboratório Cinco do Subsolo
 **Facção:** Quartel do Cais de Ferro
 **Via e sistema:** Moldagem de Pedra e Verga (alquimia)
 **Voz:** Verifica fechos antigos anotando cada marca estranha em dois cadernos diferentes.
 **Aparência:** Homem alto de pele clara, cabelos escuros curtos bem alinhados, sobretudo azul sobre uniforme formal e luvas claras em corredor frio.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-27 — Vânia Guia
-`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: original · ilha: Recife da Troca Proibida · coleção: OFICINAS_PERSONAGENS`
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · papel: original · ilha: Recife da Troca Proibida · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Recife da Troca Proibida
 **Facção:** Sem bando
 **Via e sistema:** Traço de Terra e Alívio (alquimia)
 **Voz:** Sabe onde as ondas escondem pedras avermelhadas e recusa levar gananciosos.
 **Aparência:** Mulher experiente de pele parda, cabelos castanhos curtos com lenço escuro, capa impermeável cinza e remo firme diante de névoa salgada.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-28 — Denis Químico
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Ilha da Porta da Troca Quebrada · coleção: OFICINAS_PERSONAGENS`
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · papel: original · ilha: Ilha da Porta da Troca Quebrada · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Ilha da Porta da Troca Quebrada
 **Facção:** Sem bando
 **Via e sistema:** Moldagem de Pedra e Verga (alquimia)
 **Voz:** Estuda estilhaços brancos sem forçar reação sabendo respeitar limite antigo.
 **Aparência:** Rapaz esguio de pele clara, óculos redondos de proteção, jaleco bege gasto com bolsos fundos e frasco vazio junto a arco partido.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-29 — Beatriz Guardiã
-`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: original · ilha: Portão da Verdade do Abismo · coleção: OFICINAS_PERSONAGENS`
+`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · papel: original · ilha: Portão da Verdade do Abismo · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Portão da Verdade do Abismo
 **Facção:** Casa da Seda do Leste
 **Via e sistema:** Traço de Terra e Alívio (alquimia)
 **Voz:** Lembra cada pesquisador ansioso de que nada ali aceita pagamento em moeda.
 **Aparência:** Mulher serena de pele clara, cabelos pretos longos presos atrás, túnica branca longa de viagem com faixa dourada diante de entrada clara.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 
 ## OFI-ORG-30 — Júlio Barqueiro
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · papel: original · ilha: Porto das Próteses de Latão · coleção: OFICINAS_PERSONAGENS`
+`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · papel: original · ilha: Porto das Próteses de Latão · coleção: OFICINAS_PERSONAGENS · raça: OFI-RAC-01`
 **Cultura:** Oficinas da Troca (Fullmetal Alchemist)
 **Ilha:** Porto das Próteses de Latão
 **Facção:** Barca de Rush Valley
 **Via e sistema:** Nenhuma (civil) (alquimia)
 **Voz:** Leva caixas cheias de peças bem embrulhadas mantendo tudo longe da água salgada.
 **Aparência:** Homem forte de pele bronzeada, cabelo castanho curto, camisa azul arregaçada e boné gasto apoiando caixa metálica no cais claro.
+**Raça:** Humano das Oficinas
 **Fonte:** adaptacao/oficinas-da-troca
 ## OFI-ORG-31 — Ademir Furtado
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Rebitador de joelhos articulados que testa toda mola nova subindo e descendo a rampa de pedra.
 **Aparência:** Humano de cinquenta e poucos anos, peito largo, pele morena marcada de queimadura branca no antebraço esquerdo e bigode grosso cinzento. Usa macacão de lona ocre arregaçado até o cotovelo, óculos de aro torto pendurados no colarinho e bolsa de pano cheia de pinos, de pé ao lado da prensa manual sob um toldo de zinco na beira do cais.
+**Raça:** Humano das Oficinas
 **Ilha:** Rocha dos Naufragados Branca
 **Facção:** Banca da Junta de Bronze
 **Escola e sistema:** Ajuste de Mola e Encaixe (alquimia)
@@ -878,6 +950,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: civil · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Costureira de aventais grossos e bolsas de compasso que veda costura de couro usando um toque curto de goma alquímica.
 **Aparência:** Humana esguia e baixa, pele clara salpicada de sardas nas mãos, cabelo castanho crespo amarrado com barbante cru e óculos fundos de aro escuro. Veste saia de brim comprida, blusa de algodão cinza com mangotes de proteção e avental cheio de giz branco e alfinetes, sentada junto à janela aberta de uma oficina de lona.
+**Raça:** Humano das Oficinas
 **Ilha:** Vila do Crepúsculo Eterna
 **Facção:** Independente (costura de aventais grossos)
 **Escola e sistema:** Ajuste de Mola e Encaixe (alquimia)
@@ -891,6 +964,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: E · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Aprendiz de carpinteiro de carroça que fecha trinca de pedra na rua da oficina com giz barato de feira.
 **Aparência:** Humano moço de dezessete anos, magro e comprido, pele oliva queimada de sol, cabelo preto espetado e dedos cheios de pó branco sob as unhas. Veste camisa de algodão cru bem fechada, calça de sarja azul com joelheira costurada e botina gasta de sola chata, apoiado na grade de madeira perto de um carrinho de mão carregado de lajotas.
+**Raça:** Humano das Oficinas
 **Ilha:** Enseada da Bruma Serena
 **Facção:** Independente (conserto de charrete e carroça)
 **Escola e sistema:** Moldagem de Pedra e Verga (alquimia)
@@ -904,6 +978,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Acendedora de fornalha da muralha costeira que mantém braseiro seco mesmo quando a geada cola nas correntes.
 **Aparência:** Humana robusta de ombros largos, pele rosada pelo vento cortante, cabelo loiro-acobreado cortado na altura da orelha e duas cicatrizes finas no maxilar. Traja japona pesada azul-ferro com gola de lã, calça de pano encerado e luvas secas de lona áspera com aro de cobre no punho, agachada diante de uma grelha cheia de carvão em brasa.
+**Raça:** Humano das Oficinas
 **Ilha:** Canal das Gaivotas Bravo
 **Facção:** Guarnição da Encosta Dura
 **Escola e sistema:** Centelha de Luva Seca (alquimia)
@@ -917,6 +992,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Perita de cais que desarma fechadura soldada e abre porão lacrado durante vistorias navais.
 **Aparência:** Humana de porte médio, pele parda lisa, olhos castanhos estreitos e cabelo preto curto puxado para trás com óleo de cedro. Veste sobrecasaca naval azul-marinho de botões de prata, camisa branca engomada e cinto estreito com formões e giz em pó, parada junto a um cadeado estourado no convés molhado.
+**Raça:** Humano das Oficinas
 **Ilha:** Cais do Coral Branco
 **Facção:** Quartel do Cais de Ferro
 **Escola e sistema:** Quebra de Emenda Curta (alquimia)
@@ -930,6 +1006,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Fundidor de sinos de neblina e tarraxas pesadas que regula o calor do molde com estalo curto de faísca.
 **Aparência:** Humano alto e meio encurvado, pele queimada de forno, cabelo grisalho ralo e peito coberto por avental de couro rígido todo furado de fagulha. Usa calça cinza grossa, botina de biqueira de ferro e um lenço úmido enrolado no pescoço, encostado em três sinos de latão recém-saídos da areia úmida.
+**Raça:** Humano das Oficinas
 **Ilha:** Forte de Ferro Perdido
 **Facção:** Independente (fundição de sino e tarraxa)
 **Escola e sistema:** Centelha de Luva Seca (alquimia)
@@ -943,6 +1020,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Ajudante de enfermaria militar que fecha corte de lasca e estanca sangramento usando desenho fino de argila seca.
 **Aparência:** Humano troncudo de estatura baixa, pele alva com manchas de tinta no dorso da mão, cabelo castanho em repartido reto e queixo raspado rente. Veste jaleco pardo abotoado até a gola, calça de brim escuro e bolsa de pano cruzada no peito cheia de ataduras limpas, sentado no degrau da enfermaria ao lado de uma bacia esmaltada.
+**Raça:** Humano das Oficinas
 **Ilha:** Monte do Horizonte Sereno
 **Facção:** Quartel do Cais de Ferro
 **Escola e sistema:** Traço de Terra e Alívio (alquimia)
@@ -956,6 +1034,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Cirurgiã de porão que costura tecido vivo com fibra de resina e cobra caro por silêncio absoluto.
 **Aparência:** Humana magra de ossos saltados, pele amarelada pela falta de sol, cabelo escuro liso em coque baixo espetado por agulha de prata e olhos fundos de quem dorme pouco. Veste bata cinza-escura manchada de resina verde, luvas longas de borracha fina e avental de pano encerado, parada sob lâmpada a óleo diante de frascos rotulados a lápis.
+**Raça:** Humano das Oficinas
 **Ilha:** Porto do Vagalume Feroz
 **Facção:** Roda do Vidro Quebrado
 **Escola e sistema:** Enxerto de Carne Proibido (alquimia)
@@ -969,6 +1048,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Relojoeiro de farol e regulador de catraca de guindaste que cobra serviço em azeite e fio de latão.
 **Aparência:** Humano de meia-idade, barriga leve, pele clara vermelha no nariz, cabelo castanho rareando na testa e lupa presa por tira de couro acima da orelha direita. Usa colete xadrez gasto sobre camisa branca dobrada, calça preta remendada e pinça longa presa no bolso do peito, curvado sobre uma bancada entulhada de rodas dentadas.
+**Raça:** Humano das Oficinas
 **Ilha:** Recife de Prata Alto
 **Facção:** Banca da Junta de Bronze
 **Escola e sistema:** Ajuste de Mola e Encaixe (alquimia)
@@ -982,6 +1062,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Comandante de escolta portuária que risca linha seca no convés para conter abordagens com faísca concentrada.
 **Aparência:** Humana alta de postura dura, pele morena-escura, cabelo crespo trançado rente ao crânio e marca redonda de queimadura antiga na lateral do pescoço. Traja casaco branco-cinza de ombros marcados, calça naval reforçada, botas até o joelho e luvas claras secas guardadas dentro de bornal de couro impermeável, no alto de uma torre de pedra batida pelo mar.
+**Raça:** Humano das Oficinas
 **Ilha:** Recife do Faroleiro Feroz
 **Facção:** Quartel do Cais de Ferro
 **Escola e sistema:** Centelha de Luva Seca (alquimia)
@@ -995,6 +1076,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Ocrenos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Carregador de saco de cal que abre rachadura em bloco de entulho para recuperar madeira e ferro reaproveitável.
 **Aparência:** Ocreno jovem de ossatura larga, pele acobreada curtida de sol, olhos cor de âmbar que quase não piscam e cabelo escuro duro bem aparado. Usa túnica sem manga cor de areia presa por faixa de couro, calça larga de pano cru e sandália fina gasta, erguendo um caixote de pedra partida sobre um paredão de tijolo seco.
+**Raça:** Ocreno
 **Ilha:** Atol do Salitre Luminoso
 **Facção:** Povo da Pedra Queimada
 **Escola e sistema:** Quebra de Emenda Curta (alquimia)
@@ -1008,6 +1090,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Ocrenos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Oleira e curadora de fissuras que veda cisterna de bairro seco e prepara emplastro de barro frio para queimadura.
 **Aparência:** Ocrena de tronco seco e quadris firmes, pele parda-avermelhada, olhos de âmbar claro e cabelo preto fino coberto por lenço cinza-claro amarrado na nuca. Veste vestido longo de linho bege com avental de pano listrado, braçadeiras de tecido grosso e pés descalços de sola grossa, agachada diante de dois cântaros de água num pátio poeirento.
+**Raça:** Ocreno
 **Ilha:** Enseada do Trovão Solitária
 **Facção:** Povo da Pedra Queimada
 **Escola e sistema:** Traço de Terra e Alívio (alquimia)
@@ -1021,6 +1104,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · raça: Ocrenos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Batedor de porto que caça falsos licenciados e desfaz armadilhas de pedra antes da travessia de fugitivos.
 **Aparência:** Ocreno alto de peito enxuto, pele avermelhada cheia de marcas finas de areia nos ombros, olhos cor de mel seco e cabelo preto rente com barba curta. Traja manto longo de algodão ferrugem jogado sobre o ombro direito, calça escura justa nas canelas e faixa de couro rígido enfaixada no antebraço esquerdo, parado na curva de um desfiladeiro salgado.
+**Raça:** Ocreno
 **Ilha:** Garganta do Trovão Velha
 **Facção:** Povo da Pedra Queimada
 **Escola e sistema:** Quebra de Emenda Curta (alquimia)
@@ -1034,6 +1118,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · raça: Ocrenos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Mestra pedreira de trincheira que ergue quebra-mar baixo e passagem seca sobre corais cortantes para abrigar fugitivos.
 **Aparência:** Ocrena de ombros pesados e estatura mediana, pele acobreada brilhando de sal fino, olhos de areia clara e tranças pretas grossas presas atrás com tira de couro. Usa túnica de brim terra, colete curto acolchoado, faixa verde na cintura e pés de sola grossa pisando laje escura sob vento forte de ressaca.
+**Raça:** Ocreno
 **Ilha:** Enseada do Falcão Soberana
 **Facção:** Povo da Pedra Queimada
 **Escola e sistema:** Moldagem de Pedra e Verga (alquimia)
@@ -1047,6 +1132,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Latonados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Torneiro de articulação pesada que reforça dobradiça de portão e junta de perna mecânica sob enchente.
 **Aparência:** Latonado de tronco largo e antebraços duros, com placas foscas de bronze rebitadas nos cotovelos e punhos onde a pele em volta é pálida e marcada de costura antiga. Cabelo castanho grisalho curto, camiseta sem manga suja de graxa e avental de couro cinza, ajustando um pino de bronze na bancada de um galpão à beira d'água.
+**Raça:** Latonado
 **Ilha:** Pontal da Bruma Escarpado
 **Facção:** Banca da Junta de Bronze
 **Escola e sistema:** Ajuste de Mola e Encaixe (alquimia)
@@ -1060,6 +1146,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · raça: Latonados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Quebra-trava de estaleiro que desmonta sucata de navio afundado batendo o punho reforçado no ponto de fadiga.
 **Aparência:** Latonada alta e musculosa, pele morena clara com rebites finos de latão brilhando foscos ao redor das clavículas e punhos, e cabelo preto liso preso num rabo de cavalo curto. Usa regata escura sob jaqueta de couro sem manga, calça de carga reforçada e botina de biqueira chata diante de um casco enferrujado encalhado na lama.
+**Raça:** Latonado
 **Ilha:** Garganta do Penedo Cinzenta
 **Facção:** Banca da Junta de Bronze
 **Escola e sistema:** Quebra de Emenda Curta (alquimia)
@@ -1073,6 +1160,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · raça: Latonados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Mestre de doca seca que ergue berço de pedra sob quilha partida e reforça braço de guindaste sem parar a fila.
 **Aparência:** Latonado maduro e corpulento, com chapas escuras de bronze fundidas aos ombros, joelhos e punhos, cercadas por cicatrizes limpas azuladas pelo frio da névoa. Cabeça raspada, barba cinza quadrada, camisa grossa sem botão no colarinho e calça de lona preta, de pé dentro de um berço de pedra recém-levantado ao redor de uma escuna.
+**Raça:** Latonado
 **Ilha:** Vila do Abismo Dourada
 **Facção:** Independente (mestre de doca seca)
 **Escola e sistema:** Moldagem de Pedra e Verga (alquimia)
@@ -1086,6 +1174,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Calcinos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Vigia de túnel frio que ergue tampão de pedra contra vazamento de neve e carrega toras sem perder fôlego.
 **Aparência:** Calcino de baixa estatura e corpo pesadíssimo, pele mineral cinza-escura seca como tijolo prensado percorrida por veios claros e resto de selo de forno gasto na nuca. Olhos fundos cinzentos, túnica grossa verde-oliva sobre camisa cinza e cinto de couro largo onde carrega cunhas de ferro, parado junto à entrada úmida de um túnel de encosta.
+**Raça:** Calcino
 **Ilha:** Porto de Ferro Oculto
 **Facção:** Guarnição da Encosta Dura
 **Escola e sistema:** Moldagem de Pedra e Verga (alquimia)
@@ -1099,6 +1188,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · raça: Calcinos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Guarda de armazém de cal e sal que sela fresta de teto e contém incêndio curto sufocando a chama com pó seco.
 **Aparência:** Calcina de ombros largos e rosto quadrado, pele cor de barro cozido clara sem brilho de suor, com um antigo número de forno raspado no ombro esquerdo. Cabelo duro e escuro preso com pano cru, avental cinzento até o tornozelo sobre túnica de pano grosso e botinas de sola reforçada, encostada em pilhas de sacas brancas num galpão de telhado alto.
+**Raça:** Calcino
 **Ilha:** Baía do Fogo Morto Solitária
 **Facção:** Independente (guarda de armazém de cal)
 **Escola e sistema:** Traço de Terra e Alívio (alquimia)
@@ -1112,6 +1202,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · raça: Calcinos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Executor de porão que reforça a própria crosta mineral usando resinas proibidas e serve de barreira viva para os laboratórios ocultos.
 **Aparência:** Calcino altíssimo e maciço, pele cinza rachada como pedra de forno antigo percorrida por veios opacos de resina âmbar escura e selo apagado cruzando a nuca inteira. Veste capote negro aberto até a altura do joelho sobre calça de brim rígido, sem camisa por baixo do colete de couro grosso, parado na sombra úmida de um cais esculpido na rocha.
+**Raça:** Calcino
 **Ilha:** Santuário da Baleia Profundo
 **Facção:** Roda do Vidro Quebrado
 **Escola e sistema:** Enxerto de Carne Proibido (alquimia)
@@ -1125,6 +1216,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Enxertados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Estafeta de porão com visão noturna de pupila partida que entrega recados lacrados e amostra viva entre becos úmidos.
 **Aparência:** Enxertado miúdo e ágil, pele pálida com cheiro fraco de seiva, olhos amarelos de pupila partida e cicatriz de costura limpa descendo da têmpora esquerda até a orelha móvel. Veste capa curta cinza-chumbo com capuz caído nas costas, calça de brim justa e cinto com tubos de vidro tampados com cera, agachado junto a uma grade de drenagem.
+**Raça:** Enxertado
 **Ilha:** Baía do Abismo Gelada
 **Facção:** Roda do Vidro Quebrado
 **Escola e sistema:** Enxerto de Carne Proibido (alquimia)
@@ -1138,6 +1230,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: E · raça: Enxertados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Boticária de margem alagada que usa palma grossa e unhas curvas para colher raiz medicinal e preparar pomada de picada.
 **Aparência:** Enxertada de meia-idade, corpo enxuto, pele morena-escura marcada por placas finas de couro áspero nos ombros e mãos de almofada grossa com unhas curvas e duras. Cabelo escuro grisalho amarrado com pano verde-musgo, blusa comprida de algodão pardo e saia escura presa no tornozelo, agachada junto a uma cesta de ervas no trapiche podre.
+**Raça:** Enxertado
 **Ilha:** Baía dos Corvos Perdida
 **Facção:** Independente (botica de pântano salgado)
 **Escola e sistema:** Traço de Terra e Alívio (alquimia)
@@ -1151,6 +1244,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · raça: Enxertados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Resgatador de destroços que mergulha em fenda escura usando sentidos aguçados e fecha rasgo na própria pele com resina.
 **Aparência:** Enxertado largo e tenso, pele clara manchada de cicatrizes antigas de costura pelo peito e costas, orelhas levemente pontudas móveis e pupilas escuras partidas que brilham pouco sob lanterna. Veste colete aberto de couro encharcado, calça grossa cinza até a canela e faca de gancho na cintura, sentado em uma pedra molhada ao lado de um arpão torto.
+**Raça:** Enxertado
 **Ilha:** Enseada do Horizonte Negra
 **Facção:** Independente (caçador de destroço e cobra d'água)
 **Escola e sistema:** Enxerto de Carne Proibido (alquimia)
@@ -1164,6 +1258,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · raça: Juncanos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Enfermeira de pulso e corrente interna que usa agulha fina e seda dobrada para acalmar corpo febril no convés.
 **Aparência:** Juncana baixa e ágil, tronco esguio, pele oliva suave, olhos amendoados tranquilos e unhas compridas e resistentes lixadas em ponta fina. Cabelo preto liso em coque preso com haste de bambu, túnica verde-claro de gola alta sobre calça solta branca e sapatos finos de pano, carregando um estojo de madeira escura no antebraço sob a neblina do cais.
+**Raça:** Juncano
 **Ilha:** Praia do Ouro Velho Luminosa
 **Facção:** Casa da Seda do Leste
 **Escola e sistema:** Traço de Terra e Alívio (alquimia)
@@ -1177,6 +1272,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · raça: Juncanos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Guardião de despacho diplomático que sente calor no assoalho através da sola fina e responde com faísca seca curta.
 **Aparência:** Juncano esguio de estatura baixa e porte reto, pele clara amarelada, cabelo preto preso em trança curta e olhar firme que acompanha o movimento da sala sem girar a cabeça. Traja casaco fechado azul-escuro com barra curta, calça de pano resistente com faixa vermelha e luvas secas de algodão encerado enfiadas no cós, parado diante de uma lanterna de papel sobre o trapiche.
+**Raça:** Juncano
 **Ilha:** Cabo do Vagalume Sagrado
 **Facção:** Casa da Seda do Leste
 **Escola e sistema:** Centelha de Luva Seca (alquimia)
@@ -1190,6 +1286,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: civil · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Moleiro de calcário que transforma pedra miúda em pó fino para giz de cais usando roda de água e risco curto na mó.
 **Aparência:** Humano sexagenário baixo e forte, pele alva recoberta de poeira branca até as sobrancelhas, cabelo cinza ralo e olhos claros vermelhos de pó. Veste macacão de brim cinzento com lenço no nariz descido no pescoço, camisa listrada sem manga e tamanco de madeira, apoiado numa pá larga à entrada de um moinho barulhento.
+**Raça:** Humano das Oficinas
 **Ilha:** Cabo da Baleia Velho
 **Facção:** Independente (moinho de calcário)
 **Escola e sistema:** Moldagem de Pedra e Verga (alquimia)
@@ -1203,6 +1300,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: E · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Menina aprendiz de bancada que separa parafuso por rosca e acerta mola pequena com chave torta de latão.
 **Aparência:** Humana de quatorze anos, pequena e inquieta, pele parda clara, cabelo cacheado preto preso em dois coques baixos e nariz salpicado de graxa. Traja camisa bege fechada de mangas compridas dobradas, jardineira de sarja azul toda remendada nos joelhos e botina comum gasta, sentada sobre um banco alto rodeada de latinhas de pregos.
+**Raça:** Humano das Oficinas
 **Ilha:** Planalto das Conchas Luminoso
 **Facção:** Banca da Junta de Bronze
 **Escola e sistema:** Ajuste de Mola e Encaixe (alquimia)
@@ -1216,6 +1314,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Fiscal de alfândega que abre caixote pregado sem estragar a carga para conferir se o ferro bate com a guia.
 **Aparência:** Humano magro de ombros retos, pele amorenada cheia de marcas de sol nas orelhas, cabelo castanho liso curto e bigode fino bem aparado. Usa túnica azul-marinho de botão oxidado, calça escura engomada e prancheta de madeira presa ao pulso por cordão de couro, parado ao lado de uma fila de tonéis sob telheiro aberto.
+**Raça:** Humano das Oficinas
 **Ilha:** Recife da Maré Feroz
 **Facção:** Quartel do Cais de Ferro
 **Escola e sistema:** Quebra de Emenda Curta (alquimia)
@@ -1229,6 +1328,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Sinalizadora de encosta nevada que mantém lampião de querosene aceso usando estalo de luva seca contra o vento gelado.
 **Aparência:** Humana de rosto largo e bochechas coradas, pele clara marcada de frio, olhos verdes pequenos e trança grossa ruiva caída sobre o peito. Veste parka cinza com forro de lã, cachecol azul-escuro enrolado até o queixo, calça de pano encerado e luvas secas guardadas sob o casaco, de pé junto a um mastro de bandeira branca sobre a falésia.
+**Raça:** Humano das Oficinas
 **Ilha:** Estreito da Cascata Selvagem
 **Facção:** Guarnição da Encosta Dura
 **Escola e sistema:** Centelha de Luva Seca (alquimia)
@@ -1242,6 +1342,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Soldador de caldeira marítima que fecha fissura em casco de vapor em plena calmaria sem parar o motor.
 **Aparência:** Humano baixo e atarracado, pele escura lustrosa de suor e óleo, cabelo crespo curto grisalho nas têmporas e cicatriz de queimadura em meia-lua no queixo. Veste camisa sem manga de algodão preto, avental curto de couro grosso, calça manchada de fuligem e protetor de olhos erguido na testa, apoiado em um maçarico apagado perto de uma chaminé de ferro.
+**Raça:** Humano das Oficinas
 **Ilha:** Pico do Falcão Pacífico
 **Facção:** Independente (soldador de caldeira marítima)
 **Escola e sistema:** Centelha de Luva Seca (alquimia)
@@ -1255,6 +1356,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Boticária clandestina que testa colas orgânicas para unir couro e carne morta em experiências de galpão úmido.
 **Aparência:** Humana de quarenta anos, ossos largos, pele pálida cheia de veias nos pulsos, cabelo castanho liso cortado desigual e unhas tingidas de marrom por tintura. Traja avental verde-escuro acima de camisa cinza comprida, calça reta de pano grosso e luvas de algodão no bolso, encostada em prateleiras de potes de vidro fosco dentro de um sótão sem janela.
+**Raça:** Humano das Oficinas
 **Ilha:** Costa do Faroleiro Branca
 **Facção:** Roda do Vidro Quebrado
 **Escola e sistema:** Enxerto de Carne Proibido (alquimia)
@@ -1268,6 +1370,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Tanoeiro que monta barril de óleo leve e aperta arco de ferro usando um único giro de chave de encaixe.
 **Aparência:** Humano robusto e calvo no alto da cabeça, pele curtida pelo sol da praia, barba curta ruiva com fios brancos e braços cheios de riscos finos de ferro velho. Usa colete de lona aberta sobre camisa de malha cinza, calça grossa dobrada na canela e sapatos de sola de borracha, agachado junto a quatro tonéis ainda cheirando a seiva de pinho.
+**Raça:** Humano das Oficinas
 **Ilha:** Farol do Temporal Bravo
 **Facção:** Independente (tanoeiro de barril de óleo)
 **Escola e sistema:** Ajuste de Mola e Encaixe (alquimia)
@@ -1281,6 +1384,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: E · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Fiandeira de corda alcatroada que alivia queimadura de cabo nas mãos dos marinheiros com emplastro morno de argila e folha.
 **Aparência:** Humana idosa de estatura miúda, costas levemente curvadas, pele escura macia com rugas fundas ao redor dos olhos e cabelo branco preso em lenço estampado de azul. Veste saia rodada de algodão escuro, blusa de manga longa abotoada até o pescoço e avental cinzento cheio de fios de cânhamo, sentada numa cadeira baixa de palha na calçada do trapiche.
+**Raça:** Humano das Oficinas
 **Ilha:** Baía da Cascata Serena
 **Facção:** Independente (fiandeira de corda alcatroada)
 **Escola e sistema:** Traço de Terra e Alívio (alquimia)
@@ -1294,6 +1398,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Oficial de abordagem que parte tranca de casco blindado no primeiro choque e mantém prisioneiro longe de qualquer giz.
 **Aparência:** Humano de quase dois metros, ombros retos de carregador, pele parda seca, cabelo preto bem curto e bigode grosso cortado reto sobre o lábio. Veste farda cinza-escura com botões de latão polidos, botas altas com fivela dupla e braçadeira de aço liso no pulso direito, parado perto da prancha de embarque sob chuva fina.
+**Raça:** Humano das Oficinas
 **Ilha:** Atol do Trovão Luminoso
 **Facção:** Quartel do Cais de Ferro
 **Escola e sistema:** Quebra de Emenda Curta (alquimia)
@@ -1307,6 +1412,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Engenheira de trincheira que levanta parede baixa de pedra e cascalho quando a nevasca fecha a passagem do porto.
 **Aparência:** Humana robusta de pernas grossas, pele clara marcada de sardas queimadas de vento, cabelo loiro-escuro em trança presa nas costas e sobrancelhas densas. Traja casaco grosso verde-cinza de gola alta, cinto carregado de estacas de ferro, calça impermeável e botas pesadas cheias de lama congelada, observando uma rampa de pedra em cima da encosta.
+**Raça:** Humano das Oficinas
 **Ilha:** Cais da Calmaria Distante
 **Facção:** Guarnição da Encosta Dura
 **Escola e sistema:** Moldagem de Pedra e Verga (alquimia)
@@ -1320,6 +1426,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Ocrenos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Demolidor de trapiche podre que derruba estaca apodrecida rachando só a parte gasta sem estourar o aterro vizinho.
 **Aparência:** Ocreno alto e magro, pele acobreada marcada de arranhões nos ombros, olhos cor de âmbar secos e cabelo preto fino penteado para trás com lenço atado na testa. Usa camisa de algodão bege sem manga, calça escura até o joelho e sandália simples de sola dura, de pé sobre uma viga comida de maré segurando um martelo curto de cobre.
+**Raça:** Ocreno
 **Ilha:** Atol do Marinheiro Negro
 **Facção:** Povo da Pedra Queimada
 **Escola e sistema:** Quebra de Emenda Curta (alquimia)
@@ -1333,6 +1440,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · raça: Ocrenos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Parteira e benzedeira de barro que estanca sangramento e fecha ferida funda no calor seco dos abrigos de pedra.
 **Aparência:** Ocrena de meia-idade e ossatura larga, pele parda-avermelhada sem brilho de suor excessivo, olhos cor de mel claro e cabelo escuro grisalho escondido em xale marrom enrolado no pescoço. Veste túnica comprida de pano cinza com bolsos profundos, faixa vermelha gasta na cintura e pés descalços de sola grossa, sentada junto a uma tigela de argila fria dentro de um pátio caiado.
+**Raça:** Ocreno
 **Ilha:** Cais do Segredo Místico
 **Facção:** Povo da Pedra Queimada
 **Escola e sistema:** Traço de Terra e Alívio (alquimia)
@@ -1346,6 +1454,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · raça: Ocrenos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Vigia de depósito seco que defende galpões de grão e pólvora do seu povo acendendo cortina de faísca em corredor estreito.
 **Aparência:** Ocreno corpulento de peito seco e mãos enormes, pele avermelhada escura marcada por cicatrizes claras nos antebraços, olhos âmbar firmes e barba preta curta. Usa túnica fechada areia-escura sob capa curta de couro rachado, calça larga preta e luvas ásperas de fibra seca sempre presas ao cinto, vigiando a entrada de um corredor cavado em rocha vermelha.
+**Raça:** Ocreno
 **Ilha:** Baía da Serpente Serena
 **Facção:** Povo da Pedra Queimada
 **Escola e sistema:** Centelha de Luva Seca (alquimia)
@@ -1359,6 +1468,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Latonados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Ajustador de leme e corrente de âncora que troca pino torto usando o próprio cotovelo articulado como mordente.
 **Aparência:** Latonado jovem de tronco magro, pele clara com placas foscas de latão embutidas nos cotovelos e joelhos, cercadas por cicatrizes pálidas que escurecem em dias úmidos. Cabelo castanho liso comprido na nuca, camiseta cinza suja de sebo, calça azul dobrada e chave de boca presa na cintura, agachado junto à corrente pesada de uma saveira.
+**Raça:** Latonado
 **Ilha:** Ilha do Crepúsculo Branca
 **Facção:** Banca da Junta de Bronze
 **Escola e sistema:** Ajuste de Mola e Encaixe (alquimia)
@@ -1372,6 +1482,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Latonados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Desmontadora de tranca congelada que quebra cadeado preso pela geada acertando a emenda fria com pino de bronze.
 **Aparência:** Latonada baixa e compacta, pele clara rosada pelo vento, com chapas de bronze opaco fundidas às clavículas e punhos, cercadas de marcas antigas de forja. Cabelo preto curto espetado sob touca de lã marrom, jaqueta grossa verde-escura acolchoada e calça de sarja grossa, parada diante de um portão de ferro coberto de gelo seco.
+**Raça:** Latonado
 **Ilha:** Ilhote do Tubarão Cinzento
 **Facção:** Guarnição da Encosta Dura
 **Escola e sistema:** Quebra de Emenda Curta (alquimia)
@@ -1385,6 +1496,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · raça: Latonados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Projetista de prótese pesada para estivador e combatente que troca mola cansada no meio da própria batalha.
 **Aparência:** Latonado maduro e alto, pele parda cheia de pequenas manchas de óleo, com finas placas articuladas de latão escuro cobrindo os ombros, cotovelos e joelhos, todas muito bem lixadas. Cabelo cinza cortado rente, jaleco de couro pardo aberto sobre colete preto e estojo de chaves finas preso na coxa, de pé diante de uma mesa de aço numa oficina arejada.
+**Raça:** Latonado
 **Ilha:** Porto do Tubarão Dourado
 **Facção:** Banca da Junta de Bronze
 **Escola e sistema:** Ajuste de Mola e Encaixe (alquimia)
@@ -1398,6 +1510,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Calcinos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Oleira de forno pesado que assa telha resistente a vendaval e veda trinca de chaminé com um toque de barro cru.
 **Aparência:** Calcina de corpo atarracado e pesadíssimo, pele de barro cozido avermelhado sem gota de suor, veios finos mais claros nos braços e selo de forno apagado no ombro esquerdo. Cabelo duro e escuro preso com pano cru, avental grosso cor de terra acima de túnica bege e pés firmes calçando sandália grossa, encostada em pilhas de telha curva num pátio quente.
+**Raça:** Calcino
 **Ilha:** Vila dos Golfinhos Dourada
 **Facção:** Independente (operária de forno de telha)
 **Escola e sistema:** Moldagem de Pedra e Verga (alquimia)
@@ -1411,6 +1524,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Calcinos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Estivador de lingote pesado que desmonta bloco de ferro travado e limpa entulho de cais sem precisar de alavanca.
 **Aparência:** Calcino compacto e denso, pele mineral cinza clara quase seca como cal prensada, cicatriz lisa de selo antigo na nuca e olhos castanhos calmos que piscam devagar. Veste camisa sem manga cinza rasgada no ombro, calça curta de sarja reforçada e cinta larga de couro marrom, apoiando dois blocos de minério sobre um carrinho de ferro enferrujado.
+**Raça:** Calcino
 **Ilha:** Ilhote dos Pescadores Pacífico
 **Facção:** Independente (estivador de lingote)
 **Escola e sistema:** Quebra de Emenda Curta (alquimia)
@@ -1424,6 +1538,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · raça: Calcinos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Guardião de laboratório submerso que cola estilhaço vivo na própria pele mineral para segurar invasor sem cair.
 **Aparência:** Calcino alto e encurvado para frente, pele de cinza prensada escura cheia de veios de resina âmbar escura endurecida, olhos cinzentos pequenos e antigo selo apagado cruzando as costas. Usa manto grosso negro preso no ombro por pino de bronze e calça reforçada manchada de lodo, parado sob o gotejar lento de uma abóbada úmida perto de tubos de vidro.
+**Raça:** Calcino
 **Ilha:** Atol do Tubarão Esquecido
 **Facção:** Roda do Vidro Quebrado
 **Escola e sistema:** Enxerto de Carne Proibido (alquimia)
@@ -1437,6 +1552,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Enxertados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Catador de caranguejo em mangue escuro que enxerga sombra embaixo d'água e fecha ferimento de pinça com resina verde.
 **Aparência:** Enxertado jovem e esguio, pele morena-escura com placas ásperas de couro nos antebraços, unhas grossas e curvas e olhos âmbar de pupila partida que quase não piscam. Usa camisa curta de pano encerado, calça arregaçada até o joelho e cesta de vime presa às costas por corda de sisal, parado na beira lamacenta de um manguezal cheio de raízes retorcidas.
+**Raça:** Enxertado
 **Ilha:** Península das Conchas Solitária
 **Facção:** Independente (catador de caranguejo em mangue)
 **Escola e sistema:** Enxerto de Carne Proibido (alquimia)
@@ -1450,6 +1566,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Enxertados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Curandeira de queimadura de gelo que acha calor escondido na neve com orelhas móveis e prepara chá grosso de resina.
 **Aparência:** Enxertada de estatura mediana e tronco firme, pele clara com cheiro suave de resina de pinheiro, orelhas móveis cobertas parcialmente pelo cabelo castanho crespo e costura fina clara descendo do ombro até a escápula. Traja casaco acolchoado cinza-claro, cachecol verde, calça de pano pesado e luvas sem ponta nos dedos, parada junto a um fogareiro baixo dentro de cabana de madeira.
+**Raça:** Enxertado
 **Ilha:** Angra de Prata Brava
 **Facção:** Independente (curandeira de ferida de gelo)
 **Escola e sistema:** Traço de Terra e Alívio (alquimia)
@@ -1463,6 +1580,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · raça: Enxertados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Rastejador de fenda e caçador de desertores que usa garras curtas e seiva escura para aguentar dor em perseguições longas.
 **Aparência:** Enxertado seco e comprido, pele cinzento-parda marcada de placas duras de couro no dorso e antebraços, mãos com almofada grossa e unhas curvas e olhos de pupila partida estreitos. Veste jaqueta curta escura cheia de fivelas, calça justa rasgada nos joelhos e lenço grosso amarrado na cintura, agachado sobre uma laje preta molhada de maresia.
+**Raça:** Enxertado
 **Ilha:** Rocha do Naufrágio Negra
 **Facção:** Roda do Vidro Quebrado
 **Escola e sistema:** Enxerto de Carne Proibido (alquimia)
@@ -1476,6 +1594,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Juncanos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Atendente de salão de chá e agulheira de pulso que acalma tosse de poeira de oficina com pano úmido e fôlego lento.
 **Aparência:** Juncana baixa e leve, pele clara amarelada, cabelo preto liso preso em dois nós curtos com fita branca e unhas compridas e resistentes. Traja túnica azul-claro de gola fechada, calça de pano solto escura e chinelos finos de algodão, segurando um bule de barro pequeno perto de uma mesa baixa num salão silencioso à beira do cais.
+**Raça:** Juncano
 **Ilha:** Pico da Calmaria Alto
 **Facção:** Casa da Seda do Leste
 **Escola e sistema:** Traço de Terra e Alívio (alquimia)
@@ -1489,6 +1608,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · raça: Juncanos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Mensageiro de seda que sente corrente de ar e calor no assoalho e afasta emboscada com estalo rápido de luva seca.
 **Aparência:** Juncano esguio de ombros retos, pele oliva suave, cabelo preto curto com risca central e olhos estreitos sempre atentos às portas laterais. Veste casaco acolchoado cinza-esverdeado sem mangas longas, camisa branca de punho fechado com fivela de cobre e calça leve escura com sapatos de pano fino, apoiado num poste de cais sob garoa rala.
+**Raça:** Juncano
 **Ilha:** Costa do Dragão Esmeralda
 **Facção:** Casa da Seda do Leste
 **Escola e sistema:** Centelha de Luva Seca (alquimia)
@@ -1502,6 +1622,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · raça: Juncanos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Mestra arquiteta de salão de cais que molda degrau de pedra e barreira de contenção ouvindo só o eco do chão através da sola fina.
 **Aparência:** Juncana baixa e serena, pele clara amarelada marcada apenas por rugas finas nos olhos, cabelo branco-acinzentado trançado ao redor da cabeça e unhas longas bem cuidadas. Usa túnica comprida cinza-azulada presa por faixa marrom-escuro, capa curta de tecido denso e sapatos finos de pano escuro, de pé sobre uma plataforma de pedra recortada sobre ondas fortes.
+**Raça:** Juncano
 **Ilha:** Pontal do Coral Alto
 **Facção:** Casa da Seda do Leste
 **Escola e sistema:** Moldagem de Pedra e Verga (alquimia)
@@ -1515,6 +1636,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Balanceiro de porto que regula contrapeso de guincho e ajusta mola de balança pesada com chave fina de latão.
 **Aparência:** Humano cinquentão de ombros arredondados, pele bronzeada de sal, cabelo grisalho ondulado preso atrás da orelha e queimadura velha de solda ao longo do pulso direito. Traja colete marrom sobre camisa listrada cinza, calça grossa de trabalho com bolso de régua e botas de bico redondo, encostado em uma balança de gancho num trapiche movimentado.
+**Raça:** Humano das Oficinas
 **Ilha:** Pontal das Gaivotas Alto
 **Facção:** Banca da Junta de Bronze
 **Escola e sistema:** Ajuste de Mola e Encaixe (alquimia)
@@ -1528,6 +1650,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: civil · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Reparadora de lamparinas e pavios que acende lâmpada de pesca com estalo miúdo de dedo seco sob o telheiro do cais.
 **Aparência:** Humana de estatura baixa e mãos rápidas, pele morena clara cheia de sardas nos braços, cabelo preto liso preso por lenço amarelo e sorriso curto. Veste saia azul-escura reforçada, blusa clara com avental de pano encerado manchado de querosene e chinelos de couro velho, sentada atrás de uma bancada cheia de lanternas abertas ao pôr do sol.
+**Raça:** Humano das Oficinas
 **Ilha:** Pontal dos Pescadores Selvagem
 **Facção:** Independente (conserto de lamparina)
 **Escola e sistema:** Centelha de Luva Seca (alquimia)
@@ -1541,6 +1664,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Rondante de depósito militar que racha cadeado enferrujado e separa carga roubada em galpões velhos da doca.
 **Aparência:** Humano jovem de tronco firme, pele clara com nariz fino avermelhado, cabelo castanho raspado nas laterais e cavanhaque ralo. Veste casaco naval cinza-azulado abotoado alto, calça de brim escuro e cinto de lona carregando apito e luva reforçada no lado direito, parado ao pé de uma escada de ferro molhada.
+**Raça:** Humano das Oficinas
 **Ilha:** Escarpada das Almas Profunda
 **Facção:** Quartel do Cais de Ferro
 **Escola e sistema:** Quebra de Emenda Curta (alquimia)
@@ -1554,6 +1678,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Enfermeira de galpão gelado que trata pulmão cheio de fumaça de carvão com vapor de folha e risco curto de barro seco.
 **Aparência:** Humana de trinta e poucos anos, ombros estreitos, pele alva com bochechas marcadas de frio, olhos castanhos calmos e cabelo loiro-escuro preso em rede simples. Traja jaleco cinza sobre blusa de lã grossa, calça escura até a bota e lenço branco pendurado no bolso da frente, parada diante de bacias fumegantes perto de um braseiro baixo.
+**Raça:** Humano das Oficinas
 **Ilha:** Recife do Falcão Soberano
 **Facção:** Guarnição da Encosta Dura
 **Escola e sistema:** Traço de Terra e Alívio (alquimia)
@@ -1567,6 +1692,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Artilheiro de sinalização que risca linha seca sobre a areia e dispara sinal luminoso quente para orientar navio perdido na névoa.
 **Aparência:** Humano alto e seco, pele morena marcada de queimadura leve na têmpora esquerda, cabelo preto grisalho curto e bigode fino. Veste sobretudo naval azul-escuro com botões oxidados, botas secas de couro alto e luvas claras protegidas dentro de estojo metálico no quadril, de pé numa varanda de madeira sobre ondas espumosas.
+**Raça:** Humano das Oficinas
 **Ilha:** Rocha da Maré Vibrante
 **Facção:** Quartel do Cais de Ferro
 **Escola e sistema:** Centelha de Luva Seca (alquimia)
@@ -1580,6 +1706,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: E · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Lavadeira de aventais de forja que tira graxa velha com barro branco e passa óleo morno nas juntas cansadas dos ferreiros.
 **Aparência:** Humana madura de braços fortes, pele retinta brilhando de vapor, cabelo crespo preso num turbante de algodão cru e olhar vivo de quem sabe a fofoca da rua toda. Veste blusa simples de manga curta, saia larga escura presa na cintura com pano grosso e sapatos abertos, curvada sobre um tanque de pedra cheio de sabão cinzento num quintal ensolarado.
+**Raça:** Humano das Oficinas
 **Ilha:** Cabo das Estrelas Sagrado
 **Facção:** Independente (lavadeira de avental de forja)
 **Escola e sistema:** Traço de Terra e Alívio (alquimia)
@@ -1593,6 +1720,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Preparador de seiva e fibra que fornece amostras de tecido para experiências discretas em porões perto do estaleiro.
 **Aparência:** Humano magro de ombros curvados, pele pálida com olheiras escuras, cabelo castanho oleoso penteado para o lado e dedos longos manchados de iodo. Traja casaco pardo comprido com bolsos fundos, camisa escura sem gravata e luvas finas no bolso direito, escorado em um pilar úmido atrás de armazéns de madeira podre.
+**Raça:** Humano das Oficinas
 **Ilha:** Passagem do Vento Negra
 **Facção:** Roda do Vidro Quebrado
 **Escola e sistema:** Enxerto de Carne Proibido (alquimia)
@@ -1606,6 +1734,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Consertadora de dobradiça e catraca de veleiro que ajusta peça empenada no meio do cais usando alicate curvo e pó de giz.
 **Aparência:** Humana de vinte e poucos anos, estatura média, pele parda cheia de sardas no nariz, cabelo preto em rabo de cavalo curto com tira de couro e braço esquerdo coberto de pequenas cicatrizes de arame. Usa macacão cinza de brim fino, camisa clara dobrada no antebraço e cinto cheio de pequenas molas e pinos, apoiada numa amurada de madeira sob sol claro.
+**Raça:** Humano das Oficinas
 **Ilha:** Ilhote do Faroleiro Vibrante
 **Facção:** Banca da Junta de Bronze
 **Escola e sistema:** Ajuste de Mola e Encaixe (alquimia)
@@ -1619,6 +1748,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Ferreiro de corrente grossa e moldador de âncoras que ergue apoio de rocha seca na praia para virar navios grandes em reparo.
 **Aparência:** Humano alto e musculoso de barba preta comprida já salpicada de cinza, pele morena avermelhada pelo calor do forno e ombros cobertos de queimaduras antigas. Veste avental de couro pesado sobre peito nu em parte protegido por faixa cinza, calça de lona grossa e botas ferradas, de pé ao lado de uma âncora recém-saída da areia preta.
+**Raça:** Humano das Oficinas
 **Ilha:** Monte do Faroleiro Eterno
 **Facção:** Independente (ferreiro de corrente de âncora)
 **Escola e sistema:** Moldagem de Pedra e Verga (alquimia)
@@ -1632,6 +1762,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Chefe de manutenção de comporta nevada que destrava corrente congelada e regula válvula de vapor das galerias da muralha.
 **Aparência:** Humana robusta de quarenta anos, pele clara curtida de geada, cabelo ruivo-escuro curto debaixo de boné de feltro cinza e mãos calejadas de chave de ferro. Usa casaco azul-ferro com forro espesso, calça de pano encerado com bolso para graxa e botas altas de sola cravada, segurando uma roda de ferro junto a tubos fumegantes.
+**Raça:** Humano das Oficinas
 **Ilha:** Península do Fogo Morto Luminosa
 **Facção:** Guarnição da Encosta Dura
 **Escola e sistema:** Ajuste de Mola e Encaixe (alquimia)
@@ -1645,6 +1776,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Ocrenos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Construtor de parede seca que ergue abrigo contra vento salgado e cisterna pequena usando lajes da encosta.
 **Aparência:** Ocreno maduro de tronco seco e costas largas, pele acobreada cheia de pó de pedra branca, olhos de âmbar claro e barba grisalha aparada rente. Veste camisa larga de algodão bege, calça de pano grosso amarrada com cordão de sisal e sandálias de sola grossa, apoiado numa pá curta junto a um muro recém-levantado.
+**Raça:** Ocreno
 **Ilha:** Costa do Tubarão Gelada
 **Facção:** Povo da Pedra Queimada
 **Escola e sistema:** Moldagem de Pedra e Verga (alquimia)
@@ -1658,6 +1790,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Ocrenos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Tecelã de pano grosso e faixas de cura que alivia dor de corte e queimadura com compressa de argila úmida.
 **Aparência:** Ocrena jovem e esguia, pele parda-avermelhada, olhos claros de areia e tranças finas escuras cobertas por lenço ocre preso atrás do pescoço. Usa vestido longo de algodão terracota com avental branco sujo de barro e pés calçando sandália simples de tira, sentada ao lado de um tear estreito perto da janela de uma casa caiada.
+**Raça:** Ocreno
 **Ilha:** Abrigo do Luar Nebuloso
 **Facção:** Povo da Pedra Queimada
 **Escola e sistema:** Traço de Terra e Alívio (alquimia)
@@ -1671,6 +1804,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · raça: Ocrenos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Escolta de passagem que quebra eixos de carroça de patrulha e derruba portão de pedra durante resgates de prisioneiros.
 **Aparência:** Ocreno alto e largo de ombros, pele acobreada marcada por duas cicatrizes longas no antebraço direito, olhos cor de âmbar que piscam pouco e cabelo preto cortado curto. Traja capa curta cor de terra sobre túnica cinza, calça escura justa nas canelas e faixa grossa de couro enrolada na palma direita, parado na sombra de um arco de pedra.
+**Raça:** Ocreno
 **Ilha:** Ilha do Vento Brava
 **Facção:** Povo da Pedra Queimada
 **Escola e sistema:** Quebra de Emenda Curta (alquimia)
@@ -1684,6 +1818,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · raça: Ocrenos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Mensageira rápida de encostas secas que usa faísca seca curta para sinalizar chegada de barco inimigo e espantar perseguição em corredor estreito.
 **Aparência:** Ocrena ágil de estatura mediana, pele parda-avermelhada lustrosa de poeira fina, olhos âmbar vivos e cabelo preto amarrado alto com cordão de couro. Usa túnica leve azul-escura com bolso de pedra, calça solta amarrada nos tornozelos e luvas ásperas presas no cós, de pé sobre uma borda de penhasco varrida pelo vento.
+**Raça:** Ocreno
 **Ilha:** Ilhote de Prata Bravo
 **Facção:** Povo da Pedra Queimada
 **Escola e sistema:** Centelha de Luva Seca (alquimia)
@@ -1697,6 +1832,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Latonados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Aprendiz de mecânica de cais que lubrifica engrenagem e acerta dobra de pino usando o próprio punho rebitado como apoio firme.
 **Aparência:** Latonado jovem de dezoito anos, magro e comprido, pele clara com placas finas de latão nos punhos e clavículas rodeadas de cicatrizes pálidas, cabelo castanho liso bagunçado. Traja camisa de algodão cinza de mangas dobradas, avental curto de lona, calça azul resistente e botina de trabalho, sentado ao lado de um monte de molas pequenas em uma banca coberta.
+**Raça:** Latonado
 **Ilha:** Cais das Estrelas Bravo
 **Facção:** Banca da Junta de Bronze
 **Escola e sistema:** Ajuste de Mola e Encaixe (alquimia)
@@ -1710,6 +1846,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · raça: Latonados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Mestre de juntas leves que monta articulação fina para dedos e tornozelos de pescadores e remadores feridos.
 **Aparência:** Latonada de quarenta anos, ombros estreitos e postura reta, pele parda clara com placas escuras de bronze limpo encaixadas nos cotovelos e joelhos, cercadas por marcas finas antigas. Cabelo preto preso com pente de metal, blusa cinza fechada sob colete de couro repleto de pequenos alicates e calça escura prática, em pé junto a uma bancada iluminada por janela larga.
+**Raça:** Latonado
 **Ilha:** Santuário da Alvorada Profundo
 **Facção:** Banca da Junta de Bronze
 **Escola e sistema:** Ajuste de Mola e Encaixe (alquimia)
@@ -1723,6 +1860,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · raça: Latonados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Invasor de barricada naval que parte porta de ferro e eixo de canhão usando placas de bronze rebitadas nos ombros e punhos.
 **Aparência:** Latonado alto e pesado, pele morena-clara com chapas espessas de latão envelhecido fundidas aos punhos, cotovelos e clavículas, rodeadas por cicatrizes que escurecem antes de temporal. Cabeça raspada, barba cinza curta, casaco militar azul-marinho aberto com botões dourados e calça reforçada, apoiado numa amurada de pedra sob vento salgado.
+**Raça:** Latonado
 **Ilha:** Forte da Bruma Selvagem
 **Facção:** Quartel do Cais de Ferro
 **Escola e sistema:** Quebra de Emenda Curta (alquimia)
@@ -1736,6 +1874,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Calcinos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Cortador de pedreira que separa bloco quadrado de granito para cais e farol usando um único risco de giz seco no veio da rocha.
 **Aparência:** Calcino largo e compacto, pele mineral cinza clara sem suor mesmo ao meio-dia, veios finos escuros cruzando os braços e antigo selo de forno apagado na nuca. Olhos castanhos baixos, túnica grossa de pano cru sem manga, cinto de couro pesado e botas grossas cheias de pó de pedra, parado perto de blocos recém-cortados em uma rampa seca.
+**Raça:** Calcino
 **Ilha:** Porto do Marinheiro Sereno
 **Facção:** Independente (quebra-pedra de pedreira)
 **Escola e sistema:** Moldagem de Pedra e Verga (alquimia)
@@ -1749,6 +1888,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Calcinos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Raspadora de gelo e desmontadora de obstáculo que parte laje rachada pela geada nas entradas das galerias do forte.
 **Aparência:** Calcina baixa e densa, pele de barro cinzento pálido com riscos finos nos ombros e selo gasto sob o cabelo escuro duro cortado curto. Traja colete cinza acolchoado sobre camisa verde-escura grossa, calça de pano encerado e botina pesada de couro reforçado, segurando uma alavanca curta encostada numa parede nevada.
+**Raça:** Calcino
 **Ilha:** Angra das Almas Velha
 **Facção:** Guarnição da Encosta Dura
 **Escola e sistema:** Quebra de Emenda Curta (alquimia)
@@ -1762,6 +1902,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · raça: Calcinos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Escultor proibido de porão que funde cascalho vivo e resina escura para criar couraças que se consertam sozinhas durante briga longa.
 **Aparência:** Calcino altíssimo e estreito, pele mineral cinza-escura atravessada por filetes brilhantes de resina âmbar e antigo selo apagado no peito. Veste capote pardo comprido com punhos gastos, calça preta grossa e faixa escura no pescoço escondendo cicatrizes fundas, parado sob uma claraboia suja entre moldes de barro rachados.
+**Raça:** Calcino
 **Ilha:** Fondeadouro de Ferro Sagrado
 **Facção:** Roda do Vidro Quebrado
 **Escola e sistema:** Enxerto de Carne Proibido (alquimia)
@@ -1775,6 +1916,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Enxertados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Carregador de caixotes de vidro noturno que usa garras curtas e olhos de pupila partida para se mover sem lanterna nos porões.
 **Aparência:** Enxertado moço de ombros largos, pele clara salpicada de cheiro leve de resina verde, mãos de almofada espessa com unhas curvas e costura fina descendo pela lateral do pescoço. Usa camisa preta de manga comprida com punhos rasgados, calça de brim suja de óleo e cinto com chave velha, agachado junto a engradados de madeira no beco úmido.
+**Raça:** Enxertado
 **Ilha:** Atol do Naufrágio Fértil
 **Facção:** Roda do Vidro Quebrado
 **Escola e sistema:** Enxerto de Carne Proibido (alquimia)
@@ -1788,6 +1930,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: E · raça: Enxertados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Cuidadora de carroças e animais de carga que usa palma grossa para acalmar bicho assustado e fecha escoriação leve com barro e folha.
 **Aparência:** Enxertada de dezesseis anos, baixa e ágil, pele parda com pequenas placas de couro áspero nos antebraços, orelhas levemente móveis sob cabelo castanho crespo amarrado em fita azul. Traja camisa comum fechada de algodão cinza, calça de brim escura e bota curta gasta, encostada na cerca de madeira de um pequeno pátio de carroças.
+**Raça:** Enxertado
 **Ilha:** Enseada do Penedo Profunda
 **Facção:** Independente (ajudante de estábulo e sela)
 **Escola e sistema:** Traço de Terra e Alívio (alquimia)
@@ -1801,6 +1944,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · raça: Enxertados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Caçador de desertor de laboratório que suporta pancada pesada graças a placas grossas de couro no dorso e resina de cura rápida.
 **Aparência:** Enxertado forte de estatura média, pele morena-escura cheia de costuras antigas nos ombros e braços, placas ásperas cobrindo a parte alta das costas e olhos amarelos de pupila partida. Veste colete cinza aberto, calça escura rasgada na barra e botas sem cadarço presas por fivelas, de pé sobre corais secos sob céu carregado.
+**Raça:** Enxertado
 **Ilha:** Praia do Coral Esmeralda
 **Facção:** Roda do Vidro Quebrado
 **Escola e sistema:** Enxerto de Carne Proibido (alquimia)
@@ -1814,6 +1958,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Juncanos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Negociante de seda e agulha fina que afasta cobrador abusado acendendo estalo curto de luva seca sobre a própria bancada.
 **Aparência:** Juncana baixa e esguia, pele oliva suave, olhos castanhos calmos, cabelo preto liso em coque simples preso com pino de bronze e unhas compridas resistentes. Veste túnica cinza-claro de mangas ajustadas com faixa verde, calça larga branca e sapatos finos de pano, arrumando rolos de tecido numa banca sob um toldo de bambu no porto.
+**Raça:** Juncano
 **Ilha:** Enseada de Prata Alta
 **Facção:** Casa da Seda do Leste
 **Escola e sistema:** Centelha de Luva Seca (alquimia)
@@ -1827,6 +1972,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · raça: Juncanos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Guarda de entreposto que sente passo e peso no assoalho através da sola fina e levanta pilar curto de pedra para barrar fuga.
 **Aparência:** Juncano esguio de estatura baixa e porte reto, pele clara amarelada, cabelo preto curto amarrado numa pequena mecha atrás e unhas resistentes limpas. Traja casaco acolchoado cinza-azul de gola alta, faixa de pano vermelho na cintura, calça leve escura e sapatos finos de pano, parado junto à porta corrediça de um entreposto à beira do canal.
+**Raça:** Juncano
 **Ilha:** Planalto da Calmaria Alto
 **Facção:** Casa da Seda do Leste
 **Escola e sistema:** Moldagem de Pedra e Verga (alquimia)
@@ -1840,6 +1986,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Afinador de catraca de balsa que destrava roldana emperrada e aperta eixo de polia sem parar o embarque de carroça.
 **Aparência:** Humano baixo de tronco largo, pele clara queimada na testa, cabelo castanho crespo grisalho nos lados e barba por fazer. Veste macacão cinza desbotado sobre camisa branca de manga curta, cinto de couro cheio de chaves de boca e boné virado pra trás, inclinado sobre uma polia presa ao poste de um embarcadouro raso.
+**Raça:** Humano das Oficinas
 **Ilha:** Recife do Coral Oculto
 **Facção:** Banca da Junta de Bronze
 **Escola e sistema:** Ajuste de Mola e Encaixe (alquimia)
@@ -1853,6 +2000,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: E · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Consertadora de fogão de lata e chaminé de padaria que acende o primeiro fogo da manhã com um estalo seco no dedo.
 **Aparência:** Humana madura de mãos calejadas, pele parda lisa, cabelo preto com fios brancos preso em lenço vermelho e olhar atento de quem já queimou muita barra de saia. Usa blusa simples cinza com mangas dobradas, saia comprida marrom, avental grosso cheio de fuligem e botinas baixas, agachada diante de um fogão aberto em quintal de pedra.
+**Raça:** Humano das Oficinas
 **Ilha:** Forte do Falcão Antigo
 **Facção:** Independente (consertadora de fogão de lata)
 **Escola e sistema:** Centelha de Luva Seca (alquimia)
@@ -1866,6 +2014,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Alinhador de serra e caldeira que desmonta máquina velha partindo apenas os parafusos enferrujados sem entortar a chapa de ferro.
 **Aparência:** Humano alto e magro, pele morena marcada de queimadura fina nos braços, cabelo preto liso bem curto e óculos de proteção claros encostados na testa. Veste camisa cinza de trabalho, calça escura de sarja grossa e cinto de couro pesado com martelo curto de bronze, parado ao lado de uma serra parada dentro de um galpão de madeira clara.
+**Raça:** Humano das Oficinas
 **Ilha:** Rocha do Falcão Antiga
 **Facção:** Independente (alinhador de caldeira de serraria)
 **Escola e sistema:** Quebra de Emenda Curta (alquimia)
@@ -1879,6 +2028,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Engenheira de galeria que fecha deslizamento de gelo e levanta coluna de pedra sobre trilha de patrulha antes que a neve feche o acesso.
 **Aparência:** Humana de porte largo e olhos claros atentos, pele branca avermelhada pelo frio seco, cabelo castanho claro preso num coque baixo sob touca de lã cinza e cicatriz fina no queixo. Traja sobretudo pesado verde-musgo abotoado alto, luvas grossas de couro escuro e cinto com cunhas de aço, observando uma fresta coberta de gelo junto ao paredão.
+**Raça:** Humano das Oficinas
 **Ilha:** Farol da Serpente Sereno
 **Facção:** Guarnição da Encosta Dura
 **Escola e sistema:** Moldagem de Pedra e Verga (alquimia)
@@ -1892,6 +2042,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Sargento de cais que patrulha galpões de munição com luva seca e apaga qualquer conversa atravessada antes do primeiro tiro.
 **Aparência:** Humano robusto de estatura média, pele parda seca, cabelo preto raspado curto e bigode bem cuidado. Usa farda azul-marinho de gola alta, cinto largo de couro preto, botas polidas e luvas claras secas guardadas sob a lapela do casaco, em pé ao lado de uma lanterna de portão no começo da noite.
+**Raça:** Humano das Oficinas
 **Ilha:** Angra dos Naufragados Eterna
 **Facção:** Quartel do Cais de Ferro
 **Escola e sistema:** Centelha de Luva Seca (alquimia)
@@ -1905,6 +2056,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Arquivista clandestina que cataloga notas proibidas de tecido e costura em cadernos com capa de livro de feira.
 **Aparência:** Humana esguia de trinta anos, pele alva com olheiras fundas, cabelo preto liso cortado no queixo e óculos redondos presos por cordinha de algodão. Veste casaco bege longo com bolsos cheios de lápis curtos, saia reta cinza e botas simples de couro gasto, inclinada sobre uma mesa estreita num quarto iluminado por vela baixa.
+**Raça:** Humano das Oficinas
 **Ilha:** Ilha do Luar Silenciosa
 **Facção:** Roda do Vidro Quebrado
 **Escola e sistema:** Enxerto de Carne Proibido (alquimia)
@@ -1918,6 +2070,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: civil · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Vendedor de carvão lavado que separa pedra seca para forja e testa brasa de forno com um estalo miúdo de luva gasta.
 **Aparência:** Humano cinquentão magro, pele retinta salpicada de pó preto nos braços, cabelo crespo curto bem branco nas têmporas e dentes claros no sorriso largo. Usa camisa sem manga cinza, calça de lona grossa amarrada com corda e saco vazio dobrado no ombro direito, parado junto a uma carroça cheia de cestas de carvão num beco seco.
+**Raça:** Humano das Oficinas
 **Ilha:** Porto do Salitre Sagrado
 **Facção:** Independente (vendedor de carvão lavado)
 **Escola e sistema:** Centelha de Luva Seca (alquimia)
@@ -1931,6 +2084,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · raça: Humanos das Oficinas · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Inspetora naval que arrebenta porta de casco blindado em abordagem rápida e impede fuga de barco sem carimbo de porto.
 **Aparência:** Humana alta de ombros duros, pele clara marcada de pequenas cicatrizes nas mãos, cabelo castanho escuro preso em rabo curto firme e olhar direto. Veste casaco naval preto com botoeira de prata, calça reforçada até as botas pesadas e anel largo de cobre na mão direita, parada na borda da prancha diante de uma escuna atracada.
+**Raça:** Humano das Oficinas
 **Ilha:** Porto do Trovão Sagrado
 **Facção:** Quartel do Cais de Ferro
 **Escola e sistema:** Quebra de Emenda Curta (alquimia)
@@ -1944,6 +2098,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Ocrenos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Repartidor de tijolos e remendador de muro seco que fecha brecha de cisterna e alinha rampa de barro sem perder o prumo.
 **Aparência:** Ocreno jovem de ombros largos e estatura média, pele acobreada queimada de sol, olhos cor de âmbar secos e cabelo preto duro coberto por pano leve areia. Usa túnica sem manga cinza, calça larga amarrada abaixo do joelho e pés descalços de sola espessa, agachado junto a um monte de tijolos vermelhos sob o sol da tarde.
+**Raça:** Ocreno
 **Ilha:** Fondeadouro do Falcão Velho
 **Facção:** Povo da Pedra Queimada
 **Escola e sistema:** Moldagem de Pedra e Verga (alquimia)
@@ -1957,6 +2112,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Ocrenos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Curandeira de poeira e queimadura que prepara pasta fria de argila para trabalhadores de fornalha e pescadores de pele rachada.
 **Aparência:** Ocrena de quarenta anos, tronco enxuto e postura firme, pele parda-avermelhada com manchas claras de barro nos pulsos, olhos de areia clara e cabelo preto fino em trança única enrolada atrás. Veste túnica comprida cor de palha, avental escuro cheio de potes pequenos e sandálias de tira grossa, parada diante de uma bacia rasa de pedra à sombra de um alpendre.
+**Raça:** Ocreno
 **Ilha:** Atol dos Pescadores Selvagem
 **Facção:** Povo da Pedra Queimada
 **Escola e sistema:** Traço de Terra e Alívio (alquimia)
@@ -1970,6 +2126,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · raça: Ocrenos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Vigia de fronteira seca que defende rotas de abrigo com faísca concentrada disparada de luva áspera em gargantas de pedra.
 **Aparência:** Ocreno alto e enxuto, pele avermelhada cheia de marcas finas de sol, olhos âmbar claros e barba curta cinzenta. Usa manto curto cor de areia jogado para trás, camisa fechada escura, calça justa até o tornozelo e luvas secas ásperas presas ao cinto por gancho de cobre, parado no alto de uma passagem estreita entre pedras vermelhas.
+**Raça:** Ocreno
 **Ilha:** Pontal das Almas Antigo
 **Facção:** Povo da Pedra Queimada
 **Escola e sistema:** Centelha de Luva Seca (alquimia)
@@ -1983,6 +2140,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Latonados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Técnico de engrenagem miúda que repara relógio de bolso, bússola de navio e junta leve de dedo usando pino de latão e lupa.
 **Aparência:** Latonado baixo e calmo, pele clara com placas finas e polidas de latão nos punhos e cotovelos, cicatrizes pálidas finas ao redor das emendas e cabelo grisalho penteado para trás. Veste colete marrom de lã sobre camisa bege, calça escura engomada e lupa presa por tira fina na testa, curvado sobre uma bancada limpa repleta de molas minúsculas.
+**Raça:** Latonado
 **Ilha:** Porto do Naufrágio Místico
 **Facção:** Banca da Junta de Bronze
 **Escola e sistema:** Ajuste de Mola e Encaixe (alquimia)
@@ -1996,6 +2154,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Latonados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Chaveira de cais que fabrica chave perdida, conserta trava de baú e alinha mola de porta usando a própria placa do pulso como batente.
 **Aparência:** Latonada de estatura média e olhar rápido, pele morena clara com rebites finos de latão brilhando foscos nas clavículas e punhos, cabelo castanho crespo amarrado com elástico preto. Traja camisa listrada de manga arregaçada, calça de brim azul com bolso de limas e sapato fechado gasto, de pé diante de um painel cheio de chaves penduradas num beco estreito.
+**Raça:** Latonado
 **Ilha:** Rocha do Vulcão Esquecida
 **Facção:** Independente (chaveira de cofre velho)
 **Escola e sistema:** Ajuste de Mola e Encaixe (alquimia)
@@ -2009,6 +2168,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · raça: Latonados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Arrombador oficial de fortificação que parte grade de ferro e emenda de casco usando chapas pesadas de bronze nos cotovelos e punhos.
 **Aparência:** Latonado alto e largo, pele parda cheia de marcas antigas de forja, placas foscas de bronze espesso rebitadas nos ombros, cotovelos e joelhos, cercadas por cicatrizes pálidas. Cabelo preto curto grisalho, uniforme militar azul-escuro sem manga para deixar o metal livre e botas altas grossas, parado na entrada úmida de um túnel de pedra.
+**Raça:** Latonado
 **Ilha:** Cidadela da Fenda Rubra
 **Facção:** Quartel do Cais de Ferro
 **Escola e sistema:** Quebra de Emenda Curta (alquimia)
@@ -2022,6 +2182,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Calcinos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Vigia de forno de cal que segura rachadura quente e acalma queimadura de pó seco em carregadores usando compressa de barro úmido.
 **Aparência:** Calcina baixa e compacta, pele de barro cinza claro sem brilho de suor, veios finos mais escuros nas mãos e antigo selo de forno apagado no ombro esquerdo. Cabelo escuro curto e duro, túnica larga bege manchada de cinza, avental grosso até a canela e sandálias de couro rígido, parada junto à boca fria de um forno apagado.
+**Raça:** Calcino
 **Ilha:** Escarpada de Prata Fértil
 **Facção:** Independente (vigia de forno de cal)
 **Escola e sistema:** Traço de Terra e Alívio (alquimia)
@@ -2035,6 +2196,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Calcinos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Regulador de prensa pesada que acerta mola dura de portão e sustenta viga de aço no ombro sem ajuda de guindaste.
 **Aparência:** Calcino atarracado e pesadíssimo, pele mineral cor de tijolo claro com ranhuras finas nos punhos e antigo selo gasto cruzando a nuca inteira. Olhos cinzentos pequenos, camisa escura aberta no peito, calça grossa cinza e cinto carregado de chaves de ferro curtas, encostado em uma prensa antiga coberta de graxa fresca.
+**Raça:** Calcino
 **Ilha:** Monte da Maré Eterno
 **Facção:** Banca da Junta de Bronze
 **Escola e sistema:** Ajuste de Mola e Encaixe (alquimia)
@@ -2048,6 +2210,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · raça: Calcinos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Executor de subsolo que une estilhaço mineral com seiva proibida para fechar buracos abertos na própria pele durante combates demorados.
 **Aparência:** Calcino altíssimo e largo, pele mineral cinza-escura cortada por veios grossos de resina âmbar endurecida, antigo selo raspado no ombro direito e olhos pequenos que quase não piscam. Usa sobretudo cinza escuro aberto sobre calça grossa de lona preta e botas ferradas, de pé sob uma arcada úmida diante de degraus gastos de pedra.
+**Raça:** Calcino
 **Ilha:** Atol das Estrelas Selvagem
 **Facção:** Roda do Vidro Quebrado
 **Escola e sistema:** Enxerto de Carne Proibido (alquimia)
@@ -2061,6 +2224,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Enxertados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Vigia noturno de porão que localiza invasor pelo som no escuro graças às orelhas móveis e usa seiva escura para aguentar dor em briga curta.
 **Aparência:** Enxertado esguio e tenso, pele pálida com cheiro leve de seiva, orelhas levemente móveis que giram ao menor estalo, olhos de pupila partida e costura antiga no ombro esquerdo. Veste jaqueta curta escura cheia de bolsos, calça justa de sarja e botas de sola macia, encostado em um pilar úmido atrás de armazéns fechados.
+**Raça:** Enxertado
 **Ilha:** Refúgio da Névoa Sereno
 **Facção:** Roda do Vidro Quebrado
 **Escola e sistema:** Enxerto de Carne Proibido (alquimia)
@@ -2074,6 +2238,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: B · raça: Enxertados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Guia de fenda escura que escala paredão molhado com unhas curvas e resgata carga perdida em cavernas marinhas onde ninguém leva lanterna.
 **Aparência:** Enxertada ágil de estatura baixa, pele morena clara marcada por placas finas de couro áspero nos ombros e joelhos, unhas grossas curvas e olhos claros de pupila partida. Veste camisa curta escura de mangas presas, calça resistente dobrada acima da bota e rolo de corda seca atravessado no peito, parada junto à boca estreita de uma gruta sobre o mar.
+**Raça:** Enxertado
 **Ilha:** Garganta das Estrelas Brava
 **Facção:** Independente (guia de fenda escura)
 **Escola e sistema:** Enxerto de Carne Proibido (alquimia)
@@ -2087,6 +2252,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: South Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: D · raça: Enxertados · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Escavador de barro e raiz que abre vala de drenagem e levanta pequeno dique de terra em terrenos alagados usando palma grossa e risco curto no chão.
 **Aparência:** Enxertado de corpo firme e ombros largos, pele parda cheia de barro seco, mãos largas de almofada espessa com unhas duras e costura antiga cruzando o antebraço direito. Usa camisa simples de algodão cinza aberta na gola, calça arregaçada e sandália grossa de couro, apoiado numa pá de ferro diante de uma vala recém-aberta perto do porto.
+**Raça:** Enxertado
 **Ilha:** Passagem da Cascata Pacífica
 **Facção:** Independente (escavador de barro e raiz)
 **Escola e sistema:** Moldagem de Pedra e Verga (alquimia)
@@ -2100,6 +2266,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: East Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: E · raça: Juncanos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Aprendiz de botica e agulha fina que ferve erva doce e ajuda pescador cansado a soltar dor no ombro após viagem longa.
 **Aparência:** Juncana de dezesseis anos, baixa e ágil, pele clara amarelada, cabelo preto preso em duas tranças simples com laço verde e unhas compridas e limpas. Traja túnica fechada bege de mangas compridas, calça solta azul-clara e sapatos finos de pano, segurando um pequeno cesto de ervas frescas sob o alpendre de uma casa de madeira.
+**Raça:** Juncano
 **Ilha:** Canal da Bruma Pacífico
 **Facção:** Casa da Seda do Leste
 **Escola e sistema:** Traço de Terra e Alívio (alquimia)
@@ -2113,6 +2280,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: C · raça: Juncanos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Correio de documentos que testa o calor do assoalho com sola fina e abre caminho na neve com centelha curta de luva encerada.
 **Aparência:** Juncano baixo e esguio, pele clara amarelada levemente corada pelo frio, cabelo preto curto sob gorro de pano escuro e unhas fortes e compridas. Veste túnica acolchoada cinza-azulada, calça leve escura reforçada nos joelhos, sapatos finos de pano seco dentro de galochas e luvas de algodão no cinto, de pé diante de uma escada de pedra congelada.
+**Raça:** Juncano
 **Ilha:** Costa dos Pescadores Silenciosa
 **Facção:** Casa da Seda do Leste
 **Escola e sistema:** Centelha de Luva Seca (alquimia)
@@ -2126,6 +2294,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: A · raça: Juncanos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Mestra de cura de corrente que alinha fôlego falho e febre alta usando agulha fina de prata e seda dobrada em quartos silenciosos.
 **Aparência:** Juncana de meia-idade, esguia e serena, pele oliva suave, olhos calmos e cabelo preto grisalho em coque alto preso por alfinete de jade gasto. Veste túnica comprida verde-água de gola alta sobre calça leve cinza e sapatos finos de pano, parada ao lado de uma mesinha de madeira com estojo de agulhas aberto sob neblina leve pela janela.
+**Raça:** Juncano
 **Ilha:** Península do Penedo Nebulosa
 **Facção:** Casa da Seda do Leste
 **Escola e sistema:** Traço de Terra e Alívio (alquimia)
@@ -2139,6 +2308,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: S · raça: Juncanos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Guarda silencioso que desmonta emboscada de porto partindo dobradiça e encaixe de arma com toque leve e preciso no ponto fraco.
 **Aparência:** Juncano esguio de estatura baixa, pele clara amarelada, cabelo preto preso em trança estreita e olhos escuros sempre voltados para os cantos do cais. Traja casaco fechado preto-azulado sem brilho, faixa verde escura na cintura, calça leve ajustada e sapatos finos de pano, parado imóvel junto a um poste de amarração sob vento forte.
+**Raça:** Juncano
 **Ilha:** Península do Crepúsculo Solitária
 **Facção:** Casa da Seda do Leste
 **Escola e sistema:** Quebra de Emenda Curta (alquimia)
@@ -2152,6 +2322,7 @@ ID: a definir; 29 anos; Montadora de próteses; Porto das Próteses de Latão (S
 `original: sim · mar: Novo Mundo · cultura: Oficinas da Troca (Fullmetal Alchemist) · rank: SS · raça: Juncanos · sistema: alquimia · coleção: OFICINAS_PERSONAGENS`
 **Papel:** Anciã de trapiche que sente calor e tremor na rocha marítima pela sola fina e ergue quebra-mar de pedra contra ressaca violenta.
 **Aparência:** Juncana idosa de corpo miúdo e firme, pele oliva suave marcada por rugas finas, cabelo branco preso com duas hastes de madeira e unhas compridas muito bem polidas. Usa túnica longa azul-escura com capa curta cinza dobrada no ombro, faixa clara na cintura e sapatos finos de pano, de pé na ponta de um molhe de pedra diante de ondas altas.
+**Raça:** Juncano
 **Ilha:** Baía da Maré Brava
 **Facção:** Casa da Seda do Leste
 **Escola e sistema:** Moldagem de Pedra e Verga (alquimia)
