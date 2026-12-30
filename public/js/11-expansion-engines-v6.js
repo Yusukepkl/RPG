@@ -5793,7 +5793,7 @@
     talk: { affinity: 2, tension: -3, hours: 2, seats: 2, askAfter: 2 },
     dream: { steps: 3, restDays: 20, affinity: 8, tension: -10, bond: 14, morale: 6, kin: 4, clash: 10 },
     captain: { morale: 5, affinity: 2 },
-    romance: { pairPct: 30, minAge: 18, maxTension: 20, breakTension: 45, steps: [{ affinity: 62, days: 0 }, { affinity: 68, days: 12 }, { affinity: 75, days: 18 }, { affinity: 82, days: 25 }, { affinity: 90, days: 45 }] },
+    romance: { pairPct: 30, minAge: 18, maxTension: 20, breakTension: 45, captain: { open: [1, 1, 2, 2, 3], clashFrom: 4, askAgain: 60, asks: 2, moreTime: 20, hours: 2, endTension: 15, endMorale: 2, leftMorale: 4 }, steps: [{ affinity: 62, days: 0 }, { affinity: 68, days: 12 }, { affinity: 75, days: 18 }, { affinity: 82, days: 25 }, { affinity: 90, days: 45 }] },
     mood: { hungerAt: 5, hunger: 4, tiredAt: 90, tired: 2, fedAt: 30, calmTo: 66, easeDays: 3, portRest: 25, seaRest: 4, defeat: 6, victory: 2, sourAt: 35, sour: 2, warmAt: 65, warmTo: 80 },
     brawl: { below: 45, restDays: 4, tension: 12, stamina: 30, morale: 2 },
     desert: { below: 28, trust: 40, base: 2, pct: 0.5, supplies: 8, purse: 0.05 },
@@ -6090,6 +6090,31 @@
     { cat: 'Compromisso', text: ['{a} e {b} trocam dois anéis de corda feitos à mão. Quem estava perto tirou o chapéu.', '{a} promete, {b} promete, e alguém funga alto demais lá atrás.'], solo: 'Prometeram ficar' }
   ]);
 
+  // O capitão e alguém do bando: uma entrada por etapa. A coleção CAPTAIN_ROMANCE do códex, quando existir, entra no lugar.
+  const CAPTAIN_ROMANCE = freezeDeep([
+    { sign: 'Os olhos de {n} demoram em você', label: 'Sustentar o olhar de {n}',
+      yes: ['{c} não desvia os olhos. {n} também não, e a conversa em volta segue sem os dois.', '{n} sorri para o chão. {c} finge que não viu, e finge mal.'],
+      no: ['{c} fala do serviço de amanhã. {n} entende, faz que sim com a cabeça, e continua por perto do mesmo jeito.', '{c} trata {n} como sempre tratou. A noite segue leve, e ninguém deve nada a ninguém.'] },
+    { sign: '{n} guardou um lugar ao lado', label: 'Aceitar a companhia de {n}',
+      yes: ['{c} ocupa o lugar que {n} guardou. Falam pouco e demoram muito.', '{n} conta uma história que já contou. {c} pede de novo, só para ficar mais um pouco.'],
+      no: ['{c} agradece e fica onde está. {n} não pergunta por quê.', 'Hoje não, diz {c}. {n} dá de ombros e deixa o lugar guardado.'] },
+    { sign: '{n} quer dizer uma coisa e não acha por onde', label: 'Dizer a {n} o que sente',
+      yes: ['{c} diz de uma vez, antes que a coragem acabe. {n} fica em silêncio, e depois responde que também.', '"Eu ia falar primeiro", diz {n}, quando {c} termina.'],
+      no: ['{c} começa a frase e guarda o resto. {n} diz que espera.', 'Ainda não, pede {c}. {n} aperta a mão que tem perto e muda de assunto.'] },
+    { sign: '{n} já não se importa que o bando veja', label: 'Assumir diante do bando o que há com {n}',
+      yes: ['{c} pega a mão de {n} na frente de todo mundo. Alguém assobia, alguém manda calar.', '{n} encosta a cabeça no ombro de {c}. O bando inteiro arranja outra coisa para olhar.'],
+      no: ['{c} pede que fique entre os dois por enquanto. {n} pensa e aceita.', 'Mais adiante, diz {c}. {n} solta a mão devagar, sem mágoa.'] },
+    { sign: '{n} trançou dois anéis de corda', label: 'Prometer ficar com {n}',
+      yes: ['{c} estende a mão, e {n} acerta o anel de corda no dedo. Nenhum dos dois faz discurso.', '{n} promete com três palavras. {c} responde com as mesmas três.'],
+      no: ['{c} fecha a mão de {n} sobre os anéis e pede tempo. {n} guarda os dois no bolso.', 'Uma promessa dessas não se faz com pressa, diz {c}. {n} concorda, olhando longe.'] }
+  ]);
+  const CAPTAIN_ID = 'CAPTAIN';
+
+  /** O capitão como par possível: mesma forma de um tripulante para as contas do romance. */
+  function captainActor() { return { id: CAPTAIN_ID, name: captainDisplayName(), age: Number((state.captainCanon || {}).age || (state.meta || {}).captainAge) || 0 }; }
+  /** Quem é este lado do par, se ainda estiver vivo e a bordo. */
+  function romanceSide(id) { if (id === CAPTAIN_ID) return captainActor(); const m = crewMemberById(id); return m && m.alive !== false ? m : null; }
+
   function romanceKey(a, b) { return [String(a.id), String(b.id)].sort().join('|'); }
   function romanceOf(m) { const list = Object.entries((crewLifeState() || {}).romances || {}); const hit = list.find(([k, r]) => r.step > 0 && k.split('|').includes(String(m.id))); return hit ? { key: hit[0], step: hit[1].step, day: hit[1].day, partner: hit[0].split('|').find(id => id !== String(m.id)) } : null; }
 
@@ -6104,8 +6129,79 @@
     const now = (crewLifeState().romances || {})[key] || { step: 0, day: livingDay() };
     const need = R.steps[now.step];
     const rel = crewRelationOf(a.name, b.name);
-    if (now.over || !need || rel.affinity < need.affinity || rel.tension > R.maxTension || livingDay() - now.day < Math.round(need.days * paceRule().lessonMult)) return null;
+    if (now.over || (now.wait || 0) > livingDay() || !need || rel.affinity < need.affinity || rel.tension > R.maxTension || livingDay() - now.day < Math.round(need.days * paceRule().lessonMult)) return null;
     return { key, step: now.step + 1 };
+  }
+
+  /** A etapa que cabe hoje entre o capitão e alguém: além das contas de qualquer par, a história dos dois precisa ter andado. */
+  function captainRomanceStep(m) {
+    const C = ABOARD.romance.captain;
+    const next = romanceStep(captainActor(), m);
+    if (!next) return null;
+    const s = storyOf(m);
+    const clash = DREAM_KINDS[s.dream].clash;
+    if (s.open < C.open[next.step - 1] || (next.step >= C.clashFrom && clash !== null && clash === captainStory().dream)) return null;
+    return next;
+  }
+
+  /** Quem do bando deixa ver, esta noite, que sente alguma coisa pelo capitão. Um por vez; null quase sempre. */
+  function captainHeart() {
+    if (nightNow() === null || crewHeldByArc() || jailView()) return null;
+    const cap = captainDisplayName();
+    return freeMembers().filter(m => captainRomanceStep(m)).sort((a, b) => crewRelationOf(cap, b.name).affinity - crewRelationOf(cap, a.name).affinity)[0] || null;
+  }
+
+  /** O capitão responde. O romance só anda por aqui: sem um sim do jogador, nada muda. */
+  function answerHeart(choice, memberId) {
+    if (choice === 'fim') return endCaptainRomance(memberId);
+    const m = captainHeart();
+    if (!m || String(m.id) !== String(memberId) || !['sim', 'nao'].includes(choice)) return { ok: false, msg: 'Agora não é hora.' };
+    const blocked = playerGate('crew_fire');
+    if (blocked) return blocked;
+    const C = ABOARD.romance.captain;
+    const next = captainRomanceStep(m);
+    const words = codexOr('CAPTAIN_ROMANCE', CAPTAIN_ROMANCE)[next.step - 1] || CAPTAIN_ROMANCE[next.step - 1];
+    const say = (list) => list.map(t => named(t, m).split('{c}').join(captainDisplayName()));
+    return runTx('Resposta a ' + m.name, ['UVP_CREW_ENGINE'], (tx) => {
+      const cl = crewLifeState();
+      const day = livingDay();
+      if (!cl.romances) cl.romances = {};
+      if (choice === 'sim') {
+        cl.romances[next.key] = { step: next.step, day };
+        touchCrewRelation(captainDisplayName(), m.name, { affinity: 2, tension: -3 });
+        growthNews(m, 'romance', 'Com o capitão: ' + ROMANCE[next.step - 1].cat.toLowerCase() + '.', { step: next.step }, tx);
+        tx.queueEvent('CREW_ROMANCE_STEP', { pair: next.key, step: next.step, day }, { sourceEngine: 'UVP_CREW_ENGINE' });
+        return { ok: true, hours: C.hours, lines: say(words.yes), note: `${m.name} e o capitão: ${ROMANCE[next.step - 1].cat.toLowerCase()}.` };
+      }
+      const now = cl.romances[next.key] || { step: 0, day };
+      const first = now.step === 0;
+      const asks = (now.asks || 0) + (first ? 1 : 0);
+      cl.romances[next.key] = Object.assign({}, now, { wait: day + (first ? C.askAgain : C.moreTime), asks }, first && asks >= C.asks ? { over: true } : {});
+      return { ok: true, hours: 1, lines: say(words.no), note: first ? `${m.name} segue como amizade. Nada se perde.` : `${m.name} e o capitão ficam como estão.` };
+    });
+  }
+
+  /** O jogador termina o romance, na ficha da pessoa. Dói nela e o bando percebe. */
+  function endCaptainRomance(memberId) {
+    const mine = romanceOf(captainActor());
+    const m = crewMemberById(memberId);
+    if (!mine || !m || mine.partner !== String(m.id)) return { ok: false, msg: 'Não há o que terminar.' };
+    const blocked = playerGate('crew_act');
+    if (blocked) return blocked;
+    const C = ABOARD.romance.captain;
+    return runTx('Fim do romance com ' + m.name, ['UVP_CREW_ENGINE'], (tx) => {
+      closeRomance(mine.key, tx);
+      touchCrewRelation(captainDisplayName(), m.name, { tension: C.endTension, note: 'O romance com o capitão acabou.' });
+      moodMove('morale', -C.endMorale);
+      growthNews(m, 'romance', 'O romance com o capitão acabou.', { step: 0 }, tx);
+      return { ok: true, hours: 1, lines: [named('{n} escuta até o fim e pede para ficar um pouco sem companhia.', m)], note: `O romance com ${m.name} acabou.` };
+    });
+  }
+
+  /** Fecha um romance de vez. Dentro de transação. */
+  function closeRomance(key, tx) {
+    Object.assign(crewLifeState().romances[key], { step: 0, over: true, day: livingDay() });
+    if (tx) tx.queueEvent('CREW_ROMANCE_STEP', { pair: key, step: 0, day: livingDay() }, { sourceEngine: 'UVP_CREW_ENGINE' });
   }
 
   /** Convívio: em toda cena duas pessoas livres dividem um momento, e a relação delas muda. */
@@ -6148,17 +6244,22 @@
   /** O momento entre duas pessoas nesta cena, para a cena contar. Só leitura. */
   function lifeOfScene(scene) { return (state.crewLifeEvents || []).find(e => e.scene === scene) || null; }
 
-  /** Brigou demais, acabou: o par se desfaz e o convés sente. */
+  /** Brigou demais, acabou: o par se desfaz e o convés sente. Quem perdeu o par para a morte também fica livre. */
   function stepRomances(tx) {
-    const cl = crewLifeState();
-    Object.entries(cl.romances || {}).forEach(([key, r]) => {
+    Object.entries(crewLifeState().romances || {}).forEach(([key, r]) => {
       if (!r.step || r.over) return;
-      const [a, b] = key.split('|').map(crewMemberById);
-      if (!a || !b || crewRelationOf(a.name, b.name).tension < ABOARD.romance.breakTension) return;
-      Object.assign(r, { step: 0, over: true, day: livingDay() });
+      const ids = key.split('|');
+      const [a, b] = ids.map(romanceSide);
+      if (!a || !b) {
+        closeRomance(key, tx);
+        const lost = ids.includes(CAPTAIN_ID) ? crewMemberById(ids.find(id => id !== CAPTAIN_ID)) : null;
+        if (lost) crewTell('luto|' + key, `O lugar de ${lost.name} fica vazio ao lado de ${captainDisplayName()}. Ninguém senta ali.`);
+        return;
+      }
+      if (crewRelationOf(a.name, b.name).tension < ABOARD.romance.breakTension) return;
+      closeRomance(key, tx);
       moodMove('morale', -2);
       crewTell('fim|' + key, `${a.name} e ${b.name} já não se sentam perto. Ninguém pergunta.`);
-      if (tx) tx.queueEvent('CREW_ROMANCE_STEP', { pair: key, step: 0, day: livingDay() }, { sourceEngine: 'UVP_CREW_ENGINE' });
     });
   }
 
@@ -6224,7 +6325,8 @@
     g.school = null;
     storySheet(m);
     const mate = romanceOf(m);
-    if (mate) { cl.romances[mate.key].step = 0; const other = crewMemberById(mate.partner); if (other) touchCrewRelation(captainDisplayName(), other.name, { tension: 10, note: 'Ficou no bando sem ' + m.name + '.' }); }
+    if (mate && mate.partner === CAPTAIN_ID) { closeRomance(mate.key, tx); moodMove('morale', -ABOARD.romance.captain.leftMorale); crewTell('partiu|' + mate.key, `${captainDisplayName()} dorme pouco depois que ${m.name} se foi. O bando finge que não reparou.`); }
+    else if (mate) { cl.romances[mate.key].step = 0; const other = crewMemberById(mate.partner); if (other) touchCrewRelation(captainDisplayName(), other.name, { tension: 10, note: 'Ficou no bando sem ' + m.name + '.' }); }
     state.crew = state.crew.filter(x => x !== m);
     const rec = findKnownNpc(m.id);
     if (rec && state.islandCode) rec.islandCode = state.islandCode;
@@ -6615,6 +6717,14 @@
       const talk = nights >= ABOARD.talk.askAfter ? (!mine.past ? 'passado' : !mine.dream ? 'sonho' : null) : null;
       if (talk) add('fogueira', 'fogo-capitao', 'falar', { choice: talk }, { rest: 3, label: talk === 'sonho' ? `Falar ${place} do que você quer deste mar` : `Falar ${place} de onde você veio`, rumo: 'Conversa de noite', prioridade: 'O bando nunca ouviu', risco: 'Dito, fica dito', preco: 'Parte do sono', outcome: `${cap} espera a conversa baixar.` });
     }
+    const heart = captainHeart();
+    if (heart) {
+      const step = captainRomanceStep(heart).step;
+      const w = codexOr('CAPTAIN_ROMANCE', CAPTAIN_ROMANCE)[step - 1] || CAPTAIN_ROMANCE[step - 1];
+      const base = { rest: 8, rumo: 'Você e ' + heart.name, prioridade: named(w.sign, heart) };
+      add('romance', 'romance-sim', 'romance', { choice: 'sim', memberId: heart.id }, Object.assign({ label: named(w.label, heart), risco: 'Um dia pode doer', preco: 'Um pedaço da noite', outcome: `${cap} chega mais perto de ${heart.name}.` }, base));
+      add('romance', 'romance-nao', 'romance', { choice: 'nao', memberId: heart.id }, Object.assign({ label: step === 1 ? `Deixar claro a ${heart.name} que é só amizade` : `Pedir mais tempo a ${heart.name}`, risco: step === 1 ? 'Nenhum: a amizade fica' : 'Nenhum: quem gosta espera', preco: 'Uma conversa sincera', outcome: `${cap} responde a ${heart.name} com cuidado.` }, base));
+    }
     const dreamer = dreamers()[0];
     if (dreamer) {
       const s = storyOf(dreamer);
@@ -6633,10 +6743,10 @@
     const s = storyOf(m);
     const past = codexOr('CREW_PASTS', PASTS).find(p => p.id === s.past) || PASTS[0];
     const love = romanceOf(m);
-    const mate = love ? crewMemberById(love.partner) : null;
+    const mate = love ? (love.partner === CAPTAIN_ID ? { name: 'você' } : crewMemberById(love.partner)) : null;
     return { open: s.open, past: s.open > 0 ? named(past.parts[0], m) : '', secret: s.open > 2 ? named(past.parts[1], m) : '',
       dream: s.open > 1 ? { label: DREAM_KINDS[s.dream].label, helped: s.helped, steps: ABOARD.dream.steps, missing: dreamMissing(m), clash: DREAM_KINDS[s.dream].clash !== null && DREAM_KINDS[s.dream].clash === captainStory().dream } : null,
-      love: mate ? { name: mate.name, text: ROMANCE[love.step - 1].solo } : null };
+      love: mate ? { name: mate.name, text: ROMANCE[love.step - 1].solo, captain: love.partner === CAPTAIN_ID } : null };
   }
 
   /** Vida a bordo para a tela: escala, ânimo, sonho do capitão e quem já saiu. */
@@ -6644,9 +6754,11 @@
     const cl = crewLifeState() || {};
     const cap = captainStory();
     const past = CAPTAIN_PASTS.find(p => p.id === cap.past);
+    const love = romanceOf(captainActor());
+    const mate = love ? crewMemberById(love.partner) : null;
     return { shifts: shiftsNow(), mood: Object.assign({}, state.crewMorale), mutiny: Boolean(cl.mutiny),
       leaving: cl.leaving && crewMemberById(cl.leaving.id) ? crewMemberById(cl.leaving.id).name : '',
-      captain: { past: past ? past.text.split('{n}').join(captainDisplayName()) : '', dream: cap.dream ? { label: CAPTAIN_DREAMS[cap.dream].label, step: cap.step, now: captainMeasure(cap.dream), next: CAPTAIN_DREAMS[cap.dream].steps[cap.step] || null, unit: CAPTAIN_DREAMS[cap.dream].unit } : null },
+      captain: { past: past ? past.text.split('{n}').join(captainDisplayName()) : '', dream: cap.dream ? { label: CAPTAIN_DREAMS[cap.dream].label, step: cap.step, now: captainMeasure(cap.dream), next: CAPTAIN_DREAMS[cap.dream].steps[cap.step] || null, unit: CAPTAIN_DREAMS[cap.dream].unit } : null, love: mate ? { name: mate.name, text: ROMANCE[love.step - 1].solo } : null },
       left: (cl.left || []).slice().reverse().map(x => ({ name: x.name, role: x.role, how: x.how, day: x.day, place: x.place })) };
   }
 
@@ -6705,6 +6817,7 @@
     if (ea.act === 'fruta') return decideFruit(ea.choice, ea.memberId);
     if (ea.act === 'escola') return askSchool(ea.memberId);
     if (ea.act === 'fogueira') return sitByFire(ea.memberId);
+    if (ea.act === 'romance') return answerHeart(ea.choice, ea.memberId);
     if (ea.act === 'falar') return captainWantsToTalk(ea.choice);
     if (ea.act === 'capitao') return captainSpeaks(ea.choice, ea.dream);
     if (ea.act === 'sonho') return helpDream(ea.memberId);

@@ -114,6 +114,50 @@ await t('VB-07 romance anda por etapas, com dias entre elas, só entre adultos, 
   assert.deepEqual([r.minor, r.first, r.early, r.second, r.all, r.view, r.over, r.gone], [0, 1, 1, 2, 5, true, true, null]);
 });
 
+// ---- Romance do capitão: opcional, e só pela história ----
+
+const HEART = `const S = (o) => T.tx(() => { Object.assign(st(), Object.assign({ open: 3, dream: 'casa', helped: 0 }, o || {})); });
+  const love = () => (L().romances || {})['CAPTAIN|' + ID] || { step: 0 }; const set = (o) => T.tx(() => { L().romances = { ['CAPTAIN|' + ID]: o }; });
+  const ask = () => { night(); return offers('romance'); }; const say = (choice) => { night(); return act({ act: 'romance', choice, memberId: ID }); };
+  S(); trust(ID, 95); let seed = 0; for (; seed < 60; seed++) { T.tx(() => { state.meta.campaignSeed = 'capitao' + seed; }); if (ask().length) break; } S();`;
+
+await t('VB-24 romance do capitão só anda com o sim do jogador, uma etapa por vez, e quem ignora não perde nada', () => {
+  const r = run(boot({ crew: "['combatente']" }), `${HEART}
+    const ids = ask().map(o => o.id); T.hour(10); const noon = offers('romance').length; const a0 = rel().affinity; const m0 = state.crewMorale.morale; let n = 9000;
+    for (let i = 0; i < 40; i++) { fed(); T.tx(() => { state.crewMorale.morale = m0; }); rest(); E.runFreeWill(n++); day(1); } const ignored = [love().step, rel().affinity >= a0, state.crew.length];
+    trust(ID, 95); const yes = say('sim'); const one = love().step; const soon = ask().length + Number(say('sim').ok); const steps = []; for (let i = 0; i < 4; i++) { day(46, () => { fed(); trust(ID, 95); }); say('sim'); steps.push(love().step); }
+    const end = ask().length; const v = E.storyOf(ID).love; return { seed, ids, noon, ignored, ok: yes.ok, clean: yes.lines.every(l => !/\\d|\\{/.test(l)), one, soon, steps, end, who: v.name, cap: E.aboard().captain.love.name === mem().name };`);
+  assert.ok(r.seed < 60);
+  delete r.seed;
+  assert.deepEqual(r, { ids: ['romance-sim', 'romance-nao'], noon: 0, ignored: [0, true, 1], ok: true, clean: true, one: 1, soon: 0, steps: [2, 3, 4, 5], end: 0, who: 'você', cap: true });
+});
+
+await t('VB-25 dizer não é respeitado sem perda: demora a voltar e, na segunda vez, é para sempre', () => {
+  const r = run(boot({ crew: "['combatente']" }), `${HEART}
+    const a0 = JSON.stringify([rel().affinity, rel().tension, state.crewMorale.morale]); const no = say('nao'); const kept = JSON.stringify([rel().affinity, rel().tension, state.crewMorale.morale]) === a0; const keep = () => { fed(); trust(ID, 95); };
+    day(30, keep); const wait = ask().length; day(31, keep); const again = ask().length; say('nao'); day(200, keep); const never = ask().length;
+    set({ step: 2, day: -200 }); const later = say('nao'); const same = love().step; const pause = ask().length; day(21, keep); return { ok: no.ok, kept, wait, again, never, later: later.ok, same, pause, back: ask().length };`);
+  assert.deepEqual(r, { ok: true, kept: true, wait: 0, again: 2, never: 0, later: true, same: 2, pause: 0, back: 2 });
+});
+
+await t('VB-26 depende da história: menor de idade, passado calado, sonho contrário ou outro par fecham a porta', () => {
+  const r = run(boot(), `${HEART}
+    const base = ask().length; const age = state.captainCanon.age; T.tx(() => { state.captainCanon.age = 17; }); const young = ask().length; T.tx(() => { state.captainCanon.age = age; const a = mem().age; mem().age = 17; }); const minor = ask().length; T.tx(() => { mem().age = 24; });
+    S({ open: 0 }); const silent = ask().length; S(); trust(ID, 95, 30); const tense = ask().length; trust(ID, 95);
+    set({ step: 3, day: -200 }); S({ dream: 'terra' }); T.tx(() => { L().captain = { dream: 'trono', day: 1, step: 0, past: null }; }); const clash = ask().length; S(); const fits = ask().length;
+    T.tx(() => { L().romances = { [[ID, NAV].sort().join('|')]: { step: 2, day: 1 } }; }); const taken = ask().length; T.tx(() => { L().romances = { ['CAPTAIN|' + NAV]: { step: 2, day: livingDay() } }; }); const mine = ask().length;
+    return { base, adult: age >= 18, young, minor, silent, tense, clash, fits, taken, mine };`);
+  assert.deepEqual(r, { base: 2, adult: true, young: 0, minor: 0, silent: 0, tense: 0, clash: 0, fits: 2, taken: 0, mine: 0 });
+});
+
+await t('VB-27 terminar, brigar, partir ou morrer acaba com o romance do capitão e custa de verdade', () => {
+  const r = run(boot(), `${HEART}
+    const on = () => { set({ step: 4, day: 1 }); trust(ID, 95); mood(70); }; on(); const t0 = rel().tension; const end = E.act({ act: 'romance', choice: 'fim', memberId: ID }); const cut = [end.ok, love().step, love().over, rel().tension - t0, state.crewMorale.morale]; const twice = E.act({ act: 'romance', choice: 'fim', memberId: ID }).ok;
+    on(); trust(ID, 95, 60); day(1, fed); const fight = [love().step, love().over]; on(); T.tx(() => { mem().alive = false; }); day(1, fed); const dead = [love().step, L().tell.some(x => /fica vazio ao lado/.test(x.text))]; T.tx(() => { mem().alive = true; });
+    on(); T.tx(() => { L().leaving = { id: ID, why: 'sonho', since: 1, days: 0 }; }); act({ act: 'saida', choice: 'despedida' }); return { cut, twice, fight, dead, gone: !mem(), left: [love().step, love().over], told: L().tell.some(x => /dorme pouco/.test(x.text)), love: E.aboard().captain.love };`);
+  assert.deepEqual(r, { cut: [true, 0, true, 15, 68], twice: false, fight: [0, true], dead: [0, true], gone: true, left: [0, true], told: true, love: null });
+});
+
 await t('VB-08 toda classe do bando tem fala na cena e momento próprio', () => {
   const src = fs.readFileSync(path.join(process.cwd(), 'public', 'js', '11-expansion-engines-v6.js'), 'utf8');
   const voices = fs.readFileSync(path.join(process.cwd(), 'public', 'js', '07-narrative-engine.js'), 'utf8');
@@ -287,6 +331,21 @@ await t('VB-23 (navegador) história na ficha, ânimo, escala e quem saiu em 390
       renderJogar(); jumpToTab('jogar'); await new Promise(ok => setTimeout(ok, 400)); document.querySelectorAll('#cena-decisao details').forEach(d => { d.open = true; }); return { op: Boolean(op), seen: document.getElementById('tab-jogar').innerText.includes(op ? op.label : '?') }; })()`);
     assert.deepEqual(c, { op: true, seen: true });
     await shoot('fogueira', "[...document.querySelectorAll('#cena-decisao *')].find(x => !x.children.length && /^Sentar com/.test(x.textContent.trim()))");
+    const d = await page.eval(`(async () => { const L = () => state.enginesV6.crewLife; const m = state.crew[2]; const cap = state.meta.captainName; let op = null;
+      T.tx(() => { Object.assign(L().stories[m.id], { open: 3, dream: 'casa' }); state.crewRelations[crewRelationKey(cap, m.name)] = { affinity: 95, tension: 0 }; });
+      for (let i = 0; i < 60; i++) { T.tx(() => { state.meta.campaignSeed = 'capitao' + i; UVP_CLOCK.setMinute(21 * 60); state.crew.forEach(x => { x.lastActivity = null; x.restedThisScene = false; }); }); if (UVP_CREW_ENGINE.sceneOffers().some(o => o.key === 'romance' && o.engineAction.memberId === m.id)) break; }
+      for (let i = 0; i < 12 && !op; i++) { T.hour(19); advanceScene('Teste', 'Rui Maré espera a noite.', { silentRender: true }); op = state.currentScene.options.find(o => o.engineAction && o.engineAction.act === 'romance'); }
+      renderJogar(); jumpToTab('jogar'); await new Promise(ok => setTimeout(ok, 400)); document.querySelectorAll('#cena-decisao details').forEach(x => { x.open = true; }); return { op: Boolean(op), seen: document.getElementById('tab-jogar').innerText.includes(op ? op.label : '?') }; })()`);
+    assert.deepEqual(d, { op: true, seen: true });
+    await shoot('romance-escolha', "[...document.querySelectorAll('#cena-decisao *')].find(x => !x.children.length && /^Sustentar o olhar/.test(x.textContent.trim()))");
+    const f = await page.eval(`(async () => { const L = () => state.enginesV6.crewLife; const m = state.crew[2]; T.tx(() => { L().romances = { ['CAPTAIN|' + m.id]: { step: 4, day: 1 } }; });
+      tripSubTab = 'fichas'; selectedCrewSheetName = m.name; jumpToTab('tripulacao'); renderTripulacaoV2(); document.querySelector('#ficha-historia details').open = true; await new Promise(ok => setTimeout(ok, 500));
+      const el = document.getElementById('ficha-historia'); return { text: el.innerText, wide: document.documentElement.scrollWidth, small: ${small}, tap: document.querySelector('[data-end-love]').getBoundingClientRect().height }; })()`);
+    assert.match(f.text, /Com você: Estão juntos/);
+    assert.deepEqual([f.wide <= 390, f.small, f.tap >= 44], [true, 0, true], JSON.stringify(f));
+    await shoot('romance-ficha', "document.getElementById('ficha-historia')");
+    const g = await page.eval(`(async () => { document.querySelector('[data-end-love]').click(); await new Promise(ok => setTimeout(ok, 300)); return { over: Object.values(state.enginesV6.crewLife.romances)[0].over, button: Boolean(document.querySelector('[data-end-love]')) }; })()`);
+    assert.deepEqual(g, { over: true, button: false });
     assert.deepEqual(page.exceptions, []);
   } finally { await browser.close(); }
 });

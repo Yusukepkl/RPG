@@ -42,6 +42,24 @@ Toda cena com duas pessoas livres. O momento sai da classe, da relação, da hor
 Romance: só adultos, um par por pessoa, 30% dos pares. Etapas: Olhares (62), Companhia (68, 12 dias), Confissão (75, 18 dias), Namoro (82, 25 dias),
 Compromisso (90, 45 dias). Com tensão 45 ou mais, acaba e não volta.
 
+Romance do capitão: opcional, só pela história. Mesmas etapas, dias e contas (30% das pessoas podem sentir algo), e ainda:
+
+| Pede | Valor |
+|---|---|
+| História contada, por etapa | 1, 1, 2, 2 e 3 partes |
+| Sonhos que não batem | Da etapa 4 em diante |
+| Quando aparece | De noite, fora de crise, fuga e cela, uma pessoa por vez |
+
+| Resposta | O que acontece |
+|---|---|
+| Sim | Sobe uma etapa, +2 de afinidade, −3 de tensão, 2 horas |
+| Ignorar | Nada |
+| Só amizade | Sem perda. Volta a aparecer depois de 60 dias; o segundo não é para sempre |
+| Pedir tempo (já juntos) | Sem perda, 20 dias |
+| Terminar (na ficha) | +15 de tensão, −2 de moral, sem volta |
+
+Se a pessoa for embora, −4 de moral.
+
 ### Ânimo
 | Fato | Moral por dia |
 |---|---|
@@ -92,4 +110,4 @@ navegador já encurtava a rota.
 `design/gdd/tripulante-que-cresce.md`, `design/gdd/tripulacao-e-procedencia.md`, `design/gdd/ritmo-e-consequencia.md`.
 
 ## Pronto quando
-`scripts/test-vida-a-bordo.mjs` passa (23 testes, VB-01 a VB-23).
+`scripts/test-vida-a-bordo.mjs` passa (27 testes, VB-01 a VB-27).
