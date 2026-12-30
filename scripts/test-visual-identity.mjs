@@ -253,7 +253,7 @@ try {
       const ids = [...document.querySelectorAll('[id]')].map(e => e.id);
       return {
         external: performance.getEntriesByType('resource').map(e => e.name).filter(u => /^https?:/.test(u) && !u.startsWith(location.origin)),
-        fonts: ['Cinzel', 'Inter'].filter(f => ![...document.fonts].some(x => x.family.replace(/["']/g, '') === f && x.status === 'loaded')),
+        fonts: ['Lilita One', 'Nunito'].filter(f => ![...document.fonts].some(x => x.family.replace(/["']/g, '') === f && x.status === 'loaded')),
         amber, icons: document.querySelectorAll('svg.lucide').length, rawIcons: document.querySelectorAll('.tab-panel:not(.hidden) i[data-lucide]').length,
         repeated: [...new Set(ids.filter((id, i) => ids.indexOf(id) !== i))]
       };
