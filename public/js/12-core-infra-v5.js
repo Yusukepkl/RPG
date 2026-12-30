@@ -224,6 +224,18 @@
     PORT_RESUPPLY_DONE: ev('UVP_ECON_ENGINE', ['cost'], [], 'Reabastecimento pago no porto.'),
     BLACK_MARKET_PURCHASE: ev('UVP_ECON_ENGINE', ['lotId', 'item', 'price'], [], 'Compra no mercado negro.'),
     CLANDESTINE_LOAN_TAKEN: ev('UVP_ECON_ENGINE', ['amount'], [], 'Empréstimo clandestino feito.'),
+    DEBT_PAID: ev('UVP_ECON_ENGINE', ['debtId', 'paid', 'left'], [], 'O capitão pagou parte ou toda uma dívida.'),
+    DEBT_CLOSED: ev('UVP_ECON_ENGINE', ['debtId', 'how', 'day'], [], 'Uma dívida acabou.'),
+    COLLECTOR_ARRIVED: ev('UVP_LIVING_WORLD', ['npcId', 'kind', 'owner', 'day'], [], 'Alguém veio cobrar uma dívida ou uma palavra quebrada.'),
+    SEAT_CHALLENGED: ev('UVP_LIVING_WORLD', ['kind', 'seat', 'npcId', 'day'], [], 'O capitão desafiou o dono de um assento.'),
+    MERCHANT_RAIDED: ev('UVP_LIVING_WORLD', ['ship', 'home', 'guardId', 'day'], [], 'O bando abordou um navio mercante.'),
+    MERCHANT_LOOTED: ev('UVP_LIVING_WORLD', ['ship', 'berries', 'home'], [], 'O bando levou a carga de um mercante.'),
+    CARGO_LOOTED: ev('UVP_COMBAT_RESOLVER', ['foeId', 'supplies', 'berries', 'day'], [], 'Quem venceu o capitão levou a carga do bando.'),
+    SHIP_LOST: ev('UVP_VOYAGE_ENGINE', ['name', 'foeId', 'how', 'atSea'], [], 'O bando perdeu o navio depois de uma derrota.'),
+    CAPTAIN_JAILED: ev('UVP_LIVING_WORLD', ['foeId', 'code', 'fine', 'day'], [], 'O capitão foi preso depois de uma derrota.'),
+    CAPTAIN_FREED: ev('UVP_LIVING_WORLD', ['how', 'code', 'days'], [], 'O capitão saiu da cela.'),
+    CREW_MEMBER_DIED: ev('UVP_CREW_ENGINE', ['memberId', 'name', 'foeId', 'day'], [], 'Um tripulante morreu numa luta.'),
+    CREW_FUNERAL_HELD: ev('UVP_CREW_ENGINE', ['memberId', 'name', 'day'], [], 'O bando enterrou um dos seus.'),
     MARINE_HEAT_CHANGED: ev('UVP_SYSTEMIC_ENGINES', ['level', 'method'], [], 'Atenção da Marinha mudou.'),
     FACTION_TRUCE_NEGOTIATED: ev('UVP_SYSTEMIC_ENGINES', ['faction', 'activeTreaties'], [], 'Trégua com facção negociada.'),
     SOCIAL_EVENT_LOGGED: ev('UVP_SOCIAL_MEMORY', ['id', 'kind', 'witnessed'], [], 'Favor, dívida, traição ou promessa registrado.'),
@@ -810,7 +822,8 @@
         const ti = ensureInfraState();
         const v6 = window.UVP_ENGINES_V6 ? window.UVP_ENGINES_V6.ensureState() : null;
         const actor = v6 && v6.npcs ? v6.npcs[npcId] : null;
-        const locId = actor ? actor.locationId : 'LOC-001';
+        // Gente do próprio bando morre onde o bando está, e ninguém chama isso de traição.
+        const locId = p.ownCrew ? String(state.islandCode || 'LOC-001') : actor ? actor.locationId : 'LOC-001';
 
         ti.deadActors[npcId] = { npcId, killerId, locId, day, causeText };
         if (actor) {
@@ -819,13 +832,13 @@
           actor.destinationId = null;
           actor.lastAction = 'Falecido no Dia ' + day + ': ' + causeText;
         }
-        syncActorDeath(npcId, { killerId, locId, day, causeText, actorName: actor && actor.name });
-        if (window.UVP_SOCIAL_MEMORY) {
+        syncActorDeath(npcId, { killerId, locId, day, causeText, actorName: p.ownCrew || (actor && actor.name) });
+        if (window.UVP_SOCIAL_MEMORY && !p.ownCrew) {
           window.UVP_SOCIAL_MEMORY.logSocialEvent({ kind: 'traicao', actorId: npcId, locationId: locId, witnessed: true, weight: -20, note: 'Morte registrada: ' + causeText });
         }
         if (window.UVP_WORLD_SIM) {
           const lw = window.UVP_LIVING_WORLD;
-          const who = lw ? lw.newsNameOf(npcId) : npcId;
+          const who = p.ownCrew ? String(p.ownCrew) : lw ? lw.newsNameOf(npcId) : npcId;
           const where = lw ? lw.newsNameOf(locId) : locId;
           window.UVP_WORLD_SIM.pushHeadline(day, locId, 'Folha do porto', who + ' morre em ' + where + '.', { tipo: 'crime-comum', island: where, verdade: who + ' caiu em ' + where + ' (' + causeText + ').', severity: 3 });
         }

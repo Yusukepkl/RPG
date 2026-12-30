@@ -19,12 +19,16 @@
 //   são referência: ficam fora dos dados do jogo.
 // - As ilhas do Atlas e das culturas (sem "dados") viram a coleção ATLAS_NOVAS: ver ilhas-do-mapa.mjs.
 // - As técnicas das culturas (sem "dados") viram as coleções TECNICAS_<sistema>: ver tecnicas-regras.mjs.
+// - As raças das culturas (sem "dados") viram a coleção RACAS: ver racas-regras.mjs.
+// - O elemento de técnicas e frutas que o códex só conta em prosa: ver elementos-regras.mjs.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { culturaSlug, slug, CULTURAS, MARES } from './comum.mjs';
 import { montarIlhasDoMapa, lerTabela, gravarTabela, ehIlhaDoMapa } from './ilhas-do-mapa.mjs';
 import { montarTecnicas, VIAS } from './tecnicas-regras.mjs';
+import { montarRacas } from './racas-regras.mjs';
+import { porElementos } from './elementos-regras.mjs';
 
 const ROOT = process.cwd();
 const SRC = path.join(ROOT, 'docs', 'lore', 'codex');
@@ -37,7 +41,7 @@ const TEXTO_DE_ILHA = ['economy', 'currentConflict', 'background', 'rumorHook'];
  * não pode entrar aqui: scripts/test-primeira-tela.mjs confere.
  */
 export const PACOTES = {
-  mundo: { janela: 'UVP_CODEX_MUNDO', campos: { ALL_ISLANDS: TEXTO_DE_ILHA, ATLAS_NOVAS: TEXTO_DE_ILHA, LIVING_CREWS_600: ['background', 'memberHistory'] } },
+  mundo: { janela: 'UVP_CODEX_MUNDO', campos: { ALL_ISLANDS: TEXTO_DE_ILHA, ATLAS_NOVAS: TEXTO_DE_ILHA, LIVING_CREWS_600: ['background', 'memberHistory'], RACAS: ['body', 'world'] } },
   jutsus: { janela: 'UVP_CODEX_JUTSUS', listas: ['JUTSUS_CATALOG_3000'] },
   lore: { janela: 'UVP_CODEX_LORE', lore: true },
   ...Object.fromEntries(Object.keys(VIAS).map(s => [`tecnicas_${s}`, { janela: `UVP_CODEX_TECNICAS_${s}`, listas: [`TECNICAS_${s}`] }]))
@@ -205,6 +209,9 @@ export function gerar({ darCodigos = false } = {}) {
   const tecnicas = montarTecnicas(d, new Set(d.colecoes.POWER_PATHS.map(p => p.id)));
   d.problemas.push(...tecnicas.problemas);
   Object.assign(d.colecoes, tecnicas.colecoes);
+  const racas = montarRacas(d);
+  d.colecoes.RACAS = racas.racas;
+  d.problemas.push(...racas.problemas, ...porElementos(d.colecoes));
   if (d.problemas.length) { const err = new Error('Problemas no códex:\n- ' + d.problemas.slice(0, 40).join('\n- ')); err.problemas = d.problemas; throw err; }
   const corpo = { colecoes: d.colecoes, lore: d.lore, loreMestre: d.loreMestre, textos: d.textos, entradas: d.entradas, referencias: d.referencias };
   // O hash é do códex inteiro e vai em todos os arquivos: o jogo recusa pacote de outra versão.

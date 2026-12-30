@@ -335,12 +335,12 @@ await test('B3-04: [Chromium Real] Explorar ponto procedural na aba Local + Mesa
       // 2. Aba Missões -> nenhum nome nem ordem fixa de recrutamento
       jumpToTab('missoes');
       const missoesText = document.getElementById('tab-missoes')?.textContent || '';
-      const missoesShowsFree4 = /Missões e consequências/i.test(missoesText) && !/Kaelen|Ordem Livre/i.test(missoesText);
+      const missoesShowsFree4 = /Diário de bordo/i.test(missoesText) && !/Kaelen|Ordem Livre/i.test(missoesText);
 
       // 3. Aba Tripulação -> teto de 12 e nenhum nome ou ordem fixa
       jumpToTab('tripulacao');
       const tripText = document.getElementById('tab-tripulacao')?.textContent || '';
-      const tripShowsTop3AndFree = /[/][^0-9a-zA-Z]{0,12}12/.test(tripText) && !/Kaelen|Lavender|Fantasma das Chamas|Ordem travada/i.test(tripText);
+      const tripShowsTop3AndFree = /(?:[/]| de)[^0-9a-zA-Z]{0,12}12/.test(tripText) && !/Kaelen|Lavender|Fantasma das Chamas|Ordem travada/i.test(tripText);
 
       // 4. Mesa Mestre -> gera candidato + contrato pelos botões reais
       UVP_A11Y.setMasterMode(true); jumpToTab('mesa');

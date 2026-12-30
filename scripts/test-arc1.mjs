@@ -12,8 +12,8 @@ import { bootGameInIsolatedVm } from './update-engine.mjs';
 
 const html = fs.readFileSync(path.join(process.cwd(), 'public', 'game.html'), 'utf8');
 
-/** Teto de cenas para fechar o arco jogando pelas opções (meta de ritmo: poucas sessões). */
-const ARC_SCENE_BUDGET = 24;
+/** Teto de cenas só para o teste acabar: o arco anda pelo calendário e não tem prazo de cenas. */
+const ARC_SCENE_BUDGET = 60;
 /** Sementes fixas para as campanhas de teste (determinismo). */
 const SEEDS = ['teste-a1-alfa', 'teste-a1-beta', 'teste-a1-gama'];
 /** Palavras que não podem aparecer na fala do Narrador (mesma regra de test-narrator-tone). */
@@ -206,7 +206,7 @@ t('ARC-05: início da campanha abre o arco (rival definida e não vista, fruta p
   assert.equal(r.fruit, null);
   assert.deepEqual(r.systems, ['chakra']);
   assert.equal(r.classId, 'navegador');
-  assert.equal(r.beats.confront, null, 'confronto só a partir da cena mínima');
+  assert.equal(r.beats.confront, null, 'confronto só depois de conhecer quem manda no cais');
 });
 
 t('ARC-06: duas campanhas com o mesmo nome não encontram as mesmas pessoas; a mesma semente repete', () => {
