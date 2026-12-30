@@ -1686,6 +1686,12 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       }
     }
 
+    // O que mudou na vida de alguém do bando nestes dias, contado uma vez.
+    if (calm && window.UVP_CREW_ENGINE) {
+      const told = fresh(window.UVP_CREW_ENGINE.news(), { once: true, inOrder: true });
+      if (told) paragraphs.push({ speaker: 'Narrador', emotion: 'O bando', text: told });
+    }
+
     // Gente de passagem e o bando do chapéu de palha: um sinal na prosa e o convite nas opções.
     const people = (!voyageActive && calm && typeof window !== 'undefined' && window.UVP_NPC_ENGINE) ? window.UVP_NPC_ENGINE : null;
     const rare = people ? people.rareEventHere() : null;
@@ -1899,9 +1905,10 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       if (met) {
         const fn = crewEngine.crewClassText(met);
         const cost = Number(met.cost) || 0;
+        const asked = crewEngine.trialOf(met.id);
         options.push({
           id: `opt-${sceneNumber}-e`,
-          label: `Convidar ${met.name} (${fn}) para o bando`,
+          label: asked ? `Voltar a ${met.name} (${fn}) com o combinado` : `Convidar ${met.name} (${fn}) para o bando`,
           rumo: 'Tripulação',
           prioridade: `Uma nova função a bordo: ${fn}`,
           risco: 'Cada pessoa traz o próprio passado e as próprias dívidas',
@@ -1946,6 +1953,19 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     }
 
     if (people && !ownShip && Number(state.meta.berries) >= SHIP_RULES.boatPrice && fresh([{ key: 'opcao-barco', text: 'barco' }], { rest: 4 })) options.push(boatOption(cap, sceneNumber));
+    // O que o bando pede ou oferece: aula, escola, fruta achada (ADR 0023). Cada assunto descansa antes de voltar.
+    if (calm && !bedridden && crewEngine) {
+      const shown = {};
+      const invites = [];
+      crewEngine.sceneOffers(sceneNumber).forEach(o => {
+        if (!(o.key in shown)) shown[o.key] = Boolean(fresh([{ key: 'opcao-bando|' + o.key, text: o.key }], { rest: o.rest || 2 }));
+        if (!shown[o.key]) return;
+        const { key, rest, id, ...option } = o;
+        invites.push(Object.assign({ id: `opt-${sceneNumber}-bando-${id}` }, option));
+      });
+      // Escolha sem volta vem na frente; o resto espera a vez no fim.
+      if (shown.fruta) options.unshift(...invites); else options.push(...invites);
+    }
     if (gov) options.push(...buildWarlordOptions(gov, { cap, sceneNumber }));
     if (people) options.push(...buildCraftOptions({ needsRespiro }, { cap, loc, sceneNumber }));
     if (people) options.push(...buildNavOptions({ cap, loc, sceneNumber }));
@@ -2819,6 +2839,7 @@ function tellFight(res, ea, scene) {
   }
   if (res.saved && res.act !== 'salvar') endBits.push(res.saved.by === 'medico' ? `Quem cuida dos feridos chega a tempo: ${res.saved.name} fica.` : say([`Acabou a tempo. ${res.saved.name} ainda respira, e agora tem quem ajude.`, `O bando corre até ${res.saved.name}. O peito sobe. Sobe de novo.`], { key: 'bando-viveu|' }));
   if (res.saved) notes.push(`${res.saved.name} fora de perigo.`);
+  (res.growth || []).forEach(g => { endBits.push(say(g.lines, { key: 'bando-cresce|' })); notes.push(g.note); });
   if (res.helpCame) {
     endBits.push(say([`O reforço de ${foe} chega correndo, e agora são mais mãos do mesmo lado.`, `Quem ${foe} chamou acaba de chegar, e não veio olhar.`], { key: 'inimigo-reforco|' }));
     notes.push(`Reforço de ${foe}: os golpes dele batem mais forte.`);
@@ -2993,6 +3014,10 @@ const WORLD_SCENE_ACTIONS = {
     if (!r.ok) return r;
     const line = [`${r.npc.name} termina de beber antes de levantar. A rua já está vazia quando o copo toca a mesa.`, `"Você veio até aqui para isso?" ${r.npc.name} parece gostar da ideia, e isso é pior.`, `Os homens de ${r.npc.name} recuam sem ordem nenhuma. Eles sabem quanto espaço essa luta pede.`];
     return { ok: true, prose: window.UVP_NARRATIVE_ENGINE.freshLine(line, scene, { always: true }), note: `Desafio por assento: ${r.npc.name}, ${r.seat.title}, rank ${r.npc.rank}.`, combatState: faceOff(r.npc, r.vitals) };
+  },
+  crew_act: (ea, scene) => {
+    const r = window.UVP_CREW_ENGINE.act(ea);
+    return r.ok ? { ok: true, prose: window.UVP_NARRATIVE_ENGINE.freshLine(r.lines, scene, { always: true }), note: r.note, hours: r.hours } : r;
   },
   tavern_round: () => {
     const r = window.UVP_NPC_ENGINE.tavernRound();
@@ -3231,8 +3256,8 @@ function advanceScene(label, outcome, meta = {}) {
           mechNotes.push(`${rRes.member.name} entrou no bando como ${rRes.crewClass}.`);
         } else {
           const no = ea.candidateName || 'A pessoa';
-          resolvedOutcome += ' ' + window.UVP_NARRATIVE_ENGINE.freshLine([`${no} não aceita agora.`, `${no} ouve até o fim, agradece e fica onde está.`, `${no} coça a nuca e diz que hoje não.`, `${no} olha o barco, olha o cais e escolhe o cais.`], nextScene, { always: true });
-          mechNotes.push(`${ea.candidateName || 'A pessoa'} não entra no bando agora: ${(rRes && rRes.msg) || 'algo impediu'}.`);
+          resolvedOutcome += ' ' + window.UVP_NARRATIVE_ENGINE.freshLine((rRes && rRes.lines) || [`${no} não aceita agora.`, `${no} ouve até o fim, agradece e fica onde está.`, `${no} coça a nuca e diz que hoje não.`, `${no} olha o barco, olha o cais e escolhe o cais.`], nextScene, { always: true });
+          mechNotes.push(rRes && rRes.trial ? rRes.msg : `${ea.candidateName || 'A pessoa'} não entra no bando agora: ${(rRes && rRes.msg) || 'algo impediu'}.`);
         }
       } else if (ea.type === 'arc_rival_act' && window.UVP_ARC1) {
         const aRes = window.UVP_ARC1.rivalAct(ea.actId, ea.reason || label);

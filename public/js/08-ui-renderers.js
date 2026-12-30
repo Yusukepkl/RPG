@@ -3383,6 +3383,28 @@ function renderCrewConditionHtml(member) {
           ${member.bond ? `<div class="text-[11px] text-slate-400">Moral: <strong class="text-emerald-300">${esc(member.bond)}</strong></div>` : ''}`;
 }
 
+/** Como esta pessoa cresce: rank, caminhos, fruta, Haki e escola. Só leitura; o capitão tem a ficha de poder dele. */
+function renderCrewGrowthHtml(member) {
+  const m = member.isCaptain ? null : (state.crew || []).find(c => c.name === member.name);
+  const g = m ? window.UVP_CREW_ENGINE.growthOf(m.id) : null;
+  if (!g) return '';
+  const row = (text, tone) => `<div class="text-xs ${tone || 'text-slate-300'} leading-snug">${text}</div>`;
+  const systems = g.systems.map(s => `<div class="space-y-1">
+          ${row(`<strong class="text-slate-100">${esc(s.name)}</strong>${s.path ? ' · ' + esc(s.path) : ''} · ${esc(s.stageName)}`)}
+          ${s.next ? renderProgressBarHtml('Domínio', s.xp - s.from, s.next - s.from, 'bg-sky-400') : row('Não há mais estágio acima deste.')}
+          ${s.wall ? row(`Sozinho não passa daqui: falta vencer alguém de rank ${s.wall.minRank} ou mais, ou ter aula com quem sabe mais (${s.wall.lessons} de ${s.wall.need} dias).`, 'text-amber-200') : ''}
+        </div>`).join('');
+  return `<div id="ficha-crescimento" class="p-3 rounded-lg bg-slate-950/90 border border-slate-800 space-y-2 text-xs">
+        <div class="flex flex-wrap items-center justify-between gap-2"><strong class="text-slate-100">Rank ${esc(g.rank)}</strong>${g.teacher ? `<span class="text-slate-400">Pode aprender com ${esc(g.teacher)}</span>` : ''}</div>
+        ${g.rankNeed ? renderProgressBarHtml('Para o próximo rank', g.rankXp, g.rankNeed, 'bg-amber-400') : row('Não há rank acima deste.')}
+        ${g.rankWall ? row('Falta um feito: vencer, ao lado do bando, alguém do mesmo rank ou mais forte.', 'text-amber-200') : ''}
+        ${systems || row('Ainda não segue nenhum caminho de poder.', 'text-slate-400')}
+        ${g.fruit ? row(`<strong class="text-rose-200">Fruta do Diabo:</strong> ${esc(g.fruit.name || g.fruit.type)}. Não nada, e não há como desfazer.`) : ''}
+        ${g.haki.map(h => row(`<strong class="text-violet-200">Haki, ${esc(h.label)}:</strong> ${esc(h.effect)}`)).join('')}
+        ${g.school ? row(`<strong class="text-emerald-200">Escola:</strong> ${esc(g.school.label)}, ${g.school.days} de ${g.school.need} dias de aula. ${g.school.here ? 'Fora do serviço até acabar.' : 'Parada: só anda na ilha de quem ensina.'}`) : ''}
+      </div>`;
+}
+
 function renderCrewFullSheetHtml(member) {
   const voice = (typeof getVoiceForCharacter === 'function')
     ? getVoiceForCharacter(member.isCaptain ? 'Capitão' : member.name)
@@ -3413,6 +3435,7 @@ function renderCrewFullSheetHtml(member) {
         <div class="p-2 rounded bg-slate-950 border border-slate-800"><div class="text-[9px] uppercase text-slate-400">Dublador pt-BR</div><strong class="text-sky-200">${voice ? esc(voice.name) : 'A definir'}</strong></div>
       </div>
       ${captainBodyHtml(member)}
+      ${renderCrewGrowthHtml(member)}
 
       ${(() => {
         const ownerKey = member.isCaptain ? 'Capitão' : member.name;
