@@ -968,12 +968,14 @@
         ? markFallen(def.id, atk.id, { lethal: Boolean(p.lethal), how: tech ? tech.name : 'golpe letal' })
         : { killed: false };
       const defenderKilled = down.killed;
-      // Virada de poder: derrubar alguém forte numa luta em que o poder entrou.
-      if (defenderDefeated && byPlayer) {
-        const ps = ensurePowerSheet();
-        const gate = ps && ps.affinityId ? POWER_GATES[stageForXp(ps.mastery[ps.affinityId]).stage + 1] : null;
-        const withPower = powerUse || v.combat.history.slice(0, 12).some(h => h.defenderId === def.id && h.powerSystemId);
-        if (gate && withPower && rankIndex(actorRankFromScores(def.scores)) >= rankIndex(gate.minRank)) noteFeat(ps, 'vitoria', tx);
+      // Muro de estágio: ir além do limite, ou derrubar alguém forte numa luta em que aquele poder entrou.
+      if (byPlayer) {
+        const foeRank = actorRankFromScores(def.scores);
+        if (powerUse && powerUse.overexert) noteFightFeat(powerUse.systemId, 'limite', foeRank, tx);
+        if (defenderDefeated) {
+          const used = v.combat.history.slice(0, 12).filter(h => h.defenderId === def.id && h.powerSystemId).map(h => h.powerSystemId);
+          new Set(powerUse ? used.concat(powerUse.systemId) : used).forEach(id => noteFightFeat(id, 'vitoria', foeRank, tx));
+        }
       }
       if (byPlayer && def.id !== 'PLAYER') applyDeedToRelation(def.id, 'golpe');
       const won = defenderDefeated && byPlayer && def.id !== 'PLAYER' ? crewWins(def.id, actorRankFromScores(def.scores), p, tx) : { deed: null, loot: null };
@@ -1071,10 +1073,12 @@
   function crewWins(foeId, foeRank, p, tx) {
     const v = ensureState();
     arc1OnDefeat(foeId, Boolean(p.lethal), tx);
-    if (!p.yielded) applyDeedToRelation(foeId, 'derrota');
+    // No duelo ninguém guarda mágoa nem revista bolso: a relação muda pelo jeito de lutar (settleFight).
+    const duel = isDuel(foeId);
+    if (!p.yielded && !duel) applyDeedToRelation(foeId, 'derrota');
     const deed = deedFromDefeat(foeId, foeRank, p, tx);
     seatFromDefeat(foeId, tx);
-    return { deed, loot: p.noLoot ? null : lootFrom(foeId, foeRank, v.worldSim.day + '|' + (v.combat.turnCount + 1)) };
+    return { deed, loot: p.noLoot || duel ? null : lootFrom(foeId, foeRank, v.worldSim.day + '|' + (v.combat.turnCount + 1)) };
   }
 
   /** Golpe de quem enfrenta o capitão, com o poder que ele tem no dossiê. */
@@ -1095,7 +1099,11 @@
     const v = ensureState();
     const vit = v.combat.actorVitals.PLAYER;
     const purse = Math.max(0, Number(state.meta.berries) || 0);
-    const lost = Math.round(purse * D.berriesLossPct / 100);
+    // Quem veio cobrar leva até onde a dívida vai, e a conta diminui.
+    const debt = debtOfCollector(foeId);
+    // Quem perde um duelo limpo perde o duelo: fica a ferida, e ninguém é roubado, preso ou esquecido.
+    const duel = isDuel(foeId);
+    const lost = duel ? 0 : debt ? Math.min(purse, debt.amount) : Math.round(purse * D.berriesLossPct / 100);
     vit.hp = Math.max(1, Math.round(vit.maxHp * D.wakeHpPct / 100));
     vit.status = 'ativo';
     v.combat.opening = null;
@@ -1106,15 +1114,19 @@
     const rnd = npcRng(salt);
     const who = defenderSide(foeId);
     const wound = defeatWound(rnd());
-    const gearLost = who.side !== 'civil' && rnd() * 100 < D.stealPct ? stealGear(foeId, rnd(), tx) : null;
-    const taken = (who.side === 'marinha' || who.side === 'cacador') && rnd() * 100 < D.capturePct ? arcsCaptureInDefeat(rnd(), salt, tx) : null;
+    // Uma coisa grande por vez: quem perde a liberdade, a carga ou o navio não perde também a peça e o companheiro.
+    const bigKind = duel ? null : bigDefeatKind(foeId, who.side, npcRng(salt + '|grande'));
+    const gearLost = !bigKind && !debt && !duel && who.side !== 'civil' && rnd() * 100 < D.stealPct ? stealGear(foeId, rnd(), tx) : null;
+    const taken = !bigKind && !duel && (who.side === 'marinha' || who.side === 'cacador') && rnd() * 100 < D.capturePct ? arcsCaptureInDefeat(rnd(), salt, tx) : null;
     // No mar ninguém de fora viu a queda.
-    const fame = v.voyage.active ? null : fameAfterDefeat(foeName, tx);
+    const fame = v.voyage.active || duel ? null : fameAfterDefeat(foeName, tx);
+    const big = bigKind ? bigDefeat(bigKind, foeId, who.side, tx) : null;
+    if (debt) { debt.amount -= lost; if (debt.amount <= 0) closeDebt(debt, 'tomada à força', tx); }
     if (foe) npcHistory(foe, v.worldSim.day, 'Derrubou ' + captainDisplayName() + ' numa briga.');
     safeLedger('DERROTA', foeName + ' derrubou o capitão' + (lost ? ': -' + formatBerries(lost) : '') + '.');
     recordCauseSafe('CAPTAIN_DEFEATED', foeName + ' derrubou o capitão', v.worldSim.day, ['PLAYER', String(foeId)], ['UVP_COMBAT_RESOLVER']);
     if (tx) tx.queueEvent('CAPTAIN_DEFEATED', { foeId: String(foeId), berriesLost: lost, hpAfter: vit.hp, gearLost: gearLost ? gearLost.instId : null, memberTaken: taken ? taken.id : null, bounty: fame ? fame.to : null }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
-    return { foeId: String(foeId), foeName, berriesLost: lost, hours: D.hours, hpAfter: vit.hp, maxHp: vit.maxHp, wound: { label: wound.label, part: wound.part, days: wound.daysRemaining }, gearLost, taken, fame };
+    return { foeId: String(foeId), foeName, berriesLost: lost, hours: D.hours, hpAfter: vit.hp, maxHp: vit.maxHp, wound: { label: wound.label, part: wound.part, days: wound.daysRemaining }, gearLost, taken, fame, big, debt: debt ? { lender: debt.lender, left: Math.max(0, debt.amount) } : null };
   }
 
   /** Ferida de quem caiu: uma só. Cair de novo com ela aberta reabre a mesma, com o prazo inteiro. */
@@ -1163,7 +1175,7 @@
     const chased = isPursuer(id);
     const caves = !v.voyage.active && window.UVP_VOYAGE_ENGINE.partsHere().some(p => p.kind === 'ruina' || p.kind === 'gruta');
     const ground = v.voyage.active ? 'conves' : boss || chased ? 'porto' : npcPickWeighted(rnd, { porto: 50, conves: hasOwnShip() ? 25 : 0, mata: 25, ruina: caves ? 25 : 0 });
-    if (boss || !canFace(id)) return { ground, goal: null };
+    if (boss || challengeWith(id) || !canFace(id)) return { ground, goal: null };
     const make = (kind, who) => ({ id: kind, step: 0, need: BATTLE_GOALS[kind].need, limit: BATTLE_GOALS[kind].limit, who: who ? { id: who.id, name: who.name } : null });
     if (chased) return { ground, goal: rnd() * 100 < BATTLE_GOALS.pursuitDoor && standingCrew(null).length ? make('porta') : null };
     const who = v.voyage.active ? null : bystanderFor(id, rnd);
@@ -1213,6 +1225,7 @@
 
   /** Quem do bando ainda está nesta luta. */
   function standingCrew(fight) {
+    if (fight && isDuel(fight.foeId)) return [];
     return arcsFreeCrew().filter(m => memberWeight(m) > 0 && !(fight && fight.out[m.id]));
   }
 
@@ -1349,6 +1362,8 @@
   /** Quanto esta pessoa pede para parar a briga. Caçador faz a conta pelo cartaz. */
   function trucePrice(foeId, foeRank) {
     const N = COMBAT_ROUND.talk.negociar;
+    const debt = debtOfCollector(foeId);
+    if (debt) return debt.amount;
     const poster = defenderSide(foeId).side === 'cacador' ? captainPoster(ensureLiving()) : null;
     const byPoster = poster && poster.estado === 'ativo' ? Number(poster.valor) * N.hunterPosterPct / 100 : 0;
     return Math.max(100, Math.round(Math.max(getScaledPrice(N.priceByRank[foeRank] || N.priceByRank.E), byPoster) / 100) * 100);
@@ -1356,10 +1371,12 @@
 
   /** A força desta conversa agora (talkForce), sem gastar nada: a luta pode ainda nem ter começado. */
   function talkStrength(foeId, fight, kind, env) {
+    // Quem veio pelo dinheiro para quando vê o dinheiro.
+    if (kind === 'negociar' && debtOfCollector(foeId)) return 100;
     const mine = getActorAxes('PLAYER').scores;
     const theirs = getActorAxes(foeId).scores;
     return talkForce(kind, {
-      said: (fight && Number(fight.said[kind])) || 0, side: defenderSide(foeId).side, place: env.voz, foeHurt: 1 - hpPct(getActorVitals(foeId)) / 100, standing: standingCrew(fight).length,
+      said: (fight && Number(fight.said[kind])) || 0, side: defenderSide(foeId).side, place: env.voz, foeHurt: 1 - hpPct(getActorVitals(foeId)) / 100, standing: isDuel(foeId) ? 0 : standingCrew(fight).length,
       wit: mine.EI + mine.IP - theirs.EI - theirs.IP, rankOver: rankIndex(actorRankFromScores(mine)) - rankIndex(actorRankFromScores(theirs))
     });
   }
@@ -1409,7 +1426,10 @@
     if (price.kind === 'gente') out.taken = arcsCapture(arcsState(), state.crew.find(m => m.id === price.memberId), tx, 'fuga|' + livingSeed() + '|' + foeId + '|' + v.worldSim.day + '|' + v.combat.turnCount);
     if (price.kind === 'bolsa') { out.berriesLost = price.berries; state.meta.berries -= price.berries; safeLedger('FUGA', 'Bolsa largada na fuga: -' + formatBerries(price.berries) + '.'); }
     if (price.kind === 'peca') out.gearLost = stealGear(foeId, rnd(), tx);
-    if (!v.voyage.active) out.fame = fameAfterDefeat(fighterName(foeId), tx, true);
+    if (!v.voyage.active) {
+      out.fame = fameAfterDefeat(fighterName(foeId), tx, true);
+      noteIslandStanding(state.islandCode, COMBAT_ROUND.flee.islandWeight, captainDisplayName() + ' fugiu de ' + fighterName(foeId) + ' à vista do porto.', 'fuga');
+    }
     const foe = findKnownNpc(foeId);
     if (foe) npcHistory(foe, v.worldSim.day, 'Viu ' + captainDisplayName() + ' fugir de uma briga.');
     recordCauseSafe('CAPTAIN_FLED', captainDisplayName() + ' fugiu de ' + fighterName(foeId), v.worldSim.day, ['PLAYER', foeId], ['UVP_COMBAT_RESOLVER']);
@@ -1433,12 +1453,13 @@
     const used = (fight && fight.used) || [];
     const env = fightMods(set.ground);
     const works = Object.fromEntries(Object.keys(COMBAT_ROUND.talk).map(k => [k, talkStrength(id, fight, k, env) >= COMBAT_ROUND.needs]));
-    return { works, ground: set.ground, goal: liveGoal(set.goal), canPursueGoal: canPursue(set.goal), props: BATTLE_GROUNDS[set.ground].props.filter(x => !used.includes(x.id)), canHeavy: canHeavy(env), skies: skiesNow(), breath: Number(ensureState().combat.playerStamina), captainOpen: Boolean(fight && fight.open), guard: fight && Number.isFinite(fight.guard) ? fight.guard : COMBAT_ROUND.guard.full, sight: foeSight(id, fight),
-      crew: standingCrew(fight).length, someoneDown: Boolean(fight && fight.hurt.length), order: fight ? fight.order : null, boss: isPortBoss(id), foePct: hpPct(getActorVitals(id)), captainPct: hpPct(getActorVitals('PLAYER')), price, canPay: (Number(state.meta.berries) || 0) >= price, items, flight: flightPrice(id) };
+    return { works, debt: Boolean(debtOfCollector(id)), dying: fight && fight.dying ? Object.assign({}, fight.dying) : null, ground: set.ground, goal: liveGoal(set.goal), canPursueGoal: canPursue(set.goal), props: BATTLE_GROUNDS[set.ground].props.filter(x => !used.includes(x.id)), canHeavy: canHeavy(env), skies: skiesNow(), breath: Number(ensureState().combat.playerStamina), captainOpen: Boolean(fight && fight.open), guard: fight && Number.isFinite(fight.guard) ? fight.guard : COMBAT_ROUND.guard.full, sight: foeSight(id, fight),
+      crew: isDuel(id) ? 0 : standingCrew(fight).length, someoneDown: Boolean(fight && fight.hurt.length), order: fight ? fight.order : null, boss: isPortBoss(id), foePct: hpPct(getActorVitals(id)), captainPct: hpPct(getActorVitals('PLAYER')), price, canPay: (Number(state.meta.berries) || 0) >= price, items, flight: flightPrice(id) };
   }
 
   /** Como cada pessoa do bando está na luta, para o placar da cena. */
   function crewInFight(fight, acts) {
+    if (isDuel(fight.foeId)) return [];
     return arcsFreeCrew().concat((state.crew || []).filter(m => m.captured && fight.out[m.id])).map(m => {
       const a = acts.find(x => x.memberId === m.id);
       const how = m.captured ? 'preso' : fight.out[m.id] || (fight.hurt.includes(m.id) ? 'ferido' : a && a.act === 'hesitar' ? 'medo' : a && a.act === 'recuar' ? 'longe' : 'luta');
@@ -1518,7 +1539,7 @@
     if (!isPortBoss(fight.foeId)) {
       // A Marinha recua, mas não entrega a arma.
       if (fight.nerve < N.leaveBelow) return side !== 'marinha' && hurt >= N.yieldHurt ? 'render' : 'fugir';
-      if (fight.nerve < N.callBelow && hurt >= N.callHurt && side !== 'civil' && !fight.call && !fight.helped) return 'chamar';
+      if (fight.nerve < N.callBelow && hurt >= N.callHurt && side !== 'civil' && !isDuel(fight.foeId) && !fight.call && !fight.helped) return 'chamar';
     }
     const turns = FOE_STYLES[foeHabits(fight.foeId).style].turns;
     const act = turns[fight.beat % turns.length];
@@ -1604,6 +1625,7 @@
     const set = battleSetting(foeId);
     if (p.act === 'objetivo' && !liveGoal(set.goal)) return { ok: false, msg: 'Esta luta não tem outro jeito de ser vencida.' };
     if (p.act === 'objetivo' && !canPursue(set.goal)) return { ok: false, msg: 'O caminho já está aberto. Agora é com ' + fighterName(foeId) + '.' };
+    if (p.act === 'salvar' && !(fightWith(foeId) || {}).dying) return { ok: false, msg: 'Ninguém do bando corre esse risco agora.' };
     const prop = p.act === 'tentar' && p.prop ? BATTLE_GROUNDS[set.ground].props.find(x => x.id === p.prop) : null;
     if (p.act === 'tentar' && p.prop && (!prop || ((fightWith(foeId) || {}).used || []).includes(p.prop))) return { ok: false, msg: 'Isso não está mais ao alcance do capitão.' };
     return runTx('Rodada de luta', ['UVP_COMBAT_RESOLVER', 'UVP_CREW_ENGINE'], (tx) => {
@@ -1611,6 +1633,8 @@
       const v = ensureState();
       getActorVitals('PLAYER');
       const foeBefore = getActorVitals(foeId).hp;
+      // Duelo é até alguém cair, não até alguém morrer.
+      if (isDuel(foeId)) p.lethal = false;
       const foe = getActorAxes(foeId);
       const foeRank = actorRankFromScores(foe.scores);
       const fight = openFight(foeId);
@@ -1695,6 +1719,8 @@
           const mine = getActorAxes('PLAYER').scores;
           fight.read += (R.watch.base + (mine.EI >= foe.scores.EI ? R.watch.sharp : 0)) * (env.slowWatch ? 0.5 : 1);
           out.watched = { slow: env.slowWatch };
+        } else if (p.act === 'salvar') {
+          out.saved = { name: fight.dying.name, by: 'capitao' };
         } else if (p.act === 'objetivo' && !holdsDoor) {
           goal.step += 1;
           out.goalStep = true;
@@ -1803,6 +1829,8 @@
       // Quem ficou de pé com a rua livre também cumpriu o que tinha ido fazer.
       if (goal && out.ended) out.goalEnd = ['derrota', 'recuo'].includes(out.ended) ? loseGoal(goal, day) : winGoal(goal, foeId, foeRank, day);
       if (out.ended && out.ended !== 'derrota') out.mark = leaveMark(fight, rnd);
+      stepDying(fight, out, tx);
+      if (out.ended) out.accounts = settleFight(foeId, out.ended, foeRank, tx);
 
       out.foe = getActorVitals(foeId);
       out.foeLost = Math.max(0, foeBefore - out.foe.hp);
@@ -1830,6 +1858,8 @@
   function canFace(actorId) {
     const rec = findKnownNpc(actorId);
     if (npcIsDead(actorId) || isBeaten(actorId)) return false;
+    // Duelo combinado ou assento desafiado: os dois lados já disseram sim.
+    if (challengeWith(actorId)) return true;
     // Gente das obras tem história própria: só vira inimigo pelos marcos dela, nunca numa briga de rua.
     const bank = npcBankById(actorId);
     if ((rec && rec.origin === 'Canônico') || (bank && bank.origin === 'Canônico')) return false;
@@ -3067,7 +3097,6 @@
       return leg.ok && !voyageBlockFor(leg, own, gear) && !(window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isLocationDestroyed(isl));
     };
     if (open(dest)) return { code: dest.code, name: dest.name, final: true };
-    if (!own) return null;
     const deep = (isl) => isl.sea === 'Ilha dos Homens-Peixe';
     let sea = dest.sea;
     let pos = atlasPos(dest);
@@ -3076,6 +3105,8 @@
     else if (!NAV_RULES.needleBySea[here.sea] && !deep(here) && (dest.sea === 'Novo Mundo' || deep(dest))) { sea = 'Grand Line'; pos = 400; }
     else if (dest.sea === 'Inferno') { sea = 'Grand Line'; pos = 13; }
     if (!NAV_RULES.needleBySea[sea]) return null;
+    // Sem navio, dá para seguir de carona, mas nenhum barco de passagem muda de mar.
+    if (!own && here.sea !== sea) return null;
     // No fim do mar, a parada seguinte é a descida.
     const down = atlasIsland('HP-001');
     if (sea !== dest.sea && !deep(here) && down.code !== here.code && open(down)) return { code: down.code, name: down.name, final: false };
@@ -3628,12 +3659,17 @@
 
   /** Versão 2: via, segunda via, talento, dom de nascença, pacto e feitos da virada (ADR 0012). */
   const SHEET_VERSION = 2;
-  const noFeats = () => ({ vitoria: false, limite: false, mestre: false, solo: 0 });
+  /** aulas: dias de lição com um mestre desde que o domínio bateu no muro. */
+  const noFeats = () => ({ vitoria: false, limite: false, mestre: false, aulas: 0 });
 
-  /** Campos da via numa ficha: o que nasce com o capitão sai da semente da campanha. */
-  function pathFields(affinityId, path) {
-    const birth = rollPowerBirth((state.meta && state.meta.campaignSeed) || '', affinityId);
-    return { path: path ? path.id : null, secondPath: null, potential: birth.potential, birthright: birth.birthright, birthrightAwake: false, pact: null, feats: noFeats() };
+  /** Campos da via numa ficha. Ninguém nasce com talento nem dom (ADR 0021). */
+  function pathFields(path) {
+    return { path: path ? path.id : null, secondPath: null, potential: 'comum', birthright: null, birthrightAwake: false, pact: null, feats: noFeats() };
+  }
+
+  /** Feitos que contam para o muro daquele poder: a afinidade e a fruta crescem cada uma com a própria história. */
+  function featsOf(ps, sysId) {
+    return sysId === 'akuma_no_mi' ? ps.fruitFeats : ps.feats;
   }
 
   /**
@@ -3677,7 +3713,7 @@
   function sheetIsNormalized(ps) {
     if (!ps || typeof ps !== 'object') return false;
     if (!ps.mastery || typeof ps.mastery !== 'object' || !ps.energy || typeof ps.energy !== 'object' || !Array.isArray(ps.learnedExtra)) return false;
-    if (ps.version !== SHEET_VERSION || (ps.affinityId && !powerPathById(ps.path)) || !ps.feats) return false;
+    if (ps.version !== SHEET_VERSION || (ps.affinityId && !powerPathById(ps.path)) || !ps.feats || (ps.fruit && !ps.fruitFeats)) return false;
     return activeSystemIds(ps).every(id => typeof ps.mastery[id] === 'number' && typeof ps.energy[id] === 'number');
   }
 
@@ -3722,7 +3758,7 @@
       });
       if (ps.affinityId && !powerPathById(ps.path)) {
         // Save de antes das vias: fica com a via comum e com tudo o que já sabia usar.
-        Object.assign(ps, pathFields(ps.affinityId, defaultPowerPath(ps.affinityId)));
+        Object.assign(ps, pathFields(defaultPowerPath(ps.affinityId)));
         const stage = stageForXp(ps.mastery[ps.affinityId]).stage;
         const now = sheetTechniques(ps, ps.affinityId).map(t => t.id);
         getSystem(ps.affinityId).techniques.forEach(t => {
@@ -3730,6 +3766,7 @@
         });
       }
       if (!ps.feats) ps.feats = noFeats();
+      if (ps.fruit && !ps.fruitFeats) ps.fruitFeats = noFeats();
       ps.version = SHEET_VERSION;
       return true;
     }, { derived: true });
@@ -3762,7 +3799,7 @@
       energy[sys.id] = stageForXp(0).energy;
       // A fruta escolhida na criação só é comida no fim do arco 1 (eatPendingFruit): até lá o
       // capitão luta só com a afinidade.
-      state.captainCanon.powerSheet = Object.assign({ version: SHEET_VERSION, affinityId: sys.id, fruit: null, pendingFruit: fruit, mastery, energy, learnedExtra: [], lastTechnique: null }, pathFields(sys.id, path));
+      state.captainCanon.powerSheet = Object.assign({ version: SHEET_VERSION, affinityId: sys.id, fruit: null, pendingFruit: fruit, mastery, energy, learnedExtra: [], lastTechnique: null }, pathFields(path));
       state.captainCanon.affinity = sys.label;
       state.captainCanon.element = elementOf(path.element);
       state.captainCanon.chosenArc1Fruit = p.fruit ? String(p.fruit) : '';
@@ -3790,6 +3827,7 @@
     return sheetWrite('Ficha de poder: Fruta do Diabo', (tx) => {
       ps.fruit = ps.pendingFruit;
       ps.pendingFruit = null;
+      ps.fruitFeats = noFeats();
       ps.mastery.akuma_no_mi = 0;
       ps.energy.akuma_no_mi = stageForXp(0).energy;
       ps.fruitEatenDay = Number(state.worldDay) || 1;
@@ -3874,37 +3912,49 @@
     };
   }
 
-  /** A virada que o próximo estágio pede, em prosa; null quando não há ou já está aberta. */
+  /** O muro do próximo estágio: o que ele pede e quanto das aulas já foi. null quando não há ou já está aberto. */
   function gateView(ps, sysId, stage) {
-    if (sysId === 'akuma_no_mi' || !POWER_GATES[stage + 1] || gateOpen(ps, stage + 1)) return null;
-    const next = powerData().stages.find(s => s.stage === stage + 1);
-    return { stage: stage + 1, held: Number(ps.mastery[sysId]) >= next.xp - 1, text: powerGateText(sysId, stage + 1) };
+    const gate = POWER_GATES[stage + 1];
+    if (!gate || gateOpen(ps, sysId, stage + 1)) return null;
+    return { stage: stage + 1, held: atWall(ps, sysId), text: powerGateText(sysId, stage + 1), minRank: gate.minRank, lessons: Number(featsOf(ps, sysId).aulas) || 0, lessonsNeeded: gateLessons(stage + 1) };
   }
 
-  /** A virada para o estágio está aberta? Talento geracional pula uma; treino solitário sempre abre. */
-  function gateOpen(ps, stage) {
+  /** O domínio já chegou ao topo do estágio? */
+  function atWall(ps, sysId) {
+    const next = powerData().stages.find(s => s.stage === stageForXp(ps.mastery[sysId]).stage + 1);
+    return Boolean(next) && Number(ps.mastery[sysId]) >= next.xp - 1;
+  }
+
+  /** O muro para o estágio está aberto? Só um feito ou um mestre abre; treino sozinho, nunca. */
+  function gateOpen(ps, sysId, stage) {
     const gate = POWER_GATES[stage];
-    if (!gate) return true;
-    const talent = POWER_POTENTIAL[ps.potential];
-    return Boolean(talent && talent.skipGate === stage) || gate.feats.some(f => ps.feats[f]) || ps.feats.solo >= gate.solo;
+    return !gate || gate.feats.some(f => featsOf(ps, sysId)[f]);
   }
 
-  /** Marca um feito da virada. Se o domínio já esperava por ele, a virada acontece na hora. */
-  function noteFeat(ps, feat, tx) {
-    const sysId = ps.affinityId;
-    if (!sysId) return false;
+  /** Marca um feito do poder. Se o domínio já esperava no muro, o estágio sobe na hora. */
+  function noteFeat(ps, sysId, feat, tx) {
     const next = stageForXp(ps.mastery[sysId]).stage + 1;
     const gate = POWER_GATES[next];
-    if (!gate) return false;
-    const st = powerData().stages.find(s => s.stage === next);
-    const held = Number(ps.mastery[sysId]) >= st.xp - 1;
-    if (feat === 'solo') { if (!held) return false; ps.feats.solo += 1; }
-    else if (!gate.feats.includes(feat)) return false;
-    else ps.feats[feat] = true;
-    if (!held || !gateOpen(ps, next)) return false;
-    raiseStage(ps, sysId, st.xp, tx);
+    if (!gate || !gate.feats.includes(feat)) return false;
+    const feats = featsOf(ps, sysId);
+    if (feat === 'mestre') {
+      if (!atWall(ps, sysId)) return false;
+      feats.aulas = (Number(feats.aulas) || 0) + 1;
+      if (feats.aulas < gateLessons(next)) return false;
+    }
+    feats[feat] = true;
+    if (!atWall(ps, sysId)) return false;
+    raiseStage(ps, sysId, powerData().stages.find(s => s.stage === next).xp, tx);
     if (tx) tx.queueEvent('POWER_BREAKTHROUGH', { systemId: sysId, stage: next, feat }, { sourceEngine: 'UVP_POWER_ENGINE' });
     return true;
+  }
+
+  /** Feitos de luta: só contam diante de alguém do rank que o muro pede. */
+  function noteFightFeat(sysId, feat, foeRank, tx) {
+    const ps = ensurePowerSheet();
+    if (!ps || !activeSystemIds(ps).includes(sysId)) return false;
+    const gate = POWER_GATES[stageForXp(ps.mastery[sysId]).stage + 1];
+    return Boolean(gate) && rankIndex(foeRank) >= rankIndex(gate.minRank) && noteFeat(ps, sysId, feat, tx);
   }
 
   /** Leva o domínio a `xp` e, se o estágio subiu, enche a energia, zera os feitos e acorda o dom. */
@@ -3914,7 +3964,7 @@
     const after = stageForXp(xp);
     if (after.stage <= before) return after.stage;
     ps.energy[sysId] = maxEnergyFor(ps, sysId);
-    if (sysId !== 'akuma_no_mi') ps.feats = noFeats();
+    ps[sysId === 'akuma_no_mi' ? 'fruitFeats' : 'feats'] = noFeats();
     const label = sysId === 'akuma_no_mi' ? after.label : powerStageName(sysId, after.stage);
     if (tx) tx.queueEvent('POWER_STAGE_UP', { systemId: sysId, stage: after.stage, label }, { sourceEngine: 'UVP_POWER_ENGINE' });
     safeLedger('PODER', 'Domínio de ' + sysId + ' subiu para o estágio ' + after.stage + ' (' + label + ').');
@@ -4048,7 +4098,7 @@
   }
 
   /**
-   * Domínio ganho = base × talento × rank da fruta. Diante de uma virada fechada, para um ponto antes.
+   * Domínio ganho = base × ritmo da campanha × rank da fruta (× talento, só em save antigo). No muro, para um ponto antes.
    */
   function gainMastery(ps, sysId, amount, tx) {
     const isFruit = sysId === 'akuma_no_mi';
@@ -4058,9 +4108,9 @@
     const mult = isFruit ? ((fruitRank && RANK_RULES.fruitMasteryMult[fruitRank]) || 1) : (talent ? talent.mult : 1);
     const now = Math.max(0, Number(ps.mastery[sysId] || 0));
     // Uma casa decimal: com ganhos pequenos, o talento e o mestre sumiriam no arredondamento.
-    let goal = Math.round((now + amount * mult) * 10) / 10;
+    let goal = Math.round((now + amount * mult * paceRule().xpMult) * 10) / 10;
     const next = powerData().stages.find(s => s.stage === stageForXp(now).stage + 1);
-    if (next && !isFruit && goal >= next.xp && !gateOpen(ps, next.stage)) goal = Math.max(now, next.xp - 1);
+    if (next && goal >= next.xp && !gateOpen(ps, sysId, next.stage)) goal = Math.max(now, next.xp - 1);
     return raiseStage(ps, sysId, goal, tx);
   }
 
@@ -4117,7 +4167,6 @@
         }
       }
       gainMastery(ps, found.systemId, powerData().tuning.xpPerTechniqueUse, tx);
-      if (overexert && found.systemId === ps.affinityId) noteFeat(ps, 'limite', tx);
       const stage = stageForXp(ps.mastery[found.systemId]).stage;
       ps.lastTechnique = { id: found.tech.id, name: found.tech.name, systemId: found.systemId, day: (state && state.worldDay) || 1 };
       if (found.tech.selfDamage && window.UVP_ENGINES_V6) {
@@ -4141,27 +4190,34 @@
   }
 
   /**
-   * Quem pode ensinar o capitão agora: alguém do bando ou um amigo vivo na ilha, da mesma afinidade
-   * e com estágio acima do dele; ou a gente de uma cultura amiga, na ilha dela.
+   * Quem pode ensinar o capitão agora: alguém do bando ou um amigo vivo na ilha, com o mesmo poder e
+   * estágio acima do dele; ou a gente de uma cultura amiga, na ilha dela. Fruta só se aprende com quem comeu uma.
+   * @param {string} [systemId] o poder; sem ele, a afinidade
    * @returns {{id: (string|null), name: string}|null}
    */
-  function masterHere() {
+  function masterHere(systemId) {
     const ps = ensurePowerSheet();
-    if (!ps || !ps.affinityId) return null;
+    const sysId = systemId || (ps && ps.affinityId);
+    if (!ps || !activeSystemIds(ps).includes(sysId)) return null;
+    const isFruit = sysId === 'akuma_no_mi';
     const R = POWER_MASTER_RULES;
-    const need = stageForXp(ps.mastery[ps.affinityId]).stage + R.minStageAbove;
-    const fits = (n) => Boolean(n) && n.affinityId === ps.affinityId && n.alive !== false && Number(n.stage) >= need;
-    const mate = (state.crew || []).find(m => m && fits(findKnownNpc(m.id) || m));
+    const need = stageForXp(ps.mastery[sysId]).stage + R.minStageAbove;
+    const fits = (n) => Boolean(n) && (isFruit ? Boolean(n.akumaType) : n.affinityId === sysId) && n.alive !== false && Number(n.stage) >= need;
+    const mate = arcsFreeCrew().find(m => fits(findKnownNpc(m.id) || m));
     if (mate) return { id: mate.id, name: mate.name };
     const friend = knownNpcs().find(n => fits(n) && npcLives(n) && n.islandCode && n.islandCode === state.islandCode && Number(n.relationScore) >= R.minRelation);
     if (friend) return { id: friend.id, name: friend.name };
+    if (isFruit) return null;
     const isl = arcsHere();
     const own = isl ? cultureIndexOf(isl) : -1;
     const tradition = own >= 0 ? traditionOf(CULTURES[own]) : null;
-    return tradition && tradition.systemId === ps.affinityId && cultureBond(own) >= R.minCultureBond ? { id: null, name: '' } : null;
+    return tradition && tradition.systemId === sysId && cultureBond(own) >= R.minCultureBond ? { id: null, name: '' } : null;
   }
 
-  /** Cena de treino, uma por dia: maestria sem gastar energia em combate. Com mestre rende mais e conta para a virada. */
+  /**
+   * Cena de treino, uma por dia: maestria sem gastar energia em combate. Com mestre rende mais. No muro, só o
+   * dia com mestre conta (wall.lessons); sozinho o domínio não anda.
+   */
   function trainSystem(sysId, reason) {
     const ps = ensurePowerSheet();
     const id = String(sysId || (ps && ps.affinityId) || '').toLowerCase();
@@ -4170,18 +4226,16 @@
     if (blocked) return blocked;
     return runTx('Treino de poder (' + id + ')', ['UVP_POWER_ENGINE'], (tx) => {
       ps.lastTrainDay = livingDay();
-      const master = id === ps.affinityId ? masterHere() : null;
+      const master = masterHere(id);
       const before = stageForXp(ps.mastery[id]).stage;
-      const wasHeld = Boolean((gateView(ps, id, before) || {}).held);
+      const wasHeld = atWall(ps, id);
       gainMastery(ps, id, powerData().tuning.xpPerTrainingScene * (master ? POWER_MASTER_RULES.xpMult : 1), tx);
-      if (id === ps.affinityId) {
-        if (master) noteFeat(ps, 'mestre', tx);
-        if (wasHeld && stageForXp(ps.mastery[id]).stage === before) noteFeat(ps, 'solo', tx);
-      }
+      if (master && wasHeld) noteFeat(ps, id, 'mestre', tx);
       const stage = stageForXp(ps.mastery[id]).stage;
       if (tx) tx.queueEvent('POWER_TRAINED', { systemId: id, stage, reason: String(reason || 'Treino') }, { sourceEngine: 'UVP_POWER_ENGINE' });
       else safeSave();
-      return { ok: true, systemId: id, stage, xp: Math.floor(ps.mastery[id]), stageUp: stage > before, master };
+      const wall = stage === before ? gateView(ps, id, stage) : null;
+      return { ok: true, systemId: id, stage, xp: Math.floor(ps.mastery[id]), stageUp: stage > before, master, wall: wall && wall.held ? wall : null };
     });
   }
 
@@ -4491,7 +4545,7 @@
     return (typeof CREATION_RULES !== 'undefined') ? CREATION_RULES : {
       nameMax: 40, ageMin: 14, ageMax: 60, ageDefault: 18, descriptionMax: 280, fruitDrawPerType: 3,
       fruitTypes: ['Logia', 'Paramecia', 'Zoan'],
-      powerModes: { fruta_e_afinidade: { fruit: true }, so_afinidade: { fruit: false } }
+      powerModes: { fruta_e_afinidade: { fruit: true }, so_afinidade: { fruit: false } }, paceDefault: 'lento'
     };
   }
 
@@ -4588,8 +4642,10 @@
     // Sem raça escolhida, o capitão é humano; código que não existe é erro de quem chamou.
     const race = raceById(p.race);
     if (p.race && race.id !== String(p.race).toUpperCase()) errors.push('Raça desconhecida.');
+    const pace = p.pace || rules.paceDefault;
+    if (!PACE_RULES[pace]) errors.push('Ritmo desconhecido.');
     if (errors.length) return { ok: false, errors };
-    return { ok: true, data: { name, age, race: race.id, description, mode, affinityId: sys.id, affinityLabel: sys.label, path: path.id, pathName: path.name, fruit, classId: cls.id, classLabel: cls.label, subclass, seed: (typeof p.seed === 'string' && p.seed.trim()) ? p.seed.trim().slice(0, 64) : null } };
+    return { ok: true, data: { pace, crewDeath: p.crewDeath === true, name, age, race: race.id, description, mode, affinityId: sys.id, affinityLabel: sys.label, path: path.id, pathName: path.name, fruit, classId: cls.id, classLabel: cls.label, subclass, seed: (typeof p.seed === 'string' && p.seed.trim()) ? p.seed.trim().slice(0, 64) : null } };
   }
 
   /** Semente nova de campanha (aleatória do navegador; o nome só entra como sal). */
@@ -4605,7 +4661,7 @@
 
   /**
    * Começa a campanha com a ficha criada. Uma transação só (idempotente: duplo clique não duplica).
-   * @param {object} input {name, age, race?, description, mode, affinityId, fruit, classId, subclass, seed?}
+   * @param {object} input {name, age, race?, description, mode, affinityId, fruit, classId, subclass, pace?, crewDeath?, seed?}
    *   seed (opcional) fixa a semente da campanha; sem ela, cada campanha nova sorteia a sua.
    * @param {object} [draw] frutas sorteadas mostradas ao jogador (para conferir a escolha)
    * @param {object} [pathDraw] vias sorteadas mostradas ao jogador (para conferir a escolha)
@@ -4620,6 +4676,8 @@
     const execStart = (tx) => {
       state.started = true;
       state.meta.campaignSeed = campaignSeed;
+      state.meta.pace = d.pace;
+      state.meta.crewDeath = d.crewDeath;
       state.meta.captainName = d.name;
       state.meta.captainAge = d.age;
       state.meta.crewName = '';
@@ -6688,15 +6746,22 @@
 
   /**
    * A palavra que cabe nesta ilha agora: a que dá para cumprir, ou o pedido de alguém que gosta do
-   * capitão. Só leitura.
-   * @returns {{keep: object|null, ask: {npcId: string, name: string, errand: object}|null}}
+   * capitão, ou a ajuda de um amigo quando o bando não tem nada. Só leitura.
+   * @returns {{keep: object|null, ask: {npcId: string, name: string, errand: object}|null, help?: {npcId: string, name: string}}}
    */
   function wordHere() {
     if (!inPort()) return { keep: null, ask: null };
     const open = openPromises();
-    const keep = open.find(p => p.code === state.islandCode && p.away && !npcIsDead(p.npcId)) || null;
+    const H = PROMISE_RULES.help;
+    const purse = Number(state.meta.berries) || 0;
+    const keep = open.find(p => p.code === state.islandCode && p.away && !npcIsDead(p.npcId) && (p.errand !== 'ajuda' || purse >= p.back)) || null;
     if (keep || open.length >= PROMISE_RULES.maxOpen) return { keep, ask: null };
     const day = livingDay();
+    // Bando sem nada e um amigo por perto: ele ajuda, e vai querer de volta.
+    const broke = purse < H.needBerries && (Number(state.meta.supplies) || 0) < H.needSupplies;
+    const friend = broke ? knownNpcs().find(x => x.status !== 'rumor' && x.ageGroup !== 'crianca' && x.islandCode === state.islandCode && !npcIsDead(x.id) && Number(x.relationScore) >= H.minRelation
+      && !open.some(p => p.npcId === x.id || p.errand === 'ajuda') && !(state.crew || []).some(c => c && (c.npcId === x.id || c.id === x.id))) : null;
+    if (friend) return { keep: null, ask: null, help: { npcId: friend.id, name: friend.name } };
     const who = knownNpcs().find(x => x.status !== 'rumor' && x.islandCode === state.islandCode && !npcIsDead(x.id)
       && Number(x.relationScore) >= PROMISE_RULES.minRelation && x.wordDay !== day && !open.some(p => p.npcId === x.id)
       && !(state.crew || []).some(c => c && (c.npcId === x.id || c.id === x.id)));
@@ -6705,7 +6770,7 @@
     return { keep: null, ask: { npcId: who.id, name: who.name, errand } };
   }
 
-  /** O capitão dá a palavra (choice 'dar') ou volta com o que prometeu ('cumprir'). */
+  /** O capitão dá a palavra ('dar'), aceita a ajuda de um amigo ('ajuda') ou volta com o que deve ('cumprir'). */
   function giveWord(choice) {
     const blocked = playerGate('give_word');
     if (blocked) return blocked;
@@ -6724,6 +6789,31 @@
         return { ok: true, promise: p, prose: name + ' estende a mão. O capitão aperta, e agora é palavra dada.', note: 'Promessa: ' + title + ', em até ' + PROMISE_RULES.dueDays + ' dias.' };
       });
     }
+    if (choice === 'ajuda' && here.help) {
+      const { npcId, name } = here.help;
+      return runTx('Ajuda de ' + name, ['UVP_NPC_ENGINE', 'UVP_SOCIAL_MEMORY'], () => {
+        const H = PROMISE_RULES.help;
+        const isl = atlasIsland(state.islandCode);
+        if (!Array.isArray(state.promises)) state.promises = [];
+        const p = { id: 'FAVOR-' + day + '-' + npcId, npcId, npc: name, code: isl.code, errand: 'ajuda', back: H.back, title: H.title.replace('{quem}', name).replace('{ilha}', isl.name), madeDay: day, dueDay: day + H.dueDays, away: true, status: 'aberta', done: false };
+        state.promises.unshift(p);
+        state.meta.berries = (Number(state.meta.berries) || 0) + H.berries;
+        state.meta.supplies = Math.min(100, (Number(state.meta.supplies) || 0) + H.supplies);
+        logSocialEvent({ kind: 'divida', actorId: npcId, locationId: isl.code, weight: -1, note: name + ' ajudou o bando e espera de volta.' });
+        return { ok: true, promise: p, prose: name + ' abre a despensa, separa um tanto e diz o preço de volta sem levantar a voz.', note: 'Ajuda de ' + name + ': +' + formatBerries(H.berries) + ' e +' + H.supplies + '% de mantimentos. Devolver ' + formatBerries(H.back) + ' em até ' + H.dueDays + ' dias.' };
+      });
+    }
+    if (choice === 'cumprir' && here.keep && here.keep.errand === 'ajuda') {
+      return runTx('Favor devolvido', ['UVP_NPC_ENGINE', 'UVP_SOCIAL_MEMORY'], () => {
+        const p = here.keep;
+        p.done = true; p.status = 'cumprida'; p.keptDay = day;
+        state.meta.berries -= p.back;
+        const rec = findKnownNpc(p.npcId);
+        if (rec) rec.wordsKept = (Number(rec.wordsKept) || 0) + 1;
+        logSocialEvent({ kind: 'favor', actorId: p.npcId, locationId: p.code, note: 'O capitão devolveu a ajuda de ' + p.npc + '.' });
+        return { ok: true, promise: p, prose: PROMISE_RULES.help.kept.replace('{quem}', p.npc), note: 'Favor devolvido a ' + p.npc + ': -' + formatBerries(p.back) + '.' };
+      });
+    }
     if (choice === 'cumprir' && here.keep) {
       return runTx('Palavra cumprida', ['UVP_NPC_ENGINE', 'UVP_SOCIAL_MEMORY'], () => {
         const p = here.keep;
@@ -6739,17 +6829,20 @@
     return { ok: false, msg: 'Ninguém aqui espera a palavra do capitão agora.' };
   }
 
-  /** Passo diário: marca quem já saiu da ilha e quebra a promessa que passou do prazo e da folga. */
-  function stepPromises(day) {
+  /** Passo diário: marca quem já saiu da ilha, lembra do favor perto do prazo e quebra a promessa que passou dele e da folga. */
+  function stepPromises(day, tx) {
     openPromises().forEach(p => {
       if (state.islandCode && state.islandCode !== p.code) p.away = true;
       if (npcIsDead(p.npcId)) { p.done = true; p.status = 'desfeita'; return; }
+      if (p.errand === 'ajuda' && day === p.dueDay - PROMISE_RULES.help.remindDays) arcsJournal(day, p.npc + ' manda recado: a ajuda foi boa, e a hora de devolver está chegando.');
       if (day <= p.dueDay + PROMISE_RULES.graceDays) return;
       p.done = true; p.status = 'quebrada';
       logSocialEvent({ kind: 'divida', actorId: p.npcId, locationId: p.code, note: 'O capitão não voltou: ' + p.title + '.' });
-      const rec = findKnownNpc(p.npcId);
-      if (rec && rec.status !== 'rumor') adjustNpcRelation(rec.id, -1, 'O capitão não cumpriu a palavra.');
-      arcsJournal(day, 'A palavra dada a ' + p.npc + ' venceu, e ninguém voltou.');
+      // Palavra quebrada vira inimigo, e a ilha inteira fica sabendo.
+      const rec = makeEnemy(p.npcId, 'O capitão não cumpriu a palavra.', tx);
+      noteIslandStanding(p.code, PROMISE_RULES.brokenIsland, captainDisplayName() + ' não cumpriu a palavra dada a ' + p.npc + '.', 'promessa');
+      if (rec && rec.ageGroup !== 'crianca') ensureLiving().grudges.unshift({ npcId: rec.id, name: rec.name, code: p.code, day, why: p.title, done: false });
+      arcsJournal(day, 'A palavra dada a ' + p.npc + ' venceu, e ninguém voltou. Agora o capitão tem mais um inimigo.');
     });
   }
 
@@ -6896,7 +6989,7 @@
     const villainy = vil[Math.floor(detHash('arc1-vilania|' + seedKey) * vil.length) % vil.length];
     v.arc1 = {
       version: 1, status: 'ativo', startedDay: day, startedScene: arc1Scene(), seedKey, homeSea: sea,
-      villainyId: villainy.id, antagonist: null, lastCompanionScene: 0, completedDay: null,
+      villainyId: villainy.id, antagonist: null, offered: {}, completedDay: null,
       milestones: { rival: null, bracoDireito: null, navegador: null, antagonista: null, tesouro: null, gancho: null },
       log: [{ day, scene: arc1Scene(), text: 'Começo da jornada.' }]
     };
@@ -7016,45 +7109,52 @@
     });
   }
 
+  /** O capitão mexeu com ele: bateu, juntou o porto contra ele ou o tirou do cais. */
+  function arc1Provoked(a) {
+    const ant = a.antagonist;
+    if (!ant) return false;
+    const vit = (ensureState().combat.actorVitals || {})[String(ant.npcId).toUpperCase()];
+    if (Number(ant.rally) > 0 || (vit && vit.hp < vit.maxHp)) ant.provoked = true;
+    return Boolean(ant.provoked) || Boolean(a.milestones.antagonista && !['rival', 'outro'].includes(a.milestones.antagonista.how));
+  }
+
   /**
-   * O mundo não espera pelo antagonista: se o bando mudou de ilha, ele chega atrás; se o capitão deixou
-   * para lá por muitas cenas, a rival resolve e fica com o cofre. Devolve a frase da cena ou null.
+   * O antagonista e o calendário: se o bando mexeu com ele e mudou de ilha, ele vai atrás; se ninguém mexeu, a rival
+   * resolve e fica com o cofre, com o capitão ali ou longe. Devolve a frase da cena ou null.
    */
-  function arc1WorldMoves(a, sceneNumber, tx) {
+  function arc1WorldMoves(a, tx) {
     const ant = a.antagonist;
     const P = arc1Rules().pacing;
     if (!ant || a.milestones.antagonista) return null;
     if (npcIsDead(ant.npcId)) { arc1AntagonistFalls(a, 'outro', tx); return 'A notícia corre o cais antes do sol: ' + ant.name + ' morreu, e ninguém do bando estava lá. O cofre dele ficou.'; }
     if (ensureState().voyage.active) return null;
     const here = arc1Here();
-    if (ant.islandCode !== here.islandCode) {
-      if (ant.awayCode !== here.islandCode) { ant.awayCode = here.islandCode; ant.awayScene = sceneNumber; return null; }
-      if (sceneNumber - ant.awayScene < P.pursueScenes) return null;
+    const day = arc1Day();
+    const away = ant.islandCode !== here.islandCode;
+    if (!away) { delete ant.awayDay; } else if (!ant.awayDay) ant.awayDay = day;
+    if (arc1Provoked(a)) {
+      if (!away || day - ant.awayDay < P.pursueDays) return null;
       const from = ant.island;
       ant.island = here.island;
       ant.islandCode = here.islandCode;
       ant.pursued = true;
       ant.rally = 0;
-      ant.touchedScene = sceneNumber;
-      delete ant.awayCode;
+      delete ant.awayDay;
       const npc = findKnownNpc(ant.npcId);
-      if (npc) { npc.island = here.island; npc.islandCode = here.islandCode; npcHistory(npc, arc1Day(), 'Veio atrás do bando.'); }
-      return 'Um barco conhecido atraca torto: ' + ant.name + ' veio de ' + from + ' atrás do bando, com o cofre amarrado no convés para ninguém mexer nele.';
+      if (npc) { npc.island = here.island; npc.islandCode = here.islandCode; npcHistory(npc, day, 'Veio atrás do bando.'); }
+      return 'Um barco conhecido atraca torto: ' + ant.name + ' não engoliu o que o bando fez e veio de ' + from + ', com o cofre amarrado no convés para ninguém mexer nele.';
     }
-    delete ant.awayCode;
-    // Quem está lutando ou juntando gente não deixou para lá.
-    const vit = ensureState().combat.actorVitals && ensureState().combat.actorVitals[ant.npcId];
-    const progress = (Number(ant.rally) || 0) + '|' + (vit ? vit.hp : 'inteiro');
-    if (ant.progress !== progress) { ant.progress = progress; ant.touchedScene = sceneNumber; }
     const rc = state.rivalCrew;
-    if (sceneNumber - (Number(ant.touchedScene) || sceneNumber) < P.ignoreScenes || !rc || !rc.met) return null;
+    if (day - (Number(ant.introducedDay) || day) < P.ignoreDays || !rc || !rc.met) return null;
     arc1AntagonistFalls(a, 'rival', tx);
     arc1AntagonistLeaves(a, rc.name + ' o pôs para correr.');
     ant.holder = rc.captainName;
-    rc.history.unshift({ day: arc1Day(), text: 'Tirou ' + ant.name + ' do cais e ficou com o cofre.' });
+    rc.history.unshift({ day, text: 'Tirou ' + ant.name + ' do cais e ficou com o cofre.' });
     if (rc.history.length > 20) rc.history.length = 20;
     arc1Journal(rc.name + ' fez o que o bando não fez: ' + ant.name + ' foi embora.');
-    return 'De manhã, o cais amanhece leve. ' + rc.name + ' pôs ' + ant.name + ' para correr durante a noite, e ' + rc.captainName + ' desce a rua com o cofre dele no ombro.';
+    return away
+      ? 'Um pescador que vem de ' + ant.island + ' conta a novidade: ' + rc.name + ' pôs ' + ant.name + ' para correr, e o cofre dele agora viaja com ' + rc.captainName + '.'
+      : 'De manhã, o cais amanhece leve. ' + rc.name + ' pôs ' + ant.name + ' para correr durante a noite, e ' + rc.captainName + ' desce a rua com o cofre dele no ombro.';
   }
 
   /**
@@ -7133,35 +7233,59 @@
     if (!why) return { ok: false, msg: 'A relação com o bando rival só muda com um motivo.' };
     const step = rivalRelationStep({ state: rc.estado, score: rc.nota }, actId);
     if (!step.ok) return step;
-    const act = R.rivalActs[actId];
     const blocked = playerGate('rival_act');
     if (blocked) return blocked;
-    return runTx('Relação com o bando rival', ['UVP_ARC1', 'UVP_NPC_ENGINE', 'UVP_WORLD_SIM'], (tx) => {
-      const day = arc1Day();
-      rc.estado = step.state;
-      rc.nota = step.score;
-      if (actId === 'cumprirPacto') rc.pactDone = true;
-      rc.history.unshift({ day, text: 'O capitão ' + act.label + ': ' + why.slice(0, 120) });
-      if (rc.history.length > 20) rc.history.length = 20;
+    return runTx('Relação com o bando rival', ['UVP_ARC1', 'UVP_NPC_ENGINE', 'UVP_WORLD_SIM'], (tx) => arc1RivalStep(rc, actId, step, why, tx));
+  }
+
+  /** Grava o passo já calculado da relação com a rival. Roda na transação de quem chama. */
+  function arc1RivalStep(rc, actId, step, why, tx) {
+    const act = arc1Rules().rivalActs[actId];
+    const day = arc1Day();
+    rc.estado = step.state;
+    rc.nota = step.score;
+    if (actId === 'cumprirPacto') rc.pactDone = true;
+    rc.history.unshift({ day, text: 'O capitão ' + act.label + ': ' + why.slice(0, 120) });
+    if (rc.history.length > 20) rc.history.length = 20;
+    const npc = findKnownNpc(rc.captainNpcId);
+    if (npc && !npcIsDead(npc.id)) {
+      npc.relationScore = clampNpcRelation(step.score);
+      npc.relation = npcRelationLabel(npc.relationScore);
+      npcHistory(npc, day, 'O capitão ' + act.label + '.');
+    }
+    const here = arc1Here();
+    const capName = (state.meta && state.meta.captainName) || 'um capitão novato';
+    if (step.declared) {
+      pushHeadline(day, here.islandCode || here.sea, 'Folha do porto', rc.name + ' jura caçar o bando de ' + capName + ' em qualquer porto do ' + here.sea + '.', { tipo: 'rival-confronto', region: here.sea, island: here.island, aboutPlayer: true, severity: 3 });
+      arc1Journal(rc.name + ' agora é inimigo declarado.');
+    } else if (step.allied) {
+      pushHeadline(day, here.islandCode || here.sea, 'Folha do porto', rc.name + ' e o bando de ' + capName + ' foram vistos dividindo a mesma mesa no cais.', { tipo: 'rival-confronto', region: here.sea, island: here.island, aboutPlayer: true, severity: 3 });
+      arc1Journal(rc.name + ' agora é aliado.');
+    } else if (step.previous === 'inimiga' && step.state === 'rival') {
+      arc1Journal(rc.name + ' baixa as armas: volta a ser só rival.');
+    }
+    if (tx) tx.queueEvent('RIVAL_RELATION_CHANGED', { crewId: rc.id, from: step.previous, to: step.state, score: step.score, act: actId }, { sourceEngine: 'UVP_ARC1' });
+    return { ok: true, estado: rc.estado, nota: rc.nota, previous: step.previous, declared: step.declared, allied: step.allied, act: act.label };
+  }
+
+  /** O capitão rival está de pé, e o capitão aguenta uma luta? */
+  function canDuelRival() {
+    const rc = state.rivalCrew;
+    return Boolean(rc && rc.met && rc.estado !== 'inimiga' && inPort() && !jailView() && !npcIsDead(rc.captainNpcId) && !isBeaten(rc.captainNpcId)
+      && hpPct(getActorVitals('PLAYER')) >= DUEL_RULES.minHpPct);
+  }
+
+  /** O duelo começa: luta de verdade, só entre os dois capitães. A relação muda no fim, pelo que cada um fez. */
+  function arc1OpenDuel() {
+    const blocked = playerGate('rival_act');
+    if (blocked) return blocked;
+    if (!canDuelRival()) return { ok: false, msg: 'Hoje não dá para ter um duelo limpo.' };
+    const rc = state.rivalCrew;
+    return runTx('Duelo com o capitão rival', ['UVP_ARC1', 'UVP_NPC_ENGINE', 'UVP_LIVING_WORLD'], () => {
       const npc = findKnownNpc(rc.captainNpcId);
-      if (npc && !npcIsDead(npc.id)) {
-        npc.relationScore = clampNpcRelation(step.score);
-        npc.relation = npcRelationLabel(npc.relationScore);
-        npcHistory(npc, day, 'O capitão ' + act.label + '.');
-      }
       const here = arc1Here();
-      const capName = (state.meta && state.meta.captainName) || 'um capitão novato';
-      if (step.declared) {
-        pushHeadline(day, here.islandCode || here.sea, 'Folha do porto', rc.name + ' jura caçar o bando de ' + capName + ' em qualquer porto do ' + here.sea + '.', { tipo: 'rival-confronto', region: here.sea, island: here.island, aboutPlayer: true, severity: 3 });
-        arc1Journal(rc.name + ' agora é inimigo declarado.');
-      } else if (step.allied) {
-        pushHeadline(day, here.islandCode || here.sea, 'Folha do porto', rc.name + ' e o bando de ' + capName + ' foram vistos dividindo a mesma mesa no cais.', { tipo: 'rival-confronto', region: here.sea, island: here.island, aboutPlayer: true, severity: 3 });
-        arc1Journal(rc.name + ' agora é aliado.');
-      } else if (step.previous === 'inimiga' && step.state === 'rival') {
-        arc1Journal(rc.name + ' baixa as armas: volta a ser só rival.');
-      }
-      if (tx) tx.queueEvent('RIVAL_RELATION_CHANGED', { crewId: rc.id, from: step.previous, to: step.state, score: step.score, act: actId }, { sourceEngine: 'UVP_ARC1' });
-      return { ok: true, estado: rc.estado, nota: rc.nota, previous: step.previous, declared: step.declared, allied: step.allied, act: act.label };
+      npc.island = here.island; npc.islandCode = here.islandCode;
+      return openChallenge(npc, 'rival');
     });
   }
 
@@ -7261,14 +7385,31 @@
     return true;
   }
 
+  /** O dia em que a rival chega: ela já vinha para este mar, com ou sem o capitão nele. */
+  function arc1RivalDay(a) {
+    return (Number(a.startedDay) || 1) + Math.floor(detHash('arc1-rival-dia|' + a.seedKey) * (arc1Rules().pacing.rivalWithinDays + 1));
+  }
+
+  /**
+   * A classe que ainda falta no arco e se ela viria de graça. Só vem quem viu o capitão fazer alguma coisa; antes
+   * disso, quem o capitão procurar cobra como qualquer um.
+   * @returns {{classId: string, free: boolean}|null}
+   */
+  function arc1CompanionWanted() {
+    const a = arc1State();
+    if (!a || a.status !== 'ativo') return null;
+    if (!a.milestones.bracoDireito) return { classId: 'combatente', free: arc1Provoked(a) };
+    return a.milestones.navegador ? null : { classId: 'navegador', free: true };
+  }
+
   /** Candidato já conhecido, aqui, da classe que o marco pede. */
   function arc1CandidateHere(classId) {
     return candidatesHere().find(c => c && c.classId === classId) || null;
   }
 
   /**
-   * Passo do diretor dentro da cena (transação da cena). Garante, pelo ritmo de ARC1_RULES.pacing,
-   * que a rival apareça, o antagonista seja apresentado e alguém da classe que falta cruze o caminho.
+   * Passo do diretor dentro da cena (transação da cena). A rival chega no dia dela, o capitão conhece quem manda no
+   * cais quando desce, e um companheiro só se oferece por um motivo, uma vez por classe. Quem não quis procura.
    * @param {number} sceneNumber número da cena que está sendo gerada
    * @param {object|null} tx transação da cena
    * @returns {string[]} frases curtas para a prosa (sem números)
@@ -7284,28 +7425,26 @@
     if (port && !a.milestones.gancho && regionOfPlace(port) !== arc1HomeSea(a)) {
       arc1Mark(a, 'gancho', { destination: port.name, early: true, text: 'antes da hora, até ' + port.name }, tx);
     }
-    const moved = arc1WorldMoves(a, sceneNumber, tx);
+    const moved = arc1WorldMoves(a, tx);
     if (moved) notes.push(moved);
     if (arc1CloseIfDone(a, tx)) return notes;
     if (port === null) return notes;
-    if (rc && !rc.met && sceneNumber >= R.pacing.rivalLatestScene) {
+    if (rc && !rc.met && arc1Day() >= arc1RivalDay(a)) {
       const r = arc1MeetRival(tx);
       if (r && r.ok && !r.existing) notes.push('Um navio de bandeira nova atraca no cais: é ' + rc.name + ', e o capitão deles, ' + rc.captainName + ', mede o porto como quem já se acha dono.');
     }
-    if (!a.antagonist && sceneNumber >= R.pacing.antagonistFromScene) {
+    if (!a.antagonist && sceneNumber > a.startedScene) {
       const r = arc1IntroduceAntagonist(tx);
       if (r && r.ok && !r.existing) notes.push('No cais, todo mundo baixa a voz quando passa ' + r.antagonist.name + ': ' + r.antagonist.villainy + '.');
     }
-    const want = !a.milestones.bracoDireito ? 'combatente' : (!a.milestones.navegador ? 'navegador' : null);
-    if (want && !arc1CandidateHere(want) && sceneNumber - (a.lastCompanionScene || 0) >= R.pacing.companionEveryScenes
-      && window.UVP_PROCEDURAL_ENGINE && typeof window.UVP_PROCEDURAL_ENGINE.generateCrewCandidate === 'function') {
-      // O companheiro do marco embarca pelo motivo dele (a briga com o antagonista, o mar), sem cobrar.
-      const g = window.UVP_PROCEDURAL_ENGINE.generateCrewCandidate({ classId: want, free: true, salt: 'arc1-' + want + '-' + sceneNumber });
-      a.lastCompanionScene = sceneNumber;
+    const want = arc1CompanionWanted();
+    if (want && want.free && !(a.offered || {})[want.classId] && !arc1CandidateHere(want.classId)) {
+      const g = window.UVP_PROCEDURAL_ENGINE.generateCrewCandidate({ classId: want.classId, free: true, salt: 'arc1-' + want.classId + '-' + sceneNumber });
       if (g && g.ok && g.candidate) {
-        notes.push(want === 'combatente'
-          ? g.candidate.name + ' resolve uma briga no cais sem derrubar uma caixa sequer, e depois fica olhando para o mar como quem procura um navio.'
-          : g.candidate.name + ' risca correntes num pedaço de lona e acerta a hora da chuva antes de qualquer pescador.');
+        a.offered = Object.assign({}, a.offered, { [want.classId]: arc1Day() });
+        notes.push(want.classId === 'combatente'
+          ? g.candidate.name + ' viu o que o capitão fez com ' + a.antagonist.name + '. Resolve uma briga no cais sem derrubar uma caixa sequer e depois pergunta para onde o navio vai.'
+          : g.candidate.name + ' risca correntes num pedaço de lona, acerta a hora da chuva antes de qualquer pescador e quer saber quem é o bando de que o porto fala.');
       }
     }
     return notes;
@@ -7326,15 +7465,15 @@
     if (rc && rc.met) {
       if (antagonistAlive && rc.estado !== 'inimiga' && !rc.pactDone) rivalAct = 'cumprirPacto';
       else {
-        const cycle = rc.estado === 'inimiga' ? ['devolver', 'provocar'] : ['honrarDuelo', 'provocar', 'dividirSaque', 'humilhar', 'disputarLimpo'];
+        const cycle = rc.estado === 'inimiga' ? ['devolver', 'provocar'] : [canDuelRival() ? 'honrarDuelo' : 'disputarLimpo', 'provocar', 'dividirSaque', 'humilhar', 'disputarLimpo'];
         rivalAct = cycle[Math.abs(Number(sceneNumber) || 0) % cycle.length];
       }
     }
-    const want = !a.milestones.bracoDireito ? 'combatente' : (!a.milestones.navegador ? 'navegador' : null);
-    const companion = want ? arc1CandidateHere(want) : null;
+    const want = arc1CompanionWanted();
+    const companion = want ? arc1CandidateHere(want.classId) : null;
     return {
       rival: rc ? { met: Boolean(rc.met), name: rc.name, captainName: rc.captainName, estado: rc.estado, act: rivalAct, actLabel: rivalAct ? R.rivalActs[rivalAct].label : '' } : null,
-      confront: antagonistAlive && sceneNumber >= R.pacing.confrontMinScene ? { npcId: a.antagonist.npcId, name: a.antagonist.name, villainy: a.antagonist.villainy } : null,
+      confront: antagonistAlive ? { npcId: a.antagonist.npcId, name: a.antagonist.name, villainy: a.antagonist.villainy } : null,
       rally: antagonistAlive ? { name: a.antagonist.name, step: Number(a.antagonist.rally) || 0, steps: ways.povo.steps } : null,
       bribe: antagonistAlive && (Number(state.meta.berries) || 0) >= ways.acordo.price ? { name: a.antagonist.name, price: ways.acordo.price } : null,
       antagonist: a.antagonist ? { name: a.antagonist.name, villainy: a.antagonist.villainy, beaten: Boolean(a.milestones.antagonista) } : null,
@@ -7383,6 +7522,8 @@
     tick: arc1Tick,
     meetRival: () => runTx('Arco 1: bando rival', ['UVP_ARC1', 'UVP_NPC_ENGINE'], (tx) => arc1MeetRival(tx)),
     rivalAct: arc1RivalAct,
+    openDuel: arc1OpenDuel,
+    companionWanted: arc1CompanionWanted,
     introduceAntagonist: () => runTx('Arco 1: antagonista', ['UVP_ARC1', 'UVP_NPC_ENGINE', 'UVP_PROCEDURAL_ENGINE'], (tx) => arc1IntroduceAntagonist(tx)),
     dealWithAntagonist: arc1DealWithAntagonist,
     claimTreasure: arc1ClaimTreasure,
@@ -7482,7 +7623,7 @@
   // controle de ilha que mudou, bloqueios, levantes, leilões, caçadas, calor por região, gente
   // recrutada, pausas, notoriedade dos bandos, marcos do Chapéu de Palha e registro de movimentos).
 
-  const LIVING_LISTS = ['blockades', 'uprisings', 'auctions', 'hunts', 'moves'];
+  const LIVING_LISTS = ['blockades', 'uprisings', 'auctions', 'hunts', 'moves', 'grudges', 'fallen'];
   const LIVING_MAPS = ['relations', 'islandControl', 'regionHeat', 'people', 'pauses', 'notoriety', 'hq', 'crews600', 'islandLog'];
   const MOVE_LOG_MAX = 120;
   const _islandByCode = new Map();
@@ -7508,6 +7649,7 @@
     if (!L.strawHat || typeof L.strawHat !== 'object') L.strawHat = { done: 0, log: [] };
     if (!Array.isArray(L.strawHat.log)) L.strawHat.log = [];
     if (!L.warlord || typeof L.warlord !== 'object') L.warlord = { status: 'nenhum', seat: null, untilDay: 0, nextOfferDay: 0, sinceDay: null, order: null, nextOrderDay: 0, orderSeq: 0, burned: false };
+    if (!L.collect || typeof L.collect !== 'object') L.collect = { lastDay: 0 };
     if (!L.pursuit || typeof L.pursuit !== 'object') L.pursuit = { lastDay: 0, count: 0, facId: null, npcId: null };
     ensurePressSlice(L);
     if (oldLog) backfillIslandLog(L);
@@ -7535,18 +7677,14 @@
 
   /** Reputação do bando numa ilha: a memória social guarda pelo código do atlas ou pelo local do Códex. */
   function islandReputation(code) {
-    const v = ensureState();
-    const isl = islandByCode(code);
-    const rep = v.social.localReputation || {};
-    const keys = [code].concat(isl && isl.locId && isl.locId !== code ? [isl.locId] : []);
-    return clamp(keys.reduce((s, k) => s + (Number(rep[k]) || 0), 0), -100, 100);
+    return islandReputationIn(state, islandByCode(code) || { code });
   }
 
   /** Ato do bando que mexe com o povo de uma ilha: reputação local e linha no histórico. */
-  function noteIslandStanding(code, weight, text) {
+  function noteIslandStanding(code, weight, text, ref) {
     if (!code) return;
     logSocialEvent({ kind: weight > 0 ? 'favor' : 'traicao', actorId: 'PLAYER', locationId: code, witnessed: true, weight, note: text });
-    writeIslandNote(ensureLiving(), code, { day: livingDay(), text, ref: 'ajuda', by: 'bando' });
+    writeIslandNote(ensureLiving(), code, { day: livingDay(), text, ref: ref || 'ajuda', by: 'bando' });
   }
 
   /**
@@ -7563,7 +7701,7 @@
     const advice = ISLAND_ADVICE[step.posture];
     const travelling = L.deedEffects.some(e => { const d = L.deeds.find(x => x.id === e.deedId); return d && d.code === code; });
     return {
-      posture: step.posture, why: step.why,
+      posture: step.posture, why: step.why, welcome: ISLAND_WELCOME[step.posture].text,
       entries: entries.slice(0, ISLAND_LOG_RULES.shown).map(e => ({ day: e.day, text: e.text, by: e.by })),
       suffered: impact[0], gained: impact[1], better: advice[0], worse: advice[1],
       pending: travelling ? 'O que o bando fez aqui ainda está chegando a quem não estava.' : ''
@@ -8186,7 +8324,7 @@
   /** Atos sem testemunha podem vir à tona: sorteio diário pela semente, enquanto o caso é recente. */
   function stepHiddenDeeds(day) {
     return ensureLiving().deeds
-      .filter(d => d.knownDay === null && day > d.day && day - d.day <= DEED_DISCOVERY.maxDays
+      .filter(d => d.knownDay === null && d.proof && day > d.day && day - d.day <= DEED_DISCOVERY.maxDays
         && npcHash32('descoberta|' + livingSeed() + '|' + d.id + '|' + day) % 100 < DEED_DISCOVERY.dailyPct)
       .map(d => discoverDeed(d.id).deed).filter(Boolean);
   }
@@ -8655,7 +8793,7 @@
   }
 
   /**
-   * O cais viu o capitão cair (ou fugir, que custa menos): o cartaz perde fameLossPct, sem passar de quem é do bando para baixo nem do
+   * O cais viu o capitão cair (ou fugir, que custa menos): o cartaz perde fameLossPct, sem passar do
    * limiar de quem já é da Pior Geração. Sem cartaz ainda, esquece-se um feito guardado.
    * @returns {{from: number, to: number}|null}
    */
@@ -8664,10 +8802,9 @@
     const cp = captainPoster(L);
     if (!cp) { L.pendingFeats = Math.max(0, L.pendingFeats - 1); return null; }
     if (cp.estado !== 'ativo') return null;
-    const top = posterList(L).filter(p => p !== cp && String(p.alvo).startsWith('crew:')).reduce((m, p) => Math.max(m, Number(p.valor) || 0), 0);
     const a = arcsState();
     const named = Boolean(a && a.supernovas && a.supernovas.some(s => s.alvo === cp.alvo));
-    const least = Math.max(BOUNTY_BANDS.E[0], top * DEED_TUNING.captainOverMember, named ? ARC_TUNING.SUPERNOVA_THRESHOLD : 0);
+    const least = Math.max(BOUNTY_BANDS.E[0], named ? ARC_TUNING.SUPERNOVA_THRESHOLD : 0);
     const cut = floorBounty(cp.valor * (1 - (fled ? COMBAT_ROUND.flee : COMBAT_FLOW.defeat).fameLossPct / 100));
     const from = cp.valor;
     // O piso não pode cair no arredondamento.
@@ -8717,15 +8854,14 @@
       out.raised.push(cp.id);
       publishNews(Object.assign({}, base, { tipo: 'recompensa-sobe', valor: cp.valor, cartazes: [cp.id], envolvidos: ['crew:capitao'], verdade: deed.verdade, fields: playerNewsFields(deed.region, deed.island) }));
     }
-    // Membro que fez o feito ganha cartaz próprio, sempre abaixo do capitão (capitão ≥ 1,1 × membro).
+    // Membro que fez o feito ganha cartaz próprio, pelo que ele fez: pode passar o do capitão.
     const member = deed.memberId ? (state.crew || []).find(c => c && c.id === deed.memberId) : null;
     if (member) {
       const alvo = 'crew:' + member.id;
-      const own = arcsPosterCeiling(alvo);
-      const ceiling = Math.min(cp.valor / DEED_TUNING.captainOverMember, own === null ? Infinity : own);
+      const ceiling = arcsPosterCeiling(alvo);
       const mp = posterList(L).find(p => p.alvo === alvo);
       if (!mp) {
-        const val = floorBounty(Math.min(ceiling, bountyAfterPoster(0, rank, rnd())));
+        const val = floorBounty(Math.min(ceiling === null ? Infinity : ceiling, bountyAfterPoster(0, rank, rnd())));
         if (val > 0) {
           const np = issuePoster(alvo, member.name, val, rank, deed.region, day, tx);
           out.issued.push(np.id);
@@ -8760,7 +8896,8 @@
         if (soc && soc.ok) propagateRumor(soc.record.id);
       }
       if (!Array.isArray(state.rumors)) state.rumors = [];
-      state.rumors.unshift({ day, source: 'Cais de ' + deed.island, trueVersion: deed.verdade, spreadVersion: pro50DistortRumor(deed.verdade, 1), state: 'fresco', region: deed.region, deliveryDay: day, deedId: deed.id });
+      const told = deed.discovered ? deed.verdade + ' ' + deed.proof : deed.verdade;
+      state.rumors.unshift({ day, source: 'Cais de ' + deed.island, trueVersion: told, spreadVersion: pro50DistortRumor(told, 1), state: 'fresco', region: deed.region, deliveryDay: day, deedId: deed.id });
       if (state.rumors.length > 30) state.rumors.length = 30;
       deed.witnesses = npcWitnessDeed(deed, def, day);
       if (deed.code) writeIslandNote(L, deed.code, { day, text: deed.verdade, ref: deed.kind, by: 'bando' });
@@ -8805,7 +8942,7 @@
       id: 'ATO-' + String(L.deedSeq).padStart(4, '0'), key, day, kind: p.kind, code, region, island,
       rank: deedRankIn(p.rank || 'D', region), witnessed: p.witnessed !== false, knownDay: null,
       oficial: p.oficial || null, numero: p.numero || null, memberId: member ? member.id : null, memberName: member ? member.name : null,
-      verdade: p.verdade ? String(p.verdade) : cap(fillNewsTemplate(def.verdade, fields)), news: []
+      verdade: p.verdade ? String(p.verdade) : cap(fillNewsTemplate(def.verdade, fields)), news: [], proof: p.witnessed === false && p.proof ? String(p.proof) : null
     };
     L.deeds.unshift(deed);
     if (L.deeds.length > 80) L.deeds.length = 80;
@@ -8816,20 +8953,25 @@
 
   /**
    * Ato do bando do jogador (faccoes-e-bandos 13.2; jornal 3.1). Só conta o que alguém viu: sem
-   * testemunha o ato fica guardado até discoverDeed. Roda na transação de quem chama (ou abre a sua).
-   * @param {object} input {kind, code?, region?, island?, rank?, oficial?, numero?, memberId?, witnessed?, key?, verdade?}
+   * testemunha o ato fica guardado, e só uma prova (`proof`) o traz à tona. Roda na transação de quem chama (ou abre a sua).
+   * @param {object} input {kind, code?, region?, island?, rank?, oficial?, numero?, memberId?, witnessed?, proof?, key?, verdade?}
    */
   function recordDeed(input) {
     const p = input || {};
     return runTx('Ato do bando: ' + p.kind, ['UVP_LIVING_WORLD', 'UVP_SOCIAL_MEMORY', 'UVP_ECON_ENGINE'], (tx) => recordDeedBody(p, tx));
   }
 
-  /** Alguém descobriu um ato sem testemunha: daqui em diante ele corre como se tivesse sido visto. */
-  function discoverDeed(deedId) {
+  /**
+   * Alguém achou a prova de um ato sem testemunha: daqui em diante ele corre como se tivesse sido visto. Sem prova
+   * (a que o ato deixou ou uma nova), ninguém leva culpa.
+   */
+  function discoverDeed(deedId, proof) {
     return runTx('Ato descoberto: ' + deedId, ['UVP_LIVING_WORLD', 'UVP_SOCIAL_MEMORY', 'UVP_ECON_ENGINE'], (tx) => {
       const deed = ensureLiving().deeds.find(d => d.id === deedId);
       if (!deed) return { ok: false, msg: 'Ato não encontrado.' };
       if (deed.knownDay !== null) return { ok: true, already: true, deed };
+      deed.proof = deed.proof || (proof ? String(proof) : null);
+      if (!deed.proof) return { ok: false, code: 'NO_PROOF', msg: 'Sem prova, o ato continua sem dono.' };
       deed.discovered = true;
       deedBecomesKnown(deed, tx);
       return { ok: true, deed };
@@ -8907,9 +9049,12 @@
     const kind = who.side === 'marinha' ? (p.naval ? 'afundar-navio-marinha' : 'vitoria-marinha') : who.side === 'civil' ? 'ataque-civis' : 'briga';
     const v = ensureState();
     const atSea = Boolean(v && v.voyage && v.voyage.active);
-    // Quem cai e sobrevive conta; morte no mar aberto, sem ninguém por perto, fica guardada.
-    const witnessed = p.witnessed !== undefined ? Boolean(p.witnessed) : !(p.lethal && atSea);
-    return recordDeedBody({ kind, rank: defRank, oficial: who.name, witnessed, key: String(defId).toUpperCase(), memberId: p.memberId || null }, tx);
+    // Quem cai e sobrevive conta, e marinheiro de mercante também. Morte no mar aberto, sem ninguém por perto, fica
+    // guardada: só vira culpa se sobrou prova.
+    const witnessed = p.witnessed !== undefined ? Boolean(p.witnessed) : !(p.lethal && atSea) || raidWith(defId);
+    const rnd = npcRng('prova-no-mar|' + livingSeed() + '|' + defId + '|' + livingDay());
+    const proof = !witnessed && rnd() * 100 < DEED_DISCOVERY.seaProofPct ? pickOne(DEED_DISCOVERY.seaProofs, rnd) : null;
+    return recordDeedBody({ kind, rank: defRank, oficial: who.name, witnessed, proof, key: String(defId).toUpperCase(), memberId: p.memberId || null }, tx);
   }
 
   /** Visão do jornal e dos cartazes para painel e narrador (etapa 6). */
@@ -9036,6 +9181,7 @@
     if (!v.arc1 || v.arc1.status !== 'concluido') return 'arco 1';
     if (v.arcs && v.arcs.phase) return 'arco em cena';
     if (v.voyage && v.voyage.active) return 'no mar';
+    if (L.prison) return 'preso';
     const poster = captainPoster(L);
     if (!poster || poster.estado !== 'ativo') return 'sem cartaz';
     // De cama depois de uma derrota: quem escondeu o capitão ainda esconde.
@@ -9043,7 +9189,7 @@
     const band = pursuitBandFor(playerTotalBounty());
     // O sossego conta da última chegada ou do primeiro dia do cartaz: a notícia leva tempo para virar gente.
     const since = Math.max(Number(L.pursuit.lastDay) || 0, Number(poster.diaEmissao) || 0);
-    return !band || day - since < band.gapDays ? 'sossego' : null;
+    return !band || (day - since < band.gapDays && !raidAlarm(L, day, weatherHere().region)) ? 'sossego' : null;
   }
 
   /**
@@ -9061,7 +9207,9 @@
       const total = playerTotalBounty();
       const here = encounterPressureHere();
       const rnd = npcRng(npcHash32(livingSeed() + '|perseguicao|' + day + '|' + sceneNumber));
-      const pick = pursuitPick({ total, heat: here.heat, hunt: here.hunt, present: presenceIn(here.region).map(p => p.id), part: dayPartOf(UVP_CLOCK.getMinute()).id }, rnd(), rnd());
+      const alarm = raidAlarm(L, day, here.region);
+      const pick = pursuitPick({ total, extraPct: alarm ? RAID_RULES.alarmPct : 0, heat: here.heat, hunt: here.hunt, present: presenceIn(here.region).map(p => p.id), part: dayPartOf(UVP_CLOCK.getMinute()).id,
+        welcome: ISLAND_WELCOME[islandPosture(islandReputation(state.islandCode)).posture].pursuitMult }, rnd(), rnd());
       if (!pick) return { ok: true, arrival: null };
       const made = window.UVP_PROCEDURAL_ENGINE.generateLocalNpc({ salt: 'cartaz-' + sceneNumber, forceKind: 'combatente', classId: 'combatente', rankMin: pick.band.ranks[0], rankMax: pick.band.ranks[1] });
       // Lugar sem porto para chegar: hoje ninguém alcança.
@@ -9069,6 +9217,7 @@
       const npc = made.npc;
       npc.role = pursuerRole(pick.facId, npc.rank, npc.gender);
       npcHistory(npc, day, 'Chegou atrás do cartaz do capitão.');
+      if (alarm) L.alarm = null;
       L.pursuit = { lastDay: day, count: L.pursuit.count + 1, facId: pick.facId, npcId: npc.id };
       tx.queueEvent('BOUNTY_PURSUIT_ARRIVED', { npcId: npc.id, facId: pick.facId, rank: npc.rank, total, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
       const vit = window.UVP_COMBAT_RESOLVER.getActorVitals(npc.id);
@@ -9253,7 +9402,7 @@
       const target = crewActors().find(c => c.id === order.crewId);
       if (choice === 'avisar') {
         closeWarlordOrder();
-        recordDeedBody({ kind: 'avisar-procurado', oficial: 'o ' + order.ref, key: 'ordem-' + order.n, rank: 'A', witnessed: false }, tx);
+        recordDeedBody({ kind: 'avisar-procurado', oficial: 'o ' + order.ref, key: 'ordem-' + order.n, rank: 'A', witnessed: false, proof: DEED_DISCOVERY.warnedProof }, tx);
         return { ok: true, choice, prose: def.after, note: 'Ordem dada como cumprida. Se alguém descobrir a verdade, o pacto acaba.' };
       }
       const mine = warlordForce();
@@ -9428,10 +9577,559 @@
     const arcs = arcsDaily(day, tx);
     // Atos do bando que as facções souberam hoje (nota e cartaz) e, por último, a edição do dia.
     stepHiddenDeeds(day);
-    stepPromises(day);
+    stepPromises(day, tx);
+    stepDebts(day, tx);
+    stepMourning(day);
     const deeds = processDeedEffects(day, tx);
     const edition = deliverEdition(day, tx);
     return { weather, factions, cultures, auctionsSold, crews600, arcs, deeds, edition };
+  }
+
+  // ---------------------------------------------------------------------------
+  // CONSEQUÊNCIAS (ADR 0021): dívida, inimigo por palavra quebrada, saque no mar, prisão, perda do navio e luto.
+  // Estado em enginesV6.living: collect, grudges, raid, alarm, prison, lostShip, bigDefeatDay, fallen, mourning.
+  // ---------------------------------------------------------------------------
+
+  /** Cria um lutador para esta história e põe o ofício dele. null = ninguém aparece neste lugar. */
+  function hireFighter(salt, ranks, role, extra) {
+    const made = window.UVP_PROCEDURAL_ENGINE.generateLocalNpc(Object.assign({ salt, forceKind: 'combatente', classId: 'combatente', rankMin: ranks[0], rankMax: ranks[ranks.length - 1] }, extra));
+    if (!made || !made.ok || !made.npc) return null;
+    made.npc.role = typeof role === 'function' ? role(made.npc) : role;
+    return made.npc;
+  }
+
+  /** Alguém passa a ser inimigo do capitão, com motivo. */
+  function makeEnemy(npcId, why, tx) {
+    const rec = findKnownNpc(npcId);
+    if (!rec || rec.status === 'rumor' || npcIsDead(rec.id)) return null;
+    const from = rec.relation;
+    rec.relationScore = Math.min(DEBT_RULES.enemyScore, clampNpcRelation(rec.relationScore));
+    rec.relation = npcRelationLabel(rec.relationScore);
+    npcHistory(rec, livingDay(), why);
+    if (tx) tx.queueEvent('NPC_RELATION_CHANGED', { npcId: rec.id, from, to: rec.relation, score: rec.relationScore }, { sourceEngine: 'UVP_NPC_ENGINE' });
+    return rec;
+  }
+
+  // ---- Dívidas ----
+
+  function openDebts() { return (Array.isArray(state.debts) ? state.debts : []).filter(d => d && Number(d.amount) > 0); }
+  function debtOfCollector(foeId) {
+    const rec = findKnownNpc(foeId);
+    if (!rec) return null;
+    return openDebts().find(d => d.id && (d.id === rec.collects || (d.lenderId === rec.id && d.sent >= DEBT_RULES.collectorRanks.length))) || null;
+  }
+
+  /** Quem empresta nesta ilha: o mesmo de sempre, ou alguém novo. */
+  function lenderHere() {
+    const known = knownNpcs().find(n => n.lends && n.islandCode === state.islandCode && !npcIsDead(n.id));
+    if (known) return known;
+    const npc = hireFighter('agiota', DEBT_RULES.lenderRanks, 'Agiota');
+    if (npc) npc.lends = true;
+    return npc;
+  }
+
+  /** Dinheiro na hora, com gente que cobra. Uma dívida por pessoa, e no máximo maxOpen ao todo. */
+  function takeLoan() {
+    const blocked = playerGate('clandestine_loan');
+    if (blocked) return blocked;
+    if (openDebts().length >= DEBT_RULES.maxOpen) return { ok: false, msg: 'Ninguém empresta a quem já deve a tanta gente.' };
+    return runTx('Empréstimo clandestino', ['UVP_ECON_ENGINE', 'UVP_LIVING_WORLD', 'UVP_SOCIAL_MEMORY'], (tx) => {
+      const who = lenderHere();
+      if (!who) return { ok: false, msg: 'Hoje ninguém aqui tem dinheiro para emprestar.' };
+      if (openDebts().some(d => d.lenderId === who.id)) return { ok: false, msg: who.name + ' só empresta de novo depois de receber.' };
+      if (Number(who.relationScore) <= DEBT_RULES.enemyScore) return { ok: false, msg: who.name + ' não empresta mais nada ao capitão.' };
+      const day = livingDay();
+      const amount = DEBT_RULES.loan;
+      if (!Array.isArray(state.debts)) state.debts = [];
+      const debt = { id: 'DIVIDA-' + day + '-' + who.id, title: 'Dívida com ' + who.name, amount, principal: amount, day, dueDay: day + DEBT_RULES.dueDays, lenderId: who.id, lender: who.name, code: state.islandCode, sent: 0 };
+      state.meta.berries = (Number(state.meta.berries) || 0) + amount;
+      state.debts.push(debt);
+      if (state.reputationAxes) state.reputationAxes.streetCred += 1;
+      npcHistory(who, day, 'Emprestou dinheiro ao capitão.');
+      safeLedger('DÍVIDA', 'Empréstimo de ' + formatBerries(amount) + ' com ' + who.name + ' (juros de ' + DEBT_RULES.dailyPct + '% ao dia, prazo no dia ' + debt.dueDay + ').');
+      recordCauseSafe('CLANDESTINE_LOAN', 'Empréstimo clandestino (+' + formatBerries(amount) + ')', day, ['PLAYER', who.id], ['UVP_ECON_ENGINE']);
+      if (tx) tx.queueEvent('CLANDESTINE_LOAN_TAKEN', { amount }, { sourceEngine: 'UVP_ECON_ENGINE' });
+      return { ok: true, debt, lender: who.name };
+    });
+  }
+
+  /** Fecha a dívida: ninguém mais cobra, e o aviso de cobrança sai do quadro. */
+  function closeDebt(debt, how, tx) {
+    debt.amount = 0;
+    state.debts = openDebts();
+    if (!state.debts.length && Array.isArray(state.delayedConsequences)) state.delayedConsequences = state.delayedConsequences.filter(x => !x || x.autoKey !== 'debt-collector');
+    safeLedger('DÍVIDA', debt.title + ' fechada (' + how + ').');
+    if (tx) tx.queueEvent('DEBT_CLOSED', { debtId: String(debt.id || debt.title), how, day: livingDay() }, { sourceEngine: 'UVP_ECON_ENGINE' });
+  }
+
+  /** Paga o que a bolsa alcança. Em qualquer porto há quem leve o dinheiro. */
+  function payDebt(debtId) {
+    const blocked = playerGate('pay_debt');
+    if (blocked) return blocked;
+    const debt = openDebts().find(d => d.id === debtId);
+    if (!debt) return { ok: false, msg: 'Essa dívida não existe mais.' };
+    const paid = Math.min(debt.amount, Math.max(0, Number(state.meta.berries) || 0));
+    if (!paid) return { ok: false, msg: 'A bolsa está vazia.' };
+    return runTx('Pagamento de dívida', ['UVP_ECON_ENGINE', 'UVP_LIVING_WORLD'], (tx) => {
+      state.meta.berries -= paid;
+      debt.amount -= paid;
+      safeLedger('DÍVIDA', 'Pago a ' + (debt.lender || 'quem emprestou') + ': -' + formatBerries(paid) + '.');
+      if (tx) tx.queueEvent('DEBT_PAID', { debtId: String(debt.id), paid, left: debt.amount }, { sourceEngine: 'UVP_ECON_ENGINE' });
+      const closed = debt.amount <= 0;
+      if (closed) {
+        closeDebt(debt, 'paga', tx);
+        if (debt.lenderId && findKnownNpc(debt.lenderId) && !npcIsDead(debt.lenderId)) adjustNpcRelation(debt.lenderId, 1, 'O capitão pagou o que devia.');
+      }
+      return { ok: true, paid, closed, left: Math.max(0, debt.amount) };
+    });
+  }
+
+  /** Passo diário: dívida antiga ganha dono de papel, e dívida com quem morreu morre junto. */
+  function stepDebts(day, tx) {
+    openDebts().forEach((d, i) => {
+      if (!d.id) Object.assign(d, { id: 'DIVIDA-ANTIGA-' + day + '-' + i, principal: Number(d.principal) || d.amount, dueDay: day + DEBT_RULES.dueDays, lenderId: null, lender: d.lender || 'o balcão clandestino', sent: 0 });
+      if (d.lenderId && npcIsDead(d.lenderId)) {
+        arcsJournal(day, d.lender + ' morreu, e ninguém achou o caderno das dívidas.');
+        closeDebt(d, 'quem emprestou morreu', tx);
+      }
+    });
+  }
+
+  /**
+   * Alguém vem cobrar o que ficou para trás: a dívida vencida ou a palavra quebrada. Uma pessoa por vez, em terra.
+   * @returns {null|{kind: 'divida'|'palavra', npc: object, owner: string, self: boolean, amount: number, vitals: object}}
+   */
+  function collectorArrival(sceneNumber) {
+    const v = ensureState();
+    const L = ensureLiving();
+    const day = livingDay();
+    if (v.voyage.active || L.prison || (v.arcs && v.arcs.phase) || !state.islandCode) return null;
+    if ((state.injuries || []).some(i => i && i.cause === 'COMBAT_DEFEAT' && day - Number(i.startedDay) < COMBAT_FLOW.defeat.bedDays)) return null;
+    if (day - (Number(L.collect.lastDay) || 0) < DEBT_RULES.collectEvery) return null;
+    const debt = openDebts().find(d => d.id && day > d.dueDay);
+    const grudge = debt ? null : L.grudges.find(g => !g.done && day >= g.day + DEBT_RULES.grudge.waitDays && !npcIsDead(g.npcId));
+    if (!debt && !grudge) return null;
+    return runTx('Quem vem cobrar', ['UVP_LIVING_WORLD', 'UVP_PROCEDURAL_ENGINE'], (tx) => {
+      const ownerId = debt ? debt.lenderId : grudge.npcId;
+      const owner = ownerId ? findKnownNpc(ownerId) : null;
+      const ownerName = debt ? debt.lender : grudge.name;
+      const turn = debt ? Number(debt.sent) || 0 : 0;
+      // Quem luta resolve a própria mágoa; quem emprestou só vem depois que os empregados falham.
+      const canCome = Boolean(owner) && owner.kind !== 'civil' && owner.ageGroup !== 'crianca' && !isBeaten(owner.id);
+      const self = canCome && (debt ? turn >= DEBT_RULES.collectorRanks.length : true);
+      const ranks = debt ? DEBT_RULES.collectorRanks[Math.min(turn, DEBT_RULES.collectorRanks.length - 1)] : DEBT_RULES.grudge.ranks;
+      const npc = self ? owner : hireFighter((debt ? 'cobranca-' : 'rancor-') + sceneNumber, ranks, (n) => (debt ? (n.gender === 'f' ? 'Cobradora' : 'Cobrador') : (n.gender === 'f' ? 'Contratada' : 'Contratado')) + ' de ' + ownerName);
+      if (!npc) return { ok: true, arrival: null };
+      if (self) {
+        const isl = atlasIsland(state.islandCode);
+        Object.assign(npc, { islandCode: isl.code, island: isl.name, sea: isl.sea });
+      }
+      if (Number(npc.relationScore) > -1) { npc.relationScore = -1; npc.relation = npcRelationLabel(-1); }
+      if (debt) { npc.collects = debt.id; debt.sent = turn + 1; } else grudge.done = true;
+      L.collect.lastDay = day;
+      npcHistory(npc, day, debt ? 'Veio cobrar a dívida do capitão.' : 'Veio cobrar a palavra que o capitão quebrou.');
+      if (tx) tx.queueEvent('COLLECTOR_ARRIVED', { npcId: npc.id, kind: debt ? 'divida' : 'palavra', owner: String(ownerName), day }, { sourceEngine: 'UVP_LIVING_WORLD' });
+      const vit = getActorVitals(npc.id);
+      return { ok: true, arrival: { kind: debt ? 'divida' : 'palavra', npc, owner: ownerName, self, amount: debt ? debt.amount : 0, vitals: { hp: vit.hp, maxHp: vit.maxHp } } };
+    }).arrival || null;
+  }
+
+  /** O que muda nas contas do bando quando a luta acaba: cobrança, saque e navio tomado. */
+  function settleFight(foeId, ended, foeRank, tx) {
+    const out = {};
+    const won = ['vitoria', 'rendicao', 'fuga_inimigo', 'objetivo'].includes(ended);
+    const debt = debtOfCollector(foeId);
+    if (debt && ended === 'acordo') { closeDebt(debt, 'paga a quem veio cobrar', tx); out.debt = 'paga'; }
+    if (debt && won) {
+      if (debt.lenderId === String(foeId)) {
+        makeEnemy(debt.lenderId, 'Perdeu para o capitão o dinheiro que tinha emprestado.', tx);
+        closeDebt(debt, 'quem emprestou perdeu a briga', tx);
+        out.debt = 'perdoada';
+      } else {
+        if (debt.lenderId && findKnownNpc(debt.lenderId) && !npcIsDead(debt.lenderId)) adjustNpcRelation(debt.lenderId, -2, 'O capitão bateu em quem foi cobrar.');
+        out.debt = 'continua';
+      }
+      out.lender = debt.lender;
+    }
+    const L = ensureLiving();
+    if (L.raid && L.raid.npcId === String(foeId)) out.raid = settleRaid(L, won, foeRank, tx);
+    if (won && L.lostShip && L.lostShip.byId === String(foeId)) out.ship = recoverShip(L, tx);
+    if (isDuel(foeId)) out.duel = settleDuel(foeId, ended, tx);
+    if (challengeWith(foeId)) L.duel = null;
+    return out;
+  }
+
+  // ---- Duelo com o rival e luta por assento ----
+
+  /** Luta com as duas partes de acordo: 'rival' (só os capitães) ou 'assento' (tudo vale). */
+  function challengeWith(foeId) {
+    const d = ensureLiving().duel;
+    return d && String(d.npcId).toUpperCase() === String(foeId || '').toUpperCase() && livingDay() - d.day <= DUEL_RULES.openDays ? d : null;
+  }
+  function isDuel(foeId) { const d = challengeWith(foeId); return Boolean(d && d.kind === 'rival'); }
+
+  function openChallenge(npc, kind) {
+    ensureLiving().duel = { npcId: npc.id, kind, day: livingDay() };
+    const vit = getActorVitals(npc.id);
+    return { ok: true, npc, vitals: { hp: vit.hp, maxHp: vit.maxHp } };
+  }
+
+  /** Ficar até o fim, ganhando ou perdendo, honra o duelo; correr ou pagar para parar, não. */
+  function settleDuel(foeId, ended, tx) {
+    const rc = state.rivalCrew;
+    if (!rc) return null;
+    const actId = ['recuo', 'acordo'].includes(ended) ? 'fugirDuelo' : 'honrarDuelo';
+    const step = rivalRelationStep({ state: rc.estado, score: rc.nota }, actId);
+    if (!step.ok) return null;
+    const how = { vitoria: 'venceu de pé', rendicao: 'parou quando o outro largou a arma', fuga_inimigo: 'ficou, e o outro não', derrota: 'caiu lutando', recuo: 'deu as costas', acordo: 'pagou para acabar' }[ended] || 'lutou até o fim';
+    const r = arc1RivalStep(rc, actId, step, how, tx);
+    return { honored: actId === 'honrarDuelo', won: ['vitoria', 'rendicao', 'fuga_inimigo'].includes(ended), name: rc.captainName, estado: r.estado, nota: r.nota, allied: r.allied, declared: r.declared };
+  }
+
+  /** Onde vive o dono de um assento: uma ilha do mar dele, pela semente. */
+  function seatHome(kind, seat) {
+    const region = kind === 'yonkou' || /^Novo Mundo/.test(String(seat.base)) ? 'Novo Mundo' : 'Grand Line';
+    const pool = baseIslandsOfRegion(region).filter(i => !i.rumorOnly && i.code !== 'GL-001');
+    return pool[npcHash32('assento|' + livingSeed() + '|' + kind + '|' + seat.seat) % pool.length];
+  }
+
+  /** O dono de assento que está nesta ilha e aceita desafio hoje. Só leitura. */
+  function seatHere() {
+    if (!inPort() || jailView()) return null;
+    const seats = (playerEmperorSeat() ? [] : (state.yonkou || []).map(s => ({ kind: 'yonkou', s }))).concat((state.shichibukai || []).map(s => ({ kind: 'shichibukai', s })))
+      .filter(x => x.s.status === 'ativo' && x.s.origin !== 'Jogador');
+    for (const { kind, s } of seats) {
+      const name = String(s.name).split(' / ')[0];
+      const known = knownNpcs().find(n => n.name.toLowerCase() === name.toLowerCase());
+      if (known && (npcIsDead(known.id) || isBeaten(known.id))) continue;
+      if (seatHome(kind, s).code !== state.islandCode && !(known && known.status !== 'rumor' && known.islandCode === state.islandCode)) continue;
+      return { kind, seat: s.seat, name, tier: s.tier, title: SEAT_CHALLENGE[kind].title, risco: SEAT_CHALLENGE[kind].risco, npcId: known ? known.id : null };
+    }
+    return null;
+  }
+
+  /** O capitão desafia o dono do assento, frente a frente. Vencer mexe no assento (seatFromDefeat); perder custa inteiro. */
+  function challengeSeat() {
+    const blocked = playerGate('warlord_challenge');
+    if (blocked) return blocked;
+    const s = seatHere();
+    if (!s) return { ok: false, msg: 'Ninguém com assento está nesta ilha.' };
+    return runTx('Desafio por assento', ['UVP_LIVING_WORLD', 'UVP_NPC_ENGINE'], (tx) => {
+      const isl = islandByCode(state.islandCode);
+      const at = { island: isl.name, islandCode: isl.code, sea: isl.sea, memoryNote: 'Dono de assento, desafiado em ' + isl.name + '.' };
+      const bank = NPC_BANK.find(e => e.name.toLowerCase() === s.name.toLowerCase());
+      let who = s.npcId || (bank ? bank.id : null);
+      if (!who) {
+        const gender = SEAT_CHALLENGE.women.includes(s.name) ? 'f' : 'm';
+        who = Object.assign(rollProceduralNpc(npcRng('assento-quem|' + livingSeed() + '|' + s.kind + s.seat), { place: regionOfPlace(isl), forceKind: 'combatente', classId: 'capitao', gender, ageGroup: 'adulto', rankMin: s.tier, rankMax: s.tier }), { name: s.name, gender });
+        at.id = 'ASSENTO-' + (s.kind === 'yonkou' ? 'IMP' : 'COR') + '-' + s.seat;
+      }
+      const known = s.npcId ? findKnownNpc(s.npcId) : null;
+      const met = known && known.status !== 'rumor' ? { ok: true, npc: known } : meetNpc(who, at);
+      if (!met || !met.ok) return met || { ok: false, msg: s.name + ' não recebe ninguém hoje.' };
+      Object.assign(met.npc, { island: isl.name, islandCode: isl.code, role: s.title });
+      if (tx) tx.queueEvent('SEAT_CHALLENGED', { kind: s.kind, seat: s.seat, npcId: met.npc.id, day: livingDay() }, { sourceEngine: 'UVP_LIVING_WORLD' });
+      return Object.assign(openChallenge(met.npc, 'assento'), { seat: s });
+    });
+  }
+
+  // ---- Saque de navio mercante ----
+
+  /** O mercante que cruza a rota hoje, sorteado pela semente e pelo dia. Só leitura; null = mar vazio. */
+  function merchantAhead() {
+    const v = ensureState();
+    const vg = v.voyage.active;
+    const L = ensureLiving();
+    if (!vg || vg.passage || !hasOwnShip() || (L.raid && L.raid.day === livingDay()) || Number(vg.daysRemaining) <= 0) return null;
+    const rnd = npcRng('mercante|' + livingSeed() + '|' + livingDay() + '|' + (vg.toCode || vg.toLocId));
+    if (rnd() * 100 >= RAID_RULES.sightPct) return null;
+    const homes = [vg.fromCode || vg.fromLocId, vg.toCode || vg.toLocId].map(islandByCode).filter(i => i && !i.rumorOnly && i.islandType !== 'sem_lei');
+    if (!homes.length) return null;
+    const home = pickOne(homes, rnd);
+    const region = voyageRegionNow(vg);
+    return { name: pickOne(RAID_RULES.names, rnd), homeCode: home.code, homeName: home.name, region, guard: RAID_RULES.guard[region] || RAID_RULES.guard.calmo };
+  }
+
+  /** O capitão manda abordar. O nome já fica sujo aqui: os marinheiros viram a bandeira, com ou sem carga na mão. */
+  function raidMerchant(sceneNumber) {
+    const blocked = playerGate('raid_merchant');
+    if (blocked) return blocked;
+    const m = merchantAhead();
+    if (!m) return { ok: false, msg: 'Não há mercante à vista.' };
+    return runTx('Saque de mercante', ['UVP_LIVING_WORLD', 'UVP_PROCEDURAL_ENGINE', 'UVP_VOYAGE_ENGINE'], (tx) => {
+      const npc = hireFighter('mercante-' + sceneNumber, m.guard, 'Chefe da escolta do ' + m.name, { allowAtSea: true });
+      if (!npc) return { ok: false, msg: 'O mercante vira a vela e some na neblina.' };
+      const day = livingDay();
+      const L = ensureLiving();
+      Object.assign(npc, { islandCode: m.homeCode, island: m.homeName });
+      if (Number(npc.relationScore) > -2) { npc.relationScore = -2; npc.relation = npcRelationLabel(-2); }
+      L.raid = { npcId: npc.id, day, ship: m.name, homeCode: m.homeCode, homeName: m.homeName, region: m.region, open: true };
+      L.alarm = { day, region: m.region };
+      recordDeedBody({ kind: 'saque-mercante', code: m.homeCode, region: m.region, rank: npc.rank, oficial: m.name, key: npc.id }, tx);
+      noteIslandStanding(m.homeCode, -RAID_RULES.homeLoss, 'O bando de ' + captainDisplayName() + ' atacou o ' + m.name + ', que levava carga daqui.', 'saque-mercante');
+      addRegionHeat('fac-mar', m.region, RAID_RULES.marineHeat);
+      if (state.reputationAxes) { state.reputationAxes.infamy = clamp((Number(state.reputationAxes.infamy) || 0) + 3, 0, 100); state.reputationAxes.honor = clamp((Number(state.reputationAxes.honor) || 0) - 4, 0, 100); }
+      safeLedger('SAQUE', 'Abordagem ao mercante ' + m.name + ', de ' + m.homeName + '.');
+      if (tx) tx.queueEvent('MERCHANT_RAIDED', { ship: m.name, home: m.homeCode, guardId: npc.id, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
+      const vit = getActorVitals(npc.id);
+      return { ok: true, npc, merchant: m, vitals: { hp: vit.hp, maxHp: vit.maxHp } };
+    });
+  }
+
+  function raidWith(foeId) { const L = ensureLiving(); return Boolean(L.raid && L.raid.open && String(L.raid.npcId).toUpperCase() === String(foeId || '').toUpperCase()); }
+
+  /** Fim da abordagem: quem vence leva o porão; quem perde ou foge leva só a fama. */
+  function settleRaid(L, won, foeRank, tx) {
+    const r = L.raid;
+    r.open = false;
+    if (!won) return { ship: r.ship, won: false, berries: 0, supplies: 0 };
+    const berries = Math.round(getScaledPrice(RAID_RULES.berries[foeRank] || RAID_RULES.berries.C, r.region) / 100) * 100;
+    const before = Number(state.meta.supplies) || 0;
+    state.meta.berries = (Number(state.meta.berries) || 0) + berries;
+    state.meta.supplies = clamp(before + RAID_RULES.supplies, 0, 100);
+    safeLedger('SAQUE', 'Carga do ' + r.ship + ': +' + formatBerries(berries) + '.');
+    if (tx) tx.queueEvent('MERCHANT_LOOTED', { ship: r.ship, berries, home: r.homeCode }, { sourceEngine: 'UVP_LIVING_WORLD' });
+    return { ship: r.ship, won: true, berries, supplies: state.meta.supplies - before };
+  }
+
+  /** A Marinha ainda procura de perto depois de um saque neste mar? */
+  function raidAlarm(L, day, region) { return Boolean(L.alarm && L.alarm.region === region && day - L.alarm.day <= RAID_RULES.alarmDays); }
+
+  // ---- Derrota grande: prisão, saque e perda do navio ----
+
+  /** O que esta derrota leva além do dinheiro (null = não foi grande, ou o bando já pagou uma há pouco). Só leitura. */
+  function bigDefeatKind(foeId, side, rnd) {
+    const B = COMBAT_FLOW.defeat.big;
+    const v = ensureState();
+    const L = ensureLiving();
+    const day = livingDay();
+    if (side === 'civil' || !v.arc1 || v.arc1.status !== 'concluido' || (v.arcs && v.arcs.phase)) return null;
+    if (L.prison || debtOfCollector(foeId) || day - (Number(L.bigDefeatDay) || -99) < B.restDays) return null;
+    const rankOfActor = (id) => rankIndex(actorRankFromScores(getActorAxes(id).scores));
+    const atSea = Boolean(v.voyage.active);
+    if (!(rankOfActor(foeId) > rankOfActor('PLAYER') || isPursuer(foeId) || atSea)) return null;
+    const poster = captainPoster(L);
+    const pct = B.pct[side] || B.pct.outro;
+    const roll = rnd() * 100;
+    // Sem cartaz ninguém paga pela cabeça do capitão; em alto-mar não há cadeia por perto.
+    const jail = !atSea && state.islandCode && (side === 'marinha' || (poster && poster.estado === 'ativo')) ? pct.prisao : 0;
+    const ship = hasOwnShip() ? pct.navio : 0;
+    const cargo = pct.saque;
+    return roll < jail ? 'prisao' : roll < jail + ship ? 'navio' : roll < jail + ship + cargo ? 'saque' : null;
+  }
+
+  function bigDefeat(kind, foeId, side, tx) {
+    const L = ensureLiving();
+    const day = livingDay();
+    L.bigDefeatDay = day;
+    const foeName = fighterName(foeId);
+    if (kind === 'prisao') return Object.assign({ kind }, jailCaptain(L, foeId, foeName, side, tx));
+    if (kind === 'navio') return Object.assign({ kind }, loseShip(L, foeId, foeName, side, tx));
+    const B = COMBAT_FLOW.defeat.big;
+    const before = Number(state.meta.supplies) || 0;
+    const berries = Math.round((Number(state.meta.berries) || 0) * B.purseLossPct / 100);
+    state.meta.supplies = Math.max(5, Math.round(before * (1 - B.cargoLossPct / 100)));
+    state.meta.berries -= berries;
+    safeLedger('SAQUE', foeName + ' levou a carga do bando: -' + (before - state.meta.supplies) + '% de mantimentos' + (berries ? ' e -' + formatBerries(berries) : '') + '.');
+    if (tx) tx.queueEvent('CARGO_LOOTED', { foeId: String(foeId), supplies: before - state.meta.supplies, berries, day }, { sourceEngine: 'UVP_COMBAT_RESOLVER' });
+    return { kind, supplies: before - state.meta.supplies, berries };
+  }
+
+  /** O navio fica com quem venceu. No mar, um pesqueiro recolhe o bando, que segue de carona, no trabalho. */
+  function loseShip(L, foeId, foeName, side, tx) {
+    const v = ensureState();
+    const name = shipDisplayName();
+    L.lostShip = { name, hull: Number(state.meta.hull) || SHIP_RULES.boughtHull, byId: String(foeId), byName: foeName, day: livingDay(), how: side === 'marinha' ? 'apreendido' : 'tomado' };
+    state.meta.shipName = '';
+    if (voyageNav().coated) voyageNav().coated = false;
+    const vg = v.voyage.active;
+    if (vg) Object.assign(vg, { passage: { work: true, price: 0 }, waterPerDay: 0, foodPerDay: 0 });
+    safeLedger('NAVIO', name + ' ' + L.lostShip.how + ' por ' + foeName + '.');
+    recordCauseSafe('SHIP_LOST', name + ' ' + L.lostShip.how + ' por ' + foeName, livingDay(), ['PLAYER', String(foeId)], ['UVP_VOYAGE_ENGINE']);
+    if (tx) tx.queueEvent('SHIP_LOST', { name, foeId: String(foeId), how: L.lostShip.how, atSea: Boolean(vg) }, { sourceEngine: 'UVP_VOYAGE_ENGINE' });
+    return { ship: name, how: L.lostShip.how, atSea: Boolean(vg) };
+  }
+
+  /** Vencer quem levou o navio traz o navio de volta. Quem já tem outro vende o antigo no porto. */
+  function recoverShip(L, tx) {
+    const s = L.lostShip;
+    L.lostShip = null;
+    if (hasOwnShip()) {
+      const berries = Math.round(SHIP_RULES.boatPrice / 2);
+      state.meta.berries = (Number(state.meta.berries) || 0) + berries;
+      safeLedger('NAVIO', s.name + ' voltou e foi vendido: +' + formatBerries(berries) + '.');
+      return { name: s.name, sold: berries };
+    }
+    state.meta.shipName = s.name;
+    ensureState().craft.wear.hull = s.hull;
+    safeLedger('NAVIO', s.name + ' voltou para o bando.');
+    if (tx) tx.queueEvent('SHIP_GAINED', { name: s.name, how: 'recuperado', hull: s.hull }, { sourceEngine: 'UVP_VOYAGE_ENGINE' });
+    return { name: s.name, sold: 0 };
+  }
+
+  function jailCaptain(L, foeId, foeName, side, tx) {
+    const day = livingDay();
+    const poster = captainPoster(L);
+    const wanted = Boolean(poster && poster.estado === 'ativo');
+    const R = JAIL_RULES;
+    const fine = Math.round(Math.max(getScaledPrice(R.fine.minBerries, weatherHere().region), wanted ? Number(poster.valor) * R.fine.posterPct / 100 : 0) / 100) * 100;
+    const isl = islandByCode(state.islandCode);
+    L.prison = { side, code: state.islandCode, place: isl ? isl.name : state.meta.location, byId: String(foeId), byName: foeName, sinceDay: day, plan: 0, need: R.planDays[side] || R.planDays.marinha, fine, wanted };
+    if (wanted) setPosterState('crew:capitao', 'capturado');
+    recordCauseSafe('CAPTAIN_JAILED', captainDisplayName() + ' foi preso em ' + L.prison.place, day, ['PLAYER', String(foeId)], ['UVP_LIVING_WORLD']);
+    if (tx) tx.queueEvent('CAPTAIN_JAILED', { foeId: String(foeId), code: L.prison.code, fine, day }, { sourceEngine: 'UVP_LIVING_WORLD' });
+    return { place: L.prison.place, fine };
+  }
+
+  /** A cela agora, para a cena e para as telas. null = o capitão está livre. Só leitura. */
+  function jailView() {
+    const v = state && state.enginesV6;
+    const p = v && v.living && v.living.prison;
+    if (!p) return null;
+    const crew = arcsFreeCrew().filter(m => memberWeight(m) > 0).length;
+    return Object.assign({}, p, {
+      days: livingDay() - p.sinceDay, ready: p.plan >= p.need, canPay: (Number(state.meta.berries) || 0) >= p.fine, crew,
+      crewIn: crew >= JAIL_RULES.crewMin ? Math.max(0, p.sinceDay + JAIL_RULES.crewDays - livingDay()) : null,
+      freeIn: p.wanted ? null : Math.max(0, p.sinceDay + JAIL_RULES.sentenceDays - livingDay())
+    });
+  }
+
+  function leaveJail(how, tx) {
+    const L = ensureLiving();
+    const p = L.prison;
+    L.prison = null;
+    if (p.wanted && captainPoster(L)) setPosterState('crew:capitao', 'ativo');
+    if (how === 'fuga' || how === 'resgate') recordDeedBody({ kind: 'fuga-prisao', oficial: p.byName, rank: 'C', key: 'cela-' + p.sinceDay }, tx);
+    safeLedger('PRISÃO', captainDisplayName() + ' saiu da cela em ' + p.place + ' (' + how + ').');
+    recordCauseSafe('CAPTAIN_FREED', captainDisplayName() + ' saiu da cela: ' + how, livingDay(), ['PLAYER'], ['UVP_LIVING_WORLD']);
+    if (tx) tx.queueEvent('CAPTAIN_FREED', { how, code: p.code, days: livingDay() - p.sinceDay }, { sourceEngine: 'UVP_LIVING_WORLD' });
+  }
+
+  /** O que o capitão faz na cela: 'plano' (um dia estudando a fuga), 'fugir', 'esperar' ou 'pagar'. */
+  function jailAct(choice) {
+    const blocked = playerGate('jail_act');
+    if (blocked) return blocked;
+    const now = jailView();
+    if (!['plano', 'fugir', 'esperar', 'pagar'].includes(choice)) return { ok: false, msg: 'Isso não abre a porta.' };
+    if (choice === 'fugir' && !now.ready) return { ok: false, msg: 'Ainda falta entender a rotina da guarda.' };
+    if (choice === 'pagar' && !now.canPay) return { ok: false, msg: 'O carcereiro quer ' + formatBerries(now.fine) + ', e a bolsa tem ' + formatBerries(state.meta.berries) + '.' };
+    return runTx('Na cela: ' + choice, ['UVP_LIVING_WORLD'], (tx) => {
+      const p = ensureLiving().prison;
+      if (choice === 'plano') { p.plan = Math.min(p.need, p.plan + 1); return { ok: true, choice, hours: 24, note: 'Plano de fuga: ' + p.plan + ' de ' + p.need + ' dias.' }; }
+      if (choice === 'esperar') return { ok: true, choice, hours: 24, note: 'Dia ' + (now.days + 1) + ' na cela.' };
+      if (choice === 'pagar') {
+        state.meta.berries -= p.fine;
+        leaveJail('pagamento', tx);
+        return { ok: true, choice, freed: true, hours: 2, note: 'Carcereiro pago: -' + formatBerries(p.fine) + '.' };
+      }
+      leaveJail('fuga', tx);
+      return { ok: true, choice, freed: true, hours: 4, note: 'Fuga da cela em ' + p.place + '. A Marinha sabe quem saiu.' };
+    });
+  }
+
+  /** O que acontece com quem está preso enquanto o dia passa: o bando vem, a pena acaba, ou a crise da ilha abre tudo. */
+  function jailTick(tx) {
+    const p = jailView();
+    if (!p) return null;
+    const v = ensureState();
+    if (v.arcs && v.arcs.phase) { leaveJail('confusão', tx); return { how: 'confusao', place: p.place }; }
+    if (p.freeIn === 0) { leaveJail('pena cumprida', tx); return { how: 'pena', place: p.place }; }
+    if (p.crewIn === 0) {
+      const team = arcsFreeCrew().filter(m => memberWeight(m) > 0);
+      const hurt = pickOne(team, npcRng('resgate-capitao|' + livingSeed() + '|' + p.sinceDay));
+      const w = addInjury(hurt.name, 'Corte no resgate', { part: 'braço', severity: 'moderada', days: 5, cause: 'COMBAT_CREW_HIT' });
+      leaveJail('resgate', tx);
+      return { how: 'resgate', place: p.place, hurt: hurt.name, days: w.daysRemaining, crew: team.map(m => m.name) };
+    }
+    return null;
+  }
+
+  // ---- Morte de tripulante, funeral e luto (só com a opção ligada na criação) ----
+
+  function crewDeathOn() { return Boolean(state.meta && state.meta.crewDeath); }
+
+  /**
+   * Quem caiu com ferida grave e sem médico de pé corre risco de morte. O aviso vem na rodada em que a pessoa cai; a
+   * morte, só rodadas depois, ou se o capitão cair ou fugir com o aviso já dado.
+   */
+  function stepDying(fight, out, tx) {
+    if (!crewDeathOn()) return;
+    const medic = standingCrew(fight).some(m => (memberClass(m) || {}).classId === 'medico');
+    const risk = fight.dying;
+    if (!risk) {
+      if (out.ended || !out.wounded || !out.wounded.bad || medic) return;
+      fight.dying = { id: out.wounded.memberId, name: out.wounded.name, left: CREW_DEATH_RULES.rounds };
+      out.danger = { name: fight.dying.name, left: fight.dying.left, fresh: true };
+      return;
+    }
+    const taken = (out.fallen && out.fallen.taken) || (out.flight && out.flight.taken);
+    const safe = medic || out.saved || (taken && taken.id === risk.id) || (out.ended && !['derrota', 'recuo'].includes(out.ended));
+    if (safe) { fight.dying = null; if (!out.saved && !(taken && taken.id === risk.id)) out.saved = { name: risk.name, by: medic ? 'medico' : 'fim' }; return; }
+    risk.left -= 1;
+    if (!out.ended && risk.left > 0) { out.danger = { name: risk.name, left: risk.left, fresh: false }; return; }
+    fight.dying = null;
+    out.dead = buryLater(risk.id, fight.foeId, tx);
+  }
+
+  /** A pessoa morre: sai do bando, o cartaz fecha, e o bando entra em luto. */
+  function buryLater(memberId, foeId, tx) {
+    const R = CREW_DEATH_RULES;
+    const m = (state.crew || []).find(x => x && x.id === memberId);
+    if (!m) return null;
+    const L = ensureLiving();
+    const day = livingDay();
+    const foeName = fighterName(foeId);
+    const role = window.UVP_CREW_ENGINE.crewClassText(m);
+    const r = window.UVP_CAUSALITY_ENGINE.executeNpcDeath({ npcId: m.id, killerId: String(foeId), causeText: 'morreu na luta contra ' + foeName, worldDay: day, ownCrew: m.name });
+    if (!r || !r.ok) throw new Error((r && (r.error || r.msg)) || 'A morte não foi registrada.');
+    if (posterList(L).some(p => p.alvo === 'crew:' + m.id)) setPosterState('crew:' + m.id, 'morto');
+    state.crew = state.crew.filter(x => x !== m);
+    state.injuries = (state.injuries || []).filter(i => !i || i.target !== m.name);
+    L.fallen.unshift({ id: m.id, name: m.name, role, day, foe: foeName, place: state.meta.location || '', atSea: Boolean(ensureState().voyage.active), buriedDay: null });
+    L.mourning = { name: m.name, untilDay: day + R.mournDays };
+    const mood = state.crewMorale;
+    if (mood) { mood.morale = clamp((Number(mood.morale) || 0) - R.morale, 0, 100); mood.loyalty = clamp((Number(mood.loyalty) || 0) - R.loyalty, 0, 100); }
+    makeEnemy(foeId, 'Matou ' + m.name + ', do bando do capitão.', tx);
+    safeLedger('LUTO', m.name + ' morreu na luta contra ' + foeName + '.');
+    if (tx) tx.queueEvent('CREW_MEMBER_DIED', { memberId: m.id, name: m.name, foeId: String(foeId), day }, { sourceEngine: 'UVP_CREW_ENGINE' });
+    return { id: m.id, name: m.name, role };
+  }
+
+  /** Quem espera enterro e até quando dura o luto. Só leitura. */
+  function mourningView() {
+    const v = state && state.enginesV6;
+    const L = v && v.living;
+    if (!L || !Array.isArray(L.fallen) || !L.fallen.length) return { fallen: [], waiting: null, mourning: null };
+    return { fallen: L.fallen.slice(), waiting: L.fallen.find(f => !f.buriedDay) || null, mourning: L.mourning && L.mourning.untilDay >= livingDay() ? Object.assign({}, L.mourning) : null };
+  }
+
+  /** O bando enterra quem perdeu, em terra ou no mar. */
+  function crewFuneral() {
+    const blocked = playerGate('crew_funeral');
+    if (blocked) return blocked;
+    const who = mourningView().waiting;
+    if (!who) return { ok: false, msg: 'Não há ninguém para enterrar.' };
+    return runTx('Funeral de ' + who.name, ['UVP_CREW_ENGINE', 'UVP_LIVING_WORLD'], (tx) => {
+      const R = CREW_DEATH_RULES.funeral;
+      const rec = ensureLiving().fallen.find(f => f.id === who.id);
+      rec.buriedDay = livingDay();
+      rec.grave = ensureState().voyage.active ? 'no mar' : state.meta.location || '';
+      const mood = state.crewMorale;
+      if (mood) { mood.morale = clamp(Number(mood.morale) + R.morale, 0, 100); mood.loyalty = clamp(Number(mood.loyalty) + R.loyalty, 0, 100); }
+      arcsJournal(rec.buriedDay, 'O bando enterrou ' + rec.name + '.');
+      safeLedger('LUTO', 'Funeral de ' + rec.name + '.');
+      if (tx) tx.queueEvent('CREW_FUNERAL_HELD', { memberId: rec.id, name: rec.name, day: rec.buriedDay }, { sourceEngine: 'UVP_CREW_ENGINE' });
+      return { ok: true, name: rec.name, role: rec.role, atSea: rec.grave === 'no mar', morale: R.morale, loyalty: R.loyalty };
+    });
+  }
+
+  /** Passo diário do luto: corpo sem enterro pesa no bando. */
+  function stepMourning(day) {
+    const L = ensureLiving();
+    const U = CREW_DEATH_RULES.unburied;
+    const mood = state.crewMorale;
+    if (mood && L.fallen.some(f => !f.buriedDay && day - f.day > U.graceDays) && Number(mood.loyalty) > U.floor) mood.loyalty = Math.max(U.floor, Number(mood.loyalty) - U.loyalty);
+    if (L.mourning && L.mourning.untilDay < day) L.mourning = null;
   }
 
   window.UVP_LIVING_WORLD = Object.freeze({
@@ -9463,10 +10161,22 @@
     interveneInStep,
     encounterPressureHere,
     pursuitArrival,
+    collectorArrival,
+    takeLoan,
+    payDebt,
+    merchantAhead,
+    raidMerchant,
+    jailView,
+    jailAct,
+    jailTick: () => runTx('Dia na cela', ['UVP_LIVING_WORLD'], (tx) => ({ ok: true, freed: jailTick(tx) })).freed || null,
+    mourningView,
+    crewFuneral,
     islandHistory,
     noteIsland: (code, entry) => runTx('Histórico da ilha ' + code, ['UVP_LIVING_WORLD'], () => ({ ok: true, added: Boolean(islandByCode(code)) && writeIslandNote(ensureLiving(), code, Object.assign({ day: livingDay() }, entry)) }), { persist: false }),
     deliverPrisoner,
     warlordHere,
+    seatHere,
+    challengeSeat,
     answerWarlord,
     narratorSummary
   });
@@ -9612,8 +10322,8 @@
       phase: null, phaseDay: null, phaseScene: null, signsShown: 0, prep: [], milestones: {}, rootCauseId: null,
       victims: 0, saved: 0, lost: 0, savedIds: [], proofs: [], act: null, nickname: null, pendingThird: null, supernovas: null,
       captured: null, escape: null, mysteryId: null, catastropheEntryId: null, truth: { score: 0, used: {}, done: false },
-      siege: null, far: false, farDay: null, pathId: null, holds: 0, hidden: 0, shortSince: null, offSince: null, offSign: false, invites: 0,
-      converged: [], ports: [], lastSeedScene: 0, lastRecruitScene: 0, notes: [], log: []
+      siege: null, far: false, farDay: null, pathId: null, holds: 0, hidden: 0, offSince: null, offSign: false, inviteFeats: 0,
+      converged: [], ports: [], lastSeedScene: 0, notes: [], log: []
     };
     v.arcs = a;
     // Save que já tinha história: os atos conhecidos viram feitos e fatos, do mais velho ao mais novo.
@@ -9715,7 +10425,7 @@
       a.offSign = true;
       a.notes.push(ARC_OFFPATH_SIGNS[npcHash32(arcsSeed(a, 'sinal')) % ARC_OFFPATH_SIGNS.length]);
     }
-    if (gone < limit || !arcsCrewReady(a, day)) return;
+    if (gone < limit || !arcsCrewReady()) return;
     // Os arcos que o bando pulou passam sem ele.
     ['arc2', 'arc3', 'arc4'].forEach((id, i) => {
       if (a.current !== id) return;
@@ -9744,12 +10454,8 @@
     arcsSetPhase(a, 'longe');
   }
 
-  /** Três nomes a bordo, ou tempo demais esperando por eles: a história segue com quem houver. */
-  function arcsCrewReady(a, day) {
-    if (arcsFreeCrew().length + 1 >= ARC_TUNING.minCrewAlive) { a.shortSince = null; return true; }
-    if (!a.shortSince) a.shortSince = day;
-    return day - a.shortSince >= ARC_TUNING.shortCrewDays;
-  }
+  /** Os Supernovas do bando são sempre três: com menos gente a bordo, a história espera. */
+  function arcsCrewReady() { return arcsFreeCrew().length + 1 >= ARC_TUNING.minCrewAlive; }
 
   /** Um bando jovem por dia chega ao Paraíso com o cartaz que o jornal vai contar (arco 4). */
   function arcsConvergeOne(a, tx, quiet) {
@@ -9942,7 +10648,7 @@
     if (arc.status === 'concluido') return;
     if (!a.phase) {
       // Espera gente a bordo e uma ilha onde o mundo inteiro leia o jornal depois.
-      if (!isl || !arcsStageKind(a, isl, day) || !arcsCrewReady(a, day)) return;
+      if (!isl || !arcsStageKind(a, isl, day) || !arcsCrewReady()) return;
       arcsFillForClimax(a, isl, tx);
       arc.status = 'ativo';
       a.signsShown = 0;
@@ -10006,15 +10712,17 @@
   function arcs5Scene(a, sceneNumber, tx) {
     const t = arcsType(a);
     if (!a.phase) {
-      if (a.arcs.arc5.status !== 'esperando' || !arcsHere() || arcsFreeCrew().length + 1 >= ARC_TUNING.minCrewAlive) return;
-      if ((a.invites || 0) >= ARC_TUNING.recruitInvites) return; // o capitão já respondeu com o silêncio
-      if (candidatesHere().length || sceneNumber - a.lastRecruitScene < ARC_TUNING.recruitEveryScenes) return;
-      a.lastRecruitScene = sceneNumber;
+      if (a.arcs.arc5.status !== 'esperando' || !arcsHere() || arcsCrewReady() || candidatesHere().length) return;
+      // Ninguém pede vaga à toa: precisa haver cartaz na parede e um feito que ainda não era conhecido.
+      const L = ensureLiving();
+      const cp = captainPoster(L);
+      if (!cp || cp.estado !== 'ativo' || L.publicFeats <= (Number(a.inviteFeats) || 0)) return;
       const P = window.UVP_PROCEDURAL_ENGINE;
       let g = P.generateCrewCandidate({ classId: 'combatente', free: true, salt: 'arcos-' + sceneNumber });
       if (!g || !g.ok) g = P.generateCrewCandidate({ free: true, salt: 'arcos-b-' + sceneNumber });
-      if (g && g.ok && g.candidate) a.invites = (a.invites || 0) + 1;
-      if (g && g.ok && g.candidate) a.notes.push(g.candidate.name + ' leu o cartaz do capitão no mural e pergunta, sem rodeio, se ainda cabe gente no navio.');
+      if (!g || !g.ok || !g.candidate) return;
+      a.inviteFeats = L.publicFeats;
+      a.notes.push(g.candidate.name + ' leu o cartaz do capitão no mural e pergunta, sem rodeio, se ainda cabe gente no navio.');
       return;
     }
     if (a.phase === 'chegada') {
@@ -10052,7 +10760,8 @@
   /** C1, C2 e C8: acontece (com o bando lá ou longe), o jornal culpa o bando, e a verdade fica guardada como mistério. */
   function arcsCatastrophe(a, tx) {
     const day = livingDay();
-    if (!a.far && (!arcsCrewReady(a, day) || clashesWithStrawHat(a.stage.code, day, livingSeed()))) { arcsPostpone(a); return; }
+    if (a.far && !arcsCrewReady()) { a.farDay = day + 1; return; }
+    if (!a.far && (!arcsCrewReady() || clashesWithStrawHat(a.stage.code, day, livingSeed()))) { arcsPostpone(a); return; }
     const t = arcsType(a);
     const f = arcsFields(a);
     const c = a.conspirator;
@@ -10125,16 +10834,30 @@
     deed.deed.causeId = cause;
     arcsJournal(livingDay(), arcText(act.prose, f));
     arcsSetPhase(a, 'fuga');
-    const free = arcsFreeCrew().map(m => ({ id: m.id, classId: (memberClass(m) || {}).classId, rightHand: m.title === 'Braço direito' }));
-    const r = rankPublicDeeds(free, a.feats);
-    a.trio = { rightHand: r.rightHand ? r.rightHand.id : null, third: r.third ? r.third.id : null };
+    const r = rankPublicDeeds(arcsNameable(), a.feats);
+    a.trio = { first: r.first ? r.first.id : null, second: r.second ? r.second.id : null };
     a.pendingThird = r.tied.length ? r.tied.map(m => m.id) : null;
     if (!a.pendingThird) arcsDeclare(a, tx);
     return arcText(act.prose, f);
   }
 
-  /** Com um nome só no cartaz, a frase muda. */
-  function arcsPostersLine(n) { return n === 1 ? 'o cartaz' : n === 2 ? 'os dois cartazes' : 'os três cartazes'; }
+  /** Quem do bando pode ter o nome no cartaz: gente viva, solta ou presa. Preso também é procurado por outro crime. */
+  function arcsNameable() {
+    return (state.crew || []).filter(m => m && m.alive !== false && !npcIsDead(m.id))
+      .map(m => ({ id: m.id, classId: (memberClass(m) || {}).classId, rightHand: m.title === 'Braço direito' }));
+  }
+
+  /**
+   * Os dois tripulantes do cartaz, na hora de imprimir. Quem morreu entre o ato e o jornal dá a vaga ao próximo pelos
+   * feitos; se não sobrou ninguém, o Governo imprime o nome de quem morreu.
+   */
+  function arcsNamedPair(a) {
+    const alive = arcsNameable();
+    const kept = [a.trio.first, a.trio.second].filter(id => alive.some(m => m.id === id));
+    const r = rankPublicDeeds(alive.filter(m => !kept.includes(m.id)), a.feats);
+    const dead = ensureLiving().fallen.map(x => ({ id: x.id, name: x.name, role: x.role, dead: true }));
+    return kept.concat([r.first, r.second].filter(Boolean).map(m => m.id)).map(id => state.crew.find(m => m.id === id)).concat(dead).slice(0, 2);
+  }
 
   /**
    * Não responder: a crise espera, e o capitão cuida dos seus. Se ele continua calado quando a ordem de
@@ -10168,7 +10891,7 @@
   /** Empate nos feitos: o capitão diz quem estava ao lado dele na foto. */
   function arcsChooseThird(memberId) {
     return arcsAct('terceiro nome', (a) => (!a.pendingThird ? 'O terceiro nome já está decidido.' : (a.pendingThird.includes(memberId) ? null : 'Essa pessoa não está na disputa.')), (a, tx) => {
-      a.trio.third = memberId;
+      a.trio.second = memberId;
       a.pendingThird = null;
       arcsDeclare(a, tx);
       const m = (state.crew || []).find(x => x.id === memberId);
@@ -10209,21 +10932,24 @@
     const crime = arcText(arcsType(a).crime, arcsFields(a));
     const crew = state.crew || [];
     const byId = (id) => crew.find(m => m && m.id === id) || null;
-    const entry = (m) => (m ? { id: m.id, bounty: arcsPosterValue('crew:' + m.id), rank: arcsMemberRank(m), feats: a.feats[m.id] || 0 } : null);
-    const right = byId(a.trio.rightHand);
-    const third = byId(a.trio.third);
-    const others = arcsFreeCrew().filter(m => m !== right && m !== third);
+    const entry = (m) => ({ id: m.id, bounty: arcsPosterValue('crew:' + m.id), rank: arcsMemberRank(m), feats: a.feats[m.id] || 0 });
+    const pair = arcsNamedPair(a);
+    // Só um save de antes desta regra chega aqui com menos de dois tripulantes.
+    a.trio = { first: pair[0] ? pair[0].id : null, second: pair[1] ? pair[1].id : null };
+    const others = arcsFreeCrew().filter(m => !pair.includes(m));
     const capRank = actorRankFromScores(getActorAxes('PLAYER').scores);
-    const b = supernovaBounties({ captain: { id: 'PLAYER', bounty: arcsPosterValue('crew:capitao'), rank: capRank, feats: a.feats.PLAYER || 0 }, rightHand: entry(right), third: entry(third), others: others.map(entry) });
+    const b = supernovaBounties({ captain: { id: 'PLAYER', bounty: arcsPosterValue('crew:capitao'), rank: capRank, feats: a.feats.PLAYER || 0 }, crew: pair.map(entry), others: others.map(entry) });
     const cc = state.captainCanon || {};
     const ps = ensurePowerSheet();
     a.nickname = climaxNickname(a.act, cc.classId, ps ? ps.affinityId : null);
     a.supernovas = [{ alvo: 'crew:capitao', id: 'PLAYER', name: captainDisplayName(), role: 'Capitão', age: Number(cc.age) || 20 }]
-      .concat([[right, 'Braço direito'], [third, null]].filter(x => x[0]).map(x => ({ alvo: 'crew:' + x[0].id, id: x[0].id, name: x[0].name, role: x[1] || crewClassText(x[0]), age: Number(x[0].age) || 20 })));
+      .concat(pair.map(m => ({ alvo: 'crew:' + m.id, id: m.id, name: m.name, role: m.dead ? m.role : m.title === 'Braço direito' ? m.title : crewClassText(m), age: Number(m.age) || 20 })));
     const cp = arcsWritePoster('crew:capitao', captainDisplayName(), b.captain, capRank, crime, tx);
     cp.alcunha = a.nickname;
-    if (right) arcsWritePoster('crew:' + right.id, right.name, b.rightHand, arcsMemberRank(right), crime, tx);
-    if (third) arcsWritePoster('crew:' + third.id, third.name, b.third, arcsMemberRank(third), crime, tx);
+    b.crew.forEach((valor, i) => {
+      const p = arcsWritePoster('crew:' + pair[i].id, pair[i].name, valor, arcsMemberRank(pair[i]), crime, tx);
+      if (pair[i].dead) p.estado = 'morto';
+    });
     b.others.forEach(o => arcsWritePoster('crew:' + o.id, byId(o.id).name, o.bounty, arcsMemberRank(byId(o.id)), 'Navega com o bando procurado por ' + a.stage.name + '.', tx));
     const c4 = arcsMark(a, 'C4', 'O capitão agora é ' + a.nickname + '.', tx, a.milestones.C3.causeId);
     publishNews({ tipo: 'alcunha-nova', code: st.code, aboutPlayer: true, rank: 'S', cartazes: a.supernovas.map(s => (posterList(L).find(p => p.alvo === s.alvo) || {}).id).filter(Boolean), envolvidos: a.supernovas.map(s => s.alvo), headline: 'Governo dá nome ao culpado: ' + a.nickname, valor: cp.valor, fields: playerNewsFields(st.region, st.name), verdade: a.milestones.C3.text });
@@ -10248,7 +10974,7 @@
     if (!Array.isArray(state.supernovaCrews)) state.supernovaCrews = [];
     let rec = state.supernovaCrews.find(c => c && c.player);
     if (!rec) {
-      rec = { id: 'sn-player', player: true, ship: (state.meta && state.meta.shipName) || 'Navio do bando', motto: arcsPath(a).motto, background: 'Entrou na Pior Geração depois da tragédia de ' + a.stage.name + '.', progressPct: 60, evolutionStage: 'Procurados pelo Governo', historyLog: [{ day: livingDay(), text: 'O Governo publicou ' + arcsPostersLine(a.supernovas.length) + '.' }] };
+      rec = { id: 'sn-player', player: true, ship: (state.meta && state.meta.shipName) || 'Navio do bando', motto: arcsPath(a).motto, background: 'Entrou na Pior Geração depois da tragédia de ' + a.stage.name + '.', progressPct: 60, evolutionStage: 'Procurados pelo Governo', historyLog: [{ day: livingDay(), text: 'O Governo publicou os três cartazes.' }] };
       state.supernovaCrews.push(rec);
     }
     const isl = islandByCode(state.islandCode);
@@ -10280,7 +11006,7 @@
     // Quem zarpa sem escolher escolheu: o navio atravessa o bloqueio.
     if (a.phase === 'crise') arcsDoAct(a, 'furar-cerco', tx);
     if (a.pendingThird) {
-      a.trio.third = a.pendingThird[npcHash32(arcsSeed(a, 'terceiro')) % a.pendingThird.length];
+      a.trio.second = a.pendingThird[npcHash32(arcsSeed(a, 'terceiro')) % a.pendingThird.length];
       a.pendingThird = null;
       arcsDeclare(a, tx);
     }
@@ -10386,7 +11112,7 @@
   function arcsEcho(a, tx) {
     const st = a.stage;
     const base = { code: st.code, aboutPlayer: true, fields: playerNewsFields(st.region, st.name), envolvidos: ['crew:capitao'] };
-    publishNews(Object.assign({}, base, a.supernovas.length === 3 ? {} : { headline: 'A Pior Geração tem mais um nome: ' + a.nickname, subtitulo: arcsPostersLine(a.supernovas.length) + (a.supernovas.length === 1 ? ' novo já está' : ' novos já estão') + ' nos murais de todos os mares.' }, { tipo: 'catastrofe-eco', rank: 'S', verdade: 'O bando entrou na Pior Geração.' }));
+    publishNews(Object.assign({}, base, { tipo: 'catastrofe-eco', rank: 'S', verdade: 'O bando entrou na Pior Geração.' }));
     publishNews(Object.assign({}, base, { tipo: 'catastrofe-panfleto', rank: 'B', verdade: 'Alguém em ' + st.name + ' não acredita no Governo.' }));
     arcsSetPhase(a, null);
     arcsComplete(a, 'arc5', tx);
@@ -10676,7 +11402,7 @@
     return {
       current: a.current, name: def ? def.name : '', question: def ? def.question : '', objective: a.siege ? ARC_SIEGE_OBJECTIVE : (def && !(def.fixed && !c1) ? def.objective : ''),
       path: { id: path.id, label: path.label }, far: Boolean(a.siege), place: a.siege ? a.siege.name : (a.stage ? a.stage.name : ''),
-      phase: a.phase === 'longe' ? null : a.phase, waiting: Boolean(a.arcs.arc5 && a.arcs.arc5.status === 'esperando'),
+      phase: a.phase === 'longe' ? null : a.phase, waiting: Boolean(a.arcs.arc5 && a.arcs.arc5.status === 'esperando'), short: Boolean(a.current === 'arc5' && !a.phase && a.arcs.arc5.status === 'esperando' && !arcsCrewReady()),
       arcs: ARC_DEFS.filter(d => a.arcs[d.id]).map(d => Object.assign({ id: d.id, name: d.name }, a.arcs[d.id])),
       contract: a.contract ? { title: a.contract.title, status: a.contract.status, toName: a.contract.toName, payout: a.contract.payout } : null,
       stage: a.stage && (a.seeds['S4-b'] || c1) ? Object.assign({}, a.stage) : null,

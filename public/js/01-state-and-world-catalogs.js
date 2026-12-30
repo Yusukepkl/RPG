@@ -333,6 +333,9 @@ function createEmptyState() {
       campaign: 'Uma Vida de Pirata',
       crewName: '',
       captainName: '',
+      // Escolhas da criação (PACE_RULES em 02). Save de antes delas abre com estes valores.
+      pace: 'lento',
+      crewDeath: false,
       shipName: '',
       startingSea: 'East Blue',
       chapter: 1,
