@@ -33,14 +33,14 @@ cultura. Treze já têm regra própria (tabela abaixo). As outras 24 entram neut
 
 | Contra | Fere mais (×1,25) | Fere menos (×0,75) |
 |---|---|---|
-| Fogo | água | gelo, vento |
-| Água | gelo, terra | fogo |
-| Gelo | fogo | água |
-| Raio | vento | terra |
-| Vento | fogo | raio |
-| Terra | raio | água |
-| Luz | sombra | nenhum |
-| Sombra | luz | nenhum |
+| Fogo | água, terra | fogo, gelo, vento, luz |
+| Água | gelo, raio | fogo, água |
+| Gelo | fogo | gelo |
+| Raio | terra | raio, vento |
+| Vento | fogo, gelo, raio | água, terra |
+| Terra | água, gelo, vento | fogo, raio |
+| Luz | sombra | luz |
+| Sombra | luz | sombra |
 
 - Vale para o capitão, para o bando e para o inimigo. Técnica que não fere não conta elemento.
 - **Lugar e tempo:** a chuva segura o fogo e ajuda água e raio; o frio ajuda o gelo; o calor ajuda fogo e luz; a noite ajuda a sombra; a neblina

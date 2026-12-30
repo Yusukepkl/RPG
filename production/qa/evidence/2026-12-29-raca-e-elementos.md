@@ -1,4 +1,4 @@
-# Raça na criação e elementos na luta: evidência (2026-12-29)
+# Raça na criação e elementos na luta: evidência (2026-12-29, telas refeitas em 30/12)
 
 Tela de 390 x 844 no Chromium, jogada pelos botões. A luta partiu de uma situação preparada pelo teste (chuva, convés, inimigo de fogo, capitão de
 água). Não foi vista em celular de verdade.

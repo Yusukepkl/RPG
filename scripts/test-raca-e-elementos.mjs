@@ -314,7 +314,7 @@ await t('RE-N02 no celular: observar mostra o elemento e a tabela, e a técnica 
     return { before, after, rows: document.querySelectorAll('#cena-luta-elemento tbody tr').length, here: text('cena-luta-lugar-elementos'), hint: state.currentScene.options.filter(o => o.engineAction && o.engineAction.powerTechniqueId).map(o => o.label + ' / ' + o.prioridade), wide: document.documentElement.scrollWidth - innerWidth };
   })()`);
   assert.equal(r.before, '', 'antes de observar, a tela não conta o elemento');
-  assert.match(r.after, /fogo\. Fere mais: água\. Fere menos: gelo e vento/);
+  assert.match(r.after, /fogo\. Fere mais: água e terra\. Fere menos: fogo, gelo, vento e luz/);
   assert.equal(r.rows, 8);
   assert.match(r.here, /Mais força para .*água.*; menos força para .*fogo/);
   assert.ok(r.hint.some(x => /Água contra fogo: fere mais/.test(x)), r.hint.join(' | '));
