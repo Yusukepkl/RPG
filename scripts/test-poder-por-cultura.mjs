@@ -107,17 +107,12 @@ t('PC-03: toda via oferecida ataca desde o primeiro estágio e ganha algo em cad
 
 // ---- 2. Raridade ----
 
-t('PC-04: talento e dom de nascença saem da semente, com raridade de verdade', () => {
+t('PC-04: ninguém nasce com talento nem dom de nascença, em nenhuma cultura', () => {
   const r = run(boot(), `
-    const N = 20000, c = { comum: 0, talentoso: 0, prodigio: 0, geracional: 0 }; let gift = 0;
-    for (let i = 0; i < N; i++) { const b = rollPowerBirth('s' + i, 'reiatsu'); c[b.potential]++; if (b.birthright) gift++; }
-    const same = JSON.stringify(rollPowerBirth('abc', 'ki')) === JSON.stringify(rollPowerBirth('abc', 'ki'));
-    return { ger: c.geracional / N, prod: c.prodigio / N, tal: c.talentoso / N, gift: gift / N, same };`);
-  assert.ok(r.same);
-  assert.ok(r.ger > 0.003 && r.ger < 0.007, 'geracional ' + r.ger);
-  assert.ok(r.prod > 0.028 && r.prod < 0.042, 'prodígio ' + r.prod);
-  assert.ok(r.tal > 0.14 && r.tal < 0.18, 'talentoso ' + r.tal);
-  assert.ok(r.gift > 0.0022 && r.gift < 0.006, 'dom ' + r.gift);
+    const bad = [];
+    POWER_SYSTEMS_12.forEach(s => { for (let i = 0; i < 20; i++) { state.meta.campaignSeed = 's' + i; H.pe.setupPowerSheet({ affinityId: s.id }); const p = H.ps(); if (p.potential !== 'comum' || p.birthright) bad.push(s.id + i); } });
+    return bad;`);
+  assert.deepEqual(r, []);
 });
 
 t('PC-05: sorteio da criação dá três vias diferentes, ao menos uma comum, e nunca a lendária', () => {
@@ -142,18 +137,16 @@ t('PC-06: a ficha só abre técnica da própria via; a de outra via é recusada'
   assert.deepEqual([r.legend, r.foreign], [false, false]);
 });
 
-t('PC-07: a virada segura o domínio até o feito; treino teimoso sempre abre', () => {
+t('PC-07: o muro segura o domínio, e treino sozinho nunca abre', () => {
   const r = run(boot(), `
     H.campaign('virada'); H.sheet('haki', 2);
     const need = POWER_STAGES[2].xp; H.ps().mastery.haki = need - 1;
-    const text = H.pe.getPowerSheet().systems[0].gate; const steps = [];
-    for (let i = 0; i < 9 && H.pe.getPowerSheet().systems[0].stage === 2; i++) { steps.push(H.pe.trainSystem('haki', 'teste').stageUp); UVP_WORLD_SIM.advanceDays(1); }
-    return { held: text.held, text: text.text, steps, stage: H.pe.getPowerSheet().systems[0].stage, solo: POWER_GATES[3].solo, feats: H.ps().feats };`);
+    const text = H.pe.getPowerSheet().systems[0].gate;
+    for (let i = 0; i < 40; i++) { const x = H.pe.trainSystem('haki', 'teste'); if (!x.ok) throw new Error(x.msg); UVP_WORLD_SIM.advanceDays(1); }
+    return { held: text.held, text: text.text, stage: H.pe.getPowerSheet().systems[0].stage, xp: H.pe.getPowerSheet().systems[0].xp, need, feats: H.ps().feats };`);
   assert.ok(r.held && r.text);
-  assert.equal(r.stage, 3);
-  assert.equal(r.steps.length, r.solo);
-  assert.equal(r.steps.at(-1), true);
-  assert.deepEqual(r.feats, { vitoria: false, limite: false, mestre: false, solo: 0 });
+  assert.deepEqual([r.stage, r.xp], [2, r.need - 1]);
+  assert.deepEqual(r.feats, { vitoria: false, limite: false, mestre: false, aulas: 0 });
 });
 
 t('PC-08: vencer alguém forte usando o poder abre a virada; forçar além do limite abre a seguinte', () => {
@@ -324,19 +317,23 @@ t('PC-18: a cena oferece e executa técnica, guarda aberta, água, cura, segunda
     return { seen, fails, prose, scene: state.meta.sceneNumber };`);
   assert.deepEqual(r.fails, []);
   assert.ok(r.seen.tecnica && r.seen.guarda && r.seen.agua && r.seen.forcar && r.seen.second_path === 1 && r.seen.seal_pact === 1, JSON.stringify(r.seen));
-  // Sem briga nem fadiga, sobra tempo para treinar; a virada fechada diz o que falta e a cena conta quando abre.
+  // No muro, a cena só oferece treino com quem possa ensinar; as aulas abrem o estágio e a cena conta.
   const calm = run(boot(), `
-    H.campaign('treino', 'haki'); H.sheet('haki', 2); H.ps().mastery.haki = POWER_STAGES[2].xp - 1; H.ps().potential = 'prodigio'; const solo = POWER_GATES[3].solo; const text = powerGateText('haki', 3); let offered = 0, gate = 0; const prose = [];
+    H.campaign('treino', 'haki'); H.sheet('haki', 2); H.ps().mastery.haki = POWER_STAGES[2].xp - 1; H.ps().potential = 'prodigio'; const need = POWER_GATES[3].lessons; const text = powerGateText('haki', 3);
+    const train = () => state.currentScene.options.find(x => x.engineAction && x.engineAction.type === 'train_power');
+    const calmDown = () => { state.meta.supplies = 100; const rest = state.currentScene.options.find(x => x.engineAction && x.engineAction.type === 'rest_respiro'); H.play(rest || { label: 'Olhar em volta', outcome: 'O capitão olha em volta.' }); };
+    let alone = 0; for (let i = 0; i < 12; i++) { if (train()) alone++; calmDown(); }
+    state.npcs.push({ id: 'NPC-MESTRE-T', name: 'Velha Nanquim', kind: 'combatente', role: 'Mestra', origin: 'Original', rank: 'A', stage: 4, affinityId: 'haki', relationScore: 3, relation: 'amigo', status: 'conhecido', alive: true, island: state.meta.location, islandCode: state.islandCode });
+    let offered = 0, gate = 0; const prose = [];
     for (let i = 0; i < 90 && H.pe.getPowerSheet().systems[0].stage === 2; i++) {
-      state.meta.supplies = 100; const o = state.currentScene.options.find(x => x.engineAction && x.engineAction.type === 'train_power');
-      if (o) { offered++; if (o.prioridade === text) gate++; }
-      // Um treino por dia: no resto do tempo o capitão descansa quando a cena pede respiro.
-      const rest = state.currentScene.options.find(x => x.engineAction && x.engineAction.type === 'rest_respiro');
-      H.play(o || rest || { label: 'Olhar em volta', outcome: 'O capitão olha em volta.' }); if (o) prose.push(state.currentScene.premise + ' ' + state.currentScene.paragraphs.map(p => p.text).join(' '));
+      state.npcs.find(n => n.id === 'NPC-MESTRE-T').relationScore = 3; const o = train();
+      if (!o) { calmDown(); continue; }
+      offered++; if (o.prioridade === text) gate++;
+      H.play(o); prose.push(state.currentScene.premise + ' ' + state.currentScene.paragraphs.map(p => p.text).join(' '));
     }
-    return { solo, offered, gate, stage: H.pe.getPowerSheet().systems[0].stage, sign: prose.filter(x => x.includes(POWER_POTENTIAL.prodigio.sign)).length, rise: /vira costume|passou de um ponto/.test(prose.at(-1)), prose };`);
-  assert.deepEqual([calm.offered, calm.gate, calm.stage, calm.rise], [calm.solo, calm.solo, 3, true], JSON.stringify(calm));
-  assert.ok(calm.sign >= 1, 'o sinal de talento aparece');
+    return { need, alone, offered, gate, stage: H.pe.getPowerSheet().systems[0].stage, sign: prose.filter(x => x.includes(POWER_POTENTIAL.prodigio.sign)).length, rise: /vira costume|passou de um ponto/.test(prose.at(-1) || ''), prose };`);
+  assert.deepEqual([calm.alone, calm.offered, calm.gate, calm.stage, calm.rise], [0, calm.need, calm.need, 3, true], JSON.stringify(calm));
+  assert.ok(calm.sign >= 1, 'o sinal de talento do save antigo aparece');
   const dirty = r.prose.filter(x => /undefined|null|\bestágio\b|\brank\b|(?:HAK|VIA|PACTO)-/i.test(x));
   assert.deepEqual(dirty.slice(0, 5), []);
 });

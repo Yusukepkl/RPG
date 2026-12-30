@@ -1,8 +1,8 @@
 // Preparo das suítes de luta: roda dentro do jogo (VM ou navegador), depois de ARCS_DRIVER.
 
-/** Campanha com o arco 1 fechado, três tripulantes (combatente, navegador, médico) e dois inimigos de rua. */
-export const FIGHT_SETUP = (crew = "['combatente', 'navegador', 'medico']") => `(() => {
-  H.start('rodadas', { crew: ${crew} }); H.scene(); H.scene(); H.scene();
+/** Campanha com o arco 1 fechado, três tripulantes (combatente, navegador, médico) e dois inimigos de rua. start: mais escolhas da criação (raça, caminho). */
+export const FIGHT_SETUP = (crew = "['combatente', 'navegador', 'medico']", start = {}) => `(() => {
+  H.start('rodadas', Object.assign(${JSON.stringify(start)}, { crew: ${crew} })); H.scene(); H.scene(); H.scene();
   const engine = UVP_TRANSACTION_ENGINE;
   const tx = (fn) => engine.run({ name: 'Preparo do teste', engines: ['TESTE'], persist: false, throwOnResultFalse: false, execute: () => { fn(); return { ok: true }; } });
   const F = UVP_COMBAT_RESOLVER;
@@ -24,6 +24,17 @@ export const FIGHT_SETUP = (crew = "['combatente', 'navegador', 'medico']") => `
     fight: (patch) => { if (!state.enginesV6.combat.fight) F.exchange({ defenderId: T.foe.id }); tx(() => { Object.assign(state.enginesV6.combat.fight, patch || {}); }); return state.enginesV6.combat.fight; },
     go: (input) => F.exchange(Object.assign({ defenderId: T.foe.id }, input)),
     rank: (rank, id) => tx(() => { state.npcs.find(n => n.id === (id || T.foe.id)).rank = rank; }),
+    /** O inimigo passa a ter o caminho de um elemento, pelo mesmo sorteio do jogo (o nome dele decide o caminho). null: nenhum poder. */
+    element: (el) => tx(() => {
+      const n = state.npcs.find(x => x.id === T.foe.id);
+      if (!el) { n.affinityId = null; return; }
+      n.affinityId = 'mana';
+      for (let k = 0; k < 400 && (npcPathOf(n) || {}).element !== el; k++) { n.name = 'Sargento Fole ' + 'IVXLCDM'[k % 7] + 'IVXLCDM'[Math.floor(k / 7) % 7]; }
+      if ((npcPathOf(n) || {}).element !== el) throw new Error('nenhum nome deu ' + el);
+      T.foe.name = n.name;
+    }),
+    /** O capitão com o poder no estágio pedido e a energia cheia. */
+    stage: (n) => tx(() => { const ps = state.captainCanon.powerSheet; ps.mastery[ps.affinityId] = POWER_STAGES[n - 1].xp; ps.energy[ps.affinityId] = POWER_STAGES[n - 1].energy; }),
     civil: () => tx(() => { if (!state.npcs.some(n => n.id === 'NPC-CIV-T')) state.npcs.push({ id: 'NPC-CIV-T', name: 'Dona Benta', role: 'Padeira', kind: 'civil', origin: 'Original', rank: 'E', alive: true, islandCode: state.islandCode, relationScore: 0 }); }),
     hunted: () => tx(() => { UVP_LIVING_WORLD.ensure(); state.enginesV6.living.pursuit = { npcId: T.foe.id }; }),
     breath: (n) => tx(() => { state.enginesV6.combat.playerStamina = n; }),

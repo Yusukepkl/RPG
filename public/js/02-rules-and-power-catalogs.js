@@ -678,27 +678,33 @@ const FRUITS_CATALOG = codexColecao('FRUITS_CATALOG');
  * Regra de cada ação do jogador (Pacote E). A autoridade de regras (03) confere antes de o motor
  * mexer no estado; ação fora da tabela é barrada.
  *  port: navio atracado em ilha inteira; island: se atracado, a ilha está inteira;
- *  blackMarket: exige porto sem lei; minSupplies: mantimentos mínimos;
+ *  blackMarket: exige porto sem lei; welcome: a ilha precisa aceitar o bando (ISLAND_WELCOME.closed); minSupplies: mantimentos mínimos;
+ *  sea: só em viagem; outside: não dá para fazer de dentro de uma cela (port, island e ship já não dão); jail: só preso;
  *  once: 'dia' (uma vez por dia) ou 'sempre' (uma vez só). O alvo de `once` vem de quem pergunta.
- * @type {Readonly<Record<string, Readonly<{label: string, port?: boolean, island?: boolean, blackMarket?: boolean, minSupplies?: number, once?: 'dia'|'sempre'}>>>}
+ * @type {Readonly<Record<string, Readonly<{label: string, port?: boolean, island?: boolean, blackMarket?: boolean, welcome?: boolean, sea?: boolean, outside?: boolean, jail?: boolean, minSupplies?: number, once?: 'dia'|'sempre'}>>>}
  */
 const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   // Porto: comércio, oficina e Marinha
   buy_provisions: { label: 'Abastecer o navio', port: true },
-  buy_insurance: { label: 'Contratar seguro de carga', port: true },
+  buy_insurance: { label: 'Contratar seguro de carga', port: true, welcome: true },
   naval_inspection: { label: 'Passar pela inspeção do porto', port: true },
   repair_ship: { label: 'Reparar o navio', port: true, ship: true },
   buy_boat: { label: 'Comprar um barco', port: true },
   buy_nav_gear: { label: 'Comprar instrumento de navegação', port: true },
-  buy_item: { label: 'Comprar equipamento', port: true },
-  sell_item: { label: 'Vender equipamento', port: true },
-  repair_item: { label: 'Reparar equipamento', port: true },
-  forge_upgrade: { label: 'Forjar equipamento', port: true },
+  buy_item: { label: 'Comprar equipamento', port: true, welcome: true },
+  sell_item: { label: 'Vender equipamento', port: true, welcome: true },
+  repair_item: { label: 'Reparar equipamento', port: true, welcome: true },
+  forge_upgrade: { label: 'Forjar equipamento', port: true, welcome: true },
   bribe_patrol: { label: 'Subornar contato do porto', port: true },
   deliver_prisoner: { label: 'Entregar preso à Marinha', port: true },
   faction_step: { label: 'Entrar no meio do passo de uma facção', port: true },
   black_market_buy: { label: 'Comprar no Mercado Negro', port: true, blackMarket: true },
   clandestine_loan: { label: 'Pegar empréstimo clandestino', port: true, blackMarket: true },
+  pay_debt: { label: 'Pagar uma dívida', port: true },
+  raid_merchant: { label: 'Saquear um mercante', sea: true, ship: true },
+  crew_funeral: { label: 'Enterrar um dos seus', outside: true },
+  jail_act: { label: 'Dar um jeito na cela', jail: true },
+  warlord_challenge: { label: 'Desafiar o dono de um assento', port: true },
   // Diplomacia, presos e patrulha
   faction_truce: { label: 'Negociar trégua', once: 'dia' },
   hide_flag: { label: 'Esconder a bandeira', minSupplies: 4 },
@@ -707,8 +713,8 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   // Capitão, equipamento e bando
   combat_turn: { label: 'Lutar' },
   combat_retreat: { label: 'Recuar de uma luta' },
-  rest: { label: 'Descansar' },
-  train_power: { label: 'Treinar poder', once: 'dia' },
+  rest: { label: 'Descansar', outside: true },
+  train_power: { label: 'Treinar poder', outside: true, once: 'dia' },
   eat_fruit: { label: 'Comer a Fruta do Diabo' },
   learn_second_path: { label: 'Aprender uma segunda via' },
   seal_pact: { label: 'Selar um pacto' },
@@ -716,7 +722,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   equip_item: { label: 'Equipar peça' },
   unequip_item: { label: 'Guardar peça' },
   use_consumable: { label: 'Usar consumível' },
-  recruit_member: { label: 'Chamar para o bando' },
+  recruit_member: { label: 'Chamar para o bando', outside: true },
   give_word: { label: 'Dar ou cumprir a palavra', port: true },
   mentor_civil: { label: 'Treinar um amigo', port: true },
   rare_meet: { label: 'Falar com quem está de passagem', port: true },
@@ -727,7 +733,7 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   set_member_class: { label: 'Trocar a função de um tripulante' },
   crew_activity: { label: 'Dar tarefa a um tripulante' },
   // Investigação, convívio e oficina de bordo
-  social_act: { label: 'Conversar e fazer favores' },
+  social_act: { label: 'Conversar e fazer favores', outside: true },
   collect_clue: { label: 'Investigar uma pista' },
   cross_clues: { label: 'Cruzar pistas' },
   confirm_mystery: { label: 'Provar um mistério' },
@@ -736,16 +742,16 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   craft_gauntlet: { label: 'Forjar a manopla' },
   evolve_gauntlet: { label: 'Evoluir a manopla' },
   // Mar e história
-  voyage_day: { label: 'Seguir viagem' },
+  voyage_day: { label: 'Seguir viagem', outside: true },
   naval_maneuver: { label: 'Manobrar o navio', ship: true },
   set_sail: { label: 'Zarpar', port: true },
   naval_attack: { label: 'Atacar um navio', ship: true },
-  rival_act: { label: 'Lidar com o bando rival' },
-  claim_treasure: { label: 'Tomar o tesouro' },
-  wait_tide: { label: 'Esperar a maré' },
-  arc_depart: { label: 'Zarpar do mar inicial' },
+  rival_act: { label: 'Lidar com o bando rival', outside: true },
+  claim_treasure: { label: 'Tomar o tesouro', outside: true },
+  wait_tide: { label: 'Esperar a maré', outside: true },
+  arc_depart: { label: 'Zarpar do mar inicial', outside: true },
   antagonist_deal: { label: 'Lidar com quem manda no cais', port: true },
-  arc_act: { label: 'Agir no arco' },
+  arc_act: { label: 'Agir no arco', outside: true },
   // Procedural
   procedural_place: { label: 'Procurar gente e serviço na ilha', island: true },
   procedural_event: { label: 'Provocar um encontro ou achado' },
@@ -756,30 +762,34 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
 const SCENE_ACTION_RULES = Object.freeze({
   combat: 'combat_turn', combat_retreat: 'combat_retreat', combat_stall: 'combat_turn', combat_talk: 'combat_turn', combat_try: 'combat_turn', combat_guard: 'combat_turn', combat_watch: 'combat_turn', combat_goal: 'combat_turn', combat_item: 'use_consumable', recruit: 'recruit_member', social: 'social_act', clue: 'collect_clue', rest_respiro: 'rest', tavern_round: 'social_act',
   voyage_day: 'voyage_day', seek_companion: 'procedural_place', faction_step: 'faction_step',
-  arc_rival_act: 'rival_act', arc_treasure: 'claim_treasure', arc_wait_tide: 'wait_tide', arc_depart: 'arc_depart',
+  arc_rival_act: 'rival_act', rival_duel: 'rival_act', arc_treasure: 'claim_treasure', arc_wait_tide: 'wait_tide', arc_depart: 'arc_depart',
   arc_voyage: 'arc_act', arc_contract: 'arc_act', arc_member_deed: 'arc_act', arc_prep: 'arc_act', arc_climax: 'arc_act',
   train_power: 'train_power', second_path: 'learn_second_path', seal_pact: 'seal_pact', heal_power: 'heal_power', collect_material: 'collect_material', scout_place: 'procedural_place',
   give_word: 'give_word', mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat', warlord_pact: 'warlord_pact',
   culture_act: 'culture_act', culture_event: 'culture_event',
   explore_part: 'explore_part', buy_nav_gear: 'buy_nav_gear', buy_boat: 'buy_boat', set_sail: 'set_sail', provisions: 'buy_provisions',
-  arc_antagonist: 'antagonist_deal', arc_hold: 'arc_act', arc_hide: 'arc_act',
+  raid_merchant: 'raid_merchant', jail_act: 'jail_act', crew_funeral: 'crew_funeral', combat_save: 'combat_turn', seat_challenge: 'warlord_challenge', arc_antagonist: 'antagonist_deal', arc_hold: 'arc_act', arc_hide: 'arc_act',
   arc_third: 'arc_act', arc_escape: 'arc_act', arc_rescue: 'arc_act', arc_truth: 'arc_act'
 });
 
 /**
  * Confere uma ação contra ACTION_RULES. Conta pura: recebe os fatos, não lê nem escreve estado.
  * @param {string} actionId
- * @param {{atSea?: boolean, hasShip?: boolean, destroyed?: boolean, blackMarket?: boolean, supplies?: number, day?: number, lastDay?: number|null, done?: boolean}} facts
+ * @param {{atSea?: boolean, hasShip?: boolean, destroyed?: boolean, blackMarket?: boolean, unwelcome?: boolean, jailed?: boolean, supplies?: number, day?: number, lastDay?: number|null, done?: boolean}} facts
  * @returns {Array<{code: string, msg: string}>} violações (vazio = pode)
  */
 function checkActionRule(actionId, facts) {
   const rule = Object.prototype.hasOwnProperty.call(ACTION_RULES, actionId) ? ACTION_RULES[actionId] : null;
   if (!rule) return [{ code: 'ACTION_UNKNOWN', msg: 'Ação sem regra cadastrada: ' + String(actionId) + '.' }];
   const f = facts || {};
+  if (f.jailed && (rule.port || rule.island || rule.ship || rule.outside)) return [{ code: 'JAILED', msg: rule.label + ': não de dentro de uma cela.' }];
+  if (rule.jail && !f.jailed) return [{ code: 'NOT_JAILED', msg: 'O capitão está livre.' }];
+  if (rule.sea && !f.atSea) return [{ code: 'NEEDS_SEA', msg: rule.label + ' só em alto-mar.' }];
   if (rule.port && f.atSea) return [{ code: 'NEEDS_PORT', msg: rule.label + ' só em terra, no porto.' }];
   if ((rule.port || rule.island) && !f.atSea && f.destroyed) return [{ code: 'CAUSALITY-LOC-DESTROYED', msg: rule.label + ': não sobrou nada de pé nesta ilha.' }];
   if (rule.ship && !f.hasShip) return [{ code: 'NEEDS_SHIP', msg: rule.label + ': o capitão ainda não tem navio.' }];
   const out = [];
+  if (rule.welcome && f.unwelcome) out.push({ code: 'UNWELCOME', msg: rule.label + ': nesta ilha ninguém negocia com o bando.' });
   if (rule.blackMarket && !f.blackMarket) out.push({ code: 'LOCK-BLACK-MARKET', msg: rule.label + ' só num porto sem lei.' });
   if (rule.minSupplies && !(Number(f.supplies) >= rule.minSupplies)) out.push({ code: 'COST-SUPPLIES', msg: rule.label + ' gasta ' + rule.minSupplies + '% dos mantimentos, e o porão tem ' + (Number(f.supplies) || 0) + '%.' });
   if (rule.once === 'dia' && Number.isFinite(f.lastDay) && f.lastDay === f.day) out.push({ code: 'ALREADY_TODAY', msg: rule.label + ': hoje já foi feito. Amanhã dá para tentar de novo.' });
@@ -981,6 +991,9 @@ function hydrateCanonRulesAndSupernovas() {
   const cc = state.captainCanon;
   RETIRED_CAPTAIN_CANON_KEYS.forEach(k => { if (k in cc) delete cc[k]; });
   if (typeof cc.maxCrewIncludingCaptain !== 'number') cc.maxCrewIncludingCaptain = 12;
+  // Save de antes das raças e dos elementos: capitão humano e sem elemento (ADR 0020).
+  cc.race = raceById(cc.race).id;
+  cc.element = elementOf(cc.element);
   if (!Array.isArray(cc.shipSlots12) || cc.shipSlots12.some(sl => /Ordem Travada/i.test(String(sl.category || '')))) {
     cc.shipSlots12 = buildOpenShipSlots12();
   }
@@ -1174,6 +1187,27 @@ function islandPosture(rep) {
   return ISLAND_POSTURE_STEPS.find(s => n >= s.min);
 }
 
+/**
+ * O que a postura da ilha muda na prática (ADR 0021): preço no porto, quanto quem procura o bando consegue
+ * de ajuda ali (pursuitMult) e se as portas fecham (closed: ninguém compra, vende nem conserta com o bando;
+ * mantimento e barco continuam à venda, caros, para ninguém ficar preso na ilha).
+ */
+const ISLAND_WELCOME = Object.freeze({
+  Aliada: Object.freeze({ priceMult: 0.85, pursuitMult: 0.25, closed: false, text: 'Preço de casa, e ninguém aqui aponta o bando para quem procura.' }),
+  'Amigável': Object.freeze({ priceMult: 0.93, pursuitMult: 0.6, closed: false, text: 'Cobram um pouco menos e fingem não ver o bando quando perguntam.' }),
+  Neutra: Object.freeze({ priceMult: 1, pursuitMult: 1, closed: false, text: 'Preço de todo mundo.' }),
+  Desconfiada: Object.freeze({ priceMult: 1.1, pursuitMult: 1.2, closed: false, text: 'Cobram um pouco mais e reparam por onde o bando anda.' }),
+  Hostil: Object.freeze({ priceMult: 1.3, pursuitMult: 1.5, closed: false, text: 'Cobram caro, e quem procura o bando acha quem fale.' }),
+  Proibida: Object.freeze({ priceMult: 1.6, pursuitMult: 2, closed: true, text: 'Portas fechadas: só vendem comida e barco, e bem caro.' })
+});
+
+/** Reputação do bando numa ilha do atlas (função pura): a memória social guarda pelo código ou pelo local do Códex. */
+function islandReputationIn(target, isl) {
+  const rep = (target && target.enginesV6 && target.enginesV6.social && target.enginesV6.social.localReputation) || {};
+  const keys = isl ? [isl.code].concat(isl.locId && isl.locId !== isl.code ? [isl.locId] : []) : [];
+  return Math.max(-100, Math.min(100, keys.reduce((s, k) => s + (Number(rep[k]) || 0), 0)));
+}
+
 /** Quem sofre e quem ganha com cada tipo de acontecimento (atos do bando e passos de facção). */
 const ISLAND_IMPACT = Object.freeze({
   'vitoria-marinha': ['A guarnição da Marinha.', 'Quem vivia com medo da ronda.'],
@@ -1199,6 +1233,9 @@ const ISLAND_IMPACT = Object.freeze({
   CACADA: ['O bando caçado.', 'Quem vende informação.'],
   LEILAO: ['Quem teve algo roubado para a mesa.', 'Os compradores.'],
   RECRUTAMENTO: ['Famílias que perderam braço em casa.', 'Quem procurava trabalho.'],
+  'saque-mercante': ['Os donos da carga e quem esperava por ela.', 'O porão do bando.'],
+  fuga: ['Quem contava com o bando para ficar de pé.', 'Quem pôs o bando para correr.'],
+  promessa: ['Quem esperou e não foi atendido.', 'Ninguém.'],
   ajuda: ['Ninguém.', 'Moradores perto do cais.']
 });
 
@@ -1545,7 +1582,7 @@ function crewMemberSkills(m) {
     const path = known ? npcPathOf(known) : null;
     skills.push({
       name: sys.label + (path ? ' · ' + path.name : ''), kind: 'Afinidade', status: stage ? 'Estágio ' + stage.stage + ' · ' + powerStageName(sys.id, stage.stage) : 'Afinidade revelada',
-      origin: 'Tradição do mundo: ' + sys.universe,
+      origin: 'Tradição do mundo: ' + systemCultureName(sys),
       domain: techs.map(t => t.name).join(', ') || sys.summary,
       picture: affinityPicture(sys),
       cost: 'Gasta ' + sys.resource + '.', limit: (path ? path.limit + ' ' : '') + sys.weakness, counter: powerCounterText(sys.id, null),
@@ -1555,6 +1592,9 @@ function crewMemberSkills(m) {
   }
   return skills;
 }
+
+/** A cultura de um sistema de poder, com o nome que ela tem no mundo (o nome da obra não vai para a tela). */
+function systemCultureName(sys) { return cultureName(CULTURES.findIndex(c => c.includes('(' + String(sys.universe).split(' ')[0]))); }
 
 function captainSheetSkills() {
   const pe = (typeof window !== 'undefined') ? window.UVP_POWER_ENGINE : null;
@@ -1566,13 +1606,13 @@ function captainSheetSkills() {
     name: sy.label + (sy.id === 'akuma_no_mi' ? (sheet.fruit && sheet.fruit.rank ? ' · Rank ' + sheet.fruit.rank : '') : ways.map(w => ' · ' + w.name).join('')),
     kind: sy.id === 'akuma_no_mi' ? 'Fruta do Diabo' : 'Afinidade',
     status: 'Estágio ' + sy.stage + ' · ' + sy.stageName,
-    origin: sy.universe ? 'Tradição do mundo: ' + sy.universe : 'Fruta comida pelo capitão',
+    origin: sy.universe ? 'Tradição do mundo: ' + systemCultureName(sy) : 'Fruta comida pelo capitão',
     domain: sy.techniques.filter(t => t.unlocked).map(t => t.name + (t.rank ? ' (' + t.rank + ')' : '')).join(', ') || 'Nenhuma técnica liberada ainda',
     cost: 'Gasta ' + sy.resource + ' (' + sy.energy + '/' + sy.maxEnergy + ')',
     limit: (sy.id === 'akuma_no_mi' ? [] : ways.map(w => w.limit)).concat(sy.weakness || 'Limite revelado em cena.').join(' '),
     counter: powerCounterText(sy.id, sheet.fruit ? sheet.fruit.type : null),
     toEvolve: (sy.nextStageXp ? 'Maestria ' + sy.xp + '/' + sy.nextStageXp + ' para o próximo estágio.' : 'Estágio máximo.')
-      + (sy.gate ? ' ' + sy.gate.text + (sy.gate.held ? ' Treino teimoso também abre essa porta, só que devagar.' : '') : '')
+      + (sy.gate ? ' ' + sy.gate.text + ' (Vencer com o poder alguém de rank ' + sy.gate.minRank + ' ou mais, ou ter aula com um mestre no topo do estágio: ' + sy.gate.lessons + ' de ' + sy.gate.lessonsNeeded + ' dias.)' : '')
       + (nextLesson(sy) ? ' Próxima técnica: ' + nextLesson(sy).name + ', com maestria ' + nextLesson(sy).opensAt + '.' : ''),
     lessons: sy.techniques.filter(t => t.culture && t.unlocked).map(t => ({ name: t.name, rank: t.rank, effect: t.effect, sign: t.sign, limit: t.limit, counter: t.counter })),
     picture: sy.id === 'akuma_no_mi' ? { kind: 'item', data: { name: (sheet.fruit && sheet.fruit.name) || sy.label, kind: 'Fruta do Diabo' } } : affinityPicture(POWER_SYSTEMS_12.find(x => x.id === sy.id)),
@@ -1593,6 +1633,8 @@ function getAllSheetMembers() {
     epithet: crewDisplayName(),
     role: 'Capitão Pirata',
     age: (state.captainCanon && state.captainCanon.age) || null,
+    race: captainRace(),
+    element: elementOf(state.captainCanon && state.captainCanon.element),
     bounty: (state.meta && (state.meta.totalBounty ?? state.meta.bounty)) || 0,
     personality: (state.captainCanon && state.captainCanon.description) || 'Definida pelas escolhas na história.',
     want: 'Liberdade no mar.',
@@ -1853,12 +1895,16 @@ function mobProSyncThumbBar(tabId) {
   });
 }
 
+/** Ordem do rodapé: Mapa, Bando, Aventura (no centro), Diário e Capitão. */
+const MOB_DOCK = Object.freeze(['mundo', 'tripulacao', 'jogar', 'campanha', 'poderes']);
+
 /** Desenha a barra de baixo com os mesmos pilares e nomes do topo (UVP_ARCH_CORE.PILLARS). */
 function mobProEnsureThumbBar() {
   if (typeof document === 'undefined' || !document.body || !window.UVP_ARCH_CORE) return false;
   let bar = document.getElementById('mob-thumb-bar');
   if (!mobProState.showThumbBar) { if (bar && bar.remove) bar.remove(); return false; }
-  const pillars = window.UVP_ARCH_CORE.pillars.filter(p => gmMode || p.id !== 'mesa');
+  // Rodapé de jogo (redesign de 30/12): cinco botões grandes, com a Aventura no centro. Códex e Mesa ficam no menu.
+  const pillars = MOB_DOCK.map(id => window.UVP_ARCH_CORE.pillars.find(p => p.id === id)).filter(Boolean);
   const drawn = pillars.map(p => p.id).join(' ');
   if (!bar) {
     bar = document.createElement('nav');
@@ -1871,7 +1917,7 @@ function mobProEnsureThumbBar() {
   bar.dataset.pillars = drawn;
   bar.style.gridTemplateColumns = `repeat(${pillars.length}, minmax(0, 1fr))`;
   bar.innerHTML = pillars.map(p =>
-    `<button type="button" data-mobtab="${p.defaultTab}"><i data-lucide="${p.icon}" class="w-4 h-4" aria-hidden="true"></i><span>${p.label}</span></button>`
+    `<button type="button" data-mobtab="${p.defaultTab}"${p.id === 'jogar' ? ' class="uvp-dock-main"' : ''}><i data-lucide="${p.icon}" aria-hidden="true"></i><span>${p.label}</span></button>`
   ).join('');
   // Tocar no pilar já aberto leva ao alto da tela (jumpToTab rola para o topo).
   bar.querySelectorAll('button').forEach(btn => btn.addEventListener('click', () => jumpToTab(btn.dataset.mobtab)));
@@ -2341,8 +2387,79 @@ const POWER_NATURE_MATRIX = Object.freeze({
   TECNICO: Object.freeze({ MALDICAO: 0 })
 });
 
-/** Ciclo elemental: cada elemento vence o seguinte (×1.25) e perde para o anterior (×0.75). */
-const POWER_ELEMENT_CYCLE = Object.freeze(['fogo', 'vento', 'raio', 'terra', 'agua']);
+/**
+ * Elementos (ADR 0020), numa tabela de tipos (pedido do Jhon em 30/12: a lógica de tabela de tipos, com os nossos oito).
+ * strong: em quem o golpe deste elemento rende mais. resisted: quem aguenta o golpe deste elemento. Não precisa ser espelho:
+ * um elemento pode ferir bem outro e ainda assim aguentar mal o golpe dele. Nunca zera: quem decide se o golpe encosta é a
+ * natureza da energia (POWER_NATURE_MATRIX). Luz e sombra ferem mais uma à outra.
+ * place: até onde o lugar e o tempo podem empurrar um elemento. O que não tem elemento no códex fica sem (null).
+ */
+const ELEMENT_RULES = Object.freeze({ strong: 1.25, weak: 0.75, place: Object.freeze([0.7, 1.3]) });
+const ELEMENT_TABLE = Object.freeze({
+  fogo: Object.freeze({ label: 'Fogo', strong: Object.freeze(['gelo', 'vento']), resisted: Object.freeze(['fogo', 'agua', 'terra']) }),
+  agua: Object.freeze({ label: 'Água', strong: Object.freeze(['fogo', 'terra']), resisted: Object.freeze(['agua', 'vento']) }),
+  gelo: Object.freeze({ label: 'Gelo', strong: Object.freeze(['agua', 'vento', 'terra']), resisted: Object.freeze(['fogo', 'gelo']) }),
+  raio: Object.freeze({ label: 'Raio', strong: Object.freeze(['agua', 'vento']), resisted: Object.freeze(['raio', 'terra']) }),
+  vento: Object.freeze({ label: 'Vento', strong: Object.freeze(['terra']), resisted: Object.freeze(['fogo', 'raio']) }),
+  terra: Object.freeze({ label: 'Terra', strong: Object.freeze(['fogo', 'raio']), resisted: Object.freeze(['vento']) }),
+  luz: Object.freeze({ label: 'Luz', strong: Object.freeze(['sombra']), resisted: Object.freeze(['luz', 'fogo']) }),
+  sombra: Object.freeze({ label: 'Sombra', strong: Object.freeze(['luz']), resisted: Object.freeze(['sombra']) })
+});
+const ELEMENT_IDS = Object.freeze(Object.keys(ELEMENT_TABLE));
+
+/** Técnicas que são o elemento do próprio mago: tomam o do caminho dele. */
+const ELEMENT_BY_PATH = Object.freeze(['MAN-03', 'MAN-09']);
+
+/** @returns {string|null} o elemento, ou null para nenhum ou desconhecido */
+function elementOf(id) {
+  const key = String(id || '').toLowerCase();
+  return ELEMENT_IDS.includes(key) ? key : null;
+}
+
+/** Quanto rende o golpe de um elemento em quem é de outro. Conta pura. */
+function elementEdge(atkEl, defEl) {
+  const a = elementOf(atkEl);
+  const b = elementOf(defEl);
+  if (!a || !b) return 1;
+  if (ELEMENT_TABLE[a].strong.includes(b)) return ELEMENT_RULES.strong;
+  return ELEMENT_TABLE[a].resisted.includes(b) ? ELEMENT_RULES.weak : 1;
+}
+
+/** O que fere mais e o que fere menos quem é deste elemento. @returns {{weakTo: string[], resists: string[]}} */
+function elementMatchups(defEl) {
+  return { weakTo: ELEMENT_IDS.filter(a => elementEdge(a, defEl) > 1), resists: ELEMENT_IDS.filter(a => elementEdge(a, defEl) < 1) };
+}
+
+/** Elemento de cada fruta do catálogo que tem um (o códex diz qual). */
+const FRUIT_ELEMENTS = Object.freeze(Object.fromEntries(FRUITS_CATALOG.filter(f => f.element).map(f => [f.name.toLowerCase(), f.element])));
+
+/** @returns {string|null} elemento da fruta pelo nome; fruta fora do catálogo não tem */
+function fruitElement(name) { return elementOf(FRUIT_ELEMENTS[String(name || '').trim().toLowerCase()]); }
+
+/**
+ * Raças do capitão (ADR 0020): só corpo e vida, com uma vantagem e uma desvantagem pequenas, lidas do códex. A regra de cada campo está
+ * em scripts/codex/racas-regras.mjs. A primeira é o humano, que não ganha nem perde nada e vale para quem não escolheu.
+ * body e world chegam com o pacote "mundo": não guardar cópia.
+ */
+const RACES = codexColecao('RACAS');
+const RACE_RULES = Object.freeze({
+  /** Bater dentro d'água, por jeito de nadar. */
+  swim: Object.freeze({ bem: 1.1, comum: 1, mal: 0.9 }),
+  /** Comida a mais que um bom nadador traz de uma pescaria. */
+  fishing: 1
+});
+
+/** @returns {object} a raça do código, ou o humano quando o código falta ou não existe */
+function raceById(id) { return RACES.find(r => r.id === String(id || '').toUpperCase()) || RACES[0]; }
+
+/** Raça do capitão deste save. */
+function captainRace() { return raceById(state && state.captainCanon && state.captainCanon.race); }
+
+/** Como o capitão se vira na água: quem comeu uma fruta afunda, seja de que raça for. @returns {'bem'|'comum'|'mal'} */
+function captainSwim() {
+  const ps = state && state.captainCanon && state.captainCanon.powerSheet;
+  return ps && ps.fruit ? 'mal' : captainRace().rules.swim;
+}
 
 /** Corpos especiais do alvo e quem consegue tocá-los. */
 const POWER_BODY_RULES = Object.freeze({
@@ -2393,7 +2510,8 @@ const CREATION_RULES = Object.freeze({
   powerModes: Object.freeze({
     fruta_e_afinidade: Object.freeze({ label: '1 Fruta do Diabo + 1 afinidade', fruit: true }),
     so_afinidade: Object.freeze({ label: 'Só 1 afinidade (sem fruta)', fruit: false })
-  })
+  }),
+  paceDefault: 'lento'
 });
 
 /**
@@ -2453,7 +2571,18 @@ const COMBAT_FLOW = Object.freeze({
     stealPct: 35,
     capturePct: 35,
     minFreeCrew: 2,
-    fameLossPct: 10
+    fameLossPct: 10,
+    /**
+     * Derrota grande (ADR 0021): cair diante de alguém de rank maior, de quem veio atrás do cartaz ou em alto-mar. Pode
+     * levar UMA coisa grande, no lugar da peça roubada e do tripulante preso: a liberdade (prisao), a carga (saque) ou o
+     * navio (navio). pct por lado de quem venceu; restDays: folga entre uma derrota grande e a próxima.
+     */
+    big: Object.freeze({
+      restDays: 12, cargoLossPct: 60, purseLossPct: 30,
+      pct: Object.freeze({
+        marinha: Object.freeze({ prisao: 45, navio: 15, saque: 0 }), cacador: Object.freeze({ prisao: 45, navio: 0, saque: 15 }), outro: Object.freeze({ prisao: 0, navio: 15, saque: 40 })
+      })
+    })
   })
 });
 
@@ -2528,7 +2657,7 @@ const COMBAT_ROUND = Object.freeze({
       esquiva: Object.freeze({ axes: Object.freeze(['HT', 'RV']), opening: 1.15, replyMult: 0.35, failMult: 0.85 })
     })
   }),
-  flee: Object.freeze({ pursePct: 15, minPurse: 100, fameLossPct: 5 })
+  flee: Object.freeze({ pursePct: 15, minPurse: 100, fameLossPct: 5, islandWeight: -6 })
 });
 
 /** O que um tripulante sabe fazer numa briga, pela classe e pela subclasse. */
@@ -2644,13 +2773,13 @@ const FOE_WEAK_POINTS = Object.freeze({
 /**
  * Lugares de luta. mods: ambiente, engano e esquiva somam na ação livre; voz soma na conversa e na ordem; mine e foe multiplicam o golpe de
  * cada lado; crew multiplica o golpe do bando; flee multiplica o golpe da saída; breath soma no custo de cada golpe do capitão.
- * at/near: o lugar dentro de uma frase. hint: o que muda, para o placar. bans: palavras que não cabem ali.
+ * elements multiplica o golpe de quem usa aquele elemento, dos dois lados. at/near: o lugar dentro de uma frase. hint: o que muda, para o placar. bans: palavras que não cabem ali.
  * props: coisas do lugar que se usam uma vez. effect 'abre' (abre a guarda), 'fere' (hurtPct da vida do inimigo) ou 'cobre' (o golpe quase não entra).
  */
 const BATTLE_GROUNDS = Object.freeze({
   porto: Object.freeze({
     label: 'Porto', at: 'nas docas', near: 'entre as caixas do cais', hint: 'coisa solta para usar, e plateia para ouvir',
-    mods: Object.freeze({ ambiente: 5, voz: 5 }),
+    mods: Object.freeze({ ambiente: 5, voz: 5, elements: Object.freeze({ agua: 1.1 }) }),
     bans: /(^|[^\p{L}])(conv[ée]s|amurada|gurup[ée]s|retranca|cip[óo]s?|galhos?|folhas?|ru[íi]nas?|colunas?)(?![\p{L}])/iu,
     props: Object.freeze([
       Object.freeze({ id: 'caixas', label: 'Derrubar a pilha de caixas em cima de {foe}', re: /\b(caixas?|caixotes?|barril|barris|pilha)\b/, effect: 'fere', hurtPct: 8, tell: 'A pilha de caixas desce inteira, e {foe} some embaixo dela por um instante.' }),
@@ -2660,7 +2789,7 @@ const BATTLE_GROUNDS = Object.freeze({
   }),
   conves: Object.freeze({
     label: 'Convés', at: 'no convés', near: 'no convés que balança', hint: 'chão que balança: esquivar é pior, usar o lugar é melhor, e sair custa mais',
-    mods: Object.freeze({ esquiva: -6, ambiente: 8, flee: 1.25 }),
+    mods: Object.freeze({ esquiva: -6, ambiente: 8, flee: 1.25, elements: Object.freeze({ agua: 1.1, terra: 0.85 }) }),
     bans: /(^|[^\p{L}])(cais|docas?|ruas?|esquinas?|becos?|tavernas?|carro[çc]as?|cip[óo]s?|galhos?|ru[íi]nas?|colunas?|muros?|portas? da rua|janelas?|parede)(?![\p{L}])/iu,
     props: Object.freeze([
       Object.freeze({ id: 'retranca', label: 'Soltar a retranca na altura de {foe}', re: /\b(retranca|verga|mastro|vela)\b/, effect: 'fere', hurtPct: 8, tell: 'A retranca varre o convés e pega {foe} no meio do peito.' }),
@@ -2670,7 +2799,7 @@ const BATTLE_GROUNDS = Object.freeze({
   }),
   mata: Object.freeze({
     label: 'Mata', at: 'na trilha da mata', near: 'entre as árvores', hint: 'tronco para se esconder: esquivar e sair é mais fácil, e o bando se atrapalha',
-    mods: Object.freeze({ esquiva: 10, engano: 4, crew: 0.8, flee: 0.6 }),
+    mods: Object.freeze({ esquiva: 10, engano: 4, crew: 0.8, flee: 0.6, elements: Object.freeze({ fogo: 1.1 }) }),
     bans: /(^|[^\p{L}])(cais|docas?|ruas?|esquinas?|becos?|tavernas?|carro[çc]as?|caixas?|caixotes?|barr(?:il|is)|redes?|conv[ée]s|amurada|portos?|portas?|janelas?|corrim[ãa]o|lampi[ãa]o|banco|parede|muros?|ru[íi]nas?|colunas?)(?![\p{L}])/iu,
     props: Object.freeze([
       Object.freeze({ id: 'galho', label: 'Soltar um galho dobrado em {foe}', re: /\b(galhos?|tronco|arvores?)\b/, effect: 'fere', hurtPct: 8, tell: 'O galho dobra, solta e acha {foe} na altura do rosto.' }),
@@ -2680,7 +2809,7 @@ const BATTLE_GROUNDS = Object.freeze({
   }),
   ruina: Object.freeze({
     label: 'Ruína', at: 'nas ruínas', near: 'entre as paredes caídas', hint: 'canto escuro para enganar, e chão ruim para esquivar',
-    mods: Object.freeze({ engano: 10, ambiente: 5, esquiva: -4 }),
+    mods: Object.freeze({ engano: 10, ambiente: 5, esquiva: -4, elements: Object.freeze({ terra: 1.1, sombra: 1.1 }) }),
     bans: /(^|[^\p{L}])(cais|docas?|ruas?|esquinas?|becos?|tavernas?|carro[çc]as?|caixas?|caixotes?|barr(?:il|is)|redes?|conv[ée]s|amurada|portos?|portas?|janelas?|corrim[ãa]o|lampi[ãa]o|banco|cip[óo]s?|galhos?)(?![\p{L}])/iu,
     props: Object.freeze([
       Object.freeze({ id: 'coluna', label: 'Empurrar a coluna rachada em cima de {foe}', re: /\b(colunas?|parede|estatuas?|muro)\b/, effect: 'fere', hurtPct: 8, tell: 'A coluna pensa um pouco e cai, e {foe} não pensa rápido o bastante.' }),
@@ -2692,12 +2821,12 @@ const BATTLE_GROUNDS = Object.freeze({
 
 /** Tempo e hora na luta: os mesmos campos de BATTLE_GROUNDS.mods. slowWatch = observar rende menos. */
 const BATTLE_SKIES = Object.freeze({
-  chuva: Object.freeze({ label: 'Chuva', hint: 'chão liso: esquivar é pior, usar a lama é melhor', mods: Object.freeze({ esquiva: -8, ambiente: 8, mine: 0.95, foe: 0.95 }) }),
-  vento: Object.freeze({ label: 'Vento', hint: 'a voz não chega, e o bando se desencontra', mods: Object.freeze({ voz: -10, crew: 0.9 }) }),
-  neblina: Object.freeze({ label: 'Neblina', hint: 'enganar, esquivar e sair é mais fácil; observar demora', mods: Object.freeze({ esquiva: 8, engano: 10, crew: 0.85, flee: 0.6, slowWatch: true }) }),
-  frio: Object.freeze({ label: 'Frio', hint: 'cada golpe custa mais fôlego', mods: Object.freeze({ breath: 3 }) }),
-  calor: Object.freeze({ label: 'Calor', hint: 'cada golpe custa mais fôlego', mods: Object.freeze({ breath: 4 }) }),
-  noite: Object.freeze({ label: 'Noite', hint: 'enganar e sair é mais fácil; observar demora', mods: Object.freeze({ engano: 8, flee: 0.75, slowWatch: true }) })
+  chuva: Object.freeze({ label: 'Chuva', hint: 'chão liso: esquivar é pior, usar a lama é melhor', mods: Object.freeze({ esquiva: -8, ambiente: 8, mine: 0.95, foe: 0.95, elements: Object.freeze({ fogo: 0.8, agua: 1.15, raio: 1.1 }) }) }),
+  vento: Object.freeze({ label: 'Vento', hint: 'a voz não chega, e o bando se desencontra', mods: Object.freeze({ voz: -10, crew: 0.9, elements: Object.freeze({ vento: 1.15 }) }) }),
+  neblina: Object.freeze({ label: 'Neblina', hint: 'enganar, esquivar e sair é mais fácil; observar demora', mods: Object.freeze({ esquiva: 8, engano: 10, crew: 0.85, flee: 0.6, slowWatch: true, elements: Object.freeze({ luz: 0.85, agua: 1.1 }) }) }),
+  frio: Object.freeze({ label: 'Frio', hint: 'cada golpe custa mais fôlego', mods: Object.freeze({ breath: 3, elements: Object.freeze({ gelo: 1.15, fogo: 0.9 }) }) }),
+  calor: Object.freeze({ label: 'Calor', hint: 'cada golpe custa mais fôlego', mods: Object.freeze({ breath: 4, elements: Object.freeze({ fogo: 1.1, luz: 1.1, gelo: 0.8, sombra: 0.9 }) }) }),
+  noite: Object.freeze({ label: 'Noite', hint: 'enganar e sair é mais fácil; observar demora', mods: Object.freeze({ engano: 8, flee: 0.75, slowWatch: true, elements: Object.freeze({ sombra: 1.15 }) }) })
 });
 /** Frente do tempo (WEATHER_KINDS) → o que ela põe na luta. */
 const SKIES_BY_WEATHER = Object.freeze({ chuva: ['chuva'], tempestade: ['chuva', 'vento'], ciclone: ['chuva', 'vento'], nevoeiro: ['neblina'], nevasca: ['frio', 'vento'], vento_proa: ['vento'], anomalia: ['vento'], cinzas: ['calor', 'neblina'] });
@@ -2709,14 +2838,26 @@ function battleSkies(weatherKind, phase) {
   return (SKIES_BY_WEATHER[weatherKind] || []).concat(hot ? ['calor'] : [], dark ? ['noite'] : []);
 }
 
-/** Lugar, tempo e hora somados num só conjunto de pesos. Conta pura. */
-function battleMods(groundId, skies) {
-  const out = { ambiente: 0, engano: 0, esquiva: 0, voz: 0, breath: 0, mine: 1, foe: 1, crew: 1, flee: 1, slowWatch: false };
-  [BATTLE_GROUNDS[groundId] || BATTLE_GROUNDS.porto].concat((skies || []).map(id => BATTLE_SKIES[id])).filter(Boolean).forEach(({ mods }) => {
-    ['ambiente', 'engano', 'esquiva', 'voz', 'breath'].forEach(k => { out[k] += mods[k] || 0; });
+/**
+ * Lugar, tempo, hora e corpo do capitão somados num só conjunto de pesos. Conta pura.
+ * @param {string} groundId
+ * @param {string[]} skies
+ * @param {object} [body] regra da raça do capitão (RACES[].rules): o que o corpo dele muda sempre, neste lugar e neste tempo
+ */
+function battleMods(groundId, skies, body) {
+  const out = { ambiente: 0, engano: 0, esquiva: 0, voz: 0, breath: 0, mine: 1, foe: 1, crew: 1, flee: 1, slowWatch: false, elements: {} };
+  const ground = BATTLE_GROUNDS[groundId] ? groundId : 'porto';
+  const now = (skies || []).filter(id => BATTLE_SKIES[id]);
+  const add = (mods) => ['ambiente', 'engano', 'esquiva', 'voz', 'breath'].forEach(k => { out[k] += (mods && mods[k]) || 0; });
+  [BATTLE_GROUNDS[ground]].concat(now.map(id => BATTLE_SKIES[id])).forEach(({ mods }) => {
+    add(mods);
     ['mine', 'foe', 'crew', 'flee'].forEach(k => { out[k] *= mods[k] || 1; });
-    out.slowWatch = out.slowWatch || Boolean(mods.slowWatch);
+    Object.entries(mods.elements || {}).forEach(([el, mult]) => { out.elements[el] = (out.elements[el] || 1) * mult; });
   });
+  Object.keys(out.elements).forEach(el => { out.elements[el] = Math.round(Math.max(ELEMENT_RULES.place[0], Math.min(ELEMENT_RULES.place[1], out.elements[el])) * 100) / 100; });
+  if (body) [body.base, body.grounds[ground]].concat(now.map(id => body.skies[id])).forEach(add);
+  out.breath = Math.max(0, out.breath);
+  out.slowWatch = now.some(id => BATTLE_SKIES[id].mods.slowWatch && !(body && body.clearSight.includes(id)));
   return out;
 }
 
@@ -3086,28 +3227,58 @@ const POWER_PATH_RULES = Object.freeze({
 });
 
 /**
- * O que a pessoa traz de nascença, tirado da semente da campanha e nunca mostrado em número.
- * weight: em 1000. mult: velocidade do domínio. skipGate: virada que se abre sem feito.
- * birthrightChance: chance de nascer com a via lendária da cultura (desperta no estágio birthrightStage).
+ * Ninguém nasce com dom (pedido do Jhon, ADR 0021): campanha nova é sempre `comum`. Os outros nomes só
+ * existem para o save antigo, que fica com o que já tinha.
+ * mult: velocidade do domínio. awakensAt: estágio em que o dom de um save antigo desperta.
  */
 const POWER_POTENTIAL = Object.freeze({
-  comum: Object.freeze({ weight: 800, mult: 1, skipGate: null, sign: '' }),
-  talentoso: Object.freeze({ weight: 160, mult: 1.15, skipGate: null, sign: 'Quem treina com o capitão comenta que ele não erra duas vezes do mesmo jeito.' }),
-  prodigio: Object.freeze({ weight: 35, mult: 1.35, skipGate: null, sign: 'Gente velha no ofício para o que está fazendo quando o capitão treina.' }),
-  geracional: Object.freeze({ weight: 5, mult: 1.6, skipGate: 3, sign: 'Os mestres não elogiam o capitão. Eles se calam e olham para o mar.' })
+  comum: Object.freeze({ mult: 1, sign: '' }),
+  talentoso: Object.freeze({ mult: 1.15, sign: 'Quem treina com o capitão comenta que ele não erra duas vezes do mesmo jeito.' }),
+  prodigio: Object.freeze({ mult: 1.35, sign: 'Gente velha no ofício para o que está fazendo quando o capitão treina.' }),
+  geracional: Object.freeze({ mult: 1.6, sign: 'Os mestres não elogiam o capitão. Eles se calam e olham para o mar.' })
 });
-const POWER_BIRTHRIGHT = Object.freeze({ chance: 0.004, awakensAt: 3 });
+const POWER_BIRTHRIGHT = Object.freeze({ awakensAt: 3 });
 
 /**
- * Viradas: o domínio para um ponto antes do estágio até acontecer um dos feitos.
- * vitoria = derrubar alguém do rank minRank para cima usando o poder; limite = forçar técnica sem
- * energia; mestre = treinar com quem sabe; solo = treinos já no limite (sempre abre, só que devagar).
+ * Muro de estágio: no topo de cada estágio o domínio para e só passa com um feito grande ou com um mestre.
+ * Treinar sozinho nunca abre. Vale para a afinidade e para a fruta.
+ * vitoria = derrubar, usando o poder, alguém do rank minRank para cima; limite = forçar técnica sem energia
+ * numa luta contra alguém desse rank; mestre = `lessons` dias de aula, já no muro, com quem está acima.
  */
-const POWER_GATES = Object.freeze({
-  3: Object.freeze({ feats: Object.freeze(['vitoria']), minRank: 'C', solo: 6 }),
-  4: Object.freeze({ feats: Object.freeze(['limite', 'mestre']), minRank: 'B', solo: 10 }),
-  5: Object.freeze({ feats: Object.freeze(['vitoria']), minRank: 'A', solo: 16 })
+const POWER_GATES = freezeDeep({
+  2: { feats: ['vitoria', 'mestre'], minRank: 'D', lessons: 3 },
+  3: { feats: ['vitoria', 'mestre'], minRank: 'C', lessons: 6 },
+  4: { feats: ['vitoria', 'limite', 'mestre'], minRank: 'B', lessons: 10 },
+  5: { feats: ['vitoria', 'mestre'], minRank: 'A', lessons: 16 }
 });
+
+/** O que o muro pede quando a cultura não tem frase própria (segundo estágio) e quando o poder é a fruta. */
+const POWER_GATE_COMMON = Object.freeze({
+  2: 'Sozinho ele não passa daqui. Falta usar isso contra alguém que saiba bater, ou achar quem ensine.'
+});
+const FRUIT_GATE_TEXT = Object.freeze({
+  2: 'O corpo novo só aprende apanhando: falta uma briga séria, ou alguém que também tenha comido uma dessas.',
+  3: 'A fruta faz o que quer. Ela só escuta quem já venceu gente dura com ela.',
+  4: 'Falta ir até o fundo do que ela dá, na frente de alguém que não perdoa erro.',
+  5: 'O que há depois disso só aparece diante de quem o mar inteiro teme.'
+});
+
+/**
+ * Ritmo da campanha, escolhido na criação e gravado em state.meta.pace. Save antigo é `lento`.
+ * xpMult: domínio por uso e por treino. lessonMult: dias de aula no muro. fameMult: passo do cartaz.
+ */
+const PACE_RULES = freezeDeep({
+  lento: { label: 'Lento', desc: 'Semanas para aprender, meses para ser alguém.', xpMult: 1, lessonMult: 1, fameMult: 1 },
+  bem_lento: { label: 'Bem lento', desc: 'Metade do passo em tudo: treino, aula e fama.', xpMult: 0.5, lessonMult: 1.5, fameMult: 0.5 }
+});
+/** @returns {{xpMult: number, lessonMult: number, fameMult: number}} regra do ritmo desta campanha */
+function paceRule() {
+  return PACE_RULES[state && state.meta && state.meta.pace] || PACE_RULES.lento;
+}
+/** Dias de aula que o muro para `stage` pede no ritmo desta campanha. */
+function gateLessons(stage) {
+  return Math.ceil(POWER_GATES[stage].lessons * paceRule().lessonMult);
+}
 
 /** Treino com mestre: quem conta e quanto rende. */
 const POWER_MASTER_RULES = Object.freeze({ xpMult: 1.25, minRelation: 2, minCultureBond: 2, minStageAbove: 1 });
@@ -3269,24 +3440,11 @@ function powerStageName(systemId, stage) {
   return (lore && lore.names[stage - 1]) || (common ? common.label : '');
 }
 
-/** O que a virada para o estágio pede, em prosa ('' quando não há virada). */
+/** O que o muro para o estágio pede, em prosa ('' quando não há muro). */
 function powerGateText(systemId, stage) {
+  if (systemId === 'akuma_no_mi') return FRUIT_GATE_TEXT[stage] || '';
   const lore = POWER_STAGE_LORE.find(l => l.id === systemId);
-  return (lore && lore['gate' + stage]) || '';
-}
-
-/**
- * Talento e dom de nascença de um capitão, só pela semente da campanha.
- * @param {string} seed
- * @param {string} systemId
- * @returns {{potential: string, birthright: (string|null)}}
- */
-function rollPowerBirth(seed, systemId) {
-  const rnd = npcRng('nascimento|' + String(seed || '') + '|' + systemId);
-  const weights = Object.keys(POWER_POTENTIAL).reduce((m, k) => { m[k] = POWER_POTENTIAL[k].weight; return m; }, {});
-  const potential = npcPickWeighted(rnd, weights);
-  const legend = powerBirthrightPath(systemId);
-  return { potential, birthright: legend && rnd() < POWER_BIRTHRIGHT.chance ? legend.id : null };
+  return (lore && lore['gate' + stage]) || POWER_GATE_COMMON[stage] || '';
 }
 
 /**
@@ -3878,8 +4036,65 @@ const BLACK_MARKET_RULES = Object.freeze({ maxLots: 5, everyDays: 3, minRank: 'C
  * Palavra dada: quem gosta do capitão pede uma coisa de outra ilha. Cumprir é voltar antes do prazo,
  * tendo passado por outro porto; passar do prazo (e da folga) quebra a promessa.
  */
+/**
+ * Dinheiro de gente perigosa e favor cobrado (ADR 0021). loan: valor do empréstimo; dailyPct: juros por dia;
+ * capMult: a dívida para de crescer neste tanto do que foi pego; dueDays: prazo antes de alguém vir cobrar;
+ * collectEvery: dias entre uma cobrança e a seguinte; lenderRanks: força de quem empresta; collectorRanks: força de quem
+ * vem, por vez (depois da última, vem quem emprestou).
+ * grudge: palavra quebrada vira inimigo, e waitDays depois ele vem ou manda alguém (ranks).
+ */
+const DEBT_RULES = freezeDeep({
+  loan: 20000, dailyPct: 5, capMult: 4, dueDays: 10, maxOpen: 2, collectEvery: 3,
+  lenderRanks: ['C', 'B'], collectorRanks: [['D', 'C'], ['C', 'B']],
+  enemyScore: -4,
+  grudge: { waitDays: 4, ranks: ['D', 'C'] }
+});
+
+/** Quanto se deve amanhã (função pura): os juros param em capMult vezes o que foi pego. */
+function debtAfterDay(debt) {
+  const amount = Math.max(0, Number(debt && debt.amount) || 0);
+  const cap = (Number(debt && debt.principal) || amount) * DEBT_RULES.capMult;
+  return Math.max(amount, Math.min(cap, Math.round(amount * (1 + DEBT_RULES.dailyPct / 100))));
+}
+
+/**
+ * Saque de navio mercante no mar (ADR 0021): o capitão só saqueia se quiser. sightPct: chance por dia de cruzar com um;
+ * guard: força de quem defende a carga, por mar; berries e supplies: o que o porão rende, antes do preço do mar;
+ * homeLoss: o que a ilha dona da carga passa a pensar do bando; alarmDays: dias em que a Marinha procura de perto.
+ */
+const RAID_RULES = freezeDeep({
+  sightPct: 35,
+  guard: { calmo: ['D', 'C'], 'Grand Line': ['C', 'B'], 'Novo Mundo': ['B', 'A'] },
+  berries: { E: 3000, D: 5000, C: 8000, B: 14000, A: 24000, S: 40000 }, supplies: 12,
+  homeLoss: 18, marineHeat: 2, alarmDays: 5, alarmPct: 40,
+  names: ['Boa Colheita', 'Santa Paciência', 'Três Irmãs', 'Dona Farinha', 'Sol de Segunda', 'Promessa Paga', 'Galinha Gorda', 'Moeda Limpa']
+});
+
+/**
+ * Prisão do capitão (ADR 0021). planDays: dias estudando a cela até a fuga ficar possível, por quem prendeu; crewDays:
+ * dias até o bando vir buscar, com crewMin de pé; fine: preço do carcereiro (minBerries ajustado ao mar ou posterPct do
+ * cartaz, o maior); sentenceDays: sem cartaz, a porta abre sozinha nesse prazo.
+ */
+const JAIL_RULES = freezeDeep({
+  planDays: { marinha: 3, cacador: 2 }, crewDays: 4, crewMin: 2,
+  fine: { minBerries: 4000, posterPct: 15 }, sentenceDays: 6
+});
+
+/**
+ * Morte de tripulante (ADR 0021), só com a opção ligada na criação. rounds: rodadas entre o aviso e a morte;
+ * mournDays: luto; morale e loyalty: o que o bando perde; funeral: o que o enterro devolve; unburied: o que se perde
+ * por dia, depois de graceDays, com o corpo sem enterro.
+ */
+const CREW_DEATH_RULES = freezeDeep({
+  rounds: 3, mournDays: 12, morale: 25, loyalty: 8,
+  funeral: { morale: 12, loyalty: 10 }, unburied: { graceDays: 3, loyalty: 3, floor: 20 }
+});
+
 const PROMISE_RULES = Object.freeze({
-  minRelation: 1, dueDays: 14, graceDays: 3, maxOpen: 3, supplies: 4,
+  minRelation: 1, dueDays: 14, graceDays: 3, maxOpen: 3, supplies: 4, brokenIsland: -8,
+  /** Quem ajuda cobra: o amigo socorre um bando sem nada (needBerries, needSupplies) e quer mais de volta (back) no prazo. */
+  help: Object.freeze({ minRelation: 2, needBerries: 1500, needSupplies: 20, berries: 4000, supplies: 15, back: 7000, dueDays: 20, remindDays: 5,
+    title: 'devolver a ajuda de {quem}, em {ilha}', kept: '{quem} conta as moedas na frente de todo mundo, guarda e só então sorri.' }),
   errands: Object.freeze([
     Object.freeze({ id: 'remedio', ask: 'trazer remédio de outra ilha', title: 'levar remédio para {quem}, em {ilha}', kept: '{quem} aperta o vidrinho com as duas mãos e demora a achar o que dizer.' }),
     Object.freeze({ id: 'carta', ask: 'levar uma carta e voltar com a resposta', title: 'voltar com a resposta da carta de {quem}, em {ilha}', kept: '{quem} lê a resposta de costas para todo mundo. Quando se vira, está sorrindo.' }),
@@ -3915,11 +4130,36 @@ const WARLORD_RULES = Object.freeze({
   })
 });
 
+/**
+ * Luta por assento: cada dono de assento vive numa ilha do mar dele, sempre a mesma na campanha. Quem o encontra lá
+ * pode desafiar; ninguém ganha assento de outro jeito além do convite do Governo.
+ */
+const SEAT_CHALLENGE = Object.freeze({
+  women: Object.freeze(['Isadora Macedo', 'Hortênsia Viana']),
+  yonkou: Object.freeze({ title: 'Imperador do Mar', risco: 'Quem perde para um Imperador pode acordar numa cela, sem navio ou sem nada' }),
+  shichibukai: Object.freeze({ title: 'Corsário do Governo', risco: 'O Governo não perdoa quem derruba um cão dele' })
+});
+
+/** Duelo com o capitão rival: só entre os dois, e só com o corpo em dia. */
+const DUEL_RULES = Object.freeze({ minHpPct: 60, openDays: 1 });
+
 /** De quantos em quantos dias dois bandos do mesmo mar se enfrentam (o dia certo sai da semente). */
 const CREW_CLASH_EVERY_DAYS = 7;
 
-/** Chance diária (%) de um ato sem testemunha ser descoberto, e por quantos dias ele ainda pode ser. */
-const DEED_DISCOVERY = Object.freeze({ dailyPct: 4, maxDays: 30 });
+/**
+ * Ato que ninguém viu só vira culpa com prova: chance (%) de sobrar uma no mar aberto, chance diária de alguém
+ * achá-la e por quantos dias ela ainda serve. Sem prova, o ato fica guardado para sempre.
+ */
+const DEED_DISCOVERY = Object.freeze({
+  dailyPct: 4, maxDays: 30, seaProofPct: 50,
+  seaProofs: Object.freeze([
+    'Um pescador achou o corpo na rede, com um pedaço da vela do bando enrolado no braço.',
+    'O bote chegou vazio à praia, com a marca da lâmina do capitão no banco.',
+    'Uma garrafa boiando trazia um bilhete de quem morreu, com o nome do navio.'
+  ]),
+  /** Quem foi avisado sabe quem avisou, e gente salva conta história. */
+  warnedProof: 'Um dos avisados bebeu demais e contou quem mandou o recado.'
+});
 
 /** Membros do bando no banco, na ordem de entrada. */
 function strawHatMembers() {
@@ -4246,14 +4486,11 @@ const ARC1_RULES = Object.freeze({
     Object.freeze({ id: 'tesouro', label: 'O tesouro que ele guardava' }),
     Object.freeze({ id: 'gancho', label: 'Deixar o mar inicial' })
   ]),
-  /** Ritmo em número de cenas: quando o diretor garante que a oportunidade aparece. */
+  /** Sem prazo de cenas: o mundo anda pelo calendário, e cada um aparece por um motivo dele. */
   pacing: Object.freeze({
-    rivalLatestScene: 3,        // a rival aparece no máximo na 3ª cena
-    antagonistFromScene: 2,     // o antagonista é apresentado a partir da 2ª cena
-    companionEveryScenes: 2,    // sem o companheiro do marco, alguém da classe aparece a cada 2 cenas
-    confrontMinScene: 4,        // o confronto final é oferecido a partir da 4ª cena
-    ignoreScenes: 12,           // o capitão deixou para lá: a rival resolve e fica com o cofre
-    pursueScenes: 3             // o bando mudou de ilha: o antagonista chega atrás
+    rivalWithinDays: 3,         // a rival já vinha para cá: chega entre o primeiro dia e este, pela semente
+    pursueDays: 2,              // o bando mexeu com o antagonista e foi embora: ele chega atrás depois disto
+    ignoreDays: 10              // ninguém mexeu com ele: a rival resolve e fica com o cofre
   }),
   antagonist: Object.freeze({
     // Abaixo dos capitães de bando jovem (rank C): o East Blue é calmo e o primeiro chefe
@@ -4303,6 +4540,7 @@ const ARC1_RULES = Object.freeze({
     salvarCapitao: Object.freeze({ delta: 3, trust: true, big: true, label: 'salvou a vida do capitão rival' }),
     devolver: Object.freeze({ delta: 2, big: true, label: 'devolveu o que foi tirado' }),
     disputarLimpo: Object.freeze({ delta: 1, label: 'disputou o mesmo alvo sem trapaça' }),
+    fugirDuelo: Object.freeze({ delta: -1, label: 'largou um duelo no meio' }),
     provocar: Object.freeze({ delta: -1, label: 'provocou o bando rival' }),
     humilhar: Object.freeze({ delta: -2, betrayal: true, label: 'humilhou o bando rival em público' }),
     trair: Object.freeze({ delta: -3, betrayal: true, label: 'traiu a palavra dada' }),
@@ -4314,7 +4552,7 @@ const ARC1_RULES = Object.freeze({
     rest_respiro: 8, tavern_round: 3, voyage_day: 24, arc_rival: 2, arc_antagonist: 4, arc_treasure: 2, arc_depart: 1, faction_step: 2,
     arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_hold: 1, arc_hide: 24, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
     train_power: 4, second_path: 4, seal_pact: 1, heal_power: 1, collect_material: 3, scout_place: 4,
-    mentor_civil: 4, rare_meet: 1, straw_hat: 4, warlord_pact: 3, give_word: 1, culture_act: 4, culture_event: 2
+    mentor_civil: 4, rare_meet: 1, straw_hat: 4, warlord_pact: 3, give_word: 1, raid_merchant: 2, jail_act: 24, crew_funeral: 4, combat_save: 1, seat_challenge: 1, rival_duel: 1, culture_act: 4, culture_event: 2
   }),
   /** Maré: duas cheias por dia, cada uma 25 minutos mais tarde que a do ciclo anterior. */
   tide: Object.freeze({ firstHighMinute: 6 * 60, periodMinutes: 745, fullWindowMinutes: 90 }),
@@ -4936,7 +5174,7 @@ function playerBountyAfterFeat(current, rank, r) {
   if (!cur) return bountyAfterPoster(0, rank, r);
   const band = BOUNTY_BANDS[String(rank || 'E').toUpperCase()] || BOUNTY_BANDS.E;
   const [lo, hi] = cur < band[0] ? PLAYER_POSTER_PACE.gapPct : PLAYER_POSTER_PACE.stepPct;
-  const pct = (lo + (hi - lo) * (Number(r) || 0)) / 100;
+  const pct = (lo + (hi - lo) * (Number(r) || 0)) / 100 * paceRule().fameMult;
   const next = cur < band[0] ? cur + (band[0] - cur) * pct : Math.min(Math.max(band[1], cur), cur + (band[1] - band[0]) * pct);
   return roundBounty(Math.max(cur + 100000, next));
 }
@@ -5176,7 +5414,13 @@ function islandMarketView(target, ref, dayOpt, yesterdayStocks) {
     const rep = living.playerRep ? Number(living.playerRep[ctl.fac]) : NaN;
     const standing = sheet && Number.isFinite(rep) ? factionStanding(rep) : null;
     if (standing && standing.priceMult !== 1) parts.push({ label: standing.label + ' com ' + sheet.nome, mult: standing.priceMult, standing: standing.id });
+    // O que o povo desta ilha lembra do bando, gostem ou não dele os donos do lugar.
+    const posture = islandPosture(islandReputationIn(s, isl)).posture;
+    if (ISLAND_WELCOME[posture].priceMult !== 1) parts.push({ label: 'Ilha ' + posture.toLowerCase(), mult: ISLAND_WELCOME[posture].priceMult, posture });
   }
+  const race = raceById(s.captainCanon && s.captainCanon.race);
+  const raceMult = race.rules.prices[region] || race.rules.prices.rest || 1;
+  if (raceMult !== 1) parts.push({ label: 'Como tratam um ' + race.name + ' aqui', mult: raceMult });
   const conditions = parts.reduce((m, p) => m * p.mult, 1);
 
   const goods = ECONOMY_GOODS.map(g => {
@@ -5255,6 +5499,7 @@ const DEED_TYPES = freezeDeep({
   'vitoria-marinha': { tipo: 'vitoria-marinha', rep: { 'fac-mar': -10, 'fac-gov': -5, 'fac-mn': 2, 'fac-rev': 3 }, povo: 0, feat: 1, econ: 'combatente', marineDefeat: true, verdade: 'O bando de {capitao} venceu {oficial} em {ilha}.' },
   'afundar-navio-marinha': { tipo: 'vitoria-marinha', rep: { 'fac-mar': -20, 'fac-gov': -10, 'fac-mn': 5, 'fac-rev': 5 }, povo: 0, feat: 2, econ: 'batalha', marineDefeat: true, verdade: 'O bando de {capitao} afundou um navio da Marinha perto de {ilha}.' },
   'base-atacada': { tipo: 'base-atacada', rep: { 'fac-mar': -25, 'fac-gov': -15, 'fac-rev': 5 }, povo: -5, feat: 3, econ: 'guerra', marineDefeat: true, verdade: 'O bando de {capitao} atacou o posto da Marinha em {ilha}.' },
+  'saque-mercante': { tipo: null, rep: { 'fac-mar': -12, 'fac-gov': -4, 'fac-mn': 3, 'fac-hun': -2 }, povo: 0, feat: 1, econ: 'ataque', marineDefeat: false, verdade: 'O bando de {capitao} saqueou um navio mercante de {ilha}.' },
   'fuga-prisao': { tipo: 'fuga-prisao', rep: { 'fac-mar': -15, 'fac-gov': -10, 'fac-rev': 3 }, povo: 0, feat: 2, econ: null, marineDefeat: true, verdade: 'O bando de {capitao} fugiu da cela em {ilha}.' },
   'salvamento': { tipo: 'salvamento', rep: { 'fac-mar': 5, 'fac-rev': 5 }, povo: 15, feat: 0, econ: null, marineDefeat: false, verdade: 'O bando de {capitao} tirou civis do perigo em {ilha}.' },
   'libertar-ilha': { tipo: 'salvamento', rep: { 'fac-mar': -10, 'fac-gov': -15, 'fac-rev': 15 }, povo: 20, feat: 2, econ: 'paz', marineDefeat: false, verdade: 'O bando de {capitao} derrubou quem oprimia {ilha}.' },
@@ -5297,8 +5542,6 @@ const DEED_TUNING = freezeDeep({
   staleDays: 7,
   /** Edições guardadas no registro. */
   editionsKept: 20,
-  /** O cartaz do capitão vale pelo menos isto vezes o de qualquer membro. */
-  captainOverMember: 1.1,
   /** Cartazes acumulados antes do fim do arco 1 entram no primeiro cartaz até este teto de passos. */
   maxPendingSteps: 2,
   /** Versão do Governo quando a Marinha perde (seção 6: nunca "derrota"; recuo, incidente, operação). */
@@ -5970,6 +6213,7 @@ function pursuitBandFor(total) {
 /**
  * Alguém chega atrás do cartaz nesta cena? (função pura)
  * @param {{total: number, heat?: Object<string, number>, hunt?: (null|{fac: string}), present: string[], part?: string}} ctx
+ *   extraPct: procura reforçada (depois de um saque no mar); welcome: quanto a ilha ajuda quem procura (ISLAND_WELCOME.pursuitMult);
  *   present: ids das facções que têm gente na região (fac-mar, fac-hun); part: parte do dia (sem ela, vale a tarde)
  * @param {number} roll 0–1, a chance de alguém chegar
  * @param {number} sideRoll 0–1, quem é
@@ -5983,7 +6227,7 @@ function pursuitPick(ctx, roll, sideRoll) {
   const heatOf = (id) => Math.max(0, Number((c.heat || {})[id]) || 0);
   const hunted = (id) => Boolean(c.hunt && c.hunt.fac === id);
   const part = DAY_PARTS[c.part] || DAY_PARTS.tarde;
-  const pct = (band.scenePct + sides.reduce((s, id) => s + heatOf(id) * PURSUIT.heatPct + (hunted(id) ? PURSUIT.huntPct : 0), 0)) * part.pursuitMult;
+  const pct = ((Number(c.extraPct) || 0) + band.scenePct + sides.reduce((s, id) => s + heatOf(id) * PURSUIT.heatPct + (hunted(id) ? PURSUIT.huntPct : 0), 0)) * part.pursuitMult * (Number(c.welcome) || 1);
   if (Number(roll) * 100 >= pct) return null;
   const weights = sides.map(id => (id === 'fac-hun' ? band.hunterPct : 100 - band.hunterPct) + heatOf(id) * PURSUIT.heatWeight + (hunted(id) ? PURSUIT.huntWeight : 0) + (part.pursuitSide && part.pursuitSide.fac === id ? part.pursuitSide.weight : 0));
   const x = Number(sideRoll) * weights.reduce((s, w) => s + w, 0);
@@ -6046,16 +6290,13 @@ const ARC_TUNING = freezeDeep({
   ARC5_MAX_DAYS_IN_PARADISE: 90,
   k_rank: 8000000,
   k_feito: 3000000,
-  peso: { capitao: 1, bracoDireito: 0.8, terceiro: 0.65 },
   EVIDENCE_COUNT: 2,
-  /** O capitão fica acima do membro mais caro por esta margem. */
-  captainMargin: 1.1,
   /** Cartaz dos outros tripulantes depois da catástrofe: multiplica o atual ou nasce neste valor. */
   otherCrewMult: 1.5,
   otherCrewFirstPoster: 5000000,
   /** Quem do bando não é Supernova (e todos, antes do arco 5) para aqui, abaixo do limiar. */
   belowThreshold: 99000000,
-  /** Menos gente viva que isto (capitão incluído) segura a catástrofe. */
+  /** Menos gente viva que isto (capitão incluído) segura a catástrofe: os Supernovas do bando são sempre três. */
   minCrewAlive: 3,
   /** Primeira metade do Paraíso e arquipélago de passagem, pelo número da ilha na Grand Line. */
   paradiseHalfPos: 200,
@@ -6063,11 +6304,10 @@ const ARC_TUNING = freezeDeep({
   /** O marco 15 do Chapéu de Palha e a catástrofe nunca caem na mesma ilha nesta janela de dias. */
   strawHatMilestone: 15,
   strawHatGuardDays: 7,
-  /** Cenas entre duas sementes, entre dois convites de viagem e entre dois convites de tripulante. */
+  /** Cenas entre duas sementes e entre dois convites de viagem. */
   seedEveryScenes: 2,
   voyageHintEveryScenes: 2,
   memberDeedEveryScenes: 3,
-  recruitEveryScenes: 2,
   /** Cenas da escalada; se ninguém joga cena, a catástrofe vem depois destes dias. */
   escalationScenes: 2,
   escalationMaxDays: 3,
@@ -6092,9 +6332,6 @@ const ARC_TUNING = freezeDeep({
   farDelayDays: 3,
   /** Fora do caminho (dias): só nos Blues, de volta neles depois do arco 2, longe de qualquer palco no arco 5. */
   offPathDays: { arc2: 120, back: 45, waiting: 45 },
-  /** Bando com menos de três: dias até a história seguir com quem houver, e teto de convites. */
-  shortCrewDays: 30,
-  recruitInvites: 3,
   /** Crise: na segunda vez sem responder, ficar de pé já é o ato. */
   holdsToAct: 2,
   /** Esconder-se antes da fuga: cada dia poupa casco e sobe o risco de captura. */
@@ -6399,43 +6636,39 @@ function forgeEvidence(facts, seed, count) {
 }
 
 /**
- * Quem são o braço direito e o terceiro nome (6.3 e 6.4), pelos feitos públicos.
+ * Os dois tripulantes que viram Supernova com o capitão (6.3 e 6.4): só os feitos públicos contam. No empate pelo
+ * primeiro lugar, o braço direito vem antes, depois quem é Combatente.
  * @param {Array<{id: string, classId: string, rightHand?: boolean}>} members tripulantes vivos e livres
  * @param {Object<string, number>} feats feitos públicos por id
- * @returns {{rightHand: (object|null), third: (object|null), tied: object[]}} `tied`: empate pelo terceiro lugar
+ * @returns {{first: (object|null), second: (object|null), tied: object[]}} `tied`: empate pela segunda vaga
  */
 function rankPublicDeeds(members, feats) {
   const f = feats || {};
   const score = (m) => Number(f[m.id]) || 0;
-  const list = (members || []).slice().sort((a, b) => score(b) - score(a) || String(a.id).localeCompare(String(b.id)));
-  const rightHand = list.find(m => m.rightHand) || list.find(m => m.classId === 'combatente') || list[0] || null;
-  const rest = list.filter(m => m !== rightHand);
-  const third = rest[0] || null;
-  const tied = third ? rest.filter(m => score(m) === score(third)) : [];
-  return { rightHand, third, tied: tied.length > 1 ? tied : [] };
+  const post = (m) => (m.rightHand ? 2 : m.classId === 'combatente' ? 1 : 0);
+  const list = (members || []).slice().sort((a, b) => score(b) - score(a) || post(b) - post(a) || String(a.id).localeCompare(String(b.id)));
+  const [first = null, ...rest] = list;
+  const second = rest[0] || null;
+  const tied = second ? rest.filter(m => score(m) === score(second)) : [];
+  return { first, second, tied: tied.length > 1 ? tied : [] };
 }
 
 /** Recompensa de um Supernova (6.7), já em milhões redondos e nunca abaixo do limiar. */
-function supernovaBounty(m, peso) {
+function supernovaBounty(m) {
   const T = ARC_TUNING;
   const base = 3 * (Number(m.bounty) || 0) + T.k_rank * (Math.max(0, rankIndex(m.rank)) + 1) + T.k_feito * (Number(m.feats) || 0);
-  return Math.round(Math.max(T.SUPERNOVA_THRESHOLD, base * peso) / 1000000) * 1000000;
+  return Math.round(Math.max(T.SUPERNOVA_THRESHOLD, base) / 1000000) * 1000000;
 }
 
 /**
- * Os cartazes depois da catástrofe: três acima do limiar, o capitão no topo, o resto abaixo.
- * @param {{captain: object, rightHand: object, third: object, others?: object[]}} group cada um {id, bounty, rank, feats}
+ * Os cartazes depois da catástrofe: três acima do limiar, cada um pelo que fez, e o resto abaixo. Ninguém fica no topo
+ * por cargo: se um tripulante fez mais que o capitão, vale mais que o capitão.
+ * @param {{captain: object, crew: object[], others?: object[]}} group cada um {id, bounty, rank, feats}
  */
 function supernovaBounties(group) {
   const T = ARC_TUNING;
-  // Alguém dos três pode ter morrido entre o ato e o cartaz: quem falta não ganha valor.
-  const right = group.rightHand ? supernovaBounty(group.rightHand, T.peso.bracoDireito) : 0;
-  const third = group.third ? supernovaBounty(group.third, T.peso.terceiro) : 0;
-  const top = Math.max(right, third);
-  let cap = supernovaBounty(group.captain, T.peso.capitao);
-  if (cap <= top) cap = Math.ceil(top * T.captainMargin / 1000000) * 1000000;
   const others = (group.others || []).map(o => ({ id: o.id, bounty: roundBounty(Math.min(T.belowThreshold, (Number(o.bounty) || 0) > 0 ? Math.max(o.bounty, o.bounty * T.otherCrewMult) : T.otherCrewFirstPoster)) }));
-  return { captain: cap, rightHand: right, third, others };
+  return { captain: supernovaBounty(group.captain), crew: group.crew.map(supernovaBounty), others };
 }
 
 /** Alcunha que o Governo escreve no cartaz: o ato, o jeito da classe e a afinidade (6.5). */

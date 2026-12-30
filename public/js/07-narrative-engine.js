@@ -253,6 +253,12 @@ const ILLUSTRATION_TOLD = Object.freeze(['criatura', 'poder', 'navio', 'bandeira
 /** Tipos de imagem deitada (16:9); o resto é quadrado. */
 const ILLUSTRATION_WIDE = Object.freeze(['ilha', 'navio', 'cena']);
 
+/** Raça e corpo do capitão para quem escreve a cena; '' quando ele é humano comum. */
+function captainLookForProse(s) {
+  const race = raceById(s && s.captainCanon && s.captainCanon.race);
+  return race.id === RACES[0].id ? '' : `${race.name}: ${race.look}`;
+}
+
 /**
  * Quem ou o que vai na imagem, com o que o jogo sabe agora.
  * `auto`: pode ser desenhado sem o jogador tocar. `rumor`: o capitão ainda não viu; só ganha imagem se o jogador pedir.
@@ -278,8 +284,10 @@ function illustrationSubject(kind, data) {
   }
   const cc = state.captainCanon || {};
   if (state.started && name === (state.meta.captainName || 'Capitão')) {
-    const who = { name, age: cc.age, description: cc.description, classId: cc.classId, subclass: cc.subclass, isCaptain: true };
-    return { kind, key: 'pessoa:capitao:' + illustrationHash([name, cc.age, cc.description, cc.classId].join('|')), name, data: who, mark: ILLUSTRATION_MARKS[cc.classId] ? cc.classId : 'capitao', auto: true, rumor: false };
+    const race = captainRace();
+    const human = race.id === RACES[0].id;
+    const who = { name, age: cc.age, description: cc.description, classId: cc.classId, subclass: cc.subclass, raceLook: human ? '' : race.look, isCaptain: true };
+    return { kind, key: 'pessoa:capitao:' + illustrationHash([name, cc.age, cc.description, cc.classId].concat(human ? [] : race.id).join('|')), name, data: who, mark: ILLUSTRATION_MARKS[cc.classId] ? cc.classId : 'capitao', auto: true, rumor: false };
   }
   const npc = (state.npcs || []).find(n => n && n.name === name) || null;
   const mate = (state.crew || []).find(c => c && c.name === name) || null;
@@ -396,6 +404,15 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
    * sem decidir nada pelo jogador (guia do narrador, seção 6.3). A IA, quando ligada, troca esta
    * fala pela ação escolhida dita em voz alta (captainLine).
    */
+  /** A cela: imagens por quem prendeu, e o bando que não esqueceu. */
+  const JAIL_LINES = {
+    marinha: ['A cela dá para o pátio, e no pátio marcham desde cedo.', 'Uma goteira cai no mesmo lugar desde ontem. O balde já encheu.', 'O carcereiro lê o cartaz do lado de fora, olha para dentro e compara.', 'Botas no corredor. Passam direto.', 'A luz entra por uma fresta e anda um palmo até a janta.'],
+    cacador: ['O porão cheira a peixe velho e corda molhada.', 'Lá em cima, alguém discute quanto vale o que está aqui embaixo.', 'A corrente alcança o balde, mas não alcança a porta.', 'Jogam cartas do outro lado da tábua, e alguém rouba no jogo.', 'O chão balança um pouco: o porão fica em cima da água.'],
+    bando: ['Do lado de fora do muro, alguém assobia uma música que só o bando conhece.', 'Dentro do pão tinha um bilhete: aguenta.', 'Um vendedor de frutas passa três vezes na mesma rua, e anda igual a alguém do bando.'],
+    perto: ['Hoje o assobio veio de mais perto, e veio de dois lados.', 'Uma pedrinha bate na grade. Depois outra. Alguém está contando a distância.', 'O vendedor de frutas parou de vender. Só olha o muro.']
+  };
+  const JAIL_VOICES = ['Já dormi em lugar pior.', 'Grade enferruja. Eu espero.', 'Quantos passos ele deu? Conta de novo.', 'Se é para ficar aqui, que tenha sopa.', 'Eles sabem onde eu tô. Eu também sei onde eles tão.'];
+  const GRIEF_LINES = ['Alguém põe um prato a mais na mesa e só repara quando ninguém senta. Era o de {quem}.', 'O lugar de {quem} continua vazio, e todo mundo dá a volta por ele.', 'Alguém começa uma história com o nome de {quem} e não termina.', 'As coisas de {quem} estão numa caixa. Ninguém decidiu o que fazer com a caixa.', 'De noite, alguém canta baixo a música preferida de {quem}, e erra a letra.'];
   const CAP_VOICES = {
     combat: ["Ninguém corre. Olho no da frente.", "Pés firmes. Quem escorregar, levanta sozinho.", "Eles vieram. Então vamos.", "Conta os da frente. Eu conto os de trás.", "Deixa a porta livre. Alguém vai querer sair.", "Respira antes. Depois não vai dar tempo."],
     investigate: ["Ouvido aberto e boca fechada.", "Alguém aqui sabe mais do que diz.", "Devagar. O cais fala sozinho se a gente deixar.", "Paga a bebida e espera. Quem quer contar, conta.", "Repara em quem parou de falar quando a gente entrou.", "Uma pergunta por vez. E a mais importante por último."],
@@ -665,6 +682,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
   /** O que o cais acha do bando, conforme a fama no lugar. */
   const REPUTATION_LINES = {
+    proibida: ['Uma porta bate, depois outra. Em meia rua não sobra uma aberta.', 'Alguém riscou a bandeira do bando na parede do mercado e passou um traço por cima.', 'O padeiro vê quem é, vira a placa e apaga o forno.', 'Um velho fica no meio da rua até o bando dar a volta. Ninguém pede que ele saia.'],
+    aliada: ['Uma criança corre na frente gritando que eles voltaram.', 'A dona da pensão já está com a mesa posta e reclama da demora.', 'Um pescador entrega um peixe embrulhado e recusa a moeda.', 'Quando um estranho pergunta pelo bando, três pessoas apontam para três lados diferentes.'],
     ruim: ['Pelo cais, olhares desconfiados acompanham cada passo do seu bando.', 'Uma mãe troca o filho de lado quando o bando passa.', 'O vendedor guarda o troco na mão e espera vocês irem embora.', 'Alguém cospe no chão, não perto o bastante para ser ofensa.'],
     boa: ['Pelo cais, o nome do grupo já circula com respeito discreto entre os marinheiros.', 'Um estivador abre caminho com a caixa no ombro e acena com o queixo.', 'A dona da banca separa a fruta melhor sem dizer nada.', 'Dois moleques brigam para ver quem vai ser o capitão na brincadeira.'],
     neutra: ['Pelo cais, ninguém subestima desconhecidos que chegam com postura firme.', 'Perguntam de onde o bando veio, e não perguntam mais nada.', 'Os marinheiros medem o tamanho da bagagem antes do tamanho das pessoas.', 'O fiscal anota alguma coisa e não mostra o quê.']
@@ -946,6 +965,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       captain: {
         name: sanitizeNarrativeOutput((s.meta && s.meta.captainName) || 'Capitão'),
         affinity: sanitizeNarrativeOutput((s.captainCanon && s.captainCanon.affinity) || 'Haki'),
+        look: captainLookForProse(s),
         chosenArc1Fruit: sanitizeNarrativeOutput((s.captainCanon && s.captainCanon.chosenArc1Fruit) || ''),
         powers: powerSummary ? powerSummary.powers.map(sanitizeNarrativeOutput) : [],
         lastTechnique: powerSummary && powerSummary.lastTechnique ? sanitizeNarrativeOutput(powerSummary.lastTechnique) : null,
@@ -999,7 +1019,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (rival && rival.met && rival.act) {
       const texts = {
         cumprirPacto: [`Propor a ${rival.captainName} um pacto contra ${beats.antagonist ? beats.antagonist.name : 'quem manda no cais'}, e cumprir a parte do bando`, `${cap} e ${rival.captainName} apertam as mãos sobre um barril; cada bando faz a sua parte.`],
-        honrarDuelo: [`Aceitar o duelo que ${rival.captainName} propõe, nas regras dele`, `${cap} aceita o duelo sem truque, e o cais faz roda.`],
+        honrarDuelo: [`Duelar com ${rival.captainName}, só os dois, até alguém cair`, `${cap} aceita as regras de ${rival.captainName}, e o cais faz roda.`],
         dividirSaque: [`Dividir com ${rival.name} o que o bando achou no porto`, `${cap} põe metade do achado na mesa de ${rival.captainName}, sem pedir nada de volta.`],
         disputarLimpo: [`Disputar com ${rival.name} o mesmo serviço do cais, sem trapaça`, `Os dois bandos correm atrás do mesmo serviço, e ninguém puxa tapete de ninguém.`],
         provocar: [`Provocar ${rival.captainName} na frente do bando dele`, `${cap} diz em voz alta o que pensa de ${rival.name}, e o cais ri.`],
@@ -1008,16 +1028,17 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       };
       const t = texts[rival.act];
       if (t) {
-        const positive = ['cumprirPacto', 'honrarDuelo', 'dividirSaque', 'disputarLimpo', 'devolver'].includes(rival.act);
+        const duel = rival.act === 'honrarDuelo';
+        const positive = ['cumprirPacto', 'dividirSaque', 'disputarLimpo', 'devolver'].includes(rival.act);
         out.push({
           id: `opt-${sceneNumber}-arc-rival`,
           label: t[0],
           rumo: 'Bando rival',
           prioridade: positive ? 'Confiança entre bandos' : 'Respeito pela força',
-          risco: positive ? 'Quem confia pode ser traído' : 'Rival ofendido não esquece',
-          preco: positive ? 'A palavra do capitão' : 'A paz no cais',
+          risco: duel ? 'O bando só assiste, e quem corre fica marcado' : positive ? 'Quem confia pode ser traído' : 'Rival ofendido não esquece',
+          preco: duel ? 'Dias de ferida, se perder' : positive ? 'A palavra do capitão' : 'A paz no cais',
           outcome: t[1],
-          engineAction: { type: 'arc_rival_act', actId: rival.act, reason: t[1] }
+          engineAction: duel ? { type: 'rival_duel', name: rival.captainName } : { type: 'arc_rival_act', actId: rival.act, reason: t[1] }
         });
       }
     }
@@ -1187,6 +1208,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const out = [];
     const add = (key, label, rumo, prioridade, risco, preco, outcome, engineAction) => out.push({ id: `opt-${sceneNumber}-gente-${key}`, label, rumo, prioridade, risco, preco, outcome, engineAction });
     if (who.rare) add('rara', who.rare.label, 'Gente de passagem', 'Uma chance que não volta', 'Não se sabe com quem se está falando', 'Um pouco de coragem', `${cap} atravessa a rua antes que a coragem passe.`, { type: 'rare_meet' });
+    if (who.seat) add('assento', `Desafiar ${who.seat.name}, ${who.seat.title}`, 'Luta por assento', 'Um lugar entre os maiores do mar', who.seat.risco, 'Tudo o que o bando tem', `${cap} atravessa o porto inteiro até a mesa de ${who.seat.name}.`, { type: 'seat_challenge', name: who.seat.name });
     if (who.hatHere) {
       who.hatHere.choices.forEach(id => {
         const c = STRAW_HAT_SCENE.choices[id];
@@ -1198,7 +1220,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       add('chapeu-ir', a.invited ? `Atender ao chamado do garoto do chapéu e zarpar para ${a.name}` : `Seguir o boato do chapéu de palha até ${a.name}`, 'Chapéu de palha', 'Chegar antes de tudo acabar', 'Encrenca dos outros também sangra', 'Dias de mar', `${cap} abre a carta e procura ${a.name} com o dedo.`, { type: 'straw_hat', choice: 'ir' });
       if (a.invited) add('chapeu-nao', 'Mandar dizer que desta vez o bando não vai', 'Chapéu de palha', 'O próprio rumo', 'Nenhum: amigo entende', 'Uma festa perdida', `${cap} lê o bilhete duas vezes e balança a cabeça.`, { type: 'straw_hat', choice: 'recusar' });
     }
-    if (who.word.keep) add('cumprir', `Entregar o que foi prometido a ${who.word.keep.npc}`, 'Palavra dada', `A confiança de ${who.word.keep.npc}`, 'Nenhum', hasOwnShip() ? 'Um canto do porão' : 'Espaço na mochila', `${cap} atravessa a rua com o embrulho debaixo do braço.`, { type: 'give_word', choice: 'cumprir' });
+    if (who.word.help) add('ajuda', `Pedir ajuda a ${who.word.help.name} para o bando não parar`, 'Favor', 'Dinheiro e comida hoje', 'Quem ajuda cobra, e quem não devolve ganha um inimigo', `Devolver ${formatBerries(PROMISE_RULES.help.back)} até o dia ${Number(state.worldDay) + PROMISE_RULES.help.dueDays}`, `${cap} engole o orgulho e bate na porta de ${who.word.help.name}.`, { type: 'give_word', choice: 'ajuda' });
+    if (who.word.keep && who.word.keep.errand === 'ajuda') add('cumprir', `Devolver a ajuda de ${who.word.keep.npc}`, 'Palavra dada', `A confiança de ${who.word.keep.npc}`, 'Nenhum', formatBerries(who.word.keep.back), `${cap} conta o dinheiro antes de sair e conta de novo na porta.`, { type: 'give_word', choice: 'cumprir' });
+    else if (who.word.keep) add('cumprir', `Entregar o que foi prometido a ${who.word.keep.npc}`, 'Palavra dada', `A confiança de ${who.word.keep.npc}`, 'Nenhum', hasOwnShip() ? 'Um canto do porão' : 'Espaço na mochila', `${cap} atravessa a rua com o embrulho debaixo do braço.`, { type: 'give_word', choice: 'cumprir' });
     if (who.word.ask) add('prometer', `Prometer a ${who.word.ask.name} ${who.word.ask.errand.ask}`, 'Palavra dada', `A confiança de ${who.word.ask.name}`, 'Promessa esquecida vira conversa de cais', 'Voltar aqui a tempo', `${cap} ouve o pedido até o fim.`, { type: 'give_word', choice: 'dar' });
     if (who.friend) add('treino', `Ensinar ${who.friend.name} a se defender`, 'Amizade', `O futuro de ${who.friend.name}`, 'Quem aprende a lutar arruma briga', 'Uma tarde inteira', `${cap} separa dois pedaços de pau e chama ${who.friend.name} para o fundo do cais.`, { type: 'mentor_civil', npcId: who.friend.id });
     return out;
@@ -1263,8 +1287,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
   /**
    * Quem encara um inimigo escolhe também com quê: a técnica que mais fere, uma que abre a guarda e,
    * contra corpo de elemento, a água parada. Os números ficam no motor (UVP_POWER_ENGINE.fightChoices).
+   * @param {object} [sight] o que já se sabe do inimigo (roundChoices): só quem leu o elemento dele vê se a técnica rende
    */
-  function buildPowerFightOptions(foe, key, ctx) {
+  function buildPowerFightOptions(foe, key, ctx, sight) {
     const { cap, sceneNumber } = ctx;
     const f = window.UVP_POWER_ENGINE.fightChoices(foe.id, sceneNumber);
     const out = [];
@@ -1275,7 +1300,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (f.technique && f.technique.overexert) {
       add('forcar', `Forçar ${f.technique.name} contra ${foe.name}, além do limite`, 'Passar do próprio limite', 'O corpo paga por alguns dias', 'Uma lesão certa', `${cap} já não tem de onde tirar força, e tira assim mesmo.`, { powerTechniqueId: f.technique.id, overexert: true });
     } else if (f.technique) {
-      add('tecnica', `Usar ${f.technique.name} contra ${foe.name}`, f.technique.note, 'Gastar o que pode faltar depois', 'Energia do poder', `${cap} para de medir ${foe.name} e solta ${f.technique.name}.`, { powerTechniqueId: f.technique.id });
+      add('tecnica', `Usar ${f.technique.name} contra ${foe.name}`, elementHint(f.technique, sight) || f.technique.note, 'Gastar o que pode faltar depois', 'Energia do poder', `${cap} para de medir ${foe.name} e solta ${f.technique.name}.`, { powerTechniqueId: f.technique.id });
     }
     if (f.setup && sceneNumber % 2 === 0) {
       const how = { defesa: `Segurar o golpe de ${foe.name} com ${f.setup.name}`, suporte: `Preparar o próximo golpe com ${f.setup.name}`, anulacao: `Calar o poder de ${foe.name} com ${f.setup.name}` };
@@ -1285,6 +1310,13 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       add('agua', `Arrastar ${foe.name} para a água parada do cais`, 'Calar a fruta dele', f.ownFruit ? 'A fruta do capitão se cala junto' : 'Brigar com água pela cintura', 'Roupa encharcada e fôlego curto', `${cap} agarra ${foe.name} pela gola e os dois caem na bacia do cais, onde a água não corre.`, { inWater: true });
     }
     return { options: out, steelTouches: f.steelTouches };
+  }
+
+  /** "Água contra fogo: fere mais", quando o elemento do inimigo já foi lido e a tabela pesa. */
+  function elementHint(tech, sight) {
+    const foeEl = sight && sight.element && sight.element.id;
+    if (!foeEl || !tech.element || tech.edge === 1) return '';
+    return `${ELEMENT_TABLE[tech.element].label} contra ${ELEMENT_TABLE[foeEl].label.toLowerCase()}: ${tech.edge > 1 ? 'fere mais' : 'fere menos'}`;
   }
 
   /** Risco do golpe comum contra quem o aço não encontra. */
@@ -1298,10 +1330,12 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const mat = window.UVP_CRAFT_ENGINE.materialHere();
     if (mat) add('material', mat.label, 'Oficina', mat.name, mat.risco, 'Meio dia de trabalho pesado', `${cap} arregaça as mangas e segue quem conhece o caminho.`, { type: 'collect_material', matId: mat.id });
     const sheet = window.UVP_POWER_ENGINE.getPowerSheet();
-    if (sheet && sheet.systems.length && !sheet.trainedToday && !ctxNow.needsRespiro && sceneNumber % 2 === 0) {
-      const sys = sheet.systems[(sceneNumber / 2) % sheet.systems.length];
-      const master = sys.id === sheet.affinityId ? window.UVP_POWER_ENGINE.masterHere() : null;
-      const what = sys.id === 'akuma_no_mi' ? 'o poder da fruta, longe da água' : sys.label + (master ? (master.name ? ' com ' + master.name : ' com um mestre da ilha') : ', longe dos olhos do cais');
+    // No muro, treinar sozinho não leva a nada: a cena só oferece o treino com quem possa ensinar.
+    const lessons = sheet && !sheet.trainedToday && !ctxNow.needsRespiro && sceneNumber % 2 === 0
+      ? sheet.systems.map(s => ({ sys: s, master: window.UVP_POWER_ENGINE.masterHere(s.id) })).filter(x => x.master || !(x.sys.gate && x.sys.gate.held)) : [];
+    if (lessons.length) {
+      const { sys, master } = lessons[(sceneNumber / 2) % lessons.length];
+      const what = (sys.id === 'akuma_no_mi' ? 'o poder da fruta' : sys.label) + (master ? (master.name ? ' com ' + master.name : ' com um mestre da ilha') : ', longe dos olhos do cais');
       add('treino', 'Treinar ' + what, 'Treino', sys.gate && sys.gate.held ? sys.gate.text : 'Domínio do próprio poder', 'Chegar cansado na próxima briga', 'Uma tarde inteira e os braços do dia seguinte', `${cap} acha um canto vazio atrás de ${loc} e começa do começo.`, { type: 'train_power', systemId: sys.id });
     }
     const pe = window.UVP_POWER_ENGINE;
@@ -1325,6 +1359,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     noite: ['A noite cai de uma vez, como faz por aqui.', 'Escurece, e as vozes ficam mais baixas e mais próximas.', 'As lanternas acendem uma por uma, e cada uma esconde um canto.']
   };
 
+  /** Pescaria rende mais para quem nada bem. */
+  const catchOf = () => DAY_PART_JOBS.pesca.supplies + (captainSwim() === 'bem' ? RACE_RULES.fishing : 0);
+
   /** O que só esta parte do dia oferece em terra (DAY_PART_JOBS). null = nada que o capitão possa pagar. */
   function dayPartOption(partId, cap, sceneNumber) {
     const J = DAY_PART_JOBS;
@@ -1332,7 +1369,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (partId === 'manha') return { id, label: 'Descarregar navio no cais com o turno da manhã', rumo: 'Trabalho da manhã', prioridade: 'Dinheiro honesto', risco: 'Ombro moído e capataz sem paciência', preco: 'Horas de sol e de saco nas costas',
       outcome: `${cap} carrega saco por horas ao lado de gente que faz isso todo dia, e recebe o mesmo que ela.`, berriesDelta: J.cais.berries, suppliesDelta: -1, hours: J.cais.hours };
     if (partId === 'tarde') return { id, label: 'Pescar nas pedras enquanto tem luz', rumo: 'Trabalho da tarde', prioridade: 'Comida', risco: 'Voltar com menos do que a fome pede', preco: 'Boa parte da tarde',
-      outcome: `${cap} passa horas com a linha na água, perde duas iscas para o mesmo peixe e volta com o balde cheio.`, suppliesDelta: J.pesca.supplies, hours: J.pesca.hours };
+      outcome: `${cap} passa horas com a linha na água, perde duas iscas para o mesmo peixe e volta com o balde cheio.`, suppliesDelta: catchOf(), hours: J.pesca.hours };
     return Number(state.meta.berries) < J.rodada.berries ? null : { id, label: 'Pagar uma rodada na taverna e ouvir quem fala demais', rumo: 'Conversa da noite', prioridade: 'Um nome novo', risco: 'Quem paga a rodada também é visto', preco: `${J.rodada.berries.toLocaleString('pt-BR')} B$`,
       outcome: `${cap} paga uma rodada e escuta mais do que fala.`, berriesDelta: -J.rodada.berries, engineAction: { type: 'tavern_round' } };
   }
@@ -1382,11 +1419,28 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
   }
 
   /** No meio da briga só existe a briga: bater, defender, cumprir o que se veio fazer, usar o que se tem, falar, comprar a saída ou recuar. */
+  /** O que dá para fazer de dentro de uma cela. Sempre há um caminho que não pede dinheiro nem bando. */
+  function buildJailOptions(jail, { cap, sceneNumber }) {
+    const say = (list) => freshLine(list, sceneNumber, { always: true, rest: 3 });
+    const act = (key, label, rumo, prioridade, risco, preco, outcome) => ({ id: `opt-${sceneNumber}-cela-${key}`, label, rumo, prioridade, risco, preco, outcome, engineAction: { type: 'jail_act', choice: key } });
+    const out = [];
+    if (jail.ready) out.push(act('fugir', 'Sair hoje, na troca da guarda', 'Fuga', 'A porta', 'Quem foge volta para a lista, com a tinta mais fresca', 'Uma noite sem dormir',
+      say([`${cap} espera o molho de chaves passar, conta até sete e empurra.`, `A dobradiça que ${cap} vem soltando há dias finalmente cede.`, `${cap} sai pela cozinha, com um balde na mão e a cabeça baixa.`])));
+    else out.push(act('plano', 'Estudar a rotina da guarda', 'Fuga', `Plano em andamento (${jail.plan} de ${jail.need})`, 'Olhar demais chama atenção', 'Um dia de cela',
+      say([`${cap} conta os passos do guarda: vinte para ir, dezoito para voltar.`, `${cap} descobre qual grade a ferrugem já comeu.`, `${cap} aprende o nome de cada guarda e qual deles cochila.`, `Com uma colher torta, ${cap} raspa a argamassa atrás do balde.`])));
+    out.push(act('pagar', 'Pagar o carcereiro para esquecer a chave', 'Suborno', 'Sair hoje', jail.canPay ? 'Quem vende uma vez vende de novo' : 'A bolsa não chega lá', `${Number(jail.fine).toLocaleString('pt-BR')} B$`,
+      say([`${cap} fala baixo, e o carcereiro escuta com a mão aberta.`, `${cap} pergunta quanto custa uma chave perdida.`])));
+    const waits = jail.crewIn !== null ? 'O bando está lá fora' : jail.freeIn !== null ? 'Uma pena curta' : 'O dia de amanhã';
+    out.push(act('esperar', jail.crewIn !== null ? 'Esperar o bando' : 'Deixar o dia passar', 'Paciência', waits, jail.crewIn !== null ? 'Alguém pode se machucar vindo' : 'O mundo anda sem o capitão', 'Um dia de cela',
+      say([`${cap} deita no banco de pedra e escuta a rua do outro lado do muro.`, `${cap} divide o pão com um rato e perde a discussão.`, `${cap} marca mais um risco na parede.`, `O preso do lado canta mal a noite inteira, e ${cap} aprende a letra.`])));
+    return out;
+  }
+
   function buildFightOptions(fight, ctx) {
     const { cap, sceneNumber, bribe } = ctx;
     const foe = { id: fight.defenderId, name: fight.enemy };
     const c = window.UVP_COMBAT_RESOLVER.roundChoices(foe.id);
-    const power = buildPowerFightOptions(foe, 'luta', ctx);
+    const power = buildPowerFightOptions(foe, 'luta', ctx, c.sight);
     const say = (list, always) => { const fits = list.filter(x => groundFits(x, c.ground)); return freshLine(fits.length ? fits : list, sceneNumber, { always, rest: 3 }); };
     const act = (key, label, rumo, prioridade, risco, preco, outcome, engineAction) => ({ id: `opt-${sceneNumber}-luta-${key}`, label, rumo, prioridade, risco, preco, outcome, engineAction });
     const to = (type, extra) => Object.assign({ type, defenderId: foe.id, defenderName: foe.name }, extra);
@@ -1400,6 +1454,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       to('combat', { techniqueId: 'TEC-001' })), ...power.options];
     if (c.canHeavy && power.steelTouches) out.push(act('forte', `Soltar um golpe forte em ${foe.name}`, 'Combate Real', 'Quebrar guarda e osso', 'Sai mais devagar que o comum', 'Muito fôlego',
       say([`${cap} puxa o braço até onde ele vai e um pouco mais.`, `${cap} põe o peso do corpo inteiro no golpe.`, `${cap} respira fundo e bate para derrubar.`], true), to('combat', { techniqueId: 'TEC-001', heavy: true })));
+    if (c.dying) out.unshift(act('salvar', `Largar a briga e tirar ${c.dying.name} dali`, 'Salvar', `${c.dying.name} ainda respira`, c.dying.left > 1 ? 'Sem ajuda, não dura muito mais' : 'Sem ajuda, não passa de agora', 'A vez de bater',
+      say([`${cap} vira as costas para ${foe.name} e corre até ${c.dying.name}.`, `${cap} escorrega no chão molhado, agarra ${c.dying.name} pela gola e puxa.`], true), to('combat_save')));
     if (c.canPursueGoal) out.push(act('objetivo', goalText(c.goal, 'act', foe.name), 'Objetivo', goalText(c.goal, 'title', foe.name), goalText(c.goal, 'risk', foe.name), 'A vez de bater',
       { salvar: `${cap} vira as costas para ${foe.name} e vai atrás de ${c.goal.who && c.goal.who.name}.`, carga: `${cap} mete a mão na carga em vez de meter a mão em ${foe.name}.`, porta: `${cap} planta os pés e não sai dali.`, lider: `${cap} abre caminho no ombro, de olho só em ${foe.name}.` }[c.goal.id], to('combat_goal')));
     out.push(act('defesa', 'Erguer a guarda e aguentar o golpe', 'Defesa', 'Recuperar fôlego', guardRisk(c, foe.name), 'A vez de bater',
@@ -1450,6 +1506,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const marked = (state.injuries || []).some(i => i && i.cause === 'COMBAT_MARK');
     const bedridden = activeInjuries.length > (oldAche ? 1 : 0) + (marked ? 1 : 0);
     const localRep = (liveCtx && liveCtx.reputation) ? liveCtx.reputation.local : 0;
+    const islandRep = islandReputationIn(state, state.currentIsland);
 
     // Arcos 2 a 5: na crise e na fuga a cena inteira é aquilo; fora delas, o diretor só acrescenta convites.
     const arcsBeats = (typeof window !== 'undefined' && window.UVP_ARCS && !voyageActive) ? window.UVP_ARCS.beats(sceneNumber) : null;
@@ -1457,8 +1514,11 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const moment = arcMoment ? ARC_MOMENTS[arcMoment === 'crise' && arcsBeats.far ? 'cerco' : arcMoment] : null;
 
     // Briga em andamento: a cena inteira é ela, até alguém cair ou sair. A crise de um arco passa na frente.
-    const fightOn = Boolean(fight && fight.active && !arcMoment && !voyageActive);
-    const calm = !moment && !fightOn;
+    const fightOn = Boolean(fight && fight.active && !arcMoment);
+    // Preso: a cena inteira é a cela, até alguém abrir a porta.
+    const jail = moment || fightOn || !window.UVP_LIVING_WORLD ? null : window.UVP_LIVING_WORLD.jailView();
+    const calm = !moment && !fightOn && !jail;
+    const mourn = window.UVP_LIVING_WORLD ? window.UVP_LIVING_WORLD.mourningView() : { waiting: null, mourning: null };
 
     const lbl = (label || '').toLowerCase();
     let tone = 'bold';
@@ -1474,7 +1534,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       tone = 'combat';
     }
 
-    const ending = fight && !fightOn ? FIGHT_END_VOICES[fight.result] : null;
+    const ending = fight && !fightOn ? FIGHT_END_VOICES[fight.result] : jail ? JAIL_VOICES : null;
     const capLines = ending || CAP_VOICES[fightOn ? 'combat' : tone] || CAP_VOICES.bold;
 
     // Imagem, movimento e pressão (guia, seção 3). Sem nós, hPa, porcentagem nem "Dia N".
@@ -1490,7 +1550,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const hazardLine = moment || !sysBrief ? '' : fresh(HAZARD_LINES[sysBrief.hazardLevel]);
     const moved = sanitizeNarrativeOutput(outcome);
     let openingText;
-    if (voyageActive) {
+    if (voyageActive && !fightOn) {
       const v = liveCtx.voyage;
       const dest = placeNameForProse(v.toLocId);
       const pressure = fresh(v.water < 30 ? ['Os barris de água já soam ocos quando alguém bate.', 'A concha raspa no fundo do barril, e todo mundo ouve.', 'Alguém lambe a chuva da vela e não acha graça.']
@@ -1508,6 +1568,9 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       // A troca de golpes abre a cena; no meio dela, só uma imagem de briga. Antes do primeiro golpe, nenhuma.
       const sky = (fight.skies || []).flatMap(k => SKY_IMAGES[k] || []);
       openingText = [moved, fightOn && fight.round ? (sceneNumber % 2 ? fresh(sky) : '') || fresh(GROUND_IMAGES[fight.ground] || BEAT_IMAGES.combate) : ''].filter(Boolean).join(' ');
+    } else if (jail) {
+      const coming = jail.crewIn === null ? '' : fresh(jail.crewIn <= 1 ? JAIL_LINES.perto : JAIL_LINES.bando);
+      openingText = [moved, turnLine, fresh(JAIL_LINES[jail.side === 'marinha' ? 'marinha' : 'cacador'], { always: !moved }), coming].filter(Boolean).join(' ');
     } else {
       const image = fresh(BEAT_IMAGES[directorBeat] || BEAT_IMAGES.exploracao);
       // Mar virando manda na abertura; senão o clima da cena e a imagem do momento.
@@ -1521,7 +1584,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const paragraphs = [
       {
         speaker: 'Narrador',
-        emotion: voyageActive ? 'Travessia' : moment ? moment.emotion : fight ? FIGHT_EMOTIONS[fight.result] : 'Chegada',
+        emotion: voyageActive && !fight ? 'Travessia' : moment ? moment.emotion : fight ? FIGHT_EMOTIONS[fight.result] : jail ? 'Atrás das grades' : 'Chegada',
         text: openingText
       },
       {
@@ -1533,6 +1596,12 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
     // A última rodada fecha com a cena de como tudo acabou e do que ficou. A IA não troca este parágrafo.
     if (fight && !fightOn && fight.closing) paragraphs.push({ speaker: 'Narrador', emotion: 'Cena final', text: fight.closing });
+
+    // Luto: enquanto dura, alguém repara no lugar vazio.
+    if (calm && mourn.mourning) {
+      const grief = fresh(GRIEF_LINES.map((text, i) => ({ key: `luto-${mourn.mourning.name}-${i}`, text: text.replace(/\{quem\}/g, mourn.mourning.name) })), { rest: 6 });
+      if (grief) paragraphs.push({ speaker: 'Narrador', emotion: 'Luto', text: grief });
+    }
 
     if (sideCrew && calm) {
       // Falas por função (classe), nunca por nome fixo: qualquer tripulante que a narração trouxer serve.
@@ -1561,7 +1630,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
     // Presença viva real de agentes do UVP_NPC_BRAIN (mortos são estritamente excluídos)
     if (!voyageActive && leadNpc && calm) {
-      const repLine = fresh(REPUTATION_LINES[localRep <= -10 ? 'ruim' : localRep >= 10 ? 'boa' : 'neutra']);
+      const repLine = fresh(REPUTATION_LINES[{ Proibida: 'proibida', Aliada: 'aliada' }[islandPosture(islandRep).posture] || (islandRep <= -10 ? 'ruim' : islandRep >= 10 ? 'boa' : 'neutra')]);
       const who = (typeof window !== 'undefined' && window.UVP_NPC_ENGINE) ? window.UVP_NPC_ENGINE.presenceLabel(leadNpc.id) : '';
       const rec = (typeof window !== 'undefined' && window.UVP_NPC_ENGINE) ? window.UVP_NPC_ENGINE.findKnown(leadNpc.id) : null;
       const ways = PRESENCE_LINES[rec && rec.ageGroup === 'crianca' ? 'crianca' : rec && rec.kind && rec.kind !== 'civil' ? 'lutador' : 'civil'];
@@ -1573,6 +1642,15 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       // Pessoa conhecida aparece pelo ofício ou pelo jeito de lutar, nunca por facção ou objetivo cru.
       const seen = doing ? `Nas docas de ${loc}, ${leadNpc.name}${who ? `, ${sanitizeNarrativeOutput(who)},` : ''} ${doing}.` : '';
       if (seen || repLine) paragraphs.push({ speaker: 'Narrador', emotion: 'No cais', text: [seen, repLine].filter(Boolean).join(' ') });
+    }
+
+    // O porto repara no corpo do capitão (raça), de vez em quando. As falas moram no códex de regras (RACES[].lines).
+    if (!voyageActive && calm) {
+      const notices = captainRace().lines.filter(l => !l.at || l.at.includes(region)).map(l => ({ key: 'raca|' + l.text, text: l.text.replace(/\{cap\}/g, cap) }));
+      if (notices.length && fresh([{ key: 'ritmo-raca', text: 'raca' }], { rest: 7 })) {
+        const notice = fresh(notices, { rest: 20 });
+        if (notice) paragraphs.push({ speaker: 'Narrador', emotion: 'Quem olha', text: notice });
+      }
     }
 
     // Consequência física real de ferimentos permanentes ativos (UVP_DIRECTOR_ENGINE.respectInjuries)
@@ -1674,6 +1752,17 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
           `${cap} acorda antes do sol, confere a carta e deixa a proa onde estava: apontada para ${dest}.`
         ]).map((text, i) => ({ key: (passenger ? 'passagem-' : 'rumo-') + i, text })), { always: true }),
         engineAction: { type: 'voyage_day' }
+      });
+      const prey = window.UVP_LIVING_WORLD && !bedridden ? window.UVP_LIVING_WORLD.merchantAhead() : null;
+      if (prey) options.push({
+        id: `opt-${sceneNumber}-mercante`,
+        label: `Abordar o ${prey.name}, mercante de ${prey.homeName}`,
+        rumo: 'Saque',
+        prioridade: 'Dinheiro e comida no porão dos outros',
+        risco: `A escolta reage, ${prey.homeName} não esquece, e a Marinha vem atrás`,
+        preco: 'O nome do bando',
+        outcome: `${cap} manda virar o leme. O ${prey.name} demora a entender, e quando entende já é tarde.`,
+        engineAction: { type: 'raid_merchant' }
       });
     } else if (fightNpc && (directorBeat === 'combate' || !bedridden)) {
       const power = buildPowerFightOptions(fightNpc, 'a', { cap, sceneNumber });
@@ -1864,7 +1953,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     if (gov) options.push(...buildWarlordOptions(gov, { cap, sceneNumber }));
     if (people) options.push(...buildCraftOptions({ needsRespiro }, { cap, loc, sceneNumber }));
     if (people) options.push(...buildNavOptions({ cap, loc, sceneNumber }));
-    if (people) options.push(...buildPeopleOptions({ rare, hatHere, hatAhead, friend: people.mentorCandidateHere(), word: people.wordHere() }, { cap, loc, sceneNumber }));
+    if (people) options.push(...buildPeopleOptions({ rare, seat: bedridden ? null : window.UVP_LIVING_WORLD.seatHere(), hatHere, hatAhead, friend: people.mentorCandidateHere(), word: people.wordHere() }, { cap, loc, sceneNumber }));
     options.push(...buildCultureOptions({ mark: cultMark, event: cultEvent, ahead: cultAhead }, { cap, loc, sceneNumber }));
 
     // As escolhas do arco vêm na frente porque são as que somem se o capitão deixar para lá; nenhuma é obrigatória.
@@ -1874,6 +1963,21 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const arcsOptions = arcsBeats ? buildArcsOptions(arcsBeats, { cap, loc, sceneNumber }) : [];
     if (arcMoment && arcsOptions.length) options.length = 0;
     options.push(...arcsOptions);
+
+    if (calm && mourn.waiting) options.unshift({
+      id: `opt-${sceneNumber}-funeral`,
+      label: `Enterrar ${mourn.waiting.name}${voyageActive ? ' no mar' : ''}, com o bando inteiro`,
+      rumo: 'Despedida',
+      prioridade: 'O que se deve a quem morreu',
+      risco: 'Nenhum. Deixar para depois é que pesa',
+      preco: 'Umas horas, e a voz de quem falar primeiro',
+      outcome: `${cap} chama todo mundo, e ninguém pergunta para quê.`,
+      engineAction: { type: 'crew_funeral' }
+    });
+    if (jail) {
+      options.length = 0;
+      options.push(...buildJailOptions(jail, { cap, sceneNumber }));
+    }
 
     if (fightOn) {
       options.length = 0;
@@ -1903,7 +2007,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     // O título cabe inteiro: nome comprido de ilha pede começo curto.
     const fitting = titlePrefixes.filter(p => (p + ' ' + loc).length <= 52);
     const pfx = fitting.length ? fitting[sceneNumber % fitting.length] : '';
-    const derivedTitle = arcMoment === 'crise' ? (arcsBeats.far ? `O jornal chega a ${loc}` : `A queda de ${loc}`) : arcMoment === 'fuga' ? `Fora de ${loc}` : fight ? fightTitle(fight, cap) : voyageActive ? `Mar aberto, rumo a ${placeNameForProse(liveCtx.voyage.toLocId)}` : `${pfx} ${loc || 'Docas'}`.trim();
+    const derivedTitle = arcMoment === 'crise' ? (arcsBeats.far ? `O jornal chega a ${loc}` : `A queda de ${loc}`) : arcMoment === 'fuga' ? `Fora de ${loc}` : fight ? fightTitle(fight, cap) : jail ? `Na cela em ${jail.place}` : voyageActive ? `Mar aberto, rumo a ${placeNameForProse(liveCtx.voyage.toLocId)}` : `${pfx} ${loc || 'Docas'}`.trim();
 
     return {
       id: sceneNumber,
@@ -1928,7 +2032,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
         localReputation: localRep,
         activeMysteryId: activeMystery ? activeMystery.id : null
       } : null,
-      closeUp: fightOn,
+      closeUp: fightOn || Boolean(jail),
       combatState: fight ? Object.assign({}, fight, { active: fightOn, crewActs: undefined }) : Object.assign({}, NO_FIGHT)
     };
   }
@@ -1999,6 +2103,8 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const payload = {
       captainName: liveCtx.captain.name,
       affinity: liveCtx.captain.affinity,
+      // Raça e corpo do capitão: só para a prosa não o descrever errado.
+      captainLook: liveCtx.captain.look,
       powers: (liveCtx.captain.powers || []).slice(0, 3),
       crew: (typeof window !== 'undefined' && window.UVP_CREW_ENGINE)
         ? window.UVP_CREW_ENGINE.describeForNarration().members.slice(0, 11).map(m => sanitizeNarrativeOutput(m.name + ' (' + m.crewClass + ')'))
@@ -2081,6 +2187,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
 
   /** Intenções na ordem em que são conferidas. O verbo decide; o nome escolhe o alvo. */
   const FREE_INTENTS = [
+    ['saquear', /\b(saque|pilh|abord)\w*|\b(atac|roub|tom|assalt)\w*\b.*\b(mercante|cargueiro)\b/],
     ['barco', /\b(compr|arranj|arrum|consegu|adquir)\w*\b.*\b(barco|navio|bote|veleiro|embarcacao)\b/],
     ['navegacao', /\b(log pose|pose eterna|eternal pose|revest\w*|agulha)\b/],
     ['parte', /\b(ruinas?|gruta|caverna|vila escondida|aldeia escondida)\b/],
@@ -2091,13 +2198,13 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     ['treinar', /\b(trein|pratic|medit)\w*/],
     ['descansar', /\b(descans|dorm|durm|repous|cochil|respiro)\w*|\b(tratar|trato|cuidar|cuido)\b.*\b(ferid|feriment|corte)/],
     ['recrutar', /\b(recrut|convid)\w*|\bcham\w*\b.*\b(bando|tripulacao)\b|\b(procur|busc|ach)\w*\b.*\b(gente|alguem|tripula\w*|companheir\w*|companhia|aliad\w*)\b/],
-    ['lutar', /\b(atac|lut|brig|enfrent|encar|golpe|soc|chut|mat|duel|derrot|espanc|esfaque|bater|bato|bate|avanc)\w*/],
+    ['lutar', /\b(atac|lut|brig|enfrent|encar|golpe|soc|chut|mat|duel|desafi|derrot|espanc|esfaque|bater|bato|bate|avanc)\w*/],
     ['investigar', /\b(investig|pista|misterio|vasculh|examin|espion|espi|boato|rumor|taverna|descobr)\w*/],
     ['conversar', /\b(convers|fal|pergunt|negoci|cumpriment|elogi|ajud|agradec|pec|pedir|ouvir|ouco|pag)\w*/],
     ['explorar', /\b(explor|andar|ando|caminh|passe|trilha|subir|subo|reconhec|mapear)\w*/]
   ];
   const INTENT_TYPES = {
-    barco: ['buy_boat'], navegacao: ['buy_nav_gear'], parte: ['explore_part'], mantimentos: ['provisions'], mare: ['arc_wait_tide'], tesouro: ['arc_treasure'],
+    saquear: ['raid_merchant'], barco: ['buy_boat'], navegacao: ['buy_nav_gear'], parte: ['explore_part'], mantimentos: ['provisions'], mare: ['arc_wait_tide'], tesouro: ['arc_treasure'],
     treinar: ['train_power'], descansar: ['rest_respiro'], recrutar: ['recruit', 'seek_companion'], lutar: ['combat'],
     investigar: ['clue'], conversar: ['social', 'recruit', 'mentor_civil', 'give_word'], explorar: ['scout_place']
   };
@@ -2179,6 +2286,7 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       return does('combat_talk', { talk: 'negociar' });
     }
     if (/\b(provoc|xing|insult|zomb|deboch|ofend|irrit|desafi|cacoo|cacoar)\w*/.test(said)) return does('combat_talk', { talk: 'provocar' });
+    if (c.dying && (wordsOf(c.dying.name).some(w => words.includes(w)) || GOAL_WORDS.salvar.test(said))) return viaOption(options.find(o => typeOf(o) === 'combat_save') || { outcome: `${cap} corre até ${c.dying.name}.`, engineAction: Object.assign({ type: 'combat_save' }, foe) });
     const goalNamed = c.goal && c.goal.who && wordsOf(c.goal.who.name).some(w => words.includes(w));
     if (c.canPursueGoal && (goalNamed || GOAL_WORDS[c.goal.id].test(said))) return viaOption(options.find(o => typeOf(o) === 'combat_goal') || { outcome: `${cap} tenta: "${quote}".`, engineAction: Object.assign({ type: 'combat_goal' }, foe) });
     if (WATCH_WORDS.test(said)) return does('combat_watch');
@@ -2234,7 +2342,18 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const voyage = state.enginesV6 && state.enginesV6.voyage && state.enginesV6.voyage.active;
     const exact = best(options);
     if (exact && exact.hits >= 3) return viaOption(exact.o);
+    const cell = window.UVP_LIVING_WORLD.jailView();
+    if (cell) {
+      const way = /\b(pag|suborn|compr|moeda|dinheiro)\w*/.test(said) ? 'pagar' : /\b(esper|descans|dorm|durm|aguard|aguent)\w*/.test(said) ? 'esperar'
+        : /\b(fug|fuj|escap|sair|saio|plan|estud|observ|grade|porta|chave|cav|serr|guarda)\w*/.test(said) ? (cell.ready ? 'fugir' : 'plano') : null;
+      const go = way && options.find(o => typeOf(o) === 'jail_act' && o.engineAction.choice === way);
+      return go ? viaOption(go) : { ok: false, ask: 'De dentro da cela dá para planejar a fuga, pagar o carcereiro ou esperar.' };
+    }
     const intents = FREE_INTENTS.filter(i => i[1].test(said)).map(i => i[0]);
+    if (intents.includes('saquear')) {
+      const raid = options.find(o => typeOf(o) === 'raid_merchant');
+      return raid ? viaOption(raid) : { ok: false, ask: voyage ? 'Nenhum mercante à vista hoje. O mar é grande.' : 'Mercante se acha no mar, com navio próprio.' };
+    }
     if (voyage) {
       if (intents.includes('viajar') || /\b(rumo|curso|leme|seguir|esperar|continu\w*)\b/.test(said)) {
         const dest = islandInText(said, []);
@@ -2251,13 +2370,16 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
     const boss = state.enginesV6.arc1 && state.enginesV6.arc1.antagonist;
     const rival = state.rivalCrew;
     if (boss && !people.some(n => n.id === boss.npcId) && options.some(o => o.engineAction && o.engineAction.defenderId === boss.npcId)) people.push({ id: boss.npcId, name: boss.name });
-    if (rival && rival.captainNpcId && options.some(o => typeOf(o) === 'arc_rival_act') && !people.some(n => n.id === rival.captainNpcId)) people.push({ id: rival.captainNpcId, name: rival.captainName });
+    if (rival && rival.captainNpcId && options.some(o => ['arc_rival_act', 'rival_duel'].includes(typeOf(o))) && !people.some(n => n.id === rival.captainNpcId)) people.push({ id: rival.captainNpcId, name: rival.captainName });
     const namedPerson = people.map(n => ({ n, hits: wordsOf(n.name).filter(w => words.includes(w)).length })).filter(x => x.hits).sort((a, b) => b.hits - a.hits).map(x => x.n)[0] || null;
 
     for (const intent of intents) {
       const fits = options.filter(o => (INTENT_TYPES[intent] || []).includes(typeOf(o)));
       if (intent === 'lutar') {
         const F = window.UVP_COMBAT_RESOLVER;
+        // Desafio que está na mesa: duelo pelo nome ou pela palavra, assento pelo nome de quem senta nele.
+        const formal = options.find(o => ['rival_duel', 'seat_challenge'].includes(typeOf(o)) && (/\b(duel|desafi)\w*/.test(said) || wordsOf(o.engineAction.name).some(w => words.includes(w))));
+        if (formal) return viaOption(formal);
         if (namedPerson && !F.canFace(namedPerson.id)) return { ok: false, ask: `${namedPerson.name} não está ali para brigar com o capitão. Dá para conversar, ou escolher outro adversário.` };
         const foe = namedPerson || people.find(n => F.canFace(n.id));
         if (!foe) return { ok: false, ask: 'Não há ninguém por perto para enfrentar. Dá para treinar, investigar ou procurar gente no porto.' };
@@ -2404,6 +2526,60 @@ function powerFightProse(r, foe, scene) {
   return line ? ' ' + line : '';
 }
 
+/** O que se vê quando um elemento encontra outro: 'ataque>alvo'. {foe} = inimigo. */
+const ELEMENT_WIN_LINES = Object.freeze({
+  'fogo>vento': ['O vento de {foe} só alimenta a chama, que volta maior.', 'A chama engole o sopro de {foe} e pede mais.'],
+  'fogo>gelo': ['O gelo de {foe} estala, pinga e desiste.', 'A chama passa, e o que era gelo em {foe} vira poça.'],
+  'agua>fogo': ['O fogo de {foe} chia e some em vapor.', 'A água fecha em cima de {foe}, e a chama se afoga.'],
+  'gelo>agua': ['A água de {foe} para no meio do caminho, dura.', 'O frio sobe pela água de {foe} e prende o resto.'],
+  'raio>terra': ['O raio racha a terra de {foe} de cima a baixo.', 'A descarga acha a rachadura na defesa de {foe} e entra por ela.'],
+  'vento>raio': ['A rajada espalha a faísca de {foe} antes de ela chegar.', 'O vento leva a faísca de {foe} para o lado errado.'],
+  'terra>agua': ['A terra bebe a água de {foe} e continua com sede.', 'A água de {foe} bate em barro, vira lama e para.'],
+  'luz>sombra': ['A luz não deixa canto nenhum para a sombra de {foe}.', 'A sombra de {foe} encolhe até caber debaixo do pé.'],
+  'sombra>luz': ['O escuro fecha em volta da luz de {foe} e aperta.', 'A luz de {foe} acende, e a sombra dela trabalha contra.']
+});
+
+/** O tempo ajudando ou atrapalhando um elemento, dos dois lados da briga: 'tempo:elemento'. */
+const ELEMENT_SKY_LINES = Object.freeze({
+  'chuva:fogo': 'A chuva come um pedaço da chama no caminho.', 'chuva:agua': 'A chuva entra na briga do lado da água.', 'chuva:raio': 'Molhado, tudo ali conduz.',
+  'vento:vento': 'O vento já vinha soprando, e só precisou de um empurrão.', 'neblina:luz': 'A neblina bebe metade da luz.', 'neblina:agua': 'Tem água no ar, e ela obedece.',
+  'frio:gelo': 'Com esse frio, o gelo se faz quase sozinho.', 'frio:fogo': 'A chama treme no ar gelado.', 'calor:fogo': 'O ar já estava quente, e pega fácil.',
+  'calor:luz': 'O sol a pino empresta um pouco de si.', 'calor:gelo': 'O gelo já sai pingando.', 'calor:sombra': 'Quase não tem sombra para usar.', 'noite:sombra': 'De noite, sombra é o que não falta.'
+});
+
+/** O elemento do golpe do capitão ou do inimigo, em prosa; '' quando não pesou ou a frase ainda descansa. */
+function elementProse(res, foe, cap, scene) {
+  const el = res.element;
+  if (!el) return '';
+  const put = (list, key) => (list || []).map((t, i) => ({ key: key + i, text: t.replace(/\{foe\}/g, foe) }));
+  const pair = el.edge > 1 ? put(ELEMENT_WIN_LINES[el.id + '>' + el.foe], 'elem|' + el.id + '>' + el.foe)
+    : el.edge < 1 ? put(['O elemento de {foe} aguenta bem esse golpe, e só uma parte passa.', '{foe} nasceu para aguentar isso, e aguenta.', 'O golpe perde força perto de {foe}, como se tivesse lembrado de quem manda ali.'], 'elem-fraco|') : [];
+  const sky = el.place === 1 ? [] : res.skies.filter(k => ELEMENT_SKY_LINES[k + ':' + el.id]).map(k => ({ key: 'elem-ceu|' + k + el.id, text: ELEMENT_SKY_LINES[k + ':' + el.id] }));
+  return window.UVP_NARRATIVE_ENGINE.freshLine(pair.length ? pair : sky, scene);
+}
+
+/** O elemento do inimigo pegando no capitão mais ou menos do que pegaria em outra pessoa. */
+function foeElementProse(res, foe, cap, scene) {
+  const el = res.foeElement;
+  if (!el || Math.abs(el.mult - 1) < 0.1) return '';
+  const name = { fogo: 'O fogo', agua: 'A água', gelo: 'O gelo', raio: 'O raio', vento: 'O vento', terra: 'A terra', luz: 'A luz', sombra: 'A sombra' }[el.id];
+  const lines = el.mult > 1 ? [`${name} de ${foe} acha em ${cap} o lugar certo para doer.`, `${name} de ${foe} pega em ${cap} mais do que devia.`, `${cap} já sabia que ${name.toLowerCase()} de ${foe} ia doer. Doeu mais.`]
+    : [`${name} de ${foe} chega em ${cap} já sem metade da vontade.`, `${cap} aguenta ${name.toLowerCase()} de ${foe} melhor do que os outros aguentariam.`];
+  return window.UVP_NARRATIVE_ENGINE.freshLine(lines.map((text, i) => ({ key: `elem-nele-${el.mult > 1 ? 'mais' : 'menos'}|` + i, text })), scene);
+}
+
+/** O elemento do inimigo aparecendo para quem parou para olhar. */
+function elementSeenProse(sight, foe, scene) {
+  const el = sight.element;
+  if (!el || !el.id) return '';
+  const lines = {
+    fogo: [`O ar treme em volta das mãos de ${foe}, quente.`], agua: [`O chão em volta de ${foe} está molhado, e não devia.`], gelo: [`Sai fumaça da boca de ${foe}, e não é por causa do tempo.`],
+    raio: [`Os pelos do braço ficam de pé perto de ${foe}.`], vento: [`A roupa de ${foe} se mexe antes de ${foe} se mexer.`], terra: [`O chão afunda um pouco onde ${foe} pisa, e volta.`],
+    luz: [`Tem claridade demais em volta de ${foe}.`], sombra: [`A sombra de ${foe} chega um instante depois de ${foe}.`]
+  }[el.id];
+  return window.UVP_NARRATIVE_ENGINE.freshLine(lines.map((text, i) => ({ key: `elem-visto-${el.id}|` + i, text })), scene);
+}
+
 /** Cena sem briga em andamento. */
 const NO_FIGHT = Object.freeze({ active: false, enemy: 'Nenhum', position: 'Livre', cover: 'Nenhuma', bodyCost: 'Nenhum', escapePrice: 'N/A' });
 
@@ -2418,15 +2594,17 @@ function crewRoundCard(a) {
 const CREW_TELL_ORDER = Object.freeze(['fugir', 'cobrir', 'tratar', 'golpe', 'animar', 'distrair', 'hesitar']);
 
 /** Item, tentativa ou conversa do capitão, em prosa sem número ('' quando ele só bateu, saiu ou perdeu a vez). */
-function captainActProse(res, foe, cap, say) {
+function captainActProse(res, foe, cap, say, scene) {
   if (res.item) return say([`O gosto é ruim, e o efeito chega antes de ${foe}.`, `${cap} engole de uma vez e joga o vidro longe.`], { key: 'luta-item|' });
+  if (res.act === 'salvar') return say([`${res.saved.name} pesa mais do que parece, mas sai. Alguém do bando aperta o pano no corte, e o sangue para.`, `${cap} arrasta ${res.saved.name} para longe da briga e só solta quando escuta um palavrão. Quem xinga está vivo.`, `Duas mãos no corte, dentes cerrados. ${res.saved.name} abre o olho e pergunta quem está ganhando.`], { key: 'luta-salva|' });
   if (res.act === 'guarda') {
     return res.broke.captain ? '' : say([`${cap} fecha a guarda e deixa o corpo descansar atrás dela.`, `De guarda alta, ${cap} respira pelo nariz e conta até o próximo golpe.`, `${cap} não bate: segura, e recupera o ar.`, `${cap} encolhe o corpo atrás dos braços e deixa o fôlego voltar.`, `Um passo curto para trás, os cotovelos juntos, e ${cap} espera.`], { key: 'luta-guarda|' });
   }
   if (res.act === 'observar') {
     const known = res.sight.weak ? say([`${cap} repara: ${foe} ${res.sight.weak}.`, `Agora dá para ver. ${foe} ${res.sight.weak}.`], { key: 'luta-fraqueza|' })
       : say([`${cap} pega o jeito: ${foe} ${res.sight.style}.`, `Tem um ritmo ali. ${foe} ${res.sight.style}.`, `Depois de um tempo, ${cap} já adivinha: ${foe} ${res.sight.style}.`], { key: 'luta-ritmo|' });
-    return res.sight.style ? known : say([`${cap} olha com calma, mas quase nada se deixa ver.`, `Mal dá para ver a mão de ${foe}. ${cap} aperta os olhos e espera mais um pouco.`], { key: 'luta-olha|' });
+    if (res.sight.style) return [known, elementSeenProse(res.sight, foe, scene)].filter(Boolean).join(' ');
+    return say([`${cap} olha com calma, mas quase nada se deixa ver.`, `Mal dá para ver a mão de ${foe}. ${cap} aperta os olhos e espera mais um pouco.`], { key: 'luta-olha|' });
   }
   if (res.attempt) {
     const { kind, ok, prop } = res.attempt;
@@ -2558,7 +2736,7 @@ function tellFight(res, ea, scene) {
   const retreat = res.act === 'fugir';
   const result = res.ended || 'luta';
   const won = result === 'vitoria';
-  const capBits = [captainActProse(res, foe, cap, say)];
+  const capBits = [captainActProse(res, foe, cap, say, scene)];
   const foeBits = [];
   const endBits = [];
   const notes = [];
@@ -2574,6 +2752,10 @@ function tellFight(res, ea, scene) {
     if (res.habit.mult < 1) notes.push(`${foe} já conhece esse golpe: rende ${Math.round(res.habit.mult * 100)}%.`);
     const power = powerFightProse(r, foe, scene).trim();
     if (power) capBits.push(power);
+    const element = elementProse(res, foe, cap, scene);
+    if (element) capBits.push(element);
+    if (res.element && res.element.edge !== 1) notes.push(`${ELEMENT_TABLE[res.element.id].label} contra ${ELEMENT_TABLE[res.element.foe].label.toLowerCase()}: o golpe rende ${res.element.edge > 1 ? 'mais' : 'menos'}.`);
+    if (res.element && res.element.place !== 1) notes.push(`${ELEMENT_TABLE[res.element.id].label}: lugar e tempo ${res.element.place > 1 ? 'ajudam' : 'atrapalham'}.`);
     if (res.outOfBreath) capBits.push(say([`${cap} quer bater com tudo, mas o ar não vem, e sai um golpe comum.`, `O braço de ${cap} sobe pesado e desce leve.`], { key: 'luta-sem-ar|' }));
     if (!r.defenderDefeated && !power) {
       capBits.push(res.broke.foe && res.heavy ? say([`O golpe vem com o corpo inteiro atrás e passa por dentro da guarda de ${foe}.`, `${foe} defende. Não adianta: a guarda se parte no meio.`], { key: 'luta-quebra|' })
@@ -2620,6 +2802,8 @@ function tellFight(res, ea, scene) {
           : res.foeTurn === 'forte' ? say([`${foe} junta força desde o calcanhar, e o golpe tira ${cap} do chão.`, `O golpe de ${foe} vem de longe e chega inteiro.`, `${foe} põe tudo num golpe só, e ${cap} sente até o dente.`], { key: 'luta-revide-forte|' })
             : res.foeTurn === 'guarda' ? say([`${foe} fecha a guarda e só estica o braço para manter distância.`, `De guarda fechada, ${foe} devolve um golpe curto.`, `${foe} encolhe os ombros, cobre o rosto e cutuca de longe.`, `${foe} se fecha e gira devagar, sem dar o lado.`, `${foe} não arrisca: guarda alta, e um golpe só para constar.`], { key: 'luta-revide-guarda|' })
               : say([`${foe} devolve na mesma moeda, e ${cap} sente gosto de ferro na boca.`, `A resposta de ${foe} vem rápida e acha as costelas de ${cap}.`, `${foe} gira o corpo e acerta o ombro de ${cap}.`, `Um chute de ${foe} tira o ar de ${cap}.`, `${foe} não espera a vez: o golpe já estava a caminho.`, `${cap} vê a mão de ${foe} chegar e não dá tempo de sair.`], { key: 'luta-revide|' }));
+    const burned = res.fallen ? '' : foeElementProse(res, foe, cap, scene);
+    if (burned) foeBits.push(burned);
     if (res.broke.captain) notes.push(`Guarda de ${cap} quebrada: na próxima rodada, o golpe entra inteiro.`);
   } else if (retreat) {
     foeBits.push(`${foe} fica para trás, gritando alguma coisa que ninguém para para ouvir.`);
@@ -2631,6 +2815,14 @@ function tellFight(res, ea, scene) {
       ? say([`O golpe de ${foe} acha ${w.name}, que vai ao chão e fica.`, `${w.name} leva o que era para outra pessoa e não consegue mais ficar de pé.`], { key: 'bando-caido|' })
       : say([`${foe} muda de alvo no meio do caminho, e ${w.name} aperta o corte com a mão.`, `Sobra para ${w.name}, que range os dentes e continua ali.`], { key: 'bando-corte|' }));
   }
+  if (res.danger) {
+    const d = res.danger;
+    endBits.push(d.fresh ? say([`${d.name} não se mexe, e a mancha no chão cresce. Sem ajuda, não passa de hoje.`, `Alguém grita o nome de ${d.name}. A resposta é um fio de voz. Isso não espera a briga acabar.`], { key: 'bando-morrendo|' })
+      : say([`${d.name} respira cada vez mais curto.`, `A mão de ${d.name}, que segurava o corte, já não segura.`, `${d.name} chama por ${cap}, bem baixo.`], { key: 'bando-morrendo-mais|' }));
+    notes.push(`Risco de morte: ${d.name}. Restam ${d.left} rodada(s) para tirar daqui ou acabar a luta de pé.`);
+  }
+  if (res.saved && res.act !== 'salvar') endBits.push(res.saved.by === 'medico' ? `Quem cuida dos feridos chega a tempo: ${res.saved.name} fica.` : say([`Acabou a tempo. ${res.saved.name} ainda respira, e agora tem quem ajude.`, `O bando corre até ${res.saved.name}. O peito sobe. Sobe de novo.`], { key: 'bando-viveu|' }));
+  if (res.saved) notes.push(`${res.saved.name} fora de perigo.`);
   if (res.helpCame) {
     endBits.push(say([`O reforço de ${foe} chega correndo, e agora são mais mãos do mesmo lado.`, `Quem ${foe} chamou acaba de chegar, e não veio olhar.`], { key: 'inimigo-reforco|' }));
     notes.push(`Reforço de ${foe}: os golpes dele batem mais forte.`);
@@ -2656,11 +2848,38 @@ function tellFight(res, ea, scene) {
       : say([`Respirar fundo dói. Rir dói mais. Quem enfaixa ${cap} avisa que isso leva tempo.`, `Uma costela saiu do lugar, e ${cap} descobre que até amarrar a bota virou serviço.`], { key: 'queda-costela|' }));
     if (f.gearLost) endBits.push(say([`No lugar de ${f.gearLost.name}, só ficou a marca da correia. ${foe} levou.`, `${cap} procura ${f.gearLost.name} no escuro e não acha. ${foe} saiu daqui com o que não era de lá.`], { key: 'queda-peca|' }));
     if (f.taken) endBits.push(say([`Falta gente na conta. ${f.taken.name} ficou para segurar a rua e saiu dela de algemas, a caminho de ${f.taken.place}.`, `Ninguém quer ser o primeiro a contar: levaram ${f.taken.name} para ${f.taken.place}.`], { key: 'queda-preso|' }));
+    if (f.debt) { endBits.push(f.debt.left ? `A parte de ${f.debt.lender} já foi. O resto da conta continua.` : `A conta com ${f.debt.lender} acabou ali, do pior jeito.`); notes.push(f.debt.left ? `Dívida com ${f.debt.lender}: faltam ${f.debt.left.toLocaleString('pt-BR')} B$.` : `Dívida com ${f.debt.lender} quitada.`); }
+    if (f.big) {
+      const b = f.big;
+      if (b.kind === 'prisao') { endBits.push(say([`O teto não é o mesmo de antes. Tem grade na janela, e ${cap} entende antes de perguntar: é uma cela em ${b.place}.`, `Quando ${cap} tenta levantar, uma corrente responde. Do outro lado da grade, ${b.place} segue a vida.`], { key: 'queda-prisao|' })); notes.push(`Prisão em ${b.place}. Saídas: fuga planejada, resgate do bando ou ${b.fine.toLocaleString('pt-BR')} B$ para o carcereiro.`); }
+      if (b.kind === 'navio') { endBits.push(b.atSea ? say([`O ${b.ship} some no horizonte com outra gente no leme. Um pesqueiro puxa o bando da água, e quem quiser comer vai ajudar com a rede.`, `De cima de uma tábua, ${cap} vê o ${b.ship} ir embora. Horas depois, um pesqueiro joga uma corda.`], { key: 'queda-navio-mar|' }) : say([`No cais, só sobrou a corda. O ${b.ship} foi com ${foe}.`, `Onde estava o ${b.ship}, tem água. ${foe} não deixou nem a âncora.`], { key: 'queda-navio|' })); notes.push(`Navio ${b.how}: ${b.ship}. Volta se ${cap} vencer ${foe}.`); }
+      if (b.kind === 'saque') { endBits.push(say([`A despensa está aberta e quase vazia. ${foe} levou o que dava para carregar.`, `Sobrou um saco de farinha rasgado. O resto da carga foi com ${foe}.`], { key: 'queda-saque|' })); notes.push(`Carga levada: -${b.supplies}% de mantimentos${b.berries ? ` e -${b.berries.toLocaleString('pt-BR')} B$` : ''}.`); }
+    }
     if (f.fame) endBits.push(say([`No mural do porto, alguém já riscou o preço de ${cap} e escreveu outro, menor.`, `O cais inteiro viu, e o nome de ${cap} pesa menos na boca dos outros.`, `A notícia da queda anda mais depressa que ${cap}, e o nome volta menor.`], { key: 'queda-fama|' }));
   } else if (result === 'luta' && me.hp < me.maxHp * 0.35) {
     endBits.push(say([`${cap} já respira pela boca e pisa torto.`, `O sangue entra no olho de ${cap}, e o cais fica meio vermelho.`, `As mãos de ${cap} tremem. ${foe} reparou.`], { key: 'luta-mal|' }));
   } else if (result === 'luta' && other.hp < other.maxHp * 0.35) {
     endBits.push(say([`${foe} está de pé por teimosia.`, `${foe} troca a mão da arma. A outra já não fecha.`, `${foe} olha para a saída, e todo mundo vê.`], { key: 'luta-quase|' }));
+  }
+  if (res.dead) {
+    endBits.push(say([`${res.dead.name} não levanta mais. O bando fica em volta, e ninguém sabe o que fazer com as mãos.`, `Quando alguém chega até ${res.dead.name}, já não há pressa. ${res.dead.name} morreu ali.`, `${res.dead.name} morreu olhando para o bando. Alguém tira o casaco e cobre o rosto, devagar.`], { key: 'bando-morte|' }));
+    notes.push(`${res.dead.name}, ${res.dead.role}, morreu. O bando está de luto e espera um funeral.`);
+  }
+  if (res.accounts) {
+    const a = res.accounts;
+    if (a.debt === 'paga') { endBits.push(say([`O caderno de ${a.lender} perde uma linha.`, `${foe} risca um nome da lista e guarda o lápis.`], { key: 'divida-paga|' })); notes.push(`Dívida com ${a.lender} quitada.`); }
+    if (a.debt === 'perdoada') { endBits.push(`${foe} não vai mais cobrar. Também não vai esquecer.`); notes.push(`Dívida com ${a.lender} encerrada na briga. ${a.lender} agora é inimigo do capitão.`); }
+    if (a.debt === 'continua') { endBits.push(say([`${a.lender} vai saber disso ainda hoje, e vai mandar alguém maior.`, `Bater em quem cobra não apaga a conta. ${a.lender} só vai cobrar mais alto.`], { key: 'divida-continua|' })); notes.push(`A dívida com ${a.lender} continua.`); }
+    if (a.raid && a.raid.won) { endBits.push(say([`Os marinheiros do ${a.raid.ship} abrem o porão sem olhar para ninguém. O bando passa a tarde carregando caixa.`, `O porão do ${a.raid.ship} muda de dono, caixa por caixa. Um grumete decora o rosto de cada um.`], { key: 'saque-porao|' })); notes.push(`Saque do ${a.raid.ship}: +${a.raid.berries.toLocaleString('pt-BR')} B$ e +${a.raid.supplies}% de mantimentos.`); }
+    if (a.raid && !a.raid.won) { endBits.push(`O ${a.raid.ship} segue viagem com a carga e com a história.`); notes.push(`Saque do ${a.raid.ship}: nada no porão, e a fama ficou.`); }
+    if (a.duel) {
+      const d = a.duel;
+      endBits.push(!d.honored ? say([`Os dois bandos veem ${cap} sair do círculo. Ninguém diz nada, e isso é o pior.`, `${d.name} fica sozinho no meio da roda, olhando as costas de ${cap}.`], { key: 'duelo-largado|' })
+        : d.won ? say([`${d.name} ri no chão, com a mão nas costelas. "Da próxima vez sou eu."`, `${cap} estende a mão, e ${d.name} aceita. O cais aplaude os dois.`], { key: 'duelo-ganho|' })
+          : say([`${d.name} limpa a boca e ajuda ${cap} a sentar. "Você ficou. Pouca gente fica."`, `O bando de ${d.name} não comemora. Um deles traz água para ${cap}.`], { key: 'duelo-perdido|' }));
+      notes.push(`Duelo ${d.honored ? 'honrado' : 'abandonado'}. Bando rival: ${d.estado === 'inimiga' ? 'inimigo declarado' : d.estado === 'aliada' ? 'aliado' : 'rival'} (nota ${d.nota >= 0 ? '+' : ''}${d.nota}).`);
+    }
+    if (a.ship) { endBits.push(a.ship.sold ? `O ${a.ship.name} volta para o bando, que já tem outro convés. Alguém no cais compra o velho.` : `O ${a.ship.name} balança no fim do cais, com a corda dos outros. ${cap} corta a corda.`); notes.push(a.ship.sold ? `${a.ship.name} recuperado e vendido: +${a.ship.sold.toLocaleString('pt-BR')} B$.` : `Navio de volta: ${a.ship.name}.`); }
   }
   // Quem é mais rápido aparece primeiro, como aconteceu.
   const at = (kind) => res.order.findIndex(t => t.kind === kind);
@@ -2710,21 +2929,56 @@ function tellPursuit(arrival, scene) {
     : heavy
       ? say([`Um navio de vela branca fundeia sem salvas. ${foe}, ${role}, desce por último e anda direto até ${cap}.`, `Os sinos do porto param no meio. ${foe}, ${role}, deixa a tropa no cais e vem sem escolta.`], 'cartaz-marinha-forte|')
       : say([`Botas em passo certo na madeira do cais. ${foe}, ${role}, aponta para ${cap} e manda a patrulha fechar a rua.`, `${foe}, ${role}, lê o nome de ${cap} em voz alta, para o porto inteiro ouvir. Depois tira o casaco.`, `Um apito, depois outro, mais perto. ${foe}, ${role}, dobra a esquina com o cartaz de ${cap} na mão.`], 'cartaz-marinha|');
-  const me = window.UVP_COMBAT_RESOLVER.getActorVitals('PLAYER');
-  const choices = window.UVP_COMBAT_RESOLVER.roundChoices(arrival.npc.id);
-  const door = choices.goal && choices.goal.id === 'porta'
+  const fight = faceOff(arrival.npc, arrival.vitals);
+  const door = fight.goal && fight.goal.id === 'porta'
     ? ' ' + say([`Atrás de ${cap}, o bando procura a saída. Alguém precisa segurar a passagem.`, `A saída é estreita, e o bando ainda não passou. ${cap} fica na frente dela.`], 'cartaz-porta|') : '';
   return {
     prose: ' ' + prose + door,
     note: `Atrás do cartaz de ${cap} (bando vale ${arrival.total.toLocaleString('pt-BR')} B$): ${foe}, ${role}, rank ${arrival.npc.rank}.`,
-    combatState: {
-      active: true, result: 'luta', defenderId: arrival.npc.id, enemy: foe, round: 0,
-      foeHp: arrival.vitals.hp, foeMaxHp: arrival.vitals.maxHp, captainHp: me.hp, captainMaxHp: me.maxHp,
-      dealt: 0, taken: 0, openedGuard: false,
-      ...fightView(choices, foe, []),
-      position: 'Frente a frente', cover: 'Docas e barricadas',
-      bodyCost: `Fadiga ${state.enginesV6.combat.playerFatigue}%`, escapePrice: 'Um golpe na saída'
-    }
+    combatState: fight
+  };
+}
+
+/** Alguém vem cobrar a dívida vencida ou a palavra quebrada: a cena abre a luta, e pagar ainda resolve. */
+function tellCollector(arrival, scene) {
+  const cap = state.meta.captainName || 'O capitão';
+  const foe = arrival.npc.name;
+  const owner = arrival.owner;
+  const say = (list, key) => window.UVP_NARRATIVE_ENGINE.freshLine(list.map((text, i) => ({ key: key + i, text })), scene, { always: true, rest: 6 });
+  const prose = arrival.kind === 'divida'
+    ? arrival.self ? say([`${owner} cansou de mandar recado. Veio sem caderno, porque a conta está na cabeça, e tira o anel antes de fechar a mão.`, `A porta abre, e a sala inteira arruma o que fazer lá fora. ${owner} veio buscar o dinheiro em pessoa.`], 'cobra-dono|')
+      : say([`${foe} senta na mesa de ${cap} sem pedir licença e põe um papel em cima do prato. É a letra de ${owner}, e o prazo já passou.`, `"${owner} manda lembrança", diz ${foe}, e estala os dedos um por um. Falta o dinheiro.`, `${foe} pergunta por ${cap} de porta em porta desde cedo, com educação. Acha, e a educação acaba: ${owner} quer o que emprestou.`], 'cobra-divida|')
+    : arrival.self ? say([`${owner} esperou, e ninguém voltou. Agora está no meio da rua, e não veio conversar.`, `"Você me deu a palavra", diz ${owner}. Não é pergunta.`], 'cobra-palavra-dono|')
+      : say([`${foe} confere um nome num papel e olha para ${cap}. Quem pagou foi ${owner}, que ficou esperando uma promessa.`, `${foe} não tem nada contra ${cap}, e diz isso. ${owner} tem, e pagou adiantado.`], 'cobra-palavra|');
+  return {
+    prose: ' ' + prose,
+    note: arrival.kind === 'divida' ? `Cobrança de ${owner}: ${arrival.amount.toLocaleString('pt-BR')} B$. ${foe}, rank ${arrival.npc.rank}. Pagar na conversa fecha a dívida.` : `Promessa quebrada com ${owner}: ${foe}, rank ${arrival.npc.rank}.`,
+    combatState: faceOff(arrival.npc, arrival.vitals)
+  };
+}
+
+/** Placar de uma luta que acaba de começar, antes do primeiro golpe. */
+function faceOff(npc, vitals) {
+  const me = window.UVP_COMBAT_RESOLVER.getActorVitals('PLAYER');
+  const choices = window.UVP_COMBAT_RESOLVER.roundChoices(npc.id);
+  return {
+    active: true, result: 'luta', defenderId: npc.id, enemy: npc.name, round: 0,
+    foeHp: vitals.hp, foeMaxHp: vitals.maxHp, captainHp: me.hp, captainMaxHp: me.maxHp,
+    dealt: 0, taken: 0, openedGuard: false,
+    ...fightView(choices, npc.name, []),
+    position: 'Frente a frente', cover: BATTLE_GROUNDS[choices.ground].near,
+    bodyCost: `Fadiga ${state.enginesV6.combat.playerFatigue}%`, escapePrice: 'Um golpe na saída'
+  };
+}
+
+/** Como o capitão saiu da cela sem abrir a porta com a própria mão. */
+function tellFreedom(freed, scene) {
+  const cap = state.meta.captainName || 'O capitão';
+  if (freed.how === 'confusao') return { prose: ` No meio do barulho lá fora, alguém abre as celas de ${freed.place} e corre. ${cap} sai com os outros.`, note: 'A confusão na ilha abriu a cela.' };
+  if (freed.how === 'pena') return { prose: ` A porta abre sem cerimônia. Ninguém pagou pela cabeça de ${cap}, e comida de preso custa caro. A rua de ${freed.place} parece mais larga.`, note: 'Pena cumprida.' };
+  return {
+    prose: ' ' + window.UVP_NARRATIVE_ENGINE.freshLine([`Uma parede de ${freed.place} vira poeira, e no meio da poeira está o bando. ${freed.hurt} sangra e ri ao mesmo tempo: "Demorou, né?"`, `As luzes do corredor apagam uma por uma. Quando a porta abre, quem segura a chave é ${freed.hurt}, com um corte no braço e o bando atrás.`], scene, { always: true }),
+    note: `Resgate pelo bando. ${freed.hurt}: corte no braço, ${freed.days} dias.`
   };
 }
 
@@ -2732,6 +2986,18 @@ function tellPursuit(arrival, scene) {
 const WORLD_SCENE_ACTIONS = {
   arc_antagonist: (ea) => window.UVP_ARC1.dealWithAntagonist(ea.way),
   rare_meet: () => window.UVP_NPC_ENGINE.actOnRare(),
+  rival_duel: (ea, scene) => {
+    const r = window.UVP_ARC1.openDuel();
+    if (!r.ok) return r;
+    const line = [`${r.npc.name} tira o casaco e entrega a um dos seus. "Ninguém entra", diz, e os dois bandos sentam nos barris.`, `Alguém risca um círculo no chão com carvão. ${r.npc.name} pisa dentro primeiro.`, `${r.npc.name} faz uma reverência torta e sobe a guarda. O cais para de vender peixe.`];
+    return { ok: true, prose: window.UVP_NARRATIVE_ENGINE.freshLine(line, scene, { always: true }), note: `Duelo com ${r.npc.name}, rank ${r.npc.rank}: só os dois capitães, até alguém cair.`, combatState: faceOff(r.npc, r.vitals) };
+  },
+  seat_challenge: (ea, scene) => {
+    const r = window.UVP_LIVING_WORLD.challengeSeat();
+    if (!r.ok) return r;
+    const line = [`${r.npc.name} termina de beber antes de levantar. A rua já está vazia quando o copo toca a mesa.`, `"Você veio até aqui para isso?" ${r.npc.name} parece gostar da ideia, e isso é pior.`, `Os homens de ${r.npc.name} recuam sem ordem nenhuma. Eles sabem quanto espaço essa luta pede.`];
+    return { ok: true, prose: window.UVP_NARRATIVE_ENGINE.freshLine(line, scene, { always: true }), note: `Desafio por assento: ${r.npc.name}, ${r.seat.title}, rank ${r.npc.rank}.`, combatState: faceOff(r.npc, r.vitals) };
+  },
   tavern_round: () => {
     const r = window.UVP_NPC_ENGINE.tavernRound();
     return r.ok ? { ok: true, prose: `Lá pela terceira história, alguém baixa a voz e fala de ${r.npc.name}, que anda por estes mares.`, note: `Boato novo no dossiê: ${r.npc.name}.` }
@@ -2761,10 +3027,31 @@ const WORLD_SCENE_ACTIONS = {
     const sys = window.UVP_POWER_ENGINE.getPowerSheet().systems.find(s => s.id === r.systemId);
     // O que nasceu com o capitão aparece no treino, uma vez cada sinal.
     const sign = window.UVP_NARRATIVE_ENGINE.freshLine(window.UVP_POWER_ENGINE.birthSigns(), scene, { once: true });
-    const prose = sys.gate && sys.gate.held && !r.stageUp ? 'O golpe sai certo todas as vezes, e isso é o problema: ele não melhora mais sozinho.'
+    const prose = r.wall && !r.master ? 'O golpe sai certo todas as vezes, e isso é o problema: ele não melhora mais sozinho. ' + r.wall.text
       : r.master && r.master.name ? `${r.master.name} corrige um pé, um cotovelo e uma ideia, nessa ordem.`
         : 'No fim o corpo treme inteiro, mas o último golpe sai do jeito certo.';
-    return { ok: true, prose: prose + (sign ? ' ' + sign : ''), note: `Treino de ${sys.label}: estágio ${sys.stageName}, domínio ${sys.xp}${sys.nextStageXp ? ' de ' + sys.nextStageXp : ''}.` };
+    return { ok: true, prose: prose + (sign ? ' ' + sign : ''), note: `Treino de ${sys.label}: estágio ${sys.stageName}, domínio ${sys.xp}${sys.nextStageXp ? ' de ' + sys.nextStageXp : ''}.${r.wall ? ` No topo do estágio: ${r.wall.lessons} de ${r.wall.lessonsNeeded} dias de aula.` : ''}` };
+  },
+  raid_merchant: (ea, scene) => {
+    const r = window.UVP_LIVING_WORLD.raidMerchant(scene);
+    if (!r.ok) return r;
+    const m = r.merchant;
+    const line = window.UVP_NARRATIVE_ENGINE.freshLine([`Os ganchos pegam na borda, e ${r.npc.name} já espera do outro lado, de arma na mão.`, `A tripulação do ${m.name} larga os remos e levanta as mãos. ${r.npc.name}, que recebe para isso, não levanta.`, `O convés do ${m.name} esvazia num instante. Só ${r.npc.name} anda para a frente.`], scene, { always: true });
+    return { ok: true, prose: line, note: `Saque do ${m.name}, de ${m.homeName}: ${r.npc.name}, rank ${r.npc.rank}, defende a carga. ${m.homeName} já sabe, e a Marinha também.`, combatState: faceOff(r.npc, r.vitals) };
+  },
+  jail_act: (ea, scene) => {
+    const r = window.UVP_LIVING_WORLD.jailAct(ea.choice);
+    if (!r.ok || !r.freed) return r;
+    const line = ea.choice === 'pagar' ? ['A chave cai no chão sozinha, e o carcereiro vai ver se está chovendo.', 'O carcereiro conta, confere e descobre uma vontade enorme de ir ao banheiro.']
+      : ['O sino toca quando a primeira rua já ficou para trás.', 'Do outro lado do muro tem barulho de feira, e feira é bom lugar para sumir.', 'O último guarda dorme com a boca aberta. A chave estava no lugar de sempre.'];
+    return Object.assign({}, r, { prose: window.UVP_NARRATIVE_ENGINE.freshLine(line, scene, { always: true }) });
+  },
+  crew_funeral: (ea, scene) => {
+    const r = window.UVP_LIVING_WORLD.crewFuneral();
+    if (!r.ok) return r;
+    const line = r.atSea ? [`Enrolam ${r.name} na melhor vela que sobrou. A água fecha, e o barco fica parado mais um pouco, sem ninguém mandar.`, `Cada um joga uma coisa na água depois de ${r.name}: uma moeda, um botão, uma carta que ninguém leu.`]
+      : [`Escolhem um lugar de onde dá para ver o mar. ${r.name} fica ali, e cada um põe uma pedra em cima.`, `Ninguém sabe direito o que dizer, então contam as histórias de ${r.name}. Riem na terceira. Choram na quarta.`];
+    return { ok: true, prose: window.UVP_NARRATIVE_ENGINE.freshLine(line, scene, { always: true }), note: `Funeral de ${r.name}: moral +${r.morale}, lealdade +${r.loyalty}.` };
   },
   collect_material: (ea) => {
     const r = window.UVP_CRAFT_ENGINE.collectMaterial(ea.matId);
@@ -2815,7 +3102,7 @@ const ARCS_SCENE_ACTIONS = {
 };
 
 /** Tipo da ação de cena → o que o capitão faz na rodada (UVP_COMBAT_RESOLVER.exchange). */
-const ROUND_ACTS = Object.freeze({ combat: 'golpe', combat_retreat: 'fugir', combat_stall: 'parado', combat_talk: 'falar', combat_try: 'tentar', combat_guard: 'guarda', combat_watch: 'observar', combat_goal: 'objetivo', combat_item: 'item' });
+const ROUND_ACTS = Object.freeze({ combat: 'golpe', combat_retreat: 'fugir', combat_stall: 'parado', combat_talk: 'falar', combat_try: 'tentar', combat_guard: 'guarda', combat_watch: 'observar', combat_goal: 'objetivo', combat_item: 'item', combat_save: 'salvar' });
 
 function advanceScene(label, outcome, meta = {}) {
   // Guarda contra clique em cena obsoleta (double-click / race de UI)
@@ -2932,7 +3219,7 @@ function advanceScene(label, outcome, meta = {}) {
         window.UVP_COMBAT_RESOLVER.restPlayer();
       } else if (ea.type === 'seek_companion' && window.UVP_PROCEDURAL_ENGINE && typeof window.UVP_PROCEDURAL_ENGINE.generateCrewCandidate === 'function') {
         // Andar pelo cais faz o mundo apresentar alguém capaz; entrar no bando é outra cena.
-        const gRes = window.UVP_PROCEDURAL_ENGINE.generateCrewCandidate({ salt: 'cena-' + nextScene });
+        const gRes = window.UVP_PROCEDURAL_ENGINE.generateCrewCandidate(Object.assign({ salt: 'cena-' + nextScene }, window.UVP_ARC1 && window.UVP_ARC1.companionWanted()));
         if (gRes && gRes.ok && gRes.candidate) {
           const c = gRes.candidate;
           const fn = window.UVP_CREW_ENGINE ? window.UVP_CREW_ENGINE.crewClassText(c) : c.role;
@@ -2986,6 +3273,7 @@ function advanceScene(label, outcome, meta = {}) {
         const gRes = WORLD_SCENE_ACTIONS[ea.type] ? WORLD_SCENE_ACTIONS[ea.type](ea, nextScene) : ARCS_SCENE_ACTIONS[ea.type](window.UVP_ARCS, ea);
         if (gRes && gRes.ok) {
           if (gRes.hours) actionHours = gRes.hours;
+          if (gRes.combatState) actionCombatState = gRes.combatState;
           if (gRes.prose) resolvedOutcome += ' ' + gRes.prose;
           if (gRes.note) mechNotes.push(String(gRes.note));
         } else {
@@ -3048,9 +3336,17 @@ function advanceScene(label, outcome, meta = {}) {
     if (typeof window !== 'undefined' && window.UVP_CULTURE_ENGINE) window.UVP_CULTURE_ENGINE.sceneTick(nextScene);
     // O cartaz traz gente: caçador ou Marinha alcança o capitão, se a cena não foi já uma luta.
     if (typeof window !== 'undefined' && window.UVP_LIVING_WORLD && !actionCombatState) {
+      // Quem está preso: o bando chega, a pena acaba ou a crise abre a porta.
+      const freed = window.UVP_LIVING_WORLD.jailTick();
+      if (freed) {
+        const out = tellFreedom(freed, nextScene);
+        resolvedOutcome += out.prose;
+        mechNotes.push(out.note);
+      }
       const arrival = window.UVP_LIVING_WORLD.pursuitArrival(nextScene);
-      if (arrival) {
-        const told = tellPursuit(arrival, nextScene);
+      const claim = arrival ? null : window.UVP_LIVING_WORLD.collectorArrival(nextScene);
+      if (arrival || claim) {
+        const told = arrival ? tellPursuit(arrival, nextScene) : tellCollector(claim, nextScene);
         resolvedOutcome += told.prose;
         mechNotes.unshift(told.note);
         actionCombatState = told.combatState;

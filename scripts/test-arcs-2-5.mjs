@@ -364,16 +364,19 @@ t('ARCS-13: gatilho atrasado: Novo Mundo, Ilha dos Homens-Peixe e noventa dias, 
   assert.deepEqual(r, ['arc4', 'arc5', 'crise', 'GL-230']);
 });
 
-t('ARCS-14: bando de menos de três espera, chama gente e não trava nada', () => {
+t('ARCS-14: bando de menos de três espera sem convite por piedade; um feito novo chama gente e nada trava', () => {
   const r = run(bootArcs(), `(() => {
     H.start('t14', { crew: ['combatente'] }); H.go('GL-230'); H.scene(); H.go('GL-390'); const notes = [];
     for (let i = 0; i < 4; i++) H.scene().forEach(n => notes.push(n));
-    const wait = [H.A().current, H.A().arcs.arc5.status, H.A().phase, H.beats().replace, state.recruitCandidates.length];
-    const cand = state.recruitCandidates[0]; const j = UVP_CREW_ENGINE.recruitCandidate(cand.id, {}); H.scene();
-    return { wait, j: j.ok, cost: cand.cost, phase: H.A().phase, notes };
+    const wait = [H.A().current, H.A().arcs.arc5.status, H.A().phase, H.beats().replace, state.recruitCandidates.length]; const quiet = notes.some(n => /cabe gente no navio/.test(n));
+    UVP_LIVING_WORLD.ensure(); state.enginesV6.living.posters['BNT-900'] = { id: 'BNT-900', alvo: 'crew:capitao', nomeImpresso: 'Rui Maré', alcunha: null, valor: 3000000, valorAntigo: null, condicao: 'vivo-ou-morto', estado: 'ativo', erro: null, rank: 'C', mar: 'East Blue', bando: '', diaEmissao: 1, diaAtualizado: 1, retrato: null }; UVP_LIVING_WORLD.recordDeed({ kind: 'briga', key: 'fama' });
+    for (let i = 0; i < 6 && !state.recruitCandidates.length; i++) { H.days(1); H.scene().forEach(n => notes.push(n)); }
+    const cand = state.recruitCandidates[0]; const j = cand ? UVP_CREW_ENGINE.recruitCandidate(cand.id, {}) : { ok: false, msg: 'sem candidato' }; H.scene();
+    return { wait, quiet, j: j.ok, msg: j.msg, phase: H.A().phase, notes };
   })()`);
-  assert.deepEqual(r.wait, ['arc5', 'esperando', null, false, 1]);
-  assert.equal(r.j, true);
+  assert.deepEqual(r.wait, ['arc5', 'esperando', null, false, 0]);
+  assert.equal(r.quiet, false);
+  assert.equal(r.j, true, r.msg);
   assert.equal(r.phase, 'chegada');
   assert.ok(r.notes.some(n => /cabe gente no navio/.test(n)));
 });
@@ -501,13 +504,13 @@ t('ARCS-21: empate pelo terceiro nome é escolha do jogador; sem escolha, a seme
   assert.deepEqual([r.sail, r.auto, r.phase], [true, 3, 'eco'], r.msg);
 });
 
-t('ARCS-22: feitos públicos decidem o terceiro nome sem pergunta', () => {
+t('ARCS-22: feitos públicos decidem os dois nomes do bando sem pergunta, e o combatente sem feito fica de fora', () => {
   const r = run(bootArcs(), `(() => {
-    H.start('t22'); H.scene(); UVP_LIVING_WORLD.recordDeed({ kind: 'briga', memberId: state.crew[2].id, key: 'q' }); H.toCrisis(); UVP_ARCS.climax('tirar-civis');
+    H.start('t22'); H.scene(); [[2, 'q1'], [2, 'q2'], [1, 'q3']].forEach(([i, key]) => UVP_LIVING_WORLD.recordDeed({ kind: 'briga', memberId: state.crew[i].id, key })); H.toCrisis(); UVP_ARCS.climax('tirar-civis');
     return { third: H.beats().third || null, trio: H.A().supernovas.map(s => s.name) };
   })()`);
   assert.equal(r.third, null);
-  assert.deepEqual(r.trio, ['Rui Maré', 'Bia Corda', 'Nina Sal']);
+  assert.deepEqual(r.trio, ['Rui Maré', 'Nina Sal', 'Téo Farol']);
 });
 
 t('ARCS-23: zarpar pelo mapa na crise é furar o cerco; tempestade não prende o bando no palco', () => {
@@ -524,14 +527,14 @@ t('ARCS-23: zarpar pelo mapa na crise é furar o cerco; tempestade não prende o
   assert.equal(r.block, true);
 });
 
-t('ARCS-24: morte do braço direito antes do arco 5: outro combatente ou o mais conhecido assume', () => {
+t('ARCS-24: morte do braço direito antes do arco 5: o mais conhecido entra no cartaz, com o cargo que tem', () => {
   const r = run(bootArcs(), `(() => {
     H.start('t24', { crew: ['combatente', 'navegador', 'medico', 'cozinheiro'] }); H.scene();
     state.crew[0].alive = false; state.crew[0].status = 'morto'; UVP_LIVING_WORLD.recordDeed({ kind: 'briga', memberId: state.crew[3].id, key: 'w' });
     H.toCrisis(); const f = (${FLEE})('tirar-civis'); return { ok: f.e.ok, msg: f.e.msg, trio: H.A().supernovas.map(s => s.name + '/' + s.role) };
   })()`);
   assert.equal(r.ok, true, r.msg);
-  assert.equal(r.trio[1], 'Davi Proa/Braço direito');
+  assert.match(r.trio[1], /^Davi Proa\/Cozinheiro/);
   assert.equal(r.trio.length, 3);
 });
 

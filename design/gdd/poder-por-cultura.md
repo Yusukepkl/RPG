@@ -7,13 +7,12 @@ Mundo (nomes, resumos, sinais, preços em prosa) no códex único; números e re
 
 Cada uma das 12 culturas tem um sistema de poder. Dentro dele o capitão segue uma **via** (categoria de Nen, dom
 mutante, elemento, estilo de respiração, tipo de lâmina). A via decide quais técnicas ele tem. Os cinco estágios têm
-nome próprio em cada cultura e os três últimos pedem uma **virada**, não só treino. Dom de nascença, talento e pacto
-são raros de verdade e têm preço.
+nome próprio em cada cultura e cada um, do segundo em diante, fica atrás de um **muro**: só passa com um feito grande ou com um mestre.
+Ninguém nasce com dom (ADR-0021). Pacto é raro de verdade e tem preço.
 
 ## 2. Fantasia do jogador
 
-Dois capitães com o mesmo poder não jogam igual. Ninguém tem tudo. Descobrir um dom raro é acontecimento da campanha,
-não opção de menu.
+Dois capitães com o mesmo poder não jogam igual. Ninguém tem tudo, e ninguém começa na frente.
 
 ## 3. Regras
 
@@ -23,13 +22,11 @@ não opção de menu.
    pacto é exclusiva dela.
 3. **Segunda via.** No estágio 4, só nos sistemas que se aprendem (`learnable`): a técnica dela chega um estágio depois e
    custa mais. Quem nasce com o poder (mana, dom mutante, feitiçaria, reiatsu) não troca nem soma via.
-4. **Virada.** O domínio para um ponto antes dos estágios 3, 4 e 5 até acontecer um dos feitos da cultura: vencer alguém
-   forte usando o poder, forçar além do limite, treinar com quem sabe. Treinar sozinho muitas vezes também abre: a
-   virada nunca trava a campanha.
-5. **Talento.** Sorteado pela semente, escondido: comum, talentoso, prodígio, geracional. Muda a velocidade do domínio;
-   o geracional passa a primeira virada sem feito. A história dá sinais, a tela não mostra número.
-6. **Dom de nascença.** Uma via lendária por cultura, com chance ínfima na semente, que desperta na virada do estágio 3.
-   Arsenal e Ferro Negro não têm: os textos dizem que nascem do ofício.
+4. **Muro de estágio.** O domínio para um ponto antes dos estágios 2, 3, 4 e 5 até acontecer um feito: vencer, usando o poder, alguém de rank D, C, B ou A
+   para cima; no quarto, também forçar o limite contra alguém assim; ou ter 3, 6, 10 ou 16 dias de aula com quem está acima, já no muro.
+   Treinar sozinho nunca abre. A fruta tem o mesmo muro, e só quem comeu uma ensina.
+5. **Talento.** Campanha nova é sempre comum. Um save antigo com outro talento continua com ele.
+6. **Dom de nascença.** Campanha nova não tem. Um save antigo que já tinha um continua com ele.
 7. **Pacto.** Um por cultura e um por capitão. Só aparece no desespero (ferido, exausto) e raramente. Dá uma técnica e um
    passo de eixo, e cobra para sempre um passo de outro eixo e parte da reserva de energia.
 8. **Quem afeta quem.** Segue a natureza da energia. Gente de carne que usa maldição sente o golpe comum em parte; só a
@@ -78,7 +75,7 @@ laços das culturas (ADR 0010).
 ## 8. Critérios de aceite
 
 - Cada par (sistema, via) fica dentro de 1,6× dos outros no mesmo estágio e nos golpes por estágio de `balanceTargets`.
-- Nenhum capitão tem Conquistador, Anti-Magia, Ômega ou dois dons mutantes sem dom de nascença ou pacto.
-- Em 20 mil sementes: geracional perto de 0,5%, dom de nascença perto de 0,4%.
-- Toda virada abre só com treino solitário.
+- Nenhum capitão tem Conquistador, Anti-Magia, Ômega ou dois dons mutantes sem pacto.
+- Em campanha nova, nenhuma semente dá talento acima do comum nem dom de nascença.
+- Nenhum muro abre só com treino solitário, e todo muro abre com aulas de um mestre.
 - Nenhuma frase nova mostra número, rank ou código.

@@ -58,7 +58,7 @@ await t('TC-01: as 288 do códex estão no jogo, 24 por cultura, com força, cus
   const inCodex = fs.readdirSync(path.join(ROOT, 'docs/lore/codex/poderes')).filter(f => f.startsWith('tecnicas-'))
     .flatMap(f => [...fs.readFileSync(path.join(ROOT, 'docs/lore/codex/poderes', f), 'utf8').matchAll(/^## ([A-Z]{3}-TEC-\d{2}) — /gm)].map(m => m[1])).sort();
   const r = run(boot(), `return { ids: H.all().map(t => t.id), each: POWER_SYSTEMS_12.map(s => systemCultureTechniques(s.id).length),
-    bad: H.all().filter(t => !(t.cost > 0 && t.power >= 0) || (t.kind === 'ataque' && !t.power) || (t.kind === 'cura' && !t.heal) || (t.nullifier && !POWER_NULLIFIERS[t.nullifier]) || (t.element && !POWER_ELEMENT_CYCLE.includes(t.element)) || (t.natureOverride && !POWER_NATURES[t.natureOverride]) || !(POWER_KIND_EFFECTS[t.kind] || t.kind === 'ataque') || techniqueRank(t) !== t.rank).map(t => t.id),
+    bad: H.all().filter(t => !(t.cost > 0 && t.power >= 0) || (t.kind === 'ataque' && !t.power) || (t.kind === 'cura' && !t.heal) || (t.nullifier && !POWER_NULLIFIERS[t.nullifier]) || (t.element && !ELEMENT_IDS.includes(t.element)) || (t.natureOverride && !POWER_NATURES[t.natureOverride]) || !(POWER_KIND_EFFECTS[t.kind] || t.kind === 'ataque') || techniqueRank(t) !== t.rank).map(t => t.id),
     orphans: H.all().filter(t => !t.paths.some(p => powerPathById(p))).map(t => t.id) };`);
   assert.equal(inCodex.length, 288);
   assert.deepEqual(r.ids.sort(), inCodex);
