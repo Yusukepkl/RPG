@@ -150,3 +150,63 @@
 [mestre] **Escolha B 4:** A troca rende sementes úteis contra febre leve.
 [mestre] **Escolha C 1:** Quebrar um ramo distraído na entrada
 [mestre] **Escolha C 4:** Cipós fecham rápido mandando o bando sair na chuva.
+
+## DET-EV-09 — O recibo encharcado no cais
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · tipo: investigacao · figuras: DET-ORG-04 · coleção: DETETIVES_EVENTOS`
+[mestre] **Sinal:** A garoa escorre pelas tábuas de {ilha} enquanto {1} agacha perto de uma caixa violada, pescando um recibo azul encharcado com pinça curta.
+[mestre] **Escolha A 1:** Secar a folha com calma perto da lanterna quente
+[mestre] **Escolha A 4:** O carimbo reaparece inteiro e aponta o armazém que adulterou a carga.
+[mestre] **Escolha B 1:** Fechar a boca do beco enquanto a perita coleta manchas
+[mestre] **Escolha B 4:** Nenhum curioso atrapalha e a prova chega intacta ao cartório.
+[mestre] **Escolha C 1:** Puxar o papel molhado na pressa para ler primeiro
+[mestre] **Escolha C 4:** A tinta escorre no dedo e apaga o nome do recebedor.
+
+## DET-EV-10 — Balcão de giz e sálvia
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · tipo: comercio · figuras: DET-ORG-14 · coleção: DETETIVES_EVENTOS`
+[mestre] **Sinal:** Um toldo furado pinga sobre prateleiras úmidas de {ilha}; {1} pesa pacotinhos de giz seco e cobra caro por cada selo contra mau-olhado.
+[mestre] **Escolha A 1:** Comprar giz bom em moeda limpa sem pechinchar
+[mestre] **Escolha A 4:** A livreira junta um bastão de cera extra que firma tranca de cabine.
+[mestre] **Escolha B 1:** Trocar relato sobre barco avariado por aviso de rota
+[mestre] **Escolha B 4:** O conselho seco livra a tripulação de um píer cheio de cobradores.
+[mestre] **Escolha C 1:** Rir do balcão dizendo que fumaça não barra lâmina
+[mestre] **Escolha C 4:** A cortina fecha na hora e ninguém na travessa aponta pousada seca.
+
+## DET-EV-11 — Boato na mesa de rede
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · região: Grand Line · tipo: boato · figuras: DET-ORG-21 · coleção: DETETIVES_EVENTOS`
+[mestre] **Sinal:** Sentada sobre boias gastas em {ilha}, {1} remenda malha furada e fala baixo sobre barcaças entrando de farol apagado toda madrugada.
+[mestre] **Escolha A 1:** Puxar a malha junto enquanto guarda o rumo dos cascos
+[mestre] **Escolha A 4:** A pescadora indica o trapiche exato onde descarregam contrabando.
+[mestre] **Escolha B 1:** Pagar café quente em troca dos horários de troca de turno
+[mestre] **Escolha B 4:** A dica curta evita esbarrar com vigia armado na curva da doca.
+[mestre] **Escolha C 1:** Espalhar a conversa em voz alta na taverna vizinha
+[mestre] **Escolha C 4:** Os barqueiros suspendem o serviço antes de alguém provar nada.
+
+## DET-EV-12 — Teste de corda no vento
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · região: Grand Line · tipo: prova · figuras: DET-ORG-20 · coleção: DETETIVES_EVENTOS`
+[mestre] **Sinal:** Rajadas cruzadas dobram pinheiros acima de {ilha} enquanto {1} amarra fitas nos mastros para medir o desvio das flechas sem farpa.
+[mestre] **Escolha A 1:** Encarar a disputa mirando na boia móvel contra a brisa
+[mestre] **Escolha A 4:** O disparo certeiro rende respeito franco e corda nova encerada.
+[mestre] **Escolha B 1:** Reposicionar os alvos depois de cada lufada mais dura
+[mestre] **Escolha B 4:** A prática mostra como ler a ventania antes de puxar a corda.
+[mestre] **Escolha C 1:** Soltar a flecha sem conferir a maré nem as fitas
+[mestre] **Escolha C 4:** A haste rasga o pano de um bote e custa bronca demorada.
+
+## DET-EV-13 — Tranca trocada na neblina
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · tipo: zona_perigosa · figuras: DET-ORG-13 · coleção: DETETIVES_EVENTOS`
+[mestre] **Sinal:** Cheiro de óleo queima no beco estreito de {ilha} onde {1} barra o portão de ferro com a mão no bolso e proíbe qualquer bote de descer.
+[mestre] **Escolha A 1:** Desviar o olhar para a doca vizinha enquanto a equipe contorna
+[mestre] **Escolha A 4:** O atalho pelo muro baixo evita briga e mantém o saco seco.
+[mestre] **Escolha B 1:** Negociar passagem breve usando antigo favor de frete
+[mestre] **Escolha B 4:** A corrente cai sem barulho, mas o capanga decora o nome do casco.
+[mestre] **Escolha C 1:** Ombro direto no portão trancado no aperto do corredor
+[mestre] **Escolha C 4:** Um apito chama reforços da esquina e a fuga rende arranhão feio.
+
+## DET-EV-14 — Mensagem em cera fria
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · região: West Blue · tipo: encontro · figuras: DET-ORG-29 · coleção: DETETIVES_EVENTOS`
+[mestre] **Sinal:** Com a capa molhada pingando no assoalho de {ilha}, {1} aperta o lacre intacto de uma carta fina e procura barco disposto a sair antes da cerração.
+[mestre] **Escolha A 1:** Levar o envelope selado até o próximo trapiche de pedra
+[mestre] **Escolha A 4:** A entrega pontual destrava entrada num farol fechado a estranhos.
+[mestre] **Escolha B 1:** Apontar onde a patrulha estreitou o canal nesta noite
+[mestre] **Escolha B 4:** A mensageira agradece rápido e paga com mapa riscado a carvão.
+[mestre] **Escolha C 1:** Exigir quebrar o lacre para ler o nome de quem recebe
+[mestre] **Escolha C 4:** A carta volta à bolsa e a moça some na escada sem olhar atrás.
