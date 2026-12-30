@@ -44,7 +44,7 @@ async function t(name, fn) {
 }
 
 await t('RE-01 raças: todas as das culturas do códex, cada uma com corpo, uma vantagem e uma desvantagem', () => {
-  const r = run(`return RACES.map(x => ({ id: x.id, name: x.name, culture: x.culture, look: x.look, good: x.good, bad: x.bad, body: x.body, world: x.world, lines: x.lines, rules: x.rules }));`);
+  const r = run(`return RACES.map(x => ({ id: x.id, name: x.name, culture: x.culture, look: x.look, good: x.good, bad: x.bad, body: x.body, world: x.world, lines: x.lines, rules: x.rules, neutral: x.neutral }));`);
   const base = 'docs/lore/codex/culturas';
   const lore = fs.readdirSync(base).filter(c => fs.existsSync(`${base}/${c}/racas.md`))
     .flatMap(c => [...fs.readFileSync(`${base}/${c}/racas.md`, 'utf8').matchAll(/^## ([A-Z]{3}-RAC-\d+)\b/gm)]).map(m => m[1]);
@@ -61,6 +61,20 @@ await t('RE-01 raças: todas as das culturas do códex, cada uma com corpo, uma 
     assert.ok(!/escolhid|herdeir|linhagem|sangue especial|dom de|destinad|profecia/i.test(said), x.id + ' fala de nascença: ' + said);
     assert.ok(Math.abs(x.rules.hp) <= 6 && Object.values(x.rules.elem).every(m => m >= 0.85 && m <= 1.15), x.id + ' tem traço grande demais');
     assert.ok(x.lines.every(l => l.text.includes('{cap}') || l.text.length > 20));
+  });
+  const loose = r.filter(x => x.neutral).map(x => x.name);
+  if (loose.length) console.log('    ainda sem regra (entram neutras):', loose.join(', '));
+  // Toda raça com regra, menos o humano, muda alguma coisa para melhor e alguma para pior na conta; ofício e região existem.
+  const jobs = run(`return NPC_PROFESSIONS.map(p => p.id);`);
+  const lands = run(`return ATLAS_LANDMARKS.map(x => x.region);`);
+  r.filter(x => x.id !== HUMAN && !x.neutral).forEach(x => {
+    const u = x.rules; const places = [u.base].concat(Object.values(u.grounds), Object.values(u.skies));
+    const steps = places.flatMap(m => Object.entries(m).map(([k, v]) => (k === 'breath' ? -v : v))).concat(u.hp, -u.food, u.swim === 'bem' ? 1 : u.swim === 'mal' ? -1 : 0, ...Object.values(u.elem).map(m => 1 - m), u.clearSight.length);
+    assert.ok(steps.some(n => n > 0), x.id + ' sem vantagem na regra'); assert.ok(steps.some(n => n < 0), x.id + ' sem desvantagem na regra');
+    assert.ok(places.every(m => Object.values(m).every(n => Math.abs(n) <= 8)), x.id + ' tem peso grande demais');
+    u.meet.likes.concat(u.meet.dislikes).forEach(j => assert.ok(jobs.includes(j), `${x.id}: ofício ${j} não existe`));
+    Object.keys(u.prices).filter(k => k !== 'rest').concat(x.lines.flatMap(l => l.at || [])).forEach(k => assert.ok(lands.includes(k), `${x.id}: região ${k} não existe`));
+    assert.ok(x.lines.length >= 2 && !/[—–]/.test(JSON.stringify(x.lines)), x.id + ' sem falas do porto');
   });
   assert.deepEqual([r[0].rules.hp, r[0].rules.elem, r[0].rules.prices, r[0].lines], [0, {}, {}, []], 'humano não ganha nem perde');
 });
@@ -230,7 +244,7 @@ if (process.env.RE_BALANCE) {
 }
 
 await t('RE-17 equilíbrio: nenhuma raça sai muito melhor nem muito pior do que o humano', async () => {
-  // Uma raça por processo, quatro de cada vez: 13 jogos em fila levariam minutos.
+  // Uma raça por processo, quatro de cada vez: 37 jogos em fila levariam minutos.
   const ids = run(`return RACES.map(x => x.id);`);
   const list = [];
   let queue = 0;

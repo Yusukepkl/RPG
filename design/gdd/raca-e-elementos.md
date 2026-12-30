@@ -5,7 +5,7 @@ Raça é corpo, não destino. Elemento é um detalhe que recompensa quem observa
 ## Raça
 
 A criação tem um bloco "Raça", fechado e já em Humano. Quem não quer pensar nisso não toca nele. As 37 raças vêm do códex, agrupadas por
-cultura. Treze já têm regra própria (tabela abaixo). As outras 24 entram neutras, como o humano: o bom e o ruim delas ainda são só texto do códex.
+cultura. Todas têm regra própria. Raça nova no códex entra neutra até ganhar a linha dela em `scripts/codex/racas-regras.mjs`, e o teste RE-01 avisa quais são.
 
 | Raça | Bom | Ruim |
 |---|---|---|
@@ -22,12 +22,37 @@ cultura. Treze já têm regra própria (tabela abaixo). As outras 24 entram neut
 | Argilense | Vida, calor | Nado, frio, chuva, golpe de água |
 | Anilado | Observar no escuro e na neblina, enganar | Vida |
 | Garapeno | Chuva, mata, golpe de água | Vida, calor |
+| Humano dos Atóis | Conversa e acordo | Noite, frio |
+| Nacarado | Frio, golpe de luz | Calor, enganar no sol |
+| Grotense | Escuro, ruína | Sol forte, convés |
+| Courino | Vida, neblina | Nado, fome no mar, conversa |
+| Ferrino | Esquiva | Golpe de raio, convés |
+| Mudante | Enganar de noite | Vida, fome no mar, frio |
+| Humano dos Dojôs | Frio | Noite e neblina |
+| Gessano | Escuro, golpe de gelo | Vida, calor |
+| Salitrino | Vida, calor | Chuva, golpe de água, enganar |
+| Tencino | Convés, neblina | Vida, ruína, calor |
+| Limalho | Vida, convés | Chuva |
+| Vadeiro | Chuva, convés | Calor, golpe de fogo |
+| Humano dos Templos | Calor e frio | Vida |
+| Verdante | Usar o lugar | Esquiva, calor |
+| Caudano | Vida, convés | Fome no mar, enganar, conversa |
+| Buziano | Vida, frio, golpe de gelo | Esquiva, calor |
+| Pulsano | Esquiva | Vida, usar o lugar, frio |
+| Faunino | Convés, golpe de fogo | Calor, ruína |
+| Humano das Serras | Frio | Noite, golpe de fogo |
+| Basaltino | Calor, golpe de fogo | Nado, convés, frio, chuva |
+| Breuno | Escuro, frio | Sol forte, golpe de luz |
+| Cristeiro | Convés, frio, golpe de vento | Vida, ruína, calor |
+| Cedrino | Mata | Calor, vento, golpe de fogo |
+| Brasado | Vida, frio | Fome no mar, calor |
 
 - **Água:** quem nada bem bate 10% mais dentro d'água e traz uma comida a mais da pescaria. Quem come uma fruta afunda, seja de que raça for.
 - **O mundo:** algumas lojas cobram mais ou menos, e o preço diz o motivo. Alguns ofícios começam um passo mais perto ou mais longe, uma vez só.
   De vez em quando o porto repara no corpo do capitão.
 - **Equilíbrio medido:** 60 lutas de até 6 rodadas por raça, com as mesmas sementes. A diferença para o humano, na média da vida tirada menos a
-  perdida, vai de 2,3 pontos a menos a 2,8 a mais em cada cem. O teste RE-17 segura isso em 5.
+  perdida, vai de 3,3 pontos a menos a 2,9 a mais em cada cem. O teste RE-17 segura isso em 5. O que só vale num lugar ou num
+  tempo (mata, frio, noite) aparece pouco nessa conta; ali cada peso para em 8 pontos, e o RE-01 confere.
 
 ## Elementos
 
