@@ -1840,6 +1840,7 @@
       stepDying(fight, out, tx);
       if (out.ended) out.growth = crewAfterFight(fight, out, foeId, foeRank, tx);
       if (out.ended) out.accounts = settleFight(foeId, out.ended, foeRank, tx);
+      if (out.ended) out.port = portAfterFight(foeId, out.ended, foeRank, out.fallen, tx);
 
       out.foe = getActorVitals(foeId);
       out.foeLost = Math.max(0, foeBefore - out.foe.hp);
@@ -2628,6 +2629,7 @@
     applyEventShock,
     destroyPort,
     ensureIslandRecord: (key) => islandEconRecord(key, true),
+    tradeGoods,
     buyInsuranceOrg001,
     runNavalInspection,
     inspectItemForCounterfeit
@@ -2786,6 +2788,13 @@
     repairQuote,
     collectMaterial,
     materialHere,
+    upgradeShip,
+    orderForge,
+    takeForgeOrder,
+    portView,
+    portOffers,
+    portAct,
+    beastLore,
     craftMulticulturalGauntletRecipe,
     evolveGauntlet1of1,
     getState: () => { const v = ensureState(); return v ? v.craft : null; }
@@ -2836,6 +2845,8 @@
     const v = ensureState();
     const name = SHIP_RULES.names[Math.floor(detRand('navio|' + (state.meta.campaignSeed || state.meta.captainName || '')) * SHIP_RULES.names.length)];
     state.meta.shipName = name;
+    // Barco novo com o nome de um antigo não herda a obra dele.
+    if (v.craft.ships) delete v.craft.ships[name];
     v.craft.wear.hull = hull;
     safeLedger('NAVIO', 'O bando tem navio: ' + name + ' (' + how + ', casco ' + hull + '%).');
     recordCauseSafe('SHIP_GAINED', name + ': ' + how, v.worldSim.day, [state.islandCode || ''], ['UVP_VOYAGE_ENGINE']);
@@ -4921,6 +4932,7 @@
     });
     mods.injuryHealBonusPerDay = Math.floor(mods.injuryHealBonusPerDay);
     mods.clueBonus = Math.floor(mods.clueBonus);
+    applyShipParts(mods);
     return mods;
   }
 
@@ -6674,7 +6686,7 @@
       mirrorGrowth(m, g);
     });
     Object.values(cl.trials || {}).forEach(t => { if (t.kind === 'trabalho' && inPort && t.code === state.islandCode) t.days += 1; });
-    return notes.concat(stepAboard(day, tx));
+    return notes.concat(stepAboard(day, tx), stepPort(day, tx));
   }
 
   // ---- O que o bando põe na cena ----
@@ -6883,8 +6895,9 @@
     if (dur / max < t.wornAt) { mult *= 0.5; condition = 'gasto'; }
     if (overStage) mult *= t.overStage.stepMult;
     const affMult = affinity ? 1 + t.affinityBonusPct : 1;
+    const fame = inst.title && item.slot === 'arma' ? weaponFame(inst).power : 0;
     return {
-      power: Math.round((item.power || 0) * affMult * mult),
+      power: Math.round(((item.power || 0) * affMult + fame) * mult),
       armor: Math.round((item.armor || 0) * affMult * mult),
       steps: Math.floor(((item.steps || 0) + (affinity && item.steps ? t.affinityBonusSteps : 0)) * mult),
       axis: item.axis,
@@ -6913,7 +6926,7 @@
       out.weaponPower += eff.power;
       out.armor += eff.armor;
       if (eff.overStage) out.overStage = true;
-      out.pieces.push({ slot, instId: inst.instId, itemId: inst.itemId, name: eff.item ? eff.item.name : inst.itemId, rank: inst.rank, axis: eff.axis, power: eff.power, armor: eff.armor, steps: eff.steps, condition: eff.condition, overStage: eff.overStage, affinity: eff.affinity, durability: inst.durability, maxDurability: inst.maxDurability });
+      out.pieces.push({ slot, instId: inst.instId, itemId: inst.itemId, name: eff.item ? pieceName(inst, eff.item) : inst.itemId, rank: inst.rank, axis: eff.axis, power: eff.power, armor: eff.armor, steps: eff.steps, condition: eff.condition, overStage: eff.overStage, affinity: eff.affinity, durability: inst.durability, maxDurability: inst.maxDurability });
     });
     return out;
   }
@@ -7044,7 +7057,8 @@
       inst.durability = Math.max(0, before - Math.max(1, Math.round(Number(amount) || 1)));
       if (before > 0 && inst.durability === 0) {
         const item = catalogItem(inst.itemId);
-        gearLog(g, (item ? item.name : inst.itemId) + ' quebrou em combate.');
+        gearLog(g, pieceName(inst, item) + ' quebrou em combate.');
+        if (inst.title) crewTell('quebrou|' + inst.instId, `A ${inst.title} partiu. ${captainDisplayName()} guarda os pedaços num pano, e ninguém faz piada.`);
         gearRegister(inst, 'Quebrou em combate.');
       }
       return { ok: true, instId: inst.instId, durability: inst.durability, maxDurability: inst.maxDurability };
@@ -7189,7 +7203,7 @@
     const missing = 1 - Math.max(0, inst.durability) / Math.max(1, inst.maxDurability);
     if (missing <= 0) return 0;
     const cm = (window.UVP_CREW_ENGINE && typeof window.UVP_CREW_ENGINE.getCrewModifiers === 'function') ? window.UVP_CREW_ENGINE.getCrewModifiers() : null;
-    return Math.max(t.minRepairCost, Math.round(item.price * t.repairCostRatio * missing * localPriceMult(currentLocId()) * (cm ? cm.repairCostMult : 1)));
+    return Math.max(t.minRepairCost, Math.round(item.price * t.repairCostRatio * missing * localPriceMult(currentLocId()) * (cm ? cm.repairCostMult : 1) * (inst.title && !(inst.durability > 0) ? NAMED_WEAPON.brokenCost : 1)));
   }
 
   /** Repara uma peça até a durabilidade máxima, pagando no porto atual. */
@@ -7207,6 +7221,8 @@
       if ((state.meta.berries || 0) < cost) return { ok: false, msg: 'Saldo insuficiente para o reparo (' + cost.toLocaleString('pt-BR') + ' B$).' };
       const g = ensureGear();
       state.meta.berries -= cost;
+      // Arma com nome refeita dos pedaços volta com menos história.
+      if (inst.title && !(g.items[instId].durability > 0)) g.items[instId].fame = Math.floor(g.items[instId].fame * (1 - NAMED_WEAPON.fameLoss));
       g.items[instId].durability = g.items[instId].maxDurability;
       gearRegister(g.items[instId], 'Reparada no porto' + (state.islandCode && islandByCode(state.islandCode) ? ' de ' + islandByCode(state.islandCode).name : '') + '.');
       gearLog(g, item.name + ' reparado por ' + cost.toLocaleString('pt-BR') + ' B$.');
@@ -7297,17 +7313,18 @@
     return pool[Math.floor(detHash('saque-item|' + defenderId + '|' + salt) * pool.length)];
   }
 
-  /** Quem derrubou o capitão leva uma peça equipada. Ela fica com essa pessoa até o capitão vencê-la. */
-  function stealGear(foeId, roll, tx) {
+  /** Alguém leva uma peça equipada (a arma famosa vai primeiro). Ela fica com essa pessoa até o capitão vencê-la. */
+  function stealGear(foeId, roll, tx, how) {
     const g = ensureGear();
     const worn = Object.keys(g.equipped).filter(s => g.items[g.equipped[s]]).sort();
     if (!worn.length) return null;
-    const slot = worn[Math.floor(roll * worn.length)];
+    const arm = g.items[g.equipped.arma];
+    const slot = arm && arm.title && weaponFame(arm).power ? 'arma' : worn[Math.floor(roll * worn.length)];
     const inst = g.items[g.equipped[slot]];
     const item = catalogItem(inst.itemId);
     const key = String(foeId || '').toUpperCase();
-    const name = item ? item.name : 'uma peça';
-    gearRegister(inst, 'Levada por ' + gearLoserName(foeId) + ' depois de uma derrota.');
+    const name = pieceName(inst, item);
+    gearRegister(inst, 'Levada por ' + gearLoserName(foeId) + (how ? ' ' + how : ' depois de uma derrota') + '.');
     if (!g.stolen || typeof g.stolen !== 'object') g.stolen = {};
     g.stolen[key] = (g.stolen[key] || []).concat([inst]);
     delete g.items[inst.instId];
@@ -7328,8 +7345,8 @@
       const item = catalogItem(inst.itemId);
       g.items[inst.instId] = inst;
       gearRegister(inst, 'Retomada de ' + gearLoserName(foeId) + '.');
-      gearLog(g, (item ? item.name : 'Uma peça') + ' voltou para o baú.');
-      return { instId: inst.instId, itemId: inst.itemId, name: item ? item.name : 'uma peça', rank: inst.rank };
+      gearLog(g, pieceName(inst, item) + ' voltou para o baú.');
+      return { instId: inst.instId, itemId: inst.itemId, name: pieceName(inst, item), rank: inst.rank };
     });
     return Object.assign({}, back[0], { name: back.map(x => x.name).join(' e '), returned: true });
   }
@@ -7384,6 +7401,7 @@
       const eff = instanceEffect(inst);
       return Object.assign({}, inst, {
         item: eff.item,
+        fameLabel: inst.title ? weaponFame(inst).label : '',
         effect: { power: eff.power, armor: eff.armor, steps: eff.steps, axis: eff.axis, condition: eff.condition, overStage: eff.overStage, affinity: eff.affinity },
         equipped: equippedIds.includes(inst.instId)
       });
@@ -7403,6 +7421,868 @@
     const parts = gearNarrationList();
     if (!parts.length) return 'O capitão luta sem equipamento de destaque.';
     return 'Equipamento do capitão: ' + parts.join('; ') + '.';
+  }
+
+  // ---------------------------------------------------------------------------
+  // NAVIO, FORJA E MERCADO (ADR 0025): obra e troca de navio, encomenda na forja, arma com nome, tratos que
+  // nascem na cena, carga entre ilhas, criaturas do bestiário e jogos de taverna. Dados no módulo 02.
+  // Estado, todo opcional: craft.ships, craft.shipOffer, craft.shipOfferDay, craft.order, craft.beasts,
+  // econ.hold, econ.dealTaken, econ.tables, gear.thief e, na peça, deeds, title, fame.
+  // ---------------------------------------------------------------------------
+
+  function captainRankNow() { return actorRankFromScores(getActorAxes('PLAYER').scores); }
+  function moveAxis(key, delta) { const r = state.reputationAxes; if (r) r[key] = clamp((Number(r[key]) || 0) + delta, 0, 100); }
+  function arcOneOver() { const a = arc1State(); return Boolean(a && a.status === 'concluido'); }
+  /** Nada do porto acontece com o capitão preso ou com o arco 5 no auge. */
+  function quietDays() { return !jailView() && !crewHeldByArc(); }
+
+  // ---- Materiais e mercadoria do porão ----
+
+  function rawName(id) { const b = Object.values(BEAST_MATERIALS).find(m => m.id === id); return b ? b.name : (CRAFT_MATERIALS.items[id] || {}).name || id; }
+  function rawCount(id) { return Number(ensureState().craft.inventory[id]) || 0; }
+  function addRaw(id, qty) {
+    if (!state.shipInventory.some(it => it && it.id === id)) state.shipInventory.push({ id, item: rawName(id), qty: 0, note: 'Material de forja' });
+    ensureState().craft.inventory[id] = rawCount(id) + qty;
+  }
+
+  /** O navio de agora: porte, nível de cada parte e obra parada ou andando. null = sem navio próprio. Só leitura. */
+  function shipNow() {
+    if (!hasOwnShip()) return null;
+    const rec = (ensureState().craft.ships || {})[state.meta.shipName] || {};
+    const cls = SHIP_CRAFT.classes.find(c => c.id === rec.classId) || SHIP_CRAFT.classes[0];
+    return { name: state.meta.shipName, cls, parts: Object.assign({ casco: 0, velas: 0, canhoes: 0 }, rec.parts), work: rec.work || null };
+  }
+
+  function shipRecord() {
+    const c = ensureState().craft;
+    if (!c.ships) c.ships = {};
+    const s = shipNow();
+    if (!c.ships[s.name]) c.ships[s.name] = { classId: s.cls.id, parts: s.parts, work: null };
+    return c.ships[s.name];
+  }
+
+  /** O que o casco, as velas e os canhões mudam na viagem (entra em getCrewModifiers). */
+  function applyShipParts(mods) {
+    const s = shipNow();
+    if (s) Object.entries(SHIP_CRAFT.parts).forEach(([id, p]) => { if (s.parts[id]) mods[p.mod] = Number((mods[p.mod] * Math.pow(p.per, s.parts[id])).toFixed(3)); });
+  }
+
+  /** O porão: o que o bando comprou e os volumes de quem confiou uma entrega. Carga de navio perdido não conta. */
+  function holdView() {
+    const s = shipNow();
+    const h = ensureState().econ.hold;
+    const goods = s && h && h.ship === s.name ? h.goods : {};
+    const cargo = openDeals().filter(q => q.deal.kind === 'carga').reduce((n, q) => n + q.deal.units, 0);
+    const own = Object.values(goods).reduce((n, g) => n + g.n, 0);
+    const cap = s ? s.cls.hold : 0;
+    return { cap, cargo, own, free: Math.max(0, cap - cargo - own), goods };
+  }
+
+  function holdMove(key, n, paid) {
+    const e = ensureState().econ;
+    if (!e.hold || e.hold.ship !== state.meta.shipName) e.hold = { ship: state.meta.shipName, goods: {} };
+    const g = e.hold.goods[key] || { n: 0, paid: 0 };
+    const left = g.n + n;
+    if (left <= 0) { delete e.hold.goods[key]; return; }
+    e.hold.goods[key] = { n: left, paid: n > 0 ? Math.round((g.n * g.paid + n * paid) / left) : g.paid };
+  }
+
+  // ---- 15. Comércio entre ilhas ----
+
+  /** O quanto uma mercadoria é barata ou cara nesta ilha, pelo que ela costuma ter no porto. */
+  function tradeBias(key, eq) {
+    const T = TRADE_RULES;
+    return eq > 0 ? clamp(Math.pow(T.mean[key] / eq, T.power), T.minBias, T.maxBias) : 0;
+  }
+
+  /** Preço de um volume. extra: quanto o estoque sobe antes da conta (venda). */
+  function volumePrice(m, key, extra) {
+    const g = m.goods.find(x => x.key === key);
+    const scarcity = goodScarcityMult(g.stock + (extra || 0), g.eq);
+    return Math.max(1, Math.round(g.price / g.scarcity * scarcity * TRADE_RULES.pack * tradeBias(key, g.eq)));
+  }
+
+  function marinePort() { const i = state.currentIsland; return Boolean(i && (i.islandType === 'marinha' || i.islandType === 'qg_marinha')); }
+
+  /** O balcão de carga do porto de agora, com o preço de compra e de venda. null = sem porto ou sem navio. */
+  function tradeView() {
+    const m = inPort() && hasOwnShip() ? islandMarketView(state) : null;
+    if (!m || m.closed) return null;
+    const T = TRADE_RULES;
+    const hold = holdView();
+    const cut = T.sellRatio - (Number(m.tariffPct) || 0) / 100;
+    return { place: m.name, hold, lot: T.lot, goods: T.goods.map(key => {
+      const g = m.goods.find(x => x.key === key);
+      const bias = tradeBias(key, g.eq);
+      const have = hold.goods[key] || { n: 0, paid: 0 };
+      const banned = key === 'powder' && marinePort();
+      const buy = volumePrice(m, key);
+      return { key, item: g.item, stock: g.stock, n: have.n, paid: have.paid, buy, sell: Math.round(volumePrice(m, key, T.lot) * cut), banned,
+        canBuy: bias > 0 && !banned && g.stock >= T.lot && hold.free >= T.lot && Number(state.meta.berries) >= buy * T.lot,
+        canSell: bias > 0 && !banned && have.n >= T.lot && g.stock + T.lot <= g.eq * T.floodAt,
+        hint: banned ? 'A Marinha toma' : !bias ? 'Ninguém negocia' : bias <= T.cheap ? 'Sobra aqui' : bias >= T.dear ? 'Falta aqui' : '' };
+    }) };
+  }
+
+  /** Compra ('buy') ou vende ('sell') um lote. O estoque do porto muda, e o preço seguinte também. */
+  function tradeGoods(key, side) {
+    const blocked = playerGate('trade_goods');
+    if (blocked) return blocked;
+    const t = tradeView();
+    const g = t && t.goods.find(x => x.key === key);
+    if (!g) return { ok: false, msg: 'Este porto não negocia isso.' };
+    const n = TRADE_RULES.lot;
+    if (g.banned) return { ok: false, msg: 'Num porto da Marinha, pólvora de pirata não se compra nem se vende.' };
+    if (side === 'buy' && t.hold.free < n) return { ok: false, msg: 'O porão está cheio.' };
+    if (side === 'buy' && g.stock < n) return { ok: false, msg: 'O porto não tem o bastante para vender.' };
+    if (side === 'buy' && Number(state.meta.berries) < g.buy * n) return { ok: false, msg: 'Falta dinheiro: ' + formatBerries(g.buy * n) + '.' };
+    if (side !== 'buy' && g.n < n) return { ok: false, msg: 'O bando não tem isso para vender.' };
+    if (side !== 'buy' && !g.canSell) return { ok: false, msg: 'O porto já está cheio disso e não compra mais.' };
+    return runTx((side === 'buy' ? 'Compra' : 'Venda') + ' de carga', ['UVP_ECON_ENGINE'], (tx) => {
+      const rec = islandEconRecord(state.islandCode, true);
+      const total = (side === 'buy' ? g.buy : g.sell) * n;
+      const profit = side === 'buy' ? 0 : total - g.paid * n;
+      rec.stocks[key] = (Number(rec.stocks[key]) || 0) + (side === 'buy' ? -n : n);
+      state.meta.berries += side === 'buy' ? -total : total;
+      holdMove(key, side === 'buy' ? n : -n, g.buy);
+      safeLedger('PORTO', (side === 'buy' ? 'Comprou ' : 'Vendeu ') + n + ' volumes de ' + g.item.toLowerCase() + ' em ' + t.place + ': ' + (side === 'buy' ? '-' : '+') + formatBerries(total) + '.');
+      if (tx) tx.queueEvent('GOODS_TRADED', { side, good: key, units: n, total, code: state.islandCode }, { sourceEngine: 'UVP_ECON_ENGINE' });
+      safeUpdateHeader();
+      return { ok: true, total, profit, note: side === 'buy' ? n + ' volumes no porão (-' + formatBerries(total) + ').' : '+' + formatBerries(total) + (profit >= 0 ? ', com ganho de ' : ', com perda de ') + formatBerries(Math.abs(profit)) + '.' };
+    });
+  }
+
+  /** O que uma obra pede: primeiro sai do porão, o resto o porto vende pelo preço de hoje. */
+  function goodsBill(goods) {
+    const m = islandMarketView(state);
+    const own = holdView().goods;
+    return Object.entries(goods).map(([key, need]) => {
+      const mine = Math.min(need, own[key] ? own[key].n : 0);
+      const g = m && !m.closed ? m.goods.find(x => x.key === key) : null;
+      const buy = need - mine;
+      return { key, item: g ? g.item : key, need, mine, buy, cost: g && buy ? volumePrice(m, key) * buy : 0, short: buy > 0 && (!g || !g.eq || g.stock < buy) };
+    });
+  }
+  function payGoods(bill) {
+    bill.forEach(b => {
+      if (b.mine) holdMove(b.key, -b.mine);
+      if (b.buy) islandEconRecord(state.islandCode, true).stocks[b.key] -= b.buy;
+    });
+  }
+
+  // ---- 12. Obra e troca de navio ----
+
+  /** O que falta para a próxima obra de uma parte do navio. why vazio = dá para fazer agora. Só leitura. */
+  function shipWorkQuote(partId) {
+    const s = shipNow();
+    const p = SHIP_CRAFT.parts[partId];
+    if (!s || !p) return null;
+    const level = s.parts[partId];
+    const next = SHIP_CRAFT.levels[level];
+    const base = { part: partId, label: p.label, effect: p.effect, level, max: s.cls.max };
+    if (!next || level >= s.cls.max) return Object.assign(base, { done: true, why: level >= SHIP_CRAFT.levels.length ? 'Não há o que melhorar.' : 'Navio deste porte não aguenta mais que isso.' });
+    const cm = getCrewModifiers();
+    const bill = goodsBill({ [p.good]: next.goods });
+    const work = Math.round(getScaledPrice(next.price) * cm.repairCostMult);
+    const cost = work + bill.reduce((n, b) => n + b.cost, 0);
+    const beast = next.beast ? BEAST_MATERIALS['Colossos do Mar'] : null;
+    const why = !inPort() ? 'Só em porto.' : s.work ? 'O navio já está em obra.' : bill.some(b => b.short) ? 'O porto não tem ' + bill.find(b => b.short).item.toLowerCase() + ' que chegue.'
+      : beast && rawCount(beast.id) < next.beast ? 'Falta ' + beast.name.toLowerCase() + '.' : Number(state.meta.berries) < cost ? 'Falta dinheiro.' : '';
+    return Object.assign(base, { done: false, cost, days: next.days, bill, beast: beast ? { name: beast.name, need: next.beast, have: rawCount(beast.id) } : null, why });
+  }
+
+  /** Paga a obra. Os dias só contam com o navio neste porto; quem zarpa antes deixa a obra esperando. */
+  function upgradeShip(partId) {
+    const blocked = playerGate('ship_upgrade');
+    if (blocked) return blocked;
+    const q = shipWorkQuote(partId);
+    if (!q) return { ok: false, msg: 'Essa parte não existe.' };
+    if (q.why) return { ok: false, msg: q.why };
+    return runTx('Obra no navio: ' + q.label, ['UVP_CRAFT_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
+      const rec = shipRecord();
+      state.meta.berries -= q.cost;
+      payGoods(q.bill);
+      if (q.beast) addRaw(BEAST_MATERIALS['Colossos do Mar'].id, -q.beast.need);
+      rec.work = { part: partId, left: q.days, code: state.islandCode };
+      safeLedger('NAVIO', state.meta.shipName + ' entrou em obra (' + q.label.toLowerCase() + '): -' + formatBerries(q.cost) + '.');
+      if (tx) tx.queueEvent('SHIP_WORK_STARTED', { part: partId, level: q.level + 1, cost: q.cost, days: q.days, code: state.islandCode }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+      safeUpdateHeader();
+      return { ok: true, note: q.label + ' em obra: ' + q.days + ' dias neste porto (-' + formatBerries(q.cost) + ').' };
+    });
+  }
+
+  function stepShipWork(tx) {
+    const s = shipNow();
+    if (!s || !s.work || !inPort() || s.work.code !== state.islandCode) return null;
+    const rec = shipRecord();
+    rec.work.left -= 1;
+    if (rec.work.left > 0) return null;
+    const p = SHIP_CRAFT.parts[rec.work.part];
+    rec.parts[rec.work.part] += 1;
+    ensureState().craft.wear[p.wear] = 100;
+    const level = rec.parts[rec.work.part];
+    rec.work = null;
+    crewTell('obra|' + p.label, `O pessoal do estaleiro devolve o ${s.name} com cheiro de madeira nova. Quem conhecia o barco passa a mão e procura a diferença.`);
+    safeLedger('NAVIO', p.label + ' do ' + s.name + ' no nível ' + level + '.');
+    if (tx) tx.queueEvent('SHIP_UPGRADED', { part: p.wear, level, ship: s.name }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+    return p.label + ' do navio: nível ' + level + '.';
+  }
+
+  /** Põe um navio maior ao alcance do bando. Uma ocasião a cada muitos meses. */
+  function offerShip(kind, tx) {
+    const c = ensureState().craft;
+    const O = SHIP_CRAFT.occasion;
+    const s = shipNow();
+    const day = livingDay();
+    const next = s ? SHIP_CRAFT.classes[SHIP_CRAFT.classes.indexOf(s.cls) + 1] : null;
+    if (!next || !arcOneOver() || !quietDays() || c.shipOffer || day - (Number(c.shipOfferDay) || -999) < O.everyDays) return null;
+    const names = SHIP_CRAFT.names.filter(n => n !== s.name);
+    c.shipOfferDay = day;
+    c.shipOffer = { kind, classId: next.id, name: names[npcHash32('navio-novo|' + livingSeed() + '|' + day) % names.length], price: kind === 'presa' ? 0 : getScaledPrice(next.price),
+      code: ensureState().voyage.active ? null : state.islandCode, until: day + (kind === 'presa' ? O.prizeDays : O.yardDays) };
+    if (tx) tx.queueEvent('SHIP_OFFERED', { kind, classId: next.id, name: c.shipOffer.name, day }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+    return c.shipOffer;
+  }
+
+  /** A oferta de navio que vale agora. Só leitura. */
+  function shipOfferNow() {
+    const o = ensureState().craft.shipOffer;
+    return o && hasOwnShip() && livingDay() <= o.until && (!o.code || (inPort() && o.code === state.islandCode)) ? o : null;
+  }
+
+  /** Ficar com o navio novo ('ficar'), vender a presa ('vender') ou deixar passar ('largar'). Obra não vai de um casco para o outro. */
+  function answerShipOffer(choice) {
+    const o = shipOfferNow();
+    if (!o) return { ok: false, msg: 'Esse navio já foi embora.' };
+    const blocked = playerGate('ship_change');
+    if (blocked) return blocked;
+    const O = SHIP_CRAFT.occasion;
+    const cls = SHIP_CRAFT.classes.find(x => x.id === o.classId);
+    if (choice === 'ficar' && Number(state.meta.berries) < o.price) return { ok: false, msg: 'Falta dinheiro para o navio.' };
+    if (choice === 'vender' && o.kind !== 'presa') return { ok: false, msg: 'Esse navio não é do bando para vender.' };
+    return runTx('Navio novo: ' + choice, ['UVP_CRAFT_ENGINE', 'UVP_VOYAGE_ENGINE'], (tx) => {
+      const v = ensureState();
+      v.craft.shipOffer = null;
+      if (choice === 'vender') {
+        const berries = Math.round(getScaledPrice(cls.price) * O.sellRatio);
+        state.meta.berries += berries;
+        safeLedger('NAVIO', 'A presa ' + o.name + ' foi vendida: +' + formatBerries(berries) + '.');
+        return { ok: true, lines: [`O comprador nem sobe para olhar. Navio tomado se vende depressa, e barato.`, `${o.name} muda de dono pela segunda vez na mesma semana.`], note: 'Presa vendida: +' + formatBerries(berries) + '.' };
+      }
+      if (choice !== 'ficar') return { ok: true, hours: 1, lines: [`O bando olha para o ${o.name} mais uma vez e volta para o ${state.meta.shipName}.`, `Ninguém troca de casa por qualquer casa. O ${state.meta.shipName} fica.`], note: 'O bando ficou com o navio que tinha.' };
+      const old = state.meta.shipName;
+      const goods = holdView().goods;
+      const resale = Math.round(SHIP_RULES.boatPrice / 2);
+      state.meta.berries += resale - o.price;
+      delete (v.craft.ships || {})[old];
+      state.meta.shipName = o.name;
+      v.craft.ships = Object.assign({}, v.craft.ships, { [o.name]: { classId: o.classId, parts: { casco: 0, velas: 0, canhoes: 0 }, work: null } });
+      ['hull', 'rigging', 'weapons'].forEach(k => { v.craft.wear[k] = O.wear; });
+      if (voyageNav().coated) voyageNav().coated = false;
+      if (Object.keys(goods).length) v.econ.hold = { ship: o.name, goods };
+      openDeals().forEach(q => { if (q.deal.ship === old) q.deal.ship = o.name; });
+      moodMove('morale', -O.oldMorale);
+      safeLedger('NAVIO', 'O bando trocou o ' + old + ' pelo ' + o.name + ' (' + cls.label.toLowerCase() + ').');
+      recordCauseSafe('SHIP_REPLACED', old + ' deu lugar ao ' + o.name, livingDay(), ['PLAYER'], ['UVP_CRAFT_ENGINE']);
+      if (tx) tx.queueEvent('SHIP_REPLACED', { from: old, to: o.name, classId: o.classId, how: o.kind, day: livingDay() }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+      return { ok: true, hours: 6, lines: [`Rede, panela e baú passam de um casco para o outro. No fim, alguém volta sozinho ao ${old} e demora um pouco.`, `O ${o.name} range diferente. Vai levar um tempo até o bando dormir com esse barulho.`],
+        note: `Navio novo: ${o.name}, ${cls.label.toLowerCase()}, porão para ${cls.hold} volumes, casco em ${O.wear}%. O ${old} foi vendido (+${formatBerries(resale)})${o.price ? ', e o estaleiro cobrou ' + formatBerries(o.price) : ''}. As obras do antigo não vieram junto.` };
+    });
+  }
+
+  // ---- 13. Forja sob encomenda e arma com nome ----
+
+  /** A peça do catálogo que uma receita rende: slot e rank da receita, de preferência no sistema do capitão. */
+  function recipePiece(r) {
+    const pool = ensureItemsCatalog().filter(i => !i.curated && i.slot === r.slot && i.tier === r.rank && i.kind !== 'Manopla');
+    const ps = ensurePowerSheet();
+    const mine = ps ? pool.filter(i => activeSystemIds(ps).includes(i.system)) : [];
+    const list = mine.length ? mine : pool;
+    return list[npcHash32('receita|' + r.id + '|' + livingSeed()) % list.length];
+  }
+
+  function forgeOrder() { return ensureState().craft.order || null; }
+
+  /** As receitas com o que falta para cada uma, e a encomenda em andamento. Só leitura. */
+  function forgeView() {
+    const range = locationRankRange(currentLocId());
+    const o = forgeOrder();
+    const isl = o ? islandByCode(o.code) : null;
+    return {
+      order: o ? { label: o.label, place: isl ? isl.name : '', ready: livingDay() >= o.readyDay, here: inPort() && o.code === state.islandCode, readyDay: o.readyDay, untilDay: o.readyDay + FORGE_ORDER.keepDays } : null,
+      recipes: FORGE_RECIPES.map(r => {
+        const bill = inPort() ? goodsBill(r.goods) : [];
+        const cost = getScaledPrice(r.price) + bill.reduce((n, b) => n + b.cost, 0);
+        const parts = Object.entries(r.parts).map(([id, need]) => ({ id, name: rawName(id), need, have: rawCount(id) }));
+        const lack = parts.find(p => p.have < p.need);
+        const why = !inPort() ? 'Só em porto.' : o ? 'O bando já tem uma encomenda.' : rankIndex(r.rank) > rankIndex(range.max) ? 'Nenhuma forja deste mar trabalha rank ' + r.rank + '.' : lack ? 'Falta ' + lack.name.toLowerCase() + '.'
+          : bill.some(b => b.short) ? 'O porto não tem ' + bill.find(b => b.short).item.toLowerCase() + ' que chegue.' : Number(state.meta.berries) < cost ? 'Falta dinheiro.' : '';
+        return { id: r.id, label: r.label, slot: r.slot, rank: r.rank, days: r.days, cost, parts, goods: Object.entries(r.goods).map(([key, n]) => ({ item: ECONOMY_GOODS.find(g => g.key === key).item, n })), piece: recipePiece(r).name, bill, why };
+      })
+    };
+  }
+
+  function orderForge(recipeId) {
+    const blocked = playerGate('forge_order');
+    if (blocked) return blocked;
+    const r = forgeView().recipes.find(x => x.id === recipeId);
+    if (!r) return { ok: false, msg: 'Receita desconhecida.' };
+    if (r.why) return { ok: false, msg: r.why };
+    return runTx('Encomenda: ' + r.label, ['UVP_CRAFT_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
+      state.meta.berries -= r.cost;
+      payGoods(r.bill);
+      r.parts.forEach(p => addRaw(p.id, -p.need));
+      ensureState().craft.order = { recipeId: r.id, label: r.label, itemId: recipePiece(FORGE_RECIPES.find(x => x.id === r.id)).id, code: state.islandCode, readyDay: livingDay() + r.days };
+      safeLedger('FORJA', 'Encomenda: ' + r.label + ' (-' + formatBerries(r.cost) + ').');
+      if (tx) tx.queueEvent('FORGE_ORDERED', { recipeId: r.id, cost: r.cost, code: state.islandCode, readyDay: livingDay() + r.days }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+      safeUpdateHeader();
+      return { ok: true, note: r.label + ' fica pronta em ' + r.days + ' dias, neste porto.' };
+    });
+  }
+
+  function takeForgeOrder() {
+    const blocked = playerGate('forge_order');
+    if (blocked) return blocked;
+    const o = forgeOrder();
+    if (!o || o.code !== state.islandCode) return { ok: false, msg: 'Não há encomenda do bando nesta forja.' };
+    if (livingDay() < o.readyDay) return { ok: false, msg: 'A peça ainda está no fogo. Fica pronta no dia ' + o.readyDay + '.' };
+    return runTx('Buscar encomenda', ['UVP_CRAFT_ENGINE', 'UVP_EQUIPMENT_ENGINE'], (tx) => {
+      const isl = islandByCode(o.code);
+      const got = acquireItem(o.itemId, { source: 'forja em ' + isl.name });
+      if (!got.ok) return got;
+      gearRegister(ensureGear().items[got.instId], 'Feita sob encomenda (' + o.label.toLowerCase() + ') em ' + isl.name + '.');
+      ensureState().craft.order = null;
+      if (tx) tx.queueEvent('FORGE_DELIVERED', { recipeId: o.recipeId, instId: got.instId, itemId: o.itemId }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+      return { ok: true, instId: got.instId, note: got.name + ' (rank ' + got.rank + ') está no baú.' };
+    });
+  }
+
+  /** O nome que se diz de uma peça: o que o capitão deu, ou o do catálogo. */
+  function pieceName(inst, item) { return inst && inst.title ? inst.title : item ? item.name : 'uma peça'; }
+  function weaponFame(inst) { return NAMED_WEAPON.tiers.filter(t => (Number(inst.fame) || 0) >= t.min).pop(); }
+  function weaponInHand() { const g = ensureGear(); return (g.equipped.arma && g.items[g.equipped.arma]) || null; }
+
+  /** Arma que já fez o bastante para ter nome e ainda não tem. Três nomes à escolha, sempre os mesmos para a mesma peça. */
+  function unnamedVeteran() {
+    const inst = weaponInHand();
+    if (!inst || inst.title || inst.plain || (Number(inst.deeds) || 0) < NAMED_WEAPON.deedsToName) return null;
+    const pool = codexOr('WEAPON_NAMES', NAMED_WEAPON.names).slice().sort((a, b) => npcHash32(inst.instId + livingSeed() + a) - npcHash32(inst.instId + livingSeed() + b));
+    return { inst, names: pool.slice(0, 3) };
+  }
+
+  function nameWeapon(name) {
+    const w = unnamedVeteran();
+    if (!w) return { ok: false, msg: 'Nenhuma arma do bando pede nome hoje.' };
+    const blocked = playerGate('name_weapon');
+    if (blocked) return blocked;
+    if (name && !w.names.includes(name)) return { ok: false, msg: 'Esse nome não pegou.' };
+    return runTx('Nome de arma', ['UVP_EQUIPMENT_ENGINE'], (tx) => {
+      const inst = ensureGear().items[w.inst.instId];
+      const item = catalogItem(inst.itemId);
+      if (!name) { inst.plain = true; return { ok: true, hours: 1, lines: ['Ferro é ferro. O bando dá de ombros e volta ao serviço.', `${captainDisplayName()} guarda a arma sem dizer nada. Nem tudo precisa de nome.`], note: item.name + ' fica sem nome.' }; }
+      inst.title = name;
+      inst.fame = 0;
+      gearRegister(inst, 'Ganhou o nome de ' + name + '.');
+      safeLedger('FORJA', item.name + ' agora se chama ' + name + '.');
+      if (tx) tx.queueEvent('GEAR_NAMED', { instId: inst.instId, name, day: livingDay() }, { sourceEngine: 'UVP_EQUIPMENT_ENGINE' });
+      return { ok: true, hours: 1, lines: [`"${name}", repete alguém, para ver como soa. Soa bem.`, `${captainDisplayName()} diz o nome em voz alta uma vez só. ${name}. O bando já fala como se sempre tivesse sido.`], note: item.name + ' agora se chama ' + name + '. Arma com nome cresce nos feitos, e quem rouba também escuta.' };
+    });
+  }
+
+  /** O que uma luta deixa: feito e fama para a arma, presa no mar e carga perdida com o navio. Dentro da transação da rodada. */
+  function portAfterFight(foeId, ended, foeRank, fallen, tx) {
+    const out = {};
+    if (ended === 'derrota') {
+      const big = fallen && fallen.big ? fallen.big.kind : null;
+      if (big === 'navio' || big === 'saque') loseHold(big === 'navio' ? 1 : 0.5, fighterName(foeId) + ' levou a carga', tx);
+      return out;
+    }
+    if (!['vitoria', 'rendicao', 'objetivo', 'fuga_inimigo'].includes(ended)) return out;
+    const inst = weaponInHand();
+    if (inst && Number(inst.durability) > 0) {
+      inst.deeds = (Number(inst.deeds) || 0) + 1;
+      if (inst.title) out.weapon = gainWeaponFame(inst, NAMED_WEAPON.famePerWin + NAMED_WEAPON.famePerRank * Math.max(0, rankIndex(foeRank) - rankIndex(captainRankNow())));
+    }
+    if (ended !== 'fuga_inimigo' && ensureState().voyage.active && rankIndex(foeRank) >= rankIndex(SHIP_CRAFT.occasion.minRank)) out.ship = offerShip('presa', tx);
+    return out;
+  }
+
+  function gainWeaponFame(inst, n) {
+    const before = weaponFame(inst);
+    inst.fame = (Number(inst.fame) || 0) + n;
+    const now = weaponFame(inst);
+    if (now === before) return null;
+    gearRegister(inst, 'Agora é ' + now.label + '.');
+    crewTell('arma|' + inst.instId, `Um estranho para na frente de ${captainDisplayName()} só para olhar a arma. "Então é essa a ${inst.title}."`);
+    safeLedger('FORJA', inst.title + ' agora é ' + now.label + '.');
+    return now;
+  }
+
+  /** Um ladrão procura arma famosa em porto. Vigia certa na escala corta a chance pela metade. */
+  function stepThief(day, tx) {
+    const R = NAMED_WEAPON.thief;
+    const g = ensureGear();
+    if (g.thief && day - g.thief.day > R.stayDays) g.thief = null;
+    const inst = weaponInHand();
+    if (!inst || !inst.title || inst.fame < R.minFame || g.thief || !inPort() || !quietDays() || !arcOneOver()) return null;
+    const watch = shiftsNow().find(p => p.id === 'vigia');
+    if (detRand('ladrao|' + day) * 100 >= R.pct * (watch && watch.ok ? 0.5 : 1)) return null;
+    const npc = hireFighter('ladrao-' + day, R.ranks, 'Ladrão de armas');
+    const took = npc ? stealGear(npc.id, 0, tx, 'numa noite de porto') : null;
+    if (!took) return null;
+    g.thief = { npcId: npc.id, name: took.name, day, code: state.islandCode };
+    crewTell('ladrao|' + day, `De manhã, o lugar da ${took.name} está vazio. Um menino viu ${npc.name} sair com um embrulho comprido, e jura que ainda não deixou a ilha.`);
+    return took.name + ' foi roubada por ' + npc.name + '.';
+  }
+  function thiefHere() { const t = ensureGear().thief; return t && inPort() && t.code === state.islandCode && !npcIsDead(t.npcId) && ((ensureGear().stolen || {})[String(t.npcId).toUpperCase()] || []).length ? t : null; }
+
+  function chaseThief() {
+    const t = thiefHere();
+    if (!t) return { ok: false, msg: 'Quem levou a arma já não está nesta ilha.' };
+    const blocked = playerGate('chase_thief');
+    if (blocked) return blocked;
+    return runTx('Atrás do ladrão', ['UVP_EQUIPMENT_ENGINE', 'UVP_LIVING_WORLD'], () => {
+      const npc = findKnownNpc(t.npcId);
+      ensureGear().thief = null;
+      return Object.assign(openChallenge(npc, 'ladrao'), { hours: 2, lines: [`${npc.name} dorme com o embrulho debaixo da cabeça. Acorda com a sombra de ${captainDisplayName()} no rosto.`, `${npc.name} tenta vender a peça quando ${captainDisplayName()} entra. O comprador sai pelos fundos.`], note: 'Frente a frente com ' + npc.name + ', que levou ' + t.name + '.' });
+    });
+  }
+
+  // ---- 14. Tratos que nascem na cena ----
+
+  function openDeals() { return (Array.isArray(state.quests) ? state.quests : []).filter(q => q && q.deal && q.status === 'ativa'); }
+
+  /** O trato que alguém desta ilha tem para o bando hoje. Sai da semente, da ilha e do dia. Só leitura. */
+  function dealHere() {
+    const R = DEAL_RULES;
+    const v = ensureState();
+    if (!inPort() || !hasOwnShip() || !quietDays() || openDeals().length >= R.maxOpen) return null;
+    const key = state.islandCode + '|' + Math.floor(livingDay() / R.everyDays);
+    if (v.econ.dealTaken === key) return null;
+    const rnd = npcRng('trato|' + livingSeed() + '|' + key);
+    if (rnd() * 100 >= R.pct) return null;
+    const isl = islandByCode(state.islandCode);
+    if (!isl || ISLAND_WELCOME[islandPosture(islandReputation(isl.code)).posture].closed) return null;
+    const who = rollProceduralNpc(npcRng('trato-quem|' + livingSeed() + '|' + key), { place: regionOfPlace(isl), forceKind: 'civil', ageGroup: 'adulto' });
+    const m = islandMarketView(state);
+    const wanted = TRADE_RULES.goods.filter(k => !(k === 'powder' && marinePort()) && tradeBias(k, m.goods.find(g => g.key === k).eq) >= TRADE_RULES.dear);
+    const beasts = beastsOf(isl.sea).filter(b => rankIndex(b.tier) < rankIndex(BEAST_RULES.rareFrom));
+    const roll = rnd();
+    let kind = roll < 0.35 ? 'carga' : roll < 0.6 ? 'recado' : roll < 0.8 ? 'busca' : 'caca';
+    const units = rnd() < 0.5 ? 5 : 10;
+    if (kind === 'busca' && !wanted.length) kind = 'recado';
+    if (kind === 'caca' && !beasts.length) kind = 'recado';
+    if (kind === 'carga' && holdView().free < units) kind = 'recado';
+    const base = { kind, key, who: who.name, fromCode: isl.code, units: 0, ship: state.meta.shipName };
+    if (kind === 'busca') {
+      const good = pickOne(wanted, rnd);
+      return Object.assign(base, { good, units, toCode: isl.code, toName: isl.name, dueDay: livingDay() + R.homeDays, pay: Math.round(volumePrice(m, good) * units * R.pay.margin), item: ECONOMY_GOODS.find(g => g.key === good).item.toLowerCase() });
+    }
+    if (kind === 'caca') {
+      const family = pickOne(beasts, rnd).family;
+      return Object.assign(base, { units: 1, raw: BEAST_MATERIALS[family].id, item: BEAST_MATERIALS[family].name.toLowerCase(), toCode: isl.code, toName: isl.name, dueDay: livingDay() + R.homeDays, pay: getScaledPrice(R.pay.beast) });
+    }
+    const near = suggestDestinations(6).filter(d => d.days <= R.maxTripDays);
+    if (!near.length) return null;
+    const to = pickOne(near, rnd);
+    return Object.assign(base, { units: kind === 'carga' ? units : 0, toCode: to.code, toName: to.name, dueDay: livingDay() + Math.ceil(to.days * 2) + R.slackDays,
+      pay: getScaledPrice(R.pay.base + R.pay.perDay * to.days + (kind === 'carga' ? R.pay.perVolume * units : 0)) });
+  }
+
+  const DEAL_TEXT = freezeDeep({
+    carga: { title: 'Levar a carga de {w} até {t}', next: 'Entregar os volumes em {t}.', label: 'Aceitar a carga de {w}', risk: 'Carga perdida é dívida de nome', signs: ['{w} senta num caixote e mede o porão do bando de longe. Precisa mandar isso para {t}, e o barco de sempre não veio.', '{w} tem caixas para {t} e nenhum navio. Pergunta sem jeito se pirata também faz frete.'] },
+    recado: { title: 'Levar um recado de {w} a {t}', next: 'Achar em {t} quem espera o recado.', label: 'Levar o recado de {w}', risk: 'Recado atrasado às vezes não serve mais', signs: ['{w} segura uma carta fechada e já perguntou a dois capitães se passam por {t}. Os dois disseram que não.', '{w} dobra um papel muitas vezes antes de falar. É para {t}, e não pode ir pelo correio.'] },
+    busca: { title: 'Conseguir {i} para {w}', next: 'Voltar a {t} com o que falta.', label: 'Prometer {i} a {w}', risk: 'Voltar de mão vazia', signs: ['Falta de tudo um pouco nestas prateleiras. {w} paga acima da tabela a quem trouxer {i} de fora.', '{w} mostra a prateleira vazia. Quem aparecer com {i} escolhe o assento na mesa.'] },
+    caca: { title: 'Trazer {i} para {w}', next: 'Voltar a {t} com o material.', label: 'Prometer {i} a {w}', risk: 'Quem tem isso para dar não dá de graça', signs: ['{w} guarda um desenho feio de um bicho e um saco de moedas. O que quer é {i}, e não pergunta como.', '{w} já pagou dois caçadores por {i}. Um voltou sem nada. Do outro, ninguém fala.'] }
+  });
+  function dealSay(text, d) { return text.split('{w}').join(d.who).split('{t}').join(d.toName).split('{i}').join(d.item || 'carga'); }
+
+  function takeDeal() {
+    const d = dealHere();
+    if (!d) return { ok: false, msg: 'Ninguém aqui tem trabalho para o bando hoje.' };
+    const blocked = playerGate('take_deal');
+    if (blocked) return blocked;
+    return runTx('Trato: ' + d.kind, ['UVP_PROCEDURAL_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
+      const T = DEAL_TEXT[d.kind];
+      const { key, pay, ...deal } = d;
+      const made = window.UVP_PROCEDURAL_ENGINE.generateContract({ salt: 'trato|' + key, deal: Object.assign(deal, { title: dealSay(T.title, d), next: dealSay(T.next, d), pay }) });
+      if (!made.ok) return { ok: false, msg: made.reason };
+      ensureState().econ.dealTaken = key;
+      if (tx) tx.queueEvent('DEAL_TAKEN', { id: made.contract.id, kind: d.kind, toCode: d.toCode, dueDay: d.dueDay, pay }, { sourceEngine: 'UVP_PROCEDURAL_ENGINE' });
+      return { ok: true, hours: 1, lines: [`${d.who} aperta a mão de ${captainDisplayName()} e segura um instante a mais do que precisava.`, `"Então está certo", diz ${d.who}, e parece que tirou um saco das costas.`],
+        note: made.contract.title + ': paga ' + formatBerries(pay) + ', até o dia ' + d.dueDay + (d.units && d.kind !== 'caca' ? ', ' + d.units + ' volumes' : '') + '.' };
+    });
+  }
+
+  /** O trato que dá para fechar aqui e agora. Só leitura. */
+  function dealToClose() {
+    if (!inPort()) return null;
+    const own = holdView().goods;
+    return openDeals().find(q => q.deal.toCode === state.islandCode && livingDay() <= q.deal.dueDay
+      && (q.deal.kind !== 'busca' || (own[q.deal.good] && own[q.deal.good].n >= q.deal.units)) && (q.deal.kind !== 'caca' || rawCount(q.deal.raw) >= q.deal.units)) || null;
+  }
+
+  function closeDeal() {
+    const q = dealToClose();
+    if (!q) return { ok: false, msg: 'Não há nada para entregar aqui.' };
+    const blocked = playerGate('close_deal');
+    if (blocked) return blocked;
+    return runTx('Entrega: ' + q.title, ['UVP_PROCEDURAL_ENGINE', 'UVP_ECON_ENGINE'], (tx) => {
+      const quest = state.quests.find(x => x.id === q.id);
+      const d = quest.deal;
+      if (d.kind === 'busca') holdMove(d.good, -d.units);
+      if (d.kind === 'caca') addRaw(d.raw, -d.units);
+      Object.assign(quest, { status: 'concluída', progressPct: 100, nextStep: 'Feito.' });
+      state.meta.berries += quest.payoutBerries;
+      noteIslandStanding(d.fromCode, DEAL_RULES.done.standing, 'O bando cumpriu o que combinou com ' + d.who + '.', 'ajuda');
+      moveAxis('streetCred', DEAL_RULES.done.cred);
+      safeLedger('CONTRATO', quest.title + ': +' + formatBerries(quest.payoutBerries) + '.');
+      if (tx) tx.queueEvent('DEAL_CLOSED', { id: quest.id, how: 'entregue', pay: quest.payoutBerries }, { sourceEngine: 'UVP_PROCEDURAL_ENGINE' });
+      safeUpdateHeader();
+      return { ok: true, hours: 1, lines: [`Tudo é conferido duas vezes, porque pirata não costuma entregar inteiro. Desta vez está inteiro.`, `O pagamento sai de dentro de uma meia, contado em voz baixa. A palavra de ${captainDisplayName()} vale um pouco mais agora.`], note: quest.title + ': cumprido, +' + formatBerries(quest.payoutBerries) + '.' };
+    });
+  }
+
+  /** Prazo vencido e carga que se foi com o navio. */
+  function stepDeals(day, tx) {
+    const R = DEAL_RULES.late;
+    return openDeals().map(q => {
+      const lost = q.deal.kind === 'carga' && q.deal.ship !== state.meta.shipName;
+      if (!lost && day <= q.deal.dueDay) return null;
+      Object.assign(q, { status: lost ? 'falhada' : 'expirada', nextStep: lost ? 'A carga se perdeu com o navio.' : 'O prazo passou.' });
+      noteIslandStanding(q.deal.fromCode, R.standing, 'O bando não cumpriu o que combinou com ' + q.deal.who + '.', 'quebra');
+      moveAxis('infamy', R.infamy);
+      moveAxis('honor', -R.honor);
+      crewTell('trato|' + q.id, `Corre pelos portos que ${q.deal.who} confiou em ${captainDisplayName()} e se arrependeu.`);
+      safeLedger('CONTRATO', q.title + ': ' + (lost ? 'a carga se perdeu.' : 'o prazo passou.'));
+      if (tx) tx.queueEvent('DEAL_CLOSED', { id: q.id, how: lost ? 'perdida' : 'vencido', pay: 0 }, { sourceEngine: 'UVP_PROCEDURAL_ENGINE' });
+      return q.title + ': não cumprido.';
+    });
+  }
+
+  function loseHold(ratio, why, tx) {
+    const h = ensureState().econ.hold;
+    if (!h) return 0;
+    let n = 0;
+    Object.keys(h.goods).forEach(k => {
+      const gone = Math.ceil(h.goods[k].n * ratio);
+      n += gone;
+      h.goods[k].n -= gone;
+      if (h.goods[k].n <= 0) delete h.goods[k];
+    });
+    if (!n) return 0;
+    safeLedger('PORTO', why + ': -' + n + ' volumes.');
+    if (tx) tx.queueEvent('HOLD_LOST', { units: n, why }, { sourceEngine: 'UVP_ECON_ENGINE' });
+    return n;
+  }
+
+  /** Tempestade molha a carga (casco reforçado segura), e porto da Marinha toma a pólvora. */
+  function stepHold(day, tx) {
+    const goods = holdView().goods;
+    if (!Object.keys(goods).length) return null;
+    const v = ensureState();
+    if (inPort()) {
+      if (!goods.powder || !marinePort()) return null;
+      const n = goods.powder.n;
+      holdMove('powder', -n);
+      moveAxis('infamy', 1);
+      crewTell('polvora|' + day, 'Os fiscais da Marinha sobem sem pedir licença e descem com a pólvora. Ninguém recebe recibo.');
+      safeLedger('PORTO', 'A Marinha tomou a pólvora do porão: -' + n + ' volumes.');
+      if (tx) tx.queueEvent('HOLD_LOST', { units: n, why: 'apreensão' }, { sourceEngine: 'UVP_ECON_ENGINE' });
+      return 'A Marinha tomou a pólvora do porão.';
+    }
+    const front = weatherFrontAt(voyageRegionNow(v.voyage.active), day, livingSeed()).kind;
+    if (!['tempestade', 'ciclone'].includes(front) || shipNow().parts.casco >= 2) return null;
+    const key = TRADE_RULES.wet.find(k => goods[k]);
+    if (!key) return null;
+    const n = Math.min(goods[key].n, TRADE_RULES.stormLoss);
+    holdMove(key, -n);
+    if (tx) tx.queueEvent('HOLD_LOST', { units: n, why: 'tempestade' }, { sourceEngine: 'UVP_ECON_ENGINE' });
+    return 'A água entrou no porão: -' + n + ' volumes de carga.';
+  }
+
+  // ---- 16. Criaturas do bestiário ----
+
+  function beastsOf(sea) { return codexOr('BESTIARY_CATALOG_60', []).filter(b => b.sea === sea && BEAST_MATERIALS[b.family]); }
+  function beastRecord(id) { return Object.assign({ study: 0, day: 0, fled: 0, hunted: 0 }, (ensureState().craft.beasts || {})[id]); }
+
+  /** A criatura cujo rastro está por perto nestes dias, ou null. As mais fortes aparecem menos. Só leitura. */
+  function beastHere() {
+    const R = BEAST_RULES;
+    const v = ensureState();
+    if (!quietDays()) return null;
+    const vg = v.voyage.active;
+    if (vg && vg.passage) return null;
+    const day = livingDay();
+    const sea = vg ? voyageRegionNow(vg) : (islandByCode(state.islandCode) || {}).sea;
+    const rnd = npcRng('fera|' + livingSeed() + '|' + (vg ? 'mar|' + sea : state.islandCode) + '|' + Math.floor(day / R.everyDays));
+    if (rnd() * 100 >= (vg ? R.seaPct : R.landPct)) return null;
+    const list = beastsOf(sea).filter(b => (b.biome === 'oceano') === Boolean(vg));
+    if (!list.length) return null;
+    const total = list.reduce((n, b) => n + 8 - rankIndex(b.tier), 0);
+    let at = rnd() * total;
+    const b = list.find(x => (at -= 8 - rankIndex(x.tier)) < 0) || list[0];
+    const rec = beastRecord(b.id);
+    return rec.day === day || (rec.hunted && day - rec.hunted < R.restDays) ? null : { beast: b, rec, atSea: Boolean(vg) };
+  }
+
+  /** Força do bando contra uma criatura, com a conta aberta: capitão, bando, estudo e canhões. */
+  function huntOdds(b, rec, atSea) {
+    const R = BEAST_RULES;
+    const s = shipNow();
+    const crew = freeMembers().reduce((n, m) => n + 1 + rankIndex(growthOf(m).rank), 0) / 2;
+    const mine = 2 * (1 + rankIndex(captainRankNow())) + crew + (rec.study >= R.studySteps ? R.studied : rec.study) + (atSea && s ? s.parts.canhoes * R.perCannon : 0);
+    const need = R.need[b.tier];
+    return { mine, need, how: mine >= need ? 'vence' : mine >= need * R.closeAt ? 'escapa' : 'perde' };
+  }
+  function rareRuns(b, rec) { return rankIndex(b.tier) >= rankIndex(BEAST_RULES.rareFrom) && (rec.study < BEAST_RULES.studySteps || rec.fled < BEAST_RULES.rareFlees); }
+
+  function writeBeast(b, change) {
+    const c = ensureState().craft;
+    c.beasts = Object.assign({}, c.beasts, { [b.id]: Object.assign(beastRecord(b.id), { day: livingDay() }, change) });
+    const known = c.beasts[b.id];
+    let row = (state.bestiary = state.bestiary || []).find(x => x && (x.id === b.id || x.name === b.name));
+    if (!row) state.bestiary.push(row = { id: b.id, name: b.name, sea: b.sea, tier: b.tier, weakness: 'Desconhecida até confirmação' });
+    row.seen = true;
+    row.study = known.study;
+    if (known.hunted) row.hunted = known.hunted;
+    if (known.study >= BEAST_RULES.studySteps) row.weakness = b.weakness;
+  }
+  /** O que o bando já sabe de uma criatura, um pedaço por estudo. */
+  function beastLore(id) {
+    const b = codexOr('BESTIARY_CATALOG_60', []).find(x => x.id === id);
+    const rec = beastRecord(id);
+    return b ? { study: rec.study, steps: BEAST_RULES.studySteps, hunted: Boolean(rec.hunted), known: [b.rumorSummary, b.confirmedLore, 'Ponto fraco: ' + b.weakness].slice(0, rec.study) } : null;
+  }
+
+  function beastHits(b, atSea, target, tx) {
+    addInjury(target, 'Marcas de ' + b.name, { part: 'corpo', severity: 'moderada', cause: 'BEAST' });
+    if (atSea) applyWear('hull', BEAST_RULES.wear);
+    if (tx) tx.queueEvent('BEAST_STRUCK', { beastId: b.id, target, atSea, day: livingDay() }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+  }
+
+  /** Observar de perto, um dia de cada vez. */
+  function studyBeast() {
+    const here = beastHere();
+    if (!here) return { ok: false, msg: 'O rastro sumiu.' };
+    const blocked = playerGate('beast_study');
+    if (blocked) return blocked;
+    const R = BEAST_RULES;
+    return runTx('Estudo de criatura', ['UVP_CRAFT_ENGINE'], (tx) => {
+      const { beast: b, rec, atSea } = here;
+      const study = Math.min(R.studySteps, rec.study + 1);
+      const angry = rec.study > 0 && rankIndex(b.tier) - rankIndex(captainRankNow()) >= R.angryGap && detRand('fera-troco|' + b.id + '|' + livingDay()) * 100 < R.angryPct;
+      writeBeast(b, { study });
+      if (angry) beastHits(b, atSea, 'Capitão', tx);
+      if (study === R.studySteps && rec.study < study) moveAxis('fame', 1);
+      if (tx) tx.queueEvent('BEAST_STUDIED', { beastId: b.id, study, day: livingDay() }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+      const cap = captainDisplayName();
+      return { ok: true, hours: 3, lines: angry ? [`${cap} chega perto demais. ${b.name} vira a cabeça, e o que vem depois é rápido.`, `O caderno cai antes de ${cap}. ${b.name} não gosta de ser olhada.`]
+        : [`${cap} passa horas sem se mexer. ${b.name} aparece, faz o que faz sempre e vai embora sem saber que foi vista.`, `Alguém desenha, alguém conta, ninguém fala. ${b.name} fica no papel um pouco mais do que ontem.`],
+      note: b.name + ': ' + beastLore(b.id).known[study - 1] + (angry ? ' Custou uma ferida ao capitão' + (atSea ? ' e um pedaço do casco' : '') + '.' : '') };
+    });
+  }
+
+  /** Caçar. A conta é aberta (huntOdds), sem sorteio; a rara some até o bando saber o que faz. */
+  function huntBeast() {
+    const here = beastHere();
+    if (!here) return { ok: false, msg: 'O rastro sumiu.' };
+    const blocked = playerGate('beast_hunt');
+    if (blocked) return blocked;
+    const R = BEAST_RULES;
+    return runTx('Caça a criatura', ['UVP_CRAFT_ENGINE', 'UVP_CREW_ENGINE'], (tx) => {
+      const { beast: b, rec, atSea } = here;
+      const cap = captainDisplayName();
+      const o = huntOdds(b, rec, atSea);
+      const how = rareRuns(b, rec) ? 'some' : o.how;
+      const done = (lines, note) => {
+        if (tx) tx.queueEvent('BEAST_HUNTED', { beastId: b.id, how, day: livingDay() }, { sourceEngine: 'UVP_CRAFT_ENGINE' });
+        return { ok: true, hours: 4, how, lines, note };
+      };
+      freeMembers().forEach(m => { m.stamina = Math.max(0, (Number.isFinite(Number(m.stamina)) ? Number(m.stamina) : 100) - 15); });
+      if (how === 'some') {
+        writeBeast(b, { fled: rec.fled + 1 });
+        return done([`${b.name} percebe antes. Quando ${cap} chega, só tem o rastro, e o rastro já está frio.`, `Um vulto, um barulho, e mais nada. ${b.name} não é o tipo de coisa que se pega na primeira vez.`], b.name + ' fugiu. Criatura rara só se alcança depois de estudada e perseguida mais de uma vez.');
+      }
+      if (how === 'vence') {
+        const mat = BEAST_MATERIALS[b.family];
+        const n = R.yield[b.tier];
+        writeBeast(b, { hunted: livingDay() });
+        addRaw(mat.id, n);
+        moveAxis('fame', R.fame[b.tier]);
+        const w = weaponInHand();
+        if (w && Number(w.durability) > 0) { w.deeds = (Number(w.deeds) || 0) + 1; if (w.title) gainWeaponFame(w, R.fame[b.tier]); }
+        if (!atSea) noteIslandStanding(state.islandCode, 3, 'O bando derrubou ' + b.name + ' perto daqui.', 'ajuda');
+        safeLedger('CAÇA', b.name + ': +' + n + ' ' + mat.name.toLowerCase() + '.');
+        return done([`Leva o dia, e o dia cobra. No fim, ${b.name} não levanta, e ninguém comemora alto.`, `${cap} acerta onde tinha de acertar. ${b.name} cai, e o silêncio que vem depois é maior do que ela.`], b.name + ' caiu: +' + n + ' ' + mat.name.toLowerCase() + ', fama +' + R.fame[b.tier] + '.');
+      }
+      const hurt = freeMembers().sort((x, y) => npcHash32(b.id + livingDay() + x.id) - npcHash32(b.id + livingDay() + y.id))[0];
+      writeBeast(b, {});
+      if (hurt) beastHits(b, atSea, hurt.name, tx);
+      if (how === 'perde' || !hurt) beastHits(b, atSea, 'Capitão', tx);
+      if (how === 'perde') moodMove('morale', -5);
+      return done(how === 'perde' ? [`Não chega a ser uma luta. ${b.name} passa por cima do plano, do bando e de ${cap}, nessa ordem.`, `${cap} descobre o tamanho de ${b.name} do pior jeito. O bando volta carregando gente.`]
+        : [`${b.name} sangra, recua e some. O bando também sangra, e não some.`, `Foi por pouco para os dois lados. ${b.name} vai embora mancando, e alguém do bando também.`],
+      b.name + (how === 'perde' ? ' venceu' : ' escapou ferida') + '. Força do bando ' + Math.floor(o.mine) + ', a criatura pede ' + o.need + '.');
+    });
+  }
+
+  // ---- 17. Jogos de taverna ----
+
+  /** A mesa de hoje: jogo, adversário e o sinal que dá para ler. null = sem mesa. Só leitura. */
+  function tableHere() {
+    const G = TABLE_GAMES;
+    const v = ensureState();
+    if (!inPort() || !quietDays() || Math.floor(UVP_CLOCK.getMinute() / 60) < G.fromHour) return null;
+    const day = livingDay();
+    const t = v.econ.tables || {};
+    const stake = getScaledPrice(G.stake);
+    if (t.day === day || Number((t.closed || {})[state.islandCode]) > day || Number(state.meta.berries) < stake * 2) return null;
+    const isl = islandByCode(state.islandCode);
+    if (!isl || ISLAND_WELCOME[islandPosture(islandReputation(isl.code)).posture].closed) return null;
+    const seed = livingSeed() + '|' + state.islandCode + '|' + day;
+    const rnd = npcRng('mesa|' + seed);
+    if (Math.floor(rnd() * G.everyDays) !== 0) return null;
+    const range = regionRankRange(regionOfPlace(isl));
+    const cap = rankIndex(captainRankNow());
+    const top = RANK_TIERS[Math.max(rankIndex(range.min), Math.min(rankIndex(range.max), cap + 1))];
+    const foe = (salt) => rollProceduralNpc(npcRng('mesa|' + salt + '|' + seed), { place: regionOfPlace(isl), forceKind: 'combatente', rankMin: range.min, rankMax: top });
+    const a = foe('a');
+    const game = ['braco', 'cartas', 'aposta'][Math.floor(rnd() * 3)];
+    const base = { game, stake, a: a.name };
+    if (game === 'braco') {
+      const gap = rankIndex(a.rank) - cap;
+      return Object.assign(base, { gap, sign: gap > 0 ? `${a.name} já derrubou três no braço de ferro e não suou. O pulso de ${a.name} é da largura de uma garrafa.` : gap === 0 ? `${a.name} apoia o cotovelo na mesa e procura alguém do mesmo tamanho. Olha para ${captainDisplayName()}.` : `${a.name} bate o cotovelo na mesa e chama qualquer um, com mais voz do que braço.` });
+    }
+    if (game === 'cartas') {
+      const hand = ['fraca', 'media', 'forte'][Math.floor(rnd() * 3)];
+      return Object.assign(base, { hand, sign: `Sobra uma cadeira na mesa de cartas. ${pickOne(G.tells[hand], rnd).split('{n}').join(a.name)}` });
+    }
+    const b = foe('b');
+    const weak = rnd() < 0.5 ? 'a' : 'b';
+    return Object.assign(base, { b: b.name, weak, sign: `No fundo da taverna abriram uma roda: ${a.name} contra ${b.name}, e as moedas já correm. ${pickOne(G.flaws, rnd).split('{n}').join(weak === 'a' ? a.name : b.name)}.` });
+  }
+
+  /** Joga uma vez. choice: 'braco'; 'pagar' | 'subir' | 'largar'; 'a' | 'b'. O resultado sai do que estava à vista. */
+  function playTable(choice) {
+    const t = tableHere();
+    if (!t) return { ok: false, msg: 'A mesa já fechou.' };
+    const fits = { braco: ['braco'], cartas: ['pagar', 'subir', 'largar'], aposta: ['a', 'b'] }[t.game];
+    if (!fits.includes(choice)) return { ok: false, msg: 'Não é assim que se joga isso.' };
+    const blocked = playerGate('table_game');
+    if (blocked) return blocked;
+    const G = TABLE_GAMES;
+    return runTx('Jogo de taverna', ['UVP_ECON_ENGINE'], (tx) => {
+      const v = ensureState();
+      const cap = captainDisplayName();
+      const old = v.econ.tables || {};
+      const mult = t.game === 'braco' ? (t.gap < 0 || (t.gap === 0 && Number(v.combat.playerStamina) >= G.evenBreath) ? 1 : -1)
+        : t.game === 'cartas' ? G.cards[t.hand][choice] : (choice === t.weak ? -1 : G.bet.win);
+      const gain = Math.round(t.stake * mult);
+      const won = gain > 0;
+      const wins = Object.assign({}, old.wins, { [state.islandCode]: ((old.wins || {})[state.islandCode] || 0) + (won ? 1 : 0) });
+      const closed = Object.assign({}, old.closed);
+      const out = wins[state.islandCode] >= G.winsToClose;
+      if (out) { wins[state.islandCode] = 0; closed[state.islandCode] = livingDay() + G.closedDays; noteIslandStanding(state.islandCode, G.standing, 'O bando limpou a mesa de jogo daqui vezes demais.', 'jogo'); }
+      v.econ.tables = { day: livingDay(), wins, closed };
+      state.meta.berries = Math.max(0, Number(state.meta.berries) + gain);
+      if (t.game === 'braco') v.combat.playerStamina = clamp(Number(v.combat.playerStamina) - G.breath, 0, 100);
+      safeLedger('TAVERNA', 'Jogo contra ' + t.a + ': ' + (won ? '+' : '-') + formatBerries(Math.abs(gain)) + '.');
+      if (tx) tx.queueEvent('TABLE_PLAYED', { game: t.game, gain, code: state.islandCode, day: livingDay() }, { sourceEngine: 'UVP_ECON_ENGINE' });
+      safeUpdateHeader();
+      const lines = t.game === 'braco' ? (won ? [`A mesa range, o braço de ${t.a} desce devagar e encosta. Ninguém esperava, muito menos ${t.a}.`, `${cap} segura, espera e vira. ${t.a} ri, paga e pede outra caneca.`] : [`O braço de ${cap} encosta na madeira antes de a aposta esfriar.`, `${t.a} nem tira o cachimbo da boca. A mesa inteira finge que não viu.`])
+        : t.game === 'cartas' ? (choice === 'largar' ? [`${cap} larga as cartas e a aposta. ${t.a} recolhe tudo sem mostrar o que tinha.`, `"Outro dia", diz ${cap}, e deixa a cadeira para o próximo.`] : won ? [`${t.a} vira as cartas com cara de quem já sabia. Não tinha nada.`, `${cap} puxa as moedas. ${t.a} olha para as próprias mãos, como se a culpa fosse delas.`] : [`${t.a} abre as cartas uma por uma, sem pressa. Era boa. Era muito boa.`, `A mão de ${cap} parecia melhor antes de ${t.a} mostrar a sua.`])
+          : won ? [`Acaba rápido. Quem estava machucado cai, e quem reparou nisso vai receber.`, `${cap} confere as moedas enquanto a roda ainda discute se foi golpe baixo.`] : [`Quem levou o dinheiro de ${cap} cai de lado e não levanta. Estava à vista desde o começo.`, `A roda grita, a aposta some, e ${cap} lembra tarde do que tinha visto.`];
+      return { ok: true, hours: 2, won, gain, lines, note: (won ? '+' : '-') + formatBerries(Math.abs(gain)) + ' na mesa.' + (out ? ' A casa pediu que o bando não volte à mesa por um bom tempo.' : '') };
+    });
+  }
+
+  // ---- O dia, a cena e as telas ----
+
+  /** Um dia de porto e de mar. Dentro da transação do relógio, chamado pelo dia do bando. */
+  function stepPort(day, tx) {
+    const c = ensureState().craft;
+    if (c.shipOffer && day > c.shipOffer.until) c.shipOffer = null;
+    if (c.order && day > c.order.readyDay + FORGE_ORDER.keepDays) {
+      safeLedger('FORJA', 'Ninguém buscou ' + c.order.label.toLowerCase() + ', e o ferreiro vendeu a peça.');
+      crewTell('encomenda|' + day, 'Chega um bilhete da forja: esperaram o que dava, e a encomenda foi vendida para pagar o carvão.');
+      c.order = null;
+    }
+    const notes = [stepShipWork(tx), stepHold(day, tx), stepThief(day, tx)].concat(stepDeals(day, tx));
+    if (inPort() && islandPosture(islandReputation(state.islandCode)).posture === 'Aliada' && detRand('estaleiro|' + day) * 100 < SHIP_CRAFT.occasion.yardPct) offerShip('estaleiro', tx);
+    return notes.filter(Boolean);
+  }
+
+  /** Convites do porto e do mar para esta cena: o que não espera, mais um assunto por vez. sign é o que se vê antes de escolher. Só leitura. */
+  function portOffers(scene) {
+    const cap = captainDisplayName();
+    const urgent = [];
+    const op = (key, id, act, choice, o) => Object.assign({ key, id: 'porto-' + id, rest: 4, outcome: `${cap} decide ir.`, engineAction: { type: 'port_act', act, choice } }, o);
+    const offer = shipOfferNow();
+    if (offer) {
+      const cls = SHIP_CRAFT.classes.find(x => x.id === offer.classId);
+      const yard = offer.kind === 'estaleiro';
+      const o = { first: true, rest: 1, rumo: 'Um navio maior', signTitle: 'Um navio sem dono', sign: yard ? `O mestre do estaleiro leva ${cap} até o fundo da doca. O ${offer.name} foi feito para alguém que não voltou, e a ilha prefere ver o casco com quem ajudou.` : `O ${offer.name} ficou à deriva, sem ninguém para dizer de quem é. É maior que o ${state.meta.shipName}, e todo mundo já reparou.` };
+      if (Number(state.meta.berries) >= offer.price) urgent.push(op('navio-novo', 'navio-ficar', 'navio', 'ficar', Object.assign({ label: `Passar o bando para o ${offer.name}`, prioridade: cls.label, risco: 'As obras do antigo ficam para trás', preco: yard ? 'Um cofre inteiro e uma despedida' : 'Uma despedida', outcome: `${cap} põe a mão no casco do ${offer.name}.` }, o)));
+      if (!yard) urgent.push(op('navio-novo', 'navio-vender', 'navio', 'vender', Object.assign({ label: `Vender o ${offer.name} a quem não pergunta`, prioridade: 'Dinheiro na mão', risco: 'Outro desses demora a aparecer', preco: 'O navio que podia ter sido', outcome: `${cap} manda procurar comprador.` }, o)));
+      urgent.push(op('navio-novo', 'navio-largar', 'navio', 'largar', Object.assign({ label: `Ficar com o ${state.meta.shipName}`, prioridade: 'Casa é casa', risco: 'Outro desses demora a aparecer', preco: 'Nada hoje', outcome: `${cap} balança a cabeça.` }, o)));
+    }
+    const close = dealToClose();
+    if (close) urgent.push(op('entrega', 'entrega', 'entrega', '', { first: true, rest: 1, label: `Entregar o que ${close.deal.who} espera`, rumo: 'Palavra dada', prioridade: 'O pagamento combinado', risco: 'Nenhum, se estiver tudo ali', preco: 'O que foi prometido', outcome: `${cap} procura quem combinou a entrega.` }));
+    const thief = thiefHere();
+    if (thief) urgent.push(op('ladrao', 'ladrao', 'ladrao', '', { first: true, rest: 1, label: `Ir atrás de quem levou a ${thief.name}`, rumo: 'O que é seu', prioridade: 'Antes que saia da ilha', risco: 'Quem rouba arma sabe usar', preco: 'Uma briga', outcome: `${cap} pergunta de porta em porta.` }));
+    const vet = unnamedVeteran();
+    if (vet) {
+      const o = { first: true, rest: 6, rumo: 'Uma arma com história', signTitle: 'O bando repara', sign: `A arma na mão de ${cap} já passou por briga demais para continuar sendo só uma arma. Alguém do bando pergunta se ela não vai ter nome.`, prioridade: 'O nome fica', preco: 'Virar assunto', risco: 'Arma com nome atrai mão leve' };
+      vet.names.forEach((n, i) => urgent.push(op('batismo', 'batismo-' + i, 'batismo', n, Object.assign({}, o, { label: `Chamar a arma de ${n}`, outcome: `${cap} olha para a lâmina, para o cabo e para o bando.` }))));
+      urgent.push(op('batismo', 'batismo-nao', 'batismo', '', Object.assign({}, o, { label: 'Deixar a arma sem nome', prioridade: 'Ferro é ferro', risco: 'Nenhum', outcome: `${cap} dá de ombros.` })));
+    }
+    const groups = [];
+    const deal = dealHere();
+    if (deal) {
+      const T = DEAL_TEXT[deal.kind];
+      groups.push([op('trato', 'trato', 'trato', '', { label: dealSay(T.label, deal), rumo: 'Trabalho', prioridade: 'Um pagamento honesto', risco: dealSay(T.risk, deal), preco: deal.kind === 'carga' ? 'Espaço no porão' : 'A palavra do bando', outcome: `${cap} ouve até o fim antes de responder.`, signTitle: 'Alguém com um pedido', sign: dealSay(T.signs[npcHash32(deal.key) % T.signs.length], deal) })]);
+    }
+    const seen = beastHere();
+    if (seen) {
+      const { beast: b, rec, atSea } = seen;
+      const odds = huntOdds(b, rec, atSea).how;
+      const o = { signTitle: 'Um rastro', sign: rec.study ? `${b.warningSigns} O bando já sabe o que isso quer dizer: ${b.name}.` : `${b.warningSigns} Alguém mais velho diz um nome baixo: ${b.name}.`, rumo: 'Uma criatura por perto' };
+      const list = [];
+      if (rec.study < BEAST_RULES.studySteps) list.push(op('fera', 'fera-estudar', 'fera', 'estudar', Object.assign({ label: `Observar ${b.name} de longe`, prioridade: 'Saber com o que se lida', risco: rec.study ? 'Chegar perto demais' : 'Voltar sem ver nada', preco: 'Umas horas em silêncio', outcome: `${cap} manda todo mundo falar baixo.` }, o)));
+      list.push(op('fera', 'fera-cacar', 'fera', 'cacar', Object.assign({ label: `Caçar ${b.name}`, prioridade: BEAST_MATERIALS[b.family].name + ' e fama', risco: odds === 'vence' ? 'Dá para encarar, com cuidado' : odds === 'escapa' ? 'Alguém vai voltar ferido' : 'É grande demais para este bando', preco: 'O fôlego de todo mundo', outcome: `${cap} divide o bando e segue o rastro.` }, o)));
+      groups.push(list);
+    }
+    const t = tableHere();
+    if (t) {
+      const o = { signTitle: 'Na taverna', sign: t.sign, rumo: 'Jogo', preco: 'A aposta da mesa' };
+      groups.push(t.game === 'braco' ? [op('mesa', 'braco', 'mesa', 'braco', Object.assign({ label: `Medir o braço com ${t.a}`, prioridade: 'Umas moedas e o respeito da mesa', risco: 'Perder na frente de todo mundo', outcome: `${cap} puxa a cadeira e apoia o cotovelo.` }, o))]
+        : t.game === 'cartas' ? [op('mesa', 'cartas-pagar', 'mesa', 'pagar', Object.assign({ label: `Pagar para ver as cartas de ${t.a}`, prioridade: 'Quem fala demais costuma esconder pouco', risco: 'Ser verdade', outcome: `${cap} empurra as moedas para o meio.` }, o)), op('mesa', 'cartas-subir', 'mesa', 'subir', Object.assign({ label: `Dobrar a aposta contra ${t.a}`, prioridade: 'Fazer o outro largar', risco: 'Perder o dobro', outcome: `${cap} dobra a aposta sem olhar as cartas.` }, o)), op('mesa', 'cartas-largar', 'mesa', 'largar', Object.assign({ label: 'Largar as cartas', prioridade: 'Perder pouco', risco: 'Nunca saber', outcome: `${cap} fecha as cartas na mesa.` }, o))]
+          : [op('mesa', 'aposta-a', 'mesa', 'a', Object.assign({ label: `Apostar em ${t.a}`, prioridade: 'Ler a luta antes dela', risco: 'Ter olhado para a pessoa errada', outcome: `${cap} põe as moedas na mão de quem recolhe.` }, o)), op('mesa', 'aposta-b', 'mesa', 'b', Object.assign({ label: `Apostar em ${t.b}`, prioridade: 'Ler a luta antes dela', risco: 'Ter olhado para a pessoa errada', outcome: `${cap} põe as moedas na mão de quem recolhe.` }, o))]);
+    }
+    return urgent.concat(groups.length ? groups[(Number(scene) || 0) % groups.length] : []);
+  }
+
+  /** Uma escolha do porto ou do mar pedida na cena. Devolve frases (`lines`), nota e, se virou luta, quem está na frente. */
+  function portAct(ea) {
+    if (ea.act === 'navio') return answerShipOffer(ea.choice);
+    if (ea.act === 'entrega') return closeDeal();
+    if (ea.act === 'ladrao') return chaseThief();
+    if (ea.act === 'batismo') return nameWeapon(ea.choice);
+    if (ea.act === 'trato') return takeDeal();
+    if (ea.act === 'fera') return ea.choice === 'estudar' ? studyBeast() : huntBeast();
+    if (ea.act === 'mesa') return playTable(ea.choice);
+    return { ok: false, msg: 'Isso não se resolve no porto.' };
+  }
+
+  /** Navio, forja e porão para a tela. Só leitura. */
+  function portView() {
+    const s = shipNow();
+    const isl = s && s.work ? islandByCode(s.work.code) : null;
+    return {
+      ship: s ? { name: s.name, label: s.cls.label, hold: s.cls.hold, work: s.work ? { label: SHIP_CRAFT.parts[s.work.part].label, left: s.work.left, place: isl ? isl.name : '', here: inPort() && s.work.code === state.islandCode } : null, parts: Object.keys(SHIP_CRAFT.parts).map(shipWorkQuote) } : null,
+      forge: forgeView(), trade: tradeView(), hold: holdView()
+    };
   }
 
   window.UVP_EQUIPMENT_ENGINE = Object.freeze({

@@ -1960,10 +1960,18 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       const shown = {};
       const invites = [];
       const urgent = [];
-      crewEngine.sceneOffers(sceneNumber).forEach(o => {
+      const signed = new Set();
+      crewEngine.sceneOffers(sceneNumber).concat(window.UVP_CRAFT_ENGINE.portOffers(sceneNumber)).forEach(o => {
         if (!(o.key in shown)) shown[o.key] = Boolean(o.first) || Boolean(fresh([{ key: 'opcao-bando|' + o.key, text: o.key }], { rest: o.rest || 2 }));
         if (!shown[o.key]) return;
-        const { key, rest, id, first, ...option } = o;
+        const { key, rest, id, first, sign, signTitle, ...option } = o;
+        // O que se vê antes de escolher vem na prosa, uma vez por assunto.
+        if (sign && !signed.has(sign)) {
+          signed.add(sign);
+          // O rastro ou o pedido pode durar dias: frase já lida há pouco não volta.
+          const text = sign.split(/(?<=[.!?]) (?=[A-ZÀ-Ú])/).map(line => fresh([{ key: 'sinal|' + line, text: line }])).filter(Boolean).join(' ');
+          if (text) paragraphs.push({ speaker: 'Narrador', emotion: signTitle, text });
+        }
         (first || key === 'fruta' ? urgent : invites).push(Object.assign({ id: `opt-${sceneNumber}-bando-${id}` }, option));
       });
       // Escolha sem volta vem na frente; o resto espera a vez no fim.
@@ -3022,6 +3030,10 @@ const WORLD_SCENE_ACTIONS = {
   crew_act: (ea, scene) => {
     const r = window.UVP_CREW_ENGINE.act(ea);
     return r.ok ? { ok: true, prose: window.UVP_NARRATIVE_ENGINE.freshLine(r.lines, scene, { always: true }), note: r.note, hours: r.hours } : r;
+  },
+  port_act: (ea, scene) => {
+    const r = window.UVP_CRAFT_ENGINE.portAct(ea);
+    return r.ok ? { ok: true, prose: window.UVP_NARRATIVE_ENGINE.freshLine(r.lines, scene, { always: true }), note: r.note, hours: r.hours, combatState: r.npc ? faceOff(r.npc, r.vitals) : null } : r;
   },
   tavern_round: () => {
     const r = window.UVP_NPC_ENGINE.tavernRound();

@@ -57,6 +57,12 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 - Moral baixa cobra: briga, gente que foge no porto e motim, que se responde dividindo, falando ou enfrentando.
 - Quem perde a confiança ou quer outra coisa do mar avisa, se despede e vai; quem saiu em paz escreve e pode voltar.
 - Escala de vigia, cozinha e leme: mão certa ajuda, mão errada estraga. Cozinheiro, médico e carpinteiro contam no dia comum.
+- Navio que cresce: casco, velas e canhões em três níveis, com obra paga em dinheiro, carga e dias de porto. Navio maior só aparece em ocasião marcante.
+- Oito receitas de forja sob encomenda, com material de criatura. Arma que vence cinco lutas ganha nome, junta fama, atrai ladrão e pode quebrar.
+- Tratos que nascem na cena: carga, recado, busca e caça, com prazo. Quem não cumpre perde nome naquela ilha.
+- Comércio entre ilhas: porão com limite, cinco mercadorias baratas onde sobram e caras onde faltam.
+- Criaturas do bestiário para estudar ou caçar, com material e fama; as raras fogem.
+- Mesa de taverna: braço de ferro, cartas e aposta, que se ganham lendo quem está na frente.
 
 **Saiu**
 - O nome da obra na origem do poder, na ficha: agora aparece o nome da cultura.

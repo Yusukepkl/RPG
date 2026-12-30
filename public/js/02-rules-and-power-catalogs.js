@@ -737,6 +737,19 @@ const ACTION_RULES = Object.freeze(Object.fromEntries(Object.entries({
   crew_fire: { label: 'Sentar para conversar de noite', outside: true },
   crew_shift: { label: 'Mudar a escala de bordo' },
   crew_school: { label: 'Pedir um mestre para alguém do bando', port: true },
+  // Navio, forja, mercado, feras e taverna (ADR 0025)
+  port_act: { label: 'Tratar de um assunto do porto ou do mar', outside: true },
+  ship_upgrade: { label: 'Mandar o navio para o estaleiro', port: true, ship: true, welcome: true },
+  ship_change: { label: 'Trocar de navio', outside: true, ship: true },
+  forge_order: { label: 'Encomendar uma peça', port: true, welcome: true },
+  name_weapon: { label: 'Dar nome a uma arma', outside: true },
+  chase_thief: { label: 'Ir atrás de quem roubou', port: true },
+  take_deal: { label: 'Aceitar um trato', port: true, ship: true, welcome: true },
+  close_deal: { label: 'Entregar o que foi combinado', port: true },
+  trade_goods: { label: 'Comprar ou vender carga', port: true, ship: true, welcome: true },
+  beast_study: { label: 'Estudar uma criatura', outside: true },
+  beast_hunt: { label: 'Caçar uma criatura', outside: true },
+  table_game: { label: 'Sentar à mesa de jogo', port: true, welcome: true },
   // Investigação, convívio e oficina de bordo
   social_act: { label: 'Conversar e fazer favores', outside: true },
   collect_clue: { label: 'Investigar uma pista' },
@@ -772,7 +785,7 @@ const SCENE_ACTION_RULES = Object.freeze({
   train_power: 'train_power', second_path: 'learn_second_path', seal_pact: 'seal_pact', heal_power: 'heal_power', collect_material: 'collect_material', scout_place: 'procedural_place',
   give_word: 'give_word', mentor_civil: 'mentor_civil', rare_meet: 'rare_meet', straw_hat: 'straw_hat', warlord_pact: 'warlord_pact',
   culture_act: 'culture_act', culture_event: 'culture_event',
-  crew_act: 'crew_act', explore_part: 'explore_part', buy_nav_gear: 'buy_nav_gear', buy_boat: 'buy_boat', set_sail: 'set_sail', provisions: 'buy_provisions',
+  crew_act: 'crew_act', port_act: 'port_act', explore_part: 'explore_part', buy_nav_gear: 'buy_nav_gear', buy_boat: 'buy_boat', set_sail: 'set_sail', provisions: 'buy_provisions',
   raid_merchant: 'raid_merchant', jail_act: 'jail_act', crew_funeral: 'crew_funeral', combat_save: 'combat_turn', seat_challenge: 'warlord_challenge', arc_antagonist: 'antagonist_deal', arc_hold: 'arc_act', arc_hide: 'arc_act',
   arc_third: 'arc_act', arc_escape: 'arc_act', arc_rescue: 'arc_act', arc_truth: 'arc_act'
 });
@@ -2914,6 +2927,134 @@ const SHIP_RULES = Object.freeze({
 });
 
 // =========================================================
+// NAVIO, FORJA E MERCADO (ADR 0025). Só dados: as contas ficam em UVP_CRAFT_ENGINE, UVP_ECON_ENGINE e
+// UVP_EQUIPMENT_ENGINE (módulo 11).
+// =========================================================
+
+/**
+ * Porte e obra do navio. Cada nível de uma parte multiplica um efeito que a viagem já usa (mod, per).
+ * goods: volumes de mercadoria por obra; beast: material de criatura; days: dias de estaleiro, contados só no porto da obra.
+ * occasion: navio novo só aparece em ocasião marcante (presa de guerra ou estaleiro de ilha aliada).
+ */
+const SHIP_CRAFT = Object.freeze({
+  classes: Object.freeze([
+    Object.freeze({ id: 'barco', label: 'Barco pequeno', max: 1, hold: 20, price: 0 }),
+    Object.freeze({ id: 'escuna', label: 'Escuna', max: 2, hold: 35, price: 180000 }),
+    Object.freeze({ id: 'brigue', label: 'Brigue', max: 3, hold: 55, price: 600000 }),
+    Object.freeze({ id: 'galeao', label: 'Galeão', max: 3, hold: 90, price: 1800000 })
+  ]),
+  parts: Object.freeze({
+    casco: Object.freeze({ label: 'Casco', effect: 'O mar machuca menos, e a carga molha menos.', mod: 'incidentWearMult', per: 0.88, wear: 'hull', good: 'resin' }),
+    velas: Object.freeze({ label: 'Velas', effect: 'As viagens encurtam.', mod: 'voyageDaysMult', per: 0.95, wear: 'rigging', good: 'resin' }),
+    canhoes: Object.freeze({ label: 'Canhões', effect: 'Menos gente tenta emboscada, e fera grande pensa duas vezes.', mod: 'ambushRiskMult', per: 0.85, wear: 'weapons', good: 'steel' })
+  }),
+  levels: Object.freeze([
+    Object.freeze({ price: 25000, goods: 5, beast: 0, days: 4 }),
+    Object.freeze({ price: 90000, goods: 10, beast: 0, days: 8 }),
+    Object.freeze({ price: 300000, goods: 15, beast: 2, days: 14 })
+  ]),
+  occasion: Object.freeze({ everyDays: 120, minRank: 'A', prizeDays: 2, yardDays: 10, yardPct: 10, wear: 75, sellRatio: 0.25, oldMorale: 4 }),
+  names: Object.freeze(['Promessa de Março', 'Vento de Ontem', 'Quinta Tentativa', 'Mão de Sal', 'Sem Pressa', 'Casa de Ninguém', 'Lua Emprestada', 'Teimosia Nova'])
+});
+
+/** O que cada família de criatura deixa, e o código que o inventário do navio usa. */
+const BEAST_MATERIALS = Object.freeze({
+  'Colossos do Mar': Object.freeze({ id: 'MAT-COLOSSO', name: 'Escama de colosso' }),
+  'Maldições & Espectros': Object.freeze({ id: 'MAT-ESPECTRO', name: 'Cinza de espectro' }),
+  'Linhagens Mutantes & Anomalias': Object.freeze({ id: 'MAT-LINHAGEM', name: 'Casca de linhagem' }),
+  'Feras de Clãs & Grimório': Object.freeze({ id: 'MAT-PRESA', name: 'Presa de fera' }),
+  'Constructos Antigos': Object.freeze({ id: 'MAT-ENGRENAGEM', name: 'Engrenagem antiga' }),
+  'Entidades da Fenda Rubra': Object.freeze({ id: 'MAT-FENDA', name: 'Pedra da fenda' })
+});
+
+/**
+ * Receitas de forja, além da Manopla. A peça sai do catálogo, no slot e no rank da receita, de preferência no
+ * sistema de poder do capitão. goods: volumes; parts: materiais raros (criatura ou CRAFT_MATERIALS); days: espera.
+ */
+const FORGE_RECIPES = Object.freeze([
+  { id: 'gume-de-presa', label: 'Gume de presa', slot: 'arma', rank: 'C', price: 15000, days: 3, goods: { steel: 5 }, parts: { 'MAT-PRESA': 1 } },
+  { id: 'couraca-de-casca', label: 'Couraça de casca', slot: 'defesa', rank: 'C', price: 14000, days: 3, goods: { resin: 5 }, parts: { 'MAT-LINHAGEM': 1 } },
+  { id: 'sino-de-cinza', label: 'Sino de cinza', slot: 'acessorio', rank: 'C', price: 14000, days: 3, goods: { medicine: 5 }, parts: { 'MAT-ESPECTRO': 1 } },
+  { id: 'arma-de-escama', label: 'Arma de escama', slot: 'arma', rank: 'B', price: 60000, days: 6, goods: { steel: 10 }, parts: { 'MAT-COLOSSO': 2 } },
+  { id: 'manto-da-nevoa', label: 'Manto da névoa', slot: 'defesa', rank: 'B', price: 55000, days: 6, goods: { resin: 5, medicine: 5 }, parts: { 'RESINA-LOC-003': 1, 'MAT-ESPECTRO': 1 } },
+  { id: 'lente-de-ambar', label: 'Lente de âmbar', slot: 'acessorio', rank: 'B', price: 55000, days: 6, goods: { steel: 5 }, parts: { 'ITEM-008': 1, 'MAT-ENGRENAGEM': 1 } },
+  { id: 'arma-da-cratera', label: 'Arma da cratera', slot: 'arma', rank: 'A', price: 240000, days: 12, goods: { steel: 15 }, parts: { 'ITEM-007': 1, 'MAT-ENGRENAGEM': 2 } },
+  { id: 'placa-da-fenda', label: 'Placa da fenda', slot: 'defesa', rank: 'A', price: 230000, days: 12, goods: { steel: 10, resin: 5 }, parts: { 'MAT-FENDA': 2, 'MAT-COLOSSO': 1 } }
+].map(r => Object.freeze(Object.assign(r, { goods: Object.freeze(r.goods), parts: Object.freeze(r.parts) }))));
+
+/** Quanto tempo o ferreiro guarda uma peça pronta antes de vender para pagar o serviço. */
+const FORGE_ORDER = Object.freeze({ keepDays: 60 });
+
+/**
+ * Arma com nome: ganha nome depois de deedsToName lutas vencidas na mão do capitão, e fama nos feitos seguintes.
+ * tiers: fama mínima e quanto de força a mais. Quebrada, refazer custa brokenCost vezes e leva fameLoss da fama.
+ */
+const NAMED_WEAPON = Object.freeze({
+  deedsToName: 5, famePerWin: 1, famePerRank: 2, brokenCost: 3, fameLoss: 0.3,
+  tiers: Object.freeze([
+    Object.freeze({ min: 0, power: 0, label: 'conhecida só pelo bando' }),
+    Object.freeze({ min: 10, power: 1, label: 'conhecida nos portos' }),
+    Object.freeze({ min: 30, power: 2, label: 'conhecida neste mar' }),
+    Object.freeze({ min: 70, power: 3, label: 'cantada em taverna' })
+  ]),
+  thief: Object.freeze({ minFame: 30, pct: 2, stayDays: 10, ranks: Object.freeze(['D', 'C', 'B']) }),
+  names: Object.freeze(['Volta Cedo', 'Dívida Paga', 'Sal na Ferida', 'Última Palavra', 'Boa Noite', 'Mão Firme', 'Conta Certa', 'Maré Baixa', 'Sem Desculpa', 'Porta Fechada', 'Voz Grossa', 'Dia Ruim'])
+});
+
+/**
+ * Tratos que nascem na cena. A cada everyDays, uma ilha pode ter um (pct). O bando carrega no máximo maxOpen.
+ * pay: base + por dia de viagem + por volume, no preço do mar. late: o que a ilha guarda de quem não cumpre.
+ */
+const DEAL_RULES = Object.freeze({
+  everyDays: 4, pct: 45, maxOpen: 2, maxTripDays: 12, slackDays: 6, homeDays: 35,
+  pay: Object.freeze({ base: 2500, perDay: 900, perVolume: 150, beast: 6000, margin: 1.3 }),
+  late: Object.freeze({ standing: -8, infamy: 2, honor: 3 }), done: Object.freeze({ standing: 5, cred: 1 })
+});
+
+/**
+ * Comércio. Um volume vale pack unidades do porto; compra e venda andam de lot em lot e mexem no estoque.
+ * Cada ilha produz mais de umas coisas e menos de outras (bias): barato onde sobra, caro onde falta.
+ * O preço de venda já conta o estoque depois da entrega, então girar carga no mesmo porto sempre dá prejuízo.
+ */
+const TRADE_RULES = Object.freeze({
+  goods: Object.freeze(['rations', 'medicine', 'steel', 'powder', 'resin']),
+  mean: Object.freeze({ rations: 69.5, medicine: 42, steel: 47, powder: 49.5, resin: 14.5 }),
+  pack: 5, lot: 5, sellRatio: 0.9, power: 1.3, minBias: 0.7, maxBias: 1.45, floodAt: 1.6, cheap: 0.88, dear: 1.15,
+  wet: Object.freeze(['rations', 'medicine', 'powder']), stormLoss: 2
+});
+
+/**
+ * Criaturas do bestiário. Um rastro dura everyDays e aparece por pct (terra ou mar). Estudar pede days dias
+ * diferentes; caçar compara força com need, sem sorteio. As raras (rareFrom) fogem até serem estudadas
+ * e perseguidas rareFlees vezes. Quem insiste perto de uma muito mais forte leva o troco (angryGap ranks).
+ */
+const BEAST_RULES = Object.freeze({
+  everyDays: 4, landPct: 22, seaPct: 25, studySteps: 3, rareFrom: 'S', rareFlees: 2, restDays: 60, angryGap: 3, angryPct: 35,
+  need: Object.freeze({ E: 3, D: 5, C: 8, B: 12, A: 17, S: 24, SS: 32, SSS: 42 }),
+  closeAt: 0.7, studied: 4, perCannon: 2, wear: 12,
+  yield: Object.freeze({ E: 1, D: 1, C: 1, B: 2, A: 2, S: 3, SS: 3, SSS: 4 }),
+  fame: Object.freeze({ E: 1, D: 1, C: 2, B: 3, A: 5, S: 8, SS: 12, SSS: 16 })
+});
+
+/** Jogos de taverna: um por dia, sem dado. Quem ganha demais numa ilha deixa de ser bem-vindo à mesa. */
+const TABLE_GAMES = Object.freeze({
+  stake: 1500, everyDays: 3, fromHour: 15, breath: 25, evenBreath: 60, winsToClose: 3, closedDays: 20, standing: -3,
+  /** O que a mão do outro vale contra cada resposta, em apostas. */
+  cards: Object.freeze({
+    fraca: Object.freeze({ pagar: 1.5, subir: 1, largar: -0.5 }),
+    media: Object.freeze({ pagar: -1, subir: 1, largar: -0.5 }),
+    forte: Object.freeze({ pagar: -1, subir: -2, largar: -0.5 })
+  }),
+  tells: Object.freeze({
+    fraca: Object.freeze(['{n} fala sem parar e aposta antes de olhar as próprias cartas.', '{n} ri alto demais e empurra as moedas com pressa.']),
+    media: Object.freeze(['{n} arruma as cartas três vezes e olha para a porta.', '{n} conta as moedas de novo antes de cobrir a aposta.']),
+    forte: Object.freeze(['{n} fica em silêncio e esquece a caneca pela metade.', '{n} para de piscar e encosta as cartas no peito.'])
+  }),
+  bet: Object.freeze({ win: 0.8 }),
+  flaws: Object.freeze(['{n} protege um joelho quando acha que ninguém olha', '{n} chegou de braço enfaixado por baixo da manga', '{n} já está sem ar, e a luta nem começou'])
+});
+
+// =========================================================
 // RANK ÚNICO E → SSS (Pacote R)
 // Uma escala só (RANK_TIERS, módulo 01) para itens, técnicas, habilidades e frutas.
 // O rank sai dos números de cada coisa por uma regra só (pontuação 0–100 → faixa) e
@@ -4556,7 +4697,7 @@ const ARC1_RULES = Object.freeze({
     default: 3, combat: 1, combat_retreat: 1, combat_stall: 1, combat_talk: 1, combat_try: 1, combat_guard: 1, combat_watch: 1, combat_goal: 1, combat_item: 1, recruit: 1, social: 2, clue: 3, seek_companion: 3,
     rest_respiro: 8, tavern_round: 3, voyage_day: 24, arc_rival: 2, arc_antagonist: 4, arc_treasure: 2, arc_depart: 1, faction_step: 2,
     arc_voyage: 1, arc_contract: 2, arc_member_deed: 4, arc_prep: 3, arc_climax: 2, arc_hold: 1, arc_hide: 24, arc_escape: 1, arc_rescue: 4, arc_truth: 3,
-    crew_act: 3, train_power: 4, second_path: 4, seal_pact: 1, heal_power: 1, collect_material: 3, scout_place: 4,
+    crew_act: 3, port_act: 3, train_power: 4, second_path: 4, seal_pact: 1, heal_power: 1, collect_material: 3, scout_place: 4,
     mentor_civil: 4, rare_meet: 1, straw_hat: 4, warlord_pact: 3, give_word: 1, raid_merchant: 2, jail_act: 24, crew_funeral: 4, combat_save: 1, seat_challenge: 1, rival_duel: 1, culture_act: 4, culture_event: 2
   }),
   /** Maré: duas cheias por dia, cada uma 25 minutos mais tarde que a do ciclo anterior. */
