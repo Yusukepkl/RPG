@@ -6,6 +6,12 @@
   "rewrites": [
     { "source": "/api/(.*)", "destination": "/api" }
   ],
+  "headers": [
+    {
+      "source": "/assets/img/:pasta/:arquivo",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=2592000" }]
+    }
+  ],
   "git": {
     "deploymentEnabled": {
       "**": false,

@@ -1,6 +1,6 @@
 # ADR-0011: Imagens presas à ficha, com o servidor dono do gasto
 
-- **Status:** Accepted (2026-12-23)
+- **Status:** Superseded pelo ADR-0022 (2026-12-30)
 - **Revisão (2026-12-23):** o Jhon pediu um botão de gerar em tudo, com o Nano Banana pelo Antigravity, mantendo as imagens atuais. Mudaram os itens 3, 5, 6 e 8. Depois disse que o jogo só roda no celular e que tem o plano Pro: entraram os itens 10 e 11.
 - **Contexto:** o Jhon pediu imagem em estilo anime para quem aparece na narração, para ilhas e itens, e para o que já existe. Receita em `design/art/guia-ilustracoes.md`; plano em `docs/superpowers/plans/2026-12-23-imagens-no-jogo.md`.
 

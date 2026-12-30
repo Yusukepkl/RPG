@@ -1,7 +1,7 @@
 # Imagens do códex no Kaggle
 
 Gera as imagens do códex de graça, na GPU do Kaggle (T4 x2), com o Animagine XL 4.0.
-Quem comanda é `.github/workflows/imagens-kaggle.yml`, a cada 30 minutos.
+Quem comanda é `.github/workflows/imagens-kaggle.yml`, só quando alguém roda à mão (o relógio saiu em 2026-12-30: o jogo usa as imagens prontas).
 
 ## O que precisa existir
 Segredos do repositório: `KAGGLE_USERNAME` e `KAGGLE_API_TOKEN` (ou `KAGGLE_KEY`, do kaggle.json antigo).

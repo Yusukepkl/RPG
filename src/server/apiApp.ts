@@ -1,5 +1,5 @@
 /**
- * Rotas da API do jogo (voz, narrador e ilustração), separadas do servidor
+ * Rotas da API do jogo (voz e narrador), separadas do servidor
  * para rodarem também como função na Vercel (api/index.ts).
  */
 import express, { type Express } from 'express';
@@ -9,8 +9,6 @@ import {
   generateAiNarration,
   isGeminiConfigured,
 } from './narrativeService.js';
-import { isOwnComputer } from './antigravityImages.js';
-import { generateIllustration, getIllustrationStatus } from './illustrationService.js';
 
 const MAX_CACHE_ENTRIES = 160;
 const MAX_TEXT_LENGTH = 800;
@@ -202,26 +200,6 @@ export function createApiApp(app: Express = express()): Express {
       model: result.model,
       narration: result.narration,
     });
-  });
-
-  app.get('/api/ilustracao/status', (req, res) => {
-    res.json(getIllustrationStatus({ ownComputer: isOwnComputer(req.socket.remoteAddress, req.headers) }));
-  });
-
-  app.post('/api/ilustracao', async (req, res) => {
-    const result = await generateIllustration(req.body, { ownComputer: isOwnComputer(req.socket.remoteAddress, req.headers) }).catch((err: unknown) => {
-      // Disco cheio ou conta do dia ilegível: sem conferir o gasto, não desenha.
-      console.error('[ilustracao]', err);
-      return { ok: false as const, status: 500, code: 'STORAGE_ERROR', error: 'O servidor não conseguiu guardar a imagem.' };
-    });
-    if (!result.ok) {
-      res.status(result.status).json({ ok: false, code: result.code, error: result.error });
-      return;
-    }
-    res.setHeader('Content-Type', result.mime);
-    res.setHeader('Cache-Control', 'no-store');
-    res.setHeader('X-Ilustracao-Guardada', result.cached ? 'sim' : 'nao');
-    res.send(result.image);
   });
 
   return app;

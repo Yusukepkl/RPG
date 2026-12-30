@@ -678,18 +678,12 @@ function renderJogar() {
   // Em mar aberto não há ilha para mostrar: o topo fica com o mar.
   const sceneIsland = state.meta.mode === 'sea' ? null : curIslandForSea;
   const cast = sceneIllustrationCast(s);
-  const told = (s.paragraphs.find(p => p.speaker === 'Narrador') || {}).text;
-  const scenePicture = { name: s.title, look: [s.premise, told].filter(Boolean).join(' '), sea: (curIslandForSea || {}).sea };
-  const sceneKey = s.title ? illustrationSubject('cena', scenePicture).key : '';
-  // O botão divide a linha com a situação do capitão: aparece na primeira tela sem empurrar a narração.
-  const sceneCall = s.title ? `<button type="button" data-ilu-abrir="${esc(sceneKey)}" data-ilu-rotulo="${esc(sceneKey)}" class="ilu-chamar ml-auto px-3 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">${window.UVP_ILLUSTRATIONS && window.UVP_ILLUSTRATIONS.readySrc(sceneKey) ? 'Ver imagem' : 'Gerar imagem'}</button>` : '';
-  const castStrip = s.title ? `
+  const castStrip = sceneIsland || cast.length ? `
           <div id="cena-imagens" class="card p-3 space-y-1.5">
             <h2 class="text-xs font-bold uppercase tracking-wider text-amber-300">Nesta cena</h2>
             <div class="flex gap-3 overflow-x-auto scroll-thin pb-1" tabindex="0" role="region" aria-label="Imagens desta cena">
-              <div class="shrink-0 w-32 text-[11px] text-slate-300">${illustrationButton('cena', scenePicture, 'w-32 h-20 rounded-lg border border-amber-400/35 object-cover')}<span class="block mt-1 leading-snug">A cena</span></div>
-              ${sceneIsland ? `<div class="shrink-0 w-32 text-[11px] text-slate-300">${illustrationButton('ilha', sceneIsland, 'w-32 h-20 rounded-lg border border-amber-400/35 object-cover', { auto: true })}<span class="block mt-1 leading-snug">${esc(sceneIsland.name)}</span></div>` : ''}
-              ${cast.map(c => `<div class="shrink-0 w-20 text-[11px] text-slate-300">${illustrationButton(c.kind, c.data, 'w-20 h-20 rounded-lg border border-amber-400/35 object-cover', { auto: true })}<span class="block mt-1 leading-snug">${esc(illustrationPlainName(c.data.name))}</span></div>`).join('')}
+              ${sceneIsland ? `<div class="shrink-0 w-32 text-[11px] text-slate-300">${illustrationButton('ilha', sceneIsland, 'w-32 h-20 rounded-lg border border-amber-400/35 object-cover')}<span class="block mt-1 leading-snug">${esc(sceneIsland.name)}</span></div>` : ''}
+              ${cast.map(c => `<div class="shrink-0 w-20 text-[11px] text-slate-300">${illustrationButton(c.kind, c.data, 'w-20 h-20 rounded-lg border border-amber-400/35 object-cover')}<span class="block mt-1 leading-snug">${esc(illustrationPlainName(c.data.name))}</span></div>`).join('')}
             </div>
           </div>` : '';
   // No celular a premissa não aparece duas vezes seguidas: se a narração já a conta, o topo só mostra o título.
@@ -737,7 +731,7 @@ function renderJogar() {
   // Só o cartão de um momento de arco (crise, fuga) sobe acima da cena.
   el.innerHTML = `${s.arcMoment ? arcCard : ''}
     <div id="cena-atual" class="card uvp-hero" data-when="${esc(whenAndWhere)}">
-      ${sceneIsland ? illustrationImg('ilha', sceneIsland, 'uvp-hero-img', { auto: true, placeholder: HERO_BANNER_URI }) : `<img src="${HERO_BANNER_URI}" alt="" class="uvp-hero-img" decoding="async" loading="lazy">`}
+      ${sceneIsland ? illustrationImg('ilha', sceneIsland, 'uvp-hero-img', { placeholder: HERO_BANNER_URI }) : `<img src="${HERO_BANNER_URI}" alt="" class="uvp-hero-img" decoding="async" loading="lazy">`}
       <div class="uvp-hero-shade" aria-hidden="true"></div>
       <div class="uvp-hero-stats">
         ${statusChips.map(([k, v]) => `<span class="uvp-stat">${esc(k)} <strong>${esc(v)}</strong></span>`).join('')}
@@ -747,7 +741,6 @@ function renderJogar() {
         <h1 id="cena-titulo" tabindex="-1" class="uvp-hero-title">${esc(s.title)}</h1>
         <div class="uvp-hero-foot">
           <span class="uvp-hero-place">${esc(placeLine)}</span>
-          ${sceneCall}
         </div>
       </div>
     </div>
@@ -2870,7 +2863,7 @@ function renderIslandDeepBackgroundHtml(m, opts) {
   const starDanger = '★'.repeat(m.danger) + '☆'.repeat(Math.max(0, 5 - m.danger));
   return `
     <div class="space-y-3 pt-2 border-t border-slate-800 text-xs">
-      ${m.visited || m.revealed ? illustrationButton('ilha', m, 'w-full aspect-video max-h-56 rounded-lg border border-slate-700 object-cover', { auto: m.visited, wide: true }) : ''}
+      ${m.visited || m.revealed ? illustrationButton('ilha', m, 'w-full aspect-video max-h-56 rounded-lg border border-slate-700 object-cover', { wide: true }) : ''}
       <div class="flex flex-wrap gap-1.5">
         <span class="pill !text-[10px] bg-slate-800 text-slate-200">Tripulação: ${esc(m.posture)}</span>
         <span class="pill !text-[10px] bg-sky-500/20 text-sky-200">Marinha: ${esc(m.marineStance)}</span>
@@ -3666,7 +3659,7 @@ function renderCaptainGearHtml() {
     if (!entry) return `<div class="p-3 rounded-xl bg-slate-950 border border-dashed border-slate-700 text-xs text-slate-500"><div class="text-[10px] uppercase font-bold text-slate-400 mb-1">${L.slot[slot]}</div>Vazio</div>`;
     return `<div class="p-3 rounded-xl bg-slate-900 border border-amber-500/40 space-y-1.5 text-xs">
       <div class="flex items-center justify-between gap-2"><span class="text-[10px] uppercase font-bold text-slate-400">${L.slot[slot]}</span>${rankPill(entry.rank)}</div>
-      <div class="flex items-center gap-2">${illustrationButton('item', entry.item, 'w-14 h-14 rounded-lg border border-amber-400/35 object-cover', { auto: true })}<div class="font-bold text-slate-100 min-w-0">${esc(entry.item.name)}</div></div>
+      <div class="flex items-center gap-2">${illustrationButton('item', entry.item, 'w-14 h-14 rounded-lg border border-amber-400/35 object-cover')}<div class="font-bold text-slate-100 min-w-0">${esc(entry.item.name)}</div></div>
       <div class="text-[11px] text-emerald-300">${esc(gearEffectLabel(entry))}</div>
       ${entry.effect.condition !== 'inteiro' ? `<div class="text-[11px] text-amber-300">${esc(L.condition[entry.effect.condition])}</div>` : ''}
       ${durBar(entry)}
@@ -3682,7 +3675,7 @@ function renderCaptainGearHtml() {
     const plan = isCons ? null : eq.forgePlan(entry.instId);
     const repair = isCons ? 0 : eq.repairCost(entry.instId);
     return `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1.5 text-xs">
-      <div class="flex items-center gap-2">${illustrationButton('item', it, 'w-12 h-12 rounded-lg border border-slate-700 object-cover', { auto: true })}<span class="font-bold text-slate-100 min-w-0 flex-1">${esc(it.name)}</span>${rankPill(entry.rank)}</div>
+      <div class="flex items-center gap-2">${illustrationButton('item', it, 'w-12 h-12 rounded-lg border border-slate-700 object-cover')}<span class="font-bold text-slate-100 min-w-0 flex-1">${esc(it.name)}</span>${rankPill(entry.rank)}</div>
       <div class="text-[11px] text-slate-400">${L.slot[it.slot]} · ${esc(gearEffectLabel(entry))}</div>
       ${entry.effect.condition === 'gasto' || entry.effect.condition === 'quebrado' ? `<div class="text-[11px] text-amber-300">${esc(L.condition[entry.effect.condition])}</div>` : ''}
       ${durBar(entry)}
