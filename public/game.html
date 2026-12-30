@@ -1585,6 +1585,8 @@ html body #modal-overlay { z-index: 80; }
 .uvp-crew-hero-art .ilu-botao:not(.ilu-pronta)::after { left: auto; right: 0.75rem; top: 0.75rem; bottom: auto; transform: none; padding: 0.25rem 0.75rem; font-size: 0.8125rem; font-weight: 900; background: var(--cv-sun); }
 .uvp-tile-label { overflow-wrap: normal; word-break: normal; hyphens: auto; font-size: 0.75rem; }
 .uvp-tile-note { overflow-wrap: normal; }
+html body .uvp-create fieldset label:has(> input[type="radio"]) { display: flex; align-items: center; gap: 0.625rem; padding: 0.75rem 1rem; width: 100%; font-weight: 800; }
+html body .uvp-create fieldset .flex-wrap { flex-direction: column; }
 @media (prefers-reduced-motion: reduce) {
   html body .uvp-choice:active, html body .uvp-btn-main:active { transform: none; }
 }

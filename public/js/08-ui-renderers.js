@@ -376,6 +376,7 @@ function renderJogar() {
           <div class="space-y-2 pt-2">${body}</div>
         </details>`;
     const step = Math.min(4, Math.max(1, Number(draft.step) || 1));
+    draft.step = step;
     const STEPS = ['Quem é você', 'Como você é', 'O que faz a bordo', 'Seu poder'];
     el.innerHTML = `
       <div class="card uvp-create" data-step-now="${step}">
@@ -542,7 +543,7 @@ function renderJogar() {
 
     /** Mostra um passo da criação sem desenhar a tela de novo: o que foi digitado fica onde está. */
     const showStep = (n) => {
-      draft.step = Math.min(4, Math.max(1, n));
+      draft.step = Math.min(4, Math.max(1, Number(n) || 1));
       el.querySelectorAll('.uvp-step').forEach(sec => { sec.hidden = Number(sec.dataset.step) !== draft.step; });
       el.querySelectorAll('[data-step-dot]').forEach(li => {
         const k = Number(li.dataset.stepDot);
