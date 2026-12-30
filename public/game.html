@@ -1242,6 +1242,355 @@ html body #uvp-legacy-tab-proxies { display: none; }
 }
 /* === /UVP_V4_ATLAS_EDITORIAL_THEME === */
 
+/* === UVP_CONVES (redesign de 30/12: cara de jogo de celular) ===
+   Mar azul vivo, botão principal dourado com degrau, maré para mapa e mundo, coral para perigo, papel claro na
+   narração. Letras: Lilita One (títulos e botões grandes), Nunito (interface), Source Serif 4 (narração).
+   Vale para o jogo inteiro e vem por último, então ganha das camadas antigas acima. */
+:root {
+  --cv-deep: #061A2D;
+  --cv-surface: #12304D;
+  --cv-raised: #14395C;
+  --cv-edge: #0A2540;
+  --cv-line: #1E4C74;
+  --cv-sun: #FFC23A;
+  --cv-sun-edge: #B9801A;
+  --cv-tide: #1FC7C1;
+  --cv-coral: #FF6B5E;
+  --cv-paper: #FFF6E5;
+  --cv-paper-edge: #D8C7A4;
+  --cv-ink: #24324A;
+  --cv-text: #EEF5FB;
+  --cv-muted: #A9C3D8;
+  --cv-font-game: 'Lilita One', 'Nunito', system-ui, sans-serif;
+  --cv-font-ui: 'Nunito', system-ui, -apple-system, sans-serif;
+  --uvp-font-ui: var(--cv-font-ui);
+  --uvp-font-body: var(--cv-font-ui);
+}
+html body {
+  background: var(--uvp-bg, #0B2540);
+  background-image: radial-gradient(ellipse 120% 60% at 50% -10%, rgba(63, 163, 214, 0.22), transparent 65%);
+  background-attachment: fixed;
+  color: var(--cv-text);
+  font-family: var(--cv-font-ui);
+  font-feature-settings: normal;
+}
+html body::before { display: none; }
+html body .font-display { font-family: var(--cv-font-game); letter-spacing: 0.01em; font-weight: 400; }
+html body h1.font-display, html body h2.font-display, html body h3.font-display { color: var(--cv-text); }
+
+/* Superfícies: cartão azul cheio, canto grande, um degrau embaixo em vez de sombra difusa. */
+html body .card, html body .uvp-hub-card, html body .uvp-pwr-card {
+  background: var(--cv-surface);
+  border: 0;
+  border-radius: 20px;
+  box-shadow: 0 4px 0 var(--cv-edge);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+html body .card:hover { border-color: transparent; box-shadow: 0 4px 0 var(--cv-edge); }
+html body .card .card, html body .uvp-hub-card .uvp-hub-card {
+  background: rgba(6, 26, 45, 0.5);
+  border: 0;
+  border-radius: 14px;
+  box-shadow: none;
+}
+html body .dossier-card { background: var(--cv-raised); border: 0; border-radius: 16px; box-shadow: 0 3px 0 var(--cv-edge); }
+
+/* Botões: três tipos. Principal dourado (amarelo cheio), escuro (azul) e contorno. */
+html body .uvp-btn-main,
+html body button.bg-amber-500,
+html body button.bg-amber-600 {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  min-height: 3rem; padding: 0 1.25rem;
+  border: 0; border-radius: 16px;
+  background: var(--cv-sun); color: #08223A;
+  box-shadow: 0 4px 0 var(--cv-sun-edge);
+  font-family: var(--cv-font-ui); font-weight: 900; font-size: 0.9375rem;
+}
+html body .uvp-btn-cta { font-family: var(--cv-font-game); font-weight: 400; font-size: 1.25rem; min-height: 3.5rem; }
+html body .uvp-btn-main:active, html body button.bg-amber-500:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--cv-sun-edge); }
+html body .uvp-btn-line {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  min-height: 3rem; padding: 0 1.25rem; border-radius: 16px;
+  background: transparent; border: 2px solid var(--cv-line); color: var(--cv-text);
+  font-family: var(--cv-font-ui); font-weight: 800; font-size: 0.9375rem;
+}
+html body button.bg-slate-800, html body button.bg-slate-900, html body button.bg-slate-950,
+html body button[class*="bg-slate-800/"], html body button[class*="bg-slate-900/"] {
+  background: var(--cv-raised); border-color: transparent; border-radius: 12px; color: var(--cv-text);
+  box-shadow: 0 3px 0 var(--cv-edge); font-weight: 800;
+}
+html body button[class*="bg-amber-500/"], html body button[class*="bg-violet-500/"], html body button[class*="bg-sky-500/"], html body button[class*="bg-emerald-500/"] {
+  border-radius: 12px; font-weight: 800;
+}
+html body .pill { border-radius: 999px; font-weight: 800; }
+
+/* Campos */
+html body .uvp-input,
+html body input[type="text"], html body input[type="number"], html body input[type="search"], html body textarea, html body select {
+  background: var(--cv-deep); border: 2px solid var(--cv-line); border-radius: 14px; color: var(--cv-text);
+  font-family: var(--cv-font-ui);
+}
+html body .uvp-input { width: 100%; padding: 0.75rem 0.875rem; font-size: 1rem; }
+html body .uvp-input-short { max-width: 9rem; }
+html body input:focus, html body select:focus, html body textarea:focus { border-color: var(--cv-tide); box-shadow: 0 0 0 3px rgba(31, 199, 193, 0.22); }
+
+/* Blocos que abrem e fecham viram linhas largas de tocar. */
+html body .uvp-fold > summary { min-height: 3rem; }
+html body .uvp-fold > summary::after { border-color: var(--cv-tide); }
+
+/* Cabeçalho: uma linha só, com a marca e o menu. Som, busca e opções foram para o menu. */
+html body .app-header, html body .uvp-topbar-wrap {
+  background: var(--cv-deep); border-bottom: 0; box-shadow: none;
+  backdrop-filter: none; -webkit-backdrop-filter: none;
+}
+html body .uvp-brand { font-family: var(--cv-font-game); font-weight: 400; color: var(--cv-sun); letter-spacing: 0.02em; font-size: 1.125rem; }
+html body .uvp-pillar-btn { font-family: var(--cv-font-ui); font-weight: 800; }
+html body .uvp-pillar-btn.active { color: var(--cv-sun); }
+html body .uvp-pillar-btn::after { background: var(--cv-sun); height: 3px; border-radius: 2px; }
+html body .uvp-cta-primary, html body .uvp-sound-btn {
+  background: var(--cv-raised); border: 0; border-radius: 12px; color: var(--cv-text); font-weight: 800;
+  box-shadow: 0 3px 0 var(--cv-edge);
+}
+.uvp-menu-btn {
+  display: none; align-items: center; justify-content: center;
+  width: 2.75rem; height: 2.75rem; flex-shrink: 0;
+  border: 0; border-radius: 14px; background: var(--cv-raised); color: var(--cv-text);
+  box-shadow: 0 3px 0 var(--cv-edge);
+}
+.uvp-menu-btn svg { width: 1.375rem; height: 1.375rem; }
+@media (max-width: 1023px) {
+  html body .uvp-menu-btn { display: inline-flex; }
+  html body #btn-sound-top, html body #btn-top-qf, html body #btn-options { display: none; }
+  html body footer { display: none; }
+}
+/* Partes de uma aba (Cena e A ilha): botões de segmento. */
+html body .uvp-subnav-bar { background: var(--cv-deep); border-top: 0; }
+html body .uvp-subnav-group { background: rgba(255, 255, 255, 0.04); border: 0; border-radius: 14px; padding: 4px; }
+html body .uvp-subnav-btn { border-radius: 10px; font-weight: 800; color: var(--cv-muted); min-height: 2.25rem; padding: 0 1rem; }
+html body .uvp-subnav-btn.active { background: var(--cv-tide); color: #08223A; font-weight: 900; }
+
+/* Rodapé de jogo: cinco botões, a Aventura no centro, redonda e acima da linha. */
+html body #mob-thumb-bar {
+  background: var(--cv-deep); border-top: 2px solid #0F3354;
+  padding: 0 6px calc(8px + env(safe-area-inset-bottom, 0px));
+  align-items: end; gap: 0; overflow: visible;
+}
+html body #mob-thumb-bar button {
+  min-height: 3.5rem; background: transparent; border: 0; border-radius: 12px;
+  color: #8FB1CC; font-family: var(--cv-font-ui); font-weight: 800; font-size: 0.75rem; gap: 3px;
+}
+html body #mob-thumb-bar button svg { width: 1.5rem; height: 1.5rem; }
+html body #mob-thumb-bar button.mob-active { color: var(--cv-sun); background: transparent; border-color: transparent; }
+html body #mob-thumb-bar button.uvp-dock-main {
+  justify-self: center; width: 4.5rem; height: 4.5rem; min-height: 4.5rem; margin-top: -1.5rem; border-radius: 50%;
+  background: var(--cv-raised); color: var(--cv-text); border: 4px solid var(--cv-deep);
+  box-shadow: 0 4px 0 var(--cv-edge); font-family: var(--cv-font-game); font-weight: 400; font-size: 0.75rem;
+}
+html body #mob-thumb-bar button.uvp-dock-main svg { width: 1.75rem; height: 1.75rem; color: var(--cv-sun); }
+html body #mob-thumb-bar button.uvp-dock-main.mob-active { background: var(--cv-sun); color: #08223A; box-shadow: 0 4px 0 var(--cv-sun-edge); }
+html body #mob-thumb-bar button.uvp-dock-main.mob-active svg { color: #08223A; }
+html body.mob-thumb-on { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
+
+/* Janela (modal): no celular vira gaveta que sobe de baixo. */
+html body #modal-overlay > .card { border-radius: 24px; background: var(--cv-surface); }
+html body #modal-title { font-family: var(--cv-font-game); font-weight: 400; color: var(--cv-text); font-size: 1.25rem; }
+@media (max-width: 640px) {
+  html body #modal-overlay { align-items: flex-end; padding: 0; }
+  html body #modal-overlay > .card { border-radius: 24px 24px 0 0; max-height: 88vh; padding-bottom: env(safe-area-inset-bottom, 0px); }
+}
+.uvp-menu-list { display: grid; gap: 0.625rem; }
+.uvp-menu-item {
+  display: flex; align-items: center; gap: 0.875rem; width: 100%;
+  min-height: 3.5rem; padding: 0 1rem; border: 0; border-radius: 16px;
+  background: var(--cv-raised); color: var(--cv-text); box-shadow: 0 3px 0 var(--cv-edge);
+  font-family: var(--cv-font-ui); font-weight: 800; font-size: 1rem; text-align: left;
+}
+.uvp-menu-item svg { width: 1.375rem; height: 1.375rem; color: var(--cv-tide); flex-shrink: 0; }
+
+/* === Aventura === */
+#tab-jogar.tab-panel { display: flex; flex-direction: column; gap: 1rem; }
+#tab-jogar.tab-panel.hidden { display: none; }
+#tab-jogar > * + * { margin-top: 0; }
+.uvp-hero { position: relative; overflow: hidden; min-height: 11rem; display: flex; flex-direction: column; justify-content: flex-end; padding: 0; background: #0F5D8C; }
+.uvp-hero .uvp-hero-img, .uvp-hero > img.uvp-hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 1; }
+.uvp-hero-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6, 26, 45, 0.15) 0%, rgba(6, 26, 45, 0.25) 45%, rgba(6, 26, 45, 0.92) 100%); }
+.uvp-hero-stats { position: absolute; top: 0.75rem; left: 0.75rem; right: 0.75rem; display: flex; flex-wrap: wrap; gap: 0.375rem; justify-content: flex-end; }
+.uvp-stat {
+  display: inline-flex; align-items: center; gap: 0.375rem; padding: 0.3rem 0.7rem; border-radius: 999px;
+  background: rgba(6, 26, 45, 0.82); color: var(--cv-muted); font-size: 0.75rem; font-weight: 800;
+}
+.uvp-stat strong { color: var(--cv-sun); font-weight: 900; }
+.uvp-hero-body { position: relative; padding: 3rem 1rem 0.875rem; display: flex; flex-direction: column; gap: 0.375rem; }
+.uvp-hero-when { align-self: flex-start; padding: 0.2rem 0.65rem; border-radius: 10px; background: var(--cv-sun); color: #08223A; font-size: 0.75rem; font-weight: 900; }
+.uvp-hero-title { margin: 0; font-family: var(--cv-font-game); font-weight: 400; font-size: 1.5rem; line-height: 1.05; color: #fff; text-shadow: 0 2px 0 #06192B; text-wrap: balance; }
+.uvp-hero-foot { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; }
+.uvp-hero-place { color: #D9E8F4; font-size: 0.8125rem; font-weight: 800; }
+html body .uvp-hero .ilu-chamar { min-height: 2.5rem; padding: 0 0.875rem; border-radius: 12px; font-size: 0.8125rem; box-shadow: 0 3px 0 var(--cv-sun-edge); }
+.uvp-premise { margin: 0 0 0.75rem; color: #5A6B82; font-size: 0.875rem; font-weight: 700; line-height: 1.45; }
+.uvp-fight { margin: -0.25rem -0.25rem 1rem; padding: 0.875rem; border-radius: 16px; background: #3A1A14; color: var(--cv-text); }
+
+.uvp-play-grid { display: grid; gap: 1rem; min-width: 0; }
+@media (min-width: 1024px) {
+  .uvp-play-grid { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; }
+  .uvp-play-grid > #cena-decisao { grid-column: 2; grid-row: 1 / span 3; position: sticky; top: 7rem; }
+  .uvp-play-grid > :not(#cena-decisao) { grid-column: 1; }
+}
+/* Narração em papel claro: o texto é o palco. */
+html body .card.uvp-paper { background: var(--cv-paper); color: var(--cv-ink); box-shadow: 0 5px 0 var(--cv-paper-edge); padding: 1.125rem 1.125rem 1rem; }
+.uvp-paper-text { display: flex; flex-direction: column; gap: 0.875rem; }
+html body .uvp-paper .uvp-narration, html body .uvp-paper .uvp-line { color: var(--cv-ink); font-size: 1.0625rem; line-height: 1.65; margin: 0; }
+.uvp-speech { padding-left: 0.75rem; border-left: 3px solid var(--cv-sun-edge); }
+.uvp-speech-who { font-family: var(--cv-font-ui); font-weight: 900; font-size: 0.8125rem; color: #9A5B00; margin-bottom: 0.125rem; }
+.uvp-readmore > summary { list-style: none; cursor: pointer; font-weight: 900; color: #0F6E8C; font-size: 0.9375rem; min-height: 2.75rem; display: flex; align-items: center; }
+.uvp-readmore > summary::-webkit-details-marker { display: none; }
+.uvp-readmore[open] > summary { display: none; }
+html body .uvp-paper .uvp-logbook { margin-top: 0.875rem; background: rgba(36, 50, 74, 0.06); border: 0; border-radius: 12px; color: var(--cv-ink); padding: 0.25rem 0.75rem; }
+html body .uvp-paper .uvp-logbook-title { color: #7A4A00; }
+html body.uvp-theme-sepia .uvp-paper .prose-narrative { background: transparent; }
+
+/* Decisão: botões grandes de escolha, com ícone e cor do risco. */
+.uvp-decide { display: flex; flex-direction: column; gap: 0.75rem; min-width: 0; }
+.uvp-decide-title { margin: 0; font-family: var(--cv-font-game); font-weight: 400; font-size: 1.375rem; color: var(--cv-text); }
+.uvp-choices { display: flex; flex-direction: column; gap: 0.625rem; }
+html body .uvp-choice {
+  display: flex; align-items: center; gap: 0.75rem; width: 100%; text-align: left;
+  min-height: 4rem; padding: 0.625rem 0.875rem 0.625rem 0.625rem;
+  border: 0; border-radius: 18px; background: var(--cv-raised); color: var(--cv-text);
+  box-shadow: 0 4px 0 var(--cv-edge);
+}
+html body .uvp-choice:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--cv-edge); }
+.uvp-choice-icon { width: 2.75rem; height: 2.75rem; flex-shrink: 0; border-radius: 13px; display: flex; align-items: center; justify-content: center; background: var(--cv-sun); color: #08223A; }
+.uvp-choice-icon svg { width: 1.5rem; height: 1.5rem; }
+.uvp-tone-tide .uvp-choice-icon { background: var(--cv-tide); }
+.uvp-tone-coral .uvp-choice-icon { background: var(--cv-coral); }
+.uvp-choice-text { display: flex; flex-direction: column; gap: 0.125rem; min-width: 0; }
+.uvp-choice-label { font-weight: 900; font-size: 0.9375rem; line-height: 1.3; }
+.uvp-choice-meta { font-size: 0.75rem; font-weight: 700; color: var(--cv-muted); line-height: 1.35; }
+.uvp-choice-meta span { color: var(--cv-sun); }
+.uvp-tone-tide .uvp-choice-meta span { color: #7FE6E1; }
+.uvp-tone-coral .uvp-choice-meta span { color: #FFB3AB; }
+.uvp-more-choices > summary { color: var(--cv-tide); font-weight: 900; }
+.uvp-free { border-radius: 16px; }
+.uvp-free > summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+  min-height: 3rem; border-radius: 16px; border: 2px dashed #3A6A92; color: #CFE3F2; font-weight: 800; font-size: 0.875rem;
+}
+.uvp-free > summary::-webkit-details-marker { display: none; }
+.uvp-free > summary svg { width: 1.125rem; height: 1.125rem; }
+.uvp-free[open] > summary { border-style: solid; border-color: var(--cv-line); }
+.uvp-free-body { display: flex; flex-direction: column; gap: 0.5rem; padding-top: 0.625rem; }
+.uvp-free-label { font-weight: 800; font-size: 0.8125rem; color: var(--cv-muted); }
+.uvp-free-ask { color: var(--cv-sun); font-size: 0.8125rem; font-weight: 700; }
+
+/* Criação do capitão em quatro passos. */
+html body .card.uvp-create { padding: 1.25rem 1rem 1rem; display: flex; flex-direction: column; gap: 1rem; }
+.uvp-create-title { margin: 0; font-family: var(--cv-font-game); font-weight: 400; font-size: 2rem; color: var(--cv-text); }
+.uvp-create-sub { margin: 0.25rem 0 0; color: var(--cv-muted); font-size: 0.875rem; }
+.uvp-steps { list-style: none; margin: 0.875rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.375rem; }
+.uvp-steps li { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.75rem; font-weight: 800; color: #6E8FAA; }
+.uvp-steps li::before { content: ''; height: 6px; border-radius: 3px; background: var(--cv-line); }
+.uvp-steps li.is-done::before { background: var(--cv-tide); }
+.uvp-steps li.is-now::before { background: var(--cv-sun); }
+.uvp-steps li.is-now { color: var(--cv-text); }
+.uvp-step-n { display: none; }
+.uvp-step-name { line-height: 1.2; }
+.uvp-step { display: flex; flex-direction: column; gap: 0.875rem; }
+.uvp-step[hidden] { display: none; }
+.uvp-step-title { margin: 0; font-family: var(--cv-font-game); font-weight: 400; font-size: 1.5rem; color: var(--cv-sun); }
+.uvp-field-label { display: block; margin-bottom: 0.375rem; font-weight: 900; font-size: 0.875rem; color: var(--cv-text); }
+.uvp-hint { margin: 0; color: var(--cv-muted); font-size: 0.8125rem; }
+.uvp-create-errors { margin: 0; color: #FFB3AB; font-weight: 800; font-size: 0.875rem; }
+.uvp-create-nav { display: flex; gap: 0.625rem; }
+.uvp-create-nav > button { flex: 1 1 0; }
+.uvp-create-nav > button[hidden] { display: none; }
+html body .uvp-create label:has(> input[type="radio"]) {
+  background: var(--cv-raised); border: 2px solid transparent; border-radius: 14px; color: var(--cv-text);
+  min-height: 3rem; box-shadow: 0 3px 0 var(--cv-edge);
+}
+html body .uvp-create label:has(> input[type="radio"]:checked) { border-color: var(--cv-sun); background: #1B4570; }
+html body .uvp-create label:has(> input[type="radio"]) .text-slate-400,
+html body .uvp-create label:has(> input[type="radio"]) .text-slate-300 { color: var(--cv-muted); }
+html body .uvp-create input[type="radio"] { accent-color: var(--cv-sun); width: 1.125rem; height: 1.125rem; }
+html body .uvp-create fieldset { border: 0; padding: 0; margin: 0; }
+html body .uvp-create .uvp-fold { background: rgba(6, 26, 45, 0.45); border-radius: 16px; padding: 0.25rem 0.875rem 0.75rem; }
+html body .uvp-create .uvp-fold > summary .text-amber-200 { color: var(--cv-tide); }
+
+/* Atalhos e segmentos (Mapa, Bando, Diário). */
+.uvp-chips { display: flex; gap: 0.5rem; overflow-x: auto; scrollbar-width: none; padding: 0.125rem 0 0.25rem; }
+.uvp-chips::-webkit-scrollbar { display: none; }
+html body .uvp-chip {
+  flex-shrink: 0; min-height: 2.5rem; padding: 0 1rem; border-radius: 999px; border: 0;
+  background: var(--cv-raised); color: var(--cv-text); font-family: var(--cv-font-ui); font-weight: 800; font-size: 0.875rem;
+  box-shadow: 0 3px 0 var(--cv-edge); white-space: nowrap;
+}
+html body .uvp-chip.is-on { background: var(--cv-paper); color: #08223A; box-shadow: 0 3px 0 var(--cv-paper-edge); }
+.uvp-segments { display: flex; gap: 4px; padding: 4px; border-radius: 16px; background: var(--cv-deep); }
+html body .uvp-segment { flex: 1 1 0; min-height: 2.75rem; border: 0; border-radius: 12px; background: transparent; color: var(--cv-muted); font-family: var(--cv-font-ui); font-weight: 800; font-size: 0.9375rem; }
+html body .uvp-segment.is-on { background: var(--cv-tide); color: #08223A; font-weight: 900; }
+#tab-mundo > .uvp-world-chips { position: sticky; top: 3.25rem; z-index: 5; background: var(--uvp-bg, #0B2540); padding: 0.375rem 0 0.5rem; margin: -0.25rem 0 0; }
+html body #tab-mundo div:not(.card):not(.uvp-chips):has(> .card):not(:has(> .card:not([hidden]))) { display: none; }
+html body #tab-mundo > :not([hidden]) ~ :not([hidden]) { margin-top: 1rem; }
+
+/* Páginas: título grande e números que se leem de longe. */
+.uvp-page-title { margin: 0; font-family: var(--cv-font-game); font-weight: 400; font-size: 1.75rem; line-height: 1.1; color: var(--cv-text); }
+.uvp-page-sub { margin: 0.25rem 0 0; color: var(--cv-muted); font-size: 0.875rem; }
+.uvp-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem; }
+.uvp-tile { padding: 0.75rem 0.625rem; border-radius: 16px; background: var(--cv-deep); display: flex; flex-direction: column; gap: 0.125rem; min-width: 0; }
+.uvp-tile-num { font-family: var(--cv-font-game); font-size: 2rem; line-height: 1; color: var(--cv-sun); }
+.uvp-tile-num span { font-family: var(--cv-font-ui); font-size: 0.75rem; font-weight: 800; color: var(--cv-muted); }
+.uvp-tile-coral .uvp-tile-num { color: var(--cv-coral); }
+.uvp-tile-tide .uvp-tile-num { color: var(--cv-tide); }
+.uvp-tile-label { font-weight: 900; font-size: 0.8125rem; color: var(--cv-text); line-height: 1.2; }
+.uvp-tile-note { font-size: 0.75rem; font-weight: 700; color: var(--cv-muted); line-height: 1.3; }
+html body .card.uvp-page-head { padding: 1.125rem 1rem; }
+
+/* Bando: o navio no alto e cada um do bando como uma carta. */
+html body .card.uvp-crew-hero { position: relative; overflow: hidden; padding: 0; min-height: 10rem; display: flex; flex-direction: column; justify-content: flex-end; background: #2F7FBF; }
+.uvp-crew-hero-art { position: absolute; inset: 0; }
+.uvp-crew-hero-art .ilu-botao, .uvp-crew-hero-art img { width: 100%; height: 100%; object-fit: cover; border: 0; border-radius: 0; display: block; }
+.uvp-crew-hero-body { position: relative; padding: 2.5rem 1rem 1rem; background: linear-gradient(180deg, transparent, rgba(6, 26, 45, 0.9)); pointer-events: none; }
+.uvp-crew-hero-title { margin: 0; font-family: var(--cv-font-game); font-weight: 400; font-size: 1.625rem; color: #fff; text-shadow: 0 2px 0 #06192B; }
+.uvp-crew-hero-sub { margin: 0.125rem 0 0; color: #D9E8F4; font-weight: 800; font-size: 0.875rem; }
+.uvp-crew-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.625rem; }
+@media (min-width: 640px) { .uvp-crew-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .uvp-crew-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+html body .uvp-crew-card {
+  display: flex; flex-direction: column; align-items: center; gap: 0.25rem; padding: 0.875rem 0.5rem; text-align: center;
+  border: 3px solid transparent; border-radius: 18px; background: var(--cv-raised); color: var(--cv-text); box-shadow: 0 4px 0 var(--cv-edge); min-width: 0;
+}
+html body .uvp-crew-card.is-captain, html body .uvp-crew-card.is-on { border-color: var(--cv-sun); }
+.uvp-crew-card .uvp-crew-face, .uvp-crew-card .ilu-botao { width: 4.5rem; height: 4.5rem; border-radius: 50%; object-fit: cover; border: 3px solid var(--cv-deep); }
+.uvp-crew-name { font-weight: 900; font-size: 0.9375rem; line-height: 1.2; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.uvp-crew-role { font-size: 0.75rem; font-weight: 800; color: var(--cv-sun); }
+.uvp-crew-bond { font-size: 0.75rem; font-weight: 700; color: var(--cv-muted); }
+#tab-tripulacao > .space-y-4 > * + * { margin-top: 0.875rem; }
+
+/* Capitão: ficha no alto e cada poder com o próximo passo. */
+.uvp-captain-head { display: flex; align-items: center; gap: 0.875rem; }
+.uvp-captain-badge { width: 3.5rem; height: 3.5rem; flex-shrink: 0; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--cv-sun); color: #08223A; font-family: var(--cv-font-game); font-size: 1.75rem; box-shadow: 0 3px 0 var(--cv-sun-edge); }
+.uvp-captain-powers { display: grid; gap: 0.5rem; margin-top: 0.875rem; }
+.uvp-captain-power { padding: 0.75rem 0.875rem; border-radius: 16px; background: var(--cv-deep); }
+.uvp-captain-power-name { font-weight: 900; font-size: 0.9375rem; }
+.uvp-captain-power-stage { font-size: 0.8125rem; font-weight: 800; color: var(--cv-tide); }
+.uvp-captain-power-next { font-size: 0.8125rem; color: var(--cv-muted); margin-top: 0.25rem; line-height: 1.4; }
+html body .card.uvp-captain { padding: 1.125rem 1rem; }
+html body .uvp-pwr-header h2 { font-family: var(--cv-font-game); font-weight: 400; color: var(--cv-text); }
+html body .uvp-pwr-tabs { background: var(--cv-deep); border: 0; border-radius: 14px; }
+html body .uvp-pwr-tab { border-radius: 10px; font-weight: 800; min-height: 2.5rem; }
+html body .uvp-pwr-tab.active { background: var(--cv-tide); color: #08223A; }
+html body .uvp-pwr-kpi { background: var(--cv-deep); border: 0; border-radius: 16px; }
+html body .uvp-pwr-kpi-value { font-family: var(--cv-font-game); font-weight: 400; color: var(--cv-sun); }
+html body #modal-overlay { z-index: 80; }
+.uvp-crew-hero-art .ilu-botao:not(.ilu-pronta)::after { left: auto; right: 0.75rem; top: 0.75rem; bottom: auto; transform: none; padding: 0.25rem 0.75rem; font-size: 0.8125rem; font-weight: 900; background: var(--cv-sun); }
+.uvp-tile-label { overflow-wrap: normal; word-break: normal; hyphens: auto; font-size: 0.75rem; }
+.uvp-tile-note { overflow-wrap: normal; }
+html body .uvp-create fieldset label:has(> input[type="radio"]) { display: flex; align-items: center; gap: 0.625rem; padding: 0.75rem 1rem; width: 100%; font-weight: 800; }
+html body .uvp-create fieldset .flex-wrap { flex-direction: column; }
+@media (prefers-reduced-motion: reduce) {
+  html body .uvp-choice:active, html body .uvp-btn-main:active { transform: none; }
+}
+/* === /UVP_CONVES === */
 </style>
 <!-- Depois do estilo da página: em empate, a classe do Tailwind vence. Gerado por scripts/build-game-assets.mjs. -->
 <link rel="stylesheet" href="/css/tailwind.css">
@@ -1262,11 +1611,11 @@ html body #uvp-legacy-tab-proxies { display: none; }
 
     <!-- Zone 2: 7 Consolidated Pillars -->
     <nav class="uvp-pillar-nav" id="main-nav" aria-label="Navegação principal">
-      <button type="button" data-pillar="jogar" class="uvp-pillar-btn active">Jogar</button>
-      <button type="button" data-pillar="campanha" class="uvp-pillar-btn">Missões</button>
-      <button type="button" data-pillar="mundo" class="uvp-pillar-btn">Mundo</button>
+      <button type="button" data-pillar="jogar" class="uvp-pillar-btn active">Aventura</button>
+      <button type="button" data-pillar="campanha" class="uvp-pillar-btn">Diário</button>
+      <button type="button" data-pillar="mundo" class="uvp-pillar-btn">Mapa</button>
       <button type="button" data-pillar="tripulacao" class="uvp-pillar-btn">Bando</button>
-      <button type="button" data-pillar="poderes" class="uvp-pillar-btn">Poderes</button>
+      <button type="button" data-pillar="poderes" class="uvp-pillar-btn">Capitão</button>
       <button type="button" data-pillar="enciclopedia" class="uvp-pillar-btn">Códex</button>
       <button type="button" data-pillar="mesa" class="uvp-pillar-btn gm-only">Mesa</button>
     </nav>
@@ -1281,6 +1630,7 @@ html body #uvp-legacy-tab-proxies { display: none; }
       <button type="button" id="btn-sound-top" aria-pressed="true" title="Ligar ou desligar o som (Alt+M)" class="uvp-sound-btn">Som ligado</button>
       <button type="button" id="btn-top-qf" class="uvp-cta-primary" title="Buscar no jogo (Ctrl/Cmd+K)">Buscar</button>
       <button type="button" id="btn-options" class="uvp-cta-primary" title="Campanhas salvas, som, leitura e modo mestre">Opções</button>
+      <button type="button" id="btn-menu" class="uvp-menu-btn" aria-label="Menu"><i data-lucide="menu" aria-hidden="true"></i></button>
     </div>
   </div>
 
