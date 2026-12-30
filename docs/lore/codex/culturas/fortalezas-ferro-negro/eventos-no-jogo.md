@@ -144,3 +144,63 @@
 [mestre] **Escolha B 4:** O trabalho firme protege famílias inteiras até a manhã.
 [mestre] **Escolha C 1:** Tratar os refugiados com desprezo seco
 [mestre] **Escolha C 4:** O olhar firme deixa claro quem manda naquela porta.
+
+## FER-EV-09 — O Recibo Molhado da Mina
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · região: North Blue · tipo: investigacao · figuras: FER-ORG-03 · coleção: FERRO_EVENTOS`
+[mestre] **Sinal:** Fumaça fria sai pela chaminé em {ilha} enquanto {1} bate um maço de recibos encharcados contra a borda da bigorna, jurando que faltam barras na pesagem do cais.
+[mestre] **Escolha A 1:** Conferir o livro seco do armazém junto ao ferreiro
+[mestre] **Escolha A 4:** A tinta borrada esconde a balança viciada usada pela carroça da escolta.
+[mestre] **Escolha B 1:** Emprestar uma barra sobressalente do porão para cobrir o furo
+[mestre] **Escolha B 4:** O gesto prático rende conserto gratuito nas travas e dobradiças do convés.
+[mestre] **Escolha C 1:** Rir do prejuízo e negociar o ferro mais barato com a escolta
+[mestre] **Escolha C 4:** A carga entra em conta, mas a porta da oficina fecha na cara do bando.
+
+## FER-EV-10 — Roda Rachada na Ponte Alta
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · região: North Blue · tipo: prova · figuras: FER-ORG-12 · coleção: FERRO_EVENTOS`
+[mestre] **Sinal:** O vento empurra granizo de lado em {ilha} e {1} atravessa a lança diante de uma carroça pesada com o aro de madeira trincado bem na curva da ponte.
+[mestre] **Escolha A 1:** Calçar o eixo com cunhas do barco e ajudar a empurrar
+[mestre] **Escolha A 4:** A fila anda limpa antes do gelo travar as pedras do arco.
+[mestre] **Escolha B 1:** Pagar a trava extra para seguir na frente pela lateral estreita
+[mestre] **Escolha B 4:** O atalho poupa o relógio, mas leva boa parte da prata do caixa.
+[mestre] **Escolha C 1:** Forçar passagem empurrando a barreira de madeira
+[mestre] **Escolha C 4:** O apito da guarda junta lanças rápido e fecha o depósito inteiro.
+
+## FER-EV-11 — Sal Batizado nas Docas
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · região: Grand Line · tipo: comercio · figuras: FER-ORG-19 · coleção: FERRO_EVENTOS`
+[mestre] **Sinal:** Debaixo do toldo salgado de {ilha}, {1} rasga a costura de um saco suspeito e esfrega o pó branco entre os dedos, sentindo cheiro fraco de giz moído.
+[mestre] **Escolha A 1:** Comprar os lotes firmes lacrados com cera escura
+[mestre] **Escolha A 4:** O porão sai abastecido com sal limpo pronto para aguentar névoa ruim.
+[mestre] **Escolha B 1:** Apontar a barca que entregou o saco misturado no trapiche
+[mestre] **Escolha B 4:** A denúncia rende desconto honesto e aviso cedo sobre fiscais do porto.
+[mestre] **Escolha C 1:** Levar os sacos baratos mesmo sabendo da mistura
+[mestre] **Escolha C 4:** A moeda fica no bolso agora, mas as estacas ficam fracas no escuro.
+
+## FER-EV-12 — Potes de Mel e Pinho
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · região: Grand Line · tipo: encontro · figuras: FER-ORG-24 · coleção: FERRO_EVENTOS`
+[mestre] **Sinal:** Vapor doce de casca de pinho sobe do pátio em {ilha} quando {1} segura um frasco rachado contra a luz e oferece troca por linha encerada seca.
+[mestre] **Escolha A 1:** Entregar rolos bons de corda limpa pelos potes fechados
+[mestre] **Escolha A 4:** O bálsamo fresco acalma cortes fundos de sal e ferro velho na viagem.
+[mestre] **Escolha B 1:** Sentar um pouco e ouvir quais enseadas têm maré suja
+[mestre] **Escolha B 4:** O mapa falado aponta passagens quietas longe de recife escondido.
+[mestre] **Escolha C 1:** Puxar um frasco da bancada sem deixar nada em troca
+[mestre] **Escolha C 4:** O silêncio gelado encerra a conversa e fecha o portão atrás do grupo.
+
+## FER-EV-13 — Tinido de Lâmina Torta
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · região: Novo Mundo · tipo: boato · figuras: FER-ORG-26 · coleção: FERRO_EVENTOS`
+[mestre] **Sinal:** No galpão úmido de {ilha}, {1} bate a pinça de ferro contra duas espadas curvas e escuta com calma qual delas devolve som oco.
+[mestre] **Escolha A 1:** Pagar uma moeda justa para ouvir o boato da enseada
+[mestre] **Escolha A 4:** A conversa revela onde aportam barcos sem flâmula atrás de forja boa.
+[mestre] **Escolha B 1:** Pedir para testar o fio gasto das armas do bando
+[mestre] **Escolha B 4:** Um ajuste seco tira a folga perigosa do punho antes da próxima travessia.
+[mestre] **Escolha C 1:** Desmerecer o aço curvo diante da oficina inteira
+[mestre] **Escolha C 4:** O bando sai sem dica e com as espadas batendo frouxo na bainha.
+
+## FER-EV-14 — Estacas na Maré Cinza
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · região: Portal do Inferno · tipo: zona_perigosa · figuras: FER-ORG-27 · coleção: FERRO_EVENTOS`
+[mestre] **Sinal:** A maré baixa range nas correntes de {ilha} enquanto {1} puxa sacos de sal úmido para perto do muro, avisando que o nevoeiro sobe cedo demais hoje.
+[mestre] **Escolha A 1:** Fincar as estacas extras ao lado da guarnição antes do escuro
+[mestre] **Escolha A 4:** A borda do cais segura firme e o posto lembra do braço do bando.
+[mestre] **Escolha B 1:** Amarrar sinos baixos de lata nos cabos do píer
+[mestre] **Escolha B 4:** Qualquer passo na pedra molhada entrega a aproximação sem acender fogo alto.
+[mestre] **Escolha C 1:** Largar o serviço pela metade para voltar rápido ao convés
+[mestre] **Escolha C 4:** O grupo escapa seco da névoa, mas deixa uma brecha aberta no muro.
