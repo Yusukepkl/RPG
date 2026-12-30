@@ -6,8 +6,8 @@
   "updatedAt": "2026-12-20T01:11:21.230Z",
   "installedComponents": {
     "public/game.html": {
-      "sha256": "7900e58939eae7bacd1baf2baa3e2284e41c5b9c7baaa094bd2f609443965ee1",
-      "size": 86840
+      "sha256": "c41a386ca61126c24322fb8aa2ab11ec6adb38fdb2db30a87886f45d5d929468",
+      "size": 86888
     },
     "public/js/01-state-and-world-catalogs.js": {
       "sha256": "8f4ffa160607643e5ac019135d9a2c224243e3a88679dbc9cccd6c7a74c6a308",
@@ -50,8 +50,8 @@
       "size": 8283
     },
     "public/js/11-expansion-engines-v6.js": {
-      "sha256": "084ce80bd9bd4c99ba370b1b2b7bb263a3f59b09d584b553071578b80a6e4104",
-      "size": 689649
+      "sha256": "5cbdcf3ce64c74b0a10cea02a0b3c0ecc339bb3a07c2f0431148a243e68d812a",
+      "size": 695902
     },
     "public/js/12-core-infra-v5.js": {
       "sha256": "0ff5abb032a2b0be1346d15225537ead71c55bfece2a433d318b5614be929cb8",

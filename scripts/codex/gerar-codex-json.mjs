@@ -29,6 +29,10 @@ import { montarIlhasDoMapa, lerTabela, gravarTabela, ehIlhaDoMapa } from './ilha
 import { montarTecnicas, VIAS } from './tecnicas-regras.mjs';
 import { montarRacas } from './racas-regras.mjs';
 import { porElementos } from './elementos-regras.mjs';
+import { montarPessoas } from './pessoas-regras.mjs';
+import { montarFaccoesETripulacoes } from './faccoes-regras.mjs';
+import { montarEventosEMarcos } from './eventos-regras.mjs';
+import { montarMisterios } from './misterios-regras.mjs';
 
 const ROOT = process.cwd();
 const SRC = path.join(ROOT, 'docs', 'lore', 'codex');
@@ -41,7 +45,11 @@ const TEXTO_DE_ILHA = ['economy', 'currentConflict', 'background', 'rumorHook'];
  * não pode entrar aqui: scripts/test-primeira-tela.mjs confere.
  */
 export const PACOTES = {
-  mundo: { janela: 'UVP_CODEX_MUNDO', campos: { ALL_ISLANDS: TEXTO_DE_ILHA, ATLAS_NOVAS: TEXTO_DE_ILHA, LIVING_CREWS_600: ['background', 'memberHistory'], RACAS: ['body', 'world'] } },
+  mundo: {
+    janela: 'UVP_CODEX_MUNDO',
+    campos: { ALL_ISLANDS: TEXTO_DE_ILHA, ATLAS_NOVAS: TEXTO_DE_ILHA, LIVING_CREWS_600: ['background', 'memberHistory'], RACAS: ['body', 'world'] },
+    listas: ['CODEX_NPCS', 'CODEX_FACCOES', 'CODEX_TRIPULACOES', 'CODEX_MARCOS', 'CODEX_EVENTOS', 'CODEX_MISTERIOS']
+  },
   jutsus: { janela: 'UVP_CODEX_JUTSUS', listas: ['JUTSUS_CATALOG_3000'] },
   lore: { janela: 'UVP_CODEX_LORE', lore: true },
   ...Object.fromEntries(Object.keys(VIAS).map(s => [`tecnicas_${s}`, { janela: `UVP_CODEX_TECNICAS_${s}`, listas: [`TECNICAS_${s}`] }]))
@@ -219,7 +227,17 @@ export function gerar({ darCodigos = false } = {}) {
   Object.assign(d.colecoes, tecnicas.colecoes);
   const racas = montarRacas(d);
   d.colecoes.RACAS = racas.racas;
-  d.problemas.push(...racas.problemas, ...porElementos(d.colecoes));
+  const pessoas = montarPessoas(d);
+  d.colecoes.CODEX_NPCS = pessoas.pessoas;
+  const faccoes = montarFaccoesETripulacoes(d, pessoas.pessoas);
+  d.colecoes.CODEX_FACCOES = faccoes.faccoes;
+  d.colecoes.CODEX_TRIPULACOES = faccoes.tripulacoes;
+  const eventos = montarEventosEMarcos(d);
+  d.colecoes.CODEX_MARCOS = eventos.marcos;
+  d.colecoes.CODEX_EVENTOS = eventos.eventos;
+  const misterios = montarMisterios(d);
+  d.colecoes.CODEX_MISTERIOS = misterios.misterios;
+  d.problemas.push(...racas.problemas, ...pessoas.problemas, ...faccoes.problemas, ...eventos.problemas, ...misterios.problemas, ...porElementos(d.colecoes));
   if (d.problemas.length) { const err = new Error('Problemas no códex:\n- ' + d.problemas.slice(0, 40).join('\n- ')); err.problemas = d.problemas; throw err; }
   const corpo = { colecoes: d.colecoes, lore: d.lore, loreMestre: d.loreMestre, textos: d.textos, entradas: d.entradas, referencias: d.referencias };
   // O hash é do códex inteiro e vai em todos os arquivos: o jogo recusa pacote de outra versão.
@@ -234,7 +252,8 @@ export function gerar({ darCodigos = false } = {}) {
   const jsTextos = aviso + `window.UVP_CODEX_TEXTOS = Object.freeze(${leitura});\n`;
   const pasta = { 'textos.js': jsTextos };
   for (const [nome, p] of Object.entries(pacotes)) pasta[nome + '.js'] = aviso + `window.${PACOTES[nome].janela} = JSON.parse(${JSON.stringify(JSON.stringify({ hash, ...p }))});\n`;
-  return { js, pasta, hash, contagem, tabela: mapa.tabela, novas: mapa.novas, total: d.entradas.length + d.textos.length };
+  const relatorio = { pessoas: pessoas.relatorio, faccoes: faccoes.relatorio.faccoes, tripulacoes: faccoes.relatorio.tripulacoes, marcos: eventos.relatorio.marcos, eventos: eventos.relatorio.eventos, misterios: misterios.relatorio };
+  return { js, pasta, hash, contagem, tabela: mapa.tabela, novas: mapa.novas, total: d.entradas.length + d.textos.length, relatorio };
 }
 
 function main() {

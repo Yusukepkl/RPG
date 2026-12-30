@@ -1930,7 +1930,11 @@
   function getPublicMysteryView(mysId) {
     const v = ensureState();
     const ent = getEntityReadOnly(mysId);
-    if (!v || !ent) return null;
+    if (!v) return null;
+    if (!ent && window.UVP_LORE_MOTOR) {
+      return window.UVP_LORE_MOTOR.publicMysteryView(mysId, v.mysteries, livingSeed(), islandsOfRegion);
+    }
+    if (!ent) return null;
     const ms = v.mysteries[mysId] || { discoveredClues: [], linkedInsights: [], status: ent.initialStatus || 'Oculto', crossReferenced: false };
     // STRICT ANTI-SPOILER: never include authorTruth!
     return {
@@ -1982,20 +1986,33 @@
   }
 
   function getGmMysteryView(mysId, contextTag) {
-    const pub = getPublicMysteryView(mysId);
-    if (!pub) return null;
+    const v = ensureState();
     const exp = getExp();
     const gmFlag = Boolean(exp && exp.isTruthRevealed());
+    const ent = getEntityReadOnly(mysId);
+    if (!ent && v && window.UVP_LORE_MOTOR) {
+      return window.UVP_LORE_MOTOR.gmMysteryView(mysId, v.mysteries, contextTag, gmFlag, livingSeed(), islandsOfRegion);
+    }
+    const pub = getPublicMysteryView(mysId);
+    if (!pub) return null;
     if (contextTag !== 'MESA_MESTRE' || !gmFlag) {
       return Object.assign({}, pub, { authorTruth: null, gmLocked: true });
     }
-    const ent = getEntityReadOnly(mysId);
     return Object.assign({}, pub, { authorTruth: ent ? ent.authorTruth : null, gmLocked: false, hasAuthorTruth: true });
+  }
+
+  function ensureCodexMysterySlot(v, mysId) {
+    if (!v || v.mysteries[mysId]) return Boolean(v && v.mysteries[mysId]);
+    if (window.UVP_LORE_MOTOR && window.UVP_LORE_MOTOR.mysteryById(mysId)) {
+      v.mysteries[mysId] = { discoveredClues: [], linkedInsights: [], status: 'Oculto', crossReferenced: false };
+      return true;
+    }
+    return false;
   }
 
   function collectClue(mysId, clueText, source) {
     const v = ensureState();
-    if (!v || !v.mysteries[mysId]) return { ok: false, msg: 'Mistério inválido: ' + mysId };
+    if (!ensureCodexMysterySlot(v, mysId)) return { ok: false, msg: 'Mistério inválido: ' + mysId };
     const blocked = playerGate('collect_clue');
     if (blocked) return blocked;
     return runTx('Coleta de pista (' + mysId + ')', ['UVP_MYSTERY_ENGINE'], (tx) => {
@@ -2024,7 +2041,7 @@
 
   function crossReference(mysId) {
     const v = ensureState();
-    if (!v || !v.mysteries[mysId]) return { ok: false, msg: 'Mistério inválido.' };
+    if (!ensureCodexMysterySlot(v, mysId)) return { ok: false, msg: 'Mistério inválido.' };
     const blocked = playerGate('cross_clues');
     if (blocked) return blocked;
     return runTx('Cruzamento epistêmico (' + mysId + ')', ['UVP_MYSTERY_ENGINE'], (tx) => {
@@ -2053,6 +2070,26 @@
     return own.concat(db.mysteries.map(m => m.id)).map(getPublicMysteryView).filter(Boolean);
   }
 
+  function islandMysteries(code, sea) {
+    const v = ensureState();
+    if (!v || !window.UVP_LORE_MOTOR) return [];
+    return window.UVP_LORE_MOTOR.islandMysteries(code || state.islandCode, sea || hereRegion(), livingSeed(), islandsOfRegion, v.mysteries);
+  }
+
+  function drawIslandClue(code, sea, source) {
+    const v = ensureState();
+    if (!v || !window.UVP_LORE_MOTOR) return { ok: false, msg: 'Mistérios do códex indisponíveis.' };
+    const list = islandMysteries(code, sea);
+    for (let i = 0; i < list.length; i++) {
+      const clue = window.UVP_LORE_MOTOR.nextPublicClue(list[i].id, v.mysteries);
+      if (clue) {
+        const res = collectClue(list[i].id, clue, source || ('Investigação em ' + (code || state.islandCode || 'porto')));
+        return Object.assign({}, res, { mysId: list[i].id, clue });
+      }
+    }
+    return { ok: false, msg: 'Nenhuma pista nova nesta ilha.' };
+  }
+
   window.UVP_MYSTERY_ENGINE = Object.freeze({
     version: '6.0.0',
     priority: 'P1',
@@ -2060,6 +2097,8 @@
     getPublicMysteryView,
     getGmMysteryView,
     listPublicMysteries,
+    islandMysteries,
+    drawIslandClue,
     collectClue,
     crossReference,
     openMystery,
@@ -5982,10 +6021,12 @@
    */
   function meetNpc(src, at) {
     if (!npcDataReady()) return { ok: false, msg: 'Banco de NPCs indisponível.' };
-    const entry = typeof src === 'string' ? npcBankById(src) : src;
+    const entry = typeof src === 'string'
+      ? (npcBankById(src) || (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.toNpcEntry(src) : null))
+      : src;
     if (!entry || !entry.name) return { ok: false, msg: 'Pessoa desconhecida.' };
     const a = at || {};
-    const id = entry.id && npcBankById(entry.id) ? entry.id : String(a.id || '');
+    const id = (entry.id && (npcBankById(entry.id) || entry.codexNpc)) ? entry.id : String(a.id || '');
     if (!id) return { ok: false, msg: 'NPC gerado sem id.' };
     if (npcIsDead(id)) return { ok: false, msg: entry.name + ' está morto e não volta.' };
     return runTx('Encontro com NPC', ['UVP_NPC_ENGINE', 'UVP_LOCATION_PRESENCE_ENGINE'], (tx) => {
@@ -5995,6 +6036,12 @@
       const isNew = !rec;
       if (isNew) {
         rec = npcRecordFrom(entry, Object.assign({}, a, { id, day, status: 'conhecido' }));
+        if (entry.codexNpc) {
+          rec.codexId = entry.id;
+          rec.race = entry.race || 'COR-RAC-01';
+          rec.faction = entry.faction || 'Independente';
+          rec.procedural = false;
+        }
         state.npcs.push(rec);
         npcHistory(rec, day, 'Primeiro encontro' + (a.island ? ' em ' + a.island : '') + '.');
         firstLook(rec, day);
@@ -6053,12 +6100,13 @@
    */
   function hearRumor(bankId, note) {
     if (!npcDataReady()) return { ok: false, msg: 'Banco de NPCs indisponível.' };
-    const entry = npcBankById(bankId);
+    const entry = npcBankById(bankId) || (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.toNpcEntry(bankId) : null);
     if (!entry) return { ok: false, msg: 'Figura desconhecida: ' + bankId };
     const prev = findKnownNpc(entry.id);
     if (prev) return { ok: true, npc: prev, isNew: false };
     return runTx('Boato sobre NPC', ['UVP_NPC_ENGINE'], () => {
-      const rec = npcRecordFrom(entry, { status: 'rumor', day: Number(state.worldDay) || 1, memoryNote: note || '' });
+      const rec = npcRecordFrom(entry, { id: entry.id, status: 'rumor', day: Number(state.worldDay) || 1, memoryNote: note || '' });
+      if (entry.codexNpc) { rec.codexId = entry.id; rec.race = entry.race || 'COR-RAC-01'; rec.faction = entry.faction || 'Independente'; rec.procedural = false; }
       state.npcs.push(rec);
       return { ok: true, npc: rec, isNew: true };
     });
@@ -6908,7 +6956,10 @@
     giveWord,
     dossierCard,
     presenceLabel: npcPresenceLabel,
-    narrationProfiles
+    narrationProfiles,
+    codexPool: (opts) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.npcsForScene(opts) : []),
+    codexNpc: (idOrName) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.toNpcEntry(idOrName) : null),
+    pickSceneNpc: (opts) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.pickSceneNpc(Object.assign({ sea: hereRegion(), islandCode: state.islandCode, seed: livingSeed(), day: livingDay() }, opts || {})) : null)
   });
 
   // ---------------------------------------------------------------------------
@@ -8342,6 +8393,7 @@
     coolDown(day);
     stepCrewClash(day, tx);
     stepWarlord(day, tx);
+    if (window.UVP_LORE_MOTOR) out.codex = window.UVP_LORE_MOTOR.stepLiving(L, day, livingSeed(), { writeIslandNote, islandsOfRegion });
     // Bloqueios, leilões, caçadas e levantes vencidos saem do registro ativo (o histórico fica nos movimentos).
     ['blockades', 'auctions', 'hunts', 'uprisings'].forEach(k => { L[k] = L[k].filter(x => x.untilDay >= day - 30); });
     return out;
@@ -10178,7 +10230,9 @@
     seatHere,
     challengeSeat,
     answerWarlord,
-    narratorSummary
+    narratorSummary,
+    codexFactions: (sea) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.factionsView(ensureLiving(), sea) : []),
+    codexCrews: (sea) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.crewsView(ensureLiving(), sea) : [])
   });
 
   // ---------------------------------------------------------------------------
@@ -11775,6 +11829,15 @@
       state.rumors.unshift({ day, source: 'Conversa de cais', trueVersion: text, spreadVersion: text, state: 'fresco', region: m.region, islandCode: null, deliveryDay: day + newsDelayBetweenRegions(m.region, m.region) });
       if (state.rumors.length > 30) state.rumors.length = 30;
     }
+    if (window.UVP_LORE_MOTOR) {
+      const extra = window.UVP_LORE_MOTOR.stepMilestones(C, day, livingSeed(), {
+        islandsOfRegion,
+        applyCultureFx,
+        writeIslandNote: (code, entry) => writeIslandNote(ensureLiving(), code, entry),
+        publishNews
+      });
+      if (extra.length) resolved.push(...extra);
+    }
     return resolved;
   }
 
@@ -11896,6 +11959,56 @@
     });
   }
 
+  function codexPlayerContext(opts) {
+    const o = opts || {};
+    const isl = atlasIsland(o.islandCode || state.islandCode);
+    const rank = o.rank !== undefined ? o.rank : ((state.character && state.character.rank) || (state.meta && state.meta.rank) || 'E');
+    const fame = o.fame !== undefined ? o.fame : (Number(state.meta && state.meta.reputation) || 0);
+    return Object.assign({
+      sea: o.sea || hereRegion(),
+      islandCode: o.islandCode || state.islandCode || null,
+      islandName: isl ? isl.name : (o.sea || hereRegion()),
+      rank,
+      fame,
+      seed: livingSeed(),
+      sceneNumber: Number(state.meta && state.meta.sceneNumber) || 1
+    }, o);
+  }
+
+  function actOnCodexEvent(eventId, choice) {
+    const blocked = playerGate('culture_event');
+    if (blocked) return blocked;
+    if (!window.UVP_LORE_MOTOR) return { ok: false, msg: 'Eventos do códex indisponíveis.' };
+    const ev = window.UVP_LORE_MOTOR.eventById(eventId);
+    if (!ev || !ev.choices || !ev.choices[choice]) return { ok: false, msg: 'Escolha inválida para este evento.' };
+    const [, cost, after, _delta, fx] = ev.choices[choice];
+    const region = hereRegion();
+    if (!canPayCulture(cost, region)) return { ok: false, msg: 'O bando não consegue arcar com o custo desta escolha.' };
+    const isl = atlasIsland(state.islandCode);
+    const islandName = isl ? isl.name : region;
+    return runTx('Evento do códex: ' + ev.title, CULTURE_ENGINES, () => {
+      const C = culturesState();
+      if (!C.codexEventsSeen || typeof C.codexEventsSeen !== 'object') C.codexEventsSeen = {};
+      const place = ev.title + ', em ' + islandName;
+      const paid = payCulture(cost, region, place);
+      const notes = paid.notes.concat(applyCultureFx(fx || [], { region, day: livingDay(), title: place }));
+      if (parseCultureFx(fx || []).some(x => x.op === 'paz') && state.islandCode) {
+        applyEventShock(state.islandCode, 'paz', 3, place);
+      }
+      C.codexEventsSeen[ev.id] = livingDay();
+      recordCauseSafe('CODEX_CULTURE_EVENT', place + ' (escolha ' + choice + ')', livingDay(), [ev.id, state.islandCode].filter(Boolean), ['UVP_CULTURE_ENGINE']);
+      return {
+        ok: true,
+        id: ev.id,
+        choice,
+        hours: paid.hours,
+        prose: window.UVP_LORE_MOTOR.formatTemplate(after, ev.figures, islandName),
+        note: notes.join(' '),
+        fx: fx || []
+      };
+    });
+  }
+
   window.UVP_CULTURE_ENGINE = Object.freeze({
     version: '1.0.0',
     schedule: () => cultureSchedule(livingSeed()).map(m => Object.assign({}, m, { code: culturePlace(m) })),
@@ -11907,7 +12020,11 @@
     actOnEvent: actOnCultureEvent,
     sceneTick: cultureSceneTick,
     isAway: cultureFigureAway,
-    view: culturesView
+    view: culturesView,
+    codexMilestones: (opts) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.milestonesFor(culturesState(), codexPlayerContext(opts)) : []),
+    codexEvents: (opts) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.eventsFor(culturesState(), codexPlayerContext(opts)) : []),
+    codexEventHere: (opts) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.eventHere(culturesState(), codexPlayerContext(opts)) : null),
+    actOnCodexEvent
   });
 
   window.UVP_ENGINES_V6 = Object.freeze({
