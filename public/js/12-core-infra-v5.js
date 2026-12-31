@@ -3438,7 +3438,7 @@
   function generateSagaFigure(opts) {
     const o = opts || {};
     if (typeof rollProceduralNpc !== 'function') return { ok: false, reason: 'Banco de NPCs indisponível.' };
-    const npc = rollProceduralNpc(makePrng('saga|' + String(o.seed || '')), { place: o.place || 'East Blue', culture: o.culture, forceKind: o.kind === 'civil' ? 'civil' : 'combatente', ageGroup: 'adulto', avoidName: o.avoidName });
+    const npc = rollProceduralNpc(makePrng('saga|' + String(o.seed || '')), { place: o.place || 'Mar do Leste', culture: o.culture, forceKind: o.kind === 'civil' ? 'civil' : 'combatente', ageGroup: 'adulto', avoidName: o.avoidName });
     return npc && npc.name ? { ok: true, name: npc.name, kind: npc.kind, culture: npc.culture } : { ok: false, reason: 'Ninguém foi gerado.' };
   }
 

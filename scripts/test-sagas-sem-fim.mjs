@@ -165,7 +165,7 @@ t('SAG-05 o convite de viagem aponta para a ilha da saga, e a mesma semente traz
     const s = S.current || null;
     let convite = null;
     if (s) for (let i = 0; i < 6 && !convite; i++) { H.scene(); const b = H.beats(); if (b && b.voyage) convite = b.voyage; }
-    const fig = UVP_PROCEDURAL_ENGINE.generateSagaFigure({ seed: 'x', place: 'Grand Line', kind: 'civil' });
+    const fig = UVP_PROCEDURAL_ENGINE.generateSagaFigure({ seed: 'x', place: 'Grande Linha', kind: 'civil' });
     return { s: s ? { n: s.n, code: s.code, name: s.name, moldId: s.moldId, figure: s.figure } : null, first: S.history[S.history.length - 1], convite, fig };
   })()`;
   const a = run(boot(), one('sag-05'));

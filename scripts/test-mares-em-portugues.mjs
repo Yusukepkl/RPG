@@ -29,4 +29,19 @@ await t('MAR-03 o save antigo troca valores e chaves ao abrir, sem perder nada',
   assert.deepEqual(JSON.parse(JSON.stringify(ctx.f(novo))), JSON.parse(JSON.stringify(novo)), 'rodar de novo não muda nada');
   assert.ok(/uvpMaresEmPortugues\(target\);\n  target\.schemaVersion/.test(src), 'a migração roda ao abrir o save');
 });
+await t('MAR-04 as tabelas da migração existem antes de o save ser lido na carga do arquivo', () => {
+  const src = fs.readFileSync('public/js/01-state-and-world-catalogs.js', 'utf8');
+  const load = src.indexOf('\nlet state = loadState();');
+  assert.ok(load > 0);
+  for (const nome of ['UVP_MARES_PT', 'UVP_MARES_ART', 'UVP_MARES_RE']) {
+    const onde = src.indexOf('\nconst ' + nome + ' =');
+    assert.ok(onde > 0 && onde < load, nome + ' precisa vir antes de loadState(), senão o save não abre');
+  }
+});
+await t('MAR-05 o preço por mar reconhece os nomes novos', () => {
+  const src = fs.readFileSync('public/js/02-rules-and-power-catalogs.js', 'utf8');
+  const i = src.indexOf('function pro50SeaInflationIndex'); const ctx = { state: { meta: {} } };
+  vm.createContext(ctx); vm.runInContext(src.slice(i, src.indexOf('\n}', i) + 2) + ';this.f = pro50SeaInflationIndex;', ctx);
+  assert.deepEqual(['Mar do Leste', 'Mar do Norte', 'Mar do Sul', 'Mar do Oeste', 'Grande Linha', 'Novo Mundo'].map(m => ctx.f(m)), [1, 1.15, 1.15, 1.15, 1.8, 2.8]);
+});
 console.log(`\n${pass}/${total} testes de mares passaram`);

@@ -71,31 +71,31 @@
       {
         "code": "EB-001",
         "name": "Enseada da Bruma Serena",
-        "sea": "East Blue",
+        "sea": "Mar do Leste",
         "danger": 1
       },
       {
         "code": "EB-002",
         "name": "Cabo da Baleia Velho",
-        "sea": "East Blue",
+        "sea": "Mar do Leste",
         "danger": 2
       },
       {
         "code": "EB-003",
         "name": "Recife de Prata Alto",
-        "sea": "East Blue",
+        "sea": "Mar do Leste",
         "danger": 3
       },
       {
         "code": "EB-004",
         "name": "Ilha do Crepúsculo Branca",
-        "sea": "East Blue",
+        "sea": "Mar do Leste",
         "danger": 4
       },
       {
         "code": "EB-005",
         "name": "Atol do Marinheiro Negro",
-        "sea": "East Blue",
+        "sea": "Mar do Leste",
         "danger": 5
       }
     ],

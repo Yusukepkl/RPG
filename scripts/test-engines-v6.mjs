@@ -232,7 +232,8 @@ check('P2 UVP_VOYAGE_ENGINE consumes water/food, tracks fatigue & arrives at des
   const s = sandbox.window.UVP_VOYAGE_ENGINE.startVoyage('LOC-001', 'LOC-012', false);
   assert.equal(s.ok, true);
   let last = null;
-  for (let d = 0; d < plan.days; d++) last = sandbox.window.UVP_VOYAGE_ENGINE.advanceVoyageDay();
+  // O vento do dia sai do nome da região e pode atrasar a chegada: até dois dias além do plano.
+  for (let d = 0; d < plan.days + 2 && !(last && last.arrived); d++) last = sandbox.window.UVP_VOYAGE_ENGINE.advanceVoyageDay();
   assert.equal(last.arrived, true);
   assert.equal(sandbox.window.UVP_VOYAGE_ENGINE.getState().currentLocId, 'LOC-012');
   assert.ok(vm.runInContext('state.survivalState.water', sandbox) < w0);
