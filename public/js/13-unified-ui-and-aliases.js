@@ -488,11 +488,17 @@
     { key: 'mesa', icon: 'sliders-horizontal', gm: true, label: () => 'Mesa do mestre', run: () => jumpToTab('mesa') }
   ]);
 
+  /** Qual publicação do site está aberta (a Vercel escreve no build); serve para saber se o aparelho pegou a nova. */
+  function buildStampHtml() {
+    const m = typeof document !== 'undefined' && document.querySelector('meta[name="uvp-build"]');
+    const v = m && m.getAttribute('content');
+    return v && !/__UVP_BUILD__/.test(v) ? '<p class="uvp-build-stamp">Versão do site: ' + escHtml(v) + '</p>' : '';
+  }
   function openGameMenu() {
     const items = MENU_ITEMS.filter(it => !it.gm || document.body.classList.contains('uvp-gm-mode'));
     openModal('Menu', '<div class="uvp-menu-list">' + items.map(it =>
       '<button type="button" class="uvp-menu-item" data-menu="' + it.key + '"><i data-lucide="' + it.icon + '" aria-hidden="true"></i><span>' + escHtml(it.label()) + '</span></button>'
-    ).join('') + '</div>');
+    ).join('') + '</div>' + buildStampHtml());
     document.querySelectorAll('#modal-body [data-menu]').forEach(btn => btn.addEventListener('click', () => {
       const it = MENU_ITEMS.find(x => x.key === btn.dataset.menu);
       document.getElementById('modal-close').click();
