@@ -26,13 +26,16 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { culturaSlug, slug, CULTURAS, MARES } from './comum.mjs';
 import { montarIlhasDoMapa, lerTabela, gravarTabela, ehIlhaDoMapa } from './ilhas-do-mapa.mjs';
-import { montarTecnicas, VIAS } from './tecnicas-regras.mjs';
+import { montarTecnicas, montarTecnicasCodex, VIAS } from './tecnicas-regras.mjs';
 import { montarRacas } from './racas-regras.mjs';
 import { porElementos } from './elementos-regras.mjs';
 import { montarPessoas } from './pessoas-regras.mjs';
 import { montarFaccoesETripulacoes } from './faccoes-regras.mjs';
 import { montarEventosEMarcos } from './eventos-regras.mjs';
 import { montarMisterios } from './misterios-regras.mjs';
+import { montarItens } from './itens-regras.mjs';
+import { montarCriaturas } from './criaturas-regras.mjs';
+import { montarRegrasEspeciais } from './especiais-regras.mjs';
 
 const ROOT = process.cwd();
 const SRC = path.join(ROOT, 'docs', 'lore', 'codex');
@@ -48,7 +51,7 @@ export const PACOTES = {
   mundo: {
     janela: 'UVP_CODEX_MUNDO',
     campos: { ALL_ISLANDS: TEXTO_DE_ILHA, ATLAS_NOVAS: TEXTO_DE_ILHA, LIVING_CREWS_600: ['background', 'memberHistory'], RACAS: ['body', 'world'] },
-    listas: ['CODEX_NPCS', 'CODEX_FACCOES', 'CODEX_TRIPULACOES', 'CODEX_MARCOS', 'CODEX_EVENTOS', 'CODEX_MISTERIOS']
+    listas: ['CODEX_NPCS', 'CODEX_FACCOES', 'CODEX_TRIPULACOES', 'CODEX_MARCOS', 'CODEX_EVENTOS', 'CODEX_MISTERIOS', 'CODEX_ITENS', 'CODEX_CRIATURAS', 'CODEX_TECNICAS', 'CODEX_REGRAS_ESPECIAIS']
   },
   jutsus: { janela: 'UVP_CODEX_JUTSUS', listas: ['JUTSUS_CATALOG_3000'] },
   lore: { janela: 'UVP_CODEX_LORE', lore: true },
@@ -222,9 +225,12 @@ export function gerar({ darCodigos = false } = {}) {
   d.problemas.push(...mapa.problemas);
   if (mapa.novas.length && !darCodigos) d.problemas.push(`ilhas novas sem código no mapa (rode npm run codex): ${mapa.novas.join(', ')}`);
   d.colecoes.ATLAS_NOVAS = mapa.ilhas;
-  const tecnicas = montarTecnicas(d, new Set(d.colecoes.POWER_PATHS.map(p => p.id)));
+  const viasDoJogo = new Set(d.colecoes.POWER_PATHS.map(p => p.id));
+  const tecnicas = montarTecnicas(d, viasDoJogo);
   d.problemas.push(...tecnicas.problemas);
   Object.assign(d.colecoes, tecnicas.colecoes);
+  const tecnicasCodex = montarTecnicasCodex(d, viasDoJogo);
+  d.colecoes.CODEX_TECNICAS = tecnicasCodex.tecnicas;
   const racas = montarRacas(d);
   d.colecoes.RACAS = racas.racas;
   const pessoas = montarPessoas(d);
@@ -237,7 +243,17 @@ export function gerar({ darCodigos = false } = {}) {
   d.colecoes.CODEX_EVENTOS = eventos.eventos;
   const misterios = montarMisterios(d);
   d.colecoes.CODEX_MISTERIOS = misterios.misterios;
-  d.problemas.push(...racas.problemas, ...pessoas.problemas, ...faccoes.problemas, ...eventos.problemas, ...misterios.problemas, ...porElementos(d.colecoes));
+  const itens = montarItens(d);
+  d.colecoes.CODEX_ITENS = itens.itens;
+  const criaturas = montarCriaturas(d);
+  d.colecoes.CODEX_CRIATURAS = criaturas.criaturas;
+  const especiais = montarRegrasEspeciais(d);
+  d.colecoes.CODEX_REGRAS_ESPECIAIS = especiais.regras;
+  d.problemas.push(
+    ...racas.problemas, ...pessoas.problemas, ...faccoes.problemas, ...eventos.problemas, ...misterios.problemas,
+    ...itens.problemas, ...criaturas.problemas, ...tecnicasCodex.problemas, ...especiais.problemas,
+    ...porElementos(d.colecoes)
+  );
   if (d.problemas.length) { const err = new Error('Problemas no códex:\n- ' + d.problemas.slice(0, 40).join('\n- ')); err.problemas = d.problemas; throw err; }
   const corpo = { colecoes: d.colecoes, lore: d.lore, loreMestre: d.loreMestre, textos: d.textos, entradas: d.entradas, referencias: d.referencias };
   // O hash é do códex inteiro e vai em todos os arquivos: o jogo recusa pacote de outra versão.
@@ -252,7 +268,11 @@ export function gerar({ darCodigos = false } = {}) {
   const jsTextos = aviso + `window.UVP_CODEX_TEXTOS = Object.freeze(${leitura});\n`;
   const pasta = { 'textos.js': jsTextos };
   for (const [nome, p] of Object.entries(pacotes)) pasta[nome + '.js'] = aviso + `window.${PACOTES[nome].janela} = JSON.parse(${JSON.stringify(JSON.stringify({ hash, ...p }))});\n`;
-  const relatorio = { pessoas: pessoas.relatorio, faccoes: faccoes.relatorio.faccoes, tripulacoes: faccoes.relatorio.tripulacoes, marcos: eventos.relatorio.marcos, eventos: eventos.relatorio.eventos, misterios: misterios.relatorio };
+  const relatorio = {
+    pessoas: pessoas.relatorio, faccoes: faccoes.relatorio.faccoes, tripulacoes: faccoes.relatorio.tripulacoes,
+    marcos: eventos.relatorio.marcos, eventos: eventos.relatorio.eventos, misterios: misterios.relatorio,
+    itens: itens.relatorio, criaturas: criaturas.relatorio, tecnicasCodex: tecnicasCodex.relatorio, especiais: especiais.relatorio
+  };
   return { js, pasta, hash, contagem, tabela: mapa.tabela, novas: mapa.novas, total: d.entradas.length + d.textos.length, relatorio };
 }
 
