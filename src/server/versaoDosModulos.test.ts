@@ -38,3 +38,14 @@ test('VM-02 o jogo montado (dist) traz todo módulo com a versão certa', { skip
     assert.equal(q, 'v=' + hash(fs.readFileSync(path.join('dist', url))), 'versão errada em ' + url);
   }
 });
+
+test('VM-03 a página traz a marca da publicação no lugar do marcador', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'uvp-marca-'));
+  fs.writeFileSync(path.join(dir, 'game.html'), '<meta name="uvp-build" content="__UVP_BUILD__">');
+  const old = process.env.VERCEL_GIT_COMMIT_SHA;
+  process.env.VERCEL_GIT_COMMIT_SHA = 'abcdef1234567';
+  versionGameAssets(dir);
+  if (old === undefined) delete process.env.VERCEL_GIT_COMMIT_SHA; else process.env.VERCEL_GIT_COMMIT_SHA = old;
+  const html = fs.readFileSync(path.join(dir, 'game.html'), 'utf8');
+  assert.match(html, /content="abcdef1 · \d{2}\/\d{2},? \d{2}:\d{2}"/);
+});

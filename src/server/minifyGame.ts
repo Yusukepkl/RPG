@@ -29,6 +29,13 @@ export async function minifyGameModules(jsDir: string): Promise<{ before: number
  * Sem isso o Safari do iPhone pode juntar um módulo novo com outro antigo guardado no aparelho,
  * e um nome global de um módulo some para o outro (ex.: "Can't find variable: DEAL_RULES").
  */
+/** Marca da publicação: commit e hora (Brasília) do build. Aparece no fim do menu do jogo. */
+export function buildStamp(now = new Date()): string {
+  const sha = String(process.env.VERCEL_GIT_COMMIT_SHA || '').slice(0, 7) || 'local';
+  const when = new Intl.DateTimeFormat('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }).format(now);
+  return `${sha} · ${when}`;
+}
+
 export function versionGameAssets(distDir: string, pages = ['game.html']): number {
   let count = 0;
   for (const page of pages) {
@@ -41,7 +48,7 @@ export function versionGameAssets(distDir: string, pages = ['game.html']): numbe
       const v = crypto.createHash('sha256').update(fs.readFileSync(asset)).digest('hex').slice(0, 10);
       return `${head}="${url}?v=${v}"`;
     });
-    fs.writeFileSync(file, html);
+    fs.writeFileSync(file, html.replace('__UVP_BUILD__', buildStamp()));
   }
   return count;
 }

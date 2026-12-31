@@ -1759,8 +1759,8 @@ function capturePrisonerFromStory(info) {
 function pro50SeaInflationIndex(sea) {
   const s = String(sea || state.meta.sea || 'Mar do Leste').toLowerCase();
   if (s.includes('novo mundo')) return 2.8;
-  if (s.includes('Grande Linha')) return 1.8;
-  if (s.includes('north') || s.includes('south') || s.includes('west')) return 1.15;
+  if (s.includes('grande linha')) return 1.8;
+  if (s.includes('mar do norte') || s.includes('mar do sul') || s.includes('mar do oeste')) return 1.15;
   return 1.0;
 }
 

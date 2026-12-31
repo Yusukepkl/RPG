@@ -6,16 +6,16 @@
   "updatedAt": "2026-12-20T01:11:21.230Z",
   "installedComponents": {
     "public/game.html": {
-      "sha256": "0344388b8aedbedbd02867b02969bdcc16d155d499369db784039925216bec09",
-      "size": 91940
+      "sha256": "3738ebf9578e17eabee3bc003dc3858ef11a14b6406204ddb30d35ee1eb741f9",
+      "size": 92557
     },
     "public/js/01-state-and-world-catalogs.js": {
-      "sha256": "696c60d3d81b4194cddddfb40e94dcc5511fbe203ba27aa0fbf7a84f4a760b81",
-      "size": 172142
+      "sha256": "4297c0c133b4fafb1b20718fb4d6a5d2c99efedd677b9c2cc7ae00eba865b7f4",
+      "size": 172246
     },
     "public/js/02-rules-and-power-catalogs.js": {
-      "sha256": "7bb9f2243c504e7cc80a55f327706790592b63f45757735fe14f930c8cac8281",
-      "size": 476454
+      "sha256": "7a167235dc31053fef4bf4596e165939daeca4f0ad2922ef41f11b74667e214a",
+      "size": 476474
     },
     "public/js/03-rules-authority.js": {
       "sha256": "f41e22468a2f393e2c25a7bf8fc7849f3ceb5f00e0f80220bb3ae03428b4b01f",
@@ -38,12 +38,12 @@
       "size": 285942
     },
     "public/js/08-ui-renderers.js": {
-      "sha256": "5cf4aebecfff5a7d85aac41aeec1231d2194fd2dc15148684ab04818619e3a74",
-      "size": 362525
+      "sha256": "b100e8ad11adde2c3145905a7937c29322c27c7bd7371bcd3983796dc3e023b8",
+      "size": 363109
     },
     "public/js/09-hubs-and-architecture.js": {
-      "sha256": "5a4ca3eff2156f15bb64f9f41e1ecf0063ef74cd63b207c68581fde46a05bff9",
-      "size": 199174
+      "sha256": "b01c2227847fcad93c27f8ca1192332452a746d2c4132ad8cd9ae5bff0fa390f",
+      "size": 199194
     },
     "public/js/10-app-bootstrap.js": {
       "sha256": "97f27e76b933f6045d08a099a167c1b9b802eaff1e53f591d23b81f9c17e09a6",
@@ -58,8 +58,8 @@
       "size": 222030
     },
     "public/js/13-unified-ui-and-aliases.js": {
-      "sha256": "d325db56195faacea0dae2c017dec0bd322401ef44ceaaf2065b8509b81c10bf",
-      "size": 37931
+      "sha256": "870e3041617375b808e5582cc40b06a4e042f396ac9b926ba977bd6d350755f1",
+      "size": 38369
     },
     "public/js/14-illustrations.js": {
       "sha256": "aa39891bc6bf50732d843ad766c624293441f37083d7d32999c21c55fc8bcc16",
