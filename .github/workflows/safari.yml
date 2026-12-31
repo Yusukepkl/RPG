@@ -17,4 +17,4 @@ jobs:
       - run: npx vite build
       - run: npm i --no-save playwright@1 && npx playwright install --with-deps webkit chromium
       - name: Jogo montado abre no WebKit e no Chromium com todos os nomes globais
-        run: node scripts/test-safari-abertura.mjs dist
+        run: node scripts/abrir-no-safari.mjs dist
