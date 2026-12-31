@@ -2930,7 +2930,7 @@ const CREW_DUO_LINES = Object.freeze([
 ]);
 
 /**
- * Duelo de rua (UVP_COMBAT_RESOLVER, ADR 0026): um contra um, com as duas partes de acordo.
+ * Duelo de rua (UVP_COMBAT_RESOLVER, ADR 0027): um contra um, com as duas partes de acordo.
  * Quem chama é gente da ilha que não gosta do capitão (everyDays, pct, rankGap) ou o próprio capitão, no meio de uma luta (ask: a força
  * do convite, que vale em COMBAT_ROUND.needs). betrayPct: quem quebra a palavra quando está perdendo, por lado. settle: o que cada fim
  * muda; likes: o que o bando acha, por temperamento (positivo aproxima, negativo pesa).
@@ -2966,7 +2966,7 @@ const STREET_DUEL = freezeDeep({
 });
 
 /**
- * Navio contra navio (ADR 0026). Só existe com navio próprio em alto-mar: a cada rodada os canhões dos dois lados falam.
+ * Navio contra navio (ADR 0027). Só existe com navio próprio em alto-mar: a cada rodada os canhões dos dois lados falam.
  * foeHull: o que o casco inimigo aguenta; foeShot: o que ele tira por salva; ours: a nossa salva (base e por nível dos canhões), vezes o
  * estado deles; aimMult: o capitão que gasta a vez comandando os canhões; partMult: dano em velas e canhões, que são mais leves.
  * leak: casco fraco faz água por dia no mar, até o carpinteiro ou um conserto; patch: o que o carpinteiro remenda, em terra e no mar.
@@ -6874,6 +6874,108 @@ const ARC_PREP_ACTIONS = freezeDeep([
 const WORST_GENERATION_CANON = freezeDeep([
   { bankId: 'CAN-MONKEY-D-LUFFY', fromMilestone: 13 }, { bankId: 'CAN-RORONOA-ZORO', fromMilestone: 13 },
   { bankId: 'CAN-TRAFALGAR-LAW', fromMilestone: 14 }, { bankId: 'CAN-EUSTASS-KID', fromMilestone: 14 }
+]);
+
+/**
+ * Sagas sem fim (0.22.0): depois do arco 5, uma saga atrás da outra, sem limite. Cada saga tem começo,
+ * crise e desfecho, numa ilha do mesmo mar do bando, e acontece com ou sem ele: o mundo não espera.
+ * Dias em faixas [mínimo, máximo]; a semente da partida escolhe dentro delas. Com estas faixas, 20 sagas
+ * somam perto de um ano e meio de história.
+ */
+const SAGA_TUNING = freezeDeep({
+  /** Calma entre duas sagas (melhoria 31): descanso, notícias e o próximo gancho. */
+  calmDays: [5, 10],
+  /** Do gancho até a crise: o bando pode ir ou não. */
+  hookDays: [8, 14],
+  /** Da crise até o desfecho. */
+  crisisDays: [3, 6],
+  /** Uma saga nova não cai nas últimas ilhas de outras sagas. */
+  recentPlaces: 3,
+  /** Ilhas do mesmo mar, as mais perto do bando, que podem receber a saga. */
+  nearIslands: 10,
+  /** Sagas guardadas no save (as mais velhas saem; o códex da partida guarda todas). */
+  historyKept: 24
+});
+
+/**
+ * Moldes de saga. paths: peso pela fama do bando (ARC_PATHS); help e harm: atos (DEED_TYPES) feitos na
+ * ilha da saga, entre o gancho e o desfecho, que pesam a favor ou contra quem sofre; figure: quem está no
+ * centro (gerado pelo motor procedural). Textos com {ilha}, {figura} e {papel}. Ninguém aqui é escolhido,
+ * herdeiro ou profetizado: o que muda o fim é o que o bando faz, ou deixa de fazer.
+ */
+const SAGA_MOLDS = freezeDeep([
+  { id: 'tirano', label: 'O dono do cais', paths: { defensor: 3, temido: 1, negociante: 1, colaborador: 1, discreto: 1 },
+    figure: { kind: 'combatente', papel: 'quem manda no cais' },
+    help: ['libertar-ilha', 'salvamento', 'briga', 'vitoria-marinha'], harm: ['ataque-civis', 'entregar-procurado', 'saque-mercante'],
+    hook: '{figura}, {papel} de {ilha}, dobrou a taxa do porto e manda surrar quem não paga.',
+    crisis: 'Em {ilha}, a gente de {figura} começou a tomar os barcos de pesca como pagamento.',
+    ajudou: 'Em {ilha}, {figura} perdeu o cais, e os barcos voltaram para quem pesca.',
+    piorou: 'Em {ilha}, {figura} saiu mais forte do que entrou, e o porto lembra quem ajudou.',
+    semA: 'Em {ilha}, o povo tirou {figura} do cais sem ajuda de ninguém, e pagou caro por isso.',
+    semB: 'Em {ilha}, {figura} continua mandando no cais, agora com o dobro de capangas.' },
+  { id: 'cacada', label: 'O porto fechado', paths: { temido: 3, colaborador: 2, defensor: 1, discreto: 1 },
+    figure: { kind: 'combatente', papel: 'caçador de recompensa' },
+    help: ['avisar-procurado', 'briga', 'fuga-prisao', 'resgate-preso'], harm: ['entregar-procurado', 'contrato-cacador'],
+    hook: '{figura}, {papel}, fechou o porto de {ilha} atrás de um procurado que ninguém viu.',
+    crisis: 'Em {ilha}, {figura} começou a revistar casa por casa, e quem esconde alguém tem medo.',
+    ajudou: 'Em {ilha}, {figura} foi embora de mãos vazias, e o porto abriu de novo.',
+    piorou: 'Em {ilha}, {figura} levou o procurado e mais dois que estavam na mesma casa.',
+    semA: 'Em {ilha}, o procurado fugiu de barco à noite, e {figura} foi atrás dele.',
+    semB: 'Em {ilha}, {figura} achou o procurado, e o porto ficou três dias sem pescar.' },
+  { id: 'febre', label: 'A febre do porto', paths: { defensor: 2, negociante: 2, discreto: 1, colaborador: 1 },
+    figure: { kind: 'civil', papel: 'quem cuida dos doentes' },
+    help: ['salvamento', 'mercado-negro', 'libertar-ilha'], harm: ['ataque-civis', 'saque-mercante'],
+    hook: 'Uma febre corre em {ilha}, e {figura}, {papel}, diz que o remédio está preso num armazém trancado.',
+    crisis: 'Em {ilha}, a febre chegou às crianças, e o armazém continua trancado.',
+    ajudou: 'Em {ilha}, o remédio chegou a tempo, e {figura} anda pela orla sem dormir, mas sorrindo.',
+    piorou: 'Em {ilha}, a febre levou mais gente do que devia, e {figura} não quer ouvir falar de piratas.',
+    semA: 'Em {ilha}, {figura} arrombou o armazém sozinha com os vizinhos, e a febre recuou.',
+    semB: 'Em {ilha}, a febre passou sozinha, depois de levar uma rua inteira.' },
+  { id: 'disputa', label: 'Dois bandos, um porto', paths: { temido: 3, defensor: 1, negociante: 1, discreto: 1 },
+    figure: { kind: 'combatente', papel: 'capitão de um bando pequeno' },
+    help: ['briga', 'libertar-ilha', 'salvamento', 'vitoria-marinha'], harm: ['ataque-civis', 'saque-mercante'],
+    hook: 'Dois bandos disputam {ilha}, e {figura}, {papel}, quer o porto para si.',
+    crisis: 'Em {ilha}, os dois bandos já trocam tiros no cais, e as lojas fecharam.',
+    ajudou: 'Em {ilha}, os dois bandos saíram do porto, e o cais voltou a ter feira.',
+    piorou: 'Em {ilha}, {figura} ganhou o porto, e cobra pedágio de quem entra.',
+    semA: 'Em {ilha}, os dois bandos se cansaram um do outro e foram brigar em outro mar.',
+    semB: 'Em {ilha}, {figura} ficou com o porto, e o outro bando jurou voltar.' },
+  { id: 'ocupacao', label: 'A ilha ocupada', paths: { defensor: 2, temido: 2, discreto: 1, negociante: 1 },
+    figure: { kind: 'combatente', papel: 'oficial da Marinha' },
+    help: ['fuga-prisao', 'resgate-preso', 'vitoria-marinha', 'base-atacada', 'avisar-procurado'], harm: ['delatar-lacre', 'entregar-procurado'],
+    hook: 'A Marinha ocupou {ilha}, e {figura}, {papel}, prende quem fala alto no mercado.',
+    crisis: 'Em {ilha}, {figura} mandou levar os presos para um navio-prisão.',
+    ajudou: 'Em {ilha}, o navio-prisão partiu vazio, e {figura} pediu transferência.',
+    piorou: 'Em {ilha}, o navio-prisão partiu cheio, com gente que confiou no bando.',
+    semA: 'Em {ilha}, a Marinha foi embora depois de uma semana, levando só papéis.',
+    semB: 'Em {ilha}, o navio-prisão partiu cheio, e ninguém sabe para onde.' },
+  { id: 'naufragio', label: 'O casco nos recifes', paths: { defensor: 2, discreto: 2, negociante: 1, colaborador: 1 },
+    figure: { kind: 'civil', papel: 'mestre de um navio mercante' },
+    help: ['salvamento', 'feito-tripulante'], harm: ['saque-mercante', 'ataque-civis'],
+    hook: 'Um mercante bateu nos recifes perto de {ilha}, e {figura}, {papel}, procura quem ajude no resgate.',
+    crisis: 'Perto de {ilha}, o casco do mercante começou a ceder com gente dentro.',
+    ajudou: 'Perto de {ilha}, todo mundo saiu vivo do casco, e {figura} conta essa história em todo porto.',
+    piorou: 'Perto de {ilha}, o mercante foi saqueado antes de afundar, e {figura} lembra de cada rosto.',
+    semA: 'Perto de {ilha}, os pescadores tiraram quase todos do casco antes de ele afundar.',
+    semB: 'Perto de {ilha}, o casco afundou com metade da tripulação de {figura}.' },
+  { id: 'festa', label: 'A festa que ninguém quer perder', paths: { discreto: 3, defensor: 1, negociante: 1, colaborador: 1 },
+    figure: { kind: 'civil', papel: 'quem organiza a festa da ilha' },
+    help: ['briga', 'salvamento', 'feito-tripulante'], harm: ['ataque-civis', 'saque-mercante'],
+    hook: '{ilha} prepara a festa do ano, e {figura}, {papel}, teme a gente armada que chegou ao porto.',
+    crisis: 'Na véspera da festa de {ilha}, a gente armada fechou o mercado.',
+    ajudou: 'Em {ilha}, a festa aconteceu, e {figura} guardou um lugar na mesa para o bando.',
+    piorou: 'Em {ilha}, a festa acabou em incêndio, e {figura} sabe quem começou.',
+    semA: 'Em {ilha}, a festa aconteceu mais tarde, sem lanternas e sem música alta.',
+    semB: 'Em {ilha}, a festa não aconteceu neste ano, pela primeira vez em muito tempo.' },
+  { id: 'agiota', label: 'As dívidas compradas', paths: { negociante: 3, colaborador: 1, temido: 1, discreto: 1 },
+    figure: { kind: 'civil', papel: 'agiota do porto' },
+    help: ['libertar-ilha', 'briga', 'mercado-negro'], harm: ['ataque-civis', 'entregar-procurado'],
+    hook: '{figura}, {papel} de {ilha}, comprou as dívidas de meio porto e cobra juros que ninguém consegue pagar.',
+    crisis: 'Em {ilha}, {figura} começou a tomar as casas pelas dívidas.',
+    ajudou: 'Em {ilha}, os papéis de {figura} viraram cinza, e as casas ficaram com quem morava nelas.',
+    piorou: 'Em {ilha}, {figura} ficou com meia orla, e o bando é lembrado como quem ajudou a cobrar.',
+    semA: 'Em {ilha}, os devedores se juntaram e pararam de pagar, e {figura} foi embora.',
+    semB: 'Em {ilha}, {figura} ficou com as casas, e muita gente foi morar no cais.' }
 ]);
 
 /** Troca {campos} de um texto dos arcos. Campo sem valor vira vazio. */

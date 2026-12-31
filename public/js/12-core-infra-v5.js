@@ -288,6 +288,8 @@
     ARC_SEED_PLANTED: ev('UVP_ARCS', ['seed', 'arcId', 'day'], [], 'O diretor plantou uma semente do arco 5.'),
     ARC_COMPLETED: ev('UVP_ARCS', ['arcId', 'day'], [], 'Um arco (2 a 5) fechou.'),
     ARC5_MILESTONE: ev('UVP_ARCS', ['id', 'day'], [], 'Marco do arco 5 cumprido (C1 a C8).'),
+    SAGA_STARTED: ev('UVP_ARCS', ['n', 'moldId', 'code', 'day'], [], 'Uma saga nova começou depois do arco 5 (gancho numa ilha do mesmo mar).'),
+    SAGA_ENDED: ev('UVP_ARCS', ['n', 'moldId', 'code', 'ending', 'day'], [], 'Uma saga chegou ao desfecho, com o bando ou sem ele.'),
     CATASTROPHE_TRIGGERED: ev('UVP_ARCS', ['type', 'code', 'region', 'day', 'saved', 'lost'], [], 'A catástrofe do arco 5 aconteceu.'),
     SUPERNOVA_DECLARED: ev('UVP_ARCS', ['crewId', 'members', 'nickname', 'day'], [], 'O bando do jogador entrou na Pior Geração.'),
     CREW_MEMBER_CAPTURED: ev('UVP_ARCS', ['memberId', 'name', 'code', 'day'], [], 'Um tripulante foi levado pela Marinha na fuga.'),
@@ -3431,7 +3433,21 @@
     window.UVP_EVENT_BUS.on('ISLAND_DESTROYED', (ev) => uvpRunListenerTx('Procedural: ilha destruída', ['UVP_PROCEDURAL_ENGINE'], () => onProcIslandDestroyed(ev)), { engine: 'UVP_PROCEDURAL_ENGINE' });
   }
 
+  /**
+   * Quem fica no centro de uma saga (0.22.0): um perfil de pessoa da ilha, sem gravar encontro nem presença.
+   * Função pura pela semente: a mesma saga sempre traz a mesma figura. O bando só conhece quem encontrar.
+   * @param {{seed: string, place: (object|string), culture?: string, kind?: ('civil'|'combatente'), avoidName?: string}} opts
+   * @returns {{ok: boolean, name?: string, kind?: string, culture?: string, reason?: string}}
+   */
+  function generateSagaFigure(opts) {
+    const o = opts || {};
+    if (typeof rollProceduralNpc !== 'function') return { ok: false, reason: 'Banco de NPCs indisponível.' };
+    const npc = rollProceduralNpc(makePrng('saga|' + String(o.seed || '')), { place: o.place || 'Mar do Leste', culture: o.culture, forceKind: o.kind === 'civil' ? 'civil' : 'combatente', ageGroup: 'adulto', avoidName: o.avoidName });
+    return npc && npc.name ? { ok: true, name: npc.name, kind: npc.kind, culture: npc.culture } : { ok: false, reason: 'Ninguém foi gerado.' };
+  }
+
   window.UVP_PROCEDURAL_ENGINE = Object.freeze({
+    generateSagaFigure,
     version: '7.0.0',
     ensureState: ensureProceduralState,
     getContextSnapshot: getProceduralContextSnapshot,

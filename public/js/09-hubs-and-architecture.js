@@ -2607,7 +2607,7 @@
                 '<div class="text-[11px] text-amber-200"><strong>Desfecho:</strong> ' + esc(sc.outcome) + '</div>' +
               '</div>';
             }).join('') + '</div>' + (list.length > 60 ? '<p class="uvp-hub-meta mt-3">Mostrando as 60 mais recentes de ' + list.length + '. Use a busca para achar as outras.</p>' : '')
-          : '<div class="py-8 text-center text-xs text-slate-400">' + (ui.sceneQ || ui.sceneMarked ? 'Nenhuma cena com esse filtro.' : 'Nenhuma cena vivida ainda. Cada cena da aba Jogar fica guardada aqui.') + '</div>');
+          : '<div class="py-8 text-center text-xs text-slate-400">' + (ui.sceneQ || ui.sceneMarked ? 'Nenhuma cena com esse filtro.' : 'Nenhuma cena vivida ainda. Cada cena da Aventura fica guardada aqui.') + '</div>');
     }
 
     if (ui.cat === 'favorites') {

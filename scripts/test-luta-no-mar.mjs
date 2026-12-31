@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Luta no mundo e no mar (ADR 0026): confiança, dupla, duelo, navio na luta, derrotados, saque, suprimentos e rotas.
+// Luta no mundo e no mar (ADR 0027): confiança, dupla, duelo, navio na luta, derrotados, saque, suprimentos e rotas.
 // LM_ONLY=ID[,ID] roda só esses testes. LM_SHOTS=pasta grava as telas (LM-27).
 import fs from 'node:fs';
 import path from 'node:path';

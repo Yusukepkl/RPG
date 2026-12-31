@@ -9,7 +9,7 @@ falta em `COMBAT_ROUND.crew`); as contas ficam em `public/js/11`, dentro da roda
 `combat.fight`, `combat.duelo`, `combat.beaten`, `combat.spoils` e `voyage.active`, e é todo opcional. As escolhas fora da luta saem por
 `portOffers`/`portAct`, que a cena já mostra; as de dentro da luta saem no cartão da luta em `08`.
 
-**Regras em:** `design/gdd/luta-no-mundo-e-no-mar.md` e `docs/architecture/adr-0026-luta-no-mundo-e-no-mar.md`.
+**Regras em:** `design/gdd/luta-no-mundo-e-no-mar.md` e `docs/architecture/adr-0027-luta-no-mundo-e-no-mar.md`.
 
 ## Restrições
 

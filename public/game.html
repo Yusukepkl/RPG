@@ -1318,6 +1318,28 @@ html body button[class*="bg-amber-500/"], html body button[class*="bg-violet-500
 }
 html body .pill { border-radius: 999px; font-weight: 800; }
 
+/* Mapa: carta do mar, mares em botões e a gaveta da ilha com Zarpar (cara nova, 31/12). */
+html body .uvp-map.card { display: flex; flex-direction: column; gap: 0.75rem; background: transparent; box-shadow: none; padding: 0; }
+html body .uvp-map-head { display: flex; flex-direction: column; gap: 0.125rem; padding: 0 0.25rem; }
+html body .uvp-map-title { font-family: var(--cv-font-game); font-size: 1.75rem; line-height: 1.1; color: var(--cv-text); margin: 0; }
+html body .uvp-map-sub { font-size: 0.875rem; font-weight: 700; color: var(--cv-muted); margin: 0; }
+html body .uvp-map-sub strong { color: var(--cv-sun); }
+html body .uvp-map-chart { position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 4px 0 var(--cv-edge); background: #0F5D8C; }
+html body .uvp-map-chart svg text { pointer-events: none; }
+html body .uvp-map-fog { position: absolute; left: 0.75rem; bottom: 0.5rem; margin: 0; font-size: 0.75rem; font-weight: 800; color: #CFE3F2; text-shadow: 0 1px 0 #08223A; }
+html body .uvp-map-seas, html body .uvp-map-marks { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+html body .uvp-sea-chip { min-height: 2.75rem; padding: 0 1rem; border-radius: 999px; border: 0; background: var(--cv-raised); color: var(--cv-text); font-weight: 800; font-size: 0.875rem; box-shadow: 0 3px 0 var(--cv-edge); }
+html body .uvp-sea-chip.is-on { background: var(--cv-paper); color: #08223A; }
+html body .uvp-sea-chip:active, html body .uvp-btn-line:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--cv-edge); }
+html body .uvp-map-drawer { display: flex; flex-direction: column; gap: 0.75rem; padding: 1rem; border-radius: 24px; background: var(--cv-surface); box-shadow: 0 4px 0 var(--cv-edge); font-size: 0.875rem; color: var(--cv-text); }
+html body .uvp-map-region { gap: 0.375rem; }
+html body .uvp-map-grip { align-self: center; width: 2.5rem; height: 0.3125rem; border-radius: 999px; background: var(--cv-line); }
+html body .uvp-map-isle { font-family: var(--cv-font-game); font-size: 1.5rem; line-height: 1.15; margin: 0; color: var(--cv-text); }
+html body .uvp-map-note { margin: 0; color: var(--cv-muted); font-size: 0.8125rem; }
+html body .uvp-map-dest { display: flex; flex-direction: column; gap: 0.375rem; font-size: 0.8125rem; font-weight: 800; color: var(--cv-muted); }
+html body .uvp-map-dest select { width: 100%; min-height: 3rem; padding: 0 2.5rem 0 0.875rem; -webkit-appearance: none; appearance: none; background: var(--cv-deep) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23FFC23A' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 0.875rem center; color: var(--cv-text); }
+html body .uvp-map [data-route] { border-radius: 14px; }
+
 /* Campos */
 html body .uvp-input,
 html body input[type="text"], html body input[type="number"], html body input[type="search"], html body textarea, html body select {
@@ -1325,6 +1347,8 @@ html body input[type="text"], html body input[type="number"], html body input[ty
   font-family: var(--cv-font-ui);
 }
 html body .uvp-input { width: 100%; padding: 0.75rem 0.875rem; font-size: 1rem; }
+html body select { -webkit-appearance: none; appearance: none; padding-right: 2.25rem; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23FFC23A' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 0.75rem center; }
+html body select option { background: #0B2540; color: #F4F8FB; }
 html body .uvp-input-short { max-width: 9rem; }
 html body input:focus, html body select:focus, html body textarea:focus { border-color: var(--cv-tide); box-shadow: 0 0 0 3px rgba(31, 199, 193, 0.22); }
 
@@ -1408,7 +1432,13 @@ html body #modal-title { font-family: var(--cv-font-game); font-weight: 400; col
 .uvp-hero { position: relative; overflow: hidden; min-height: 11rem; display: flex; flex-direction: column; justify-content: flex-end; padding: 0; background: #0F5D8C; }
 .uvp-hero .uvp-hero-img, .uvp-hero > img.uvp-hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 1; }
 .uvp-hero-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6, 26, 45, 0.15) 0%, rgba(6, 26, 45, 0.25) 45%, rgba(6, 26, 45, 0.92) 100%); }
-.uvp-hero-stats { position: absolute; top: 0.75rem; left: 0.75rem; right: 0.75rem; display: flex; flex-wrap: wrap; gap: 0.375rem; justify-content: flex-end; }
+.uvp-hero-top { position: absolute; top: 0.75rem; left: 0.75rem; right: 0.75rem; display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem; }
+.uvp-hero-captain { display: flex; align-items: center; gap: 0.5rem; padding: 0.25rem 0.75rem 0.25rem 0.25rem; border-radius: 999px; background: rgba(6, 26, 45, 0.82); min-width: 0; }
+html body .uvp-captain-badge.uvp-captain-badge-sm { width: 2.25rem; height: 2.25rem; font-size: 1.125rem; box-shadow: 0 2px 0 var(--cv-sun-edge); }
+.uvp-hero-captain-name { display: block; font-weight: 900; font-size: 0.875rem; line-height: 1.1; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 9rem; }
+.uvp-hero-captain-bounty { display: block; font-size: 0.75rem; font-weight: 800; color: var(--cv-sun); }
+.uvp-hero-stats { display: flex; flex-wrap: wrap; gap: 0.375rem; justify-content: flex-end; }
+html body .uvp-play-more > summary { padding: 0.875rem 1rem; border-radius: 16px; background: var(--cv-surface); }
 .uvp-stat {
   display: inline-flex; align-items: center; gap: 0.375rem; padding: 0.3rem 0.7rem; border-radius: 999px;
   background: rgba(6, 26, 45, 0.82); color: var(--cv-muted); font-size: 0.75rem; font-weight: 800;
@@ -1557,6 +1587,14 @@ html body .uvp-crew-card.is-captain, html body .uvp-crew-card.is-on { border-col
 .uvp-crew-role { font-size: 0.75rem; font-weight: 800; color: var(--cv-sun); }
 .uvp-crew-bond { font-size: 0.75rem; font-weight: 700; color: var(--cv-muted); }
 #tab-tripulacao > .space-y-4 > * + * { margin-top: 0.875rem; }
+html body .uvp-crew-vacancy { background: transparent; border: 3px dashed var(--cv-line); box-shadow: none; justify-content: center; min-height: 9.5rem; }
+html body .uvp-crew-vacancy.is-on { border-style: solid; border-color: var(--cv-tide); }
+.uvp-crew-vacancy-face { width: 4.5rem; height: 4.5rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: var(--cv-deep); color: var(--cv-muted); }
+.uvp-crew-vacancy-face svg { width: 1.75rem; height: 1.75rem; }
+.uvp-crew-vacancy-more .uvp-crew-name { font-family: var(--cv-font-game); font-size: 1.75rem; font-weight: 400; }
+.uvp-crew-naming > summary { list-style: none; cursor: pointer; width: max-content; }
+.uvp-crew-naming > summary::-webkit-details-marker { display: none; }
+.uvp-crew-naming-body { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.75rem; }
 
 /* Capitão: ficha no alto e cada poder com o próximo passo. */
 .uvp-captain-head { display: flex; align-items: center; gap: 0.875rem; }
@@ -1565,6 +1603,8 @@ html body .uvp-crew-card.is-captain, html body .uvp-crew-card.is-on { border-col
 .uvp-captain-power { padding: 0.75rem 0.875rem; border-radius: 16px; background: var(--cv-deep); }
 .uvp-captain-power-name { font-weight: 900; font-size: 0.9375rem; }
 .uvp-captain-power-stage { font-size: 0.8125rem; font-weight: 800; color: var(--cv-tide); }
+html body .uvp-power-book { margin-top: 0.875rem; }
+.uvp-power-book-body { padding-top: 0.75rem; }
 .uvp-captain-power-next { font-size: 0.8125rem; color: var(--cv-muted); margin-top: 0.25rem; line-height: 1.4; }
 html body .card.uvp-captain { padding: 1.125rem 1rem; }
 html body .uvp-pwr-header h2 { font-family: var(--cv-font-game); font-weight: 400; color: var(--cv-text); }
