@@ -104,7 +104,7 @@ Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-d
 | Personagem | Classe/Subclasse | Afinidade / Fruta | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
 | Félix Palheta | Capitão/Carismático | Paramecia (est. 2) | C | East Blue | Palhaço pirata que domina vilas costeiras. |
-| Kuro | Combatente/Lutador | — | C | East Blue | Ex-pirata disfarçado de mordomo planejando um golpe. |
+| Osvaldo Pena | Combatente/Lutador | — | C | East Blue | Ex-pirata disfarçado de mordomo planejando um golpe. |
 | Baltazar Ferro | Capitão/Brutamontes | — | C | East Blue | Frota grande, coragem pequena; armado até os dentes. |
 | Ramiro Salema | Capitão/Brutamontes | — (homem-peixe) | B | East Blue (topo) | Homem-peixe tirano de uma ilha do East Blue. |
 | Berenice Lacerda | Combatente/Espadachim | Haki (est. 1) | C | Grand Line (entrada) | Sargento que caça espadas famosas das mãos erradas. |

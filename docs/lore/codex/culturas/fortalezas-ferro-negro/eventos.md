@@ -6,7 +6,7 @@
 - Dois eventos regionais no **Portal do Inferno** e no **Inferno**, envolvendo a **Ordem dos Guardiões da Cinza** e fuga de apóstolos.
 - Um evento raro no **South Blue** movido por ferida grave e sobrevivência noturna, sem busca por objeto nem resgate grátis.
 - Metade dos eventos funciona só com gente original; os demais usam figuras da cultura dentro da região-base certa.
-- Nenhum evento repete Zodd à deriva no North Blue, entrega o segredo de Vítor Alcântara, usa marcos do Chapéu de Palha ou segredos dos arcos 2 a 5.
+- Nenhum evento repete Tauro à deriva no North Blue, entrega o segredo de Vítor Alcântara, usa marcos do Chapéu de Palha ou segredos dos arcos 2 a 5.
 - O capitão descobre cada situação por encontro no cais, boato de quartel ou aviso vindo da Fenda Rubra.
 - Todo evento abre três caminhos com risco e preço concretos, sem escolher pela tripulação.
 - Ajudar, atrapalhar ou ignorar muda acesso a aço pesado, segurança no Portal, moral de vilas mineradoras e manchetes.

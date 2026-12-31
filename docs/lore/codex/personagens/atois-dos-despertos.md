@@ -23,7 +23,7 @@
 - Todos os pedidos são opcionais: ignorar não trava nada, mas cobra atraso, medo ou prejuízo real.
 - Blocos de até 150 palavras feitos para a IA narradora povoar atóis e refúgios com rostos humanos.
 
-## CAN-JUBILEU — Jubileu
+## CAN-JUBILEU — Jussara Lima
 `obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Lutador · estágio: 1 · rank: D · região: East Blue · coleção: NPC_BANK · raça: ATO-RAC-01`
 **Papel:** Garota de rua que solta faíscas coloridas.
 **Aparência:** Humana jovem e miúda de pele clara bronzeada de rua, cabelo preto curto e desarrumado atrás das orelhas, jaqueta leve de algodão azul-claro sobre camiseta cinza fechada, calção escuro de brim até o joelho, sandália de tira gasta e bolsa de pano cruzada no peito cheia de miudezas do cais.
@@ -36,7 +36,7 @@ Rank: D · Região: East Blue · Papel: Garota de rua que solta faíscas colorid
 **Trato:** Desconhecido: desconfiada e falante. Aliado: anima o grupo. Inimigo: cega com clarão e corre.
 - "Ei, relaxa, é só faísca de mão e não vai botar fogo no seu barquinho. Tem fruta fresca aí?"
 - "Se vier com papo de captura, vai sair daqui enxergando estrelinha até amanhã!"
-<!-- dados: {"_col":"NPC_BANK","_ord":136,"id":"CAN-JUBILEU","name":"Jubileu","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":1,"rank":"D","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":136,"id":"CAN-JUBILEU","name":"Jussara Lima","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":1,"rank":"D","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
 
 ## CAN-KITTY-PRYDE — Catarina Prado
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: ATO-RAC-01`
@@ -52,7 +52,7 @@ Rank: B · Região: Grand Line · Papel: Batedora ágil; atravessa tábuas, trav
 - "Nem tenta segurar meu punho. Você fecha os dedos no ar e beija as tábuas do convés."
 <!-- dados: {"_col":"NPC_BANK","_ord":137,"id":"CAN-KITTY-PRYDE","name":"Catarina Prado","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"Atravessa paredes e cascos de navio.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","vigia"]} -->
 
-## CAN-HOMEM-DE-GELO-BOBBY-DRAKE — Homem de Gelo (Bobby Drake)
+## CAN-HOMEM-DE-GELO-BOBBY-DRAKE — Bruno Geada
 `obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Duelista · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: ATO-RAC-02`
 **Papel:** Brincalhão que congela pontes sobre o mar.
 **Aparência:** Nacarado de estatura média e sorriso largo, pele clara azulada com escamas finas de nácar brilhando nos antebraços e nas têmporas, cabelo castanho-claro bagunçado de vento, camisa de linho branco aberta no colarinho sob jaqueta cinza sem forro, calça de lona dobrada na canela e sapatos de sola de corda gastos.
@@ -65,7 +65,7 @@ Rank: B · Região: Grand Line · Papel: Brincalhão que congela pontes sobre o 
 **Trato:** Desconhecido: quebra o gelo rindo. Aliado: cobre a fuga com pontes. Inimigo: esfria o convés inteiro.
 - "Esquenta a cabeça não, capitão! Se o cais quebrou, eu faço uma ponte nova em cinco segundos."
 - "Calma aí, amigo, você está nervoso demais. Um banho gelado resolve essa pressa rapidinho."
-<!-- dados: {"_col":"NPC_BANK","_ord":138,"id":"CAN-HOMEM-DE-GELO-BOBBY-DRAKE","name":"Homem de Gelo (Bobby Drake)","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":138,"id":"CAN-HOMEM-DE-GELO-BOBBY-DRAKE","name":"Bruno Geada","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-CICLOPE-SCOTT-SUMMERS — Arnaldo Bastos
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: ATO-RAC-01`
@@ -81,7 +81,7 @@ Rank: A · Região: Grand Line · Papel: Comandante de campo; dispara pulsos cla
 - "Não me faz destravar a luva dentro deste trapiche, chefe. Recolhe sua gente pro bote e ninguém sai chamuscado."
 <!-- dados: {"_col":"NPC_BANK","_ord":139,"id":"CAN-CICLOPE-SCOTT-SUMMERS","name":"Arnaldo Bastos","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Líder de campo; nunca tira o visor.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
 
-## CAN-VAMPIRA-ROGUE — Vampira (Rogue)
+## CAN-VAMPIRA-ROGUE — Rosana Vidal
 `obra: X-Men / Marvel · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: ATO-RAC-01`
 **Papel:** Absorve poder e memória pelo toque; vive de luvas.
 **Aparência:** Humana alta de ombros fortes e pele morena clara, cabelo castanho crespo amarrado com lenço de algodão mostarda para não cair no rosto, camisa de manga comprida cinza-escura de punho fechado, luvas grossas de couro marrom que sobem até o antebraço, jaqueta curta de lona crua e botas gastas de couro oleado.
@@ -94,7 +94,7 @@ Rank: A · Região: Grand Line · Papel: Absorve poder e memória pelo toque; vi
 **Trato:** Desconhecido: simpática mas mantém distância. Aliado: segura a linha de frente. Inimigo: aviso direto antes do soco.
 - "Fica a um passo de distância, querido, que eu não quero carregar suas lembranças de graça."
 - "Você bate forte, mas eu aguento bem mais. Quer testar ou prefere deixar a rua livre?"
-<!-- dados: {"_col":"NPC_BANK","_ord":140,"id":"CAN-VAMPIRA-ROGUE","name":"Vampira (Rogue)","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":140,"id":"CAN-VAMPIRA-ROGUE","name":"Rosana Vidal","aliases":[],"gender":"f","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-NOTURNO-KURT-WAGNER — Benito Salgado
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: ATO-RAC-06`
@@ -166,7 +166,7 @@ Rank: A · Região: Grand Line · Papel: Caçador bruto de docas, velha pedra no
 **Trato:** Desconhecido: mede se foge ou encara. Aliado: morde até a mão que paga o frete. Inimigo: avança pra partir o casco.
 - "Sua gente cheira a sabão barato e pouca porrada. Vai escolher quem abre o baile ou decido eu?"
 - "Corre logo pro bote, capitão. Perseguir quem cai no primeiro soco estraga a graça da noite."
-<!-- dados: {"_col":"NPC_BANK","_ord":145,"id":"CAN-DENTES-DE-SABRE","name":"Gerson Valadares","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Caçador selvagem, rival de Logan.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":145,"id":"CAN-DENTES-DE-SABRE","name":"Gerson Valadares","aliases":[],"gender":"m","origin":"Canônico","universe":"X-Men / Marvel","culture":"Atóis dos Despertos (X-Men / Marvel)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"fator_mutante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Caçador selvagem, rival de Bento Arruda.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
 
 ## CAN-TEMPESTADE-ORORO — Iara Fontes
 `original: sim · cultura: Atóis dos Despertos (X-Men / Marvel) · tipo: combatente · classe: Navegador/Meteorologista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: ATO-RAC-02`
@@ -555,7 +555,7 @@ ID: a definir; 46 anos; Lavadeira de uniformes; Atol do Ferro Vivo (Novo Mundo);
 **Voz:** Voz leve e animada de cantora de taverna que transforma noite pesada de cais em risada rápida e pista cheia.
 **Gesto:** Bate um ritmo curto no tampo do balcão e solta um lampejo claro na ponta dos dedos sem queimar o pano.
 **Objetivo:** Fazer o povo do porto enxergar despertos como vizinhos comuns de boa música, em vez de bicho de boato.
-**Laços:** Jubileu e Arnaldo Bastos.
+**Laços:** Jussara Lima e Arnaldo Bastos.
 **Aparência:** Mulher jovem de pele negra dourada e sorriso aberto, cabelos trançados curtos com argolinha de latão, blusa mostarda sob colete de brim desbotado, saia rodada de algodão escuro e botinas curtas de couro marrom em cais com lanternas.
 **Raça:** Humano dos Atóis
 **Fonte:** criação do jogo

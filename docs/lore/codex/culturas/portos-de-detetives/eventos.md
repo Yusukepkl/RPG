@@ -43,16 +43,16 @@
 ## Local 3 — O baile das dívidas lavadas
 **Escopo:** Local · **Região:** West Blue (Ilha do Gasômetro) · **Faixa de rank:** E–B.
 
-**Envolvidos:** **Gastão Borba** (civil, cercado por capangas rank C) promove uma festa beneficente cheia de música e champanhe que, nos fundos, serve para cobrar dívidas dobradas de marinheiros endividados. **Jim Gordon** (rank C) tenta reunir provas no salão sem apoio da guarda comprada do porto.
+**Envolvidos:** **Gastão Borba** (civil, cercado por capangas rank C) promove uma festa beneficente cheia de música e champanhe que, nos fundos, serve para cobrar dívidas dobradas de marinheiros endividados. **Gaspar Godinho** (rank C) tenta reunir provas no salão sem apoio da guarda comprada do porto.
 
 **Como chega ao capitão:** Convite distribuído no cais prometendo jantar grátis a capitães visitantes, acompanhado de boato baixo de que quem entra devendo sai assinando o próprio barco.
 
 **Três caminhos:**
-- **Entrar no baile e copiar o livro de dívidas para Jim Gordon:** risco de ser flagrado pelos seguranças no corredor dos fundos; preço em luta apertada e banimento dos clubes do Pinguim.
+- **Entrar no baile e copiar o livro de dívidas para Gaspar Godinho:** risco de ser flagrado pelos seguranças no corredor dos fundos; preço em luta apertada e banimento dos clubes do Gastão Borba.
 - **Avisar os marinheiros endividados na porta para não assinarem nada:** risco de os capangas cercarem o cais na saída; preço em atrito aberto com o cartel, mas várias famílias salvas.
-- **Aproveitar o jantar e fechar negócio limpo de carga com o clube:** risco de Gordon marcar o navio como suspeito nas revistas do West Blue; preço em lucro rápido com má fama entre vigias.
+- **Aproveitar o jantar e fechar negócio limpo de carga com o clube:** risco de Godinho marcar o navio como suspeito nas revistas do West Blue; preço em lucro rápido com má fama entre vigias.
 
-**Consequências:** Ajudar desmonta a fraude, fortalece a lei honesta no porto e alivia taxas abusivas. Atrapalhar entrega três barcos de pescadores ao Pinguim e encarece fretes no Gasômetro. Ignorar deixa a festa acabar em brindes, com metade dos marinheiros presos em contrato.
+**Consequências:** Ajudar desmonta a fraude, fortalece a lei honesta no porto e alivia taxas abusivas. Atrapalhar entrega três barcos de pescadores ao Gastão Borba e encarece fretes no Gasômetro. Ignorar deixa a festa acabar em brindes, com metade dos marinheiros presos em contrato.
 
 ## Regional 1 — A fuga do corretor de seguros
 **Escopo:** Regional · **Região:** Grand Line — Paraíso (rotas de portos comerciais) · **Faixa de rank:** B–S.

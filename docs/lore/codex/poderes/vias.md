@@ -1168,7 +1168,7 @@
 `original: sim · sistema: fator_mutante · cultura: Atóis dos Despertos (X-Men / Marvel) · raridade: incomum · coleção: DESPERTOS_VIAS`
 **Resumo:** Troca o aperto interno por feixe direto da vista, estalo luminoso na palma ou pacote carregado que explode ao bater.
 **Limite:** Pede freio disciplinado no dia a dia e acessório de retenção como óculos de quartzo escuro.
-**Quem usa:** Arnaldo Bastos, Murilo Bastos, Caetano Duarte, Jubileu e Mirela Salles.
+**Quem usa:** Arnaldo Bastos, Murilo Bastos, Caetano Duarte, Jussara Lima e Mirela Salles.
 **Fonte:** criação do jogo
 
 ## ATO-VIA-fases-e-teleporte — Pulo Curto e Troca de Rosto

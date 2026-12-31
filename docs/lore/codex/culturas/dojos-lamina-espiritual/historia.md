@@ -59,6 +59,6 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Hoje as divisões treinam recrutas mais cedo e escutam melhor os bairros pobres de Rukongai.
 **Guerras e viradas:** Patrulhas dividem informações com curandeiros e portuários para evitar novas rupturas na neblina.
 **Quedas e cicatrizes:** Ainda persistem boatos inquietantes sobre sinos batendo sozinhos perto dos Portões do Inferno.
-**Figuras marcantes:** Kotaro Maeda, Rukia Kuchiki, Riku Narita e Hayato Iwata.
+**Figuras marcantes:** Kotaro Maeda, Sayuri Kanzaki, Riku Narita e Hayato Iwata.
 **Legado hoje:** Uma tradição que aprende a proteger o mar vivo em vez de só vigiar muros.
 **Fonte:** bleach.fandom.com/wiki/Treze Lanternas da Muralha_13

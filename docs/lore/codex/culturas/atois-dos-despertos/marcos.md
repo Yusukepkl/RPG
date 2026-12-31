@@ -13,30 +13,30 @@
 - Blocos de até 300 palavras prontos para consulta rápida da IA narradora em campanha.
 
 ## Marco 1 — A lei do registro nos cais
-**Região:** East Blue (Atol da Maré Rasa e portos vizinhos) · **Faixa de rank:** E–C · **Envolvidos:** **Jubileu** (D), famílias de despertos, fiscais da **Marinha** e caçadores contratados (`ANT-03`, operando por agentes rank C).
+**Região:** East Blue (Atol da Maré Rasa e portos vizinhos) · **Faixa de rank:** E–C · **Envolvidos:** **Jussara Lima** (D), famílias de despertos, fiscais da **Marinha** e caçadores contratados (`ANT-03`, operando por agentes rank C).
 **Antes no mundo:** Início da campanha; um decreto portuário passa a exigir ficha pública de qualquer jovem com sinal do Gene-X no East Blue.
 **Sinais antes:** *Boato:* dizem que navios cinzentos estão pagando recompensa por quem apontar vizinho "diferente". *Manchete:* "PORTOS DO EAST BLUE ABREM CADASTRO DE DESPERTOS". *No porto:* cartazes com lista de sintomas cobrem os muros das capitanias.
-**Sem o capitão:** Jubileu ajuda três famílias a fugir de barco durante a madrugada antes da batida dos caçadores; o cadastro passa a valer nos portos maiores, empurrando jovens rumo à Grand Line.
+**Sem o capitão:** Jussara Lima ajuda três famílias a fugir de barco durante a madrugada antes da batida dos caçadores; o cadastro passa a valer nos portos maiores, empurrando jovens rumo à Grand Line.
 **Outros 2 desfechos:** (1) A população local rasga os editais e barra os caçadores no cais, mantendo o atol livre; (2) os caçadores capturam metade dos fugitivos, elevando o pânico nos quatro Blues.
 **Entradas e preços:** *Ajudar:* esconder famílias no porão até sair da baía, arriscando revista da Marinha. *Atrapalhar:* vender informações aos caçadores por moedas, ganhando ódio do Refúgio. *Lucrar:* cobrar passagem secreta cara, perdendo respeito nos atóis. *Assistir:* navegar observando o aumento das batidas.
 **O que muda depois:** O fluxo de jovens rumo ao Refúgio cresce; caçadores de despertos viram presença constante nos cais.
 
 ## Marco 2 — Os navios-sentinelas de ferro
-**Região:** Grand Line — Paraíso (rotas ao redor do Refúgio de Raiz-Dura, `LOC-008`) · **Faixa de rank:** B–S · **Envolvidos:** **Ciclope** (A), **Tempestade** (S), **Catarina Prado** (B), **Olegário Bicalho** (A), **Davi Cardoso** (`NPC-013`, Abrigo Verde `ORG-006`) e engenheiros ligados à **Polícia Secreta do Governo** usando projetos roubados das **Oficinas da Troca**.
+**Região:** Grand Line — Paraíso (rotas ao redor do Refúgio de Raiz-Dura, `LOC-008`) · **Faixa de rank:** B–S · **Envolvidos:** **Arnaldo Bastos** (A), **Tempestade** (S), **Catarina Prado** (B), **Olegário Bicalho** (A), **Davi Cardoso** (`NPC-013`, Abrigo Verde `ORG-006`) e engenheiros ligados à **Polícia Secreta do Governo** usando projetos roubados das **Oficinas da Troca**.
 **Antes no mundo:** Marco 1 concluído; o Governo lança três navios blindados equipados com arpões e redes de contenção voltados a capturar despertos no mar.
 **Sinais antes:** *Boato:* cascos altos sem bandeira comum andam interceptando barcos de pesca procurando jovens. *Manchete:* "FROTA DE CONTENÇÃO PATRULHA ATÓIS DA GRAND LINE". *No porto:* oficinas recebem encomendas urgentes de correntes não-magnéticas.
-**Sem o capitão:** Catarina Prado atravessa o casco principal para soltar os presos enquanto Ciclope e Tempestade afundam dois navios-sentinelas; o terceiro recua ferido e o Refúgio ganha fôlego.
+**Sem o capitão:** Catarina Prado atravessa o casco principal para soltar os presos enquanto Arnaldo Bastos e Tempestade afundam dois navios-sentinelas; o terceiro recua ferido e o Refúgio ganha fôlego.
 **Outros 2 desfechos:** (1) A frota bloqueia Raiz-Dura por semanas, cortando suprimentos do Abrigo Verde; (2) os três navios são capturados intactos e desmontados, atrasando o programa do Governo.
-**Entradas e preços:** *Ajudar:* cortar os cabos dos arpões e receber resgatados a bordo, pagando casco furado. *Atrapalhar:* guiar um navio-sentinela até o atol, virando inimigo jurado de Ciclope. *Lucrar:* resgatar peças metálicas dos cascos afundados, atraindo a Polícia Secreta do Governo. *Assistir:* evitar o setor até a fumaça baixar.
+**Entradas e preços:** *Ajudar:* cortar os cabos dos arpões e receber resgatados a bordo, pagando casco furado. *Atrapalhar:* guiar um navio-sentinela até o atol, virando inimigo jurado de Arnaldo Bastos. *Lucrar:* resgatar peças metálicas dos cascos afundados, atraindo a Polícia Secreta do Governo. *Assistir:* evitar o setor até a fumaça baixar.
 **O que muda depois:** O Abrigo Verde reforça defesas marítimas; a Polícia Secreta do Governo passa a vigiar inventores independentes.
 
 ## Marco 3 — O cerco do Refúgio de Raiz-Dura
-**Região:** Grand Line — Paraíso (Refúgio de Raiz-Dura, `LOC-008`) · **Faixa de rank:** B–S · **Envolvidos:** **Bento Arruda** (S), **Vampira** (A), **Noturno** (A), **Homem de Gelo** (B), **Caetano Duarte** (A), **Mística** (A) e **Gerson Valadares** (A).
+**Região:** Grand Line — Paraíso (Refúgio de Raiz-Dura, `LOC-008`) · **Faixa de rank:** B–S · **Envolvidos:** **Bento Arruda** (S), **Rosana** (A), **Noturno** (A), **Bruno Geada** (B), **Caetano Duarte** (A), **Mística** (A) e **Gerson Valadares** (A).
 **Antes no mundo:** Marco 2 resolvido; aproveitando o desgaste do ataque naval, a Irmandade infiltra Mística e Gerson Valadares para recrutar alunos irritados à força.
 **Sinais antes:** *Boato:* dizem que um rosto conhecido no Refúgio estava em dois lugares ao mesmo tempo. *Manchete:* "DISPUTA ENTRE DESPERTOS INCENDEIA CAIS DE RAIZ-DURA". *No porto:* panfletos chamando o Refúgio de "gaiola mansa" aparecem sob portas de estalagens.
-**Sem o capitão:** Logan segura Gerson Valadares na praia enquanto Vampira e Noturno protegem os dormitórios; Mística foge levando cinco jovens convencidos a se juntar à Irmandade.
+**Sem o capitão:** Bento Arruda segura Gerson Valadares na praia enquanto Rosana e Noturno protegem os dormitórios; Mística foge levando cinco jovens convencidos a se juntar à Irmandade.
 **Outros 2 desfechos:** (1) A infiltração é descoberta cedo e nenhum jovem parte com a Irmandade; (2) o choque destrói o cais do Refúgio, forçando mudança temporária para ilhas vizinhas.
-**Entradas e preços:** *Ajudar:* proteger os mais novos nos botes da enseada, pagando feridas sérias. *Atrapalhar:* abrir os portões para Gerson Valadares por ouro, comprando ódio de Logan. *Lucrar:* cobrar caro por madeira e reconstrução, ganhando fama seca. *Assistir:* acompanhar o desfecho do cais vizinho.
+**Entradas e preços:** *Ajudar:* proteger os mais novos nos botes da enseada, pagando feridas sérias. *Atrapalhar:* abrir os portões para Gerson Valadares por ouro, comprando ódio de Bento Arruda. *Lucrar:* cobrar caro por madeira e reconstrução, ganhando fama seca. *Assistir:* acompanhar o desfecho do cais vizinho.
 **O que muda depois:** O racha entre Refúgio e Irmandade vira guerra aberta no mar; Caetano Duarte se aproxima mais do Refúgio.
 
 ## Marco 4 — A ilha tomada de ferro
@@ -49,16 +49,16 @@
 **O que muda depois:** A Irmandade passa a ter território fixo no mapa; a Marinha cria barcos de madeira reforçada para o setor.
 
 ## Marco 5 — O despertar da chama mental
-**Região:** Novo Mundo (arquipélago entre o Refúgio e o Atol do Ferro Vivo) · **Faixa de rank:** A–SSS · **Envolvidos:** **Verônica Paes** (SS), **Afonso Medeiros** (SS), **Ciclope** (A), **Logan** (S) e forças da **Polícia Secreta do Governo** tentando explorar o descontrole.
+**Região:** Novo Mundo (arquipélago entre o Refúgio e o Atol do Ferro Vivo) · **Faixa de rank:** A–SSS · **Envolvidos:** **Verônica Paes** (SS), **Afonso Medeiros** (SS), **Arnaldo Bastos** (A), **Bento Arruda** (S) e forças da **Polícia Secreta do Governo** tentando explorar o descontrole.
 **Antes no mundo:** Marco 4 resolvido; um ataque covarde da Polícia Secreta do Governo contra um barco de crianças despertas faz Verônica Paes perder o freio da própria força mental.
 **Sinais antes:** *Boato:* marinheiros em cinco ilhas sonharam com o mesmo pássaro de fogo na mesma noite. *Manchete:* "ONDA MENTAL PARALISA PORTOS DO NOVO MUNDO". *No porto:* vidros de lanternas racham juntos sem vento nem estrondo.
-**Sem o capitão:** Xavier, Ciclope e Logan alcançam Jean na ilha deserta onde ela se isolou; ela retoma o controle antes de afundar o arquipélago, mas some em retiro longo para se estabilizar.
+**Sem o capitão:** Xavier, Arnaldo Bastos e Bento Arruda alcançam Jean na ilha deserta onde ela se isolou; ela retoma o controle antes de afundar o arquipélago, mas some em retiro longo para se estabilizar.
 **Outros 2 desfechos:** (1) A onda destrói a base avançada da Polícia Secreta do Governo no setor, enfraquecendo a caçada do Governo; (2) o descontrole fere aliados próximos e faz reinos endurecerem ainda mais as leis.
 **Entradas e preços:** *Ajudar:* evacuar civis atordoados dos cais vizinhos, pagando dor de cabeça severa e cansaço. *Atrapalhar:* guiar agentes da Polícia Secreta do Governo até Jean, correndo risco mortal. *Lucrar:* cobrar alto por escolta fora da zona de tremor, perdendo aliados. *Assistir:* ancorar longe até o mar acalmar.
 **O que muda depois:** O nome de Verônica Paes vira símbolo de respeito e medo; a Polícia Secreta do Governo recua temporariamente das ilhas despertas.
 
 ## Marco 6 — O pacto dos dois atóis
-**Região:** Novo Mundo (Atol do Ferro Vivo e rotas do Refúgio) · **Faixa de rank:** A–SSS · **Envolvidos:** **Afonso Medeiros** (SS), **Salomão Peixoto** (SSS), **Tempestade** (S), **Ciclope** (A) e representantes de portos livres e da **Marinha**.
+**Região:** Novo Mundo (Atol do Ferro Vivo e rotas do Refúgio) · **Faixa de rank:** A–SSS · **Envolvidos:** **Afonso Medeiros** (SS), **Salomão Peixoto** (SSS), **Tempestade** (S), **Arnaldo Bastos** (A) e representantes de portos livres e da **Marinha**.
 **Antes no mundo:** Marco 5 concluído; depois do susto da onda mental e da pressão do Governo, Xavier e Salomão Peixoto sentam na mesma mesa para decidir o futuro dos despertos no oceano.
 **Sinais antes:** *Boato:* dizem que a bandeira do Refúgio e a da Irmandade subiram no mesmo mastro hoje cedo. *Manchete:* "DESPERTOS ANUNCIAM CARTA DE PROTEÇÃO NO NOVO MUNDO". *No porto:* barcos de abrigo circulam com salvo-conduto assinado pelas duas lideranças.
 **Sem o capitão:** Xavier e Salomão Peixoto firmam um pacto mínimo: o Atol do Ferro Vivo vira refúgio armado contra caçadores, enquanto o Refúgio mantém comércio e escolas abertas aos mares.

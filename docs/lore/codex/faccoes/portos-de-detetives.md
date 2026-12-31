@@ -5,7 +5,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 
 ## DET-FAC-gcpd-guarda-gordon — Ronda da Vela Limpa
 `original: sim · mar: West Blue · tier: A · cultura: Portos de Detetives (DC / Vertigo) · coleção: DETETIVES_FACCOES`
-**Liderança:** Jim Gordon
+**Liderança:** Gaspar Godinho
 **Objetivo:** Manter testemunha viva até o julgamento e não deixar a delegacia virar balcão de propina.
 **Base:** Posto policial central e Ilha dos Tribunais.
 **Fonte:** criação do jogo

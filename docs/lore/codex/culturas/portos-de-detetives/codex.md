@@ -84,7 +84,7 @@ Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-d
 |---|---|---|---|---|---|
 | Eustáquio Rangel | Civil (mordomo) | — | — | West Blue | Mordomo que sabe costurar ferida e guardar segredo. |
 | Gastão Borba | Civil (chefe do crime) | — | — | West Blue | Dono de clube e de metade dos contrabandos do porto. |
-| Jim Gordon | Combatente/Duelista | — | C | West Blue | O único guarda honesto do porto. |
+| Gaspar Godinho | Combatente/Duelista | — | C | West Blue | O único guarda honesto do porto. |
 | Gina Varga | Combatente/Brutamontes | Arsenal (est. 2) | C | West Blue | Ex-médica que virou caos com marreta. |
 | Osório Barroso | Especialista/Sabotador | Arsenal (est. 3) | B | West Blue | Sem poder nenhum; só caos, venenos e planos sem sentido. |
 | Noemi Veloso | Vigia/Ladra | Arsenal (est. 3) | B | West Blue | Ladra de telhados com código próprio. |

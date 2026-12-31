@@ -7,7 +7,7 @@
 - Um evento raro no **East Blue** movido por comida e promessa antiga, sem busca por objeto nem resgate grátis.
 - Metade dos eventos funciona só com gente original; os demais usam figuras do Corpo de Caçadores na região-base certa.
 - Nenhum evento usa marcos do Chapéu de Palha, segredos dos arcos 2 a 5 ou repete ganchos já existentes no atlas.
-- O capitão entra por encontro no cais, boato de estalagem ou nota curta no jornal do oceano.
+- O capitão entra pela fumaça de uma forja solar, por uma vila que pede guarda para a noite ou por um caçador noturno ferido na estrada.
 - Todo evento oferece três caminhos com risco e preço claros, sem decidir pela tripulação.
 - Ajudar, atrapalhar ou ignorar muda oferta de lâminas solares, segurança noturna de vilas, preços de pomar e manchetes.
 - Ranks respeitam o teto de cada mar: **E–C** no East Blue, **D–B** no South Blue, **B–S** na Grand Line e **S–SS** no Portal do Inferno.
