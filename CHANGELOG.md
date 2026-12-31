@@ -87,9 +87,9 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 - O jogo no iPhone podia juntar um arquivo novo com outro antigo guardado no aparelho e quebrar a cena ("Can't find
   variable: DEAL_RULES"). Agora cada arquivo do jogo publicado leva a versão do próprio conteúdo, a página não fica guardada, e
   um teste abre o jogo montado no motor do Safari a cada PR.
+- Limpeza do repositório, parte 1: saíram os relatórios da versão 5 (`docs/master`, `docs/arquivo`), as fotos de conferência antigas (`production/qa/evidence`), os pacotes e inventários de update antigos (`updates/packages`, `updates/audits`, menos o retrato do teste de base) e os scripts que só serviam a eles. Tudo segue no histórico do git.
 
 ---
-- Limpeza do repositório, parte 1: saíram os relatórios da versão 5 (`docs/master`, `docs/arquivo`), as fotos de conferência antigas (`production/qa/evidence`), os pacotes e inventários de update antigos (`updates/packages`, `updates/audits`, menos o retrato do teste de base) e os scripts que só serviam a eles. Tudo segue no histórico do git.
 
 ## 0.13.0, 29 de dezembro de 2026
 
