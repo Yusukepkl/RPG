@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { lfs: false }
-      - name: Montar o ramo pedido em ref.txt (padrão: main)
+      - name: "Montar o ramo pedido em ref.txt, ou a main"
         run: |
           REF=$(cat ref.txt 2>/dev/null || echo main)
           cp scripts/verificar-telas.mjs /tmp/verificar-telas.mjs
@@ -29,6 +29,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git reset -q
           git add -f verificacao
           git commit -q -m "verificação: fotos e relatório" || true
           git push -q origin HEAD:claude/verificacao-site
