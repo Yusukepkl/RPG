@@ -5717,6 +5717,11 @@
    "parte": "parte-011",
    "fim": "2026-12-31T15:31Z",
    "erro": "envio: Kernel push error: Maximum weekly GPU quota of 30.00 hours reached.\n"
+  },
+  {
+   "parte": "parte-011",
+   "fim": "2026-12-31T21:59Z",
+   "erro": "envio: Kernel push error: Maximum weekly GPU quota of 30.00 hours reached.\n"
   }
  ],
  "refazer": [
