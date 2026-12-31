@@ -127,7 +127,7 @@
 **Efeito:** Revela rasuras sutis em recibos, selos falsos e impressões de tinta.
 **Custo e limite:** Inútil no escuro completo sem lampião próximo.
 **Falsificação:** Vidro torto distorce bordas da letra fina.
-**Quem quer:** Jim Gordon e escrivães.
+**Quem quer:** Gaspar Godinho e escrivães.
 **Descrição curta:** Lupa curta de cabo escuro de madeira com aro redondo simples de latão.
 **Fonte:** adaptacao/portos-de-detetives
 
@@ -204,7 +204,7 @@
 **Efeito:** Mantém inspetor cansado alerta durante ronda chuvosa comprida.
 **Custo e limite:** Causa mão trêmula se tomado sem comer nada.
 **Falsificação:** Água escura aguada não segura sono nem por uma hora.
-**Quem quer:** Jim Gordon e guardas.
+**Quem quer:** Gaspar Godinho e guardas.
 **Descrição curta:** Garrafa metálica pequena verde-escura gasta com copo de tampa simples.
 **Fonte:** adaptacao/portos-de-detetives
 

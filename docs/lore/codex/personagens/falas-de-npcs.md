@@ -164,7 +164,7 @@ obra original.
 
 - **Vigia de atol (aviso):** "Farda da Marinha e barco sem bandeira recebem o mesmo olhar por aqui. Fiquem no cais até alguém responder por vocês."
 - **Pescadora do refúgio (atrito):** "A gente escondeu gente demais pra confiar em sorriso fácil. Compra o peixe, paga certo e não pergunta quem mora atrás do mangue."
-- **Figura conhecida — Logan (Grand Line, rank S):** *Solta o copo vazio no balcão e cheira o ar perto da porta.* "Tem cheiro de caçador na doca sul faz dez minutos. Vocês escolhem se a briga é deles ou nossa."
+- **Figura conhecida — Bento Arruda (Grand Line, rank S):** *Solta o copo vazio no balcão e cheira o ar perto da porta.* "Tem cheiro de caçador na doca sul faz dez minutos. Vocês escolhem se a briga é deles ou nossa."
 
 ### 5.12 Portos de Detetives & Cartéis Sombrios
 

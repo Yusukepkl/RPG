@@ -413,7 +413,7 @@ falsificação alquímica.
 | Região | Quem manda | O que se vende | Risco |
 |---|---|---|---|
 | East Blue | Contrabandistas miúdos ligados aos lacres | Sal sem taxa, pólvora, documentos falsos | Ser roubado na troca |
-| West Blue | Rede do Lacre; cartéis do Pinguim (seção 9.12); Anel Zero | Mapas, frutas falsas, armas, informação | Traição; dívida que vira contrato |
+| West Blue | Rede do Lacre; cartéis do Gastão Borba (seção 9.12); Anel Zero | Mapas, frutas falsas, armas, informação | Traição; dívida que vira contrato |
 | North Blue | Desertores dos clãs e das fortalezas | Pergaminhos roubados, armas de guerra | Clã que vem buscar o que é dele |
 | South Blue | Mineradores e alquimistas sem registro | Minério raro, próteses, alquimia proibida | Divisão do Estado batendo na porta |
 | Grand Line | Rede do Lacre; corretores dos portos neutros | Frutas, Kairouseki, relíquias amaldiçoadas, dials do céu | Caçadores e Polícia Secreta do Governo de olho |
@@ -456,7 +456,7 @@ Governo. Para o Governo, são o pior crime do mundo. Para muita ilha pobre, são
 do arco 5, um capitão que o Governo culpou por uma catástrofe vira **assunto**
 para eles: podem oferecer abrigo, informação sobre o conspirador ou um caminho
 para provar a verdade. Sempre cobrando um favor. Rui Breda (Divisão de
-Alquimistas) e Jim Gordon (West Blue) são contatos possíveis dentro do sistema,
+Alquimistas) e Gaspar Godinho (West Blue) são contatos possíveis dentro do sistema,
 cada um pelo motivo dele.
 
 ---
@@ -471,14 +471,14 @@ Marinha só entra onde eles deixam.
 | Rafael Monteiro e Piratas do Ruivo | SSS | Setor norte | Evita guerra. Passa quem não faz bagunça no território. |
 | Barba Branca | SSS | Setor central | Ilhas sob a bandeira dele são protegidas. Mexer com uma é mexer com a família. |
 | Big Mom | SSS | Arquipélago doce | Cobra tributo em doce. Quem não paga perde a ilha. |
-| Kaido e Piratas das Feras | SSS | Setor do ferro | Quer guerra. Recruta os fortes, esmaga os outros. |
+| Daiki Takemura e Piratas das Feras | SSS | Setor do ferro | Quer guerra. Recruta os fortes, esmaga os outros. |
 
 - **Regra:** o jogador sente os Imperadores pela **bandeira**. Ilha sob uma
   bandeira tem as regras daquele Imperador; tocar nela vira problema com a frota
   inteira.
 - Os marcos do Chapéu de Palha mudam este quadro: a guerra do marco 18 tira Barba
   Branca do mapa e abre uma disputa pelo território dele; o marco 23 põe o bando
-  na lista negra de Big Mom; o marco 24 tira Kaido e põe Luffy no lugar.
+  na lista negra de Big Mom; o marco 24 tira Daiki Takemura e põe Luffy no lugar.
 - Os comandantes dos Imperadores (como Marco, médico e comandante de Barba
   Branca) são os rostos que aparecem; o Imperador quase nunca.
 - `state.yonkou` já tem os quatro assentos. A proposta é ligá-los à agenda
@@ -568,7 +568,7 @@ primeiras linhas desta tabela.
 
 - **Os Treze Dojôs.** Mosteiros de espada que guiam as almas dos afogados e
   caçam almas famintas. Treze capitães, cada um com seu dojô. Rostos: Masaki Fujii e
-  Raizo Hori (SS, Novo Mundo), Renya Komatsu (S), Rukia, Renji (A), Kengo Shirai (B).
+  Raizo Hori (SS, Novo Mundo), Renya Komatsu (S), Sayuri, Renji (A), Kengo Shirai (B).
   Reika Mochizuki (S) é ex-capitã que saiu por lealdade a um amigo.
 - **Linhagem dos arqueiros espirituais.** Makoto Sano (B) é o último de uma linhagem que
   os dojôs perseguiram. Ressentimento antigo.
@@ -617,7 +617,7 @@ porto neutro do Novo Mundo, administrado pela **Companhia do Albatroz Negro**
   quem paga. A mais famosa é o **Bando do Falcão** (Vítor Alcântara, S; Helena Padilha, B;
   Nuno Mendanha, Bóris Caldeira, Simão Gouveia), que sonha com um reino. Roque Valente (S) saiu do Falcão.
 - **Apóstolos.** Demônios que um dia foram gente e fizeram um pacto. Nativos do
-  Inferno; sobem pelo Portal (Zodd, SS). O Cristóvão da Cinza (SSS) aparece
+  Inferno; sobem pelo Portal (Tauro, SS). O Cristóvão da Cinza (SSS) aparece
   quando eles se movem.
 - `ORG-004` Ordem dos Guardiões da Cinza (NPC-012 Íris Monteiro, LOC-007) vigia o
   Portal do Inferno com aço consagrado. Segredo: fechar o portal à força abriria
@@ -641,8 +641,8 @@ porto neutro do Novo Mundo, administrado pela **Companhia do Albatroz Negro**
 ### 9.11 Atóis dos Despertos: Refúgio contra Irmandade
 
 - **Refúgio dos Despertos (`fac-x`).** Fundado por Afonso Medeiros (SS) para
-  ensinar jovens despertos a viver com o dom. Rostos: Ciclope, Vampira, Noturno,
-  Olegário Bicalho, Tempestade, Catarina Prado, Homem de Gelo, Jubileu (East Blue). `ORG-006` Rede
+  ensinar jovens despertos a viver com o dom. Rostos: Arnaldo Bastos, Rosana, Noturno,
+  Olegário Bicalho, Tempestade, Catarina Prado, Bruno Geada, Jussara Lima (East Blue). `ORG-006` Rede
   do Abrigo Verde (NPC-013 Davi Cardoso, LOC-008) é um refúgio irmão.
 - **Irmandade dos Despertos.** Salomão Peixoto (SSS) acha que despertos devem estar acima
   dos outros. Mística (A) espiona, Gerson Valadares (A) caça.
@@ -650,18 +650,18 @@ porto neutro do Novo Mundo, administrado pela **Companhia do Albatroz Negro**
   Governo paga por desperto vivo; ninguém sabe para quê. É um segredo de códex.
 - **Agenda do Refúgio:** tirar crianças despertas das ilhas antes dos caçadores.
   **Agenda da Irmandade:** tomar um atol e fazer dele um reino.
-- Logan (S) não é de nenhum lado. Caça quem caça despertos.
+- Bento Arruda (S) não é de nenhum lado. Caça quem caça despertos.
 
 ### 9.12 Portos de Detetives: cartéis e vigílias
 
-- **Cartéis do West Blue.** Pinguim (civil, chefe do crime) é dono de clube e de
+- **Cartéis do West Blue.** Gastão Borba (civil, chefe do crime) é dono de clube e de
   metade do contrabando do porto; trabalha com a Rede do Lacre de Chumbo. O
   Osório Barroso (B) não serve ninguém: só caos e veneno. Gina Varga (C) anda com ele.
 - **Vigílias do Farol Urbano (`ORG-010`).** Células de vigilantes sem comando
   central. Ricardo Montenegro Wayne (SS) caça o crime à noite com um plano para tudo; ANT-06
   Sombra do Cais é o vigilante ambíguo do cais de LOC-002. Herança do **Pacto
   das Sete Lanternas**, código antigo de proteger quem não pode pagar escolta.
-- Jim Gordon (C) é o único guarda honesto do porto e a ponte entre vigílias e
+- Gaspar Godinho (C) é o único guarda honesto do porto e a ponte entre vigílias e
   lei.
 - **Agenda dos cartéis:** comprar a polícia do porto e a Marinha local.
   **Agenda das vigílias:** derrubar um cartel por vez sem virar o que combatem.
@@ -805,7 +805,7 @@ dos tripulantes no jogo anterior).
 | `oc-3` Touro Negro do Mar | A Esquadra do Casco Torto são um esquadrão do reino de magos, não um bando pirata | Mover para as Ordens do Grimório (seção 9.4). |
 | `oc-4` Lâminas do Selo Verde | Capitão "Renzo Kage" quase igual a Renzo Kuro (`sn-02`), mesma tradição | Fundir com `sn-02` ou dar outro capitão e outra tradição. |
 | `oc-5` Corsários da Névoa Maldita | Rank A no East Blue, acima da faixa (E a C) | Rank C no East Blue, ou mudar para a Grand Line com rank A. |
-| `oc-6` Matilha de Ferro | Põe Logan como capitão pirata no West Blue; no catálogo ele é caçador solitário na Grand Line. Nome parecido com Matilha de Bronze. | Capitão original, outro nome, Logan fora do bando. |
+| `oc-6` Matilha de Ferro | Põe Bento Arruda como capitão pirata no West Blue; no catálogo ele é caçador solitário na Grand Line. Nome parecido com Matilha de Bronze. | Capitão original, outro nome, Bento Arruda fora do bando. |
 
 ---
 
@@ -994,7 +994,7 @@ dias ou vai para a ilha vizinha, como já diz a regra do arco 5 com o marco 15.
 | 20 | Radicais homens-peixe derrotados; o Reino dos Homens-Peixe se aproxima da superfície. |
 | 22 | Doflamingo cai; assento 3 vago; o corretor do mercado negro do Novo Mundo some e o mercado se reorganiza. |
 | 23 | Big Mom hostil ao bando do Luffy. |
-| 24 | Kaido cai; Luffy vira Imperador. |
+| 24 | Daiki Takemura cai; Luffy vira Imperador. |
 
 ### 14.8 Arco 5: a reação das facções (C6)
 
@@ -1070,7 +1070,7 @@ região-base, papel):
 | Senhor do navio fantasma (Gecko Moria) | Corsário; marco 14 | Grand Line |
 | Akainu, Aokiji, Kizaru | Almirantes em `state.admirals` | QG da Marinha |
 | Sengoku | Almirante de Frota | QG da Marinha |
-| Barba Branca, Big Mom, Kaido | Imperadores em `state.yonkou` | Novo Mundo |
+| Barba Branca, Big Mom, Daiki Takemura | Imperadores em `state.yonkou` | Novo Mundo |
 | Tiago Neves | Irmão do Luffy; marcos 17 e 18 | Grand Line |
 | Monkey D. Dragon | Líder revolucionário (só rumor) | Escondido |
 | Agentes da ilha judicial (Rob Lucci e outros) | Polícia Secreta do Governo; marco 13 | Grand Line |

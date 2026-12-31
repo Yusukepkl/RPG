@@ -3193,7 +3193,7 @@ Códex: `NPC-008`, `ITEM-004`, `MYS-009`
 **Marca visível:** As pedras gastas na margem do lago ainda têm o desenho exato onde gerações mergulharam aço quente.
 **Discordância:** Os mestres dizem que o lago tem propriedade rara; os químicos de passagem juram que é só água mineral limpa em temperatura constante.
 **Ditado local:** "Aço bom não grita na água; só suspira."
-**Subcultura:** Grandes Casas Kuchiki e Shihouin
+**Subcultura:** Grandes Casas Kanzaki e Shirasaka
 **Clima:** Céu frio limpo e mar batendo firme sob oficinas sem martelada ruidosa
 **Vizinhos e rotas:** Acesso vigiado no North Blue abastecendo espadas para as divisões
 **Rivalidades:** Ferreiros locais disputam aço raro contra representantes da ordem Quincy

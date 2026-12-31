@@ -7,7 +7,7 @@
 - Um evento raro no **South Blue** movido por fuga e perseguição pelos telhados, sem busca por objeto nem resgate grátis.
 - Metade dos eventos funciona só com gente original; os demais usam figuras dos Treze Dojôs na região-base certa.
 - Nenhum evento repete a loja de Yoichi Kanno no East Blue, marcos do Chapéu de Palha ou segredos dos arcos 2 a 5.
-- O capitão entra por encontro no cais, boato de estalagem ou nota curta no jornal do oceano.
+- O capitão entra pelo sino de um dojô que toca fora de hora, por uma lâmina sem dono à venda ou por um velório que precisa de vigia.
 - Todo evento oferece três caminhos com risco e preço claros, sem escolher pela tripulação.
 - Ajudar, atrapalhar ou ignorar muda respeito nos dojôs, acesso a forjas frias, segurança perto da Fenda Rubra e manchetes.
 - Ranks respeitam o teto de cada mar: **E–C** no East Blue, **D–B** no North Blue e South Blue, **B–S** na Grand Line, **S–SS** no Portal e **A–SSS** no Novo Mundo.

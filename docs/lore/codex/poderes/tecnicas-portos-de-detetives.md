@@ -9,7 +9,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `arsenal_vigila
 **Custo e limite:** Sem luz de lamparina nem superfície conservada, os sinais somem e sobra apenas palpite arriscado de quem chutou no escuro. Também exige calma mínima: sob troca de tiros ou correria sobre a mesma prancha, o olho perde detalhe pequeno.
 **Contramedida:** Lavar o tabuado com baldes de salmoura, varrer a serragem com capa molhada ou deixar a chuva bater forte apaga vestígio leve em segundos. Misturar botas falsas em sentido contrário ainda embaralha a direção do rastro.
 **Assinatura em cena:** A cabeça se inclina em silêncio absoluto enquanto um dedo enluvado apara a poeira da tranca e confere o cheiro perto do pulso. Não há engenhoca faiscando nem alarde, só o olhar calmo que já montou o desenho da sala antes de dar o primeiro passo.
-**Quem usa:** Detetives e Gordon
+**Quem usa:** Detetives e Godinho
 **Fonte:** dc.fandom.com/wiki/DC_Comics
 
 ## DET-TEC-02 — Interrogatório Sem Grito

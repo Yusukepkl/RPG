@@ -116,7 +116,7 @@
 **Efeito:** Protegem mãos sensíveis evitando absorção acidental por toque direto.
 **Custo e limite:** Desgastam na ponta após uso constante no mar.
 **Falsificação:** Tecido comum rasga fácil revelando pele nua.
-**Quem quer:** Vampira e jovens despertos.
+**Quem quer:** Rosana e jovens despertos.
 **Descrição curta:** Par de luvas altas macias em couro amarelo fosco com costura reforçada.
 **Fonte:** x-men.fandom.com/wiki/Rogue
 
@@ -127,7 +127,7 @@
 **Efeito:** Protegem olhos contra clarões luminosos de faíscas e reflexo forte no convés.
 **Custo e limite:** Não bloqueiam impactos físicos nem vento forte.
 **Falsificação:** Lente fina plástica distorce horizonte de longe.
-**Quem quer:** Jubileu e marujos.
+**Quem quer:** Jussara Lima e marujos.
 **Descrição curta:** Óculos leves de aro amarelo estreito e lentes escuras redondas limpas.
 **Fonte:** adaptacao/atois-dos-despertos
 

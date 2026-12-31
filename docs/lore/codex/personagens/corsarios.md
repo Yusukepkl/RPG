@@ -680,7 +680,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Gesto:** Bate o anel grosso na borda da caneca vazia e espera o salão calar.
 **Quer / Evita:** Sentar cada povo na própria mesa e receber o tributo no dia certo / tolerar atraso ou prato vazio no banquete.
 **Trato:** Curiosa com bicho raro ou forasteiro grande, dura com vassalos, impiedosa com quem fura acordo.
-**Laços:** Rodolfo Viana e Kaido.
+**Laços:** Rodolfo Viana e Daiki Takemura.
 **Fala 1:** Traz o tributo direito e a dispensa cheia que seu barco dorme em paz até amanhã. Falta de doce azeda o ar dessa casa.
 **Fala 2:** Todo canto do mar cabe na minha mesa enquanto paga sua parte. Não me faz quebrar o telhado por causa de um caldeirão vazio.
 **Fonte:** criação do jogo
@@ -833,7 +833,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Gesto:** Desliza os dedos pelo ar como se conferisse a tensão de uma linha invisível.
 **Quer / Evita:** Mandar no comércio de armas e segurar seu cartel de pé / sair do palco sem plateia.
 **Trato:** Charme com quem dá lucro, seco com empregado, cruel com quem desafia de frente.
-**Laços:** Lúcio Alencar e Kaido.
+**Laços:** Lúcio Alencar e Daiki Takemura.
 **Fala 1:** Curioso como o discurso de honra dura até a hora que eu abro o livro de dívidas. Diz logo o que veio negociar.
 **Fala 2:** Quem sai vivo da briga escreve a cantiga do cais no dia seguinte. Não reclama da regra se você mesmo subiu a escada.
 **Fonte:** criação do jogo

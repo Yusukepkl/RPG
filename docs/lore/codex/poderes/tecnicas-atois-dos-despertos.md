@@ -117,7 +117,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Forçar o faro cansa o nariz e o fundo da cabeça com o passar das horas, consumindo Vigor Genético aos poucos e trazendo irritação constante. Pimenta moída, breu queimado, óleo rançoso ou fumaça grossa de fornalha cegam a leitura na mesma hora.
 **Contramedida:** Basta estourar um saco de especiaria forte, derramar querosene barato ou queimar pano oleado a favor do vento pra afogar o rastro. Andar dentro de água corrente também ajuda a apagar as pistas mais fundas.
 **Assinatura em cena:** A cabeça ergue quieta contra a brisa enquanto as narinas alargam num puxão seco e fundo, travando os ombros feito bicho de caça. Mesmo que a pessoa queira disfarçar o incômodo, os olhos semicerram e a mão procura a cicatriz ou o colarinho por reflexo.
-**Quem usa:** Logan e Gerson Valadares
+**Quem usa:** Bento Arruda e Gerson Valadares
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-14 — Fecho Rápido de Corte
@@ -126,7 +126,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Cada cicatrização consome Vigor Genético e puxa calor do corpo inteiro, deixando fome aguda, dor intacta e o mesmo cansaço grosso martelando os músculos e os ossos. Ferimentos fundos, veneno teimoso ou cortes feitos com faca suja continuam exigindo tempo e descanso real.
 **Contramedida:** Em vez de apostar em cortes superficiais que somem logo, a saída é atordoar a cabeça com pancada limpa de remo ou imobilizar braços e pernas com corda grossa bem atada. Prender o alvo sob peso pesado também vence sem abrir uma ferida nova.
 **Assinatura em cena:** Um vapor ralo sobe sobre a pele seca enquanto as bordas do corte puxam uma pra outra e calam o sangramento diante de quem olha. A respiração escapa por entre os dentes cerrados, porque o corpo fecha a carne na marra e não poupa ardência nenhuma.
-**Quem usa:** Logan
+**Quem usa:** Bento Arruda
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-15 — Investida de Garras Curtas
@@ -135,7 +135,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** O salto gasta Vigor Genético depressa e expõe as costelas e o flanco no instante em que os pés saem do tabuado. Num convés liso de óleo ou água parada, errar a passada manda o atacante direto pro meio das tábuas sem tempo de recolher os braços.
 **Contramedida:** Aparar a arrancada com lança de madeira comprida ou espetar um gancho naval longo segura o corpo longe da roupa. Jogar lona pesada sobre os ombros ou ficar atrás de um barril grosso também quebra o embalo da corrida.
 **Assinatura em cena:** Um risco claro e veloz atravessa baixo rente aos joelhos acompanhado por um rosno curto que escapa antes do soco. O sangue quente pulsa nos nós dos dedos e a mão treme de leve depois, como se o impulso ainda quisesse morder.
-**Quem usa:** Logan e Gerson Valadares
+**Quem usa:** Bento Arruda e Gerson Valadares
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-16 — Sobrevivência Imparável
@@ -144,7 +144,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** A teimosia biológica mastiga o Vigor Genético até o osso, trazendo febre alta, lapsos curtos de memória e uma exaustão pesada que apaga o lutador assim que a tensão cede. Se o ar faltar por inteiro no fundo d'água ou sob escombros, o corpo não tem de onde tirar fôlego pra se manter desperto.
 **Contramedida:** A forma mais segura de encerrar um combatente desses é cortar a respiração por submersão firme, laço bem apertado ou amontoar peso pesado por cima do tronco até apagar a consciência. Luta prolongada à base de cortes rasos só alimenta o ímpeto do corpo.
 **Assinatura em cena:** A respiração sai pesada feito fole furado enquanto o olhar continua imóvel e reto, mesmo com a camisa rasgada e o sangue escurecendo sob as unhas. As mãos fecham sozinhas em punho e o rosto não desvia da pancada, traído pelo instinto duro de não cair.
-**Quem usa:** Logan veterano
+**Quem usa:** Bento Arruda veterano
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-17 — Estalo de Luzes Coloridas
@@ -153,7 +153,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Consome pouco Vigor Genético, mas quase não machuca quem tá além da distância de um remo e perde efeito sob sol forte de meio-dia. Usar perto demais de pólvora seca espalhada nas tábuas pode provocar chama sem querer e queimar a própria manga.
 **Contramedida:** Baixar a cabeça, fechar as pálpebras a tempo ou usar lente escura corta quase a metade do susto. Esperar meio fôlego com o antebraço erguido deixa o clarão apagar sozinho antes de devolver o passo.
 **Assinatura em cena:** Clarões rosa e amarelos estalam secos no ar frio, deixando manchas dançantes na vista e cheiro fraco de pedra batida. As pontas dos dedos formigam nervosas depois da descarga, como se ainda segurassem calor indesejado sob a pele.
-**Quem usa:** Jubileu e Mirela Salles
+**Quem usa:** Jussara Lima e Mirela Salles
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-18 — Carta Carregada em Arco
@@ -171,7 +171,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `fator_mutante`
 **Custo e limite:** Cansa fundo a vista e pesa o Vigor Genético quando mantido por vários fôlegos seguidos, deixando dor fina na testa e visão borrada se forçado sem descanso. Sem o visor no rosto, o feixe não fecha sozinho e qualquer susto ou pálpebra erguida despeja a rajada sobre o que tiver pela frente, até barco aliado.
 **Contramedida:** A força anda sempre em linha reta: sair pro flanco, agachar atrás de pedra firme ou usar pilastra grossa do trapiche escapa do rastro inteiro. Mirar fumaça densa ou tentar arrancar o visor também desestabiliza a direção do tiro.
 **Assinatura em cena:** Um facho rubi largo empurra lascas de madeira, barricas e poeira num rugido grave que vibra dentro do peito de quem vê. Os músculos ao redor dos olhos ficam tensos e vermelhos logo atrás das lentes, como se o próprio rosto lutasse pra segurar a vazão.
-**Quem usa:** Ciclope
+**Quem usa:** Arnaldo Bastos
 **Fonte:** x-men.fandom.com/wiki/Mutants
 
 ## ATO-TEC-20 — Pulso Solar em Onda

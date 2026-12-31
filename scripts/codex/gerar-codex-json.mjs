@@ -56,9 +56,33 @@ export const PACOTES = {
 };
 // Marcos das culturas contam o fim antes de acontecer: quem conta ao jogador é o motor (UVP_CULTURE_ENGINE).
 // O jornal e os cartazes são a especificação do motor (modelos com {bando}, formato dos dados): o jogador lê as notícias, não a receita.
-const SO_MESTRE = [/^mundo\/arcos-2-a-5/, /^misterios\/segredos/, /^culturas\/[^/]+\/marcos/, /^mundo\/jornal-e-cartazes/];
+const SO_MESTRE = [/^mundo\/arcos-2-a-5/, /^misterios\/segredos/, /^culturas\/[^/]+\/marcos/, /^mundo\/jornal-e-cartazes/, /^mundo\/doze-universos/, /^ilhas\/mapa-e-ilhas/];
 // Linhas que são nota de quem escreve, não lore: a fonte de pesquisa (link de wiki) e as notas de adaptação. Ficam só no códex, fora do jogo (0.14.0).
 const SO_DO_AUTOR = /^(\*\*Fonte:\*\*|`\[adapta[çc][ãa]o\]`|\[adapta[çc][ãa]o\])/;
+// Marcas que são só do autor e não podem chegar ao jogador: nome da obra de origem entre parênteses,
+// etiqueta [adaptação], links para arquivos e wikis, menção à wiki de uma obra e o rótulo "(lore nova)".
+const OBRAS = 'One Piece|Dragon Ball|Naruto|Bleach|Jujutsu Kaisen|Hunter x Hunter|Demon Slayer|Kimetsu no Yaiba|Fullmetal Alchemist|X-Men|Marvel|Black Clover|Detective Conan|League of Legends|Legends of Runeterra|Arcane|Berserk|Batman';
+const RE_OBRA_DETALHE = new RegExp(`\\((?:obra: )?(?:${OBRAS}|DC)(?:\\s*/\\s*[^—;()]+?)?\\s*[—;]\\s*([^()]+)\\)`, 'g');
+const RE_OBRA_PAR = new RegExp(`\\s*\\((?:obra: )?[^()]*\\b(?:${OBRAS}|DC)\\b[^()]*\\)`, 'g');
+const RE_WIKI_LINHA = new RegExp(`^\\s*[-*]\\s*(?:${OBRAS}|DC)(?:\\s*/\\s*[^:]+)? Wiki:`);
+const RE_WIKI_FRASE = new RegExp(`\\s*,?\\s*(?:e\\s+)?(?:refletindo os prazos da|pelas três vias da|segundo a|à|na|da|pela)\\s+(?:${OBRAS}) Wiki`, 'g');
+const RE_WIKI_INICIO = new RegExp(`(^\\s*|[.!?]\\s+)(?:Pela|Segundo a|Na) (?:${OBRAS}) Wiki,\\s*(.)`, 'g');
+const RE_OBRA = new RegExp(`\\b(?:${OBRAS})\\b`);
+function limparParaJogador(l) {
+  if (RE_WIKI_LINHA.test(l)) return null;
+  if (/^\*\*Atlas \(lore nova\):\*\*\s*$/.test(l.trim())) return null;
+  let s = l.replace(/\s?`?\[adapta[çc][ãa]o\]`?/g, '')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(RE_OBRA_DETALHE, '($1)')
+    .replace(RE_OBRA_PAR, '')
+    .replace(RE_WIKI_FRASE, '')
+    .replace(RE_WIKI_INICIO, (m, esp, c) => esp + c.toUpperCase())
+    .replace(/ \(lore nova\)/g, '')
+    .replace(/ +([,.:;])/g, '$1');
+  // O que ainda cita uma obra pelo nome é frase de autor: sai a frase inteira.
+  if (RE_OBRA.test(s)) s = s.split(/(?<=[.!?])\s+/).filter(f => !RE_OBRA.test(f)).join(' ');
+  return s;
+}
 const culturaNome = (s) => (CULTURAS.find(c => c[0] === s) || [])[2] || '';
 
 function walk(dir) {
@@ -145,7 +169,8 @@ export function lerCodex() {
         if (pm && ph.has(pm[2]) && !prosa.has(pm[2])) { prosa.set(pm[2], pm[3]); continue; }
         if (SO_DO_AUTOR.test(l.trim())) continue;
         if (/^\[mestre\]\s*/.test(l)) gm.push(l.replace(/^\[mestre\]\s*/, ''));
-        else (arquivoMestre || /^\*\*Após Marco /.test(l) ? gm : pub).push(l);
+        else if (arquivoMestre || /^\*\*Após Marco /.test(l)) gm.push(l);
+        else { const lj = limparParaJogador(l); if (lj !== null) pub.push(lj); }
       }
       const textoLivre = pub.join('\n').trim();
       const textoMestre = gm.join('\n').trim();

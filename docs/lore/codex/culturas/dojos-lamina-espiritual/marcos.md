@@ -22,19 +22,19 @@
 **O que muda depois:** O prestígio dos anciãos rígidos cai; Makoto Sano passa a ser tolerado em mais portos do North Blue.
 
 ## Marco 2 — A abertura da Gruta da Lâmina Muda
-**Região:** North Blue e Grand Line (fronteira de névoa rumo ao Mosteiro da Geada de Verão) · **Faixa de rank:** B–S · **Envolvidos:** **Kuroda Takeshi** (`ANT-04`, S, Lâmina Muda), **Renya Komatsu** (S), **Rukia Kuchiki** (A), **Riku Narita** (A) e uma patrulha da **Marinha**.
+**Região:** North Blue e Grand Line (fronteira de névoa rumo ao Mosteiro da Geada de Verão) · **Faixa de rank:** B–S · **Envolvidos:** **Kuroda Takeshi** (`ANT-04`, S, Lâmina Muda), **Renya Komatsu** (S), **Sayuri Kanzaki** (A), **Riku Narita** (A) e uma patrulha da **Marinha**.
 **Antes no mundo:** Marco 1 resolvido; a seita Lâmina Muda tenta abrir uma gruta marítima selada cheia de almas famintas para vender poder bruto.
 **Sinais antes:** *Boato:* pescadores dizem que a água perto da gruta congelou em pleno sol quente. *Manchete:* "SEITA DE ESPADACHINS ROMPE SELO EM GRUTA COSTEIRA". *No porto:* espadas comuns enferrujam em uma única noite perto do cais norte.
-**Sem o capitão:** Renya Komatsu, Rukia e Renji fecham a entrada da gruta sob nevasca pesada; Kuroda escapa ferido levando parte dos segredos, e a Marinha declara a seita inimiga.
+**Sem o capitão:** Renya Komatsu, Sayuri e Renji fecham a entrada da gruta sob nevasca pesada; Kuroda escapa ferido levando parte dos segredos, e a Marinha declara a seita inimiga.
 **Outros 2 desfechos:** (1) Kuroda é derrotado e preso no ato, encerrando a Lâmina Muda; (2) almas famintas vazam para três ilhas vizinhas, disparando preços de escolta espiritual.
 **Entradas e preços:** *Ajudar:* segurar o flanco do cais contra os discípulos de Kuroda, pagando feridas graves. *Atrapalhar:* atrasar os reforços da Marinha, virando procurado. *Lucrar:* recolher ligas frias caídas na praia, atraindo atenção de ferreiros rivais. *Assistir:* manter o navio fora da neblina gelada.
 **O que muda depois:** Renya Komatsu consolida liderança na Grand Line; a Lâmina Muda passa a agir na clandestinidade.
 
 ## Marco 3 — A fuga da ex-capitã
-**Região:** Grand Line — Paraíso (Mosteiro da Geada de Verão e portos neutros) · **Faixa de rank:** B–S · **Envolvidos:** **Reika Mochizuki** (S), **Yoichi Kanno** (SS, por mensagens cifradas vindas do East Blue), **Riku Narita** (A), **Rukia Kuchiki** (A) e agentes da **Polícia Secreta do Governo**.
+**Região:** Grand Line — Paraíso (Mosteiro da Geada de Verão e portos neutros) · **Faixa de rank:** B–S · **Envolvidos:** **Reika Mochizuki** (S), **Yoichi Kanno** (SS, por mensagens cifradas vindas do East Blue), **Riku Narita** (A), **Sayuri Kanzaki** (A) e agentes da **Polícia Secreta do Governo**.
 **Antes no mundo:** Marco 2 concluído; a Polícia Secreta do Governo descobre a ligação de Reika Mochizuki com o exilado do East Blue e exige sua extradição aos Treze Dojôs.
 **Sinais antes:** *Boato:* um gato preto anda deixando bilhetes zombeteiros na porta do quartel. *Manchete:* "GOVERNO EXIGE ENTREGA DE EX-CAPITÃ DOS DOJÔS". *No porto:* agentes de terno branco revistam bagagens atrás de bengalas e leques.
-**Sem o capitão:** Reika Mochizuki despista o cerco inteiro em uma noite com ajuda discreta de Rukia e Renji, humilhando a Polícia Secreta do Governo e reforçando a autonomia dos mosteiros.
+**Sem o capitão:** Reika Mochizuki despista o cerco inteiro em uma noite com ajuda discreta de Sayuri e Renji, humilhando a Polícia Secreta do Governo e reforçando a autonomia dos mosteiros.
 **Outros 2 desfechos:** (1) O mosteiro cede à pressão e rompe de vez com exilados, endurecendo a fronteira; (2) um confronto aberto no cais expõe agentes corruptos da Polícia Secreta do Governo no jornal.
 **Entradas e preços:** *Ajudar:* oferecer barco de distração na baía, ganhando ficha na Polícia Secreta do Governo. *Atrapalhar:* entregar a pista do esconderijo por ouro, virando alvo da velocidade de Reika Mochizuki. *Lucrar:* cobrar frete alto por carga que precisa furar o bloqueio, perdendo tempo. *Assistir:* aguardar a retirada dos agentes no cais.
 **O que muda depois:** Os Treze Dojôs passam a desconfiar abertamente do Governo; Reika Mochizuki circula livre como aliada nas sombras.

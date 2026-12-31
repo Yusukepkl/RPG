@@ -45,7 +45,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `reiatsu`, orga
 **Custo e limite:** A corda espiritual arrebenta depressa contra músculos muito brutos ou pressão espiritual bem acima da do conjurador. Sem apoio firme nos pés ou se o alvo se mover antes do nó fechar, o fio se desfaz no ar à toa.
 **Contramedida:** Romper a cadência do verso com um grito seco, arremesso de rede ou chute no joelho antes da última sílaba impede a amarra de se formar. Quem já caiu no laço ainda pode esfregá-lo numa quina viva ou arrastar o conjurador fora do prumo para afrouxar o aperto.
 **Assinatura em cena:** Um murmúrio medido baixa o tom das vozes ao redor enquanto um barbante alvo nasce frio em volta dos braços do prisioneiro. O lampião da guarita oscila para baixo com o peso discreto que desce sobre o trapiche.
-**Quem usa:** Rukia e oficiais
+**Quem usa:** Sayuri e oficiais
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
 
 ## DOJ-TEC-06 — Chama Pálida de Hadō
