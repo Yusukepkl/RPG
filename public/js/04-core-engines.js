@@ -1394,6 +1394,14 @@ function fullRereadIntegration() {
       '</div>'
   });
 
+  /** Classificação da técnica de mestre (módulo 16) numa linha do cartão do livro. */
+  function masterTechLine(id) {
+    const d = (typeof window !== 'undefined' && window.UVP_TECNICAS_MESTRE) ? window.UVP_TECNICAS_MESTRE.describe(id) : null;
+    if (!d) return '';
+    const el = d.elemento && typeof ELEMENT_TABLE !== 'undefined' && ELEMENT_TABLE[d.elemento] ? ELEMENT_TABLE[d.elemento].label : 'sem elemento';
+    return '<div><strong class="text-slate-300">Como se aprende:</strong> ' + escHtml(d.aprende ? d.tipo + ', estágio ' + d.estagio + ', ' + el + ', ' + d.aulas + ' aulas com ' + d.quemEnsina : d.quemEnsina) + '</div>';
+  }
+
   registerProvider({
     id: 'jutsus',
     label: 'Técnicas de selo',
@@ -1434,6 +1442,7 @@ function fullRereadIntegration() {
         '<div class="text-[11px] text-slate-400 space-y-1 pt-1.5 border-t border-slate-800/70">' +
           '<div><strong class="text-slate-300">Custo:</strong> ' + escHtml(r.cost || 'Padrão') + '</div>' +
           '<div><strong class="text-slate-300">Limite:</strong> ' + escHtml(r.limit || 'Sem registro') + '</div>' +
+          masterTechLine(r.id) +
         '</div>' +
       '</div>'
   });
@@ -1478,6 +1487,7 @@ function fullRereadIntegration() {
         '<div class="text-[11px] text-slate-400 space-y-1 pt-1.5 border-t border-slate-800/70">' +
           '<div><strong class="text-slate-300">Custo:</strong> ' + escHtml(r.cost || 'Padrão') + '</div>' +
           '<div><strong class="text-slate-300">Contrapeso:</strong> ' + escHtml(r.limit || 'Sem registro') + '</div>' +
+          masterTechLine(r.id) +
         '</div>' +
       '</div>'
   });
@@ -1522,7 +1532,7 @@ function fullRereadIntegration() {
         '<div class="text-[11px] text-slate-400 space-y-1 pt-1.5 border-t border-slate-800/70">' +
           '<div><strong class="text-slate-300">Custo:</strong> ' + escHtml(r.cost || 'Padrão') + '</div>' +
           '<div><strong class="text-slate-300">Limite:</strong> ' + escHtml(r.limit || 'Sem registro') + '</div>' +
-        '</div>' +
+          '</div>' +
       '</div>'
   });
 

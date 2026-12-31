@@ -1334,6 +1334,12 @@ function buildNarrativeBubbleHtml(speaker, line, roleTag = '') {
       const what = (sys.id === 'akuma_no_mi' ? 'o poder da fruta' : sys.label) + (master ? (master.name ? ' com ' + master.name : ' com um mestre da ilha') : ', longe dos olhos do cais');
       add('treino', 'Treinar ' + what, 'Treino', sys.gate && sys.gate.held ? sys.gate.text : 'Domínio do próprio poder', 'Chegar cansado na próxima briga', 'Uma tarde inteira e os braços do dia seguinte', `${cap} acha um canto vazio atrás de ${loc} e começa do começo.`, { type: 'train_power', systemId: sys.id });
     }
+    // Aula de técnica de selo ou de feitiçaria, com mestre por perto (módulo 16): uma por dia, cena sim, cena não.
+    const aula = window.UVP_TECNICAS_MESTRE && sceneNumber % 2 === 1 && !ctxNow.needsRespiro ? window.UVP_TECNICAS_MESTRE.offer(sceneNumber) : null;
+    if (aula) {
+      const quem = aula.master.name || 'um mestre da ilha';
+      add('aula-tecnica', `${aula.done ? 'Voltar à aula' : 'Pedir aula'} de ${aula.tech.name} a ${quem}`, 'Aprendizado', `${aula.tech.school}: aula ${aula.done + 1} de ${aula.tech.lessons}`, 'Chegar cansado na próxima briga', 'Uma tarde inteira com o mestre', `${cap} pede a ${quem} a mesma coisa até a mão aprender.`, { type: 'master_lesson', techId: aula.tech.id });
+    }
     const pe = window.UVP_POWER_ENGINE;
     const cure = pe.healingAvailable();
     if (cure) add('cura', `Cuidar do ferimento de ${cure.target === 'Capitão' ? cap : cure.target} com ${cure.name}`, 'Cura', 'Um dia a menos de cama', 'Ficar sem força para a próxima briga', 'Energia do poder', `${cap} pede silêncio e põe a mão perto da ferida.`, { type: 'heal_power', techniqueId: cure.id });
@@ -3131,6 +3137,13 @@ const WORLD_SCENE_ACTIONS = {
   second_path: (ea) => {
     const r = window.UVP_POWER_ENGINE.chooseSecondPath(ea.pathId);
     return r.ok ? { ok: true, prose: 'O primeiro dia é humilhante. O segundo é só ruim. No terceiro, alguma coisa responde.', note: `Segundo caminho: ${r.path.name}.` } : r;
+  },
+  master_lesson: (ea) => {
+    const r = window.UVP_TECNICAS_MESTRE ? window.UVP_TECNICAS_MESTRE.lesson(ea.techId) : { ok: false, msg: 'Ninguém ensina isso aqui.' };
+    if (!r.ok) return r;
+    const quem = r.master.name || 'O mestre';
+    const prose = r.learned ? `${quem} não diz nada quando a técnica sai certa. Só para de corrigir, e isso basta.` : `${quem} mostra de novo, devagar, e manda repetir até o fim da tarde.`;
+    return { ok: true, prose, note: r.learned ? `Técnica aprendida: ${r.tech.name} (${r.tech.school}, estágio ${r.tech.stage}).` : `Aula ${r.done} de ${r.of}: ${r.tech.name}.` };
   },
   seal_pact: (ea) => {
     const r = window.UVP_POWER_ENGINE.sealPact(ea.scene);

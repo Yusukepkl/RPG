@@ -4316,6 +4316,8 @@
     add(pathCultureTechniques(powerPathById(ps.secondPath), second), () => ({ secondPath: true }));
     if (window.UVP_LORE_MOTOR && ps.secondPath) add(window.UVP_LORE_MOTOR.codexTechsForPath(powerPathById(ps.secondPath), second), () => ({ secondPath: true }));
     add(allSystemTechniques(sysId).filter(t => ps.learnedExtra.includes(t.id)));
+    // Técnicas de selo e de feitiçaria aprendidas com mestre (módulo 16).
+    if (window.UVP_TECNICAS_MESTRE) add(window.UVP_TECNICAS_MESTRE.learnedFor(ps, sysId));
     return Array.from(out.values()).sort((a, b) => a.stage - b.stage);
   }
 
@@ -4496,6 +4498,8 @@
       const ct = window.UVP_LORE_MOTOR.findCodexTech(id);
       if (ct && ct.system) return { tech: ct, systemId: ct.system };
     }
+    const mt = window.UVP_TECNICAS_MESTRE ? window.UVP_TECNICAS_MESTRE.byId(id) : null;
+    if (mt) return { tech: mt, systemId: mt.systemId };
     return null;
   }
 

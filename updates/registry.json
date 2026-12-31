@@ -6,24 +6,24 @@
   "updatedAt": "2026-12-20T01:11:21.230Z",
   "installedComponents": {
     "public/game.html": {
-      "sha256": "93cac88455d69f3a6fcdb2a85fc0d6d22dcad368601c374a083c104607bf4d19",
-      "size": 92942
+      "sha256": "f39f8a7294eb163995d76d37accabe32bd82392d34f70b453a9ace4862fd4ce5",
+      "size": 92995
     },
     "public/js/01-state-and-world-catalogs.js": {
       "sha256": "16e6611608bd6567dcbd135f667a9773b58cef4ebe6e4478a79e2b1529f9478c",
       "size": 174700
     },
     "public/js/02-rules-and-power-catalogs.js": {
-      "sha256": "ce1f7923760f8f831439e7f8483ebb6caa7fae46d6088bb3eda019a265629d56",
-      "size": 476490
+      "sha256": "0be514631d6a8c440e3ed66999612c09737d9b4909e535034e447da15d3289ea",
+      "size": 476627
     },
     "public/js/03-rules-authority.js": {
       "sha256": "5a57a7c671966b52f0bf4c70a46c7379141b88b2fd995ada0834a93a26f78b9b",
       "size": 87923
     },
     "public/js/04-core-engines.js": {
-      "sha256": "3e1f48d5496c92c600a0a65523e57b451f12d9705e4998b6b8f5216cdafa8e89",
-      "size": 96090
+      "sha256": "d26f086b19aba898f1e299cfbfc243b2b635cd91090249e9bd99af4a0e8b94aa",
+      "size": 96804
     },
     "public/js/05-systemic-engines-v5.js": {
       "sha256": "3c6856a956babc3c54a7ab101b4b0016686d264516801f9249b957ef4cfc8beb",
@@ -34,8 +34,8 @@
       "size": 87684
     },
     "public/js/07-narrative-engine.js": {
-      "sha256": "a9f2dc66a9f6b7b32beb7e2bb74b54870734fca4b61e7e9c3a4c2c36114223b8",
-      "size": 285942
+      "sha256": "c9331c369ca43021158cf4c048f21690d115b0a12b3d9e51c650440dd931320c",
+      "size": 287284
     },
     "public/js/08-ui-renderers.js": {
       "sha256": "5d9a1d5a6b38c1eb446926c202a72ee34541e57d49ee6d1d8c062d1f79f41914",
@@ -50,8 +50,8 @@
       "size": 8283
     },
     "public/js/11-expansion-engines-v6.js": {
-      "sha256": "c618e67b033f8af262d358ae4111e9fb53a07bcb974c4ef43c0afdae01dde1bf",
-      "size": 937406
+      "sha256": "a8363a46c3a43f9388b96da98056853b67dd0f19d0c2a4a8aa6d0310fd3e22b1",
+      "size": 937719
     },
     "public/js/12-core-infra-v5.js": {
       "sha256": "1d20ef5700cf9f73001434665946317c44208c1ebea02b44dd2ef2ca193ef24d",
