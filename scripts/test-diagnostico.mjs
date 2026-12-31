@@ -329,7 +329,7 @@ if (wantsBrowser) {
     });
 
     await t('TEL-03 parte dobrada abre com um toque e continua aberta depois de redesenhar', async () => {
-      const r = await page.eval(`(async () => { jumpToTab('mundo'); await new Promise(ok => setTimeout(ok, 120)); const shut = [...document.querySelectorAll('#tab-mundo details.uvp-fold:not([open]) > summary')].find(e => e.getClientRects().length);
+      const r = await page.eval(`(async () => { jumpToTab('mundo'); await new Promise(ok => setTimeout(ok, 120)); const more = document.querySelector('[data-world-group-btn="mais"]'); if (more) { more.click(); await new Promise(ok => setTimeout(ok, 120)); } const shut = [...document.querySelectorAll('#tab-mundo details.uvp-fold:not([open]) > summary')].find(e => e.getClientRects().length);
         const title = shut.textContent; shut.click(); await new Promise(ok => setTimeout(ok, 120)); renderMundo(); await new Promise(ok => setTimeout(ok, 120));
         return [...document.querySelectorAll('#tab-mundo details.uvp-fold')].some(d => d.open && d.querySelector('summary').textContent === title); })()`);
       assert.equal(r, true);
