@@ -13036,6 +13036,7 @@
       if (kind) { arcsComplete(a, 'arc4', tx); arcsOpen(a, 'arc5', tx, kind === 'atraso'); a.arcs.arc5.status = 'esperando'; }
     }
     if (a.current === 'arc5') arcs5Step(a, isl, day, tx);
+    sagaStep(a, day, tx);
     arcsConspiratorCheck(a, tx);
   }
 
@@ -13890,6 +13891,9 @@
       const from = regionOfPlace(here) === 'Grande Linha' ? islandPosition(here.code) : 0;
       return list.find(i => islandPosition(i.code) >= from + 60) || null;
     }
+    // Saga aberta noutra ilha: o convite aponta para ela (ir é escolha; a saga não espera).
+    const saga = sagaOn(a) && a.sagas && a.sagas.current;
+    if (saga && saga.code !== here.code) return islandByCode(saga.code) || null;
     if (a.current === 'arc5' && a.arcs.arc5.status === 'esperando' && arcsFreeCrew().length + 1 >= ARC_TUNING.minCrewAlive && a.stage) return a.stage.code === here.code ? null : islandByCode(a.stage.code);
     return null;
   }
@@ -13942,6 +13946,152 @@
     const clue = arcsTruthSource(a, here);
     if (clue) out.truth = clue;
     return out;
+  }
+
+  // ---- Sagas sem fim (0.22.0) ----
+  // Depois do arco 5 o diretor abre uma saga atrás da outra, sem limite: gancho, crise e desfecho numa
+  // ilha do mesmo mar do bando. A saga anda pelo relógio do mundo, com o bando ou sem ele, e o desfecho
+  // sai do que o bando fez naquela ilha enquanto ela durou (atos do mundo vivo, só lidos daqui).
+
+  function sagaOn(a) { return Boolean(a && a.arcs.arc5 && a.arcs.arc5.status === 'concluido'); }
+  function sagaBook(a) {
+    if (!a.sagas || typeof a.sagas !== 'object') a.sagas = { n: 0, current: null, nextDay: null, history: [] };
+    return a.sagas;
+  }
+  /** Um número da faixa [mín, máx] pela semente da partida. */
+  function sagaSpan(a, range, salt) { return range[0] + Math.floor(arcsRoll(a, salt) * (range[1] - range[0] + 1)) % (range[1] - range[0] + 1); }
+  function sagaText(tpl, s) { return arcText(tpl, { ilha: s.name, figura: s.figure, papel: s.papel }); }
+  /**
+   * Moldes de saga do códex (Antigravity, lidos por UVP_LORE_MOTOR.sagaTemplates quando existirem), no
+   * formato das regras; o que não tem gancho, crise e os quatro fins fica de fora. Sem nenhum válido,
+   * valem os moldes base de SAGA_MOLDS (02). Com menos de dois válidos também, porque a saga nunca repete o molde em seguida.
+   */
+  function sagaCodexMolds() {
+    const L = window.UVP_LORE_MOTOR;
+    let list = [];
+    try { list = L && typeof L.sagaTemplates === 'function' ? L.sagaTemplates() : []; } catch (err) { list = []; }
+    if (!Array.isArray(list)) return [];
+    const pick = (m, ...keys) => { for (const k of keys) if (m[k] !== undefined && m[k] !== null && m[k] !== '') return m[k]; return null; };
+    const deeds = (x) => (Array.isArray(x) ? x : []).map(String).filter(k => DEED_TYPES[k]);
+    return list.map(m => {
+      if (!m || typeof m !== 'object') return null;
+      const fig = pick(m, 'figure', 'figura') || {};
+      const out = {
+        id: String(pick(m, 'id') || ''), label: String(pick(m, 'label', 'nome', 'name') || ''),
+        paths: pick(m, 'paths', 'fama') || {}, figure: { kind: pick(fig, 'kind', 'tipo') === 'civil' ? 'civil' : 'combatente', papel: String(pick(fig, 'papel', 'role') || 'gente do porto') },
+        help: deeds(pick(m, 'help', 'ajuda', 'ajudar')), harm: deeds(pick(m, 'harm', 'piora', 'prejudicar')),
+        hook: pick(m, 'hook', 'gancho'), crisis: pick(m, 'crisis', 'crise'),
+        ajudou: pick(m, 'ajudou'), piorou: pick(m, 'piorou'), semA: pick(m, 'semA', 'sem_a'), semB: pick(m, 'semB', 'sem_b')
+      };
+      const ok = out.id && out.label && out.help.length && ['hook', 'crisis', 'ajudou', 'piorou', 'semA', 'semB'].every(k => typeof out[k] === 'string' && out[k].includes('{ilha}'));
+      return ok ? out : null;
+    }).filter(Boolean);
+  }
+  function sagaMolds() { const c = sagaCodexMolds(); return c.length >= 2 ? c : SAGA_MOLDS; }
+  function sagaMold(id) { return sagaMolds().find(m => m.id === id) || SAGA_MOLDS.find(m => m.id === id) || null; }
+
+  /** Molde pela fama do bando, nunca o mesmo da saga anterior. */
+  function sagaPickMold(a, S) {
+    const last = S.history[0] ? S.history[0].moldId : null;
+    const pathId = arcsPath(a).id;
+    const pool = sagaMolds().filter(m => m.id !== last);
+    const total = pool.reduce((n, m) => n + (Number(m.paths[pathId]) || 0) + 1, 0);
+    let r = arcsRoll(a, 'saga-molde|' + S.n) * total;
+    for (const m of pool) { r -= (Number(m.paths[pathId]) || 0) + 1; if (r < 0) return m; }
+    return pool[pool.length - 1];
+  }
+
+  /** Ilha do mesmo mar, perto do bando, fora das últimas ilhas de saga e do arquipélago de passagem. */
+  function sagaPickPlace(a, S) {
+    const recent = S.history.slice(0, SAGA_TUNING.recentPlaces).map(h => h.code);
+    const from = atlasIsland(state.islandCode) || (S.history[0] && atlasIsland(S.history[0].code)) || null;
+    const sea = from ? from.sea : null;
+    const fits = (isl) => isl && !isl.rumorOnly && !isPassageIsland(isl) && !recent.includes(isl.code) && !(window.UVP_WORLD_SYNC && window.UVP_WORLD_SYNC.isLocationDestroyed(isl.code));
+    let pool = ALL_ISLANDS.filter(isl => isl.sea === sea && fits(isl));
+    if (!pool.length) pool = ALL_ISLANDS.filter(fits);
+    if (from) pool = pool.slice().sort((x, y) => Math.abs(atlasPos(x) - atlasPos(from)) - Math.abs(atlasPos(y) - atlasPos(from)) || String(x.code).localeCompare(String(y.code)));
+    pool = pool.slice(0, SAGA_TUNING.nearIslands);
+    return pool.length ? pool[Math.floor(arcsRoll(a, 'saga-ilha|' + S.n) * pool.length) % pool.length] : null;
+  }
+
+  function sagaOpen(a, S, day, tx) {
+    const isl = sagaPickPlace(a, S);
+    if (!isl) return null;
+    const mold = sagaPickMold(a, S);
+    S.n += 1;
+    const n = S.n;
+    const region = regionOfPlace(isl);
+    const fig = window.UVP_PROCEDURAL_ENGINE.generateSagaFigure({ seed: a.seedKey + '|' + n, place: region, culture: isl.culture, kind: mold.figure.kind, avoidName: state.meta && state.meta.captainName });
+    const s = {
+      n, moldId: mold.id, code: isl.code, name: isl.name, region, figure: fig && fig.ok ? fig.name : 'alguém do porto', papel: mold.figure.papel,
+      phase: 'comeco', startedDay: day, crisisDay: day + sagaSpan(a, SAGA_TUNING.hookDays, 'saga-gancho|' + n), endDay: null, codexId: 'ARC-' + String(5 + n).padStart(3, '0')
+    };
+    s.endDay = s.crisisDay + sagaSpan(a, SAGA_TUNING.crisisDays, 'saga-crise|' + n);
+    S.current = s;
+    const hook = sagaText(mold.hook, s);
+    arcsCodex({ kind: 'ARC', id: s.codexId, name: 'Saga ' + n + ': ' + mold.label, summary: hook, sea: isl.sea }, 'rumor');
+    arcsCause('SAGA_STARTED', 'Saga ' + n + ': ' + hook, [isl.code], a.rootCauseId);
+    arcsLog(a, day, 'Começa a saga ' + n + ': ' + mold.label + ', em ' + isl.name + '.');
+    a.notes.push('Chega um boato de ' + isl.name + ': ' + hook);
+    if (tx) tx.queueEvent('SAGA_STARTED', { n, moldId: mold.id, code: isl.code, day }, { sourceEngine: 'UVP_ARCS' });
+    return s;
+  }
+
+  /** O que o bando fez na ilha da saga, do gancho até agora: a favor (+) ou contra (-) quem sofre. */
+  function sagaWeigh(s, day) {
+    const mold = sagaMold(s.moldId);
+    const deeds = (ensureLiving().deeds || []).filter(d => d && d.code === s.code && d.day >= s.startedDay && d.day <= day);
+    const help = deeds.filter(d => mold.help.includes(d.kind)).length;
+    const harm = deeds.filter(d => mold.harm.includes(d.kind)).length;
+    return { help, harm, acted: help + harm > 0 };
+  }
+
+  function sagaClose(a, S, s, day, tx) {
+    const mold = sagaMold(s.moldId);
+    const w = sagaWeigh(s, day);
+    const ending = !w.acted ? (arcsRoll(a, 'saga-fim|' + s.n) < 0.5 ? 'semA' : 'semB') : (w.help >= w.harm ? 'ajudou' : 'piorou');
+    const text = sagaText(mold[ending], s);
+    const here = arcsHere();
+    arcsCodex({ kind: 'ARC', id: s.codexId, summary: sagaText(mold.hook, s) + ' ' + text }, here && here.code === s.code ? 'confirmed' : 'rumor');
+    arcsCause('SAGA_ENDED', 'Saga ' + s.n + ': ' + text, [s.code], a.rootCauseId);
+    arcsLog(a, day, 'Termina a saga ' + s.n + ': ' + text);
+    if (w.acted) arcsJournal(day, text);
+    a.notes.push(text);
+    S.history.unshift({ n: s.n, moldId: s.moldId, code: s.code, name: s.name, figure: s.figure, startedDay: s.startedDay, endDay: day, ending });
+    if (S.history.length > SAGA_TUNING.historyKept) S.history.length = SAGA_TUNING.historyKept;
+    S.current = null;
+    S.nextDay = day + sagaSpan(a, SAGA_TUNING.calmDays, 'saga-calma|' + s.n);
+    if (tx) tx.queueEvent('SAGA_ENDED', { n: s.n, moldId: s.moldId, code: s.code, ending, day }, { sourceEngine: 'UVP_ARCS' });
+  }
+
+  /** Passo das sagas, no dia e na cena: abre, vira crise e fecha pelo relógio. */
+  function sagaStep(a, day, tx) {
+    if (!sagaOn(a)) return;
+    const S = sagaBook(a);
+    if (S.nextDay === null) S.nextDay = (Number(a.arcs.arc5.completedDay) || day) + sagaSpan(a, SAGA_TUNING.calmDays, 'saga-calma|0');
+    if (!S.current) { if (day >= S.nextDay) sagaOpen(a, S, day, tx); return; }
+    const s = S.current;
+    if (s.phase === 'comeco' && day >= s.crisisDay) {
+      s.phase = 'crise';
+      const here = arcsHere();
+      // A crise só chega à cena de quem está na ilha ou no mesmo mar; o resto lê no desfecho.
+      if (here && here.sea === (atlasIsland(s.code) || {}).sea) a.notes.push(sagaText(sagaMold(s.moldId).crisis, s));
+    }
+    if (s.phase === 'crise' && day >= s.endDay) sagaClose(a, S, s, day, tx);
+  }
+
+  /** Painel da saga (só leitura): a de agora e as últimas. */
+  function sagaView(a) {
+    if (!sagaOn(a)) return null;
+    const S = sagaBook(a);
+    const s = S.current;
+    const mold = s ? sagaMold(s.moldId) : null;
+    return {
+      n: S.n,
+      current: s ? { n: s.n, label: mold.label, place: s.name, code: s.code, phase: s.phase, figure: s.figure, text: sagaText(s.phase === 'crise' ? mold.crisis : mold.hook, s) } : null,
+      calmUntil: s ? null : S.nextDay,
+      past: S.history.slice(0, 5).map(h => ({ n: h.n, label: (sagaMold(h.moldId) || {}).label || '', place: h.name, ending: h.ending }))
+    };
   }
 
   // ---- Ações do capitão nos arcos livres ----
@@ -14049,7 +14199,7 @@
       milestones: c1 ? ARC5_MILESTONES.map(m => ({ id: m.id, label: m.label, done: Boolean(a.milestones[m.id]), day: a.milestones[m.id] ? a.milestones[m.id].day : null, text: a.milestones[m.id] ? a.milestones[m.id].text : '' })) : [],
       proofs: c1 ? a.proofs.map(p => p.proof) : [], nickname: a.nickname, supernovas: a.supernovas ? a.supernovas.map(s => Object.assign({}, s, { bounty: arcsPosterValue(s.alvo) })) : [],
       captured: a.captured ? Object.assign({}, a.captured) : null, truth: { done: a.truth.done, clues: a.truth.score, needed: ARC_TUNING.truthCluesNeeded, mysteryId: c1 ? a.mysteryId : null },
-      feats: Object.assign({}, a.feats), log: a.log.slice(0, 8)
+      feats: Object.assign({}, a.feats), log: a.log.slice(0, 8), saga: sagaView(a)
     };
   }
 
