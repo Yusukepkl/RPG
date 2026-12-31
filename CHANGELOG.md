@@ -53,6 +53,9 @@ Este arquivo conta o que entrou e o que saiu do jogo em cada versão, da mais no
 - Elementos na luta: oito, com fraqueza e resistência, lugar e tempo pesando, e a tabela à mostra para quem observa o inimigo.
 - Lore no motor (parte 1 da 0.15.0): pessoas (2.675), facções (240), tripulações (86), marcos (63), eventos (192) e mistérios (195) das culturas — Runeterra incluída — viraram dados usados por `UVP_NPC_ENGINE`, `UVP_LIVING_WORLD`, `UVP_CULTURE_ENGINE` e `UVP_MYSTERY_ENGINE`, mantendo segredos do mestre fora da tela do jogador e compatibilidade com saves antigos.
 - Lore no motor (parte 2 da 0.15.0): itens (1.570), criaturas do bestiário (1.055, incluindo fauna fraca E/D nos mares iniciais para a caça da 0.20.0), técnicas de 3 algarismos nos caminhos (1.800, 025 a 174) e regras especiais (21: Petricita, Gelo Verdadeiro, Vazio, armas Darkin, Névoa Negra, Hextec, Quimtec, Kairouseki, Forja Solar e as 12 culturas) viraram dados e funções em `UVP_EQUIPMENT_ENGINE`, `UVP_ECON_ENGINE`, `UVP_CRAFT_ENGINE` e `UVP_POWER_ENGINE`, no ritmo lento e sem quebrar saves antigos.
+- Sagas sem fim, parte 1 (0.22.0): depois do arco 5, a história segue em sagas sem limite, cada uma com gancho, crise e desfecho numa ilha do
+  mesmo mar. A saga acaba no dia dela, com o bando ou sem ele, e o fim sai do que o bando fez ali. Nunca o mesmo molde nem a mesma ilha em
+  seguida; vinte sagas dão perto de um ano e meio de história. Usa os moldes do códex quando existirem.
 - Cara nova de jogo de celular: rodapé com Mapa, Bando, Aventura, Diário e Capitão; menu com som, busca, Códex e opções;
   cena com imagem no topo, narração em papel claro e escolhas em botões grandes; criação em quatro passos; Mapa com
   atalhos no lugar dos blocos empilhados; Bando em cartas; letras Lilita One e Nunito (PR 340).
