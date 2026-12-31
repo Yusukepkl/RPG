@@ -66,7 +66,7 @@ acontecer. Pode reescrever o texto das linhas, com três cuidados:
 
 ## De onde veio
 
-`scripts/codex/extrair-do-jogo.mjs` fez a primeira migração em 23/12/2026, e
-`scripts/codex/migrar-v2.mjs` passou tudo para o formato acima no mesmo dia, sem perder
-nenhum dado nem nenhuma lore escrita. `scripts/codex/adicionar-colecoes.mjs` leva para cá uma lista
-de lore que ainda esteja no código. Nenhum dos três precisa rodar de novo.
+Um script fez a primeira migração em 23/12/2026 e outro passou tudo para o formato acima no
+mesmo dia, sem perder nenhum dado nem nenhuma lore escrita. Os dois, e o que trazia listas soltas do
+código, saíram do repositório em 31/12/2026 (rodar de novo apagaria o que foi escrito depois); estão
+no histórico do git.

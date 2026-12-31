@@ -1,9 +1,9 @@
 # Game Brief: Uma Vida de Pirata — Mundo Vivo
 
 <!-- Reverse-documented on 2026-12-20 from the existing game (public/game.html,
-     public/js/01..13), docs/arquivo/UVP_V5_EXECUTION_MANIFEST.md and docs/master/. Every field
+     public/js/01..13) and the V5 reports (removed 2026-12-31; see git history). Every field
      below is *(inferred (strong))* from the code and docs unless marked otherwise;
-     the person has not yet reviewed it. docs/master/ stays the detailed record. -->
+     the person has not yet reviewed it. -->
 
 ## In your words
 Um jogo de rpg vivo de pirata baseado em one piece que mistura vários mundos da cultura pop dos animes, dc, marvel e sem multiverso
@@ -61,7 +61,7 @@ O East Blue começa calmo e com poderes raros, mas sem armadura de roteiro. Um c
 - sistema de atualização · in the slice
 
 ## Keep
-- As 76 travas canônicas de `state.locks` (ver `docs/master/MASTER_RULES_AND_RESTRICTIONS.md`). *(inferred (strong))*
+- As 76 travas canônicas de `state.locks` (ver `state.locks` em public/js/01). *(inferred (strong))*
 - Era Única sem datas e idades travadas (`TIMELESS_SINGLE_ERA`, `agesLocked: true`). Decisão do usuário em 2026-12-19, segundo o manifesto.
 - Nome da tripulação Fantasma das Chamas e do navio Lavender (LOCK-46, LOCK-47).
 
