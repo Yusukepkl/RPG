@@ -344,6 +344,8 @@ function choiceLook(o) {
   return { icon: look.icon, tone };
 }
 
+/** O bloco "Mais desta cena" da Aventura fica aberto se o jogador abriu (só tela). */
+let playMoreOpen = false;
 function renderJogar() {
   const el = document.getElementById('tab-jogar');
   if (!state.started) {
@@ -691,7 +693,7 @@ function renderJogar() {
   // Quem não tem navio não tem casco nem porão para vigiar.
   const statusChips = [['Caixa', fmtBerries(state.meta.berries)]]
     .concat(hasOwnShip() ? [['Casco', `${state.meta.hull}%`], ['Comida', `${state.meta.supplies}%`]] : [])
-    .concat(state.meta.totalBounty > 0 ? [['Cartaz', fmtBerries(state.meta.totalBounty)]] : []);
+    ;
   const notes = Array.isArray(s.mechanicalNotes) ? s.mechanicalNotes : [];
   const fight = s.combatState && (s.combatState.round || s.combatState.active) ? s.combatState : null;
   // Fora da luta, o que ela deixou no corpo continua à vista: fôlego curto e feridas do capitão.
@@ -733,8 +735,14 @@ function renderJogar() {
     <div id="cena-atual" class="card uvp-hero" data-when="${esc(whenAndWhere)}">
       ${sceneIsland ? illustrationImg('ilha', sceneIsland, 'uvp-hero-img', { placeholder: HERO_BANNER_URI }) : `<img src="${HERO_BANNER_URI}" alt="" class="uvp-hero-img" decoding="async" loading="lazy">`}
       <div class="uvp-hero-shade" aria-hidden="true"></div>
+      <div class="uvp-hero-top">
+      <div class="uvp-hero-captain">
+        <span class="uvp-captain-badge uvp-captain-badge-sm" aria-hidden="true">${esc(String(captainDisplayName()).trim().charAt(0).toUpperCase())}</span>
+        <span class="min-w-0"><span class="uvp-hero-captain-name">${esc(captainDisplayName())}</span><span class="uvp-hero-captain-bounty">Recompensa ${esc(fmtBerries(state.meta.totalBounty || 0))}</span></span>
+      </div>
       <div class="uvp-hero-stats">
         ${statusChips.map(([k, v]) => `<span class="uvp-stat">${esc(k)} <strong>${esc(v)}</strong></span>`).join('')}
+      </div>
       </div>
       <div class="uvp-hero-body">
         <span class="uvp-hero-when">${esc(dayLine)}</span>
@@ -773,9 +781,13 @@ function renderJogar() {
           </div>
         </details>
       </div>
-        ${crewActsCardHtml(s)}
         <div id="jogar-apoio" class="space-y-4 min-w-0 lg:col-span-2">
-          ${s.arcMoment ? '' : arcCard}${rumoCard}
+          ${rumoCard}
+          <details id="jogar-mais" class="uvp-fold uvp-play-more"${playMoreOpen ? ' open' : ''}>
+          <summary><span class="text-sm font-bold">Mais desta cena: bando, arco, imagens e voz</span></summary>
+          <div class="space-y-4 pt-3">
+          ${crewActsCardHtml(s)}
+          ${s.arcMoment ? '' : arcCard}
           ${castStrip}
           <div class="card p-3 space-y-2">
             <div class="flex flex-wrap items-center gap-1.5">
@@ -796,6 +808,8 @@ function renderJogar() {
             </details>
           </div>
           ${crewCard}
+          </div>
+          </details>
           <div id="jogar-tempo" class="gm-only"></div>
         </div>
     </div>
@@ -896,7 +910,9 @@ function renderJogar() {
   };
   const support = document.getElementById('jogar-apoio');
   const timeHost = document.getElementById('jogar-tempo');
-  renderJogarExperienceOverlay(support);
+  const playMore = document.getElementById('jogar-mais');
+  if (playMore) playMore.addEventListener('toggle', () => { playMoreOpen = playMore.open; });
+  renderJogarExperienceOverlay(playMore ? playMore.querySelector(':scope > div') : support);
   if (typeof window !== 'undefined' && state.started) {
     if (window.UVP_EXPANSAO_COLOSSAL && typeof window.UVP_EXPANSAO_COLOSSAL.renderTimeControlBar === 'function') {
       window.UVP_EXPANSAO_COLOSSAL.renderTimeControlBar(timeHost, 'uvp-time-control-jogar');
@@ -3157,7 +3173,7 @@ function renderLocalV2() {
         </div>
         <div class="text-xs text-slate-300 leading-relaxed">${sc ? esc(sc.premise) : (isAtSea ? `Navegando em mar aberto no <strong>${esc(m.sea)}</strong>. Moradores de portos anteriores não estão a bordo.` : `Em <strong>${esc(m.name)}</strong> (${esc(activeSub.name)}), o próximo passo depende do rumo da narração em Jogar.`)}</div>
         <div class="flex flex-wrap gap-2 pt-1">
-          <button id="loc-go-jogar" class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 font-bold text-xs">Decidir em Jogar →</button>
+          <button id="loc-go-jogar" class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 font-bold text-xs">Decidir na Aventura</button>
           <button id="loc-go-mundo" class="px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-slate-200 text-xs">Mundo e rota →</button>
           <button id="loc-go-codex" class="px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-slate-200 text-xs">Buscar no Códex →</button>
         </div>
@@ -3252,7 +3268,7 @@ function renderLocalV2() {
 
       <div class="card p-4 space-y-3 text-xs">
         <h3 class="text-xs font-bold uppercase tracking-wider text-amber-200">Ações possíveis daqui</h3>
-        ${opts.length ? `<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">${opts.map(o => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1"><strong class="text-slate-100">${esc(o.label)}</strong>${sheetRowsHtml([['Rumo', o.rumo], ['Prioridade', o.prioridade], ['Risco', o.risco], ['Preço', o.preco]]).replace(/text-slate-400/g, 'text-[11px] text-slate-400')}<button class="loc-opt-jump mt-1 px-2 py-1 rounded bg-amber-500/20 border border-amber-400/50 text-amber-200 text-[10px] font-semibold">Julgar em Jogar →</button></div>`).join('')}</div>` : '<div class="text-slate-400">As ações desta cena aparecem na aba Jogar assim que a história iniciar.</div>'}
+        ${opts.length ? `<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">${opts.map(o => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1"><strong class="text-slate-100">${esc(o.label)}</strong>${sheetRowsHtml([['Rumo', o.rumo], ['Prioridade', o.prioridade], ['Risco', o.risco], ['Preço', o.preco]]).replace(/text-slate-400/g, 'text-[11px] text-slate-400')}<button class="loc-opt-jump mt-1 px-2 py-1 rounded bg-amber-500/20 border border-amber-400/50 text-amber-200 text-[10px] font-semibold">Julgar na Aventura</button></div>`).join('')}</div>` : '<div class="text-slate-400">As ações desta cena aparecem na Aventura assim que a história iniciar.</div>'}
       </div>
 
       <div class="card p-4 space-y-3 text-xs">
@@ -4339,7 +4355,7 @@ function atlasRegionCardHtml(region) {
     <div id="map-region" data-region="${esc(region)}" class="uvp-map-drawer uvp-map-region">
       <div class="flex flex-wrap items-baseline justify-between gap-x-2">
         <h4 class="font-bold text-amber-200">${esc(region)}${r.here ? ' <span class="text-[11px] font-normal text-emerald-300">o bando está aqui</span>' : ''}</h4>
-        <span class="text-[11px] text-slate-300 tabular-nums">Rank ${esc(r.min)} a ${esc(r.max)} · ${r.islands.toLocaleString('pt-BR')} ${r.islands === 1 ? 'ilha' : 'ilhas'}</span>
+        <span class="uvp-map-note">Rank ${esc(r.min)} a ${esc(r.max)} · ${r.islands.toLocaleString('pt-BR')} ${r.islands === 1 ? 'ilha' : 'ilhas'}</span>
       </div>
       <p class="text-slate-300">${esc(r.rule)}</p>
       <p class="${r.weather.bad ? 'text-rose-300' : 'text-slate-300'}"><strong>Hoje:</strong> ${esc(r.weather.label)}${r.weather.effects.length ? ', ' + esc(r.weather.effects.join(' e ')) : ''}.</p>
@@ -4377,7 +4393,7 @@ function atlasRouteHtml(isl) {
       <p class="text-slate-300"><strong class="text-slate-400">No caminho:</strong> ${seen.map(d => `<span class="tabular-nums">dia ${d.day}</span> <span class="${d.bad || d.slow ? 'text-rose-300' : ''}">${esc(d.label)}</span>`).join(', ')}${chosen.outlook.lateDays ? `. Deve atrasar ${chosen.outlook.lateDays} ${chosen.outlook.lateDays === 1 ? 'dia' : 'dias'}` : ''}.</p>
       ${hasOwnShip(state)
     ? `<button type="button" id="map-sail" class="uvp-btn-main uvp-btn-cta w-full">Zarpar para ${esc(isl.name)}</button>`
-    : '<p class="text-slate-400">Sem navio, a passagem se compra no cais, na aba Jogar.</p>'}`;
+    : '<p class="text-slate-400">Sem navio, a passagem se compra no cais, na Aventura.</p>'}`;
 }
 
 function renderAtlasInteractiveSvgMap(container) {
@@ -4604,7 +4620,8 @@ function foldTab(tab) {
  */
 function showCaptainCard() {
   const root = document.getElementById('tab-poderes');
-  if (!root || !state.started) return;
+  if (!root) return;
+  if (!state.started) return window.UVP_POWER_REGISTRY.renderHub(root);
   const cc = state.captainCanon || {};
   const name = state.meta.captainName || cc.name || 'Capitão';
   const skills = captainSheetSkills();
@@ -4625,8 +4642,22 @@ function showCaptainCard() {
         <div class="uvp-captain-power-stage">${esc(sk.kind)} · ${esc(sk.status)}</div>
         <div class="uvp-captain-power-next">${esc(sk.toEvolve)}</div>
       </div>`).join('')}</div>` : ''}`;
-  root.prepend(card);
+  // O livro de todos os poderes do mundo fica num bloco que abre: a aba abre na ficha, não numa enciclopédia.
+  // O livro desenha num lugar só dele, assim os filtros do livro não apagam a ficha.
+  const book = document.createElement('details');
+  book.className = 'uvp-fold uvp-power-book';
+  book.open = powerBookOpen;
+  book.innerHTML = '<summary><h3 class="text-sm font-bold">Todos os poderes do mundo</h3></summary>';
+  const inner = document.createElement('div');
+  inner.className = 'uvp-power-book-body';
+  book.appendChild(inner);
+  book.addEventListener('toggle', () => { powerBookOpen = book.open; });
+  root.innerHTML = '';
+  root.append(card, book);
+  return window.UVP_POWER_REGISTRY.renderHub(inner);
 }
+/** O livro de poderes da aba Capitão fica aberto se o jogador abriu (só tela). */
+let powerBookOpen = false;
 
 /**
  * Atalhos da aba Mapa (redesign de 30/12): o mapa aparece sozinho; notícias, facções, bandos, ilhas e o resto do
@@ -4849,9 +4880,7 @@ function _uvpRenderTab(tab) {
     case 'tripulacao': return renderTripulacaoV2();
     case 'poderes':
       if (window.UVP_POWER_REGISTRY && typeof window.UVP_POWER_REGISTRY.renderHub === 'function') {
-        const out = window.UVP_POWER_REGISTRY.renderHub();
-        showCaptainCard();
-        return out;
+        return showCaptainCard();
       }
       return null;
     case 'codex': return renderCodex();

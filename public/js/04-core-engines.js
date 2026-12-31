@@ -1396,8 +1396,8 @@ function fullRereadIntegration() {
 
   registerProvider({
     id: 'jutsus',
-    label: 'Jutsus (Ninjutsu / Taijutsu / Genjutsu)',
-    shortLabel: 'Jutsus',
+    label: 'Técnicas de selo (chakra)',
+    shortLabel: 'Selos',
     domainType: 'Técnica de Chakra',
     energySource: 'Chakra (físico + espiritual)',
     schemaFields: ['id', 'name', 'category', 'rank', 'nature', 'origin', 'cost', 'limit', 'desc'],
@@ -1440,8 +1440,8 @@ function fullRereadIntegration() {
 
   registerProvider({
     id: 'jujutsu',
-    label: 'Jujutsu (Energia Amaldiçoada)',
-    shortLabel: 'Jujutsu',
+    label: 'Feitiçaria amaldiçoada',
+    shortLabel: 'Feitiçaria',
     domainType: 'Feitiçaria & Domínios',
     energySource: 'Energia Amaldiçoada (negativa / reversa)',
     schemaFields: ['id', 'name', 'category', 'grade', 'origin', 'sureHit', 'cost', 'limit', 'desc'],
@@ -1584,7 +1584,7 @@ function fullRereadIntegration() {
    */
   registerProvider({
     id: 'power_systems_12',
-    label: 'Sistemas de Poder (12 afinidades + Fruta do Diabo)',
+    label: 'Afinidades (12 caminhos e as frutas)',
     shortLabel: 'Afinidades',
     domainType: 'Afinidade do personagem com estágios de domínio',
     energySource: 'Reserva própria de cada sistema (sobe com o estágio)',
@@ -1649,7 +1649,7 @@ function fullRereadIntegration() {
         '<div class="uvp-pwr-kpi"><div class="uvp-pwr-kpi-label">Naturezas de Energia</div><div class="uvp-pwr-kpi-value">' + Object.keys(POWER_NATURES).length + '</div></div>' +
       '</div>' +
       '<div class="space-y-2">' +
-        '<h3 class="font-display text-base font-bold text-slate-100">Escolha uma tradição</h3>' +
+        '<h3 class="font-display text-base font-bold text-slate-100">Tradições de poder</h3>' +
         '<p class="text-xs text-slate-400">Cada uma tem seu preço e seu limite. Toque para ver o que ela oferece.</p>' +
         '<div class="uvp-pwr-grid">' +
           list.map(p =>
