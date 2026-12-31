@@ -1,7 +1,8 @@
-name: Diagnóstico Safari
+name: Abre no Safari
 on:
+  pull_request:
   push:
-    branches: [claude/conserto-safari]
+    branches: [main]
 jobs:
   webkit:
     runs-on: ubuntu-latest
@@ -15,4 +16,5 @@ jobs:
       - run: bun install
       - run: npx vite build
       - run: npm i --no-save playwright@1 && npx playwright install --with-deps webkit chromium
-      - run: node scripts/test-safari-abertura.mjs dist
+      - name: Jogo montado abre no WebKit e no Chromium com todos os nomes globais
+        run: node scripts/test-safari-abertura.mjs dist

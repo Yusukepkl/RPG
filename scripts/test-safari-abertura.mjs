@@ -17,7 +17,7 @@ await new Promise(r => server.listen(0, r));
 const base = 'http://127.0.0.1:' + server.address().port;
 
 const html = fs.readFileSync(path.join(ROOT, 'game.html'), 'utf8');
-const mods = [...html.matchAll(/<script src="(\/js\/[^"]+)"/g)].map(m => m[1]);
+const mods = [...html.matchAll(/<script src="(\/js\/[^"?]+)/g)].map(m => m[1]);
 const nomes = [];
 for (const m of mods) {
   const src = fs.readFileSync(path.join('public', m), 'utf8');
