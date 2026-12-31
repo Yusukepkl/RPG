@@ -344,6 +344,8 @@ function choiceLook(o) {
   return { icon: look.icon, tone };
 }
 
+/** O bloco "Mais desta cena" da Aventura fica aberto se o jogador abriu (só tela). */
+let playMoreOpen = false;
 function renderJogar() {
   const el = document.getElementById('tab-jogar');
   if (!state.started) {
@@ -691,7 +693,7 @@ function renderJogar() {
   // Quem não tem navio não tem casco nem porão para vigiar.
   const statusChips = [['Caixa', fmtBerries(state.meta.berries)]]
     .concat(hasOwnShip() ? [['Casco', `${state.meta.hull}%`], ['Comida', `${state.meta.supplies}%`]] : [])
-    .concat(state.meta.totalBounty > 0 ? [['Cartaz', fmtBerries(state.meta.totalBounty)]] : []);
+    ;
   const notes = Array.isArray(s.mechanicalNotes) ? s.mechanicalNotes : [];
   const fight = s.combatState && (s.combatState.round || s.combatState.active) ? s.combatState : null;
   // Fora da luta, o que ela deixou no corpo continua à vista: fôlego curto e feridas do capitão.
@@ -733,8 +735,14 @@ function renderJogar() {
     <div id="cena-atual" class="card uvp-hero" data-when="${esc(whenAndWhere)}">
       ${sceneIsland ? illustrationImg('ilha', sceneIsland, 'uvp-hero-img', { placeholder: HERO_BANNER_URI }) : `<img src="${HERO_BANNER_URI}" alt="" class="uvp-hero-img" decoding="async" loading="lazy">`}
       <div class="uvp-hero-shade" aria-hidden="true"></div>
+      <div class="uvp-hero-top">
+      <div class="uvp-hero-captain">
+        <span class="uvp-captain-badge uvp-captain-badge-sm" aria-hidden="true">${esc(String(captainDisplayName()).trim().charAt(0).toUpperCase())}</span>
+        <span class="min-w-0"><span class="uvp-hero-captain-name">${esc(captainDisplayName())}</span><span class="uvp-hero-captain-bounty">Recompensa ${esc(fmtBerries(state.meta.totalBounty || 0))}</span></span>
+      </div>
       <div class="uvp-hero-stats">
         ${statusChips.map(([k, v]) => `<span class="uvp-stat">${esc(k)} <strong>${esc(v)}</strong></span>`).join('')}
+      </div>
       </div>
       <div class="uvp-hero-body">
         <span class="uvp-hero-when">${esc(dayLine)}</span>
@@ -773,9 +781,13 @@ function renderJogar() {
           </div>
         </details>
       </div>
-        ${crewActsCardHtml(s)}
         <div id="jogar-apoio" class="space-y-4 min-w-0 lg:col-span-2">
-          ${s.arcMoment ? '' : arcCard}${rumoCard}
+          ${rumoCard}
+          <details id="jogar-mais" class="uvp-fold uvp-play-more"${playMoreOpen ? ' open' : ''}>
+          <summary><span class="text-sm font-bold">Mais desta cena: bando, arco, imagens e voz</span></summary>
+          <div class="space-y-4 pt-3">
+          ${crewActsCardHtml(s)}
+          ${s.arcMoment ? '' : arcCard}
           ${castStrip}
           <div class="card p-3 space-y-2">
             <div class="flex flex-wrap items-center gap-1.5">
@@ -796,6 +808,8 @@ function renderJogar() {
             </details>
           </div>
           ${crewCard}
+          </div>
+          </details>
           <div id="jogar-tempo" class="gm-only"></div>
         </div>
     </div>
@@ -896,7 +910,9 @@ function renderJogar() {
   };
   const support = document.getElementById('jogar-apoio');
   const timeHost = document.getElementById('jogar-tempo');
-  renderJogarExperienceOverlay(support);
+  const playMore = document.getElementById('jogar-mais');
+  if (playMore) playMore.addEventListener('toggle', () => { playMoreOpen = playMore.open; });
+  renderJogarExperienceOverlay(playMore ? playMore.querySelector(':scope > div') : support);
   if (typeof window !== 'undefined' && state.started) {
     if (window.UVP_EXPANSAO_COLOSSAL && typeof window.UVP_EXPANSAO_COLOSSAL.renderTimeControlBar === 'function') {
       window.UVP_EXPANSAO_COLOSSAL.renderTimeControlBar(timeHost, 'uvp-time-control-jogar');
@@ -3157,7 +3173,7 @@ function renderLocalV2() {
         </div>
         <div class="text-xs text-slate-300 leading-relaxed">${sc ? esc(sc.premise) : (isAtSea ? `Navegando em mar aberto no <strong>${esc(m.sea)}</strong>. Moradores de portos anteriores não estão a bordo.` : `Em <strong>${esc(m.name)}</strong> (${esc(activeSub.name)}), o próximo passo depende do rumo da narração em Jogar.`)}</div>
         <div class="flex flex-wrap gap-2 pt-1">
-          <button id="loc-go-jogar" class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 font-bold text-xs">Decidir em Jogar →</button>
+          <button id="loc-go-jogar" class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 font-bold text-xs">Decidir na Aventura</button>
           <button id="loc-go-mundo" class="px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-slate-200 text-xs">Mundo e rota →</button>
           <button id="loc-go-codex" class="px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-slate-200 text-xs">Buscar no Códex →</button>
         </div>
@@ -3252,7 +3268,7 @@ function renderLocalV2() {
 
       <div class="card p-4 space-y-3 text-xs">
         <h3 class="text-xs font-bold uppercase tracking-wider text-amber-200">Ações possíveis daqui</h3>
-        ${opts.length ? `<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">${opts.map(o => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1"><strong class="text-slate-100">${esc(o.label)}</strong>${sheetRowsHtml([['Rumo', o.rumo], ['Prioridade', o.prioridade], ['Risco', o.risco], ['Preço', o.preco]]).replace(/text-slate-400/g, 'text-[11px] text-slate-400')}<button class="loc-opt-jump mt-1 px-2 py-1 rounded bg-amber-500/20 border border-amber-400/50 text-amber-200 text-[10px] font-semibold">Julgar em Jogar →</button></div>`).join('')}</div>` : '<div class="text-slate-400">As ações desta cena aparecem na aba Jogar assim que a história iniciar.</div>'}
+        ${opts.length ? `<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">${opts.map(o => `<div class="p-2.5 rounded-lg bg-slate-900 border border-slate-800 space-y-1"><strong class="text-slate-100">${esc(o.label)}</strong>${sheetRowsHtml([['Rumo', o.rumo], ['Prioridade', o.prioridade], ['Risco', o.risco], ['Preço', o.preco]]).replace(/text-slate-400/g, 'text-[11px] text-slate-400')}<button class="loc-opt-jump mt-1 px-2 py-1 rounded bg-amber-500/20 border border-amber-400/50 text-amber-200 text-[10px] font-semibold">Julgar na Aventura</button></div>`).join('')}</div>` : '<div class="text-slate-400">As ações desta cena aparecem na Aventura assim que a história iniciar.</div>'}
       </div>
 
       <div class="card p-4 space-y-3 text-xs">
@@ -3627,6 +3643,35 @@ function describeCrewEffect(key, val) {
   return map[key] ? map[key](val) : '';
 }
 
+/** Vaga tocada no Bando (só tela). */
+let crewVacancyPick = '';
+/** As funções sem ninguém, como cartas na grade do Bando (cara nova, 31/12): as seis primeiras e "+N outras vagas". */
+function crewVacancyCardsHtml() {
+  const ce = (typeof window !== 'undefined') ? window.UVP_CREW_ENGINE : null;
+  if (!ce) return '';
+  const active = new Set(ce.getCrewModifiers().activeClasses.map(a => a.id));
+  const open = ce.listClasses().filter(c => !c.captainOnly && !active.has(c.id));
+  const room = Math.max(0, 12 - ((state.crew || []).length + 1));
+  if (!open.length || !room) return '';
+  const shown = open.slice(0, Math.min(6, room));
+  const rest = Math.min(open.length, room) - shown.length;
+  return shown.map(c => `
+          <button type="button" data-vaga="${esc(c.id)}" aria-pressed="${crewVacancyPick === c.id}" class="uvp-crew-card uvp-crew-vacancy${crewVacancyPick === c.id ? ' is-on' : ''}">
+            <span class="uvp-crew-vacancy-face" aria-hidden="true"><i data-lucide="user-plus"></i></span>
+            <div class="uvp-crew-name">${esc(c.label)}</div>
+            <div class="uvp-crew-bond">vaga</div>
+          </button>`).join('') + (rest > 0 ? `
+          <div class="uvp-crew-card uvp-crew-vacancy uvp-crew-vacancy-more"><div class="uvp-crew-name">+${rest}</div><div class="uvp-crew-bond">outras vagas</div></div>` : '');
+}
+/** O que a vaga tocada dá ao bando, com os efeitos de verdade no motor. */
+function crewVacancyHintHtml() {
+  const ce = (typeof window !== 'undefined') ? window.UVP_CREW_ENGINE : null;
+  const c = ce && crewVacancyPick ? ce.findClass(crewVacancyPick) : null;
+  if (!c) return '';
+  const fx = Object.entries(c.effects || {}).map(([k, v]) => describeCrewEffect(k, v)).filter(Boolean);
+  return `<div id="trip-vacancy-hint" class="uvp-map-drawer" role="status"><strong class="uvp-map-isle">${esc(c.label)}</strong><p class="uvp-map-note">${esc(c.duty || '')}</p>${fx.length ? `<p class="text-sm font-bold" style="color: var(--cv-tide)">${fx.map(esc).join(' · ')}</p>` : ''}<p class="uvp-map-note">Ninguém entra por botão: a vaga se preenche com gente que o capitão conhece pela história.</p></div>`;
+}
+
 /** Painel "Funções a bordo": classes ativas, efeitos reais nos motores, funções vagas e pessoas já conhecidas. */
 function renderCrewClassesPanelHtml() {
   const ce = (typeof window !== 'undefined') ? window.UVP_CREW_ENGINE : null;
@@ -3907,11 +3952,15 @@ function renderTripulacaoV2() {
             <div class="uvp-crew-bond">${esc(m.bond || 'Comanda o bando')}</div>
           </button>
         `).join('')}
+        ${tripSearchQ ? '' : crewVacancyCardsHtml()}
       </div>
+      ${crewVacancyHintHtml()}
       ${renderCrewMemorialHtml()}
-      <p class="uvp-hint">Gente nova entra pela história. Cabem 12 no bando, contando com você.</p>
+      <p class="uvp-hint">Gente nova entra pela história. Toque numa vaga para ver o que ela dá ao bando.</p>
+      <details class="uvp-fold"><summary><span class="text-sm font-bold">Funções a bordo e troca de função</span></summary><div class="space-y-3 pt-2">
       ${renderCrewClassesPanelHtml()}
       ${renderCrewClassFormHtml()}
+      </div></details>
     `;
   } else if (tripSubTab === 'recap') {
     bodyHtml = `
@@ -4021,6 +4070,15 @@ function renderTripulacaoV2() {
           <p class="uvp-crew-hero-sub">${esc(shipDisplayName())} · ${(state.crew || []).length + 1} de 12 a bordo</p>
         </div>
       </div>
+      ${String((state.meta && state.meta.crewName) || '').trim() ? '' : `
+      <details class="uvp-crew-naming">
+        <summary class="uvp-btn-line">Dar um nome</summary>
+        <div class="uvp-crew-naming-body">
+          <label for="crew-name-input" class="uvp-map-note">Como o mar vai chamar o bando</label>
+          <input id="crew-name-input" type="text" maxlength="40" class="uvp-input" placeholder="Ex.: Bando da Maré Alta">
+          <button type="button" id="btn-crew-name" class="uvp-btn-main">Pôr o nome</button>
+        </div>
+      </details>`}
       <div class="uvp-segments" role="group" aria-label="Partes do bando">
         ${CREW_PARTS.map(p => `<button type="button" data-tsub="${p.subs[0]}" class="tsub-btn uvp-segment${p === partNow ? ' is-on' : ''}" aria-pressed="${p === partNow}">${p.label}</button>`).join('')}
       </div>
@@ -4033,6 +4091,16 @@ function renderTripulacaoV2() {
   `;
 
   el.querySelectorAll('.tsub-btn').forEach(b => b.addEventListener('click', () => { tripSubTab = b.dataset.tsub; renderTripulacaoV2(); }));
+  el.querySelectorAll('[data-vaga]').forEach(b => b.addEventListener('click', () => { crewVacancyPick = crewVacancyPick === b.dataset.vaga ? '' : b.dataset.vaga; renderTripulacaoV2(); const h = document.getElementById('trip-vacancy-hint'); if (h && h.scrollIntoView) h.scrollIntoView({ block: 'nearest' }); }));
+  const crewNameBtn = el.querySelector('#btn-crew-name');
+  if (crewNameBtn) crewNameBtn.addEventListener('click', () => {
+    const v = String((el.querySelector('#crew-name-input') || {}).value || '').replace(/\s+/g, ' ').trim().slice(0, 40);
+    if (!v) { showToast('Escreva o nome do bando.', 'err'); return; }
+    state.meta.crewName = v;
+    if (typeof saveState === 'function') saveState();
+    showToast('O bando agora se chama ' + v + '.', 'ok');
+    updateHeader(); renderTripulacaoV2();
+  });
   el.querySelectorAll('[data-shift]').forEach(sel => sel.addEventListener('change', () => {
     const r = window.UVP_CREW_ENGINE.assignShift(sel.dataset.shift, sel.value);
     showToast(r.ok ? r.note : r.msg, r.ok ? 'ok' : 'err');
@@ -4284,10 +4352,10 @@ function atlasRegionCardHtml(region) {
   const r = window.UVP_VOYAGE_ENGINE.seaReport(region);
   if (!r) return '';
   return `
-    <div id="map-region" data-region="${esc(region)}" class="p-3 rounded-lg bg-slate-900/90 border border-slate-800 space-y-1.5 text-xs">
+    <div id="map-region" data-region="${esc(region)}" class="uvp-map-drawer uvp-map-region">
       <div class="flex flex-wrap items-baseline justify-between gap-x-2">
         <h4 class="font-bold text-amber-200">${esc(region)}${r.here ? ' <span class="text-[11px] font-normal text-emerald-300">o bando está aqui</span>' : ''}</h4>
-        <span class="text-[11px] text-slate-300 tabular-nums">Rank ${esc(r.min)} a ${esc(r.max)} · ${r.islands.toLocaleString('pt-BR')} ${r.islands === 1 ? 'ilha' : 'ilhas'}</span>
+        <span class="uvp-map-note">Rank ${esc(r.min)} a ${esc(r.max)} · ${r.islands.toLocaleString('pt-BR')} ${r.islands === 1 ? 'ilha' : 'ilhas'}</span>
       </div>
       <p class="text-slate-300">${esc(r.rule)}</p>
       <p class="${r.weather.bad ? 'text-rose-300' : 'text-slate-300'}"><strong>Hoje:</strong> ${esc(r.weather.label)}${r.weather.effects.length ? ', ' + esc(r.weather.effects.join(' e ')) : ''}.</p>
@@ -4324,8 +4392,8 @@ function atlasRouteHtml(isl) {
       <div class="grid grid-cols-2 gap-2">${option(straight, 'direta', hasOwnShip(state) ? 'Rota direta' : 'De passagem')}${around && around.ok ? option(around, 'contorno', 'Contornar o mau tempo') : ''}</div>
       <p class="text-slate-300"><strong class="text-slate-400">No caminho:</strong> ${seen.map(d => `<span class="tabular-nums">dia ${d.day}</span> <span class="${d.bad || d.slow ? 'text-rose-300' : ''}">${esc(d.label)}</span>`).join(', ')}${chosen.outlook.lateDays ? `. Deve atrasar ${chosen.outlook.lateDays} ${chosen.outlook.lateDays === 1 ? 'dia' : 'dias'}` : ''}.</p>
       ${hasOwnShip(state)
-    ? `<button type="button" id="map-sail" class="w-full ${DESK_BTN} bg-emerald-500/20 border-emerald-400/50 text-emerald-200">Zarpar para ${esc(isl.name)}</button>`
-    : '<p class="text-slate-400">Sem navio, a passagem se compra no cais, na aba Jogar.</p>'}`;
+    ? `<button type="button" id="map-sail" class="uvp-btn-main uvp-btn-cta w-full">Zarpar para ${esc(isl.name)}</button>`
+    : '<p class="text-slate-400">Sem navio, a passagem se compra no cais, na Aventura.</p>'}`;
 }
 
 function renderAtlasInteractiveSvgMap(container) {
@@ -4355,88 +4423,110 @@ function renderAtlasInteractiveSvgMap(container) {
     planPath = `M ${at(here)} Q ${Math.round((here.coords.x + target.coords.x) / 2)} ${Math.round((here.coords.y + target.coords.y) / 2) - bend} ${at(target)}`;
   }
 
-  const zoneSvg = (id) => {
-    const z = ATLAS_MAP_ZONES[id];
-    const w = E.seaReport(id);
-    const on = id === region;
-    const round = id === 'Ilha dos Homens-Peixe' ? 21 : id === 'Portal do Inferno' ? 17 : 8;
-    const inset = id === 'Ilha dos Homens-Peixe' ? 24 : id === 'Portal do Inferno' ? 28 : 10;
-    const storm = w.weather.bad && !['Portal do Inferno', 'Ilha dos Homens-Peixe', 'Ilhas do Céu', 'Inferno'].includes(id);
-    return `<g data-mregion="${esc(id)}" role="button" tabindex="0" aria-pressed="${on}" aria-label="${esc(id)}. Hoje: ${esc(w.weather.label)}" class="cursor-pointer">
-          <rect x="${z.x}" y="${z.y}" width="${z.w}" height="${z.h}" rx="${round}" fill="${z.fill}" fill-opacity="${on ? 0.24 : 0.1}" stroke="${z.fill}" stroke-opacity="${on ? 0.95 : 0.35}" stroke-width="${on ? 2 : 1}"/>
-          <text x="${z.x + inset}" y="${z.y + (z.h < 45 ? (id === 'Portal do Inferno' ? 22 : 17) : 17)}" fill="${z.ink}" font-size="13" font-weight="bold">${esc(z.label)}</text>
-          ${storm ? `<text x="${z.x + inset}" y="${z.y + 32}" fill="#fda4af" font-size="12">${esc(w.weather.label)}</text>` : ''}
-        </g>`;
-  };
-  const pinSvg = (p) => {
-    const isCur = p.code === data.currentCode;
-    const isSel = Boolean(selected) && p.code === selected.code;
-    const known = data.revealed.includes(p);
-    const color = isCur ? '#fbbf24' : isSel ? '#34d399' : '#e2e8f0';
-    const right = p.coords.x > 200;
-    const name = `${(window.UVP_ATLAS.getMarker(p.code) || {}).icon || ''} ${p.name}`.trim();
-    return `<g class="atlas-pin cursor-pointer" data-pcode="${esc(p.code)}" role="button" tabindex="0" aria-label="${esc(p.name)}${isCur ? ', o bando está aqui' : known ? '' : ', dá para ir'}">
-          <circle cx="${p.coords.x}" cy="${p.coords.y}" r="${isSel || isCur ? 6 : known ? 4 : 3.5}" fill="${known || isSel ? color : '#0b0e14'}" stroke="${known || isSel ? '#0b0e14' : color}" stroke-width="1.5"/>
-          ${isCur || isSel ? `<text x="${p.coords.x + (right ? -10 : 10)}" y="${p.coords.y + (isCur && !isSel ? 19 : here && !isCur && Math.abs(p.coords.x - here.coords.x) < 60 && Math.abs(p.coords.y - here.coords.y) < 14 ? -17 : -9)}" text-anchor="${right ? 'end' : 'start'}" fill="${color}" stroke="#070b12" stroke-width="3" paint-order="stroke" font-size="13" font-weight="bold">${esc(name.length > 26 ? name.slice(0, 25) + '…' : name)}</text>` : ''}
-          <circle cx="${p.coords.x}" cy="${p.coords.y}" r="11" fill="transparent"/>
-        </g>`;
-  };
   // A escolhida e a ilha do bando por último: o nome delas fica por cima dos outros pontos.
   const weight = (p) => (p.code === data.currentCode ? 2 : 0) + (selected && p.code === selected.code ? 1 : 0);
 
+  // Carta do mar (cara nova, 31/12): o mar do bando ocupa a tela, os mares viram botões embaixo e a ilha escolhida abre numa gaveta.
+  const zone = ATLAS_MAP_ZONES[region] || ATLAS_MAP_ZONES['Mar do Leste'];
+  const vw = zone.w + 8;
+  const vh = Math.max(zone.h + 8, Math.round(vw / 1.6));
+  const vx = zone.x - 4;
+  const vy = Math.round(zone.y + zone.h / 2 - vh / 2);
+  const u = vw / 340; // um ponto do desenho, na escala da tela
+  const inZone = (p) => regionOfPlace(p) === region;
+  const zonePins = pins.filter(inZone);
+  const seaR = E.seaReport(region) || { islands: 0, weather: { label: '' } };
+  const knownHere = data.revealed.filter(inZone).length;
+  const isle = (p) => {
+    const r = (p.code === data.currentCode ? 9 : data.revealed.includes(p) ? 7 : 0) * u;
+    if (!r) return '';
+    const { x, y } = p.coords;
+    return `<g aria-hidden="true"><ellipse cx="${x}" cy="${y}" rx="${(r * 2.2).toFixed(2)}" ry="${(r * 1.5).toFixed(2)}" fill="#F2D79B"/><ellipse cx="${(x - r * 0.2).toFixed(2)}" cy="${(y - r * 0.15).toFixed(2)}" rx="${(r * 1.4).toFixed(2)}" ry="${(r * 0.95).toFixed(2)}" fill="#5FB36B"/></g>`;
+  };
+  const chartPin = (p) => {
+    const isCur = p.code === data.currentCode;
+    const isSel = Boolean(selected) && p.code === selected.code;
+    const known = data.revealed.includes(p);
+    const r = (isCur ? 9 : isSel ? 10 : 7) * u;
+    const name = `${(window.UVP_ATLAS.getMarker(p.code) || {}).icon || ''} ${p.name}`.trim();
+    const right = p.coords.x > zone.x + zone.w * 0.6;
+    const label = isCur || isSel
+      ? `<text x="${(p.coords.x + (right ? -1 : 1) * 14 * u).toFixed(2)}" y="${(p.coords.y - 12 * u).toFixed(2)}" text-anchor="${right ? 'end' : 'start'}" font-size="${(13 * u).toFixed(2)}" font-weight="900" fill="#FFF6E5" stroke="#08223A" stroke-width="${(3 * u).toFixed(2)}" paint-order="stroke">${esc(name)}</text>`
+      : '';
+    const fill = isCur ? '#FFC23A' : isSel ? '#FFF6E5' : 'none';
+    return `<g class="atlas-pin cursor-pointer" data-pcode="${esc(p.code)}" role="button" tabindex="0" aria-label="${esc(p.name)}${isCur ? ', o bando está aqui' : known ? '' : ', dá para ir'}">
+          ${isCur ? `<circle cx="${p.coords.x}" cy="${p.coords.y}" r="${(r * 1.8).toFixed(2)}" fill="#FFC23A" opacity="0.35"/>` : ''}
+          <circle cx="${p.coords.x}" cy="${p.coords.y}" r="${r.toFixed(2)}" fill="${fill}" stroke="${isCur || isSel ? '#08223A' : '#FFF6E5'}" stroke-width="${(3 * u).toFixed(2)}"/>
+          ${label}
+          <circle cx="${p.coords.x}" cy="${p.coords.y}" r="${(22 * u).toFixed(2)}" fill="transparent"/>
+        </g>`;
+  };
+  const waves = [0.2, 0.45, 0.7].map((f, i) => {
+    const x = vx + vw * (i === 1 ? 0.55 : 0.08 + i * 0.3); const y = vy + vh * f; const w = 20 * u;
+    return `<path d="M ${x.toFixed(1)} ${y.toFixed(1)} q ${(w / 2).toFixed(1)} ${(-5 * u).toFixed(1)} ${w.toFixed(1)} 0 t ${w.toFixed(1)} 0" stroke="#3FA3D6" stroke-width="${(2 * u).toFixed(2)}" fill="none"/>`;
+  }).join('');
+  const grid = [1, 2, 3].map(k => `<path d="M ${vx} ${(vy + vh * k / 4).toFixed(1)} H ${vx + vw} M ${(vx + vw * k / 4).toFixed(1)} ${vy} V ${vy + vh}" stroke="#1A6E9E" stroke-width="${u.toFixed(2)}"/>`).join('');
+  const seaChip = (id) => {
+    const on = id === region;
+    const w = E.seaReport(id);
+    return `<button type="button" data-mregion="${esc(id)}" aria-pressed="${on}" class="uvp-sea-chip${on ? ' is-on' : ''}" aria-label="${esc(id)}. Hoje: ${esc(w ? w.weather.label : '')}">${esc(ATLAS_MAP_ZONES[id].label)}</button>`;
+  };
+
   const card = document.createElement('div');
   card.id = 'atlas-svg-map-card';
-  card.className = 'card p-3 mb-3 space-y-3 border-amber-500/40 bg-slate-950/90';
+  card.className = 'card uvp-map mb-3';
+  card.dataset.noFold = '1';
   card.innerHTML = `
-    <div>
-      <h3 class="font-display text-sm font-bold text-amber-300">Mapa do mundo</h3>
-      <p class="text-[11px] text-slate-400"><strong class="text-emerald-300 tabular-nums">${data.revealed.length}</strong> ${data.revealed.length === 1 ? 'ilha conhecida' : 'ilhas conhecidas'}, <strong class="text-amber-200 tabular-nums">${data.hiddenCount.toLocaleString('pt-BR')}</strong> na neblina. Toque num mar para ver a regra dele. Pontos vazados são ilhas aonde dá para ir hoje.</p>
+    <h2 class="sr-only">Mapa</h2>
+    <div class="uvp-map-head">
+      <h3 class="uvp-map-title">${esc(region)}</h3>
+      <p class="uvp-map-sub">${esc(seaR.weather.label || '')}${seaR.weather.label ? ' · ' : ''}<strong class="tabular-nums">${knownHere.toLocaleString('pt-BR')}</strong> de <span class="tabular-nums">${Number(seaR.islands || 0).toLocaleString('pt-BR')}</span> ${seaR.islands === 1 ? 'ilha conhecida' : 'ilhas conhecidas'}</p>
     </div>
-    <div class="rounded-xl overflow-hidden border border-amber-500/30 bg-[#070b12]">
-      <svg viewBox="0 0 340 452" class="w-full h-auto block" role="group" aria-label="Mapa do mundo com as dez regiões">
-        ${['Ilhas do Céu', 'Mar do Norte', 'Mar do Leste', 'Mar do Oeste', 'Mar do Sul', 'Grande Linha', 'Novo Mundo', 'Inferno'].map(zoneSvg).join('')}
-        <g aria-hidden="true">
-          <rect x="163" y="62" width="14" height="338" rx="3" fill="#7f1d1d"/>
-          <text x="174" y="142" fill="#fecaca" font-size="12" font-weight="bold" transform="rotate(-90 174 142)">Linha Vermelha</text>
-          <path d="M 6 170 H 160 M 180 170 H 334 M 6 302 H 160 M 180 302 H 334" stroke="#94a3b8" stroke-opacity="0.5" stroke-dasharray="2 5"/>
-          <rect x="100" y="254" width="140" height="42" rx="21" fill="#070b12"/>
-        </g>
-        ${['Portal do Inferno', 'Ilha dos Homens-Peixe'].map(zoneSvg).join('')}
-        ${walkedPath ? `<path d="${walkedPath}" fill="none" stroke="#d4a64a" stroke-width="1.5" stroke-dasharray="4 4" stroke-opacity="0.7"/>` : ''}
-        ${planPath ? `<path id="map-plan" d="${planPath}" fill="none" stroke="#34d399" stroke-width="2"/>` : ''}
-        ${pins.slice().sort((a, b) => weight(a) - weight(b)).map(pinSvg).join('')}
+    <div class="uvp-map-chart">
+      <svg viewBox="${vx} ${vy} ${vw} ${vh}" preserveAspectRatio="xMidYMid meet" class="w-full h-auto block" role="group" aria-label="Carta de ${esc(region)} com a ilha do bando e as ilhas ao alcance">
+        <rect x="${vx}" y="${vy}" width="${vw}" height="${vh}" fill="#0F5D8C"/>
+        ${grid}${waves}
+        ${zonePins.map(isle).join('')}
+        ${walkedPath ? `<path d="${walkedPath}" fill="none" stroke="#FFC23A" stroke-width="${(2 * u).toFixed(2)}" stroke-dasharray="${(4 * u).toFixed(2)} ${(5 * u).toFixed(2)}" stroke-opacity="0.6"/>` : ''}
+        ${planPath ? `<path id="map-plan" d="${planPath}" fill="none" stroke="#FFF6E5" stroke-width="${(3 * u).toFixed(2)}" stroke-linecap="round" stroke-dasharray="${(2 * u).toFixed(2)} ${(9 * u).toFixed(2)}"/>` : ''}
+        ${zonePins.slice().sort((a, b) => weight(a) - weight(b)).map(chartPin).join('')}
       </svg>
+      <p class="uvp-map-fog">${data.hiddenCount.toLocaleString('pt-BR')} ilhas ainda na neblina, no mundo todo</p>
+    </div>
+    <div class="uvp-map-seas" role="group" aria-label="Mares">
+      ${['Mar do Leste', 'Mar do Oeste', 'Mar do Norte', 'Mar do Sul', 'Grande Linha', 'Ilha dos Homens-Peixe', 'Novo Mundo', 'Ilhas do Céu', 'Portal do Inferno', 'Inferno'].map(seaChip).join('')}
     </div>
     ${active ? `
-      <div class="p-3 rounded-lg bg-slate-900/90 border border-emerald-400/40 space-y-1.5 text-xs">
-        <p class="text-emerald-200">No mar, de ${esc(active.fromName || '')} para ${esc(active.toName || '')}. ${Math.ceil(active.daysRemaining) === 1 ? 'Falta 1 dia' : 'Faltam ' + Math.ceil(active.daysRemaining) + ' dias'}.</p>
-        <button type="button" id="map-sea-day" class="${DESK_BTN} bg-emerald-500/20 border-emerald-400/50 text-emerald-200">Navegar mais um dia</button>
+      <div class="uvp-map-drawer">
+        <p class="uvp-map-note">No mar, de ${esc(active.fromName || '')} para ${esc(active.toName || '')}. ${Math.ceil(active.daysRemaining) === 1 ? 'Falta 1 dia' : 'Faltam ' + Math.ceil(active.daysRemaining) + ' dias'}.</p>
+        <button type="button" id="map-sea-day" class="uvp-btn-main w-full">Navegar mais um dia</button>
       </div>` : ''}
+    ${selMeta ? `
+      <div id="map-island" class="uvp-map-drawer">
+        <span class="uvp-map-grip" aria-hidden="true"></span>
+        <div>
+          <h4 class="uvp-map-isle">${esc(selMeta.name)}</h4>
+          <p class="uvp-map-sub">Ilha rank ${esc(selMeta.tier || 'E')} · ${esc(selMeta.authority || 'conselho local')} manda no porto</p>
+          <p class="uvp-map-note">${esc(selMeta.sea)}${selMeta.sub ? ', ' + esc(selMeta.sub) : ''} · ${esc(selMeta.people || selMeta.culture || 'Cultura própria')}${discInfo && selMeta.visited ? ` · lugares visitados: ${discInfo.visitedPlaces.length} de ${discInfo.all.length}` : ''}</p>
+        </div>
+        ${active || (here && selected.code === here.code) ? '' : atlasRouteHtml(selected)}
+        <div class="uvp-map-marks" role="group" aria-label="Marcar ${esc(selMeta.name)}">
+          ${Object.entries(window.UVP_ATLAS.markers).map(([id, mk]) => {
+            const on = (window.UVP_ATLAS.getMarker(selMeta.code) || {}).id === id;
+            return `<button type="button" data-mapmark="${id}" aria-pressed="${on}" class="uvp-sea-chip${on ? ' is-on' : ''}">${mk.icon} ${esc(mk.label)}</button>`;
+          }).join('')}
+          ${here && selected.code === here.code ? '<button type="button" data-go-local class="uvp-btn-line">Ver a ilha</button>' : ''}
+        </div>
+      </div>
+    ` : ''}
     ${atlasRegionCardHtml(region)}
     ${!active && data.destinations.length ? `
-      <label class="block text-xs text-slate-300">Para onde ir
-        <select id="map-dest" class="mt-1 w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-slate-100">
+      <label class="uvp-map-dest">Para onde ir
+        <select id="map-dest" class="uvp-input">
           <option value="">Escolha uma ilha ao alcance (${data.destinations.length})</option>
           ${data.destinations.map(d => `<option value="${esc(d.code)}" ${selected && d.code === selected.code ? 'selected' : ''}>${esc(d.name)} · ${esc(d.region)} (${d.days} ${d.days === 1 ? 'dia' : 'dias'})</option>`).join('')}
         </select>
       </label>` : ''}
-    ${selMeta ? `
-      <div id="map-island" class="p-3 rounded-lg bg-slate-900/90 border border-slate-800 space-y-2 text-xs">
-        <div class="space-y-0.5">
-          <h4 class="font-bold text-amber-200">${esc(selMeta.name)}</h4>
-          <p class="text-slate-300">${esc(selMeta.sea)}${selMeta.sub ? ', ' + esc(selMeta.sub) : ''} · ${esc(selMeta.people || selMeta.culture || 'Cultura própria')} · rank ${esc(selMeta.tier || 'E')}</p>
-          <p class="text-slate-400">Quem manda: ${esc(selMeta.authority || 'conselho local')}${discInfo && selMeta.visited ? ` · lugares visitados: ${discInfo.visitedPlaces.length} de ${discInfo.all.length}` : ''}</p>
-        </div>
-        ${active || (here && selected.code === here.code) ? '' : atlasRouteHtml(selected)}
-        <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Marcar ${esc(selMeta.name)}">
-          ${Object.entries(window.UVP_ATLAS.markers).map(([id, mk]) => {
-            const on = (window.UVP_ATLAS.getMarker(selMeta.code) || {}).id === id;
-            return `<button type="button" data-mapmark="${id}" aria-pressed="${on}" class="px-2 py-1 rounded border text-[11px] ${on ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${mk.icon} ${esc(mk.label)}</button>`;
-          }).join('')}
-          ${here && selected.code === here.code ? '<button type="button" data-go-local class="px-2.5 py-1 rounded bg-sky-900/50 border border-sky-400/50 text-sky-200 text-[11px]">Ver a ilha no Local</button>' : ''}
-        </div>
-      </div>
-    ` : ''}
   `;
 
   if (container.firstChild) container.insertBefore(card, container.firstChild);
@@ -4503,7 +4593,7 @@ function foldTab(tab) {
   let order = 0;
   cards.forEach(card => {
     const title = card.querySelector('h1, h2, h3');
-    if (!title || card.tagName === 'DETAILS' || title.closest('details')) return;
+    if (!title || card.tagName === 'DETAILS' || title.closest('details') || card.dataset.noFold) return;
     const key = tab + '|' + title.textContent.replace(/[\d.,/()%]+/g, '').trim();
     const fold = document.createElement('details');
     fold.className = 'uvp-fold';
@@ -4530,7 +4620,8 @@ function foldTab(tab) {
  */
 function showCaptainCard() {
   const root = document.getElementById('tab-poderes');
-  if (!root || !state.started) return;
+  if (!root) return;
+  if (!state.started) return window.UVP_POWER_REGISTRY.renderHub(root);
   const cc = state.captainCanon || {};
   const name = state.meta.captainName || cc.name || 'Capitão';
   const skills = captainSheetSkills();
@@ -4551,8 +4642,22 @@ function showCaptainCard() {
         <div class="uvp-captain-power-stage">${esc(sk.kind)} · ${esc(sk.status)}</div>
         <div class="uvp-captain-power-next">${esc(sk.toEvolve)}</div>
       </div>`).join('')}</div>` : ''}`;
-  root.prepend(card);
+  // O livro de todos os poderes do mundo fica num bloco que abre: a aba abre na ficha, não numa enciclopédia.
+  // O livro desenha num lugar só dele, assim os filtros do livro não apagam a ficha.
+  const book = document.createElement('details');
+  book.className = 'uvp-fold uvp-power-book';
+  book.open = powerBookOpen;
+  book.innerHTML = '<summary><h3 class="text-sm font-bold">Todos os poderes do mundo</h3></summary>';
+  const inner = document.createElement('div');
+  inner.className = 'uvp-power-book-body';
+  book.appendChild(inner);
+  book.addEventListener('toggle', () => { powerBookOpen = book.open; });
+  root.innerHTML = '';
+  root.append(card, book);
+  return window.UVP_POWER_REGISTRY.renderHub(inner);
 }
+/** O livro de poderes da aba Capitão fica aberto se o jogador abriu (só tela). */
+let powerBookOpen = false;
 
 /**
  * Atalhos da aba Mapa (redesign de 30/12): o mapa aparece sozinho; notícias, facções, bandos, ilhas e o resto do
@@ -4775,9 +4880,7 @@ function _uvpRenderTab(tab) {
     case 'tripulacao': return renderTripulacaoV2();
     case 'poderes':
       if (window.UVP_POWER_REGISTRY && typeof window.UVP_POWER_REGISTRY.renderHub === 'function') {
-        const out = window.UVP_POWER_REGISTRY.renderHub();
-        showCaptainCard();
-        return out;
+        return showCaptainCard();
       }
       return null;
     case 'codex': return renderCodex();
