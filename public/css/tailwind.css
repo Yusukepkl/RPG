@@ -1867,6 +1867,9 @@ video {
 .accent-amber-400 {
   accent-color: #D4A24C;
 }
+.opacity-50 {
+  opacity: 0.5;
+}
 .opacity-65 {
   opacity: 0.65;
 }
