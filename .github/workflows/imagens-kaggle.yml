@@ -17,6 +17,8 @@ on:
         description: "Placa no Kaggle: NvidiaTeslaT4 (T4 x2) ou padrao (P100)"
         required: false
         default: NvidiaTeslaT4
+  schedule:
+    - cron: "7,22,37,52 * * * *"
 
 permissions:
   contents: write

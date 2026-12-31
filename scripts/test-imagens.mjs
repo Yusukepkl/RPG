@@ -63,7 +63,9 @@ await t('FIC-07 nada no jogo, no servidor nem na automação gera imagem', () =>
   const files = [...fs.readdirSync('public/js').filter(f => f.endsWith('.js') && !f.startsWith('00-codex')).map(f => 'public/js/' + f), 'public/game.html', 'src/server/apiApp.ts'];
   const bad = files.filter(f => /\/api\/ilustracao|functions\/v1\/ilustracao|raw\.githubusercontent|issues\/new|Gerar imagem|Gerar pelo GitHub/.test(fs.readFileSync(f, 'utf8')));
   assert.deepEqual(bad, []);
-  assert.doesNotMatch(fs.readFileSync('.github/workflows/imagens-kaggle.yml', 'utf8'), /schedule:/);
+  // O relógio do Kaggle voltou a pedido do Jhon (31/12): ele só gera o acervo, nunca uma imagem pedida pelo jogo.
+  const kaggle = fs.readFileSync('.github/workflows/imagens-kaggle.yml', 'utf8');
+  assert.doesNotMatch(kaggle, /repository_dispatch|issues:|issue_comment|workflow_run/, 'o Kaggle não pode atender pedido vindo do jogo');
 });
 
 const { page, close } = await openRealBrowser();
