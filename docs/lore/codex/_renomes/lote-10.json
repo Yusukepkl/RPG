@@ -1,15 +1,573 @@
 {
   "lote": 10,
-  "nota": "Nomes que ficaram de fora dos lotes 1 a 9 e trocados no fechamento da 0.14.0 (31/12).",
   "nomes": {
-    "CAN-JUBILEU": { "nome": "Jussara Lima", "trocar": [], "antigo": "Jubileu" },
-    "CAN-VAMPIRA-ROGUE": { "nome": "Rosana Vidal", "trocar": ["Vampira"], "antigo": "Vampira (Rogue)" },
-    "CAN-HOMEM-DE-GELO-BOBBY-DRAKE": { "nome": "Bruno Geada", "trocar": ["Homem de Gelo"], "antigo": "Homem de Gelo (Bobby Drake)" },
-    "CAN-RUKIA-KUCHIKI": { "nome": "Sayuri Kanzaki", "trocar": ["Rukia", "Kuchiki"], "antigo": "Rukia Kuchiki" },
-    "CAN-JIM-GORDON": { "nome": "Gaspar Godinho", "trocar": ["Gordon"], "antigo": "Jim Gordon" },
-    "texto-oliver-queen": { "nome": "Sandro Vianna", "trocar": [], "antigo": "Oliver Queen" },
-    "texto-wyper": { "nome": "Aruã", "trocar": [], "antigo": "Wyper" },
-    "texto-zodd": { "nome": "Tauro", "trocar": [], "antigo": "Zodd" },
-    "texto-shihouin": { "nome": "Shirasaka", "trocar": [], "antigo": "Shihouin" }
+    "COR-FAC-cipher-pol-sombra": {
+      "nome": "Polícia Secreta, Ramo das Sombras",
+      "trocar": [],
+      "antigo": "Escritório da Tinta Apagada",
+      "genero": "f"
+    },
+    "COR-FAC-corsarios-do-governo": {
+      "nome": "Corsários Licenciados do Governo",
+      "trocar": [],
+      "antigo": "Frota do Alvará de Ferro",
+      "genero": "mp"
+    },
+    "COR-FAC-frota-dos-imperadores": {
+      "nome": "Pacto dos Quatro Imperadores",
+      "trocar": [],
+      "antigo": "Junta das Quatro Âncoras",
+      "genero": "m"
+    },
+    "COR-FAC-guilda-dos-carpinteiros": {
+      "nome": "Sociedade da Quilha Firme",
+      "trocar": [
+        "Galley-La"
+      ],
+      "antigo": "Companhia Galley-La dos Estaleiros"
+    },
+    "DOJ-FAC-gotei-treze-maritimo": {
+      "nome": "Treze Lanternas da Muralha",
+      "trocar": [
+        "Gotei"
+      ],
+      "antigo": "Gotei Treze Marítimo"
+    },
+    "DOJ-FAC-ordem-quincy-cruz": {
+      "nome": "Fraternidade da Flecha de Sal",
+      "trocar": [
+        "Wandenreich"
+      ],
+      "antigo": "Ordem Quincy da Cruz Branca"
+    },
+    "DOJ-FAC-espadas-das-dunas": {
+      "nome": "Corte do Salitre Seco",
+      "trocar": [],
+      "antigo": "Espadas das Dunas Brancas"
+    },
+    "DOJ-FAC-visoreds-exilados": {
+      "nome": "Remadores da Cara Partida",
+      "trocar": [
+        "Visored"
+      ],
+      "antigo": "Exilados da Máscara"
+    },
+    "DOJ-FAC-xcution-fullbringers": {
+      "nome": "Oficina dos Pertences Velhos",
+      "trocar": [
+        "Xcution",
+        "Fullbringers"
+      ],
+      "antigo": "Círculo dos Objetos Vivos"
+    },
+    "DOJ-FAC-divisao-real-alta": {
+      "nome": "Zeladores da Forja de Cima",
+      "trocar": [],
+      "antigo": "Guarda Real da Lagoa Alta"
+    },
+    "ficha-fac-gov": {
+      "nome": "Governo Mundial",
+      "trocar": [],
+      "genero": "m",
+      "antigo": "Mesa Alta dos Sete Portos"
+    },
+    "ficha-fac-gov-cp": {
+      "nome": "Polícia Secreta do Governo",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Agentes do Selo Sem Letra"
+    },
+    "ficha-fac-gov-cors": {
+      "nome": "Corsários do Governo",
+      "trocar": [],
+      "trocar_por": {
+        "Capitães de Carta Corrida": "Corsários do Governo",
+        "Capitão de Carta Corrida": "Corsário do Governo",
+        "Capitã de Carta Corrida": "Corsária do Governo"
+      },
+      "antigo": "Capitania de Carta Corrida",
+      "genero": "mp"
+    },
+    "ficha-fac-mar": {
+      "manter": true
+    },
+    "ficha-fac-hun": {
+      "manter": true
+    },
+    "ficha-fac-mn": {
+      "manter": true
+    },
+    "ficha-fac-rev": {
+      "nome": "Exército Revolucionário",
+      "trocar": [],
+      "antigo": "Frota do Exército Revolucionário",
+      "genero": "m"
+    },
+    "ficha-fac-yonkou": {
+      "nome": "Os Quatro Imperadores",
+      "trocar": [],
+      "antigo": "Os Quatro Cascos do Fundo",
+      "genero": "mp"
+    },
+    "ficha-fac-peixe": {
+      "nome": "Reino dos Homens-Peixe",
+      "trocar": [],
+      "antigo": "Corte do Recife Fundo",
+      "genero": "m"
+    },
+    "ficha-fac-shino": {
+      "manter": true
+    },
+    "ficha-fac-juju": {
+      "manter": true
+    },
+    "ficha-fac-bc": {
+      "manter": true
+    },
+    "ficha-fac-x": {
+      "manter": true
+    },
+    "FER-FAC-novo-bando-do-falcao": {
+      "nome": "Regimento do Passo Frio",
+      "trocar": [],
+      "antigo": "Novo Bando do Falcão"
+    },
+    "FER-FAC-cavaleiros-corrente-ferro": {
+      "nome": "Escolta da Amarra Nova",
+      "trocar": [],
+      "antigo": "Ordem da Corrente de Ferro"
+    },
+    "FER-FAC-santa-se-tribunal": {
+      "nome": "Cartório do Sínodo de Pedra",
+      "trocar": [],
+      "antigo": "Santa Sé e Tribunal Costeiro"
+    },
+    "FER-FAC-exercito-de-midland": {
+      "nome": "Piques do Vale Seco",
+      "trocar": [],
+      "antigo": "Exército de Midland"
+    },
+    "FER-FAC-guerreiros-bakiraka": {
+      "nome": "Gente do Leme Dobrado",
+      "trocar": [
+        "Bakiraka"
+      ],
+      "antigo": "Clã Guerreiro Bakiraka"
+    },
+    "FER-FAC-ordem-da-arvore-elfica": {
+      "nome": "Sitiantes da Clareira Branda",
+      "trocar": [],
+      "antigo": "Guardiões da Árvore de Skellig"
+    },
+    "CAC-FAC-associacao-dos-cacadores": {
+      "nome": "Banca do Selo de Caça",
+      "trocar": [],
+      "antigo": "Associação dos Caçadores"
+    },
+    "CAC-FAC-zodiacos-do-conselho": {
+      "nome": "Doze Cadeiras da Mesa Curta",
+      "trocar": [
+        "Zodíacos"
+      ],
+      "antigo": "Conselho dos Zodíacos"
+    },
+    "CAC-FAC-trupe-fantasma": {
+      "nome": "Roda dos Doze Pés Sujos",
+      "trocar": [
+        "Trupe Fantasma"
+      ],
+      "antigo": "Trupe Fantasma (Aranha)"
+    },
+    "CAC-FAC-casa-zoldyck": {
+      "nome": "Linhagem do Portão Pesado",
+      "trocar": [],
+      "antigo": "Casa Zoldyck"
+    },
+    "CAC-FAC-exercito-kakin": {
+      "nome": "Armada do Trono Pintado",
+      "trocar": [],
+      "antigo": "Exército Imperial de Kakin"
+    },
+    "CAC-FAC-mafia-de-yorknew": {
+      "nome": "Dez Balcões da Maré Alta",
+      "trocar": [],
+      "antigo": "Famílias Mercantis de Yorknew"
+    },
+    "TKI-FAC-corporacao-capsula": {
+      "nome": "Oficinas do Casco Dobrável",
+      "trocar": [],
+      "antigo": "Corporação Cápsula"
+    },
+    "TKI-FAC-exercito-laco-vermelho": {
+      "nome": "Bando da Fivela de Cobre",
+      "trocar": [],
+      "antigo": "Remanescentes do Laço Vermelho"
+    },
+    "TKI-FAC-guilda-do-torneio": {
+      "nome": "Mesa da Arena de Areia",
+      "trocar": [],
+      "antigo": "Comissão do Torneio Mundial"
+    },
+    "TKI-FAC-guardioes-da-torre": {
+      "nome": "Vigias do Telhado do Vento",
+      "trocar": [],
+      "antigo": "Guardiões do Templo Celeste"
+    },
+    "TKI-FAC-conselho-namek": {
+      "nome": "Junta do Coqueiral Fundo",
+      "trocar": [],
+      "antigo": "Conselho Verde de Namek"
+    },
+    "TKI-FAC-frota-do-imperador-ki": {
+      "nome": "Frota do Dízimo Branco",
+      "trocar": [],
+      "antigo": "Frota do Imperador Frio"
+    },
+    "OFI-FAC-comando-de-amestris": {
+      "nome": "Quartel do Cais de Ferro",
+      "trocar": [],
+      "antigo": "Comando de Amestris"
+    },
+    "OFI-FAC-divisao-da-muralha-briggs": {
+      "nome": "Guarnição da Encosta Dura",
+      "trocar": [],
+      "antigo": "Divisão da Muralha de Briggs"
+    },
+    "OFI-FAC-clan-yao-de-xing": {
+      "nome": "Casa da Seda do Leste",
+      "trocar": [],
+      "antigo": "Clã Yao de Xing"
+    },
+    "OFI-FAC-sobreviventes-de-ishval": {
+      "nome": "Povo da Pedra Queimada",
+      "trocar": [],
+      "antigo": "Sobreviventes de Ishval"
+    },
+    "OFI-FAC-guilda-dos-mecanicos-rush": {
+      "nome": "Banca da Junta de Bronze",
+      "trocar": [],
+      "antigo": "Guilda dos Mecânicos de Rush Valley"
+    },
+    "OFI-FAC-ordem-dos-homunculos": {
+      "nome": "Roda do Vidro Quebrado",
+      "trocar": [],
+      "antigo": "Círculo Oculto dos Homúnculos"
+    },
+    "DET-FAC-gcpd-guarda-gordon": {
+      "nome": "Ronda da Vela Limpa",
+      "trocar": [],
+      "antigo": "Guarda Honesta de Gordon"
+    },
+    "DET-FAC-corte-das-corujas": {
+      "nome": "Sindicato da Chave de Cera",
+      "trocar": [],
+      "antigo": "Corte das Corujas"
+    },
+    "DET-FAC-liga-dos-assassinos": {
+      "nome": "Irmandade do Passo Seco",
+      "trocar": [],
+      "antigo": "Liga das Sombras"
+    },
+    "DET-FAC-cartel-falcone": {
+      "nome": "Companhia do Cais Cinzento",
+      "trocar": [],
+      "antigo": "Cartel Falcone"
+    },
+    "DET-FAC-ordem-de-constantine": {
+      "nome": "Roda das Velas Molhadas",
+      "trocar": [],
+      "antigo": "Rede de Soho"
+    },
+    "DET-FAC-vigias-da-familia-morcego": {
+      "nome": "Sentinela da Beira da Noite",
+      "trocar": [],
+      "antigo": "Vigias da Família Morcego"
+    },
+    "GRI-FAC-esquadrao-touros-negros": {
+      "nome": "Esquadra do Casco Torto",
+      "trocar": [],
+      "genero": "f",
+      "antigo": "Touros Negros"
+    },
+    "GRI-FAC-esquadrao-alvorecer-dourado": {
+      "nome": "Companhia da Maré Clara",
+      "trocar": [],
+      "antigo": "Alvorecer Dourado"
+    },
+    "GRI-FAC-leoes-carmesins": {
+      "nome": "Lanças da Brasa Curta",
+      "trocar": [],
+      "antigo": "Leões Carmesins"
+    },
+    "GRI-FAC-aguias-de-prata": {
+      "nome": "Casa do Espigão Fino",
+      "trocar": [],
+      "antigo": "Águias de Prata"
+    },
+    "GRI-FAC-triade-de-espadas": {
+      "nome": "Três Cadeados de Gelo",
+      "trocar": [],
+      "antigo": "Tríade Negra de Espadas"
+    },
+    "GRI-FAC-olho-do-sol-nascente": {
+      "nome": "Sitiantes do Morro Sem Sino",
+      "trocar": [],
+      "antigo": "Remanescentes do Sol Nascente"
+    },
+    "SER-FAC-corporacao-ubuyashiki": {
+      "nome": "Bando das Lanternas de Cedro",
+      "trocar": [],
+      "antigo": "Corporação Ubuyashiki"
+    },
+    "SER-FAC-guilda-dos-ferreiros-sol": {
+      "nome": "Martelos da Rocha Quente",
+      "trocar": [],
+      "antigo": "Guilda dos Ferreiros do Sol"
+    },
+    "SER-FAC-ordem-das-luas-altas": {
+      "nome": "Corte das Doze Noites Frias",
+      "trocar": [],
+      "antigo": "Ordem das Luas Demoníacas"
+    },
+    "SER-FAC-medicos-da-glicinia": {
+      "nome": "Boticários da Folha Roxa",
+      "trocar": [],
+      "antigo": "Círculo Médico da Glicínia"
+    },
+    "SER-FAC-vigias-da-flor-azul": {
+      "nome": "Guardas da Trilha de Inverno",
+      "trocar": [],
+      "antigo": "Vigias da Flor Azul"
+    },
+    "SER-FAC-guilda-do-carvao": {
+      "nome": "Fornos da Ladeira Preta",
+      "trocar": [],
+      "antigo": "Guilda dos Carvoeiros da Serra"
+    },
+    "JJ-001": {
+      "nome": "Vão que Não Encosta",
+      "trocar": [
+        "Mukagen"
+      ],
+      "antigo": "Ilimitado — Infinito (Mukagen)"
+    },
+    "JJ-002": {
+      "nome": "Puxão do Redemoinho Seco",
+      "trocar": [],
+      "antigo": "Lapso da Técnica: Azul (Ao)"
+    },
+    "JJ-003": {
+      "nome": "Coice de Maré Virada",
+      "trocar": [],
+      "antigo": "Reversão da Técnica: Vermelho (Aka)"
+    },
+    "JJ-004": {
+      "nome": "Risco de Nada e Chumbo",
+      "trocar": [
+        "Murasaki"
+      ],
+      "antigo": "Técnica do Vazio: Roxo (Murasaki)"
+    },
+    "JJ-005": {
+      "nome": "Matilha do Chão Escuro",
+      "trocar": [
+        "Tokusa no Kage Bōjutsu"
+      ],
+      "antigo": "Dez Sombras (Tokusa no Kage Bōjutsu)"
+    },
+    "JJ-006": {
+      "nome": "Oito-Voltas da Roda Torta",
+      "trocar": [
+        "Mahoraga"
+      ],
+      "antigo": "General Divino Mahoraga"
+    },
+    "JJ-007": {
+      "nome": "Navalha de Vento Raso",
+      "trocar": [],
+      "antigo": "Santuário — Desmantelar (Kai)"
+    },
+    "JJ-008": {
+      "nome": "Corte de Medida Exata",
+      "trocar": [],
+      "antigo": "Santuário — Clivar (Hachi)"
+    },
+    "JJ-009": {
+      "nome": "Seta de Brasa da Caldeira",
+      "trocar": [
+        "Kamino"
+      ],
+      "antigo": "Fornalha Divina (Kamino / Fuga)"
+    },
+    "JJ-010": {
+      "nome": "Saco de Pragas Engolidas",
+      "trocar": [],
+      "antigo": "Manipulação de Espíritos Amaldiçoados"
+    },
+    "JJ-011": {
+      "nome": "Funil de Cinza Espremida",
+      "trocar": [],
+      "antigo": "Uzumaki (Espiral Suprema)"
+    },
+    "JJ-012": {
+      "nome": "Espelho de Dente Emprestado",
+      "trocar": [
+        "Mimicry"
+      ],
+      "antigo": "Cópia (Rika / Mimicry)"
+    },
+    "JJ-013": {
+      "nome": "Ofício da Veia Aberta",
+      "trocar": [
+        "Sekketsu Sōjutsu"
+      ],
+      "antigo": "Manipulação de Sangue (Sekketsu Sōjutsu)"
+    },
+    "JJ-014": {
+      "nome": "Agulha de Soro Sob Pressão",
+      "trocar": [
+        "Senketsu"
+      ],
+      "antigo": "Sangue Perfurante (Senketsu)"
+    },
+    "JJ-015": {
+      "nome": "Bate-Palma de Troca",
+      "trocar": [
+        "Boogie Woogie"
+      ],
+      "antigo": "Boogie Woogie"
+    },
+    "JJ-016": {
+      "nome": "Dedos de Barro Vivo",
+      "trocar": [
+        "Muitenpen"
+      ],
+      "antigo": "Transfiguração Ociosa (Muitenpen)"
+    },
+    "JJ-017": {
+      "nome": "Risqueiro de Três Partes",
+      "trocar": [
+        "Tookaku"
+      ],
+      "antigo": "Técnica da Proporção (7:3 / Tookaku)"
+    },
+    "JJ-018": {
+      "nome": "Passo de Fita Picada",
+      "trocar": [
+        "Tōsha Juhō"
+      ],
+      "antigo": "Feitiçaria de Projeção (Tōsha Juhō)"
+    },
+    "JJ-019": {
+      "nome": "Garganta de Ordem Seca",
+      "trocar": [
+        "Jugon"
+      ],
+      "antigo": "Fala Amaldiçoada (Jugon)"
+    },
+    "JJ-020": {
+      "nome": "Prego de Conta Cobrada",
+      "trocar": [
+        "Karametou"
+      ],
+      "antigo": "Ressonância (Karametou)"
+    },
+    "JJ-021": {
+      "nome": "Fundo de Bolso Caro",
+      "trocar": [
+        "Kōchiku"
+      ],
+      "antigo": "Construção (Kōchiku)"
+    },
+    "JJ-022": {
+      "nome": "Bafo de Cais Travado",
+      "trocar": [
+        "Kōgi"
+      ],
+      "antigo": "Formação de Gelo (Kōgi)"
+    },
+    "JJ-023": {
+      "nome": "Sola Sem Peso no Pátio",
+      "trocar": [],
+      "antigo": "Sistema Anti-Gravidade"
+    },
+    "JJ-024": {
+      "nome": "Risada que Vira Coisa",
+      "trocar": [
+        "Takaba"
+      ],
+      "antigo": "Comediante (Takaba)"
+    },
+    "JJ-025": {
+      "nome": "Cordão das Cinco Marcas",
+      "trocar": [],
+      "antigo": "Estrela Cadente (Kirara — Rendezvous)"
+    },
+    "JJ-026": {
+      "nome": "Pano de Céu Dobrado",
+      "trocar": [
+        "Sky Manipulation"
+      ],
+      "antigo": "Espaço-Tempo Cortante (Sky Manipulation)"
+    },
+    "JJ-027": {
+      "nome": "Caldeirão de Bicho Salgado",
+      "trocar": [
+        "Disaster Tides"
+      ],
+      "antigo": "Maré de Peixes (Disaster Tides)"
+    },
+    "JJ-028": {
+      "nome": "Cuspida de Serra em Brasa",
+      "trocar": [],
+      "antigo": "Chamas do Desastre (Borralho)"
+    },
+    "JJ-029": {
+      "nome": "Cerca de Raiz Faminta",
+      "trocar": [],
+      "antigo": "Plantas do Desastre (Alburno)"
+    },
+    "JJ-030": {
+      "nome": "Quarto de Barulho Sem Fim",
+      "trocar": [
+        "Muryōkūsho"
+      ],
+      "antigo": "Vazio Ilimitado (Muryōkūsho)"
+    },
+    "JJ-031": {
+      "nome": "Pátio de Faca Aberta",
+      "trocar": [
+        "Fukuma Mizushi"
+      ],
+      "antigo": "Santuário Malevolente (Fukuma Mizushi)"
+    },
+    "JJ-032": {
+      "nome": "Charco de Poça Negra",
+      "trocar": [
+        "Kangō An'eitei"
+      ],
+      "antigo": "Jardim de Quimeras Sombrias (Kangō An'eitei)"
+    },
+    "JJ-033": {
+      "nome": "Oficina de Mão Dentro da Caixa",
+      "trocar": [
+        "Jihei Endonka"
+      ],
+      "antigo": "Auto-Encarnação da Perfeição (Jihei Endonka)"
+    },
+    "JJ-034": {
+      "nome": "Forno de Pedra Fechado",
+      "trocar": [
+        "Gaikan Tecchisen"
+      ],
+      "antigo": "Caixão da Montanha de Ferro (Gaikan Tecchisen)"
+    },
+    "JJ-035": {
+      "nome": "Praia de Areia que Morde",
+      "trocar": [
+        "Skandha"
+      ],
+      "antigo": "Horizonte do Skandha Cativante"
+    }
   }
 }
