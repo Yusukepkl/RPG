@@ -4284,7 +4284,7 @@ function atlasRegionCardHtml(region) {
   const r = window.UVP_VOYAGE_ENGINE.seaReport(region);
   if (!r) return '';
   return `
-    <div id="map-region" data-region="${esc(region)}" class="p-3 rounded-lg bg-slate-900/90 border border-slate-800 space-y-1.5 text-xs">
+    <div id="map-region" data-region="${esc(region)}" class="uvp-map-drawer uvp-map-region">
       <div class="flex flex-wrap items-baseline justify-between gap-x-2">
         <h4 class="font-bold text-amber-200">${esc(region)}${r.here ? ' <span class="text-[11px] font-normal text-emerald-300">o bando está aqui</span>' : ''}</h4>
         <span class="text-[11px] text-slate-300 tabular-nums">Rank ${esc(r.min)} a ${esc(r.max)} · ${r.islands.toLocaleString('pt-BR')} ${r.islands === 1 ? 'ilha' : 'ilhas'}</span>
@@ -4324,7 +4324,7 @@ function atlasRouteHtml(isl) {
       <div class="grid grid-cols-2 gap-2">${option(straight, 'direta', hasOwnShip(state) ? 'Rota direta' : 'De passagem')}${around && around.ok ? option(around, 'contorno', 'Contornar o mau tempo') : ''}</div>
       <p class="text-slate-300"><strong class="text-slate-400">No caminho:</strong> ${seen.map(d => `<span class="tabular-nums">dia ${d.day}</span> <span class="${d.bad || d.slow ? 'text-rose-300' : ''}">${esc(d.label)}</span>`).join(', ')}${chosen.outlook.lateDays ? `. Deve atrasar ${chosen.outlook.lateDays} ${chosen.outlook.lateDays === 1 ? 'dia' : 'dias'}` : ''}.</p>
       ${hasOwnShip(state)
-    ? `<button type="button" id="map-sail" class="w-full ${DESK_BTN} bg-emerald-500/20 border-emerald-400/50 text-emerald-200">Zarpar para ${esc(isl.name)}</button>`
+    ? `<button type="button" id="map-sail" class="uvp-btn-main uvp-btn-cta w-full">Zarpar para ${esc(isl.name)}</button>`
     : '<p class="text-slate-400">Sem navio, a passagem se compra no cais, na aba Jogar.</p>'}`;
 }
 
@@ -4355,88 +4355,108 @@ function renderAtlasInteractiveSvgMap(container) {
     planPath = `M ${at(here)} Q ${Math.round((here.coords.x + target.coords.x) / 2)} ${Math.round((here.coords.y + target.coords.y) / 2) - bend} ${at(target)}`;
   }
 
-  const zoneSvg = (id) => {
-    const z = ATLAS_MAP_ZONES[id];
-    const w = E.seaReport(id);
-    const on = id === region;
-    const round = id === 'Ilha dos Homens-Peixe' ? 21 : id === 'Portal do Inferno' ? 17 : 8;
-    const inset = id === 'Ilha dos Homens-Peixe' ? 24 : id === 'Portal do Inferno' ? 28 : 10;
-    const storm = w.weather.bad && !['Portal do Inferno', 'Ilha dos Homens-Peixe', 'Ilhas do Céu', 'Inferno'].includes(id);
-    return `<g data-mregion="${esc(id)}" role="button" tabindex="0" aria-pressed="${on}" aria-label="${esc(id)}. Hoje: ${esc(w.weather.label)}" class="cursor-pointer">
-          <rect x="${z.x}" y="${z.y}" width="${z.w}" height="${z.h}" rx="${round}" fill="${z.fill}" fill-opacity="${on ? 0.24 : 0.1}" stroke="${z.fill}" stroke-opacity="${on ? 0.95 : 0.35}" stroke-width="${on ? 2 : 1}"/>
-          <text x="${z.x + inset}" y="${z.y + (z.h < 45 ? (id === 'Portal do Inferno' ? 22 : 17) : 17)}" fill="${z.ink}" font-size="13" font-weight="bold">${esc(z.label)}</text>
-          ${storm ? `<text x="${z.x + inset}" y="${z.y + 32}" fill="#fda4af" font-size="12">${esc(w.weather.label)}</text>` : ''}
-        </g>`;
-  };
-  const pinSvg = (p) => {
-    const isCur = p.code === data.currentCode;
-    const isSel = Boolean(selected) && p.code === selected.code;
-    const known = data.revealed.includes(p);
-    const color = isCur ? '#fbbf24' : isSel ? '#34d399' : '#e2e8f0';
-    const right = p.coords.x > 200;
-    const name = `${(window.UVP_ATLAS.getMarker(p.code) || {}).icon || ''} ${p.name}`.trim();
-    return `<g class="atlas-pin cursor-pointer" data-pcode="${esc(p.code)}" role="button" tabindex="0" aria-label="${esc(p.name)}${isCur ? ', o bando está aqui' : known ? '' : ', dá para ir'}">
-          <circle cx="${p.coords.x}" cy="${p.coords.y}" r="${isSel || isCur ? 6 : known ? 4 : 3.5}" fill="${known || isSel ? color : '#0b0e14'}" stroke="${known || isSel ? '#0b0e14' : color}" stroke-width="1.5"/>
-          ${isCur || isSel ? `<text x="${p.coords.x + (right ? -10 : 10)}" y="${p.coords.y + (isCur && !isSel ? 19 : here && !isCur && Math.abs(p.coords.x - here.coords.x) < 60 && Math.abs(p.coords.y - here.coords.y) < 14 ? -17 : -9)}" text-anchor="${right ? 'end' : 'start'}" fill="${color}" stroke="#070b12" stroke-width="3" paint-order="stroke" font-size="13" font-weight="bold">${esc(name.length > 26 ? name.slice(0, 25) + '…' : name)}</text>` : ''}
-          <circle cx="${p.coords.x}" cy="${p.coords.y}" r="11" fill="transparent"/>
-        </g>`;
-  };
   // A escolhida e a ilha do bando por último: o nome delas fica por cima dos outros pontos.
   const weight = (p) => (p.code === data.currentCode ? 2 : 0) + (selected && p.code === selected.code ? 1 : 0);
 
+  // Carta do mar (cara nova, 31/12): o mar do bando ocupa a tela, os mares viram botões embaixo e a ilha escolhida abre numa gaveta.
+  const zone = ATLAS_MAP_ZONES[region] || ATLAS_MAP_ZONES['Mar do Leste'];
+  const vw = zone.w + 8;
+  const vh = Math.max(zone.h + 8, Math.round(vw / 1.6));
+  const vx = zone.x - 4;
+  const vy = Math.round(zone.y + zone.h / 2 - vh / 2);
+  const u = vw / 340; // um ponto do desenho, na escala da tela
+  const inZone = (p) => regionOfPlace(p) === region;
+  const zonePins = pins.filter(inZone);
+  const seaR = E.seaReport(region) || { islands: 0, weather: { label: '' } };
+  const knownHere = data.revealed.filter(inZone).length;
+  const isle = (p) => {
+    const r = (p.code === data.currentCode ? 9 : data.revealed.includes(p) ? 7 : 0) * u;
+    if (!r) return '';
+    const { x, y } = p.coords;
+    return `<g aria-hidden="true"><ellipse cx="${x}" cy="${y}" rx="${(r * 2.2).toFixed(2)}" ry="${(r * 1.5).toFixed(2)}" fill="#F2D79B"/><ellipse cx="${(x - r * 0.2).toFixed(2)}" cy="${(y - r * 0.15).toFixed(2)}" rx="${(r * 1.4).toFixed(2)}" ry="${(r * 0.95).toFixed(2)}" fill="#5FB36B"/></g>`;
+  };
+  const chartPin = (p) => {
+    const isCur = p.code === data.currentCode;
+    const isSel = Boolean(selected) && p.code === selected.code;
+    const known = data.revealed.includes(p);
+    const r = (isCur ? 9 : isSel ? 10 : 7) * u;
+    const name = `${(window.UVP_ATLAS.getMarker(p.code) || {}).icon || ''} ${p.name}`.trim();
+    const right = p.coords.x > zone.x + zone.w * 0.6;
+    const label = isCur || isSel
+      ? `<text x="${(p.coords.x + (right ? -1 : 1) * 14 * u).toFixed(2)}" y="${(p.coords.y - 12 * u).toFixed(2)}" text-anchor="${right ? 'end' : 'start'}" font-size="${(13 * u).toFixed(2)}" font-weight="900" fill="#FFF6E5" stroke="#08223A" stroke-width="${(3 * u).toFixed(2)}" paint-order="stroke">${esc(name)}</text>`
+      : '';
+    const fill = isCur ? '#FFC23A' : isSel ? '#FFF6E5' : 'none';
+    return `<g class="atlas-pin cursor-pointer" data-pcode="${esc(p.code)}" role="button" tabindex="0" aria-label="${esc(p.name)}${isCur ? ', o bando está aqui' : known ? '' : ', dá para ir'}">
+          ${isCur ? `<circle cx="${p.coords.x}" cy="${p.coords.y}" r="${(r * 1.8).toFixed(2)}" fill="#FFC23A" opacity="0.35"/>` : ''}
+          <circle cx="${p.coords.x}" cy="${p.coords.y}" r="${r.toFixed(2)}" fill="${fill}" stroke="${isCur || isSel ? '#08223A' : '#FFF6E5'}" stroke-width="${(3 * u).toFixed(2)}"/>
+          ${label}
+          <circle cx="${p.coords.x}" cy="${p.coords.y}" r="${(22 * u).toFixed(2)}" fill="transparent"/>
+        </g>`;
+  };
+  const waves = [0.2, 0.45, 0.7].map((f, i) => {
+    const x = vx + vw * (i === 1 ? 0.55 : 0.08 + i * 0.3); const y = vy + vh * f; const w = 20 * u;
+    return `<path d="M ${x.toFixed(1)} ${y.toFixed(1)} q ${(w / 2).toFixed(1)} ${(-5 * u).toFixed(1)} ${w.toFixed(1)} 0 t ${w.toFixed(1)} 0" stroke="#3FA3D6" stroke-width="${(2 * u).toFixed(2)}" fill="none"/>`;
+  }).join('');
+  const grid = [1, 2, 3].map(k => `<path d="M ${vx} ${(vy + vh * k / 4).toFixed(1)} H ${vx + vw} M ${(vx + vw * k / 4).toFixed(1)} ${vy} V ${vy + vh}" stroke="#1A6E9E" stroke-width="${u.toFixed(2)}"/>`).join('');
+  const seaChip = (id) => {
+    const on = id === region;
+    const w = E.seaReport(id);
+    return `<button type="button" data-mregion="${esc(id)}" aria-pressed="${on}" class="uvp-sea-chip${on ? ' is-on' : ''}" aria-label="${esc(id)}. Hoje: ${esc(w ? w.weather.label : '')}">${esc(ATLAS_MAP_ZONES[id].label)}</button>`;
+  };
+
   const card = document.createElement('div');
   card.id = 'atlas-svg-map-card';
-  card.className = 'card p-3 mb-3 space-y-3 border-amber-500/40 bg-slate-950/90';
+  card.className = 'uvp-map mb-3';
   card.innerHTML = `
-    <div>
-      <h3 class="font-display text-sm font-bold text-amber-300">Mapa do mundo</h3>
-      <p class="text-[11px] text-slate-400"><strong class="text-emerald-300 tabular-nums">${data.revealed.length}</strong> ${data.revealed.length === 1 ? 'ilha conhecida' : 'ilhas conhecidas'}, <strong class="text-amber-200 tabular-nums">${data.hiddenCount.toLocaleString('pt-BR')}</strong> na neblina. Toque num mar para ver a regra dele. Pontos vazados são ilhas aonde dá para ir hoje.</p>
+    <div class="uvp-map-head">
+      <h3 class="uvp-map-title">${esc(region)}</h3>
+      <p class="uvp-map-sub">${esc(seaR.weather.label || '')}${seaR.weather.label ? ' · ' : ''}<strong class="tabular-nums">${knownHere.toLocaleString('pt-BR')}</strong> de <span class="tabular-nums">${Number(seaR.islands || 0).toLocaleString('pt-BR')}</span> ${seaR.islands === 1 ? 'ilha conhecida' : 'ilhas conhecidas'}</p>
     </div>
-    <div class="rounded-xl overflow-hidden border border-amber-500/30 bg-[#070b12]">
-      <svg viewBox="0 0 340 452" class="w-full h-auto block" role="group" aria-label="Mapa do mundo com as dez regiões">
-        ${['Ilhas do Céu', 'Mar do Norte', 'Mar do Leste', 'Mar do Oeste', 'Mar do Sul', 'Grande Linha', 'Novo Mundo', 'Inferno'].map(zoneSvg).join('')}
-        <g aria-hidden="true">
-          <rect x="163" y="62" width="14" height="338" rx="3" fill="#7f1d1d"/>
-          <text x="174" y="142" fill="#fecaca" font-size="12" font-weight="bold" transform="rotate(-90 174 142)">Linha Vermelha</text>
-          <path d="M 6 170 H 160 M 180 170 H 334 M 6 302 H 160 M 180 302 H 334" stroke="#94a3b8" stroke-opacity="0.5" stroke-dasharray="2 5"/>
-          <rect x="100" y="254" width="140" height="42" rx="21" fill="#070b12"/>
-        </g>
-        ${['Portal do Inferno', 'Ilha dos Homens-Peixe'].map(zoneSvg).join('')}
-        ${walkedPath ? `<path d="${walkedPath}" fill="none" stroke="#d4a64a" stroke-width="1.5" stroke-dasharray="4 4" stroke-opacity="0.7"/>` : ''}
-        ${planPath ? `<path id="map-plan" d="${planPath}" fill="none" stroke="#34d399" stroke-width="2"/>` : ''}
-        ${pins.slice().sort((a, b) => weight(a) - weight(b)).map(pinSvg).join('')}
+    <div class="uvp-map-chart">
+      <svg viewBox="${vx} ${vy} ${vw} ${vh}" preserveAspectRatio="xMidYMid meet" class="w-full h-auto block" role="group" aria-label="Carta de ${esc(region)} com a ilha do bando e as ilhas ao alcance">
+        <rect x="${vx}" y="${vy}" width="${vw}" height="${vh}" fill="#0F5D8C"/>
+        ${grid}${waves}
+        ${zonePins.map(isle).join('')}
+        ${walkedPath ? `<path d="${walkedPath}" fill="none" stroke="#FFC23A" stroke-width="${(2 * u).toFixed(2)}" stroke-dasharray="${(4 * u).toFixed(2)} ${(5 * u).toFixed(2)}" stroke-opacity="0.6"/>` : ''}
+        ${planPath ? `<path id="map-plan" d="${planPath}" fill="none" stroke="#FFF6E5" stroke-width="${(3 * u).toFixed(2)}" stroke-linecap="round" stroke-dasharray="${(2 * u).toFixed(2)} ${(9 * u).toFixed(2)}"/>` : ''}
+        ${zonePins.slice().sort((a, b) => weight(a) - weight(b)).map(chartPin).join('')}
       </svg>
+      <p class="uvp-map-fog">${data.hiddenCount.toLocaleString('pt-BR')} ilhas ainda na neblina, no mundo todo</p>
+    </div>
+    <div class="uvp-map-seas" role="group" aria-label="Mares">
+      ${['Mar do Leste', 'Mar do Oeste', 'Mar do Norte', 'Mar do Sul', 'Grande Linha', 'Ilha dos Homens-Peixe', 'Novo Mundo', 'Ilhas do Céu', 'Portal do Inferno', 'Inferno'].map(seaChip).join('')}
     </div>
     ${active ? `
-      <div class="p-3 rounded-lg bg-slate-900/90 border border-emerald-400/40 space-y-1.5 text-xs">
-        <p class="text-emerald-200">No mar, de ${esc(active.fromName || '')} para ${esc(active.toName || '')}. ${Math.ceil(active.daysRemaining) === 1 ? 'Falta 1 dia' : 'Faltam ' + Math.ceil(active.daysRemaining) + ' dias'}.</p>
-        <button type="button" id="map-sea-day" class="${DESK_BTN} bg-emerald-500/20 border-emerald-400/50 text-emerald-200">Navegar mais um dia</button>
+      <div class="uvp-map-drawer">
+        <p class="uvp-map-note">No mar, de ${esc(active.fromName || '')} para ${esc(active.toName || '')}. ${Math.ceil(active.daysRemaining) === 1 ? 'Falta 1 dia' : 'Faltam ' + Math.ceil(active.daysRemaining) + ' dias'}.</p>
+        <button type="button" id="map-sea-day" class="uvp-btn-main w-full">Navegar mais um dia</button>
       </div>` : ''}
+    ${selMeta ? `
+      <div id="map-island" class="uvp-map-drawer">
+        <span class="uvp-map-grip" aria-hidden="true"></span>
+        <div>
+          <h4 class="uvp-map-isle">${esc(selMeta.name)}</h4>
+          <p class="uvp-map-sub">Ilha rank ${esc(selMeta.tier || 'E')} · ${esc(selMeta.authority || 'conselho local')} manda no porto</p>
+          <p class="uvp-map-note">${esc(selMeta.sea)}${selMeta.sub ? ', ' + esc(selMeta.sub) : ''} · ${esc(selMeta.people || selMeta.culture || 'Cultura própria')}${discInfo && selMeta.visited ? ` · lugares visitados: ${discInfo.visitedPlaces.length} de ${discInfo.all.length}` : ''}</p>
+        </div>
+        ${active || (here && selected.code === here.code) ? '' : atlasRouteHtml(selected)}
+        <div class="uvp-map-marks" role="group" aria-label="Marcar ${esc(selMeta.name)}">
+          ${Object.entries(window.UVP_ATLAS.markers).map(([id, mk]) => {
+            const on = (window.UVP_ATLAS.getMarker(selMeta.code) || {}).id === id;
+            return `<button type="button" data-mapmark="${id}" aria-pressed="${on}" class="uvp-sea-chip${on ? ' is-on' : ''}">${mk.icon} ${esc(mk.label)}</button>`;
+          }).join('')}
+          ${here && selected.code === here.code ? '<button type="button" data-go-local class="uvp-btn-line">Ver a ilha</button>' : ''}
+        </div>
+      </div>
+    ` : ''}
     ${atlasRegionCardHtml(region)}
     ${!active && data.destinations.length ? `
-      <label class="block text-xs text-slate-300">Para onde ir
-        <select id="map-dest" class="mt-1 w-full px-3 py-2 rounded-lg bg-slate-900 border border-slate-700 text-slate-100">
+      <label class="uvp-map-dest">Para onde ir
+        <select id="map-dest">
           <option value="">Escolha uma ilha ao alcance (${data.destinations.length})</option>
           ${data.destinations.map(d => `<option value="${esc(d.code)}" ${selected && d.code === selected.code ? 'selected' : ''}>${esc(d.name)} · ${esc(d.region)} (${d.days} ${d.days === 1 ? 'dia' : 'dias'})</option>`).join('')}
         </select>
       </label>` : ''}
-    ${selMeta ? `
-      <div id="map-island" class="p-3 rounded-lg bg-slate-900/90 border border-slate-800 space-y-2 text-xs">
-        <div class="space-y-0.5">
-          <h4 class="font-bold text-amber-200">${esc(selMeta.name)}</h4>
-          <p class="text-slate-300">${esc(selMeta.sea)}${selMeta.sub ? ', ' + esc(selMeta.sub) : ''} · ${esc(selMeta.people || selMeta.culture || 'Cultura própria')} · rank ${esc(selMeta.tier || 'E')}</p>
-          <p class="text-slate-400">Quem manda: ${esc(selMeta.authority || 'conselho local')}${discInfo && selMeta.visited ? ` · lugares visitados: ${discInfo.visitedPlaces.length} de ${discInfo.all.length}` : ''}</p>
-        </div>
-        ${active || (here && selected.code === here.code) ? '' : atlasRouteHtml(selected)}
-        <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Marcar ${esc(selMeta.name)}">
-          ${Object.entries(window.UVP_ATLAS.markers).map(([id, mk]) => {
-            const on = (window.UVP_ATLAS.getMarker(selMeta.code) || {}).id === id;
-            return `<button type="button" data-mapmark="${id}" aria-pressed="${on}" class="px-2 py-1 rounded border text-[11px] ${on ? 'bg-amber-500/25 border-amber-400 text-amber-200' : 'bg-slate-900 border-slate-700 text-slate-300'}">${mk.icon} ${esc(mk.label)}</button>`;
-          }).join('')}
-          ${here && selected.code === here.code ? '<button type="button" data-go-local class="px-2.5 py-1 rounded bg-sky-900/50 border border-sky-400/50 text-sky-200 text-[11px]">Ver a ilha no Local</button>' : ''}
-        </div>
-      </div>
-    ` : ''}
   `;
 
   if (container.firstChild) container.insertBefore(card, container.firstChild);

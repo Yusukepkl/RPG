@@ -1318,6 +1318,28 @@ html body button[class*="bg-amber-500/"], html body button[class*="bg-violet-500
 }
 html body .pill { border-radius: 999px; font-weight: 800; }
 
+/* Mapa: carta do mar, mares em botões e a gaveta da ilha com Zarpar (cara nova, 31/12). */
+html body .uvp-map { display: flex; flex-direction: column; gap: 0.75rem; }
+html body .uvp-map-head { display: flex; flex-direction: column; gap: 0.125rem; padding: 0 0.25rem; }
+html body .uvp-map-title { font-family: var(--cv-font-game); font-size: 1.75rem; line-height: 1.1; color: var(--cv-text); margin: 0; }
+html body .uvp-map-sub { font-size: 0.875rem; font-weight: 700; color: var(--cv-muted); margin: 0; }
+html body .uvp-map-sub strong { color: var(--cv-sun); }
+html body .uvp-map-chart { position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 4px 0 var(--cv-edge); background: #0F5D8C; }
+html body .uvp-map-chart svg text { pointer-events: none; }
+html body .uvp-map-fog { position: absolute; left: 0.75rem; bottom: 0.5rem; margin: 0; font-size: 0.75rem; font-weight: 800; color: #CFE3F2; text-shadow: 0 1px 0 #08223A; }
+html body .uvp-map-seas, html body .uvp-map-marks { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+html body .uvp-sea-chip { min-height: 2.75rem; padding: 0 1rem; border-radius: 999px; border: 0; background: var(--cv-raised); color: var(--cv-text); font-weight: 800; font-size: 0.875rem; box-shadow: 0 3px 0 var(--cv-edge); }
+html body .uvp-sea-chip.is-on { background: var(--cv-paper); color: #08223A; }
+html body .uvp-sea-chip:active, html body .uvp-btn-line:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--cv-edge); }
+html body .uvp-map-drawer { display: flex; flex-direction: column; gap: 0.75rem; padding: 1rem; border-radius: 24px; background: var(--cv-surface); box-shadow: 0 4px 0 var(--cv-edge); font-size: 0.875rem; color: var(--cv-text); }
+html body .uvp-map-region { gap: 0.375rem; }
+html body .uvp-map-grip { align-self: center; width: 2.5rem; height: 0.3125rem; border-radius: 999px; background: var(--cv-line); }
+html body .uvp-map-isle { font-family: var(--cv-font-game); font-size: 1.5rem; line-height: 1.15; margin: 0; color: var(--cv-text); }
+html body .uvp-map-note { margin: 0; color: var(--cv-muted); font-size: 0.8125rem; }
+html body .uvp-map-dest { display: flex; flex-direction: column; gap: 0.375rem; font-size: 0.8125rem; font-weight: 800; color: var(--cv-muted); }
+html body .uvp-map-dest select { width: 100%; min-height: 3rem; padding: 0 0.875rem; }
+html body .uvp-map [data-route] { border-radius: 14px; }
+
 /* Campos */
 html body .uvp-input,
 html body input[type="text"], html body input[type="number"], html body input[type="search"], html body textarea, html body select {
