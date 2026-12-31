@@ -36,7 +36,7 @@ const OBRAS = /\b(One Piece|Dragon Ball|Naruto|Bleach|Jujutsu Kaisen|Hunter x Hu
 const MARES = /\b(North Blue|East Blue|West Blue|South Blue|Grand Line|Red Line|Calm Belt|Novo Mundo|Paraíso|Marineford|Mary Geoise|Impel Down|Enies Lobby|Shichibukai|Yonkou|Yonko|Akuma no Mi|Log Pose|Eternal Pose|Den Den Mushi|Sea King|Rei dos Mares|Ilhas do Céu|Homens-Peixe|Ilha dos Homens-Peixe|Skypiea|Wano|Alabasta|Water 7|Sabaody|Dressrosa|Zou|Punk Hazard|Whole Cake|Thriller Bark|Amazon Lily)\b/g;
 
 const browser = await webkit.launch();
-const page = await browser.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
+let page = await browser.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
 const erros = [];
 page.on('pageerror', e => erros.push(String(e && e.message || e)));
 page.on('console', m => { if (m.type() === 'error') erros.push('console: ' + m.text()); });
@@ -91,6 +91,8 @@ async function rodar(prefixo) {
 await rodar('novo');
 
 // 2) Campanha adiantada (arco 1 fechado, navio e 3 tripulantes), numa página nova
+page = await browser.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
+page.on('pageerror', e => erros.push(String(e && e.message || e)));
 await page.goto(base + '/game.html', { waitUntil: 'load' });
 await page.waitForFunction(() => window.UVP_CHARACTER_CREATION && document.querySelector('#tab-jogar *'), null, { timeout: 30000 });
 await page.evaluate(ARCS_DRIVER);
