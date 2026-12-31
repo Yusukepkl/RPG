@@ -4406,8 +4406,10 @@ function renderAtlasInteractiveSvgMap(container) {
 
   const card = document.createElement('div');
   card.id = 'atlas-svg-map-card';
-  card.className = 'uvp-map mb-3';
+  card.className = 'card uvp-map mb-3';
+  card.dataset.noFold = '1';
   card.innerHTML = `
+    <h2 class="sr-only">Mapa</h2>
     <div class="uvp-map-head">
       <h3 class="uvp-map-title">${esc(region)}</h3>
       <p class="uvp-map-sub">${esc(seaR.weather.label || '')}${seaR.weather.label ? ' · ' : ''}<strong class="tabular-nums">${knownHere.toLocaleString('pt-BR')}</strong> de <span class="tabular-nums">${Number(seaR.islands || 0).toLocaleString('pt-BR')}</span> ${seaR.islands === 1 ? 'ilha conhecida' : 'ilhas conhecidas'}</p>
@@ -4452,7 +4454,7 @@ function renderAtlasInteractiveSvgMap(container) {
     ${atlasRegionCardHtml(region)}
     ${!active && data.destinations.length ? `
       <label class="uvp-map-dest">Para onde ir
-        <select id="map-dest">
+        <select id="map-dest" class="uvp-input">
           <option value="">Escolha uma ilha ao alcance (${data.destinations.length})</option>
           ${data.destinations.map(d => `<option value="${esc(d.code)}" ${selected && d.code === selected.code ? 'selected' : ''}>${esc(d.name)} · ${esc(d.region)} (${d.days} ${d.days === 1 ? 'dia' : 'dias'})</option>`).join('')}
         </select>
@@ -4523,7 +4525,7 @@ function foldTab(tab) {
   let order = 0;
   cards.forEach(card => {
     const title = card.querySelector('h1, h2, h3');
-    if (!title || card.tagName === 'DETAILS' || title.closest('details')) return;
+    if (!title || card.tagName === 'DETAILS' || title.closest('details') || card.dataset.noFold) return;
     const key = tab + '|' + title.textContent.replace(/[\d.,/()%]+/g, '').trim();
     const fold = document.createElement('details');
     fold.className = 'uvp-fold';
