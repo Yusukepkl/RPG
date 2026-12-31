@@ -1123,10 +1123,10 @@
     if (t.includes('homens-peixe') || t.includes('homens peixe')) return 'homens-peixe';
     if (t.includes('céu') || t.includes('ceu') || b.biome === 'flutuante') return 'ceu';
     if (t.includes('novo mundo')) return 'novo-mundo';
-    if (t.includes('Grande Linha')) return 'grand-line';
-    if (t.includes('west')) return 'west-blue';
-    if (t.includes('north')) return 'north-blue';
-    if (t.includes('south')) return 'south-blue';
+    if (t.includes('grande linha')) return 'grand-line';
+    if (t.includes('mar do oeste')) return 'west-blue';
+    if (t.includes('mar do norte')) return 'north-blue';
+    if (t.includes('mar do sul')) return 'south-blue';
     return 'east-blue';
   }
 

@@ -1310,6 +1310,46 @@ function openModal(title, html) {
   openDialog(overlay, { label: title, hide: () => overlay.classList.add('hidden'), focus: document.getElementById('modal-close') });
 }
 
+/**
+ * Mares e agulhas com nome em português (31/12): o save antigo guarda os nomes velhos em valores e chaves.
+ * Fica antes de loadState(): o save é lido na carga do arquivo, e estas tabelas precisam já existir.
+ * Mesma troca de scripts/codex/mares-em-portugues.mjs, com o artigo acertado. Idempotente.
+ */
+const UVP_MARES_PT = [
+  ['Eternal Pose', 'Agulha Eterna', 'f'], ['Pose Eterna', 'Agulha Eterna', 'f'], ['Log Poses', 'Ponteiros de Rota', 'm'], ['Log Pose', 'Ponteiro de Rota', 'm'], // mares: nome antigo de propósito
+  ['North Blue', 'Mar do Norte', 'm'], ['East Blue', 'Mar do Leste', 'm'], ['West Blue', 'Mar do Oeste', 'm'], ['South Blue', 'Mar do Sul', 'm'], // mares: nome antigo de propósito
+  ['Grand Line', 'Grande Linha', 'f'], ['Red Line', 'Linha Vermelha', 'f'], ['Calm Belt', 'Cinturão da Calmaria', 'm'] // mares: nome antigo de propósito
+];
+const UVP_MARES_ART = { f: { no: 'na', do: 'da', o: 'a', ao: 'à', pro: 'pra', pelo: 'pela', num: 'numa', um: 'uma', todo: 'toda' }, m: { na: 'no', da: 'do', a: 'o', 'à': 'ao', pra: 'pro', pela: 'pelo', numa: 'num', uma: 'um', toda: 'todo' } };
+const UVP_MARES_RE = UVP_MARES_PT.map(([velho, novo, g]) => {
+  const e = velho.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return { velho, novo, tab: UVP_MARES_ART[g], art: new RegExp('(?<![\\p{L}\\d_])(' + Object.keys(UVP_MARES_ART[g]).join('|') + ') ' + e + '(?![\\p{L}\\d_])', 'giu'), nome: new RegExp('(?<![\\p{L}\\d_])' + e + '(?![\\p{L}\\d_])', 'giu') };
+});
+function uvpMaresTexto(t) {
+  if (typeof t !== 'string' || !/blue|line|pose|belt/i.test(t)) return t;
+  let s = t;
+  UVP_MARES_RE.forEach(r => {
+    s = s.replace(r.art, (tudo, a) => { const w = r.tab[a.toLowerCase()] || a.toLowerCase(); const f = (a[0] === a[0].toUpperCase() && a[0] !== a[0].toLowerCase() ? w[0].toUpperCase() + w.slice(1) : w) + ' ' + r.novo; return tudo === tudo.toUpperCase() ? f.toUpperCase() : f; });
+    s = s.replace(r.nome, (tudo) => (tudo === tudo.toUpperCase() ? r.novo.toUpperCase() : r.novo));
+  });
+  return s;
+}
+function uvpMaresEmPortugues(obj, depth = 0) {
+  if (!obj || typeof obj !== 'object' || depth > 40) return obj;
+  if (Array.isArray(obj)) {
+    for (let i = 0; i < obj.length; i++) { const v = obj[i]; if (typeof v === 'string') obj[i] = uvpMaresTexto(v); else if (v && typeof v === 'object') uvpMaresEmPortugues(v, depth + 1); }
+    return obj;
+  }
+  for (const k of Object.keys(obj)) {
+    const v = obj[k];
+    const nk = uvpMaresTexto(k);
+    const nv = typeof v === 'string' ? uvpMaresTexto(v) : v;
+    if (nv && typeof nv === 'object') uvpMaresEmPortugues(nv, depth + 1);
+    if (nk !== k) { delete obj[k]; if (!(nk in obj)) obj[nk] = nv; } else if (nv !== v) obj[k] = nv;
+  }
+  return obj;
+}
+
 let state = loadState();
 
 // === RELÓGIO ÚNICO DO MUNDO (UVP_CLOCK) ===
@@ -2413,45 +2453,6 @@ function migrateStateSchema(target) {
   uvpMaresEmPortugues(target);
   target.schemaVersion = CURRENT_SCHEMA_VERSION;
   return target;
-}
-
-/**
- * Mares e agulhas com nome em português (31/12): o save antigo guarda os nomes velhos em valores e chaves.
- * Mesma troca de scripts/codex/mares-em-portugues.mjs, com o artigo acertado. Idempotente.
- */
-const UVP_MARES_PT = [
-  ['Eternal Pose', 'Agulha Eterna', 'f'], ['Pose Eterna', 'Agulha Eterna', 'f'], ['Log Poses', 'Ponteiros de Rota', 'm'], ['Log Pose', 'Ponteiro de Rota', 'm'], // mares: nome antigo de propósito
-  ['North Blue', 'Mar do Norte', 'm'], ['East Blue', 'Mar do Leste', 'm'], ['West Blue', 'Mar do Oeste', 'm'], ['South Blue', 'Mar do Sul', 'm'], // mares: nome antigo de propósito
-  ['Grand Line', 'Grande Linha', 'f'], ['Red Line', 'Linha Vermelha', 'f'], ['Calm Belt', 'Cinturão da Calmaria', 'm'] // mares: nome antigo de propósito
-];
-const UVP_MARES_ART = { f: { no: 'na', do: 'da', o: 'a', ao: 'à', pro: 'pra', pelo: 'pela', num: 'numa', um: 'uma', todo: 'toda' }, m: { na: 'no', da: 'do', a: 'o', 'à': 'ao', pra: 'pro', pela: 'pelo', numa: 'num', uma: 'um', toda: 'todo' } };
-const UVP_MARES_RE = UVP_MARES_PT.map(([velho, novo, g]) => {
-  const e = velho.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  return { velho, novo, tab: UVP_MARES_ART[g], art: new RegExp('(?<![\\p{L}\\d_])(' + Object.keys(UVP_MARES_ART[g]).join('|') + ') ' + e + '(?![\\p{L}\\d_])', 'giu'), nome: new RegExp('(?<![\\p{L}\\d_])' + e + '(?![\\p{L}\\d_])', 'giu') };
-});
-function uvpMaresTexto(t) {
-  if (typeof t !== 'string' || !/blue|line|pose|belt/i.test(t)) return t;
-  let s = t;
-  UVP_MARES_RE.forEach(r => {
-    s = s.replace(r.art, (tudo, a) => { const w = r.tab[a.toLowerCase()] || a.toLowerCase(); const f = (a[0] === a[0].toUpperCase() && a[0] !== a[0].toLowerCase() ? w[0].toUpperCase() + w.slice(1) : w) + ' ' + r.novo; return tudo === tudo.toUpperCase() ? f.toUpperCase() : f; });
-    s = s.replace(r.nome, (tudo) => (tudo === tudo.toUpperCase() ? r.novo.toUpperCase() : r.novo));
-  });
-  return s;
-}
-function uvpMaresEmPortugues(obj, depth = 0) {
-  if (!obj || typeof obj !== 'object' || depth > 40) return obj;
-  if (Array.isArray(obj)) {
-    for (let i = 0; i < obj.length; i++) { const v = obj[i]; if (typeof v === 'string') obj[i] = uvpMaresTexto(v); else if (v && typeof v === 'object') uvpMaresEmPortugues(v, depth + 1); }
-    return obj;
-  }
-  for (const k of Object.keys(obj)) {
-    const v = obj[k];
-    const nk = uvpMaresTexto(k);
-    const nv = typeof v === 'string' ? uvpMaresTexto(v) : v;
-    if (nv && typeof nv === 'object') uvpMaresEmPortugues(nv, depth + 1);
-    if (nk !== k) { delete obj[k]; if (!(nk in obj)) obj[nk] = nv; } else if (nv !== v) obj[k] = nv;
-  }
-  return obj;
 }
 
 // 2b. Controlador Unificado de Persistência, Auto-Recuperação IndexedDB e Slots Transacionais
