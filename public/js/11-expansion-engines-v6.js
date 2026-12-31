@@ -1239,7 +1239,7 @@
     const cap = captainDisplayName();
     fight.order = order;
     const voice = fightMods(fight.ground).voz;
-    fight.deaf = standingCrew(fight).filter(m => rnd() * 100 >= O.base + voice + (O.temperament[crewTemperament(m).id] || 0) + O.perTension * crewRelationOf(cap, m.name).tension).map(m => m.id);
+    fight.deaf = standingCrew(fight).filter(m => rnd() * 100 >= O.base + voice + (O.temperament[crewTemperament(m).id] || 0) + O.perTension * crewRelationOf(cap, m.name).tension + COMBAT_ROUND.crew.trust.obeyPer * (crewRelationOf(cap, m.name).affinity - COMBAT_ROUND.crew.trust.neutral)).map(m => m.id);
     fight.deaf.forEach(id => { const m = state.crew.find(x => x.id === id); touchCrewRelation(cap, m.name, { tension: O.defianceTension, note: crewTemperament(m).disagree }); });
     return { kind: 'ordem', order, ok: fight.deaf.length < standingCrew(fight).length, deaf: fight.deaf.slice() };
   }
@@ -1265,20 +1265,40 @@
       const rank = arcsMemberRank(m);
       const deaf = fight.deaf.includes(m.id);
       const order = deaf ? null : fight.order;
+      const trust = trustInCaptain(m);
       const plan = (act, why) => ({ m, act, why, defies: Boolean(deaf && fight.order), rank, part });
       const rolls = [rnd(), rnd(), rnd()];
       if ((Number.isFinite(Number(m.stamina)) ? Number(m.stamina) : 100) < C.restBelow) return plan('hesitar', 'Não sobrou fôlego.');
-      const dread = crewDread({ part, temperament: temper.id, rankGap: rankIndex(foeRank) - rankIndex(rank), hurt: fight.hurt.includes(m.id) || memberWeight(m) < 1, captainLow: hpPct(me) < COMBAT_ROUND.lowPct, foeLow: hpPct(foe) < COMBAT_ROUND.lowPct, fallen: Object.keys(fight.out).length, morale, heart: fight.heart, order }) * king;
+      const dread = crewDread({ part, temperament: temper.id, rankGap: rankIndex(foeRank) - rankIndex(rank), hurt: fight.hurt.includes(m.id) || memberWeight(m) < 1, captainLow: hpPct(me) < COMBAT_ROUND.lowPct, foeLow: hpPct(foe) < COMBAT_ROUND.lowPct, fallen: Object.keys(fight.out).length, morale, heart: fight.heart, order, trust }) * king;
       if (order === 'recuar') return plan('recuar', 'O capitão mandou.');
       if (rolls[0] * 100 < dread) return dread >= C.fear.runAt && rolls[1] * 100 < C.fear.runPct ? plan('fugir', 'O medo ganhou.') : plan('hesitar', 'Medo.');
       if (order === 'proteger') return plan('cobrir', 'O capitão mandou.');
       if (fleeing) return plan('recuar', 'O capitão está saindo.');
       const reaches = !bodyAway || (prof.body === 'intangivel' && hasHaki(m, 'armamento'));
       if (order === 'avancar' && part !== 'cura' && reaches) return plan('golpe', 'O capitão mandou.');
+      // Sem ordem gritada, a confiança decide: quem confia vê o capitão mal e entra na frente; quem não confia espera para ver.
+      if (!order && part !== 'cura' && trust >= C.trust.high && hpPct(me) < C.trust.coverBelowPct && rolls[1] * 100 < C.trust.coverPct) return plan('cobrir', 'Confia no capitão.');
+      if (!order && trust < C.trust.low && rolls[1] * 100 < C.trust.doubtPct) return plan('hesitar', 'Não confia no capitão.');
       const act = crewRoundChoice({ part, temperament: temper.id, captainPct: hpPct(me), healsLeft, reaches }, rolls[2]);
       if (act === 'tratar') healsLeft -= 1;
       return plan(act, deaf ? 'Ouviu a ordem e fez outra coisa.' : '');
     });
+  }
+
+  /**
+   * Dois que decidiram bater e se conhecem de verdade batem juntos. Ninguém pede: sai do laço (afinidade menos tensão) que o
+   * convívio criou, e descansa algumas rodadas. null = cada um por si.
+   * @returns {{a: object, b: object}|null} planos dos dois
+   */
+  function pairUp(fight, plans, rnd) {
+    const P = COMBAT_ROUND.crew.pair;
+    if (Number.isFinite(fight.duo) && fight.round - fight.duo < P.restRounds) return null;
+    const able = plans.filter(x => x.act === 'golpe');
+    const best = able.flatMap((a, i) => able.slice(i + 1).map(b => { const r = crewRelationOf(a.m.name, b.m.name); return { a, b, bond: r.affinity - r.tension }; }))
+      .filter(x => x.bond >= P.bond).sort((x, y) => y.bond - x.bond)[0];
+    if (!best || rnd() * 100 >= Math.min(P.maxPct, P.basePct + (best.bond - P.bond) * P.perBond)) return null;
+    fight.duo = fight.round;
+    return best;
   }
 
   /** O elemento de quem do bando bate, contra o do inimigo e no lugar da luta. */
@@ -1681,6 +1701,9 @@
       }
       const plans = out.ended ? [] : planCrew(fight, foeRank, fleeing, rnd);
       const turns = roundOrder(fight, p, plans, foe, foeRank, intent, weak);
+      const duo = pairUp(fight, plans, rnd);
+      // O que a rodada tem para contar além dos golpes: a cena lê isto junto com o que mudou no bando.
+      const told = [];
       const crewCtx = { foeRank, room: Math.max(1, Math.round(vitals[foeId].maxHp * R.crew.capPct / 100)), mult: 1, foeElement: (defenderProfile(foeId) || {}).element || null, elements: env.elements };
 
       /** A guarda do inimigo cede com o golpe que ela segura; no zero, ele fica aberto. */
@@ -1757,10 +1780,16 @@
       const crewTurn = (plan) => {
         // Quem o inimigo derrubou antes não chega a agir.
         if (fight.out[plan.m.id]) return;
-        crewCtx.mult = env.crew * shut() * wall();
+        const mate = duo && (duo.a === plan ? duo.b : duo.b === plan ? duo.a : null);
+        const first = mate ? out.crew.find(x => x.memberId === mate.m.id && x.damage) : null;
+        crewCtx.mult = env.crew * shut() * wall() * (first ? R.crew.pair.mult : 1);
         const rec = crewActs(fight, plan, crewCtx, rnd);
         out.crew.push(rec);
         if (!rec.damage) return;
+        if (first) {
+          rec.duo = mate.m.name;
+          told.push({ lines: CREW_DUO_LINES.map(x => x.replace('{a}', mate.m.name).replace('{b}', plan.m.name).replace('{foe}', fighterName(foeId))), note: 'Ataque em dupla: ' + mate.m.name + ' e ' + plan.m.name + '.' });
+        }
         if (vitals[foeId].hp > 0) { hitFoeGuard('bando'); return; }
         // Quem do bando derruba o inimigo leva o nome no jornal.
         out.ended = 'vitoria';
@@ -1838,7 +1867,7 @@
       if (goal && out.ended) out.goalEnd = ['derrota', 'recuo'].includes(out.ended) ? loseGoal(goal, day) : winGoal(goal, foeId, foeRank, day);
       if (out.ended && out.ended !== 'derrota') out.mark = leaveMark(fight, rnd);
       stepDying(fight, out, tx);
-      if (out.ended) out.growth = crewAfterFight(fight, out, foeId, foeRank, tx);
+      out.growth = told.concat(out.ended ? crewAfterFight(fight, out, foeId, foeRank, tx) : []);
       if (out.ended) out.accounts = settleFight(foeId, out.ended, foeRank, tx);
       if (out.ended) out.port = portAfterFight(foeId, out.ended, foeRank, out.fallen, tx);
 
@@ -5569,7 +5598,15 @@
       const f = how ? findFruit(how, foeId + '|' + day, tx) : null;
       if (f) told.push({ lines: [`No fundo de um baú que ninguém lembrava, uma fruta de casca enrolada. Ninguém do bando estende a mão.`, `Entre as coisas de quem caiu tem uma fruta que não parece de árvore nenhuma. O silêncio dura.`], note: 'Achado: ' + f.name + ', ' + f.type + ', rank ' + f.rank + '.' });
     }
-    (state.crew || []).filter(m => m && fight.fought && fight.fought[m.id] && m.alive !== false).forEach(m => {
+    const side = (state.crew || []).filter(m => m && fight.fought && fight.fought[m.id] && m.alive !== false);
+    // Vencer lado a lado aproxima, uma vez por dia e só até certo ponto: o resto do laço vem do convívio.
+    const P = COMBAT_ROUND.crew.pair;
+    const cl = crewLifeState();
+    if (won && side.length > 1 && cl.bondDay !== day) {
+      cl.bondDay = day;
+      side.forEach((a, i) => side.slice(i + 1).forEach(b => { if (crewRelationOf(a.name, b.name).affinity < P.winTo) touchCrewRelation(a.name, b.name, { affinity: P.winAffinity, note: 'Lutaram lado a lado no dia ' + day + '.' }); }));
+    }
+    side.forEach(m => {
       const g = growthSheet(m);
       const gap = rankIndex(foeRank) - rankIndex(g.rank);
       if (won && gap >= 0) storySheet(m).wins += 1;

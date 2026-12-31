@@ -2633,7 +2633,9 @@ const COMBAT_ROUND = Object.freeze({
     cheer: 8, cheerMax: 24,
     fear: Object.freeze({ base: 15, perRank: 12, hurt: 25, captainLow: 15, perFallen: 10, front: -15, foeLow: -20, ordered: -10, perMorale: -0.3, runAt: 70, runPct: 35, max: 90,
       temperament: Object.freeze({ prudente: 10, impulsivo: -20, generoso: -5, orgulhoso: -10, curioso: 0, leal: -15, reservado: 5, brincalhao: 5 }) }),
-    obey: Object.freeze({ base: 80, perTension: -0.5, defianceTension: 3, temperament: Object.freeze({ leal: 20, prudente: 5, impulsivo: -20, orgulhoso: -15 }) })
+    obey: Object.freeze({ base: 80, perTension: -0.5, defianceTension: 3, temperament: Object.freeze({ leal: 20, prudente: 5, impulsivo: -20, orgulhoso: -15 }) }),
+    trust: Object.freeze({ neutral: 50, fearPer: 0.3, fearMax: 12, obeyPer: 0.4, high: 60, coverBelowPct: 60, coverPct: 50, low: 38, doubtPct: 40 }),
+    pair: Object.freeze({ bond: 75, restRounds: 3, basePct: 25, perBond: 1, maxPct: 60, mult: 1.35, winAffinity: 1, winTo: 70 })
   }),
   foe: Object.freeze({ aimCrewPct: 30, coverHitPct: 35 }),
   lowPct: 35,
@@ -2684,17 +2686,23 @@ function crewRoundPart(classId, subClassId) {
   return front ? 'frente' : classId === 'medico' ? 'cura' : classId === 'musico' ? 'voz' : 'apoio';
 }
 
+/** Coragem (ou medo, se negativa) que a confiança no capitão dá. Conta pura. */
+function trustCourage(trust) {
+  const T = COMBAT_ROUND.crew.trust;
+  return Number.isFinite(trust) ? Math.max(-T.fearMax, Math.min(T.fearMax, (trust - T.neutral) * T.fearPer)) : 0;
+}
+
 /**
  * O medo de um tripulante nesta rodada, de 0 a COMBAT_ROUND.crew.fear.max. Conta pura.
- * @param {{part: string, temperament: string, rankGap: number, hurt: boolean, captainLow: boolean, foeLow: boolean, fallen: number, morale: number, heart: number, order: string|null}} f
- *   rankGap = quantos ranks o inimigo está acima dele; heart = ânimo que o músico já deu
+ * @param {{part: string, temperament: string, rankGap: number, hurt: boolean, captainLow: boolean, foeLow: boolean, fallen: number, morale: number, heart: number, order: string|null, trust?: number}} f
+ *   rankGap = quantos ranks o inimigo está acima dele; heart = ânimo que o músico já deu; trust = confiança no capitão (50 não muda nada)
  * @returns {number}
  */
 function crewDread(f) {
   const F = COMBAT_ROUND.crew.fear;
   const n = F.base + F.perRank * Math.max(0, f.rankGap) + (f.hurt ? F.hurt : 0) + (f.captainLow ? F.captainLow : 0) + F.perFallen * f.fallen
     + (f.part === 'frente' ? F.front : 0) + (f.foeLow ? F.foeLow : 0) + (f.order === 'avancar' ? F.ordered : 0)
-    + F.perMorale * (f.morale - 50) + (F.temperament[f.temperament] || 0) - f.heart;
+    + F.perMorale * (f.morale - 50) + (F.temperament[f.temperament] || 0) - f.heart - trustCourage(f.trust);
   return Math.max(0, Math.min(F.max, Math.round(n)));
 }
 
@@ -2911,6 +2919,15 @@ const CREW_ROUND_ACTS = Object.freeze({
   fugir: Object.freeze({ mark: 'Medo', lines: Object.freeze(['larga tudo e corre para a rua de trás', 'some no meio de quem assistia']) }),
   recuar: Object.freeze({ mark: 'Recuo', lines: Object.freeze(['sai do alcance de {foe} e espera', 'recua sem dar as costas']) })
 });
+
+/** Dois do bando que se conhecem bem batem juntos. {a} e {b} = quem ataca, {foe} = inimigo. */
+const CREW_DUO_LINES = Object.freeze([
+  '{a} abaixa, {b} passa por cima. Ninguém combinou isso, e {foe} também não esperava.',
+  '{a} bate de um lado, e {b} já está do outro. Os dois riem ao mesmo tempo.',
+  '{b} nem olha para o lado: sabe onde {a} vai estar. O golpe dos dois chega junto em {foe}.',
+  '{a} segura a atenção de {foe} por um segundo, e {b} usa o segundo inteiro.',
+  '{a} diz só o nome de {b}. É o bastante.'
+]);
 
 /**
  * Navio e passagem (UVP_VOYAGE_ENGINE). O capitão começa sem navio: até ter um, viaja como passageiro
