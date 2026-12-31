@@ -164,7 +164,7 @@
 ## leg-28 — O Último Encontro de Clãs
 `mar: Mar do Norte · era: era-04 · coleção: LEGENDS_MYTHS_30`
 **Rumor:** A trégua que terminou em incêndio antes da meia-noite.
-[mestre] **Lore confirmada:** Deu origem à desconfiança histórica entre ordens shinobi navais e sentinelas de grimório.
+[mestre] **Lore confirmada:** Deu origem à desconfiança histórica entre ordens dos selos navais e sentinelas de grimório.
 <!-- dados: {"_col":"LEGENDS_MYTHS_30","_ord":27,"id":"leg-28","title":"O Último Encontro de Clãs","sea":"Mar do Norte","eraRef":"era-04","rumorSummary":"§Rumor","confirmedLore":"§Lore confirmada"} -->
 
 ## leg-29 — A Tempestade de Cinza Clara

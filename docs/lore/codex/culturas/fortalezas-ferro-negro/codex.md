@@ -13,7 +13,7 @@
 - Sobreviventes dessas fortalezas viram os tripulantes mais resistentes do mar — e os mais desconfiados de qualquer poder sobrenatural.
 
 ## Visão geral — Chapa de Viga, Dor e Engenhos
-Nas fortalezas do ferro negro, não existe mana, chakra ou aura salvadora. O guerreiro vive de carne calejada, armaduras grossas, espadas largas demais para um braço comum e engenhos mecânicos de sobrevivência: braço protético com canhão oculto, besta de repetição acoplada ao pulso, facas de arremesso e bombas curtas. A **Vontade de Ferro** é levantar de joelhos quebrados e continuar cortando até o inimigo cair.
+Nas fortalezas do ferro negro, não existe mana, alento ou aura salvadora. O guerreiro vive de carne calejada, armaduras grossas, espadas largas demais para um braço comum e engenhos mecânicos de sobrevivência: braço protético com canhão oculto, besta de repetição acoplada ao pulso, facas de arremesso e bombas curtas. A **Vontade de Ferro** é levantar de joelhos quebrados e continuar cortando até o inimigo cair.
 
 A cura aqui é sutura, ferro em brasa e tempo. Não existe magia de reparo nem milagre — quem erra a guarda paga com cicatriz para o resto da vida.
 
@@ -73,9 +73,9 @@ Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripu
 
 - **Físico (`Vontade de Ferro`):** esmaga carne, madeira, pedra e armaduras. **Não toca o imaterial** (maldições, espíritos, corpos Logia) sem uma **arma consagrada** `[adaptação]`, e mesmo consagrada fere entidades apenas em parte.
 - **Contra Anti-Magia:** vantagem natural — ferro negro, pólvora e força bruta não usam mana, logo a Anti-Magia não anula nada ali.
-- **Contra Mana, Chakra, Nen e Ki:** depende de resistência, timing e aço pesado; não corta energia pura no ar, mas esmaga o conjurador que perder a distância.
-- **Apóstolos (`Maldição` `[adaptação]`):** imunes a aço comum mal manejado; sofrem forte vantagem diante de **Espírito (Haki/Reiatsu)** e cedem a armas consagradas e ataques concentrados.
-- **Anulações nomeadas `[adaptação]`:** **Kairouseki**, **Anti-Magia** e **Selo Shinobi** não desligam força física, pólvora nem aço.
+- **Contra Mana, Alento, Aura e Energia Vital:** depende de resistência, timing e aço pesado; não corta energia pura no ar, mas esmaga o conjurador que perder a distância.
+- **Apóstolos (`Maldição` `[adaptação]`):** imunes a aço comum mal manejado; sofrem forte vantagem diante de **Espírito (Haki/Pressão Espiritual)** e cedem a armas consagradas e ataques concentrados.
+- **Anulações nomeadas `[adaptação]`:** **Kairouseki**, **Anti-Magia** e **Selo dos Clãs** não desligam força física, pólvora nem aço.
 
 ## Personagens — Mar do Norte e Grande Linha
 Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#29-berserk-fortalezas-do-ferro-negro--sobrevivência) (fora da região-base, só por boato ou evento raro):

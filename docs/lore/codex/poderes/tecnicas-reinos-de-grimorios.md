@@ -51,7 +51,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-06 — Runa de Devolução Curta
 `sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Risco de Chão e Repique · estágio: 3 · rank: B · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Gravada na borda de uma barricada ou diante do mastro principal, a runa discreta engole parte de um feitiço de Mana e devolve a carga direto ao lançador. Entre dois cascos próximos ou no corredor da abordagem, transforma o ataque mágico alheio numa surpresa seca que desarma a linha rival e quebra o compasso da troca. Cumpre o papel uma única vez antes de rachar e virar pó.
-**Custo e limite:** Consome Mana moderada no risco prévio e exige madeira enxuta pra tinta não borrar na maresia. Ela não devolve soco, flecha comum, bola de chumbo, vontade de Haki, chakra nem maldição, pois reage apenas a feitiço de Mana.
+**Custo e limite:** Consome Mana moderada no risco prévio e exige madeira enxuta pra tinta não borrar na maresia. Ela não devolve soco, flecha comum, bola de chumbo, vontade de Haki, alento nem maldição, pois reage apenas a feitiço de Mana.
 **Contramedida:** Bater com arma física comum, disparar dardo simples ou usar golpe de outra tradição atravessa a borda sem disparar retorno algum. Raspar a extremidade do risco com adaga ou encostar uma lâmina de Anti-Magia apaga o traço em silêncio.
 **Assinatura em cena:** As folhas do grimório estremecem um instante antes da batida e a linha gravada acende num laranja vivo com cor de desaforo irônico. Um estalo invertido sacode as tábuas enquanto o clarão recua na mesma reta.
 **Quem usa:** Especialistas de Copas
@@ -78,8 +78,8 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-09 — Corte Limpo de Lâmina Negra
 `sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 2 · rank: C · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Num giro curto dos ombros, o espadachim atravessa um projétil ativo de Mana com o fio escuro e o desmancha em cinza antes que ele alcance o casco ou o colega. O raio de ação acompanha o braço estendido e o tamanho da lâmina, cobrindo um espaço pequeno diante da amurada. Em briga de cais ou abordagem apertada, tira a folga de magos que disparam de longe atrás dos barris.
-**Custo e limite:** Pesa nos pulsos e exige firmeza no apoio dos pés pra não derrapar com o tranco do ferro sem brilho. A lâmina corta exclusivamente feitiços ativos de Mana, nunca pedra arremessada, aço comum, vontade de Haki, chakra, aura de Nen nem maldição.
-**Contramedida:** Largar a magia e pressionar com arremessos físicos, flechas de madeira ou ataque em pinça pelos flancos deixa a defesa exposta. Golpes de Haki, chakra ou Nen ignoram por inteiro a ausência de Mana da espada e batem cheio no ferro.
+**Custo e limite:** Pesa nos pulsos e exige firmeza no apoio dos pés pra não derrapar com o tranco do ferro sem brilho. A lâmina corta exclusivamente feitiços ativos de Mana, nunca pedra arremessada, aço comum, vontade de Haki, alento, aura de Aura nem maldição.
+**Contramedida:** Largar a magia e pressionar com arremessos físicos, flechas de madeira ou ataque em pinça pelos flancos deixa a defesa exposta. Golpes de Haki, alento ou Aura ignoram por inteiro a ausência de Mana da espada e batem cheio no ferro.
 **Assinatura em cena:** Páginas escuras e gastas viram sozinhas sem soltar brilho colorido enquanto um estalo seco e fumaça preta engolem a luz do feitiço rival. Por um respiro o ar perde a cor de sentimento e fica cru e opaco diante da guarda.
 **Quem usa:** Cadu Rebite
 **Fonte:** blackclover.fandom.com/wiki/Spell
@@ -87,7 +87,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-10 — Rebote de Feitiço
 `sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 3 · rank: B · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Batendo a face chata da espada pesada no tempo exato do encontro, o combatente devolve um disparo ativo de Mana pela reta inversa através do vão entre dois barcos ou ao longo do convés. A resposta inesperada obriga o atirador arcano a largar a postura e quebra o ritmo da linha inimiga em uma batida só. Aproveitada na hora certa, transforma o fogo adversário na abertura pra tripulação cruzar a prancha.
-**Custo e limite:** Cobra braços duros feito remo e leitura milimétrica do choque; errar meio respiro manda a carga de lado ou torce o pulso do usuário. Rebate somente magia ativa de Mana e falha contra bala de chumbo, flecha comum, vontade, chakra, aura ou maldição.
+**Custo e limite:** Cobra braços duros feito remo e leitura milimétrica do choque; errar meio respiro manda a carga de lado ou torce o pulso do usuário. Rebate somente magia ativa de Mana e falha contra bala de chumbo, flecha comum, vontade, alento, aura ou maldição.
 **Contramedida:** Disparar feitiços que estouram antes do toque, soltar rajadas seguidas sem pausa ou misturar tiros físicos derruba o compasso da rebatida. Um ataque vindo de duas pontas opostas também deixa uma das laterais aberta.
 **Assinatura em cena:** Um eco grave de metal bate forte no instante em que a chapa fosca devolve o clarão colorido inteiro sobre a água salgada. O caderno gasto fecha sozinho num baque seco e larga cinza escura no rastro.
 **Quem usa:** Cadu Rebite
@@ -96,7 +96,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-11 — Passo Reto sem Mana
 `sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 4 · rank: A · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Empunhando o ferro escuro à frente do rosto, o espadachim se deixa puxar na direção de uma técnica ativa de Mana e fura cortinas, paredes e disparos numa arrancada capaz de cruzar o convés inteiro. A corrida reta desmancha o cerco arcano e leva a ponta direto ao peito de quem confiava na distância pra atacar em segurança. Numa abordagem pesada, bagunça a retaguarda mágica rival antes que o segundo feitiço ganhe forma.
-**Custo e limite:** Puxa o limite das coxas, ombros e pulmões durante a arrancada e atravessa apenas feitiços ativos de Mana no trajeto. Obstáculos físicos de pedra, maldições, técnicas de chakra, aura de Nen e pressão de Haki permanecem firmes e barram o passo sem perder força.
+**Custo e limite:** Puxa o limite das coxas, ombros e pulmões durante a arrancada e atravessa apenas feitiços ativos de Mana no trajeto. Obstáculos físicos de pedra, maldições, técnicas de alento, aura de Aura e pressão de Haki permanecem firmes e barram o passo sem perder força.
 **Contramedida:** Pular pra fora da reta deixa o atacante passar batido no vazio até frear junto ao mastro ou perder o equilíbrio na borda. Erguer vigas pesadas no caminho ou esperar o ponto de chegada com golpe físico firme vira a velocidade contra ele.
 **Assinatura em cena:** Uma sombra curta e fosca rasga a neblina sem soltar nenhum reflexo colorido enquanto o fio apaga cada luz de sentimento no trajeto. Sobra só o chiado seco do pano escuro cortando o vento e o estrondo das botas na madeira.
 **Quem usa:** Cadu Rebite e veteranos de lâmina
@@ -105,7 +105,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-12 — Divisor de Magia Pesada
 `sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 5 · rank: SS · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Numa descida ampla com a lâmina tomada pelo escuro sem Mana, o mestre fende grandes cúpulas, muralhas e feitiços pesados de lado a lado do navio. O arco varre a distância entre cascos, derruba a proteção inteira da nau-capitânia e cala o bombardeio arcano que sustentava a frota inimiga. Em guerra aberta no mar, esse único golpe desmonta o cerco em segundos, embora siga cego a qualquer energia fora da Mana.
-**Custo e limite:** A folha negra nunca corta vontade de Haki, chakra, aura de Nen nem maldição, e a pancada exige tanta força que trava os braços e o fôlego por um instante longo logo após descer. Nesse respiro descoberto, o flanco fica aberto até pra golpe comum de sabre.
+**Custo e limite:** A folha negra nunca corta vontade de Haki, alento, aura de Aura nem maldição, e a pancada exige tanta força que trava os braços e o fôlego por um instante longo logo após descer. Nesse respiro descoberto, o flanco fica aberto até pra golpe comum de sabre.
 **Contramedida:** Aproveitar a pausa logo depois do arco com um revide físico rápido ou golpe de outra tradição pune o erro na mesma hora. Espalhar a esquadra e lutar sem depender de feitiço de Mana tira metade do peso dessa ameaça.
 **Assinatura em cena:** As páginas rasgadas giram sozinhas sem emitir luz enquanto um talho opaco e escuro cruza o campo inteiro apagando cada runa acesa. O cheiro cru de ferro sem brasa toma o convés em meio ao silêncio pesado.
 **Quem usa:** Cadu Rebite no auge
@@ -519,7 +519,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-058 — Risco de Desvio Lateral
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Risco de Chão e Repique · estágio: 2 · rank: C · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Desenhando uma seta curva no escudo de madeira ou na borda da amurada, o combatente entorta a trajetória de um disparo de Mana que venha reto contra o peito. O feitiço desvia para a água ou para o barril ao lado sem devolver a força total ao lançador.
-**Custo e limite:** Precisa ficar pronto antes do disparo partir e gasta parte considerável do fôlego em cada desvio bem feito. Ignora flechas de ferro, balas de mosquete, socos, chakra e vontade de Haki, que atravessam a madeira como se nada houvesse ali.
+**Custo e limite:** Precisa ficar pronto antes do disparo partir e gasta parte considerável do fôlego em cada desvio bem feito. Ignora flechas de ferro, balas de mosquete, socos, alento e vontade de Haki, que atravessam a madeira como se nada houvesse ali.
 **Contramedida:** Misturar tiros comuns de pólvora com feitiços força o defensor a encarar o aço no peito descoberto. Atacar vindo do lado contrário da seta quebra a inclinação e acerta cheio.
 **Assinatura em cena:** A seta acende em verde pálido com tom arisco de escorregão pensado enquanto as páginas folheiam em estalo agudo. Quando a energia passa, assobia torta deixando cheiro quente de verniz queimado.
 **Quem usa:** Escudeiros de convés e guardas de escolta
@@ -573,7 +573,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-064 — Marca de Calo na Espada
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Risco de Chão e Repique · estágio: 3 · rank: B · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Gravando um traço miúdo de giz molhado no guardamão de um companheiro, o mago permite que a lâmina absorva um feitiço de Mana raso e o devolva num empurrão curto na próxima defesa. Deixa o espadachim comum em condição de aguentar salvas arcanas sem largar o posto.
-**Custo e limite:** A runa aguenta apenas uma defesa antes de torrar a tinta, e o excesso de força torce o pulso do portador se o feitiço vier pesado demais. Não protege contra bala de chumbo, vontade de Haki nem golpe de chakra ou maldição.
+**Custo e limite:** A runa aguenta apenas uma defesa antes de torrar a tinta, e o excesso de força torce o pulso do portador se o feitiço vier pesado demais. Não protege contra bala de chumbo, vontade de Haki nem golpe de alento ou maldição.
 **Contramedida:** Pressionar o espadachim com ataques físicos contínuos até cansar o braço ignora a marca inteira. Usar uma lâmina de ferro mudo sobre o guardamão apaga a inscrição antes do encontro.
 **Assinatura em cena:** A ponta do dedo deixa um risque branco cor de camaradagem seca que acende no ferro quando a Mana rival encosta. Um estalo fino cheira a giz torrado e o cabo esquenta por um segundo.
 **Quem usa:** Mestres de oficina e apoiadores de esquadra
@@ -600,7 +600,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-067 — Runa de Repique Duplo
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Risco de Chão e Repique · estágio: 4 · rank: A · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Preparada na amurada de uma nau de guerra, a inscrição engole um grande feitiço de Mana e o devolve partido em duas cargas cruzadas que varrem ambos os bordos do casco rival. Quebra formações fechadas e força até capitães experientes a largarem a guarda para escapar.
-**Custo e limite:** Pede madeira firme e tinta temperada de boa safra, drenando Mana severa na hora de dividir a força alheia. Nunca responde a projéteis comuns de ferro, balas de canhão, maldições, aura de Nen nem pressão de Haki.
+**Custo e limite:** Pede madeira firme e tinta temperada de boa safra, drenando Mana severa na hora de dividir a força alheia. Nunca responde a projéteis comuns de ferro, balas de canhão, maldições, aura de Aura nem pressão de Haki.
 **Contramedida:** Bombardear a borda com pólvora comum ou derramar piche quente sobre o risco destrói o desenho antes do feitiço chegar. Se o ataque mágico já foi disparado, espalhar a tropa longe das laterais evita o pior.
 **Assinatura em cena:** O caderno treme sobre o corrimão enquanto linhas laranja e brancas saltam em brilho atrevido de revanche. O estalo duplo sacode a água entre os cascos deixando nuvem fina de sal quente.
 **Quem usa:** Engenheiros de nau-capitânia e mestres de Copas
@@ -618,7 +618,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-069 — Risco de Sangue e Tinta
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Risco de Chão e Repique · estágio: 4 · rank: A · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Selando o desenho no próprio peito ou punho com uma gota de tinta escura, o praticante segura o golpe de um feitiço de Mana forte e devolve a pontada direto contra o atacante ao primeiro toque. Serve como última carta em duelo fechado quando já não dá mais para fugir nem armar barricada.
-**Custo e limite:** Machuca o próprio corpo ao engolir parte do tranco antes de repassar e deixa o braço trêmulo pelo resto do dia. Não funciona contra lâmina física sem Mana, veneno, chakra nem pressão de vontade.
+**Custo e limite:** Machuca o próprio corpo ao engolir parte do tranco antes de repassar e deixa o braço trêmulo pelo resto do dia. Não funciona contra lâmina física sem Mana, veneno, alento nem pressão de vontade.
 **Contramedida:** Recuar do corpo a corpo e usar arremessos comuns ou esperar que o cansaço do mago desmanche o selo. Uma cutelada rápida de ferro mudo no braço marcado apaga a tinta sem disparar a devolução.
 **Assinatura em cena:** Um vinco rubro brilha sob a manga enquanto folhas manchadas batem secas em tom duro de pirraça final. Quando o toque acontece, o ar vibra num estalo que faz doer o maxilar de quem olha perto.
 **Quem usa:** Duelistas teimosos e veteranos de beco
@@ -636,7 +636,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-071 — Selo de Calar Corrente
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Risco de Chão e Repique · estágio: 5 · rank: S · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Cravando grandes inscrições no fundo raso de um canal estreito, o mestre ergue uma barragem silenciosa que trava os feitiços de Mana das embarcações que cruzam a linha. Deixa uma frota inteira dependente apenas de velas, remos e aço comum enquanto a guarnição escolhe o ponto de encontro.
-**Custo e limite:** Funciona somente em passagens estreitas de água rasa onde a tinta de pedra se fixa no fundo, e cobra Mana quase total do escriba. Nunca silencia frutas, chakra, aura de Nen, vontade de Haki nem pólvora comum.
+**Custo e limite:** Funciona somente em passagens estreitas de água rasa onde a tinta de pedra se fixa no fundo, e cobra Mana quase total do escriba. Nunca silencia frutas, alento, aura de Aura, vontade de Haki nem pólvora comum.
 **Contramedida:** Navegar por fora da boca do canal ou afundar um corte pesado de ferro mudo sobre o marco principal rompe a escrita. Avançar usando canhões comuns e abordadores de ferro ignora a trava inteira.
 **Assinatura em cena:** Páginas grossas esvoaçam sobre a balsa enquanto círculos verde-brancos brilham embaixo d'água na cor serena de lei rígida. Quando o barco entra ali, suas lanternas de Mana apagam sem soltar fumaça.
 **Quem usa:** Guardiões de estreito e altos escribas
@@ -690,7 +690,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-077 — Varredura de Cinza no Chão
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 1 · rank: E · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Arrastando a ponta de um espeto de ferro mudo pelas tábuas à frente dos pés, o combatente rasga riscos de giz e armadilhas rasas de Mana sem precisar cair nelas. Abre trilha limpa na entrada de galpões e pranchas suspeitas durante abordagens no escuro.
-**Custo e limite:** Funciona somente no espaço curto do braço e arrasta devagar, atrasando a marcha quando há pressa de correr. Não desmonta armadilha física de prego, alçapão de corda, selo shinobi nem marca de maldição.
+**Custo e limite:** Funciona somente no espaço curto do braço e arrasta devagar, atrasando a marcha quando há pressa de correr. Não desmonta armadilha física de prego, alçapão de corda, selo dos selos nem marca de maldição.
 **Contramedida:** Pôr um arame esticado na altura do tornozelo ou esperar no fundo do corredor com porrete simples pune quem olha demais para o chão. Atirar de cima também ignora o espeto arrastado.
 **Assinatura em cena:** Cada risco luminoso que o ferro toca apaga com chiado breve de brasa na água e vira poeira cinzenta. O assoalho perde todo o colorido da escrita em um palmo de largura.
 **Quem usa:** Batedores de pé no chão e calafates de escolta
@@ -699,7 +699,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-078 — Empurrão de Broquel Mudo
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 1 · rank: D · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Batendo com um escudo redondo forrado de ferro que cala mana contra o punho ou livro de um aprendiz arcano, o guerreiro corta a ligação do feitiço raso e o joga meio passo atrás. Desarma conjuradores novatos antes que consigam fechar o segundo gesto no aperto do beco.
-**Custo e limite:** O braço inteiro pesa e cansa depressa se repetir o choque, além de deixar a lateral do corpo livre para estocadas curtas. Em nada afeta técnicas de chakra, aura de Nen, vontade de Haki ou força pura de punho.
+**Custo e limite:** O braço inteiro pesa e cansa depressa se repetir o choque, além de deixar a lateral do corpo livre para estocadas curtas. Em nada afeta técnicas de alento, aura de Aura, vontade de Haki ou força pura de punho.
 **Contramedida:** Esquivar para fora do arco curto e bater nas costelas com vara ou adaga comum vira o peso do broquel contra o portador. Usar distância maior impede o encontro do escudo com o livro.
 **Assinatura em cena:** Um baque surdo abafa a voz da página quando o couro e o ferro fosco batem na luz acesa. O brilho morre de golpe deixando o rosto do rival no escuro frio.
 **Quem usa:** Guardas de taverna e novatos de abordagem
@@ -717,7 +717,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-080 — Lâmina em Cruz de Negação
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 2 · rank: D · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Cruzando dois sabres curtos de ferro mudo diante do peito, o combatente abre um corte em xis que desmancha um feitiço médio de Mana que venha em linha reta. Garante passagem limpa entre barris e amuradas quando magos tentam trancar a subida da prancha.
-**Custo e limite:** Pede apoio firme dos calcanhares e ombros treinados para não deixar a guarda abrir para os lados durante o encontro. Fica cego diante de balas de mosquete, flechas comuns, chakra, vontade de Haki ou aura de Nen.
+**Custo e limite:** Pede apoio firme dos calcanhares e ombros treinados para não deixar a guarda abrir para os lados durante o encontro. Fica cego diante de balas de mosquete, flechas comuns, alento, vontade de Haki ou aura de Aura.
 **Contramedida:** Disparar um feitiço baixo seguido de uma pedra ou faca arremessada quebra a cruz na primeira finta. Investir em duas direções distintas ao mesmo tempo também pega um flanco solto.
 **Assinatura em cena:** O cruzamento dos ferros soa seco feito tesoura velha e engole a cor inteira do tiro num borrão negro. Cinzas miúdas caem lentas antes de o ar clarear outra vez.
 **Quem usa:** Abordadores de brigantino e espadachins de ferro
@@ -735,7 +735,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-082 — Ponta de Prego em Selo
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 2 · rank: C · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Cravando um pino grosso de ferro mudo no centro de uma marca ou círculo de Mana no tabuado, o combatente cala o desenho inteiro em silêncio imediato. Deixa armadilhas de porto e barreiras de corredor mudas para o resto da tripulação cruzar sem pausa.
-**Custo e limite:** Exige acertar o ponto central sem hesitar e perde efeito se o pino for arrancado logo depois por alguém do bando rival. Não desmancha selo de papel shinobi nem contrato de sangue amaldiçoado.
+**Custo e limite:** Exige acertar o ponto central sem hesitar e perde efeito se o pino for arrancado logo depois por alguém do bando rival. Não desmancha selo de papel dos selos nem contrato de sangue amaldiçoado.
 **Contramedida:** Atacar quem se abaixa para pregar o pino interrompe a manobra antes do contato certo. Esconder a junção central sob serragem ou água turva atrasa o olho do invasor.
 **Assinatura em cena:** O martelo bate uma vez e o brilho inteiro da runa recua para o pino preto até apagar por completo. Só fica o metal opaco cravado na tábua exalando cheiro de ferrugem seca.
 **Quem usa:** Sapadores de abordagem e ladrões de cofre
@@ -744,7 +744,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-083 — Talho de Silenciar Escudo
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 2 · rank: C · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Correndo dois passos curtos com o ferro mudo erguido acima da cabeça, o guerreiro desce o golpe direto sobre cúpulas pequenas ou escudos de Mana. Racha a proteção fina no primeiro impacto e obriga o mago a saltar para longe com os braços vazios.
-**Custo e limite:** A descida deixa a barriga e a perna da frente abertas por um fôlego curto se o adversário escolher esquivar em vez de defender. Nunca corta escudo de carvalho, couraça de aço real nem defesa feita de Haki ou Nen.
+**Custo e limite:** A descida deixa a barriga e a perna da frente abertas por um fôlego curto se o adversário escolher esquivar em vez de defender. Nunca corta escudo de carvalho, couraça de aço real nem defesa feita de Haki ou Aura.
 **Contramedida:** Desfazer o escudo de Mana um instante antes da descida e dar um passo para trás faz o cutelo bater nas tábuas e prender o fio. Uma estocada rápida no vazio aberto pune a pressa.
 **Assinatura em cena:** O ar em volta da lâmina perde cor e brilha opaco como carvão molhado quando o escudo racha sem som de vidro. Restam farpas pretas flutuando na altura do peito.
 **Quem usa:** Quebradores de linha e marinheiros de convés
@@ -753,7 +753,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-084 — Arremesso de Estilete Mudo
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 2 · rank: C · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Soltando um espeto curto de ferro que cala mana em linha reta, o atirador atravessa uma bola de fogo ou corrente de água arcana no ar e acerta o ombro de quem se julgava coberto pelo feitiço. Quebra a calma de atiradores que confiam na distância para mirar sem pressa.
-**Custo e limite:** O ferro é mais pesado que dardo comum e perde altura rápido depois de poucos passos no vento lateral. Não consegue perfurar armadura grossa de aço nem atravessa bloqueio feito com chakra, Haki ou energia amaldiçoada.
+**Custo e limite:** O ferro é mais pesado que dardo comum e perde altura rápido depois de poucos passos no vento lateral. Não consegue perfurar armadura grossa de aço nem atravessa bloqueio feito com alento, Haki ou energia amaldiçoada.
 **Contramedida:** Dar um passo seco para o lado ou erguer uma tábua qualquer de madeira desvia o espeto fácil. Empurrar uma rajada forte de vento comum também entorta o voo da peça pesada.
 **Assinatura em cena:** A ponta sem brilho corta a luz alheia num risco cinzento reto e rápido que nem pisca ao sol. O assobio é grave e curto até cravar no poste ou na manga do alvo.
 **Quem usa:** Vigias de gávea e caçadores de magos
@@ -762,7 +762,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-085 — Giro de Meia-Lua Sem Brilho
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 3 · rank: C · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Rodando o corpo inteiro sobre o calcanhar com uma espada larga de ferro mudo, o lutador varre ao mesmo tempo disparos de Mana vindos de dois lados distintos. Abre uma clareira breve no meio da abordada para que o companheiro caído consiga levantar e recuar até o mastro.
-**Custo e limite:** Torce a lombar e suga o ar dos pulmões se repetido em sequência sem intervalo para firmar os pés. Permanece impotente contra lâminas físicas de aço, golpes de Haki, técnicas de chakra e flechas comuns em leque.
+**Custo e limite:** Torce a lombar e suga o ar dos pulmões se repetido em sequência sem intervalo para firmar os pés. Permanece impotente contra lâminas físicas de aço, golpes de Haki, técnicas de alento e flechas comuns em leque.
 **Contramedida:** Esperar o final da volta com o ferro em riste ou atacar baixo com vara e gancho prende a perna de apoio. Disparo contínuo de pólvora comum força o lutador a recuar até a amurada.
 **Assinatura em cena:** Um círculo preto fosco acompanha a ponta da chapa e apaga todas as faíscas de sentimento na largura do braço. O assobio grave empurra fumaça e poeira para trás das botas.
 **Quem usa:** Combatentes de primeira fila e veteranos de cais
@@ -789,7 +789,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-088 — Bate-Bota de Rachar Trama
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 3 · rank: B · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Pisando firme com a sola chapada de ferro mudo sobre o tabuado, o lutador espalha um tranco curto que apaga armadilhas de Mana escondidas ao alcance de poucos passos. Desarma de uma vez redes de giz, travas de soleira e cordões brilhantes antes de o resto do bando cruzar.
-**Custo e limite:** Deixa o calcanhar dolorido depois de poucos pisões em pedra e não corta armadilhas armadas no ar acima da cintura. Fica mudo diante de cordas reais, pregos, chakra, aura de Nen ou maldição cravada na madeira.
+**Custo e limite:** Deixa o calcanhar dolorido depois de poucos pisões em pedra e não corta armadilhas armadas no ar acima da cintura. Fica mudo diante de cordas reais, pregos, alento, aura de Aura ou maldição cravada na madeira.
 **Contramedida:** Pendurar o perigo nas vigas altas ou no cordame em vez de riscar no chão escapa por completo da pisada. Atacar na hora exata em que a perna sobe quebra a base e derruba o lutador.
 **Assinatura em cena:** A bota bate em tom pesado de tonel fechado e uma onda cinza rasa engole as luzes presas nas frestas próximas. As páginas do rival estremecem de leve antes de murchar.
 **Quem usa:** Chefes de abordagem e soldados de terra
@@ -798,7 +798,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-089 — Chicote de Corrente Opaca
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 3 · rank: B · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Estalando uma corrente longa de elos negros de ferro que cala mana, o combatente corta lanças mágicas no meio do caminho e enrosca o bastão ou punho do mago à distância média. Quebra o ritmo de conjuradores móveis que ficam correndo entre barris e cabos do mastro.
-**Custo e limite:** Cobra ombros muito fortes para puxar o ferro pesado de volta sem perder o equilíbrio na ressaca do convés. Nunca se agarra a aura de Nen, maldição, chakra nem supera a força física de quem ancora bem no chão.
+**Custo e limite:** Cobra ombros muito fortes para puxar o ferro pesado de volta sem perder o equilíbrio na ressaca do convés. Nunca se agarra a aura de Aura, maldição, alento nem supera a força física de quem ancora bem no chão.
 **Contramedida:** Segurar a ponta da corrente com luva grossa de couro e puxar de volta desmonta a vantagem do alcance. Abaixar e entrar rápido por baixo da curva alcança o lançador antes de novo estalo.
 **Assinatura em cena:** Os elos escuros chicoteiam em curva surda que come todo o brilho pelo caminho sem levantar faísca. Quando estala perto da amurada, cheira a óleo velho e poeira de oficina.
 **Quem usa:** Caçadores de recompensa e abordadores pesados
@@ -807,7 +807,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-090 — Quebra-Feitiço de Salto Curto
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 4 · rank: B · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Saltando da enxárcia ou do topo de uma pilha de caixas com a espada negra na frente, o guerreiro cai cortando um feitiço grande de Mana em pleno voo e pousa dentro da guarda rival. O peso do salto desmancha o impacto mágico e racha a tábua sob a bota do adversário.
-**Custo e limite:** Errar o tempo no ar deixa o corpo totalmente solto sem apoio para mudar de direção antes do pouso duro nos joelhos. Não detém balas reais de canhão, nem afeta técnicas de Haki, chakra, Nen ou maldição.
+**Custo e limite:** Errar o tempo no ar deixa o corpo totalmente solto sem apoio para mudar de direção antes do pouso duro nos joelhos. Não detém balas reais de canhão, nem afeta técnicas de Haki, alento, Aura ou maldição.
 **Contramedida:** Mudar o ângulo da corrida no instante do salto ou encher o chão de pouso com espinhos comuns e redes de cânhamo vira a queda contra o atacante. Um chute direto no peito durante a descida manda o golpe para o lado.
 **Assinatura em cena:** O vulto desce em risco fosco sem nenhuma luz acompanhando o giro do casaco até rachar a magia em fumaça preta. O convés estremece inteiro quando as duas botas tocam a madeira.
 **Quem usa:** Mestres de abordagem e duelistas veteranos
@@ -834,7 +834,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-093 — Rebote em Quina Torta
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 4 · rank: A · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Girando o pulso no instante exato em que um grande feitiço de Mana bate na face da espada, o mestre o devolve dobrado em diagonal para atingir outro atirador ou quebrar uma vela do barco vizinho. Vira o jogo em batalha aberta quando dois rivais atacam em ângulos abertos.
-**Custo e limite:** Exige leitura milimétrica da batida e ombro firme feito madeira de proa; um erro de fração torce o punho ou manda a descarga direto no próprio mastro. Inútil contra tiros de pólvora, pedra, chakra, aura de Nen ou maldição.
+**Custo e limite:** Exige leitura milimétrica da batida e ombro firme feito madeira de proa; um erro de fração torce o punho ou manda a descarga direto no próprio mastro. Inútil contra tiros de pólvora, pedra, alento, aura de Aura ou maldição.
 **Contramedida:** Atacar sempre em cadência irregular ou usar armas de impacto comum tira o tempo certo do pulso. Segurar a própria magia e forçar duelo físico desarma o truque inteiro.
 **Assinatura em cena:** A lâmina escura emite um eco oco de sino rachado ao girar a luz colorida para o flanco oposto. Um risco de fumaça fria marca a dobra exata no ar sobre a amurada.
 **Quem usa:** Mestres de esgrima muda e duelistas raros
@@ -843,7 +843,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-094 — Arrancada de Romper Linha
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 4 · rank: A · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Com o ferro que cala mana empurrado à frente da cintura, o combatente atravessa frestas entre muros mágicos e alcança a retaguarda inimiga em uma só corrida cega. Derruba o equilíbrio de magos apoiadores e bagunça a formação do convés rival antes que fechem a linha de novo.
-**Custo e limite:** Drena o fôlego inteiro das coxas e exige corredor claro de obstáculos físicos, pois barris, cabos grossos ou paredes de madeira não cedem à negação. Permanece vulnerável a barreiras de chakra, Haki ou energia amaldiçoada.
+**Custo e limite:** Drena o fôlego inteiro das coxas e exige corredor claro de obstáculos físicos, pois barris, cabos grossos ou paredes de madeira não cedem à negação. Permanece vulnerável a barreiras de alento, Haki ou energia amaldiçoada.
 **Contramedida:** Pôr uma barricada comum de tábuas ou deixar cordas soltas na altura da canela interrompe a arrancada no ato. Saltar para o lado e bater de cima pune quem corre reto demais.
 **Assinatura em cena:** A silhueta avança engolindo a luz das runas no caminho num corredor estreito de silêncio opaco. Sobra o chiado áspero do ferro e o vento levantado pela capa suja de sal.
 **Quem usa:** Batedores de elite e campeões sem Mana
@@ -852,7 +852,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-095 — Corte de Apagar Mastro
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 5 · rank: A · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Erguendo uma lâmina pesada coberta de ferro mudo até a altura da gávea, o guerreiro varre de uma vez armaduras fluidas, cúpulas de defesa e feitiços suspensos ao longo de todo o mastro principal. Abre a embarcação inimiga inteira para o tiro dos companheiros sem esperar o cansaço dos defensores.
-**Custo e limite:** O esforço trava costas e ombros por um respiro pesado no qual o flanco inteiro fica livre para qualquer golpe comum. Não corta cordame verdadeiro, nem madeira sã, nem desarma usuários de Haki, chakra ou Nen.
+**Custo e limite:** O esforço trava costas e ombros por um respiro pesado no qual o flanco inteiro fica livre para qualquer golpe comum. Não corta cordame verdadeiro, nem madeira sã, nem desarma usuários de Haki, alento ou Aura.
 **Contramedida:** Retirar os feitiços no instante da descida e contra-atacar com sabres comuns e pistolas no instante descoberto. Manter os navios fora do arco de alcance da espada também evita a perda da defesa.
 **Assinatura em cena:** Páginas negras sem desenho abrem em silêncio absoluto enquanto um borrão vertical apaga toda a luz no ar entre as velas. Um cheiro forte de ferro molhado desce do topo até a amurada.
 **Quem usa:** Mestres de corte e guardiões sem Mana
@@ -861,7 +861,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-096 — Tempestade de Retalhos Mudos
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 5 · rank: S · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Emendando cortes rápidos e largos em leque fechado, o mestre varre um trecho grande da doca ou do convés, transformando uma enxurrada de feitiços de Mana em chuva inofensiva de cinzas opacas. Garante a travessia do bando inteiro no auge de um bombardeio mágico pesado.
-**Custo e limite:** Castiga pulmões, antebraços e punhos até sangrar nos calos e deixa o guerreiro apoiado no joelho logo que o leque fecha. Nunca protege contra disparos de chumbo, pedras, maldições, chakra ou golpes de Haki.
+**Custo e limite:** Castiga pulmões, antebraços e punhos até sangrar nos calos e deixa o guerreiro apoiado no joelho logo que o leque fecha. Nunca protege contra disparos de chumbo, pedras, maldições, alento ou golpes de Haki.
 **Contramedida:** Deixar os tiros mágicos acabarem e descarregar chumbo e aço logo que a respiração dele quebrar. Um ataque combinado pelas costas com armas simples atravessa a fumaça sem encontrar resistência.
 **Assinatura em cena:** Cada giro cria rasgos escuros que se cruzam sem acender o ambiente, matando todo brilho de sentimento num instante. O ar vibra seco como marteladas em bigorna coberta de pano.
 **Quem usa:** Campeões de linha de frente e veteranos raros
@@ -870,7 +870,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-097 — Peso de Silêncio Absoluto
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 5 · rank: S · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Cravando a espada grossa de ferro que cala mana fundo nas tábuas no centro do navio, o mestre espalha um pulso curto que apaga feitiços menores de Mana num raio largo ao redor da quilha. Desfaz camuflagens, escudos finos e amarras luminosas de uma só vez, trazendo a luta de volta ao braço nu.
-**Custo e limite:** Cobra força extrema para puxar a espada de volta do carvalho e não consegue apagar pactos de grande escala longe da ponta da lâmina. Ignora inteiramente dons de fruta, chakra, aura de Nen, vontade de Haki e pólvora comum.
+**Custo e limite:** Cobra força extrema para puxar a espada de volta do carvalho e não consegue apagar pactos de grande escala longe da ponta da lâmina. Ignora inteiramente dons de fruta, alento, aura de Aura, vontade de Haki e pólvora comum.
 **Contramedida:** Manter a distância fora do pulso ou pressionar o guerreiro antes que ele solte o ferro cravado na madeira. Combater com armas físicas ou tradições alheias à Mana deixa a cravação sem serventia nenhuma.
 **Assinatura em cena:** Uma onda opaca e circular corre pelo piso apagando lampiões arcanos e runas sem soltar som ou fumaça. Até as vozes no convés ficam abafadas por um segundo antes de o vento voltar.
 **Quem usa:** Comandantes sem Mana e guardiões de nau
@@ -879,7 +879,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-098 — Cruzada de Ferro Cru
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 5 · rank: S · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Combinando investida veloz e dois talhos cruzados com o ferro mudo inteiro aceso de negação, o mestre atravessa uma barragem de frota inteira e parte o feitiço de comando da nau inimiga. Vira um cerco naval perdido ao calar de uma vez a magia que mantinha a linha rival de pé.
-**Custo e limite:** Desgasta todas as juntas e quase esgota o fôlego do corpo, cobrando dias de faixa nos pulsos e dor funda no peito. Nunca rompe vontade de Haki, maldição, chakra, aura de Nen nem casco maciço de madeira forte.
+**Custo e limite:** Desgasta todas as juntas e quase esgota o fôlego do corpo, cobrando dias de faixa nos pulsos e dor funda no peito. Nunca rompe vontade de Haki, maldição, alento, aura de Aura nem casco maciço de madeira forte.
 **Contramedida:** Receber o fim da investida com viga pesada de ferro comum ou disparar canhões comuns pela lateral pune a exposição inteira. Espalhar os conjuradores impede que um único corte cale todos juntos.
 **Assinatura em cena:** O livro escuro gira fechado nas costas enquanto dois riscos pretos cruzam o ar entre os barcos apagando o reflexo das águas. Quando a poeira assenta, o cheiro de metal cru domina a baía.
 **Quem usa:** Mestres raros do ferro sem brilho
@@ -888,7 +888,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `mana`, organiz
 ## GRI-TEC-099 — Corte que Fecha o Céu
 `original: sim · sistema: mana · cultura: Reinos de Grimórios (Black Clover) · escola: Ferro que Cala Mana · estágio: 5 · rank: SS · coleção: GRIMORIOS_TECNICAS`
 **Efeito:** Descarregando toda a teimosia e o peso do corpo numa única descida longa de ferro que cala mana, o mestre abre um corredor escuro capaz de fender e apagar grandes tempestades mágicas, fortalezas de escrita e frotas arcanas de ponta a ponta da enseada. Funciona como última resposta contra guerras que parecem invencíveis pela magia.
-**Custo e limite:** A folha segue totalmente cega diante de Haki, chakra, aura de Nen, maldição e aço comum, e o tranco deixa o portador de joelhos sem erguer o braço pelo resto do dia. Errar a reta desperdiça toda a energia em um único rasgo no mar vazio.
+**Custo e limite:** A folha segue totalmente cega diante de Haki, alento, aura de Aura, maldição e aço comum, e o tranco deixa o portador de joelhos sem erguer o braço pelo resto do dia. Errar a reta desperdiça toda a energia em um único rasgo no mar vazio.
 **Contramedida:** Sair da linha vertical, esperar o braço pesado descer e punir o instante descoberto com aço físico ou poder de outra tradição. Evitar concentrar todos os feitiços no mesmo ponto também salva o resto da esquadra.
 **Assinatura em cena:** Todas as páginas escuras abrem mudas sem nenhum reflexo enquanto uma fenda negra cruza a baía inteira engolindo a luz das nuvens e dos feitiços. Fica apenas o silêncio gelado e o estalo seco da madeira debaixo das botas.
 **Quem usa:** Campeões raros que nunca despertaram Mana

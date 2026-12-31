@@ -1,19 +1,19 @@
 # Poder em Cena: Clãs de Selos & Névoa Costeira
 
 ## Resumo
-- Guia sensorial de Chakra e Selos para a IA narradora descrever cenas sem transformar o texto em regra.
+- Guia sensorial de Alento e Selos para a IA narradora descrever cenas sem transformar o texto em regra.
 - Segue os cinco estágios exatos de `codex-culturas/clas-de-selos.md`: Desperto, Treinado, Veterano, Mestre e Lendário.
 - Mostra como o fluxo interno aparece em quem nunca estudou selos nem folha seca.
 - Detalha o que se vê, se ouve, se sente no corpo e como cada estágio é treinado na rotina dos portos.
 - Apresenta quatro falhas concretas com preço físico no usuário ou estrago no navio.
 - Descreve três tipos de mestres de selos, o que cobram e o que os faz recusar um aluno.
-- Mostra como civis, crianças, marinheiros e rivais reagem quando selos e chakra entram em cena.
+- Mostra como civis, crianças, marinheiros e rivais reagem quando selos e alento entram em cena.
 - Fecha com dez frases curtas no presente, até 25 palavras cada, sem escolher pelo capitão.
-- Respeita o códex sem criar técnica nem anulação nova: Selo Shinobi sela apenas chakra e maldição.
+- Respeita o códex sem criar técnica nem anulação nova: Selo dos Clãs sela apenas alento e maldição.
 - Compõe o arquivo 2 de 12 do bloco 5/5 em `docs/lore/codex/culturas/`.
 
 ## Primeiro sinal
-Em quem nunca treinou, o chakra escapa em momentos de aperto físico: a folha gruda sozinha na testa suada, o pé firma num mastro molhado sem escorregar ou um sopro quente seca a manga encharcada de chuva. O novato sente formigamento no estômago e calor nas palmas, seguido de tontura leve quando o fluxo solta tudo de uma vez.
+Em quem nunca treinou, o alento escapa em momentos de aperto físico: a folha gruda sozinha na testa suada, o pé firma num mastro molhado sem escorregar ou um sopro quente seca a manga encharcada de chuva. O novato sente formigamento no estômago e calor nas palmas, seguido de tontura leve quando o fluxo solta tudo de uma vez.
 
 ## Desperto
 **Em cena:** As mãos tremem ao formar selos lentos; um estalo leve de fumaça branca troca o corpo por um toco de madeira ou ergue uma cópia turva. Na água, a sola da bota cria anéis rápidos e irregulares.

@@ -12,7 +12,7 @@ Crônicas e arcos adaptados em palavras próprias para este mar único. Desfecho
 ## CAC-LND-02 — O Preço de um Voto Cumprido
 `mar: Grande Linha · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_LENDAS`
 **Rumor:** Mestres de arena repetem que qualquer técnica simples cresce muito se o dono jura limite real.
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 [mestre] **Lore confirmada:** A armadilha escondida é o castigo imediato quando o coração vacila na hora do medo.
 
 ## CAC-LND-03 — Os Sete Portões da Montanha

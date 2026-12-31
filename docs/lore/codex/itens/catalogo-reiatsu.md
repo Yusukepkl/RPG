@@ -1,31 +1,31 @@
-# Itens: reiatsu
+# Itens: pressão espiritual
 
 ## IT-REI-1-APR — Lâmina espiritual sem nome (feitura de aprendiz)
 `grau: aprendiz · tipo: Katana · tier: D · preço: 23470 · sistema: reiatsu · slot: arma · eixo: PD · poder: 3 · coleção: ITEMS_CATALOG`
 **Nome:** Lâmina espiritual sem nome (feitura de aprendiz)
 **Propriedades:** Katana de rank D: +3 de dano físico (corpo a corpo); pede estágio 1.
-**História:** Espada que ainda não revelou o nome; cresce com o reiatsu do portador.
+**História:** Espada que ainda não revelou o nome; cresce com a Pressão Espiritual do portador.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":93,"id":"IT-REI-1-APR","baseId":"IB-REI-1","grade":"aprendiz","name":"§Nome","kind":"Katana","tier":"D","price":23470,"origin":"Bleach","method":"À venda por mercador","owner":"Sem dono","system":"reiatsu","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"arma","axis":"PD","power":3,"armor":0,"steps":0,"maxDurability":50,"minStage":1,"islandCode":"NB-051","islandName":"Enseada da Calmaria Serena"} -->
 
 ## IT-REI-1-OFI — Lâmina espiritual sem nome (feitura de oficial)
 `grau: oficial · tipo: Katana · tier: C · preço: 49500 · sistema: reiatsu · slot: arma · eixo: PD · poder: 5 · coleção: ITEMS_CATALOG`
 **Nome:** Lâmina espiritual sem nome (feitura de oficial)
 **Propriedades:** Katana de rank C: +5 de dano físico (corpo a corpo); pede estágio 2.
-**História:** Espada que ainda não revelou o nome; cresce com o reiatsu do portador.
+**História:** Espada que ainda não revelou o nome; cresce com a Pressão Espiritual do portador.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":94,"id":"IT-REI-1-OFI","baseId":"IB-REI-1","grade":"oficial","name":"§Nome","kind":"Katana","tier":"C","price":49500,"origin":"Bleach","method":"À venda por mercador","owner":"Sem dono","system":"reiatsu","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"arma","axis":"PD","power":5,"armor":0,"steps":0,"maxDurability":60,"minStage":2,"islandCode":"NB-297","islandName":"Pontal do Vento Vibrante"} -->
 
 ## IT-REI-1-MES — Lâmina espiritual sem nome (feitura de mestre)
 `grau: mestre · tipo: Katana · tier: B · preço: 68100 · sistema: reiatsu · slot: arma · eixo: PD · poder: 7 · coleção: ITEMS_CATALOG`
 **Nome:** Lâmina espiritual sem nome (feitura de mestre)
 **Propriedades:** Katana de rank B: +7 de dano físico (corpo a corpo); pede estágio 3.
-**História:** Espada que ainda não revelou o nome; cresce com o reiatsu do portador.
+**História:** Espada que ainda não revelou o nome; cresce com a Pressão Espiritual do portador.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":95,"id":"IT-REI-1-MES","baseId":"IB-REI-1","grade":"mestre","name":"§Nome","kind":"Katana","tier":"B","price":68100,"origin":"Bleach","method":"Mercado Negro (rara)","owner":"Sem dono","system":"reiatsu","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"arma","axis":"PD","power":7,"armor":0,"steps":0,"maxDurability":70,"minStage":3,"islandCode":"NB-021","islandName":"Enseada do Vulcão Nebulosa"} -->
 
 ## IT-REI-1-LEN — Lâmina espiritual sem nome (feitura de lenda)
 `grau: lenda · tipo: Katana · tier: A · preço: 489500 · sistema: reiatsu · slot: arma · eixo: PD · poder: 10 · coleção: ITEMS_CATALOG`
 **Nome:** Lâmina espiritual sem nome (feitura de lenda)
 **Propriedades:** Katana de rank A: +10 de dano físico (corpo a corpo); pede estágio 3.
-**História:** Espada que ainda não revelou o nome; cresce com o reiatsu do portador.
+**História:** Espada que ainda não revelou o nome; cresce com a Pressão Espiritual do portador.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":96,"id":"IT-REI-1-LEN","baseId":"IB-REI-1","grade":"lenda","name":"§Nome","kind":"Katana","tier":"A","price":489500,"origin":"Bleach","method":"Mercado Negro (rara)","owner":"Sem dono","system":"reiatsu","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"arma","axis":"PD","power":10,"armor":0,"steps":0,"maxDurability":80,"minStage":3,"islandCode":"GL-063","islandName":"Monte do Naufrágio Místico"} -->
 
 ## IT-REI-2-APR — Arco de partículas espirituais (feitura de aprendiz)
@@ -116,26 +116,26 @@
 `grau: aprendiz · tipo: Pílula · tier: D · preço: 24830 · sistema: reiatsu · slot: consumivel · eixo: EI · poder: 0 · coleção: ITEMS_CATALOG`
 **Nome:** Pílula de recuperação de alma (feitura de aprendiz)
 **Propriedades:** Pílula de rank D: devolve 15 de energia.
-**História:** Pílula que acalma a alma e devolve reiatsu.
+**História:** Pílula que acalma a alma e devolve pressão espiritual.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":109,"id":"IT-REI-5-APR","baseId":"IB-REI-5","grade":"aprendiz","name":"§Nome","kind":"Pílula","tier":"D","price":24830,"origin":"Bleach","method":"À venda por mercador","owner":"Sem dono","system":"reiatsu","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"consumivel","axis":"EI","power":0,"armor":0,"steps":0,"maxDurability":0,"minStage":1,"restores":"energy","amount":15,"islandCode":"WB-146","islandName":"Refúgio do Temporal Branco"} -->
 
 ## IT-REI-5-OFI — Pílula de recuperação de alma (feitura de oficial)
 `grau: oficial · tipo: Pílula · tier: C · preço: 28500 · sistema: reiatsu · slot: consumivel · eixo: EI · poder: 0 · coleção: ITEMS_CATALOG`
 **Nome:** Pílula de recuperação de alma (feitura de oficial)
 **Propriedades:** Pílula de rank C: devolve 22 de energia.
-**História:** Pílula que acalma a alma e devolve reiatsu.
+**História:** Pílula que acalma a alma e devolve pressão espiritual.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":110,"id":"IT-REI-5-OFI","baseId":"IB-REI-5","grade":"oficial","name":"§Nome","kind":"Pílula","tier":"C","price":28500,"origin":"Bleach","method":"À venda por mercador","owner":"Sem dono","system":"reiatsu","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"consumivel","axis":"EI","power":0,"armor":0,"steps":0,"maxDurability":0,"minStage":2,"restores":"energy","amount":22,"islandCode":"SB-253","islandName":"Ilhote dos Naufragados Fértil"} -->
 
 ## IT-REI-5-MES — Pílula de recuperação de alma (feitura de mestre)
 `grau: mestre · tipo: Pílula · tier: B · preço: 104100 · sistema: reiatsu · slot: consumivel · eixo: EI · poder: 0 · coleção: ITEMS_CATALOG`
 **Nome:** Pílula de recuperação de alma (feitura de mestre)
 **Propriedades:** Pílula de rank B: devolve 30 de energia.
-**História:** Pílula que acalma a alma e devolve reiatsu.
+**História:** Pílula que acalma a alma e devolve pressão espiritual.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":111,"id":"IT-REI-5-MES","baseId":"IB-REI-5","grade":"mestre","name":"§Nome","kind":"Pílula","tier":"B","price":104100,"origin":"Bleach","method":"Mercado Negro (rara)","owner":"Sem dono","system":"reiatsu","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"consumivel","axis":"EI","power":0,"armor":0,"steps":0,"maxDurability":0,"minStage":3,"restores":"energy","amount":30,"islandCode":"SB-307","islandName":"Pontal da Alvorada Pacífico"} -->
 
 ## IT-REI-5-LEN — Pílula de recuperação de alma (feitura de lenda)
 `grau: lenda · tipo: Pílula · tier: A · preço: 363500 · sistema: reiatsu · slot: consumivel · eixo: EI · poder: 0 · coleção: ITEMS_CATALOG`
 **Nome:** Pílula de recuperação de alma (feitura de lenda)
 **Propriedades:** Pílula de rank A: devolve 40 de energia.
-**História:** Pílula que acalma a alma e devolve reiatsu.
+**História:** Pílula que acalma a alma e devolve pressão espiritual.
 <!-- dados: {"_col":"ITEMS_CATALOG","_ord":112,"id":"IT-REI-5-LEN","baseId":"IB-REI-5","grade":"lenda","name":"§Nome","kind":"Pílula","tier":"A","price":363500,"origin":"Bleach","method":"Mercado Negro (rara)","owner":"Sem dono","system":"reiatsu","curated":false,"properties":"§Propriedades","background":"§História","isMeme":false,"entityKind":"item","slot":"consumivel","axis":"EI","power":0,"armor":0,"steps":0,"maxDurability":0,"minStage":3,"restores":"energy","amount":40,"islandCode":"NM-371","islandName":"Forte do Trovão Ardente"} -->

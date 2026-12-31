@@ -76,7 +76,7 @@ t('PWR-03: regra de natureza — Haki afeta maldição, jutsu (força da naturez
   })()`);
   assert.equal(r.hakiVsCurse.touches, true);
   assert.ok(r.hakiVsCurse.multiplier > 1);
-  assert.equal(r.reiatsuVsCurse.multiplier, r.hakiVsCurse.multiplier, 'espírito vale o mesmo para Haki e Reiatsu');
+  assert.equal(r.reiatsuVsCurse.multiplier, r.hakiVsCurse.multiplier, 'espírito vale o mesmo para Haki e Pressão Espiritual');
   assert.equal(r.chakraVsCurse.touches, false);
   assert.equal(r.chakraVsCurse.multiplier, 0);
   assert.equal(r.kiVsCurse.multiplier, 0.5);
@@ -163,7 +163,7 @@ t('PWR-06: ficha do jogador — 1 afinidade obrigatória, fruta opcional, eixos 
   assert.equal(r.twice.ok, false, 'só uma fruta por pessoa');
   assert.equal(r.sheetZoan.systems.length, 2);
   assert.equal(r.sheetZoan.fruit.type, 'Zoan');
-  assert.equal(r.kiOnly.PD, 'C', 'Ki dá +2 em PD a partir de D');
+  assert.equal(r.kiOnly.PD, 'C', 'Energia Vital dá +2 em PD a partir de D');
   assert.equal(r.kiZoan.PD, 'B', 'Zoan soma +2 em PD');
   assert.equal(r.kiMaster.PD, 'A+', 'estágio 4 soma +3 no eixo principal (PD): B → B+ → A → A+');
   if (r.combatAxes) assert.deepEqual(r.combatAxes, r.kiMaster);
@@ -194,7 +194,7 @@ t('PWR-07: técnica exige estágio e energia, gasta energia, dá maestria e entr
   assert.equal(r.tired.ok, false, 'sem energia a técnica é recusada');
 });
 
-t('PWR-08: golpe que não toca (Ki contra Logia) causa 0 de dano físico; Haki contra Logia causa dano', () => {
+t('PWR-08: golpe que não toca (Energia Vital contra Logia) causa 0 de dano físico; Haki contra Logia causa dano', () => {
   const sb = boot();
   const r = run(sb, `(() => {
     const pe = window.UVP_POWER_ENGINE;
@@ -321,7 +321,7 @@ t('PWR-12: integração — Autoridade de Regras valida POWER_USE, narrador rece
   assert.deepEqual(r.notOwned, { allowed: false, rule: 'POWER-NOT-OWNED' });
   assert.equal(r.allowed, true);
   assert.equal(r.powers.length, 1);
-  assert.match(r.powers[0], /Ki \(Dragon Ball, estágio Desperto\)/);
+  assert.match(r.powers[0], /Energia Vital \(Dragon Ball, estágio Desperto\)/);
   assert.ok(r.provCount >= 100, 'provedor power_systems_12 lista as técnicas dos 12 sistemas e da fruta');
   assert.equal(r.ruleRows, 15, "12 afinidades + 3 tipos de fruta em quem afeta quem");
 });

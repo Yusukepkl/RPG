@@ -1106,7 +1106,7 @@ const MASSIVE_WORLD_LORE = {
     { title: 'Geopolítica & Soberania', text: 'Governo Mundial, Marinha (QG + Almirantes), 7 assentos de Corsário do Governo (exige convite oficial por feitos, fama e poder) e 4 Imperadores Imperador (exige proximidade física + vitória real). A Pior Geração cresce em paralelo em 10 tripulações Supernova distintas.' },
     { title: 'Economia, Mercado Negro & Raridades', text: 'O comércio legítimo gira em torno de suprimentos, madeira, pólvora e mapas. Frutas do Diabo são raríssimas em circulação, ainda mais raras em eventos, e quase incompráveis no Mercado Negro (260M a 5B B$). A única manopla de energia existente (1/1) é um projeto futuro da Inventora.' },
     { title: 'Equilíbrio de Poderes', text: 'Nenhum sistema anula completamente outro. Haki só é aprendido bem pra frente em arcos avançados (mas pode afetar maldições nas ilhas Jujutsu). No Mar do Leste, o mar mais calmo possível, todos esses poderes são extremamente raros.' },
-    { title: 'Culturas Integradas do Mesmo Mundo', text: 'Arquipélagos Shinobi (chakra, selos e clãs antigos), ilhas de Feitiçaria/Jujutsu (maldições e barreiras), reinos de Grimório (magia elemental e anti-magia), territórios Mutantes (fatores biológicos) e portos clássicos de One Piece.' }
+    { title: 'Culturas Integradas do Mesmo Mundo', text: 'Arquipélagos dos Selos (alento, selos e clãs antigos), ilhas de Feitiçaria/Jujutsu (maldições e barreiras), reinos de Grimório (magia elemental e anti-magia), territórios Mutantes (fatores biológicos) e portos clássicos de One Piece.' }
   ]
 };
 
@@ -2481,7 +2481,7 @@ function captainSwim() {
 
 /** Corpos especiais do alvo e quem consegue tocá-los. */
 const POWER_BODY_RULES = Object.freeze({
-  intangivel: Object.freeze({ label: 'Corpo intangível (Logia)', touchedBy: Object.freeze(['ESPIRITO']), elementCounter: true, note: 'Só vontade/espírito (Haki, Reiatsu) toca o corpo; um elemento que vence o da Logia também acerta.' }),
+  intangivel: Object.freeze({ label: 'Corpo intangível (Logia)', touchedBy: Object.freeze(['ESPIRITO']), elementCounter: true, note: 'Só vontade/espírito (Haki, Pressão Espiritual) toca o corpo; um elemento que vence o da Logia também acerta.' }),
   maldito: Object.freeze({ label: 'Entidade amaldiçoada', touchedBy: Object.freeze(['ESPIRITO', 'MALDICAO', 'VITAL', 'ARCANO']), elementCounter: false, note: 'Segue a matriz de natureza: espírito vence, vital e arcano afetam em parte, o resto não toca. Forja solar (Respiração) fere por inteiro.', solarSystems: Object.freeze(['respiracao']), solarMult: 2 }),
   humano: Object.freeze({ label: 'Gente de carne que usa maldição', touchedBy: Object.freeze([]), elementCounter: false, natureFloor: 0.6, note: 'O corpo é de gente: golpe comum fere, só que a energia amaldiçoada amortece uma parte.' })
 });
@@ -2491,7 +2491,7 @@ const POWER_NULLIFIERS = Object.freeze({
   kairouseki: Object.freeze({ label: 'Pedra do Mar / água parada acima do joelho', cancelsSystems: Object.freeze(['akuma_no_mi']), cancelsNatures: Object.freeze([]), note: 'Desliga a Fruta do Diabo enquanto houver contato. Chuva e água corrente não bastam. Não afeta outros sistemas.' }),
   trevas: Object.freeze({ label: 'Fruta das Trevas', cancelsSystems: Object.freeze(['akuma_no_mi']), cancelsNatures: Object.freeze([]), note: 'Puxa outra fruta para dentro e a cala enquanto dura o toque. Não alcança poder que não veio de fruta.' }),
   anti_magia: Object.freeze({ label: 'Anti-Magia', cancelsSystems: Object.freeze([]), cancelsNatures: Object.freeze(['ARCANO']), note: 'Corta técnica de mana ativa. Não corta vontade, chakra, aura nem maldição.' }),
-  selo_shinobi: Object.freeze({ label: 'Selo Shinobi', cancelsSystems: Object.freeze(['chakra']), cancelsNatures: Object.freeze(['MALDICAO']), note: 'Sela reserva de chakra e contém maldições. Exige preparo e contato.' }),
+  selo_shinobi: Object.freeze({ label: 'Selo dos Clãs', cancelsSystems: Object.freeze(['chakra']), cancelsNatures: Object.freeze(['MALDICAO']), note: 'Sela reserva de chakra e contém maldições. Exige preparo e contato.' }),
   selo_vinculante: Object.freeze({ label: 'Voto Vinculante quebrado', cancelsSystems: Object.freeze(['energia_amaldicoada', 'nen']), cancelsNatures: Object.freeze([]), note: 'Quem quebra o próprio voto perde a técnica ligada a ele.' }),
   zetsu: Object.freeze({ label: 'Zetsu (aura fechada)', cancelsSystems: Object.freeze(['nen']), cancelsNatures: Object.freeze([]), note: 'O próprio usuário fecha a aura: some da percepção, mas fica sem defesa de aura.' })
 });

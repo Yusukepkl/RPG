@@ -93,14 +93,14 @@
 **Contradições internas:** Pregava isolamento total, mas sabe que sem comércio externo a ilha morre em duas gerações.
 **Competências:** Selamento avançado, leitura de mentira por respiração, tática de neblina e diplomacia fria.
 **Fraquezas:** Pulmões fragilizados pelo ar gelado de décadas e lealdade excessiva aos protocolos antigos.
-**Combate:** Shinobi veterana de contenção/restrição (Tier B+; perigosa em ambiente fechado/neblina).
+**Combate:** Guerreira veterana dos selos de contenção/restrição (Tier B+; perigosa em ambiente fechado/neblina).
 **Equipamentos:** Agulhas de ardósia seladas, pergaminhos impermeáveis e sino de alerta silencioso.
-**Poderes:** SYS-003 (Chakra/Selos — nível especialista em Fuinjutsu defensivo).
+**Poderes:** SYS-003 (Alento/Selos — nível especialista em Fuinjutsu defensivo).
 **Reputação:** Lenda discreta no Mar do Norte; desconhecida no Mar do Leste.
 **Recursos:** Acesso a cofres de pergaminho e fidelidade de ~40 patrulheiros.
 **Situação atual:** Tentando conter vazamentos internos sobre a câmara submersa.
 **Possíveis desenvolvimentos:** Pode entregar uma cópia parcial do arquivo de outrora sob juramento, ou cair em traição interna caso os jovens rompam o acordo.
-<!-- dados: {"_col":"DB.npcs","_ord":2,"id":"NPC-003","type":"NPC","name":"Anciã Kaori Takeda","role":"Representante Shinobi de Névoa-Tinta","fullName":"Kaori Takeda","age":"63 anos","affiliation":"Independente","locationHint":"§Onde está","personality":"§Personalidade","ambition":"§Ambição","publicSummary":"§Resumo público","secretNote":"§Nota secreta","fields":{"Nome completo":"Kaori Takeda","Idade":"63 anos","Aparência":"§Aparência","Vestimentas":"§Vestimentas","Características marcantes":"§Características marcantes","Personalidade":"§Personalidade (2)","Temperamento":"§Temperamento","Valores":"§Valores","Crenças":"Caminho da Lâmina Muda.","Medos":"§Medos","Ambições":"§Ambições","Objetivos imediatos":"§Objetivos imediatos","Objetivos de longo prazo":"§Objetivos de longo prazo","História pessoal":"§História pessoal","Passado familiar":"§Passado familiar","Relações":"§Relações","Alianças":"§Alianças","Rivalidades":"§Rivalidades","Segredos":"§Segredos","Contradições internas":"§Contradições internas","Competências":"§Competências","Fraquezas":"§Fraquezas","Combate":"§Combate","Equipamentos":"§Equipamentos","Poderes":"§Poderes","Reputação":"§Reputação","Recursos":"§Recursos","Influência":"Alta dentro do Mar do Norte clânico.","Situação atual":"§Situação atual","Possíveis desenvolvimentos":"§Possíveis desenvolvimentos"}} -->
+<!-- dados: {"_col":"DB.npcs","_ord":2,"id":"NPC-003","type":"NPC","name":"Anciã Kaori Takeda","role":"Representante dos Selos de Névoa-Tinta","fullName":"Kaori Takeda","age":"63 anos","affiliation":"Independente","locationHint":"§Onde está","personality":"§Personalidade","ambition":"§Ambição","publicSummary":"§Resumo público","secretNote":"§Nota secreta","fields":{"Nome completo":"Kaori Takeda","Idade":"63 anos","Aparência":"§Aparência","Vestimentas":"§Vestimentas","Características marcantes":"§Características marcantes","Personalidade":"§Personalidade (2)","Temperamento":"§Temperamento","Valores":"§Valores","Crenças":"Caminho da Lâmina Muda.","Medos":"§Medos","Ambições":"§Ambições","Objetivos imediatos":"§Objetivos imediatos","Objetivos de longo prazo":"§Objetivos de longo prazo","História pessoal":"§História pessoal","Passado familiar":"§Passado familiar","Relações":"§Relações","Alianças":"§Alianças","Rivalidades":"§Rivalidades","Segredos":"§Segredos","Contradições internas":"§Contradições internas","Competências":"§Competências","Fraquezas":"§Fraquezas","Combate":"§Combate","Equipamentos":"§Equipamentos","Poderes":"§Poderes","Reputação":"§Reputação","Recursos":"§Recursos","Influência":"Alta dentro do Mar do Norte clânico.","Situação atual":"§Situação atual","Possíveis desenvolvimentos":"§Possíveis desenvolvimentos"}} -->
 
 ## base-NPC-004 — Tenente Marisa Corrêa
 `tipo: NPC · coleção: DB.npcs`
@@ -126,7 +126,7 @@
 [mestre] **Segredos:** Já ignorou propositalmente um carregamento ilegal de remédios porque sabia que eram para uma criança doente.
 **Contradições internas:** Acredita na lei escrita, mas já percebeu que ela falha no cais real.
 **Competências:** Tiro de mosquete, comando de patrulha, investigação básica e disciplina náutica.
-**Fraquezas:** Pouca experiência contra usuários de poderes raros (Fruta do Diabo, chakra, etc.).
+**Fraquezas:** Pouca experiência contra usuários de poderes raros (Fruta do Diabo, alento, etc.).
 **Equipamentos:** Mosquete naval, sabre regulamentar, apito de comando e caderno de patrulha.
 **Reputação:** Estimada pela população de LOC-001; ignorada pelo QG.
 **Recursos:** 18 marinheiros sob seu comando e 1 chalupa pequena.
@@ -249,7 +249,7 @@
 **Medos:** Forjar uma arma excepcional que acabe usada para massacre de inocentes.
 **Ambições:** Descobrir como combinar aço frio de LOC-003 com a liga da cratera de LOC-004.
 **Objetivos imediatos:** Recusar um pedido lucrativo mas suspeito de um mercenário do Novo Mundo.
-**Objetivos de longo prazo:** Criar uma única lâmina capaz de suportar condução de chakra sem fissurar.
+**Objetivos de longo prazo:** Criar uma única lâmina capaz de suportar condução de alento sem fissurar.
 **História pessoal:** Aprendeu forja aos 15 anos; quase perdeu a mão esquerda em um acidente de têmpera.
 **Passado familiar:** Filho de uma artesã de tintas e de um barqueiro morto na neblina.
 **Relações:** Respeita NPC-003 (Kaori); troca cartas técnicas com engenheiros de LOC-004.
@@ -260,7 +260,7 @@
 **Competências:** Metalurgia fina, avaliação de espadas raras, manejo básico de katana e química de têmpera.
 **Fraquezas:** Pouco tato social e teimosia em vender apenas para quem julga digno.
 **Equipamentos:** Martelo de balanceamento, pedras de amolar raras e katana simples de aço frio.
-**Poderes:** SYS-003 (fluxo mínimo de chakra usado apenas para testar tensão do aço).
+**Poderes:** SYS-003 (fluxo mínimo de alento usado apenas para testar tensão do aço).
 **Reputação:** Cultuada entre espadachins do Mar do Norte.
 **Recursos:** Oficina pequena na encosta de LOC-003 e reservas limitadas de aço fino.
 **Situação atual:** Pesquisando ligas com resistência a choque energético.
@@ -518,7 +518,7 @@
 **Medos:** Que sua pesquisa de contenção energética vire arma de guerra nas mãos de um império ou Imperador.
 **Ambições:** Preservar seus estudos em segurança e preparar uma sucessora confiável (Mina Forja-Fina, 19a) para concluir a única Manopla Arcana (ITEM-001, 1/1) sem entregá-la a impérios.
 **Objetivos imediatos:** Encontrar uma liga metálica estável (como o veio de LOC-004) e cristais de carga de LOC-009 sem chamar atenção militar.
-**Objetivos de longo prazo:** Entender como diferentes sistemas (chakra, energia amaldiçoada, magia) dissipam calor em condutores metálicos.
+**Objetivos de longo prazo:** Entender como diferentes sistemas (alento, energia amaldiçoada, magia) dissipam calor em condutores metálicos.
 **História pessoal:** Estudou em LOC-005 por 3 anos; saiu antes de concluir a tese quando percebeu que um patrocinador queria transformar sua pesquisa em artilharia.
 **Relações:** Ex-aluna respeitada por NPC-007 (Beatriz Alencar); contato cauteloso com NPC-008 (Renji).
 **Alianças:** Independente (evita se vincular a facções).

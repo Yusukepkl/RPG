@@ -73,9 +73,9 @@ Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripu
 
 - **Técnico (`Arsenal`):** eficaz contra corpos físicos, engrenagens, armas e planos inimigos. **Não toca o imaterial** (maldições, espíritos, Logia) sem preparo específico ou apoio externo.
 - **Ocultismo de Pacto (`Arcano de contrato` `[adaptação]`):** sigilos, círculos e exorcismos **ferem, travam ou banem entidades amaldiçoadas**, mas cobram preço real após o uso.
-- **Contra Espírito (`Haki` / `Reiatsu`) e Vital (`Ki` / `Nen` / `Respiração`):** em choque direto sem preparo, o vigilante perde; com emboscada, toxinas, fumaça, som e plano sob medida, iguala a disputa.
+- **Contra Espírito (`Haki` / `Pressão Espiritual`) e Vital (`Energia Vital` / `Aura` / `Respiração`):** em choque direto sem preparo, o vigilante perde; com emboscada, toxinas, fumaça, som e plano sob medida, iguala a disputa.
 - **Contra Biológico (`Fator Mutante`) e Matéria (`Alquimia`):** vence explorando fraquezas concretas (cinto sem metal contra magnetismo, chuva contra alquimia de chamas).
-- **Anulações nomeadas `[adaptação]`:** **Kairouseki**, **Anti-Magia** e **Selo Shinobi** não desligam equipamentos técnicos; já **Anti-Magia** e **Espírito** podem romper círculos ocultistas comuns.
+- **Anulações nomeadas `[adaptação]`:** **Kairouseki**, **Anti-Magia** e **Selo dos Clãs** não desligam equipamentos técnicos; já **Anti-Magia** e **Espírito** podem romper círculos ocultistas comuns.
 
 ## Personagens — Mar do Oeste
 Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#212-dc--vertigo-portos-de-detetives--cartéis-sombrios) (fora da região-base, só por boato ou evento raro):

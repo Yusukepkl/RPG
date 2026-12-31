@@ -280,7 +280,7 @@ ID: a definir; 40 anos; Cozinheira de mosteiro; Mosteiro da Geada de Verão (Gra
 
 ## pessoa-taro-yoshida — Taro Yoshida
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · fonte: lore nova (pessoa comum) · raça: DOJ-RAC-01`
-ID: a definir; 15 anos; Ajudante de forja fria; Ilha da Forja Silenciosa (Mar do Norte); Reiatsu (est. 1, sentir fio); Rank D
+ID: a definir; 15 anos; Ajudante de forja fria; Ilha da Forja Silenciosa (Mar do Norte); Pressão Espiritual (est. 1, sentir fio); Rank D
 **Rotina:** Manhã puxa o fole; tarde recolhe limalha; noite limpa bigornas; madrugada testa equilíbrio com vara de madeira.
 **Quer/Teme:** Forjar sua primeira lâmina digna de nome; estragar uma barra cara do mestre.
 **Segredo/Laço:** Sente arrepio nos dedos quando segura aço ruim, mas disfarça; irmão de Chiyo Aoki.
@@ -328,7 +328,7 @@ ID: a definir; 68 anos; Sineiro de vigília; Rocha do Sino de Cinza (Portal do I
 
 ## pessoa-rina-mori — Rina Mori
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · fonte: lore nova (pessoa comum) · raça: DOJ-RAC-01`
-ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pétalas (Novo Mundo); Reiatsu (est. 1, firmeza); Rank A
+ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pétalas (Novo Mundo); Pressão Espiritual (est. 1, firmeza); Rank A
 **Rotina:** Manhã embarca chá e carvão; tarde cruza o canal; noite revisa o leme; madrugada descansa no convés.
 **Quer/Teme:** Comprar casco reforçado contra névoa; cair em disputa de nobres.
 **Segredo/Laço:** Leva cartas escondidas entre guardas do Portal e famílias do Novo Mundo; sobrinha de Masao Fujita.
@@ -347,7 +347,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Ilha das Chamas de Yamamoto
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Voz:** Fala curta e pesada que cala o pátio inteiro; cobra postura antes de ouvir desculpa.
 **Gesto:** Apoia os nós dos dedos num bastão de aço escuro gasto diante do peito.
 **Objetivo:** Segurar as muralhas de pé mesmo quando o tempo cobra jeitos novos de lutar.
@@ -361,7 +361,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Esgrima de Fio Acordado / Versos de Barreira e Estalo (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado / Versos de Barreira e Estalo (pressão espiritual)
 **Voz:** Voz mansa e boa de brincadeira que foge de papelada, mas endurece na hora se encostam nos mais novos.
 **Gesto:** Ajeita o punho da túnica e estende uma tigela rasa de chá antes de começar.
 **Objetivo:** Manter as divisões inteiras sem repetir a dureza fria dos tempos antigos.
@@ -375,7 +375,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Voz:** Fala mansa, firme e sem pressa; elogia o pé firme no convés antes de cobrar o corte certo.
 **Gesto:** Bate devagar com dois dedos no osso do ombro esquerdo, solta o ar devagar pelo nariz e ajusta os óculos de latão.
 **Objetivo:** Ensinar oficiais novatos a segurar o fôlego e o remo no temporal sem deixar um pulmão gasto travar o serviço.
@@ -389,7 +389,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Baía da Quarta Enfermaria
 **Facção:** Navio da Quarta Enfermaria
-**Via e sistema:** Versos de Barreira e Estalo / Esgrima de Fio Acordado (reiatsu)
+**Via e sistema:** Versos de Barreira e Estalo / Esgrima de Fio Acordado (pressão espiritual)
 **Voz:** Educada até doer; fala baixo e devagar o suficiente para fazer marujo bêbado sentar direito e calar a boca na hora.
 **Gesto:** Enxuga os dedos manchados de tintura de erva num pano cru e sustenta o olhar parado sem levantar o tom.
 **Objetivo:** Manter a enfermaria abastecida e de pé mesmo sob temporal pesado, guardando em silêncio o tempo em que resolvia briga de doca na lâmina.
@@ -403,7 +403,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Via e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Voz:** Rápida, ácida e cheia de curiosidade ruim; trata naufrágio, febre e ferida aberta como ótimo material de bancada.
 **Gesto:** Gira o monóculo de cobre até estalar e esfrega o polegar sujo de carvão no canto do queixo.
 **Objetivo:** Testar ligas, venenos e truques de lâmina novos em qualquer porão livre, sem perder sono com etiqueta de porto.
@@ -417,7 +417,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Porto de Karakura Velha
 **Facção:** Remadores da Cara Partida
-**Via e sistema:** Esgrima de Fio Acordado / Quebra da Carranca Branca (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado / Quebra da Carranca Branca (pressão espiritual)
 **Voz:** Arrastada e zombeteira de estivador velho; ri de promessa de chefe e lê mentira de longe antes do aperto de mão.
 **Gesto:** Morde a ponta de um cachimbo apagado, inclina o corpo no poste do cais e ergue uma sobrancelha.
 **Objetivo:** Segurar o bando de exilados com comida na panela enquanto fareja quem tenta repetir velha traição de muralha.
@@ -431,7 +431,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Guarda das Borboletas
-**Via e sistema:** Trote de Salto Curto (reiatsu)
+**Via e sistema:** Trote de Salto Curto (pressão espiritual)
 **Voz:** Curta, seca e cortante; corta conversa fiada no meio quando o vento vira em serviço de vigia.
 **Gesto:** Confere o nó das botas macias com a ponta do pé e mantém o queixo reto mirando a linha d'água.
 **Objetivo:** Manter a patrulha silenciosa afiada e pontual, sem deixar admiração antiga atrapalhar a ordem do cais.
@@ -445,7 +445,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Voz:** Solta, barulhenta e bem-humorada; foge de caderno de ponto o dia inteiro e aparece primeiro quando alguém precisa segurar cabo.
 **Gesto:** Puxa o lenço terracota da testa com uma mão, abana o rosto e solta uma risada curta antes de agir.
 **Objetivo:** Impedir que o capitão rígido que acompanha se esgote sozinho e carregar em silêncio a falta de um velho amigo.
@@ -459,7 +459,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Distrito de Rukongai Leste
 **Facção:** Sem bandeira
-**Via e sistema:** Esgrima de Fio Acordado / Trote de Salto Curto (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado / Trote de Salto Curto (pressão espiritual)
 **Voz:** Mansa, lenta e carregada de ditado de pescador; ninguém sabe se está contando piada ou avisando que vai chover faca.
 **Gesto:** Coça a barba por fazer enquanto encara o interlocutor com olhos arregalados e sorriso torto.
 **Objetivo:** Executar um plano demorado e sem testemunha para acertar uma conta velha aberta em nome de quem ficou para trás.
@@ -473,7 +473,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Sem bandeira
-**Via e sistema:** Esgrima de Fio Acordado / Versos de Barreira e Estalo (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado / Versos de Barreira e Estalo (pressão espiritual)
 **Voz:** Baixa, medida e paciente; fala como quem pesa cada palavra para não desperdiçar sal nem sangue.
 **Gesto:** Pára no meio do passo virando o ouvido para o lado do vento e acerta a faixa de pano sobre os olhos.
 **Objetivo:** Cobrar uma justiça dura contra quem manda matar sem sujar as mãos, mesmo aceitando um caminho torto para isso.
@@ -487,7 +487,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Dunas Brancas de Hueco
 **Facção:** Corte do Salitre Seco
-**Via e sistema:** Quebra da Carranca Branca (reiatsu)
+**Via e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Voz:** Reta, seca e sem volume; cobra explicação prática para cada afeto, raiva ou teimosia que os outros chamam de normal.
 **Gesto:** Bate o calcanhar na areia branca para tirar o pó e permanece de braços soltos, sem piscar.
 **Objetivo:** Entender por que tripulantes frágeis continuam subindo a bordo uns pelos outros mesmo vendo o estrago de perto.
@@ -501,7 +501,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Dunas Brancas de Hueco
 **Facção:** Corsários da Máscara Quebrada
-**Via e sistema:** Quebra da Carranca Branca (reiatsu)
+**Via e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Voz:** Estourada e direta; corta explicação comprida no meio e cobra acerto no cais antes da maré virar.
 **Gesto:** Estala os nós dos dedos, cospe de lado na areia e dá um passo encurtando a distância.
 **Objetivo:** Derrubar qualquer um que tente se achar dono das dunas e acertar o duelo que ficou pela metade.
@@ -515,7 +515,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Dunas Brancas de Hueco
 **Facção:** Corte do Salitre Seco
-**Via e sistema:** Quebra da Carranca Branca (reiatsu)
+**Via e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Voz:** Mole, sonolenta e simpática; empurra qualquer chefia para quem estiver com mais pressa e prefere soneca à briga.
 **Gesto:** Boceja por cima do punho fechado e ajeita o poncho nos ombros antes de responder pela metade.
 **Objetivo:** Achar gente que aguente ficar na mesma mesa sem tremer nem fugir por causa da pressão que carrega.
@@ -529,7 +529,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Dunas Brancas de Hueco
 **Facção:** Corte do Salitre Seco
-**Via e sistema:** Quebra da Carranca Branca (reiatsu)
+**Via e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Voz:** Limpa, firme e sem rodeio; despreza covardia contra ilha pobre e põe o corpo na frente quando o assunto é amigo.
 **Gesto:** Apoia a lança de freixo nas duas mãos e passa o polegar na cicatriz fina do queixo antes de falar.
 **Objetivo:** Segurar as matilhas das dunas longe dos portos pequenos que só querem vender sal e peixe seco em paz.
@@ -543,7 +543,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Santuário de Wahrwelt
 **Facção:** Fraternidade da Flecha de Sal
-**Via e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Via e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Voz:** Pesada, pausada e definitiva; conversa como quem já leu a conta inteira e espera só o silêncio do outro.
 **Gesto:** Apoia os dois polegares na gola de pelo do sobretudo e olha a maré sem mexer o pescoço.
 **Objetivo:** Concentrar força bastante para derrubar a velha ordem entre muralhas e dunas e impor o próprio estatuto.
@@ -557,7 +557,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Porto de Karakura Velha
 **Facção:** Patrulha de Karakura Velha
-**Via e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Via e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Voz:** Quase não abre a boca; solta frase curta e segura, mais pesada pelo silêncio que pelo volume.
 **Gesto:** Empurra os óculos quadrados para o topo do nariz e coloca a mão calejada na frente do amigo menor.
 **Objetivo:** Segurar o tranco pelos companheiros de cais sem jamais puxar briga contra quem não consegue se defender.
@@ -571,7 +571,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Esgrima de Fio Acordado / Trote de Salto Curto (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado / Trote de Salto Curto (pressão espiritual)
 **Voz:** Equilibrada e cuidadosa de quem confere duas vezes a notícia; não enfeita derrota nem vende bravata de graça.
 **Gesto:** Lambe a ponta do lápis de chumbo, firma o caderno no joelho e só então levanta o rosto.
 **Objetivo:** Deixar anotado quem ficou de pé e quem caiu nas patrulhas sem maquiagem de boletim oficial.
@@ -585,7 +585,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Baía da Quarta Enfermaria
 **Facção:** Navio da Quarta Enfermaria
-**Via e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Via e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Voz:** Suave e hesitante no convés seco, mas firme e rápida no segundo em que alguém chega sangrando.
 **Gesto:** Confere o nó do coque com uma mão e já vai separando agulha e fio limpo com a outra.
 **Objetivo:** Atender cada ferido com cabeça fria e mão firme, mesmo quando o turno passa da conta.
@@ -599,7 +599,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Distrito de Rukongai Leste
 **Facção:** Sem bando
-**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Via e sistema:** Nenhuma (civil) (pressão espiritual)
 **Voz:** Vende tigelas de caldo quente rindo dos meninos que fingem duelar com vara.
 **Aparência:** Senhor baixo de pele queimada, cabeça quase raspada com fios brancos nas orelhas, avental cinza claro sobre quimono marrom gasto e concha de madeira diante de panela fumegante no mercado.
 **Raça:** Humano dos Dojôs
@@ -610,7 +610,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Ilha das Lanternas Molhadas
 **Facção:** Sem bando
-**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Via e sistema:** Nenhuma (civil) (pressão espiritual)
 **Voz:** Cola papel oleado em aros de bambu sem errar um único nó na chuva.
 **Aparência:** Mulher de meia-idade de pele clara, cabelos escuros presos em coque com grampo de madeira, mangas amarradas com cordão branco e pincel fino na mão perto de lanternas brancas secando.
 **Raça:** Humano dos Dojôs
@@ -621,7 +621,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Distrito de Rukongai Leste
 **Facção:** Sem bando
-**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Via e sistema:** Nenhuma (civil) (pressão espiritual)
 **Voz:** Cuida do cão guardião da escada e não deixa ninguém passar gritando.
 **Aparência:** Homem magro de pele bronzeada, bigode ralo grisalho, quimono simples verde-musgo preso por faixa crua e tamancos de madeira gastos, segurando corda de cão branco diante de portão antigo.
 **Raça:** Humano dos Dojôs
@@ -632,7 +632,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Ilha das Lanternas Molhadas
 **Facção:** Sem bando
-**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Via e sistema:** Nenhuma (civil) (pressão espiritual)
 **Voz:** Acende pires de óleo nas despedidas falando baixo com respeito aos antigos.
 **Aparência:** Jovem de pele clara sardenta, cabelos pretos lisos na altura do ombro com laço branco simples, quimono azul desbotado e bandeja de madeira com pequenas velas junto ao canal úmido.
 **Raça:** Humano dos Dojôs
@@ -643,7 +643,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Porto de Karakura Velha
 **Facção:** Patrulha de Karakura Velha
-**Via e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Via e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Voz:** Conserta motores velhos e guardou o relógio do pai como maior tesouro.
 **Aparência:** Homem robusto de pele parda clara, cabelo preto curto despenteado, camisa cinza aberta com manchas de óleo e relógio antigo preso no bolso diante de bancada de ferramentas de porto.
 **Raça:** Humano dos Dojôs
@@ -654,7 +654,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Porto de Karakura Velha
 **Facção:** Sem bando
-**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Via e sistema:** Nenhuma (civil) (pressão espiritual)
 **Voz:** Anuncia a hora da barca com sino pequeno e sempre dá troco exato.
 **Aparência:** Mulher serena de pele clara, cabelos castanho-escuros em trança simples, jaqueta curta marrom sobre blusa bege e sacola de couro ao lado, parada perto de ponte vermelha desgastada.
 **Raça:** Humano dos Dojôs
@@ -665,7 +665,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Porto de Karakura Velha
 **Facção:** Patrulha de Karakura Velha
-**Via e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Via e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Voz:** Usa as botas gastas de corredor para saltar cercas atrás de espírito perdido.
 **Aparência:** Rapaz ágil de pele clara, cabelos castanhos espetados, jaqueta escura simples com cachecol cinzento e botas gastas bem amarradas, em pé num beco calmo de tábuas e muros baixos.
 **Raça:** Humano dos Dojôs
@@ -676,7 +676,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Distrito de Rukongai Leste
 **Facção:** Sem bando
-**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Via e sistema:** Nenhuma (civil) (pressão espiritual)
 **Voz:** Trança sandálias de palha ouvindo fofocas do cais sem julgar ninguém.
 **Aparência:** Idosa miúda de pele clara enrugada, cabelos brancos presos sob lenço simples bege, quimono cinza remendado e feixe de palha limpa no colo sobre banco baixo de madeira.
 **Raça:** Humano dos Dojôs
@@ -687,7 +687,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Voz:** Mede o ângulo de cada saque no pátio antes mesmo do sol aquecer o chão.
 **Aparência:** Homem esguio de pele clara, cabelos pretos amarrados em rabo alto, quimono preto limpo bem alinhado e espada selada presa à faixa branca, diante de muralha clara e pátio de areia.
 **Raça:** Humano dos Dojôs
@@ -698,7 +698,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Baía da Quarta Enfermaria
 **Facção:** Navio da Quarta Enfermaria
-**Via e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Via e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Voz:** Troca bandagens limpas rápido sem perder a paciência nem com soldado teimoso.
 **Aparência:** Mulher jovem de pele clara, cabelos castanhos lisos em coque firme com fita branca, quimono preto com avental claro e cesto de rolos limpos junto à varanda de enfermaria.
 **Raça:** Humano dos Dojôs
@@ -709,7 +709,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Mosteiro da Geada de Verão
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Via e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Voz:** Serve chá morno devagar e corrige respiração de novato sem levantar o tom.
 **Aparência:** Monge maduro de pele oliva clara, cabeça raspada limpa, quimono cinza escuro com faixa simples branca e pequena bandeja de bule de barro diante de pinheiros com geada leve.
 **Raça:** Humano dos Dojôs
@@ -720,7 +720,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Ilha da Forja Silenciosa
 **Facção:** Sem bando
-**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Voz:** Trabalha aço sem fazer alarde e detesta corretor querendo pressa na têmpera.
 **Aparência:** Homem forte de pele queimada pelo calor, cabelo grisalho curto preso por pano escuro, avental grosso de couro preto e martelo apoiado junto a bigorna limpa sob luz fria.
 **Raça:** Humano dos Dojôs
@@ -731,7 +731,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Ilha da Forja Silenciosa
 **Facção:** Sem bando
-**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Via e sistema:** Nenhuma (civil) (pressão espiritual)
 **Voz:** Testa pedras de amolar molhando o polegar com cuidado de mestre antigo.
 **Aparência:** Mulher de meia-idade de pele clara, cabelos pretos com mechas prateadas presos atrás, jaqueta escura simples e caixa de madeira cheia de pedras lisas sobre bancada de cais.
 **Raça:** Humano dos Dojôs
@@ -742,7 +742,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Cais dos Afogados Brancos
 **Facção:** Fraternidade da Flecha de Sal
-**Via e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Via e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Voz:** Dobra lonas brancas na tempestade mantendo a cruz de prata sempre limpa.
 **Aparência:** Homem alto e magro de pele muito clara, cabelos loiros curtos bem aparados, uniforme branco frio com capa longa e luvas cinzentas, parado junto a mourão branco coberto de sal.
 **Raça:** Humano dos Dojôs
@@ -753,7 +753,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Santuário de Wahrwelt
 **Facção:** Fraternidade da Flecha de Sal
-**Via e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Via e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Voz:** Fala frases curtas e frias enquanto afina o brilho da medalha no peito.
 **Aparência:** Mulher séria de pele pálida, cabelos ruivo-escuros presos em coque alto rígido, capa branca pesada de gola alta e cruz de prata fina sobre peito, diante de escadaria nevada.
 **Raça:** Humano dos Dojôs
@@ -764,7 +764,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Cais dos Afogados Brancos
 **Facção:** Frota da Cruz Branca
-**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Via e sistema:** Nenhuma (civil) (pressão espiritual)
 **Voz:** Toca o sino antimareia com calma firme quando a neblina fecha o canal.
 **Aparência:** Homem robusto de pele rosada pelo frio, barba loira curta, casaco grosso branco-acinzentado com gorro de lã escura e mão apoiada em corda de sino perto de proa gelada.
 **Raça:** Humano dos Dojôs
@@ -775,7 +775,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Seireitei (Ilha da Muralha)
 **Facção:** Guarda das Borboletas
-**Via e sistema:** Trote de Salto Curto (reiatsu)
+**Via e sistema:** Trote de Salto Curto (pressão espiritual)
 **Voz:** Desce do telhado sem barulho só para entregar um recado lacrado e sumir.
 **Aparência:** Mulher atlética de pele clara, cabelos escuros curtos bem alinhados, roupa justa preta com faixa clara na cintura e tubo lacrado preso nas costas, em corredor aberto de madeira.
 **Raça:** Humano dos Dojôs
@@ -786,7 +786,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Cemitério de Sokkyoku
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Voz:** Vigia as escadarias antigas sob vento constante sem largar o cabo da arma.
 **Aparência:** Homem maduro de pele bronzeada, cicatriz curta no queixo, cabelo preto amarrado atrás, quimono preto ajustado e braços cruzados junto a mastro antigo de pedra cinza.
 **Raça:** Humano dos Dojôs
@@ -797,7 +797,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Garganta Entre Mares (Corredor Negro)
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Trote de Salto Curto (reiatsu)
+**Via e sistema:** Trote de Salto Curto (pressão espiritual)
 **Voz:** Sabe ouvir o casco antes da arraia chegar e nunca permite tocha alta.
 **Aparência:** Homem magro de pele curtida pelo sal, olhos atentos estreitos, bandana escura sobre cabelo grisalho curto e capa impermeável preta sobre quimono simples, junto a amurada de navio.
 **Raça:** Humano dos Dojôs
@@ -808,7 +808,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Baía da Quarta Enfermaria
 **Facção:** Navio da Quarta Enfermaria
-**Via e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Via e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Voz:** Prepara caldos medicinais cedo reclamando dos capitães que somem antes do curativo.
 **Aparência:** Mulher madura de pele clara, cabelos castanhos curtos com presa simples de pano, avental claro sobre quimono escuro e colher de madeira junto a ervas secas penduradas.
 **Raça:** Humano dos Dojôs
@@ -819,7 +819,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Mosteiro da Geada de Verão
 **Facção:** Sem bando
-**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Voz:** Varre folhas molhadas ao amanhecer achando que silêncio ensina mais que grito.
 **Aparência:** Jovem alto de pele clara, cabelos pretos rasos bem cortados, quimono azul escuro amarrado simples e vassoura de bambu apoiada no ombro diante de jardim com névoa.
 **Raça:** Humano dos Dojôs
@@ -830,7 +830,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Fortaleza das Mil Pétalas e da Arena de Ferro
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Voz:** Defende etiqueta clara mas elogia qualquer soldado que respeita o companheiro.
 **Aparência:** Mulher elegante de pele clara, cabelos escuros presos com lenço branco fino, quimono preto impecável com bordado discreto de pétala clara diante de pátio murado calmo.
 **Raça:** Humano dos Dojôs
@@ -841,7 +841,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Dunas Brancas de Hueco
 **Facção:** Corsários da Máscara Quebrada
-**Via e sistema:** Quebra da Carranca Branca (reiatsu)
+**Via e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Voz:** Divide água de cisterna sem sorriso mas cumpre sempre a palavra que dá.
 **Aparência:** Homem forte de pele morena clara, cabelos pretos despenteados pelo vento, faixa escura no pulso e resto pequeno de osso branco na têmpora, vestindo túnica alva gasta sobre areia clara.
 **Raça:** Humano dos Dojôs
@@ -852,7 +852,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Palácio Branco de Las Noches
 **Facção:** Corte do Salitre Seco
-**Via e sistema:** Quebra da Carranca Branca (reiatsu)
+**Via e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Voz:** Amarra lenço no rosto ao primeiro sinal de vento e nunca perde o norte.
 **Aparência:** Mulher ágil de pele bronzeada, olhos claros severos, cabelos curtos escuros parcialmente cobertos por lenço branco, túnica leve rasgada na barra e cantil de couro diante de colunas claras.
 **Raça:** Humano dos Dojôs
@@ -863,7 +863,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Rocha do Sino de Cinza
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Via e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Voz:** Anota cada toque estranho no sino mesmo quando ninguém acredita no caderno.
 **Aparência:** Homem idoso firme de pele cinzenta pelo pó, barba branca rala, casaco escuro grosso com pequeno sino de ferro no cinto e caderno gasto aberto junto a laje negra.
 **Raça:** Humano dos Dojôs
@@ -874,7 +874,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Ilha das Chamas de Yamamoto
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Voz:** Aguenta calor seco o dia inteiro forjando pregos e lâminas sem reclamar.
 **Aparência:** Homem largo de pele queimada, cabeça raspada brilhando de suor, faixa branca na testa e quimono sem mangas preto diante de pavilhão vermelho escuro e rocha vulcânica.
 **Raça:** Humano dos Dojôs
@@ -885,7 +885,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Templo da Lagoa de Sangue
 **Facção:** Zeladores da Forja de Cima
-**Via e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Via e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Voz:** Testa ervas quentes nas fontes e expulsa visitante sem selo com humor seco.
 **Aparência:** Mulher alta de pele clara, cabelos pretos compridos em trança alta, manto claro largo com símbolos geométricos escuros e cesto de raízes junto a vapor leve de lagoa.
 **Raça:** Humano dos Dojôs
@@ -896,7 +896,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Rocha do Sino de Cinza
 **Facção:** Treze Lanternas da Muralha
-**Via e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Via e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Voz:** Checa correntes de vigília sem piscar e dorme pouco quando a maré muda.
 **Aparência:** Homem maduro de pele oliva, cicatriz fina sobre o nariz, cabelos grisalhos presos atrás e capa escura sobre uniforme preto, segurando corrente grossa perto de pedra cinza.
 **Raça:** Humano dos Dojôs
@@ -907,7 +907,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Santuário de Wahrwelt
 **Facção:** Fraternidade da Flecha de Sal
-**Via e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Via e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Voz:** Guarda registros antigos escondendo cartas de parentes que ainda vivem no sul.
 **Aparência:** Mulher jovem de pele clara, cabelos castanhos em rabo baixo, capa branca fechada e caderno fino junto ao peito, parada sob arco claro de pedra batido pela neve.
 **Raça:** Humano dos Dojôs
@@ -918,7 +918,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Cultura:** Dojôs da Lâmina Espiritual (Bleach)
 **Ilha:** Porto de Karakura Velha
 **Facção:** Patrulha de Karakura Velha
-**Via e sistema:** Nenhuma (civil) (reiatsu)
+**Via e sistema:** Nenhuma (civil) (pressão espiritual)
 **Voz:** Leva caixotes de ferragem no carrinho sabendo exatamente qual beco esfria à noite.
 **Aparência:** Homem forte de meia-idade de pele bronzeada, cabelo preto curto com entradas, camisa azul simples arregaçada e avental escuro de lona apoiado em carrinho de madeira no cais.
 **Raça:** Humano dos Dojôs
@@ -930,7 +930,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Enseada da Bruma Serena
 **Facção:** Oficina dos Pertences Velhos
-**Escola e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Escola e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Laços:** Troca bobinas de papel fino com Shinji Matsuda e guarda encomenda atrasada pra Ayumi Kato quando chove demais.
 **Voz:** Fala devagar escolhendo palavra simples e dá duas batidinhas com a espátula no joelho antes de responder.
 **Fonte:** criação do jogo
@@ -944,7 +944,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Cabo da Baleia Velho
 **Facção:** Independente (presta reza de cais pros barcos de pesca do sul do cabo)
-**Escola e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Escola e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Laços:** Ouve histórias de Daichi Noguchi nas tavernas da praia e copia no caderno as notas de giz de Hideo Tano.
 **Voz:** Emenda frase apressada quando erra a sílaba e passa a ponta do indicador sobre o próprio lábio inferior.
 **Fonte:** criação do jogo
@@ -958,7 +958,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Recife de Prata Alto
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Escola e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Laços:** Já treinou braço com Tetsuo Morita no ano passado e ainda discute ângulo de guarda com Nori Fujimoto por carta.
 **Voz:** Pronuncia ordem em pedaços curtos e vira a ponta da sandália na areia pra riscar o lugar do pé.
 **Fonte:** criação do jogo
@@ -972,7 +972,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Ilha do Crepúsculo Branca
 **Facção:** Independente (frete rápido de recados pra comerciantes e boticários)
-**Escola e sistema:** Trote de Salto Curto (reiatsu)
+**Escola e sistema:** Trote de Salto Curto (pressão espiritual)
 **Laços:** Compra cadarços encerados na banca de Keiko Hayashi e já perdeu aposta de corrida pra Reika Mochizuki quando a veterana passou pelo porto.
 **Voz:** Fala pulando de assunto com fôlego leve e sacode o tubo de couro antes de jogar a carta.
 **Fonte:** criação do jogo
@@ -986,7 +986,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Atol do Marinheiro Negro
 **Facção:** Remadores da Cara Partida
-**Escola e sistema:** Quebra da Carranca Branca (reiatsu)
+**Escola e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Laços:** Deve um favor antigo a Daiki Ogawa desde um incêndio de depósito e bebe rum barato com Osamu Kinoshita nas férias.
 **Voz:** Cospe o resumo em tom rouco e coça a nuca peluda enquanto mede o tamanho da porta.
 **Fonte:** criação do jogo
@@ -1000,7 +1000,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Canal do Dragão Esmeraldo
 **Facção:** Oficina dos Pertences Velhos
-**Escola e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Escola e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Laços:** Compra seda forte de Chiyo Aoki quando vem carregamento do norte e manda remédio pra Fumiko Sakai.
 **Voz:** Emenda conselho prático enquanto fala e dá um puxão curto com os dentes na ponta da linha antes de dar nó.
 **Fonte:** criação do jogo
@@ -1014,7 +1014,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Canal do Temporal Eterno
 **Facção:** Independente (afiador avulso pago por espada ou cutelo entregue no porto)
-**Escola e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Escola e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Laços:** Compra barras frias através de Renji Sato e evita cruzar olhar quando Kuroda Takeshi passa perto da praça.
 **Voz:** Conversa num murmúrio raspado de lixa e passa o polegar seco no fio só pra ouvir se ele responde.
 **Fonte:** criação do jogo
@@ -1028,7 +1028,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Pico do Falcão Pacífico
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Escola e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Laços:** Recebe instruções de curativo por carta de Sae Inoue e admira a mão segura de Fumiyo Tamura.
 **Voz:** Enumera cuidados sem respirar fundo e bate de leve com a rolha no gargalo do vidro pra conferir vedação.
 **Fonte:** criação do jogo
@@ -1042,7 +1042,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Cais do Coral Branco
 **Facção:** Fraternidade da Flecha de Sal
-**Escola e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Escola e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Laços:** Troca medidas de vento com Makoto Sano nos intervalos de patrulha e desconfia do jeito ruidoso de Kengo Shirai.
 **Voz:** Solta frase limpa de guarda de pedra e aperta o canto do olho esquerdo enquanto mede a distância do mastro.
 **Fonte:** criação do jogo
@@ -1056,7 +1056,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Enseada das Almas Soberana
 **Facção:** Independente (paga pela associação de barqueiros locais)
-**Escola e sistema:** Trote de Salto Curto (reiatsu)
+**Escola e sistema:** Trote de Salto Curto (pressão espiritual)
 **Laços:** Espelha o passo rápido ouvido nos relatos sobre Yume Takahashi e leva recados pra família de Muneo Iwashita Hasegawa quando aporta escuna.
 **Voz:** Solta aviso direto em voz alta e segura a aba do boné de pano contra o vento do mar.
 **Fonte:** criação do jogo
@@ -1070,7 +1070,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Gessano
 **Ilha:** Praia do Ouro Velho Luminosa
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Escola e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Laços:** Revisa mapas de selo sob orientação de Chie Sasaki e divide silêncio respeitoso com Emi Yoshida nos turnos da madrugada.
 **Voz:** Mantém voz limpa e sem pressa mesmo na neblina grossa, apoiando a ponta fria dos dedos sobre a manga do papel.
 **Fonte:** criação do jogo
@@ -1084,7 +1084,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Gessano
 **Ilha:** Rocha da Maré Vibrante
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Escola e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Laços:** Mantém correspondência rígida com Kazuma Nakano e já ouviu ordem de patrulha vinda diretamente de Toshio Sakagami.
 **Voz:** Corta cada frase em sílabas medidas e gira o pulso esquerdo devagar pra aliviar o frio na articulação.
 **Fonte:** criação do jogo
@@ -1098,7 +1098,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Gessano
 **Ilha:** Cabo do Vagalume Sagrado
 **Facção:** Zeladores da Forja de Cima
-**Escola e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Escola e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Laços:** Escuta os relatórios de Rina Kuroda antes de abrir rota e compara ventos com Nanae Suzuki quando cruza o estreito.
 **Voz:** Fala baixo e claro por cima do estrondo da água, esticando a manga até a metade do dedo médio antes de apontar o horizonte.
 **Fonte:** criação do jogo
@@ -1112,7 +1112,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Salitrino
 **Ilha:** Recife do Faroleiro Feroz
 **Facção:** Corte do Salitre Seco
-**Escola e sistema:** Quebra da Carranca Branca (reiatsu)
+**Escola e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Laços:** Respeita a palavra seca de Ramiro Duna e já trocou provocação pesada com Héctor Bazán numa disputa de poço.
 **Voz:** Arrasta o fim das frases com calma perigosa e bate com a base da palma na placa óssea do próprio maxilar.
 **Fonte:** criação do jogo
@@ -1126,7 +1126,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Salitrino
 **Ilha:** Enseada do Falcão Soberana
 **Facção:** Corte do Salitre Seco
-**Escola e sistema:** Quebra da Carranca Branca (reiatsu)
+**Escola e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Laços:** Faz escolta ocasional pros cantis de Sonia Areia e troca notícia de porto com Inés Montoya quando aporta escuna leve.
 **Voz:** Dispara resposta curta sem rodeio e limpa a poeira branca do joelho com o dorso da mão antes de se levantar.
 **Fonte:** criação do jogo
@@ -1140,7 +1140,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Salitrino
 **Ilha:** Costa do Salitre Perdida
 **Facção:** Independente (vende pedra talhada pra fortificações e barcos de carga)
-**Escola e sistema:** Quebra da Carranca Branca (reiatsu)
+**Escola e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Laços:** Encontra Goro Ishikawa nos carregamentos de pedra refratária e evita papo longo quando Klaus Berger passa cobrando passagem.
 **Voz:** Mastiga uma farpa de junco e fala em tom seco de pedreiro que cobra serviço direito.
 **Fonte:** criação do jogo
@@ -1154,7 +1154,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Tencino
 **Ilha:** Santuário do Vento Esmeraldo
 **Facção:** Fraternidade da Flecha de Sal
-**Escola e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Escola e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Laços:** Entrega relatórios de corrente pra Lina Matsu e escuta avisos de passagem gelada vindos de Helga Dorn.
 **Voz:** Fala medindo espaço e vento em ritmo plano e belisca a ponta do próprio polegar antes de soltar aviso.
 **Fonte:** criação do jogo
@@ -1168,7 +1168,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Tencino
 **Ilha:** Angra das Almas Velha
 **Facção:** Fraternidade da Flecha de Sal
-**Escola e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Escola e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Laços:** Conhece o jeito silencioso de Genji Watanabe nos dias de névoa e compra cera de barbante da banca de Mina Abe.
 **Voz:** Enxuga cada frase como ordem de manobra e bate a unha no cabo esticado pra testar o som seco.
 **Fonte:** criação do jogo
@@ -1182,7 +1182,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Tencino
 **Ilha:** Estreito da Cascata Selvagem
 **Facção:** Fraternidade da Flecha de Sal
-**Escola e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Escola e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Laços:** Já patrulhou a costa ao lado de Henrik Lindholm quando o norte gelou cedo e responde a chamados de Toma Endo no ancoradouro.
 **Voz:** Responde num tom baixo quase sem abrir o maxilar e estala a ponta do indicador contra a fivela fria do cinto.
 **Fonte:** criação do jogo
@@ -1196,7 +1196,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Limalho
 **Ilha:** Porto de Ferro Oculto
 **Facção:** Independente (vende lâmina trabalhada tanto pra guardas quanto pra navegantes livres)
-**Escola e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Escola e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Laços:** Divide segredos de têmpera com Taro Yoshida quando o rapaz passa comprando carvão e respeita a mão de Renji Sato.
 **Voz:** Fala rindo seco enquanto o joelho estala na umidade e bate o nó do dedo duas vezes na lâmina pronta.
 **Fonte:** criação do jogo
@@ -1210,7 +1210,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Limalho
 **Ilha:** Baía dos Corvos Perdida
 **Facção:** Oficina dos Pertences Velhos
-**Escola e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Escola e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Laços:** Troca parafusos raros e avisos com Yoichi Kanno na lojinha dele e ajuda Hanae Kimura quando chega fogão quebrado em barco de passagem.
 **Voz:** Emenda observação engraçada enquanto aperta alicate e faz o cotovelo estalar toda vez que alcança prateleira alta.
 **Fonte:** criação do jogo
@@ -1224,7 +1224,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Limalho
 **Ilha:** Recife da Maré Feroz
 **Facção:** Independente (cobra frete de braço no trapiche pra qualquer capitão que pague à vista)
-**Escola e sistema:** Trote de Salto Curto (reiatsu)
+**Escola e sistema:** Trote de Salto Curto (pressão espiritual)
 **Laços:** Escuta os boatos que Rina Mori traz nas caixas de chá do sul e guarda respeito pela calma de Ryuji Hase.
 **Voz:** Grita em ritmo alegre de porto e estala os dedos gordos toda vez que termina de empilhar caixote.
 **Fonte:** criação do jogo
@@ -1238,7 +1238,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Vadeiro
 **Ilha:** Pontal dos Pescadores Selvagem
 **Facção:** Independente (vende peixe seco e recados achados na praia)
-**Escola e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Escola e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Laços:** Leva vidro vazio de volta pra Shinji Matsuda aproveitar no cais e ri com as trapalhadas de Chiyo Aoki quando aparece encomenda torta.
 **Voz:** Fala cantado e sem rodeios enquanto limpa a sola do pé largo na borda da canoa.
 **Fonte:** criação do jogo
@@ -1252,7 +1252,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Vadeiro
 **Ilha:** Monte do Horizonte Sereno
 **Facção:** Remadores da Cara Partida
-**Escola e sistema:** Trote de Salto Curto (reiatsu)
+**Escola e sistema:** Trote de Salto Curto (pressão espiritual)
 **Laços:** Deve passagem de abrigo a Koji Maeda em viagem antiga e troca sinal de lanterna com Haru Nishimura quando a neblina fecha o oeste.
 **Voz:** Solta aviso curto de proa e bate a ponta da vara de bambu duas vezes na borda da rampa pra medir altura da água.
 **Fonte:** criação do jogo
@@ -1266,7 +1266,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Vadeiro
 **Ilha:** Baía do Fogo Morto Solitária
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Escola e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Laços:** Atende chamados de drenagem perto de Akane Murata e guarda respeito calado pela ronda pesada de Junpei Kondo.
 **Voz:** Pronuncia frase firme por cima do barulho da água e sacode os respingos do giz no dorso do punho esquerdo.
 **Fonte:** criação do jogo
@@ -1280,7 +1280,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Farol do Temporal Bravo
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Escola e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Laços:** Compra fita nova na oficina de Chiyo Aoki e já tomou chá amargo conversando sobre luto marítimo com Bunzo Okamoto quando o ancião atravessou o leste.
 **Voz:** Fala pausado em tom de carpinteiro paciente e limpa uma lasca imaginária do joelho antes de mostrar o golpe.
 **Fonte:** criação do jogo
@@ -1294,7 +1294,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Rocha do Vulcão Esquecida
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Escola e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Laços:** Envia envelopes de incenso pra Masao Fujita no portal e comenta sonhos agitados com Keiko Hayashi quando a barca atrasa.
 **Voz:** Conversa firme sem subir a voz e encosta o dorso da mão fria no cabo de madeira da vassoura.
 **Fonte:** criação do jogo
@@ -1308,7 +1308,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Vila da Névoa Mística
 **Facção:** Independente (cobra entrega urgente de cartas entre fazendeiros e pescadores)
-**Escola e sistema:** Trote de Salto Curto (reiatsu)
+**Escola e sistema:** Trote de Salto Curto (pressão espiritual)
 **Laços:** Traz peixe salgado de encomenda pra Daichi Noguchi e costuma perder aposta de dado contra Hideo Tano nos dias de chuva.
 **Voz:** Dispara frase rápida checando sempre a janela e dá dois saltinhos curtos na ponta dos pés antes de sair.
 **Fonte:** criação do jogo
@@ -1322,7 +1322,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Forte do Falcão Antigo
 **Facção:** Oficina dos Pertences Velhos
-**Escola e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Escola e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Laços:** Aprendeu a dobrar papel limpo com Ayumi Kato num verão passado e guarda peças velhas de ferragem mandadas por Tetsuo Morita.
 **Voz:** Fala manso medindo cada pausa e balança o sininho encapado uma vez dentro da palma fechada.
 **Fonte:** criação do jogo
@@ -1336,7 +1336,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Santuário do Vagalume Oculto
 **Facção:** Fraternidade da Flecha de Sal
-**Escola e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Escola e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Laços:** Lê folhetos gastos escritos por Makoto Sano e pede conselho de mira sempre que Klaus Berger aporta atrás de carvão.
 **Voz:** Repete o final da pergunta como quem pensa devagar e coça a bochecha com o nó do dedo médio.
 **Fonte:** criação do jogo
@@ -1350,7 +1350,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Pico da Calmaria Alto
 **Facção:** Independente (vende emplastro quente e oração de viagem pra marujos do oeste)
-**Escola e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Escola e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Laços:** Troca cadernos de erva seca com Saki Murata por correio naval e segue notas de higiene aprendidas de Emi Yoshida.
 **Voz:** Acolhe com tom direto de enfermaria e alisa o pano dobrado contra o antebraço antes de estender pro doente.
 **Fonte:** criação do jogo
@@ -1364,7 +1364,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Enseada do Horizonte Negra
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Trote de Salto Curto (reiatsu)
+**Escola e sistema:** Trote de Salto Curto (pressão espiritual)
 **Laços:** Entrega papéis de escala pro escritório de Kotaro Maeda e já escapou de conversa torta com Shigeru Matsubara correndo pelo telhado do armazém.
 **Voz:** Solta humor seco sem diminuir o passo e joga a moeda do troco pra cima antes de guardar no bolso.
 **Fonte:** criação do jogo
@@ -1378,7 +1378,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Ilha do Vento Brava
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Escola e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Laços:** Reconhece de longe a técnica reta de Osamu Takano e ainda lembra de treinar guarda baixa sob olhar de Riku Narita.
 **Voz:** Fala seco com voz grave de comandante de posto e apoia o polegar no guarda-mão da bainha a cada pausa.
 **Fonte:** criação do jogo
@@ -1392,7 +1392,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Santuário da Cascata Escarpado
 **Facção:** Remadores da Cara Partida
-**Escola e sistema:** Quebra da Carranca Branca (reiatsu)
+**Escola e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Laços:** Já trocou empurrões amistosos com Kengo Shirai numa feira de porto e divide refeição forte perto de Raizo Hori quando o gigante aparece.
 **Voz:** Ri grosso antes de explicar coisa simples e bate o antebraço contra o próprio peito como quem testa barril cheio.
 **Fonte:** criação do jogo
@@ -1406,7 +1406,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Baía da Cascata Serena
 **Facção:** Oficina dos Pertences Velhos
-**Escola e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Escola e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Laços:** Envia envelopes impermeáveis pra Midori Kaneko quando cruza mercante e pede barbante forte a Mina Abe todo outono.
 **Voz:** Fala baixo cuidando da dicção e alinha a beira do papel dobrado com a unha do indicador direito.
 **Fonte:** criação do jogo
@@ -1420,7 +1420,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Gessano
 **Ilha:** Monte da Névoa Sagrado
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Escola e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Laços:** Recebe recados selados de Masaki Fujii e mantém respeito reservado pela serenidade seca de Renya Komatsu.
 **Voz:** Emite vereditos em tom calmo e seco sem mexer a sobrancelha, limpando um grão de poeira fria da manga esquerda.
 **Fonte:** criação do jogo
@@ -1434,7 +1434,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Gessano
 **Ilha:** Garganta do Trovão Velha
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Escola e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Laços:** Acompanha laudos antigos feitos por Tatsuo Miura e troca receitas de tinta clara com Rina Kuroda pelo correio do estreito.
 **Voz:** Canta as frases em cadência calma de leitura em sala vazia e encosta dois dedos gelados na parede antes de falar.
 **Fonte:** criação do jogo
@@ -1448,7 +1448,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Gessano
 **Ilha:** Pontal do Coral Alto
 **Facção:** Zeladores da Forja de Cima
-**Escola e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Escola e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Laços:** Troca palavra curta apenas com Masaki Fujii e mantém distância calculada quando ouve notícias de Sadao Ueda chegando do fundo.
 **Voz:** Fala baixíssimo como quem poupa o ar em cima da falésia e gira o anel simples de ferro no polegar esquerdo.
 **Fonte:** criação do jogo
@@ -1462,7 +1462,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Salitrino
 **Ilha:** Baía da Serpente Serena
 **Facção:** Corte do Salitre Seco
-**Escola e sistema:** Quebra da Carranca Branca (reiatsu)
+**Escola e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Laços:** Bebe água de cisterna com Nicolás Peñaloza nas pausas de vigília e já trocou golpes duros contra Hayato Iwata quando o jovem cruzou o estreito.
 **Voz:** Mastiga devagar cada vogal e raspa as costas dos dedos sobre a placa óssea do rosto quando pensa em aceitar aposta.
 **Fonte:** criação do jogo
@@ -1476,7 +1476,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Salitrino
 **Ilha:** Atol do Trovão Luminoso
 **Facção:** Corte do Salitre Seco
-**Escola e sistema:** Quebra da Carranca Branca (reiatsu)
+**Escola e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Laços:** Conhece o jeito severo de Alonso Carvajal e troca sal grosso por óleo de lamparina com Daisuke Ota quando encosta no canal.
 **Voz:** Responde rindo curto sem afrouxar a guarda e estala os ombros pra soltar poeira seca da gola.
 **Fonte:** criação do jogo
@@ -1490,7 +1490,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Salitrino
 **Ilha:** Atol do Salitre Luminoso
 **Facção:** Independente (cobra frete e segurança leve pras salinas da vila)
-**Escola e sistema:** Quebra da Carranca Branca (reiatsu)
+**Escola e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Laços:** Escuta histórias antigas das dunas trazidas por Ramiro Duna e compra pão quente com farinha do barco de Rina Mori.
 **Voz:** Fala rouco economizando saliva e bate com as costas da mão direita na própria barriga antes de cobrar adiantado.
 **Fonte:** criação do jogo
@@ -1504,7 +1504,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Tencino
 **Ilha:** Península do Fogo Morto Luminosa
 **Facção:** Fraternidade da Flecha de Sal
-**Escola e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Escola e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Laços:** Obedece às ordens frias de Helga Dorn e compara mapas antigos do gelo com Klaus Berger antes de dobrar a ponta norte.
 **Voz:** Fala limpo sem mudar de volume no vento e mede o ar erguendo apenas a ponta do indicador direito.
 **Fonte:** criação do jogo
@@ -1518,7 +1518,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Tencino
 **Ilha:** Refúgio das Estrelas Alto
 **Facção:** Fraternidade da Flecha de Sal
-**Escola e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Escola e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Laços:** Vende costura de mão fina pra Makoto Sano quando chega mercador do sul e divide linha branca com Chiyo Aoki nos meses mais secos.
 **Voz:** Corta cada frase em ritmo certo de costura e alisa a agulha na barra da própria manga antes de continuar.
 **Fonte:** criação do jogo
@@ -1532,7 +1532,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Tencino
 **Ilha:** Canal das Gaivotas Bravo
 **Facção:** Fraternidade da Flecha de Sal
-**Escola e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Escola e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Laços:** Acompanha recados deixados por Toma Endo no píer e já trocou dois avisos curtos com Lina Matsu sobre uma vela desconhecida.
 **Voz:** Fala pouquíssimo com sotaque frio e seco e bate devagar as duas pontas dos dedos calejados na madeira do corrimão.
 **Fonte:** criação do jogo
@@ -1546,7 +1546,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Limalho
 **Ilha:** Monte dos Naufragados Solitário
 **Facção:** Oficina dos Pertences Velhos
-**Escola e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Escola e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Laços:** Compra restos de metal frio direto da forja de Renji Sato e protege o caixote de ferramentas que Taro Yoshida mandou consertar.
 **Voz:** Conta história curta em tom rouco e faz o punho estalar girando uma porca velha entre o polegar e o indicador.
 **Fonte:** criação do jogo
@@ -1560,7 +1560,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Limalho
 **Ilha:** Enseada do Trovão Solitária
 **Facção:** Oficina dos Pertences Velhos
-**Escola e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Escola e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Laços:** Compra pincéis finos de Shinji Matsuda quando há rota aberta e mantém dívida antiga com Yoichi Kanno por uma lente boa.
 **Voz:** Emenda brincadeira seca enquanto sopra pó do metal e estala o joelho toda vez que levanta da banqueta.
 **Fonte:** criação do jogo
@@ -1574,7 +1574,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Limalho
 **Ilha:** Passagem do Vento Negra
 **Facção:** Remadores da Cara Partida
-**Escola e sistema:** Trote de Salto Curto (reiatsu)
+**Escola e sistema:** Trote de Salto Curto (pressão espiritual)
 **Laços:** Ouve risadas secas de Daichi Noguchi em cartas que rodam nos mercantes e admira o vigor calmo de Ryuji Hase.
 **Voz:** Grita por cima do vento em frase curta de convés e bate as duas palmas secas antes de agarrar a corrente.
 **Fonte:** criação do jogo
@@ -1588,7 +1588,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Vadeiro
 **Ilha:** Ilha do Segredo Esmeralda
 **Facção:** Independente (cobra passagem segura pros navios que não conhecem as pedras do sul)
-**Escola e sistema:** Trote de Salto Curto (reiatsu)
+**Escola e sistema:** Trote de Salto Curto (pressão espiritual)
 **Laços:** Encontra Nori Fujimoto quando o espadachim aporta pra reabastecer e traz recados secos de Bento Cinza pros navegantes.
 **Voz:** Fala cantado com humor de praia e bate o calcanhar descalço duas vezes na laje úmida antes de saltar.
 **Fonte:** criação do jogo
@@ -1602,7 +1602,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Vadeiro
 **Ilha:** Porto do Vagalume Feroz
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Escola e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Laços:** Recebe apoio de escolta vindo de Aya Morimoto nos períodos de vendaval e respira aliviado quando Hanae Kimura manda caldo quente pro turno.
 **Voz:** Mantém o tom baixo mesmo em tempestade e passa o indicador molhado pela faixa branca do pulso antes de traçar o risco.
 **Fonte:** criação do jogo
@@ -1616,7 +1616,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Vadeiro
 **Ilha:** Rocha do Naufrágio Negra
 **Facção:** Independente (resgata cordas, lonas e objetos perdidos pro mercado local)
-**Escola e sistema:** Trote de Salto Curto (reiatsu)
+**Escola e sistema:** Trote de Salto Curto (pressão espiritual)
 **Laços:** Vende corda salva pra Sonia Areia nos dias de calmaria e respeita a disciplina silenciosa de Junpei Kondo quando a vigia passa.
 **Voz:** Responde curto com voz calma e enxuga a água do maxilar usando a manga arregaçada antes de apontar o casco afundado.
 **Fonte:** criação do jogo
@@ -1630,7 +1630,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Ilhote do Faroleiro Vibrante
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Escola e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Laços:** Troca cal virgem por farol de papel com Shinji Matsuda e escuta alertas de sino enviados por Masao Fujita quando o vento muda.
 **Voz:** Solta resmungo curto antes de explicar e passa o pincel seco na beira do balde de latão.
 **Fonte:** criação do jogo
@@ -1644,7 +1644,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Península do Ouro Velho Fértil
 **Facção:** Oficina dos Pertences Velhos
-**Escola e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Escola e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Laços:** Compra seda fina com Chiyo Aoki quando vem barca do norte e costuma guardar encomenda pro recado de Ayumi Kato.
 **Voz:** Mantém o tom baixo de sala limpa e bate com a ponta da unha na borda da caixa de laca pra testar o encaixe.
 **Fonte:** criação do jogo
@@ -1658,7 +1658,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Angra do Trovão Ardente
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Escola e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Laços:** Já treinou duas temporadas com Tetsuo Morita e troca opiniões sobre aço novo com Daiki Ogawa sempre que o barco de patrulha atraca.
 **Voz:** Fala seco como sargento de guarita e gira o cabo da espada de madeira uma vez antes de responder.
 **Fonte:** criação do jogo
@@ -1672,7 +1672,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Praia do Tubarão Dourada
 **Facção:** Oficina dos Pertences Velhos
-**Escola e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Escola e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Laços:** Envia caixinhas de argila queimada pra Fumiko Sakai e adora ouvir fofocas de viagem trazidas por Rina Mori.
 **Voz:** Ri devagar pelo nariz enquanto conversa e esfrega um pedacinho de barro seco entre os dedos.
 **Fonte:** criação do jogo
@@ -1686,7 +1686,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Pontal da Bruma Escarpado
 **Facção:** Independente (cobra taxa portuária pro sindicato local de barqueiros)
-**Escola e sistema:** Trote de Salto Curto (reiatsu)
+**Escola e sistema:** Trote de Salto Curto (pressão espiritual)
 **Laços:** Cruza rotas de entrega com Yume Takahashi em temporadas de comércio e evita demorar demais perto de Wataru Fujishima quando há boato ruim.
 **Voz:** Fala ligeiro contando nos dedos e bate o lápis de carvão duas vezes na prancheta encerada.
 **Fonte:** criação do jogo
@@ -1700,7 +1700,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Angra dos Naufragados Eterna
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Escola e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Laços:** Segue o método direto aprendido com Fumiyo Tamura e divide turnos longos conversando com Sae Inoue sobre falta de pano limpo.
 **Voz:** Fala sem rodeios com timbre calmo de plantão e confere a fivela da bolsa médica antes de dar ordem.
 **Fonte:** criação do jogo
@@ -1714,7 +1714,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Abrigo da Alvorada Feroz
 **Facção:** Remadores da Cara Partida
-**Escola e sistema:** Trote de Salto Curto (reiatsu)
+**Escola e sistema:** Trote de Salto Curto (pressão espiritual)
 **Laços:** Entrega mensagens escondidas vindas de Daichi Noguchi e já apostou corrida curta com Reika Mochizuki sem conseguir ver o salto final dela.
 **Voz:** Respira leve mesmo depois de correr e gira o tubo de bambu entre os dedos antes de abrir o lacre.
 **Fonte:** criação do jogo
@@ -1728,7 +1728,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Pontal das Almas Antigo
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Escola e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Laços:** Reporta inspeções semanais pra Akane Murata e guarda respeito calado pela lâmina limpa de Toshio Sakagami.
 **Voz:** Articulação firme sem pressa nem sorriso fácil, pousando a ponta do dedo mínimo na guarda da bainha.
 **Fonte:** criação do jogo
@@ -1742,7 +1742,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Pontal das Gaivotas Alto
 **Facção:** Remadores da Cara Partida
-**Escola e sistema:** Quebra da Carranca Branca (reiatsu)
+**Escola e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Laços:** Guarda admiração franca pelo soco reto de Ryuji Hase e adora contar como perdeu duas canecas de cidra apostando com Kengo Shirai.
 **Voz:** Ri largo falando alto e estala os nós dos dedos uma mão na outra antes de desafiar o visitante.
 **Fonte:** criação do jogo
@@ -1756,7 +1756,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Gessano
 **Ilha:** Cabo da Calmaria Perdido
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Escola e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Laços:** Envia fichas antigas pro acervo de Kazuma Nakano e debate ligas frias por carta com Goro Ishikawa quando há tempestade parada.
 **Voz:** Fala devagar com clareza fria, fechando a tampa de madeira do tinteiro antes de olhar pro visitante.
 **Fonte:** criação do jogo
@@ -1770,7 +1770,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Gessano
 **Ilha:** Vila do Segredo Fértil
 **Facção:** Zeladores da Forja de Cima
-**Escola e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Escola e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Laços:** Trabalha com relatórios selados vindos de Chie Sasaki e evita dar ouvidos a qualquer promessa trazida por recado de Shigeru Matsubara.
 **Voz:** Desenha cada frase com calma de sala silenciosa e alisa o cabo fino do pincel contra os dedos gelados.
 **Fonte:** criação do jogo
@@ -1784,7 +1784,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Gessano
 **Ilha:** Forte da Bruma Selvagem
 **Facção:** Zeladores da Forja de Cima
-**Escola e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Escola e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Laços:** Mantém rivalidade polida com Masaki Fujii desde o último encontro no canal e ouve relatos da muralha enviados por Kotaro Maeda.
 **Voz:** Pausa entre frases deixando o vento preencher o silêncio e apoia os dedos frios de leve no pomo da bainha.
 **Fonte:** criação do jogo
@@ -1798,7 +1798,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Gessano
 **Ilha:** Ilhote de Prata Bravo
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Escola e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Laços:** Envia caixas de erva amarga pra Fumiyo Tamura nas trocas de barco e respeita a firmeza de Nanae Suzuki nas patrulhas de fronteira.
 **Voz:** Pronuncia tudo com voz limpa e sem pressa e fecha a tampinha de latão dando um estalo seco no dedo indicador.
 **Fonte:** criação do jogo
@@ -1812,7 +1812,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Salitrino
 **Ilha:** Vila do Abismo Dourada
 **Facção:** Corte do Salitre Seco
-**Escola e sistema:** Quebra da Carranca Branca (reiatsu)
+**Escola e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Laços:** Divide decisões de racionamento com Inés Montoya e encara sem recuar as rondas duras de Alonso Carvajal.
 **Voz:** Fala devagar com voz rouca de pedra raspada e encosta as costas do punho fechado na lateral do próprio maxilar.
 **Fonte:** criação do jogo
@@ -1826,7 +1826,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Salitrino
 **Ilha:** Península do Crepúsculo Solitária
 **Facção:** Corte do Salitre Seco
-**Escola e sistema:** Quebra da Carranca Branca (reiatsu)
+**Escola e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Laços:** Já fechou aposta de briga justa contra Héctor Bazán sem arredar pé e costuma ouvir os avisos lacônicos de Ramiro Duna antes da estação seca.
 **Voz:** Corta cada frase em ritmo seco e raspa uma palma na outra jogando nuvenzinha de pó branco no ar.
 **Fonte:** criação do jogo
@@ -1840,7 +1840,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Salitrino
 **Ilha:** Abrigo do Temporal Fértil
 **Facção:** Independente (vende blocos de sal refinado pros barcos que cruzam o abrigo)
-**Escola e sistema:** Quebra da Carranca Branca (reiatsu)
+**Escola e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Laços:** Mantém comércio honesto com Sonia Areia e respeita a palavra calma de Nicolás Peñaloza mesmo fora do círculo das dunas.
 **Voz:** Solta resposta curta direto do peito e bate o nó do dedo duas vezes na parede de sal pra ouvir o eco.
 **Fonte:** criação do jogo
@@ -1854,7 +1854,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Tencino
 **Ilha:** Passagem da Alvorada Vibrante
 **Facção:** Fraternidade da Flecha de Sal
-**Escola e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Escola e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Laços:** Responde diretamente às cartas de Henrik Lindholm e confere mapas de vento trocados com Helga Dorn todo início de inverno.
 **Voz:** Fala em ritmo frio e regular como badalada lenta e aperta a ponta do médio contra o indicador pra marcar o tempo.
 **Fonte:** criação do jogo
@@ -1868,7 +1868,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Tencino
 **Ilha:** Ilhote do Tubarão Cinzento
 **Facção:** Fraternidade da Flecha de Sal
-**Escola e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Escola e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Laços:** Acompanha recados deixados por Lina Matsu no cais principal e compra corda fina da banca de Mina Abe.
 **Voz:** Pronuncia frase curta sem dobrar o queixo e passa os dois primeiros dedos calejados na beira do cachecol úmido.
 **Fonte:** criação do jogo
@@ -1882,7 +1882,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Tencino
 **Ilha:** Pico dos Golfinhos Antigo
 **Facção:** Independente (cobra orientação de neblina pras barcas comerciais do norte)
-**Escola e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Escola e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Laços:** Mantém cordialidade fria com Genji Watanabe nas travessias e evita conversar com Klaus Berger sobre cobranças atrasadas.
 **Voz:** Fala devagar conferindo sempre a linha do céu e bate com a ponta do dedo indicador no tubo de madeira da bolsa.
 **Fonte:** criação do jogo
@@ -1896,7 +1896,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Limalho
 **Ilha:** Praia do Dragão Fértil
 **Facção:** Oficina dos Pertences Velhos
-**Escola e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Escola e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Laços:** Encomenda barras finas da forja de Renji Sato e troca histórias de bancada com Taro Yoshida quando o rapaz desce ao porto.
 **Voz:** Brinca com humor seco de oficina e estala o pulso grosso antes de bater o martelo no prego de ferro.
 **Fonte:** criação do jogo
@@ -1910,7 +1910,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Limalho
 **Ilha:** Rocha dos Naufragados Branca
 **Facção:** Oficina dos Pertences Velhos
-**Escola e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Escola e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Laços:** Recebe lotes de trava quebrada mandados por Yoichi Kanno e compra tecido grosso de Chiyo Aoki pra forrar gavetas.
 **Voz:** Fala cantado com humor afiado e dá um peteleco leve na trava de latão depois de lubrificar o pino.
 **Fonte:** criação do jogo
@@ -1924,7 +1924,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Limalho
 **Ilha:** Cabo da Serpente Místico
 **Facção:** Independente (vende arcos pesados e conserta ganchos pra capitães livres do oeste)
-**Escola e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Escola e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Laços:** Admira o cálculo seco de Makoto Sano embora ria da etiqueta fina dele e troca liga de aço com Goro Ishikawa por correio.
 **Voz:** Fala em tom grosso de oficina ruidosa e puxa o cordão do avental com força toda vez que suspira.
 **Fonte:** criação do jogo
@@ -1938,7 +1938,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Vadeiro
 **Ilha:** Cidadela da Fenda Rubra
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Escola e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Laços:** Manda anotações secas pra Bento Cinza nos dias de tremor e confere mudanças de corrente com Tatsuo Miura antes de encerrar o turno.
 **Voz:** Emite alerta curto sem alterar o tom e bate o calcanhar descalço no piso molhado pra sentir o tremor da água.
 **Fonte:** criação do jogo
@@ -1952,7 +1952,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Vadeiro
 **Ilha:** Ilhote das Gaivotas Distante
 **Facção:** Independente (cobra frete leve de mantimentos pros destacamentos das ilhas próximas)
-**Escola e sistema:** Trote de Salto Curto (reiatsu)
+**Escola e sistema:** Trote de Salto Curto (pressão espiritual)
 **Laços:** Conversa sempre com Eita Kawakami nas paradas de reabastecimento e guarda respeito pela calma prática de Hanae Kimura.
 **Voz:** Solta resposta leve rindo baixo e enxuga a água do antebraço antes de passar o cantil seco pro cliente.
 **Fonte:** criação do jogo
@@ -1966,7 +1966,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Vadeiro
 **Ilha:** Fondeadouro dos Pescadores Silencioso
 **Facção:** Remadores da Cara Partida
-**Escola e sistema:** Trote de Salto Curto (reiatsu)
+**Escola e sistema:** Trote de Salto Curto (pressão espiritual)
 **Laços:** Passa boatos do alto mar pra Koji Maeda em cartas dobradas e evita chamar atenção de Daisuke Ota perto da doca de ferro.
 **Voz:** Fala baixo mantendo ouvido atento pro lado da água e gira o pequeno sino mudo no cordão pra testar o silêncio.
 **Fonte:** criação do jogo
@@ -1980,7 +1980,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Refúgio da Serpente Escarpado
 **Facção:** Oficina dos Pertences Velhos
-**Escola e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Escola e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Laços:** Compra papel branco pra forrar fundo de caixote com Shinji Matsuda e ouve reclamações de frete mandadas por Genji Watanabe.
 **Voz:** Fala devagar com voz seca de velório sem tristeza barata e sopra serragem fina da tábua antes de responder.
 **Fonte:** criação do jogo
@@ -1994,7 +1994,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Abrigo do Luar Nebuloso
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Escola e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Laços:** Troca folhas secas com Keiko Hayashi no mercado e lembra sempre dos conselhos simples de Fumiko Sakai sobre o cheiro do vento ruim.
 **Voz:** Murmura avisos curtos como quem evita acordar criança e tampa o incensário de barro com a palma aberta.
 **Fonte:** criação do jogo
@@ -2008,7 +2008,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Porto do Marinheiro Sereno
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Escola e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Laços:** Respeita a calma de Osamu Kinoshita no cais de ferragens e troca cartas curtas de ofício com Tetsuo Morita.
 **Voz:** Dita o regulamento em frases curtas sem levantar o queixo e alinha as duas mãos atrás da faixa do quadril.
 **Fonte:** criação do jogo
@@ -2022,7 +2022,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Ilhote dos Pescadores Pacífico
 **Facção:** Oficina dos Pertences Velhos
-**Escola e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Escola e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Laços:** Troca linha reforçada com Chiyo Aoki quando há escala de navio e já consertou o pano da barraca de Yoichi Kanno num inverno antigo.
 **Voz:** Emenda ditado caseiro enquanto puxa a agulha e morde a ponta do fio grosso antes de amarrar.
 **Fonte:** criação do jogo
@@ -2036,7 +2036,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Vila dos Golfinhos Dourada
 **Facção:** Independente (entrega cesta de feira pras embarcações ancoradas cedo)
-**Escola e sistema:** Trote de Salto Curto (reiatsu)
+**Escola e sistema:** Trote de Salto Curto (pressão espiritual)
 **Laços:** Escuta histórias engraçadas de Yume Takahashi quando chegam botes do leste e já entregou saco de farinha pro navio de Rina Mori.
 **Voz:** Anuncia o que traz cantando alto e equilibra o alforje com uma batidinha no quadril antes de pular.
 **Fonte:** criação do jogo
@@ -2050,7 +2050,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Canal do Horizonte Sereno
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Escola e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Laços:** Ajuda Hanae Kimura a ferver toalhas quando lota a enfermaria e respeita a palavra calma de Sae Inoue nos plantões corridos.
 **Voz:** Fala seco cuidando pra não sujar o piso recém-esfregado e aponta o pano molhado pros visitantes sem tirar os olhos da poça.
 **Fonte:** criação do jogo
@@ -2064,7 +2064,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Refúgio dos Golfinhos Soberano
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Escola e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Laços:** Obedece às ordens de escolta de Osamu Takano e ainda troca provocações secas com Riku Narita sobre quem limpa mais serviço.
 **Voz:** Entrega pergunta curta sem sorrir e gira devagar o polegar na borda da fivela do cinto antes de mandar abrir a caixa.
 **Fonte:** criação do jogo
@@ -2078,7 +2078,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Costa do Dragão Esmeralda
 **Facção:** Remadores da Cara Partida
-**Escola e sistema:** Trote de Salto Curto (reiatsu)
+**Escola e sistema:** Trote de Salto Curto (pressão espiritual)
 **Laços:** Recolhe envelopes de contato enviados por Aya Morimoto e já dividiu telhado de abrigo com Koji Maeda numa noite de tempestade.
 **Voz:** Respira quieto escolhendo palavra enxuta e passa os dois dedos da mão direita pelo nó da trança ao terminar a frase.
 **Fonte:** criação do jogo
@@ -2092,7 +2092,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Humano dos Dojôs
 **Ilha:** Escarpada do Naufrágio Serena
 **Facção:** Remadores da Cara Partida
-**Escola e sistema:** Quebra da Carranca Branca (reiatsu)
+**Escola e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Laços:** Guarda respeito franco pela calma dura de Daichi Noguchi e já bebeu uma tigela cheia ao lado de Raizo Hori depois de descarregar uma barca inteira.
 **Voz:** Fala rouco com humor grosso de estiva e bate a palma aberta no próprio joelho antes de soltar aviso.
 **Fonte:** criação do jogo
@@ -2106,7 +2106,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Gessano
 **Ilha:** Atol do Tubarão Esquecido
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Escola e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Laços:** Troca medidas de vedação com Chie Sasaki e evita dar ouvidos a experiências mal contadas vindas da oficina de Shigeru Matsubara.
 **Voz:** Pronuncia tudo com dicção cristalina e gira o carimbo de osso uma vez no ar antes de encostar na tábua.
 **Fonte:** criação do jogo
@@ -2120,7 +2120,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Gessano
 **Ilha:** Angra do Marinheiro Mística
 **Facção:** Zeladores da Forja de Cima
-**Escola e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Escola e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Laços:** Conversa de igual pra igual apenas com Bunzo Okamoto e observa em silêncio qualquer boato sobre movimentos de Sadao Ueda.
 **Voz:** Fala pouquíssimo com voz limpa que atravessa o barulho da água e apoia o queixo frio no dorso da própria mão fechada.
 **Fonte:** criação do jogo
@@ -2134,7 +2134,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Gessano
 **Ilha:** Estreito da Névoa Escarpado
 **Facção:** Zeladores da Forja de Cima
-**Escola e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Escola e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Laços:** Respeita a escuta fina de Naoki Kuroda nos duelos de neblina e já treinou disciplina de corte perto de Nanae Suzuki.
 **Voz:** Corta cada ordem em duas ou três palavras calmas e passa dois dedos gelados na borda da própria faixa branca.
 **Fonte:** criação do jogo
@@ -2148,7 +2148,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Gessano
 **Ilha:** Planalto do Vagalume Distante
 **Facção:** Fraternidade da Flecha de Sal
-**Escola e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Escola e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Laços:** Troca anotações de corrente aérea com Helga Dorn quando há barco pro norte e discute distância de tiro com Makoto Sano por carta.
 **Voz:** Fala devagar com voz lisa de quem dita carta e alinha as duas mangas frias diante do peito antes de responder.
 **Fonte:** criação do jogo
@@ -2162,7 +2162,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Salitrino
 **Ilha:** Forte do Salitre Ardente
 **Facção:** Corte do Salitre Seco
-**Escola e sistema:** Quebra da Carranca Branca (reiatsu)
+**Escola e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Laços:** Escuta relatos das dunas trazidos por Ramiro Duna e mantém respeito cauteloso por Daisuke Ota quando os comboios cruzam perto da fornalha.
 **Voz:** Solta aviso em tom grave e seco e bate com a junta do dedo indicador na placa de salitre do queixo.
 **Fonte:** criação do jogo
@@ -2176,7 +2176,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Salitrino
 **Ilha:** Porto do Trovão Sagrado
 **Facção:** Corte do Salitre Seco
-**Escola e sistema:** Quebra da Carranca Branca (reiatsu)
+**Escola e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Laços:** Já trocou empurrões sérios com Inés Montoya em treino de fronteira e costuma rir das apostas de Héctor Bazán sem entrar em confusão.
 **Voz:** Fala rindo curto com voz rouca e raspa a palma seca sobre o antebraço pra soltar pó branco.
 **Fonte:** criação do jogo
@@ -2190,7 +2190,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Salitrino
 **Ilha:** Costa do Vulcão Gelada
 **Facção:** Independente (cobra passagem pelas trilhas quentes e protege mineiros de sal local)
-**Escola e sistema:** Quebra da Carranca Branca (reiatsu)
+**Escola e sistema:** Quebra da Carranca Branca (pressão espiritual)
 **Laços:** Negocia respeito mútuo com Alonso Carvajal nas fronteiras da costa e reconhece o passo calmo de Nicolás Peñaloza de longe.
 **Voz:** Fala pouco com som arrastado de cascalho e aperta o punho até a poeira de sal cair entre os dedos.
 **Fonte:** criação do jogo
@@ -2204,7 +2204,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Tencino
 **Ilha:** Escarpada do Horizonte Escarpada
 **Facção:** Fraternidade da Flecha de Sal
-**Escola e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Escola e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Laços:** Entrega relatórios de movimento pra Toma Endo e escuta recados sobre tempestades mandados por Lina Matsu.
 **Voz:** Articulação limpa e fria em frases curtas, passando o polegar pela costura seca da própria luva.
 **Fonte:** criação do jogo
@@ -2218,7 +2218,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Tencino
 **Ilha:** Cais da Calmaria Distante
 **Facção:** Fraternidade da Flecha de Sal
-**Escola e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Escola e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Laços:** Prepara fios novos pro arco de Henrik Lindholm e confia em Mina Abe pra suprimento de cera clara.
 **Voz:** Fala seco medindo cada pausa e belisca a corda tensionada duas vezes pra conferir o som agudo.
 **Fonte:** criação do jogo
@@ -2232,7 +2232,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Tencino
 **Ilha:** Ilha do Vagalume Sagrada
 **Facção:** Fraternidade da Flecha de Sal
-**Escola e sistema:** Corda de Clarão Tensionado (reiatsu)
+**Escola e sistema:** Corda de Clarão Tensionado (pressão espiritual)
 **Laços:** Recebe cartas de alerta de Klaus Berger e evita papo demorado com quem chega trazendo carga sem marca de forja de Goro Ishikawa.
 **Voz:** Dita o sinal em tom gelado sem mexer os ombros e bate com a unha do indicador no estojo de metal frio.
 **Fonte:** criação do jogo
@@ -2246,7 +2246,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Limalho
 **Ilha:** Fondeadouro de Ferro Sagrado
 **Facção:** Independente (presta manutenção de ferro e aço pros barcos que ancoram no estaleiro)
-**Escola e sistema:** Esgrima de Fio Acordado (reiatsu)
+**Escola e sistema:** Esgrima de Fio Acordado (pressão espiritual)
 **Laços:** Troca amostras de barra fria com Renji Sato e gosta de ouvir os avanços teimosos de Taro Yoshida quando vem correspondência.
 **Voz:** Solta risada curta enquanto a junta do joelho estala e bate duas vezes o martelo leve no canto da bigorna.
 **Fonte:** criação do jogo
@@ -2260,7 +2260,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Limalho
 **Ilha:** Forte de Ferro Perdido
 **Facção:** Oficina dos Pertences Velhos
-**Escola e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Escola e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Laços:** Separa fivelas antigas que podem servir pros experimentos de Yoichi Kanno e troca retalhos de couro grosso com Chiyo Aoki.
 **Voz:** Fala cantando ríspido enquanto limpa as unhas e estala os dedos largos antes de pesar a peça na mão.
 **Fonte:** criação do jogo
@@ -2274,7 +2274,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Limalho
 **Ilha:** Farol da Baleia Rochoso
 **Facção:** Oficina dos Pertences Velhos
-**Escola e sistema:** Vínculo de Talismã Caseiro (reiatsu)
+**Escola e sistema:** Vínculo de Talismã Caseiro (pressão espiritual)
 **Laços:** Troca parafusos de precisão com Goro Ishikawa e recebe cartas bem-humoradas de Shinji Matsuda sobre vidro fino.
 **Voz:** Explica cada defeito em frases curtas e bate a tampa do estojo de couro na palma esquerda antes de entregar o conserto.
 **Fonte:** criação do jogo
@@ -2288,7 +2288,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Vadeiro
 **Ilha:** Santuário da Alvorada Profundo
 **Facção:** Independente (cobra aviso adiantado de chegada pros barqueiros locais)
-**Escola e sistema:** Trote de Salto Curto (reiatsu)
+**Escola e sistema:** Trote de Salto Curto (pressão espiritual)
 **Laços:** Respeita as rondas silenciosas de Eita Kawakami e divide peixe assado com Nori Fujimoto quando o espadachim aporta no sul.
 **Voz:** Solta o aviso com calma de remador experiente e bate a ponta do remo uma vez na areia molhada antes de sair.
 **Fonte:** criação do jogo
@@ -2302,7 +2302,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Vadeiro
 **Ilha:** Praia das Almas Profunda
 **Facção:** Treze Lanternas da Muralha
-**Escola e sistema:** Versos de Barreira e Estalo (reiatsu)
+**Escola e sistema:** Versos de Barreira e Estalo (pressão espiritual)
 **Laços:** Segue protocolos de maré trocados com Bento Cinza e conversa com Haru Nishimura sobre névoa fria que vem do lado do estreito.
 **Voz:** Fala firme e limpa por cima da rebentação e sacode a espuma fria da mão direita antes de apontar a linha de giz.
 **Fonte:** criação do jogo
@@ -2316,7 +2316,7 @@ ID: a definir; 31 anos; Timoneira de barco de suprimentos; Fortaleza das Mil Pé
 **Raça:** Vadeiro
 **Ilha:** Passagem da Serpente Pacífica
 **Facção:** Remadores da Cara Partida
-**Escola e sistema:** Trote de Salto Curto (reiatsu)
+**Escola e sistema:** Trote de Salto Curto (pressão espiritual)
 **Laços:** Traz recados fechados pra Daichi Noguchi quando vem carregamento e confere o estado do leme com Rina Mori nas escalas de chá.
 **Voz:** Fala em compasso calmo de quem já cruzou muita pedra e bate duas vezes o calcanhar firme na rocha úmida antes de saltar.
 **Fonte:** criação do jogo

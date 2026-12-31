@@ -428,7 +428,7 @@
 `mar: Novo Mundo · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 9 · tier: SS · região: Novo Mundo · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: desconfiada · coleção: ALL_ISLANDS`
 **Economia:** O canal vende faixa de treino, sandália de palha e cantil de barro para quem sobe o vento até o templo.
 **Conflito atual:** O vento cinzento rasgou as velas do canal, e o templo passou a cobrar treino para quem quer pano novo.
-**História:** O canal sobe contra o vento cinzento que empurra a névoa contra o templo no alto. Os ranchos nasceram de gente que recusava ceder o vento do canal. Peregrinos sobem a escada com o ki preso no peito e descem com a perna tremendo.
+**História:** O canal sobe contra o vento cinzento que empurra a névoa contra o templo no alto. Os ranchos nasceram de gente que recusava ceder o vento do canal. Peregrinos sobem a escada com a Energia Vital preso no peito e descem com a perna tremendo.
 **Boato:** O vento do canal assobia um nome quando um lutador mente a idade na inscrição do torneio, e o mestre já cancelou luta por isso.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1850,"id":1851,"code":"NM-051","name":"Canal do Vento Cinzento","sea":"Novo Mundo","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":9,"tier":"SS","region":"Novo Mundo","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"Mestre do templo","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -2945,7 +2945,7 @@
 **Autoridade:** Esquadrões oficiais da Marinha patrulham o perímetro sem descanso, interceptando intrusos com técnicas de selamento.
 **Economia:** Os habitantes produzem pergaminhos resistentes à maresia, armas ágeis e prestam serviço de escolta armada.
 **Conflito atual:** Enguias gigantes bloquearam a foz principal, devorando qualquer barco que tente sair do ancoradouro.
-**História:** O monte exibe encostas afiadas que forçam as embarcações a navegar por passagens rochosas e estreitas. Tempos atrás, famílias shinobis disputaram o terreno fértil, dividindo a comunidade em distritos marcados por rivalidades eternas. Agora a névoa perene esconde atalaias, onde olhos atentos vigiam cada movimento de quem ousa ancorar.
+**História:** O monte exibe encostas afiadas que forçam as embarcações a navegar por passagens rochosas e estreitas. Tempos atrás, famílias guerreiros dos selos disputaram o terreno fértil, dividindo a comunidade em distritos marcados por rivalidades eternas. Agora a névoa perene esconde atalaias, onde olhos atentos vigiam cada movimento de quem ousa ancorar.
 **Boato:** Contam que as enguias foram atraídas por barris de pólvora adulterada despejados no mar por contrabandistas fardados.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":2152,"id":2153,"code":"NM-353","name":"Monte do Salitre Sagrado","sea":"Novo Mundo","culture":"Clãs de Selos (Naruto)","danger":7,"tier":"A","region":"Novo Mundo","specialZone":"Superfície","tradition":"chakra","rumorOnly":false,"islandType":"marinha","stance":"vigilante","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -3354,7 +3354,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 
 **Aparência.** Cascos de navios naufragados foram soldados uns sobre os outros formando uma fortaleza cinzenta de ferro enferrujado, guindastes altos e docas de óleo escuro. O ar cheira a fuligem, ferro cortado e pólvora velha, enquanto sinos de turno regulam o trabalho forçado no cais.
 
-**Poder dominante.** Guildas de Caçadores & Contratos (Hunter x Hunter — contratos duros de Nen) cruzadas com Ilhas-Templo de Disciplina & Ki (Dragon Ball — força bruta disciplinada de marechais de doca). É o primeiro porto real do Novo Mundo onde ferro, reparo de casco e dívida viram arma política imediata.
+**Poder dominante.** Guildas de Caçadores & Contratos (Hunter x Hunter — contratos duros de Aura) cruzadas com Ilhas-Templo de Disciplina & Energia Vital (Dragon Ball — força bruta disciplinada de marechais de doca). É o primeiro porto real do Novo Mundo onde ferro, reparo de casco e dívida viram arma política imediata.
 
 **Quem manda.** O Marechal de Doca Vítor Andrade (ANT-02), à frente da Companhia do Albatroz Negro (ORG-008), controla as comportas de reparo, os guindastes e a lista de navios autorizados a sair sem pagar tributo de guerra.
 
@@ -3364,7 +3364,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 2. **Cíntia**, escriturária de manifesto. Quer sair da Bastilha num navio que não trabalhe pros cobradores do marechal. Segredo: copiou a lista real de cargas desviadas pra compradores ligados ao setor GL-013.
 3. **Guto**, catador de sucata submersa. Quer achar ferro de boa qualidade no fundo do cais sem ser mordido pelos tubarões de óleo. Segredo: viu caixas com selo militar da Marinha sendo descarregadas em doca privada durante a madrugada.
 
-**Com poder.** **Marechal de Doca Vítor Andrade (`ANT-02`)** · Combatente/Lutador · Ki (estágio 4, reforço corporal pesado e golpe de impacto em curta distância) · rank A. Administrador brutal que trata cada navio ancorado como patrimônio seu; nunca entra em briga desarmado de alavanca política e usa a doca inteira como armadilha de ferro contra capitães orgulhosos.
+**Com poder.** **Marechal de Doca Vítor Andrade (`ANT-02`)** · Combatente/Lutador · Energia Vital (estágio 4, reforço corporal pesado e golpe de impacto em curta distância) · rank A. Administrador brutal que trata cada navio ancorado como patrimônio seu; nunca entra em briga desarmado de alavanca política e usa a doca inteira como armadilha de ferro contra capitães orgulhosos.
 
 **Conflito.** O marechal trancou as comportas da doca cobrando imposto retroativo de três tripulações recém-chegadas, inclusive o navio visitante, oferecendo anistia se alguém quebrar a greve dos soldadores no cais sul. Furar o bloqueio junto com os trabalhadores garante apoio local e fuga limpa, mas coloca o marechal e seus caçadores no rastro da bandeira; pagar ou cumprir o serviço dele libera o casco rápido, mas afunda a reputação do grupo no Novo Mundo inteiro.
 
@@ -3492,7 +3492,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 
 **Aparência.** Três ilhas montanhosas ligadas por pontes pênseis de cedro guardam telhados curvos escondidos sob neblina artificial e muros marcados com selos de tinta preta. O som de água correndo em canais estreitos se mistura ao estalo seco de treinos atrás dos portões fechados.
 
-**Poder dominante.** Clãs de Selos & Névoa Costeira (Naruto — Chakra em técnicas elementais de fogo, raio, selamento e ilusão ocular). A arquitetura inteira funciona como labirinto de emboscada e defesa, onde quem pisa no azulejo errado dispara selo de alerta.
+**Poder dominante.** Clãs de Selos & Névoa Costeira (Naruto — Alento em técnicas elementais de fogo, raio, selamento e ilusão ocular). A arquitetura inteira funciona como labirinto de emboscada e defesa, onde quem pisa no azulejo errado dispara selo de alerta.
 
 **Quem manda.** Os anciãos dos clãs governam as três ilhas por acordo secreto; nas estradas altas e fora dos muros, viajantes de peso como Jiro Kagawa passam como sombra que ninguém ousa barrar.
 
@@ -3502,7 +3502,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 2. **Harumi**, mensageira de telhado. Quer entregar um pergaminho lacrado na ilha central antes do toque de recolher. Segredo: viu um intruso trocando os selos da ponte leste durante a chuva.
 3. **Seu Mateus**, comerciante de chá vindo do Mar Azul. Quer fechar acordo de exportação sem quebrar nenhuma etiqueta local. Segredo: guarda no bolso um bilhete pedindo abrigo pra um desertor de clã escondido no porão do barco.
 
-**Com poder.** **Jiro Kagawa (obra: Naruto)** · Combatente/Espadachim · Chakra (estágio 5, fogo negro, lâmina de raio, troca rápida de espaço e ilusão visual) · rank SS. Espadachim errante de pouquíssimas palavras que investiga rastros de poderes antigos pelo Novo Mundo; não interfere em briga pequena, mas neutraliza emboscadas inteiras antes que a primeira lâmina termine de sair da bainha.
+**Com poder.** **Jiro Kagawa (obra: Naruto)** · Combatente/Espadachim · Alento (estágio 5, fogo negro, lâmina de raio, troca rápida de espaço e ilusão visual) · rank SS. Espadachim errante de pouquíssimas palavras que investiga rastros de poderes antigos pelo Novo Mundo; não interfere em briga pequena, mas neutraliza emboscadas inteiras antes que a primeira lâmina termine de sair da bainha.
 
 **Conflito.** Os selos sabotados na ponte leste vão isolar a ilha médica quando o nevoeiro subir, bem enquanto agentes renegados procuram o desertor escondido no porão do mercador. Ajudar a restaurar os selos e negociar passagem justa custa tempo e pode abrir choque direto contra ninjas experientes; entregar o desertor resolve a passagem na hora, mas gera uma dívida moral pesada e perda de confiança com os civis do cais.
 
@@ -3558,7 +3558,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 
 **Aparência.** Muralhas brancas cercadas por cerejeiras de vento forte sobem em volta de uma arena circular de ferro gasto onde o chão guarda marcas fundas de espada. O ar pesa nos ombros como antes de um temporal e cada passo ecoa nos pátios largos.
 
-**Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Reiatsu, Shikai, pressão espiritual e duelo honrado de aço). É o ponto mais duro de provação de espadachins no Novo Mundo, onde reputação se mede pelo peso da própria presença espiritual.
+**Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Pressão Espiritual, Shikai, pressão espiritual e duelo honrado de aço). É o ponto mais duro de provação de espadachins no Novo Mundo, onde reputação se mede pelo peso da própria presença espiritual.
 
 **Quem manda.** Os capitães de divisão local mantêm ordem nos portões externos, mas dentro da Arena de Ferro ninguém segura o apetite de luta de Raizo Hori.
 
@@ -3568,11 +3568,11 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 2. **Helena**, curandeira de ossos da arquibancada. Quer conseguir talas e unguento forte antes do torneio aberto do meio-dia. Segredo: já salvou três desafiantes fingindo que eles perderam o pulso antes do golpe final.
 3. **Murilo**, apostador de pátio. Quer acertar uma zebra grande e comprar um navio de fuga. Segredo: vende informação sobre o estilo de luta dos visitantes pros veteranos da casa.
 
-**Com poder.** **Raizo Hori (obra: Bleach)** · Combatente/Brutamontes · Reiatsu (estágio 5, pressão esmagadora bruta e corte puro sem frescura) · rank SS. Gigante cicatrizado que usa tapa-olho pra conter a própria força e rir mais tempo na luta; ignora fracos com tédio, mas atravessa paredes inteiras quando sente cheiro de oponente forte no porto.
+**Com poder.** **Raizo Hori (obra: Bleach)** · Combatente/Brutamontes · Pressão Espiritual (estágio 5, pressão esmagadora bruta e corte puro sem frescura) · rank SS. Gigante cicatrizado que usa tapa-olho pra conter a própria força e rir mais tempo na luta; ignora fracos com tédio, mas atravessa paredes inteiras quando sente cheiro de oponente forte no porto.
 
 **Conflito.** Um oficial local confiscou o salvo-conduto de um navio aliado exigindo que um representante aguente três minutos de pé na Arena de Ferro pra provar direito de abastecimento. Subir na arena diante da pressão brutal arrisca ferimento grave mesmo sem derrota fatal; tentar comprar o salvo-conduto no mercado negro sai caríssimo e entrega segredos de rota pros apostadores.
 
-**Boato no porto.** Veteranos da arena contam que existe um prisioneiro de sorriso tranquilo preso numa cadeira negra lá embaixo do Inferno cuja Reiatsu ainda faz espadachim tremer só de ouvir o nome.
+**Boato no porto.** Veteranos da arena contam que existe um prisioneiro de sorriso tranquilo preso numa cadeira negra lá embaixo do Inferno cuja Pressão Espiritual ainda faz espadachim tremer só de ouvir o nome.
 **História (lore nova):**
 **Origem:** Erguida por espadachins em torno de uma arena circular de ferro gasto, cercada por cerejeiras de vento forte e muralhas brancas.
 **Dois casos antigos:** Há três gerações, um duelo de três dias marcou o chão da arena com cortes fundos que ninguém jamais apagou. Mais tarde, capitães de divisão organizaram os portões externos para manter o comércio de chá e carvão longe das brigas internas.
@@ -3591,7 +3591,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 
 **Aparência.** Uma montanha vulcânica extinta ergue-se acima de floresta fechada, cercada por muralhas de pedra cinzenta e um portão gigantesco composto por camadas de ferro que pesam toneladas cada uma. A neblina fria cobre o caminho de pedra e os vigias não deixam rastro visível entre as árvores.
 
-**Poder dominante.** Guildas de Caçadores & Contratos (Hunter x Hunter — Nen disciplinado, contratos de sangue, assassinato técnico e resistência a veneno). A família que domina o pico vende precisão absoluta e testa qualquer visita já na porta de entrada.
+**Poder dominante.** Guildas de Caçadores & Contratos (Hunter x Hunter — Aura disciplinado, contratos de sangue, assassinato técnico e resistência a veneno). A família que domina o pico vende precisão absoluta e testa qualquer visita já na porta de entrada.
 
 **Quem manda.** O clã da montanha controla o território inteiro; só entra pela porta da frente quem consegue empurrar ao menos o primeiro portão de ferro sem pedir ajuda.
 
@@ -3601,7 +3601,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 2. **Karina**, guia da carroça de passeio da estrada de baixo. Quer terminar o passeio na estrada externa sem nenhum passageiro bêbado tentar escalar a grade. Segredo: ganha um extra levando recados discretos pros mordomos no portão.
 3. **Tiago**, entregador de carnes frescas. Quer descarregar a carroça na entrada de serviço e voltar pro porto antes de escurecer. Segredo: viu um contrato lacrado com selo de um nobre do Paraíso cair da bolsa de um emissário ontem.
 
-**Com poder.** **Heitor Vasques (obra: Hunter x Hunter)** · Vigia/Assassino · Nen (estágio 5, emissão esmagadora, furtividade absoluta e imunidade a venenos comuns) · rank SS. Patriarca frio e metódico que mede tudo em custo, risco e contrato; nunca mata sem pagamento ou provocação direta na propriedade, mas encerra qualquer ameaça em silêncio total.
+**Com poder.** **Heitor Vasques (obra: Hunter x Hunter)** · Vigia/Assassino · Aura (estágio 5, emissão esmagadora, furtividade absoluta e imunidade a venenos comuns) · rank SS. Patriarca frio e metódico que mede tudo em custo, risco e contrato; nunca mata sem pagamento ou provocação direta na propriedade, mas encerra qualquer ameaça em silêncio total.
 
 **Conflito.** Um mensageiro trouxe um contrato de eliminação visando um aliado da tripulação visitante e o pagamento já está sendo conferido na guarita da base. Tentar negociar contraproposta ou interceptar o mandante exige sangue-frio e alto custo financeiro ou político; invadir o terreno pelo muro desperta o cão de guarda e transforma o clã inteiro em inimigo mortal.
 
@@ -3686,11 +3686,11 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 ## atlas-cratera-do-punho-do-ceu — Cratera do Punho do Céu
 `mar: Novo Mundo · fonte: lore nova (atlas, fora do catálogo do jogo)`
 **Atlas (lore nova):**
-**Novo Mundo** · faixa A–SSS · tradição: Ilhas-Templo de Disciplina & Ki (Dragon Ball)  
+**Novo Mundo** · faixa A–SSS · tradição: Ilhas-Templo de Disciplina & Energia Vital (Dragon Ball)  
 
 **Aparência.** Uma ilha rochosa de gravidade naturalmente pesada abre-se numa cratera vasta de arenito avermelhado onde rajadas de vento limpo levantam poeira seca sem parar. Não há porto luxuoso: apenas um cais curto de pedra bruta e barracas de treino cravadas na rocha.
 
-**Poder dominante.** Ilhas-Templo de Disciplina & Ki (Dragon Ball — controle de Ki em escala de ilha, gravidade alta e superação física pura). O peso natural do solo esmaga fracos e atrai guerreiros obcecados por quebrar o próprio limite em silêncio.
+**Poder dominante.** Ilhas-Templo de Disciplina & Energia Vital (Dragon Ball — controle de Energia Vital em escala de ilha, gravidade alta e superação física pura). O peso natural do solo esmaga fracos e atrai guerreiros obcecados por quebrar o próprio limite em silêncio.
 
 **Quem manda.** Ninguém cobra imposto nem escreve lei na cratera; o centro da arena pertence a Vasco Caires, e qualquer navio que atrapalhe o treino dele descobre na pele o erro de estacionar perto demais.
 
@@ -3700,7 +3700,7 @@ Códex: `ANT-02`, `ORG-008`, `EVT-010`, `LOC-010`, `MYS-006`
 2. **Paula**, geóloga teimosa. Quer coletar amostra da rocha densa da cratera sem virar pó numa onda de choque. Segredo: mediu vibrações na rocha que indicam um metal muito antigo, mais velho que qualquer mapa, enterrado no fundo.
 3. **Júnior**, lutador ambulante. Quer sobreviver cinco minutos caminhando no fundo da cratera sem cair de joelhos. Segredo: veio escondido depois de perder o torneio do Mar do Leste pra tentar recomeçar do zero.
 
-**Com poder.** **Vasco Caires (obra: Dragon Ball)** · Capitão/Lutador · Ki (estágio 5, voo veloz, aura de combate avassaladora e rajadas concentradas capazes de partir ilhas) · rank SSS. Príncipe guerreiro de orgulho feroz que despreza truque sujo e desculpa; não liga pra política de pirata nem tesouro, mas reconhece na hora quem aguenta ficar de pé diante da pressão dele sem tremer o queixo.
+**Com poder.** **Vasco Caires (obra: Dragon Ball)** · Capitão/Lutador · Energia Vital (estágio 5, voo veloz, aura de combate avassaladora e rajadas concentradas capazes de partir ilhas) · rank SSS. Príncipe guerreiro de orgulho feroz que despreza truque sujo e desculpa; não liga pra política de pirata nem tesouro, mas reconhece na hora quem aguenta ficar de pé diante da pressão dele sem tremer o queixo.
 
 **Conflito.** Um capitão pirata arrogante resolveu atirar canhão na borda da cratera pra saquear o barco de mantimentos de Marcos e acabou chamando a atenção irritada do guerreiro lá embaixo. Intervir rápido pra tirar o barco de suprimentos e calar os canhões antes que a cratera exploda em fúria salva o cais inteiro sob alto risco de fogo cruzado; assistir de longe protege o casco visitante, mas garante que a onda de choque do contra-ataque parta o píer de pedra.
 

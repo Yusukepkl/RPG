@@ -69,7 +69,7 @@ contam como Corsários (cultura comum do mar).
 | Lâmina Espiritual (Bleach) | 2 | 2 | 12 | 2 | 6 | — | 7 | — |
 | Caçadores (HxH) | 3 | 14 | 3 | 3 | 7 | — | 7 | — |
 | Respiração (Demon Slayer) | 2 | 2 | 2 | 18 | 6 | — | 6 | — |
-| Ki (Dragon Ball) | 8 | 2 | 2 | 2 | 5 | — | 6 | 40 |
+| Energia Vital (Dragon Ball) | 8 | 2 | 2 | 2 | 5 | — | 6 | 40 |
 | Ferro Negro (Berserk) | 2 | 2 | 16 | 2 | 5 | — | 6 | — |
 | Alquimia (FMA) | 2 | 2 | 2 | 22 | 6 | — | 7 | — |
 | Despertos (X-Men) | 4 | 3 | 2 | 3 | 8 | — | 7 | — |
@@ -105,7 +105,7 @@ Hoje o gerador usa 7 culturas antigas e marca toda ilha que não é de One Piece
 | Lâmina Espiritual | Mosteiro de espada perto de um cemitério de afogados. | Capitão do dojô | Lâminas, funerais, guarda de almas | Almas de afogados que não descansam. |
 | Caçadores | Porto neutro com arena, leilão e mural de recompensas. | Guilda de caçadores | Recompensas, leilões, informação | Caçada valiosa atraindo gente perigosa. |
 | Respiração | Serra vulcânica, forjas e glicínias na entrada da vila. | Mestre de caçadores e ferreiros | Lâminas solares, carvão, ervas | Demônio que ataca à noite e ninguém acha de dia. |
-| Ki | Templo no alto e torneio anual no porto. | Mestre do templo | Treino, peregrinos, apostas do torneio | Torneio comprado por um nobre ou bando. |
+| Energia Vital | Templo no alto e torneio anual no porto. | Mestre do templo | Treino, peregrinos, apostas do torneio | Torneio comprado por um nobre ou bando. |
 | Ferro Negro | Muralhas, campo de batalha e mercenários em todo canto. | Senhor da guerra ou companhia mercenária | Aço, mercenários, sucata de guerra | Cerco antigo que ninguém lembra por que começou. |
 | Alquimia | Mina e oficina; círculos riscados no chão das casas. | Quartel com alquimistas do governo | Minério, próteses, reparos | Governo recrutando alquimistas à força. |
 | Despertos | Atol isolado ou bairro escondido; olhar desconfiado para fardas. | Refúgio comunitário | Pesca, artesanato, contrabando de proteção | Caçadores de despertos chegando ao porto. |
@@ -141,7 +141,7 @@ traço cultural.
 | LOC-006 Atol de Cinza-Branca | Grande Linha | B–A | Conventos (Jujutsu) | O silêncio ao anoitecer existe porque falar alto alimenta maldições. |
 | LOC-007 Cidadela da Fenda Rubra | Portal do Inferno | S–SS | Ferro Negro (Berserk) | Sentinelas de aço consagrado. O rank sobe de C para S–SS por ser o portal. |
 | LOC-008 Refúgio de Raiz-Dura | Grande Linha | B | Despertos (X-Men) | O Pacto do Sangue Mutável protege despertos de caçadores. |
-| LOC-009 Nuvem-de-Âmbar | Ilhas do Céu | A | Ki (Dragon Ball) | Templo de ki numa ilha de nuvem; o medo de pólvora continua. |
+| LOC-009 Nuvem-de-Âmbar | Ilhas do Céu | A | Energia Vital (Dragon Ball) | Templo de ki numa ilha de nuvem; o medo de pólvora continua. |
 | LOC-010 Bastilha de Escória | Novo Mundo | S | Caçadores (HxH) | Arena de respeito prático; fama falsa morre no primeiro combate. |
 | LOC-011 Oásis de Marfim | Mar do Oeste | C | Alquimia (FMA) | Alquimistas mantêm a cisterna e o código sagrado da água. |
 | LOC-012 Baía dos Cascos Mortos | Mar do Leste | D–C | Corsários | Fica igual: cemitério de navios e desconfiança de farda. |

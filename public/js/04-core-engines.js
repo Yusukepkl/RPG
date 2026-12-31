@@ -1484,7 +1484,7 @@ function fullRereadIntegration() {
 
   registerProvider({
     id: 'universal_powers',
-    label: 'Poderes Universais (Haki, Nen, Ki, Respiração)',
+    label: 'Poderes Universais (Haki, Aura, Energia Vital, Respiração)',
     shortLabel: 'Universais',
     domainType: 'Disciplinas de Vontade & Corpo',
     energySource: 'Vontade / Aura / Vitalidade',
@@ -1494,7 +1494,7 @@ function fullRereadIntegration() {
     filterBLabel: 'Rank',
     isBuiltIn: true,
     getRecords: () => (typeof UNIVERSAL_POWERS_4 !== 'undefined' && Array.isArray(UNIVERSAL_POWERS_4)) ? UNIVERSAL_POWERS_4 : [],
-    getFilterAOptions: () => ['Todos', 'Haki', 'Nen', 'Ki', 'Respiração'],
+    getFilterAOptions: () => ['Todos', 'Haki', 'Aura', 'Energia Vital', 'Respiração'],
     getFilterBOptions: () => ['Todos', 'Básico', 'Intermediário', 'Avançado', 'Mestre'],
     matchFilterA: (r, val) => val === 'Todos' || norm(r.system).includes(norm(val)),
     matchFilterB: (r, val) => val === 'Todos' || norm(r.rank).includes(norm(val)),

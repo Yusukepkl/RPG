@@ -71,7 +71,7 @@
 ## Corrente de Âncora com Eixo de Kairouseki
 **Ficha:** Relíquia · Rank S · Cidade das Águas e dos Estaleiros (Grande Linha)
 **Histórico:** Fundida por antigos armeiros da Marinha para segurar prisioneiros em navios-prisão, perdida numa tempestade e pescada por sucateiros.
-**Uso/Custo/Limite/Contra:** Desliga o poder de usuários de Fruta do Diabo enquanto há contato direto com o pino central; peso extremo que exige duas pessoas para manejar; não afeta Haki, chakra, mana nem outras afinidades; contramedida é quebrar os elos comuns de ferro longe do núcleo.
+**Uso/Custo/Limite/Contra:** Desliga o poder de usuários de Fruta do Diabo enquanto há contato direto com o pino central; peso extremo que exige duas pessoas para manejar; não afeta Haki, alento, mana nem outras afinidades; contramedida é quebrar os elos comuns de ferro longe do núcleo.
 **Falsificação:** Cópias pintam ferro comum de cinza fosco, mas ficam quentes no sol e não pesam como pedra do mar.
 **Quem procura:** A Marinha da Grande Linha e dois traficantes de armas do Novo Mundo.
 **Descrição:** "Uma corrente grossa de ferro escurecido ligada a um pino cinza-azulado frio ao toque. Mesmo sob sol forte, o metal central nunca esquenta."

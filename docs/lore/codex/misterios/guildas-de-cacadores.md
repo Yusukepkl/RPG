@@ -35,7 +35,7 @@ Segredos e enigmas regionais desta cultura. Respostas finais permanecem apenas n
 `mar: Grande Linha · cultura: Guildas de Caçadores (Hunter x Hunter) · coleção: CACADORES_MISTERIOS`
 **Pergunta:** Um voto quebrado pode ser refeito depois?
 **O que o público sabe:** Mestres jovens discutem se arrependimento apaga o custo da aura perdida.
-**Fonte:** hunterxhunter.fandom.com/wiki/Nen
+**Fonte:** hunterxhunter.fandom.com/wiki/Aura
 [mestre] **Verdade do autor:** Na regra do mundo, quebrar voto desliga a técnica e pede recomeço longo e humilde.
 
 ## CAC-MYS-06 — Por que o peso menor da balança mestra volta sempre úmido de sal?

@@ -314,7 +314,7 @@ Códex: `ANT-01`, `MYS-005`
 
 ## EB-034 — Ilha de Ferro Mística
 `mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 4 · tier: D · região: Mar do Leste · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: hostil · coleção: ALL_ISLANDS`
-**Autoridade:** Na ilha de ferro, o apostador do porto cobra a chave da arena, e o templo no alto fecha o portão de pedra quando o ki demais faz o sino esquentar.
+**Autoridade:** Na ilha de ferro, o apostador do porto cobra a chave da arena, e o templo no alto fecha o portão de pedra quando a Energia Vital demais faz o sino esquentar.
 **Conflito atual:** O torneio foi comprado por um bando de fora, e os discípulos ameaçam abandonar o ringue se o mestre não recuperar a chave da arena.
 **História:** A Ilha de Ferro Mística tem o chão escuro de minério e um templo no alto que parece enferrujado de longe. Enricou numa rota de metal que as cartas oficiais deixaram de desenhar. Peregrinos sobem a escada de pedra, e no porto as apostas correm mais alto que o sino do templo.
 **Boato:** Dizem que o sino do templo só toca quando um lutador de fora pisa a ilha com ki demais no corpo, e o bronze esquenta na mão.
@@ -3129,11 +3129,11 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Osvaldo Pena manda pel
 ## atlas-ilhota-do-casco-de-tartaruga — Ilhota do Casco de Tartaruga
 `mar: Mar do Leste · fonte: lore nova (atlas, fora do catálogo do jogo)`
 **Atlas (lore nova):**
-**Mar do Leste** · faixa E–C · tradição: Ilhas-Templo de Disciplina & Ki (Dragon Ball)  
+**Mar do Leste** · faixa E–C · tradição: Ilhas-Templo de Disciplina & Energia Vital (Dragon Ball)  
 
 **Aparência.** Um rochedo redondo de areia clara mal cabe vinte casas de palha, um trapiche curto e um pequeno pátio de pedra rachada pelo treino de pés descalços. A água em volta é tão limpa que dá pra contar os peixes antes de jogar a linha.
 
-**Poder dominante.** Ilhas-Templo de Disciplina & Ki (Dragon Ball — Ki). Pequenos eremitas e discípulos de artes marciais escolhem ilhotas isoladas do Mar do Leste pra treinar o corpo longe da política da Marinha e dos leilões de piratas.
+**Poder dominante.** Ilhas-Templo de Disciplina & Energia Vital (Dragon Ball — Energia Vital). Pequenos eremitas e discípulos de artes marciais escolhem ilhotas isoladas do Mar do Leste pra treinar o corpo longe da política da Marinha e dos leilões de piratas.
 
 **Quem manda.** Ninguém veste farda aqui; a palavra final é da velha dona da pensão de madeira e dos instrutores que mantêm o pátio aberto pra quem respeita as regras.
 
@@ -3143,7 +3143,7 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Osvaldo Pena manda pel
 2. **Chico Rede**, pescador de tarrafa. Quer consertar o barco antes da época da cavala. Segredo: vende peixe fresco todo domingo num banco de areia no meio do nada pra um velho que paga com moeda antiga.
 3. **Luana**, aprendiz de cozinha. Quer juntar dinheiro pra estudar em cidade grande e ver as engenhocas de cápsula da família rica do continente. Segredo: treina sozinha de madrugada copiando os golpes que vê no pátio e já rachou uma tábua com a palma.
 
-**Com poder.** **Ramiro Freitas (obra: Dragon Ball)** · Combatente/Lutador · Ki (estágio 2) · rank C. Ex-bandido de duna que hoje vive entre torneios e bicos de escolta; bate rápido e sente ki à distância, mas perde o foco quando confia demais na própria fama.
+**Com poder.** **Ramiro Freitas (obra: Dragon Ball)** · Combatente/Lutador · Energia Vital (estágio 2) · rank C. Ex-bandido de duna que hoje vive entre torneios e bicos de escolta; bate rápido e sente ki à distância, mas perde o foco quando confia demais na própria fama.
 
 **Conflito.** Um coletor de apostas de porto vizinho chegou querendo transformar o pátio num ringue fechado e tá ameaçando quebrar os barcos de pesca se os lutadores não entregarem a próxima luta. Recusar gera briga na areia; aceitar mancha o nome do templo e puxa olho grande de cartel.
 
@@ -3162,11 +3162,11 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Osvaldo Pena manda pel
 ## atlas-porto-do-sino-dourado — Porto do Sino Dourado
 `mar: Mar do Leste · fonte: lore nova (atlas, fora do catálogo do jogo)`
 **Atlas (lore nova):**
-**Mar do Leste** · faixa E–C · tradição: Ilhas-Templo de Disciplina & Ki (Dragon Ball)  
+**Mar do Leste** · faixa E–C · tradição: Ilhas-Templo de Disciplina & Energia Vital (Dragon Ball)  
 
 **Aparência.** Avenida larga de pedra batida liga o cais cheio de bandeirinhas a uma arena aberta onde o gongo de bronze ecoa até nos becos de trás. Em volta da praça cheira a espeto na brasa, suor de treino e tinta fresca de cartaz de campeonato.
 
-**Poder dominante.** Ilhas-Templo de Disciplina & Ki (Dragon Ball — Ki) junto da cultura comum de porto. O torneio anual de artes marciais puxa peregrinos, apostadores, inventores e curiosos de todo o Mar do Leste.
+**Poder dominante.** Ilhas-Templo de Disciplina & Energia Vital (Dragon Ball — Energia Vital) junto da cultura comum de porto. O torneio anual de artes marciais puxa peregrinos, apostadores, inventores e curiosos de todo o Mar do Leste.
 
 **Quem manda.** A Prefeitura do Porto administra a cidade de braço dado com a Comissão do Torneio; quem traz plateia dita o orçamento do mês.
 
@@ -3176,7 +3176,7 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Osvaldo Pena manda pel
 2. **Lídia Mesquita (obra: Dragon Ball)**, civil (inventora). Quer testar um radar de campo energético compacto sem a Marinha confiscar o protótipo. Segredo: está no porto rastreando uma assinatura estranha de energia que cruzou o Mar do Leste há quatro dias e sumiu perto do mar aberto.
 3. **Seu Osvaldo**, bilheteiro da arena. Quer aposentar sem dever nada pros agiotas do cais. Segredo: vende vinte entradas falsas por noite pra pagar o remédio do neto.
 
-**Com poder.** **Débora Balbino (obra: Dragon Ball)** · Combatente/Lutador · Ki (estágio 2) · rank C. Patrulha os becos do porto por conta própria e já consegue erguer o corpo do chão por poucos segundos; não tolera trapaça nem pirata folgado.
+**Com poder.** **Débora Balbino (obra: Dragon Ball)** · Combatente/Lutador · Energia Vital (estágio 2) · rank C. Patrulha os becos do porto por conta própria e já consegue erguer o corpo do chão por poucos segundos; não tolera trapaça nem pirata folgado.
 
 **Conflito.** Uma quadrilha de apostadores comprou metade dos juízes do torneio e sequestrou o ferreiro que conserta os sinos pra atrasar a abertura enquanto limpa o cofre das apostas. Entrar na briga chama atenção da prefeitura e da Débora Balbino; lucrar por fora queima a reputação no porto.
 
@@ -3232,7 +3232,7 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Osvaldo Pena manda pel
 
 **Aparência.** Escadarias de pedra escura sobem entre pinheiros tortos até um pequeno cemitério de afogados cheio de lanternas de papel que nunca apagam de noite. Na beira da água, uma rua só de lojas apertadas vende incenso, faca de filetar e quinquilharia trazida pela maré.
 
-**Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Reiatsu) em presença discreta de exílio. Marinheiros do Mar do Leste trazem pra cá os pertences de quem morreu no mar, e um pequeno mosteiro de espada guarda o cemitério pra que a dor acumulada não vire praga.
+**Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Pressão Espiritual) em presença discreta de exílio. Marinheiros do Mar do Leste trazem pra cá os pertences de quem morreu no mar, e um pequeno mosteiro de espada guarda o cemitério pra que a dor acumulada não vire praga.
 
 **Quem manda.** O Mestre do Dojô da Colina cuida dos funerais e da paz das ruas, enquanto um juiz mercante registra heranças de barcos perdidos.
 
@@ -3242,7 +3242,7 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Osvaldo Pena manda pel
 2. **Mara**, dona da casa de chá do cais. Quer receber notícia do marido que embarcou num navio mercante pra Grande Linha. Segredo: deixa comida na porta dos fundos toda noite pro dono esquisito da loja de quinquilharias no fim do beco.
 3. **Jonas**, escrevente do cartório naval. Quer ser transferido pra um porto maior onde não chova toda semana. Segredo: rasgou a folha de registro de um navio naufragado a pedido de um oficial que pagou em prata.
 
-**Com poder.** **Tatsuo Hori** · Combatente/Espadachim · Reiatsu (estágio 2, lâmina selada e kidō de ligação) · rank C. Discípulo veterano do pequeno dojô local; a vela apaga quando ele desembainha, mas ainda não ouviu o nome verdadeiro da própria lâmina.
+**Com poder.** **Tatsuo Hori** · Combatente/Espadachim · Pressão Espiritual (estágio 2, lâmina selada e kidō de ligação) · rank C. Discípulo veterano do pequeno dojô local; a vela apaga quando ele desembainha, mas ainda não ouviu o nome verdadeiro da própria lâmina.
 
 **Conflito.** Ladrões de túmulo invadiram o cemitério de afogados pra roubar espadas antigas e, desde então, marinheiros que dormem no cais acordam sem ar e com frio nos ossos. Recuperar as lâminas exige entrar na névoa de madrugada; ignorar paralisa o porto inteiro em três dias.
 
@@ -3265,7 +3265,7 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Osvaldo Pena manda pel
 
 **Aparência.** Três trapiches de madeira preta avançam sobre um mar raso onde barcos de bandeira raspada atracam lado a lado com correios oficiais. Um mural de tábuas no meio do mercado troca de cartazes toda manhã, entre cheiro de couro molhado, cerveja quente e fumaça de forja barata.
 
-**Poder dominante.** Guildas de Caçadores & Contratos (Hunter x Hunter — Nen inicial) misturada ao cotidiano dos Corsários. Funciona como entreposto neutro de recompensas miúdas do Mar do Leste, onde a licença de caçador abre porta sem perguntar de onde o navio veio.
+**Poder dominante.** Guildas de Caçadores & Contratos (Hunter x Hunter — Aura inicial) misturada ao cotidiano dos Corsários. Funciona como entreposto neutro de recompensas miúdas do Mar do Leste, onde a licença de caçador abre porta sem perguntar de onde o navio veio.
 
 **Quem manda.** O Escrivão da Balança administra o mural e a casa de câmbio; briga dentro do salão cancela o contrato e custa o dobro em multa.
 
@@ -3275,7 +3275,7 @@ Chapéu de Palha: Marco 3 (o mordomo pirata). Antes dele, Osvaldo Pena manda pel
 2. **Sônia**, estalajadeira. Quer manter a estalagem sem vidro quebrado por pelo menos um mês inteiro. Segredo: guarda uma caixa trancada de um pirata que morreu devendo três diárias e nunca abriu por medo do que bate lá dentro.
 3. **Davi**, ferreiro de corrente e âncora. Quer comprar carvão melhor que o lixo úmido que chega nos cargueiros. Segredo: forja algemas com pino falso pra quem paga por fora.
 
-**Com poder.** **Rui Galvão** · Especialista/Caçador de Recompensas · Nen (estágio 2, Ten/Zetsu/Ren e Gyo — Reforço) · rank C. Caçador licenciado de início de carreira; fecha a aura pra seguir alvo no mercado e só pega contrato que paga em prata limpa.
+**Com poder.** **Rui Galvão** · Especialista/Caçador de Recompensas · Aura (estágio 2, Ten/Zetsu/Ren e Gyo — Reforço) · rank C. Caçador licenciado de início de carreira; fecha a aura pra seguir alvo no mercado e só pega contrato que paga em prata limpa.
 
 **Conflito.** Dois bandos rivais apareceram no mesmo dia pra cobrar a mesma recompensa de um desertor da Marinha trancado no porão da estalagem. Entregar o homem rende berries rápido mas cria inimigo imediato; tirar ele vivo da ilha quebra a neutralidade da Balança e fecha o câmbio pro navio.
 

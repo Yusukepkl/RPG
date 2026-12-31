@@ -115,12 +115,12 @@ const ACTIONS = [
   ['poder: migração de save antigo (afinidade e fruta em texto)', () => {
     // Preparo do save antigo dentro de uma transação, para não contar como vazamento.
     W.UVP_TRANSACTION_ENGINE.run({ name: 'teste: save antigo', engines: ['TEST'], persist: false, execute: () => {
-      vm.runInContext(`state.captainCanon = state.captainCanon || {}; delete state.captainCanon.powerSheet; state.captainCanon.affinity = 'Ki'; state.captainCanon.chosenArc1Fruit = 'Logia — Mera Mera no Mi (fogo)';`, sb);
+      vm.runInContext(`state.captainCanon = state.captainCanon || {}; delete state.captainCanon.powerSheet; state.captainCanon.affinity = 'Energia Vital'; state.captainCanon.chosenArc1Fruit = 'Logia — Mera Mera no Mi (fogo)';`, sb);
       return true;
     } });
     return W.UVP_POWER_ENGINE.getPowerSheet();
   }],
-  ['poder: criar ficha (Ki + Logia)', () => W.UVP_POWER_ENGINE.setupPowerSheet({ affinityId: 'ki', fruit: 'Logia — Mera Mera no Mi (fogo)' })],
+  ['poder: criar ficha (Energia Vital + Logia)', () => W.UVP_POWER_ENGINE.setupPowerSheet({ affinityId: 'ki', fruit: 'Logia — Mera Mera no Mi (fogo)' })],
   ['poder: técnica fora do combate', () => W.UVP_POWER_ENGINE.useTechnique('KIX-02')],
   ['poder: treino', () => W.UVP_POWER_ENGINE.trainSystem('ki', 'Teste')],
   ['poder: turno de combate com técnica', () => W.UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', powerTechniqueId: 'KIX-02' })],

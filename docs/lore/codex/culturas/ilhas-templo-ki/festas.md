@@ -1,4 +1,4 @@
-# Festas e Costumes: Ilhas-Templo de Disciplina & Ki
+# Festas e Costumes: Ilhas-Templo de Disciplina & Energia Vital
 
 ## Resumo
 - Reúne duas festas, um costume de despedida, um rito de comida e uma superstição de mar das ilhas de disciplina.

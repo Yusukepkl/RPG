@@ -80,7 +80,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Aparência:** Serpente longa feita de vértebras claras deslizando entre pedras negras ao lado de um elmo pequeno para escala.
 **Fonte:** adaptacao/dojos-lamina-espiritual
 
-## DOJ-BST-aguia-de-reiatsu — Águia da Muralha Branca
+## DOJ-BST-aguia-de-pressão espiritual — Águia da Muralha Branca
 `mar: Grande Linha · bioma: montanha · tier: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_BESTIARIO`
 **Rumor:** Vigia as nuvens sobre Seireitei com grito agudo avisando embarcações.
 **Lore confirmada:** Ave veloz que suporta rajadas espirituais suaves sem perder rumo.

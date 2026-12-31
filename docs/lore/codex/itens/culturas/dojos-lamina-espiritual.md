@@ -79,7 +79,7 @@
 ## DOJ-ITM-01 — Lâmina Branca de Novato
 `original: sim · tipo: arma · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha da Forja Silenciosa
 **Quem usa:** Recém-chegados aos dojôs de costa.
 **Feito por:** Ferreiros silenciosos
@@ -92,7 +92,7 @@
 ## DOJ-ITM-02 — Bengala Oca de Madeira Clara
 `tipo: arma · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Porto de Karakura Velha
 **Quem usa:** Oficiais disfarçados.
 **Feito por:** Oficina independente
@@ -105,7 +105,7 @@
 ## DOJ-ITM-03 — Tabardo de Cal do Comando
 `original: sim · tipo: comum · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** comum
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Seireitei (Ilha da Muralha)
 **Quem usa:** Comandantes de divisão e chefes de cais aliado.
 **Feito por:** Alfaiates da muralha
@@ -118,7 +118,7 @@
 ## DOJ-ITM-04 — Broche de Cinco Espigões
 `original: sim · tipo: ferramenta · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Santuário de Wahrwelt
 **Quem usa:** Atiradores da ordem do arco.
 **Feito por:** Ourives da muralha alta
@@ -131,7 +131,7 @@
 ## DOJ-ITM-05 — Lanterna de Papel Oleado Branco
 `tipo: ferramenta · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha das Lanternas Molhadas
 **Quem usa:** Moradores de Rukongai.
 **Feito por:** Artesãos locais
@@ -144,7 +144,7 @@
 ## DOJ-ITM-06 — Pedra de Amolar da Forja
 `tipo: ferramenta · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha da Forja Silenciosa
 **Quem usa:** Espadachins e ferreiros.
 **Feito por:** Ferreiros antigos
@@ -157,7 +157,7 @@
 ## DOJ-ITM-07 — Chá Verde de Folha Seca
 `tipo: consumivel · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Mosteiro da Geada de Verão
 **Quem usa:** Discípulos e viajantes.
 **Feito por:** Monges do mosteiro
@@ -170,7 +170,7 @@
 ## DOJ-ITM-08 — Unguento da Quarta Enfermaria
 `tipo: consumivel · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Baía da Quarta Enfermaria
 **Quem usa:** Oficiais e marinheiros.
 **Feito por:** Médicos da Quarta Divisão
@@ -183,7 +183,7 @@
 ## DOJ-ITM-09 — Sandálias de Palha Trançada
 `tipo: comum · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** comum
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Distrito de Rukongai Leste
 **Quem usa:** Aprendizes e civis.
 **Feito por:** Artesãos de bairro
@@ -196,7 +196,7 @@
 ## DOJ-ITM-10 — Sino Pequeno de Cinza
 `tipo: reliquia · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** reliquia
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Rocha do Sino de Cinza
 **Quem usa:** Guias funerários.
 **Feito por:** Origem antiga
@@ -209,12 +209,12 @@
 ## DOJ-ITM-11 — Pergaminho de Versos de Bakudō
 `tipo: ferramenta · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Seireitei (Ilha da Muralha)
 **Quem usa:** Alunos das divisões.
 **Feito por:** Arquivistas de Kidō
 **Efeito:** Ajuda aprendizes a memorizar encantamentos de ligação sem errar a cadência.
-**Custo e limite:** Inútil para quem nunca treinou controle de Reiatsu.
+**Custo e limite:** Inútil para quem nunca treinou controle de Pressão Espiritual.
 **Falsificação:** Cópia de feira traz caracteres tortos e tinta borrada.
 **Aparência:** Rolo fino de papel creme preso por fita escura trazendo traços limpos em tinta preta.
 **Fonte:** adaptacao/dojos-lamina-espiritual
@@ -222,7 +222,7 @@
 ## DOJ-ITM-12 — Máscara Quebrada das Dunas
 `tipo: reliquia · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** reliquia
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Dunas Brancas de Hueco
 **Quem usa:** Colecionadores e caçadores.
 **Feito por:** Origem desconhecida
@@ -235,7 +235,7 @@
 ## DOJ-ITM-13 — Leme de Pinho Sagrado
 `tipo: peca_navio · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Fortaleza das Mil Pétalas
 **Quem usa:** Barcos de patrulha.
 **Feito por:** Carpinteiros nobres
@@ -248,7 +248,7 @@
 ## DOJ-ITM-14 — Sino de Proa Antimareia
 `tipo: peca_navio · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Cais dos Afogados Brancos
 **Quem usa:** Escunas e patrulhas.
 **Feito por:** Ferreiros costeiros
@@ -261,7 +261,7 @@
 ## DOJ-ITM-15 — Poção de Recuperação da Lagoa
 `tipo: consumivel · sistema: reiatsu · rank: S · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Templo da Lagoa de Sangue
 **Quem usa:** Capitães de topo.
 **Feito por:** Curandeiros da Lagoa
@@ -274,7 +274,7 @@
 ## DOJ-ITM-16 — Faixa Branca de Treino Pesado
 `tipo: comum · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** comum
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha das Chamas de Yamamoto
 **Quem usa:** Soldados e tenentes.
 **Feito por:** Oficina da Primeira Divisão
@@ -287,7 +287,7 @@
 ## DOJ-ITM-17 — Faca Curta de Resgate
 `tipo: arma · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Porto de Karakura Velha
 **Quem usa:** Oficina dos Pertences Velhos e marujos.
 **Feito por:** Oficina de cais
@@ -300,7 +300,7 @@
 ## DOJ-ITM-18 — Anel Antigo de Madeira Negra
 `tipo: artefato · sistema: reiatsu · rank: S · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** artefato
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Muken das Profundezas
 **Quem usa:** Guardas veteranos.
 **Feito por:** Origem selada
@@ -313,7 +313,7 @@
 ## DOJ-ITM-19 — Ponteira de Bambu Lascado
 `original: sim · tipo: arma · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Distrito de Rukongai Leste
 **Quem usa:** Aprendizes sem aço e vigias de horta em cais pobre.
 **Feito por:** Tanoeiros e cortadores de bambu da encosta leste
@@ -326,7 +326,7 @@
 ## DOJ-ITM-20 — Calço de Cedro para Fole
 `original: sim · tipo: ferramenta · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha da Forja Silenciosa
 **Quem usa:** Ajudantes de forja fria como Taro Yoshida e ferreiros de barco.
 **Feito por:** Carpinteiros de oficina anexa às forjas do norte
@@ -339,7 +339,7 @@
 ## DOJ-ITM-21 — Broche de Cortiça com Nó Ruivo
 `original: sim · tipo: acessorio · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha das Lanternas Molhadas
 **Quem usa:** Remadores noturnos, crianças de cais e escoltas de barcaça leve.
 **Feito por:** Tecelãs de lanterna vizinhas à banca de Shinji Matsuda
@@ -352,7 +352,7 @@
 ## DOJ-ITM-22 — Caldo Salgado de Nabo Seco
 `original: sim · tipo: consumivel · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Distrito de Rukongai Leste
 **Quem usa:** Pescadores de madrugada e aprendizes famintos depois da faxina do dojô.
 **Feito por:** Cozinhas coletivas das vielas próximas ao trapiche
@@ -365,7 +365,7 @@
 ## DOJ-ITM-23 — Vela de Sebo e Musgo Raso
 `original: sim · tipo: ferramenta · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha das Lanternas Molhadas
 **Quem usa:** Barqueiros de canal e moradores que atravessam a garoa antes do amanhecer.
 **Feito por:** Oficina de ceras e pavios do beco das redes
@@ -378,7 +378,7 @@
 ## DOJ-ITM-24 — Moitão de Corda Encerada
 `original: sim · tipo: peca_navio · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Porto de Karakura Velha
 **Quem usa:** Escunas de pesca e pequenos botes de recado entre docas.
 **Feito por:** Cordoeiros velhos do cais de carga leve
@@ -391,7 +391,7 @@
 ## DOJ-ITM-25 — Braçadeira de Lona Costurada
 `original: sim · tipo: defesa · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** defesa
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Distrito de Rukongai Leste
 **Quem usa:** Estivadores de lenha e novatos nos primeiros treinos de esgrima de madeira.
 **Feito por:** Sapateiros e remendeiros das bancas de beco
@@ -404,7 +404,7 @@
 ## DOJ-ITM-26 — Bolo de Arroz com Cinza Fina
 `original: sim · tipo: consumivel · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha das Lanternas Molhadas
 **Quem usa:** Remadores que atravessam neblina baixa e vigias de trapiche em turno comprido.
 **Feito por:** Cozinheiras do mercado de maré baixa
@@ -417,7 +417,7 @@
 ## DOJ-ITM-27 — Fivela de Latão dos Pertences
 `original: sim · tipo: acessorio · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Porto de Karakura Velha
 **Quem usa:** Mensageiros discretos e membros iniciantes da Oficina dos Pertences Velhos.
 **Feito por:** Funileiros do porão atrás da rua dos armazéns
@@ -430,7 +430,7 @@
 ## DOJ-ITM-28 — Foice Curta de Alga e Cabo
 `original: sim · tipo: arma · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Distrito de Rukongai Leste
 **Quem usa:** Marisqueiros, vigias de dique e gente obrigada a se virar contra bandoleiro de praia.
 **Feito por:** Ferreiros ambulantes que recolhem sobra de ferro de casco
@@ -443,7 +443,7 @@
 ## DOJ-ITM-29 — Pente de Osso de Bacalhau
 `original: sim · tipo: ferramenta · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Cais dos Afogados Brancos
 **Quem usa:** Alisadores de corda, tecelãs de fita e gente de rito funerário marítimo.
 **Feito por:** Entalhadores de espinha nos galpões de secagem
@@ -456,7 +456,7 @@
 ## DOJ-ITM-30 — Unguento de Raiz Amarga
 `original: sim · tipo: consumivel · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Porto de Karakura Velha
 **Quem usa:** Estivadores, carregadores de caixote e brigões de cais no fim da noite.
 **Feito por:** Boticários miúdos das quitandas do fundo do porto
@@ -469,7 +469,7 @@
 ## DOJ-ITM-31 — Tranca de Proa em Ferro Batido
 `original: sim · tipo: peca_navio · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Cais dos Afogados Brancos
 **Quem usa:** Botes funerários como os de Genji Watanabe e chalupas de patrulha curta.
 **Feito por:** Ferreiros de âncora junto às pontes de névoa
@@ -482,7 +482,7 @@
 ## DOJ-ITM-32 — Cota de Couro Cru e Sarja
 `original: sim · tipo: defesa · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** defesa
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha da Forja Silenciosa
 **Quem usa:** Vigilantes de píer, aprendizes de ferreiro e escoltas de carroça de sal.
 **Feito por:** Seleiros da vila alta próxima às pedras frias
@@ -495,7 +495,7 @@
 ## DOJ-ITM-33 — Pequeno Selo de Barro Rachado
 `original: sim · tipo: reliquia · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** reliquia
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Distrito de Rukongai Leste
 **Quem usa:** Velhos do bairro, arquivistas de rua e famílias que guardam lembrança de parente afogado.
 **Feito por:** Oleiros antigos antes da primeira muralha seca de pedra
@@ -508,7 +508,7 @@
 ## DOJ-ITM-34 — Taco Curto de Madeira Pesada
 `original: sim · tipo: arma · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Porto de Karakura Velha
 **Quem usa:** Guardas de armazém, batedores de cais e membros dos Remadores da Cara Partida em serviço civil.
 **Feito por:** Torneiros de estaleiro aproveitando sobra de quilha velha
@@ -521,7 +521,7 @@
 ## DOJ-ITM-35 — Tinteiro de Cobre Anti-Maresia
 `original: sim · tipo: ferramenta · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Porto de Karakura Velha
 **Quem usa:** Escrivães de cais, mestres de talismã caseiro e despachantes de barcaça.
 **Feito por:** Artífices de bronze do bairro baixo
@@ -534,7 +534,7 @@
 ## DOJ-ITM-36 — Aro de Ferro para Chave Antiga
 `original: sim · tipo: artefato · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** artefato
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Porto de Karakura Velha
 **Quem usa:** Praticantes do Vínculo de Talismã Caseiro ligados à Oficina dos Pertences Velhos.
 **Feito por:** Serralheiros aposentados que guardam sobra de ferro de cofre
@@ -547,7 +547,7 @@
 ## DOJ-ITM-37 — Sino de Pulso em Estanho Fosco
 `original: sim · tipo: acessorio · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Cais dos Afogados Brancos
 **Quem usa:** Guias de névoa, batedores noturnos e vigias de trapiche isolado.
 **Feito por:** Fundidores das capelas costeiras de passagem
@@ -560,7 +560,7 @@
 ## DOJ-ITM-38 — Pino de Bronze com Furo de Sal
 `original: sim · tipo: artefato · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** artefato
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha da Forja Silenciosa
 **Quem usa:** Espadachins da Esgrima de Fio Acordado que viajam por rotas muito úmidas.
 **Feito por:** Ferreiros discípulos de Renji Sato no norte frio
@@ -573,7 +573,7 @@
 ## DOJ-ITM-39 — Saca-Rolha de Osso Polido
 `original: sim · tipo: ferramenta · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Distrito de Rukongai Leste
 **Quem usa:** Boticários miúdos, vendedores de chá e marinheiros encarregados da despensa.
 **Feito por:** Entalhadores de sobras nas feiras do fim de tarde
@@ -586,7 +586,7 @@
 ## DOJ-ITM-40 — Gorro de Lã Cinza de Vigília
 `original: sim · tipo: acessorio · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha das Lanternas Molhadas
 **Quem usa:** Pescadores de noite fria, vigias de píer e aprendizes como Ayumi Kato quando venta forte.
 **Feito por:** Fiandeiras velhas da ruela acima da praia de cascalho
@@ -599,7 +599,7 @@
 ## DOJ-ITM-41 — Escudo de Ripa de Caixote
 `original: sim · tipo: defesa · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** defesa
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Porto de Karakura Velha
 **Quem usa:** Novatos em briga de rua, estivadores teimosos e jovens que ainda não têm dinheiro pra chapa de ferro.
 **Feito por:** Improviso de carpinteiros de trapiche com resto de embarque
@@ -612,7 +612,7 @@
 ## DOJ-ITM-42 — Pastilha de Gengibre e Sal Marinho
 `original: sim · tipo: consumivel · sistema: reiatsu · rank: E · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha das Lanternas Molhadas
 **Quem usa:** Cantores de aviso na proa, recitadores cansados e tripulantes com garganta rasgada pela névoa fria.
 **Feito por:** Vendedores de banca perto da casa de secagem de flores
@@ -625,7 +625,7 @@
 ## DOJ-ITM-43 — Bainha de Cedro com Dreno
 `original: sim · tipo: ferramenta · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha da Forja Silenciosa
 **Quem usa:** Escoltas de barcaça costeira e praticantes que carregam aço bom debaixo de chuva contínua.
 **Feito por:** Bainheiros da vila baixa ligados às oficinas de têmpera fria
@@ -638,7 +638,7 @@
 ## DOJ-ITM-44 — Lança Curta de Pátio Raso
 `original: sim · tipo: arma · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha da Forja Silenciosa
 **Quem usa:** Guardiões de doca, rondas de ponte estreita e instrutores de primeira linha nos pátios do norte.
 **Feito por:** Forjas aprendizes supervisionadas pelos mestres antigos
@@ -651,7 +651,7 @@
 ## DOJ-ITM-45 — Capa Impermeável de Piche Fino
 `original: sim · tipo: defesa · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** defesa
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Cais dos Afogados Brancos
 **Quem usa:** Barqueiros de travessia longa, vigias de sino e mensageiros de neblina espessa.
 **Feito por:** Costureiras das cabanas de breu atrás da doca morta
@@ -664,7 +664,7 @@
 ## DOJ-ITM-46 — Infusão Torrada de Pinho Seco
 `original: sim · tipo: consumivel · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Cais dos Afogados Brancos
 **Quem usa:** Vigias que dormem pouco no inverno e tripulantes recém-chegados de águas muito geladas.
 **Feito por:** Erveiros de encosta que abastecem as pousadas do cais
@@ -677,7 +677,7 @@
 ## DOJ-ITM-47 — Ganchorra de Prumo para Névoa
 `original: sim · tipo: peca_navio · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Cais dos Afogados Brancos
 **Quem usa:** Chalupas de busca costeira e barqueiros que entram em banco raso sem enxergar o fundo.
 **Feito por:** Fundidores de chumbo das docas cinzentas
@@ -690,7 +690,7 @@
 ## DOJ-ITM-48 — Aljava de Lona com Tala de Junco
 `original: sim · tipo: acessorio · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Santuário de Wahrwelt
 **Quem usa:** Atiradores de base da Fraternidade da Flecha de Sal e batedores de linha fria.
 **Feito por:** Seleiros rígidos da ala externa do santuário
@@ -703,7 +703,7 @@
 ## DOJ-ITM-49 — Punhal de Guarda Estreita
 `original: sim · tipo: arma · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha da Forja Silenciosa
 **Quem usa:** Batedores de corredor, mensageiros de clã e oficiais que desejam reserva discreta na cinta.
 **Feito por:** Ferreiros especialistas em lâminas curtas do beco da água fria
@@ -716,7 +716,7 @@
 ## DOJ-ITM-50 — Emplastro de Cânfora da Enfermaria
 `original: sim · tipo: consumivel · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Baía da Quarta Enfermaria
 **Quem usa:** Marinheiros feridos de raspão, alunos da enfermaria e auxiliares como Sae Inoue em dia cheio.
 **Feito por:** Boticários e aprendizes da baía de cura sob ordem de Fumiyo Tamura
@@ -729,7 +729,7 @@
 ## DOJ-ITM-51 — Grevas de Chapa Martelada
 `original: sim · tipo: defesa · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** defesa
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Seireitei (Ilha da Muralha)
 **Quem usa:** Guardas de portão externo, rondas de rampa e novatos das Treze Lanternas da Muralha.
 **Feito por:** Armoreiros de quartel responsáveis pela escolta das docas
@@ -742,7 +742,7 @@
 ## DOJ-ITM-52 — Catavento de Latão com Agulha Fria
 `original: sim · tipo: peca_navio · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Garganta Entre Mares (Corredor Negro)
 **Quem usa:** Navios correio e escoltas que cruzam correntes traiçoeiras de ar parado na passagem escura.
 **Feito por:** Relojoeiros e fundidores que atendem o posto avançado do corredor
@@ -755,7 +755,7 @@
 ## DOJ-ITM-53 — Naginata de Haste Desmontável
 `original: sim · tipo: arma · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Seireitei (Ilha da Muralha)
 **Quem usa:** Vigias de corredor largo e oficiais de guarda das pontes internas.
 **Feito por:** Mestres de arma longa ligados ao depósito da muralha
@@ -768,7 +768,7 @@
 ## DOJ-ITM-54 — Arco Recurvo de Chifre e Resina
 `original: sim · tipo: arma · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Santuário de Wahrwelt
 **Quem usa:** Arqueiros treinados da Fraternidade da Flecha de Sal e discípulos de Makoto Sano.
 **Feito por:** Mestres fazedores de arco da encosta gelada abaixo do santuário
@@ -781,7 +781,7 @@
 ## DOJ-ITM-55 — Pincel de Crina com Virola Negra
 `original: sim · tipo: ferramenta · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Seireitei (Ilha da Muralha)
 **Quem usa:** Escrivães de divisão e alunos dedicados aos Versos de Barreira e Estalo.
 **Feito por:** Artífices de caligrafia do pátio silencioso atrás da biblioteca
@@ -794,7 +794,7 @@
 ## DOJ-ITM-56 — Talismã de Papel Costurado a Cobre
 `original: sim · tipo: artefato · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** artefato
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Mosteiro da Geada de Verão
 **Quem usa:** Monges de guarda e praticantes de Versos de Barreira e Estalo em vigília costeira.
 **Feito por:** Copistas idosos que secam o papel ao vento frio da varanda
@@ -807,7 +807,7 @@
 ## DOJ-ITM-57 — Frasco de Sal Cristalizado de Oração
 `original: sim · tipo: artefato · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** artefato
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Santuário de Wahrwelt
 **Quem usa:** Batedores da Fraternidade da Flecha de Sal e devotos da vigília noturna.
 **Feito por:** Diáconos de pedra que recolhem sal puro nas cavernas altas de inverno
@@ -820,7 +820,7 @@
 ## DOJ-ITM-58 — Tábua de Juramento do Cais Gelado
 `original: sim · tipo: reliquia · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** reliquia
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Cais dos Afogados Brancos
 **Quem usa:** Antigos juízes de praia, famílias tradicionais de barqueiros e negociadores de trégua.
 **Feito por:** Carpinteiros de capela que gravam nomes perdidos no inverno do norte
@@ -833,7 +833,7 @@
 ## DOJ-ITM-59 — Bigorna Portátil de Sola Chata
 `original: sim · tipo: ferramenta · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha da Forja Silenciosa
 **Quem usa:** Armeiros de bordo, consertadores de arpão e aprendizes que viajam em escuna leve.
 **Feito por:** Fundidores das encostas frias ao sul da oficina central
@@ -846,7 +846,7 @@
 ## DOJ-ITM-60 — Luva Curta de Lona e Cobre
 `original: sim · tipo: defesa · sistema: reiatsu · rank: D · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** defesa
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Distrito de Rukongai Leste
 **Quem usa:** Carregadores de ferro velho, foguistas de cozinha e novatos da Oficina dos Pertences Velhos.
 **Feito por:** Costureiros e funileiros do beco perto dos galpões de carga
@@ -859,7 +859,7 @@
 ## DOJ-ITM-61 — Espelho de Proa em Lata Polida
 `original: sim · tipo: peca_navio · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Porto de Karakura Velha
 **Quem usa:** Escunas mercantes e patrulhas costeiras que precisam piscar aviso de longe em neblina baixa.
 **Feito por:** Funileiros especializados em farol portátil do cais oeste
@@ -872,7 +872,7 @@
 ## DOJ-ITM-62 — Xarope Escuro de Flor da Geada
 `original: sim · tipo: consumivel · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Mosteiro da Geada de Verão
 **Quem usa:** Recitadores de verso roucos, guardas de noite fria e viajantes com tosse seca de neblina.
 **Feito por:** Monges boticários sob supervisão da cozinha de Hanae Kimura
@@ -885,7 +885,7 @@
 ## DOJ-ITM-63 — Adaga de Osso de Rocha Seca
 `original: sim · tipo: arma · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha da Forja Silenciosa
 **Quem usa:** Batedores discretos, pescadores de águas ruins e guardas de depósito fechado.
 **Feito por:** Mestres lapidários e ferreiros de liga fria do norte
@@ -898,7 +898,7 @@
 ## DOJ-ITM-64 — Faixa de Tornozelo com Peso Frio
 `original: sim · tipo: acessorio · sistema: reiatsu · rank: C · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Mosteiro da Geada de Verão
 **Quem usa:** Praticantes do Trote de Salto Curto em treino diário de pátio inclinado.
 **Feito por:** Costureiros disciplinados da ala baixa do mosteiro
@@ -911,7 +911,7 @@
 ## DOJ-ITM-65 — Tizona de Cabo Torcido
 `original: sim · tipo: arma · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Fortaleza das Mil Pétalas e da Arena de Ferro
 **Quem usa:** Duelistas da arena aberta e escoltas de casa nobre que preferem estocada rápida.
 **Feito por:** Espadeiros da vila fortificada perto do cais de pedra
@@ -924,7 +924,7 @@
 ## DOJ-ITM-66 — Escudo Redondo de Aro Azul
 `original: sim · tipo: defesa · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** defesa
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Seireitei (Ilha da Muralha)
 **Quem usa:** Oficiais de rampa e guardas das Treze Lanternas da Muralha encarregados de segurar corredor.
 **Feito por:** Ferraria de serviço ligada ao primeiro portão interno
@@ -937,7 +937,7 @@
 ## DOJ-ITM-67 — Tubo de Latão para Pergaminho Úmido
 `original: sim · tipo: ferramenta · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Seireitei (Ilha da Muralha)
 **Quem usa:** Mensageiros rápidos entre divisões e arquivistas que precisam mandar folha de verso por mar aberto.
 **Feito por:** Oficina de lacres e correios perto do cais de pedra branca
@@ -950,7 +950,7 @@
 ## DOJ-ITM-68 — Mastro Auxiliar de Cedro Curto
 `original: sim · tipo: peca_navio · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Garganta Entre Mares (Corredor Negro)
 **Quem usa:** Barcos de reconhecimento e escunas pequenas que precisam escapar rápido de calmaria presa entre paredões.
 **Feito por:** Carpinteiros de emergência do porto de abrigo na entrada do corredor
@@ -963,7 +963,7 @@
 ## DOJ-ITM-69 — Sais de Cheiro do Mosteiro Alto
 `original: sim · tipo: consumivel · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Mosteiro da Geada de Verão
 **Quem usa:** Guardiões de enfermaria, duelistas e companheiros de convés que enfrentam tontura por pressão espiritual densa.
 **Feito por:** Monges que destilam resina fria de montanha e casca de cítrico amargo
@@ -976,7 +976,7 @@
 ## DOJ-ITM-70 — Lenço de Seda com Borda de Salitre
 `original: sim · tipo: acessorio · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Fortaleza das Mil Pétalas e da Arena de Ferro
 **Quem usa:** Emissários nobres, mensageiros discretos e capitães de arena atentos ao protocolo de paz.
 **Feito por:** Tecelãs antigas que trabalham no pátio interior da fortaleza
@@ -989,7 +989,7 @@
 ## DOJ-ITM-71 — Bainha Lacrada de Carvalho Cinzento
 `original: sim · tipo: ferramenta · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Cemitério de Sokkyoku
 **Quem usa:** Guardas de pátio silencioso e viajantes que precisam ocultar uma espada inquieta em cidade fechada.
 **Feito por:** Marceneiros velhos encarregados das urnas e arcas do cemitério
@@ -1002,7 +1002,7 @@
 ## DOJ-ITM-72 — Sinete de Ferro do Quarto Portão
 `original: sim · tipo: reliquia · sistema: reiatsu · rank: B · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** reliquia
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Seireitei (Ilha da Muralha)
 **Quem usa:** Arquivistas aposentados, emissários de passagem e colecionadores de documento antigo de porto.
 **Feito por:** A antiga fundição de selos das Treze Lanternas da Muralha
@@ -1015,7 +1015,7 @@
 ## DOJ-ITM-73 — Espada Curva de Fio Serrano
 `original: sim · tipo: arma · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Fortaleza das Mil Pétalas e da Arena de Ferro
 **Quem usa:** Espadachins veteranos da arena e combatentes experientes da Esgrima de Fio Acordado.
 **Feito por:** Mestre ferreiro de alta têmpera do lado leste da fortaleza
@@ -1028,7 +1028,7 @@
 ## DOJ-ITM-74 — Machado de Costado das Dunas
 `original: sim · tipo: arma · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Dunas Brancas de Hueco
 **Quem usa:** Duelistas pesados da Corte do Salitre Seco e caçadores que rondam as fendas secas de areia branca.
 **Feito por:** Armeiros nômades que reaproveitam ferro grosso de casco encalhado
@@ -1041,7 +1041,7 @@
 ## DOJ-ITM-75 — Peitoral de Malha de Sal e Ferro
 `original: sim · tipo: defesa · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** defesa
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Santuário de Wahrwelt
 **Quem usa:** Oficiais de frente da Fraternidade da Flecha de Sal e comandantes de patrulha do norte.
 **Feito por:** Ferreiros e ourives reclusos do subsolo de pedra branca
@@ -1054,7 +1054,7 @@
 ## DOJ-ITM-76 — Timão de Carvalho Escuro e Prata
 `original: sim · tipo: peca_navio · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Fortaleza das Mil Pétalas e da Arena de Ferro
 **Quem usa:** Escunas rápidas de guerra e barcos de mensageiro de casa nobre que enfrentam mar grosso.
 **Feito por:** Carpinteiros de estaleiro real encarregados das galeras de ferro
@@ -1067,7 +1067,7 @@
 ## DOJ-ITM-77 — Tira de Oração em Jade Esmaecido
 `original: sim · tipo: artefato · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** artefato
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Mosteiro da Geada de Verão
 **Quem usa:** Mestres de meditação calada, monges veteranos e guerreiros treinados por Renya Komatsu.
 **Feito por:** Lapidários antigos que talham pedra fria junto à fonte gelada
@@ -1080,7 +1080,7 @@
 ## DOJ-ITM-78 — Crânio de Cerâmica das Areias Caladas
 `original: sim · tipo: reliquia · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** reliquia
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Dunas Brancas de Hueco
 **Quem usa:** Estudiosos da Quebra da Carranca Branca, colecionadores corajosos e antigos exilados das dunas.
 **Feito por:** Artesãos desconhecidos das tendas soterradas fora da cidadela branca
@@ -1093,7 +1093,7 @@
 ## DOJ-ITM-79 — Manopla de Ferro do Corredor
 `original: sim · tipo: defesa · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** defesa
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Garganta Entre Mares (Corredor Negro)
 **Quem usa:** Guardas de escolta que defendem o leme durante travessia pela Garganta Entre Mares.
 **Feito por:** Ferraria blindada de Koji Maeda na estação de passagem escura
@@ -1106,7 +1106,7 @@
 ## DOJ-ITM-80 — Balança de Latão de Cinza e Sal
 `original: sim · tipo: ferramenta · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Cemitério de Sokkyoku
 **Quem usa:** Avaliadores de espólio funerário, boticários cuidadosos e guardas ligados a Junpei Kondo.
 **Feito por:** Fundidores velhos das capelas de pedra ao redor do platô
@@ -1119,7 +1119,7 @@
 ## DOJ-ITM-81 — Pílula Amarga de Medula de Maré
 `original: sim · tipo: consumivel · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Baía da Quarta Enfermaria
 **Quem usa:** Escoltas de mar aberto, tenentes exaustos e médicos de campanha enviados por Emi Yoshida.
 **Feito por:** Laboratório fechado da baía de cura em maré baixa de inverno
@@ -1132,7 +1132,7 @@
 ## DOJ-ITM-82 — Agulha de Osso com Argola Fina
 `original: sim · tipo: acessorio · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Dunas Brancas de Hueco
 **Quem usa:** Batedores velozes, costureiros de barraca e seguidores silenciosos de Inés Montoya nas dunas.
 **Feito por:** Artesãos nômades que lapidam osso limpo de fera antiga da areia
@@ -1145,7 +1145,7 @@
 ## DOJ-ITM-83 — Espora de Bronze da Rocha Negra
 `original: sim · tipo: peca_navio · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Garganta Entre Mares (Corredor Negro)
 **Quem usa:** Cascos pesados que precisam rasgar névoa densa e resto de embarcação perdida na travessia escura.
 **Feito por:** Forja naval de cascos blindados no extremo oeste da passagem
@@ -1158,7 +1158,7 @@
 ## DOJ-ITM-84 — Foice de Corrente de Brasa Baixa
 `original: sim · tipo: arma · sistema: reiatsu · rank: A · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha das Chamas de Yamamoto
 **Quem usa:** Guardas veteranos da encosta quente e combatentes treinados ao redor de Daisuke Ota.
 **Feito por:** Mestres ferreiros que temperam aço na borda seca de cinza quente
@@ -1171,7 +1171,7 @@
 ## DOJ-ITM-85 — Corda de Clarão Esticada em Prata
 `original: sim · tipo: arma · sistema: reiatsu · rank: S · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Santuário de Wahrwelt
 **Quem usa:** Mestres arqueiros da Fraternidade da Flecha de Sal escolhidos sob vigilância de Helga Dorn.
 **Feito por:** Ourives antigos da torre branca de arco e corda
@@ -1184,7 +1184,7 @@
 ## DOJ-ITM-86 — Manto Curto de Cinza Prensada
 `original: sim · tipo: defesa · sistema: reiatsu · rank: S · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** defesa
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Rocha do Sino de Cinza
 **Quem usa:** Escoltas de resgate no Portal do Inferno e vigias veteranos como Bento Cinza.
 **Feito por:** Tecelões da fortaleza de quarentena misturando fibra mineral e tecido naval
@@ -1197,7 +1197,7 @@
 ## DOJ-ITM-87 — Elixir Turvo de Fonte Quente
 `original: sim · tipo: consumivel · sistema: reiatsu · rank: S · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Templo da Lagoa de Sangue
 **Quem usa:** Guardiões do topo e capitães gravemente drenados que conseguem raro acesso a Rina Kuroda.
 **Feito por:** Curandeiros antigos das águas termais vermelhas acima da neblina
@@ -1210,7 +1210,7 @@
 ## DOJ-ITM-88 — Lampião de Ferro da Quarta Maré
 `original: sim · tipo: ferramenta · sistema: reiatsu · rank: S · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Rocha do Sino de Cinza
 **Quem usa:** Batedores do anel de quarentena e guias de bote de resgate perto da névoa do Portal do Inferno.
 **Feito por:** Mestres caldeireiros que trabalham junto ao sino grande da rocha
@@ -1223,7 +1223,7 @@
 ## DOJ-ITM-89 — Adorno de Carranca em Cera Dura
 `original: sim · tipo: acessorio · sistema: reiatsu · rank: S · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Palácio Branco de Las Noches
 **Quem usa:** Guerreiros da Corte do Salitre Seco ligados a Sonia Areia e antigos duelistas da areia branca.
 **Feito por:** Entalhadores solitários das galerias secas fora dos grandes pátios
@@ -1236,7 +1236,7 @@
 ## DOJ-ITM-90 — Sino de Popa de Chumbo Branco
 `original: sim · tipo: peca_navio · sistema: reiatsu · rank: S · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Rocha do Sino de Cinza
 **Quem usa:** Navios de patrulha pesada que cruzam a linha de vigília do Portal do Inferno em calmaria fechada.
 **Feito por:** Fundidores velhos da ilha do sino sob acompanhamento de Tatsuo Miura
@@ -1249,7 +1249,7 @@
 ## DOJ-ITM-91 — Esfera de Pedra de Chave Silente
 `original: sim · tipo: artefato · sistema: reiatsu · rank: S · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** artefato
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Muken das Profundezas
 **Quem usa:** Carcereiros antigos das galerias fundas e raros investigadores que lidam com ecos de prisão antiga.
 **Feito por:** Pedreiros desconhecidos da primeira obra escavada abaixo da linha do mar
@@ -1262,7 +1262,7 @@
 ## DOJ-ITM-92 — Cálice Baixo do Pátio de Cinzas
 `original: sim · tipo: reliquia · sistema: reiatsu · rank: S · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** reliquia
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Cemitério de Sokkyoku
 **Quem usa:** Oficiais de rito funerário antigo e guardiões de honra ligados às Treze Lanternas da Muralha.
 **Feito por:** Antiga guilda de oleiros negros extinta após o último cerco do platô
@@ -1275,7 +1275,7 @@
 ## DOJ-ITM-93 — Lança de Areia Vitrificada
 `original: sim · tipo: arma · sistema: reiatsu · rank: SS · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** arma
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Palácio Branco de Las Noches
 **Quem usa:** Senhores das dunas ligados a Nicolás Peñaloza e Ramiro Duna em duelo aberto.
 **Feito por:** Artesãos antigos que fundiram areia branca sob descarga contínua de pressão
@@ -1288,7 +1288,7 @@
 ## DOJ-ITM-94 — Selador de Ferro das Forjas Altas
 `original: sim · tipo: artefato · sistema: reiatsu · rank: SS · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** artefato
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Templo da Lagoa de Sangue
 **Quem usa:** Zeladores da Forja de Cima e armeiros veteranos encarregados de guardar lâmina instável.
 **Feito por:** Os fundidores reclusos acima das nuvens do Novo Mundo
@@ -1301,7 +1301,7 @@
 ## DOJ-ITM-95 — Urna de Basalto do Sino Apagado
 `original: sim · tipo: reliquia · sistema: reiatsu · rank: SS · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** reliquia
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Rocha do Sino de Cinza
 **Quem usa:** Guardiões da fronteira do Portal do Inferno e comandantes de vigilância respeitados por Masao Fujita.
 **Feito por:** Construtor anônimo da primeira capela erguida sobre a fenda marítima
@@ -1314,7 +1314,7 @@
 ## DOJ-ITM-96 — Pedra de Carimbo da Corte Branca
 `original: sim · tipo: artefato · sistema: reiatsu · rank: SS · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** artefato
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Palácio Branco de Las Noches
 **Quem usa:** Juízes duros do deserto branco e emissários temidos das fortalezas de areia do Novo Mundo.
 **Feito por:** Gravadores antigos da primeira corte erguida sobre o sal seco
@@ -1327,7 +1327,7 @@
 ## DOJ-ITM-97 — Bandeirola Queimada do Primeiro Fogo
 `original: sim · tipo: reliquia · sistema: reiatsu · rank: SS · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** reliquia
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Ilha das Chamas de Yamamoto
 **Quem usa:** Comandantes antigos que seguem a linha de Bunzo Okamoto em dias de cerco duro.
 **Feito por:** Tecelões da ilha quente antes da grande queima do primeiro trapiche
@@ -1340,7 +1340,7 @@
 ## DOJ-ITM-98 — Prumo de Ébano da Forja Primeira
 `original: sim · tipo: reliquia · sistema: reiatsu · rank: SSS · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_ITENS`
 **Tipo:** reliquia
-**Sistema:** reiatsu
+**Sistema:** pressão espiritual
 **Origem:** Templo da Lagoa de Sangue
 **Quem usa:** Nenhum bando comum; disputado apenas em silêncio entre os Zeladores da Forja de Cima e antigos mestres do Novo Mundo.
 **Feito por:** Os primeiros forjadores que ergueram as pedras da tradição sobre a neblina

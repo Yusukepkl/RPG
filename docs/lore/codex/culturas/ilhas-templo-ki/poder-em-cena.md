@@ -1,7 +1,7 @@
-# Poder em Cena: Ilhas-Templo de Disciplina & Ki
+# Poder em Cena: Ilhas-Templo de Disciplina & Energia Vital
 
 ## Resumo
-- Guia sensorial de Ki e artes marciais de templo para a IA narradora descrever cenas sem explicar regras.
+- Guia sensorial de Energia Vital e artes marciais de templo para a IA narradora descrever cenas sem explicar regras.
 - Segue os cinco estágios exatos de `codex-culturas/ilhas-templo-ki.md`: Desperto, Treinado, Veterano, Mestre e Lendário.
 - Mostra como a faísca vital aparece primeiro em quem nunca subiu escadaria de templo nem enfrentou ringue.
 - Detalha o que se vê, se ouve, se sente no vento e como o treino entra na rotina de praia e nuvem.
@@ -9,11 +9,11 @@
 - Apresenta três tipos de mestres de templo, o que cobram e por que fechariam a porta a um aluno.
 - Mostra como civis, crianças, marinheiros e rivais reagem quando aura e rajadas de ki surgem no cais.
 - Fecha com dez frases curtas no presente sobre ki e vento de aura, sem trilho.
-- Respeita estritamente o códex: multiplicar o ki cobra dias de recuperação, sem atalho espacial nem salto de anos.
+- Respeita estritamente o códex: multiplicar a Energia Vital cobra dias de recuperação, sem atalho espacial nem salto de anos.
 - Compõe o arquivo 8 de 12 da pasta `docs/lore/codex/culturas/`.
 
 ## Primeiro sinal
-Em quem nunca treinou, o ki aparece num estouro de esforço: o carregador levanta um barril pesado demais sem dobrar a coluna, o salto na escada vai um palmo além do normal ou um calor súbito nas palmas faz a poeira do chão abrir em círculo. O corpo esquenta rápido e a fome bate dobrada logo depois.
+Em quem nunca treinou, a Energia Vital aparece num estouro de esforço: o carregador levanta um barril pesado demais sem dobrar a coluna, o salto na escada vai um palmo além do normal ou um calor súbito nas palmas faz a poeira do chão abrir em círculo. O corpo esquenta rápido e a fome bate dobrada logo depois.
 
 ## Desperto
 **Em cena:** O lutador vira o rosto sentindo a presença de alguém do outro lado do cais; ao juntar as palmas, uma faísca clara estala curta e empurra um saco de areia com cheiro de ar tostado.
@@ -39,7 +39,7 @@ Em quem nunca treinou, o ki aparece num estouro de esforço: o carregador levant
 - **Multiplicação forçada:** os músculos rasgam por dentro, a pele ferve e o lutador mal consegue mexer os dedos por vários dias.
 - **Rajada mal apontada:** o recuo joga o usuário de costas e abre um buraco fumegante na amurada ou nas velas do barco.
 - **Voo sem reserva:** a sustentação apaga no meio do salto e o corpo cai pesado direto na água ou nas tábuas do convés.
-- **Ki esgotado:** a visão apaga, as pernas tremem e a fome física derruba o lutador sentado no chão.
+- **Energia Vital esgotado:** a visão apaga, as pernas tremem e a fome física derruba o lutador sentado no chão.
 
 ## Quem ensina
 - **Eremita velhaco de ilhota:** cobra tarefas estranhas de praia, comida boa e bom humor; recusa quem chega se achando campeão.

@@ -1,4 +1,4 @@
-# Marcos da Cultura: Ilhas-Templo de Disciplina & Ki
+# Marcos da Cultura: Ilhas-Templo de Disciplina & Energia Vital
 
 ## Resumo
 - Seis grandes marcos em ordem que conduzem torneios marciais, invasões às Ilhas do Céu e duelos no Novo Mundo.

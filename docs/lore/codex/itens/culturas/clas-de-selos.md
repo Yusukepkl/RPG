@@ -9,7 +9,7 @@
 - Indica sinais concretos de falsificação comuns nos mercados de névoa.
 - Nomeia quem busca recuperar cada objeto se ele reaparecer num cais.
 - Traz descrição de duas frases pronta para mostrar ao capitão, sem mencionar rank.
-- Respeita a lista de anulações: apenas o Selo Shinobi sela reserva de chakra e contém maldições com preparo e contato.
+- Respeita a lista de anulações: apenas o Selo dos Clãs sela reserva de alento e contém maldições com preparo e contato.
 - Blocos de até 150 palavras, livres de números de dano, preço ou bônus de jogo.
 
 ## Fio de Aço de Três Nós
@@ -68,10 +68,10 @@
 **Quem procura:** Um capitão de balsa de Névoa-Tinta que teve a vela roubada no estaleiro.
 **Descrição:** "Uma vela de algodão fosco manchado em tons de cinza e branco sujo. Na garoa fina, o pano parece sumir no horizonte antes mesmo do casco."
 
-## Selo Shinobi de Lacração em Bronze
+## Selo dos Clãs de Lacração em Bronze
 **Ficha:** Relíquia · Rank S · Arquipélago da Vila do Sol Selado (Novo Mundo)
 **Histórico:** Fundido por seladores antigos do Sol Selado para conter prisioneiros em travessias; sumiu após disputa de clãs.
-**Uso/Custo/Limite/Contra:** Sela reserva de chakra ou contém maldição ao pressionar com tinta fresca no alvo imóvel; exige preparo, contato e esforço alto; não afeta Haki, mana, Nen, Ki nem Fruta do Diabo; contramedida é impedir contato ou rasgar a tinta úmida.
+**Uso/Custo/Limite/Contra:** Sela reserva de alento ou contém maldição ao pressionar com tinta fresca no alvo imóvel; exige preparo, contato e esforço alto; não afeta Haki, mana, Aura, Energia Vital nem Fruta do Diabo; contramedida é impedir contato ou rasgar a tinta úmida.
 **Falsificação:** Cópias de latão esquentam demais e têm o traço central invertido.
 **Quem procura:** Escribas antigos do Sol Selado e colecionadores do Novo Mundo.
 **Descrição:** "Um sinete pesado de bronze escuro gravado com linhas fechadas e gastas pelo uso. Quando molhado em tinta fresca, o metal vibra de leve contra a palma."
@@ -79,7 +79,7 @@
 ## SEL-ITM-01 — Kunai de Equilíbrio com Argola
 `tipo: arma · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** arma
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Vila da Folha Oculta
 **Quem usa:** Aprendizes e veteranos.
 **Feito por:** Ferreiros de folha
@@ -92,9 +92,9 @@
 ## SEL-ITM-02 — Shuriken de Quatro Pontas
 `tipo: arma · sistema: chakra · rank: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** arma
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Arquipélago de Névoa-Tinta
-**Quem usa:** Todos os clãs shinobi.
+**Quem usa:** Todos os clãs dos selos.
 **Feito por:** Oficinas costeiras
 **Efeito:** Estrela chata usada para distrair ou cortar cabos leves à distância.
 **Custo e limite:** Leve demais para atravessar madeira dura ou vento forte.
@@ -105,7 +105,7 @@
 ## SEL-ITM-03 — Pergaminho Impermeável de Selo
 `tipo: ferramenta · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Atalaia do Redemoinho
 **Quem usa:** Escribas e mensageiros.
 **Feito por:** Tintureiros de sal
@@ -118,7 +118,7 @@
 ## SEL-ITM-04 — Fita de Estanho de Porto
 `original: sim · tipo: comum · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** comum
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Docas dos Cinco Selos
 **Quem usa:** Recrutas e mensageiros dos cinco portos.
 **Feito por:** Ferreiros de cais
@@ -131,7 +131,7 @@
 ## SEL-ITM-05 — Tinta Negra à Prova de Maresia
 `tipo: consumivel · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Arquipélago de Névoa-Tinta
 **Quem usa:** Fuinjutsukas e cartógrafos.
 **Feito por:** Mestres do papel
@@ -144,7 +144,7 @@
 ## SEL-ITM-06 — Bomba de Fumaça de Cedro
 `tipo: consumivel · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ilha da Folha Fria
 **Quem usa:** Ninjas de campo e escoltas.
 **Feito por:** Batedores de vila
@@ -157,7 +157,7 @@
 ## SEL-ITM-07 — Pílula de Vigília de Gengibre
 `tipo: consumivel · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Bosque do Sapo Antigo
 **Quem usa:** Vigias, médicos e viajantes.
 **Feito por:** Ervanários
@@ -170,7 +170,7 @@
 ## SEL-ITM-08 — Espada Larga da Névoa (Réplica de Ofício)
 `tipo: arma · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** arma
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ilhas da Névoa Fria
 **Quem usa:** Espadachins do norte.
 **Feito por:** Ferreiros da bruma
@@ -183,12 +183,12 @@
 ## SEL-ITM-09 — Selo de Contenção em Placa de Cobre
 `tipo: reliquia · sistema: chakra · rank: S · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** reliquia
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Atalaia do Redemoinho
 **Quem usa:** Mestres guardiões de portos e criptas.
 **Feito por:** Antigos mestres Uzumaki
-**Efeito:** Quando pregado com preparo e contato, fortalece o Selo Shinobi contra reservas grandes de chakra e maldições.
-**Custo e limite:** Não afeta Nen, Ki, Reiatsu ou Haki; uso descuidado aquece e racha a placa.
+**Efeito:** Quando pregado com preparo e contato, fortalece o Selo dos Clãs contra reservas grandes de alento e maldições.
+**Custo e limite:** Não afeta Aura, Energia Vital, Pressão Espiritual ou Haki; uso descuidado aquece e racha a placa.
 **Falsificação:** Cobre pintado não ressoa em silêncio perto de pergaminho selado.
 **Aparência:** Placa fina de cobre avermelhado gravada com espirais profundos e dois furos para amarrar cordão escuro.
 **Fonte:** adaptacao/clas-de-selos
@@ -196,7 +196,7 @@
 ## SEL-ITM-10 — Carretel de Fio de Aço Fino
 `tipo: ferramenta · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Vila da Folha Oculta
 **Quem usa:** Batedores e guardas.
 **Feito por:** Artífices locais
@@ -209,7 +209,7 @@
 ## SEL-ITM-11 — Leque Dobrável de Vento
 `tipo: arma · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** arma
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Porto da Areia Seca
 **Quem usa:** Guerreiros da areia como Layla Darwish.
 **Feito por:** Artesãos das dunas
@@ -222,7 +222,7 @@
 ## SEL-ITM-12 — Estojo Médico de Ervas da Folha
 `tipo: ferramenta · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ilha da Folha Fria
 **Quem usa:** Médicos de bordo e aprendizes.
 **Feito por:** Clínicas ninja
@@ -235,7 +235,7 @@
 ## SEL-ITM-13 — Máscara de Madeira dos Vigias
 `tipo: comum · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** comum
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ilhas da Névoa Fria
 **Quem usa:** Agentes ANBU e batedores.
 **Feito por:** Escultores locais
@@ -248,11 +248,11 @@
 ## SEL-ITM-14 — Bola de Argila Selada
 `tipo: consumivel · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Fortaleza da Pedra Cinza
 **Quem usa:** Especialistas da pedra.
 **Feito por:** Artífices da pedra
-**Efeito:** Moldada à mão com chakra para estourar a distância contra travas e barricadas.
+**Efeito:** Moldada à mão com alento para estourar a distância contra travas e barricadas.
 **Custo e limite:** Sensível a umidade extrema e descarga elétrica.
 **Falsificação:** Argila comum não conserva calor interno nem solta faísca branca.
 **Aparência:** Pequena bolsa de couro escuro com duas bolas foscas de argila branca seca e lisa.
@@ -261,7 +261,7 @@
 ## SEL-ITM-15 — Quilha de Madeira de Cedro Antigo
 `tipo: peca_navio · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Vila da Folha Oculta
 **Quem usa:** Barcos de escolta e batedores.
 **Feito por:** Carpinteiros de enseada
@@ -274,7 +274,7 @@
 ## SEL-ITM-16 — Vela Cinzenta Corta-Bruma
 `tipo: peca_navio · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ilhas da Névoa Fria
 **Quem usa:** Barcos de patrulha e contrabandistas.
 **Feito por:** Tecelões da baía
@@ -287,7 +287,7 @@
 ## SEL-ITM-17 — Marionete de Escolta em Madeira Seca
 `tipo: artefato · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** artefato
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Porto da Areia Seca
 **Quem usa:** Especialistas da areia.
 **Feito por:** Mestres marionetistas
@@ -300,7 +300,7 @@
 ## SEL-ITM-18 — Cabaça Seca de Areia Fina
 `tipo: ferramenta · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Porto da Areia Seca
 **Quem usa:** Guardas das dunas e Nabil Darwish.
 **Feito por:** Artesãos das dunas
@@ -313,7 +313,7 @@
 ## SEL-ITM-19 — Raspador de Geada em Lâmina Dupla
 `original: sim · tipo: ferramenta · sistema: chakra · rank: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ponte da Geada Cinzenta
 **Quem usa:** Barqueiros de balsa noturna e vigias de ponte.
 **Feito por:** Oficina de ferros frios da beira do canal
@@ -326,7 +326,7 @@
 ## SEL-ITM-20 — Pastilha Salgada de Cinza e Gengibre
 `original: sim · tipo: consumivel · sistema: chakra · rank: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ilha da Folha Fria
 **Quem usa:** Remadores, mensageiros e aprendizes de vigia.
 **Feito por:** Banca de ervas de Noemi Shimizu
@@ -339,7 +339,7 @@
 ## SEL-ITM-21 — Aguilhão de Maré Curta
 `original: sim · tipo: arma · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** arma
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ilhas da Névoa Fria
 **Quem usa:** Batedores de canal e estivadores desconfiados.
 **Feito por:** Ferreiro Juzo Dente-de-Sal
@@ -352,7 +352,7 @@
 ## SEL-ITM-22 — Sinete de Cera de Arroz
 `original: sim · tipo: ferramenta · sistema: chakra · rank: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Arquipélago de Névoa-Tinta
 **Quem usa:** Escribas de doca e portadores da Casa das Tintas Costuradas.
 **Feito por:** Artesãos de carimbo da travessa alta
@@ -365,7 +365,7 @@
 ## SEL-ITM-23 — Polaina de Escama Costurada
 `original: sim · tipo: defesa · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** defesa
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ponte da Geada Cinzenta
 **Quem usa:** Guardas de travessia e corredores de telhado baixo.
 **Feito por:** Seleiros da Cooperativa de Papel e Cola do Norte
@@ -378,7 +378,7 @@
 ## SEL-ITM-24 — Cano de Sopro de Taboa
 `original: sim · tipo: arma · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** arma
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Bosque do Sapo Antigo
 **Quem usa:** Vigias da encosta úmida e caçadores de rã.
 **Feito por:** Cesteiros garapenos da várzea baixa
@@ -391,7 +391,7 @@
 ## SEL-ITM-25 — Vela de Retalho de Junco
 `original: sim · tipo: peca_navio · sistema: chakra · rank: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ilha da Folha Fria
 **Quem usa:** Pescadores de enseada e barqueiros de recado curto.
 **Feito por:** Tecelãs do estaleiro de maré mansa
@@ -404,7 +404,7 @@
 ## SEL-ITM-26 — Pulseira de Sino Surdo
 `original: sim · tipo: acessorio · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Vila da Folha Oculta
 **Quem usa:** Aprendizes de infiltração e vigias de telheiro.
 **Feito por:** Oficina de costura fechada da Enseada dos Cedros
@@ -417,7 +417,7 @@
 ## SEL-ITM-27 — Chumaço de Musgo-Espelho
 `original: sim · tipo: consumivel · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Bosque do Sapo Antigo
 **Quem usa:** Escribas apressados e falsários de licença portuária.
 **Feito por:** Ervanária Harumi Chá-de-Sal
@@ -430,7 +430,7 @@
 ## SEL-ITM-28 — Gancho Triplo de Amurada
 `original: sim · tipo: ferramenta · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Docas dos Cinco Selos
 **Quem usa:** Batedores da Mesa dos Cinco Cais e contrabandeiros de doca.
 **Feito por:** Serralheiros da rua do ferro molhado
@@ -443,7 +443,7 @@
 ## SEL-ITM-29 — Broquel de Cedro Lacrado
 `original: sim · tipo: defesa · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** defesa
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Vila da Folha Oculta
 **Quem usa:** Escoltas de comboio de papel e guardas de portão.
 **Feito por:** Carpinteiro Shinji Pedra-Alta
@@ -456,7 +456,7 @@
 ## SEL-ITM-30 — Farol de Óleo de Semente
 `original: sim · tipo: peca_navio · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Arquipélago de Névoa-Tinta
 **Quem usa:** Pilotos de névoa e vigias da Ronda Sem Nome do Conselho.
 **Feito por:** Funileiros do beco da lanterna fria
@@ -469,7 +469,7 @@
 ## SEL-ITM-31 — Chocalho de Osso de Peixe-Faca
 `original: sim · tipo: acessorio · sistema: chakra · rank: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ilhas da Névoa Fria
 **Quem usa:** Pescadores de maré morta e vigias de recife.
 **Feito por:** Avós tecedores da Baía do Silêncio
@@ -482,7 +482,7 @@
 ## SEL-ITM-32 — Bainha de Salmoura para Papel
 `original: sim · tipo: ferramenta · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Arquipélago de Névoa-Tinta
 **Quem usa:** Cartógrafos, escribas e mensageiros de alto-mar.
 **Feito por:** Fundidores anilados da casa de Hideo Tanaka
@@ -495,7 +495,7 @@
 ## SEL-ITM-33 — Cartucho de Pó de Marisco
 `original: sim · tipo: consumivel · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ponte da Geada Cinzenta
 **Quem usa:** Infiltradores e escoltas de balsa.
 **Feito por:** Oficina de pólvora miúda da ilha norte
@@ -508,7 +508,7 @@
 ## SEL-ITM-34 — Foice Curta de Cortar Sargaço
 `original: sim · tipo: arma · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** arma
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ilhas da Névoa Fria
 **Quem usa:** Mergulhadores de manutenção e abordadores do Bando dos Sete Ferros do Canal.
 **Feito por:** Forja baixa da enseada pedregosa
@@ -521,7 +521,7 @@
 ## SEL-ITM-35 — Leme de Ripas Sobrepostas
 `original: sim · tipo: peca_navio · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ilha da Folha Fria
 **Quem usa:** Botes de correio rápido e embarcações de vigia.
 **Feito por:** Carpinteiros de ribeira da costa norte
@@ -534,7 +534,7 @@
 ## SEL-ITM-36 — Manto de Trama de Bétula
 `original: sim · tipo: defesa · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** defesa
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Arquipélago de Névoa-Tinta
 **Quem usa:** Patrulheiros de costa e batedores veteranos.
 **Feito por:** Tecelões da Casa das Tintas Costuradas
@@ -547,7 +547,7 @@
 ## SEL-ITM-37 — Apito de Ossatura Oca
 `original: sim · tipo: acessorio · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Bosque do Sapo Antigo
 **Quem usa:** Guardas de encosta e olheiros de pântano.
 **Feito por:** Entalhadores garapenos da clareira alta
@@ -560,7 +560,7 @@
 ## SEL-ITM-38 — Tábua de Nó de Cão-Guia
 `original: sim · tipo: ferramenta · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Vila da Folha Oculta
 **Quem usa:** Adestradores como Daiki Cão-Velho e fiscais de carga.
 **Feito por:** Marceneiros e criadores da rua do canil
@@ -573,7 +573,7 @@
 ## SEL-ITM-39 — Giz de Casca de Ovo e Cal
 `original: sim · tipo: consumivel · sistema: chakra · rank: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Vila da Folha Oculta
 **Quem usa:** Batedores noturnos, estivadores e aprendizes de mensageiro.
 **Feito por:** Tintureira Sora Tinteiro
@@ -586,7 +586,7 @@
 ## SEL-ITM-40 — Agulha Chata de Cerzidor de Vela
 `original: sim · tipo: ferramenta · sistema: chakra · rank: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Docas dos Cinco Selos
 **Quem usa:** Mestres de lona, costureiros de capa e marujos de porão.
 **Feito por:** Serralheria do trapiche de baixo
@@ -599,7 +599,7 @@
 ## SEL-ITM-41 — Braçadeira de Cortiça e Ferro
 `original: sim · tipo: defesa · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** defesa
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Docas dos Cinco Selos
 **Quem usa:** Marinheiros de abordagem e guardas de ponte flutuante.
 **Feito por:** Carpintaria da rampa leste
@@ -612,7 +612,7 @@
 ## SEL-ITM-42 — Amarra de Algodão Encerado
 `original: sim · tipo: peca_navio · sistema: chakra · rank: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ponte da Geada Cinzenta
 **Quem usa:** Balseiros de rio gelado e patrulheiros da costa norte.
 **Feito por:** Cordoaria familiar da margem fria
@@ -625,7 +625,7 @@
 ## SEL-ITM-43 — Lente de Sal Prensado
 `original: sim · tipo: acessorio · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Reino das Dunas de Areia Viva
 **Quem usa:** Navegadores de deserto costeiro e vigias de eclusa.
 **Feito por:** Vidreiros de barraca seca perto das comportas
@@ -638,7 +638,7 @@
 ## SEL-ITM-44 — Tubo de Cola de Grão Seco
 `original: sim · tipo: consumivel · sistema: chakra · rank: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Arquipélago de Névoa-Tinta
 **Quem usa:** Papeleiros, encadernadores e remendadores de barco pequeno.
 **Feito por:** Moinho de arroz da família Tanaka
@@ -651,7 +651,7 @@
 ## SEL-ITM-45 — Chave-Gancho de Comporta
 `original: sim · tipo: ferramenta · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Porto da Areia Seca
 **Quem usa:** Engenheiros como Samir Areia-Limpa e operadores de eclusa.
 **Feito por:** Fundição argilense do Canal das Dunas
@@ -664,7 +664,7 @@
 ## SEL-ITM-46 — Dardo Chumbo de Calha
 `original: sim · tipo: arma · sistema: chakra · rank: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** arma
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Costa da Chuva Eterna
 **Quem usa:** Guardas de telhado e mensageiros de beco estreito.
 **Feito por:** Artesãos de chumbo das Torres de Chumbo
@@ -677,7 +677,7 @@
 ## SEL-ITM-47 — Cachimbo de Erva Amarga
 `original: sim · tipo: acessorio · sistema: chakra · rank: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Bosque do Sapo Antigo
 **Quem usa:** Contrabandistas cautelosos e batedores de várzea.
 **Feito por:** Torneiros de raiz da encosta baixa
@@ -690,7 +690,7 @@
 ## SEL-ITM-48 — Coberta de Junco para Porão
 `original: sim · tipo: peca_navio · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Reino das Dunas de Areia Viva
 **Quem usa:** Pilotos de barcaça fluvial e mercadores de rolos de papel.
 **Feito por:** Trançadeiras da eclusa sul
@@ -703,7 +703,7 @@
 ## SEL-ITM-49 — Lança Curta de Varejo
 `original: sim · tipo: arma · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** arma
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Porto da Areia Seca
 **Quem usa:** Guias de caravana costeira e vigias de duna.
 **Feito por:** Forja seca das docas de barro
@@ -716,7 +716,7 @@
 ## SEL-ITM-50 — Colete de Fibra de Areia
 `original: sim · tipo: defesa · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** defesa
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Reino das Dunas de Areia Viva
 **Quem usa:** Escoltas de comporta e guardas do deserto costeiro.
 **Feito por:** Oficinas de couro e pedra do canal alto
@@ -729,7 +729,7 @@
 ## SEL-ITM-51 — Saco de Poço de Seda Grossa
 `original: sim · tipo: ferramenta · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Porto da Areia Seca
 **Quem usa:** Cozinheiros de viagem e operadores de reservatório.
 **Feito por:** Costureiras da barragem velha
@@ -742,7 +742,7 @@
 ## SEL-ITM-52 — Pasta de Cobre e Seiva
 `original: sim · tipo: consumivel · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Costa da Chuva Eterna
 **Quem usa:** Soldadores como Kuroba Cano-Alto e carpinteiros de doca alta.
 **Feito por:** Alambique de resina das Torres de Chumbo
@@ -755,7 +755,7 @@
 ## SEL-ITM-53 — Roldana de Osso Polido
 `original: sim · tipo: peca_navio · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Costa da Chuva Eterna
 **Quem usa:** Barcos de reconhecimento e pescadores discretos.
 **Feito por:** Torneiros brumanos dos galpões alagados
@@ -768,11 +768,11 @@
 ## SEL-ITM-54 — Brinco de Pó de Pedra-Pomes
 `original: sim · tipo: acessorio · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Vale das Duas Estátuas
 **Quem usa:** Vigias de fronteira e leitores de rastro úmido.
 **Feito por:** Ourives da beira da Catarata do Fim
-**Efeito:** Morna de leve contra o lóbulo quando alguém abre selo forte por perto ou condensa chakra demais dentro da neblina.
+**Efeito:** Morna de leve contra o lóbulo quando alguém abre selo forte por perto ou condensa alento demais dentro da neblina.
 **Custo e limite:** Não aponta direção nenhuma e se confunde quando há braseiro quente ou fogueira encostada atrás do usuário.
 **Falsificação:** Pedra vulgar de rio continua gelada até debaixo de pergaminho aberto e só pesa na orelha.
 **Aparência:** Argola pequena de prata fosca sustentando gota cinzenta de pedra porosa leve sobre madeira escura.
@@ -781,7 +781,7 @@
 ## SEL-ITM-55 — Arpão de Guia Retrátil
 `original: sim · tipo: arma · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** arma
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Costa da Chuva Eterna
 **Quem usa:** Patrulheiros de ponte alta e abordadores de chuva.
 **Feito por:** Oficinas de metal das comportas norte
@@ -794,7 +794,7 @@
 ## SEL-ITM-56 — Caixa de Areia Secante
 `original: sim · tipo: ferramenta · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Reino das Dunas de Areia Viva
 **Quem usa:** Arquivistas itinerantes e mensageiros de selo caro.
 **Feito por:** Oleiros argilenses da duna branca
@@ -807,7 +807,7 @@
 ## SEL-ITM-57 — Sombra-Pétala de Vidro Fumê
 `original: sim · tipo: artefato · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** artefato
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Vale das Duas Estátuas
 **Quem usa:** Infiltradores de miragem e vigias da Ronda Sem Nome do Conselho.
 **Feito por:** Mestres lapidários do desfiladeiro
@@ -820,7 +820,7 @@
 ## SEL-ITM-58 — Chapa de Chumbo Perfurada
 `original: sim · tipo: defesa · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** defesa
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Costa da Chuva Eterna
 **Quem usa:** Técnicos de telhado alto e mensageiros de trovoada.
 **Feito por:** Fundidores das Torres de Chumbo
@@ -833,7 +833,7 @@
 ## SEL-ITM-59 — Estaca de Basalto de Âncora
 `original: sim · tipo: peca_navio · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Fortaleza da Pedra Cinza
 **Quem usa:** Mestres de amarração e contrabandistas de falésia.
 **Feito por:** Pedreiro Goro Cunha-Dura
@@ -846,7 +846,7 @@
 ## SEL-ITM-60 — Gargantilha de Anel de Cobre
 `original: sim · tipo: acessorio · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Rochedo da Nuvem Alta
 **Quem usa:** Vigias de penhasco e operadores de haste metálica.
 **Feito por:** Oficial Talia Raio-Seco
@@ -859,7 +859,7 @@
 ## SEL-ITM-61 — Tala de Argila e Resina
 `original: sim · tipo: consumivel · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Fortaleza da Pedra Cinza
 **Quem usa:** Curandeiros de bordo e carpinteiros de emergência.
 **Feito por:** Artesã Aki Argila-Branca
@@ -872,7 +872,7 @@
 ## SEL-ITM-62 — Bastão de Medição de Corrente
 `original: sim · tipo: ferramenta · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Atalaia do Redemoinho
 **Quem usa:** Práticos de estreito e capitães de escuna rasa.
 **Feito por:** Oficinas da Ruína dos Espirais
@@ -885,7 +885,7 @@
 ## SEL-ITM-63 — Alfanje de Maré Grossa
 `original: sim · tipo: arma · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** arma
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Vale das Duas Estátuas
 **Quem usa:** Espadachins veteranos e chefes de abordadores do canal.
 **Feito por:** Forja da Catarata do Fim
@@ -898,7 +898,7 @@
 ## SEL-ITM-64 — Escudo de Placas Basálticas
 `original: sim · tipo: defesa · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** defesa
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Fortaleza da Pedra Cinza
 **Quem usa:** Guardas de muralha e escoltas de comboio de minério.
 **Feito por:** Mestres pedreiros dos Cumes de Basalto
@@ -911,7 +911,7 @@
 ## SEL-ITM-65 — Balança de Tinta de Espiral
 `original: sim · tipo: ferramenta · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Atalaia do Redemoinho
 **Quem usa:** Mestres de lacre, falsários caros e membros da Casa das Tintas Costuradas.
 **Feito por:** Tintureiro Nori Espiral
@@ -924,7 +924,7 @@
 ## SEL-ITM-66 — Óleo de Laje Quente
 `original: sim · tipo: consumivel · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Fortaleza da Pedra Cinza
 **Quem usa:** Escaladores de penhasco e vigias noturnos de gelo.
 **Feito por:** Oficina de queima lenta da encosta leste
@@ -937,7 +937,7 @@
 ## SEL-ITM-67 — Proa de Lâmina Quebra-Redemoinho
 `original: sim · tipo: peca_navio · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Atalaia do Redemoinho
 **Quem usa:** Navios de escolta e capitães de travessia do Novo Mundo.
 **Feito por:** Estaleiro dos anéis antigos
@@ -950,11 +950,11 @@
 ## SEL-ITM-68 — Bracelete de Fio de Ouro Queimado
 `original: sim · tipo: acessorio · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Arquipélago da Vila do Sol Selado
 **Quem usa:** Oficiais de patrulha como Ryoma Selo-Alto e agentes da Ronda Sem Nome do Conselho.
 **Feito por:** Ourives antigos da doca interior
-**Efeito:** Aperta de leve no osso quando uma assinatura de chakra já conhecida cruza por perto mesmo atrás de lona ou parede.
+**Efeito:** Aperta de leve no osso quando uma assinatura de alento já conhecida cruza por perto mesmo atrás de lona ou parede.
 **Custo e limite:** Não registra mais que uma única assinatura por vez e perde o aviso se mergulhar em vapor de óleo fervente.
 **Falsificação:** Aro pintado só pesa no pulso e nunca esfria nem aperta junto a quem carrega selo ativo.
 **Aparência:** Bracelete torcido de metal dourado fosco escurecido pelo fogo com trava simples de gancho sobre madeira escura.
@@ -963,11 +963,11 @@
 ## SEL-ITM-69 — Lente Dupla de Miragem
 `original: sim · tipo: artefato · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** artefato
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Reino das Dunas de Areia Viva
 **Quem usa:** Batedores de areia e sabotadores da Irmandade do Saco de Cinzas.
 **Feito por:** Ópticos argilenses do Canal das Dunas
-**Efeito:** Projeta vulto trêmulo e embaçado sobre o convés ao cruzar luz de lanterna com fluxo curto de chakra concentrado.
+**Efeito:** Projeta vulto trêmulo e embaçado sobre o convés ao cruzar luz de lanterna com fluxo curto de alento concentrado.
 **Custo e limite:** Cansa a vista de quem segura depois de alguns instantes e desmancha na hora sob vento forte ou jato de água.
 **Falsificação:** Dois vidros de luneta comum só reduzem ou aumentam o alvo sem criar borrão enganoso no ar.
 **Aparência:** Conjunto dobrável de duas lentes espessas em aro fino de latão escuro com haste curta sobre pergaminho.
@@ -976,11 +976,11 @@
 ## SEL-ITM-70 — Lança-Cabo de Cobre Estanhado
 `original: sim · tipo: arma · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** arma
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Rochedo da Nuvem Alta
 **Quem usa:** Guardas do Penhasco do Trovão e abordadores de tempestade.
 **Feito por:** Forja suspensa da torre metálica
-**Efeito:** Ponta bifurcada que segura arma inimiga e conduz pequena centelha de chakra elétrico em lona encharcada ou ferro molhado.
+**Efeito:** Ponta bifurcada que segura arma inimiga e conduz pequena centelha de alento elétrico em lona encharcada ou ferro molhado.
 **Custo e limite:** Dá coice feio no braço do dono se ele tocar a parte descascada e perde a carga quando seca no sol forte.
 **Falsificação:** Cabo sem camada de borracha escura vaza choque direto para a mão do usuário logo no primeiro golpe.
 **Aparência:** Lança comprida de madeira revestida em tiras escuras com garfo dianteiro de cobre prateado sobre madeira escura.
@@ -989,7 +989,7 @@
 ## SEL-ITM-71 — Capa de Pano de Chuva-Morta
 `original: sim · tipo: defesa · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** defesa
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Costa da Chuva Eterna
 **Quem usa:** Mensageiros de longa distância e agentes discretos.
 **Feito por:** Tecelões da encosta alta das Torres de Chumbo
@@ -1002,7 +1002,7 @@
 ## SEL-ITM-72 — Saco de Grãos de Trovão
 `original: sim · tipo: consumivel · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Rochedo da Nuvem Alta
 **Quem usa:** Vigias de mastro e batedores de penhasco.
 **Feito por:** Artesãos de pólvora do Penhasco do Trovão
@@ -1015,7 +1015,7 @@
 ## SEL-ITM-73 — Tamboril de Alerta de Casco
 `original: sim · tipo: peca_navio · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Rochedo da Nuvem Alta
 **Quem usa:** Barcos de escolta e batedores de mar noturno.
 **Feito por:** Percussionista Yota Tambor
@@ -1028,11 +1028,11 @@
 ## SEL-ITM-74 — Selo de Pólvora de Maré-Alta
 `original: sim · tipo: artefato · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** artefato
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Arquipélago da Vila do Sol Selado
 **Quem usa:** Sabotadores costeiros e vigias de canal estreito.
 **Feito por:** Oficina de salitre da enseada leste
-**Efeito:** Ao quebrar sob água parada com toque de chakra, ergue uma onda seca curta capaz de virar bote pequeno ou afastar nadador.
+**Efeito:** Ao quebrar sob água parada com toque de alento, ergue uma onda seca curta capaz de virar bote pequeno ou afastar nadador.
 **Custo e limite:** Perde metade da força em mar aberto de onda grande e racha fora de hora se ficar guardado sob peso no porão.
 **Falsificação:** Tabuleta falsa só solta bolha rala e cheiro podre de enxofre molhado sem levantar água nenhuma.
 **Aparência:** Plaqueta retangular de madeira escura marcada com traço espiral e incrustações brancas de sal sobre madeira escura.
@@ -1041,7 +1041,7 @@
 ## SEL-ITM-75 — Carretel de Corda-Guia de Marionete
 `original: sim · tipo: ferramenta · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Porto da Areia Seca
 **Quem usa:** Construtoras como Naila Fio-de-Ouro e desarmadores de armadilha.
 **Feito por:** Relojoeiros e marceneiros da rua do vento
@@ -1054,7 +1054,7 @@
 ## SEL-ITM-76 — Anel de Fio de Prata Fosca
 `original: sim · tipo: acessorio · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Escolho dos Sete Selos
 **Quem usa:** Guardiões de depósito e fiscais de papel-selo.
 **Feito por:** Ourives antigos da encosta da maré
@@ -1067,7 +1067,7 @@
 ## SEL-ITM-77 — Elmo Aberto de Couro de Raio
 `original: sim · tipo: defesa · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** defesa
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Rochedo da Nuvem Alta
 **Quem usa:** Guardas de torre e mensageiros de alto penhasco.
 **Feito por:** Seleiros e latoeiros da crista oeste
@@ -1080,7 +1080,7 @@
 ## SEL-ITM-78 — Espinho de Cerâmica Cozida
 `original: sim · tipo: arma · sistema: chakra · rank: B · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** arma
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Fortaleza da Pedra Cinza
 **Quem usa:** Batedores de muralha e guardas de armazém seco.
 **Feito por:** Oleiros de forno alto da vertente sul
@@ -1093,7 +1093,7 @@
 ## SEL-ITM-79 — Pano de Enxugo de Pincel Frio
 `original: sim · tipo: ferramenta · sistema: chakra · rank: E · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Arquipélago de Névoa-Tinta
 **Quem usa:** Escribas iniciantes e auxiliares de oficina de papel.
 **Feito por:** Costureiras da travessa dos tintureiros
@@ -1106,7 +1106,7 @@
 ## SEL-ITM-80 — Borracha de Seiva Curada
 `original: sim · tipo: consumivel · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ilha da Folha Fria
 **Quem usa:** Cartógrafos, escribas de balsa e aprendizes de selo.
 **Feito por:** Extratores de resina da encosta norte
@@ -1119,7 +1119,7 @@
 ## SEL-ITM-81 — Bolsa de Pesagem de Sementes
 `original: sim · tipo: acessorio · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** acessorio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Bosque do Sapo Antigo
 **Quem usa:** Médicos de viagem como Satsuki Lótus e coletores de raiz.
 **Feito por:** Ervanárias da clareira de musgo
@@ -1132,7 +1132,7 @@
 ## SEL-ITM-82 — Gaiola de Carvão para Mão
 `original: sim · tipo: ferramenta · sistema: chakra · rank: D · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** ferramenta
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ponte da Geada Cinzenta
 **Quem usa:** Barqueiros de madrugada, batedores e escreventes de cais gelado.
 **Feito por:** Latoeiros da cabeceira sul
@@ -1145,7 +1145,7 @@
 ## SEL-ITM-83 — Canoa Dobrável de Pano Encerado
 `original: sim · tipo: peca_navio · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** peca_navio
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Ilhas da Névoa Fria
 **Quem usa:** Batedores de baía e pescadores de lagoa fechada.
 **Feito por:** Carpinteiros brumanos da Baía do Silêncio
@@ -1158,7 +1158,7 @@
 ## SEL-ITM-84 — Viseira de Fio de Cobre
 `original: sim · tipo: defesa · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** defesa
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Docas dos Cinco Selos
 **Quem usa:** Serralheiros de abordagem e guardas da Mesa dos Cinco Cais.
 **Feito por:** Oficina de arame do cais central
@@ -1171,7 +1171,7 @@
 ## SEL-ITM-85 — Sal de Contrapeso de Bruma
 `original: sim · tipo: consumivel · sistema: chakra · rank: C · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** consumivel
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Arquipélago de Névoa-Tinta
 **Quem usa:** Fiscais de doca e desarmadores como Tetsuo Fio-Morto.
 **Feito por:** Salinas antigas da ilhota cinzenta
@@ -1184,7 +1184,7 @@
 ## SEL-ITM-86 — Faca Curva de Lacre Seco
 `original: sim · tipo: arma · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** arma
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Atalaia do Redemoinho
 **Quem usa:** Escribas veteranos e combatentes de abordagem estreita.
 **Feito por:** Ferreiro solitário da Ruína dos Espirais
@@ -1197,7 +1197,7 @@
 ## SEL-ITM-87 — Espelho de Borda de Prata Bruta
 `original: sim · tipo: artefato · sistema: chakra · rank: A · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** artefato
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Vale das Duas Estátuas
 **Quem usa:** Vigias de fronteira e especialistas em quebrar ilusão óptica curta.
 **Feito por:** Lapidadores da garganta da catarata
@@ -1210,12 +1210,12 @@
 ## SEL-ITM-88 — Baqueta Dupla de Tambor de Trovão
 `original: sim · tipo: arma · sistema: chakra · rank: S · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** arma
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Rochedo da Nuvem Alta
 **Quem usa:** Guerreiros de choque do Penhasco do Trovão.
 **Feito por:** Oficina de cobre ressonante da escarpa alta
 **Efeito:** Ao bater uma contra a outra ou contra escudo de ferro, solta estalo seco e onda curta que sacode ouvidos e trava braço tenso.
-**Custo e limite:** Atordoa também companheiro próximo sem proteção nos ouvidos e trinca a ponta se acertar pedra maciça sem chakra.
+**Custo e limite:** Atordoa também companheiro próximo sem proteção nos ouvidos e trinca a ponta se acertar pedra maciça sem alento.
 **Falsificação:** Bastão comum de madeira pintada só faz barulho oco de tábuas sem estremecer o ar ao redor.
 **Aparência:** Par de baquetas pesadas de madeira preta com pontas bulbosas em cobre escovado alinhadas sobre pergaminho.
 **Fonte:** criação do jogo
@@ -1223,7 +1223,7 @@
 ## SEL-ITM-89 — Lâmpada de Estanho sem Chama
 `original: sim · tipo: artefato · sistema: chakra · rank: S · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** artefato
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Arquipélago da Vila do Sol Selado
 **Quem usa:** Arquivistas como Kojiro Saito e leitores de cofre úmido.
 **Feito por:** Artesãos antigos da câmara seca
@@ -1236,7 +1236,7 @@
 ## SEL-ITM-90 — Rolo de Lacre da Folha-Mestra
 `original: sim · tipo: artefato · sistema: chakra · rank: S · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** artefato
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Arquipélago da Vila do Sol Selado
 **Quem usa:** Escribas mestres da Casa das Tintas Costuradas e capitães de arquivo.
 **Feito por:** Encadernadores guardiões do arquivo central
@@ -1249,7 +1249,7 @@
 ## SEL-ITM-91 — Faca-Leque de Pedra Lascada
 `original: sim · tipo: arma · sistema: chakra · rank: S · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** arma
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Fortaleza da Pedra Cinza
 **Quem usa:** Veteranos da guarda de basalto e espadachins de abordagem dura.
 **Feito por:** Forja fechada da crista cinzenta
@@ -1262,7 +1262,7 @@
 ## SEL-ITM-92 — Pino de Fechamento de Cais
 `original: sim · tipo: artefato · sistema: chakra · rank: S · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** artefato
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Escolho dos Sete Selos
 **Quem usa:** Engenheiros de doca secreta e guardiões de comporta velha.
 **Feito por:** Fundidores antigos do escolho cinzento
@@ -1275,7 +1275,7 @@
 ## SEL-ITM-93 — Agulhão-Relógio de Espiral
 `original: sim · tipo: artefato · sistema: chakra · rank: S · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** artefato
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Atalaia do Redemoinho
 **Quem usa:** Seladores de alto-mar e guardiões de câmara úmida.
 **Feito por:** Relojoeiro anilado da ruína costeira
@@ -1288,7 +1288,7 @@
 ## SEL-ITM-94 — Cálice de Cinza dos Cinco Cais
 `original: sim · tipo: reliquia · sistema: chakra · rank: S · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** reliquia
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Escolho dos Sete Selos
 **Quem usa:** Anciãos da Mesa dos Cinco Cais e mestres negociadores de porto.
 **Feito por:** Mestres fundidores antigos dos cinco portos
@@ -1301,11 +1301,11 @@
 ## SEL-ITM-95 — Bússola de Agulha de Ossos
 `original: sim · tipo: reliquia · sistema: chakra · rank: SS · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** reliquia
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Arquipélago da Vila do Sol Selado
 **Quem usa:** Mestres rastreadores e chefes da Ronda Sem Nome do Conselho.
 **Feito por:** Ofício perdido de escribas anilados
-**Efeito:** Desvia a agulha branca na direção de concentração forte de chakra nas redondezas mesmo debaixo de nevoeiro espesso ou parede dupla.
+**Efeito:** Desvia a agulha branca na direção de concentração forte de alento nas redondezas mesmo debaixo de nevoeiro espesso ou parede dupla.
 **Custo e limite:** Não distingue aliado de inimigo e se perde completamente quando alguém abre vários selos ao mesmo tempo em volta.
 **Falsificação:** Caixa comum com agulha de ferro aponta só para ímã escondido e fica quieta perto de selo grande.
 **Aparência:** Estojo redondo de osso marfim envelhecido com tampa aberta, mostrador escuro vazio e fina agulha clara sobre madeira escura.
@@ -1314,12 +1314,12 @@
 ## SEL-ITM-96 — Sinete de Ferro Negro do Redemoinho
 `original: sim · tipo: reliquia · sistema: chakra · rank: SS · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** reliquia
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Atalaia do Redemoinho
 **Quem usa:** Guardiões antigos de criptas marítimas e mestres de lacre.
 **Feito por:** Antiga linhagem de seladores da Atalaia
-**Efeito:** Ancora o Selo Shinobi com tinta fresca e contato firme para conter reservas amplas de chakra e maldições em prisioneiro imóvel.
-**Custo e limite:** Não toca Haki, Nen, Ki, Reiatsu, mana nem Fruta do Diabo; cobra esforço pesado e esquenta até queimar o pano da mão.
+**Efeito:** Ancora o Selo dos Clãs com tinta fresca e contato firme para conter reservas amplas de alento e maldições em prisioneiro imóvel.
+**Custo e limite:** Não toca Haki, Aura, Energia Vital, Pressão Espiritual, mana nem Fruta do Diabo; cobra esforço pesado e esquenta até queimar o pano da mão.
 **Falsificação:** Bloco pintado de preto não deixa relevo contínuo nem vibra junto de tinta úmida preparada no sal.
 **Aparência:** Sinete maciço de ferro preto forjado com alça curva e base quadrada entalhada em curvas fechadas sobre pergaminho.
 **Fonte:** criação do jogo
@@ -1327,7 +1327,7 @@
 ## SEL-ITM-97 — Manto-Trama da Costa Serena
 `original: sim · tipo: reliquia · sistema: chakra · rank: SS · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** reliquia
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Vale das Duas Estátuas
 **Quem usa:** Batedores de alto escalão e vigias solitários de fronteira.
 **Feito por:** Tecelões antigos das margens da catarata
@@ -1340,12 +1340,12 @@
 ## SEL-ITM-98 — Placa-Matriz dos Espirais Vivos
 `original: sim · tipo: reliquia · sistema: chakra · rank: SSS · cultura: Clãs de Selos (Naruto) · coleção: SELOS_ITENS`
 **Tipo:** reliquia
-**Sistema:** chakra
+**Sistema:** alento
 **Origem:** Arquipélago da Vila do Sol Selado
 **Quem usa:** Sumo-guardiões do arquivo selado e mestres raros do Novo Mundo.
 **Feito por:** Primeira oficina dos espirais costeiros
-**Efeito:** Conserva gravada a matriz inteira de um Selo Shinobi capaz de conter reservas extremas de chakra e maldições após longo preparo e contato.
-**Custo e limite:** Sem efeito contra Haki, Nen, Ki, Reiatsu, mana ou Fruta do Diabo; racha se usada sob pressa e cobra exaustão grave de quem conduz o traço.
+**Efeito:** Conserva gravada a matriz inteira de um Selo dos Clãs capaz de conter reservas extremas de alento e maldições após longo preparo e contato.
+**Custo e limite:** Sem efeito contra Haki, Aura, Energia Vital, Pressão Espiritual, mana ou Fruta do Diabo; racha se usada sob pressa e cobra exaustão grave de quem conduz o traço.
 **Falsificação:** Chapa comum gravada por imitação solta pó de cobre verde e falha ao segurar tinta salgada no sulco central.
 **Aparência:** Prancha retangular antiga de cobre escuro encaixada em cerâmica preta lisa com espirais profundos entalhados sobre madeira escura.
 **Fonte:** criação do jogo

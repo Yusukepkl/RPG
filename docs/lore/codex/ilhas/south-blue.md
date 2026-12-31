@@ -1483,7 +1483,7 @@
 **Autoridade:** Um governador que segue a lei por fora e vende o resultado dos torneios por dentro.
 **Economia:** Tinta especial, papel selado para apostas e mapas das ilhas de torneio.
 **Conflito atual:** O torneio do cais foi comprado por um nobre de fora, e os lutadores da vila ameaçam boicotar a final.
-**História:** O cais fica escondido numa névoa espessa que só os lutadores da vila atravessam sem se perder. Um mestre de artes marciais fundou ali um torneio que atrai combatentes de todo o sul, e o ki deles esquenta a névoa nas noites de luta. Os de fora são tolerados porque trazem apostas e plateia.
+**História:** O cais fica escondido numa névoa espessa que só os lutadores da vila atravessam sem se perder. Um mestre de artes marciais fundou ali um torneio que atrai combatentes de todo o sul, e a Energia Vital deles esquenta a névoa nas noites de luta. Os de fora são tolerados porque trazem apostas e plateia.
 **Boato:** O mestre fundador do torneio viveria escondido na névoa e só apareceria para enfrentar quem vencer sem trapaça.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1229,"id":1230,"code":"SB-180","name":"Cais da Névoa Oculto","sea":"Mar do Sul","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":6,"tier":"B","region":"Mar do Sul","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 
@@ -2057,7 +2057,7 @@
 `mar: Mar do Sul · cultura: Ilhas-Templo de Ki (Dragon Ball) · perigo: 4 · tier: D · região: Mar do Sul · zona: Superfície · tradição: ki · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
 **Autoridade:** Um velho mestre de artes marciais que vive atrás da cascata e é consultado em toda disputa.
 **Conflito atual:** O torneio da cascata foi comprado por um nobre da costa, e os lutadores honestos estão sendo derrotados por arranjo.
-**História:** A vila cresceu ao redor de uma cascata enorme que cai de um penhasco coberto de musgo. Lutadores de toda parte vêm treinar sob a água gelada para fortalecer o ki e disputar o torneio que acontece todo verão. Os moradores toleram a agitação porque a vila vive dos peregrinos e das apostas.
+**História:** A vila cresceu ao redor de uma cascata enorme que cai de um penhasco coberto de musgo. Lutadores de toda parte vêm treinar sob a água gelada para fortalecer a Energia Vital e disputar o torneio que acontece todo verão. Os moradores toleram a agitação porque a vila vive dos peregrinos e das apostas.
 **Boato:** Atrás da cascata haveria uma caverna com marcas de mãos na pedra, deixadas por um lutador que socou a rocha até moldá-la.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":1299,"id":1300,"code":"SB-250","name":"Vila da Cascata Antiga","sea":"Mar do Sul","culture":"Ilhas-Templo de Ki (Dragon Ball)","danger":4,"tier":"D","region":"Mar do Sul","specialZone":"Superfície","tradition":"ki","rumorOnly":false,"islandType":"neutra","stance":"tolera","authority":"§Autoridade","economy":"Treino, peregrinos e apostas do torneio","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato"} -->
 

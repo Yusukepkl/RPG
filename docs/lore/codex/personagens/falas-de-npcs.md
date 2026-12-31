@@ -142,7 +142,7 @@ obra original.
 - **Carvoeiro (atrito):** "Carvão bom vai primeiro pra forja do topo. Navio de fora leva a sobra, e só se pagar sem chorar."
 - **Figura conhecida — Geraldo Têmpera (Mar do Sul, civil):** *Segura a lâmina lascada contra a luz com as veias do pescoço saltando.* "Você usou aço de forja solar pra abrir cadeado? Sai correndo enquanto eu ainda tô pegando o martelo."
 
-### 5.8 Ilhas-Templo de Disciplina & Ki
+### 5.8 Ilhas-Templo de Disciplina & Energia Vital
 
 - **Juiz de torneio (aviso):** "Inscrição fecha ao meio-dia e não devolvo dinheiro de quem desistir no primeiro golpe. Chão quebrado sai da bolsa do perdedor."
 - **Vendedor de água na arquibancada (atrito):** "Um nobre já comprou três lutas de hoje. Se vocês quiserem aposta limpa, apostem em quem chegou de barco sem padrinho."

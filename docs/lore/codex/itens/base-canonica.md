@@ -30,12 +30,12 @@
 **História:** Usada na escolta silenciosa de tratados durante a Tradição Antiga.
 **Material:** Aço temperado em água gelada com pó de ardósia.
 **Aparência:** Katana fina de fio acinzentado fosco (sem reflexo).
-**Função:** Combate de precisão e condução limpa de chakra elétrico leve.
+**Função:** Combate de precisão e condução limpa de alento elétrico leve.
 **Funcionamento:** Reduz vibração harmônica ao cortar cordas ou armaduras leves.
 **Limitações:** Pode trincar contra impacto brutal de martelo gigante.
 **Obtenção:** Encomenda rara com NPC-008 ou recompensa de clã.
 **Relevância:** Símbolo de prestígio silencioso no Mar do Norte.
-**Resumo:** Combate de precisão e condução limpa de chakra elétrico leve.
+**Resumo:** Combate de precisão e condução limpa de alento elétrico leve.
 <!-- dados: {"_col":"DB.items","_ord":1,"id":"ITEM-002","name":"Lâmina de Aço Frio Neblina-Cinza","tag":"","rarity":"Rara.","origin":"LOC-003 (Arquipélago de Névoa-Tinta)","value":"","fields":{"Origem":"LOC-003 (Arquipélago de Névoa-Tinta)","Criador":"Mestre antigo do clã de NPC-008.","História":"§História","Material":"§Material","Aparência":"§Aparência","Função":"§Função","Funcionamento":"§Funcionamento","Capacidades":"Facilita TEC-002 e TEC-001.","Limitações":"§Limitações","Durabilidade":"Alta (se mantida seca e oleada).","Raridade":"Rara.","Valor econômico":"2.400.000 B$ (1.5x no Mar do Norte).","Condições de uso":"Técnica mínima de esgrima.","Compatibilidade":"SYS-003 e SYS-008.","Riscos":"Nenhum sobrenatural.","Obtenção":"§Obtenção","Proprietários anteriores":"Três batedores da Ponte dos Sete Nós.","Relevância":"§Relevância"},"summary":"§Resumo"} -->
 
 ## ITEM-003 — Sino de Cinza Baixa
@@ -150,7 +150,7 @@
 ## ITEM-010 — Rolo de Pergaminho Impermeável de Ardósia
 `coleção: DB.items`
 **Nome:** Rolo de Pergaminho Impermeável de Ardósia
-**História:** Base logística dos selos shinobi em mar aberto.
+**História:** Base logística dos selos dos selos em mar aberto.
 **Função:** Armazena mensagens cifradas, mapas ou selos de contenção (TEC-008) sem borrar na chuva.
 **Limitações:** Só suporta selos de nível baixo a médio (selos supremos rasgam a fibra).
 **Durabilidade:** Alta contra água; baixa contra fogo direto.
@@ -221,7 +221,7 @@
 **História:** Ardósia escura tirada de trincheira funda e trabalhada sob guarda de estaleiros navais para conter usuários de Fruta do Diabo.
 **Aparência:** Par curto de algemas cinza-chumbo sem brilho, com pinos rebatidos e chave redonda de três dentes.
 **Função:** Ao tocar a pele de quem carrega Fruta do Diabo, corta na hora o efeito do poder e rouba o fôlego do preso.
-**Limitações:** Não segura quem luta só com Haki, chakra, energia de maldição, magia ou dons despertos.
+**Limitações:** Não segura quem luta só com Haki, alento, energia de maldição, magia ou dons despertos.
 **Riscos:** O carcereiro que também tem Fruta do Diabo sofre Exaustão se encostar na face interna sem luva grossa.
 **Obtenção:** Contratos altos de escolta naval, apreensões em cais fechado ou tomada direta de prisão.
 **Relevância:** Mostra no ferro que nenhuma arte do mar vence todas as outras.

@@ -44,14 +44,14 @@ Este documento lista tudo o que já existia no códex único e cada ID planejado
 
 ## 2. Clãs de Selos (Naruto) — `clas-de-selos` (`SEL`)
 
-- **Obra-fonte:** Naruto · **Sistema único:** `chakra` · **Laço × Runeterra:** `respeito`
+- **Obra-fonte:** Naruto · **Sistema único:** `alento` · **Laço × Runeterra:** `respeito`
 - **Total de IDs planejados nesta expansão:** `170` (+ enriquecimento de `codex.md`, `4` ilhas `atlas-*`, `11` pares em `lacos.md` e fichas visuais `exp-*.json`)
 
 ### Já existe no códex
 - **Arquivos da cultura:** `codex.md`, `eventos-no-jogo.md`, `eventos.md`, `festas.md`, `marcos-no-jogo.md`, `marcos.md`, `poder-em-cena.md`
 - **Personagens:** `25` (16 `CAN-`, 8 pessoas comuns)
 - **Ilhas:** `1` `LOC-*` (LOC-003), `4` `atlas-*` (atlas-reino-das-dunas-de-areia-viva, atlas-ponte-da-geada-cinzenta, atlas-ilha-da-folha-fria, atlas-arquipelago-da-vila-do-sol-selado)
-- **Vias existentes (`chakra`):** `8` (VIA-CHK-FOGO, VIA-CHK-VENTO, VIA-CHK-RAIO, VIA-CHK-TERRA, VIA-CHK-AGUA, VIA-CHK-CURA-E-ILUSAO, VIA-CHK-PORTOES, VIA-CHK-LINHAGEM)
+- **Vias existentes (`alento`):** `8` (VIA-CHK-FOGO, VIA-CHK-VENTO, VIA-CHK-RAIO, VIA-CHK-TERRA, VIA-CHK-AGUA, VIA-CHK-CURA-E-ILUSAO, VIA-CHK-PORTOES, VIA-CHK-LINHAGEM)
 - **Marcos no jogo (`marcos-no-jogo.md`):** `6` · **Eventos/Festas (`eventos-no-jogo.md`):** `8` · **Itens (`itens/culturas/`):** `8`
 
 ### IDs planejados
@@ -65,7 +65,7 @@ Este documento lista tudo o que já existia no códex único e cada ID planejado
 - **Estágios (2):** `SEL-EST-mestre-dos-selos`, `SEL-EST-sabio-da-mare`
 - **Técnicas (24):** `SEL-TEC-01`, `SEL-TEC-02`, `SEL-TEC-03`, `SEL-TEC-04`, `SEL-TEC-05`, `SEL-TEC-06`, `SEL-TEC-07`, `SEL-TEC-08`, `SEL-TEC-09`, `SEL-TEC-10`, `SEL-TEC-11`, `SEL-TEC-12`, `SEL-TEC-13`, `SEL-TEC-14`, `SEL-TEC-15`, `SEL-TEC-16`, `SEL-TEC-17`, `SEL-TEC-18`, `SEL-TEC-19`, `SEL-TEC-20`, `SEL-TEC-21`, `SEL-TEC-22`, `SEL-TEC-23`, `SEL-TEC-24`
 - **Itens (18):** `SEL-ITM-01`, `SEL-ITM-02`, `SEL-ITM-03`, `SEL-ITM-04`, `SEL-ITM-05`, `SEL-ITM-06`, `SEL-ITM-07`, `SEL-ITM-08`, `SEL-ITM-09`, `SEL-ITM-10`, `SEL-ITM-11`, `SEL-ITM-12`, `SEL-ITM-13`, `SEL-ITM-14`, `SEL-ITM-15`, `SEL-ITM-16`, `SEL-ITM-17`, `SEL-ITM-18`
-- **Bestiário (12):** `SEL-BST-sapo-mensageiro-gama`, `SEL-BST-cobra-de-escamas-negras`, `SEL-BST-lesma-da-nevoa`, `SEL-BST-cao-farejador-ninja`, `SEL-BST-corvo-da-ilusao`, `SEL-BST-tubarao-de-chakra`, `SEL-BST-inseto-kikaichu`, `SEL-BST-falcao-de-tinta`, `SEL-BST-tartaruga-couraca-terra`, `SEL-BST-lobo-da-nevoa-fria`, `SEL-BST-escorpiao-das-dunas`, `SEL-BST-raposa-de-caudas-seladas`
+- **Bestiário (12):** `SEL-BST-sapo-mensageiro-gama`, `SEL-BST-cobra-de-escamas-negras`, `SEL-BST-lesma-da-nevoa`, `SEL-BST-cao-farejador-ninja`, `SEL-BST-corvo-da-ilusao`, `SEL-BST-tubarao-de-alento`, `SEL-BST-inseto-kikaichu`, `SEL-BST-falcao-de-tinta`, `SEL-BST-tartaruga-couraca-terra`, `SEL-BST-lobo-da-nevoa-fria`, `SEL-BST-escorpiao-das-dunas`, `SEL-BST-raposa-de-caudas-seladas`
 - **Facções (6):** `SEL-FAC-conselho-dos-cinco-portos`, `SEL-FAC-esquadrao-anbu`, `SEL-FAC-nuvem-vermelha`, `SEL-FAC-sete-espadachins-nevoa`, `SEL-FAC-cla-uzumaki-disperso`, `SEL-FAC-oficina-cientifica-ninja`
 - **Tripulações (6):** `SEL-TRP-esquadrao-kage-norte`, `SEL-TRP-corsarios-da-nevoa-rubra`, `SEL-TRP-patrulha-da-areia-dourada`, `SEL-TRP-batedores-da-nuvem`, `SEL-TRP-frota-do-redemoinho`, `SEL-TRP-mercenarios-da-chuva`
 - **Marcos no jogo (4):** `SEL-MAR-01`, `SEL-MAR-02`, `SEL-MAR-03`, `SEL-MAR-04`
@@ -140,14 +140,14 @@ Este documento lista tudo o que já existia no códex único e cada ID planejado
 
 ## 5. Dojôs da Lâmina Espiritual (Bleach) — `dojos-lamina-espiritual` (`DOJ`)
 
-- **Obra-fonte:** Bleach · **Sistema único:** `reiatsu` · **Laço × Runeterra:** `respeito`
+- **Obra-fonte:** Bleach · **Sistema único:** `pressão espiritual` · **Laço × Runeterra:** `respeito`
 - **Total de IDs planejados nesta expansão:** `170` (+ enriquecimento de `codex.md`, `8` ilhas `atlas-*`, `11` pares em `lacos.md` e fichas visuais `exp-*.json`)
 
 ### Já existe no códex
 - **Arquivos da cultura:** `codex.md`, `eventos-no-jogo.md`, `eventos.md`, `festas.md`, `marcos-no-jogo.md`, `marcos.md`, `poder-em-cena.md`
 - **Personagens:** `22` (12 `CAN-`, 8 pessoas comuns)
 - **Ilhas:** `0` `LOC-*` (nenhuma), `8` `atlas-*` (atlas-ilha-das-lanternas-molhadas, atlas-mosteiro-da-geada-de-verao, atlas-ilha-da-forja-silenciosa, atlas-cais-dos-afogados-brancos, atlas-fortaleza-das-mil-petalas-e-da-arena-de-ferro, atlas-rocha-do-sino-de-cinza, atlas-prisao-da-cadeira-negra-muken-das-profundezas, atlas-atol-dos-afogados-sem-nome-mar-morto-inferior)
-- **Vias existentes (`reiatsu`):** `5` (VIA-REI-CORPO-A-CORPO, VIA-REI-KIDO, VIA-REI-ELEMENTAL, VIA-REI-ARQUEIRO, VIA-REI-RESERVA)
+- **Vias existentes (`pressão espiritual`):** `5` (VIA-REI-CORPO-A-CORPO, VIA-REI-KIDO, VIA-REI-ELEMENTAL, VIA-REI-ARQUEIRO, VIA-REI-RESERVA)
 - **Marcos no jogo (`marcos-no-jogo.md`):** `6` · **Eventos/Festas (`eventos-no-jogo.md`):** `8` · **Itens (`itens/culturas/`):** `8`
 
 ### IDs planejados
@@ -161,7 +161,7 @@ Este documento lista tudo o que já existia no códex único e cada ID planejado
 - **Estágios (2):** `DOJ-EST-capitao-de-divisao`, `DOJ-EST-lamina-desperta`
 - **Técnicas (24):** `DOJ-TEC-01`, `DOJ-TEC-02`, `DOJ-TEC-03`, `DOJ-TEC-04`, `DOJ-TEC-05`, `DOJ-TEC-06`, `DOJ-TEC-07`, `DOJ-TEC-08`, `DOJ-TEC-09`, `DOJ-TEC-10`, `DOJ-TEC-11`, `DOJ-TEC-12`, `DOJ-TEC-13`, `DOJ-TEC-14`, `DOJ-TEC-15`, `DOJ-TEC-16`, `DOJ-TEC-17`, `DOJ-TEC-18`, `DOJ-TEC-19`, `DOJ-TEC-20`, `DOJ-TEC-21`, `DOJ-TEC-22`, `DOJ-TEC-23`, `DOJ-TEC-24`
 - **Itens (18):** `DOJ-ITM-01`, `DOJ-ITM-02`, `DOJ-ITM-03`, `DOJ-ITM-04`, `DOJ-ITM-05`, `DOJ-ITM-06`, `DOJ-ITM-07`, `DOJ-ITM-08`, `DOJ-ITM-09`, `DOJ-ITM-10`, `DOJ-ITM-11`, `DOJ-ITM-12`, `DOJ-ITM-13`, `DOJ-ITM-14`, `DOJ-ITM-15`, `DOJ-ITM-16`, `DOJ-ITM-17`, `DOJ-ITM-18`
-- **Bestiário (12):** `DOJ-BST-hollow-pescador-cais`, `DOJ-BST-menos-grande-neblina`, `DOJ-BST-adjuchas-pantera`, `DOJ-BST-vasto-lorde-espirito`, `DOJ-BST-borboleta-infernal`, `DOJ-BST-cao-espiritual-dojo`, `DOJ-BST-serpente-de-osso-branco`, `DOJ-BST-aguia-de-reiatsu`, `DOJ-BST-peixe-fantasma-rukongai`, `DOJ-BST-escorpiao-das-dunas-brancas`, `DOJ-BST-tigre-de-tinta-espiritual`, `DOJ-BST-arraia-da-garganta`
+- **Bestiário (12):** `DOJ-BST-hollow-pescador-cais`, `DOJ-BST-menos-grande-neblina`, `DOJ-BST-adjuchas-pantera`, `DOJ-BST-vasto-lorde-espirito`, `DOJ-BST-borboleta-infernal`, `DOJ-BST-cao-espiritual-dojo`, `DOJ-BST-serpente-de-osso-branco`, `DOJ-BST-aguia-de-pressão espiritual`, `DOJ-BST-peixe-fantasma-rukongai`, `DOJ-BST-escorpiao-das-dunas-brancas`, `DOJ-BST-tigre-de-tinta-espiritual`, `DOJ-BST-arraia-da-garganta`
 - **Facções (6):** `DOJ-FAC-gotei-treze-maritimo`, `DOJ-FAC-ordem-quincy-cruz`, `DOJ-FAC-espadas-das-dunas`, `DOJ-FAC-visoreds-exilados`, `DOJ-FAC-xcution-fullbringers`, `DOJ-FAC-divisao-real-alta`
 - **Tripulações (6):** `DOJ-TRP-barca-da-decima-primeira`, `DOJ-TRP-navio-da-quarta-cura`, `DOJ-TRP-frota-cruz-branca`, `DOJ-TRP-corsarios-da-mascara`, `DOJ-TRP-guarda-das-borboletas`, `DOJ-TRP-patrulha-de-karakura`
 - **Marcos no jogo (4):** `DOJ-MAR-01`, `DOJ-MAR-02`, `DOJ-MAR-03`, `DOJ-MAR-04`

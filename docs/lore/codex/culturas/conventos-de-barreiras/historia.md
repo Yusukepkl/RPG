@@ -29,7 +29,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** Após a passagem de uma ameaça temida no passado, pedaços de seu poder foram selados em caixas de ferro e espalhados por santuários.
 **Guerras e viradas:** Vigilantes passaram séculos trocando cofres de ilha sempre que o lacre começava a atrair pragas menores.
 **Quedas e cicatrizes:** A perda gradual de alguns mapas criou roubos clandestinos e surtos inesperados em portos pobres.
-**Figuras marcantes:** Monges da Cinza, ferreiros do norte e aliados shinobi especializados em contenção.
+**Figuras marcantes:** Monges da Cinza, ferreiros do norte e aliados dos selos especializados em contenção.
 **Legado hoje:** Os santuários lacrados perto do Portal do Inferno e a caça permanente por amuletos roubados.
 **Fonte:** jujutsu-kaisen.fandom.com/wiki/Reizan_Sukuna
 

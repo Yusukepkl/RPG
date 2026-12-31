@@ -73,8 +73,8 @@ Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripu
 
 - **Matéria (`Alquimia`):** domina pedra, ferro, água, ar e terreno físico. **Não cria vida, não toca a alma e não fere maldições** nem corpos imateriais (Logia ou espíritos passam sem efeito direto).
 - **Contra Físico (`Ferro Negro`) e Técnico (`Arsenal`):** grande vantagem tática contra aço comum — se conhece a liga, o alquimista pode desmontar escudos, armas e muros ao toque.
-- **Homúnculos (`Maldição` `[adaptação]`):** regeneram de feridas comuns; sofrem vantagem diante de **Espírito (Haki/Reiatsu)** e cedem quando a reserva interna se esgota.
-- **Contra Mana, Chakra, Nen e Ki:** altera o campo de batalha (cobertura, fogo, estacas), mas não anula energia alheia no ar.
+- **Homúnculos (`Maldição` `[adaptação]`):** regeneram de feridas comuns; sofrem vantagem diante de **Espírito (Haki/Pressão Espiritual)** e cedem quando a reserva interna se esgota.
+- **Contra Mana, Alento, Aura e Energia Vital:** altera o campo de batalha (cobertura, fogo, estacas), mas não anula energia alheia no ar.
 - **Anulações nomeadas `[adaptação]`:** **Anti-Magia** não corta alquimia (que é Matéria, não Mana); **Kairouseki** só trava Fruta do Diabo; cortar ou molhar o círculo interrompe a transmutação.
 
 ## Personagens — Mar do Sul e Grande Linha

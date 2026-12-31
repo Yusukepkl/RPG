@@ -1358,15 +1358,18 @@ const UVP_TECNICAS_PT = Object.freeze({
   category: { 'Ninjutsu': 'Arte Furtiva', 'Taijutsu': 'Arte Corporal', 'Genjutsu': 'Arte da Ilusão', 'Fūinjutsu': 'Arte de Selamento', 'Dōjutsu': 'Arte do Olhar', 'Kekkei Genkai': 'Herança de Sangue', 'Kekkei Tōta': 'Herança Tripla', 'Senjutsu': 'Arte do Eremita', 'Kinjutsu': 'Arte Proibida', 'Shinjutsu': 'Arte Divina', 'Kuchiyose': 'Invocação', 'Karma / Ferramenta Ninja': 'Marca e Ferramentas' }, // técnicas: nome antigo de propósito
   nature: { 'Katon': 'Fogo', 'Suiton': 'Água', 'Doton': 'Terra', 'Fūton': 'Vento', 'Raiton': 'Raio', 'Yin': 'Espírito', 'Yang': 'Corpo', 'Yin-Yang': 'Espírito e corpo', 'Divino (Shinjutsu)': 'Divino' } // técnicas: nome antigo de propósito
 });
+/** Nomes dos sistemas de poder em português (31/12): no save, só o valor que é o nome inteiro de um sistema muda. */
+const UVP_SISTEMAS_PT = Object.freeze({ 'Chakra / Ninjutsu': 'Alento / Artes Furtivas', 'Reiatsu / Lâmina Espiritual': 'Lâmina Espiritual', 'Chakra': 'Alento', 'Reiatsu': 'Pressão Espiritual', 'Nen': 'Aura', 'Ki': 'Energia Vital' }); // sistemas: nome antigo de propósito
 function uvpTecnicasEmPortugues(obj, depth = 0) {
   if (!obj || typeof obj !== 'object' || depth > 40) return obj;
-  if (Array.isArray(obj)) { obj.forEach(v => uvpTecnicasEmPortugues(v, depth + 1)); return obj; }
+  if (Array.isArray(obj)) { obj.forEach((v, i) => { if (typeof v === 'string' && UVP_SISTEMAS_PT[v]) obj[i] = UVP_SISTEMAS_PT[v]; else uvpTecnicasEmPortugues(v, depth + 1); }); return obj; }
   for (const k of Object.keys(obj)) {
     const v = obj[k];
     if (typeof v === 'string' && UVP_TECNICAS_PT[k]) {
       const nv = UVP_TECNICAS_PT[k][v] || (k === 'nature' ? v.replace(/^(.+) \((?:Shakuton|Ranton|Jiton|Enton|Jinton|Bakuton|Mokuton|Futton|Hyōton|Yōton|Kōton|Shōton|Taifū)\)$/, '$1') : v);
       if (nv !== v) obj[k] = nv;
-    } else if (typeof v === 'string' && k === 'origin' && /^(Canônico \((Naruto|Shippūden|Boruto)\)|Original \(Ilhas Shinobi\))$/.test(v)) obj[k] = 'Clãs de Selos';
+    } else if (typeof v === 'string' && k === 'origin' && /^(Canônico \((Naruto|Shippūden|Boruto)\)|Original \(Ilhas Shinobi\))$/.test(v)) obj[k] = 'Clãs de Selos'; // sistemas: nome antigo de propósito
+    else if (typeof v === 'string' && UVP_SISTEMAS_PT[v]) obj[k] = UVP_SISTEMAS_PT[v];
     else if (v && typeof v === 'object') uvpTecnicasEmPortugues(v, depth + 1);
   }
   return obj;

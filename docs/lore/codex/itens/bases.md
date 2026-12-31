@@ -47,7 +47,7 @@
 
 ## IB-CHK-5 — Pílula de soldado
 `slot: consumivel · tipo: Pílula · sistema: chakra · eixo: EI · rank: D · coleção: ITEM_BASES`
-**Nota:** Concentrado de ervas que devolve chakra em batalha.
+**Nota:** Concentrado de ervas que devolve alento em batalha.
 <!-- dados: {"_col":"ITEM_BASES","_ord":9,"id":"IB-CHK-5","name":"Pílula de soldado","slot":"consumivel","kind":"Pílula","system":"chakra","axis":"EI","baseRank":"D","note":"§Nota","restores":"energy"} -->
 
 ## IB-JJK-1 — Ferramenta amaldiçoada de lâmina curta
@@ -101,7 +101,7 @@
 
 ## IB-REI-1 — Lâmina espiritual sem nome
 `slot: arma · tipo: Katana · sistema: reiatsu · eixo: PD · rank: D · coleção: ITEM_BASES`
-**Nota:** Espada que ainda não revelou o nome; cresce com o reiatsu do portador.
+**Nota:** Espada que ainda não revelou o nome; cresce com a Pressão Espiritual do portador.
 <!-- dados: {"_col":"ITEM_BASES","_ord":20,"id":"IB-REI-1","name":"Lâmina espiritual sem nome","slot":"arma","kind":"Katana","system":"reiatsu","axis":"PD","baseRank":"D","note":"§Nota"} -->
 
 ## IB-REI-2 — Arco de partículas espirituais
@@ -121,7 +121,7 @@
 
 ## IB-REI-5 — Pílula de recuperação de alma
 `slot: consumivel · tipo: Pílula · sistema: reiatsu · eixo: EI · rank: D · coleção: ITEM_BASES`
-**Nota:** Pílula que acalma a alma e devolve reiatsu.
+**Nota:** Pílula que acalma a alma e devolve pressão espiritual.
 <!-- dados: {"_col":"ITEM_BASES","_ord":24,"id":"IB-REI-5","name":"Pílula de recuperação de alma","slot":"consumivel","kind":"Pílula","system":"reiatsu","axis":"EI","baseRank":"D","note":"§Nota","restores":"energy"} -->
 
 ## IB-NEN-1 — Ioiôs de aço pesado

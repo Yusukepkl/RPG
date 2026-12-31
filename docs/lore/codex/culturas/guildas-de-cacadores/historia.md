@@ -36,7 +36,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 ## CAC-HIS-04 — O Borralho de Cartas da Ilha da Ganância
 `cultura: Guildas de Caçadores (Hunter x Hunter) · era: era-04 · coleção: CACADORES_HISTORIA`
 **Era:** era-04
-**Resumo:** Um grupo reservado ergueu ilha fechada movida a contratos de Nen onde aventureiros testavam coragem e astúcia.
+**Resumo:** Um grupo reservado ergueu ilha fechada movida a contratos de Aura onde aventureiros testavam coragem e astúcia.
 **Guerras e viradas:** Muitos piratas ficaram presos por ganância até jovens treinados ensinarem cooperação simples.
 **Quedas e cicatrizes:** Batalhas no porto quebraram mitos sobre técnicas invencíveis sem trabalho de equipe.
 **Figuras marcantes:** Dante Amaral, Gilmar Brito, Beatriz Nóbrega, Gon e Caio Vasques.
@@ -46,7 +46,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 ## CAC-HIS-05 — A Crise das Formigas no Arquipélago NGL
 `cultura: Guildas de Caçadores (Hunter x Hunter) · era: era-05 · coleção: CACADORES_HISTORIA`
 **Era:** era-05
-**Resumo:** Criaturas vindas das águas proibidas tomaram ilhas verdes aprendendo rápido a falar e usar Nen.
+**Resumo:** Criaturas vindas das águas proibidas tomaram ilhas verdes aprendendo rápido a falar e usar Aura.
 **Guerras e viradas:** Uma força-tarefa de elite cercou o palácio em batalha brutal que custou a vida do presidente.
 **Quedas e cicatrizes:** Pequenas vilas desapareceram do mapa antes do veneno e da coragem encerrarem o cerco.
 **Figuras marcantes:** Aurélio Fontoura, Azmar, Talin, Valmir Cardoso, Jonas Azevedo e Simão Veríssimo.

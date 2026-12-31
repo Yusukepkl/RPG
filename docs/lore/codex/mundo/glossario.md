@@ -65,10 +65,10 @@
 **Definição:** Técnica de controle físico e ritmo respiratório originada nos tempos antigos dos clãs.
 <!-- dados: {"_col":"GLOSSARY_EXT_60","_ord":12,"term":"Respiração de Maré","category":"Poder","def":"§Definição"} -->
 
-## gl-chakra-selos — Chakra / Selos
+## gl-alento-selos — Alento / Selos
 `categoria: Poder · coleção: GLOSSARY_EXT_60`
 **Definição:** Disciplina energética e gestual cultivada em ilhas nebulosas do mesmo mundo.
-<!-- dados: {"_col":"GLOSSARY_EXT_60","_ord":13,"term":"Chakra / Selos","category":"Poder","def":"§Definição"} -->
+<!-- dados: {"_col":"GLOSSARY_EXT_60","_ord":13,"term":"Alento / Selos","category":"Poder","def":"§Definição"} -->
 
 ## gl-energia-amaldicoada — Energia Amaldiçoada
 `categoria: Poder · coleção: GLOSSARY_EXT_60`

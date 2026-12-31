@@ -79,35 +79,35 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 `original: sim · sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 1 · rank: C · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Sempre que um arremesso ou talho de Akali pega o oponente, um risco redondo acende no piso ao redor dele. Pisar fora dessa borda esquenta a faca curta com vigor fresco, estica o alcance do corte seguinte e recupera um gole de fôlego.
 **Custo e limite:** Força Akali a gingar para longe e voltar direto para cima do alvo, denunciando o caminho para quem lê passada; se o inimigo correr depressa demais fora do risco, o sinal apaga sem pagar nada.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-akali-golpe-dos-cinco-pontos — Leque de Cinco Ferros
 `original: sim · sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 2 · rank: B · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Num estalo de punho Akali espalha cinco lâminas curtas em leque à frente; o ferro corta tudo dentro do cone pequeno e quem leva justo na pontinha extrema sente os joelhos travarem no chão.
 **Custo e limite:** Chupa boa parte do fôlego em cada arremesso repetido e morre cedo contra quem guarda distância; errar o palmo da borda desperdiça a freada na corrida rival.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-akali-protecao-do-crepusculo — Bomba de Breu e Névoa
 `original: sim · sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 2 · rank: B · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Akali quebra um vidro de fumaça preta que abre anel baixo pelos tornozelos dos brigões; ali dentro o vulto dela foge da vista normal, o pé fica leve e o fôlego enche depressa enquanto arma o próximo corte.
 **Custo e limite:** Cada ataque entrega a silhueta por um piscar antes de ela afundar na névoa de novo, e pancada cega de varrer área, fogo solto ou faísca larga ainda pega em cheio lá dentro.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-akali-investida-shuriken — Puxada da Estrela de Ferro
 `original: sim · sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 3 · rank: B · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Ela vira de costas num salto soltando uma estrela de ferro reta que crava no primeiro adversário ou espeta na própria nuvem de fumaça. Ao repuxar a marca, Akali voa feito seta direto ao ponto e fecha com pancada de bota.
 **Custo e limite:** Se o ferro parar num peão qualquer ou errar o alvo certo, a puxada joga Akali num canto péssimo; quem mete empurrão ou trava no caminho corta o voo bem na metade.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-akali-execucao-perfeita — Salto de Dois Talhos
 `original: sim · sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 5 · rank: A · campeão: Akali · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Akali salta sobre um rival num risco reto que fere todo mundo na travessia; depois de uma piscada curta, arranca de novo em linha aberta fincando o aço mais fundo quanto mais gasto e sangrando estiver o corpo alvo.
 **Custo e limite:** O primeiro pulo exige inimigo vivo perto como apoio e o intervalo antes do segundo avanço deixa brecha para desvio ou contra-golpe; gastar o corte final em alvo inteiro desperdiça metade da força.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-akshan-lutando-sujo — Gatilho de Três Estalos
@@ -1654,35 +1654,35 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 `original: sim · sistema: reiatsu · escola: Dança das Lâminas · estágio: 1 · rank: B · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** A cada manobra que arranha um adversário, outra lâmina prateada acorda e gira mais ligeiro em volta de Irelia. Quando o conjunto inteiro canta em tom dourado, os cortes voam num ritmo febril que abre couro e carne.
 **Custo e limite:** Segurar as pontas afiadas pede contato constante na briga; uma pausa pequena longe de alvo apaga o brilho dourado e derruba toda a embalação.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-irelia-surto-da-lamina — Voo de Ferro em Cadeia
 `original: sim · sistema: reiatsu · escola: Dança das Lâminas · estágio: 2 · rank: A · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Irelia risca o ar num piscar até o alvo, cravando um talho limpo que lhe paga um gole de fôlego. Se derruba a presa ou consome a marca de outra manobra, já vira o calcanhar pronta para voar no próximo corpo.
 **Custo e limite:** Errar o compasso e pousar sem alvo marcado nem baixa feita deixa a guerreira plantada bem no meio da turma rival sem corda para voltar.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-irelia-danca-desafiadora — Véu de Lâminas Retesadas
 `original: sim · sistema: reiatsu · escola: Dança das Lâminas · estágio: 2 · rank: A · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Irelia crava as solas e trança as lâminas num véu giratório que amortece golpes físicos de qualquer flanco. Ao soltar o ar, todas as pontas voam para frente num corte reto cuja força cresce conforme segurou o preparo.
 **Custo e limite:** Enquanto segura o véu ela vira estátua no chão, alvo fácil para magia e empurrão bruto que passam direto pela rede de aço.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-irelia-dueto-impecavel — Costura de Dois Pregos
 `original: sim · sistema: reiatsu · escola: Dança das Lâminas · estágio: 3 · rank: A · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Dois pregos finos caem em pontos separados do tabuado e se puxam num fio cortante que atravessa todo o vão entre eles. Quem fica na linha perde o passo tonto e carrega no peito a marca acesa das lâminas.
 **Custo e limite:** A costura leva um compasso para fechar depois que a primeira ponta bate no piso, deixando tempo bom para rolar de lado.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-irelia-lamina-da-vanguarda — Cercado de Estacas Finas
 `original: sim · sistema: reiatsu · escola: Dança das Lâminas · estágio: 5 · rank: S · campeão: Irelia · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Irelia atira o enxame inteiro de aço à frente feito muralha que arrebenta no primeiro encontro e se abre em cercado pontudo cravado no chão. Quem leva o choque ganha a marca, e cruzar as estacas rasga a pele e amarra a perna.
 **Custo e limite:** O cercado impõe respeito mais no susto do que na grossura: parrudo valente ainda briga ali dentro se a espadachim errar o primeiro mergulho.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-ivern-amigo-da-floresta — Trato de Casca e Toca
@@ -2039,35 +2039,35 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: B · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Cada pancada ou magia encaixada em adversário principal acende os arcos duplos às costas do conjurador, encurtando a espera até poder soltar o próximo cântico dobrado.
 **Custo e limite:** Ficar longe da troca ou acertar apenas peões comuns deixa a roda quieta e empurra o próximo fôlego maior para depois.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-karma-chama-interior — Chama Interior (Karma Q)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: A · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Uma bola cor de jade explode ao tocar o primeiro alvo, ferindo e travando quem anda por perto. Impulsionada pelo cântico dobrado, risca o chão em círculo lento que explode de novo com bem mais estrago.
 **Custo e limite:** Para no primeiro obstáculo à frente, e o trecho marcado pelo segundo estouro dá tempo de escapar para quem tira o pé depressa.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-karma-decisao-absorta — Decisão Absorta (Karma W)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: A · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Um cordão dourado se estica até o rival próximo; se aguentar até o fim sem partir pela distância, amarra as botas da presa no piso. Sob o cântico dobrado, ainda fecha feridas de quem lançou tanto ao abrir quanto ao fechar o laço.
 **Custo e limite:** Oponente ligeiro arrebenta a corda correndo para fora do raio e mata de uma vez a amarra e a cura final.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-karma-inspiracao — Inspiração (Karma E)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: A · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Um manto claro veste o aliado escolhido, engolindo pancadas e dando embalo às botas. Somado ao cântico dobrado, vira onda larga que dá proteção grossa ao alvo principal e ainda reparte cobertura ao bando colado.
 **Custo e limite:** A camada fina aguenta pouco quando a turma se espalha; parceiro longe demais fica sem proteção nenhuma.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-karma-mantra — Mantra (Karma R)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 5 · rank: S · campeão: Karma · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O conjurador puxa fôlego fundo e acende o poder nas costas, levantando a próxima técnica básica a uma escala bem maior: estouro em dobro no chão, laço que também fecha ferida ou cobertura para o convés inteiro.
 **Custo e limite:** Não machuca ninguém sozinho e cobra cabeça fria na escolha; gastar fora de hora deixa o grupo sem resposta na pior hora.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-karthus-desafio-da-morte — Desafio da Morte (Karthus P)
@@ -2214,70 +2214,70 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 1 · rank: B · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O portador briga pelo próprio pulso contra a foice viva que segura: derrubar gente ágil alimenta a astúcia do corte furtivo para emboscadas, enquanto bater em corpos grossos nutre a fome bruta da lâmina que bebe vigor nos rasgos.
 **Custo e limite:** Enquanto nenhum dos dois lados vence a disputa, o lutador carrega metade de cada força e patina se brigar no terreno errado.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-kayn-corte-ceifador — Corte Ceifador (Kayn Q)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 2 · rank: A · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Avança agachado num arranco e gira logo depois a foice comprida rente aos calcanhares, rasgando carne e madeira em dois tempos sem respiro. O cabo largo varre meio círculo de uma só puxada.
 **Custo e limite:** O avanço curto joga o atacante no meio da roda; um passo de lado na hora certa já escapa do segundo arco.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-kayn-alcance-da-lamina — Alcance da Lâmina (Kayn W)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 2 · rank: A · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Risca a curva da foice numa faixa estreita à frente, abrindo corte fundo e atrasando pernas. Pelo lado furtivo, o portador segue andando enquanto um vulto faz o talho; pelo lado faminto, o impacto joga os alvos para o alto.
 **Custo e limite:** Sem dominar o lado furtivo, precisa plantar os pés ao erguer a haste, mostrando o ângulo exato a quem vigia o ombro.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-kayn-passo-das-sombras — Passo das Sombras (Kayn E)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 3 · rank: A · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O corpo escorre para dentro da alvenaria e atravessa paredão, amurada ou rocha inteira feito fumaça viva, remendando cortes rasos enquanto desliza pelos vãos fechados da fortaleza ou do porão.
 **Custo e limite:** Qualquer golpe certeiro devolve peso à carne e encurta o passeio; em terreno limpo sem muro onde enfiar o ombro, o truque morre quase na hora.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-kayn-transgressao-do-umbral — Transgressão do Umbral (Kayn R)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 5 · rank: S · campeão: Kayn · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Quem ataca escorrega para dentro de um rival já riscado pelo seu ferro, viajando oculto sob a pele alheia até saltar para fora com a foice aberta — ou arrancar fôlego gordo da presa quando o cabo faminto domina o braço.
 **Custo e limite:** Só abre passagem se tiver tirado sangue do alvo um instante antes; se o hospedeiro correr para junto dos amigos, o salto cai no meio de uma emboscada.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-kennen-marca-da-tormenta — Marca da Tormenta (Kennen P)
 `sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 1 · rank: C · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Cada impacto carregado gruda uma chispa azulada no casaco do oponente; juntando três sinais no mesmo peito, um estalo forte trava músculos e juntas no lugar enquanto devolve fôlego rápido ao lutador.
 **Custo e limite:** Quem se afasta e espera a carga escorrer para a terra apaga o sinal antes que a trava congele a guarda.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-kennen-shuriken-trovejante — Shuriken Trovejante (Kennen Q)
 `sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 2 · rank: B · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** A mão dispara uma estrela de ferro zunindo numa reta limpa, encharcada de raio seco, que espeta o primeiro ombro achado e deixa uma fagulha acesa sob o pano. O assobio corta o ar antes mesmo de a luz chegar.
 **Custo e limite:** Qualquer caixote, marujo ou escudo no meio da linha engole a peça inteira e livra quem se esconde logo atrás.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-kennen-surto-eletrico — Surto Elétrico (Kennen W)
 `sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 2 · rank: B · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** De vez em quando um arremesso sai com carga dobrada e, ao disparar o surto, chicoteia arcos de raio do próprio casaco para atingir juntos todos os rivais já salpicados pelas chispas.
 **Custo e limite:** Soltado contra quem não traz sinal elétrico nenhum, o choque se perde no piso sem morder — precisa preparar o alvo antes.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-kennen-investida-relampago — Rabada de Enguia-Branca (Kennen E)
 `sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 3 · rank: B · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O lutador se encolhe num novelo de faíscas brancas que desliza pelo meio das filas dando choque em cada perna raspada, e desfaz a bola logo depois para bater em ritmo acelerado com cheiro de ferro molhado.
 **Custo e limite:** Enquanto corre embrulhado no raio, não consegue mirar estrela nem aparar porrada, perdendo o embalo se um tranco travar o caminho.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-kennen-turbilhao-cortante — Turbilhão Cortante (Kennen R)
 `sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 5 · rank: A · campeão: Kennen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Uma gaiola de raios gira em torno do corpo, endurecendo a postura enquanto descargas seguidas batem em todo rival dentro do aro e acumulam travas elétricas sobre o grupo inteiro.
 **Custo e limite:** A tormenta acompanha só os pés de quem conjura e pesa pesado no fôlego; gente ágil sai da roda e espera o clarão acabar.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-khazix-ameaca-invisivel — Ameaça Invisível (Raspal das Fendas P)
@@ -2842,37 +2842,37 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 
 ## RUN-HAB-master-yi-ataque-duplo — Ataque duplo (Tetsuro Kanda P)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: B · campeão: Tetsuro Kanda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Após encadear alguns cortes seguidos de espada, o lutador emenda duas estocadas quase no mesmo piscar, antes do braço rival voltar ao prumo. O compasso seco aquece o reiatsu e segura a pressão no duelo curto.
+**Efeito narrativo:** Após encadear alguns cortes seguidos de espada, o lutador emenda duas estocadas quase no mesmo piscar, antes do braço rival voltar ao prumo. O compasso seco aquece a Pressão Espiritual e segura a pressão no duelo curto.
 **Custo e limite:** Exige trocação seguida sem pausa; um empurrão ou corrida para longe desmonta a cadência e obriga a contar tudo outra vez.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-master-yi-ataque-alpha — Ataque Alpha (Tetsuro Kanda Q)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: A · campeão: Tetsuro Kanda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Some num lampejo de aço sem levar golpe enquanto costura vários inimigos vizinhos — ou repete tudo num alvo sozinho. Sai da investida escolhendo o lado de chegada, já colado com golpes comuns encurtando a próxima ida.
 **Custo e limite:** Adversário calejado segura a trava para o instante exato em que as botas voltam ao chão; errar o lado de saída joga o espadachim direto na boca de uma cilada.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-master-yi-meditar — Meditar (Tetsuro Kanda W)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: A · campeão: Tetsuro Kanda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** Ajoelha com a espada firme contra o peito e aquieta o reiatsu para fechar talhos enquanto absorve pancada dura sem rachar ossos. O primeiro momento da guarda segura tranco grosso com folga, aliviando devagar se mantiver a calma.
+**Efeito narrativo:** Ajoelha com a espada firme contra o peito e aquieta a Pressão Espiritual para fechar talhos enquanto absorve pancada dura sem rachar ossos. O primeiro momento da guarda segura tranco grosso com folga, aliviando devagar se mantiver a calma.
 **Custo e limite:** Ficar fincado num ponto vira isca fácil para tiro de longe, cerco ou chute pesado que derruba a postura; cortado cedo, o respiro para de curar e deixa a guarda aberta.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-master-yi-estilo-wuju — Respiro de Aço Liso (Tetsuro Kanda E)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: A · campeão: Tetsuro Kanda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
-**Efeito narrativo:** A espada zumbe fino quando o reiatsu desce para o gume, fazendo cada corte passar direto por couraça, malha e escudo grosso como faca em manteiga quente durante o transe curto.
+**Efeito narrativo:** A espada zumbe fino quando a Pressão Espiritual desce para o gume, fazendo cada corte passar direto por couraça, malha e escudo grosso como faca em manteiga quente durante o transe curto.
 **Custo e limite:** Passado o fôlego do golpe, o aço volta a enroscar em chapa pesada; além disso, rival veloz que ganha distância faz desperdiçar o melhor tempo da carga.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-master-yi-highlander — Highlander (Tetsuro Kanda R)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 5 · rank: S · campeão: Tetsuro Kanda · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** A mente seca tudo que atrapalha: pernas atravessam lama, gelo e corda sem frear enquanto o braço gira a espada em borrão. Cada rival tombado no meio da corrida reacende o gás e apronta de novo as outras técnicas.
 **Custo e limite:** Ignora lentidão, mas corrente travada, cegueira e empurrão seco ainda quebram o embalo. Se não derrubar ninguém logo, o transe apaga cobrando cãibra no pescoço e nos braços.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-mel-esplendor-calcinante — Esplendor Calcinante (Mel P)
@@ -3939,7 +3939,7 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** ferro_negro
 **Fonte:** criação do jogo
 
-## RUN-HAB-riven-explosao-de-ki — Explosão de Ki (Riven W)
+## RUN-HAB-riven-explosao-de-ki — Explosão de Energia Vital (Riven W)
 `sistema: ferro_negro · escola: Legião de Ferro de Noxus · estágio: 2 · rank: B · campeão: Riven · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O punho da arma pulsa um estalo seco em anel curto ao redor dos ombros, sacudindo e travando quem insiste em colar no corpo. A pausa breve abre espaço pra emendar mais talhos ou escapulir da roda.
 **Custo e limite:** A vibração cobre apenas um palmo bem apertado em torno de quem bate. Quem dispara flecha ou tiro de longe nem sente o vento e devolve chumbo sem perigo.
@@ -4240,39 +4240,39 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 **Sistema base:** energia_amaldicoada
 **Fonte:** criação do jogo
 
-## RUN-HAB-shen-barreira-de-ki — Barreira de Ki (Shen P)
+## RUN-HAB-shen-barreira-de-ki — Barreira de Energia Vital (Shen P)
 `sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 1 · rank: B · campeão: Shen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Junta uma película serena em volta do corpo toda vez que executa outra manobra, segurando pancada direta e voltando mais depressa quando atrapalha o plano do rival.
 **Custo e limite:** Não fecha duas vezes seguidas sem pausa; pede cabeça fria pra alternar movimentos no compasso certo da trocação.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-shen-ataque-crepusculo — Ataque Crepúsculo (Shen Q)
 `sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 2 · rank: A · campeão: Shen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Puxa a lâmina espiritual de volta pro punho; se a folha rasga o rival no caminho de volta, pesa a fuga dele e carrega os três cortes seguintes com fio implacável.
 **Custo e limite:** Rende bem menos quando a espada volta no vazio sem encostar em ninguém, prendendo a pressão ao alcance curto do braço.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-shen-refugio-espiritual — Roda de Lanternas Claras (Shen W)
 `sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 2 · rank: A · campeão: Shen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Levanta uma cúpula clara em volta da espada que absorve golpes simples de fora pra dentro, salvando o portador e qualquer parceiro enfiado naquela roda.
 **Custo e limite:** Dura só um fôlego curto e não para feitiço nem estrago em área larga, obrigando o grupo a sair dali rápido se a briga escorregar pro lado.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-shen-corrida-das-sombras — Corrida das Sombras (Shen E)
 `sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 3 · rank: A · campeão: Shen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Arranca em disparada baixa atravessando obstáculos e inimigos, provoca quem é tocado pra virar a lâmina pro próprio peito e recompõe alento a cada acerto.
 **Custo e limite:** Errar o alinhamento joga o defensor sozinho no meio da tropa adversária sem saída rápida, virando alvo fácil de quem atira de longe.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-shen-manter-a-uniao — Laço de Fita Trocada (Shen R)
 `sistema: chakra · escola: Mosteiro-do-Prumo · estágio: 5 · rank: S · campeão: Shen · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Cobre um parceiro lá longe com um escudo grosso enquanto fecha os olhos parado no lugar, surgindo colado ao protegido instantes depois ao atravessar o terreno inteiro.
 **Custo e limite:** Qualquer empurrão ou pancada que tonteie corta o transe antes do salto, deixando o aliado só com o escudo gasto e o defensor travado longe dali.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-shyvana-armadura-de-escamas — Armadura de Escamas (Shyvana P)
@@ -5644,35 +5644,35 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 `sistema: reiatsu · escola: Caçadores de Azakana · estágio: 1 · rank: B · campeão: Yone · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O lutador alterna entre o aço forjado para a carne e uma espada rubra de espírito, repartindo a pressão entre talho comum e corte espiritual enquanto apura a leitura das frestas da guarda.
 **Custo e limite:** A dança das duas lâminas exige contato de perto e perde fio sempre que o combatente não consegue emendar golpes em sequência.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-yone-aco-mortal — Aço Mortal (Yone Q)
 `sistema: reiatsu · escola: Caçadores de Azakana · estágio: 2 · rank: A · campeão: Yone · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** A estocada seca fura a linha à frente com a lâmina comum; após encaixar duas batidas seguidas, o espadachim se atira junto de uma rajada de ar que ergue quem tenta barrar a passagem.
 **Custo e limite:** A rajada frontal denuncia a direção do bote por um instante e castiga quem avança caso o rival pule para o lado.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-yone-fenda-espiritual — Fenda Espiritual (Yone W)
 `sistema: reiatsu · escola: Caçadores de Azakana · estágio: 2 · rank: A · campeão: Yone · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Um arco largo da lâmina rubra rasga o espaço em leque à frente, cobrando tributo no vigor do alvo e puxando uma película protetora que engrossa quanto mais inimigos forem atingidos.
 **Custo e limite:** Girar no ar sem acertar ninguém devolve só um sopro magro de guarda e deixa o peito escancarado para o troco.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-yone-desatar-da-alma — Desatar da Alma (Yone E)
 `sistema: reiatsu · escola: Caçadores de Azakana · estágio: 3 · rank: A · campeão: Yone · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O duelista solta o espírito para fora da carne por um fôlego curto, correndo leve e deixando marcas em cada golpe acertado antes de estalar de volta para o corpo rasgando a ferida marcada.
 **Custo e limite:** O casco parado fica à vista no ponto de saída, obrigando o atacante a encerrar o bote antes que cerquem o lugar do retorno.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-yone-destino-selado — Destino Selado (Yone R)
 `sistema: reiatsu · escola: Caçadores de Azakana · estágio: 5 · rank: S · campeão: Yone · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Num clarão reto, o guerreiro atravessa uma faixa longa de terreno, puxa todos os alcançados para o meio do talho e surge atrás da fila com as duas lâminas cruzadas no ar.
 **Custo e limite:** O risco luminoso no piso dá fôlego para esquivas laterais, e errar o corredor deixa o atacante sozinho no meio do bando rival.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-yorick-pastor-de-almas — Pastor de Almas (Yorick P)
@@ -5714,35 +5714,35 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 1 · rank: C · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Quando o golpe encaixa em cheio numa fresta crítica da guarda, as contas da atiradora soltam uma centelha serena que atravessa além da proteção comum de couro e metal.
 **Custo e limite:** A centelha só acende nos acertos mais finos, passando despercebida em trocas apressadas ou desordenadas.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-yunara-cultivacao-do-espirito — Cultivação do Espírito (Yunara Q)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: B · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Cada acerto contínuo carrega o pulso da combatente com calma acumulada; ao soltar a reserva, suas mãos disparam em cadência acelerada e espalham estilhaços claros contra rivais próximos.
 **Custo e limite:** Se ficar sem atacar por um tempo comprido, a carga murcha depressa e obriga a recomeçar o preparo do zero.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-yunara-arco-do-julgamento-arco-da-ruina — Arco do Julgamento | Arco da Ruína (Yunara W)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 2 · rank: B · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Uma conta giratória voa à frente, freia perto dos inimigos e se alarga num pulso lento no ponto final; durante o transe, o disparo vira um feixe reto e veloz que rasga a fila inteira e segura o avanço.
 **Custo e limite:** A conta comum pede leitura de trajetória antes de alcançar quem foge, enquanto o feixe reto entrega de graça a posição de quem atirou.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-yunara-passos-de-kanmei-sombra-intocavel — Passos de Kanmei | Sombra Intocável (Yunara E)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 3 · rank: B · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** A combatente desliza leve por entre obstáculos com um arranco de fôlego, sobretudo quando avança contra um rival; em transe, troca a corrida por um salto curto e seco em qualquer rumo.
 **Custo e limite:** O embalo comum esfria rápido depois da saída e entrega poucas escapatórias caso seja cortado por armadilhas ou cordas no piso.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-yunara-transcendencia-do-eu — Transcendência do Eu (Yunara R)
 `sistema: reiatsu · escola: Respiro de Aço Liso · estágio: 5 · rank: A · campeão: Yunara · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O espírito da lutadora entra em transe fundo em que a carga já acende cheia sem precisar de preparo, trocando a conta lenta pelo feixe reto veloz e os passos leves pela arrancada seca.
 **Custo e limite:** O estado elevado passa depressa e, quando a luz apaga, a usuária volta ao compasso paciente sob risco de sobrar sem fôlego.
-**Sistema base:** reiatsu
+**Sistema base:** pressão espiritual
 **Fonte:** criação do jogo
 
 ## RUN-HAB-yuumi-amizade-felina — Amizade Felina (Yuumi P)
@@ -5854,35 +5854,35 @@ Todas as habilidades oficiais (passiva e quatro técnicas) dos campeões de Leag
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 1 · rank: B · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Contra um rival já cansado e sangrando, as lâminas de pulso cravam ainda mais fundo na primeira pancada limpa.
 **Custo e limite:** O golpe reforçado pede fôlego entre uma entrada e outra no mesmo alvo e não entrega vantagem contra quem ainda está inteiro.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-zed-shuriken-laminado — Shuriken Laminado (Zed Q)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 2 · rank: A · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Um disco giratório de quatro pontas atravessa a fila perdendo força depois do primeiro corpo; cada cópia de piche armada por perto lança um segundo disco no mesmo compasso.
 **Custo e limite:** Furar quem está atrás exige mira fina, pois qualquer vigia ou pilastra na frente come o corte principal.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-zed-sombra-viva — Sombra Viva (Zed W)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 2 · rank: A · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** Uma silhueta de breu desliza à frente copiando cada giro e arremesso do usuário, deixando ainda trocar de lugar com ela num estalo de dedo.
 **Custo e limite:** A cópia desmancha depressa e, uma vez gasta para entrar ou escapar, deixa o assassino sem fuga rápida caso o cerco aperte.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-zed-corte-sombrio — Corte Sombrio (Zed E)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 3 · rank: A · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** As lâminas dos punhos descrevem um corte curto e raso em volta da cintura; quando repetido por uma cópia de breu, o talho também pesa os joelhos de quem tenta correr.
 **Custo e limite:** Sozinho o giro mal alcança um passo à frente e quase não atrasa ninguém sem uma cópia bem plantada perto.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-zed-marca-fatal — Carimbo de Pena Trocada (Zed R)
 `sistema: chakra · escola: Pacto-do-Breu · estágio: 5 · rank: S · campeão: Zed · cultura: Runeterra (League of Legends) · coleção: RUNETERRA_HABILIDADES`
 **Efeito narrativo:** O atacante some num piscar, brota atrás da presa deixando uma cópia parada no ponto de partida e crava um selo no peito; logo depois, o carimbo detona somando parte de cada corte feito nesse intervalo.
 **Custo e limite:** Se a vítima se fechar em proteção ou cortar a sequência logo após o pulo, o estouro final fecha bem mais magro.
-**Sistema base:** chakra
+**Sistema base:** alento
 **Fonte:** criação do jogo
 
 ## RUN-HAB-zeri-bateria-viva — Bateria Viva (Zeri P)

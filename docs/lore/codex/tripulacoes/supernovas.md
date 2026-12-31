@@ -8,9 +8,9 @@
 
 ## sn-02 — Bando do Selo Carmesim
 `mar: Mar do Oeste · coleção: SUPERNOVA_CREWS_BASE`
-**História:** Oriundos de uma ilha com forte cultura shinobi do mesmo mundo, operam como navegadores discretos e mercenários de elite.
+**História:** Oriundos de uma ilha com forte cultura dos selos do mesmo mundo, operam como navegadores discretos e mercenários de elite.
 **historyLog 1 › text:** Registrada como rival em expansão no Mar do Oeste.
-<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":1,"id":"sn-02","name":"Bando do Selo Carmesim","sea":"Mar do Oeste","ship":"Santuário Flutuante","motto":"Nenhum muro resiste a um bom pacto.","hasFruit":true,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Disputa por Pergaminho Costeiro","background":"§História","supernovas":[{"name":"Renzo Kuro","age":22,"role":"Capitão / Shinobi Naval","bounty":132000000,"style":"Selos rápidos e lâmina curta","hasFruit":false},{"name":"Aya Shinkai","age":19,"role":"Apoio / Especialista","bounty":104000000,"style":"Paramecia menor de impacto cinético","hasFruit":true}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
+<!-- dados: {"_col":"SUPERNOVA_CREWS_BASE","_ord":1,"id":"sn-02","name":"Bando do Selo Carmesim","sea":"Mar do Oeste","ship":"Santuário Flutuante","motto":"Nenhum muro resiste a um bom pacto.","hasFruit":true,"evolutionStage":"Estreante (Mesmo Patamar)","progressPct":18,"currentArc":"Disputa por Pergaminho Costeiro","background":"§História","supernovas":[{"name":"Renzo Kuro","age":22,"role":"Capitão / Guerreiro Naval dos Selos","bounty":132000000,"style":"Selos rápidos e lâmina curta","hasFruit":false},{"name":"Aya Shinkai","age":19,"role":"Apoio / Especialista","bounty":104000000,"style":"Paramecia menor de impacto cinético","hasFruit":true}],"historyLog":[{"day":1,"text":"§historyLog 1 › text"}]} -->
 
 ## sn-03 — Matilha de Bronze
 `mar: Mar do Norte · coleção: SUPERNOVA_CREWS_BASE`

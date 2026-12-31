@@ -2071,7 +2071,7 @@
 ## WB-250 — Cais do Vento Gelado
 `mar: Mar do Oeste · cultura: Clãs de Selos (Naruto) · perigo: 4 · tier: D · região: Mar do Oeste · zona: Superfície · tradição: chakra · tipo de ilha: neutra · postura: tolera · coleção: ALL_ISLANDS`
 **Autoridade:** O chefe do clã do cais, mestre em selos de vento, decide quem atraca e quem volta para o mar.
-**Economia:** Vendem pergaminhos de selo, cordas tratadas com chakra e escolta de ninjas para cargas valiosas.
+**Economia:** Vendem pergaminhos de selo, cordas tratadas com alento e escolta de ninjas para cargas valiosas.
 **Conflito atual:** Um pergaminho proibido do clã foi roubado, e o vento gelado do cais passou a soprar fora de época.
 **História:** O cais fica numa ilha de rochas frias onde o vento corta como lâmina e congela as cordas dos navios. O clã que vive ali aprendeu a guiar o vento com selos de mão e tolera estrangeiros desde que respeitem suas regras.
 **Boato:** Ninjas jovens do clã contam que o pergaminho roubado ensina a prender uma tempestade dentro de um barril.
@@ -3206,7 +3206,7 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 
 **Aparência.** Uma torre redonda de pedra clara domina o porto neutro, cercada por casas de apostas, alojamentos baratos e barracas de ferreiro trabalhando até tarde. O barulho de palma batendo, gongo e grito de plateia se ouve já na entrada do quebra-mar.
 
-**Poder dominante.** Guildas de Caçadores & Contratos (Hunter x Hunter — Nen). A torre serve de escola de base e arena classificatória no Mar do Oeste, onde lutadores descobrem pela primeira vez que força bruta não segura quem domina aura.
+**Poder dominante.** Guildas de Caçadores & Contratos (Hunter x Hunter — Aura). A torre serve de escola de base e arena classificatória no Mar do Oeste, onde lutadores descobrem pela primeira vez que força bruta não segura quem domina aura.
 
 **Quem manda.** A Comissão da Guilda dos Caçadores mantém a neutralidade do porto; quem mata fora do ringue perde a licença e vira alvo do próprio mural.
 
@@ -3216,7 +3216,7 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 2. **Camila**, enfermeira de ringue. Quer comprar bandagem limpa e remédio de verdade pra parar de remendar osso com tala improvisada. Segredo: trata de graça um lutador banido que dorme no porão da arena.
 3. **Diego**, garoto engraxate. Quer juntar o suficiente pra fazer a inscrição do exame de caçador quando crescer. Segredo: conhece as passagens de serviço atrás das arquibancadas onde os organizadores combinam chaves.
 
-**Com poder.** **Kazuo Yamada (obra: Hunter x Hunter)** · Especialista/Professor · Nen (estágio 3, Ten/Zetsu/Ren/Gyo/Ko — Reforço) · rank B. Ensina aura devagar e recusa abrir nós à força de quem chega com pressa ou sangue nos olhos; severo quando alguém usa Nen contra civil.
+**Com poder.** **Kazuo Yamada (obra: Hunter x Hunter)** · Especialista/Professor · Aura (estágio 3, Ten/Zetsu/Ren/Gyo/Ko — Reforço) · rank B. Ensina aura devagar e recusa abrir nós à força de quem chega com pressa ou sangue nos olhos; severo quando alguém usa Aura contra civil.
 
 **Conflito.** Um lutador veterano sem licença tá intimidando novatos no corredor usando aura hostil pra forçar desistência e faturar nas apostas paralelas. Expor o esquema sem prova irrita os donos da casa de apostas; subir no ringue contra ele sem preparo custa lesão séria de vários dias.
 
@@ -3239,7 +3239,7 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 
 **Aparência.** Casas simples de madeira cinzenta se espremem em torno de um cais enlameado e de uma clínica pequena com fila na calçada desde o nascer do sol. O cheiro de álcool de erva, caldo quente e maré baixa toma a rua inteira.
 
-**Poder dominante.** Guildas de Caçadores & Contratos (Hunter x Hunter — Nen inicial) convivendo com comércio marítimo pobre. Caçadores usam o porto pra negociar ervas raras e recompensas locais, enquanto atravessadores seguram o preço dos remédios.
+**Poder dominante.** Guildas de Caçadores & Contratos (Hunter x Hunter — Aura inicial) convivendo com comércio marítimo pobre. Caçadores usam o porto pra negociar ervas raras e recompensas locais, enquanto atravessadores seguram o preço dos remédios.
 
 **Quem manda.** Um conselho de mercadores cobra caro pelo sal e pelos remédios importados; a Marinha só aparece quando atrasa o tributo trimestral.
 
@@ -3249,7 +3249,7 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 2. **Marcos**, remador de barcaça. Quer pagar a dívida da cirurgia da mãe que já dobrou de juros em dois meses. Segredo: aceitou transportar uma carga sem rótulo pro bando Bruma de Esmeralda pra quitar a dívida.
 3. **Aline**, balconista da botica. Quer abrir o próprio ponto sem depender do patrão ganancioso. Segredo: sabe que o patrão dilui metade dos remédios vendidos pros pescadores.
 
-**Com poder.** **Fábio Correia (obra: Hunter x Hunter)** · Médico/Combatente · Nen (estágio 2, Emissão inicial) · rank C. Atende quem não tem dinheiro, grita quando vê exploração no preço de remédio e resolve na mão se o atravessador pagar capanga pra fechar a clínica.
+**Com poder.** **Fábio Correia (obra: Hunter x Hunter)** · Médico/Combatente · Aura (estágio 2, Emissão inicial) · rank C. Atende quem não tem dinheiro, grita quando vê exploração no preço de remédio e resolve na mão se o atravessador pagar capanga pra fechar a clínica.
 
 **Conflito.** Um surto de febre portuária atingiu os estivadores e o único carregamento de remédio da semana tá retido no barco de um mercador exigindo o triplo do preço. Tomar a carga à força traz a Marinha atrás do navio; pagar do próprio bolso quebra o caixa da tripulação.
 
@@ -3613,7 +3613,7 @@ Códex: `LOC-011`, `MYS-003`, `ITEM-005`
 `mar: Mar do Oeste · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Torre Celestial e Arenas Brancas · tier: C–SS · tipo: ilha · coleção: CACADORES_ILHAS`
 **Autoridade:** Conselho da arena e donos de andar
 **Economia:** Apostas legais, escolas de luta, hospedagem e comércio
-**Conflito atual:** Novatos sem Nen sofrem quedas graves ao desafiar veteranos cedo demais.
+**Conflito atual:** Novatos sem Aura sofrem quedas graves ao desafiar veteranos cedo demais.
 **História:** Torre alta esbelta de pedra clara dominando quarteirões cheios de bandeiras e barracas.
 **Clima e vizinhos:** Sol firme quase o ano inteiro com tardes ventosas.
 **Rivalidades:** Competição feroz por fama entre promotores de luta.

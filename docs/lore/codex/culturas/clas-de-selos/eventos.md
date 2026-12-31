@@ -1,7 +1,7 @@
 # Eventos da Cultura: Clãs de Selos & Névoa Costeira
 
 ## Resumo
-- Seis ganchos de cena ligados a chakra, selamento, escoltas e desertores dos clãs de selos pelo mapa.
+- Seis ganchos de cena ligados a alento, selamento, escoltas e desertores dos clãs de selos pelo mapa.
 - Três eventos locais em portos e canais (**Mar do Norte** e **Grande Linha**), fáceis de encaixar numa parada de reabastecimento.
 - Dois eventos que mexem com rotas, preços e patrulhas de regiões inteiras (**Mar do Norte** e **Grande Linha**).
 - Um evento raro no **Mar do Leste** com passagem curta de figura do Novo Mundo por motivo próprio, sem resgate grátis.
@@ -15,7 +15,7 @@
 ## Local 1 — Selo rachado no cais de salga
 **Escopo:** Local · **Região:** Mar do Norte (Arquipélago de Névoa-Tinta, `LOC-003`) · **Faixa de rank:** D–B.
 
-**Envolvidos:** **Fumio Nakano** (rank D) e aprendizes da Ordem dos Selos Ocultos querem refazer às pressas o papel de contenção de uma balsa antes que a tinta de chakra vaze na água do cais. Dois carregadores da Rede do Lacre (rank D) rasgaram o selo de propósito para esconder caixas de selos ilegais no fundo falso da embarcação.
+**Envolvidos:** **Fumio Nakano** (rank D) e aprendizes da Ordem dos Selos Ocultos querem refazer às pressas o papel de contenção de uma balsa antes que a tinta de alento vaze na água do cais. Dois carregadores da Rede do Lacre (rank D) rasgaram o selo de propósito para esconder caixas de selos ilegais no fundo falso da embarcação.
 
 **Como chega ao capitão:** Encontro direto ao atracar. O nevoeiro cheira a carvão molhado, peixes boiam imóveis perto da prancha e um moleque de bandana corre com pincel e balde de cola.
 
@@ -71,7 +71,7 @@
 ## Regional 2 — Escolta na tempestade de raio
 **Escopo:** Regional · **Região:** Grande Linha — Paraíso (rotas entre ilhas de floresta e bases da Marinha) · **Faixa de rank:** B–S.
 
-**Envolvidos:** **Seiji Okada** (rank S) e **Renzo Shimada** (rank B) escoltam um ex-mensageiro desertor que aceitou entregar mapas de oficinas secretas de pergaminhos. Mercenários de chakra comprados por agentes de **Kyosuke Sawada** (rank B–A em campo) cercam o porto de escala para calar a testemunha antes do depoimento.
+**Envolvidos:** **Seiji Okada** (rank S) e **Renzo Shimada** (rank B) escoltam um ex-mensageiro desertor que aceitou entregar mapas de oficinas secretas de pergaminhos. Mercenários de alento comprados por agentes de **Kyosuke Sawada** (rank B–A em campo) cercam o porto de escala para calar a testemunha antes do depoimento.
 
 **Como chega ao capitão:** Jornal noticia bloqueio repentino num porto de floresta por "nevoeiro fora de época"; no cais, marinheiros sussurram que uma equipe de selos pediu barco rápido de apoio.
 
@@ -85,7 +85,7 @@
 ## Raro 1 — O caderno de rascunhos do sapo
 **Escopo:** Raro · **Região:** Mar do Leste (porto de pesca comum) · **Faixa de rank:** E–C no porto (visitante **SS** em passagem curta de 1 a 3 cenas, sem resgate grátis).
 
-**Envolvidos:** **Goro Ishida** (Novo Mundo, rank SS) desceu ao Mar do Leste atrás de um livro barato vendido numa banca usada — dentro das páginas há códigos de espionagem sobre rotas do Novo Mundo. Dois vigias renegados de chakra (rank C) chegaram antes e pressionam o livreiro para queimar o estoque inteiro.
+**Envolvidos:** **Goro Ishida** (Novo Mundo, rank SS) desceu ao Mar do Leste atrás de um livro barato vendido numa banca usada — dentro das páginas há códigos de espionagem sobre rotas do Novo Mundo. Dois vigias renegados de alento (rank C) chegaram antes e pressionam o livreiro para queimar o estoque inteiro.
 
 **Como chega ao capitão:** Encontro numa barraca de livros molhados de maresia. Um homem alto de cabelo branco ri alto folheando um romance ruim enquanto dois sujeitos de capa escura cercam o vendedor.
 
