@@ -2671,7 +2671,14 @@
     tradeGoods,
     buyInsuranceOrg001,
     runNavalInspection,
-    inspectItemForCounterfeit
+    inspectItemForCounterfeit,
+    codexItemPrice: (itemId, locId) => {
+      const it = window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.findCodexItem(itemId) : null;
+      if (!it) return null;
+      const econ = getIslandEconomy(locId || (ensureState() && ensureState().voyage.currentLocId) || 'LOC-001');
+      const mult = econ ? econ.effectiveMult : 1;
+      return { itemId: it.id, name: it.name, rank: it.tier, basePrice: it.price, price: Math.round(it.price * mult), mult };
+    }
   });
 
   // ---------------------------------------------------------------------------
@@ -2834,6 +2841,8 @@
     portOffers,
     portAct,
     beastLore,
+    beastsOf: (sea) => beastsOf(sea),
+    codexBeasts: (sea, opts) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.codexBeastsOf(sea, opts) : []),
     craftMulticulturalGauntletRecipe,
     evolveGauntlet1of1,
     getState: () => { const v = ensureState(); return v ? v.craft : null; }
@@ -3746,6 +3755,7 @@
     add(coreTechniquesFor(sysId, path));
     add(pathTechniques(path));
     add(pathCultureTechniques(path));
+    if (window.UVP_LORE_MOTOR && path) add(window.UVP_LORE_MOTOR.codexTechsForPath(path));
     if (ps.birthrightAwake) {
       add(pathTechniques(powerPathById(ps.birthright)));
       add(pathCultureTechniques(powerPathById(ps.birthright), { fromStage: POWER_BIRTHRIGHT.awakensAt }));
@@ -3754,6 +3764,7 @@
     const second = POWER_PATH_RULES.second;
     add(pathTechniques(powerPathById(ps.secondPath)), t => ({ stage: t.stage + second.stageDelay, cost: Math.round(t.cost * second.costMult), secondPath: true }));
     add(pathCultureTechniques(powerPathById(ps.secondPath), second), () => ({ secondPath: true }));
+    if (window.UVP_LORE_MOTOR && ps.secondPath) add(window.UVP_LORE_MOTOR.codexTechsForPath(powerPathById(ps.secondPath), second), () => ({ secondPath: true }));
     add(allSystemTechniques(sysId).filter(t => ps.learnedExtra.includes(t.id)));
     return Array.from(out.values()).sort((a, b) => a.stage - b.stage);
   }
@@ -3930,6 +3941,10 @@
         const t = d.akuma.techniquesByType[type].find(x => x.id === id);
         if (t) return { tech: t, systemId: 'akuma_no_mi', fruitType: type };
       }
+    }
+    if (window.UVP_LORE_MOTOR) {
+      const ct = window.UVP_LORE_MOTOR.findCodexTech(id);
+      if (ct && ct.system) return { tech: ct, systemId: ct.system };
     }
     return null;
   }
@@ -4188,6 +4203,17 @@
     if (!ps || !activeSystemIds(ps).includes(found.systemId)) return { ok: false, msg: 'Essa técnica não pertence aos poderes do capitão.', blockedByRule: 'POWER-NOT-OWNED' };
     if (found.systemId === 'akuma_no_mi' && ps.fruit && found.fruitType !== ps.fruit.type) return { ok: false, msg: 'Essa técnica é de outro tipo de fruta.', blockedByRule: 'POWER-NOT-OWNED' };
     if (o.fruitSuppressed && found.systemId === 'akuma_no_mi') return { ok: false, msg: 'A fruta está desligada (Pedra do Mar ou água parada).', blockedByRule: 'NULL-KAIROUSEKI' };
+    const bearerFx = window.UVP_EQUIPMENT_ENGINE && typeof window.UVP_EQUIPMENT_ENGINE.bearerSpecialEffects === 'function' ? window.UVP_EQUIPMENT_ENGINE.bearerSpecialEffects() : null;
+    if (bearerFx && bearerFx.suppressedSystems && bearerFx.suppressedSystems.includes(found.systemId)) {
+      const viaPet = bearerFx.ruleIds && bearerFx.ruleIds.includes('petricita');
+      return {
+        ok: false,
+        msg: viaPet
+          ? 'Petricita carregada pelo capitão cala ' + (found.systemId === 'akuma_no_mi' ? 'a Fruta do Diabo' : 'a mana') + ' enquanto estiver com ele.'
+          : 'A fruta está desligada (Kairouseki carregado pelo capitão).',
+        blockedByRule: viaPet ? 'SPECIAL-PETRICITA' : 'NULL-KAIROUSEKI'
+      };
+    }
     const own = sheetTechniques(ps, found.systemId).find(t => t.id === found.tech.id);
     if (!own) return { ok: false, msg: found.tech.name + ' é de um caminho que o capitão não segue.', blockedByRule: 'POWER-PATH' };
     found.tech = own;
@@ -4512,7 +4538,7 @@
    */
   function techniqueLore(techId) {
     const found = findTechnique(techId);
-    return found && found.tech.culture ? { name: found.tech.name, sign: found.tech.sign, effect: found.tech.effect, limit: found.tech.limit } : null;
+    return found && (found.tech.culture || found.tech.codexTech) ? { name: found.tech.name, sign: found.tech.sign, effect: found.tech.effect, limit: found.tech.limit } : null;
   }
 
   /** Texto legível da regra de interação, para telas e Códex. */
@@ -4595,6 +4621,10 @@
     getNarrativeSummary,
     techniqueLore,
     describeInteractionRules,
+    codexTechniquesForPath: (pathId, late) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.codexTechsForPath(typeof pathId === 'string' ? powerPathById(pathId) : pathId, late) : []),
+    specialRuleById: (id) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.specialRuleById(id) : null),
+    cultureRuleFor: (sysId) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.cultureRuleBySystem(sysId) : null),
+    evaluateSpecialRules: (ctx) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.evaluateCombatSpecialRules(ctx) : null),
   });
 
   // ---------------------------------------------------------------------------
@@ -6962,7 +6992,9 @@
   }
 
   function catalogItem(itemId) {
-    return (typeof findCatalogItem === 'function') ? findCatalogItem(String(itemId || '')) : null;
+    const base = (typeof findCatalogItem === 'function') ? findCatalogItem(String(itemId || '')) : null;
+    if (base) return base;
+    return window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.findCodexItem(itemId) : null;
   }
 
   function gearLog(g, text) {
@@ -7081,6 +7113,32 @@
       out.pieces.push({ slot, instId: inst.instId, itemId: inst.itemId, name: eff.item ? pieceName(inst, eff.item) : inst.itemId, rank: inst.rank, axis: eff.axis, power: eff.power, armor: eff.armor, steps: eff.steps, condition: eff.condition, overStage: eff.overStage, affinity: eff.affinity, durability: inst.durability, maxDurability: inst.maxDurability });
     });
     return out;
+  }
+
+  /**
+   * Regras especiais ativas pelo que o capitão carrega ou equipa agora (Petricita, Gelo Verdadeiro,
+   * armas Darkin, Vazio, Kairouseki, etc.). Carregar Petricita silencia a fruta mesmo sem equipar.
+   */
+  function bearerSpecialEffects() {
+    if (!window.UVP_LORE_MOTOR) return null;
+    const v = ensureState();
+    const g = v && v.gear;
+    const carried = [];
+    if (g && g.items) {
+      const equippedIds = new Set(Object.values(g.equipped || {}).filter(Boolean));
+      Object.values(g.items).forEach(inst => {
+        if (!inst || !inst.itemId) return;
+        const item = catalogItem(inst.itemId);
+        if (!item || !Array.isArray(item.specialRules) || !item.specialRules.length) return;
+        // Petricita, Kairouseki e Vazio agem só de carregar; armas/materiais de uso agem quando equipados.
+        const passive = item.specialRules.filter(r => r === 'petricita' || r === 'kairouseki' || r === 'vazio' || r === 'nevoa_negra');
+        if (equippedIds.has(inst.instId)) carried.push(item);
+        else if (passive.length) carried.push({ specialRules: passive });
+      });
+    }
+    const ps = ensurePowerSheet();
+    const stage = ps ? activeSystemIds(ps).reduce((best, id) => Math.max(best, stageForXp(ps.mastery[id]).stage), 1) : 1;
+    return window.UVP_LORE_MOTOR.evaluateBearerRules(carried, { stage, hasFruit: Boolean(ps && ps.fruit) });
   }
 
   /** Fração do dano físico que passa pela armadura (armorK / (armorK + armadura)). */
@@ -7279,13 +7337,16 @@
       if (!rest.length) return;
       picked.push(rest[Math.floor(detHash('loja|' + key + '|' + restockDay + '|' + salt) * rest.length)]);
     };
-    for (let n = 0; n < t.shopSize && picked.length < pool.length; n++) take(n % 2 === 0 && local.length ? local : pool, n);
+    const codexPicks = window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.pickCodexShopItems(key, range.region, range, restockDay, Math.min(2, Math.floor(t.shopSize / 2)), sys) : [];
+    const baseSlots = Math.max(1, t.shopSize - codexPicks.length);
+    for (let n = 0; n < baseSlots && picked.length < pool.length; n++) take(n % 2 === 0 && local.length ? local : pool, n);
+    codexPicks.forEach(ci => { if (picked.length < t.shopSize && !picked.some(x => x.id === ci.id)) picked.push(ci); });
     const mult = localPriceMult(key);
     return {
       locId: key,
       region: range.region,
       restockDay,
-      items: picked.map(i => ({ itemId: i.id, name: i.name, rank: i.tier, slot: i.slot, axis: i.axis, kind: i.kind, system: i.system, price: Math.round(i.price * mult) }))
+      items: picked.map(i => ({ itemId: i.id, name: i.name, rank: i.tier, slot: i.slot, axis: i.axis, kind: i.kind, system: i.system, culture: i.culture || '', rarity: i.rarity || '', price: Math.round(i.price * mult) }))
     };
   }
 
@@ -7460,7 +7521,9 @@
     const minIdx = Math.min(cap, rankIndex(range.min));
     let n = 0;
     const rank = rollRank(() => detHash('saque-rank|' + defenderId + '|' + salt + '|' + (n++)), RANK_TIERS[cap], RANK_TIERS[minIdx]);
-    const pool = ensureItemsCatalog().filter(i => !i.curated && i.tier === rank);
+    const basePool = ensureItemsCatalog().filter(i => !i.curated && i.tier === rank);
+    const codexPool = window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.codexItemsPool({ rank, excludeCurated: true }) : [];
+    const pool = basePool.concat(codexPool);
     if (!pool.length) return null;
     return pool[Math.floor(detHash('saque-item|' + defenderId + '|' + salt) * pool.length)];
   }
@@ -7522,7 +7585,9 @@
     const range = locationRankRange(currentLocId());
     let n = 0;
     const rank = rollRank(() => detHash('achado-rank|' + salt + '|' + (n++)), range.max, range.min);
-    const pool = ensureItemsCatalog().filter(i => !i.curated && i.tier === rank);
+    const basePool = ensureItemsCatalog().filter(i => !i.curated && i.tier === rank);
+    const codexPool = window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.codexItemsPool({ rank, excludeCurated: true }) : [];
+    const pool = basePool.concat(codexPool);
     if (!pool.length) return { ok: false, msg: 'Nada de valor no baú.' };
     const item = pool[Math.floor(detHash('achado-item|' + salt) * pool.length)];
     return acquireItem(item.id, { source: 'achado no mar' });
@@ -8155,7 +8220,11 @@
 
   // ---- 16. Criaturas do bestiário ----
 
-  function beastsOf(sea) { return codexOr('BESTIARY_CATALOG_60', []).filter(b => b.sea === sea && BEAST_MATERIALS[b.family]); }
+  function beastsOf(sea) {
+    const base = codexOr('BESTIARY_CATALOG_60', []).filter(b => b.sea === sea && BEAST_MATERIALS[b.family]);
+    const merged = window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.beastsForHunt(sea, base) : base;
+    return merged.filter(b => b && BEAST_MATERIALS[b.family]);
+  }
   function beastRecord(id) { return Object.assign({ study: 0, day: 0, fled: 0, hunted: 0 }, (ensureState().craft.beasts || {})[id]); }
 
   /** A criatura cujo rastro está por perto nestes dias, ou null. As mais fortes aparecem menos. Só leitura. */
@@ -8202,7 +8271,7 @@
   }
   /** O que o bando já sabe de uma criatura, um pedaço por estudo. */
   function beastLore(id) {
-    const b = codexOr('BESTIARY_CATALOG_60', []).find(x => x.id === id);
+    const b = codexOr('BESTIARY_CATALOG_60', []).find(x => x.id === id) || (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.findCodexBeast(id) : null);
     const rec = beastRecord(id);
     return b ? { study: rec.study, steps: BEAST_RULES.studySteps, hunted: Boolean(rec.hunted), known: [b.rumorSummary, b.confirmedLore, 'Ponto fraco: ' + b.weakness].slice(0, rec.study) } : null;
   }
@@ -8461,7 +8530,9 @@
     itemForClass,
     locationRankRange,
     narrationList: gearNarrationList,
-    describeForNarration: describeGearForNarration
+    describeForNarration: describeGearForNarration,
+    codexItems: (opts) => (window.UVP_LORE_MOTOR ? window.UVP_LORE_MOTOR.codexItemsPool(opts) : []),
+    bearerSpecialEffects
   });
 
   // ---------------------------------------------------------------------------

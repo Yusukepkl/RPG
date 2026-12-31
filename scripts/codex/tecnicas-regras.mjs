@@ -362,3 +362,228 @@ export function montarTecnicas({ textos }, viasDoJogo) {
   for (const id of regras.keys()) problemas.push(`${id}: tem regra, mas não existe no códex`);
   return { colecoes, problemas };
 }
+
+const NOME_DO_CODIGO_3 = /^[A-Z]{3}-TEC-\d{3}$/;
+
+const VIAS_POR_ESCOLA = {
+  alquimia: {
+    'Ajuste de Mola e Encaixe': ['ACO-E-PEDRA'],
+    'Traço de Terra e Alívio': ['CORPO-E-ERVAS'],
+    'Centelha de Luva Seca': ['CHAMA'],
+    'Quebra de Emenda Curta': ['DESMONTE'],
+    'Moldagem de Pedra e Verga': ['ACO-E-PEDRA', 'SANGUE-CATALISADOR'],
+    'Enxerto de Carne Proibido': ['CORPO-E-ERVAS', 'SANGUE-CATALISADOR']
+  },
+  arsenal_vigilante: {
+    'Dedução e Perícia de Docas': ['DETETIVE'],
+    'Acrobacia e Sombras Urbanas': ['ACROBATA'],
+    'Arqueria Tática e Cabos': ['ATIRADOR'],
+    'Ocultismo de Beco e Talismãs': ['DETETIVE'],
+    'Química Tática e Toxinas': ['QUIMICO'],
+    'Estratégia de Cartel e Contingência': ['DETETIVE', 'ACROBATA', 'ATIRADOR']
+  },
+  chakra: {
+    'Lacre de Papel Impermeável': ['TERRA', 'CURA-E-ILUSAO'],
+    'Miragem de Bruma e Lente': ['AGUA', 'CURA-E-ILUSAO'],
+    'Apito de Contrato Marinho': ['AGUA', 'TERRA'],
+    'Taijutsu de Toque de Nó Vital': ['PORTOES', 'LINHAGEM'],
+    'Sintonia de Mar e Rocha': ['VENTO', 'TERRA'],
+    'Batedoria de Fio e Farejador': ['FOGO', 'RAIO']
+  },
+  energia_amaldicoada: {
+    'Cerco de Tenda e Lacre': ['BARREIRA'],
+    'Ofício da Veia Selada': ['INATA'],
+    'Ordem de Garganta Fechada': ['INATA', 'BARREIRA'],
+    'Escolta de Papel e Breu': ['SOMBRAS'],
+    'Inversão de Pulso e Sutura': ['BARREIRA', 'PUNHO'],
+    'Troca de Carne e Vigor': ['FERRAMENTA', 'PUNHO', 'ENERGIA-ASPERA']
+  },
+  fator_mutante: {
+    'Trava e Recado de Mente': ['MENTE'],
+    'Regência de Rajada e Nevoeiro': ['ELEMENTOS'],
+    'Puxo de Âncora e Prego': ['METAL'],
+    'Couro Fechado e Faro': ['FERAL'],
+    'Descarga de Lente e Carga': ['ENERGIA'],
+    'Pulo Curto e Troca de Rosto': ['PASSAGEM']
+  },
+  ferro_negro: {
+    'Chapa de Viga de Campo': ['LAMINA-MASSIVA'],
+    'Balestra e Mecanismos de Cerco': ['CACADOR'],
+    'Guarda de Cavalaria e Lança': ['DUELISTA'],
+    'Sal e Ritos Contra Sombra': ['MARCADO', 'CACADOR'],
+    'Reza de Giz e Raiz': ['MARCADO'],
+    'Sabres Tortos de Areia': ['DUELISTA', 'CACADOR']
+  },
+  haki: {
+    'Dança de Sola Quente': ['ARMAMENTO'],
+    'Trama de Aços Cruzados': ['DUAS-CORES'],
+    'Pugilato de Maré Funda': ['ARMAMENTO'],
+    'Leitura de Barômetro e Alísio': ['OBSERVACAO'],
+    'Engenharia dos Búzios de Pressão': ['ARMAMENTO', 'OBSERVACAO'],
+    'Seis Artes da Marinha': ['DUAS-CORES', 'ARMAMENTO']
+  },
+  ki: {
+    'Palma de Onda Direta': ['CASCO'],
+    'Prática do Pouso Alto': ['GARCA'],
+    'Método do Estiramento Verde': ['EREMITA'],
+    'Freio de Rastro Vital': ['EREMITA', 'GARCA'],
+    'Jogo de Vara e Giro': ['CASCO', 'GUERREIRO'],
+    'Forja de Lastro Pesado': ['GUERREIRO', 'CASCO']
+  },
+  mana: {
+    'Feitiço de Molde e Prumo': ['AGUA', 'FOGO'],
+    'Risco de Chão e Repique': ['TERRA', 'RAIO'],
+    'Ferro que Cala Mana': ['CINCO-FOLHAS'],
+    'Dobras de Fresta e Atalho': ['ATRIBUTO-RARO'],
+    'Sutura de Seiva e Broto': ['TERRA', 'VENTO'],
+    'Parceria de Elemental Solto': ['FOGO', 'AGUA', 'VENTO', 'RAIO']
+  },
+  nen: {
+    'Carga de Osso Firme': ['REFORCO'],
+    'Fiação de Aura Moldável': ['TRANSMUTACAO'],
+    'Disparo de Sopro Destacado': ['EMISSAO'],
+    'Ofício de Voto e Ferramenta': ['CONJURACAO'],
+    'Regência de Ponta e Fumaça': ['MANIPULACAO'],
+    'Exceção de Juramento Raro': ['ESPECIALIZACAO']
+  },
+  reiatsu: {
+    'Esgrima de Fio Acordado': ['CORPO-A-CORPO', 'ELEMENTAL'],
+    'Versos de Barreira e Estalo': ['KIDO'],
+    'Trote de Salto Curto': ['CORPO-A-CORPO', 'ARQUEIRO'],
+    'Corda de Clarão Tensionado': ['ARQUEIRO'],
+    'Quebra da Carranca Branca': ['RESERVA'],
+    'Vínculo de Talismã Caseiro': ['CORPO-A-CORPO', 'ELEMENTAL']
+  },
+  respiracao: {
+    'Cadência de Enchente Mansa': ['AGUA'],
+    'Saque de Estouro Seco': ['TROVAO'],
+    'Golpe de Fornalha Alta': ['CHAMA', 'SOL'],
+    'Passo de Cerração Baixa': ['DERIVADO', 'VENTO'],
+    'Agulhada de Seiva Amarga': ['DERIVADO'],
+    'Base de Cantaria e Corrente': ['PEDRA']
+  }
+};
+
+function inferirTipoTecnica(efeito, escola, sistema) {
+  const s = `${efeito} ${escola}`.toLowerCase();
+  if (/anula|cala mana|selar poder|trava o poder|corta o feitiço|zetsu/.test(s)) return 'anulacao';
+  if (/fecha o corte|estanca|cura|cicatriz|sutura|alívio|recompõe/.test(s)) return 'cura';
+  if (/escuta|percebe|fareja|leitura|sonda|vigia|rastreia|enxerga|encontra|alerta/.test(s)) return 'percepcao';
+  if (/escudo|aparar|defesa|barreira|bloqueia|segura o golpe|protege|mureta/.test(s)) return 'defesa';
+  if (/salto|desloca|recua|atalho|fresta|pulo|passagem|corre|esquiva|cabo/.test(s)) return 'mobilidade';
+  if (/prende|trava|imobiliza|derruba|cega|desequilibra|fumaça|engodo|miragem|névoa/.test(s)) return 'controle';
+  if (/ajuda|aliado|conserta|reparo|prepara|reforça o bando|sinal|recado/.test(s)) return 'suporte';
+  if (sistema === 'mana' && escola === 'Ferro que Cala Mana') return 'anulacao';
+  return 'ataque';
+}
+
+function inferirElementoTecnica(efeito, escola) {
+  const s = `${efeito} ${escola}`.toLowerCase();
+  if (/fogo|chama|brasa|fornalha|queima|centelha/.test(s)) return 'fogo';
+  if (/água|maré|chuva|onda|enchente|bruma/.test(s)) return 'agua';
+  if (/vento|rajada|alísio|sopro|vendaval/.test(s)) return 'vento';
+  if (/raio|trovão|relâmpago|choque|descarga/.test(s)) return 'raio';
+  if (/terra|rocha|pedra|cantaria|lama/.test(s)) return 'terra';
+  if (/gelo|geada|neve|congel/.test(s)) return 'gelo';
+  if (/sombra|breu|escurid/.test(s)) return 'sombra';
+  if (/luz|clarão|sol|brilho/.test(s)) return 'luz';
+  return null;
+}
+
+function primeiraFrase(txt, max = 140) {
+  const s = String(txt || '').trim();
+  if (!s) return '';
+  const f = (s.split(/(?<=[.!?])\s+/)[0] || s).trim();
+  return f.length > max ? f.slice(0, max - 3).trimEnd() + '...' : f;
+}
+
+/**
+ * Monta CODEX_TECNICAS a partir das técnicas de 3 algarismos (025 a 174) de poderes/tecnicas-*.md.
+ * Fica separada de TECNICAS_<sistema> (as 24 base por cultura) para manter o pacote por cultura leve,
+ * e entra nos caminhos de poder pelo UVP_POWER_ENGINE no ritmo lento.
+ * @param {{ textos: object[] }} codex saída de lerCodex()
+ * @param {Set<string>} viasDoJogo ids que existem em POWER_PATHS
+ * @returns {{ tecnicas: object[], problemas: string[], relatorio: object }}
+ */
+export function montarTecnicasCodex({ textos }, viasDoJogo) {
+  const tecnicas = [];
+  const problemas = [];
+  const excluidas = [];
+  const porSistema = {};
+  const neutros = { viaFallback: 0, elemento: 0 };
+
+  for (const e of textos) {
+    if (!NOME_DO_CODIGO_3.test(e.id)) continue;
+    const campo = (nome) => ((e.cab || '').match(new RegExp(`${nome}: ([^·\`]+)`)) || [])[1]?.trim() || '';
+    const sistema = campo('sistema');
+    if (!VIAS[sistema]) {
+      excluidas.push({ id: e.id, arq: e.arq, motivo: `sistema "${sistema}" não existe` });
+      continue;
+    }
+    const stage = Number(campo('estágio'));
+    const rank = campo('rank');
+    const school = campo('escola');
+    if (!(stage >= 1 && stage <= 5) || !RANKS.includes(rank)) {
+      problemas.push(`${e.id}: estágio (${stage}) ou rank (${rank}) inválido`);
+      continue;
+    }
+    const effect = linha(e.texto, 'Efeito');
+    const limit = linha(e.texto, 'Custo e limite');
+    const counter = linha(e.texto, 'Contramedida');
+    const sign = linha(e.texto, 'Assinatura em cena');
+    const mapa = VIAS_POR_ESCOLA[sistema] || {};
+    let vias = mapa[school];
+    if (!vias || !vias.length) {
+      vias = Object.values(mapa)[0] || [];
+      neutros.viaFallback += 1;
+    }
+    const paths = vias.map(v => VIAS[sistema] + v).filter(v => viasDoJogo.has(v));
+    if (!paths.length) {
+      problemas.push(`${e.id}: nenhum caminho válido em POWER_PATHS para escola "${school}"`);
+      continue;
+    }
+    const kind = inferirTipoTecnica(effect, school, sistema);
+    const element = inferirElementoTecnica(effect, school);
+    if (!element) neutros.elemento += 1;
+    const extra = {};
+    if (element && ELEMENTOS.includes(element)) extra.element = element;
+    if (kind === 'cura') extra.heal = 10 + stage * 2;
+    if (kind === 'anulacao') {
+      if (sistema === 'mana') extra.nullifier = 'anti_magia';
+      else if (sistema === 'chakra') extra.nullifier = 'selo_shinobi';
+      else if (sistema === 'nen') extra.nullifier = 'zetsu';
+    }
+
+    porSistema[sistema] = (porSistema[sistema] || 0) + 1;
+    tecnicas.push({
+      id: e.id,
+      codexTech: true,
+      system: sistema,
+      name: e.nome,
+      stage,
+      rank,
+      kind,
+      paths,
+      school,
+      note: primeiraFrase(sign || effect),
+      effect: primeiraFrase(effect, 180),
+      limit: primeiraFrase(limit, 160),
+      counter: primeiraFrase(counter, 160),
+      sign: primeiraFrase(sign, 160),
+      ...extra
+    });
+  }
+
+  return {
+    tecnicas,
+    problemas,
+    relatorio: {
+      convertidas: tecnicas.length,
+      excluidas: excluidas.length,
+      motivosExclusao: excluidas,
+      neutros,
+      porSistema
+    }
+  };
+}
+
