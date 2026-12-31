@@ -6,7 +6,7 @@
 ## Decisões
 
 1. **Nada é gerado durante o jogo.** Saíram o botão "Gerar imagem", o selo "Gerar", o pedido pelo GitHub, o código das imagens, as preferências de geração, as rotas `/api/ilustracao` e a função do Supabase no repositório.
-2. **Nem pelo GitHub Actions.** `imagens-kaggle.yml` perdeu o relógio; só roda se alguém mandar.
+2. **Nem pelo GitHub Actions a pedido do jogo.** `imagens-kaggle.yml` perdeu o relógio em 30/12; em 31/12 o Jhon pediu o relógio de volta ("Religar o relógio"), para a fila do acervo sair sozinha quando a cota de GPU do Kaggle voltar. Ele só gera o acervo da fila; nada no jogo pede imagem.
 3. **Toda tela já sai com a imagem.** `indice.json` traz só fichas com imagem e chega logo depois da abertura; o módulo 14 acha por código do códex, por nome e por nome sem parênteses.
 4. **O arquivo baixa perto da tela** (`loading="lazy"`), e a Vercel deixa o aparelho guardar por um dia. Baixar tudo na abertura custaria cerca de 250 MB por jogador.
 5. **Sem imagem, silhueta desligada.** Não há botão que não leve a nada. Cena mostra a ilha que o texto cita; sem ilha, não aparece. Cultura e sistema de poder usam a escada de estágios da própria afinidade.
