@@ -1,7 +1,7 @@
 # Subculturas de Runeterra
 
 ## RUN-SUB-demacia — Demacia
-`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Demacia · tier: C–B · coleção: RUNETERRA_SUBCULTURAS`
+`mar: Mar do Oeste · cultura: Runeterra (League of Legends) · subcultura: Demacia · tier: C–B · coleção: RUNETERRA_SUBCULTURAS`
 **Governo:** Reino de monarquia tradicional apoiado por casas nobres e pela Vanguarda Destemida.
 **Costumes:** Cortesia rígida, roupa limpa, culto ao dever e desconfiança profunda contra magia aberta.
 **Crenças:** Fé na justiça solar, reverência às estátuas de petricita e medo antigo das Guerras das Runas.
@@ -12,7 +12,7 @@
 **Fonte:** universe/pt_BR/region/demacia
 
 ## RUN-SUB-noxus — Noxus
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B–S · coleção: RUNETERRA_SUBCULTURAS`
+`mar: Grande Linha · cultura: Runeterra (League of Legends) · subcultura: Noxus · tier: B–S · coleção: RUNETERRA_SUBCULTURAS`
 **Governo:** Império expansionista governado pelo conselho Trifarix (Visão, Força e Astúcia).
 **Costumes:** Mérito acima de berço, disciplina seca, saudação de punho cerrado e desprezo por nobreza preguiçosa.
 **Crenças:** Respeito à força útil, superstição de ferro frio no peito e pactos discretos em salões fechados.
@@ -23,7 +23,7 @@
 **Fonte:** universe/pt_BR/region/noxus
 
 ## RUN-SUB-ionia — Ionia
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B–S · coleção: RUNETERRA_SUBCULTURAS`
+`mar: Grande Linha · cultura: Runeterra (League of Legends) · subcultura: Ionia · tier: B–S · coleção: RUNETERRA_SUBCULTURAS`
 **Governo:** Conjunto de províncias livres ligadas por mosteiros, conselhos de anciões e guildas espirituais.
 **Costumes:** Tirar as botas antes de pisar no tatame, falar baixo sob cerejeiras e respeitar árvores velhas.
 **Crenças:** Harmonia entre o mar material e os espíritos da ilha; equilíbrio acima de vitória rápida.
@@ -34,7 +34,7 @@
 **Fonte:** universe/pt_BR/region/ionia
 
 ## RUN-SUB-freljord — Freljord
-`mar: North Blue · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C–A · coleção: RUNETERRA_SUBCULTURAS`
+`mar: Mar do Norte · cultura: Runeterra (League of Legends) · subcultura: Freljord · tier: C–A · coleção: RUNETERRA_SUBCULTURAS`
 **Governo:** Três grandes tribos nômades e guerreiras dividindo fiordes gelados e fortalezas de pedra.
 **Costumes:** Dividir caldo quente com estranho que pede abrigo, gravar votos no machado e respeitar os antigos.
 **Crenças:** Veneração aos semideuses do gelo, do carneiro da forja e da fênix de neve; respeito aos Nascidos do Gelo.
@@ -45,7 +45,7 @@
 **Fonte:** universe/pt_BR/region/freljord
 
 ## RUN-SUB-piltover — Piltover
-`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Piltover · tier: D–B · coleção: RUNETERRA_SUBCULTURAS`
+`mar: Mar do Oeste · cultura: Runeterra (League of Legends) · subcultura: Piltover · tier: D–B · coleção: RUNETERRA_SUBCULTURAS`
 **Governo:** República mercante regida por clãs de mecenas, academias e oficiais da guarda.
 **Costumes:** Roupa bem cortada, pontualidade severa, aperto de mão seco e paixão por patente nova.
 **Crenças:** Confiança no progresso técnico, no aço polido e na lei escrita com selo de cera dourada.
@@ -56,7 +56,7 @@
 **Fonte:** universe/pt_BR/region/piltover
 
 ## RUN-SUB-zaun — Zaun
-`mar: West Blue · cultura: Runeterra (League of Legends) · subcultura: Zaun · tier: D–B · coleção: RUNETERRA_SUBCULTURAS`
+`mar: Mar do Oeste · cultura: Runeterra (League of Legends) · subcultura: Zaun · tier: D–B · coleção: RUNETERRA_SUBCULTURAS`
 **Governo:** Cidade vertical e portuária dividida entre barões do Quimtec, oficinas independentes e gangues.
 **Costumes:** Falar rápido no balcão, usar máscara de pano quando a fumaça pesa e nunca entregar o nome inteiro.
 **Crenças:** Fé na teimosia de sobreviver, devoção popular ao espírito do vento fresco e respeito a quem ajuda o beco.
@@ -67,7 +67,7 @@
 **Fonte:** universe/pt_BR/region/zaun
 
 ## RUN-SUB-shurima — Shurima
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: C–S · coleção: RUNETERRA_SUBCULTURAS`
+`mar: Grande Linha · cultura: Runeterra (League of Legends) · subcultura: Shurima · tier: C–S · coleção: RUNETERRA_SUBCULTURAS`
 **Governo:** Terras de deserto e oásis disputadas entre o império renascido do Disco Solar e cidades independentes.
 **Costumes:** Medir água em caneca de cobre, saudar o sol da manhã no cais e proteger o nome da própria família.
 **Crenças:** Culto antigo aos Ascendentes e ao Disco Solar; orgulho popular das tribos que sobrevivem sem imperador.
@@ -89,7 +89,7 @@
 **Fonte:** universe/pt_BR/region/mount-targon
 
 ## RUN-SUB-ilhas-das-sombras — Ilhas das Sombras
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: A–S · coleção: RUNETERRA_SUBCULTURAS`
+`mar: Grande Linha · cultura: Runeterra (League of Legends) · subcultura: Ilhas das Sombras · tier: A–S · coleção: RUNETERRA_SUBCULTURAS`
 **Governo:** Sem governo vivo: ilhas tomadas pela Névoa Negra, onde apenas sentinelas, guardiões e mortos-vivos circulam.
 **Costumes:** Manter uma vela acesa na proa, não responder a chamados na neblina e amarrar o barco com nó duplo.
 **Crenças:** Antiga sabedoria de Helia hoje corrompida; pavor de deixar a própria dor virar alimento da névoa.
@@ -100,7 +100,7 @@
 **Fonte:** universe/pt_BR/region/shadow-isles
 
 ## RUN-SUB-aguas-de-sentina — Águas de Sentina
-`mar: East Blue · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: E–B · coleção: RUNETERRA_SUBCULTURAS`
+`mar: Mar do Leste · cultura: Runeterra (League of Legends) · subcultura: Águas de Sentina · tier: E–B · coleção: RUNETERRA_SUBCULTURAS`
 **Governo:** Porto pirata sem rei, mantido por pactos de capitães, casas de apostas e sacerdotes da serpente.
 **Costumes:** Pagar em moeda de metal duro, pendurar aviso de dívida no poste e nunca negar passagem a um devoto de Buhru.
 **Crenças:** Fé ativa em Nagakabouros — a deusa do movimento e da prova viva — e superstição do dízimo de ferro.
@@ -111,7 +111,7 @@
 **Fonte:** universe/pt_BR/region/bilgewater
 
 ## RUN-SUB-ixtal — Ixtal
-`mar: South Blue · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: C–A · coleção: RUNETERRA_SUBCULTURAS`
+`mar: Mar do Sul · cultura: Runeterra (League of Legends) · subcultura: Ixtal · tier: C–A · coleção: RUNETERRA_SUBCULTURAS`
 **Governo:** Cidadela isolada dentro de selvas fechadas, governada pela casta de mestres elementais Yun Tal.
 **Costumes:** Vestir pano leve tingido de verde, não pisar fora da trilha de pedra e respeitar a idade das árvores.
 **Crenças:** Estudo rigoroso dos axiomas elementais da terra, água, ar e fogo como linguagem natural do mundo.
@@ -122,7 +122,7 @@
 **Fonte:** universe/pt_BR/region/ixtal
 
 ## RUN-SUB-bandopolis — Bandópolis
-`mar: Grand Line · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: C–A · coleção: RUNETERRA_SUBCULTURAS`
+`mar: Grande Linha · cultura: Runeterra (League of Legends) · subcultura: Bandópolis · tier: C–A · coleção: RUNETERRA_SUBCULTURAS`
 **Governo:** Arquipélago velado entre correntes rápidas e névoa feérica, lar alegre e caótico dos yordles.
 **Costumes:** Trocar chapéu por um doce, aceitar desafio bobo com sorriso e nunca anotar o caminho num mapa de papel.
 **Crenças:** Reverência leve aos espíritos das árvores antigas, curiosidade sem fim e apego a bugigangas úteis.

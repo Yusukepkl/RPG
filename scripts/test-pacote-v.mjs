@@ -114,15 +114,15 @@ t('V1-02', 'A parte de tempo ruim de cada região é o risco de clima da viagem 
   });
 });
 
-t('V1-03', 'Perigo por região: East Blue calmo, Grand Line perigosa, Novo Mundo extremo; ciclone só na Grand Line e no Novo Mundo', () => {
+t('V1-03', 'Perigo por região: Mar do Leste calmo, Grande Linha perigosa, Novo Mundo extremo; ciclone só na Grande Linha e no Novo Mundo', () => {
   const r = run(SB, `(() => {
     const score = { Baixo: 0, Moderado: 1, Elevado: 2, Extremo: 3 };
     const avg = (region) => { let s = 0; for (let d = 1; d <= 3000; d++) s += score[WEATHER_KINDS[weatherFrontAt(region, d, 'perigo').kind].hazard]; return s / 3000; };
     const cyclone = REGION_DIFFICULTY.order.filter(region => (WEATHER_TUNING.regions[region].weights.ciclone || 0) > 0);
-    return { eb: avg('East Blue'), gl: avg('Grand Line'), nm: avg('Novo Mundo'), cyclone };
+    return { eb: avg('Mar do Leste'), gl: avg('Grande Linha'), nm: avg('Novo Mundo'), cyclone };
   })()`);
   assert.ok(r.eb < r.gl && r.gl < r.nm, JSON.stringify(r));
-  assert.deepEqual(r.cyclone, ['Grand Line', 'Novo Mundo']);
+  assert.deepEqual(r.cyclone, ['Grande Linha', 'Novo Mundo']);
 });
 
 t('V1-04', 'Os campos antigos de clima são leituras da frente do dia: iguais entre si, mudam com a hora e ignoram escrita', () => {
@@ -151,7 +151,7 @@ t('V1-04', 'Os campos antigos de clima são leituras da frente do dia: iguais en
   assert.equal(r.same, true);
   assert.equal(r.ignored, true);
   assert.equal(r.night, r.nightText, 'à noite o céu é o texto da noite');
-  assert.deepEqual(r.routeSeas, ['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Novo Mundo']);
+  assert.deepEqual(r.routeSeas, ['Mar do Leste', 'Mar do Oeste', 'Mar do Norte', 'Mar do Sul', 'Grande Linha', 'Novo Mundo']);
   assert.equal(r.routeOk, true);
   assert.equal(r.oceanOk, true);
   assert.equal(r.metaSea, r.islandSea, 'meta.sea é o nome do mar');
@@ -174,16 +174,16 @@ t('V1-05', 'A cena e o pulso não trocam o tempo (nada de sorteio pelo número d
   assert.equal(r.text, true);
 });
 
-/** Monta uma viagem no East Blue num dia com a frente pedida e roda um dia de mar. */
+/** Monta uma viagem no Mar do Leste num dia com a frente pedida e roda um dia de mar. */
 function seaDayWith(kind, crew) {
   const sb = boot();
   campaign(sb);
-  const f = findFrontStart(sb, 'East Blue', kind);
-  assert.ok(f, 'achou ' + kind + ' no East Blue');
+  const f = findFrontStart(sb, 'Mar do Leste', kind);
+  assert.ok(f, 'achou ' + kind + ' no Mar do Leste');
   setDay(sb, f.sinceDay);
   if (crew) run(sb, `state.crew.push(${JSON.stringify(crew)}); true`);
   return { sb, out: run(sb, `(() => {
-    const dest = UVP_VOYAGE_ENGINE.suggestDestinations(4).find(d => d.sea === 'East Blue');
+    const dest = UVP_VOYAGE_ENGINE.suggestDestinations(4).find(d => d.sea === 'Mar do Leste');
     const st = UVP_VOYAGE_ENGINE.startVoyage(null, dest.code, false);
     if (!st.ok) return { st };
     const vg = state.enginesV6.voyage.active;
@@ -233,22 +233,22 @@ t('V1-08', 'Navegador a bordo corta a parte ruim do tempo (rende mais e desgasta
 t('V1-09', 'Ciclone: vira desastre natural no dia em que chega (registro, manchete) e fecha o porto da região', () => {
   const sb = boot();
   campaign(sb);
-  const f = findFrontStart(sb, 'Grand Line', 'ciclone');
-  assert.ok(f, 'há ciclone na Grand Line');
+  const f = findFrontStart(sb, 'Grande Linha', 'ciclone');
+  assert.ok(f, 'há ciclone na Grande Linha');
   setDay(sb, f.sinceDay - 1);
   const r = run(sb, `(() => {
     const res = UVP_WORLD_SIM.advanceDays(1, 'teste ciclone');
     const dis = (state.naturalDisasters || [])[0];
     const head = (state.morgansNews || []).map(n => ({ text: n.headline, tipo: n.tipo })).find(h => /Ciclone/.test(h.text) && h.tipo === 'clima-desastre');
-    const gl = ALL_ISLANDS.filter(i => regionOfPlace(i) === 'Grand Line' && !i.rumorOnly);
+    const gl = ALL_ISLANDS.filter(i => regionOfPlace(i) === 'Grande Linha' && !i.rumorOnly);
     state.enginesV6.arc1.status = 'concluido';
     state.islandCode = gl[0].code;
     const closed = UVP_VOYAGE_ENGINE.startVoyage(null, gl[1].code, false);
-    return { ok: res.ok, day: state.worldDay, dis, head: head && head.text, closed: { ok: closed.ok, code: closed.code, msg: closed.msg }, portClosed: UVP_LIVING_WORLD.portClosedIn('Grand Line') };
+    return { ok: res.ok, day: state.worldDay, dis, head: head && head.text, closed: { ok: closed.ok, code: closed.code, msg: closed.msg }, portClosed: UVP_LIVING_WORLD.portClosedIn('Grande Linha') };
   })()`);
   assert.equal(r.ok, true);
   assert.equal(r.day, f.sinceDay);
-  assert.equal(r.dis.region, 'Grand Line');
+  assert.equal(r.dis.region, 'Grande Linha');
   assert.equal(r.dis.kind, 'ciclone');
   assert.ok(r.head, 'manchete do ciclone');
   assert.equal(r.portClosed, true);
@@ -362,7 +362,7 @@ t('V2-03', 'Ninguém põe em cena rank acima da faixa da região (facções e ba
       if (RANK_TIERS.indexOf(rk) > RANK_TIERS.indexOf(REGION_DIFFICULTY.regions[rg].max)) bad.push(c.id + '@' + rg);
       if (!Array.isArray(c.supernovas) && RANK_TIERS.indexOf(c.tier) > RANK_TIERS.indexOf(REGION_DIFFICULTY.regions[rg].max)) bad.push(c.id + ' tier ' + c.tier + '@' + rg);
     });
-    return { bad, mn: factionRankIn(FACTION_SHEETS.find(f => f.id === 'fac-mn'), 'East Blue'), marEB: factionRankIn(FACTION_SHEETS.find(f => f.id === 'fac-mar'), 'East Blue'), marNM: factionRankIn(FACTION_SHEETS.find(f => f.id === 'fac-mar'), 'Novo Mundo') };
+    return { bad, mn: factionRankIn(FACTION_SHEETS.find(f => f.id === 'fac-mn'), 'Mar do Leste'), marEB: factionRankIn(FACTION_SHEETS.find(f => f.id === 'fac-mar'), 'Mar do Leste'), marNM: factionRankIn(FACTION_SHEETS.find(f => f.id === 'fac-mar'), 'Novo Mundo') };
   })()`);
   assert.deepEqual(r.bad, []);
   assert.equal(r.mn, 'C');
@@ -439,7 +439,7 @@ t('V2-08', 'Bloqueio alonga a viagem e aparece como leitura em advancedSystems (
   const r = run(sb, `(() => {
     const plan0 = UVP_VOYAGE_ENGINE.planVoyage(null, 'LOC-012');
     const day = state.enginesV6.worldSim.day;
-    state.enginesV6.living.blockades.unshift({ id: 'blq-teste', fac: 'fac-mar', region: 'East Blue', fromDay: day, untilDay: day + 3 });
+    state.enginesV6.living.blockades.unshift({ id: 'blq-teste', fac: 'fac-mar', region: 'Mar do Leste', fromDay: day, untilDay: day + 3 });
     const plan1 = UVP_VOYAGE_ENGINE.planVoyage(null, 'LOC-012');
     state.advancedSystems.tradeBlockades.blocked = 9;
     state.advancedSystems.cipherPol.heat = 5;
@@ -448,9 +448,9 @@ t('V2-08', 'Bloqueio alonga a viagem e aparece como leitura em advancedSystems (
   })()`);
   assert.equal(r.d1, r.d0 + 1);
   assert.equal(r.extra, 1);
-  assert.deepEqual(r.list, ['East Blue']);
+  assert.deepEqual(r.list, ['Mar do Leste']);
   assert.equal(r.blocked, 1);
-  assert.match(r.status, /East Blue/);
+  assert.match(r.status, /Mar do Leste/);
   assert.equal(r.cp, true);
   assert.equal(r.report, true);
 });
@@ -460,7 +460,7 @@ t('V2-09', 'Força local (10 × rank + raiz da gente) e dono inicial da ilha pel
     f1: factionLocalForce('C', 40), f2: factionLocalForce('SSS', 0), f3: factionLocalForce('E', 1),
     eb001: UVP_LIVING_WORLD.controllerOf('EB-001'), hp: UVP_LIVING_WORLD.controllerOf('HP-001').fac,
     nm: ALL_ISLANDS.filter(i => regionOfPlace(i) === 'Novo Mundo' && !/Marinha|alquimistas|Polícia|Guilda|clã|feiticeiros|Nobreza|refúgio/i.test(i.authority)).slice(0, 5).map(i => UVP_LIVING_WORLD.controllerOf(i.code)),
-    weak: UVP_LIVING_WORLD.controllerOf(ALL_ISLANDS.find(i => regionOfPlace(i) === 'East Blue' && i.authority && !/Marinha|Armada|governo|Polícia|Guilda|clã|feiticeir|convento|Nobreza|esquadr|refúgio|bando hostil/i.test(i.authority)).code).fac
+    weak: UVP_LIVING_WORLD.controllerOf(ALL_ISLANDS.find(i => regionOfPlace(i) === 'Mar do Leste' && i.authority && !/Marinha|Armada|governo|Polícia|Guilda|clã|feiticeir|convento|Nobreza|esquadr|refúgio|bando hostil/i.test(i.authority)).code).fac
   }))()`);
   assert.equal(r.f1, 36);
   assert.equal(r.f2, 80);
@@ -491,10 +491,10 @@ t('V2-11', 'Outras tripulações com os ajustes da seção 11.5, também em save
     // Save antigo: lista velha, sem a marca de revisão dos bandos.
     state.otherCrews = [
       { id: 'oc-1', name: 'Piratas do Ruivo (real)', captain: 'Shanks (rumor)', sea: 'Novo Mundo', tier: 'SSS', members: 11, bounty: 4000000000 },
-      { id: 'oc-3', name: 'Touro Negro do Mar (mista)', captain: 'Yami Sukehiro (rumor)', sea: 'Grand Line', tier: 'S', members: 10 },
-      { id: 'oc-4', name: 'Lâminas do Selo Verde (original)', captain: 'Renzo Kage (original)', sea: 'North Blue', culture: 'Shinobi (Naruto) + Pirataria', tier: 'B', members: 6 },
-      { id: 'oc-5', name: 'Corsários da Névoa Maldita (mista)', captain: 'Capitã Vespera (original)', sea: 'East Blue', tier: 'A', power: 63, members: 7, bounty: 210000000 },
-      { id: 'oc-6', name: 'Matilha de Ferro (mista)', captain: 'Logan / Wolverine (rumor)', sea: 'West Blue', tier: 'S', members: 5 }
+      { id: 'oc-3', name: 'Touro Negro do Mar (mista)', captain: 'Yami Sukehiro (rumor)', sea: 'Grande Linha', tier: 'S', members: 10 },
+      { id: 'oc-4', name: 'Lâminas do Selo Verde (original)', captain: 'Renzo Kage (original)', sea: 'Mar do Norte', culture: 'Shinobi (Naruto) + Pirataria', tier: 'B', members: 6 },
+      { id: 'oc-5', name: 'Corsários da Névoa Maldita (mista)', captain: 'Capitã Vespera (original)', sea: 'Mar do Leste', tier: 'A', power: 63, members: 7, bounty: 210000000 },
+      { id: 'oc-6', name: 'Matilha de Ferro (mista)', captain: 'Logan / Wolverine (rumor)', sea: 'Mar do Oeste', tier: 'S', members: 5 }
     ];
     delete state.enginesV6.living.crewRev;
     UVP_ENGINES_V6.ensureState ? UVP_ENGINES_V6.ensureState() : UVP_LIVING_WORLD.ensure();
@@ -515,9 +515,9 @@ t('V2-12', 'Rosto que cai pausa a facção na região', () => {
   const r = run(sb, `(() => {
     const f = state.factions.find(x => x.id === 'fac-mar');
     f.clock = 4; f.maxClock = 5;
-    const p = UVP_LIVING_WORLD.pauseForLeader('fac-mar', 'East Blue', 'O capitão da base caiu');
+    const p = UVP_LIVING_WORLD.pauseForLeader('fac-mar', 'Mar do Leste', 'O capitão da base caiu');
     const day = state.enginesV6.worldSim.day;
-    return { until: p.untilDay - day, stored: state.enginesV6.living.pauses['fac-mar|East Blue'] === p.untilDay, last: f.lastAction };
+    return { until: p.untilDay - day, stored: state.enginesV6.living.pauses['fac-mar|Mar do Leste'] === p.untilDay, last: f.lastAction };
   })()`);
   assert.ok(r.until >= 3 && r.until <= 7);
   assert.equal(r.stored, true);
@@ -576,11 +576,11 @@ t('V3-01', 'O preço é função pura do estado: a conta aberta fecha no índice
   assert.equal(r.n, 6);
 });
 
-t('V3-02', 'Faixa do mar: o mesmo porto em equilíbrio custa mais na Grand Line e muito mais no Novo Mundo', () => {
+t('V3-02', 'Faixa do mar: o mesmo porto em equilíbrio custa mais na Grande Linha e muito mais no Novo Mundo', () => {
   const r = run(SB, `(() => {
     const pick = (sea) => ALL_ISLANDS.find(i => i.sea === sea && !i.locId);
     const sea = (isl) => islandMarketView(state, isl.code).parts.find(p => p.label.startsWith('Mar')).mult;
-    return { eb: sea(pick('East Blue')), gl: sea(pick('Grand Line')), nm: sea(pick('Novo Mundo')) };
+    return { eb: sea(pick('Mar do Leste')), gl: sea(pick('Grande Linha')), nm: sea(pick('Novo Mundo')) };
   })()`);
   assert.ok(r.eb < r.gl && r.gl < r.nm, JSON.stringify(r));
   assert.equal(r.eb, 1);
@@ -636,10 +636,10 @@ t('V3-04', 'Bloqueio na região: o preço leva +35% e o porto não repõe enquan
 
 t('V3-05', 'Tempestade na região encarece o frete e para a chegada de carga naquele dia', () => {
   const sb = boot(); campaign(sb);
-  const f = findFrontStart(sb, 'Grand Line', 'tempestade', 3);
-  assert.ok(f, 'há tempestade na Grand Line pela semente');
+  const f = findFrontStart(sb, 'Grande Linha', 'tempestade', 3);
+  assert.ok(f, 'há tempestade na Grande Linha pela semente');
   const r = run(sb, `(() => {
-    const isl = ALL_ISLANDS.find(i => i.sea === 'Grand Line' && !i.locId);
+    const isl = ALL_ISLANDS.find(i => i.sea === 'Grande Linha' && !i.locId);
     state.islandCode = isl.code;
     state.meta.berries = 500000; state.meta.supplies = 10;
     state.enginesV6.worldSim.day = ${f.sinceDay - 1};
@@ -662,8 +662,8 @@ t('V3-06', 'Evento numa ilha vira choque com prazo; luta gasta aço, pólvora e 
     UVP_MEGA_UPGRADE.propagateWorldEvent({ island: isl.name, code: isl.code, kind: 'guerra', severity: 5, title: 'Batalha no cais de teste', skipDelayed: true });
     const m = UVP_ECON_ENGINE.market();
     const part = m.parts.find(p => p.label.startsWith('Luta'));
-    const other = ALL_ISLANDS.find(i => i.sea === 'West Blue' && !i.locId);
-    UVP_MEGA_UPGRADE.propagateWorldEvent({ island: other.name, regionWide: true, sea: 'West Blue', kind: 'faccao', severity: 6, title: 'Propaganda no West Blue', skipDelayed: true });
+    const other = ALL_ISLANDS.find(i => i.sea === 'Mar do Oeste' && !i.locId);
+    UVP_MEGA_UPGRADE.propagateWorldEvent({ island: other.name, regionWide: true, sea: 'Mar do Oeste', kind: 'faccao', severity: 6, title: 'Propaganda no Mar do Oeste', skipDelayed: true });
     const otherStored = Boolean(state.enginesV6.econ.islands[other.code]);
     UVP_WORLD_SIM.advanceDays(11, 'teste');
     const later = islandMarketView(state);
@@ -814,8 +814,8 @@ t('V4-03', 'Edição: até 6 notícias, 1 manchete, até 3 colunas e 4 notas, me
   const r = run(sb, `(() => {
     const LW = UVP_LIVING_WORLD;
     const d = state.enginesV6.worldSim.day;
-    for (let i = 0; i < 9; i++) LW.publishNews({ tipo: 'faccao-ataque', region: 'East Blue', headline: 'Briga de bando número ' + (i + 1) + ' no cais', severity: 3 + (i % 5) });
-    for (let i = 0; i < 6; i++) LW.publishNews({ tipo: 'rival-confronto', region: 'East Blue', headline: 'O bando visto no cais, dia de número ' + (i + 1), aboutPlayer: true, severity: 6 });
+    for (let i = 0; i < 9; i++) LW.publishNews({ tipo: 'faccao-ataque', region: 'Mar do Leste', headline: 'Briga de bando número ' + (i + 1) + ' no cais', severity: 3 + (i % 5) });
+    for (let i = 0; i < 6; i++) LW.publishNews({ tipo: 'rival-confronto', region: 'Mar do Leste', headline: 'O bando visto no cais, dia de número ' + (i + 1), aboutPlayer: true, severity: 6 });
     UVP_WORLD_SIM.advanceDays(1, 'edição');
     const L = state.enginesV6.living;
     const byId = new Map(state.morgansNews.map(n => [n.id, n]));
@@ -954,7 +954,7 @@ t('V4-07', 'Novo Mundo: recompensa abaixo de 100 milhões é só nota; acima pod
     const LW = UVP_LIVING_WORLD;
     const small = LW.publishNews({ tipo: 'recompensa-sobe', region: 'Novo Mundo', headline: 'Cartaz novo nos murais', valor: 80000000, severity: 9, fama: 4 });
     const big = LW.publishNews({ tipo: 'recompensa-sobe', region: 'Novo Mundo', headline: 'Cartaz enorme nos murais', valor: 300000000, severity: 9, fama: 4 });
-    const blue = LW.publishNews({ tipo: 'recompensa-sobe', region: 'East Blue', headline: 'Cartaz no East Blue', valor: 8000000, severity: 9, fama: 4 });
+    const blue = LW.publishNews({ tipo: 'recompensa-sobe', region: 'Mar do Leste', headline: 'Cartaz no Mar do Leste', valor: 8000000, severity: 9, fama: 4 });
     return [small.lugar, big.lugar, blue.lugar];
   })()`);
   assert.equal(r[0], 'nota');
@@ -993,7 +993,7 @@ t('V4-09', 'Reputação por facção: faixas 13.1, Hostil +25% e Aliada -15% no 
   const sb = boot(); campaign(sb);
   const r = run(sb, `(() => {
     const LW = UVP_LIVING_WORLD;
-    const isl = ALL_ISLANDS.find(i => regionOfPlace(i) === 'East Blue' && !i.rumorOnly && LW.controllerOf(i.code).fac === 'fac-mar');
+    const isl = ALL_ISLANDS.find(i => regionOfPlace(i) === 'Mar do Leste' && !i.rumorOnly && LW.controllerOf(i.code).fac === 'fac-mar');
     state.islandCode = isl.code;
     const base = islandMarketView(state).effectiveMult;
     LW.adjustPlayerRep('fac-mar', -60, 'teste');
@@ -1017,13 +1017,13 @@ t('V4-10', 'Caçada: com 30 milhões ou mais e o navio na região, a Marinha ca�
   const r = run(sb, `(() => {
     const L = state.enginesV6.living;
     L.posterSeq = 1;
-    L.posters['BNT-001'] = { id: 'BNT-001', alvo: 'crew:capitao', nomeImpresso: 'Capitã Vento', alcunha: null, valor: 45000000, valorAntigo: null, condicao: 'vivo-ou-morto', estado: 'ativo', erro: null, rank: 'C', mar: 'East Blue', bando: 'Bando de Capitã Vento', diaEmissao: 1, diaAtualizado: 1, retrato: null };
+    L.posters['BNT-001'] = { id: 'BNT-001', alvo: 'crew:capitao', nomeImpresso: 'Capitã Vento', alcunha: null, valor: 45000000, valorAntigo: null, condicao: 'vivo-ou-morto', estado: 'ativo', erro: null, rank: 'C', mar: 'Mar do Leste', bando: 'Bando de Capitã Vento', diaEmissao: 1, diaAtualizado: 1, retrato: null };
     UVP_WORLD_SIM.advanceDays(120, 'caçada');
     const mine = L.hunts.filter(h => h.target === 'crew:PLAYER');
     return { mine: mine.map(h => ({ fac: h.fac, region: h.region, tier: h.tier })), news: state.morgansNews.filter(n => n.tipo === 'caca-sobe' && n.aboutPlayer).map(n => n.fonte), moves: L.moves.filter(m => m.alvo === 'PLAYER').length };
   })()`);
   assert.ok(r.mine.length > 0, 'houve caçada ao bando do jogador');
-  r.mine.forEach(h => { assert.ok(['fac-mar', 'fac-hun'].includes(h.fac)); assert.equal(h.region, 'East Blue'); assert.equal(h.tier, 'Esquadrão de Caça'); });
+  r.mine.forEach(h => { assert.ok(['fac-mar', 'fac-hun'].includes(h.fac)); assert.equal(h.region, 'Mar do Leste'); assert.equal(h.tier, 'Esquadrão de Caça'); });
   if (r.mine.some(h => h.fac === 'fac-mar')) assert.ok(r.news.length > 0 && r.news.every(f => f === 'QG da Marinha'), 'a Marinha avisa os portos');
 });
 
@@ -1310,10 +1310,10 @@ t('V5-07', 'Agentes antigos pela agenda: sem sorteio de viagem nem de força, ro
     const noRandom = Object.values(A()).every(a => !a.evolutions.some(e => /fora de tela/.test(String(e))) && !a.defeats.some(d => /fora de tela/.test(String(d))));
     const moved = [...(seen['NPC-001'] || [])].length;
     const stayed = [...(seen['NPC-003'] || [])];
-    // Porto fechado: o primeiro dia com frente que fecha porto na Grand Line segura o cartógrafo.
+    // Porto fechado: o primeiro dia com frente que fecha porto na Grande Linha segura o cartógrafo.
     const seed = state.meta.campaignSeed;
     let d = state.enginesV6.worldSim.day + 1;
-    while (d < 4000 && !(WEATHER_KINDS[weatherFrontAt('Grand Line', d, seed).kind] || {}).closesPort) d++;
+    while (d < 4000 && !(WEATHER_KINDS[weatherFrontAt('Grande Linha', d, seed).kind] || {}).closesPort) d++;
     const ag = A()['NPC-010'];
     Object.assign(ag, { locationId: 'LOC-005', destinationId: null, travelDaysLeft: 0, stayDays: 99, status: 'em campo' });
     state.enginesV6.worldSim.day = d - 1;
@@ -1339,8 +1339,8 @@ t('V5-08', 'Frutas: só leilão de facção mexe nelas (faixa do mar, nunca a da
       { name: 'Fruta D', tier: 'E', user: 'Com usuário' },
       { name: 'Fruta Escolhida', tier: 'D', owner: 'Desconhecido' }
     ];
-    const eb = fruitForAuction(fr, 'East Blue', 'k1', ['Paramecia — Fruta Escolhida']);
-    const none = fruitForAuction(fr.slice(2, 4), 'East Blue', 'k1');
+    const eb = fruitForAuction(fr, 'Mar do Leste', 'k1', ['Paramecia — Fruta Escolhida']);
+    const none = fruitForAuction(fr.slice(2, 4), 'Mar do Leste', 'k1');
     return { eb: eb && eb.name, none, nm: fruitForAuction(fr, 'Novo Mundo', 'k2', []) !== null };
   })()`);
   assert.equal(pure.eb, 'Fruta B');
@@ -1473,7 +1473,7 @@ function dockAtImminent(sb, kind) {
 
 t('V6-01', 'Escolhas 14.5 puras: três opções com Rumo, Risco e Preço; tabelas congeladas; pressão sem calor nem caçada não pesa', () => {
   const r = run(SB, `(() => {
-    const ops = interventionOptions({ actor: 'fac-mar', name: 'Marinha', tipo: 'PATRULHA' }, 'Grand Line');
+    const ops = interventionOptions({ actor: 'fac-mar', name: 'Marinha', tipo: 'PATRULHA' }, 'Grande Linha');
     const none = [0, 0.1, 0.5, 0.99].map(x => encounterPressurePick({ heat: {}, hunt: null }, x));
     const hunt = encounterPressurePick({ heat: {}, hunt: { fac: 'fac-hun' } }, 0.1);
     const huntMiss = encounterPressurePick({ heat: {}, hunt: { fac: 'fac-hun' } }, 0.9);
@@ -1484,7 +1484,7 @@ t('V6-01', 'Escolhas 14.5 puras: três opções com Rumo, Risco e Preço; tabela
       choices: ops.map(o => o.choice), fields: ops.every(o => o.label && o.rumo && o.risco && o.preco),
       frozen: Object.isFrozen(FACTION_INTERVENTION.lucrar.profitByMaxRank) && Object.isFrozen(ENCOUNTER_PRESSURE),
       none, hunt, huntMiss, patrol, patrolMiss, capped,
-      profit: interventionProfit('Grand Line') > interventionProfit('East Blue'),
+      profit: interventionProfit('Grande Linha') > interventionProfit('Mar do Leste'),
       reward: [prisonerReward({ civil: true }), prisonerReward({ rank: 'C' }), prisonerReward({ bounty: 12345678, rank: 'E' })]
     };
   })()`);

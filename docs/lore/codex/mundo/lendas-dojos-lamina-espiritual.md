@@ -4,13 +4,13 @@ Crônicas e arcos adaptados em palavras próprias para este mar único. Desfecho
 
 
 ## DOJ-LND-01 — O Primeiro Nome da Lâmina
-`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_LENDAS`
+`mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_LENDAS`
 **Rumor:** Todo novato ouve que um ferro silencioso esconde voz própria se o dono parar de mentir para si.
 **Fonte:** bleach.fandom.com/wiki/Zanpakut%C5%8D
 [mestre] **Lore confirmada:** A Lâmina Branca de Novato grava caráter, medo e teimosia até responder como espelho vivo da alma.
 
 ## DOJ-LND-02 — A Guerra Antiga dos Arcos Brancos
-`mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_LENDAS`
+`mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: DOJOS_LENDAS`
 **Rumor:** Velhas mães de Rukongai cantam sobre noites em que flechas de luz riscaram o céu inteiro.
 **Fonte:** bleach.fandom.com/wiki/Quincy
 [mestre] **Lore confirmada:** O confronto deixou ressentimentos profundos usados ainda hoje por radicais dos dois lados.

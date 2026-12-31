@@ -25,7 +25,7 @@ Em quem nunca treinou, o chakra escapa em momentos de aperto físico: a folha gr
 
 ## Veterano
 **Em cena:** Dois elementos se alternam sem pausa; a névoa engrossa em segundos ao redor da proa ou o vapor sobe da pele avermelhada quando os primeiros portões internos abrem com estalo seco nos ombros.
-**Treino no dia a dia:** Emboscadas simuladas na neblina do North Blue, travessias noturnas de balsa e horas dobrando o segundo elemento contra o vento cortante.
+**Treino no dia a dia:** Emboscadas simuladas na neblina do Mar do Norte, travessias noturnas de balsa e horas dobrando o segundo elemento contra o vento cortante.
 
 ## Mestre
 **Em cena:** Tinta preta corre sobre a pedra formando linhas fechadas em segundos; a forma e o elemento se juntam num ataque concentrado que assobia fino no ar, enquanto o olhar engana sentidos sem um gesto alto.

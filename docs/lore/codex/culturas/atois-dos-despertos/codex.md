@@ -1,7 +1,7 @@
 # Códex de Poder: Atóis dos Despertos & Linhagem Rara (Fator Mutante)
 
 ## Resumo
-- Cultura de atóis de linhagem rara e refúgios escolares na **Grand Line**, no **East Blue** e no **Novo Mundo**.
+- Cultura de atóis de linhagem rara e refúgios escolares na **Grande Linha**, no **Mar do Leste** e no **Novo Mundo**.
 - **Fator Mutante** (*Gene-X*) é uma característica biológica de nascença que desperta quase sempre na adolescência, sob emoção ou perigo.
 - Cada desperto recebe **um único dom principal** (regeneração, garras, gelo, clima, rajada óptica, teleporte, telepatia, pele de aço ou magnetismo).
 - Mutações secundárias raras podem surgir anos depois, ampliando o corpo ou o dom sem nunca virar catálogo de poderes soltos.
@@ -54,7 +54,7 @@ Segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-u
 |---|---|---|---|
 | **1** | Desperto | O dom acorda, muitas vezes instável ou sem controle fino. | Meses de adaptação emocional após o despertar na juventude. |
 | **2** | Treinado | Controle básico e primeiro uso secundário ou defensivo do dom. | Anos em refúgio de atol ou disciplina própria no mar. |
-| **3** | Veterano | Aplicação criativa em combate, precisão e resistência ao desgaste. | Anos de campo enfrentando caçadores e perigos da Grand Line. |
+| **3** | Veterano | Aplicação criativa em combate, precisão e resistência ao desgaste. | Anos de campo enfrentando caçadores e perigos da Grande Linha. |
 | **4** | Mestre | Defesa e ataque integrados no mesmo dom; possível mutação secundária. | Longos anos de treino intenso e sobrevivência sob pressão extrema. |
 | **5** | Lendário *(topo)* | **Despertar Ômega** em escala de ilha ou frota, com custo severo no corpo. | Exige teto genético raríssimo somado a anos de controle mental. |
 
@@ -75,35 +75,35 @@ Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripu
 - **Contra Chakra, Mana, Nen e Ki:** disputam em potência, terreno e criatividade; um telepata ou controlador de metal vira o jogo contra adversários armados de aço.
 - **Fraquezas reais:** sono, veneno, asfixia, exaustão e limites específicos de cada dom (madeira contra magnetismo, visor contra rajada óptica).
 
-## Personagens — East Blue e Grand Line
+## Personagens — Mar do Leste e Grande Linha
 Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#211-x-men--marvel-atóis-dos-despertos--linhagem-rara) (fora da região-base, só por boato ou evento raro):
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Jussara Lima | Combatente/Lutador | Fator Mutante (est. 1, fogos) | D | East Blue | Garota de rua que solta faíscas coloridas. |
-| Catarina Prado | Vigia/Infiltrador | Fator Mutante (est. 3, atravessar) | B | Grand Line | Atravessa paredes e cascos de navio. |
-| Bruno Geada | Combatente/Duelista | Fator Mutante (est. 3, gelo) | B | Grand Line | Brincalhão que congela pontes sobre o mar. |
-| Arnaldo Bastos | Capitão/Atirador | Fator Mutante (est. 4, rajada óptica) | A | Grand Line | Líder de campo; nunca tira o visor. |
-| Rosana Vidal | Combatente/Lutador | Fator Mutante (est. 4, absorver) | A | Grand Line | Absorve poder e memória pelo toque; vive de luvas. |
-| Benito Salgado | Vigia/Infiltrador | Fator Mutante (est. 4, teleporte) | A | Grand Line | Acrobata azul de fé profunda; some num estalo. |
-| Olegário Bicalho | Combatente/Brutamontes | Fator Mutante (est. 4, pele de aço) | A | Grand Line | Gigante gentil de pele metálica. |
-| Caetano Duarte | Combatente/Atirador | Fator Mutante (est. 4, carga) | A | Grand Line | Ladrão de cartas carregadas de energia. |
+| Jussara Lima | Combatente/Lutador | Fator Mutante (est. 1, fogos) | D | Mar do Leste | Garota de rua que solta faíscas coloridas. |
+| Catarina Prado | Vigia/Infiltrador | Fator Mutante (est. 3, atravessar) | B | Grande Linha | Atravessa paredes e cascos de navio. |
+| Bruno Geada | Combatente/Duelista | Fator Mutante (est. 3, gelo) | B | Grande Linha | Brincalhão que congela pontes sobre o mar. |
+| Arnaldo Bastos | Capitão/Atirador | Fator Mutante (est. 4, rajada óptica) | A | Grande Linha | Líder de campo; nunca tira o visor. |
+| Rosana Vidal | Combatente/Lutador | Fator Mutante (est. 4, absorver) | A | Grande Linha | Absorve poder e memória pelo toque; vive de luvas. |
+| Benito Salgado | Vigia/Infiltrador | Fator Mutante (est. 4, teleporte) | A | Grande Linha | Acrobata azul de fé profunda; some num estalo. |
+| Olegário Bicalho | Combatente/Brutamontes | Fator Mutante (est. 4, pele de aço) | A | Grande Linha | Gigante gentil de pele metálica. |
+| Caetano Duarte | Combatente/Atirador | Fator Mutante (est. 4, carga) | A | Grande Linha | Ladrão de cartas carregadas de energia. |
 
-## Personagens — Grand Line e Novo Mundo
-Veteranos da Grand Line e líderes despertos do Novo Mundo:
+## Personagens — Grande Linha e Novo Mundo
+Veteranos da Grande Linha e líderes despertos do Novo Mundo:
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Mística | Vigia/Infiltrador | Fator Mutante (est. 4, forma) | A | Grand Line | Muda de rosto; espiã de causas próprias. |
-| Gerson Valadares | Combatente/Brutamontes | Fator Mutante (est. 4, fera) | A | Grand Line | Caçador selvagem, rival de Bento Arruda. |
-| Iara Fontes | Navegador/Meteorologista | Fator Mutante (est. 4, clima) | S | Grand Line | Comanda ventos e raios; respeitada por marinheiros. |
-| Bento Arruda | Vigia/Caçador | Fator Mutante (est. 4, cura e garras) | S | Grand Line | Sobrevivente velho de garras e memória quebrada. |
+| Mística | Vigia/Infiltrador | Fator Mutante (est. 4, forma) | A | Grande Linha | Muda de rosto; espiã de causas próprias. |
+| Gerson Valadares | Combatente/Brutamontes | Fator Mutante (est. 4, fera) | A | Grande Linha | Caçador selvagem, rival de Bento Arruda. |
+| Iara Fontes | Navegador/Meteorologista | Fator Mutante (est. 4, clima) | S | Grande Linha | Comanda ventos e raios; respeitada por marinheiros. |
+| Bento Arruda | Vigia/Caçador | Fator Mutante (est. 4, cura e garras) | S | Grande Linha | Sobrevivente velho de garras e memória quebrada. |
 | Verônica Paes | Médico/Telepata | Fator Mutante (est. 5, mente) | SS | Novo Mundo | Telepata poderosa que guarda uma força que assusta. |
 | Afonso Medeiros | Especialista/Professor | Fator Mutante (est. 5, mente) | SS | Novo Mundo | Fundou um refúgio para jovens despertos. |
 | Salomão Peixoto | Capitão/Estrategista | Fator Mutante (est. 5, metal) | SSS | Novo Mundo | Domina o metal; quer os despertos acima de todos. |
 
 ## Síntese cultural, costumes e zonas — Atóis dos Despertos
-Entre atóis de areia clara, recifes magnéticos e ilhas-refúgio escondidas na neblina do East Blue, da Grand Line e do Novo Mundo, os Atóis dos Despertos reúnem povos marcados pelo Gene-X: famílias que aprenderam a conviver com dons biológicos raros, escolas que acolhem jovens assustados na adolescência e fortificações costeiras erguidas contra caçadores oficiais.
+Entre atóis de areia clara, recifes magnéticos e ilhas-refúgio escondidas na neblina do Mar do Leste, da Grande Linha e do Novo Mundo, os Atóis dos Despertos reúnem povos marcados pelo Gene-X: famílias que aprenderam a conviver com dons biológicos raros, escolas que acolhem jovens assustados na adolescência e fortificações costeiras erguidas contra caçadores oficiais.
 
 As roupas misturam disciplina prática e identidade de abrigo: uniformes leves azul-amarelos na escola de refúgio, sobretudos escuros e capacetes metálicos nos seguidores do ferro, tecidos naturais de fibra viva em Krakoa, roupas remendadas secas nos túneis úmidos dos Morlocks, alfaiataria sóbria de veludo nos salões do Salão dos Anéis de Cera e casacos grossos de lã no posto frio do norte. À mesa servem peixe grelhado com limão, sopa quente de algas, pão integral escuro, frutas tropicais do atol vivo e chá verde fresco de folha larga.
 

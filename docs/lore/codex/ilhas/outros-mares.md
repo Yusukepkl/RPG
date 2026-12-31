@@ -50,7 +50,7 @@
 **Autoridade:** A dinastia do fundo do oceano governa a partir de seu palácio de coral, apoiada pela guarda real e por conselheiros desconfiados.
 **Economia:** O comércio gira em torno da resina de revestimento para cascos, serviços de guiamento nas correntes turvas e escambo de pérolas raras.
 **Conflito atual:** Rebeldes radicais escondidos no distrito mais sombrio planejam destruir as docas principais para impedir qualquer travessia de navios da superfície.
-**História:** Todo o império permanece envolto por redomas imensas que filtram a luz brilhante e mantêm o peso do mar afastado. Erguida no fosso profundo sob a Red Line, a grande muralha do mundo, a nação submersa atua como o principal portal para os litorais mais cruéis.
+**História:** Todo o império permanece envolto por redomas imensas que filtram a luz brilhante e mantêm o peso do mar afastado. Erguida no fosso profundo sob a Linha Vermelha, a grande muralha do mundo, a nação submersa atua como o principal portal para os litorais mais cruéis.
 **Boato:** Marinheiros juram que as celebrações na praça central curam mágoas profundas, graças às melodias hipnóticas cantadas por sereias deslumbrantes.
 <!-- dados: {"_col":"ALL_ISLANDS","_ord":2200,"id":2201,"code":"HP-001","name":"Ilha dos Homens-Peixe","sea":"Ilha dos Homens-Peixe","culture":"Corsários (One Piece)","danger":6,"tier":"B","region":"Ilha dos Homens-Peixe","specialZone":"Submarina","tradition":"haki","rumorOnly":false,"islandType":"neutra","stance":"desconfiada","authority":"§Autoridade","economy":"§Economia","currentConflict":"§Conflito atual","background":"§História","rumorHook":"§Boato","locId":"LOC-013"} -->
 
@@ -65,14 +65,14 @@
 
 ## LOC-013 — Ilha dos Homens-Peixe
 `mar: Ilha dos Homens-Peixe · região: Ilha dos Homens-Peixe · tradição: Corsários (One Piece) · tier: B–A · coleção: DB.locations`
-**Localização:** Dez mil metros abaixo do mar, aos pés da Red Line, no meio do caminho entre a Grand Line e o Novo Mundo.
+**Localização:** Dez mil metros abaixo do mar, aos pés da Linha Vermelha, no meio do caminho entre a Grande Linha e o Novo Mundo.
 **Dimensões aproximadas:** Reino dentro de uma bolha de ar de ~12 km, cercado por recifes de coral e florestas de algas.
 **Clima:** Ar úmido e estável dentro da bolha; luz filtrada por raízes de uma árvore que guarda o sol da superfície.
 **Geografia:** Reino submarino sob uma bolha de ar, com praça real, distrito de coral e uma floresta de algas no fundo.
 **Fauna:** Peixes-lanterna, raias gigantes e Reis do Mar que rondam o perímetro.
 **Flora:** Corais de cor viva, algas-árvore e flores de bolha.
 **Recursos naturais:** Coral, resina de revestimento de casco e pérolas de pressão.
-**Recursos econômicos:** Guia de descida submarina, revestimento de navios e comércio entre as duas metades da Grand Line.
+**Recursos econômicos:** Guia de descida submarina, revestimento de navios e comércio entre as duas metades da Grande Linha.
 **População:** ~5 milhões de homens-peixe e sereias, com poucos humanos de passagem.
 **Civilização predominante:** Corsários (One Piece). Reino de homens-peixe e sereias com tradição própria de luta de água.
 **Cultura:** Orgulho do reino, festas na praça real e memória de séculos de perseguição na superfície.
@@ -97,7 +97,7 @@
 **culture:** Orgulho do reino, festas na praça real e memória de séculos de perseguição na superfície.
 **risks:** Reis do Mar no caminho de descida e bandos que querem dominar a passagem.
 [mestre] **Gancho secreto:** Sob o palácio há um registro antigo que fala de navios que desceram e nunca chegaram ao outro lado.
-<!-- dados: {"_col":"DB.locations","_ord":12,"id":"LOC-013","name":"Ilha dos Homens-Peixe","sea":"Ilha dos Homens-Peixe","region":"Ilha dos Homens-Peixe","tradition":"Corsários (One Piece)","tier":"B–A","meta":"Ilha dos Homens-Peixe · Tier B–A","fields":{"Nome":"Ilha dos Homens-Peixe","Localização":"§Localização","Dimensões aproximadas":"§Dimensões aproximadas","Clima":"§Clima","Geografia":"§Geografia","Ecossistema":"Marinho profundo com bolsões de ar.","Fauna":"§Fauna","Flora":"§Flora","Recursos naturais":"§Recursos naturais","Recursos econômicos":"§Recursos econômicos","População":"§População","Civilização predominante":"§Civilização predominante","Cultura":"§Cultura","Costumes":"§Costumes","Arquitetura":"§Arquitetura","Religião":"§Religião","Idiomas / particularidades linguísticas":"Comum com gírias do fundo do mar.","Estrutura política":"§Estrutura política","Governo":"Reino sob a Red Line.","Autoridades":"O rei e a guarda real dos homens-peixe.","Forças militares":"§Forças militares","Organizações presentes":"§Organizações presentes","Comércio":"§Comércio","Atividades ilegais":"§Atividades ilegais","Problemas sociais":"§Problemas sociais","Conflitos internos":"§Conflitos internos","Ameaças externas":"§Ameaças externas","História da região":"§História da região","Personagens relevantes":"A família real e os guias de descida.","Segredos locais":"§Segredos locais","Locais de interesse":"§Locais de interesse","Possíveis acontecimentos narrativos":"§Possíveis acontecimentos narrativos"},"summary":"§Resumo","climate":"§climate","population":"§population","culture":"§culture","authorities":"O rei e a guarda real dos homens-peixe.","risks":"§risks","secretHook":"§Gancho secreto","linkedLore":"HP-001"} -->
+<!-- dados: {"_col":"DB.locations","_ord":12,"id":"LOC-013","name":"Ilha dos Homens-Peixe","sea":"Ilha dos Homens-Peixe","region":"Ilha dos Homens-Peixe","tradition":"Corsários (One Piece)","tier":"B–A","meta":"Ilha dos Homens-Peixe · Tier B–A","fields":{"Nome":"Ilha dos Homens-Peixe","Localização":"§Localização","Dimensões aproximadas":"§Dimensões aproximadas","Clima":"§Clima","Geografia":"§Geografia","Ecossistema":"Marinho profundo com bolsões de ar.","Fauna":"§Fauna","Flora":"§Flora","Recursos naturais":"§Recursos naturais","Recursos econômicos":"§Recursos econômicos","População":"§População","Civilização predominante":"§Civilização predominante","Cultura":"§Cultura","Costumes":"§Costumes","Arquitetura":"§Arquitetura","Religião":"§Religião","Idiomas / particularidades linguísticas":"Comum com gírias do fundo do mar.","Estrutura política":"§Estrutura política","Governo":"Reino sob a Linha Vermelha.","Autoridades":"O rei e a guarda real dos homens-peixe.","Forças militares":"§Forças militares","Organizações presentes":"§Organizações presentes","Comércio":"§Comércio","Atividades ilegais":"§Atividades ilegais","Problemas sociais":"§Problemas sociais","Conflitos internos":"§Conflitos internos","Ameaças externas":"§Ameaças externas","História da região":"§História da região","Personagens relevantes":"A família real e os guias de descida.","Segredos locais":"§Segredos locais","Locais de interesse":"§Locais de interesse","Possíveis acontecimentos narrativos":"§Possíveis acontecimentos narrativos"},"summary":"§Resumo","climate":"§climate","population":"§population","culture":"§culture","authorities":"O rei e a guarda real dos homens-peixe.","risks":"§risks","secretHook":"§Gancho secreto","linkedLore":"HP-001"} -->
 
 ## LOC-014 — Inferno (Fenda Profunda)
 `mar: Inferno · região: Inferno · tradição: Fortalezas do Ferro Negro (Berserk) · tier: SS–SSS · coleção: DB.locations`
@@ -149,10 +149,10 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Gente comum.**
 
 1. **Madame Shyarly**, dona de café do porto. Quer servir chá em paz sem que pirata bêbado quebre a vidraça achando que o lugar é terra sem lei. Segredo: trancou a bola de cristal no fundo do armário depois de ver fogo subindo perto das raízes solares.
-2. **Pappag**, estilista estrela-do-mar. Quer abrir uma filial da marca lá em cima na superfície sem ser tratado como mercadoria. Segredo: paga taxa por fora a um contrabandista pra trazer tecidos secos da Grand Line.
+2. **Pappag**, estilista estrela-do-mar. Quer abrir uma filial da marca lá em cima na superfície sem ser tratado como mercadoria. Segredo: paga taxa por fora a um contrabandista pra trazer tecidos secos da Grande Linha.
 3. **Damião**, estivador homem-peixe. Quer que o filho possa subir pra conhecer o sol de verdade sem levar pedra de humano no cais. Segredo: viu dois mercadores da superfície trocando correntes de ferro no trapiche 3.
 
-**Com poder.** **Damião Sarmento (obra: One Piece)** · Timoneiro/Lutador · Haki (estágio 4) · Técnica: Pugilato de Maré Funda · rank A. Mestre calmo e respeitado nos dois lados da Red Line; prefere evitar sangue com conversa firme, mas um golpe dele na água desloca navio inteiro.
+**Com poder.** **Damião Sarmento (obra: One Piece)** · Timoneiro/Lutador · Haki (estágio 4) · Técnica: Pugilato de Maré Funda · rank A. Mestre calmo e respeitado nos dois lados da Linha Vermelha; prefere evitar sangue com conversa firme, mas um golpe dele na água desloca navio inteiro.
 
 **Conflito.** A guarda fechou o canal de entrada após um navio humano furar a fila e ferir um fiscal de cais, exigindo fiança alta em ouro ou entrega das armas de bordo pra liberar o ancoradouro. Entregar as armas deixa o bando vulnerável aos radicais da ilha; forçar entrada bota a Guarda de Netuno inteira em cima do navio.
 
@@ -222,7 +222,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 
 **Conflito.** O grupo radical bloqueou o túnel de carga que liga o distrito ao porto e cobra tributo em pólvora de qualquer navio humano pra não furar a bolha do casco no escuro. Pagar arma quem odeia a superfície; enfrentar a facção dentro da cúpula baixa bota a tripulação cercada em beco alagado.
 
-**Boato no porto.** Os mais velhos lembram que Ramiro Salema saiu daqui antes de ir oprimir ilhas lá no East Blue — e dizem que a turma nova de hoje tá muito mais armada e muito menos paciente que ele.
+**Boato no porto.** Os mais velhos lembram que Ramiro Salema saiu daqui antes de ir oprimir ilhas lá no Mar do Leste — e dizem que a turma nova de hoje tá muito mais armada e muito menos paciente que ele.
 **História (lore nova):**
 **Origem:** Nasceu fora da luz principal, onde cascos podres trazidos pelas correntes foram empilhados por excluídos como moradia sobre a lama escura.
 **Dois casos antigos:** No tempo dos avós, um bloqueio de suprimentos fez gangues locais tomarem o controle das passagens baixas. Uma geração atrás, uma incursão pesada da Guarda Real acabou em impasse sangrento e desde então a farda só entra ali em esquadrão fechado.
@@ -241,7 +241,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 
 **Aparência.** Corais gigantes cor de anil crescem como árvores em volta de dezenas de navios naufragados que descansam intactos dentro de uma bolha silenciosa e fria. Lâmpadas de algas presas nos mastros caídos iluminam túmulos de marinheiros e uma pedra antiga gravada numa língua que quase ninguém lê.
 
-**Poder dominante.** Corsários dos Mares Indomáveis (One Piece — Haki de Observação e guarda de relíquias). Tudo que a correnteza engole na descida da Grand Line termina depositado aqui, tornando o lugar santuário pros homens-peixe e alvo de saqueadores de tesouro.
+**Poder dominante.** Corsários dos Mares Indomáveis (One Piece — Haki de Observação e guarda de relíquias). Tudo que a correnteza engole na descida da Grande Linha termina depositado aqui, tornando o lugar santuário pros homens-peixe e alvo de saqueadores de tesouro.
 
 **Quem manda.** Um guardião solitário nomeado pelo palácio mantém a floresta como área de respeito; roubar placa de navio afundado ou tocar na pedra antiga dá prisão perpétua.
 
@@ -281,7 +281,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Gente comum.**
 
 1. **Seu Gaspar**, técnico das bombas de ar. Quer trocar as válvulas de cobre antes que um vazamento asfixie o domo 2. Segredo: desvia ar reserva pra um quarto trancado onde abriga um desertor da Marinha.
-2. **Cláudia**, catalogadora de destroços. Quer montar um mapa honesto das correntes mortais sob a Red Line. Segredo: descobriu três navios novos afundados com marcas de corte limpo demais pra ter sido rocha.
+2. **Cláudia**, catalogadora de destroços. Quer montar um mapa honesto das correntes mortais sob a Linha Vermelha. Segredo: descobriu três navios novos afundados com marcas de corte limpo demais pra ter sido rocha.
 3. **Breno**, cozinheiro de estação. Quer comer verdura fresca que não tenha gosto de lata salgada. Segredo: troca peças de escafandro com piratas do Novo Mundo por sacos de fruta real.
 
 **Com poder.** **Mestra-Mergulhadora Iara Fundo-Claro** · Especialista/Resgatista · Fator Mutante (estágio 3, respirar, resistir à pressão e enxergar no breu abissal) · rank B. Chefe da cooperativa. Entra onde até homem-peixe comum hesita, vende mapa de corrente segura por preço salgado e não resgata quem desrespeita sinal de mergulho.
@@ -371,16 +371,16 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Atlas (lore nova):**
 **Ilha dos Homens-Peixe e recifes abissais** · faixa B–A · tradição: Corsários dos Mares Indomáveis (One Piece)  
 
-**Aparência.** Uma cúpula estreita de pedra reforçada com vigas de coral agarra o paredão da Red Line bem na boca do túnel de corrente que dispara navios pra cima. O chão vibra sem parar com o rugido da água subindo e bandeiras de pano grosso medem o minuto exato em que a passagem abre sem jogar o barco na parede.
+**Aparência.** Uma cúpula estreita de pedra reforçada com vigas de coral agarra o paredão da Linha Vermelha bem na boca do túnel de corrente que dispara navios pra cima. O chão vibra sem parar com o rugido da água subindo e bandeiras de pano grosso medem o minuto exato em que a passagem abre sem jogar o barco na parede.
 
-**Poder dominante.** Corsários dos Mares Indomáveis / Guarda de Passagem (One Piece — Timoneiros homens-peixe e Haki). Pilotar dentro da corrente ascendente sob a Red Line exige leitura física de maré e reflexo rápido o bastante pra desviar de rochedos submersos em alta velocidade.
+**Poder dominante.** Corsários dos Mares Indomáveis / Guarda de Passagem (One Piece — Timoneiros homens-peixe e Haki). Pilotar dentro da corrente ascendente sob a Linha Vermelha exige leitura física de maré e reflexo rápido o bastante pra desviar de rochedos submersos em alta velocidade.
 
 **Quem manda.** A Capitania da Passagem Norte controla os sinos de liberação; furar a fila sem sinal verde quase sempre termina em casco esmagado contra a rocha.
 
 **Gente comum.**
 
 1. **Seu Henrique**, leitor de bandeiras de corrente. Quer aposentar os ouvidos do barulho da água antes de ficar surdo de vez. Segredo: sabe prever uma janela secreta de dez minutos de corrente mansa que só conta pra quem paga bem ou salva a pele dele.
-2. **Glória**, registradora de navios. Quer conseguir tinta que não borre com a umidade da parede da Red Line. Segredo: apaga nomes de navios fugitivos do livro oficial quando um oficial corrupto manda saco de prata.
+2. **Glória**, registradora de navios. Quer conseguir tinta que não borre com a umidade da parede da Linha Vermelha. Segredo: apaga nomes de navios fugitivos do livro oficial quando um oficial corrupto manda saco de prata.
 3. **Nino**, amarrador de cabos. Quer juntar moedas pra comprar luvas de couro grosso que não rasguem no cabo molhado. Segredo: soltou a amarra de um barco rival mais cedo por raiva de uma ofensa e quase causou naufrágio.
 
 **Com poder.** **Capitão-Guarda Nereu Espadarte** · Timoneiro/Piloto de Tempestade · Haki (estágio 3, Observação e Armamento) · Técnica: Pugilato de Maré Funda · rank A. Veterano da Guarda de Netuno que conhece cada curva da subida pro Novo Mundo; não aceita suborno e afunda na boca do túnel quem tentar atropelar barco civil na fila.
@@ -389,7 +389,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 
 **Boato no porto.** Quem desceu do Novo Mundo ontem chegou com metade do mastro queimado e disse que um Imperador mudou a patrulha na saída — o primeiro dia lá em cima agora é teste de fogo antes mesmo de achar a primeira ilha.
 **História (lore nova):**
-**Origem:** Esculpido no paredão da Red Line bem na boca do túnel de corrente que joga navios revestidos de volta para o Novo Mundo.
+**Origem:** Esculpido no paredão da Linha Vermelha bem na boca do túnel de corrente que joga navios revestidos de volta para o Novo Mundo.
 **Dois casos antigos:** Há três gerações, dois cargueiros entraram juntos na corrente sem esperar sinal e colidiram no meio da subida. Desde então, a Capitania da Passagem Norte instalou sinos e lanternas verdes para liberar um casco por vez.
 **Marca visível:** As vigas de coral que seguram a cúpula ainda mostram o risco fundo de um leme desgarrado naquela batida.
 **Discordância:** Os capitães juram que a fila demora por má vontade; a capitania diz que pressa ali vira madeira flutuando na superfície.
@@ -406,19 +406,19 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 
 **Aparência.** Longe da luz das raízes solares, lanternas roxas iluminam barracas de lona densa onde mercadores do Novo Mundo, homens-peixe exilados e caçadores trocam pérolas raras, mapas de corrente e informação quente. O silêncio aqui é caro: cada mesa tem vigia próprio e ninguém senta de costas pra entrada da bolha.
 
-**Poder dominante.** Corsários dos Mares Indomáveis (One Piece) dividindo espaço com Guildas de Caçadores & Contratos (Hunter x Hunter — Nen). Por ficar fora da jurisdição direta do Palácio Real, a bolha virou entreposto neutro de contratos caros entre os dois lados da Red Line.
+**Poder dominante.** Corsários dos Mares Indomáveis (One Piece) dividindo espaço com Guildas de Caçadores & Contratos (Hunter x Hunter — Nen). Por ficar fora da jurisdição direta do Palácio Real, a bolha virou entreposto neutro de contratos caros entre os dois lados da Linha Vermelha.
 
 **Quem manda.** O Síndico das Pérolas Negras cobra comissão de 10% sobre qualquer negócio e contrata caçadores de aura pra garantir que ninguém saque arma dentro do mercado.
 
 **Gente comum.**
 
 1. **Dona Zélia**, avaliadora de pérolas e mapas. Quer fechar o caixa do ano e comprar uma vila tranquila longe do abismo. Segredo: reconhece mapas falsos plantados pela Marinha pra jogar piratas direto em emboscada no Novo Mundo.
-2. **Cícero**, carregador de baús blindados. Quer quitar a dívida do barco que perdeu tentando subir pro Novo Mundo sem Log Pose de três agulhas. Segredo: decorou a combinação do cofre de um cliente distraído.
-3. **Lia**, garçonete de caldo de lula. Quer conseguir um novo Log Pose de três pontas pro irmão navegador. Segredo: escuta negócios de capitães de recompensa alta e vende pistas soltas pros caçadores.
+2. **Cícero**, carregador de baús blindados. Quer quitar a dívida do barco que perdeu tentando subir pro Novo Mundo sem Ponteiro de Rota de três agulhas. Segredo: decorou a combinação do cofre de um cliente distraído.
+3. **Lia**, garçonete de caldo de lula. Quer conseguir um novo Ponteiro de Rota de três pontas pro irmão navegador. Segredo: escuta negócios de capitães de recompensa alta e vende pistas soltas pros caçadores.
 
 **Com poder.** **Hélio "Corvo-d'Água" Amaral** · Especialista/Caçador · Nen (estágio 4, En adaptado à umidade e Emissão) · rank A. Caçador licenciado que cobra segurança do mercado e vende pistas reais do Novo Mundo; sente qualquer pessoa escondida a trinta metros mesmo no breu.
 
-**Conflito.** Um leilão relâmpago botou à venda um Log Pose de três agulhas calibrado pro Novo Mundo junto com o segredo de rota de um navio desaparecido, mas dois compradores armados querem levar o lote sem pagar. Entrar no lance seca o tesouro; tomar à força fora da bolha acende caçada de Nen no meio do oceano.
+**Conflito.** Um leilão relâmpago botou à venda um Ponteiro de Rota de três agulhas calibrado pro Novo Mundo junto com o segredo de rota de um navio desaparecido, mas dois compradores armados querem levar o lote sem pagar. Entrar no lance seca o tesouro; tomar à força fora da bolha acende caçada de Nen no meio do oceano.
 
 **Boato no porto.** Corre entre os compradores que um médico de fogo que regenera ferida no Novo Mundo anda procurando remédios raros — e que o preço das cartas náuticas subiu desde que a Marinha endureceu o cerco na ilha judicial.
 **História (lore nova):**
@@ -453,7 +453,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 
 **Conflito.** Um capitão desesperado com o casco furado tentou disparar canhão pra espantar um Rei do Mar perto da bolha, agitando a água e ameaçando rasgar a membrana do templo inteiro. Acalmar a situação e rebocar o navio sem barulho custa esforço e parte da resina reserva; fugir na correria deixa o templo desprotegido e acorda um predador colossal no rastro do casco.
 
-**Boato no porto.** Os monges avisam todo capitão que sobe pro Novo Mundo: lá em cima o Log Pose de uma agulha só não serve mais, erro pequeno lá em cima custa o navio inteiro e os nomes que mandam nas ilhas não perdem tempo conversando duas vezes.
+**Boato no porto.** Os monges avisam todo capitão que sobe pro Novo Mundo: lá em cima o Ponteiro de Rota de uma agulha só não serve mais, erro pequeno lá em cima custa o navio inteiro e os nomes que mandam nas ilhas não perdem tempo conversando duas vezes.
 **História (lore nova):**
 **Origem:** Erguido na beira exata onde o fundo despenca para o breu, como pequeno templo de pedra salgada voltado para o abismo.
 **Dois casos antigos:** Há gerações, um espadachim peregrino pendurou sinos baixos na entrada para acolher navios feridos perdidos no escuro. Mais tarde, um comboio fugindo de tempestade sobreviveu uma noite inteira ali porque os gigantes do mar passaram em silêncio diante da luz calma.
@@ -495,7 +495,7 @@ Chapéu de Palha: Marco 20 (a ilha dos homens-peixe). Antes dele, os radicais cr
 **Ditado local:** "Passou do arco branco, paga em Extol ou volta caindo."
 **Subcultura:** Povos Alados das Ilhas do Céu
 **Clima:** Ar fino e frio com vento limpo carregando névoa doce que não molha a roupa
-**Vizinhos e rotas:** Topo da corrente ascendente vindo da Grand Line e acesso direto à Praia dos Anjos
+**Vizinhos e rotas:** Topo da corrente ascendente vindo da Grande Linha e acesso direto à Praia dos Anjos
 **Rivalidades:** Cobrança de entrada irrita viajantes de baixo que chegam com o casco quebrado
 
 ## atlas-praia-dos-anjos — Praia dos Anjos
@@ -681,7 +681,7 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 
 1. **Ciro**, ferreiro de elos leves. Quer reforçar a corrente da pedra sul que começou a estalar ontem com a mudança do vento. Segredo: encontrou estilhaços de aço negro presos num elo antigo e não sabe de quem vieram.
 2. **Yumi**, cozinheira do refeitório suspenso. Quer conseguir arroz e sal do Mar Azul sem precisar pagar três vezes o valor pros atravessadores. Segredo: guarda remédio forte pro mestre, que esconde uma dor antiga nas costelas.
-3. **Beto**, discípulo de primeiro ano. Quer conseguir cruzar três pedras seguidas sem usar corda de segurança. Segredo: fugiu de uma dívida de jogo no North Blue e morre de medo de caçador de recompensas subir atrás dele.
+3. **Beto**, discípulo de primeiro ano. Quer conseguir cruzar três pedras seguidas sem usar corda de segurança. Segredo: fugiu de uma dívida de jogo no Mar do Norte e morre de medo de caçador de recompensas subir atrás dele.
 
 **Com poder.** **Mestre Hakuji do Ar Fino** · Combatente/Lutador · Ki (estágio 4, passo aéreo curto, absorção de queda e palma de onda limpa) · rank A. Velho magro de barba amarrada que luta de olhos fechados pra não se distrair com o balanço das pedras; derruba brutamontes usando o próprio peso do adversário contra o ar vazio.
 
@@ -729,7 +729,7 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Ditado local:** "Balão cheio demais desce depressa demais."
 **Subcultura:** Povos Alados das Ilhas do Céu
 **Clima:** Céu aberto e ventos constantes que empurram balões de seda para a costa abaixo
-**Vizinhos e rotas:** Ponte de comércio regular entre as nuvens e portos do East Blue
+**Vizinhos e rotas:** Ponte de comércio regular entre as nuvens e portos do Mar do Leste
 **Rivalidades:** Mercadores de baixo reclamam das taxas altas cobradas por seda e conchas de impacto
 
 ## atlas-nuvem-tempestade-do-trovao-calado — Nuvem-Tempestade do Trovão Calado
@@ -778,7 +778,7 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 
 **Gente comum.**
 
-1. **Sargento Cláudio**, conferente de salvo-conduto. Quer terminar seu ciclo de serviço no anel norte sem perder a sanidade com o silêncio do setor. Segredo: vende cópias de mapas de corrente segura pros capitães que lhe trazem cartas da família no East Blue.
+1. **Sargento Cláudio**, conferente de salvo-conduto. Quer terminar seu ciclo de serviço no anel norte sem perder a sanidade com o silêncio do setor. Segredo: vende cópias de mapas de corrente segura pros capitães que lhe trazem cartas da família no Mar do Leste.
 2. **Aline**, mecânica de holofotes. Quer manter as lâmpadas de arco acesas contra o nevoeiro espesso de cinza. Segredo: percebeu que certos pássaros que voam da fenda não projetam sombra na luz forte.
 3. **Seu Humberto**, cozinheiro da guarnição. Quer conseguir carne fresca e limão pra evitar escorbuto e desânimo no forte. Segredo: esconde no porão um marinheiro ferido que enlouqueceu depois de olhar demais pro redemoinho.
 
@@ -791,9 +791,9 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 **Origem:** Três torres cinzentas ligadas por correntes grossas construídas para fechar o canal norte e filtrar toda embarcação que chega a GL-013.
 **Dois casos antigos:** Há duas gerações, um navio contaminado tentou furar a névoa sem inspeção e levou o comando naval a instalar as correntes de aço. Mais tarde, o controle de credenciais virou rotina rígida para separar comboios de apoio de curiosos despreparados.
 **Marca visível:** Os elos enormes da corrente principal ainda carregam marcas de proas que bateram antes de parar.
-**Discordância:** A quarentena diz que o bloqueio salva a Grand Line; mercadores presos na fila juram que só encarece o frete do setor.
+**Discordância:** A quarentena diz que o bloqueio salva a Grande Linha; mercadores presos na fila juram que só encarece o frete do setor.
 **Ditado local:** "Sem papel carimbado nas Correntes Frias, até vento dá meia-volta."
-**Subcultura:** Vilas e Estaleiros do East Blue
+**Subcultura:** Vilas e Estaleiros do Mar do Leste
 **Clima:** Vento polar com nevasca fina e mar azul-escuro cortado por blocos de gelo
 **Vizinhos e rotas:** Ponto extremo perto da rota de saída para o Portal do Inferno
 **Rivalidades:** Guarnição mantém tensão permanente com barcos mercantes que tentam furar a quarentena
@@ -805,7 +805,7 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 
 **Aparência.** Sete pilares de pedra pálida cravados num escolho estreito sustentam cordas trançadas de papel consagrado que estalam ao vento ácido do setor. O cais é tão pequeno que só cabe um navio por vez, e o silêncio entre as ondas faz o ouvido zumbir.
 
-**Poder dominante.** Conventos de Barreiras & Votos (Jujutsu Kaisen — ancoragem de véu de longa distância) contrastado por caçadores sem energia amaldiçoada que usam arsenal maldito puro. Os sete pilares impedem que a pressão espiritual da Fenda Rubra vaze pro resto da Grand Line.
+**Poder dominante.** Conventos de Barreiras & Votos (Jujutsu Kaisen — ancoragem de véu de longa distância) contrastado por caçadores sem energia amaldiçoada que usam arsenal maldito puro. Os sete pilares impedem que a pressão espiritual da Fenda Rubra vaze pro resto da Grande Linha.
 
 **Quem manda.** Os monges de barreira cuidam da manutenção dos selos, mas nas pedras fora do círculo quem dá o preço das armas raras e dos contratos de caça é Daisuke Taniguchi.
 
@@ -838,7 +838,7 @@ Chapéu de Palha: Marco 12 (a ilha no céu). Depois dele, os guerreiros das ruí
 
 **Aparência.** Uma ilhota rochosa coberta por glicínias de cor roxo-escura quase preta cerca uma fornalha alta que queima carvão mineral o dia inteiro sob nuvens de cinza. O ar quente mistura cheiro de flor amarga com faísca de aço temperado em água salgada.
 
-**Poder dominante.** Serras da Respiração & Forja Solar (Demon Slayer — lâminas solares, controle pulmonar de combate prolongado e barreira botânica contra criaturas noturnas). É a base avançada dos espadachins que caçam tudo o que escapa da Fenda Rubra tentando alcançar as ilhas habitadas da Grand Line.
+**Poder dominante.** Serras da Respiração & Forja Solar (Demon Slayer — lâminas solares, controle pulmonar de combate prolongado e barreira botânica contra criaturas noturnas). É a base avançada dos espadachins que caçam tudo o que escapa da Fenda Rubra tentando alcançar as ilhas habitadas da Grande Linha.
 
 **Quem manda.** O bastião não tem título de nobreza nem imposto; quem segura a disciplina da patrulha costeira é Renato Remanso, calado na ponte de madeira de frente pro mar escuro.
 
@@ -874,7 +874,7 @@ Códex: `ANT-04`, `EVT-003`
 
 **Poder dominante.** Dojôs da Lâmina Espiritual (Bleach — Reiatsu condensada, corte silencioso e doutrina radical da Seita Lâmina Muda). A seita montou retiro perto de GL-013 acreditando que o barulho do mundo distrai o fio da espada e que o silêncio da fenda purifica o espírito.
 
-**Quem manda.** O Mestre Gen Shirasagi, braço direito de Kuroda Takeshi (Códex: ANT-04), controla o rochedo e recruta espadachins amargurados ou fanáticos dispostos a cortar qualquer laço com o mundo comum. O próprio Kuroda passa a maior parte do tempo no North Blue, de olho na gruta Koryo de Névoa-Tinta (EVT-003), e só desce até aqui pra marcar os novos.
+**Quem manda.** O Mestre Gen Shirasagi, braço direito de Kuroda Takeshi (Códex: ANT-04), controla o rochedo e recruta espadachins amargurados ou fanáticos dispostos a cortar qualquer laço com o mundo comum. O próprio Kuroda passa a maior parte do tempo no Mar do Norte, de olho na gruta Koryo de Névoa-Tinta (EVT-003), e só desce até aqui pra marcar os novos.
 
 **Gente comum.**
 
@@ -995,7 +995,7 @@ Códex: `ORG-004`
 **Ditado local:** "No Recife da Troca, quem desenha no chão não sai andando."
 **Subcultura:** Arquivos Ocultos da Sociedade do Ouro
 **Clima:** Névoa salgada densa acima de pedras vermelhas riscadas por ondas pesadas
-**Vizinhos e rotas:** Ponto afastado evitado por balsas regulares entre o West Blue e a Grand Line
+**Vizinhos e rotas:** Ponto afastado evitado por balsas regulares entre o Mar do Oeste e a Grande Linha
 **Rivalidades:** Fiscais honestos vigiam a enseada tentando impedir contrabando de notas antigas
 
 ## atlas-torre-do-trevo-rachado-posto-de-anti-magia — Torre do Trevo Rachado (Posto de Anti-Magia)
@@ -1028,7 +1028,7 @@ Códex: `ORG-004`
 **Ditado local:** "Torre torta, braço reto."
 **Subcultura:** Ordens dos Pactos e Anti-Magia
 **Clima:** Vento seco sobre pedra partida com nuvens escuras paradas no horizonte
-**Vizinhos e rotas:** Ponto afastado entre o West Blue e as rotas de fuga para o Novo Mundo
+**Vizinhos e rotas:** Ponto afastado entre o Mar do Oeste e as rotas de fuga para o Novo Mundo
 **Rivalidades:** Fiscais reais tentam fechar o posto enquanto curiosos buscam lâminas negras
 
 ## atlas-cais-do-retorno-sem-nome-rochedo-da-descida-final — Cais do Retorno Sem Nome (Rochedo da Descida Final)
@@ -1631,7 +1631,7 @@ Códex: `MYS-001`, `EVT-006`
 **Rivalidades:** Escribas do abrigo brigam com guias da encosta sobre se o bicho entalhado anuncia bonança ou temporal
 
 ## COR-ZNP-triangulo-florian — Triângulo Florian (Mar da Névoa Muda)
-`mar: Grand Line · cultura: Corsários (One Piece) · zona: Zona Perigosa · tier: SS · coleção: CORSARIOS_ZONAS`
+`mar: Grande Linha · cultura: Corsários (One Piece) · zona: Zona Perigosa · tier: SS · coleção: CORSARIOS_ZONAS`
 **Autoridade:** Nenhuma autoridade viva; apenas botes de aviso e boias enferrujadas nas bordas externas.
 **Perigo ambiental:** Névoa tão densa que apaga o som das ondas, barcos sem leme à deriva e sombras imensas paradas no horizonte.
 **Criaturas e eventos:** Criaturas envolvidas: lobos da névoa, fantasmas de casco partido e vultos que seguem o rastro do leme. Eventos: perda de sombra, naufrágio sem vento e resgate de sobreviventes em botes mudos.
@@ -1640,7 +1640,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** Além de antigos truques de piratas em barcos-ilha, há silhuetas colossais no fundo da névoa cuja origem ninguém jamais mapeou.
 
 ## COR-ZNP-impel-down-fossa — Impel Down (Fossa Submersa das Correntes)
-`mar: Grand Line · cultura: Corsários (One Piece) · zona: Zona Perigosa · tier: SS–SSS · coleção: CORSARIOS_ZONAS`
+`mar: Grande Linha · cultura: Corsários (One Piece) · zona: Zona Perigosa · tier: SS–SSS · coleção: CORSARIOS_ZONAS`
 **Autoridade:** Carcereiros navais de alta patente em anéis concêntricos de pedra e ferro negro.
 **Perigo ambiental:** Fossa vertical cercada por águas paradas cheias de colossos marinhos, onde cada andar castiga o corpo de um jeito diferente.
 **Criaturas e eventos:** Criaturas envolvidas: tubarões-martelo abissais, feras de guarda e monstros marinhos das águas calmas. Eventos: motim de cela, inspeção surpresa e fuga de prisioneiros famosos.
@@ -1658,7 +1658,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** Velhos diários indicam uma corrente subterrânea calma abaixo do recife norte que permite atravessar sem expor o mastro ao céu.
 
 ## SEL-ZNP-floresta-da-morte — Floresta da Morte (Bosque dos Selos Rotos)
-`mar: North Blue · cultura: Clãs de Selos (Naruto) · zona: Zona Perigosa · tier: S · coleção: SELOS_ZONAS`
+`mar: Mar do Norte · cultura: Clãs de Selos (Naruto) · zona: Zona Perigosa · tier: S · coleção: SELOS_ZONAS`
 **Autoridade:** Vigiada por portões de arame e guardas externos da Folha Costeira.
 **Perigo ambiental:** Árvores colossais cujas raízes engolem trilhas, névoa venenosa baixa e feras gigantes que caçam qualquer ruído.
 **Criaturas e eventos:** Criaturas envolvidas: cobras de escamas negras, sanguessugas de lama e lobos de névoa. Eventos: aprendiz perdido, coleta de pergaminho falso e quebra de cerca externa.
@@ -1685,7 +1685,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** Os pilares cravados no fundo não contêm apenas uma criatura — seguram uma falha de chakra que cresce se os cinco anéis se desalinham.
 
 ## CON-ZNP-cratera-de-shibuya — Cratera de Shibuya (Véu de Ferro)
-`mar: West Blue · cultura: Conventos de Barreiras (Jujutsu) · zona: Zona Perigosa · tier: SS · coleção: CONVENTOS_ZONAS`
+`mar: Mar do Oeste · cultura: Conventos de Barreiras (Jujutsu) · zona: Zona Perigosa · tier: SS · coleção: CONVENTOS_ZONAS`
 **Autoridade:** Cercada por cortinas externas erguidas pelos conventos e guardas portuários.
 **Perigo ambiental:** Ar pesado cheirando a cinza e metal, ruas afundadas em silêncio e maldições que brotam das rachaduras.
 **Criaturas e eventos:** Criaturas envolvidas: espíritos de vulcão, cadáveres costurados e moscas amaldiçoadas. Eventos: falha de cortina, resgate de sobreviventes e caçada a objeto roubado.
@@ -1694,7 +1694,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** No fundo da estação alagada ainda restam resíduos concentrados que multiplicam maldições pequenas a cada lua cheia.
 
 ## CON-ZNP-tumbas-da-estrela-caida — Tumbas da Estrela Caída (Câmara Funda)
-`mar: Grand Line · cultura: Conventos de Barreiras (Jujutsu) · zona: Zona Perigosa · tier: SS–SSS · coleção: CONVENTOS_ZONAS`
+`mar: Grande Linha · cultura: Conventos de Barreiras (Jujutsu) · zona: Zona Perigosa · tier: SS–SSS · coleção: CONVENTOS_ZONAS`
 **Autoridade:** Seladas por votos antigos do clero e vigiadas apenas em turnos curtos.
 **Perigo ambiental:** Escadarias escuras que parecem nunca acabar e corredores onde qualquer emoção forte ressoa como trovão.
 **Criaturas e eventos:** Criaturas envolvidas: sombras guardiãs e dragões malditos. Eventos: invasão de usurpador, voto quebrado e silêncio que apaga lamparinas.
@@ -1712,7 +1712,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** As regras de entrada escondem brechas escritas em contratos velhos que podem libertar civis presos sem precisar derramar sangue.
 
 ## GRI-ZNP-zona-de-mana-grande — Zona de Mana Grande (Mar em Ebulição)
-`mar: Grand Line · cultura: Reinos de Grimórios (Black Clover) · zona: Zona Perigosa · tier: SS · coleção: GRIMORIOS_ZONAS`
+`mar: Grande Linha · cultura: Reinos de Grimórios (Black Clover) · zona: Zona Perigosa · tier: SS · coleção: GRIMORIOS_ZONAS`
 **Autoridade:** Nenhuma autoridade fixa; apenas boias de aviso instaladas pelos cavaleiros.
 **Perigo ambiental:** Tempestades instáveis de fogo, água e vento puro mudam de lugar em minutos sem respeitar o clima.
 **Criaturas e eventos:** Criaturas envolvidas: javalis de mana alta e serpentes de cristal. Eventos: tempestade arcana, pane de bússola e resgate de navio à deriva.
@@ -1721,7 +1721,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** No centro calmo do olho existe uma ruína antiga guardando vestígios de feitiços compostos perdidos.
 
 ## GRI-ZNP-masmorra-flutuante-diamante — Masmorra Flutuante do Diamante
-`mar: West Blue · cultura: Reinos de Grimórios (Black Clover) · zona: Zona Perigosa · tier: S · coleção: GRIMORIOS_ZONAS`
+`mar: Mar do Oeste · cultura: Reinos de Grimórios (Black Clover) · zona: Zona Perigosa · tier: S · coleção: GRIMORIOS_ZONAS`
 **Autoridade:** Disputada entre patrulhas do Diamante e exploradores do Trevo.
 **Perigo ambiental:** Salões suspensos em pedra que mudam de altura, armadilhas rúnicas antigas e ar rarefeito nas torres altas.
 **Criaturas e eventos:** Criaturas envolvidas: gárgulas de torre e serpentes de cristal. Eventos: desabamento de ponte, disputa de tesouro e trava de saída.
@@ -1748,7 +1748,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** Sob os salões principais há câmaras antigas escondendo frascos vazios de pesquisa proibida.
 
 ## DOJ-ZNP-garganta-entre-mares — Garganta Entre Mares (Corredor Negro)
-`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · zona: Zona Perigosa · tier: S · coleção: DOJOS_ZONAS`
+`mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · zona: Zona Perigosa · tier: S · coleção: DOJOS_ZONAS`
 **Autoridade:** Nenhuma autoridade fixa; vigiada apenas por boias de aviso.
 **Perigo ambiental:** Corredor estreito de névoa negra espessa onde vento some e bússolas param de responder.
 **Criaturas e eventos:** Criaturas envolvidas: Arraia da Garganta e Colosso de Velório da Barra. Eventos: pane de leme, emboscada na névoa e desvio forçado.
@@ -1775,7 +1775,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** As correntes quentes só se acalmam por curtos ciclos antes de voltar ainda mais violentas.
 
 ## CAC-ZNP-palacio-das-formigas — Palácio Abandonado das Formigas
-`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · zona: Zona Perigosa · tier: SS · coleção: CACADORES_ZONAS`
+`mar: Grande Linha · cultura: Guildas de Caçadores (Hunter x Hunter) · zona: Zona Perigosa · tier: SS · coleção: CACADORES_ZONAS`
 **Autoridade:** Interditado por guardas discretos da Associação.
 **Perigo ambiental:** Muros marcados por combates antigos, poeira tóxica nas galerias baixas e túneis instáveis.
 **Criaturas e eventos:** Criaturas envolvidas: Formiga Soldado do Mar e Formiga Alquimista. Eventos: alarme de vestígio, saque proibido e resgate perdido.
@@ -1802,7 +1802,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** A estrutura muda conforme o pulso sonoro de um único ponto central oculto nas vigas baixas.
 
 ## SER-ZNP-pantano-das-luas-altas — Pântano das Luas Altas
-`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · zona: Zona Perigosa · tier: SS · coleção: SERRAS_ZONAS`
+`mar: Grande Linha · cultura: Serras da Respiração (Demon Slayer) · zona: Zona Perigosa · tier: SS · coleção: SERRAS_ZONAS`
 **Autoridade:** Interditado por guardas discretos da corporação.
 **Perigo ambiental:** Lama densa traiçoeira, névoa sem vento e silêncio total mesmo no meio da tarde.
 **Criaturas e eventos:** Criaturas envolvidas: Oni do Pântano e Peixe de Jarro. Eventos: trilha apagada, cerco silencioso e resgate urgente.
@@ -1811,7 +1811,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** Somente a luz solar direta no meio do dia seca brevemente os bolsões mais perigosos.
 
 ## SER-ZNP-caverna-da-glicinia-negra — Caverna da Glicínia Negra
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · zona: Zona Perigosa · tier: S · coleção: SERRAS_ZONAS`
+`mar: Mar do Sul · cultura: Serras da Respiração (Demon Slayer) · zona: Zona Perigosa · tier: S · coleção: SERRAS_ZONAS`
 **Autoridade:** Vigiada de longe pelos ferreiros e médicos.
 **Perigo ambiental:** Ar pesado com pólen amargo escuro capaz de tontear quem desce sem proteção.
 **Criaturas e eventos:** Criaturas envolvidas: Borboleta do Veneno e Serpente Branca. Eventos: pane de lanterna, febre súbita e disputa de ervas.
@@ -1838,7 +1838,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** A lua cheia amplifica instintos perigosos nas tribos solitárias do fundo do vale.
 
 ## TKI-ZNP-atol-da-celula-arena — Atol da Arena Fechada
-`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · zona: Zona Perigosa · tier: SS · coleção: KI_ZONAS`
+`mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · zona: Zona Perigosa · tier: SS · coleção: KI_ZONAS`
 **Autoridade:** Interditado apenas por boias de aviso antigas.
 **Perigo ambiental:** Anel de pedra lisa cercado por correntes violentas onde golpes passados deixaram rachaduras fundas.
 **Criaturas e eventos:** Criaturas envolvidas: Tubarão de Torneio e Serpente da Estrada. Eventos: duelo clandestino, vento súbito e resgate.
@@ -1856,7 +1856,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** Entrar sem selo de sal ou guia experiente leva à perda total de rumo sob a névoa.
 
 ## FER-ZNP-abismo-da-conviccao — Abismo da Convicção
-`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · zona: Zona Perigosa · tier: SS · coleção: FERRO_ZONAS`
+`mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · zona: Zona Perigosa · tier: SS · coleção: FERRO_ZONAS`
 **Autoridade:** Interditado por guardas discretos da Santa Sé.
 **Perigo ambiental:** Fendas fundas de pedra negra úmida soltando vapor frio e eco grave vindo das galerias abaixo.
 **Criaturas e eventos:** Criaturas envolvidas: Serpente de Lama e Troll de Caverna. Eventos: queda de ponte, alarme noturno e resgate perdido.
@@ -1874,7 +1874,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** O círculo de pedra central só se mostra visível em noites fechadas sem lua.
 
 ## OFI-ZNP-laboratorio-cinco-subsolo — Laboratório Cinco do Subsolo
-`mar: West Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · zona: Zona Perigosa · tier: SS · coleção: OFICINAS_ZONAS`
+`mar: Mar do Oeste · cultura: Oficinas da Troca (Fullmetal Alchemist) · zona: Zona Perigosa · tier: SS · coleção: OFICINAS_ZONAS`
 **Autoridade:** Interditado por guardas discretos de Central.
 **Perigo ambiental:** Galpões vazios de concreto úmido, armadilhas antigas de ferro e ar pesado cheirando a enxofre.
 **Criaturas e eventos:** Criaturas envolvidas: Autômato de Ferro e Homúnculo Sombra Pequeno. Eventos: alarme velho, desabamento e documento escondido.
@@ -1883,7 +1883,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** As passagens inferiores ligam diretamente aos túneis antigos abaixo das docas.
 
 ## OFI-ZNP-portao-da-verdade-abismo — Portão da Verdade do Abismo
-`mar: Grand Line · cultura: Oficinas da Troca (Fullmetal Alchemist) · zona: Zona Perigosa · tier: SSS · coleção: OFICINAS_ZONAS`
+`mar: Grande Linha · cultura: Oficinas da Troca (Fullmetal Alchemist) · zona: Zona Perigosa · tier: SSS · coleção: OFICINAS_ZONAS`
 **Autoridade:** Nenhuma autoridade humana; vigiado apenas à distância.
 **Perigo ambiental:** Câmara subterrânea branca quase vazia onde a pressão mental cobra preço imediato de quem força a troca.
 **Criaturas e eventos:** Criaturas envolvidas: Homúnculo Sombra Pequeno. Eventos: silêncio súbito, pane de relógio e teste moral severo.
@@ -1892,7 +1892,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** Nenhuma moeda ou atalho compra saída limpa ali; só renunciar à arrogância abre retorno.
 
 ## OFI-ZNP-tuneis-do-circulo-nacional — Túneis do Círculo Nacional
-`mar: North Blue · cultura: Oficinas da Troca (Fullmetal Alchemist) · zona: Zona Perigosa · tier: SS · coleção: OFICINAS_ZONAS`
+`mar: Mar do Norte · cultura: Oficinas da Troca (Fullmetal Alchemist) · zona: Zona Perigosa · tier: SS · coleção: OFICINAS_ZONAS`
 **Autoridade:** Patrulhado em partes pela guarnição de Briggs.
 **Perigo ambiental:** Galerias imensas escuras cavadas sob o nível do mar sujeitas a infiltrações e ecos metálicos.
 **Criaturas e eventos:** Criaturas envolvidas: Serpente de Mina e Quimera Urso de Briggs. Eventos: rachadura súbita, fumaça quente e emboscada.
@@ -1910,7 +1910,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** No fundo da cratera ainda descansam registros intactos das famílias salvas na véspera.
 
 ## ATO-ZNP-zona-das-sentinelas-ferro — Zona das Sentinelas de Ferro
-`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · zona: Zona Perigosa · tier: SS · coleção: DESPERTOS_ZONAS`
+`mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · zona: Zona Perigosa · tier: SS · coleção: DESPERTOS_ZONAS`
 **Autoridade:** Interditada por acordos de segurança naval.
 **Perigo ambiental:** Recife gelado cheio de carcaças metálicas ativas que disparam alerta a qualquer sinal biológico.
 **Criaturas e eventos:** Criaturas envolvidas: Autômato Rastreador de Recife e Águia de Alumínio. Eventos: varredura automática, chuva de faíscas e cerco frio.
@@ -1928,7 +1928,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** As nascentes térmicas escondem veios raros de metal que repelem interferência magnética.
 
 ## DET-ZNP-arkham-pavilhao-fundo — Pavilhão Fundo de Arkham
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · zona: Zona Perigosa · tier: SS · coleção: DETETIVES_ZONAS`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · zona: Zona Perigosa · tier: SS · coleção: DETETIVES_ZONAS`
 **Autoridade:** Trancado sob vigilância pesada com poucos guardas confiáveis.
 **Perigo ambiental:** Corredores úmidos sem janela, celas reforçadas e cheiro doce de toxina vazada.
 **Criaturas e eventos:** Criaturas envolvidas: Crocodilo do Esgoto e Rato da Doca de Blüdhaven. Eventos: apagão de gás, fuga silenciosa e pista riscada na parede.
@@ -1937,7 +1937,7 @@ Códex: `MYS-001`, `EVT-006`
 [mestre] **Segredo:** Um arquivo de pacientes antigos guarda o nome verdadeiro do juiz que financiou o cartel.
 
 ## DET-ZNP-catedral-das-corujas — Catedral das Corujas
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · zona: Zona Perigosa · tier: SS · coleção: DETETIVES_ZONAS`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · zona: Zona Perigosa · tier: SS · coleção: DETETIVES_ZONAS`
 **Autoridade:** Nenhuma lei pública; controlada por máscaras brancas.
 **Perigo ambiental:** Salões altos cheios de eco frio, passagens falsas atrás de vitrais e lâminas escondidas.
 **Criaturas e eventos:** Criaturas envolvidas: Coruja de Máscara e Gárgula de Pedra Viva. Eventos: sinos sem badalo, emboscada dupla e livro antigo.

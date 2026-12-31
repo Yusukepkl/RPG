@@ -4,7 +4,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 
 
 ## ATO-TRP-escuna-negra-xavier — Escuna Negra da Escola
-`capitão: Arnaldo Bastos · navio: Asa Escura · mar: Grand Line · tier: S · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_TRIPULACOES`
+`capitão: Arnaldo Bastos · navio: Asa Escura · mar: Grande Linha · tier: S · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_TRIPULACOES`
 **Navio:** Asa Escura
 **Bandeira:** Pano azul-escuro liso com pequeno círculo dourado cruzado ao meio.
 **Tripulação:** Arnaldo Bastos, Tempestade, Bento Arruda, Noturno e Catarina Prado.
@@ -20,7 +20,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** x-men.fandom.com/wiki/Genosha
 
 ## ATO-TRP-barcas-morlock — Barcas dos Túneis
-`capitão: Cícero Guedes · navio: Goteira Baixa · mar: West Blue · tier: C · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_TRIPULACOES`
+`capitão: Cícero Guedes · navio: Goteira Baixa · mar: Mar do Oeste · tier: C · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_TRIPULACOES`
 **Navio:** Goteira Baixa
 **Bandeira:** Trapo cinza escuro sem brilho com nó duplo branco.
 **Tripulação:** Pescadores de canal e guias noturnos.
@@ -36,7 +36,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** x-men.fandom.com/wiki/Krakoa
 
 ## ATO-TRP-corsarios-de-madripoor — Corsários de Madripoor
-`capitão: Cláudia Diniz · navio: Diamante Branco · mar: Grand Line · tier: S · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_TRIPULACOES`
+`capitão: Cláudia Diniz · navio: Diamante Branco · mar: Grande Linha · tier: S · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_TRIPULACOES`
 **Navio:** Diamante Branco
 **Bandeira:** Pano branco limpo com losango prateado discreto.
 **Tripulação:** Seguranças discretos, espiões de salão e pilotos rápidos.
@@ -44,7 +44,7 @@ Bandos, patrulhas navais e esquadras com capitão, navio e bandeira.
 **Fonte:** x-men.fandom.com/wiki/Madripoor
 
 ## ATO-TRP-patrulha-sentinela — Patrulha de Ferro
-`capitão: Comandante da Zona · navio: Sentinela Quatro · mar: North Blue · tier: SS · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_TRIPULACOES`
+`capitão: Comandante da Zona · navio: Sentinela Quatro · mar: Mar do Norte · tier: SS · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_TRIPULACOES`
 **Navio:** Sentinela Quatro
 **Bandeira:** Bandeira cinza aço com faixa horizontal azul escura.
 **Tripulação:** Vigias técnicos e escolta de navio de registro.

@@ -152,7 +152,7 @@ t('IJ-07: contrariar o capitão sobe a tensão e nunca derruba a afinidade; o te
 });
 
 t('IJ-08: vigia tira calor da ronda até a cena seguinte, e só até lá', () => {
-  const r = run(boot(), `H.start('IJ-08', { crew: ['vigia'] }); H.go('EB-001'); const p = UVP_LIVING_WORLD.presenceIn('East Blue')[0]; const rh = state.enginesV6.living.regionHeat; rh['East Blue'] = Object.assign({}, rh['East Blue'], { [p.id]: 3 }); const heat = () => UVP_LIVING_WORLD.encounterPressureHere().heat[p.id] || 0;
+  const r = run(boot(), `H.start('IJ-08', { crew: ['vigia'] }); H.go('EB-001'); const p = UVP_LIVING_WORLD.presenceIn('Mar do Leste')[0]; const rh = state.enginesV6.living.regionHeat; rh['Mar do Leste'] = Object.assign({}, rh['Mar do Leste'], { [p.id]: 3 }); const heat = () => UVP_LIVING_WORLD.encounterPressureHere().heat[p.id] || 0;
     const base = heat(); state.meta.sceneNumber = 5; state.enginesV6.crewLife.watchUntilScene = 6; const watched = heat(); state.meta.sceneNumber = 7; return { base, watched, after: heat() };`);
   assert.ok(r.base > 0);
   assert.deepEqual([r.watched, r.after], [r.base - 1, r.base]);

@@ -1,7 +1,7 @@
 # Códex de Poder: Portos de Detetives & Cartéis (Arsenal do Vigilante)
 
 ## Resumo
-- Cultura de cidades portuárias de neblina, sindicatos do crime e detetives particulares no **West Blue** e na **Grand Line**.
+- Cultura de cidades portuárias de neblina, sindicatos do crime e detetives particulares no **Mar do Oeste** e na **Grande Linha**.
 - **Arsenal do Vigilante** não é energia: é treino físico extremo, dedução investigativa, artes marciais, equipamento tático e planos prontos.
 - Sem alienígenas nem deuses vindos de fora: o vigilante depende do corpo humano, da mente fria e do que cabe no **Cinto de Utilidades**.
 - O cinto de couro reforçado carrega gancho, bumerangues, cápsulas de fumaça, gás lacrimogêneo, antídotos, ferramentas de arrombamento e rastreadores.
@@ -53,7 +53,7 @@ Segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-u
 
 | Estágio | Nome `[adaptação]` | O que domina | Tempo e treino necessários |
 |---|---|---|---|
-| **1** | Desperto | Investigação de rua, gancho, arrombamento e fuga de beco. | Meses de patrulha, estudo e sobrevivência nas docas do West Blue. |
+| **1** | Desperto | Investigação de rua, gancho, arrombamento e fuga de beco. | Meses de patrulha, estudo e sobrevivência nas docas do Mar do Oeste. |
 | **2** | Treinado | Fumaça, dardos, lâminas de arremesso e luta firme de mãos nuas. | Anos de disciplina em artes marciais e rotas urbanas. |
 | **3** | Veterano | **Plano de contingência**, traje blindado e leitura fria de cartéis. | Anos resolvendo casos e montando rede própria de oficinas e informantes. |
 | **4** | Mestre | **Selo ocultista** (na vertente de beco) ou tática de elite contra alvos com poder. | Longos anos de treino pelo mundo inteiro (ou estudo proibido de grimórios de beco). |
@@ -77,33 +77,33 @@ Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripu
 - **Contra Biológico (`Fator Mutante`) e Matéria (`Alquimia`):** vence explorando fraquezas concretas (cinto sem metal contra magnetismo, chuva contra alquimia de chamas).
 - **Anulações nomeadas `[adaptação]`:** **Kairouseki**, **Anti-Magia** e **Selo Shinobi** não desligam equipamentos técnicos; já **Anti-Magia** e **Espírito** podem romper círculos ocultistas comuns.
 
-## Personagens — West Blue
+## Personagens — Mar do Oeste
 Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#212-dc--vertigo-portos-de-detetives--cartéis-sombrios) (fora da região-base, só por boato ou evento raro):
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Eustáquio Rangel | Civil (mordomo) | — | — | West Blue | Mordomo que sabe costurar ferida e guardar segredo. |
-| Gastão Borba | Civil (chefe do crime) | — | — | West Blue | Dono de clube e de metade dos contrabandos do porto. |
-| Gaspar Godinho | Combatente/Duelista | — | C | West Blue | O único guarda honesto do porto. |
-| Gina Varga | Combatente/Brutamontes | Arsenal (est. 2) | C | West Blue | Ex-médica que virou caos com marreta. |
-| Osório Barroso | Especialista/Sabotador | Arsenal (est. 3) | B | West Blue | Sem poder nenhum; só caos, venenos e planos sem sentido. |
-| Noemi Veloso | Vigia/Ladra | Arsenal (est. 3) | B | West Blue | Ladra de telhados com código próprio. |
-| Mílton Saraiva | Especialista/Exorcista | Arsenal (est. 4, ocultismo) | A | West Blue | Ocultista cínico que sempre deixa alguém pagar a conta. |
-| Ricardo Montenegro | Vigia/Detetive | Arsenal (est. 5) | SS | West Blue | Herdeiro rico que caça o crime à noite com plano para tudo. |
+| Eustáquio Rangel | Civil (mordomo) | — | — | Mar do Oeste | Mordomo que sabe costurar ferida e guardar segredo. |
+| Gastão Borba | Civil (chefe do crime) | — | — | Mar do Oeste | Dono de clube e de metade dos contrabandos do porto. |
+| Gaspar Godinho | Combatente/Duelista | — | C | Mar do Oeste | O único guarda honesto do porto. |
+| Gina Varga | Combatente/Brutamontes | Arsenal (est. 2) | C | Mar do Oeste | Ex-médica que virou caos com marreta. |
+| Osório Barroso | Especialista/Sabotador | Arsenal (est. 3) | B | Mar do Oeste | Sem poder nenhum; só caos, venenos e planos sem sentido. |
+| Noemi Veloso | Vigia/Ladra | Arsenal (est. 3) | B | Mar do Oeste | Ladra de telhados com código próprio. |
+| Mílton Saraiva | Especialista/Exorcista | Arsenal (est. 4, ocultismo) | A | Mar do Oeste | Ocultista cínico que sempre deixa alguém pagar a conta. |
+| Ricardo Montenegro | Vigia/Detetive | Arsenal (est. 5) | SS | Mar do Oeste | Herdeiro rico que caça o crime à noite com plano para tudo. |
 
-## Personagens — Grand Line
-Vigilantes e mercenários de arsenal atuando na Grand Line:
+## Personagens — Grande Linha
+Vigilantes e mercenários de arsenal atuando na Grande Linha:
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Felipe Torres | Combatente/Acrobata | Arsenal (est. 4) | A | Grand Line | Ex-acrobata de circo que virou justiceiro. |
-| Sandro Vianna | Combatente/Arqueiro | Arsenal (est. 4) | A | Grand Line | Nobre falido de ilha que caça o crime de arco. |
-| Evandro Macedo | Combatente/Mercenário | Arsenal (est. 4) | S | Grand Line | Mercenário com corpo alterado por soro de guerra. |
+| Felipe Torres | Combatente/Acrobata | Arsenal (est. 4) | A | Grande Linha | Ex-acrobata de circo que virou justiceiro. |
+| Sandro Vianna | Combatente/Arqueiro | Arsenal (est. 4) | A | Grande Linha | Nobre falido de ilha que caça o crime de arco. |
+| Evandro Macedo | Combatente/Mercenário | Arsenal (est. 4) | S | Grande Linha | Mercenário com corpo alterado por soro de guerra. |
 
-`[adaptação]` **Regra do porto calmo:** Ricardo Montenegro é SS no West Blue, mas age apenas no crime da própria cidade e nunca resolve as batalhas de outras tripulações.
+`[adaptação]` **Regra do porto calmo:** Ricardo Montenegro é SS no Mar do Oeste, mas age apenas no crime da própria cidade e nunca resolve as batalhas de outras tripulações.
 
 ## Síntese cultural, costumes e zonas — Portos de Detetives
-Sob neblina baixa, lampiões a gás e chuva constante nos cais de pedra do West Blue e da Grand Line, os Portos de Detetives movem-se entre contratos de doca, cartéis de armazém, arquivos de polícia cansada e telhados vigiados em silêncio. Nenhuma capa ali substitui treino, fôlego e mapa: o poder humano nasce de disciplina noturna, estudo de pistas, preparo antes da briga e um cinto bem arrumado.
+Sob neblina baixa, lampiões a gás e chuva constante nos cais de pedra do Mar do Oeste e da Grande Linha, os Portos de Detetives movem-se entre contratos de doca, cartéis de armazém, arquivos de polícia cansada e telhados vigiados em silêncio. Nenhuma capa ali substitui treino, fôlego e mapa: o poder humano nasce de disciplina noturna, estudo de pistas, preparo antes da briga e um cinto bem arrumado.
 
 O vestuário denuncia logo o lado da calçada: capas escuras impermeáveis e botas macias nos vigias noturnos, sobretudos amarrotados com cigarreira nos investigadores de beco, ternos riscados de lã nas mesas de cartel, uniformes cinzentos gastos nos guardas honestos e túnicas discretas com capuz nos monges de Nanda Parbat. Na mesa quente servem café preto forte, pão de centeio escuro, ensopado grosso de carne com ervilha, torta salgada de rim ou peixe e chá amargo para segurar a vigília até a aurora.
 

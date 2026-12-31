@@ -4,7 +4,7 @@
 `coleção: DB.antagonists`
 **Título:** Comodoro Artur Vilela (Ameaça Institucional / Política · PD: B · IP: S)
 **Detalhe 1:** Motivação: Ordem absoluta a qualquer custo + ambição de subir ao Almirantado.
-**Detalhe 2:** Perigo Real: Cria crises artificiais de contrabando (e é ligado indiretamente a MYS-005) para justificar verba e aumentar controle militar no West e East Blue. Acredita genuinamente que o fim justifica os meios.
+**Detalhe 2:** Perigo Real: Cria crises artificiais de contrabando (e é ligado indiretamente a MYS-005) para justificar verba e aumentar controle militar no West e Mar do Leste. Acredita genuinamente que o fim justifica os meios.
 **Detalhe 3:** Autonomia: Pode ser promovido, rebaixado ou traído pelo próprio conselho que serve.
 <!-- dados: {"_col":"DB.antagonists","_ord":0,"id":"ANT-01","title":"§Título","details":["§Detalhe 1","§Detalhe 2","§Detalhe 3"]} -->
 

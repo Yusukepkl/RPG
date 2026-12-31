@@ -125,8 +125,8 @@ t('RNK-05: loot da ilha respeita o teto (rank da ilha + 2) e o mais forte sai me
   const sb = boot();
   const r = run(sb, `(() => {
     const pe = window.UVP_PROCEDURAL_ENGINE;
-    // Mapa único: o local é uma ilha real do atlas; leva o navio a uma ilha de rank E da East Blue.
-    state.islandCode = ALL_ISLANDS.find(i => i.tier === 'E' && i.sea === 'East Blue' && !i.locId).code;
+    // Mapa único: o local é uma ilha real do atlas; leva o navio a uma ilha de rank E do Mar do Leste.
+    state.islandCode = ALL_ISLANDS.find(i => i.tier === 'E' && i.sea === 'Mar do Leste' && !i.locId).code;
     const ranks = []; const found = [];
     for (let i = 0; i < 60; i++) { const g = pe.generateProceduralItem({ salt: 'loot-' + i, persist: false }); if (g.ok) { ranks.push(g.item.tier); found.push(g.item.itemId); } }
     const count = (k) => ranks.filter(x => x === k).length;

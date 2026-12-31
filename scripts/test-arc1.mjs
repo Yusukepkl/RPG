@@ -162,11 +162,11 @@ t('ARC-03: trilha da rival (aliada com +3 e confiança; traída vira inimiga; in
 t('ARC-04: rival do mesmo Blue com afinidade diferente; recompensas iniciais dos bandos jovens até 10 mi', () => {
   const sb = boot();
   const r = run(sb, `(() => {
-    const pool = ARC1_RULES.rivalByBlue['East Blue'];
+    const pool = ARC1_RULES.rivalByBlue['Mar do Leste'];
     const crews = state.supernovaCrews;
     const capAff = (c) => { const cap = c.supernovas[0]; return cap.affinityId || (SUPERNOVA_LORE_CLASSES[cap.name] || {}).affinityId; };
     const picks = ['haki', 'chakra', 'nen', 'ki'].map(aff => {
-      const c = pickArc1Rival(crews, 'East Blue', { affinityId: aff, classId: 'combatente', subclass: 'Lutador' }, () => 0.5);
+      const c = pickArc1Rival(crews, 'Mar do Leste', { affinityId: aff, classId: 'combatente', subclass: 'Lutador' }, () => 0.5);
       return { aff, id: c.id, capAff: capAff(c) };
     });
     const young = crews.filter(c => pool.includes(c.id));
@@ -174,7 +174,7 @@ t('ARC-04: rival do mesmo Blue com afinidade diferente; recompensas iniciais dos
       ranks: young.map(c => c.captainRank) };
   })()`);
   r.picks.forEach(p => {
-    assert.ok(r.pool.includes(p.id), 'rival é do East Blue');
+    assert.ok(r.pool.includes(p.id), 'rival é do Mar do Leste');
     assert.notEqual(p.capAff, p.aff, 'capitão rival tem afinidade diferente (' + p.aff + ')');
   });
   r.bounties.forEach(c => {

@@ -161,7 +161,7 @@ t('COD-05: mistério da partida vai da pergunta à prova; o do banco segue sem r
 t('COD-06: cartaz do bando aparece no códex sem cópia e a entrada da partida abre na tela', () => {
   const r = run(boot(), `(() => {
     const L = state.enginesV6.living;
-    L.posters = { 'crew:capitao': { id: 'BNT-001', nomeImpresso: 'Fulana', alcunha: 'a Maré', valor: 5000000, mar: 'East Blue', diaEmissao: 3, crime: 'Enfrentou uma patrulha.', retrato: '' } };
+    L.posters = { 'crew:capitao': { id: 'BNT-001', nomeImpresso: 'Fulana', alcunha: 'a Maré', valor: 5000000, mar: 'Mar do Leste', diaEmissao: 3, crime: 'Enfrentou uma patrulha.', retrato: '' } };
     const C = UVP_WORLD_CODEX;
     const e = C.getEntry('BNT-001');
     L.posters['crew:capitao'].valor = 9000000;
@@ -206,7 +206,7 @@ t('ARCS-01: antes do fim do arco 1 o diretor não existe; depois, abre o arco 2 
   assert.equal(r.cur, 'arc2');
   assert.equal(r.codex.name, 'Bandeira própria');
   assert.equal(r.audit, true);
-  assert.match(r.obj, /Grand Line/);
+  assert.match(r.obj, /Grande Linha/);
 });
 
 t('ARCS-02: arcos fecham pelo mapa e pelo calendário, em ordem', () => {
@@ -225,7 +225,7 @@ t('ARCS-02: arcos fecham pelo mapa e pelo calendário, em ordem', () => {
 
 t('ARCS-03: save antigo já na passagem abre tudo em ordem, com escrita derivada', () => {
   const r = run(bootArcs(), `(() => {
-    H.start('t03'); H.go(islandsOfRegion('Grand Line').find(i => isPassageIsland(i) && !clashesWithStrawHat(i.code, state.worldDay, state.meta.campaignSeed)).code);
+    H.start('t03'); H.go(islandsOfRegion('Grande Linha').find(i => isPassageIsland(i) && !clashesWithStrawHat(i.code, state.worldDay, state.meta.campaignSeed)).code);
     const v0 = state._uvpTxVersion; delete state.enginesV6.arcs; const s = UVP_ARCS.status();
     return { cur: s.current, phase: s.phase, arcs: s.arcs.map(x => x.id + ':' + x.status), same: state._uvpTxVersion === v0, consp: Boolean(H.A().conspirator), type: Boolean(H.A().typeId) };
   })()`);
@@ -369,7 +369,7 @@ t('ARCS-14: bando de menos de três espera sem convite por piedade; um feito nov
     H.start('t14', { crew: ['combatente'] }); H.go('GL-230'); H.scene(); H.go('GL-390'); const notes = [];
     for (let i = 0; i < 4; i++) H.scene().forEach(n => notes.push(n));
     const wait = [H.A().current, H.A().arcs.arc5.status, H.A().phase, H.beats().replace, state.recruitCandidates.length]; const quiet = notes.some(n => /cabe gente no navio/.test(n));
-    UVP_LIVING_WORLD.ensure(); state.enginesV6.living.posters['BNT-900'] = { id: 'BNT-900', alvo: 'crew:capitao', nomeImpresso: 'Rui Maré', alcunha: null, valor: 3000000, valorAntigo: null, condicao: 'vivo-ou-morto', estado: 'ativo', erro: null, rank: 'C', mar: 'East Blue', bando: '', diaEmissao: 1, diaAtualizado: 1, retrato: null }; UVP_LIVING_WORLD.recordDeed({ kind: 'briga', key: 'fama' });
+    UVP_LIVING_WORLD.ensure(); state.enginesV6.living.posters['BNT-900'] = { id: 'BNT-900', alvo: 'crew:capitao', nomeImpresso: 'Rui Maré', alcunha: null, valor: 3000000, valorAntigo: null, condicao: 'vivo-ou-morto', estado: 'ativo', erro: null, rank: 'C', mar: 'Mar do Leste', bando: '', diaEmissao: 1, diaAtualizado: 1, retrato: null }; UVP_LIVING_WORLD.recordDeed({ kind: 'briga', key: 'fama' });
     for (let i = 0; i < 6 && !state.recruitCandidates.length; i++) { H.days(1); H.scene().forEach(n => notes.push(n)); }
     const cand = state.recruitCandidates[0]; const j = cand ? UVP_CREW_ENGINE.recruitCandidate(cand.id, {}) : { ok: false, msg: 'sem candidato' }; H.scene();
     return { wait, quiet, j: j.ok, msg: j.msg, phase: H.A().phase, notes };

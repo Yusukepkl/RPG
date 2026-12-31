@@ -309,7 +309,7 @@ const RANDOM_EVENTS_POOL = [
     // Gente de verdade do lugar (gerador do Pacote N), não "Aliado #n": nome, ofício e relação +4.
     const seq = (st.npcs || []).length + 1;
     const rnd = npcRng('aliado|' + st.worldDay + '|' + seq);
-    const prof = rollProceduralNpc(rnd, { place: (st.currentIsland && st.currentIsland.sea) || st.meta.sea || 'East Blue', forceKind: 'civil', ageGroup: 'adulto', avoidName: st.meta.captainName });
+    const prof = rollProceduralNpc(rnd, { place: (st.currentIsland && st.currentIsland.sea) || st.meta.sea || 'Mar do Leste', forceKind: 'civil', ageGroup: 'adulto', avoidName: st.meta.captainName });
     const rec = npcRecordFrom(prof, { id: 'PROC-NPC-ALIADO-' + st.worldDay + '-' + seq, day: st.worldDay, island: st.meta.location || '', memoryNote: `Passou informação útil ao bando no dia ${st.worldDay}; pode voltar.` });
     rec.relationScore = 4; rec.relation = npcRelationLabel(4); rec.role = 'Informante';
     st.npcs.push(rec);
@@ -337,7 +337,7 @@ function createEmptyState() {
       pace: 'lento',
       crewDeath: false,
       shipName: '',
-      startingSea: 'East Blue',
+      startingSea: 'Mar do Leste',
       chapter: 1,
       sceneNumber: 0,
       location: '',
@@ -371,11 +371,11 @@ function createEmptyState() {
     injuries: [],
     shipParts: { casco: 100, mastro: 100, leme: 100, canhoes: 100, polvora: 20, madeira: 10 },
     routeWeather: [
-      { sea: 'East Blue', weather: 'Brisa leve', current: 'Normal', effect: 'Viagem estável' },
-      { sea: 'West Blue', weather: 'Neblina costeira', current: 'Lateral', effect: 'Visibilidade baixa' },
-      { sea: 'North Blue', weather: 'Vento frio', current: 'Forte', effect: 'Exige madeira e abrigo' },
-      { sea: 'South Blue', weather: 'Calor úmido', current: 'Normal', effect: 'Risco de estrago em ração' },
-      { sea: 'Grand Line', weather: 'Instável', current: 'Anômala', effect: 'Exige Log Pose' },
+      { sea: 'Mar do Leste', weather: 'Brisa leve', current: 'Normal', effect: 'Viagem estável' },
+      { sea: 'Mar do Oeste', weather: 'Neblina costeira', current: 'Lateral', effect: 'Visibilidade baixa' },
+      { sea: 'Mar do Norte', weather: 'Vento frio', current: 'Forte', effect: 'Exige madeira e abrigo' },
+      { sea: 'Mar do Sul', weather: 'Calor úmido', current: 'Normal', effect: 'Risco de estrago em ração' },
+      { sea: 'Grande Linha', weather: 'Instável', current: 'Anômala', effect: 'Exige Ponteiro de Rota' },
       { sea: 'Novo Mundo', weather: 'Tempestade frequente', current: 'Violenta', effect: 'Risco severo ao casco/mastro' }
     ],
     epithets: [],
@@ -399,13 +399,13 @@ function createEmptyState() {
     ],
     prisonersList: [],
     bestiary: [
-      { name: 'Rei dos Mares (rumor)', sea: 'Grand Line', tier: 'S', weakness: 'Canhão pesado / fuga rápida', seen: false },
-      { name: 'Espírito Amaldiçoado de Cais (rumor)', sea: 'East Blue', tier: 'B', weakness: 'Fogo, selo ou arma especial', seen: false },
-      { name: 'Fera Blindada da Névoa (rumor)', sea: 'West Blue', tier: 'A', weakness: 'Mira em articulação e distância', seen: false }
+      { name: 'Rei dos Mares (rumor)', sea: 'Grande Linha', tier: 'S', weakness: 'Canhão pesado / fuga rápida', seen: false },
+      { name: 'Espírito Amaldiçoado de Cais (rumor)', sea: 'Mar do Leste', tier: 'B', weakness: 'Fogo, selo ou arma especial', seen: false },
+      { name: 'Fera Blindada da Névoa (rumor)', sea: 'Mar do Oeste', tier: 'A', weakness: 'Mira em articulação e distância', seen: false }
     ],
     glossary: [
       { term: 'Fruta do Diabo', def: 'Frutas raras que concedem poder ao custo de perder a capacidade de nadar e fraqueza à Pedra do Mar.' },
-      { term: 'Log Pose', def: 'Bússola magnética indispensável para navegar na Grand Line e no Novo Mundo.' },
+      { term: 'Ponteiro de Rota', def: 'Bússola magnética indispensável para navegar na Grande Linha e no Novo Mundo.' },
       { term: 'Pedra do Mar', def: 'Pedra que anula usuários de Fruta do Diabo em contato físico.' },
       { term: 'Selo Shinobi (Naruto)', def: 'Ofício raro de certas ilhas deste mesmo mundo; exige aprendizado e fôlego.' },
       { term: 'Voto Amaldiçoado (Jujutsu)', def: 'Pacto com restrição real em troca de desempenho maior.' },
@@ -413,10 +413,10 @@ function createEmptyState() {
       { term: 'Fator Mutante (X-Men)', def: 'Traço hereditário que sofre preconceito social e vigilância da Marinha.' }
     ],
     bountyBoard: [
-      { id: 'bnt-1', target: 'Capitão Bruma Negra', reward: 18000000, tier: 'B', sea: 'East Blue', status: 'ativo', note: 'Cartaz do Morgans: saqueou comboios mercantes perto de Shells Town.' },
-      { id: 'bnt-2', target: 'Corretor Vane (Lâminas do Selo)', reward: 45000000, tier: 'A', sea: 'West Blue', status: 'ativo', note: 'Procurado por contrabando de selos shinobi.' },
-      { id: 'bnt-3', target: 'Garrincha de Ferro', reward: 9500000, tier: 'C', sea: 'South Blue', status: 'ativo', note: 'Desertores da Marinha escondidos em enseada sem lei.' },
-      { id: 'bnt-4', target: 'Corsária Nyx', reward: 120000000, tier: 'S', sea: 'Grand Line', status: 'em caçada', note: 'Caçada por duas tripulações rivais e uma fragata.' }
+      { id: 'bnt-1', target: 'Capitão Bruma Negra', reward: 18000000, tier: 'B', sea: 'Mar do Leste', status: 'ativo', note: 'Cartaz do Morgans: saqueou comboios mercantes perto de Shells Town.' },
+      { id: 'bnt-2', target: 'Corretor Vane (Lâminas do Selo)', reward: 45000000, tier: 'A', sea: 'Mar do Oeste', status: 'ativo', note: 'Procurado por contrabando de selos shinobi.' },
+      { id: 'bnt-3', target: 'Garrincha de Ferro', reward: 9500000, tier: 'C', sea: 'Mar do Sul', status: 'ativo', note: 'Desertores da Marinha escondidos em enseada sem lei.' },
+      { id: 'bnt-4', target: 'Corsária Nyx', reward: 120000000, tier: 'S', sea: 'Grande Linha', status: 'em caçada', note: 'Caçada por duas tripulações rivais e uma fragata.' }
     ],
     crewMorale: { morale: 78, loyalty: 82, fatigue: 15, mutinyRisk: 'Baixo', rationsPerDay: 2, log: ['Tripulação iniciada com disposição estável.'] },
     marineHeat: { level: 1, label: 'Vigilância Local', patrolAlert: 'Baixo', lastIncident: 'Nenhum incidente grave registrado.', log: ['Porto atual monitorando embarcações de pequeno porte.'] },
@@ -459,20 +459,20 @@ function createEmptyState() {
     delayedConsequences: [],
     narratorLines: {}, // frases que o narrador disse há pouco: marca -> número da cena (freshLine, 07)
     regionReputations: [
-      { region: 'East Blue', score: 0, stance: 'Desconhecido', heat: 0 },
-      { region: 'West Blue', score: 0, stance: 'Desconhecido', heat: 0 },
-      { region: 'North Blue', score: 0, stance: 'Desconhecido', heat: 0 },
-      { region: 'South Blue', score: 0, stance: 'Desconhecido', heat: 0 }
+      { region: 'Mar do Leste', score: 0, stance: 'Desconhecido', heat: 0 },
+      { region: 'Mar do Oeste', score: 0, stance: 'Desconhecido', heat: 0 },
+      { region: 'Mar do Norte', score: 0, stance: 'Desconhecido', heat: 0 },
+      { region: 'Mar do Sul', score: 0, stance: 'Desconhecido', heat: 0 }
     ],
     // Facções e assentos vêm das fichas do módulo 02 (FACTION_SHEETS, SHICHIBUKAI_SEATS, YONKOU_SEATS),
     // montados por UVP_ENGINES_V6.ensureState (mundo vivo, Pacote V). Bandos: ajustes da seção 11.5
     // de faccoes-e-bandos.md (o Ruivo é o assento 1 dos Imperadores; a Esquadra do Casco Torto são das Ordens do Grimório).
     factions: [],
     otherCrews: [
-      { id: 'oc-2', name: 'Piratas do Coração (real)', origin: 'Real / Inspirada', captain: 'Lúcio Alencar (rumor)', sea: 'Grand Line', culture: 'Corsários (One Piece)', tier: 'S', power: 78, members: 8, bounty: 500000000, clock: 1, maxClock: 5, status: 'Movimento discreto por rotas frias.' },
-      { id: 'oc-4', name: 'Lâminas da Maré Verde (original)', origin: 'Original', captain: 'Tobias Arn (original)', sea: 'North Blue', culture: 'Fortalezas do Ferro Negro (Berserk)', tier: 'B', power: 54, members: 6, bounty: 120000000, clock: 2, maxClock: 5, status: 'Evitando bloqueios da Marinha.' },
-      { id: 'oc-5', name: 'Corsários da Névoa Maldita (mista)', origin: 'Mista / Original', captain: 'Capitã Vespera (original)', sea: 'East Blue', culture: 'Conventos de Barreiras (Jujutsu)', tier: 'C', power: 40, members: 7, bounty: 32000000, clock: 1, maxClock: 5, status: 'Disputando rotas de contrabando.' },
-      { id: 'oc-6', name: 'Presas do Atol (original)', origin: 'Original', captain: 'Brann Holloway (original)', sea: 'West Blue', culture: 'Atóis dos Despertos (X-Men / Marvel)', tier: 'B', power: 50, members: 5, bounty: 64000000, clock: 0, maxClock: 5, status: 'Bando pequeno e perigoso perto de atóis.' }
+      { id: 'oc-2', name: 'Piratas do Coração (real)', origin: 'Real / Inspirada', captain: 'Lúcio Alencar (rumor)', sea: 'Grande Linha', culture: 'Corsários (One Piece)', tier: 'S', power: 78, members: 8, bounty: 500000000, clock: 1, maxClock: 5, status: 'Movimento discreto por rotas frias.' },
+      { id: 'oc-4', name: 'Lâminas da Maré Verde (original)', origin: 'Original', captain: 'Tobias Arn (original)', sea: 'Mar do Norte', culture: 'Fortalezas do Ferro Negro (Berserk)', tier: 'B', power: 54, members: 6, bounty: 120000000, clock: 2, maxClock: 5, status: 'Evitando bloqueios da Marinha.' },
+      { id: 'oc-5', name: 'Corsários da Névoa Maldita (mista)', origin: 'Mista / Original', captain: 'Capitã Vespera (original)', sea: 'Mar do Leste', culture: 'Conventos de Barreiras (Jujutsu)', tier: 'C', power: 40, members: 7, bounty: 32000000, clock: 1, maxClock: 5, status: 'Disputando rotas de contrabando.' },
+      { id: 'oc-6', name: 'Presas do Atol (original)', origin: 'Original', captain: 'Brann Holloway (original)', sea: 'Mar do Oeste', culture: 'Atóis dos Despertos (X-Men / Marvel)', tier: 'B', power: 50, members: 5, bounty: 64000000, clock: 0, maxClock: 5, status: 'Bando pequeno e perigoso perto de atóis.' }
     ],
     shichibukai: [],
     yonkou: [],
@@ -490,12 +490,12 @@ function createEmptyState() {
       { item: 'Munição e ferro', price: 140, trend: 'estável' }
     ],
     fruits: [
-      { id: 'fr-1', name: 'Fruta da Borracha (rumor)', type: 'Paramecia', tier: 'A', status: 'em circulação', owner: 'Desconhecido', sea: 'East Blue', cost: 'Perda de nado; fraqueza ao mar e Pedra do Mar', rumorNote: 'Boatos vagos em portos antigos.' },
-      { id: 'fr-2', name: 'Mera Mera / Fruta das Chamas (rumor)', type: 'Logia', tier: 'S', status: 'rumor', owner: 'Desconhecido', sea: 'Grand Line', cost: 'Perda de nado; exposição extrema se descoberta', rumorNote: 'Caçadores comentam rastro de fogo em rotas fechadas.' },
-      { id: 'fr-3', name: 'Ope Ope / Fruta Cirúrgica (rumor)', type: 'Paramecia', tier: 'SSS', status: 'rumor', owner: 'Desconhecido', sea: 'North Blue', cost: 'Consumo brutal de estamina e perda de nado', rumorNote: 'Procurada por facções e mercado clandestino.' },
-      { id: 'fr-4', name: 'Hie Hie / Fruta do Gelo (rumor)', type: 'Logia', tier: 'SS', status: 'rumor', owner: 'Desconhecido', sea: 'Grand Line', cost: 'Perda de nado; alto interesse do Governo Mundial', rumorNote: 'Sem confirmação recente nos Blues.' },
-      { id: 'fr-5', name: 'Zoan do Lobo das Cinzas (original)', type: 'Zoan', tier: 'B', status: 'em circulação', owner: 'Desconhecido', sea: 'West Blue', cost: 'Instinto agressivo sob cansaço e perda de nado', rumorNote: 'Mencionada em leilão discreto fora do alcance da Marinha.' },
-      { id: 'fr-6', name: 'Selo / Fruta da Tranca (original)', type: 'Paramecia', tier: 'C', status: 'rumor', owner: 'Desconhecido', sea: 'South Blue', cost: 'Exige contato físico e perda de nado', rumorNote: 'Ligada a rumores de ilhas com cultura de selos.' },
+      { id: 'fr-1', name: 'Fruta da Borracha (rumor)', type: 'Paramecia', tier: 'A', status: 'em circulação', owner: 'Desconhecido', sea: 'Mar do Leste', cost: 'Perda de nado; fraqueza ao mar e Pedra do Mar', rumorNote: 'Boatos vagos em portos antigos.' },
+      { id: 'fr-2', name: 'Mera Mera / Fruta das Chamas (rumor)', type: 'Logia', tier: 'S', status: 'rumor', owner: 'Desconhecido', sea: 'Grande Linha', cost: 'Perda de nado; exposição extrema se descoberta', rumorNote: 'Caçadores comentam rastro de fogo em rotas fechadas.' },
+      { id: 'fr-3', name: 'Ope Ope / Fruta Cirúrgica (rumor)', type: 'Paramecia', tier: 'SSS', status: 'rumor', owner: 'Desconhecido', sea: 'Mar do Norte', cost: 'Consumo brutal de estamina e perda de nado', rumorNote: 'Procurada por facções e mercado clandestino.' },
+      { id: 'fr-4', name: 'Hie Hie / Fruta do Gelo (rumor)', type: 'Logia', tier: 'SS', status: 'rumor', owner: 'Desconhecido', sea: 'Grande Linha', cost: 'Perda de nado; alto interesse do Governo Mundial', rumorNote: 'Sem confirmação recente nos Blues.' },
+      { id: 'fr-5', name: 'Zoan do Lobo das Cinzas (original)', type: 'Zoan', tier: 'B', status: 'em circulação', owner: 'Desconhecido', sea: 'Mar do Oeste', cost: 'Instinto agressivo sob cansaço e perda de nado', rumorNote: 'Mencionada em leilão discreto fora do alcance da Marinha.' },
+      { id: 'fr-6', name: 'Selo / Fruta da Tranca (original)', type: 'Paramecia', tier: 'C', status: 'rumor', owner: 'Desconhecido', sea: 'Mar do Sul', cost: 'Exige contato físico e perda de nado', rumorNote: 'Ligada a rumores de ilhas com cultura de selos.' },
       { id: 'fr-7', name: 'Fruta da Névoa Sombria (original)', type: 'Logia', tier: 'S', status: 'rumor', owner: 'Desconhecido', sea: 'Novo Mundo', cost: 'Perda de nado; vulnerabilidade a vento forte e Pedra do Mar', rumorNote: 'Lenda distante de navegadores.' },
       { id: 'fr-8', name: 'Zoan Mítica da Garça de Ferro (original)', type: 'Zoan Mítica', tier: 'SS', status: 'rumor', owner: 'Desconhecido', sea: 'Novo Mundo', cost: 'Custo severo no corpo e perda de nado', rumorNote: 'Apenas rumor de taverna.' }
     ],
@@ -507,7 +507,7 @@ function createEmptyState() {
       { id: 'sc-mundo', title: 'Um único mundo (sem multiverso)', keys: 'naruto, jujutsu, black clover, x-men, marvel, dc, mundo', text: 'Todas as culturas e poderes de outros animes/fantasias existem como ilhas, clãs e tradições deste mesmo mundo de One Piece.' },
       { id: 'sc-figuras', title: 'Personagens das obras e originais', keys: 'sasuke, naruto, gojo, yami, wolverine, luffy, original, fruta, região', text: 'Personagens das obras e originais vivem neste mesmo mundo, cada um numa região-base coerente com o próprio poder. Fora dela só aparecem por evento raro, com motivo próprio, e vão embora. Quem é desconhecido do capitão entra primeiro como boato.' },
       { id: 'sc-soberania', title: 'O Narrador dita o mundo (jogador não sorteia)', keys: 'narrador, jogador, centro, ajuda, sorteio, somente leitura', text: 'O jogador não manda no mundo, não sorteia eventos e não é o centro do universo. Sem ajuda conveniente: o narrador dita tudo que acontece fora de cena e o jogador apenas age com seu capitão.' },
-      { id: 'sc-regras', title: 'Consequência real e sem plot armor', keys: 'plot armor, haki, salto tempo, risco, grand line', text: 'Sem Haki prematuro, sem salto de tempo sem ordem do jogador, relação não regride por recusa pontual, Grand Line só após missões e mistérios.' }
+      { id: 'sc-regras', title: 'Consequência real e sem plot armor', keys: 'plot armor, haki, salto tempo, risco, Grande Linha', text: 'Sem Haki prematuro, sem salto de tempo sem ordem do jogador, relação não regride por recusa pontual, Grande Linha só após missões e mistérios.' }
     ],
     visitedIslands: [],
     ledger: [],
@@ -561,19 +561,19 @@ function createEmptyState() {
   };
 }
 
-// Mapa do mundo único (baseado no mapa de One Piece): 4 Blues, Grand Line, Novo Mundo,
-// Ilha dos Homens-Peixe (passagem submarina entre Grand Line e Novo Mundo) e o Inferno,
-// alcançado só pela ilha-portal GL-013. As Ilhas do Céu ficam acima da Grand Line e do Novo Mundo.
+// Mapa do mundo único (baseado no mapa de One Piece): 4 Blues, Grande Linha, Novo Mundo,
+// Ilha dos Homens-Peixe (passagem submarina entre Grande Linha e Novo Mundo) e o Inferno,
+// alcançado só pela ilha-portal GL-013. As Ilhas do Céu ficam acima da Grande Linha e do Novo Mundo.
 // danger: [mínimo, máximo] do perigo gerado para as ilhas do mar (getTierByDanger converte em rank).
 const SEA_QUOTAS = [
-  { sea: 'East Blue', count: 350, prefix: 'EB', danger: [1, 5] },
-  { sea: 'West Blue', count: 350, prefix: 'WB', danger: [1, 6] },
-  { sea: 'North Blue', count: 350, prefix: 'NB', danger: [3, 6] },
-  { sea: 'South Blue', count: 350, prefix: 'SB', danger: [3, 6] },
-  { sea: 'Grand Line', count: 400, prefix: 'GL', danger: [6, 8] },
+  { sea: 'Mar do Leste', count: 350, prefix: 'EB', danger: [1, 5] },
+  { sea: 'Mar do Oeste', count: 350, prefix: 'WB', danger: [1, 6] },
+  { sea: 'Mar do Norte', count: 350, prefix: 'NB', danger: [3, 6] },
+  { sea: 'Mar do Sul', count: 350, prefix: 'SB', danger: [3, 6] },
+  { sea: 'Grande Linha', count: 400, prefix: 'GL', danger: [6, 8] },
   { sea: 'Novo Mundo', count: 400, prefix: 'NM', danger: [7, 10] },
   { sea: 'Ilha dos Homens-Peixe', count: 1, prefix: 'HP', danger: [6, 6], fixedName: 'Ilha dos Homens-Peixe', islandType: 'neutra', specialZone: 'Submarina',
-    fixed: { culture: 'Corsários (One Piece)', authority: 'Reino dos homens-peixe e sereias sob a Red Line', economy: 'Corais, resina de revestimento e guia de descida submarina', conflict: 'O preconceito antigo entre humanos e homens-peixe ameaça cada navio que chega.' } },
+    fixed: { culture: 'Corsários (One Piece)', authority: 'Reino dos homens-peixe e sereias sob a Linha Vermelha', economy: 'Corais, resina de revestimento e guia de descida submarina', conflict: 'O preconceito antigo entre humanos e homens-peixe ameaça cada navio que chega.' } },
   { sea: 'Inferno', count: 1, prefix: 'IF', danger: [10, 10], fixedName: 'Inferno (Fenda Profunda)', islandType: 'hostil', specialZone: 'Inferno',
     fixed: { culture: 'Fortalezas do Ferro Negro (Berserk)', authority: 'Nenhuma lei conhecida; maldições, demônios e apóstolos nativos', economy: 'Nenhuma: só relíquias, almas presas e o preço de sair', conflict: 'Algo antigo empurra a fenda de baixo para cima.' } }
 ];
@@ -609,22 +609,22 @@ function atlasPos(isl) {
  */
 const REGION_DIFFICULTY = Object.freeze({
   regions: Object.freeze({
-    'East Blue': Object.freeze({ min: 'E', max: 'C', label: 'East Blue', note: 'O mar mais calmo; ponto de partida.' }),
-    'West Blue': Object.freeze({ min: 'E', max: 'B', label: 'West Blue', note: 'Rotas mercantes longas e caçadores ativos.' }),
-    'North Blue': Object.freeze({ min: 'D', max: 'B', label: 'North Blue', note: 'Mares frios, clãs fechados e bases navais.' }),
-    'South Blue': Object.freeze({ min: 'D', max: 'B', label: 'South Blue', note: 'Estreitos disputados e economia de ferro.' }),
-    'Grand Line': Object.freeze({ min: 'B', max: 'S', label: 'Grand Line', note: 'Perigosa: clima imprevisível e Log Pose essencial.' }),
-    'Ilha dos Homens-Peixe': Object.freeze({ min: 'B', max: 'A', label: 'Ilha dos Homens-Peixe', note: 'Passagem submarina da Grand Line para o Novo Mundo.' }),
-    'Ilhas do Céu': Object.freeze({ min: 'B', max: 'SS', label: 'Ilhas do Céu', note: 'Acima das nuvens da Grand Line e do Novo Mundo; acesso raro.' }),
+    'Mar do Leste': Object.freeze({ min: 'E', max: 'C', label: 'Mar do Leste', note: 'O mar mais calmo; ponto de partida.' }),
+    'Mar do Oeste': Object.freeze({ min: 'E', max: 'B', label: 'Mar do Oeste', note: 'Rotas mercantes longas e caçadores ativos.' }),
+    'Mar do Norte': Object.freeze({ min: 'D', max: 'B', label: 'Mar do Norte', note: 'Mares frios, clãs fechados e bases navais.' }),
+    'Mar do Sul': Object.freeze({ min: 'D', max: 'B', label: 'Mar do Sul', note: 'Estreitos disputados e economia de ferro.' }),
+    'Grande Linha': Object.freeze({ min: 'B', max: 'S', label: 'Grande Linha', note: 'Perigosa: clima imprevisível e Ponteiro de Rota essencial.' }),
+    'Ilha dos Homens-Peixe': Object.freeze({ min: 'B', max: 'A', label: 'Ilha dos Homens-Peixe', note: 'Passagem submarina da Grande Linha para o Novo Mundo.' }),
+    'Ilhas do Céu': Object.freeze({ min: 'B', max: 'SS', label: 'Ilhas do Céu', note: 'Acima das nuvens da Grande Linha e do Novo Mundo; acesso raro.' }),
     'Novo Mundo': Object.freeze({ min: 'A', max: 'SSS', label: 'Novo Mundo', note: 'Extremamente perigoso; topo da cadeia do oceano.' }),
     'Portal do Inferno': Object.freeze({ min: 'S', max: 'SS', label: 'Portal do Inferno (GL-013)', note: 'Única ilha-portal para o Inferno, sob quarentena.' }),
     'Inferno': Object.freeze({ min: 'SS', max: 'SSS', label: 'Inferno', note: 'Alcançado só pelo portal GL-013; custo mortal.' })
   }),
-  order: Object.freeze(['East Blue', 'West Blue', 'North Blue', 'South Blue', 'Grand Line', 'Ilha dos Homens-Peixe', 'Ilhas do Céu', 'Novo Mundo', 'Portal do Inferno', 'Inferno']),
+  order: Object.freeze(['Mar do Leste', 'Mar do Oeste', 'Mar do Norte', 'Mar do Sul', 'Grande Linha', 'Ilha dos Homens-Peixe', 'Ilhas do Céu', 'Novo Mundo', 'Portal do Inferno', 'Inferno']),
   ceilingBonusByZone: Object.freeze({ 'Ilha Secreta': 1, 'Ilha Lendária': 2 }),
   hellGateCodes: Object.freeze(['GL-013', 'LOC-007']),
   /** Mares sobre os quais podem existir Ilhas do Céu. */
-  skySeas: Object.freeze(['Grand Line', 'Novo Mundo'])
+  skySeas: Object.freeze(['Grande Linha', 'Novo Mundo'])
 });
 
 /** Mares navegáveis do mapa, na ordem de progressão (para filtros e listas). */
@@ -635,21 +635,21 @@ const MAP_SEAS = Object.freeze(SEA_QUOTAS.map(q => q.sea));
  * - Dentro da mesma região: baseDays da região + 1 dia a cada daySpanPerDay posições de distância
  *   no mar (teto spreadMax). Duas ilhas vizinhas no atlas ficam perto; as das pontas, longe.
  * - Entre regiões: soma das travessias (crossings) pelo caminho mais curto. Os Blues se ligam entre si
- *   e à Grand Line (Reverse Mountain); o Novo Mundo só pela Ilha dos Homens-Peixe; as Ilhas do Céu
+ *   e à Grande Linha (Reverse Mountain); o Novo Mundo só pela Ilha dos Homens-Peixe; as Ilhas do Céu
  *   por corrente vertical; o Inferno só pelo portal GL-013.
  * - Risco de clima e de emboscada: o pior da rota (região de destino ou travessia).
- * Os números vêm das rotas antigas do banco colossal (3 dias na East Blue, 9 entre Blues,
- * 11 na entrada da Grand Line, 9 de descida, 7 de subida, 4 até a quarentena e 2 de fenda).
+ * Os números vêm das rotas antigas do banco colossal (3 dias no Mar do Leste, 9 entre Blues,
+ * 11 na entrada da Grande Linha, 9 de descida, 7 de subida, 4 até a quarentena e 2 de fenda).
  */
 const VOYAGE_TUNING = Object.freeze({
   daySpanPerDay: 90,
   spreadMax: 3,
   regions: Object.freeze({
-    'East Blue': Object.freeze({ baseDays: 2, weatherRiskPct: 12, ambushRiskPct: 14, difficulty: 'Baixa' }),
-    'West Blue': Object.freeze({ baseDays: 3, weatherRiskPct: 18, ambushRiskPct: 24, difficulty: 'Média (seca e pirataria)' }),
-    'North Blue': Object.freeze({ baseDays: 3, weatherRiskPct: 26, ambushRiskPct: 18, difficulty: 'Média (frio e neblina)' }),
-    'South Blue': Object.freeze({ baseDays: 3, weatherRiskPct: 20, ambushRiskPct: 24, difficulty: 'Média (estreitos disputados)' }),
-    'Grand Line': Object.freeze({ baseDays: 4, weatherRiskPct: 35, ambushRiskPct: 30, difficulty: 'Alta (correntes da Grand Line)' }),
+    'Mar do Leste': Object.freeze({ baseDays: 2, weatherRiskPct: 12, ambushRiskPct: 14, difficulty: 'Baixa' }),
+    'Mar do Oeste': Object.freeze({ baseDays: 3, weatherRiskPct: 18, ambushRiskPct: 24, difficulty: 'Média (seca e pirataria)' }),
+    'Mar do Norte': Object.freeze({ baseDays: 3, weatherRiskPct: 26, ambushRiskPct: 18, difficulty: 'Média (frio e neblina)' }),
+    'Mar do Sul': Object.freeze({ baseDays: 3, weatherRiskPct: 20, ambushRiskPct: 24, difficulty: 'Média (estreitos disputados)' }),
+    'Grande Linha': Object.freeze({ baseDays: 4, weatherRiskPct: 35, ambushRiskPct: 30, difficulty: 'Alta (correntes da Grande Linha)' }),
     'Ilha dos Homens-Peixe': Object.freeze({ baseDays: 1, weatherRiskPct: 40, ambushRiskPct: 40, difficulty: 'Extrema (descida submarina)' }),
     'Ilhas do Céu': Object.freeze({ baseDays: 2, weatherRiskPct: 55, ambushRiskPct: 20, difficulty: 'Extrema (altitude)' }),
     'Novo Mundo': Object.freeze({ baseDays: 5, weatherRiskPct: 55, ambushRiskPct: 45, difficulty: 'Extrema (Novo Mundo)' }),
@@ -658,21 +658,21 @@ const VOYAGE_TUNING = Object.freeze({
   }),
   /** Travessias entre regiões vizinhas (valem nos dois sentidos). */
   crossings: Object.freeze([
-    Object.freeze({ a: 'East Blue', b: 'West Blue', days: 9 }),
-    Object.freeze({ a: 'East Blue', b: 'North Blue', days: 9 }),
-    Object.freeze({ a: 'East Blue', b: 'South Blue', days: 9 }),
-    Object.freeze({ a: 'West Blue', b: 'North Blue', days: 9 }),
-    Object.freeze({ a: 'West Blue', b: 'South Blue', days: 9 }),
-    Object.freeze({ a: 'North Blue', b: 'South Blue', days: 9 }),
-    Object.freeze({ a: 'East Blue', b: 'Grand Line', days: 11 }),
-    Object.freeze({ a: 'West Blue', b: 'Grand Line', days: 11 }),
-    Object.freeze({ a: 'North Blue', b: 'Grand Line', days: 11 }),
-    Object.freeze({ a: 'South Blue', b: 'Grand Line', days: 11 }),
-    Object.freeze({ a: 'Grand Line', b: 'Ilha dos Homens-Peixe', days: 9 }),
+    Object.freeze({ a: 'Mar do Leste', b: 'Mar do Oeste', days: 9 }),
+    Object.freeze({ a: 'Mar do Leste', b: 'Mar do Norte', days: 9 }),
+    Object.freeze({ a: 'Mar do Leste', b: 'Mar do Sul', days: 9 }),
+    Object.freeze({ a: 'Mar do Oeste', b: 'Mar do Norte', days: 9 }),
+    Object.freeze({ a: 'Mar do Oeste', b: 'Mar do Sul', days: 9 }),
+    Object.freeze({ a: 'Mar do Norte', b: 'Mar do Sul', days: 9 }),
+    Object.freeze({ a: 'Mar do Leste', b: 'Grande Linha', days: 11 }),
+    Object.freeze({ a: 'Mar do Oeste', b: 'Grande Linha', days: 11 }),
+    Object.freeze({ a: 'Mar do Norte', b: 'Grande Linha', days: 11 }),
+    Object.freeze({ a: 'Mar do Sul', b: 'Grande Linha', days: 11 }),
+    Object.freeze({ a: 'Grande Linha', b: 'Ilha dos Homens-Peixe', days: 9 }),
     Object.freeze({ a: 'Ilha dos Homens-Peixe', b: 'Novo Mundo', days: 7 }),
-    Object.freeze({ a: 'Grand Line', b: 'Ilhas do Céu', days: 3 }),
+    Object.freeze({ a: 'Grande Linha', b: 'Ilhas do Céu', days: 3 }),
     Object.freeze({ a: 'Novo Mundo', b: 'Ilhas do Céu', days: 3 }),
-    Object.freeze({ a: 'Grand Line', b: 'Portal do Inferno', days: 4 }),
+    Object.freeze({ a: 'Grande Linha', b: 'Portal do Inferno', days: 4 }),
     Object.freeze({ a: 'Portal do Inferno', b: 'Inferno', days: 2 })
   ])
 });
@@ -690,7 +690,7 @@ function voyageLegBetween(from, to, tuning) {
   const ra = regionOfPlace(from);
   const rb = regionOfPlace(to);
   if (String(from.code) === String(to.code)) return { ok: false, days: 0, path: [ra], weatherRiskPct: 0, ambushRiskPct: 0, difficulty: '', msg: 'A tripulação já está nessa ilha.' };
-  const regionInfo = (r) => T.regions[r] || T.regions['East Blue'];
+  const regionInfo = (r) => T.regions[r] || T.regions['Mar do Leste'];
   if (ra === rb) {
     const info = regionInfo(ra);
     const spread = Math.min(T.spreadMax, Math.floor(Math.abs(atlasPos(from) - atlasPos(to)) / T.daySpanPerDay));
@@ -707,7 +707,7 @@ function voyageLegBetween(from, to, tuning) {
     open.delete(cur);
     done.add(cur);
     if (cur === rb) break;
-    // Ninguém cruza a Red Line pelas nuvens: a Ilha do Céu é ponta de rota, nunca atalho entre dois mares.
+    // Ninguém cruza a Linha Vermelha pelas nuvens: a Ilha do Céu é ponta de rota, nunca atalho entre dois mares.
     if (cur === 'Ilhas do Céu' && cur !== ra) continue;
     T.crossings.forEach(c => {
       const next = c.a === cur ? c.b : c.b === cur ? c.a : null;
@@ -729,26 +729,26 @@ function voyageLegBetween(from, to, tuning) {
 }
 
 /**
- * Navegação da Grand Line para a frente (UVP_VOYAGE_ENGINE). Lá a bússola comum não serve: o Log Pose leva de
- * ilha em ilha, a Pose Eterna aponta sempre para uma ilha só, e o casco precisa de revestimento para descer
+ * Navegação da Grande Linha para a frente (UVP_VOYAGE_ENGINE). Lá a bússola comum não serve: o Ponteiro de Rota leva de
+ * ilha em ilha, a Agulha Eterna aponta sempre para uma ilha só, e o casco precisa de revestimento para descer
  * à Ilha dos Homens-Peixe. Distâncias em posições do mar (atlasPos), preços em B$ antes do ajuste do mar.
  */
 const NAV_RULES = Object.freeze({
   /** Mares onde a bússola comum não serve, e a agulha que cada um pede. */
-  needleBySea: Object.freeze({ 'Grand Line': 'Log Pose', 'Novo Mundo': 'Log Pose do Novo Mundo' }),
-  /** Valores de state.logPose, do mais simples ao mais completo (o do Novo Mundo também serve na Grand Line). */
-  needles: Object.freeze(['Nenhum', 'Log Pose', 'Log Pose do Novo Mundo']),
+  needleBySea: Object.freeze({ 'Grande Linha': 'Ponteiro de Rota', 'Novo Mundo': 'Ponteiro de Rota do Novo Mundo' }),
+  /** Valores de state.logPose, do mais simples ao mais completo (o do Novo Mundo também serve na Grande Linha). */
+  needles: Object.freeze(['Nenhum', 'Ponteiro de Rota', 'Ponteiro de Rota do Novo Mundo']),
   /** Sem agulha, só dá para ir até onde a vista ou a conversa de pescador alcança. */
   sightReach: 20,
   /** Com a agulha certa, a próxima ilha pode estar até aqui. */
   needleReach: 90,
-  /** A descida para a Ilha dos Homens-Peixe fica no fim da Grand Line; a subida sai no começo do Novo Mundo. */
+  /** A descida para a Ilha dos Homens-Peixe fica no fim da Grande Linha; a subida sai no começo do Novo Mundo. */
   diveFromPos: 330,
   diveToPos: 90,
   /** Casco mínimo para aguentar a corrente que sobe até as Ilhas do Céu. */
   skyHullMin: 70,
   prices: Object.freeze({ logPose: 25000, logPoseNovoMundo: 60000, revestimento: 40000, poseEterna: 30000, gravarPose: 8000 }),
-  /** Quantas Poses Eternas prontas um porto da Grand Line ou do Novo Mundo tem para vender. */
+  /** Quantas Poses Eternas prontas um porto da Grande Linha ou do Novo Mundo tem para vender. */
   eternalPerPort: 2,
   /** Tempestade e neblina tiram o navio do rumo (chance por dia, %). Cada desvio custa um dia. */
   driftPct: Object.freeze({ tempestade: 40, nevoeiro: 35, ciclone: 60, anomalia: 30 }),
@@ -760,15 +760,15 @@ const NAV_RULES = Object.freeze({
 
 /** Como se chega e como se anda em cada região do mapa, dito ao jogador. O que falta ao bando sai de UVP_VOYAGE_ENGINE.seaReport. */
 const REGION_SEA_RULES = Object.freeze({
-  'East Blue': 'Bússola comum basta. Sem navio, dá para ir de passagem entre as ilhas daqui.',
-  'West Blue': 'Bússola comum basta. De outro mar, só com navio próprio.',
-  'North Blue': 'Bússola comum basta. De outro mar, só com navio próprio.',
-  'South Blue': 'Bússola comum basta. De outro mar, só com navio próprio.',
-  'Grand Line': 'O Log Pose leva de ilha em ilha. Para ir direto a uma ilha distante, só com a Pose Eterna dela.',
-  'Ilha dos Homens-Peixe': 'Fica no fundo, debaixo da Red Line. A descida sai do fim da Grand Line ou do começo do Novo Mundo, com o casco revestido.',
+  'Mar do Leste': 'Bússola comum basta. Sem navio, dá para ir de passagem entre as ilhas daqui.',
+  'Mar do Oeste': 'Bússola comum basta. De outro mar, só com navio próprio.',
+  'Mar do Norte': 'Bússola comum basta. De outro mar, só com navio próprio.',
+  'Mar do Sul': 'Bússola comum basta. De outro mar, só com navio próprio.',
+  'Grande Linha': 'O Ponteiro de Rota leva de ilha em ilha. Para ir direto a uma ilha distante, só com a Agulha Eterna dela.',
+  'Ilha dos Homens-Peixe': 'Fica no fundo, debaixo da Linha Vermelha. A descida sai do fim da Grande Linha ou do começo do Novo Mundo, com o casco revestido.',
   'Ilhas do Céu': 'Só se sobe do mar que está debaixo da nuvem, e com o casco firme.',
-  'Novo Mundo': 'Vem depois da Ilha dos Homens-Peixe. O Log Pose comum não serve: aqui a agulha tem três ponteiros.',
-  'Portal do Inferno': 'Uma ilha só, no começo da Grand Line. É a única boca para o Inferno.',
+  'Novo Mundo': 'Vem depois da Ilha dos Homens-Peixe. O Ponteiro de Rota comum não serve: aqui a agulha tem três ponteiros.',
+  'Portal do Inferno': 'Uma ilha só, no começo da Grande Linha. É a única boca para o Inferno.',
   'Inferno': 'Entra-se e sai-se pelo Portal do Inferno, e por nenhum outro lugar.'
 });
 
@@ -783,8 +783,8 @@ function needleWorksIn(logPose, sea) {
  * - Sem navio, passageiro só cruza dentro do próprio mar (nenhum barco de carreira muda de mar).
  * - Inferno só pela boca da GL-013, e a volta sai no mesmo lugar.
  * - Ilha do Céu só do mar que fica debaixo dela, com casco inteiro para subir.
- * - Ilha dos Homens-Peixe só com casco revestido, do fim da Grand Line ou do começo do Novo Mundo.
- * - Grand Line e Novo Mundo pedem agulha: Log Pose segue de ilha em ilha, Pose Eterna vai direto.
+ * - Ilha dos Homens-Peixe só com casco revestido, do fim da Grande Linha ou do começo do Novo Mundo.
+ * - Grande Linha e Novo Mundo pedem agulha: Ponteiro de Rota segue de ilha em ilha, Agulha Eterna vai direto.
  * @param {{ok:boolean, path:string[], from?:object, to?:object}} leg trecho de voyageLegBetween
  * @param {boolean} ownShip o capitão tem navio próprio
  * @param {{logPose?:string, eternal?:string[], coated?:boolean, hull?:number}} [gear] equipamento de navegação
@@ -800,10 +800,10 @@ function voyageBlockFor(leg, ownShip, gear) {
   const b = leg.to;
   const under = 'Ilha dos Homens-Peixe';
   if (to === 'Inferno' && from !== 'Inferno' && a.code !== 'GL-013') {
-    return { code: 'HELL_GATE', msg: 'Não existe rota de mar para o Inferno. A única entrada é o portal, na Grand Line, e é preciso estar lá.' };
+    return { code: 'HELL_GATE', msg: 'Não existe rota de mar para o Inferno. A única entrada é o portal, na Grande Linha, e é preciso estar lá.' };
   }
   if (from === 'Inferno' && to !== 'Inferno' && b.code !== 'GL-013') {
-    return { code: 'HELL_GATE', msg: 'Do Inferno só se sai por onde se entrou: a boca da fenda, na Grand Line.' };
+    return { code: 'HELL_GATE', msg: 'Do Inferno só se sai por onde se entrou: a boca da fenda, na Grande Linha.' };
   }
   if (!ownShip && leg.path.length > 1) {
     return { code: 'NO_SHIP', need: 'navio', msg: 'Nenhum barco de passagem sai de um mar para outro. Para cruzar daqui até ' + to + ', o capitão precisa de navio próprio.' };
@@ -827,7 +827,7 @@ function voyageBlockFor(leg, ownShip, gear) {
   if (eternal || to === under || to === 'Inferno' || from === 'Inferno') {
     if (to === under && from !== under && !eternal) {
       const at = atlasPos(a);
-      if (a.sea === 'Grand Line' && at < N.diveFromPos) return { code: 'DIVE_FAR', msg: 'A descida fica no fim da Grand Line. Daqui ainda falta muito mar.' };
+      if (a.sea === 'Grande Linha' && at < N.diveFromPos) return { code: 'DIVE_FAR', msg: 'A descida fica no fim da Grande Linha. Daqui ainda falta muito mar.' };
       if (a.sea === 'Novo Mundo' && at > N.diveToPos) return { code: 'DIVE_FAR', msg: 'A descida fica no começo do Novo Mundo. Daqui ainda falta muito mar.' };
     }
     return null;
@@ -837,33 +837,33 @@ function voyageBlockFor(leg, ownShip, gear) {
   const need = N.needleBySea[b.sea];
   if (!need) return null;
   if (dives && !needle) {
-    return { code: 'NEEDLE', need, msg: 'Depois da Ilha dos Homens-Peixe, o Log Pose comum enlouquece. Para seguir pelo ' + b.sea + ', precisa do ' + need + ' ou de uma Pose Eterna.' };
+    return { code: 'NEEDLE', need, msg: 'Depois da Ilha dos Homens-Peixe, o Ponteiro de Rota comum enlouquece. Para seguir pelo ' + b.sea + ', precisa do ' + need + ' ou de uma Agulha Eterna.' };
   }
   const reach = needle ? N.needleReach : N.sightReach;
-  // Quem chega de outro mar entra pela porta: o começo da Grand Line, ou a boca da descida.
+  // Quem chega de outro mar entra pela porta: o começo da Grande Linha, ou a boca da descida.
   let origin = atlasPos(a);
-  if (a.sea !== b.sea) origin = dives ? (b.sea === 'Grand Line' ? 400 : 1) : 1;
+  if (a.sea !== b.sea) origin = dives ? (b.sea === 'Grande Linha' ? 400 : 1) : 1;
   if (Math.abs(atlasPos(b) - origin) <= reach) return null;
   return needle
-    ? { code: 'NEEDLE_FAR', need: 'Pose Eterna', msg: 'A agulha ainda não aponta para ' + b.name + '. Dá para seguir de ilha em ilha, ou ir direto com uma Pose Eterna de lá.' }
+    ? { code: 'NEEDLE_FAR', need: 'Agulha Eterna', msg: 'A agulha ainda não aponta para ' + b.name + '. Dá para seguir de ilha em ilha, ou ir direto com uma Agulha Eterna de lá.' }
     : { code: 'NEEDLE', need, msg: 'Sem ' + need + ', a bússola gira à toa e só dá para ir a ilhas à vista. ' + b.name + ' está longe demais.' };
 }
 
 /**
  * Região de dificuldade de um lugar (ilha do códex, local LOC-xxx ou nome de mar).
  * @param {object|string} place ilha ({code, sea, specialZone}), local ({id, sea, meta}) ou nome do mar
- * @returns {string} chave de REGION_DIFFICULTY.regions (padrão: 'East Blue')
+ * @returns {string} chave de REGION_DIFFICULTY.regions (padrão: 'Mar do Leste')
  */
 function regionOfPlace(place) {
-  if (!place) return 'East Blue';
-  if (typeof place === 'string') return REGION_DIFFICULTY.regions[place] ? place : 'East Blue';
+  if (!place) return 'Mar do Leste';
+  if (typeof place === 'string') return REGION_DIFFICULTY.regions[place] ? place : 'Mar do Leste';
   const code = String(place.code || place.id || '').toUpperCase();
   if (REGION_DIFFICULTY.hellGateCodes.includes(code) || place.specialZone === 'Portal do Inferno') return 'Portal do Inferno';
   const sea = String(place.sea || '');
   if (sea === 'Inferno' || sea === 'Ilha dos Homens-Peixe') return sea;
   const meta = String(place.meta || '');
   if (place.specialZone === 'Ilha do Céu' || /Ilha do Céu/.test(meta)) return 'Ilhas do Céu';
-  return REGION_DIFFICULTY.regions[sea] ? sea : 'East Blue';
+  return REGION_DIFFICULTY.regions[sea] ? sea : 'Mar do Leste';
 }
 
 /**
@@ -1594,7 +1594,7 @@ const UVP_SLICES = (function createUvpSlices() {
       const dd = Object.getOwnPropertyDescriptor(dip, 'regionalInfluence');
       if (!(dd && dd.get && dd.get[MARK])) {
         const iget = function () {
-          const sea = (target.meta && target.meta.startingSea) || 'East Blue';
+          const sea = (target.meta && target.meta.startingSea) || 'Mar do Leste';
           return Number(rep[sea]) || 0;
         };
         iget[MARK] = true;
@@ -1760,9 +1760,9 @@ const UVP_SLICES = (function createUvpSlices() {
     locationAccessor(target, 'currentIsland', target, isl => isl, moveTo);
     locationAccessor(target.meta, 'location', target, isl => (isl ? isl.name : ''), moveTo);
     // O mar atual é o mar da ilha; escrever só o mar não move o navio.
-    locationAccessor(target.meta, 'startingSea', target, isl => (isl ? isl.sea : 'East Blue'), () => {});
+    locationAccessor(target.meta, 'startingSea', target, isl => (isl ? isl.sea : 'Mar do Leste'), () => {});
     // meta.sea é o nome do mar (antes a cena gravava ali o estado do mar; isso agora é meta.seaCondition).
-    locationAccessor(target.meta, 'sea', target, isl => (isl ? isl.sea : 'East Blue'), () => {});
+    locationAccessor(target.meta, 'sea', target, isl => (isl ? isl.sea : 'Mar do Leste'), () => {});
     locationAccessor(pick(target, ['enginesV6', 'voyage']), 'currentLocId', target, isl => (isl ? (isl.locId || isl.code) : 'LOC-001'), moveTo);
     // Estar no mar é ter viagem em curso (Pacote E); o modo antigo só lê isso.
     viewAccessor(target.meta, 'mode', () => (pick(target, ['enginesV6', 'voyage', 'active']) ? 'sea' : 'docked'));
@@ -1961,11 +1961,11 @@ function nextUniqueVoice(profileHint) {
 // =========================================================================
 
 const SEA_ECONOMY_MULTIPLIERS = {
-  'East Blue': 1.0,
-  'West Blue': 1.35,
-  'South Blue': 1.4,
-  'North Blue': 1.5,
-  'Grand Line': 2.8,
+  'Mar do Leste': 1.0,
+  'Mar do Oeste': 1.35,
+  'Mar do Sul': 1.4,
+  'Mar do Norte': 1.5,
+  'Grande Linha': 2.8,
   'Ilha dos Homens-Peixe': 3.4,
   'Novo Mundo': 6.5,
   'Inferno': 9
@@ -2145,7 +2145,7 @@ if (typeof window !== 'undefined') {
 
 // 3. Orçamento econômico por mar
 function getSeaEconomyMultiplier(seaName) {
-  const sea = seaName || (state.currentIsland && state.currentIsland.sea) || 'East Blue';
+  const sea = seaName || (state.currentIsland && state.currentIsland.sea) || 'Mar do Leste';
   return SEA_ECONOMY_MULTIPLIERS[sea] || 1.0;
 }
 function getScaledPrice(baseBerries, seaName) {
@@ -2410,8 +2410,48 @@ function migrateStateSchema(target) {
       }
     });
   }
+  uvpMaresEmPortugues(target);
   target.schemaVersion = CURRENT_SCHEMA_VERSION;
   return target;
+}
+
+/**
+ * Mares e agulhas com nome em português (31/12): o save antigo guarda os nomes velhos em valores e chaves.
+ * Mesma troca de scripts/codex/mares-em-portugues.mjs, com o artigo acertado. Idempotente.
+ */
+const UVP_MARES_PT = [
+  ['Eternal Pose', 'Agulha Eterna', 'f'], ['Pose Eterna', 'Agulha Eterna', 'f'], ['Log Poses', 'Ponteiros de Rota', 'm'], ['Log Pose', 'Ponteiro de Rota', 'm'], // mares: nome antigo de propósito
+  ['North Blue', 'Mar do Norte', 'm'], ['East Blue', 'Mar do Leste', 'm'], ['West Blue', 'Mar do Oeste', 'm'], ['South Blue', 'Mar do Sul', 'm'], // mares: nome antigo de propósito
+  ['Grand Line', 'Grande Linha', 'f'], ['Red Line', 'Linha Vermelha', 'f'], ['Calm Belt', 'Cinturão da Calmaria', 'm'] // mares: nome antigo de propósito
+];
+const UVP_MARES_ART = { f: { no: 'na', do: 'da', o: 'a', ao: 'à', pro: 'pra', pelo: 'pela', num: 'numa', um: 'uma', todo: 'toda' }, m: { na: 'no', da: 'do', a: 'o', 'à': 'ao', pra: 'pro', pela: 'pelo', numa: 'num', uma: 'um', toda: 'todo' } };
+const UVP_MARES_RE = UVP_MARES_PT.map(([velho, novo, g]) => {
+  const e = velho.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return { velho, novo, tab: UVP_MARES_ART[g], art: new RegExp('(?<![\\p{L}\\d_])(' + Object.keys(UVP_MARES_ART[g]).join('|') + ') ' + e + '(?![\\p{L}\\d_])', 'giu'), nome: new RegExp('(?<![\\p{L}\\d_])' + e + '(?![\\p{L}\\d_])', 'giu') };
+});
+function uvpMaresTexto(t) {
+  if (typeof t !== 'string' || !/blue|line|pose|belt/i.test(t)) return t;
+  let s = t;
+  UVP_MARES_RE.forEach(r => {
+    s = s.replace(r.art, (tudo, a) => { const w = r.tab[a.toLowerCase()] || a.toLowerCase(); const f = (a[0] === a[0].toUpperCase() && a[0] !== a[0].toLowerCase() ? w[0].toUpperCase() + w.slice(1) : w) + ' ' + r.novo; return tudo === tudo.toUpperCase() ? f.toUpperCase() : f; });
+    s = s.replace(r.nome, (tudo) => (tudo === tudo.toUpperCase() ? r.novo.toUpperCase() : r.novo));
+  });
+  return s;
+}
+function uvpMaresEmPortugues(obj, depth = 0) {
+  if (!obj || typeof obj !== 'object' || depth > 40) return obj;
+  if (Array.isArray(obj)) {
+    for (let i = 0; i < obj.length; i++) { const v = obj[i]; if (typeof v === 'string') obj[i] = uvpMaresTexto(v); else if (v && typeof v === 'object') uvpMaresEmPortugues(v, depth + 1); }
+    return obj;
+  }
+  for (const k of Object.keys(obj)) {
+    const v = obj[k];
+    const nk = uvpMaresTexto(k);
+    const nv = typeof v === 'string' ? uvpMaresTexto(v) : v;
+    if (nv && typeof nv === 'object') uvpMaresEmPortugues(nv, depth + 1);
+    if (nk !== k) { delete obj[k]; if (!(nk in obj)) obj[nk] = nv; } else if (nv !== v) obj[k] = nv;
+  }
+  return obj;
 }
 
 // 2b. Controlador Unificado de Persistência, Auto-Recuperação IndexedDB e Slots Transacionais

@@ -288,7 +288,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `respiracao`, o
 **Custo e limite:** Pede sola seca ou apoio de prego para frear o escorregão sem acabar de bunda nas tábuas molhadas. Contra duas lâminas que atacam juntas em ângulos opostos, a saída lateral cai direto no segundo corte.
 **Contramedida:** Acertar um chute no joelho dobrado ou fechar a saída com o escudo do companheiro prende o escorregão no meio. Manter a ponta baixa e recolher o cotovelo na mesma hora também fecha a costela alvo.
 **Assinatura em cena:** O fôlego vira um sussurro deslizando entre dentes cerrados enquanto a capa gira baixo em curva azulada. Riscos claros correm sobre as pranchas atrás do fio como espuma arrastada por curva de igarapé.
-**Quem usa:** Téo Serrano e batedores do South Blue
+**Quem usa:** Téo Serrano e batedores do Mar do Sul
 **Fonte:** criação do jogo
 
 ## SER-TEC-033 — Marola de Resguardo

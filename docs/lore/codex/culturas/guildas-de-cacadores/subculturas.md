@@ -4,7 +4,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 
 
 ## CAC-SUB-associacao-de-cacadores — Associação e Exames de Caçadores
-`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Associação e Exames de Caçadores · tier: B–SSS · coleção: CACADORES_SUBCULTURAS`
+`mar: Grande Linha · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Associação e Exames de Caçadores · tier: B–SSS · coleção: CACADORES_SUBCULTURAS`
 **Governo:** Conselho presidido pelos Doze Cadeiras da Mesa Curta sob as antigas leis do exame anual.
 **Costumes:** Cumprir contratos escritos sem trair fiadores, respeitar o cartão de licença e treinar aprendizes longe de plateia civil.
 **Crenças:** Certeza prática de que curiosidade disciplinada e preparo batem força cega em qualquer travessia.
@@ -32,7 +32,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** hunterxhunter.fandom.com/wiki/Zoldyck_Family
 
 ## CAC-SUB-trupe-meteoro-beco — Becos e Trupe da Cidade Meteoro
-`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Becos e Trupe da Cidade Meteoro · tier: A–SS · coleção: CACADORES_SUBCULTURAS`
+`mar: Mar do Oeste · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Becos e Trupe da Cidade Meteoro · tier: A–SS · coleção: CACADORES_SUBCULTURAS`
 **Governo:** Anciões invisíveis nos depósitos de lixo enquanto bandos livres impõem respeito pela astúcia.
 **Costumes:** Nunca revelar o rosto real em leilão aberto, repartir achados entre aliados e vingar ofensa ao próprio bairro.
 **Crenças:** Orgulho feroz de quem nasceu sem nome nem registro e aprendeu a sobreviver com as próprias mãos.
@@ -46,7 +46,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** hunterxhunter.fandom.com/wiki/Meteor_City
 
 ## CAC-SUB-torre-celestial-lutadores — Torre Celestial e Arenas Brancas
-`mar: West Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Torre Celestial e Arenas Brancas · tier: C–SS · coleção: CACADORES_SUBCULTURAS`
+`mar: Mar do Oeste · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Torre Celestial e Arenas Brancas · tier: C–SS · coleção: CACADORES_SUBCULTURAS`
 **Governo:** Conselho de promotores e juízes que regulam lutas em andares crescentes.
 **Costumes:** Pagar aposta na hora, aplaudir vitória limpa e subir degrau a degrau sem pular exame.
 **Crenças:** Culto ao mérito visível: a luta aberta mostra rápido quem domina ou não a própria aura.
@@ -60,7 +60,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** hunterxhunter.fandom.com/wiki/Heavens_Arena
 
 ## CAC-SUB-ilha-da-baleia-pesca — Vilas Pesqueiras da Ilha da Baleia
-`mar: East Blue · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Vilas Pesqueiras da Ilha da Baleia · tier: E–C · coleção: CACADORES_SUBCULTURAS`
+`mar: Mar do Leste · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Vilas Pesqueiras da Ilha da Baleia · tier: E–C · coleção: CACADORES_SUBCULTURAS`
 **Governo:** Conselho de pescadores idosos e estalajadeiros cuidando do porto simples.
 **Costumes:** Dividir peixe fresco entre vizinhos, cuidar das árvores altas após tempestade e acolher jovens sonhadores.
 **Crenças:** Fé calma na coragem honesta, no trabalho da rede e no respeito ao mar aberto.
@@ -74,7 +74,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** hunterxhunter.fandom.com/wiki/Whale_Island
 
 ## CAC-SUB-kakin-princes-navio — Cortes e Frotas do Império de Kakin
-`mar: Grand Line · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Cortes e Frotas do Império de Kakin · tier: A–SSS · coleção: CACADORES_SUBCULTURAS`
+`mar: Grande Linha · cultura: Guildas de Caçadores (Hunter x Hunter) · subcultura: Cortes e Frotas do Império de Kakin · tier: A–SSS · coleção: CACADORES_SUBCULTURAS`
 **Governo:** Família real em disputa acirrada de sucessão apoiada por exército moderno e nobres.
 **Costumes:** Seguir protocolo rígido de convés, exibir estandarte de linhagem e contratar caçadores para escolta discreta.
 **Crenças:** Convicção vaidosa de que expandir fronteiras pela água prova o destino do império.

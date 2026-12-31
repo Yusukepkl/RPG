@@ -4,7 +4,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 
 
 ## DOJ-SUB-treze-divisoes-costa — Treze Divisões da Costa Murada
-`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Treze Divisões da Costa Murada · tier: A–SS · coleção: DOJOS_SUBCULTURAS`
+`mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Treze Divisões da Costa Murada · tier: A–SS · coleção: DOJOS_SUBCULTURAS`
 **Governo:** Conselho de capitães reunido sob o comandante-geral dentro das muralhas de Seireitei.
 **Costumes:** Cumprimentar o pavilhão ao amanhecer, polir a Lâmina Branca de Novato antes do jantar e registrar cada patrulha marítima em tinta preta.
 **Crenças:** Fé de que a disciplina da lâmina mantém o oceano seguro para vivos e almas errantes.
@@ -18,7 +18,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** bleach.fandom.com/wiki/Treze Lanternas da Muralha_13
 
 ## DOJ-SUB-distrito-pobre-rukongai — Distritos Populares de Rukongai
-`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Distritos Populares de Rukongai · tier: E–C · coleção: DOJOS_SUBCULTURAS`
+`mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Distritos Populares de Rukongai · tier: E–C · coleção: DOJOS_SUBCULTURAS`
 **Governo:** Chefes de vila, estalajadeiros idosos e vigias locais sem apoio fixo da muralha.
 **Costumes:** Pendurar pano claro na porta durante velórios, dividir lenha nos dias de chuva e trocar peixe por remédio simples.
 **Crenças:** Convicção prática de que os grandes salões raramente descem para ouvir quem vive no barro.
@@ -32,7 +32,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** bleach.fandom.com/wiki/Rukongai
 
 ## DOJ-SUB-escola-quincy-arco — Ordem Quincy do Arco Branco
-`mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Ordem Quincy do Arco Branco · tier: B–SSS · coleção: DOJOS_SUBCULTURAS`
+`mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Ordem Quincy do Arco Branco · tier: B–SSS · coleção: DOJOS_SUBCULTURAS`
 **Governo:** Hierarquia severa guiada por anciões e guardas do Santuário de Wahrwelt.
 **Costumes:** Limpar medalhões de prata toda noite, treinar postura de arco de frente para o vento frio e manter silêncio na prece.
 **Crenças:** Doutrina orgulhosa de que limpar o perigo com flecha pura supera ritos longos de espadachins.
@@ -60,7 +60,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** bleach.fandom.com/wiki/Hueco_Mundo
 
 ## DOJ-SUB-fullbringers-porto — Irmandades Oficina dos Pertences Velhos dos Portos
-`mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Irmandades Oficina dos Pertences Velhos dos Portos · tier: D–A · coleção: DOJOS_SUBCULTURAS`
+`mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Irmandades Oficina dos Pertences Velhos dos Portos · tier: D–A · coleção: DOJOS_SUBCULTURAS`
 **Governo:** Pequenos círculos fechados em sótãos e oficinas perto de cais velhos.
 **Costumes:** Guardar com cuidado o objeto afetivo mais antigo, conversar só com gente testada e evitar registro oficial.
 **Crenças:** Apego real às memórias guardadas em cada anel, colar, ferramenta ou caderno de família.
@@ -74,7 +74,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** bleach.fandom.com/wiki/Fullbringer
 
 ## DOJ-SUB-casa-kuchiki-shihouin — Grandes Casas Kanzaki e Shirasaka
-`mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Grandes Casas Kanzaki e Shirasaka · tier: A–SS · coleção: DOJOS_SUBCULTURAS`
+`mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · subcultura: Grandes Casas Kanzaki e Shirasaka · tier: A–SS · coleção: DOJOS_SUBCULTURAS`
 **Governo:** Conselhos de linhagem nobre que dividem protocolo, arquivos e segurança dos portões altos.
 **Costumes:** Servir chá na temperatura exata, preservar árvores de cerejeira e nunca quebrar o lacre de pergaminho sem testemunha.
 **Crenças:** Dever hereditário de servir de exemplo firme mesmo quando a própria emoção pesa no peito.

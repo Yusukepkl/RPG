@@ -4,7 +4,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 
 
 ## DOJ-FAC-gotei-treze-maritimo — Treze Lanternas da Muralha
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: A · poder militar: SS · coleção: DOJOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: A · poder militar: SS · coleção: DOJOS_FACCOES`
 **Ideologia:** Rondar a costa, recolher almas que ficaram para trás no nevoeiro e segurar a régua de ferro entre as ilhas de espada.
 **Líder:** Bunzo Okamoto e Kotaro Maeda
 **Territórios:** Seireitei (Ilha da Muralha)
@@ -13,7 +13,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Rixas velhas entre esquadrões de mão pesada e os que preferem negociação ainda azedam cada votação à noite.
 
 ## DOJ-FAC-ordem-quincy-cruz — Fraternidade da Flecha de Sal
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: A · poder militar: SSS · coleção: DOJOS_FACCOES`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: A · poder militar: SSS · coleção: DOJOS_FACCOES`
 **Ideologia:** Varrer do mar qualquer sopro fora da ordem usando mira fria de arco, flecha e luz cortada.
 **Líder:** Henrik Lindholm
 **Territórios:** Santuário de Wahrwelt
@@ -31,7 +31,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Sem chefe que aguente dois anos sem desafio, qualquer olhar atravessado acende briga até a manhã seguinte.
 
 ## DOJ-FAC-visoreds-exilados — Remadores da Cara Partida
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: C · poder militar: SS · coleção: DOJOS_FACCOES`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: C · poder militar: SS · coleção: DOJOS_FACCOES`
 **Ideologia:** Afiar o aço quieto, vigiar a arrebentação de longe e ficar fora de tribunal montado às pressas.
 **Líder:** Daichi Noguchi
 **Territórios:** Barracões discretos atrás das oficinas do porto velho
@@ -40,7 +40,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Uns poucos ainda ensaiam voltar à fileira oficial; o resto trocou o uniforme por avental de oleiro e paz.
 
 ## DOJ-FAC-xcution-fullbringers — Oficina dos Pertences Velhos
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: C · poder militar: A · coleção: DOJOS_FACCOES`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: C · poder militar: A · coleção: DOJOS_FACCOES`
 **Ideologia:** Ensinar gente nova a domar a força que gruda em objeto velho — relógio de bolso, chave de cobre, anel gasto.
 **Líder:** Veteranos de cais que trabalham sem bandeira nem carimbo
 **Territórios:** Porto de Karakura Velha
@@ -58,7 +58,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Não saem do alto por briga pequena; quando descem a escada, é porque o Treze Lanternas da Muralha já perdeu a mão.
 
 ## DOJ-FAC-barqueiros-vela-alta — Barqueiros da Vela de Papel
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: D · poder militar: E · coleção: DOJOS_FACCOES`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: D · poder militar: E · coleção: DOJOS_FACCOES`
 **Ideologia:** Guiar viúvas e pescadores pelas águas baixas na virada da maré, despachando almas perdidas com lanterna de bambu sem esperar licença de farda.
 **Líder:** Shinji Matsuda e Nori Fujimoto
 **Territórios:** Ilha das Lanternas Molhadas, Enseada da Bruma Serena e Baía dos Corvos Perdida
@@ -67,7 +67,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Debaixo do estaleiro mais velho há uma arca de cedro com nomes de náufragos riscados dos livros da muralha.
 
 ## DOJ-FAC-liga-fio-remendado — Liga do Fio Remendado
-`original: sim · mar: East Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: C · poder militar: D · coleção: DOJOS_FACCOES`
+`original: sim · mar: Mar do Leste · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: C · poder militar: D · coleção: DOJOS_FACCOES`
 **Ideologia:** Reparar bainhas gastas e ensinar aprendizes sem brasão a despertar a força guardada em ferramenta velha através do Vínculo de Talismã Caseiro.
 **Líder:** Tetsuo Morita, ferreiro de cais de pouca conversa
 **Territórios:** Cais da Névoa Selvagem, Pontal dos Pescadores Selvagem e Recife de Prata Alto
@@ -76,7 +76,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Parte das tiras de couro vendidas no balcão esconde pó de prata salina que embaralha o faro de patrulha espiritual.
 
 ## DOJ-FAC-confraria-selo-frio — Confraria do Selo Frio
-`original: sim · mar: West Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: B · poder militar: C · coleção: DOJOS_FACCOES`
+`original: sim · mar: Mar do Oeste · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: B · poder militar: C · coleção: DOJOS_FACCOES`
 **Ideologia:** Lavrar testamentos marítimos, lacrar arcas de relíquia e resolver brigas de herança quando um objeto antigo recusa novo dono.
 **Líder:** Tabeliã Beatriz Nogueira, antiga escrivã da doca funda
 **Territórios:** Porto de Cobre, Cais das Estrelas Bravo e Ilha do Luar Silenciosa
@@ -85,7 +85,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Uma gaveta de ferro no fundo do arquivo guarda escrituras de embarcações desaparecidas que ainda rendem aluguel em bancos portuários.
 
 ## DOJ-FAC-corvo-bainha-curta — Irmandade da Bainha Curta
-`original: sim · mar: West Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: C · poder militar: B · coleção: DOJOS_FACCOES`
+`original: sim · mar: Mar do Oeste · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: C · poder militar: B · coleção: DOJOS_FACCOES`
 **Ideologia:** Fazer escolta armada em beco estreito e galpão lotado usando ferro curto, passos rápidos de Trote de Salto Curto e pagamento adiantado na palma.
 **Líder:** Gaspar Valente, espadachim manco que fecha negócio atrás do balcão
 **Territórios:** Pontal da Bruma Escarpado, Ilhote dos Pescadores Pacífico e Baía do Abismo Gelada
@@ -94,7 +94,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Dois vigias da própria irmandade recebem moeda extra da guarda portuária para avisar sempre que desembarca barril de pólvora seca.
 
 ## DOJ-FAC-forjadores-geada-muda — Forjadores da Geada Muda
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: B · poder militar: B · coleção: DOJOS_FACCOES`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: B · poder militar: B · coleção: DOJOS_FACCOES`
 **Ideologia:** Martelar aço em água fria sob silêncio absoluto, defendendo que conversa mole durante a têmpera deixa o fio quebradiço na primeira pancada.
 **Líder:** Goro Ishikawa e Mina Abe
 **Territórios:** Ilha da Forja Silenciosa, Porto de Ferro Oculto e Fondeadouro da Maré Branco
@@ -103,7 +103,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Misturam sal raspado de naufrágio velho ao carvão da forja para encorpar o metal sem gastar barra fina.
 
 ## DOJ-FAC-barqueiros-branco-mar — Remo da Névoa Branca
-`original: sim · mar: North Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: C · poder militar: B · coleção: DOJOS_FACCOES`
+`original: sim · mar: Mar do Norte · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: C · poder militar: B · coleção: DOJOS_FACCOES`
 **Ideologia:** Escoltar cortejos funerários através dos bancos gelados de neblina e segurar bichos pálidos da costa antes que mordam barco de família.
 **Líder:** Klaus Berger, barqueiro seco de ombros largos
 **Territórios:** Cais dos Afogados Brancos, Angra das Almas Velha e Canal das Gaivotas Bravo
@@ -112,7 +112,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Levam desertores de arco branco escondidos sob lona funerária desde que larguem as flechas de prata no galpão antes da saída.
 
 ## DOJ-FAC-cinzas-fogo-baixo — Ordem das Cinzas do Fogo Baixo
-`original: sim · mar: South Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: C · poder militar: B · coleção: DOJOS_FACCOES`
+`original: sim · mar: Mar do Sul · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: C · poder militar: B · coleção: DOJOS_FACCOES`
 **Ideologia:** Conduzir cremações de cais junto às pedras quentes do sul e aproveitar o calor da lava apagada para limpar espada rachada de sangue velho.
 **Líder:** Abade Caetano Morais, ex-serralheiro de encosta vulcânica
 **Territórios:** Cidadela da Forja Salgada, Porto do Salitre Sagrado e Estreito do Fogo Morto Ardente
@@ -121,7 +121,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Atrás do forno principal há um nicho vedado que esconde três lâminas mudas que ainda zumbem em maré baixa.
 
 ## DOJ-FAC-corda-de-cobre-sul — Companhia da Corda de Cobre
-`original: sim · mar: South Blue · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: B · poder militar: C · coleção: DOJOS_FACCOES`
+`original: sim · mar: Mar do Sul · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: B · poder militar: C · coleção: DOJOS_FACCOES`
 **Ideologia:** Esticar fios de cobre vulcânico com Corda de Clarão Tensionado entre faróis e trapiches para travar feras costeiras antes que invadam as oficinas.
 **Líder:** Helena Barroso, artífice de porto e atiradora de mira calma
 **Territórios:** Forte de Ferro Perdido, Recife da Maré Feroz e Cabo do Crepúsculo Branco
@@ -130,7 +130,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Os postes altos da barreira servem também para captar vibração de remo longe da arrebentação e dedurar barco rival.
 
 ## DOJ-FAC-vigias-ponta-seca — Vigias da Ponta Seca
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: B · poder militar: A · coleção: DOJOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: B · poder militar: A · coleção: DOJOS_FACCOES`
 **Ideologia:** Patrulhar arrecifes duros e enterrar espadas partidas sem herdeiro para impedir que o peso espiritual sobrando atraia predadores da corrente.
 **Líder:** Junpei Kondo e Tatsuo Miura
 **Territórios:** Cemitério de Sokkyoku, Rocha do Sino de Cinza e Passagem do Faroleiro Cinzenta
@@ -139,7 +139,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Toda espada que continua tremendo debaixo da terra desce amarrada num poço salgado onde pesca e banho ficam proibidos.
 
 ## DOJ-FAC-irmandade-faixa-azul — Irmandade da Faixa Azul
-`original: sim · mar: Grand Line · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: A · poder militar: A · coleção: DOJOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Dojôs da Lâmina Espiritual (Bleach) · poder econômico: A · poder militar: A · coleção: DOJOS_FACCOES`
 **Ideologia:** Manter enfermarias de costa, tecer faixas firmes e transportar feridos entre climas bravios sem deixar capitão vaidoso estragar o tratamento.
 **Líder:** Sae Inoue e Chie Sasaki
 **Territórios:** Baía da Quarta Enfermaria, Mosteiro da Geada de Verão e Cais do Coral Branco

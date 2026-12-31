@@ -102,7 +102,7 @@
     const base = (typeof ALL_ISLANDS !== 'undefined') ? ALL_ISLANDS.find(i => i.name === key) : null;
     return {
       code: (base && base.code) || 'ISL-?',
-      sea: (base && base.sea) || (state.meta && state.meta.startingSea) || 'East Blue',
+      sea: (base && base.sea) || (state.meta && state.meta.startingSea) || 'Mar do Leste',
       warStatus: 'estável',
       destructionLevel: 0,
       tension: Math.min(100, ((base && base.danger) || 2) * 10),
@@ -135,7 +135,7 @@
     const ev = safeObj(rawEvent);
     const day = state.worldDay || 1;
     const islandName = ev.island || (state.currentIsland && state.currentIsland.name) || (state.meta && state.meta.location) || 'Ilha Inicial';
-    const originSea = ev.sea || (state.currentIsland && state.currentIsland.sea) || 'East Blue';
+    const originSea = ev.sea || (state.currentIsland && state.currentIsland.sea) || 'Mar do Leste';
     const severity = Math.max(1, Math.min(10, Number(ev.severity) || 3));
     const title = String(ev.title || ev.headline || 'Movimento no oceano');
     const detail = String(ev.detail || ev.summary || title);
@@ -260,8 +260,8 @@
       phase,
       phaseLabel: getPhaseLabelPt(),
       weather: state.weather || 'Céu Aberto',
-      islandName: isl ? isl.name : (state.meta && state.meta.location) || 'East Blue',
-      sea: isl ? isl.sea : (state.meta && state.meta.startingSea) || 'East Blue',
+      islandName: isl ? isl.name : (state.meta && state.meta.location) || 'Mar do Leste',
+      sea: isl ? isl.sea : (state.meta && state.meta.startingSea) || 'Mar do Leste',
       warStatus: islSt.warStatus,
       tension: islSt.tension,
       destructionLevel: islSt.destructionLevel,
@@ -817,7 +817,7 @@
 
     // Bestiary / Glossary / Epithets passive discovery log
     if (curIslName && !state.glossary.some(g => g && g.term === curIslName)) {
-      state.glossary.unshift({ term: curIslName, kind: 'Ilha', note: `Registrada no Dia ${day} (${(state.currentIsland && state.currentIsland.sea) || 'East Blue'}).` });
+      state.glossary.unshift({ term: curIslName, kind: 'Ilha', note: `Registrada no Dia ${day} (${(state.currentIsland && state.currentIsland.sea) || 'Mar do Leste'}).` });
       if (state.glossary.length > 60) state.glossary.length = 60;
     }
     if (source === 'scene' && state.meta && state.meta.sceneNumber && state.meta.sceneNumber % 10 === 0) {
@@ -868,7 +868,7 @@
 
   // ---------------- FASE 3: NARRADORA ADAPTATIVA & ANTI-CONTRADIÇÃO V3 ----------------
   function buildNarratorBriefV3() {
-    const base = mega1.buildNarratorBrief ? mega1.buildNarratorBrief() : { day: state.worldDay || 1, hour: state.sceneTimeHour || '06:00', phase: 'day', phaseLabel: 'Dia', weather: state.weather || 'Céu Aberto', islandName: 'Ilha Inicial', sea: 'East Blue', warStatus: 'estável', tension: 10, destructionLevel: 0, injuries: [], localNpcs: [], overduePromises: [], locksIntact: true };
+    const base = mega1.buildNarratorBrief ? mega1.buildNarratorBrief() : { day: state.worldDay || 1, hour: state.sceneTimeHour || '06:00', phase: 'day', phaseLabel: 'Dia', weather: state.weather || 'Céu Aberto', islandName: 'Ilha Inicial', sea: 'Mar do Leste', warStatus: 'estável', tension: 10, destructionLevel: 0, injuries: [], localNpcs: [], overduePromises: [], locksIntact: true };
     const isl = (state.currentIsland && state.currentIsland.name) ? state.currentIsland : null;
     const islSt = mega1.getIslandLiveState ? mega1.getIslandLiveState(base.islandName) : {};
     const biome = islSt.biome || deriveBiome(isl);
@@ -946,7 +946,7 @@
     const b = buildNarratorBriefV3();
     if (!Array.isArray(s.paragraphs)) s.paragraphs = [];
     // Prosa do mundo andando (guia do narrador): sem nível, sem "x/5", sem rótulo de sistema.
-    const inSea = `${/^Grand Line/.test(b.sea) ? 'Pela' : 'Pelo'} ${b.sea}`;
+    const inSea = `${/^Grande Linha/.test(b.sea) ? 'Pela' : 'Pelo'} ${b.sea}`;
     const notes = b.nearbySupernovas.map((name, k) => ({
       key: 'bando|' + name,
       text: k % 2 ? `Um barqueiro jura que viu a bandeira de ${name} passar ao largo.` : `${inSea}, corre o nome de ${name}: outro bando que também tá subindo.`
@@ -1123,7 +1123,7 @@
     if (t.includes('homens-peixe') || t.includes('homens peixe')) return 'homens-peixe';
     if (t.includes('céu') || t.includes('ceu') || b.biome === 'flutuante') return 'ceu';
     if (t.includes('novo mundo')) return 'novo-mundo';
-    if (t.includes('grand line')) return 'grand-line';
+    if (t.includes('Grande Linha')) return 'grand-line';
     if (t.includes('west')) return 'west-blue';
     if (t.includes('north')) return 'north-blue';
     if (t.includes('south')) return 'south-blue';
@@ -1365,9 +1365,9 @@
   function ensureLoreExpansionState() {
     if (typeof state === 'undefined' || !state) return null;
     if (!state.loreKnowledge || typeof state.loreKnowledge !== 'object') state.loreKnowledge = {};
-    // Era 07 and current East Blue starter rumors are public knowledge (rumor level only, never spoiler!)
+    // Era 07 and current Mar do Leste starter rumors are public knowledge (rumor level only, never spoiler!)
     if (!state.loreKnowledge['era-07']) state.loreKnowledge['era-07'] = { status: 'confirmado', day: 1, source: 'Presente histórico' };
-    if (!state.loreKnowledge['leg-03']) state.loreKnowledge['leg-03'] = { status: 'rumor', day: 1, source: 'Taverna do East Blue' };
+    if (!state.loreKnowledge['leg-03']) state.loreKnowledge['leg-03'] = { status: 'rumor', day: 1, source: 'Taverna do Mar do Leste' };
     if (!state.loreKnowledge['oath-01']) state.loreKnowledge['oath-01'] = { status: 'confirmado', day: 1, source: 'Cânone do Capitão' };
 
     // Non-destructive hydration of state.glossary (preserve user/existing entries)
@@ -1443,7 +1443,7 @@
 
   function revealByContext(ctx = {}) {
     ensureLoreExpansionState();
-    const sea = ctx.sea || (state.currentIsland && state.currentIsland.sea) || (state.meta && state.meta.startingSea) || 'East Blue';
+    const sea = ctx.sea || (state.currentIsland && state.currentIsland.sea) || (state.meta && state.meta.startingSea) || 'Mar do Leste';
     const islName = ctx.islandName || (state.currentIsland && state.currentIsland.name) || '';
     const source = ctx.source || (islName ? `Presença em ${islName}` : `Navegação no ${sea}`);
     let newly = 0;
@@ -1577,7 +1577,7 @@
       state.expansaoKnowledge = {
         discovered: {
           'LOC-001': { status: 'rumor', source: 'Cartas iniciais (Era Única)', day: 1 },
-          'NPC-001': { status: 'rumor', source: 'Conversas de cais no East Blue', day: 1 },
+          'NPC-001': { status: 'rumor', source: 'Conversas de cais no Mar do Leste', day: 1 },
           'MYS-001': { status: 'rumor', source: 'Boatos antigos sobre GL-013', day: 1 },
           'EVT-001': { status: 'rumor', source: 'Boletim portuário inicial', day: 1 }
         },
@@ -1799,7 +1799,7 @@
   }
 
   function revealByWorldContext(source, preferSea) {
-    const sea = preferSea || (state && state.currentIsland && state.currentIsland.sea) || 'East Blue';
+    const sea = preferSea || (state && state.currentIsland && state.currentIsland.sea) || 'Mar do Leste';
     const candidates = [
       ...DB.locations.filter(l => l.sea === sea).map(l => ({ id: l.id, status: 'rumor' })),
       ...DB.events.filter(e => e.sea === sea).map(e => ({ id: e.id, status: 'rumor' })),
@@ -2523,7 +2523,7 @@
       // Catálogo de armas, defesas, acessórios e consumíveis das 12 tradições, pelo mar da ilha de origem.
       const islandSea = {};
       if (typeof ALL_ISLANDS !== 'undefined') ALL_ISLANDS.forEach(isl => { islandSea[isl.code] = isl.sea; });
-      const catalogItems = (typeof ensureItemsCatalog === 'function') ? ensureItemsCatalog().filter(it => seaOk(islandSea[it.islandCode] || 'East Blue')) : [];
+      const catalogItems = (typeof ensureItemsCatalog === 'function') ? ensureItemsCatalog().filter(it => seaOk(islandSea[it.islandCode] || 'Mar do Leste')) : [];
       const slotLabel = { arma: 'Arma', defesa: 'Defesa', acessorio: 'Acessório', consumivel: 'Consumível' };
       return '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Arsenal estruturado (' + db.items.length + ')</h3>' +
         '<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">' +
@@ -2671,7 +2671,7 @@
       '<div class="uvp-hub-divider">' +
         '<h3 class="font-display text-sm font-bold text-slate-100 mb-2">Cadeias causais e economia cotidiana (B$)</h3>' +
         '<div class="grid md:grid-cols-2 gap-2.5 mb-3">' + db.causalChains.map(c => '<div class="uvp-hub-card space-y-1"><div class="text-xs font-bold text-amber-200">' + esc(c.title) + '</div><div class="text-[11px] text-slate-300">' + esc(c.flow) + '</div></div>').join('') + '</div>' +
-        '<div class="overflow-x-auto"><table class="uvp-hub-table"><thead><tr><th>Item / Serviço</th><th>East Blue</th><th>West Blue</th><th>Grand Line</th><th>Novo Mundo</th></tr></thead><tbody>' +
+        '<div class="overflow-x-auto"><table class="uvp-hub-table"><thead><tr><th>Item / Serviço</th><th>Mar do Leste</th><th>Mar do Oeste</th><th>Grande Linha</th><th>Novo Mundo</th></tr></thead><tbody>' +
           db.economyTable.map(r => '<tr><td>' + esc(r.item) + '</td><td>' + esc(r.eastBlue) + '</td><td>' + esc(r.westBlue) + '</td><td>' + esc(r.grandLine) + '</td><td>' + esc(r.novoMundo) + '</td></tr>').join('') +
         '</tbody></table></div>' +
       '</div>' +
@@ -2825,7 +2825,7 @@
     const old = document.getElementById('uvp-hub-local-unified');
     if (old) old.remove();
     const { exp, lore, db } = getSources();
-    const sea = (state && state.currentIsland && state.currentIsland.sea) || 'East Blue';
+    const sea = (state && state.currentIsland && state.currentIsland.sea) || 'Mar do Leste';
     const il = (lore && state && state.currentIsland) ? lore.getIslandLore(state.currentIsland) : null;
     const beast = il && il.localBeast ? lore.getPublicView(il.localBeast) : null;
     const anchors = db.locations.filter(l => l.sea === sea);

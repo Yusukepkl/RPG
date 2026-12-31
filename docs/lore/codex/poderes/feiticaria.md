@@ -299,7 +299,7 @@
 **Nome:** Salina do Lastro Pesado
 **Limite:** Cobre só 25m de largura e desmancha na hora se o conjurador cair no mar ou afundar.
 **Descrição:** Alaga o convés com uma névoa salgada e grossa que se prende nas botas e nos pulsos. Cada passo, braçada ou corte de sabre pesa o dobro, como andar arrastando lastro de chumbo.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":41,"id":"JJ-042","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Sim — Peso das ondas marinhas","cost":"Exaustão severa em mar aberto.","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":41,"id":"JJ-042","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"Sim — Peso das ondas marinhas","cost":"Exaustão severa em mar aberto.","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-043 — Círculo de Giz da Escolta
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
@@ -397,7 +397,7 @@
 **Custo:** Puxa bastante fôlego quando o temporal aperta e o navio joga pros lados.
 **Limite:** Cobre só um raio curto de 4m ao redor do mastro principal.
 **Descrição:** Truque nascido em convés de travessia longa pra segurar maldição vinda pela bruma ou pela água. Em vez de marcar a pedra, o círculo agarra o pé do mastro e protege quem trabalha na cordoaria.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":54,"id":"JJ-055","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Anula impactos de área no convés","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":54,"id":"JJ-055","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grande Linha)","sureHit":"Anula impactos de área no convés","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-056 — Pacto da Casca Vazia
 `original: sim · categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -444,84 +444,84 @@
 **Custo:** Puxa o fôlego como carregar corrente de ferro e exige manter o olho travado no alvo.
 **Limite:** Cai na hora se o inimigo cobrir o braço com domínio vazio ou cortar o fio de energia amaldiçoada.
 **Descrição:** Joga nos ombros do alvo o peso de uma âncora de fragata por 5 segundos inteiros. As tábuas rangem embaixo das botas e até levantar o punho vira um parto.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":60,"id":"JJ-061","name":"Fundeio no Corpo","category":"Técnica Inata","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":60,"id":"JJ-061","name":"Fundeio no Corpo","category":"Técnica Inata","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-062 — Vaga de Pólvora Fria
 `original: sim · categoria: Técnica Inata · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Precisa de fumaça de pólvora já solta no ar e seca a garganta quando a onda passa de dez passos.
 **Limite:** Vento forte limpa o combustível antes da hora; domínio vazio ou lâmina de corte limpo abrem caminho.
 **Descrição:** Puxa a fumaça cinza das bocas de canhão e engrossa tudo num vagalhão de energia negativa que arde nos olhos e empurra o convés.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":61,"id":"JJ-062","name":"Vaga de Pólvora Fria","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":61,"id":"JJ-062","name":"Vaga de Pólvora Fria","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-063 — Agulha do Rancor
 `original: sim · categoria: Técnica Inata · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Gasto baixo enquanto só aponta direção, mas esquenta o pulso quando a maldição está muito perto.
 **Limite:** Raio curto de 500m; apaga diante de manto anti-domínio ou quando o fluxo de energia é cortado.
 **Descrição:** O ponteiro de osso treme na palma e gira pro lado de onde vem o rancor mais carregado. Em porto cheio de intriga, às vezes briga entre três tavernas ao mesmo tempo.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":62,"id":"JJ-063","name":"Agulha do Rancor","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":62,"id":"JJ-063","name":"Agulha do Rancor","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-064 — Serra de Recife Vivo
 `original: sim · categoria: Técnica Inata · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** Sangra um fio de energia amaldiçoada a cada raspão pra manter os dentes do coral firmes.
 **Limite:** Quebra contra domínio vazio bem firmado ou pancada seca de ferro que parta o molde de energia.
 **Descrição:** Endurece a carga na palma em forma de serra cheia de farpas de recife escuro. O corte sai sujo, arde com sal e demora pra parar de verter sangue.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":63,"id":"JJ-064","name":"Serra de Recife Vivo","category":"Técnica Inata","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":63,"id":"JJ-064","name":"Serra de Recife Vivo","category":"Técnica Inata","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-065 — Sussurro de Cabine
 `original: sim · categoria: Técnica Inata · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
 **Custo:** Exige silêncio no quarto e encostar o ouvido na madeira por alguns segundos.
 **Limite:** Só alcança o último barulho deixado em até 24 horas e corta se houver campo anti-domínio no cômodo.
 **Descrição:** Acorda na madeira da cabine o último som forte que bateu ali, seja briga de mesa, senha sussurrada ou trinco forçado. A voz volta fanha, como vinda de trás de uma parede.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":64,"id":"JJ-065","name":"Sussurro de Cabine","category":"Técnica Inata","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":64,"id":"JJ-065","name":"Sussurro de Cabine","category":"Técnica Inata","grade":"Grau 3","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-066 — Balanço de Porão
 `original: sim · categoria: Técnica Inata · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** O pulso precisa acompanhar cada inclinação do casco sem perder a base nos joelhos.
 **Limite:** Em terra firme rende bem menos; revestimento vazio no adversário ou corte de fluxo zera a carga guardada.
 **Descrição:** Guarda nos cotovelos e nos nós dos dedos o embalo da embarcação sob onda alta. Quando solta o soco, o golpe leva junto o tranco inteiro da borrasca.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":65,"id":"JJ-066","name":"Balanço de Porão","category":"Técnica Inata","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":65,"id":"JJ-066","name":"Balanço de Porão","category":"Técnica Inata","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-067 — Crosta de Salmoura
 `original: sim · categoria: Técnica Inata · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Resseca a boca e a ponta dos dedos enquanto a crosta branca engrossa no antebraço.
 **Limite:** Luvinha ou manto de domínio vazio dissipa os grãos; chuva grossa dissolve a ponta mais fraca.
 **Descrição:** Faz brotar cacos de salmoura grossa e brilhante no dorso da mão. Contra maldição nascida d'água, cada arranhão chiando deixa cheiro de peixe queimado.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":66,"id":"JJ-067","name":"Crosta de Salmoura","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":66,"id":"JJ-067","name":"Crosta de Salmoura","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-068 — Cabo Invisível
 `original: sim · categoria: Técnica Inata · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Consome foco fino pra esticar mais de três fios sem embaraçar o próprio ombro.
 **Limite:** Brilha mais fraco em campo aberto e cede se alguém passar um revestimento vazio ou cortar a energia na raiz.
 **Descrição:** Prende de uma parede à outra fiapos de velame quase invisíveis que rasgam manga e seguram tornozelo em corredor estreito. Quem corre de cabeça baixa só sente depois do talho.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":67,"id":"JJ-068","name":"Cabo Invisível","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":67,"id":"JJ-068","name":"Cabo Invisível","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-069 — Badalada de Fundo
 `original: sim · categoria: Técnica Inata · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** Deixa um zumbido chato no próprio ouvido e cansa o peito se tocar mais de três vezes seguidas.
 **Limite:** Não segura pancada de domínio fechado bem feito e desarma quando o fluxo é cortado direto.
 **Descrição:** Bate uma badalada grave que corre pelo assoalho de madeira e sacode copo em prateleira. Barreiras finas e círculos de iniciante trincam no segundo eco.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":68,"id":"JJ-069","name":"Badalada de Fundo","category":"Técnica Inata","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":68,"id":"JJ-069","name":"Badalada de Fundo","category":"Técnica Inata","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-070 — Poça de Calafeto
 `original: sim · categoria: Técnica Inata · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Depende de superfície escura — breu no piso, água parada ou casco alcatroado — e suja o punho.
 **Limite:** Sol forte quebra a enganação na hora; quem usa domínio vazio atravessa o chão falso sem pisar em falso.
 **Descrição:** Vira uma poça fina de calafeto numa falsa boca de abismo que engana a mira e o equilíbrio por um piscar. Não abre buraco de verdade, mas faz muito valentão frear no susto.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":69,"id":"JJ-070","name":"Poça de Calafeto","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":69,"id":"JJ-070","name":"Poça de Calafeto","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-071 — Redemoinho de Bolso
 `original: sim · categoria: Técnica Inata · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
 **Custo:** Puxa uma fatia pesada da reserva cada vez que dobra o espaço em torno do corpo.
 **Limite:** Disparo de área larga atravessa o giro; domínio vazio colado na pele fecha a garganta na hora.
 **Descrição:** Abre um redemoinho miúdo ao lado do ombro que engole bala de chumbo, virote e ponta de sabre e cospe tudo pro lado errado. Quem atira no reflexo costuma acertar a própria trave.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":70,"id":"JJ-071","name":"Redemoinho de Bolso","category":"Técnica Inata","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":70,"id":"JJ-071","name":"Redemoinho de Bolso","category":"Técnica Inata","grade":"Grau Especial","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-072 — Tranca de Escotilha
 `original: sim · categoria: Técnica Inata · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Cada tranca custa energia amaldiçoada contínua até o selo vencer ou o conjurador soltar.
 **Limite:** Aguenta bem braço comum, mas estoura sob machado pesado, domínio vazio ou corte limpo no fluxo.
 **Descrição:** Fecha porta de estalagem, alçapão ou tampa de escotilha com uma barra de ferro invisível. A fechadura esfria até suar gelo e não gira nem com chave mestra.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":71,"id":"JJ-072","name":"Tranca de Escotilha","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":71,"id":"JJ-072","name":"Tranca de Escotilha","category":"Técnica Inata","grade":"Grau 2","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-073 — Convés do Pêndulo Raso
 `original: sim · categoria: Expansão de Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
@@ -530,7 +530,7 @@
 **Custo:** Esgota uma reserva enorme de uma sentada e deixa a técnica inata muda depois que o salão desmonta.
 **Limite:** Fura com círculo anti-domínio firme, rede de selos com as duas mãos ou golpe pesado vindo de fora.
 **Descrição:** Um convés alagado até o tornozelo que balança sem parar, mesmo com mar de espelho lá fora. O alvo nunca firma os dois pés antes de escorregar na água fria.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":72,"id":"JJ-073","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":72,"id":"JJ-073","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-074 — Torre do Feixe Cru
 `original: sim · categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -539,7 +539,7 @@
 **Custo:** Consome quase toda a bateria do conjurador e deixa o braço trêmulo quando a torre desaba.
 **Limite:** Círculo anti-domínio bem plantado, trama de mãos atadas ou invasão pela casca externa derrubam a vantagem.
 **Descrição:** Ergue uma torre branca de pedra úmida com lanterna girando lá no alto sem descanso. Toda vez que o feixe varre o rosto do inimigo, entrega onde a guarda de energia está rala.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":73,"id":"JJ-074","name":"§Nome","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":73,"id":"JJ-074","name":"§Nome","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original (Grande Linha)","sureHit":"§sureHit","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-075 — Porão dos Ferrolhos
 `original: sim · categoria: Expansão de Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
@@ -547,7 +547,7 @@
 **Custo:** Pesa duro no pulmão e trava a técnica inata por uns instantes depois que as grades caem.
 **Limite:** Defesas anti-domínio de pé, mãos trançadas em selo ou ataque pelo lado de fora partem o corredor.
 **Descrição:** Fecha um corredor comprido de celas com ferrolho comido pela ferrugem. Quem carrega traição fresca ou voto quebrado anda de ombro caído, como se o ar dentro das grades virasse sal puro.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":74,"id":"JJ-075","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Sim — Acorrentamento progressivo","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":74,"id":"JJ-075","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"Sim — Acorrentamento progressivo","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-076 — Baixio das Pontas
 `original: sim · categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -555,7 +555,7 @@
 **Custo:** Suga fôlego sem dó e exige descanso longo quando o recife se recolhe.
 **Limite:** Aguenta mal contra círculo anti-domínio resistente, rede de duas mãos ou rombo na barreira por fora.
 **Descrição:** Seca um pedaço de mar até sobrar só o leito duro coalhado de corais de borda afiada. Cada passo em falso acorda uma lâmina nova brotando rente à sola.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":75,"id":"JJ-076","name":"§Nome","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Sim — Lâminas de coral ascendentes","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":75,"id":"JJ-076","name":"§Nome","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original (Grande Linha)","sureHit":"Sim — Lâminas de coral ascendentes","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-077 — Palco do Segundo Eco
 `original: sim · categoria: Expansão de Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
@@ -563,7 +563,7 @@
 **Custo:** Mantém o palco inteiro às custas de um gasto enorme e seca a técnica quando a cortina fecha.
 **Limite:** Postura anti-domínio bem presa, selo manual fechado ou pancada externa desmontam a repetição.
 **Descrição:** Cerca a luta num picadeiro redondo tomado por fumaça morna com gosto de latão velho. Toda pancada física que acerta ali volta a estalar no mesmo ponto 1 segundo depois.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":76,"id":"JJ-077","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Sim — Eco retardado de golpes","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":76,"id":"JJ-077","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"Sim — Eco retardado de golpes","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-078 — Fossa da Quilha Muda
 `original: sim · categoria: Expansão de Domínio · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -571,7 +571,7 @@
 **Custo:** Drena a reserva até o talo e deixa o conjurador de joelhos se o domínio cair antes da hora.
 **Limite:** Quem ergue círculo anti-domínio, segura a trama de mãos ou quebra a casca por fora escapa do aperto.
 **Descrição:** Põe os dois num fundo seco de oceano com parede de água escura segurada lá no alto. A pressão aperta costela e ouvido sem parar até o alvo arrear.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":77,"id":"JJ-078","name":"§Nome","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Sim — Pressão abissal contínua","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":77,"id":"JJ-078","name":"§Nome","category":"Expansão de Domínio","grade":"Grau Especial","origin":"Original (Grande Linha)","sureHit":"Sim — Pressão abissal contínua","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-079 — Redoma da Roda do Leme
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
@@ -579,7 +579,7 @@
 **Custo:** Puxa concentração firme o tempo inteiro e exige calcanhar calmo.
 **Limite:** Abre fenda depressa quando um domínio de Grau Especial empurra com peso cheio.
 **Descrição:** Ergue uma redoma apertada de 2m em volta do timoneiro ou do lutador. Buzina de nevoeiro, badalada e onda seca de pressão morrem batendo no risco.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":78,"id":"JJ-079","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":78,"id":"JJ-079","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grande Linha)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-080 — Passada do Contra-Mestre
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
@@ -587,7 +587,7 @@
 **Custo:** Cansa as panturrilhas e pede respiração curta pra não quebrar o desenho do aro.
 **Limite:** Não segura pressão pesada de Grau Especial nem curva brusca em corrida.
 **Descrição:** Deixa o usuário carregar o próprio círculo anti-domínio andando devagar em linha reta, sem travar no mesmo prego. Serve bem pra atravessar convés hostil até a escada.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":79,"id":"JJ-080","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":79,"id":"JJ-080","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grande Linha)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-081 — Laço de Encurtar Braço
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
@@ -595,7 +595,7 @@
 **Custo:** Queima energia contínua nos pulsos e aperta o antebraço como corda molhada.
 **Limite:** Cede rápido se pressionado sem pausa por um domínio de Grau Especial.
 **Descrição:** Trança o aro anti-domínio num laço curto que encurta pela metade o alcance de cortes garantidos por 8 segundos. Tempo curto, mas suficiente pra sair da linha.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":80,"id":"JJ-081","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":80,"id":"JJ-081","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-082 — Forro de Cobre Fino
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
@@ -603,7 +603,7 @@
 **Custo:** Exige atenção presa no esterno até o tranco bater e cansa o peito ao manter ligado.
 **Limite:** Quebra na primeira pancada cheia de um domínio de Grau Especial.
 **Descrição:** Estende um forro fino e duro sobre as costelas que engole um único impacto garantido antes de estilhaçar. Dá uma chance limpa, nunca duas.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":81,"id":"JJ-082","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":81,"id":"JJ-082","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grande Linha)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-083 — Fagulha de Contra-Golpe
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
@@ -611,35 +611,35 @@
 **Custo:** Bebe fôlego depressa pra ficar armado esperando o toque inimigo.
 **Limite:** Desmorona rápido quando o adversário insiste com domínio de Grau Especial.
 **Descrição:** Arma uma camada arisca pelos braços e costas que devolve um estalo salgado no primeiro segundo em que a energia de domínio alheio encosta na pele.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":82,"id":"JJ-083","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":82,"id":"JJ-083","name":"§Nome","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-084 — Trama de Quatro Mãos
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** Os dois lutadores precisam manter o selo de mão firme e acertar o passo sem brigar.
 **Limite:** Se um escorrega ou solta o dedo, o lado exposto racha rápido sob Grau Especial.
 **Descrição:** Versão dobrada da antiga trama de mãos atadas, pensada pra dupla que luta costas com costas. Uma mão fecha o círculo da outra e amplia a defesa sobre o vão estreito.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":83,"id":"JJ-084","name":"Trama de Quatro Mãos","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":83,"id":"JJ-084","name":"Trama de Quatro Mãos","category":"Domínio Simples / Anti-Domínio","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"Anula/reduz acerto garantido","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-085 — Cais da Lamparina Baixa
 `original: sim · categoria: Expansão de Domínio · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
 **Custo:** Puxa um terço do fôlego pra levantar a névoa e desliga o truque se o conjurador sair do cais.
 **Limite:** Domínio rústico e incompleto, sem acerto garantido; qualquer vento de porto ou golpe forte rasga a barra.
 **Descrição:** Estende um trapiche velho sobre vinte passos de madeira úmida coberto por vapor baixo. Lamparina e mecha de pólvora apagam sozinhas ali dentro, deixando só o som dos passos.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":84,"id":"JJ-085","name":"Cais da Lamparina Baixa","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":84,"id":"JJ-085","name":"Cais da Lamparina Baixa","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grande Linha)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-086 — Roda de Alavanca Curta
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Pede ombro solto e gasto contínuo pra girar o arco de energia sem perder o pé.
 **Limite:** Aguenta bem em corredor e beco, mas racha depressa sob domínio de Grau Especial.
 **Descrição:** Gira o aro anti-domínio na altura da cintura como uma alavanca curta. Segura rajada e golpe garantido que chegam pelas costas enquanto a mão da frente continua livre.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":85,"id":"JJ-086","name":"Roda de Alavanca Curta","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":85,"id":"JJ-086","name":"Roda de Alavanca Curta","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-087 — Voto do Último Balde
 `original: sim · categoria: Energia Amaldiçoada / Voto · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** Enquanto há fartura na mesa ou no barril, a energia amaldiçoada sai mais rala e contida.
 **Limite:** Só solta o peso cheio quando a reserva de água ou comida do grupo cai pela metade.
 **Descrição:** Promessa seca nascida em travessia de calmaria. Guarda o grosso do fôlego pro aperto final, quando já não resta conforto pra negociar.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":86,"id":"JJ-087","name":"Voto do Último Balde","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":86,"id":"JJ-087","name":"Voto do Último Balde","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-088 — Tributo do Fôlego Curto
 `original: sim · categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -647,35 +647,35 @@
 **Custo:** Vive com tosse curta e não aguenta corrida comprida nem carga de dez quarteirões.
 **Limite:** Se o combate vira perseguição longa em campo aberto, o pulmão cobra caro antes do décimo passo.
 **Descrição:** Restrição pesada que corta o fôlego de fumaça e transforma cada soco parado em tranco de canhão curto. A junta fecha estalando e racha pedra de cais sem precisar de impulso.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":87,"id":"JJ-088","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":87,"id":"JJ-088","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-089 — Selo da Corda Úmida
 `original: sim · categoria: Técnica Inata · grau: Grau 4 · tier: D · coleção: JUJUTSU_CATALOG`
 **Custo:** Bebe um fio miúdo de fôlego por nó amarrado e some quando a corda seca ao sol.
 **Limite:** Truque modesto de convés; cede fácil pra lâmina afiada ou força bruta acima da média.
 **Descrição:** Carimba a volta da corda molhada com um pingo de energia amaldiçoada. Nó de amarra, rede ou laço de carga fica travado firme mesmo lavado de chuva e sangue.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":88,"id":"JJ-089","name":"Selo da Corda Úmida","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":88,"id":"JJ-089","name":"Selo da Corda Úmida","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
 
 ## JJ-090 — Doca do Fundo Mole
 `original: sim · categoria: Expansão de Domínio · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
 **Custo:** Drena um pedaço bom da reserva pra manter o chão pegajoso sob as botas.
 **Limite:** Domínio simples e sem acerto garantido; qualquer salto largo ou vento forte quebra a calma do piso.
 **Descrição:** Cerca vinte passos de pedra seca e cobre tudo com um lodo raso cor de ferrugem. Quem pisa forte atola até o tornozelo e perde o tempo da esquiva.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":89,"id":"JJ-090","name":"Doca do Fundo Mole","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":89,"id":"JJ-090","name":"Doca do Fundo Mole","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grande Linha)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-091 — Postura da Prancha Fina
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Exige equilíbrio fino na ponta dos pés e torce o joelho se o barco inclinar demais.
 **Limite:** Segura dois impactos garantidos antes de empurrar o corpo pra trás e desfazer a guarda.
 **Descrição:** Estreita o círculo anti-domínio até caber só sob a largura de uma prancha. Menos área pra cuidar deixa a defesa mais dura nos calcanhares.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":90,"id":"JJ-091","name":"Postura da Prancha Fina","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":90,"id":"JJ-091","name":"Postura da Prancha Fina","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-092 — Pacto da Moeda Virada
 `original: sim · categoria: Energia Amaldiçoada / Voto · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** Pede jogar um cobre real à vista antes do primeiro golpe; trapaça anula o acordo.
 **Limite:** Se a moeda cair do lado errado, o usuário luta a briga inteira com a energia amaldiçoada travada pela metade.
 **Descrição:** Pacto arriscado de mesa de porto que amarra o fluxo da briga no giro da sorte. Quando a face certa para pra cima, os punhos queimam pesados como chumbo.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":91,"id":"JJ-092","name":"Pacto da Moeda Virada","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":91,"id":"JJ-092","name":"Pacto da Moeda Virada","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-093 — Dedos sem Arrepio
 `original: sim · categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -683,14 +683,14 @@
 **Custo:** Perde tato fino, calor e qualquer arrepio nas duas palmas pro resto da vida.
 **Limite:** Não sente quando o próprio dedo trinca ou sangra, o que engana até médico experiente.
 **Descrição:** As mãos viram dois blocos de pele fria e dura feito bigorna molhada. Dobra corrente de âncora no braço e segura fio de sabre nu sem deixar cair uma gota.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":92,"id":"JJ-093","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":92,"id":"JJ-093","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-094 — Faro de Breu Ralo
 `original: sim · categoria: Técnica Inata · grau: Grau 4 · tier: D · coleção: JUJUTSU_CATALOG`
 **Custo:** Arde na ponta do nariz e arranca espirro quando fica ligado perto de cais fedido.
 **Limite:** Só fareja maldição fraca e escondida a curta distância; nada forte demais se deixa pegar assim.
 **Descrição:** Afina o olfato pra pegar cheiro de ferro azedo atrás de barril, alçapão ou mala trancada. Ajuda a não abrir baú podre de surpresa no meio da noite.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":93,"id":"JJ-094","name":"Faro de Breu Ralo","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":93,"id":"JJ-094","name":"Faro de Breu Ralo","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
 
 ## JJ-095 — Armazém das Caixas Mansas
 `original: sim · categoria: Expansão de Domínio · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
@@ -698,21 +698,21 @@
 **Custo:** Exige ficar parado perto de uma das paredes enquanto segura o teto falso.
 **Limite:** Não tem acerto garantido e derruba sozinho se o próprio usuário perder a calma ou levar queda forte.
 **Descrição:** Levanta um quadrado abafado de caixotes velhos e lona grossa que engole tiro, grito e eco de bota. Lá fora parece que a rua inteira tá dormindo.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":94,"id":"JJ-095","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":94,"id":"JJ-095","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grande Linha)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-096 — Manto de Estopa Molhada
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Esquenta e pesa no ombro como casaco molhado, drenando fôlego em briga demorada.
 **Limite:** Protege mal contra corte direto de espada pesada ou pressão de Grau Especial.
 **Descrição:** Puxa uma camada grossa de energia amaldiçoada rente à camisa pra filtrar névoa tóxica e agulha fina dentro de domínio inimigo. Cheiro de estopa úmida cobre o corpo inteiro.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":95,"id":"JJ-096","name":"Manto de Estopa Molhada","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":95,"id":"JJ-096","name":"Manto de Estopa Molhada","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-097 — Promessa do Primeiro Corte
 `original: sim · categoria: Energia Amaldiçoada / Voto · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** Obriga a engolir ou aparar o primeiro golpe da luta sem soltar um fio de energia amaldiçoada.
 **Limite:** Contra adversário que derruba em uma única pancada, o pedágio sai caro demais pra compensar.
 **Descrição:** Amarra a reserva inteira até o couro pagar a entrada da briga. Passado esse primeiro estrago, cada soco e bloqueio seguinte sai com o dobro da massa.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":96,"id":"JJ-097","name":"Promessa do Primeiro Corte","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":96,"id":"JJ-097","name":"Promessa do Primeiro Corte","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-098 — Troca dos Olhos Sem Cor
 `original: sim · categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -720,14 +720,14 @@
 **Custo:** Perde todas as cores do mundo e fica praticamente cego sob o sol aberto do meio-dia.
 **Limite:** Combate em convés claro sem chapéu ou venda vira armadilha na primeira volta do sol.
 **Descrição:** Quando a luz apaga, o olho nu atravessa parede de tábua e enxerga cada risco de energia amaldiçoada e cada batida de pulso escondida no breu.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":97,"id":"JJ-098","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":97,"id":"JJ-098","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-099 — Pingo de Azinhavre
 `original: sim · categoria: Técnica Inata · grau: Grau 4 · tier: D · coleção: JUJUTSU_CATALOG`
 **Custo:** Esquenta a ponta do polegar até dar bolha se insistir além de poucos segundos.
 **Limite:** Só corrói ferrugem fina de cadeado miúdo, prego ou dobradiça velha; ferro novo ri do truque.
 **Descrição:** Pinga uma gota esverdeada de calor ácido direto no metal gasto. Bom pra abrir baú esquecido em porto sem fazer barulho de pé de cabra.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":98,"id":"JJ-099","name":"Pingo de Azinhavre","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":98,"id":"JJ-099","name":"Pingo de Azinhavre","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
 
 ## JJ-100 — Beco do Vento Encanado
 `original: sim · categoria: Expansão de Domínio · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
@@ -735,21 +735,21 @@
 **Custo:** Consome ar do próprio peito pra manter a corrente rodando entre as tábuas.
 **Limite:** Cúpula estreita e sem acerto garantido; cai se alguém arrombar a porta dos fundos com peso.
 **Descrição:** Monta um beco comprido de madeira torta onde o vento vira de frente sem trégua. Quem tenta correr pra cima volta empurrado pra soleira, de olho cheio de areia.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":99,"id":"JJ-100","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":99,"id":"JJ-100","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grande Linha)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-101 — Cinta do Calafate
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Aperta a respiração curta nas costelas e impede fôlego fundo enquanto fica amarrado.
 **Limite:** Não cobre perna nem cabeça; contra domínio de Grau Especial racha depois de poucas investidas.
 **Descrição:** Passa uma faixa dura de energia amaldiçoada em volta do tronco pra evitar que acerto garantido arranque o ar de uma vez. Quem luta de peito aberto agradece.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":100,"id":"JJ-101","name":"Cinta do Calafate","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":100,"id":"JJ-101","name":"Cinta do Calafate","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-102 — Voto da Língua Presa
 `original: sim · categoria: Energia Amaldiçoada / Voto · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** Proíbe falar, gritar ou dar ordem durante a luta inteira; um único som derruba o trato.
 **Limite:** Ruim demais pra comandar bando em convés barulhento ou avisar amigo de emboscada.
 **Descrição:** Voto de silêncio seco que troca cada palavra poupada por densidade bruta na hora de aparar golpe e responder no contra-ataque.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":101,"id":"JJ-102","name":"Voto da Língua Presa","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":101,"id":"JJ-102","name":"Voto da Língua Presa","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-103 — Preço da Noite Clara
 `original: sim · categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -757,14 +757,14 @@
 **Custo:** Nunca mais dorme de verdade, carrega olheira funda e perde paciência fácil no convés.
 **Limite:** Corpo exausto cicatriza devagar fora de combate e sente mais febre comum.
 **Descrição:** Mesmo de olho fechado no beliche, o corpo vira sozinho e apara faca, corda ou passo sorrateiro no escuro. Ninguém pega esse vigia de calças curtas.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":102,"id":"JJ-103","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":102,"id":"JJ-103","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-104 — Sinal de Carvão Curto
 `original: sim · categoria: Técnica Inata · grau: Grau 4 · tier: D · coleção: JUJUTSU_CATALOG`
 **Custo:** Precisa tocar o chão antes pra riscar a marca e aguenta no máximo três sinais acesos.
 **Limite:** Chuva lava o traço; não fere ninguém nem para bota apressada.
 **Descrição:** Rabisca um risquinho discreto de carvão no degrau ou na soleira. Assim que um pé estranho pisa ali, dá um beliscão frio na nuca de quem marcou.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":103,"id":"JJ-104","name":"Sinal de Carvão Curto","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":103,"id":"JJ-104","name":"Sinal de Carvão Curto","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
 
 ## JJ-105 — Praça da Rede Estendida
 `original: sim · categoria: Expansão de Domínio · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
@@ -772,21 +772,21 @@
 **Custo:** Drena fôlego médio pra manter dezenas de panos grossos pendurados no ar.
 **Limite:** Domínio simples e sem golpe garantido; fogo seco ou sabre muito afiado abre corredor.
 **Descrição:** Fecha um pátio de pesca cheio de redes secas e boias balançando acima do joelho. Quem entra girando arma comprida prende o braço na primeira malha.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":104,"id":"JJ-105","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":104,"id":"JJ-105","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grande Linha)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-106 — Quilha de Resguardo
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Obriga a cravar os dois pés em linha, tirando agilidade pros lados.
 **Limite:** Segura menos na parte de trás e cede rápido sob pressão contínua de Grau Especial.
 **Descrição:** Ergue uma cunha estreita de energia amaldiçoada à frente do peito, feita proa cortando onda. O empurrão do domínio inimigo parte ao meio e escorrega pelos ombros.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":105,"id":"JJ-106","name":"Quilha de Resguardo","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":105,"id":"JJ-106","name":"Quilha de Resguardo","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-107 — Tarifa do Sangue Seco
 `original: sim · categoria: Energia Amaldiçoada / Voto · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** Exige abrir corte real na própria pele pra engordar a energia amaldiçoada.
 **Limite:** Passar da conta derruba por perda de sangue muito antes da briga acabar.
 **Descrição:** Cada risco quente no antebraço deixa a carga mais densa e pesada nos dedos. Técnica de quem prefere apostar caro a lutar na defensiva.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":106,"id":"JJ-107","name":"Tarifa do Sangue Seco","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":106,"id":"JJ-107","name":"Tarifa do Sangue Seco","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-108 — Marca da Voz Rouca
 `original: sim · categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -794,14 +794,14 @@
 **Custo:** A garganta trava num chiado rouco que mal alcança o banco da frente na taverna.
 **Limite:** Gritar aviso ou ordem à distância é impossível pro resto da vida.
 **Descrição:** A voz sumiu pra dentro do osso e voltou feita onda grave. Um simples estalo de língua ou assobio baixo sacode vidro, racha taça e empurra gente pra trás.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":107,"id":"JJ-108","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":107,"id":"JJ-108","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-109 — Bafo de Caldeira
 `original: sim · categoria: Técnica Inata · grau: Grau 4 · tier: D · coleção: JUJUTSU_CATALOG`
 **Custo:** Resseca os lábios e tira o fôlego por uns dois segundos depois do sopro.
 **Limite:** Alcance curto de três passos; vento aberto leva o vapor antes de atrapalhar alguém.
 **Descrição:** Solta uma baforada espessa e morna pela boca que embaça luneta, lente de óculos e vidro de lanterna no instante da mira.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":108,"id":"JJ-109","name":"Bafo de Caldeira","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":108,"id":"JJ-109","name":"Bafo de Caldeira","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
 
 ## JJ-110 — Salão do Relógio Atrasado
 `original: sim · categoria: Expansão de Domínio · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
@@ -809,21 +809,21 @@
 **Custo:** Exige manter um batimento firme na ponta do dedo pra que o salão não desmanche.
 **Limite:** Sem acerto garantido; quem fecha os olhos e conta o passo pelo ouvido atravessa a enganação.
 **Descrição:** Fecha uma sala pequena de tábuas estaladas onde cada passo parece chegar meio segundo antes ou depois da hora. A estocada do rival erra o nariz por um fio.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":109,"id":"JJ-110","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":109,"id":"JJ-110","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grande Linha)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-111 — Escora de Verga Baixa
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Amarra um dos braços no apoio de madeira ou pedra e puxa fôlego firme pra manter o arco aberto.
 **Limite:** Não acompanha corrida rápida e racha com facilidade quando um domínio de Grau Especial força a ponta.
 **Descrição:** Firma o cotovelo na amurada ou no batente e levanta um escudo curto anti-domínio largo o bastante pra cobrir quem tá agachado do lado.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":110,"id":"JJ-111","name":"Escora de Verga Baixa","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":110,"id":"JJ-111","name":"Escora de Verga Baixa","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-112 — Jura da Maré Baixa
 `original: sim · categoria: Energia Amaldiçoada / Voto · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** Abre mão da técnica inata inteira sempre que a canela molha em água do mar, rio ou chuva grossa.
 **Limite:** Em convés varrido por onda ou temporal de verão, o usuário vira só braço e osso.
 **Descrição:** Jura feita em doca seca: quanto mais enxuta a tábua debaixo da bota, mais limpa e forte a energia amaldiçoada responde no golpe.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":111,"id":"JJ-112","name":"Jura da Maré Baixa","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":111,"id":"JJ-112","name":"Jura da Maré Baixa","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-113 — Pena do Passo Chumbo
 `original: sim · categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -831,14 +831,14 @@
 **Custo:** Perde arranque e velocidade final; chega sempre por último em fuga ou perseguição.
 **Limite:** Qualquer combate onde seja preciso saltar telhado ou correr atrás de bote castiga o defeito.
 **Descrição:** Quando os dois pés plantam firmes na prancha, nem coice de canhão ou marretada pesada desloca o corpo meio palmo do lugar.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":112,"id":"JJ-113","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":112,"id":"JJ-113","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-114 — Tinta de Arraia
 `original: sim · categoria: Técnica Inata · grau: Grau 4 · tier: D · coleção: JUJUTSU_CATALOG`
 **Custo:** Puxa uma gota pequena de fôlego pra cada mancha aberta e dura pouco em piso seco.
 **Limite:** Areia absorve na hora; só serve pra atrasar perseguição em madeira lisa ou pedra úmida.
 **Descrição:** Espalha um borrão escuro e escorregadio no degrau da escada ou no corrimão do convés. Quem corre atrás sem olhar pros pés escorrega feio e perde o fôlego na quina.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":113,"id":"JJ-114","name":"Tinta de Arraia","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":113,"id":"JJ-114","name":"Tinta de Arraia","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
 
 ## JJ-115 — Estaleiro da Serragem Alta
 `original: sim · categoria: Expansão de Domínio · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
@@ -846,21 +846,21 @@
 **Custo:** Gasta reserva média pra levantar o barracão e enche a própria boca de poeira fina.
 **Limite:** Sem acerto garantido; uma baldeada de água ou rajada forte limpa o ar em dois tempos.
 **Descrição:** Cerca a briga num estaleiro fechado com monte alto de serragem seca nos cantos. Cada pisada forte ou golpe raspado joga nuvem densa que faz o inimigo tossir e errar o tempo.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":114,"id":"JJ-115","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":114,"id":"JJ-115","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grande Linha)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
 
 ## JJ-116 — Argola de Amarra
 `original: sim · categoria: Domínio Simples / Anti-Domínio · grau: Grau 2 · tier: B · coleção: JUJUTSU_CATALOG`
 **Custo:** Protege só o membro enfaixado e cobra concentração firme no punho pra não afrouxar.
 **Limite:** Deixa peito e pernas descobertos e cede rápido se esmagado por domínio de Grau Especial.
 **Descrição:** Encolhe o círculo anti-domínio até virar uma argola apertada em volta do braço armado. Menos proteção pro corpo inteiro, mas libera as pernas pra correr e aparar golpe na corrida.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":115,"id":"JJ-116","name":"Argola de Amarra","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":115,"id":"JJ-116","name":"Argola de Amarra","category":"Domínio Simples / Anti-Domínio","grade":"Grau 2","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"B"} -->
 
 ## JJ-117 — Cláusula do Alvo Único
 `original: sim · categoria: Energia Amaldiçoada / Voto · grau: Grau 1 · tier: A · coleção: JUJUTSU_CATALOG`
 **Custo:** Enquanto o dedo aponta pra um único alvo, o resto do bando inimigo não leva arranhão da energia amaldiçoada.
 **Limite:** Péssimo em emboscada ou luta contra três lados ao mesmo tempo; quebrar o foco encerra o voto na hora.
 **Descrição:** Fecha a reserva inteira sobre uma pessoa só escolhida no meio da confusão. Todo bloqueio e soco direcionado a ela sai pesado demais pra ignorar.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":116,"id":"JJ-117","name":"Cláusula do Alvo Único","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":116,"id":"JJ-117","name":"Cláusula do Alvo Único","category":"Energia Amaldiçoada / Voto","grade":"Grau 1","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"A"} -->
 
 ## JJ-118 — Dívida do Estômago Vazio
 `original: sim · categoria: Restrição Celestial · grau: Grau Especial · tier: S · coleção: JUJUTSU_CATALOG`
@@ -868,14 +868,14 @@
 **Custo:** Vive magro, com dor no estômago e fome constante mesmo depois de limpar duas panelas de ensopado.
 **Limite:** Sem rancho farto a bordo, o corpo fraqueja feio em poucos dias de travessia.
 **Descrição:** Troca a paz do estômago por recuperação muscular curta no calor da briga. Bastam uns poucos segundos fora do alcance pra perna voltar inteira pro próximo salto.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":117,"id":"JJ-118","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":117,"id":"JJ-118","name":"§Nome","category":"Restrição Celestial","grade":"Grau Especial","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"S"} -->
 
 ## JJ-119 — Pisca de Farolete
 `original: sim · categoria: Técnica Inata · grau: Grau 4 · tier: D · coleção: JUJUTSU_CATALOG`
 **Custo:** Arde de leve na palma da mão e perde graça depois de repetido no mesmo oponente.
 **Limite:** Em sol alto quase não incomoda; truque pequeno feito pra briga noturna.
 **Descrição:** Solta um clarão breve e branco entre os dedos que ofusca quem mira de luneta ou bacamarte no escuro do cais.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":118,"id":"JJ-119","name":"Pisca de Farolete","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grand Line)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":118,"id":"JJ-119","name":"Pisca de Farolete","category":"Técnica Inata","grade":"Grau 4","origin":"Original (Grande Linha)","sureHit":"Não","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"D"} -->
 
 ## JJ-120 — Trapiche das Tábuas Podres
 `original: sim · categoria: Expansão de Domínio · grau: Grau 3 · tier: C · coleção: JUJUTSU_CATALOG`
@@ -883,4 +883,4 @@
 **Custo:** Pesa na reserva pra erguer as pranchas podres e exige ficar quieto pra não cair na própria armadilha.
 **Limite:** Domínio simples sem golpe garantido; quem testa o piso com cabo de vassoura ou remo atravessa sem susto.
 **Descrição:** Monta um trapiche velho de madeira molhada cheio de vãos falsos cobertos de lodo. Quem corre sem medir o peso afunda o joelho na tábua oca.
-<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":119,"id":"JJ-120","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grand Line)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->
+<!-- dados: {"_col":"JUJUTSU_CATALOG","_ord":119,"id":"JJ-120","name":"§Nome","category":"Expansão de Domínio","grade":"Grau 3","origin":"Original (Grande Linha)","sureHit":"Sim — Efeito vinculado à barreira","cost":"§Custo","limit":"§Limite","desc":"§Descrição","tier":"C"} -->

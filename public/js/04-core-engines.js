@@ -270,7 +270,7 @@ function toggleAutoTick() {
 /** A missão com todos os campos que a tela mostra, sem mexer na original (missão nova, save antigo). */
 function questView(q) {
   return Object.assign({
-    category: 'Secundária', status: 'ativa', island: state.meta.location || 'East Blue',
+    category: 'Secundária', status: 'ativa', island: state.meta.location || 'Mar do Leste',
     origin: 'Acontecimento orgânico da história', impact: 'Desdobramento ligado ao curso do mundo vivo',
     linkedNpc: '—', linkedItem: '—', linkedFaction: '—', progressLog: []
   }, Object.fromEntries(Object.entries(q).filter(([, v]) => v)));

@@ -1,7 +1,7 @@
 # Códex de Poder: Dojôs da Lâmina Espiritual (Reiatsu e Zanpakutō)
 
 ## Resumo
-- Cultura de dojôs em ilhas de samurai e mosteiros que guiam almas de afogados e mortos do mar, com base na **Grand Line** e no **Novo Mundo**.
+- Cultura de dojôs em ilhas de samurai e mosteiros que guiam almas de afogados e mortos do mar, com base na **Grande Linha** e no **Novo Mundo**.
 - **Reiryoku** é a reserva de poder espiritual guardada na alma; **Reiatsu** é a pressão física exercida quando essa reserva é liberada.
 - O sentido espiritual (**Reikaku**) permite sentir presença e força à distância; em combate intenso, chega a se sobrepor à própria visão.
 - O espadachim canaliza o Reiatsu numa **Zanpakutō**, lâmina forjada a partir de uma **Lâmina Branca de Novato** sem nome que absorve a essência do dono.
@@ -67,7 +67,7 @@ Segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-u
 ## Raridade real
 - **Sensibilidade espiritual:** toda alma possui Reiryoku, mas poucos viventes chegam a perceber ou moldar Reiatsu em combate.
 - **Lâmina com nome:** a maioria dos esgrimistas de porto jamais passa da lâmina selada; ouvir o espírito pede silêncio, disciplina e respeito.
-- **Shikai** marca veteranos de respeito na Grand Line; **Bankai** é raridade histórica — mesmo entre famílias nobres de alta reserva, surge um mestre a cada várias gerações.
+- **Shikai** marca veteranos de respeito na Grande Linha; **Bankai** é raridade histórica — mesmo entre famílias nobres de alta reserva, surge um mestre a cada várias gerações.
 - **Reserva anômala de nascença:** aparece em linhagens antigas ou em misturas raras de origens espirituais (como Hayato Iwata).
 - **Reiatsu elemental natural** (calor ou frio que escapa até sem liberar a lâmina, como em Renya Komatsu) é exceção raríssima.
 - **Atalhos forçados** para materializar o espírito (como o boneco de treino *Tenshintai* de Urahara) matam quem falha em três dias.
@@ -81,34 +81,34 @@ Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripu
 - **Contra Físico (`Ferro Negro`) e Biológico (`Fator Mutante`):** corta carne e aço com eficiência, mas não desliga o gene mutante nem anula peso puro sem esgrima real.
 - **Anulações nomeadas `[adaptação]`:** **Kairouseki e água do mar** não afetam Reiatsu; **Anti-Magia** não corta Reiatsu nem Zanpakutō; **Selo Shinobi** não afeta Reiatsu nem Zanpakutō (ele só sela chakra e maldição).
 
-## Personagens — Grand Line
+## Personagens — Grande Linha
 Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#25-bleach-dojôs-da-lâmina-espiritual) (fora da região-base, só por boato ou evento raro):
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Kengo Shirai | Combatente/Lanceiro | Reiatsu (est. 3) | B | Grand Line | Ama brigar; esconde a força real para lutar mais. |
-| Makoto Sano | Combatente/Arqueiro | Reiatsu (est. 3, arco) | B | Grand Line | Último de uma linhagem de arqueiros espirituais. |
-| Saki Murata | Médico/Curandeiro | Reiatsu (est. 3) | B | Grand Line | Cura recusando que o ferimento tenha acontecido. |
-| Sayuri Kanzaki | Combatente/Espadachim | Reiatsu (est. 4, gelo) | A | Grand Line | Espadachim de lâmina de gelo, nobre por adoção. |
-| Riku Narita | Combatente/Espadachim | Reiatsu (est. 4) | A | Grand Line | Lâmina de serpente; veio das ruas. |
-| Renya Komatsu | Capitão/Espadachim | Reiatsu (est. 4, gelo) | S | Grand Line | O capitão mais jovem; dragão de gelo. |
-| Reika Mochizuki | Vigia/Infiltrador | Reiatsu (est. 4) | S | Grand Line | A mais rápida; vive disfarçada de gato. |
+| Kengo Shirai | Combatente/Lanceiro | Reiatsu (est. 3) | B | Grande Linha | Ama brigar; esconde a força real para lutar mais. |
+| Makoto Sano | Combatente/Arqueiro | Reiatsu (est. 3, arco) | B | Grande Linha | Último de uma linhagem de arqueiros espirituais. |
+| Saki Murata | Médico/Curandeiro | Reiatsu (est. 3) | B | Grande Linha | Cura recusando que o ferimento tenha acontecido. |
+| Sayuri Kanzaki | Combatente/Espadachim | Reiatsu (est. 4, gelo) | A | Grande Linha | Espadachim de lâmina de gelo, nobre por adoção. |
+| Riku Narita | Combatente/Espadachim | Reiatsu (est. 4) | A | Grande Linha | Lâmina de serpente; veio das ruas. |
+| Renya Komatsu | Capitão/Espadachim | Reiatsu (est. 4, gelo) | S | Grande Linha | O capitão mais jovem; dragão de gelo. |
+| Reika Mochizuki | Vigia/Infiltrador | Reiatsu (est. 4) | S | Grande Linha | A mais rápida; vive disfarçada de gato. |
 
-## Personagens — Novo Mundo, East Blue e Inferno
-Mestres de topo e figuras fora da Grand Line:
+## Personagens — Novo Mundo, Mar do Leste e Inferno
+Mestres de topo e figuras fora da Grande Linha:
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
 | Masaki Fujii | Capitão/Espadachim | Reiatsu (est. 5) | SS | Novo Mundo | Nobre frio de lâmina feita de mil pétalas. |
 | Raizo Hori | Capitão/Brutamontes | Reiatsu (est. 5) | SS | Novo Mundo | Vive pela luta; se segura para ela durar. |
-| Yoichi Kanno | Inventor/Cientista | Reiatsu (est. 5) | SS | East Blue (escondido) | Gênio exilado com loja de quinquilharias; nunca diz tudo. |
+| Yoichi Kanno | Inventor/Cientista | Reiatsu (est. 5) | SS | Mar do Leste (escondido) | Gênio exilado com loja de quinquilharias; nunca diz tudo. |
 | Hayato Iwata | Combatente/Espadachim | Reiatsu (est. 5) | SS | Novo Mundo | Protetor teimoso com poder misturado de várias linhagens. |
 | Sadao Ueda | Especialista/Estrategista | Reiatsu (est. 5, ilusão) | SSS | Inferno (selado) | Traidor brilhante, preso nas profundezas, mas que ainda mexe peças. |
 
 ## Síntese cultural, costumes e zonas — Dojôs da Lâmina Espiritual
-Dos cais enevoados do East Blue às muralhas brancas da Grand Line e do Novo Mundo, os dojôs da lâmina cuidam tanto da esgrima quanto da despedida dos afogados. O respeito começa na maneira de amarrar a faixa da katana, lavar as mãos antes de atravessar o portão de madeira e baixar a voz perto das lanternas de papel branco que marcam funerais de marinheiro.
+Dos cais enevoados do Mar do Leste às muralhas brancas da Grande Linha e do Novo Mundo, os dojôs da lâmina cuidam tanto da esgrima quanto da despedida dos afogados. O respeito começa na maneira de amarrar a faixa da katana, lavar as mãos antes de atravessar o portão de madeira e baixar a voz perto das lanternas de papel branco que marcam funerais de marinheiro.
 
-Nas vestes do dia a dia aparecem quimonos pretos ou cinzentos presos por faixa larga, haoris brancos reservados a mestres de divisão, sandálias de palha seca nos pátios secos e mantos grossos de viagem nas travessias geladas do North Blue. A mesa serve caldos claros de alga com gengibre, arroz branco recém-cozido, peixe grelhado no sal grosso, bolinhos simples de arroz macio e chá verde servido sem pressa.
+Nas vestes do dia a dia aparecem quimonos pretos ou cinzentos presos por faixa larga, haoris brancos reservados a mestres de divisão, sandálias de palha seca nos pátios secos e mantos grossos de viagem nas travessias geladas do Mar do Norte. A mesa serve caldos claros de alga com gengibre, arroz branco recém-cozido, peixe grelhado no sal grosso, bolinhos simples de arroz macio e chá verde servido sem pressa.
 
 As sete subculturas mantêm equilíbrio delicado entre as Treze Divisões costeiras, os bairros humildes de Rukongai, os arcos claros da ordem Quincy, as dunas brancas onde erram os portadores de máscara e os cais independentes de Oficina dos Pertences Velhos, vigiando três zonas perigosas: as Dunas de Las Noches, a Garganta Entre Mares e os Portões do Inferno das Almas. Na regra do mundo, **Reiatsu** toca o imaterial — fere maldições e corpos Logia — e o **Selo Shinobi** nunca sela Reiatsu nem Zanpakutō.
 

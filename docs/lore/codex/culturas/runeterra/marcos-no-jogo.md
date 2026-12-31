@@ -19,7 +19,7 @@ Todos os marcos abaixo usam `{ilha}`, `{1}` e `{2}` e respeitam as regras de `do
 [mestre] **Assistir 2:** Da gávea dá para medir exatamente o alcance das chamas azuis antes de traçar o próximo rumo.
 
 ## RUN-MAR-a-queda-de-helia-e-a-nevoa-negra — A Queda de Helia e a Névoa Negra
-`cultura: Runeterra (League of Legends) · região: Grand Line · figuras: RUN-CAM-viego, RUN-CAM-lucian · coleção: RUNETERRA_MARCOS`
+`cultura: Runeterra (League of Legends) · região: Grande Linha · figuras: RUN-CAM-viego, RUN-CAM-lucian · coleção: RUNETERRA_MARCOS`
 [mestre] **Boato:** Pescadores de {ilha} comentam que a neblina gelada parou sobre os arrecifes mesmo com sol forte e vento de terra.
 [mestre] **Sinal:** Um sino de bronze ecoa sob a espuma em {ilha}; {1} arrasta o montante pálido entre ruínas molhadas enquanto {2} carrega duas pistolas de pedra clara.
 [mestre] **Fim padrão 1:** A bruma leva um trecho podre do ancoradouro de {ilha} antes de recuar; {2} arrasta os vivos para longe das pedras úmidas.
@@ -51,7 +51,7 @@ Todos os marcos abaixo usam `{ilha}`, `{1}` e `{2}` e respeitam as regras de `do
 [mestre] **Assistir 2:** De longe fica claro que cada tremor no cais antecede uma lufada fria subindo da água parada.
 
 ## RUN-MAR-o-retorno-do-disco-solar — O Retorno do Disco Solar
-`cultura: Runeterra (League of Legends) · região: Grand Line · figuras: RUN-CAM-azir, RUN-CAM-xerath · coleção: RUNETERRA_MARCOS`
+`cultura: Runeterra (League of Legends) · região: Grande Linha · figuras: RUN-CAM-azir, RUN-CAM-xerath · coleção: RUNETERRA_MARCOS`
 [mestre] **Boato:** Dizem que a areia seca de {ilha} faísca dourada toda manhã como se o fundo da praia guardasse bronze antigo.
 [mestre] **Sinal:** Um estalo seco levanta coluna de pó sobre o cais de {ilha}; {1} ergue o cajado dourado no alto da escada enquanto {2} racha o ar em faíscas elétricas azuis.
 [mestre] **Fim padrão 1:** Metade do arco dourado permanece de pé em {ilha}, partindo os mercadores locais entre orgulho antigo e medo de imposto novo.
@@ -83,7 +83,7 @@ Todos os marcos abaixo usam `{ilha}`, `{1}` e `{2}` e respeitam as regras de `do
 [mestre] **Assistir 2:** De longe dá para ver que cada golpe na rocha abre eco que espanta até gaivota de alto-mar.
 
 ## RUN-MAR-a-revolta-dos-magos-em-demacia — A Revolta dos Magos em Demacia
-`cultura: Runeterra (League of Legends) · região: West Blue · figuras: RUN-CAM-sylas, RUN-CAM-garen · coleção: RUNETERRA_MARCOS`
+`cultura: Runeterra (League of Legends) · região: Mar do Oeste · figuras: RUN-CAM-sylas, RUN-CAM-garen · coleção: RUNETERRA_MARCOS`
 [mestre] **Boato:** Carroceiros de {ilha} sussurram que elos de pedra branca quebrados apareceram escondidos dentro de sacos de aveia no armazém.
 [mestre] **Sinal:** Lanças fecham a entrada da praça de {ilha} ao entardecer; {1} gira as correntes nos pulsos enquanto {2} alinha os escudos da vanguarda azul e prata.
 [mestre] **Fim padrão 1:** As portas de {ilha} reabrem em clima seco, e cada vizinho mede o tom da fala quando vê um guarda passar.
@@ -99,7 +99,7 @@ Todos os marcos abaixo usam `{ilha}`, `{1}` e `{2}` e respeitam as regras de `do
 [mestre] **Assistir 2:** De cima se nota como a pedra branca suga as centelhas até estalar e cuspir luz de volta.
 
 ## RUN-MAR-o-massacre-e-a-virada-de-ionia — O Massacre e a Virada de Ionia
-`cultura: Runeterra (League of Legends) · região: Grand Line · figuras: RUN-CAM-irelia, RUN-CAM-swain · coleção: RUNETERRA_MARCOS`
+`cultura: Runeterra (League of Legends) · região: Grande Linha · figuras: RUN-CAM-irelia, RUN-CAM-swain · coleção: RUNETERRA_MARCOS`
 [mestre] **Boato:** Barqueiros de {ilha} avisam que galeões de casco escuro rodeiam o canal estreito esperando a névoa esconder as velas.
 [mestre] **Sinal:** Tambores de alerta acordam os bairros de {ilha} ainda no escuro; {1} faz seis lâminas douradas girarem no pátio enquanto {2} vigia da amurada cercado de corvos.
 [mestre] **Fim padrão 1:** As defesas de {ilha} seguram a investida a custo alto, deixando marcas de machado nos pilares do trapiche.
@@ -115,7 +115,7 @@ Todos os marcos abaixo usam `{ilha}`, `{1}` e `{2}` e respeitam as regras de `do
 [mestre] **Assistir 2:** Pela direção da revoada de corvos dá para saber qual ponta do cais cede primeiro na madrugada.
 
 ## RUN-MAR-a-quebra-do-cais-de-gangplank — A Quebra do Cais de Gangplank
-`cultura: Runeterra (League of Legends) · região: East Blue · figuras: RUN-CAM-miss-fortune, RUN-CAM-gangplank · coleção: RUNETERRA_MARCOS`
+`cultura: Runeterra (League of Legends) · região: Mar do Leste · figuras: RUN-CAM-miss-fortune, RUN-CAM-gangplank · coleção: RUNETERRA_MARCOS`
 [mestre] **Boato:** Todas as tavernas de {ilha} fazem aposta em barril de rum sobre quem manda na doca depois da próxima maré viva.
 [mestre] **Sinal:** Pólvora fresca cobre o vento do quebra-mar de {ilha}; {1} firma as duas pistolas ornamentadas enquanto {2} risca um fósforo perto de uma fila de barris.
 [mestre] **Fim padrão 1:** Fogo e fumaça cobram metade das pranchas de {ilha}, porém uma nova capitã assume as chaves do cais.
@@ -131,7 +131,7 @@ Todos os marcos abaixo usam `{ilha}`, `{1}` e `{2}` e respeitam as regras de `do
 [mestre] **Assistir 2:** De longe já dá para contar quais armazéns continuam de pé antes de escolher onde atracar depois.
 
 ## RUN-MAR-o-dia-do-progresso-e-o-rasgo-de-zaun — O Dia do Progresso e o Rasgo de Zaun
-`cultura: Runeterra (League of Legends) · região: West Blue · figuras: RUN-CAM-jayce, RUN-CAM-ekko · coleção: RUNETERRA_MARCOS`
+`cultura: Runeterra (League of Legends) · região: Mar do Oeste · figuras: RUN-CAM-jayce, RUN-CAM-ekko · coleção: RUNETERRA_MARCOS`
 [mestre] **Boato:** A passarela metálica sobre {ilha} range sempre que as oficinas de baixo soltam vapor verde junto com o apito da tarde.
 [mestre] **Sinal:** Fumaça azulada e gás verde se misturam sobre {ilha}; {1} testa uma alavanca no palanque enquanto {2} risca símbolos de alerta com giz numa tubulação velha.
 [mestre] **Fim padrão 1:** Parte alta e galerias baixas fecham trégua curta só para manter o fluxo de carga em {ilha} funcionando.
@@ -147,7 +147,7 @@ Todos os marcos abaixo usam `{ilha}`, `{1}` e `{2}` e respeitam as regras de `do
 [mestre] **Assistir 2:** Dá para ver qual junta vaza primeiro quando as luzes do canal piscam em sequência.
 
 ## RUN-MAR-a-alianca-das-tres-irmas-do-gelo — A Aliança das Três Marcas da Tundra do Gelo
-`cultura: Runeterra (League of Legends) · região: North Blue · figuras: RUN-CAM-ashe, RUN-CAM-sejuani · coleção: RUNETERRA_MARCOS`
+`cultura: Runeterra (League of Legends) · região: Mar do Norte · figuras: RUN-CAM-ashe, RUN-CAM-sejuani · coleção: RUNETERRA_MARCOS`
 [mestre] **Boato:** Pilotos do norte juram que três bandeiras diferentes negociam trégua em {ilha} antes que o gelo feche a boca da baía.
 [mestre] **Sinal:** Vento cortante agita estandartes rivais na encosta de {ilha}; {1} reparte pão quente sobre uma caixa enquanto {2} segura o mangual ao lado do javali gigante.
 [mestre] **Fim padrão 1:** As chefes selam acordo seco o bastante para atravessar a nevasca em {ilha} sem saquear os depósitos.
@@ -179,7 +179,7 @@ Todos os marcos abaixo usam `{ilha}`, `{1}` e `{2}` e respeitam as regras de `do
 [mestre] **Assistir 2:** De fora da fila dá para medir qual trilha continua segura quando a cerração cobre os degraus.
 
 ## RUN-MAR-a-muralha-de-jade-em-alerta — A Comporta de Cipó e Pedra em Alerta
-`cultura: Runeterra (League of Legends) · região: South Blue · figuras: RUN-CAM-qiyana, RUN-CAM-neeko · coleção: RUNETERRA_MARCOS`
+`cultura: Runeterra (League of Legends) · região: Mar do Sul · figuras: RUN-CAM-qiyana, RUN-CAM-neeko · coleção: RUNETERRA_MARCOS`
 [mestre] **Boato:** Mateiros de {ilha} dizem que a cerca verde apareceu com galhos podados pelo lado de dentro sem nenhuma pegada no barro.
 [mestre] **Sinal:** Patrulhas trancam as passagens de pedra verde em {ilha}; {1} gira o grande aro laminado no pátio enquanto {2} espreita entre samambaias mudando de rosto.
 [mestre] **Fim padrão 1:** As comportas de {ilha} tornam a fechar por mais uma estação, porém o boato da fuga corre por outros cais.
@@ -195,7 +195,7 @@ Todos os marcos abaixo usam `{ilha}`, `{1}` e `{2}` e respeitam as regras de `do
 [mestre] **Assistir 2:** Pela calma repentina dos bichos, dá para perceber exatamente quando um disfarce atravessa o trecho.
 
 ## RUN-MAR-a-festa-dos-portais-de-bandopolis — A Festa dos Portais de Bandópolis
-`cultura: Runeterra (League of Legends) · região: Grand Line · figuras: RUN-CAM-norra, RUN-CAM-lulu · coleção: RUNETERRA_MARCOS`
+`cultura: Runeterra (League of Legends) · região: Grande Linha · figuras: RUN-CAM-norra, RUN-CAM-lulu · coleção: RUNETERRA_MARCOS`
 [mestre] **Boato:** Feirantes de {ilha} juram que um arco torto cuspiu bules cheios, sapatos sem par e flores roxas no meio da praça.
 [mestre] **Sinal:** Moradores correm atrás de chapéus que voam em {ilha}; {1} segura a chaleira do cajado tentando achar a chave certa enquanto {2} ri solta ao lado da fada brilhante.
 [mestre] **Fim padrão 1:** O vão dourado encolhe depois de muita correria e um susto pequeno nos depósitos de tecido de {ilha}.

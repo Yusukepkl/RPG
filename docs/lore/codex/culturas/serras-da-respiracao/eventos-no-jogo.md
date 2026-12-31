@@ -7,7 +7,7 @@
 [mestre] **Escolha B 4:** Metade da safra sai a tempo, pela metade do preço da safra.
 [mestre] **Escolha C 1:** Molhar o telhado do lado com a bomba do navio
 [mestre] **Escolha C 4:** O fogo morre de tédio. Alguém traz pêssego assado sem querer, e é o melhor da festa.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":36,"id":"EVC-037","culture":6,"scope":"local","title":"A aposta da fornada","regions":["South Blue"],"figures":["NPC-005"],"t":{"sinal":"§Sinal","a":["Entrar na fila dos baldes","Telha quente escolhe a cabeça","ferida","§Escolha A 4",2,["paz"]],"b":["Salvar os pêssegos e cobrar frete","O dono do pomar está olhando","","§Escolha B 4",-1,["paga"]],"c":["§Escolha C 1","O navio fica sem água de beber","comida","§Escolha C 4",1]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":36,"id":"EVC-037","culture":6,"scope":"local","title":"A aposta da fornada","regions":["Mar do Sul"],"figures":["NPC-005"],"t":{"sinal":"§Sinal","a":["Entrar na fila dos baldes","Telha quente escolhe a cabeça","ferida","§Escolha A 4",2,["paz"]],"b":["Salvar os pêssegos e cobrar frete","O dono do pomar está olhando","","§Escolha B 4",-1,["paga"]],"c":["§Escolha C 1","O navio fica sem água de beber","comida","§Escolha C 4",1]}} -->
 
 ## EVC-038 — Flores roxas antes do escuro
 `cultura: Serras da Respiração (Demon Slayer) · coleção: CULTURE_EVENTS`
@@ -15,7 +15,7 @@
 [mestre] **Escolha A 4:** O menino vem com os braços cheios de flor. O que vinha atrás dele cheira as flores e não passa.
 [mestre] **Escolha B 4:** Deixam um vão do tamanho dele. Ele chega correndo, e fecham.
 [mestre] **Escolha C 4:** Ela paga com a aliança e corre. O capitão fica com a aliança na mão por muito tempo.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":37,"id":"EVC-038","culture":6,"scope":"local","title":"Flores roxas antes do escuro","regions":["South Blue"],"figures":[],"t":{"sinal":"§Sinal","a":["Subir a trilha com tochas","Alguma coisa desce quando o sol desce","ferida","§Escolha A 4",2],"b":["Levantar a cerca com os carpinteiros","O menino ainda está do lado de lá","dia","§Escolha B 4",1,["paz"]],"c":["Vender lanternas à mãe","Ela não vai pechinchar","","§Escolha C 4",-2,["paga"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":37,"id":"EVC-038","culture":6,"scope":"local","title":"Flores roxas antes do escuro","regions":["Mar do Sul"],"figures":[],"t":{"sinal":"§Sinal","a":["Subir a trilha com tochas","Alguma coisa desce quando o sol desce","ferida","§Escolha A 4",2],"b":["Levantar a cerca com os carpinteiros","O menino ainda está do lado de lá","dia","§Escolha B 4",1,["paz"]],"c":["Vender lanternas à mãe","Ela não vai pechinchar","","§Escolha C 4",-2,["paga"]]}} -->
 
 ## EVC-039 — O telhado da viúva
 `cultura: Serras da Respiração (Demon Slayer) · coleção: CULTURE_EVENTS`
@@ -23,7 +23,7 @@
 [mestre] **Escolha A 4:** O juro foi inventado duas vezes. O porrete sai, e {1} pede desculpa antes e depois.
 [mestre] **Escolha B 4:** O navio cheira a pêssego por uma semana. A viúva manda o bando sentar e comer.
 [mestre] **Escolha C 4:** {1} não grita. Pergunta se o bando dorme bem, e parece querer saber.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":38,"id":"EVC-039","culture":6,"scope":"local","title":"O telhado da viúva","regions":["South Blue"],"figures":["CAN-TANJIRO-KAMADO"],"t":{"sinal":"§Sinal","a":["Conferir os recibos junto com ele","Conta errada irrita quem errou","ferida","§Escolha A 4",2,["paz"]],"b":["Comprar a safra para ela pagar","Fruta madura não espera porto","moedas","§Escolha B 4",1],"c":["Ajudar o cobrador a medir o pomar","O rapaz do telhado tem bom faro","nome","§Escolha C 4",-2,["paga"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":38,"id":"EVC-039","culture":6,"scope":"local","title":"O telhado da viúva","regions":["Mar do Sul"],"figures":["CAN-TANJIRO-KAMADO"],"t":{"sinal":"§Sinal","a":["Conferir os recibos junto com ele","Conta errada irrita quem errou","ferida","§Escolha A 4",2,["paz"]],"b":["Comprar a safra para ela pagar","Fruta madura não espera porto","moedas","§Escolha B 4",1],"c":["Ajudar o cobrador a medir o pomar","O rapaz do telhado tem bom faro","nome","§Escolha C 4",-2,["paga"]]}} -->
 
 ## EVC-040 — Tosse roxa
 `cultura: Serras da Respiração (Demon Slayer) · coleção: CULTURE_EVENTS`
@@ -31,7 +31,7 @@
 [mestre] **Escolha A 4:** {1} dá ao bando uma colher amarga antes e outra depois. Na terceira vila, já tem criança pedindo doce.
 [mestre] **Escolha B 4:** As casas ficam em paz. {1} agradece, sorrindo, e o bando não sabe se foi bronca.
 [mestre] **Escolha C 4:** O pano não serve para nada, e o bando sabia.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":39,"id":"EVC-040","culture":6,"scope":"regional","title":"Tosse roxa","regions":["Grand Line"],"figures":["CAN-SHINOBU-KOCHO"],"t":{"sinal":"§Sinal","a":["Levar as caixas pelo canal","O ar do canal arranha","ferida","§Escolha A 4",2,["paz"]],"b":["Espantar quem saqueia as casas vazias","O remédio vai esperar por isso","casco","§Escolha B 4",1],"c":["Vender pano molhado na fila","A fila está doente, não surda","","§Escolha C 4",-2,["paga"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":39,"id":"EVC-040","culture":6,"scope":"regional","title":"Tosse roxa","regions":["Grande Linha"],"figures":["CAN-SHINOBU-KOCHO"],"t":{"sinal":"§Sinal","a":["Levar as caixas pelo canal","O ar do canal arranha","ferida","§Escolha A 4",2,["paz"]],"b":["Espantar quem saqueia as casas vazias","O remédio vai esperar por isso","casco","§Escolha B 4",1],"c":["Vender pano molhado na fila","A fila está doente, não surda","","§Escolha C 4",-2,["paga"]]}} -->
 
 ## EVC-041 — O braseiro apagado
 `cultura: Serras da Respiração (Demon Slayer) · coleção: CULTURE_EVENTS`
@@ -48,14 +48,14 @@
 [mestre] **Escolha B 1:** Propor aos piratas que se sentem e comam
 [mestre] **Escolha B 4:** O bando paga cinco tigelas. No meio da segunda, um deles pergunta a receita.
 [mestre] **Escolha C 4:** {1} para de comer. O silêncio é a pior parte.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":41,"id":"EVC-042","culture":6,"scope":"raro","title":"Delicioso","regions":["East Blue"],"figures":["CAN-KYOJURO-RENGOKU"],"t":{"sinal":"§Sinal","a":["Levar os fregueses para fora","Uma cadeira sempre voa","ferida","§Escolha A 4",2],"b":["§Escolha B 1","Eles querem dinheiro, não sopa","moedas","§Escolha B 4",1],"c":["Ficar com a parte dos piratas","O homem da capa ouve bem","nome","§Escolha C 4",-2]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":41,"id":"EVC-042","culture":6,"scope":"raro","title":"Delicioso","regions":["Mar do Leste"],"figures":["CAN-KYOJURO-RENGOKU"],"t":{"sinal":"§Sinal","a":["Levar os fregueses para fora","Uma cadeira sempre voa","ferida","§Escolha A 4",2],"b":["§Escolha B 1","Eles querem dinheiro, não sopa","moedas","§Escolha B 4",1],"c":["Ficar com a parte dos piratas","O homem da capa ouve bem","nome","§Escolha C 4",-2]}} -->
 
 ## EVC-085 — Florada da Cerca Roxa
 `cultura: Serras da Respiração (Demon Slayer) · coleção: CULTURE_EVENTS`
 [mestre] **Sinal:** A cerca floriu toda na mesma noite, e a vila cheira a roxo. Abelhas trabalham sem olhar para ninguém. {1} cutuca a terra seca do canteiro do cais e balança a cabeça.
 [mestre] **Escolha A 4:** O cheiro acompanha o bando até a noite. {1} pendura um ramo na proa, contra o que anda no escuro.
 [mestre] **Escolha B 4:** O bando pede um galho. {1} manda escolher, e a escolha leva uma hora.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":84,"id":"EVC-085","culture":6,"scope":"festa","title":"Florada da Cerca Roxa","regions":["South Blue"],"figures":["PESSOA-FATIMA-BEZERRA"],"t":{"sinal":"§Sinal","a":["Carregar adubo da serra","É adubo","dia","§Escolha A 4",1],"b":["Beber chá de flor na varanda","Galho não se arranca sem pedir","","§Escolha B 4",1,["alegria"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":84,"id":"EVC-085","culture":6,"scope":"festa","title":"Florada da Cerca Roxa","regions":["Mar do Sul"],"figures":["PESSOA-FATIMA-BEZERRA"],"t":{"sinal":"§Sinal","a":["Carregar adubo da serra","É adubo","dia","§Escolha A 4",1],"b":["Beber chá de flor na varanda","Galho não se arranca sem pedir","","§Escolha B 4",1,["alegria"]]}} -->
 
 ## EVC-086 — Colheita do Pêssego de Ouro
 `cultura: Serras da Respiração (Demon Slayer) · coleção: CULTURE_EVENTS`
@@ -63,10 +63,10 @@
 [mestre] **Escolha A 4:** Tábua do navio, prego da vila. {1} nem desceu. Joga dois pêssegos na cabeça do bando, em agradecimento.
 [mestre] **Escolha B 2:** Caroço não vai no fogo, e de noite não se assobia
 [mestre] **Escolha B 4:** Ninguém sabe quantos o bando virou, nem quantos comeu.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":85,"id":"EVC-086","culture":6,"scope":"festa","title":"Colheita do Pêssego de Ouro","regions":["South Blue"],"figures":["PESSOA-EURICO-ROCHA"],"t":{"sinal":"§Sinal","a":["Pregar os degraus que faltam","Com ele em cima","casco","§Escolha A 4",1],"b":["Virar pêssego na esteira","§Escolha B 2","","§Escolha B 4",1,["alegria"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":85,"id":"EVC-086","culture":6,"scope":"festa","title":"Colheita do Pêssego de Ouro","regions":["Mar do Sul"],"figures":["PESSOA-EURICO-ROCHA"],"t":{"sinal":"§Sinal","a":["Pregar os degraus que faltam","Com ele em cima","casco","§Escolha A 4",1],"b":["Virar pêssego na esteira","§Escolha B 2","","§Escolha B 4",1,["alegria"]]}} -->
 
 ## SER-EV-01 — Pêssego Seco na Subida
-`cultura: Serras da Respiração (Demon Slayer) · região: South Blue · tipo: encontro · figuras: SER-ORG-04 · coleção: SERRAS_EVENTOS`
+`cultura: Serras da Respiração (Demon Slayer) · região: Mar do Sul · tipo: encontro · figuras: SER-ORG-04 · coleção: SERRAS_EVENTOS`
 [mestre] **Sinal:** Sob o vento fresco de {ilha}, {1} arruma bandejas de pêssego seco ao sol convidando forasteiros para provar.
 [mestre] **Escolha A 1:** Comprar um pacote justo e elogiar o aroma
 [mestre] **Escolha A 4:** A gentileza rende fruto extra e boa conversa sobre o caminho.
@@ -76,7 +76,7 @@
 [mestre] **Escolha C 4:** A banca fecha calma sem querer negócio apressado.
 
 ## SER-EV-02 — Chá e Ervas na Varanda
-`cultura: Serras da Respiração (Demon Slayer) · região: Grand Line · tipo: encontro · figuras: SER-CAN-tamayo · coleção: SERRAS_EVENTOS`
+`cultura: Serras da Respiração (Demon Slayer) · região: Grande Linha · tipo: encontro · figuras: SER-CAN-tamayo · coleção: SERRAS_EVENTOS`
 [mestre] **Sinal:** O jardim tranquilo de {ilha} cheira a folhas frescas enquanto {1} observa pacientes com olhar calmo e cuidadoso.
 [mestre] **Escolha A 1:** Falar baixo e oferecer ajuda para carregar baldes
 [mestre] **Escolha A 4:** O gesto silencioso rende frasco útil de antídoto leve.
@@ -86,7 +86,7 @@
 [mestre] **Escolha C 4:** A cortesia firme aponta a saída sem levantar a voz.
 
 ## SER-EV-03 — Risos e Bolinhos na Rua
-`cultura: Serras da Respiração (Demon Slayer) · região: Grand Line · tipo: encontro · figuras: SER-CAN-mitsuri-kanroji · coleção: SERRAS_EVENTOS`
+`cultura: Serras da Respiração (Demon Slayer) · região: Grande Linha · tipo: encontro · figuras: SER-CAN-mitsuri-kanroji · coleção: SERRAS_EVENTOS`
 [mestre] **Sinal:** Sentada num banco simples em {ilha}, {1} experimenta uma torre inteira de bolinhos doces elogiando o cozinheiro.
 [mestre] **Escolha A 1:** Dividir mais uma bandeja e elogiar a alegria do lugar
 [mestre] **Escolha A 4:** O papo animado traz ótimo humor e aviso gentil sobre rondas.
@@ -96,7 +96,7 @@
 [mestre] **Escolha C 4:** O sorriso some rápido deixando o cozinheiro bravo.
 
 ## SER-EV-04 — Treino Duro ao Amanhecer
-`cultura: Serras da Respiração (Demon Slayer) · região: South Blue · tipo: encontro · figuras: SER-CAN-sabito · coleção: SERRAS_EVENTOS`
+`cultura: Serras da Respiração (Demon Slayer) · região: Mar do Sul · tipo: encontro · figuras: SER-CAN-sabito · coleção: SERRAS_EVENTOS`
 [mestre] **Sinal:** Ainda com neblina fina em {ilha}, {1} repete cortes firmes contra o vento ajustando a máscara clara.
 [mestre] **Escolha A 1:** Assistir calado respeitando o ritmo da respiração
 [mestre] **Escolha A 4:** Ao terminar, o respeito rende um conselho preciso sobre postura.
@@ -116,7 +116,7 @@
 [mestre] **Escolha C 4:** O piso gira brusco ferindo o joelho na queda.
 
 ## SER-EV-06 — Lama Traiçoeira no Pântano
-`cultura: Serras da Respiração (Demon Slayer) · região: Grand Line · tipo: zona_perigosa · figuras: SER-ORG-19 · coleção: SERRAS_EVENTOS`
+`cultura: Serras da Respiração (Demon Slayer) · região: Grande Linha · tipo: zona_perigosa · figuras: SER-ORG-19 · coleção: SERRAS_EVENTOS`
 [mestre] **Sinal:** Poças paradas borbulham quietas perto de {ilha} enquanto {1} alerta para manter lanternas baixas.
 [mestre] **Escolha A 1:** Avançar só por pedras firmes esperando a luz subir
 [mestre] **Escolha A 4:** Todos cruzam limpos antes da sombra despertar.
@@ -126,7 +126,7 @@
 [mestre] **Escolha C 4:** A bota afunda gelada atrasando o grupo inteiro.
 
 ## SER-EV-07 — Pólen Escuro na Caverna
-`cultura: Serras da Respiração (Demon Slayer) · região: South Blue · tipo: zona_perigosa · figuras: SER-ORG-13 · coleção: SERRAS_EVENTOS`
+`cultura: Serras da Respiração (Demon Slayer) · região: Mar do Sul · tipo: zona_perigosa · figuras: SER-ORG-13 · coleção: SERRAS_EVENTOS`
 [mestre] **Sinal:** Poeira lilás desce calma na entrada de {ilha}, e {1} molha panos de rosto antes da descida.
 [mestre] **Escolha A 1:** Amarrar o pano úmido e colher só flores abertas
 [mestre] **Escolha A 4:** A amostra sai limpa rendendo gratidão na enfermaria.
@@ -146,7 +146,7 @@
 [mestre] **Escolha C 4:** A bronca vem seca e o portão bate na cara.
 
 ## SER-EV-09 — Bigorna Fria no Meio da Névoa
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · região: South Blue · tipo: crise · figuras: SER-ORG-03 · coleção: SERRAS_EVENTOS`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · região: Mar do Sul · tipo: crise · figuras: SER-ORG-03 · coleção: SERRAS_EVENTOS`
 [mestre] **Sinal:** A água do tanque de têmpera em {ilha} cria crosta fina de gelo sem vento frio, e {1} bate na barra sem arrancar uma única faísca. Enxofre azedo invade a oficina enquanto aprendizes empilham baldes de cinza seca junto à soleira.
 [mestre] **Escolha A 1:** Alimentar o fole com toras de resina até o braseiro retomar calor
 [mestre] **Escolha A 4:** A fumaça arde no peito e pesa nos ombros, mas o aço volta vivo à bigorna e a oficina agradece sem esquecer.
@@ -156,7 +156,7 @@
 [mestre] **Escolha C 4:** Sobram lascas tortas no saco e portas fechadas quando o bando volta a pedir conserto no porto.
 
 ## SER-EV-10 — Chá Quente no Cais de Barco Chato
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · região: South Blue · tipo: festa · figuras: SER-ORG-14 · coleção: SERRAS_EVENTOS`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · região: Mar do Sul · tipo: festa · figuras: SER-ORG-14 · coleção: SERRAS_EVENTOS`
 [mestre] **Sinal:** Bandeiras de retalho estalam sobre as barcas em {ilha}, e {1} enche cuias de chá de raiz enquanto a fila de remadores aposta quem esvazia a tigela sem tossir.
 [mestre] **Escolha A 1:** Entrar na roda de fôlego e beber junto com os patrões de chata
 [mestre] **Escolha A 4:** O gosto amargo queima a língua e dá riso frouxo, rendendo boas conversas sobre maré e atalho seco.
@@ -166,7 +166,7 @@
 [mestre] **Escolha C 4:** Entra prata no bolso e sobra cara fechada no cais inteiro, deixando a despedida mais fria que a água.
 
 ## SER-EV-11 — Vagão Lacrado na Balança Velha
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · região: Grand Line · tipo: crise · figuras: SER-ORG-17 · coleção: SERRAS_EVENTOS`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · região: Grande Linha · tipo: crise · figuras: SER-ORG-17 · coleção: SERRAS_EVENTOS`
 [mestre] **Sinal:** Um vagão parado no desvio de {ilha} mina gotas mornas pela fresta de ferro, e {1} segura a chave pesada longe do trinco escutando uma pancada devagar lá dentro.
 [mestre] **Escolha A 1:** Erguer a veneziana do alto com gancho longo para deixar entrar vento fresco
 [mestre] **Escolha A 4:** Poeira ardida fecha a garganta por um instante, mas o vão expõe carga clandestina antes do cair da noite.
@@ -176,7 +176,7 @@
 [mestre] **Escolha C 4:** O estrondo espalha pânico no pátio vazio e puxa bronca seca da chefia ferroviária em cima da gente.
 
 ## SER-EV-12 — Corda Arrebentada no Coreto Vermelho
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · região: Grand Line · tipo: festa · figuras: SER-ORG-18 · coleção: SERRAS_EVENTOS`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · região: Grande Linha · tipo: festa · figuras: SER-ORG-18 · coleção: SERRAS_EVENTOS`
 [mestre] **Sinal:** Lanternas de papel giram sobre a praça cheia em {ilha}, e {1} estanca no meio da moda com uma corda estalada nos dedos enquanto um freguês alterado sobe o tablado atrás do alaúde.
 [mestre] **Escolha A 1:** Conduzir o freguês pelo ombro e pagar copo de água fria fora da roda
 [mestre] **Escolha A 4:** Um esbarrão deixa o cotovelo roxo, mas a praça aplaude mansa e chega recado baixo sobre rondas na saída do cais.
@@ -196,7 +196,7 @@
 [mestre] **Escolha C 4:** Uma nuvem acre rasga a garganta na hora e a boticária fecha o saco em silêncio absoluto.
 
 ## SER-EV-14 — Barrica Torta na Encosta Roxa
-`original: sim · cultura: Serras da Respiração (Demon Slayer) · região: South Blue · tipo: encontro · figuras: SER-ORG-10 · coleção: SERRAS_EVENTOS`
+`original: sim · cultura: Serras da Respiração (Demon Slayer) · região: Mar do Sul · tipo: encontro · figuras: SER-ORG-10 · coleção: SERRAS_EVENTOS`
 [mestre] **Sinal:** Uma carreta estreita empaca no cascalho úmido de {ilha}, e {1} trava o joelho na roda traseira segurando barricas de extrato perfumado antes que rolem ribanceira abaixo.
 [mestre] **Escolha A 1:** Calçar o aro com prancha velha e empurrar até a parte plana da estrada
 [mestre] **Escolha A 4:** A lama sobe até a canela e pesa no ombro, rendendo trouxinha de folhas secas para espantar inseto e praga da noite.

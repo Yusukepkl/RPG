@@ -1,7 +1,7 @@
 # Códex de Poder: Clãs de Selos & Névoa Costeira (Chakra e Ninjutsu)
 
 ## Resumo
-- Cultura nascida em arquipélagos de névoa e vilas escondidas do **North Blue**, com presença na **Grand Line** e no **Novo Mundo**.
+- Cultura nascida em arquipélagos de névoa e vilas escondidas do **Mar do Norte**, com presença na **Grande Linha** e no **Novo Mundo**.
 - **Chakra** nasce da mistura de energia física (células) e espiritual (mente), correndo por canais internos até pontos chamados **tenketsu**.
 - `[adaptação]` Origem nativa deste oceano, sem linhagens de fora do mundo; clãs costeiros moldaram a prática antiga para mar, espionagem e combate.
 - Guiado por **selos de mão**, o chakra varia por **Transformação de Forma** e **Transformação de Natureza** (Fogo, Vento, Raio, Terra, Água, Yin e Yang).
@@ -53,7 +53,7 @@ A progressão segue os **5 estágios** do [guia das 12 culturas](/docs/lore/code
 | **1** | Desperto | Sente e gira o chakra; treina Folha, Escalada e **Passo nas Águas**; clones simples e substituição. | Meses de academia ou clã; controle vale mais que volume para não cair exausto. |
 | **2** | Treinado | Revela afinidade no **Papel de Indução** e domina o primeiro elemento; selos fluidos e técnicas de escola. | Anos de prática repetida até a afinidade natural ficar confiável em combate. |
 | **3** | Veterano | Domina **dois elementos** (padrão jōnin), técnica de assinatura ou abre os primeiros Portões Internos. | Anos de missões reais de mar e emboscada; segundo elemento custa bem mais esforço. |
-| **4** | Mestre | Selamento avançado (`Fūinjutsu`), Forma + Natureza, vários elementos, genjutsu alto ou Portões 6º–7º. | Longos anos de disciplina e sobrevivência na Grand Line. |
+| **4** | Mestre | Selamento avançado (`Fūinjutsu`), Forma + Natureza, vários elementos, genjutsu alto ou Portões 6º–7º. | Longos anos de disciplina e sobrevivência na Grande Linha. |
 | **5** | Lendário *(topo)* | **Modo Sábio (Senjutsu)**, selamentos de grande escala, várias naturezas fundidas ou 8º Portão / linhagem no auge. | Décadas de treino (vinte anos para os oito portões) ou talento e reserva raros no Novo Mundo. |
 
 `[adaptação]` **Ritmo na narração:** sem salto de anos; dominar elemento, selo ou Modo Sábio exige muitos dias de prática e falhas em cena; esgotar chakra derruba em exaustão severa e Portões abertos deixam fraturas de vários dias.
@@ -77,21 +77,21 @@ Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripu
 - **Senjutsu (`Natureza + Vital` `[adaptação]`):** atravessa defesas que anulam ninjutsu comum; contra maldições, ainda depende de selamento ou aliado de Espírito.
 - **Outras anulações `[adaptação]`:** **água do mar e Kairouseki não desligam chakra** (shinobis correm sobre o mar); **Anti-Magia** corta apenas Mana, não chakra.
 
-## Personagens — North Blue e Grand Line
+## Personagens — Mar do Norte e Grande Linha
 Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#22-naruto-clãs-de-selos--névoa-costeira) (fora da região-base, só por boato ou evento raro):
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Taro Kinoshita | Combatente/Lutador | Chakra (est. 1) | E | North Blue | Aprendiz barulhento de uma vila de selos. |
-| Fumio Nakano | Especialista/Professor | Chakra (est. 2) | D | North Blue | Professor de academia que protege os órfãos da vila. |
-| Hanae Tanabe | Vigia/Infiltrador | Chakra (est. 2, gelo) | C | North Blue | Fiel a um único mestre; agulhas e espelhos de gelo. |
-| Genji Sakuma | Combatente/Espadachim | Chakra (est. 3, água) | B | North Blue | Espadachim desertor da névoa, mercenário caro. |
-| Yumi Morita | Combatente/Lutador | Chakra (est. 3) | B | Grand Line | Herdeira tímida de um clã de olhos que veem o chakra. |
-| Koji Hayakawa | Combatente/Lutador | Chakra (est. 3, só corpo) | B | Grand Line | Não molda chakra; vence por treino e portões do corpo. |
-| Renzo Shimada | Especialista/Estrategista | Chakra (est. 3, sombras) | B | Grand Line | Estrategista preguiçoso que prende inimigos na sombra. |
-| Seiji Okada | Capitão/Estrategista | Chakra (est. 4, raio) | S | Grand Line | Mestre de equipe que copia técnicas alheias. |
-| Takeshi Oshiro | Combatente/Lutador | Chakra (est. 4) | S | Grand Line | Lutador de corpo puro, rival eterno de Seiji Okada. |
-| Nabil Darwish | Capitão/Combatente | Chakra (est. 4, areia) | S | Grand Line | Líder de uma ilha de deserto que controla a areia. |
+| Taro Kinoshita | Combatente/Lutador | Chakra (est. 1) | E | Mar do Norte | Aprendiz barulhento de uma vila de selos. |
+| Fumio Nakano | Especialista/Professor | Chakra (est. 2) | D | Mar do Norte | Professor de academia que protege os órfãos da vila. |
+| Hanae Tanabe | Vigia/Infiltrador | Chakra (est. 2, gelo) | C | Mar do Norte | Fiel a um único mestre; agulhas e espelhos de gelo. |
+| Genji Sakuma | Combatente/Espadachim | Chakra (est. 3, água) | B | Mar do Norte | Espadachim desertor da névoa, mercenário caro. |
+| Yumi Morita | Combatente/Lutador | Chakra (est. 3) | B | Grande Linha | Herdeira tímida de um clã de olhos que veem o chakra. |
+| Koji Hayakawa | Combatente/Lutador | Chakra (est. 3, só corpo) | B | Grande Linha | Não molda chakra; vence por treino e portões do corpo. |
+| Renzo Shimada | Especialista/Estrategista | Chakra (est. 3, sombras) | B | Grande Linha | Estrategista preguiçoso que prende inimigos na sombra. |
+| Seiji Okada | Capitão/Estrategista | Chakra (est. 4, raio) | S | Grande Linha | Mestre de equipe que copia técnicas alheias. |
+| Takeshi Oshiro | Combatente/Lutador | Chakra (est. 4) | S | Grande Linha | Lutador de corpo puro, rival eterno de Seiji Okada. |
+| Nabil Darwish | Capitão/Combatente | Chakra (est. 4, areia) | S | Grande Linha | Líder de uma ilha de deserto que controla a areia. |
 
 ## Personagens — Novo Mundo
 Figuras de topo dos clãs de selos, restritas ao Novo Mundo (fora dele, apenas por evento raro com motivo próprio):
@@ -106,7 +106,7 @@ Figuras de topo dos clãs de selos, restritas ao Novo Mundo (fora dele, apenas p
 | Yuto Akiyama | Capitão/Lutador | Chakra (est. 5, sábio) | SSS | Novo Mundo | Herói de uma vila com uma fera selada dentro de si. |
 
 ## Síntese cultural, costumes e zonas — Clãs de Selos
-Nos arquipélagos de névoa do North Blue e nas rotas secretas da Grand Line, a vida dos Clãs de Selos gira em torno de papel impermeável, pincel fino e juramentos de portão. O idioma mistura termos de navegação costeira com códigos curtos para vento, sombra e tinta: uma saudação com dois dedos erguidos indica passagem pacífica, enquanto um laço vermelho na porta avisa sobre quarentena de selo.
+Nos arquipélagos de névoa do Mar do Norte e nas rotas secretas da Grande Linha, a vida dos Clãs de Selos gira em torno de papel impermeável, pincel fino e juramentos de portão. O idioma mistura termos de navegação costeira com códigos curtos para vento, sombra e tinta: uma saudação com dois dedos erguidos indica passagem pacífica, enquanto um laço vermelho na porta avisa sobre quarentena de selo.
 
 O vestuário prioriza silêncio e proteção contra umidade: coletes escuros cheios de bolsos planos para pergaminhos, sandálias leves de sola flexível, protetores de testa metálicos amarrados com pano grosso e capas cinzentas que somem na bruma. À mesa, a comida é simples e quente para suportar o frio do norte: caldo de missô com algas e ovos cozidos, bolinhos de arroz envolvidos em alga seca, chá verde forte e castanhas assadas para vigílias longas.
 

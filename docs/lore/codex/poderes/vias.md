@@ -739,7 +739,7 @@
 
 ## COR-VIA-navegacao-de-nuvens — Leitura de Barômetro e Alísio
 `original: sim · sistema: haki · cultura: Corsários (One Piece) · raridade: comum · coleção: CORSARIOS_VIAS`
-**Resumo:** Olho treinado em ponteiro de barômetro, desenho de nuvem baixa e no Log Pose para cortar rota curta e despistar guarda-costas.
+**Resumo:** Olho treinado em ponteiro de barômetro, desenho de nuvem baixa e no Ponteiro de Rota para cortar rota curta e despistar guarda-costas.
 **Limite:** Não ganha tapa em beco apertado; se a caixa de vidro quebrar no tombo, fica igual a qualquer tripulante.
 **Quem usa:** Lúcia Ribeiro e práticos de estaleiros de canal.
 **Fonte:** criação do jogo

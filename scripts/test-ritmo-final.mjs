@@ -318,7 +318,7 @@ t('RF-24 quem se oferece viu o capitão agir, e só uma vez; quem procura acha a
 t('RF-25 o antagonista só vai atrás de quem mexeu com ele; esquecido, a rival fica com o cofre', () => {
   const play = (stir) => run(boot({ crew: '[]' }), `${ARC1}
     ticks(2); T.tx(() => { UVP_ARC1.meetRival(); }); const home = a1().antagonist.islandCode; if (${stir}) UVP_ARC1.dealWithAntagonist('povo');
-    H.go(ALL_ISLANDS.find(i => i.sea === 'East Blue' && i.code !== home && !i.rumorOnly).code); const n = ticks(12); const soon = a1().antagonist.islandCode === home;
+    H.go(ALL_ISLANDS.find(i => i.sea === 'Mar do Leste' && i.code !== home && !i.rumorOnly).code); const n = ticks(12); const soon = a1().antagonist.islandCode === home;
     H.days(2); n.push(...tick()); const came = a1().antagonist.islandCode === state.islandCode; H.days(9); n.push(...tick()); const m = a1().milestones.antagonista;
     return { soon, came, how: m && m.how, holder: a1().antagonist.holder === state.rivalCrew.captainName, notes: n.filter(x => /cofre/.test(x)) };`);
   const stirred = play(true); const calm = play(false);
@@ -391,7 +391,7 @@ t('RF-31 perder o duelo custa só a ferida e honra; correr dele pesa contra', ()
 
 t('RF-32 luta por assento: o dono mora numa ilha, a cena oferece, e vencer mexe no assento', () => {
   const r = run(boot(), `const LW = UVP_LIVING_WORLD; const F = UVP_COMBAT_RESOLVER; LW.ensure(); const found = []; const names = {};
-    ALL_ISLANDS.filter(i => ['Novo Mundo', 'Grand Line'].includes(regionOfPlace(i))).forEach(i => { H.go(i.code); const s = LW.seatHere(); if (s) { found.push(i.code); names[s.name] = i.code; } });
+    ALL_ISLANDS.filter(i => ['Novo Mundo', 'Grande Linha'].includes(regionOfPlace(i))).forEach(i => { H.go(i.code); const s = LW.seatHere(); if (s) { found.push(i.code); names[s.name] = i.code; } });
     const yk = state.yonkou.find(y => /Viana/.test(y.name)); H.go(names['Hortênsia Viana'] || found[0]); const here = LW.seatHere(); T.tx(() => { state.injuries = []; });
     advanceScene('Olhar o porto', 'Rui Maré olha.', { silentRender: true }); const opt = state.currentScene.options.find(o => o.engineAction && o.engineAction.type === 'seat_challenge');
     advanceScene('Desafiar', 'Rui Maré vai.', { silentRender: true, engineAction: { type: 'seat_challenge' } }); const cs = state.currentScene.combatState; const id = cs.defenderId; const rank = state.npcs.find(n => n.id === id).rank;
@@ -503,7 +503,7 @@ await phone('RF-N09 09-duelo: o duelo com o capitão rival abre a luta só dos d
 SCENE, (r) => assert.ok(r.on && r.text.length > 20));
 
 await phone('RF-N10 10-assento: quem encontra o dono de um assento em casa pode desafiar', `${DEBT}
-  const code = ALL_ISLANDS.filter(i => ['Novo Mundo', 'Grand Line'].includes(regionOfPlace(i))).map(i => i.code).find(c => { H.go(c); return UVP_LIVING_WORLD.seatHere(); }); H.go(code); const label = await offer('seat_challenge', 8); show('jogar'); await until(() => { const b = [...document.querySelectorAll('[data-opt]')].find(x => x.textContent.includes(label)); if (b) b.id = 'foto'; return b; }); return label;`,
+  const code = ALL_ISLANDS.filter(i => ['Novo Mundo', 'Grande Linha'].includes(regionOfPlace(i))).map(i => i.code).find(c => { H.go(c); return UVP_LIVING_WORLD.seatHere(); }); H.go(code); const label = await offer('seat_challenge', 8); show('jogar'); await until(() => { const b = [...document.querySelectorAll('[data-opt]')].find(x => x.textContent.includes(label)); if (b) b.id = 'foto'; return b; }); return label;`,
 "document.getElementById('foto')", (r) => assert.match(r, /^Desafiar /));
 
 // FIM DOS TESTES

@@ -1,7 +1,7 @@
 # Códex de Poder: Ilhas-Templo de Disciplina & Ki (Ki)
 
 ## Resumo
-- Cultura de ilhas-templo de eremitas e torneios marciais que atraem marinheiros, caçadores e piratas (**East Blue**, **Grand Line**, **Ilhas do Céu** e **Novo Mundo**).
+- Cultura de ilhas-templo de eremitas e torneios marciais que atraem marinheiros, caçadores e piratas (**Mar do Leste**, **Grande Linha**, **Ilhas do Céu** e **Novo Mundo**).
 - **Ki** é a energia interior presente em todo ser vivo, composta por três pilares: **Genki** (vigor), **Yūki** (coragem) e **Shōki** (mente serena).
 - Artistas marciais sentem o ki à distância, reforçam o corpo, voam, disparam rajadas e feixes carregados e erguem barreiras de aura.
 - Controlar o ki importa tanto quanto acumulá-lo: elevar demais sem equilíbrio gera desgaste rápido e denuncia a posição a quilômetros.
@@ -53,7 +53,7 @@ Segue os **5 estágios** do [guia das 12 culturas](/docs/lore/codex/mundo/doze-u
 |---|---|---|---|
 | **1** | Desperto | Sentir ki próximo e disparar rajada curta da palma. | Meses de condicionamento duro e meditação em ilha-templo. |
 | **2** | Treinado | Voo curto, supressão básica e feixe carregado inicial. | Anos de treino com peso e sparring sob mestre eremita. |
-| **3** | Veterano | Disco cortante, explosão de aura e leitura fina em combate. | Anos de torneios e duelos reais na Grand Line. |
+| **3** | Veterano | Disco cortante, explosão de aura e leitura fina em combate. | Anos de torneios e duelos reais na Grande Linha. |
 | **4** | Mestre | **Multiplicação do punho**, imagem residual refinada e controle econômico. | Longos anos sob grandes mestres e provações no limite do corpo. |
 | **5** | Lendário *(topo)* | **Esfera coletiva**, feixes extremos e controle quase instantâneo de aura. | Vida inteira dedicada às artes marciais; reservado ao topo do Novo Mundo. |
 
@@ -75,18 +75,18 @@ Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripu
 - **Contra Biológico (`Fator Mutante`) e Físico (`Ferro Negro`):** decide na força, velocidade e guarda de aura; disco cortante supera armaduras pesadas se acertar limpo.
 - **Anulações nomeadas `[adaptação]`:** **Kairouseki** e **Anti-Magia** não cortam Ki; **Selo Shinobi** não afeta Ki (ele só sela chakra e maldição).
 
-## Personagens — East Blue e Grand Line
+## Personagens — Mar do Leste e Grande Linha
 Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#28-dragon-ball-ilhas-templo-de-disciplina--ki) (fora da região-base, só por boato ou evento raro):
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Gervásio Balbino | Civil (lutador de palco) | — | — | East Blue | Campeão de torneio famoso que nunca enfrentou ninguém forte. |
-| Lídia Mesquita | Civil (Inventora) | — | — | East Blue | Gênia de engenhocas de uma família rica. |
-| Ramiro Freitas | Combatente/Lutador | Ki (est. 2) | C | East Blue | Ex-bandido do deserto; luta bem, perde na hora errada. |
-| Débora Balbino | Combatente/Lutador | Ki (est. 2) | C | East Blue | Filha do campeão; justiceira de cidade. |
-| Sabino Calixto | Especialista/Mestre | Ki (est. 5) | S | East Blue (aposentado) | Eremita velho numa ilhota; só luta se o mundo pedir. |
-| Tito Gandra | Combatente/Lutador | Ki (est. 4) | A | Grand Line | Monge baixinho e leal, cheio de truques. |
-| Aldo Seixas | Combatente/Lutador | Ki (est. 4) | A | Grand Line | Disciplina rígida e terceiro olho. |
+| Gervásio Balbino | Civil (lutador de palco) | — | — | Mar do Leste | Campeão de torneio famoso que nunca enfrentou ninguém forte. |
+| Lídia Mesquita | Civil (Inventora) | — | — | Mar do Leste | Gênia de engenhocas de uma família rica. |
+| Ramiro Freitas | Combatente/Lutador | Ki (est. 2) | C | Mar do Leste | Ex-bandido do deserto; luta bem, perde na hora errada. |
+| Débora Balbino | Combatente/Lutador | Ki (est. 2) | C | Mar do Leste | Filha do campeão; justiceira de cidade. |
+| Sabino Calixto | Especialista/Mestre | Ki (est. 5) | S | Mar do Leste (aposentado) | Eremita velho numa ilhota; só luta se o mundo pedir. |
+| Tito Gandra | Combatente/Lutador | Ki (est. 4) | A | Grande Linha | Monge baixinho e leal, cheio de truques. |
+| Aldo Seixas | Combatente/Lutador | Ki (est. 4) | A | Grande Linha | Disciplina rígida e terceiro olho. |
 
 ## Personagens — Ilhas do Céu e Novo Mundo
 Mestres de topo nas regiões mais altas do mapa:

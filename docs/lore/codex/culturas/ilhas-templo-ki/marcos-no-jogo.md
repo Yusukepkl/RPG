@@ -1,7 +1,7 @@
 # Marcos no jogo: Ilhas-Templo de Ki (Dragon Ball)
 
 ## MARCO-7-1 — O sino que ninguém tocou
-`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: East Blue · coleção: CULTURE_MILESTONES`
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Mar do Leste · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** O torneio do sino vai lotar {ilha}. O campeão prometeu tocar o sino com um soco, sem encostar.
 [mestre] **Sinal:** {1} acena para a multidão e olha o sino como quem deve dinheiro a ele. {4} montou uma barraca de cápsulas ao lado. {2} repara que dois ajudantes carregam o cofre para o lado errado.
 [mestre] **Fim padrão 1:** No soco do campeão de {ilha}, o sino toca. Foi o cofre, caindo do telhado em cima dele com dois ladrões. {2} e {3} descem logo atrás, e {1} agradece os aplausos.
@@ -11,10 +11,10 @@
 [mestre] **Atrapalhar 4:** O padeiro cai na chave do gigante. O gigante pede desculpa antes.
 [mestre] **Lucrar 3:** O campeão compra doze e pede para dizer que foram vinte.
 [mestre] **Assistir 2:** É ridículo e é ótimo. O bando sai rouco.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":36,"key":"7-1","culture":7,"n":1,"title":"O sino que ninguém tocou","region":"East Blue","figures":["CAN-MR-SATAN","CAN-VIDEL","CAN-YAMCHA","CAN-BULMA"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["paz"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:3"]],"ajudar":["Vigiar o cofre com a filha do campeão","Os ladrões também treinaram","ferida","§Ajudar 4"],"atrapalhar":["Trocar a chave das lutas por dinheiro","Apostador perde o bom humor primeiro","nome","§Atrapalhar 4","paga"],"lucrar":["Vender espetinho na arquibancada","Torcida com fome não espera troco","§Lucrar 3"],"assistir":["Gritar o nome do campeão com a multidão","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":36,"key":"7-1","culture":7,"n":1,"title":"O sino que ninguém tocou","region":"Mar do Leste","figures":["CAN-MR-SATAN","CAN-VIDEL","CAN-YAMCHA","CAN-BULMA"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["paz"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:3"]],"ajudar":["Vigiar o cofre com a filha do campeão","Os ladrões também treinaram","ferida","§Ajudar 4"],"atrapalhar":["Trocar a chave das lutas por dinheiro","Apostador perde o bom humor primeiro","nome","§Atrapalhar 4","paga"],"lucrar":["Vender espetinho na arquibancada","Torcida com fome não espera troco","§Lucrar 3"],"assistir":["Gritar o nome do campeão com a multidão","§Assistir 2"]}} -->
 
 ## MARCO-7-2 — O pedágio de ferro
-`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Um forte que boia parou na entrada de {ilha} e cobra pedágio em máquina. Já levou até moedor de café.
 [mestre] **Sinal:** O forte tem fita vermelha em cada canhão e um funil no convés, por onde some o que cobram. {1} conta as rodas dentadas do casco. {2} conta os homens que parecem não querer estar ali. São a maioria.
 [mestre] **Se o anterior mudou 1:** O dinheiro do torneio pagou barco para os templos.
@@ -27,7 +27,7 @@
 [mestre] **Atrapalhar 4:** O inventor paga e elogia a rosca do parafuso por tempo demais.
 [mestre] **Lucrar 3:** Um relógio, meia bicicleta e uma máquina que ninguém sabe para que serve e que apita.
 [mestre] **Assistir 2:** A mulher da frente paga com um moinho. O funil engasga.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":37,"key":"7-2","culture":7,"n":2,"title":"O pedágio de ferro","region":"Grand Line","figures":["CAN-KURIRIN","CAN-TENSHINHAN"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["paz"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:conquista:5","people:fac-mn:2"]],"ajudar":["§Ajudar 1","Canhão distraído ainda atira","casco","§Ajudar 4"],"atrapalhar":["Vender peça ao forte","Peça boa vira canhão bom","nome","§Atrapalhar 4","paga"],"lucrar":["Pescar sucata em volta do forte","Sucata com dono","§Lucrar 3"],"assistir":["Fazer fila no pedágio e ver no que dá","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":37,"key":"7-2","culture":7,"n":2,"title":"O pedágio de ferro","region":"Grande Linha","figures":["CAN-KURIRIN","CAN-TENSHINHAN"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["paz"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:conquista:5","people:fac-mn:2"]],"ajudar":["§Ajudar 1","Canhão distraído ainda atira","casco","§Ajudar 4"],"atrapalhar":["Vender peça ao forte","Peça boa vira canhão bom","nome","§Atrapalhar 4","paga"],"lucrar":["Pescar sucata em volta do forte","Sucata com dono","§Lucrar 3"],"assistir":["Fazer fila no pedágio e ver no que dá","§Assistir 2"]}} -->
 
 ## MARCO-7-3 — A torre sem sino
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Ilhas do Céu · coleção: CULTURE_MILESTONES`
@@ -94,7 +94,7 @@
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":41,"key":"7-6","culture":7,"n":6,"title":"O dia em que o mar prendeu o ar","region":"Novo Mundo","figures":["CAN-GOKU","CAN-VEGETA","CAN-MR-SATAN","CAN-PICCOLO"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["paz"]],"melhor":["§Fim melhor 1",["paz"]],"pior":["§Fim pior 1",["shock:ataque:9","ferido:CAN-PICCOLO"]],"ajudar":["Dar a mão e respirar com todo mundo","Dá um cansaço que não é do corpo","dia","§Ajudar 4"],"atrapalhar":["Espalhar que é golpe dos templos","O mar não lê panfleto","nome","§Atrapalhar 4","paga"],"lucrar":["Vender lugar no morro mais alto","Do morro se vê quem ficou embaixo","§Lucrar 3"],"assistir":["Subir no mastro e olhar o fundo do mar","§Assistir 2"]}} -->
 
 ## TKI-MAR-01 — A Entrega de Leite da Ilha Kame
-`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: East Blue · figuras: TKI-CAN-yajirobe, TKI-ORG-02 · coleção: KI_MARCOS`
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Mar do Leste · figuras: TKI-CAN-yajirobe, TKI-ORG-02 · coleção: KI_MARCOS`
 [mestre] **Boato:** Contam que pescadores de {ilha} apostaram um barril inteiro se os novos aprendizes conseguem subir a trilha sem quebrar garrafa.
 [mestre] **Sinal:** Caixas pesadas alinham-se na areia de {ilha}; {1} resmunga comendo arroz enquanto {2} amarra alças nos cascos.
 [mestre] **Fim padrão 1:** Os alunos entregam metade intacta em {ilha} e riem juntos tomando sopa quente.
@@ -110,7 +110,7 @@
 [mestre] **Assistir 2:** Dá para ver que até treino bobo molda base firme.
 
 ## TKI-MAR-02 — A Feira de Cápsulas da Capital
-`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Grand Line · figuras: TKI-CAN-androide-18, TKI-ORG-12 · coleção: KI_MARCOS`
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Grande Linha · figuras: TKI-CAN-androide-18, TKI-ORG-12 · coleção: KI_MARCOS`
 [mestre] **Boato:** Mercadores anunciaram amostra aberta de novos propulsores leves no cais de {ilha}.
 [mestre] **Sinal:** Tendas claras ocupam o píer de {ilha}; {1} cruza os braços avaliando preços enquanto {2} testa o motor.
 [mestre] **Fim padrão 1:** Os técnicos vendem metade das peças em {ilha} encerrando o dia sem briga.
@@ -126,7 +126,7 @@
 [mestre] **Assistir 2:** Mostra como engenho civil ajuda tanto quanto força pura.
 
 ## TKI-MAR-03 — O Replantio do Arquipélago Verde
-`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Grand Line · figuras: TKI-CAN-dende, TKI-ORG-17 · coleção: KI_MARCOS`
+`cultura: Ilhas-Templo de Ki (Dragon Ball) · região: Grande Linha · figuras: TKI-CAN-dende, TKI-ORG-17 · coleção: KI_MARCOS`
 [mestre] **Boato:** Viajantes trazem notícia de que as vilas de {ilha} convocaram mutirão para plantar brotos jovens.
 [mestre] **Sinal:** Cestos cheios de mudas aguardam na praia de {ilha}; {1} abençoa a terra úmida enquanto {2} abre covas certas.
 [mestre] **Fim padrão 1:** Metade do campo brota firme em {ilha} apesar da chuva passageira.

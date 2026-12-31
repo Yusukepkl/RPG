@@ -19,12 +19,12 @@ function linha(texto, rotulo) {
 
 export function normalizarRegiao(bruto) {
   const s = String(bruto || '').trim();
-  if (!s) return { regiao: 'East Blue', neutra: true, original: '' };
+  if (!s) return { regiao: 'Mar do Leste', neutra: true, original: '' };
   if (/^Portal do Inferno/i.test(s)) return { regiao: 'Portal do Inferno', neutra: false, original: s };
   if (/^Cratera da Areia Roxa$/i.test(s) || /^O Vazio$/i.test(s)) return { regiao: 'Novo Mundo', neutra: false, original: s, mapeada: s };
   const direta = REGIOES.find(r => s.startsWith(r));
   if (direta) return { regiao: direta, neutra: false, original: s };
-  return { regiao: 'East Blue', neutra: true, original: s };
+  return { regiao: 'Mar do Leste', neutra: true, original: s };
 }
 
 function limparIlha(bruto) {

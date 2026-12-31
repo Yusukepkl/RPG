@@ -25,7 +25,7 @@ test('voice block carries every rule, beat and region line', () => {
   const block = buildNarratorVoiceBlock();
   for (const rule of NARRATOR_VOICE_RULES) assert.ok(block.includes(rule));
   for (const beat of BEATS_FROM_DIRECTOR) assert.ok(block.includes(`- ${beat}:`));
-  assert.ok(block.includes('East Blue'));
+  assert.ok(block.includes('Mar do Leste'));
   assert.ok(block.includes('Novo Mundo'));
 });
 

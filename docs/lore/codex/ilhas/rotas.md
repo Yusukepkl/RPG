@@ -2,7 +2,7 @@
 
 ## ROTA-01 — LOC-001 (Sal-Frio) → LOC-012 (Cascos Mortos)
 `coleção: DB.routes`
-<!-- dados: {"_col":"DB.routes","_ord":0,"from":"LOC-001 (Sal-Frio)","to":"LOC-012 (Cascos Mortos)","travelTime":"3 dias","difficulty":"Baixa (East Blue)","cargo":"Peças navais usadas e sal"} -->
+<!-- dados: {"_col":"DB.routes","_ord":0,"from":"LOC-001 (Sal-Frio)","to":"LOC-012 (Cascos Mortos)","travelTime":"3 dias","difficulty":"Baixa (Mar do Leste)","cargo":"Peças navais usadas e sal"} -->
 
 ## ROTA-02 — LOC-001 (Sal-Frio) → LOC-002 (Porto de Cobre)
 `coleção: DB.routes`

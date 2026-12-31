@@ -3,7 +3,7 @@
 ## Resumo
 - Seis grandes marcos em ordem que conduzem o choque entre alquimistas livres, o Estado e os homúnculos pelo mar.
 - Inspiram-se nas grandes viradas de Fullmetal Alchemist adaptadas a ilhas mineiras, estaleiros, minas de vapor e o Inferno.
-- Evoluem da fraude na mina do South Blue até a revelação do grande círculo sob os mares do Novo Mundo.
+- Evoluem da fraude na mina do Mar do Sul até a revelação do grande círculo sob os mares do Novo Mundo.
 - Cruzam diretamente com a **Marinha**, a **Polícia Secreta do Governo**, os **Reinos de Grimórios** e os **Guardiões da Cinza** (Ferro Negro).
 - Todo marco traz sinais prévios (boato, manchete e detalhe de porto) para o capitão escolher se entra ou segue viagem.
 - Sem trilho: sem a tripulação, o desfecho padrão roda e transforma preços de metal, oficinas do Estado e segurança naval.
@@ -13,17 +13,17 @@
 - Blocos de até 300 palavras prontos para consulta rápida da IA narradora em campanha.
 
 ## Marco 1 — A greve da Mina do Vapor Vermelho
-**Região:** South Blue (Mina do Vapor Vermelho e Porto das Próteses de Latão) · **Faixa de rank:** D–B (com os irmãos Elric de passagem na sua região-base) · **Envolvidos:** **Natan Vilela** (A), **Pietro Vilela** (A), **Elaine Ferraz** (civil), mineiros locais e um oficial corrupto da **Divisão do Estado** apoiado por fiscais da **Marinha**.
+**Região:** Mar do Sul (Mina do Vapor Vermelho e Porto das Próteses de Latão) · **Faixa de rank:** D–B (com os irmãos Elric de passagem na sua região-base) · **Envolvidos:** **Natan Vilela** (A), **Pietro Vilela** (A), **Elaine Ferraz** (civil), mineiros locais e um oficial corrupto da **Divisão do Estado** apoiado por fiscais da **Marinha**.
 **Antes no mundo:** Início da campanha; o oficial estatal cobra impostos ilegais em cima do minério de ferro e fecha o cais para barcos livres.
-**Sinais antes:** *Boato:* mineiros dizem que o salário virou recibo sem valor na taverna. *Manchete:* "OFICIAL DE ALQUIMIA EXPULSO DE MINA NO SOUTH BLUE". *No porto:* vagões de minério ficam parados nos trilhos cobertos de ferrugem.
+**Sinais antes:** *Boato:* mineiros dizem que o salário virou recibo sem valor na taverna. *Manchete:* "OFICIAL DE ALQUIMIA EXPULSO DE MINA NO MAR DO SUL". *No porto:* vagões de minério ficam parados nos trilhos cobertos de ferrugem.
 **Sem o capitão:** Edward expõe a falsificação da escritura na frente dos mineiros com um truque de transmutação; o oficial cai preso pela própria Marinha e a mina passa às mãos da cooperativa local.
-**Outros 2 desfechos:** (1) A cooperativa toma a mina à força antes da Marinha chegar, rompendo com o Estado no South Blue; (2) o oficial foge levando o livro-caixa e vende as dívidas a um cartel.
+**Outros 2 desfechos:** (1) A cooperativa toma a mina à força antes da Marinha chegar, rompendo com o Estado no Mar do Sul; (2) o oficial foge levando o livro-caixa e vende as dívidas a um cartel.
 **Entradas e preços:** *Ajudar:* proteger o comitê dos mineiros, pagando atrito com fiscais navais. *Atrapalhar:* escoltar o oficial corrupto, ganhando ouro sujo e boicote de próteses. *Lucrar:* comprar minério barato durante a parada, perdendo prestígio. *Assistir:* esperar a mina reabrir.
-**O que muda depois:** O South Blue ganha oferta estável de metal; Edward e Pietro Vilela ganham fama entre trabalhadores livres.
+**O que muda depois:** O Mar do Sul ganha oferta estável de metal; Edward e Pietro Vilela ganham fama entre trabalhadores livres.
 
 ## Marco 2 — O dossiê do investigador honesto
-**Região:** Grand Line — Paraíso (porto administrativo da Divisão do Estado) · **Faixa de rank:** B–S · **Envolvidos:** **Júlio Caldas** (C, investigador), **Rui Breda** (S), **Elisa Marques** (A), **Alcino Alencar** (A) e agentes encobertos da **Polícia Secreta do Governo**.
-**Antes no mundo:** Marco 1 concluído; ao cruzar registros de oficinas do South Blue e da Grand Line, Hughes descobre um padrão suspeito de túneis sob cinco portos industriais.
+**Região:** Grande Linha — Paraíso (porto administrativo da Divisão do Estado) · **Faixa de rank:** B–S · **Envolvidos:** **Júlio Caldas** (C, investigador), **Rui Breda** (S), **Elisa Marques** (A), **Alcino Alencar** (A) e agentes encobertos da **Polícia Secreta do Governo**.
+**Antes no mundo:** Marco 1 concluído; ao cruzar registros de oficinas do Mar do Sul e da Grande Linha, Hughes descobre um padrão suspeito de túneis sob cinco portos industriais.
 **Sinais antes:** *Boato:* dizem que um oficial falante anda trancado no arquivo há três noites seguidas. *Manchete:* "INVESTIGADOR DO ESTADO SOME APÓS DENÚNCIA DE DESVIO". *No porto:* guardas queimam mapas de esgoto em tonéis perto da doca militar.
 **Sem o capitão:** Hughes consegue enviar metade do mapa cifrado para Mustang e Hawkeye antes de sofrer emboscada grave; Mustang inicia investigação secreta contra a cúpula militar.
 **Outros 2 desfechos:** (1) Hughes escapa vivo da emboscada com ajuda externa e o escândalo explode cedo no jornal; (2) o mapa inteiro some nos cofres da Polícia Secreta do Governo, atrasando Mustang em meses.
@@ -31,16 +31,16 @@
 **O que muda depois:** Mustang e Hawkeye mudam de ambição política para guerra oculta contra a cúpula; revistas militares apertam no Paraíso.
 
 ## Marco 3 — O cerco do esconderijo de Rocco Cordeiro
-**Região:** Grand Line — Paraíso (estaleiro abandonado de canais) · **Faixa de rank:** B–S · **Envolvidos:** **Rocco Cordeiro** (S), **Conrado Silveira** (SS, em operação pessoal vinda da fronteira), **Sueli Pacheco** (S, protegendo aprendizes próximos) e mercenários de **Fortalezas do Ferro Negro** contratados por Rocco Cordeiro.
+**Região:** Grande Linha — Paraíso (estaleiro abandonado de canais) · **Faixa de rank:** B–S · **Envolvidos:** **Rocco Cordeiro** (S), **Conrado Silveira** (SS, em operação pessoal vinda da fronteira), **Sueli Pacheco** (S, protegendo aprendizes próximos) e mercenários de **Fortalezas do Ferro Negro** contratados por Rocco Cordeiro.
 **Antes no mundo:** Marco 2 resolvido; Rocco Cordeiro acolhe desertores de experimentos proibidos e atrai retaliação direta de Bradley para calar testemunhas.
-**Sinais antes:** *Boato:* um bar no cais dos canais fechou as portas com placas de ferro soldadas por dentro. *Manchete:* "OPERAÇÃO MILITAR ARRASTA ESTALEIRO NA GRAND LINE". *No porto:* soldados de uniforme azul cercam todas as pontes do canal.
+**Sinais antes:** *Boato:* um bar no cais dos canais fechou as portas com placas de ferro soldadas por dentro. *Manchete:* "OPERAÇÃO MILITAR ARRASTA ESTALEIRO NA GRANDE LINHA". *No porto:* soldados de uniforme azul cercam todas as pontes do canal.
 **Sem o capitão:** Bradley corta a defesa do esconderijo quase sozinho; Rocco Cordeiro segura o corredor para parte do seu bando fugir pelos barcos, caindo capturado ou recuando gravemente ferido.
-**Outros 2 desfechos:** (1) Rocco Cordeiro escapa de navio com a turma inteira e passa a saquear comboios militares na Grand Line; (2) a operação expõe Bradley usando força desumana diante de testemunhas civis.
+**Outros 2 desfechos:** (1) Rocco Cordeiro escapa de navio com a turma inteira e passa a saquear comboios militares na Grande Linha; (2) a operação expõe Bradley usando força desumana diante de testemunhas civis.
 **Entradas e preços:** *Ajudar:* tirar os desertores feridos pelo canal lateral, pagando perseguição militar. *Atrapalhar:* bloquear os botes de fuga, ganhando pagamento do Estado e má fama. *Lucrar:* resgatar peças raras do estaleiro após o cerco, pagando multa se pego. *Assistir:* manter o barco fora do canal.
 **O que muda depois:** Os homúnculos deixam de ser boato entre oficiais; Izumi endurece o treinamento de alquimistas livres.
 
 ## Marco 4 — A aliança sob a neve da fortaleza
-**Região:** Grand Line — Paraíso (fronteira fria com o North Blue) · **Faixa de rank:** B–S · **Envolvidos:** **Samir Haddad** (S), **Alcino Alencar** (A), **Natan Vilela** (A), **Pietro Vilela** (A) e guarnições de **Fortalezas do Ferro Negro** vigiando túneis escavados sob o gelo.
+**Região:** Grande Linha — Paraíso (fronteira fria com o Mar do Norte) · **Faixa de rank:** B–S · **Envolvidos:** **Samir Haddad** (S), **Alcino Alencar** (A), **Natan Vilela** (A), **Pietro Vilela** (A) e guarnições de **Fortalezas do Ferro Negro** vigiando túneis escavados sob o gelo.
 **Antes no mundo:** Marco 3 concluído; túneis clandestinos ligando antigas guerras do norte são descobertos debaixo de uma fortaleza costeira.
 **Sinais antes:** *Boato:* sentinelas ouvem batidas lentas de escavação vindo de baixo das pedras do cais. *Manchete:* "TÚNEL CLANDESTINO ABRE CRISE NA FRONTEIRA DO NORTE". *No porto:* rachaduras finas cortam o piso das docas em linha reta.
 **Sem o capitão:** Samir Haddad aceita trégua fria com os irmãos Elric e Armstrong depois de ler os diários de reconstrução do irmão; juntos eles selam o túnel e passam o aviso para Mustang.

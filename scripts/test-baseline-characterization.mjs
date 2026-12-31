@@ -50,7 +50,7 @@ const characterization = JSON.parse(JSON.stringify(vm.runInContext(`(() => {
   // v5.0 architectural checks
   const hasRulesAuth = Boolean(window.UVP_RULES_AUTHORITY && typeof window.UVP_RULES_AUTHORITY.validateActionBeforeNarrative === 'function');
   const blockedGate = hasRulesAuth ? window.UVP_RULES_AUTHORITY.validateActionBeforeNarrative({
-    label: 'Rolar d20 e usar Armamento avançado no East Blue no ano 1522',
+    label: 'Rolar d20 e usar Armamento avançado no Mar do Leste no ano 1522',
     outcome: 'Teste de bloqueio',
     state
   }) : { ok: true };
@@ -101,7 +101,7 @@ const characterization = JSON.parse(JSON.stringify(vm.runInContext(`(() => {
 assert.equal(boot.runtimeErrors.length, 0, 'Boot runtime errors: ' + JSON.stringify(boot.runtimeErrors));
 assert.equal(characterization.locksCount, EXPECTED_CANON_LOCKS);
 assert.equal(characterization.agesLocked, true);
-assert.equal(characterization.islandsCount, 2482); // cotas (4 Blues, Grand Line, Novo Mundo, Homens-Peixe, Inferno) + 11 ilhas de marco + 269 do Atlas e das culturas
+assert.equal(characterization.islandsCount, 2482); // cotas (4 Blues, Grande Linha, Novo Mundo, Homens-Peixe, Inferno) + 11 ilhas de marco + 269 do Atlas e das culturas
 assert.equal(characterization.itemsCount, characterization.itemsExpected);
 assert.equal(characterization.itemsIntegrityOk, true, 'Catálogo de itens com rank, preço ou slot fora da regra');
 assert.ok(characterization.charactersCount > 150, 'Banco de NPCs (obras e originais) encolheu: ' + characterization.charactersCount);

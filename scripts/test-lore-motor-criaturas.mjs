@@ -24,13 +24,13 @@ async function t(name, fn) {
 await t('LMC-01 todas as criaturas do bestiário do códex viraram dados no motor', () => {
   const st = run('return UVP_LORE_MOTOR.stats();');
   assert.ok(st.creatures >= 1000, 'esperava >= 1000 criaturas, veio ' + st.creatures);
-  const eb = run(`return UVP_CRAFT_ENGINE.beastsOf('East Blue').length;`);
-  assert.ok(eb >= 120, 'East Blue deve ter >= 120 criaturas no bestiário da caça, veio ' + eb);
+  const eb = run(`return UVP_CRAFT_ENGINE.beastsOf('Mar do Leste').length;`);
+  assert.ok(eb >= 120, 'Mar do Leste deve ter >= 120 criaturas no bestiário da caça, veio ' + eb);
 });
 
 await t('LMC-02 mares iniciais têm criaturas fracas (E e D) com família compatível com BEAST_MATERIALS', () => {
   const res = run(`
-    const seas = ['East Blue', 'West Blue', 'North Blue', 'South Blue'];
+    const seas = ['Mar do Leste', 'Mar do Oeste', 'Mar do Norte', 'Mar do Sul'];
     return Object.fromEntries(seas.map(s => {
       const all = UVP_CRAFT_ENGINE.beastsOf(s);
       const weak = all.filter(b => b.tier === 'E' || b.tier === 'D');
@@ -45,7 +45,7 @@ await t('LMC-02 mares iniciais têm criaturas fracas (E e D) com família compat
 
 await t('LMC-03 cada criatura tem mar, rank, perigo, fraqueza e material; beastLore lê criatura do códex', () => {
   const res = run(`
-    const list = UVP_CRAFT_ENGINE.codexBeasts('East Blue');
+    const list = UVP_CRAFT_ENGINE.codexBeasts('Mar do Leste');
     const sample = list[0];
     const lore = UVP_CRAFT_ENGINE.beastLore(sample.id);
     const bad = list.filter(b => !b.id || !b.name || !b.sea || !b.tier || !(b.danger >= 1 && b.danger <= 8) || !b.dropMaterial || !b.weakness);
@@ -58,9 +58,9 @@ await t('LMC-03 cada criatura tem mar, rank, perigo, fraqueza e material; beastL
 await t('LMC-04 save antigo sem criaturas do códex abre sem perder registros de bestiário', () => {
   const res = run(`
     UVP_CHARACTER_CREATION.startCampaign({ name: 'Caio Mar', age: 21, description: 'Cicatriz no queixo.', classId: 'combatente', subclass: 'Espadachim', mode: 'so_afinidade', affinityId: 'haki', seed: 'lmc-04' });
-    state.bestiary = [{ id: 'BST-001', name: 'Serpente Antiga', sea: 'East Blue', tier: 'C', seen: true, study: 2 }];
+    state.bestiary = [{ id: 'BST-001', name: 'Serpente Antiga', sea: 'Mar do Leste', tier: 'C', seen: true, study: 2 }];
     const before = state.bestiary.length;
-    const codexB = UVP_CRAFT_ENGINE.codexBeasts('East Blue', { maxTier: 'E' })[0];
+    const codexB = UVP_CRAFT_ENGINE.codexBeasts('Mar do Leste', { maxTier: 'E' })[0];
     const lore = UVP_CRAFT_ENGINE.beastLore(codexB.id);
     return { before, keptOld: state.bestiary.some(x => x.id === 'BST-001'), codexTier: codexB.tier, loreSteps: lore && lore.steps };
   `);

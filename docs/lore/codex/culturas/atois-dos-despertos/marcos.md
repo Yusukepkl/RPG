@@ -3,7 +3,7 @@
 ## Resumo
 - Seis grandes marcos em ordem que conduzem a disputa entre o Refúgio, a Irmandade e os caçadores de despertos pelo mar.
 - Inspiram-se nas grandes viradas dos mutantes adaptadas a atóis tropicais, navios-caça de ferro e ilhas soberanas.
-- Evoluem do registro obrigatório no East Blue até o cerco ao Refúgio e a fundação de um atol livre no Novo Mundo.
+- Evoluem do registro obrigatório no Mar do Leste até o cerco ao Refúgio e a fundação de um atol livre no Novo Mundo.
 - Cruzam diretamente com a **Marinha**, a **Polícia Secreta do Governo**, a **Rede do Abrigo Verde** (`ORG-006`) e as **Oficinas da Troca**.
 - Todo marco traz sinais prévios (boato, manchete e detalhe de porto) para o capitão decidir se entra ou segue viagem.
 - Sem trilho: sem a tripulação, o desfecho padrão roda e altera leis portuárias, rotas de refúgio e prestígio das facções.
@@ -13,25 +13,25 @@
 - Blocos de até 300 palavras prontos para consulta rápida da IA narradora em campanha.
 
 ## Marco 1 — A lei do registro nos cais
-**Região:** East Blue (Atol da Maré Rasa e portos vizinhos) · **Faixa de rank:** E–C · **Envolvidos:** **Jussara Lima** (D), famílias de despertos, fiscais da **Marinha** e caçadores contratados (`ANT-03`, operando por agentes rank C).
-**Antes no mundo:** Início da campanha; um decreto portuário passa a exigir ficha pública de qualquer jovem com sinal do Gene-X no East Blue.
-**Sinais antes:** *Boato:* dizem que navios cinzentos estão pagando recompensa por quem apontar vizinho "diferente". *Manchete:* "PORTOS DO EAST BLUE ABREM CADASTRO DE DESPERTOS". *No porto:* cartazes com lista de sintomas cobrem os muros das capitanias.
-**Sem o capitão:** Jussara Lima ajuda três famílias a fugir de barco durante a madrugada antes da batida dos caçadores; o cadastro passa a valer nos portos maiores, empurrando jovens rumo à Grand Line.
+**Região:** Mar do Leste (Atol da Maré Rasa e portos vizinhos) · **Faixa de rank:** E–C · **Envolvidos:** **Jussara Lima** (D), famílias de despertos, fiscais da **Marinha** e caçadores contratados (`ANT-03`, operando por agentes rank C).
+**Antes no mundo:** Início da campanha; um decreto portuário passa a exigir ficha pública de qualquer jovem com sinal do Gene-X no Mar do Leste.
+**Sinais antes:** *Boato:* dizem que navios cinzentos estão pagando recompensa por quem apontar vizinho "diferente". *Manchete:* "PORTOS DO MAR DO LESTE ABREM CADASTRO DE DESPERTOS". *No porto:* cartazes com lista de sintomas cobrem os muros das capitanias.
+**Sem o capitão:** Jussara Lima ajuda três famílias a fugir de barco durante a madrugada antes da batida dos caçadores; o cadastro passa a valer nos portos maiores, empurrando jovens rumo à Grande Linha.
 **Outros 2 desfechos:** (1) A população local rasga os editais e barra os caçadores no cais, mantendo o atol livre; (2) os caçadores capturam metade dos fugitivos, elevando o pânico nos quatro Blues.
 **Entradas e preços:** *Ajudar:* esconder famílias no porão até sair da baía, arriscando revista da Marinha. *Atrapalhar:* vender informações aos caçadores por moedas, ganhando ódio do Refúgio. *Lucrar:* cobrar passagem secreta cara, perdendo respeito nos atóis. *Assistir:* navegar observando o aumento das batidas.
 **O que muda depois:** O fluxo de jovens rumo ao Refúgio cresce; caçadores de despertos viram presença constante nos cais.
 
 ## Marco 2 — Os navios-sentinelas de ferro
-**Região:** Grand Line — Paraíso (rotas ao redor do Refúgio de Raiz-Dura, `LOC-008`) · **Faixa de rank:** B–S · **Envolvidos:** **Arnaldo Bastos** (A), **Tempestade** (S), **Catarina Prado** (B), **Olegário Bicalho** (A), **Davi Cardoso** (`NPC-013`, Abrigo Verde `ORG-006`) e engenheiros ligados à **Polícia Secreta do Governo** usando projetos roubados das **Oficinas da Troca**.
+**Região:** Grande Linha — Paraíso (rotas ao redor do Refúgio de Raiz-Dura, `LOC-008`) · **Faixa de rank:** B–S · **Envolvidos:** **Arnaldo Bastos** (A), **Tempestade** (S), **Catarina Prado** (B), **Olegário Bicalho** (A), **Davi Cardoso** (`NPC-013`, Abrigo Verde `ORG-006`) e engenheiros ligados à **Polícia Secreta do Governo** usando projetos roubados das **Oficinas da Troca**.
 **Antes no mundo:** Marco 1 concluído; o Governo lança três navios blindados equipados com arpões e redes de contenção voltados a capturar despertos no mar.
-**Sinais antes:** *Boato:* cascos altos sem bandeira comum andam interceptando barcos de pesca procurando jovens. *Manchete:* "FROTA DE CONTENÇÃO PATRULHA ATÓIS DA GRAND LINE". *No porto:* oficinas recebem encomendas urgentes de correntes não-magnéticas.
+**Sinais antes:** *Boato:* cascos altos sem bandeira comum andam interceptando barcos de pesca procurando jovens. *Manchete:* "FROTA DE CONTENÇÃO PATRULHA ATÓIS DA GRANDE LINHA". *No porto:* oficinas recebem encomendas urgentes de correntes não-magnéticas.
 **Sem o capitão:** Catarina Prado atravessa o casco principal para soltar os presos enquanto Arnaldo Bastos e Tempestade afundam dois navios-sentinelas; o terceiro recua ferido e o Refúgio ganha fôlego.
 **Outros 2 desfechos:** (1) A frota bloqueia Raiz-Dura por semanas, cortando suprimentos do Abrigo Verde; (2) os três navios são capturados intactos e desmontados, atrasando o programa do Governo.
 **Entradas e preços:** *Ajudar:* cortar os cabos dos arpões e receber resgatados a bordo, pagando casco furado. *Atrapalhar:* guiar um navio-sentinela até o atol, virando inimigo jurado de Arnaldo Bastos. *Lucrar:* resgatar peças metálicas dos cascos afundados, atraindo a Polícia Secreta do Governo. *Assistir:* evitar o setor até a fumaça baixar.
 **O que muda depois:** O Abrigo Verde reforça defesas marítimas; a Polícia Secreta do Governo passa a vigiar inventores independentes.
 
 ## Marco 3 — O cerco do Refúgio de Raiz-Dura
-**Região:** Grand Line — Paraíso (Refúgio de Raiz-Dura, `LOC-008`) · **Faixa de rank:** B–S · **Envolvidos:** **Bento Arruda** (S), **Rosana** (A), **Noturno** (A), **Bruno Geada** (B), **Caetano Duarte** (A), **Mística** (A) e **Gerson Valadares** (A).
+**Região:** Grande Linha — Paraíso (Refúgio de Raiz-Dura, `LOC-008`) · **Faixa de rank:** B–S · **Envolvidos:** **Bento Arruda** (S), **Rosana** (A), **Noturno** (A), **Bruno Geada** (B), **Caetano Duarte** (A), **Mística** (A) e **Gerson Valadares** (A).
 **Antes no mundo:** Marco 2 resolvido; aproveitando o desgaste do ataque naval, a Irmandade infiltra Mística e Gerson Valadares para recrutar alunos irritados à força.
 **Sinais antes:** *Boato:* dizem que um rosto conhecido no Refúgio estava em dois lugares ao mesmo tempo. *Manchete:* "DISPUTA ENTRE DESPERTOS INCENDEIA CAIS DE RAIZ-DURA". *No porto:* panfletos chamando o Refúgio de "gaiola mansa" aparecem sob portas de estalagens.
 **Sem o capitão:** Bento Arruda segura Gerson Valadares na praia enquanto Rosana e Noturno protegem os dormitórios; Mística foge levando cinco jovens convencidos a se juntar à Irmandade.

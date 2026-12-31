@@ -2,7 +2,7 @@
 
 ## Resumo
 - Reúne oito objetos originais das ilhas de treino: duas armas, duas ferramentas, dois consumíveis, uma peça de navio e uma relíquia.
-- Cobre ilhas do East Blue, Ilhas do Céu e Novo Mundo registradas em `atlas-100-ilhas.md`.
+- Cobre ilhas do Mar do Leste, Ilhas do Céu e Novo Mundo registradas em `atlas-100-ilhas.md`.
 - Respeita as faixas de rank de cada região, reservando o único objeto de rank S ao Novo Mundo.
 - Todos os objetos são originais de templos, ringues e oficinas de cápsulas — sem armas ou sementes famosas das obras.
 - Traz quem fabricou, trajeto percorrido, efeito prático, custo de uso, limite e contramedida.
@@ -13,7 +13,7 @@
 - Blocos diretos de até 150 palavras, livres de valores numéricos de dano, preço ou bônus.
 
 ## Bastão de Bambu Chumbado
-**Ficha:** Arma · Rank C · Porto do Sino Dourado (East Blue)
+**Ficha:** Arma · Rank C · Porto do Sino Dourado (Mar do Leste)
 **Histórico:** Feito por um instrutor de praia para treinar equilíbrio e aparar golpes sem matar o oponente; passou por três torneios menores.
 **Uso/Custo/Limite/Contra:** Enverga sem quebrar e devolve impulso firme em varreduras e defesas; exige duas mãos treinadas para não girar torto; racha contra corte pesado de aço; contramedida é segurar o centro da haste e fechar a distância.
 **Falsificação:** Cópias usam bambu verde sem chumbo interno, que entorta no sol e quebra no primeiro choque.
@@ -29,7 +29,7 @@
 **Descrição:** "Um par de faixas-manoplas grossas de lona crua com costura dupla nos nós dos dedos. Ainda guarda poeira fina da cratera e cheiro de sabão de cinza."
 
 ## Chave de Rosca de Cápsula
-**Ficha:** Ferramenta de ofício · Rank D · Ilhota do Casco de Tartaruga (East Blue)
+**Ficha:** Ferramenta de ofício · Rank D · Ilhota do Casco de Tartaruga (Mar do Leste)
 **Histórico:** Usada na bancada de Dulce Pacheco para abrir cápsulas travadas por areia salgada sem disparar o mecanismo.
 **Uso/Custo/Limite/Contra:** Limpa e destrava roscas minúsculas de cápsulas de carga com segurança; exige mão firme e lupa em peça muito oxidada; não conserta mola partida; contramedida é forçar sem óleo, o que espana a trava.
 **Falsificação:** Cópias de ferro mole entortam a ponta na primeira cápsula enferrujada.
@@ -45,7 +45,7 @@
 **Descrição:** "Um anel pequeno de bronze com três fitas leves de seda amarela presas a um peso fino. Antes de tempestade alta, as fitas arrepiam e apontam para cima."
 
 ## Caldo Seco de Treino em Barra
-**Ficha:** Remédio ou consumível · Rank D · Porto do Sino Dourado (East Blue)
+**Ficha:** Remédio ou consumível · Rank D · Porto do Sino Dourado (Mar do Leste)
 **Histórico:** Receita compactada por cozinheiras do porto como Kika Monteiro para viajantes que sobem templos sem fogão.
 **Uso/Custo/Limite/Contra:** Dissolvida em água quente, vira caldo forte que corta fome e cansaço de subida longa; seca a garganta se mastigada crua; não fecha feridas nem cura veneno; contramedida é umidade, que derrete a barra na mochila.
 **Falsificação:** Falsificações são blocos de sal puro com farinha torrada, sem gosto de carne nem erva.
@@ -435,7 +435,7 @@
 **Quem usa:** Oficiais de cobrança e desertor veterano da Frota do Dízimo Branco.
 **Feito por:** Arsenal branco das rotas geladas do Novo Mundo
 **Efeito:** Lâmina fina e rija que conduz aura de ki ao longo do fio sem esquentar o punho, abrindo casco de madeira dura e corrente fina.
-**Custo e limite:** Lascou uma vez, só volta a cortar direito com pedra especial de afiar; quem ostenta essa peça em porto do East Blue ganha olho torto na hora.
+**Custo e limite:** Lascou uma vez, só volta a cortar direito com pedra especial de afiar; quem ostenta essa peça em porto do Mar do Leste ganha olho torto na hora.
 **Falsificação:** Banho de prata sobre ferro mole cria ondulação na borda e não retém calor nenhum da mão treinada.
 **Aparência:** Um sabre curto de fio único muito polido, guarda oval branca esmaltada e cabo enrolado em fio de prata escurecida, centralizado sobre pergaminho cinza.
 **Fonte:** criação do jogo

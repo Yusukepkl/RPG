@@ -31,7 +31,7 @@ await t('LMP-01 todas as pessoas do códex (incluindo Runeterra) viraram dados n
 });
 
 await t('LMP-02 cada pessoa tem cultura, mar, rank/civil, raça e facção e nenhuma fala de escolhido/herdeiro', () => {
-  const sample = run(`return UVP_NPC_ENGINE.codexPool({ sea: 'East Blue', limit: 40 });`);
+  const sample = run(`return UVP_NPC_ENGINE.codexPool({ sea: 'Mar do Leste', limit: 40 });`);
   assert.ok(sample.length === 40);
   for (const p of sample) {
     assert.ok(p.id && p.name && p.culture && p.regionBase && p.race && p.faction, 'campos obrigatórios em ' + p.id);
@@ -46,9 +46,9 @@ await t('LMP-03 UVP_NPC_ENGINE põe pessoa do códex em cena com a força própr
     cc.startCampaign({ name: 'Caio Mar', age: 21, description: 'Cicatriz no queixo.', classId: 'combatente', subclass: 'Espadachim', mode: 'so_afinidade', affinityId: 'haki', seed: 'lmp-03' });
     const sabo = UVP_NPC_ENGINE.codexNpc('COR-CAN-sabo');
     const yasuo = UVP_NPC_ENGINE.codexNpc('RUN-CAM-yasuo');
-    const met = UVP_NPC_ENGINE.meet('COR-CAN-sabo', { island: 'Loguetown', islandCode: 'EB-001', sea: 'East Blue' });
+    const met = UVP_NPC_ENGINE.meet('COR-CAN-sabo', { island: 'Loguetown', islandCode: 'EB-001', sea: 'Mar do Leste' });
     const rumor = UVP_NPC_ENGINE.hearRumor('RUN-CAM-yasuo', 'Boato no cais.');
-    const pick = UVP_NPC_ENGINE.pickSceneNpc({ sea: 'East Blue', day: 3 });
+    const pick = UVP_NPC_ENGINE.pickSceneNpc({ sea: 'Mar do Leste', day: 3 });
     return { saboRank: sabo && sabo.rank, yasuoSea: yasuo && yasuo.regionBase, metOk: met.ok, metRank: met.npc && met.npc.rank, metFaction: met.npc && met.npc.faction, metRace: met.npc && met.npc.race, rumorOk: rumor.ok, pickId: pick && pick.id };
   `);
   assert.equal(res.saboRank, 'SS', 'força própria preservada mesmo com capitão iniciante');
@@ -69,7 +69,7 @@ await t('LMP-04 save antigo sem campos novos abre sem perder NPCs conhecidos', (
     const parsed = JSON.parse(raw);
     state.npcs = parsed.npcs.slice();
     const before = state.npcs.length;
-    const met = UVP_NPC_ENGINE.meet('COR-ORG-01', { island: 'Loguetown', islandCode: 'EB-001', sea: 'East Blue' });
+    const met = UVP_NPC_ENGINE.meet('COR-ORG-01', { island: 'Loguetown', islandCode: 'EB-001', sea: 'Mar do Leste' });
     return { before, after: state.npcs.length, keptOld: state.npcs.some(n => n.id === 'NPC-001'), addedNew: met.ok && state.npcs.some(n => n.id === 'COR-ORG-01') };
   `);
   assert.equal(ok.before, 1);

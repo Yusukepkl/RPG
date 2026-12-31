@@ -167,7 +167,7 @@ t('ST-07: porto unido em passos, acordo pago e luta: três fins, cada um com seu
 t('ST-08: quem mexeu com ele e muda de ilha é seguido dias depois, e o confronto só existe onde ele está', () => {
   const r = run(boot(), `
     H.start1('t08'); H.toAntagonist(); UVP_ARC1.dealWithAntagonist('povo'); const home = state.islandCode;
-    const other = ALL_ISLANDS.find(i => i.sea === 'East Blue' && i.code !== home && !i.rumorOnly).code; H.go(other); const n0 = H.scene1(); const gone = H.b1(); const refuse = UVP_ARC1.dealWithAntagonist('povo').ok;
+    const other = ALL_ISLANDS.find(i => i.sea === 'Mar do Leste' && i.code !== home && !i.rumorOnly).code; H.go(other); const n0 = H.scene1(); const gone = H.b1(); const refuse = UVP_ARC1.dealWithAntagonist('povo').ok;
     const notes = []; H.days(2); H.scene1().forEach(n => notes.push(n));
     const ant = H.a1().antagonist; return { gone: [gone.confront, gone.rally, gone.bribe], refuse, notes: n0.concat(notes), at: ant.islandCode === other, rally: ant.rally, back: Boolean(H.b1().rally), npc: state.npcs.find(n => n.id === ant.npcId).islandCode === other };`);
   assert.deepEqual([r.gone, r.refuse, r.at, r.rally, r.back, r.npc], [[null, null, null], false, true, 0, true, true]);
@@ -188,7 +188,7 @@ t('ST-09: quem deixa para lá por dias, não por cenas, vê a rival resolver, e 
 
 t('ST-10: antagonista morto por outra mão, mesmo seguindo o bando, não trava o arco', () => {
   const r = run(boot(), `
-    H.start1('t10'); H.toAntagonist(); const ant = H.a1().antagonist; H.go(ALL_ISLANDS.find(i => i.sea === 'East Blue' && i.code !== state.islandCode && !i.rumorOnly).code); H.scene1();
+    H.start1('t10'); H.toAntagonist(); const ant = H.a1().antagonist; H.go(ALL_ISLANDS.find(i => i.sea === 'Mar do Leste' && i.code !== state.islandCode && !i.rumorOnly).code); H.scene1();
     UVP_CAUSALITY_ENGINE.executeNpcDeath({ npcId: ant.npcId, killerId: 'MUNDO', causeText: 'teste' }); const notes = H.scene1();
     return { how: H.a1().milestones.antagonista.how, notes, t: Boolean(H.b1().treasure) };`);
   assert.deepEqual([r.how, r.t], ['outro', true]);
@@ -225,7 +225,7 @@ t('ST-12: quem fica nos Blues recebe um sinal, e depois o mundo anda sem ele', (
 
 t('ST-13: voltar para casa depois do arco 2 também não para o mundo; voltar ao rumo zera o prazo', () => {
   const r = run(boot(), `
-    H.start('t13'); H.scene(); H.go('GL-010'); H.scene(); const home = ALL_ISLANDS.find(i => i.sea === 'East Blue' && !i.rumorOnly).code; const B = ARC_TUNING.offPathDays.back;
+    H.start('t13'); H.scene(); H.go('GL-010'); H.scene(); const home = ALL_ISLANDS.find(i => i.sea === 'Mar do Leste' && !i.rumorOnly).code; const B = ARC_TUNING.offPathDays.back;
     H.go(home); H.days(B - 5); const p1 = H.A().phase; H.go('GL-011'); H.days(1); const off = H.A().offSince; H.go(home); H.days(B - 5); const p2 = H.A().phase; H.days(6);
     return { p1, off, p2, p3: H.A().phase, cur: H.A().current };`);
   assert.deepEqual([r.p1, r.off, r.p2, r.p3, r.cur], [null, null, null, 'longe', 'arc5']);

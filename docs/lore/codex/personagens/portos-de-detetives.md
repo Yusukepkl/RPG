@@ -1,7 +1,7 @@
 # Personagens: Portos de Detetives (DC / Vertigo)
 
 ### Resumo das vozes
-- Guia de voz para todos os 11 personagens da seção 2.12 de `personagens-das-obras.md`, do West Blue à Grand Line.
+- Guia de voz para todos os 11 personagens da seção 2.12 de `personagens-das-obras.md`, do Mar do Oeste à Grande Linha.
 - Cada bloco preserva exatamente rank, região-base e papel do catálogo, sem criar personagens novos.
 - Nenhuma fala copia bordões famosos da obra; cada voz se reconhece por cinismo, elegância, caos ou precisão.
 - Mordomo, guarda honesto, chefes do crime, vigilantes, ocultista e mercenário soam bem separados entre si.
@@ -12,7 +12,7 @@
 - Nenhuma entrada entrega segredos dos arcos 2 a 5 nem escolhe pelo capitão.
 - Blocos de até 120 palavras pensados para consulta rápida da IA narradora em cena.
 ### Resumo das pessoas comuns
-- Oito moradores dos portos de neblina, gasômetros, relojoarias e faróis entre West Blue e Portal do Inferno.
+- Oito moradores dos portos de neblina, gasômetros, relojoarias e faróis entre Mar do Oeste e Portal do Inferno.
 - Mostra acendedores de lampião, barqueiras de neblina, engraxates de beco, garçons de clube, costureiras e vigias de cera.
 - Inclui duas crianças/adolescentes (10 e 16 anos), dois idosos (68 e 74 anos) e duas pessoas em embarcações civis.
 - Seis não têm poder nem rank; apenas dois têm preparo técnico simples de rua (arrombamento básico e selo de sal).
@@ -24,198 +24,198 @@
 - Blocos de até 150 palavras feitos para a IA narradora povoar cais urbanos com rostos e falas próprias.
 
 ## CAN-ALFRED-PENNYWORTH — Eustáquio Rangel
-`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · estágio: 0 · região: West Blue · coleção: NPC_BANK · raça: DET-RAC-01`
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · estágio: 0 · região: Mar do Oeste · coleção: NPC_BANK · raça: DET-RAC-01`
 **Papel:** Encarregado da casa que costura ferida ruim e enterra segredo debaixo de carpete seco.
 **Aparência:** Humano magro e idoso de pele clara marcada pelo tempo, postura ereta, cabelo ralo branco penteado para trás, avental escuro sobre colete de lã chumbo com botões de osso e óculos redondos de leitura presos por cordão.
 **Raça:** Humano dos Portos
 **Voz (lore nova):**
-Rank: — · Região: West Blue · Papel: Encarregado da casa que costura ferida ruim e enterra segredo debaixo de carpete seco.
+Rank: — · Região: Mar do Oeste · Papel: Encarregado da casa que costura ferida ruim e enterra segredo debaixo de carpete seco.
 **Jeito:** Polidez afiada de mordomo velho; puxa água fervida, ponto cirúrgico e juízo que ninguém escuta.
 **Gesto:** Enfia o fio na agulha curva sem tremer e olha pro sangue no piso como quem olha barro de bota.
 **Quer / Evita:** Manter Ricardo Montenegro voltando vivo pra casa / gente intrometida rondando o porão.
 **Trato:** Desconhecido: cortesia seca que não abre porta. Aliado: pano limpo e caldo quente. Inimigo: calma de gelo e tranca passada.
 - "Já que resolveu pingar sal e sangue na escada, senta nesse banco antes que eu estrague o piso de verdade."
 - "A porta só abre depois que o patrão manda, capitão. Volta pro cais enquanto a neblina ainda deixa ver a prancha."
-<!-- dados: {"_col":"NPC_BANK","_ord":151,"id":"CAN-ALFRED-PENNYWORTH","name":"Eustáquio Rangel","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"mordomo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","West Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":151,"id":"CAN-ALFRED-PENNYWORTH","name":"Eustáquio Rangel","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"mordomo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Oeste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","Mar do Oeste"]} -->
 
 ## CAN-OSWALD-COBBLEPOT-PINGUIM — Gastão Borba
-`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · estágio: 0 · região: West Blue · coleção: NPC_BANK · raça: DET-RAC-01`
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · estágio: 0 · região: Mar do Oeste · coleção: NPC_BANK · raça: DET-RAC-01`
 **Papel:** Dono de clube noturno e de metade dos caixotes sem carimbo que encostam no porto.
 **Aparência:** Humano baixo e barrigudo de pele rosada, entradas fundas no cabelo oleoso castanho-escuro, casaca curta azul-marinho sobre colete vinho com corrente dourada no bolso e anel de sinete no dedo mínimo, apoiado em bengala de marfim.
 **Raça:** Humano dos Portos
 **Voz (lore nova):**
-Rank: — · Região: West Blue · Papel: Dono de clube noturno e de metade dos caixotes sem carimbo que encostam no porto.
+Rank: — · Região: Mar do Oeste · Papel: Dono de clube noturno e de metade dos caixotes sem carimbo que encostam no porto.
 **Jeito:** Conversa açucarada com veneno no fundo; puxa juro diário, etiqueta de mesa e favor cobrado dobrado.
 **Gesto:** Bate a ponta da bengala de marfim no soalho e acerta a corrente dourada no bolso do colete.
 **Quer / Evita:** Ter assinatura em cada saco que pisa na doca / ser olhado de cima por nobre ou pirata.
 **Trato:** Desconhecido: oferece taça e calcula quanto rende. Aliado: empresta caro. Inimigo: chama os dois seguranças sem tirar o sorriso.
 - "Puxa uma cadeira, que casa de negócio respeita gente de apetite. Só lê o juro no verso antes de pedir bebida."
 - "Trazer bota suja e briga pro meu salão sai caro. Rapazes, mostrem ao visitante o lado mais fundo do cais."
-<!-- dados: {"_col":"NPC_BANK","_ord":152,"id":"CAN-OSWALD-COBBLEPOT-PINGUIM","name":"Gastão Borba","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"chefe do crime","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","West Blue","crime"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":152,"id":"CAN-OSWALD-COBBLEPOT-PINGUIM","name":"Gastão Borba","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"chefe do crime","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Oeste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","Mar do Oeste","crime"]} -->
 
 ## CAN-JIM-GORDON — Gaspar Godinho
-`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Duelista · estágio: 0 · rank: C · região: West Blue · coleção: NPC_BANK · raça: DET-RAC-01`
+`obra: DC / Vertigo · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Duelista · estágio: 0 · rank: C · região: Mar do Oeste · coleção: NPC_BANK · raça: DET-RAC-01`
 **Aparência:** Humano de meia-idade e ombros cansados, pele clara avermelhada de garoa, barba curta grisalha, óculos de aro fino de ferro, chapéu de feltro escuro encharcado e capa impermeável cinza sobre farda simples sem medalhas.
 **Raça:** Humano dos Portos
 **Voz (lore nova):**
-Rank: C · Região: West Blue · Papel: O único guarda honesto do porto.
+Rank: C · Região: Mar do Oeste · Papel: O único guarda honesto do porto.
 **Jeito:** Frases cansadas e firmes; puxa provas, lei e falta de apoio.
 **Gesto:** Ajeita os óculos sob a chuva fina e segura a aba do chapéu.
 **Quer / Evita:** Limpar o porto sem virar corrupto / perder mais um guarda honesto na neblina.
 **Trato:** Desconhecido: cauteloso até ver fatos. Aliado: divide pistas com discrição. Inimigo: não recua mesmo sozinho.
 - "Se tem prova de contrabando no armazém quatro, deixa na minha mesa. Boato sem papel não segura ninguém preso."
 - "Metade do cais está comprada, mas eu ainda tenho crachá. Abaixa essa arma antes que piore."
-<!-- dados: {"_col":"NPC_BANK","_ord":153,"id":"CAN-JIM-GORDON","name":"Gaspar Godinho","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"O único guarda honesto do porto.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":153,"id":"CAN-JIM-GORDON","name":"Gaspar Godinho","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"Mar do Oeste","locId":null,"place":"","role":"O único guarda honesto do porto.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Oeste"]} -->
 
 ## CAN-HARLEY-QUINN — Gina Varga
-`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK · raça: DET-RAC-01`
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: Mar do Oeste · coleção: NPC_BANK · raça: DET-RAC-01`
 **Aparência:** Humana ágil e compacta de pele clara com sardas nos ombros, cabelo castanho-ruivo cortado curto e desalinhado, jaqueta remendada de brim mostarda sobre camisa rasgada de enfermaria, calça larga amarrada com barbante e apito de lata no pescoço.
 **Raça:** Humano dos Portos
 **Voz (lore nova):**
-Rank: C · Região: West Blue · Papel: Ex-enfermeira de cais que perdeu o prumo e virou bagunça de clava em punho.
+Rank: C · Região: Mar do Oeste · Papel: Ex-enfermeira de cais que perdeu o prumo e virou bagunça de clava em punho.
 **Jeito:** Fala acelerada, saltitante e sem freio; pula de conselho de enfermaria torta pra ameaça de riso aberto.
 **Gesto:** Gira uma clava de ferro enrolada em fita de pano e sopra um apito curto antes de começar a falar.
 **Quer / Evita:** Confusão divertida e solta / ficar trancada ouvindo gente séria ditar regra.
 **Trato:** Desconhecido: inventa apelido na hora. Aliado: barulhenta, mas leal do jeito torto dela. Inimigo: ri alto antes de balançar a clava.
 - "Tira essa cara amarrada, capitão! Mais um minuto assim e eu te dou uma batidinha leve pra destravar a nuca."
 - "Poxa, vai mesmo chamar guarda logo agora? A gente nem tirou a primeira tábua da janela do armazém ainda!"
-<!-- dados: {"_col":"NPC_BANK","_ord":154,"id":"CAN-HARLEY-QUINN","name":"Gina Varga","aliases":[],"gender":"f","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"Ex-médica que virou caos com marreta.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","crime"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":154,"id":"CAN-HARLEY-QUINN","name":"Gina Varga","aliases":[],"gender":"f","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":2,"rank":"C","regionBase":"Mar do Oeste","locId":null,"place":"","role":"Ex-médica que virou caos com marreta.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Oeste","crime"]} -->
 
 ## CAN-CORINGA — Osório Barroso
-`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Artilheiro/Sabotador · estágio: 3 · rank: B · região: West Blue · coleção: NPC_BANK · raça: DET-RAC-01`
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Artilheiro/Sabotador · estágio: 3 · rank: B · região: Mar do Oeste · coleção: NPC_BANK · raça: DET-RAC-01`
 **Papel:** Sem dom nenhum de luta; só veneno barato, armadilha torta e plano que não faz conta de lucro.
 **Aparência:** Humano ossudo e curvado de pele amarelada seca, cicatriz lisa de queimadura na ponta do queixo, cabelo preto oleoso repartido de lado, casaco longo xadrez gasto de botões desparelhados e luvas finas de couro furado nos dedos.
 **Raça:** Humano dos Portos
 **Voz (lore nova):**
-Rank: B · Região: West Blue · Papel: Sem dom nenhum de luta; só veneno barato, armadilha torta e plano que não faz conta de lucro.
+Rank: B · Região: Mar do Oeste · Papel: Sem dom nenhum de luta; só veneno barato, armadilha torta e plano que não faz conta de lucro.
 **Jeito:** Fala teatral que troca risada solta por frio na espinha; puxa aposta absurda e briga onde ninguém ganha.
 **Gesto:** Passa o polegar numa cicatriz de queimadura no queixo e bate uma ficha falsa no copo seco.
 **Quer / Evita:** Quebrar a pose de quem leva o porto a sério / plano bonitinho, caixa fechado ou dia parado.
 **Trato:** Desconhecido: conversa como velho colega de copo. Aliado: vira a mesa se achar graça. Inimigo: transforma o beco num palco.
 - "Esse cais anda duro demais contando cada moeda. Que tal trocar os rótulos dos barris de rum e de vinagre só pra ver?"
 - "Não fecha a cara assim. A graça inteira começa na hora em que todo mundo percebe que trancaram a saída errada."
-<!-- dados: {"_col":"NPC_BANK","_ord":155,"id":"CAN-CORINGA","name":"Osório Barroso","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"artilheiro","subclass":"Sabotador","crewClass":"Artilheiro/Sabotador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":3,"rank":"B","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","artilheiro","crime"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":155,"id":"CAN-CORINGA","name":"Osório Barroso","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"artilheiro","subclass":"Sabotador","crewClass":"Artilheiro/Sabotador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":3,"rank":"B","regionBase":"Mar do Oeste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Oeste","artilheiro","crime"]} -->
 
 ## CAN-SELINA-KYLE-MULHER-GATO — Noemi Veloso
-`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 3 · rank: B · região: West Blue · coleção: NPC_BANK · raça: DET-RAC-01`
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 3 · rank: B · região: Mar do Oeste · coleção: NPC_BANK · raça: DET-RAC-01`
 **Aparência:** Humana esguia de pele oliva clara e olhos atentos, trança escura curta enrolada na nuca, casaco ajustado de brim cor de ferrugem sem enfeites, sapatilhas macias de sola de borracha e fio de cobre com gancho de pesca preso ao pulso.
 **Raça:** Humano dos Portos
 **Voz (lore nova):**
-Rank: B · Região: West Blue · Papel: Ladra de sótão e telhado molhado que só carrega o que cabe na regra dela.
+Rank: B · Região: Mar do Oeste · Papel: Ladra de sótão e telhado molhado que só carrega o que cabe na regra dela.
 **Jeito:** Voz macia e ágil de quem testa a fechadura só conversando; puxa telhado liso, peça fina e regra própria.
 **Gesto:** Enrola um fio de cobre com gancho de pesca no pulso enquanto já pesa o bolso alheio no olhar.
 **Quer / Evita:** Joia boa sem derramar sangue de civil / ficar presa devendo favor a cartel ou patrulha.
 **Trato:** Desconhecido: sorriso de lado e passo atrás. Aliado: divide se o corte for justo. Inimigo: some pelo beiral da casa.
 - "Belo cofre no fundo da cabine, capitão. Fica tranquilo que eu só pego o que não vai faltar na janta de ninguém."
 - "Se fechar esse beco agora, você descobre no fim da rua que o relógio mudou de bolso."
-<!-- dados: {"_col":"NPC_BANK","_ord":156,"id":"CAN-SELINA-KYLE-MULHER-GATO","name":"Noemi Veloso","aliases":[],"gender":"f","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":3,"rank":"B","regionBase":"West Blue","locId":null,"place":"","role":"Ladra de telhados com código próprio.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":156,"id":"CAN-SELINA-KYLE-MULHER-GATO","name":"Noemi Veloso","aliases":[],"gender":"f","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":3,"rank":"B","regionBase":"Mar do Oeste","locId":null,"place":"","role":"Ladra de telhados com código próprio.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Oeste","vigia"]} -->
 
 ## CAN-DICK-GRAYSON — Felipe Torres
-`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: DET-RAC-01`
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grande Linha · coleção: NPC_BANK · raça: DET-RAC-01`
 **Papel:** Ex-trapezista de porto que largou a lona pra correr beiral atrás de ladrão.
 **Aparência:** Humano atlético de pele morena clara e maxilar largo, cabelo preto bagunçado pelo vento, blusão curto de lona azul-ferro sobre camisa cinza leve, calça reforçada nos joelhos e bolsa chata de couro com esferas de ferro na cintura.
 **Raça:** Humano dos Portos
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Ex-trapezista de porto que largou a lona pra correr beiral atrás de ladrão.
+Rank: A · Região: Grande Linha · Papel: Ex-trapezista de porto que largou a lona pra correr beiral atrás de ladrão.
 **Jeito:** Conversa leve e ligeira mesmo no meio do apuro; puxa salto alto, confiança de equipe e piada seca.
 **Gesto:** Quica uma esfera pesada de ferro na palma aberta e já olha o telhado mais perto.
 **Quer / Evita:** Segurar a rua limpa sem virar bicho de pedra / copiar o jeito fechado do antigo mentor.
 **Trato:** Desconhecido: cumprimenta sorrindo e observa o pé. Aliado: puxa o flanco sem reclamar. Inimigo: provoca até o erro sair.
 - "Emboscada nota quatro, deixou o bote com o remo pra fora. Quer largar a corda ou prefere nadar de volta?"
 - "Andar sozinho cansa rápido nesse mar. Segura a escada de baixo que eu resolvo o pessoal do sótão."
-<!-- dados: {"_col":"NPC_BANK","_ord":157,"id":"CAN-DICK-GRAYSON","name":"Felipe Torres","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":157,"id":"CAN-DICK-GRAYSON","name":"Felipe Torres","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-ARQUEIRO-VERDE-OLIVER-QUEEN — Sandro Vianna
-`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Arqueiro · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: DET-RAC-01`
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Arqueiro · estágio: 4 · rank: A · região: Grande Linha · coleção: NPC_BANK · raça: DET-RAC-01`
 **Papel:** Herdeiro falido que voltou de naufrágio caçando gente suja com arco de madeira.
 **Aparência:** Humano alto de pele queimada de sal, barba rala castanho-clara, cicatriz fina no antebraço esquerdo, colete sem mangas de couro gasto sobre camisa de linho verde-escuro e arco de madeira clara com aljava simples atravessada nas costas.
 **Raça:** Humano dos Portos
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Herdeiro falido que voltou de naufrágio caçando gente suja com arco de madeira.
+Rank: A · Região: Grande Linha · Papel: Herdeiro falido que voltou de naufrágio caçando gente suja com arco de madeira.
 **Jeito:** Língua afiada e zero paciência pra gravata cara; puxa conta roubada, ilha seca e comida na mesa.
 **Gesto:** Esfrega cera na corda do arco claro e aponta a flecha sem farpa direto pro saco de carga.
 **Quer / Evita:** Derrubar graúdo que pisa em estivador / voltar a ser o rico mole que já foi um dia.
 **Trato:** Desconhecido: desconfia de casaco novo demais. Aliado: fala na cara e protege firme. Inimigo: prega a manga na trave antes do aviso.
 - "Barco brilhando demais num cais passando fome sempre carrega conta torta. Abre o livro de manifesto sem enrolar."
 - "Corre não, que a minha corda atravessa esse trapiche mais rápido que a tua bota molhada."
-<!-- dados: {"_col":"NPC_BANK","_ord":158,"id":"CAN-ARQUEIRO-VERDE-OLIVER-QUEEN","name":"Sandro Vianna","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arqueiro","crewClass":"Combatente/Arqueiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":158,"id":"CAN-ARQUEIRO-VERDE-OLIVER-QUEEN","name":"Sandro Vianna","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Arqueiro","crewClass":"Combatente/Arqueiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"A","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-JOHN-CONSTANTINE — Mílton Saraiva
-`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Especialista/Exorcista · estágio: 4 · rank: A · região: West Blue · coleção: NPC_BANK · raça: DET-RAC-01`
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Especialista/Exorcista · estágio: 4 · rank: A · região: Mar do Oeste · coleção: NPC_BANK · raça: DET-RAC-01`
 **Papel:** Vigarista de feitiço cansado que sempre dá um jeito de outra pessoa quitar o recibo.
 **Aparência:** Humano magro e desleixado de pele pálida cansada, olheiras fundas, cabelo castanho-escuro despenteado, barba por fazer, sobretudo encardido de sarja areia com bolsos estufados de velas e gravata de lã frouxa no colarinho aberto.
 **Raça:** Humano dos Portos
 **Voz (lore nova):**
-Rank: A · Região: West Blue · Papel: Vigarista de feitiço cansado que sempre dá um jeito de outra pessoa quitar o recibo.
+Rank: A · Região: Mar do Oeste · Papel: Vigarista de feitiço cansado que sempre dá um jeito de outra pessoa quitar o recibo.
 **Jeito:** Voz rouca e apressada de quem dorme de olho aberto; puxa pacto sujo, moeda curta e sorte furada.
 **Gesto:** Masca um palito de cravo seco e sopra a fuligem de uma vela preta apagada no bolso do sobretudo.
 **Quer / Evita:** Passar mais uma noite inteiro / contar quantos amigos ficaram pra trás por culpa da própria lábia.
 **Trato:** Desconhecido: vende amuleto caro e sem garantia. Aliado: avisa que a maré dele dá azar. Inimigo: vira o feitiço na malandragem.
 - "Quer selo contra praga? Paga adiantado, e nem pergunta com que sangue eu misturei a tinta."
 - "Faz o que eu digo e larga essa maçaneta. Você não aguenta dever favor pro que tá raspando do outro lado."
-<!-- dados: {"_col":"NPC_BANK","_ord":159,"id":"CAN-JOHN-CONSTANTINE","name":"Mílton Saraiva","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Exorcista","crewClass":"Especialista/Exorcista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"A","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":"escondido","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","especialista"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":159,"id":"CAN-JOHN-CONSTANTINE","name":"Mílton Saraiva","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Exorcista","crewClass":"Especialista/Exorcista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"A","regionBase":"Mar do Oeste","locId":null,"place":"","role":"§Papel","bandException":"escondido","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Oeste","especialista"]} -->
 
 ## CAN-EXTERMINADOR-SLADE-WILSON — Evandro Macedo
-`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Duelista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: DET-RAC-01`
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Combatente/Duelista · estágio: 4 · rank: S · região: Grande Linha · coleção: NPC_BANK · raça: DET-RAC-01`
 **Papel:** Mercenário de corpo reforçado por soro velho de guerra, caro e pontual.
 **Aparência:** Humano alto e musculoso de pele curtida de sol, cabelo grisalho raspado nas laterais, cicatriz funda cruzando a sobrancelha direita, peitoral de couro fosco azul-ardósia com correias simples e bainha curta presa firme na coxa.
 **Raça:** Humano dos Portos
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Mercenário de corpo reforçado por soro velho de guerra, caro e pontual.
+Rank: S · Região: Grande Linha · Papel: Mercenário de corpo reforçado por soro velho de guerra, caro e pontual.
 **Jeito:** Poucas palavras, secas e retas; puxa prazo de contrato, erro de postura e preço combinado.
 **Gesto:** Aperta a fivela da bainha curta presa na coxa e risca o fio da adaga na borda da bota.
 **Quer / Evita:** Fechar o serviço pago até a última vírgula / ouvir sermão de moral em hora de trabalho.
 **Trato:** Desconhecido: mede onde fica o seu lado fraco. Aliado: só enquanto o relógio valer. Inimigo: lê o ombro antes da faca subir.
 - "Nada contra você, capitão. Alguém pagou em ouro pela tua demora nesse porto, e eu não atraso entrega."
 - "Esse ombro denunciou o golpe faz tempo. Muda o passo agora ou nem volta inteiro pra prancha."
-<!-- dados: {"_col":"NPC_BANK","_ord":160,"id":"CAN-EXTERMINADOR-SLADE-WILSON","name":"Evandro Macedo","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":160,"id":"CAN-EXTERMINADOR-SLADE-WILSON","name":"Evandro Macedo","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Duelista","crewClass":"Combatente/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":4,"rank":"S","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-BRUCE-WAYNE-BATMAN — Ricardo Montenegro
-`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Especialista/Detetive · estágio: 5 · rank: SS · região: West Blue · coleção: NPC_BANK · raça: DET-RAC-01`
+`original: sim · cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Especialista/Detetive · estágio: 5 · rank: SS · região: Mar do Oeste · coleção: NPC_BANK · raça: DET-RAC-01`
 **Papel:** Herdeiro quieto que limpa o crime na calada da noite com plano pronto pra qualquer beco.
 **Aparência:** Humano largo de ombros firmes, pele clara marcada de frio noturno, cabelo preto curto bem aparado, maxilar cerrado, capa impermeável cinza-escura de gola alta sobre jaqueta pesada de couro e luvas grossas fechadas no punho.
 **Raça:** Humano dos Portos
 **Voz (lore nova):**
-Rank: SS · Região: West Blue · Papel: Herdeiro quieto que limpa o crime na calada da noite com plano pronto pra qualquer beco.
+Rank: SS · Região: Mar do Oeste · Papel: Herdeiro quieto que limpa o crime na calada da noite com plano pronto pra qualquer beco.
 **Jeito:** Frases secas que mal passam de cinco palavras; puxa fato, rastro de carga e saída de emergência.
 **Gesto:** Ergue a gola da capa impermeável cinza-escura e bate o punho calçado em couro grosso no parapeito.
 **Quer / Evita:** Varrer os cartéis do próprio cais / apostar em sorte ou deixar outra tripulação se meter ali.
 **Trato:** Desconhecido: checa antes de dar bom-dia. Aliado: deixa a rota escrita sem elogio. Inimigo: vence metade da briga calado.
 - "Compra água, fecha a escotilha e sai da barra. O lixo desse porto não é serviço da tua gente."
 - "Já sei por onde o bote entrou e quanto ferro vem no porão. Só responde o que eu perguntei."
-<!-- dados: {"_col":"NPC_BANK","_ord":161,"id":"CAN-BRUCE-WAYNE-BATMAN","name":"Ricardo Montenegro","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Detetive","crewClass":"Especialista/Detetive","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":5,"rank":"SS","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":"recluso","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","especialista"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":161,"id":"CAN-BRUCE-WAYNE-BATMAN","name":"Ricardo Montenegro","aliases":[],"gender":"m","origin":"Canônico","universe":"DC / Vertigo","culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Detetive","crewClass":"Especialista/Detetive","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":5,"rank":"SS","regionBase":"Mar do Oeste","locId":null,"place":"","role":"§Papel","bandException":"recluso","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Oeste","especialista"]} -->
 
 ## NPC-002 — Verena Lacerda
-`cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · estágio: 0 · região: West Blue · local: LOC-002 · coleção: NPC_BANK · raça: DET-RAC-01`
+`cultura: Portos de Detetives (DC / Vertigo) · tipo: civil · estágio: 0 · região: Mar do Oeste · local: LOC-002 · coleção: NPC_BANK · raça: DET-RAC-01`
 **Aparência:** Humana alta de pele morena clara, olhar atento, cabelos castanhos presos com dois grampos de cobre, terno longo azul-petróleo com botões de cobre oxidado e luvas finas de seda cinza.
 **Raça:** Humano dos Portos
-<!-- dados: {"_col":"NPC_BANK","_ord":163,"id":"NPC-002","name":"Verena Lacerda","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"tesoureira","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":"LOC-002","place":"","role":"Alta tesoureira do Porto de Cobre.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","West Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":163,"id":"NPC-002","name":"Verena Lacerda","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"tesoureira","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Oeste","locId":"LOC-002","place":"","role":"Alta tesoureira do Porto de Cobre.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","Mar do Oeste"]} -->
 
 ## ANT-06 — Sombra do Cais
-`cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 3 · rank: B · região: West Blue · coleção: NPC_BANK · raça: DET-RAC-02`
+`cultura: Portos de Detetives (DC / Vertigo) · tipo: combatente · classe: Vigia/Infiltrador · estágio: 3 · rank: B · região: Mar do Oeste · coleção: NPC_BANK · raça: DET-RAC-02`
 **Aparência:** Noitino de porte leve e passos mudos, olhos grandes cor de âmbar sob gorro fundo de lã cinza, cachecol escuro cobrindo o queixo, casaco curto de lona preta sem emblemas e botas macias de bico dobrado com ganchos no cinto.
 **Raça:** Noitino
-<!-- dados: {"_col":"NPC_BANK","_ord":183,"id":"ANT-06","name":"Sombra do Cais","aliases":[],"gender":"x","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":3,"rank":"B","regionBase":"West Blue","locId":null,"place":"","role":"Vigilante ambíguo de beco.","bandException":null,"sealed":false,"antagonist":true,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":183,"id":"ANT-06","name":"Sombra do Cais","aliases":[],"gender":"x","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Infiltrador","crewClass":"Vigia/Infiltrador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":3,"rank":"B","regionBase":"Mar do Oeste","locId":null,"place":"","role":"Vigilante ambíguo de beco.","bandException":null,"sealed":false,"antagonist":true,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Oeste","vigia"]} -->
 
 ## pessoa-edson-barcellos — Edson Barcellos
 `cultura: Portos de Detetives (DC / Vertigo) · fonte: lore nova (pessoa comum) · raça: DET-RAC-05`
-ID: a definir; 68 anos; Acendedor de lampiões; Ilha do Gasômetro (West Blue); Sem poder (—)
+ID: a definir; 68 anos; Acendedor de lampiões; Ilha do Gasômetro (Mar do Oeste); Sem poder (—)
 **Rotina:** Manhã limpa vidros; tarde checa válvulas; noite acende postes com vara; madrugada busca vazamentos.
 **Quer/Teme:** Manter a avenida clara até aposentar; sabotarem o registro principal de gás.
 **Segredo/Laço:** Sabe quais telhados têm vigílias à noite, mas nunca olha para cima; avô de Mário Reis.
 **Costume:** Leva apito de latão no colete e cheira a válvula antes de riscar fósforo.
 **Pedido/Sem ajuda:** Pavios e chaves de registro; dois quarteirões ficam no escuro e viram ponto de assalto.
 **Marco 2 (Noite das risadas no Gasômetro):** Lidera a troca das válvulas com apoio de Godinho.
-- "Rua escura no West Blue tem dono rápido, capitão. Deixa eu acender esse poste primeiro."
+- "Rua escura no Mar do Oeste tem dono rápido, capitão. Deixa eu acender esse poste primeiro."
 - "Se sentir cheiro doce perto do cano de gás, corre sem acender cigarro."
 **Papel:** Acendedor de lampiões; quer manter a avenida clara até aposentar.
 **Aparência:** Fuligino idoso e esguio de pele morena acinzentada com manchas naturais de carvão nas têmporas e nas mãos, sobrancelhas grisalhas grossas, colete de brim escuro com apito de latão no bolso, camisa de algodão cru e vara comprida de acender postes apoiada no ombro.
 **Raça:** Fuligino
-<!-- dados: {"_col":"WORLD_FOLK","_ord":88,"id":"PESSOA-EDSON-BARCELLOS","name":"Edson Barcellos","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"acendedor de lampiões","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha do Gasômetro","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":68,"ageGroup":"idoso","common":true,"tags":["civil","West Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":88,"id":"PESSOA-EDSON-BARCELLOS","name":"Edson Barcellos","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"acendedor de lampiões","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Oeste","locId":null,"place":"Ilha do Gasômetro","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":68,"ageGroup":"idoso","common":true,"tags":["civil","Mar do Oeste"]} -->
 
 ## pessoa-neusa-pecanha — Neusa Peçanha
 `cultura: Portos de Detetives (DC / Vertigo) · fonte: lore nova (pessoa comum) · raça: DET-RAC-04`
-ID: a definir; 43 anos; Barqueira de travessia na neblina; Porto de Cobre (West Blue); Sem poder (—)
+ID: a definir; 43 anos; Barqueira de travessia na neblina; Porto de Cobre (Mar do Oeste); Sem poder (—)
 **Rotina:** Manhã limpa o farol de proa; tarde cruza operários entre docas; noite leva turnos da fábrica; madrugada dorme no barco.
 **Quer/Teme:** Pagar a reforma do motor leve; cartel cobrar taxa dobrada na sua rampinha.
 **Segredo/Laço:** Transporta testemunhas grátis ao outro lado quando a guarda falha; amiga de Agenor Novaes.
@@ -227,11 +227,11 @@ ID: a definir; 43 anos; Barqueira de travessia na neblina; Porto de Cobre (West 
 **Papel:** Barqueira de travessia na neblina; quer pagar a reforma do motor leve.
 **Aparência:** Drenana de ombros firmes e pele lisa azul-ardósia com três fendas estreitas na base do pescoço cobertas por lenço úmido, cabelo escuro curto molhado de névoa, jaqueta amarela gasta de lona encerada e buzina de latão presa ao pulso.
 **Raça:** Drenano
-<!-- dados: {"_col":"WORLD_FOLK","_ord":89,"id":"PESSOA-NEUSA-PECANHA","name":"Neusa Peçanha","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de travessia na neblina","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":"LOC-002","place":"Porto de Cobre","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":43,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":89,"id":"PESSOA-NEUSA-PECANHA","name":"Neusa Peçanha","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de travessia na neblina","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Oeste","locId":"LOC-002","place":"Porto de Cobre","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":43,"ageGroup":"adulto","common":true,"tags":["civil","Mar do Oeste"]} -->
 
 ## pessoa-mario-reis — Mário Reis
 `cultura: Portos de Detetives (DC / Vertigo) · fonte: lore nova (pessoa comum) · raça: DET-RAC-05`
-ID: a definir; 10 anos; Engraxate de praça; Ilha do Gasômetro (West Blue); Sem poder (—)
+ID: a definir; 10 anos; Engraxate de praça; Ilha do Gasômetro (Mar do Oeste); Sem poder (—)
 **Rotina:** Manhã engraxa botas perto do cais; tarde vende jornais dobrados; noite janta com o avô; madrugada dorme cedo.
 **Quer/Teme:** Comprar uma bicicleta de entrega; um grandalhão derrubar sua caixa de escovas.
 **Segredo/Laço:** Reconhece metade dos capangas do porto só pelo barro preso na sola das botas; neto de Edson Barcellos.
@@ -243,11 +243,11 @@ ID: a definir; 10 anos; Engraxate de praça; Ilha do Gasômetro (West Blue); Sem
 **Papel:** Engraxate de praça; quer comprar uma bicicleta de entrega.
 **Aparência:** Fuligino franzino e sorridente de pele cinza-morena com pontas dos dedos escuras de nascença e mancha leve de graxa na bochecha, camisa de flanela fechada sob macacão cinza remendado, gorro de lã marrom e caixa de madeira com duas escovas pendurada no ombro.
 **Raça:** Fuligino
-<!-- dados: {"_col":"WORLD_FOLK","_ord":90,"id":"PESSOA-MARIO-REIS","name":"Mário Reis","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"engraxate de praça","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha do Gasômetro","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","West Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":90,"id":"PESSOA-MARIO-REIS","name":"Mário Reis","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"engraxate de praça","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Oeste","locId":null,"place":"Ilha do Gasômetro","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","Mar do Oeste"]} -->
 
 ## pessoa-norma-seixas — Norma Seixas
 `cultura: Portos de Detetives (DC / Vertigo) · fonte: lore nova (pessoa comum) · raça: DET-RAC-03`
-ID: a definir; 74 anos; Costureira de capas de chuva; Baía da Gárgula (West Blue); Sem poder (—)
+ID: a definir; 74 anos; Costureira de capas de chuva; Baía da Gárgula (Mar do Oeste); Sem poder (—)
 **Rotina:** Manhã corta pano encerado; tarde costura capuzes largos; noite toma caldo; madrugada ouve a chuva no telhado.
 **Quer/Teme:** Manter a loja aberta sem dever a cartel; a umidade estragar seus rolos de tecido.
 **Segredo/Laço:** Remenda grátis capas rasgadas deixadas na sua varanda de madrugada sem perguntar de quem são; tia de Cármen Lobato.
@@ -259,11 +259,11 @@ ID: a definir; 74 anos; Costureira de capas de chuva; Baía da Gárgula (West Bl
 **Papel:** Costureira de capas de chuva; quer manter a loja aberta sem dever a cartel.
 **Aparência:** Lajina idosa e firme de pele fosca cor de calcário claro, cabelos brancos presos num coque baixo com alfinete de osso, óculos grossos na ponta do nariz, avental cinza de bolsos fundos sobre blusa de lã azul e tesoura de ferro presa por cordão na cintura.
 **Raça:** Lajino
-<!-- dados: {"_col":"WORLD_FOLK","_ord":91,"id":"PESSOA-NORMA-SEIXAS","name":"Norma Seixas","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"costureira de capas de chuva","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Baía da Gárgula","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":74,"ageGroup":"idoso","common":true,"tags":["civil","West Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":91,"id":"PESSOA-NORMA-SEIXAS","name":"Norma Seixas","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"costureira de capas de chuva","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Oeste","locId":null,"place":"Baía da Gárgula","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":74,"ageGroup":"idoso","common":true,"tags":["civil","Mar do Oeste"]} -->
 
 ## pessoa-agenor-novaes — Agenor Novaes
 `cultura: Portos de Detetives (DC / Vertigo) · fonte: lore nova (pessoa comum) · raça: DET-RAC-06`
-ID: a definir; 37 anos; Garçom de clube noturno; Porto de Cobre (West Blue); Sem poder (—)
+ID: a definir; 37 anos; Garçom de clube noturno; Porto de Cobre (Mar do Oeste); Sem poder (—)
 **Rotina:** Manhã dorme; tarde lustra copos; noite serve chefes de cartel; madrugada varre cartas do chão.
 **Quer/Teme:** Abrir um café honesto de manhã; ouvir segredo grande demais na mesa errada.
 **Segredo/Laço:** Anota em guardanapos quais marinheiros foram trapaceados para avisar Neusa Peçanha; amigo dela.
@@ -275,11 +275,11 @@ ID: a definir; 37 anos; Garçom de clube noturno; Porto de Cobre (West Blue); Se
 **Papel:** Garçom de clube noturno; quer abrir um café honesto de manhã.
 **Aparência:** Diquense largo de antebraços grossos e pele escura acobreada, cabeça raspada e rosto sereno, camisa branca de punhos dobrados sob colete preto justo de garçom, calça grossa cinza-chumbo e pano limpo dobrado sobre o antebraço esquerdo.
 **Raça:** Diquense
-<!-- dados: {"_col":"WORLD_FOLK","_ord":92,"id":"PESSOA-AGENOR-NOVAES","name":"Agenor Novaes","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"garçom de clube noturno","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":"LOC-002","place":"Porto de Cobre","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":37,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":92,"id":"PESSOA-AGENOR-NOVAES","name":"Agenor Novaes","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"garçom de clube noturno","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Oeste","locId":"LOC-002","place":"Porto de Cobre","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":37,"ageGroup":"adulto","common":true,"tags":["civil","Mar do Oeste"]} -->
 
 ## pessoa-carmen-lobato — Cármen Lobato
 `cultura: Portos de Detetives (DC / Vertigo) · fonte: lore nova (pessoa comum) · raça: DET-RAC-03`
-ID: a definir; 16 anos; Aprendiz de chaveira; Baía da Gárgula (West Blue); Arsenal (est. 1, destrava); Rank D
+ID: a definir; 16 anos; Aprendiz de chaveira; Baía da Gárgula (Mar do Oeste); Arsenal (est. 1, destrava); Rank D
 **Rotina:** Manhã lima chaves; tarde abre portas emperradas; noite treina ganchos; madrugada dorme leve.
 **Quer/Teme:** Abrir oficina própria limpa; capangas a forçarem a arrombar armazéns de vizinhos.
 **Segredo/Laço:** Conhece o trinco das portas do bairro, mas só usa em emergência; sobrinha de Norma Seixas.
@@ -291,7 +291,7 @@ ID: a definir; 16 anos; Aprendiz de chaveira; Baía da Gárgula (West Blue); Ars
 **Papel:** Aprendiz de chaveira; quer abrir oficina própria limpa.
 **Aparência:** Lajina jovem e magra de pele clara em tom de giz frio, mãos de dedos largos e firmes, cabelo castanho preso em rabo curto sob boina de pano cinza, casaco fechado de sarja verde-escura com dois grampos na manga e avental curto de couro claro.
 **Raça:** Lajino
-<!-- dados: {"_col":"WORLD_FOLK","_ord":93,"id":"PESSOA-CARMEN-LOBATO","name":"Cármen Lobato","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aprendiz de chaveira","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":1,"rank":"D","gift":"abre qualquer tranca honesta e quase todas as outras","regionBase":"West Blue","locId":null,"place":"Baía da Gárgula","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","West Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":93,"id":"PESSOA-CARMEN-LOBATO","name":"Cármen Lobato","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"aprendiz de chaveira","entity":null,"body":null,"bodyNote":"","affinityId":"arsenal_vigilante","akumaType":null,"stage":1,"rank":"D","gift":"abre qualquer tranca honesta e quase todas as outras","regionBase":"Mar do Oeste","locId":null,"place":"Baía da Gárgula","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":16,"ageGroup":"jovem","common":true,"tags":["civil","Mar do Oeste"]} -->
 
 ## pessoa-walter-prado — Wálter Prado
 `cultura: Portos de Detetives (DC / Vertigo) · fonte: lore nova (pessoa comum) · raça: DET-RAC-01`
@@ -302,7 +302,7 @@ ID: a definir; 52 anos; Barqueiro de lanterna civil; Ilha do Farol de Sal e Cera
 **Costume:** Pinga cera na borda do remo antes de aceitar passageiro novo.
 **Pedido/Sem ajuda:** Cera pura e pavio duplo; o farol apaga na névoa e perde um dia.
 **Marco 6 (Mercado das Dívidas):** Trabalha tranquilo com os cobradores empurrados ao Inferno.
-- "Se você assinou papel esquisito num beco do West Blue, avisa antes de subir no bote."
+- "Se você assinou papel esquisito num beco do Mar do Oeste, avisa antes de subir no bote."
 - "Cera que queima verde significa dívida perto. Não sou eu que pago sua conta."
 **Papel:** Barqueiro de lanterna civil; quer aposentar longe da Fenda Rubra.
 **Aparência:** Humano corpulento de meia-idade com pele curtida de vento salgado, barba cerrada grisalha, capa pesada de oleado marrom sobre malha grossa de lã crua, botas de borracha alta e lanterna de latão apagada presa ao cinto de corda.
@@ -311,22 +311,22 @@ ID: a definir; 52 anos; Barqueiro de lanterna civil; Ilha do Farol de Sal e Cera
 
 ## pessoa-zuleica-matos — Zuleica Matos
 `cultura: Portos de Detetives (DC / Vertigo) · fonte: lore nova (pessoa comum) · raça: DET-RAC-01`
-ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem poder (—)
+ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (Mar do Oeste); Sem poder (—)
 **Rotina:** Manhã confere apólices na Balança de Prata; tarde vistoria cargas no cais; noite estuda leis; madrugada dorme tarde.
 **Quer/Teme:** Desmontar fraudes de seguros sem perder o emprego; um cartel queimar seu arquivo.
 **Segredo/Laço:** Guarda cópias duplicadas das apólices honestas numa caixa na casa da tia; filha de Wálter Prado.
 **Costume:** Confere o lacre de cera contra a luz do lampião antes de assinar qualquer papel.
 **Pedido/Sem ajuda:** Escolta curta ao cais com uma pasta de provas; capangas tomam a pasta no beco.
-**Marco 3 (Mercenário de um olho só):** Recebe proteção das vigílias e ajuda a fechar dois golpes na Grand Line.
+**Marco 3 (Mercenário de um olho só):** Recebe proteção das vigílias e ajuda a fechar dois golpes na Grande Linha.
 - "Seguro sem selo da Balança é papel de embrulhar peixe, capitão."
-- "Lê a letra pequena antes de carimbar. No West Blue, pressa custa o navio."
+- "Lê a letra pequena antes de carimbar. No Mar do Oeste, pressa custa o navio."
 **Papel:** Arquivista de seguros; quer desmontar fraudes de seguros sem perder o emprego.
 **Aparência:** Humana esguia e atenta de pele clara sardenta, cabelos castanhos presos com fita azul-escura, casaco reto de lã bege sobre camisa branca abotoada até o pescoço, luvas finas de algodão e pasta pesada de couro com lacre de cera contra o peito.
 **Raça:** Humano dos Portos
-<!-- dados: {"_col":"WORLD_FOLK","_ord":95,"id":"PESSOA-ZULEICA-MATOS","name":"Zuleica Matos","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"arquivista de seguros","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":"LOC-002","place":"Porto de Cobre","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":25,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":95,"id":"PESSOA-ZULEICA-MATOS","name":"Zuleica Matos","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Portos de Detetives (DC / Vertigo)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"arquivista de seguros","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Oeste","locId":"LOC-002","place":"Porto de Cobre","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":25,"ageGroup":"adulto","common":true,"tags":["civil","Mar do Oeste"]} -->
 
 ## DET-CAN-barbara-gordon — Renata Borges
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
 **Facção:** Sentinela da Beira da Noite
@@ -340,7 +340,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** criação do jogo
 
 ## DET-CAN-tim-drake — Mauro Mendes
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
 **Facção:** Sentinela da Beira da Noite
@@ -354,7 +354,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** criação do jogo
 
 ## DET-CAN-jason-todd — Vagner Novais
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Blüdhaven (Cais Sujo)
 **Facção:** Sentinela da Beira da Noite
@@ -368,7 +368,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** criação do jogo
 
 ## DET-CAN-damian-wayne — Cauê Montenegro
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Mansão do Morcego (Penhasco) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Mansão do Morcego (Penhasco) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Mansão do Morcego (Penhasco)
 **Facção:** Sentinela da Beira da Noite
@@ -410,7 +410,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** criação do jogo
 
 ## DET-CAN-duas-caras-harvey — Plínio Padilha
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha dos Tribunais
 **Facção:** Companhia do Cais Cinzento
@@ -424,7 +424,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** criação do jogo
 
 ## DET-CAN-charada-edward — Lúcio Verbete
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
 **Facção:** Companhia do Cais Cinzento
@@ -438,7 +438,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** criação do jogo
 
 ## DET-CAN-espantalho-jonathan — Tadeu Valeriana
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Arkham (Ilha Asilo)
 **Facção:** Companhia do Cais Cinzento
@@ -466,7 +466,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** criação do jogo
 
 ## DET-CAN-hera-venenosa-pamela — Dália Carqueja
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
 **Facção:** Roda das Velas Molhadas
@@ -480,7 +480,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** criação do jogo
 
 ## DET-CAN-senhor-frio-victor — Nicanor Vidral
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha do Gasômetro
 **Facção:** Companhia do Cais Cinzento
@@ -494,7 +494,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** criação do jogo
 
 ## DET-CAN-zatanna-zatara — Ofélia Ribalta
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Becos de Soho na Neblina · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Becos de Soho na Neblina · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Becos de Soho na Neblina
 **Facção:** Roda das Velas Molhadas
@@ -508,7 +508,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** criação do jogo
 
 ## DET-CAN-etrigan-jasao — Ambrósio Sinete
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha do Farol de Sal e Cera
 **Facção:** Roda das Velas Molhadas
@@ -522,7 +522,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** criação do jogo
 
 ## DET-CAN-questao-vic-sage — Plínio Gazeta
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha dos Tribunais
 **Facção:** Guarda Honesta do Porto
@@ -536,7 +536,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** criação do jogo
 
 ## DET-CAN-canario-negro-dinah — Renata Campana
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Star City (Porto Verde) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: S · papel: canônico · ilha: Star City (Porto Verde) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Star City (Porto Verde)
 **Facção:** Sentinela da Beira da Noite
@@ -550,7 +550,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** criação do jogo
 
 ## DET-CAN-cacadora-helena — Mônica Virol
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: canônico · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Blüdhaven (Cais Sujo)
 **Facção:** Sentinela da Beira da Noite
@@ -564,7 +564,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** criação do jogo
 
 ## DET-CAN-mulher-gaviao-shayera — Inês Prumo
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: SS · papel: canônico · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha do Farol de Sal e Cera
 **Facção:** Roda das Velas Molhadas
@@ -578,7 +578,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** criação do jogo
 
 ## DET-ORG-01 — Arnaldo Escrivão
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: E · papel: original · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: E · papel: original · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha dos Tribunais
 **Facção:** Ronda da Vela Limpa
@@ -589,7 +589,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-02 — Sônia Arquivista
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha dos Tribunais
 **Facção:** Ronda da Vela Limpa
@@ -600,7 +600,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-03 — Orestes Inspetor
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
 **Facção:** Ronda da Vela Limpa
@@ -611,7 +611,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-04 — Claudete Perita
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
 **Facção:** Ronda da Vela Limpa
@@ -622,7 +622,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-05 — Humberto Guarda
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
 **Facção:** Ronda da Vela Limpa
@@ -633,7 +633,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-06 — Ieda Repórter
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: E · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: E · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
 **Facção:** Ronda da Vela Limpa
@@ -644,7 +644,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-07 — Teodoro Mordomo
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Mansão do Morcego (Penhasco) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Mansão do Morcego (Penhasco) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Mansão do Morcego (Penhasco)
 **Facção:** Sentinela da Beira da Noite
@@ -655,7 +655,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-08 — Gisela Enfermeira
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Gotham (Porto Nevoeiro) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Gotham (Porto Nevoeiro)
 **Facção:** Sentinela da Beira da Noite
@@ -666,7 +666,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-09 — Rômulo Vigia
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Arkham (Ilha Asilo)
 **Facção:** Ronda da Vela Limpa
@@ -677,7 +677,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-10 — Márcia Médica
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Arkham (Ilha Asilo) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Arkham (Ilha Asilo)
 **Facção:** Ronda da Vela Limpa
@@ -688,7 +688,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-11 — Júlio Estivador
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Baía da Gárgula
 **Facção:** Companhia do Cais Cinzento
@@ -699,7 +699,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-12 — Berenice Contadora
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha do Gasômetro
 **Facção:** Companhia do Cais Cinzento
@@ -710,7 +710,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-13 — Osvaldo Capanga
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Baía da Gárgula
 **Facção:** Companhia do Cais Cinzento
@@ -721,7 +721,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-14 — Clarissa Livreiro
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Becos de Soho na Neblina · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Becos de Soho na Neblina · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Becos de Soho na Neblina
 **Facção:** Roda das Velas Molhadas
@@ -732,7 +732,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-15 — Ezequiel Sacristão
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Catedral das Corujas · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Catedral das Corujas · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Catedral das Corujas
 **Facção:** Roda das Velas Molhadas
@@ -743,7 +743,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-16 — Dirce Herbalista
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Becos de Soho na Neblina · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Becos de Soho na Neblina · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Becos de Soho na Neblina
 **Facção:** Roda das Velas Molhadas
@@ -754,7 +754,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-17 — Norberto Faroleiro
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha do Farol de Sal e Cera
 **Facção:** Roda das Velas Molhadas
@@ -765,7 +765,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-18 — Flávio Acrobata
-`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Blüdhaven (Cais Sujo)
 **Facção:** Sentinela da Beira da Noite
@@ -776,7 +776,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-19 — Lourdes Carpinteira
-`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Star City (Porto Verde) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Star City (Porto Verde) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Star City (Porto Verde)
 **Facção:** Sentinela da Beira da Noite
@@ -787,7 +787,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-20 — Sérgio Arqueiro
-`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Star City (Porto Verde) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Star City (Porto Verde) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Star City (Porto Verde)
 **Facção:** Sentinela da Beira da Noite
@@ -798,7 +798,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-21 — Elisa Pescadora
-`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: E · papel: original · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: E · papel: original · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Blüdhaven (Cais Sujo)
 **Facção:** Sentinela da Beira da Noite
@@ -809,7 +809,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-22 — Caetano Barqueiro
-`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: D · papel: original · ilha: Blüdhaven (Cais Sujo) · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Blüdhaven (Cais Sujo)
 **Facção:** Companhia do Cais Cinzento
@@ -820,7 +820,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-23 — Adelaide Jornalista
-`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Docas de Metrópolis Alta · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Docas de Metrópolis Alta · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Docas de Metrópolis Alta
 **Facção:** Ronda da Vela Limpa
@@ -831,7 +831,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-24 — Evaristo Engenheiro
-`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Docas de Metrópolis Alta · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Docas de Metrópolis Alta · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Docas de Metrópolis Alta
 **Facção:** Ronda da Vela Limpa
@@ -842,7 +842,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-25 — Fátima Sentinela
-`mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Docas de Metrópolis Alta · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Docas de Metrópolis Alta · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Docas de Metrópolis Alta
 **Facção:** Ronda da Vela Limpa
@@ -853,7 +853,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-26 — Vítor Espião
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Catedral das Corujas · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: A · papel: original · ilha: Catedral das Corujas · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Catedral das Corujas
 **Facção:** Sindicato da Chave de Cera
@@ -886,7 +886,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-29 — Luísa Mensageira
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · papel: original · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha do Farol de Sal e Cera
 **Facção:** Roda das Velas Molhadas
@@ -897,7 +897,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Fonte:** adaptacao/portos-de-detetives
 
 ## DET-ORG-30 — Antônio Ferreiro
-`mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
+`mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · papel: original · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS · raça: DET-RAC-01`
 **Cultura:** Portos de Detetives (DC / Vertigo)
 **Ilha:** Ilha do Gasômetro
 **Facção:** Sentinela da Beira da Noite
@@ -907,7 +907,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Raça:** Humano dos Portos
 **Fonte:** adaptacao/portos-de-detetives
 ## DET-ORG-31 — Ademir Camargo
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Humanos dos Portos · papel: fiscal de lastro · ilha: Porto de Cobre · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Humanos dos Portos · papel: fiscal de lastro · ilha: Porto de Cobre · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Confere peso de barril nas balanças de cais e denuncia quando a madeira vem oca para esconder contrabando.
 **Aparência:** Humano de pele parda ressecada, ombros largos de remo, cabelo grisalho curto sob quepe de lona marrom, casaco impermeável com bolsos fundos e prumo de chumbo preso ao cinto.
 **Raça:** Humano dos Portos
@@ -921,7 +921,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não brigo com estivador honesto, moço. Só me explica por que o manifesto trocou a tinta bem na linha do cobre."
 
 ## DET-ORG-32 — Dalva Pinheiro
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Noitinos · papel: olheira de campanário · ilha: Porto Nevoeiro · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Noitinos · papel: olheira de campanário · ilha: Porto Nevoeiro · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Corre pelas calhas de zinco vigiando entregas fora de hora e deixa risco de giz branco avisando emboscada aos aliados.
 **Aparência:** Noitina magra e esguia, clavículas marcadas, olhos de âmbar bem afastados sob capuz de sarja chumbo, pés descalços de sola calosa e corda curta enrolada na cintura.
 **Raça:** Noitino
@@ -935,7 +935,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não precisa subir na escada atrás de mim. Meu salto gasta menos fôlego quando não tem bota pesada rangendo no zinco."
 
 ## DET-ORG-33 — Anselmo Bastos
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Lajinos · papel: tabelião de dívidas · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Lajinos · papel: tabelião de dívidas · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Redige contratos de cais com cláusula escondida na dobra do papel e cobra favores antigos sem alçar a voz.
 **Aparência:** Lajino de tronco quadrado e pele cor de calcário claro, dedos de nós largos manchados de nanquim, colete de lã preta abotoado até o pescoço e óculos de aro fino.
 **Raça:** Lajino
@@ -949,7 +949,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Tira essa ameaça da minha escrivaninha que papel seco pega fogo fácil. Aqui se perde o barco com tinta barata, rapaz."
 
 ## DET-ORG-34 — Arlindo Nogueira
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Drenanos · papel: limpador de comportas · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Drenanos · papel: limpador de comportas · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Mergulha nos canais de esgoto químico para recolher frascos descartados e prepara neutralize barato para gases de rua.
 **Aparência:** Drenano flexível de pele azul-ardósia úmida, três fendas de brânquia abaixo da mandíbula tapadas por cachecol de pano grosso, mãos levemente palmadas e avental de borracha remendado.
 **Raça:** Drenano
@@ -963,7 +963,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Toma esse frasco de vinagre e cal. Passa no lenço antes de descer pro canal, senão volta tossindo até a próxima semana."
 
 ## DET-ORG-35 — Creusa Abrantes
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Fuliginos · papel: vendedora de pavios · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Fuliginos · papel: vendedora de pavios · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Trança pavios embebidos em cinza de ossos e resina para afastar pragas de neblina sem acordar cobradores de pacto.
 **Aparência:** Fuligina esguia de pele cinza-escura manchada de carvão nas têmporas, dedos finos chamuscados, xale de flanela cor de ferrugem e balaio de vime cheio de velas grossas.
 **Raça:** Fuligino
@@ -977,7 +977,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Se a chama ficar verde, tranca a escotilha e paga o que deve. Não vendo milagre pra quem já vendeu a própria sombra."
 
 ## DET-ORG-36 — Baltazar Siqueira
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Diquenses · papel: operador de guincho · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Diquenses · papel: operador de guincho · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Instala cabos de aço curtos entre telhados vizinhos e dispara arpões de mola para travar carga ou barco fugitivo.
 **Aparência:** Diquense largo de pescoço curto e pele acobreada grossa, antebraços grossos marcados de queimadura de corda, colete de couro cru e besta de alavanca presa no quadril.
 **Raça:** Diquense
@@ -991,7 +991,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "A corda encerada custa o dobro da seca, mas não parte na chuva. Escolhe agora se prefere pagar ou nadar."
 
 ## DET-ORG-37 — Célia Andrade
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: E · raça: Humanos dos Portos · papel: escriba de plantão · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: E · raça: Humanos dos Portos · papel: escriba de plantão · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Copia depoimentos de estivadores feridos e compara caligrafia de recibos falsos para evitar prisão errada.
 **Aparência:** Humana de baixa estatura e pele clara sardenta, cabelo castanho preso por lápis de madeira, avental azul cheio de manchas de mata-borrão e pequena lupa no cordão.
 **Raça:** Humano dos Portos
@@ -1005,7 +1005,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não encosta o copo molhado na folha do cartório. Um borrão aqui dá brecha pro advogado soltar dois capangas."
 
 ## DET-ORG-38 — Néstor Pacheco
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Noitinos · papel: arrombador de sótão · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Noitinos · papel: arrombador de sótão · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Escala paredes lisas pelas juntas de argamassa para recuperar livros contábeis roubados ou provas trancadas no alto.
 **Aparência:** Noitino comprido de braços finos e olhos cinza-amarelados, cabelos ralos penteados pra trás, suéter preto remendado nos cotovelos e bolsa de ganchos de latão.
 **Raça:** Noitino
@@ -1019,7 +1019,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Puxa essa corrente devagar que a argola enferrujou ontem. Se cair na calçada, os vigias acordam o quarteirão inteiro."
 
 ## DET-ORG-39 — Glória Mendanha
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Lajinos · papel: mediadora de leilão · ilha: Porto de Cobre · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Lajinos · papel: mediadora de leilão · ilha: Porto de Cobre · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Preside vendas fechadas de cargas apreendidas e mantém o livro de preços onde pirata e guarda se toleram em silêncio.
 **Aparência:** Lajina de ombros retos e pele de giz cinza sem brilho, cabelos prateados em coque duro, vestido cinza-chumbo de gola alta e martelinho de ferro escuro.
 **Raça:** Lajino
@@ -1033,7 +1033,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "O navio de vocês vale pouco se não tiver quem compre o sal que traz. Fica quieto e escuta o segundo preço."
 
 ## DET-ORG-40 — Sueli Dantas
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Drenanos · papel: preparadora de salmoura · ilha: Porto Nevoeiro · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Drenanos · papel: preparadora de salmoura · ilha: Porto Nevoeiro · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Destila misturas lacrimogêneas fracas e antídotos caseiros de peixe salgado para equipes que patrolam os becos baixos.
 **Aparência:** Drenana esguia de pele cinza-esverdeada, cabelo curto e molhado preso por lenço amarelo, avental encerado e fileira de frascos amarrados num cinto largo de lona.
 **Raça:** Drenano
@@ -1047,7 +1047,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Essa pasta tira o ardor da fumaça amarela, mas deixa a cara fedendo a sardinha velha por três dias."
 
 ## DET-ORG-41 — Elói Fonseca
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Fuliginos · papel: zelador de incenso · ilha: Catedral das Corujas · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Fuliginos · papel: zelador de incenso · ilha: Catedral das Corujas · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Queima misturas de breu e casca de noz nos altares laterais para abafar rastros ocultos e testar mentiras com fumaça densa.
 **Aparência:** Fuligino alto de costelas salientes e pele opaca manchada de cinza nas narinas, túnica escura de lã raspada e turíbulo de ferro curto preso por corrente grossa.
 **Raça:** Fuligino
@@ -1061,7 +1061,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não segura a corrente quente com a mão seca. A brasa não quer saber quem te mandou bater nessa porta."
 
 ## DET-ORG-42 — Carmela Duarte
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Diquenses · papel: reparadora de cabos · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Diquenses · papel: reparadora de cabos · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Mantém tensionados os cabos-guia esticados entre os tanques de gás e arma redes de contenção quando há sabotagem noturna.
 **Aparência:** Diquense atarracada de pele cinza-bronze e calos espessos nas palmas, tranças curtas amarradas com arame fino, macacão de brim e alicate grande no cinto.
 **Raça:** Diquense
@@ -1075,7 +1075,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Abaixa a cabeça quando esse fio vibrar. Se ele partir perto do poste, leva junto o chapéu e a orelha."
 
 ## DET-ORG-43 — Rubem Batista
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Humanos dos Portos · papel: fotógrafo de cais · ilha: Porto Nevoeiro · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Humanos dos Portos · papel: fotógrafo de cais · ilha: Porto Nevoeiro · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Registra em chapas de vidro os restos de arrombamento e as placas de barco que saem sem bandeira no meio da neblina.
 **Aparência:** Humano magro de pele clara cansada, bigode fino torto, jaqueta surrada manchada de prata química e maleta de madeira com tripé dobrado às costas.
 **Raça:** Humano dos Portos
@@ -1089,7 +1089,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Chapa de vidro queima caro e quebra fácil. Me paga primeiro antes que eu revele quem desceu aquele barril."
 
 ## DET-ORG-44 — Iara Cavalcante
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Noitinos · papel: estafeta de telhado · ilha: Porto de Cobre · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Noitinos · papel: estafeta de telhado · ilha: Porto de Cobre · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Leva bilhetes lacrados entre sobrados em minutos sem encostar o pé na calçada molhada vigiada pelos cartéis.
 **Aparência:** Noitina baixa e ágil de olhos mel-escuro, cabelo preto desgrenhado, túnica leve cinza com tiras nos tornozelos e bornal de couro seco atravessado no peito.
 **Raça:** Noitino
@@ -1103,7 +1103,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Bilhete sem lacre custa menos, mas se a chuva abrir o envelope eu não pago papel novo pra ninguém."
 
 ## DET-ORG-45 — Heitor Moraes
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Lajinos · papel: estrategista de doca · ilha: Porto Nevoeiro · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Lajinos · papel: estrategista de doca · ilha: Porto Nevoeiro · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Desenha rotas alternativas para escoar mercadoria quando a patrulha bloqueia a barra e calcula o prejuízo de cada tiro trocado.
 **Aparência:** Lajino alto de pele cinza-areia, testa larga e barba aparada rente, capa longa azul-petróleo sobre paletó seco e tubo de metal com mapas enrolados.
 **Raça:** Lajino
@@ -1117,7 +1117,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Se não me disser quanto dinheiro tem pra perder hoje, não me faz desperdiçar mapa bom com briga de bote."
 
 ## DET-ORG-46 — Gervásio Ribeiro
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Drenanos · papel: médico de porão · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Drenanos · papel: médico de porão · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Neutraliza venenos de agulha barata e trata queimaduras de gás sulfuroso num sótão molhado que não pergunta nome.
 **Aparência:** Drenano robusto de pele chumbo lustrosa, fendas laterais discretas sob gola de linho, óculos redondos embaçados e mala de lata com garrafas escuras.
 **Raça:** Drenano
@@ -1131,7 +1131,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não interessa quem te mandou pro canal. Deita na mesa, cospe o gosto doce e paga o curativo em moeda boa."
 
 ## DET-ORG-47 — Jandira Almeida
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Fuliginos · papel: leitora de cinza · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Fuliginos · papel: leitora de cinza · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Queima pedaços de corda ou roupa abandonada para saber se uma maldição de dívida pegou no casco de um navio recém-chegado.
 **Aparência:** Fuligina de meia-idade com pele morena opaca e marcas escuras nos dedos, cabelos presos em lenço preto, saia pesada de sarja e tigela de barro lascada.
 **Raça:** Fuligino
@@ -1145,7 +1145,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Deixa a madeira podre fora do farol ou a praga sobe na escada. Quebrar a tábua sai mais barato que queimar o casco."
 
 ## DET-ORG-48 — Durval Peixoto
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Diquenses · papel: lanceiro de trapiche · ilha: Porto de Cobre · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Diquenses · papel: lanceiro de trapiche · ilha: Porto de Cobre · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Guarda as saídas estreitas entre armazéns disparando virotes curtos com ponta cega para desarmar saqueador sem furar tonel.
 **Aparência:** Diquense imenso de pele acobreada e ombros redondos, cicatriz no nariz chato, jaleco sem manga de couro espesso e besta pesada de ferro batido.
 **Raça:** Diquense
@@ -1159,7 +1159,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não corre pra trás dos barris de óleo que eu erro pouco, mas quando erro a faísca estraga o frete inteiro."
 
 ## DET-ORG-49 — Iraci Rezende
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Humanos dos Portos · papel: farejadora de pólvora · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Humanos dos Portos · papel: farejadora de pólvora · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Examina fendas de janela e caixotes chamuscados para apontar que tipo de pavio e quanto tempo atrás o estopim correu.
 **Aparência:** Humana esguia de pele oliva, cabelo escuro cortado rente na nuca, avental cinza com bolsos de escova fina e pinça de latão sempre entre os dedos.
 **Raça:** Humano dos Portos
@@ -1173,7 +1173,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Tira a bota do assoalho molhado que você tá apagando a fuligem fina. Fica na porta e deixa eu varrer primeiro."
 
 ## DET-ORG-50 — Ulisses Farias
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Noitinos · papel: guarda-teto · ilha: Catedral das Corujas · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Noitinos · papel: guarda-teto · ilha: Catedral das Corujas · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Vigia a linha de cumeeiras ao redor da torre principal e derruba intrusos no escuro usando cordas de queda sem disparar alarme.
 **Aparência:** Noitino seco de braços longos e olhos de âmbar frio, capote cinza curto que não bate nos tornozelos e duas luvas de couro com cravos baixos de ferro.
 **Raça:** Noitino
@@ -1187,7 +1187,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "A catedral não recebe curioso depois do toque das dez. Volta pro cais antes que o vento te empurre pro vazio."
 
 ## DET-ORG-51 — Lídia Gouveia
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Lajinos · papel: cambista de apólices · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Lajinos · papel: cambista de apólices · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Calcula prêmios e multas de cargas perdidas na neblina, vendendo proteção legal que às vezes segura mais que escolta armada.
 **Aparência:** Lajina mediana de pele clara opaca, unhas grossas e retas sem esmalte, casaco de lã verde-musgo e ábaco de osso preso numa corrente no punho.
 **Raça:** Lajino
@@ -1201,7 +1201,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "O teu capitão assinou uma cláusula ruim no último porto. Dá pra desfazer no cartório, mas custa um barril limpo."
 
 ## DET-ORG-52 — Telma Sampaio
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Drenanos · papel: traficante de fumaça · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Drenanos · papel: traficante de fumaça · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Vende potes de barro cheios de fumaça espessa de óleo de baleia e enxofre doce para fuga rápida em becos apertados.
 **Aparência:** Drenana ágil de pele cinza-azulada, pálpebra fina que pisca de lado, blusa larga manchada de cinza e bolsa impermeável de pano cru no quadril.
 **Raça:** Drenano
@@ -1215,7 +1215,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Fumaça verde chama atenção da guarda; a cinza custa um trocado a mais, mas parece vapor de lavanderia."
 
 ## DET-ORG-53 — Ismael Brito
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Fuliginos · papel: marcador de limiar · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Fuliginos · papel: marcador de limiar · ilha: Ilha do Farol de Sal e Cera · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Pinta linhas de sal grosso e carvão de forno nos portais de pedra para impedir que dívidas cobradas à força cruzem a soleira.
 **Aparência:** Fuligino magro e comprido de pele cinza opaca, barba curta chamuscada, jaleco de lona grossa e pote de ferro com giz negro amarrado na mão.
 **Raça:** Fuligino
@@ -1229,7 +1229,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Se alguém do teu grupo carrega contrato estranho no bolso, a linha quebra na hora e o calor sobe até o telhado."
 
 ## DET-ORG-54 — Edna Teixeira
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Diquenses · papel: armadora de barricada · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Diquenses · papel: armadora de barricada · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Dispara ganchos de amarra entre postes opostos para frear carroças de fuga e fecha becos inteiros com corrente grossa em segundos.
 **Aparência:** Diquense alta de ombros enormes e pele escura acobreada, cabelo curto em tranças apertadas, avental de couro e carretel de cabo metálico no cinto largo.
 **Raça:** Diquense
@@ -1243,7 +1243,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Abaixa a lanterna e sai do meio da linha. Quando eu travo o gancho no poste, o cabo volta chicoteando."
 
 ## DET-ORG-55 — Gilberto Lemos
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Humanos dos Portos · papel: procurador de doca · ilha: Porto Nevoeiro · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Humanos dos Portos · papel: procurador de doca · ilha: Porto Nevoeiro · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Monta dossiês completos contra chefões de cais e arma alianças curtas entre guardas pobres e vigias de telhado quando o aperto sobe.
 **Aparência:** Humano alto de ombros arqueados e pele parda clara, cabelo castanho bagunçado sob chapéu gasto, sobretudo cinza de gola levantada e pasta de couro amarrada com barbante.
 **Raça:** Humano dos Portos
@@ -1257,7 +1257,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Se você guardar essa pasta no seu navio até amanhã, eu seguro a patrulha na curva. Caso contrário, não tenho como cobrir teu lado."
 
 ## DET-ORG-56 — Cícero Caldas
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Noitinos · papel: olheiro de farol · ilha: Cais do Faroleiro Negro · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Noitinos · papel: olheiro de farol · ilha: Cais do Faroleiro Negro · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Fica empoleirado nas vigas de ferro do farol contando remadas silenciosas e avisa os pescadores quando escuna pirata fecha a barra.
 **Aparência:** Noitino seco de pescoço fino e olhos mel-claro sob sobrancelhas ralas inclinadas, capa verde-musgo sem manga e luneta curta presa no antebraço por tira de couro.
 **Raça:** Noitino
@@ -1271,7 +1271,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não acende lampião aqui em cima. Da altura do farol qualquer faísca conta quantas cabeças estão no terraço."
 
 ## DET-ORG-57 — Moacir Queiroz
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Lajinos · papel: carregador de cofres · ilha: Escarpada das Almas Profunda · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Lajinos · papel: carregador de cofres · ilha: Escarpada das Almas Profunda · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Transporta caixas lacradas de documentos entre cartórios e bancos usando pranchas de pedra para fugir de arrombamento na estrada.
 **Aparência:** Lajino compacto de pele cor de areia fria, ombros caídos mas firmes, jaqueta cinza de lona grossa e cinto largo com duas chaves quadradas de ferro.
 **Raça:** Lajino
@@ -1285,7 +1285,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Mudaram a rota do malote sem carimbo novo. Enquanto eu não ver o selo certo, esse papel não sai da minha mão."
 
 ## DET-ORG-58 — Jonas Medeiros
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: E · raça: Drenanos · papel: catador de frascos · ilha: Refúgio da Névoa Sereno · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: E · raça: Drenanos · papel: catador de frascos · ilha: Refúgio da Névoa Sereno · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Recolhe garrafas jogadas da maré vinda de fundições vizinhas e separa vidro limpo de resíduo que pode queimar pele de marinheiro.
 **Aparência:** Drenano jovem e franzino de pele cinza-esverdeada, três fendas de brânquia bem marcadas sob gola alta de tricô azul, dedos palmados e saco de rede cheio de vidros.
 **Raça:** Drenano
@@ -1299,7 +1299,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Pago duas moedas pelo caixote de vidro inteiro sem rachadura. Só não traz frasco quente que eu já perdi dois dedos."
 
 ## DET-ORG-59 — Odete Cavalari
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Fuliginos · papel: benzedeira de cais · ilha: Ilhote dos Pescadores Pacífico · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Fuliginos · papel: benzedeira de cais · ilha: Ilhote dos Pescadores Pacífico · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Costura saquinhos de sal grosso, cinza de lareira e palha trançada na dobra de redes velhas para afugentar má sorte de travessia.
 **Aparência:** Fuligina idosa e encurvada de pele cinza manchada de fuligem nas dobras da mão, cabelo branco num coque baixo, xale preto de lã grossa e rosário de pedras de rio.
 **Raça:** Fuligino
@@ -1313,7 +1313,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não joga o saquinho fora porque cheira a fumaça. Ele segura o azar até a hora em que você fizer burrada maior."
 
 ## DET-ORG-60 — Juvenal Freitas
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Diquenses · papel: contramestre de estaleiro · ilha: Estreito do Ouro Velho Negro · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Diquenses · papel: contramestre de estaleiro · ilha: Estreito do Ouro Velho Negro · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Monta balestras pesadas de convés para conter abordagens noturnas e testa a tensão de cada cabo novo nos guindastes do cais.
 **Aparência:** Diquense parrudo de pele cinza-bronze e pescoço curto, barba rala grisalha, suspensórios de couro gasto sobre camisa crua e rolo de cabo de aço nos ombros.
 **Raça:** Diquense
@@ -1327,7 +1327,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Quer balestra de convés? Paga metade na encomenda e metade no teste de tiro, porque eu não fio pra navio que some."
 
 ## DET-ORG-61 — Marisa Coelho
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: E · raça: Humanos dos Portos · papel: lavadeira de estalagem · ilha: Vila do Faroleiro Brava · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: E · raça: Humanos dos Portos · papel: lavadeira de estalagem · ilha: Vila do Faroleiro Brava · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Descobre brigas, venenos e contrabandos analisando manchas de barro, pólvora e óleo nos lençóis que recolhe dos quartos alugados.
 **Aparência:** Humana de meia-idade com pele morena queimada de sol e braços calejados, cabelo preso em lenço listrado, saia arregaçada até o joelho e cesta de roupa úmida nos quadris.
 **Raça:** Humano dos Portos
@@ -1341,7 +1341,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Deixa esse casaco sujo aqui fora que eu não lavo sangue com poeira de ferro. Só traz se quiser pagar o dobro pela cinza."
 
 ## DET-ORG-62 — Nair Magalhães
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Noitinos · papel: ladra de documentos · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Noitinos · papel: ladra de documentos · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Entra pelas claraboias do cartório à noite para copiar listas de jurados comprados e devolve tudo sem arrancar um selo.
 **Aparência:** Noitina esguia de pele clara pálida, olhos de âmbar vivo sob franja curta preta, luvas de tecido fino sem dedo e cano de bambu guardado na cinta para papel enrolado.
 **Raça:** Noitino
@@ -1355,7 +1355,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "O guarda novo dorme na terceira volta do corredor. Passa devagar que o assoalho perto do armário de aço range feito rato."
 
 ## DET-ORG-63 — Vilma Santana
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Lajinos · papel: fiscal de doca seca · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Lajinos · papel: fiscal de doca seca · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Calcula prazos de atracação e corta o fornecimento de água doce a qualquer barco que desrespeite a fila acordada entre os trapiches.
 **Aparência:** Lajina de tronco largo e pele cinza-giz, cabelos curtos escuros, casaco impermeável azul-marinho com botões de lata e prancheta amarrada ao pulso por barbante.
 **Raça:** Lajino
@@ -1369,7 +1369,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não me importa se trouxe carta de mercador rico. Sem fila paga, ninguém abre registro de água nesse cais antes do meio-dia."
 
 ## DET-ORG-64 — Neide Correia
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Drenanos · papel: mergulhadora de sucata · ilha: Praia da Bruma Silenciosa · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Drenanos · papel: mergulhadora de sucata · ilha: Praia da Bruma Silenciosa · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Desce nos cascos tombados para recolher frascos de remédio velhos e prepara pastas frias que estancam ardor de salitre nos olhos.
 **Aparência:** Drenana musculosa de pele chumbo com reflexo úmido, pálpebra lateral estreita, touca de lã marrom e cinto de lastro de pedra furada preso à cintura.
 **Raça:** Drenano
@@ -1383,7 +1383,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Me dá vinte minutos antes da maré subir que eu tiro tua âncora do buraco. Depois disso, só quando a lua virar."
 
 ## DET-ORG-65 — Jair Monteiro
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Fuliginos · papel: sineiro de beco · ilha: Porto Nevoeiro · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Fuliginos · papel: sineiro de beco · ilha: Porto Nevoeiro · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Toca pequenos sinos de cobre tratados com pó de carvão para dispersar assombrações de neblina e sinalizar toque de recolher entre os bairros altos.
 **Aparência:** Fuligino alto de ombros ossudos e pele morena acinzentada, marcas de fumaça nas têmporas, casaco longo sem botão e dois sinos pequenos presos no cinto.
 **Raça:** Fuligino
@@ -1397,7 +1397,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Deu três toques curtos perto da ponte velha? Fecha o barco e espera até clarear que hoje a rua não tá pra visita."
 
 ## DET-ORG-66 — Lucinda Rocha
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Diquenses · papel: mestra de arpão · ilha: Porto de Cobre · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Diquenses · papel: mestra de arpão · ilha: Porto de Cobre · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Instala linhas de fuga no alto dos armazéns e dispara cabos curtos com trava de cunha para prender cargas suspeitas antes do embarque.
 **Aparência:** Diquense larga e forte de pele acobreada fosca, cicatriz transversal na sobrancelha, jaqueta pesada sem mangas e besta curta apoiada no ombro direito.
 **Raça:** Diquense
@@ -1411,7 +1411,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não aponta lanterna na minha linha de mira. Prefiro atirar pela sombra do casco do que errar por clarão."
 
 ## DET-ORG-67 — Sílvio Guedes
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Humanos dos Portos · papel: porteiro de arquivo · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Humanos dos Portos · papel: porteiro de arquivo · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Anota cada visita ao arquivo municipal, reconhece falsificação de crachá pelo brilho da tinta e tranca a escada ao menor sinal de fraude.
 **Aparência:** Humano corpulento de meia-idade, pele parda e careca reluzente, farda azul-escura apertada na barriga e molho de chaves grossas pendurado numa corrente curta.
 **Raça:** Humano dos Portos
@@ -1425,35 +1425,35 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Eu trabalho aqui desde que o relógio da torre ainda era de cobre. Ninguém entra de capa pingando sem deixar o nome."
 
 ## DET-ORG-68 — Pascoal Sarrão
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Noitinos · papel: acrobata de beco · ilha: Catedral das Corujas · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Noitinos · papel: acrobata de beco · ilha: Catedral das Corujas · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Desliza entre campanários em cabos finos para vigiar entradas secretas da catedral e desarma batedores rivais sem fazer eco no pátio.
 **Aparência:** Noitino comprido de pele clara cinzenta, olhos grandes cinza-amarelados sob gorro preto, túnica justa de linho escuro e bastão dobrável de madeira presa à coxa.
 **Raça:** Noitino
 **Ilha:** Catedral das Corujas
 **Facção:** Sindicato da Chave de Cera
 **Escola e sistema:** Acrobacia e Sombras Urbanas (arsenal_vigilante)
-**Laços:** Recebe recados codificados de Ezequiel Sacristão e vigia de longe os saltos ousados de Flávio Acrobata quando ele passa pelo West Blue.
+**Laços:** Recebe recados codificados de Ezequiel Sacristão e vigia de longe os saltos ousados de Flávio Acrobata quando ele passa pelo Mar do Oeste.
 **Voz:** Voz seca e medida, fala como quem conta passos entre uma gárgula e outra.
 **Fonte:** criação do jogo
 - "Três metros de queda aqui quebram o joelho de quem não sabe dobrar o corpo. Volta pela escada larga que ainda tá aberta."
 - "Seu bastão tá pesado demais pra briga em parapeito estreito. Vai acabar derrubando você mesmo antes de acertar alguém."
 
 ## DET-ORG-69 — Orlando Cordeiro
-`original: sim · mar: East Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: E · raça: Lajinos · papel: contador de ancoradouro · ilha: Santuário do Tubarão Eterno · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Portos de Detetives (DC / Vertigo) · rank: E · raça: Lajinos · papel: contador de ancoradouro · ilha: Santuário do Tubarão Eterno · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Registra cada fardo de peixe seco e arma apreendida que passa pela pequena angra, cobrando taxa justa para manter a paz entre os barqueiros.
 **Aparência:** Lajino baixo de tronco quadrado e pele cor de calcário opaco, óculos redondos tortos, casaco castanho emendado nos ombros e caderno grosso de capa preta.
 **Raça:** Lajino
 **Ilha:** Santuário do Tubarão Eterno
 **Facção:** Independente (Conselho do Trapiche Pequeno)
 **Escola e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
-**Laços:** Envia cópias mensais das entradas para Verena Lacerda no West Blue e pede escolta em dias de feira a Lourdes Carpinteira quando ela viaja.
+**Laços:** Envia cópias mensais das entradas para Verena Lacerda no Mar do Oeste e pede escolta em dias de feira a Lourdes Carpinteira quando ela viaja.
 **Voz:** Fala mansa e paciente de velho comerciante, confere cada linha duas vezes antes de bater o carimbo redondo.
 **Fonte:** criação do jogo
-- "No East Blue o risco é gente com pressa, não o mar. Anota direitinho o peso do peixe e ninguém discute preço no fim da tarde."
+- "No Mar do Leste o risco é gente com pressa, não o mar. Anota direitinho o peso do peixe e ninguém discute preço no fim da tarde."
 - "Se o teu capitão quiser crédito no armazém, traz duas garantias ou um barril cheio de corda boa."
 
 ## DET-ORG-70 — Rogério Franco
-`original: sim · mar: East Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Drenanos · papel: preparador de isca · ilha: Cabo do Salitre Gelado · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Drenanos · papel: preparador de isca · ilha: Cabo do Salitre Gelado · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Mistura óleos de peixe, pimenta seca e fumaça fria para afugentar saqueadores rasos sem estragar o salitre colhido na encosta.
 **Aparência:** Drenano ágil de pele cinza-azulada úmida, fendas de brânquia marcadas sob gola de lã grossa, botas altas de borracha e cinto com ampolas pequenas de barro.
 **Raça:** Drenano
@@ -1467,7 +1467,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Traz água limpa se quiser abrir meu balde. O vento daqui empurra cheiro de volta direto pra cara de quem jogou."
 
 ## DET-ORG-71 — Zenaide Viegas
-`original: sim · mar: East Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Fuliginos · papel: guarda-velas · ilha: Farol dos Corvos Antigo · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Fuliginos · papel: guarda-velas · ilha: Farol dos Corvos Antigo · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Cuida dos pavios grossos do farol gasto e desenha círculos de cinza no pátio para manter barcos perdidos longe das pedras afiadas.
 **Aparência:** Fuligina esguia de pele morena opaca com marcas escuras nos dedos, cabelos grisalhos em trança grossa, avental escuro e candeia de lata sempre acesa na mão.
 **Raça:** Fuligino
@@ -1481,7 +1481,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Sal de mesa comum derrete na garoa daqui. Tem que ser sal grosso torrado com cinza de fogão velho."
 
 ## DET-ORG-72 — Maurício Leite
-`original: sim · mar: East Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Diquenses · papel: arqueiro de encosta · ilha: Ilhote do Falcão Escarpado · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Diquenses · papel: arqueiro de encosta · ilha: Ilhote do Falcão Escarpado · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Treina marinheiros novos a acertar cabos de amarra com arco curto para prender botes suspeitos no paredão rochoso sem danificar o casco.
 **Aparência:** Diquense robusto de pele escura acobreada, mãos largas calejadas, colete de couro curtido com aljava no quadril e arco curto de madeira escura encerada.
 **Raça:** Diquense
@@ -1495,7 +1495,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Se a corda molhar na chuva fina, passa cera de ouvido no nó não, passa breu limpo que eu deixei no caixote."
 
 ## DET-ORG-73 — Eunice Braga
-`original: sim · mar: East Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Humanos dos Portos · papel: investigadora portuária · ilha: Angra do Falcão Sagrada · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Humanos dos Portos · papel: investigadora portuária · ilha: Angra do Falcão Sagrada · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Compara carimbos de madeira e fios de vela entre navios cargueiros para achar atravessadores que mudam nome de embarcação entre duas marés.
 **Aparência:** Humana alta de pele parda, olhos atentos com rugas nos cantos, cabelo castanho em rabo de cavalo, camisa cinza arregaçada e lente de aumento no bolso.
 **Raça:** Humano dos Portos
@@ -1509,7 +1509,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "O teu timoneiro diz que veio do sul, mas tem lama clara demais nessa corda da âncora. Escolhe uma história só."
 
 ## DET-ORG-74 — Zilda Antunes
-`original: sim · mar: East Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: E · raça: Noitinos · papel: recadeira noturna · ilha: Fondeadouro da Baleia Silencioso · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Portos de Detetives (DC / Vertigo) · rank: E · raça: Noitinos · papel: recadeira noturna · ilha: Fondeadouro da Baleia Silencioso · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Corre pelas passarelas de madeira sem acender tocha levando remédios, encomendas leves e avisos de patrulha entre casas ribeirinhas.
 **Aparência:** Noitina pequena e magra de pele clara, olhos grandes em tom de âmbar, cabelo curto espetado, calça escura de algodão e pano cinza cruzado no ombro.
 **Raça:** Noitino
@@ -1523,7 +1523,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Deixo o pacote na tua janela por duas pratas. Se quiser que eu traga resposta antes do café, cobra mais uma."
 
 ## DET-ORG-75 — Tânia Ferraz
-`original: sim · mar: North Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Lajinos · papel: arquivista de neves · ilha: Porto do Falcão Pacífico · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Lajinos · papel: arquivista de neves · ilha: Porto do Falcão Pacífico · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Guarda registros de seguro e cartas de crédito de mercadores do norte dentro de câmaras secas de pedra para o gelo não rasgar o papel.
 **Aparência:** Lajina firme de ombros retos e pele de giz claro, cabelo preso em lenço bordô, casaco grosso de lã marrom e caderno de couro amarrado por fita de pano.
 **Raça:** Lajino
@@ -1537,7 +1537,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Quem pede crédito sem indicar dois fiadores no porto quer sumir na primeira rajada de vento norte."
 
 ## DET-ORG-76 — Djanira Ramos
-`original: sim · mar: North Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Drenanos · papel: boticária de frio · ilha: Fondeadouro do Tubarão Solitário · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Drenanos · papel: boticária de frio · ilha: Fondeadouro do Tubarão Solitário · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Destila misturas que aquecem as articulações no inverno duro e prepara fumaças frias que travam perseguições em rampas geladas.
 **Aparência:** Drenana esguia de pele azul-ardósia escura, pálpebra lateral transparente, cachecol pesado de lã preta sobre as brânquias e cesta forrada com panos secos.
 **Raça:** Drenano
@@ -1551,7 +1551,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Quando a neblina fica espessa demais, meu vidro cinza esconde a saída sem deixar cheiro de enxofre."
 
 ## DET-ORG-77 — Adão Guimarães
-`original: sim · mar: North Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Fuliginos · papel: queima-folha · ilha: Porto do Abismo Antigo · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Fuliginos · papel: queima-folha · ilha: Porto do Abismo Antigo · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Destrói documentos amaldiçoados e cartas de dívida vencidas dentro de braseiros selados para impedir que o rastro contamine os armazéns.
 **Aparência:** Fuligino comprido de pele cinza-escura, nariz marcado de fuligem, casacão de brim chamuscado na barra e pá curta de ferro sempre apoiada no antebraço.
 **Raça:** Fuligino
@@ -1565,7 +1565,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não queima carta de cobrador dentro do fogão da cozinha. Depois o cheiro azeda o caldo e estraga o sono do barco."
 
 ## DET-ORG-78 — Solange Barros
-`original: sim · mar: North Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Diquenses · papel: esticadora de redes · ilha: Planalto do Coral Bravo · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Diquenses · papel: esticadora de redes · ilha: Planalto do Coral Bravo · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Monta armadilhas de cabo fino entre colunas de pedra para imobilizar ladrões de carga sem perder tempo descendo escada no frio.
 **Aparência:** Diquense alta e larga de pele acobreada escura, mãos grandes calejadas, capa de pele de carneiro sintética sobre o colete e lançador manual de cabo grosso.
 **Raça:** Diquense
@@ -1579,7 +1579,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Fica atrás da pilastra de concreto quando eu soltar o gancho. Volta rápido e bate com força de remo."
 
 ## DET-ORG-79 — Waldir Mendonça
-`original: sim · mar: North Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Humanos dos Portos · papel: inspetor de sal · ilha: Monte do Salitre Escarpado · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Humanos dos Portos · papel: inspetor de sal · ilha: Monte do Salitre Escarpado · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Inspeciona tonéis de conservação para achar fundo falso, pó trocado ou peso roubado antes das escunas subirem âncora para o sul.
 **Aparência:** Humano magro de pele clara e rosto marcado de vento frio, barba grisalha curta, boné de couro virado e vara de ferro com ponta de gancho.
 **Raça:** Humano dos Portos
@@ -1593,7 +1593,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não é implicância minha com capitão novo. Todo mês desce um barco esperto jurando que trouxe só bacalhau."
 
 ## DET-ORG-80 — Bernadete Cunha
-`original: sim · mar: North Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Noitinos · papel: observadora de pátio · ilha: Ilhote do Segredo Eterno · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Noitinos · papel: observadora de pátio · ilha: Ilhote do Segredo Eterno · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Escuta reuniões clandestinas em cima dos telhados cobertos de geada e entrega avisos de emboscada antes que o barco acenda a âncora.
 **Aparência:** Noitina esguia de pele clara, olhos grandes cinza-amarelados sob capuz cinza, luvas sem dedo reforçadas no nó e corda trançada em oito no ombro.
 **Raça:** Noitino
@@ -1607,7 +1607,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "A geada quebra o silêncio da bota. Tira o salto duro ou fica atrás da chaminé vigiando a saída do beco."
 
 ## DET-ORG-81 — Almir Bicalho
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Lajinos · papel: auditor de frete · ilha: Cais Sujo · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Lajinos · papel: auditor de frete · ilha: Cais Sujo · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Fiscaliza livros de entrada nos armazéns alagados do Cais Sujo e vende atalhos legais para navios que não querem financiar cartel.
 **Aparência:** Lajino encorpado de pele calcária manchada de maresia, ombros caídos mas rígidos, terno cinza gasto com colete curto e caneta-tinteiro presa por corrente ao botão.
 **Raça:** Lajino
@@ -1621,7 +1621,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não traz testemunha chorando pro meu balcão. Aqui ganha quem prova quanto perdeu e quem tem navio pronto pra zarpar."
 
 ## DET-ORG-82 — Rosália Pires
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Drenanos · papel: catadora de veneno · ilha: Cais Sujo · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Drenanos · papel: catadora de veneno · ilha: Cais Sujo · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Recolhe águas oleosas debaixo das estacas podres para neutralizar armadilhas químicas deixadas por gangues rivais nos canais baixos.
 **Aparência:** Drenana esguia de pele cinza-esverdeada brilhante, três fendas estreitas no pescoço cobertas por lenço ocre, cinto de couro impermeável cheio de ampolas e luvas de borracha grossa.
 **Raça:** Drenano
@@ -1635,7 +1635,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Amarra o lenço úmido no nariz antes de descer pro canal de baixo. A fumaça não avisa antes de travar a garganta."
 
 ## DET-ORG-83 — Nilo Espindola
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Fuliginos · papel: riscador de cais · ilha: Porto Verde · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Fuliginos · papel: riscador de cais · ilha: Porto Verde · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Grava marcas de carvão misturado com sal na base dos postes verdes para alertar os guardas sobre intrusões ocultas trazidas pela neblina.
 **Aparência:** Fuligino alto de clavículas salientes e pele opaca com manchas de carvão nas narinas, jaqueta comprida sem gola e caixa de lata cheia de paus de giz negro.
 **Raça:** Fuligino
@@ -1649,7 +1649,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Quando a neblina subir da cor de ferrugem, acende o pavio grosso e fecha a tranca de ferro por dentro."
 
 ## DET-ORG-84 — Gilda Sarmento
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Diquenses · papel: arpoeira de mastro · ilha: Porto Verde · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Diquenses · papel: arpoeira de mastro · ilha: Porto Verde · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Opera disparadores de cabo longo no alto das docas verdes para prender escunas invasoras e erguer barricadas contra saques rápidos.
 **Aparência:** Diquense larga e forte de pele acobreada escura, cabelo curto crespo, colete de couro acolchoado com fivelas de ferro e arco reforçado de madeira tratada.
 **Raça:** Diquense
@@ -1659,11 +1659,11 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Laços:** Compara miras e flechas de gancho com Sérgio Arqueiro todas as tardes e respeita o ritmo firme de Sandro Vianna nas patrulhas.
 **Voz:** Fala seca e direta de instrutora, corrige postura alheia cutucando o ombro com a ponta romba da flecha.
 **Fonte:** criação do jogo
-- "Vento de travesia na Grand Line dobra a seta no último palmo. Segura a respiração e solta quando a onda descer."
+- "Vento de travesia na Grande Linha dobra a seta no último palmo. Segura a respiração e solta quando a onda descer."
 - "Não me pede pra acertar corda fina com barco correndo. Prendo a vela grande primeiro e o resto você resolve a bordo."
 
 ## DET-ORG-85 — Severino Alcântara
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Humanos dos Portos · papel: perito de balística · ilha: Cais Sujo · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Humanos dos Portos · papel: perito de balística · ilha: Cais Sujo · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Lê marcas de impacto em tábuas e caixotes para provar se o ataque partiu de dentro do trapiche ou de navio fundeado no canal.
 **Aparência:** Humano maduro de pele parda ressecada, sobrancelhas grisalhas grossas, casaco impermeável verde-escuro e pequeno estojo de pinças e estiletes preso ao peito.
 **Raça:** Humano dos Portos
@@ -1677,7 +1677,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Esse barril foi arrombado com pé de cabra de ferreiro, não com arma de marujo. Alguém do armazém abriu a porta antes."
 
 ## DET-ORG-86 — Soraia Dutra
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: S · raça: Noitinos · papel: instrutora de salto · ilha: Cais Sujo · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: S · raça: Noitinos · papel: instrutora de salto · ilha: Cais Sujo · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Ensina batedores a cruzar os cabos de amarração e vigas úmidas do Cais Sujo no escuro, derrubando vigias sem disparar alerta na rua.
 **Aparência:** Noitina comprida de clavículas finas e olhos de âmbar frio, cabelos raspados nas têmporas, macacão cinza-chumbo de pano seco e tiras grossas nos tornozelos.
 **Raça:** Noitino
@@ -1691,7 +1691,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Vigia de cartel olha sempre na altura dos olhos. Passa dois metros acima do ombro dele que nem a sombra entrega."
 
 ## DET-ORG-87 — Válter Bessa
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Lajinos · papel: cobrador de porto · ilha: Porto Verde · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Lajinos · papel: cobrador de porto · ilha: Porto Verde · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Administra depósitos seguros de madeira verde e organiza trocas de favor entre carpinteiros honestos e capitães que recusam cartel.
 **Aparência:** Lajino largo de pele cor de areia pálida, dedos grossos de unhas retas, colete azul-ferro sobre camisa limpa e chave mestra presa numa corrente grossa.
 **Raça:** Lajino
@@ -1705,7 +1705,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Quando dois bandos disputam a mesma rua, eu fecho o portão cedo e espero quem sobra pra negociar o preço novo."
 
 ## DET-ORG-88 — Catarina Naves
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Drenanos · papel: boticária de eclusa · ilha: Porto Verde · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Drenanos · papel: boticária de eclusa · ilha: Porto Verde · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Prepara xaropes contra tosse de maresia e pós picantes em frasco de cerâmica usados pela vigília para desmanchar emboscadas em beco fechado.
 **Aparência:** Drenana compacta de pele chumbo lustrosa, fendas laterais discretas sob gola alta cinza, cabelos escuros presos para trás e cesto forrado de palha cheia de potes pequenos.
 **Raça:** Drenano
@@ -1719,7 +1719,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Quem volta com olho vermelho da neblina verde lava primeiro com água doce e só depois vem pedir pomada."
 
 ## DET-ORG-89 — Benício Rochael
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Fuliginos · papel: guarda-selo · ilha: Cais Sujo · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Fuliginos · papel: guarda-selo · ilha: Cais Sujo · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Vende selos de chumbo benzido e velas de cinza preta para tripulações que atravessam zonas de neblina densa onde a bússola teima em girar.
 **Aparência:** Fuligino alto de ombros estreitos e pele cinza manchada de fumaça seca, boina preta de lã, casaco comprido cheio de bolsos internos e alicate de chumbo na mão.
 **Raça:** Fuligino
@@ -1733,7 +1733,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não empresta esse talismã pro timoneiro bêbado. Se ele jogar a peça fora do barco, a conta dobra direto no teu nome."
 
 ## DET-ORG-90 — Marta Salles
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Diquenses · papel: mestra de ganchos · ilha: Cais Sujo · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Diquenses · papel: mestra de ganchos · ilha: Cais Sujo · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Forja e ajusta lançadores de ferro curto que prendem em pedra molhada, dando mobilidade de telhado a quem pesa mais que um gato.
 **Aparência:** Diquense larga e compacta de pele escura acobreada, mãos largas de calos profundos, avental de couro cinza sobre camisa crua e rolo de cabo fino preso às costas.
 **Raça:** Diquense
@@ -1744,10 +1744,10 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 **Voz:** Voz grave e prática, estala o fio entre os dedos para escutar se a mola ficou firme ou frouxa.
 **Fonte:** criação do jogo
 - "Mola barata arrebenta na segunda subida e te deixa pendurado na chuva. Paga pelo aço certo e volta inteiro pro navio."
-- "Engraxa a trava antes de sair da ilha. O sal da Grand Line come ferro fino em menos de uma semana."
+- "Engraxa a trava antes de sair da ilha. O sal da Grande Linha come ferro fino em menos de uma semana."
 
 ## DET-ORG-91 — Amadeu Galvão
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Humanos dos Portos · papel: cronista de doca · ilha: Porto Verde · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Humanos dos Portos · papel: cronista de doca · ilha: Porto Verde · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Reúne recortes de jornal, rotas de navio e testemunhos curtos de vigias para descobrir quem financia pirataria fingida nas rotas do meio.
 **Aparência:** Humano grisalho de pele clara curtida, bigode cheio, casaco de tweed gasto com bolsos estufados de papel e pequeno caderno preso no punho por elástico.
 **Raça:** Humano dos Portos
@@ -1761,7 +1761,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Guarda esse recorte no fundo da caixa. Se aparecer de papel na mão na taberna de baixo, não almoça amanhã."
 
 ## DET-ORG-92 — Rute Amaral
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Noitinos · papel: espiã de telhado · ilha: Porto Verde · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Noitinos · papel: espiã de telhado · ilha: Porto Verde · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Escorrega pelas treliças de madeira acima das tavernas para escutar negócios de contrabando e recolher cartas descartadas nas calhas.
 **Aparência:** Noitina baixa de pele clara, olhos grandes em tom de âmbar, cabelo castanho em trança curta, túnica cinza justa e botinas leves sem salto.
 **Raça:** Noitino
@@ -1775,7 +1775,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Se começar a chover pesado, desce logo pro beiral de pedra. Madeira lisa de musgo não perdoa salto apressado."
 
 ## DET-ORG-93 — Laerte Figueira
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Lajinos · papel: negociador de porto · ilha: Ilha do Vento Brava · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Lajinos · papel: negociador de porto · ilha: Ilha do Vento Brava · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Senta entre bandos rivais para traçar linhas de passagem de água e suprimento sem que a ilha inteira feche os guinchos por tiroteio.
 **Aparência:** Lajino alto de pele cinza-calcário e ombros retos, barba grisalha bem cortada, capa preta seca sobre paletó fechado e bastão curto de madeira polida.
 **Raça:** Lajino
@@ -1789,7 +1789,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Se o teu capitão quebrar o acordo na minha ilha, fecha até a venda de corda seca pra bandeira de vocês."
 
 ## DET-ORG-94 — Miriam Dorneles
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Drenanos · papel: analista de poças · ilha: Santuário do Temporal Esmeraldo · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Drenanos · papel: analista de poças · ilha: Santuário do Temporal Esmeraldo · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Coleta água de cisterna depois das chuvas fortes para detectar pó venenoso ou corante químico lançado nos canais pelos traficantes.
 **Aparência:** Drenana alta de pele azul-ardósia úmida, fendas de brânquia marcadas acima da gola alta, cabelos curtos pretos e tubo de vidro fino guardado em estojo de madeira.
 **Raça:** Drenano
@@ -1803,7 +1803,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Eu só digo o que tá misturado no barril. Quem tem que prender o dono do galpão é a patrulha."
 
 ## DET-ORG-95 — Tibor Salgado
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Fuliginos · papel: marcador de doca · ilha: Baía dos Naufragados Esmeralda · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Fuliginos · papel: marcador de doca · ilha: Baía dos Naufragados Esmeralda · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Desenha linhas de cinza quente em cima dos destroços encalhados para impedir que saqueadores carreguem madeira ligada a dívidas antigas.
 **Aparência:** Fuligino esguio de pele morena opaca manchada de fuligem nas têmporas, avental de pano cru queimado nas bordas e saco de pano com carvão torrado no cinto.
 **Raça:** Fuligino
@@ -1817,7 +1817,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Traz vela grossa se quiser entrar no porão torto. Fósforo comum não acende lá embaixo nem com óleo."
 
 ## DET-ORG-96 — Cláudio Mesquita
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Diquenses · papel: operador de balestra · ilha: Cais do Dragão Cinzento · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Diquenses · papel: operador de balestra · ilha: Cais do Dragão Cinzento · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Vigia a entrada estreita do canal disparando ganchos de freio para parar embarcações rápidas que tentam furar a quarentena sem aviso.
 **Aparência:** Diquense imenso de pele cinza-bronze, ombros maciços, cicatriz velha no queixo, casaco de lona preta sem manga e balestra de alavanca dupla no suporte.
 **Raça:** Diquense
@@ -1831,7 +1831,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Essa corda grossa não parte na curva. O que pode quebrar primeiro é teu pescoço se você não segurar firme."
 
 ## DET-ORG-97 — Silvana Motta
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Humanos dos Portos · papel: examinadora de cofres · ilha: Baía do Falcão Perdida · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Humanos dos Portos · papel: examinadora de cofres · ilha: Baía do Falcão Perdida · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Reconstitui arrombamentos pela poeira de limalha deixada no trinco e identifica o estilo exato de cada ladrão de porto.
 **Aparência:** Humana esguia de pele clara sardenta, olhos estreitos e cabelo preto curto preso com grampo, jaqueta de brim azul com lanterna de foco curto e pincel fino no bolso.
 **Raça:** Humano dos Portos
@@ -1845,7 +1845,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não encosta a lanterna quente no papel seco. Dá dois passos pra trás e ilumina só o chão perto da dobradiça."
 
 ## DET-ORG-98 — Olavo Pereira
-`original: sim · mar: Grand Line · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Noitinos · papel: caçador de telhado · ilha: Garganta dos Naufragados Luminosa · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Noitinos · papel: caçador de telhado · ilha: Garganta dos Naufragados Luminosa · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Rastreia mercenários caros que usam passarelas suspensas para atacar embarcações paradas durante a neblina das manhãs curtas.
 **Aparência:** Noitino seco de braços longos e olhos âmbar escuros, rosto fino marcado de vento, capa curta azul-ferro e duas adagas de cabo emborrachado na cinta.
 **Raça:** Noitino
@@ -1859,21 +1859,21 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não empunha espada longa nessa passarela estreita. Vai bater no corrimão e perder o braço pro vento."
 
 ## DET-ORG-99 — Ivete Arantes
-`original: sim · mar: South Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Lajinos · papel: juíza de feira · ilha: Rocha da Calmaria Sagrada · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Lajinos · papel: juíza de feira · ilha: Rocha da Calmaria Sagrada · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Decide brigas de peso, dívida de estiva e troca de caixa entre tripulações pequenas para o cais não fechar por briga boba.
 **Aparência:** Lajina de meia-idade com pele cor de giz cinza, ombros quadrados, vestido reto cinza-claro sob xale preto e prumo pequeno de bronze na bolsa.
 **Raça:** Lajino
 **Ilha:** Rocha da Calmaria Sagrada
 **Facção:** Independente (Mesa da Pedra Plana)
 **Escola e sistema:** Estratégia de Cartel e Contingência (arsenal_vigilante)
-**Laços:** Manda balanços anuais para Verena Lacerda no West Blue e pede conselhos de lei seca a Plínio Gazeta em disputas complicadas.
+**Laços:** Manda balanços anuais para Verena Lacerda no Mar do Oeste e pede conselhos de lei seca a Plínio Gazeta em disputas complicadas.
 **Voz:** Tom calmo e teimoso, bate com o prumo na tábua para encerrar discussão que passou da conta.
 **Fonte:** criação do jogo
 - "Se os dois lados saírem gritando, ninguém carrega farinha até a noite. Deixa o peso na pedra e cala a boca um minuto."
-- "No South Blue a gente resolve dívida com água e livro aberto, sem queimar armazém de quem não deve."
+- "No Mar do Sul a gente resolve dívida com água e livro aberto, sem queimar armazém de quem não deve."
 
 ## DET-ORG-100 — Davi Junqueira
-`original: sim · mar: South Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Drenanos · papel: limpador de casco · ilha: Cais do Tubarão Ardente · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Drenanos · papel: limpador de casco · ilha: Cais do Tubarão Ardente · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Raspa cracas de navios recém-chegados e mistura resinas baratas com pimenta que impedem sabotadores de prender explosivo sob o casco.
 **Aparência:** Drenano robusto de pele cinza-esverdeada, três fendas de brânquia bem visíveis no pescoço, calça enrolada acima do joelho e espátula larga amarrada ao pulso.
 **Raça:** Drenano
@@ -1887,7 +1887,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Se o cheiro ficar ácido demais perto da linha d'água, não sobe escada de madeira. Volta pro barco de fora e me chama."
 
 ## DET-ORG-101 — Raul Soares
-`original: sim · mar: South Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Fuliginos · papel: vendedor de cinzas · ilha: Costa das Sombras Distante · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Fuliginos · papel: vendedor de cinzas · ilha: Costa das Sombras Distante · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Prepara saquinhos de cinza peneirada com sal marinho para proteger porões de navios que carregam carga antiga de leilões fechados.
 **Aparência:** Fuligino alto de pele opaca marcada de fuligem nos dedos, barba preta aparada, túnica de pano escuro sem botão e bolsa de pano grosso pendurada no cinto.
 **Raça:** Fuligino
@@ -1901,7 +1901,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não sopra a poeira pra cima quando abrir o saco. Quer saber se o amuleto presta? Espera a primeira noite sem lua."
 
 ## DET-ORG-102 — Celina Alencar
-`original: sim · mar: South Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Diquenses · papel: atadora de cabos · ilha: Cabo de Ferro Místico · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Diquenses · papel: atadora de cabos · ilha: Cabo de Ferro Místico · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Monta tirolesas curtas entre os trapiches e o rochedo do cabo para escoar fardos pesados quando o mar vira forte na entrada.
 **Aparência:** Diquense forte e baixa de pele acobreada fosca, tranças grossas amarradas atrás da cabeça, avental de couro e gancho grande de aço pendurado na cintura.
 **Raça:** Diquense
@@ -1915,8 +1915,8 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Se a roldana chiar seco, para tudo e pinga óleo. Ferro gritando é ferro perto de arrebentar."
 
 ## DET-ORG-103 — Fábio Barreto
-`original: sim · mar: South Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Humanos dos Portos · papel: fiscal de manifesto · ilha: Refúgio da Alvorada Distante · coleção: DETETIVES_PERSONAGENS`
-**Papel:** Confere listas de tripulantes e pesos declarados nos barcos que cruzam o sul rumo à Grand Line, flagrando carga ilegal antes do pedágio.
+`original: sim · mar: Mar do Sul · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Humanos dos Portos · papel: fiscal de manifesto · ilha: Refúgio da Alvorada Distante · coleção: DETETIVES_PERSONAGENS`
+**Papel:** Confere listas de tripulantes e pesos declarados nos barcos que cruzam o sul rumo à Grande Linha, flagrando carga ilegal antes do pedágio.
 **Aparência:** Humano alto de pele parda, barba curta grisalha, casaco impermeável azul-marinho desbotado e óculos redondos presos por cordinha de pano.
 **Raça:** Humano dos Portos
 **Ilha:** Refúgio da Alvorada Distante
@@ -1929,7 +1929,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Todo marujo jura que traz só farinha e corda. Meu trabalho é descobrir onde enfiaram o ferro."
 
 ## DET-ORG-104 — Heloísa Diniz
-`original: sim · mar: South Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Noitinos · papel: guia de beirais · ilha: Estreito do Salitre Antigo · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Noitinos · papel: guia de beirais · ilha: Estreito do Salitre Antigo · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Guia recadeiros pelas passarelas suspensas e muros altos durante bloqueios noturnos, cobrando mais caro quando há vento cruzado na encosta.
 **Aparência:** Noitina esguia de pele clara, olhos grandes em tom de mel escuro, cabelo preto curto, capa de pano cinza sem manga e corda fina cruzada no ombro.
 **Raça:** Noitino
@@ -1943,7 +1943,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não olha pro vão entre os telhados enquanto corre. Meu pé encontra a pedra sozinho quando não tem alguém me puxando."
 
 ## DET-ORG-105 — Misael Paiva
-`original: sim · mar: South Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Lajinos · papel: corretor de sal · ilha: Abrigo do Marinheiro Ardente · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Lajinos · papel: corretor de sal · ilha: Abrigo do Marinheiro Ardente · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Organiza estoques de salitre e água limpa em cisternas fechadas para evitar que gangues estrangeiras comprem a cidade pela sede.
 **Aparência:** Lajino largo de pele cor de calcário claro, dedos fortes de unhas retas, colete de pano marrom sobre camisa de linho e balança pequena presa à mão.
 **Raça:** Lajino
@@ -2167,7 +2167,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "A corda seca vira cinza antes da segunda curva. Usa só corrente oleada se quiser ver teu bote inteiro de volta."
 
 ## DET-ORG-121 — Diógenes Melo
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Humanos dos Portos · papel: zelador de doca · ilha: Porto Nevoeiro · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Humanos dos Portos · papel: zelador de doca · ilha: Porto Nevoeiro · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Recolhe sapatos perdidos, pontas de cigarro e recibos rasgados perto dos portões para descobrir qual barco levou carga clandestina na madrugada.
 **Aparência:** Humano idoso e encurvado de pele clara enrugada, boné gasto de lã cinza, casaco largo com quatro bolsos de pano e vassoura curta de piaçava na mão.
 **Raça:** Humano dos Portos
@@ -2181,7 +2181,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Se quiser conversar, paga um copo de chá quente antes que minha mão trave de garoa."
 
 ## DET-ORG-122 — Veridiana Cruz
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Noitinos · papel: vigia de gás · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Noitinos · papel: vigia de gás · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Corre pelas passarelas altas entre as válvulas metálicas flagrando sabotadores que abrem registros de madrugada para encobrir roubo no porto.
 **Aparência:** Noitina esguia de pele clara pálida, olhos cinza-amarelados atentos, macacão de lona escura com cinto de ferramentas e gancho curto dobrado na perna.
 **Raça:** Noitino
@@ -2195,7 +2195,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Aqui em cima não entra fogo nem tabaco. Se acender um fósforo, o quarteirão vira cinza antes do meu salto."
 
 ## DET-ORG-123 — Péricles Dias
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Lajinos · papel: tesoureiro de galpão · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Lajinos · papel: tesoureiro de galpão · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Guarda caixas de reserva para estivadores feridos e monta barreiras de imposto para impedir cartéis de fora de tomar os trapiches baixos.
 **Aparência:** Lajino robusto de pele cinza-areia sem brilho, cabelo raspado baixo, casaco de lã verde-escura sobre colete fechado e livro de capa de metal no braço.
 **Raça:** Lajino
@@ -2209,7 +2209,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Os bandos de fora acham que basta trazer arma grande. Esquecem que quem paga a corda do guincho sou eu."
 
 ## DET-ORG-124 — Clemência Couto
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Drenanos · papel: preparadora de corantes · ilha: Porto de Cobre · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Drenanos · papel: preparadora de corantes · ilha: Porto de Cobre · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Mistura tintas escuras que marcam roupa de ladrão por semanas e pastas de alívio rápido para picada de inseto dos depósitos úmidos.
 **Aparência:** Drenana baixa de pele cinza-esverdeada, três fendas discretas no pescoço tapadas por lenço claro, avental cheio de manchas azuis e dois potes de barro no braço.
 **Raça:** Drenano
@@ -2223,7 +2223,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não passa o dedo na borda do pote antes de lavar a mão. Depois não reclama se o prato ficar roxo no jantar."
 
 ## DET-ORG-125 — Raimundo Falcão
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Fuliginos · papel: marcador de processo · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Fuliginos · papel: marcador de processo · ilha: Ilha dos Tribunais · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Sela com cera preta misturada a cinza de pergaminho os processos perigosos do arquivo, garantindo que nenhuma entidade cobre juros de sentença fechada.
 **Aparência:** Fuligino esguio de pele opaca marcada de fuligem nos dedos, casaco preto abotoado até o pescoço, óculos finos de aro torto e sinete pequeno de lata no bolso.
 **Raça:** Fuligino
@@ -2237,7 +2237,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não guarda recibo rasgado de dívida no bolso do peito. Queima na lata de fora ou paga o resto da vida."
 
 ## DET-ORG-126 — Ivone Cardoso
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Diquenses · papel: mestra de roldanas · ilha: Porto Nevoeiro · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Diquenses · papel: mestra de roldanas · ilha: Porto Nevoeiro · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Mantém em ordem as linhas de fuga de corda dupla acima do mercado coberto e fabrica dardos de ferro cego para a ronda conter briga em feira cheia.
 **Aparência:** Diquense larga e compacta de pele acobreada fosca, mãos enormes calejadas, camisa de lona arregaçada e arco curto de apoio pendurado no ombro.
 **Raça:** Diquense
@@ -2251,7 +2251,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Toda sexta eu troco o cabo gasto do beiral leste. Não reclama do barulho da catraca que é ela que segura teu peso."
 
 ## DET-ORG-127 — Genivaldo Bentes
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Humanos dos Portos · papel: leitor de caldeiras · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: D · raça: Humanos dos Portos · papel: leitor de caldeiras · ilha: Ilha do Gasômetro · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Mede o consumo de gás das oficinas noturnas para descobrir quem desviou pressão para fundições clandestinas escondidas nos porões.
 **Aparência:** Humano magro de pele clara manchada de graxa, bigode curto grisalho, macacão azul remendado no joelho e manômetro de latão preso ao peito por correia.
 **Raça:** Humano dos Portos
@@ -2265,7 +2265,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Não encosta chave de ferro quente nessa tubulação. Se soltar uma faísca, ninguém aqui conta a história."
 
 ## DET-ORG-128 — Aldo Neves
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Noitinos · papel: vigilante de beiral · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: C · raça: Noitinos · papel: vigilante de beiral · ilha: Baía da Gárgula · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Passa a noite entre as calhas estreitas dos armazéns, derrubando ladrões de cobre com bolas de corda pesada antes que quebrem os vitrais.
 **Aparência:** Noitino seco de pele clara, olhos grandes de mel escuro, gorro de lã preta bem apertado, luvas de tecido grosso e boleadeira curta de chumbo na cinta.
 **Raça:** Noitino
@@ -2279,7 +2279,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Anda quieto perto da claraboia verde que o vidro tá solto desde o temporal passado."
 
 ## DET-ORG-129 — Jurema Porto
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Lajinos · papel: mediadora de dívidas · ilha: Porto de Cobre · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: B · raça: Lajinos · papel: mediadora de dívidas · ilha: Porto de Cobre · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Acompanha acordos difíceis entre pequenos estivadores e casas de crédito, montando planos de pagamento parcelado que evitam represália armada no cais.
 **Aparência:** Lajina mediana de pele cor de calcário opaco, ombros retos, cabelos presos num coque simples, paletó cinza de tecido grosso e bolsa de couro rígida presa ao braço.
 **Raça:** Lajino
@@ -2293,7 +2293,7 @@ ID: a definir; 25 anos; Arquivista de seguros; Porto de Cobre (West Blue); Sem p
 - "Se pagar em três parcelas diretas no livro, o cartel não tem desculpa pra mandar capanga na tua rampa."
 
 ## DET-ORG-130 — Teobaldo Costa
-`original: sim · mar: West Blue · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Drenanos · papel: guardião de cisterna · ilha: Catedral das Corujas · coleção: DETETIVES_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Portos de Detetives (DC / Vertigo) · rank: A · raça: Drenanos · papel: guardião de cisterna · ilha: Catedral das Corujas · coleção: DETETIVES_PERSONAGENS`
 **Papel:** Controla as águas subterrâneas sob a catedral, misturando pós de sal mineral e óleos calmantes que impedem gases invasores de subir às galerias fechadas.
 **Aparência:** Drenano robusto de pele azul-ardósia brilhante, três fendas largas sob a mandíbula, cabelo curto grisalho, túnica escura úmida e chave grossa de latão no cordão.
 **Raça:** Drenano

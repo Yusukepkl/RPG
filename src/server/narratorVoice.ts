@@ -19,8 +19,8 @@ export const BEAT_TONES: Readonly<Record<DirectorBeat, string>> = Object.freeze(
 
 /** Tom por região do mar, ligado ao perigo de cada uma (docs/lore/codex/ilhas/mapa-e-ilhas.md). */
 export const REGION_TONES: readonly string[] = Object.freeze([
-  'East Blue: cotidiano e humor fácil; o perigo é gente, não o mar.',
-  'Grand Line: o estranho é normal; ninguém se espanta duas vezes com a mesma coisa.',
+  'Mar do Leste: cotidiano e humor fácil; o perigo é gente, não o mar.',
+  'Grande Linha: o estranho é normal; ninguém se espanta duas vezes com a mesma coisa.',
   'Novo Mundo: pesado e calado; frases mais curtas, gente forte fala pouco.',
 ]);
 

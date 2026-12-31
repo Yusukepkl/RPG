@@ -33,7 +33,7 @@ ser copiada no código.
 
 ```
 ## EB-004 — Ilha do Crepúsculo Branca
-`mar: East Blue · cultura: Corsários (One Piece) · tier: D · coleção: ALL_ISLANDS`
+`mar: Mar do Leste · cultura: Corsários (One Piece) · tier: D · coleção: ALL_ISLANDS`
 **Autoridade:** Conselho mercante local, com corrupção moderada entre os fiscais do porto
 **Fundo:** Falésias de calcário que ficam brancas ao pôr do sol...
 Texto livre: voz, atlas, história, o que mais couber.

@@ -5,17 +5,17 @@
 - O bando do Chapéu de Palha é sempre **neutro**: não promete ajuda grátis nem ameaça o capitão sem motivo concreto.
 - Cada bloco traz ficha exata do catálogo, ritmo de fala, gesto antes de falar, desejo, segredo, trato e duas falas inéditas.
 - Nenhuma fala copia bordões famosos da obra; cada figura se reconhece pela cadência, foco e maneira de reagir.
-- Figuras do East Blue soam mais barulhentas, teatrais ou caseiras; na Grand Line e no Novo Mundo a voz pesa mais frio ou seco.
+- Figuras do Mar do Leste soam mais barulhentas, teatrais ou caseiras; na Grande Linha e no Novo Mundo a voz pesa mais frio ou seco.
 - Corsários, marinheiros e homens-peixe evitam falar de números de jogo e tratam o mar por vento, dívida, carne e ferro.
 - Capitães ambiciosos falam em nome, rota e território; especialistas falam em osso, clima, metal ou arquivo.
 - Agressividade, ironia e calma variam de personagem para personagem para nunca confundir duas vozes no mesmo porto.
 - Ranks, regiões-base e papéis seguem exatamente o catálogo oficial sem criar personagens novos.
 - Blocos curtos de até 120 palavras pensados para consulta rápida da IA narradora em cena.
 ### Resumo das pessoas comuns
-- Oito moradores dos cais corsários entre East Blue, West Blue, Grand Line, Ilha dos Homens-Peixe e Ilhas do Céu.
+- Oito moradores dos cais corsários entre Mar do Leste, Mar do Oeste, Grande Linha, Ilha dos Homens-Peixe e Ilhas do Céu.
 - Retrata quem calafeta botes, pilota barcaças, seca peixe, sopra bolhas de resina e conserta Dials enquanto piratas disputam rotas.
 - Inclui duas crianças/adolescentes (10 e 15 anos), dois idosos (67 e 72 anos) e duas pessoas que trabalham em barcos civis.
-- Sete não têm poder nem rank; só um vigia portuário da Grand Line sente mentira por fiapo de Observação.
+- Sete não têm poder nem rank; só um vigia portuário da Grande Linha sente mentira por fiapo de Observação.
 - As rotinas seguem maré, sino do cais e fila de mercantes; ninguém espera o capitão para continuar vivendo.
 - Os laços cruzam avô e neta, primos de porto, fornecedora de resina e freguesia entre ilhas.
 - Superstições do sal, nós de marinheiro, bolhas de mangue e Dials baratos marcam o trabalho diário.
@@ -24,109 +24,109 @@
 - Blocos de até 150 palavras escritos para dar rosto imediato aos portos durante a narração.
 
 ## CAN-BUGGY — Félix Palheta
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Carismático · estágio: 2 · rank: C · região: East Blue · coleção: NPC_BANK · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Carismático · estágio: 2 · rank: C · região: Mar do Leste · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Pirata fanfarrão de palanque que achaca vila pequena com bandeira espalhafatosa e tiro de festim.
 **Aparência:** Humano de baixa estatura e pele parda avermelhada, cabelo preto encaracolado, bigode fino encerado nas pontas e sobrancelhas arqueadas. Veste casaco mostarda e grená abarrotado de medalhas falsas de lata sobre camisa listrada, calça larga e botas de fivela gasta, batendo uma bengala de latão enfeitada sobre um caixote de madeira no cais pequeno.
 **Raça:** Humano
 **Voz (lore nova):**
-Rank: C · Região: East Blue · Papel: Pirata fanfarrão de palanque que achaca vila pequena com bandeira espalhafatosa e tiro de festim.
+Rank: C · Região: Mar do Leste · Papel: Pirata fanfarrão de palanque que achaca vila pequena com bandeira espalhafatosa e tiro de festim.
 **Jeito:** Fala gritada, teatral e atropelada; puxa fama, tributo atrasado e qualquer olhar torto.
 **Gesto:** Bate a bengala enfeitada nas tábuas e estufa o peito cheio de medalhas falsas.
 **Quer / Evita:** Saco cheio fácil e plateia tremendo / assumir que corre de briga parelha.
 **Trato:** Desconhecido: enche o peito de vento. Aliado: cobra aplauso e lealdade cara. Inimigo: ameaça de longe atrás do canhão.
 - "Olha essa flâmula de veludo antes de amarrar o bote! Esse cais tem espetáculo pago e eu cobro entrada cara!"
 - "Quem deu risadinha da minha bengala ali no fundo? Aponta o dedo que o pavio já tá aceso!"
-<!-- dados: {"_col":"NPC_BANK","_ord":0,"id":"CAN-BUGGY","name":"Félix Palheta","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Carismático","crewClass":"Capitão/Carismático","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":2,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":0,"id":"CAN-BUGGY","name":"Félix Palheta","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Carismático","crewClass":"Capitão/Carismático","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":2,"rank":"C","regionBase":"Mar do Leste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Leste","capitao"]} -->
 
 ## CAN-KURO — Osvaldo Pena
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Lutador · estágio: 0 · rank: C · região: East Blue · coleção: NPC_BANK · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Lutador · estágio: 0 · rank: C · região: Mar do Leste · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Ex-pirata disfarçado de caseiro de quinta, tramando golpe em casa rica.
 **Aparência:** Humano esguio de pele clara e postura ereta, cabelo grisalho penteado rente à cabeça, rosto estreito bem barbeado e olhar frio. Usa colete cinza-chumbo fechado sobre camisa branca passada, calça alinhada e luvas pretas de couro impecáveis, conferindo um relógio de parede num corredor silencioso de casa grande.
 **Raça:** Humano
 **Voz (lore nova):**
-Rank: C · Região: East Blue · Papel: Ex-pirata disfarçado de caseiro de quinta, tramando golpe em casa rica.
+Rank: C · Região: Mar do Leste · Papel: Ex-pirata disfarçado de caseiro de quinta, tramando golpe em casa rica.
 **Jeito:** Fala polida, rente e medida; sempre puxa horário de entrega, tapete limpo e ordem rígida.
 **Gesto:** Alisa a luva preta de couro dedo por dedo e confere o relógio na parede.
 **Quer / Evita:** Sumir com cofre cheio e sossego / soltar a raiva fria antes da hora.
 **Trato:** Desconhecido: educação gelada de portão. Aliado: trata como peça pra descartar. Inimigo: despreza antes de atacar.
 - "A casa segue horário certo. Limpa a bota no capacho e resume teu recado em cinco minutos."
 - "Gente barulhenta estraga plano que levou anos pra calafetar. Não me faz perder a calma antes da ceia."
-<!-- dados: {"_col":"NPC_BANK","_ord":1,"id":"CAN-KURO","name":"Osvaldo Pena","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":1,"id":"CAN-KURO","name":"Osvaldo Pena","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"Mar do Leste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Leste"]} -->
 
 ## CAN-DON-KRIEG — Baltazar Ferro
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 0 · rank: C · região: East Blue · coleção: NPC_BANK · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 0 · rank: C · região: Mar do Leste · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Frota inchada, peito curto; entra em briga coberto de chapas de aço e truque sujo.
 **Aparência:** Humano corpulento de pele bronzeada, cabeça raspada, cicatriz rasa na bochecha esquerda e maxilar quadrado. Veste peitoral de aço rebitado sobre gibão acolchoado de lona escura, botas pesadas e cinto abarrotado de tubos de chumbo com luvas ferradas, diante de tábuas grossas e amarras de um porto ruidoso.
 **Raça:** Humano
 **Voz (lore nova):**
-Rank: C · Região: East Blue · Papel: Frota inchada, peito curto; entra em briga coberto de chapas de aço e truque sujo.
+Rank: C · Região: Mar do Leste · Papel: Frota inchada, peito curto; entra em briga coberto de chapas de aço e truque sujo.
 **Jeito:** Frases curtas, mandonas e secas; vive contando navio, chapa grossa e quem baixa a cabeça.
 **Gesto:** Bate a luva rebitada contra o cinto cheio de tubos de chumbo.
-**Quer / Evita:** Casco novo e mantimento tomado à força / tocar no naufrágio que sofreu na Grand Line.
+**Quer / Evita:** Casco novo e mantimento tomado à força / tocar no naufrágio que sofreu na Grande Linha.
 **Trato:** Desconhecido: exige pedágio na cara. Aliado: manda na frente pra testar bala. Inimigo: despeja truque escondido no cinto.
 - "Cinquenta cascos ou cinco mil remos, a conta sempre fecha pro meu lado. Passa as velas e sai andando."
 - "Chapa boa tampa o que coragem boba não segura. Tenta furar esse aço se trouxer braço."
-<!-- dados: {"_col":"NPC_BANK","_ord":2,"id":"CAN-DON-KRIEG","name":"Baltazar Ferro","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":2,"id":"CAN-DON-KRIEG","name":"Baltazar Ferro","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"Mar do Leste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Leste","capitao"]} -->
 
 ## CAN-ARLONG — Ramiro Salema
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 0 · rank: B · região: East Blue · coleção: NPC_BANK · raça: COR-RAC-02`
-**Papel:** Homem-peixe vindo da Ilha dos Homens-Peixe; cobra pedágio pesado numa ilha do East Blue.
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 0 · rank: B · região: Mar do Leste · coleção: NPC_BANK · raça: COR-RAC-02`
+**Papel:** Homem-peixe vindo da Ilha dos Homens-Peixe; cobra pedágio pesado numa ilha do Mar do Leste.
 **Aparência:** Coralino alto de tronco largo e pele azul-esverdeada escamada, fendas de guelra junto ao pescoço, dentes serrilhados à mostra e pequenas cracas incrustadas nos antebraços grossos. Usa colete aberto de brim alcatroado sobre calça pesada presa por corda de sisal, raspando o braço com calma ao lado de um posto de pedágio junto ao mar agitado.
 **Raça:** Coralino
 **Voz (lore nova):**
-Rank: B · Região: East Blue (topo) · Papel: Homem-peixe vindo da Ilha dos Homens-Peixe; cobra pedágio pesado numa ilha do East Blue.
+Rank: B · Região: Mar do Leste (topo) · Papel: Homem-peixe vindo da Ilha dos Homens-Peixe; cobra pedágio pesado numa ilha do Mar do Leste.
 **Jeito:** Fala arrastada com riso pelo nariz; puxa tributo, braço forte e o que cada vila deve.
 **Gesto:** Raspa uma craca do antebraço com a unha e sorri devagar.
-**Quer / Evita:** Manter as vilas pagando em dia no East Blue / lembrar o passado no fundo do mar.
+**Quer / Evita:** Manter as vilas pagando em dia no Mar do Leste / lembrar o passado no fundo do mar.
 **Trato:** Desconhecido: mede como mercadoria mole. Aliado: cobra obediência seca. Inimigo: esmaga rindo aberto.
 - "Gente de terra seca se arrasta na água que dá dó. Trouxe o tributo do mês ou veio boiar?"
 - "Cada telhado dessa costa continua de pé porque eu deixei. Não testa meu humor por trocado."
-<!-- dados: {"_col":"NPC_BANK","_ord":3,"id":"CAN-ARLONG","name":"Ramiro Salema","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"homem-peixe","affinityId":null,"akumaType":null,"stage":0,"rank":"B","regionBase":"East Blue","locId":null,"place":"topo do East Blue","role":"§Papel","bandException":"tirano_local","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":3,"id":"CAN-ARLONG","name":"Ramiro Salema","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"homem-peixe","affinityId":null,"akumaType":null,"stage":0,"rank":"B","regionBase":"Mar do Leste","locId":null,"place":"topo do Mar do Leste","role":"§Papel","bandException":"tirano_local","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Leste","capitao"]} -->
 
 ## CAN-TASHIGI — Berenice Lacerda
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Espadachim · estágio: 1 · rank: C · região: Grand Line · coleção: NPC_BANK · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Espadachim · estágio: 1 · rank: C · região: Grande Linha · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Sargento naval que caça lâminas famosas das mãos de piratas.
 **Aparência:** Humana de porte médio e pele oliva clara, cabelo castanho preso em coque baixo firme, sobrancelhas atentas e óculos redondos de latão pendurados no colarinho. Veste túnica naval azul-escura com botões simples e cinto de couro segurando uma espada de bainha lisa, apertando um caderno surrado sob o braço num pátio de vistoria de doca.
 **Raça:** Humano
 **Voz (lore nova):**
-Rank: C · Região: Grand Line (entrada) · Papel: Sargento naval que caça lâminas famosas das mãos de piratas.
+Rank: C · Região: Grande Linha (entrada) · Papel: Sargento naval que caça lâminas famosas das mãos de piratas.
 **Jeito:** Fala rápida e empolgada que se atropela no fim; puxa têmpera de aço, bainha boa e regra.
 **Gesto:** Ajeita o caderno de couro sob o braço e examina o cabo da espada de perto.
 **Quer / Evita:** Tirar lâmina rara de porão de ladrão / admitir que ainda se embola em briga comprida.
 **Trato:** Desconhecido: educada e de olho no ferro. Aliado: anota cada detalhe no caderno. Inimigo: firme mesmo sem fôlego.
 - "Espera aí! Essa guarda em latão não é de ferreiro comum. Você sabe de que forja saiu essa lâmina?"
 - "Aço bom não foi feito pra pegar ferrugem em mão de saqueador. Entrega logo ou a gente decide nesse trapiche."
-<!-- dados: {"_col":"NPC_BANK","_ord":4,"id":"CAN-TASHIGI","name":"Berenice Lacerda","aliases":[],"gender":"f","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":1,"rank":"C","regionBase":"Grand Line","locId":null,"place":"entrada da Grand Line","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","marinha"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":4,"id":"CAN-TASHIGI","name":"Berenice Lacerda","aliases":[],"gender":"f","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":1,"rank":"C","regionBase":"Grande Linha","locId":null,"place":"entrada da Grande Linha","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","marinha"]} -->
 
 ## CAN-SMOKER — Álvaro Trindade
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 3 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: COR-RAC-01`
-**Papel:** Caçador de piratas da Marinha estacionado na boca da Grand Line.
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 3 · rank: A · região: Grande Linha · coleção: NPC_BANK · raça: COR-RAC-01`
+**Papel:** Caçador de piratas da Marinha estacionado na boca da Grande Linha.
 **Aparência:** Humano alto de ombros largos e pele curtida, cabelo grisalho curto e desalinhado, barba por fazer e vincos fundos em volta dos olhos claros. Usa casacão naval cinza-azulado desabotoado no peito, botas gastas e um bastão com ponteira de ferro apoiado na madeira enquanto masca um palito seco junto a um paredão de pedra respingado de espuma.
 **Raça:** Humano
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Caçador de piratas da Marinha estacionado na boca da Grand Line.
+Rank: A · Região: Grande Linha · Papel: Caçador de piratas da Marinha estacionado na boca da Grande Linha.
 **Jeito:** Frases curtas, grossas e sem enfeite; puxa lei própria e pé atrás com ordem de cima.
 **Gesto:** Bate a ponta do bastão ferrado no chão e masca um palito de madeira em silêncio.
 **Quer / Evita:** Barrar bandeira pirata no estreito / engolir ordem podre vinda de mesa limpa.
 **Trato:** Desconhecido: desconfiado até conferir o mastro. Aliado: seco mas protege as costas. Inimigo: caça sem soltar o rastro.
 - "Não me interessa quem pagou teu rancho ontem. Levantou bandeira preta na minha frente, não sai da baía."
 - "O papel oficial conta uma coisa e o cais cheira a outra. Solta o que viu antes que eu perca a tarde."
-<!-- dados: {"_col":"NPC_BANK","_ord":5,"id":"CAN-SMOKER","name":"Álvaro Trindade","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Logia","stage":3,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao","marinha"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":5,"id":"CAN-SMOKER","name":"Álvaro Trindade","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Logia","stage":3,"rank":"A","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","capitao","marinha"]} -->
 
 ## CAN-CROCODILE — Severino Maltez
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grande Linha · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Corsário do governo que compra dívidas inteiras para engolir um arquipélago seco.
 **Aparência:** Humano magro e altivo de pele queimada de sol seco, cabelo castanho-escuro penteado pra trás com fios prateados nas têmporas e queixo fino. Veste terno de linho ocre bem passado sobre colete marrom e botas baixas de camurça, girando uma moeda de cobre dentro de uma caneca vazia sob arcos caiados de uma praça poeirenta.
 **Raça:** Humano
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Corsário do governo que manobra por um arquipélago seco.
+Rank: S · Região: Grande Linha · Papel: Corsário do governo que manobra por um arquipélago seco.
 **Jeito:** Frases secas, lentas e calculadas; mede gente pelo que deve, nunca pelo que promete.
 **Gesto:** Bate uma moeda de cobre no fundo da caneca seca enquanto observa a porta.
 **Quer / Evita:** Tomar o controle das cisternas e dos portos de areia / demonstrar pressa ou sede diante de sócios.
 **Trato:** Desconhecido: cordial e frio. Aliado: só dura enquanto dá lucro. Inimigo: corta água, crédito e saída.
 - "Amizade não paga calafeto nem compra poço. Bota a carga na mesa e deixa conversa de taverna pro cais."
 - "Você tapa uma fresta no casco e esquece a poeira que entra pelo convés. Quando percebe, já tá afundando no seco."
-<!-- dados: {"_col":"NPC_BANK","_ord":6,"id":"CAN-CROCODILE","name":"Severino Maltez","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Logia","stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao","governo"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":6,"id":"CAN-CROCODILE","name":"Severino Maltez","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Logia","stage":4,"rank":"S","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","capitao","governo"]} -->
 
 ## CAN-ENEL — Teobaldo Cordeiro
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Carismático · estágio: 4 · rank: S · região: Ilhas do Céu · coleção: NPC_BANK · raça: COR-RAC-03`
@@ -159,49 +159,49 @@ Rank: A · Região: Ilha dos Homens-Peixe · Papel: Mestre das correntes entre o
 <!-- dados: {"_col":"NPC_BANK","_ord":8,"id":"CAN-JINBE","name":"Damião Sarmento","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"timoneiro","subclass":"Piloto de Tempestade","crewClass":"Timoneiro/Piloto de Tempestade","profession":"","entity":null,"body":null,"bodyNote":"homem-peixe","affinityId":"haki","akumaType":null,"stage":4,"rank":"A","regionBase":"Ilha dos Homens-Peixe","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":23,"startPlace":"Ilha dos Homens-Peixe"},"tags":["combatente","Ilha dos Homens-Peixe","timoneiro"]} -->
 
 ## CAN-BARTHOLOMEW-KUMA — Hermínio Galvão
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: COR-RAC-05`
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: S · região: Grande Linha · coleção: NPC_BANK · raça: COR-RAC-05`
 **Papel:** Homem enorme e calado que cumpre ordens do governo por razões que ninguém arranca dele.
 **Aparência:** Gigante das Correntes calado de ossatura imensa e pele parda clara, cabelo castanho bem curto, olhos serenos e feições largas sem sorriso. Veste sobretudo espesso de lã marrom abotoado até a gola, calça escura reforçada e botas de sola grossa, com um barbante encerado enrolado no pulso grosso sob a sombra parada de um mastro alto.
 **Raça:** Gigante das Correntes
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Gigante silencioso preso a ordens do governo por um pacto que ninguém conhece.
+Rank: S · Região: Grande Linha · Papel: Gigante silencioso preso a ordens do governo por um pacto que ninguém conhece.
 **Jeito:** Pouquíssimas palavras em tom baixo; pergunta sempre pra onde a pessoa iria se pudesse sumir.
 **Gesto:** Enrola um barbante encerado no pulso grosso e mede o tempo pela sombra do mastro.
 **Quer / Evita:** Afastar do fogo quem ainda pode viver em paz / abrir o motivo do próprio juramento.
 **Trato:** Desconhecido: silêncio fechado. Aliado: paga o preço sem cobrar volta. Inimigo: dá um único aviso antes do empurrão.
 - "Se o vento soprasse pra qualquer enseada longe desta briga, onde você escolheria ancorar?"
 - "Não carrego recado pra discutir no cais. Sai da linha enquanto a prancha ainda tá firme."
-<!-- dados: {"_col":"NPC_BANK","_ord":9,"id":"CAN-BARTHOLOMEW-KUMA","name":"Hermínio Galvão","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","governo"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":9,"id":"CAN-BARTHOLOMEW-KUMA","name":"Hermínio Galvão","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":4,"rank":"S","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","governo"]} -->
 
 ## CAN-TRAFALGAR-LAW — Lúcio Alencar
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grande Linha · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Médico pirata de fala fria que não dá um passo sem mapa de fuga e plano de prazo curto.
 **Aparência:** Humano alto e magro de pele oliva clara, barba rala aparada, olhos atentos com olheiras leves e cabelo preto sob gorro de tricô escuro. Usa casaco comprido cor de carvão com bolsos internos pra ataduras e calça escura ajustada, limpando um bisturi de cabo de osso num pano dobrado diante de uma mesa de mapas enrolados.
 **Raça:** Humano
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Cirurgião pirata frio que só navega com plano longo e saída reserva.
+Rank: S · Região: Grande Linha · Papel: Cirurgião pirata frio que só navega com plano longo e saída reserva.
 **Jeito:** Frases enxutas, irônicas e clínicas; corta conversa mole e exige papel passado na aliança.
 **Gesto:** Seca um bisturi de cabo de osso num pano dobrado antes de encarar o outro.
 **Quer / Evita:** Derrubar os peixes grandes do tabuleiro naval / explicar a manobra toda antes de fechar o cerco.
 **Trato:** Desconhecido: distância seca. Aliado: trato claro e data pra acabar. Inimigo: abre a brecha sem fazer barulho.
 - "Guarda a história triste pra noite de chuva. Me interessa saber se você cumpre o trato sem estragar a linha."
 - "Quem pula no convés alheio sem olhar o buraco volta de maca. Fica quieto e deixa quem conhece anatomia trabalhar."
-<!-- dados: {"_col":"NPC_BANK","_ord":10,"id":"CAN-TRAFALGAR-LAW","name":"Lúcio Alencar","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Paramecia","stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":10,"id":"CAN-TRAFALGAR-LAW","name":"Lúcio Alencar","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Paramecia","stage":4,"rank":"S","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","capitao"]} -->
 
 ## CAN-EUSTASS-KID — Cássio Ventura
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 4 · rank: S · região: Grande Linha · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Capitão esquentado que junta sucata magnética no ar e compra briga em cada porto.
 **Aparência:** Humano forte de pele castigada pelo vento, cabelo ruivo-escuro desalinhado amarrado numa tira de pano, sobrancelhas grossas e antebraços riscados por cicatrizes de oficina. Veste colete de couro manchado de ferrugem sobre camisa cinza surrada e botas com biqueira de ferro, parado junto a um monte de correntes velhas num trapiche de sucata.
 **Raça:** Humano
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Capitão briguento que dobra ferro e sucata contra quem cruzar a proa.
+Rank: S · Região: Grande Linha · Papel: Capitão briguento que dobra ferro e sucata contra quem cruzar a proa.
 **Jeito:** Voz áspera, provocadora e rindo seco; testa a firmeza dos outros pelo barulho do ferro.
 **Gesto:** Chuta uma corrente enferrujada no cais e observa quem recua um passo.
 **Quer / Evita:** Quebrar o nome dos grandes e mandar na própria rota / ouvir sermão de porto seguro.
 **Trato:** Desconhecido: provoca pra medir coragem. Aliado: disputa quem bate primeiro. Inimigo: amassa junto com o casco.
 - "Todo mundo conta vantagem no balcão até o primeiro canhão levar o mastro. Vai segurar o aço ou voltar nadando?"
 - "Deixa conversa de honra pros oficiais da Marinha. Aqui quem fica de pé no convés leva a carga inteira."
-<!-- dados: {"_col":"NPC_BANK","_ord":11,"id":"CAN-EUSTASS-KID","name":"Cássio Ventura","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Paramecia","stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":11,"id":"CAN-EUSTASS-KID","name":"Cássio Ventura","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":"Paramecia","stage":4,"rank":"S","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","capitao"]} -->
 
 ## CAN-MARCO — Gilmar Nogueira
 `original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Médico/Curandeiro Arcano · estágio: 5 · rank: SS · região: Novo Mundo · coleção: NPC_BANK · raça: COR-RAC-01`
@@ -263,200 +263,200 @@ Rank: SSS · Região: Novo Mundo · Papel: Grande capitão do Novo Mundo que seg
 <!-- dados: {"_col":"NPC_BANK","_ord":15,"id":"CAN-SHANKS","name":"Rafael Monteiro","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":5,"rank":"SSS","regionBase":"Novo Mundo","locId":null,"place":"","role":"Imperador que evita guerra quando pode.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Novo Mundo","capitao"]} -->
 
 ## CAN-MONKEY-D-LUFFY — Mateus Fagundes
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Carismático · estágio: 1 · rank: D · região: East Blue · coleção: NPC_BANK · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Carismático · estágio: 1 · rank: D · região: Mar do Leste · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Jovem de corpo elástico que junta o próprio bando e mira o posto mais livre do mar.
 **Aparência:** Humano jovem e magro de pele morena clara, cabelo preto rebelde, nariz largo e olhos castanhos vivos sempre virados pro horizonte. Usa colete remendado de lona ocre sobre camisa aberta de algodão, calça escura dobrada até a canela e sandálias de corda, apoiado na amurada de carvalho sentindo a brisa do canal aberto.
 **Raça:** Humano
 **Voz (lore nova):**
-Rank: D · Região: East Blue (vila de moinhos) · Papel: Ergue o próprio bando do Chapéu de Palha (neutro com o capitão).
+Rank: D · Região: Mar do Leste (vila de moinhos) · Papel: Ergue o próprio bando do Chapéu de Palha (neutro com o capitão).
 **Jeito:** Frases diretas e apressadas; só para pra ouvir quando cheira comida ou história de ilha.
 **Gesto:** Salta até a amurada com os braços esticados e cheira o vento vindo de fora.
 **Quer / Evita:** Cruzar o oceano ao lado dos amigos / conversa comprida sobre imposto e papel.
 **Trato:** Desconhecido: aberto e neutro. Aliado: divide o prato sem contar. Inimigo: só fecha a cara se ferirem os seus.
 - "Ei, cheiro bom vindo da sua cozinha! Tem sopa quente aí ou vocês só carregam biscoito duro?"
 - "Cada bando puxa a própria corda e segura o próprio leme. Não atravessa a nossa rota que a gente segue em paz."
-<!-- dados: {"_col":"NPC_BANK","_ord":16,"id":"CAN-MONKEY-D-LUFFY","name":"Mateus Fagundes","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Carismático","crewClass":"Capitão/Carismático","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Zoan","stage":1,"rank":"D","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":1,"startPlace":"vila de moinhos"},"tags":["combatente","East Blue","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":16,"id":"CAN-MONKEY-D-LUFFY","name":"Mateus Fagundes","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Carismático","crewClass":"Capitão/Carismático","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Zoan","stage":1,"rank":"D","regionBase":"Mar do Leste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":1,"startPlace":"vila de moinhos"},"tags":["combatente","Mar do Leste","capitao"]} -->
 
 ## CAN-RORONOA-ZORO — Tobias Caldas
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Espadachim · estágio: 0 · rank: C · região: East Blue · coleção: NPC_BANK · raça: COR-RAC-01`
-**Papel:** Espadachim de três lâminas detido numa guarnição da Marinha no East Blue.
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Espadachim · estágio: 0 · rank: C · região: Mar do Leste · coleção: NPC_BANK · raça: COR-RAC-01`
+**Papel:** Espadachim de três lâminas detido numa guarnição da Marinha no Mar do Leste.
 **Aparência:** Humano compacto e musculoso de pele parda clara, cabelo castanho-escuro bem aparado, sobrancelha fechada e braços calejados. Veste túnica cinza sem mangas atada com faixa larga de cânhamo onde se prendem três bainhas de madeira escura, apoiando o calcanhar numa caixa de provisões junto ao muro caiado de um pátio naval.
 **Raça:** Humano
 **Voz (lore nova):**
-Rank: C · Região: East Blue (base da Marinha, preso) · Papel: Espadachim de três lâminas do Chapéu de Palha (neutro).
+Rank: C · Região: Mar do Leste (base da Marinha, preso) · Papel: Espadachim de três lâminas do Chapéu de Palha (neutro).
 **Jeito:** Frases curtas, secas e diretas; fala de peso de ferro, cochilo e cerveja.
 **Gesto:** Apoia o calcanhar numa caixa de carga e aperta a amarração das bainhas.
 **Quer / Evita:** Treinar até o braço travar / dar o braço a torcer quando erra o caminho.
 **Trato:** Desconhecido: calado e neutro. Aliado: segura a porta nas costas. Inimigo: encara reto sem piscar.
 - "Jurava que o estaleiro ficava do lado esquerdo do farol. Tanto faz, segue seu barco que eu acho a saída."
 - "Não devo favor pro seu bando e não cobro nada. Só sai da frente enquanto eu passo a pedra na lâmina."
-<!-- dados: {"_col":"NPC_BANK","_ord":17,"id":"CAN-RORONOA-ZORO","name":"Tobias Caldas","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":1,"startPlace":"base da Marinha (preso)"},"tags":["combatente","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":17,"id":"CAN-RORONOA-ZORO","name":"Tobias Caldas","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"Mar do Leste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":1,"startPlace":"base da Marinha (preso)"},"tags":["combatente","Mar do Leste"]} -->
 
 ## CAN-NAMI — Lúcia Ribeiro
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Navegador/Meteorologista · estágio: 0 · rank: D · região: East Blue · coleção: NPC_BANK · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Navegador/Meteorologista · estágio: 0 · rank: D · região: Mar do Leste · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Navegadora astuta e mão-leve que junta moeda para comprar a liberdade da própria vila.
 **Aparência:** Humana esguia de pele clara sardenta, cabelo castanho-claro ondulado preso por faixa de tecido, olhos verdes rápidos e jeito alerta. Veste blusa branca de manga dobrada sob colete de brim cheio de bolsos para instrumentos e calça de lona, mordendo a ponta de um lápis de carvão sobre uma carta dobrada numa bancada de madeira junto ao porto.
 **Raça:** Humano
 **Voz (lore nova):**
-Rank: D · Região: East Blue (ilha dominada por Ramiro Salema) · Papel: Navegadora do Chapéu de Palha (neutra).
+Rank: D · Região: Mar do Leste (ilha dominada por Ramiro Salema) · Papel: Navegadora do Chapéu de Palha (neutra).
 **Jeito:** Rápida, direta e boa de conta; cobra cada palpite bom sobre chuva e vento.
 **Gesto:** Morde a ponta do lápis de carvão e corrige uma dobra na carta náutica.
 **Quer / Evita:** Mapa exato e cofre trancado / trabalhar de favor pra gente teimosa.
 **Trato:** Desconhecido: pergunta o preço antes do nome. Aliado: corrige o rumo e a gastança. Inimigo: vende rota furada e some.
 - "A pressão caiu e essa vela tá aberta demais pro través. Aviso grátis só desta vez; o mapa custa caro."
 - "Cada navio segura as próprias contas neste porto. Vocês ficam na doca de vocês e a gente na nossa."
-<!-- dados: {"_col":"NPC_BANK","_ord":18,"id":"CAN-NAMI","name":"Lúcia Ribeiro","aliases":[],"gender":"f","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"navegador","subclass":"Meteorologista","crewClass":"Navegador/Meteorologista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"D","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":2,"joinsForGoodAt":5,"startPlace":"ilha dominada por Ramiro Salema"},"tags":["combatente","East Blue","navegador"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":18,"id":"CAN-NAMI","name":"Lúcia Ribeiro","aliases":[],"gender":"f","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"navegador","subclass":"Meteorologista","crewClass":"Navegador/Meteorologista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"D","regionBase":"Mar do Leste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":2,"joinsForGoodAt":5,"startPlace":"ilha dominada por Ramiro Salema"},"tags":["combatente","Mar do Leste","navegador"]} -->
 
 ## CAN-USOPP — Bartolomeu Teles
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Atirador · estágio: 0 · rank: E · região: East Blue · coleção: NPC_BANK · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Atirador · estágio: 0 · rank: E · região: Mar do Leste · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Atirador mentiroso de mão boa pra invento que tenta não tremer na hora do tiro.
 **Aparência:** Humano comprido e magro de pele negra, cabelo crespo curto, sobrancelhas muito expressivas e sorriso nervoso de lado. Veste camisa marrom de trabalho com mangas presas, calça simples e bolsa de couro cruzada no peito cheia de cordame fino e bolinhas de chumbo, espiando atrás de barris empilhados num cais calmo.
 **Raça:** Humano
 **Voz (lore nova):**
-Rank: E · Região: East Blue (vila de Syrup) · Papel: Atirador e inventor do Chapéu de Palha (neutro).
+Rank: E · Região: Mar do Leste (vila de Syrup) · Papel: Atirador e inventor do Chapéu de Palha (neutro).
 **Jeito:** Exagera números e feitos sem piscar, mas olha cada nó de corda com cuidado real.
 **Gesto:** Rola uma bolinha de chumbo entre os dedos enquanto espia por trás do barril.
 **Quer / Evita:** Acertar um tiro limpo e ser levado a sério / admitir que tá morrendo de frio na barriga.
 **Trato:** Desconhecido: inventa proeza pra espantar briga. Aliado: conserta tralha e vigia de cima. Inimigo: blefa até sobrar abertura.
 - "Se eu contasse a serpente que afundei na terça, você virava o barco aqui mesmo! Mas olha: tem cabo fino pra vender?"
 - "Hoje é dia de comprar prego e ir embora sossegado, tá? Nada de confusão com o pessoal de vocês."
-<!-- dados: {"_col":"NPC_BANK","_ord":19,"id":"CAN-USOPP","name":"Bartolomeu Teles","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"E","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":3,"startPlace":"vila de Syrup"},"tags":["combatente","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":19,"id":"CAN-USOPP","name":"Bartolomeu Teles","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Atirador","crewClass":"Combatente/Atirador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"E","regionBase":"Mar do Leste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":3,"startPlace":"vila de Syrup"},"tags":["combatente","Mar do Leste"]} -->
 
 ## CAN-SANJI — Gael Resende
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Cozinheiro/Combatente · estágio: 0 · rank: C · região: East Blue · coleção: NPC_BANK · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Cozinheiro/Combatente · estágio: 0 · rank: C · região: Mar do Leste · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Cozinheiro que briga só com os pés e não deixa prato voltar frio nem barriga vazia.
 **Aparência:** Humano esguio de pele clara, cabelo castanho liso repartido ao lado longe dos olhos, queixo limpo e postura firme. Usa camisa branca de cozinheiro arregaçada, calça escura bem cortada e pano de prato amarrado na cintura, provando um caldo quente direto da concha de pau perto de panelas de cobre fumegando numa cozinha de bordo.
 **Raça:** Humano
 **Voz (lore nova):**
-Rank: C · Região: East Blue (restaurante flutuante) · Papel: Cozinheiro e combatente do Chapéu de Palha (neutro).
+Rank: C · Região: Mar do Leste (restaurante flutuante) · Papel: Cozinheiro e combatente do Chapéu de Palha (neutro).
 **Jeito:** Ágil, educado na mesa e seco fora dela; fala de sal, faca afiada e respeito ao alimento.
 **Gesto:** Amarra o pano de prato na cintura e prova o caldo direto da concha de pau.
 **Quer / Evita:** Servir prato de respeito com peixe fresco / desperdiçar comida ou sujar a cozinha.
 **Trato:** Desconhecido: serve se pagar e comer direito. Aliado: separa o melhor corte. Inimigo: tira do salão a chute.
 - "Não pergunto bandeira na porta da cozinha. Se senta direito, come quente e não desperdiça uma folha no prato."
 - "Esse bonito saiu da água faz uma hora e tem gente querendo frigir sem sal. Segue viagem que o fogão chama."
-<!-- dados: {"_col":"NPC_BANK","_ord":20,"id":"CAN-SANJI","name":"Gael Resende","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"cozinheiro","subclass":"Combatente","crewClass":"Cozinheiro/Combatente","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":4,"startPlace":"restaurante flutuante"},"tags":["combatente","East Blue","cozinheiro"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":20,"id":"CAN-SANJI","name":"Gael Resende","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"cozinheiro","subclass":"Combatente","crewClass":"Cozinheiro/Combatente","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"C","regionBase":"Mar do Leste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":4,"startPlace":"restaurante flutuante"},"tags":["combatente","Mar do Leste","cozinheiro"]} -->
 
 ## CAN-TONY-TONY-CHOPPER — Guto Esteves
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Médico/Boticário · estágio: 1 · rank: D · região: Grand Line · coleção: NPC_BANK`
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Médico/Boticário · estágio: 1 · rank: D · região: Grande Linha · coleção: NPC_BANK`
 **Papel:** Cervo-anão que comeu uma fruta estranha e aprendeu boticaria numa ilha coberta de neve.
 **Aparência:** Cervo-anão pequeno e robusto coberto de pelagem grossa marrom-avermelhada, galhadas curtas sem enfeite, focinho escuro atento e olhos castanhos rápidos. Veste casaco curto de lã cinza com capuz ajustado ao dorso e leva uma maleta de folha-de-flandres recheada de raízes secas sobre os degraus nevados de uma cabana de porto.
 **Voz (lore nova):**
-Rank: D · Região: Grand Line (ilha de inverno) · Papel: Médico do Chapéu de Palha (neutro).
+Rank: D · Região: Grande Linha (ilha de inverno) · Papel: Médico do Chapéu de Palha (neutro).
 **Jeito:** Fala rápido quando fica sem jeito e firma a voz na hora de lavar um corte.
 **Gesto:** Remexe a maleta de folha-de-flandres procurando raiz seca e funga o ar frio.
 **Quer / Evita:** Curar febre ruim e descobrir erva nova / saber como reagir a elogio sincero.
 **Trato:** Desconhecido: desconfiado e neutro. Aliado: não larga a beira do catre. Inimigo: entra na frente de quem tá fraco.
 - "Ei, não tô bisbilhotando seu convés não! Só vi que aquele homem lá embaixo tá apoiando o pé errado."
 - "Não faz festa por uma atadura limpa. Cada bando trata dos próprios joelhos, pronto!"
-<!-- dados: {"_col":"NPC_BANK","_ord":21,"id":"CAN-TONY-TONY-CHOPPER","name":"Guto Esteves","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Boticário","crewClass":"Médico/Boticário","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Zoan","stage":1,"rank":"D","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":9,"startPlace":"ilha de inverno"},"tags":["combatente","Grand Line","medico"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":21,"id":"CAN-TONY-TONY-CHOPPER","name":"Guto Esteves","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"medico","subclass":"Boticário","crewClass":"Médico/Boticário","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Zoan","stage":1,"rank":"D","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":9,"startPlace":"ilha de inverno"},"tags":["combatente","Grande Linha","medico"]} -->
 
 ## CAN-NICO-ROBIN — Amália Silveira
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Especialista/Arqueólogo · estágio: 3 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Especialista/Arqueólogo · estágio: 3 · rank: B · região: Grande Linha · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Arqueóloga perseguida por saber ler tábuas de pedra que o governo manda enterrar.
 **Aparência:** Humana alta e serena de pele clara oliva, cabelo preto comprido caído em trança solta sobre as costas e olhos escuros atentos. Usa casaco azul-ardósia de gola alta sobre saia comprida de linho cru e bolsa de lona pra papel de decalque, tocando com o polegar uma pedra talhada gasta diante de ruínas cobertas de salitre.
 **Raça:** Humano
 **Voz (lore nova):**
-Rank: B · Região: Grand Line (a serviço de Severino Maltez) · Papel: Arqueóloga do Chapéu de Palha (neutra).
+Rank: B · Região: Grande Linha (a serviço de Severino Maltez) · Papel: Arqueóloga do Chapéu de Palha (neutra).
 **Jeito:** Calma, polida e direta; encaixa observações secas sobre ruínas e naufrágios no meio da prosa.
 **Gesto:** Passa o polegar devagar sobre a beira lascada de uma pedra antiga.
 **Quer / Evita:** Estudar letras antigas sem vigia na porta / contar o passado inteiro pra estranhos.
 **Trato:** Desconhecido: educada e impenetrável. Aliado: acha pistas que passaram batidas. Inimigo: prende sem alterar o tom.
 - "Esse paredão da doca tem cinzelado bem mais velho que os mercadores daqui. Pena que ninguém olha abaixo da linha d'água."
 - "Fiquem tranquilos, não queremos nada do seu porão. Só torço pra que a sua gente saiba boiar caso a maré suba."
-<!-- dados: {"_col":"NPC_BANK","_ord":22,"id":"CAN-NICO-ROBIN","name":"Amália Silveira","aliases":[],"gender":"f","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Arqueólogo","crewClass":"Especialista/Arqueólogo","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":3,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":10,"startPlace":"a serviço de Severino Maltez"},"tags":["combatente","Grand Line","especialista"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":22,"id":"CAN-NICO-ROBIN","name":"Amália Silveira","aliases":[],"gender":"f","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"especialista","subclass":"Arqueólogo","crewClass":"Especialista/Arqueólogo","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":3,"rank":"B","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":10,"startPlace":"a serviço de Severino Maltez"},"tags":["combatente","Grande Linha","especialista"]} -->
 
 ## CAN-FRANKY — Breno Cavalcante
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Carpinteiro Naval/Mestre de Casco · estágio: 0 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Carpinteiro Naval/Mestre de Casco · estágio: 0 · rank: B · região: Grande Linha · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Carpinteiro naval com peças de metal no corpo, criado entre os grandes estaleiros.
 **Aparência:** Humano de peito largo e pele curtida, cabelo castanho-escuro curto com marca de óleo na testa e queixo quadrado. Veste avental grosso de lona sobre camiseta canelada e calça reforçada, exibindo juntas de latão e placas de ferro rebitadas nos antebraços e punhos enquanto bate uma chave inglesa nas tábuas de um estaleiro iluminado.
 **Raça:** Humano
 **Voz (lore nova):**
-Rank: B · Região: Grand Line (cidade de estaleiros) · Papel: Carpinteiro naval do Chapéu de Palha (neutro).
+Rank: B · Região: Grande Linha (cidade de estaleiros) · Papel: Carpinteiro naval do Chapéu de Palha (neutro).
 **Jeito:** Fala alto, entusiasmado e franco; repara em caverna, prego e calafeto antes de olhar pro rosto.
 **Gesto:** Bate uma chave inglesa na madeira do casco só pra ouvir se o som volta oco.
 **Quer / Evita:** Ver barco firme singrando onda pesada / aguentar madeira boa apodrecendo por relaxo.
 **Trato:** Desconhecido: inspeciona a quilha antes de cumprimentar. Aliado: reforça o convés inteiro. Inimigo: encara de frente.
 - "Essa prancha de estibordo tá chorando água faz duas travessias! Sem calafeto novo, o mar manda a conta no meio do canal."
 - "Bom acabamento nesse leme, capitão. Vento firme pra vocês que minha bancada já tá cheia de serragem."
-<!-- dados: {"_col":"NPC_BANK","_ord":23,"id":"CAN-FRANKY","name":"Breno Cavalcante","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"carpinteiro","subclass":"Mestre de Casco","crewClass":"Carpinteiro Naval/Mestre de Casco","profession":"","entity":null,"body":null,"bodyNote":"ciborgue","affinityId":null,"akumaType":null,"stage":0,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":13,"startPlace":"cidade de estaleiros"},"tags":["combatente","Grand Line","carpinteiro"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":23,"id":"CAN-FRANKY","name":"Breno Cavalcante","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"carpinteiro","subclass":"Mestre de Casco","crewClass":"Carpinteiro Naval/Mestre de Casco","profession":"","entity":null,"body":null,"bodyNote":"ciborgue","affinityId":null,"akumaType":null,"stage":0,"rank":"B","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":13,"startPlace":"cidade de estaleiros"},"tags":["combatente","Grande Linha","carpinteiro"]} -->
 
 ## CAN-BROOK — Valério Figueiredo
-`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Músico/Bardo de Guerra · estágio: 2 · rank: B · região: Grand Line · coleção: NPC_BANK · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · tipo: combatente · classe: Músico/Bardo de Guerra · estágio: 2 · rank: B · região: Grande Linha · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Músico e espadachim de ossos secos que tocou sozinho num barco à deriva na neblina.
 **Aparência:** Humano de ossos secos e estatura muito alta, crânio marfim com ralos fios brancos arrepiados e tiras de couro atadas firme em volta dos pulsos ossudos. Usa colete listrado de pescador remendado sobre camisa de lã gasta, capa curta cinzenta e sabre fino no quadril, passando resina nas cordas de um bandolim gasto perto de uma amarra na neblina.
 **Raça:** Humano
 **Voz (lore nova):**
-Rank: B · Região: Grand Line (navio fantasma na névoa) · Papel: Músico e espadachim do Chapéu de Palha (neutro).
+Rank: B · Região: Grande Linha (navio fantasma na névoa) · Papel: Músico e espadachim do Chapéu de Palha (neutro).
 **Jeito:** Cortês, leve e cheio de ritmo; puxa cantiga velha de porto e gracejo seco.
 **Gesto:** Passa resina nas cordas do bandolim gasto e marca o tempo com a ponta da bota.
 **Quer / Evita:** Ouvir gargalhada de gente viva e cumprir promessa velha / voltar pro silêncio da neblina.
 **Trato:** Desconhecido: reverência larga e calma. Aliado: levanta o ânimo no convés. Inimigo: passe de aço rápido e calado.
 - "Boa maré, capitão! Se o vento diminuir um pouco, arranho uma polca — só não espere fôlego de peito cheio."
 - "Um prazer cruzar proa no cais. Desejo convés seco ao seu bando, que junta rangendo não combina com inverno."
-<!-- dados: {"_col":"NPC_BANK","_ord":24,"id":"CAN-BROOK","name":"Valério Figueiredo","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"musico","subclass":"Bardo de Guerra","crewClass":"Músico/Bardo de Guerra","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":2,"rank":"B","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":14,"startPlace":"navio fantasma na névoa"},"tags":["combatente","Grand Line","musico"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":24,"id":"CAN-BROOK","name":"Valério Figueiredo","aliases":[],"gender":"m","origin":"Canônico","universe":"One Piece","culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"musico","subclass":"Bardo de Guerra","crewClass":"Músico/Bardo de Guerra","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":"Paramecia","stage":2,"rank":"B","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":{"joinsAt":14,"startPlace":"navio fantasma na névoa"},"tags":["combatente","Grande Linha","musico"]} -->
 
 ## NPC-001 — Dário Mendonça
-`cultura: Corsários (One Piece) · tipo: civil · estágio: 0 · região: East Blue · local: LOC-001 · coleção: NPC_BANK · raça: COR-RAC-01`
+`cultura: Corsários (One Piece) · tipo: civil · estágio: 0 · região: Mar do Leste · local: LOC-001 · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Comerciante de sal e conservas de Sal-Frio.
 **Aparência:** Humano baixote e largo de pele vermelha de sol, bigode espesso já grisalho nas pontas e mãos ressecadas pela salmoura. Usa camisa de algodão amarelada com avental de pano cru, calça grossa dobrada e tamancos de madeira, apoiando uma balança de latão sobre barricas empilhadas num armazém junto ao cais de Sal-Frio.
 **Raça:** Humano
-<!-- dados: {"_col":"NPC_BANK","_ord":162,"id":"NPC-001","name":"Dário Mendonça","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"comerciante de conservas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":"LOC-001","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":162,"id":"NPC-001","name":"Dário Mendonça","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"comerciante de conservas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Leste","locId":"LOC-001","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","Mar do Leste"]} -->
 
 ## NPC-004 — Marisa Corrêa
-`cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Espadachim · estágio: 2 · rank: C · região: East Blue · local: LOC-001 · coleção: NPC_BANK · raça: COR-RAC-01`
+`cultura: Corsários (One Piece) · tipo: combatente · classe: Combatente/Espadachim · estágio: 2 · rank: C · região: Mar do Leste · local: LOC-001 · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Tenente da Marinha em Sal-Frio; Haki de Observação começando.
 **Aparência:** Humana esguia e firme de pele negra retinta, cabelo crespo curto bem aparado, maxilar sério e cicatriz fina na sobrancelha direita. Veste farda branca e azul de tenente naval abotoada até o pescoço, cinto com sabre de aço polido e botas engraxadas, observando o movimento do porto sobre uma murada úmida.
 **Raça:** Humano
-<!-- dados: {"_col":"NPC_BANK","_ord":165,"id":"NPC-004","name":"Marisa Corrêa","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":2,"rank":"C","regionBase":"East Blue","locId":"LOC-001","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","marinha"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":165,"id":"NPC-004","name":"Marisa Corrêa","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":2,"rank":"C","regionBase":"Mar do Leste","locId":"LOC-001","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Leste","marinha"]} -->
 
 ## NPC-010 — Tomás Nogueira
-`cultura: Corsários (One Piece) · tipo: civil · estágio: 0 · região: Grand Line · local: LOC-005 · coleção: NPC_BANK · raça: COR-RAC-01`
+`cultura: Corsários (One Piece) · tipo: civil · estágio: 0 · região: Grande Linha · local: LOC-005 · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Cartógrafo renegado de mapas verdadeiros.
 **Aparência:** Humano curvado de meia-idade e pele pálida, barba rala despenteada, óculos de aro torto na ponta do nariz e dedos manchados de nanquim preto. Usa casaco pardo largo cheio de bolsos costurados, cachecol puído e tubo de couro nas costas, desenrolando um mapa úmido sobre uma mesa baixa à luz de vela.
 **Raça:** Humano
-<!-- dados: {"_col":"NPC_BANK","_ord":171,"id":"NPC-010","name":"Tomás Nogueira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"cartógrafo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grand Line","locId":"LOC-005","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":171,"id":"NPC-010","name":"Tomás Nogueira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"cartógrafo","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Grande Linha","locId":"LOC-005","place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","Grande Linha"]} -->
 
 ## CHAR-001 — Caio Valença
-`cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 2 · rank: C · região: West Blue · coleção: NPC_BANK · raça: COR-RAC-01`
+`cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 2 · rank: C · região: Mar do Oeste · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Capitão rival em ascensão que cresce junto com o jogador.
 **Aparência:** Humano jovem de ombros fortes e pele morena queimada, cabelo castanho ondulado preso atrás da orelha, queixo erguido e sorriso comedido. Veste jaqueta azul-marinho curta com gola reforçada, camisa cinza por baixo e cinto largo com luneta de latão, apoiando uma bota na amurada sob vento fresco do fim da tarde.
 **Raça:** Humano
-<!-- dados: {"_col":"NPC_BANK","_ord":176,"id":"CHAR-001","name":"Caio Valença","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":2,"rank":"C","regionBase":"West Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","West Blue","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":176,"id":"CHAR-001","name":"Caio Valença","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":2,"rank":"C","regionBase":"Mar do Oeste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Oeste","capitao"]} -->
 
 ## ANT-01 — Comodoro Artur Vilela
-`cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: COR-RAC-01`
+`cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: A · região: Grande Linha · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Ameaça política da Marinha; a força dele é o cargo.
 **Aparência:** Humano alto de pele clara e postura calculada, cabelos grisalhos alinhados com brilhantina, rosto estreito sem barba e olhos secos. Veste farda impecável azul-escura com galões dourados de comodoro, luvas alvas e pasta grossa de documentos lacrados, parado em frente a um gabinete de pedra com janelas voltadas ao mar.
 **Raça:** Humano
-<!-- dados: {"_col":"NPC_BANK","_ord":178,"id":"ANT-01","name":"Comodoro Artur Vilela","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":true,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao","marinha"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":178,"id":"ANT-01","name":"Comodoro Artur Vilela","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":4,"rank":"A","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":true,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","capitao","marinha"]} -->
 
 ## ORIG-VESPERA — Capitã Vespera
-`cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 2 · rank: C · região: East Blue · coleção: NPC_BANK · raça: COR-RAC-01`
+`cultura: Corsários (One Piece) · tipo: combatente · classe: Capitão/Duelista · estágio: 2 · rank: C · região: Mar do Leste · coleção: NPC_BANK · raça: COR-RAC-01`
 **Papel:** Capitã dos Corsários da Névoa Maldita; rival em potencial nos Blues.
 **Aparência:** Humana ágil de estatura mediana e pele parda clara, cabelo preto liso cortado na altura do queixo, olhar direto e cicatriz curta no pulso esquerdo. Usa casaco curto verde-escuro com botões de ferro, lenço cinza no pescoço e botas de cano médio, segurando um florete fino num trapiche tomado por neblina baixa.
 **Raça:** Humano
-<!-- dados: {"_col":"NPC_BANK","_ord":184,"id":"ORIG-VESPERA","name":"Capitã Vespera","aliases":["Capitã Vespera (original)"],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":2,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":184,"id":"ORIG-VESPERA","name":"Capitã Vespera","aliases":["Capitã Vespera (original)"],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Duelista","crewClass":"Capitão/Duelista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":2,"rank":"C","regionBase":"Mar do Leste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Leste","capitao"]} -->
 
 ## pessoa-ademar-pacheco — Ademar Pacheco
 `cultura: Corsários (One Piece) · fonte: lore nova (pessoa comum) · raça: COR-RAC-01`
-ID: a definir; 67 anos; Carpinteiro de botes; Enseada da Bruma Serena (East Blue); Sem poder (—)
+ID: a definir; 67 anos; Carpinteiro de botes; Enseada da Bruma Serena (Mar do Leste); Sem poder (—)
 **Rotina:** Manhã serra tábuas; tarde calafeta botes; noite joga dominó; madrugada dorme leve ouvindo a maré.
 **Quer/Teme:** Passar a oficina à neta; perder a vista antes do bote novo.
 **Segredo/Laço:** Guarda mapa rasgado de recifes no baú; avô de Cássia Coutinho.
 **Costume:** Cheira o breu quente e não prega madeira em dia de vento leste.
 **Pedido/Sem ajuda:** Dois baldes de resina boa; usa cola fraca e perde metade dos clientes.
-**Após Marco 5 (Ilha libertada):** Comércio do East Blue respira e contrata dois ajudantes jovens.
+**Após Marco 5 (Ilha libertada):** Comércio do Mar do Leste respira e contrata dois ajudantes jovens.
 - "Madeira não mente, capitão: se estala seca assim, apodreceu faz meses."
 - "Segura essa plaina direito ou o casco sai torto igual nariz de pirata."
 **Papel:** Carpinteiro de botes; quer passar a oficina à neta.
 **Aparência:** Humano idoso de braços secos mas firmes, pele bronzeada cheia de rugas, cabelo branco ralo sob boina gasta de pano e óculos baixos presos por cordão. Veste camisa cinza de trabalho arregaçada, avental de couro manchado de breu e calça encardida, ajeitando uma plaina de madeira junto ao casco virado na oficina.
 **Raça:** Humano
-<!-- dados: {"_col":"WORLD_FOLK","_ord":0,"id":"PESSOA-ADEMAR-PACHECO","name":"Ademar Pacheco","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"carpinteiro de botes","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Enseada da Bruma Serena","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":67,"ageGroup":"idoso","common":true,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":0,"id":"PESSOA-ADEMAR-PACHECO","name":"Ademar Pacheco","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"carpinteiro de botes","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Leste","locId":null,"place":"Enseada da Bruma Serena","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":67,"ageGroup":"idoso","common":true,"tags":["civil","Mar do Leste"]} -->
 
 ## pessoa-dora-barreto — Dora Barreto
 `cultura: Corsários (One Piece) · fonte: lore nova (pessoa comum) · raça: COR-RAC-01`
-ID: a definir; 41 anos; Timoneira de barcaça civil; Ilha de Sal-Frio (East Blue); Sem poder (—)
+ID: a definir; 41 anos; Timoneira de barcaça civil; Ilha de Sal-Frio (Mar do Leste); Sem poder (—)
 **Rotina:** Manhã carrega sal; tarde cruza o canal; noite confere amarras; madrugada cochila na cabine.
 **Quer/Teme:** Comprar vela nova de linho; cruzar com saqueadores sem escolta.
 **Segredo/Laço:** Esconde cartas de amor nos sacos de sal; prima de Nestor Motta.
@@ -468,11 +468,11 @@ ID: a definir; 41 anos; Timoneira de barcaça civil; Ilha de Sal-Frio (East Blue
 **Papel:** Timoneira de barcaça civil; quer comprar vela nova de linho.
 **Aparência:** Humana robusta de meia-idade e pele morena curtida de vento, cabelo castanho crespo amarrado com lenço escuro e nós de sorte no pulso direito. Veste jaqueta curta impermeável amarela desbotada sobre camisa simples de algodão, calça dobrada e botas gastas, encostada no leme de madeira entre sacos claros de sal.
 **Raça:** Humano
-<!-- dados: {"_col":"WORLD_FOLK","_ord":1,"id":"PESSOA-DORA-BARRETO","name":"Dora Barreto","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"timoneira de barcaça civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":"LOC-001","place":"Ilha de Sal-Frio","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":41,"ageGroup":"adulto","common":true,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":1,"id":"PESSOA-DORA-BARRETO","name":"Dora Barreto","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"timoneira de barcaça civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Leste","locId":"LOC-001","place":"Ilha de Sal-Frio","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":41,"ageGroup":"adulto","common":true,"tags":["civil","Mar do Leste"]} -->
 
 ## pessoa-nestor-motta — Nestor Motta
 `cultura: Corsários (One Piece) · fonte: lore nova (pessoa comum) · raça: COR-RAC-01`
-ID: a definir; 10 anos; Ajudante de pomar e cais; Vila do Laranjal (East Blue); Sem poder (—)
+ID: a definir; 10 anos; Ajudante de pomar e cais; Vila do Laranjal (Mar do Leste); Sem poder (—)
 **Rotina:** Manhã cata frutas caídas; tarde aposta barquinhos no canal; noite ouve histórias; madrugada dorme com chapéu velho.
 **Quer/Teme:** Montar jangada firme; piratas derrubarem as laranjeiras da rua.
 **Segredo/Laço:** Coleciona botões achados na areia numa lata; primo pequeno de Dora Barreto.
@@ -484,7 +484,7 @@ ID: a definir; 10 anos; Ajudante de pomar e cais; Vila do Laranjal (East Blue); 
 **Papel:** Ajudante de pomar e cais; quer montar jangada firme.
 **Aparência:** Humano menino de porte miúdo e pele clara queimada de sol, cabelo castanho arrepiado, joelhos ralados e sorriso banguela alegre. Veste camiseta larga de algodão bege, bermuda azul de brim coberta e sandálias de tira simples, mais chapéu velho grande demais, segurando um barquinho de casca de laranja perto do canal calmo.
 **Raça:** Humano
-<!-- dados: {"_col":"WORLD_FOLK","_ord":2,"id":"PESSOA-NESTOR-MOTTA","name":"Nestor Motta","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de pomar e cais","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Vila do Laranjal","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":2,"id":"PESSOA-NESTOR-MOTTA","name":"Nestor Motta","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de pomar e cais","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Leste","locId":null,"place":"Vila do Laranjal","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","Mar do Leste"]} -->
 
 ## pessoa-ligia-rezende — Lígia Rezende
 `cultura: Corsários (One Piece) · fonte: lore nova (pessoa comum) · raça: COR-RAC-01`
@@ -520,23 +520,23 @@ ID: a definir; 72 anos; Consertador de Dials; Ilha-Cais do Balão de Seda (Ilhas
 
 ## pessoa-cassia-coutinho — Cássia Coutinho
 `cultura: Corsários (One Piece) · fonte: lore nova (pessoa comum) · raça: COR-RAC-01`
-ID: a definir; 15 anos; Costureira de velas; Enseada da Bruma Serena (East Blue); Sem poder (—)
+ID: a definir; 15 anos; Costureira de velas; Enseada da Bruma Serena (Mar do Leste); Sem poder (—)
 **Rotina:** Manhã remenda lona; tarde entrega velas no píer; noite desenha navios; madrugada dorme fundo.
-**Quer/Teme:** Desenhar velas para a Grand Line; ver o estaleiro do avô fechar.
+**Quer/Teme:** Desenhar velas para a Grande Linha; ver o estaleiro do avô fechar.
 **Segredo/Laço:** Costura ponto azul escondido na bainha de velas boas; neta de Ademar Pacheco.
 **Costume:** Morde a linha encerada para testar força e fareja virada de vento.
 **Pedido/Sem ajuda:** Carretel de fio encerado grosso; usa linha comum e refaz tudo duas vezes.
-**Após Marco 6 (Cidade da execução):** Recebe pedidos de jovens capitães sonhando com a Grand Line.
+**Após Marco 6 (Cidade da execução):** Recebe pedidos de jovens capitães sonhando com a Grande Linha.
 - "Se a vela abriu na costura e não no pano, quem remendou era preguiçoso."
 - "Meu avô acha que só seguro agulha, mas ainda desenho um navio inteiro!"
-**Papel:** Costureira de velas; quer desenhar velas para a Grand Line.
+**Papel:** Costureira de velas; quer desenhar velas para a Grande Linha.
 **Aparência:** Humana adolescente de estatura média e pele parda clara, cabelo preto cacheado preso com fita azul e expressão concentrada. Veste blusa comum branca de manga dobrada, jardineira comprida de lona bege com bolso para tesoura e carretel encerado, e sapatos fechados simples, sentada junto a lonas estendidas no píer arejado.
 **Raça:** Humano
-<!-- dados: {"_col":"WORLD_FOLK","_ord":5,"id":"PESSOA-CASSIA-COUTINHO","name":"Cássia Coutinho","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"costureira de velas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Enseada da Bruma Serena","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":5,"id":"PESSOA-CASSIA-COUTINHO","name":"Cássia Coutinho","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"costureira de velas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Leste","locId":null,"place":"Enseada da Bruma Serena","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":15,"ageGroup":"jovem","common":true,"tags":["civil","Mar do Leste"]} -->
 
 ## pessoa-dirceu-salgado — Dirceu Salgado
 `cultura: Corsários (One Piece) · fonte: lore nova (pessoa comum) · raça: COR-RAC-01`
-ID: a definir; 29 anos; Vigia de doca; Cidade das Águas e dos Estaleiros (Grand Line); Haki Observação (est. 1); Rank: B
+ID: a definir; 29 anos; Vigia de doca; Cidade das Águas e dos Estaleiros (Grande Linha); Haki Observação (est. 1); Rank: B
 **Rotina:** Manhã ronda canais de gôndola; tarde confere amarras; noite come espetinho; madrugada escuta galpões.
 **Quer/Teme:** Comprar casa longe da água alta; falhar numa ressaca grande.
 **Segredo/Laço:** Sente quando mentem perto dele, mas cala para evitar briga; freguês de Lígia Rezende.
@@ -548,11 +548,11 @@ ID: a definir; 29 anos; Vigia de doca; Cidade das Águas e dos Estaleiros (Grand
 **Papel:** Vigia de doca; quer comprar casa longe da água alta.
 **Aparência:** Humano magro e alerta de pele negra clara, cabelo bem curto, barba aparada e postura serena de quem não pisca à toa. Usa capa curta cinzenta contra borrifo sobre suéter de lã escura, calça grossa e botas de sola baixa, carregando uma lanterna fechada e uma caneca de estanho à beira de um canal de pedra.
 **Raça:** Humano
-<!-- dados: {"_col":"WORLD_FOLK","_ord":6,"id":"PESSOA-DIRCEU-SALGADO","name":"Dirceu Salgado","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vigia de doca","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":1,"rank":"B","gift":"sente quem chega antes de a porta abrir","regionBase":"Grand Line","locId":null,"place":"Cidade das Águas e dos Estaleiros","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":29,"ageGroup":"adulto","common":true,"tags":["civil","Grand Line"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":6,"id":"PESSOA-DIRCEU-SALGADO","name":"Dirceu Salgado","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vigia de doca","entity":null,"body":null,"bodyNote":"","affinityId":"haki","akumaType":null,"stage":1,"rank":"B","gift":"sente quem chega antes de a porta abrir","regionBase":"Grande Linha","locId":null,"place":"Cidade das Águas e dos Estaleiros","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":29,"ageGroup":"adulto","common":true,"tags":["civil","Grande Linha"]} -->
 
 ## pessoa-ivete-borges — Ivete Borges
 `cultura: Corsários (One Piece) · fonte: lore nova (pessoa comum) · raça: COR-RAC-01`
-ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (West Blue); Sem poder (—)
+ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (Mar do Oeste); Sem poder (—)
 **Rotina:** Manhã compra peixe no mercado; tarde cozinha no convés; noite limpa panelas; madrugada dorme na rede.
 **Quer/Teme:** Abrir pensão em terra seca; o cargueiro afundar com suas economias.
 **Segredo/Laço:** Espanta ladrões do porão com pimenta seca moída; manda seda a Plínio Peixoto.
@@ -564,10 +564,10 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Papel:** Cozinheira de cargueiro civil; quer abrir pensão em terra seca.
 **Aparência:** Humana cheia de corpo e pele morena clara, cabelo castanho mesclado de fios brancos preso sob lenço xadrez e rosto franco de quem manda na cozinha. Veste blusa limpa de algodão arregaçada, saia longa prática coberta por avental largo e tamancos firmes, segurando uma colher de pau junto a caixotes e panelas no convés.
 **Raça:** Humano
-<!-- dados: {"_col":"WORLD_FOLK","_ord":7,"id":"PESSOA-IVETE-BORGES","name":"Ivete Borges","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"cozinheira de cargueiro civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"West Blue","locId":null,"place":"Ilha da Âncora Partida","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":53,"ageGroup":"adulto","common":true,"tags":["civil","West Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":7,"id":"PESSOA-IVETE-BORGES","name":"Ivete Borges","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Corsários (One Piece)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"cozinheira de cargueiro civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Oeste","locId":null,"place":"Ilha da Âncora Partida","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":53,"ageGroup":"adulto","common":true,"tags":["civil","Mar do Oeste"]} -->
 
 ## COR-CAN-sabo — Leandro Fonseca
-`original: sim · cultura: Corsários (One Piece) · rank: SS · região: Grand Line · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · rank: SS · região: Grande Linha · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
 **Cultura e subcultura:** Corsários (One Piece) (Vilarejo dos Moinhos / Portos Insurgentes)
 **Ilha:** Vilarejo dos Moinhos / Portos Insurgentes
 **Facção:** Exército Revolucionário
@@ -584,7 +584,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Fonte:** criação do jogo
 
 ## COR-CAN-portgas-d-ace — Tiago Neves
-`original: sim · cultura: Corsários (One Piece) · rank: S · região: Grand Line · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · rank: S · região: Grande Linha · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
 **Cultura e subcultura:** Corsários (One Piece) (Oásis de Arenito / Mares do Paraíso)
 **Ilha:** Oásis de Arenito / Mares do Paraíso
 **Facção:** Antigo bando de velha guarda (passado)
@@ -601,7 +601,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Fonte:** criação do jogo
 
 ## COR-CAN-boa-hancock — Isadora Macedo
-`original: sim · cultura: Corsários (One Piece) · rank: S · região: Grand Line · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · rank: S · região: Grande Linha · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
 **Cultura e subcultura:** Corsários (One Piece) (Mar da Calmaria / Ilha Fechada)
 **Ilha:** Mar da Calmaria / Ilha Fechada
 **Facção:** Corsárias da Ilha Fechada
@@ -618,7 +618,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Fonte:** criação do jogo
 
 ## COR-CAN-silvers-rayleigh — Emanuel Borges
-`original: sim · cultura: Corsários (One Piece) · rank: SSS · região: Grand Line · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · rank: SSS · região: Grande Linha · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
 **Cultura e subcultura:** Corsários (One Piece) (Arquipélago das Resinas)
 **Ilha:** Arquipélago das Resinas
 **Facção:** Antigos navegadores (aposentado)
@@ -737,7 +737,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Fonte:** criação do jogo
 
 ## COR-CAN-borsalino-kizaru — Silvio Marinho
-`original: sim · cultura: Corsários (One Piece) · rank: SS · região: Grand Line · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · rank: SS · região: Grande Linha · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
 **Cultura e subcultura:** Corsários (One Piece) (QG da Marinha / Arquipélago das Resinas)
 **Ilha:** QG da Marinha / Arquipélago das Resinas
 **Facção:** Quartel-General da Marinha
@@ -754,7 +754,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Fonte:** criação do jogo
 
 ## COR-CAN-sakazuki-akainu — Heitor Drumond
-`original: sim · cultura: Corsários (One Piece) · rank: SSS · região: Grand Line · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · rank: SSS · região: Grande Linha · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
 **Cultura e subcultura:** Corsários (One Piece) (QG da Marinha)
 **Ilha:** QG da Marinha
 **Facção:** Quartel-General da Marinha
@@ -788,9 +788,9 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Fonte:** criação do jogo
 
 ## COR-CAN-koby — Danilo Cunha
-`original: sim · cultura: Corsários (One Piece) · rank: A · região: East Blue · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
-**Cultura e subcultura:** Corsários (One Piece) (Porto da Última Parada / Bases do East Blue)
-**Ilha:** Porto da Última Parada / Bases do East Blue
+`original: sim · cultura: Corsários (One Piece) · rank: A · região: Mar do Leste · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
+**Cultura e subcultura:** Corsários (One Piece) (Porto da Última Parada / Bases do Mar do Leste)
+**Ilha:** Porto da Última Parada / Bases do Mar do Leste
 **Facção:** Quartel-General da Marinha (destacamento livre)
 **Classe e poder:** Combatente/Estrategista · Haki + Seis Artes da Marinha
 **Aparência:** Jovem de porte médio e pele negra, cabelo crespo aparado bem baixo, rosto aberto e sobrancelhas atentas. Veste camisa branca de trabalho naval de manga dobrada, calça escura e boné simples de lona azul enfiado no cinto, segurando um caderno de ronda num píer ensolarado logo cedo.
@@ -805,7 +805,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Fonte:** criação do jogo
 
 ## COR-CAN-vivi-nefertari — Samira Haddad
-`original: sim · cultura: Corsários (One Piece) · rank: C · região: Grand Line · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · rank: C · região: Grande Linha · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
 **Cultura e subcultura:** Corsários (One Piece) (Capital de Arenito)
 **Ilha:** Capital de Arenito
 **Facção:** Reino do Poço Seco
@@ -839,7 +839,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Fonte:** criação do jogo
 
 ## COR-CAN-perona — Júlia Pinheiro
-`original: sim · cultura: Corsários (One Piece) · rank: B · região: Grand Line · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
+`original: sim · cultura: Corsários (One Piece) · rank: B · região: Grande Linha · coleção: CORSARIOS_CANON · raça: COR-RAC-01`
 **Cultura e subcultura:** Corsários (One Piece) (Castelo das Sombras Partidas)
 **Ilha:** Castelo das Sombras Partidas
 **Facção:** Castelo das Sombras Partidas
@@ -873,8 +873,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Fonte:** criação do jogo
 
 ## COR-ORG-01 — Dário Valente
-`idade: 34 · cultura: Corsários (One Piece) · rank: C · região: East Blue · profissão: Juiz de regatas e fiscal de doca · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Juiz de regatas e fiscal de doca · Loguetown (East Blue)
+`idade: 34 · cultura: Corsários (One Piece) · rank: C · região: Mar do Leste · profissão: Juiz de regatas e fiscal de doca · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Juiz de regatas e fiscal de doca · Loguetown (Mar do Leste)
 **Aparência:** Homem robusto de pele parda, barba curta cerrada e cabelos pretos crespos sob boné azul simples. Veste camisa clara de linho arregaçada, colete de lona com bolsos para bandeirinhas de sinal e calça escura presa por cinto largo, conferindo um cronômetro de bolso sobre o trapiche de pedra molhada ao amanhecer.
 **Raça:** Humano
 **Voz:** Seco e apressado; cobra hora certa e nó limpo.
@@ -886,8 +886,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Elogiou o primeiro barco de madeira barata que venceu em anos.
 
 ## COR-ORG-02 — Bento Serralha
-`idade: 41 · cultura: Corsários (One Piece) · rank: D · região: East Blue · profissão: Mestre de queda de braço e estivador · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Mestre de queda de braço e estivador · Vila Fuschia (East Blue)
+`idade: 41 · cultura: Corsários (One Piece) · rank: D · região: Mar do Leste · profissão: Mestre de queda de braço e estivador · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Mestre de queda de braço e estivador · Vila Fuschia (Mar do Leste)
 **Aparência:** Homem forte e atarracado de pele bronzeada, cabelo castanho raspado nas laterais e bigode espesso voltado para baixo. Usa regata escura manchada de alcatrão, avental de couro curto e braçadeiras de pano sujo de giz, apoiando os cotovelos grossos sobre uma mesa marcada na taverna iluminada por sol de tarde.
 **Raça:** Humano
 **Voz:** Brincalhão e franco; transforma qualquer dívida pequena em desafio.
@@ -899,8 +899,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Cobre a conta de velhos pescadores quando ninguém olha.
 
 ## COR-ORG-03 — Lúcia Laranjeira
-`idade: 28 · cultura: Corsários (One Piece) · rank: civil · região: East Blue · profissão: Agricultora e feirante · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Agricultora e feirante · Vila Cocoyasi (East Blue)
+`idade: 28 · cultura: Corsários (One Piece) · rank: civil · região: Mar do Leste · profissão: Agricultora e feirante · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Agricultora e feirante · Vila Cocoyasi (Mar do Leste)
 **Aparência:** Mulher de porte médio e pele morena, cabelo preto ondulado preso por lenço amarelo e sorriso acolhedor com covinhas. Veste blusa clara de algodão, saia longa arregaçada sobre botas gastas de barro e avental com bolsos cheios de barbante, carregando cesto de tangerinas num caminho de terra com pomares ao fundo.
 **Raça:** Humano
 **Voz:** Direta e protetora; conta moeda em voz alta sem vergonha.
@@ -912,8 +912,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Guarda as frutas mais doces para crianças da vila.
 
 ## COR-ORG-04 — Tomás Canela
-`idade: 12 · cultura: Corsários (One Piece) · rank: civil · região: East Blue · profissão: Menino de recados de doca · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Menino de recados de doca · Vila Fuschia (East Blue)
+`idade: 12 · cultura: Corsários (One Piece) · rank: civil · região: Mar do Leste · profissão: Menino de recados de doca · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Menino de recados de doca · Vila Fuschia (Mar do Leste)
 **Aparência:** Menino magro de pele parda, olhos curiosos brilhantes, cabelo preto bagunçado e um dente da frente ligeiramente torto. Veste camiseta larga listrada de azul e branco, calção simples de algodão e sandálias de tira gasta, segurando uma bolsa de pano cruzada no peito diante de barcos pequenos sob sol limpo.
 **Raça:** Humano
 **Voz:** Apressado e tagarela; mistura sonho de navio com fofoca de feira.
@@ -925,8 +925,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Conhece o nome de todos os cachorros da vila.
 
 ## COR-ORG-05 — Nádia Alencar
-`idade: 37 · cultura: Corsários (One Piece) · rank: C · região: Grand Line · profissão: Engenheira de cisternas · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Engenheira de cisternas · Alubarna (Grand Line)
+`idade: 37 · cultura: Corsários (One Piece) · rank: C · região: Grande Linha · profissão: Engenheira de cisternas · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Engenheira de cisternas · Alubarna (Grande Linha)
 **Aparência:** Mulher alta e magra de pele clara queimada de sol, cabelo castanho liso preso com pino de cobre e olhos atentos. Veste túnica leve cor de areia com lenço fino na gola, cinto cheio de réguas de latão e botas curtas de camurça, examinando um pequeno nível de água junto a muralhas claras do deserto.
 **Raça:** Humano
 **Voz:** Precisa e cansada; mede cada promessa em litros e tempo.
@@ -938,8 +938,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Esconde um mapa antigo de galerias subterrâneas sob o avental.
 
 ## COR-ORG-06 — Heitor Bússola
-`idade: 52 · cultura: Corsários (One Piece) · rank: C · região: Grand Line · profissão: Relojoeiro e calibrador de Log Pose · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Relojoeiro e calibrador de Log Pose · Porto da Fumaça Branca (Grand Line)
+`idade: 52 · cultura: Corsários (One Piece) · rank: C · região: Grande Linha · profissão: Relojoeiro e calibrador de Ponteiro de Rota · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Relojoeiro e calibrador de Ponteiro de Rota · Porto da Fumaça Branca (Grande Linha)
 **Aparência:** Homem grisalho de estatura mediana e pele clara, óculos com lupa acoplada num dos lados e dedos manchados de óleo fino. Usa colete marrom de lã sobre camisa dobrada nos antebraços e avental escuro cheio de chaves minúsculas, inclinado sobre bancada de madeira escura cercada por esferas de vidro à luz da janela.
 **Raça:** Humano
 **Voz:** Metódico e resmungão; ama aparelhos bem cuidados.
@@ -951,8 +951,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Dá desconto para tripulações que socorrem náufragos.
 
 ## COR-ORG-07 — Célia Tinta-Fina
-`idade: 26 · cultura: Corsários (One Piece) · rank: D · região: Grand Line · profissão: Cartógrafa e copista naval · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Cartógrafa e copista naval · Water Seven (Grand Line)
+`idade: 26 · cultura: Corsários (One Piece) · rank: D · região: Grande Linha · profissão: Cartógrafa e copista naval · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Cartógrafa e copista naval · Water Seven (Grande Linha)
 **Aparência:** Jovem esguia de pele clara, cabelo ruivo curto preso atrás da orelha com lápis fino e manchas azuis nos dedos. Veste camisa bege com punhos amarrados, suspensão de couro e bolsa de pergaminho impermeável a tiracolo, sorrindo levemente junto a um canal azul claro cortado por pequenas gôndolas sob manhã úmida.
 **Raça:** Humano
 **Voz:** Curiosa e organizada; pede descrição concreta de cada corrente.
@@ -964,8 +964,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Registra nomes reais de vilas sem pagar taxa ao governo.
 
 ## COR-ORG-08 — Osvaldo Guindaste
-`idade: 64 · cultura: Corsários (One Piece) · rank: C · região: Grand Line · profissão: Carpinteiro-chefe aposentado · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Carpinteiro-chefe aposentado · Water Seven (Grand Line)
+`idade: 64 · cultura: Corsários (One Piece) · rank: C · região: Grande Linha · profissão: Carpinteiro-chefe aposentado · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Carpinteiro-chefe aposentado · Water Seven (Grande Linha)
 **Aparência:** Senhor forte de pele curtida pelo sal, cabelo branco ralo, sobrancelhas espessas e cicatriz antiga no antebraço esquerdo. Veste macacão cinza reforçado com tiras de couro e chapéu de palha curto gasto, segurando um malho pequeno de madeira escura ao lado de tábuas recém-aparelhadas num estaleiro ensolarado.
 **Raça:** Humano
 **Voz:** Lento e irônico; bate na madeira para testar quem mente.
@@ -977,8 +977,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Ainda guarda o plano de uma quilha que desafia marés fortes.
 
 ## COR-ORG-09 — Beatriz Estaleiro
-`idade: 16 · cultura: Corsários (One Piece) · rank: civil · região: Grand Line · profissão: Aprendiz de calafetagem · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Aprendiz de calafetagem · Water Seven (Grand Line)
+`idade: 16 · cultura: Corsários (One Piece) · rank: civil · região: Grande Linha · profissão: Aprendiz de calafetagem · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Aprendiz de calafetagem · Water Seven (Grande Linha)
 **Aparência:** Adolescente de pele parda, olhos vivos e cabelo preto cacheado amarrado em dois coques baixos presos com fitas brancas. Veste camiseta clara comum, macacão azul-gasto manchado de resina seca e sapatos simples de lona, segurando um balde de estopa perto de uma escada de madeira sobre o canal ensolarado.
 **Raça:** Humano
 **Voz:** Esforçada e competitiva; odeia que duvidem da força dela.
@@ -990,8 +990,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Anotou todos os consertos feitos no estaleiro num caderno escondido.
 
 ## COR-ORG-10 — Guto Cordame
-`idade: 33 · cultura: Corsários (One Piece) · rank: civil · região: Grand Line · profissão: Trançador de cabos e velas · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Trançador de cabos e velas · Water Seven (Grand Line)
+`idade: 33 · cultura: Corsários (One Piece) · rank: civil · região: Grande Linha · profissão: Trançador de cabos e velas · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Trançador de cabos e velas · Water Seven (Grande Linha)
 **Aparência:** Homem magro de pele clara, cabelo castanho liso em rabo-de-cavalo baixo e braços marcados por calos. Veste camisa de algodão cru sem gola, faixa escura na cintura e calça dobrada, manipulando um rolo grosso de cabo claro diante de prateleiras de lona dobrada sob teto alto de madeira.
 **Raça:** Humano
 **Voz:** Calmo e detalhista; fala por comparações de nó e tensão.
@@ -1003,8 +1003,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Vende cordas extras fiado para pescadores em dificuldade.
 
 ## COR-ORG-11 — Sílvia Resina
-`idade: 45 · cultura: Corsários (One Piece) · rank: C · região: Grand Line · profissão: Mestra sopradora de bolhas · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Mestra sopradora de bolhas · Sabaody (Grand Line)
+`idade: 45 · cultura: Corsários (One Piece) · rank: C · região: Grande Linha · profissão: Mestra sopradora de bolhas · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Mestra sopradora de bolhas · Sabaody (Grande Linha)
 **Aparência:** Mulher de estatura baixa e pele morena clara, cabelo preto liso com fios grisalhos preso por grampo de madeira e olhar calmo. Veste bata longa verde-escura sobre calça leve, avental manchado de seiva brilhante e sandálias de corda, segurando um aro de cobre enquanto bolhas sobem perto das raízes gigantes.
 **Raça:** Humano
 **Voz:** Pausada e rigorosa; detesta pressa na descida abissal.
@@ -1016,8 +1016,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Recusou revestir o navio de um mercador ligado ao tráfico.
 
 ## COR-ORG-12 — Renan Leilão
-`idade: 39 · cultura: Corsários (One Piece) · rank: D · região: Grand Line · profissão: Contabilista de doca clandestina · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Contabilista de doca clandestina · Sabaody (Grand Line)
+`idade: 39 · cultura: Corsários (One Piece) · rank: D · região: Grande Linha · profissão: Contabilista de doca clandestina · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Contabilista de doca clandestina · Sabaody (Grande Linha)
 **Aparência:** Homem esguio de pele clara, cabelo castanho penteado para o lado, bigode fino e expressão desconfiada. Veste terno cinza leve já gasto nos cotovelos, gravata frouxa e óculos de aro metálico, apertando um livro-caixa grosso sob o braço diante de portas fechadas e lanternas verdes no fim da tarde.
 **Raça:** Humano
 **Voz:** Fala baixo e rápido; olha para os dois lados do corredor.
@@ -1042,8 +1042,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Troca conchas baratas por sementes de fruta trazidas da superfície.
 
 ## COR-ORG-14 — Tadeu Ervanário
-`idade: 58 · cultura: Corsários (One Piece) · rank: C · região: Grand Line · profissão: Médico de trilha alpina · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Médico de trilha alpina · Ilha dos Tambores (Grand Line)
+`idade: 58 · cultura: Corsários (One Piece) · rank: C · região: Grande Linha · profissão: Médico de trilha alpina · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Médico de trilha alpina · Ilha dos Tambores (Grande Linha)
 **Aparência:** Homem largo de pele vermelha pelo frio, barba castanha com fios brancos e gorro de lã tricotada. Veste casaco grosso cinza forrado, cachecol verde enrolado no pescoço e bolsa de couro cheia de frascos claros, preparando compressa quente junto a parede de pedra clara com neve caindo além da janela.
 **Raça:** Humano
 **Voz:** Rude por fora e muito cuidadoso por dentro; odeia herói teimoso.
@@ -1055,8 +1055,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Anotou receitas em linguagem simples para os pescadores.
 
 ## COR-ORG-15 — Zé Nevoeiro
-`idade: 49 · cultura: Corsários (One Piece) · rank: B · região: Grand Line · profissão: Barqueiro de aviso na borda · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Barqueiro de aviso na borda · Triângulo Florian (Grand Line)
+`idade: 49 · cultura: Corsários (One Piece) · rank: B · região: Grande Linha · profissão: Barqueiro de aviso na borda · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Barqueiro de aviso na borda · Triângulo Florian (Grande Linha)
 **Aparência:** Homem magro de pele clara, cabelo escuro úmido cobrindo parte da testa e olhar atento que quase não pisca. Veste capa encerada verde-musgo sobre suéter grosso de lã, luvas gastas sem dedo e bota alta, segurando um sino pequeno de latão na proa de um bote diante de névoa densa e cinza.
 **Raça:** Humano
 **Voz:** Sussurra quase sempre; frases curtas cortadas por silêncio.
@@ -1068,8 +1068,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Salva diários de navios vazios e devolve às famílias.
 
 ## COR-ORG-16 — Irma Tábua
-`idade: 36 · cultura: Corsários (One Piece) · rank: D · região: South Blue · profissão: Mestra de carpintaria naval · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Mestra de carpintaria naval · Porto da Coroa Quebrada (South Blue)
+`idade: 36 · cultura: Corsários (One Piece) · rank: D · região: Mar do Sul · profissão: Mestra de carpintaria naval · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Mestra de carpintaria naval · Porto da Coroa Quebrada (Mar do Sul)
 **Aparência:** Mulher forte de pele negra, cabelo crespo preso em tranças curtas com contas de madeira e sorriso franco. Veste camisa sem mangas manchada de serragem, cinto largo de ferramentas e calça reforçada, apoiando um formão brilhante na bancada de pedra quente perto de rochas vulcânicas sob céu limpo.
 **Raça:** Humano
 **Voz:** Rápida e orgulhosa do serviço; cobra respeito de quem entra.
@@ -1081,8 +1081,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Constrói botes extras escondidos para pescadores sem dinheiro.
 
 ## COR-ORG-17 — Caetano Gelo-Sal
-`idade: 31 · cultura: Corsários (One Piece) · rank: C · região: North Blue · profissão: Navegador de fiorde · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Navegador de fiorde · Fiorde do Casco Quebrado (North Blue)
+`idade: 31 · cultura: Corsários (One Piece) · rank: C · região: Mar do Norte · profissão: Navegador de fiorde · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Navegador de fiorde · Fiorde do Casco Quebrado (Mar do Norte)
 **Aparência:** Homem alto e magro de pele clara, bochechas coradas de frio, cabelo castanho curto sob touca escura e olhos cinzentos atentos. Veste casaco pesado azul-marinho com gola de lã, calça impermeável e botas grossas, segurando uma vara de sondar gelo sobre pedras molhadas cercadas por blocos brancos à deriva.
 **Raça:** Humano
 **Voz:** Direto e realista; nunca promete travessia fácil no inverno.
@@ -1107,8 +1107,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Troca notícias verdadeiras da superfície por moedas justas.
 
 ## COR-ORG-19 — Breno Corrente
-`idade: 44 · cultura: Corsários (One Piece) · rank: A · região: Grand Line · profissão: Sargento carcereiro de anel externo · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Sargento carcereiro de anel externo · Impel Down (Grand Line)
+`idade: 44 · cultura: Corsários (One Piece) · rank: A · região: Grande Linha · profissão: Sargento carcereiro de anel externo · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Sargento carcereiro de anel externo · Impel Down (Grande Linha)
 **Aparência:** Homem musculoso e largo de pele bronzeada, rosto cheio de pequenas cicatrizes, cabelo preto curto e olhar rígido. Veste uniforme escuro abotoado até o pescoço com ombreiras leves, luvas grossas pretas e chaveiro pesado na cintura, apoiando a mão numa corrente grossa junto ao portão cinza úmido da prisão.
 **Raça:** Humano
 **Voz:** Maricial e cansado; segue ordem mas tem noção clara de limite.
@@ -1185,8 +1185,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Sabe imitar o som de cardumes para desviar predadores.
 
 ## COR-ORG-25 — Marta Salina
-`idade: 68 · cultura: Corsários (One Piece) · rank: civil · região: West Blue · profissão: Dona de pensão costeira · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Dona de pensão costeira · Ilha da Âncora Partida (West Blue)
+`idade: 68 · cultura: Corsários (One Piece) · rank: civil · região: Mar do Oeste · profissão: Dona de pensão costeira · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Dona de pensão costeira · Ilha da Âncora Partida (Mar do Oeste)
 **Aparência:** Senhora miúda e firme de pele clara enrugada pelo sol, cabelo branco preso em coque firme com alfinete simples e sorriso esperto. Veste vestido azul-claro coberto por avental branco limpo e xale de tricô cinza nos ombros, segurando um pano de prato perto do balcão de madeira iluminado pela manhã.
 **Raça:** Humano
 **Voz:** Acolhedora mas alerta; sabe quem chegou antes mesmo da porta abrir.
@@ -1198,8 +1198,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Esconde um sótão seguro usado por viajantes em apuros.
 
 ## COR-ORG-26 — Jonas Pólvora
-`idade: 29 · cultura: Corsários (One Piece) · rank: D · região: East Blue · profissão: Artilheiro de escolta mercante · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Artilheiro de escolta mercante · Baía dos Cascos Mortos (East Blue)
+`idade: 29 · cultura: Corsários (One Piece) · rank: D · região: Mar do Leste · profissão: Artilheiro de escolta mercante · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Artilheiro de escolta mercante · Baía dos Cascos Mortos (Mar do Leste)
 **Aparência:** Homem de altura média e pele morena, cabelo preto curto, cavanhaque ralo e manchas cinzentas de fuligem nas bochechas. Veste jaqueta curta marrom sem mangas sobre camisa clara, luvas grossas de couro e cinto de sacos pequenos, conferindo uma mecha seca diante de barris cobertos sob sol nublado.
 **Raça:** Humano
 **Voz:** Prático e desconfiado; odeia fogo descuidado perto de carga.
@@ -1224,8 +1224,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Deixou de cobrar passagem para idosos que visitam parentes embaixo.
 
 ## COR-ORG-28 — Cláudio Moinho
-`idade: 50 · cultura: Corsários (One Piece) · rank: civil · região: East Blue · profissão: Pescador de arrasto e barqueiro civil · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Pescador de arrasto e barqueiro civil · Encosta de Syrup (East Blue)
+`idade: 50 · cultura: Corsários (One Piece) · rank: civil · região: Mar do Leste · profissão: Pescador de arrasto e barqueiro civil · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Pescador de arrasto e barqueiro civil · Encosta de Syrup (Mar do Leste)
 **Aparência:** Homem largo de pele curtida pelo mar, calvície na frente, cabelo castanho grisalho nas têmporas e rosto marcado por linhas de riso. Veste camiseta azul desbotada, macacão de lona cinzenta e chapéu mole de pano, remendando uma rede verde de pesca sentado num caixote de cais tranquilo.
 **Raça:** Humano
 **Voz:** Conversador e tranquilo; sempre sabe onde o peixe mordeu ontem.
@@ -1237,8 +1237,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Transporta remédios de graça para ilhotas menores a cada lua.
 
 ## COR-ORG-29 — Yasmin Tâmara
-`idade: 14 · cultura: Corsários (One Piece) · rank: civil · região: Grand Line · profissão: Aprendiz de padeiro do deserto · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Aprendiz de padeiro do deserto · Alubarna (Grand Line)
+`idade: 14 · cultura: Corsários (One Piece) · rank: civil · região: Grande Linha · profissão: Aprendiz de padeiro do deserto · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Aprendiz de padeiro do deserto · Alubarna (Grande Linha)
 **Aparência:** Adolescente de pele morena, olhos castanhos vivos, cabelo preto longo em trança única com fita clara. Veste túnica comum bege com manga dobrada, avental polvilhado de farinha e lenço leve preso à cintura, carregando uma bandeja de pães redondos mornos perto de parede clara de barro sob sol manso.
 **Raça:** Humano
 **Voz:** Rápida e orgulhosa do forno; adora trocar receita com forasteiros.
@@ -1250,8 +1250,8 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 [mestre] **Segredo:** Separa sobras mornas para os patos mensageiros da vila.
 
 ## COR-ORG-30 — Valdemar Vigia
-`idade: 61 · cultura: Corsários (One Piece) · rank: C · região: North Blue · profissão: Faroleiro do anel frio · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
-**Profissão e ilha:** Faroleiro do anel frio · Forte das Correntes Frias (North Blue)
+`idade: 61 · cultura: Corsários (One Piece) · rank: C · região: Mar do Norte · profissão: Faroleiro do anel frio · coleção: CORSARIOS_ORIGINAIS · raça: COR-RAC-01`
+**Profissão e ilha:** Faroleiro do anel frio · Forte das Correntes Frias (Mar do Norte)
 **Aparência:** Homem alto e magro de pele clara, barba branca curta aparada, rosto vincado e olhos azuis calmos. Veste casaco grosso azul-escuro de botão duplo, luvas de lã e gorro de pano escuro, segurando uma lamparina pesada de vidro limpo diante de escada de pedra com o mar gelado ao fundo.
 **Raça:** Humano
 **Voz:** Econômico e sereno; mede o inverno pelo óleo que sobra no tanque.
@@ -1262,7 +1262,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 **Fonte:** adaptacao/corsarios
 [mestre] **Segredo:** Deixou recados em garrafas guiando navios perdidos por anos.
 ## COR-ORG-31 — Anselmo Bicalho
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Cobra dívida de taberna em doca pequena e ensina briga de pé descalço pros aprendizes do cais.
 **Aparência:** Humano baixo de pele parda ressecada de sol, ombros redondos, cabelo preto ralo colado na testa e dente da frente lascado. Veste camisa aberta de algodão cru com manga rasgada, calça dobrada na canela e faixa azul-desbotado na cintura, apoiado num tonel de sardinha diante de molhe cinza.
 **Raça:** Humano
@@ -1276,7 +1276,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Tô cobrando metade hoje porque teu barco ainda tá inteiro. Amanhã vem juros e chute no tornozelo."
 
 ## COR-ORG-32 — Jurema Abrolho
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: C · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: C · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Desobstrui tubulações de salmoura e escolta botes que entram em galpões alagados na maré cheia.
 **Aparência:** Coralina troncuda de pele verde-oliva lisa, escamas finas cobrindo os antebraços, fendas de guelra largas sob o maxilar e crista óssea curta atrás da nuca. Veste colete de lona encerada marrom-escuro sobre túnica cinza sem mangas, calção de corda e chave de bronze no cinto, de pé junto a comporta úmida.
 **Raça:** Coralino
@@ -1290,12 +1290,12 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não encosta lanterna na borracha fresca ou perde a travessia inteira. Trabalho seco sai mais barato que resgate."
 
 ## COR-ORG-33 — Belmiro Alísio
-`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: D · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Corsários (One Piece) · rank: D · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Carrega cartas urgentes e previsões de rajada entre faróis altos e barcos de cabotagem.
 **Aparência:** Alado magro de pele clara queimada nas maçãs do rosto, asas branco-sal com pontas cinzentas gastas de cabo e olhos apertados contra claridade. Usa jaqueta curta de brim caramelo furada nas costas pras asas, calça justa cinza e bolsa de couro cruzada no peito, empoleirado num poste de amarração.
 **Raça:** Alado de Barlavento
 **Ilha:** Pontal da Bruma Escarpado
-**Facção:** Independente (mensageiro aéreo do West Blue)
+**Facção:** Independente (mensageiro aéreo do Mar do Oeste)
 **Escola e sistema:** Leitura de Barômetro e Alísio (`haki`)
 **Laços:** Costuma levar recados de comércio para Ivete Borges e evita chegar perto da brigada de Caio Valença quando o vento vira pro sul.
 **Voz:** Sussurra nomes de nuvens como quem reza e interrompe o outro pra olhar bandeira; ajeita as penas do ombro direito antes de responder.
@@ -1332,7 +1332,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não tô pedindo pressa, tô pedindo espaço no píer. Tira essa chalupa daqui antes que eu vire a viga."
 
 ## COR-ORG-36 — Quirino Biela
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: civil · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: civil · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Rasteja por dentro de boias de madeira e caixas de leme para apertar cunha solta onde mão grande não alcança.
 **Aparência:** Frestante baixinho de pele oliva-clara, orelhas pontudas sujas de serragem, nariz redondo e polegares achatados cheios de calos. Usa macacão remendado com retalho azul de vela, botão de latão servindo de fivela no cinto e pequena mochila de musgo seco, equilibrado na borda de um barril.
 **Raça:** Frestante
@@ -1346,7 +1346,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Gente alta pisa tudo sem ver o que range embaixo da bota. Me dá um assobio antes de soltar a âncora."
 
 ## COR-ORG-37 — Simone Patacho
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: B · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: B · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Fiscaliza contrabando de ferro nos mastros altos e derruba ganchos de abordagem antes que alcancem o convés.
 **Aparência:** Vergueira alta e estreita de pele morena clara, braços compridos com dobra dupla nítida no antebraço, cabelo castanho crespo em rabo curto e clavícula marcada. Veste casaco azul-marinho de gola dura, calça cinza reforçada nos joelhos e cinto cheio de correntes leves, segurando um croque curto junto ao guindaste.
 **Raça:** Vergueiro
@@ -1360,7 +1360,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Essa carga diz peixe seco no papel, mas o guincho chiou demais pro peso. Abre o caixote ou dorme preso."
 
 ## COR-ORG-38 — Euclides Fardo
-`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Conduz comboios de carvão de ilha em ilha no inverno e afugenta saqueadores com pancada seca na nevasca.
 **Aparência:** Humano corpulento de pele avermelhada do frio, barba grisalha cheia de gelo seco nas pontas, pescoço largo e ombros cobertos de graxa. Usa casacão de lã chumbo abotoado até o queixo, gorro de tricô ferrugem e luvas de couro curtido, puxando uma corrente pesada num trapiche coberto de geada.
 **Raça:** Humano
@@ -1374,7 +1374,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Meu alvará vale mais que conversa de taverna aqui no norte. Abre passagem ou empurro tua prancha pro gelo."
 
 ## COR-ORG-39 — Araci Moreia
-`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: D · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Corsários (One Piece) · rank: D · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Pesca polvo de pedra em fendas rasas e vende cola de tinta escura pros calafates do mercado.
 **Aparência:** Coralina delgada de pele azul-ardósia com manchas claras nos ombros, membranas finas entre os dedos, cabelos pretos em mechas grossas úmidas e pequenas barbatanas nos cotovelos. Veste blusa cinza de fibra trançada, calção pardo amarrado com cordão e bolsa de couro à prova d'água, sentada numa pedra lisa da praia.
 **Raça:** Coralino
@@ -1388,7 +1388,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Essa tinta segura rachadura de casco até na ressaca alta. Se quiser pechinchar, compra lama na feira."
 
 ## COR-ORG-40 — Zózimo Rajada
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: B · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: B · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Vigia tempestades de cima dos penhascos e cobra pedágio de orientação pra cargueiros perdidos na neblina.
 **Aparência:** Alado alto e ossudo de pele bronzeada, asas cinza-chumbo com uma faixa branca na pena maior, cavanhaque fino e olhos amarelados vivos. Usa capa curta impermeável amarela presa ao peito, calça preta leve e óculos de aro de latão pendurados no pescoço, equilibrado num beiral estreito sobre a espuma.
 **Raça:** Alado de Barlavento
@@ -1402,7 +1402,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não tô ameaçando ninguém, só contando o preço da pedra lá embaixo. Sem meu apito vocês viram tábua solta."
 
 ## COR-ORG-41 — Alzira Reboco
-`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Vende cal, sal grosso e argamassa marítima pras muralhas baixas do cais e conserta chaminés de cozinha naval.
 **Aparência:** Humana robusta de meia-idade com pele negra brilhando de suor, lenço vermelho enrolado na cabeça sobre cachos grisalhos e antebraços brancos de pó de cal. Veste saia grossa marrom presa com alfinete, blusa cinza arregaçada e avental de pano cru, mexendo uma pá larga dentro de cocho de pedra.
 **Raça:** Humano
@@ -1416,7 +1416,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Deixo teu fogão de bordo sem vazar fumaça antes do sol sumir, mas nada de pirata cuspindo no meu quintal."
 
 ## COR-ORG-42 — Norberto Tocaia
-`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: C · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Corsários (One Piece) · rank: C · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Coleta informes nos becos de neve e escolta testemunhas quietas para fora dos portos vigiados.
 **Aparência:** Pelamar de porte médio com pelo cinza-rajado bem grosso no peito, focinho manchado de branco, olho esquerdo fechado por risco velho e garras aparadas. Veste sobretudo curto azul-petróleo com gola erguida, cachecol de lã marrom e cinto de sacos de couro, encostado num muro de pedra úmida.
 **Raça:** Pelamar
@@ -1430,7 +1430,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Meu papel aqui acaba na ponta do píer. Se teu barco atrasar, suma sem perguntar meu nome."
 
 ## COR-ORG-43 — Sebastião Meada
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Torce cabos de cânhamo no molhe de sol e ajuda a puxar redes pesadas quando o mar vira.
 **Aparência:** Humano jovem e magricela de pele clara sardenta, cabelo castanho claro bagunçado caindo no olho, nariz comprido e mãos enroladas em pano pra não cortar com sisal. Usa regata azul-clara encardida, bermuda cinza e chinelo de corda preso ao tornozelo, sentado junto a uma bobina de cabo grosso.
 **Raça:** Humano
@@ -1444,7 +1444,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Sei fazer amarração de tempestade melhor que muito veterano metido. Só me paga direito e sem risadinha."
 
 ## COR-ORG-44 — Odilon Ostral
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: B · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: B · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Caça barcos clandestinos que entram sem tributo nos recifes rasos e vigia as comportas noturnas.
 **Aparência:** Coralino alto de ombros enormes, pele cobre-escuro lustrosa, escamas miúdas no peito, fendas de guelra fundas e mandíbula marcada por cracas velhas. Veste jaquetão aberto de lona preta sem mangas, cinto largo de couro com fivela de ferro e calça até a canela, apoiado numa barra de lastro no cais escuro.
 **Raça:** Coralino
@@ -1458,7 +1458,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Pedi só o papel da carga, não a história triste da tua mãe. Quem empurra proa sem licença toma soco de maré."
 
 ## COR-ORG-45 — Clarabela Gávea
-`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: C · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Corsários (One Piece) · rank: C · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Sobe rapidamente até os cestos altos pra reparar roldanas quebradas e solta lastro no meio do temporal.
 **Aparência:** Vergueira magra e comprida de pele parda-dourada, braços longos com dupla dobra que descansam cruzados na nuca, cabelo preto crespo preso em coque alto e dedos cheios de esparadrapo. Veste camiseta amarela gasta, calça cargo verde-oliva e cinto de mosquetões de latão, segurando uma corda fina perto do mastro.
 **Raça:** Vergueiro
@@ -1472,7 +1472,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Segura firme a ponta lá embaixo que eu faço o nó no escuro. Derrubou a chave, paga o almoço."
 
 ## COR-ORG-46 — Einar Amarra
-`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: B · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Corsários (One Piece) · rank: B · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Quebra blocos de gelo na entrada do estreito e segura âncoras de navio mercante durante ventania forte.
 **Aparência:** Gigante das Correntes maciço de pele clara avermelhada no nariz, cabelo ruivo-apagado cortado curto, queixo quadrado com cicatriz de arpão e braços tão grossos quanto barriga de pipa. Veste colete acolchoado de couro pardo sobre camisa cinza grossa, calça de sarja presa por corda e botas enormes, de pé sobre estaca reforçada.
 **Raça:** Gigante das Correntes
@@ -1486,7 +1486,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não brigo por moeda pequena, mas também não seguro cabo de quem cospe na minha água quente."
 
 ## COR-ORG-47 — Rosália Estopa
-`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Limpa conveses engordurados com areia grossa e revende óleo de baleia engarrafado pros faróis locais.
 **Aparência:** Humana baixinha e atarracada de pele morena queimada, cabelos castanhos em trança curta sob lenço cinza, bochechas cheias e mãos avermelhadas de sabão forte. Usa vestido prático azul-petróleo até a canela, avental marrom com bolso largo e tamancos presos com correia, carregando duas latas junto ao depósito de óleo.
 **Raça:** Humano
@@ -1500,7 +1500,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Óleo decente cheira limpo e não entope pavio. Leva duas latas e para de chorar centavo."
 
 ## COR-ORG-48 — Petúnia Cavilha
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: D · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: D · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Revisa frestas internas de bússolas de pressão e limpa poeira de mola em relógios navais.
 **Aparência:** Frestante esguia de pele terrosa quente, olhos escuros brilhantes, cabelo preto espetado preso com clipe de cobre e dedos minúsculos sem nenhum calo solto. Veste túnica feita de retalho bege de saco de café, botinhas de feltro cinza e bolso lateral cheio de pinças, sentada numa caixa de instrumentos.
 **Raça:** Frestante
@@ -1514,7 +1514,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não respira em cima da mesa aberta que um sopro teu joga minha mola direto no ralo."
 
 ## COR-ORG-49 — Teodoro Lastro
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: A · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: A · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Comanda abordagens pesadas de inspeção na rota central e decide quem entra com bandeira arriada.
 **Aparência:** Humano alto e seco de pele clara curtida, cabelo grisalho penteado pra trás sem um fio solto, mandíbula magra e cicatriz reta acima do lábio superior. Veste casaco naval branco encardido de sal com gola vermelha, luvas pretas gastas e bastão curto de ferro na cintura, parado diante do portão de ferro do píer.
 **Raça:** Humano
@@ -1556,7 +1556,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Cansaço e pressa matam mais gente neste mar que tempestade. Descansa essa lâmina antes de me encarar."
 
 ## COR-ORG-52 — Dorival Merluza
-`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: C · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Corsários (One Piece) · rank: C · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Mergulha para recuperar caixas caídas na lama do porto e vende sucata de cobre aos fundidores locais.
 **Aparência:** Coralino largo e de pouca estatura, pele azul-cinza manchada de areia, fendas de guelra largas sobre as costelas e antebraços curtos cobertos de cicatriz de craca. Veste camiseta rasgada bege, calção escuro cheio de ganchos de latão e colar de dentes de peixe pequeno, limpando um baú encharcado na rampa.
 **Raça:** Coralino
@@ -1570,7 +1570,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Cobre verde ainda compra arroz seco na praça. Ferro podre de canhão eu largo no fundo mesmo."
 
 ## COR-ORG-53 — Benedita Canastra
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Vende pão salgado, peixe assado na folha e água doce em baldes para tripulações que não podem descer muito.
 **Aparência:** Humana madura de corpo firme, pele negra retinta, cabelo grisalho curto coberto por lenço amarelo e sorriso curto de lado. Veste blusa branca de algodão, saia estampada azul-marinho e avental com dois bolsos cheios de moeda de cobre, de pé atrás de uma banca de madeira coberta de lona.
 **Raça:** Humano
@@ -1584,7 +1584,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Água limpa tá cara porque o poço secou metade. Quer desconto? Traz lenha seca pra minha fogueira."
 
 ## COR-ORG-54 — Laurindo Farol
-`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Mantém o óleo da torre costeira, afasta pássaros ladrões e toca o sino de neblina durante maré de ressaca.
 **Aparência:** Humano magro e curvo de pele clara queimada na nuca, barba castanha rala, olhos vermelhos de fumaça de lampião e orelhas grandes. Usa jaqueta marrom remendada nos cotovelos, calça cinza de brim grosso e chinelo fechado de couro, apoiando a mão num badalo de bronze gasto junto à porta da torre.
 **Raça:** Humano
@@ -1598,7 +1598,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Esse sino já acordou bêbado demais no meio da noite. Só bato por pedra real no canal."
 
 ## COR-ORG-55 — Fabíola Calado
-`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Fiscaliza o peso das embarcações no dique e treina aprendizes na leitura rápida de calado e maré rasa.
 **Aparência:** Humana alta de ombros retos, pele parda clara, cabelo castanho liso cortado curto atrás da orelha e cicatriz fina na palma direita. Usa camisa azul-cinza de manga dobrada, colete de couro preto com bolsos de régua e botas grossas até o joelho, segurando um prumo de chumbo na beira do canal.
 **Raça:** Humano
@@ -1612,7 +1612,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Teu carpinteiro sabe trabalhar, mas a proa tá puxando pro lado esquerdo. Corrige o lastro antes de sair."
 
 ## COR-ORG-56 — Agenor Bita
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Cobra frete de amarração em boias pesadas e desata nó encharcado antes que o rebocador vire.
 **Aparência:** Humano baixo e atarracado de pele parda-escura, cabeça raspada com mancha de cal no topo, ombros curvos e cicatriz larga no antebraço direito. Usa jaleco curto de brim azul gasto, calça presa por suspensório de corda e botas baixas cheias de barro, sentado junto a uma bita de ferro no cais.
 **Raça:** Humano
@@ -1640,7 +1640,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não desci três braças de água fria pra ouvir capitão reclamar do preço do alicate. Paga ou navega às cegas."
 
 ## COR-ORG-58 — Filomena Corrente
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: C · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: C · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Salta de telhado em telhado do porto avisando a hora exata em que barco da armada dobra o cabo.
 **Aparência:** Alada esguia de pele clara sardenta, asas brancas com penas de fora gastas de fuligem, cabelo castanho curto sob boina azul e botas leves de couro gasto. Veste camisa de linho bege com mangas arregaçadas, colete marrom furado nas costas e luneta fina presa ao pescoço, empoleirada numa chaminé baixa.
 **Raça:** Alado de Barlavento
@@ -1654,7 +1654,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Vento de leste empurra cheiro de pólvora antes do tiro. Pega tua trouxa que o píer fecha logo."
 
 ## COR-ORG-59 — Horácio Lontra
-`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: D · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Corsários (One Piece) · rank: D · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Guia balsas de madeira cortada pelos mangues rasos e conserta remos quebrados nas tavernas da barra.
 **Aparência:** Pelamar gorducho de pelo castanho-canela lustroso e oleoso, focinho curto cinzento, bigodes grossos molhados e orelhas pequenas redondas. Usa camiseta verde-garrafa sem gola, calça dobrada até o joelho e avental de pano listrado com bolso de cola, apoiado num remo largo diante de galpão de madeira.
 **Raça:** Pelamar
@@ -1668,7 +1668,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Quer atravessar o mangue sem raspar a quilha na lama? Segue a marca de faca no tronco e não inventa."
 
 ## COR-ORG-60 — Viggo Casco
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: B · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: B · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Iça cascos encalhados fora da areia com as próprias costas e cobra em barris de peixe salgado.
 **Aparência:** Gigante das Correntes curvado de velhice ativa, pele bronzeada cheia de sardas grossas, barba branca emaranhada até o peito e cicatriz redonda no braço esquerdo. Veste bermudão grosso de lona cinza, camisa azul-desbotada rasgada nos ombros e cordão com chave velha, parado na areia rasa ao lado de um escaler pequeno.
 **Raça:** Gigante das Correntes
@@ -1682,7 +1682,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Já quebrei muito trapiche por pressa nessa vida. Hoje piso devagar e chego no mesmo lugar."
 
 ## COR-ORG-61 — Minduca Sola
-`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: civil · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Corsários (One Piece) · rank: civil · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Conserta fivelas de bota, costuras de luva grossa e botões perdidos nos porões aquecidos do porto.
 **Aparência:** Frestante miudinha de pele oliva clara, orelhas finas avermelhadas de frio, cabelos castanhos curtos presos com palito e dedos manchados de graxa de couro. Veste casaco feito de retalho de lã verde, cinto de barbante com tesourinha e touca cinza caída pro lado, sentada sobre uma lata de biscoito.
 **Raça:** Frestante
@@ -1710,7 +1710,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Tua carga já pagou imposto em dois portos errados. Entrega metade aqui ou sobe nadando a corrente de volta."
 
 ## COR-ORG-63 — Graça Pontal
-`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Mantém uma escola seca de chute e equilíbrio no terraço de sal e protege armazéns de trigo contra ladrões.
 **Aparência:** Humana esguia de pele clara tostada, cabelo castanho-escuro em trança lateral grossa, sobrancelha fechada e canelas marcadas por atadura de pano. Usa túnica vermelha sem manga, calça preta folgada e sapatilha de lona gasta, parada perto de sacos de farinha num galpão ventilado.
 **Raça:** Humano
@@ -1724,7 +1724,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Meu preço é trigo limpo ou prata honesta. Promessa de fama não segura telhado de inverno."
 
 ## COR-ORG-64 — Moacir Bagre
-`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: D · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Corsários (One Piece) · rank: D · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Conserta tanques de peixe vivo no frio e guia barcaças pelos canais que congelam cedo demais.
 **Aparência:** Coralino baixo de pele cinza-escura oleosa, bigode longo de pele no canto da boca, guelras estreitas atrás do pescoço e mãos pesadas cheias de frieira. Veste suéter cinza grosso sob capa de borracha preta, gorro marrom e luva sem dedo, segurando um balde de salmoura num píer nevado.
 **Raça:** Coralino
@@ -1738,7 +1738,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não tô pedindo sorriso pra guiar balsa no gelo, só mão quieta no leme e olho aceso."
 
 ## COR-ORG-65 — Cecília Saruê
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: B · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: B · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Contrabandeia tinta rara, caderno limpo e folhas de mapa para copistas fugidos da fiscalização.
 **Aparência:** Pelamar esguia de pelo cinza-claro quase branco nas bochechas, focinho estreito pontudo, orelhas grandes sempre viradas pro vento e rabo grosso escondido sob o casaco. Usa capa azul-petróleo cheia de bolsos internos, camisa xadrez escura e botas macias, encostada num barril de especiaria no beco do porto.
 **Raça:** Pelamar
@@ -1752,7 +1752,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Pergunta demais mata freguês bom. Pega o rolo encerado e finge que comprou canela."
 
 ## COR-ORG-66 — Hermógenes Remo
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Aluga escaleres pra travessia rápida na barra e ensina marinheiros novos a não virar bote na arrebentação.
 **Aparência:** Humano comprido e seco de pele branca queimada de sol, cabelo grisalho crespo nas laterais, olhos apertados de claridade e braços fibrosos cheios de veia. Veste regata marrom encardida, calção azul-claro preso por cordão e chapéu de palha furado na aba, escorado num bote virado na areia.
 **Raça:** Humano
@@ -1766,7 +1766,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Bote furado paga conserto antes de eu devolver teu casaco. Não gosta das regras, atravessa nadando."
 
 ## COR-ORG-67 — Otacílio Bruma
-`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: C · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Corsários (One Piece) · rank: C · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Faz rondas sobre falésias cobertas de neblina e guia embarcações pequenas por fendas de pedra usando chifre de vento.
 **Aparência:** Alado de estatura média, pele parda clara, asas castanho-cinzentas marcadas de sal nas pontas, barba fina no queixo e olhos castanhos calmos. Usa poncho curto de lona bege com fenda larga nas costas, calça azul-escura e chifre de latão pendurado na cintura, olhando o canal de cima do trapiche.
 **Raça:** Alado de Barlavento
@@ -1794,7 +1794,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Esse apito corta barulho de tempestade sem estourar o ouvido de quem segura o leme. Leva logo que tá esfriando."
 
 ## COR-ORG-69 — Valdir Garoupa
-`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: E · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Corsários (One Piece) · rank: E · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Pesa baldes de sardinha na feira molhada e segura ladrão de banca com tranco de ombro.
 **Aparência:** Coralino corpulento de pele verde-acinzentada, manchas escuras perto dos olhos, guelras largas sob o maxilar e dedos grossos com membranas rasgadas numa briga velha. Usa regata branca encardida de escama, calça escura dobrada na panturrilha e avental de plástico duro, apoiado numa balança de ferro no mercado.
 **Raça:** Coralino
@@ -1808,7 +1808,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não tenta empurrar pedra dentro do balde achando que eu não noto. Minha mão conhece o peso da sardinha dormindo."
 
 ## COR-ORG-70 — Dalila Brandal
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: D · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: D · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Conserta escadas de corda nos trapiches velhos e recolhe cestos de carga que ficam balançando demais no vento.
 **Aparência:** Vergueira alta e flexível de pele clara curtida, braços bem compridos dobrados no antebraço formando ângulo fino, cabelo castanho em rabo baixo e nariz estreito. Veste jaqueta jeans desbotada sem manga, calça parda presa por cinto largo e alpargatas de lona, parada sob uma roldana antiga.
 **Raça:** Vergueiro
@@ -1822,7 +1822,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não precisa olhar assustado pro meu cotovelo não. Dobra assim porque eu trabalho onde teu braço não chega."
 
 ## COR-ORG-71 — Evaristo Torneira
-`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Vende barris de água doce aquecida e repara torneiras de latão nas cozinhas de cargueiros invernais.
 **Aparência:** Humano gorducho de pele rosada marcada pelo vapor, bigode branco caído nos cantos, calvície brilhante e mãos vermelhas de água quente. Veste avental marrom sobre camisa de flanela listrada azul, calça cinza grossa e tamancos altos de madeira, parado ao lado de uma pipa fumegante na doca.
 **Raça:** Humano
@@ -1836,7 +1836,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Torneira vazando parece bobagem até secar tua reserva no meio da calmaria. Aperta essa rosca hoje."
 
 ## COR-ORG-72 — Tonico Broca
-`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: E · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Corsários (One Piece) · rank: E · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Espia vãos escuros de porão para achar cupim de casco e avisa carpinteiros antes da prancha ceder.
 **Aparência:** Frestante compacto de pele terrosa escura, orelhas pontudas compridas viradas pra frente, barba rala grisalha no queixo e olhos vivos cor de mel. Usa macacão remendado com retalho ocre, touca de pano vermelha e cinto feito de correia de relógio carregando três broquinhas, de pé num caixote de pregos.
 **Raça:** Frestante
@@ -1850,7 +1850,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Me dá meio torrão de açúcar e cinco minutos dentro do porão que eu te digo onde pregar ferro."
 
 ## COR-ORG-73 — Fredegar Borda
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: A · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: A · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Segura diques de comporta aberta durante conserto de navio de guerra e testa blindagem de ferro a soco seco.
 **Aparência:** Gigante das Correntes enorme de pele morena queimada, cabelos pretos presos num nó alto na nuca, sobrancelhas grossas ligadas e ombros marcados por queimadura de solda. Usa avental grosso de couro preto sobre regata cinza, calça de lona parda e bracelete de ferro rebitado, parado diante do dique seco.
 **Raça:** Gigante das Correntes
@@ -1864,7 +1864,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Meu braço segura essa comporta até o meio-dia. Passou da hora, solto e todo mundo aprende a nadar."
 
 ## COR-ORG-74 — Conceição Caleira
-`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Faz limpeza de casco em maré baixa e treina novatos a equilibrar passo curto em convés molhado de musgo.
 **Aparência:** Humana de pele negra retinta, corpo seco e firme, cabelo grisalho curto trançado rente à cabeça e sorriso reto sem frescura. Usa camiseta larga azul-petróleo, calça cinza arregaçada acima do joelho e sapatos de borracha velhos, segurando uma espátula raspadeira junto a uma pedra de embarque.
 **Raça:** Humano
@@ -1878,7 +1878,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Quem escorrega em musgo limpo ainda não aprendeu a usar o dedão do pé. Firma o joelho e segue."
 
 ## COR-ORG-75 — Albino Garoa
-`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: B · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Corsários (One Piece) · rank: B · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Escolta carregadores de prata em rotas de neblina e fareja emboscada de corsário antes que o remo encoste.
 **Aparência:** Pelamar alto de pelo cinza-prata grosso e bem escovado, focinho preto úmido, cicatriz curta sobre a orelha direita e garras grossas cuidadas. Usa capa cinza de gola alta abotoada no peito, colete verde-musgo e bastão de madeira dura preso às costas, parado no começo de uma ponte úmida.
 **Raça:** Pelamar
@@ -1892,7 +1892,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Prata pesa menos que discussão longa. Entrega a guia de passagem e seguimos cada um pro seu lado."
 
 ## COR-ORG-76 — Jerônimo Sebo
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Prepara massa de sebo e resina barata pra lubrificar cabos de leme e mantém o livro de troca do armazém.
 **Aparência:** Humano velho e encurvado de pele clara manchada de sol, olhos cansados atrás de óculos amarrados com barbante, barba cinza curta e mangas dobradas até o cotovelo. Usa jaleco encardido de pano cru, calça marrom larga e sapato baixo de couro mole, inclinado sobre um tacho de cera morna no pátio.
 **Raça:** Humano
@@ -1906,7 +1906,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Meu caderno lembra dívida melhor que boca de capitão. Confere o carimbo antes de falar em desconto."
 
 ## COR-ORG-77 — Inês Risca-Sal
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: B · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: B · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Patrulha canais fundos ao redor de fortes de maré e derruba invasores antes que consigam amarrar gancho no muro.
 **Aparência:** Coralina comprida e musculosa de pele cobre-avermelhada, escamas claras ao longo das costelas, fendas de guelra apertadas e cabelo preto comprido amarrado bem baixo. Veste colete naval preto fechado com fivelas, calção escuro até o joelho e bastão de ferro curto preso no antebraço, parada na borda da muralha molhada.
 **Raça:** Coralino
@@ -1920,7 +1920,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Tua guia diz que carrega trigo, mas teu casco afunda igual chumbo. Sobe as tampas agora."
 
 ## COR-ORG-78 — Floriano Breu
-`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Ferve caldeirões de breu no fim da tarde pros pescadores locais vedarem botes velhos antes do inverno.
 **Aparência:** Humano magro de pele escura brilhando de fuligem, cabelo crespo curto esbranquiçado nas têmporas, cicatrizes de respingo quente no peito e braços ossudos. Usa camisa preta aberta, calça remendada de sarja cinza e lenço sujo no pescoço, mexendo uma colher longa de ferro sobre fogareiro baixo.
 **Raça:** Humano
@@ -1934,7 +1934,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não encosta esse balde seco perto da fogueira. Faísca aqui não pede licença nem paga funeral."
 
 ## COR-ORG-79 — Madalena Escota
-`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Comanda manobras de entrada de cargueiros na nevasca e mantém uma turma pequena de treino de lâmina curta no armazém.
 **Aparência:** Humana alta de pele clara queimada de vento frio, cabelo ruivo-escuro preso em trança dura, queixo estreito e cicatriz fina na sobrancelha direita. Usa casacão azul-petróleo de lã grossa, cachecol cinza, luvas de couro curtido e sabre curto gasto na cintura, observando o porto da ponta do molhe.
 **Raça:** Humano
@@ -1962,7 +1962,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não falo duas vezes antes de partir o mastro pela metade. Decide teu lado enquanto a maré tá calma."
 
 ## COR-ORG-81 — Cosme Tarpão
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Ensina remadores de bote baleeiro a girar o tronco pra segurar tranco lateral e cobra pedágio de travessia em mar aberto.
 **Aparência:** Humano alto e ossudo de pele clara curtida, cabelo castanho emaranhado caindo na testa, cicatriz antiga no queixo e mãos largas cheias de calo de remo. Usa colete azul de brim sem camisa por baixo, calça escura presa com tira de couro e botas moles, apoiado numa pá de remo junto a escada de pedra.
 **Raça:** Humano
@@ -1990,7 +1990,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não garanto volta inteira pra capitão que briga no meio da manobra. Ouve meu gesto ou afunda sozinho."
 
 ## COR-ORG-83 — Palmira Sudoeste
-`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: C · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Corsários (One Piece) · rank: C · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Mapeia correntes de ar acima das enseadas do oeste e vende vento de saída pros barcos presos em calmaria.
 **Aparência:** Alada compacta e viva de pele parda-dourada, asas branco-cinza cortadas rente num lado por acidente antigo, cabelo preto curto com lenço amarelo e olhos vivos. Usa blusa cinza abotoada, macacão pardo curto furado pras asas e cinto de tubos de pano fino, apoiada num parapeito de pedra quente.
 **Raça:** Alado de Barlavento
@@ -2004,7 +2004,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Meu lado esquerdo já viu pedra demais, então não me manda voar no escuro sem lanterna na popa."
 
 ## COR-ORG-84 — Romualdo Guará
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: D · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: D · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Guia viajantes por trilhas de mangue atrás de erva amarga e vende capa oleada pros pescadores da chuva.
 **Aparência:** Pelamar baixo e magricela de pelo castanho-ferrugem desbotado nas pontas, focinho fino preto, orelhas grandes alertas e dedos curtos de unhas grossas. Veste poncho curto de pano encerado verde-escuro, calça remendada nas canelas e sacola cheia de folha seca, parado ao lado de uma canoa estreita.
 **Raça:** Pelamar
@@ -2018,7 +2018,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Quem entra no mangue falando alto acorda bicho que não gosta de visita. Pisa devagar atrás da minha canoa."
 
 ## COR-ORG-85 — Bóris Prancha
-`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: B · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Corsários (One Piece) · rank: B · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Constrói passadiços de madeira pesada em praias de ressaca e cobra em carne salgada pra içar mastro caído.
 **Aparência:** Gigante das Correntes largo de pele rosada curtida, barba castanha cheia de lasca de madeira, ombros largos e nariz chato quebrado de queda velha. Usa regata preta encardida, macacão de lona cinza com suspensório de corda e botas enormes furadas no dedão, carregando uma viga de cedro no ombro.
 **Raça:** Gigante das Correntes
@@ -2032,7 +2032,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Eu carrego o mastro até a doca seca sem reclamar, mas me separa uma panela cheia de feijão salgado."
 
 ## COR-ORG-86 — Nininho Porca
-`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: civil · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Corsários (One Piece) · rank: civil · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Aperta roscas gastas em fogões de bordo e recupera moeda caída entre as tábuas dos trapiches velhos.
 **Aparência:** Frestante miudinho de pele oliva-clara, cabelo ruivo bagunçado embaixo de um dedal velho usado como gorro, orelhas finas sujas de cinza e polegares largos. Veste túnica de pano cinza com fivela de botão, calça amarrada com cordão de vela e sacola minúscula no ombro, equilibrado numa corrente de âncora.
 **Raça:** Frestante
@@ -2046,7 +2046,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Fogão frouxo queima o convés em silêncio até virar brasa. Deixa eu entrar pela portinhola que aperto tudo."
 
 ## COR-ORG-87 — Aurélio Catraca
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: A · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: A · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Opera guindastes duplos no topo da cidadela e despacha com corrente de ferro qualquer barco que recuse vistoria.
 **Aparência:** Vergueiro alto de pele parda-escura, braços compridos com dobra dupla musculosa marcados por cicatriz de cabo, cabelo preto raspado e olhos apertados. Veste colete cinza-aço sobre camisa branca suada, calça presa por duas correias de couro e luvas sem ponta nos dedos, apoiado numa alavanca de guincho.
 **Raça:** Vergueiro
@@ -2060,7 +2060,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Já segurei navio maior que tua coragem nessa catraca. Não testa se a corrente tá bem engraxada."
 
 ## COR-ORG-88 — Lívia Tenda
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Costura toldos impermeáveis para barracas de porto e ensina defesa com vara curta nos pátios atrás do mercado.
 **Aparência:** Humana esguia de pele morena clara, cabelo castanho-claro em coque solto preso por lápis grosso, ombros fortes de puxar lona e sardas nos braços. Usa camisa bege sem manga, saia-calça azul-marinho e cinto cheio de alfinete grande, sentada diante de uma tenda verde recém-esticada.
 **Raça:** Humano
@@ -2074,7 +2074,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Gente encrenqueira acha que vara de toldo é enfeite até tomar pancada seca nas costelas."
 
 ## COR-ORG-89 — Célio Mexilhão
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: civil · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: civil · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Cata marisco nas pedras escuras na maré seca e vende caldo quente em cuia de madeira pros estivadores.
 **Aparência:** Coralino baixo e encurvado de pele azul-cinza opaca, barbatanas curtas e gastas perto dos cotovelos, guelras finas e sorriso sem dois dentes laterais. Veste camisa branca manchada de caldo, bermudão marrom preso por cordão e avental listrado encardido, parado ao lado de uma panela de barro fumegante.
 **Raça:** Coralino
@@ -2088,7 +2088,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Maré seca tá subindo mais rápido este mês. Não esquece teu sapato na pedra ou busca nadando."
 
 ## COR-ORG-90 — Serafim Ventania
-`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: D · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Corsários (One Piece) · rank: D · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Carrega aviso de gelo partido entre fortes costeiros e vigia sinais de fumaça sobre as montanhas brancas.
 **Aparência:** Alado alto e magro de pele clara rosada do frio, asas cinza-chumbo grossas com borda branca, cabelo castanho liso embaixo de gorro de lã e mãos rachadas de vento. Usa jaquetão cinza aberto nas costas pras penas, cachecol azul grosso e luva fina de couro, encostado num muro coberto de neve fina.
 **Raça:** Alado de Barlavento
@@ -2102,7 +2102,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Meu recado custa caro porque asa congelada não ajuda ninguém a cair macio na pedra."
 
 ## COR-ORG-91 — Vitorino Caçamba
-`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Move caixotes de fruta e barris pesados entre barcaças no trapiche de madeira e desempata briga de estivador.
 **Aparência:** Humano baixo e quadrado de pele negra brilhando de sol, ombros enormes de tanto erguer saco, barba rala grisalha e cicatriz reta na sobrancelha. Veste regata branca suada, calça de brim cinza dobrada acima do tornozelo e faixa vermelha de pano na cintura, sentado num caixote de madeira no cais.
 **Raça:** Humano
@@ -2116,7 +2116,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Briga de estivador acaba quando eu desligo o lampião e conto até dois. Volta pro trabalho."
 
 ## COR-ORG-92 — Eulália Puxada
-`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: B · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Corsários (One Piece) · rank: B · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Comanda manobras de içamento em tempo fechado e escolta caixas de ferramenta fina pelos viadutos de pedra.
 **Aparência:** Vergueira alta de pele clara com sardas nos ombros, braços longos com dupla dobra visível sob a manga arregaçada, cabelo preto trançado em duas pontas e expressão fechada. Usa casaco curto marrom de lã grossa, calça cinza com joelheira de couro e apito de lata no bolso, encostada na grade do viaduto.
 **Raça:** Vergueiro
@@ -2130,7 +2130,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Aqui não sobe nada sem nota assinada. Quer tentar na marra? Meu gancho chega bem antes do teu soco."
 
 ## COR-ORG-93 — Adalto Canga
-`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Fecha escolta armada pros cargueiros de couro que cruzam a rota do oeste e derruba saqueador de bote pequeno.
 **Aparência:** Humano alto e largo de pele parda ressecada, cabelo castanho raspado nas têmporas, bigode grosso e nariz torto de pancada antiga. Usa jaquetão azul-petróleo aberto sobre camisa cinza grossa, cinto de couro cheio de nós e bastão curto de carvalho na mão, parado junto ao cais de pedra.
 **Raça:** Humano
@@ -2144,7 +2144,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Escolta séria não promete briga bonita. Promete tua carga seca no próximo cais, ponto final."
 
 ## COR-ORG-94 — Gilda Cutia
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: A · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: A · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Faz rondas noturnas em estaleiros de alto risco e recupera ferramentas valiosas roubadas por bandos de passagem.
 **Aparência:** Pelamar ágil de pelo curto castanho-dourado salpicado de preto nas costas, focinho curto escuro, orelhas rasgadas em cima e garras bem afiadas. Veste jaqueta curta preta sem manga, faixa azul-clara amarrada no quadril e bolsa de couro cheia de peças pequenas, agachada num telhado úmido junto ao porto.
 **Raça:** Pelamar
@@ -2158,7 +2158,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Quem entra neste estaleiro sem assobio combinado volta pro bote mancando de um pé só."
 
 ## COR-ORG-95 — Ponciano Geada
-`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Quebra gelo miúdo nas escadas de pedra da doca com picareta curta e vende carvão em sacos pequenos pros guardas.
 **Aparência:** Humano magro e curvo de pele clara muito avermelhada, gorro cinza de lã até as sobrancelhas, barba fina cheia de geada e dentes cerrados. Usa casaco velho marrom amarrado com cordão, calça grossa cinza e botas remendadas, apoiado numa picareta curta junto aos degraus do píer.
 **Raça:** Humano
@@ -2172,7 +2172,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Carvão bom queima azul e sem fumaça fedida. Não compra pedra molhada no beco de trás."
 
 ## COR-ORG-96 — Tereza Arraia
-`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: C · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Corsários (One Piece) · rank: C · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Pesca arraia rasa nos bancos de areia quente e vende óleo fino de fígado pra proteção de madeira naval.
 **Aparência:** Coralina comprida de pele cinza-clara manchada de ocre nos ombros, fendas de guelra finas na costela, cabelo preto em ondas úmidas e dedos compridos com membranas claras. Veste blusa sem manga azul-clara, calça curta de corda escura e faca de escama embainhada na coxa, de pé numa canoa baixa na praia.
 **Raça:** Coralino
@@ -2200,7 +2200,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não deixa teu capitão chutar a porta antes de eu sair da fresta ou alguém perde um dedão hoje."
 
 ## COR-ORG-98 — Délio Monção
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: A · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: A · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Prevê viradas bruscas de pressão no anel central e coordena escolta aérea de cargas de remédio entre ilhas altas.
 **Aparência:** Alado alto e enxuto de pele parda escura, asas largas cinza-chumbo com penas bem cuidadas, barba curta fechada e olhos amarelos fixos. Usa colete azul-marinho de couro aberto nas costas, calça preta leve com fivelas no tornozelo e barômetro pequeno preso no cinto, de pé no alto de um campanário aberto.
 **Raça:** Alado de Barlavento
@@ -2256,7 +2256,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não tô pedindo que ninguém confie na minha palavra. Confia só no peso desse mastro na entrada do canal."
 
 ## COR-ORG-102 — Gervásio Marisco
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Remenda redes de pesca rasgadas e seca peixe pequeno no telhado de zinco para vender aos barcos de passagem.
 **Aparência:** Humano velho e mirrado de pele queimada escura, cabelo branco ralo, olhos semicerrados e mãos tortas de puxar fio molhado. Veste camisa branca encardida com dois botões faltando, bermuda cinza e chapéu mole de pano pardo, sentado num banquinho de madeira perto de varais de peixe.
 **Raça:** Humano
@@ -2270,7 +2270,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Gente com pressa demais no mar acaba comendo biscoito duro e salmoura fria. Senta um pouco enquanto seca."
 
 ## COR-ORG-103 — Elza Prumo
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Avalia danos em cascos depois de tempestade e dirige turmas de carpintaria de emergência na doca seca.
 **Aparência:** Humana firme de meia-idade com pele parda clara, cabelo castanho grisalho cortado curto, ombros retos e cicatriz de estilhaço acima do olho esquerdo. Usa macacão cinza de lona grossa aberto no pescoço sobre camisa azul, cinto de lápis grosso e régua de ferro na mão, de pé sobre uma prancha apoiada no dique.
 **Raça:** Humano
@@ -2284,7 +2284,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não tô vendendo pressa, tô vendendo volta inteira pro porto. Compra prego direito."
 
 ## COR-ORG-104 — Américo Tacho
-`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Cozinha ensopado de cabeça de peixe e vende bolinhos de farinha salgada no pátio atrás do embarcadouro.
 **Aparência:** Humano gordo e risonho de pele morena avermelhada de fogão, careca brilhante de suor, sobrancelhas grossas e avental cinza cheio de mancha de molho. Veste camisa branca de manga dobrada, calça escura folgada e tamancos gastos, mexendo uma panela larga de ferro ao lado de mesas de tábua.
 **Raça:** Humano
@@ -2298,7 +2298,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não entra na minha cozinha molhando o chão de salmoura. Enxuga a bota ou come lá fora."
 
 ## COR-ORG-105 — Marinalva Ferro-Velho
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Compra âncoras quebradas e correntes tortas de naufrágio, revende sucata boa e testa espada de novato no quintal.
 **Aparência:** Humana alta e forte de pele negra retinta, cabelo crespo grisalho preso em lenço azul-claro, braços marcados por cicatriz de fagulha e maxilar firme. Usa camiseta preta suja de fuligem, avental de couro pesado até o joelho e luva grossa na mão esquerda, segurando uma barra curta de ferro diante de montanha de sucata.
 **Raça:** Humano
@@ -2312,7 +2312,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Âncora partida ainda rende prego firme pro verão inteiro. Aceito prata limpa, nada de promessa de tesouro."
 
 ## COR-ORG-106 — Anastácia Pita
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Empurra carroça de peixe salgado nas subidas escorregadias do cais e ensina aprendizes a desviar de briga com jogo de perna.
 **Aparência:** Humana miúda e enxuta de pele parda-clara, cabelo preto cacheado preso com tira de lona vermelha, sardas no nariz e joelhos marcados de queda. Usa camiseta branca de algodão encardido, bermuda azul-escura com bolso largo e sandália de couro amarrada firme, apoiada numa carroça de mão cheia de gelo.
 **Raça:** Humano
@@ -2326,7 +2326,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Quem tromba na minha carroça paga o peixe caído na hora ou aprende a correr sem olhar pra trás."
 
 ## COR-ORG-107 — Odir Corvina
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: A · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: A · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Mergulha sem balão ao lado de pilares velhos pra achar casco clandestino escondido abaixo da linha d'água.
 **Aparência:** Coralino alto e seco de pele azul-escura lustrosa, barbatanas rígidas curtas ao longo dos antebraços, olhos fundos amarelados e guelras compridas atrás do pescoço. Veste colete preto de neoprene grosso, calção cinza cheio de argolas de metal e faixa de pano no punho direito, parado no degrau molhado de uma eclusa.
 **Raça:** Coralino
@@ -2340,7 +2340,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Paga a taxa de silêncio ou deixa o casco submerso pro pessoal da armada pescar amanhã."
 
 ## COR-ORG-108 — Clementina Vaga
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: D · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: D · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Anuncia chegada de cargueiro grande do alto das torres de vigia e recolhe roupas secando antes da ventania forte.
 **Aparência:** Alada baixa e ágil de pele clara queimada nos ombros, asas branco-creme com marcas cinzas nas pontas, cabelo castanho em franja curta e sorriso apertado. Veste colete verde-claro aberto nas costas, camisa bege de botão e saia-calça cinza com cinto de apito, equilibrada numa trave do mirante.
 **Raça:** Alado de Barlavento
@@ -2354,7 +2354,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Teu barco chegou meio adiantado demais pro vento de hoje. Tá fugindo de alguém ou perdeu o mapa?"
 
 ## COR-ORG-109 — Bartira Fuinha
-`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: B · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Corsários (One Piece) · rank: B · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Lê o cheiro do vento frio em cima de mastros gelados e despista navios de caça em rotas de nevasca.
 **Aparência:** Pelamar fina e veloz de pelo curto preto-foca com mancha clara na garganta, focinho pontudo molhado, orelhas finas alertas e garras escuras limpas. Usa casaco azul-escuro de lã com botões de osso, cachecol cinza e luvas grossas de couro, parada sobre o corrimão coberto de gelo fino.
 **Raça:** Pelamar
@@ -2368,7 +2368,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Fica atrás da minha popa e não acende farol novo. Quem brilha demais no gelo chama canhão."
 
 ## COR-ORG-110 — Gudrun Calha
-`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: B · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Corsários (One Piece) · rank: B · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Move blocos de pedra das comportas no oeste e derruba barco de pirata encrenqueiro empurrando a proa com a palma aberta.
 **Aparência:** Gigante das Correntes larga e forte de pele clara avermelhada, cabelo loiro-cinzento cortado nos ombros, olhos fundos azuis e braços grossos cheios de marcas de corda. Usa avental cinza de pano duro sobre túnica marrom sem mangas, calça de lona grossa e cinto de ferro, sentada num bloco de cantaria no canal.
 **Raça:** Gigante das Correntes
@@ -2382,7 +2382,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Empurrei barco maior que teu orgulho com uma mão só na terça passada. Não me cansa hoje."
 
 ## COR-ORG-111 — Zulmira Arruela
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: civil · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: civil · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Vende arruela fina de cobre, troca mola enferrujada em cadeado pequeno e limpa poeira interna de relógios de mesa.
 **Aparência:** Frestante redondinha de pele oliva escura, cabelos pretos espetados com fita azul, orelhas finas alertas e dedos bem curtos cobertos de óleo claro. Veste avental de retalho bege sobre camisa listrada miúda, botas de pano grosso e pochete de fivela perdida, parada em cima de um banquinho de carpinteiro.
 **Raça:** Frestante
@@ -2396,7 +2396,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não encosta tua mão oleosa na minha mesa não. Me paga um pão doce antes e eu conserto."
 
 ## COR-ORG-112 — Misael Guincho
-`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: C · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Corsários (One Piece) · rank: C · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Puxa barcas de carga pelos canais de pedra com corda longa e desarma ladrões usando um par de varas de bambu reforçadas.
 **Aparência:** Vergueiro esguio de pele morena clara, braços compridos com dobra dupla fina e bem treinada, cabelo preto curto com risca torta e queixo estreito. Usa regata cinza encardida, calça marrom dobrada na canela e faixa de pano ocre amarrada nos pulsos, encostado num poste de ferro junto ao canal.
 **Raça:** Vergueiro
@@ -2410,7 +2410,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Essas duas varas dobram o bastante pra tirar faca de mão boba sem sujar teu casaco."
 
 ## COR-ORG-113 — Leônidas Caldeira
-`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Monta fornos pequenos de ferro em porões frios e conserta válvulas de vapor pros cargueiros do norte.
 **Aparência:** Humano corpulento de pele avermelhada do calor e do gelo, bigode castanho grosso sujo de fuligem, olhos estreitos e braços marcados por bolha velha de queimadura. Veste camiseta de flanela xadrez escura, macacão de couro cinza e luva grossa no cinto, parado perto de uma caldeira acesa na oficina.
 **Raça:** Humano
@@ -2424,7 +2424,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Meu serviço segura três invernos seguidos sem vazar ar quente. Não vem chorar preço com peça barata na mão."
 
 ## COR-ORG-114 — Sabina Carapau
-`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: C · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Corsários (One Piece) · rank: C · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Corta redes de pesca congeladas debaixo d'água e defende o depósito de óleo de salitre contra ladrões do porto.
 **Aparência:** Coralina baixa e musculosa de pele cinza-esverdeada fosca, escamas pequenas nos cotovelos, guelras curtas sob a mandíbula e cabelos pretos grossos amarrados em pano escuro. Usa casaco grosso de lã preta sem mangas, calção de lona reforçada e facão curto de lâmina larga no cinto, sentada num caixote molhado.
 **Raça:** Coralino
@@ -2452,7 +2452,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Já vi valentão cair de cara na água só por pisar torto quando o convés inclina. Firma essa sola."
 
 ## COR-ORG-116 — Crisóstomo Rosa
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Copia tábuas de maré em papel grosso e vende almanaque caseiro de vento pros capitães novatos que cruzam a linha central.
 **Aparência:** Humano miúdo e corcunda de pele clara manchada de tinta azul, cabelo branco ralo, óculos de aro torto e barba pequena mal aparada. Usa camisa xadrez desbotada, colete marrom cheio de canetas de pena e avental de pano cru, sentado numa mesinha rasa sob toldo furado.
 **Raça:** Humano
@@ -2466,7 +2466,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Não molha minha folha com essa mão de salmoura. Quer cópia barata? Vai procurar fofoca na taverna."
 
 ## COR-ORG-117 — Jacinto Brisote
-`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: D · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Corsários (One Piece) · rank: D · raça: Alados de Barlavento · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Carrega aviso de leilão de pescado entre vilas vizinhas e ensina marinheiros a ler nuvem baixa de chuva antes de soltar vela.
 **Aparência:** Alado magro e baixo de pele bronzeada escura, asas cinzentas claras com manchas de óleo na ponta, cabelo preto bagunçado e nariz largo. Veste colete laranja desbotado sobre camisa branca curta, calça azul dobrada e alça de couro cruzando o peito, sentado num poste alto da praia.
 **Raça:** Alado de Barlavento
@@ -2480,7 +2480,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Se teu aviso não couber nesse tubo seco, eu não subo com ele nas costas nem por três almoços."
 
 ## COR-ORG-118 — Genoveva Rosca
-`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Corsários (One Piece) · rank: E · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Fabrica dobradiças de latão, conserta tranca de baú de viagem e vende graxa clara pros carpinteiros do cais.
 **Aparência:** Humana robusta de meia-idade com pele parda clara, cabelo castanho preso em coque firme com prego de cobre, sobrancelhas grossas e antebraços sujos de limalha. Veste blusa cinza sem manga, calça jeans grossa manchada e avental pardo com bolso de lima, apoiada numa morsa pequena no beco.
 **Raça:** Humano
@@ -2494,7 +2494,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Traz teu baú inteiro pra bancada que não trabalho com medida inventada de cabeça."
 
 ## COR-ORG-119 — Delfim Tainha
-`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: D · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Corsários (One Piece) · rank: D · raça: Coralinos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Conserta cercos de pesca na arrebentação e afugenta ladrões de barco noturnos empurrando os cascos pra areia seca.
 **Aparência:** Coralino de porte médio com pele azul-acinzentada brilhante, barbatanas curtas junto aos cotovelos, guelras largas atrás da mandíbula e cicatriz pequena no ombro esquerdo. Veste regata marrom encardida, calção azul-escuro com rede amarrada na cintura e cordão de dente pequeno, parado na água até a canela.
 **Raça:** Coralino
@@ -2508,7 +2508,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Água fria daqui acorda até marujo cansado. Vai na calma que a maré logo empurra tua quilha."
 
 ## COR-ORG-120 — Nereu Corda
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: C · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: C · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Salta pelos cabos altos entre armazéns do topo da ilha e cobra caro pra salvar carga que escorregou na escada molhada.
 **Aparência:** Vergueiro alto e fino de pele clara tostada, braços bem compridos com dobras duplas marcadas por cicatriz fina, cabelo castanho crespo em rabo baixo e olhos apertados. Veste camiseta azul-clara sem manga, calça parda amarrada no tornozelo e cinto cheio de cordim fino, segurando uma roldana junto ao muro alto.
 **Raça:** Vergueiro
@@ -2522,7 +2522,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Pega o cabo antes que eu cobre mais caro pra descer lá embaixo catar teu caixote."
 
 ## COR-ORG-121 — Olinda Manômetro
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Verifica pressão de tanques de ar em estaleiros de revestimento e veta navio que tenta descer fundo com junta rachada.
 **Aparência:** Humana esguia de pele negra brilhando de óleo claro, cabelo preto trançado rente à cabeça, sobrancelha fechada e óculos de lente grossa presos por barbante. Usa macacão cinza reforçado nos joelhos, camisa branca dobrada no cotovelo e caderno fino no bolso do peito, parada junto a um tanque de cobre.
 **Raça:** Humano
@@ -2536,7 +2536,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Teu capitão pode ter pressa à vontade, mas a pressão da água não negocia horário."
 
 ## COR-ORG-122 — Dudu Rebite
-`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: D · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Corsários (One Piece) · rank: D · raça: Frestantes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Bate pequenos rebites de cobre em cantos estreitos de canos e caixas de leme congelados durante o inverno do norte.
 **Aparência:** Frestante miúdo de pele terrosa clara, gorro preto de pano amarrado com linha vermelha, orelhas finas sujas de fuligem e nariz largo. Veste casacão remendado com retalho azul de uniforme velho, cinto feito de correia fina cheio de martelinho e botinhas forradas de lã, equilibrado em cima de um cano de ferro.
 **Raça:** Frestante
@@ -2550,7 +2550,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Gente grande mete marreta onde só precisa um toque fino e um dedo quente."
 
 ## COR-ORG-123 — Rolf Estaca
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: S · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: S · raça: Gigantes das Correntes · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Vigia a entrada das pedras altas da rota central e impede qualquer armada rival de forçar atracação à noite.
 **Aparência:** Gigante das Correntes altíssimo de pele parda ressecada, barba castanho-escura curta cheia de cicatriz antiga, peito largo e antebraços grossos como troncos de carvalho. Usa casaco sem manga de couro preto com botões de ferro, calça grossa cinza e cinta pesada no quadril, encostado numa estaca maciça no molhe.
 **Raça:** Gigante das Correntes
@@ -2564,7 +2564,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Tua madeira é boa, mas meu ombro aguenta empurrar o casco inteiro pro recife se precisar."
 
 ## COR-ORG-124 — Almerinda Sonda
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: civil · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Vende corda de sondagem marcada em panos de cor e anota profundidade de banco de areia na lousa do trapiche.
 **Aparência:** Humana idosa e magra de pele clara muito enrugada, cabelo branco curto sob lenço azul-claro, olhos vivos e mãos firmes marcadas por fio grosso. Usa vestido cinza de algodão com avental pardo e cordão de giz no pescoço, parada diante de uma lousa de madeira riscada de branco.
 **Raça:** Humano
@@ -2578,7 +2578,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Corda sem nó de cor engana olho cansado de madrugada. Compra a marcada e poupa a quilha."
 
 ## COR-ORG-125 — Praxedes Costão
-`original: sim · mar: South Blue · cultura: Corsários (One Piece) · rank: C · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Sul · cultura: Corsários (One Piece) · rank: C · raça: Pelamares · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Protege depósitos de sal em falésia íngreme e derruba escalador invasor usando empurrão seco de palma molhada.
 **Aparência:** Pelamar baixo e quadrado de pelo grosso castanho-escuro com manchas brancas no peito, focinho curto cinzento, orelhas curtas e braços largos cheios de musgo seco. Veste camiseta cinza rasgada nos ombros, calção verde-escuro preso com corda e bolsa de pano cheia de pedra lisa, sentado na ponta do paredão.
 **Raça:** Pelamar
@@ -2592,7 +2592,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Quem sobe esse paredão sem corda autorizada desce mais rápido do que subiu."
 
 ## COR-ORG-126 — Sotero Passo
-`original: sim · mar: West Blue · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Oeste · cultura: Corsários (One Piece) · rank: C · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Conduz aulas de chute baixo num pátio atrás da taverna e faz segurança de carregamento de tecido caro.
 **Aparência:** Humano alto e magro de pele parda escura, cabelo preto curto com risca clara, sobrancelhas arqueadas e cicatriz velha no tornozelo direito. Usa camisa azul-clara dobrada até o cotovelo, calça preta leve e sapatilha de corda gasta, apoiando o pé numa pipa de óleo vazia.
 **Raça:** Humano
@@ -2606,7 +2606,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Paga a escolta do tecido antes da lua subir que o beco de baixo gosta de bolso distraído."
 
 ## COR-ORG-127 — Iolanda Roldana
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · rank: B · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · rank: B · raça: Vergueiros · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Desmonta bloqueios de corrente sob os guindastes do cais e retira cargas pesadas de baixo d'água na maré virada.
 **Aparência:** Vergueira alta e forte de pele morena clara, braços muito longos com dobra dupla firme coberta de cicatriz de craca, cabelo castanho em trança curta e olhos atentos. Veste regata cinza de brim grosso, calção preto preso por cinto de couro e par de argolas de latão no ombro, parada junto ao guindaste do molhe.
 **Raça:** Vergueiro
@@ -2620,7 +2620,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Eu desço na água gelada pra destravar isso, mas o frete sai no preço combinado sem choro."
 
 ## COR-ORG-128 — Mário Sextante
-`original: sim · mar: North Blue · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Norte · cultura: Corsários (One Piece) · rank: B · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Ensina pilotos novatos a marcar altura de estrela entre nuvens partidas e cobra passagem segura pelas boias do norte.
 **Aparência:** Humano de meia-idade com pele clara queimada do frio, barba grisalha aparada, olhos azuis apertados e rosto magro. Usa casacão verde-musgo de lã pesada com botões de latão, cachecol cinza e luva sem dedo na mão direita, segurando um sextante de cobre na varanda alta do cais.
 **Raça:** Humano
@@ -2648,7 +2648,7 @@ ID: a definir; 53 anos; Cozinheira de cargueiro civil; Ilha da Âncora Partida (
 - "Armazém fechado nesta hora não vende prego nem conversa. Dá meia-volta enquanto teu barco tá seco."
 
 ## COR-ORG-130 — Zilda Tarrafa
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · rank: D · raça: Humanos · sistema: haki · coleção: CORSARIOS_ORIGINAIS`
 **Papel:** Arremessa tarrafa pesada da ponta do molhe, vende peixe branco fresco e defende o preço da feira contra atravessadores.
 **Aparência:** Humana de corpo largo e pele parda tostada, cabelo castanho crespo preso com lenço azul-claro, braços fortes cheios de marcas de sal e riso curto. Veste camisa branca arregaçada, saia grossa marrom presa com cordão e sandália gasta, dobrando uma rede verde molhada junto às pedras do píer.
 **Raça:** Humano

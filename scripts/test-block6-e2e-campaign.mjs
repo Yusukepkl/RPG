@@ -159,7 +159,7 @@ try {
     const ttsRes = await fetch(`${BASE_URL}/api/tts`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ text: 'Rumo à Grand Line!', voice: 'narrator' })
+      body: JSON.stringify({ text: 'Rumo à Grande Linha!', voice: 'narrator' })
     });
     assert.equal(ttsRes.status, 200);
     const wavBuf = Buffer.from(await ttsRes.arrayBuffer());

@@ -78,16 +78,16 @@ A progressão segue os **5 estágios** do [guia das 12 culturas](/docs/lore/code
 | **4** | Mestre | Emissão, Destruição Interna ou Visão do Futuro; Conquistador seletivo. | Fruta integrada ao Haki; perto do Despertar. | Só floresce levando o Haki ao limite contra adversários muito mais fortes. |
 | **5** | Lendário *(topo)* | Infusão do Conquistador, fendas no céu, resistência a frutas; Matar a Observação. | Despertar dominado (sem perder a mente em Zoans). | Décadas de mar ou talento raríssimo forjado no Novo Mundo. |
 
-`[adaptação]` **Ritmo na narração:** sem salto de anos; Haki não desperta cedo nos primeiros dias no East Blue; Conquistador não se treina direto (cresce com o espírito do usuário); excesso esgota a reserva e deixa ferimento de poucos dias.
+`[adaptação]` **Ritmo na narração:** sem salto de anos; Haki não desperta cedo nos primeiros dias no Mar do Leste; Conquistador não se treina direto (cresce com o espírito do usuário); excesso esgota a reserva e deixa ferimento de poucos dias.
 
 ## Raridade real
 - **Haki de Observação e Armamento:** latentes em todo ser vivo, mas **quase inexistentes nos quatro Blues**, **raros no Paraíso** e **comuns no Novo Mundo**. Na Marinha, todo Vice-Almirante para cima os domina.
 - **Haki do Conquistador:** impossível de aprender por treino; nasce em cerca de **um em cada vários milhões** ("qualidades de rei" e senso de si inabalável; mente instável trava o despertar). Ligado a linhagens sem ser garantido (apenas 1 entre 85 filhos de uma Imperatriz o manifestou).
 - **Graus máximos:** só um punhado infunde o Conquistador; Destruição Interna e Visão do Futuro têm pouquíssimos usuários; Matar a Observação tem apenas um.
-- **Fruta do Diabo:** vistas como lenda nos Blues e mais presentes na Grand Line e no Novo Mundo, valendo milhões ou bilhões de `B$`. Existe **uma única cópia** de cada fruta natural por vez (renasce após a morte do usuário).
+- **Fruta do Diabo:** vistas como lenda nos Blues e mais presentes na Grande Linha e no Novo Mundo, valendo milhões ou bilhões de `B$`. Existe **uma única cópia** de cada fruta natural por vez (renasce após a morte do usuário).
 - **Limite de uma fruta:** comer uma segunda mata na hora (exceção única e inexplicada: Hélio Barroso, por anomalia corporal própria).
 - **Ordem de raridade:** Paramecia → Zoan comum → Zoan Ancestral → Logia → **Zoan Mítica** (mais rara que Logia). Frutas artificiais (SMILE) têm sucesso de apenas um décimo; o resto perde o nado e fica preso a um sorriso permanente.
-- **Kairouseki:** mineral raríssimo e duro como diamante vindo de terras de artesãos, controlado em massa pela Marinha e pelo Governo Mundial (celas, algemas, redes e fundos de navios no Calm Belt).
+- **Kairouseki:** mineral raríssimo e duro como diamante vindo de terras de artesãos, controlado em massa pela Marinha e pelo Governo Mundial (celas, algemas, redes e fundos de navios no Cinturão da Calmaria).
 
 ## Quem afeta quem — Haki e Fruta do Diabo
 Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripulacao.md#3-quem-afeta-quem-naturezas-de-energia) `[adaptação]` e à One Piece Wiki:
@@ -98,21 +98,21 @@ Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripu
 - **Zoan (`Biológico` `[adaptação]`):** inscrita no corpo; **nenhuma técnica de anulação de energia** (Anti-Magia, Selo Shinobi, Zetsu) a desliga — apenas Kairouseki ou água parada enfraquecem e drenam o usuário. **Haki do Conquistador não desfaz transformação Zoan:** pode derrubar ou atordoar a pessoa, mas não desliga a forma.
 - **Anulações:** **água parada** (a partir do joelho; chuva e água corrente não afetam) e **Kairouseki** (contato contínuo) desligam a fruta e drenam vigor (enfraquecendo também o Haki de quem comeu fruta), mas **não** afetam Haki puro, Chakra, Mana, Nen, Ki, Respiração ou Fator Mutante `[adaptação]`. A **Fruta das Trevas** anula outra fruta ao toque direto.
 
-## Personagens — East Blue e Grand Line
+## Personagens — Mar do Leste e Grande Linha
 Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#21-one-piece-corsários-dos-mares-indomáveis) (fora da região-base, só por boato ou evento raro):
 
 | Personagem | Classe/Subclasse | Afinidade / Fruta | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Félix Palheta | Capitão/Carismático | Paramecia (est. 2) | C | East Blue | Palhaço pirata que domina vilas costeiras. |
-| Osvaldo Pena | Combatente/Lutador | — | C | East Blue | Ex-pirata disfarçado de mordomo planejando um golpe. |
-| Baltazar Ferro | Capitão/Brutamontes | — | C | East Blue | Frota grande, coragem pequena; armado até os dentes. |
-| Ramiro Salema | Capitão/Brutamontes | — (homem-peixe) | B | East Blue (topo) | Homem-peixe tirano de uma ilha do East Blue. |
-| Berenice Lacerda | Combatente/Espadachim | Haki (est. 1) | C | Grand Line (entrada) | Sargento que caça espadas famosas das mãos erradas. |
-| Álvaro Trindade | Capitão/Combatente | Logia (est. 3) + Haki | A | Grand Line | Caçador de piratas da Marinha na entrada da Grand Line. |
-| Severino Maltez | Capitão/Estrategista | Logia (est. 4) | S | Grand Line | Corsário do governo conspirando por um reino do deserto. |
-| Hermínio Galvão | Especialista/Combatente | Paramecia (est. 4) | S | Grand Line | Gigante calado a serviço do governo por motivos ocultos. |
-| Lúcio Alencar | Capitão/Médico | Paramecia (est. 4) + Haki | S | Grand Line | Cirurgião pirata frio, sempre com plano longo. |
-| Cássio Ventura | Capitão/Brutamontes | Paramecia (est. 4) + Haki | S | Grand Line | Capitão violento que atrai metal e briga. |
+| Félix Palheta | Capitão/Carismático | Paramecia (est. 2) | C | Mar do Leste | Palhaço pirata que domina vilas costeiras. |
+| Osvaldo Pena | Combatente/Lutador | — | C | Mar do Leste | Ex-pirata disfarçado de mordomo planejando um golpe. |
+| Baltazar Ferro | Capitão/Brutamontes | — | C | Mar do Leste | Frota grande, coragem pequena; armado até os dentes. |
+| Ramiro Salema | Capitão/Brutamontes | — (homem-peixe) | B | Mar do Leste (topo) | Homem-peixe tirano de uma ilha do Mar do Leste. |
+| Berenice Lacerda | Combatente/Espadachim | Haki (est. 1) | C | Grande Linha (entrada) | Sargento que caça espadas famosas das mãos erradas. |
+| Álvaro Trindade | Capitão/Combatente | Logia (est. 3) + Haki | A | Grande Linha | Caçador de piratas da Marinha na entrada da Grande Linha. |
+| Severino Maltez | Capitão/Estrategista | Logia (est. 4) | S | Grande Linha | Corsário do governo conspirando por um reino do deserto. |
+| Hermínio Galvão | Especialista/Combatente | Paramecia (est. 4) | S | Grande Linha | Gigante calado a serviço do governo por motivos ocultos. |
+| Lúcio Alencar | Capitão/Médico | Paramecia (est. 4) + Haki | S | Grande Linha | Cirurgião pirata frio, sempre com plano longo. |
+| Cássio Ventura | Capitão/Brutamontes | Paramecia (est. 4) + Haki | S | Grande Linha | Capitão violento que atrai metal e briga. |
 
 ## Personagens — Céu, Homens-Peixe e Novo Mundo
 Figuras de regiões especiais e do topo do Novo Mundo (fora da região-base, só por evento raro):
@@ -120,7 +120,7 @@ Figuras de regiões especiais e do topo do Novo Mundo (fora da região-base, só
 | Personagem | Classe/Subclasse | Afinidade / Fruta | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
 | Teobaldo Cordeiro | Especialista/Tirano | Logia (est. 4) | S | Ilhas do Céu | Se diz deus numa ilha do céu e ouve tudo ali. |
-| Damião Sarmento | Timoneiro/Lutador | Homem-peixe + Haki (est. 4) | A | Ilha dos Homens-Peixe | Mestre de caratê homem-peixe, respeitado nos dois lados da Red Line. |
+| Damião Sarmento | Timoneiro/Lutador | Homem-peixe + Haki (est. 4) | A | Ilha dos Homens-Peixe | Mestre de caratê homem-peixe, respeitado nos dois lados da Linha Vermelha. |
 | Marco | Médico/Combatente | Zoan (est. 5) + Haki | SS | Novo Mundo | Médico de ilha do Novo Mundo; ave de fogo curativa. |
 | Dante Vasconcelos | Combatente/Espadachim | Haki (est. 5) | SSS | Novo Mundo | Maior espadachim; vive só num castelo em ruínas. |
 | Aníbal Fagundes | Combatente/Lutador | Haki (est. 5) | SSS | Novo Mundo (QG) | Vice-almirante que recusa promoção. |
@@ -131,19 +131,19 @@ O bando é **neutro** com o capitão e cumpre os próprios marcos pelo relógio 
 
 | Personagem | Classe/Subclasse | Afinidade / Fruta | Rank inicial | Região inicial |
 |---|---|---|---|---|
-| Mateus Fagundes | Capitão/Lutador | Zoan (borracha, est. 1) + Haki latente | D | East Blue (vila de moinhos) |
-| Tobias Caldas | Combatente/Espadachim | — (três espadas) | C | East Blue (base da Marinha, preso) |
-| Nami | Navegador/Meteorologista | — | D | East Blue (ilha sob Ramiro Salema) |
-| Bartolomeu Teles | Combatente/Atirador | — | E | East Blue (vila de Syrup) |
-| Gael Resende | Cozinheiro/Combatente | — | C | East Blue (restaurante flutuante) |
-| Guto Esteves | Médico/Boticário | Zoan (est. 1) | D | Grand Line (ilha de inverno) |
-| Amália Silveira | Especialista/Arqueóloga | Paramecia (est. 3) | B | Grand Line (sob Severino Maltez) |
-| Breno Cavalcante | Carpinteiro Naval/Inventor | — (ciborgue) | B | Grand Line (cidade de estaleiros) |
-| Valério Figueiredo | Músico/Espadachim | Paramecia (est. 2) | B | Grand Line (navio fantasma na névoa) |
+| Mateus Fagundes | Capitão/Lutador | Zoan (borracha, est. 1) + Haki latente | D | Mar do Leste (vila de moinhos) |
+| Tobias Caldas | Combatente/Espadachim | — (três espadas) | C | Mar do Leste (base da Marinha, preso) |
+| Nami | Navegador/Meteorologista | — | D | Mar do Leste (ilha sob Ramiro Salema) |
+| Bartolomeu Teles | Combatente/Atirador | — | E | Mar do Leste (vila de Syrup) |
+| Gael Resende | Cozinheiro/Combatente | — | C | Mar do Leste (restaurante flutuante) |
+| Guto Esteves | Médico/Boticário | Zoan (est. 1) | D | Grande Linha (ilha de inverno) |
+| Amália Silveira | Especialista/Arqueóloga | Paramecia (est. 3) | B | Grande Linha (sob Severino Maltez) |
+| Breno Cavalcante | Carpinteiro Naval/Inventor | — (ciborgue) | B | Grande Linha (cidade de estaleiros) |
+| Valério Figueiredo | Músico/Espadachim | Paramecia (est. 2) | B | Grande Linha (navio fantasma na névoa) |
 | Damião Sarmento | Timoneiro/Lutador | Homem-peixe + Haki | A | Ilha dos Homens-Peixe |
 
 ## Síntese cultural, costumes e zonas — Corsários
-Nos portos corsários, o dia começa pelo sino do estaleiro e pela maré de sal. Cada região fala seu próprio sotaque de cais: nos Blues predomina a língua direta de pescador, com gírias curtas para vento, dívida e corda; na Grand Line os pilotos misturam termos de bússola e clima; nas Ilhas do Céu a fala ganha pausas suaves e saudações com a palma voltada às nuvens; no fundo do mar, os homens-peixe usam expressões ligadas à corrente e ao coral.
+Nos portos corsários, o dia começa pelo sino do estaleiro e pela maré de sal. Cada região fala seu próprio sotaque de cais: nos Blues predomina a língua direta de pescador, com gírias curtas para vento, dívida e corda; na Grande Linha os pilotos misturam termos de bússola e clima; nas Ilhas do Céu a fala ganha pausas suaves e saudações com a palma voltada às nuvens; no fundo do mar, os homens-peixe usam expressões ligadas à corrente e ao coral.
 
 A roupa acompanha o serviço antes do brasão. Faixas de pano largo seguram a lombar de quem puxa cabo, botas grossas e capas enceradas enfrentam a chuva de costado, e chapéus de palha ou tricórnios gastos protegem do sol branco. Na mesa, o básico nunca falta: peixe seco na brasa, sopa grossa de raízes com pimenta do sul, pão duro de viagem e frutas cítricas contra o cansaço de alto-mar. Nas vilas dos Blues, um copo cheio sobre a mesa do falecido encerra a despedida antes da zarpada.
 

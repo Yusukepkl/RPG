@@ -25,7 +25,7 @@ const startTools = `(() => {
     fall: (id) => { for (let i = 0; i < 6; i++) { UVP_COMBAT_RESOLVER.getActorVitals('PLAYER'); UVP_COMBAT_RESOLVER.getActorVitals(id); tx(() => { state.enginesV6.combat.actorVitals.PLAYER.hp = 1; state.enginesV6.combat.actorVitals[id].hp = 100000; state.enginesV6.combat.opening = null; }); const x = UVP_COMBAT_RESOLVER.exchange({ defenderId: id, techniqueId: 'TEC-001' }); if (x.fallen) return x.fallen; } throw new Error('ninguém caiu'); },
     beat: (id) => { UVP_COMBAT_RESOLVER.getActorVitals(id); tx(() => { state.enginesV6.combat.actorVitals[id].hp = 1; state.enginesV6.combat.actorVitals[id].status = 'ativo'; state.enginesV6.combat.actorVitals.PLAYER.hp = 100; }); return UVP_COMBAT_RESOLVER.exchange({ defenderId: id, techniqueId: 'TEC-001' }); },
     wounds: () => state.injuries.filter(i => i.cause === 'COMBAT_DEFEAT'),
-    poster: (valor, estado) => tx(() => { UVP_LIVING_WORLD.ensure(); state.enginesV6.living.posters['BNT-900'] = { id: 'BNT-900', alvo: 'crew:capitao', nomeImpresso: 'Rui Maré', alcunha: null, valor, valorAntigo: null, condicao: 'vivo-ou-morto', estado: estado || 'ativo', erro: null, rank: 'C', mar: 'East Blue', bando: '', diaEmissao: 1, diaAtualizado: 1, retrato: null }; }),
+    poster: (valor, estado) => tx(() => { UVP_LIVING_WORLD.ensure(); state.enginesV6.living.posters['BNT-900'] = { id: 'BNT-900', alvo: 'crew:capitao', nomeImpresso: 'Rui Maré', alcunha: null, valor, valorAntigo: null, condicao: 'vivo-ou-morto', estado: estado || 'ativo', erro: null, rank: 'C', mar: 'Mar do Leste', bando: '', diaEmissao: 1, diaAtualizado: 1, retrato: null }; }),
     captain: () => Object.values(state.enginesV6.living.posters).find(p => p.alvo === 'crew:capitao')
   };
 })()`;

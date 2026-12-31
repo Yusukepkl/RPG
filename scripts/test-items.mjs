@@ -113,7 +113,7 @@ t('IT-02: região rege o item — ilha de origem, loja de cada porto e achado no
   assert.equal(r.sameDay, true);
   assert.equal(r.restocked, true);
   const order = ['E', 'D', 'C', 'B', 'A', 'S', 'SS', 'SSS'];
-  r.finds.forEach(x => assert.ok(order.indexOf(x) <= order.indexOf(r.eastRange.max), 'achado acima do East Blue: ' + x));
+  r.finds.forEach(x => assert.ok(order.indexOf(x) <= order.indexOf(r.eastRange.max), 'achado acima do Mar do Leste: ' + x));
 });
 
 t('IT-03: equipar e desequipar cada peça devolve eixos, arma e armadura exatamente ao que eram', () => {
@@ -265,7 +265,7 @@ t('IT-06: combate desgasta arma e defesa do capitão; saque respeita rank do der
   assert.ok(r.after < r.before, 'defesa gastou ao apanhar');
   const ri = (x) => ['E', 'D', 'C', 'B', 'A', 'S', 'SS', 'SSS'].indexOf(x);
   assert.ok(r.picks.length > 0 && r.picks.length < 60, 'chance de saque (' + r.picks.length + '/60)');
-  r.picks.forEach(x => assert.ok(ri(x) <= ri(r.eastMax), 'saque acima do East Blue: ' + x));
+  r.picks.forEach(x => assert.ok(ri(x) <= ri(r.eastMax), 'saque acima do Mar do Leste: ' + x));
   assert.equal(r.same, true);
   assert.ok(r.lootTurn, 'em 40 derrotas ao menos uma deixa saque');
   assert.equal(r.lootTurn.inBag, true);
@@ -330,7 +330,7 @@ t('IT-08: economia — compra na loja do porto, venda pela durabilidade, reparo 
     const b1 = state.meta.berries;
     const rep = eq.repair(bought.instId);
     const repaired = inst.durability === inst.maxDurability && b1 - state.meta.berries === cost;
-    // Forja no East Blue: aprendiz → oficial (C) ok; oficial → mestre (B) passa do teto C do East Blue.
+    // Forja no Mar do Leste: aprendiz → oficial (C) ok; oficial → mestre (B) passa do teto C do Mar do Leste.
     const k = eq.acquire('IT-HAK-1-APR', { source: 'teste' });
     const steel0 = v.econ.islands['LOC-001'].stocks.steel;
     const f1 = eq.forgeUpgrade(k.instId);
@@ -364,8 +364,8 @@ t('IT-08: economia — compra na loja do porto, venda pela durabilidade, reparo 
   assert.equal(r.f1.ok, true);
   assert.equal(r.f1.itemId, 'IT-HAK-1-OFI');
   assert.equal(r.steelUse, r.steelTune);
-  assert.equal(r.f2.ok, false, 'East Blue não forja rank B');
-  assert.match(r.f2.msg, /East Blue/);
+  assert.equal(r.f2.ok, false, 'Mar do Leste não forja rank B');
+  assert.match(r.f2.msg, /Mar do Leste/);
   assert.equal(r.curated.ok, false);
   assert.equal(r.noSteel.ok, false);
   assert.match(r.noSteel.msg, /aço/);

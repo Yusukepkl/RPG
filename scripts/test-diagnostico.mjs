@@ -221,7 +221,7 @@ await t('NAV-01 capitão novo não tem navio: viaja de passagem no próprio mar,
     const ok = V.startVoyage(null, near[0].code); const p = state.enginesV6.voyage.active; for (let i = 0; i < 30 && state.enginesV6.voyage.active; i++) V.advanceVoyageDay();
     return { own: hasOwnShip(), seas: near.map(d => d.sea), gl: [gl.ok, gl.code], hell: [hell.ok, hell.code], ok: ok.ok, passage: Boolean(p && p.passage), hullLost: hull - state.enginesV6.craft.wear.hull, here: state.islandCode === near[0].code }; })()`);
   assert.equal(r.own, false);
-  assert.ok(r.seas.length && r.seas.every(s => s === 'East Blue'), r.seas.join());
+  assert.ok(r.seas.length && r.seas.every(s => s === 'Mar do Leste'), r.seas.join());
   assert.deepEqual(r.gl, [false, 'NO_SHIP']);
   assert.deepEqual(r.hell, [false, 'HELL_GATE']);
   assert.deepEqual([r.ok, r.passage, r.hullLost, r.here], [true, true, 0, true]);
@@ -410,7 +410,7 @@ if (wantsBrowser) {
       await page.openGame();
       const r = await page.eval(`(async () => {
         const wait = () => new Promise(ok => setTimeout(ok, 150)); const q = (s) => document.querySelector('#atlas-svg-map-card ' + s); const tap = async (s) => { q(s).dispatchEvent(new MouseEvent('click', { bubbles: true })); await wait(); };
-        state.meta.shipName = 'Gaivota'; state.meta.berries = 900000; state.logPose = 'Log Pose'; state.enginesV6.craft.wear.hull = 100; setCurrentIsland('GL-345'); jumpToTab('mundo'); renderMundo(); await wait();
+        state.meta.shipName = 'Gaivota'; state.meta.berries = 900000; state.logPose = 'Ponteiro de Rota'; state.enginesV6.craft.wear.hull = 100; setCurrentIsland('GL-345'); jumpToTab('mundo'); renderMundo(); await wait();
         const zones = document.querySelectorAll('#atlas-svg-map-card [data-mregion]').length;
         await tap('[data-mregion="Ilha dos Homens-Peixe"]'); const rule = q('#map-region').innerText;
         pickOnMap('GL-010'); renderMundo(); await wait(); const block = q('#map-block').dataset.block; const noSail = !q('#map-sail');

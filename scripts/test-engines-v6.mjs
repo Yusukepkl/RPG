@@ -225,7 +225,7 @@ check('P2 UVP_CRAFT_ENGINE enforces wear, multicultural recipe & ITEM-001 1/1 lo
 // 8. P2 UVP_VOYAGE_ENGINE
 check('P2 UVP_VOYAGE_ENGINE consumes water/food, tracks fatigue & arrives at destination', () => {
   const plan = sandbox.window.UVP_VOYAGE_ENGINE.planVoyage('LOC-001', 'LOC-012');
-  assert.equal(plan.days, 2); // ilhas vizinhas na East Blue: VOYAGE_TUNING.regions['East Blue'].baseDays
+  assert.equal(plan.days, 2); // ilhas vizinhas no Mar do Leste: VOYAGE_TUNING.regions['Mar do Leste'].baseDays
   vm.runInContext("state.enginesV6.voyage.currentLocId = 'LOC-001'", sandbox); // o navio parte de onde está
   vm.runInContext("state.meta.shipName = 'Maré Alta'", sandbox); // de carona, água e comida são do barco dos outros
   const w0 = vm.runInContext('state.survivalState.water', sandbox);

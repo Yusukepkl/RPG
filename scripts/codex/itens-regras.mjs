@@ -28,19 +28,19 @@ const SISTEMAS_VALIDOS = new Set([
 ]);
 
 const MAR_POR_CULTURA = {
-  'Corsários (One Piece)': 'East Blue',
-  'Clãs de Selos (Naruto)': 'North Blue',
-  'Conventos de Barreiras (Jujutsu)': 'West Blue',
-  'Reinos de Grimórios (Black Clover)': 'South Blue',
-  'Dojôs da Lâmina Espiritual (Bleach)': 'Grand Line',
-  'Guildas de Caçadores (Hunter x Hunter)': 'West Blue',
-  'Serras da Respiração (Demon Slayer)': 'South Blue',
-  'Ilhas-Templo de Ki (Dragon Ball)': 'East Blue',
-  'Fortalezas do Ferro Negro (Berserk)': 'North Blue',
-  'Oficinas da Troca (Fullmetal Alchemist)': 'South Blue',
-  'Atóis dos Despertos (X-Men / Marvel)': 'North Blue',
-  'Portos de Detetives (DC / Vertigo)': 'West Blue',
-  'Runeterra (League of Legends)': 'West Blue'
+  'Corsários (One Piece)': 'Mar do Leste',
+  'Clãs de Selos (Naruto)': 'Mar do Norte',
+  'Conventos de Barreiras (Jujutsu)': 'Mar do Oeste',
+  'Reinos de Grimórios (Black Clover)': 'Mar do Sul',
+  'Dojôs da Lâmina Espiritual (Bleach)': 'Grande Linha',
+  'Guildas de Caçadores (Hunter x Hunter)': 'Mar do Oeste',
+  'Serras da Respiração (Demon Slayer)': 'Mar do Sul',
+  'Ilhas-Templo de Ki (Dragon Ball)': 'Mar do Leste',
+  'Fortalezas do Ferro Negro (Berserk)': 'Mar do Norte',
+  'Oficinas da Troca (Fullmetal Alchemist)': 'Mar do Sul',
+  'Atóis dos Despertos (X-Men / Marvel)': 'Mar do Norte',
+  'Portos de Detetives (DC / Vertigo)': 'Mar do Oeste',
+  'Runeterra (League of Legends)': 'Mar do Oeste'
 };
 
 function hash32(str) {
@@ -71,15 +71,15 @@ function curto(txt, max = 160) {
 
 function inferirMarDeOrigem(origem, texto) {
   const s = `${origem || ''} ${texto || ''}`;
-  const mParen = s.match(/\((East Blue|West Blue|North Blue|South Blue|Grand Line|Novo Mundo|Ilhas do Céu|Ilha dos Homens-Peixe|Portal do Inferno|Inferno)\)/i);
+  const mParen = s.match(/\((Mar do Leste|Mar do Oeste|Mar do Norte|Mar do Sul|Grande Linha|Novo Mundo|Ilhas do Céu|Ilha dos Homens-Peixe|Portal do Inferno|Inferno)\)/i);
   if (mParen) return normalizarRegiao(mParen[1]);
-  const mDireto = s.match(/\b(East Blue|West Blue|North Blue|South Blue|Grand Line|Novo Mundo|Ilhas do Céu|Ilha dos Homens-Peixe|Portal do Inferno)\b/i);
+  const mDireto = s.match(/\b(Mar do Leste|Mar do Oeste|Mar do Norte|Mar do Sul|Grande Linha|Novo Mundo|Ilhas do Céu|Ilha dos Homens-Peixe|Portal do Inferno)\b/i);
   if (mDireto) return normalizarRegiao(mDireto[1]);
-  if (/Freljord/i.test(s)) return { regiao: 'North Blue', neutra: false, original: 'Freljord' };
-  if (/Demacia|Piltover|Zaun/i.test(s)) return { regiao: 'West Blue', neutra: false, original: 'Runeterra Oeste' };
-  if (/Águas de Sentina|Sentina/i.test(s)) return { regiao: 'East Blue', neutra: false, original: 'Sentina' };
-  if (/Ixtal/i.test(s)) return { regiao: 'South Blue', neutra: false, original: 'Ixtal' };
-  if (/Ionia|Noxus|Shurima|Bandópolis|Ilhas das Sombras|Helia/i.test(s)) return { regiao: 'Grand Line', neutra: false, original: 'Runeterra Grand Line' };
+  if (/Freljord/i.test(s)) return { regiao: 'Mar do Norte', neutra: false, original: 'Freljord' };
+  if (/Demacia|Piltover|Zaun/i.test(s)) return { regiao: 'Mar do Oeste', neutra: false, original: 'Runeterra Oeste' };
+  if (/Águas de Sentina|Sentina/i.test(s)) return { regiao: 'Mar do Leste', neutra: false, original: 'Sentina' };
+  if (/Ixtal/i.test(s)) return { regiao: 'Mar do Sul', neutra: false, original: 'Ixtal' };
+  if (/Ionia|Noxus|Shurima|Bandópolis|Ilhas das Sombras|Helia/i.test(s)) return { regiao: 'Grande Linha', neutra: false, original: 'Runeterra Grande Linha' };
   if (/Targon/i.test(s)) return { regiao: 'Ilhas do Céu', neutra: false, original: 'Targon' };
   if (/Vazio|Cratera da Areia Roxa|Icathia/i.test(s)) return { regiao: 'Novo Mundo', neutra: false, original: 'Vazio' };
   return null;
@@ -197,7 +197,7 @@ export function montarItens(d) {
       if (inf && !inf.neutra) reg = inf;
     }
     if (!reg || reg.neutra) {
-      reg = { regiao: MAR_POR_CULTURA[cultura] || 'East Blue', neutra: true };
+      reg = { regiao: MAR_POR_CULTURA[cultura] || 'Mar do Leste', neutra: true };
       neutros.mar += 1;
     }
 

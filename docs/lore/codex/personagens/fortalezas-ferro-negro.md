@@ -1,7 +1,7 @@
 # Personagens: Fortalezas do Ferro Negro (Berserk)
 
 ### Resumo das vozes
-- Guia de voz para todos os 10 personagens da seção 2.9 de `personagens-das-obras.md`, do North Blue ao Inferno.
+- Guia de voz para todos os 10 personagens da seção 2.9 de `personagens-das-obras.md`, do Mar do Norte ao Inferno.
 - Cada bloco preserva exatamente rank, região-base e papel do catálogo, sem criar personagens novos.
 - Nenhuma fala copia bordões da obra; a identidade nasce do peso do aço, cansaço de guerra ou calma inquietante.
 - Ferreiros, mercenários de companhia e sobreviventes solitários falam de carne, ferro, frio e lealdade sem enfeite.
@@ -12,7 +12,7 @@
 - Nenhuma entrada entrega segredos dos arcos 2 a 5 nem escolhe pelo capitão.
 - Blocos de até 120 palavras pensados para consulta rápida da IA narradora em cena.
 ### Resumo das pessoas comuns
-- Oito moradores das minas, fortalezas de inverno e cais de vigília entre North Blue e Portal do Inferno.
+- Oito moradores das minas, fortalezas de inverno e cais de vigília entre Mar do Norte e Portal do Inferno.
 - Mostra seleiros de armadura, enfermeiras de campanha, meninos da mina, operadores de guincho e barqueiros de ferro.
 - Inclui duas crianças/adolescentes (11 e 16 anos), dois idosos (66 e 70 anos) e duas pessoas em embarcações civis.
 - Seis não têm poder nem rank; apenas dois trabalhadores têm Vontade de Ferro inicial de quem aguenta frio e pancada.
@@ -24,124 +24,124 @@
 - Blocos de até 150 palavras feitos para a IA narradora povoar fortalezas do ferro com sobreviventes de verdade.
 
 ## CAN-GODOT — Américo Bragança
-`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: civil · estágio: 0 · região: North Blue · coleção: NPC_BANK · raça: FER-RAC-02`
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: civil · estágio: 0 · região: Mar do Norte · coleção: NPC_BANK · raça: FER-RAC-02`
 **Papel:** Ferreiro velho em mina parada; bate ferro grosso de âncora e casco que moleque nenhum ergue.
 **Aparência:** Folino velho de peito em barril e pele cor de cobre fosco marcada de fagulhas, barba grisalha rala e mãos curtas e grossas cobertas de calos. Veste avental queimado de couro pesado sobre camisa de lã preta, mangas arregaçadas e botas rachadas de ferraria junto à bigorna fria.
 **Raça:** Folino
 **Voz (lore nova):**
-Rank: — · Região: North Blue · Papel: Ferreiro velho em mina parada; bate ferro grosso de âncora e casco que moleque nenhum ergue.
+Rank: — · Região: Mar do Norte · Papel: Ferreiro velho em mina parada; bate ferro grosso de âncora e casco que moleque nenhum ergue.
 **Jeito:** Frases secas, curtas e mal-humoradas; compasso de marreta no ferro, puxando liga, têmpera e desgaste de mão.
 **Gesto:** Bate o tição apagado na bigorna e cospe longe perto do balde de água suja.
 **Quer / Evita:** Trabalhar aço honesto no silêncio da serra / enfeitar arma para fanfarrão de taberna.
 **Trato:** Desconhecido: testa se entende de ferraria. Aliado: xinga e conserta tudo. Inimigo: empurra barra em brasa.
 - "Lâmina enfeitada só serve pra pendurar em sala de patrão. Traz ferro rachado de uso que eu doblo."
 - "Para de olhar pro teto e puxa o fole se quer sair com essa peça hoje."
-<!-- dados: {"_col":"NPC_BANK","_ord":114,"id":"CAN-GODOT","name":"Américo Bragança","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ferreiro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":114,"id":"CAN-GODOT","name":"Américo Bragança","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ferreiro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Norte","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","Mar do Norte"]} -->
 
 ## CAN-RICKERT — Simão Gouveia
-`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Inventor/Armeiro · estágio: 0 · rank: D · região: North Blue · coleção: NPC_BANK · raça: FER-RAC-01`
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Inventor/Armeiro · estágio: 0 · rank: D · região: Mar do Norte · coleção: NPC_BANK · raça: FER-RAC-01`
 **Papel:** Jovem aprendiz de ferreiro; bom de mola, trava e engenhoca de cais.
 **Aparência:** Humano jovem e magro de pele clara manchada de fuligem nas bochechas, cabelo castanho espetado e olhos atentos. Usa camisa de linho cinza de punhos dobrados, colete curto de lona cheio de bolsos para pinos e chaves, e bolsa de couro com ferramentas presa a tiracolo.
 **Raça:** Humano das Fortalezas
 **Voz (lore nova):**
-Rank: D · Região: North Blue · Papel: Jovem aprendiz de ferreiro; bom de mola, trava e engenhoca de cais.
+Rank: D · Região: Mar do Norte · Papel: Jovem aprendiz de ferreiro; bom de mola, trava e engenhoca de cais.
 **Jeito:** Frases francas, curiosas e práticas; ritmo de oficina cheia, puxando pino, engrenagem e quem ele precisa proteger.
 **Gesto:** Esfrega a testa suja de graxa no punho da camisa e gira uma chave de ferro entre os dedos.
 **Quer / Evita:** Montar ferramenta que tire gente viva do aperto / ver companheiro partir sem voltar pro porto.
 **Trato:** Desconhecido: solícito e educado. Aliado: ajeita o equipamento inteiro. Inimigo: arma trava ou isca mecânica e some.
 - "Essa trava emperra na chuva por causa do sal. Troco a mola por pino oleado antes da maré subir."
 - "Não tenho ombro de estivador, mas quem rir de catraca bem montada aprende feio no meio do beco."
-<!-- dados: {"_col":"NPC_BANK","_ord":115,"id":"CAN-RICKERT","name":"Simão Gouveia","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Armeiro","crewClass":"Inventor/Armeiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"D","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","inventor"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":115,"id":"CAN-RICKERT","name":"Simão Gouveia","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"inventor","subclass":"Armeiro","crewClass":"Inventor/Armeiro","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":"D","regionBase":"Mar do Norte","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Norte","inventor"]} -->
 
 ## CAN-PIPPIN — Bóris Caldeira
-`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK · raça: FER-RAC-02`
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 2 · rank: C · região: Mar do Norte · coleção: NPC_BANK · raça: FER-RAC-02`
 **Papel:** Estivador gigante e calado; virou mercenário sem largar o passo de pedreira.
 **Aparência:** Folino muito alto e largo de tronco maciço, pele cinza-quente curtida de pedreira, cabeça raspada e expressão quieta. Traja gibão acolchoado verde-escuro sem mangas, ombreiras simples de ferro batido, cinto largo de fivela dupla e botas pesadas de sola pregueada.
 **Raça:** Folino
 **Voz (lore nova):**
-Rank: C · Região: North Blue · Papel: Estivador gigante e calado; virou mercenário sem largar o passo de pedreira.
+Rank: C · Região: Mar do Norte · Papel: Estivador gigante e calado; virou mercenário sem largar o passo de pedreira.
 **Jeito:** Fala raro e curto; compasso lento e pesado, puxando turno, panela quente e proteção sem alarde.
 **Gesto:** Ajeita o saco pesado no ombro esquerdo e faz um único aceno firme de cabeça.
 **Quer / Evita:** Fechar o dia com o bando inteiro em pé / conversa longa e vazia de porto.
 **Trato:** Desconhecido: mede em silêncio. Aliado: puxa o peso dobrado. Inimigo: fecha a passagem como parede de pedra.
 - "O gelo cobriu a ladeira do cais. Vai na frente que eu seguro a carroça."
 - "Menos conversa e guarda em cima. O vento do norte tá virando."
-<!-- dados: {"_col":"NPC_BANK","_ord":116,"id":"CAN-PIPPIN","name":"Bóris Caldeira","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":2,"rank":"C","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":116,"id":"CAN-PIPPIN","name":"Bóris Caldeira","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":2,"rank":"C","regionBase":"Mar do Norte","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Norte"]} -->
 
 ## CAN-JUDEAU — Nuno Mendanha
-`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Vigia/Batedor · estágio: 2 · rank: C · região: North Blue · coleção: NPC_BANK · raça: FER-RAC-01`
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Vigia/Batedor · estágio: 2 · rank: C · região: Mar do Norte · coleção: NPC_BANK · raça: FER-RAC-01`
 **Papel:** Batedor ágil que acerta longe com faca curta e lê humor de taberna de relance.
 **Aparência:** Humano de porte médio e ombros soltos, pele morena-clara com sardas discretas, cabelo castanho-claro preso atrás da orelha e sorriso torto de canto. Usa jaqueta curta de couro marrom flexível, lenço apagado no pescoço e bainha de facas pequenas sob a faixa da cintura.
 **Raça:** Humano das Fortalezas
 **Voz (lore nova):**
-Rank: C · Região: North Blue · Papel: Batedor ágil que acerta longe com faca curta e lê humor de taberna de relance.
+Rank: C · Região: Mar do Norte · Papel: Batedor ágil que acerta longe com faca curta e lê humor de taberna de relance.
 **Jeito:** Frases leves, atentas e com humor seco; ritmo rápido de quem confere porta, janela e bolso numa olhada.
 **Gesto:** Passa uma moeda velha pelos nós dos dedos enquanto repara em quem entrou por último.
 **Quer / Evita:** Segurar o bando junto e inteiro / mostrar na cara quando tá sem saída.
 **Trato:** Desconhecido: conversa fácil para medir intenções. Aliado: aviso discreto antes do erro. Inimigo: acerta de longe onde dói.
 - "Seu barco tem casco bom, mas o vigia tá cochilando sentado perto da amarra."
 - "Morrer por orgulho em beco frio é péssimo negócio. Conta até três antes de puxar ferro."
-<!-- dados: {"_col":"NPC_BANK","_ord":117,"id":"CAN-JUDEAU","name":"Nuno Mendanha","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Batedor","crewClass":"Vigia/Batedor","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":2,"rank":"C","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue","vigia"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":117,"id":"CAN-JUDEAU","name":"Nuno Mendanha","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"vigia","subclass":"Batedor","crewClass":"Vigia/Batedor","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":2,"rank":"C","regionBase":"Mar do Norte","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Norte","vigia"]} -->
 
 ## CAN-CASCA — Helena Padilha
-`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: North Blue · coleção: NPC_BANK · raça: FER-RAC-01`
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: B · região: Mar do Norte · coleção: NPC_BANK · raça: FER-RAC-01`
 **Papel:** Comandante seca de tropa mercenária; segura a linha no braço e na cobrança.
 **Aparência:** Humana de porte firme e pele parda-escura marcada pelo frio da serra, cabelo preto liso cortado curto acima do colarinho, sobrancelhas retas e olhar sério. Veste peitoral fosco de aço cinza sobre gibão azul-petróleo, capa curta de chuva e bainha presa ao quadril esquerdo.
 **Raça:** Humano das Fortalezas
 **Voz (lore nova):**
-Rank: B · Região: North Blue · Papel: Comandante seca de tropa mercenária; segura a linha no braço e na cobrança.
+Rank: B · Região: Mar do Norte · Papel: Comandante seca de tropa mercenária; segura a linha no braço e na cobrança.
 **Jeito:** Frases curtas, duras e organizadas; ritmo de chamada no cais, puxando disciplina, rancho e palavra empenhada.
 **Gesto:** Ajeita a alça da bainha no quadril e crava o pé na tábua sem recuar meio palmo.
 **Quer / Evita:** Devolver a tropa inteira após o contrato / piada torta sobre mulher dar ordem.
 **Trato:** Desconhecido: desconfia até ver postura. Aliado: cobra alto e cobre as costas. Inimigo: fecha espaço sem hesitar.
 - "Se essa turma não segura fila no cais, não aguenta meio turno de carga sob chuva e tiro."
 - "Não quero pena nem discurso bonito. Cumpre o combinado ou pega a estrada."
-<!-- dados: {"_col":"NPC_BANK","_ord":118,"id":"CAN-CASCA","name":"Helena Padilha","aliases":[],"gender":"f","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":3,"rank":"B","regionBase":"North Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","North Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":118,"id":"CAN-CASCA","name":"Helena Padilha","aliases":[],"gender":"f","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":3,"rank":"B","regionBase":"Mar do Norte","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Norte"]} -->
 
 ## CAN-SERPICO — Vasco Miranda
-`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: FER-RAC-03`
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Espadachim · estágio: 3 · rank: A · região: Grande Linha · coleção: NPC_BANK · raça: FER-RAC-03`
 **Papel:** Esgrimista de boas maneiras e manto leve que lê rajada de vento antes do golpe.
 **Aparência:** Alveno alto e esguio de pele muito clara cor de cal, cabelo cinza-areia curto e bem repartido, olhos estreitos azul-acinzentados sempre semicerrados contra o vento. Veste casaco leve abotoado de sarja verde-musgo, lenço fino no pescoço e florete de guarda limpa no cinto.
 **Raça:** Alveno
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Esgrimista de boas maneiras e manto leve que lê rajada de vento antes do golpe.
+Rank: A · Região: Grande Linha · Papel: Esgrimista de boas maneiras e manto leve que lê rajada de vento antes do golpe.
 **Jeito:** Frases educadas, leves e cortantes por baixo; ritmo macio, puxando clima, piso molhado e etiqueta.
 **Gesto:** Abotoa o punho do casaco leve sorrindo sem mostrar os dentes, atento ao lado da lona que balança.
 **Quer / Evita:** Proteger quem decidiu acompanhar sem chamar atenção / mostrar quão frio fica quando encurralado.
 **Trato:** Desconhecido: polido e escorregadio. Aliado: limpa o problema antes de virar briga. Inimigo: escolhe a quina e corta.
 - "Que rajada boa nesta ponta de píer, não acha? Quem trouxe ferro pesado demais vai sofrer."
 - "Um chá resolvendo isso sairia mais barato. Mesmo assim, desta porta não passa."
-<!-- dados: {"_col":"NPC_BANK","_ord":119,"id":"CAN-SERPICO","name":"Vasco Miranda","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":3,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":119,"id":"CAN-SERPICO","name":"Vasco Miranda","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Espadachim","crewClass":"Combatente/Espadachim","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":3,"rank":"A","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-GRIFFITH — Vítor Alcântara
-`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: FER-RAC-01`
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Capitão/Estrategista · estágio: 4 · rank: S · região: Grande Linha · coleção: NPC_BANK · raça: FER-RAC-01`
 **Papel:** Líder de mercenários de fala serena que vende sonho de reino próprio para gente dura.
 **Aparência:** Humano alto e de postura aprumada, pele oliva-clara, cabelo preto ondulado preso baixo na nuca por fita cinza, rosto fino e olhos castanhos calmos. Usa casaco longo de linho cinza-chumbo com gola alta, luvas limpas de couro escuro e sabre de empunhadura simples na cinta.
 **Raça:** Humano das Fortalezas
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Líder de mercenários de fala serena que vende sonho de reino próprio para gente dura.
+Rank: S · Região: Grande Linha · Papel: Líder de mercenários de fala serena que vende sonho de reino próprio para gente dura.
 **Jeito:** Frases mansas, medidas e bem encaixadas; ritmo calmo que puxa ambição, custo e escolha de convés.
 **Gesto:** Endireita os punhos do casaco de linho cinza e sustenta o olhar imóvel sem piscar.
 **Quer / Evita:** Erguer a própria bandeira sobre um reino de verdade / mostrar o preço que aceita pagar por isso.
 **Trato:** Desconhecido: charme calmo e escuta atenta. Aliado: arranca fidelidade fácil. Inimigo: frio, seco e direto.
 - "Todo navio sai do cais carregando um sonho curto demais ou grande demais. Qual empurra a sua vela?"
 - "Não guardo raiva de quem trava a estrada. Só não dá pra parar por causa de pedra no meio."
-<!-- dados: {"_col":"NPC_BANK","_ord":120,"id":"CAN-GRIFFITH","name":"Vítor Alcântara","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line","capitao"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":120,"id":"CAN-GRIFFITH","name":"Vítor Alcântara","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"capitao","subclass":"Estrategista","crewClass":"Capitão/Estrategista","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"S","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha","capitao"]} -->
 
 ## CAN-GUTS — Roque Valente
-`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: S · região: Grand Line · coleção: NPC_BANK · raça: FER-RAC-01`
+`original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: combatente · classe: Combatente/Brutamontes · estágio: 4 · rank: S · região: Grande Linha · coleção: NPC_BANK · raça: FER-RAC-01`
 **Papel:** Mercenário de espadão largo de quilha e antebraço enfaixado em couro e rebites; não arreda pé.
 **Aparência:** Humano robusto e marcado de cicatrizes finas no queixo e no dorso das mãos, pele queimada de vento, cabelo castanho-escuro grosso e raspado nas têmporas. Usa sobretudo gasto de lã preta com ombreira de ferro fosco, antebraço esquerdo enfaixado em couro e rebites e prancha pesada de aço nas costas.
 **Raça:** Humano das Fortalezas
 **Voz (lore nova):**
-Rank: S · Região: Grand Line · Papel: Mercenário de espadão largo de quilha e antebraço enfaixado em couro e rebites; não arreda pé.
+Rank: S · Região: Grande Linha · Papel: Mercenário de espadão largo de quilha e antebraço enfaixado em couro e rebites; não arreda pé.
 **Jeito:** Frases curtas, ásperas e cansadas de quem dorme de olho aberto; puxa noite fria, ferrugem e sobreviver.
 **Gesto:** Aperta a tira da manopla de couro rebitado até ranger e encosta a prancha de aço no ombro.
 **Quer / Evita:** Seguir inteiro e guardar quem ainda restou / trazer gente comum pra perto da dívida de sangue que o segue.
 **Trato:** Desconhecido: manda afastar. Aliado: resmunga e segura o tranco. Inimigo: entra de cabeça e não recua.
 - "Não arma rede perto de mim hoje. O que me segue de noite não confere rosto antes de morder."
 - "Quer tentar me botar no chão? Traz aço mais grosso, que essa faca aí nem risca."
-<!-- dados: {"_col":"NPC_BANK","_ord":121,"id":"CAN-GUTS","name":"Roque Valente","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"S","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":121,"id":"CAN-GUTS","name":"Roque Valente","aliases":[],"gender":"m","origin":"Canônico","universe":"Berserk","culture":"Fortalezas do Ferro Negro (Berserk)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Brutamontes","crewClass":"Combatente/Brutamontes","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":4,"rank":"S","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-NOSFERATU-ZODD — Gorrão
 `original: sim · cultura: Fortalezas do Ferro Negro (Berserk) · tipo: entidade · estágio: 5 · rank: SS · região: Inferno · coleção: NPC_BANK · raça: FER-RAC-06`
@@ -181,7 +181,7 @@ Rank: SSS · Região: Novo Mundo · Papel: Cavaleiro antigo que cruza a neblina 
 
 ## pessoa-geraldo-siqueira — Geraldo Siqueira
 `cultura: Fortalezas do Ferro Negro (Berserk) · fonte: lore nova (pessoa comum) · raça: FER-RAC-01`
-ID: a definir; 70 anos; Seleiro de correias de armadura; Fortaleza do Falcão de Gelo (North Blue); Sem poder (—)
+ID: a definir; 70 anos; Seleiro de correias de armadura; Fortaleza do Falcão de Gelo (Mar do Norte); Sem poder (—)
 **Rotina:** Manhã corta couro grosso; tarde remenda alças de peitoral; noite toma sopa rala; madrugada dorme perto do fogão.
 **Quer/Teme:** Entregar fivelas firmes que não abram no meio da luta; perder a força nas mãos no frio.
 **Segredo/Laço:** Reforça de graça as fivelas de recrutas jovens sem dinheiro; pai de Diogo Batista.
@@ -193,11 +193,11 @@ ID: a definir; 70 anos; Seleiro de correias de armadura; Fortaleza do Falcão de
 **Papel:** Seleiro de correias de armadura; quer entregar fivelas firmes que não abram no meio da luta.
 **Aparência:** Humano idoso e encurvado de pele curtida e cheia de rugas fundas, barba branca aparada curta e óculos pequenos de aro grosso pendurados no peito. Usa avental manchado de sebo sobre camisa cinza de flanela, calça grossa de brim e punhos protegidos por tiras de couro gasto.
 **Raça:** Humano das Fortalezas
-<!-- dados: {"_col":"WORLD_FOLK","_ord":64,"id":"PESSOA-GERALDO-SIQUEIRA","name":"Geraldo Siqueira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"seleiro de correias de armadura","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Fortaleza do Falcão de Gelo","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":70,"ageGroup":"idoso","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":64,"id":"PESSOA-GERALDO-SIQUEIRA","name":"Geraldo Siqueira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"seleiro de correias de armadura","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Norte","locId":null,"place":"Fortaleza do Falcão de Gelo","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":70,"ageGroup":"idoso","common":true,"tags":["civil","Mar do Norte"]} -->
 
 ## pessoa-vanda-correia — Vanda Correia
 `cultura: Fortalezas do Ferro Negro (Berserk) · fonte: lore nova (pessoa comum) · raça: FER-RAC-01`
-ID: a definir; 45 anos; Enfermeira de sutura; Fortaleza do Falcão de Gelo (North Blue); Sem poder (—)
+ID: a definir; 45 anos; Enfermeira de sutura; Fortaleza do Falcão de Gelo (Mar do Norte); Sem poder (—)
 **Rotina:** Manhã ferve panos limpos; tarde costura cortes e tala ossos; noite seca ervas; madrugada acorda com qualquer batida.
 **Quer/Teme:** Montar enfermaria longe da umidade do quartel; faltar fio limpo depois de uma batalha.
 **Segredo/Laço:** Guarda cachaça forte debaixo da maca para acalmar quem entra em choque; irmã de Neide Farias.
@@ -209,11 +209,11 @@ ID: a definir; 45 anos; Enfermeira de sutura; Fortaleza do Falcão de Gelo (Nort
 **Papel:** Enfermeira de sutura; quer montar enfermaria longe da umidade do quartel.
 **Aparência:** Humana de meia-idade e ombros firmes, pele clara corada pelo frio, cabelo castanho com fios grisalhos preso num lenço branco encardido de cinza. Veste túnica escura de lã com mangas dobradas até o cotovelo, avental comprido de pano cru e bolsinha de agulhas amarrada à cinta.
 **Raça:** Humano das Fortalezas
-<!-- dados: {"_col":"WORLD_FOLK","_ord":65,"id":"PESSOA-VANDA-CORREIA","name":"Vanda Correia","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"enfermeira de sutura","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Fortaleza do Falcão de Gelo","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":45,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":65,"id":"PESSOA-VANDA-CORREIA","name":"Vanda Correia","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"enfermeira de sutura","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Norte","locId":null,"place":"Fortaleza do Falcão de Gelo","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":45,"ageGroup":"adulto","common":true,"tags":["civil","Mar do Norte"]} -->
 
 ## pessoa-igor-machado — Igor Machado
 `cultura: Fortalezas do Ferro Negro (Berserk) · fonte: lore nova (pessoa comum) · raça: FER-RAC-01`
-ID: a definir; 11 anos; Carregador de água da mina; Rocha da Mina do Velho Ferro (North Blue); Sem poder (—)
+ID: a definir; 11 anos; Carregador de água da mina; Rocha da Mina do Velho Ferro (Mar do Norte); Sem poder (—)
 **Rotina:** Manhã enche baldes na fonte; tarde leva água aos mineiros; noite brinca de escudo; madrugada dorme cedo.
 **Quer/Teme:** Ter um martelo de ferreiro; derrubar o balde na ladeira gelada.
 **Segredo/Laço:** Junta pedrinhas de minério numa meia para dar à avó; neto de Gervásio Caldas.
@@ -225,11 +225,11 @@ ID: a definir; 11 anos; Carregador de água da mina; Rocha da Mina do Velho Ferr
 **Papel:** Carregador de água da mina; quer ter um martelo de ferreiro.
 **Aparência:** Humano garoto de ombros estreitos e joelhos marcados de lama seca, pele parda manchada de poeira de pedra, cabelo preto desgrenhado caindo sobre a testa. Usa casaco remendado de lã grossa, cachecol cinza enrolado no pescoço, calça de brim dobrada e botas gastas grandes demais para o pé.
 **Raça:** Humano das Fortalezas
-<!-- dados: {"_col":"WORLD_FOLK","_ord":66,"id":"PESSOA-IGOR-MACHADO","name":"Igor Machado","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"carregador de água da mina","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Rocha da Mina do Velho Ferro","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":11,"ageGroup":"crianca","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":66,"id":"PESSOA-IGOR-MACHADO","name":"Igor Machado","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"carregador de água da mina","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Norte","locId":null,"place":"Rocha da Mina do Velho Ferro","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":11,"ageGroup":"crianca","common":true,"tags":["civil","Mar do Norte"]} -->
 
 ## pessoa-marlene-nunes — Marlene Nunes
 `cultura: Fortalezas do Ferro Negro (Berserk) · fonte: lore nova (pessoa comum) · raça: FER-RAC-01`
-ID: a definir; 36 anos; Barqueira de carga de ferro; Baía das Espadas Enterradas (North Blue); Sem poder (—)
+ID: a definir; 36 anos; Barqueira de carga de ferro; Baía das Espadas Enterradas (Mar do Norte); Sem poder (—)
 **Rotina:** Manhã embarca barras de ferro; tarde navega entre minas e fortalezas; noite confere o lastro; madrugada dorme no leme.
 **Quer/Teme:** Comprar casco de carvalho grosso; afundar por excesso de peso numa onda dura.
 **Segredo/Laço:** Joga uma moeda velha na água sempre que passa pelo morro das espadas; prima de Jandira Campos.
@@ -241,11 +241,11 @@ ID: a definir; 36 anos; Barqueira de carga de ferro; Baía das Espadas Enterrada
 **Papel:** Barqueira de carga de ferro; quer comprar casco de carvalho grosso.
 **Aparência:** Humana alta e forte de braços firmes de remo, pele queimada de vento frio e olhos escuros apertados, cabelo preto comprido amarrado em rabo de cavalo grosso com tira de couro. Usa capa encerada azul-marinho sobre malha cinza de lã, luvas sem dedo e botas de cano alto.
 **Raça:** Humano das Fortalezas
-<!-- dados: {"_col":"WORLD_FOLK","_ord":67,"id":"PESSOA-MARLENE-NUNES","name":"Marlene Nunes","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de carga de ferro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Baía das Espadas Enterradas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":36,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":67,"id":"PESSOA-MARLENE-NUNES","name":"Marlene Nunes","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueira de carga de ferro","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Norte","locId":null,"place":"Baía das Espadas Enterradas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":36,"ageGroup":"adulto","common":true,"tags":["civil","Mar do Norte"]} -->
 
 ## pessoa-gervasio-caldas — Gervásio Caldas
 `cultura: Fortalezas do Ferro Negro (Berserk) · fonte: lore nova (pessoa comum) · raça: FER-RAC-01`
-ID: a definir; 66 anos; Mineiro aposentado e vigia; Rocha da Mina do Velho Ferro (North Blue); Sem poder (—)
+ID: a definir; 66 anos; Mineiro aposentado e vigia; Rocha da Mina do Velho Ferro (Mar do Norte); Sem poder (—)
 **Rotina:** Manhã limpa lampiões; tarde conta mineiros na entrada; noite fuma cachimbo; madrugada escuta o vento.
 **Quer/Teme:** Ver o neto fora dos túneis fundos; ouvir o sino de desabamento de novo.
 **Segredo/Laço:** Conhece dois túneis antigos que dão na praia escondida; avô de Igor Machado.
@@ -257,7 +257,7 @@ ID: a definir; 66 anos; Mineiro aposentado e vigia; Rocha da Mina do Velho Ferro
 **Papel:** Mineiro aposentado e vigia; quer ver o neto fora dos túneis fundos.
 **Aparência:** Humano idoso e seco de mãos nodosas marcadas de carvão velho, pele amarelada de túnel, bigode grisalho espesso e gorro de tricô escuro puxado sobre as orelhas. Veste paletó grosso de feltro marrom com remendos nos cotovelos, cachecol de flanela e cachimbo de madeira no bolso.
 **Raça:** Humano das Fortalezas
-<!-- dados: {"_col":"WORLD_FOLK","_ord":68,"id":"PESSOA-GERVASIO-CALDAS","name":"Gervásio Caldas","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"mineiro aposentado e vigia","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Rocha da Mina do Velho Ferro","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":66,"ageGroup":"idoso","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":68,"id":"PESSOA-GERVASIO-CALDAS","name":"Gervásio Caldas","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"mineiro aposentado e vigia","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Norte","locId":null,"place":"Rocha da Mina do Velho Ferro","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":66,"ageGroup":"idoso","common":true,"tags":["civil","Mar do Norte"]} -->
 
 ## pessoa-jandira-campos — Jandira Campos
 `cultura: Fortalezas do Ferro Negro (Berserk) · fonte: lore nova (pessoa comum) · raça: FER-RAC-01`
@@ -279,21 +279,21 @@ ID: a definir; 16 anos; Ajudante de amolar e salgar aço; Plataforma do Ferro Co
 `cultura: Fortalezas do Ferro Negro (Berserk) · fonte: lore nova (pessoa comum) · raça: FER-RAC-01`
 ID: a definir; 33 anos; Operador de barcaça civil; Cidadela da Fenda Rubra (Portal do Inferno); Vontade de Ferro (est. 1); Rank S
 **Rotina:** Manhã descarrega sal e carne; tarde revisa cabos do guincho; noite janta quieto; madrugada vigia a borda.
-**Quer/Teme:** Pagar a aposentadoria do pai no North Blue; puxar corda vazia do abismo.
+**Quer/Teme:** Pagar a aposentadoria do pai no Mar do Norte; puxar corda vazia do abismo.
 **Segredo/Laço:** Mantém bote pronto atrás do rochedo para evacuar civis se a muralha ceder; filho de Geraldo Siqueira.
 **Costume:** Nunca olha para baixo enquanto gira a manivela do guincho.
 **Pedido/Sem ajuda:** Graxa grossa para engrenagens; o guincho emperra e atrasa o turno.
-**Marco 5 (Muralha da Fenda Rubra):** Chefia as entregas de emergência entre a Grand Line e GL-013.
+**Marco 5 (Muralha da Fenda Rubra):** Chefia as entregas de emergência entre a Grande Linha e GL-013.
 - "Não pergunta o que subiu ontem à noite. Descarrega o sal e sobe no barco."
 - "Cabo bem lubrificado salva mais gente aqui do que discurso bonito."
-**Papel:** Operador de barcaça civil; quer pagar a aposentadoria do pai no North Blue.
+**Papel:** Operador de barcaça civil; quer pagar a aposentadoria do pai no Mar do Norte.
 **Aparência:** Humano de estatura mediana e costas largas, pele parda suja de graxa de engrenagem, barba curta escura e olhos atentos com olheiras de turno longo. Veste colete acolchoado marrom sobre camisa de lã escura, cinto de ferramenta e calça grossa de brim com joelhos gastos.
 **Raça:** Humano das Fortalezas
 <!-- dados: {"_col":"WORLD_FOLK","_ord":70,"id":"PESSOA-DIOGO-BATISTA","name":"Diogo Batista","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"operador de barcaça civil","entity":null,"body":null,"bodyNote":"","affinityId":"ferro_negro","akumaType":null,"stage":1,"rank":"S","gift":"aguenta calor de forja que derrubaria outro","regionBase":"Portal do Inferno","locId":"LOC-007","place":"Cidadela da Fenda Rubra","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":33,"ageGroup":"adulto","common":true,"tags":["civil","Portal do Inferno"]} -->
 
 ## pessoa-neide-farias — Neide Farias
 `cultura: Fortalezas do Ferro Negro (Berserk) · fonte: lore nova (pessoa comum) · raça: FER-RAC-01`
-ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterradas (North Blue); Sem poder (—)
+ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterradas (Mar do Norte); Sem poder (—)
 **Rotina:** Manhã salga carne; tarde defuma tiras na chaminé; noite vende rações; madrugada vira as brasas.
 **Quer/Teme:** Manter a despensa seca; mercenários saquearem o estoque no inverno.
 **Segredo/Laço:** Manda pacotes de carne seca grátis à enfermaria da irmã; irmã de Vanda Correia.
@@ -305,10 +305,10 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Papel:** Cozinheira de carne salgada; quer manter a despensa seca.
 **Aparência:** Humana robusta de antebraços fortes e bochechas coradas de fumaça de defumador, pele clara sardenta, cabelo ruivo-escuro salpicado de branco preso em touca de algodão. Veste vestido de lã cinza sob avental largo encardido de sal e xale de tricô grosso nos ombros.
 **Raça:** Humano das Fortalezas
-<!-- dados: {"_col":"WORLD_FOLK","_ord":71,"id":"PESSOA-NEIDE-FARIAS","name":"Neide Farias","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"cozinheira de carne salgada","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"North Blue","locId":null,"place":"Baía das Espadas Enterradas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":48,"ageGroup":"adulto","common":true,"tags":["civil","North Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":71,"id":"PESSOA-NEIDE-FARIAS","name":"Neide Farias","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Fortalezas do Ferro Negro (Berserk)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"cozinheira de carne salgada","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Norte","locId":null,"place":"Baía das Espadas Enterradas","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":48,"ageGroup":"adulto","common":true,"tags":["civil","Mar do Norte"]} -->
 
 ## FER-CAN-farnese-vandimion — Beatriz Montalvo
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: canônico · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: canônico · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Porto de Vritannis
 **Facção:** Escolta da Amarra Nova
@@ -322,7 +322,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** criação do jogo
 
 ## FER-CAN-isidro — Tomé Barroca
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Campo das Cem Lanças · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Campo das Cem Lanças · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Campo das Cem Lanças
 **Facção:** Companhia Negra do Mar
@@ -336,7 +336,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** criação do jogo
 
 ## FER-CAN-schierke — Olívia Siqueira
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: S · papel: canônico · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · rank: S · papel: canônico · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Ilha de Skellig (Clareira Clara)
 **Facção:** Sitiantes da Clareira Branda
@@ -350,7 +350,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** criação do jogo
 
 ## FER-CAN-puck — Pinhão
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Ilha de Skellig (Clareira Clara)
 **Facção:** Sitiantes da Clareira Branda
@@ -363,7 +363,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** criação do jogo
 
 ## FER-CAN-corkus — Geraldo Lemos
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Castelo Doldrey da Ponte
 **Facção:** Veteranos e Sobreviventes do Falcão
@@ -377,7 +377,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** criação do jogo
 
 ## FER-CAN-gaston — Anselmo Rocha
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: canônico · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: canônico · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cidadela de Windham
 **Facção:** Veteranos e Sobreviventes do Falcão
@@ -391,7 +391,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** criação do jogo
 
 ## FER-CAN-charlotte-midland — Constança Braga
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: canônico · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cidadela de Windham
 **Facção:** Piques do Vale Seco
@@ -405,7 +405,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** criação do jogo
 
 ## FER-CAN-mozgus — Domingos Ferreira
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Torre da Convicção · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Torre da Convicção · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Torre da Convicção
 **Facção:** Cartório do Sínodo de Pedra
@@ -419,7 +419,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** criação do jogo
 
 ## FER-CAN-luka — Rosa Baptista
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: canônico · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: canônico · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Vila Enoch da Colina
 **Facção:** Sem bando
@@ -461,7 +461,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** criação do jogo
 
 ## FER-CAN-grunbeld — Konrad Lindner
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SSS · papel: canônico · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SSS · papel: canônico · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Fortaleza do Falcão de Gelo
 **Facção:** Regimento do Passo Frio
@@ -475,7 +475,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** criação do jogo
 
 ## FER-CAN-locus — Hermann Voigt
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Fortaleza do Falcão de Gelo
 **Facção:** Regimento do Passo Frio
@@ -489,7 +489,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** criação do jogo
 
 ## FER-CAN-irvine — Ulrich Beck
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Fortaleza do Falcão de Gelo
 **Facção:** Regimento do Passo Frio
@@ -531,7 +531,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** criação do jogo
 
 ## FER-CAN-wyald — Gedeão Brum
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Abismo da Convicção · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Abismo da Convicção · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Abismo da Convicção
 **Facção:** Sem bando
@@ -545,7 +545,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** criação do jogo
 
 ## FER-CAN-flora — Zulmira Naves
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · rank: SS · papel: canônico · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Ilha de Skellig (Clareira Clara)
 **Facção:** Sitiantes da Clareira Branda
@@ -559,7 +559,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** criação do jogo
 
 ## FER-ORG-01 — Dário Estalajadeiro
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: E · papel: original · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: E · papel: original · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cidadela de Windham
 **Facção:** Sem bando
@@ -570,7 +570,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-02 — Alda Tecelã
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: E · papel: original · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: E · papel: original · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Vila Enoch da Colina
 **Facção:** Sem bando
@@ -581,7 +581,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-03 — Osório Ferreiro
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: original · ilha: Rocha da Mina do Velho Ferro · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: original · ilha: Rocha da Mina do Velho Ferro · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Rocha da Mina do Velho Ferro
 **Facção:** Sem bando
@@ -592,7 +592,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-04 — Bárbara Parteira
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: original · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: original · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Vila Enoch da Colina
 **Facção:** Sem bando
@@ -603,7 +603,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-05 — Nélson Mineiro
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: original · ilha: Rocha da Mina do Velho Ferro · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: original · ilha: Rocha da Mina do Velho Ferro · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Rocha da Mina do Velho Ferro
 **Facção:** Sem bando
@@ -614,7 +614,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-06 — Marta Padeira
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: E · papel: original · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: E · papel: original · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cidadela de Windham
 **Facção:** Sem bando
@@ -625,7 +625,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-07 — Teo Escrivão
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: original · ilha: Rocha da Mina do Velho Ferro · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: original · ilha: Rocha da Mina do Velho Ferro · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Rocha da Mina do Velho Ferro
 **Facção:** Sem bando
@@ -636,7 +636,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-08 — Gina Costureira
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: E · papel: original · ilha: Campo das Cem Lanças · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: E · papel: original · ilha: Campo das Cem Lanças · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Campo das Cem Lanças
 **Facção:** Companhia Negra do Mar
@@ -647,7 +647,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-09 — Ciro Cavalariço
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: original · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: original · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cidadela de Windham
 **Facção:** Piques do Vale Seco
@@ -658,7 +658,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-10 — Zulmira Herborista
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: original · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: original · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Vila Enoch da Colina
 **Facção:** Sem bando
@@ -669,7 +669,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-11 — Hélio Carreteiro
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: original · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: original · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Castelo Doldrey da Ponte
 **Facção:** Sem bando
@@ -680,7 +680,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-12 — Olga Conferente
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Castelo Doldrey da Ponte
 **Facção:** Piques do Vale Seco
@@ -691,7 +691,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-13 — Moisés Carvoeiro
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: original · ilha: Cabana da Forja Velha · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: original · ilha: Cabana da Forja Velha · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Cabana da Forja Velha
 **Facção:** Sem bando
@@ -702,7 +702,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-14 — Ivete Taverneira
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: original · ilha: Baía das Espadas Enterradas · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: D · papel: original · ilha: Baía das Espadas Enterradas · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Baía das Espadas Enterradas
 **Facção:** Sem bando
@@ -713,7 +713,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-15 — Valdir Guardião
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Baía das Espadas Enterradas · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Baía das Espadas Enterradas · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Baía das Espadas Enterradas
 **Facção:** Companhia Negra do Mar
@@ -724,7 +724,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-16 — Renilda Lavadeira
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: E · papel: original · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: E · papel: original · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Fortaleza do Falcão de Gelo
 **Facção:** Sem bando
@@ -735,7 +735,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-17 — Félix Seleiro
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: original · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: C · papel: original · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Fortaleza do Falcão de Gelo
 **Facção:** Galera do Falcão
@@ -746,7 +746,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-18 — Breno Escrivão
-`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Porto de Vritannis
 **Facção:** Cartório do Sínodo de Pedra
@@ -757,7 +757,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-19 — Clarice Mercadora
-`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Porto de Vritannis
 **Facção:** Nau de Vritannis
@@ -768,7 +768,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-20 — Maurício Engenheiro
-`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: original · ilha: Abismo da Convicção · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: original · ilha: Abismo da Convicção · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Abismo da Convicção
 **Facção:** Cartório do Sínodo de Pedra
@@ -779,7 +779,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-21 — Eloísa Enfermeira
-`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Torre da Convicção · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Torre da Convicção · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Torre da Convicção
 **Facção:** Sem bando
@@ -790,7 +790,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-22 — Ítala Aprendiz
-`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: original · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: original · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Ilha de Skellig (Clareira Clara)
 **Facção:** Sitiantes da Clareira Branda
@@ -801,7 +801,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-23 — Tomás Timoneiro
-`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: original · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: original · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Ilha de Skellig (Clareira Clara)
 **Facção:** Escuna de Skellig
@@ -812,7 +812,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-24 — Nídia Boticária
-`mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · rank: B · papel: original · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Ilha de Skellig (Clareira Clara)
 **Facção:** Sitiantes da Clareira Branda
@@ -878,7 +878,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Fonte:** adaptacao/fortalezas-ferro-negro
 
 ## FER-ORG-30 — Adalto Mineiro
-`mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: original · ilha: Plataforma do Ferro Consagrado · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
+`mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · rank: A · papel: original · ilha: Plataforma do Ferro Consagrado · coleção: FERRO_PERSONAGENS · raça: FER-RAC-01`
 **Cultura:** Fortalezas do Ferro Negro (Berserk)
 **Ilha:** Plataforma do Ferro Consagrado
 **Facção:** Sem bando
@@ -888,7 +888,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 **Raça:** Humano das Fortalezas
 **Fonte:** adaptacao/fortalezas-ferro-negro
 ## FER-ORG-31 — Gaspar Alvarenga
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: D · papel: carregador de escória · ilha: Rocha da Mina do Velho Ferro · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: D · papel: carregador de escória · ilha: Rocha da Mina do Velho Ferro · coleção: FERRO_PERSONAGENS`
 **Papel:** Empurra carrinhos de escória quente na boca da fundição e briga toda semana com o fiscal que corta o turno quando falta água doce.
 **Aparência:** Humano baixo de tronco seco, ombros queimados por fagulha antiga, barba castanha aparada rente e avental de lona encerada amarrado sobre camisa cinza puída.
 **Raça:** Humano das Fortalezas
@@ -902,7 +902,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "O fiscal corta a ração de água, mas nunca tira o pé da sombra. Amanhã a carroça só anda depois do barril cheio."
 
 ## FER-ORG-32 — Lucinda Tavares
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: C · papel: escrevente de portão · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: C · papel: escrevente de portão · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
 **Papel:** Registra caravana, saco de aveia e cabo de lança no portão leste e segura suborno de mercador que quer passar carroça sem vistoria.
 **Aparência:** Humana esguia de pele clara sardenta, cabelo castanho em trança firme, casaco de lã verde-musgo abotoado até o queixo e bolsa de tinteiros no quadril.
 **Raça:** Humano das Fortalezas
@@ -916,7 +916,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Moeda solta no meu balcão vira multa em dobro. Deixa a carga aberta que eu conto um por um."
 
 ## FER-ORG-33 — Balduíno Serrão
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: C · papel: soprador de fornalha · ilha: Cabana da Forja Velha · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: C · papel: soprador de fornalha · ilha: Cabana da Forja Velha · coleção: FERRO_PERSONAGENS`
 **Papel:** Controla o fole duplo da fundição durante a madrugada e discute com fornecedor de lenha úmida que enche a chaminé de fumaça preta.
 **Aparência:** Folino largo de caixa torácica em barril, pele cobre fosco coberta de cinza fina, antebraços grossos marcados por queimadura velha e luvas gastas de raspa.
 **Raça:** Folino
@@ -930,7 +930,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "O fogo avisa quando a peça tá mansa: chiou baixo, é só tirar. Quem mete pressa na tenaz leva aço torto pro mar."
 
 ## FER-ORG-34 — Frida Nogueira
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: D · papel: rebiteira de casco · ilha: Baía das Espadas Enterradas · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: D · papel: rebiteira de casco · ilha: Baía das Espadas Enterradas · coleção: FERRO_PERSONAGENS`
 **Papel:** Fecha chapas de lastro e conserta dobradiças de escotilha no trapiche frio, cobrando mais caro de barco que aporta com ferrugem velha demais.
 **Aparência:** Folina compacta de ombros quadrados, pele cinza quente, cabelo preto preso num lenço amarelo encardido e cinto de couro cheio de punções e rebites.
 **Raça:** Folino
@@ -944,7 +944,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Chapa boa custa caro porque aguenta pancada de gelo. Traz o cobre agora que eu esquento o maçarico ainda nesta maré."
 
 ## FER-ORG-35 — Albin Fonseca
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: B · papel: vigia de ameia · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: B · papel: vigia de ameia · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
 **Papel:** Mantém o turno mais alto da torre norte quando o vento congela o óleo das lanternas e recusa substituir colega gripado sem registro do cabo.
 **Aparência:** Alveno alto e enxuto de ossos secos, pele pálida como cal molhada, cabelo branco-areia curto e pálpebras espessas sobre olhos azul-acinzentados atentos.
 **Raça:** Alveno
@@ -958,7 +958,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Cobertor grosso atrapalha o ombro na hora de levantar a lança. Aguenta o vento com lã fina ou pede transferência pra cozinha."
 
 ## FER-ORG-36 — Sigrid Carvalho
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: C · papel: boticária de frio · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: C · papel: boticária de frio · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
 **Papel:** Prepara pomada de sebo e zimbro contra pé rachado de guarda e briga com intendentes que trancam o álcool no depósito central.
 **Aparência:** Alvena esguia de pele clara como neve velha, cabelo cinza claro em coque baixo, casaco acolchoado azul-chumbo e dedos manchados de resina amarelada.
 **Raça:** Alveno
@@ -1000,7 +1000,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Seu mensageiro tá olhando mais pras amarras do nosso cais do que pro papel. Aviso uma vez: fecha esse bolso e embarca."
 
 ## FER-ORG-39 — Caetano Brito
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: D · papel: guia de brejo · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: D · papel: guia de brejo · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS`
 **Papel:** Conduz carroceiros pelos desvios de barro seco quando a neblina fecha a estrada baixa e vive às turras com tropeiros apressados que ignoram estacas.
 **Aparência:** Musguino miúdo de pés largos para barro fofo, pele em tom de oliva apagado, orelhas curtas em bico discreto e capa de feltro manchada de musgo.
 **Raça:** Musguino
@@ -1014,7 +1014,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Pago a guia em pão seco e barbante encerado. Quem achou o preço salgado que puxe o eixo da lama sozinho."
 
 ## FER-ORG-40 — Lívia Resende
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: A · papel: escriba de raízes · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: A · papel: escriba de raízes · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
 **Papel:** Cataloga seiva e cinza de cascalho para o círculo interno e recolhe os cadernos molhados que aprendizes esquecem na beira do riacho.
 **Aparência:** Musguina baixa de dedos compridos e ágeis, pele cor de cortiça clara, cabelo escuro fino com cheiro de pinho molhado e bolsa de lona amarrada no peito.
 **Raça:** Musguino
@@ -1042,7 +1042,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Se o gancho estalar duas vezes, larga o cabo e recua. Já enterrei três colegas que acharam que seguravam ferro caindo."
 
 ## FER-ORG-42 — Dalva Queirós
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: B · papel: capataza de galeria · ilha: Plataforma do Ferro Consagrado · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: B · papel: capataza de galeria · ilha: Plataforma do Ferro Consagrado · coleção: FERRO_PERSONAGENS`
 **Papel:** Coordena as equipes de extração nas fendas estreitas e tranca o portão cedo sempre que o ar fica pesado no fundo da plataforma.
 **Aparência:** Cornada robusta de ombros largos, pele ardósia molhada, olhos escuros com íris fina cor de latão velho e capacete furado para acomodar os cornos curtos.
 **Raça:** Cornado
@@ -1056,7 +1056,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Manda o carregador subir o balde cheio de sal antes da noite. Ferro cru aqui apodrece no cheiro da vala."
 
 ## FER-ORG-43 — Raimundo Figueiredo
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: C · papel: sargento de lança · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: C · papel: sargento de lança · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS`
 **Papel:** Organiza a escolta das carroças de minério que cruzam a ponte alta e segura motim de recrutas irritados com o atraso do soldo de inverno.
 **Aparência:** Humano alto de mãos calejadas de cabo de ferro, pele curtida pelo vento, bigode grisalho grosso e capa vermelha desbotada sobre cota remendada.
 **Raça:** Humano das Fortalezas
@@ -1070,7 +1070,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "O soldo atrasou duas semanas porque o correio afundou na baía. Quem quiser largar o posto que entregue a lança antes."
 
 ## FER-ORG-44 — Mafalda Sampaio
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: B · papel: mercadora de piche · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: B · papel: mercadora de piche · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
 **Papel:** Vende tonéis de piche, estopa e corda encerada na ala úmida do mercado e trava disputa de frete com fiscais que mudam a tabela sem aviso.
 **Aparência:** Humana atarracada de pele morena queimada do mar, cabelo preto preso num pano ocre, avental manchado de breu e faca curta no cinto de lona.
 **Raça:** Humano das Fortalezas
@@ -1084,7 +1084,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Seu fiscal mudou o peso da taxa de ontem pra hoje. Enquanto ele não assinar aqui, nenhum barril sai do galpão."
 
 ## FER-ORG-45 — Rúben Bessa
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: B · papel: armeiro de besta · ilha: Campo das Cem Lanças · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: B · papel: armeiro de besta · ilha: Campo das Cem Lanças · coleção: FERRO_PERSONAGENS`
 **Papel:** Conserta arcos de aço, catracas e ganchos de muralha na tenda do campo aberto, recusando soldar peça de patrão que atrasa pagamento.
 **Aparência:** Folino baixo de pescoço curto e braços grossos, pele cobre fosco, barba cheia grisalha e óculos de lente grossa presos por tira de couro.
 **Raça:** Folino
@@ -1098,7 +1098,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Pagar em promessa de saque não compra óleo de linhaça. Deixa meia moeda ou leva o ferro do jeito que entrou."
 
 ## FER-ORG-46 — Gertrudes Azevedo
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: A · papel: mestra de lastro · ilha: Fondeadouro de Ferro Sagrado · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: A · papel: mestra de lastro · ilha: Fondeadouro de Ferro Sagrado · coleção: FERRO_PERSONAGENS`
 **Papel:** Calcula o peso de ferro e água nos porões das naus de escolta e barra embarque de qualquer canhão mal travado antes de sair do canal.
 **Aparência:** Folina robusta de tronco em barril, pele cinza quente marcada de salitre, cabelo grisalho curto e casacão de lã grossa fechado com botões de latão.
 **Raça:** Folino
@@ -1112,7 +1112,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Não interessa a pressa do nobre no tombadilho. Se a quilha afundar demais, o barco não passa da barra."
 
 ## FER-ORG-47 — Estêvão Duarte
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: D · papel: sinaleiro de serra · ilha: Baía das Espadas Enterradas · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: D · papel: sinaleiro de serra · ilha: Baía das Espadas Enterradas · coleção: FERRO_PERSONAGENS`
 **Papel:** Acende bandeiras de fumaça seca no alto do morro para avisar barcaças da entrada de patrulha e briga com pescadores que acendem fogueira torta.
 **Aparência:** Alveno magro e comprido, pele pálida marcada por sardas cinza, cabelo branco-areia comprido preso atrás e luneta gasta pendurada no pescoço.
 **Raça:** Alveno
@@ -1126,7 +1126,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Fogueira verde no meio do morro estraga meu aviso pra metade da baía. Apaga isso antes que eu jogue água fria."
 
 ## FER-ORG-48 — Astrid Meireles
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: A · papel: escrivã de tribunal · ilha: Torre da Convicção · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: A · papel: escrivã de tribunal · ilha: Torre da Convicção · coleção: FERRO_PERSONAGENS`
 **Papel:** Copia sentenças e listas de racionamento nos andares frios da torre e tenta desviar famílias doentes da fila mais dura sem chamar atenção do chefe.
 **Aparência:** Alvena alta de postura rígida, pele clara como cal seca, olhos azul-pálidos cansados e manto cinza escuro fechado sobre um caderno de couro preto.
 **Raça:** Alveno
@@ -1154,7 +1154,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "A corrente vira antes do pôr do sol e fecha o banco de coral. Quem atrasar a amarra dorme longe do porto."
 
 ## FER-ORG-50 — Yara Khouri
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Dunano · rank: B · papel: fiscal de balança · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Dunano · rank: B · papel: fiscal de balança · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
 **Papel:** Confere peso de especiaria, cobre e grão na ponta do cais mercantil e recusa moeda raspada mesmo quando vem de capitão apressado.
 **Aparência:** Dunana alta de porte fibroso, pele cor de tijolo gasto, olhos âmbar vivos sob lenço vinho e balança de braço curto presa ao antebraço.
 **Raça:** Dunano
@@ -1168,7 +1168,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Não encosta no prato da balança enquanto eu confiro o peso. Meu dedo nota truque antes da agulha cair."
 
 ## FER-ORG-51 — Tino Barroso
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: E · papel: remendador de rede · ilha: Costa dos Pescadores Silenciosa · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: E · papel: remendador de rede · ilha: Costa dos Pescadores Silenciosa · coleção: FERRO_PERSONAGENS`
 **Papel:** Conserta tarrafa rasgada no trapiche frio e recolhe barbante de naufrágio, brigando com cães do cais que mastigam isca salgada.
 **Aparência:** Musguino miúdo de pés largos, pele em tom de oliva apagado, cabelo escuro fino sob gorro de lã furado e agulha de osso presa na lapela.
 **Raça:** Musguino
@@ -1182,7 +1182,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Esse vento cheira a chuva de pedra. Recolhe o varal antes que o trapiche vire sabão."
 
 ## FER-ORG-52 — Bruna Guedes
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: B · papel: coletora de musgo seco · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: B · papel: coletora de musgo seco · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
 **Papel:** Colhe musgo medicinal e cascas soltas de tronco velho nas encostas de neblina e impede caçadores distraídos de pisar nos círculos de giz.
 **Aparência:** Musguina ágil de orelhas em bico discreto, pele cor de cortiça clara, olhos escuros atentos e avental verde cheio de bolsos costurados à mão.
 **Raça:** Musguino
@@ -1196,7 +1196,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Se você trouxe machado pra clareira, deixa encostado no píer. Aqui tronco vivo vale mais que casco de barco."
 
 ## FER-ORG-53 — Otávio Lacerda
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: A · papel: ferreiro de corrente · ilha: Abismo da Convicção · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: A · papel: ferreiro de corrente · ilha: Abismo da Convicção · coleção: FERRO_PERSONAGENS`
 **Papel:** Forja elos pesados e travas de descida na garganta úmida abaixo da torre e discute toda semana com oficiais que querem poupar tempo na têmpera.
 **Aparência:** Cornado de corpo denso e pescoço grosso, pele grafite fosco, dois cornos curtos e rombudos riscados de poeira branca e martelo longo apoiado no ombro.
 **Raça:** Cornado
@@ -1224,7 +1224,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "A bússola girou duas vezes pro mesmo lado. Encosta na pedra rasa até o som do fundo parar."
 
 ## FER-ORG-55 — Téo Cordeiro
-`original: sim · mar: East Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: E · papel: ajudante de cocheira · ilha: Forte do Falcão Antigo · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: E · papel: ajudante de cocheira · ilha: Forte do Falcão Antigo · coleção: FERRO_PERSONAGENS`
 **Papel:** Limpa arreios, carrega sacos de feno e seca mantas molhadas no estábulo velho, sonhando em pagar dívida do pai com frete de ferro.
 **Aparência:** Humano magro e jovem de pele curtida pelo sal, cabelo castanho espetado, gibão de pano cru com remendos nos cotovelos e escova de crina na cintura.
 **Raça:** Humano das Fortalezas
@@ -1238,7 +1238,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Cobrei duas moedas pelo banho e pela ração seca. Se deixar o arreio no chão, a chuva come o couro até manhã."
 
 ## FER-ORG-56 — Cecília Vasconcelos
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: D · papel: forneira de quartel · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: D · papel: forneira de quartel · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
 **Papel:** Comanda três fornos de pedra na vila baixa e raciona broa escura quando o trigo chega úmido do sul.
 **Aparência:** Humana robusta de pele clara rosada, cabelo castanho amarrado em lenço azul desbotado, avental sujo de farinha até os joelhos e pá de madeira encostada no ombro.
 **Raça:** Humano das Fortalezas
@@ -1252,7 +1252,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Quem fura a fila do forno ganha o último pedaço queimado. Encosta a tigela e espera a fornada virar."
 
 ## FER-ORG-57 — Helga Dorneles
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: C · papel: caldeireira de rancho · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: C · papel: caldeireira de rancho · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS`
 **Papel:** Ferve caldeirões de cevada e osso para os pelotões que descem encharcados da ponte e expulsa soldado folgado que desperdiça sal.
 **Aparência:** Folina baixa e troncuda, pele cinza quente corada do fogão, cabelo castanho em trança curta e concha comprida de ferro na mão direita.
 **Raça:** Folino
@@ -1266,7 +1266,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Larga essa faca longe do meu caldeirão. Se cair terra na sopa, hoje o pelotão inteiro janta água morna."
 
 ## FER-ORG-58 — Tânia Bezerra
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: B · papel: fundidora de sino · ilha: Torre da Convicção · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: B · papel: fundidora de sino · ilha: Torre da Convicção · coleção: FERRO_PERSONAGENS`
 **Papel:** Repara rachaduras nos sinos de vigia e funde chapas grossas para reforçar os portões laterais da torre sob o olhar rígido do cartório.
 **Aparência:** Folina de caixa torácica larga, pele cobre fosco semeada de fuligem, olhos castanhos vivos e avental pesado preso por quatro fivelas de latão.
 **Raça:** Folino
@@ -1280,7 +1280,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Esse suporte tá podre por dentro faz inverno inteiro. Se bater forte de novo, ele cai no pé de quem puxou."
 
 ## FER-ORG-59 — Mário Pacheco
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: C · papel: lanceiro de escolta · ilha: Campo das Cem Lanças · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: C · papel: lanceiro de escolta · ilha: Campo das Cem Lanças · coleção: FERRO_PERSONAGENS`
 **Papel:** Abre caminho à frente das carroças de tecido e ferro quando o bando muda de acampamento e briga com recrutas que afiam a ponta errado.
 **Aparência:** Alveno alto e enxuto, pele pálida como neve velha, cabelo cinza claro raspado dos lados e cota fina sob tabardo verde escuro desbotado.
 **Raça:** Alveno
@@ -1294,7 +1294,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Recolhe a barraca antes da neblina descer. Quem deixar pano molhado dorme debaixo de vento até semana que vem."
 
 ## FER-ORG-60 — Renata Teixeira
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: A · papel: arqueira de mastro · ilha: Pico do Falcão Pacífico · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: A · papel: arqueira de mastro · ilha: Pico do Falcão Pacífico · coleção: FERRO_PERSONAGENS`
 **Papel:** Vigiando a passagem estreita entre rochedos altos, cobre o desembarque de mantimentos e cobra munição seca antes de subir no cesto.
 **Aparência:** Alvena esguia de olhos azul-cinzentos sob pálpebras espessas, cabelo branco-areia preso em nó firme e luva de três dedos na mão direita.
 **Raça:** Alveno
@@ -1336,7 +1336,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Pólvora fina queima rápido e não espera hesitação. Pesa o chumbo direito antes de sair rindo do cais."
 
 ## FER-ORG-63 — Sílvio Novaes
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: D · papel: coletor de resina · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: D · papel: coletor de resina · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS`
 **Papel:** Sangra pinheiros altos para fazer breu de lanterna e cola de flecha, discutindo com lenhadores que cortam as árvores jovens antes da hora.
 **Aparência:** Musguino baixo de ossos ágeis e pés largos, pele oliva apagado, orelhas curtas em bico discreto e balde de lata preso ao cinto de corda.
 **Raça:** Musguino
@@ -1350,7 +1350,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Se o cheiro de breu ficar azedo, não usa na corda da besta. Essa leva já tá separada pros lampiões."
 
 ## FER-ORG-64 — Joana Fontes
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: A · papel: curandeira de raiz · ilha: Baía do Fogo Morto Solitária · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: A · papel: curandeira de raiz · ilha: Baía do Fogo Morto Solitária · coleção: FERRO_PERSONAGENS`
 **Papel:** Trata queimaduras de forja e picadas de bicho de mangue no barracão da baía, cobrando apenas pano seco e sal de quem não tem moeda.
 **Aparência:** Musguina ágil de pele cortiça clara, dedos compridos manchados de carvão e seiva, cabelo escuro fino preso por grampo de osso e avental cinza.
 **Raça:** Musguino
@@ -1364,7 +1364,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Água salgada não substitui fervura limpa. Traz lenha seca da praia se quiser curar esse braço antes da próxima viagem."
 
 ## FER-ORG-65 — Cícero Galvão
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: C · papel: escorador de túnel · ilha: Rocha da Mina do Velho Ferro · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: C · papel: escorador de túnel · ilha: Rocha da Mina do Velho Ferro · coleção: FERRO_PERSONAGENS`
 **Papel:** Troca estacas rachadas nas galerias baixas e bate o pé contra a parede para medir onde o cascalho está soltando poeira seca.
 **Aparência:** Cornado denso de pescoço largo, pele grafite fosco empoeirada de ardósia, dois cornos curtos voltados para trás e jaqueta de couro cheia de cunhas de madeira.
 **Raça:** Cornado
@@ -1392,7 +1392,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Se a ponta assobiar fino demais no rebolo, tá fina demais pro que sobe lá embaixo. Joga fora e começa outra."
 
 ## FER-ORG-67 — Teresa Pimentel
-`original: sim · mar: South Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: C · papel: mestre de corda · ilha: Forte de Ferro Perdido · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: C · papel: mestre de corda · ilha: Forte de Ferro Perdido · coleção: FERRO_PERSONAGENS`
 **Papel:** Trança cabos grossos de cânhamo e alcatrão para os guinchos do forte e não libera barcaça com nó gasto ou estopa apodrecida.
 **Aparência:** Humana de porte firme e pele queimada de sal, cabelo grisalho amarrado num nó baixo, braços calejados e facão pequeno enfiado na bainha de lona.
 **Raça:** Humano das Fortalezas
@@ -1406,7 +1406,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Meu preço sobe toda vez que chega capitão querendo serviço pra ontem. Senta aí e deixa o nó assentar."
 
 ## FER-ORG-68 — Venceslau Morais
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: B · papel: ferreiro de âncora · ilha: Porto de Ferro Oculto · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: B · papel: ferreiro de âncora · ilha: Porto de Ferro Oculto · coleção: FERRO_PERSONAGENS`
 **Papel:** Dobra garateias e cepos de ferro pesado para embarcações de guerra e confere pessoalmente a têmpera dos elos antes da entrega.
 **Aparência:** Folino baixo de tronco compacto e ombros quadrados, pele cobre fosco cheia de cicatriz fina, barba curta grisalha e tenaz comprida apoiada no ombro esquerdo.
 **Raça:** Folino
@@ -1420,7 +1420,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Deixa a água esfriar direita antes de bater de novo. Pressa em oficina vira trinca invisível na primeira tempestade."
 
 ## FER-ORG-69 — Sabina Loureiro
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: A · papel: mestra de racionamento · ilha: Forte do Salitre Ardente · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: A · papel: mestra de racionamento · ilha: Forte do Salitre Ardente · coleção: FERRO_PERSONAGENS`
 **Papel:** Pesa barricas de carne seca, vinagre e salitre nos galpões quentes do forte e enfrenta sargento que tenta retirar estoque sem recibo assinado.
 **Aparência:** Folina de peito largo e pescoço curto, pele cinza quente, olhos castanhos estreitos, caderno amarrado ao pulso e molho grande de chaves no cinto.
 **Raça:** Folino
@@ -1434,7 +1434,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Salitre molhado não serve nem pra fogueira. Separa os sacos debaixo da lona seca antes que a chuva feche."
 
 ## FER-ORG-70 — Oskar Leitão
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: B · papel: cavaleiro de ponte · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: B · papel: cavaleiro de ponte · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS`
 **Papel:** Vigia o pedágio da ala alta e testa o equilíbrio de montaria dos recrutas antes de liberá-los para escoltas na neve.
 **Aparência:** Alveno alto de ossos secos, pele pálida como cal molhada, bigode cinza fino, tabardo azul escuro gasto e lança de treinamento apoiada na greva.
 **Raça:** Alveno
@@ -1448,7 +1448,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Se a neve encobrir as marcas do parapeito, para o trote. Queda daqui de cima não dá segunda chance."
 
 ## FER-ORG-71 — Dagmar Coelho
-`original: sim · mar: West Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: C · papel: escrevente de cais · ilha: Baía do Abismo Gelada · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: C · papel: escrevente de cais · ilha: Baía do Abismo Gelada · coleção: FERRO_PERSONAGENS`
 **Papel:** Confere listas de tripulantes nos barcos que aportam no frio e denuncia capitães que tentam esconder desertor no fundo do porão.
 **Aparência:** Alvena alta e magra, pele neve velha, cabelo branco-areia preso em fita escura, casaco longo cinza e pena fina atrás da orelha direita.
 **Raça:** Alveno
@@ -1476,7 +1476,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "O chão molhado entrega quem anda de bota pesada. Se quiser passar quieto, amarra pano na sola primeiro."
 
 ## FER-ORG-73 — Jamila Maalouf
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Dunano · rank: A · papel: mestra de especiaria · ilha: Cais do Coral Branco · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Dunano · rank: A · papel: mestra de especiaria · ilha: Cais do Coral Branco · coleção: FERRO_PERSONAGENS`
 **Papel:** Armazena cravo, sal fino e ervas secas em baús vedados de cedro e impede que a umidade do canal estrague cargas inteiras de troca.
 **Aparência:** Dunana fibrosa de porte reto, pele cor de tijolo gasto, olhos âmbar serenos, lenço terracota cobrindo os ombros e chave curta pendurada no colar de couro.
 **Raça:** Dunano
@@ -1490,7 +1490,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Moeda brilhando demais no sol às vezes esconde cobre por baixo. Deixa eu morder o canto antes de passar o recibo."
 
 ## FER-ORG-74 — Beto Camargo
-`original: sim · mar: East Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: D · papel: calafate de bote · ilha: Enseada da Bruma Serena · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: D · papel: calafate de bote · ilha: Enseada da Bruma Serena · coleção: FERRO_PERSONAGENS`
 **Papel:** Veda frestas de casco miúdo com estopa e breu quente, brigando com pescadores que deixam o fundo raspar no cascalho na maré baixa.
 **Aparência:** Musguino miúdo de dedos compridos e pés largos, pele oliva apagado, cabelo escuro fino, camisa cinza arregaçada e espátula de madeira no bolso da calça.
 **Raça:** Musguino
@@ -1518,7 +1518,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Deixa a fogueira fora da raiz antiga. Se o fogo pegar por baixo do musgo, queima uma semana sem fumaça."
 
 ## FER-ORG-76 — Bento Salgado
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: S · papel: guarda de portão · ilha: Cidadela da Fenda Rubra · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: S · papel: guarda de portão · ilha: Cidadela da Fenda Rubra · coleção: FERRO_PERSONAGENS`
 **Papel:** Confere as chapas consagradas de quem entra na muralha exterior e segura sozinho o portão de madeira quando a ventania da fenda bate forte.
 **Aparência:** Cornado largo e denso, pele grafite fosco, dois cornos curtos e rombudos marcados de raspões, peitoral de ferro escuro fosco e lança de ponta larga salgada.
 **Raça:** Cornado
@@ -1532,7 +1532,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "A corrente da fenda rangeu mais cedo hoje. Ninguém solta o escudo pra coçar o nariz durante este turno."
 
 ## FER-ORG-77 — Nélia Macedo
-`original: sim · mar: South Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: B · papel: quebra-pedra · ilha: Garganta do Penedo Cinzenta · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: B · papel: quebra-pedra · ilha: Garganta do Penedo Cinzenta · coleção: FERRO_PERSONAGENS`
 **Papel:** Abre blocos de basalto para consertar quebra-mar e discute com mestres de obra que tentam pagar meio turno por pedra lascada inteira.
 **Aparência:** Cornada compacta de ombros largos, pele ardósia molhada, olhos escuros com íris fina cor de latão velho e marreta curta presa às costas por couro.
 **Raça:** Cornado
@@ -1546,7 +1546,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Cobra pelo peso real na carroça, não pelo chute do capataz. Meu ombro conhece cada quilo que saiu daquela vala."
 
 ## FER-ORG-78 — Dinis Magalhães
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: D · papel: estalajadeiro de doca · ilha: Fondeadouro da Maré Branco · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: D · papel: estalajadeiro de doca · ilha: Fondeadouro da Maré Branco · coleção: FERRO_PERSONAGENS`
 **Papel:** Aluga beliche seco e guarda baú com tranca dupla para marinheiros de passagem, encerrando qualquer briga no salão antes que quebrem mesa.
 **Aparência:** Humano de meia-idade de estatura média, barba castanha falhada, mãos calejadas de carregar barril e avental de pano escuro sobre camisa branca.
 **Raça:** Humano das Fortalezas
@@ -1560,7 +1560,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Cama seca custa caro porque aqui o vento molha até parede de pedra. Paga na entrada e apaga a vela."
 
 ## FER-ORG-79 — Eulália Pinho
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: B · papel: enfermeira de navio · ilha: Rocha da Maré Vibrante · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: B · papel: enfermeira de navio · ilha: Rocha da Maré Vibrante · coleção: FERRO_PERSONAGENS`
 **Papel:** Faz sutura em convés sacudido e separa feridos de febre na coberta seca, impedindo capitão apressado de mandar homem costurado puxar cabo.
 **Aparência:** Humana firme de pele morena clara, cabelo preto em coque baixo com grampo de lata, avental limpo dobrado no cinto e maleta de madeira escura encerada.
 **Raça:** Humano das Fortalezas
@@ -1574,7 +1574,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Esse homem não puxa remo até passar a febre. Se você perder dois dias no mar, ainda sai mais barato que perder um braço."
 
 ## FER-ORG-80 — Ubaldo Barros
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: B · papel: armador de carroça · ilha: Cais da Calmaria Distante · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: B · papel: armador de carroça · ilha: Cais da Calmaria Distante · coleção: FERRO_PERSONAGENS`
 **Papel:** Monta eixos de carvalho e aros de ferro quente para caravanas pesadas e trava pagamento quando mercador manda madeira rachada escondida na pilha.
 **Aparência:** Folino largo de pescoço curto, pele cobre fosco, antebraços grossos com cicatriz de fagulha e avental pesado preso com rebite de latão.
 **Raça:** Folino
@@ -1588,7 +1588,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Não pinto rachadura pra esconder defeito. Leva a peça honesta ou procura outro teto pra enganar cliente."
 
 ## FER-ORG-81 — Amália Valadares
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: C · papel: curtidora de couro · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: C · papel: curtidora de couro · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
 **Papel:** Amolece peles grossas de boi em tinas de tanino atrás da muralha e recusa entregar peça mal seca para capitão com pressa de embarque.
 **Aparência:** Humana forte de pele clara avermelhada do frio, cabelo castanho em coque solto, avental grosso de pano encerado e raspador curvo na mão esquerda.
 **Raça:** Humano das Fortalezas
@@ -1602,7 +1602,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "O preço subiu porque o sal do sul atrasou outra semana. Quem reclama pode esfregar a pele com as próprias unhas."
 
 ## FER-ORG-82 — Heitor Ramos
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: A · papel: almoxarife de lanças · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: A · papel: almoxarife de lanças · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
 **Papel:** Cataloga cabos de freixo, pontas salgadas e braçadeiras nos galpões do cais militar, travando discussões diárias com escudeiros que extraviam ferramenta.
 **Aparência:** Humano magro de ombros curtidos, barba preta salpicada de branco, colete de couro cinza e trena de barbante enfiada atrás da orelha.
 **Raça:** Humano das Fortalezas
@@ -1616,7 +1616,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Escudeiro sem recibo não leva nem prego da minha porta. Vai pedir pro sargento assinar se quiser sair antes do jantar."
 
 ## FER-ORG-83 — Greta Silveira
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: C · papel: mestra de carroça · ilha: Baía das Espadas Enterradas · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: C · papel: mestra de carroça · ilha: Baía das Espadas Enterradas · coleção: FERRO_PERSONAGENS`
 **Papel:** Puxa carregamentos de barra fundida entre o morro e a rampa do cais e expulsa curiosos que estacionam charrete na curva escorregadia.
 **Aparência:** Folina compacta de pescoço curto e braços grossos, pele cinza quente, cabelo ruivo-escuro em trança dupla e botas ferradas até a canela.
 **Raça:** Folino
@@ -1630,7 +1630,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Dois cavalos cansados não puxam esse lastro até o topo. Arruma terceira parelha ou descarrega metade aqui mesmo."
 
 ## FER-ORG-84 — Egon Brandão
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: S · papel: fiscal de selos · ilha: Torre da Convicção · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: S · papel: fiscal de selos · ilha: Torre da Convicção · coleção: FERRO_PERSONAGENS`
 **Papel:** Carimba licenças de enterro e de passagem nas portas altas da torre e recolhe cartas sem remetente antes que cheguem ao andar superior.
 **Aparência:** Alveno esguio de pele cal molhada, cabelo branco-areia puxado para trás, óculos estreitos de ferro e capa cinza abotoada até o pescoço.
 **Raça:** Alveno
@@ -1644,7 +1644,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Pergunta demais sobre quem dorme nos porões costuma atrasar alvará de saída. Mostra a carta ou dá meia-volta."
 
 ## FER-ORG-85 — Ingrid Salles
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: C · papel: tecelã de lona · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: C · papel: tecelã de lona · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
 **Papel:** Costura velas grossas e mantas de barraca para resistir ao vento de serra e recusa tecido ralo trazido por contrabandistas do litoral.
 **Aparência:** Alvena alta de olhos azulados sob pálpebras espessas, cabelo cinza claro preso com pano branco, dedal de latão gasto e agulha larga no peito.
 **Raça:** Alveno
@@ -1672,7 +1672,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Fecha a guarda e respira pelo nariz. Quem abre a boca pra gritar engole sal antes do golpe chegar."
 
 ## FER-ORG-87 — Soraya Nassar
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Dunano · rank: A · papel: navegadora de baixio · ilha: Cais do Coral Branco · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Dunano · rank: A · papel: navegadora de baixio · ilha: Cais do Coral Branco · coleção: FERRO_PERSONAGENS`
 **Papel:** Mapeia canais rasos que mudam depois de cada ventania e vende cartas de maré feitas à mão para escoltas e comerciantes de sal.
 **Aparência:** Dunana esguia de pele tijolo gasto, olhos castanho-escuros protegidos por cílios duplos espessos, turbante azul desbotado e compasso de latão no cinto.
 **Raça:** Dunano
@@ -1686,7 +1686,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "A água ficou cor de chá antes da curva: é lama subindo. Tira velocidade ou encalha até a noite virar."
 
 ## FER-ORG-88 — Nilo Medeiros
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: D · papel: pescador de riacho · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: D · papel: pescador de riacho · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS`
 **Papel:** Arma covos de junco nos remansos gelados e abastece o abrigo da vila com peixe miúdo defumado quando a estrada fecha na neve.
 **Aparência:** Musguino enxuto e leve para andar em barro fofo, pele oliva apagado, cabelo escuro fino cheirando a pinho molhado e cesto de vime preso nas costas.
 **Raça:** Musguino
@@ -1700,7 +1700,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Guarda as botas longe do fogo, senão a sola racha. Amanhã o barro da trilha tá pior."
 
 ## FER-ORG-89 — Odete Soares
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: A · papel: pintora de giz · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: A · papel: pintora de giz · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
 **Papel:** Refaz círculos de giz branco em torno das casas da clareira depois de cada temporal e expulsa curiosos que riscam a linha com bota suja.
 **Aparência:** Musguina baixa de orelhas em bico discreto, pele cortiça clara, dedos compridos cobertos de pó branco e avental de brim cheio de bastões de giz.
 **Raça:** Musguino
@@ -1714,7 +1714,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Giz bom não esfarela no dedo. Paga direito na balsa ou compra cal comum e fica com o risco fraco."
 
 ## FER-ORG-90 — Fábio Neves
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: C · papel: lenhador de serra · ilha: Rocha da Mina do Velho Ferro · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: C · papel: lenhador de serra · ilha: Rocha da Mina do Velho Ferro · coleção: FERRO_PERSONAGENS`
 **Papel:** Derruba toras de pinheiro duro para escorar os túneis baixos e barra comprador de carvão que quer madeira verde pelo preço da curada.
 **Aparência:** Cornado largo e denso, pele grafite fosco riscada de resina, dois cornos curtos voltados para trás e machado curto preso ao ombro por correia.
 **Raça:** Cornado
@@ -1742,7 +1742,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "O sebo acabou na segunda volta do tambor. Sem graxa limpa, o cabo come o dente até o pôr do sol."
 
 ## FER-ORG-92 — Leandro Paiva
-`original: sim · mar: West Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: D · papel: ferrador de mula · ilha: Cais do Crepúsculo Ardente · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: D · papel: ferrador de mula · ilha: Cais do Crepúsculo Ardente · coleção: FERRO_PERSONAGENS`
 **Papel:** Troca ferraduras tortas de mulas de carga e solda correntes curtas para o entreposto, cobrando dobra quando o animal chega manco da serra.
 **Aparência:** Humano enxuto de mãos calejadas, pele curtida e suja de cinza, cabelo preto curto e avental de couro queimado amarrado no joelho.
 **Raça:** Humano das Fortalezas
@@ -1756,7 +1756,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Não uso ferro velho de naufrágio em pata de bicho de carga. Traz barra limpa ou desiste da viagem."
 
 ## FER-ORG-93 — Sílvia Castelo
-`original: sim · mar: South Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: C · papel: escrevente de sal · ilha: Porto do Salitre Sagrado · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: C · papel: escrevente de sal · ilha: Porto do Salitre Sagrado · coleção: FERRO_PERSONAGENS`
 **Papel:** Anota o peso de cada barrica que entra na doca quente e barra cargas molhadas antes que apodreçam dentro dos armazéns de madeira.
 **Aparência:** Humana firme de pele morena, cabelo castanho em trança presa com barbante, camisa de linho cinza e livro de contas protegido por capa de couro.
 **Raça:** Humano das Fortalezas
@@ -1770,7 +1770,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Sal fino vale mais que conversa de capitão apressado. Pesa aqui na frente e leva seu recibo limpo."
 
 ## FER-ORG-94 — Lázaro Freitas
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: C · papel: sapador de ponte · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: C · papel: sapador de ponte · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS`
 **Papel:** Confere trincas nos arcos de pedra da passagem elevada e substitui cavilhas de ferro antes que o gelo rache os pilares no inverno.
 **Aparência:** Folino atarracado de peito fundo, pele cobre fosco, barba curta cinzenta e marreta pequena enfiada no cinturão grosso.
 **Raça:** Folino
@@ -1784,7 +1784,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Argamassa aplicada com vento frio racha antes da lua cheia. Traz lona quente ou espera o sol abrir."
 
 ## FER-ORG-95 — Berta Cardoso
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: B · papel: armeira de convés · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: B · papel: armeira de convés · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
 **Papel:** Ajusta cunhas de canhão pequeno e trincos de porta de porão nos navios atracados, cobrando taxa de urgência de tripulação que quebrou peça em briga.
 **Aparência:** Folina robusta de ombros quadrados, pele cinza quente, cabelo preto curto coberto por touca de algodão e caixa de ferramentas apoiada no quadril.
 **Raça:** Folino
@@ -1798,7 +1798,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Conserto rápido sai mais caro que revisão no porto. Escolhe se paga aqui ou no meio do mar."
 
 ## FER-ORG-96 — Arnaldo Furtado
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: A · papel: instrutor de fila · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: A · papel: instrutor de fila · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
 **Papel:** Alinha recrutas de neve sob vento cortante no pátio branco e corta a ração de carne de quem larga escudo caído na lama.
 **Aparência:** Alveno alto e seco, pele pálida como cal molhada, olhos azul-acinzentados sob pálpebras espessas e bastão de madeira escura no braço direito.
 **Raça:** Alveno
@@ -1812,7 +1812,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Perna bamba entrega cansaço pro inimigo. Corrige o passo ou vai limpar cinza da chaminé até recuperar fôlego."
 
 ## FER-ORG-97 — Olinda Moraes
-`original: sim · mar: East Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: D · papel: vigia de farol · ilha: Cais da Névoa Selvagem · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: D · papel: vigia de farol · ilha: Cais da Névoa Selvagem · coleção: FERRO_PERSONAGENS`
 **Papel:** Mantém o óleo do espelho alto aceso durante toda a neblina e vende lenha seca em feixes curtos para os barcos que aguardam vento bom.
 **Aparência:** Alvena esguia de pele neve velha, cabelo branco-areia amarrado sob gorro cinza, casaco longo abotoado e lanterna pequena de cobre presa ao pulso.
 **Raça:** Alveno
@@ -1854,7 +1854,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Espelho arranhado manda metade da luz pro mar. Limpa com algodão seco antes de subir no mirante."
 
 ## FER-ORG-100 — Damião Aguiar
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: B · papel: carpinteiro de remo · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: B · papel: carpinteiro de remo · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
 **Papel:** Entalha remos leves de pinho curado e pequenos lemes de balsa, impedindo marinheiros de carregar madeira úmida que empena no sal.
 **Aparência:** Musguino leve e atento, dedos compridos e pés largos, pele oliva apagado, cabelo escuro fino e plaina de ferro enfiada na faixa da cintura.
 **Raça:** Musguino
@@ -1868,7 +1868,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Não encosta a pá no cascalho duro pra desencalhar bote. Usa a vara de ponta ferrada que tá atrás do banco."
 
 ## FER-ORG-101 — Clarinda Couto
-`original: sim · mar: West Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: C · papel: erveira de cais · ilha: Pontal da Bruma Escarpado · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: C · papel: erveira de cais · ilha: Pontal da Bruma Escarpado · coleção: FERRO_PERSONAGENS`
 **Papel:** Prepara chás de cascalho de salgueiro e cataplasmas contra tosse úmida para marujos que aguardam carga no frio, recusando fiado de mercenário.
 **Aparência:** Musguina baixa de orelhas em bico discreto, pele cortiça clara, olhos escuros calmos e saco de pano cheio de folhas secas preso às costas.
 **Raça:** Musguino
@@ -1882,7 +1882,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Folha errada na fervura dá dor de barriga pra tripulação inteira. Deixa eu separar o maço direito."
 
 ## FER-ORG-102 — Humberto Reis
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: B · papel: carregador de carvão · ilha: Cabana da Forja Velha · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: B · papel: carregador de carvão · ilha: Cabana da Forja Velha · coleção: FERRO_PERSONAGENS`
 **Papel:** Sobe encostas íngremes com sacas duplas de carvão seco e mantém as lonas esticadas contra o sereno para a fornalha não apagar de madrugada.
 **Aparência:** Cornado denso de ombros largos e pescoço grosso, pele grafite fosco cheia de fuligem, dois cornos curtos e rombudos e cinto grosso de couro.
 **Raça:** Cornado
@@ -1896,7 +1896,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Se quiser ajudar na subida, segura o saco baixo perto do quadril. Carregar no ombro alto quebra coluna na pedra."
 
 ## FER-ORG-103 — Mirela Cunha
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: A · papel: guarda de muralha · ilha: Abismo da Convicção · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: A · papel: guarda de muralha · ilha: Abismo da Convicção · coleção: FERRO_PERSONAGENS`
 **Papel:** Vigia a rampa que desce à fenda e segura o escudo largo contra pedras soltas e rajadas de vento quente que sobem da borda.
 **Aparência:** Cornada alta de ombros firmes, pele ardósia molhada, olhos escuros com íris fina cor de latão velho e couraça escura presa por fivelas duplas.
 **Raça:** Cornado
@@ -1910,7 +1910,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Vento quente subindo da fenda cheira a briga antiga. Prepara o ferro salgado e fecha o elmo antes da hora."
 
 ## FER-ORG-104 — Severino Prado
-`original: sim · mar: South Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: C · papel: caldeireiro de porto · ilha: Costa do Tubarão Gelada · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: C · papel: caldeireiro de porto · ilha: Costa do Tubarão Gelada · coleção: FERRO_PERSONAGENS`
 **Papel:** Solda chapas grossas em guindastes e reforça portinholas de navios de carga que atravessam correntes frias do sul com casco gasto.
 **Aparência:** Cornado de tronco compacto e pescoço largo, pele grafite fosco, dois cornos curtos lascados nas pontas e avental grosso cheio de rebites de ferro.
 **Raça:** Cornado
@@ -1938,7 +1938,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Se o cabo começar a esquentar no ferro sem onda visível, larga tudo e sobe a escada correndo."
 
 ## FER-ORG-106 — Horácio Bastos
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: C · papel: sargento de estábulo · ilha: Campo das Cem Lanças · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: C · papel: sargento de estábulo · ilha: Campo das Cem Lanças · coleção: FERRO_PERSONAGENS`
 **Papel:** Comanda a troca de arreios e o trato dos cavalos de marcha na encosta seca e impede recrutas novatos de galopar animal suado contra o vento.
 **Aparência:** Humano atarracado de pele curtida e ombros firmes, cabelo castanho ralo, colete de couro grosso sobre camisa de lã e fivela pesada na mão.
 **Raça:** Humano das Fortalezas
@@ -1952,7 +1952,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Fivela frouxa derruba cavaleiro antes da primeira lança. Puxa esse furo direito ou sobe a pé."
 
 ## FER-ORG-107 — Noêmia Gandra
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: A · papel: escrivã de escolta · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: A · papel: escrivã de escolta · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
 **Papel:** Fecha as folhas de viagem dos navios mercantes que contratam lanças de escolta e segura a saída de carga que esqueceu de declarar óleo ou pólvora.
 **Aparência:** Humana esguia de pele morena clara, cabelo preto preso por pente de osso, casaco de lã azul-marinho e caixa de lacres de cera no braço esquerdo.
 **Raça:** Humano das Fortalezas
@@ -1966,7 +1966,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Escolta séria não sai com metade da carga sem seguro. Assina a linha ou contrata bote de feira."
 
 ## FER-ORG-108 — Baltazar Vieira
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: B · papel: fundidor de ponta · ilha: Rocha da Mina do Velho Ferro · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: B · papel: fundidor de ponta · ilha: Rocha da Mina do Velho Ferro · coleção: FERRO_PERSONAGENS`
 **Papel:** Molda pontas largas de lança e virotes curtos de ferro negro para as tropas de inverno e descarta lote que traz bolha de ar no metal.
 **Aparência:** Folino baixo de caixa torácica em barril, pele cobre fosco semeada de marcas de faísca, barba grossa preta e avental comprido manchado de graxa.
 **Raça:** Folino
@@ -1980,7 +1980,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Quer aço limpo pra semana que vem? Entrega o carvão seco antes de quinta ou entra no fim da fila."
 
 ## FER-ORG-109 — Sueli Abrantes
-`original: sim · mar: South Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: C · papel: mestra de tanoaria · ilha: Rocha do Falcão Antiga · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: C · papel: mestra de tanoaria · ilha: Rocha do Falcão Antiga · coleção: FERRO_PERSONAGENS`
 **Papel:** Monta barris de carvalho travados por aros de ferro para água doce e carne salgada, cobrando caro por conserto de tonel estourado no mar.
 **Aparência:** Folina robusta de ombros quadrados, pele cinza quente, cabelo grisalho curto e macete pesado de madeira preso no cinto largo.
 **Raça:** Folino
@@ -1994,7 +1994,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Não empilha tonel cheio de pé sobre tábua torta. Se rolar na tempestade, quebra perna de metade do convés."
 
 ## FER-ORG-110 — Nilsa Cavalcanti
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: C · papel: guarda de comboio · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: C · papel: guarda de comboio · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
 **Papel:** Escolta mulas de salitre e remédios entre a cidadela e o posto da serra e barra caroneiros sem salvo-conduto nas noites de neblina.
 **Aparência:** Alvena alta e enxuta, pele cal molhada, olhos azulados sob pálpebras espessas, capa cinza-escura presa por broche simples e lança curta no ombro.
 **Raça:** Alveno
@@ -2008,7 +2008,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Não levo desconhecido sem papel carimbado. A estrada tá estreita demais pra gente adivinhar quem é amigo."
 
 ## FER-ORG-111 — Gunter Lopes
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: A · papel: comandante de patrulha · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: A · papel: comandante de patrulha · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
 **Papel:** Lidera pequenas saídas de reconhecimento pela serra branca e encerra desentendimentos entre cavaleiros e auxiliares de cozinha sem gritar.
 **Aparência:** Alveno magro de ossos secos, pele neve velha, cabelo branco-areia curto e cota bem limpa sob tabardo escuro sem enfeite.
 **Raça:** Alveno
@@ -2022,7 +2022,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Rastro de cavalo ferrado na neve nova é aviso recente. Recua até o mirante e acende o sinal de fumaça."
 
 ## FER-ORG-112 — Elza Pederneiras
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: S · papel: leitora de cartas · ilha: Torre da Convicção · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: S · papel: leitora de cartas · ilha: Torre da Convicção · coleção: FERRO_PERSONAGENS`
 **Papel:** Confere registros antigos de impostos e quarentena no arquivo alto da torre e esconde avisos de surto de tosse quando oficiais mandam abafar.
 **Aparência:** Alvena esguia de postura ereta, pele pálida marcada por olheiras fundas, cabelo cinza claro em coque firme e lupa de latão presa em cordão de couro.
 **Raça:** Alveno
@@ -2050,7 +2050,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Quem dorme no turno da madrugada ganha água salgada na cara e limpeza de trincheira até mudar de ideia."
 
 ## FER-ORG-114 — Dalia Bishara
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Dunano · rank: B · papel: mercadora de óleo · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Dunano · rank: B · papel: mercadora de óleo · ilha: Porto de Vritannis · coleção: FERRO_PERSONAGENS`
 **Papel:** Vende óleo de lanterna, sebo e pimenta seca na rua do cais aberto e confronta marinheiros que trocam moeda boa por peso falso de chumbo.
 **Aparência:** Dunana fibrosa de ombros secos, pele cor de tijolo gasto, olhos âmbar claros sob lenço escuro e funil pequeno de cobre preso ao cinto.
 **Raça:** Dunano
@@ -2064,7 +2064,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Chumbo banhado a prata não paga meu frete. Troca isso agora ou deixa o galão cheio em cima do balcão."
 
 ## FER-ORG-115 — Cássio Nolasco
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: D · papel: limpador de chaminé · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: D · papel: limpador de chaminé · ilha: Cidadela de Windham · coleção: FERRO_PERSONAGENS`
 **Papel:** Sobe telhados úmidos para desentupir chaminés de quartel e fornalha e denuncia depósitos de lenha podre que ameaçam pegar fogo por baixo.
 **Aparência:** Musguino pequeno e ágil, pele oliva apagado suja de fuligem, orelhas curtas em bico discreto e escova de arame às costas.
 **Raça:** Musguino
@@ -2078,7 +2078,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Telha solta no beiral mata mais que faca de beco. Paga o conserto agora ou reza pra não ventar."
 
 ## FER-ORG-116 — Edite Torres
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: A · papel: guardiã de pomar · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: A · papel: guardiã de pomar · ilha: Ilha de Skellig (Clareira Clara) · coleção: FERRO_PERSONAGENS`
 **Papel:** Cuida dos pés de erva-amarga e castanheira na encosta baixa da clareira e espanta gaivotas e ladrões de fruta antes do amadurecimento.
 **Aparência:** Musguina ágil de pele cortiça clara, cabelo escuro fino com cheiro de pinho molhado, chapéu largo gasto e tesoura curva presa ao avental.
 **Raça:** Musguino
@@ -2106,7 +2106,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Aqui dentro não existe bravata que aguente duas respirações. Só ferro salgado, pé firme e paciência."
 
 ## FER-ORG-118 — Ivone Moura
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: B · papel: vigilante de mina · ilha: Plataforma do Ferro Consagrado · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Cornado · rank: B · papel: vigilante de mina · ilha: Plataforma do Ferro Consagrado · coleção: FERRO_PERSONAGENS`
 **Papel:** Confere as caixas que sobem da falésia e barra carregadores que tentam esconder lascas de minério puro no fundo dos baldes de água.
 **Aparência:** Cornada robusta de pescoço grosso, pele ardósia molhada, olhos escuros com íris fina cor de latão velho e vara de ferro curta encostada no quadril.
 **Raça:** Cornado
@@ -2120,7 +2120,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Corda molhada escorrega da luva mesmo de gente forte. Esfrega breu seco ou sai da borda do penhasco."
 
 ## FER-ORG-119 — Afonso Calheiros
-`original: sim · mar: East Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: E · papel: vendedor de pregos · ilha: Baía dos Corvos Perdida · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: E · papel: vendedor de pregos · ilha: Baía dos Corvos Perdida · coleção: FERRO_PERSONAGENS`
 **Papel:** Recolhe sucata de casco encalhado, endireita pregos tortos na bigorna baixa e vende para pescadores que não podem pagar ferro novo.
 **Aparência:** Humano magro de pele clara queimada, mãos calejadas de martelo pequeno, cabelo grisalho desalinhado e caixote de madeira pendurado por alça de couro.
 **Raça:** Humano das Fortalezas
@@ -2134,7 +2134,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "A maré trouxe ferro de barco partido ontem à noite. Se ajudar a carregar o saco, leva um punhado de graça."
 
 ## FER-ORG-120 — Telma Aranha
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: D · papel: lavadeira de tropa · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: D · papel: lavadeira de tropa · ilha: Castelo Doldrey da Ponte · coleção: FERRO_PERSONAGENS`
 **Papel:** Ferve mantos pesados e ataduras de campanha atrás da muralha sul e briga com oficiais que exigem pano branco em manhã de chuvisco.
 **Aparência:** Humana forte de braços curtidos, pele parda rosada, cabelo castanho em coque alto e cesta grande de vime apoiada na anca direita.
 **Raça:** Humano das Fortalezas
@@ -2148,7 +2148,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Quem manda pano com lama seca paga o dobro pelo sabão. Dá uma batida fora da porta antes de largar no cesto."
 
 ## FER-ORG-121 — Valério Saraiva
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: A · papel: mestre de guincho · ilha: Fondeadouro de Ferro Sagrado · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: A · papel: mestre de guincho · ilha: Fondeadouro de Ferro Sagrado · coleção: FERRO_PERSONAGENS`
 **Papel:** Opera o guincho de ferro fundido que ergue caixotes de bala e placas de blindagem, proibindo carga balançando sobre cabeça de marujo distraído.
 **Aparência:** Folino maciço de pescoço curto e braços grossos, pele cobre fosco, antebraços marcados de cabo e boné cinza engordurado na cabeça.
 **Raça:** Folino
@@ -2162,7 +2162,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Engrenagem limpa trabalha calada. Escutou estalo seco no dente? Para tudo e traz o óleo."
 
 ## FER-ORG-122 — Zélia Dantas
-`original: sim · mar: East Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: C · papel: assadora de peixe · ilha: Pontal dos Pescadores Selvagem · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: C · papel: assadora de peixe · ilha: Pontal dos Pescadores Selvagem · coleção: FERRO_PERSONAGENS`
 **Papel:** Defuma tiras grossas de peixe salgado em barris de zinco para tripulações em trânsito e não aceita troca por pano rasgado ou bebida azeda.
 **Aparência:** Folina de tronco largo e antebraços firmes, pele cinza quente, cabelo preto curto coberto por lenço branco e espeto de ferro na mão esquerda.
 **Raça:** Folino
@@ -2176,7 +2176,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Pão duro ou moeda boa, traz na mão. Promessa de capitão não acende brasa nem compra lenha."
 
 ## FER-ORG-123 — Sven Andrade
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: B · papel: escudeiro de estrada · ilha: Porto de Ferro Oculto · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: B · papel: escudeiro de estrada · ilha: Porto de Ferro Oculto · coleção: FERRO_PERSONAGENS`
 **Papel:** Vai de batedor à frente de comboios pesados na serra e fecha a retaguarda quando a neve encobre a vala lateral da trilha.
 **Aparência:** Alveno alto de ossos secos, pele pálida como cal molhada, cabelo branco-areia curto e capa de lã escura presa sobre cota leve e lança comprida.
 **Raça:** Alveno
@@ -2190,7 +2190,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Batedor que volta correndo sem olhar atrás só espalha pânico. Para, conta quantos cavalos e depois fala."
 
 ## FER-ORG-124 — Mônica Viana
-`original: sim · mar: West Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: B · papel: fiscal de vela · ilha: Cais das Estrelas Bravo · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Alveno · rank: B · papel: fiscal de vela · ilha: Cais das Estrelas Bravo · coleção: FERRO_PERSONAGENS`
 **Papel:** Confere lonas de carga e estado de cordame em embarcações recém-chegadas, impedindo que barcos furados zarpem com passageiro inocente.
 **Aparência:** Alvena esguia de olhos azul-acinzentados sob pálpebras espessas, cabelo cinza claro preso atrás, casaco impermeável verde e trena de madeira dobrável.
 **Raça:** Alveno
@@ -2232,7 +2232,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Não acende tocha na praia aberta. Se tiver gente viva entre os destroços, ela mesma responde ao assobio baixo."
 
 ## FER-ORG-127 — Elias Bicalho
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: B · papel: guia de mata · ilha: Rocha da Maré Vibrante · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: B · papel: guia de mata · ilha: Rocha da Maré Vibrante · coleção: FERRO_PERSONAGENS`
 **Papel:** Abre trilhas rasas nas encostas escorregadias para tropas de busca e marca árvores seguras com entalhe duplo de faca contra neblina fechada.
 **Aparência:** Musguino magro de canelas secas e orelhas curtas em bico discreto, pele oliva apagado e facão pequeno com bainha de pano encerado.
 **Raça:** Musguino
@@ -2246,7 +2246,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Botas pesadas fazem lama até o joelho nessa descida. Pisa nas raízes expostas e guarda força pra volta."
 
 ## FER-ORG-128 — Quitéria Souza
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: D · papel: cuidadora de fogão · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Musguino · rank: D · papel: cuidadora de fogão · ilha: Vila Enoch da Colina · coleção: FERRO_PERSONAGENS`
 **Papel:** Mantém brasas acesas nos abrigos coletivos nas noites de geada forte e expulsa quem joga cascalho úmido dentro do fogão de barro.
 **Aparência:** Musguina baixa de pele cortiça clara, dedos compridos e ágeis, cabelo escuro fino em coque simples e avental cinza com bolsos de isca seca.
 **Raça:** Musguino
@@ -2260,7 +2260,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Fecha a porta inteira quando entrar. O frio que escapa da tua bota gasta meia hora de fogo."
 
 ## FER-ORG-129 — Norberto Dias
-`original: sim · mar: Grand Line · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: A · papel: veterano de lança · ilha: Cidadela da Fenda Rubra · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Humano · rank: A · papel: veterano de lança · ilha: Cidadela da Fenda Rubra · coleção: FERRO_PERSONAGENS`
 **Papel:** Orienta guardas novos nos postos externos da muralha sobre como manter lanterna acesa sem perder a linha de defesa quando o vento vira quente.
 **Aparência:** Humano maduro de ombros largos e curtidos, barba grisalha cheia, cicatriz velha no queixo, peitoral escuro arranhado e lança comprida de ponta salgada.
 **Raça:** Humano das Fortalezas
@@ -2274,7 +2274,7 @@ ID: a definir; 48 anos; Cozinheira de carne salgada; Baía das Espadas Enterrada
 - "Não corre atrás de sombra que recua sozinha. Se ela te puxou pro escuro, metade do turno já acabou mal."
 
 ## FER-ORG-130 — Leda Marques
-`original: sim · mar: North Blue · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: B · papel: revisora de elmos · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Fortalezas do Ferro Negro (Berserk) · raça: Folino · rank: B · papel: revisora de elmos · ilha: Fortaleza do Falcão de Gelo · coleção: FERRO_PERSONAGENS`
 **Papel:** Retira amassados de viseira, reforça forro de couro grosso e recusa liberar capacete com rebite mole antes das rondas externas da fortaleza.
 **Aparência:** Folina robusta de caixa torácica em barril, pele cinza quente marcada de cinza fina, cabelo castanho curto e martelo redondo encostado na bancada.
 **Raça:** Folino

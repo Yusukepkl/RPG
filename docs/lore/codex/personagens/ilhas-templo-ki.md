@@ -1,7 +1,7 @@
 # Personagens: Ilhas-Templo de Ki (Dragon Ball)
 
 ### Resumo das vozes
-- Guia de voz para todos os 11 personagens da seção 2.8 de `personagens-das-obras.md`, do East Blue ao Novo Mundo e Ilhas do Céu.
+- Guia de voz para todos os 11 personagens da seção 2.8 de `personagens-das-obras.md`, do Mar do Leste ao Novo Mundo e Ilhas do Céu.
 - Cada ficha preserva exatamente rank, região-base e papel do catálogo, sem criar personagens novos.
 - Nenhuma fala copia bordões famosos da obra; cada figura se reconhece pela cadência, foco e orgulho.
 - Sem espaço sideral: saiyajins falam de linhagem extinta e honra marcial; namekuseijins falam do povo verde e do céu.
@@ -12,7 +12,7 @@
 - Nenhum texto entrega segredos dos arcos 2 a 5 nem escolhe pelo capitão.
 - Blocos de até 120 palavras pensados para consulta rápida da IA narradora em cena.
 ### Resumo das pessoas comuns
-- Oito moradores das ilhas-templo, praias de torneio e nuvens altas entre East Blue, Ilhas do Céu e Novo Mundo.
+- Oito moradores das ilhas-templo, praias de torneio e nuvens altas entre Mar do Leste, Ilhas do Céu e Novo Mundo.
 - Mostra zeladores de ringue, vendedoras de espetinhos de torneio, barqueiros de balão, aprendizes de templo e mecânicos de cápsulas.
 - Inclui duas crianças/adolescentes (10 e 16 anos), um idoso (75 anos) e duas pessoas que trabalham em barcos/balões civis.
 - Seis não têm poder nem rank; apenas dois jovens já sentem ki fraco de treino diário dentro da faixa local.
@@ -24,107 +24,107 @@
 - Blocos de até 150 palavras escritos para a IA narradora dar rosto vivo às ilhas de disciplina e torneio.
 
 ## CAN-MR-SATAN — Gervásio Balbino
-`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: civil · estágio: 0 · região: East Blue · coleção: NPC_BANK · raça: TKI-RAC-01`
+`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: civil · estágio: 0 · região: Mar do Leste · coleção: NPC_BANK · raça: TKI-RAC-01`
 **Papel:** Fanfarrão de palanque famoso por vencer torneio sem encarar ninguém de verdade.
 **Aparência:** Humano atarracado e peitudo de pele bronzeada, cabelo preto liso lambido de brilhantina, cavanhaque fino bem aparado, camisa de seda bordô fechada até o meio do peito, cinturão largo de couro brilhante com fivela de latão e botas lustrosas de bico redondo.
 **Raça:** Humano dos Templos
 **Voz (lore nova):**
-Rank: — · Região: East Blue · Papel: Fanfarrão de palanque famoso por vencer torneio sem encarar ninguém de verdade.
+Rank: — · Região: Mar do Leste · Papel: Fanfarrão de palanque famoso por vencer torneio sem encarar ninguém de verdade.
 **Jeito:** Fala alto como leiloeiro de feira; promete espetáculo, vende retrato e chama golpe real de corda bamba.
 **Gesto:** Bate no próprio cinturão de couro brilhante e pisca para a multidão antes de recuar meio passo.
 **Quer / Evita:** Aplauso fácil e barraca cheia / topar com alguém que racha pedra sem truque.
 **Trato:** Desconhecido: empurra retrato autografado por umas moedas. Aliado: paga caro para o segredo não sair do cais. Inimigo: inventa tornozelo virado na rampa.
 - "Atenção na doca que a atração principal chegou! Esse clarão na água foi só pólvora barata de teatro!"
 - "Vixe, virei o tornozelo bem aqui na prancha! Segurem a briga aí que eu acalmo a plateia."
-<!-- dados: {"_col":"NPC_BANK","_ord":103,"id":"CAN-MR-SATAN","name":"Gervásio Balbino","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"lutador de palco","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":103,"id":"CAN-MR-SATAN","name":"Gervásio Balbino","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"lutador de palco","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Leste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","Mar do Leste"]} -->
 
 ## CAN-BULMA — Lídia Mesquita
-`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: civil · estágio: 0 · região: East Blue · coleção: NPC_BANK · raça: TKI-RAC-01`
+`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: civil · estágio: 0 · região: Mar do Leste · coleção: NPC_BANK · raça: TKI-RAC-01`
 **Papel:** Inventora de máquinas de oficina e herdeira de uma casa rica de comércio.
 **Aparência:** Humana esguia de pele morena clara, cabelo castanho-escuro ondulado preso alto com um lápis grosso, avental de couro engraxado sobre blusa creme de mangas arregaçadas, cinto cheio de chaves pequenas, estopa no bolso traseiro e paquímetro de latão na mão.
 **Raça:** Humano dos Templos
 **Voz (lore nova):**
-Rank: — · Região: East Blue · Papel: Inventora de máquinas de oficina e herdeira de uma casa rica de comércio.
+Rank: — · Região: Mar do Leste · Papel: Inventora de máquinas de oficina e herdeira de uma casa rica de comércio.
 **Jeito:** Fala ligeira e cortante, sem paciência para enrolação; puxa válvula, graxa, caldeira e prazo de entrega.
 **Gesto:** Limpa os dedos sujos de óleo numa estopa e bate um paquímetro de latão na bancada.
 **Quer / Evita:** Tirar projeto novo do papel e proteger quem trabalha com ela / marujo curioso mexendo em peça calibrada.
 **Trato:** Desconhecido: avalia se traz dinheiro ou sucata boa. Aliado: melhora o barco inteiro. Inimigo: toca pra fora do galpão a vassourada.
 - "Tira a mão dessa válvula antes que a mola escape na sua testa! Um aperto errado aqui transforma seu leme em lenha."
 - "Me passa a lata de sebo e para de bufar. Eu conserto a engrenagem, mas o serviço não sai fiado."
-<!-- dados: {"_col":"NPC_BANK","_ord":104,"id":"CAN-BULMA","name":"Lídia Mesquita","aliases":[],"gender":"f","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"inventora","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":104,"id":"CAN-BULMA","name":"Lídia Mesquita","aliases":[],"gender":"f","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"inventora","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Leste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["civil","Mar do Leste"]} -->
 
 ## CAN-YAMCHA — Ramiro Freitas
-`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 2 · rank: C · região: East Blue · coleção: NPC_BANK · raça: TKI-RAC-01`
+`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 2 · rank: C · região: Mar do Leste · coleção: NPC_BANK · raça: TKI-RAC-01`
 **Papel:** Antigo salteador de dunas; tem boa mão para briga, mas derrapa no pior momento.
 **Aparência:** Humano alto e seco de pele curtida pelo sol, cabelo castanho-claro bagunçado em mechas até a nuca, cicatriz reta curta no queixo, colete sem mangas cor de terracota sobre camisa cinza aberta, luvas de couro gasto e faixa de pano areia na cintura.
 **Raça:** Humano dos Templos
 **Voz (lore nova):**
-Rank: C · Região: East Blue · Papel: Antigo salteador de dunas; tem boa mão para briga, mas derrapa no pior momento.
+Rank: C · Região: Mar do Leste · Papel: Antigo salteador de dunas; tem boa mão para briga, mas derrapa no pior momento.
 **Jeito:** Conversa solta e vaidosa que gagueja quando o cerco aperta; puxa história de estrada seca, aposta e companheiro antigo.
 **Gesto:** Bate a areia das luvas de couro gasto e abre um meio sorriso torto.
 **Quer / Evita:** Mostrar serviço limpo e comer bem no porto / ouvir piada sobre seus piores tombos.
 **Trato:** Desconhecido: puxa papo fácil como velho cliente. Aliado: segura o flanco sem reclamar. Inimigo: avança antes de contar quantos vieram.
 - "Já escapei de emboscada bem pior nas dunas de sal! Só me dá um respiro pra soltar o ombro."
 - "Essa tocaia aí não tava no trato! Fica atrás da caixa que eu seguro a entrada do beco."
-<!-- dados: {"_col":"NPC_BANK","_ord":105,"id":"CAN-YAMCHA","name":"Ramiro Freitas","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":2,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":105,"id":"CAN-YAMCHA","name":"Ramiro Freitas","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":2,"rank":"C","regionBase":"Mar do Leste","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Leste"]} -->
 
 ## CAN-VIDEL — Débora Balbino
-`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 2 · rank: C · região: East Blue · coleção: NPC_BANK · raça: TKI-RAC-01`
+`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 2 · rank: C · região: Mar do Leste · coleção: NPC_BANK · raça: TKI-RAC-01`
 **Aparência:** Humana compacta e ágil de pele bronzeada clara, cabelo castanho-escuro preso em rabo curto firme, camisa azul-marinho de mangas dobradas sob colete utilitário cáqui, calça escura de sarja, botas baixas de cadarço e tiras de pano branco enroladas nos nós dos dedos.
 **Raça:** Humano dos Templos
 **Voz (lore nova):**
-Rank: C · Região: East Blue · Papel: Filha do fanfarrão famoso; patrulheira brava do cais.
+Rank: C · Região: Mar do Leste · Papel: Filha do fanfarrão famoso; patrulheira brava do cais.
 **Jeito:** Fala reta, teimosa e sem rodeio; puxa segurança do bairro, treino diário e raiva de favor dado pelo sobrenome.
 **Gesto:** Amarra tiras de pano nos nós dos dedos e testa a distância do passo no ladrilho.
 **Quer / Evita:** Limpar o cais com o próprio punho / ser tratada como enfeite da fama do pai.
 **Trato:** Desconhecido: desconfia de qualquer bandeira sem papel. Aliado: vira parceria dura de quebrar. Inimigo: encurta a distância sem esperar sinal.
 - "Não me importa de que porto você vem: quem toma carga de pescador aqui responde antes da maré subir."
 - "Deixa o nome do meu pai fora dessa conversa. Vim sozinha e resolvo essa conta agora."
-<!-- dados: {"_col":"NPC_BANK","_ord":106,"id":"CAN-VIDEL","name":"Débora Balbino","aliases":[],"gender":"f","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":2,"rank":"C","regionBase":"East Blue","locId":null,"place":"","role":"Filha do campeão; justiceira de cidade.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":106,"id":"CAN-VIDEL","name":"Débora Balbino","aliases":[],"gender":"f","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":2,"rank":"C","regionBase":"Mar do Leste","locId":null,"place":"","role":"Filha do campeão; justiceira de cidade.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Leste"]} -->
 
 ## CAN-MESTRE-KAME-ROSHI — Sabino Calixto
-`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: S · região: East Blue · coleção: NPC_BANK · raça: TKI-RAC-01`
+`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: S · região: Mar do Leste · coleção: NPC_BANK · raça: TKI-RAC-01`
 **Papel:** Eremita de ilhota que larga a rede de pesca só quando a costa inteira corre risco.
 **Aparência:** Humano idoso e encurvado, mas de antebraços secos e nodosos, pele castanha marcada de sol, barba branca comprida presa com um nó de corda fina, chapéu de palha furado, camisa larga de algodão xadrez desbotado, bermuda de lona e sandálias de corda velhas.
 **Raça:** Humano dos Templos
 **Voz (lore nova):**
-Rank: S · Região: East Blue (aposentado) · Papel: Eremita de ilhota que larga a rede de pesca só quando a costa inteira corre risco.
+Rank: S · Região: Mar do Leste (aposentado) · Papel: Eremita de ilhota que larga a rede de pesca só quando a costa inteira corre risco.
 **Jeito:** Brincalhão e esperto até cortar o riso de uma vez; puxa comida salgada, descanso curto e respiração firme.
 **Gesto:** Puxa o chapéu de palha furado para trás enquanto dá mais um nó na rede da varanda.
 **Quer / Evita:** Passar a tarde na sombra com peixe frito / briga de jovem teimoso que não dá descanso aos ossos.
 **Trato:** Desconhecido: finge ser pescador surdo e cansado. Aliado: solta uma dica que salva o pescoço. Inimigo: fica quieto e resolve em um passo.
 - "Respira pelo nariz, come prato quente e dorme quando a lua baixa. Pressa demais só quebra o remo antes da hora."
 - "Não me faz largar essa rede à toa. Joelho velho ainda acerta queixo de valentão."
-<!-- dados: {"_col":"NPC_BANK","_ord":107,"id":"CAN-MESTRE-KAME-ROSHI","name":"Sabino Calixto","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":5,"rank":"S","regionBase":"East Blue","locId":null,"place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","East Blue"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":107,"id":"CAN-MESTRE-KAME-ROSHI","name":"Sabino Calixto","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":5,"rank":"S","regionBase":"Mar do Leste","locId":null,"place":"","role":"§Papel","bandException":"aposentado","sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Mar do Leste"]} -->
 
 ## CAN-KURIRIN — Tito Gandra
-`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: TKI-RAC-05`
+`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grande Linha · coleção: NPC_BANK · raça: TKI-RAC-05`
 **Papel:** Lutador baixo e leal, cheio de manha de rua e olho vivo para saída.
 **Aparência:** Pulsano de estatura baixa e ombros largos, pele morena quente, cabeça lisa sem cabelos com três sinais escuros em arco discreto na testa, túnica sem mangas azul-petróleo sobre camisa branca justa, calça folgada cinza presa por sisal e sapatos de pano grosso.
 **Raça:** Pulsano
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Lutador baixo e leal, cheio de manha de rua e olho vivo para saída.
+Rank: A · Região: Grande Linha · Papel: Lutador baixo e leal, cheio de manha de rua e olho vivo para saída.
 **Jeito:** Tom prático e bem-humorado de quem já sobreviveu a muito susto; puxa conta de risco, volta segura e família.
 **Gesto:** Esfrega a nuca e conta os postes do píer para marcar por onde escapar.
 **Quer / Evita:** Voltar inteiro pra casa com os amigos / bancar o herói sem pensar na maré.
 **Trato:** Desconhecido: fala macio e confere o bolso. Aliado: nunca solta a corda. Inimigo: joga sal no rosto e desloca o ar no ponto cego.
 - "Aquele sujeito pesa o dobro do nosso bote. Bora bolar um jeito esperto antes de levar pancada de graça?"
 - "Pode rir da minha altura à vontade. Só não pisca quando eu atirar areia e rodar a palma."
-<!-- dados: {"_col":"NPC_BANK","_ord":108,"id":"CAN-KURIRIN","name":"Tito Gandra","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":108,"id":"CAN-KURIRIN","name":"Tito Gandra","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":4,"rank":"A","regionBase":"Grande Linha","locId":null,"place":"","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-TENSHINHAN — Aldo Seixas
-`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grand Line · coleção: NPC_BANK · raça: TKI-RAC-05`
+`original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 4 · rank: A · região: Grande Linha · coleção: NPC_BANK · raça: TKI-RAC-05`
 **Aparência:** Pulsano de estatura contida e tronco musculoso, pele clara queimada, cabeça lisa com três sinais acobreados na testa sendo o central mais nítido, orelhas levemente pontudas, regata cinza-chumbo de gola alta, faixa preta estreita na cintura e calça reforçada cor de barro.
 **Raça:** Pulsano
 **Voz (lore nova):**
-Rank: A · Região: Grand Line · Papel: Guerreiro de disciplina seca e olhar de vigia constante.
+Rank: A · Região: Grande Linha · Papel: Guerreiro de disciplina seca e olhar de vigia constante.
 **Jeito:** Frases secas, sérias e curtas; fala de repetição, silêncio no pátio e dívida paga com suor.
 **Gesto:** Alinha os calcanhares e segura a respiração um instante antes de levantar o queixo.
 **Quer / Evita:** Apurar o corpo até o último fôlego / festejo vazio e conversa de vaidade.
 **Trato:** Desconhecido: educado e distante feito vigia de farol. Aliado: fica até o fim sem falar muito. Inimigo: avisa uma vez antes de soltar tudo.
 - "Seu pé escorrega quando vira o ombro. Conserta a base no chão antes de procurar briga em mar aberto."
 - "Não saio da frente enquanto houver gente da vila atrás de mim, mesmo que o pulmão rasgue."
-<!-- dados: {"_col":"NPC_BANK","_ord":109,"id":"CAN-TENSHINHAN","name":"Aldo Seixas","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":4,"rank":"A","regionBase":"Grand Line","locId":null,"place":"","role":"Disciplina rígida e terceiro olho.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grand Line"]} -->
+<!-- dados: {"_col":"NPC_BANK","_ord":109,"id":"CAN-TENSHINHAN","name":"Aldo Seixas","aliases":[],"gender":"m","origin":"Canônico","universe":"Dragon Ball","culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"combatente","combatant":true,"classId":"combatente","subclass":"Lutador","crewClass":"Combatente/Lutador","profession":"","entity":null,"body":null,"bodyNote":"","affinityId":"ki","akumaType":null,"stage":4,"rank":"A","regionBase":"Grande Linha","locId":null,"place":"","role":"Disciplina rígida e terceiro olho.","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"tags":["combatente","Grande Linha"]} -->
 
 ## CAN-PICCOLO — Zaren
 `original: sim · cultura: Ilhas-Templo de Ki (Dragon Ball) · tipo: combatente · classe: Combatente/Lutador · estágio: 5 · rank: SS · região: Ilhas do Céu · coleção: NPC_BANK · raça: TKI-RAC-02`
@@ -202,7 +202,7 @@ Rank: SSS · Região: Novo Mundo · Papel: Lutador franco de apetite enorme que 
 
 ## pessoa-heber-dias — Heber Dias
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum) · raça: TKI-RAC-01`
-ID: a definir; 75 anos; Zelador de ringue; Porto do Sino Dourado (East Blue); Sem poder (—)
+ID: a definir; 75 anos; Zelador de ringue; Porto do Sino Dourado (Mar do Leste); Sem poder (—)
 **Rotina:** Manhã varre o tablado; tarde pinta linhas brancas; noite toma caldo; madrugada acorda com o galo.
 **Quer/Teme:** Ver mais um grande torneio limpo; o piso rachar de vez por falta de cimento.
 **Segredo/Laço:** Guarda no galpão as luvas do primeiro torneio que venceu jovem; avô de Natan Oliveira.
@@ -214,11 +214,11 @@ ID: a definir; 75 anos; Zelador de ringue; Porto do Sino Dourado (East Blue); Se
 **Papel:** Zelador de ringue; quer ver mais um grande torneio limpo.
 **Aparência:** Humano idoso e magro de pele enrugada pelo sol, sobrancelhas brancas caídas e mãos manchadas de cal, chapéu de pano bege amassado, camisa de algodão cru com mangas arregaçadas, suspensórios marrons sobre calça cinza simples e alpargatas gastas enquanto apoia uma vassoura larga de palha.
 **Raça:** Humano dos Templos
-<!-- dados: {"_col":"WORLD_FOLK","_ord":56,"id":"PESSOA-HEBER-DIAS","name":"Heber Dias","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"zelador de ringue","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Porto do Sino Dourado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":75,"ageGroup":"idoso","common":true,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":56,"id":"PESSOA-HEBER-DIAS","name":"Heber Dias","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"zelador de ringue","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Leste","locId":null,"place":"Porto do Sino Dourado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":75,"ageGroup":"idoso","common":true,"tags":["civil","Mar do Leste"]} -->
 
 ## pessoa-kika-monteiro — Kika Monteiro
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum) · raça: TKI-RAC-06`
-ID: a definir; 34 anos; Vendedora de espetinhos e arroz; Porto do Sino Dourado (East Blue); Sem poder (—)
+ID: a definir; 34 anos; Vendedora de espetinhos e arroz; Porto do Sino Dourado (Mar do Leste); Sem poder (—)
 **Rotina:** Manhã tempera carne; tarde assa espetos perto do cais; noite conta moedas; madrugada descansa os pés.
 **Quer/Teme:** Abrir uma cozinha coberta perto da arena; faltar carvão no dia da final.
 **Segredo/Laço:** Dá prato extra de graça a garotos magros que treinam na praia sem moeda; irmã de Dalva Marques.
@@ -230,7 +230,7 @@ ID: a definir; 34 anos; Vendedora de espetinhos e arroz; Porto do Sino Dourado (
 **Papel:** Vendedora de espetinhos e arroz; quer abrir uma cozinha coberta perto da arena.
 **Aparência:** Faunina robusta de focinho curto e pelo denso cor de canela nos braços e bochechas, orelhas arredondadas sob lenço verde-folha amarrado atrás da cabeça, blusa clara de algodão com avental grosso marrom manchado de fumaça e mãos largas segurando pinças compridas perto da brasa.
 **Raça:** Faunino
-<!-- dados: {"_col":"WORLD_FOLK","_ord":57,"id":"PESSOA-KIKA-MONTEIRO","name":"Kika Monteiro","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vendedora de espetinhos e arroz","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Porto do Sino Dourado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":34,"ageGroup":"adulto","common":true,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":57,"id":"PESSOA-KIKA-MONTEIRO","name":"Kika Monteiro","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"vendedora de espetinhos e arroz","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Leste","locId":null,"place":"Porto do Sino Dourado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":34,"ageGroup":"adulto","common":true,"tags":["civil","Mar do Leste"]} -->
 
 ## pessoa-saulo-vieira — Saulo Vieira
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum) · raça: TKI-RAC-01`
@@ -250,7 +250,7 @@ ID: a definir; 42 anos; Piloto de balão de carga civil; Nuvem-de-Âmbar (Ilhas 
 
 ## pessoa-dulce-pacheco — Dulce Pacheco
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum) · raça: TKI-RAC-01`
-ID: a definir; 51 anos; Consertadora de cápsulas; Ilhota do Casco de Tartaruga (East Blue); Sem poder (—)
+ID: a definir; 51 anos; Consertadora de cápsulas; Ilhota do Casco de Tartaruga (Mar do Leste); Sem poder (—)
 **Rotina:** Manhã limpa travas minúsculas; tarde testa cápsulas de carga na praia; noite anota falhas; madrugada dorme leve.
 **Quer/Teme:** Montar uma oficina maior no cais; uma cápsula travar aberta na hora errada.
 **Segredo/Laço:** Guarda uma cápsula velha com um barco de pesca que planeja dar ao sobrinho; amiga de Heber Dias.
@@ -262,11 +262,11 @@ ID: a definir; 51 anos; Consertadora de cápsulas; Ilhota do Casco de Tartaruga 
 **Papel:** Consertadora de cápsulas; quer montar uma oficina maior no cais.
 **Aparência:** Humana firme de meia-idade com pele parda marcada no canto dos olhos, cabelo grisalho torcido num coque baixo preso por palito de ferro, lente de aumento pendurada em cordão no pescoço, camisa azul desbotada, avental curto de brim cheio de bolsos e dedos manchados de graxa fina.
 **Raça:** Humano dos Templos
-<!-- dados: {"_col":"WORLD_FOLK","_ord":59,"id":"PESSOA-DULCE-PACHECO","name":"Dulce Pacheco","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"consertadora de cápsulas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Ilhota do Casco de Tartaruga","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":51,"ageGroup":"adulto","common":true,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":59,"id":"PESSOA-DULCE-PACHECO","name":"Dulce Pacheco","aliases":[],"gender":"f","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"consertadora de cápsulas","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Leste","locId":null,"place":"Ilhota do Casco de Tartaruga","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":51,"ageGroup":"adulto","common":true,"tags":["civil","Mar do Leste"]} -->
 
 ## pessoa-vitorino-gama — Vitorino Gama
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum) · raça: TKI-RAC-06`
-ID: a definir; 46 anos; Barqueiro civil; Ilhota do Casco de Tartaruga (East Blue); Sem poder (—)
+ID: a definir; 46 anos; Barqueiro civil; Ilhota do Casco de Tartaruga (Mar do Leste); Sem poder (—)
 **Rotina:** Manhã leva mantimentos à ilhota; tarde busca alunos; noite pesca na borda; madrugada dorme no barco.
 **Quer/Teme:** Trocar o remo por vela leve; bater no recife com maré baixa.
 **Segredo/Laço:** Leva revistas velhas escondidas no cesto para um velho eremita; marido de Dalva Marques.
@@ -278,7 +278,7 @@ ID: a definir; 46 anos; Barqueiro civil; Ilhota do Casco de Tartaruga (East Blue
 **Papel:** Barqueiro civil; quer trocar o remo por vela leve.
 **Aparência:** Faunino de peito cheio e bico curto escuro cor de ardósia, pelo grosso cinza-chumbo nas mãos largas e no pescoço, chapéu de feltro velho empurrado para a nuca, camisa listrada de malha grossa com as mangas curtas, calça arregaçada até a canela e corda molhada no ombro.
 **Raça:** Faunino
-<!-- dados: {"_col":"WORLD_FOLK","_ord":60,"id":"PESSOA-VITORINO-GAMA","name":"Vitorino Gama","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Ilhota do Casco de Tartaruga","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":46,"ageGroup":"adulto","common":true,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":60,"id":"PESSOA-VITORINO-GAMA","name":"Vitorino Gama","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"barqueiro civil","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Leste","locId":null,"place":"Ilhota do Casco de Tartaruga","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":46,"ageGroup":"adulto","common":true,"tags":["civil","Mar do Leste"]} -->
 
 ## pessoa-yara-fonseca — Yara Fonseca
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum) · raça: TKI-RAC-01`
@@ -298,7 +298,7 @@ ID: a definir; 16 anos; Aprendiz de templo celeste; Mirante das Pedras Flutuante
 
 ## pessoa-natan-oliveira — Natan Oliveira
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum) · raça: TKI-RAC-01`
-ID: a definir; 10 anos; Ajudante de água; Porto do Sino Dourado (East Blue); Sem poder (—)
+ID: a definir; 10 anos; Ajudante de água; Porto do Sino Dourado (Mar do Leste); Sem poder (—)
 **Rotina:** Manhã enche cantis na fonte; tarde leva água aos lutadores; noite imita golpes; madrugada dorme pesado.
 **Quer/Teme:** Entrar na chave infantil no próximo torneio; derrubar o balde na arena.
 **Segredo/Laço:** Treina cem pulos seguidos atrás do galpão sem ninguém ver; neto de Heber Dias.
@@ -310,7 +310,7 @@ ID: a definir; 10 anos; Ajudante de água; Porto do Sino Dourado (East Blue); Se
 **Papel:** Ajudante de água; quer entrar na chave infantil no próximo torneio.
 **Aparência:** Humano menino magro de pele bronzeada e orelhas abertas, cabelo castanho curto bem despenteado na testa, túnica de algodão azul-claro de mangas compridas amarrada com cordão de sisal na cintura, calça comprida escura dobrada na barra e chinelos de tiras firmes enquanto equilibra um cantil grande na entrada do ringue.
 **Raça:** Humano dos Templos
-<!-- dados: {"_col":"WORLD_FOLK","_ord":62,"id":"PESSOA-NATAN-OLIVEIRA","name":"Natan Oliveira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de água","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"East Blue","locId":null,"place":"Porto do Sino Dourado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","East Blue"]} -->
+<!-- dados: {"_col":"WORLD_FOLK","_ord":62,"id":"PESSOA-NATAN-OLIVEIRA","name":"Natan Oliveira","aliases":[],"gender":"m","origin":"Original","universe":null,"culture":"Ilhas-Templo de Ki (Dragon Ball)","kind":"civil","combatant":false,"classId":null,"subclass":"","crewClass":"","profession":"ajudante de água","entity":null,"body":null,"bodyNote":"","affinityId":null,"akumaType":null,"stage":0,"rank":null,"regionBase":"Mar do Leste","locId":null,"place":"Porto do Sino Dourado","role":"§Papel","bandException":null,"sealed":false,"antagonist":false,"nullifier":null,"strawHat":null,"age":10,"ageGroup":"crianca","common":true,"tags":["civil","Mar do Leste"]} -->
 
 ## pessoa-dalva-marques — Dalva Marques
 `cultura: Ilhas-Templo de Ki (Dragon Ball) · fonte: lore nova (pessoa comum) · raça: TKI-RAC-06`
@@ -343,7 +343,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** criação do jogo
 
 ## TKI-CAN-chichi — Marta Castilho
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: canônico · ilha: Montanha Paozu (Vales Verdes) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: canônico · ilha: Montanha Paozu (Vales Verdes) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Montanha Paozu (Vales Verdes)
 **Facção:** Escola da Tartaruga
@@ -357,7 +357,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** criação do jogo
 
 ## TKI-CAN-pual-e-oolong — Neco e Bolota
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: canônico · ilha: Ilha Kame do Coqueiro · coleção: KI_PERSONAGENS · raça: TKI-RAC-06`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: canônico · ilha: Ilha Kame do Coqueiro · coleção: KI_PERSONAGENS · raça: TKI-RAC-06`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Ilha Kame do Coqueiro
 **Facção:** Corsários da Areia Quente
@@ -427,7 +427,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** criação do jogo
 
 ## TKI-CAN-androide-18 — Camila Aguiar
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SS · papel: canônico · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SS · papel: canônico · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Ilha dos Androides de Ferro
 **Facção:** Oficinas do Casco Dobrável
@@ -441,7 +441,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** criação do jogo
 
 ## TKI-CAN-androide-17 — Lucas Aguiar
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SS · papel: canônico · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SS · papel: canônico · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Ilha dos Androides de Ferro
 **Facção:** Junta do Coqueiral Fundo
@@ -455,7 +455,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** criação do jogo
 
 ## TKI-CAN-androide-16 — Humberto Franco
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: canônico · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: canônico · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Ilha dos Androides de Ferro
 **Facção:** Sem bando
@@ -483,7 +483,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** criação do jogo
 
 ## TKI-CAN-cell — Dórion
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SSS · papel: canônico · ilha: Atol da Arena Fechada · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SSS · papel: canônico · ilha: Atol da Arena Fechada · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Atol da Arena Fechada
 **Facção:** Sem bando
@@ -497,7 +497,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** criação do jogo
 
 ## TKI-CAN-majin-buu — Batu
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SSS · papel: canônico · ilha: Arena do Torneio Mundial · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: SSS · papel: canônico · ilha: Arena do Torneio Mundial · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Arena do Torneio Mundial
 **Facção:** Sem bando
@@ -553,7 +553,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** criação do jogo
 
 ## TKI-CAN-goten — Nino Castilho
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: canônico · ilha: Montanha Paozu (Vales Verdes) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: canônico · ilha: Montanha Paozu (Vales Verdes) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Montanha Paozu (Vales Verdes)
 **Facção:** Escola da Tartaruga
@@ -581,7 +581,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** criação do jogo
 
 ## TKI-ORG-01 — Zeca Pescador
-`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · papel: original · ilha: Ilha Kame do Coqueiro · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · papel: original · ilha: Ilha Kame do Coqueiro · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Ilha Kame do Coqueiro
 **Facção:** Escola da Tartaruga
@@ -592,7 +592,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-02 — Nilda Leiteira
-`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · papel: original · ilha: Ilhota do Casco de Tartaruga · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · papel: original · ilha: Ilhota do Casco de Tartaruga · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Ilhota do Casco de Tartaruga
 **Facção:** Escola da Tartaruga
@@ -603,7 +603,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-03 — Geraldo Juiz
-`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Arena do Torneio Mundial · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Arena do Torneio Mundial · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Arena do Torneio Mundial
 **Facção:** Mesa da Arena de Areia
@@ -614,7 +614,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-04 — Cláudia Feirante
-`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · papel: original · ilha: Montanha Paozu (Vales Verdes) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · papel: original · ilha: Montanha Paozu (Vales Verdes) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Montanha Paozu (Vales Verdes)
 **Facção:** Sem bando
@@ -625,7 +625,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-05 — Edson Barqueiro
-`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Porto do Sino Dourado · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Porto do Sino Dourado · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Porto do Sino Dourado
 **Facção:** Sem bando
@@ -636,7 +636,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-06 — Patrícia Cozinheira
-`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · papel: original · ilha: Arena do Torneio Mundial · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · papel: original · ilha: Arena do Torneio Mundial · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Arena do Torneio Mundial
 **Facção:** Navio do Torneio Mundial
@@ -647,7 +647,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-07 — Arlindo Monge
-`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · papel: original · ilha: Porto do Sino Dourado · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · papel: original · ilha: Porto do Sino Dourado · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Porto do Sino Dourado
 **Facção:** Mira Seca
@@ -658,7 +658,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-08 — Ivone Sapateira
-`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Porto do Sino Dourado · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Porto do Sino Dourado · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Porto do Sino Dourado
 **Facção:** Sem bando
@@ -669,7 +669,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-09 — Sérgio Caçador
-`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · papel: original · ilha: Montanha Paozu (Vales Verdes) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · papel: original · ilha: Montanha Paozu (Vales Verdes) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Montanha Paozu (Vales Verdes)
 **Facção:** Sem bando
@@ -680,7 +680,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-10 — Lílian Aprendiz
-`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Ilhota do Casco de Tartaruga · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Ilhota do Casco de Tartaruga · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Ilhota do Casco de Tartaruga
 **Facção:** Escola da Tartaruga
@@ -691,7 +691,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-11 — Márcio Técnico
-`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · papel: original · ilha: Capital do Oeste (Cais Cápsula) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · papel: original · ilha: Capital do Oeste (Cais Cápsula) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Capital do Oeste (Cais Cápsula)
 **Facção:** Oficinas do Casco Dobrável
@@ -702,7 +702,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-12 — Simone Engenheira
-`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: original · ilha: Capital do Oeste (Cais Cápsula) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: original · ilha: Capital do Oeste (Cais Cápsula) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Capital do Oeste (Cais Cápsula)
 **Facção:** Oficinas do Casco Dobrável
@@ -713,7 +713,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-13 — Rodolfo Piloto
-`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: original · ilha: Nuvem-Tempestade do Trovão Calado · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: original · ilha: Nuvem-Tempestade do Trovão Calado · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Nuvem-Tempestade do Trovão Calado
 **Facção:** Frotilha da Oficinas do Casco Dobrável
@@ -724,7 +724,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-14 — Cíntia Guardiã
-`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: original · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: original · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Ilha dos Androides de Ferro
 **Facção:** Sem bando
@@ -735,7 +735,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-15 — Humberto Mecânico
-`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · papel: original · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · papel: original · ilha: Ilha dos Androides de Ferro · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Ilha dos Androides de Ferro
 **Facção:** Oficinas do Casco Dobrável
@@ -746,7 +746,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-16 — Talita Repórter
-`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Capital do Oeste (Cais Cápsula) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Capital do Oeste (Cais Cápsula) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Capital do Oeste (Cais Cápsula)
 **Facção:** Mesa da Arena de Areia
@@ -757,7 +757,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-17 — Noro Plantador
-`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: original · ilha: Arquipélago Namek Verde · coleção: KI_PERSONAGENS · raça: TKI-RAC-02`
+`mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: original · ilha: Arquipélago Namek Verde · coleção: KI_PERSONAGENS · raça: TKI-RAC-02`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Arquipélago Namek Verde
 **Facção:** Junta do Coqueiral Fundo
@@ -768,7 +768,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-18 — Velo Curador
-`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: original · ilha: Arquipélago Namek Verde · coleção: KI_PERSONAGENS · raça: TKI-RAC-02`
+`mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · papel: original · ilha: Arquipélago Namek Verde · coleção: KI_PERSONAGENS · raça: TKI-RAC-02`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Arquipélago Namek Verde
 **Facção:** Junta do Coqueiral Fundo
@@ -779,7 +779,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-19 — Kleberson Vigia
-`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: original · ilha: Atol da Arena Fechada · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: S · papel: original · ilha: Atol da Arena Fechada · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Atol da Arena Fechada
 **Facção:** Sem bando
@@ -823,7 +823,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-23 — Ítalo Lenhador
-`mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Vila Jingle (Encostas de Neve) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Mar do Norte · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · papel: original · ilha: Vila Jingle (Encostas de Neve) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Vila Jingle (Encostas de Neve)
 **Facção:** Sem bando
@@ -834,7 +834,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-24 — Sueli Costureira
-`mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · papel: original · ilha: Vila Jingle (Encostas de Neve) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Mar do Norte · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · papel: original · ilha: Vila Jingle (Encostas de Neve) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Vila Jingle (Encostas de Neve)
 **Facção:** Sem bando
@@ -889,7 +889,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-29 — Fabiana Mensageira
-`mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: original · ilha: Vila Jingle (Encostas de Neve) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Mar do Norte · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · papel: original · ilha: Vila Jingle (Encostas de Neve) · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Vila Jingle (Encostas de Neve)
 **Facção:** Frotilha da Oficinas do Casco Dobrável
@@ -900,7 +900,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Fonte:** adaptacao/ilhas-templo-ki
 
 ## TKI-ORG-30 — Ademar Ferreiro
-`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · papel: original · ilha: Porto do Sino Dourado · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
+`mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · papel: original · ilha: Porto do Sino Dourado · coleção: KI_PERSONAGENS · raça: TKI-RAC-01`
 **Cultura:** Ilhas-Templo de Ki (Dragon Ball)
 **Ilha:** Porto do Sino Dourado
 **Facção:** Sem bando
@@ -910,7 +910,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Raça:** Humano dos Templos
 **Fonte:** adaptacao/ilhas-templo-ki
 ## TKI-ORG-31 — Gerson Taboada
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Varredor de pátio e cobrador de entrada que organiza a fila de lutadores novatos no cais da arena aberta.
 **Aparência:** Humano de meia-idade, baixo e enxuto, pele morena curtida pelo sol, mãos marcadas por cabo de vassoura e calça de algodão cinza enrolada até as canelas. Usa camisa branca sem manga manchada de cal e sandália de borracha gasta encostado na mureta caiada do Porto do Sino Dourado.
 **Raça:** Humano dos Templos
@@ -924,7 +924,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "O Sino já tocou faz tempo e teu calção tá ao contrário. Arruma isso na sombra."
 
 ## TKI-ORG-32 — Neide Cordeiro
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Instrutora de vara curta que corrige postura de pescadores e rapazes da praia entre o vai e vem das jangadas.
 **Aparência:** Humana de trinta e poucos anos, ombros firmes e cabelos pretos amarrados num lenço azul-claro, pele dourada de praia e antebraços calejados pelo atrito de bambu seco. Veste quimono leve de algodão cru com faixa marrom estreita na cintura diante das estacas de madeira da Ilhota do Casco de Tartaruga.
 **Raça:** Humano dos Templos
@@ -938,7 +938,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Jangada sem remo volta remando na mão. Com vara frouxa na luta é a mesma vergonha."
 
 ## TKI-ORG-33 — Norberto Uchoa
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Guardião de cisterna e mestre de alongamento corporal que protege nascentes doces contra saqueadores de carga.
 **Aparência:** Verdante alto e ossudo, pele verde-lodo lisa e úmida, olhos âmbar bem abertos e sulcos nítidos nos antebraços onde o tecido muscular cede e estica. Veste túnica branca simples presa por cinto de couro cru e sandálias de palha fina diante dos tanques de pedra clara do Santuário da Cascata Escarpado.
 **Raça:** Verdante
@@ -966,7 +966,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Traz o peixe grande depois do treino. Calor no couro cobra prato cheio ou derruba no primeiro salto."
 
 ## TKI-ORG-35 — Alceu Mamede
-`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Vigia noturno de trilha gelada que rastreia intrusos escondendo o próprio fôlego atrás dos pinheiros carregados de neve.
 **Aparência:** Buziano esguio e ereto, pele fria cor de madrepérola com placas opacas nas costas das mãos e veios azulados bem marcados no pescoço sob a gola alta. Usa casaco escuro de lã pesada, botas forradas de couro grosso e gorro cinza entre os troncos brancos da Vila Jingle (Encostas de Neve).
 **Raça:** Buziano
@@ -980,7 +980,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Frio não é inimigo quando a pele já nasce gelada. Inimigo é patrulha com ouvido solto."
 
 ## TKI-ORG-36 — Berenice Lobato
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Equilibrista de telhado e instrutora de salto curto que corrige a queda de recrutas no porto de areia.
 **Aparência:** Pulsana baixa e firme, cabeça lisa com três sinais naturais em arco discreto na testa, peito compacto e palmas sempre quentes mesmo no vento da tarde. Veste camisa cinza de mangas enroladas, calça larga preta e faixa ocre na cintura apoiada nos caibros do telhado do Porto do Sino Dourado.
 **Raça:** Pulsano
@@ -994,7 +994,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Não precisa olhar pra baixo. O telhado aguenta meu peso e ainda sobra pro seu orgulho."
 
 ## TKI-ORG-37 — Anísio Pedrosa
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Fritador de bolinho de peixe e dono de quiosque que roda bastão de cozinha para afastar briga bêbada perto da arena.
 **Aparência:** Faunino atarracado com focinho curto de cão-do-mar, pelo grosso cor de canela salpicado de farinha, mãos largas de almofadas calejadas que viram escumadeira quente sem queimar. Usa avental verde desbotado sobre camisa branca curta e chinelo de couro gasto atrás da chapa fumegante da Arena do Torneio Mundial.
 **Raça:** Faunino
@@ -1008,7 +1008,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Lutador de estômago vazio cai no primeiro empurrão. Come antes de assinar teu nome na lousa."
 
 ## TKI-ORG-38 — Celso Quintela
-`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Remador de bote de vigia que mantém o barco parado na correnteza sem fazer barulho perto dos recifes.
 **Aparência:** Humano magro e seco, pele queimada de vento salgado, ombros caídos pelo peso constante dos remos e cabelos castanhos curtos colados de maresia. Veste camiseta de linho surrado, bermuda azul escura e sandálias atadas com barbante dentro de um escaler raso no Recife do Coral Oculto.
 **Raça:** Humano dos Templos
@@ -1022,7 +1022,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Não me importa quem tá fugindo. Se pagar o sal e não afundar meu bote, atravesso antes da maré."
 
 ## TKI-ORG-39 — Iracema Fagundes
-`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Correio de encosta que salta de pedra em pedra carregando latas de óleo de lâmpada e cartas de pescadores.
 **Aparência:** Humana esguia e rija, pele parda marcada de poeira vermelha, trança grossa batendo na nuca e joelhos firmes de quem sobe falésia todo dia. Veste calça de brim leve, camisa amarela fechada e bolsa tiracolo de lona encerada nas lajes quentes do Pontal das Gaivotas Alto.
 **Raça:** Humano dos Templos
@@ -1050,7 +1050,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Quem atraca aqui com intenção suja sente o peso na água antes da corda tocar o mourão."
 
 ## TKI-ORG-41 — Osvaldo Távora
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Carpinteiro de trapiche e lutador de feira que testa a força dos pilares na palma antes do torneio começar.
 **Aparência:** Caudano baixo e muito largo, peito cheio, cauda peluda parda enrolada frouxa no cinto de pano azul e pele escura quente de tanto sol e serrote. Usa camisa de flanela sem manga aberta no peito, calça arremangada e cinto de pregos diante das toras molhadas da Enseada da Bruma Serena.
 **Raça:** Caudano
@@ -1064,7 +1064,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Deixa a cauda em paz se não quer dormir sentado no barro. Respeito começa na fila da madeira."
 
 ## TKI-ORG-42 — Zélia Peçanha
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Navegadora de correnteza alta que lê nuvem de tempestade e guia barcaças leves sobre recifes agudos.
 **Aparência:** Buziana esguia de pele cor de marfim opaco, casca espessa de búzio nos ombros e nas canelas e veios violetas pulsando fracos perto das têmporas. Usa jaqueta curta cinza sem botões, calça de pano grosso e botas amarradas junto ao parapeito de corda do Pico do Falcão Pacífico.
 **Raça:** Buziano
@@ -1078,7 +1078,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Não liga essa turbina perto da falésia. O barulho racha pedra solta e joga meu almoço na água."
 
 ## TKI-ORG-43 — Hélio Alcoforado
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Contínuo de oficina e guarda de galpão que apaga qualquer sinal de presença quando rondas piratas se aproximam do cais.
 **Aparência:** Pulsano de baixa estatura, cabeça lisa brilhando de suor com três sinais discretos alinhados verticalmente na testa e orelhas levemente pontudas. Veste macacão cáqui folgado cheio de bolsos costurados à mão e sapatos macios sem salto perto das estantes metálicas do Cais do Coral Branco.
 **Raça:** Pulsano
@@ -1092,7 +1092,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Quando minha respiração para de fazer chiado, até cachorro da doca passa reto sem cheirar nada."
 
 ## TKI-ORG-44 — Cremilda Regadas
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Carregadora de sacas de sal e estivadora que treina perna e lombar subindo prancha escorregadia o dia todo.
 **Aparência:** Faunina robusta com bico escuro curto de ave costeira e plumagem densa cinza-chumbo nas espáduas e nos braços fortes, mãos largas com almofadas firmes que não escorregam no sal molhado. Usa regata azul-marinho gasta, calça grossa de lona e faixa vermelha apertada na barriga sobre o trapiche do Cabo da Baleia Velho.
 **Raça:** Faunino
@@ -1106,7 +1106,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Meu bico aguenta vento e fumaça, mas não aguenta gente enrolando na fila do peso."
 
 ## TKI-ORG-45 — Dário Cançado
-`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Lenhador e vigia de fogueira comunitária que usa cabo de freixo para quebrar gelo na calha da vila.
 **Aparência:** Humano de ombros largos e estatura média, pele clara rosada pelo vento frio, barba curta grisalha e dedos grossos marcados por rachadura de lenha. Usa casaco grosso de lã parda, cachecol xadrez gasto e luvas sem dedo segurando um cajado comprido diante da praça nevada da Vila Jingle (Encostas de Neve).
 **Raça:** Humano dos Templos
@@ -1120,7 +1120,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Não sei brigar igual povo de torneio, mas quebrar gelo na calha ninguém faz mais direito que eu."
 
 ## TKI-ORG-46 — Lúcia Carvalhais
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Instrutora veterana de combate aberto que barra valentão de cais e prepara jovens para a chave principal.
 **Aparência:** Humana madura e musculosa, pele retinta brilhando seca ao sol da tarde, cabelo crespo curto bem rente e calos duros cruzando as palmas e as bases dos pulsos. Veste calça larga branca, faixa vermelha gasta e camisa preta justa de tecido leve junto à borda de pedra do Atol do Marinheiro Negro.
 **Raça:** Humano dos Templos
@@ -1134,7 +1134,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Aqui no atol ninguém ganha respeito por grito alto. Mostra o calo da palma e depois a gente conversa."
 
 ## TKI-ORG-47 — Juvenal Porciúncula
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Hortelão de algas e consertador de cisterna que vive isolado numa enseada calma longe do barulho das feiras.
 **Aparência:** Verdante alto e curvo de trabalhar agachado, pele verde-lodo macia e sem pelos, rosto anguloso tranquilo e olhos âmbar atentos sob sombra de chapéu de palha raso. Usa calça cinza simples, camisa sem botões de algodão fino e sandália de fibra entre as leiras úmidas de Santuário do Vagalume Oculto.
 **Raça:** Verdante
@@ -1176,7 +1176,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Se o teu peito faz barulho de medo, o barco de lá de baixo escuta antes da vela virar."
 
 ## TKI-ORG-50 — Núbia Gurgel
-`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Guardadora de mirante e sinaleira de bandeira que avisa baleeiros sobre banco de gelo e rajada de vento.
 **Aparência:** Pulsana baixa e atenta, cabeça lisa com três sinais naturais pequenos em arco claro na testa, ombros rijos e mãos quentes envolvidas em mitenes de lã grossa. Veste túnica cinza acolchoada, cinto de couro cru e botas de feltro junto às bandeiras de sinalização da Península do Fogo Morto Luminosa.
 **Raça:** Pulsano
@@ -1190,7 +1190,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Escorreguei uma vez nesse gelo quando era pequena. Depois disso aprendi a cair de pé até de olho fechado."
 
 ## TKI-ORG-51 — Astolfo Rabelo
-`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Mestre de remo e segurança de píer que afasta cobrador abusado com palmada curta que sacode prancha.
 **Aparência:** Faunino compacto com focinho curto cinza-escuro e pelo grosso em tom de creme sujo nas bochechas e nos antebraços fortes, pernas curtas bem plantadas mesmo em trapiche balançando. Usa camisa branca sem manga manchada de piche, bermuda escura e cinto de corda grossa no Porto do Salitre Sagrado.
 **Raça:** Faunino
@@ -1204,7 +1204,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Ninguém cobra taxa de sal na minha prancha sem recibo carimbado. Pega seu bote e dá a volta."
 
 ## TKI-ORG-52 — Getúlio Sarmento
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Ferreiro de dobradiça pesada e lutador teimoso que guarda a ponte de acesso às caldeiras do porto.
 **Aparência:** Humano de peito cheio e antebraços curtos, pele clara manchada de fuligem seca, bigode ralo castanho e nós dos dedos inchados de tanto segurar martelo de pena. Usa avental de couro cinza sobre camisa preta furada e sapatos ferrados na entrada esfumaçada da Ilha dos Androides de Ferro.
 **Raça:** Humano dos Templos
@@ -1218,7 +1218,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Não mexe na prensa quente com camisa solta. Depois sobra pra mim catar botão no ralo."
 
 ## TKI-ORG-53 — Olímpia Valadares
-`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Curandeira de ossos deslocados e aprendiz de flexão muscular que atende estivadores depois do turno.
 **Aparência:** Humana de trinta anos, esguia e ágil, pele oliva clara com sardas nos ombros, cabelo preto num coque frouxo e mãos sempre untadas de erva verde. Usa blusa branca larga, saia-calça cinza presa com cordão e chinelo plano sob o toldo gasto do Monte do Horizonte Sereno.
 **Raça:** Humano dos Templos
@@ -1246,7 +1246,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "A Fivela paga em ferro e água limpa. Não me pergunta de onde saiu a bandeira da proa."
 
 ## TKI-ORG-55 — Rosália Penna
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Costureira de faixas de treino e vigia de roupa no varal que avisa vizinhos quando lutador novato solta aura perto das casas.
 **Aparência:** Humana de cinquenta anos, baixa e agitada, pele clara bronzeada nas mãos, cabelos castanhos grisalhos presos em rede fina e agulha de ferro guardada no bolso do avental. Usa vestido simples cinza de algodão grosso, cinto de pano azul e sapatos baixos diante das cordas cheias de quimonos secos do Recife de Prata Alto.
 **Raça:** Humano dos Templos
@@ -1260,7 +1260,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Não tô pedindo que ninguém deixe de treinar. Só baixa o barulho e paga minha linha dobrada quando rasgar."
 
 ## TKI-ORG-56 — Dirceu Bentes
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Pescador de tarrafa e instrutor informal de equilíbrio que gira remo rachado pra afugentar ladrão de isca no píer.
 **Aparência:** Humano enxuto de pernas arqueadas, pele queimada em tom de telha velha, cabelos ralos grudados de sal e calos fundos entre o polegar e o indicador. Usa camisa xadrez desbotada com as mangas rasgadas, calção cinza e pé descalço na prancha úmida da Baía dos Corvos Perdida.
 **Raça:** Humano dos Templos
@@ -1274,7 +1274,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "O mar virou mais cedo hoje. Junta tua rede e sobe antes que o vento lave o trapiche."
 
 ## TKI-ORG-57 — Carmem Ximenes
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Juíza de arena fechada e veterana de palma que encerra luta suja sem deixar a plateia invadir o tablado.
 **Aparência:** Humana alta de postura firme, pele morena marcada por treino ao sol, cabelos castanhos curtos com fios brancos nas têmporas e ombros largos de atleta antiga. Veste casaco azul curto sobre túnica branca sem adorno e faixas pretas apertadas nos punhos sobre o piso rachado do Atol da Arena Fechada.
 **Raça:** Humano dos Templos
@@ -1288,7 +1288,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Aquele cara do canto não veio pelo prêmio em moedas. Fica de olho no pulso dele antes do gongo."
 
 ## TKI-ORG-58 — Valdomiro Caldas
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Guardião de dique e consertador de roda d'água que usa alcance elástico dos braços para travar comportas em enchente.
 **Aparência:** Verdante corpulento para a média de seu povo, pele verde-lodo brilhando úmida, olhos castanhos escuros e sulcos profundos descendo dos cotovelos aos punhos largos. Usa calça cinza arregaçada acima dos joelhos, colete de pano marrom aberto e sapatos macios curvos na margem pedregosa do Canal do Temporal Eterno.
 **Raça:** Verdante
@@ -1316,7 +1316,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Treinei três dias sem descer do paredão e ainda sobrou fôlego pro ensopado. Vem logo antes que esfrie."
 
 ## TKI-ORG-60 — Ismael Fontoura
-`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Escolta de comboio nevado que esconde o próprio calor corporal entre rochedos brancos para desarmar emboscadas de saqueadores.
 **Aparência:** Buziano alto e seco, postura reta mesmo carregando peso, pele fria cor de madrepérola com camadas rijas nas canelas e veios violetas finos subindo atrás da orelha. Veste capa acolchoada azul escura, luvas forradas sem brilho e botas com travas de ferro sobre a encosta ventosa do Canal das Gaivotas Bravo.
 **Raça:** Buziano
@@ -1330,7 +1330,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Eu ouço chiado de bota na neve antes do cara chegar na vista. Guarda a arma e deixa comigo."
 
 ## TKI-ORG-61 — Clarinda Maciel
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Varredora de telha e vigia diurna de campanário que avisa os pescadores quando barco desconhecido corta a barra.
 **Aparência:** Pulsana de baixa estatura e corpo firme, cabeça lisa com três sinais naturais pequenos alinhados em triângulo baixo na testa, mãos quentes e respiração imperceptível ao subir escadas. Veste camisa cinza de pano leve, calça escura presa com cordão e chinelo de sola fina no topo da torre do Farol do Temporal Bravo.
 **Raça:** Pulsano
@@ -1344,7 +1344,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Descer por fora da escada economiza meio dia de perna. Só não olha pro mar quando bater o vento."
 
 ## TKI-ORG-62 — Tibúrcio Queirós
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Padeiro de porto e ex-lutador de bairro que usa palmada seca para quebrar lenha e afastar caloteiro da porta.
 **Aparência:** Faunino forte de barriga redonda e ombros largos, focinho curto escuro, pelo grosso em tom de ferrugem manchado de farinha branca e mãos calejadas de almofada grossa. Usa avental cáqui acima da calça cinza simples e sandália baixa encostado no forno de barro do Porto do Marinheiro Sereno.
 **Raça:** Faunino
@@ -1358,7 +1358,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Já derrubei muito valentão de cais só com empurrão de palma. Aqui ninguém sai sem pagar a broa."
 
 ## TKI-ORG-63 — Efigênia Barbalho
-`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Trançadora de cabos de carga e massagista de convés que recupera ombro cansado de marinheiro após travessia ruim.
 **Aparência:** Humana madura de braços compridos e secos, pele negra reluzente de suor fino, cabelo preso em lenço ocre e dedos rápidos marcados por corda grossa. Veste bata branca de algodão, calça de lona azul e faixa larga cinza sentada entre rolos de sisal da Baía da Cascata Serena.
 **Raça:** Humano dos Templos
@@ -1386,7 +1386,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Quem carrega pouco peso cai na primeira rajada. Treina o joelho antes de me chamar pra briga."
 
 ## TKI-ORG-65 — Ubirajara Pimentel
-`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Reparador de cascos baixos que mergulha sem equipamento para vedar tábuas podres com resina grossa e palma estendida.
 **Aparência:** Verdante esguio de pele verde-lodo lisinha e brilho úmido, orelhas estreitas apontadas para trás, olhos âmbar serenos e sulcos finos ao longo dos antebraços flexíveis. Veste apenas calça simples de pano escuro e cinto de corda contendo espátula de madeira junto ao trapiche raso da Vila dos Golfinhos Dourada.
 **Raça:** Verdante
@@ -1400,7 +1400,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Lá embaixo não tem briga nem gritaria. Só maré fria e tábua frouxa esperando cuidado."
 
 ## TKI-ORG-66 — Salete Abrantes
-`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Ferreira de tachos de cobre e briguenta teimosa que bota pra correr cobrador de porto com um sopro de palma.
 **Aparência:** Caudana forte de ombros redondos, pele dourada quente, cabelo castanho-escuro espetado em camadas e cauda peluda parda enrolada firme na cintura por baixo do cinto de couro. Veste regata cinza manchada de cinza de forno, avental curto e botas largas apoiadas na soleira da Praia do Tubarão Dourada.
 **Raça:** Caudano
@@ -1428,7 +1428,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Gente que grita ameaça costuma cair primeiro. O mar aqui é mudo e cobra juros sem aviso."
 
 ## TKI-ORG-68 — Idalina Couto
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Contadora de armazém e vigia de telhado que registra qualquer barco fora da lista antes da aurora.
 **Aparência:** Pulsana baixa e ereta, cabeça lisa com três sinais discretos em arco horizontal escuro na testa, olhos vivos e palmas sempre mornas segurando caderno de couro amarrado com barbante. Veste jaqueta azul de tecido leve, calça cáqui e sapatos de pano silenciosos junto às caixas numeradas do Porto do Vagalume Feroz.
 **Raça:** Pulsano
@@ -1442,7 +1442,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Subi na viga alta duas vezes antes do sol nascer. Tem vela sem bandeira rondando o banco sul."
 
 ## TKI-ORG-69 — Romualdo Seabra
-`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Carregador de carvão vegetal e vigia de doca gelada que aquece a mão nos barris de ferro antes de erguer caixas pesadas.
 **Aparência:** Faunino baixo e encorpado, focinho curto de lobo-do-mar, pelo espesso cinza-chumbo e creme nos ombros grossos, mãos largas de almofadas rachadas de tanto puxar corda congelada. Usa jaqueta cinza de lã surrada, calça parda dobrada e botas firmes diante da rampa escorregadia do Porto de Ferro Oculto.
 **Raça:** Faunino
@@ -1456,7 +1456,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Esse carvão dá calor até o meio da madrugada. Se pechinchar mais, leva lenha úmida pra casa."
 
 ## TKI-ORG-70 — Pascoal Meireles
-`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Vendedor ambulante de água doce e chapéus de palha que usa bastão de carga para equilibrar os baldes nas pedras.
 **Aparência:** Humano magro de sessenta anos, pele clara queimada em manchas, sorriso largo sem dois dentes da frente e antebraços secos marcados por anos de vara de ombro. Usa camisa branca folgada, bermuda azul clara e chapéu largo rasgado na borda junto ao cais ensolarado da Vila do Crepúsculo Eterna.
 **Raça:** Humano dos Templos
@@ -1470,7 +1470,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Quando eu era rapaz, rodava esse pau melhor que malabarista de feira. Hoje só me importa não entornar o balde."
 
 ## TKI-ORG-71 — Telma Borba
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Acrobata de cais e professora de postura aérea que corrige o salto de alunos da escola do sino.
 **Aparência:** Humana esguia e atlética, pele parda lisa de praia, cabelo preto curto batendo no pescoço e tornozelos enfaixados com tiras de algodão cru. Veste uniforme verde claro alinhado, faixa preta simples e sapatos macios de treino sobre as estacas estreitas de Rocha do Vulcão Esquecida.
 **Raça:** Humano dos Templos
@@ -1498,7 +1498,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Pouco barco cruza aqui sem deixar imposto na mão errada. Fala rápido o que veio buscar."
 
 ## TKI-ORG-73 — Laurinda Furtado
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Duelista de armazém e treinadora de resistência que aluga pátio fechado para tripulações pagarem dívida de treino.
 **Aparência:** Caudana alta para seu povo, tronco musculoso quente ao toque, pele bronzeada cheia de arranhões velhos e cauda espessa castanho-escura enrolada frouxa no quadril esquerdo. Usa jaqueta cinza sem manga sobre calça escura de treino e luvas gastas perto dos sacos de areia de Garganta do Trovão Velha.
 **Raça:** Caudano
@@ -1512,7 +1512,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "O pátio abre cedo e fecha quando a panela seca. Quem quer moleza procura colônia de praia."
 
 ## TKI-ORG-74 — Genésio Alencar
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Barqueiro de travessia noturna que oculta lanterna e respiração para levar mercadorias longe de brigas de porto.
 **Aparência:** Buziano mediano e esguio, pele fria cor de marfim fosco, placas rijas de búzio nas costas das mãos e veios azulados fracos no pescoço sob camisa fechada. Usa gorro escuro de tricô, casaco impermeável azul e calça arremangada no trapiche de madeira de Farol do Horizonte Gelado.
 **Raça:** Buziano
@@ -1540,7 +1540,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Ninguém sobe aqui com intenção de roubar sossego alheio. Dá meia-volta enquanto ainda tem corda no cais."
 
 ## TKI-ORG-76 — Juvenito Pessanha
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Cozinheiro de bordo e mestre de bastão curto que defende a despensa contra ladrões famintos e piratas apressados.
 **Aparência:** Faunino atarracado com focinho curto cor de canela escura, pelo denso ferrugem nas orelhas largas e nos braços cheios, mãos firmes com almofadas grossas calejadas de cabo quente. Usa avental branco sujo de molho sobre camisa cinza e calça curta de marinheiro na cozinha aberta do Abrigo da Alvorada Feroz.
 **Raça:** Faunino
@@ -1554,7 +1554,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Rato de cais e marujo apressado levam a mesma bordoada de colher de pau se encostarem na panela."
 
 ## TKI-ORG-77 — Alcides Pinheiro
-`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Cortador de gelo e guardião de píer que usa vara ferrada para afastar placas soltas antes de danificarem os cascos.
 **Aparência:** Humano de trinta anos, largo nos ombros e de pele rosada pelo frio seco, bigode castanho grosso e dedos rachados do vento contínuo. Usa capa de lona escura forrada de lã, gorro pardo e botas pesadas segurando uma vara longa de ferro perto da beira branca de Santuário do Vento Esmeraldo.
 **Raça:** Humano dos Templos
@@ -1568,7 +1568,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Não precisa agradecer com discurso. Desce duas lascas de peixe seco que já paga a água fria."
 
 ## TKI-ORG-78 — Floripes Marinho
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Aprendiz de cozinha e carregadora de água doce que treina passos silenciosos para não acordar a vila cedo.
 **Aparência:** Humana jovem e miúda, pele parda queimada de sol, cabelos pretos em duas tranças simples sob lenço claro e ombros retos sob o peso dos baldes. Veste camisa de algodão fechada, calça comprida cinza e sandália presa com tira no pátio da manhã da Ilhota do Casco de Tartaruga.
 **Raça:** Humano dos Templos
@@ -1582,7 +1582,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Tô quase chegando no poço sem fazer barulho na areia. Só falta não tropeçar na pedra do meio."
 
 ## TKI-ORG-79 — Expedito Ramalho
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Segurador de cais e sparring pago que recebe visitantes para testar força de palma antes da viagem adiante.
 **Aparência:** Humano forte e retaco, pele morena com cicatriz fina na testa, cabelos castanhos curtos e punhos cheios de marcas brancas de tanto golpear sacos de areia. Usa camisa preta rasgada nas mangas, calça azul escura e sandálias reforçadas junto às colunas da Cidadela da Fenda Rubra.
 **Raça:** Humano dos Templos
@@ -1593,10 +1593,10 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Voz:** Risonha, firme e de fala corrida; estala os nós dos dedos na palma esquerda enquanto mede o tamanho do freguês.
 **Fonte:** criação do jogo
 - "Quer medir força antes de subir pro Novo Mundo? Três trocas de palma e a gente vê se teu braço presta."
-- "Eu cobro barato porque não quebro osso de cliente. Só aviso logo se é melhor voltar pro East Blue."
+- "Eu cobro barato porque não quebro osso de cliente. Só aviso logo se é melhor voltar pro Mar do Leste."
 
 ## TKI-ORG-80 — Dinorá Medeiros
-`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Instrutora de respiração e alongamento de convés que ensina jovens marujos a soltar dor no ombro após temporal pesado.
 **Aparência:** Humana esguia de quarenta anos, pele clara curtida em tom de cobre suave, cabelos ruivos escuros presos em nó baixo e braços fortes de puxar corda o ano inteiro. Usa blusa branca de mangas enroladas, calça marrom larga e sandália de couro cru na varanda ventosa da Enseada de Prata Alta.
 **Raça:** Humano dos Templos
@@ -1610,7 +1610,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Os velhos do coqueiral dizem que corpo rígido quebra no primeiro vento duro. Respira fundo e solta a coluna."
 
 ## TKI-ORG-81 — Claudionor Vianna
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Marcador de ringue e juiz auxiliar que confere faixa de pulso e testa o chão de pedra antes de abrir as chaves.
 **Aparência:** Humano enxuto de quarenta anos, pele parda cheia de sardas nos braços, nariz achatado e mãos grossas com calos escuros na base dos polegares. Veste camisa social cinza de mangas curtas, calça preta dobrada e apito de lata preso no cordão do pescoço junto às arquibancadas da Arena do Torneio Mundial.
 **Raça:** Humano dos Templos
@@ -1624,7 +1624,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "O chão tá rachado ali na ponta norte. Se soltar rajada muito baixa, paga o reboco inteiro depois."
 
 ## TKI-ORG-82 — Teresinha Malheiros
-`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Acrobata de cordame e treinadora de salto de convés que ensina tripulação pesada a não quebrar tornozelo em onda grande.
 **Aparência:** Humana esbelta de ombros desenhados, pele clara tostada de brisa salgada, cabelos pretos num rabo firme e calos na planta dos pés descalços. Usa calça cinza elástica, blusa branca sem gola e cinto de corda fina amarrado nas estacas do Cais das Estrelas Bravo.
 **Raça:** Humano dos Templos
@@ -1638,7 +1638,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Dobra o joelho quando o barco desce na cava da onda. Perna esticada só serve pra quebrar madeira."
 
 ## TKI-ORG-83 — Avelino Bandeira
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Construtor de trapiches de bambu e artesão de jangada que alcança vigas altas sem montar andaime.
 **Aparência:** Verdante alto e flexível, pele verde-lodo sem marcas nem pelo, orelhas finas e sulcos compridos subindo dos pulsos secos aos ombros estreitos. Veste calça larga de algodão pardo, camiseta sem manga cinza e bolsa de cavilhas atada na cintura sobre as estacas de Planalto da Baleia Feroz.
 **Raça:** Verdante
@@ -1666,7 +1666,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Traz o saco de grão sem gemer. Minha cauda já tá coçando pra botar gente mole pra fora."
 
 ## TKI-ORG-85 — Hermínio Calheiros
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Rastreador silencioso de doca e contrainformante que entra em navio cobrador para roubar manifestos de carga.
 **Aparência:** Buziano alto e seco, pele fria cor de madrepérola marcada de sal fino, casca espessa azulada endurecida nos ombros e veios violetas finos subindo pelo pescoço rígido. Usa sobretudo leve cinza fechado até o queixo, calça escura ajustada e sapatos macios de borracha nas tábuas úmidas de Passagem do Faroleiro Cinzenta.
 **Raça:** Buziano
@@ -1680,7 +1680,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Não leva cachorro nem lamparina pro convés hoje. O vento devolve qualquer estalo pra guarita."
 
 ## TKI-ORG-86 — Jussara Trindade
-`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Mensageira de farol e aprendiz de salto raso que leva remédio entre povoados costeiros antes da maré subir.
 **Aparência:** Pulsana baixa e ágil, cabeça lisa exibindo três sinais naturais em linha vertical discreta na testa, peito compacto e mãos quentes sempre guardadas em luvas de algodão fino. Veste blusa azul-clara de manga comprida, calça larga cinza e bolsa simples de pano cruzada no peito junto à escadaria de Baía da Cascata Serena.
 **Raça:** Pulsano
@@ -1694,7 +1694,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Prometi entregar esse óleo antes da maré virar. Fico pra conversar quando eu voltar seca."
 
 ## TKI-ORG-87 — Barnabé Caxias
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Vendedor de cana raspada e guarda noturno de barraca que gira um porrete de goiabeira contra ladrões de fruta.
 **Aparência:** Faunino baixo e largo de barriga cheia, focinho curto cinza escuro, pelo grosso em tom de canela desbotada nos braços fortes e mãos de almofadas calejadas que não rasgam no facão. Usa camisa bege aberta no colarinho, calção cáqui gasto e chinelo de couro junto à carroça de madeira da Baía do Dragão Silenciosa.
 **Raça:** Faunino
@@ -1722,7 +1722,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Descarrega essas caixas sem bater no ferro. Não tenho dinheiro pra consertar casco hoje."
 
 ## TKI-ORG-89 — Nilo Botelho
-`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Guia de neblina gelada que atravessa barcos de pesca entre pedras ocultas sem fazer barulho de motor nem grito.
 **Aparência:** Humano alto e magro, pele clara queimada do reflexo branco da neve, barba rala castanha e olhos apertados pelo vento cortante do norte. Veste capa pesada azul-cinza, gorro de lã fechado nas orelhas e botas com sola antiderrapante na ponta de pedra do Refúgio das Estrelas Alto.
 **Raça:** Humano dos Templos
@@ -1736,7 +1736,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Não liga vela extra. A água aqui escuta melhor que muita gente na terra firme."
 
 ## TKI-ORG-90 — Jacira Magalhães
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Curandeira de queimadura de rajada e zeladora de lagoa mansa que limpa poços após passagem de corsários.
 **Aparência:** Verdante esguia de pele verde-lodo macia e sem cabelos, rosto anguloso sério, olhos âmbar calmos e sulcos finos bem marcados nos pulsos e antebraços. Usa túnica branca longa de gola fechada, cinto simples azul e sapatos macios de pano na borda silenciosa de Refúgio dos Golfinhos Soberano.
 **Raça:** Verdante
@@ -1750,7 +1750,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Se o barco soltar óleo na minha lagoa, pode esquecer água doce até o próximo temporal."
 
 ## TKI-ORG-91 — Felisberto Chagas
-`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Guardião de armazém de peixe seco que afasta ursos da costa e valentões de porto com empurrão quente de palma.
 **Aparência:** Caudano atarracado e peludo nas costas dos braços, pele queimada sempre quente derretendo gelo ao toque, cauda grossa marrom-escura enrolada dentro do cinto largo por cima do casaco. Veste jaqueta pesada aberta sobre camisa de flanela, calça cinza e botas altas em frente às tulhas de Fondeadouro da Maré Branco.
 **Raça:** Caudano
@@ -1764,7 +1764,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Um sopro quente aqui no píer espanta urso e ladrão no mesmo segundo. Só paga minha janta depois."
 
 ## TKI-ORG-92 — Consuelo Bastos
-`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Coletora de conchas raras e vigia de enseada que nota presença hostil antes que barcos cruzem o recife.
 **Aparência:** Buziana baixa e firme, pele de madrepérola clara sempre fria, casca dura nacarada cobrindo as canelas e costas das mãos, veios azulados discretos no pescoço magro. Usa blusa cinza fechada de algodão grosso, calça escura dobrada e sandálias atadas com tira na praia pedregosa da Garganta do Fogo Morto Perdida.
 **Raça:** Buziano
@@ -1792,7 +1792,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Quem chega querendo atalho pela nuvem acaba voltando a pé pro cais. O degrau é pra todo mundo."
 
 ## TKI-ORG-94 — Zenaide Holanda
-`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Ferreira de ferrolho e vigia de depósito que gira barra de ferro curta para intimidar ladrões noturnos.
 **Aparência:** Faunina compacta com bico escuro curto de ave marinha, plumagem densa em tom de ferrugem e creme sujo nas costas, mãos largas com almofadas grossas calejadas de cabo quente. Usa avental escuro grosso acima da blusa branca, calça dobrada e botas firmes junto às portas de madeira de Farol da Baleia Rochoso.
 **Raça:** Faunino
@@ -1806,7 +1806,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Se teu ferrolho entortou na travessia, foi porque o carpinteiro usou ferro fino demais."
 
 ## TKI-ORG-95 — Leônidas Paiva
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Instrutor veterano de torneio e guarda de ponte que filtra desafiantes que buscam glória fácil nas arenas da rota principal.
 **Aparência:** Humano alto e quadrado, pele bronzeada cheia de marcas antigas nos antebraços, barba grisalha bem aparada e postura rígida sobre os calcanhares. Veste quimono cinza escuro com faixa vermelha desbotada e botas gastas no acesso calçado da Escarpada da Serpente Alta.
 **Raça:** Humano dos Templos
@@ -1816,11 +1816,11 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 **Laços:** Troca respeitos mudos com Tito Gandra e já arbitrou chaves duras ao lado de Kleberson Vigia.
 **Voz:** Grave, econômica e seca; fecha a palma direita num estalo seco antes de dar licença para passar na ponte.
 **Fonte:** criação do jogo
-- "Se veio atrás de cartaz bonito na parede, pega o próximo barco pro East Blue. Aqui é só chão duro."
+- "Se veio atrás de cartaz bonito na parede, pega o próximo barco pro Mar do Leste. Aqui é só chão duro."
 - "Primeiro segura uma onda limpa sem escorregar no musgo. Depois a gente discute quem é bom de briga."
 
 ## TKI-ORG-96 — Adalgisa Nery
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Professora de ginástica de feira e acrobata de bambu que ensina crianças e marinheiros a rodar vara sem acertar o vizinho.
 **Aparência:** Humana de trinta e poucos anos, enxuta e rija, pele retinta com brilho seco, cabelo trançado alto com fita amarela e antebraços riscados por bambu verde. Veste camisa simples branca de gola fechada, calça azul larga e sandálias de pano no pátio aberto de Ilhote do Faroleiro Vibrante.
 **Raça:** Humano dos Templos
@@ -1834,7 +1834,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Menino que derruba o bastão paga vinte saltos na areia fofa. Não adianta fazer bico pro tio."
 
 ## TKI-ORG-97 — Odorico Guedes
-`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Guardião de fonte mineral e consertador de aqueduto que isola furos em tubos de barro usando palma esticada.
 **Aparência:** Verdante alto e anguloso, pele verde-lodo sem pelos, olhos castanhos escuros atentos e sulcos nítidos nos antebraços onde o tecido cede devagar sob esforço. Usa túnica bege curta com cinto de pano grosso e sandálias de fibra sobre as pedras úmidas do Atol do Naufrágio Fértil.
 **Raça:** Verdante
@@ -1848,7 +1848,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Pouco barco para aqui sem pedir favor e quebrar bica. Se veio só beber, enche o cantil e fecha a tampa."
 
 ## TKI-ORG-98 — Braulina Azevedo
-`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Ferreira de âncoras pequenas e lutadora de porto que carrega sacos de ferro quente sem soltar suor frio.
 **Aparência:** Caudana baixa e robusta, pele dourada muito quente ao toque, cabelo preto grosso preso com tira vermelha e cauda muscular castanho-escura enrolada frouxa atrás da cintura. Usa regata escura queimada na barra, avental pesado de couro e botas de bico duro no pátio do Forte de Ferro Perdido.
 **Raça:** Caudano
@@ -1876,7 +1876,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Não mostra arma na entrada da garganta. Eu decido quem atraca muito antes da vela chegar no cais."
 
 ## TKI-ORG-100 — Verônica Leitão
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Ajudante de escola e varredora de telhado que pratica pequenos pulos firmes entre caixotes no pátio aberto.
 **Aparência:** Pulsana jovem e baixa, cabeça lisa com três sinais naturais discretos alinhados verticalmente na testa, ombros compactos e mãos sempre mornas mesmo na chuva fina. Usa camisa branca fechada, calça cinza comprida e chinelos leves de pano diante das pilhas de caixote de Angra do Trovão Ardente.
 **Raça:** Pulsano
@@ -1904,7 +1904,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Aguento duas horas segurando cabo em tempestade, mas não aguento cinco minutos de desculpa esfarrapada."
 
 ## TKI-ORG-102 — Sinvaldo Ferraz
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Lutador veterano de praia e professor de disciplina básica que testa a base de candidatos ao torneio aberto.
 **Aparência:** Humano robusto de quarenta e cinco anos, pele queimada em tom de bronze escuro, cabelos pretos curtos com falhas nas têmporas e calos grossos no peito das mãos. Usa quimono laranja gasto com faixa azul desbotada e sandálias de corda na faixa clara de areia de Estreito do Abismo Soberano.
 **Raça:** Humano dos Templos
@@ -1932,7 +1932,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Pouco capitão sabe esperar a janela certa de vento. Quer pressa? Vai remando no fundo do vale."
 
 ## TKI-ORG-104 — Virgílio Sodré
-`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Ervateiro e consertador de esteiras de treino que faz massagem com óleo quente para aliviar mão calejada de pescador.
 **Aparência:** Humano baixo de sessenta anos, pele parda seca, barba rala branca e braços compridos de carregar feixe de capim da encosta. Usa camisa de algodão cru aberta no colarinho, calça cinza simples e sandália larga sentado no banco de madeira da Península das Conchas Solitária.
 **Raça:** Humano dos Templos
@@ -1946,7 +1946,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Não vendo milagre em frasco bonito. Vendo folha colhida cedo e descanso de duas noites."
 
 ## TKI-ORG-105 — Benedita Prates
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Guardiã de feira e vendedora de espetos de fruta que gira uma vara comprida de amora pra manter valentão longe das bancas.
 **Aparência:** Faunina mediana e rija com focinho curto castanho, pelo grosso cor de canela escura nos ombros e antebraços, pernas curtas seguras e mãos largas cheias de almofadas calejadas. Veste avental azul gasto sobre blusa branca, calça cinza presa com corda e sandálias baixas no corredor movimentado de Cais da Névoa Selvagem.
 **Raça:** Faunino
@@ -1960,7 +1960,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "A fruta doce acabou cedo porque o povo da arena comprou tudo. Leva a azeda ou volta amanhã."
 
 ## TKI-ORG-106 — Epaminondas Lemos
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: E · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Empurrador de barcaça encalhada que treina força de palma nos bancos de areia da maré baixa.
 **Aparência:** Humano baixo de tronco grosso, pele morena marcada de salitre nos ombros, bigode curto grisalho e palmas largas cheias de rachaduras secas. Veste camiseta de malha cinza furada nas axilas, bermuda escura e sandália de borracha gasta junto à rampa de areia de Cabo dos Naufragados Bravo.
 **Raça:** Humano dos Templos
@@ -1974,7 +1974,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "O sol racha o couro mas não tira a teimosia. Empurra mais uma vez que já descola da areia."
 
 ## TKI-ORG-107 — Gláucia Amaral
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Vigia de antenas e operadora de guindaste leve que corre entre telhados de oficina sem usar escada.
 **Aparência:** Humana ágil de trinta anos, pele clara tostada nos braços, cabelo ruivo curto preso por presilha de latão e olhos atentos acostumados a ler fumaça distante. Usa macacão cinza sem mangas por cima de camisa preta, cinto de chaves e botas macias na passarela alta de Porto do Tubarão Dourado.
 **Raça:** Humano dos Templos
@@ -2002,7 +2002,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Meu braço fecha a passagem inteira da fenda. Pensa duas vezes antes de saltar com espada erguida."
 
 ## TKI-ORG-109 — Rosalvo Peixoto
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Estivador de peças de navio e lutador de cais que mede quem aguenta carga dupla na ponte de ferro.
 **Aparência:** Caudano compacto e musculoso, pele queimada sempre quente ao toque, cabelo preto grosso e cauda peluda parda sacudindo devagar atrás do macacão cortado nos joelhos. Usa regata escura colada de suor, luvas gastas sem dedos e botas curtas pesadas junto aos guinchos de Fondeadouro de Ferro Sagrado.
 **Raça:** Caudano
@@ -2016,7 +2016,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Se teu barco não traz prato grande de carne seca, nem adianta acenar pro lado do guincho."
 
 ## TKI-ORG-110 — Zulma Espínola
-`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Vigia de praia e mergulhadora rasa que sente a aproximação de botes piratas no silêncio do nevoeiro matinal.
 **Aparência:** Buziana esguia e silenciosa, pele fria cor de madrepérola sem brilho exagerado, casca endurecida nos ombros e nas canelas, veios azulados finos perto da clavícula. Usa camisa de algodão cinza com gola fechada, calça escura até o meio da panturrilha e pés descalços na areia úmida de Cabo do Crepúsculo Branco.
 **Raça:** Buziano
@@ -2030,7 +2030,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Se o teu barco sair fazendo espuma branca agora, vão cercar na curva do farol. Espera a brisa cair."
 
 ## TKI-ORG-111 — Zacarias Novais
-`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Professor de escadaria e guardião de sino pequeno que treina novatos a pular entre degraus lisos sem perder o ar.
 **Aparência:** Pulsano baixo e largo no tórax, cabeça lisa exibindo três sinais naturais em linha vertical discreta na testa, orelhas levemente pontudas e palmas sempre quentes. Veste túnica curta cinza de mangas dobradas, calça larga preta e sandálias de corda fina nas escadas do Pico da Calmaria Alto.
 **Raça:** Pulsano
@@ -2044,7 +2044,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "O sino não toca por força de braço. Toca quando o corpo inteiro para no mesmo tempo."
 
 ## TKI-ORG-112 — Hermínia Calmon
-`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Guardadora de estábulo e condutora de trenó que usa vara longa para guiar cargas sobre encosta de gelo.
 **Aparência:** Faunina compacta com focinho curto de raposa-ártica, pelo grosso creme sujo e cinza-chumbo nas bochechas e ombros, mãos largas com almofadas grossas e pernas firmes no gelo duro. Usa casaco curto acolchoado cinza, calça de lã grossa e botas ferradas na entrada da trilha de Passagem da Alvorada Vibrante.
 **Raça:** Faunino
@@ -2072,7 +2072,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Arrumo teu mastro por três sacos de arroz e meia hora de briga honesta na areia."
 
 ## TKI-ORG-114 — Lindalva Serpa
-`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Cozinheira de pensão nevada que serve caldo quente em silêncio e acalma brigas entre marujos congelados.
 **Aparência:** Humana de cinquenta e poucos anos, baixa e cheia, pele clara rosada no nariz pelo frio, cabelo castanho preso sob lenço azul escuro e mãos ágeis cheias de marcas de panela. Usa avental cinza sobre vestido de lã grossa e meias felpudas dentro da sala enfumaçada de Cais da Calmaria Distante.
 **Raça:** Humano dos Templos
@@ -2086,7 +2086,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Aqui dentro não entra fúria de convés. Baixa o peito e toma o caldo antes que vire gelo."
 
 ## TKI-ORG-115 — Eulálio Brito
-`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Norte · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Guardador de estufa aquecida e curandeiro discreto que trata ferida de frio nas mãos de pescadores.
 **Aparência:** Verdante alto e anguloso, pele verde-lodo lisa e mais opaca no clima frio, olhos âmbar vivos e sulcos estreitos ao longo dos antebraços flexíveis. Veste túnica cinza de tecido grosso por baixo de um xale pardo sem broche e chinelos fechados dentro da estufa de vidro de Costa dos Pescadores Silenciosa.
 **Raça:** Verdante
@@ -2114,7 +2114,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Já derrubei três sujeitos maiores que eu só escolhendo a hora certa do empurrão. Presta atenção."
 
 ## TKI-ORG-117 — Bartolomeu Góis
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Contrabandista de informação e ex-vigia de frota que atravessa bloqueios sem deixar sinal de fumaça ou barulho.
 **Aparência:** Buziano alto de porte imóvel, pele fria cor de madrepérola marcada por cicatriz fina no queixo, casca espessa de búzio nos ombros e veios violetas finos pulsando nas têmporas. Usa casaco azul escuro fechado até o pescoço, calça reta preta e botas leves sem salto sobre as pedras de Planalto da Calmaria Alto.
 **Raça:** Buziano
@@ -2128,7 +2128,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Informação velha custa caro igual peixe passado. Fala logo o que você quer saber e paga antes."
 
 ## TKI-ORG-118 — Quitéria Bicalho
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: A · raça: Pulsanos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Mestra de equilíbrio e instrutora de salto raso que guarda a torre de vigia da entrada da cidadela.
 **Aparência:** Pulsana baixa e compacta, cabeça lisa com três sinais naturais pequenos alinhados em arco discreto na testa, peito firme e palmas quentes apoiadas no muro. Veste uniforme cinza de gola alta, faixa escura fina na cintura e sapatos de pano reforçados na beirada alta de Vila do Segredo Fértil.
 **Raça:** Pulsano
@@ -2142,7 +2142,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Aquele barco lá fora tá tentando entrar sem bater o sino. Segura teu grupo aqui enquanto eu aviso."
 
 ## TKI-ORG-119 — Inocêncio Tavares
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: C · raça: Fauninos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Condutor de barcaça fluvial e instrutor de remo firme que gira vara de encosto para livrar o casco de tronco submerso.
 **Aparência:** Faunino atarracado com focinho curto cinza escuro, pelo grosso em tom de canela nos antebraços fortes e no pescoço, pernas curtas firmes e mãos largas de almofadas calejadas. Usa camisa branca suada sem botões, calção marrom gasto e chapéu de palha torto junto ao leme de Praia do Ouro Velho Luminosa.
 **Raça:** Faunino
@@ -2156,7 +2156,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "O motor novo ajuda na calmaria, mas quando a água enche de galho só meu braço resolve."
 
 ## TKI-ORG-120 — Sebastiana Moura
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: civil · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Lavadeira de quimonos e benzedeira prática de ombro cansado que ensina alongamento simples às mocinhas do porto.
 **Aparência:** Humana madura de mãos enrugadas e firmes, pele morena clara brilhando de sabão, cabelos grisalhos em trança grossa e braços fortes de esfregar pano grosso em pedra. Usa vestido simples cinza arregaçado acima dos joelhos, avental molhado e sandálias de corda à beira do tanque de Canal da Bruma Pacífico.
 **Raça:** Humano dos Templos
@@ -2170,7 +2170,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Estica esse braço até estalar leve e para de carregar balde torto. Depois reclama de dor à toa."
 
 ## TKI-ORG-121 — Fortunato Agrela
-`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Sul · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Porteiro de galpão de sal e sparring de bairro que derruba caloteiro da prancha com um empurrão seco de palma.
 **Aparência:** Humano baixo e musculoso, pele retinta curtida de sol aberto, cabeça raspada e cicatriz fina no lábio superior. Usa camiseta cinza sem manga, bermuda azul de lona grossa e cinto de corda encostado na pilha de sacas de Rocha dos Naufragados Branca.
 **Raça:** Humano dos Templos
@@ -2184,7 +2184,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Não precisa armar briga grande aqui. Empurrei uma vez, caiu sentado na água e acabou a conversa."
 
 ## TKI-ORG-122 — Raimunda Arantes
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Verdantes · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Guardiã de represa velha e professora de flexibilidade muscular que ensina jovens a curar torção sem desespero.
 **Aparência:** Verdante alta e ereta, pele verde-lodo lisa e limpa, orelhas estreitas, olhos castanhos calmos e sulcos nítidos nos pulsos que se alongam quando segura pedra pesada. Veste túnica bege larga com cinto cinza e sandálias de fibra diante das pedras claras de Atol da Alvorada Oculto.
 **Raça:** Verdante
@@ -2198,7 +2198,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Povo da feira já perdeu o medo da pele verde quando viu quem conserta a comporta na enchente."
 
 ## TKI-ORG-123 — Gasparino Capanema
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Caudanos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Ferreiro jovem de ferramentas leves e briguento alegre que aposta empurrão de palma com viajantes do porto.
 **Aparência:** Caudano compacto e largo de ombros, pele dourada quente, cabelo preto curto espetado e cauda muscular parda presa solta sobre o cinto de couro cru. Usa regata azul gasta, calça de algodão cinza e luvas de couro raspado diante da pequena forja aberta de Forte do Falcão Antigo.
 **Raça:** Caudano
@@ -2212,7 +2212,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Se eu perder essa aposta, pago tigela dupla de arroz pro vencedor lá na barraca da esquina."
 
 ## TKI-ORG-124 — Otília Vilela
-`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Oeste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: B · raça: Buzianos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Pilota de bote raso e guia noturna que esconde passageiros perseguidos entre fendas geladas da costa.
 **Aparência:** Buziana de estatura mediana, postura reta, pele fria cor de madrepérola fosca, casca rija de búzio nas costas das mãos e nos ombros, veios azulados fracos no pescoço magro. Veste capa curta parda sobre blusa cinza fechada e botas de sola mole no trapiche estreito de Escarpada das Almas Profunda.
 **Raça:** Buziano
@@ -2254,7 +2254,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Treinar aqui no atol sem comer duas tigelas cheias é pedir pra dormir de cara na poeira."
 
 ## TKI-ORG-127 — Valério Capistrano
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Ajudante de hangar e consertador de mastros curtos que usa cabo de freixo para barrar curiosos perto das oficinas.
 **Aparência:** Humano magro e jovem, pele oliva clara com marcas de graxa nos braços, cabelo castanho despejado na testa e postura atenta nos calcanhares. Veste camisa cinza de mangas dobradas, calça de brim azul e sapato fechado de couro na beira da rampa de Rocha da Maré Vibrante.
 **Raça:** Humano dos Templos
@@ -2282,7 +2282,7 @@ ID: a definir; 38 anos; Costureira de quimonos; Cratera do Punho do Céu (Novo M
 - "Quem puxar arma perto da cisterna vai beber areia antes de chegar no bote."
 
 ## TKI-ORG-129 — Hilário Gusmão
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · rank: D · raça: Humanos dos Templos · sistema: ki · coleção: KI_PERSONAGENS`
 **Papel:** Vigia de depósito de redes e professor de salto curto com vara que afugenta ladrões de peixe na praia aberta.
 **Aparência:** Humano enxuto de meia-idade, pele clara manchada de sol, bigode ralo castanho e pernas finas firmes de andar descalço em pedra molhada. Usa camisa azul desbotada, calça enrolada nos joelhos e chapéu de palha preso sob o queixo junto ao varal de redes de Pontal das Conchas Fértil.
 **Raça:** Humano dos Templos

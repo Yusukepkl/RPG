@@ -6,7 +6,7 @@
 [mestre] **Escolha A 4:** O baú sai pelo portal, {2} também, e {1} volta só para agradecer aos gritos.
 [mestre] **Escolha B 4:** O fidalgo põe as pedras no próprio bolso e agradece com dois dedos.
 [mestre] **Escolha C 4:** O portal abre a um metro do bote e a dois da água. {1} chama aquilo de aterrissagem.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":18,"id":"EVC-019","culture":3,"scope":"local","title":"Desacato à torre","regions":["West Blue"],"figures":["CAN-MAGNA-SWING","CAN-FINRAL-ROULACASE"],"t":{"sinal":"§Sinal","a":["Atrasar a guarda até o baú sair","Capa limpa bate igual","ferida","§Escolha A 4",2],"b":["Dizer ao fidalgo onde o portal abre","Eles são de voltar","nome","§Escolha B 4",-2,["paga"]],"c":["Deixar o bote pronto nos fundos","Rajada de aviso não tem dono","casco","§Escolha C 4",1]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":18,"id":"EVC-019","culture":3,"scope":"local","title":"Desacato à torre","regions":["Mar do Oeste"],"figures":["CAN-MAGNA-SWING","CAN-FINRAL-ROULACASE"],"t":{"sinal":"§Sinal","a":["Atrasar a guarda até o baú sair","Capa limpa bate igual","ferida","§Escolha A 4",2],"b":["Dizer ao fidalgo onde o portal abre","Eles são de voltar","nome","§Escolha B 4",-2,["paga"]],"c":["Deixar o bote pronto nos fundos","Rajada de aviso não tem dono","casco","§Escolha C 4",1]}} -->
 
 ## EVC-020 — As ovelhas do trigo
 `cultura: Reinos de Grimórios (Black Clover) · coleção: CULTURE_EVENTS`
@@ -15,7 +15,7 @@
 [mestre] **Escolha B 4:** Cai um grão. O barulho do pão parando de ser mastigado se ouve no cais inteiro.
 [mestre] **Escolha C 1:** Trocar sal e carne do navio pelo trigo do brigue
 [mestre] **Escolha C 4:** O trigo volta para o silo. {1} divide o pão ao meio, o que os moleiros nunca tinham visto.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":19,"id":"EVC-020","culture":3,"scope":"local","title":"As ovelhas do trigo","regions":["South Blue"],"figures":["CAN-CHARMY-PAPPITSON"],"t":{"sinal":"§Sinal","a":["Fechar a prancha junto com os moleiros","Os fiscais são de duelo","casco","§Escolha A 4",2,["paz"]],"b":["Carregar as sacas dos fiscais","Se cair um grão, ela vai saber","nome","§Escolha B 4",-2,["paga"]],"c":["§Escolha C 1","O fidalgo cobra a ofensa","comida","§Escolha C 4",1]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":19,"id":"EVC-020","culture":3,"scope":"local","title":"As ovelhas do trigo","regions":["Mar do Sul"],"figures":["CAN-CHARMY-PAPPITSON"],"t":{"sinal":"§Sinal","a":["Fechar a prancha junto com os moleiros","Os fiscais são de duelo","casco","§Escolha A 4",2,["paz"]],"b":["Carregar as sacas dos fiscais","Se cair um grão, ela vai saber","nome","§Escolha B 4",-2,["paga"]],"c":["§Escolha C 1","O fidalgo cobra a ofensa","comida","§Escolha C 4",1]}} -->
 
 ## EVC-021 — O livro que não virou cinza
 `cultura: Reinos de Grimórios (Black Clover) · coleção: CULTURE_EVENTS`
@@ -25,7 +25,7 @@
 [mestre] **Escolha B 4:** As moedas chegam frias. À noite, uma página aparece dobrada debaixo do travesseiro do capitão, em branco.
 [mestre] **Escolha C 1:** Ler as cartas presas na capa e achar a família
 [mestre] **Escolha C 4:** A última carta é de uma filha. Quando leem o nome dela em voz alta, o livro para de estalar.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":20,"id":"EVC-021","culture":3,"scope":"local","title":"O livro que não virou cinza","regions":["Grand Line"],"figures":["NPC-007"],"t":{"sinal":"§Sinal","a":["Escoltar o livro pela ponte","§Escolha A 2","ferida","§Escolha A 4",2],"b":["Contar ao colecionador por onde ela vai","O livro ouve tudo","nome","§Escolha B 4",-2,["paga"]],"c":["§Escolha C 1","Leva um dia inteiro","dia","§Escolha C 4",1]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":20,"id":"EVC-021","culture":3,"scope":"local","title":"O livro que não virou cinza","regions":["Grande Linha"],"figures":["NPC-007"],"t":{"sinal":"§Sinal","a":["Escoltar o livro pela ponte","§Escolha A 2","ferida","§Escolha A 4",2],"b":["Contar ao colecionador por onde ela vai","O livro ouve tudo","nome","§Escolha B 4",-2,["paga"]],"c":["§Escolha C 1","Leva um dia inteiro","dia","§Escolha C 4",1]}} -->
 
 ## EVC-022 — Estaleiros de braços cruzados
 `cultura: Reinos de Grimórios (Black Clover) · coleção: CULTURE_EVENTS`
@@ -34,7 +34,7 @@
 [mestre] **Escolha A 4:** Vêm nove pelos fundos e voltam nove, mais devagar. {1} grita que o bando é incrível. O porto ouve.
 [mestre] **Escolha B 4:** Pagam bem. De noite, alguém afrouxa o leme do bando, só um pouco.
 [mestre] **Escolha C 4:** {2} diz que não está com fome. Repete duas vezes.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":21,"id":"EVC-022","culture":3,"scope":"regional","title":"Estaleiros de braços cruzados","regions":["Grand Line"],"figures":["CAN-ASTA","CAN-NOELLE-SILVA"],"t":{"sinal":"§Sinal","a":["§Escolha A 1","Corsário gosta de greve","ferida","§Escolha A 4",2],"b":["Trabalhar para os nobres no lugar deles","Prego mal batido também é recado","casco","§Escolha B 4",-2,["paga"]],"c":["Dividir a comida do porão com o piquete","Greve comprida, panela curta","comida","§Escolha C 4",1,["paz"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":21,"id":"EVC-022","culture":3,"scope":"regional","title":"Estaleiros de braços cruzados","regions":["Grande Linha"],"figures":["CAN-ASTA","CAN-NOELLE-SILVA"],"t":{"sinal":"§Sinal","a":["§Escolha A 1","Corsário gosta de greve","ferida","§Escolha A 4",2],"b":["Trabalhar para os nobres no lugar deles","Prego mal batido também é recado","casco","§Escolha B 4",-2,["paga"]],"c":["Dividir a comida do porão com o piquete","Greve comprida, panela curta","comida","§Escolha C 4",1,["paz"]]}} -->
 
 ## EVC-023 — Nuvens da cor errada
 `cultura: Reinos de Grimórios (Black Clover) · coleção: CULTURE_EVENTS`
@@ -43,7 +43,7 @@
 [mestre] **Escolha B 4:** Metade das pedras vira lucro. A outra metade vira um buraco redondo na despensa.
 [mestre] **Escolha C 1:** Puxar os barcos pequenos para o corredor de vento
 [mestre] **Escolha C 4:** O último é um bote com um galo na proa. {2} segura o vento mais um pouco, sem que ninguém peça.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":22,"id":"EVC-023","culture":3,"scope":"regional","title":"Nuvens da cor errada","regions":["Grand Line"],"figures":["CAN-MEREOLEONA-VERMILLION","CAN-YUNO"],"t":{"sinal":"§Sinal","a":["Fechar a fuga pelo mar","Quem foge de {1} foge com vontade","casco","§Escolha A 4",2,["paz"]],"b":["Catar pedra carregada na beira da zona","Elas não gostam de porão","casco","§Escolha B 4",-1,["paga"]],"c":["§Escolha C 1","O vento é de graça, o braço não","dia","§Escolha C 4",1]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":22,"id":"EVC-023","culture":3,"scope":"regional","title":"Nuvens da cor errada","regions":["Grande Linha"],"figures":["CAN-MEREOLEONA-VERMILLION","CAN-YUNO"],"t":{"sinal":"§Sinal","a":["Fechar a fuga pelo mar","Quem foge de {1} foge com vontade","casco","§Escolha A 4",2,["paz"]],"b":["Catar pedra carregada na beira da zona","Elas não gostam de porão","casco","§Escolha B 4",-1,["paga"]],"c":["§Escolha C 1","O vento é de graça, o braço não","dia","§Escolha C 4",1]}} -->
 
 ## EVC-024 — O velhinho da plaqueta
 `cultura: Reinos de Grimórios (Black Clover) · coleção: CULTURE_EVENTS`
@@ -51,24 +51,24 @@
 [mestre] **Escolha A 4:** A tenda treme e fica. {1} aperta a mão do capitão com as duas mãos e pergunta se ele sabe fazer algum truque.
 [mestre] **Escolha B 4:** O bando ganha um baú de mapas errados. {1} aplaude e se oferece para ler os erros.
 [mestre] **Escolha C 4:** O capitão pisca. O baú está de volta no lugar, e {1} do outro lado da rua, acenando.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":23,"id":"EVC-024","culture":3,"scope":"raro","title":"O velhinho da plaqueta","regions":["East Blue"],"figures":["CAN-JULIUS-NOVACHRONO"],"t":{"sinal":"§Sinal","a":["Segurar quem corta a corda","São dois, e têm pressa","ferida","§Escolha A 4",2],"b":["Subir o lance do velhinho","Ele vai ficar feliz com a disputa","moedas","§Escolha B 4",0],"c":["Levar um baú na confusão","O relógio dele anda esquisito","nome","§Escolha C 4",-2]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":23,"id":"EVC-024","culture":3,"scope":"raro","title":"O velhinho da plaqueta","regions":["Mar do Leste"],"figures":["CAN-JULIUS-NOVACHRONO"],"t":{"sinal":"§Sinal","a":["Segurar quem corta a corda","São dois, e têm pressa","ferida","§Escolha A 4",2],"b":["Subir o lance do velhinho","Ele vai ficar feliz com a disputa","moedas","§Escolha B 4",0],"c":["Levar um baú na confusão","O relógio dele anda esquisito","nome","§Escolha C 4",-2]}} -->
 
 ## EVC-079 — Feira das Capas Costuradas
 `cultura: Reinos de Grimórios (Black Clover) · coleção: CULTURE_EVENTS`
 [mestre] **Sinal:** Bandeiras vão de uma torre à outra, e páginas viram sozinhas no vento. Um violino acompanha. {1} espera, de agulha na mão, dois caixotes de cola que ainda estão no trapiche.
 [mestre] **Escolha A 4:** {1} costura o diário de bordo do capitão numa capa nova. Tem uma mão do contramestre marcada nela.
 [mestre] **Escolha B 4:** O bando sai com pão de mel e um livro sobre patos, que ninguém lembra de ter comprado.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":78,"id":"EVC-079","culture":3,"scope":"festa","title":"Feira das Capas Costuradas","regions":["Grand Line"],"figures":["PESSOA-ODAIR-MESQUITA"],"t":{"sinal":"§Sinal","a":["Carregar os caixotes ladeira acima","Cola fresca pega em tudo","dia","§Escolha A 4",1],"b":["Passear entre as bancas","Não se dobra a ponta da página","","§Escolha B 4",1,["alegria"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":78,"id":"EVC-079","culture":3,"scope":"festa","title":"Feira das Capas Costuradas","regions":["Grande Linha"],"figures":["PESSOA-ODAIR-MESQUITA"],"t":{"sinal":"§Sinal","a":["Carregar os caixotes ladeira acima","Cola fresca pega em tudo","dia","§Escolha A 4",1],"b":["Passear entre as bancas","Não se dobra a ponta da página","","§Escolha B 4",1,["alegria"]]}} -->
 
 ## EVC-080 — Noite dos Fornos Abertos
 `cultura: Reinos de Grimórios (Black Clover) · coleção: CULTURE_EVENTS`
 [mestre] **Sinal:** Canela e baunilha descem até a água. Todos os fornos da vila estão abertos, e a roda canta. No moinho, a pá travou na hora da última fornada. {1} dá um tapa nela, sem resultado.
 [mestre] **Escolha A 4:** Destrava de repente. O capitão gira meia volta com ela, e a roda aplaude achando que é dança.
 [mestre] **Escolha B 4:** O bando não recusa nenhum. Dormem todos sentados.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":79,"id":"EVC-080","culture":3,"scope":"festa","title":"Noite dos Fornos Abertos","regions":["South Blue"],"figures":["PESSOA-IOLANDA-BASTOS"],"t":{"sinal":"§Sinal","a":["Consertar a pá do moinho","A pá destrava de repente","ferida","§Escolha A 4",1],"b":["Aceitar o primeiro pão","Recusar pão partido à mão é ofensa","","§Escolha B 4",1,["alegria"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":79,"id":"EVC-080","culture":3,"scope":"festa","title":"Noite dos Fornos Abertos","regions":["Mar do Sul"],"figures":["PESSOA-IOLANDA-BASTOS"],"t":{"sinal":"§Sinal","a":["Consertar a pá do moinho","A pá destrava de repente","ferida","§Escolha A 4",1],"b":["Aceitar o primeiro pão","Recusar pão partido à mão é ofensa","","§Escolha B 4",1,["alegria"]]}} -->
 
 ## GRI-EV-01 — Pão Quente e Aposta na Baía
-`cultura: Reinos de Grimórios (Black Clover) · região: South Blue · tipo: encontro · figuras: GRI-ORG-04 · coleção: GRIMORIOS_EVENTOS`
+`cultura: Reinos de Grimórios (Black Clover) · região: Mar do Sul · tipo: encontro · figuras: GRI-ORG-04 · coleção: GRIMORIOS_EVENTOS`
 [mestre] **Sinal:** Um cheiro doce atravessa as docas de {ilha} enquanto {1} desafia os marinheiros a provar uma torta apimentada.
 [mestre] **Escolha A 1:** Aceitar um pedaço e elogiar o tempero sem reclamar
 [mestre] **Escolha A 4:** A cozinha toda ri junta e entrega cestos de pão fresco.
@@ -78,7 +78,7 @@
 [mestre] **Escolha C 4:** A risada acaba quando o primeiro marinheiro pede três baldes de água.
 
 ## GRI-EV-02 — Capa Perdida no Vento das Torres
-`cultura: Reinos de Grimórios (Black Clover) · região: West Blue · tipo: encontro · figuras: GRI-ORG-07 · coleção: GRIMORIOS_EVENTOS`
+`cultura: Reinos de Grimórios (Black Clover) · região: Mar do Oeste · tipo: encontro · figuras: GRI-ORG-07 · coleção: GRIMORIOS_EVENTOS`
 [mestre] **Sinal:** A rajada leva uma bolsa de couro em {ilha}, e {1} corre pela ponte tentando salvar um livro antes de cair na água.
 [mestre] **Escolha A 1:** Estender um gancho de madeira e pescar a bolsa seca
 [mestre] **Escolha A 4:** O livro volta ileso e garante um bom conselho sobre rotas.
@@ -88,7 +88,7 @@
 [mestre] **Escolha C 4:** O dinheiro aparece rápido sob olhar frio de quem esperava ajuda.
 
 ## GRI-EV-03 — Pintura Improvisada no Cais
-`cultura: Reinos de Grimórios (Black Clover) · região: Grand Line · tipo: encontro · figuras: GRI-CAN-rill-boismortier · coleção: GRIMORIOS_EVENTOS`
+`cultura: Reinos de Grimórios (Black Clover) · região: Grande Linha · tipo: encontro · figuras: GRI-CAN-rill-boismortier · coleção: GRIMORIOS_EVENTOS`
 [mestre] **Sinal:** Telas coloridas secam ao vento em {ilha}, onde {1} procura tinta azul nova para terminar o horizonte.
 [mestre] **Escolha A 1:** Doar um resto de pigmento limpo do paiol do navio
 [mestre] **Escolha A 4:** A gratidão animada rende um belo quadro do casco e boas risadas.
@@ -98,7 +98,7 @@
 [mestre] **Escolha C 4:** A proposta é recusada com um sorriso distraído.
 
 ## GRI-EV-04 — Chá Amargo com a Capitã
-`cultura: Reinos de Grimórios (Black Clover) · região: Grand Line · tipo: encontro · figuras: GRI-CAN-charlotte-roselei · coleção: GRIMORIOS_EVENTOS`
+`cultura: Reinos de Grimórios (Black Clover) · região: Grande Linha · tipo: encontro · figuras: GRI-CAN-charlotte-roselei · coleção: GRIMORIOS_EVENTOS`
 [mestre] **Sinal:** Debaixo das roseiras claras de {ilha}, {1} observa em silêncio a fila de recrutas treinando esgrima.
 [mestre] **Escolha A 1:** Cumprimentar com firmeza sem fazer piada de romance
 [mestre] **Escolha A 4:** O respeito sincero rende aviso útil sobre patrulhas adiante.
@@ -108,7 +108,7 @@
 [mestre] **Escolha C 4:** O olhar frio encerra o papo no meio da frase.
 
 ## GRI-EV-05 — Garuas de Fogo na Zona de Mana
-`cultura: Reinos de Grimórios (Black Clover) · região: Grand Line · tipo: zona_perigosa · figuras: GRI-ORG-16 · coleção: GRIMORIOS_EVENTOS`
+`cultura: Reinos de Grimórios (Black Clover) · região: Grande Linha · tipo: zona_perigosa · figuras: GRI-ORG-16 · coleção: GRIMORIOS_EVENTOS`
 [mestre] **Sinal:** O céu gira entre chuva fria e faísca clara perto de {ilha}, enquanto {1} manda recolher as velas altas.
 [mestre] **Escolha A 1:** Abaixar o velame e atravessar só no remo curto
 [mestre] **Escolha A 4:** O braço cansa muito mas o navio cruza intacto o redemoinho.
@@ -118,7 +118,7 @@
 [mestre] **Escolha C 4:** A pedra vale bem, porém a proa volta chamuscada.
 
 ## GRI-EV-06 — Ponte Quebrada na Masmorra Alta
-`cultura: Reinos de Grimórios (Black Clover) · região: West Blue · tipo: zona_perigosa · figuras: GRI-ORG-12 · coleção: GRIMORIOS_EVENTOS`
+`cultura: Reinos de Grimórios (Black Clover) · região: Mar do Oeste · tipo: zona_perigosa · figuras: GRI-ORG-12 · coleção: GRIMORIOS_EVENTOS`
 [mestre] **Sinal:** Pedras rolam abaixo das tábuas suspensas em {ilha}; {1} testa o giz no chão antes de dar mais um passo.
 [mestre] **Escolha A 1:** Improvisar prancha firme com tábuas reservas de bordo
 [mestre] **Escolha A 4:** A ponte improvisada segura a equipe inteira na volta.
@@ -148,7 +148,7 @@
 [mestre] **Escolha C 4:** Os portões somem num piscar e mandam o intruso de volta à porta.
 
 ## GRI-EV-09 — Bigorna Fria no Cais Real
-`original: sim · cultura: Reinos de Grimórios (Black Clover) · região: Grand Line · tipo: comercio · figuras: GRI-ORG-05 · coleção: GRIMORIOS_EVENTOS`
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · região: Grande Linha · tipo: comercio · figuras: GRI-ORG-05 · coleção: GRIMORIOS_EVENTOS`
 [mestre] **Sinal:** O braseiro chiou baixo no galpão de {ilha}; {1} recusa o pedido de um nobre apressado enquanto falta carvão seco para fechar as fivelas da frota.
 [mestre] **Escolha A 1:** Vender carvão enxuto do paiol pelo preço de feira sem cobrar urgência
 [mestre] **Escolha A 4:** A forja volta a rugir, e as travas do leme do bando saem reforçadas no capricho.
@@ -158,7 +158,7 @@
 [mestre] **Escolha C 4:** A bolsa pesa com moedas boas, mas o martelo bate seco e a oficina fecha a cortina.
 
 ## GRI-EV-10 — Rolo de Mapa com Margem Molhada
-`original: sim · cultura: Reinos de Grimórios (Black Clover) · região: West Blue · tipo: investigacao · figuras: GRI-ORG-11 · coleção: GRIMORIOS_EVENTOS`
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · região: Mar do Oeste · tipo: investigacao · figuras: GRI-ORG-11 · coleção: GRIMORIOS_EVENTOS`
 [mestre] **Sinal:** A mesa de {ilha} cheira a salmoura e cola velha; {1} aponta um furo de prego em cima da enseada riscada à mão num rolo que chegou sem remetente.
 [mestre] **Escolha A 1:** Comparar a marca da agulha com os diários do porto para achar o barco certo
 [mestre] **Escolha A 4:** O rastro leva a um galpão de fundo onde fiscais escondiam pedras fora do registro.
@@ -168,7 +168,7 @@
 [mestre] **Escolha C 4:** O dinheiro entra depressa, mas a mesa de mapas risca o nome do bando do caderno.
 
 ## GRI-EV-11 — Boato do Saco de Centeio Pesado
-`original: sim · cultura: Reinos de Grimórios (Black Clover) · região: Grand Line · tipo: boato · figuras: GRI-ORG-18 · coleção: GRIMORIOS_EVENTOS`
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · região: Grande Linha · tipo: boato · figuras: GRI-ORG-18 · coleção: GRIMORIOS_EVENTOS`
 [mestre] **Sinal:** Farinha branca cobre o avental na porta do forno em {ilha}; {1} cochicha que uma carroça da capital trouxe sacos com areia grossa no fundo para enganar a vila.
 [mestre] **Escolha A 1:** Abrir um saco diante dos moradores e mostrar o truque da balança
 [mestre] **Escolha A 4:** O carroceiro foge deixando o trigo limpo, e a padaria separa pão quente para a viagem.
@@ -188,7 +188,7 @@
 [mestre] **Escolha C 4:** Vinhas frias prendem o tornozelo até o bando devolver a carga de botica na porta.
 
 ## GRI-EV-13 — Lanterna Apagada no Arco da Corrente
-`original: sim · cultura: Reinos de Grimórios (Black Clover) · região: Grand Line · tipo: encontro · figuras: GRI-ORG-14 · coleção: GRIMORIOS_EVENTOS`
+`original: sim · cultura: Reinos de Grimórios (Black Clover) · região: Grande Linha · tipo: encontro · figuras: GRI-ORG-14 · coleção: GRIMORIOS_EVENTOS`
 [mestre] **Sinal:** O arco de pedra azulada pinga devagar em {ilha}; {1} pede silêncio com a mão espalmada enquanto escuta o estalo do mar abaixo das cúpulas.
 [mestre] **Escolha A 1:** Recolher o pano das velas e esperar a corrente mudar sem bater remo
 [mestre] **Escolha A 4:** A travessia corre lisa, e o vigia aponta uma poita segura longe da rebentação.

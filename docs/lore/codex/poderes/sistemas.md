@@ -116,7 +116,7 @@
 ## SYS-001 — Haki
 `coleção: DB.powerSystems`
 **Origem / Natureza:** Ambição humana refinada em três manifestações (Observação, Armamento, Rei), conforme UNIVERSAL_POWERS_4.
-**Aquisição & Treino:** Despertar tardio por pressão extrema, combate real ou mentoria severa. Extremamente raro no East Blue — trava canônica preservada.
+**Aquisição & Treino:** Despertar tardio por pressão extrema, combate real ou mentoria severa. Extremamente raro no Mar do Leste — trava canônica preservada.
 **Limites & Custos:** Desgaste mental contínuo (Observação cai sob pânico), exaustão física (Armamento desliga ao esgotar vigor), risco de desmaio em choque de vontades.
 **Interação Especial:** Permite tocar o corpo real de Logias e afetar maldições em ilhas Jujutsu em arcos avançados (por acoplar vontade espiritual ao impacto).
 **O que NÃO faz:** Não anula magia elemental de Grimório, chakra Shinobi já materializado nem regeneração biológica mutante.

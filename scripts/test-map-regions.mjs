@@ -13,8 +13,8 @@ const html = fs.readFileSync(path.join(process.cwd(), 'public', 'game.html'), 'u
 const SCALE = ['E', 'D', 'C', 'B', 'A', 'S', 'SS', 'SSS'];
 /** Faixas combinadas com o Jhon e com a lore (PR 14). */
 const EXPECTED = {
-  'East Blue': ['E', 'C'], 'West Blue': ['E', 'B'], 'North Blue': ['D', 'B'], 'South Blue': ['D', 'B'],
-  'Grand Line': ['B', 'S'], 'Ilha dos Homens-Peixe': ['B', 'A'], 'Ilhas do Céu': ['B', 'SS'],
+  'Mar do Leste': ['E', 'C'], 'Mar do Oeste': ['E', 'B'], 'Mar do Norte': ['D', 'B'], 'Mar do Sul': ['D', 'B'],
+  'Grande Linha': ['B', 'S'], 'Ilha dos Homens-Peixe': ['B', 'A'], 'Ilhas do Céu': ['B', 'SS'],
   'Novo Mundo': ['A', 'SSS'], 'Portal do Inferno': ['S', 'SS'], 'Inferno': ['SS', 'SSS']
 };
 
@@ -57,15 +57,15 @@ t('MAP-02 toda ilha do códex fica dentro da faixa da sua região (Secreta +1, L
     return idx < RANK_TIERS.indexOf(r.min) || idx > RANK_TIERS.indexOf(r.max) || i.region !== r.region;
   }).map(i => i.code + ':' + i.tier)`);
   assert.deepEqual(out, []);
-  const eb = run(sb, `[...new Set(ALL_ISLANDS.filter(i => i.region === 'East Blue' && i.specialZone === 'Superfície').map(i => i.tier))].sort()`);
-  assert.deepEqual(eb, ['C', 'D', 'E'], 'East Blue comum só tem E, D e C');
+  const eb = run(sb, `[...new Set(ALL_ISLANDS.filter(i => i.region === 'Mar do Leste' && i.specialZone === 'Superfície').map(i => i.tier))].sort()`);
+  assert.deepEqual(eb, ['C', 'D', 'E'], 'Mar do Leste comum só tem E, D e C');
   const nm = run(sb, `[...new Set(ALL_ISLANDS.filter(i => i.region === 'Novo Mundo').map(i => i.tier))]`);
   nm.forEach(tr => assert.ok(SCALE.indexOf(tr) >= SCALE.indexOf('A'), 'Novo Mundo começa em A: ' + tr));
 });
 
-t('MAP-03 Ilhas do Céu só acima da Grand Line e do Novo Mundo', () => {
+t('MAP-03 Ilhas do Céu só acima da Grande Linha e do Novo Mundo', () => {
   const seas = run(sb, `[...new Set(ALL_ISLANDS.filter(i => i.specialZone === 'Ilha do Céu').map(i => i.sea))].sort()`);
-  assert.deepEqual(seas, ['Grand Line', 'Novo Mundo']);
+  assert.deepEqual(seas, ['Grande Linha', 'Novo Mundo']);
   assert.equal(run(sb, `ALL_ISLANDS.filter(i => i.specialZone === 'Ilha do Céu').every(i => i.region === 'Ilhas do Céu')`), true);
 });
 
@@ -82,7 +82,7 @@ t('MAP-04 Ilha dos Homens-Peixe, Portal GL-013 e Inferno existem como lugares', 
   assert.equal(r.names, r.total, 'nomes únicos');
   assert.equal(r.hp.name, 'Ilha dos Homens-Peixe');
   assert.equal(r.hp.region, 'Ilha dos Homens-Peixe');
-  assert.match(r.hp.background, /Red Line/);
+  assert.match(r.hp.background, /Linha Vermelha/);
   assert.equal(r.gate.region, 'Portal do Inferno');
   assert.ok(['S', 'SS'].includes(r.gate.tier));
   assert.equal(r.gate.culture, 'Fortalezas do Ferro Negro (Berserk)');
@@ -98,7 +98,7 @@ t('MAP-05 ilhas das 12 tradições, com peso por região, e só Secreta/Lendári
       cultures: CULTURES.length,
       unknown: ALL_ISLANDS.filter(i => !CULTURES.includes(i.culture)).length,
       rumorWrong: ALL_ISLANDS.filter(i => i.rumorOnly !== (i.specialZone === 'Ilha Secreta' || i.specialZone === 'Ilha Lendária')).length,
-      north: per['North Blue'], south: per['South Blue'], east: per['East Blue'], gl: Object.keys(per['Grand Line']).length
+      north: per['Mar do Norte'], south: per['Mar do Sul'], east: per['Mar do Leste'], gl: Object.keys(per['Grande Linha']).length
     };
   })()`);
   assert.equal(r.cultures, 12);
@@ -106,10 +106,10 @@ t('MAP-05 ilhas das 12 tradições, com peso por região, e só Secreta/Lendári
   assert.equal(r.rumorWrong, 0);
   const top = (obj) => Object.entries(obj).sort((a, b) => b[1] - a[1]).map(e => e[0]);
   // A terra natal aparece logo depois dos Corsários (seção 2 do mapa-e-ilhas.md).
-  assert.ok(top(r.north).slice(0, 3).includes('Clãs de Selos (Naruto)'), 'North Blue: selos');
-  assert.ok(top(r.south).slice(0, 3).includes('Oficinas da Troca (Fullmetal Alchemist)'), 'South Blue: alquimia');
+  assert.ok(top(r.north).slice(0, 3).includes('Clãs de Selos (Naruto)'), 'Mar do Norte: selos');
+  assert.ok(top(r.south).slice(0, 3).includes('Oficinas da Troca (Fullmetal Alchemist)'), 'Mar do Sul: alquimia');
   assert.equal(top(r.east)[0], 'Corsários (One Piece)');
-  assert.equal(r.gl, 12, 'Grand Line tem as 12 tradições');
+  assert.equal(r.gl, 12, 'Grande Linha tem as 12 tradições');
 });
 
 t('MAP-06 14 locais da viagem: Homens-Peixe na passagem para o Novo Mundo e Inferno só pelo portal', () => {
@@ -196,7 +196,7 @@ t('MAP-11 as ilhas do Atlas, das culturas e de Runeterra entram pelo ID do códe
     assert.ok(i.authority && i.economy && i.background && i.rumorHook, i.ref + ' sem texto');
   });
   const by = (ref) => novas.find(i => i.ref === ref);
-  assert.equal(by('atlas-vila-do-laranjal-costa-do-circo-vermelho').sea, 'East Blue');
+  assert.equal(by('atlas-vila-do-laranjal-costa-do-circo-vermelho').sea, 'Mar do Leste');
   assert.equal(by('atlas-porto-das-bolhas-duplas-entrada-do-reino').region, 'Ilha dos Homens-Peixe');
   assert.equal(by('atlas-praia-dos-anjos').region, 'Ilhas do Céu');
   assert.equal(by('atlas-nucleo-do-abismo-vermelho-o-campanario-submerso').region, 'Inferno');
@@ -209,23 +209,23 @@ t('MAP-12 as faixas do gerador do códex são as de REGION_DIFFICULTY', () => {
   assert.deepEqual(run(sb, 'Object.keys(REGION_SEA_RULES).sort()'), Object.keys(regions).sort());
 });
 
-t('MAP-13 travas: agulha, Pose Eterna, revestimento e Log Pose do Novo Mundo, uma por uma', () => {
+t('MAP-13 travas: agulha, Agulha Eterna, revestimento e Ponteiro de Rota do Novo Mundo, uma por uma', () => {
   const r = run(sb, `(() => {
     const at = (region, lo, hi) => baseIslandsOfRegion(region).find(i => atlasPos(i) >= lo && atlasPos(i) <= hi && !i.rumorOnly).code;
     const isl = (c) => ALL_ISLANDS.find(i => i.code === c);
     const why = (a, b, gear, own) => { const x = voyageBlockFor(voyageLegBetween(isl(a), isl(b)), own !== false, gear); return x ? x.code : null; };
-    const g1 = at('Grand Line', 14, 20), g2 = at('Grand Line', 80, 95), g3 = at('Grand Line', 200, 210), gEnd = at('Grand Line', 340, 380);
+    const g1 = at('Grande Linha', 14, 20), g2 = at('Grande Linha', 80, 95), g3 = at('Grande Linha', 200, 210), gEnd = at('Grande Linha', 340, 380);
     const n1 = at('Novo Mundo', 1, 60), n3 = at('Novo Mundo', 150, 200), n5 = at('Novo Mundo', 280, 300);
-    const LP = { logPose: 'Log Pose' }, NM = { logPose: 'Log Pose do Novo Mundo' };
+    const LP = { logPose: 'Ponteiro de Rota' }, NM = { logPose: 'Ponteiro de Rota do Novo Mundo' };
     const coat = (g) => Object.assign({ coated: true }, g);
-    const skyGL = ALL_ISLANDS.find(i => i.region === 'Ilhas do Céu' && i.sea === 'Grand Line').code;
+    const skyGL = ALL_ISLANDS.find(i => i.region === 'Ilhas do Céu' && i.sea === 'Grande Linha').code;
     return {
       semAgulha: why(g1, g2, {}), comAgulha: why(g1, g2, LP), longe: why(g1, g3, LP), eterna: why(g1, g3, { eternal: [g3] }),
       blueLivre: why('EB-001', 'EB-300', {}), outroMarSemNavio: why('EB-001', 'WB-001', {}, false), passagem: why(g1, g2, {}, false),
       desceSemCasco: why(gEnd, 'HP-001', LP), desce: why(gEnd, 'HP-001', coat(LP)), desceCedo: why(g1, 'HP-001', coat(LP)),
       sobeSemAgulha: why('HP-001', n1, coat(LP)), sobe: why('HP-001', n1, coat(NM)), sobeSemCasco: why('HP-001', n1, NM),
       nmComum: why(n1, n3, LP), nmLonge: why(n1, n5, NM),
-      ceuCascoFraco: why(g1, skyGL, { logPose: 'Log Pose', hull: 40 }), ceu: why(g1, skyGL, { logPose: 'Log Pose', hull: 90 }), ceuOutroMar: why(n1, skyGL, NM),
+      ceuCascoFraco: why(g1, skyGL, { logPose: 'Ponteiro de Rota', hull: 40 }), ceu: why(g1, skyGL, { logPose: 'Ponteiro de Rota', hull: 90 }), ceuOutroMar: why(n1, skyGL, NM),
       inferno: why(g1, 'IF-001', LP), infernoPelaBoca: why('GL-013', 'IF-001', {}), infernoSaida: why('IF-001', g2, LP),
       travessia: why('EB-001', n1, coat(NM))
     };
@@ -256,14 +256,14 @@ t('MAP-14 a loja do porto vende só o que falta, cobra uma vez e a compra abre o
     state.meta.shipName = ''; const noShip = V.navShop().length;
     return { blue, lp: lp.ok, paid, price: lp.cost, twice: twice.code, needle: state.logPose, end, c: c.ok, coated: V.navGear().coated, far: far && far.code, p: p.ok, after, poor: poor.code, left, noShip };
   })()`);
-  assert.deepEqual([r.blue, r.lp, r.paid, r.twice, r.needle], [['log-pose'], true, r.price, 'NOT_FOR_SALE', 'Log Pose']);
+  assert.deepEqual([r.blue, r.lp, r.paid, r.twice, r.needle], [['log-pose'], true, r.price, 'NOT_FOR_SALE', 'Ponteiro de Rota']);
   assert.ok(r.end.includes('revestimento') && r.end.includes('gravarPose') && !r.end.includes('logPoseNovoMundo'), r.end.join());
   assert.deepEqual([r.c, r.coated, r.p, r.after, r.poor, r.left, r.noShip], [true, true, true, null, 'COST-BERRIES', 10, 0]);
 });
 
 t('MAP-15 a descida gasta o revestimento só na volta à superfície, e lá embaixo se vende a agulha do Novo Mundo', () => {
   const r = run(boot(), `(() => { ${CAMPANHA}
-    state.logPose = 'Log Pose'; sl.nav.coated = true; go('GL-385'); const down = V.startVoyage(null, 'HP-001', false); arrive(); const there = state.islandCode; const still = sl.nav.coated;
+    state.logPose = 'Ponteiro de Rota'; sl.nav.coated = true; go('GL-385'); const down = V.startVoyage(null, 'HP-001', false); arrive(); const there = state.islandCode; const still = sl.nav.coated;
     const nm = baseIslandsOfRegion('Novo Mundo').find(i => !i.rumorOnly).code; const block = V.planVoyage(null, nm).block; const buy = V.buyNavGear('log-pose-nm');
     const up = V.startVoyage(null, nm, false); const notes = arrive();
     return { down: down.ok, there, still, block: block.code, buy: buy.ok, up: up.ok, sea: ALL_ISLANDS.find(i => i.code === state.islandCode).sea, coated: sl.nav.coated, burst: /revestimento do casco estourou/.test(notes) };
@@ -276,12 +276,12 @@ t('MAP-16 save de antes das travas ganha a agulha do mar onde já estava, e só 
     const old = (code) => { go(code); state.logPose = 'Nenhum'; delete sl.nav; const first = V.grantOldSaveNeedle(); const g = V.navGear(); return [first, g.logPose, g.coated, V.grantOldSaveNeedle()]; };
     return { eb: old('EB-001'), gl: old('GL-100'), hp: old('HP-001'), nm: old('NM-100') };
   })()`);
-  assert.deepEqual(r, { eb: [true, 'Nenhum', false, false], gl: [true, 'Log Pose', false, false], hp: [true, 'Log Pose', true, false], nm: [true, 'Log Pose do Novo Mundo', false, false] });
+  assert.deepEqual(r, { eb: [true, 'Nenhum', false, false], gl: [true, 'Ponteiro de Rota', false, false], hp: [true, 'Ponteiro de Rota', true, false], nm: [true, 'Ponteiro de Rota do Novo Mundo', false, false] });
 });
 
 t('MAP-17 o clima muda a rota: contorno custa dias e corta o risco, e tempestade ou neblina tiram do rumo', () => {
   const r = run(boot(), `(() => { ${CAMPANHA}
-    state.logPose = 'Log Pose'; go('GL-100'); const a = V.planVoyage(null, 'GL-130'); const b = V.planVoyage(null, 'GL-130', { route: 'contorno' });
+    state.logPose = 'Ponteiro de Rota'; go('GL-100'); const a = V.planVoyage(null, 'GL-130'); const b = V.planVoyage(null, 'GL-130', { route: 'contorno' });
     let drift = 0, max = 0;
     for (let k = 0; k < 24; k++) {
       go('GL-100');
@@ -303,7 +303,7 @@ t('MAP-18 toda ilha tem de 1 a 3 partes; explorar gasta os dias e os víveres de
   const r = run(s2, `(() => { ${CAMPANHA}
     const out = {};
     for (const id of ['ruina', 'gruta', 'vila']) {
-      const isl = ALL_ISLANDS.find(i => i.region === 'East Blue' && islandParts(i).some(p => p.id === id)); go(isl.code); state.meta.supplies = 80; const p = V.partsHere().find(x => x.id === id);
+      const isl = ALL_ISLANDS.find(i => i.region === 'Mar do Leste' && islandParts(i).some(p => p.id === id)); go(isl.code); state.meta.supplies = 80; const p = V.partsHere().find(x => x.id === id);
       const d0 = state.worldDay, chest = JSON.stringify(state.meta).length, npcs = state.npcs.length, b0 = state.meta.berries; const x = V.explorePart(id); const again = V.explorePart(id);
       out[id] = { ok: x.ok, days: state.worldDay - d0 === p.days, food: state.meta.supplies <= 80 - p.supplies, paid: state.meta.berries >= b0, met: state.npcs.length - npcs, again: again.code, mark: V.partsHere().find(x => x.id === id).exploredDay > 0, found: x.found.length > 0, note: x.note };
     }
@@ -315,13 +315,13 @@ t('MAP-18 toda ilha tem de 1 a 3 partes; explorar gasta os dias e os víveres de
   assert.equal(r.hungry, 'COST-SUPPLIES');
 });
 
-t('MAP-19 ninguém fica preso: de qualquer ponto da Grand Line e do Novo Mundo há sempre uma próxima parada', () => {
+t('MAP-19 ninguém fica preso: de qualquer ponto da Grande Linha e do Novo Mundo há sempre uma próxima parada', () => {
   const r = run(boot(), `(() => { ${CAMPANHA}
     const stuck = []; let hops = 0;
-    for (const [needle, codes] of [['Nenhum', ['GL-001', 'GL-150', 'GL-300', 'GL-398']], ['Log Pose', ['GL-001', 'GL-200', 'GL-398']], ['Log Pose', ['NM-001', 'NM-200', 'NM-398']]]) {
+    for (const [needle, codes] of [['Nenhum', ['GL-001', 'GL-150', 'GL-300', 'GL-398']], ['Ponteiro de Rota', ['GL-001', 'GL-200', 'GL-398']], ['Ponteiro de Rota', ['NM-001', 'NM-200', 'NM-398']]]) {
       state.logPose = needle; codes.forEach(c => { go(c); if (!V.suggestDestinations().length) stuck.push(needle + ' ' + c); });
     }
-    state.logPose = 'Log Pose'; go('GL-010'); while (state.islandCode !== 'GL-300' && hops < 12) { const n = V.nextStopToward('GL-300'); if (!n) break; go(n.code); hops++; }
+    state.logPose = 'Ponteiro de Rota'; go('GL-010'); while (state.islandCode !== 'GL-300' && hops < 12) { const n = V.nextStopToward('GL-300'); if (!n) break; go(n.code); hops++; }
     return { stuck, at: state.islandCode, hops };
   })()`);
   assert.deepEqual(r.stuck, []);
@@ -331,11 +331,11 @@ t('MAP-19 ninguém fica preso: de qualquer ponto da Grand Line e do Novo Mundo h
 
 t('MAP-20 o relatório de cada região traz a regra, a faixa, o tempo de hoje e o que falta ao bando', () => {
   const r = run(boot(), `(() => { ${CAMPANHA}
-    const all = REGION_DIFFICULTY.order.map(x => V.seaReport(x)); const hp = V.seaReport('Ilha dos Homens-Peixe'); state.meta.shipName = ''; const noShip = V.seaReport('Grand Line').needs;
+    const all = REGION_DIFFICULTY.order.map(x => V.seaReport(x)); const hp = V.seaReport('Ilha dos Homens-Peixe'); state.meta.shipName = ''; const noShip = V.seaReport('Grande Linha').needs;
     return { ok: all.every(x => x.rule && x.min && x.max && x.weather.label && x.islands > 0), here: all.filter(x => x.here).map(x => x.region), hp: hp.needs, noShip };
   })()`);
   assert.equal(r.ok, true);
-  assert.deepEqual(r.here, ['East Blue']);
+  assert.deepEqual(r.here, ['Mar do Leste']);
   assert.deepEqual(r.hp, [{ label: 'Navio próprio', ok: true }, { label: 'Revestimento do casco', ok: false }]);
   assert.deepEqual(r.noShip, [{ label: 'Navio próprio', ok: false }]);
 });

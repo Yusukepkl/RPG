@@ -14,7 +14,7 @@
 
 ## Corsários × Clãs de Selos
 **Tom:** comércio
-**Motivo:** Balsas de Névoa-Tinta vendem papel resistente à água e mapas costeiros a escunas que sobem ao North Blue.
+**Motivo:** Balsas de Névoa-Tinta vendem papel resistente à água e mapas costeiros a escunas que sobem ao Mar do Norte.
 **Troca:** Corsários compram tinta seca e rotas de neblina; clãs compram madeira de carvalho e laranja contra escorbuto.
 **Pelas costas:** "Corsário entra no canal cantando e entrega o rumo para metade do oceano."
 **Cena de porto:** No cais de Sal-Frio, um barqueiro de selos confere o lacre de um caixote enquanto dois marujos corsários discutem se o papel aguenta chuva.
@@ -22,23 +22,23 @@
 
 ## Corsários × Conventos de Barreiras
 **Tom:** desconfiança
-**Motivo:** Conventos cobram inspeção de relíquias no Porto do Infinito Calado e barram navios barulhentos no West Blue.
+**Motivo:** Conventos cobram inspeção de relíquias no Porto do Infinito Calado e barram navios barulhentos no Mar do Oeste.
 **Troca:** Corsários compram velas de sal e chá calmante; conventos contratam cascos rápidos para evacuar civis.
 **Pelas costas:** "Freira de barreira acha que todo capitão esconde um demônio debaixo do leme."
 **Cena de porto:** No Porto das Tiras de Papel, um imediato corsário negocia licença de atracação falando baixo para não acordar a vigília da priora.
-**História do laço:** Um naufrágio perto do West Blue levou freiras a salvarem marujos corsários, criando respeito cauteloso mas distante.
+**História do laço:** Um naufrágio perto do Mar do Oeste levou freiras a salvarem marujos corsários, criando respeito cauteloso mas distante.
 
 ## Corsários × Reinos de Grimórios
 **Tom:** rixa
 **Motivo:** Nobres das Duas Torres cobram pedágio abusivo de barcos sem grimório e corsários furam bloqueios à noite.
-**Troca:** Corsários compram cartas bem encadernadas e pão doce do South Blue; plebeus de torre contratam carona discreta para sair da ilha.
+**Troca:** Corsários compram cartas bem encadernadas e pão doce do Mar do Sul; plebeus de torre contratam carona discreta para sair da ilha.
 **Pelas costas:** "Mago de torre nunca segurou um cabo molhado e quer mandar na maré."
 **Cena de porto:** Sob a ponte da Ilha das Duas Torres, um bote corsário encosta no escuro para trocar mapas por dois sacos de trigo.
 **História do laço:** Uma frota de torres fechou canais para escunas pequenas duas gerações atrás, deixando mágoa que ainda dura.
 
 ## Corsários × Dojôs da Lâmina Espiritual
 **Tom:** respeito
-**Motivo:** Barqueiros de lanternas resgatam náufragos corsários no East Blue e no North Blue sem cobrar resgate.
+**Motivo:** Barqueiros de lanternas resgatam náufragos corsários no Mar do Leste e no Mar do Norte sem cobrar resgate.
 **Troca:** Corsários compram aço bem temperado e faixas de punho; dojôs compram óleo de cedro e peixe salgado.
 **Pelas costas:** "Espadachim de dojô fala pouco, mas quando promete guardar seu barco, ninguém encosta."
 **Cena de porto:** Na Ilha das Lanternas Molhadas, um carpinteiro corsário ajuda um velho artesão a calafetar um bote funerário antes da vazante.
@@ -62,7 +62,7 @@
 
 ## Corsários × Ilhas-Templo de Ki
 **Tom:** aliança
-**Motivo:** Pilotos de balão e navios corsários dividem rotas entre o East Blue e as Ilhas do Céu há gerações.
+**Motivo:** Pilotos de balão e navios corsários dividem rotas entre o Mar do Leste e as Ilhas do Céu há gerações.
 **Troca:** Corsários compram seda celeste e cápsulas de carga; templos compram temperos, arroz e peças de reparo.
 **Pelas costas:** "Lutador de templo come por quatro, mas limpa o convés inteiro se o mar apertar."
 **Cena de porto:** No Porto do Sino Dourado, uma tripulação corsária aposta queda de braço na barraca de espetinhos com aprendizes do tablado.
@@ -70,7 +70,7 @@
 
 ## Corsários × Fortalezas do Ferro Negro
 **Tom:** desconfiança
-**Motivo:** Companhias mercenárias já contrataram e calotearam barcaças corsárias em invernos duros no North Blue.
+**Motivo:** Companhias mercenárias já contrataram e calotearam barcaças corsárias em invernos duros no Mar do Norte.
 **Troca:** Corsários entregam sal, couro e pólvora seca; fortalezas vendem correntes pesadas e carne defumada de longa duração.
 **Pelas costas:** "Mercenário do norte só confia em bota grossa e nunca paga antes da carga descer."
 **Cena de porto:** Na Baía das Espadas Enterradas, uma barqueira corsária exige moedas adiantadas antes de soltar a corrente de ferro no trapiche.
@@ -94,7 +94,7 @@
 
 ## Corsários × Portos de Detetives
 **Tom:** desconfiança
-**Motivo:** Cartéis do West Blue tentam cobrar taxa de cais sobre escunas, enquanto vigias de telhado desconfiam de qualquer pirata.
+**Motivo:** Cartéis do Mar do Oeste tentam cobrar taxa de cais sobre escunas, enquanto vigias de telhado desconfiam de qualquer pirata.
 **Troca:** Corsários compram capas enceradas, café forte e seguros na Balança de Prata; portos recebem carga de outros mares.
 **Pelas costas:** "No Porto de Cobre, metade quer te prender e a outra metade quer cobrar seguro do roubo."
 **Cena de porto:** Na garoa da Baía da Gárgula, um capitão corsário compra três capas enceradas enquanto um engraxate avisa que a guarda vem dobrando a esquina.
@@ -103,14 +103,14 @@
 ## Clãs de Selos × Conventos de Barreiras
 **Tom:** aliança
 **Motivo:** O Selo Shinobi contém maldições com preparo e contato, o que levou clãs e conventos a trocarem técnicas de contenção no Portal.
-**Troca:** Clãs vendem papel resistente e tinta seca; conventos trocam sinos de vigília e avisos de surtos no West Blue.
+**Troca:** Clãs vendem papel resistente e tinta seca; conventos trocam sinos de vigília e avisos de surtos no Mar do Oeste.
 **Pelas costas:** "Eles gastam dez páginas de voto para fazer o que um selo limpo resolve em dois traços."
 **Cena de porto:** No Escolho dos Sete Selos, uma noviça de barreiras segura a lanterna enquanto um papeleiro de Névoa-Tinta troca uma tira rasgada pela ventania.
 **História do laço:** Quando maldições cercaram o Portal no passado, selos shinobi ajudaram a segurar as fendas enquanto freiras levantavam cortinas.
 
 ## Clãs de Selos × Reinos de Grimórios
 **Tom:** desconfiança
-**Motivo:** Bibliotecas da Grand Line compraram pergaminhos roubados de clãs do norte sem checar a procedência.
+**Motivo:** Bibliotecas da Grande Linha compraram pergaminhos roubados de clãs do norte sem checar a procedência.
 **Troca:** Clãs compram couro de encadernação e cola fina; torres compram pincéis de areia das Dunas e tintas à prova de mar.
 **Pelas costas:** "Mago de torre coleciona segredo alheio como se fosse bicho em vidro."
 **Cena de porto:** Na Escarpa das Três Bibliotecas, um escriba do Sol Selado examina a lombada de um livro usado procurando marcas de clã antigo.
@@ -118,7 +118,7 @@
 
 ## Clãs de Selos × Dojôs da Lâmina Espiritual
 **Tom:** respeito
-**Motivo:** Dividem o frio do North Blue há gerações e respeitam o silêncio um do outro nas travessias de neblina.
+**Motivo:** Dividem o frio do Mar do Norte há gerações e respeitam o silêncio um do outro nas travessias de neblina.
 **Troca:** Clãs compram lâminas curtas de têmpera fria; dojôs compram papel fino de lanternas e ervas da Folha Fria.
 **Pelas costas:** "Gente de selo some antes do chá esfriar, mas nunca quebra a palavra dada na neve."
 **Cena de porto:** Na Ponte da Geada Cinzenta, um barqueiro de selos e um afiador da Forja Silenciosa dividem caldo quente esperando a névoa levantar.
@@ -142,7 +142,7 @@
 
 ## Clãs de Selos × Ilhas-Templo de Ki
 **Tom:** comércio
-**Motivo:** Rotas entre o North Blue e as Ilhas do Céu trouxeram troca regular de seda leve e papel fino.
+**Motivo:** Rotas entre o Mar do Norte e as Ilhas do Céu trouxeram troca regular de seda leve e papel fino.
 **Troca:** Clãs compram seda celeste para velas discretas; templos compram pincéis, ervas de inverno e papel de registro de torneio.
 **Pelas costas:** "Lutador de ki grita o nome do golpe antes de bater — ótimo para quem prefere ouvir de longe."
 **Cena de porto:** Em Nuvem-de-Âmbar, um mensageiro de selos amarra tubos de papel no cesto de um balão de carga antes da descida.
@@ -150,7 +150,7 @@
 
 ## Clãs de Selos × Fortalezas do Ferro Negro
 **Tom:** rixa
-**Motivo:** Companhias mercenárias do North Blue já invadiram a Ponte da Geada Cinzenta cobrando pedágio de balsas civis.
+**Motivo:** Companhias mercenárias do Mar do Norte já invadiram a Ponte da Geada Cinzenta cobrando pedágio de balsas civis.
 **Troca:** Clãs compram ferro bruto da Mina do Velho Ferro; fortalezas compram remédios de queimadura e mapas de degelo.
 **Pelas costas:** "Mercenário do ferro acha que peso de armadura substitui olho aberto na névoa."
 **Cena de porto:** Na Ponte da Geada Cinzenta, dois vigias de selos encaram soldados do Falcão de Gelo enquanto a balsa encosta no gelo.
@@ -174,7 +174,7 @@
 
 ## Clãs de Selos × Portos de Detetives
 **Tom:** rixa
-**Motivo:** Cartéis do West Blue tentaram falsificar selos de carga de Névoa-Tinta, e vigias urbanos ainda confundem batedores com espiões.
+**Motivo:** Cartéis do Mar do Oeste tentaram falsificar selos de carga de Névoa-Tinta, e vigias urbanos ainda confundem batedores com espiões.
 **Troca:** Clãs compram capas enceradas da Baía da Gárgula; portos compram tintas difíceis de falsificar para apólices de seguro.
 **Pelas costas:** "Detetive de porto passa a noite no telhado e ainda cai na primeira cortina de fumaça."
 **Cena de porto:** No Porto de Cobre, uma arquivista confere o selo de tinta de um mercador da Folha Fria sob a luz do lampião.
@@ -182,7 +182,7 @@
 
 ## Conventos de Barreiras × Reinos de Grimórios
 **Tom:** desconfiança
-**Motivo:** Nobres magos da Grand Line já compraram objetos amaldiçoados como troféu de salão, obrigando conventos a limpar o estrago depois.
+**Motivo:** Nobres magos da Grande Linha já compraram objetos amaldiçoados como troféu de salão, obrigando conventos a limpar o estrago depois.
 **Troca:** Conventos compram pergaminho grosso e encadernação de registros; torres compram sinos de vigília e chá calmante.
 **Pelas costas:** "Mago de torre abre livro velho sem checar o lacre e depois corre chamar freira."
 **Cena de porto:** Na Escarpa das Três Bibliotecas, uma enviada do Cais Branco inspeciona um baú recém-chegado antes de liberar a entrada na torre.
@@ -191,7 +191,7 @@
 ## Conventos de Barreiras × Dojôs da Lâmina Espiritual
 **Tom:** aliança
 **Motivo:** Dividem vigílias de silêncio e contenção em cais funerários e no setor GL-013, respeitando ritos parecidos de sinos e lanternas.
-**Troca:** Conventos compram aço frio e incenso de pétala; dojôs compram velas de sal e sinos fundidos no West Blue.
+**Troca:** Conventos compram aço frio e incenso de pétala; dojôs compram velas de sal e sinos fundidos no Mar do Oeste.
 **Pelas costas:** "Espadachim de dojô resolve tudo no fio, mas pelo menos sabe guardar silêncio num funeral."
 **Cena de porto:** No Cais dos Afogados Brancos, um barqueiro funerário e uma remadora do Atol de Cinza-Branca trocam óleo de cedro sem erguer a voz.
 **História do laço:** Ambos lidam com almas presas e morte, mas divergem no jeito silencioso de encerrar cada ritual.
@@ -206,7 +206,7 @@
 
 ## Conventos de Barreiras × Serras da Respiração
 **Tom:** aliança
-**Motivo:** Ambos vigiam a noite contra predadores que não respeitam muralha comum e trocam alertas entre West Blue, South Blue e GL-013.
+**Motivo:** Ambos vigiam a noite contra predadores que não respeitam muralha comum e trocam alertas entre Mar do Oeste, Mar do Sul e GL-013.
 **Troca:** Conventos compram sachês de glicínia e antídotos da Encosta; serras compram velas sem fumaça e sinos de alerta.
 **Pelas costas:** "Caçador de serra não usa barreira, mas segura a porta até o sol nascer."
 **Cena de porto:** Na Ilhota da Fornalha Solar, um monge do Escolho dos Sete Selos ajuda a empilhar carvão limpo antes da virada da maré.
@@ -214,7 +214,7 @@
 
 ## Conventos de Barreiras × Ilhas-Templo de Ki
 **Tom:** respeito
-**Motivo:** Monges do Templo Celeste e prioras do West Blue trocam receitas de meditação, respiração calma e chá amargo.
+**Motivo:** Monges do Templo Celeste e prioras do Mar do Oeste trocam receitas de meditação, respiração calma e chá amargo.
 **Troca:** Conventos compram seda leve para toldos e bálsamo de nuvem; templos compram bronze afinado para gongos e sinos.
 **Pelas costas:** "Pessoal dos templos faz barulho demais no treino, mas tem coração limpo."
 **Cena de porto:** No Porto do Sino Dourado, um fundidor do Porto das Tiras testa o som do gongo principal batendo um diapasão na borda.
@@ -238,7 +238,7 @@
 
 ## Conventos de Barreiras × Atóis dos Despertos
 **Tom:** comércio
-**Motivo:** Os conventos do West Blue acolhem botes de abrigo em noites de tempestade sem entregar passageiros a caçadores.
+**Motivo:** Os conventos do Mar do Oeste acolhem botes de abrigo em noites de tempestade sem entregar passageiros a caçadores.
 **Troca:** Conventos compram redes, peixe fresco e madeira dura; atóis compram velas de sal, chá calmante e cera de vedação.
 **Pelas costas:** "Convento tem regra demais para meu gosto, mas nunca fechou a porta na cara de criança."
 **Cena de porto:** No Atol de Cinza-Branca, uma barqueira de refúgio troca duas caixas de fruta por um pacote de velas sem fumaça.
@@ -246,7 +246,7 @@
 
 ## Conventos de Barreiras × Portos de Detetives
 **Tom:** aliança
-**Motivo:** Compartilham o West Blue e trocam informações sobre cartéis que tentam contrabandear relíquias amaldiçoadas em clubes noturnos.
+**Motivo:** Compartilham o Mar do Oeste e trocam informações sobre cartéis que tentam contrabandear relíquias amaldiçoadas em clubes noturnos.
 **Troca:** Conventos compram capas enceradas, café forte e chaves seguras; vigias urbanos compram tiras de alerta e sal abençoado.
 **Pelas costas:** "Vigília de telhado dorme pouco e desconfia da própria sombra, igual a nós."
 **Cena de porto:** No Porto das Tiras de Papel, um acendedor de lampiões do Gasômetro entrega um pacote apreendido na porta do convento sob garoa fina.
@@ -254,7 +254,7 @@
 
 ## Reinos de Grimórios × Dojôs da Lâmina Espiritual
 **Tom:** respeito
-**Motivo:** Arquivistas da Escarpa encadernam registros antigos dos dojôs, enquanto espadachins já escoltaram comboios de livros na Grand Line.
+**Motivo:** Arquivistas da Escarpa encadernam registros antigos dos dojôs, enquanto espadachins já escoltaram comboios de livros na Grande Linha.
 **Troca:** Torres compram aço bem polido e faixas de punho; dojôs compram papel grosso, tinta firme e mapas náuticos.
 **Pelas costas:** "Espadachim trata a lâmina como gente e trata livro caro como peso de papel."
 **Cena de porto:** Na Escarpa das Três Bibliotecas, uma aprendiz de encadernação costura a capa de um manual de esgrima trazido do norte.
@@ -263,14 +263,14 @@
 ## Reinos de Grimórios × Guildas de Caçadores
 **Tom:** comércio
 **Motivo:** Nobres das torres são os maiores compradores de relíquias e mapas raros nos leilões da Torre do Truque.
-**Troca:** Torres pagam por escoltas e achados raros; guildas compram pergaminhos selados, lanternas e farinha do South Blue.
+**Troca:** Torres pagam por escoltas e achados raros; guildas compram pergaminhos selados, lanternas e farinha do Mar do Sul.
 **Pelas costas:** "Nobre de grimório paga caro para mostrar status e pechincha na gorjeta do barqueiro."
 **Cena de porto:** Na Torre do Truque e das Correntes, um representante de biblioteca disputa um atlas antigo contra um caçador de rosto coberto.
 **História do laço:** Mercados neutros aceitam pedras de mana em troca de mapas e escolta discreta.
 
 ## Reinos de Grimórios × Serras da Respiração
 **Tom:** comércio
-**Motivo:** Dividem o South Blue: a Baía do Forno Doce abastece os pomares e forjas das serras com trigo e pão seco.
+**Motivo:** Dividem o Mar do Sul: a Baía do Forno Doce abastece os pomares e forjas das serras com trigo e pão seco.
 **Troca:** Torres compram carvão limpo, pêssego seco e sachês de glicínia; serras compram farinha, mel de forno e livros de botica.
 **Pelas costas:** "Pessoal das torres passa o dia discutindo título enquanto o sol já está sumindo no pico."
 **Cena de porto:** Na Baía do Forno Doce, uma barqueira de trigo carrega sacos de farinha na barcaça de minério vinda da Forja Salgada.
@@ -278,7 +278,7 @@
 
 ## Reinos de Grimórios × Ilhas-Templo de Ki
 **Tom:** respeito
-**Motivo:** A disciplina dos templos e a de lutadores sem mana das torres criaram admiração mútua após treinos conjuntos na Grand Line.
+**Motivo:** A disciplina dos templos e a de lutadores sem mana das torres criaram admiração mútua após treinos conjuntos na Grande Linha.
 **Troca:** Torres compram seda celeste e bálsamo de nuvem; templos compram livros de anatomia, mapas e pão doce de viagem.
 **Pelas costas:** "Mago de grimório lê dez livros para fazer um vento que um bom soco resolve de graça."
 **Cena de porto:** No Porto do Sino Dourado, uma pintora de bandeiras da Escarpa negocia tinta amarela para as faixas do próximo torneio.
@@ -287,14 +287,14 @@
 ## Reinos de Grimórios × Fortalezas do Ferro Negro
 **Tom:** rixa
 **Motivo:** Mercenários das fortalezas desprezam nobres magos, e a Torre do Trevo Rachado já entrou em atrito com barões do norte sobre taxas.
-**Troca:** Torres compram ferro de muralha e carne salgada; fortalezas compram mapas náuticos e farinha do South Blue.
+**Troca:** Torres compram ferro de muralha e carne salgada; fortalezas compram mapas náuticos e farinha do Mar do Sul.
 **Pelas costas:** "Nobre de torre nunca aguentou uma noite de inverno sem aquecer a cama com feitiço."
 **Cena de porto:** Na Fortaleza do Falcão de Gelo, um emissário das Duas Torres reclama da lama enquanto o seleiro cobra o dobro por uma correia.
 **História do laço:** Um cerco passado envolvendo mercenários contratados por nobres deixou desconfiança de ambos os lados.
 
 ## Reinos de Grimórios × Oficinas da Troca
 **Tom:** rixa
-**Motivo:** Alquimistas estatais e nobres de grimório disputam contratos de engenharia e patentes de construção no South Blue e no West Blue.
+**Motivo:** Alquimistas estatais e nobres de grimório disputam contratos de engenharia e patentes de construção no Mar do Sul e no Mar do Oeste.
 **Troca:** Plebeus das torres compram próteses e compassos; oficinas compram papel grosso, couro e tinta fina de biblioteca.
 **Pelas costas:** "Mago jura que tudo vem do berço, mas corre na oficina quando o relógio da torre quebra."
 **Cena de porto:** No Porto das Próteses de Latão, um estudante sem grimório compra um compasso de precisão escondido de um fiscal nobre.
@@ -303,14 +303,14 @@
 ## Reinos de Grimórios × Atóis dos Despertos
 **Tom:** rixa
 **Motivo:** Nobres das torres apoiam leis de registro contra gente sem berço, enquanto plebeus e professores de abrigo ajudam jovens a fugir.
-**Troca:** Encadernadores livres mandam livros didáticos aos refúgios; atóis trocam frutas, peixe e rotas de fuga na Grand Line.
+**Troca:** Encadernadores livres mandam livros didáticos aos refúgios; atóis trocam frutas, peixe e rotas de fuga na Grande Linha.
 **Pelas costas:** "Torre alta só sabe medir gente pelo selo na capa do livro."
 **Cena de porto:** Na Escarpa das Três Bibliotecas, um velho encadernador esconde livros infantis num saco de trigo destinado ao Refúgio de Raiz-Dura.
 **História do laço:** Famílias sem magia entendem bem o medo de quem nasce diferente e trocam abrigo discreto.
 
 ## Reinos de Grimórios × Portos de Detetives
 **Tom:** desconfiança
-**Motivo:** Cartéis do West Blue subornam juízes das Duas Torres, enquanto detetives desconfiam de decretos escritos atrás de portões de mármore.
+**Motivo:** Cartéis do Mar do Oeste subornam juízes das Duas Torres, enquanto detetives desconfiam de decretos escritos atrás de portões de mármore.
 **Troca:** Torres contratam seguros na Balança de Prata e compram capas de chuva; portos compram livros de lei e mapas.
 **Pelas costas:** "Nobre das Duas Torres assina decreto de manhã e janta no clube do cartel à noite."
 **Cena de porto:** No Porto de Cobre, uma arquivista de seguros confere uma apólice assinada por um barão mago procurando rasura na cera.
@@ -334,7 +334,7 @@
 
 ## Dojôs da Lâmina Espiritual × Ilhas-Templo de Ki
 **Tom:** respeito
-**Motivo:** Mestres de espada e mestres de punho dividem o East Blue e o Novo Mundo sem disputar território, trocando duelos amistosos.
+**Motivo:** Mestres de espada e mestres de punho dividem o Mar do Leste e o Novo Mundo sem disputar território, trocando duelos amistosos.
 **Troca:** Dojôs compram arroz farto, seda celeste e bálsamo muscular; templos compram lanternas de água e lâminas cerimoniais.
 **Pelas costas:** "Espadachim passa uma hora limpando o aço antes de almoçar; se esperasse mais, a comida esfriava."
 **Cena de porto:** No Porto do Sino Dourado, uma cozinheira de espetinhos serve tigela dupla a dois viajantes da Ilha das Lanternas Molhadas.
@@ -342,7 +342,7 @@
 
 ## Dojôs da Lâmina Espiritual × Fortalezas do Ferro Negro
 **Tom:** desconfiança
-**Motivo:** Dividem o North Blue e GL-013, mas ferreiros de têmpera fria desprezam o uso bruto de aço salgado e mercenários acham os dojôs cheios de cerimônia.
+**Motivo:** Dividem o Mar do Norte e GL-013, mas ferreiros de têmpera fria desprezam o uso bruto de aço salgado e mercenários acham os dojôs cheios de cerimônia.
 **Troca:** Dojôs compram minério bruto da Mina do Velho Ferro; fortalezas compram pedras de amolar e óleo de lâmina.
 **Pelas costas:** "Mercenário do ferro trata espada boa igual enxada de quebrar gelo."
 **Cena de porto:** Na Rocha do Sino de Cinza, uma timoneira das Mil Pétalas descarrega incenso enquanto um operador de guincho do ferro checa os cabos.
@@ -350,7 +350,7 @@
 
 ## Dojôs da Lâmina Espiritual × Oficinas da Troca
 **Tom:** comércio
-**Motivo:** Mecânicos do South Blue fornecem dobradiças de bronze para sinos e lemes, enquanto dojôs vendem aço fino para brocas e cinzéis.
+**Motivo:** Mecânicos do Mar do Sul fornecem dobradiças de bronze para sinos e lemes, enquanto dojôs vendem aço fino para brocas e cinzéis.
 **Troca:** Dojôs compram óleo anticongelante e peças de leme; oficinas compram pedras de acabamento e carvão limpo.
 **Pelas costas:** "Alquimista tenta consertar lâmina quebrada num estalo e nunca entende por que o fio perde a alma."
 **Cena de porto:** No Porto das Próteses de Latão, um ferreiro do norte escolhe limas finas na banca de um velho torneiro.
@@ -358,7 +358,7 @@
 
 ## Dojôs da Lâmina Espiritual × Atóis dos Despertos
 **Tom:** respeito
-**Motivo:** A Ilha das Lanternas Molhadas e o Atol da Maré Rasa são vizinhos no East Blue e já se ajudaram em tempestades e resgates.
+**Motivo:** A Ilha das Lanternas Molhadas e o Atol da Maré Rasa são vizinhos no Mar do Leste e já se ajudaram em tempestades e resgates.
 **Troca:** Dojôs compram peixe fresco, redes e botes de madeira pura; atóis compram lanternas de papel, facas de pesca e chá.
 **Pelas costas:** "Espadachim do morro fala sério demais, mas nunca deixou um pescador se afogar na rebentação."
 **Cena de porto:** Na Ilha das Lanternas Molhadas, uma avó do Atol da Maré Rasa compra papel branco fino para a neta dobrar barquinhos.
@@ -366,7 +366,7 @@
 
 ## Dojôs da Lâmina Espiritual × Portos de Detetives
 **Tom:** comércio
-**Motivo:** Barqueiros de neblina do West Blue e vigias do Portal trocam óleo de lanterna, cera e capas enceradas contra chuva fria.
+**Motivo:** Barqueiros de neblina do Mar do Oeste e vigias do Portal trocam óleo de lanterna, cera e capas enceradas contra chuva fria.
 **Troca:** Dojôs compram capas de chuva e café torrado para vigílias; portos compram sinos pequenos e aço fino para chaveiros.
 **Pelas costas:** "Gente do Porto de Cobre enxerga golpe até em enterro de pescador."
 **Cena de porto:** Na Ilha do Farol de Sal e Cera, um sineiro de GL-013 compra dois rolos de pavio duplo de um barqueiro de lanterna.
@@ -385,7 +385,7 @@
 **Motivo:** A Arena Branca e o Porto do Sino Dourado trocam lutadores, juízes de ringue e receitas de comida de plateia.
 **Troca:** Guildas compram cápsulas de carga e seda celeste; templos compram balanças aferidas, ingressos impressos e suturas de ringue.
 **Pelas costas:** "No Sino Dourado eles brigam por honra; na Arena Branca a gente briga por moeda na mesa."
-**Cena de porto:** Na Ilha da Arena Branca, uma vendedora de espetinhos do East Blue negocia espaço de barraca com a bilheteira antes da final.
+**Cena de porto:** Na Ilha da Arena Branca, uma vendedora de espetinhos do Mar do Leste negocia espaço de barraca com a bilheteira antes da final.
 **História do laço:** Torneios amigáveis aproximam lutadores de aura e discípulos de ki em feiras abertas.
 
 ## Guildas de Caçadores × Fortalezas do Ferro Negro
@@ -398,7 +398,7 @@
 
 ## Guildas de Caçadores × Oficinas da Troca
 **Tom:** comércio
-**Motivo:** Caçadores que perdem membros em contratos viram fregueses fixos das oficinas de próteses do South Blue.
+**Motivo:** Caçadores que perdem membros em contratos viram fregueses fixos das oficinas de próteses do Mar do Sul.
 **Troca:** Guildas trazem ligas raras e pedras de leilão; oficinas fornecem próteses leves, balanças de precisão e engrenagens.
 **Pelas costas:** "Oficina do sul cobra cada parafuso separado, mas o braço aguenta puxar âncora."
 **Cena de porto:** No Porto das Próteses de Latão, uma lapidadora da Cruz de Sal troca pó abrasivo fino por duas limas de precisão.
@@ -414,7 +414,7 @@
 
 ## Guildas de Caçadores × Portos de Detetives
 **Tom:** desconfiança
-**Motivo:** Dividem o West Blue: os cartéis usam a Arena Branca para lavar apostas, enquanto vigias urbanos desconfiam da neutralidade fria da Guilda.
+**Motivo:** Dividem o Mar do Oeste: os cartéis usam a Arena Branca para lavar apostas, enquanto vigias urbanos desconfiam da neutralidade fria da Guilda.
 **Troca:** Guildas usam seguros da Balança de Prata e cafeterias do cais; portos contratam avaliadores de joias e correio neutro.
 **Pelas costas:** "A Guilda chama de neutralidade o jeito bonito de fechar o olho para cartel."
 **Cena de porto:** No Porto da Cruz de Sal, uma arquivista do Porto de Cobre confere com uma lapidadora se um anel de seguro foi roubado.
@@ -438,7 +438,7 @@
 
 ## Serras da Respiração × Oficinas da Troca
 **Tom:** comércio
-**Motivo:** São vizinhas no South Blue e dependem uma da outra: carvão e aço das serras alimentam tornos e caldeiras das oficinas.
+**Motivo:** São vizinhas no Mar do Sul e dependem uma da outra: carvão e aço das serras alimentam tornos e caldeiras das oficinas.
 **Troca:** Serras compram válvulas de vapor, carrinhos de carga e próteses para caçadores feridos; oficinas compram carvão limpo e minério.
 **Pelas costas:** "Pessoal das oficinas confia tanto na engrenagem que esquece de trancar a porta depois das seis."
 **Cena de porto:** No Porto das Próteses de Latão, uma barqueira de minério descarrega areia solar em troca de tábuas reforçadas e óleo leve.
@@ -456,7 +456,7 @@
 **Tom:** respeito
 **Motivo:** Vigias do Gasômetro e caçadores noturnos das serras entendem o mesmo turno: manter a luz acesa até o amanhecer.
 **Troca:** Serras compram pavios duplos, capas enceradas e café torrado; portos compram óleo solar e antídotos de fumaça.
-**Pelas costas:** "Acendedor de poste do West Blue enfrenta a noite sem espada e sem reclamar do salário."
+**Pelas costas:** "Acendedor de poste do Mar do Oeste enfrenta a noite sem espada e sem reclamar do salário."
 **Cena de porto:** Na Ilha do Farol de Sal e Cera, um barqueiro de braseiro solar divide café preto quente com o piloto do farol antes da névoa subir.
 **História do laço:** Investigações de sumiço em trens e estalagens unem atenção a pistas mínimas.
 
@@ -470,7 +470,7 @@
 
 ## Ilhas-Templo de Ki × Oficinas da Troca
 **Tom:** aliança
-**Motivo:** Consertadoras de cápsulas do East Blue e torneiros de próteses do South Blue trocam molas finas, óleos e ferramentas há gerações.
+**Motivo:** Consertadoras de cápsulas do Mar do Leste e torneiros de próteses do Mar do Sul trocam molas finas, óleos e ferramentas há gerações.
 **Troca:** Templos compram molas de aço, engrenagens e balanças; oficinas compram seda celeste e cápsulas para transporte leve.
 **Pelas costas:** "Pessoal das oficinas passa o dia curvado na bancada e precisa aprender a esticar a coluna."
 **Cena de porto:** Na Ilhota do Casco de Tartaruga, uma consertadora de cápsulas testa um lote de molas trazido por uma barqueira do Porto das Próteses.
@@ -478,7 +478,7 @@
 
 ## Ilhas-Templo de Ki × Atóis dos Despertos
 **Tom:** aliança
-**Motivo:** Vizinhos no East Blue e no Novo Mundo, jovens dos atóis treinam nos tablados abertos do Sino Dourado sem ninguém cobrar registro.
+**Motivo:** Vizinhos no Mar do Leste e no Novo Mundo, jovens dos atóis treinam nos tablados abertos do Sino Dourado sem ninguém cobrar registro.
 **Troca:** Templos compram peixe fresco, redes e barcos sem metal; atóis compram arroz farto, cápsulas usadas e seda celeste.
 **Pelas costas:** "No Sino Dourado ninguém pergunta o que você tem no sangue — só se aguenta ficar de pé no tablado."
 **Cena de porto:** No Porto do Sino Dourado, um ajudante de água entrega um cantil gelado a um menino do Atol da Maré Rasa assistindo ao treino.
@@ -486,7 +486,7 @@
 
 ## Ilhas-Templo de Ki × Portos de Detetives
 **Tom:** comércio
-**Motivo:** Jornais do West Blue cobrem os torneios do Sino Dourado e cafeterias financiam viagens de apostas e espetáculos.
+**Motivo:** Jornais do Mar do Oeste cobrem os torneios do Sino Dourado e cafeterias financiam viagens de apostas e espetáculos.
 **Troca:** Templos compram tinta de impressão, apitos de juiz e café forte; portos compram cápsulas de carga e espetinhos temperados.
 **Pelas costas:** "Repórter do Porto de Cobre sempre tenta inventar escândalo onde só houve soco bem dado."
 **Cena de porto:** Na Ilha do Gasômetro, um engraxate vende edições extras sobre a final do torneio para marujos recém-chegados do leste.
@@ -494,7 +494,7 @@
 
 ## Fortalezas do Ferro Negro × Oficinas da Troca
 **Tom:** comércio
-**Motivo:** Soldados mutilados do North Blue são clientes certos das próteses do South Blue, pagando em minério de ferro bruto.
+**Motivo:** Soldados mutilados do Mar do Norte são clientes certos das próteses do Mar do Sul, pagando em minério de ferro bruto.
 **Troca:** Fortalezas compram próteses resistentes ao frio, óleo anticongelante e engrenagens de guincho; oficinas compram barras de ferro.
 **Pelas costas:** "Alquimista do Estado acha que manda na guerra até passar uma semana sem carne seca no gelo."
 **Cena de porto:** No Porto das Próteses de Latão, um veterano do Falcão de Gelo testa um braço mecânico novo levantando um saco de sal grosso.
@@ -510,7 +510,7 @@
 
 ## Fortalezas do Ferro Negro × Portos de Detetives
 **Tom:** desconfiança
-**Motivo:** Cartéis do West Blue contratam desertores das fortalezas como capangas, deixando a guarda urbana e os vigias sempre de pé atrás.
+**Motivo:** Cartéis do Mar do Oeste contratam desertores das fortalezas como capangas, deixando a guarda urbana e os vigias sempre de pé atrás.
 **Troca:** Fortalezas compram capas enceradas, lampiões e pólvora segurada; portos compram correntes de doca e carne salgada.
 **Pelas costas:** "Vigília de cidade acha que conhece violência porque brigou em beco com capanga de clube."
 **Cena de porto:** No Porto de Cobre, uma barqueira de ferro paga seguro de carga enquanto a arquivista confere se há armas fora da lista.
@@ -526,7 +526,7 @@
 
 ## Oficinas da Troca × Portos de Detetives
 **Tom:** comércio
-**Motivo:** Dividem rotas entre South Blue e West Blue: válvulas de vapor, relógios e fechaduras ligam as oficinas diretamente às cidades de neblina.
+**Motivo:** Dividem rotas entre Mar do Sul e Mar do Oeste: válvulas de vapor, relógios e fechaduras ligam as oficinas diretamente às cidades de neblina.
 **Troca:** Oficinas vendem limas de aço, engrenagens e chaves de registro; portos vendem lona encerada, café e contratos de seguro.
 **Pelas costas:** "Chaveiro da Baía da Gárgula abre em dois segundos o cadeado que levou uma semana para fundir no sul."
 **Cena de porto:** Na Baía da Gárgula, uma aprendiz de chaveira compra limas finas direto da mala de uma barqueira do Porto das Próteses.
@@ -534,7 +534,7 @@
 
 ## Atóis dos Despertos × Portos de Detetives
 **Tom:** aliança
-**Motivo:** Vigias honestos do West Blue e barqueiras de abrigo trocam avisos contra caçadores e rotas de fuga sob a neblina.
+**Motivo:** Vigias honestos do Mar do Oeste e barqueiras de abrigo trocam avisos contra caçadores e rotas de fuga sob a neblina.
 **Troca:** Atóis fornecem barcos silenciosos de madeira pura e peixe fresco; portos fornecem capas de chuva, livros usados e jornais.
 **Pelas costas:** "No Porto de Cobre tem cartel demais, mas quando um vigia honesto estende a mão, não solta."
 **Cena de porto:** No Porto de Cobre, uma barqueira de neblina passa um maço de jornais e um aviso de patrulha para uma prima vinda do Refúgio de Raiz-Dura.
@@ -617,7 +617,7 @@
 **Motivo:** Engenheiros de Piltover e químicos de Zaun debatem dia e noite com mestres alquimistas sobre ligas metálicas e próteses.
 **Troca:** Trocam tornos de precisão, giz de oficina, moldes de cobre e tratados de mecânica naval.
 **Pelas costas:** "Alquimistas acham Hextec brilhante demais para durar; engenheiros de Piltover dizem que oficina de mina não entende cristal."
-**Cena de porto:** Num galpão do West Blue, uma ferreira de próteses compara uma dobradiça de latão com o braço articulado de um viajante de Piltover.
+**Cena de porto:** Num galpão do Mar do Oeste, uma ferreira de próteses compara uma dobradiça de latão com o braço articulado de um viajante de Piltover.
 
 ## RUN-LAC-11 — Runeterra × Atóis dos Despertos
 `cultura: Runeterra (League of Legends) · par: Atóis dos Despertos · coleção: RUNETERRA_LACOS`
@@ -644,7 +644,7 @@
 **Troca:** Corsários compram arpões Buhru, conserto veloz e peças Hextec simples; Runeterra leva sal, pólvora seca e cartas náuticas.
 **Pelas costas:** "Capitão de Sentina jura paz no primeiro gole e vende a âncora no segundo."
 **Cena de porto:** Num trapiche de Loguetown, um artilheiro corsário compara pistolas de latão com uma piloto de Sentina sob chuva fina.
-**História do laço:** A primeira escuna a cruzar o canal até Sentina trouxe laranjas do East Blue e voltou com ferro pesado e histórias de serpentes.
+**História do laço:** A primeira escuna a cruzar o canal até Sentina trouxe laranjas do Mar do Leste e voltou com ferro pesado e histórias de serpentes.
 
 ## SEL-LAC-runeterra — Clãs de Selos × Runeterra
 `cultura: Clãs de Selos (Naruto) · par: Runeterra · coleção: SELOS_LACOS`
@@ -662,7 +662,7 @@
 **Troca:** Conventos fornecem sinos de contenção e talismãs; os Sentinelas entregam lanternas claras e rondas em alto-mar.
 **Pelas costas:** "Sentinelas chegam depois do estrago, mas pelo menos nunca viram as costas na hora da bruma."
 **Cena de porto:** Num píer frio ao entardecer, uma priora entrega duas caixas de sal benzido a uma dupla de Sentinelas antes da saída.
-**História do laço:** A aliança começou quando uma neblina negra subiu ao West Blue e só recuou com cortina e lanterna juntas.
+**História do laço:** A aliança começou quando uma neblina negra subiu ao Mar do Oeste e só recuou com cortina e lanterna juntas.
 
 ## GRI-LAC-runeterra — Reinos de Grimórios × Runeterra
 `cultura: Reinos de Grimórios (Black Clover) · par: Runeterra · coleção: GRIMORIOS_LACOS`

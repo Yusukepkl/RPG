@@ -4,7 +4,7 @@ Crônicas e arcos adaptados em palavras próprias para este mar único. Desfecho
 
 
 ## COR-LND-01 — A Cantiga dos Três Chapéus
-`mar: East Blue · cultura: Corsários (One Piece) · coleção: CORSARIOS_LENDAS`
+`mar: Mar do Leste · cultura: Corsários (One Piece) · coleção: CORSARIOS_LENDAS`
 **Rumor:** Pescadores juram que um chapéu de palha viaja há décadas pelas mãos de capitães que recusam dobrar o joelho.
 **Fonte:** onepiece.fandom.com/wiki/Straw_Hat
 [mestre] **Lore confirmada:** A promessa ligada ao objeto une gerações distintas sem impor destino pronto ao jogador nem tirar o lugar do bando neutro.

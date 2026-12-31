@@ -4,10 +4,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 
 
 ## COR-BST-rei-dos-mares-listrado — Rei dos Mares Listrado
-`mar: Grand Line · bioma: oceano · tier: SS · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`mar: Grande Linha · bioma: oceano · tier: SS · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Dizem que serpentes maiores que três galeões sobem do fundo sem fazer espuma.
 **Lore confirmada:** Predador colossal de águas calmas e faixas de corrente; ataca barcos que rangem ferro sem cobertura silenciosa.
-**Ecologia:** Ronda principalmente o Calm Belt e passagens profundas próximas da Fossa de Impel Down.
+**Ecologia:** Ronda principalmente o Cinturão da Calmaria e passagens profundas próximas da Fossa de Impel Down.
 **Sinais de alerta:** Água fica lisa de repente e pássaros mudam de direção antes da sombra aparecer.
 **Fraqueza:** Pressão de vontade firme (Conquistador) afugenta a maioria; fundo revestido de Kairouseki esconde o casco.
 **Espólio e risco:** Carne farta para meses e escamas duras, mas um único bote parte o casco ao meio.
@@ -15,10 +15,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** onepiece.fandom.com/wiki/Sea_King
 
 ## COR-BST-laboon-baleia-ilha — Baleia-Ilha dos Cabos
-`mar: Grand Line · bioma: oceano · tier: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`mar: Grande Linha · bioma: oceano · tier: S · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Pescadores contam de uma baleia maior que um morro batendo a testa no paredão de pedra.
 **Lore confirmada:** Baleia gentil e antiga que reconhece cantigas de cais e carrega cicatrizes profundas de décadas de viagem.
-**Ecologia:** Vive próxima às correntes de entrada da Grand Line, alimentando-se de cardumes grandes em águas fundas.
+**Ecologia:** Vive próxima às correntes de entrada da Grande Linha, alimentando-se de cardumes grandes em águas fundas.
 **Sinais de alerta:** Borrifo alto como chafariz e som grave que faz as tábuas do convés tremerem.
 **Fraqueza:** Não ataca barcos que navegam em paz; música calma ou sinos baixos acalmam sua inquietação.
 **Espólio e risco:** Nenhuma caça honrada; vale mais como guia natural e abrigo temporário contra tempestades.
@@ -26,7 +26,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** onepiece.fandom.com/wiki/Laboon
 
 ## COR-BST-krab-do-deserto — Caranguejo-Movente das Dunas
-`mar: Grand Line · bioma: deserto · tier: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`mar: Grande Linha · bioma: deserto · tier: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Viajantes juram que uma mesa de pedra andou sozinha debaixo da areia quente.
 **Lore confirmada:** Crustáceo terrestre dócil quando bem alimentado, usado para cruzar o deserto carregando água e gente.
 **Ecologia:** Prefere dunas amplas de Alabasta e odeia água funda ou frio intenso da noite.
@@ -37,7 +37,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** onepiece.fandom.com/wiki/Moving_Crab
 
 ## COR-BST-pato-karoo-veloz — Pato-Corredor de Bico Chato
-`mar: Grand Line · bioma: deserto · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`mar: Grande Linha · bioma: deserto · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Corre mais depressa que cavalo nas estradas de pedra e bebe água de qualquer cantil.
 **Lore confirmada:** Ave doméstica fiel e muito veloz usada por mensageiros e patrulhas nas vilas secas.
 **Ecologia:** Vive em oásis e praças sombreadas; cria laço forte com um único cuidador.
@@ -48,7 +48,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** onepiece.fandom.com/wiki/Super_Spot-Billed_Duck
 
 ## COR-BST-lagarto-de-borda-cega — Lagarto de Borda Cega
-`mar: Grand Line · bioma: deserto · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`mar: Grande Linha · bioma: deserto · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Sobe da areia de repente para engolir mercadorias soltas e some antes do grito.
 **Lore confirmada:** Réptil esguio de pele clara que usa o calor do meio-dia para emboscar caravanas desatentas.
 **Ecologia:** Habita trilhas abertas longe dos poços murados em Alabasta.
@@ -81,7 +81,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** onepiece.fandom.com/wiki/Mountain_God
 
 ## COR-BST-touro-de-mar-yagara — Touro-Barco dos Canais
-`mar: Grand Line · bioma: portuaria · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`mar: Grande Linha · bioma: portuaria · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Parece cavalo de água e puxa gôndolas o dia inteiro sem errar a esquina.
 **Lore confirmada:** Animal manso criado nos canais de Water Seven para puxar barcas de gente e carga leve.
 **Ecologia:** Prefere água calma e sombra de pedra; detesta ondas agitadas de mar aberto.
@@ -103,7 +103,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** onepiece.fandom.com/wiki/Fighting_Fish
 
 ## COR-BST-lobo-das-neves-drum — Lobo Branco das Encostas
-`mar: Grand Line · bioma: nevada · tier: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`mar: Grande Linha · bioma: nevada · tier: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Matilhas silenciosas cercam o acampamento antes que a fogueira chegue na metade.
 **Lore confirmada:** Predador esperto que sente frio e sangue de longe; recua quando a presa fica calma e unida.
 **Ecologia:** Vive nos vales gelados da Ilha dos Tambores.
@@ -114,10 +114,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** onepiece.fandom.com/wiki/Lapahn
 
 ## COR-BST-tubarao-martelo-abissal — Tubarão-Martelo da Fossa
-`mar: Grand Line · bioma: abissal · tier: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`mar: Grande Linha · bioma: abissal · tier: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Ronda os paredões fundos de Impel Down devorando restos e botes sem lanterna.
 **Lore confirmada:** Caçador de maré fria atraído por vibração irregular no casco e sangue na corrente.
-**Ecologia:** Habita o entorno escuro da Fossa Submersa e fendas abaixo do Calm Belt.
+**Ecologia:** Habita o entorno escuro da Fossa Submersa e fendas abaixo do Cinturão da Calmaria.
 **Sinais de alerta:** Som curto de nadadeira cortando água parada e sombra larga sob a quilha.
 **Fraqueza:** Mergulho lento, casco silencioso e cheiro de óleo amargo reduzem o risco de ataque.
 **Espólio e risco:** Barbatana e dentes rendem bom aço de arpão, mas a corrente ao redor puxa para o fundo.
@@ -125,10 +125,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** adaptacao/corsarios
 
 ## COR-BST-passaro-sul-bussola — Pássaro-Bússola do Sul
-`mar: Grand Line · bioma: floresta · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`mar: Grande Linha · bioma: floresta · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Sempre encara o sul mesmo se alguém rodar o galho onde ele está empoleirado.
 **Lore confirmada:** Ave barulhenta e muito teimosa de floresta tropical, usada por navegadores como guia natural de direção.
-**Ecologia:** Vive nas árvores altas próximas a Jaya e ilhas quentes da Grand Line.
+**Ecologia:** Vive nas árvores altas próximas a Jaya e ilhas quentes da Grande Linha.
 **Sinais de alerta:** Canto estridente que parece zombaria seguido de voo curto sempre para o mesmo lado.
 **Fraqueza:** Escapa facilmente de redes soltas e só descansa quando perde contato com comida doce.
 **Espólio e risco:** Guia precioso para quem perdeu a bússola, embora seja difícil de carregar sem gaiola firme.
@@ -136,7 +136,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** onepiece.fandom.com/wiki/South_Bird
 
 ## COR-BST-moreia-de-piche — Moreia-de-Piche
-`original: sim · mar: East Blue · bioma: mangue · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: mangue · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Barqueiros da Enseada da Bruma Serena juram que existe uma cobra d'água que gospe alcatrão pronto direto no casco furado.
 **Lore confirmada:** Peixe serpentino de couro cinza-chumbo que secreta um muco espesso e grudento para prender peixes menores contra raízes submersas. O grude endurece rápido no ar salgado e emperra o leme de chalupa descuidada.
 **Ecologia:** Mora em tocas fundas de lama entre o emaranhado da Enseada da Bruma Serena e sai na maré vazante para caçar caranguejos de lodo. Evita água limpa e corrente forte porque o muco se desfaz antes de colar.
@@ -147,10 +147,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-gaivota-ferreira — Gaivota-Ferreira
-`original: sim · mar: East Blue · bioma: costa · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: costa · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** No Pontal dos Pescadores Selvagem dizem que o telhado some num mês se uma dessas cismar com os pregos novos.
 **Lore confirmada:** Ave costeira de bico curto e grosso em forma de alicate, capaz de arrancar rebite frouxo e chumbada de rede para engolir como pedra de moela. Gosta de ferragem quente ao sol e briga com rato de trapiche por arruela caída.
-**Ecologia:** Faz ninho em fresta de barranco próximo de estaleiro e trapiche onde cai sobra de ferro no East Blue. Vive em casais briguentos que perseguem barcos de pesca no retorno da manhã.
+**Ecologia:** Faz ninho em fresta de barranco próximo de estaleiro e trapiche onde cai sobra de ferro no Mar do Leste. Vive em casais briguentos que perseguem barcos de pesca no retorno da manhã.
 **Sinais de alerta:** Batida metálica miúda no telhado de lata seguida de grasnado rouco e queda de lasca de madeira podre.
 **Fraqueza:** Detesta pano branco agitado no alto e perde interesse se o metal estiver besuntado com óleo de fígado velho.
 **Espólio e risco:** No papo às vezes aparece moeda antiga ou peça rara de fecho, mas tentar agarrar a ave rende bico cravado no dorso da mão.
@@ -158,7 +158,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-caranguejo-tambor — Caranguejo-Tambor
-`original: sim · mar: East Blue · bioma: recife · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: recife · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Marinheiro novato no Recife de Prata Alto acorda achando que tocou chamada de guerra dentro da própria quilha.
 **Lore confirmada:** Crustáceo de carapaça clara e uma pinça desproporcional, oca por dentro, que funciona como caixa de ressonância contra coral duro. Usa o som seco para espantar predador maior e avisar vizinhos quando a maré começa a virar.
 **Ecologia:** Habita fendas rasas do Recife de Prata Alto e piscinas naturais cheias de algas curtas, onde cata resto de molusco. Recolhe a pinça grande para dentro da toca sempre que passa sombra de barco.
@@ -169,10 +169,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-foca-calafate — Foca-Calafate
-`original: sim · mar: East Blue · bioma: costa · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: costa · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Mestre de estaleiro perto do Cabo da Baleia Velho conta que deixou um bote furado na praia e encontrou a fresta tapada no dia seguinte por bicho gordo dormindo ao sol.
 **Lore confirmada:** Mamífero costeiro manso e teimoso que mastiga fibra de sargaço com limo salino e cospe a massa em rachadura de pedra ou madeira para criar abrigo contra o vento. Não tem intenção de consertar barco alheio; só odeia fresta soprando frio onde tira soneca.
-**Ecologia:** Repousa em laje plana e casco encalhado nas enseadas frias do East Blue, alimentando-se de sardinha e mexilhão raso. Passa a maré alta caçando e volta sempre ao mesmo canto batido pelo sol.
+**Ecologia:** Repousa em laje plana e casco encalhado nas enseadas frias do Mar do Leste, alimentando-se de sardinha e mexilhão raso. Passa a maré alta caçando e volta sempre ao mesmo canto batido pelo sol.
 **Sinais de alerta:** Barulho molhado de mastigação atrás do bote e fileira de manchas verdes frescas correndo pelas emendas da tábua.
 **Fraqueza:** Corre desajeitada para o mar diante de apito agudo ou cão agitado; perde o costume de usar o cais se tirarem as algas secas da redondeza.
 **Espólio e risco:** A pasta mascada veda vazamento leve até chegar ao próximo estaleiro, mas o bicho protege a ninhada mordendo calcanhar e empurrando gente na areia molhada.
@@ -180,10 +180,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-garca-anzol — Garça-Anzol
-`original: sim · mar: East Blue · bioma: mangue · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: mangue · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Pescador que deixa o braço para fora do remo no canal raso jura que fisga peixe vivo antes mesmo de soltar a linha — era o dedo torto dessa ave.
 **Lore confirmada:** Pernalta de pernas finas e pescoço longo cujo dedo central endureceu em gancho liso com ponta clara, parecido com ferro de pesca. Ela pousa imóvel na água turva até a presa curiosa beliscar a ponta, então puxa para cima com um golpe rápido.
-**Ecologia:** Vive escondida entre galhos baixos de mangue e canais de água salobra no East Blue. Caça tainha, bagre miúdo e cobra d'água no começo da tarde, quando a superfície para de brilhar.
+**Ecologia:** Vive escondida entre galhos baixos de mangue e canais de água salobra no Mar do Leste. Caça tainha, bagre miúdo e cobra d'água no começo da tarde, quando a superfície para de brilhar.
 **Sinais de alerta:** Silhueta fina demais entre as raízes, água tremendo em volta de um ponto parado e ausência completa de sapo cantando por perto.
 **Fraqueza:** Um grito alto ou jato de água de remo faz a ave desequilibrar e largar a pesca; o pescoço fino cede fácil se ela errar o bote contra casco duro.
 **Espólio e risco:** Os ganchos secos servem de anzol durável e peça de arapuca, porém a garrada no pulso rasga couro grosso e deixa corte curvo difícil de limpar.
@@ -191,10 +191,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-arraia-lixa — Arraia-Lixa
-`original: sim · mar: East Blue · bioma: recife · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: recife · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Dizem que carpinteiro preguiçoso no Atol do Marinheiro Negro amarra a barca num ralo de coral só para deixar o bicho raspar a craca velha da quilha.
 **Lore confirmada:** Arraia achatada de dorso coberto por placas miúdas que parecem grosa de oficina. Desliza de barriga para cima contra casco submerso e pedra rugosa para arrancar parasitas e algas presas na própria pele.
-**Ecologia:** Circula pelos corredores arenosos do Atol do Marinheiro Negro e de bancos de coral rasos do East Blue. Come ouriço quebrado, caramujo duro e resto de concha triturada com a boca forte de baixo.
+**Ecologia:** Circula pelos corredores arenosos do Atol do Marinheiro Negro e de bancos de coral rasos do Mar do Leste. Come ouriço quebrado, caramujo duro e resto de concha triturada com a boca forte de baixo.
 **Sinais de alerta:** Vibração seca e constante no assoalho do porão, como se alguém passasse serrote sem dente no fundo do barco.
 **Fraqueza:** Odeia água doce corrente e recua rápido se raspam uma corrente pesada direto sobre a areia perto do focinho.
 **Espólio e risco:** A pele seca é usada por marceneiro naval para acabar leme e cabo de lança, mas passar o braço perto dela em mergulho abre esfolado fundo cheio de sal.
@@ -202,7 +202,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-corvo-de-paiol — Corvo-de-Paiol
-`original: sim · mar: East Blue · bioma: arquipélago · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: arquipélago · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Na Baía dos Corvos Perdida ninguém acende cachimbo no convés porque o pássaro leva a brasa na boca para esquentar o ninho.
 **Lore confirmada:** Corvo forte de papo elástico que recolhe grão de pólvora seca, lasca de sebo e graveto quente de fogueira sem se queimar por fora. Usa cheiro forte de enxofre para manter rato e lagarto longe dos ovos.
 **Ecologia:** Ocupa torres velhas, cavernas costeiras e cascos quebrados espalhados pela Baía dos Corvos Perdida. Revira caixote aberto de navio fundeado e aprende depressa onde fica o barril de munição seca.
@@ -213,10 +213,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-lula-sabao — Lula-Sabão
-`original: sim · mar: East Blue · bioma: oceano · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: oceano · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Timoneiro molhado no Farol do Temporal Bravo fala que caiu de bunda no convés limpo depois que uma lula cuspiu espuma de lavadeira na borda.
 **Lore confirmada:** Cefalópode curto e gorducho de cor pérola que substitui tinta por uma mucilagem espumante e escorregadia. Quando assustada perto da tona, dispara o jato contra remos e bordas para cegar e derrubar quem tenta fisgá-la.
-**Ecologia:** Nada em cardumes espaçados em mar aberto do East Blue, especialmente depois de vendaval perto do Farol do Temporal Bravo. Alimenta-se de camarão de superfície e peixe-voador distraído.
+**Ecologia:** Nada em cardumes espaçados em mar aberto do Mar do Leste, especialmente depois de vendaval perto do Farol do Temporal Bravo. Alimenta-se de camarão de superfície e peixe-voador distraído.
 **Sinais de alerta:** Faixa branca de bolhas densas que não estouram com o vento e cheiro adocicado parecido com sebo fervido.
 **Fraqueza:** A espuma perde força sob areia jogada no convés e o bicho fica lento se for puxado para fora da água fria.
 **Espólio e risco:** O líquido coado serve para lavar gordura pesada de lona e panela de graxa, porém queda no convés molhado já partiu costela de muito vigia.
@@ -224,7 +224,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-javali-de-salmoura — Javali-de-Salmoura
-`original: sim · mar: East Blue · bioma: floresta · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: floresta · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Perto da Vila da Névoa Mística o porco do mato já nasce salgado, tão duro que quebra faca cega e vira barril de charque de ponta-cabeça.
 **Lore confirmada:** Suíno de mato costeiro cujas cerdas retêm crostas grossas de sal depois de rolar em poça evaporada na praia. A couraça mineral atrapalha picada de inseto e dá pancada áspera quando ele investe contra carga de acampamento.
 **Ecologia:** Circula entre o matagal úmido e a faixa de pedras salgadas próxima da Vila da Névoa Mística. Remexe raiz de samambaia, ostra caída na ressaca e qualquer despensa mal trancada à noite.
@@ -235,10 +235,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-ostra-morsa — Ostra-Morsa
-`original: sim · mar: East Blue · bioma: recife · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Leste · bioma: recife · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Garoto de convés perde o ferro da proa toda semana nesse baixio e sobe só um pedaço de corrente mastigado.
 **Lore confirmada:** Bivalve pesado com bordas denteadas e músculo de fechamento capaz de travar corda grossa, garra de âncora e pata de mergulhador. Costuma esperar imóvel sobre laje clara até o peso da corrente encostar na carne interna.
-**Ecologia:** Fixa-se em bancos rasos e canais estreitos do East Blue onde a corrente traz plâncton farto. Tolera até maré seca curta, mantendo água fresca presa dentro das valvas grossas.
+**Ecologia:** Fixa-se em bancos rasos e canais estreitos do Mar do Leste onde a corrente traz plâncton farto. Tolera até maré seca curta, mantendo água fresca presa dentro das valvas grossas.
 **Sinais de alerta:** Borda calcária avermelhada entreaberta no fundo claro e falta de peixe pequeno nadando acima daquele trecho da laje.
 **Fraqueza:** Uma cunha de madeira bem batida pela lateral força a charneira sem quebrar a concha; água morna demais faz o animal abrir sozinho.
 **Espólio e risco:** A concha limpa vira bacia pesada ou raspador de couro e o miolo dá caldo salgado forte, mas enfiar a mão sem ferramenta pode custar a falange inteira.
@@ -246,10 +246,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-tatu-de-duna — Tatu-de-Duna
-`original: sim · mar: West Blue · bioma: deserto · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: deserto · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Caravaneiro conta que uma pedra lisa rolou sozinha barranco abaixo e ainda rasgou o odre de água do burro antes de sumir na areia.
 **Lore confirmada:** Tatu baixo de placas amareladas cobertas por lascas naturais de quartzo que grudam na pele oleosa quando ele cava. Enrola-se em bola seca para descer duna com rapidez e bater nas pernas de quem cruza sua trilha.
-**Ecologia:** Escava túneis curtos em morros áridos de ilhas secas do West Blue, longe da água batida da arrebentação. Come escorpião miúdo, larva de raiz e talo seco de cacto.
+**Ecologia:** Escava túneis curtos em morros áridos de ilhas secas do Mar do Oeste, longe da água batida da arrebentação. Come escorpião miúdo, larva de raiz e talo seco de cacto.
 **Sinais de alerta:** Sulco fino e fundo em linha reta cortando a encosta e barulho leve de cascalho batendo contra vidro.
 **Fraqueza:** Não consegue virar de lado enquanto rola e perde equilíbrio fácil se tropeça em manta estendida na areia; a barriga é macia e clara.
 **Espólio e risco:** A carapaça serve de escudo improvisado contra estilhaço e areia grossa, mas a ponta das placas faz talho feio na canela quando a bola bate firme.
@@ -257,10 +257,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-tubarao-lima — Tubarão-Lima
-`original: sim · mar: West Blue · bioma: oceano · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: oceano · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Na Praia do Tubarão Dourada ninguém deixa bote de casco velho na água por mais de um dia porque esse peixe come a tábua antes do peixe.
 **Lore confirmada:** Tubarão esguio de pele extraordinariamente áspera que vive roendo cascos cobertos de limo, madeira macia e cortiça solta para alcançar crustáceos escondidos nas frestas. Se encontra prancha podre, mastiga até virar farpa boiando.
-**Ecologia:** Roda ao largo da Praia do Tubarão Dourada e em águas rasas do West Blue onde correntes juntam destroço de barco. Evita fundo abissal e prefere encosta morna cheia de alga morta.
+**Ecologia:** Roda ao largo da Praia do Tubarão Dourada e em águas rasas do Mar do Oeste onde correntes juntam destroço de barco. Evita fundo abissal e prefere encosta morna cheia de alga morta.
 **Sinais de alerta:** Lasquinhas úmidas de cedro aparecendo ao redor da quilha e barulho surdo de lixa grossa arrastando sob a água parada.
 **Fraqueza:** Tábua recém-encerada com resina amarga afasta a mordida; o focinho fino sente golpe de vara comprida bem antes da nadadeira.
 **Espólio e risco:** O couro tratado vale ouro em oficina de carpinteiro e armeiro, porém uma dupla de tubarões abre rombo em fundo gasto sem derramar uma gota de sangue.
@@ -268,10 +268,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-pelicano-caldeira — Pelicano-Caldeira
-`original: sim · mar: West Blue · bioma: arquipélago · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: arquipélago · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Quem chega perto de ninho dessas aves sem bota grossa sai com o rosto cozido por bafo de chaleira.
 **Lore confirmada:** Ave pesada de bico encarnado e bolsa ventral espessa, onde carrega pedrinhas quentes de praia vulcânica junto com água do mar. Mantém o bico fechado até a água soltar vapor morno que amolece peixe duro e espanta predador de ovo.
-**Ecologia:** Pousa em rochas escuras e lajes mornas de arquipélagos do West Blue onde há fenda termal perto da arrebentação. Pesca em grupo ralo e volta ao ninho antes do vento frio da noite.
+**Ecologia:** Pousa em rochas escuras e lajes mornas de arquipélagos do Mar do Oeste onde há fenda termal perto da arrebentação. Pesca em grupo ralo e volta ao ninho antes do vento frio da noite.
 **Sinais de alerta:** Chiado abafado de panela sem tampa vindo da pedra e bolsinha laranja estufada balançando sob o pescoço branco.
 **Fraqueza:** Não segura o vapor por muito tempo em voo longo e recua fácil quando leva borrifada de água fria direto no peito.
 **Espólio e risco:** A bolsa curada rende cantil térmico rústico e as pedras mornas servem de fogareiro curto, mas abrir ninho errado queima pele de rosto e punho.
@@ -279,10 +279,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-ourico-rolo — Ouriço-Rolo
-`original: sim · mar: West Blue · bioma: costa · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: costa · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Marinheiro no Planalto das Conchas Luminoso sacode a bota várias vezes toda manhã — e ainda sai espetado porque o bicho prefere o calcanhar molhado.
 **Lore confirmada:** Equinodermo redondo e maleável que se solta da pedra na maré baixa e rola ao vento para procurar poça funda. Espinhos curtos com ponta retrátil quebram com facilidade dentro de lona, saco de rede e pele descuidada.
-**Ecologia:** Ocupa a faixa molhada de cascalho ao pé do Planalto das Conchas Luminoso e praias batidas do West Blue. Alimenta-se de resto de alga e limo preso em pedra chata.
+**Ecologia:** Ocupa a faixa molhada de cascalho ao pé do Planalto das Conchas Luminoso e praias batidas do Mar do Oeste. Alimenta-se de resto de alga e limo preso em pedra chata.
 **Sinais de alerta:** Estalo seco parecido com graveto pisado na beira d'água e marcas redondas cheias de furinhos miúdos na areia úmida.
 **Fraqueza:** Vinagre morno amolece os espinhos cravados e água doce parada faz o animal recolher as pontas e virar bola inerte.
 **Espólio e risco:** As gônadas alaranjadas servem em ensopado fino de porto, mas pisar descalço rende tarde inteira tirando farpa com agulha e praga.
@@ -290,10 +290,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-cobra-fita — Cobra-Fita
-`original: sim · mar: West Blue · bioma: floresta · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: floresta · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Lenhador jura que foi dobrar uma tira de lona presa no arbusto e a lona deu o bote no nariz dele.
 **Lore confirmada:** Serpente muito achatada e pálida de bordas onduladas que se estende imóvel sobre galho baixo imitando retalho de vela rasgada. Aproveita o vento para balançar sem fazer esforço até ave curiosa ou rato passar perto.
-**Ecologia:** Mora na mata litorânea fechada das ilhas úmidas do West Blue, sobretudo atrás de clareiras onde secam panos e redes. Caça lagartixa, filhote de pássaro e morcego pequeno dormindo baixo.
+**Ecologia:** Mora na mata litorânea fechada das ilhas úmidas do Mar do Oeste, sobretudo atrás de clareiras onde secam panos e redes. Caça lagartixa, filhote de pássaro e morcego pequeno dormindo baixo.
 **Sinais de alerta:** Tecido pendurado que não escorrega nem encharca com neblina e odor ralo de folha podre em volta do galho.
 **Fraqueza:** Torna-se lenta em ar frio e pode ser imobilizada prendendo uma forquilha atrás da cabeça larga; perde o disfarce se a chuva escurecer a pele.
 **Espólio e risco:** A pele fina e larga vira forro durável de bainha ou cinto, mas sua picada causa dormência chata e febre forte durante a viagem.
@@ -301,10 +301,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-besouro-bussola — Besouro-Bússola
-`original: sim · mar: West Blue · bioma: deserto · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
-**Rumor:** Náufrago sem mapa no West Blue troca uma caixa de biscoito por um desses dentro de pote furado.
+`original: sim · mar: Mar do Oeste · bioma: deserto · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+**Rumor:** Náufrago sem mapa no Mar do Oeste troca uma caixa de biscoito por um desses dentro de pote furado.
 **Lore confirmada:** Inseto robusto de carapaça azulada que gira a antena bifurcada até travar na direção da umidade mais próxima no chão. Sobrevive enterrado semanas na areia morna esperando sinal de orvalho ou nascente rasa.
-**Ecologia:** Vive sob cascalho fino e sombra de pedra seca nas regiões áridas do West Blue. Bebe condensação nas folhas duras e come semente levada pelo vento.
+**Ecologia:** Vive sob cascalho fino e sombra de pedra seca nas regiões áridas do Mar do Oeste. Bebe condensação nas folhas duras e come semente levada pelo vento.
 **Sinais de alerta:** Zumbido curto de clique seco embaixo do sapato e pequenos funis limpos escavados do mesmo lado da pedra.
 **Fraqueza:** Fumaça de erva verde e frasco fechado de ferro bagunçam a leitura das antenas; morre depressa se cai em água salgada pura.
 **Espólio e risco:** Guia confiável para achar poça doce em ilha seca, embora sua mordida curta na junta do dedo faça bolha dolorida e estrague o humor de quem segura.
@@ -312,7 +312,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-polvo-trole — Polvo-Trole
-`original: sim · mar: West Blue · bioma: recife · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: recife · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Carpinteiro do Cais das Estrelas Bravo não perde chave de ferro no mar — ela só muda de endereço para a toca do polvo.
 **Lore confirmada:** Polvo esperto e malicioso de cor cinza-rosada que junta talheres, ganchos, pregos e ferragem brilhante na entrada do buraco para enganar e cutucar presas maiores. Também gosta de soltar nó simples de cabo de poita só por curiosidade.
 **Ecologia:** Instala-se entre estacas velhas e recifes fundos perto do Cais das Estrelas Bravo. Alimenta-se de caranguejo pequeno, ostra rasa e peixe encurralado entre latas afundadas.
@@ -323,10 +323,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-lagartixa-brasa — Lagartixa-Brasa
-`original: sim · mar: West Blue · bioma: vulcão · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: vulcão · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Cozinheiro descuidado acorda na ilha vulcânica e vê a frigideira limpa porque o bicho lambeu a gordura quente antes de esfriar.
 **Lore confirmada:** Réptil miúdo de barriga avermelhada e escama espessa que procura cinza morna e pedra fumegante para regular o corpo. Gosta de resto salgado perto de fogueira e suporta calor rápido sem queimar as patas grossas.
-**Ecologia:** Habita encostas basálticas e frestas perto de fumarolas no West Blue. Caça formiga cascuda, mariposa chamuscada e qualquer resto caído em chapa quente.
+**Ecologia:** Habita encostas basálticas e frestas perto de fumarolas no Mar do Oeste. Caça formiga cascuda, mariposa chamuscada e qualquer resto caído em chapa quente.
 **Sinais de alerta:** Risco alaranjado rápido correndo no canto da fogueira e cheiro sutil de enxofre seco onde antes só havia madeira queimada.
 **Fraqueza:** Jato de água fria ou pano molhado deixa a lagartixa rígida e lenta, fácil de afastar ou capturar sem machucar.
 **Espólio e risco:** Seu couro fino é aproveitado para proteção de pega de chaleira e luva de ferreiro, mas tentar agarrá-la direto na pedra quente queima os dedos na hora.
@@ -334,10 +334,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-carpa-almirante — Carpa-Almirante
-`original: sim · mar: West Blue · bioma: calmaria · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: calmaria · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Perto do Pico da Calmaria Alto dizem que esse peixe bigodudo empurra barril perdido para um lugar só como quem passa revista na frota.
 **Lore confirmada:** Peixe robusto de dorso dourado-sujo e bigodes longos que sente qualquer vibração de madeira vazia na superfície. Junta tábuas, caixotes e restos flutuantes num único círculo para se abrigar do sol e caçar pequenos cardumes que buscam sombra.
-**Ecologia:** Vive nas faixas paradas ao redor do Pico da Calmaria Alto no West Blue, longe de corrente forte. Come craca solta, peixinho de sombra e alga macia presa nos destroços reunidos.
+**Ecologia:** Vive nas faixas paradas ao redor do Pico da Calmaria Alto no Mar do Oeste, longe de corrente forte. Come craca solta, peixinho de sombra e alga macia presa nos destroços reunidos.
 **Sinais de alerta:** Entulho flutuando devagar contra o vento fraco e ondas gordas batendo de lado sob as pranchas sem nenhum peixe à vista.
 **Fraqueza:** Barco a remo que passa devagar sem deixar sombra parada não chama a atenção do peixe; sal grosso e água agitada desfazem seu ponto de abrigo.
 **Espólio e risco:** A carne firme enche o caldeirão da tripulação e seu óleo grosso lubrifica roldana, mas bater em cardume fechado pode virar esquife leve com uma rabada só.
@@ -345,10 +345,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-morcego-de-sino — Morcego-de-Sino
-`original: sim · mar: West Blue · bioma: costa · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Oeste · bioma: costa · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Guarita vazia toca alarme sozinha em noite de neblina e todo mundo corre com sabre na mão — até olhar para cima e ver um par de asas no badalo.
 **Lore confirmada:** Morcego compacto de membrana cor de chumbo que imita ressonância metálica curta com a garganta para se localizar dentro de cavernas e cúpulas de ferro. Quando dorme pendurado em sino de porto, acaba respondendo ao vento com um som idêntico ao toque de aviso.
-**Ecologia:** Procura faróis desativados, torres costeiras e grutas úmidas do West Blue. Sai ao anoitecer para catar mariposa e besouro atraído pela luz das lanternas de cais.
+**Ecologia:** Procura faróis desativados, torres costeiras e grutas úmidas do Mar do Oeste. Sai ao anoitecer para catar mariposa e besouro atraído pela luz das lanternas de cais.
 **Sinais de alerta:** Badalada seca fora de hora, mais fina que a do bronze normal, seguida de farelo escuro caindo sobre o chão de pedra.
 **Fraqueza:** Fumaça espessa de breu expulsa a colônia em poucos instantes e sino forrado com pano seco corta o eco que o animal usa para se orientar.
 **Espólio e risco:** Seu guano rico seca bem para adubo e misturas de oficina em porto rural, porém o susto gera briga e alarme falso no meio da vigília noturna.
@@ -356,10 +356,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-furao-de-geada — Furão-de-Geada
-`original: sim · mar: North Blue · bioma: fiorde · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
-**Rumor:** Barqueiro do North Blue jura que o rato daqui vem de casaco de inverno e sabe desfiar corda encerada sem acordar o cachorro.
+`original: sim · mar: Mar do Norte · bioma: fiorde · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+**Rumor:** Barqueiro do Mar do Norte jura que o rato daqui vem de casaco de inverno e sabe desfiar corda encerada sem acordar o cachorro.
 **Lore confirmada:** Mustelídeo esguio de pelo branco duro que invade paióis em busca do sebo passado no cordame e na lona. O couro espesso repele vento cortante e deixa o bicho sumir depressa em cima da neve batida.
-**Ecologia:** Esconde-se em fendas de pedra úmida e depósitos vazios ao longo dos fiordes gelados do North Blue. Caça filhote de gaivota, sardinha seca e inseto escondido sob musgo frio.
+**Ecologia:** Esconde-se em fendas de pedra úmida e depósitos vazios ao longo dos fiordes gelados do Mar do Norte. Caça filhote de gaivota, sardinha seca e inseto escondido sob musgo frio.
 **Sinais de alerta:** Fiapo solto de sisal amontoado perto da escotilha e pegadas estreitas alinhadas na geada fresca.
 **Fraqueza:** Cheiro de pimenta moída no óleo da corda afugenta a praga; o bicho fica atordoado quando a luz da lanterna bate de perto no focinho sensível.
 **Espólio e risco:** A pelagem limpa rende forro quente de gorro e punho, mas soltar o furão dentro do porão custa vela furada e amarra arrebentada em plena travessia.
@@ -367,10 +367,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-baleote-serra — Baleote-Serra
-`original: sim · mar: North Blue · bioma: fiorde · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: fiorde · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Pescador no Estreito da Cascata Selvagem escuta um rangido de carpintaria vindo debaixo do gelo e sabe que a crosta vai partir em pedaços.
 **Lore confirmada:** Cetáceo atarracado de testa achatada e crista dorsal óssea cheia de dentes largos, que esfrega contra o gelo novo para abrir respiro. Raramente ataca gente, embora quebre bote leve se a quilha tampar o buraco de ar.
-**Ecologia:** Nada em pequenos grupos familiares pelo Estreito da Cascata Selvagem e braços fundos dos fiordes do North Blue. Alimenta-se de arenque, lula fria e camarão de fundo.
+**Ecologia:** Nada em pequenos grupos familiares pelo Estreito da Cascata Selvagem e braços fundos dos fiordes do Mar do Norte. Alimenta-se de arenque, lula fria e camarão de fundo.
 **Sinais de alerta:** Fio de estalos contínuos sob a água parada e placas finas de gelo subindo em cunha antes de rachar.
 **Fraqueza:** Prefere desviar de batida forte de ferro no casco; quando preso em enseada rasa sem corrente, perde força rápido ao bater no cascalho.
 **Espólio e risco:** A gordura branca mantém lamparina acesa durante o inverno inteiro e a crista vira serra rústica, mas uma subida brusca abaixo da chalupa joga todo mundo na água gelada.
@@ -378,10 +378,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-bacalhau-cabo — Bacalhau-Cabo
-`original: sim · mar: North Blue · bioma: oceano · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: oceano · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Novato puxa linha pesada achando que fisgou baú do fundo no Canal das Gaivotas Bravo, e no fim é só um peixe roliço agarrado num toco de madeira.
 **Lore confirmada:** Peixe de barriga larga e mandíbula grossa que morde lasca de remo, rolha e rolamento de madeira para arrancar cracas e larvas marinhas. O hábito faz ele afundar preso ao próprio peso quando engole isca grande demais.
-**Ecologia:** Forma cardumes lentos nas águas frias do Canal das Gaivotas Bravo e em lajes externas do North Blue. Come molusco solto, resto de peixe e organismos incrustados em casco à deriva.
+**Ecologia:** Forma cardumes lentos nas águas frias do Canal das Gaivotas Bravo e em lajes externas do Mar do Norte. Come molusco solto, resto de peixe e organismos incrustados em casco à deriva.
 **Sinais de alerta:** Rede pesada que não balança de lado como peixe comum e puxão seco, parado, apontando direto para o fundo.
 **Fraqueza:** Perde fôlego depressa se trazido para água morna perto da superfície; anzol largo preso em pedaço de pano cru evita que quebre a linha na borda.
 **Espólio e risco:** Carne firme boa para salga e óleo de fígado de boa queima, mas içar rede cheia sem apoio pode deslocar ombro e romper malha boa.
@@ -389,7 +389,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-raposa-de-salitre — Raposa-de-Salitre
-`original: sim · mar: North Blue · bioma: costa · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: costa · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Na Costa do Salitre Perdida não adianta pendurar peixe alto no varal porque essa raposa lambe até o sal da tábua e some sorrindo.
 **Lore confirmada:** Raposa magra de focinho esbranquiçado que busca crosta de sal em pedra molhada e carne curada para equilibrar a dieta de costa fria. Espalha pó salino nas patas e escorrega quase sem ruído por cima de telhado de madeira.
 **Ecologia:** Faz toca rasa entre dunas cinzentas e pedregulho solto na Costa do Salitre Perdida. Roda trapiches ao entardecer atrás de sobra de salga, ovo de ave marinha e ratazana.
@@ -400,10 +400,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-coruja-de-verga — Coruja-de-Verga
-`original: sim · mar: North Blue · bioma: fiorde · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: fiorde · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Vigia meio dormindo jura que o navio ganhou carranca nova na ponta do mastro até a estátua piscar e descer no pescoço dele.
 **Lore confirmada:** Ave de rapina robusta, plumagem dura como escama de pinho, que trava as garras na madeira alta e inclina o corpo contra o vento para poupar energia. De longe confunde-se com entalhe velho de proa ou topo quebrado de verga.
-**Ecologia:** Ocupa penhascos nevados e mastros de barcos parados em enseadas fechadas do North Blue. Caça rato de porto, lebre de encosta e ave cansada que procura pouso à noite.
+**Ecologia:** Ocupa penhascos nevados e mastros de barcos parados em enseadas fechadas do Mar do Norte. Caça rato de porto, lebre de encosta e ave cansada que procura pouso à noite.
 **Sinais de alerta:** Ponta do mastro parecendo mais grossa que na partida e pequenos bolos de pena e osso caídos perto do guincho.
 **Fraqueza:** Em rajada quente de través perde estabilidade na hora; sino tocado sob a verga obriga a ave a abrir asa e denunciar a posição.
 **Espólio e risco:** Penas grossas servem para vedar fresta de gorro e fletir flecha pesada, mas as garras cravam fundo no couro de ombro quando alguém sobe na gávea de surpresa.
@@ -411,10 +411,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-mexilhao-prego — Mexilhão-Prego
-`original: sim · mar: North Blue · bioma: recife · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
-**Rumor:** Bota velha só sobrevive em banco de pedra do North Blue se tiver sola de chumbo, porque esses bichos parecem prego plantado de ponta para cima.
+`original: sim · mar: Mar do Norte · bioma: recife · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+**Rumor:** Bota velha só sobrevive em banco de pedra do Mar do Norte se tiver sola de chumbo, porque esses bichos parecem prego plantado de ponta para cima.
 **Lore confirmada:** Bivalve alongado de ponta estreita e calcário escuro que cresce agrupado em leito raso e madeira parada. A concha rígida fura couro gasto e prende em fila no leme se o barco fica ancorado tempo demais.
-**Ecologia:** Cobre baixios batidos pela maré e pilares submersos no North Blue, filtrando água gelada rica em nutriente. Resiste bem fora d'água durante a vazante desde que a fenda permaneça molhada.
+**Ecologia:** Cobre baixios batidos pela maré e pilares submersos no Mar do Norte, filtrando água gelada rica em nutriente. Resiste bem fora d'água durante a vazante desde que a fenda permaneça molhada.
 **Sinais de alerta:** Fileira escura reluzindo sob a espuma rasa e chiado fino quando quilha rasa raspa a pedra submersa.
 **Fraqueza:** Água fervendo e vinagre soltam os fios que prendem o bicho na madeira; raspar de lado com espátula chata derruba o cacho inteiro sem partir a ponta.
 **Espólio e risco:** Cozido limpo rende caldo forte, embora cortar a palma ou furar o calcanhar ao pisar sem cuidado vire infecção lenta de salmoura.
@@ -422,10 +422,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-morsa-escuna — Morsa-Escuna
-`original: sim · mar: North Blue · bioma: fiorde · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: fiorde · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Perto do Ilhote do Tubarão Cinzento não amarre chalupa pequena perto da praia — uma dessas encosta para tomar sol e o barco vira cama afundada.
 **Lore confirmada:** Animal marinho corpulento de bigode duro feito arame e pele cheia de dobras, que usa casco parado como apoio quente contra a água gelada. Em terra anda desengonçado, mas no mar gira com peso suficiente para entornar esquife inteiro.
-**Ecologia:** Reúne-se nas praias de cascalho ao redor do Ilhote do Tubarão Cinzento, no North Blue. Mergulha para desenterrar molusco de areia e descansa em grupos sonolentos sob o sol fraco da tarde.
+**Ecologia:** Reúne-se nas praias de cascalho ao redor do Ilhote do Tubarão Cinzento, no Mar do Norte. Mergulha para desenterrar molusco de areia e descansa em grupos sonolentos sob o sol fraco da tarde.
 **Sinais de alerta:** Ronco grave ecoando na água baixa e casco oscilando para o lado de repente como se encalhasse sem vento.
 **Fraqueza:** Não persegue barco em movimento contínuo; cheiro de fumaça de lenha verde e batida ritmada de remo afastam o animal da borda sem luta.
 **Espólio e risco:** Toucinho rende óleo bom de caldeira e as presas viram cabos rijos de faca, porém encarar uma fera adulta em laje estreita custa costela quebrada ou barco virado.
@@ -433,10 +433,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-enguia-branca — Enguia-Branca
-`original: sim · mar: North Blue · bioma: abissal · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: abissal · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Navio com vazamento de lamparina no fundo escuro vira isca viva: dizem que uma fita pálida sobe da água para lamber óleo direto da quilha.
 **Lore confirmada:** Enguia de fundo desprovida de pigmento, pele translúcida e olfato apurado para gordura aquecida na água fria. Ela não come madeira nem ferro; sobe atrás do rastro gorduroso esperando peixe morto ou resto de sebo boiando.
-**Ecologia:** Habita fendas profundas e valas frias do North Blue onde quase não entra claridade. Desloca-se devagar perto do leito lodoso, caçando camarão pálido e carcaça caída.
+**Ecologia:** Habita fendas profundas e valas frias do Mar do Norte onde quase não entra claridade. Desloca-se devagar perto do leito lodoso, caçando camarão pálido e carcaça caída.
 **Sinais de alerta:** Rastro oleoso que treme em ziguezague contra a maré e brilho leitoso fino passando direto sob a sombra do leme.
 **Fraqueza:** Luz branca forte cega o animal e o faz mergulhar imediatamente; areia ou sabão grosso na água cobrem o cheiro do óleo.
 **Espólio e risco:** Sua pele translúcida serve em capa leve impermeável depois de curtida, mas a mordida desliza fundo na mão de quem puxa a criatura viva para o convés.
@@ -444,10 +444,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-bode-dos-penedos — Bode-dos-Penedos
-`original: sim · mar: North Blue · bioma: arquipélago · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: arquipélago · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** No Planalto do Penedo Esquecido um bicho desses desceu o paredão liso só para comer o cabo de amarração e deixou o capitão andando em círculo na enseada.
 **Lore confirmada:** Caprino de cascos fendidos largos e pelo grosso cinzento que escala encosta molhada com facilidade rara. Procura fibra vegetal seca com sal grudado — motivo de preferir corda velha de navio a capim ralo.
-**Ecologia:** Vive em cornijas estreitas e ilhotas íngremes do Planalto do Penedo Esquecido, no North Blue. Rói líquen, raiz amarga e qualquer pano ou cabo abandonado por marinheiros na praia.
+**Ecologia:** Vive em cornijas estreitas e ilhotas íngremes do Planalto do Penedo Esquecido, no Mar do Norte. Rói líquen, raiz amarga e qualquer pano ou cabo abandonado por marinheiros na praia.
 **Sinais de alerta:** Pedra miúda rolando do paredão sem vento e fiapo de sisal mastigado caído perto do cabeço.
 **Fraqueza:** Não encara terreno arenoso mole onde o casco afunda; corrente de ferro ou cabo besuntado com sebo amargo tira a vontade de roer.
 **Espólio e risco:** Carne dura que rende bom ensopado de viagem longa e couro quente de sela, mas a cabeçada lateral em pedra estreita derruba homem carregado na água.
@@ -455,7 +455,7 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-aguia-ventania — Águia-Ventania
-`original: sim · mar: North Blue · bioma: nuvem · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Norte · bioma: nuvem · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Acima do Refúgio das Estrelas Alto ninguém anda com mochila aberta ou gorro solto porque o vento não sopra sozinho — traz pena e garra junto.
 **Lore confirmada:** Ave de asa comprida e peito estreito que plana dentro de correntes frias de altitude usando quase nenhuma batida. Costuma descer em rajada para arrancar sacola, carne seca e pano colorido antes de sumir de volta na neblina.
 **Ecologia:** Constrói ninho largo em fenda alta de morros batidos por vento no Refúgio das Estrelas Alto. Caça pássaro menor, lebre de encosta e peixe que salta na arrebentação abaixo.
@@ -466,10 +466,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-tartaruga-balsa — Tartaruga-Balsa
-`original: sim · mar: South Blue · bioma: calmaria · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: calmaria · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Náufrago no Recife da Maré Feroz agradeceu aos céus por achar uma tábua boiando quieta, até a tábua afundar porque viu um peixe passar.
 **Lore confirmada:** Quelônio de carapaça muito chata e coberta de limo espesso que boia imóvel nas águas paradas para parecer prancha de navio. Pequenos crustáceos e peixinhos usam a sombra do casco como abrigo até virar refeição fácil.
-**Ecologia:** Vagueia por bancos mornos e trechos calmos perto do Recife da Maré Feroz no South Blue. Evita ondas quebrando forte, onde o casco plano vira com facilidade.
+**Ecologia:** Vagueia por bancos mornos e trechos calmos perto do Recife da Maré Feroz no Mar do Sul. Evita ondas quebrando forte, onde o casco plano vira com facilidade.
 **Sinais de alerta:** Tábua coberta de algas que não roda com a brisa e pequeno ponto escuro respirando fora d'água bem numa ponta.
 **Fraqueza:** Em terra ou em corrente forte quase não manobra; virar o animal com vara firme expõe a barriga clara e macia.
 **Espólio e risco:** O casco velho vira tampo sólido de tina ou escudo grosso e a gordura rende unguento bom, mas confundir o bicho com prancha em naufrágio deixa quem subiu mergulhado de repente.
@@ -477,10 +477,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-sagui-de-cordame — Sagui-de-Cordame
-`original: sim · mar: South Blue · bioma: floresta · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: floresta · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Bote sumiu do trapiche em plena tarde calma sem um ladrão por perto; na outra manhã estava boiando longe com um macaquinho rindo em cima da vela.
 **Lore confirmada:** Primata miúdo de cauda preênsil muito forte e dedos ágeis, fascinado por corda nova e nó simples de atracação. Ele desata amarra frouxa por pura mania de brincar e corre de galho em galho levando ponta de pano.
-**Ecologia:** Habita mata fechada perto de portos e enseadas abrigadas do South Blue. Come fruta doce, semente caída, besouro cascudo e resto de pão deixado no convés aberto.
+**Ecologia:** Habita mata fechada perto de portos e enseadas abrigadas do Mar do Sul. Come fruta doce, semente caída, besouro cascudo e resto de pão deixado no convés aberto.
 **Sinais de alerta:** Risadinha curta parecida com estalo de corda molhada e galhos baixos balançando por cima da proa atracada.
 **Fraqueza:** Nó duplo apertado com cabo seco frustra o bicho rapidamente; pano esticado ou barulho forte de colher na panela manda o bando de volta às árvores.
 **Espólio e risco:** Não rende caça útil nem couro que pague a briga, mas ignorar o bando significa perder cabo de amarração e comida seca no cais.
@@ -488,10 +488,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-boto-buzina — Boto-Buzina
-`original: sim · mar: South Blue · bioma: oceano · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: oceano · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Timoneiro da Vila dos Golfinhos Dourada dispensa sino de neblina quando vê esse boto nadando à frente com a proa.
 **Lore confirmada:** Cetáceo robusto de crista oca sobre a cabeça que comprime ar para soltar um assobio grave e comprido antes de mergulhar em laje rasa. O aviso costuma reunir o grupo inteiro quando a corrente muda ou pedra oculta aparece logo abaixo.
-**Ecologia:** Acompanha canais externos da Vila dos Golfinhos Dourada e baías claras do South Blue. Caça tainha e sardinha perto de bancos de areia sem se aproximar de água turva.
+**Ecologia:** Acompanha canais externos da Vila dos Golfinhos Dourada e baías claras do Mar do Sul. Caça tainha e sardinha perto de bancos de areia sem se aproximar de água turva.
 **Sinais de alerta:** Som abafado de corneta molhada vindo debaixo da proa e ondas leves riscando um arco antes do banco de pedra.
 **Fraqueza:** Grito de buzina humana imita o chamado e atrapalha o rumo do animal; ruído constante de ferro batendo em casco afasta o grupo inteiro.
 **Espólio e risco:** Nenhum caçador respeitado mata um boto que avisa pedra rasa; o maior risco é seguir o som sem sondar e acabar raspando o casco quando o grupo desvia para fugir de tubarão.
@@ -499,10 +499,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-escorpiao-ferrugem — Escorpião-Ferrugem
-`original: sim · mar: South Blue · bioma: deserto · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: deserto · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** No Forte de Ferro Perdido ninguém enfia a mão na caixa de pregos sem despejar tudo no chão antes.
 **Lore confirmada:** Aracnídeo ruivo de carapaça áspera que procura fresta entre metal oxidado e areia quente para passar o meio-dia. A cor alaranjada quase some em cima de ferro enferrujado, dificultando perceber quando ele está parado sobre a ferramenta.
-**Ecologia:** Vive sob ruínas secas, sucatas abandonadas e pedras quentes perto do Forte de Ferro Perdido, no South Blue. Sai à noite atrás de besouro, centopeia e lagartixa pequena.
+**Ecologia:** Vive sob ruínas secas, sucatas abandonadas e pedras quentes perto do Forte de Ferro Perdido, no Mar do Sul. Sai à noite atrás de besouro, centopeia e lagartixa pequena.
 **Sinais de alerta:** Chiado seco parecido com pó de ferrugem escorrendo e casquinhas vazias de inseto acumuladas nos cantos do caixote.
 **Fraqueza:** Óleo mineral e areia fria deixam o bicho lento; um graveto comprido basta para virar o ferro e sacudir o aracnídeo para longe.
 **Espólio e risco:** O ferrão seco é procurado por boticário para preparo amargo contra dor forte, mas a ferroada incha o braço e traz febre aguda durante dias.
@@ -510,10 +510,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-caranguejo-barril — Caranguejo-Barril
-`original: sim · mar: South Blue · bioma: mangue · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: mangue · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Estivador jurou que o barril vazio de salga saiu andando pelo mangue só para escapar da faxina do porto.
 **Lore confirmada:** Ermitão grandalhão que abandona concha natural cedo e passa a morar em tina rachada, balde de lata ou barril podre levado pela maré. Carrega a madeira encharcada nas costas para proteger o abdômen mole de jacaré e ave maior.
-**Ecologia:** Ocupa margens lodosas e depósitos inundados do South Blue onde juntam sobras de estiva. Come fruta apodrecida, carniça de peixe e raiz mole na vazante.
+**Ecologia:** Ocupa margens lodosas e depósitos inundados do Mar do Sul onde juntam sobras de estiva. Come fruta apodrecida, carniça de peixe e raiz mole na vazante.
 **Sinais de alerta:** Barulho oco de aduela raspando na lama grossa e aros de ferro inclinando sem água suficiente para boiar.
 **Fraqueza:** Deixar o bicho fora da umidade por muito tempo força a saída da tina; golpe lateral na abertura vira o casco inteiro e prende as patas.
 **Espólio e risco:** Rende boa carne clara quando novo e às vezes traz ferragem útil presa dentro da moradia, porém a garra forte rasga couro grosso de bota e pode esmagar dedo.
@@ -521,10 +521,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-gaivota-tinta — Gaivota-Tinta
-`original: sim · mar: South Blue · bioma: arquipélago · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: arquipélago · tier: E · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** No Pontal das Gaivotas Alto o capitão mandou lavar a vela principal na véspera da saída, e o bando inteiro resolveu jantar lula em cima do mastro.
 **Lore confirmada:** Ave manchada de preto que se especializa em pescar pequenas lulas de superfície e engoli-las inteiras antes de voar para repousar. Quando briga no ar com outra ave pelo alimento, cospe tinta escura que mancha tudo embaixo.
-**Ecologia:** Nidifica em lajes brancas e ilhotas baixas do Pontal das Gaivotas Alto no South Blue. Segue navios de cabotagem que agitam cardumes de lula rasa na esteira do leme.
+**Ecologia:** Nidifica em lajes brancas e ilhotas baixas do Pontal das Gaivotas Alto no Mar do Sul. Segue navios de cabotagem que agitam cardumes de lula rasa na esteira do leme.
 **Sinais de alerta:** Pingos pretos redondos aparecendo na lona limpa e gritaria rouca acima do cesto da gávea com cheiro forte de marisco cru.
 **Fraqueza:** Vela recolhida ou estendida na sombra não atrai o bando; cheiro de sabão de cinza usado em pano fresco afasta as aves da verga.
 **Espólio e risco:** As penas escuras servem para vedar fresta de capa e pena de escrita simples, mas o verdadeiro prejuízo é sair de porto com bandeira e vela salpicadas de preto difícil de tirar.
@@ -532,10 +532,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-jacare-de-folha — Jacaré-de-Folha
-`original: sim · mar: South Blue · bioma: mangue · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: mangue · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Cachorro de cais que late para pilha de mato molhado na Baía da Cascata Serena costuma não voltar para a tigela de resto.
 **Lore confirmada:** Réptil chato de focinho curto que acumula folha seca, musgo e graveto sobre o lombo áspero enquanto espera parado na lama rasa. O disfarce funciona tão bem que pássaro pequeno chega a pousar nas costas antes do bote lateral.
-**Ecologia:** Esconde-se nas curvas calmas e bocas de riacho da Baía da Cascata Serena, no South Blue. Caça porco solto, ave aquática e peixe grande perto de bancos de galho caído.
+**Ecologia:** Esconde-se nas curvas calmas e bocas de riacho da Baía da Cascata Serena, no Mar do Sul. Caça porco solto, ave aquática e peixe grande perto de bancos de galho caído.
 **Sinais de alerta:** Pilha de folha podre que fica seca de um lado e não cede com a maré enchendo, junto ao sumiço repentino de caranguejo na margem.
 **Fraqueza:** Em água muito fria fica travado e demora a reagir; a barriga é clara e desprotegida, e o focinho perde força se for amarrado com corda firme logo no primeiro avanço.
 **Espólio e risco:** O couro rijo rende bom cinto, bota e aljava de viagem, porém o giro de corpo na lama arranca perna e vira canoa leve antes do grito acabar.
@@ -543,10 +543,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-peixe-bule — Peixe-Bule
-`original: sim · mar: South Blue · bioma: recife · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: recife · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Mergulhador novato achou engraçado o peixe redondo parado perto do coral — até levar um jato de água fervendo bem no meio da cara.
 **Lore confirmada:** Peixe bojudo de barriga elástica que suga água próxima a fendas mornas de recife e a segura numa bolsa interna espessa até sentir ameaça. Quando atacado, contrai o corpo e dispara um esguicho bem quente capaz de cegar predador maior por instantes.
-**Ecologia:** Vive em trechos rasos com nascentes mornas entre corais do South Blue. Come pólipo pequeno, alga curta e larva de crustáceo escondida em pedra porosa.
+**Ecologia:** Vive em trechos rasos com nascentes mornas entre corais do Mar do Sul. Come pólipo pequeno, alga curta e larva de crustáceo escondida em pedra porosa.
 **Sinais de alerta:** Pele cinzenta inchando rápido como bexiga cheia e pequeno fio de bolha miúda saindo dos cantos da boca.
 **Fraqueza:** Uma vez que solta o jato, murcha e nada desajeitado por bom tempo; rede de malha larga deixa o bicho passar sem estressar a bolsa quente.
 **Espólio e risco:** A bolsa tratada serve como frasco leve de óleo quente, mas apertar o bicho com mão nua dentro da rede queima rosto e antebraço na hora.
@@ -554,10 +554,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-aranha-de-vela — Aranha-de-Vela
-`original: sim · mar: South Blue · bioma: floresta · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: floresta · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Batedor entrou no mato atrás de lenha seca e saiu enrolado num pano tão grosso que quase achou que tinha tropeçado em velame perdido.
 **Lore confirmada:** Aranha de pernas longas e abdômen claro que tece lençóis largos de seda fosca parecida com linho cru entre troncos da beira da trilha. A malha aguenta brisa pesada e segura besouro grande, mariposa e até ave pequena cansada.
-**Ecologia:** Ocupa clareiras mornas e bosques litorâneos das ilhas do South Blue onde o vento entra fácil entre as árvores. Reforça a teia sempre ao amanhecer para cobrir furos da noite.
+**Ecologia:** Ocupa clareiras mornas e bosques litorâneos das ilhas do Mar do Sul onde o vento entra fácil entre as árvores. Reforça a teia sempre ao amanhecer para cobrir furos da noite.
 **Sinais de alerta:** Brilho opaco estendido na altura do peito entre galhos tortos e silêncio estranho onde deveria haver mosquito zumbindo.
 **Fraqueza:** Chama baixa queima a seda inteira sem espalhar fumaça grossa; o bicho recua rápido quando o vento forte rasga o centro da teia.
 **Espólio e risco:** Os fios colhidos em rolo reforçam costura de bolsa e rede fina, porém a picada causa coceira dura, inchaço vermelho e travamento no pulso.
@@ -565,10 +565,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-camarao-faisca — Camarão-Faísca
-`original: sim · mar: South Blue · bioma: vulcão · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Mar do Sul · bioma: vulcão · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Marinheiro desceu com lanterna de vidro perto da lava resfriada e saiu no escuro — o estalo do bicho partiu o vidro sem nem encostar nele.
 **Lore confirmada:** Crustáceo encarnado de pinça grossa que bate os dedos córneos com força brutal para criar onda curta de pressão e calor dentro da água rasa. O estalo seca rápido e racha vidro fino, concha de ostra e dedo exposto.
-**Ecologia:** Habita poças mornas entre pedras negras vulcânicas do South Blue, onde o fundo mistura areia clara e fenda quente. Caça peixe atordoado e pequeno caranguejo escondido sob pedra solta.
+**Ecologia:** Habita poças mornas entre pedras negras vulcânicas do Mar do Sul, onde o fundo mistura areia clara e fenda quente. Caça peixe atordoado e pequeno caranguejo escondido sob pedra solta.
 **Sinais de alerta:** Estalo seco parecendo brasa pulando fora da fogueira e pequenas bolhas brilhando num piscar branco rente ao fundo.
 **Fraqueza:** Não consegue acertar fora da linha reta da pinça grande; pano grosso enrolado em bastão amortece o estalo e água fria calma deixa o crustáceo devagar.
 **Espólio e risco:** Carne adocicada que paga viagem inteira se vendida fresca no porto, mas o manejo errado dentro do balde parte pote de barro e estoura unha na mesma hora.
@@ -576,9 +576,9 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-arminho-de-bruma — Arminho-de-Bruma
-`original: sim · mar: Grand Line · bioma: nuvem · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: nuvem · tier: D · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Perto do Pico do Falcão Pacífico quem sente cheiro de chuva doce dentro da neblina seca sabe que sumiu carne da mochila.
-**Lore confirmada:** Mamífero fino e ágil de pelagem branco-azulada que vive suspenso entre nuvens baixas condensadas nos paredões altos da Grand Line. Suas patas largas agarram gotícula densa e deixam um perfume adocicado que confunde cão de rastro.
+**Lore confirmada:** Mamífero fino e ágil de pelagem branco-azulada que vive suspenso entre nuvens baixas condensadas nos paredões altos da Grande Linha. Suas patas largas agarram gotícula densa e deixam um perfume adocicado que confunde cão de rastro.
 **Ecologia:** Percorre fendas de vento e bancadas altas ao redor do Pico do Falcão Pacífico. Caça inseto trazido por rajada quente e furta resto de gordura nos acampamentos de altitude.
 **Sinais de alerta:** Cheiro fresco de terra molhada em cima de pedra esturricada e rastro úmido curto sumindo na borda do precipício.
 **Fraqueza:** Calor seco de fogueira faz o pelo ressecar e pesa o salto do bicho; rede fina esticada contra o vento prende o animal sem esforço.
@@ -587,10 +587,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-pelicano-de-sucata — Pelicano-de-Sucata
-`original: sim · mar: Grand Line · bioma: arquipélago · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
-**Rumor:** Em arquipélago agitado da Grand Line nunca deixe parafuso solto no convés, porque essa ave engole ferro para afundar mais depressa atrás de peixe.
+`original: sim · mar: Grande Linha · bioma: arquipélago · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+**Rumor:** Em arquipélago agitado da Grande Linha nunca deixe parafuso solto no convés, porque essa ave engole ferro para afundar mais depressa atrás de peixe.
 **Lore confirmada:** Ave pesada de bico riscado e bolsa larga reforçada por calos internos, onde carrega pedaços de ferro velho como lastro para cortar correnteza forte no mergulho. Volta à tona com o peixe e cospe a sucata na praia antes de dormir.
-**Ecologia:** Habita ilhas batidas por ressaca forte na Grand Line, onde naufrágios alimentam montes de ferro na arrebentação. Pesca em águas turvas e dorme em pilhas de pedra perto da maré alta.
+**Ecologia:** Habita ilhas batidas por ressaca forte na Grande Linha, onde naufrágios alimentam montes de ferro na arrebentação. Pesca em águas turvas e dorme em pilhas de pedra perto da maré alta.
 **Sinais de alerta:** Som seco de ferro chacoalhando dentro da ave ao bater asas e queda de porca ou prego enferrujado sobre o toldo do cais.
 **Fraqueza:** Carga demais no papo impede a decolagem em vento fraco; estourar lona atrás do bicho o faz vomitar o lastro e fugir pesado.
 **Espólio e risco:** Os locais costumam catar prego e aro aproveitável no ponto de pouso, mas um mergulho errado da ave em cima de convés quebra telha e abre cabeça de quem não olha para cima.
@@ -598,10 +598,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-serpente-calha — Serpente-Calha
-`original: sim · mar: Grand Line · bioma: mangue · tier: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
-**Rumor:** No mangue da Grand Line a amarra grossa às vezes puxa o homem de volta em vez de ajudar a subir no trapiche.
+`original: sim · mar: Grande Linha · bioma: mangue · tier: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+**Rumor:** No mangue da Grande Linha a amarra grossa às vezes puxa o homem de volta em vez de ajudar a subir no trapiche.
 **Lore confirmada:** Serpente comprida e lisa de cor verde-escura que se enrola em boias, calhas de escoamento e cabos molhados à espera de gente apoiando a mão no escuro. Usa a força do corpo inteiro para torcer pulso e derrubar a presa na lama funda.
-**Ecologia:** Vive nos canais estreitos e trapiches apodrecidos da Grand Line onde sobra peixe caído da estiva. Caça ave noturna, porco de mangue e peixe grande perto de comporta parada.
+**Ecologia:** Vive nos canais estreitos e trapiches apodrecidos da Grande Linha onde sobra peixe caído da estiva. Caça ave noturna, porco de mangue e peixe grande perto de comporta parada.
 **Sinais de alerta:** Cabo molhado mais grosso e frio num ponto só, além de ausência total de sapos e morcegos rondando o pilar.
 **Fraqueza:** Sal grosso esfregado na madeira e lanterna forte perto da água fazem o réptil desenrolar; depois que erra o bote na seca, leva tempo para retomar fôlego.
 **Espólio e risco:** Couro impermeável de qualidade rara para botas de chuva, mas uma volta fechada no tornozelo puxa adulto equipado direto para debaixo do trapiche.
@@ -609,10 +609,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-besouro-mastro — Besouro-Mastro
-`original: sim · mar: Grand Line · bioma: floresta · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
-**Rumor:** Barco inteiro sai do porto da Grand Line cheirando a cedro novo e parte o mastro no primeiro pé de vento porque esse bicho comeu o miolo em silêncio.
+`original: sim · mar: Grande Linha · bioma: floresta · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+**Rumor:** Barco inteiro sai do porto da Grande Linha cheirando a cedro novo e parte o mastro no primeiro pé de vento porque esse bicho comeu o miolo em silêncio.
 **Lore confirmada:** Inseto couraçado com mandíbulas curtas e chifre em gancho que entra por furo miúdo na madeira resinosa e rói de dentro para fora sem empurrar serragem para o convés. Só abandona a viga quando sobra capa fina demais para aguentar o próprio peso.
-**Ecologia:** Prolifera em florestas quentes da Grand Line usadas por carpinteiros navais e em pátios onde a madeira seca sem verniz. Alimenta-se de seiva grossa e fibras duras de tronco nobre.
+**Ecologia:** Prolifera em florestas quentes da Grande Linha usadas por carpinteiros navais e em pátios onde a madeira seca sem verniz. Alimenta-se de seiva grossa e fibras duras de tronco nobre.
 **Sinais de alerta:** Som abafado de relógio seco sob o pé ao bater no tronco e pequenos riscos oleosos perto de nó da madeira.
 **Fraqueza:** Fumaça quente de alcatrão e banhos de água salgada fervendo matam a ninhada lá dentro; madeira bem pintada com piche escuro impede a entrada das larvas.
 **Espólio e risco:** A carapaça dura rende peça leve para proteção de punho, mas descobrir uma infestação tarde demais custa mastro partido em pleno mar aberto.
@@ -620,10 +620,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-raia-trovao — Raia-Trovão
-`original: sim · mar: Grand Line · bioma: oceano · tier: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: oceano · tier: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Perto da Garganta do Trovão Velha o timoneiro que segura ferro cru leva soco nos dentes sem ninguém chegar perto do leme.
 **Lore confirmada:** Raia larga de dorso cinza-azulado e cauda bipartida que descarrega pulso elétrico forte contra peça metálica mergulhada na água. Usa o choque para atordoar cardumes e afastar barcos barulhentos das áreas onde desova.
-**Ecologia:** Nada em águas agitadas ao largo da Garganta do Trovão Velha na Grand Line, acompanhando frente de tempestade rasa. Come lula, bagre fundo e crustáceo nascido entre pedras negras.
+**Ecologia:** Nada em águas agitadas ao largo da Garganta do Trovão Velha na Grande Linha, acompanhando frente de tempestade rasa. Come lula, bagre fundo e crustáceo nascido entre pedras negras.
 **Sinais de alerta:** Pelos do braço arrepiando perto da corrente da âncora e faíscas pálidas riscando a espuma quando o vento cai.
 **Fraqueza:** Cabo seco, remo de madeira maciça e leme isolado em resina cortam o alcance do choque; depois de descarregar em ferro grande, a raia precisa descansar antes de atacar outra vez.
 **Espólio e risco:** Glândulas secas valem bom dinheiro com inventores de oficina naval, porém encostar no metal errado durante a descarga trava os pulmões e derruba marujo da borda.
@@ -631,10 +631,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-hiena-de-areia-branca — Hiena-de-Areia-Branca
-`original: sim · mar: Grand Line · bioma: deserto · tier: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
-**Rumor:** Caravana que cava poço novo nas ilhas secas da Grand Line quase sempre escuta riso abafado vindo de dentro do buraco antes mesmo de ver água.
+`original: sim · mar: Grande Linha · bioma: deserto · tier: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+**Rumor:** Caravana que cava poço novo nas ilhas secas da Grande Linha quase sempre escuta riso abafado vindo de dentro do buraco antes mesmo de ver água.
 **Lore confirmada:** Predador magro de pelo claro e patas largas que cava covas rasas perto de lençol d'água salobra para atrair aves e mulas sedentas. Ataca sempre de baixo para cima, segurando a garganta com mandíbula forte antes de fugir com a presa.
-**Ecologia:** Percorre deserto branco e salinas antigas da Grand Line, evitando o calor direto do meio-dia dentro das próprias tocas. Caça em duplas discretas ao cair da tarde e depois da chuva rara.
+**Ecologia:** Percorre deserto branco e salinas antigas da Grande Linha, evitando o calor direto do meio-dia dentro das próprias tocas. Caça em duplas discretas ao cair da tarde e depois da chuva rara.
 **Sinais de alerta:** Cheiro ácido de pelo molhado num lugar seco e pegadas em círculo apertado em volta de qualquer depressão de areia úmida.
 **Fraqueza:** Fumaça espessa de esterco seco joga o bando para fora das covas; som agudo de chocalho ou sino quebra a coordenação da caçada noturna.
 **Espólio e risco:** O couro pálido resiste bem ao vento seco e às pedras cortantes, mas descer em poço errado sem luz custa perna dilacerada e infecção rápida.
@@ -642,10 +642,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-coraloide-errante — Coraloide-Errante
-`original: sim · mar: Grand Line · bioma: recife · tier: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: recife · tier: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** No Cais do Coral Branco o prático risca o mapa de pedra todo mês porque metade do baixio muda de lugar sozinha durante a lua cheia.
 **Lore confirmada:** Massa viva de galhos calcários articulados e músculos internos fibrosos que caminha devagar sobre lajes rasas procurando corrente rica em alimento. Acaba cercando correntes de âncora e prendendo cascos velhos como se fossem pedaço do recife.
-**Ecologia:** Desloca-se lentamente pelos canais do Cais do Coral Branco na Grand Line, evitando água fria demais ou areia movediça funda. Alimenta-se de plâncton grosso e peixinhos presos entre as ramificações duras.
+**Ecologia:** Desloca-se lentamente pelos canais do Cais do Coral Branco na Grande Linha, evitando água fria demais ou areia movediça funda. Alimenta-se de plâncton grosso e peixinhos presos entre as ramificações duras.
 **Sinais de alerta:** Barulho áspero de porcelana raspando pedra debaixo da quilha e mapas náuticos novos falhando sempre num trecho de água clara.
 **Fraqueza:** Golpes curtos nas juntas escuras entre os galhos partem a colônia sem exigir marreta pesada; água doce morna faz os tentáculos recolherem e paralisa a marcha.
 **Espólio e risco:** Seus ramos secos viram cal forte e peça rara de artesanato naval, porém um barco que encalha na criatura perde casco e fica travado até a virada da maré.
@@ -653,10 +653,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-falcao-salgado — Falcão-Salgado
-`original: sim · mar: Grand Line · bioma: nuvem · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: nuvem · tier: C · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** No Canal do Temporal Eterno o marinheiro teme mais pedra caindo do céu limpo do que bala perdida de corsário.
 **Lore confirmada:** Ave de peito duro e garras curtas que sobe dentro das nuvens de tempestade carregando pedregulhos lisos de praia para soltar sobre ninhos alheios e conveses movimentados. Usa a queda para quebrar concha grossa e assustar tripulação longe dos suprimentos.
-**Ecologia:** Nidifica em picos rochosos batidos pelo vento acima do Canal do Temporal Eterno na Grand Line. Caça gaivota, lagarto grande e caranguejo de pedra que vive perto de penhasco.
+**Ecologia:** Nidifica em picos rochosos batidos pelo vento acima do Canal do Temporal Eterno na Grande Linha. Caça gaivota, lagarto grande e caranguejo de pedra que vive perto de penhasco.
 **Sinais de alerta:** Vento parado por cima da vela seguido de assobio fino vertical antes da batida seca no tabuado.
 **Fraqueza:** Não consegue manobrar carregando pedra em chuva lateral pesada; pano espesso esticado em toldo desvia os seixos menores e protege o convés.
 **Espólio e risco:** Garras fortes e penas à prova de chuva rendem bom material de arco e capa, mas uma pedrada solta da altura das nuvens racha crânio e estilhaça lanterna boa.
@@ -664,10 +664,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-cachalote-braseiro — Cachalote-Braseiro
-`original: sim · mar: Grand Line · bioma: vulcão · tier: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
-**Rumor:** Perto das fendas quentes da Grand Line a baleia não sopra água fria — cospe cinza úmida que queima vela baixa antes de alguém fechar a escotilha.
+`original: sim · mar: Grande Linha · bioma: vulcão · tier: A · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+**Rumor:** Perto das fendas quentes da Grande Linha a baleia não sopra água fria — cospe cinza úmida que queima vela baixa antes de alguém fechar a escotilha.
 **Lore confirmada:** Cetáceo massivo de pele grossa rachada como crosta de carvão que mergulha até fendas submarinas para aquecer o corpo e comer vermes e camarões de calor. Ao emergir, expele vapor quente misturado com fuligem fina que escurece tudo em volta.
-**Ecologia:** Cruza faixas vulcânicas fundas da Grand Line, sobretudo durante a estação fria quando precisa de águas mornas para manter os filhotes ativos. Evita baixio arenoso e recife claro.
+**Ecologia:** Cruza faixas vulcânicas fundas da Grande Linha, sobretudo durante a estação fria quando precisa de águas mornas para manter os filhotes ativos. Evita baixio arenoso e recife claro.
 **Sinais de alerta:** Cheiro de chaminé velha no meio do oceano, água morna demais na borda e nuvem cinza baixa subindo sem fogo à vista.
 **Fraqueza:** Mergulho repentino em corrente gelada desacelera o ritmo da criatura; nunca persegue barco que passa rápido mantendo distância das fendas.
 **Espólio e risco:** Seu óleo denso queima por mais tempo que qualquer gordura comum, porém aproximar chalupa da respiração do animal derrete lona e cozinha o rosto de quem rema sem abrigo.
@@ -675,10 +675,10 @@ Criaturas, fauna costeira e horrores das zonas perigosas ligados a esta tradiç�
 **Fonte:** criação do jogo
 
 ## COR-BST-sanguessuga-de-calmaria — Sanguessuga-de-Calmaria
-`original: sim · mar: Grand Line · bioma: calmaria · tier: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
+`original: sim · mar: Grande Linha · bioma: calmaria · tier: B · cultura: Corsários (One Piece) · coleção: CORSARIOS_BESTIARIO`
 **Rumor:** Navio parado demais perto do Cabo da Calmaria Perdido fica mais pesado a cada semana sem carregar um único saco de sal — o casco vira mesa desses vermes.
 **Lore confirmada:** Verme chato cor de chumbo que gruda em fileiras na madeira imóvel e dissolve o piche para se prender direto nas fibras molhadas. Um punhado deles faz o casco afundar devagar e rouba velocidade mesmo quando o vento finalmente volta.
-**Ecologia:** Flutua em águas mortas e trechos sem corrente ao redor do Cabo da Calmaria Perdido na Grand Line. Procura madeira encharcada, tartaruga lenta e qualquer carcaça flutuando quieta.
+**Ecologia:** Flutua em águas mortas e trechos sem corrente ao redor do Cabo da Calmaria Perdido na Grande Linha. Procura madeira encharcada, tartaruga lenta e qualquer carcaça flutuando quieta.
 **Sinais de alerta:** Linha d'água subindo mesmo com porão seco e cheiro podre de cola quente subindo pelas frestas do costado.
 **Fraqueza:** Mistura de cal virgem, cinza e óleo amargo faz a colônia soltar imediatamente; vento firme e mar agitado impedem a fixação das larvas novas.
 **Espólio e risco:** Prensados e secos rendem cola forte para vedação rústica, mas ignorar os vermes até sair da calmaria custa rombo lento e perda de quilha.

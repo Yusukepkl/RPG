@@ -4,7 +4,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 
 
 ## TKI-SUB-escola-da-tartaruga — Escola da Tartaruga e Ilhas de Praia
-`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Escola da Tartaruga e Ilhas de Praia · tier: E–SS · coleção: KI_SUBCULTURAS`
+`mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Escola da Tartaruga e Ilhas de Praia · tier: E–SS · coleção: KI_SUBCULTURAS`
 **Governo:** Tradição solta conduzida por mestres velhos que cobram esforço diário antes de segredo técnico.
 **Costumes:** Entregar leite cedo, cavar campo sem usar energia e terminar sempre com boa refeição e descanso limpo.
 **Crenças:** Certeza leve de que corpo são, risada aberta e treino constante superam talento preguiçoso.
@@ -18,7 +18,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** dragonball.fandom.com/wiki/Turtle_School
 
 ## TKI-SUB-escola-da-garca — Mira Seca e Cumes Secos
-`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Mira Seca e Cumes Secos · tier: D–S · coleção: KI_SUBCULTURAS`
+`mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Mira Seca e Cumes Secos · tier: D–S · coleção: KI_SUBCULTURAS`
 **Governo:** Escolas rígidas de montanha voltadas à disciplina aérea e golpes precisos.
 **Costumes:** Treinar equilíbrio sobre estacas altas, saudar o mestre em silêncio e nunca deixar o olhar cair em duelo.
 **Crenças:** Antiga crença competitiva de que vencer com precisão cala qualquer zombaria.
@@ -46,7 +46,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** dragonball.fandom.com/wiki/Muriti_Tower
 
 ## TKI-SUB-vila-dos-nameks-agua — Aldeias Verdes do Arquipélago Namek
-`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Aldeias Verdes do Arquipélago Namek · tier: B–SS · coleção: KI_SUBCULTURAS`
+`mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Aldeias Verdes do Arquipélago Namek · tier: B–SS · coleção: KI_SUBCULTURAS`
 **Governo:** Conselho pacífico de patriarcas que cuidam das águas limpas e das árvores novas.
 **Costumes:** Plantar brotos após cada tormenta, saudar visitantes sem arma na mão e guardar silêncio à noite.
 **Crenças:** Veneração serena do equilíbrio entre terra verde, água mansa e memória dos antepassados.
@@ -60,7 +60,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** dragonball.fandom.com/wiki/Namekians
 
 ## TKI-SUB-imperio-de-torneios — Arenas e Feiras do Torneio Mundial
-`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Arenas e Feiras do Torneio Mundial · tier: E–S · coleção: KI_SUBCULTURAS`
+`mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Arenas e Feiras do Torneio Mundial · tier: E–S · coleção: KI_SUBCULTURAS`
 **Governo:** Associação comercial de juízes, apresentadores e patrocinadores da Capital do Oeste.
 **Costumes:** Respeitar limites pintados no chão, saudar o adversário e pagar ingresso justo na fila.
 **Crenças:** Paixão popular pelo combate limpo como festa maior de todas as estações.
@@ -88,7 +88,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** dragonball.fandom.com/wiki/Saiyans
 
 ## TKI-SUB-patrulha-dos-ceus — Patrulheiros e Oficinas da Capital do Oeste
-`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Patrulheiros e Oficinas da Capital do Oeste · tier: B–S · coleção: KI_SUBCULTURAS`
+`mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · subcultura: Patrulheiros e Oficinas da Capital do Oeste · tier: B–S · coleção: KI_SUBCULTURAS`
 **Governo:** Cientistas da Oficinas do Casco Dobrável apoiando rotas seguras com navios e alertas.
 **Costumes:** Embalar carga em caixas compactas, checar bússolas cedo e testar motores fora dos cais lotados.
 **Crenças:** Confiança prática de que boa engenharia salva mais gente que duelo vaidoso.

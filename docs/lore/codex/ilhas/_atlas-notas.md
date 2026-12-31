@@ -16,9 +16,9 @@
 - Nada aqui é jogo ainda. Virar dado (ilhas no mapa, NPCs no banco) passa pela auditoria (PR 7).
 ## Regras aplicadas nesta revisão
 
-1. **Mundo único, era única.** Saiu tudo que falava em outro planeta, espaço, Soul Society, "outro universo" ou "Dia 1". O Inferno é um lugar físico sob o Portal (`GL-013`), na Grand Line.
+1. **Mundo único, era única.** Saiu tudo que falava em outro planeta, espaço, Soul Society, "outro universo" ou "Dia 1". O Inferno é um lugar físico sob o Portal (`GL-013`), na Grande Linha.
 2. **Tradições pelo nome do jogo.** Cada ilha usa o nome completo da tradição, com a obra entre parênteses: Corsários dos Mares Indomáveis (Haki), Clãs de Selos & Névoa Costeira (Chakra), Conventos de Barreiras & Votos (Energia Amaldiçoada), Reinos de Grimórios & Torres (Mana), Dojôs da Lâmina Espiritual (Reiatsu), Guildas de Caçadores & Contratos (Nen), Serras da Respiração & Forja Solar (Respiração), Ilhas-Templo de Disciplina & Ki (Ki), Fortalezas do Ferro Negro & Sobrevivência (Vontade de Ferro), Oficinas da Troca Equivalente (Alquimia), Atóis dos Despertos & Linhagem Rara (Fator Mutante) e Portos de Detetives & Cartéis Sombrios (Arsenal do Vigilante). Fruta do Diabo é à parte e combina com qualquer afinidade.
-3. **Rank dentro da faixa da região** (`REGION_DIFFICULTY`): East Blue E–C; West Blue E–B; North e South Blue D–B; Grand Line B–S; Ilha dos Homens-Peixe B–A; Ilhas do Céu B–SS; Novo Mundo A–SSS; Portal S–SS; Inferno SS–SSS. As exceções que vêm do códex estão em "Pendências".
+3. **Rank dentro da faixa da região** (`REGION_DIFFICULTY`): Mar do Leste E–C; Mar do Oeste E–B; North e Mar do Sul D–B; Grande Linha B–S; Ilha dos Homens-Peixe B–A; Ilhas do Céu B–SS; Novo Mundo A–SSS; Portal S–SS; Inferno SS–SSS. As exceções que vêm do códex estão em "Pendências".
 4. **Classe/Subclasse.** Toda pessoa com poder tem classe no formato do jogo. A classe Capitão fica só para capitães NPC. Demônios, maldições, apóstolos e homúnculos são entidades, escritos como "— (demônio)" e semelhantes. Pugilato de Maré Funda e Dials são técnica ou equipamento, não afinidade.
 5. **Personagens das obras na região de casa** (seção 2 de `personagens-das-obras.md`). Fora dela, só aparecem como boato, lenda ou evento raro com motivo.
 6. **Chapéu de Palha.** As ilhas que recebem um marco do bando avisam qual. O boato depende do marco já ter acontecido; o jogador nunca toma o lugar do Luffy.
@@ -29,56 +29,56 @@
 
 | # | Ilha | Região | Tradição | Com poder (rank) | Códex |
 |---|---|---|---|---|---|
-| 01 | Enseada da Bruma Serena | East Blue | Corsários | Sargento Jairo Pimentel (D) |  |
-| 02 | Ilha de Sal-Frio | East Blue | Corsários | Tenente Marisa Corrêa (C) | LOC-001 |
-| 03 | Baía dos Cascos Mortos | East Blue | Corsários | Juno Faísca (C) | LOC-012 |
-| 04 | Vila do Laranjal (Costa do Circo Vermelho) | East Blue | Corsários | Félix Palheta (C) |  |
-| 05 | Encosta de Syrup | East Blue | Corsários | Osvaldo Pena (C) |  |
-| 06 | Ilhota do Casco de Tartaruga | East Blue | Ki | Ramiro Freitas (C) |  |
-| 07 | Porto do Sino Dourado | East Blue | Ki | Débora Balbino (C) |  |
-| 08 | Atol da Maré Rasa | East Blue | Despertos | Jussara Lima (D) |  |
-| 09 | Ilha das Lanternas Molhadas | East Blue | Lâmina Espiritual | Tatsuo Hori (C) |  |
-| 10 | Ilha da Balança Torta | East Blue | Caçadores | Rui Galvão (C) |  |
-| 11 | Porto de Cobre | West Blue | Detetives | Sombra do Cais (B) | LOC-002 |
-| 12 | Oásis de Marfim | West Blue | Alquimia | Mateus Lins (C) | LOC-011 |
-| 13 | Baía da Gárgula | West Blue | Detetives | Noemi Veloso (B) |  |
-| 14 | Ilha do Gasômetro | West Blue | Detetives | Osório Barroso (B) |  |
-| 15 | Porto das Tiras de Papel | West Blue | Conventos | Rina Ozawa (C) |  |
-| 16 | Cais do Boneco de Pedra | West Blue | Conventos | Gorobei (C) |  |
-| 17 | Ilha da Arena Branca | West Blue | Caçadores | Kazuo Yamada (B) |  |
-| 18 | Porto da Cruz de Sal | West Blue | Caçadores | Fábio Correia (C) |  |
-| 19 | Ilha das Duas Torres | West Blue | Grimórios | Otávio Fresta (C) |  |
-| 20 | Ilha da Âncora Partida | West Blue | Corsários | Capitão Breno "Mão-Seca" Costa (B) |  |
-| 21 | Arquipélago de Névoa-Tinta | North Blue | Clãs de Selos | Shiro Takeda (C) | LOC-003 |
-| 22 | Ponte da Geada Cinzenta | North Blue | Clãs de Selos | Genji Sakuma (B) |  |
-| 23 | Ilha da Folha Fria | North Blue | Clãs de Selos | Fumio Nakano (D) |  |
-| 24 | Rocha da Mina do Velho Ferro | North Blue | Ferro Negro | Simão Gouveia (D) |  |
-| 25 | Fortaleza do Falcão de Gelo | North Blue | Ferro Negro | Helena Padilha (B) |  |
-| 26 | Baía das Espadas Enterradas | North Blue | Ferro Negro | Nuno Mendanha (C) |  |
-| 27 | Ilha da Forja Silenciosa | North Blue | Lâmina Espiritual | Renji Sato (B) |  |
-| 28 | Cais dos Afogados Brancos | North Blue | Lâmina Espiritual | Mestra Akemi Sōda (B) |  |
-| 29 | Porto da Biblioteca Queimada | North Blue | Corsários | Tenente Otávio Braga (C) |  |
-| 30 | Fiorde do Casco Quebrado | North Blue | Corsários | Capitã Ingrid "Quebra-Gelo" Varga (B) |  |
-| 31 | Cidadela da Forja Salgada | South Blue | Respiração | Heitor Viana (C) | LOC-004 |
-| 32 | Vila dos Ferreiros do Sol | South Blue | Respiração | Téo Serrano (B) |  |
-| 33 | Serra da Névoa de Glicínia | South Blue | Respiração | Aníbal Lajeado (B) |  |
-| 34 | Encosta do Pêssego Seco | South Blue | Respiração | Filipe Corisco (B) |  |
-| 35 | Porto das Próteses de Latão | South Blue | Alquimia | Helena Mourão (B) |  |
-| 36 | Mina do Vapor Vermelho | South Blue | Alquimia | Capitão-Alquimista Nilo Duarte (C) |  |
-| 37 | Cais do Açougue de Pedra | South Blue | Alquimia | Danilo Queiroz (C) |  |
-| 38 | Baía do Forno Doce | South Blue | Grimórios | Lela Torresmo (C) |  |
-| 39 | Porto da Coroa Quebrada | South Blue | Corsários | Lívia Arantes (C) |  |
-| 40 | Ilha do Estaleiro de Basalto | South Blue | Corsários | Tessa Brasa (C) |  |
-| 41 | Escarpa das Três Bibliotecas | Grand Line | Grimórios | Beatriz Alencar (B) | LOC-005 |
-| 42 | Atol de Cinza-Branca | Grand Line | Conventos | Haruki Nishi (A) | LOC-006 |
-| 43 | Refúgio de Raiz-Dura | Grand Line | Despertos | Davi Cardoso (B) | LOC-008 |
-| 44 | Porto da Fumaça Branca | Grand Line | Corsários | Álvaro Trindade (A) |  |
-| 45 | Reino das Dunas de Areia Viva | Grand Line | Clãs de Selos | Nabil Darwish (S) |  |
-| 46 | Cidade das Águas e dos Estaleiros | Grand Line | Corsários | Breno Cavalcante (B) |  |
-| 47 | Torre do Truque e das Correntes | Grand Line | Caçadores | Estêvão Matos (A) |  |
-| 48 | Mosteiro da Geada de Verão | Grand Line | Lâmina Espiritual | Sayuri Kanzaki (A) |  |
-| 49 | Encosta da Chama e do Veneno | Grand Line | Respiração | Gonçalo Lareira (S) |  |
-| 50 | Arquipélago dos Mangues de Resina | Grand Line | Corsários | Lúcio Alencar (S) |  |
+| 01 | Enseada da Bruma Serena | Mar do Leste | Corsários | Sargento Jairo Pimentel (D) |  |
+| 02 | Ilha de Sal-Frio | Mar do Leste | Corsários | Tenente Marisa Corrêa (C) | LOC-001 |
+| 03 | Baía dos Cascos Mortos | Mar do Leste | Corsários | Juno Faísca (C) | LOC-012 |
+| 04 | Vila do Laranjal (Costa do Circo Vermelho) | Mar do Leste | Corsários | Félix Palheta (C) |  |
+| 05 | Encosta de Syrup | Mar do Leste | Corsários | Osvaldo Pena (C) |  |
+| 06 | Ilhota do Casco de Tartaruga | Mar do Leste | Ki | Ramiro Freitas (C) |  |
+| 07 | Porto do Sino Dourado | Mar do Leste | Ki | Débora Balbino (C) |  |
+| 08 | Atol da Maré Rasa | Mar do Leste | Despertos | Jussara Lima (D) |  |
+| 09 | Ilha das Lanternas Molhadas | Mar do Leste | Lâmina Espiritual | Tatsuo Hori (C) |  |
+| 10 | Ilha da Balança Torta | Mar do Leste | Caçadores | Rui Galvão (C) |  |
+| 11 | Porto de Cobre | Mar do Oeste | Detetives | Sombra do Cais (B) | LOC-002 |
+| 12 | Oásis de Marfim | Mar do Oeste | Alquimia | Mateus Lins (C) | LOC-011 |
+| 13 | Baía da Gárgula | Mar do Oeste | Detetives | Noemi Veloso (B) |  |
+| 14 | Ilha do Gasômetro | Mar do Oeste | Detetives | Osório Barroso (B) |  |
+| 15 | Porto das Tiras de Papel | Mar do Oeste | Conventos | Rina Ozawa (C) |  |
+| 16 | Cais do Boneco de Pedra | Mar do Oeste | Conventos | Gorobei (C) |  |
+| 17 | Ilha da Arena Branca | Mar do Oeste | Caçadores | Kazuo Yamada (B) |  |
+| 18 | Porto da Cruz de Sal | Mar do Oeste | Caçadores | Fábio Correia (C) |  |
+| 19 | Ilha das Duas Torres | Mar do Oeste | Grimórios | Otávio Fresta (C) |  |
+| 20 | Ilha da Âncora Partida | Mar do Oeste | Corsários | Capitão Breno "Mão-Seca" Costa (B) |  |
+| 21 | Arquipélago de Névoa-Tinta | Mar do Norte | Clãs de Selos | Shiro Takeda (C) | LOC-003 |
+| 22 | Ponte da Geada Cinzenta | Mar do Norte | Clãs de Selos | Genji Sakuma (B) |  |
+| 23 | Ilha da Folha Fria | Mar do Norte | Clãs de Selos | Fumio Nakano (D) |  |
+| 24 | Rocha da Mina do Velho Ferro | Mar do Norte | Ferro Negro | Simão Gouveia (D) |  |
+| 25 | Fortaleza do Falcão de Gelo | Mar do Norte | Ferro Negro | Helena Padilha (B) |  |
+| 26 | Baía das Espadas Enterradas | Mar do Norte | Ferro Negro | Nuno Mendanha (C) |  |
+| 27 | Ilha da Forja Silenciosa | Mar do Norte | Lâmina Espiritual | Renji Sato (B) |  |
+| 28 | Cais dos Afogados Brancos | Mar do Norte | Lâmina Espiritual | Mestra Akemi Sōda (B) |  |
+| 29 | Porto da Biblioteca Queimada | Mar do Norte | Corsários | Tenente Otávio Braga (C) |  |
+| 30 | Fiorde do Casco Quebrado | Mar do Norte | Corsários | Capitã Ingrid "Quebra-Gelo" Varga (B) |  |
+| 31 | Cidadela da Forja Salgada | Mar do Sul | Respiração | Heitor Viana (C) | LOC-004 |
+| 32 | Vila dos Ferreiros do Sol | Mar do Sul | Respiração | Téo Serrano (B) |  |
+| 33 | Serra da Névoa de Glicínia | Mar do Sul | Respiração | Aníbal Lajeado (B) |  |
+| 34 | Encosta do Pêssego Seco | Mar do Sul | Respiração | Filipe Corisco (B) |  |
+| 35 | Porto das Próteses de Latão | Mar do Sul | Alquimia | Helena Mourão (B) |  |
+| 36 | Mina do Vapor Vermelho | Mar do Sul | Alquimia | Capitão-Alquimista Nilo Duarte (C) |  |
+| 37 | Cais do Açougue de Pedra | Mar do Sul | Alquimia | Danilo Queiroz (C) |  |
+| 38 | Baía do Forno Doce | Mar do Sul | Grimórios | Lela Torresmo (C) |  |
+| 39 | Porto da Coroa Quebrada | Mar do Sul | Corsários | Lívia Arantes (C) |  |
+| 40 | Ilha do Estaleiro de Basalto | Mar do Sul | Corsários | Tessa Brasa (C) |  |
+| 41 | Escarpa das Três Bibliotecas | Grande Linha | Grimórios | Beatriz Alencar (B) | LOC-005 |
+| 42 | Atol de Cinza-Branca | Grande Linha | Conventos | Haruki Nishi (A) | LOC-006 |
+| 43 | Refúgio de Raiz-Dura | Grande Linha | Despertos | Davi Cardoso (B) | LOC-008 |
+| 44 | Porto da Fumaça Branca | Grande Linha | Corsários | Álvaro Trindade (A) |  |
+| 45 | Reino das Dunas de Areia Viva | Grande Linha | Clãs de Selos | Nabil Darwish (S) |  |
+| 46 | Cidade das Águas e dos Estaleiros | Grande Linha | Corsários | Breno Cavalcante (B) |  |
+| 47 | Torre do Truque e das Correntes | Grande Linha | Caçadores | Estêvão Matos (A) |  |
+| 48 | Mosteiro da Geada de Verão | Grande Linha | Lâmina Espiritual | Sayuri Kanzaki (A) |  |
+| 49 | Encosta da Chama e do Veneno | Grande Linha | Respiração | Gonçalo Lareira (S) |  |
+| 50 | Arquipélago dos Mangues de Resina | Grande Linha | Corsários | Lúcio Alencar (S) |  |
 | 51 | Porto das Bolhas Duplas (Entrada do Reino) | Ilha dos Homens-Peixe e recifes abissais | Corsários | Damião Sarmento (A) |  |
 | 52 | Recife do Coral Cantante | Ilha dos Homens-Peixe e recifes abissais | Corsários | Tenente-Guarda Ostin Arraia (B) |  |
 | 53 | Cúpula dos Esqueletos de Barco (Distrito Submerso) | Ilha dos Homens-Peixe e recifes abissais | Corsários | Bruto Tubarão-Martelo (A) |  |
@@ -131,24 +131,24 @@
 | 100 | Núcleo do Abismo Vermelho (O Campanário Submerso) | Inferno | Convergência | Guardião Primordial do Campanário Profundo (SSS) |  |
 
 ---
-## 1. East Blue (faixa E–C)
+## 1. Mar do Leste (faixa E–C)
 Mar de entrada, o mais calmo do oceano único. O perigo aqui é gente, não o mar. Maioria esmagadora de civis sem poder. Fruta do Diabo é raríssima; Haki quase não aparece; poderes de outras tradições surgem como exceção discreta ou exílio.
-## 2. West Blue (faixa E–B)
+## 2. Mar do Oeste (faixa E–B)
 Mar calmo nas rotas abertas, mas traiçoeiro em cada cais. Aqui mandam selos de cera, leilões de porão, cartéis de neblina, guildas de caçadores e conventos que contêm maldições nascidas da cobiça portuária.
-## 3. North Blue (faixa D–B)
+## 3. Mar do Norte (faixa D–B)
 Mar calmo e frio, cortado por neblina densa, gelo de ressaca e paredões de pedra escura. Terra natal dos Clãs de Selos (Naruto), das Fortalezas do Ferro Negro (Berserk) e dos Dojôs da Lâmina Espiritual (Bleach), lado a lado com portos corsários de inverno. Ranks locais de D a B.
-## 4. South Blue (faixa D–B)
+## 4. Mar do Sul (faixa D–B)
 Mar calmo, quente e vulcânico, cheio de fumaça de fornalha, minério raro e serras cobertas de glicínias contra criaturas da noite. Terra natal das Oficinas da Troca Equivalente (Fullmetal Alchemist) e das Serras da Respiração & Forja Solar (Demon Slayer), junto de grandes estaleiros corsários. Ranks locais de D a B.
-## 5. Grand Line (Paraíso) (faixa B–S)
-O estranho é normal: bússola comum mente, Log Pose é obrigatório e o clima vira granizo no meio de uma frase de sol. Reinos grandes, Marinha pesada e todas as 12 tradições disputando rotas. Ranks locais de B a S.
+## 5. Grande Linha (Paraíso) (faixa B–S)
+O estranho é normal: bússola comum mente, Ponteiro de Rota é obrigatório e o clima vira granizo no meio de uma frase de sol. Reinos grandes, Marinha pesada e todas as 12 tradições disputando rotas. Ranks locais de B a S.
 ## 6. Ilha dos Homens-Peixe e recifes abissais (faixa B–A)
-Dez mil metros abaixo da superfície, sob a Red Line, dentro de bolhas duplas de ar alimentadas pela luz das raízes solares. Um furo na resina custa o navio inteiro. Passagem obrigatória entre Paraíso e Novo Mundo. Ranks locais de B a A.
+Dez mil metros abaixo da superfície, sob a Linha Vermelha, dentro de bolhas duplas de ar alimentadas pela luz das raízes solares. Um furo na resina custa o navio inteiro. Passagem obrigatória entre Paraíso e Novo Mundo. Ranks locais de B a A.
 ## 7. Ilhas do Céu (faixa B–SS)
 Acima do Mar Branco, onde o ar é fino e a terra real vale mais que ouro. Só chega quem sobrevive ao jato de água que explode do mar e sobe ao céu, às rotas de vento vertical ou a balões de nuvem-fósforo. Dominam Dials celestes, Haki da Observação (que o povo do céu chama de Mantra) e mestres de Ki que vivem acima das nuvens. Qualquer chama descontrolada ou tiro de pólvora pode perfurar o piso de nuvem densa.
 ## 8. Novo Mundo (faixa A–SSS)
-A segunda metade da Grand Line: clima impossível, três agulhas de Log Pose brigando ao mesmo tempo e ilhas onde o poder de um único nome substitui leis, marés e bandeiras. Aqui vivem os grandes mestres das doze tradições, Fruta do Diabo despertas, Haki avançado e facções que derrubam frotas inteiras. Quem entra sem preparo vira história curta de taverna.
+A segunda metade da Grande Linha: clima impossível, três agulhas de Ponteiro de Rota brigando ao mesmo tempo e ilhas onde o poder de um único nome substitui leis, marés e bandeiras. Aqui vivem os grandes mestres das doze tradições, Fruta do Diabo despertas, Haki avançado e facções que derrubam frotas inteiras. Quem entra sem preparo vira história curta de taverna.
 ## 9. Portal do Inferno (setor GL-013) (faixa S–SS)
-Zona de quarentena militar e mística na Grand Line, no limite mais hostil do oceano único. O mar escurece, o céu carrega cinza fina e todas as bússolas apontam pra uma única fissura geológica e espiritual no mar: GL-013 (LOC-007 — Cidadela da Fenda Rubra), o ÚNICO acesso físico ao Inferno. As ilhas 82 a 90 formam o anel de contenção, forja consagrada e apoio ao redor do setor — nenhuma delas abre outro portal. Aqui ninguém sobrevive sem aço consagrado, disciplina espiritual ou fôlego de veterano.
+Zona de quarentena militar e mística na Grande Linha, no limite mais hostil do oceano único. O mar escurece, o céu carrega cinza fina e todas as bússolas apontam pra uma única fissura geológica e espiritual no mar: GL-013 (LOC-007 — Cidadela da Fenda Rubra), o ÚNICO acesso físico ao Inferno. As ilhas 82 a 90 formam o anel de contenção, forja consagrada e apoio ao redor do setor — nenhuma delas abre outro portal. Aqui ninguém sobrevive sem aço consagrado, disciplina espiritual ou fôlego de veterano.
 ## 10. Inferno (faixa SS–SSS)
 Um lugar físico real deste mesmo mundo, escondido sob a fissura única de GL-013 — não existe outro universo nem outra porta de entrada. O céu aqui é uma abóbada escura de rocha rachada cortada por veios de brasa baixa; a neve é cinza fria, as chamas queimam gelando o sangue e a maioria das criaturas tem corpo maldito onde aço comum sem consagração pouco resolve — espírito firme, Haki, Reiatsu, Energia Amaldiçoada ou aço consagrado fazem a diferença entre viver e virar eco no escuro.
 ## O que mudou em relação à base do Gemini
@@ -179,10 +179,10 @@ Além das trocas gerais (nomes de tradição, "obra" no lugar de "Dossiê", Dial
 | 62–69 | Céu: Haki/Mantra padronizado, Dials como equipamento, Aruã com o nome da obra. |
 | 70 | Raiden virou Vigia/Sentinela. |
 | 78, 83, 84, 86, 87, 89, 92, 95, 96, 98, 99, 100 | Afinidades corrigidas (Benedito Sino, Daisuke Taniguchi, Renato Remanso, Tauro, Evandro, Cadu Rebite, Malcor, Malphas e outros). |
-| 80 | Saiu "extraterrestre" e "planetária"; o torneio é no East Blue. |
+| 80 | Saiu "extraterrestre" e "planetária"; o torneio é no Mar do Leste. |
 | 81 | Íris foi para "Quem manda"; o lugar de gente comum ficou com Seu Joaquim. |
-| 83, 84 | "Novo Mundo" virou "Grand Line" (são ilhas do Portal). |
-| 85 | Kuroda saiu (ele fica no North Blue, ligado à Gruta Koryo); entrou o tenente Mestre Gen Shirasagi (S). |
+| 83, 84 | "Novo Mundo" virou "Grande Linha" (são ilhas do Portal). |
+| 85 | Kuroda saiu (ele fica no Mar do Norte, ligado à Gruta Koryo); entrou o tenente Mestre Gen Shirasagi (S). |
 | 94 | O Cavaleiro vem do Novo Mundo quando os apóstolos se mexem; "casualidade" virou "causalidade". |
 | 97 | Valença virou Albuquerque (para não ligar sem querer a Caio) e agora é um espectro. |
 | 98 | Professor Álvaro virou Aurélio. |
@@ -196,7 +196,7 @@ Além das trocas gerais (nomes de tradição, "obra" no lugar de "Dossiê", Dial
 
 Coisas que este documento não resolve sozinho, porque mexem em dado do jogo ou em outro doc:
 
-1. **Rank fora da faixa no códex.** Kuroda (`ANT-04`) é rank S e mora no North Blue (D–B). Kaori (`NPC-003`) é A no North Blue. Íris (`NPC-012`) é A no Portal (S–SS). Ou a faixa ganha exceção para antagonista e NPC do códex, ou o rank muda.
+1. **Rank fora da faixa no códex.** Kuroda (`ANT-04`) é rank S e mora no Mar do Norte (D–B). Kaori (`NPC-003`) é A no Mar do Norte. Íris (`NPC-012`) é A no Portal (S–SS). Ou a faixa ganha exceção para antagonista e NPC do códex, ou o rank muda.
 2. **Personagens que se movem.** Kuma está num forte fixo, mas aparece nos marcos 14 e 15. O Cristóvão da Cinza mora no Novo Mundo e aparece no Inferno. Precisam de regra de "aparição por evento".
 3. **Ilhas de marco.** Orange Town, Syrup, o país da Onda, Loguetown, o vizinho de Alabasta, Water 7, Sabaody, Skypiea, o Mirante e outras recebem marcos do Chapéu de Palha. O motor de marcos precisa saber em qual ilha cada um acontece.
 4. **Homens-Peixe.** A tabela de pesos diz 100% Corsários, mas o atlas tem presença de Despertos (55), Alquimia (56), Caçadores (59) e Lâmina (60). Proposta: 80/20 em vez de 100.

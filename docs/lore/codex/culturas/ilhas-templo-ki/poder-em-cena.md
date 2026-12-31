@@ -25,7 +25,7 @@ Em quem nunca treinou, o ki aparece num estouro de esforço: o carregador levant
 
 ## Veterano
 **Em cena:** Um disco fino de luz gira acima da mão zumbindo agudo antes de cortar madeira ou rocha; a aura explode em volta afastando poeira e o olhar lê o deslocamento de ar antes do soco.
-**Treino no dia a dia:** Torneios seguidos no Sino Dourado e duelos duros na Grand Line, aprendendo a economizar fôlego quando o adversário não cai no primeiro golpe.
+**Treino no dia a dia:** Torneios seguidos no Sino Dourado e duelos duros na Grande Linha, aprendendo a economizar fôlego quando o adversário não cai no primeiro golpe.
 
 ## Mestre
 **Em cena:** Um clarão avermelhado envolve o corpo por segundos enquanto os músculos estalam e o passo deixa vulto parado no ar (imagem residual); cada golpe carrega peso de pedra caindo sem desperdiçar energia à toa.

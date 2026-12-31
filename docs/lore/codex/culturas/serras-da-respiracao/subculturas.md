@@ -4,7 +4,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 
 
 ## SER-SUB-esquadrao-ubuyashiki — Corporação e Pilares de Ubuyashiki
-`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · subcultura: Corporação e Pilares de Ubuyashiki · tier: A–SS · coleção: SERRAS_SUBCULTURAS`
+`mar: Grande Linha · cultura: Serras da Respiração (Demon Slayer) · subcultura: Corporação e Pilares de Ubuyashiki · tier: A–SS · coleção: SERRAS_SUBCULTURAS`
 **Governo:** Conselho discreto liderado pela família Ubuyashiki e pelos nove Pilares veteranos.
 **Costumes:** Cumprir vigílias noturnas em duplas, reportar por corvo Kasugai e nunca expor a localização das mansões médicas.
 **Crenças:** Certeza moral de que cada vida comum protegida até o amanhecer justifica o risco da espada.
@@ -18,7 +18,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Demon_Slayer_Corps
 
 ## SER-SUB-vila-dos-ferreiros-nicho — Vila Oculta dos Ferreiros do Sol
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · subcultura: Vila Oculta dos Ferreiros do Sol · tier: B–A · coleção: SERRAS_SUBCULTURAS`
+`mar: Mar do Sul · cultura: Serras da Respiração (Demon Slayer) · subcultura: Vila Oculta dos Ferreiros do Sol · tier: B–A · coleção: SERRAS_SUBCULTURAS`
 **Governo:** Conselho de mestres ferreiros velhos que escondem a entrada da ilha sob neblina.
 **Costumes:** Usar máscara divertida ao trabalhar, testar cada barra sob sol direto e nunca tolerar espada rachada por descuido.
 **Crenças:** Orgulho antigo de que uma lâmina mal cuidada ofende a alma do metal e do artesão.
@@ -32,7 +32,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Swordsmith_Village
 
 ## SER-SUB-monte-fujikasane-glicinia — Guardiões do Monte Fujikasane
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · subcultura: Guardiões do Monte Fujikasane · tier: C–B · coleção: SERRAS_SUBCULTURAS`
+`mar: Mar do Sul · cultura: Serras da Respiração (Demon Slayer) · subcultura: Guardiões do Monte Fujikasane · tier: C–B · coleção: SERRAS_SUBCULTURAS`
 **Governo:** Anciões e instrutores vigiando encostas onde a glicínia floresce o ano todo.
 **Costumes:** Pendurar ramos roxos nas entradas, acolher jovens na seleção e manter lanternas acesas nas escadas.
 **Crenças:** Crença calma de que a flor protege o vale e testa a calma de cada novo espadachim.
@@ -46,7 +46,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Mt._Fujikasane
 
 ## SER-SUB-distrito-das-lanternas — Distrito das Lanternas e Casas de Música
-`mar: Grand Line · cultura: Serras da Respiração (Demon Slayer) · subcultura: Distrito das Lanternas e Casas de Música · tier: B–A · coleção: SERRAS_SUBCULTURAS`
+`mar: Grande Linha · cultura: Serras da Respiração (Demon Slayer) · subcultura: Distrito das Lanternas e Casas de Música · tier: B–A · coleção: SERRAS_SUBCULTURAS`
 **Governo:** Mercadores de seda, estalajadeiras e músicos regulando movimento noturno do cais.
 **Costumes:** Acender lanternas vermelhas ao entardecer, negociar tecidos em voz mansa e esconder boatos perigosos atrás de cortina.
 **Crenças:** Orgulho urbano de manter alegria e comércio girando mesmo sob sombras do mar.
@@ -60,7 +60,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Entertainment_District
 
 ## SER-SUB-montanha-sagiri-neblina — Encostas Enevoadas de Sagiri
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · subcultura: Encostas Enevoadas de Sagiri · tier: D–B · coleção: SERRAS_SUBCULTURAS`
+`mar: Mar do Sul · cultura: Serras da Respiração (Demon Slayer) · subcultura: Encostas Enevoadas de Sagiri · tier: D–B · coleção: SERRAS_SUBCULTURAS`
 **Governo:** Antigos mestres eremitas ensinando um ou dois discípulos por vez.
 **Costumes:** Descer armadilhas de bambu de madrugada, treinar respiração na água fria e cortar pedra lisa antes de partir.
 **Crenças:** Fé austera de que paciência e pulmão forte moldam melhor um espadachim que pressa.
@@ -74,7 +74,7 @@ Cada subcultura reúne costumes, crenças, governo, grupos, portos, festas, culi
 **Fonte:** kimetsu-no-yaiba.fandom.com/wiki/Mt._Sagiri
 
 ## SER-SUB-cla-kamado-carvao — Clãs Carvoeiros das Serras Altas
-`mar: South Blue · cultura: Serras da Respiração (Demon Slayer) · subcultura: Clãs Carvoeiros das Serras Altas · tier: E–C · coleção: SERRAS_SUBCULTURAS`
+`mar: Mar do Sul · cultura: Serras da Respiração (Demon Slayer) · subcultura: Clãs Carvoeiros das Serras Altas · tier: E–C · coleção: SERRAS_SUBCULTURAS`
 **Governo:** Famílias unidas dividindo fornos de lenha e cestas pesadas para venda no porto.
 **Costumes:** Limpar fuligem antes do jantar, dançar o ritual do fogo no inverno e acolher viajante perdido.
 **Crenças:** Respeito simples à tradição familiar e ao calor que sustenta o lar na neve.

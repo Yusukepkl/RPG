@@ -34,9 +34,9 @@
 **Funcionamento:** Reduz vibração harmônica ao cortar cordas ou armaduras leves.
 **Limitações:** Pode trincar contra impacto brutal de martelo gigante.
 **Obtenção:** Encomenda rara com NPC-008 ou recompensa de clã.
-**Relevância:** Símbolo de prestígio silencioso no North Blue.
+**Relevância:** Símbolo de prestígio silencioso no Mar do Norte.
 **Resumo:** Combate de precisão e condução limpa de chakra elétrico leve.
-<!-- dados: {"_col":"DB.items","_ord":1,"id":"ITEM-002","name":"Lâmina de Aço Frio Neblina-Cinza","tag":"","rarity":"Rara.","origin":"LOC-003 (Arquipélago de Névoa-Tinta)","value":"","fields":{"Origem":"LOC-003 (Arquipélago de Névoa-Tinta)","Criador":"Mestre antigo do clã de NPC-008.","História":"§História","Material":"§Material","Aparência":"§Aparência","Função":"§Função","Funcionamento":"§Funcionamento","Capacidades":"Facilita TEC-002 e TEC-001.","Limitações":"§Limitações","Durabilidade":"Alta (se mantida seca e oleada).","Raridade":"Rara.","Valor econômico":"2.400.000 B$ (1.5x no North Blue).","Condições de uso":"Técnica mínima de esgrima.","Compatibilidade":"SYS-003 e SYS-008.","Riscos":"Nenhum sobrenatural.","Obtenção":"§Obtenção","Proprietários anteriores":"Três batedores da Ponte dos Sete Nós.","Relevância":"§Relevância"},"summary":"§Resumo"} -->
+<!-- dados: {"_col":"DB.items","_ord":1,"id":"ITEM-002","name":"Lâmina de Aço Frio Neblina-Cinza","tag":"","rarity":"Rara.","origin":"LOC-003 (Arquipélago de Névoa-Tinta)","value":"","fields":{"Origem":"LOC-003 (Arquipélago de Névoa-Tinta)","Criador":"Mestre antigo do clã de NPC-008.","História":"§História","Material":"§Material","Aparência":"§Aparência","Função":"§Função","Funcionamento":"§Funcionamento","Capacidades":"Facilita TEC-002 e TEC-001.","Limitações":"§Limitações","Durabilidade":"Alta (se mantida seca e oleada).","Raridade":"Rara.","Valor econômico":"2.400.000 B$ (1.5x no Mar do Norte).","Condições de uso":"Técnica mínima de esgrima.","Compatibilidade":"SYS-003 e SYS-008.","Riscos":"Nenhum sobrenatural.","Obtenção":"§Obtenção","Proprietários anteriores":"Três batedores da Ponte dos Sete Nós.","Relevância":"§Relevância"},"summary":"§Resumo"} -->
 
 ## ITEM-003 — Sino de Cinza Baixa
 `coleção: DB.items`
@@ -135,12 +135,12 @@
 
 ## ITEM-009 — Grimório de Três Folhas
 `coleção: DB.items`
-**Raridade:** Incomum na Grand Line; raríssima no East Blue.
+**Raridade:** Incomum na Grande Linha; raríssima no Mar do Leste.
 **História:** Padrão usado por sentinelas acadêmicos; exemplares são rastreados por selo de cera.
 **Material:** Pergaminho tratado contra umidade + capa de couro azul.
 **Função:** Canaliza magia básica de luz, preservação e barreira (TEC-009).
 **Limitações:** Pede afinidade mágica mínima (SYS-005); queima se molhado em óleo ácido.
-**Raridade (2):** Incomum na Grand Line; raríssima no East Blue.
+**Raridade (2):** Incomum na Grande Linha; raríssima no Mar do Leste.
 **Valor econômico:** 3.500.000 B$ (proibido vender sem registro).
 **Riscos:** Perda de páginas reduz poder disponível.
 **Relevância:** Representa a Filosofia do Grimório Aberto.
@@ -202,8 +202,8 @@
 
 ## ITEM-015 — Frasco de "Fruta Pintada"
 `coleção: DB.items`
-**Origem:** Mercado clandestino do West Blue (LOC-002).
-**Origem (2):** Mercado clandestino do West Blue (LOC-002).
+**Origem:** Mercado clandestino do Mar do Oeste (LOC-002).
+**Origem (2):** Mercado clandestino do Mar do Oeste (LOC-002).
 **Criador:** Falsificadores desconhecidos ligados ao Incidente do Cais de Vidro (há algum tempo).
 **História:** Usado para aplicar golpes em piratas gananciosos desesperados por poder fácil.
 **Material:** Fruta tropical desidratada + tinta mineral + extrato amargo indutor de febre.
@@ -232,12 +232,12 @@
 `coleção: DB.items`
 **História:** Instrumento de elite usado por navegadores que evitam depender apenas de bússolas.
 **Aparência:** Instrumento angular em caixa de mogno acolchoada.
-**Função:** Permite navegação astronômica confiável mesmo sob interferência magnética da Grand Line.
+**Função:** Permite navegação astronômica confiável mesmo sob interferência magnética da Grande Linha.
 **Limitações:** Exige céu parcialmente visível ao amanhecer/anoitecer.
 **Obtenção:** Lojas especializadas em LOC-002 e LOC-005.
 **Relevância:** Ferramenta vital para explorar fora das rotas oficiais.
-**Resumo:** Permite navegação astronômica confiável mesmo sob interferência magnética da Grand Line.
-<!-- dados: {"_col":"DB.items","_ord":16,"id":"ITEM-017","name":"Sextante de Precisão Estrela-Dura","tag":"","rarity":"Incomum.","origin":"LOC-002 / LOC-005.","value":"","fields":{"Origem":"LOC-002 / LOC-005.","Criador":"Mestres relojoeiros do West Blue.","História":"§História","Material":"Latão escovado + lente fina de LOC-011.","Aparência":"§Aparência","Função":"§Função","Limitações":"§Limitações","Durabilidade":"Alta (se mantido na caixa).","Raridade":"Incomum.","Valor econômico":"950.000 B$.","Condições de uso":"Habilidade de navegação.","Compatibilidade":"Universal.","Riscos":"Nulo.","Obtenção":"§Obtenção","Proprietários anteriores":"N/A.","Relevância":"§Relevância"},"summary":"§Resumo"} -->
+**Resumo:** Permite navegação astronômica confiável mesmo sob interferência magnética da Grande Linha.
+<!-- dados: {"_col":"DB.items","_ord":16,"id":"ITEM-017","name":"Sextante de Precisão Estrela-Dura","tag":"","rarity":"Incomum.","origin":"LOC-002 / LOC-005.","value":"","fields":{"Origem":"LOC-002 / LOC-005.","Criador":"Mestres relojoeiros do Mar do Oeste.","História":"§História","Material":"Latão escovado + lente fina de LOC-011.","Aparência":"§Aparência","Função":"§Função","Limitações":"§Limitações","Durabilidade":"Alta (se mantido na caixa).","Raridade":"Incomum.","Valor econômico":"950.000 B$.","Condições de uso":"Habilidade de navegação.","Compatibilidade":"Universal.","Riscos":"Nulo.","Obtenção":"§Obtenção","Proprietários anteriores":"N/A.","Relevância":"§Relevância"},"summary":"§Resumo"} -->
 
 ## ITEM-018 — Caderno-Chave da Noite da Tinta Queimada
 `coleção: DB.items`
@@ -251,4 +251,4 @@
 **Riscos:** Perseguição imediata por agentes secretos se exposto.
 **Obtenção:** Arco avançado ligando LOC-001, LOC-003 e LOC-008.
 **Resumo:** Chave de leitura para cruzar mapas de LOC-003, LOC-005 e LOC-008.
-<!-- dados: {"_col":"DB.items","_ord":17,"id":"ITEM-018","name":"§Nome","tag":"Relíquia Documental","rarity":"Única (1/1).","origin":"Biblioteca do North Blue (outrora).","value":"","fields":{"Origem":"Biblioteca do North Blue (outrora).","Criador":"Arquivista anônimo.","História":"§História","Material":"§Material","Aparência":"§Aparência","Função":"§Função","Limitações":"§Limitações","Durabilidade":"Muito frágil.","Raridade":"Única (1/1).","Valor econômico":"§Valor econômico","Condições de uso":"Decifração acadêmica.","Compatibilidade":"Informacional.","Riscos":"§Riscos","Obtenção":"§Obtenção","Proprietários anteriores":"Oculto em camadas desde outrora.","Relevância":"Peça central de MYS-004."},"summary":"§Resumo"} -->
+<!-- dados: {"_col":"DB.items","_ord":17,"id":"ITEM-018","name":"§Nome","tag":"Relíquia Documental","rarity":"Única (1/1).","origin":"Biblioteca do Mar do Norte (outrora).","value":"","fields":{"Origem":"Biblioteca do Mar do Norte (outrora).","Criador":"Arquivista anônimo.","História":"§História","Material":"§Material","Aparência":"§Aparência","Função":"§Função","Limitações":"§Limitações","Durabilidade":"Muito frágil.","Raridade":"Única (1/1).","Valor econômico":"§Valor econômico","Condições de uso":"Decifração acadêmica.","Compatibilidade":"Informacional.","Riscos":"§Riscos","Obtenção":"§Obtenção","Proprietários anteriores":"Oculto em camadas desde outrora.","Relevância":"Peça central de MYS-004."},"summary":"§Resumo"} -->

@@ -2,7 +2,7 @@
 
 ## Resumo
 - Reúne oito objetos originais das ilhas de espada: duas armas, duas ferramentas, dois consumíveis, uma peça de navio e uma relíquia.
-- Percorre ilhas do East Blue, North Blue, Grand Line, Novo Mundo e Portal do Inferno presentes no atlas.
+- Percorre ilhas do Mar do Leste, Mar do Norte, Grande Linha, Novo Mundo e Portal do Inferno presentes no atlas.
 - Mantém cada item dentro da faixa de rank da região de origem, com apenas um objeto de rank S no arquivo.
 - Todas as peças são criações inéditas de forjas frias, mosteiros e cais de lanternas — sem lâminas famosas das obras.
 - Explica quem forjou ou preparou, por quais mãos passou, efeito prático, custo, limite e contramedida.
@@ -13,7 +13,7 @@
 - Textos de até 150 palavras feitos para a IA narradora, deixando números de combate para o código.
 
 ## Katana de Têmpera Fria
-**Ficha:** Arma · Rank C · Ilha da Forja Silenciosa (North Blue)
+**Ficha:** Arma · Rank C · Ilha da Forja Silenciosa (Mar do Norte)
 **Histórico:** Forjada por um mestre de têmpera em água de degelo e usada por um escolta de barcaça até aposentar o braço.
 **Uso/Custo/Limite/Contra:** Segura fio limpo em névoa salgada e conduz leve pressão espiritual sem aquecer a mão; fica frágil em pancada lateral contra martelo pesado; exige óleo seco toda semana; contramedida é quebrar o ritmo com escudo grosso.
 **Falsificação:** Cópias têm linha de têmpera pintada a ácido que some após duas passadas na pedra.
@@ -29,7 +29,7 @@
 **Descrição:** "Uma barra pesada de bronze escuro com ranhuras fundas no centro para firmeza das mãos. Ao encostar em qualquer metal, devolve um zumbido grave e demorado."
 
 ## Pedra de Amolar de Água Turva
-**Ficha:** Ferramenta de ofício · Rank D · Ilha da Forja Silenciosa (North Blue)
+**Ficha:** Ferramenta de ofício · Rank D · Ilha da Forja Silenciosa (Mar do Norte)
 **Histórico:** Cortada no leito gelado da ilha e usada por aprendizes como Taro Yoshida antes de parar numa banca de cais.
 **Uso/Custo/Limite/Contra:** Devolve corte fino a facas e espadas sem comer aço bom; precisa ficar de molho antes do uso e gasta rápido em lâmina muito denteada; não serve para martelos; contramedida é água quente, que racha a pedra.
 **Falsificação:** Cópias usam arenito macio que esfarela na primeira passagem e risca o fio inteiro.
@@ -37,7 +37,7 @@
 **Descrição:** "Um bloco retangular de pedra cinza-azulada, gasto no centro pelo vai e vem de centenas de lâminas. Molhado, solta uma lama fina e fria que limpa o aço."
 
 ## Tesoura de Trançado de Punho
-**Ficha:** Ferramenta de ofício · Rank D · Ilha da Forja Silenciosa (North Blue)
+**Ficha:** Ferramenta de ofício · Rank D · Ilha da Forja Silenciosa (Mar do Norte)
 **Histórico:** Pertenceu à mestra de Chiyo Aoki e passou por três bancas de tecelãs de punho no norte.
 **Uso/Custo/Limite/Contra:** Corta tiras de algodão grosso, couro fino e corda encerada sem desfiar a ponta; perde fio rápido se usada em arame ou metal; exige limpeza após chuva; contramedida é ferrugem no parafuso central.
 **Falsificação:** Imitações têm cabo frouxo que belisca o dedo e mastiga o tecido em vez de cortar.
@@ -45,7 +45,7 @@
 **Descrição:** "Uma tesoura curta de aço escuro com argolas largas e um fio vermelho gasto no cabo. Fecha com estalo seco e corta pano grosso como se fosse papel."
 
 ## Chá Amargo de Vigília
-**Ficha:** Remédio ou consumível · Rank B · Mosteiro da Geada de Verão (Grand Line)
+**Ficha:** Remédio ou consumível · Rank B · Mosteiro da Geada de Verão (Grande Linha)
 **Histórico:** Seco na varanda do mosteiro por cozinheiras como Hanae Kimura e vendido em pacotes dobrados de papel grosso.
 **Uso/Custo/Limite/Contra:** Espanta o sono no turno da madrugada e firma a respiração após choque espiritual; amarga a boca por horas e dá tremor se tomado demais; não fecha feridas; contramedida é umidade que mofa as folhas.
 **Falsificação:** Falsificações misturam casca comum moída, que escurece a água sem dar o cheiro fresco de folha.
@@ -53,7 +53,7 @@
 **Descrição:** "Um pacote quadrado de papel pardo cheio de folhas escuras bem enroladas. Um gole quente acorda os olhos pesados e deixa um amargor limpo na garganta."
 
 ## Incenso de Pétala e Sal
-**Ficha:** Remédio ou consumível · Rank E · Ilha das Lanternas Molhadas (East Blue)
+**Ficha:** Remédio ou consumível · Rank E · Ilha das Lanternas Molhadas (Mar do Leste)
 **Histórico:** Enrolado por famílias de lanternas perto da oficina de Shinji Matsuda para acalmar tripulações em maré de névoa.
 **Uso/Custo/Limite/Contra:** Limpa cheiro de mofo da cabine e reduz mal-estar leve de pressão espiritual ambiente; fumaça visível à distância em noite clara; apaga com qualquer rajada de vento aberto; contramedida é água ou vento direto.
 **Falsificação:** Cópias usam serragem perfumada que arde os olhos e apaga antes da metade.

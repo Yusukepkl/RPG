@@ -423,7 +423,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** Ignora cortes leves recebidos durante a corrida e acumula sangramento escondido embaixo da couraça até o término do embalo. Se a bota escorregar em buraco aberto no convés, a armadura inteira rola descontrolada com risco de partir a própria costela.
 **Contramedida:** Abrir um vão reto e soltar uma viga transversal baixa na altura do tornozelo derruba o embalo sem oferecer resistência frontal. Atirar fumaça espessa antes de fechar o corredor também tira a direção da carga inteira.
 **Assinatura em cena:** O estrondo das botas correndo parece cavalo solto no tabuado enquanto placas batidas rangem sob cada impacto que não o detém. Estilhaços de madeira e ferro dobrado ficam atrás no rastro enquanto a respiração pesada corta a névoa.
-**Quem usa:** Sobreviventes veteranos da linha de choque mais dura do North Blue
+**Quem usa:** Sobreviventes veteranos da linha de choque mais dura do Mar do Norte
 **Fonte:** criação do jogo
 
 ## FER-TEC-048 — Aparo de Fio Partidor
@@ -648,7 +648,7 @@ Todas as técnicas desta cultura seguem exclusivamente o sistema `ferro_negro`, 
 **Custo e limite:** Depende de munição contada ao último virote, comando de voz firme acima do barulho e disciplina absoluta de cada artilheiro no próprio posto. Uma única bateria que atire fora de tempo entrega o flanco e confunde toda a linha vizinha.
 **Contramedida:** Romper o compasso com fumaça grossa ou abater o homem que apita as ordens desmonta a sincronia em poucos fôlegos. Avançar rápido para colar o casco impede o alinhamento cruzado das bocas.
 **Assinatura em cena:** Um apito metálico curto corta o vento e, na mesma batida, dezenas de cordas e pólvoras cospem fogo e ferro contra o mesmo casco. O mar em volta ferve em colunas de espuma cinza enquanto o navio rival range inclinado na fumaça.
-**Quem usa:** Elite de artilheiros e engenheiros das grandes muralhas do North Blue
+**Quem usa:** Elite de artilheiros e engenheiros das grandes muralhas do Mar do Norte
 **Fonte:** criação do jogo
 
 ## FER-TEC-073 — Prótese de Salto e Disparo

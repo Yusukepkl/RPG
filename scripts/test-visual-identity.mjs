@@ -20,15 +20,15 @@ const TOKENS_CSS = fs.readFileSync(path.join(ROOT, 'design/art/brand/tokens.css'
 
 /** Casos de região: entrada do brief do narrador e a chave esperada (Art Bible, seção 2). */
 const REGION_CASES = Object.freeze([
-  [{ sea: 'East Blue', islandName: 'Enseada da Bruma Serena' }, 'east-blue'],
-  [{ sea: 'West Blue' }, 'west-blue'],
-  [{ sea: 'North Blue' }, 'north-blue'],
-  [{ sea: 'South Blue' }, 'south-blue'],
-  [{ sea: 'Grand Line' }, 'grand-line'],
+  [{ sea: 'Mar do Leste', islandName: 'Enseada da Bruma Serena' }, 'east-blue'],
+  [{ sea: 'Mar do Oeste' }, 'west-blue'],
+  [{ sea: 'Mar do Norte' }, 'north-blue'],
+  [{ sea: 'Mar do Sul' }, 'south-blue'],
+  [{ sea: 'Grande Linha' }, 'grand-line'],
   [{ sea: 'Novo Mundo (Setor Ferro)' }, 'novo-mundo'],
-  [{ sea: 'Grand Line', islandName: 'Ilha dos Homens-Peixe' }, 'homens-peixe'],
-  [{ sea: 'Grand Line', biome: 'flutuante' }, 'ceu'],
-  [{ sea: 'Grand Line', islandName: 'Portal do Inferno (Fenda Rubra)' }, 'portal'],
+  [{ sea: 'Grande Linha', islandName: 'Ilha dos Homens-Peixe' }, 'homens-peixe'],
+  [{ sea: 'Grande Linha', biome: 'flutuante' }, 'ceu'],
+  [{ sea: 'Grande Linha', islandName: 'Portal do Inferno (Fenda Rubra)' }, 'portal'],
   [{ sea: 'Inferno' }, 'inferno'],
   [{}, 'east-blue']
 ]);

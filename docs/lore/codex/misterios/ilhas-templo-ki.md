@@ -4,7 +4,7 @@ Segredos e enigmas regionais desta cultura. Respostas finais permanecem apenas n
 
 
 ## TKI-MYS-01 — O que resta das antigas oficinas do Laço Vermelho?
-`mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
+`mar: Mar do Norte · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
 **Pergunta:** O que resta das antigas oficinas do Laço Vermelho?
 **O que o público sabe:** O povo acha que todas as bases viraram apenas ferrugem sob a neve.
 **Fonte:** dragonball.fandom.com/wiki/Red_Ribbon_Army
@@ -18,7 +18,7 @@ Segredos e enigmas regionais desta cultura. Respostas finais permanecem apenas n
 [mestre] **Verdade do autor:** Apenas umidade, silêncio e altitude extrema mudam a percepção de esforço e treino.
 
 ## TKI-MYS-03 — Onde dormem hoje as esferas do Arquipélago Namek?
-`mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
+`mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
 **Pergunta:** Onde dormem hoje as esferas do Arquipélago Namek?
 **O que o público sabe:** Caçadores trocam mapas falsos nos portos jurando saber o poço exato.
 **Fonte:** dragonball.fandom.com/wiki/Namek
@@ -32,63 +32,63 @@ Segredos e enigmas regionais desta cultura. Respostas finais permanecem apenas n
 [mestre] **Verdade do autor:** Rondas remanescentes e feras antigas ainda disputam o espaço sob lua cheia.
 
 ## TKI-MYS-05 — Um lutador comum consegue sentir Ki sem mestre?
-`mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
+`mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
 **Pergunta:** Um lutador comum consegue sentir Ki sem mestre?
 **O que o público sabe:** Tavernas dizem que é dom exclusivo de famílias lendárias.
 **Fonte:** dragonball.fandom.com/wiki/Ki
 [mestre] **Verdade do autor:** Qualquer um pode despertar a base com disciplina, embora o topo peça décadas e dom raro.
 
 ## TKI-MYS-06 — Por que o sino do cais toca sozinho antes de cada maré seca?
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
 **Pergunta:** Por que o sino do cais toca sozinho antes de cada maré seca?
 **O que o público sabe:** Pescadores velhos juram que são os antigos campeões da praia avisando quando vem briga boa de fora.
 **Fonte:** criação do jogo
 [mestre] **Verdade do autor:** O badalo tem folga gasta ligada por um arame fino ao trapiche; quando a brisa seca encolhe a madeira da estaca, o metal bate sem ninguém subir lá.
 
 ## TKI-MYS-07 — Quem trocou as lajes claras do tablado antigo por basalto cinza?
-`original: sim · mar: East Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
+`original: sim · mar: Mar do Leste · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
 **Pergunta:** Quem trocou as lajes claras do tablado antigo por basalto cinza?
 **O que o público sabe:** Jovens do pátio repetem que um mestre furioso partiu o piso no punho e o porto tapou o buraco com pedra barata da beira.
 **Fonte:** criação do jogo
 [mestre] **Verdade do autor:** A pedreira de calcário desabou numa chuva pesada e o ferreiro local aproveitou lastro de navio encalhado, deixando a laje escorregadia quando cai sereno.
 
 ## TKI-MYS-08 — Para onde somem as caixas de chumbo despachadas sem dono de Enseada da Baleia Velha?
-`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
+`original: sim · mar: Mar do Oeste · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
 **Pergunta:** Para onde somem as caixas de chumbo despachadas sem dono de Enseada da Baleia Velha?
 **O que o público sabe:** Marinheiros apostam que um pirata rico compra lastro inteiro para afundar baú em fundo de lodo.
 **Fonte:** criação do jogo
 [mestre] **Verdade do autor:** Uma oficina de balseiros recolhe o metal por baixo do pano para fundir âncoras leves e cangas de treino de bairro pobre, escapando da taxa do fisco.
 
 ## TKI-MYS-09 — Por que as gaivotas evitam a ponta sul da Praia do Tubarão Dourada?
-`original: sim · mar: West Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
+`original: sim · mar: Mar do Oeste · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
 **Pergunta:** Por que as gaivotas evitam a ponta sul da Praia do Tubarão Dourada?
 **O que o público sabe:** Bebedores de taverna garantem que existe uma serpente do mar dormindo sob a areia molhada da enseada.
 **Fonte:** criação do jogo
 [mestre] **Verdade do autor:** Um praticante rabugento enterrou latas furadas de cal e vinagre ali para espantar caranguejo da horta de treino, deixando o cheiro ácido grudado na pedra.
 
 ## TKI-MYS-10 — De onde sai o vapor morno que derrete a neve atrás de Vila Jingle?
-`original: sim · mar: North Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
+`original: sim · mar: Mar do Norte · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
 **Pergunta:** De onde sai o vapor morno que derrete a neve atrás de Vila Jingle?
 **O que o público sabe:** Viajantes dizem que uma forja militar gigante continua acesa embaixo da montanha desde a queda da antiga milícia.
 **Fonte:** criação do jogo
 [mestre] **Verdade do autor:** Uma nascente sulfurosa corre rasa sob cascalho solto; os monges-carvoeiros apenas desviaram a água por calhas de barro para secar luva e aquecer caldo.
 
 ## TKI-MYS-11 — Como os remadores da costa sul chegam primeiro ao trapiche na neblina cerrada?
-`original: sim · mar: South Blue · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
+`original: sim · mar: Mar do Sul · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
 **Pergunta:** Como os remadores da costa sul chegam primeiro ao trapiche na neblina cerrada?
-**O que o público sabe:** Rivais acusam o grupo de esconder guia aéreo debaixo da lona ou furtar bússola da Grand Line.
+**O que o público sabe:** Rivais acusam o grupo de esconder guia aéreo debaixo da lona ou furtar bússola da Grande Linha.
 **Fonte:** criação do jogo
 [mestre] **Verdade do autor:** Eles pregam latas vazias com prego solto sob a tábua da ponte e batem o remo na água para medir o eco distinto que cada pedra devolve no escuro.
 
 ## TKI-MYS-12 — Quem paga os consertos noturnos das boias quebradas em Porto do Vagalume Feroz?
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
 **Pergunta:** Quem paga os consertos noturnos das boias quebradas em Porto do Vagalume Feroz?
 **O que o público sabe:** Barqueiros supõem que a administração portuária manda soldar de madrugada para não admitir falha na taxa de atracação.
 **Fonte:** criação do jogo
 [mestre] **Verdade do autor:** Mecânicos da Capital do Oeste bancam a solda do próprio bolso porque duas irmãs de um colega quase afundaram num recife apagado tempos atrás.
 
 ## TKI-MYS-13 — Por que o pátio da oficina velha no Atol da Arena Fechada não cria mato?
-`original: sim · mar: Grand Line · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
+`original: sim · mar: Grande Linha · cultura: Ilhas-Templo de Ki (Dragon Ball) · coleção: KI_MISTERIOS`
 **Pergunta:** Por que o pátio da oficina velha no Atol da Arena Fechada não cria mato?
 **O que o público sabe:** Pescadores comentam que a raiva dos duelos antigos estragou a terra e nenhuma raiz aguenta crescer lá.
 **Fonte:** criação do jogo

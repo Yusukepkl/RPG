@@ -22,8 +22,8 @@ async function t(name, fn) {
 const START = `UVP_CHARACTER_CREATION.startCampaign({ name: 'Nara Teste', age: 24, description: 'Cicatriz no queixo e olhar duro.', classId: 'combatente', subclass: 'Espadachim', mode: 'so_afinidade', affinityId: 'haki', fruit: '' }, UVP_CHARACTER_CREATION.drawFruitOptions())`;
 /** Encontra uma pessoa gerada pelo motor de verdade e a põe na cena. */
 const MEET = `(() => {
-  const p = rollProceduralNpc(npcRng('imagens'), { place: 'East Blue', forceKind: 'civil', ageGroup: 'adulto' });
-  const rec = npcRecordFrom(p, { id: 'PROC-IMG-1', day: 1, island: 'Enseada da Bruma Serena', sea: 'East Blue' });
+  const p = rollProceduralNpc(npcRng('imagens'), { place: 'Mar do Leste', forceKind: 'civil', ageGroup: 'adulto' });
+  const rec = npcRecordFrom(p, { id: 'PROC-IMG-1', day: 1, island: 'Enseada da Bruma Serena', sea: 'Mar do Leste' });
   state.npcs.push(rec);
   state.currentScene.paragraphs.push({ speaker: 'Narrador', emotion: 'Calmo', text: rec.name + ' acena do outro lado do cais.' });
   return rec.name;

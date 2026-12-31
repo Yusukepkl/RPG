@@ -223,19 +223,19 @@ function run10SceneAuditBattery(reason = 'manual') {
     { name: 'Manopla de energia no catálogo (1/1)', ok: ITEMS_CATALOG.filter(i => i.kind === 'Manopla').length === 1 },
     { name: 'Frutas do Diabo (350+ · 200 Míticas + 140+ Canônicas)', ok: FRUITS_CATALOG.length >= 350 && CANON_FRUITS_140.length >= 138 && MYTHIC_FRUITS_200.length === 200 && state.locks.noManualFruitAdd === true },
     { name: 'Bandos rivais Supernova no mundo', ok: Array.isArray(state.supernovaCrews) && state.supernovaCrews.length > 0 },
-    { name: 'Grand Line aberta (dif. extrema)', ok: state.locks.grandLineLockedUntilReady === false && state.locks.grandLineOpenHighDifficulty === true },
+    { name: 'Grande Linha aberta (dif. extrema)', ok: state.locks.grandLineLockedUntilReady === false && state.locks.grandLineOpenHighDifficulty === true },
     { name: 'Sem travas de história (bando, navio e recrutas livres)', ok: typeof RETIRED_STORY_LOCKS === 'undefined' || RETIRED_STORY_LOCKS.every(k => !(k in state.locks)) },
     { name: 'Banco de vozes pt-BR (1.050+ · sem duplicar)', ok: VOICE_LIBRARY_PTBR.length >= 1052 && Object.values(state.voiceAssignments || {}).length === new Set(Object.values(state.voiceAssignments || {})).size },
     { name: 'Regras e travas do Banco (33)', ok: ADVENTURE_RULES_33.length === 33 },
     { name: 'Ledger encadeado por hash (MythKernel)', ok: !state.ledger.length || Boolean(state.ledger[0].hash) },
-    { name: 'Anti-spoiler & Economia por mar', ok: state.locks.antiSpoilerFogOfWar && getSeaEconomyMultiplier('Novo Mundo') > getSeaEconomyMultiplier('East Blue') },
+    { name: 'Anti-spoiler & Economia por mar', ok: state.locks.antiSpoilerFogOfWar && getSeaEconomyMultiplier('Novo Mundo') > getSeaEconomyMultiplier('Mar do Leste') },
     { name: 'Sequelas, Consequências & Snapshots', ok: Array.isArray(state.injuries) && Array.isArray(state.delayedConsequences) && Array.isArray(state.arcSnapshots) },
     { name: 'Atlas de Ilhas & Local V2', ok: typeof renderMundoAtlasSection === 'function' && typeof renderLocalV2 === 'function' && ATLAS_GOVERNMENTS.length === 12 },
     { name: 'Tripulação / Navio V2 (6 sub-abas)', ok: typeof renderTripulacaoV2 === 'function' && typeof getAllSheetMembers === 'function' && Object.keys(state.shipSystems || {}).length === 7 },
     { name: 'Schema v3 & Arquivo Frio', ok: state.schemaVersion === CURRENT_SCHEMA_VERSION && Array.isArray(state.coldSceneArchive) },
     { name: 'Atomic Rollback & Contradição Canônica', ok: typeof publishSceneAtomic === 'function' && typeof checkCanonicalContradiction === 'function' },
     { name: 'Testemunhas, Economia Dinâmica & Cmd+K', ok: typeof recordEventWitness === 'function' && typeof getDynamicIslandPrice === 'function' && typeof proQuickSearch === 'function' },
-    { name: 'Acervo de Jutsus 3.000+ & trava East Blue', ok: typeof JUTSUS_CATALOG_3000 !== 'undefined' && JUTSUS_CATALOG_3000.length >= 3000 && state.locks && state.locks.noManualJutsuAdd === true },
+    { name: 'Acervo de Jutsus 3.000+ & trava Mar do Leste', ok: typeof JUTSUS_CATALOG_3000 !== 'undefined' && JUTSUS_CATALOG_3000.length >= 3000 && state.locks && state.locks.noManualJutsuAdd === true },
     { name: 'Prisioneiros somente pela história (sem registro manual)', ok: state.locks && state.locks.noManualPrisonerAdd === true && typeof capturePrisonerFromStory === 'function' },
     { name: 'Livro-razão encadeado sem elo quebrado', ok: adb50VerifyLedgerChain().ok },
     { name: 'Sistema Jujutsu Kaisen (Inatas, Domínios & Domínio Simples)', ok: typeof JUJUTSU_CATALOG !== 'undefined' && JUJUTSU_CATALOG.length >= 120 && state.locks && state.locks.noManualJujutsuAdd === true },
@@ -251,8 +251,8 @@ function run10SceneAuditBattery(reason = 'manual') {
     { name: 'Busca Global Poderes & Custo/Limite 100%', ok: validateAllPowerCostsAndLimits().ok === true },
     { name: 'Modo mestre e janela de atalhos', ok: typeof setGmMode === 'function' && typeof openShortcutsModal === 'function' },
     { name: 'TTS Sanitizado & Som Ambiente OFF padrão', ok: sanitizeTtsText('500 B$').includes('berries') && splitTtsChunks('Teste um. Teste dois.', 80).length >= 1 },
-    { name: 'Locais distintos por ilha com background & descoberta progressiva', ok: typeof generateDistinctIslandPlaces === 'function' && typeof islandPlacesView === 'function' && generateDistinctIslandPlaces({ code: 'T-1', name: 'Ilha Alfa', sea: 'East Blue', culture: 'Portuária', economy: 'Pesca', authority: 'Conselho' }).every(p => p.background && p.background.length > 30) },
-    { name: 'Lore 3 camadas da ilha', ok: getIslandDeepLore3Layers({ name: 'Ilha Teste', sea: 'East Blue' }).layer3Timeline.length === 3 },
+    { name: 'Locais distintos por ilha com background & descoberta progressiva', ok: typeof generateDistinctIslandPlaces === 'function' && typeof islandPlacesView === 'function' && generateDistinctIslandPlaces({ code: 'T-1', name: 'Ilha Alfa', sea: 'Mar do Leste', culture: 'Portuária', economy: 'Pesca', authority: 'Conselho' }).every(p => p.background && p.background.length > 30) },
+    { name: 'Lore 3 camadas da ilha', ok: getIslandDeepLore3Layers({ name: 'Ilha Teste', sea: 'Mar do Leste' }).layer3Timeline.length === 3 },
     { name: 'Background rico de NPC', ok: Boolean(getNpcRichBackground({ name: 'Lúcia Ribeiro', role: 'Navegadora' }).moralLimit) },
     { name: 'Lore de item/poder', ok: Boolean(getItemOrPowerLore('Manopla', 'Item').origin) },
     { name: 'Eras do mundo & facções', ok: WORLD_ERAS_TIMELINE.length === 3 && Boolean(getFactionDeepHistory('Marinha').hiddenTension) },
@@ -1165,7 +1165,7 @@ function run10SceneAuditBattery(reason = 'manual') {
   }
   window.UVP_TTS = Object.freeze({ cleanForSpeech });
 
-  const SEA_ORDER = Object.freeze({ 'East Blue': 0, 'Grand Line': 1, 'Novo Mundo': 2 });
+  const SEA_ORDER = Object.freeze({ 'Mar do Leste': 0, 'Grande Linha': 1, 'Novo Mundo': 2 });
   function estimateNewsDelayDays(originSea, targetSea) {
     const diff = Math.abs((SEA_ORDER[originSea] ?? 0) - (SEA_ORDER[targetSea] ?? 0));
     return diff === 0 ? 1 : diff === 1 ? 4 : 9;

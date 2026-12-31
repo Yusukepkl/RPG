@@ -71,7 +71,7 @@ t('NPC-02: gerador procedural — ~70% civis, crianças e idosos sempre civis, r
   const sb = boot();
   const r = run(sb, `(() => {
     const out = {};
-    ['East Blue', 'Grand Line', 'Novo Mundo'].forEach(region => {
+    ['Mar do Leste', 'Grande Linha', 'Novo Mundo'].forEach(region => {
       const rnd = npcRng(npcHash32('teste-' + region));
       let civ = 0, kidsArmed = 0, oldArmed = 0, outOfRange = 0, noName = 0;
       const range = regionRankRange(region);
@@ -126,16 +126,16 @@ t('NPC-03: eixos de combate do NPC dão exatamente o rank dele (banco e procedur
 t('NPC-04: figura do banco só aparece na própria região e no próprio local; mortos e presentes ficam de fora', () => {
   const sb = boot();
   const r = run(sb, `(() => {
-    const regionsOk = ['East Blue', 'Grand Line', 'Novo Mundo'].every(region =>
+    const regionsOk = ['Mar do Leste', 'Grande Linha', 'Novo Mundo'].every(region =>
       npcBankResidentsOf(region).every(e => e.regionBase === region && !e.sealed && !e.strawHat));
     const withLoc = NPC_BANK.find(e => e.locId);
     const elsewhere = npcBankResidentsOf(withLoc.regionBase, { locId: 'LOC-999' }).some(e => e.id === withLoc.id);
     const home = npcBankResidentsOf(withLoc.regionBase, { locId: withLoc.locId }).some(e => e.id === withLoc.id);
-    const all = npcBankResidentsOf('East Blue').map(e => e.id);
+    const all = npcBankResidentsOf('Mar do Leste').map(e => e.id);
     const rnd = npcRng(7);
     let hitDead = 0;
     for (let k = 0; k < 300; k++) {
-      const p = pickBankResident(rnd, { region: 'East Blue', deadIds: all.slice(0, all.length - 1), excludeIds: [] });
+      const p = pickBankResident(rnd, { region: 'Mar do Leste', deadIds: all.slice(0, all.length - 1), excludeIds: [] });
       if (p && p.id !== all[all.length - 1]) hitDead++;
     }
     return { regionsOk, elsewhere, home, hitDead };
@@ -219,7 +219,7 @@ t('NPC-07: boato vira conhecido no encontro; reencontro soma; morto não volta',
     const target = E.meet('CAN-BUGGY', { island: 'Ilha Teste' }).npc.id;
     window.UVP_CAUSALITY_ENGINE.executeNpcDeath({ npcId: target, killerId: 'PLAYER', causeText: 'Duelo', worldDay: state.worldDay });
     const again = E.meet('CAN-BUGGY', { island: 'Ilha Teste' });
-    const pick = pickBankResident(npcRng(1), { region: 'East Blue', deadIds: [target], excludeIds: [] });
+    const pick = pickBankResident(npcRng(1), { region: 'Mar do Leste', deadIds: [target], excludeIds: [] });
     return {
       wasRumor, m1New: m1.isNew, status: rec.status, timesMet: rec.timesMet, hist: rec.historyLog.length,
       rumorNew: h.isNew, rumorStatus: h.npc.status, dupNew: dup.isNew,
@@ -333,7 +333,7 @@ t('NPC-12: save antigo — fig-*, localNpcs, relação em texto e classe Atirado
         { id: 'npc-x', name: 'Aliado #7', status: 'ativo', relation: 'aliado', alive: true },
         { id: 'npc-y', name: 'Velho rival', status: 'conhecido', relation: 'rival', alive: true }
       ],
-      proceduralWorld: { localNpcs: [{ id: 'PROC-NPC-EB-1', name: 'Rosa Mar', role: 'Pescadora', island: 'Vila', sea: 'East Blue', generatedDay: 3 }] },
+      proceduralWorld: { localNpcs: [{ id: 'PROC-NPC-EB-1', name: 'Rosa Mar', role: 'Pescadora', island: 'Vila', sea: 'Mar do Leste', generatedDay: 3 }] },
       crew: [{ id: 'c1', name: 'Tiro', crewClass: 'Atirador/Franco-atirador' }, { id: 'c2', name: 'Bum', crewClass: 'Atirador/Artilheiro' }]
     };
     const n = migrateNpcsToBank(st);

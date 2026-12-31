@@ -34,7 +34,7 @@ const HELPERS = String.raw`(() => {
   H.place = (code) => { state.islandCode = code; };
   /** Uma pessoa conhecida nesta ilha que já gosta do capitão. */
   H.friend = () => {
-    const e = NPC_BANK.find(x => x.kind === 'civil' && x.ageGroup !== 'crianca' && x.regionBase === 'East Blue');
+    const e = NPC_BANK.find(x => x.kind === 'civil' && x.ageGroup !== 'crianca' && x.regionBase === 'Mar do Leste');
     UVP_NPC_ENGINE.meet(e.id, { islandCode: state.islandCode });
     const rec = UVP_NPC_ENGINE.findKnown(e.id);
     UVP_NPC_ENGINE.adjustRelation(rec.id, 2, 'amizade');
@@ -355,7 +355,7 @@ await t('SND-06 sem Web Audio nada quebra', () => {
 await t('SND-07 o mundo troca o ambiente e toca efeitos, e o som nunca muda o estado', () => {
   const sb = boot();
   const r = run(sb, `(() => {
-    H.start('som'); ${FAKE_AUDIO}; UVP_AUDIO.listen(); UVP_AUDIO.unlock(); return UVP_AUDIO.getContext().resume(), (() => {
+    H.start('som2'); ${FAKE_AUDIO}; UVP_AUDIO.listen(); UVP_AUDIO.unlock(); return UVP_AUDIO.getContext().resume(), (() => {
       const port = UVP_AUDIO.mixFor(state); const n0 = __made.started; H.sail(); const sea = UVP_AUDIO.mixFor(state); const played = __made.started - n0;
       state.islandStates = state.islandStates || {}; state.islandStates[state.currentIsland.name] = { warStatus: 'conflito ativo' };
       const war = UVP_AUDIO.mixFor(state).accents.includes('canhao');
@@ -387,7 +387,7 @@ await t('NPC-01 favor e luta mudam a relação, uma vez por dia cada', () => {
   const sb = boot();
   const r = run(sb, `(() => {
     H.start('npc1'); const E = UVP_NPC_ENGINE;
-    const e = NPC_BANK.find(x => x.regionBase === 'East Blue' && !x.strawHat); E.meet(e.id, {});
+    const e = NPC_BANK.find(x => x.regionBase === 'Mar do Leste' && !x.strawHat); E.meet(e.id, {});
     const score = () => E.findKnown(e.id).relationScore || 0;
     const s0 = score();
     UVP_SOCIAL_MEMORY.logSocialEvent({ actorId: e.id, actorName: e.name, kind: 'favor', text: 'x' }); const s1 = score();
@@ -402,11 +402,11 @@ await t('NPC-02 quem recebe favor conta de alguém da região', () => {
   const sb = boot();
   const r = run(sb, `(() => {
     H.start('npc2'); const E = UVP_NPC_ENGINE;
-    const e = NPC_BANK.find(x => x.regionBase === 'East Blue' && !x.strawHat); E.meet(e.id, {});
+    const e = NPC_BANK.find(x => x.regionBase === 'Mar do Leste' && !x.strawHat); E.meet(e.id, {});
     const n = state.npcs.length; const g = E.rumorFrom(e.id);
     return { ok: g.ok, status: g.npc && g.npc.status, region: g.npc && NPC_BANK.find(x => x.id === (g.npc.bankId || g.npc.id)).regionBase, added: state.npcs.length - n, none: E.rumorFrom('ninguem').ok };
   })()`);
-  assert.deepEqual(r, { ok: true, status: 'rumor', region: 'East Blue', added: 1, none: false });
+  assert.deepEqual(r, { ok: true, status: 'rumor', region: 'Mar do Leste', added: 1, none: false });
 });
 
 await t('NPC-03 aparição rara: no máximo uma por arco, na região certa, dura até três cenas', () => {
@@ -466,8 +466,8 @@ await t('NPC-04 chapéu de palha: ajudar aproxima, entregar faz inimigo, aliado 
   const sb = boot();
   const inv = run(sb, `(() => {
     H.start('npc4'); const sched = strawHatSchedule(H.seed()); const w = state.enginesV6.npcWorld;
-    const i = sched.findIndex(x => x.code && x.region === 'East Blue'); const m = sched[i];
-    H.place(islandsOfRegion('East Blue').find(x => x.code !== m.code).code);
+    const i = sched.findIndex(x => x.code && x.region === 'Mar do Leste'); const m = sched[i];
+    H.place(islandsOfRegion('Mar do Leste').find(x => x.code !== m.code).code);
     const at = m.day - STRAW_HAT_SCENE.noticeDays; state.enginesV6.worldSim.day = at; state.worldDay = at; const L = state.enginesV6.living.strawHat; L.done = i; L.noticed = m.n;
     w.strawHat.relation = 'neutro'; const gossip = UVP_NPC_ENGINE.strawHatAhead();
     w.strawHat.relation = 'aliado'; const ally = UVP_NPC_ENGINE.strawHatAhead();
@@ -483,7 +483,7 @@ await t('NPC-05 amigo civil vira combatente depois de treinar', () => {
   const sb = boot();
   const r = run(sb, `(() => {
     H.start('npc5'); const E = UVP_NPC_ENGINE;
-    const e = NPC_BANK.find(x => x.kind === 'civil' && x.ageGroup !== 'crianca' && x.regionBase === 'East Blue');
+    const e = NPC_BANK.find(x => x.kind === 'civil' && x.ageGroup !== 'crianca' && x.regionBase === 'Mar do Leste');
     E.meet(e.id, { islandCode: state.islandCode }); const rec = E.findKnown(e.id);
     const cold = !!E.mentorCandidateHere(); E.adjustRelation(rec.id, 3, 'amizade');
     const steps = [];
@@ -497,7 +497,7 @@ await t('NPC-06 ato escondido só é descoberto quando sobrou prova', () => {
   const sb = boot();
   const r = run(sb, `(() => {
     H.start('npc6'); const ids = [];
-    for (let i = 0; i < 12; i++) ids.push(UVP_LIVING_WORLD.recordDeed({ kind: 'salvamento', code: state.islandCode, region: 'East Blue', key: 'k' + i, witnessed: false, proof: i < 9 ? 'Sobrou um bilhete.' : null, oficial: 'x' }));
+    for (let i = 0; i < 12; i++) ids.push(UVP_LIVING_WORLD.recordDeed({ kind: 'salvamento', code: state.islandCode, region: 'Mar do Leste', key: 'k' + i, witnessed: false, proof: i < 9 ? 'Sobrou um bilhete.' : null, oficial: 'x' }));
     const L = state.enginesV6.living; L.deeds.forEach(d => { d.knownDay = null; d.discovered = false; });
     const n0 = L.deeds.filter(d => d.knownDay === null).length; const start = state.worldDay; UVP_WORLD_SIM.advanceDays(30);
     const left = state.enginesV6.living.deeds.filter(d => d.day <= start && d.knownDay === null).length;
@@ -567,7 +567,7 @@ await t('PROC-01 achado sai do catálogo e vai para o baú; o balcão clandestin
     const n1 = chest().length;
     state.blackMarketLots = []; for (let d = 3; d <= 30; d += 3) P.restockBlackMarket(d);
     const lots = state.blackMarketLots.map(l => ({ real: Boolean(findCatalogItem(l.itemId)), rank: rankIndex(l.tier), price: l.price }));
-    const lawless = ALL_ISLANDS.find(i => i.islandType === 'sem_lei' && i.sea === 'East Blue'); const shut = isAtBlackMarket(); H.place(lawless.code); const open = isAtBlackMarket();
+    const lawless = ALL_ISLANDS.find(i => i.islandType === 'sem_lei' && i.sea === 'Mar do Leste'); const shut = isAtBlackMarket(); H.place(lawless.code); const open = isAtBlackMarket();
     return { ok: g.ok, real: Boolean(findCatalogItem(g.item.itemId)), added: n1 - n0, lots, shut, open, lo: rankIndex('C'), hi: rankIndex('A') };
   })()`);
   assert.deepEqual([r.ok, r.real, r.added, r.shut, r.open, r.lots.length], [true, true, 1, false, true, 5]);
@@ -825,7 +825,7 @@ const ENGINE_PROOF = {
   ...Object.fromEntries(['haki', 'chakra', 'energia_amaldicoada', 'mana', 'reiatsu', 'nen', 'respiracao', 'ki', 'ferro_negro', 'alquimia', 'fator_mutante', 'arsenal_vigilante']
     .map(s => [`UVP_CODEX_TECNICAS_${s}`, `UVP_CODEX_TECNICAS_${s}.hash === UVP_CODEX_DADOS.hash && systemCultureTechniques('${s}').length === 24`])),
   UVP_PACOTES: `UVP_PACOTES.pronto('mundo', 'jutsus', 'lore') && UVP_PACOTES.pronto() && !UVP_PACOTES.pronto('outro')`,
-  UVP_CODEX_UNICO: `UVP_CODEX_UNICO.carregarDados(null, [[{ id: 'prova-ilha', nome: 'Ilha da Prova', cat: 'ilhas', arq: 'ilhas/east-blue.md', cultura: '', mar: 'East Blue', texto: 'sal e vento frio de xarelzinho' }]]) >= 1 && UVP_CODEX_UNICO.buscar('xarelzinho')[0].id === 'prova-ilha'`,
+  UVP_CODEX_UNICO: `UVP_CODEX_UNICO.carregarDados(null, [[{ id: 'prova-ilha', nome: 'Ilha da Prova', cat: 'ilhas', arq: 'ilhas/east-blue.md', cultura: '', mar: 'Mar do Leste', texto: 'sal e vento frio de xarelzinho' }]]) >= 1 && UVP_CODEX_UNICO.buscar('xarelzinho')[0].id === 'prova-ilha'`,
   UVP_COMBAT: `UVP_COMBAT.calcEscalationRisk(3).damageRiskPct === 45`,
   UVP_COMBAT_RESOLVER: `UVP_COMBAT_RESOLVER.resolveTurn({ attackerId: 'PLAYER', defenderId: 'NPC-004', techniqueId: 'TEC-001' }).result.physicalDamageApplied > 0`,
   UVP_CRAFT_ENGINE: `(() => { state.meta.shipName = 'Maré Alta'; state.meta.hull = 60; const r = UVP_CRAFT_ENGINE.repairPart('hull'); return r.ok ? state.meta.hull > 60 : r.msg; })()`,
@@ -856,7 +856,7 @@ const ENGINE_PROOF = {
   UVP_NARRATOR_V3: `!!UVP_NARRATOR_V3.buildNarratorBriefV3(state.currentScene)`,
   UVP_NPC_BRAIN: `Object.keys(UVP_NPC_BRAIN.getAllAgents()).length > 0`,
   UVP_ILLUSTRATIONS: `typeof UVP_ILLUSTRATIONS.carregar === 'function' && UVP_ILLUSTRATIONS.readySrc(illustrationSubject('ilha', { name: 'Ilha que não existe' })) === ''`,
-  UVP_NPC_ENGINE: `UVP_NPC_ENGINE.meet(NPC_BANK.find(x => x.regionBase === 'East Blue').id, {}).ok`,
+  UVP_NPC_ENGINE: `UVP_NPC_ENGINE.meet(NPC_BANK.find(x => x.regionBase === 'Mar do Leste').id, {}).ok`,
   UVP_PERSISTENCE: `UVP_PERSISTENCE.listSlots().length >= 3 && UVP_PERSISTENCE.saveSlot(1).ok !== false && UVP_PERSISTENCE.readSlot(1) !== null`,
   UVP_POWER_ENGINE: `UVP_POWER_ENGINE.trainSystem('haki', 'prova').ok`,
   UVP_POWER_REGISTRY: `UVP_POWER_REGISTRY.listProviders().every(p => p.count > 0)`,
@@ -877,7 +877,7 @@ const ENGINE_PROOF = {
   UVP_VECTOR_MEMORY: `UVP_VECTOR_MEMORY.rebuildIndex(), UVP_VECTOR_MEMORY.search('ilha', { k: 3 }).length > 0`,
   UVP_VISUAL_DIRECTOR_V3: `UVP_VISUAL_DIRECTOR_V3.regionKeyV3(state.currentScene) !== undefined`,
   UVP_VOYAGE_ENGINE: `H.sail().ok && !!state.enginesV6.voyage.active`,
-  UVP_WORLD: `UVP_WORLD.estimateNewsDelayDays('East Blue', 'Novo Mundo') > UVP_WORLD.estimateNewsDelayDays('East Blue', 'East Blue')`,
+  UVP_WORLD: `UVP_WORLD.estimateNewsDelayDays('Mar do Leste', 'Novo Mundo') > UVP_WORLD.estimateNewsDelayDays('Mar do Leste', 'Mar do Leste')`,
   UVP_WORLD_CODEX: `UVP_WORLD_CODEX.auditReferences().ok && UVP_WORLD_CODEX.getSystemHealthReport().ok`,
   UVP_WORLD_SIM: `(() => { const d = state.worldDay; return UVP_WORLD_SIM.advanceDays(1, 'prova').ok && state.worldDay === d + 1; })()`,
   UVP_WORLD_STEP_V3: `!!UVP_WORLD_STEP_V3.ensureV3State()`,

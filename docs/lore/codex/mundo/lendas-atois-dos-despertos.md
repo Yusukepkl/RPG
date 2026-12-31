@@ -4,7 +4,7 @@ Crônicas e arcos adaptados em palavras próprias para este mar único. Desfecho
 
 
 ## ATO-LND-01 — O Despertar da Escola de Refúgio
-`mar: Grand Line · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_LENDAS`
+`mar: Grande Linha · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_LENDAS`
 **Rumor:** Barqueiros dizem que existe uma casa silenciosa atrás dos pinheiros onde jovens aprendem a não ter medo de si mesmos.
 **Fonte:** x-men.fandom.com/wiki/Xavier_Institute
 [mestre] **Lore confirmada:** Fundada por Afonso Medeiros, oferece acolhimento paciente sem cobrar fidelidade armada.
@@ -22,7 +22,7 @@ Crônicas e arcos adaptados em palavras próprias para este mar único. Desfecho
 [mestre] **Lore confirmada:** Refúgio alto mantido por campos magnéticos naturais sob vigília da Irmandade.
 
 ## ATO-LND-04 — As Máquinas Frias do Norte
-`mar: North Blue · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_LENDAS`
+`mar: Mar do Norte · cultura: Atóis dos Despertos (X-Men / Marvel) · coleção: DESPERTOS_LENDAS`
 **Rumor:** Marujos velhos evitam certas rochas geladas dizendo que ainda há sentinelas acordadas ali.
 **Fonte:** x-men.fandom.com/wiki/Sentinels
 [mestre] **Lore confirmada:** Unidades antigas seguem reagindo a um sinal subterrâneo ainda ativo.

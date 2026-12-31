@@ -236,7 +236,7 @@ await test('1. buildLiveNarrativeContext lê motores reais e exclui rigorosament
 await test('2. Cena gerada reflete NPCs vivos, ferimentos reais e manchetes sem jamais mencionar NPC morto', () => {
   vm.runInContext(`
     addInjury('Capitão', 'Cicatriz no ombro esquerdo', { part: 'ombro', severity: 'permanente' });
-    window.UVP_WORLD_SIM.pushHeadline(1, 'East Blue', 'Jornal do Morgans', 'Bloqueio alfandegário altera rotas no East Blue', { tipo: 'faccao-ataque', severity: 7 });
+    window.UVP_WORLD_SIM.pushHeadline(1, 'Mar do Leste', 'Jornal do Morgans', 'Bloqueio alfandegário altera rotas no Mar do Leste', { tipo: 'faccao-ataque', severity: 7 });
     // O jornal chega no dia seguinte, numa edição (Pacote V, etapa 4): a cena só conta o que o capitão leu.
     window.UVP_WORLD_SIM.advanceDays(1, 'jornal chega');
   `, sb);
@@ -281,13 +281,13 @@ await test('3. Opções tipadas da cena executam motores reais (combate, pista d
   assert.equal(mysAfter, mysBefore + 1, 'Pista real deve ser registrada no UVP_MYSTERY_ENGINE');
 
   // 3c) Memória social real via UVP_SOCIAL_MEMORY
-  const repBefore = sb.window.UVP_SOCIAL_MEMORY.getReputationView('LOC-001', 'East Blue').local;
+  const repBefore = sb.window.UVP_SOCIAL_MEMORY.getReputationView('LOC-001', 'Mar do Leste').local;
   const rSoc = sb.advanceScene('Negociar favor com NPC-002', 'Acordo local firmado', {
     silentRender: true,
     engineAction: { type: 'social', kind: 'favor', actorId: 'NPC-002', actorName: 'NPC-002', locationId: 'LOC-001' }
   });
   assert.equal(rSoc.ok, true);
-  const repAfter = sb.window.UVP_SOCIAL_MEMORY.getReputationView('LOC-001', 'East Blue').local;
+  const repAfter = sb.window.UVP_SOCIAL_MEMORY.getReputationView('LOC-001', 'Mar do Leste').local;
   assert.ok(repAfter > repBefore, `Reputação local deve subir (${repBefore} -> ${repAfter})`);
 });
 

@@ -1,7 +1,7 @@
 # Códex de Poder: Oficinas da Troca Equivalente (Alquimia)
 
 ## Resumo
-- Cultura de ilhas mineiras, oficinas e cidades de engenharia, concentrada no **South Blue** e na **Grand Line**.
+- Cultura de ilhas mineiras, oficinas e cidades de engenharia, concentrada no **Mar do Sul** e na **Grande Linha**.
 - **Alquimia** é a ciência prática de alterar matéria em três etapas rígidas: **Compreensão**, **Decomposição** e **Reconstrução**.
 - Tudo obedece à **Troca Equivalente**: Conservação de Massa (nada surge do nada) e Providência Natural (um material só vira outro de mesma composição).
 - Para canalizar a energia da terra e da matéria, o alquimista precisa desenhar ou gravar um **Círculo de Transmutação** (ou matriz com runas).
@@ -77,21 +77,21 @@ Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripu
 - **Contra Mana, Chakra, Nen e Ki:** altera o campo de batalha (cobertura, fogo, estacas), mas não anula energia alheia no ar.
 - **Anulações nomeadas `[adaptação]`:** **Anti-Magia** não corta alquimia (que é Matéria, não Mana); **Kairouseki** só trava Fruta do Diabo; cortar ou molhar o círculo interrompe a transmutação.
 
-## Personagens — South Blue e Grand Line
+## Personagens — Mar do Sul e Grande Linha
 Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#210-fullmetal-alchemist-oficinas-da-troca-equivalente) (fora da região-base, só por boato ou evento raro):
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Elaine Ferraz | Civil (mecânica de próteses) | — | — | South Blue | Faz membros mecânicos; bate com chave inglesa em quem os quebra. |
-| Júlio Caldas | Especialista/Investigador | — | C | Grand Line | Oficial investigador que fala da filha o tempo todo. |
-| Elisa Marques | Combatente/Atirador | — | A | Grand Line | Atiradora de elite; guarda o segredo do Mustang. |
-| Pietro Vilela | Combatente/Lutador | Alquimia (est. 4) | A | South Blue | Alma presa numa armadura vazia: a exceção nascida do tabu. |
-| Natan Vilela | Inventor/Alquimista | Alquimia (est. 4) | A | South Blue | Alquimista jovem de braço mecânico que busca reparar um erro. |
-| Alcino Alencar | Combatente/Brutamontes | Alquimia (est. 4) | A | Grand Line | Alquimista de punhos e músculos; chora com facilidade. |
-| Sueli Pacheco | Cozinheiro/Combatente | Alquimia (est. 4) | S | South Blue | Dona de açougue e mestra severa dos irmãos Elric. |
-| Samir Haddad | Combatente/Lutador | Alquimia (est. 4, só destruir) | S | Grand Line | Sobrevivente de um massacre que caça alquimistas. |
-| Rui Breda | Capitão/Estrategista | Alquimia (est. 4, fogo) | S | Grand Line | Coronel de fogo com ambição de mudar o governo. |
-| Rocco Cordeiro | — (homúnculo) | Alquimia (est. 4, pele de carbono) | S | Grand Line | Homúnculo que quer tudo e cuida dos seus. |
+| Elaine Ferraz | Civil (mecânica de próteses) | — | — | Mar do Sul | Faz membros mecânicos; bate com chave inglesa em quem os quebra. |
+| Júlio Caldas | Especialista/Investigador | — | C | Grande Linha | Oficial investigador que fala da filha o tempo todo. |
+| Elisa Marques | Combatente/Atirador | — | A | Grande Linha | Atiradora de elite; guarda o segredo do Mustang. |
+| Pietro Vilela | Combatente/Lutador | Alquimia (est. 4) | A | Mar do Sul | Alma presa numa armadura vazia: a exceção nascida do tabu. |
+| Natan Vilela | Inventor/Alquimista | Alquimia (est. 4) | A | Mar do Sul | Alquimista jovem de braço mecânico que busca reparar um erro. |
+| Alcino Alencar | Combatente/Brutamontes | Alquimia (est. 4) | A | Grande Linha | Alquimista de punhos e músculos; chora com facilidade. |
+| Sueli Pacheco | Cozinheiro/Combatente | Alquimia (est. 4) | S | Mar do Sul | Dona de açougue e mestra severa dos irmãos Elric. |
+| Samir Haddad | Combatente/Lutador | Alquimia (est. 4, só destruir) | S | Grande Linha | Sobrevivente de um massacre que caça alquimistas. |
+| Rui Breda | Capitão/Estrategista | Alquimia (est. 4, fogo) | S | Grande Linha | Coronel de fogo com ambição de mudar o governo. |
+| Rocco Cordeiro | — (homúnculo) | Alquimia (est. 4, pele de carbono) | S | Grande Linha | Homúnculo que quer tudo e cuida dos seus. |
 
 ## Personagens — Novo Mundo
 Figuras de topo ligadas à alquimia e aos homúnculos no Novo Mundo:
@@ -102,7 +102,7 @@ Figuras de topo ligadas à alquimia e aos homúnculos no Novo Mundo:
 | Elias Dorneles | Especialista/Errante | Alquimia (est. 5) | SSS | Novo Mundo | Andarilho imortal; guarda séculos de culpa. |
 
 ## Síntese cultural, costumes e zonas — Oficinas da Troca
-Nos portos de ferro, tijolo escuro e vapor claro do West Blue e do North Blue, as Oficinas da Troca funcionam pelo som regular de pistões, giz raspando laje seca e engrenagens de latão girando sob relógio exato. Nenhuma oficina confunde promessa com resultado: para moldar um braço de metal ou fechar uma rachadura no cais, é preciso pesar antes o que entra no círculo e aceitar que nada sai do nada.
+Nos portos de ferro, tijolo escuro e vapor claro do Mar do Oeste e do Mar do Norte, as Oficinas da Troca funcionam pelo som regular de pistões, giz raspando laje seca e engrenagens de latão girando sob relógio exato. Nenhuma oficina confunde promessa com resultado: para moldar um braço de metal ou fechar uma rachadura no cais, é preciso pesar antes o que entra no círculo e aceitar que nada sai do nada.
 
 As roupas mostram profissão logo de relance: casacos militares azuis alinhados em Central, luvas de lona engraxada e aventais escuros de oficina em Rush Valley, mantos soltos de viagem nos grupos de Xing, casacos pesados forrados de pele em Briggs e panos claros leves contra o pó seco de Ishval. A comida é prática e farta: ensopado grosso de batata com carne, torta salgada de maçã, pão de trigo firme, chá preto doce e leite quente servido em caneca de esmalte.
 

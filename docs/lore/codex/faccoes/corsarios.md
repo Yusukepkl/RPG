@@ -4,7 +4,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 
 
 ## COR-FAC-frota-revolucionaria — Exército Revolucionário
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · poder econômico: A · poder militar: SS · coleção: CORSARIOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · poder econômico: A · poder militar: SS · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Derrubar nobres que sugam imposto de ilha pobre e devolver a chave do cais a quem trabalha.
 **Líder:** Leandro Fonseca (chefe de gabinete) e comando fora de vista
 **Territórios:** Esconderijos rotativos em ilhas pequenas e contatos nos Blues
@@ -13,7 +13,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Gente infiltrada em cargueiro mercante desvia farinha e pólvora semanas antes de cada levante.
 
 ## COR-FAC-marinha-qg-central — Quartel-General da Marinha
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · poder econômico: SSS · poder militar: SSS · coleção: CORSARIOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · poder econômico: SSS · poder militar: SSS · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Segurar a lei escrita nos quatro mares contra bandeira pirata e revolta armada.
 **Líder:** O almirante-mor e a cúpula da farda
 **Territórios:** Bases em todos os mares, a carceragem submersa e cidadelas centrais
@@ -22,7 +22,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Dentro da própria sala de guerra ninguém fecha acordo entre punir sem exceção ou poupar gente simples.
 
 ## COR-FAC-cipher-pol-sombra — Polícia Secreta, Ramo das Sombras
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · poder econômico: S · poder militar: SS · coleção: CORSARIOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · poder econômico: S · poder militar: SS · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Limpar rastros antes que o papel seque e manter os podres de Governo Mundial longe dos jornais de cais.
 **Líder:** Mesa fechada de despachantes que trocam de rosto e de nome a cada troca de maré
 **Territórios:** Galpões de fachada em portos de canal, ancoradouros de passagem e entrepostos de fronteira
@@ -31,7 +31,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Compram plantas de casco e somem com testemunhas de doca sem mandar sequer um bilhete à Marinha do lugar.
 
 ## COR-FAC-corsarios-do-governo — Corsários Licenciados do Governo
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · poder econômico: SS · poder militar: SS · coleção: CORSARIOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · poder econômico: SS · poder militar: SS · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Pagar dívida de paz com o selo na mão: afundar pirata miúdo e atender apito naval quando a conta aperta.
 **Líder:** Sete capitães soltos que só dividem a mesma tinta no papel
 **Territórios:** Ilhas apartadas blindadas por carta carimbada
@@ -49,7 +49,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Vivem com a luneta apontada uns para os outros; nenhum aceita ver o vizinho chegar primeiro à ponta do mapa.
 
 ## COR-FAC-guilda-dos-carpinteiros — Sociedade da Quilha Firme
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · poder econômico: S · poder militar: B · coleção: CORSARIOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · poder econômico: S · poder militar: B · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Bater cavilha reta, secar madeira sem pressa e entregar o casco mais firme da maré sem se curvar a despacho de corte.
 **Líder:** Junta de mestres de serra e calafeto das docas dos canais
 **Territórios:** Diques secos, serrarias e canais fundos de estaleiro
@@ -58,7 +58,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Guardam em caixas de chumbo sob a água salgada moldes de casco que nenhum tabelião deveria copiar.
 
 ## COR-FAC-liga-das-salinas-livres — Liga das Salinas Livres
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · poder econômico: C · poder militar: D · coleção: CORSARIOS_FACCOES`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · poder econômico: C · poder militar: D · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Trava o preço do sal grosso nos trapiches pequenos, confere peso de barrica com balança própria e garante que nenhum pescador entregue peixe fiado em safra ruim.
 **Líder:** Junta anual dos cinco tabuleiros de salga, com arbitragem de doca conduzida por Dário Valente
 **Territórios:** Ilha de Sal-Frio, Cabo da Baleia Velho e Enseada da Bruma Serena
@@ -67,7 +67,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Debaixo das tinas de sal seco dormem barris de fundo duplo com pistolas curtas e recibos de dívidas antigas perdoadas aos barqueiros que perderam casco na ressaca.
 
 ## COR-FAC-ronda-da-boia-firme — Ronda da Boia Firme
-`original: sim · mar: East Blue · cultura: Corsários (One Piece) · poder econômico: D · poder militar: C · coleção: CORSARIOS_FACCOES`
+`original: sim · mar: Mar do Leste · cultura: Corsários (One Piece) · poder econômico: D · poder militar: C · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Pescadores armados que acendem lanternas de recife em noites de cerração e escoltam barcaças de trigo quando a Marinha do porto demora a soltar âncora.
 **Líder:** Jonas Pólvora e três mestres de traineira revezados a cada lua nova
 **Territórios:** Baía dos Cascos Mortos, Pontal dos Pescadores Selvagem e Ilhote do Faroleiro Vibrante
@@ -76,7 +76,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Para pagar pólvora seca, breu e remos novos, a patrulha deixa passar uma chalupa de tecido contrabandeado por mês sem anotar o nome da vela no caderno.
 
 ## COR-FAC-confraria-do-lacre-molhado — Confraria do Lacre Molhado
-`original: sim · mar: West Blue · cultura: Corsários (One Piece) · poder econômico: B · poder militar: C · coleção: CORSARIOS_FACCOES`
+`original: sim · mar: Mar do Oeste · cultura: Corsários (One Piece) · poder econômico: B · poder militar: C · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Conselho portuário e cartório de frete que sela manifestos de porão, calcula indenização de carga perdida e resolve briga de estiva antes que vire pancadaria no cais.
 **Líder:** Almir Galdino, decano de três tabeliães navais eleitos pelos armadores do oeste
 **Territórios:** Porto de Cobre, Cais das Estrelas Bravo e Passagem do Vento Negra
@@ -85,7 +85,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Alguns tabeliães da própria mesa emitem seguros em dobro para cascos velhos demais para navegar, embolsando metade do prêmio quando o barco afunda na enseada certa.
 
 ## COR-FAC-casa-da-pensao-alta — Casa da Pensão Alta
-`original: sim · mar: West Blue · cultura: Corsários (One Piece) · poder econômico: C · poder militar: D · coleção: CORSARIOS_FACCOES`
+`original: sim · mar: Mar do Oeste · cultura: Corsários (One Piece) · poder econômico: C · poder militar: D · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Rede de hospedarias costeiras, lavanderias de lona e oficinas de remendo que serve de correio de confiança e bolsa de trabalho para tripulação sem navio.
 **Líder:** Marta Salina, apoiada por uma roda de cozinheiras e costureiras das docas velhas
 **Territórios:** Ilha da Âncora Partida, Vila do Crepúsculo Eterna e Refúgio da Névoa Sereno
@@ -94,7 +94,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Avisos de patrulha e bilhetes de fuga viajam costurados na bainha grossa dos lençóis limpos entregues ao convés na madrugada de partida.
 
 ## COR-FAC-pilotos-do-anel-frio — Pilotos do Anel Frio
-`original: sim · mar: North Blue · cultura: Corsários (One Piece) · poder econômico: B · poder militar: C · coleção: CORSARIOS_FACCOES`
+`original: sim · mar: Mar do Norte · cultura: Corsários (One Piece) · poder econômico: B · poder militar: C · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Irmandade de práticos de maré gelada, faroleiros e mergulhadores de casco que guiam cargueiros entre pedras submersas e cortam gelo novo preso em leme travado.
 **Líder:** Valdemar Vigia e o navegador de fiorde Caetano Gelo-Sal
 **Territórios:** Forte das Correntes Frias, Fiorde do Casco Quebrado e Canal das Gaivotas Bravo
@@ -103,7 +103,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Em noites sem luar, a irmandade desloca duas boias acesas por alguns braços para empurrar frotas de cobrança direto para bancos de cascalho rasos.
 
 ## COR-FAC-balsa-da-brasa-baixa — Balsa da Brasa Baixa
-`original: sim · mar: North Blue · cultura: Corsários (One Piece) · poder econômico: B · poder militar: B · coleção: CORSARIOS_FACCOES`
+`original: sim · mar: Mar do Norte · cultura: Corsários (One Piece) · poder econômico: B · poder militar: B · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Contrabandistas de carvão, minério cru e peças de caldeira que navegam em balsas chatas desmontáveis onde nenhum navio de quilha funda alcança.
 **Líder:** Henrique Borda-Chata, antigo maquinista expulso da fundição real por esconder sucata boa
 **Territórios:** Porto de Ferro Oculto, Monte dos Naufragados Solitário e Estreito da Cascata Selvagem
@@ -112,7 +112,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Fundem canhões descartados da própria Marinha sobre chapas flutuantes e revendem o metal recozido como lastro comum carimbado pelo porto oficial.
 
 ## COR-FAC-estaleiros-da-verga-torta — Estaleiros da Verga Torta
-`original: sim · mar: South Blue · cultura: Corsários (One Piece) · poder econômico: B · poder militar: C · coleção: CORSARIOS_FACCOES`
+`original: sim · mar: Mar do Sul · cultura: Corsários (One Piece) · poder econômico: B · poder militar: C · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Cooperativa de serrarias e carpinteiros de reparo ligeiro que erguem cascos leves de madeira curtida no sal, sem seguir os moldes caros exigidos pela corte.
 **Líder:** Irma Tábua, confirmada todo inverno pelos oficiais de plaina, serra e calafeto
 **Territórios:** Porto da Coroa Quebrada, Cidadela da Forja Salgada e Cais dos Golfinhos Velho
@@ -121,7 +121,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Mantêm uma quilha desmontável presa sob raízes de mangue, pronta para receber tábuas encaixadas e virar barco de fuga antes da próxima maré cheia.
 
 ## COR-FAC-galeoes-da-salmoura — Galeões da Salmoura
-`original: sim · mar: South Blue · cultura: Corsários (One Piece) · poder econômico: C · poder militar: B · coleção: CORSARIOS_FACCOES`
+`original: sim · mar: Mar do Sul · cultura: Corsários (One Piece) · poder econômico: C · poder militar: B · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Milícia de pescadores de alto-mar e baleeiros velhos que controlam óleo de lamparina, cabos de cânhamo grosso e resgate pago em temporal do sul.
 **Líder:** Nair Arpão-Grosso, capitã de popa respeitada por nunca largar bote virado para trás
 **Territórios:** Baía do Temporal Brava, Recife da Maré Feroz e Pontal das Gaivotas Alto
@@ -130,7 +130,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Guardam em rolo de couro a posição de três cascos naufragados cheios de cobre verde, abrindo apenas um a cada troca de geração para segurar o preço no mercado.
 
 ## COR-FAC-circulo-do-compasso-gasto — Círculo do Compasso Gasto
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · poder econômico: A · poder militar: C · coleção: CORSARIOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · poder econômico: A · poder militar: C · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Sociedade de cartógrafos, relojoeiros e copistas que aferem agulhas tortas, anotam mudanças de correnteza e corrigem almanaques velhos com tinta de lula e paciência.
 **Líder:** Heitor Bússola e Célia Tinta-Fina, que dividem o selo de cobre entre oficina e arquivo
 **Territórios:** Escarpa das Três Bibliotecas, Porto da Fumaça Branca e Cais do Coral Branco
@@ -139,7 +139,7 @@ Ordens, conselhos, guildas, exércitos e sociedades ligadas à tradição.
 [mestre] **Segredos:** Os mapas vendidos ao balcão apagam propositalmente duas enseadas de abrigo seguro, guardadas apenas para quem apresenta recado dobrado em papel azul de trapo.
 
 ## COR-FAC-camara-do-lastro-solto — Câmara do Lastro Solto
-`original: sim · mar: Grand Line · cultura: Corsários (One Piece) · poder econômico: S · poder militar: A · coleção: CORSARIOS_FACCOES`
+`original: sim · mar: Grande Linha · cultura: Corsários (One Piece) · poder econômico: S · poder militar: A · coleção: CORSARIOS_FACCOES`
 **Ideologia:** Bolsa clandestina de leilões, câmbio e penhora de carga apreendida, funcionando em trapiches desmontáveis que trocam de ilha sempre que uma fragata dobra o cabo.
 **Líder:** Renan Leilão, respondendo a sete credores que nunca escrevem o próprio sobrenome nas atas
 **Territórios:** Praia do Ouro Velho Luminosa, Enseada do Horizonte Negra e Baía do Fogo Morto Solitária

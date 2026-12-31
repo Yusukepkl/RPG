@@ -1,7 +1,7 @@
 # Códex de Poder: Serras da Respiração & Forja Solar (Respiração)
 
 ## Resumo
-- Cultura de serras vulcânicas no **South Blue** e na **Grand Line**, onde caçadores noturnos protegem vilas costeiras de criaturas da noite.
+- Cultura de serras vulcânicas no **Mar do Sul** e na **Grande Linha**, onde caçadores noturnos protegem vilas costeiras de criaturas da noite.
 - A **Respiração de Concentração Total** expande os pulmões ao máximo, acelera o sangue e aquece o corpo, elevando o humano ao limite físico.
 - Todos os **Estilos de Respiração** derivam da **Respiração do Sol** e se dividem em ramos principais (Água, Chama, Trovão, Pedra, Vento) e derivados.
 - A **Concentração Total Constante** mantém a técnica dia e noite, até dormindo, e permite retardar veneno e estancar sangramentos internos.
@@ -75,35 +75,35 @@ Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripu
 - **Contra Chakra, Mana, Nen e Ki:** disputa de velocidade, leitura e corte; o **Mundo Transparente** oferece vantagem enorme na leitura de golpes físicos.
 - **Outras anulações `[adaptação]`:** **Kairouseki**, **Anti-Magia** e **Selo Shinobi** não cortam a Respiração (que é fôlego corporal); veneno severo ou ferida nos pulmões derrubam a técnica.
 
-## Personagens — South Blue e Grand Line
+## Personagens — Mar do Sul e Grande Linha
 Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#27-demon-slayer-serras-da-respiração--forja-solar) (fora da região-base, só por boato ou evento raro):
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Geraldo Têmpera | Civil | — | — | South Blue | Ferreiro de lâminas solares; furioso com quem quebra espada. |
-| Rosa Serrano | — (demônio) | Energia Amaldiçoada (est. 2) | C | South Blue | Demônio que não come gente e protege o irmão. |
-| Aníbal Lajeado | Especialista/Professor | Respiração (est. 4, água) | B | South Blue (aposentado) | Mestre mascarado que treina órfãos numa montanha. |
-| Téo Serrano | Combatente/Espadachim | Respiração (est. 3, água e sol) | B | South Blue | Caçador gentil de olfato apurado; busca a cura da irmã. |
-| Filipe Corisco | Combatente/Espadachim | Respiração (est. 3, trovão) | B | South Blue | Medroso acordado, relâmpago dormindo. |
-| Guga Matagal | Combatente/Brutamontes | Respiração (est. 3, fera) | B | Grand Line | Criado por javalis; duas lâminas serrilhadas. |
-| Lívia Orvalho | Combatente/Espadachim | Respiração (est. 3, flor) | B | Grand Line | Decide tudo jogando moeda até aprender a escolher. |
-| Emília Malva | Médico/Boticário | Respiração (est. 4, inseto) | A | Grand Line | Fraca para cortar cabeças; mata com veneno. |
+| Geraldo Têmpera | Civil | — | — | Mar do Sul | Ferreiro de lâminas solares; furioso com quem quebra espada. |
+| Rosa Serrano | — (demônio) | Energia Amaldiçoada (est. 2) | C | Mar do Sul | Demônio que não come gente e protege o irmão. |
+| Aníbal Lajeado | Especialista/Professor | Respiração (est. 4, água) | B | Mar do Sul (aposentado) | Mestre mascarado que treina órfãos numa montanha. |
+| Téo Serrano | Combatente/Espadachim | Respiração (est. 3, água e sol) | B | Mar do Sul | Caçador gentil de olfato apurado; busca a cura da irmã. |
+| Filipe Corisco | Combatente/Espadachim | Respiração (est. 3, trovão) | B | Mar do Sul | Medroso acordado, relâmpago dormindo. |
+| Guga Matagal | Combatente/Brutamontes | Respiração (est. 3, fera) | B | Grande Linha | Criado por javalis; duas lâminas serrilhadas. |
+| Lívia Orvalho | Combatente/Espadachim | Respiração (est. 3, flor) | B | Grande Linha | Decide tudo jogando moeda até aprender a escolher. |
+| Emília Malva | Médico/Boticário | Respiração (est. 4, inseto) | A | Grande Linha | Fraca para cortar cabeças; mata com veneno. |
 
 ## Personagens — Pilares e Novo Mundo
-Pilares da Grand Line e figuras de topo do Novo Mundo:
+Pilares da Grande Linha e figuras de topo do Novo Mundo:
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Renato Remanso | Combatente/Espadachim | Respiração (est. 4, água) | S | Grand Line | Pilar calado que acha que não merece o posto. |
-| Gonçalo Lareira | Combatente/Espadachim | Respiração (est. 4, chama) | S | Grand Line | Pilar caloroso que protege todos a qualquer custo. |
-| Sandro Repique | Combatente/Espadachim | Respiração (est. 4, som) | S | Grand Line | Ex-shinobi espalhafatoso de lâminas duplas. |
-| Saulo Garoa | Combatente/Espadachim | Respiração (est. 4, névoa) | S | Grand Line | Prodígio que esquece tudo e luta como névoa. |
+| Renato Remanso | Combatente/Espadachim | Respiração (est. 4, água) | S | Grande Linha | Pilar calado que acha que não merece o posto. |
+| Gonçalo Lareira | Combatente/Espadachim | Respiração (est. 4, chama) | S | Grande Linha | Pilar caloroso que protege todos a qualquer custo. |
+| Sandro Repique | Combatente/Espadachim | Respiração (est. 4, som) | S | Grande Linha | Ex-shinobi espalhafatoso de lâminas duplas. |
+| Saulo Garoa | Combatente/Espadachim | Respiração (est. 4, névoa) | S | Grande Linha | Prodígio que esquece tudo e luta como névoa. |
 | Nestor Tarimba | — (demônio) | Energia Amaldiçoada (est. 5) | SS | Novo Mundo | Demônio lutador que despreza os fracos. |
 | Benedito Sino | Combatente/Brutamontes | Respiração (est. 5, pedra) | SS | Novo Mundo | Monge cego e gigante, o mais forte dos pilares. |
 | Virgílio Lacre | — (demônio) | Energia Amaldiçoada (est. 5) | SSS | Novo Mundo | Primeiro demônio; se esconde entre humanos e teme o sol. |
 
 ## Síntese cultural, costumes e zonas — Serras da Respiração
-Nos arquipélagos montanhosos do South Blue, da Grand Line e do Novo Mundo, o cheiro de glicínia seca na soleira da porta indica que a casa espera a madrugada em vigília. Os espadachins aprendem cedo que a espada não cria fogo nem água de verdade: ela transforma fôlego, postura e sangue quente em ritmo de corte exato para proteger vilas que dormem cedo demais.
+Nos arquipélagos montanhosos do Mar do Sul, da Grande Linha e do Novo Mundo, o cheiro de glicínia seca na soleira da porta indica que a casa espera a madrugada em vigília. Os espadachins aprendem cedo que a espada não cria fogo nem água de verdade: ela transforma fôlego, postura e sangue quente em ritmo de corte exato para proteger vilas que dormem cedo demais.
 
 No vestuário do dia a dia aparecem haoris xadrezes ou pintados com nuvens claras sobre uniformes escuros grossos, polainas amarradas até os joelhos, máscaras brancas simples nas oficinas de forja e cestas trançadas de carvão nas costas dos moradores de serra. À mesa chegam arroz com batata-doce quente, espetinhos de peixe com gengibre, sopas claras de rabanete branco, bolinhos doces de feijão e chá morno de pêssego seco.
 

@@ -279,7 +279,7 @@ for (const gl of lore.glossaryExt) entry('mundo/glossario.md', 'Glossário', `gl
 for (const gl of dbAll.glossary) entry('mundo/glossario.md', null, `gl-${slug(gl.term)}`, gl.term, render(gl), { fonte: 'jogo (base)' });
 dbAll.causalChains.forEach((c, i) => entry('mundo/cadeias-causais.md', 'Cadeias causais', `CAUSA-${i + 1}`, c.title.replace(/:$/, ''), render(c), { fonte: 'jogo (base)' }));
 file('mundo/economia.md', 'Economia de referência', [
-  '### Tabela de preços por mar', ...dbAll.economyTable.map(r => `- ${r.item}: East Blue ${r.eastBlue} · West Blue ${r.westBlue} · Grand Line ${r.grandLine} · Novo Mundo ${r.novoMundo}`),
+  '### Tabela de preços por mar', ...dbAll.economyTable.map(r => `- ${r.item}: Mar do Leste ${r.eastBlue} · Mar do Oeste ${r.westBlue} · Grande Linha ${r.grandLine} · Novo Mundo ${r.novoMundo}`),
   '### Regras', ...dbAll.economyRules.map(x => '- ' + x)
 ]);
 file('mundo/arcos-dramaticos.md', 'Arcos dramáticos', dbAll.dramaArcs.map(x => '- ' + x));

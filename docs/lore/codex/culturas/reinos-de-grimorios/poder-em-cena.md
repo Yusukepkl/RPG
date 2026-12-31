@@ -25,7 +25,7 @@ Em quem nunca treinou, a mana escapa em faíscas tortas, vento que vira páginas
 
 ## Veterano
 **Em cena:** Duas ou três formas se alternam sem engasgo — cura curta, armadilha no chão e ataque combinado com um aliado; runas brilhantes riscam o ar preparando feitiços que seguem o alvo.
-**Treino no dia a dia:** Campanhas reais em ilhas de mana densa na Grand Line, aprendendo a ler o fluxo natural do vento e da água ao redor do navio.
+**Treino no dia a dia:** Campanhas reais em ilhas de mana densa na Grande Linha, aprendendo a ler o fluxo natural do vento e da água ao redor do navio.
 
 ## Mestre
 **Em cena:** O feitiço traz elemento de verdade — fogo que queima madeira molhada, água que encharca o convés; o ar inteiro em volta obedece ao ritmo do usuário, ou uma camada escura de Anti-Magia cobre o braço e corta qualquer brilho mágico no contato.
@@ -33,7 +33,7 @@ Em quem nunca treinou, a mana escapa em faíscas tortas, vento que vira páginas
 
 ## Lendário
 **Em cena:** O espaço ao redor vira território inteiro do elemento do mago, virando a direção do vento no porto; na união plena de Anti-Magia, o metal negro apaga nuvens de feitiços num único arco silencioso.
-**Treino no dia a dia:** Anos de fronteira na Grand Line e no Novo Mundo; cada excesso cobra horas sem forças ou dores no corpo inteiro por vários dias.
+**Treino no dia a dia:** Anos de fronteira na Grande Linha e no Novo Mundo; cada excesso cobra horas sem forças ou dores no corpo inteiro por vários dias.
 
 ## Quando falha
 - **Mana seca:** o livro cai fechado no chão com baque seco e o mago despenca pálido, sem força nem para erguer o queixo.

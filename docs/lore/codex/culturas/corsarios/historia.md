@@ -36,7 +36,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 ## COR-HIS-04 — A Grande Caçada dos Bandos Rivais
 `cultura: Corsários (One Piece) · era: era-04 · coleção: CORSARIOS_HISTORIA`
 **Era:** era-04
-**Resumo:** Antes dos quatro imperadores atuais, tripulações lendárias cruzaram a Grand Line e transformaram o Novo Mundo em tabuleiro aberto de disputa.
+**Resumo:** Antes dos quatro imperadores atuais, tripulações lendárias cruzaram a Grande Linha e transformaram o Novo Mundo em tabuleiro aberto de disputa.
 **Guerras e viradas:** Grandes choques em ilhas neutras destruíram guarnições inteiras e consagraram a fama de capitães capazes de dominar Haki do Conquistador.
 **Quedas e cicatrizes:** A queda do antigo bando dominante desmembrou rotas inteiras e espalhou veteranos perigosos por quatro mares.
 **Figuras marcantes:** Velhos heróis da Marinha, navegadores veteranos aposentados em arquipélagos de resina e futuros senhores do Novo Mundo.
@@ -49,7 +49,7 @@ Da origem antiga até os tempos atuais, alinhada às eras do oceano sem anos num
 **Resumo:** A execução pública do maior capitão conhecido abriu uma corrida sem precedentes rumo ao oceano inteiro, enchendo os mares de bandeiras novas.
 **Guerras e viradas:** A Marinha reforçou bases nos Blues e oficializou o equilíbrio entre QG, sete corsários do governo e quatro imperadores no topo.
 **Quedas e cicatrizes:** Vilas pequenas sofreram saques de estreantes desesperados por fama rápida e cobranças cada vez mais pesadas de tributo.
-**Figuras marcantes:** A geração dos grandes imperadores, os oficiais da nova Marinha e os primeiros jovens a deixar as vilas calmas do East Blue.
+**Figuras marcantes:** A geração dos grandes imperadores, os oficiais da nova Marinha e os primeiros jovens a deixar as vilas calmas do Mar do Leste.
 **Legado hoje:** A corrida pelo horizonte aberto, a força do jornal diário e o aumento dramático das recompensas de papel.
 **Fonte:** onepiece.fandom.com/wiki/Great_Age_of_Pirates
 

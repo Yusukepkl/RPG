@@ -8,7 +8,7 @@
 [mestre] **Escolha B 4:** O bando rema a noite inteira. Na última viagem, uma senhora entrega uma lanterna sem nome, para o bando.
 [mestre] **Escolha C 1:** Ficar do lado do estaleiro por um conserto de graça
 [mestre] **Escolha C 4:** Os baldes apagam as lanternas. O casco fica bom. A estalagem está cheia, todas estão.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":24,"id":"EVC-025","culture":4,"scope":"local","title":"Lanternas na escada","regions":["East Blue"],"figures":[],"t":{"sinal":"§Sinal","a":["Abrir caminho até a água","Escada molhada e bastão","ferida","§Escolha A 4",2,["paz"]],"b":["§Escolha B 1","São muitas viagens","dia","§Escolha B 4",1],"c":["§Escolha C 1","A vila toda está olhando","nome","§Escolha C 4",-2]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":24,"id":"EVC-025","culture":4,"scope":"local","title":"Lanternas na escada","regions":["Mar do Leste"],"figures":[],"t":{"sinal":"§Sinal","a":["Abrir caminho até a água","Escada molhada e bastão","ferida","§Escolha A 4",2,["paz"]],"b":["§Escolha B 1","São muitas viagens","dia","§Escolha B 4",1],"c":["§Escolha C 1","A vila toda está olhando","nome","§Escolha C 4",-2]}} -->
 
 ## EVC-026 — A última barra do pai
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: CULTURE_EVENTS`
@@ -17,7 +17,7 @@
 [mestre] **Escolha A 4:** Odeiam até a hora do almoço. À tarde, os dois martelos batem no mesmo ritmo, e o cais percebe.
 [mestre] **Escolha B 4:** O bando compra a barra barato. Os irmãos ficam cada um numa ponta da oficina, sem o que bater.
 [mestre] **Escolha C 4:** Ninguém fala. Pelo fim do dia, um passa a tenaz ao outro sem olhar, e basta.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":25,"id":"EVC-026","culture":4,"scope":"local","title":"A última barra do pai","regions":["North Blue"],"figures":[],"t":{"sinal":"§Sinal","a":["§Escolha A 1","Os dois vão odiar no começo","moedas","§Escolha A 4",2,["paz"]],"b":["Pôr mais lenha: quem paga mais leva","Bigorna também voa","","§Escolha B 4",-2,["paga"]],"c":["Trabalhar o fole até eles se entenderem","O calor não descansa","dia","§Escolha C 4",1]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":25,"id":"EVC-026","culture":4,"scope":"local","title":"A última barra do pai","regions":["Mar do Norte"],"figures":[],"t":{"sinal":"§Sinal","a":["§Escolha A 1","Os dois vão odiar no começo","moedas","§Escolha A 4",2,["paz"]],"b":["Pôr mais lenha: quem paga mais leva","Bigorna também voa","","§Escolha B 4",-2,["paga"]],"c":["Trabalhar o fole até eles se entenderem","O calor não descansa","dia","§Escolha C 4",1]}} -->
 
 ## EVC-027 — Aposta no pátio da geada
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: CULTURE_EVENTS`
@@ -25,7 +25,7 @@
 [mestre] **Escolha A 4:** {1} ri, agradece e convida o capitão para o lugar do quarto. Dói. Foi bom.
 [mestre] **Escolha B 4:** Dinheiro fácil, até que {1} lamba o corte, sorria e fique melhor.
 [mestre] **Escolha C 4:** Os bastões voltam a ser de pau. O apostador perde tudo sem entender, e o bando não explica.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":26,"id":"EVC-027","culture":4,"scope":"local","title":"Aposta no pátio da geada","regions":["Grand Line"],"figures":["CAN-IKKAKU-MADARAME"],"t":{"sinal":"§Sinal","a":["Avisar que trocaram os bastões por aço","Ele vai querer brincar com o mensageiro","ferida","§Escolha A 4",2],"b":["Apostar com quem sabe do truque","O careca gosta de surpresa","","§Escolha B 4",-2,["paga"]],"c":["Destrocar as armas sem ninguém ver","O corredor é escuro e tem guarda","ferida","§Escolha C 4",1]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":26,"id":"EVC-027","culture":4,"scope":"local","title":"Aposta no pátio da geada","regions":["Grande Linha"],"figures":["CAN-IKKAKU-MADARAME"],"t":{"sinal":"§Sinal","a":["Avisar que trocaram os bastões por aço","Ele vai querer brincar com o mensageiro","ferida","§Escolha A 4",2],"b":["Apostar com quem sabe do truque","O careca gosta de surpresa","","§Escolha B 4",-2,["paga"]],"c":["Destrocar as armas sem ninguém ver","O corredor é escuro e tem guarda","ferida","§Escolha C 4",1]}} -->
 
 ## EVC-028 — O sino da fenda
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: CULTURE_EVENTS`
@@ -50,24 +50,24 @@
 [mestre] **Escolha A 4:** Os caçadores juram que ouviram alguém rir. Quando vão embora, tem um peixe a menos na cozinha, e um bilhete.
 [mestre] **Escolha B 4:** Dura menos que um espirro. {1}, de pé no corrimão e já sem forma de gato, conta os quatro dormindo e o capitão sentado.
 [mestre] **Escolha C 4:** {1} salta na primeira boia. Na gávea ficou o cobertor dobrado.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":29,"id":"EVC-030","culture":4,"scope":"raro","title":"O gato da gávea","regions":["South Blue"],"figures":["CAN-YORUICHI-SHIHOIN"],"t":{"sinal":"§Sinal","a":["Dizer que a bordo não tem gato","O gato está bocejando alto","nome","§Escolha A 4",2],"b":["Entregar o gato","O gato discorda","ferida","§Escolha B 4",-2],"c":["Zarpar com gato e tudo","Faltou encher a água","comida","§Escolha C 4",1]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":29,"id":"EVC-030","culture":4,"scope":"raro","title":"O gato da gávea","regions":["Mar do Sul"],"figures":["CAN-YORUICHI-SHIHOIN"],"t":{"sinal":"§Sinal","a":["Dizer que a bordo não tem gato","O gato está bocejando alto","nome","§Escolha A 4",2],"b":["Entregar o gato","O gato discorda","ferida","§Escolha B 4",-2],"c":["Zarpar com gato e tudo","Faltou encher a água","comida","§Escolha C 4",1]}} -->
 
 ## EVC-081 — Maré das Lanternas Brancas
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: CULTURE_EVENTS`
 [mestre] **Sinal:** Lanternas brancas descem com a maré até o farol, sem pressa, como gente saindo de uma visita. {1} toca uma sineta para cada uma. Na mesa ao lado sobram papel e nomes, e falta bambu.
 [mestre] **Escolha A 4:** O último nome vai para a água já de madrugada. {1} dá ao bando um chá que esperou por eles.
 [mestre] **Escolha B 4:** O capitão escreve um nome e não mostra a ninguém. Ninguém pergunta.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":80,"id":"EVC-081","culture":4,"scope":"festa","title":"Maré das Lanternas Brancas","regions":["East Blue"],"figures":["PESSOA-SHINJI-MATSUDA"],"t":{"sinal":"§Sinal","a":["Buscar bambu na mata","A mata fica longe do cais","dia","§Escolha A 4",1],"b":["Soltar uma lanterna","Não se pesca lanterna acesa","","§Escolha B 4",1,["alegria"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":80,"id":"EVC-081","culture":4,"scope":"festa","title":"Maré das Lanternas Brancas","regions":["Mar do Leste"],"figures":["PESSOA-SHINJI-MATSUDA"],"t":{"sinal":"§Sinal","a":["Buscar bambu na mata","A mata fica longe do cais","dia","§Escolha A 4",1],"b":["Soltar uma lanterna","Não se pesca lanterna acesa","","§Escolha B 4",1,["alegria"]]}} -->
 
 ## EVC-082 — Dia do Aço Limpo
 `cultura: Dojôs da Lâmina Espiritual (Bleach) · coleção: CULTURE_EVENTS`
 [mestre] **Sinal:** Mesas na rua, e em cada uma alguém limpa uma lâmina: espada, faca de peixe, tesoura de avó. {1} enrola um punho de seda e para no meio. Acabou o índigo.
 [mestre] **Escolha A 4:** {1} termina o punho, vira o rosto e finge que foi o vento.
 [mestre] **Escolha B 4:** Ao lado, um velho limpa uma espada sem fio. Diz que é a melhor que já teve.
-<!-- dados: {"_col":"CULTURE_EVENTS","_ord":81,"id":"EVC-082","culture":4,"scope":"festa","title":"Dia do Aço Limpo","regions":["North Blue"],"figures":["PESSOA-CHIYO-AOKI"],"t":{"sinal":"§Sinal","a":["Achar índigo com os barqueiros","Barqueiro sabe quando se precisa","moedas","§Escolha A 4",1],"b":["Sentar e limpar as armas do bando","Ponta de lâmina nunca para o vizinho","","§Escolha B 4",1,["alegria"]]}} -->
+<!-- dados: {"_col":"CULTURE_EVENTS","_ord":81,"id":"EVC-082","culture":4,"scope":"festa","title":"Dia do Aço Limpo","regions":["Mar do Norte"],"figures":["PESSOA-CHIYO-AOKI"],"t":{"sinal":"§Sinal","a":["Achar índigo com os barqueiros","Barqueiro sabe quando se precisa","moedas","§Escolha A 4",1],"b":["Sentar e limpar as armas do bando","Ponta de lâmina nunca para o vizinho","","§Escolha B 4",1,["alegria"]]}} -->
 
 ## DOJ-EV-01 — Chá Verde no Pátio da Enfermaria
-`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grand Line · tipo: encontro · figuras: DOJ-CAN-retsu-unohana · coleção: DOJOS_EVENTOS`
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grande Linha · tipo: encontro · figuras: DOJ-CAN-retsu-unohana · coleção: DOJOS_EVENTOS`
 [mestre] **Sinal:** O cheiro leve de erva fresca cobre a varanda de {ilha} enquanto {1} convida viajantes cansados a sentar.
 [mestre] **Escolha A 1:** Aceitar uma xícara e agradecer com calma sincera
 [mestre] **Escolha A 4:** O descanso breve alivia o cansaço e rende boas recomendações.
@@ -77,7 +77,7 @@
 [mestre] **Escolha C 4:** O sorriso gentil não muda, mas o frio repentino no ar encerra a graça.
 
 ## DOJ-EV-02 — Chapéu Caído na Taverna
-`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grand Line · tipo: encontro · figuras: DOJ-CAN-shunsui-kyoraku · coleção: DOJOS_EVENTOS`
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grande Linha · tipo: encontro · figuras: DOJ-CAN-shunsui-kyoraku · coleção: DOJOS_EVENTOS`
 [mestre] **Sinal:** Num banco simples de madeira em {ilha}, {1} gira o copo observando o movimento da doca com preguiça aparente.
 [mestre] **Escolha A 1:** Pagar um bule simples sem fazer pergunta apressada
 [mestre] **Escolha A 4:** A conversa solta traz um aviso valioso sobre tempestade adiante.
@@ -87,7 +87,7 @@
 [mestre] **Escolha C 4:** O sorriso sonolento recusa a briga com elegância desconcertante.
 
 ## DOJ-EV-03 — Faixa Branca no Vento Frio
-`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: North Blue · tipo: encontro · figuras: DOJ-ORG-14 · coleção: DOJOS_EVENTOS`
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Mar do Norte · tipo: encontro · figuras: DOJ-ORG-14 · coleção: DOJOS_EVENTOS`
 [mestre] **Sinal:** Perto do cais gelado de {ilha}, {1} recolhe fardos de pano branco antes da rajada molhar tudo.
 [mestre] **Escolha A 1:** Segurar as pontas enquanto o nó é refeito firme
 [mestre] **Escolha A 4:** A ajuda prática rende boa conversa sobre as rotas do norte.
@@ -97,7 +97,7 @@
 [mestre] **Escolha C 4:** Parte da lona voa para o mar deixando má impressão no píer.
 
 ## DOJ-EV-04 — Cão Branco na Escada
-`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: East Blue · tipo: encontro · figuras: DOJ-ORG-03 · coleção: DOJOS_EVENTOS`
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Mar do Leste · tipo: encontro · figuras: DOJ-ORG-03 · coleção: DOJOS_EVENTOS`
 [mestre] **Sinal:** Na entrada silenciosa do pátio em {ilha}, {1} segura um cão atento que fareja a mochila de viagem.
 [mestre] **Escolha A 1:** Baixar as armas devagar e mostrar as palmas abertas
 [mestre] **Escolha A 4:** O animal abana o rabo manso abrindo caminho tranquilo.
@@ -117,7 +117,7 @@
 [mestre] **Escolha C 4:** A neblina de pó desorienta a volta e gasta água demais.
 
 ## DOJ-EV-06 — Calmaria Densa na Garganta
-`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grand Line · tipo: zona_perigosa · figuras: DOJ-ORG-19 · coleção: DOJOS_EVENTOS`
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grande Linha · tipo: zona_perigosa · figuras: DOJ-ORG-19 · coleção: DOJOS_EVENTOS`
 [mestre] **Sinal:** A bússola para reta e a neblina fecha tudo em {ilha}, enquanto {1} baixa a voz pedindo silêncio no convés.
 [mestre] **Escolha A 1:** Desligar lanternas fortes e remar bem devagar
 [mestre] **Escolha A 4:** A passagem tensa sai ilesa deixando as sombras para trás.
@@ -137,7 +137,7 @@
 [mestre] **Escolha C 4:** O calor seco queima a palma deixando tremor por horas.
 
 ## DOJ-EV-08 — Sorriso Suspeito no Mercado
-`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: East Blue · tipo: encontro · figuras: DOJ-CAN-gin-ichimaru · coleção: DOJOS_EVENTOS`
+`cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Mar do Leste · tipo: encontro · figuras: DOJ-CAN-gin-ichimaru · coleção: DOJOS_EVENTOS`
 [mestre] **Sinal:** Encostado na barraca de doces em {ilha}, {1} observa as compras com sorriso fino que nunca alcança os olhos.
 [mestre] **Escolha A 1:** Responder curto sem revelar para onde o barco vai
 [mestre] **Escolha A 4:** A cautela ganha um aceno divertido e nenhum problema.
@@ -147,7 +147,7 @@
 [mestre] **Escolha C 4:** O sorriso aumenta um fio prometendo dor de cabeça adiante.
 
 ## DOJ-EV-09 — Bambu Rasgado na Véspera das Lanternas
-`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · região: East Blue · tipo: festa · figuras: DOJ-ORG-02 · coleção: DOJOS_EVENTOS`
+`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Mar do Leste · tipo: festa · figuras: DOJ-ORG-02 · coleção: DOJOS_EVENTOS`
 [mestre] **Sinal:** O vento de través vira as bancas de papel em {ilha}, e {1} segura um feixe de bambu rachado com a cara fechada. As barqueiras já acendem o piche dos caldeirões enquanto a maré começa a subir.
 [mestre] **Escolha A 1:** Amarrar as varas novas com cordame sobressalente do barco
 [mestre] **Escolha A 4:** As armações aguentam a rajada até a noite, mas a tripulação gasta o rolo bom de corda e perde a maré da saída.
@@ -157,7 +157,7 @@
 [mestre] **Escolha C 4:** Metade das lanternas afunda perto da pedra; a vila agradece o braço firme, mas as viúvas saem caladas.
 
 ## DOJ-EV-10 — Martelo Fora de Hora no Galpão Frio
-`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · região: North Blue · tipo: encontro · figuras: DOJ-ORG-12 · coleção: DOJOS_EVENTOS`
+`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Mar do Norte · tipo: encontro · figuras: DOJ-ORG-12 · coleção: DOJOS_EVENTOS`
 [mestre] **Sinal:** O frio gruda nos dedos em {ilha}, mas o fole da oficina não para depois do toque de recolher; {1} bate um aço teimoso sobre a bigorna enquanto olha para o beco. Uma patrulha do cais ronda a ladeira contando lanternas acesas.
 [mestre] **Escolha A 1:** Apagar a tocha da porta e puxar a lona para abafar o clarão
 [mestre] **Escolha A 4:** A ronda passa direto pela esquina; {1} solta um grunhido curto de respeito e oferece têmpera de graça para uma lâmina gasta.
@@ -167,7 +167,7 @@
 [mestre] **Escolha C 4:** A forja fecha às pressas para despistar os fiscais, e {1} manda o bando embora de mãos vazias e orelha quente.
 
 ## DOJ-EV-11 — Frascos Trocados na Enxurrada
-`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grand Line · tipo: crise · figuras: DOJ-ORG-10 · coleção: DOJOS_EVENTOS`
+`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grande Linha · tipo: crise · figuras: DOJ-ORG-10 · coleção: DOJOS_EVENTOS`
 [mestre] **Sinal:** A chuva grossa inunda o degrau baixo de {ilha} e arrasta caixas de remédio até a valeta; {1} ergue uma lanterna baixa tentando separar rótulos borrados. Atrás da grade, dois recrutas tossindo pesado esperam o caldo quente.
 [mestre] **Escolha A 1:** Cheirar e apartar cada frasco junto ao braseiro antes que a lama cubra
 [mestre] **Escolha A 4:** As doses certas salvam a noite da enfermaria, embora o bando volte encharcado e com o turno inteiro queimado.
@@ -177,7 +177,7 @@
 [mestre] **Escolha C 4:** Um unguento de ardência cai em ferida aberta lá dentro; a gritaria acorda a guarda da doca e fecha o abrigo ao bando.
 
 ## DOJ-EV-12 — Bainha Solta no Banco de Névoa
-`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grand Line · tipo: zona_perigosa · figuras: DOJ-ORG-18 · coleção: DOJOS_EVENTOS`
+`original: sim · cultura: Dojôs da Lâmina Espiritual (Bleach) · região: Grande Linha · tipo: zona_perigosa · figuras: DOJ-ORG-18 · coleção: DOJOS_EVENTOS`
 [mestre] **Sinal:** A água bate em metal afundado perto do trapiche de {ilha}, e {1} avisa com um gesto seco que a neblina esconde lâminas antigas sem dono. Um vento pesado abafa a chama das velas e puxa o ar do peito.
 [mestre] **Escolha A 1:** Puxar a âncora devagar e guiar o leme pelas estacas de pedra
 [mestre] **Escolha A 4:** O casco raspa leve numa trave morta e sai inteiro, mas a manobra lenta atrasa a travessia e cansa os remadores.

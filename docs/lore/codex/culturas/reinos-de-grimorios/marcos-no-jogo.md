@@ -1,7 +1,7 @@
 # Marcos no jogo: Reinos de Grimórios (Black Clover)
 
 ## MARCO-3-1 — Barcos sem licença
-`cultura: Reinos de Grimórios (Black Clover) · região: West Blue · coleção: CULTURE_MILESTONES`
+`cultura: Reinos de Grimórios (Black Clover) · região: Mar do Oeste · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Em {ilha}, quem nasceu sem magia agora paga licença para ter barco. Estão escondendo canoa até em igreja.
 [mestre] **Sinal:** Um fiscal prega um selo de cera em cada casco sem brasão. {1} arranca um selo com o polegar quente e pergunta quanto custa o próximo. {2} já está abrindo uma saída nos fundos, por via das dúvidas.
 [mestre] **Fim padrão 1:** A cobrança dos barcos de {ilha} para por trinta dias, depois que {1} derrete o carimbo do fiscal. Parte dos pescadores não espera e zarpa sem volta.
@@ -12,14 +12,14 @@
 [mestre] **Atrapalhar 4:** O fiscal paga por canoa. Uma delas ainda tem brinquedo dentro.
 [mestre] **Lucrar 3:** Sai mais corda que peixe. O fiscal compra um rolo e não pergunta nada, o que é pior.
 [mestre] **Assistir 2:** {1} perde a discussão nos argumentos e ganha no volume.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":12,"key":"3-1","culture":3,"n":1,"title":"Barcos sem licença","region":"West Blue","figures":["CAN-MAGNA-SWING","CAN-FINRAL-ROULACASE"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["heat:fac-bc:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-bc:2"]],"pior":["§Fim pior 1",["shock:levante:5","heat:fac-mar:1"]],"ajudar":["§Ajudar 1","O fiscal sabe contar bote","dia","§Ajudar 4"],"atrapalhar":["Mostrar ao fiscal onde estão as canoas","Todo pescador tem primo","nome","§Atrapalhar 4","paga"],"lucrar":["Vender remo e corda sem nota","O carimbo falso está torto","§Lucrar 3"],"assistir":["Sentar no trapiche e ouvir a discussão","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":12,"key":"3-1","culture":3,"n":1,"title":"Barcos sem licença","region":"Mar do Oeste","figures":["CAN-MAGNA-SWING","CAN-FINRAL-ROULACASE"],"t":{"boato":"§Boato","sinal":"§Sinal","padrao":["§Fim padrão 1",["heat:fac-bc:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-bc:2"]],"pior":["§Fim pior 1",["shock:levante:5","heat:fac-mar:1"]],"ajudar":["§Ajudar 1","O fiscal sabe contar bote","dia","§Ajudar 4"],"atrapalhar":["Mostrar ao fiscal onde estão as canoas","Todo pescador tem primo","nome","§Atrapalhar 4","paga"],"lucrar":["Vender remo e corda sem nota","O carimbo falso está torto","§Lucrar 3"],"assistir":["Sentar no trapiche e ouvir a discussão","§Assistir 2"]}} -->
 
 ## MARCO-3-2 — A biblioteca que afundou
-`cultura: Reinos de Grimórios (Black Clover) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Reinos de Grimórios (Black Clover) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** A maré secou um recife perto de {ilha} e mostrou uma porta. Atrás da porta tem livro, e a maré volta.
 [mestre] **Sinal:** Uma escada de mármore sai do meio do coral. {4} passa os livros de mão em mão e chora um pouco a cada estante perdida. {1} segura a água do lado de fora, e os braços já tremem.
-[mestre] **Se o anterior mudou 1:** Os pescadores de canoa do West Blue vieram ajudar no transporte.
-[mestre] **Se o anterior mudou 2:** Os pescadores do West Blue não têm mais barco para mandar.
+[mestre] **Se o anterior mudou 1:** Os pescadores de canoa do Mar do Oeste vieram ajudar no transporte.
+[mestre] **Se o anterior mudou 2:** Os pescadores do Mar do Oeste não têm mais barco para mandar.
 [mestre] **Fim padrão 1:** {1} segura o mar de {ilha} até os joelhos dobrarem. Metade dos livros sai, metade fica. {2} volta três vezes para buscar gente, e {3} vai atrás dele na terceira.
 [mestre] **Fim melhor 1:** Todos os livros de {ilha} chegam secos à praia. {4} monta uma sala de leitura debaixo de uma vela de navio, aberta a qualquer um.
 [mestre] **Fim pior 1:** Alguém fecha a porta por dentro para ficar com os livros. A água entra em {ilha} de uma vez, e o recife não aparece mais.
@@ -29,10 +29,10 @@
 [mestre] **Lucrar 1:** Guardar para si os livros de capa mais cara
 [mestre] **Lucrar 3:** Três volumes com fecho de prata. Um deles vira a página sozinho quando ninguém olha.
 [mestre] **Assistir 2:** A sétima onda passa do degrau. A escada tem doze.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":13,"key":"3-2","culture":3,"n":2,"title":"A biblioteca que afundou","region":"Grand Line","figures":["CAN-NOELLE-SILVA","CAN-ASTA","CAN-YUNO","NPC-007"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["people:fac-bc:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-bc:3"]],"pior":["§Fim pior 1",["shock:ataque:4","ferido:CAN-NOELLE-SILVA"]],"ajudar":["§Ajudar 1","A água está na cintura e subindo","dia","§Ajudar 4"],"atrapalhar":["Avisar o reino rival da hora da maré","Eles não vêm para ler","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Livro caro pesa","§Lucrar 3"],"assistir":["Contar as ondas da pedra mais alta","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":13,"key":"3-2","culture":3,"n":2,"title":"A biblioteca que afundou","region":"Grande Linha","figures":["CAN-NOELLE-SILVA","CAN-ASTA","CAN-YUNO","NPC-007"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["people:fac-bc:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-bc:3"]],"pior":["§Fim pior 1",["shock:ataque:4","ferido:CAN-NOELLE-SILVA"]],"ajudar":["§Ajudar 1","A água está na cintura e subindo","dia","§Ajudar 4"],"atrapalhar":["Avisar o reino rival da hora da maré","Eles não vêm para ler","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Livro caro pesa","§Lucrar 3"],"assistir":["Contar as ondas da pedra mais alta","§Assistir 2"]}} -->
 
 ## MARCO-3-3 — O réu de capa em branco
-`cultura: Reinos de Grimórios (Black Clover) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Reinos de Grimórios (Black Clover) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Casas nobres querem fechar as bibliotecas de {ilha}. Botaram um livro no banco dos réus.
 [mestre] **Sinal:** No meio da praça, um livro sem uma palavra ocupa a cadeira do acusado. {2} dorme na primeira fila de cigarro aceso. Um velho simpático pede pipoca, e só o bando repara que é {1}.
 [mestre] **Se o anterior mudou 1:** Os livros salvos do recife enchem a praça como testemunha.
@@ -46,10 +46,10 @@
 [mestre] **Lucrar 1:** Tirar livro raro da ilha a preço de fuga
 [mestre] **Lucrar 3:** O frete é bom. A dona do último baú pede recibo, endereço e a palavra do capitão.
 [mestre] **Assistir 2:** Ninguém entende a lei. Todo mundo entende o livro.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":14,"key":"3-3","culture":3,"n":3,"title":"O réu de capa em branco","region":"Grand Line","figures":["CAN-JULIUS-NOVACHRONO","CAN-YAMI-SUKEHIRO","CAN-ASTA","NPC-007"],"t":{"at":"GL-401","boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-bc:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-bc:3"]],"pior":["§Fim pior 1",["shock:levante:6","people:fac-bc:-3","heat:fac-gov-cp:1"]],"ajudar":["§Ajudar 1","Gente de terno também procura","dia","§Ajudar 4"],"atrapalhar":["Jurar que viu o livro enfeitiçar alguém","Juramento falso tem testemunha","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Dono de livro sabe o que emprestou","§Lucrar 3"],"assistir":["Assistir da ponte, com o resto da ilha","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":14,"key":"3-3","culture":3,"n":3,"title":"O réu de capa em branco","region":"Grande Linha","figures":["CAN-JULIUS-NOVACHRONO","CAN-YAMI-SUKEHIRO","CAN-ASTA","NPC-007"],"t":{"at":"GL-401","boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-bc:1"]],"melhor":["§Fim melhor 1",["paz","people:fac-bc:3"]],"pior":["§Fim pior 1",["shock:levante:6","people:fac-bc:-3","heat:fac-gov-cp:1"]],"ajudar":["§Ajudar 1","Gente de terno também procura","dia","§Ajudar 4"],"atrapalhar":["Jurar que viu o livro enfeitiçar alguém","Juramento falso tem testemunha","nome","§Atrapalhar 4","paga"],"lucrar":["§Lucrar 1","Dono de livro sabe o que emprestou","§Lucrar 3"],"assistir":["Assistir da ponte, com o resto da ilha","§Assistir 2"]}} -->
 
 ## MARCO-3-4 — O canal da cratera
-`cultura: Reinos de Grimórios (Black Clover) · região: Grand Line · coleção: CULTURE_MILESTONES`
+`cultura: Reinos de Grimórios (Black Clover) · região: Grande Linha · coleção: CULTURE_MILESTONES`
 [mestre] **Boato:** Cinza roxa caiu nos pomares de {ilha}. Os bichos estão descendo para a praia e não querem subir.
 [mestre] **Sinal:** A montanha ronca roxo. {1} cava um canal com as próprias mãos em chamas, da cratera até o mar, e xinga cada pedra pelo nome. No sopé, {2} serve sopa para o pomar inteiro.
 [mestre] **Se o anterior mudou 1:** As casas nobres mandaram carroças, por vergonha.
@@ -61,7 +61,7 @@
 [mestre] **Atrapalhar 4:** A pedra some no bolso, e a mão dorme até o ombro. {3} pergunta, de costas, o que tem ali.
 [mestre] **Lucrar 3:** O metal sai em lágrimas pretas. O bando troca três pares de bota.
 [mestre] **Assistir 2:** De noite, o canal parece uma cicatriz acesa.
-<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":15,"key":"3-4","culture":3,"n":4,"title":"O canal da cratera","region":"Grand Line","figures":["CAN-MEREOLEONA-VERMILLION","CAN-CHARMY-PAPPITSON","CAN-YAMI-SUKEHIRO"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-bc:1","ferido:CAN-MEREOLEONA-VERMILLION"]],"melhor":["§Fim melhor 1",["paz","people:fac-bc:3"]],"pior":["§Fim pior 1",["shock:ataque:8","people:fac-bc:-2"]],"ajudar":["Pegar uma pá e cavar ao lado da leoa","O chão queima através da bota","ferida","§Ajudar 4"],"atrapalhar":["Encher os bolsos de pedra roxa","A pedra está quente e sussurra","nome","§Atrapalhar 4"],"lucrar":["Raspar o metal que escorre na beira","Beira de cratera não avisa","§Lucrar 3"],"assistir":["Ficar no mar, fora da cinza","§Assistir 2"]}} -->
+<!-- dados: {"_col":"CULTURE_MILESTONES","_ord":15,"key":"3-4","culture":3,"n":4,"title":"O canal da cratera","region":"Grande Linha","figures":["CAN-MEREOLEONA-VERMILLION","CAN-CHARMY-PAPPITSON","CAN-YAMI-SUKEHIRO"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["§Se o anterior mudou 1","§Se o anterior mudou 2"],"padrao":["§Fim padrão 1",["heat:fac-bc:1","ferido:CAN-MEREOLEONA-VERMILLION"]],"melhor":["§Fim melhor 1",["paz","people:fac-bc:3"]],"pior":["§Fim pior 1",["shock:ataque:8","people:fac-bc:-2"]],"ajudar":["Pegar uma pá e cavar ao lado da leoa","O chão queima através da bota","ferida","§Ajudar 4"],"atrapalhar":["Encher os bolsos de pedra roxa","A pedra está quente e sussurra","nome","§Atrapalhar 4"],"lucrar":["Raspar o metal que escorre na beira","Beira de cratera não avisa","§Lucrar 3"],"assistir":["Ficar no mar, fora da cinza","§Assistir 2"]}} -->
 
 ## MARCO-3-5 — A torre que não responde
 `cultura: Reinos de Grimórios (Black Clover) · região: Portal do Inferno · coleção: CULTURE_MILESTONES`
@@ -96,7 +96,7 @@
 <!-- dados: {"_col":"CULTURE_MILESTONES","_ord":17,"key":"3-6","culture":3,"n":6,"title":"As folhas que sobem","region":"Inferno","figures":["CAN-JULIUS-NOVACHRONO","CAN-YAMI-SUKEHIRO","CAN-ASTA","CAN-MEREOLEONA-VERMILLION"],"t":{"boato":"§Boato","sinal":"§Sinal","antes":["O sino da torre dá o rumo para descer.","Sem o sino da torre, desceram às cegas."],"padrao":["§Fim padrão 1",["people:fac-bc:2"]],"melhor":["§Fim melhor 1",["paz","people:fac-bc:5"]],"pior":["§Fim pior 1",["shock:ataque:9","ferido:CAN-JULIUS-NOVACHRONO","heat:fac-bc:2"]],"ajudar":["§Ajudar 1","A torre também quer o nome do capitão","ferida","§Ajudar 4"],"atrapalhar":["§Atrapalhar 1","Dono de nome vem buscar","nome","§Atrapalhar 4"],"lucrar":["§Lucrar 1","Saudade não é mercadoria","Pagam sem regatear. É a parte ruim."],"assistir":["§Assistir 1","§Assistir 2"]}} -->
 
 ## GRI-MAR-01 — A Colheita Sem Taxa de Hage
-`cultura: Reinos de Grimórios (Black Clover) · região: Grand Line · figuras: GRI-CAN-zora-ideale, GRI-ORG-01 · coleção: GRIMORIOS_MARCOS`
+`cultura: Reinos de Grimórios (Black Clover) · região: Grande Linha · figuras: GRI-CAN-zora-ideale, GRI-ORG-01 · coleção: GRIMORIOS_MARCOS`
 [mestre] **Boato:** Contam que um fiscal real parou nas estradas de {ilha} exigindo parte da safra nova antes mesmo do mercado abrir.
 [mestre] **Sinal:** Sacos de batata empilham-se em silêncio no pátio de {ilha}; {1} risca giz atrás da bancada enquanto {2} encara os guardas.
 [mestre] **Fim padrão 1:** Os lavradores de {ilha} pagam metade da taxa e salvam o resto da colheita para o inverno.
@@ -112,7 +112,7 @@
 [mestre] **Assistir 2:** Dá para ver cedo quem respeita o povo e quem só veste capa brilhante.
 
 ## GRI-MAR-02 — A Masmorra Aberta no Oeste
-`cultura: Reinos de Grimórios (Black Clover) · região: West Blue · figuras: GRI-CAN-fuegoleon-vermillion, GRI-ORG-09 · coleção: GRIMORIOS_MARCOS`
+`cultura: Reinos de Grimórios (Black Clover) · região: Mar do Oeste · figuras: GRI-CAN-fuegoleon-vermillion, GRI-ORG-09 · coleção: GRIMORIOS_MARCOS`
 [mestre] **Boato:** Mercadores dizem que a antiga porta de pedra de {ilha} moveu sozinha durante a maré alta.
 [mestre] **Sinal:** Exploradores acampam diante dos arcos de {ilha}; {1} alinha os escudos enquanto {2} testa o peso das correntes.
 [mestre] **Fim padrão 1:** As duas patrulhas dividem os achados de {ilha} e lacram a entrada principal antes da noite.
@@ -128,7 +128,7 @@
 [mestre] **Assistir 2:** Mostra claramente como ambição de torre vira risco de vida lá dentro.
 
 ## GRI-MAR-03 — O Conselho Secreto das Águas de Copas
-`cultura: Reinos de Grimórios (Black Clover) · região: Grand Line · figuras: GRI-CAN-loropechika, GRI-ORG-15 · coleção: GRIMORIOS_MARCOS`
+`cultura: Reinos de Grimórios (Black Clover) · região: Grande Linha · figuras: GRI-CAN-loropechika, GRI-ORG-15 · coleção: GRIMORIOS_MARCOS`
 [mestre] **Boato:** Barqueiros trazem recado dizendo que representantes de três portos estão indo discretamente para {ilha}.
 [mestre] **Sinal:** Lanternas verdes flutuam nos canais de {ilha}; {1} cumprimenta os viajantes enquanto {2} verifica os círculos no chão.
 [mestre] **Fim padrão 1:** Os reinos de {ilha} renovam trocas de comida e patrulhas leves sem prometer aliança total.

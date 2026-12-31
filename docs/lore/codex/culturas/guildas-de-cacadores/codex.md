@@ -1,7 +1,7 @@
 # Códex de Poder: Guildas de Caçadores & Contratos (Nen)
 
 ## Resumo
-- Cultura de guildas de caçadores, leilões e contratos em portos neutros (**West Blue**, **Grand Line** e **Novo Mundo**).
+- Cultura de guildas de caçadores, leilões e contratos em portos neutros (**Mar do Oeste**, **Grande Linha** e **Novo Mundo**).
 - **Aura** é a energia vital que escapa dos poros de todo ser vivo; **Nen** é a arte mantida em segredo de controlar esse fluxo.
 - Abrir os poros acontece por meditação lenta ou pelo **Batismo** (ataque de aura), atalho perigoso que mutila ou mata despreparados.
 - Quatro princípios regem tudo: **Ten** (reter), **Zetsu** (fechar), **Ren** (ampliar) e **Hatsu** (expressar numa habilidade pessoal).
@@ -80,19 +80,19 @@ Alinhado ao [guia das 12 culturas](/docs/lore/codex/mundo/doze-universos-e-tripu
 - **Anulações próprias:** **Zetsu** desliga a defesa de aura do próprio corpo; **voto quebrado** apaga ou pune a habilidade; **Ko** deixa o resto do corpo desprotegido.
 - **Outras anulações `[adaptação]`:** **Kairouseki** não desliga Nen; **Anti-Magia** só corta Mana; **Selo Shinobi** não afeta Nen (ele só sela chakra e maldição).
 
-## Personagens — West Blue e Grand Line
+## Personagens — Mar do Oeste e Grande Linha
 Alinhado a [`personagens-das-obras.md`](/docs/lore/codex/personagens/_catalogo-das-obras.md#26-hunter-x-hunter-guildas-de-caçadores--contratos) (fora da região-base, só por boato ou evento raro):
 
 | Personagem | Classe/Subclasse | Afinidade / Estágio | Rank | Região-base | Papel |
 |---|---|---|---|---|---|
-| Fábio Correia | Médico/Combatente | Nen (est. 2) | C | West Blue | Quer ser médico de graça para quem não pode pagar. |
-| Kazuo Yamada | Especialista/Professor | Nen (est. 3) | B | West Blue | Mestre de Nen que ensina com paciência e severidade. |
-| Téo Amaral | Combatente/Lutador | Nen (est. 3) | B | Grand Line | Garoto de ilha procurando o pai caçador. |
-| Caio Vasques | Vigia/Infiltrador | Nen (est. 4, raio) | A | Grand Line | Herdeiro fugido de uma família de assassinos. |
-| Estêvão Matos | Especialista/Caçador | Nen (est. 4, correntes) | A | Grand Line | Último de um clã; caça quem roubou os olhos do seu povo. |
-| Igor Savela | Combatente/Lutador | Nen (est. 4) | A | Grand Line | Torturador da Roda dos Doze Pés Sujos; quanto mais apanha, pior fica. |
-| Beatriz Nóbrega | Especialista/Professor | Nen (est. 4) | S | Grand Line | Mestra que parece criança; caçadora de joias. |
-| César Palhares | Combatente/Duelista | Nen (est. 4) | S | Grand Line | Mágico que caça lutadores fortes por diversão. |
+| Fábio Correia | Médico/Combatente | Nen (est. 2) | C | Mar do Oeste | Quer ser médico de graça para quem não pode pagar. |
+| Kazuo Yamada | Especialista/Professor | Nen (est. 3) | B | Mar do Oeste | Mestre de Nen que ensina com paciência e severidade. |
+| Téo Amaral | Combatente/Lutador | Nen (est. 3) | B | Grande Linha | Garoto de ilha procurando o pai caçador. |
+| Caio Vasques | Vigia/Infiltrador | Nen (est. 4, raio) | A | Grande Linha | Herdeiro fugido de uma família de assassinos. |
+| Estêvão Matos | Especialista/Caçador | Nen (est. 4, correntes) | A | Grande Linha | Último de um clã; caça quem roubou os olhos do seu povo. |
+| Igor Savela | Combatente/Lutador | Nen (est. 4) | A | Grande Linha | Torturador da Roda dos Doze Pés Sujos; quanto mais apanha, pior fica. |
+| Beatriz Nóbrega | Especialista/Professor | Nen (est. 4) | S | Grande Linha | Mestra que parece criança; caçadora de joias. |
+| César Palhares | Combatente/Duelista | Nen (est. 4) | S | Grande Linha | Mágico que caça lutadores fortes por diversão. |
 
 ## Personagens — Novo Mundo
 Figuras de topo das guildas e famílias do Novo Mundo:

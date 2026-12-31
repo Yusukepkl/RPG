@@ -10,21 +10,21 @@ auditoria aplica no código (`WORLD_LORE_GENERAL`, `CULTURES`, `BG_CULT_FLAVOR` 
 
 ## 1. As regiões
 
-O mapa é o de One Piece: a **Red Line** (um continente-muralha) e a **Grand Line**
-se cruzam e dividem o mundo em quatro mares. Os **Calm Belts** (faixas sem vento,
-cheias de Reis do Mar) cercam a Grand Line dos dois lados.
+O mapa é o de One Piece: a **Linha Vermelha** (um continente-muralha) e a **Grande Linha**
+se cruzam e dividem o mundo em quatro mares. Os **Cinturão da Calmarias** (faixas sem vento,
+cheias de Reis do Mar) cercam a Grande Linha dos dois lados.
 
 | Região | Onde fica | Perigo | Ranks | O que mora ali |
 |---|---|---|---|---|
-| **East Blue** | Um dos quatro mares | O mais calmo | E a C | Vilas de pesca, piratas pequenos, mestres aposentados. |
-| **West Blue** | Um dos quatro mares | Calmo, traiçoeiro nos portos | E a B | Contratos, leilões, máfias, guildas e escolas de feitiçaria. |
-| **North Blue** | Um dos quatro mares | Calmo e frio | D a B | Névoa, clãs de selos, dojôs de espada, fortalezas de guerra. |
-| **South Blue** | Um dos quatro mares | Calmo, quente e vulcânico | D a B | Forjas, minas, oficinas de alquimia, serras de caçadores. |
-| **Grand Line (Paraíso)** | Primeira metade da Grand Line | Perigosa | B a S | Clima que mata, Log Pose obrigatório, reinos grandes, Marinha forte. |
-| **Ilha dos Homens-Peixe** | No fundo do mar, sob a Red Line | Perigosa | B a A | Passagem submarina entre as duas metades da Grand Line; reino de homens-peixe e sereias. |
-| **Novo Mundo** | Segunda metade da Grand Line | Extremamente perigoso | A a SSS | Imperadores, lendas, monstros; um erro custa o navio. |
-| **Ilhas do Céu** | Sobre nuvens densas, acima da Grand Line e do Novo Mundo | Perigosa | B a SS | Povos celestes, templos de ki, ilhas de nuvem; acesso por correntes ascendentes. |
-| **Portal do Inferno** | Ilha GL-013, Fenda Rubra, na Grand Line | Extremo | S a SS | A única porta conhecida para o Inferno, selada e vigiada. |
+| **Mar do Leste** | Um dos quatro mares | O mais calmo | E a C | Vilas de pesca, piratas pequenos, mestres aposentados. |
+| **Mar do Oeste** | Um dos quatro mares | Calmo, traiçoeiro nos portos | E a B | Contratos, leilões, máfias, guildas e escolas de feitiçaria. |
+| **Mar do Norte** | Um dos quatro mares | Calmo e frio | D a B | Névoa, clãs de selos, dojôs de espada, fortalezas de guerra. |
+| **Mar do Sul** | Um dos quatro mares | Calmo, quente e vulcânico | D a B | Forjas, minas, oficinas de alquimia, serras de caçadores. |
+| **Grande Linha (Paraíso)** | Primeira metade da Grande Linha | Perigosa | B a S | Clima que mata, Ponteiro de Rota obrigatório, reinos grandes, Marinha forte. |
+| **Ilha dos Homens-Peixe** | No fundo do mar, sob a Linha Vermelha | Perigosa | B a A | Passagem submarina entre as duas metades da Grande Linha; reino de homens-peixe e sereias. |
+| **Novo Mundo** | Segunda metade da Grande Linha | Extremamente perigoso | A a SSS | Imperadores, lendas, monstros; um erro custa o navio. |
+| **Ilhas do Céu** | Sobre nuvens densas, acima da Grande Linha e do Novo Mundo | Perigosa | B a SS | Povos celestes, templos de ki, ilhas de nuvem; acesso por correntes ascendentes. |
+| **Portal do Inferno** | Ilha GL-013, Fenda Rubra, na Grande Linha | Extremo | S a SS | A única porta conhecida para o Inferno, selada e vigiada. |
 | **Inferno** | Abaixo da Fenda Rubra | Mortal | SS a SSS | Maldições antigas, demônios, apóstolos e almas condenadas. |
 
 **O Inferno é um lugar deste mundo**, não outro universo. Fica nas profundezas sob a
@@ -43,24 +43,24 @@ são sempre mais fortes que as de baixo.
 | Tradição (universo) | Terra natal | Também presente em | Como são as ilhas |
 |---|---|---|---|
 | Corsários (One Piece) | Todos os mares; Ilha dos Homens-Peixe; Ilhas do Céu | Em todo lugar | Cais, tavernas, bases da Marinha, reinos e vilas de pesca. |
-| Clãs de Selos (Naruto) | North Blue | Grand Line, Novo Mundo | Arquipélagos de névoa e florestas com vilas escondidas. |
-| Conventos de Barreiras (Jujutsu) | West Blue | Grand Line, Portal do Inferno, Inferno | Cidades portuárias densas com escolas de feitiçaria e santuários. |
-| Reinos de Grimórios (Black Clover) | Grand Line | West Blue, Novo Mundo | Reinos de ilha continental com torres, castelos e esquadrões. |
-| Dojôs da Lâmina Espiritual (Bleach) | North Blue | Grand Line, Novo Mundo, Inferno | Mosteiros de espada e cemitérios de afogados. |
-| Guildas de Caçadores (HxH) | West Blue | Grand Line, Novo Mundo | Portos neutros, arenas, leilões e torres de luta. |
-| Serras da Respiração (Demon Slayer) | South Blue | Grand Line, Portal do Inferno | Serras vulcânicas, vilas de forja, glicínias contra demônios. |
-| Ilhas-Templo de Ki (Dragon Ball) | East Blue (ilhotas de mestres) | Grand Line, Ilhas do Céu, Novo Mundo | Templos, torneios e ilhotas de eremitas. |
-| Fortalezas do Ferro Negro (Berserk) | North Blue | Grand Line, Portal do Inferno | Ilhas de guerra eterna, fortalezas e campos de batalha. |
-| Oficinas da Troca (FMA) | South Blue | Grand Line, Novo Mundo | Ilhas mineiras, cidades de engenharia, quartéis com alquimistas. |
-| Atóis dos Despertos (X-Men) | Grand Line (atóis) | Todos os mares, escondidos | Atóis isolados e refúgios; nos Blues, comunidades escondidas. |
-| Portos de Detetives (DC) | West Blue | Grand Line, Novo Mundo | Cidades de neblina, becos, cartéis e mansões. |
+| Clãs de Selos (Naruto) | Mar do Norte | Grande Linha, Novo Mundo | Arquipélagos de névoa e florestas com vilas escondidas. |
+| Conventos de Barreiras (Jujutsu) | Mar do Oeste | Grande Linha, Portal do Inferno, Inferno | Cidades portuárias densas com escolas de feitiçaria e santuários. |
+| Reinos de Grimórios (Black Clover) | Grande Linha | Mar do Oeste, Novo Mundo | Reinos de ilha continental com torres, castelos e esquadrões. |
+| Dojôs da Lâmina Espiritual (Bleach) | Mar do Norte | Grande Linha, Novo Mundo, Inferno | Mosteiros de espada e cemitérios de afogados. |
+| Guildas de Caçadores (HxH) | Mar do Oeste | Grande Linha, Novo Mundo | Portos neutros, arenas, leilões e torres de luta. |
+| Serras da Respiração (Demon Slayer) | Mar do Sul | Grande Linha, Portal do Inferno | Serras vulcânicas, vilas de forja, glicínias contra demônios. |
+| Ilhas-Templo de Ki (Dragon Ball) | Mar do Leste (ilhotas de mestres) | Grande Linha, Ilhas do Céu, Novo Mundo | Templos, torneios e ilhotas de eremitas. |
+| Fortalezas do Ferro Negro (Berserk) | Mar do Norte | Grande Linha, Portal do Inferno | Ilhas de guerra eterna, fortalezas e campos de batalha. |
+| Oficinas da Troca (FMA) | Mar do Sul | Grande Linha, Novo Mundo | Ilhas mineiras, cidades de engenharia, quartéis com alquimistas. |
+| Atóis dos Despertos (X-Men) | Grande Linha (atóis) | Todos os mares, escondidos | Atóis isolados e refúgios; nos Blues, comunidades escondidas. |
+| Portos de Detetives (DC) | Mar do Oeste | Grande Linha, Novo Mundo | Cidades de neblina, becos, cartéis e mansões. |
 
 ### Peso das tradições por região (para o gerador)
 
 Percentual de ilhas de cada tradição em cada região. Ilhas sem tradição marcada
 contam como Corsários (cultura comum do mar).
 
-| Tradição | East | West | North | South | Grand Line | Homens-Peixe | Novo Mundo | Céu |
+| Tradição | East | West | North | South | Grande Linha | Homens-Peixe | Novo Mundo | Céu |
 |---|---|---|---|---|---|---|---|---|
 | Corsários (One Piece) | 70 | 40 | 35 | 40 | 30 | 100 | 25 | 60 |
 | Clãs de Selos (Naruto) | 2 | 2 | 20 | 2 | 6 | — | 8 | — |
@@ -113,7 +113,7 @@ Hoje o gerador usa 7 culturas antigas e marca toda ilha que não é de One Piece
 
 ### Regiões especiais
 
-- **Ilha dos Homens-Peixe:** reino sob a Red Line, dentro de uma bolha de ar. Guarda
+- **Ilha dos Homens-Peixe:** reino sob a Linha Vermelha, dentro de uma bolha de ar. Guarda
   a passagem entre Paraíso e Novo Mundo. Preconceito antigo entre humanos e
   homens-peixe é o conflito central.
 - **Ilhas do Céu:** chega-se por uma corrente que sobe ao céu. Povos celestes,
@@ -133,18 +133,18 @@ traço cultural.
 
 | Ilha | Região | Rank | Tradição | Ajuste de background |
 |---|---|---|---|---|
-| LOC-001 Ilha de Sal-Frio | East Blue | E–D | Corsários | Fica igual: salinas e gente que paga dívida em sal. |
-| LOC-002 Porto de Cobre | West Blue | D–C | Detetives (DC) | O contrato com selo de cera é a lei, e cartéis disputam o cais. |
-| LOC-003 Arquipélago de Névoa-Tinta | North Blue | C–B | Clãs de Selos (Naruto) | Vila de selos nos paredões; a câmara submersa guarda pergaminhos. |
-| LOC-004 Cidadela da Forja Salgada | South Blue | C–B | Respiração (Demon Slayer) | Forja solar e operários que treinam o fôlego. A médica usa remédios de alquimia. |
-| LOC-005 Escarpa das Três Bibliotecas | Grand Line | B–A | Grimórios (Black Clover) | A filosofia do Grimório Aberto vira a regra de um reino de magos. |
-| LOC-006 Atol de Cinza-Branca | Grand Line | B–A | Conventos (Jujutsu) | O silêncio ao anoitecer existe porque falar alto alimenta maldições. |
+| LOC-001 Ilha de Sal-Frio | Mar do Leste | E–D | Corsários | Fica igual: salinas e gente que paga dívida em sal. |
+| LOC-002 Porto de Cobre | Mar do Oeste | D–C | Detetives (DC) | O contrato com selo de cera é a lei, e cartéis disputam o cais. |
+| LOC-003 Arquipélago de Névoa-Tinta | Mar do Norte | C–B | Clãs de Selos (Naruto) | Vila de selos nos paredões; a câmara submersa guarda pergaminhos. |
+| LOC-004 Cidadela da Forja Salgada | Mar do Sul | C–B | Respiração (Demon Slayer) | Forja solar e operários que treinam o fôlego. A médica usa remédios de alquimia. |
+| LOC-005 Escarpa das Três Bibliotecas | Grande Linha | B–A | Grimórios (Black Clover) | A filosofia do Grimório Aberto vira a regra de um reino de magos. |
+| LOC-006 Atol de Cinza-Branca | Grande Linha | B–A | Conventos (Jujutsu) | O silêncio ao anoitecer existe porque falar alto alimenta maldições. |
 | LOC-007 Cidadela da Fenda Rubra | Portal do Inferno | S–SS | Ferro Negro (Berserk) | Sentinelas de aço consagrado. O rank sobe de C para S–SS por ser o portal. |
-| LOC-008 Refúgio de Raiz-Dura | Grand Line | B | Despertos (X-Men) | O Pacto do Sangue Mutável protege despertos de caçadores. |
+| LOC-008 Refúgio de Raiz-Dura | Grande Linha | B | Despertos (X-Men) | O Pacto do Sangue Mutável protege despertos de caçadores. |
 | LOC-009 Nuvem-de-Âmbar | Ilhas do Céu | A | Ki (Dragon Ball) | Templo de ki numa ilha de nuvem; o medo de pólvora continua. |
 | LOC-010 Bastilha de Escória | Novo Mundo | S | Caçadores (HxH) | Arena de respeito prático; fama falsa morre no primeiro combate. |
-| LOC-011 Oásis de Marfim | West Blue | C | Alquimia (FMA) | Alquimistas mantêm a cisterna e o código sagrado da água. |
-| LOC-012 Baía dos Cascos Mortos | East Blue | D–C | Corsários | Fica igual: cemitério de navios e desconfiança de farda. |
+| LOC-011 Oásis de Marfim | Mar do Oeste | C | Alquimia (FMA) | Alquimistas mantêm a cisterna e o código sagrado da água. |
+| LOC-012 Baía dos Cascos Mortos | Mar do Leste | D–C | Corsários | Fica igual: cemitério de navios e desconfiança de farda. |
 
 Com isso, as 12 ilhas prontas cobrem 10 tradições. Bleach e One Piece no topo
 aparecem nas ilhas geradas e nos personagens.

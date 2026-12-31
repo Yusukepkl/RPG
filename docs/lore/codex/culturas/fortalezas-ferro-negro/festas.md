@@ -2,7 +2,7 @@
 
 ## Resumo
 - Reúne duas festas, um rito de luto, um costume de comida e uma superstição de mar das fortalezas de ferro.
-- Percorre ilhas do North Blue e do Portal do Inferno presentes em `atlas-100-ilhas.md`.
+- Percorre ilhas do Mar do Norte e do Portal do Inferno presentes em `atlas-100-ilhas.md`.
 - Liga cada costume a moradores de `pessoas-culturas/fortalezas-ferro-negro.md`.
 - Retrata fogueiras de degelo, salmoura de aço, carne salgada, lampiões de mina e respeito duro pela sobrevivência.
 - Toda data segue degelo, inverno, maré ou lua — sem mês nem ano de calendário.
@@ -13,7 +13,7 @@
 - Blocos compactos de até 180 palavras prontos para a IA narradora dar peso concreto às ilhas de ferro.
 
 ## Festa 1: Noite das Botas Secas
-**Onde/Quando/Organização:** Fortaleza do Falcão de Gelo (North Blue), na primeira semana de degelo da primavera; organizada pelos veteranos e artesãos, com Geraldo Siqueira abrindo a selaria e Vanda Correia vigiando os excessos de bebida.
+**Onde/Quando/Organização:** Fortaleza do Falcão de Gelo (Mar do Norte), na primeira semana de degelo da primavera; organizada pelos veteranos e artesãos, com Geraldo Siqueira abrindo a selaria e Vanda Correia vigiando os excessos de bebida.
 **Cena:** Fogueiras baixas ardem no pátio de pedra com fileiras de botas secando em volta; ouve-se gaita rouca e copo de lata batendo; come-se carne assada no sal grosso, pão preto e cerveja morna.
 **Origem:** Nasceu para celebrar quem sobreviveu inteiro ao inverno fechado sem perder dedo para o gelo nem armadura para a ferrugem.
 **Erro de forasteiro:** Fazer piada de cicatriz de veterano ou oferecer amuleto mágico para "esquentar o frio"; rende silêncio pesado na roda e cobrança dobrada em couro e sutura no dia seguinte.
@@ -21,7 +21,7 @@
 **Gancho opcional:** Faltou lenha seca para a fogueira dos recrutas novos; trazer um feixe do convés rende conserto gratuito de correia com Geraldo.
 
 ## Festa 2: Dia do Lampião Limpo
-**Onde/Quando/Organização:** Rocha da Mina do Velho Ferro (North Blue), na maré calma que marca o fim das nevascas; tocada pelos mineiros aposentados como Gervásio Caldas, com o neto Igor Machado distribuindo canecas de água.
+**Onde/Quando/Organização:** Rocha da Mina do Velho Ferro (Mar do Norte), na maré calma que marca o fim das nevascas; tocada pelos mineiros aposentados como Gervásio Caldas, com o neto Igor Machado distribuindo canecas de água.
 **Cena:** Todos os lampiões de óleo da mina são polidos e pendurados acesos no arco da entrada; ouve-se martelo em ritmo de marcha e cantoria seca; come-se sopa espessa de osso com batata e torrada dura.
 **Origem:** Veio do costume prático de revisar pavios e ar dos túneis juntos antes da reabertura das galerias fundas.
 **Erro de forasteiro:** Assoprar lampião aceso no arco ou entrar no pátio sem bater ferro na trave; os mineiros barram o sujeito na porta e suspendem venda de minério para o navio.
@@ -29,7 +29,7 @@
 **Gancho opcional:** Um pavio grosso sumiu antes da vistoria; doar um pedaço de corda limpa rende uma dica de Gervásio sobre um túnel seco até a praia.
 
 ## Luto: A Fivela na Estaca
-**Onde/Quando/Organização:** Baía das Espadas Enterradas (North Blue), na primeira vazante fria após a perda de um soldado ou barqueiro; conduzida por civis como Marlene Nunes e Neide Farias no morro voltado para o mar.
+**Onde/Quando/Organização:** Baía das Espadas Enterradas (Mar do Norte), na primeira vazante fria após a perda de um soldado ou barqueiro; conduzida por civis como Marlene Nunes e Neide Farias no morro voltado para o mar.
 **Cena:** A fivela de ferro do cinto do falecido é pregada numa estaca antiga de carvalho; ouve-se só o vento batendo no metal; serve-se caldo quente de carne salgada sem bebida alcoólica.
 **Origem:** Surgiu quando corpos se perdiam no gelo ou no mar e a família só tinha a fivela da armadura para marcar que a pessoa existiu.
 **Erro de forasteiro:** Tentar arrancar uma espada ou fivela enferrujada do morro como troféu; gera perseguição imediata da guarnição e multa pesada no porto.
@@ -37,7 +37,7 @@
 **Gancho opcional:** A estaca mais antiga tombou na ventania; ajudar a fincar de novo com pedra rende um saco extra de carne seca de Neide.
 
 ## Comida: Ração de Sal e Chaminé
-**Onde/Quando/Organização:** Baía das Espadas Enterradas (North Blue), preparada em mutirão antes das primeiras tempestades de inverno sob liderança de Neide Farias e das cozinheiras da doca.
+**Onde/Quando/Organização:** Baía das Espadas Enterradas (Mar do Norte), preparada em mutirão antes das primeiras tempestades de inverno sob liderança de Neide Farias e das cozinheiras da doca.
 **Cena:** Tiras escuras de carne pendem sobre fumaça grossa de lenha; ouve-se faca batendo em tábua dura e conversa seca; come-se lasca de carne salgada mastigada com pão duro e caldo ralo.
 **Origem:** Foi desenvolvida para aguentar três meses de chuva e gelo em porão úmido sem azedar nem precisar de fogo todo dia.
 **Erro de forasteiro:** Cuspir a primeira lasca reclamando que está salgada demais; ofende quem trabalhou no fumo e faz o preço das rações dobrar no cais inteiro.
